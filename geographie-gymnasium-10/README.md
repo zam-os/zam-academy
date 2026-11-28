@@ -10,7 +10,7 @@ Interaktives Lernpaket für **Geographie in der 10. Jahrgangsstufe am bayerische
 - **10 interaktive Live-SVG-Labore** (`kartenebenen`, `klimadiagramm`, `hdi-rechner`, `passatzirkulation`, `naehrstoffkreislauf`, `treibhauseffekt`, `klimaszenarien`, `oasenwasser`, `sahel-desertifikation`, `hoehenstufen`) mit je drei erreichbaren Zielen
 - **16 dreiteilige Entdeckerbilder** (klick- und tastaturbedienbare SVG-Gruppen) sowie **4 Natural-Earth-Vektorkarten** (Welt, MENA, Subsahara-Afrika, Lateinamerika)
 - **30 Werkstätten** (Zeitleisten und Zuordnungen), **60 Schnellchecks** (Level 1 & Level 2) und **60 Schreibaufgaben** mit Selbsteinschätzung
-- **60 ZAM-Karten** (`cell.json`, `zam-academy:geographie-gymnasium-10`, Version `2026.11.1`) mit direktem Rücksprung zur jeweiligen Lektion
+- **60 ZAM-Karten** (`cell.json`, `zam-academy:geographie-gymnasium-10`, Version `2026.11.2`) mit direktem Rücksprung zur jeweiligen Lektion
 - **Reine lokale Speicherung:** Lernstand und eigene Texte bleiben ausschließlich lokal im Browser (`localStorage`, Schlüssel `geo_gym10_academy_progress_v1`, Thema `geo_gym10_theme`); es gibt keine Drittanbieter-Anfragen.
 
 ## Befehle
@@ -30,3 +30,5 @@ Vor dem Öffnen einer PR außerdem im Paketordner prüfen:
 node scripts/check-curriculum.mjs
 node scripts/verify-release.mjs
 ```
+
+Cell version `2026.11.2` transfers five approved review histories from legacy Grades 8–10 cards. The other seven cards stay active. See the [migration record](replaces-de-by.json).

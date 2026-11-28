@@ -161,10 +161,10 @@ describe("workshops", () => {
   });
 });
 
-describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
-  it("pins 30 atoms, 60 items, clean contracts and no self-approved replacements", () => {
+describe("ZAM cell, coverage and approved legacy mapping", () => {
+  it("pins 30 atoms, 60 items and the public contract", () => {
     expect(publication.status).toBe("ready");
-    expect(publication.version).toBe("0.0");
+    expect(publication.version).toBe("0.1");
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(30);
 
@@ -182,7 +182,6 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
     for (const atom of cell.atoms) {
       expect(atom.source_link).toBe(lessonLink(new URL(atom.source_link).hash.replace(/^#lesson=/, "")));
       for (const item of atom.practice_items) {
-        expect("replaces" in item).toBe(false);
         expect(item.source_link).toBe(atom.source_link);
         const texts = [
           item.question,
@@ -201,9 +200,9 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
     expect("retired_items" in cell).toBe(false);
   });
 
-  it("keeps replaces-de-by.json proposal-only and maps every legacy item once", () => {
-    expect(replacesMapping.status).toBe("proposal-only");
-    expect(replacesMapping.approved).toBeNull();
+  it("maps every legacy item once under the approved migration", () => {
+    expect(replacesMapping.status).toBe("approved");
+    expect(replacesMapping.approved).toBe("2026-11-28");
 
     const oldIds = [fixtureEight, fixtureNine, fixtureTen].flatMap((tile) =>
       tile.atoms.flatMap((a) => a.practice_items.map((item) => item.id)),
@@ -213,7 +212,7 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
 
     const itemSlugs = new Set(cell.atoms.flatMap((a) => a.practice_items.map((item) => item.slug)));
     for (const row of replacesMapping.rows) {
-      if (row.action === "propose-replace-after-approval") {
+      if (row.action === "replace") {
         expect(row.academy_slug).toBeTruthy();
         expect(itemSlugs.has(row.academy_slug!)).toBe(true);
       } else {
