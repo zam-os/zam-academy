@@ -1,6 +1,6 @@
 # Physik 8 Gymnasium · ZAM Academy
 
-A German-language learning package based on Bavarian LehrplanPLUS Grade 8 Physics. It contains 20 lessons, including the two required NTG profile lessons and one elective NTG research project. GitHub Pages publishes the [Academy package](https://academy.zam-os.org/physik-gymnasium-8/) after merge. Version 0.0 awaits teacher review.
+A German-language learning package based on Bavarian LehrplanPLUS Grade 8 Physics. It contains 20 lessons, including the two required NTG profile lessons and one elective NTG research project. GitHub Pages publishes the [Academy package](https://academy.zam-os.org/physik-gymnasium-8/) after merge. Version 0.1 awaits teacher review.
 
 | Section | Lessons | Examples of adjustable models |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ Every lesson includes a worked example, a quick check, a workshop, an adjustable
 
 Completing a lesson requires the model goals, the quick check, the workshop and a self-assessed answer at each level. Calculation lessons also require three independently solved exercises at each level.
 
-The ZIP includes a self-contained HTML app and start files for macOS, Windows and Linux. The Academy catalogue exposes the 60-card ZAM cell after publication. See the [coverage and legacy-card notes](../docs/physik-gymnasium-8-coverage.md) for scope and evidence.
+The ZIP includes a self-contained HTML app and start files for macOS, Windows and Linux. The Academy catalogue exposes the 60-card ZAM cell. Cell version `2026.11.2` transfers the seven approved legacy histories when installed or updated. If a learner already has both cards in a replacement pair, ZAM refuses the update and preserves both histories. See the [coverage and legacy-card notes](../docs/physik-gymnasium-8-coverage.md) for scope and evidence.
 
 ## For parents and teachers
 

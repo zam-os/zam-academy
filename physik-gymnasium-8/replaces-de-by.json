@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Draft comparison for teacher and maintainer review.",
+  "status": "approved",
+  "approved": "2026-11-28",
+  "source": "Thomas approved the seven proposed Category A history transfers in the Codex chat for Physik 8 Gymnasium (PR #226 follow-up) on 2026-11-28: “Übernahme der Lernhistorien genehmigt”.",
   "source_repository": "zam-os/zam",
   "source_commit": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
   "sources": [
@@ -50,7 +50,7 @@
       "de_by_question": "Welche Maßeinheit besitzt die physikalische Kraft F im internationalen Einheitensystem (SI)?",
       "category": "A",
       "academy_slug": "ph8-kraft-einheit",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve Newton as the SI unit of force."
     },
     {
@@ -68,7 +68,7 @@
       "de_by_question": "Ein Astronaut hat auf der Erde eine Masse von 80 Kilogramm. Wie groß ist seine Masse auf dem Mond (wo die Schwerkraft nur ein Sechstel beträgt)?",
       "category": "A",
       "academy_slug": "ph8-masse-mond",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts ask for the same mass of the same 80 kg astronaut on the Moon."
     },
     {
@@ -86,7 +86,7 @@
       "de_by_question": "Wie wird ein Lichtstrahl gebrochen, wenn er schräg von einem optisch dünneren Medium (z. B. Luft) in ein optisch dichteres Medium (z. B. Glas oder Wasser) übertritt?",
       "category": "A",
       "academy_slug": "ph8-brechung-zum-lot",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve bending toward the normal when light enters a denser medium obliquely; the new prompt gives the air–glass case."
     },
     {
@@ -104,7 +104,7 @@
       "de_by_question": "Welche ZWEI zwingenden Bedingungen müssen erfüllt sein, damit an einer Grenzfläche physikalisch Totalreflexion auftritt?",
       "category": "A",
       "academy_slug": "ph8-totalreflexion-bedingungen",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts require both conditions together: passage toward a lower index and incidence above the critical angle."
     },
     {
@@ -194,7 +194,7 @@
       "de_by_question": "Wie lautet die fundamentale physikalische Definition des elektrischen Widerstands R nach dem Ohmschen Gesetz?",
       "category": "A",
       "academy_slug": "ph8-widerstand-definition",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve the ratio U / I as the definition of resistance."
     },
     {
@@ -212,7 +212,7 @@
       "de_by_question": "Wie verhalten sich die Teilströme I eins und I zwei in einer Parallelschaltung zweier Widerstände zum Gesamtstrom I ges (1. Kirchhoffsche Knotenregel)?",
       "category": "A",
       "academy_slug": "ph8-knotenregel",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve that the two branch currents add to the total current."
     },
     {
@@ -248,7 +248,7 @@
       "de_by_question": "Wie lautet das 2. Newtonsche Axiom (Grundgesetz der Dynamik / Aktionsprinzip)?",
       "category": "A",
       "academy_slug": "ph8-zweites-newton",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve the force–mass–acceleration relation in its elementary form; the successor uses straight-line motion as in Ph8."
     },
     {
