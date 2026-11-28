@@ -463,6 +463,7 @@
 		"bindings": [
 			"5",
 			"1.1-sprechen",
+			"1.2-wortschatz",
 			"2",
 			"3"
 		],
@@ -518,7 +519,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Schreib ein kurzes Rollenspiel (6 Zeilen) über einen Streit im Freundeskreis: Jemand hat ein Geheimnis weitererzählt. Zeige Enttäuschung, Einsicht und eine Versöhnung.",
-				"model": "Lina : Tu as raconté mon secret à la classe. Je suis vraiment triste et déçue.\nThéo : Je suis désolé, je n’ai pas réfléchi. Je comprends pourquoi tu es fâchée.\nLina : À l’avenir, j’ai besoin de te faire confiance.\nThéo : Tu peux compter sur moi, je ne recommencerai pas.",
+				"model": "Lina : Tu as raconté mon secret à la classe. Je suis vraiment triste et déçue.\nThéo : Je suis désolé, je n’ai pas réfléchi. Je comprends pourquoi tu es fâchée.\nLina : À l’avenir, j’ai besoin de te faire confiance.\nThéo : Tu peux compter sur moi, je ne vais pas recommencer.",
 				"criteria": [
 					"Klare Gefühle ohne Beleidigung ausgedrückt",
 					"Verantwortung übernommen und Entschuldigung geäußert",
@@ -576,6 +577,7 @@
 		"bindings": [
 			"1.2-grammatik",
 			"1.1-sprechen",
+			"1.2-wortschatz",
 			"4"
 		],
 		"paragraphs": [
@@ -1025,7 +1027,7 @@
 		],
 		"paragraphs": [
 			"Ein Adjektiv beschreibt ein Nomen (« un train lent », ein langsamer Zug). Ein Adverb beschreibt dagegen ein Verb, ein Adjektiv oder einen ganzen Satz (« le train roule lentement », der Zug fährt langsam). Im Englischen hängst du meist -ly an (slow → slowly), im Französischen -ment an die feminine Form des Adjektivs: lent → lente → lentement, doux → douce → doucement.",
-			"Endet das maskuline Adjektiv schon auf einen Vokal (-i, -é, -u), hängst du -ment direkt an diese maskuline Form an: vrai → vraiment, facile → facilement, absolu → absolument. Achte auf wichtige unregelmäßige Adverbien: bon → bien, mauvais → mal, rapide wird zu vite (oder rapidement)."
+			"Endet das maskuline Adjektiv bereits auf einen Vokal (-e, -i, -é, -u), hängst du -ment direkt an diese Form an: facile → facilement, vrai → vraiment, poli → poliment, absolu → absolument (bei stummem -e sind maskuline und feminine Form ohnehin gleich). Achte auf wichtige unregelmäßige Adverbien: bon → bien, mauvais → mal, rapide wird zu vite (oder rapidement)."
 		],
 		"material": "Le guide : « Ici, on marche lentement sur les vieux escaliers de la tour. Regardez vraiment partout ! Les chevaliers devaient agir rapidement mais prudemment. Ceux qui écoutent bien comprennent facilement toute l’histoire. »",
 		"materialLabel": "Führungstext · eigenes Übungsmaterial",
@@ -1135,7 +1137,7 @@
 		],
 		"paragraphs": [
 			"Bei Adjektiven auf -ent und -ant entsteht eine Besonderheit in der Rechtschreibung: Aus -ent wird -emment (évident → évidemment, récent → récemment, patient → patiemment), aus -ant wird -amment (courant → couramment, méchant → méchamment). Beide Endungen spricht man übrigens genau gleich aus: [amɑ̃]!",
-			"Eine kleine Gruppe von Adjektiven auf -e erhält vor -ment statt des stummen e ein é (accent aigu): précis → précisément, énorme → énormément, profond → profondément. Weil man den Unterschied zwischen -emment und -amment beim Hören nicht erkennt, hilft beim Schreiben ein schneller Blick auf das Ausgangsadjektiv."
+			"Eine kleine feste Gruppe von Adjektiven bildet das Adverb auf -ément (mit accent aigu vor -ment): précis → précisément, profond → profondément, énorme → énormément (hier steht é statt des stummen -e der femininen Form bzw. der Grundform). Weil man den Unterschied zwischen -emment und -amment beim Hören nicht erkennt, hilft beim Schreiben ein schneller Blick auf das Ausgangsadjektiv."
 		],
 		"material": "Léa : « Depuis son séjour à Nantes, Hugo parle couramment français ! »\nTom : « Évidemment, il a passé six mois dans une famille là-bas. Récemment, il m’a écrit un message très précisément rédigé. Il a progressé énormément ! »",
 		"materialLabel": "Gespräch · eigenes Übungsmaterial",
@@ -2242,7 +2244,7 @@
 		],
 		"paragraphs": [
 			"Im Französischen bleibt das Partizip nach « avoir » unverändert, wenn das direkte Objekt NACH dem Verb steht: « J’ai pris une photo. » Steht das direkte Objekt jedoch VOR « avoir » – zum Beispiel nach dem Relativpronomen « que » oder durch « la / les » ersetzt –, gleicht sich das Partizip an dieses vorangestellte Objekt an: « Voici la photo que j’ai prise », « Les lettres que j’ai écrites ».",
-			"Wichtig für die 8. Klasse: Diese Regel ist im Lehrplan ausdrücklich als **rezeptiv** ausgewiesen. Das heißt: Du sollst beim Lesen und Hören verstehen, auf welches vorangestellte Nomen sich eine Endung wie -e, -s oder -es bezieht – selbst anwenden musst du sie noch nicht."
+			"Wichtig für die 8. Klasse: Diese Regel ist im Lehrplan ausdrücklich als rezeptiv ausgewiesen. Das heißt: Du sollst beim Lesen und Hören verstehen, auf welches vorangestellte Nomen sich eine Endung wie -e, -s oder -es bezieht – selbst anwenden musst du sie noch nicht."
 		],
 		"material": "Dans une lettre de vacances :\n« Salut Thomas, j’ai regardé les photos que tu as prises à Strasbourg ! La carte que tu as écrite est arrivée hier. Et les chansons du concert, je les ai déjà écoutées deux fois. »",
 		"materialLabel": "Postkarte · eigenes Übungsmaterial",
@@ -2736,7 +2738,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Stelle einem Austauschpartner aus einer anderen Region Strasbourg und das Grand Est in 4–5 französischen Sätzen vor (Lage, Grenze, Straßenbahn nach Kehl, Europäisches Parlament).",
-				"model": "La région Grand Est se trouve au nord-est de la France, juste à la frontière avec l’Allemagne. Le Rhin sépare les deux pays. Strasbourg est une ville très internationale parce que le Parlement européen y siège régulièrement. Aujourd’hui, on peut même traverser le Rhin en tramway entre Strasbourg et Kehl !",
+				"model": "La région Grand Est se trouve au nord-est de la France, juste à la frontière avec l’Allemagne. Le Rhin sépare les deux pays. Le Parlement européen siège régulièrement à Strasbourg, une ville très internationale. Aujourd’hui, on peut même traverser le Rhin en tramway entre Strasbourg et Kehl !",
 				"criteria": [
 					"Geographische Lage im Nordosten am Rhein korrekt beschrieben",
 					"Rolle Strasbourgs für das Europäische Parlament erwähnt",
@@ -3815,7 +3817,7 @@
 			"1.1-schreiben"
 		],
 		"paragraphs": [
-			"Ob in einem Klassenforum, einem Chat mit der Austauschklasse oder in einem kreativen Mini-Rap auf Französisch: Du hältst dich an klare Textsortenvorgaben und an die « nétiquette » (höflicher Umgang im Netz) sowie den « protection des données » (Datenschutz).",
+			"Ob in einem Klassenforum, einem Chat mit der Austauschklasse oder in einem kreativen Mini-Rap auf Französisch: Du hältst dich an klare Textsortenvorgaben und an die « nétiquette » (höflicher Umgang im Netz) sowie den Datenschutz (« la protection des données »).",
 			"Teile im Chat niemals private Adressen, Telefonnummern oder Fotos anderer ohne Einverständnis. Bleibe respektvoll, formuliere klare Absätze und nutze beim kreativen Schreiben wie einem Rap einfache Reime und Rhythmus: z. B. « Le matin dans le bus, je révise un peu plus / Avec mes écouteurs, j’oublie même l’heure ! »"
 		],
 		"material": "Forum du projet d’échange (nétiquette) :\nLina : « Salut à tous ! Pour l’affiche sur Strasbourg, est-ce qu’on choisit la photo du pont ou du tram ? Merci pour vos avis ! »\nTom : « À mon avis, la photo du tram est plus claire. Attention : ne mettons pas nos noms de famille sur l’affiche en ligne ! »",

@@ -21,6 +21,8 @@ const chrome = spawn(
 		"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
 	[
 		"--headless=new",
+		"--disable-gpu",
+		"--disable-dev-shm-usage",
 		"--remote-debugging-pipe",
 		"--no-first-run",
 		"--disable-background-networking",
@@ -82,13 +84,13 @@ chrome.stdio[4].on("data", (chunk) => {
 		}
 	}
 });
-function send(method, params = {}, sessionId) {
+function send(method, params = {}, sessionId, timeout = 15000) {
 	return new Promise((resolve, reject) => {
 		const id = ++seq;
 		const timer = setTimeout(() => {
 			pending.delete(id);
 			reject(Error(`Chrome timed out: ${method} (${params.expression?.slice(0, 170) ?? ""})\n${browserLog}`));
-		}, 15000);
+		}, timeout);
 		pending.set(id, {
 			resolve: (value) => {
 				clearTimeout(timer);
@@ -158,11 +160,20 @@ const selectTheme = async (theme) => {
 	assert.equal(await themeOfPage(), theme);
 };
 try {
-	const { targetId } = await send("Target.createTarget", {
-		url: "about:blank",
-	});
-	session = (await send("Target.attachToTarget", { targetId, flatten: true }))
-		.sessionId;
+	const { targetId } = await send(
+		"Target.createTarget",
+		{ url: "about:blank" },
+		undefined,
+		60000,
+	);
+	session = (
+		await send(
+			"Target.attachToTarget",
+			{ targetId, flatten: true },
+			undefined,
+			30000,
+		)
+	).sessionId;
 	await page("Page.enable");
 	await page("Runtime.enable");
 	await page("Network.enable");
@@ -209,7 +220,7 @@ try {
 				assert.ok(result.initial.startsWith("0 von 3"));
 				assert.equal(result.over, false, lesson.id);
 				assert.ok(!/NaN|undefined/.test(result.body));
-				if (["f8-1-voyage", "f8-1-conflits", "f8-1-inversion", "f8-1-statistiques", "f8-1-grand-est", "f8-1-quebec", "f8-1-chateau", "f8-1-expose"].includes(lesson.id))
+				if (["f8-1-voyage", "f8-1-conflits", "f8-1-inversion", "f8-1-statistiques", "f8-1-grand-est", "f8-1-marseille-lille", "f8-1-quebec", "f8-1-chateau", "f8-1-expose"].includes(lesson.id))
 					await screenshot(`${lesson.id}-level${level}-${theme}`);
 				states++;
 			}

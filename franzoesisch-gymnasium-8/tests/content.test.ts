@@ -94,7 +94,7 @@ describe("Grade 8 first-language French teaching contract", () => {
 			for (const id of l.sourceIds)
 				expect(SOURCES.some((s) => s.id === id)).toBe(true);
 			expect(JSON.stringify(l)).not.toMatch(
-				/<script|<p>|<div>|\\\\\(|teacherVideo/,
+				/<script|<p>|<div>|\\\\\(|\*\*|teacherVideo/,
 			);
 		},
 	);
@@ -198,7 +198,23 @@ describe("Grade 8 first-language French teaching contract", () => {
 		const mapped = new Set(coverage.rows.flatMap((row) => row.lessons));
 		for (const lesson of LESSONS)
 			expect(mapped.has(lesson.id), lesson.id).toBe(true);
+		const lbToCode: Record<string, string> = {
+			"F8 1.1 · Hör- und Hörsehverstehen": "f1-lb1.1-horen",
+			"F8 1.1 · Leseverstehen": "f1-lb1.1-lesen",
+			"F8 1.1 · Sprechen": "f1-lb1.1-sprechen",
+			"F8 1.1 · Schreiben": "f1-lb1.1-schreiben",
+			"F8 1.1 · Sprachmittlung": "f1-lb1.1-sprachmittlung",
+			"F8 1.2 · Aussprache und Intonation": "f1-lb1.2-aussprache",
+			"F8 1.2 · Wortschatz": "f1-lb1.2-wortschatz",
+			"F8 1.2 · Grammatik": "f1-lb1.2-grammatik",
+			"F8 1.2 · Orthographie": "f1-lb1.2-orthographie",
+			"F8 2 · Interkulturelle Kompetenzen": "f1-lb2",
+			"F8 3 · Text- und Medienkompetenzen": "f1-lb3",
+			"F8 4 · Methodische Kompetenzen": "f1-lb4",
+			"F8 5 · Themengebiete": "f1-lb5",
+		};
 		for (const row of coverage.rows) {
+			expect(lbToCode[row.lb], row.id).toBeDefined();
 			expect(["supported", "implemented"]).toContain(row.status);
 			expect(row.evidence.length).toBeGreaterThan(30);
 			expect(row.lessons.length).toBeGreaterThan(0);
@@ -212,6 +228,24 @@ describe("Grade 8 first-language French teaching contract", () => {
 		))
 			if (/Hör-und Hörseh|Vorträgen|dolmetschen|Rollenspiel/.test(row.competence))
 				expect(row.status, row.id).toBe("supported");
+		for (const lesson of LESSONS) {
+			const atom = cell.atoms.find((a) => a.slug === lesson.id)!;
+			const expected = [
+				...new Set(
+					coverage.rows
+						.filter((row) => row.lessons.includes(lesson.id))
+						.map((row) => lbToCode[row.lb]),
+				),
+			].sort();
+			const actual = [
+				...new Set(
+					atom.curricula
+						.filter((c) => c.provider === "lehrplanplus-bayern")
+						.map((c) => c.topic_code),
+				),
+			].sort();
+			expect(actual, lesson.id).toEqual(expected);
+		}
 	});
 	it("teaches the Grade 8 grammar and leaves Grade 9 grammar out", () => {
 		expect(lessonText("f8-1-plus-que-parfait")).toContain("j’avais déjà mangé");
@@ -232,9 +266,11 @@ describe("Grade 8 first-language French teaching contract", () => {
 			...l.workshop.goals.flatMap((g) => [g.before, g.answer, g.after]),
 		]).join(" ");
 		// Grade 9 (1. FS): y/en as adverbial pronouns, futur simple, conditionnel and si-clauses.
-		expect(french).not.toMatch(/\b(j’y|n’y|on y|il y va|j’en|n’en)\b/);
 		expect(french).not.toMatch(
-			/\b(serai|seras|sera|serons|aurai|aura|ferai|fera|irai|ira|viendra|partira|pourrai|pourra)\b/,
+			/\b(j’y|n’y|on y|il y va|j’en|n’en)\b|\by (siège|vais|vas|va|allons|allez|vont|habite|travaille|reste)\b/,
+		);
+		expect(french).not.toMatch(
+			/\b(serai|seras|sera|serons|aurai|aura|ferai|fera|irai|ira|viendra|partira|pourrai|pourra)\b|\b[a-zàâçéèêëîïôûùüÿœ]+(?:erai|eras|erons|erez|eront)\b/i,
 		);
 		expect(french).not.toMatch(
 			/\b(serait|aurait|ferait|pourrais|irais|aimerais)\b/,

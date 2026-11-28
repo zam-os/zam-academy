@@ -5,10 +5,13 @@ import {
 	FRANCE_LAND,
 	FRANCE_MOUNTAINS,
 	FRANCE_RHINE,
+	FRANCE_RHINE_LABEL,
 	FRANCE_RIVERS,
 	GRAND_EST_ZONE,
 	QUEBEC_CITIES,
 	QUEBEC_RIVER,
+	QUEBEC_US_BORDER,
+	QUEBEC_US_LABEL,
 	type MapPoint,
 } from "../src/france-map";
 
@@ -106,6 +109,18 @@ describe("Grade 8 maps", () => {
 		expect(lineDistance(strasbourg.pin, FRANCE_RHINE)).toBeLessThan(10);
 		expect(GRAND_EST_ZONE.length).toBeGreaterThanOrEqual(5);
 	});
+	it("keeps Rhine, Le Rhin and end-anchored city labels on land", () => {
+		const border = [...FRANCE_LAND, FRANCE_LAND[0]];
+		for (const pt of FRANCE_RHINE)
+			expect(onLand(pt) || lineDistance(pt, border) < 1, `${pt}`).toBe(true);
+		expect(onLand(FRANCE_RHINE_LABEL)).toBe(true);
+		expect(lineDistance(FRANCE_RHINE_LABEL, FRANCE_RHINE)).toBeLessThan(15);
+		for (const city of [FRANCE_CITIES.marseille, FRANCE_CITIES.strasbourg])
+			expect(
+				onLand([city.labelAt[0] - city.name.length * 7, city.labelAt[1]]),
+				`${city.name} start`,
+			).toBe(true);
+	});
 	it("puts Lille in the north near Belgium and Marseille on the Mediterranean coast", () => {
 		const { lille, paris, marseille } = FRANCE_CITIES;
 		expect(lille.pin[1]).toBeLessThan(paris.pin[1] - 40);
@@ -114,14 +129,22 @@ describe("Grade 8 maps", () => {
 			lineDistance(lille.pin, [...FRANCE_LAND, FRANCE_LAND[0]]),
 		).toBeLessThan(25);
 	});
-	it("sets Montréal and Québec on the St. Lawrence, Québec downstream to the north-east", () => {
+	it("sets Montréal and Québec on the St. Lawrence, Montréal north and États-Unis south of the border", () => {
 		const { montreal, quebec, ottawa } = QUEBEC_CITIES;
 		expect(lineDistance(montreal.pin, QUEBEC_RIVER)).toBe(0);
 		expect(lineDistance(quebec.pin, QUEBEC_RIVER)).toBe(0);
 		expect(quebec.pin[0]).toBeGreaterThan(montreal.pin[0]);
 		expect(quebec.pin[1]).toBeLessThan(montreal.pin[1]);
+		expect(montreal.labelAt[1]).toBeLessThan(montreal.pin[1]);
 		expect(ottawa.pin[0]).toBeLessThan(montreal.pin[0]);
 		expect(QUEBEC_RIVER.at(-1)![0]).toBeGreaterThan(quebec.pin[0]);
+		const segIndex = QUEBEC_US_BORDER.findIndex(
+			(p, i) => i < QUEBEC_US_BORDER.length - 1 && p[0] <= QUEBEC_US_LABEL[0] && QUEBEC_US_BORDER[i + 1][0] >= QUEBEC_US_LABEL[0],
+		);
+		const a = QUEBEC_US_BORDER[segIndex],
+			b = QUEBEC_US_BORDER[segIndex + 1];
+		const borderY = a[1] + ((QUEBEC_US_LABEL[0] - a[0]) / (b[0] - a[0])) * (b[1] - a[1]);
+		expect(QUEBEC_US_LABEL[1]).toBeGreaterThan(borderY);
 	});
 });
 
