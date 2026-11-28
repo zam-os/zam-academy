@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:geographie-gymnasium-10",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "title": "Geographie 10 Gymnasium (ZAM Academy)",
   "description": "Geographie 10 am bayerischen Gymnasium (LehrplanPLUS): Arbeitstechniken, Eine Welt und Indikatoren, Tropen und aride Subtropen, Klimawandel und Kippelemente, MENA, Afrika südlich der Sahara sowie Mittel- und Südamerika mit Karibik.",
   "publisher": "ZAM Academy",
@@ -519,6 +519,9 @@
         {
           "id": "01M8GDA165CK4GHBJD60PSY2RA",
           "slug": "geo10-indikatoren-check",
+          "replaces": [
+            "01K8G9P0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -935,6 +938,9 @@
         {
           "id": "01M8GDA16FFMSGVG2F46ZR67Z7",
           "slug": "geo10-oekosysteme-check",
+          "replaces": [
+            "01K8G8P0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1015,6 +1021,9 @@
         {
           "id": "01M8GDA16HJGGDG1AJJ3B6TTXV",
           "slug": "geo10-verwundbarkeit-check",
+          "replaces": [
+            "01K8GAF0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1259,6 +1268,9 @@
         {
           "id": "01M8GDA16QC3W1M6MRA8R98N08",
           "slug": "geo10-szenarien-check",
+          "replaces": [
+            "01K8GAF0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1923,6 +1935,9 @@
         {
           "id": "01M8GDA177DAH01T8513S3JJ1C",
           "slug": "geo10-desertifikation-check",
+          "replaces": [
+            "01K8G8P0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

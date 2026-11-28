@@ -45,17 +45,17 @@ Geprüft in `zam-os/zam` auf Commit `c92f4e383385ee487cd8b30f73b3bf3cb27b0860` (
 
 | Alte Karte (`de-by`) | Kategorie | Vorgeschlagener Nachfolger | Kurze Begründung |
 | --- | --- | --- | --- |
-| `01K8G8P0000000000000000J01` | A (`propose-replace-after-approval`) | `geo10-oekosysteme-check` | Identischer Einzelabruf zu nährstoffarmen Tropenböden (Ferralsol) und kurzgeschlossenem Kreislauf |
+| `01K8G8P0000000000000000J01` | A (`replace`) | `geo10-oekosysteme-check` | Identischer Einzelabruf zu nährstoffarmen Tropenböden (Ferralsol) und kurzgeschlossenem Kreislauf |
 | `01K8G8P0000000000000000J02` | C (`keep-active`) | – | Mehrteilige Synthese (Tageszeitenklima, Hadley/ITC, Stockwerkbau) ohne 1:1-Ersatz |
-| `01K8G8P0000000000000000J03` | A (`propose-replace-after-approval`) | `geo10-desertifikation-check` | Identischer Einzelabruf zur Desertifikation im Sahel |
+| `01K8G8P0000000000000000J03` | A (`replace`) | `geo10-desertifikation-check` | Identischer Einzelabruf zur Desertifikation im Sahel |
 | `01K8G8P0000000000000000J04` | C (`keep-active`) | – | Kombiniert Wüstentypen, Formen, Oasen und Sahel über LB 3, LB 5 und LB 6 |
-| `01K8G9P0000000000000000J01` | A (`propose-replace-after-approval`) | `geo10-indikatoren-check` | Identischer Einzelabruf zu den drei Dimensionen des HDI |
+| `01K8G9P0000000000000000J01` | A (`replace`) | `geo10-indikatoren-check` | Identischer Einzelabruf zu den drei Dimensionen des HDI |
 | `01K8G9P0000000000000000J02` | C (`keep-active`) | – | Mehrteilige Abfrage zu BIP/HDI/Gini, Schwellenländern und endogenen/exogenen Ansätzen |
 | `01K8G9P0000000000000000J03` | C (`keep-active`) | – | Das 5-Phasen-Modell des demographischen Übergangs ist im Geo-10-Plan nicht als Einzelkompetenz ausgewiesen |
 | `01K8G9P0000000000000000J04` | C (`keep-active`) | – | Kombiniert demographischen Übergang, Bevölkerungspyramiden, Push/Pull-Faktoren und Megastädte |
-| `01K8GAF0000000000000000J01` | A (`propose-replace-after-approval`) | `geo10-verwundbarkeit-check` | Identischer Einzelabruf zum Nährstoffspeicher in der lebenden Biomasse des Regenwalds |
+| `01K8GAF0000000000000000J01` | A (`replace`) | `geo10-verwundbarkeit-check` | Identischer Einzelabruf zum Nährstoffspeicher in der lebenden Biomasse des Regenwalds |
 | `01K8GAF0000000000000000J02` | C (`keep-active`) | – | Bodentypenvergleich bis in boreale und polare Zonen (Schwerpunkt erst Geo 12) |
-| `01K8GAF0000000000000000J03` | A (`propose-replace-after-approval`) | `geo10-szenarien-check` | Identischer Einzelabruf zur Definition eines Klimakippelements |
+| `01K8GAF0000000000000000J03` | A (`replace`) | `geo10-szenarien-check` | Identischer Einzelabruf zur Definition eines Klimakippelements |
 | `01K8GAF0000000000000000J04` | C (`keep-active`) | – | Mehrteilige Synthese über Strahlungsphysik, vier Kippelemente, Pariser Abkommen und Klimaschutz |
 
-Zusammenfassung: **5 × Kategorie A, 0 × Kategorie B, 7 × Kategorie C** (alle C bleiben aktiv). `geographie-gymnasium-10/replaces-de-by.json` steht auf `"status": "proposal-only"` und `"approved": null`. Dementsprechend enthält `geographie-gymnasium-10/cell.json` **weder `replaces` noch `retired_items`**. Für Thomas bleibt ausdrücklich zur Entscheidung markiert, ob die beiden älteren Nachbarstufen-Zellen (G8 Klasse 8 und G8 Klasse 9, da Geographie im G9 in Klasse 8/9 entfällt) gemeinsam in diese Klasse-10-Überführung gehören und welche der vorgeschlagenen Kategorie-A-Übernahmen freigegeben werden.
+On 2026-11-28 Thomas approved all five Category A transfers from the Grade 8, 9 and 10 legacy cells. All seven Category C cards stay active. The approval and the exact successors are recorded in [`replaces-de-by.json`](../geographie-gymnasium-10/replaces-de-by.json).

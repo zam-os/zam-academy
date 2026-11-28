@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-11-28",
+  "source": "Thomas, Codex Desktop chat for the ZAM 0.70.0 Academy release on 2026-11-28: “Ich erteile hiermit die Freigaben für die übrigen Pakete. Alle können integriert werden.” The approval covers the proposed history transfers in this package.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
-  "note": "Proposal only: cell.json declares neither replaces nor retired_items until Thomas explicitly approves the mapping.",
-  "neighbouring_grade_review": "Under the Bavarian G9 LehrplanPLUS and BayGSO Anlage 1, Geography is not taught in Grades 8 or 9 (only Grades 5, 7, 10, 11). The older de-by Grade 8 (tropics, trade winds, deserts, Sahel desertification) and Grade 9 (HDI, disparities, demography, megacities) cells map to G8 curricula whose core themes now sit in Grade 10 (LB 2, 3, 5, 6, 7). Thomas is asked whether both legacy cells should be formally included in this Grade 10 mapping.",
+  "note": "The five approved Category A transfers include both neighbouring legacy grade cells. The seven Category C cards stay active.",
+  "neighbouring_grade_review": "Under the Bavarian G9 LehrplanPLUS and BayGSO Anlage 1, Geography is not taught in Grades 8 or 9 (only Grades 5, 7, 10, 11). The older de-by Grade 8 (tropics, trade winds, deserts, Sahel desertification) and Grade 9 (HDI, disparities, demography, megacities) cells map to G8 curricula whose core themes now sit in Grade 10 (LB 2, 3, 5, 6, 7). Thomas approved the five proposed transfers, including two items from Grade 8 and one from Grade 9.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-8-geographie-tropen-passatzirkulation-wuesten-kvt.json",
@@ -34,7 +35,7 @@
       "de_by_cell": "de-by:gymnasium-8-geographie-tropen-passatzirkulation-wuesten",
       "de_by_id": "01K8G8P0000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo10-oekosysteme-check",
       "reason": "Same atomic retrieval on why tropical rainforest soils (Ferralsol) are nutrient-poor due to the short-circuited nutrient cycle in surface biomass."
     },
@@ -50,7 +51,7 @@
       "de_by_cell": "de-by:gymnasium-8-geographie-tropen-passatzirkulation-wuesten",
       "de_by_id": "01K8G8P0000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo10-desertifikation-check",
       "reason": "Same atomic retrieval defining desertification in the Sahel through human overexploitation and climate variability."
     },
@@ -66,7 +67,7 @@
       "de_by_cell": "de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte",
       "de_by_id": "01K8G9P0000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo10-indikatoren-check",
       "reason": "Same single retrieval asking for the three equal UNDP HDI dimensions (life expectancy, education, per-capita GNI)."
     },
@@ -98,7 +99,7 @@
       "de_by_cell": "de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente",
       "de_by_id": "01K8GAF0000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo10-verwundbarkeit-check",
       "reason": "Same atomic retrieval asking where the vast majority of nutrients in tropical rainforests are stored (living above-ground biomass and thin litter)."
     },
@@ -114,7 +115,7 @@
       "de_by_cell": "de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente",
       "de_by_id": "01K8GAF0000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo10-szenarien-check",
       "reason": "Same atomic retrieval defining a climate tipping element (large-scale Earth-system component crossing an irreversible threshold)."
     },
