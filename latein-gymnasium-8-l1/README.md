@@ -22,4 +22,4 @@ npm run package:zip  # Offline-Paket in release/
 
 ## Lehrplan- und Bestandsabgleich
 
-Alle 57 Kompetenzerwartungen des Fachlehrplans sind in [`coverage.json`](coverage.json) wortgetreu gegen das gesicherte HTML geprüft (`node scripts/check-curriculum.mjs`). Die Abgrenzung zu Klasse 7 und Klasse 9 sowie der Bestandsabgleich der älteren `de-by`-Zellen in [`replaces-de-by.json`](replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) sind in [`docs/latein-gymnasium-8-l1-coverage.md`](../docs/latein-gymnasium-8-l1-coverage.md) dokumentiert. Bis zur ausdrücklichen Freigabe durch Thomas bleibt `cell.json` ohne `replaces` und `retired_items`.
+The 57 curriculum objectives and the scope of the neighbouring grades are documented in the [coverage report](../docs/latein-gymnasium-8-l1-coverage.md). Cell version `2026.11.2` transfers the approved review history for the predicative gerundive. See the [migration record](replaces-de-by.json).

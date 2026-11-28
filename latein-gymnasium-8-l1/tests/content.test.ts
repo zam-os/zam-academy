@@ -259,11 +259,10 @@ describe("answer handling, progress and routes", () => {
 });
 
 describe("ZAM content and identifier contracts", () => {
-	it("pins identifiers and ships neither replaces nor retirements while proposal-only", () => {
+	it("pins identifiers and ships no undeclared retirements", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
 		expect(cell).not.toHaveProperty("retired_items");
 		for (const atom of cell.atoms) expect(atom).not.toHaveProperty("replaces");
-		for (const item of items) expect(item).not.toHaveProperty("replaces");
 		expect(
 			cell.atoms.map((a) => ({
 				id: a.id,

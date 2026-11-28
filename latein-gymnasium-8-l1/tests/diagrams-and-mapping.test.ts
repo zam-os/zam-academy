@@ -167,11 +167,11 @@ describe("interactive SVG models stay finite and accurate across all settings", 
 	});
 });
 
-describe("proposal-only legacy mapping contract", () => {
-	it("inventories all 4 grade-9 legacy items and ships no unapproved replaces", () => {
+describe("approved legacy mapping contract", () => {
+	it("inventories all four Grade 9 legacy items under the approved mapping", () => {
 		expect(mapping.schema).toBe(1);
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-11-28");
 		expect(mapping.source_commit).toMatch(/^[0-9a-f]{40}$/);
 
 		const legacyIds = legacy9.atoms.flatMap((a) =>
@@ -187,7 +187,7 @@ describe("proposal-only legacy mapping contract", () => {
 		);
 		for (const row of mapping.rows) {
 			if (row.category === "A") {
-				expect(row.action).toBe("propose-replace-after-approval");
+				expect(row.action).toBe("replace");
 				expect(
 					cellItemSlugs.filter((slug) => slug === row.academy_slug),
 				).toHaveLength(1);
@@ -202,7 +202,7 @@ describe("proposal-only legacy mapping contract", () => {
 		);
 		expect(
 			cell.atoms.flatMap((a) => a.practice_items).filter((i) => "replaces" in i),
-		).toHaveLength(0);
+		).toHaveLength(1);
 		expect(cell).not.toHaveProperty("retired_items");
 	});
 });
