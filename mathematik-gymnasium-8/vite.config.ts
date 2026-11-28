@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/mathematik-gymnasium-8/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5305,
+    port: 5306,
     open: false,
   },
   build: {

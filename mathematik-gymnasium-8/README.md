@@ -32,7 +32,7 @@ Zwei bestehende `de-by`-Zellen für Mathematik 8 Gymnasium enthalten zusammen 8 
 
 ```bash
 npm ci
-npm run dev        # http://localhost:5305/mathematik-gymnasium-8/
+npm run dev        # http://localhost:5306/mathematik-gymnasium-8/
 npx tsc --noEmit
 npm test
 npm run build      # eine Datei in dist/index.html
