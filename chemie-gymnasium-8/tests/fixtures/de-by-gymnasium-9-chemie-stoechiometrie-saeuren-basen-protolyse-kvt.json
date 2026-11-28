@@ -1,0 +1,1019 @@
+{
+  "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
+  "tile_id": "de-by:gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse",
+  "version": "2026.08.1",
+  "title": "Chemie 9: Stöchiometrie, Säure-Base-Theorie nach Brønsted und pH-Wert (Gymnasium 9 Bayern)",
+  "description": "Geerdetes KVT-Paket für Gymnasium Bayern Chemie 9 (NTG/SG/WSG): Quantitative Stöchiometrie (Stoffmenge n = m / M, Avogadro-Konstante N_A, molares Gasvolumen V_m = 22,4 l/mol, Stoffmengenkonzentration c = n / V), Säure-Base-Theorie nach Johannes Brønsted (Protonendonatoren, Protonenakzeptoren, konjugierte Säure-Base-Paare, Ampholyte), Autoprotolyse des Wassers, pH-Wert-Skala (pH = -lg[H3O+]) sowie Neutralisation und quantitative Säure-Base-Titration.",
+  "publisher": "ZAM Curriculum Working Group",
+  "published_at": "2026-08-16T07:15:00Z",
+  "sources": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/chemie",
+      "checked": "2026-08-16",
+      "label": "Gymnasium Chemie 9, Lernbereiche Quantitative Aspekte und Säure-Base-Reaktionen"
+    }
+  ],
+  "atoms": [
+    {
+      "id": "01K8G9E0000000000000000A01",
+      "atom_uri": "urn:zam:atom:01K8G9E0000000000000000A01",
+      "namespace": "gymnasium-chemie-stoechiometrie",
+      "slug": "stoechiometrie-stoffmenge-molare-masse-avogadro-konzentration",
+      "title": "Stöchiometrie: Stoffmenge n (Mol), Molare Masse M, Avogadro-Konstante N_A und Konzentration c",
+      "domain": "chemie/stoechiometrie",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "prerequisites": [],
+      "alignments": [
+        {
+          "target_uri": "http://www.wikidata.org/entity/Q1024",
+          "target_label": "Stoichiometry",
+          "alignment_type": "skos:broadMatch",
+          "provenance": "manual_curation_v1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "chemie",
+          "topic_code": "lb1",
+          "topic_title": "Quantitative Aspekte chemischer Reaktionen",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01K8G9E0000000000000000J01",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Wie viele Teilchen (Atome, Moleküle oder Formeleinheiten) enthält exakt "
+            },
+            {
+              "type": "math",
+              "tex": "1\\,\\text{mol}",
+              "speech": "1 Mol"
+            },
+            {
+              "type": "text",
+              "text": " eines Reinstoffes (Avogadro-Konstante "
+            },
+            {
+              "type": "math",
+              "tex": "N_A",
+              "speech": "N A"
+            },
+            {
+              "type": "text",
+              "text": ")?"
+            }
+          ],
+          "concept_segments": [
+            {
+              "type": "math",
+              "tex": "N_A \\approx 6{,}022 \\cdot 10^{23}",
+              "speech": "N A ungefähr 6,022 mal 10 hoch 23"
+            },
+            {
+              "type": "text",
+              "text": " Teilchen / mol"
+            }
+          ],
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              [
+                {
+                  "type": "math",
+                  "tex": "6{,}022 \\cdot 10^{23}",
+                  "speech": "6,022 mal 10 hoch 23"
+                },
+                {
+                  "type": "text",
+                  "text": " Teilchen / mol"
+                }
+              ],
+              [
+                {
+                  "type": "math",
+                  "tex": "6{,}022 \\cdot 10^{12}",
+                  "speech": "6,022 mal 10 hoch 12"
+                },
+                {
+                  "type": "text",
+                  "text": " Teilchen / mol"
+                }
+              ]
+            ],
+            "correct_index": 0
+          },
+          "materiality": "cosmetic"
+        },
+        {
+          "id": "01K8G9E0000000000000000J02",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Analysiere die Grundgleichungen der chemischen Stöchiometrie: 1. Stoffmenge "
+            },
+            {
+              "type": "math",
+              "tex": "n",
+              "speech": "n"
+            },
+            {
+              "type": "text",
+              "text": " & Molare Masse "
+            },
+            {
+              "type": "math",
+              "tex": "M",
+              "speech": "M"
+            },
+            {
+              "type": "text",
+              "text": ":   "
+            },
+            {
+              "type": "math",
+              "tex": "n = \\frac{m}{M} \\iff m = n \\cdot M",
+              "block": true,
+              "speech": "n gleich m durch M genau dann, wenn m gleich n mal M"
+            },
+            {
+              "type": "text",
+              "text": "   ("
+            },
+            {
+              "type": "math",
+              "tex": "n = \\text{Stoffmenge in mol}",
+              "speech": "n gleich Stoffmenge in Mol"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "math",
+              "tex": "m = \\text{Masse in g}",
+              "speech": "m gleich Masse in Gramm"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "math",
+              "tex": "M = \\text{molare Masse in } \\frac{\\text{g}}{\\text{mol}}",
+              "speech": "M gleich molare Masse in Gramm pro Mol"
+            },
+            {
+              "type": "text",
+              "text": ", aus PSE als Summe der relativen Atommassen), 2. Teilchenanzahl "
+            },
+            {
+              "type": "math",
+              "tex": "N",
+              "speech": "N"
+            },
+            {
+              "type": "text",
+              "text": " & Avogadro-Konstante "
+            },
+            {
+              "type": "math",
+              "tex": "N_A",
+              "speech": "N A"
+            },
+            {
+              "type": "text",
+              "text": ": "
+            },
+            {
+              "type": "math",
+              "tex": "N = n \\cdot N_A",
+              "speech": "N gleich n mal N A"
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "math",
+              "tex": "N_A \\approx 6{,}022 \\cdot 10^{23}\\,\\text{mol}^{-1}",
+              "speech": "N A ungefähr 6,022 mal 10 hoch 23 pro Mol"
+            },
+            {
+              "type": "text",
+              "text": "), 3. Molares Gasvolumen "
+            },
+            {
+              "type": "math",
+              "tex": "V_m",
+              "speech": "V m"
+            },
+            {
+              "type": "text",
+              "text": ": Bei Normbedingungen ("
+            },
+            {
+              "type": "math",
+              "tex": "T = 0^\\circ\\text{C}, p = 1013\\,\\text{hPa}",
+              "speech": "T gleich 0 Grad Celsius, p gleich 1013 Hektopascal"
+            },
+            {
+              "type": "text",
+              "text": ") nimmt "
+            },
+            {
+              "type": "math",
+              "tex": "1\\,\\text{mol}",
+              "speech": "1 Mol"
+            },
+            {
+              "type": "text",
+              "text": " jedes idealen Gases das Volumen "
+            },
+            {
+              "type": "math",
+              "tex": "V_m = 22{,}4\\,\\frac{\\text{l}}{\\text{mol}}",
+              "speech": "V m gleich 22,4 Liter pro Mol"
+            },
+            {
+              "type": "text",
+              "text": " ein ("
+            },
+            {
+              "type": "math",
+              "tex": "V = n \\cdot V_m",
+              "speech": "V gleich n mal V m"
+            },
+            {
+              "type": "text",
+              "text": "), 4. Stoffmengenkonzentration "
+            },
+            {
+              "type": "math",
+              "tex": "c",
+              "speech": "c"
+            },
+            {
+              "type": "text",
+              "text": ": "
+            },
+            {
+              "type": "math",
+              "tex": "c = \\frac{n}{V}",
+              "speech": "c gleich n durch V"
+            },
+            {
+              "type": "text",
+              "text": " (in "
+            },
+            {
+              "type": "math",
+              "tex": "\\frac{\\text{mol}}{\\text{l}}",
+              "speech": "Mol pro Liter"
+            },
+            {
+              "type": "text",
+              "text": "), 5. Berechne die Stoffmenge "
+            },
+            {
+              "type": "math",
+              "tex": "n",
+              "speech": "n"
+            },
+            {
+              "type": "text",
+              "text": " und die Anzahl der Moleküle "
+            },
+            {
+              "type": "math",
+              "tex": "N",
+              "speech": "N"
+            },
+            {
+              "type": "text",
+              "text": " in "
+            },
+            {
+              "type": "math",
+              "tex": "36\\,\\text{g}",
+              "speech": "36 Gramm"
+            },
+            {
+              "type": "text",
+              "text": " reinem Wasser "
+            },
+            {
+              "type": "math",
+              "tex": "H_2O",
+              "speech": "H zwei O"
+            },
+            {
+              "type": "text",
+              "text": " ("
+            },
+            {
+              "type": "math",
+              "tex": "M(H) = 1\\,\\frac{\\text{g}}{\\text{mol}}",
+              "speech": "M von H gleich 1 Gramm pro Mol"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "math",
+              "tex": "M(O) = 16\\,\\frac{\\text{g}}{\\text{mol}}",
+              "speech": "M von O gleich 16 Gramm pro Mol"
+            },
+            {
+              "type": "text",
+              "text": ")."
+            }
+          ],
+          "concept_segments": [
+            {
+              "type": "text",
+              "text": "Stöchiometrie: "
+            },
+            {
+              "type": "math",
+              "tex": "n = \\frac{m}{M}",
+              "speech": "n gleich m durch M"
+            },
+            {
+              "type": "text",
+              "text": "; "
+            },
+            {
+              "type": "math",
+              "tex": "N = n \\cdot N_A",
+              "speech": "N gleich n mal N A"
+            },
+            {
+              "type": "text",
+              "text": "; "
+            },
+            {
+              "type": "math",
+              "tex": "V_m = 22{,}4",
+              "speech": "V m gleich 22,4"
+            },
+            {
+              "type": "text",
+              "text": " l/mol bei STP; Konzentration "
+            },
+            {
+              "type": "math",
+              "tex": "c = \\frac{n}{V}",
+              "speech": "c gleich n durch V"
+            },
+            {
+              "type": "text",
+              "text": "; Rechnung: "
+            },
+            {
+              "type": "math",
+              "tex": "M(\\text{H}_2\\text{O}) = 2 \\cdot 1 + 16 = 18",
+              "speech": "M von H zwei O gleich 2 mal 1 plus 16 gleich 18"
+            },
+            {
+              "type": "text",
+              "text": " g/mol; "
+            },
+            {
+              "type": "math",
+              "tex": "n = \\frac{36\\,\\text{g}}{18\\,\\text{g/mol}} = 2",
+              "speech": "n gleich 36 Gramm durch 18 Gramm pro Mol gleich 2"
+            },
+            {
+              "type": "text",
+              "text": " mol; "
+            },
+            {
+              "type": "math",
+              "tex": "N = 2 \\cdot 6{,}022 \\cdot 10^{23} = 1{,}2044 \\cdot 10^{24}",
+              "speech": "N gleich 2 mal 6,022 mal 10 hoch 23 gleich 1,2044 mal 10 hoch 24"
+            },
+            {
+              "type": "text",
+              "text": " Moleküle."
+            }
+          ],
+          "sample_solution": [
+            {
+              "type": "text",
+              "text": "1. Grundgrößen und Gleichungen der chemischen Stöchiometrie: - 1. Stoffmenge "
+            },
+            {
+              "type": "math",
+              "tex": "n"
+            },
+            {
+              "type": "text",
+              "text": " (Einheit: Mol [mol]):   * Die Basiseinheit zur Zählung chemischer Teilchenportionen:     "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{n = \\frac{m}{M}} \\quad \\iff \\quad \\mathbf{m = n \\cdot M}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": "   * "
+            },
+            {
+              "type": "math",
+              "tex": "m"
+            },
+            {
+              "type": "text",
+              "text": ": Masse der Stoffportion in Gramm [g].   * "
+            },
+            {
+              "type": "math",
+              "tex": "M"
+            },
+            {
+              "type": "text",
+              "text": ": Molare Masse in "
+            },
+            {
+              "type": "math",
+              "tex": "\\frac{\\text{g}}{\\text{mol}}"
+            },
+            {
+              "type": "text",
+              "text": " (Zahlenwert entspricht exakt der relativen Molekülmasse "
+            },
+            {
+              "type": "math",
+              "tex": "u"
+            },
+            {
+              "type": "text",
+              "text": " aus dem PSE). - 2. Avogadro-Konstante "
+            },
+            {
+              "type": "math",
+              "tex": "N_A"
+            },
+            {
+              "type": "text",
+              "text": ":   * Die Anzahl der Atome in exakt 12 g des Kohlenstoffisotops "
+            },
+            {
+              "type": "math",
+              "tex": "^{12}\\text{C}"
+            },
+            {
+              "type": "text",
+              "text": ":     "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{N_A \\approx 6{,}022 \\cdot 10^{23}\\,\\text{mol}^{-1}} \\implies \\mathbf{N = n \\cdot N_A}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - 3. Molares Gasvolumen "
+            },
+            {
+              "type": "math",
+              "tex": "V_m"
+            },
+            {
+              "type": "text",
+              "text": " (Satz von Avogadro):   * Gleiche Volumina aller Gase enthalten bei gleichem Druck und gleicher Temperatur dieselbe Anzahl von Teilchen:     "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{V = n \\cdot V_m} \\quad (V_{m,\\text{Norm}} = 22{,}4\\,\\frac{\\text{l}}{\\text{mol}} \\text{ bei } 0^\\circ\\text{C}, 1013\\text{ hPa})",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - 4. Stoffmengenkonzentration "
+            },
+            {
+              "type": "math",
+              "tex": "c"
+            },
+            {
+              "type": "text",
+              "text": " einer Lösung:   "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{c = \\frac{n}{V} = \\frac{m}{M \\cdot V}} \\quad (\\text{Einheit: } 1\\,\\frac{\\text{mol}}{\\text{l}} = 1\\,\\text{M} \\text{ [molar]})",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " 2. Durchrechnung des Beispiels ("
+            },
+            {
+              "type": "math",
+              "tex": "m(\\text{H}_2\\text{O}) = 36\\,\\text{g}"
+            },
+            {
+              "type": "text",
+              "text": "): - Schritt 1: Molare Masse "
+            },
+            {
+              "type": "math",
+              "tex": "M(\\text{H}_2\\text{O})"
+            },
+            {
+              "type": "text",
+              "text": ":   "
+            },
+            {
+              "type": "math",
+              "tex": "M(\\text{H}_2\\text{O}) = 2 \\cdot M(\\text{H}) + 1 \\cdot M(\\text{O}) = 2 \\cdot 1{,}0\\,\\frac{\\text{g}}{\\text{mol}} + 16{,}0\\,\\frac{\\text{g}}{\\text{mol}} = \\mathbf{18{,}0\\,\\frac{\\text{g}}{\\text{mol}}}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - Schritt 2: Stoffmenge "
+            },
+            {
+              "type": "math",
+              "tex": "n"
+            },
+            {
+              "type": "text",
+              "text": ":   "
+            },
+            {
+              "type": "math",
+              "tex": "n(\\text{H}_2\\text{O}) = \\frac{m}{M} = \\frac{36\\,\\text{g}}{18\\,\\frac{\\text{g}}{\\text{mol}}} = \\mathbf{2{,}0\\,\\text{mol}}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - Schritt 3: Absolute Teilchenanzahl "
+            },
+            {
+              "type": "math",
+              "tex": "N"
+            },
+            {
+              "type": "text",
+              "text": ":   "
+            },
+            {
+              "type": "math",
+              "tex": "N = n \\cdot N_A = 2{,}0\\,\\text{mol} \\cdot 6{,}022 \\cdot 10^{23}\\,\\text{mol}^{-1} = \\mathbf{1{,}2044 \\cdot 10^{24}\\,\\text{Wassermoleküle}}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "materiality": "cosmetic"
+        }
+      ]
+    },
+    {
+      "id": "01K8G9E0000000000000000A02",
+      "atom_uri": "urn:zam:atom:01K8G9E0000000000000000A02",
+      "namespace": "gymnasium-chemie-saeuren",
+      "slug": "saeure-base-broensted-protolyse-ph-wert-neutralisation-titration",
+      "title": "Säure-Base-Reaktionen nach Brønsted, Autoprotolyse, pH-Wert und Neutralisationstitration",
+      "domain": "chemie/saeuren",
+      "reduction": "formal",
+      "typical_age_min": 14.5,
+      "prerequisites": [
+        {
+          "atom_id": "01K8G9E0000000000000000A01",
+          "type": "hard",
+          "rationale": "Titration und Konzentrationsberechnungen beruhen auf der Stöchiometrie."
+        }
+      ],
+      "alignments": [
+        {
+          "target_uri": "http://www.wikidata.org/entity/Q1024",
+          "target_label": "Brønsted-Lowry acid-base theory",
+          "alignment_type": "skos:broadMatch",
+          "provenance": "manual_curation_v1"
+        }
+      ],
+      "curricula": [
+        {
+          "provider": "lehrplanplus-bayern",
+          "school_type": "gymnasium",
+          "grade": 9,
+          "subject": "chemie",
+          "topic_code": "lb2",
+          "topic_title": "Säure-Base-Reaktionen und pH-Wert",
+          "exam_relevant": true
+        }
+      ],
+      "practice_items": [
+        {
+          "id": "01K8G9E0000000000000000J03",
+          "language": "de",
+          "tier": "tier1_fast",
+          "bloom_level": 1,
+          "question": "Wie ist eine Säure nach der modernen Säure-Base-Definition von Johannes Brønsted charakterisiert?",
+          "concept": "Als Protonendonator (Teilchen, das Protonen H+ abgeben kann; eine Base ist ein Protonenakzeptor)",
+          "fast_check": {
+            "type": "binary_choice",
+            "options": [
+              "Protonendonator (gibt H+ ab)",
+              "Elektronendonator"
+            ],
+            "correct_index": 0
+          }
+        },
+        {
+          "id": "01K8G9E0000000000000000J04",
+          "language": "de",
+          "tier": "tier2_synthesis",
+          "bloom_level": 2,
+          "question_segments": [
+            {
+              "type": "text",
+              "text": "Analysiere die Brønsted-Theorie, den pH-Wert und die Neutralisation: 1. Brønsted-Definition (Protolysereaktion):   * Säure: Protonendonator ("
+            },
+            {
+              "type": "math",
+              "tex": "HA \\rightarrow H^+ + A^-",
+              "speech": "H A reagiert zu H plus plus A minus"
+            },
+            {
+              "type": "text",
+              "text": ").   * Base: Protonenakzeptor ("
+            },
+            {
+              "type": "math",
+              "tex": "B + H^+ \\rightarrow HB^+",
+              "speech": "B plus H plus reagiert zu H B plus"
+            },
+            {
+              "type": "text",
+              "text": ").   * Konjugiertes (korrespondierendes) Säure-Base-Paar: Unterscheidet sich exakt um ein Proton "
+            },
+            {
+              "type": "math",
+              "tex": "H^+",
+              "speech": "H plus"
+            },
+            {
+              "type": "text",
+              "text": " (z. B. "
+            },
+            {
+              "type": "math",
+              "tex": "HCl / Cl^-",
+              "speech": "H C l, C l minus"
+            },
+            {
+              "type": "text",
+              "text": ", "
+            },
+            {
+              "type": "math",
+              "tex": "H_3O^+ / H_2O",
+              "speech": "H drei O plus, H zwei O"
+            },
+            {
+              "type": "text",
+              "text": ").   * Ampholyt (Amphotere Stoffe): Kann je nach Reaktionspartner sowohl als Säure als auch als Base reagieren (z. B. Wasser "
+            },
+            {
+              "type": "math",
+              "tex": "H_2O",
+              "speech": "H zwei O"
+            },
+            {
+              "type": "text",
+              "text": ", Hydrogencarbonat "
+            },
+            {
+              "type": "math",
+              "tex": "HCO_3^-",
+              "speech": "H C O drei minus"
+            },
+            {
+              "type": "text",
+              "text": "), 2. Autoprotolyse des Wassers & Ionenprodukt:   "
+            },
+            {
+              "type": "math",
+              "tex": "2\\,H_2O \\rightleftharpoons H_3O^+ + OH^- \\implies K_W = [H_3O^+] \\cdot [OH^-] = 10^{-14}\\,\\frac{\\text{mol}^2}{\\text{l}^2} \\text{ (bei } 25^\\circ\\text{C)}",
+              "block": true,
+              "speech": "2 H zwei O im Gleichgewicht mit H drei O plus plus O H minus, daraus folgt K W gleich Konzentration von H drei O plus mal Konzentration von O H minus gleich 10 hoch minus 14 Mol Quadrat pro Liter Quadrat, bei 25 Grad Celsius"
+            },
+            {
+              "type": "text",
+              "text": " 3. Der pH-Wert: "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{\\text{pH} = -\\lg[H_3O^+]}",
+              "speech": "pH gleich minus l g der Konzentration von H drei O plus"
+            },
+            {
+              "type": "text",
+              "text": " und "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pOH} = -\\lg[OH^-] \\implies \\mathbf{\\text{pH} + \\text{pOH} = 14}",
+              "speech": "pOH gleich minus l g der Konzentration von O H minus, daraus folgt pH plus pOH gleich 14"
+            },
+            {
+              "type": "text",
+              "text": " (Sauer: "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pH} < 7",
+              "speech": "pH kleiner als 7"
+            },
+            {
+              "type": "text",
+              "text": ", Neutral: "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pH} = 7",
+              "speech": "pH gleich 7"
+            },
+            {
+              "type": "text",
+              "text": ", Basisch: "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pH} > 7",
+              "speech": "pH größer als 7"
+            },
+            {
+              "type": "text",
+              "text": "), 4. Neutralisation & Titration: "
+            },
+            {
+              "type": "math",
+              "tex": "H_3O^+ + OH^- \\rightarrow 2\\,H_2O",
+              "speech": "H drei O plus plus O H minus reagiert zu 2 H zwei O"
+            },
+            {
+              "type": "text",
+              "text": ". Bei der Titration gilt am Äquivalenzpunkt: "
+            },
+            {
+              "type": "math",
+              "tex": "c_A \\cdot V_A = c_B \\cdot V_B",
+              "speech": "c A mal V A gleich c B mal V B"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "concept_segments": [
+            {
+              "type": "text",
+              "text": "Brønsted: Säure = Protonendonator, Base = Protonenakzeptor; Ampholyte (z. B. "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{H}_2\\text{O}",
+              "speech": "H zwei O"
+            },
+            {
+              "type": "text",
+              "text": "); Autoprotolyse "
+            },
+            {
+              "type": "math",
+              "tex": "K_w = [\\text{H}_3\\text{O}^+] \\cdot [\\text{OH}^-] = 10^{-14}",
+              "speech": "K w gleich Konzentration von H drei O plus mal Konzentration von O H minus gleich 10 hoch minus 14"
+            },
+            {
+              "type": "text",
+              "text": "; "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pH} = -\\lg[\\text{H}_3\\text{O}^+]",
+              "speech": "pH gleich minus l g der Konzentration von H drei O plus"
+            },
+            {
+              "type": "text",
+              "text": "; "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{pH} + \\text{pOH} = 14",
+              "speech": "pH plus pOH gleich 14"
+            },
+            {
+              "type": "text",
+              "text": "; Neutralisation "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{H}_3\\text{O}^+ + \\text{OH}^- \\rightarrow 2\\,\\text{H}_2\\text{O}",
+              "speech": "H drei O plus plus O H minus reagiert zu 2 H zwei O"
+            },
+            {
+              "type": "text",
+              "text": "; Titration "
+            },
+            {
+              "type": "math",
+              "tex": "c_A \\cdot V_A = c_B \\cdot V_B",
+              "speech": "c A mal V A gleich c B mal V B"
+            },
+            {
+              "type": "text",
+              "text": "."
+            }
+          ],
+          "sample_solution": [
+            {
+              "type": "text",
+              "text": "1. Die Säure-Base-Theorie nach Johannes Nicolaus Brønsted (1923): - Protolysereaktion: Eine chemische Reaktion mit Übertragung von Wasserstoffkernen (Protonen "
+            },
+            {
+              "type": "math",
+              "tex": "H^+"
+            },
+            {
+              "type": "text",
+              "text": "):   * Säure (Protonendonator): Teilchen, das ein "
+            },
+            {
+              "type": "math",
+              "tex": "H^+"
+            },
+            {
+              "type": "text",
+              "text": " abgeben kann.   * Base (Protonenakzeptor): Teilchen mit mindestens einem freien Elektronenpaar, das ein "
+            },
+            {
+              "type": "math",
+              "tex": "H^+"
+            },
+            {
+              "type": "text",
+              "text": " aufnehmen kann. - Korrespondierende (konjugierte) Säure-Base-Paare:   * Jede Säure wird nach Protonenabgabe zu ihrer korrespondierenden Base:     "
+            },
+            {
+              "type": "math",
+              "tex": "\\underbrace{\\text{HCl}}_{\\text{Säure 1}} + \\underbrace{\\text{H}_2\\text{O}}_{\\text{Base 2}} \\rightleftharpoons \\underbrace{\\text{H}_3\\text{O}^+}_{\\text{Säure 2}} + \\underbrace{\\text{Cl}^-}_{\\text{Base 1}}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - Ampholyte (amphotere Verbindungen):   * Teilchen, die je nach Reaktionspartner als Säure oder Base wirken können (z. B. Wasser: Gegenüber "
+            },
+            {
+              "type": "math",
+              "tex": "HCl"
+            },
+            {
+              "type": "text",
+              "text": " wirkt es als Base, gegenüber Ammoniak "
+            },
+            {
+              "type": "math",
+              "tex": "NH_3"
+            },
+            {
+              "type": "text",
+              "text": " als Säure). 2. Autoprotolyse des Wassers und das Ionenprodukt "
+            },
+            {
+              "type": "math",
+              "tex": "K_W"
+            },
+            {
+              "type": "text",
+              "text": ": - Auch reinstes Wasser leitet elektrischen Strom in winzigem Maße durch Eigendissoziation:   "
+            },
+            {
+              "type": "math",
+              "tex": "2\\,\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^-",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - Ionenprodukt des Wassers (bei "
+            },
+            {
+              "type": "math",
+              "tex": "25^\\circ\\text{C}"
+            },
+            {
+              "type": "text",
+              "text": "):   "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{K_W = [\\text{H}_3\\text{O}^+] \\cdot [\\text{OH}^-] = 10^{-14}\\,\\frac{\\text{mol}^2}{\\text{l}^2}}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": "   * In reinem Wasser gilt: "
+            },
+            {
+              "type": "math",
+              "tex": "[\\text{H}_3\\text{O}^+] = [\\text{OH}^-] = 10^{-7}\\,\\frac{\\text{mol}}{\\text{l}}"
+            },
+            {
+              "type": "text",
+              "text": ". 3. Der pH-Wert (potentia Hydrogenii): - Der negative dekadische Logarithmus der Oxoniumionen-Konzentration "
+            },
+            {
+              "type": "math",
+              "tex": "[\\text{H}_3\\text{O}^+]"
+            },
+            {
+              "type": "text",
+              "text": ":   "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{\\text{pH} = -\\lg[\\text{H}_3\\text{O}^+]} \\quad \\text{und} \\quad \\mathbf{\\text{pOH} = -\\lg[\\text{OH}^-]}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": "   "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{\\text{pH} + \\text{pOH} = 14}",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": "   * Sauer: "
+            },
+            {
+              "type": "math",
+              "tex": "[\\text{H}_3\\text{O}^+] > 10^{-7}\\,\\frac{\\text{mol}}{\\text{l}} \\implies \\mathbf{\\text{pH} < 7}"
+            },
+            {
+              "type": "text",
+              "text": ".   * Neutral: "
+            },
+            {
+              "type": "math",
+              "tex": "[\\text{H}_3\\text{O}^+] = 10^{-7}\\,\\frac{\\text{mol}}{\\text{l}} \\implies \\mathbf{\\text{pH} = 7}"
+            },
+            {
+              "type": "text",
+              "text": ".   * Alkalisch / Basisch: "
+            },
+            {
+              "type": "math",
+              "tex": "[\\text{H}_3\\text{O}^+] < 10^{-7}\\,\\frac{\\text{mol}}{\\text{l}} \\implies \\mathbf{\\text{pH} > 7}"
+            },
+            {
+              "type": "text",
+              "text": ". 4. Neutralisation und Säure-Base-Titration: - Reaktionsgleichung der Neutralisation:   "
+            },
+            {
+              "type": "math",
+              "tex": "\\text{H}_3\\text{O}^+ + \\text{OH}^- \\rightarrow 2\\,\\text{H}_2\\text{O} \\quad (\\Delta H < 0, \\text{ stark exotherm})",
+              "block": true
+            },
+            {
+              "type": "text",
+              "text": " - Quantitative Titration am Äquivalenzpunkt (Farbumschlag des Indikators):   * Es gilt: "
+            },
+            {
+              "type": "math",
+              "tex": "\\mathbf{n(\\text{Säure}) = n(\\text{Base})} \\implies \\mathbf{c_{\\text{Säure}} \\cdot V_{\\text{Säure}} = c_{\\text{Base}} \\cdot V_{\\text{Base}}}"
+            },
+            {
+              "type": "text",
+              "text": ".   * Ermöglicht die hochpräzise Bestimmung unbekannter Säure- oder Basenkonzentrationen im Schullabor."
+            }
+          ],
+          "materiality": "cosmetic"
+        }
+      ]
+    }
+  ]
+}
