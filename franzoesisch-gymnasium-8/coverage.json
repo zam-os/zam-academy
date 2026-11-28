@@ -1,0 +1,669 @@
+{
+	"curriculum": [
+		"https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/franzoesisch/1fs"
+	],
+	"checked": "2026-11-28",
+	"curricula": [
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/franzoesisch/1fs",
+			"file": "tests/fixtures/lehrplanplus-f8-1.html",
+			"curriculum_sha256": "916bbab75874765cdac6f09a276ff58e2d2c8bcf1d95b04c2f856f0daf70b143"
+		}
+	],
+	"neighbours": [
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/franzoesisch/1-fremdsprache",
+			"file": "tests/fixtures/lehrplanplus-f7-1.html",
+			"grade": 7,
+			"sha256": "9689507d6375a3a02ac657a57733006bfeae0f6f56f7170b1e60b4b7e9871b13"
+		},
+		{
+			"track": "F1",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/1-fremdsprache",
+			"file": "tests/fixtures/lehrplanplus-f9-1.html",
+			"grade": 9,
+			"sha256": "636932fbe44a631f3b627bf1d4be472247b884c437585d55ad59607fbee6eed6"
+		}
+	],
+	"rows": [
+		{
+			"id": "F1-01",
+			"track": "F1",
+			"lb": "F8 1.1 · Hör- und Hörsehverstehen",
+			"competence": "verstehen sehr klar gegliederte und realistische Bedingungen (z. B. Hintergrundgeräusche) widerspiegelnde Hör-und Hörsehtexte mit begrenzt unbekanntem Wortschatz global und/oder im Detail, wenn sie ziemlich deutlich sowie in weitgehend natürlichem Tempo gesprochen werden, z. B. Gespräche über Reisen, faits divers, Podcasts, Filmausschnitte, Werbefilme.",
+			"lessons": [
+				"f8-1-voyage",
+				"f8-1-podcast",
+				"f8-1-sons"
+			],
+			"status": "supported",
+			"evidence": "Original scripts for a travel dialogue/announcement, a youth podcast and pronunciation exemplars train gist and detail; an installed voice or a partner reads them. Natural recordings with background noise, film clips and commercials stay in class."
+		},
+		{
+			"id": "F1-02",
+			"track": "F1",
+			"lb": "F8 1.1 · Leseverstehen",
+			"competence": "verstehen relativ einfache, ggf. didaktisierte Texte, die sehr klar aufgebaut sind sowie nur wenig unbekanntes Sprachmaterial enthalten, und entnehmen Informationen zu altersgemäßen Themen, z. B. Schüleraustausch.",
+			"lessons": [
+				"f8-1-echange",
+				"f8-1-recit",
+				"f8-1-grand-est",
+				"f8-1-marseille-lille",
+				"f8-1-quebec"
+			],
+			"status": "implemented",
+			"evidence": "Guided reading texts on school exchanges, a narrative, Strasbourg/Grand Est, Marseille/Lille and Québec train global and detail comprehension."
+		},
+		{
+			"id": "F1-03",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprechen",
+			"competence": "beschreiben Gegenstände, Orte, Personen und Vorgänge des Alltags und äußern sich etwas differenzierter zu Vergangenem.",
+			"lessons": [
+				"f8-1-mode",
+				"f8-1-chateau",
+				"f8-1-plus-vite",
+				"f8-1-pronominaux-passe"
+			],
+			"status": "supported",
+			"evidence": "Speaking tasks and models guide descriptions of clothes, medieval castles, speed comparisons and past routines; real oral interaction remains classroom practice."
+		},
+		{
+			"id": "F1-04",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprechen",
+			"competence": "äußern sich in kurzen Vorträgen zu alltäglichen Ereignissen und vertrauten Themen mithilfe von Notizen und ggf. unter Verwendung von digitalen Präsentationsformen.",
+			"lessons": [
+				"f8-1-expose"
+			],
+			"status": "supported",
+			"evidence": "A three-step presentation outline and note-based speaking prompt prepare short talks; delivering the talk with slides and audience feedback happens in class."
+		},
+		{
+			"id": "F1-05",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprechen",
+			"competence": "stellen Fragen und geben in zusammenhängenden Sätzen Antworten zur eigenen Person und zu ihrem unmittelbaren Lebensumfeld.",
+			"lessons": [
+				"f8-1-inversion",
+				"f8-1-lequel",
+				"f8-1-conflits",
+				"f8-1-invitation",
+				"f8-1-musique-medias"
+			],
+			"status": "supported",
+			"evidence": "Inversion questions, lequel, conflict resolution and connected responses are practised through structured prompts; live conversation requires a partner."
+		},
+		{
+			"id": "F1-06",
+			"track": "F1",
+			"lb": "F8 1.1 · Schreiben",
+			"competence": "verfassen etwas längere, orthographisch weitgehend korrekte Texte (z. B. Artikel für die Schülerzeitung) zu altersgemäßen Themen.",
+			"lessons": [
+				"f8-1-actualite",
+				"f8-1-emment",
+				"f8-1-sons"
+			],
+			"status": "implemented",
+			"evidence": "Newspaper-style articles, -emment/-amment/-ément spelling and sound-spelling exercises train longer, orthographically accurate writing."
+		},
+		{
+			"id": "F1-07",
+			"track": "F1",
+			"lb": "F8 1.1 · Schreiben",
+			"competence": "schreiben Texte zu jugendrelevanten Themen und erzählen Geschichten in der Vergangenheit unter Einsatz textstrukturierender Elemente.",
+			"lessons": [
+				"f8-1-recit",
+				"f8-1-avant-apres",
+				"f8-1-personne-rien"
+			],
+			"status": "implemented",
+			"evidence": "Past-tense narration workshops and writing tasks practise story structure with plus-que-parfait, passé composé, imparfait and text connectors."
+		},
+		{
+			"id": "F1-08",
+			"track": "F1",
+			"lb": "F8 1.1 · Schreiben",
+			"competence": "achten beim Erstellen ihrer Texte auf klare Gedankenführung sowie der jeweiligen Textart und Kommunikationssituation angemessene Gestaltungskriterien.",
+			"lessons": [
+				"f8-1-chat-rap",
+				"f8-1-actualite"
+			],
+			"status": "implemented",
+			"evidence": "Chat posts, rap verses and school-newspaper articles enforce text-type layout, register and clear progression of ideas."
+		},
+		{
+			"id": "F1-09",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprachmittlung",
+			"competence": "dolmetschen etwas längere, einfache Gespräche bzw. geben deren Inhalte zusammenfassend wieder, z. B. im Rahmen internationaler Austauschbegegnungen.",
+			"lessons": [
+				"f8-1-echange"
+			],
+			"status": "supported",
+			"evidence": "Two-way exchange mediation tasks prepare summarising and interpreting conversations; real-time interpreting happens with partners."
+		},
+		{
+			"id": "F1-10",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprachmittlung",
+			"competence": "übertragen, hauptsächlich vom Deutschen ins Französische, mündlich bzw. schriftlich sinngemäß sowie situations- und adressatengerecht auch etwas längere Textpassagen (z. B. einfache Artikel aus Jugendzeitschriften und Beiträge in Internetforen), wenn diese sich auf vertraute Sachverhalte und altersgemäße Themen beziehen, z. B. Freizeitangebote einer Region, ein Programm für einen Urlaub in einer anderen Stadt.",
+			"lessons": [
+				"f8-1-programme"
+			],
+			"status": "implemented",
+			"evidence": "German-to-French mediation of a regional holiday and leisure programme trains meaning-based, addressee-appropriate transfer."
+		},
+		{
+			"id": "F1-11",
+			"track": "F1",
+			"lb": "F8 1.1 · Sprachmittlung",
+			"competence": "kompensieren ggf. sprachliche Defizite, z. B. durch Umschreibungen sowie gängige Synonyme und Antonyme.",
+			"lessons": [
+				"f8-1-paraphrase"
+			],
+			"status": "supported",
+			"evidence": "Paraphrase patterns, relative clauses, synonyms and antonyms train compensation strategies; spontaneous oral repair happens in conversation."
+		},
+		{
+			"id": "F1-12",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "beherrschen im Rahmen der erarbeiteten altersgemäßen Situationen und Themen einen zunehmend umfangreicheren Wortschatz im Zusammenhang mit konkreten Alltagsbedürfnissen, routinemäßigen Angelegenheiten und vertrauten Situationen und wenden ihn meist situations- und adressatengerecht an.",
+			"lessons": [
+				"f8-1-voyage",
+				"f8-1-conflits",
+				"f8-1-grand-est",
+				"f8-1-sport-fetes"
+			],
+			"status": "supported",
+			"evidence": "Core everyday, travel, conflict, regional and sports vocabulary is drilled in context; maintaining the full year-8 repertoire stays outside the app."
+		},
+		{
+			"id": "F1-13",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "wenden einen an ihren Interessen orientierten individuellen Wortschatz (z. B. Jugend, Mode, Schule) an.",
+			"lessons": [
+				"f8-1-mode",
+				"f8-1-musique-medias"
+			],
+			"status": "supported",
+			"evidence": "Learners add personal choices around style, fashion, school and music to structured prompts; individual word lists are maintained independently."
+		},
+		{
+			"id": "F1-14",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "verwenden geläufige Umschreibungen (z. B. Relativsätze) sowie Synonyme und Antonyme.",
+			"lessons": [
+				"f8-1-paraphrase"
+			],
+			"status": "implemented",
+			"evidence": "Explicit exercises contrast relative-clause paraphrases, synonyms and antonyms in context."
+		},
+		{
+			"id": "F1-15",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "verstehen Arbeitsanweisungen und beherrschen die Begriffe des Lernbereiches Grammatik.",
+			"lessons": [
+				"f8-1-outils",
+				"f8-1-inversion",
+				"f8-1-plus-que-parfait"
+			],
+			"status": "implemented",
+			"evidence": "French task rubrics and explicit grammar terminology (inversion, plus-que-parfait, participe passé, adverbe) are used and tested."
+		},
+		{
+			"id": "F1-16",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "formulieren zeitliche Bezüge verbal (venir de faire qc / être en train de faire qc).",
+			"lessons": [
+				"f8-1-venir-de"
+			],
+			"status": "implemented",
+			"evidence": "Timeline explorer and tasks contrast venir de faire qc and être en train de faire qc against aller + infinitive."
+		},
+		{
+			"id": "F1-17",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "geben Zahlen und Mengen etwas differenzierter an, auch in Form von einfachen Brüchen (un/e demi/e, un tiers, un quart, fractions en -ième).",
+			"lessons": [
+				"f8-1-statistiques"
+			],
+			"status": "implemented",
+			"evidence": "Pie chart explorer and exercises teach un/e demi/e, un tiers, un quart and fractions in -ième."
+		},
+		{
+			"id": "F1-18",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "verfügen über erste Einsichten in die Wortbildung (préfixes, suffixes, noms composés).",
+			"lessons": [
+				"f8-1-mots"
+			],
+			"status": "implemented",
+			"evidence": "Word-building tiles and tasks systematically analyse prefixes, suffixes and compound nouns."
+		},
+		{
+			"id": "F1-19",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "nutzen den erforderlichen Funktionswortschatz, um diskontinuierliche Texte (z. B. Schaubilder, Statistiken) zu beschreiben.",
+			"lessons": [
+				"f8-1-statistiques"
+			],
+			"status": "implemented",
+			"evidence": "Proportional pie-chart readings and writing tasks train functional vocabulary for charts and survey statistics."
+		},
+		{
+			"id": "F1-20",
+			"track": "F1",
+			"lb": "F8 1.2 · Wortschatz",
+			"competence": "erschließen Sprachmaterial aus dem situativen Kontext sowie aufgrund ihres Weltwissens und ihrer Vorkenntnisse aus anderen Sprachen, sofern der Umfang des neuen Wortmaterials begrenzt ist.",
+			"lessons": [
+				"f8-1-mots",
+				"f8-1-quebecois"
+			],
+			"status": "implemented",
+			"evidence": "Word families and Québec lexical items train inferring meaning from context, world knowledge and other languages."
+		},
+		{
+			"id": "F1-21",
+			"track": "F1",
+			"lb": "F8 1.2 · Grammatik",
+			"competence": "beschreiben Personen, Gegenstände, Orte und Sachverhalte etwas differenzierter und setzen sie zueinander in Beziehung: prépositions + noms de pays les adverbes en « -ment » et les adverbes fréquents en « -emment », « -amment », « -ément » + comparatif/superlatif emplois fréquents des adverbes « personne ne », « rien ne », « ne ... rien », « ne ... personne » mise en relief",
+			"lessons": [
+				"f8-1-pays",
+				"f8-1-adverbes",
+				"f8-1-emment",
+				"f8-1-plus-vite",
+				"f8-1-emplois-adverbes",
+				"f8-1-personne-rien",
+				"f8-1-mise-en-relief"
+			],
+			"status": "implemented",
+			"evidence": "Seven dedicated grammar lessons cover country prepositions, adverbs and comparison, adverb usage, personne ne/rien ne and mise en relief."
+		},
+		{
+			"id": "F1-22",
+			"track": "F1",
+			"lb": "F8 1.2 · Grammatik",
+			"competence": "treten mit anderen Menschen in Beziehung, stellen Fragen und beantworten diese: interrogation par inversion avec pronom sujet pronom interrogatif « lequel »",
+			"lessons": [
+				"f8-1-inversion",
+				"f8-1-lequel"
+			],
+			"status": "implemented",
+			"evidence": "Dedicated tile workshops and drills cover pronominal inversion (with -t-) and all four forms of lequel."
+		},
+		{
+			"id": "F1-23",
+			"track": "F1",
+			"lb": "F8 1.2 · Grammatik",
+			"competence": "stellen zeitliche und logische Bezüge zwischen Handlungen her, erkennen sie und drücken sie aus: plus-que-parfait + révision des temps du passé verbes pronominaux (temps du passé) réceptif : accord du participe passé avec avoir verbes irréguliers : « courir », « croire », « mourir », « rire »",
+			"lessons": [
+				"f8-1-plus-que-parfait",
+				"f8-1-avant-apres",
+				"f8-1-pronominaux-passe",
+				"f8-1-accord-avoir",
+				"f8-1-courir-rire",
+				"f8-1-croire-mourir"
+			],
+			"status": "implemented",
+			"evidence": "Six dedicated grammar lessons cover plus-que-parfait, past-tense revision, past reflexives, receptive avoir agreement and courir, croire, mourir, rire."
+		},
+		{
+			"id": "F1-24",
+			"track": "F1",
+			"lb": "F8 1.2 · Aussprache und Intonation",
+			"competence": "nutzen ihre Kenntnisse über regelmäßige und einige abweichende Graphem-Phonem-Beziehungen (z. B. suspense, solennel, unterschiedliche Aussprache des Wortauslauts bei but), um gängige unbekannte Wörter korrekt auszusprechen.",
+			"lessons": [
+				"f8-1-sons"
+			],
+			"status": "supported",
+			"evidence": "Local playback and IPA comparisons contrast suspense, solennel and final consonants in but; teacher feedback on pronunciation remains required."
+		},
+		{
+			"id": "F1-25",
+			"track": "F1",
+			"lb": "F8 1.2 · Aussprache und Intonation",
+			"competence": "verfügen über eine gut verständliche, im Allgemeinen korrekte Aussprache und Intonation, sprechen Sinneinheiten flüssig und betonen fast immer korrekt.",
+			"lessons": [
+				"f8-1-sons",
+				"f8-1-expose"
+			],
+			"status": "supported",
+			"evidence": "Phrasing and intonation guidelines support longer spoken turns; fluent oral delivery is assessed by partners and teachers."
+		},
+		{
+			"id": "F1-26",
+			"track": "F1",
+			"lb": "F8 1.2 · Aussprache und Intonation",
+			"competence": "nutzen ihre Kenntnisse der internationalen Lautschrift sowie Hörbeispiele, um auch unbekannte Wörter korrekt auszusprechen.",
+			"lessons": [
+				"f8-1-sons",
+				"f8-1-outils"
+			],
+			"status": "supported",
+			"evidence": "IPA notation and dictionary entries model decoding unknown words; natural audio exemplars supplement the app."
+		},
+		{
+			"id": "F1-27",
+			"track": "F1",
+			"lb": "F8 2 · Interkulturelle Kompetenzen",
+			"competence": "nutzen ihre Kenntnisse über französische Großstädte, um sich der Vielfalt des Lebens in städtischen Ballungsräumen (u. a. immigration, intégration) bewusst zu werden.",
+			"lessons": [
+				"f8-1-marseille-lille"
+			],
+			"status": "implemented",
+			"evidence": "Schematic map and texts explore urban diversity, immigration and integration in Marseille and Lille."
+		},
+		{
+			"id": "F1-28",
+			"track": "F1",
+			"lb": "F8 2 · Interkulturelle Kompetenzen",
+			"competence": "nutzen ihre Kenntnisse über französische Regionen und die bayerische Partnerprovinz Québec, um soziale, politische und kulturelle Gegebenheiten in verschiedenen Lebensbereichen zu vergleichen.",
+			"lessons": [
+				"f8-1-grand-est",
+				"f8-1-quebec"
+			],
+			"status": "implemented",
+			"evidence": "Maps and verified sources compare Strasbourg/Grand Est and partner province Québec with Bavaria and Germany."
+		},
+		{
+			"id": "F1-29",
+			"track": "F1",
+			"lb": "F8 2 · Interkulturelle Kompetenzen",
+			"competence": "ordnen auf der Grundlage ihres Wissens über kulturspezifische Verhaltensweisen im Alltag neue Erfahrungen richtig ein, begegnen in privaten oder schulischen Kontakten, auch virtuell, frankophonen Gesprächspartnerinnen und -partnern offen, nehmen interkulturelle Unterschiede bewusst wahr, gehen damit verständnisvoll um und vermeiden so Missverständnisse, z. B. Ankunftszeit bei Einladungen.",
+			"lessons": [
+				"f8-1-invitation",
+				"f8-1-quebecois"
+			],
+			"status": "supported",
+			"evidence": "Timeline and cultural dialogues prepare arrival etiquette and Québec everyday usage; real intercultural encounters happen outside the app."
+		},
+		{
+			"id": "F1-30",
+			"track": "F1",
+			"lb": "F8 2 · Interkulturelle Kompetenzen",
+			"competence": "zeigen in Austauschsituationen (ggf. im Rollenspiel) Verständnis, Empathie und Toleranz gegenüber frankophonen Jugendlichen und Erwachsenen.",
+			"lessons": [
+				"f8-1-echange",
+				"f8-1-conflits"
+			],
+			"status": "supported",
+			"evidence": "Exchange mediation and conflict dialogues model empathy and tolerance; real role-play stays in class."
+		},
+		{
+			"id": "F1-31",
+			"track": "F1",
+			"lb": "F8 2 · Interkulturelle Kompetenzen",
+			"competence": "nehmen bei der Verwendung von Jugendjargon und Umgangssprache Rücksicht auf die Gesprächssituation.",
+			"lessons": [
+				"f8-1-registre"
+			],
+			"status": "supported",
+			"evidence": "Interactive register scale contrasts familier, standard and polite usage; judgement in live speech remains learner practice."
+		},
+		{
+			"id": "F1-32",
+			"track": "F1",
+			"lb": "F8 3 · Text- und Medienkompetenzen",
+			"competence": "nutzen zur Erschließung von Texten sprachliche und außersprachliche Entschlüsselungshilfen, z. B. einfache Wortbildungsregeln, Bilder, Diagramme und unter Anleitung das zweisprachige Wörterbuch.",
+			"lessons": [
+				"f8-1-mots",
+				"f8-1-statistiques",
+				"f8-1-outils"
+			],
+			"status": "implemented",
+			"evidence": "Worked explorations use word-formation cues, charts and dictionary entries to unlock texts."
+		},
+		{
+			"id": "F1-33",
+			"track": "F1",
+			"lb": "F8 3 · Text- und Medienkompetenzen",
+			"competence": "erfassen die innere Struktur von Texten und beantworten Fragen zum Inhalt etwas ausführlicher.",
+			"lessons": [
+				"f8-1-recit",
+				"f8-1-echange"
+			],
+			"status": "implemented",
+			"evidence": "Reading tasks analyse text structure and require detailed answers on content."
+		},
+		{
+			"id": "F1-34",
+			"track": "F1",
+			"lb": "F8 3 · Text- und Medienkompetenzen",
+			"competence": "erfassen in fiktionalen Texten Charaktere und beschreiben explizite Beziehungen zwischen den Protagonisten.",
+			"lessons": [
+				"f8-1-recit"
+			],
+			"status": "implemented",
+			"evidence": "Interactive character-relationship diagram and exercises explicitly trace protagonist relations in fictional narrative."
+		},
+		{
+			"id": "F1-35",
+			"track": "F1",
+			"lb": "F8 3 · Text- und Medienkompetenzen",
+			"competence": "arbeiten Texte unter bestimmten Vorgaben aus (z. B. Raps, Fortführung von Erzählungen, Beiträge zu Internetchats, kurze Hördokumente oder Videosequenzen) und setzen dabei ein begrenztes Repertoire an gestalterischen Mitteln ein (z. B. Fotos, Bilder), wobei sie korrektes Verhalten im Umgang mit diversen Medien (u. a. Netiquette, Datenschutz) beachten.",
+			"lessons": [
+				"f8-1-chat-rap",
+				"f8-1-recit",
+				"f8-1-expose"
+			],
+			"status": "supported",
+			"evidence": "Structured writing tasks cover rap verses, story continuations, chat posts with netiquette and presentation outlines; multimedia clips happen outside the app."
+		},
+		{
+			"id": "F1-36",
+			"track": "F1",
+			"lb": "F8 3 · Text- und Medienkompetenzen",
+			"competence": "stellen im Rollenspiel vertraute Kommunikationssituationen, ggf. in Anlehnung an Textvorlagen, nach.",
+			"lessons": [
+				"f8-1-conflits",
+				"f8-1-invitation"
+			],
+			"status": "supported",
+			"evidence": "Dialogue prompts prepare role-plays on conflicts and invitations; acting them out requires human partners."
+		},
+		{
+			"id": "F1-37",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "wenden ein differenziertes Inventar verschiedener Sprachlerntechniken und insbesondere Verfahren der Wortschatzarbeit selbständig an, z. B. Erarbeiten und Wiederholen von Wortschatz und Grammatik auch mit lehrbuchunabhängigem Material, Strukturierung in Wortfelder und Wortfamilien.",
+			"lessons": [
+				"f8-1-mots",
+				"f8-1-mode"
+			],
+			"status": "supported",
+			"evidence": "Word fields and word-family trees model vocabulary organisation; sustained independent study stays with the learner."
+		},
+		{
+			"id": "F1-38",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "setzen individuelle Strategien im eigenen Lernprozess gezielt zum Erkennen und Evaluieren von Stärken sowie Schwächen ein, z. B. Reflexion und selbständige Dokumentation von Lernfortschritten und Schwächen (Portfolio), Fehlervermeidungs- und Selbstkorrekturstrategien mithilfe von fiches d'écriture und Fehlerprotokollen.",
+			"lessons": [
+				"f8-1-outils"
+			],
+			"status": "supported",
+			"evidence": "Portfolio, fiches d'écriture and error-log checklists model self-evaluation; learners keep their own logs across tasks."
+		},
+		{
+			"id": "F1-39",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "nutzen Hilfsmittel zum Nachschlagen, Lernen und Wiederholen (z. B. zusammenfassende Grammatiken, zweisprachige Wörterbücher, auch digitale Medien wie Online-Wörterbücher oder Internet-Enzyklopädien) und gehen mit den verschiedenen Medien bereits recht bewusst um.",
+			"lessons": [
+				"f8-1-outils"
+			],
+			"status": "supported",
+			"evidence": "Bilingual dictionary entries and grammar lookup guides are practised; learners consult external reference media themselves."
+		},
+		{
+			"id": "F1-40",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "nutzen bei der Erstellung von französischen Texten in digitaler Form Möglichkeiten der Rechtschreib- und Grammatikprüfung mithilfe von Textverarbeitungsprogrammen.",
+			"lessons": [
+				"f8-1-outils"
+			],
+			"status": "supported",
+			"evidence": "Checklist tasks explain using digital spelling and grammar checkers consciously; word-processor editing happens outside the app."
+		},
+		{
+			"id": "F1-41",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "erschließen sprachliche Zusammenhänge und Gesetzmäßigkeiten recht selbständig, verschaffen sich auf der Grundlage der Erstsprache, des Englischen und ggf. weiterer Fremdsprachen einen Einblick in den Systemcharakter von Sprache (z. B. Adverbbildung, Plusquamperfekt / plus-que-parfait / past perfect, Inversionsfrage) und nutzen diesen für das Erlernen des Französischen.",
+			"lessons": [
+				"f8-1-adverbes",
+				"f8-1-plus-que-parfait",
+				"f8-1-inversion",
+				"f8-1-valences"
+			],
+			"status": "implemented",
+			"evidence": "Cross-linguistic comparisons connect French adverbs (-ment vs. -ly), plus-que-parfait (past perfect), inversion and verb valencies to German and English."
+		},
+		{
+			"id": "F1-42",
+			"track": "F1",
+			"lb": "F8 4 · Methodische Kompetenzen",
+			"competence": "setzen Strategien zum Hör-/Hörseh- und Leseverstehen (z. B. orientierend, selektiv, kombinierend) sowie zur mündlichen und schriftlichen Sprachproduktion je nach Informationsbedürfnis ein.",
+			"lessons": [
+				"f8-1-voyage",
+				"f8-1-podcast",
+				"f8-1-expose"
+			],
+			"status": "supported",
+			"evidence": "Listening and reading strategies (skimming, scanning, combining cues) are practised on scripts and talk outlines; real-world listening supplements them."
+		},
+		{
+			"id": "F1-43",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"f8-1-voyage",
+				"f8-1-conflits",
+				"f8-1-echange",
+				"f8-1-programme"
+			],
+			"status": "supported",
+			"evidence": "Tasks integrate skills across the prescribed topics; spontaneous real-life communication remains classroom and exchange practice."
+		},
+		{
+			"id": "F1-44",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und Kultur auseinander.",
+			"lessons": [
+				"f8-1-grand-est",
+				"f8-1-quebec",
+				"f8-1-sport-fetes",
+				"f8-1-chateau"
+			],
+			"status": "supported",
+			"evidence": "Cultural lessons and verified links prompt reflection on French and francophone culture; personal exploration continues beyond the app."
+		},
+		{
+			"id": "F1-45",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Feste und Traditionen: sportliche Ereignisse, z. B. Tour de France, Roland Garros weitere bekannte Veranstaltungen, z. B. Fête de la musique",
+			"lessons": [
+				"f8-1-sport-fetes",
+				"f8-1-plus-vite"
+			],
+			"status": "implemented",
+			"evidence": "Timeline and verified event references cover Tour de France, Roland-Garros and Fête de la musique."
+		},
+		{
+			"id": "F1-46",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Alltag und altersgemäße Erfahrungen: Umgang mit Konflikten in Freundeskreis, Schule oder Familie",
+			"lessons": [
+				"f8-1-conflits"
+			],
+			"status": "supported",
+			"evidence": "Interactive three-step conflict diagram and role-play prompts train handling disagreements; authentic interpersonal resolution happens in real life."
+		},
+		{
+			"id": "F1-47",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "internationaler Austausch, z. B. Brigitte-Sauzay-Programm, Voltaire-Programm",
+			"lessons": [
+				"f8-1-echange"
+			],
+			"status": "implemented",
+			"evidence": "Verified DFJW links and reading/mediation tasks cover the Brigitte-Sauzay and Voltaire programmes."
+		},
+		{
+			"id": "F1-48",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Geographie: Begegnung mit der bayerischen Partnerprovinz Québec, u. a. Montréal, Québec Begegnung mit der Region Grand Est, u. a. Strasbourg, auch als Standort des Europäischen Parlaments Vielfalt des Lebens in Großstädten am Beispiel von u. a. Marseille und Lille (immigration, intégration)",
+			"lessons": [
+				"f8-1-quebec",
+				"f8-1-grand-est",
+				"f8-1-marseille-lille"
+			],
+			"status": "implemented",
+			"evidence": "Interactive maps and readings cover Québec (Montréal, Québec), Grand Est (Strasbourg, European Parliament), Marseille and Lille."
+		},
+		{
+			"id": "F1-49",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Geschichte: kurze Einblicke in das Leben im Mittelalter am Beispiel Rittertum, Burg",
+			"lessons": [
+				"f8-1-chateau"
+			],
+			"status": "implemented",
+			"evidence": "Interactive SVG castle diagram and exercises introduce medieval knighthood and castle architecture."
+		},
+		{
+			"id": "F1-50",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "altersgemäßes Aufgreifen von aktuellen Anlässen, z. B. kulturelle Veranstaltungen, Sportereignisse, Wahlen",
+			"lessons": [
+				"f8-1-actualite"
+			],
+			"status": "supported",
+			"evidence": "A structured newsroom explorer guides writing about real current events; learners research actual events themselves without invented figures."
+		},
+		{
+			"id": "F1-51",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Kunst, Kultur und Literatur: aktuelle Unterhaltungsmusik Medien (TV, Film, Buch, Jugendzeitschriften, digitale Medien)",
+			"lessons": [
+				"f8-1-musique-medias"
+			],
+			"status": "supported",
+			"evidence": "Media-profile explorer and discussion tasks prepare talking about current music and media; listening to real songs and watching media stay outside the app."
+		},
+		{
+			"id": "F1-52",
+			"track": "F1",
+			"lb": "F8 5 · Themengebiete",
+			"competence": "Sprachreflexion: Zurückhaltung in der Verwendung des Jugendjargons Begegnung mit dem kanadischen Französisch Verbvalenzen des Französischen",
+			"lessons": [
+				"f8-1-registre",
+				"f8-1-quebecois",
+				"f8-1-valences"
+			],
+			"status": "implemented",
+			"evidence": "Dedicated lessons reflect on youth-slang restraint, Canadian French vocabulary and French verb valencies."
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"checked": "2026-11-28",
+	"stages": [
+		{
+			"id": "f1-echange",
+			"title": "Échanger, dialoguer, résoudre",
+			"subtitle": "Austausch, Konflikte, Fragen und Hörverstehen",
+			"icon": "↔",
+			"hue": 205
+		},
+		{
+			"id": "f1-nuances",
+			"title": "Décrire et nuancer",
+			"subtitle": "Länder, Adverbien, Verneinung und Statistiken",
+			"icon": "Aa",
+			"hue": 275
+		},
+		{
+			"id": "f1-recit",
+			"title": "Raconter dans le temps",
+			"subtitle": "Zeitbezüge, plus-que-parfait und unregelmäßige Verben",
+			"icon": "↶",
+			"hue": 340
+		},
+		{
+			"id": "f1-espaces",
+			"title": "Grand Est, villes et Québec",
+			"subtitle": "Strasbourg, Großstädte, Québec, Mittelalter und Sport",
+			"icon": "◇",
+			"hue": 150
+		},
+		{
+			"id": "f1-medias",
+			"title": "Médias, langue et méthodes",
+			"subtitle": "Musik, Medien, Jugendjargon, Aussprache und Methoden",
+			"icon": "▤",
+			"hue": 28
+		}
+	],
+	"sources": [
+		{
+			"id": "lp-f1",
+			"label": "ISB · Französisch 8 (1. Fremdsprache), Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/franzoesisch/1fs"
+		},
+		{
+			"id": "dfjw-sauzay",
+			"label": "DFJW · Brigitte-Sauzay-Programm",
+			"url": "https://www.dfjw.org/programme-aus-und-fortbildungen/brigitte-sauzay-programm"
+		},
+		{
+			"id": "dfjw-voltaire",
+			"label": "DFJW · Voltaire-Programm",
+			"url": "https://www.dfjw.org/programme-aus-und-fortbildungen/voltaire-programm"
+		},
+		{
+			"id": "eu-parl",
+			"label": "Europäische Union · Europäisches Parlament (Strasbourg)",
+			"url": "https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/search-all-eu-institutions-and-bodies/european-parliament_de"
+		},
+		{
+			"id": "grandest",
+			"label": "Région Grand Est · Offizielle Website",
+			"url": "https://www.grandest.fr/"
+		},
+		{
+			"id": "quebec-bayern",
+			"label": "Gouvernement du Québec · Vertretung in München",
+			"url": "https://www.quebec.ca/de/gouvernement/ministeres-organismes/relations-internationales/representations/vertretung-regierung-quebec-munchen/aufgaben-mandate"
+		},
+		{
+			"id": "quebec-geo",
+			"label": "Gouvernement du Québec · Géographie du territoire",
+			"url": "https://www.quebec.ca/gouvernement/portrait-quebec/geographie-territoire"
+		},
+		{
+			"id": "fete-musique",
+			"label": "Ministère de la Culture · Fête de la musique",
+			"url": "https://fetedelamusique.culture.gouv.fr/"
+		},
+		{
+			"id": "letour",
+			"label": "Tour de France · Site officiel",
+			"url": "https://www.letour.fr/fr"
+		},
+		{
+			"id": "rolandgarros",
+			"label": "Roland-Garros · Le site officiel",
+			"url": "https://www.rolandgarros.com/fr-fr/"
+		}
+	]
+}
