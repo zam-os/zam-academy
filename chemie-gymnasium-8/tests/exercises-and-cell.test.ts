@@ -229,8 +229,8 @@ describe("Learner progress persistence", () => {
   });
 });
 
-describe("ZAM cell and proposal-only mapping", () => {
-  it("contains 39 atoms (1:1 with lessons), 117 cards with frozen ULIDs, NTG bindings and no replaces", () => {
+describe("ZAM cell and approved migration mapping", () => {
+  it("contains 39 atoms (1:1 with lessons), 117 cards with frozen ULIDs, reusable bindings and the 3 approved replaces", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.version).toBe("2026.11.1");
     expect("retired_items" in cell).toBe(false);
@@ -247,17 +247,29 @@ describe("ZAM cell and proposal-only mapping", () => {
     expect(new Set(atoms.map((a) => a.slug)).size).toBe(atoms.length);
     expect(atoms.map((a) => a.source_link)).toEqual(LESSON_IDS.map((id) => lessonLink(id)));
     const atomIds = new Set(atoms.map((a) => a.id));
+    const expectedReplaces = new Map(
+      mapping.rows.filter((r) => r.category === "A").map((r) => [must(r.academy_slug), [r.de_by_id]]),
+    );
+    expect(expectedReplaces.size).toBe(3);
     for (const atom of atoms) {
       expect(atom.practice_items.length).toBe(3);
       const lessonId = must(parseTrainingDeepLink(new URL(atom.source_link).hash).lessonId);
       const lesson = must(findLessonById(lessonId)?.lesson);
       expect(atom.title).toBe(lesson.title);
-      const lpp = must(atom.curricula.find((c) => c.provider === "lehrplanplus-bayern"));
-      expect(lpp).toMatchObject({ school_type: "gymnasium", grade: 8, subject: "chemie", track: "NTG", topic_code: `lb${lesson.bindings.NTG}` });
+      // Grade 8 without a track, so every learner can reuse the cards; grade 9 for the
+      // Ausbildungsrichtungen that learn C8 LB 1–4 there (Thomas, 2026-11-28).
+      const lpp = atom.curricula.filter((c) => c.provider === "lehrplanplus-bayern") as Array<Record<string, unknown>>;
+      expect(lpp).toHaveLength(6);
+      const g8 = must(lpp.find((c) => c.grade === 8));
+      expect(g8).toMatchObject({ school_type: "gymnasium", subject: "chemie", topic_code: `lb${lesson.bindings.NTG}` });
+      expect("track" in g8).toBe(false);
+      const g9 = lpp.filter((c) => c.grade === 9);
+      expect(g9.map((c) => c.track)).toEqual(["HG", "SG", "MuG", "WWG", "SWG"]);
+      for (const c of g9) expect(c).toMatchObject({ school_type: "gymnasium", subject: "chemie", topic_code: `lb${lesson.bindings.NTG}` });
       for (const pre of atom.prerequisites) expect(atomIds.has(pre.atom_id)).toBe(true);
       for (const item of atom.practice_items as unknown as CellItem[]) {
         expect(item.source_link).toBe(lessonLink(lesson.id));
-        expect(item.replaces).toBeUndefined();
+        expect(item.replaces).toEqual(expectedReplaces.get(item.slug));
       }
     }
   });
@@ -289,9 +301,10 @@ describe("ZAM cell and proposal-only mapping", () => {
     expect(items.filter((i) => i.tier === "tier1_fast")).toHaveLength(78);
   });
 
-  it("keeps replaces-de-by.json a proposal: every old item exactly once, successors exist, nothing declared", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("records the approved 3 A / 9 C mapping: every old item exactly once, replaces on the A successors, no retired items", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-11-28");
+    expect(mapping.source).toContain("nehme ich Deine Empfehlung");
     type Legacy = { tile_id: string; atoms: Array<{ practice_items: Array<{ id: string }> }> };
     const fixtures = [legacyStoffe, legacyPse, legacyStoech] as unknown as Legacy[];
     expect(mapping.sources.map((s) => s.tile_id)).toEqual(fixtures.map((t) => t.tile_id));
@@ -302,17 +315,18 @@ describe("ZAM cell and proposal-only mapping", () => {
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(40);
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(slugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);
+        expect(items.find((i) => i.slug === row.academy_slug)?.replaces).toEqual([row.de_by_id]);
       } else {
         expect(row.category).toBe("C");
-        expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+        expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
     expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(3);
     expect(mapping.rows.filter((r) => r.category === "C")).toHaveLength(9);
-    expect(items.some((i) => i.replaces)).toBe(false);
+    expect(items.filter((i) => i.replaces)).toHaveLength(3);
   });
 
   it("keeps the legacy fixtures byte-exact: their SHA-256 matches replaces-de-by.json", async () => {

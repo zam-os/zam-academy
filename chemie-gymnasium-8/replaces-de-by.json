@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Draft comparison for teacher and maintainer review; no approval given.",
+  "status": "approved",
+  "approved": "2026-11-28",
+  "source": "Thomas approved the mapping in the Claude Code session for Chemie 8 Gymnasium (PR #230) on 2026-11-28. Asked whether the grade-9 Avogadro card belongs to this mapping, whether the grade-8 card on exothermic reactions is category A despite “ΔH < 0”, and whether the C cards stay active, he answered: „2. - 4. nehme ich Deine Empfehlung“. The recommendation was A for both J01 cards and the Rutherford card, keep-active for all nine C cards.",
   "source_repository": "zam-os/zam",
   "source_commit": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
   "sources": [
@@ -32,7 +32,7 @@
       "de_by_question": "Wie nennt man eine chemische Reaktion, bei der kontinuierlich Energie (Wärme/Licht) an die Umgebung abgegeben wird und die Reaktionsenthalpie negativ ist (\\Delta H < 0)?",
       "category": "A",
       "academy_slug": "c8g-exotherm-begriff",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve the term exotherm for a reaction that releases energy. The old prompt adds the enthalpy sign ΔH < 0, which C8 (NTG) does not teach; the new card asks the same retrieval with the release of energy only. Thomas decides whether the ΔH clause blocks category A."
     },
     {
@@ -50,7 +50,7 @@
       "de_by_question": "Welche bahnbrechende Erkenntnis über den Aufbau des Atoms leitete Ernest Rutherford 1911 aus seinem berühmten Goldfolien-Streuversuch mit Alphateilchen ab?",
       "category": "A",
       "academy_slug": "c8g-rutherford-erkenntnis",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve Rutherford's conclusion from the gold-foil experiment: an almost empty atom with a tiny, positive, heavy nucleus and an electron shell."
     },
     {
@@ -104,7 +104,7 @@
       "de_by_question": "Wie viele Teilchen (Atome, Moleküle oder Formeleinheiten) enthält exakt 1\\,\\text{mol} eines Reinstoffes (Avogadro-Konstante N_A)?",
       "category": "A",
       "academy_slug": "c8g-avogadro-konstante",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both prompts retrieve the number of particles in 1 mol (Avogadro constant 6,022 · 10²³). In the LehrplanPLUS the Avogadro constant is taught in C8 (NTG) LB 3. The old cell is named after grade 9; whether it belongs to this mapping is a question for Thomas."
     },
     {

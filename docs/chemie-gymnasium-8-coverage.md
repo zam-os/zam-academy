@@ -17,7 +17,9 @@ SHA-256 der geladenen Seite: `946d9de501ba59ce61b05195cbbb6893e3fbb5d4df466d32a0
   (`/fachlehrplan/gymnasium/9/chemie/ch`); deren LB 2 bis 4 tragen dieselben
   Titel wie C8 LB 2 bis 4. Ein späteres Chemie-9-Paket für diese
   Ausbildungsrichtungen kann auf diesem Paket aufbauen.
-- Jede Lektion trägt `tracks: ["NTG"]`, jedes Atom bindet `track: "NTG"`.
+- Jede Lektion trägt `tracks: ["NTG"]`. Die Atome binden Jahrgangsstufe 8
+  ohne Track und zusätzlich Jahrgangsstufe 9 für HG, SG, MuG, WWG und SWG
+  (siehe „Track-Bindung“).
 - Profilbereich: In LB 2 sind 8, in LB 3 12 und in LB 4 8 der Richtstunden
   für den Profilbereich vorgesehen. Die zehn mit „Profil:“ markierten Inhalte
   sind abgedeckt; die betreffenden Lektionen tragen im Label den Zusatz „mit
@@ -61,12 +63,18 @@ molares Volumen, Stoffumsatz); alle Lektionstexte sind neu.
 
 ## Track-Bindung
 
-Alle Lektionen tragen `tracks: ["NTG"]`, alle Atome `track: "NTG"`, weil der
-Fachlehrplan „Chemie 8 (NTG)“ nur für das NTG gilt. Die anderen
-Ausbildungsrichtungen lernen C8 LB 2 bis 4 erst in Chemie 9; ein späteres
-Paket für sie kann die Atome dieser Zelle als Voraussetzungen nutzen oder ihre
-Bindung erweitern. Diese Zielgruppenentscheidung ist im PR als Frage an
-Thomas gestellt.
+Thomas hat am 28.11.2026 entschieden, dass die Karten mehrfach verwendet
+werden sollen, auch wenn sie dann auf die Lektion eines anderen Kurses mit
+gleichem Inhalt zeigen („Das ist okay.“). Deshalb bindet jedes Atom
+
+- Jahrgangsstufe 8, Chemie, ohne Track (wie die Atome „für alle“ in
+  `physik-gymnasium-11`), und
+- Jahrgangsstufe 9, Chemie, je einmal für HG, SG, MuG, WWG und SWG mit
+  derselben Lernbereichsnummer: Der Fachlehrplan „Chemie 9 (HG, SG, MuG, WWG,
+  SWG)“ hat dieselben Lernbereiche 1 bis 4 wie C8 (NTG). Er hat keinen
+  Profilbereich; die Profil-Lektionen werden dort trotzdem gebunden.
+
+Die Lektionen selbst bleiben `tracks: ["NTG"]`.
 
 ## Abgrenzung zu den Nachbarstufen
 
@@ -107,13 +115,18 @@ Quelle: `zam-os/zam`, Commit `c92f4e383385ee487cd8b30f73b3bf3cb27b0860`,
 Nicht übernommen: `de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie`
 (Redox ist Chemie 9 NTG LB 3). Kein anderes Paket bildet diese Zellen bisher ab.
 
-Status: `"proposal-only"`, `"approved": null`. Die Zelle deklariert weder
-`replaces` noch `retired_items`; nach einer Freigabe folgt eine neue
-Zellversion mit den `replaces` der A-Zeilen.
+Status: **freigegeben** am 28.11.2026. Thomas beantwortete im
+Claude-Code-Chat zu PR 230 die drei offenen Fragen mit „2. - 4. nehme ich Deine
+Empfehlung“. Die Zelle trägt die drei `replaces` schon in ihrer ersten
+Veröffentlichung (2026.11.1), die neun C-Karten bleiben aktiv, es gibt keine
+`retired_items`. `chemie-gymnasium-8/scripts/validate-migration.mjs` prüft in
+CI, dass die drei Historien unverändert umziehen, die neun alten Karten aktiv
+bleiben, eine zweite Installation nichts ändert und eine Kollision (Karten auf
+altem und neuem Item) die Installation verweigert.
 
 | Kategorie | Anzahl | Vorschlag |
 | --- | --- | --- |
-| A | 3 | Nachfolgekarte soll nach Freigabe `replaces` erhalten |
+| A | 3 | Nachfolgekarte trägt `replaces`, die Historie zieht um |
 | B | 0 | – |
 | C | 9 | `keep-active`: Inhalte von Chemie 9/10 oder Sammelaufgaben ohne einzelnen Nachfolger |
 
@@ -132,11 +145,7 @@ Zellversion mit den `replaces` der A-Zeilen.
 | `01K8G9E…J03` Brønsted-Säure | C | – | Chemie 10 |
 | `01K8G9E…J04` Brønsted, pH (Synthese) | C | – | Chemie 10 |
 
-Offene Fragen an Thomas:
-
-1. Gehört die Grade-9-Zelle zur Stöchiometrie mit ihrer Karte J01
-   (Avogadro-Konstante) in diese Zuordnung?
-2. Ist J01 der Grade-8-Zelle trotz des Zusatzes „ΔH < 0“ in der alten Frage
-   eine A-Zeile?
-3. Sollen die C-Karten aktiv bleiben, bis ein Chemie-9-Paket sie übernimmt,
-   oder schon jetzt per `retired_items` stillgelegt werden?
+Entschieden (Thomas, 28.11.2026, nach Empfehlung): Die Grade-9-Zelle gehört mit
+ihrer Avogadro-Karte J01 in diese Zuordnung; J01 der Grade-8-Zelle ist trotz
+„ΔH < 0“ eine A-Zeile; die C-Karten bleiben aktiv, bis ein Chemie-9-Paket sie
+übernimmt.

@@ -67,12 +67,17 @@ Browser.
 mit Schnellprüfung und je zwei begründeten Ablenkern, 39 Synthesekarten). Die
 156 ULIDs wurden einmalig erzeugt und stehen mit den 39 Lektionsankern in
 `tests/fixtures/public-contract.json`. Jede Karte verlinkt ihre Lektion
-(`#lesson=<id>`), jedes Atom ist an `lehrplanplus-bayern`, Gymnasium,
-Jahrgangsstufe 8, Track `NTG` und seinen Lernbereich gebunden.
+(`#lesson=<id>`). Damit die Karten mehrfach genutzt werden können, bindet
+jedes Atom an `lehrplanplus-bayern`, Gymnasium, Jahrgangsstufe 8 **ohne Track**
+und zusätzlich an Jahrgangsstufe 9 mit den Tracks HG, SG, MuG, WWG und SWG,
+die C8 LB 1 bis 4 dort lernen (gleiche Lernbereichsnummer). Lernende dieser
+Ausbildungsrichtungen landen dann in der NTG-Lektion der Klasse 8; Thomas hat
+das am 28.11.2026 ausdrücklich so gewünscht.
 
-Die Zelle deklariert keine `replaces` und keine `retired_items`.
-`replaces-de-by.json` ist ein **Vorschlag** (`"status": "proposal-only"`,
-`"approved": null`) zu drei alten Zellen aus zam-os/zam; Einzelheiten in
+Die Zuordnung zu drei alten Zellen aus zam-os/zam ist **freigegeben**
+(`replaces-de-by.json`, `approved: 2026-11-28`): drei Karten tragen
+`replaces`, neun alte Karten bleiben aktiv, keine `retired_items`.
+`scripts/validate-migration.mjs` prüft die Übernahme in CI. Einzelheiten in
 [`docs/chemie-gymnasium-8-coverage.md`](../docs/chemie-gymnasium-8-coverage.md).
 
 ## Entwicklung

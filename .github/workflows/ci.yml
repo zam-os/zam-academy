@@ -303,6 +303,8 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-11/scripts/validate-migration.mjs
       - name: Move the seven approved Physik 8 Gymnasium histories and refuse automatic merges
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-8/scripts/validate-migration.mjs
+      - name: Move the three approved Chemie 8 Gymnasium histories, keep nine C cards active and refuse automatic merges
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-gymnasium-8/scripts/validate-migration.mjs
       - name: Preserve Mathematik 6 histories while adding fresh cards
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-6/scripts/validate-migration.mjs
       - name: Preserve Mathematik 7 histories while adding fresh cards
