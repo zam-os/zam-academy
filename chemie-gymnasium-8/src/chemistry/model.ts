@@ -1,4 +1,4 @@
-import { fmt, gcd, MINUS, round } from "../exercises/format";
+import { fmt, gcd, MINUS, round, roundSig } from "../exercises/format";
 
 const SUB = "₀₁₂₃₄₅₆₇₈₉";
 const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
@@ -440,6 +440,20 @@ export const WEIGH_GASES: readonly GasEntry[] = [
 /** Masse eines Gasvolumens bei Normbedingungen in g: m = V / Vm · M. */
 export function gasMass(volumeMl: number, M: number): number {
   return (volumeMl / 1000 / 22.4) * M;
+}
+
+/**
+ * The mass a balance shows for a gas filling: four significant digits, so
+ * that the quotient of two shown masses already gives the relative mass to
+ * one decimal (0,0446 g H₂ beside 1,585 g Cl₂, not 0,045 g).
+ */
+export function weighedGasMass(volumeMl: number, M: number): number {
+  return roundSig(gasMass(volumeMl, M), 4);
+}
+
+/** m(Gas) / m(H₂) computed from the two shown masses, to one decimal. */
+export function weighedRatio(volumeMl: number, M: number): number {
+  return round(weighedGasMass(volumeMl, M) / weighedGasMass(volumeMl, 2), 1);
 }
 
 export interface GasReaction {

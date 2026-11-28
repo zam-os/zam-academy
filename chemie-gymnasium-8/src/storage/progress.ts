@@ -1,6 +1,6 @@
 import type { DifficultyLevel, Lesson, Stage, Track } from "../model/types";
 
-const STORAGE_KEY = "chemie_gym8_academy_progress_v1";
+export const STORAGE_KEY = "chemie_gym8_academy_progress_v1";
 
 export type TrackFilter = "alle" | Track;
 
@@ -199,13 +199,13 @@ export interface CompletionStats {
   percent: number;
 }
 
-/** The lessons of a stage a learner of the given Zweig needs; "alle" keeps all. */
+/** The lessons of a stage a learner of the given track (Ausbildungsrichtung) needs; "alle" keeps all. */
 export function relevantLessons(stage: Stage, filter: TrackFilter = "NTG"): Lesson[] {
   if (filter === "alle") return stage.lessons;
   return stage.lessons.filter((lesson) => lesson.tracks.includes(filter));
 }
 
-/** Progress in a stage, counting only the lessons of the chosen Zweig. */
+/** Progress in a stage, counting only the lessons of the chosen track. */
 export function stageStats(
   progress: LearnerProgress,
   stage: Stage,
@@ -217,7 +217,7 @@ export function stageStats(
   return { completed, total, percent: total ? Math.round((completed / total) * 100) : 0 };
 }
 
-/** A stage is done when every lesson of the chosen Zweig in it is complete, and there is at least one. */
+/** A stage is done when every lesson of the chosen track in it is complete, and there is at least one. */
 export function isStageComplete(
   progress: LearnerProgress,
   stage: Stage,

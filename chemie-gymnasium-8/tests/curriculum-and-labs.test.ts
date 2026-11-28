@@ -41,6 +41,9 @@ import {
   STOICH_REACTIONS,
   stateOfMatter,
   sub,
+  WEIGH_GASES,
+  weighedGasMass,
+  weighedRatio,
 } from "../src/chemistry/model";
 import {
   ALL_LESSONS,
@@ -52,6 +55,7 @@ import {
   STAGES,
   stageNumberForTrack,
 } from "../src/curriculum/index";
+import { round } from "../src/exercises/format";
 import { quizOrder } from "../src/exercises/quiz-order";
 import { EXPERIMENTS, experimentWitness, lindeAirTemp, MODEL_BENCH } from "../src/lab/definitions";
 import {
@@ -246,6 +250,13 @@ describe("Chemie 8 domain models: scientific invariants", () => {
     expect(gasReactionResult(GAS_REACTIONS[1], 40, 40)).toMatchObject({ product: 40, leftA: 0, leftB: 20 });
     expect(gasMass(22400, 32)).toBeCloseTo(32, 6);
     expect(gasMass(500, 71) / gasMass(500, 2)).toBeCloseTo(35.5, 6);
+    // the shown masses alone give the relative molecular mass to one decimal, at every volume
+    for (const gas of WEIGH_GASES) {
+      for (let vol = 100; vol <= 1000; vol += 50) {
+        expect(weighedRatio(vol, gas.M) * 2, `${gas.formula} ${vol} ml`).toBeCloseTo(gas.M, 6);
+        expect(round(weighedGasMass(vol, gas.M) / weighedGasMass(vol, 2), 1)).toBe(weighedRatio(vol, gas.M));
+      }
+    }
     for (const sample of MASS_SPEC_SAMPLES) {
       for (const sp of sample.species) {
         const hits = [5, 5.5, 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10].filter((b) => detectedSpecies(sample, b)?.mass === sp.mass);

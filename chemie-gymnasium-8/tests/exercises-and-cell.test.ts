@@ -15,6 +15,9 @@ import {
 } from "../src/storage/progress";
 import { lessonLink, parseTrainingDeepLink, ZAM_CELL_ID } from "../src/zam/zam-link";
 import { LESSON_IDS } from "./lesson-ids";
+import legacyPseRaw from "./fixtures/de-by-gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung-kvt.json?raw";
+import legacyStoffeRaw from "./fixtures/de-by-gymnasium-8-chemie-stoffe-reaktionen-atommodelle-rutherford-kvt.json?raw";
+import legacyStoechRaw from "./fixtures/de-by-gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse-kvt.json?raw";
 import legacyPse from "./fixtures/de-by-gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung-kvt.json";
 import legacyStoffe from "./fixtures/de-by-gymnasium-8-chemie-stoffe-reaktionen-atommodelle-rutherford-kvt.json";
 import legacyStoech from "./fixtures/de-by-gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse-kvt.json";
@@ -80,6 +83,8 @@ describe("All exercise generators across varied seeds and both levels", () => {
                 : answers[index],
             );
             expect(checkTask(task, withUnits).status).toBe("correct");
+            // the rounded answer typed with a decimal point counts as well
+            expect(checkTask(task, answers.map((a) => a.replace(",", "."))).status).toBe("correct");
             expect(
               checkTask(
                 task,
@@ -229,6 +234,7 @@ describe("ZAM cell and proposal-only mapping", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.version).toBe("2026.11.1");
     expect("retired_items" in cell).toBe(false);
+    expect("replaces" in cell).toBe(false);
     expect(atoms).toHaveLength(39);
     expect(items).toHaveLength(117);
     const ids = [...atoms.map((a) => a.id), ...items.map((i) => i.id)];
@@ -307,6 +313,22 @@ describe("ZAM cell and proposal-only mapping", () => {
     expect(mapping.rows.filter((r) => r.category === "A")).toHaveLength(3);
     expect(mapping.rows.filter((r) => r.category === "C")).toHaveLength(9);
     expect(items.some((i) => i.replaces)).toBe(false);
+  });
+
+  it("keeps the legacy fixtures byte-exact: their SHA-256 matches replaces-de-by.json", async () => {
+    const raws: Record<string, string> = {
+      "tests/fixtures/de-by-gymnasium-8-chemie-stoffe-reaktionen-atommodelle-rutherford-kvt.json": legacyStoffeRaw,
+      "tests/fixtures/de-by-gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung-kvt.json": legacyPseRaw,
+      "tests/fixtures/de-by-gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse-kvt.json": legacyStoechRaw,
+    };
+    expect(mapping.sources.map((s) => s.file).sort()).toEqual(Object.keys(raws).sort());
+    for (const source of mapping.sources) {
+      const raw = must(raws[source.file], source.file);
+      expect(raw.includes("\r\n"), `${source.file} stores LF`).toBe(false);
+      const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw));
+      const hex = [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+      expect(hex, source.file).toBe(source.sha256);
+    }
   });
 });
 

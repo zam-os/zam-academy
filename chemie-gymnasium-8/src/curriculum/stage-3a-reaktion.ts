@@ -344,7 +344,7 @@ export const REAKTION_LESSONS_A: Lesson[] = [
           cc("Wie lässt sich eine Verbindung in Elemente zerlegen?", "Nur durch eine chemische Reaktion, z. B. durch Strom oder Erhitzen", ["Durch Filtrieren", "Durch Sieben"], "Die Atome sind fest verbunden und müssen erst getrennt werden.", "Reicht ein physikalisches Verfahren?"),
         ],
         [
-          cc("Ein Schüler mischt 7 g Eisen mit 4 g Schwefel und erhitzt. Danach findet er überschüssigen Schwefel. Was zeigt das?", "Eisen und Schwefel verbinden sich in einem festen Massenverhältnis; der Rest reagiert nicht.", ["Schwefel wurde neu gebildet.", "Eisensulfid ist ein Gemisch."], "Verbindungen haben ein festes Anzahl- und damit Massenverhältnis.", "Reagiert jede beliebige Menge?"),
+          cc("Ein Schüler erhitzt 7 g Eisen mit 6 g Schwefel. Danach findet er etwa 2 g Schwefel, der nicht reagiert hat. Was zeigt das?", "Eisen und Schwefel verbinden sich in einem festen Massenverhältnis; der Rest reagiert nicht.", ["Schwefel wurde neu gebildet.", "Eisensulfid ist ein Gemisch."], "Verbindungen haben ein festes Anzahl- und damit Massenverhältnis.", "Reagiert jede beliebige Menge?"),
           cc("Warum hat Eisensulfid andere Eigenschaften als Eisen und Schwefel?", "Es ist ein neuer Stoff, in dem die Atome neu verbunden sind.", ["Weil es nur aus Eisenatomen besteht.", "Weil es ein Gemisch ist."], "Neue Atomverbände bedeuten einen neuen Stoff mit neuen Eigenschaften.", "Was ändert sich auf der Teilchenebene?"),
         ],
       ),

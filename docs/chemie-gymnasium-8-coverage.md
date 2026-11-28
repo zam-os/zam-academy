@@ -35,15 +35,38 @@ SHA-256 der geladenen Seite: `946d9de501ba59ce61b05195cbbb6893e3fbb5d4df466d32a0
 
 Wörtlichkeit geprüft mit einem Skript, das jeden Eintrag (Leerraum
 normalisiert) im Text der geladenen Seite sucht: **80 Zeilen, 0 nicht
-gefunden.** Die Seite enthält zwei Satzfehler, die wörtlich übernommen sind:
+gefunden**; mit den drei ebenfalls wörtlich übernommenen Vorschlägen für den
+Profilbereich sind es 83 Einträge, 0 nicht gefunden. Die Seite enthält zwei Satzfehler, die wörtlich übernommen sind:
 „… quantitativer Zusammenhänge alles klar (z. B. …“ (LB 1) und „Eisen-Ionen,
 alphamilien ggf. weitere“ (LB 4).
 
-`supported` statt `implemented` steht bei drei Kompetenzerwartungen aus LB 1,
-deren Kern das eigene Experimentieren oder Recherchieren ist (angeleitete
-Experimente durchführen, hypothesengeleitet planen, recherchieren und
-abwägen). Das Paket übt Planung, Auswertung und Bewertung an Fällen; das
-Experiment selbst bleibt im Unterricht.
+`supported` statt `implemented` steht bei allen fünf Kompetenzerwartungen,
+deren Kern das eigene Experimentieren oder Recherchieren ist: drei aus LB 1
+(angeleitete Experimente durchführen, hypothesengeleitet planen, recherchieren
+und abwägen), „ermitteln experimentell und rechnerisch den Gehalt …“ (LB 2)
+und „weisen Ionen experimentell nach …“ (LB 4). Das Paket übt Planung,
+Rechnung, Auswertung und Bewertung an Fällen und Modellen; das Experiment
+selbst bleibt im Unterricht. Die übrigen 27 Zeilen sind `implemented`.
+
+## Vorlage
+
+Die Standardtabelle in `AGENTS.md` nennt für Chemie `physik-realschule-10`
+und `chemie-realschule-9`. Gebaut wurde aus `chemie-realschule-8`: gleiche
+Jahrgangsstufe, größte inhaltliche Überschneidung (Teilchenmodell,
+Trennverfahren, Gasnachweise, Massenerhaltung, Stoffumsatz, Alkane, Ionengitter,
+Rutherford) und dieselbe Lektionsform (HTML-Erklärung, Schnellcheck mit zwei
+Optionen, Labore mit Zielen, zwei Generatoren). Übernommen sind die App-Hülle,
+die Labor-Engine und drei Rechengeneratoren (molare Masse, Stoffmenge und
+molares Volumen, Stoffumsatz); alle Lektionstexte sind neu.
+
+## Track-Bindung
+
+Alle Lektionen tragen `tracks: ["NTG"]`, alle Atome `track: "NTG"`, weil der
+Fachlehrplan „Chemie 8 (NTG)“ nur für das NTG gilt. Die anderen
+Ausbildungsrichtungen lernen C8 LB 2 bis 4 erst in Chemie 9; ein späteres
+Paket für sie kann die Atome dieser Zelle als Voraussetzungen nutzen oder ihre
+Bindung erweitern. Diese Zielgruppenentscheidung ist im PR als Frage an
+Thomas gestellt.
 
 ## Abgrenzung zu den Nachbarstufen
 

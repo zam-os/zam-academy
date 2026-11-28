@@ -31,6 +31,7 @@ import type {
 } from "./model/types";
 import { TRACK_LABELS, TRACK_LONG_LABELS } from "./model/types";
 import {
+  STORAGE_KEY,
   DEFAULT_LESSON_ID,
   goalsReached,
   isLessonComplete,
@@ -87,7 +88,7 @@ class ChemieApp {
       }
     });
     window.addEventListener("storage", (event) => {
-      if (event.key !== "chemie_gym8_academy_progress_v1") return;
+      if (event.key !== STORAGE_KEY) return;
       const incoming = loadLearnerProgress();
       this.progress = {
         ...incoming,

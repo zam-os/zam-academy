@@ -18,7 +18,6 @@ import {
   fmtSigned,
   fmtTemp,
   GAS_REACTIONS,
-  gasMass,
   gasReactionResult,
   heatingCurveTemp,
   INDICATOR_SAMPLES,
@@ -42,6 +41,8 @@ import {
   stateOfMatter,
   VM_NORM,
   WEIGH_GASES,
+  weighedGasMass,
+  weighedRatio,
 } from "../chemistry/model";
 import { fmt } from "../exercises/format";
 import type { LabKind, LabValues, ReadoutValues } from "../model/types";
@@ -565,7 +566,7 @@ function draw(kind: LabKind, v: LabValues, _r: ReadoutValues): string {
         if (e === sel) grid += rect(x - 3, y - 3, cw + 2, ch + 2, "lab-select", 'rx="8"');
       }
       // Treppenlinie between metals and nonmetals (drawn after B/Si/Ge)
-      grid += path("M 144 90 V 140 H 196 V 190 H 248 V 240", "lab-stair");
+      grid += path("M 144 90 V 140 H 196 V 240", "lab-stair");
       return (
         grid +
         rect(40, 250, 18, 14, "lab-pse-metal", 'rx="3"') + text(64, 262, "Metall", "lab-text-small") +
@@ -629,18 +630,18 @@ function draw(kind: LabKind, v: LabValues, _r: ReadoutValues): string {
 
     case "gaswaegung": {
       const g = WEIGH_GASES[v.gas];
-      const m = gasMass(v.vol, g.M);
-      const mH = gasMass(v.vol, 2);
+      const m = weighedGasMass(v.vol, g.M);
+      const mH = weighedGasMass(v.vol, 2);
       const tilt = clamp((g.M - 2) * 0.35, 0, 24);
       return (
         line(120, 160 + tilt, 400, 160 - tilt, "lab-axis-thick") +
         path("M 245 250 L 260 160 L 275 250 Z", "lab-shape-2") +
         circle(130, 120 + tilt, 34, "lab-gasball") + text(130, 125 + tilt, g.formula, "lab-text", "middle") +
         circle(390, 120 - tilt, 34, "lab-gasball") + text(390, 125 - tilt, "H₂", "lab-text", "middle") +
-        text(130, 200 + tilt, `${fmt(m, 3)} g`, "lab-text-small", "middle") +
-        text(390, 200 - tilt, `${fmt(mH, 3)} g`, "lab-text-small", "middle") +
+        text(130, 200 + tilt, `${fmt(m, 5)} g`, "lab-text-small", "middle") +
+        text(390, 200 - tilt, `${fmt(mH, 5)} g`, "lab-text-small", "middle") +
         text(260, 50, `${v.vol} ml je Kugel · gleich viele Moleküle`, "lab-text-small", "middle") +
-        text(260, 286, `m(${g.formula}) : m(H₂) = ${fmt(g.M / 2, 1)} : 1`, "lab-text-big", "middle") +
+        text(260, 286, `m(${g.formula}) : m(H₂) = ${fmt(weighedRatio(v.vol, g.M), 1)} : 1`, "lab-text-big", "middle") +
         caption("Gleiche Volumen verschiedener Gase enthalten gleich viele Teilchen (Avogadro).")
       );
     }

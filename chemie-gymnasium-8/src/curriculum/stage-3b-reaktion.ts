@@ -5,6 +5,8 @@ import {
   greekNumeral,
   NONMETAL_PAIRS,
   WEIGH_GASES,
+  weighedGasMass,
+  weighedRatio,
 } from "../chemistry/model";
 import { fmt, round } from "../exercises/format";
 import { makeLab } from "../lab/definitions";
@@ -90,7 +92,7 @@ export const REAKTION_LESSONS_B: Lesson[] = [
     subtitle: "Gleiche Volumen wiegen, Massenverhältnisse deuten, Atommasse in u",
     bindings: { NTG: 3 },
     why: "Atome sind viel zu klein, um sie einzeln zu wiegen. Trotzdem konnte man schon im 19. Jahrhundert sagen, dass ein Sauerstoffatom 16-mal so schwer ist wie ein Wasserstoffatom.",
-    html: "<p>Nach dem Satz von Avogadro enthält eine Gaskugel mit Sauerstoff genauso viele Moleküle wie die gleich große Gaskugel mit Wasserstoff. Das <strong>Massenverhältnis der Füllungen</strong> ist deshalb gleich dem <strong>Massenverhältnis der einzelnen Moleküle</strong>. Bei der <strong>Gaswägung</strong> wiegt man eine Gaskugel leer und gefüllt: 1 Liter Sauerstoff ist bei gleichen Bedingungen 16-mal so schwer wie 1 Liter Wasserstoff.</p><p>Da beide Gase aus zweiatomigen Molekülen bestehen, ist auch ein O-Atom 16-mal so schwer wie ein H-Atom. Setzt man die Masse des leichtesten Atoms, des H-Atoms, gleich 1, erhält man <strong>relative Atommassen</strong>: H = 1, O = 16. Heute gibt man Atommassen in der <strong>atomaren Masseneinheit u</strong> an (1 u ≈ 1,66 · 10<sup>−24</sup> g); ein H-Atom hat etwa 1 u, ein O-Atom 16 u. Die Masse eines Moleküls ist die Summe seiner Atommassen: m(CO<sub>2</sub>) = 12 u + 2 · 16 u = 44 u.</p><div class=\"example\"><strong>Beispiel:</strong> 500 ml Chlor wiegen bei Normbedingungen 1,585 g, 500 ml Wasserstoff 0,0446 g. Verhältnis 1,585 : 0,0446 ≈ 35,5 : 1. Ein Cl<sub>2</sub>-Molekül ist 35,5-mal so schwer wie ein H<sub>2</sub>-Molekül, also ist ein Cl-Atom 35,5-mal so schwer wie ein H-Atom: m(Cl) = 35,5 u.</div>",
+    html: "<p>Nach dem Satz von Avogadro enthält eine Gaskugel mit Sauerstoff genauso viele Moleküle wie die gleich große Gaskugel mit Wasserstoff. Das <strong>Massenverhältnis der Füllungen</strong> ist deshalb gleich dem <strong>Massenverhältnis der einzelnen Moleküle</strong>. Bei der <strong>Gaswägung</strong> wiegt man eine Gaskugel leer und gefüllt: 1 Liter Sauerstoff ist bei gleichen Bedingungen 16-mal so schwer wie 1 Liter Wasserstoff.</p><p>Da beide Gase aus zweiatomigen Molekülen bestehen, ist auch ein O-Atom 16-mal so schwer wie ein H-Atom. Setzt man die Masse des leichtesten Atoms, des H-Atoms, gleich 1, erhält man <strong>relative Atommassen</strong>: H = 1, O = 16. Heute gibt man Atommassen in der <strong>atomaren Masseneinheit u</strong> an (1 u ≈ 1,66 · 10<sup>−24</sup> g); ein H-Atom hat etwa 1 u, ein O-Atom 16 u. Die Masse eines Moleküls ist die Summe seiner Atommassen: m(CO<sub>2</sub>) = 12 u + 2 · 16 u = 44 u.</p><div class=\"example\"><strong>Beispiel:</strong> 500 ml Chlor wiegen bei Normbedingungen 1,585 g, 500 ml Wasserstoff 0,04464 g. Verhältnis 1,585 : 0,04464 ≈ 35,5 : 1. Ein Cl<sub>2</sub>-Molekül ist 35,5-mal so schwer wie ein H<sub>2</sub>-Molekül, also ist ein Cl-Atom 35,5-mal so schwer wie ein H-Atom: m(Cl) = 35,5 u.</div>",
     rule: "Gleiche Gasvolumen → gleich viele Moleküle → Massenverhältnis der Füllungen = Massenverhältnis der Moleküle · Atommasse in u (H ≈ 1 u, C = 12 u, O = 16 u)",
     terms: [
       ["Gaswägung", "m(Gas X) / m(H<sub>2</sub>) = m(Molekül X) / m(H<sub>2</sub>-Molekül)", "bei gleichem Volumen, gleicher Temperatur und gleichem Druck"],
@@ -110,19 +112,20 @@ export const REAKTION_LESSONS_B: Lesson[] = [
         make(rng, level) {
           const gas = rng.pick(WEIGH_GASES.filter((g) => g.element && g.atoms === 2 && g.formula !== "H₂"));
           const vol = rng.pick([250, 500, 1000]);
-          const mH = round((vol / 1000 / 22.4) * 2, 3);
-          const mX = round((vol / 1000 / 22.4) * gas.M, 3);
-          const ratio = round(mX / mH, 1);
-          const atom = round(gas.M / 2, 1);
+          // Masses as the balance shows them; the ratio is computed from exactly these numbers.
+          const mH = weighedGasMass(vol, 2);
+          const mX = weighedGasMass(vol, gas.M);
+          const ratio = weighedRatio(vol, gas.M);
+          const atom = ratio;
           if (level === 1) {
             return {
-              prompt: `Eine Gaskugel enthält ${vol} ml ${gas.name} mit der Masse ${fmt(mX, 3)} g; dieselbe Kugel mit Wasserstoff enthält ${fmt(mH, 3)} g. Wievielmal so schwer ist ein ${gas.name}molekül wie ein Wasserstoffmolekül? (eine Nachkommastelle)`,
-              given: [`m(${gas.formula}) = ${fmt(mX, 3)} g`, `m(H₂) = ${fmt(mH, 3)} g`, "gleiches Volumen → gleich viele Moleküle"],
+              prompt: `Eine Gaskugel enthält ${vol} ml ${gas.name} mit der Masse ${fmt(mX, 5)} g; dieselbe Kugel mit Wasserstoff enthält ${fmt(mH, 5)} g. Wievielmal so schwer ist ein ${gas.name}molekül wie ein Wasserstoffmolekül? (eine Nachkommastelle)`,
+              given: [`m(${gas.formula}) = ${fmt(mX, 5)} g`, `m(H₂) = ${fmt(mH, 5)} g`, "gleiches Volumen → gleich viele Moleküle"],
               formulaHint: "Verhältnis = m(Gas) / m(Wasserstoff)",
               fields: [withSlips(numberField("Verhältnis =", ratio, "", 1), [round(mH / mX, 3), "Teile die Masse des schweren Gases durch die des Wasserstoffs."])],
               steps: [
                 "Gleich viele Moleküle in beiden Füllungen (Avogadro).",
-                `${fmt(mX, 3)} g / ${fmt(mH, 3)} g ≈ ${fmt(ratio, 1)}.`,
+                `${fmt(mX, 5)} g / ${fmt(mH, 5)} g ≈ ${fmt(ratio, 1)}.`,
                 `<strong>${fmt(ratio, 1)}-mal so schwer</strong>`,
               ],
             };
@@ -133,8 +136,8 @@ export const REAKTION_LESSONS_B: Lesson[] = [
             formulaHint: "m(Molekül X) = Verhältnis · m(H₂-Molekül) = Verhältnis · 2 u; Atommasse = Molekülmasse / 2",
             fields: [withSlips(numberField(`m(${gas.element}) =`, atom, "u", 1), [round(ratio * 2, 1), "Das ist die Masse des zweiatomigen Moleküls; teile durch 2."], [round(ratio / 2, 2), "Ein H₂-Molekül hat 2 u; die Molekülmasse ist Verhältnis · 2 u."])],
             steps: [
-              `m(${gas.formula}) = ${fmt(ratio, 1)} · 2 u = ${fmt(gas.M, 1)} u.`,
-              `Ein Molekül enthält 2 Atome: ${fmt(gas.M, 1)} u / 2.`,
+              `m(${gas.formula}) = ${fmt(ratio, 1)} · 2 u = ${fmt(2 * ratio, 1)} u.`,
+              `Ein Molekül enthält 2 Atome: ${fmt(2 * ratio, 1)} u / 2.`,
               `<strong>m(${gas.element}) = ${fmt(atom, 1)} u</strong>`,
             ],
           };

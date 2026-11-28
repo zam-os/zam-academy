@@ -23,7 +23,6 @@ import {
   fmtSigned,
   fmtTemp,
   GAS_REACTIONS,
-  gasMass,
   gasReactionResult,
   heatingCurveTemp,
   INDICATOR_SAMPLES,
@@ -53,6 +52,8 @@ import {
   stateOfMatter,
   VM_NORM,
   WEIGH_GASES,
+  weighedGasMass,
+  weighedRatio,
 } from "../chemistry/model";
 import { fmt, round } from "../exercises/format";
 import type {
@@ -949,13 +950,14 @@ export function makeLab(kind: LabKind): LabDefinition {
           range("vol", "Volumen der Gaskugel", 100, 500, 100, 100, "ml"),
         ],
         [
-          read("mass", "Masse der Gasfüllung", (v) => round(gasMass(v.vol, WEIGH_GASES[v.gas].M), 3), "g", 3),
-          read("massH2", "Masse gleich viel Wasserstoff", (v) => round(gasMass(v.vol, 2), 3), "g", 3),
-          read("relative", "Relative Molekülmasse (H-Atom = 1)", (v) => round((2 * WEIGH_GASES[v.gas].M) / 2, 1), "", 1),
+          read("mass", "Masse der Gasfüllung", (v) => `${fmt(weighedGasMass(v.vol, WEIGH_GASES[v.gas].M), 5)} g`),
+          read("massH2", "Masse gleich viel Wasserstoff", (v) => `${fmt(weighedGasMass(v.vol, 2), 5)} g`),
+          read("relative", "Relative Molekülmasse (H-Atom = 1) = 2 · m(Gas) / m(H₂)", (v) => round(2 * weighedRatio(v.vol, WEIGH_GASES[v.gas].M), 1), "", 1),
           read("atom", "Daraus: relative Atommasse", (v) => {
             const g = WEIGH_GASES[v.gas];
-            if (!g.element) return "Verbindung: Molekülmasse ist die Summe der Atommassen (12 + 2 · 16 = 44)";
-            return `${g.name}: ${g.atoms === 1 ? "einatomig" : "zweiatomige Moleküle"} → ${g.element} = ${fmt(g.M / g.atoms, 1)} u`;
+            const molecule = round(2 * weighedRatio(v.vol, g.M), 1);
+            if (!g.element) return `Verbindung: Molekülmasse ${fmt(molecule, 1)} ist die Summe der Atommassen (12 + 2 · 16 = 44)`;
+            return `${g.name}: ${g.atoms === 1 ? "einatomig" : "zweiatomige Moleküle"} → ${g.element} = ${fmt(molecule / g.atoms, 1)} u`;
           }),
         ],
         [
