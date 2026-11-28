@@ -1,10 +1,10 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
+	"status": "approved",
+	"approved": "2026-11-28",
 	"source_repository": "https://github.com/zam-os/zam",
 	"source_commit": "4aeaa8e3455937f8a53cd57e686ff98d602a0561",
-	"source": "Inventory checked on 2026-11-26 in tests/fixtures/curriculum/ of zam-os/zam. Proposal-only mapping for de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen (4 items: 2 A proposed, 0 B, 2 C keep-active). Until Thomas approves, cell.json ships without replaces or retired_items. Neighbouring grade-8 cell de-by:gymnasium-8-latein-ablativus-absolutus-konjunktive-consecutio is already owned by latein-gymnasium-7-l1 (PR #206, approved 2026-11-26) and is therefore excluded here.",
+	"source": "Thomas, Codex Desktop chat for the ZAM 0.70.0 Academy release on 2026-11-28: “Ich erteile hiermit die Freigaben für die übrigen Pakete. Alle können integriert werden.” The approval covers the proposed history transfers in this package.",
 	"sources": [
 		{
 			"cell_id": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
@@ -15,32 +15,32 @@
 	],
 	"rows": [
 		{
-			"legacy_cell_id": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
-			"legacy_item_id": "01K4T7A0000000000000000J01",
+			"de_by_cell": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
+			"de_by_id": "01K4T7A0000000000000000J01",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "l7-aci-passiv-check",
 			"reason": "Identical atomic tier-1 retrieval: rendering the Latin AcI subject accusative as a German nominative subject in a 'dass'-clause."
 		},
 		{
-			"legacy_cell_id": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
-			"legacy_item_id": "01K4T7A0000000000000000J02",
+			"de_by_cell": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
+			"de_by_id": "01K4T7A0000000000000000J02",
 			"category": "C",
 			"action": "keep-active",
 			"academy_slug": null,
 			"reason": "Composite multi-part synthesis card covering active AcI trigger verbs, three translation steps and active relative tenses (introduced in L2 grade 6 and split into atomic cards in this package); do not transfer history across split cards."
 		},
 		{
-			"legacy_cell_id": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
-			"legacy_item_id": "01K4T7A0000000000000000J03",
+			"de_by_cell": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
+			"de_by_id": "01K4T7A0000000000000000J03",
 			"category": "A",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"academy_slug": "l7-ppp-formen-check",
 			"reason": "Identical atomic tier-1 retrieval: time relation and voice of the Latin PPP (vorzeitig und Passiv)."
 		},
 		{
-			"legacy_cell_id": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
-			"legacy_item_id": "01K4T7A0000000000000000J04",
+			"de_by_cell": "de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen",
+			"de_by_id": "01K4T7A0000000000000000J04",
 			"category": "C",
 			"action": "keep-active",
 			"academy_slug": null,

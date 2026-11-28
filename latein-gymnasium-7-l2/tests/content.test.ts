@@ -255,12 +255,12 @@ describe("answer normalisation and deep links", () => {
 	});
 });
 
-describe("ZAM cell, identifier contract and proposal-only legacy mapping", () => {
-	it("pins all 160 ULIDs and enforces proposal-only mapping without replaces", () => {
+describe("ZAM cell, identifier contract and approved legacy mapping", () => {
+	it("pins all 160 ULIDs and checks the approved mapping", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
-		expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-11-28");
+		expect(cell).not.toHaveProperty("retired_items");
 		expect(
 			cell.atoms.map((a) => ({
 				id: a.id,
@@ -277,12 +277,12 @@ describe("ZAM cell, identifier contract and proposal-only legacy mapping", () =>
 		const legacyIds = legacyCell.atoms
 			.flatMap((a) => a.practice_items)
 			.map((i) => i.id);
-		expect(mapping.rows.map((r) => r.legacy_item_id).sort()).toEqual(
+		expect(mapping.rows.map((r) => r.de_by_id).sort()).toEqual(
 			legacyIds.sort(),
 		);
 		const allSlugs = items.map((i) => i.slug);
 		for (const row of mapping.rows) {
-			if (row.action === "propose-replace-after-approval") {
+			if (row.action === "replace") {
 				expect(allSlugs.filter((s) => s === row.academy_slug)).toHaveLength(1);
 			} else {
 				expect(row.action).toBe("keep-active");

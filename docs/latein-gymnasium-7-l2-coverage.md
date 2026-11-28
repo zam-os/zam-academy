@@ -40,24 +40,24 @@ Folgende Kompetenzerwartungen bereitet die App gezielt vor, ohne Präsenzunterri
 
 Geprüft in `zam-os/zam` (`main`, Commit `4aeaa8e3455937f8a53cd57e686ff98d602a0561`) am `2026-11-26`:
 
-### A. Direkte Klasse-7-Bestandszelle (`proposal-only`, `approved: null`)
+### A. Approved Grade 7 legacy mapping
 
 - **Zelle:** `de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen`
 - **Byte-exakter Snapshot:** `latein-gymnasium-7-l2/tests/fixtures/de-by-gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen-kvt.json` (SHA-256: `55eae4d0e1a12849f4bd74a46374391c2b6e7fb544c0f26bbb34018b1b2f365f`)
-- **Erstveröffentlichung ohne `replaces`/`retired_items`:** Gemäß Thomas’ Vorgabe vom 2026-10-22 erscheint `cell.json` zunächst ohne Verlaufsübertragung; alle 4 Alt-Karten bleiben aktiv, bis Thomas den Vorschlag ausdrücklich freigibt.
+- Thomas approved the two Grade 7 replacements on 2026-11-28. The other two Grade 7 cards stay active.
 
 | Alt-ID | Tier | Inhalt (Alt-Karte) | Vorschlag | Vorgeschlagener Nachfolger | Begründung |
 | --- | --- | --- | --- | --- | --- |
-| `01K4T7A0000000000000000J01` | Tier 1 | AcI-Subjektsakkusativ → Subjekt im Nominativ im dass-Satz | **A** (`propose-replace-after-approval`) | `l7-aci-passiv-check` | Gleiche atomare Abrufleistung |
+| `01K4T7A0000000000000000J01` | Tier 1 | AcI-Subjektsakkusativ → Subjekt im Nominativ im dass-Satz | **A** (`replace`) | `l7-aci-passiv-check` | Gleiche atomare Abrufleistung |
 | `01K4T7A0000000000000000J02` | Tier 2 | Mehrteilige AcI-Synthese (Kopfverben, 3 Schritte, Aktiv-Zeitverhältnisse) | **C** (`keep-active`) | — | Zusammengesetzte Mehrteilkarte (AcI aktiv startet in L2 schon in Jgst. 6); wird nicht auf mehrere atomare Karten aufgeteilt |
-| `01K4T7A0000000000000000J03` | Tier 1 | Bedeutung des PPP (vorzeitig und Passiv) | **A** (`propose-replace-after-approval`) | `l7-ppp-formen-check` | Gleiche atomare Abrufleistung |
+| `01K4T7A0000000000000000J03` | Tier 1 | Bedeutung des PPP (vorzeitig und Passiv) | **A** (`replace`) | `l7-ppp-formen-check` | Gleiche atomare Abrufleistung |
 | `01K4T7A0000000000000000J04` | Tier 2 | Mehrteilige PC-Synthese (PPP, PPA, KNG, 4 Übersetzungsmethoden) | **C** (`keep-active`) | — | Auf vier spezialisierte Lektionen/atomare Karten aufgeteilt; keine Verlaufsübertragung |
 
 ### B. Nachbarzelle aus Klasse 8 (bereits durch `latein-gymnasium-7-l1` zugeordnet)
 
 - **Zelle:** `de-by:gymnasium-8-latein-ablativus-absolutus-konjunktive-consecutio` (4 Items: `01K8G8K0000000000000000J01`–`J04`, SHA-256: `6874a4d44dfe2bc0f5ad80b53ea2d851c2baad4a44fcba698f70542799eb3684`)
 - **Befund:** Nach dem LehrplanPLUS Bayern für Latein als 2. Fremdsprache (L2) liegen der **Ablativus absolutus** (`J01`, `J02`) sowie **Irrealis und Consecutio temporum** (Teil von `J04`) bereits in **Klasse 7** (`L7 2.3`), während **Hortativ, Jussiv und Optativ** (`J03`, Teil von `J04`) erst in **Klasse 8** (`L8 2.3`) folgen.
-- **Handhabung:** Am `2026-11-26` (PR #206, Commit `e410fa2`) wurde die Verlaufsübertragung für `J01` und `J03` aus dieser Zelle bereits für `latein-gymnasium-7-l1` freigegeben und veröffentlicht (`J02` und `J04` bleiben aktiv). `latein-gymnasium-7-l2` beansprucht daher **keine** Karte aus dieser Zelle, sodass keine Doppelzuordnung entsteht. Umgekehrt hat `latein-gymnasium-7-l1` alle 4 Karten der Klasse-7-Altzelle (`de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen`) bewusst aktiv belassen, sodass der obige L7-L2-Vorschlag konfliktfrei ist.
+- **Handhabung:** Am `2026-11-26` (PR #206, Commit `e410fa2`) wurde die Verlaufsübertragung für `J01` und `J03` aus dieser Zelle bereits für `latein-gymnasium-7-l1` freigegeben und veröffentlicht (`J02` und `J04` bleiben aktiv). `latein-gymnasium-7-l2` beansprucht daher **keine** Karte aus dieser Zelle, sodass keine Doppelzuordnung entsteht. Umgekehrt hat `latein-gymnasium-7-l1` alle 4 Karten der Klasse-7-Altzelle (`de-by:gymnasium-7-latein-aci-partizipialkonstruktionen-deklinationen`) bewusst aktiv belassen, Each transfer therefore has one successor.
 
 ## 4. Verifizierte Quellen (`source-checks.json`)
 

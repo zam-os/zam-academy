@@ -1,7 +1,7 @@
 {
 	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
 	"tile_id": "zam-academy:latein-gymnasium-7-l2",
-	"version": "2026.11.1",
+	"version": "2026.11.2",
 	"title": "Latein 7 (2. Fremdsprache) Gymnasium (ZAM Academy)",
 	"description": "Latein als 2. Fremdsprache (L2) am Gymnasium Bayern: 40 Lektionen mit interaktiven Schaubildern und 8 Sprach-/Kulturmodellen, 120 Entdeckerzielen, 80 zweistufigen Aufgaben und 120 verknüpften ZAM-Lernkarten nach LehrplanPLUS Bayern.",
 	"publisher": "ZAM Academy",
@@ -847,6 +847,9 @@
 				{
 					"id": "01M8B73BPSM81ZR8CZ8B0Q6Q89",
 					"slug": "l7-aci-passiv-check",
+					"replaces": [
+						"01K4T7A0000000000000000J01"
+					],
 					"language": "de",
 					"tier": "tier1_fast",
 					"bloom_level": 1,
@@ -1031,6 +1034,9 @@
 				{
 					"id": "01M8B73BPS0QJQKHF23C5BK0TW",
 					"slug": "l7-ppp-formen-check",
+					"replaces": [
+						"01K4T7A0000000000000000J03"
+					],
 					"language": "de",
 					"tier": "tier1_fast",
 					"bloom_level": 1,

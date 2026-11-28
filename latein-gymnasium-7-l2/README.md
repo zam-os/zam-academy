@@ -21,7 +21,7 @@ Interaktives Trainingspaket für **Latein als 2. Fremdsprache (L2), Jahrgangsstu
 
 ## Grenzen und Ergänzung im Unterricht
 
-Lautes, quantitätsgerechtes Vortragen, Partner- und Gruppenarbeit, eigene Recherchen, Museumsbesuche (z. B. Archäologischer Park Cambodunum, Münchner Antikenmuseen) sowie Rückmeldungen der Lehrkraft ergänzen die App und sind in [coverage.json](coverage.json) als `supported` ausgewiesen. Lehrkraftprüfung und geprüfte Erklärvideos stehen noch aus (Version `0.0`).
+Lautes, quantitätsgerechtes Vortragen, Partner- und Gruppenarbeit, eigene Recherchen, Museumsbesuche (z. B. Archäologischer Park Cambodunum, Münchner Antikenmuseen) sowie Rückmeldungen der Lehrkraft ergänzen die App und sind in [coverage.json](coverage.json) als `supported` ausgewiesen. Lehrkraftprüfung und geprüfte Erklärvideos stehen noch aus (version `0.1`).
 
 ## Entwicklung & Prüfung
 
@@ -34,3 +34,5 @@ npm run package:zip  # Offline-ZIP in release/ + Integritätsprüfung
 ```
 
 Vollständige Dokumentation zu Lehrplanabgleich und Bestandsprüfung: [docs/latein-gymnasium-7-l2-coverage.md](../docs/latein-gymnasium-7-l2-coverage.md).
+
+Cell version `2026.11.2` transfers the two approved Grade 7 review histories for the AcI subject and the meaning of the PPP. The other two Grade 7 cards stay active. See the [migration record](replaces-de-by.json).
