@@ -14,7 +14,7 @@ LehrplanPLUS Bayern, Gymnasium, Jahrgangsstufe 8: **42 Lektionen**, **126 ZAM-Ka
 
 Am Gymnasium gibt es in Jahrgangsstufe 8 keine Zweige. Darum hat das Paket keine Zweigauswahl, und die Atome in [cell.json](cell.json) tragen kein Feld `track`.
 
-Ein Lektionsabschluss verlangt Schnellcheck, alle drei Laboraufträge und je drei richtige Aufgaben auf **beiden** Stufen. Fortschritt bleibt lokal im Browser. Eigenständige Arbeit in externen Tabellenkalkulations-, Funktionenplotter- oder dynamischen Geometrieprogrammen, händisches Zeichnen von Hyperbeln, Schrägbildern und Netzen, reale Mess- und Zufallsversuche sowie Internetrecherche und Präsentation von Lösungswegen bleiben Teil des Unterrichts (`status: "supported"` in [coverage.json](coverage.json)); die App übt die zugehörigen Begriffe, Begründungen und Berechnungen. Lehrkraftprüfung und Lehrervideos stehen noch aus (`version: "0.0"`).
+Ein Lektionsabschluss verlangt Schnellcheck, alle drei Laboraufträge und je drei richtige Aufgaben auf **beiden** Stufen. Fortschritt bleibt lokal im Browser. Eigenständige Arbeit in externen Tabellenkalkulations-, Funktionenplotter- oder dynamischen Geometrieprogrammen, händisches Zeichnen von Hyperbeln, Schrägbildern und Netzen, reale Mess- und Zufallsversuche sowie Internetrecherche und Präsentation von Lösungswegen bleiben Teil des Unterrichts (`status: "supported"` in [coverage.json](coverage.json)); die App übt die zugehörigen Begriffe, Begründungen und Berechnungen. Lehrkraftprüfung und Lehrervideos stehen noch aus (version `0.1`).
 
 ## Lehrplan und Nachbarjahrgänge
 
@@ -22,11 +22,11 @@ Der aktuelle offizielle [Fachlehrplan M8](https://www.lehrplanplus.bayern.de/fac
 
 Aus Mathematik 7 knüpfen Termstrukturen, das Distributivgesetz sowie die Äquivalenzumformungen bei Gleichungen an (`M8 LB 2` und `LB 4`). Inhalte aus Mathematik 9+ (quadratische Funktionen, Satz des Pythagoras, Strahlensätze, Trigonometrie, Pyramide/Kegel/Kugel, 1./2. Pfadregel und bedingte Wahrscheinlichkeit) werden nicht vorgezogen.
 
-## Karten und Bestandsabgleich (`proposal-only`)
+## Cards and legacy migration
 
 Eine Lektion besitzt genau ein Atom mit drei Karten in [cell.json](cell.json): zwei `tier1_fast`-Karten mit binärem `fast_check` und zwei kuratierten Distraktoren sowie eine `tier2_synthesis`-Karte mit `sample_solution` und kuratierten Distraktoren. Alle IDs sind frisch erzeugte ULIDs und in [public-contract.json](tests/fixtures/public-contract.json) festgehalten.
 
-Zwei bestehende `de-by`-Zellen für Mathematik 8 Gymnasium enthalten zusammen 8 Karten. Bytegleiche Schnappschüsse, Commit (`c92f4e383385ee487cd8b30f73b3bf3cb27b0860` in `zam-os/zam`) und SHA-256 stehen in [replaces-de-by.json](replaces-de-by.json). Die Zuordnung ist ein ungeprüfter Vorschlag (`status: "proposal-only"`, `approved: null`: **2 A-Vorschläge**, **0 B**, **6 C-Karten** `keep-active`), weshalb [cell.json](cell.json) bis zur Freigabe durch Thomas weder `replaces` noch `retired_items` enthält. Siehe [Abgleichdokumentation](../docs/mathematik-gymnasium-8-coverage.md).
+Cell version `2026.11.2` transfers the two approved review histories for the geometric interpretation of a unique linear-system solution and the area of a circle. The six other legacy cards stay active. See the [migration record](replaces-de-by.json) and the [coverage report](../docs/mathematik-gymnasium-8-coverage.md).
 
 ## Lokal starten und prüfen
 

@@ -39,25 +39,24 @@ Gemäß `AGENTS.md` § 1 sind Kompetenzerwartungen mit Werkzeug- oder Handlungsa
 - **Rückgriff auf M7:** Termstruktur, Distributivgesetz beim Ausklammern, binomische Formeln/Umformungsvorteile (soweit für Faktorisieren in LB 4 benötigt) und lineare Äquivalenzumformungen knüpfen direkt an Mathematik 7 Gymnasium an (`bt-1-erweitern-kuerzen`, `lg-1-aufstellen`).
 - **Keine Vorgriffe auf M9+:** Quadratische Funktionen und Parabelgleichungen, Satz des Pythagoras, Strahlensätze, Trigonometrie (Sinus/Kosinus/Tangens), Pyramide/Kegel/Kugel, allgemeine Pfadmultiplikationsregel (`1./2. Pfadregel`), Ziehen ohne Zurücklegen und bedingte Wahrscheinlichkeit werden nicht vorweggenommen. In LB 5 werden zweistufige Laplace-Experimente über Zählprinzip und gleichwahrscheinliche Pfade behandelt.
 
-## 4. Bestandsabgleich alter `de-by`-Zellen (`proposal-only`)
+## 4. Approved legacy ZAM card mapping
 
 Die zwei vorhandenen Jahrgangsstufen-8-Zellen aus `zam-os/zam` (`main`, Commit `c92f4e383385ee487cd8b30f73b3bf3cb27b0860`) liegen bytegleich als LF-Schnappschüsse in `mathematik-gymnasium-8/tests/fixtures/`. Benachbarte `de-by`-Zellen aus M7 (bereits von `mathematik-gymnasium-7` abgedeckt) und M9 (`Quadratische Funktionen`, `Pythagoras`, `Trigonometrie`, `Pyramide/Kegel/Kugel`, `Bedingte Wahrscheinlichkeit`) bleiben unberührt.
 
-Die Zuordnung in [`replaces-de-by.json`](../mathematik-gymnasium-8/replaces-de-by.json) ist ein reiner Vorschlag (`status: "proposal-only"`, `approved: null`): In [`cell.json`](../mathematik-gymnasium-8/cell.json) stehen **keine** `replaces` und **keine** `retired_items`, bis Thomas entscheidet.
+Thomas approved both Category A transfers on 2026-11-28. The other six items stay active. See the [migration record](../mathematik-gymnasium-8/replaces-de-by.json).
 
 | `de_by`-Zelle & Item-ID | Tier | Kategorie & Vorschlag | Vorgeschlagener Slug | Begründung |
 | --- | --- | --- | --- | --- |
 | `…lineare-funktionen-gleichungssysteme` · `…J01` | `tier1_fast` | **C** (`keep-active`) | `—` | Orthogonalität `g₂ ⊥ g₁` (`m₁·m₂ = −1`) kommt im LehrplanPLUS M8 Gymnasium nicht vor. |
 | `…lineare-funktionen-gleichungssysteme` · `…J02` | `tier2_synthesis` | **C** (`keep-active`) | `—` | 4-teilige Synthesekarte (Parameter, Nullstelle, Orthogonalität, Zweipunktgleichung). |
-| `…lineare-funktionen-gleichungssysteme` · `…J03` | `tier1_fast` | **A** (`propose-replace-after-approval`) | `lg-5-loesbarkeit-eindeutig` | Gleiche atomare Abfrage zur geometrischen Deutung einer eindeutigen 2×2-Lösung als einen Schnittpunkt. |
+| `…lineare-funktionen-gleichungssysteme` · `…J03` | `tier1_fast` | **A** (`replace`) | `lg-5-loesbarkeit-eindeutig` | Gleiche atomare Abfrage zur geometrischen Deutung einer eindeutigen 2×2-Lösung als einen Schnittpunkt. |
 | `…lineare-funktionen-gleichungssysteme` · `…J04` | `tier2_synthesis` | **C** (`keep-active`) | `—` | 5-teilige Synthesekarte über alle drei LGS-Verfahren, Lösungsfälle und Rechenaufgabe. |
 | `…wahrscheinlichkeit-kreisgeometrie-bruchterme` · `…J01` | `tier1_fast` | **C** (`keep-active`) | `—` | 1. Pfadregel (Pfadmultiplikation) gehört erst zu M9 LB 3; M8 zählt gleichwahrscheinliche Pfade über das Zählprinzip. |
 | `…wahrscheinlichkeit-kreisgeometrie-bruchterme` · `…J02` | `tier2_synthesis` | **C** (`keep-active`) | `—` | Mehrteilige Synthesekarte inkl. 1./2. Pfadregel und Ziehen ohne Zurücklegen (M9). |
-| `…wahrscheinlichkeit-kreisgeometrie-bruchterme` · `…J03` | `tier1_fast` | **A** (`propose-replace-after-approval`) | `kz-2-kreisflaeche-formel` | Gleiche atomare Wissensabfrage zur Kreisflächenformel `A = π · r²`. |
+| `…wahrscheinlichkeit-kreisgeometrie-bruchterme` · `…J03` | `tier1_fast` | **A** (`replace`) | `kz-2-kreisflaeche-formel` | Gleiche atomare Wissensabfrage zur Kreisflächenformel `A = π · r²`. |
 | `…wahrscheinlichkeit-kreisgeometrie-bruchterme` · `…J04` | `tier2_synthesis` | **C** (`keep-active`) | `—` | Sammelkarte über Kreis/Sektor (`LB 7`) und Bruchterme (`LB 4`) über zwei Lernbereiche hinweg. |
 
 ## 5. Offene Punkte vor Freigabe
 
 - **Lehrkraftprüfung:** Paket startet bei Version `0.0` (`publication.json`).
 - **Lehrervideos:** Noch nicht ergänzt; werden nach `AGENTS.md` § 4 in einem eigenen Schritt nachgetragen und per YouTube-oEmbed verifiziert.
-- **Mapping-Freigabe:** `replaces-de-by.json` steht auf `approved: null`; der Katalogschritt bleibt solange auf Vorschlag ohne Verlaufübertrag.
