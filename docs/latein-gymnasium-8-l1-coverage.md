@@ -36,7 +36,7 @@ Geprüft am `zam-os/zam`-Stand `c92f4e383385ee487cd8b30f73b3bf3cb27b0860` (`test
 
 | Altzelle | Alte ID | Kategorie | Vorgeschlagene Aktion & Nachfolger-Slug | Begründung |
 | --- | --- | --- | --- | --- |
-| `de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere` | `01K8G9K0000000000000000J01` | A | `propose-replace-after-approval` → `l8-gerundiv-praedikativ-check` | Identische atomare Tier-1-Abfrage zur Bedeutung von `Carthago delenda est` („Karthago muss zerstört werden“), im LehrplanPLUS bereits in Jgst. 8 (L8 2.2/2.3). |
+| `de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere` | `01K8G9K0000000000000000J01` | A | `replace` → `l8-gerundiv-praedikativ-check` | Identische atomare Tier-1-Abfrage zur Bedeutung von `Carthago delenda est` („Karthago muss zerstört werden“), im LehrplanPLUS bereits in Jgst. 8 (L8 2.2/2.3). |
 | `de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere` | `01K8G9K0000000000000000J02` | C | `keep-active` | Mehrteilige Tier-2-Kompositkarte über Gerundium, attributives/prädikatives Gerundiv und *dativus auctoris* zusammen; kein einzelner Nachfolger ersetzt die Gesamtkarte. |
 | `de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere` | `01K8G9K0000000000000000J03` | C | `keep-active` | Erzähltechnik der 3. Person in Caesars *De bello Gallico* gehört in Klasse 9 (L9 1.2). |
 | `de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere` | `01K8G9K0000000000000000J04` | C | `keep-active` | Kompositkarte zu Caesars *Commentarii* gehört zu Jgst. 9 und bleibt dort unverändert aktiv. |
@@ -45,7 +45,7 @@ Geprüft am `zam-os/zam`-Stand `c92f4e383385ee487cd8b30f73b3bf3cb27b0860` (`test
 
 Die ältere Zelle `de-by:gymnasium-8-latein-ablativus-absolutus-konjunktive-consecutio` (`01K8G8K0000000000000000J01`–`J04`, `sha256` `6874a4d44dfe2bc0f5ad80b53ea2d851c2baad4a44fcba698f70542799eb3684`) behandelt Ablativus absolutus, Hortativ und *consecutio temporum*. Nach dem geltenden LehrplanPLUS für Latein L1 liegen diese Inhalte in **Klasse 7** und wurden am 26. November 2026 in [`latein-gymnasium-7-l1`](../latein-gymnasium-7-l1/replaces-de-by.json) (PR #206) vollständig geprüft und durch Thomas freigegeben (`J01`, `J03` ersetzt; `J02`, `J04` aktiv belassen). `latein-gymnasium-8-l1` beansprucht daher keine Karte aus dieser Zelle, damit jede Altkarte eindeutig genau einem Paket zugeordnet bleibt.
 
-[`latein-gymnasium-8-l1/replaces-de-by.json`](../latein-gymnasium-8-l1/replaces-de-by.json) hat den Status **`proposal-only`** (`"approved": null`); `cell.json` liefert bis zur ausdrücklichen Freigabe durch Thomas für `01K8G9K0000000000000000J01` weder `replaces` noch `retired_items`.
+Thomas approved the Grade 9 transfer for `01K8G9K0000000000000000J01` on 2026-11-28. The other three legacy cards stay active. See the [migration record](../latein-gymnasium-8-l1/replaces-de-by.json).
 
 ## Geprüfte Quellen (`source-checks.json`)
 
