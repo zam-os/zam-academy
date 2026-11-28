@@ -233,23 +233,25 @@ describe("ZAM", () => {
     expect(pathLesson(progress).id).toBe("stromkreis");
   });
 
-  it("accounts for every legacy item with proposal-only actions", () => {
+  it("binds exactly the approved legacy histories to existing cards", () => {
     const fixtures = Object.values(
       import.meta.glob("./fixtures/*.json", { eager: true, import: "default" }),
     ) as { atoms: { practice_items: { id: string }[] }[] }[];
     const oldIds = fixtures.flatMap((cell) =>
       cell.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
     );
-    const slugs = tile.atoms.flatMap((atom) =>
-      atom.practice_items.map((item) => item.slug),
+    const items: { slug: string; replaces?: string[] }[] = tile.atoms.flatMap(
+      (atom) => atom.practice_items,
     );
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+    const replacements = items.flatMap((item) =>
+      (item.replaces ?? []).map((id) => [id, item.slug]),
+    );
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(mapping.source).toContain("Übernahme der Lernhistorien genehmigt");
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(20);
-      expect(row.action).toBe(
-        row.category === "A" ? "propose-replace-after-approval" : "keep-active",
-      );
+      expect(row.action).toBe(row.category === "A" ? "replace" : "keep-active");
       expect(row.academy_slug === null).toBe(row.category === "C");
     }
     expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual(
@@ -257,15 +259,13 @@ describe("ZAM", () => {
     );
     expect(oldIds).toHaveLength(24);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(7);
-    const proposed = mapping.rows.flatMap((row) =>
-      row.academy_slug ? [row.academy_slug] : [],
+    const approved = mapping.rows
+      .filter((row) => row.category === "A")
+      .map((row) => [row.de_by_id, row.academy_slug]);
+    expect(new Set(approved.map(([, slug]) => slug)).size).toBe(
+      approved.length,
     );
-    expect(new Set(proposed).size).toBe(proposed.length);
-    expect(
-      proposed.every(
-        (slug) => slugs.filter((value) => value === slug).length === 1,
-      ),
-    ).toBe(true);
-    expect(JSON.stringify(tile)).not.toMatch(/"(replaces|retired_items)":/);
+    expect(replacements.sort()).toEqual(approved.sort());
+    expect(tile).not.toHaveProperty("retired_items");
   });
 });
