@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "approved": null,
-  "status": "proposal-only",
-  "source": null,
+  "approved": "2026-11-28",
+  "status": "approved",
+  "source": "Thomas, Codex Desktop chat for the ZAM 0.70.0 Academy release on 2026-11-28: “Ich erteile hiermit die Freigaben für die übrigen Pakete. Alle können integriert werden.” The approval covers the proposed history transfers in this package.",
   "source_repository": "zam-os/zam",
   "source_commit": "c92f4e383385ee487cd8b30f73b3bf3cb27b0860",
   "sources": [
@@ -42,7 +42,7 @@
       "de_by_question": "Welche geometrische Interpretation hat ein lineares 2x2 Gleichungssystem, wenn es genau EINE eindeutige Lösung (x | y) besitzt?",
       "category": "A",
       "academy_slug": "lg-5-loesbarkeit-eindeutig",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Gleiche atomare Abfrage zur geometrischen Deutung eines eindeutig lösbaren 2×2-LGS als genau einen Geradenschnittpunkt."
     },
     {
@@ -78,7 +78,7 @@
       "de_by_question": "Wie lautet die exakte mathematische Formel für den Flächeninhalt A eines Kreises mit dem Radius r?",
       "category": "A",
       "academy_slug": "kz-2-kreisflaeche-formel",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Gleiche atomare Wissensabfrage zur exakten Flächeninhaltsformel A = π·r² des Kreises."
     },
     {

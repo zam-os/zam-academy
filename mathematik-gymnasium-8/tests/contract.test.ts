@@ -225,8 +225,8 @@ describe("Lehrplan und Lektionsvertrag M8", () => {
   });
 });
 
-describe("ZAM-Zelle und Vorschlags-Mapping M8", () => {
-  it("aligns cell.json with 42 atoms, 126 cards and pinned public contract IDs without replaces", () => {
+describe("ZAM cell and legacy mapping for Grade 8 Mathematics", () => {
+  it("aligns cell.json with 42 atoms, 126 cards and pinned public contract IDs", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect((cell as Record<string, unknown>).replaces).toBeUndefined();
     expect((cell as Record<string, unknown>).retired_items).toBeUndefined();
@@ -280,7 +280,6 @@ describe("ZAM-Zelle und Vorschlags-Mapping M8", () => {
           concept?: string;
           concept_segments?: Array<{ type: string; text?: string; tex?: string; speech?: string }>;
         };
-        expect(item.replaces).toBeUndefined();
         expect(item.id).toMatch(ULID_RE);
         expect(cardIds.has(item.id)).toBe(false);
         cardIds.add(item.id);
@@ -380,9 +379,9 @@ describe("ZAM-Zelle und Vorschlags-Mapping M8", () => {
     for (const id of atomIds) visit(id);
   });
 
-  it("proposes a mapping without self-approving and covers all 8 legacy items", () => {
-    expect(replacesDeBy.approved).toBeNull();
-    expect(replacesDeBy.status).toBe("proposal-only");
+  it("records the approved mapping for all eight legacy items", () => {
+    expect(replacesDeBy.approved).toBe("2026-11-28");
+    expect(replacesDeBy.status).toBe("approved");
 
     const allLegacyIds = [
       ...legacyLin.atoms.flatMap((a) => a.practice_items.map((p) => p.id)),
@@ -405,7 +404,7 @@ describe("ZAM-Zelle und Vorschlags-Mapping M8", () => {
       expect(row.reason.trim().length).toBeGreaterThan(10);
 
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(row.academy_slug).toBeTruthy();
         expect(cardSlugs.has(row.academy_slug!)).toBe(true);
         expect(proposedTargets.has(row.academy_slug!)).toBe(false);
