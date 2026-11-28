@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:geschichte-gymnasium-7",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "title": "Geschichte 7 Gymnasium (ZAM Academy)",
   "description": "Geschichte 7 Gymnasium Bayern (LehrplanPLUS): König und Reich im Mittelalter, Leben und Kultur im Mittelalter, Kreuzzüge, Renaissance und Entdeckungen, Wirtschaft und Handel im Längsschnitt, das konfessionelle Zeitalter, Absolutismus und Barock sowie Bauwerke als Ausdruck politischen Denkens.",
   "publisher": "ZAM Academy",
@@ -2165,6 +2165,9 @@
         {
           "id": "01M8B8FZB3Z67YHPYPXNWVX184",
           "slug": "gg7-buchdruck-check",
+          "replaces": [
+            "01K4H7M0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -3527,6 +3530,9 @@
         {
           "id": "01M8B8FZB35J42P0NE2E3T0H19",
           "slug": "gg7-kaiserpfalz-aachen-check",
+          "replaces": [
+            "01K4H7M0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

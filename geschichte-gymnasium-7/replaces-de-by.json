@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "Proposal for Thomas: 2 A rows (single tier-1 replacements), 0 B, 2 C rows kept active. Until approval the cell declares no replaces and no retired_items. The neighbouring Grade 8 cell de-by:gymnasium-8-geschichte-absolutismus-franzoesische-revolution-1848 holds absolutism content that LehrplanPLUS now teaches in Grade 7 LB 6; no row is proposed for it here (see docs/geschichte-gymnasium-7-coverage.md).",
+  "status": "approved",
+  "approved": "2026-11-28",
+  "source": "Thomas, Codex Desktop chat for the ZAM 0.70.0 Academy release on 2026-11-28: “Ich erteile hiermit die Freigaben für die übrigen Pakete. Alle können integriert werden.” The approval covers the proposed history transfers in this package.",
+  "note": "Two Grade 7 legacy items have approved successors. Two Grade 7 items stay active. Grade 8 remains outside this mapping.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "4aeaa8e3455937f8a53cd57e686ff98d602a0561",
   "sources": [
@@ -21,7 +22,7 @@
       "de_by_question": "An welchem historischen Weihnachtstag wurde der Frankenkönig Karl der Große in Rom von Papst Leo III. zum ersten weströmischen Kaiser des Mittelalters gekrönt?",
       "category": "A",
       "academy_slug": "gg7-kaiserpfalz-aachen-check",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same atomic retrieval: the date of Charlemagne's imperial coronation in Rome (25 December 800). LehrplanPLUS lists „800 Kaiserkrönung Karls des Großen“ among the Grundlegende Daten of Grade 7 LB 7 (Bauwerke als Ausdruck politischen Denkens); the successor check asks exactly this date in gg7-kaiserpfalz-aachen. The Grade 6 package treats the topic as Grade 6 LB 6 and left this item untouched by Thomas's decision of 2026-11-19, so no package maps it twice."
     },
     {
@@ -39,7 +40,7 @@
       "de_by_question": "Welche bahnbrechende Erfindung von Johannes Gutenberg um das Jahr 1450 ermöglichte die explosionsartige Verbreitung der reformatorischen Ideen Martin Luthers?",
       "category": "A",
       "academy_slug": "gg7-buchdruck-check",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same atomic retrieval: Gutenberg's invention around 1450, printing with movable metal type. The successor check asks for this invention by name and answer; the legacy question frames it with Luther's ideas, which is context, not a different answer."
     },
     {

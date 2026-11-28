@@ -396,8 +396,8 @@ describe("Coverage matrix, ZAM cell, and legacy proposal contract", () => {
     }
   });
 
-  it("matches publication 0.0, public-contract ULIDs, and ZAM cell standards", () => {
-    expect(publication).toEqual({ schema: 1, status: "ready", version: "0.0" });
+  it("matches publication 0.1, public-contract ULIDs, and ZAM cell standards", () => {
+    expect(publication).toEqual({ schema: 1, status: "ready", version: "0.1" });
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.title).toBe(ZAM_CELL_TITLE);
     expect(cell.atoms).toHaveLength(41);
@@ -439,7 +439,6 @@ describe("Coverage matrix, ZAM cell, and legacy proposal contract", () => {
         expect(allUlids.has(String(item.id))).toBe(false);
         allUlids.add(String(item.id));
         expect(item.source_link).toBe(expectedLink);
-        expect("replaces" in item).toBe(false);
         expect(String(item.question)).not.toMatch(DIGIT_DOT_DIGIT_RE);
 
         if (j === 0) {
@@ -467,12 +466,12 @@ describe("Coverage matrix, ZAM cell, and legacy proposal contract", () => {
 
     expect(atomSlugs).toEqual(lessonSlugs);
     expect(allUlids.size).toBe(123);
-    expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
+    expect(cell).not.toHaveProperty("retired_items");
   });
 
-  it("proposes a mapping for every legacy Grade 7 item without approving it", () => {
-    expect(replaces.status).toBe("proposal-only");
-    expect(replaces.approved).toBeNull();
+  it("records the approved mapping for every legacy Grade 7 item", () => {
+    expect(replaces.status).toBe("approved");
+    expect(replaces.approved).toBe("2026-11-28");
     expect(replaces.sources).toHaveLength(1);
     expect(replaces.sources[0].sha256).toMatch(/^[0-9a-f]{64}$/);
     expect(replaces.sources[0].tile_id).toBe(legacyG7.tile_id);
@@ -513,7 +512,7 @@ describe("Coverage matrix, ZAM cell, and legacy proposal contract", () => {
       expect(row.reason.length).toBeGreaterThan(40);
       categories[row.category as "A" | "B" | "C"]++;
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(itemsBySlug.has(row.academy_slug!)).toBe(true);
         expect(proposed.has(row.academy_slug!)).toBe(false);
         proposed.add(row.academy_slug!);

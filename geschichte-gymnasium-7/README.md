@@ -23,7 +23,7 @@ Every lesson has an explanation, Grundwissen tags, at least one figure, a quick 
 - **Offline visuals:** 59 SVG figures and Natural-Earth maps (`src/data/maps.json`, see `src/data/NOTICE.md`), 17 interactive models with 51 exploration goals, a Lernpfad panorama and a timeline. No third-party embeds, analytics, external fonts or background requests.
 - **Sources:** 203 links, each fetched once on 26 November 2026 and labelled with its real page title ([docs/geschichte-gymnasium-7-coverage.md](../docs/geschichte-gymnasium-7-coverage.md)); they open only when clicked. Source excerpts (Widukind, Ibn al-Athir, Jakob Fugger) are simplified renderings made for the app and say so.
 - **Local persistence:** progress, theme and the learner's own answers stay in this browser under `geschichte_gy7_academy_progress_v1` and `geschichte_gy7_theme`; „Lokalen Fortschritt zurücksetzen“ also deletes the texts. The app never reads, rates or sends them.
-- **Teacher videos:** not included in this initial `0.0` version (AGENTS.md §4).
+- **Teacher videos:** not included in this package (AGENTS.md §4).
 
 ## Development & Offline Bundle
 
@@ -39,4 +39,4 @@ npm run package:zip   # dist/index.html and release/ZAM-Academy-Geschichte-7-Gym
 ## ZAM Cell & Legacy Inventory
 
 - [cell.json](cell.json) (`zam-academy:geschichte-gymnasium-7`) holds 41 atoms (one per lesson) and 82 cards: a binary `tier1_fast` check and a `tier2_synthesis` recall per lesson, 123 ULIDs pinned in [tests/fixtures/public-contract.json](tests/fixtures/public-contract.json). Every card links to `https://academy.zam-os.org/geschichte-gymnasium-7/#lesson=<id>`.
-- [replaces-de-by.json](replaces-de-by.json) is a **proposal** (`"status": "proposal-only"`, `"approved": null`) for the four items of `de-by:gymnasium-7-geschichte-mittelalter-frankenreich-staedte-kreuzzuege-reformation`: 2 A (Kaiserkrönung 800, Gutenberg's printing press), 0 B, 2 C kept active. The cell declares no `replaces` or `retired_items` until Thomas approves the mapping. The byte-exact legacy snapshot lives in `tests/fixtures/`.
+- [The approved mapping](replaces-de-by.json) transfers the reviews for Charlemagne’s coronation in 800 and Gutenberg’s printing press. The other two Grade 7 cards stay active. The byte-exact legacy snapshot lives in `tests/fixtures/`.
