@@ -10,4 +10,6 @@ The curriculum calls for at least four of the six common student experiments to 
 
 The [approved mapping](../physik-gymnasium-8/replaces-de-by.json) inventories 24 items in six legacy card sets from Grades 7–9. The recorded hashes refer to the exact fixture bytes in zam-os/zam. Seven category A rows transfer their histories: four from the Grade 7 forces and optics sets and three from the Grade 9 circuit and dynamics sets. The current curriculum teaches those retrievals in Grade 8. The Grade 8 energy, machines and thermodynamics sets and the other out-of-scope or differently scoped prompts account for the 17 keep-active entries.
 
+The [Grade 7 proposal](../physik-gymnasium-7/replaces-de-by.json) lists the four overlapping IDs as keep-active and assigns them no successor. Their approved transfers are recorded here in Grade 8.
+
 Cell version `2026.11.2` binds each approved old ID to its existing Academy successor. The 20 atom IDs, all 60 card IDs, and their lesson anchors remain stable. The migration check installs the cell in temporary libraries, tests an upgrade from the first Academy cell, and compares card state and reviews. If the same learner has both cards for any proposed replacement, the cell update fails atomically and preserves both histories.
