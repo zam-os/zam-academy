@@ -27,7 +27,7 @@ try {
 		initialize: true,
 		useConfiguredCloud: false,
 	});
-	// Install legacy grade-7 cell first to prove our proposal-only cell preserves all existing histories untouched.
+	// Seed review histories before installing the new version.
 	await zam.installKvtTile(db, legacyTile);
 	const user = tile.atoms[0].id;
 	const legacyItems = legacyTile.atoms.flatMap((a) => a.practice_items);
@@ -49,29 +49,36 @@ try {
 
 	await zam.installKvtTile(db, tile);
 	const items = tile.atoms.flatMap((a) => a.practice_items);
+	const replacements = new Map(
+		items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.id])),
+	);
+	const successorIds = new Set(replacements.values());
 	assert.equal(items.length, 120);
 	for (const item of items) {
 		const card = await zam.ensureCard(db, item.id, user);
-		assert.equal(card.reps, 0);
+		assert.equal(card.reps, successorIds.has(item.id) ? 1 : 0);
 		assert.equal(
 			(await zam.getTokenById(db, item.id)).source_link,
 			item.source_link,
 		);
 	}
 
-	// Repeat install is idempotent and leaves all legacy histories untouched.
+	// Repeat install is idempotent and keeps the rebound review histories.
 	const snapshot = async () => ({
 		cards: await db.prepare("SELECT * FROM cards ORDER BY id").all(),
 		reviews: await db.prepare("SELECT * FROM review_logs ORDER BY id").all(),
 	});
 	const before = await snapshot();
-	assert.equal(before.cards.length, 124);
-	assert.deepEqual(before.reviews, legacyBefore);
+	assert.equal(before.cards.length, 122);
+	assert.deepEqual(
+		before.reviews,
+		legacyBefore.map((row) => ({ ...row, token_id: replacements.get(row.token_id) ?? row.token_id })),
+	);
 	await zam.installKvtTile(db, tile);
 	assert.deepEqual(await snapshot(), before);
 
 	console.log(
-		"ok: 120 Latein-7 cards install and enrol cleanly; all 4 legacy de-by review histories remain untouched; repeat install is idempotent.",
+		"ok: 120 Latein-7 cards install and enrol cleanly; two legacy histories move to their approved successors; repeat install is idempotent.",
 	);
 } finally {
 	if (db) await db.close();
