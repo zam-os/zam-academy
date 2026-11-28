@@ -84,26 +84,26 @@ Three lessons show short source excerpts. All are medieval or early modern texts
 
 The broadsheet in the `flugblatt` model is a strongly simplified drawing modelled on the *Passional Christi und Antichristi* (1521), labelled as such. No current statistics are given from memory; the Welthandel lesson sends learners to the Statistisches Bundesamt.
 
-## Legacy ZAM card mapping (proposal, not approved)
+## Approved legacy ZAM card mapping
 
-`geschichte-gymnasium-7/replaces-de-by.json` has `"status": "proposal-only"` and `"approved": null`. The cell declares **no** `replaces` and **no** `retired_items`, so it needs no approval to publish (Thomas's default of 2026-10-22).
+Thomas approved both Grade 7 history transfers on 2026-11-28. The two other cards stay active. See the [migration record](../geschichte-gymnasium-7/replaces-de-by.json).
 
 Source: `de-by:gymnasium-7-geschichte-mittelalter-frankenreich-staedte-kreuzzuege-reformation` (version 2026.08.1) from zam-os/zam commit `4aeaa8e3455937f8a53cd57e686ff98d602a0561`, byte-exact snapshot `tests/fixtures/de-by-gymnasium-7-geschichte-mittelalter-frankenreich-staedte-kreuzzuege-reformation-kvt.json`, SHA-256 `c7671e30d5731c2bce71d3420758c9c550425fb3f927fdc12c832a9ce609351a` (checked by `check-curriculum.mjs`).
 
 | Old item | Old card (short) | Cat. | Proposed action | Successor |
 | --- | --- | --- | --- | --- |
-| `01K4H7M0000000000000000J01` | An welchem historischen Weihnachtstag wurde der Frankenkönig Karl der Große in Rom von Pap… | A | `propose-replace-after-approval` | `gg7-kaiserpfalz-aachen-check` |
+| `01K4H7M0000000000000000J01` | An welchem historischen Weihnachtstag wurde der Frankenkönig Karl der Große in Rom von Pap… | A | `replace` | `gg7-kaiserpfalz-aachen-check` |
 | `01K4H7M0000000000000000J02` | Analysiere die Herrschaftsstrukturen des europäischen Mittelalters: 1. Das Frankenreich & … | C | `keep-active` | – |
-| `01K4H7M0000000000000000J03` | Welche bahnbrechende Erfindung von Johannes Gutenberg um das Jahr 1450 ermöglichte die exp… | A | `propose-replace-after-approval` | `gg7-buchdruck-check` |
+| `01K4H7M0000000000000000J03` | Welche bahnbrechende Erfindung von Johannes Gutenberg um das Jahr 1450 ermöglichte die exp… | A | `replace` | `gg7-buchdruck-check` |
 | `01K4H7M0000000000000000J04` | Analysiere den Übergang vom Hochmittelalter zur Frühen Neuzeit in 4 Dimensionen: 1. Die mi… | C | `keep-active` | – |
 
 **Summary for Thomas: 2 A, 0 B, 2 C (kept active).** Reasons per row are in the JSON file.
 
 ### Questions for Thomas
 
-1. **J01 (Kaiserkrönung 800):** the Grade 6 package left this item untouched (your decision of 2026-11-19). Grade 7 LB 7 lists „800 Kaiserkrönung Karls des Großen“ as a Grundlegendes Datum, so `gg7-kaiserpfalz-aachen-check` is proposed as its A successor. Do you agree that Grade 7 takes it over?
+1. Grade 7 takes over the coronation card. The Grade 6 package kept it active on 2026-11-19.
 2. **J02 and J04** are multi-part syntheses whose parts are spread over many new cards; they stay active as C. As for Grade 6, you may prefer to remove the old cell from ZAM's bundled cells in the follow-up `academy:sync` instead of retiring items.
-3. **Neighbouring Grade 8 cell** `de-by:gymnasium-8-geschichte-absolutismus-franzoesische-revolution-1848`: its item J02 combines Absolutismus (now Grade 7 LB 6) with the Aufklärung (Grade 8); J01 (Montesquieu) is Grade 8. No row is proposed here. Should Grade 7 take any of it over, or should it stay with a future Grade 8 package?
+3. The Grade 8 cell stays outside the Grade 7 migration.
 
 ## Verified sources (203 URLs, checked 2026-11-26)
 
