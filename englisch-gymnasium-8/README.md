@@ -43,5 +43,5 @@ workshop across screen sizes and themes, and checks saved progress and reset.
 See the [curriculum matrix](coverage.json), [source-title checks](source-checks.json)
 and [curriculum and legacy notes](../docs/englisch-gymnasium-8-coverage.md).
 The [ZAM cell](cell.json) uses stable lesson deep links. The [legacy
-inventory](replaces-de-by.json) is proposal-only. Package version 0.0 awaits
-teacher review.
+inventory](replaces-de-by.json) records the approved decision to keep all four
+Grade 8 legacy cards active. Package version 0.0 awaits teacher review.

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
 import checks from "../source-checks.json";
-import proposal from "../replaces-de-by.json";
+import mapping from "../replaces-de-by.json";
 import legacy from "./fixtures/de-by-gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa-kvt.json";
 import contract from "./fixtures/public-contract.json";
 import { LESSONS, SOURCES, STAGES } from "../src/curriculum";
@@ -183,23 +183,19 @@ describe("curriculum and lesson contracts", () => {
 			expect(LESSONS.some(({ id }) => id === lesson)).toBe(true);
 	});
 
-	it("keeps the proposal-only legacy inventory complete without claiming replacements", () => {
+	it("keeps all approved Grade 8 legacy cards active", () => {
 		const itemIds = legacy.atoms.flatMap(({ practice_items }) =>
 			practice_items.map(({ id }) => id),
 		);
-		expect(proposal.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual(itemIds.sort());
-		expect(proposal.status).toBe("proposal-only");
-		expect(proposal.approved).toBeNull();
-		expect(proposal.rows.every((row) => row.category === "C" && row.action === "keep-active")).toBe(
+		expect(mapping.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual(itemIds.sort());
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-11-29");
+		expect(mapping.rows.every((row) => row.category === "C" && row.action === "keep-active")).toBe(
 			true,
 		);
 		expect(cell).not.toHaveProperty("replaces");
 		for (const atom of cell.atoms) expect(atom).not.toHaveProperty("replaces");
-		const itemSlugs = cell.atoms.flatMap((a) => a.practice_items.map((i) => i.slug));
-		for (const row of proposal.rows) {
-			if (row.academy_slug)
-				expect(itemSlugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);
-		}
+		for (const row of mapping.rows) expect(row.academy_slug).toBeNull();
 		expect(cell.atoms.flatMap((a) => a.practice_items).filter((i) => "replaces" in i)).toEqual([]);
 	});
 });

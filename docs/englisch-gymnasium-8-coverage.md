@@ -40,11 +40,11 @@ fictional classroom materials are original exercises.
 
 ## Legacy cards
 
-The proposal inventories all four items from the [Grade 8 legacy cell][legacy8].
-The checked-in fixture matches the bytes at the cited ZAM revision. There are
-zero A, zero B and four C entries.
+Thomas approved the [legacy inventory][mapping8] on 2026-11-29. All four items
+from the [Grade 8 legacy cell][legacy8] remain active (0 A, 0 B, 4 C). The
+checked-in fixture matches the bytes at the cited ZAM revision.
 
-| Item | Proposed disposition and reason |
+| Item | Approved disposition and reason |
 | --- | --- |
 | J01 | Keep active. The full backshift retrieval belongs to Grade 9. |
 | J02 | Keep active. The synthesis combines Grade 7 past perfect, Grade 8 passive and Grade 9 full reported speech. |
@@ -54,10 +54,9 @@ zero A, zero B and four C entries.
 The Grade 7 cell remains under the existing [approved Grade 7 decision][mapping7].
 The [neighbouring Grade 9 cell][legacy9] includes one item, J01, whose
 `stop doing` and `stop to do` distinction fits both Grade 8 language tracks.
-The two Grade 8 proposals leave it pending so one package can be designated
-as its owner. Its other items combine Grade 9 topics or concern the
-Commonwealth and the British Empire. The new cell has no history links or
-retirements.
+Its ownership is a separate decision for the two Grade 8 packages. The other
+items combine Grade 9 topics or concern the Commonwealth and the British
+Empire. The new cell has no history links or retirements.
 
 [e7]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/1-fremdsprache
 [e8]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache
@@ -65,3 +64,4 @@ retirements.
 [legacy8]: https://github.com/zam-os/zam/blob/9befcb949a97ebdf9fc95c3cfa8a3befabc31244/tests/fixtures/curriculum/de-by-gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa-kvt.json
 [legacy9]: https://github.com/zam-os/zam/blob/9befcb949a97ebdf9fc95c3cfa8a3befabc31244/tests/fixtures/curriculum/de-by-gymnasium-9-englisch-participles-gerund-british-empire-commonwealth-kvt.json
 [mapping7]: ../englisch-2fs-gymnasium-7/replaces-de-by.json
+[mapping8]: ../englisch-gymnasium-8/replaces-de-by.json
