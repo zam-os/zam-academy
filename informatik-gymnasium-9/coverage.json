@@ -1,0 +1,342 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/informatik",
+  "checked": "2026-11-29",
+  "curriculum_sha256": "1743dd37ba6b5e25827f89c2496dcc2f36a24ce978c7a061c7552b0dd9911b30",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "informatik",
+  "focus": "Fachlehrplan Informatik 9 (NTG)",
+  "track": "NTG: Informatik 9 wird nur in der naturwissenschaftlich-technologischen Ausbildungsrichtung unterrichtet; alle Lektionen tragen tracks [\"NTG\"], alle Atome binden track \"NTG\".",
+  "hours": "ca. 56 Std. (LB 1 ca. 14 Std., LB 2 ca. 10 Std., LB 3 ca. 26 Std., LB 4 ca. 6 Std.).",
+  "note": "Am bayerischen Gymnasium gibt es keinen Fachlehrplan Informatik 8 (Fachprofil Informatik: Jahrgangsstufen 6 und 7 in Natur und Technik, 9 und 10 im NTG, 11 für alle). Dieses Paket deckt die vier Lernbereiche von Informatik 9 (NTG) in 19 Lektionen ab.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": "1",
+      "position": 1,
+      "competence": "abstrahieren Daten verarbeitende Prozesse mit mehreren Eingaben und einer Ausgabe zu Funktionen.",
+      "lessons": [
+        "inf9-funktion-datenfluss"
+      ],
+      "status": "implemented",
+      "evidence": "inf9-funktion-datenfluss deutet Notenrechner, Kasse und Funktionsmaschine als Daten verarbeitende Prozesse mit mehreren Eingaben und genau einer Ausgabe; Werkstatt mit SUMME, MITTELWERT, MAX und MIN, Aufgaben zum Auswerten und zur Wahl der passenden Funktion."
+    },
+    {
+      "lb": "1",
+      "position": 2,
+      "competence": "modellieren die durch Funktionen ausgelösten Datenflüsse mithilfe von Datenflussdiagrammen.",
+      "lessons": [
+        "inf9-funktion-datenfluss",
+        "inf9-verkettung"
+      ],
+      "status": "implemented",
+      "evidence": "Beide Werkstätten zeichnen Datenflussdiagramme (Werte im Oval, Funktionen im Rechteck, Pfeile, Verteiler); die Klassenfahrt-Werkstatt verlangt, den Datenfluss der Anzahl über einen Verteiler richtig zu verbinden."
+    },
+    {
+      "lb": "1",
+      "position": 3,
+      "competence": "entwickeln neue Funktionen durch Verkettung gegebener Funktionen. Sie wenden damit ein grundlegendes Konzept der funktionalen Modellierung an.",
+      "lessons": [
+        "inf9-verkettung"
+      ],
+      "status": "implemented",
+      "evidence": "inf9-verkettung baut aus PRODUKT, SUMME und Division die neue Funktion Kosten pro Person; Aufgaben werten verkettete Funktionen von innen nach außen aus und wählen die richtige Verkettung."
+    },
+    {
+      "lb": "1",
+      "position": 4,
+      "competence": "setzen zur automatisierten Datenverarbeitung Datenflussdiagramme und Funktionen in Formeln eines Tabellenkalkulationssystems um und überprüfen durch geeignete Eingaben Modell und Umsetzung.",
+      "lessons": [
+        "inf9-zellbezug",
+        "inf9-wenn-funktion",
+        "inf9-tabellenmodell"
+      ],
+      "status": "supported",
+      "evidence": "Die App simuliert ein Tabellenblatt: Formeln mit relativen und absoluten Bezügen werden kopiert, WENN-Formeln geschrieben und Modelle mit Testeingaben (typischer Wert, Grenzwert, Sonderfall) überprüft. Das Umsetzen in einem echten Tabellenkalkulationsprogramm geschieht im Unterricht."
+    },
+    {
+      "lb": "1",
+      "position": 5,
+      "competence": "lösen praxisnahe Aufgabenstellungen, beispielsweise aus dem kaufmännischen Bereich oder der Mathematik, sachgerecht durch Anwendung der funktionalen Sichtweise, realisieren ihre Lösung mit einem Tabellenkalkulationsprogramm und bewerten deren Qualität. Dabei nutzen sie grundlegende Möglichkeiten eines Tabellenkalkulationsprogramms, u. a. sinnvolle Nutzung von Adressierung und passende Gestaltung.",
+      "lessons": [
+        "inf9-tabellenmodell",
+        "inf9-zellbezug"
+      ],
+      "status": "supported",
+      "evidence": "inf9-tabellenmodell rechnet Rechnungen mit Rabatt und Umsatzsteuer, bewertet Gestaltung (Beschriftung, Einheiten, Zahlenformat) und sinnvolle Adressierung und findet einen Fehler über Grenzwerttests. Das Erstellen der eigenen Lösung in einem Tabellenkalkulationsprogramm bleibt im Unterricht."
+    },
+    {
+      "lb": "2",
+      "position": 1,
+      "competence": "analysieren Datenbestände einfacher Beispiele aus der Praxis (z. B. Mitgliederverzeichnis) und modellieren diese objektorientiert.",
+      "lessons": [
+        "inf9-datenmodell"
+      ],
+      "status": "implemented",
+      "evidence": "Das Mitgliederverzeichnis eines Sportvereins wird als Klasse MITGLIED mit Objekten und Attributen modelliert; Schema-Werkstatt und Aufgaben zu Klasse, Objekt und Attribut."
+    },
+    {
+      "lb": "2",
+      "position": 2,
+      "competence": "überführen objektorientierte Datenmodelle in entsprechende Tabellenschemata und setzen diese in einem Datenbanksystem um.",
+      "lessons": [
+        "inf9-datenmodell"
+      ],
+      "status": "supported",
+      "evidence": "Die Schema-Werkstatt überführt die Klasse MITGLIED in ein Tabellenschema mit Primärschlüssel und Datentypen; Aufgaben zu Primärschlüssel und Datentyp. Das Anlegen der Tabelle in einem echten Datenbanksystem geschieht im Unterricht."
+    },
+    {
+      "lb": "2",
+      "position": 3,
+      "competence": "konzipieren geeignete SQL-Abfragen, um zielgerichtet Informationen aus einer Datenbanktabelle zu gewinnen.",
+      "lessons": [
+        "inf9-sql-abfrage",
+        "inf9-sql-bedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "Eine lokale Tabelle Mitglied beantwortet zusammengestellte Abfragen mit SELECT, FROM und WHERE sofort als Ergebnistabelle; Lernende schreiben Abfragen selbst, zählen Ergebniszeilen und verknüpfen Bedingungen mit AND, OR und NOT."
+    },
+    {
+      "lb": "3",
+      "position": 1,
+      "competence": "analysieren Objekte aus ihrer Erfahrungswelt (z. B. Fahrzeuge, Personen) hinsichtlich ihrer Eigenschaften (Attribute) und Fähigkeiten (Methoden) und abstrahieren sie zu Klassen. Sie stellen Objekte und Klassen als Grundlage einer möglichen Implementierung grafisch dar.",
+      "lessons": [
+        "inf9-klassen-modellieren"
+      ],
+      "status": "implemented",
+      "evidence": "Fahrzeuge und Personen werden in Attribute, Attributwerte und Methoden zerlegt und zu Klassen abstrahiert; die Werkstatt füllt Klassenkarte und Objektkarte grafisch."
+    },
+    {
+      "lb": "3",
+      "position": 2,
+      "competence": "deklarieren eine Klasse sowie die zugehörigen Attribute und Methoden in einer objektorientierten Programmiersprache.",
+      "lessons": [
+        "inf9-klasse-deklarieren"
+      ],
+      "status": "supported",
+      "evidence": "inf9-klasse-deklarieren zeigt die Deklaration der Klasse Spieler in Java mit Datentypen und Konstruktor; Lernende wählen Datentypen und schreiben Attributdeklarationen und Konstruktorköpfe. Übersetzen und Ausführen in einer Entwicklungsumgebung bleibt im Unterricht."
+    },
+    {
+      "lb": "3",
+      "position": 3,
+      "competence": "verwenden bei der Implementierung Wertzuweisungen, um Attributwerte zu ändern, und interpretieren diese als Zustandsänderung des zugehörigen Objekts.",
+      "lessons": [
+        "inf9-wertzuweisung"
+      ],
+      "status": "supported",
+      "evidence": "Die Konto-Werkstatt führt Wertzuweisungen über Methodenaufrufe aus und zeigt jede Änderung als Zustandsänderung der Objektkarte; Aufgaben verfolgen Zuweisungsfolgen. Eigenes Implementieren in einer Entwicklungsumgebung bleibt im Unterricht."
+    },
+    {
+      "lb": "3",
+      "position": 4,
+      "competence": "formulieren unter Verwendung der Kontrollstrukturen Algorithmen zu geeigneten Problemstellungen, u. a. durch grafische Darstellungen.",
+      "lessons": [
+        "inf9-kontrollstrukturen"
+      ],
+      "status": "implemented",
+      "evidence": "Sequenz, bedingte Anweisung und Wiederholung werden im Struktogramm und in Pseudocode dargestellt; die Sparziel-Werkstatt verfolgt eine Wiederholung mit Bedingung, Aufgaben wählen Kontrollstrukturen und verfolgen Schleifen."
+    },
+    {
+      "lb": "3",
+      "position": 5,
+      "competence": "implementieren Methoden auf der Grundlage gegebener Algorithmen objektorientiert, wobei sie sich des Unterschiedes zwischen Methodendefinition und Methodenaufruf bewusst sind. Dabei nutzen sie ggf. auch Methoden anderer Klassen.",
+      "lessons": [
+        "inf9-methoden"
+      ],
+      "status": "supported",
+      "evidence": "inf9-methoden trennt Methodenkopf, Methodenrumpf, Definition und Aufruf, Übergabe- und Rückgabewert sowie get- und set-Methoden und den Aufruf von Methoden anderer Klassen; die Werkstatt führt Aufrufe aus. Das Implementieren eigener Methoden in einer Entwicklungsumgebung bleibt im Unterricht."
+    },
+    {
+      "lb": "3",
+      "position": 6,
+      "competence": "analysieren, interpretieren und modifizieren Algorithmen, wodurch sie die Fähigkeit erlangen, fremde Programme flexibel einzusetzen und kritisch zu bewerten.",
+      "lessons": [
+        "inf9-algorithmen-analysieren"
+      ],
+      "status": "implemented",
+      "evidence": "Ein fremder Algorithmus (Teiler zählen) wird mit Eingaben untersucht, gedeutet und durch Startwert und Bedingung gezielt geändert; Aufgaben verfolgen Abläufe mit Ablauftabelle und deuten den Zweck."
+    },
+    {
+      "lb": "3",
+      "position": 7,
+      "competence": "modellieren durch Klassendiagramme einfache Generalisierungshierarchien zu geeigneten Strukturen aus ihrer Erfahrungswelt.",
+      "lessons": [
+        "inf9-generalisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt ordnet Attribute und Methoden in die Hierarchie FAHRZEUG, FAHRRAD, AUTO ein und zeichnet das Klassendiagramm mit Generalisierungspfeilen; Aufgaben zu weiteren Hierarchien und zur „ist ein“-Beziehung."
+    },
+    {
+      "lb": "3",
+      "position": 8,
+      "competence": "implementieren mithilfe einer objektorientierten Sprache einfache Generalisierungshierarchien; dabei nutzen sie das Konzept der Vererbung sowie die Möglichkeit, Methoden zu überschreiben.",
+      "lessons": [
+        "inf9-vererbung"
+      ],
+      "status": "supported",
+      "evidence": "inf9-vererbung zeigt extends, super und das Überschreiben am Beispiel Tier, Hund, Katze; die Werkstatt zeigt, welche Methode bei welchem Objekt läuft, Aufgaben verlangen Klassenköpfe und super-Aufrufe. Das Implementieren in einer Entwicklungsumgebung bleibt im Unterricht."
+    },
+    {
+      "lb": "4",
+      "position": 1,
+      "competence": "bewerten Regelungen zum Datenschutz im Spannungsfeld zwischen den Persönlichkeitsrechten des Einzelnen und wirtschaftlichen sowie öffentlichen Interessen, beispielsweise bei der Fahndung nach Straftätern.",
+      "lessons": [
+        "inf9-datenschutzrecht"
+      ],
+      "status": "implemented",
+      "evidence": "Zweck, Verbotsprinzip mit Erlaubnisvorbehalt, Zweckbindung, Datenminimierung und Betroffenenrechte; Fallwerkstatt zu Einwilligung, Vertrag oder Gesetz und unerlaubter Verarbeitung, Aufgaben zur Fahndung und zu wirtschaftlichen Interessen."
+    },
+    {
+      "lb": "4",
+      "position": 2,
+      "competence": "nutzen das Internet verantwortungsvoll unter Berücksichtigung ihrer Kenntnisse über Möglichkeiten und Risiken dieses Mediums und reflektieren dabei, wodurch der Schutz persönlicher Daten erhöht und die Gefahr des Missbrauchs minimiert werden kann. Insbesondere wägen sie kriteriengeleitet ihren Umgang mit datenbankgestützten Diensten und Portalen ab. In diesem Kontext reflektieren sie den Einfluss digitaler Medien (z. B. Messenger-Dienste, soziale Netzwerke) auf sich und die Gesellschaft (Medienwirkung).",
+      "lessons": [
+        "inf9-datenschutz-alltag"
+      ],
+      "status": "supported",
+      "evidence": "Die App bespricht datenbankgestützte Dienste, Kriterien für ihre Nutzung, Zugriffsrechte bei mehreren Benutzern, Identitätsdiebstahl und Medienwirkung; die Rechte-Werkstatt verlangt Datenminimierung. Das eigene Verhalten im Netz und die Reflexion darüber geschehen außerhalb der App."
+    },
+    {
+      "lb": "4",
+      "position": 3,
+      "competence": "bewerten Chancen und Risiken der automatisierten Analyse von großen Datenbeständen (Data-Mining), auch im Hinblick auf gesellschaftliche Auswirkungen.",
+      "lessons": [
+        "inf9-data-mining"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt kombiniert Datenquellen und zeigt die entstehenden Rückschlüsse über eine Person sowie eine anonymisierte Nutzung als Chance; Aufgaben bewerten Chancen, Risiken und gesellschaftliche Auswirkungen."
+    }
+  ],
+  "contents": [
+    {
+      "lb": "1",
+      "content": "Tabellenkalkulationsprogramm: Tabellenblatt, Zelle, Formel, Funktion (auch vordefinierte Funktion), Zellbezug (relative und absolute Adressierung)",
+      "lessons": [
+        "inf9-zellbezug",
+        "inf9-funktion-datenfluss",
+        "inf9-wenn-funktion"
+      ]
+    },
+    {
+      "lb": "1",
+      "content": "Datenflussdiagramm: Repräsentation einer Funktion, Datenfluss, Ein- und Ausgabe, Verteiler",
+      "lessons": [
+        "inf9-funktion-datenfluss",
+        "inf9-verkettung"
+      ]
+    },
+    {
+      "lb": "1",
+      "content": "Funktion: Interpretation als Daten verarbeitender Prozess, vordefinierte Funktionen (u. a. bedingte Funktion), Verkettung von Funktionen, Parameter",
+      "lessons": [
+        "inf9-funktion-datenfluss",
+        "inf9-verkettung",
+        "inf9-wenn-funktion"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "objektorientiertes Datenmodell: Objekt, Klasse, Attribut",
+      "lessons": [
+        "inf9-datenmodell"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "relationales Modell: Tabellenschema, Primärschlüssel, Datentyp",
+      "lessons": [
+        "inf9-datenmodell"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "relationales Datenbanksystem: Datenbank, Datenbankmanagementsystem, Tabelle, Datensatz",
+      "lessons": [
+        "inf9-sql-abfrage",
+        "inf9-datenmodell"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Abfrage: Interpretation als Funktion, Ergebnistabelle als Ergebnis einer Abfrage",
+      "lessons": [
+        "inf9-sql-abfrage"
+      ]
+    },
+    {
+      "lb": "2",
+      "content": "Abfragesprache am Beispiel von SQL: select, from, where; Verknüpfung von Bedingungen",
+      "lessons": [
+        "inf9-sql-abfrage",
+        "inf9-sql-bedingungen"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "objektorientierte Konzepte, u. a. Objekt, Klasse, Attribut, Attributwert, Methode",
+      "lessons": [
+        "inf9-klassen-modellieren"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Variablenkonzept; Arten von Variablen: Parameter, lokale Variable und Attribute; Übergabewert",
+      "lessons": [
+        "inf9-wertzuweisung",
+        "inf9-methoden"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Wertzuweisung zur Änderung von Variablenwerten",
+      "lessons": [
+        "inf9-wertzuweisung"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Methoden: Methodenkopf, Methodenrumpf, Methodendefinition, Methodenaufruf, Übergabewert, Rückgabewert; Konstruktor als spezielle Methode; Standardmethoden zum Geben und Setzen von Attributwerten",
+      "lessons": [
+        "inf9-methoden",
+        "inf9-klasse-deklarieren"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Algorithmus: Strukturelemente, grafische Darstellung, Pseudocode",
+      "lessons": [
+        "inf9-kontrollstrukturen",
+        "inf9-algorithmen-analysieren"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Datentypen: ganze Zahlen, Gleitkommazahlen, Wahrheitswerte, Zeichen, Zeichenketten",
+      "lessons": [
+        "inf9-klasse-deklarieren"
+      ]
+    },
+    {
+      "lb": "3",
+      "content": "Generalisierung und Spezialisierung: Ober- und Unterklasse, Vererbung von Attributen und Methoden an Unterklassen, Überschreiben von Methoden",
+      "lessons": [
+        "inf9-generalisierung",
+        "inf9-vererbung"
+      ]
+    },
+    {
+      "lb": "4",
+      "content": "Datenschutzgesetze: Zweck, Grundsätze (z. B. Verbotsprinzip mit Erlaubnisvorbehalt), Rechte von Betroffenen",
+      "lessons": [
+        "inf9-datenschutzrecht"
+      ]
+    },
+    {
+      "lb": "4",
+      "content": "Datenschutz: Schutz personenbezogener Daten (insbesondere im Kontext der Mehrbenutzerproblematik bei Datenbanken), Datenmissbrauch, z. B. Identitätsdiebstahl",
+      "lessons": [
+        "inf9-datenschutz-alltag"
+      ]
+    }
+  ]
+}
