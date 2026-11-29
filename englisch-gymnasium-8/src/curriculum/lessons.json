@@ -1,11 +1,1093 @@
 [
 	{
+		"id": "e8-podcast",
+		"stage": "talk",
+		"title": "Listen twice",
+		"skill": "Ein Interview in zwei Durchgängen erschließen und einen Stimmungswechsel begründen.",
+		"bindings": [
+			"1.1",
+			"3",
+			"4",
+			"5"
+		],
+		"paragraphs": [
+			"Hör zuerst auf Thema und Wendepunkt. Einzelne Zahlen und Namen kannst du beim zweiten Hören ergänzen. Die Wendung at first kündigt einen Anfangszustand an; but oder then kann zeigen, was sich ändert.",
+			"Nimm beim zweiten Hören eine Frage mit: Was hat Tessa an ihrer Route verändert, und warum? Wenn du Gefühle benennst, stütze dich auf ein Signal aus dem Text. In I was relieved because the younger kids could join begründet because das Gefühl."
+		],
+		"material": "Host: Welcome to Small Changes, our school radio show. Tessa, what happened at the bike club on Saturday? Tessa: We planned to ride along the river, but we found a sign saying part of the path was closed. At first I was annoyed. I'd spent Friday drawing maps for everyone. Then Lucas suggested the short loop around the park. I checked it with our leader: it was only four kilometres and there was a place to stop halfway. In the end I was relieved, because the younger kids could join and we still had time to repair two bikes afterwards. Next week I’ll put both routes on the noticeboard, just in case.",
+		"materialLabel": "Übungspodcast aus Kanada",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What changed after the group saw the sign?",
+			"answer": "They chose a shorter route.",
+			"wrong": [
+				"They cancelled the bike club.",
+				"They repaired the river path."
+			],
+			"explanation": "Lucas schlug die kürzere Runde vor; Tessa prüfte sie mit der Leitung."
+		},
+		"takeaway": "Erst Thema und Wendepunkt hören. Danach Details, Absicht und Gefühl mit einem Textsignal belegen.",
+		"practice": [
+			{
+				"prompt": "The new loop was ___ kilometres long. (Zahl als englisches Wort)",
+				"answers": [
+					"four"
+				],
+				"feedback": "Tessa says it was only four kilometres."
+			},
+			{
+				"prompt": "In the end, Tessa says she felt ___.",
+				"answers": [
+					"relieved"
+				],
+				"feedback": "Sie war erleichtert, weil die jüngeren Kinder mitfahren konnten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give a two-sentence summary: What was the problem and what did the group do?",
+				"model": "Part of the river path was closed, so the group rode around the park instead. It was a shorter route, so the younger children could join.",
+				"criteria": [
+					"Das Problem ist genannt.",
+					"Die Alternative ist genannt.",
+					"Der Vorteil wird erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Record or rehearse a short radio recap. Explain why Tessa's feelings changed and which plan could help next week.",
+				"model": "At first Tessa was annoyed because she had already drawn the maps. She felt relieved when she realised the shorter loop included the younger riders. Posting both routes would give the group a back-up plan.",
+				"criteria": [
+					"Zwei Gefühlslagen sind gegenübergestellt.",
+					"Ein Grund stammt aus dem Interview.",
+					"Der nächste Schritt ist als Plan formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zwei Hördurchgänge und ein Beleg",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Main idea",
+						"note": "Die Gruppe musste ihre Ausfahrt umplanen."
+					},
+					{
+						"id": "detail",
+						"label": "Route detail",
+						"note": "Die Ersatzrunde war vier Kilometer lang."
+					},
+					{
+						"id": "feeling",
+						"label": "Change of feeling",
+						"note": "Tessa ist erst genervt, dann erleichtert."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "detail",
+					"label": "Wo notierst du die Länge der Ersatzrunde?",
+					"explanation": "Die Entfernung ist eine Detailinformation."
+				},
+				{
+					"answer": "gist",
+					"label": "Wähle die Ebene für den ersten Durchgang.",
+					"explanation": "Du sicherst zuerst die Gesamtaussage."
+				},
+				{
+					"answer": "feeling",
+					"label": "Wo gehört der Beleg at first … in the end hin?",
+					"explanation": "Die Zeitwörter zeigen die Entwicklung der Gefühle."
+				}
+			]
+		},
+		"listening": true,
+		"accent": "en-CA"
+	},
+	{
+		"id": "e8-roleplay",
+		"stage": "talk",
+		"title": "Keep the conversation going",
+		"skill": "Ein Gespräch eröffnen, nachfragen und die eigene Rolle freundlich vertreten.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Beginne mit einem Thema und einer offenen Frage. Would you be up for a museum visit? macht einen Vorschlag. Could you say what you mean by accessible? klärt eine Unklarheit, ohne den anderen bloßzustellen.",
+			"Vertrete deine Rolle mit einem Grund. I see your point, but we need somewhere quiet lässt beide Positionen hören. Fasse am Ende die Absprache zusammen: So we’ll meet at the museum at one."
+		],
+		"material": "Asha: Would you be up for a street photography walk? Eli: I’d like that, but I’m recovering from a foot injury. Could we pick a shorter route? Asha: By shorter, do you mean under twenty minutes? Eli: Yes, and a place to sit would help. Asha: Then let’s meet at the museum café and take photos on the bridge nearby. Eli: Sounds good. See you at one, then.",
+		"materialLabel": "Zwei Austauschgäste · Übungsdialog",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence checks what your partner means?",
+			"answer": "By shorter, do you mean under twenty minutes?",
+			"wrong": [
+				"The museum café opened yesterday.",
+				"See you at one, then."
+			],
+			"explanation": "Die Frage prüft, ob du shorter richtig verstanden hast."
+		},
+		"takeaway": "Eröffne mit einer Frage, sichere das Verständnis und halte die Vereinbarung fest.",
+		"practice": [
+			{
+				"prompt": "Could we ___ a shorter route? (Grundform von wählen)",
+				"answers": [
+					"pick",
+					"choose"
+				],
+				"feedback": "Nach could steht die Grundform."
+			},
+			{
+				"prompt": "I see your point, ___ I need somewhere quiet. (aber)",
+				"answers": [
+					"but"
+				],
+				"feedback": "But verbindet die Zustimmung mit einer Einschränkung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Open a conversation about an exchange outing. Ask your partner about time and confirm a meeting point.",
+				"model": "Would you be up for a visit to the market? What time works for you? So we’ll meet by the main gate at eleven.",
+				"criteria": [
+					"Einstieg und Thema sind klar.",
+					"Die Frage ermöglicht eine Antwort.",
+					"Der Treffpunkt wird bestätigt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In pairs, plan one afternoon. One role needs a short walk; the other wants to take photos. Rehearse a four-turn exchange and agree on a compromise.",
+				"model": "How about taking photos along the river? I’d love to, but I can only walk for fifteen minutes. Could we photograph the bridge and take the bus back? That works. Let’s meet at the bridge.",
+				"criteria": [
+					"Beide Bedürfnisse kommen vor.",
+					"Eine Nachfrage oder ein Gegenvorschlag hilft weiter.",
+					"Die Absprache wird am Schluss bestätigt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Gesprächsschritte",
+				"pieces": [
+					{
+						"id": "open",
+						"label": "Open",
+						"note": "Formuliere eine Frage, die den Austausch eröffnet."
+					},
+					{
+						"id": "clarify",
+						"label": "Clarify",
+						"note": "Frage nach, wenn eine Angabe mehrere Bedeutungen zulässt."
+					},
+					{
+						"id": "close",
+						"label": "Close",
+						"note": "Bestätige am Schluss Ort, Zeit oder nächsten Schritt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "close",
+					"label": "Ihr habt euch geeinigt. Wo bestätigst du Ort und Uhrzeit?",
+					"explanation": "Eine Zusammenfassung vermeidet Missverständnisse."
+				},
+				{
+					"answer": "clarify",
+					"label": "Shorter kann vieles heißen. Welcher Schritt schafft Klarheit?",
+					"explanation": "Die Nachfrage macht die Angabe messbar."
+				},
+				{
+					"answer": "open",
+					"label": "Du willst erstmals eine Aktivität vorschlagen. Welcher Schritt passt?",
+					"explanation": "Eine offene Frage holt die andere Person ins Gespräch."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-london-talk",
+		"stage": "talk",
+		"title": "Give a London mini-tour",
+		"skill": "Einen Kurzvortrag mit Stichpunkten, Wegsignalen und einem Blick auf die Karte halten.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Beginne mit Ort und Zweck, dann führe mit first, from here und finally durch zwei oder drei Stationen. Zeige beim Satz Across the river you can see … auf die Stelle, damit die Zuhörer mitkommen.",
+			"Notiere Stichwörter statt eines ausformulierten Textes. Aus river – Parliament – south bank kannst du zwei Sätze bilden. Ein klarer Schluss erklärt, was die Zuhörer über den Ort gelernt haben sollen."
+		],
+		"material": "Start at Westminster. Look across the Thames toward the South Bank, where people visit theatres and galleries. Finally, think about how the river connects culture, work and transport. If you are showing a map, point out the river before naming any buildings.",
+		"materialLabel": "Notizzettel für einen kurzen Vortrag",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"docklands"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase points the audience to a place on a map?",
+			"answer": "Across the river you can see the South Bank.",
+			"wrong": [
+				"On the whole, I enjoyed the trip.",
+				"Thanks for listening to my tour."
+			],
+			"explanation": "Across the river verbindet Karte und Orientierung."
+		},
+		"takeaway": "Eine Station pro Stichwort. Zeige die Lage, nenne ein Detail und verknüpfe es mit dem Thema.",
+		"practice": [
+			{
+				"prompt": "___ the river you can see the South Bank. (auf der anderen Seite von)",
+				"answers": [
+					"across"
+				],
+				"feedback": "Across zeigt, dass du auf das gegenüberliegende Ufer blickst."
+			},
+			{
+				"prompt": "___, we’ll see what the old docks look like today. (zum Abschluss)",
+				"answers": [
+					"finally"
+				],
+				"feedback": "Finally markiert die letzte Station."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give a short opening and two directions using the map. Practise aloud from five keywords.",
+				"model": "Welcome to Westminster. First, look across the Thames to the South Bank. Then look east, toward Docklands, where the river mattered for trade.",
+				"criteria": [
+					"Die Einleitung verortet die Zuhörer.",
+					"Zwei Wegsignale passen zur Karte.",
+					"Die Stichwörter stützen den Vortrag."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Give a one-minute mini-tour on how the Thames connects two sides of London life. Include a fact, a visual cue and a closing thought.",
+				"model": "Look at Westminster on the north bank. The Houses of Parliament are there. Across the Thames, the South Bank offers theatres and galleries. Follow the river east on the map: the old Docklands show how trade shaped the city. The river connects places where people govern, work and spend their free time.",
+				"criteria": [
+					"Mindestens zwei Kartenorte sind benannt.",
+					"Eine Blickanweisung passt zur Karte.",
+					"Der Schluss erklärt den Zusammenhang."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "london"
+			},
+			"goals": [
+				{
+					"answer": "westminster",
+					"label": "Wähle die Station am Parlament für deinen Einstieg.",
+					"explanation": "Westminster liegt am Nordufer bei den Houses of Parliament."
+				},
+				{
+					"answer": "docklands",
+					"label": "Welche Station führt das Thema Hafen und Handel weiter?",
+					"explanation": "Docklands verbindet die frühere Hafenarbeit mit heutigen Nutzungen."
+				},
+				{
+					"answer": "south-bank",
+					"label": "Welche Station liegt für den Blick über die Themse gegenüber?",
+					"explanation": "Die South Bank liegt am Südufer."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-oral-mediation",
+		"stage": "talk",
+		"title": "Pass on what matters",
+		"skill": "Eine mündliche Auskunft für einen Austauschgast sinngemäß und ohne Umwege vermitteln.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"paragraphs": [
+			"Bei der Sprachmittlung entscheidest du zuerst, was die andere Person tun will. Ein Gast, der mit dem Bus kommt, braucht bei einer Raumänderung den neuen Treffpunkt und die Uhrzeit. Die Farbe der Schilder ist nur wichtig, wenn sie beim Finden hilft.",
+			"Umschreibe Begriffe, wenn dir ein Wort fehlt. Aus Fundbüro kann a desk where you can ask for lost things werden. Bitte deinen Partner, erst nach der Erklärung eine Rückfrage zu stellen."
+		],
+		"material": "Wegen einer Probe findet die Begrüßung um 13 Uhr in der Bibliothek statt. Die Aula bleibt geschlossen. Die Bibliothek liegt im ersten Stock neben dem Sekretariat. Eine AG präsentiert später im Hof ihre Fotoausstellung.",
+		"materialLabel": "Durchsage · fiktive Austauschschule",
+		"materialLanguage": "de",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which answer helps a guest find the moved welcome meeting?",
+			"answer": "It starts at one in the library next to the school office.",
+			"wrong": [
+				"An activity group is showing photos later.",
+				"The school has a courtyard and an assembly hall."
+			],
+			"explanation": "Zeit und Ort beantworten die Frage direkt."
+		},
+		"takeaway": "Ziel klären. Handlungsrelevante Angaben auswählen. Schwierige Wörter umschreiben.",
+		"practice": [
+			{
+				"prompt": "The welcome meeting is at ___ o’clock. (Zahl als englisches Wort)",
+				"answers": [
+					"one"
+				],
+				"feedback": "13 Uhr wird hier als one o’clock angegeben."
+			},
+			{
+				"prompt": "The library is next to the school ___.",
+				"answers": [
+					"office"
+				],
+				"feedback": "School office ist eine verständliche Umschreibung für Sekretariat."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Tell your partner when and where the welcome meeting is. Add one landmark from the notice.",
+				"model": "It starts at one in the library. Go to the first floor. It is next to the school office.",
+				"criteria": [
+					"Die Uhrzeit stimmt.",
+					"Der neue Raum stimmt.",
+					"Ein Wegdetail wird genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A guest lost their bag and is told ‘Im Fundbüro im Erdgeschoss nachfragen, bis 15 Uhr’. Say what to do in English, then answer a partner’s follow-up question.",
+				"model": "Go to the desk for lost property on the ground floor. Ask there before three. If you can’t find it, ask at the school office.",
+				"criteria": [
+					"Die nötige Handlung kommt zuerst.",
+					"Stockwerk und Zeit stimmen.",
+					"Eine Umschreibung oder Antwort auf eine Nachfrage ist verständlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Von der Durchsage zur Auskunft",
+				"pieces": [
+					{
+						"id": "time",
+						"label": "Wann?",
+						"note": "Um 13 Uhr beginnt die Begrüßung."
+					},
+					{
+						"id": "place",
+						"label": "Wohin?",
+						"note": "Bibliothek im ersten Stock neben dem Sekretariat."
+					},
+					{
+						"id": "extra",
+						"label": "Später",
+						"note": "Die Fotoausstellung ist für den Treffpunkt nicht nötig."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "place",
+					"label": "Dein Gast findet die neue Begrüßung sonst nicht. Welcher Teil gehört in die Auskunft?",
+					"explanation": "Der genaue Ort hilft ihm, rechtzeitig anzukommen."
+				},
+				{
+					"answer": "extra",
+					"label": "Welcher Teil kann wegfallen, wenn der Gast nur zur Begrüßung will?",
+					"explanation": "Die AG-Ausstellung betrifft einen späteren Programmpunkt."
+				},
+				{
+					"answer": "time",
+					"label": "Dein Gast fragt, wann er da sein muss. Welcher Teil hilft?",
+					"explanation": "Die Uhrzeit ist für seine Planung nötig."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-written-mediation",
+		"stage": "talk",
+		"title": "Mediate for your reader",
+		"skill": "Aus einem längeren deutschen Hinweis passende Informationen für eine Person auswählen.",
+		"bindings": [
+			"1.1",
+			"5"
+		],
+		"paragraphs": [
+			"Lies zuerst den Auftrag. Beim Mitteln für jemanden mit einer Hörbeeinträchtigung sind schriftliche Hinweise und Zugang wichtiger als die Eröffnungsmusik. Ordne Angaben nach dem Bedarf der lesenden Person.",
+			"Schreibe mit eigenen Worten. Aus Barrierefreiheit kannst du etwa you can use the step-free entrance machen, wenn genau das gemeint ist. Ergänze keine Zusage, die im Ausgangstext fehlt."
+		],
+		"material": "Die Schülerausstellung im Kulturhaus öffnet am Samstag um 14 Uhr. Der Eingang mit Rampe liegt im Hof, die Treppe an der Hauptstraße. Alle Einführungstexte liegen neben dem Empfang zum Mitnehmen. Die Musikgruppe spielt nur zur Eröffnung. Der Workshop beginnt um 15 Uhr. Eine Anmeldung zum Workshop ist am Empfang nötig, die Ausstellung selbst ist frei zugänglich.",
+		"materialLabel": "Hinweis zur Ausstellung · fiktiv",
+		"materialLanguage": "de",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In a message for a visitor using a wheelchair, which opening is most useful?",
+			"answer": "Use the step-free entrance in the courtyard.",
+			"wrong": [
+				"The band plays at the opening.",
+				"There is a staircase on the main street."
+			],
+			"explanation": "Die erste Aussage erklärt den nutzbaren Zugang."
+		},
+		"takeaway": "Schreibe für die konkrete Person. Wähle relevante Angaben aus und formuliere sie in natürlichem Englisch.",
+		"practice": [
+			{
+				"prompt": "You can pick up the written introduction beside the ___. (Empfang)",
+				"answers": [
+					"reception",
+					"reception desk"
+				],
+				"feedback": "Der Empfang ist der Ort für die Einführungstexte."
+			},
+			{
+				"prompt": "To join the workshop, sign ___ at reception.",
+				"answers": [
+					"up"
+				],
+				"feedback": "Sign up bedeutet sich anmelden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write two sentences to Zoe. Say when the exhibition opens and where she can find written information.",
+				"model": "The exhibition opens at two on Saturday. You can pick up a written introduction next to the reception desk.",
+				"criteria": [
+					"Tag und Uhrzeit stimmen.",
+					"Schriftliche Informationen werden genannt.",
+					"Der genaue Ort hilft Zoe."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short message for Lina, who needs step-free access and wants the workshop. Leave out details unrelated to her visit.",
+				"model": "Hi Lina, use the entrance with the ramp in the courtyard. The workshop starts at three, and you need to sign up at reception first. You can visit the exhibition itself without signing up.",
+				"criteria": [
+					"Der zugängliche Eingang ist beschrieben.",
+					"Beginn und Anmeldung des Workshops sind korrekt.",
+					"Ausstellung und Workshop haben klar verschiedene Bedingungen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was braucht welche Leserin?",
+				"pieces": [
+					{
+						"id": "access",
+						"label": "Step-free entrance",
+						"note": "Für einen stufenlosen Zugang brauchst du den Hofeingang."
+					},
+					{
+						"id": "texts",
+						"label": "Written introduction",
+						"note": "Die schriftlichen Texte liegen neben dem Empfang."
+					},
+					{
+						"id": "workshop",
+						"label": "Workshop sign-up",
+						"note": "Für den Workshop ist eine Anmeldung am Empfang nötig."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "workshop",
+					"label": "Elli will aktiv am Workshop teilnehmen. Welche Bedingung darf nicht fehlen?",
+					"explanation": "Ohne Anmeldung weiß Elli nicht, was sie vor Beginn erledigen muss."
+				},
+				{
+					"answer": "access",
+					"label": "Lina kann die Treppe nicht benutzen. Was nennst du zuerst?",
+					"explanation": "Die Rampe im Hof beantwortet Linas Frage."
+				},
+				{
+					"answer": "texts",
+					"label": "Zoe möchte die Einführung nachlesen. Welche Angabe braucht sie?",
+					"explanation": "Die Texte kann sie neben dem Empfang mitnehmen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-articles",
+		"stage": "structures",
+		"title": "School or the school?",
+		"skill": "Den Artikel bei allgemeinen Aussagen, Orten und eindeutig bezeichneten Dingen wählen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Wenn du über Dinge im Allgemeinen sprichst, benutzt du bei zählbaren Nomen im Plural gewöhnlich keinen Artikel: Libraries help people learn. The libraries on this map bezieht sich auf eine bestimmte Gruppe.",
+			"Bei go to school geht es darum, am Schulalltag teilzunehmen. In I went to the school to pick up my sister ist das konkrete Gebäude gemeint. Auch Ortsnamen folgen Mustern: London und Canada ohne the, Flüsse wie the Thames mit the."
+		],
+		"material": "Libraries are useful to students. The library near this school opens early. Jade goes to school here. Her cousin went to the school to meet her. Later they walked along the Thames.",
+		"materialLabel": "Ein Besuch in London",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence talks about museums in general?",
+			"answer": "Museums can tell us about a city’s past.",
+			"wrong": [
+				"The museum on this map opened last month.",
+				"The museums in this district are open today."
+			],
+			"explanation": "Der Plural Museums ohne Artikel bezeichnet Museen allgemein."
+		},
+		"takeaway": "Frag dich, ob du allgemein sprichst, eine Institution in ihrer üblichen Funktion meinst oder auf etwas Bestimmtes zeigst.",
+		"practice": [
+			{
+				"prompt": "Every weekday she goes to ___ in the morning. (Schulalltag)",
+				"answers": [
+					"school"
+				],
+				"feedback": "Go to school beschreibt den Schulbesuch."
+			},
+			{
+				"prompt": "The boats are on ___ Thames. (englischen Artikel einsetzen)",
+				"answers": [
+					"the"
+				],
+				"feedback": "Englische Flussnamen stehen gewöhnlich mit the."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write two sentences about libraries, one general and one about the library near your school.",
+				"model": "Libraries make books easy to borrow. The library near my school has a study room.",
+				"criteria": [
+					"Die allgemeine Aussage benutzt den Plural ohne Artikel.",
+					"Die bestimmte Bibliothek hat the.",
+					"Die Zusatzangabe macht den Ort eindeutig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a note about a pupil going to school, a visitor picking the pupil up at that building and both walking by a London river.",
+				"model": "Nila goes to school at eight. Her uncle comes to the school to pick her up. They walk along the Thames on their way home.",
+				"criteria": [
+					"Schulalltag und Gebäude sind unterscheidbar.",
+					"London oder der Flussname hat den passenden Artikel.",
+					"Die drei Handlungen bilden eine sinnvolle Folge."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Fälle beim Artikelgebrauch",
+				"pieces": [
+					{
+						"id": "general",
+						"label": "Libraries",
+						"note": "Du sprichst über Bibliotheken im Allgemeinen."
+					},
+					{
+						"id": "institution",
+						"label": "Go to school",
+						"note": "Der Ausdruck bezeichnet den Schulalltag."
+					},
+					{
+						"id": "specific",
+						"label": "The library nearby",
+						"note": "Nearby und die Situation machen klar, welche Bibliothek gemeint ist."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "general",
+					"label": "Wähle die Form für eine Aussage über alle Bibliotheken.",
+					"explanation": "Der allgemeine Plural kommt ohne the aus."
+				},
+				{
+					"answer": "institution",
+					"label": "Wähle den Ausdruck für das Zur-Schule-Gehen als Schülerin.",
+					"explanation": "Go to school bezeichnet den Besuch der Schule als Institution."
+				},
+				{
+					"answer": "specific",
+					"label": "Du zeigst auf die Bibliothek neben der Wohnung. Welche Form passt?",
+					"explanation": "The bezeichnet hier einen bestimmbaren Ort."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-agreement",
+		"stage": "structures",
+		"title": "The young are joining in",
+		"skill": "Adjektive für Personengruppen verwenden und das Verb an das Subjekt anpassen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"The young kann junge Menschen als Gruppe bezeichnen. In The young are joining the discussion hat young kein Plural-s, aber die Gruppe verlangt are. Für eine einzelne Person brauchst du etwa a young person.",
+			"Suche bei langen Subjekten das entscheidende Nomen. In A list of activities is on the door ist list der Kern; activities steht nur in der Ergänzung. In The activities are on the list ist activities der Kern."
+		],
+		"material": "The young are helping to plan the festival. A list of activities is on the door. Two activities from that list are still open. A young person at the desk can answer your questions.",
+		"materialLabel": "An der Tür eines Jugendzentrums",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence agrees with the subject?",
+			"answer": "A list of clubs is on the wall.",
+			"wrong": [
+				"A list of clubs are on the wall.",
+				"The youngs is on the wall."
+			],
+			"explanation": "List ist das Kernwort im Singular."
+		},
+		"takeaway": "The + Adjektiv kann eine Personengruppe bezeichnen. Bei längeren Subjekten bestimmt das Kernwort die Zahl des Verbs.",
+		"practice": [
+			{
+				"prompt": "The young ___ taking part. (be im simple present)",
+				"answers": [
+					"are"
+				],
+				"feedback": "Eine so bezeichnete Personengruppe verlangt hier are."
+			},
+			{
+				"prompt": "A collection of postcards ___ on the table. (be im simple present)",
+				"answers": [
+					"is"
+				],
+				"feedback": "Collection ist Einzahl; postcards steht nur in der Ergänzung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Correct the two forms of be: ‘The young is here. A box of tickets are on the desk.’",
+				"model": "The young are here. A box of tickets is on the desk.",
+				"criteria": [
+					"Die Gruppe hat ein Pluralverb.",
+					"Box ist der Kern des zweiten Subjekts.",
+					"Die restliche Aussage bleibt erhalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write three lines for a youth forum notice. Name a group with the young, then describe a single list and several suggestions.",
+				"model": "The young are welcome to speak. A list of questions is on the wall. Several suggestions are already on it.",
+				"criteria": [
+					"The young hat kein -s.",
+					"Das Verb der Liste steht im Singular.",
+					"Suggestions steht mit einem Pluralverb."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Wörter bestimmen die Zahl?",
+				"pieces": [
+					{
+						"id": "group",
+						"label": "The young are …",
+						"note": "Die Gruppe meint mehrere Menschen."
+					},
+					{
+						"id": "list",
+						"label": "A list is …",
+						"note": "List ist der Kern im Singular."
+					},
+					{
+						"id": "activities",
+						"label": "Two activities are …",
+						"note": "Activities ist der Kern im Plural."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "list",
+					"label": "Wähle die Form für eine Liste mit mehreren Einträgen.",
+					"explanation": "Der Kern ist eine Liste, darum is."
+				},
+				{
+					"answer": "group",
+					"label": "Die Gruppe der jungen Menschen ist gemeint. Wähle die Konstruktion.",
+					"explanation": "The young bezeichnet die Gruppe, young bekommt kein -s."
+				},
+				{
+					"answer": "activities",
+					"label": "Wähle den Satzanfang für zwei Aktivitäten.",
+					"explanation": "Die Zahl zwei und activities verlangen are."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-adverb-position",
+		"stage": "structures",
+		"title": "Where does usually go?",
+		"skill": "Adverbien nach ihrer Aufgabe einordnen und bewusst positionieren.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Häufigkeitsadverbien wie usually stehen oft vor einem Vollverb, aber nach einer Form von be: We usually arrive early. We are usually early. Mit einem Hilfsverb stehen sie oft danach: We have usually arrived by eight.",
+			"Ein Adverb der Art und Weise folgt häufig auf Verb und Objekt: She read the note carefully. Ein Satzadverb bewertet die ganze Aussage: Fortunately, the train was on time. Steht es am Anfang, trennt meist ein Komma die Einleitung ab."
+		],
+		"material": "We usually wait on platform two. The platform is usually quiet. I checked the timetable carefully. Fortunately, the last train had not left.",
+		"materialLabel": "Vier Sätze über einen Bahnsteig",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which order is typical for an adverb of frequency with be?",
+			"answer": "The hall is usually quiet.",
+			"wrong": [
+				"Usually is the hall quiet.",
+				"The hall quiet usually is."
+			],
+			"explanation": "Bei be steht usually in dieser Aussage nach is."
+		},
+		"takeaway": "Frag: Häufigkeit, Art und Weise oder Kommentar zum ganzen Satz? Danach wählst du die Stellung.",
+		"practice": [
+			{
+				"prompt": "The café is ___ busy after school. (gewöhnlich)",
+				"answers": [
+					"usually"
+				],
+				"feedback": "Bei is steht usually nach dem Verb."
+			},
+			{
+				"prompt": "She read the map ___. (sorgfältig)",
+				"answers": [
+					"carefully"
+				],
+				"feedback": "Carefully beschreibt die Art des Lesens und steht hier nach dem Objekt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Put usually in ‘We buy our tickets online’ and ‘The ticket office is open’.",
+				"model": "We usually buy our tickets online. The ticket office is usually open.",
+				"criteria": [
+					"Usually steht vor buy.",
+					"Usually steht nach is.",
+					"Beide Sätze bleiben Aussagesätze."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a mini report about a transport change. Use a frequency adverb, a manner adverb and a comment on the result.",
+				"model": "Our bus usually stops beside the river. Today I checked the new route carefully. Fortunately, I still got to school on time.",
+				"criteria": [
+					"Die Häufigkeit wird an der richtigen Stelle gezeigt.",
+					"Das zweite Adverb beschreibt eine Handlung.",
+					"Der letzte Satz enthält eine Bewertung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Rollen von Adverbien",
+				"pieces": [
+					{
+						"id": "freq",
+						"label": "Usually",
+						"note": "Häufigkeit: vor dem Vollverb, nach be."
+					},
+					{
+						"id": "manner",
+						"label": "Carefully",
+						"note": "Art und Weise: häufig nach dem Objekt."
+					},
+					{
+						"id": "comment",
+						"label": "Fortunately",
+						"note": "Bewertung des ganzen Satzes: gut, dass es so war."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "comment",
+					"label": "Welches Wort bewertet, dass der Zug noch da ist?",
+					"explanation": "Fortunately ist ein Kommentar zur ganzen Aussage."
+				},
+				{
+					"answer": "manner",
+					"label": "Welches Wort beschreibt, wie jemand prüft?",
+					"explanation": "Carefully beschreibt die Art und Weise."
+				},
+				{
+					"answer": "freq",
+					"label": "Welches Wort sagt, wie oft etwas geschieht?",
+					"explanation": "Usually bezeichnet Häufigkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-gerund-subject",
+		"stage": "structures",
+		"title": "Exploring takes time",
+		"skill": "Das Gerundium als Subjekt und in festen Mustern mit -ing erkennen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Eine -ing-Gruppe kann als Subjekt eine Tätigkeit benennen: Exploring a new city takes time. Die ganze Gruppe bezeichnet eine Tätigkeit; deshalb steht hier takes.",
+			"Nach bestimmten Verben und Ausdrücken steht -ing: avoid waiting, be capable of finding the way und look forward to meeting the group. Bei look forward to ist to eine Präposition. It’s no use worrying sagt, dass die Tätigkeit nichts nützt."
+		],
+		"material": "Exploring new places takes time. We are capable of finding the museum. We look forward to meeting our hosts. Let’s go early to avoid standing in a queue. It’s no use complaining if we miss the bus.",
+		"materialLabel": "Vorbereitung für einen Stadtrundgang",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses an -ing group as the subject?",
+			"answer": "Keeping a diary helps me remember.",
+			"wrong": [
+				"I avoid keeping notes in my pocket.",
+				"She is capable of keeping a secret."
+			],
+			"explanation": "Keeping a diary benennt im ersten Satz das, was hilft."
+		},
+		"takeaway": "Eine Tätigkeit kann als -ing-Subjekt auftreten. In avoid, capable of, look forward to und it’s no use folgt in diesen Mustern eine -ing-Gruppe.",
+		"practice": [
+			{
+				"prompt": "We look forward to ___ our hosts. (meet)",
+				"answers": [
+					"meeting"
+				],
+				"feedback": "Hier ist to eine Präposition, also folgt meeting."
+			},
+			{
+				"prompt": "It’s no use ___ about the bus now. (complain)",
+				"answers": [
+					"complaining"
+				],
+				"feedback": "Nach it’s no use nutzt du hier die -ing-Form."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write one sentence beginning ‘Planning a route …’ and another using ‘avoid’ for a long queue.",
+				"model": "Planning a route saves time. We can go early to avoid waiting in a long queue.",
+				"criteria": [
+					"Die erste -ing-Gruppe ist das Subjekt.",
+					"Das erste Verb passt dazu.",
+					"Avoid hat eine passende -ing-Ergänzung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write advice for an exchange group. Mention one useful activity as a subject, something the group looks forward to, and a skill using capable of.",
+				"model": "Checking the route early saves time. We look forward to visiting the museum. We are capable of finding the entrance on our own.",
+				"criteria": [
+					"Das Gerundium steht einmal als Subjekt.",
+					"Look forward to hat eine -ing-Ergänzung.",
+					"Capable of hat ebenfalls eine -ing-Ergänzung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Die -ing-Gruppe erfüllt verschiedene Aufgaben",
+				"pieces": [
+					{
+						"id": "subject",
+						"label": "Exploring takes time",
+						"note": "Die ganze Tätigkeit ist Subjekt des Satzes."
+					},
+					{
+						"id": "of",
+						"label": "Capable of finding",
+						"note": "Nach of folgt eine Tätigkeit in der -ing-Form."
+					},
+					{
+						"id": "to",
+						"label": "Look forward to",
+						"note": "In diesem Ausdruck ist to eine Präposition: to meeting."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "subject",
+					"label": "Welche Gruppe sagt, was Zeit braucht?",
+					"explanation": "Exploring ist hier das Subjekt."
+				},
+				{
+					"answer": "to",
+					"label": "Welche Form zeigt Vorfreude auf eine Handlung?",
+					"explanation": "Look forward to steht vor der -ing-Gruppe."
+				},
+				{
+					"answer": "of",
+					"label": "Welche Form drückt aus, dass jemand etwas kann?",
+					"explanation": "Capable of finding beschreibt eine Fähigkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-infinitive-patterns",
+		"stage": "structures",
+		"title": "A plan with a purpose",
+		"skill": "Infinitive für Zweck, Bewertung und Reihenfolge einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Mit in order to + Grundform erklärst du einen Zweck: We left early in order to catch the bus. To catch the bus ist eine kürzere Möglichkeit, denselben Zweck auszudrücken.",
+			"Mit It’s easy for me to read this map bewertest du eine Handlung für jemanden. Mit Priya was the first to arrive ordnest du ein, wer zuerst etwas getan hat. In allen drei Mustern steht die Grundform nach to."
+		],
+		"material": "We went early in order to get good seats. It was easy for us to find the side entrance. Priya was the first to arrive. She waited at the desk until everyone was there.",
+		"materialLabel": "Am Eingang zum Kulturhaus",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence tells us why the group left early?",
+			"answer": "They left early in order to find seats.",
+			"wrong": [
+				"It was easy for them to leave early.",
+				"They were the first to leave."
+			],
+			"explanation": "In order to find seats beantwortet die Frage nach dem Zweck."
+		},
+		"takeaway": "In order to zeigt den Zweck. It’s … for someone to bewertet eine Handlung. The first to nennt die erste Person bei einer Handlung.",
+		"practice": [
+			{
+				"prompt": "In order to ___ the museum, follow the river. (find)",
+				"answers": [
+					"find"
+				],
+				"feedback": "Nach to folgt hier die Grundform."
+			},
+			{
+				"prompt": "Nina was the first to ___. (ankommen)",
+				"answers": [
+					"arrive"
+				],
+				"feedback": "The first to nennt, wer eine Handlung zuerst ausführt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Combine ‘We checked the timetable’ and ‘We wanted to catch the bus’ using in order to. Add who was the first to arrive.",
+				"model": "We checked the timetable in order to catch the bus. Nina was the first to arrive.",
+				"criteria": [
+					"Ein Satz drückt einen Zweck aus.",
+					"Der zweite Satz nennt die erste Person.",
+					"Beide verwenden die Grundform nach to."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short message about arranging a venue visit. Explain why you called, what was easy for your group and who did something first.",
+				"model": "I called in order to check the opening times. It was easy for our group to book a visit. Asha was the first to choose a date.",
+				"criteria": [
+					"Die drei Sätze erfüllen drei verschiedene Zwecke.",
+					"For nennt die betroffene Gruppe.",
+					"Alle drei Infinitive sind korrekt gebaut."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was zeigt der Infinitiv hier?",
+				"pieces": [
+					{
+						"id": "purpose",
+						"label": "In order to",
+						"note": "Sagt, warum die Gruppe früh losging."
+					},
+					{
+						"id": "difficulty",
+						"label": "It was easy to",
+						"note": "Bewertet, wie leicht etwas war."
+					},
+					{
+						"id": "first",
+						"label": "The first to",
+						"note": "Nennt, wer zuerst eine Handlung ausgeführt hat."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "difficulty",
+					"label": "Du beschreibst, wie schwer eine Handlung für jemanden war.",
+					"explanation": "Ein Adjektiv wie easy oder hard bewertet die Handlung."
+				},
+				{
+					"answer": "first",
+					"label": "Du nennst die Reihenfolge der Ankunft.",
+					"explanation": "The first to arrive nennt die erste ankommende Person."
+				},
+				{
+					"answer": "purpose",
+					"label": "Du erklärst das Ziel einer Handlung. Welche Bauform passt?",
+					"explanation": "In order to leitet den Zweck ein."
+				}
+			]
+		}
+	},
+	{
 		"id": "e8-gerund-infinitive-meaning",
-		"stage": "verb-patterns",
+		"stage": "structures",
 		"title": "Stop filming or stop to film?",
 		"skill": "An der Verbform erkennen, was aufhört, was der Zweck ist oder wann etwas passiert.",
 		"bindings": [
-			"1.2 Grammatik"
+			"1.2"
 		],
 		"sourceIds": [
 			"lp"
@@ -68,42 +1150,41 @@
 			}
 		},
 		"workshop": {
-			"kind": "transform",
+			"visual": {
+				"kind": "comparison",
+				"caption": "Eine Endung ändert die Bedeutung",
+				"pieces": [
+					{
+						"id": "end",
+						"label": "Stopped filming",
+						"note": "Die laufende Aufnahme endet."
+					},
+					{
+						"id": "purpose",
+						"label": "Stopped to film",
+						"note": "Die Person unterbricht etwas anderes, um aufzunehmen."
+					},
+					{
+						"id": "memory",
+						"label": "Remembers saving",
+						"note": "Die Handlung ist bereits geschehen; die Person erinnert sich daran."
+					}
+				]
+			},
 			"goals": [
 				{
+					"answer": "purpose",
 					"label": "Maya macht beim Gehen eine Pause, um den Fluss aufzunehmen.",
-					"before": "Maya stopped",
-					"after": "the river.",
-					"options": [
-						"to record",
-						"recording",
-						"record"
-					],
-					"answer": "to record",
 					"explanation": "To record zeigt, wozu Maya eine Pause macht."
 				},
 				{
+					"answer": "end",
 					"label": "Die Gruppe beendet die Aufnahme wegen des Windes.",
-					"before": "We stopped",
-					"after": "because of the wind.",
-					"options": [
-						"recording",
-						"to record",
-						"record"
-					],
-					"answer": "recording",
 					"explanation": "Recording benennt die Tätigkeit, mit der die Gruppe aufhört."
 				},
 				{
+					"answer": "memory",
 					"label": "Noah erinnert sich daran, dass er die Datei gestern gespeichert hat.",
-					"before": "Noah remembers",
-					"after": "the file yesterday.",
-					"options": [
-						"saving",
-						"to save",
-						"saved"
-					],
-					"answer": "saving",
 					"explanation": "Saving blickt auf das bereits geschehene Speichern zurück."
 				}
 			]
@@ -111,11 +1192,11 @@
 	},
 	{
 		"id": "e8-two-object-verbs",
-		"stage": "passive",
+		"stage": "structures",
 		"title": "Who gets the ticket?",
 		"skill": "Empfänger und Sache erkennen und den Empfänger zum Subjekt im Passiv machen.",
 		"bindings": [
-			"1.2 Grammatik"
+			"1.2"
 		],
 		"sourceIds": [
 			"lp"
@@ -178,54 +1259,36 @@
 			}
 		},
 		"workshop": {
-			"kind": "transform",
+			"visual": {
+				"kind": "scene",
+				"id": "passive-flow"
+			},
 			"goals": [
 				{
-					"label": "Mache die Empfänger zum Subjekt: The guide showed them a plan.",
-					"before": "They",
-					"after": "a plan.",
-					"options": [
-						"were shown",
-						"was shown",
-						"were showed"
-					],
-					"answer": "were shown",
-					"explanation": "Them wird zu they. Mit Mehrzahl und simple past heißt es were shown."
+					"answer": "new-subject",
+					"label": "Der Bericht soll mit den Besuchern beginnen: Auf welchem Feld machst du sie zum Subjekt?",
+					"explanation": "Die betroffene Person wird Subjekt; them wird zu they."
 				},
 				{
-					"label": "Mache die Sache zum Subjekt: The guide showed them a plan.",
-					"before": "A plan",
-					"after": "to them.",
-					"options": [
-						"was shown",
-						"were shown",
-						"was showed"
-					],
-					"answer": "was shown",
-					"explanation": "A plan ist Einzahl. Im Passiv steht was shown."
+					"answer": "be-participle",
+					"label": "Welche Stelle enthält were shown für die Besucher?",
+					"explanation": "Were stimmt mit den Besuchern überein. Shown ist die dritte Form."
 				},
 				{
-					"label": "Die Regel soll vorn stehen: The guide explained the rule to us.",
-					"before": "The rule",
-					"after": "to us.",
-					"options": [
-						"was explained",
-						"was explain",
-						"were explained"
-					],
-					"answer": "was explained",
-					"explanation": "Bei explain bleibt die Person hinter to."
+					"answer": "by-agent",
+					"label": "Wo kannst du den Guide nennen, wenn er für die Nachricht wichtig ist?",
+					"explanation": "Der Guide kann als by the guide ergänzt werden."
 				}
 			]
 		}
 	},
 	{
 		"id": "e8-passive-across-tenses",
-		"stage": "passive",
+		"stage": "structures",
 		"title": "What happened to the tickets?",
 		"skill": "Zeitform und Anzahl bei be wählen und die dritte Verbform erkennen.",
 		"bindings": [
-			"1.2 Grammatik"
+			"1.2"
 		],
 		"sourceIds": [
 			"lp"
@@ -288,43 +1351,2402 @@
 			}
 		},
 		"workshop": {
-			"kind": "transform",
+			"visual": {
+				"kind": "comparison",
+				"caption": "Zeitbezug und Form von be",
+				"pieces": [
+					{
+						"id": "past",
+						"label": "Yesterday",
+						"note": "The door was repaired yesterday."
+					},
+					{
+						"id": "routine",
+						"label": "Every weekday",
+						"note": "The doors are opened every weekday."
+					},
+					{
+						"id": "result",
+						"label": "So far",
+						"note": "The labels have been printed so far."
+					}
+				]
+			},
 			"goals": [
 				{
-					"label": "Ein Aushang beschreibt die Routine in der Woche.",
-					"before": "The doors",
-					"after": "at eight every weekday.",
-					"options": [
-						"are opened",
-						"were opened",
-						"will be opened"
-					],
-					"answer": "are opened",
+					"answer": "routine",
+					"label": "Wähle die Form für eine Routine in der Woche.",
 					"explanation": "Für eine Routine passt das simple present. The doors ist Mehrzahl."
 				},
 				{
-					"label": "Melde eine einzelne abgeschlossene Reparatur von gestern.",
-					"before": "The door",
-					"after": "yesterday.",
-					"options": [
-						"was repaired",
-						"were repaired",
-						"has been repaired"
-					],
-					"answer": "was repaired",
+					"answer": "past",
+					"label": "Wähle die Zeit für eine einzelne abgeschlossene Reparatur von gestern.",
 					"explanation": "Yesterday nennt einen abgeschlossenen Zeitpunkt. The door ist Einzahl."
 				},
 				{
-					"label": "Melde, was inzwischen erledigt ist.",
-					"before": "All the labels",
-					"after": "now.",
-					"options": [
-						"have been printed",
-						"have printed",
-						"has been printed"
-					],
-					"answer": "have been printed",
+					"answer": "result",
+					"label": "Welches Feld meldet, was bis jetzt erledigt ist?",
 					"explanation": "Für das Ergebnis bis jetzt passt das present perfect. Im Passiv braucht es been und printed."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-exchange",
+		"stage": "culture",
+		"title": "Ask before you assume",
+		"skill": "Aussagen Gleichaltriger vergleichen und in einer ungewohnten Situation höflich nachfragen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Beobachtung und Deutung sind zwei Schritte. Jemand redet beim Essen wenig: Das ist eine Beobachtung. ‘Sie ist unfreundlich’ ist eine Deutung. Müdigkeit, Unsicherheit oder Gewohnheit sind andere Möglichkeiten.",
+			"Vergleiche die Aussagen von Jugendlichen als Einzelfälle. Ein Club in London, ein US-Schulradio und ein kanadischer Fahrradtreff verraten etwas über diese Gruppen. Sie zeigen nicht, wie alle Jugendlichen in den drei Ländern leben. Frage freundlich nach, statt aus einer Szene eine Regel zu machen."
+		],
+		"material": "Leila, London: ‘Our club meets in the library because the rooms are free after school.’ Marcus, Philadelphia: ‘We record our radio show before classes because many of us take the bus home.’ Tessa, Vancouver: ‘Our bike club meets on Saturdays so friends from two schools can join.’ Later, Leila is quiet at dinner. A guest assumes she dislikes the conversation.",
+		"materialLabel": "Drei erfundene Aussagen für eine Austauschgruppe",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a fair comparison of the three clubs?",
+			"answer": "Their meeting times depend on the needs of those particular groups.",
+			"wrong": [
+				"All Canadians meet friends only on Saturdays.",
+				"London pupils dislike speaking at school."
+			],
+			"explanation": "Die drei Aussagen erklären Zeit und Ort ihrer jeweiligen Gruppe."
+		},
+		"takeaway": "Vergleiche konkrete Situationen. Frage offen nach einem Grund, bevor du eine Deutung für sicher hältst.",
+		"practice": [
+			{
+				"prompt": "Leila’s club meets in the ___.",
+				"answers": [
+					"library"
+				],
+				"feedback": "Leila nennt die Bibliothek ihres Clubs."
+			},
+			{
+				"prompt": "Marcus’s group records their ___ show before classes.",
+				"answers": [
+					"radio"
+				],
+				"feedback": "Marcus beschreibt ein Schulradio."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare two club schedules and explain one practical reason for each.",
+				"model": "Leila’s club meets after school because library rooms are free. Marcus’s group meets before class because many pupils take the bus home later.",
+				"criteria": [
+					"Zwei konkrete Gruppen sind genannt.",
+					"Je ein Grund ergibt sich aus dem Material.",
+					"Die Aussage bleibt bei diesen Fällen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Role-play dinner on an exchange. A guest stays quiet. Write or speak one observation, two possible explanations and a polite way to include them.",
+				"model": "You’ve been quiet this evening. Maybe you’re tired, or maybe you’re still getting used to all the new people. Would you like to tell us about your club, or would you rather listen for now?",
+				"criteria": [
+					"Eine Beobachtung wird ohne Urteil genannt.",
+					"Zwei Möglichkeiten bleiben offen.",
+					"Die Frage lässt der Person eine Wahl."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Von einer Beobachtung zur Nachfrage",
+				"pieces": [
+					{
+						"id": "notice",
+						"label": "Observe",
+						"note": "Leila spricht beim Essen wenig."
+					},
+					{
+						"id": "explain",
+						"label": "Consider explanations",
+						"note": "Vielleicht ist sie müde oder hört aufmerksam zu."
+					},
+					{
+						"id": "ask",
+						"label": "Ask politely",
+						"note": "Would you like to join us, or would you rather listen for now?"
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "explain",
+					"label": "Wo gehören mehrere mögliche Gründe hin?",
+					"explanation": "Unterschiedliche Deutungen verhindern eine vorschnelle Schlussfolgerung."
+				},
+				{
+					"answer": "notice",
+					"label": "Welches Feld enthält nur das, was der Gast wahrnehmen kann?",
+					"explanation": "Wenig sprechen ist eine sichtbare oder hörbare Beobachtung."
+				},
+				{
+					"answer": "ask",
+					"label": "Was hilft dir, Leila selbst einzubeziehen?",
+					"explanation": "Eine offene Frage lässt Leila ihre Wünsche ausdrücken."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-london",
+		"stage": "places",
+		"title": "A city shaped by its river",
+		"skill": "Londoner Orte auf der Karte verorten und beschreiben, wie Handel, Kultur und Stadtentwicklung zusammenhängen.",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Die Themse verbindet sehr unterschiedliche Stadtteile. In Westminster liegt das Parlament am Nordufer. Die South Bank gegenüber ist ein Kulturort mit Theatern und Galerien. Folge dem Fluss weiter nach Osten zu den Docklands.",
+			"In den Docklands lagerten und verluden Menschen Waren. Der Hafenhandel war auch mit der Versklavung von Menschen im Atlantik verbunden. Heute sind dort unter anderem Büros und Wohnungen; das London Museum Docklands erklärt den Wandel in einem früheren Lagerhaus."
+		],
+		"material": "From Westminster, look across the Thames to the South Bank. Further east, the Docklands tell another story. Ships once brought goods to warehouses there. Today, office buildings and homes stand near former docks. London Museum Docklands uses an old warehouse to show what trade meant for the city and for people affected by the Atlantic slave trade.",
+		"materialLabel": "Stadtführer · London an der Themse",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"docklands"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which London area is associated with old docks and a museum in a former warehouse?",
+			"answer": "Docklands",
+			"wrong": [
+				"Westminster",
+				"The South Bank theatre district"
+			],
+			"explanation": "Das Museum in den Docklands nutzt ein ehemaliges Lagerhaus."
+		},
+		"takeaway": "Verknüpfe Ort, frühere Nutzung und heutige Nutzung. So erklärst du den Wandel einer Stadt.",
+		"practice": [
+			{
+				"prompt": "Which river connects the three places? The ___.",
+				"answers": [
+					"Thames"
+				],
+				"feedback": "Alle drei Orte liegen an der Themse oder in ihrer Nähe."
+			},
+			{
+				"prompt": "The museum is inside an old ___. (Lagerhaus)",
+				"answers": [
+					"warehouse"
+				],
+				"feedback": "Das historische Lagerhaus zeigt, wie die Docks genutzt wurden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain in three sentences how the Docklands’ use has changed. Include one past use and one present use.",
+				"model": "Ships once brought goods to warehouses in the Docklands. Much of the area now includes offices and homes. An old warehouse has become a museum.",
+				"criteria": [
+					"Eine frühere Funktion ist klar.",
+					"Eine heutige Funktion ist klar.",
+					"Ein Beispiel verbindet die Zeitstufen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Two visitors want to learn about culture and work in London. Use the map to suggest two stops and explain what each can show about the city.",
+				"model": "Across the Thames from Westminster I’d choose the South Bank, where theatres and galleries show the city’s cultural life. Then I’d follow the river east to the Docklands. The museum there explains how trade and port work shaped London and how that part of the city changed.",
+				"criteria": [
+					"Beide Orte sind richtig verortet.",
+					"Die Route hat einen räumlichen Zusammenhang.",
+					"Kultur und Wirtschaft werden an Beispielen erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "london"
+			},
+			"goals": [
+				{
+					"answer": "westminster",
+					"label": "Markiere den Regierungsschauplatz am Nordufer.",
+					"explanation": "In Westminster tagt das britische Parlament."
+				},
+				{
+					"answer": "south-bank",
+					"label": "Markiere den Kulturort am gegenüberliegenden Ufer.",
+					"explanation": "Die South Bank liegt südlich der Themse."
+				},
+				{
+					"answer": "docklands",
+					"label": "Markiere den Ort, der wirtschaftlichen Wandel von Hafenarbeit zu neuen Nutzungen zeigt.",
+					"explanation": "Lagerhäuser, Museum, Büros und Wohnen stehen für unterschiedliche Nutzungen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-seacole",
+		"stage": "places",
+		"title": "Mary Seacole, Jamaica and London",
+		"skill": "Stationen einer Biografie ordnen und erklären, warum eine Person in einer Stadt erinnert wird.",
+		"bindings": [
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Mary Seacole wuchs in Jamaika auf. Sie hatte bereits Erfahrung in der Krankenpflege, bevor sie nach London kam und anbot, im Krimkrieg zu helfen. Nachdem sie keine Stelle erhalten hatte, finanzierte sie ihre Reise selbst.",
+			"In der Nähe von Balaklava versorgte sie Soldaten mit Nahrung und Material und pflegte Verletzte. Eine Statue am St Thomas’ Hospital in London erinnert an sie. So kann ein Denkmal eine Geschichte sichtbar machen, die mehrere Orte und unterschiedliche Erfahrungen verbindet."
+		],
+		"material": "Mary Seacole grew up in Jamaica and helped care for sick people there. At the time of the Crimean War she travelled to London to offer her services. She was not accepted as an army nurse, so she paid her own way to the Crimea. Near Balaklava she ran the British Hotel and helped injured soldiers. A statue in London remembers her work.",
+		"materialLabel": "Kurze Biografie · nach dem National Army Museum",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"seacole"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why did Mary Seacole pay for her own journey to the Crimea?",
+			"answer": "She was not accepted as an army nurse and still wanted to help.",
+			"wrong": [
+				"The war had already ended.",
+				"She had been sent there as a government official."
+			],
+			"explanation": "Sie wollte trotz der Absage helfen und organisierte ihre Reise selbst."
+		},
+		"takeaway": "Ordne biografische Stationen und erkläre, wie der Ort des Denkmals mit der Geschichte verbunden ist.",
+		"practice": [
+			{
+				"prompt": "Mary Seacole grew up in ___.",
+				"answers": [
+					"Jamaica"
+				],
+				"feedback": "In Jamaika sammelte sie frühe Pflegeerfahrung."
+			},
+			{
+				"prompt": "A ___ in London remembers her work. (Standbild)",
+				"answers": [
+					"statue"
+				],
+				"feedback": "Statue ist der Begriff für ein Standbild."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give a four-sentence biography with the three places and one reason for her journey.",
+				"model": "Mary Seacole grew up in Jamaica and learned to care for sick people. She travelled to London to offer her services. When she was refused a nursing place, she paid her own way to the Crimea. There she helped injured soldiers.",
+				"criteria": [
+					"Alle drei Orte erscheinen in sinnvoller Reihenfolge.",
+					"Ein Grund für die Reise ist genannt.",
+					"Die Tätigkeit auf der Krim ist beschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short label for a picture of Seacole’s statue for a school exhibition. Explain what it commemorates and why Jamaica is part of the story.",
+				"model": "This statue in London commemorates Mary Seacole, who cared for injured soldiers during the Crimean War. She grew up in Jamaica, where she had already developed skills in caring for sick people. Her story connects the Caribbean, London and the Crimea.",
+				"criteria": [
+					"Der Zweck des Denkmals ist klar.",
+					"Jamaika ist mit ihrer Erfahrung verbunden.",
+					"Der Text passt zu einem Ausstellungsbesucher."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Von Jamaika über London zur Krim",
+				"pieces": [
+					{
+						"id": "jamaica",
+						"label": "Jamaica",
+						"note": "Frühe Pflegeerfahrung."
+					},
+					{
+						"id": "london",
+						"label": "London",
+						"note": "Seacole bietet ihre Hilfe an."
+					},
+					{
+						"id": "crimea",
+						"label": "Crimea",
+						"note": "Sie reist selbst dorthin und versorgt Soldaten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "london",
+					"label": "Wo bot sie an, als Pflegerin im Krimkrieg zu arbeiten?",
+					"explanation": "Sie reiste dafür nach London."
+				},
+				{
+					"answer": "jamaica",
+					"label": "Wo sammelte Seacole frühe Pflegeerfahrung?",
+					"explanation": "Sie half bereits in Jamaika bei der Pflege."
+				},
+				{
+					"answer": "crimea",
+					"label": "Wo arbeitete sie nach der selbst finanzierten Reise?",
+					"explanation": "Sie half Soldaten auf der Krim."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-governments",
+		"stage": "places",
+		"title": "Who does what?",
+		"skill": "Die konstitutionelle Monarchie des UK mit dem Präsidialsystem der USA anhand konkreter Aufgaben vergleichen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Im UK ist der Monarch Staatsoberhaupt und erfüllt überwiegend zeremonielle und verfassungsmäßige Aufgaben. Die Premierministerin oder der Premierminister führt die Regierung. Sie hängt vom Vertrauen des gewählten House of Commons ab. Das Parlament prüft die Arbeit der Regierung und macht Gesetze.",
+			"In den USA ist der Präsident zugleich Staatsoberhaupt und Leiter der Exekutive. Der Kongress mit House of Representatives und Senate gehört zur Legislative. Gerichte gehören zur Judikative. Der Präsident kann gegen einen Gesetzesvorschlag des Kongresses ein Veto einlegen; der Kongress kann es mit genügend Stimmen überstimmen."
+		],
+		"material": "UK: hereditary monarch as head of state, prime minister leading government, Parliament making laws. USA: president as head of state and head of the executive, Congress making laws, federal courts interpreting laws. A US presidential veto can be overridden if both houses of Congress reach the required majority.",
+		"materialLabel": "Karten für einen Austauschvortrag",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"parliament",
+			"usgov"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Who leads the executive branch in the United States?",
+			"answer": "The president",
+			"wrong": [
+				"The British monarch",
+				"Congress"
+			],
+			"explanation": "Der US-Präsident leitet die Exekutive."
+		},
+		"takeaway": "Vergleiche dieselbe Aufgabe in beiden Ländern. Staatsoberhaupt, Regierungsleitung und Gesetzgebung sind verschiedene Rollen.",
+		"practice": [
+			{
+				"prompt": "The UK government is led by the ___ minister.",
+				"answers": [
+					"prime"
+				],
+				"feedback": "Prime minister heißt Premierministerin oder Premierminister."
+			},
+			{
+				"prompt": "The US legislature is called ___.",
+				"answers": [
+					"Congress"
+				],
+				"feedback": "Der Kongress besteht aus Senate und House of Representatives."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare who is head of state and who leads government in the UK and US.",
+				"model": "In the UK the monarch is head of state and the prime minister leads the government. In the US the president combines the role of head of state with leadership of the executive branch.",
+				"criteria": [
+					"Beide Staaten werden genannt.",
+					"Die Rollen sind korrekt zugeordnet.",
+					"Die US-Kombination wird ausdrücklich erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A friend says the US president can make any law alone. Use the veto example to explain why the branches interact and compare that with one UK institution.",
+				"model": "Congress makes US federal laws. A president can veto a bill, but Congress can override the veto with enough votes in both houses. In the UK, Parliament also makes laws, while the prime minister leads the government.",
+				"criteria": [
+					"Der US-Kongress wird korrekt eingeordnet.",
+					"Das Veto und die mögliche Überstimmung stimmen.",
+					"Der UK-Vergleich nennt eine passende Institution."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Ein Vergleich nach drei Funktionen",
+				"pieces": [
+					{
+						"id": "state",
+						"label": "Head of state",
+						"note": "UK: monarch. USA: president."
+					},
+					{
+						"id": "government",
+						"label": "Lead government",
+						"note": "UK: prime minister. USA: president leads the executive."
+					},
+					{
+						"id": "law",
+						"label": "Make laws",
+						"note": "UK: Parliament. USA: Congress."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "law",
+					"label": "In welchem Feld vergleichst du Parliament und Congress?",
+					"explanation": "Beide sind an der Gesetzgebung beteiligt."
+				},
+				{
+					"answer": "government",
+					"label": "Welches Feld erklärt die Arbeit der Premierministerin?",
+					"explanation": "Sie leitet die Regierung."
+				},
+				{
+					"answer": "state",
+					"label": "Welche Funktion hat der Monarch als repräsentative Person des Staates?",
+					"explanation": "Der Monarch ist Staatsoberhaupt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-canada",
+		"stage": "places",
+		"title": "Canada on the map",
+		"skill": "Kanadas Pazifikküste, den bevölkerungsreichen Südosten und den arktischen Norden vergleichen.",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Kanada liegt zwischen drei Ozeanen. Vancouver liegt an der Pazifikküste im Westen, die Rocky Mountains weiter im Landesinneren. Ottawa ist die Hauptstadt am Ottawa River an der Grenze zwischen Ontario und Québec. Toronto liegt weiter südwestlich am Ontariosee.",
+			"Nunavut liegt im arktischen Norden; Iqaluit ist seine Hauptstadt. Ein Land kann unterschiedliche Landschaften und Lebensräume haben. Vergleiche eine Aussage über zwei Orte. Aus einer Stadt, einem Interview oder einer Karte kannst du nicht auf alle Menschen in Kanada schließen."
+		],
+		"material": "Vancouver faces the Pacific Ocean. Travel inland and you reach mountains and, further east, the Prairies. In the southeast, Ottawa lies on the border between Ontario and Quebec and Toronto sits beside Lake Ontario. Nunavut is a northern territory; its capital is Iqaluit.",
+		"materialLabel": "Kurzer geografischer Überblick",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"canada"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which city is Canada’s capital?",
+			"answer": "Ottawa",
+			"wrong": [
+				"Toronto",
+				"Vancouver"
+			],
+			"explanation": "Die Hauptstadt Kanadas ist Ottawa."
+		},
+		"takeaway": "Verwende Himmelsrichtungen und Bezugspunkte. Vergleiche Regionen anhand konkreter Merkmale.",
+		"practice": [
+			{
+				"prompt": "Vancouver is on the ___ coast. (Name des Ozeans)",
+				"answers": [
+					"Pacific"
+				],
+				"feedback": "Vancouver liegt an der Pazifikküste."
+			},
+			{
+				"prompt": "___ is the capital of Nunavut.",
+				"answers": [
+					"Iqaluit"
+				],
+				"feedback": "Iqaluit ist die Hauptstadt des Territoriums Nunavut."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe where Vancouver, Ottawa and Nunavut are. Use a coast, a river and a direction.",
+				"model": "Vancouver is on the Pacific coast. Ottawa is on the Ottawa River near Quebec. Nunavut is in northern Canada.",
+				"criteria": [
+					"Drei Orte sind richtig zugeordnet.",
+					"Die drei räumlichen Angaben sind korrekt.",
+					"Die Sätze nutzen passende Präpositionen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A visitor thinks Vancouver and Iqaluit are close because both are in Canada. Respond with a map-based comparison and mention what the map cannot tell you about people’s lives.",
+				"model": "Vancouver is on Canada’s Pacific coast, while Iqaluit is much farther north and east. One is a city in British Columbia, the other the capital of Nunavut. A map can show their positions, but I’d need accounts from people there to compare their daily lives.",
+				"criteria": [
+					"Die räumliche Lage wird korrekt verglichen.",
+					"Ein Unterschied wird mit einem Ort oder Territorium belegt.",
+					"Die Grenzen der Karte werden erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "canada"
+			},
+			"goals": [
+				{
+					"answer": "vancouver",
+					"label": "Wähle die Stadt an der Pazifikküste.",
+					"explanation": "Vancouver liegt im Westen am Pazifik."
+				},
+				{
+					"answer": "nunavut",
+					"label": "Wähle das arktische Territorium mit Iqaluit als Hauptstadt.",
+					"explanation": "Nunavut liegt im Norden."
+				},
+				{
+					"answer": "ottawa",
+					"label": "Wähle den Bereich mit der Hauptstadt und dem Ontariosee.",
+					"explanation": "Ottawa und Toronto liegen im Südosten der Lernkarte."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-inuit-and-first-nations",
+		"stage": "places",
+		"title": "Whose voices are we hearing?",
+		"skill": "Inuit, First Nations und Métis unterscheiden und eine Quelle der jeweiligen Gemeinschaft erkennen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Indigenous Peoples ist ein Oberbegriff. First Nations, Inuit und Métis sind unterschiedliche Gruppen in Kanada; First Nations umfasst viele eigenständige Nationen. Nutze, wenn bekannt, den Namen der Gemeinschaft, über die du sprichst.",
+			"Viele Inuit leben in Inuit Nunangat, ihrem Heimatgebiet aus Land, Wasser und Eis. Inuit Tapiriit Kanatami ist eine Organisation, die Inuit in Kanada national vertritt. Wenn du etwas über heutiges Leben wissen möchtest, achte darauf, wer über wen spricht und ob die Gemeinschaft selbst zu Wort kommt."
+		],
+		"material": "First Nations, Inuit and Métis are distinct Indigenous Peoples in Canada. Inuit Nunangat is the Inuit homeland in Canada. It includes land, water and ice. Inuit also live outside it. Inuit Tapiriit Kanatami represents Inuit in Canada and publishes information about the communities, languages and priorities of Inuit today.",
+		"materialLabel": "Begriffe für eine Schülerzeitung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"itk",
+			"indigenous"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Inuit Nunangat refer to?",
+			"answer": "The Inuit homeland in Canada, including land, water and ice.",
+			"wrong": [
+				"All Canadian provinces on the Pacific coast.",
+				"A general name for every Indigenous Nation in Canada."
+			],
+			"explanation": "Inuit Nunangat bezeichnet das Heimatgebiet der Inuit in Kanada."
+		},
+		"takeaway": "Nenne die Gemeinschaft genau und prüfe, ob die Quelle aus dieser Gemeinschaft kommt.",
+		"practice": [
+			{
+				"prompt": "The Inuit homeland in Canada is called Inuit ___.",
+				"answers": [
+					"Nunangat"
+				],
+				"feedback": "Inuit Nunangat umfasst Land, Wasser und Eis."
+			},
+			{
+				"prompt": "First Nations, Inuit and ___ are distinct Indigenous Peoples.",
+				"answers": [
+					"Métis"
+				],
+				"feedback": "Métis ist der Name der dritten Gruppe in dieser Übersicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Correct ‘All Indigenous people in Canada are First Nations’. Include one example of a more precise name.",
+				"model": "First Nations, Inuit and Métis are distinct Indigenous Peoples in Canada. Inuit is a more precise name when talking about the people represented by Inuit Tapiriit Kanatami.",
+				"criteria": [
+					"Der Oberbegriff wird nicht mit einer Gruppe verwechselt.",
+					"Die Gruppen werden korrekt eingeordnet.",
+					"Das Beispiel nutzt einen präzisen Namen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "For a student article about life in Inuit Nunangat, explain why a page by Inuit Tapiriit Kanatami is useful and why one page cannot speak for every community.",
+				"model": "Inuit Tapiriit Kanatami is a national organisation representing Inuit in Canada, so its page gives a perspective from within the people discussed. Communities differ, so I would check accounts from a specific region before describing everyday life there.",
+				"criteria": [
+					"Die Organisation wird zutreffend eingeordnet.",
+					"Der Nutzen der eigenen Stimme wird erklärt.",
+					"Die Grenzen der Verallgemeinerung sind klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Oberbegriff und drei eigenständige Gruppen",
+				"pieces": [
+					{
+						"id": "first",
+						"label": "First Nations",
+						"note": "Der Begriff umfasst viele verschiedene Nationen mit eigenen Namen und Geschichten."
+					},
+					{
+						"id": "inuit",
+						"label": "Inuit",
+						"note": "Inuit Nunangat ist das Heimatgebiet der Inuit in Kanada."
+					},
+					{
+						"id": "metis",
+						"label": "Métis",
+						"note": "Métis sind eigenständige Indigenous Peoples mit eigener Geschichte."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "inuit",
+					"label": "Wähle die Gruppe, auf die sich Inuit Nunangat bezieht.",
+					"explanation": "Das Gebiet umfasst Land, Wasser und Eis."
+				},
+				{
+					"answer": "metis",
+					"label": "Wähle die dritte eigenständige Gruppe in der Übersicht.",
+					"explanation": "Métis ist ein eigener Name und nicht ein anderer Begriff für Inuit."
+				},
+				{
+					"answer": "first",
+					"label": "Wähle den Sammelbegriff für viele verschiedene Nationen, zu denen Inuit und Métis nicht gehören.",
+					"explanation": "First Nations steht hier neben Inuit und Métis."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-independence",
+		"stage": "history",
+		"title": "From protest to independence",
+		"skill": "Boston Tea Party und Unabhängigkeitserklärung zeitlich und inhaltlich unterscheiden.",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"1773 warfen Protestierende im Hafen von Boston Tee von Schiffen. Ziel war der Protest gegen britische Teepolitik und parlamentarische Besteuerung, ohne dass die Kolonien eigene Vertreter im britischen Parlament hatten.",
+			"1775 begannen bewaffnete Auseinandersetzungen. Der Kontinentalkongress verabschiedete die Declaration of Independence am 4. Juli 1776. Der Text erklärte die politische Trennung und begründete sie mit Rechten. Viele Menschen, darunter versklavte Menschen, erhielten diese Rechte in der Praxis zunächst nicht."
+		],
+		"material": "1773: Protesters in Boston threw tea into the harbour. 1775: Fighting began between British forces and colonial militiamen. 1776: The Continental Congress adopted the Declaration of Independence. Its principles spoke of equality, but enslaved people remained enslaved.",
+		"materialLabel": "Drei Stationen · US-Gründungsgeschichte",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"tea",
+			"independence"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What happened on 4 July 1776?",
+			"answer": "The Continental Congress adopted the Declaration of Independence.",
+			"wrong": [
+				"Protesters threw tea into Boston Harbor.",
+				"Britain recognised US independence in a peace treaty."
+			],
+			"explanation": "Der Kongress verabschiedete die Erklärung 1776; die britische Anerkennung folgte später."
+		},
+		"takeaway": "Unterscheide Anlass und Form des Protests von der politischen Erklärung später. Prüfe bei einem Recht, für wen es damals tatsächlich galt.",
+		"practice": [
+			{
+				"prompt": "Protesters threw ___ into Boston Harbor. (Ware)",
+				"answers": [
+					"tea"
+				],
+				"feedback": "Die Ware war Tee."
+			},
+			{
+				"prompt": "The Continental ___ adopted the Declaration of Independence.",
+				"answers": [
+					"Congress"
+				],
+				"feedback": "Continental Congress ist der Name der Versammlung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain the difference between the Boston Tea Party and the Declaration of Independence.",
+				"model": "The Boston Tea Party was a protest against British tea policy in 1773. In 1776 the Continental Congress adopted a document declaring separation from Britain.",
+				"criteria": [
+					"Die Zeitpunkte stimmen.",
+					"Protest und Erklärung sind unterscheidbar.",
+					"Die politische Bedeutung ist klar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a museum label about the Declaration for younger pupils. Include the promise of equality, one limit in practice and the date.",
+				"model": "On 4 July 1776 the Continental Congress adopted the Declaration of Independence. It spoke of equality and rights while declaring separation from Britain. In practice, enslaved people remained enslaved. The promise and the reality were very different.",
+				"criteria": [
+					"Das Datum und der politische Schritt stimmen.",
+					"Das Gleichheitsprinzip ist benannt.",
+					"Die Grenze in der Praxis ist konkret."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Boston, Krieg und Erklärung (1773 bis 1776)",
+				"pieces": [
+					{
+						"id": "tea",
+						"label": "1773 · protest",
+						"note": "Die Teeladung wird aus Protest in den Hafen geworfen."
+					},
+					{
+						"id": "war",
+						"label": "1775 · fighting",
+						"note": "Die Auseinandersetzung wird zum Krieg."
+					},
+					{
+						"id": "declaration",
+						"label": "1776 · declaration",
+						"note": "Der Kontinentalkongress beschließt die Unabhängigkeitserklärung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "declaration",
+					"label": "Wo steht der politische Schritt zur Trennung?",
+					"explanation": "Die Independence-Erklärung wurde 1776 verabschiedet."
+				},
+				{
+					"answer": "tea",
+					"label": "Wo siehst du den Protest gegen die britische Teepolitik?",
+					"explanation": "Die Boston Tea Party fand 1773 statt."
+				},
+				{
+					"answer": "war",
+					"label": "Welche Station steht zwischen Protest und Erklärung?",
+					"explanation": "1775 begannen bewaffnete Auseinandersetzungen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-westward",
+		"stage": "history",
+		"title": "Westward, from different viewpoints",
+		"skill": "Freiwillige Wanderung von Siedlern von erzwungener Vertreibung unterscheiden und die Handlungsmöglichkeiten der Cherokee benennen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Im 19. Jahrhundert zogen Siedlerinnen und Siedler auf Wegen wie dem Oregon Trail Richtung Westen. Sie suchten zum Beispiel Land für Farmen. Das Gebiet war bereits Heimat vieler unterschiedlicher Native Nations.",
+			"Nach dem Indian Removal Act von 1830 erzwangen US-Behörden die Umsiedlung vieler indigener Gemeinschaften. Die Cherokee wehrten sich unter anderem mit Petitionen; ab 1838 wurden viele in das sogenannte Indian Territory im heutigen Oklahoma gezwungen. Der Trail of Tears bezeichnet Vertreibungen, kein freiwilliges Siedlungsprojekt."
+		],
+		"material": "Many settlers chose to travel towards Oregon in search of land. Cherokee people in the Southeast faced U.S. government pressure and fought removal, including through petitions. In 1838 the government began forcing many Cherokee west to Indian Territory. They did not make the same kind of journey as settlers on the Oregon Trail.",
+		"materialLabel": "Zwei Bewegungen auf einer Lernkarte",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"removal",
+			"oregon"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which statement describes the Cherokee removals starting in 1838?",
+			"answer": "Many Cherokee were forced west despite opposition.",
+			"wrong": [
+				"They chose Oregon as their destination for new farms.",
+				"The Oregon Trail was the name of the forced removal route."
+			],
+			"explanation": "Behördlicher Zwang und Widerstand kennzeichnen diese Vertreibung."
+		},
+		"takeaway": "Ein Pfeil zeigt eine Richtung. Erst Verben und begründete Perspektiven erklären, wer wählen konnte und wer gezwungen wurde.",
+		"practice": [
+			{
+				"prompt": "Many settlers travelled towards Oregon on the Oregon ___.",
+				"answers": [
+					"Trail"
+				],
+				"feedback": "Oregon Trail bezeichnet eine Siedlungsroute."
+			},
+			{
+				"prompt": "Many Cherokee were forced into Indian ___ in what is now Oklahoma.",
+				"answers": [
+					"Territory"
+				],
+				"feedback": "Indian Territory war das Ziel vieler erzwungener Umsiedlungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give two contrasting sentences about the Oregon Trail and the forced removal of the Cherokee. Use ‘chose’ and ‘were forced’.",
+				"model": "Many settlers chose to travel towards Oregon. Many Cherokee were forced to move to Indian Territory and had resisted removal.",
+				"criteria": [
+					"Freiwilligkeit und Zwang sind unterscheidbar.",
+					"Beide Ziele sind richtig zugeordnet.",
+					"Widerstand der Cherokee wird benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a caption for a map with two westward arrows. Explain why ‘Everyone moved west to find a better life’ would mislead a reader.",
+				"model": "The two arrows represent different kinds of movement. Many settlers chose to travel to Oregon for land. After the Indian Removal Act, the US government forced many Cherokee from their homes, even though Cherokee people resisted through petitions. Arrows show direction, not free choice.",
+				"criteria": [
+					"Beide Bewegungen und Ziele sind auseinandergehalten.",
+					"Die Rolle der Regierung und der Cherokee ist klar.",
+					"Der Unterschied zwischen Kartenzeichen und Deutung wird erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "usa-expansion"
+			},
+			"goals": [
+				{
+					"answer": "cherokee",
+					"label": "Zeige das südöstliche Ausgangsgebiet der hier beschriebenen Vertreibung.",
+					"explanation": "Viele Cherokee wurden aus ihrer Heimat im Südosten vertrieben."
+				},
+				{
+					"answer": "indian-territory",
+					"label": "Welches Feld markiert das erzwungene Ziel im heutigen Oklahoma?",
+					"explanation": "Indian Territory war Ziel der Vertreibung, nicht ihr Ausgangspunkt."
+				},
+				{
+					"answer": "oregon",
+					"label": "Welches Feld gehört zum Ziel des Oregon Trail?",
+					"explanation": "Der Oregon Trail führte Richtung Pazifikküste in eine andere Region."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-mystery",
+		"stage": "texts-media",
+		"title": "The missing key",
+		"skill": "Eine längere Erzählung erst für den Handlungsfaden und dann gezielt für Belege lesen.",
+		"bindings": [
+			"1.1",
+			"3",
+			"4"
+		],
+		"paragraphs": [
+			"Beim extensiven Lesen hältst du den Handlungsfaden fest, auch wenn du Wörter überspringst. In Nia slipped the key into her sleeve reicht zunächst die Information, dass sie den Schlüssel versteckt.",
+			"Lies beim zweiten Durchgang genau die Hinweise, die eine Frage entscheiden. Der trockene Umschlag trotz Regens kann erklären, wo er lag. Begründe deine Vermutung mit einem Hinweis; trenne sie von dem, was im Text sicher steht."
+		],
+		"material": "Nia reached the youth theatre just before the storm. Through the glass she could see the rehearsal room, but the door was locked. The spare key was supposed to be under a flowerpot. All three pots were still on the step, their soil soaked. Beside them lay an envelope with her initials. It was dry. Somebody had put it down recently, perhaps while she was crossing the street. Inside was a hand-drawn map. A little star marked the old noticeboard at the back. Nia remembered a narrow shelf underneath it. She ran around the building and reached behind the board. Her fingers touched a cold piece of metal. She called her friend Ben before trying it. ‘You weren’t the one who moved the key, were you?’ He laughed. ‘I’m still on the bus. But do you remember who got to the theatre first yesterday?’ Nia looked again at the map. One of the arrows was drawn in the same purple ink as the labels on their stage manager’s clipboard.",
+		"materialLabel": "Eine fiktive Detektivgeschichte",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which statement is an inference from a clue?",
+			"answer": "The stage manager may have drawn the map.",
+			"wrong": [
+				"A star marked the noticeboard.",
+				"Ben said he was still on the bus."
+			],
+			"explanation": "Die Tinte spricht dafür, doch der Text bestätigt die Verfasserin nicht."
+		},
+		"takeaway": "Lies zuerst für den Handlungsfaden. Suche dann die für deine Frage nötigen Belege und markiere eine Vermutung als solche.",
+		"practice": [
+			{
+				"prompt": "A little ___ marked the old noticeboard.",
+				"answers": [
+					"star"
+				],
+				"feedback": "Auf der Karte erscheint ein Stern."
+			},
+			{
+				"prompt": "There was a narrow ___ under the board.",
+				"answers": [
+					"shelf"
+				],
+				"feedback": "Nia erinnert sich an ein schmales Regalbrett."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise the problem in two sentences. Then name one clue you can locate exactly.",
+				"model": "Nia cannot get into the theatre because the door is locked and the key has moved. A map sends her to a noticeboard. A star on the map shows which board to search.",
+				"criteria": [
+					"Die Zusammenfassung nennt das Problem.",
+					"Der Handlungsfaden bleibt klar.",
+					"Ein konkreter Hinweis ist korrekt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Say who might have left the map. Support your idea with two clues and explain one uncertainty.",
+				"model": "The stage manager might have drawn the map because of the purple ink. The dry envelope suggests that someone left it quite recently. We still do not know who carried it to the step.",
+				"criteria": [
+					"Die Vermutung wird als solche markiert.",
+					"Zwei Stellen aus dem Text zählen als Belege.",
+					"Eine offene Frage bleibt sichtbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Leseaufträge für dieselbe Geschichte",
+				"pieces": [
+					{
+						"id": "plot",
+						"label": "Plot",
+						"note": "Eine verschlossene Tür führt Nia auf die Spur eines Schlüssels."
+					},
+					{
+						"id": "detail",
+						"label": "Detail",
+						"note": "Auf der Zeichnung markiert ein Stern das schwarze Brett."
+					},
+					{
+						"id": "inference",
+						"label": "Inference",
+						"note": "Die Tinte deutet auf die Bühnenleitung hin; das ist noch kein Beweis."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "inference",
+					"label": "Wo gehört eine begründete Vermutung über die Verfasserin hin?",
+					"explanation": "Die Tinte ist ein Hinweis. Sie beweist noch nicht, wer geschrieben hat."
+				},
+				{
+					"answer": "plot",
+					"label": "Welche Ebene beantwortet die Frage, worum es insgesamt geht?",
+					"explanation": "Beim ersten Lesen reicht der Handlungsfaden."
+				},
+				{
+					"answer": "detail",
+					"label": "Welche Ebene brauchst du, wenn du wissen willst, wie die Karte den Zielort kennzeichnet?",
+					"explanation": "Der Stern ist ein gezieltes Detail."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-creative-writing",
+		"stage": "texts-media",
+		"title": "Change the point of view",
+		"skill": "Eine Szene aus einer anderen Figurenperspektive fortsetzen und mit einem Detail Spannung erzeugen.",
+		"bindings": [
+			"3"
+		],
+		"paragraphs": [
+			"Beim Umschreiben entscheidet der Blickwinkel, was du erzählen kannst. Als Nia spürst du den kalten Schlüssel; als Ben sitzt du im Bus und hörst nur ihre Stimme. Zeig ein Gefühl mit einer Handlung oder einem Sinneseindruck.",
+			"Knüpfe mit einem Detail an den Ausgangstext an, etwa mit dem Umschlag oder der lila Tinte. Ein neuer Wendepunkt soll plausibel sein: Ben erkennt den Namen auf einer Nachricht, aber er sieht den Schlüssel nicht."
+		],
+		"material": "Nia: ‘I think I’ve found it.’ The bus rattled as Ben tried to hear the rest. His phone lit up with a message from a number he didn't know. It contained just one word: ‘Purple’.",
+		"materialLabel": "Offenes Szenenende · fiktiv",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which line stays within Ben’s point of view?",
+			"answer": "I heard Nia gasp as the bus turned.",
+			"wrong": [
+				"I saw Nia lift the key behind the theatre.",
+				"Nia secretly knew exactly who had sent it."
+			],
+			"explanation": "Ben hört Nia, bleibt aber im Bus."
+		},
+		"takeaway": "Bleib bei dem, was deine Figur wahrnimmt und weiß. Zeige Gefühle über ein passendes Detail.",
+		"practice": [
+			{
+				"prompt": "I ___ Nia’s voice over the noise. (hear im simple past)",
+				"answers": [
+					"heard"
+				],
+				"feedback": "Heard ist die Vergangenheitsform von hear."
+			},
+			{
+				"prompt": "Ben read the message on his ___.",
+				"answers": [
+					"phone"
+				],
+				"feedback": "Das Handy ist Bens sichtbarer Anhaltspunkt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Continue as Ben in three sentences. Include a sound and the message.",
+				"model": "The engine grew louder, so I pressed the phone against my ear. The message still said ‘Purple’. I asked Nia if she had seen any purple ink.",
+				"criteria": [
+					"Ben bleibt Erzähler.",
+					"Ein Geräusch ist konkret.",
+					"Die Fortsetzung greift das Wort Purple auf."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite the next moment from Nia’s perspective. Use a sensory detail to show fear or excitement and leave one question open.",
+				"model": "The metal felt cold against my fingers. I was about to put it in the lock when I heard a second set of footsteps behind me. ‘Ben?’ I asked, but he was still speaking through my phone.",
+				"criteria": [
+					"Die Ich-Perspektive bleibt bei Nia.",
+					"Ein Sinneseindruck hält die Spannung.",
+					"Das Ende lässt eine plausible Frage offen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was weiß Ben in dieser Szene?",
+				"pieces": [
+					{
+						"id": "hear",
+						"label": "Hear",
+						"note": "Ben hört Nias Stimme und den Bus."
+					},
+					{
+						"id": "see",
+						"label": "See",
+						"note": "Er sieht die Nachricht auf seinem Handy."
+					},
+					{
+						"id": "guess",
+						"label": "Guess",
+						"note": "Er kann vermuten, wer sie geschrieben hat."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "hear",
+					"label": "Wähle das Signal, das Ben während des Anrufs wahrnehmen kann.",
+					"explanation": "Er kann die Stimme hören."
+				},
+				{
+					"answer": "see",
+					"label": "Wähle, was Ben direkt vor sich hat.",
+					"explanation": "Das Handy zeigt ihm das Wort Purple."
+				},
+				{
+					"answer": "guess",
+					"label": "Wähle die Ebene für die unbekannte Absenderin.",
+					"explanation": "Ihr Name steht nicht in der Nachricht; Ben kann nur raten."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-hypertext",
+		"stage": "texts-media",
+		"title": "Find your way through a hypertext",
+		"skill": "Linktexte als Wegweiser lesen und einen Sachtext für eine konkrete Frage zusammenfassen.",
+		"bindings": [
+			"1.1",
+			"3"
+		],
+		"paragraphs": [
+			"Ein Hypertext lässt Leser zwischen Seiten springen. Frage zuerst, was du wissen willst, und lies dann die Linktexte. Bei step-free route erwartest du einen anderen Inhalt als bei press release.",
+			"Fasse die gefundene Aussage in eigenen Worten zusammen und nenne die zuständige Seite. Unterscheide einen nachprüfbaren Hinweis auf einer Besuchsseite von einer fiktiven Szene, die nur das Gefühl eines Besuchs zeigt."
+		],
+		"material": "HOME: River Museum. GETTING HERE: bus stop opposite the main entrance. ACCESS: after 4 p.m., use the ramp at the east gate. STORIES: ‘A shadow slipped through the warehouse door.’ PRESS: the museum reports that the access ramp was repaired in May.",
+		"materialLabel": "Simulierter Stadtführer",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which link would you try first for opening times of an accessible entrance?",
+			"answer": "Access",
+			"wrong": [
+				"Stories",
+				"Press"
+			],
+			"explanation": "Der Zugang ist das Suchziel; Access ist der aussagekräftigste Link."
+		},
+		"takeaway": "Lies Linktexte mit einem Ziel. Prüfe die Aussage auf der Zielseite und nenne die Quelle deiner Zusammenfassung.",
+		"practice": [
+			{
+				"prompt": "After four, use the ___ at the east gate. (Rampe)",
+				"answers": [
+					"ramp"
+				],
+				"feedback": "Die Zugangsseite nennt ausdrücklich die Rampe."
+			},
+			{
+				"prompt": "The bus stop is ___ the main entrance. (gegenüber)",
+				"answers": [
+					"opposite"
+				],
+				"feedback": "Opposite bedeutet gegenüber."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give the shortest route through the website for a friend arriving by bus who needs the ramp after four.",
+				"model": "Open Getting here to find the bus stop opposite the main entrance. Then open Access: after four, use the ramp at the east gate.",
+				"criteria": [
+					"Die zwei Zielseiten stimmen.",
+					"Die Wegangaben stammen aus den passenden Seiten.",
+					"Die Zeitbedingung bleibt erhalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A visitor says the warehouse story proves the east gate is always open. Explain the difference between the pages and correct the advice.",
+				"model": "The warehouse text is fiction, so it does not give opening rules. The Access page says to use the east-gate ramp after four. I would check that page again before going.",
+				"criteria": [
+					"Fiktion und Sachinformation sind unterschieden.",
+					"Die konkrete Regel wird korrekt wiedergegeben.",
+					"Der Umgang mit einer veränderlichen Angabe ist sinnvoll."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Klickpfade im simulierten Stadtführer",
+				"pieces": [
+					{
+						"id": "getting",
+						"label": "Getting here",
+						"note": "Anreise und Haltestelle."
+					},
+					{
+						"id": "access",
+						"label": "Access",
+						"note": "Nutzbarer Zugang und zeitliche Einschränkung."
+					},
+					{
+						"id": "stories",
+						"label": "Stories",
+						"note": "Eine erzählte Szene mit Figuren und Handlung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "access",
+					"label": "Du brauchst nach vier einen stufenlosen Zugang. Welche Seite hilft?",
+					"explanation": "Access erklärt, wann du welchen Eingang nimmst."
+				},
+				{
+					"answer": "getting",
+					"label": "Du willst die Haltestelle finden. Welche Seite öffnest du?",
+					"explanation": "Getting here enthält die Anreise."
+				},
+				{
+					"answer": "stories",
+					"label": "Welcher Link führt zu einer fiktiven Szene?",
+					"explanation": "Stories zeigt eine erfundene Handlung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-travel-blog",
+		"stage": "texts-media",
+		"title": "From notes to a travel blog",
+		"skill": "Erlebnisse mit konkretem Detail, zeitlicher Ordnung und persönlicher Reaktion schildern.",
+		"bindings": [
+			"1.1",
+			"3",
+			"4"
+		],
+		"paragraphs": [
+			"Ein Reiseblog führt Leser durch eine ausgewählte Erfahrung. Nenne am Anfang Ort und Anlass. Verbinde Abschnitte mit Zeit- oder Kontrastwörtern. Ein beobachtbares Detail ist aussagekräftiger als It was nice.",
+			"Mache deine Reaktion nachvollziehbar: I felt nervous because the boat rocked hard. Ein Ausblick oder eine Frage an die Leser passt zum Blog, eine formelle Schlussformel eher zur Anfrage."
+		],
+		"material": "Saturday: walk by the Thames. Sharp wind on the bridge. Rain drove us into a small gallery. A local student showed us a map drawn on a postcard. The sun came out as we left. Best moment: finding the small gallery by chance.",
+		"materialLabel": "Notizen für einen Blogeintrag · fiktiv",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which line gives readers a concrete detail and a reaction?",
+			"answer": "The bridge shook in the wind, and I felt nervous.",
+			"wrong": [
+				"It was a place and it was good.",
+				"Yours faithfully, Jas."
+			],
+			"explanation": "Die Zeile nennt ein beobachtetes Detail und ein Gefühl."
+		},
+		"takeaway": "Ordne Erlebnisse, wähle anschauliche Details und erkläre, warum sie für dich wichtig waren.",
+		"practice": [
+			{
+				"prompt": "It started raining, ___ we went into a gallery. (also/deshalb)",
+				"answers": [
+					"so"
+				],
+				"feedback": "So verknüpft Ursache und Folge."
+			},
+			{
+				"prompt": "On our way ___, the sun came out. (zurück)",
+				"answers": [
+					"back"
+				],
+				"feedback": "On our way back ist ein Zeit- und Wegsignal."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a five-sentence blog opening from the notes. Include a place, a turn and a reaction.",
+				"model": "We were walking along the Thames on Saturday. The wind shook my umbrella on the bridge. Then it started raining, so we hurried into a small gallery. A student showed us a map on a postcard. I loved finding a place that wasn’t on our plan.",
+				"criteria": [
+					"Der Ort erscheint früh.",
+					"Der Wendepunkt ist sprachlich verknüpft.",
+					"Ein Detail erklärt die persönliche Reaktion."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a blog entry for exchange students about an unexpected change on a trip. Include two sensory details and end with a useful suggestion or a question to readers.",
+				"model": "At first I wanted to spend the whole afternoon outside. When the rain began to drum on the bridge, we followed the smell of coffee into an old warehouse. Someone had turned it into a gallery. I felt glad we had changed plans. If you visit the river on a rainy day, what would you put on your back-up list?",
+				"criteria": [
+					"Der Eintrag hat eine erkennbare Reihenfolge.",
+					"Zwei Details machen die Szene anschaulich.",
+					"Der Schluss spricht die Zielgruppe an."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Die Reise in drei Textabschnitten",
+				"pieces": [
+					{
+						"id": "start",
+						"label": "Set the scene",
+						"note": "Nenne Ort und Ausgangsplan."
+					},
+					{
+						"id": "turn",
+						"label": "Show the turn",
+						"note": "Regen verändert den Plan; ein Detail macht die Szene anschaulich."
+					},
+					{
+						"id": "reaction",
+						"label": "Reflect",
+						"note": "Erkläre deine Reaktion oder den Wert des Erlebnisses."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "reaction",
+					"label": "Wo erklärst du, warum dir die Galerie im Gedächtnis blieb?",
+					"explanation": "Die persönliche Reaktion schließt den Bericht ab."
+				},
+				{
+					"answer": "turn",
+					"label": "Wo zeigst du, wie sich der Plan verändert?",
+					"explanation": "Eine Ursache und ein Detail machen den Wendepunkt plausibel."
+				},
+				{
+					"answer": "start",
+					"label": "Wo verortest du Leser am Anfang?",
+					"explanation": "Ein kurzer Einstieg holt Leser in die Situation."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-formal-email",
+		"stage": "texts-media",
+		"title": "Ask the museum",
+		"skill": "Eine verständliche, höfliche Anfrage mit Anlass, konkreten Fragen und Abschluss schreiben.",
+		"bindings": [
+			"1.1",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Nenne den Zweck gleich am Anfang. I am writing to ask about your school visits sagt, worum es geht. Für eine Antwort braucht die Empfängerin konkrete Angaben wie Gruppengröße und Termin.",
+			"Ordne die Fragen. Could you tell us whether …? ist höflich; nach whether folgt die normale Satzstellung. Beende die E-Mail mit Dank, Gruß und Namen."
+		],
+		"material": "Subject: School visit on Friday. Dear Visitor Team, I am writing to ask about a visit for twenty pupils. Could you tell us whether the entrance is step-free? We would also like to know how long the visit takes. Thank you for your help. Kind regards, Maya Patel.",
+		"materialLabel": "Anfrage · fiktiv",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which is the natural word order in a polite embedded question?",
+			"answer": "Could you tell me when the tour begins?",
+			"wrong": [
+				"Could you tell me when does the tour begin?",
+				"Could you tell me begins when the tour?"
+			],
+			"explanation": "Nach when steht hier Subjekt vor Verb."
+		},
+		"takeaway": "Nenne Anlass und Termin, stelle konkrete höfliche Fragen und erleichtere eine Antwort.",
+		"practice": [
+			{
+				"prompt": "I am writing to ask ___ your group visits. (über)",
+				"answers": [
+					"about"
+				],
+				"feedback": "Ask about leitet das Thema ein."
+			},
+			{
+				"prompt": "Could you tell us ___ the visit starts? (wann)",
+				"answers": [
+					"when"
+				],
+				"feedback": "When fragt nach dem Zeitpunkt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a subject and a short email asking about a school visit next Friday and a step-free route.",
+				"model": "Subject: School visit next Friday. Dear Visitor Team, I am writing about a class visit next Friday. Could you tell us whether there is a step-free entrance? Thank you. Kind regards, Jay.",
+				"criteria": [
+					"Der Betreff nennt die Anfrage.",
+					"Termin und Zugang werden klar angesprochen.",
+					"Der Gruß passt zum Empfänger."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your class of 24 wants to visit a gallery after lunch. Ask about an available time, cost and a place to leave bags. Give the information needed for a reply.",
+				"model": "Dear Visitor Team, I am writing on behalf of a class of 24. Could you let us know which time slots are available after lunch on Thursday? We would also like to know the total cost and whether there is somewhere to leave our bags. Thank you for your help. Kind regards, Noor.",
+				"criteria": [
+					"Größe, Tag und gewünschte Zeit stehen im Text.",
+					"Drei konkrete Fragen sind verständlich.",
+					"Anrede und Abschluss passen zum Register."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Vom Betreff zum Gruß",
+				"pieces": [
+					{
+						"id": "subject",
+						"label": "Subject and purpose",
+						"note": "Die Empfänger verstehen sofort Thema und Anlass."
+					},
+					{
+						"id": "request",
+						"label": "Specific request",
+						"note": "Eine Frage soll eine klare Antwort ermöglichen."
+					},
+					{
+						"id": "close",
+						"label": "Close and sign",
+						"note": "Dank, Gruß und Name schließen die Anfrage ab."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "subject",
+					"label": "Wo kündigst du den Schulbesuch an?",
+					"explanation": "Betreff und erster Satz geben den Kontext."
+				},
+				{
+					"answer": "close",
+					"label": "Wo gehören Dank und Name hin?",
+					"explanation": "Sie schließen die Anfrage höflich ab."
+				},
+				{
+					"answer": "request",
+					"label": "Wo fragst du nach der Dauer?",
+					"explanation": "Die Frage muss konkret sein."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-film",
+		"stage": "texts-media",
+		"title": "One scene, two moods",
+		"skill": "Schauplatz, Figuren und Handlung erfassen und die Wirkung von Musik oder Bildausschnitt erläutern.",
+		"bindings": [
+			"1.1",
+			"3"
+		],
+		"paragraphs": [
+			"Halte beim ersten Sehen fest, wer wo was tut. Beim zweiten Sehen kannst du auf Kamera, Geräusche und Musik achten. Eine Nahaufnahme lenkt den Blick auf ein Detail, etwa eine zitternde Hand.",
+			"Die gleiche Handlung kann anders wirken, wenn du die Tonspur änderst. Leise Schritte und tiefe Musik lassen den Gang bedrohlich erscheinen. Helle Musik und Stimmen aus einem Nebenraum können die gleiche Bewegung alltäglich wirken lassen."
+		],
+		"material": "Wide shot: a pupil crosses an empty school hall after rehearsal. Close-up: their hand stops just above a door handle. Sound version A: slow, low music and a single footstep. Sound version B: bright music and muffled laughter.",
+		"materialLabel": "Storyboard · erfundene Szene",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which change can make the same action seem more threatening?",
+			"answer": "Replace cheerful music with slow, low music.",
+			"wrong": [
+				"Write the scene title in a larger font.",
+				"Keep the picture and sound exactly the same."
+			],
+			"explanation": "Die veränderte Tonspur kann Spannung erzeugen."
+		},
+		"takeaway": "Trenne, was in der Szene geschieht, von dem, was Bild und Ton beim Publikum auslösen.",
+		"practice": [
+			{
+				"prompt": "A close-___ shows the pupil’s hand. (Nahaufnahme)",
+				"answers": [
+					"up"
+				],
+				"feedback": "Close-up ist der Begriff für die Nahaufnahme."
+			},
+			{
+				"prompt": "The pupil walks through an empty school ___.",
+				"answers": [
+					"hall"
+				],
+				"feedback": "Der Schauplatz wird in der Totalen gezeigt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe the place, action and mood of version A in three sentences.",
+				"model": "The scene takes place in an empty school hall. A pupil reaches for a door handle and hesitates. The low music makes this ordinary movement feel threatening.",
+				"criteria": [
+					"Ort und Handlung stimmen.",
+					"Ein Gestaltungsmittel ist benannt.",
+					"Seine Wirkung wird erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short review comparing versions A and B. Explain which version would suit a mystery and cite a specific sound and shot.",
+				"model": "I would choose version A for a mystery. The slow, low music makes the empty hall feel tense. The close-up makes us focus on the hand just before it touches the handle. Version B’s laughter makes the same delay feel less alarming.",
+				"criteria": [
+					"Die beiden Tonspuren werden verglichen.",
+					"Ein Bildmittel ist konkret belegt.",
+					"Die Wahl für ein Genre ist begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "film-media"
+			},
+			"goals": [
+				{
+					"answer": "sound-music",
+					"label": "Wo vergleichst du die Wirkung zweier Tonspuren?",
+					"explanation": "Ton und Musik können die Stimmung ändern."
+				},
+				{
+					"answer": "critical-check",
+					"label": "Wo fragst du nach der Absicht hinter dem Bild und seinen Wirkungen?",
+					"explanation": "Die Gestaltung lenkt deine Aufmerksamkeit auf bestimmte Dinge."
+				},
+				{
+					"answer": "visual-story",
+					"label": "Welches Feld hilft dir, die Nahaufnahme einer Hand zu erklären?",
+					"explanation": "Die Nahaufnahme zeigt das Zögern als sichtbares Detail."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-news",
+		"stage": "texts-media",
+		"title": "Check the news before sharing",
+		"skill": "Aussage, Beleg und Quelle trennen und ein aktuelles Thema selbst nachprüfen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"3",
+			"4",
+			"5"
+		],
+		"paragraphs": [
+			"Beginne bei der genauen Behauptung. Ein viraler Beitrag kann aus einem Versuch für zwei Wochen eine dauerhafte Regel machen. Vergleiche Datum, Ort und Wortlaut mit einer Meldung der zuständigen Stelle und einer unabhängigen Berichterstattung.",
+			"Gib an, was belegt ist und was du noch nicht weißt. An example: The notice confirms a two-week trial at two schools. It does not tell us whether the change will continue. Übe zuerst mit dem erfundenen Material und wende das Verfahren danach auf einen aktuellen Beitrag an."
+		],
+		"material": "Post: ‘All school streets in Brookfield are closed forever!’ Local notice, Monday: ‘Two schools will test restricted car access at drop-off for two weeks.’ Youth paper, Tuesday: ‘The trial starts next week. The council will review feedback before making a decision.’",
+		"materialLabel": "Drei erfundene Quellen zur selben Verkehrsnachricht",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a reliable next step after seeing a surprising post about a new rule?",
+			"answer": "Compare the exact claim with a dated notice and another source.",
+			"wrong": [
+				"Share it if the headline sounds confident.",
+				"Count how many people reposted it."
+			],
+			"explanation": "Zwei überprüfbare Quellen helfen, Umfang und Datum abzugleichen."
+		},
+		"takeaway": "Prüfe, wer was wann behauptet. Formuliere den belegten Umfang und kennzeichne offene Fragen.",
+		"practice": [
+			{
+				"prompt": "The trial lasts ___ weeks. (Zahl als Wort)",
+				"answers": [
+					"two"
+				],
+				"feedback": "Im Hinweis steht for two weeks."
+			},
+			{
+				"prompt": "The council will review ___ before deciding.",
+				"answers": [
+					"feedback"
+				],
+				"feedback": "Die Jugendzeitung nennt Rückmeldungen als Grundlage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a two-sentence correction for the youth paper. State the scope and say what remains open.",
+				"model": "Two schools will test restrictions for two weeks. The council will use feedback before deciding whether to continue.",
+				"criteria": [
+					"Versuch und Dauer stimmen.",
+					"Die Entscheidung bleibt offen.",
+					"Der Wortlaut vermeidet Übertreibung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Find a current story about a local change or digital life. Compare one official source and one independently written report. Name publisher and date, separate two facts from one open question, and write a short youth-news paragraph.",
+				"model": "Structure example for Brookfield: The local notice on Monday confirms a two-week trial at two schools. The youth paper on Tuesday says the council will review feedback. Neither source says the change will become permanent. For your own story, replace all fictional details with checked sources.",
+				"criteria": [
+					"Die zwei Quellen sind mit Herausgeber und Datum genannt.",
+					"Zwei nachprüfbare Angaben stehen im Text.",
+					"Eine offene Frage wird klar als offen benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Ein Thema, drei Textsorten",
+				"pieces": [
+					{
+						"id": "post",
+						"label": "Viral post",
+						"note": "Eine zugespitzte Behauptung ohne verlinkten Beleg."
+					},
+					{
+						"id": "notice",
+						"label": "Local notice",
+						"note": "Teilnehmende Schulen, Zeitraum und Umfang stehen konkret im Hinweis."
+					},
+					{
+						"id": "paper",
+						"label": "Youth paper",
+						"note": "Der Bericht fügt den Zeitpunkt der Auswertung hinzu."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "paper",
+					"label": "Wo erfährst du, wie nach dem Versuch entschieden wird?",
+					"explanation": "Der Schulzeitungsbericht nennt die Rückmeldungen und Auswertung."
+				},
+				{
+					"answer": "post",
+					"label": "Welche Quelle behauptet eine dauerhafte Regel für alle Schulen?",
+					"explanation": "Der Post übertreibt den Umfang."
+				},
+				{
+					"answer": "notice",
+					"label": "Wo prüfst du zuerst die Anzahl der beteiligten Schulen?",
+					"explanation": "Die zuständige Stelle nennt den Umfang ihres Versuchs."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-word-partners",
+		"stage": "language-methods",
+		"title": "Words that belong together",
+		"skill": "Feste Wortverbindungen, Präpositionen und bildhafte Wendungen passend einsetzen.",
+		"bindings": [
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Lerne feste Wortpartner als Einheit. Englisch verwendet make a decision, take notes und take part in. Eine wörtliche Übersetzung aus dem Deutschen kann sonst zu do a decision führen.",
+			"Bilder in Wendungen hängen vom Zusammenhang ab. Break the ice kann heißen, ein Gespräch in einer verlegenen Gruppe zu beginnen. Wenn es wirklich um gefrorenes Wasser geht, kann derselbe Ausdruck wörtlich gemeint sein."
+		],
+		"material": "First we took notes about each idea. To break the ice, Asha asked everyone to name a favourite place. Then we made a decision about which students would take part in the radio project.",
+		"materialLabel": "Notizen für einen ersten Projekttag",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which expression means ‘eine Entscheidung treffen’?",
+			"answer": "Make a decision",
+			"wrong": [
+				"Do a decision",
+				"Take a decide"
+			],
+			"explanation": "Make und decision bilden eine feste Verbindung."
+		},
+		"takeaway": "Lerne Wortpartner im Satz. Prüfe bei einer bildhaften Wendung, welche Bedeutung zur Situation passt.",
+		"practice": [
+			{
+				"prompt": "Did you take part ___ the workshop? (Präposition)",
+				"answers": [
+					"in"
+				],
+				"feedback": "Die Verbindung lautet take part in."
+			},
+			{
+				"prompt": "Let’s ___ the ice with an easy question. (das Eis brechen)",
+				"answers": [
+					"break"
+				],
+				"feedback": "Das Verb in diesem Idiom ist break."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a short report using take notes, make a decision and break the ice.",
+				"model": "An easy question helped break the ice. We took notes during the meeting. Then we made a decision about the next project.",
+				"criteria": [
+					"Alle drei Wendungen sind korrekt.",
+					"Die Zeiten passen zum Bericht.",
+					"Der Gebrauch von break the ice ist bildhaft."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a message to someone who wants to take part in a radio project. Use two collocations correctly and explain one idiom without translating word for word.",
+				"model": "Come to our meeting if you want to take part in the project. I’ll take notes. We’ll start with a simple question to break the ice, which means helping everyone feel comfortable enough to talk.",
+				"criteria": [
+					"Zwei feste Verbindungen passen zur Nachricht.",
+					"Das Idiom wird im Kontext verwendet.",
+					"Die Umschreibung erklärt die Bedeutung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei feste Wortverbindungen",
+				"pieces": [
+					{
+						"id": "notes",
+						"label": "Take notes",
+						"note": "Schreibe wichtige Angaben auf."
+					},
+					{
+						"id": "decision",
+						"label": "Make a decision",
+						"note": "Triff eine Entscheidung."
+					},
+					{
+						"id": "ice",
+						"label": "Break the ice",
+						"note": "Mach ein zunächst verlegenes Gespräch leichter."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "decision",
+					"label": "Welche Wendung passt zur Wahl zwischen zwei Plänen?",
+					"explanation": "Englisch verwendet make a decision."
+				},
+				{
+					"answer": "notes",
+					"label": "Welche Wendung passt zum Mitschreiben?",
+					"explanation": "Take notes ist der feste Wortpartner."
+				},
+				{
+					"answer": "ice",
+					"label": "Welche Wendung passt zu einer Frage, die eine stille Gruppe ins Gespräch bringt?",
+					"explanation": "Break the ice ist hier bildhaft."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-varieties-register",
+		"stage": "language-methods",
+		"title": "One language, different choices",
+		"skill": "Regionale Wortvarianten und Unterschiede zwischen formeller und informeller Sprache auseinanderhalten.",
+		"bindings": [
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"In Großbritannien hörst du häufig lift und pavement, in den USA häufig elevator und sidewalk. In Kanada ist beispielsweise washroom ein gebräuchliches Wort für eine öffentliche Toilette. Das sind Beispiele, keine festen Grenzen: Sprecher verwenden auch Wörter aus anderen Regionen.",
+			"Register richtet sich nach Situation und Publikum. Informell kannst du einem Freund Hi, where’s the lift? schreiben. Eine Anfrage an ein Museum kann mit Could you tell me where the lift is? beginnen. Elevator ist eine regionale Variante und kann in einer formellen oder informellen Anfrage stehen."
+		],
+		"material": "UK visitor: ‘Is there a lift?’ US sign: ‘Elevator this way.’ Canadian visitor: ‘Where’s the washroom?’ Formal message: ‘Could you tell us where the elevator is?’",
+		"materialLabel": "Eingänge, Gespräche und Wegweiser",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which pair is mainly a regional vocabulary contrast?",
+			"answer": "Pavement and sidewalk",
+			"wrong": [
+				"Hi and Dear Visitor Team",
+				"Thanks and Thank you for your time"
+			],
+			"explanation": "Pavement und sidewalk sind in diesen Bedeutungen regional verbreitete Varianten."
+		},
+		"takeaway": "Regionale Wörter zeigen Sprachgewohnheiten. Register zeigt, wie du zur Person und Situation passend formulierst.",
+		"practice": [
+			{
+				"prompt": "A British visitor may call an elevator a ___.",
+				"answers": [
+					"lift"
+				],
+				"feedback": "Lift ist im britischen Englisch gebräuchlich."
+			},
+			{
+				"prompt": "A common Canadian word for a public toilet is ___.",
+				"answers": [
+					"washroom"
+				],
+				"feedback": "Washroom ist in Kanada ein gängiges Wort für diesen Ort."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write one informal US English question about an elevator and one polite version suitable for the same museum.",
+				"model": "Hi, where’s the elevator? Could you tell me where the elevator is, please?",
+				"criteria": [
+					"Beide Fragen meinen dasselbe.",
+					"Elevator bleibt als regionale Variante erhalten.",
+					"Die zweite Frage ist an das Museum gerichtet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your visitor knows the US words elevator and sidewalk. Help them read a British notice, then write one polite clarification question for a Canadian venue.",
+				"model": "In the British notice, lift means elevator and pavement means sidewalk. At the Canadian venue you could ask: Could you tell me where the washrooms are, please?",
+				"criteria": [
+					"Zwei regionale Entsprechungen stimmen.",
+					"Die höfliche Frage passt zum Adressaten.",
+					"Die Antwort stellt Sprachvarianten gleichwertig dar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Drei Wort- und Registerentscheidungen",
+				"pieces": [
+					{
+						"id": "uk",
+						"label": "Lift · elevator",
+						"note": "Zwei gebräuchliche regionale Formen für denselben Gegenstand."
+					},
+					{
+						"id": "can",
+						"label": "Washroom",
+						"note": "Eine häufige kanadische Bezeichnung für eine öffentliche Toilette."
+					},
+					{
+						"id": "formal",
+						"label": "Could you tell me …?",
+						"note": "Eine höfliche Formulierung für eine Anfrage."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "formal",
+					"label": "Welche Formulierung schreibst du in einer höflichen Anfrage?",
+					"explanation": "Could you tell me …? passt zur Situation."
+				},
+				{
+					"answer": "can",
+					"label": "Welches Wort kannst du auf einer kanadischen Hinweistafel suchen?",
+					"explanation": "Washroom ist dort eine übliche Bezeichnung."
+				},
+				{
+					"answer": "uk",
+					"label": "Welches Feld zeigt den britisch-amerikanischen Wortvergleich?",
+					"explanation": "Lift und elevator können denselben Aufzug bezeichnen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-linking",
+		"stage": "language-methods",
+		"title": "Connect reasons and perspectives",
+		"skill": "Ergänzung, Kontrast und eigene Bewertung im Text deutlich machen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3"
+		],
+		"paragraphs": [
+			"Moreover ergänzt einen Grund. Mit on the one hand … on the other hand zeigst du zwei Seiten. Ein Satz wie On the one hand, the street is quieter. On the other hand, some families need a different route macht die Gegenüberstellung klar.",
+			"Fortunately bewertet einen Ausgang positiv, frankly leitet eine offene Einschätzung ein und of course eignet sich für etwas, das du als selbstverständlich mit dem Gegenüber teilst. Setze solche Wörter gezielt ein und erkläre deine Sicht mit einem Beispiel."
+		],
+		"material": "On the one hand, the new entrance makes the schoolyard quieter. On the other hand, some pupils have a longer walk. Moreover, the nearby bus stop is often crowded. Fortunately, the school is asking pupils for suggestions.",
+		"materialLabel": "Kommentar für eine Schülerzeitung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which expression introduces a contrasting point after ‘On the one hand’?",
+			"answer": "On the other hand",
+			"wrong": [
+				"Moreover",
+				"For example"
+			],
+			"explanation": "Die beiden Wendungen zeigen zwei Seiten derselben Frage."
+		},
+		"takeaway": "Wähle den Verknüpfer nach seiner Funktion. Ein konkretes Beispiel stützt deine Einschätzung.",
+		"practice": [
+			{
+				"prompt": "The room is quiet. ___, it has enough seats. (darüber hinaus, aus der Lektion)",
+				"answers": [
+					"moreover"
+				],
+				"feedback": "Moreover ergänzt einen weiteren Vorteil."
+			},
+			{
+				"prompt": "___, nobody missed the bus. (zum Glück)",
+				"answers": [
+					"fortunately"
+				],
+				"feedback": "Fortunately bewertet den Ausgang positiv."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write four sentences for the school paper. Contrast two views about a new entrance and add one reason or comment.",
+				"model": "On the one hand, the new entrance reduces noise. On the other hand, it adds five minutes to some walks. Moreover, the path can get crowded. Fortunately, we can send the school suggestions.",
+				"criteria": [
+					"Beide Seiten werden genannt.",
+					"Mindestens ein weiterer Punkt ist verknüpft.",
+					"Eine Aussage enthält ein konkretes Detail."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short opinion for the youth paper on moving a club meeting. Include an argument, a counterargument, an example and your own judgement.",
+				"model": "On the one hand, a later meeting gives musicians time to get there. On the other hand, some pupils must catch the last bus. For example, nobody from the south side can stay after six. Frankly, I would keep the meeting early and offer one late practice a month.",
+				"criteria": [
+					"Argument und Gegenargument betreffen dasselbe Thema.",
+					"Ein konkretes Beispiel stützt eine Seite.",
+					"Das Urteil folgt verständlich aus dem Text."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was macht der Verknüpfer?",
+				"pieces": [
+					{
+						"id": "add",
+						"label": "Moreover",
+						"note": "Fügt ein weiteres Argument hinzu."
+					},
+					{
+						"id": "contrast",
+						"label": "On the other hand",
+						"note": "Leitet die Gegenseite ein."
+					},
+					{
+						"id": "comment",
+						"label": "Fortunately",
+						"note": "Bewertet ein Ergebnis positiv."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "add",
+					"label": "Wähle die Verbindung für einen zusätzlichen Grund.",
+					"explanation": "Moreover fügt einen Punkt hinzu."
+				},
+				{
+					"answer": "comment",
+					"label": "Wähle den Kommentar für ein günstiges Ergebnis.",
+					"explanation": "Fortunately markiert die persönliche Bewertung."
+				},
+				{
+					"answer": "contrast",
+					"label": "Wähle die Verbindung für eine gegensätzliche Sicht.",
+					"explanation": "On the other hand kündigt den Kontrast deutlich an."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-context",
+		"stage": "language-methods",
+		"title": "Find another way to say it",
+		"skill": "Wortbedeutung aus Wortbildung, Kontext und gegebenenfalls dem Wörterbuch erschließen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"4"
+		],
+		"paragraphs": [
+			"Zerlege ein unbekanntes Wort und prüfe die Vermutung am Satz. Reusable enthält re- und usable. Wenn Gäste ihre Flaschen neu füllen, passt ‘wiederverwendbar’. Wörter wie refill können dir zeigen, wie re- auch in anderen Wörtern funktioniert.",
+			"Wenn dir ein Ausdruck beim Sprechen fehlt, nutze einen Oberbegriff oder eine Umschreibung: a container for water. Ein Synonym wie crowded statt packed variiert den Text. Im Wörterbuch prüfst du Wortart und den zum Kontext passenden Eintrag: bank kann etwa ein Geldinstitut oder ein Flussufer sein."
+		],
+		"material": "Bring a reusable bottle. You can refill it by the river bank. Mini-dictionary: bank (noun), 1 a place that handles money, 2 land along the edge of a river. A packed room is very crowded.",
+		"materialLabel": "Notiz und zwei Mini-Wörterbucheinträge",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In ‘We walked along the river bank’, what does bank mean?",
+			"answer": "Land at the edge of the river",
+			"wrong": [
+				"A place for keeping money",
+				"The middle of the river"
+			],
+			"explanation": "River und walked along greifen den passenden Sinn auf."
+		},
+		"takeaway": "Vermute die Bedeutung mit Wortteilen und Kontext. Prüfe den passenden Eintrag und umschreibe fehlende Wörter.",
+		"practice": [
+			{
+				"prompt": "Unpack the first part of reusable. Which prefix means again?",
+				"answers": [
+					"re"
+				],
+				"feedback": "Re- drückt in diesem Wort Wiederholung aus."
+			},
+			{
+				"prompt": "Replace packed with the synonym from the material: a very ___ room.",
+				"answers": [
+					"crowded"
+				],
+				"feedback": "Crowded und packed betreffen hier viele Menschen auf engem Raum."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain reusable to a visitor in English. Then explain which meaning of bank fits the notice and why.",
+				"model": "A reusable bottle can be used again. Bank means the land beside the river here, because the notice says river bank.",
+				"criteria": [
+					"Die Umschreibung ist verständlich.",
+					"Der passende bank-Sinn ist genannt.",
+					"Der Kontext ist als Beleg erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A friend says, ‘I stood under the shelter beside the river bank.’ Use context and a brief paraphrase to help someone understand shelter. Give one antonym for sheltered.",
+				"model": "A shelter is a place or structure that protects you from rain or wind. Under suggests the person stood below a cover. The spot on the river bank was sheltered; a spot in the open would be exposed.",
+				"criteria": [
+					"Die Umschreibung passt zur Situation.",
+					"Ein Kontextwort wird erklärt.",
+					"Das Gegensatzwort passt zum Sinn."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Wege zur passenden Bedeutung",
+				"pieces": [
+					{
+						"id": "parts",
+						"label": "Word parts",
+						"note": "Re- kann Wiederholung anzeigen."
+					},
+					{
+						"id": "context",
+						"label": "Context",
+						"note": "River entscheidet, welcher bank-Eintrag passt."
+					},
+					{
+						"id": "paraphrase",
+						"label": "Paraphrase",
+						"note": "A container for water beschreibt eine Art Gegenstand."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "context",
+					"label": "Wo prüfst du, ob bank ein Ufer meint?",
+					"explanation": "River liefert den entscheidenden Kontext."
+				},
+				{
+					"answer": "paraphrase",
+					"label": "Wo ersetzt du ein unbekanntes Wort durch eine Erklärung?",
+					"explanation": "Die Umschreibung hilft beim Weitersprechen."
+				},
+				{
+					"answer": "parts",
+					"label": "Wo erkennst du ein bekanntes Muster in reusable?",
+					"explanation": "Re- hilft beim Zerlegen des Wortes."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-word-web",
+		"stage": "language-methods",
+		"title": "Make an error log useful",
+		"skill": "Eigenen Wortschatz vernetzen und einen wiederkehrenden Fehler gezielt erneut prüfen.",
+		"bindings": [
+			"1.2",
+			"4"
+		],
+		"paragraphs": [
+			"Wähle ein Thema, das dich interessiert, und vernetze Wörter mit Handlungen und Dingen. Beim Thema photography kannst du lens, take a picture und blurred verbinden. Schreibe zu einem Wort einen Satz, den du selbst brauchen könntest.",
+			"Ein Fehlerprotokoll hält Muster fest. Schreib den eigenen Fehler, die Korrektur und einen kurzen Grund auf. Zu We look forward to meet gehört meeting, weil to hier eine Präposition ist. Prüfe das später ohne Vorlage an einem neuen Satz."
+		],
+		"material": "Interest: photography. Word web: lens → take a picture → blurred → try again. Error note: ‘I’m looking forward to meet the team’ → ‘I’m looking forward to meeting the team’. New check tomorrow: ‘I look forward to seeing the photos.’",
+		"materialLabel": "Beispiel für ein privates Lernprotokoll",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a useful follow-up to an entry in an error log?",
+			"answer": "Try a fresh example without looking at the correction.",
+			"wrong": [
+				"Copy the same correction ten times and stop.",
+				"Delete all sentences containing errors."
+			],
+			"explanation": "Ein neuer Abruf zeigt, ob das Muster auch in einer neuen Situation verfügbar ist."
+		},
+		"takeaway": "Vernetze Wörter mit einem echten Satz. Ergänze bei einem Fehler Ursache und eine neue Abrufprobe.",
+		"practice": [
+			{
+				"prompt": "Look forward to ___ you. (see)",
+				"answers": [
+					"seeing"
+				],
+				"feedback": "Die Korrektur wendet das Muster an einem neuen Verb an."
+			},
+			{
+				"prompt": "Complete a fixed word pair about photography: ___ a picture.",
+				"answers": [
+					"take"
+				],
+				"feedback": "Take a picture ist eine feste Wortverbindung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a three-item word web for an interest. Add a sentence that uses two of the items.",
+				"model": "Music: practise a song, keep the beat, perform on stage. I practise a song after school so I can perform on stage with my group.",
+				"criteria": [
+					"Das Thema ist konkret.",
+					"Drei passende Wörter oder Ausdrücke stehen im Netz.",
+					"Zwei Ausdrücke werden in einem eigenen Satz verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write one error-log entry for a pattern you actually confuse. Explain the cause and design a new sentence to try tomorrow without the answer visible.",
+				"model": "Error: ‘The list of songs are ready.’ Correction: ‘The list of songs is ready.’ Reason: list is the subject’s head and is singular. Tomorrow’s check: ‘The box of badges ___ here.’",
+				"criteria": [
+					"Fehler und Korrektur sind erkennbar.",
+					"Der Grund erklärt die Regel.",
+					"Die neue Probe prüft dasselbe Muster mit anderem Material."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Ein Lernprotokoll mit drei Feldern",
+				"pieces": [
+					{
+						"id": "web",
+						"label": "Word web",
+						"note": "Verknüpfe Wörter, die dir beim selben Thema helfen."
+					},
+					{
+						"id": "reason",
+						"label": "Error and reason",
+						"note": "Schreibe die Korrektur und den Grund daneben."
+					},
+					{
+						"id": "retest",
+						"label": "Fresh example",
+						"note": "Prüfe das Muster später in einem neuen Satz."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "retest",
+					"label": "Wo prüfst du das Muster ohne die alte Lösung?",
+					"explanation": "Ein neuer Satz zeigt, ob du es wieder anwenden kannst."
+				},
+				{
+					"answer": "web",
+					"label": "Wo sammelst du Wortpartner zu deinem eigenen Interesse?",
+					"explanation": "Im Wortnetz werden Begriffe miteinander verbunden."
+				},
+				{
+					"answer": "reason",
+					"label": "Wo notierst du, warum meeting hier korrekt ist?",
+					"explanation": "Der Grund erklärt das Muster und hilft bei anderen Sätzen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-connected-speech",
+		"stage": "language-methods",
+		"title": "Hear the stress",
+		"skill": "Wortakzent in Lautschrift erkennen und beim Sprechen betonte Wörter sinnvoll verbinden.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Das Zeichen ˈ steht in der Lautschrift vor der betonten Silbe. In /əˈraɪv/ liegt der Akzent auf der zweiten Silbe von arrive. Schlage unbekannte Wörter nach und vergleiche Lautschrift und Hörbeispiel, bevor du sie laut nachsprichst.",
+			"In I can meet you at SIX liegt der Hauptakzent auf der Zeitangabe. Schwach betonte Wörter wie can oder at können kurz klingen; Laute gehen im natürlichen Rhythmus ineinander über, etwa in pick‿it‿up. Hebe beim Nachsprechen die Information hervor, statt jedes Wort gleich stark zu betonen."
+		],
+		"material": "I can meet you at six. Can you pick it up then? I can pick it up at six, but not at five. I’ll arrive outside the library a little earlier. If the doors are closed, wait by the sign.",
+		"materialLabel": "Übungsskript · britisch-englische Stimme, falls installiert",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which syllable is stressed in /əˈraɪv/?",
+			"answer": "The second syllable",
+			"wrong": [
+				"The first syllable",
+				"Both syllables equally"
+			],
+			"explanation": "Das Akzentzeichen steht vor der zweiten Silbe."
+		},
+		"takeaway": "Lautschrift zeigt Wortakzent. Satzakzent zeigt, welche Information du hervorhebst.",
+		"practice": [
+			{
+				"prompt": "In /əˈraɪv/ the stress is on the ___ syllable. (erste oder zweite auf Englisch)",
+				"answers": [
+					"second"
+				],
+				"feedback": "Das Zeichen ˈ steht vor /raɪv/."
+			},
+			{
+				"prompt": "In ‘I can meet you at SIX’, the strong stress is on ___.",
+				"answers": [
+					"six"
+				],
+				"feedback": "Die Großbuchstaben markieren in dieser Übung die hervorgehobene Information."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mark the strongest word to correct the wrong time in ‘We’ll meet at seven’. Read it aloud. Then say where the word stress falls in arrive.",
+				"model": "We’ll meet at SEVEN. The stress in arrive is on the second syllable: /əˈraɪv/.",
+				"criteria": [
+					"Der Akzent korrigiert die Zeit.",
+					"Arrive ist richtig zugeordnet.",
+					"Du sprichst den Satz mit erkennbarer Hervorhebung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Practise two versions of ‘I can meet you at six’: correct the time in one and the person in the other. Explain the effect and say both versions aloud.",
+				"model": "I can meet you at SIX corrects the time. I can meet YOU at six corrects who I am meeting. The other words can be lighter and linked, while the focus becomes clearer.",
+				"criteria": [
+					"Zwei verschiedene Wörter tragen den Hauptakzent.",
+					"Die zwei Bedeutungsunterschiede sind erklärt.",
+					"Die Sätze wurden mit möglichst flüssigen Übergängen gesprochen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Vom Wort zum Satz",
+				"pieces": [
+					{
+						"id": "word",
+						"label": "əˈraɪv",
+						"note": "Das Zeichen steht vor dem betonten zweiten Teil."
+					},
+					{
+						"id": "stress",
+						"label": "at SIX",
+						"note": "Die Zeitangabe trägt in diesem Beispiel den Satzakzent."
+					},
+					{
+						"id": "link",
+						"label": "pick‿it‿up",
+						"note": "Versuche, die Wörter ohne künstliche Pausen zu verbinden."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "word",
+					"label": "Wo findest du ein Zeichen für Wortakzent?",
+					"explanation": "ˈ steht vor der betonten Silbe."
+				},
+				{
+					"answer": "stress",
+					"label": "Wo änderst du den Hauptakzent, um fünf von sechs abzugrenzen?",
+					"explanation": "Der Akzent macht die Zeitangabe hörbar."
+				},
+				{
+					"answer": "link",
+					"label": "Welche Stelle kannst du in einem Zug sprechen?",
+					"explanation": "Pick‿it‿up veranschaulicht die Bindung zwischen Wörtern."
+				}
+			]
+		},
+		"listening": true,
+		"accent": "en-GB",
+		"speaking": true
+	},
+	{
+		"id": "e8-graphic-language",
+		"stage": "language-methods",
+		"title": "Describe what a chart shows",
+		"skill": "Grafische Angaben in englischen Sätzen vergleichen und Reichweite und Quelle der Zahlen nennen.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"paragraphs": [
+			"Beginne mit Quelle und Gegenstand: The chart shows how twenty pupils in one club travelled on Friday. Beschreibe Unterschiede mit more than, fewer than und the largest group. Eine Beschriftung oder Zahl stützt deinen Satz.",
+			"Eine Grafik zu einem Club an einem Tag erklärt keine Ursache und gilt nicht automatisch für alle. Du kannst sagen: Cycling was more common than coming by car in this group. Ob der Radweg die Wahl beeinflusste, wäre eine neue Frage."
+		],
+		"material": "Twenty club members answered: ten walked, seven cycled, three arrived by car. These are counts from one club on one day. The club did not ask people why they chose their transport.",
+		"materialLabel": "Erfundene Daten · ein Club, ein Freitag",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence fits this fictional chart: ten walked, seven cycled and three came by car?",
+			"answer": "More pupils cycled than came by car.",
+			"wrong": [
+				"More pupils came by car than walked.",
+				"The chart proves why everyone chose their transport."
+			],
+			"explanation": "Sieben ist mehr als drei, und die Erhebung enthält keine Gründe."
+		},
+		"takeaway": "Nenne Gruppe und Zeitpunkt, vergleiche Zahlen und trenne Beobachtung von Erklärung.",
+		"practice": [
+			{
+				"prompt": "___ pupils came by car than cycled. (weniger bei zählbaren Nomen)",
+				"answers": [
+					"fewer"
+				],
+				"feedback": "Für zählbare Mehrzahl passt fewer."
+			},
+			{
+				"prompt": "The largest group came on ___. (zu Fuß)",
+				"answers": [
+					"foot"
+				],
+				"feedback": "Der feste Ausdruck lautet on foot."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Give a three-sentence description of the fictional club chart. Introduce the group, compare two values and mention the largest group.",
+				"model": "The chart shows how twenty pupils in one club travelled on Friday. Seven cycled, compared with three who came by car. The largest group walked.",
+				"criteria": [
+					"Gegenstand, Gruppe und Zeitpunkt sind benannt.",
+					"Der Zahlenvergleich stimmt.",
+					"Die größte Gruppe ist richtig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A speaker says the chart proves all pupils prefer cycling to driving. Write a correction for the school paper and a follow-up question.",
+				"model": "The chart only shows travel choices for twenty club members on one Friday. Seven cycled and three arrived by car, but their reasons were not recorded. I would ask other classes which options were available and why they chose one.",
+				"criteria": [
+					"Die begrenzte Stichprobe ist klar.",
+					"Zahlen und Schlussfolgerungen sind getrennt.",
+					"Die weitere Frage könnte zusätzliche Belege liefern."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Schülerinnen und Schüler pro Verkehrsmittel · erfundene Erhebung eines Clubs",
+				"pieces": [
+					{
+						"id": "walk",
+						"label": "Walk",
+						"note": "Die größte Gruppe kam zu Fuß.",
+						"value": 10
+					},
+					{
+						"id": "cycle",
+						"label": "Cycle",
+						"note": "Drei weniger als in der Gruppe, die zu Fuß kam.",
+						"value": 7
+					},
+					{
+						"id": "car",
+						"label": "Car",
+						"note": "Weniger als in den anderen Gruppen.",
+						"value": 3
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "car",
+					"label": "Welcher Wert gehört zur kleinsten Gruppe?",
+					"explanation": "Drei Personen kamen mit dem Auto."
+				},
+				{
+					"answer": "cycle",
+					"label": "Welche Gruppe liegt zwischen den anderen beiden?",
+					"explanation": "Sieben ist weniger als zehn und mehr als drei."
+				},
+				{
+					"answer": "walk",
+					"label": "Welcher Balken wäre für die größte Gruppe am längsten?",
+					"explanation": "Zehn ist der größte Wert."
 				}
 			]
 		}

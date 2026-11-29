@@ -2,25 +2,115 @@
 	"checked": "2026-11-29",
 	"stages": [
 		{
-			"id": "verb-patterns",
-			"title": "What does the verb mean?",
-			"subtitle": "Gerundium und Infinitiv",
-			"icon": "⇄",
-			"hue": 278
+			"id": "talk",
+			"title": "Listen, talk and mediate",
+			"subtitle": "Hörverstehen, Präsentieren, Gespräch und Sprachmittlung",
+			"icon": "◉",
+			"hue": 208
 		},
 		{
-			"id": "passive",
-			"title": "Change the focus",
-			"subtitle": "Zwei Objekte und Passiv",
-			"icon": "→",
-			"hue": 168
+			"id": "structures",
+			"title": "Change the sentence",
+			"subtitle": "Artikel, Adverbien, Gerundium, Infinitiv und Passiv",
+			"icon": "⇄",
+			"hue": 273
+		},
+		{
+			"id": "culture",
+			"title": "Compare experiences",
+			"subtitle": "Begegnungen und Perspektiven im Austausch",
+			"icon": "◇",
+			"hue": 157
+		},
+		{
+			"id": "places",
+			"title": "Across the Atlantic",
+			"subtitle": "London, Kanada und politische Systeme",
+			"icon": "⌖",
+			"hue": 183
+		},
+		{
+			"id": "history",
+			"title": "Read the past",
+			"subtitle": "Unabhängigkeit der USA und die Besiedlung des Westens",
+			"icon": "↔",
+			"hue": 27
+		},
+		{
+			"id": "texts-media",
+			"title": "Read, write and check",
+			"subtitle": "Detektivgeschichte, Reiseblog, Film und Nachrichten",
+			"icon": "▣",
+			"hue": 337
+		},
+		{
+			"id": "language-methods",
+			"title": "Make language work",
+			"subtitle": "Wortverbindungen, Aussprache und Lernstrategien",
+			"icon": "⋯",
+			"hue": 246
 		}
 	],
 	"sources": [
 		{
 			"id": "lp",
-			"label": "LehrplanPLUS Bayern · Englisch 8 (1. Fremdsprache)",
-			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache"
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache",
+			"label": "LehrplanPLUS Bayern · Englisch 8 (1. Fremdsprache)"
+		},
+		{
+			"id": "docklands",
+			"url": "https://www.londonmuseum.org.uk/docklands/",
+			"label": "London Museum Docklands | London Museum"
+		},
+		{
+			"id": "parliament",
+			"url": "https://www.parliament.uk/about/how/role/relations-with-other-institutions/parliament-crown/",
+			"label": "Parliament and Crown - UK Parliament"
+		},
+		{
+			"id": "usgov",
+			"url": "https://www.usa.gov/branches-of-government",
+			"label": "Branches of the U.S. government | USAGov"
+		},
+		{
+			"id": "itk",
+			"url": "https://itk.ca/about-canadian-inuit/",
+			"label": "About Canadian Inuit - Inuit Tapiriit Kanatami"
+		},
+		{
+			"id": "indigenous",
+			"url": "https://www.canada.ca/en/library-archives/collection/research-help/indigenous-history/indigenous-terminology.html",
+			"label": "First Nations, Inuit and Métis historical terminology - Canada.ca"
+		},
+		{
+			"id": "tea",
+			"url": "https://history.state.gov/milestones/1750-1775/parliamentary-taxation",
+			"label": "Milestones in the History of U.S. Foreign Relations - Office of the Historian"
+		},
+		{
+			"id": "independence",
+			"url": "https://www.archives.gov/founding-docs/declaration",
+			"label": "The Declaration of Independence | National Archives"
+		},
+		{
+			"id": "removal",
+			"url": "https://www.nps.gov/trte/learn/historyculture/index.htm",
+			"label": "History & Culture - Trail Of Tears National Historic Trail (U.S. National Park Service)"
+		},
+		{
+			"id": "oregon",
+			"url": "https://www.nps.gov/oreg/index.htm",
+			"label": "Oregon National Historic Trail (U.S. National Park Service)"
+		},
+		{
+			"id": "canada",
+			"url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/land-climate.html",
+			"label": "Settling in Canada - Land and climate - Canada.ca"
+		},
+		{
+			"id": "seacole",
+			"url": "https://www.nam.ac.uk/whats-on/mary-seacole-and-crimean-war",
+			"label": "Mary Seacole and the Crimean War | National Army Museum"
 		}
 	]
 }

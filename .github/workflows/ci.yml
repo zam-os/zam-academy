@@ -91,6 +91,13 @@ jobs:
         env:
           CHROME_BIN: /usr/bin/google-chrome
         run: node scripts/verify-browser.mjs
+      - name: Check Gymnasium English 8 (1. Fremdsprache) in headless Chrome
+        if: matrix.app == 'englisch-gymnasium-8'
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+        run: |
+          node scripts/verify-release.mjs
+          node scripts/verify-browser.mjs
       - name: Check Gymnasium English 8 (2. Fremdsprache) in headless Chrome
         if: matrix.app == 'englisch-2fs-gymnasium-8'
         env:
@@ -505,3 +512,5 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l2/scripts/validate-cell.mjs
       - name: Verify Englisch 8 Gymnasium (2. Fremdsprache) cell install beside the legacy Grade 8 cell
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-8/scripts/validate-cell.mjs
+      - name: Verify Grade 8 Gymnasium English (1. Fremdsprache) cell install and fresh enrolment
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-8/scripts/validate-cell.mjs
