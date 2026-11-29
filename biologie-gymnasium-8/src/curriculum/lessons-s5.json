@@ -1,0 +1,278 @@
+[
+  {
+    "id": "b8-genuss-abhaengigkeit",
+    "lb": 5,
+    "title": "Genuss, Gewöhnung und Abhängigkeit",
+    "period": "B8 LB 5 · Sucht und Gesundheit",
+    "intro": "Entscheidend ist, wie sich Kontrolle, Folgen und andere Interessen verändern. Vergleiche dazu fiktive Alltagssituationen.",
+    "paragraphs": [
+      "Genuss lässt sich bewusst erleben und beenden. Gewöhnung bedeutet, dass eine Handlung oder ein Konsum vertraut und regelmäßig wird. Ein riskanter oder schädlicher Umgang kann schon vor einer Abhängigkeit auftreten, etwa wenn jemand Alkohol als einzigen Ausweg bei Stress nutzt oder sich und andere durch riskantes Verhalten gefährdet.",
+      "Warnzeichen für Abhängigkeit können starkes Verlangen, wiederholter Kontrollverlust, zunehmender Vorrang vor anderen Dingen und Fortsetzen trotz schädlicher Folgen sein. Bei manchen Substanzen können Toleranz oder Entzug hinzukommen. Aus einer einzigen Dauer oder einem einzelnen Verhalten lässt sich keine Diagnose ableiten.",
+      "Es gibt stoffgebundene Abhängigkeiten, zum Beispiel von Alkohol oder Nikotin. Auch ohne Stoff können sich bestimmte Verhaltensweisen wie Glücksspiel oder Gaming zu einem Problem entwickeln. Freizeit und Freude an einem Hobby können lange bestehen, ohne dass Kontrollverlust eintritt. Bei Sorge sind vertraute Erwachsene oder Suchtberatungsstellen Anlaufstellen."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "sucht"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche in zwei fiktiven Fällen, woran du Genuss und ein Warnzeichen für Abhängigkeit unterscheidest.",
+        "hints": [
+          "Kann die Person frei aufhören?",
+          "Welche Folgen zeigen sich?"
+        ],
+        "model": "Genuss kann ich beenden und andere Interessen bleiben wichtig. Wenn eine Person wiederholt kaum aufhören kann und Pflichten oder Beziehungen darunter leiden, sind das Warnzeichen.",
+        "criteria": [
+          "Ich beschreibe Kontrolle beim Genuss.",
+          "Ich nenne ein Warnzeichen.",
+          "Ich beziehe erkennbare Folgen ein."
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Personen verbringen gleich viel Zeit mit einem Spiel. Eine sagt häufig Verabredungen ab, weil sie sich kaum davon lösen kann. Erkläre, welche Hinweise du hast und wie du Unterstützung anbieten könntest.",
+        "hints": [
+          "Welche Information sagt mehr als die Spielzeit?",
+          "Wie könntest du respektvoll ein Gespräch beginnen?"
+        ],
+        "model": "Die abgesagten Verabredungen und das schwer steuerbare Aufhören sind Hinweise auf ein problematisches Muster. Ich würde meine Beobachtung ohne Etikett nennen, zuhören und bei Bedarf Hilfe durch eine Vertrauensperson oder Beratung anbieten.",
+        "criteria": [
+          "Ich unterscheide Zeit und Kontrolle.",
+          "Ich nenne eine mögliche soziale Folge.",
+          "Ich schlage respektvolle Unterstützung vor."
+        ]
+      }
+    },
+    "figures": [
+      "genuss-abhaengigkeit"
+    ],
+    "example": "Eine Person spielt in den Ferien oft, kann wie geplant aufhören und pflegt andere Interessen. Eine andere scheitert wiederholt am Aufhören und versäumt wichtige Termine, obwohl sie das ändern möchte. In der zweiten Situation gibt es mehrere Warnzeichen.",
+    "takeaway": "Kontrollverlust, Vorrang des Verhaltens und Fortsetzen trotz Folgen sind Warnzeichen. Eine feste Stundenzahl reicht zur Beurteilung kaum aus.",
+    "quiz": {
+      "question": "Welche Beobachtung ist ein deutliches Warnzeichen?",
+      "answer": "Jemand kann wiederholt kaum aufhören und setzt trotz erkennbarer Folgen fort.",
+      "wrong": [
+        "Jemand freut sich auf ein Spiel und beendet es zum vereinbarten Zeitpunkt.",
+        "Jemand hat in den Ferien einmal mehr Zeit für ein Hobby."
+      ],
+      "explanation": "Der Verlust an Kontrolle und schädliche Folgen sind aussagekräftiger als eine einzelne Dauer."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fiktive Gewohnheiten einordnen",
+      "instruction": "Ordne zu, welches Merkmal das jeweilige Beispiel am stärksten zeigt.",
+      "categories": [
+        "Genuss",
+        "Gewöhnung",
+        "Riskantes Muster",
+        "Warnzeichen für Abhängigkeit"
+      ],
+      "entries": [
+        {
+          "text": "Ein Hobby macht Spaß, ein vorher geplanter Stopp klappt.",
+          "target": 0,
+          "feedback": "Freude und Kontrolle sind hier erkennbar."
+        },
+        {
+          "text": "Eine Handlung wird automatisch zur täglichen Routine.",
+          "target": 1,
+          "feedback": "Die Wiederholung zeigt Gewöhnung."
+        },
+        {
+          "text": "Eine Person verwendet Alkohol, um unangenehme Gedanken zu verdrängen.",
+          "target": 2,
+          "feedback": "Das kann Schaden verursachen und das Sucht­risiko erhöhen."
+        },
+        {
+          "text": "Jemand bricht Vorsätze oft und setzt das Verhalten trotz Problemen fort.",
+          "target": 3,
+          "feedback": "Kontrollverlust und Fortsetzen trotz Folgen sind Warnzeichen."
+        }
+      ],
+      "conclusion": "Die Merkmale können überlappen. Unterstützung ist auch schon bei einem riskanten Muster sinnvoll."
+    }
+  },
+  {
+    "id": "b8-suchtkreislauf",
+    "lb": 5,
+    "title": "Wie sich Suchtverhalten verstärken kann",
+    "period": "B8 LB 5 · Sucht und Gesundheit",
+    "intro": "Ein Auslöser und eine kurzfristige Erleichterung können ein Muster festigen. Erkunde mögliche Ansatzpunkte für Unterstützung.",
+    "paragraphs": [
+      "Körperliche Vorgänge, persönliche Erfahrungen und soziale Bedingungen können zusammenwirken. Das Gehirn lernt, bestimmte Situationen mit einer erwarteten Wirkung zu verbinden. Eine Substanz kann das Belohnungssystem beeinflussen. Stress, Gruppendruck oder ein vertrauter Ort können dann das Verlangen mit auslösen.",
+      "Ein Modell zeigt eine mögliche Schleife: Auslöser → Verlangen → Konsum oder Verhalten → kurzfristige Belohnung oder Erleichterung → erneute Bereitschaft in ähnlichen Situationen. Folgen wie Schlafmangel, Konflikte oder Kosten können neuen Stress hinzufügen. Abläufe unterscheiden sich von Person zu Person.",
+      "Körperliche Folgen können zum Beispiel Schlafprobleme oder bei Alkohol langfristig Organschäden sein. Psychisch können Sorgen und starkes Verlangen belasten. Sozial können Konflikte und Rückzug entstehen. Unterstützung kann an mehreren Stellen greifen, etwa durch Beratung, Alternativen im Alltag oder Behandlung."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "sucht"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe eine mögliche Schleife von Stress über kurzfristige Erleichterung bis zu neuem Stress.",
+        "hints": [
+          "Was löst das Verhalten aus?",
+          "Welche spätere Folge könnte zu einem neuen Auslöser werden?"
+        ],
+        "model": "Streit erzeugt Stress. Ein Verhalten lindert die Anspannung kurz. Schlafprobleme oder versäumte Aufgaben können später neuen Stress erzeugen und das Verlangen nach der kurzen Entlastung verstärken.",
+        "criteria": [
+          "Ich erkläre den Auslöser.",
+          "Ich beschreibe die kurzfristige Wirkung.",
+          "Ich verbinde spätere Folgen mit neuem Stress."
+        ]
+      },
+      "2": {
+        "prompt": "Wähle zwei verschiedene Stellen in der Schleife und begründe, wie Unterstützung dort ansetzen könnte.",
+        "hints": [
+          "Kannst du früh einen Auslöser beeinflussen?",
+          "Welche Hilfe passt bei wiederholtem Kontrollverlust?"
+        ],
+        "model": "Vor einem Treffen kann die Person mit einer vertrauten Person eine Möglichkeit zum Rückzug vereinbaren. Wenn sie wiederholt die Kontrolle verliert, kann professionelle Beratung helfen, Ursachen zu verstehen und Behandlungsmöglichkeiten zu finden.",
+        "criteria": [
+          "Ich nenne zwei verschiedene Stellen.",
+          "Ich erkläre je eine passende Hilfe.",
+          "Ich beziehe Rückhalt oder Beratung ein."
+        ]
+      }
+    },
+    "figures": [
+      "suchtkreislauf"
+    ],
+    "lab": "sucht",
+    "example": "Nach Streit greift eine fiktive Person regelmäßig zum Alkohol, weil sie sich kurzfristig erleichtert fühlt. Neue Konflikte erhöhen später den Stress. Ein Gespräch und andere Möglichkeiten, mit dem Streit umzugehen, können an unterschiedlichen Stellen der Schleife helfen.",
+    "takeaway": "Ein Suchtkreislauf zeigt wiederkehrende Beziehungen und mögliche Ausstiegspunkte. Individuelle Ursachen und Folgen sind verschieden.",
+    "quiz": {
+      "question": "Wie kann kurzfristige Erleichterung ein schädliches Muster verstärken?",
+      "answer": "Sie kann dazu beitragen, dass das Verhalten beim nächsten Auslöser wiederkehrt.",
+      "wrong": [
+        "Sie verhindert spätere Folgen zuverlässig.",
+        "Sie führt bei jeder Person unmittelbar zur Abhängigkeit."
+      ],
+      "explanation": "Das Gehirn kann die Erleichterung mit dem Verhalten verbinden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Folge zeigt sich?",
+      "instruction": "Ordne die Auswirkungen nach ihrer hauptsächlich betroffenen Ebene zu.",
+      "categories": [
+        "Körperlich",
+        "Psychisch",
+        "Sozial"
+      ],
+      "entries": [
+        {
+          "text": "Der Schlaf ist häufig unterbrochen.",
+          "target": 0,
+          "feedback": "Schlaf gehört zu den Körperfunktionen."
+        },
+        {
+          "text": "Gedanken kreisen stark um das nächste Mal.",
+          "target": 1,
+          "feedback": "Das betrifft Erleben und Aufmerksamkeit."
+        },
+        {
+          "text": "Gemeinsame Termine gehen durch Konflikte verloren.",
+          "target": 2,
+          "feedback": "Das betrifft Beziehungen und den Alltag mit anderen."
+        },
+        {
+          "text": "Durch langfristigen hohen Alkoholkonsum kann die Leber geschädigt werden.",
+          "target": 0,
+          "feedback": "Ein Organ kann körperlich geschädigt werden."
+        }
+      ],
+      "conclusion": "Die Ebenen beeinflussen sich. Beratung kann helfen, passende Unterstützung zu finden."
+    }
+  },
+  {
+    "id": "b8-lebenskompetenzen",
+    "lb": 5,
+    "title": "Mit Stress und Gruppendruck umgehen",
+    "period": "B8 LB 5 · Sucht und Gesundheit",
+    "intro": "Probiere Strategien für fiktive Alltagssituationen aus und erkenne, wann Unterstützung von außen wichtig ist.",
+    "paragraphs": [
+      "Selbstwahrnehmung bedeutet, Gefühle, Bedürfnisse und Grenzen zu bemerken. Beim Problemlösen beschreibst du, was dich belastet, sammelst Optionen und wählst einen kleinen nächsten Schritt. Eine Pause, Bewegung oder das Aufteilen einer Aufgabe können Handlungsmöglichkeiten verbessern.",
+      "Beziehungsfähigkeit hilft dir, Erwartungen zu klären, Nein zu sagen, Rückhalt zu suchen und anderen zuzuhören. Wenn jemand Druck ausübt, kannst du eine klare Antwort geben, einen Ort verlassen oder eine vertraute Person hinzuholen. Gemeinsame Aktivitäten und Unterstützung können Alternativen zu riskantem Verhalten eröffnen.",
+      "Lebenskompetenzen können vor riskanten Bewältigungsmustern schützen. Wer eine Abhängigkeit entwickelt, braucht manchmal professionelle Hilfe. Auch Familie, Freundeskreis oder Schulberatung können helfen, den Kontakt zu einer Beratungsstelle herzustellen."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "sucht"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere für die fiktive Partysituation einen Satz zum Ablehnen und einen Schritt, wenn der Druck weitergeht.",
+        "hints": [
+          "Welche Antwort bleibt klar und respektvoll?",
+          "Wer oder was gibt Rückhalt?"
+        ],
+        "model": "»Nein, ich möchte keinen Alkohol.« Wenn der Druck weitergeht, gehe ich zu einer vertrauten Person oder verlasse die Situation mit ihr.",
+        "criteria": [
+          "Ich formuliere eine klare Grenze.",
+          "Ich bleibe respektvoll.",
+          "Ich nenne einen konkreten nächsten Schritt."
+        ]
+      },
+      "2": {
+        "prompt": "Eine fiktive Person versucht regelmäßig, Schulstress durch problematisches Verhalten zu vergessen. Entwirf zwei alltagstaugliche Schritte und eine Möglichkeit für Rückhalt.",
+        "hints": [
+          "Was kann die Ursache des Stresses kleiner machen?",
+          "Wer könnte beim nächsten Schritt unterstützen?"
+        ],
+        "model": "Die Person kann mit der Lehrkraft klären, welche Aufgabe Vorrang hat, und zwischen den Aufgaben eine Pause einplanen. Eine vertraute Person oder Schulberatung kann helfen, wenn sie allein wenig verändern kann.",
+        "criteria": [
+          "Ich bearbeite einen Auslöser.",
+          "Ich schlage eine Form der Erholung vor.",
+          "Ich beziehe weitere Unterstützung ein."
+        ]
+      }
+    },
+    "figures": [
+      "lebenskompetenzen"
+    ],
+    "example": "In einer fiktiven Gruppe wird einem Kind Alkohol angeboten. Es bemerkt, dass es sich unwohl fühlt, antwortet »Nein, ich möchte das nicht«, geht zu einer vertrauten Person und schlägt vor, gemeinsam zu gehen.",
+    "takeaway": "Wahrnehmen, Grenzen setzen, Probleme in Schritte teilen und Unterstützung holen sind erlernbare Fähigkeiten.",
+    "quiz": {
+      "question": "Welche Strategie hilft bei Gruppendruck am ehesten?",
+      "answer": "Eine klare Grenze setzen und sich bei Bedarf Unterstützung holen.",
+      "wrong": [
+        "Zustimmen, obwohl du dich unwohl fühlst, damit niemand fragt.",
+        "Darauf warten, dass andere für dich entscheiden."
+      ],
+      "explanation": "Eine klare Entscheidung und Rückhalt stärken deine Handlungsmöglichkeiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was hilft in welcher Situation?",
+      "instruction": "Ordne jede Antwort einer Lebenskompetenz zu.",
+      "categories": [
+        "Selbstwahrnehmung",
+        "Problemlösen",
+        "Beziehungen",
+        "Stressbewältigung"
+      ],
+      "entries": [
+        {
+          "text": "Ich bemerke, dass ich mich unter Druck unwohl fühle.",
+          "target": 0,
+          "feedback": "Du erkennst ein eigenes Signal."
+        },
+        {
+          "text": "Ich teile eine große Aufgabe in drei machbare Schritte.",
+          "target": 1,
+          "feedback": "Du strukturierst die Lösung eines Problems."
+        },
+        {
+          "text": "Ich frage eine vertraute Person, ob sie mich begleitet.",
+          "target": 2,
+          "feedback": "Du suchst Rückhalt in einer Beziehung."
+        },
+        {
+          "text": "Ich plane zwischen zwei anstrengenden Aufgaben kurz frische Luft ein.",
+          "target": 3,
+          "feedback": "Die Pause hilft beim Umgang mit Anspannung."
+        }
+      ],
+      "conclusion": "Du kannst mehrere Fähigkeiten in einer Situation verbinden."
+    }
+  }
+]
