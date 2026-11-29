@@ -1,0 +1,530 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache",
+	"checked": "2026-11-29",
+	"curriculum_sha256": "8cd6b4d9288c4850da390823734e80ae19ce56cf583df8ad832dfaf3290d022c",
+	"scope": "Bavaria, Gymnasium Grade 8, English as the first foreign language (fourth year), one Fachlehrplan for all school tracks.",
+	"indexing": "E8-01–E8-44 follow the top-level expectations and topic entries in source order. Nested grammar sublists remain part of their expectation.",
+	"hours": null,
+	"hours_note": "The Fachlehrplan does not specify hours per learning area.",
+	"neighbours": {
+		"grade7": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/1-fremdsprache",
+			"sha256": "a11d68521059288f18a2edb3059aa78de16d18e26c26bee06505615c619d3ca3",
+			"note": "Grade 7 introduces past perfect, present perfect contrasts, conditionals and introductory reported statements."
+		},
+		"grade9": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache",
+			"sha256": "641e981175255eac9a9d1eb4dd924cdf0506d08446baefc46d3fea34ca4bdd9c",
+			"note": "Grade 9 adds full reported speech and participle clauses."
+		}
+	},
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "E8-01",
+			"lb": "1.1",
+			"competence": "verstehen auch längere, zunehmend anspruchsvolle, klar strukturierte, weitgehend deutlich und in annähernd natürlichem Tempo in verbreiteten Varietäten der Standardsprache (auch CAN) vorgetragene Sprachäußerungen und Gespräche sowie medial dargebotene Hör- und Hörsehtexte zu einem breiteren Themenspektrum (z. B. Interviews, Ausschnitte aus einfachen Radio- und Fernsehsendungen, Podcasts, altersgemäße Dokumentationen, Vlogs), die weitgehend bekanntes bzw. erschließbares Sprachmaterial beinhalten, auch wenn diese unter realitätsnahen Bedingungen geäußert werden.",
+			"lessons": [
+				"e8-podcast"
+			],
+			"status": "supported",
+			"evidence": "The original Canadian exchange-school interview rehearses two-pass comprehension with local speech synthesis or partner reading. Authentic near-natural audio and video remain classroom practice."
+		},
+		{
+			"id": "E8-02",
+			"lb": "1.1",
+			"competence": "erfassen den Inhalt von Texten, entnehmen ihnen, ggf. auch unter Zuhilfenahme der visuellen Elemente, Global- und Detailinformationen und erkennen ggf. die Absichten und Gefühlslagen der Sprecherinnen und Sprecher.",
+			"lessons": [
+				"e8-podcast",
+				"e8-film"
+			],
+			"status": "supported",
+			"evidence": "Pupils locate gist, route detail, motivation and feelings in a script, and connect visual and sound choices in a storyboard. Use authentic audio/video to extend the exercise."
+		},
+		{
+			"id": "E8-03",
+			"lb": "1.1",
+			"competence": "verstehen sprachlich und inhaltlich zunehmend anspruchsvolle, längere Texte, auch nicht zu schwierige authentische und das Lehrwerk ergänzende Texte zu altersgemäßen bzw. im Unterricht behandelten Themen sowie adaptierte fiktionale Texte und Sachtexte mit teilweise unbekanntem Sprachmaterial, z. B. Reportagen aus Jugendzeitschriften, Detektivgeschichten, Berichte auf englischsprachigen Internetseiten für Kinder und Jugendliche.",
+			"lessons": [
+				"e8-mystery",
+				"e8-hypertext"
+			],
+			"status": "supported",
+			"evidence": "The original theatre mystery and simulated visitor information exercise independent comprehension of fiction and information texts. Authentic longer reading extends this practice."
+		},
+		{
+			"id": "E8-04",
+			"lb": "1.1",
+			"competence": "erschließen geeignete längere Texte (z. B. Auszüge aus Jugendbüchern) auch selbständig, ggf. mithilfe des zweisprachigen Wörterbuchs, und wenden dabei vermehrt Verfahren des extensiven Lesens an, z. B. Übergehen unbekannter Wörter, Nutzen von Vorwissen über Thema und Situation, Erkennen wesentlicher Informationen.",
+			"lessons": [
+				"e8-mystery",
+				"e8-context"
+			],
+			"status": "supported",
+			"evidence": "The mystery practises following the plot before targeted rereading. A sample dictionary entry offers a way to resolve words; sustained independent reading of a longer book stays outside the app."
+		},
+		{
+			"id": "E8-05",
+			"lb": "1.1",
+			"competence": "erzählen von und berichten auch über anspruchsvollere (z. B. historische und politische) Sachverhalte, Ereignisse und persönliche Erfahrungen und äußern ihre Gefühle und Meinungen zu altersgemäßen Themen, die dem eigenen Erfahrungsbereich angehören bzw. die Zielkulturen betreffen, z. B. Leben in einer Großstadt.",
+			"lessons": [
+				"e8-london-talk",
+				"e8-governments"
+			],
+			"status": "supported",
+			"evidence": "The London route and an institutions comparison structure a short spoken report. Partner or teacher listening supplies feedback on spontaneity and clarity."
+		},
+		{
+			"id": "E8-06",
+			"lb": "1.1",
+			"competence": "gestalten Gespräche über bekannte Themenbereiche mit, leiten z. B. ein Gespräch ein, erhalten es unter Anwendung geeigneter Strategien aufrecht und beenden es, und vertreten die ihnen im Rahmen eines role play zugewiesenen Positionen inhaltlich und sprachlich adäquat.",
+			"lessons": [
+				"e8-roleplay",
+				"e8-exchange"
+			],
+			"status": "supported",
+			"evidence": "Two role cards rehearse openings, clarification, compromise and closing. A real partner supplies the unpredictable turns."
+		},
+		{
+			"id": "E8-07",
+			"lb": "1.1",
+			"competence": "präsentieren Arbeitsergebnisse und halten ggf. ein kurzes Referat zu einem Thema aus dem eigenen Erfahrungs- und Interessensbereich bzw. zu den Zielkulturen weitgehend frei (z. B. einfache Stadtführung in London; Vorstellung eines Films, einer Lektüre, aktueller Ereignisse), wobei sie auch auf strukturierte, adressatengerechte Gestaltung und angemessene Darbietung achten sowie ggf. Visualisierungshilfen und mediale Darstellungsformen einsetzen.",
+			"lessons": [
+				"e8-london-talk",
+				"e8-graphic-language"
+			],
+			"status": "supported",
+			"evidence": "The marked London route and annotated chart support a talk from keywords. Freely delivering it to an audience and receiving feedback happen in class."
+		},
+		{
+			"id": "E8-08",
+			"lb": "1.1",
+			"competence": "verfassen überwiegend längere Texte (z. B. Reiseerlebnisse in einem Blog, Schülerzeitungsartikel über eine aktuelle Entwicklung) zu einem breiteren Spektrum im Unterricht behandelter Themen.",
+			"lessons": [
+				"e8-travel-blog",
+				"e8-linking",
+				"e8-news"
+			],
+			"status": "supported",
+			"evidence": "The trip notes, school newspaper opinion and news correction have separate audiences and formats. The practice starts a longer text; further authentic publishing happens with a class."
+		},
+		{
+			"id": "E8-09",
+			"lb": "1.1",
+			"competence": "drücken Meinungen, Gefühle und Gedanken detaillierter aus und achten dabei auf sprachliche Korrektheit, klare Gedankenführung und die Relevanz von Argumenten und Beispielen; sie wenden bei ihrer Texterstellung grundlegende sprachliche Mittel der Verknüpfung und Strukturierung an, stimmen ihre Texte auf Adressat und Kommunikationssituation ab und gestalten sie ggf. kreativ.",
+			"lessons": [
+				"e8-travel-blog",
+				"e8-linking",
+				"e8-formal-email"
+			],
+			"status": "implemented",
+			"evidence": "Model texts and criteria cover sequence, reason/example, cohesion, supported opinion and audience-appropriate style."
+		},
+		{
+			"id": "E8-10",
+			"lb": "1.1",
+			"competence": "übertragen mündlich in typischen Alltagssituationen Informationen überwiegend spontan meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche) bzw. geben Gesprächsinhalte sinngemäß wieder, z. B. Stadtführung bei einem Austausch, kurzes Interview zu einem aktuellen Thema, Videoclip zu Kanada.",
+			"lessons": [
+				"e8-oral-mediation"
+			],
+			"status": "supported",
+			"evidence": "The announcement and lost-property scenarios provide a cue and a paraphrase model. A partner supplies unscripted questions and checks understanding."
+		},
+		{
+			"id": "E8-11",
+			"lb": "1.1",
+			"competence": "übertragen längere, situativ eingebettete Texte zu unterrichtsnahen Themen (z. B. einfacher Artikel über eine interessante Persönlichkeit) sinngemäß meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche), wobei sie unter Berücksichtigung von Adressaten- und Situationsbezug vermehrt auf die Auswahl wesentlicher Informationen achten und Strategien zur Umschreibung und Umformulierung etwas flexibler einsetzen.",
+			"lessons": [
+				"e8-written-mediation",
+				"e8-oral-mediation"
+			],
+			"status": "implemented",
+			"evidence": "The longer event notice calls for selecting details by visitor need; each model uses natural phrasing and retains relevant restrictions."
+		},
+		{
+			"id": "E8-12",
+			"lb": "1.2",
+			"competence": "beherrschen im Rahmen bekannter Sachverhalte und der unter 8.5 aufgeführten landeskundlichen Themengebiete weitere Begriffe zu Geschichte, Politik, Wirtschaft, Geographie und Kultur; sie verfügen über einen etwas umfangreicheren Wortschatz zu Themen aus dem eigenen Erfahrungsbereich im Zusammenhang mit konkreten Alltagsbedürfnissen und vertrauten Kommunikationsanlässen und wenden ihn weitgehend situations- und adressatengerecht an.",
+			"lessons": [
+				"e8-london",
+				"e8-canada",
+				"e8-governments",
+				"e8-independence",
+				"e8-seacole"
+			],
+			"status": "implemented",
+			"evidence": "Practice brings trade, politics, places and history vocabulary into guide, exchange and museum tasks."
+		},
+		{
+			"id": "E8-13",
+			"lb": "1.2",
+			"competence": "nutzen zunehmend idiomatische Wendungen, Kollokationen sowie feste Ausdrücke bzw. Verben mit den dazugehörigen Präpositionen.",
+			"lessons": [
+				"e8-word-partners",
+				"e8-roleplay",
+				"e8-gerund-subject"
+			],
+			"status": "implemented",
+			"evidence": "Take part in, make a decision, break the ice and look forward to meeting appear in their own contexts and short checks."
+		},
+		{
+			"id": "E8-14",
+			"lb": "1.2",
+			"competence": "verwenden in einem größeren Umfang einen an ihren Interessen orientierten individuellen Wortschatz.",
+			"lessons": [
+				"e8-word-web"
+			],
+			"status": "supported",
+			"evidence": "Pupils create a word web around their own interest and use its terms in a personal example; breadth develops through continuing individual practice."
+		},
+		{
+			"id": "E8-15",
+			"lb": "1.2",
+			"competence": "beherrschen grundlegenden Funktionswortschatz zur Versprachlichung bildlicher und grafischer Darstellungen sowie zur Präsentation von eigenen Beiträgen.",
+			"lessons": [
+				"e8-graphic-language",
+				"e8-london-talk"
+			],
+			"status": "implemented",
+			"evidence": "The chart and route prompt chart description, comparisons, position language and signposting in presentations."
+		},
+		{
+			"id": "E8-16",
+			"lb": "1.2",
+			"competence": "verwenden Paraphrasen sowie Synonyme, Antonyme und Überbegriffe, um fehlendes Vokabular zu kompensieren und Texte abwechslungsreicher zu gestalten.",
+			"lessons": [
+				"e8-context",
+				"e8-oral-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Pupils use synonyms, an antonym, a category word or a description of lost property when the precise term is unavailable."
+		},
+		{
+			"id": "E8-17",
+			"lb": "1.2",
+			"competence": "strukturieren ihre Gedanken und Äußerungen und stellen sie durch entsprechenden, auch kommentierenden Verknüpfungswortschatz (v. a. moreover, on the one hand ... on the other hand; frankly, fortunately, of course) differenzierter dar.",
+			"lessons": [
+				"e8-linking",
+				"e8-adverb-position"
+			],
+			"status": "implemented",
+			"evidence": "The newspaper paragraph contrasts viewpoints, adds a further point in the same direction and distinguishes a comment word from a frequency or manner adverb."
+		},
+		{
+			"id": "E8-18",
+			"lb": "1.2",
+			"competence": "kennen wesentliche Unterschiede zwischen britischem und amerikanischem, formellem und informellem Wortschatz und weitere wichtige grammatikalische Fachbegriffe.",
+			"lessons": [
+				"e8-varieties-register",
+				"e8-articles",
+				"e8-agreement"
+			],
+			"status": "implemented",
+			"evidence": "Regional vocabulary, audience-appropriate wording and terms for subject, adjective, article and agreement have concrete examples."
+		},
+		{
+			"id": "E8-19",
+			"lb": "1.2",
+			"competence": "beschreiben Personen, Gegenstände, Orte und Sachverhalte differenzierter, setzen sie zueinander in Beziehung und geben eine Wertung dazu ab: Nomen: weitere wichtige Aspekte des Artikelgebrauchs; substantivierte Adjektive; Kongruenz Adverbien: Stellung im Satz, weitere Verwendungsmöglichkeiten Gerund als Subjekt; Infinitiv und Gerund nach bestimmten Präpositionen, Ausdrücken und Verben (auch mit Bedeutungsunterschied), v. a. in order to, it’s X (for sb.) to, the first to do sth., capable of doing sth., look forward to doing sth., it’s no use doing sth., avoid doing sth., stop doing / to do sth., remember doing / to do sth.",
+			"lessons": [
+				"e8-articles",
+				"e8-agreement",
+				"e8-adverb-position",
+				"e8-gerund-subject",
+				"e8-infinitive-patterns",
+				"e8-gerund-infinitive-meaning"
+			],
+			"status": "implemented",
+			"evidence": "The six lessons exercise noun/article choice, adjectives for groups, agreement, adverb placement, gerund subjects, the listed verb patterns and changes of meaning."
+		},
+		{
+			"id": "E8-20",
+			"lb": "1.2",
+			"competence": "berichten sachlich und lenken den Fokus auf die Handlung und die von der Handlung betroffenen Personen und Dinge: Verben mit zwei Objekten Passiv in verschiedenen Zeiten",
+			"lessons": [
+				"e8-two-object-verbs",
+				"e8-passive-across-tenses"
+			],
+			"status": "implemented",
+			"evidence": "Pupils change which object becomes subject, choose agreement and tense, and retain the past participle across passive forms."
+		},
+		{
+			"id": "E8-21",
+			"lb": "1.2",
+			"competence": "sprechen weitgehend flüssig und achten dabei vermehrt auf Betonung, Bindungen und Verschleifungen.",
+			"lessons": [
+				"e8-connected-speech",
+				"e8-roleplay"
+			],
+			"status": "supported",
+			"evidence": "Pupils listen to or rehearse stress, linking and weakened unstressed syllables. The app does not evaluate pronunciation; use a partner or teacher for spoken feedback."
+		},
+		{
+			"id": "E8-22",
+			"lb": "1.2",
+			"competence": "nutzen ihre Kenntnisse der Lautschrift und der Zusammenhänge von Schreibung und Lautung sowie Hörbeispiele, um auch unbekannte Wörter korrekt auszusprechen.",
+			"lessons": [
+				"e8-connected-speech"
+			],
+			"status": "supported",
+			"evidence": "The arrive example pairs IPA and stress with a listening rehearsal. Pupils transfer the approach to unknown words with an external dictionary or teacher."
+		},
+		{
+			"id": "E8-23",
+			"lb": "2",
+			"competence": "verfügen über ausgewählte geographische, historische, politische und gesellschaftliche Grundkenntnisse zum UK und den USA sowie Orientierungswissen zu Kanada; sie gewinnen Einblicke in die Situation und Lebensweise Gleichaltriger sowie in aktuelle Ereignisse und Entwicklungen.",
+			"lessons": [
+				"e8-exchange",
+				"e8-london",
+				"e8-governments",
+				"e8-canada",
+				"e8-inuit-and-first-nations",
+				"e8-independence",
+				"e8-westward",
+				"e8-news"
+			],
+			"status": "supported",
+			"evidence": "Maps, source-backed comparisons and exchange accounts introduce basic cultural knowledge. The news task asks learners to check current examples themselves."
+		},
+		{
+			"id": "E8-24",
+			"lb": "2",
+			"competence": "begegnen anderen Kulturen durch vergleichende Auseinandersetzung verständnisvoll und setzen sich zunehmend differenziert mit ihren eigenen Einstellungen auseinander.",
+			"lessons": [
+				"e8-exchange",
+				"e8-inuit-and-first-nations"
+			],
+			"status": "implemented",
+			"evidence": "The exchange example compares three specific experiences and asks pupils to reconsider an assumption. The Canada lesson distinguishes a group's own account from a generalisation."
+		},
+		{
+			"id": "E8-25",
+			"lb": "2",
+			"competence": "nehmen neue, kulturell bedingte Erfahrungen bewusst wahr und agieren so in gängigen alterstypischen Alltagssituationen, ggf. auch im Rahmen von realen oder virtuellen Begegnungen, kulturell angemessen.",
+			"lessons": [
+				"e8-exchange",
+				"e8-roleplay"
+			],
+			"status": "supported",
+			"evidence": "Pupils choose a polite enquiry and negotiate a compromise. Actual intercultural encounters and their reflection need a partner or class."
+		},
+		{
+			"id": "E8-26",
+			"lb": "3",
+			"competence": "erschließen im Rahmen des Hör‑/Hörsehverstehens und des Leseverstehens den Inhalt von Sachtexten sowie berichtenden, beschreibenden und erzählenden Texten, z. B. Reiseführer, Bilder, Internetseiten, Zeitungsberichte, Reportagen, Interviews, Blogs, (ggf. didaktisierte) Lektüren.",
+			"lessons": [
+				"e8-podcast",
+				"e8-mystery",
+				"e8-hypertext",
+				"e8-travel-blog",
+				"e8-news"
+			],
+			"status": "supported",
+			"evidence": "An interview script, original mystery, model hypertext, blog and notices prompt gist, detail and source checks. Authentic materials and extended reading broaden the practice."
+		},
+		{
+			"id": "E8-27",
+			"lb": "3",
+			"competence": "beantworten zunehmend differenziert auch umfassendere Fragen zu Texten und geben wesentliche Aspekte zusammenfassend wieder; sie unterscheiden zwischen Sachtexten und fiktionalen Texten und arbeiten grundlegende formale und sprachliche Gestaltungsmerkmale heraus (z. B. Textgliederung, Handlungsaufbau, Darstellung von Ort und Zeit, Figurenkonstellation, Register, Wirkungsabsicht), wobei sie auch die Besonderheiten digitaler Darstellungsformen (z. B. Hypertexte) berücksichtigen.",
+			"lessons": [
+				"e8-mystery",
+				"e8-hypertext",
+				"e8-creative-writing"
+			],
+			"status": "implemented",
+			"evidence": "The linked text guide and contrasting story prompt summaries, distinction between factual and invented text, organisation, setting and point of view."
+		},
+		{
+			"id": "E8-28",
+			"lb": "3",
+			"competence": "drücken ihre eigenen Gedanken und Gefühle zu geeigneten Texten (auch längere erzählende Texte, Gedichte, Songs, kurze, ggf. adaptierte Hörspiele) und Filmsequenzen hinsichtlich ihrer inhaltlichen Aussage und unmittelbaren Wirkung zunehmend differenziert aus.",
+			"lessons": [
+				"e8-creative-writing",
+				"e8-film"
+			],
+			"status": "supported",
+			"evidence": "Pupils describe a reaction to a scene, then compare how sound changes it. Literary forms and authentic clips need additional texts."
+		},
+		{
+			"id": "E8-29",
+			"lb": "3",
+			"competence": "erstellen längere, auch anspruchsvollere beschreibende, berichtende und erzählende Texte und persönliche Mitteilungen (z. B. einfache formelle Schreiben, E‑Mails zur Informationsbeschaffung, Reiseberichte, Filmbesprechungen, Vlogs), berücksichtigen dabei durch die Textart sowie das gewählte Medium bedingte Gestaltungskriterien, nehmen zu altersgemäßen Sachverhalten Stellung, legen ihre eigene Meinung dar und belegen ihre Aussagen mit Argumenten bzw. Beispielen.",
+			"lessons": [
+				"e8-formal-email",
+				"e8-travel-blog",
+				"e8-film",
+				"e8-linking"
+			],
+			"status": "implemented",
+			"evidence": "Guided and transfer prompts cover a formal request, a travel narrative, a film review and an argued position with examples."
+		},
+		{
+			"id": "E8-30",
+			"lb": "3",
+			"competence": "nutzen die Offenheit fiktionaler Texte zu eigenständigen kreativen Schreibversuchen (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten); sie simulieren altersgemäße Kommunikationssituationen und versetzen sich dabei auch in zugeteilte Rollen.",
+			"lessons": [
+				"e8-creative-writing",
+				"e8-roleplay"
+			],
+			"status": "implemented",
+			"evidence": "Pupils continue an invented scene from another point of view and simulate assigned roles in a conversation."
+		},
+		{
+			"id": "E8-31",
+			"lb": "3",
+			"competence": "erfassen wichtige Informationen zu Figuren, Handlungsverlauf und Schauplatz gut verständlicher, leicht erschließbarer, authentischer Filmsequenzen (ggf. unter Nutzung von Untertiteln) und nehmen erste filmische Gestaltungsmittel (z. B. Musik) in ihrer Wirkung bewusst wahr.",
+			"lessons": [
+				"e8-film"
+			],
+			"status": "supported",
+			"evidence": "The original storyboard locates place, character and action and compares imagined soundtracks. Observe authentic moving images and subtitles in class."
+		},
+		{
+			"id": "E8-32",
+			"lb": "3",
+			"competence": "gehen durch die Beschäftigung mit unterschiedlichen Texten zunehmend kritisch mit Medien um.",
+			"lessons": [
+				"e8-news",
+				"e8-hypertext"
+			],
+			"status": "implemented",
+			"evidence": "The fake news exercise checks source and scope, and the simulated web guide distinguishes a factual notice from a story."
+		},
+		{
+			"id": "E8-33",
+			"lb": "4",
+			"competence": "gestalten ihren Lernprozess zunehmend selbständig, indem sie angemessene Strategien zur Vernetzung, Strukturierung und Speicherung von Sprachmaterial (v. a. von Wortschatz und Grammatik auch anhand lehrwerkunabhängiger Materialien) anwenden und sich dabei weitgehend an ihrem individuellen Wissensstand und an für sie geeigneten Lernstrategien orientieren; sie nutzen ihr Wissen um ihre persönlichen Stärken, aber auch um ihre Schwächen und individuellen Fehlerquellen (z. B. mithilfe systematischer Fehlerprotokolle) und verbessern dadurch ihre Sprachkompetenz.",
+			"lessons": [
+				"e8-word-web"
+			],
+			"status": "implemented",
+			"evidence": "Pupils connect vocabulary to an interest and use a specific error and a later retrieval check to plan their language learning."
+		},
+		{
+			"id": "E8-34",
+			"lb": "4",
+			"competence": "wenden zur weitgehend selbständigen Texterschließung und ‑erstellung ein breiteres Spektrum an Strategien des Hör‑/Hörsehverstehens und des Leseverstehens (v. a. extensives und intensives Lesen) sowie der mündlichen und schriftlichen Sprachproduktion an; sie erschließen dabei ggf. unter Anleitung die Bedeutung unbekannter Wörter mithilfe von Kenntnissen der Wortbildung, des Deutschen und ggf. weiterer Erstsprachen sowie der zweiten und ggf. dritten Fremdsprache und des Kontextes.",
+			"lessons": [
+				"e8-podcast",
+				"e8-mystery",
+				"e8-context",
+				"e8-travel-blog"
+			],
+			"status": "implemented",
+			"evidence": "First/second passes, reading for plot and detail, word formation, context and structured drafting are modelled. Pupils then apply them to a new example."
+		},
+		{
+			"id": "E8-35",
+			"lb": "4",
+			"competence": "nutzen das Lehrwerk, ggf. vorhandene Zusatzmaterialien und andere geeignete Medien, auch in digitaler Form (v. a. zweisprachiges Wörterbuch, Grammatik, Lernplattformen), zum weitgehend selbständigen Nachschlagen und Lernen sowie zur Erstellung und Überarbeitung von Texten; sie entnehmen analogen und digitalen Medien (z. B. Online-Wörterbücher, englischsprachige Internetseiten) weitgehend sicher und gezielt Informationen für eigene, überschaubare Recherchen, und überprüfen deren Quellen zunehmend kritisch, ggf. unter Anleitung.",
+			"lessons": [
+				"e8-context",
+				"e8-news",
+				"e8-word-web"
+			],
+			"status": "supported",
+			"evidence": "A mock dictionary and example sources teach sense choice, source comparison and revision. Learners do fresh external research themselves."
+		},
+		{
+			"id": "E8-36",
+			"lb": "5",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e8-london-talk",
+				"e8-written-mediation",
+				"e8-exchange"
+			],
+			"status": "supported",
+			"evidence": "Learners prepare a London tour, mediate practical information and rehearse a respectful exchange. Real encounters remain partner work."
+		},
+		{
+			"id": "E8-37",
+			"lb": "5",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e8-inuit-and-first-nations",
+				"e8-governments",
+				"e8-varieties-register"
+			],
+			"status": "implemented",
+			"evidence": "Learners check the speaker of a cultural account, compare public institutions and connect word choices to settings and audiences."
+		},
+		{
+			"id": "E8-38",
+			"lb": "5",
+			"competence": "London: Vielfalt einer Großstadt und heutige Rolle als wirtschaftliches und kulturelles Zentrum, v. a. Lebensverhältnisse, Stadtentwicklung, weitere Sehenswürdigkeiten und wichtige/interessante Persönlichkeiten, auch unter Berücksichtigung historischer Aspekte",
+			"lessons": [
+				"e8-london",
+				"e8-london-talk",
+				"e8-seacole"
+			],
+			"status": "implemented",
+			"evidence": "A Thames map compares civic, cultural and economic sites; the Docklands and Mary Seacole examples add urban change and a historical London connection."
+		},
+		{
+			"id": "E8-39",
+			"lb": "5",
+			"competence": "Einblicke in die politischen Systeme des UK und der USA (konstitutionelle Monarchie, Präsidialsystem)",
+			"lessons": [
+				"e8-governments"
+			],
+			"status": "implemented",
+			"evidence": "Three comparison panels distinguish head of state, government leadership and legislation in the UK and USA."
+		},
+		{
+			"id": "E8-40",
+			"lb": "5",
+			"competence": "Kanada: Einblicke in Geographie und Gesellschaft; Inuit/First People",
+			"lessons": [
+				"e8-canada",
+				"e8-inuit-and-first-nations",
+				"e8-podcast"
+			],
+			"status": "implemented",
+			"evidence": "The Canada map, Inuit Nunangat and First Nations/Métis distinctions connect geography to specific communities; the fictional podcast rehearses listening in a Canadian setting."
+		},
+		{
+			"id": "E8-41",
+			"lb": "5",
+			"competence": "Entstehung der USA: Boston Tea Party, Declaration of Independence",
+			"lessons": [
+				"e8-independence"
+			],
+			"status": "implemented",
+			"evidence": "The dated sequence distinguishes Boston's tea protest, the outbreak of fighting and the adoption of the Declaration in 1776."
+		},
+		{
+			"id": "E8-42",
+			"lb": "5",
+			"competence": "Besiedlung des Westens und Rolle der Native Americans",
+			"lessons": [
+				"e8-westward"
+			],
+			"status": "implemented",
+			"evidence": "The two routes and their accounts distinguish settlers' choices from forced removal and include Cherokee resistance."
+		},
+		{
+			"id": "E8-43",
+			"lb": "5",
+			"competence": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e8-news"
+			],
+			"status": "supported",
+			"evidence": "The fictional news case provides a procedure and model correction, then prompts learners to choose a current story and verify it with two sources."
+		},
+		{
+			"id": "E8-44",
+			"lb": "5",
+			"competence": "Sprachreflexion: Bewusstsein für verschiedene Möglichkeiten zur Verwirklichung von Sprechabsichten, für grundlegende Unterschiede zwischen formellem und informellem Sprachgebrauch und für verschiedene Register in Abhängigkeit von der Kommunikationssituation (auch Unterschied gesprochene – geschriebene Sprache); Bewusstsein für bildhaften Sprachgebrauch (Redewendungen, Redensarten, idiomatische Ausdrücke) im Deutschen und Englischen; Erkennen der Vielfältigkeit des Englischen durch die Beschäftigung mit verschiedenen Varietäten (Britische Inseln, USA, Kanada)",
+			"lessons": [
+				"e8-word-partners",
+				"e8-varieties-register",
+				"e8-roleplay",
+				"e8-formal-email"
+			],
+			"status": "implemented",
+			"evidence": "Idioms, vocabulary from the UK, USA and Canada, conversational strategies and audience-specific register appear in contrasting language choices."
+		}
+	]
+}
