@@ -1212,10 +1212,38 @@ dialog::backdrop {
 .map-alaska { top: 17%; left: 7%; }
 .map-canada { top: 31%; left: 42%; }
 .map-usa { top: 53%; left: 42%; }
-.map-florida { top: 67%; left: 63%; }
-.map-cuba { top: 77%; left: 76%; }
-.map-jamaica { top: 86%; left: 76%; }
-.map-sea { top: 91%; left: 24%; font-style: italic; }
+.map-pin {
+	position: absolute;
+	width: 0.72rem;
+	height: 1px;
+	background: currentColor;
+}
+.map-pin::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	width: 0.3rem;
+	height: 0.3rem;
+	transform: translate(-50%, -50%);
+	border-radius: 50%;
+	background: currentColor;
+}
+.map-pin .map-label {
+	top: 50%;
+	left: calc(100% + 0.18rem);
+	transform: translateY(-50%);
+}
+.map-florida { top: 71%; left: 59.5%; }
+.map-cuba { top: 79.5%; left: 68%; }
+.map-jamaica { top: 87.5%; left: 70.5%; }
+.map-sea {
+	bottom: 0.25rem;
+	left: 60%;
+	right: 2%;
+	text-align: center;
+	font-style: italic;
+}
 
 .map-legend { display: flex; flex-wrap: wrap; gap: 0.4rem 0.75rem; margin-top: 0.6rem; }
 .map-key {
@@ -1256,8 +1284,6 @@ dialog::backdrop {
 .storyboard p { margin: 0; }
 @media (max-width: 530px) {
 	.storyboard { grid-template-columns: minmax(0, 1fr); }
-	.map-jamaica, .map-cuba { left: 75%; }
-	.map-sea { left: 14%; }
 }
 
 .map-legend button[aria-pressed="true"] {

@@ -18,7 +18,7 @@ const mapPlaces = {
 function renderMap(): string {
 	return `<figure class="learning-map">
 		<figcaption>Nordamerika und Karibik · schematische Karte</figcaption>
-		<div class="map-surface" role="img" aria-label="Alaska liegt links im Nordwesten. Kanada liegt nördlich der zusammenhängenden USA. Florida ragt im Südosten ins Meer. Kuba und Jamaika liegen weiter südlich im Karibischen Meer.">
+		<div class="map-surface" role="img" aria-label="Alaska liegt links im Nordwesten. Kanada liegt nördlich der zusammenhängenden USA. Florida ragt im Südosten ins Meer. Südlich von Florida liegt Kuba. Jamaika liegt südlich von Kuba im Karibischen Meer.">
 			<div class="land-shape map-area alaska-shape" data-region="usa"></div>
 			<div class="land-shape map-area canada-shape" data-region="canada"></div>
 			<div class="land-shape map-area usa-shape" data-region="usa"></div>
@@ -29,9 +29,9 @@ function renderMap(): string {
 			<span class="map-label map-alaska" aria-hidden="true">Alaska (USA)</span>
 			<span class="map-label map-canada" aria-hidden="true">Kanada</span>
 			<span class="map-label map-usa" aria-hidden="true">USA</span>
-			<span class="map-label map-florida" aria-hidden="true">Florida</span>
-			<span class="map-label map-cuba" aria-hidden="true">Kuba</span>
-			<span class="map-label map-jamaica" aria-hidden="true">Jamaika</span>
+			<span class="map-pin map-florida" aria-hidden="true"><span class="map-label">Florida</span></span>
+			<span class="map-pin map-cuba" aria-hidden="true"><span class="map-label">Kuba</span></span>
+			<span class="map-pin map-jamaica" aria-hidden="true"><span class="map-label">Jamaika</span></span>
 			<span class="map-label map-sea" aria-hidden="true">Karibisches Meer</span>
 		</div>
 		<div class="map-legend" role="group" aria-label="Gebiete auf der Karte hervorheben">${Object.entries(mapPlaces).map(([key, place]) =>

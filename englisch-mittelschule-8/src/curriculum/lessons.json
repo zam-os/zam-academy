@@ -41,7 +41,8 @@
 				"answers": [
 					"at nine",
 					"at 9",
-					"at 9:00"
+					"at 9:00",
+					"at nine o'clock"
 				],
 				"feedback": "Der Bus kommt später an als der Arbeitsbeginn."
 			},
@@ -183,7 +184,8 @@
 				"answers": [
 					"at four",
 					"at 4",
-					"at 4:00"
+					"at 4:00",
+					"at four o'clock"
 				],
 				"feedback": "Ben nennt vier Uhr als späteste Grenze."
 			}
@@ -573,7 +575,10 @@
 			{
 				"prompt": "Which bus goes to Green Lake? (number …)",
 				"answers": [
-					"number six"
+					"number six",
+					"number 6",
+					"the number six",
+					"the number 6"
 				],
 				"feedback": "Achte auf die erste Antwort des Mitarbeiters."
 			},
@@ -842,7 +847,12 @@
 			{
 				"prompt": "When does the work end? (at …)",
 				"answers": [
-					"at noon"
+					"at noon",
+					"at midday",
+					"at twelve",
+					"at 12",
+					"at 12:00",
+					"at 12:00 p.m."
 				],
 				"feedback": "Das optionale Picknick liegt erst danach."
 			}
@@ -975,7 +985,10 @@
 			{
 				"prompt": "When does check-in start? (at …)",
 				"answers": [
-					"at three"
+					"at three",
+					"at 3",
+					"at 3:00",
+					"at three o'clock"
 				],
 				"feedback": "Einchecken und Gepäck abholen sind verschiedene Vorgänge."
 			}
@@ -1110,7 +1123,10 @@
 			{
 				"prompt": "When does camp close on Wednesday? (at …)",
 				"answers": [
-					"at one"
+					"at one",
+					"at 1",
+					"at 1:00",
+					"at one o'clock"
 				],
 				"feedback": "Das ist die Abweichung vom üblichen Zeitrahmen."
 			}
@@ -1231,7 +1247,8 @@
 			{
 				"prompt": "Which is the correct room? (room …)",
 				"answers": [
-					"room twenty"
+					"room twenty",
+					"room 20"
 				],
 				"feedback": "Zwölf war das zuerst gezeigte Zimmer."
 			},
@@ -2981,7 +2998,7 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "Korrigiere im Gespräch den Treffpunkt: Das Café ist falsch, der Flugsteig zählt. Sprich beide Sinnabschnitte und betone, was sich ändert.",
+				"prompt": "Dein Gegenüber erwartet dich am Café. Korrigiere den Treffpunkt am Bahnhof: Ihr trefft euch am Tor. Sprich in Sinnabschnitten und betone beide Orte.",
 				"model": "When you arrive | meet me by the GATE, not by the CAFÉ.",
 				"criteria": [
 					"Sprich in Sinnabschnitten.",
@@ -3705,7 +3722,8 @@
 			{
 				"prompt": "Which year is Tessa in? (Year …)",
 				"answers": [
-					"Year 8"
+					"Year 8",
+					"Year eight"
 				],
 				"feedback": "Das Feld Education nennt das Schuljahr."
 			},
@@ -3833,9 +3851,10 @@
 		},
 		"practice": [
 			{
-				"prompt": "How many tickets does Mel have? (one word)",
+				"prompt": "How many tickets does Mel have? (a word or a number)",
 				"answers": [
-					"two"
+					"two",
+					"2"
 				],
 				"feedback": "Die erste Bildbeschreibung nennt zwei Tickets."
 			},

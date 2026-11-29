@@ -105,6 +105,9 @@ describe("Grade 8 English curriculum and practice", () => {
 		expect(map).toContain('data-map-focus="canada"');
 		expect(map).toContain('data-map-focus="usa"');
 		expect(map).toContain('data-map-focus="jamaica"');
+		expect(map).toContain('class="map-pin map-florida" aria-hidden="true"><span class="map-label">Florida</span>');
+		expect(map).toContain('class="map-pin map-cuba" aria-hidden="true"><span class="map-label">Kuba</span>');
+		expect(map).toContain('class="map-pin map-jamaica" aria-hidden="true"><span class="map-label">Jamaika</span>');
 		expect(map).toContain("Karibisches Meer");
 		const timeline = renderWorkshop(byId("e8-duration"));
 		expect(timeline).toContain("time-focus");
@@ -113,6 +116,22 @@ describe("Grade 8 English curriculum and practice", () => {
 		expect(checkPractice(byId("e8-relative").practice, [" WHO. ", "that"])).toEqual([true, true]);
 		expect(checkPractice(byId("e8-word-order").practice, [" CHECK. ", "didn’t"])).toEqual([true, true]);
 		expect(checkPractice(byId("e8-word-order").practice, ["checked", "did not"])).toEqual([false, true]);
+	});
+
+	it.each([
+		{ id: "e8-interview", index: 0, equivalent: ["at 9", "at 9:00"], wrong: "at 9:10" },
+		{ id: "e8-plans-audio", index: 1, equivalent: ["at 4", "at 4:00"], wrong: "at 2:30" },
+		{ id: "e8-talk", index: 0, equivalent: ["number 6", "the number six", "the number 6"], wrong: "number 16" },
+		{ id: "e8-notes", index: 1, equivalent: ["at midday", "at 12:00 p.m."], wrong: "at 12:00 a.m." },
+		{ id: "e8-mediation", index: 1, equivalent: ["at 3", "at 3:00"], wrong: "at 2" },
+		{ id: "e8-job-mediation", index: 1, equivalent: ["at 1", "at 1:00"], wrong: "at 3" },
+		{ id: "e8-complaint", index: 0, equivalent: ["room 20"], wrong: "room 12" },
+		{ id: "e8-cv", index: 0, equivalent: ["Year eight"], wrong: "Year 7" },
+		{ id: "e8-comic", index: 0, equivalent: ["2"], wrong: "3" },
+	])("accepts equivalent number forms in $id", ({ id, index, equivalent, wrong }) => {
+		const prompt = byId(id).practice[index];
+		for (const answer of equivalent) expect(checkPractice([prompt], [answer])).toEqual([true]);
+		expect(checkPractice([prompt], [wrong])).toEqual([false]);
 	});
 
 	it("requires all three self-checks on a substantive answer", () => {
@@ -142,8 +161,12 @@ describe("Academy cell contract", () => {
 			});
 			const bindings = new Set(coverage.rows.filter((row) => row.lessons.includes(atom.slug))
 				.map((row) => `${row.track}:lb${row.lb}`));
-			expect(new Set(atom.curricula.filter((entry) => entry.provider === "lehrplanplus-bayern")
-				.map((entry) => `${entry.track}:${entry.topic_code}`))).toEqual(bindings);
+			const gradeBindings = atom.curricula.filter((entry) => entry.provider === "lehrplanplus-bayern");
+			expect(new Set(gradeBindings.map((entry) => `${entry.track}:${entry.topic_code}`))).toEqual(bindings);
+			for (const entry of gradeBindings) {
+				expect(entry.grade).toBe(8);
+				expect(entry.exam_relevant).toBe(false);
+			}
 			for (const card of atom.practice_items) {
 				expect(card.source_link).toBe(url);
 				expect(card.question).not.toMatch(/[<>]/);
