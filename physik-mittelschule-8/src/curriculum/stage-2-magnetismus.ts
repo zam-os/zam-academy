@@ -553,7 +553,8 @@ export const STAGE_MAGNETISMUS = makeStage(
 						}
 						const old = rng.pick([4, 6, 8]);
 						const kN = rng.pick([2, 3]);
-						const kI = rng.pick([0.5, 2]);
+						// The model holds at most 40 clips, so doubling the current must stay below that.
+						const kI = old * kN * 2 <= 40 ? rng.pick([0.5, 2]) : 0.5;
 						const result = old * kN * kI;
 						return numberTask(level, {
 							prompt: `Ein Elektromagnet hält im Modell ${old} Büroklammern. Du machst die Windungszahl ${kN === 2 ? "doppelt" : "dreimal"} so groß und ${kI === 2 ? "verdoppelst" : "halbierst"} die Stromstärke. Im Modell ist die Stärke proportional zu N und zu I. Wie viele Klammern hält er dann?`,

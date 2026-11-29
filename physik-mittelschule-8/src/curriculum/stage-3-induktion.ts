@@ -247,6 +247,7 @@ export const STAGE_INDUKTION = makeStage(
 								unit: "mV",
 								digits: 0,
 								steps: ["Setze die Werte ins Modell ein.", `${turns} · ${speed} · ${b} : 100`, `<strong>${fmt(u, 0)} mV</strong>`],
+								slips: [{ value: turns * speed * b, hint: "Teile das Produkt noch durch 100." }],
 							});
 						}
 						const u0 = rng.pick([4, 6, 8, 10]);
@@ -376,7 +377,7 @@ export const STAGE_INDUKTION = makeStage(
 			text: [
 				"Am Oszilloskop siehst du eine Wechselspannung als Wellenlinie. Die <strong>Amplitude</strong> û ist der größte Wert der Spannung, gemessen von der Nulllinie aus. Die <strong>Periode</strong> oder <strong>Periodendauer</strong> T ist die Zeit für eine vollständige Schwingung.",
 				"Periode und Frequenz hängen zusammen: Je kürzer die Periode, desto größer die Frequenz. Es gilt f = 1 : T und T = 1 : f. Bei der Netzfrequenz von 50 Hz dauert eine Periode 1 : 50 s = 0,02 s = 20 ms.",
-				"Die 230 V der Steckdose sind ein Mittelwert für die Wirkung der Spannung. Die Amplitude der Netzspannung ist größer, etwa 325 V.",
+				"Die 230 V der Steckdose sind der Effektivwert: Eine Gleichspannung von 230 V hätte in einer Lampe dieselbe Wirkung. Die Amplitude der Netzspannung ist größer, etwa 325 V.",
 			],
 			example:
 				"Auf dem Bildschirm entspricht ein Kästchen 10 ms. Eine Schwingung ist 4 Kästchen lang, also T = 40 ms = 0,04 s. Dann ist f = 1 : 0,04 s = 25 Hz. Der höchste Punkt liegt 2 Kästchen über der Nulllinie; bei 5 V pro Kästchen ist die Amplitude 10 V.",
@@ -444,6 +445,10 @@ export const STAGE_INDUKTION = makeStage(
 							unit: "Hz",
 							digits: 1,
 							steps: [`T = ${boxes} · ${ms} ms = ${boxes * ms} ms = ${fmt((boxes * ms) / 1000, 3)} s`, `f = 1 : ${fmt((boxes * ms) / 1000, 3)} s`, `<strong>${fmt(f, 1)} Hz</strong>`],
+							slips: [
+								{ value: boxes * ms, hint: "Das ist die Periodendauer T in ms. Die Frequenz ist f = 1 : T." },
+								{ value: 1 / (boxes * ms), hint: "Rechne T zuerst in Sekunden um." },
+							],
 						});
 					},
 				},
@@ -457,7 +462,7 @@ export const STAGE_INDUKTION = makeStage(
 					],
 					[
 						{ q: "Zwei Wellenlinien haben gleiche Perioden, aber eine ist doppelt so hoch. Was unterscheidet die Spannungen?", right: "Nur die Amplitude", wrong: ["Nur die Frequenz", "Amplitude und Frequenz"], why: "Gleiche Periode heißt gleiche Frequenz." },
-						{ q: "Warum ist die Amplitude der Netzspannung größer als 230 V?", right: "230 V ist ein Mittelwert für die Wirkung, die Spannung erreicht kurz höhere Werte.", wrong: ["Weil das Messgerät falsch misst.", "Weil die Frequenz 230 Hz beträgt."], why: "Die Amplitude beträgt etwa 325 V." },
+						{ q: "Warum ist die Amplitude der Netzspannung größer als 230 V?", right: "230 V ist der Effektivwert; die Spannung erreicht kurz höhere Werte bis etwa 325 V.", wrong: ["Weil das Messgerät falsch misst.", "Weil die Frequenz 230 Hz beträgt."], why: "Die Amplitude beträgt etwa 325 V." },
 						{ q: "Bei einem Generator dreht sich der Magnet schneller. Was zeigt das Oszilloskop?", right: "Kürzere Perioden und eine größere Amplitude", wrong: ["Längere Perioden und eine kleinere Amplitude", "Eine waagrechte Linie"], why: "Schnellere Änderung: höhere Frequenz und größere Induktionsspannung." },
 					],
 				),
@@ -538,7 +543,7 @@ export const STAGE_INDUKTION = makeStage(
 					],
 					[
 						{ q: "In einem Wasserkraftwerk und in einem Windrad steckt jeweils ein Generator. Was ist anders?", right: "Was die Turbine antreibt: Wasser oder Wind", wrong: ["Das Prinzip der Induktion", "Dass einer Gleichspannung liefert"], why: "Der Generator arbeitet in beiden gleich." },
-						{ q: "Warum müssen sich alle Generatoren im Netz gleich schnell drehen?", right: "Damit alle Wechselspannung mit derselben Frequenz von 50 Hz liefern.", wrong: ["Damit sie gleich laut sind.", "Weil sie sonst Gleichspannung liefern."], why: "Im Netz müssen alle Wechselspannungen im Takt schwingen." },
+						{ q: "Warum müssen alle Generatoren im Netz im gleichen Takt laufen?", right: "Damit alle Wechselspannung mit derselben Frequenz von 50 Hz liefern.", wrong: ["Damit sie gleich laut sind.", "Weil sie sonst Gleichspannung liefern."], why: "Im Netz müssen alle Wechselspannungen im Takt schwingen." },
 						{ q: "Ein Fahrraddynamo liefert bei Schrittgeschwindigkeit kaum Licht. Warum?", right: "Der Magnet dreht sich langsam, die Induktionsspannung ist klein.", wrong: ["Weil der Dynamo dann Gleichspannung liefert.", "Weil die Lampe nur bei Tag leuchtet."], why: "Langsame Änderung, kleine Spannung." },
 					],
 				),
@@ -647,8 +652,8 @@ export const STAGE_INDUKTION = makeStage(
 								hint: "U₂ = U₁ · N₂ : N₁",
 								answer: u2,
 								unit: "V",
-								digits: 1,
-								steps: ["Setze in U₂ = U₁ · N₂ : N₁ ein.", `${u1} V · ${n2} : ${n1}`, `<strong>${fmt(u2, 1)} V</strong>`],
+								digits: 2,
+								steps: ["Setze in U₂ = U₁ · N₂ : N₁ ein.", `${u1} V · ${n2} : ${n1}`, `<strong>${fmt(u2, 2)} V</strong>`],
 								slips: [{ value: (u1 * n1) / n2, hint: "Du hast N₁ und N₂ vertauscht. Es gilt U₂ = U₁ · N₂ : N₁." }],
 							});
 						}
@@ -777,8 +782,8 @@ export const STAGE_INDUKTION = makeStage(
 							hint: "",
 							answer: i2,
 							unit: "A",
-							digits: 0,
-							steps: [`Die Spannung sinkt um den Faktor 230 : ${fmt(u2, 1)} = ${fmt(230 / u2, 0)}.`, `Die Stromstärke steigt um denselben Faktor: ${fmt(i1, 1)} A · ${fmt(230 / u2, 0)}`, `<strong>${fmt(i2, 0)} A</strong>`],
+							digits: 1,
+							steps: [`Die Spannung sinkt um den Faktor 230 : ${fmt(u2, 1)} = ${fmt(230 / u2, 0)}.`, `Die Stromstärke steigt um denselben Faktor: ${fmt(i1, 1)} A · ${fmt(230 / u2, 0)}`, `<strong>${fmt(i2, 1)} A</strong>`],
 							slips: [{ value: (i1 * u2) / 230, hint: "Sinkt die Spannung, steigt die Stromstärke." }],
 						});
 					},

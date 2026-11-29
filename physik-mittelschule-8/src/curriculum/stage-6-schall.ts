@@ -172,7 +172,7 @@ export const STAGE_SCHALL = makeStage(
 						}
 						const s = rng.pick([680, 1020, 1360, 1700]);
 						return numberTask(level, {
-							prompt: `Ein Taucher ist ${fmt(s, 0)} m von einem Schiff entfernt. Wie viele Sekunden braucht der Schall des Motors im Wasser (1480 m/s) bis zu ihm? Wie lange würde er in Luft (340 m/s) brauchen? Gib die Zeit in Luft an.`,
+							prompt: `Ein Taucher ist ${fmt(s, 0)} m von einem Schiff entfernt. Im Wasser (1480 m/s) erreicht ihn der Motorenlärm nach weniger als einer Sekunde. Wie viele Sekunden bräuchte der Schall für dieselbe Strecke in Luft (340 m/s)?`,
 							given: [`Abstand: ${fmt(s, 0)} m`, "Luft: 340 m/s", "Wasser: 1480 m/s"],
 							hint: "",
 							answer: s / 340,

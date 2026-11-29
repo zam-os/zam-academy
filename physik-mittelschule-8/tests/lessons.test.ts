@@ -35,6 +35,17 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
 		const plain = lesson.explanationHtml.replace(/<[^>]+>/g, " ");
 		expect(withoutThousands(plain)).not.toMatch(noAsciiNumbers);
 		expect(lesson.lehrplan).toMatch(/^(R8 und M8|M8) · NT /);
+		const shown = [
+			lesson.quiz.question,
+			...lesson.quiz.options,
+			lesson.quiz.explanation,
+			...lesson.formulas.flatMap((f) => [f.name, f.html, f.quantities]),
+			lesson.lab.title,
+			lesson.lab.intro,
+			...lesson.lab.goals.map((g) => g.text),
+			...lesson.lab.params.map((p) => ("label" in p ? p.label : "")),
+		].join(" ").replace(/<[^>]+>/g, " ");
+		expect(withoutThousands(shown)).not.toMatch(noAsciiNumbers);
 		expect(lesson.celebrationMessage.length).toBeGreaterThan(20);
 	});
 
@@ -74,6 +85,9 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
 					if (field.kind === "number") {
 						expect(Number.isFinite(field.answer)).toBe(true);
 						expect(field.answer).toBeGreaterThan(0);
+						// The solution shows the answer at `digits`; that must not distort it (2,5 A shown as 3 A).
+						const rounded = Number(field.answer.toFixed(field.digits));
+						expect(Math.abs(rounded - field.answer)).toBeLessThanOrEqual(Math.abs(field.answer) * 0.01);
 						const shown = field.answer.toFixed(field.digits);
 						expect(checkTask(task, [shown.replace(".", ",")]).status).toBe("correct");
 						expect(checkTask(task, [shown]).status).toBe("correct");

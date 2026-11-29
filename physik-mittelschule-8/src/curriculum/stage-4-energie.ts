@@ -543,8 +543,8 @@ export const STAGE_ENERGIE = makeStage(
 								hint: "Kosten = kWh · Preis pro kWh",
 								answer: kwh * price,
 								unit: "ct",
-								digits: 0,
-								steps: ["Multipliziere Energie und Preis.", `${fmt(kwh, 1)} · ${price} ct`, `<strong>${fmt(kwh * price, 0)} ct</strong>`],
+								digits: 1,
+								steps: ["Multipliziere Energie und Preis.", `${fmt(kwh, 1)} · ${price} ct`, `<strong>${fmt(kwh * price, 1)} ct</strong>`],
 								slips: [{ value: price / kwh, hint: "Multipliziere die Energie mit dem Preis." }],
 							});
 						}
@@ -683,6 +683,7 @@ export const STAGE_ENERGIE = makeStage(
 								unit: "J",
 								digits: 0,
 								steps: ["Setze in E = U · I · t ein.", `${u} V · ${fmt(i, 1)} A · ${s} s`, `<strong>${fmt(u * i * s, 0)} J</strong>`],
+								slips: [{ value: u * i, hint: "Das ist die Leistung in W. Multipliziere noch mit der Zeit in Sekunden." }],
 							});
 						}
 						const kwh = rng.pick([0.1, 0.25, 0.5, 2]);

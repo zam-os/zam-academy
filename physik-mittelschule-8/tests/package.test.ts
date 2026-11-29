@@ -129,6 +129,7 @@ describe("ZAM cell", () => {
 		expect(publication).toEqual({ schema: 1, status: "ready", version: "0.0" });
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
 		expect(cell).not.toHaveProperty("retired_items");
+		expect(cell).not.toHaveProperty("replaces");
 		expect(cell.sources.map((source) => source.uri)).toEqual([coverage.curriculum.R, coverage.curriculum.M]);
 	});
 
@@ -272,6 +273,15 @@ describe("feedback", () => {
 		if (field.kind !== "number") throw new Error("expected a number task");
 		const slip = field.slips![0];
 		expect(wrongAnswerHint(task, checkTask(task, [fmt(slip.value, 3)]))).toBe(slip.hint);
+	});
+
+	it("never asks for more paper clips than the electromagnet model can hold", () => {
+		const generator = ALL_LESSONS.find((entry) => entry.id === "elektromagnet")!.exercises[1];
+		for (let seed = 1; seed <= 200; seed++) {
+			const field = generator.make(createRng(seed), 2).fields[0];
+			if (field.kind !== "number") throw new Error("expected a number task");
+			expect(field.answer).toBeLessThanOrEqual(40);
+		}
 	});
 
 	it("writes negative readouts with the real minus sign", () => {
