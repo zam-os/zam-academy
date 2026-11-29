@@ -176,7 +176,7 @@ describe("ZAM cell", () => {
     }
   });
 
-  it("accounts for every legacy item with a proposal and does not transfer or retire history", () => {
+  it("transfers only the two approved Grade 7 histories and accounts for all legacy items", () => {
     const old = new Map(
       [legacy7, legacy8].flatMap((tile) =>
         tile.atoms.flatMap((atom) =>
@@ -184,23 +184,32 @@ describe("ZAM cell", () => {
         ),
       ),
     );
-    expect(mapping.approved).toBeNull();
-    expect(mapping.status).toBe("proposal-only");
+    const approved = new Map([
+      ["01K4B7S0000000000000000J01", "b8-wahrnehmung-zapfen"],
+      ["01K4B7S0000000000000000J03", "b8-gehoer-knoechelchen"],
+    ]);
+    expect(mapping.approved).toBe("2026-11-29");
+    expect(mapping.status).toBe("approved");
+    expect(mapping.source).toContain("Codex chat for Academy PR #242");
     expect(new Set(mapping.rows.map((row) => row.de_by_id))).toEqual(new Set(old.keys()));
     expect(mapping.rows).toHaveLength(old.size);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(2);
     expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(6);
     for (const row of mapping.rows) {
       expect(row.de_by_cell).toBe(old.get(row.de_by_id));
-      if (row.category === "A") {
-        expect(row.action).toBe("propose-replace-after-approval");
-        expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
+      if (approved.has(row.de_by_id)) {
+        expect(row.category).toBe("A");
+        expect(row.action).toBe("replace");
+        expect(row.academy_slug).toBe(approved.get(row.de_by_id));
       } else {
+        expect(row.category).toBe("C");
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
     expect(cell).not.toHaveProperty("retired_items");
-    for (const item of items) expect(item).not.toHaveProperty("replaces");
+    expect(
+      items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug])),
+    ).toEqual([...approved]);
   });
 });

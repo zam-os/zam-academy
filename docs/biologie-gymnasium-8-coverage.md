@@ -47,19 +47,25 @@ diagrams, sample data and cases are authored learning materials. The course
 labels illustrative values, separates evidence from model assumptions and
 uses qualitative rather than clinical scales for health models.
 
-## Legacy card proposal
+## Legacy card migration
 
-The [proposal](../biologie-gymnasium-8/replaces-de-by.json) records the source
-commit and SHA-256 of each byte-exact fixture. The item-by-item check gives
-two A, zero B and six C rows.
+The mapping records the source commit and SHA-256 of each byte-exact fixture.
+On 29 November 2026, Thomas approved the two Grade 7 transfers in the Codex
+chat for Academy PR #242 with the words “Ich gebe die beiden vorgeschlagenen
+Kartenübernahmen zu Zapfen und Gehörknöchelchen frei.” The item-by-item review
+records two A, zero B and six C rows. [Approved mapping](../biologie-gymnasium-8/replaces-de-by.json)
 
-| Existing tile | Proposed treatment | Reason |
+| Existing tile | Treatment | Reason |
 | --- | --- | --- |
-| `de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett` | Two A candidates for later approval, two C keep-active | The foveal cones and ossicle order cards retrieve the same atomic knowledge in LB 2. The composite questions span more material. |
+| `de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett` | Two A transfers and two C keep-active | The foveal cones and ossicle order cards retrieve the same atomic knowledge in LB 2. The composite questions span more material. |
 | `de-by:gymnasium-8-biologie-verdauung-stoffwechsel-blutkreislauf-herz` | Four C keep-active | The digestion, circulation and immunity prompts fit the current Grade 10 curriculum. Their histories stay with the original cards. |
 
-The Academy cell introduces 27 atoms with 81 new practice items. Transfer
-approval is pending and the cell declares no replacements or retirements.
-Thomas can decide whether the two Grade 7 A candidates should move after
-this course is available. The Grade 8 bindings set `exam_relevant: false`
-because this is a year course.
+Cell version 2026.11.2 declares the two replacements on the existing Academy
+item IDs. The migration check installs the official snapshots with real
+review events and compares the full card and review rows before and after
+installation. It also checks a repeated install, histories belonging to a
+different learner and rollback when the same learner holds both cards.
+[Migration check](../biologie-gymnasium-8/scripts/validate-migration.mjs)
+
+The Academy cell introduces 27 atoms with 81 practice items. The Grade 8
+bindings set `exam_relevant: false` because this is a year course.

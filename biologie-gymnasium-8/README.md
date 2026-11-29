@@ -24,7 +24,7 @@ The information marker beside the answer field points to this action.
 The [coverage matrix](coverage.json) maps all 33 curriculum expectations to
 lessons and names what needs classroom or field practice. The
 [curriculum and legacy review](../docs/biologie-gymnasium-8-coverage.md)
-records source checks and the proposed treatment of existing ZAM cards.
+records source checks and the approved transfer of two Grade 7 card histories.
 
 ## Run and verify
 

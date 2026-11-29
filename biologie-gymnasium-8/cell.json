@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:biologie-gymnasium-8",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "title": "Biologie 8 Gymnasium (ZAM Academy)",
   "description": "Biologie 8 Gymnasium nach LehrplanPLUS Bayern: Erkenntnisgewinnung, Sinne, Nerven und Hormone, Fortpflanzung und Individualentwicklung, Verhalten, Suchtprävention und Ökosysteme unter menschlichem Einfluss.",
   "publisher": "ZAM Academy",
@@ -686,6 +686,9 @@
           "question": "Welche Sinneszellen vermitteln scharfes Farbsehen bei Tageslicht und sitzen besonders dicht in der Fovea?",
           "concept": "Die Zapfen.",
           "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-wahrnehmung",
+          "replaces": [
+            "01K4B7S0000000000000000J01"
+          ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
@@ -769,6 +772,9 @@
           "question": "In welcher Reihenfolge übertragen die Gehörknöchelchen Schwingungen vom Trommelfell zum ovalen Fenster?",
           "concept": "Hammer → Amboss → Steigbügel.",
           "source_link": "https://academy.zam-os.org/biologie-gymnasium-8/#lesson=b8-gehoer",
+          "replaces": [
+            "01K4B7S0000000000000000J03"
+          ],
           "fast_check": {
             "type": "binary_choice",
             "options": [

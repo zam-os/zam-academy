@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-11-29",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
-  "source": null,
-  "neighbouring_grade_review": "The current NT7 plan has physics and computer science. Two atomic questions from the legacy Grade 7 hearing and sight cell match B8 LB 2. Grade 6 sensory adaptations, Grade 9 genetics and evolution, Grade 10 material transformations, and upper-secondary neurobiology have distinct targets. Thomas decides whether to move these two Grade 7 histories.",
+  "source": "Thomas approved both transfers in the Codex chat for Academy PR #242 on 2026-11-29 with the words “Ich gebe die beiden vorgeschlagenen Kartenübernahmen zu Zapfen und Gehörknöchelchen frei.”",
+  "neighbouring_grade_review": "The current NT7 plan has physics and computer science. Two atomic questions from the legacy Grade 7 hearing and sight cell match B8 LB 2. Grade 6 sensory adaptations, Grade 9 genetics and evolution, Grade 10 material transformations, and upper-secondary neurobiology have distinct targets. Thomas approved both Grade 7 matches.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett-kvt.json",
@@ -27,7 +27,7 @@
       "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
       "de_by_id": "01K4B7S0000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "b8-wahrnehmung-zapfen",
       "reason": "Same retrieval: which retinal receptors serve sharp colour vision and are concentrated in the fovea."
     },
@@ -43,7 +43,7 @@
       "de_by_cell": "de-by:gymnasium-7-biologie-sinnesorgane-auge-ohr-nervensystem-skelett",
       "de_by_id": "01K4B7S0000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "b8-gehoer-knoechelchen",
       "reason": "Same retrieval: the order hammer, anvil, stirrup from the eardrum to the oval window."
     },
