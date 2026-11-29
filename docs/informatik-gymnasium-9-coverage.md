@@ -34,21 +34,23 @@ Geprüft wurden alle `de-by`-Zellen zu Informatik am Gymnasium in zam-os/zam, Co
 | `de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung` | `ba9b3dcbc89987759ccb0aa8b80d3b4842acdc841245f1acfc5185436461c61c` |
 | `de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen` | `7ca7d6c5f1c82d816fbfd6f6e4e1eb1be81e79a1dfccdfe46fac601336ed8443` |
 
-Die Grade-8-Zelle verweist auf einen Fachlehrplan `gymnasium/8/informatik`, den es nicht gibt. Ihre Themen (Tabellenschema, Primärschlüssel, SQL-Abfragen) stehen heute in Informatik 9 LB 2. Deshalb steht sie im Vorschlag. **Frage an Thomas:** Soll diese Zelle von diesem Paket abgebildet werden?
+Die Grade-8-Zelle verweist auf einen Fachlehrplan `gymnasium/8/informatik`, den es nicht gibt. Ihre Themen (Tabellenschema, Primärschlüssel, SQL-Abfragen) stehen heute in Informatik 9 LB 2. Deshalb bildet dieses Paket sie ab; die Freigabe unten schließt das ein.
 
 `de-by:gymnasium-7-informatik-objektorientierung-hypertext-datenstrukturen` ist bereits in `nt-gymnasium-7` abgebildet. `de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume` bleibt einem späteren Paket Informatik 10 vorbehalten. Kein anderes Paket bildet die beiden Zellen oben ab.
 
-### Vorschlag (`proposal-only`, nicht freigegeben)
+### Freigegebene Zuordnung
+
+Thomas hat den Vorschlag am 2026-11-29 im Claude-Code-Desktop-Chat unverändert freigegeben (Antwort „Freigeben“ auf die Frage nach dem Mapping mit 2 A, 0 B, 6 C). Die Freigabe umfasst die Grade-8-Zelle und G8 `J01` als Kategorie A.
 
 | Alte Karte | Kategorie | Nachfolger | Begründung |
 | --- | --- | --- | --- |
-| G8 `J01` Primärschlüssel eindeutig und nie NULL | A | `inf9-datenmodell-primaerschluessel` | gleicher Abruf (Eindeutigkeit); NULL ist kein Inhalt von Informatik 9 |
+| G8 `J01` Primärschlüssel eindeutig und nie NULL | A, replace | `inf9-datenmodell-primaerschluessel` | gleicher Abruf (Eindeutigkeit); NULL ist kein Inhalt von Informatik 9 |
 | G8 `J02` relationales Modell mit Fremdschlüsseln, 1:n | C, keep-active | – | Fremdschlüssel und Beziehungen gehören zu Informatik 10 |
-| G8 `J03` WHERE filtert Zeilen | A | `inf9-sql-abfrage-where` | gleicher Abruf |
+| G8 `J03` WHERE filtert Zeilen | A, replace | `inf9-sql-abfrage-where` | gleicher Abruf |
 | G8 `J04` ORDER BY, JOIN, Aggregate | C, keep-active | – | nicht Teil von Informatik 9 |
 | G9 `J01` Datenkapselung | C, keep-active | – | Datenkapselung steht in Informatik 10 |
 | G9 `J02` Säulen der OOP mit Kapselung und Polymorphie | C, keep-active | – | Verbund, geht über Informatik 9 hinaus |
 | G9 `J03` binäre Suche braucht Sortierung | C, keep-active | – | nicht in Informatik 9 und 10 |
 | G9 `J04` Suchen, Bubblesort, Laufzeit | C, keep-active | – | nicht in Informatik 9 |
 
-Zusammenfassung: 2 A, 0 B, 6 C. `cell.json` deklariert kein `replaces` und keine `retired_items`; die Tests in `tests/cell.test.ts` prüfen, dass jede alte ID genau eine Zeile hat und jeder vorgeschlagene Nachfolger genau einmal in der Zelle steht.
+Zusammenfassung: 2 A, 0 B, 6 C. Die beiden Nachfolger in `cell.json` deklarieren `replaces`, `retired_items` gibt es nicht. `tests/cell.test.ts` prüft, dass jede alte ID genau eine Zeile hat und jeder Nachfolger genau einmal in der Zelle steht. `scripts/validate-migration.mjs` (auch in CI) installiert beide Altzellen und die neue Zelle mit zam-core: Die zwei A-Historien wandern unverändert, die sechs C-Karten bleiben aktiv, wiederholte Installationen ändern nichts, und Karten auf alter und neuer ID zugleich verhindern eine automatische Zusammenführung.

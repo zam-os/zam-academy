@@ -33,7 +33,7 @@ Acht Kompetenzerwartungen stehen in [`coverage.json`](coverage.json) als `"statu
 
 ## Bestehende ZAM-Karten (`replaces-de-by.json`)
 
-[`replaces-de-by.json`](replaces-de-by.json) ist ein Vorschlag (`"status": "proposal-only"`, `"approved": null`) für die acht Karten von `de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung` und `de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen`: 2 × A (Primärschlüssel, WHERE), 0 × B, 6 × C `keep-active`. [`cell.json`](cell.json) enthält kein `replaces` und keine `retired_items`, bis Thomas die Zuordnung freigibt. Details in [`docs/informatik-gymnasium-9-coverage.md`](../docs/informatik-gymnasium-9-coverage.md).
+[`replaces-de-by.json`](replaces-de-by.json) enthält die von Thomas am 2026-11-29 freigegebene Zuordnung (`"status": "approved"`) für die acht Karten von `de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung` und `de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen`: 2 × A (Primärschlüssel, WHERE), 0 × B, 6 × C `keep-active`. Die beiden Nachfolger in [`cell.json`](cell.json) tragen `replaces`, `retired_items` gibt es nicht. `scripts/validate-migration.mjs` prüft die Übernahme mit zam-core. Details in [`docs/informatik-gymnasium-9-coverage.md`](../docs/informatik-gymnasium-9-coverage.md).
 
 ## Entwicklung und Prüfung
 
@@ -46,4 +46,5 @@ npm run build
 npm run package:zip
 node scripts/verify-release.mjs
 node scripts/check-curriculum.mjs
+ZAM_CORE=file:///<pfad-zu-zam-core>/dist/index.js node scripts/validate-migration.mjs
 ```

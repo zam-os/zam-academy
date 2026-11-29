@@ -626,6 +626,9 @@
           "question": "Welche Eigenschaft muss der Primärschlüssel einer Tabelle immer erfüllen?",
           "concept": "Sein Wert ist in jedem Datensatz eindeutig",
           "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-datenmodell",
+          "replaces": [
+            "01K8G8G0000000000000000J01"
+          ],
           "fast_check": {
             "type": "binary_choice",
             "options": [
@@ -741,6 +744,9 @@
           "question": "Mit welcher SQL-Klausel wählst du die Zeilen aus, die eine Bedingung erfüllen, z. B. Ort = 'Au'?",
           "concept": "WHERE",
           "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-sql-abfrage",
+          "replaces": [
+            "01K8G8G0000000000000000J03"
+          ],
           "fast_check": {
             "type": "binary_choice",
             "options": [

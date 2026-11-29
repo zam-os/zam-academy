@@ -470,6 +470,8 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node nt-mittelschule-6/scripts/validate-cell.mjs
       - name: Check the approved Informatik 6 Gymnasium history migration
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-gymnasium-6/scripts/validate-migration.mjs
+      - name: Check the approved Informatik 9 Gymnasium history migration
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-gymnasium-9/scripts/validate-migration.mjs
       - name: Check the approved Geschichte 6 Gymnasium history migration
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-gymnasium-6/scripts/validate-migration.mjs
       - name: Verify approved geschichte-gymnasium-7 history migration

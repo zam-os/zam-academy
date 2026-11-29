@@ -113,11 +113,11 @@ describe("ZAM cell zam-academy:informatik-gymnasium-9", () => {
     }
   });
 
-  it("keeps the mapping a proposal: every old item once, successors exist, no replaces and no retired_items", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("ships the mapping Thomas approved on 2026-11-29: replaces on the two A successors only, no retired_items", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-11-29");
     expect("retired_items" in cell).toBe(false);
-    expect(items.filter((item) => item.replaces !== undefined)).toHaveLength(0);
+    expect(items.filter((item) => item.replaces !== undefined)).toHaveLength(2);
 
     type LegacyTile = { tile_id: string; atoms: Array<{ practice_items: Array<{ id: string }> }> };
     const legacy = [legacy8, legacy9] as unknown as LegacyTile[];
@@ -135,8 +135,9 @@ describe("ZAM cell zam-academy:informatik-gymnasium-9", () => {
         expect(row.academy_slug).toBeNull();
         expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
       } else {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(slugs.filter((slug) => slug === row.academy_slug), row.de_by_id).toHaveLength(1);
+        expect(items.find((item) => item.slug === row.academy_slug)?.replaces, row.de_by_id).toEqual([row.de_by_id]);
       }
     }
     const count = (category: string) => mapping.rows.filter((r) => r.category === category).length;
