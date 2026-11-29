@@ -1,0 +1,76 @@
+{
+	"stages": [
+		{
+			"id": "communication",
+			"title": "Kommunikation",
+			"subtitle": "Hörtexte, Reisegespräche und Ferienjobs",
+			"icon": "🎧",
+			"hue": 201
+		},
+		{
+			"id": "language",
+			"title": "Sprachwerkstatt",
+			"subtitle": "Satzbau, Grammatik und Aussprache",
+			"icon": "🧩",
+			"hue": 266
+		},
+		{
+			"id": "culture",
+			"title": "Landeskunde",
+			"subtitle": "Nordamerika, Karibik und Reisen",
+			"icon": "🧭",
+			"hue": 153
+		},
+		{
+			"id": "media",
+			"title": "Texte und Medien",
+			"subtitle": "Bewerbungen, Jugendmagazin und Bildergeschichte",
+			"icon": "🎬",
+			"hue": 24
+		},
+		{
+			"id": "methods",
+			"title": "Lernmethoden",
+			"subtitle": "Nachschlagen, Wörter vernetzen und gezielt zuhören",
+			"icon": "🔎",
+			"hue": 325
+		}
+	],
+	"sources": [
+		{
+			"id": "r8",
+			"label": "LehrplanPLUS · Englisch R8",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/regelklasse"
+		},
+		{
+			"id": "m8",
+			"label": "LehrplanPLUS · Englisch M8",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/mittlere-reife-klasse"
+		},
+		{
+			"id": "canada",
+			"label": "Government of Canada · Who We Are",
+			"url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/who-are-canadians.html"
+		},
+		{
+			"id": "jamaica",
+			"label": "Jamaica Tourist Board · Jamaican Patois",
+			"url": "https://www.visitjamaica.com/discover-jamaica/people-heritage/language/"
+		},
+		{
+			"id": "denali",
+			"label": "National Park Service · Weather and Climate, Denali",
+			"url": "https://www.nps.gov/dena/learn/nature/climate.htm"
+		},
+		{
+			"id": "everglades",
+			"label": "National Park Service · Weather, Everglades",
+			"url": "https://www.nps.gov/ever/planyourvisit/weather.htm"
+		},
+		{
+			"id": "nyc",
+			"label": "City of New York · Language Access Hub",
+			"url": "https://www.nyc.gov/site/immigrants/language-needs/language-access-hub.page"
+		}
+	]
+}

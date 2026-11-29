@@ -1,0 +1,1468 @@
+{
+	"curriculum": {
+		"R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/regelklasse",
+		"M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/englisch/mittlere-reife-klasse"
+	},
+	"checked": "2026-11-29",
+	"optional_lessons": [],
+	"rows": [
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "verstehen einfache Äußerungen zu Themen aus der Alltagswelt Jugendlicher (z. B. Freizeitjobs), wenn deutlich gesprochen wird und teilweise unbekannter Wortschatz aus dem Zusammenhang erschließbar ist.",
+			"lessons": [
+				"e8-interview",
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "Clear practice scripts with interview and everyday planning language. Classroom recordings add natural speech."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erfassen, worum es in längeren verständlich artikulierten Hör- oder Hörsehtexten mit vertrauter Thematik geht, wenn der Text überwiegend einfach strukturiert ist und teilweise unbekannten Wortschatz enthält (z. B. Jobinterviews).",
+			"lessons": [
+				"e8-interview"
+			],
+			"status": "supported",
+			"evidence": "A sustained interview script supports gist listening. Authentic audiovisual material remains a classroom task."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "entnehmen themenbezogenen Hör- oder Hörsehtexten, die in britischer oder amerikanischer Standardsprache und auch in weit verbreiteten Sprachvarietäten vorgetragen werden, viele Einzelheiten (z. B. Zukunftspläne unterschiedlicher Sprecherinnen und Sprecher), auch wenn störende Neben- oder Hintergrundgeräusche (z. B. Räuspern oder Husten) das Verständnis teilweise erschweren.",
+			"lessons": [
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "A US English script supplies contrasting plans and times. Regional voices and background noise require other material."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erschließen nicht genannte Informationen, indem sie vorhandene Aussagen mit themenbezogenem Wissen verknüpfen, um einfache Schlussfolgerungen zu ziehen (z. B. Gründe eines Jugendlichen für seine Berufswahl).",
+			"lessons": [
+				"e8-interview"
+			],
+			"status": "supported",
+			"evidence": "Learners infer Lea's strengths from her actions in the script. Authentic spoken examples require further practice."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "lesen und verstehen längere, überwiegend einfach gegliederte und leicht verständliche persönliche und sachliche Texte (z. B. Leserbriefe und Beiträge aus Jugendzeitschriften) zu Themen aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitgestaltung und Berufsorientierung).",
+			"lessons": [
+				"e8-job-ad",
+				"e8-media-club"
+			],
+			"status": "implemented",
+			"evidence": "Compare job notices and a youth magazine article and respond to the latter in a reader's letter."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erfassen beim Lesen, worum es in längeren Lesetexten (z. B. Auszug aus der Jugendliteratur, Klappentext) geht, auch wenn der lineare Handlungsverlauf stellenweise unterbrochen wird und unbekannter Wortschatz nur aus dem Zusammenhang erschließbar ist.",
+			"lessons": [
+				"e8-story"
+			],
+			"status": "implemented",
+			"evidence": "Use flashback markers and context to follow a youth story."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "entnehmen viele Einzelheiten aus längeren Lesetexten zu weniger vertrauten Themen sowie konkrete Angaben aus anspruchsvolleren Alltagstexten mit häufig vorkommendem Wortschatz (z. B. Kurzbiografien, (Stellen-)Anzeigen, (Bedienungs-)Anleitungen).",
+			"lessons": [
+				"e8-job-ad",
+				"e8-passive",
+				"e8-camp-travel"
+			],
+			"status": "supported",
+			"evidence": "Scan ads, short biographical details and travel instructions. Longer unfamiliar text types need further reading."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erschließen fehlende Informationen, indem sie mehrere Textabschnitte miteinander verknüpfen und themenbezogenes Vorwissen nutzen, um anspruchsvollere Schlussfolgerungen zu ziehen (z. B. Handlungsabsichten).",
+			"lessons": [
+				"e8-story",
+				"e8-job-ad"
+			],
+			"status": "implemented",
+			"evidence": "Combine a sound and a notice to infer Ava's intention, and match an applicant to a job."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "verständigen sich in alltäglichen und beruflichen Begegnungs- sowie Dienstleistungssituationen (z. B. Anfragen) und beteiligen sich an Gesprächen, in denen es um einen einfachen Austausch alltäglicher und beruflicher konkreter Informationen und Gedanken geht (z. B. persönliche Zukunftspläne). Dabei formulieren sie längere Aussagen sowie Fragen und reagieren auf solche. Bei Bedarf erklären sie mithilfe einfacher Umschreibungen, was sie meinen, um das Gespräch aufrechtzuerhalten.",
+			"lessons": [
+				"e8-talk",
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "Practise clarification, paraphrase and plans in role-play. Spontaneous conversation needs a partner."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "berichten und erzählen von Tätigkeiten und Ereignissen aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitjobs) und beschreiben persönliche Erfahrungen. Dafür verwenden sie häufig gebrauchte, auch berufsspezifische, Redemittel und teils komplexe Strukturen.",
+			"lessons": [
+				"e8-pitch"
+			],
+			"status": "supported",
+			"evidence": "Tell a short work-related story from notes. Live fluency and feedback need an audience."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "geben eine einfache Präsentation zu einem vertrauten Thema (z. B. Traumberuf, Reiseziel) und begründen in knapper Form ihre Auswahl. Sie setzen Visualisierungstechniken ein (z. B. Skizzen, Schaubilder) und nutzen Stichpunkte als Gedächtnisstütze. Zur Vorbereitung erstellen sie eine einfache Gliederung, indem sie sich an Mustern orientieren. Sie verwenden gezielt verschiedene Quellen zur Informationsbeschaffung (z. B. Zeitschriften, Broschüren, ausgewählte Internetseiten).",
+			"lessons": [
+				"e8-pitch"
+			],
+			"status": "supported",
+			"evidence": "A visual outline and a research prompt prepare a short talk. Checking varied sources and assessing delivery happen outside the app."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "füllen Formulare, vor allem Lebenslauf-Formulare, mit berufsbezogenen Angaben aus (z. B. Schullaufbahn, Praktikum, sonstige Kenntnisse, Fertigkeiten), indem sie einzelne Wörter und isolierte Wendungen eintragen und mehrfach knappe Erklärungen formulieren.",
+			"lessons": [
+				"e8-cv"
+			],
+			"status": "implemented",
+			"evidence": "Place fictional education, experience and skills in CV fields and use an example to explain suitability."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "schreiben eine kurze Mitteilung, in der sie andere über wesentliche Aspekte eines geplanten Vorhabens informieren (z. B. Ziel, Ablauf und Beteiligte eines Projekts). Dazu verwenden sie überwiegend einfache Sätze (note-making). Sie halten stichpunktartig die wichtigsten Aussagen (z. B. Handlungsträger, ‑zeit, ‑ort) aus einem einfachen Lese-, Hör- oder Hörsehtext fest (note-taking), um ihr Textverständnis zu belegen.",
+			"lessons": [
+				"e8-notes",
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "Take notes from a notice and an audio script, and make notes for a message. Audiovisual note-taking requires classroom media."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "verfassen mithilfe inhaltlicher Vorgaben Texte zu vertrauten Themen. Dazu verändern sie Textbausteine aus Vorlagen, um in einer Reihe sprachlich und inhaltlich zusammenhängender Aussagen adressaten- und formgerechte persönliche und formale Schreiben (z. B. Brief, E‑Mail, Bewerbung) sowie Geschichten zu formulieren.",
+			"lessons": [
+				"e8-cv",
+				"e8-media-club",
+				"e8-comic"
+			],
+			"status": "supported",
+			"evidence": "Adapt a cover email, write a reader's letter and continue a story. An instructor can assess open writing."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "schreiben den produktiven themenbezogenen Wortschatz sowie sehr häufig vorkommende Wörter hinreichend orthographisch korrekt. Dazu schlagen sie bei Unsicherheit im Wörterbuch nach. Bei weniger geläufigem Wortschatz können gelegentlich Verstöße gegen die sprachliche Korrektheit auftreten, ohne dass die Kommunikation beeinträchtigt wird.",
+			"lessons": [
+				"e8-spelling",
+				"e8-dictionary"
+			],
+			"status": "supported",
+			"evidence": "Correct common job words using a dictionary strip. Broader independent spelling needs continued practice."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "übertragen adressatenbezogen überwiegend konkrete Informationen in englischer oder deutscher Sprache (z. B. Anfragen) in die jeweils andere Sprache, um Hilfestellung zu geben (z. B. an der Hotelrezeption). Beim Dolmetschen ins Englische greifen sie auf erworbenes Weltwissen zurück und setzen bei Bedarf auch einfache Kompensationsstrategien ein (z. B. Bitten um langsames Sprechen oder Wiederholung).",
+			"lessons": [
+				"e8-mediation",
+				"e8-talk"
+			],
+			"status": "supported",
+			"evidence": "Relay a hotel request and its conditions in both directions, and rehearse repair questions with a partner."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "fassen sinngemäß auch teils längere, jedoch überwiegend klar gegliederte englischsprachige Texte mit weitgehend bekanntem Sprachmaterial zu vertrauten dienstleistungs- und berufsspezifischen Themen auf Deutsch zusammen (z. B. die Beschreibung eines Ferienjobs).",
+			"lessons": [
+				"e8-job-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Summarise a camp job in German with the details relevant to two applicants."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verwenden den in vorausgegangenen Jahrgangsstufen erworbenen Wortschatz auch in neuen Zusammenhängen und nutzen einen erweiterten themenbezogenen Wortschatz an Wörtern und festen Wendungen, um Aussagen und Texte zu vertrauten Themen und einfachen konkreten Sachverhalten aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitjobs, persönliche Neigungen und Eignungen) zu formulieren:",
+			"lessons": [
+				"e8-job-words",
+				"e8-cv",
+				"e8-job-ad"
+			],
+			"status": "supported",
+			"evidence": "Use job and interview expressions in new contexts; broader grade-level vocabulary needs classroom practice."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Kontrast (z. B. people – persons)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish everyday people from persons on a formal notice."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere phrasal verbs (z. B. to apply for, to fill in)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Choose the whole expressions apply for and fill in."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Kollokationen (z. B. to take a seat, to do your hair)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Use take a seat and recognise do your hair in context."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Gerund: ing-Form nach bestimmten Ausdrücken (z. B. I look forward to ….)",
+			"lessons": [
+				"e8-gerund"
+			],
+			"status": "implemented",
+			"evidence": "Use the ing form in look forward to and after enjoy."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Konjunktionen (z. B. that )",
+			"lessons": [
+				"e8-gerund"
+			],
+			"status": "implemented",
+			"evidence": "Complete a that clause with its own subject and verb."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Ersatzformen der Modalverben: to be able to, to be allowed to",
+			"lessons": [
+				"e8-modals"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish ability from permission across present, past and future contexts."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Passivkonstruktionen (z. B. I was born ….)",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Recognise was born and understand made and tested in context."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verstehen weitere grundlegende grammatikalische Fachbegriffe (z. B. bei der Verwendung von Nachschlagewerken): going-to-future, reflexive pronoun, relative clauses, adverb of place/time/manner.",
+			"lessons": [
+				"e8-future",
+				"e8-reflexives",
+				"e8-relative",
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Recognise future, reflexive, relative clause and adverb labels through examples."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben und vergleichen mithilfe meist einfacher Strukturen sprachlich weitgehend präzise Anzahl, Menge und Art von Gegenständen, Lebewesen, Handlungen und Sachverhalten und setzen sie zueinander in Beziehung. Sie geben an, wie eine Tätigkeit ausgeführt wird:",
+			"lessons": [
+				"e8-comparison",
+				"e8-quantities",
+				"e8-reflexives",
+				"e8-relative"
+			],
+			"status": "implemented",
+			"evidence": "Describe and compare, specify amounts and identify people or things."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Adjektive: Vergleich mit as … as",
+			"lessons": [
+				"e8-comparison"
+			],
+			"status": "implemented",
+			"evidence": "Compare travel times with as … as and not as … as."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Adverbien",
+			"lessons": [
+				"e8-comparison",
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish adjective and adverb uses and identify manner, place and time."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Mengenbezeichnungen: (a) few, (a) little",
+			"lessons": [
+				"e8-quantities"
+			],
+			"status": "implemented",
+			"evidence": "Use few with countable plural nouns and little with uncountable quantities."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Reflexivpronomen",
+			"lessons": [
+				"e8-reflexives"
+			],
+			"status": "implemented",
+			"evidence": "Choose subject-matching reflexive pronouns in singular and plural."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Relativsätze (defining relative clauses) mit who, which, that",
+			"lessons": [
+				"e8-relative"
+			],
+			"status": "implemented",
+			"evidence": "Identify people and things with defining who, which and that clauses."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben hinreichend korrekt vergangene Handlungen, Ereignisse und Sachverhalte, die einen Bezug zur Gegenwart haben. Zusätzlich äußern sie sich zu solchen, die bevorstehen, beabsichtigt oder zeitlos sind:",
+			"lessons": [
+				"e8-future",
+				"e8-duration"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish a timetable from an intention and link a past start to a continuing situation."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple present (future meaning and timetable future)",
+			"lessons": [
+				"e8-future",
+				"e8-camp-travel"
+			],
+			"status": "implemented",
+			"evidence": "Read and formulate fixed schedule times in the simple present."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "going-to-future (+ expressing intention)",
+			"lessons": [
+				"e8-future",
+				"e8-plans-audio"
+			],
+			"status": "implemented",
+			"evidence": "Recognise and produce intentions with be going to plus the base form."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present perfect simple mit for, since (durativer Gebrauch)",
+			"lessons": [
+				"e8-duration"
+			],
+			"status": "implemented",
+			"evidence": "Contrast a duration with for and a starting point with since."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "formulieren in einfachen Aussagen und Fragen in bejahter und verneinter Form, wo, wann und wie etwas geschieht, und beantworten Fragen dazu überwiegend korrekt:",
+			"lessons": [
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Build, negate and ask about past statements with manner, place and time."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Wortstellungsregeln (SVO) mit Angaben des Ortes, der Zeit und der Art und Weise",
+			"lessons": [
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Order SVO and place the circumstances after the sentence core."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "erschließen einfache gängige passive Satzkonstruktionen aus dem Kontext, indem sie einfache Analogien zu bekannten lexikalischen Wendungen herstellen (z. B. I was born …. → He/She was born ….):",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Infer meaning from simple passives by tracking the subject and tense."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Passiv (rezeptiv)",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Explain what happens in product and biography examples in German."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "versprachlichen den bekannten themenbezogenen Wortschatz hinreichend korrekt und verwenden eine begrenzte Anzahl unterschiedlicher Intonationsmuster, auch in Sätzen mit mehreren Sprechtakten, die sie flüssig und in angemessenem Tempo sprechen (z. B. When ̮you ̮come ̮to ̮see ̮me | don't ̮forget | to ̮bring ̮your ̮laptop.).",
+			"lessons": [
+				"e8-sound"
+			],
+			"status": "supported",
+			"evidence": "Mark thought groups and rehearse contrastive stress. An instructor or partner gives pronunciation feedback."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "nutzen weitere Symbole der internationalen Lautschrift, um die Aussprache einfacher unbekannter Wörter zu erschließen.",
+			"lessons": [
+				"e8-sound",
+				"e8-dictionary"
+			],
+			"status": "implemented",
+			"evidence": "Use IPA symbols and stress marks as a guide to unfamiliar words."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verfügen über kulturelle und lebensraumbezogene Kenntnisse zu den USA, über grundlegendes Orientierungswissen zu Kanada und den Karibikstaaten sowie zu Aspekten der Alltags- und Berufswelt in diesen Ländern (z. B. Leben in ethnischer Vielfalt, Arbeitsbedingungen).",
+			"lessons": [
+				"e8-north-america",
+				"e8-regions",
+				"e8-city",
+				"e8-job-ad"
+			],
+			"status": "supported",
+			"evidence": "Locate the three areas and compare linguistic diversity and local environments. Fictional job notices illustrate work vocabulary and conditions; fuller regional comparisons need additional sources."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "vergleichen kulturelle Besonderheiten sowie gängige Konventionen und Normen der eigenen und fremden Kultur (z. B. Traditionen). Sie setzen sich aufgeschlossen und tolerant mit anderen Denk- und Verhaltensweisen auseinander.",
+			"lessons": [
+				"e8-city",
+				"e8-north-america"
+			],
+			"status": "supported",
+			"evidence": "Compare concrete traditions and language choices. Open discussion with other learners provides additional perspectives."
+		},
+		{
+			"track": "R",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verwenden situations- und adressatengerecht Sprach- und Verhaltensmuster (z. B. Wünsche äußern oder höfliche Ablehnung), um sich in alltäglichen, auch berufsbezogenen, Begegnungssituationen mit Englisch sprechenden Personen sprachlich und kulturell angemessen zu verhalten (z. B. Ein-/Auschecken an der Hotelrezeption).",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-mediation",
+				"e8-city"
+			],
+			"status": "supported",
+			"evidence": "Rehearse check-in, check-out, requests and polite refusal. Real-time interaction needs a partner."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "nutzen inhaltliche, sprachliche und einfache textsortenspezifische Merkmale (z. B. Personenkonstellation, formelhafte Wendungen, Textform), um damit längere einfache Texte auch mit weniger vertrauter Thematik zu erschließen. Dabei berücksichtigen sie auch weitere konstitutive Textelemente (z. B. Zeichnungen, Übersichten).",
+			"lessons": [
+				"e8-media-club",
+				"e8-comic",
+				"e8-job-ad"
+			],
+			"status": "implemented",
+			"evidence": "Use structure, a caption, an ad layout and an illustrated sequence to interpret texts."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "orientieren sich am Aufbau und Inhalt von Alltagstexten (z. B. Lebenslauf, Bewerbung, Vorstellungsgespräch), reflektieren über deren textsortenspezifische und adressatenbezogene Gestaltungsmittel (z. B. Gliederung, Inhaltsangaben, Textbausteine), um eigene mündliche und schriftliche Texte zu erstellen.",
+			"lessons": [
+				"e8-cv",
+				"e8-interview"
+			],
+			"status": "supported",
+			"evidence": "Work with a CV, cover email and interview structure. A partner or teacher can review original responses."
+		},
+		{
+			"track": "R",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "verändern einfache Texte (z. B. Comics, kurze Geschichten) inhaltlich und sprachlich, indem sie diese ergänzen und teilweise auch ausschmücken (z. B. weitere und ausführlichere Aussagen einer Figur) und entwickeln dabei Freude am kreativen Umgang mit Sprache.",
+			"lessons": [
+				"e8-comic",
+				"e8-story"
+			],
+			"status": "supported",
+			"evidence": "Add a panel and retell a scene from another character's point of view. Open creative work uses a checklist."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen zweisprachige Wörterbücher, um die Aussprache und Bedeutung unbekannter Wörter und Wendungen zu entnehmen. Sie überprüfen grammatikalische Strukturen anhand einfacher Lernhilfen (z. B. Grammatikübersichten im Lehrwerk). Sind im Wörterbuch mehrere Bedeutungen aufgelistet, so verwenden sie angegebene Beispiele, um die passende Bedeutung auszuwählen (z. B. fine → schön: a fine day; fein: fine sand; dünn: fine hair; gut: I'm fine.).",
+			"lessons": [
+				"e8-dictionary",
+				"e8-spelling"
+			],
+			"status": "implemented",
+			"evidence": "Match dictionary entries to sentence contexts and consult an example grammar note."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "strukturieren den Wortschatz nach Themenfeldern und auch nach Wortarten sowie nach Wortbildungsregeln (z. B. nach Präfixen und Suffixen), um sich Wörter und Wendungen einzuprägen und erfolgreich abzurufen. Dabei ergänzen sie selbständig vorhandene Themenfelder und fügen weitere hinzu (z. B. Freizeitjob + Tätigkeiten).",
+			"lessons": [
+				"e8-word-families",
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Organise job vocabulary by theme, word class and word family and extend it."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "gestalten ihren Lernprozess zunehmend eigenverantwortlich mit und wählen aus bekannten Lernmitteln und Strategien die für sie geeigneten aus, um Gelerntes zu wiederholen und Neues aufzunehmen (z. B. Formulieren konkreter Beispiele). Sie reflektieren teilweise selbständig über ihren Lernerfolg und dokumentieren diesen in Bezug auf einzelne Fertigkeitsbereiche (z. B. Hör-, Hörseh- oder Leseverstehen).",
+			"lessons": [
+				"e8-learning-log"
+			],
+			"status": "supported",
+			"evidence": "Use a sample learning log and choose a next step. Repeated independent tracking extends the activity."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen Lerntechniken und Lernstrategien (z. B. Wortbildungsregeln mit Präfixen und Suffixen, u. a. dis-, im-, un-, ‑able, ‑ance, ‑al, ‑ence, ‑ant, ‑ent, ‑er, ‑ment, ‑ion, ‑less, ‑ful) teilweise selbständig, um ihre Kenntnisse in der Fremdsprache auszubauen.",
+			"lessons": [
+				"e8-word-families"
+			],
+			"status": "supported",
+			"evidence": "Practise selected prefixes and suffixes with examples. The wider range is for continued study."
+		},
+		{
+			"track": "R",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "wenden Hör- und Lesetechniken an (z. B. globales, selektives, genaues Zuhören; überfliegendes, suchendes, genaues Lesen), um zu verstehen, worum es in längeren, überwiegend einfach gegliederten Hör-, Hörseh- und Lesetexten geht bzw. um daraus Einzelheiten zu entnehmen (z. B. Jobinterviews, Berichte über Zukunftspläne). Dazu achten sie auf den Kontext, greifen auf thematisches Vorwissen zurück und notieren hilfreiche Stichworte.",
+			"lessons": [
+				"e8-learning-log",
+				"e8-interview",
+				"e8-plans-audio",
+				"e8-job-ad",
+				"e8-story"
+			],
+			"status": "supported",
+			"evidence": "Rehearse listening and reading for gist, detail and inference using notes. Audio-visual material extends the practice."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "bewältigen Situationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 bis 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-talk",
+				"e8-job-ad",
+				"e8-cv",
+				"e8-media-club"
+			],
+			"status": "supported",
+			"evidence": "Use travel, job and youth media scenarios. Classroom extensions bring in further activities."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e8-north-america",
+				"e8-city",
+				"e8-regions"
+			],
+			"status": "supported",
+			"evidence": "Compare language use, places and communities. Classroom inquiry adds perspectives."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "USA, Kanada und die Karibikstaaten: Einblicke in die sprachliche und ethnische Vielfalt, Natur, Umwelt",
+			"lessons": [
+				"e8-north-america",
+				"e8-regions",
+				"e8-city"
+			],
+			"status": "supported",
+			"evidence": "Map Canada, the US and Jamaica, with example languages and environments. Additional Caribbean examples extend the region."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte des Alltagslebens: Leben in einer multikulturellen Großstadt (z. B. New York) Leben in zwei unterschiedlichen Regionen (z. B. Alaska – Florida) Dienstleistungen: Bahnhof, Flughafen, Campingplatz, Hotel, Reisebüro",
+			"lessons": [
+				"e8-city",
+				"e8-regions",
+				"e8-camp-travel",
+				"e8-talk",
+				"e8-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Explore multilingual NYC, compare Alaska and Florida and practise five travel service contexts."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte aus der Arbeits- und Berufswelt: Beruf: Tätigkeitsfeld, Voraussetzungen, Fähigkeiten und Interessen, Arbeitsbedingungen Freizeitjobangebote und ‑suche: Anfrage und Nachfrage Bewerbungsverfahren: tabellarischer Lebenslauf, Anschreiben",
+			"lessons": [
+				"e8-job-ad",
+				"e8-interview",
+				"e8-cv",
+				"e8-job-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Compare job tasks, requirements and times, and practise application and enquiry formats."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte der Freizeitgestaltung: Ferienlager, TV-Serien, Reisen mit privaten und öffentlichen Verkehrsmitteln, Medien und Medienverhalten Feiertage und Feste",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-media-club",
+				"e8-city"
+			],
+			"status": "implemented",
+			"evidence": "Plan camp travel, discuss a series and chat practices, and compare a celebration."
+		},
+		{
+			"track": "R",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "aktuelle Themen und weitere Interessensgebiete der Schülerinnen und Schüler",
+			"lessons": [
+				"e8-media-club",
+				"e8-learning-log"
+			],
+			"status": "supported",
+			"evidence": "Transfer media checks or a learning log to a current topic chosen by the class."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "verstehen teils komplexe Äußerungen zu Themen aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitjobs), wenn deutlich gesprochen wird und teilweise unbekannter Wortschatz oder einige komplexe Satzstrukturen aus dem Zusammenhang erschließbar sind.",
+			"lessons": [
+				"e8-interview",
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "Clear practice scripts with interview and everyday planning language. Classroom recordings add natural speech."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erfassen, worum es in längeren verständlich artikulierten Hör- oder Hörsehtexten mit vertrauter Thematik geht, auch wenn der lineare Handlungsverlauf mehrfach unterbrochen wird, der Textverlauf sich aber erahnen lässt (z. B. die inhaltliche Struktur eines Jobinterviews).",
+			"lessons": [
+				"e8-interview",
+				"e8-interview-clues"
+			],
+			"status": "supported",
+			"evidence": "Follow an interview and return to its main thread after an interruption. Natural audio and video extend the practice."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "entnehmen themenbezogenen Hör- oder Hörsehtexten, die in britischer oder amerikanischer Standardsprache und auch in weit verbreiteten Sprachvarietäten vorgetragen werden, die meisten Einzelheiten (z. B. Zukunftspläne oder Berufsbeschreibungen unterschiedlicher Sprecherinnen und Sprecher), auch wenn störende Neben- und Hintergrundgeräusche (z. B. Räuspern oder Husten und Motorenlärm) das Verständnis teilweise erschweren.",
+			"lessons": [
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "A US English script supplies contrasting plans and times. Regional voices and background noise require other material."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Hör- und Hörsehverstehen",
+			"competence": "erschließen nicht genannte Informationen, indem sie vorhandene Aussagen mit themenbezogenem oder sprachlichem Wissen verknüpfen, um einfache Schlussfolgerungen zu ziehen (z. B. Interessen oder Meinungen eines Jugendlichen).",
+			"lessons": [
+				"e8-interview",
+				"e8-interview-clues"
+			],
+			"status": "supported",
+			"evidence": "Connect spoken clues to a candidate’s interests and suitability. Authentic audio requires further practice."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "lesen und verstehen längere persönliche und sachliche Texte (z. B. Leserbriefe und Beiträge aus Jugendzeitschriften) zu Themen aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitgestaltung, Berufsorientierung).",
+			"lessons": [
+				"e8-job-ad",
+				"e8-media-club"
+			],
+			"status": "implemented",
+			"evidence": "Compare job notices and a youth magazine article and respond to the latter in a reader's letter."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erfassen beim Lesen, worum es in längeren Lesetexten (z. B. Auszug aus der Jugendliteratur, Klappentext) geht, auch wenn der lineare Handlungsverlauf mehrfach unterbrochen wird und unbekannter Wortschatz nur mithilfe des Wörterbuchs erschließbar ist.",
+			"lessons": [
+				"e8-story"
+			],
+			"status": "implemented",
+			"evidence": "Use flashback markers and context to follow a youth story."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "entnehmen die meisten Einzelheiten aus längeren Lesetexten zu weniger vertrauten Themen sowie aus anspruchsvollen Alltagstexten mit teilweise weniger geläufigem Wortschatz (z. B. Kurzbiografien, (Stellen-)Anzeigen, (Bedienungs-)Anleitungen).",
+			"lessons": [
+				"e8-job-ad",
+				"e8-passive",
+				"e8-camp-travel"
+			],
+			"status": "supported",
+			"evidence": "Scan ads, short biographical details and travel instructions. Longer unfamiliar text types need further reading."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Leseverstehen",
+			"competence": "erschließen fehlende Informationen, indem sie mehrere Textabschnitte miteinander verknüpfen und themenbezogenes Vorwissen sowie Sprachwissen nutzen, um anspruchsvollere Schlussfolgerungen zu ziehen (z. B. Handlungsabsichten und ‑konsequenzen).",
+			"lessons": [
+				"e8-story",
+				"e8-job-ad"
+			],
+			"status": "implemented",
+			"evidence": "Combine a sound and a notice to infer Ava's intention, and match an applicant to a job."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "verständigen sich in alltäglichen und beruflichen Begegnungs- sowie Dienstleistungssituationen (z. B. Anfragen) und beteiligen sich an Gesprächen, in denen es um den Austausch von konkreten alltäglichen und beruflichen Informationen sowie Gedanken geht (z. B. persönliche Zukunftspläne). Dabei formulieren sie längere Aussagen sowie Fragen und reagieren auf solche. Bei Bedarf erklären sie mithilfe einfacher Umschreibungen, was sie meinen, um das Gespräch aufrechtzuerhalten.",
+			"lessons": [
+				"e8-talk",
+				"e8-plans-audio",
+				"e8-complaint"
+			],
+			"status": "supported",
+			"evidence": "Rehearse clarification and use a role-play to work out disagreement. Spontaneous dialogue needs a partner."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "berichten und erzählen von Tätigkeiten und Ereignissen aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitjobs) und beschreiben ausführlich persönliche Erfahrungen. Dafür verwenden sie häufig gebrauchte, auch berufsspezifische, Redemittel und teils komplexe Strukturen.",
+			"lessons": [
+				"e8-pitch"
+			],
+			"status": "supported",
+			"evidence": "Tell a short work-related story from notes. Live fluency and feedback need an audience."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprechen",
+			"competence": "geben eine Präsentation zu einem vertrauten Thema (z. B. Traumberuf, Reiseziel) und begründen in knapper Form ihre Auswahl. Sie setzen Visualisierungstechniken ein (z. B. Skizzen, Schaubilder) und sprechen weitgehend frei. Zur Vorbereitung erstellen sie eine einfache Gliederung, indem sie sich an Mustern orientieren. Sie verwenden gezielt verschiedene Quellen zur Informationsbeschaffung (z. B. Zeitschriften, Broschüren, ausgewählte Internetseiten).",
+			"lessons": [
+				"e8-pitch"
+			],
+			"status": "supported",
+			"evidence": "A visual outline and a research prompt prepare a short talk. Checking varied sources and assessing delivery happen outside the app."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "füllen Formulare, vor allem Lebenslauf-Formulare, mit berufsbezogenen Angaben aus (z. B. Schullaufbahn, Praktikum, sonstige Kenntnisse, Fertigkeiten), indem sie einzelne Wörter und isolierte Wendungen eintragen und mehrfach knappe Erklärungen sowie einfache Begründungen formulieren.",
+			"lessons": [
+				"e8-cv"
+			],
+			"status": "implemented",
+			"evidence": "Place fictional education, experience and skills in CV fields and use an example to explain suitability."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "notieren Gedanken (note-making) zu erlebten oder geplanten Ereignissen und nutzen ihre Notizen beim Verfassen schriftlicher Texte (z. B. Brief). Sie halten stichpunktartig wichtige Aussagen (z. B. relevante Informationen in einem Reisebericht) aus einem Lese-, Hör- oder Hörsehtext fest (note-taking), um ihr Textverständnis zu belegen.",
+			"lessons": [
+				"e8-notes",
+				"e8-plans-audio"
+			],
+			"status": "supported",
+			"evidence": "Take notes from a notice and an audio script, and make notes for a message. Audiovisual note-taking requires classroom media."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "verfassen mithilfe inhaltlicher Vorgaben Texte zu vertrauten Themen. Dazu orientieren sie sich an Textbausteinen aus Vorlagen, um in einer Reihe sprachlich und inhaltlich zusammenhängender Aussagen adressaten- und formgerechte persönliche und formale Schreiben (z. B. Brief, E‑Mail, Bewerbung) sowie Geschichten zu formulieren.",
+			"lessons": [
+				"e8-cv",
+				"e8-media-club",
+				"e8-comic"
+			],
+			"status": "supported",
+			"evidence": "Adapt a cover email, write a reader's letter and continue a story. An instructor can assess open writing."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Schreiben",
+			"competence": "schreiben den produktiven themenbezogenen Wortschatz sowie häufig vorkommende Wörter hinreichend orthographisch korrekt. Dazu überprüfen sie ihre Schreibweise im Wörterbuch. Bei weniger geläufigem Wortschatz können gelegentlich Verstöße gegen die sprachliche Korrektheit auftauchen, ohne dass die Kommunikation dadurch beeinträchtigt wird.",
+			"lessons": [
+				"e8-spelling",
+				"e8-dictionary"
+			],
+			"status": "supported",
+			"evidence": "Correct common job words using a dictionary strip. Broader independent spelling needs continued practice."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "übertragen adressatenbezogen auch zunehmend komplexe Informationen in englischer oder deutscher Sprache (z. B. Anfragen) in die jeweils andere Sprache, um Hilfestellung zu geben (z. B. an der Hotelrezeption). Beim Dolmetschen ins Englische greifen sie auf thematisches Hintergrundwissen sowie Weltwissen zurück und setzen bei Bedarf auch einfache Kompensationsstrategien ein (z. B. Bitten um langsames Sprechen oder Wiederholung). Sie erhalten den Gesprächsfluss weitgehend selbständig aufrecht.",
+			"lessons": [
+				"e8-mediation",
+				"e8-talk",
+				"e8-complaint"
+			],
+			"status": "supported",
+			"evidence": "Relay requests in both directions and keep a dialogue going with repair questions and confirmation. A partner supplies spontaneous replies."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"section": "Sprachmittlung",
+			"competence": "fassen sinngemäß auch teils längere, jedoch überwiegend klar gegliederte englischsprachige Texte mit weitgehend bekanntem Sprachmaterial zu teilweise vertrauten dienstleistungs- und berufsspezifischen Themen auf Deutsch zusammen (z. B. die Beschreibung eines Tätigkeitsfeldes).",
+			"lessons": [
+				"e8-job-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Summarise a camp job in German with the details relevant to two applicants."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verwenden den in vorausgegangenen Jahrgangsstufen erworbenen Wortschatz auch in neuen Zusammenhängen und nutzen einen umfangreichen themenbezogenen Wortschatz an Wörtern und festen Wendungen, um Aussagen und Texte auch zu weniger vertrauten Themen und teils komplexen konkreten Sachverhalten aus der Alltags- und Berufswelt Jugendlicher (z. B. Freizeitjobs, persönliche Neigungen und Eignungen) zu formulieren:",
+			"lessons": [
+				"e8-job-words",
+				"e8-cv",
+				"e8-job-ad"
+			],
+			"status": "supported",
+			"evidence": "Use job and interview expressions in new contexts; broader grade-level vocabulary needs classroom practice."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Kontrast (z. B. people – persons)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish everyday people from persons on a formal notice."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere phrasal verbs (z. B. to apply for, to fill in)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Choose the whole expressions apply for and fill in."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Kollokationen (z. B. to take a seat, to do your hair)",
+			"lessons": [
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Use take a seat and recognise do your hair in context."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Gerund: ing-Form nach bestimmten Ausdrücken (z. B. I look forward to …., Instead of …)",
+			"lessons": [
+				"e8-gerund",
+				"e8-purpose"
+			],
+			"status": "implemented",
+			"evidence": "Use the ing form after look forward to and instead of."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "weitere Konjunktionen (z. B. that, so that)",
+			"lessons": [
+				"e8-gerund",
+				"e8-purpose"
+			],
+			"status": "implemented",
+			"evidence": "Build that clauses and use so that for purpose with a complete clause."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Ersatzformen der Modalverben: to be able to, to be allowed to",
+			"lessons": [
+				"e8-modals"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish ability from permission across present, past and future contexts."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "Passivkonstruktionen (z. B. I was born …., It is made ….)",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Recognise was born and understand made and tested in context."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Wortschatz",
+			"competence": "verstehen weitere grundlegende grammatikalische Fachbegriffe (z. B. bei der Verwendung von Nachschlagewerken): going-to-future, reflexive pronoun, relative clauses, adverb of place/time/manner.",
+			"lessons": [
+				"e8-future",
+				"e8-reflexives",
+				"e8-relative",
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Recognise future, reflexive, relative clause and adverb labels through examples."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben und vergleichen mithilfe meist einfacher Strukturen sprachlich weitgehend präzise und flüssig Anzahl, Menge und Art von Gegenständen, Lebewesen, Handlungen und Sachverhalten, setzen sie zueinander in Beziehung und betonen einzelne Aspekte davon. Sie geben an, wie eine Tätigkeit ausgeführt wird:",
+			"lessons": [
+				"e8-comparison",
+				"e8-quantities",
+				"e8-reflexives",
+				"e8-relative",
+				"e8-emphasis"
+			],
+			"status": "implemented",
+			"evidence": "Compare qualities, express quantities, describe actions and use emphatic pronouns to highlight the actor."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Adjektive: Vergleich mit as … as",
+			"lessons": [
+				"e8-comparison"
+			],
+			"status": "implemented",
+			"evidence": "Compare travel times with as … as and not as … as."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Adverbien",
+			"lessons": [
+				"e8-comparison",
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish adjective and adverb uses and identify manner, place and time."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Mengenbezeichnungen: (a) few, (a) little",
+			"lessons": [
+				"e8-quantities"
+			],
+			"status": "implemented",
+			"evidence": "Use few with countable plural nouns and little with uncountable quantities."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Reflexivpronomen",
+			"lessons": [
+				"e8-reflexives"
+			],
+			"status": "implemented",
+			"evidence": "Choose subject-matching reflexive pronouns in singular and plural."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "emphatic pronouns: myself, yourself, …",
+			"lessons": [
+				"e8-emphasis"
+			],
+			"status": "implemented",
+			"evidence": "Contrast an emphatic pronoun with a reflexive object and verify the difference by omitting the emphasis."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Relativsätze (defining relative clauses) mit who, which, that",
+			"lessons": [
+				"e8-relative"
+			],
+			"status": "implemented",
+			"evidence": "Identify people and things with defining who, which and that clauses."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "beschreiben weitgehend korrekt vergangene Handlungen, Ereignisse und Sachverhalte, die einen Bezug zur Gegenwart haben. Zusätzlich äußern sie sich zu solchen, die bevorstehen, beabsichtigt oder zeitlos sind:",
+			"lessons": [
+				"e8-future",
+				"e8-duration"
+			],
+			"status": "implemented",
+			"evidence": "Distinguish a timetable from an intention and link a past start to a continuing situation."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "simple present (future meaning and timetable future)",
+			"lessons": [
+				"e8-future",
+				"e8-camp-travel"
+			],
+			"status": "implemented",
+			"evidence": "Read and formulate fixed schedule times in the simple present."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "going-to-future (expressing intention)",
+			"lessons": [
+				"e8-future",
+				"e8-plans-audio"
+			],
+			"status": "implemented",
+			"evidence": "Recognise and produce intentions with be going to plus the base form."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "present perfect simple mit for, since (durativer Gebrauch)",
+			"lessons": [
+				"e8-duration"
+			],
+			"status": "implemented",
+			"evidence": "Contrast a duration with for and a starting point with since."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "formulieren in komplexeren Aussagen und Fragen in bejahter und verneinter Form, wo, wann und wie etwas geschieht, und beantworten Fragen dazu weitgehend korrekt:",
+			"lessons": [
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Build, negate and ask about past statements with manner, place and time."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Wortstellungsregeln (SVO) mit Angaben des Ortes, der Zeit und der Art und Weise",
+			"lessons": [
+				"e8-word-order"
+			],
+			"status": "implemented",
+			"evidence": "Order SVO and place the circumstances after the sentence core."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "erschließen einfache passive Satzkonstruktionen aus dem Kontext, indem sie Analogien zu bekannten lexikalischen Wendungen herstellen (z. B. I was born …. → He/She was born …. / It is made …. → It was made ….):",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Infer meaning from simple passives by tracking the subject and tense."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Grammatik",
+			"competence": "Passiv (rezeptiv)",
+			"lessons": [
+				"e8-passive"
+			],
+			"status": "implemented",
+			"evidence": "Explain what happens in product and biography examples in German."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "versprachlichen den bekannten themenbezogenen Wortschatz hinreichend korrekt und verwenden eine begrenzte Anzahl unterschiedlicher Intonationsmuster, auch in komplexeren Sätzen mit mehreren Sprechtakten, die sie flüssig und in angemessenem Tempo sprechen (z. B. When ̮I ̮saw ̮her | in ̮front ̮of ̮the ̮cinema | she ̮was ̮wearing | a ̮black | coat.) Dabei achten sie auf typische Verschleifungen bekannter Redemittel und eine geeignete Betonung.",
+			"lessons": [
+				"e8-sound"
+			],
+			"status": "supported",
+			"evidence": "Mark thought groups and rehearse contrastive stress. An instructor or partner gives pronunciation feedback."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"section": "Aussprache und Intonation",
+			"competence": "nutzen weitere Symbole der internationalen Lautschrift, um die Aussprache unbekannter Wörter zu erschließen.",
+			"lessons": [
+				"e8-sound",
+				"e8-dictionary"
+			],
+			"status": "implemented",
+			"evidence": "Use IPA symbols and stress marks as a guide to unfamiliar words."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verfügen über kulturelle und lebensraumbezogene Kenntnisse zu den USA, über Orientierungswissen zu Kanada und den Karibikstaaten sowie zu Aspekten der Alltags- und Berufswelt in diesen Ländern (z. B. Leben in ethnischer Vielfalt, Arbeitsbedingungen).",
+			"lessons": [
+				"e8-north-america",
+				"e8-regions",
+				"e8-city",
+				"e8-job-ad"
+			],
+			"status": "supported",
+			"evidence": "Locate the three areas and compare linguistic diversity and local environments. Fictional job notices illustrate work vocabulary and conditions; fuller regional comparisons need additional sources."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "vergleichen kulturelle Besonderheiten sowie gängige Konventionen und Normen der eigenen und fremden Kultur (z. B. Traditionen). Sie setzen sich aufgeschlossen und tolerant mit anderen Denk- und Verhaltensweisen auseinander und hinterfragen eigene Überzeugungen.",
+			"lessons": [
+				"e8-city",
+				"e8-north-america"
+			],
+			"status": "supported",
+			"evidence": "Compare concrete traditions and language choices. Open discussion with other learners provides additional perspectives."
+		},
+		{
+			"track": "M",
+			"lb": "2",
+			"section": "2 Interkulturelle Kompetenzen",
+			"competence": "verwenden situations- und adressatengerecht Sprach- und Verhaltensmuster (z. B. Wünsche äußern, höfliche Ablehnung), um sich in alltäglichen, auch berufsbezogenen, Begegnungssituationen mit Englisch sprechenden Personen sprachlich und kulturell angemessen zu verhalten (z. B. Beschwerde an der Hotelrezeption). Dabei versuchen sie auch Missverständnisse und Konflikte auszuräumen.",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-mediation",
+				"e8-city",
+				"e8-complaint"
+			],
+			"status": "supported",
+			"evidence": "Role-play check-in, check-out and a bill or booking complaint, checking what caused the mismatch. Live closure requires a partner."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "nutzen inhaltliche, sprachliche und textsortenspezifische Merkmale (z. B. Personenkonstellation, Schlüsselstellen, Textgliederung), um damit längere einfache Texte auch mit weniger vertrauter Thematik zu erschließen. Dabei berücksichtigen sie auch weitere konstitutive Textelemente (z. B. Zeichnungen, Übersichten).",
+			"lessons": [
+				"e8-media-club",
+				"e8-comic",
+				"e8-job-ad"
+			],
+			"status": "implemented",
+			"evidence": "Use structure, a caption, an ad layout and an illustrated sequence to interpret texts."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "orientieren sich am Aufbau und Inhalt von Alltagstexten und einfachen fiktionalen Texten (z. B. Lebenslauf, Bewerbung, Vorstellungsgespräch, Geschichten), reflektieren über deren textsortenspezifische und adressatenbezogene Gestaltungsmittel (z. B. Gliederung, Inhaltsangaben, Textbausteine), um eigene mündliche und schriftliche Texte zu erstellen.",
+			"lessons": [
+				"e8-cv",
+				"e8-interview"
+			],
+			"status": "supported",
+			"evidence": "Work with a CV, cover email and interview structure. A partner or teacher can review original responses."
+		},
+		{
+			"track": "M",
+			"lb": "3",
+			"section": "3 Text- und Medienkompetenzen",
+			"competence": "verändern einfache Texte (z. B. Comics, kurze Geschichten) inhaltlich und sprachlich, indem sie diese ergänzen und ausschmücken (z. B. weitere und ausführlichere Aussagen einer Figur), und entwickeln dabei Freude am kreativen Umgang mit Sprache.",
+			"lessons": [
+				"e8-comic",
+				"e8-story"
+			],
+			"status": "supported",
+			"evidence": "Add a panel and retell a scene from another character's point of view. Open creative work uses a checklist."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen zweisprachige Wörterbücher, um die Aussprache, Bedeutung und Schreibweise unbekannter Wörter und Wendungen zu entnehmen. Sie überprüfen grammatikalische Strukturen anhand einfacher Lernhilfen (z. B. Grammatikanhang im Lehrwerk). Sind im Wörterbuch mehrere Bedeutungen aufgelistet, so verwenden sie zur Auswahl der richtigen die zusätzlichen Angaben zum jeweiligen inhaltlichen Zusammenhang (z. B. train: 1. SPORT trainieren; 2. ausbilden; 3. (a child) erziehen; 4. (an animal) abrichten).",
+			"lessons": [
+				"e8-dictionary",
+				"e8-spelling"
+			],
+			"status": "implemented",
+			"evidence": "Match dictionary entries to sentence contexts and consult an example grammar note."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "strukturieren den Wortschatz nach Themenfeldern und auch nach Wortfamilien (z. B. produce, producer, product, production, productive), um sich Wörter und Wendungen einzuprägen und erfolgreich abzurufen. Dabei ergänzen sie selbständig vorhandene Themenfelder und fügen weitere hinzu (z. B. Freizeitjob + Tätigkeiten).",
+			"lessons": [
+				"e8-word-families",
+				"e8-job-words"
+			],
+			"status": "implemented",
+			"evidence": "Organise job vocabulary by theme, word class and word family and extend it."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "gestalten ihren Lernprozess zunehmend eigenverantwortlich mit und wählen aus bekannten Lernmitteln und Strategien die für sie geeigneten aus, um Gelerntes mit Neuem zu vernetzen, (z. B. Anwenden in neuen Zusammenhängen). Sie reflektieren teilweise selbständig über ihren Lernerfolg und dokumentieren diesen in Bezug auf einzelne Fertigkeitsbereiche (z. B. Hör-, Hörseh- oder Leseverstehen).",
+			"lessons": [
+				"e8-learning-log"
+			],
+			"status": "supported",
+			"evidence": "Use a sample learning log and choose a next step. Repeated independent tracking extends the activity."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "nutzen Lerntechniken und Lernstrategien (z. B. Wortbildungsregeln mit Präfixen und Suffixen, u. a. dis-, im-, un-, ‑able, ‑ance, ‑al, ‑ence, ‑ant, ‑ent, ‑er, ‑ment, ‑ion, ‑less, ‑ful) weitgehend selbständig, um ihre Kenntnisse in der Fremdsprache auszubauen.",
+			"lessons": [
+				"e8-word-families"
+			],
+			"status": "supported",
+			"evidence": "Practise selected prefixes and suffixes with examples. The wider range is for continued study."
+		},
+		{
+			"track": "M",
+			"lb": "4",
+			"section": "4 Methodische Kompetenzen",
+			"competence": "wenden Hör- und Lesetechniken an (z. B. globales, selektives, genaues, inferierendes Zuhören; überfliegendes, suchendes, genaues, inferierendes Lesen), um zu verstehen, worum es in längeren, überwiegend einfach gegliederten Hör-, Hörseh- und Lesetexten geht bzw. um daraus Einzelheiten zu entnehmen oder Schlussfolgerungen zu ziehen (z. B. Jobinterviews, Berichte über Zukunftspläne). Dazu achten sie auf den Kontext, greifen auf thematisches Vorwissen zurück und notieren hilfreiche Stichworte.",
+			"lessons": [
+				"e8-learning-log",
+				"e8-interview",
+				"e8-interview-clues",
+				"e8-plans-audio",
+				"e8-job-ad",
+				"e8-story"
+			],
+			"status": "supported",
+			"evidence": "Practise gist, scanning, note-taking and justified inference, including a spoken interruption and a flashback. Natural audiovisual recordings extend the activities."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "bewältigen Situationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 bis 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-talk",
+				"e8-job-ad",
+				"e8-cv",
+				"e8-media-club"
+			],
+			"status": "supported",
+			"evidence": "Use travel, job and youth media scenarios. Classroom extensions bring in further activities."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e8-north-america",
+				"e8-city",
+				"e8-regions"
+			],
+			"status": "supported",
+			"evidence": "Compare language use, places and communities. Classroom inquiry adds perspectives."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "USA, Kanada und die Karibikstaaten: Einblicke in die sprachliche und ethnische Vielfalt, Natur, Umwelt",
+			"lessons": [
+				"e8-north-america",
+				"e8-regions",
+				"e8-city"
+			],
+			"status": "supported",
+			"evidence": "Map Canada, the US and Jamaica, with example languages and environments. Additional Caribbean examples extend the region."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte des Alltagslebens: Leben in einer multikulturellen Großstadt (z. B. New York) Leben in zwei unterschiedlichen Regionen (z. B. Alaska – Florida) Dienstleistungen: Bahnhof, Flughafen, Campingplatz, Hotel, Reisebüro",
+			"lessons": [
+				"e8-city",
+				"e8-regions",
+				"e8-camp-travel",
+				"e8-talk",
+				"e8-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Explore multilingual NYC, compare Alaska and Florida and practise five travel service contexts."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte aus der Arbeits- und Berufswelt: Beruf: Tätigkeitsfeld, Voraussetzungen, Fähigkeiten und Interessen, Arbeitsbedingungen Freizeitjobangebote und ‑suche: Anfrage und Nachfrage Bewerbungsverfahren: tabellarischer Lebenslauf, Anschreiben",
+			"lessons": [
+				"e8-job-ad",
+				"e8-interview",
+				"e8-cv",
+				"e8-job-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Compare job tasks, requirements and times, and practise application and enquiry formats."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "Aspekte der Freizeitgestaltung: Ferienlager, TV-Serien, Reisen mit privaten und öffentlichen Verkehrsmitteln, Medien und Medienverhalten Feiertage und Feste",
+			"lessons": [
+				"e8-camp-travel",
+				"e8-media-club",
+				"e8-city"
+			],
+			"status": "implemented",
+			"evidence": "Plan camp travel, discuss a series and chat practices, and compare a celebration."
+		},
+		{
+			"track": "M",
+			"lb": "5",
+			"section": "5 Themengebiete (Themen)",
+			"competence": "aktuelle Themen und weitere Interessensgebiete der Schülerinnen und Schüler",
+			"lessons": [
+				"e8-media-club",
+				"e8-learning-log"
+			],
+			"status": "supported",
+			"evidence": "Transfer media checks or a learning log to a current topic chosen by the class."
+		}
+	],
+	"curriculum_r_sha256": "2bbe086219de0fc53ba1015100d68173ba71fb165c3769500641674461725f2a",
+	"curriculum_m_sha256": "e79675018ddaa88213d7dcc91b006a119e76c644bdacd9aeed61d8f03b772243"
+}
