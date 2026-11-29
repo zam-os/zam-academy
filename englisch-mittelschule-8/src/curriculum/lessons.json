@@ -1,0 +1,4712 @@
+[
+	{
+		"id": "e8-interview",
+		"stage": "communication",
+		"title": "A summer job interview",
+		"skill": "Ein Bewerbungsgespräch verstehen und aus Hinweisen auf Stärken schließen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 3",
+			"E8 4",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Höre zuerst auf den Anlass. Beim zweiten Durchgang notierst du Zeit und Aufgabe. Leas Satz „I help new players feel welcome“ zeigt, dass sie mit Menschen umgehen kann. Das Wort „experience“ brauchst du dafür nicht einzeln zu übersetzen."
+		],
+		"takeaway": "Erst den Gesprächsanlass erfassen, dann Belege für Anforderungen und Stärken sammeln.",
+		"material": "Interviewer: Hi, Lea. We need someone to help at our Saturday sports club. Have you worked with children before? Lea: At school, I help new players feel welcome. I show them the rules in small steps. Interviewer: That's useful. Can you start at nine? Lea: My bus arrives at ten past nine, but my aunt can give me a lift. Interviewer: Great. In the first hour you'll put out equipment. After that you'll show visitors where to go. We'll email you on Monday.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the interview mainly about?",
+			"answer": "A job at a sports club",
+			"wrong": [
+				"A bus timetable",
+				"A school competition"
+			],
+			"explanation": "Die Fragen betreffen Leas Eignung und die Arbeit im Sportclub."
+		},
+		"practice": [
+			{
+				"prompt": "When does the shift start? (at …)",
+				"answers": [
+					"at nine",
+					"at 9",
+					"at 9:00"
+				],
+				"feedback": "Der Bus kommt später an als der Arbeitsbeginn."
+			},
+			{
+				"prompt": "What will Lea put out? (one word)",
+				"answers": [
+					"equipment"
+				],
+				"feedback": "Die erste Aufgabe heißt „put out equipment“."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Arbeitsbeginn",
+					"before": "The shift starts at",
+					"after": ".",
+					"options": [
+						"nine",
+						"ten past nine",
+						"noon"
+					],
+					"answer": "nine",
+					"explanation": "Die Busankunft war nur ein Hindernis."
+				},
+				{
+					"label": "Beleg für Leas Stärke",
+					"before": "",
+					"after": "",
+					"options": [
+						"She shows rules in small steps",
+						"She plays every Saturday",
+						"She drives a bus"
+					],
+					"answer": "She shows rules in small steps",
+					"explanation": "Die Erklärung zeigt Geduld und verständliche Kommunikation."
+				},
+				{
+					"label": "Zeitpunkt der Rückmeldung",
+					"before": "They will email on",
+					"after": ".",
+					"options": [
+						"Monday",
+						"Saturday",
+						"Friday"
+					],
+					"answer": "Monday",
+					"explanation": "Die Rückmeldung folgt am Montag."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Notiere auf Englisch drei Stichpunkte zu Beginn, erster Aufgabe und Rückmeldung.",
+				"model": "Start: nine. First task: put out equipment. Reply: Monday by email.",
+				"criteria": [
+					"Nenne den Beginn.",
+					"Notiere die erste Aufgabe.",
+					"Nenne Zeitpunkt und Art der Rückmeldung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Begründe in einer englischen Nachricht, warum Lea geeignet ist, und erkläre, wie sie pünktlich sein kann.",
+				"model": "Lea helps new players and explains rules clearly. Her bus is late, but her aunt can give her a lift. She can be there at nine.",
+				"criteria": [
+					"Belege eine Stärke aus dem Gespräch.",
+					"Erkläre das Zeitproblem.",
+					"Nenne Leas Lösung."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Anlass > Belege > Schluss",
+			"tiles": [
+				{
+					"label": "Wo wird Hilfe gesucht?",
+					"detail": ""
+				},
+				{
+					"label": "Was tut Lea schon?",
+					"detail": ""
+				},
+				{
+					"label": "Was spricht für sie?",
+					"detail": ""
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB"
+	},
+	{
+		"id": "e8-plans-audio",
+		"stage": "communication",
+		"title": "Two plans, one Saturday",
+		"skill": "Zukunftspläne zweier Personen unterscheiden und Wichtiges mitschreiben",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Gib beim Zuhören jeder Person eine eigene Spalte. Trenne Wunsch und feste Zusage. „I'd like to“ leitet einen Wunsch ein, während „I promised“ eine Zusage markiert. Aus beiden Spalten kannst du einen Vorschlag ableiten."
+		],
+		"takeaway": "Ordne jede Zeit und jeden Plan der richtigen Person zu.",
+		"material": "Nia: I'm going to help at the library on Saturday morning. I promised to sort the books for the sale. I'd like to meet you for lunch, but I'll only finish at one. Ben: At one I'm still at my swimming lesson. It ends at two. I can meet you after that. The café closes at four, so let's get there at half past two. Nia: That works. I'll bring my cousin, who wants to help with the next book sale.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "When can they both meet at the café?",
+			"answer": "At half past two",
+			"wrong": [
+				"At one",
+				"After four"
+			],
+			"explanation": "Um halb drei haben beide Zeit und das Café ist noch geöffnet."
+		},
+		"practice": [
+			{
+				"prompt": "Where will Nia help? (two words with article)",
+				"answers": [
+					"the library"
+				],
+				"feedback": "Nia nennt gleich zu Beginn den Ort."
+			},
+			{
+				"prompt": "When does the café close? (at …)",
+				"answers": [
+					"at four",
+					"at 4",
+					"at 4:00"
+				],
+				"feedback": "Ben nennt vier Uhr als späteste Grenze."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Nias Zusage",
+					"before": "Nia promised to sort",
+					"after": ".",
+					"options": [
+						"the books",
+						"the tickets",
+						"the swimming gear"
+					],
+					"answer": "the books",
+					"explanation": "„I promised“ gehört zu Nia und zum Bücherverkauf."
+				},
+				{
+					"label": "Bens Terminende",
+					"before": "The swimming lesson ends at",
+					"after": ".",
+					"options": [
+						"two",
+						"one",
+						"four"
+					],
+					"answer": "two",
+					"explanation": "Um eins ist Ben noch beim Unterricht."
+				},
+				{
+					"label": "Mitkommen",
+					"before": "Nia will bring her",
+					"after": ".",
+					"options": [
+						"cousin",
+						"coach",
+						"sister"
+					],
+					"answer": "cousin",
+					"explanation": "Nia nennt am Ende ihren Cousin oder ihre Cousine."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe englische Notizen zu Nias Aufgabe, Bens Termin und ihrer Verabredung.",
+				"model": "Nia: book sale, library. Ben: swimming until two. Meet: café, half past two.",
+				"criteria": [
+					"Ordne Nias Aufgabe zu.",
+					"Notiere Bens Terminende.",
+					"Notiere Ort und Zeit des Treffens."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Das Café schließt schon um zwei. Schlage beiden auf Englisch ein Treffen vor der Bibliothek vor und begründe die Zeit.",
+				"model": "Let's meet outside the library at half past two. Ben's lesson ends at two, and Nia finishes at one. The café will already be closed.",
+				"criteria": [
+					"Berücksichtige beide Termine.",
+					"Nenne den neuen Treffpunkt.",
+					"Erkläre, warum das Café ausscheidet."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Notizzettel",
+			"tiles": [
+				{
+					"label": "Nia",
+					"detail": "Bibliothek bis 1"
+				},
+				{
+					"label": "Ben",
+					"detail": "Schwimmen bis 2"
+				},
+				{
+					"label": "Gemeinsam",
+					"detail": "Café danach"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-US"
+	},
+	{
+		"id": "e8-job-ad",
+		"stage": "communication",
+		"title": "Which weekend job fits?",
+		"skill": "Eine Anzeige überfliegen, Bedingungen finden und Bewerbungen einschätzen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2",
+			"E8 2",
+			"E8 3",
+			"E8 4",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Suche zuerst die Überschriften. Vergleiche danach Zeiten, Tätigkeiten und Voraussetzungen mit dem Profil. „No experience needed“ hebt nur die Erfahrung als Voraussetzung auf. Ein fester Zeitrahmen gilt weiterhin."
+		],
+		"takeaway": "Prüfe in einer Anzeige Aufgabe, Arbeitszeit und Voraussetzungen einzeln.",
+		"material": "Community garden — Saturday helper. Hours: 9–12. Tasks: water plants and carry light boxes. Bring sturdy shoes. No experience needed. Apply by Thursday.\n\nYouth theatre — Front desk helper. Hours: noon–3 p.m. on Saturday. Show visitors their seats and answer simple questions. You must be at least 14. Apply by Friday.\n\nMika is 14, enjoys meeting new people and looks after his brother until eleven on Saturdays. He can get to the theatre by bus in twenty minutes.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which job fits Mika's schedule?",
+			"answer": "Front desk helper",
+			"wrong": [
+				"Saturday garden helper",
+				"Neither job"
+			],
+			"explanation": "Mika kann nach elf rechtzeitig zum Theater kommen."
+		},
+		"practice": [
+			{
+				"prompt": "When must garden applicants apply? (by …)",
+				"answers": [
+					"by Thursday"
+				],
+				"feedback": "Die Frist steht am Ende der Gartenanzeige."
+			},
+			{
+				"prompt": "What kind of shoes are needed? (two words)",
+				"answers": [
+					"sturdy shoes"
+				],
+				"feedback": "„Sturdy“ heißt hier fest oder robust."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Theateraufgabe",
+					"before": "",
+					"after": "",
+					"options": [
+						"Show visitors their seats",
+						"Water plants",
+						"Sell plants"
+					],
+					"answer": "Show visitors their seats",
+					"explanation": "Die Aufgabe erfordert Kontakt mit Gästen."
+				},
+				{
+					"label": "Mindestalter",
+					"before": "The theatre asks for at least",
+					"after": ".",
+					"options": [
+						"14",
+						"12",
+						"16"
+					],
+					"answer": "14",
+					"explanation": "„At least“ setzt die untere Altersgrenze."
+				},
+				{
+					"label": "Frist fürs Theater",
+					"before": "Apply by",
+					"after": ".",
+					"options": [
+						"Friday",
+						"Thursday",
+						"Saturday"
+					],
+					"answer": "Friday",
+					"explanation": "Die beiden Anzeigen haben verschiedene Fristen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Notiere drei englische Stichpunkte zur Theaterstelle: Zeit, Tätigkeit, Bewerbungsschluss.",
+				"model": "Saturday 12–3. Show visitors their seats. Apply by Friday.",
+				"criteria": [
+					"Nenne die Schicht.",
+					"Nenne eine Aufgabe.",
+					"Nenne die Frist."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Empfiehl Mika auf Englisch eine Stelle und erkläre mit zwei Textbelegen, warum sie besser passt.",
+				"model": "The front desk job suits you. It starts at twelve, after you finish looking after your brother. You like meeting people, and you will show visitors to their seats.",
+				"criteria": [
+					"Empfiehl eine Stelle.",
+					"Verknüpfe Zeiten aus beiden Texten.",
+					"Verknüpfe eine Stärke mit einer Aufgabe."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Anzeigenvergleich",
+			"tiles": [
+				{
+					"label": "Garten",
+					"detail": "9–12"
+				},
+				{
+					"label": "Theater",
+					"detail": "12–3"
+				},
+				{
+					"label": "Mika",
+					"detail": "erst ab elf frei"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-story",
+		"stage": "communication",
+		"title": "The key at the campsite",
+		"skill": "Eine Rückblende erkennen und aus Textstellen einen Schluss ziehen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 3",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Ein Erzähltext kann in der Gegenwart der Geschichte beginnen und dann kurz zurückspringen. „An hour earlier“ signalisiert einen früheren Zeitpunkt. Ordne erst die Ereignisse und prüfe dann, welche Gegenstände, Orte und Aussagen zusammenpassen."
+		],
+		"takeaway": "Markiere Zeitwechsel und suche zwei Belege für deine Vermutung.",
+		"material": "At dusk, Ava was standing outside the campsite kitchen. Her locker key was missing. She checked her coat twice. An hour earlier, she had helped a younger camper carry wet towels to the drying room. She remembered hearing something small hit a metal shelf, but she was too busy to look. Now Ava noticed a message on the kitchen door: “Found by the towels. Ask at reception.” She left her friends a note and hurried across the campsite.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Ava hurry to reception?",
+			"answer": "She thinks someone found her key.",
+			"wrong": [
+				"She wants fresh towels.",
+				"The kitchen is closing."
+			],
+			"explanation": "Geräusch und Fundnotiz weisen zusammen auf den Schlüssel."
+		},
+		"practice": [
+			{
+				"prompt": "What was Ava carrying? (two words)",
+				"answers": [
+					"wet towels"
+				],
+				"feedback": "Das steht in der Rückblende."
+			},
+			{
+				"prompt": "Where did Ava find a message? (on …)",
+				"answers": [
+					"on the kitchen door"
+				],
+				"feedback": "Die Nachricht hängt an der Küchentür."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Signal der Rückblende",
+					"before": "",
+					"after": "",
+					"options": [
+						"An hour earlier",
+						"At dusk",
+						"Now"
+					],
+					"answer": "An hour earlier",
+					"explanation": "„Earlier“ führt zu einem früheren Moment."
+				},
+				{
+					"label": "Geräusch",
+					"before": "Something hit a",
+					"after": ".",
+					"options": [
+						"metal shelf",
+						"wooden door",
+						"window"
+					],
+					"answer": "metal shelf",
+					"explanation": "Das Geräusch ist das erste Indiz."
+				},
+				{
+					"label": "Naheliegender Fundort",
+					"before": "",
+					"after": "",
+					"options": [
+						"By the towels",
+						"In the kitchen sink",
+						"On the bus"
+					],
+					"answer": "By the towels",
+					"explanation": "Die Fundnotiz nennt die Handtücher."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ordne auf Englisch drei Ereignisse nach ihrer tatsächlichen Reihenfolge.",
+				"model": "Ava carries towels. She notices the key is missing. She reads the message.",
+				"criteria": [
+					"Beginne mit der Rückblende.",
+					"Nenne das Problem danach.",
+					"Ende mit der Fundnotiz."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe auf Englisch, was Ava an der Rezeption fragen könnte, und begründe mit zwei Hinweisen warum.",
+				"model": "Did anyone find a small locker key? I heard something hit a shelf in the drying room, and the note says something was found by the towels.",
+				"criteria": [
+					"Stelle eine passende Frage.",
+					"Nutze das Geräusch als Hinweis.",
+					"Nutze die Fundnotiz als zweiten Hinweis."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zeitleiste",
+			"tiles": [
+				{
+					"label": "Früher",
+					"detail": "Ava trägt Handtücher"
+				},
+				{
+					"label": "Jetzt",
+					"detail": "Der Schlüssel fehlt"
+				},
+				{
+					"label": "Danach",
+					"detail": "Ava geht zur Rezeption"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-talk",
+		"stage": "communication",
+		"title": "Could you say that again?",
+		"skill": "Im Reisebüro oder am Bahnhof höflich nachfragen und umschreiben",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Wenn ein Wort fehlt oder die Antwort zu schnell kommt, halte das Gespräch mit einer Rückfrage offen. Mit „Do you mean …?“ prüfst du dein Verständnis. „The place where buses stop“ hilft dir weiter, wenn dir das Wort „bus stop“ fehlt."
+		],
+		"takeaway": "Bitte gezielt um Wiederholung und bestätige wichtige Details.",
+		"material": "Customer: Could you tell me how to get to Green Lake by bus? Clerk: Take the number six from the stop by the station. It leaves at quarter past ten. Customer: Sorry, could you say that more slowly, please? Do you mean quarter past ten, not quarter to ten? Clerk: Yes, ten fifteen. Customer: Thanks. Is there a place where I can leave my bag? Clerk: There are lockers inside the station.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase asks for a slower answer?",
+			"answer": "Could you say that more slowly, please?",
+			"wrong": [
+				"Could you take a seat, please?",
+				"Is the station open today?"
+			],
+			"explanation": "Die Frage nennt genau das Problem: das Sprechtempo."
+		},
+		"practice": [
+			{
+				"prompt": "Which bus goes to Green Lake? (number …)",
+				"answers": [
+					"number six"
+				],
+				"feedback": "Achte auf die erste Antwort des Mitarbeiters."
+			},
+			{
+				"prompt": "Where are the lockers? (inside …)",
+				"answers": [
+					"inside the station"
+				],
+				"feedback": "„Lockers“ sind Schließfächer."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Zeit absichern",
+					"before": "Do you mean",
+					"after": "?",
+					"options": [
+						"quarter past ten",
+						"half past ten",
+						"quarter to ten"
+					],
+					"answer": "quarter past ten",
+					"explanation": "„Ten fifteen“ bestätigt Viertel nach zehn."
+				},
+				{
+					"label": "Wort umschreiben",
+					"before": "A locker is a place where I can",
+					"after": ".",
+					"options": [
+						"leave my bag safely",
+						"buy a bus ticket",
+						"get something to eat"
+					],
+					"answer": "leave my bag safely",
+					"explanation": "Umschreibungen nennen den Zweck."
+				},
+				{
+					"label": "Höflich beenden",
+					"before": "",
+					"after": "",
+					"options": [
+						"Thanks for your help.",
+						"Tell me again now.",
+						"I don't care."
+					],
+					"answer": "Thanks for your help.",
+					"explanation": "Ein kurzer Dank passt nach einer Auskunft."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Sprich mit einem Partner die Szene nach. Frage nach dem Bus, wiederhole die Abfahrtszeit und bedanke dich.",
+				"model": "Which bus goes to Green Lake? So it leaves at ten fifteen, right? Thanks for your help.",
+				"criteria": [
+					"Stelle eine höfliche Frage.",
+					"Bestätige die Zeit.",
+					"Schließe höflich ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Spiele eine Szene am Flughafen. Du verstehst die Nummer des Flugsteigs nicht und brauchst einen Ort für dein Gepäck. Frage nach und fasse die Auskunft zusammen.",
+				"model": "Could you repeat the gate number, please? Is there a place where I can leave my bag? So it's gate fourteen, and the lockers are by the lifts. Thanks.",
+				"criteria": [
+					"Bitte gezielt um Wiederholung.",
+					"Umschreibe die Gepäckaufbewahrung.",
+					"Bestätige beide Informationen."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Gesprächsfolge",
+			"tiles": [
+				{
+					"label": "Anliegen",
+					"detail": ""
+				},
+				{
+					"label": "Rückfrage",
+					"detail": ""
+				},
+				{
+					"label": "Bestätigung",
+					"detail": ""
+				}
+			]
+		},
+		"speaking": true,
+		"listening": true,
+		"listeningAccent": "en-GB"
+	},
+	{
+		"id": "e8-pitch",
+		"stage": "communication",
+		"title": "My first shift",
+		"skill": "Von einem Freizeitjob berichten und einen Beruf mit Stichpunkten vorstellen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1"
+		],
+		"paragraphs": [
+			"Gliedere einen Kurzvortrag in Einstieg, Beispiel und Grund. Eine Skizze mit drei Feldern erinnert dich an die Reihenfolge. Schreibe Stichwörter wie „visitor → map → thanks“ und erzähle dann in ganzen Sätzen über einen konkreten Moment."
+		],
+		"takeaway": "Nutze Stichwörter als Gedächtnisstütze für einen frei gesprochenen Bericht.",
+		"material": "I'd like to work in a visitor centre. Last Saturday I helped at our school fair. A family couldn't find the games room, so I showed them a map and walked with them to the door. They thanked me. I enjoyed helping them, which is why I want to learn more about jobs in tourism. In a visitor centre, I'd like to learn how to answer questions and give clear directions.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which part explains the speaker's choice?",
+			"answer": "I enjoyed helping the family.",
+			"wrong": [
+				"The games room had a door.",
+				"The fair was on Saturday."
+			],
+			"explanation": "Das persönliche Erlebnis begründet den Berufswunsch."
+		},
+		"practice": [
+			{
+				"prompt": "Where did the speaker help last Saturday? (at …)",
+				"answers": [
+					"at the school fair"
+				],
+				"feedback": "Das Beispiel beginnt mit Ort und Zeitpunkt."
+			},
+			{
+				"prompt": "What did the speaker show the family? (a …)",
+				"answers": [
+					"a map"
+				],
+				"feedback": "Die Karte hilft der Familie, den Raum zu finden."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Eröffne den Vortrag",
+					"before": "",
+					"after": "",
+					"options": [
+						"I'd like to work in a visitor centre",
+						"Finally, thank you for listening",
+						"They thanked me"
+					],
+					"answer": "I'd like to work in a visitor centre",
+					"explanation": "Die erste Aussage nennt das Thema."
+				},
+				{
+					"label": "Wähle Stichwörter für das Erlebnis",
+					"before": "",
+					"after": "",
+					"options": [
+						"fair → family → map",
+						"tourism → my next shift → pay",
+						"rain → airport → ticket"
+					],
+					"answer": "fair → family → map",
+					"explanation": "Diese drei Wörter erinnern an den erzählten Moment."
+				},
+				{
+					"label": "Leite die Begründung ein",
+					"before": "I'd like to learn about tourism",
+					"after": ".",
+					"options": [
+						"because I enjoy helping visitors",
+						"before last Saturday",
+						"instead of a map"
+					],
+					"answer": "because I enjoy helping visitors",
+					"explanation": "„Because“ verknüpft Wunsch und Grund."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erzähle den Vorfall mit der Karte in drei englischen Sätzen. Nutze nur drei Stichwörter als Spickzettel.",
+				"model": "I helped at the fair. I showed a family a map. Then I walked with them to the games room.",
+				"criteria": [
+					"Beginne mit Zeit oder Ort.",
+					"Beschreibe die Hilfe.",
+					"Sage, wie es ausging."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Wähle einen vertrauten Beruf. Nutze die Szene als Beispiel für Besucherhilfe und ergänze eine eigene belegte Information über Aufgaben, bevor du frei sprichst.",
+				"model": "I'd like to work in a museum. At a fair I helped a family with a map. On the museum's information page, I found out that volunteers also welcome groups. I'd enjoy that because I like explaining things.",
+				"criteria": [
+					"Nutze eine nachprüfbare Quelle für die Aufgabe.",
+					"Erzähle ein kurzes Beispiel.",
+					"Begründe deine Wahl frei gesprochen."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vortragsskizze",
+			"tiles": [
+				{
+					"label": "Einstieg",
+					"detail": "visitor centre"
+				},
+				{
+					"label": "Erlebnis",
+					"detail": "family and map"
+				},
+				{
+					"label": "Grund",
+					"detail": "enjoy helping people"
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-notes",
+		"stage": "communication",
+		"title": "From notes to a message",
+		"skill": "Stichpunkte aus einem Text entnehmen und daraus eine Mitteilung machen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1"
+		],
+		"paragraphs": [
+			"Beim note-taking entnimmst du einem Text Informationen. Beim note-making sammelst und ordnest du deine eigenen Gedanken für einen Text. Aus „Sat · 10 · gloves“ machst du für deine Gruppe verständliche Sätze mit Anlass, Treffpunkt und Ausrüstung."
+		],
+		"takeaway": "Halte Fakten als Stichwörter fest und formuliere für die Gruppe klare Sätze.",
+		"material": "On Saturday our group will clear litter by the river. We meet at ten at the footbridge, not at the club building. Bring gloves and a bottle of water. Maya will hand out bags. The work ends at noon, but you can stay for a picnic if you bring food. Message Maya by Friday if you want to join.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which detail would stop a new member going to the wrong place?",
+			"answer": "Meet at the footbridge.",
+			"wrong": [
+				"Maya has bags.",
+				"You can bring food."
+			],
+			"explanation": "Der Treffpunkt wurde ausdrücklich vom Clubgebäude abgegrenzt."
+		},
+		"practice": [
+			{
+				"prompt": "Who will hand out bags? (one name)",
+				"answers": [
+					"Maya"
+				],
+				"feedback": "Die Anzeige nennt Maya bei der Ausrüstung."
+			},
+			{
+				"prompt": "When does the work end? (at …)",
+				"answers": [
+					"at noon"
+				],
+				"feedback": "Das optionale Picknick liegt erst danach."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Treffpunkt",
+					"before": "Meet at the",
+					"after": ".",
+					"options": [
+						"footbridge",
+						"club building",
+						"picnic tables"
+					],
+					"answer": "footbridge",
+					"explanation": "Die Brücke ersetzt den gewohnten Treffpunkt."
+				},
+				{
+					"label": "Eigene Idee für die Nachricht",
+					"before": "To help new members, I could add",
+					"after": ".",
+					"options": [
+						"a landmark near the bridge",
+						"the colour of Maya's bag without checking",
+						"a different date without asking"
+					],
+					"answer": "a landmark near the bridge",
+					"explanation": "Eine geprüfte Orientierungshilfe wäre für neue Mitglieder nützlich."
+				},
+				{
+					"label": "Beteiligung",
+					"before": "Message Maya by",
+					"after": ".",
+					"options": [
+						"Friday",
+						"Saturday morning",
+						"noon on Sunday"
+					],
+					"answer": "Friday",
+					"explanation": "Die Frist steht im letzten Satz."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe drei englische Stichpunkte zu Ort, Zeit und mitzubringenden Sachen.",
+				"model": "Footbridge. Saturday, ten. Gloves and water.",
+				"criteria": [
+					"Notiere den richtigen Ort.",
+					"Notiere Tag und Uhrzeit.",
+					"Nenne beide Sachen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine kurze Nachricht an ein neues Mitglied. Nenne Zweck, Ablauf und wie es sich anmeldet.",
+				"model": "We're clearing litter by the river on Saturday. Meet us at the footbridge at ten with gloves and water. Maya will give you a bag. Please message her by Friday.",
+				"criteria": [
+					"Erkläre das Vorhaben.",
+					"Nenne Treffpunkt, Zeit und Ausrüstung.",
+					"Sage, wie man sich anmeldet."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Notizen werden Nachricht",
+			"tiles": [
+				{
+					"label": "Where",
+					"detail": "footbridge"
+				},
+				{
+					"label": "When",
+					"detail": "Saturday, ten"
+				},
+				{
+					"label": "Bring",
+					"detail": "gloves and water"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-US"
+	},
+	{
+		"id": "e8-mediation",
+		"stage": "communication",
+		"title": "Help at the hotel",
+		"skill": "Wichtige Informationen in beide Richtungen vermitteln",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 2",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Bei der Sprachmittlung wählst du, was die andere Person für ihr Anliegen braucht. Übersetze die Uhrzeit oder die Bedingung genau, lass Nebensachen weg und kläre Unverstandenes. „Could you repeat the time, please?“ hilft dir, sicher weiterzugeben."
+		],
+		"takeaway": "Gib das Nötige für die nächste Entscheidung sinngemäß weiter.",
+		"material": "Guest: Wir sind vor dem Einchecken da. Können wir unsere Koffer abstellen? Eine Tasche brauchen wir um zwei wieder.\nReceptionist: Check-in starts at three. You can leave all your bags behind reception for free. Keep the blue tag and show it when you collect a bag. We also sell postcards in the lobby.\nGuest: Frag bitte noch, ob wir dafür einen Ausweis zeigen müssen.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "de",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Information braucht der Gast beim Abholen?",
+			"answer": "Den blauen Gepäckanhänger",
+			"wrong": [
+				"Die Preise der Postkarten",
+				"Die Lage der Lobbyfenster"
+			],
+			"explanation": "Der Anhänger belegt, zu welchem Gepäckstück der Gast gehört."
+		},
+		"practice": [
+			{
+				"prompt": "How much does storage cost? (one word)",
+				"answers": [
+					"free"
+				],
+				"feedback": "„For free“ bedeutet kostenlos."
+			},
+			{
+				"prompt": "When does check-in start? (at …)",
+				"answers": [
+					"at three"
+				],
+				"feedback": "Einchecken und Gepäck abholen sind verschiedene Vorgänge."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Anliegen auf Englisch",
+					"before": "",
+					"after": "",
+					"options": [
+						"Can we leave our bags here before check-in",
+						"Can we buy a suitcase here",
+						"Can we cancel our room now"
+					],
+					"answer": "Can we leave our bags here before check-in",
+					"explanation": "Die Frage überträgt den gewünschten Service."
+				},
+				{
+					"label": "Wichtige Bedingung",
+					"before": "",
+					"after": "",
+					"options": [
+						"Show the blue tag",
+						"Pay three pounds",
+						"Buy a postcard"
+					],
+					"answer": "Show the blue tag",
+					"explanation": "Nur der Anhänger ist im Material als Bedingung genannt."
+				},
+				{
+					"label": "Offene Frage",
+					"before": "",
+					"after": "",
+					"options": [
+						"Do we need to show ID",
+						"Where can we buy postcards",
+						"Is the room on the third floor"
+					],
+					"answer": "Do we need to show ID",
+					"explanation": "Die Ausweisfrage wurde noch nicht beantwortet."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Erkläre dem Gast auf Deutsch, wo und zu welchen Bedingungen er das Gepäck abstellen kann.",
+				"model": "Ihr könnt eure Koffer kostenlos hinter der Rezeption abstellen. Hebt den blauen Anhänger auf und zeigt ihn beim Abholen vor. Einchecken könnt ihr ab drei.",
+				"criteria": [
+					"Nenne Ort und Kosten.",
+					"Erkläre den Anhänger.",
+					"Unterscheide Aufbewahrung und Check-in."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Frage auf Englisch nach der Tasche um zwei und dem Ausweis. Sage anschließend auf Deutsch, was du sicher weißt und was noch offen ist.",
+				"model": "Can we collect one bag at two? Do we need to show ID or just the blue tag? — Die Aufbewahrung ist kostenlos. Den Anhänger brauchen wir. Ob zwei Uhr klappt oder ein Ausweis nötig ist, habe ich gerade gefragt.",
+				"criteria": [
+					"Übertrage beide Anliegen.",
+					"Nenne eine gesicherte Bedingung.",
+					"Trenne offene Fragen von Fakten."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vermittlung",
+			"tiles": [
+				{
+					"label": "Deutsch",
+					"detail": "Anliegen"
+				},
+				{
+					"label": "English",
+					"detail": "service details"
+				},
+				{
+					"label": "Deutsch",
+					"detail": "nächste Schritte"
+				}
+			]
+		},
+		"materialParts": [
+			"de",
+			"en",
+			"de"
+		]
+	},
+	{
+		"id": "e8-job-mediation",
+		"stage": "communication",
+		"title": "A job summary for a friend",
+		"skill": "Einen längeren Text zu einem Ferienjob auf Deutsch zusammenfassen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Entscheide zuerst, welche Frage deine Freundin zum Job hat. Für die Machbarkeit brauchst du Zeiten, Ort, Anforderungen und mögliche Ausnahmen. „You can swap a shift if …“ beschreibt eine Möglichkeit mit Bedingung. Gib beides weiter."
+		],
+		"takeaway": "Fasse Tätigkeit und Bedingungen passend zur Frage zusammen.",
+		"material": "The River Camp needs a helper from Monday to Friday next week. You'll set up craft tables in the morning and collect supplies after lunch. You must be at least fourteen and be able to stay until three. On Wednesday the camp closes at one, but helpers begin half an hour earlier than on the other days. You can swap a shift if another helper agrees and you tell Jo before Monday. There is a bus stop outside the gate. Ask Jo for an application form by Thursday.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was ist am Mittwoch anders?",
+			"answer": "Der Einsatz beginnt früher und der Ferienbetrieb endet um eins.",
+			"wrong": [
+				"Der Einsatz beginnt später und endet um drei.",
+				"Am Mittwoch gibt es keine Arbeit."
+			],
+			"explanation": "Die Ausnahme betrifft Beginn und Schließzeit."
+		},
+		"practice": [
+			{
+				"prompt": "Who needs to know about a shift swap? (one name)",
+				"answers": [
+					"Jo"
+				],
+				"feedback": "Jo muss vor Montag informiert werden."
+			},
+			{
+				"prompt": "When does camp close on Wednesday? (at …)",
+				"answers": [
+					"at one"
+				],
+				"feedback": "Das ist die Abweichung vom üblichen Zeitrahmen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Alter",
+					"before": "You must be at least",
+					"after": ".",
+					"options": [
+						"fourteen",
+						"thirteen",
+						"sixteen"
+					],
+					"answer": "fourteen",
+					"explanation": "„At least fourteen“ schließt 14-Jährige ein."
+				},
+				{
+					"label": "Tauschbedingung",
+					"before": "",
+					"after": "",
+					"options": [
+						"Another helper must agree",
+						"Nobody needs to know",
+						"Only the bus driver must agree"
+					],
+					"answer": "Another helper must agree",
+					"explanation": "Außerdem muss Jo rechtzeitig Bescheid bekommen."
+				},
+				{
+					"label": "Formularfrist",
+					"before": "Ask for the form by",
+					"after": ".",
+					"options": [
+						"Thursday",
+						"Wednesday",
+						"Monday"
+					],
+					"answer": "Thursday",
+					"explanation": "Montag ist die Grenze für die Nachricht über einen Tausch."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Fasse für einen Freund auf Deutsch zusammen, was er tun würde und was er erfüllen muss.",
+				"model": "Du baust morgens Basteltische auf und räumst nach dem Mittagessen Material weg. Du musst mindestens 14 sein und sonst bis drei bleiben können.",
+				"criteria": [
+					"Nenne beide Tätigkeiten.",
+					"Nenne das Mindestalter.",
+					"Nenne die übliche späteste Zeit."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Deine Freundin ist mittwochs ab halb zwei verabredet und kann am Dienstag nicht. Fasse auf Deutsch zusammen, was für beide Tage zu klären ist.",
+				"model": "Am Mittwoch schließt das Camp schon um eins, die Schicht beginnt aber eine halbe Stunde früher. Klär, wann du wirklich gehen kannst. Für Dienstag brauchst du jemanden zum Tauschen und musst Jo vor Montag Bescheid sagen.",
+				"criteria": [
+					"Nenne die beiden Mittwochsdaten korrekt.",
+					"Erkläre beide Bedingungen für einen Tausch.",
+					"Zeige, welche genaue Zeit am Mittwoch noch zu klären ist."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Jobprofil",
+			"tiles": [
+				{
+					"label": "Aufgabe",
+					"detail": "Material aufbauen"
+				},
+				{
+					"label": "Voraussetzung",
+					"detail": "ab 14"
+				},
+				{
+					"label": "Ausnahme",
+					"detail": "Mittwoch kürzer"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-complaint",
+		"stage": "communication",
+		"title": "A room mix-up",
+		"skill": "Ein Missverständnis an der Hotelrezeption klären",
+		"tracks": [
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 2"
+		],
+		"paragraphs": [
+			"In einer Beschwerde helfen drei Schritte: bestätigte Buchung nennen, Abweichung sachlich beschreiben, Lösung erfragen. Lass die andere Person mit „So you mean …?“ bestätigen, woran es liegt. „Would it be possible to …?“ macht eine konkrete Bitte höflich."
+		],
+		"takeaway": "Beschreibe Fakten und Bitte; bestätige die gefundene Lösung im Gespräch.",
+		"material": "Guest: I booked a twin room for two nights, but there's only one bed in room twelve. Could you check my booking? Receptionist: I'm sorry. We have two bookings under Lee. Yours is for room twenty. Guest: So you mean we were given the wrong key? Receptionist: Exactly. Here is the correct key. I can send someone up to help with your bags. Guest: That would be helpful, thanks. Could you also check that breakfast is included?",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What caused the problem?",
+			"answer": "Two guests had the same last name.",
+			"wrong": [
+				"The guest missed breakfast.",
+				"The booking covered only one night."
+			],
+			"explanation": "Unter Lee stehen zwei Buchungen; der Gast erhielt den falschen Schlüssel."
+		},
+		"practice": [
+			{
+				"prompt": "Which is the correct room? (room …)",
+				"answers": [
+					"room twenty"
+				],
+				"feedback": "Zwölf war das zuerst gezeigte Zimmer."
+			},
+			{
+				"prompt": "What does the guest still want to check? (one word)",
+				"answers": [
+					"breakfast"
+				],
+				"feedback": "Beim Frühstück bittet der Gast noch um Bestätigung."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Erkläre die Abweichung",
+					"before": "I booked a twin, but there's only",
+					"after": ".",
+					"options": [
+						"one bed",
+						"one key",
+						"one night"
+					],
+					"answer": "one bed",
+					"explanation": "Ein twin room hat zwei getrennte Betten."
+				},
+				{
+					"label": "Prüfe das Verständnis",
+					"before": "So you mean",
+					"after": "?",
+					"options": [
+						"we were given the wrong key",
+						"we must pay now",
+						"breakfast starts at twelve"
+					],
+					"answer": "we were given the wrong key",
+					"explanation": "Die Rezeptionistin hat Zimmer zwanzig genannt."
+				},
+				{
+					"label": "Nimm die Hilfe an",
+					"before": "",
+					"after": "",
+					"options": [
+						"That would be helpful, thanks",
+						"Go and get my bags right now",
+						"The booking is wrong again"
+					],
+					"answer": "That would be helpful, thanks",
+					"explanation": "Die Antwort passt zum gerade angebotenen Gepäckservice."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Spiele den Hotelgast. Erkläre Buchung und Abweichung und bitte höflich um Prüfung.",
+				"model": "I booked a twin for two nights, but there is only one bed in my room. Could you check my booking, please?",
+				"criteria": [
+					"Nenne die Buchung.",
+					"Nenne die Abweichung.",
+					"Bitte um eine konkrete Handlung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Spiele einen neuen Fall: Im Paket steht Frühstück, auf der Rechnung kostet es extra. Frage nach, wiederhole die Erklärung deines Partners und vereinbare einen nächsten Schritt.",
+				"model": "My booking says breakfast is included, but it's on the bill. Could you check? So the charge was added by mistake, and you'll print a new bill. Is that right?",
+				"criteria": [
+					"Zeige die widersprüchlichen Angaben.",
+					"Fasse die Erklärung des Partners zusammen.",
+					"Bestätige den nächsten Schritt."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Konflikt lösen",
+			"tiles": [
+				{
+					"label": "Buchung klären",
+					"detail": ""
+				},
+				{
+					"label": "Zimmernummer prüfen",
+					"detail": ""
+				},
+				{
+					"label": "Lösung bestätigen",
+					"detail": ""
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e8-job-words",
+		"stage": "language",
+		"title": "Apply for a job",
+		"skill": "Phrasal verbs, feste Wortpaare und people im Bewerbungskontext verwenden",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Lerne „apply for a job“ und „fill in a form“ als ganze Wendungen. Bei „take a seat“ gehört take fest zu seat. Im Alltag heißt es „three people“. „Persons“ findest du eher in formellen Angaben wie „Maximum: six persons“."
+		],
+		"takeaway": "Speichere Verb und Ergänzung zusammen und beachte den Sprachstil.",
+		"material": "Interview notice: Three people are waiting outside. Please take a seat and fill in this form if you want to apply for the helper job. The lift sign says “Maximum: six persons”. At the theatre, helpers sometimes do their hair before they put on a costume.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which wording sounds natural when you tell a friend how many visitors are waiting?",
+			"answer": "Three people are waiting.",
+			"wrong": [
+				"Three person are waiting.",
+				"Three peoples are waiting."
+			],
+			"explanation": "Für drei einzelne Personen benutzt du im Alltag people."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: Please … in this form.",
+				"answers": [
+					"fill"
+				],
+				"feedback": "Die ganze Wendung lautet „fill in a form“."
+			},
+			{
+				"prompt": "Complete: I'd like to apply … the job.",
+				"answers": [
+					"for"
+				],
+				"feedback": "Zur Stelle gehört „apply for“."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ein Platz im Wartebereich",
+					"before": "Please take a",
+					"after": ".",
+					"options": [
+						"seat",
+						"job",
+						"form"
+					],
+					"answer": "seat",
+					"explanation": "„Take a seat“ bietet einen Sitzplatz an."
+				},
+				{
+					"label": "Formelles Aufzugschild",
+					"before": "Maximum: six",
+					"after": ".",
+					"options": [
+						"persons",
+						"person",
+						"peoples"
+					],
+					"answer": "persons",
+					"explanation": "„Persons“ ist eine mögliche formelle Pluralform."
+				},
+				{
+					"label": "Haare richten",
+					"before": "Actors often",
+					"after": "before a show.",
+					"options": [
+						"do their hair",
+						"take their hair",
+						"fill in their hair"
+					],
+					"answer": "do their hair",
+					"explanation": "Die feste Verbindung lautet „do your hair“."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe drei englische Anweisungen oder Fragen für einen Bewerber. Nutze apply for, fill in und take a seat.",
+				"model": "Would you like to apply for the job? Please fill in this form. Then take a seat.",
+				"criteria": [
+					"Verwende apply for mit einer Stelle.",
+					"Nenne ein Formular mit fill in.",
+					"Biete einen Sitzplatz an."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Du betreust den Empfang eines Theaters. Schreibe eine kurze Anweisung für wartende Bewerber und gib die Aufzugsgrenze weiter.",
+				"model": "Please take a seat and fill in the form. There are three people waiting already. The lift sign says “Maximum: six persons”.",
+				"criteria": [
+					"Nutze zwei feste Wendungen.",
+					"Verwende people für die Wartenden.",
+					"Gib die formelle Anzeige korrekt wieder."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Wendungen",
+			"tiles": [
+				{
+					"label": "apply for",
+					"detail": "a job"
+				},
+				{
+					"label": "fill in",
+					"detail": "a form"
+				},
+				{
+					"label": "take",
+					"detail": "a seat"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-gerund",
+		"stage": "language",
+		"title": "Looking forward to Saturday",
+		"skill": "Nach look forward to die ing-Form nutzen und einen that-Satz anschließen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"In „I look forward to meeting you“ gehört to zur Wendung „look forward to“. Folgt ein Verb, steht es in der ing-Form. In „I think that I can help“ leitet that dagegen einen Nebensatz mit Subjekt und Verb ein."
+		],
+		"takeaway": "Nach look forward to folgt ein Nomen oder ein Verb mit ing.",
+		"material": "I'm writing to apply for the camp job. I think that I can help with outdoor games. I enjoy working with younger children. At our school I help new players on Fridays. I look forward to meeting you and hearing more about the camp.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which ending fits a formal email?",
+			"answer": "I look forward to hearing from you.",
+			"wrong": [
+				"I look forward to hear from you.",
+				"I look forward hear from you."
+			],
+			"explanation": "Auf „look forward to“ folgt hier hearing."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: I look forward to … (meet) your team.",
+				"answers": [
+					"meeting"
+				],
+				"feedback": "To gehört hier zur Wendung."
+			},
+			{
+				"prompt": "Complete: I think … I can help. (one linking word)",
+				"answers": [
+					"that"
+				],
+				"feedback": "Der Nebensatz beginnt mit that."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Erwartung ausdrücken",
+					"before": "I look forward to",
+					"after": ".",
+					"options": [
+						"helping at camp",
+						"help at camp",
+						"to help at camp"
+					],
+					"answer": "helping at camp",
+					"explanation": "Nach „look forward to“ folgt die ing-Form."
+				},
+				{
+					"label": "Mögen ausdrücken",
+					"before": "I enjoy",
+					"after": ".",
+					"options": [
+						"working outdoors",
+						"work outdoors",
+						"to working outdoors"
+					],
+					"answer": "working outdoors",
+					"explanation": "Nach „enjoy“ folgt bei einem Verb die ing-Form."
+				},
+				{
+					"label": "Einschätzung ergänzen",
+					"before": "I think that",
+					"after": ".",
+					"options": [
+						"we can start at nine",
+						"starting at nine",
+						"to start at nine"
+					],
+					"answer": "we can start at nine",
+					"explanation": "Der that-Satz hat ein eigenes Subjekt und Verb."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe zwei Schlusssätze für eine Bewerbung. Nutze look forward to und I think that.",
+				"model": "I think that I can help your team. I look forward to meeting you.",
+				"criteria": [
+					"Bilde einen vollständigen that-Satz.",
+					"Setze nach look forward to eine ing-Form.",
+					"Wähle einen höflichen Schluss."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Antworte auf eine Einladung zum Gespräch. Sag, worauf du dich freust und warum du gut zur Arbeit mit Kindern passt.",
+				"model": "Thank you for inviting me. I enjoy teaching games, so I think that I can help with the younger group. I look forward to visiting the camp.",
+				"criteria": [
+					"Reagiere auf die Einladung.",
+					"Begründe die Eignung mit einem that-Satz.",
+					"Nutze look forward to und ing."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zwei Bausteine",
+			"tiles": [
+				{
+					"label": "look forward to → meeting you",
+					"detail": ""
+				},
+				{
+					"label": "think that → I can help",
+					"detail": ""
+				},
+				{
+					"label": "enjoy → working with children",
+					"detail": ""
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-modals",
+		"stage": "language",
+		"title": "Able or allowed?",
+		"skill": "Fähigkeit und Erlaubnis mit Ersatzformen ausdrücken",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"„Can“ kann Fähigkeit oder Erlaubnis ausdrücken. „Be able to“ macht eine Fähigkeit deutlich. „Be allowed to“ bezeichnet eine Erlaubnis. Mit „was/were“ kannst du vergangene Fähigkeiten oder Regeln beschreiben: „We were allowed to use the hall.“"
+		],
+		"takeaway": "Be able to fragt nach Können, be allowed to nach Dürfen.",
+		"material": "Camp welcome: Lucy is able to fix a bicycle. Helpers are allowed to use the workshop when Lee is there. Last year the campers were not allowed to enter alone. After training, helpers will be able to check the brakes themselves.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence describes permission?",
+			"answer": "We are allowed to use the workshop.",
+			"wrong": [
+				"We are able to fix a bicycle.",
+				"We know how to check the brakes."
+			],
+			"explanation": "„Allowed“ sagt, was die Regeln gestatten."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: Lucy is … to fix a bicycle.",
+				"answers": [
+					"able"
+				],
+				"feedback": "Lucy hat die Fertigkeit."
+			},
+			{
+				"prompt": "Complete: We are … to use the workshop with Lee.",
+				"answers": [
+					"allowed"
+				],
+				"feedback": "Lee muss für die Erlaubnis dabei sein."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Verbot in der Vergangenheit",
+					"before": "Last year campers",
+					"after": "to enter alone.",
+					"options": [
+						"were not allowed",
+						"are allowed",
+						"were able"
+					],
+					"answer": "were not allowed",
+					"explanation": "Die Regel war ein Verbot im letzten Jahr."
+				},
+				{
+					"label": "Erlernte Fähigkeit",
+					"before": "After training they will be",
+					"after": "to check the brakes.",
+					"options": [
+						"able",
+						"allowed",
+						"allow"
+					],
+					"answer": "able",
+					"explanation": "Training baut hier Können auf."
+				},
+				{
+					"label": "Frage nach einer Erlaubnis",
+					"before": "Are we",
+					"after": "to use the workshop today?",
+					"options": [
+						"allowed",
+						"able to be",
+						"allowing"
+					],
+					"answer": "allowed",
+					"explanation": "Die Frage klärt, ob es heute gestattet ist."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe einen englischen Satz über Lucys Können und einen über die Werkstattregel.",
+				"model": "Lucy is able to fix a bicycle. Helpers are allowed to use the workshop when Lee is there.",
+				"criteria": [
+					"Nenne Lucys Fähigkeit.",
+					"Formuliere eine Erlaubnis.",
+					"Nenne die Bedingung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Im neuen Camp darfst du erst nach einer Einweisung allein an Werkzeug. Erkläre einer Freundin auf Englisch, was danach erlaubt ist und was sie nach dem Training können wird.",
+				"model": "After the safety talk, you'll be allowed to use tools on your own. After the bike training, you'll be able to check the brakes.",
+				"criteria": [
+					"Nutze allowed für die Regel.",
+					"Nutze able für die Fähigkeit.",
+					"Verwende die Zukunftsform."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Fähigkeit oder Regel?",
+			"tiles": [
+				{
+					"label": "able",
+					"detail": "Können"
+				},
+				{
+					"label": "allowed",
+					"detail": "Dürfen"
+				},
+				{
+					"label": "is / were / will be",
+					"detail": "Zeit"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-comparison",
+		"stage": "language",
+		"title": "As quick as the train?",
+		"skill": "Gleichheit vergleichen und Adjektive von Adverbien unterscheiden",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"„As quick as“ vergleicht zwei Dinge auf derselben Skala. „Not as quick as“ verneint die Gleichheit. „A careful driver“ beschreibt eine Person; „drives carefully“ beschreibt, wie die Person fährt. Manche Formen bleiben gleich, zum Beispiel fast."
+		],
+		"takeaway": "As + Adjektiv + as vergleicht. Ein Adverb wie carefully beschreibt, wie etwas geschieht.",
+		"material": "Route A takes twenty minutes. Route B also takes twenty minutes. A is as quick as B. The hill route takes forty minutes. It's not as quick as either route. The bus driver is careful and drives carefully on the narrow road. On the main road the bus can go fast.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence correctly compares A and B?",
+			"answer": "A is as quick as B.",
+			"wrong": [
+				"A is quicker than B.",
+				"A is not as quick as B."
+			],
+			"explanation": "Beide dauern zwanzig Minuten."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: A is as quick … B.",
+				"answers": [
+					"as"
+				],
+				"feedback": "Der zweite Vergleichsteil beginnt ebenfalls mit as."
+			},
+			{
+				"prompt": "Complete: She drives … on narrow roads. (careful)",
+				"answers": [
+					"carefully"
+				],
+				"feedback": "Die Form beschreibt die Art des Fahrens."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ungleiche Reisezeiten",
+					"before": "The hill route is",
+					"after": "A.",
+					"options": [
+						"not as quick as",
+						"as quick than",
+						"as quick as"
+					],
+					"answer": "not as quick as",
+					"explanation": "Vierzig Minuten sind länger als zwanzig."
+				},
+				{
+					"label": "Beschreibe die Person",
+					"before": "She's a",
+					"after": "driver.",
+					"options": [
+						"careful",
+						"carefully",
+						"more carefully"
+					],
+					"answer": "careful",
+					"explanation": "Vor dem Nomen driver beschreibt careful die Person."
+				},
+				{
+					"label": "Beschreibe das Tempo",
+					"before": "On the open road the bus goes",
+					"after": ".",
+					"options": [
+						"fast",
+						"fastly",
+						"fastest than"
+					],
+					"answer": "fast",
+					"explanation": "Fast kann auch ein Adverb sein."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Vergleiche zwei gleich schnelle Routen und beschreibe auf Englisch, wie jemand auf der engen Straße fährt.",
+				"model": "A is as quick as B. The driver drives carefully on the narrow road.",
+				"criteria": [
+					"Nutze as … as.",
+					"Verwende carefully.",
+					"Nenne den passenden Ort."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Zwei Züge brauchen je 30 Minuten, ein Bus 45. Empfiehl eine Verbindung und beschreibe, wie der Bus auf engen Straßen fährt.",
+				"model": "The local train is as quick as the express. The bus is not as quick as the train. The driver goes slowly on narrow roads.",
+				"criteria": [
+					"Vergleiche die Züge.",
+					"Vergleiche Bus und Zug.",
+					"Nutze ein passendes Adverb."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vergleich",
+			"tiles": [
+				{
+					"label": "A",
+					"detail": "20 Minuten"
+				},
+				{
+					"label": "B",
+					"detail": "20 Minuten"
+				},
+				{
+					"label": "Hügelroute",
+					"detail": "40 Minuten"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-quantities",
+		"stage": "language",
+		"title": "A few bags, a little water",
+		"skill": "Zählbares und Nichtzählbares unterscheiden und Knappheit ausdrücken",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"„A few“ passt zu zählbaren Dingen im Plural, etwa bags. „A little“ passt zu nicht zählbaren Mengen, etwa water. Ohne a betonen „few“ und „little“, dass die Menge gering ist: „We have little time“ klingt knapper als „a little time“."
+		],
+		"takeaway": "Few zählt Dinge. Little beschreibt eine Menge. Mit a bleibt etwas vorhanden.",
+		"material": "We have a few dry bags and a little water for the walk. We have few spare batteries, so use your torch only when you need it. There is little time before the last bus. Luckily, a few campers can help us pack.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence suggests the time is running out?",
+			"answer": "There is little time before the bus.",
+			"wrong": [
+				"There is a little time before the bus.",
+				"There are a few bags on the bus."
+			],
+			"explanation": "Little ohne a stellt den Mangel heraus."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: We have a … dry bags.",
+				"answers": [
+					"few"
+				],
+				"feedback": "Bags kannst du einzeln zählen."
+			},
+			{
+				"prompt": "Complete: We have a … water.",
+				"answers": [
+					"little"
+				],
+				"feedback": "Water ist als Stoff hier nicht zählbar."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Satz über Helfer",
+					"before": "A",
+					"after": "campers can help.",
+					"options": [
+						"few",
+						"little",
+						"much"
+					],
+					"answer": "few",
+					"explanation": "Campers ist ein zählbarer Plural."
+				},
+				{
+					"label": "Mangel betonen",
+					"before": "There is",
+					"after": "time; we must hurry.",
+					"options": [
+						"little",
+						"a few",
+						"few"
+					],
+					"answer": "little",
+					"explanation": "Time steht hier für eine nicht zählbare Dauer."
+				},
+				{
+					"label": "Batterien sparen",
+					"before": "We have",
+					"after": "spare batteries, so save power.",
+					"options": [
+						"few",
+						"little",
+						"much"
+					],
+					"answer": "few",
+					"explanation": "Few passt zu Plural und unterstreicht den Mangel."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Sag auf Englisch, welche Vorräte in kleiner Menge vorhanden sind und wo ein Mangel besteht.",
+				"model": "We have a few bags and a little water, but we have few spare batteries.",
+				"criteria": [
+					"Nutze a few mit einem Plural.",
+					"Nutze a little mit einer Menge.",
+					"Nenne einen Mangel mit few."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Für ein Picknick gibt es drei Äpfel, etwas Saft und kaum Zeit. Schreibe eine kurze Empfehlung für deine Gruppe.",
+				"model": "We have a few apples and a little juice. There is little time, so let's pack now.",
+				"criteria": [
+					"Drücke die Apfelzahl mit a few aus.",
+					"Beschreibe den Saft mit a little.",
+					"Begründe die Eile mit little."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zählen oder messen?",
+			"tiles": [
+				{
+					"label": "bags",
+					"detail": "a few"
+				},
+				{
+					"label": "water",
+					"detail": "a little"
+				},
+				{
+					"label": "time is short",
+					"detail": "little"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-reflexives",
+		"stage": "language",
+		"title": "I hurt myself",
+		"skill": "Reflexivpronomen passend zum Subjekt auswählen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Ein Reflexivpronomen verweist auf das Subjekt zurück. In „I cut myself“ ist dieselbe Person Handelnde und Betroffene. In „I called her“ sind es zwei verschiedene Personen. Achte besonders auf yourself für eine Person und yourselves für mehrere.",
+			"Diese Pronomen heißen auf Englisch reflexive pronouns. Außer den Formen in der Übersicht gibt es auch herself zu she, itself zu it und themselves zu they."
+		],
+		"takeaway": "Sind Subjekt und betroffenes Objekt gleich, kann ein Reflexivpronomen stehen.",
+		"material": "At camp I cut myself while making lunch. Noah burned himself on a hot pan. Our coach asked us, “Did you hurt yourselves?” We looked at ourselves in the first-aid room mirror and saw that we were all right.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence says that Noah burned his own skin?",
+			"answer": "Noah burned himself.",
+			"wrong": [
+				"Noah burned me.",
+				"Noah helped her."
+			],
+			"explanation": "Himself verweist auf Noah zurück."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: I hurt … when I fell.",
+				"answers": [
+					"myself"
+				],
+				"feedback": "Das Subjekt I und das Objekt bezeichnen dieselbe Person."
+			},
+			{
+				"prompt": "Complete: Noah hurt … when he fell.",
+				"answers": [
+					"himself"
+				],
+				"feedback": "Zu Noah beziehungsweise he gehört himself."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Eine Person ansprechen",
+					"before": "Did you hurt",
+					"after": ", Sam?",
+					"options": [
+						"yourself",
+						"yourselves",
+						"myself"
+					],
+					"answer": "yourself",
+					"explanation": "Der Name Sam markiert eine angesprochene Person."
+				},
+				{
+					"label": "Die ganze Gruppe ansprechen",
+					"before": "Did you hurt",
+					"after": ", campers?",
+					"options": [
+						"yourselves",
+						"yourself",
+						"ourselves"
+					],
+					"answer": "yourselves",
+					"explanation": "Campers zeigt, dass mehrere Personen angesprochen werden."
+				},
+				{
+					"label": "Von uns berichten",
+					"before": "We saw",
+					"after": "in the mirror.",
+					"options": [
+						"ourselves",
+						"themselves",
+						"myself"
+					],
+					"answer": "ourselves",
+					"explanation": "Subjekt und Spiegelbild gehören zur selben Gruppe."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Beschreibe auf Englisch, was dir und Noah passiert ist.",
+				"model": "I cut myself. Noah burned himself. We checked ourselves in the mirror.",
+				"criteria": [
+					"Verwende myself.",
+					"Verwende himself.",
+					"Verwende ein Pronomen zu we."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Du hilfst nach einem Sturz. Sprich erst einen Jugendlichen und dann seine zwei Freunde an. Berichte anschließend, dass ihr euch überprüft habt.",
+				"model": "Did you hurt yourself, Max? Did you hurt yourselves, Lily and Pat? We checked ourselves and called the coach.",
+				"criteria": [
+					"Unterscheide Einzahl und Mehrzahl.",
+					"Frage beide Adressaten passend.",
+					"Berichte mit ourselves."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Wer ist betroffen?",
+			"tiles": [
+				{
+					"label": "I → myself",
+					"detail": ""
+				},
+				{
+					"label": "he → himself",
+					"detail": ""
+				},
+				{
+					"label": "you (mehrere) → yourselves",
+					"detail": ""
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-emphasis",
+		"stage": "language",
+		"title": "I built it myself",
+		"skill": "Im M-Zug Reflexivpronomen zur Betonung von Personen einsetzen",
+		"tracks": [
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"In „I hurt myself“ beantwortet myself die Frage „Wen?“. In „I repaired it myself“ ist it schon das Objekt. Myself hebt hervor, wer die Arbeit persönlich getan hat. Nimm die Betonung probeweise weg: „I repaired it“ bleibt vollständig."
+		],
+		"takeaway": "Ein betontes myself kann entfallen; ein nötiges Rückbezug-Objekt erfüllt eine Satzfunktion.",
+		"material": "Maya hurt herself while fixing the lamp. She put on a plaster herself. We repaired the cable ourselves during the supervised workshop. The teacher herself checked it before anyone used it.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence stresses that Maya did the work personally?",
+			"answer": "Maya fixed it herself.",
+			"wrong": [
+				"Maya hurt herself.",
+				"Maya helped her friend."
+			],
+			"explanation": "It ist das Objekt und herself betont, wer es gemacht hat."
+		},
+		"practice": [
+			{
+				"prompt": "Complete with emphasis: We wrote the script … .",
+				"answers": [
+					"ourselves"
+				],
+				"feedback": "Das Objekt „the script“ steht bereits im Satz."
+			},
+			{
+				"prompt": "Complete: The teacher … checked the work.",
+				"answers": [
+					"herself"
+				],
+				"feedback": "Hier steht die Betonung direkt beim Subjekt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Objekt oder Betonung?",
+					"before": "In “Maya hurt herself”, herself names",
+					"after": ".",
+					"options": [
+						"the person affected",
+						"the lamp",
+						"the place"
+					],
+					"answer": "the person affected",
+					"explanation": "Maya und die betroffene Person sind dieselbe Person."
+				},
+				{
+					"label": "Auslassprobe",
+					"before": "“We repaired the cable ourselves” can become",
+					"after": ".",
+					"options": [
+						"We repaired the cable",
+						"We cable ourselves",
+						"We repaired ourselves"
+					],
+					"answer": "We repaired the cable",
+					"explanation": "Ohne Betonung bleiben Tätigkeit und Objekt erhalten."
+				},
+				{
+					"label": "Betone die Handelnden",
+					"before": "The students",
+					"after": "chose the pictures.",
+					"options": [
+						"themselves",
+						"himself",
+						"itself"
+					],
+					"answer": "themselves",
+					"explanation": "Das Pronomen richtet sich nach dem Plural students."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Bilde zum Lampenbeispiel einen Satz über einen Rückbezug und einen über eine Betonung.",
+				"model": "Maya hurt herself. She put on a plaster herself.",
+				"criteria": [
+					"Nenne beim Rückbezug die betroffene Person.",
+					"Nimm im zweiten Satz ein eigenes Objekt.",
+					"Betone, wer es tat."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Berichte auf Englisch über ein Schulprojekt. Betone zwei Personen oder Gruppen und erkläre, was beim Weglassen der Betonung passiert.",
+				"model": "We painted the signs ourselves. The head teacher herself chose the colours. Both sentences still make sense without ourselves and herself.",
+				"criteria": [
+					"Verwende zwei passende Betonungspronomen.",
+					"Benenne beide Tätigkeiten.",
+					"Erkläre die Auslassprobe."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Satzprobe",
+			"tiles": [
+				{
+					"label": "She hurt herself.",
+					"detail": "Wer ist betroffen?"
+				},
+				{
+					"label": "She fixed it herself.",
+					"detail": "Wer tat es?"
+				},
+				{
+					"label": "She fixed it.",
+					"detail": "vollständiger Satz"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-relative",
+		"stage": "language",
+		"title": "The person who helps visitors",
+		"skill": "Mit who, which und that genauer sagen, wen oder was du meinst",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Ein bestimmender Relativsatz grenzt ein Nomen ein. „The helper who speaks Spanish“ wählt eine Person aus. „The bus which goes to the camp“ wählt eine Sache aus. In solchen bestimmenden Sätzen kann that beide einleiten; es steht hier kein Komma.",
+			"In einem englischen Nachschlagewerk findest du diese Sätze unter defining relative clauses. In unseren Beispielen steht das Relativpronomen für das Subjekt des Relativsatzes und bleibt deshalb stehen."
+		],
+		"takeaway": "Who bezieht sich auf Menschen, which auf Sachen; that passt in diesen Sätzen zu beiden.",
+		"material": "The guide who speaks Spanish is at the first desk. The bus which goes to the campsite is outside. Pick the bag that has a blue label. The ticket that includes breakfast costs more.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence identifies a particular bag?",
+			"answer": "Pick the bag that has a blue label.",
+			"wrong": [
+				"Pick any bag by the door.",
+				"The bag is useful."
+			],
+			"explanation": "Der Relativsatz grenzt die Tasche nach dem Etikett ein."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: The guide … speaks Spanish is at the first desk. (use who or that)",
+				"answers": [
+					"who",
+					"that"
+				],
+				"feedback": "Der Relativsatz beschreibt eine Person."
+			},
+			{
+				"prompt": "Complete: The bus … goes to camp is outside. (use which or that)",
+				"answers": [
+					"which",
+					"that"
+				],
+				"feedback": "Der Bus ist eine Sache."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Person eingrenzen",
+					"before": "The helper",
+					"after": "works on Saturdays is Jo.",
+					"options": [
+						"who",
+						"where",
+						"what"
+					],
+					"answer": "who",
+					"explanation": "Who nimmt die Person helper wieder auf."
+				},
+				{
+					"label": "Sache eingrenzen",
+					"before": "Take the bus",
+					"after": "stops at the lake.",
+					"options": [
+						"which",
+						"who",
+						"when"
+					],
+					"answer": "which",
+					"explanation": "Which verweist auf den Bus."
+				},
+				{
+					"label": "Einsetzbarkeit von that",
+					"before": "Which pair can use that here?",
+					"after": "",
+					"options": [
+						"A helper and a bag",
+						"Only a helper",
+						"Only a bag"
+					],
+					"answer": "A helper and a bag",
+					"explanation": "That kann hier Personen und Sachen bestimmen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erkläre auf Englisch, welcher Guide und welcher Bus gemeint sind.",
+				"model": "The guide who speaks Spanish is at the first desk. The bus which goes to the campsite is outside.",
+				"criteria": [
+					"Bestimme eine Person mit who.",
+					"Bestimme eine Sache mit which.",
+					"Verwende einen Relativsatz ohne Komma."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ein Freund sucht eine Person für französische Auskünfte und ein Ticket mit Gepäck. Gib ihm auf Englisch zwei eindeutige Hinweise, einen mit that.",
+				"model": "Ask for the guide who speaks French. Buy the ticket that includes a bag.",
+				"criteria": [
+					"Identifiziere eine Person.",
+					"Identifiziere ein Ticket.",
+					"Verwende that in einem bestimmenden Satz."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Relativsatz",
+			"tiles": [
+				{
+					"label": "the guide → who speaks Spanish",
+					"detail": ""
+				},
+				{
+					"label": "the bus → which goes to camp",
+					"detail": ""
+				},
+				{
+					"label": "the bag → that has a blue label",
+					"detail": ""
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-future",
+		"stage": "language",
+		"title": "The train leaves at eight",
+		"skill": "Fahrplan und Absicht im Englischen unterscheiden und ausdrücken",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Die Absicht aus Englisch 7 kannst du jetzt selbst formulieren: „We are going to visit the museum.“ Für feste Zeiten in einem Fahrplan oder Programm steht häufig das simple present: „The train leaves at eight.“ Auch ein zukünftiger Zeitpunkt kann also im simple present stehen."
+		],
+		"takeaway": "Fahrplan: einfache Gegenwartsform. Eigene Absicht: am, is oder are + going to + Grundform.",
+		"material": "The train leaves at eight and arrives at nine. We are going to meet Sam at the station. The museum opens at ten. I'm going to buy snacks before the visit. The last bus goes at six.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence expresses a personal intention?",
+			"answer": "I'm going to buy snacks.",
+			"wrong": [
+				"The train arrives at nine.",
+				"The museum opens at ten."
+			],
+			"explanation": "I'm going to leitet einen persönlichen Plan ein."
+		},
+		"practice": [
+			{
+				"prompt": "Complete with the timetable form: The train … at eight. (leave)",
+				"answers": [
+					"leaves"
+				],
+				"feedback": "Zum Subjekt the train kommt im simple present ein s."
+			},
+			{
+				"prompt": "Complete the plan: They … going to visit the museum.",
+				"answers": [
+					"are"
+				],
+				"feedback": "Zum Plural they passt are."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Feste Öffnungszeit",
+					"before": "The museum",
+					"after": "at ten.",
+					"options": [
+						"opens",
+						"open",
+						"opening"
+					],
+					"answer": "opens",
+					"explanation": "Das Museum ist dritte Person Singular im simple present."
+				},
+				{
+					"label": "Plan in der ersten Person",
+					"before": "I",
+					"after": "buy snacks.",
+					"options": [
+						"am going to",
+						"is going to",
+						"going to"
+					],
+					"answer": "am going to",
+					"explanation": "I braucht am vor going to."
+				},
+				{
+					"label": "Plan einer anderen Person",
+					"before": "Sam",
+					"after": "meet us outside.",
+					"options": [
+						"is going to",
+						"are going to",
+						"am going to"
+					],
+					"answer": "is going to",
+					"explanation": "Zum Namen Sam gehört is."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Fahrplanangabe und eine eigene Absicht für den Ausflug.",
+				"model": "The train leaves at eight. I am going to meet Sam at the station.",
+				"criteria": [
+					"Nenne eine feste Zeit.",
+					"Nutze am going to für einen Plan.",
+					"Schreibe zwei vollständige Sätze."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ein Bus fährt um sieben und kommt um acht an. Du planst, vorher Wasser zu kaufen. Informiere deine Gruppe auf Englisch.",
+				"model": "The bus leaves at seven and arrives at eight. I am going to buy water before we leave.",
+				"criteria": [
+					"Gib beide Fahrplanzeiten im simple present an.",
+					"Formuliere deine Absicht mit going to.",
+					"Mach die Reihenfolge deutlich."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zwei Zukunftssignale",
+			"tiles": [
+				{
+					"label": "Fahrplan",
+					"detail": "leaves at eight"
+				},
+				{
+					"label": "Absicht",
+					"detail": "are going to meet Sam"
+				},
+				{
+					"label": "Programm",
+					"detail": "opens at ten"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-duration",
+		"stage": "language",
+		"title": "For two years, since October",
+		"skill": "Beim present perfect Dauer und Startpunkt unterscheiden",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"In Englisch 7 hast du Erfahrungen mit „ever“ und „never“ ausgedrückt. Beim present perfect mit for und since geht es hier um etwas, das früher begann und noch gilt. „I've lived here for two years“ gibt die Dauer an. „I've lived here since October“ nennt den Start."
+		],
+		"takeaway": "For steht bei einer Zeitspanne. Since steht beim Startpunkt. Have oder has steht vor dem past participle.",
+		"material": "At the club: I've helped here for two years, and I still work on Saturdays. Kim has been a member since October. We have known each other since last winter. Our coach has worked here for a long time.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase introduces a starting point?",
+			"answer": "since October",
+			"wrong": [
+				"for two years",
+				"for a long time"
+			],
+			"explanation": "October ist hier der Beginn einer Zeitspanne."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: I've worked here … two years.",
+				"answers": [
+					"for"
+				],
+				"feedback": "Two years gibt die Länge der Zeitspanne an."
+			},
+			{
+				"prompt": "Complete: Kim has been a member … October.",
+				"answers": [
+					"since"
+				],
+				"feedback": "October bezeichnet hier einen Zeitpunkt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Hilfsverb zu Kim",
+					"before": "Kim",
+					"after": "been a member since October.",
+					"options": [
+						"has",
+						"have",
+						"is"
+					],
+					"answer": "has",
+					"explanation": "Beim present perfect steht has für die dritte Person Singular."
+				},
+				{
+					"label": "Dauer mit Plural",
+					"before": "We have known each other",
+					"after": ".",
+					"options": [
+						"for two years",
+						"since two years",
+						"for last winter"
+					],
+					"answer": "for two years",
+					"explanation": "Two years ist eine Zeitspanne."
+				},
+				{
+					"label": "Startpunkt mit Artikel",
+					"before": "I've helped here",
+					"after": ".",
+					"options": [
+						"since the start of term",
+						"for the start of term",
+						"since three weeks"
+					],
+					"answer": "since the start of term",
+					"explanation": "Der Start des Schuljahres ist der Bezugspunkt."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe zwei englische Sätze über aktuelle Erfahrungen im Club. Nenne eine Dauer und einen Startpunkt.",
+				"model": "I've helped at the club for two years. Kim has been a member since October.",
+				"criteria": [
+					"Bilde have oder has mit Partizip.",
+					"Nutze for für eine Dauer.",
+					"Nutze since für den Start."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Stell bei einer Bewerbung zwei noch laufende Aktivitäten vor. Du hilfst seit letztem Herbst in einer Bibliothek und trainierst seit drei Jahren in einer Mannschaft.",
+				"model": "I've helped at the library since last autumn. I've played on a team for three years.",
+				"criteria": [
+					"Beschreibe beide laufenden Aktivitäten.",
+					"Nutze since mit Herbst.",
+					"Nutze for mit drei Jahren."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Von früher bis jetzt",
+			"tiles": [
+				{
+					"label": "since October",
+					"detail": "Start"
+				},
+				{
+					"label": "for two years",
+					"detail": "Länge"
+				},
+				{
+					"label": "still works",
+					"detail": "gilt jetzt"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-word-order",
+		"stage": "language",
+		"title": "Carefully at the station",
+		"skill": "In Aussagen und Fragen Angaben zu Art, Ort und Zeit ordnen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Beginne die Aussage mit Subjekt, Verb und bei Bedarf Objekt. Wenn alle drei Angaben am Ende stehen, ist Art und Weise → Ort → Zeit ein guter Grundbauplan. „Mia checked the bags carefully at the station yesterday.“ In einer Frage wie „How did Mia check the bags?“ steht did vor dem Subjekt.",
+			"Adverbs of manner beschreiben die Art (carefully), adverbs of place den Ort (here) und adverbs of time die Zeit (yesterday). Eine Ortsangabe kann auch aus mehreren Wörtern bestehen, etwa „at the station“."
+		],
+		"takeaway": "Lass das Objekt beim Verb. Am Schluss folgt häufig Wie → Wo → Wann.",
+		"material": "Mia checked the bags carefully at the station yesterday. She didn't check the tickets there. Did Mia check the bags yesterday? Yes, she did. Where did she check them? At the station. How did she check them? Carefully.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which question asks about the way Mia checked the bags?",
+			"answer": "How did Mia check the bags?",
+			"wrong": [
+				"Where did Mia check the bags?",
+				"When did Mia check the bags?"
+			],
+			"explanation": "How fragt hier nach der Art und Weise."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: Where did Mia … the bags? (check)",
+				"answers": [
+					"check"
+				],
+				"feedback": "Nach did steht die Grundform."
+			},
+			{
+				"prompt": "Complete: Mia … check the tickets there. (negative)",
+				"answers": [
+					"didn't",
+					"did not"
+				],
+				"feedback": "Die Verneinung in der Vergangenheit braucht did not plus Grundform."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Baue den Satzanfang",
+					"before": "",
+					"after": "",
+					"options": [
+						"Mia checked the bags",
+						"Checked Mia the bags",
+						"Mia the bags checked"
+					],
+					"answer": "Mia checked the bags",
+					"explanation": "Subjekt, Verb und Objekt bilden den Satzkern."
+				},
+				{
+					"label": "Ordne die Angaben",
+					"before": "Mia checked the bags",
+					"after": ".",
+					"options": [
+						"carefully at the station yesterday",
+						"at yesterday carefully the station",
+						"yesterday station carefully at"
+					],
+					"answer": "carefully at the station yesterday",
+					"explanation": "Art, Ort und Zeit sind hier sinnvoll nachgestellt."
+				},
+				{
+					"label": "Frage nach dem Ort",
+					"before": "",
+					"after": "",
+					"options": [
+						"Where did Mia check the bags",
+						"Where Mia checked the bags",
+						"Where did Mia checked the bags"
+					],
+					"answer": "Where did Mia check the bags",
+					"explanation": "Nach did kommt check ohne Vergangenheitsendung."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe den englischen Beispielsatz und eine Frage nach dem Zeitpunkt.",
+				"model": "Mia checked the bags carefully at the station yesterday. When did Mia check the bags?",
+				"criteria": [
+					"Verwende die Reihenfolge SVO.",
+					"Ordne die drei Angaben.",
+					"Bilde die Frage mit did und Grundform."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Nimm an, Noah hat gestern im Camp die Schilder schnell aufgehängt. Formuliere die Aussage, verneine, dass er die Karten aufgehängt hat, und frage nach dem Ort.",
+				"model": "Noah put up the signs quickly at the camp yesterday. He didn't put up the maps. Where did he put up the signs?",
+				"criteria": [
+					"Ordne Art, Ort und Zeit verständlich.",
+					"Verneine mit didn't.",
+					"Frage mit where und did."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Satzbau",
+			"tiles": [
+				{
+					"label": "Mia checked the bags",
+					"detail": "SVO"
+				},
+				{
+					"label": "carefully",
+					"detail": "wie"
+				},
+				{
+					"label": "at the station yesterday",
+					"detail": "wo + wann"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-passive",
+		"stage": "language",
+		"title": "Was born, is made",
+		"skill": "Einfache Passivformen in Kurzbiografie und Produkttext verstehen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Beim Lesen eines Passivsatzes achtest du darauf, was mit der Person oder Sache passiert. „Lena was born in June“ heißt „Lena wurde im Juni geboren“. „Is made“ bezeichnet hier einen gegenwärtigen Herstellungsvorgang, „was made“ einen vergangenen. Wer etwas herstellt, muss nicht genannt werden."
+		],
+		"takeaway": "Bei is oder was + Partizip hilft dir das Subjekt: Was geschieht mit ihm?",
+		"material": "Lena was born in June. Her first kite was made by her grandfather. Today she works in a workshop. Each kite is made from paper and thin sticks. A new model was tested last week.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was erfahren wir über das neue Modell?",
+			"answer": "Es wurde letzte Woche getestet.",
+			"wrong": [
+				"Es hat selbst letzte Woche etwas getestet.",
+				"Es wird erst nächste Woche getestet."
+			],
+			"explanation": "„Was tested“ bezeichnet hier einen vergangenen Test."
+		},
+		"practice": [
+			{
+				"prompt": "What material is used with thin sticks? (one word)",
+				"answers": [
+					"paper"
+				],
+				"feedback": "„Made from“ leitet hier die Materialien ein."
+			},
+			{
+				"prompt": "Who made Lena's first kite? (her …)",
+				"answers": [
+					"her grandfather"
+				],
+				"feedback": "Die by-Angabe nennt hier die handelnde Person."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Finde den Zeitbezug von „was born“.",
+					"before": "",
+					"after": "",
+					"options": [
+						"Vergangenheit",
+						"Gegenwart",
+						"Zukunft"
+					],
+					"answer": "Vergangenheit",
+					"explanation": "Was weist auf die Vergangenheit."
+				},
+				{
+					"label": "Bestimme die Aussage von „is made“.",
+					"before": "",
+					"after": "",
+					"options": [
+						"Jeder Drachen wird hergestellt.",
+						"Jeder Drachen stellt etwas her.",
+						"Die Werkstatt entsteht gerade."
+					],
+					"answer": "Jeder Drachen wird hergestellt.",
+					"explanation": "Each kite bezeichnet den Gegenstand, an dem gehandelt wird."
+				},
+				{
+					"label": "Finde den Handelnden beim ersten Drachen.",
+					"before": "",
+					"after": "",
+					"options": [
+						"Lenas Großvater",
+						"Lenas Modell",
+						"Der Käufer"
+					],
+					"answer": "Lenas Großvater",
+					"explanation": "In diesem Satz nennt „by her grandfather“ die Person."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Erkläre auf Deutsch, wann Lena geboren wurde und wer den ersten Drachen gebaut hat.",
+				"model": "Lena wurde im Juni geboren. Ihr erster Drachen wurde von ihrem Großvater hergestellt.",
+				"criteria": [
+					"Entnimm den Geburtsmonat.",
+					"Erkenne den ersten Drachen als hergestellten Gegenstand.",
+					"Nenne den Hersteller."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Auf einem Schild steht „These bags are made from old sails. The first bag was made in 2020.“ Erkläre auf Deutsch beide Aussagen und ihren Zeitbezug.",
+				"model": "Die Taschen werden aus alten Segeln hergestellt. Die erste Tasche wurde 2020 hergestellt. Der erste Satz beschreibt die Herstellung heute allgemein; der zweite ein Ereignis in der Vergangenheit.",
+				"criteria": [
+					"Nenne das Ausgangsmaterial.",
+					"Ordne beide Aussagen zeitlich ein.",
+					"Entnimm das Jahr korrekt."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Was passiert womit?",
+			"tiles": [
+				{
+					"label": "Lena",
+					"detail": "Geburt"
+				},
+				{
+					"label": "Drachen",
+					"detail": "Herstellung"
+				},
+				{
+					"label": "Modell",
+					"detail": "Test zuletzt"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-sound",
+		"stage": "language",
+		"title": "Say it in phrases",
+		"skill": "Sprechtakte, Betonung und ausgewählte IPA-Zeichen nutzen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"Sprechtakte bündeln Wörter, die zusammengehören. Betone Wörter, die neue Information tragen: „at NINE | by the GATE“. In der Lautschrift steht /ʃ/ für den Anfangslaut von ship und /tʃ/ für den Anfang von chip. Das Betonungszeichen /ˈ/ steht vor der betonten Silbe, etwa in /əˈraɪv/.",
+			"Höre außerdem darauf, wie kurze Wörter in einem Sprechtakt zusammenklingen. In „meet me by the gate“ klingt „the“ vor dem Konsonanten in „gate“ oft kurz und unbetont. Sprich die Wortgruppe zusammen und gib „gate“ mehr Gewicht."
+		],
+		"takeaway": "Sprich in Sinnabschnitten und nutze die Lautschrift für einzelne Laute und Wortbetonung.",
+		"material": "When you arrive at the station, meet me by the ticket machines. Bring your blue bag, and don't forget your lunch. Is the shop by the gate open? Which bus goes to the beach? Let me know when you find out.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word begins with /tʃ/?",
+			"answer": "chip",
+			"wrong": [
+				"ship",
+				"shop"
+			],
+			"explanation": "Bei chip hörst du am Anfang den Laut /tʃ/."
+		},
+		"practice": [
+			{
+				"prompt": "Which word starts with /ʃ/: ship or chip? (one word)",
+				"answers": [
+					"ship"
+				],
+				"feedback": "Ship beginnt mit demselben Laut wie shop."
+			},
+			{
+				"prompt": "In “a-RRIVE”, which syllable is stressed? (first or second)",
+				"answers": [
+					"second"
+				],
+				"feedback": "In /əˈraɪv/ markiert /ˈ/ die zweite Silbe."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Abschnittsgrenze finden",
+					"before": "When you arrive at the station,",
+					"after": ".",
+					"options": [
+						"meet me by the ticket machines",
+						"arrive at",
+						"the ticket"
+					],
+					"answer": "meet me by the ticket machines",
+					"explanation": "Nach der Zeitangabe beginnt die eigentliche Bitte."
+				},
+				{
+					"label": "Betone den korrigierten Ort",
+					"before": "Meet me at the",
+					"after": ", not by the café.",
+					"options": [
+						"GATE",
+						"ME",
+						"AT"
+					],
+					"answer": "GATE",
+					"explanation": "Die neue Ortsinformation soll hörbar herausstechen."
+				},
+				{
+					"label": "Achte auf den Schlusslaut",
+					"before": "Which word ends in /tʃ/?",
+					"after": "",
+					"options": [
+						"beach",
+						"bag",
+						"bus"
+					],
+					"answer": "beach",
+					"explanation": "Der Laut steht in beach am Wortende."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Markiere im ersten Satz die Grenze zwischen Zeitangabe und Aufforderung. Lies ihn mit betonten Schlüsselwörtern vor.",
+				"model": "When you arrive at the STATION | meet me by the TICKET MACHINES.",
+				"criteria": [
+					"Setze die Grenze nach der Zeitangabe.",
+					"Betone die Schlüsselwörter.",
+					"Sprich die Wörter innerhalb einer Gruppe flüssig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Korrigiere im Gespräch den Treffpunkt: Das Café ist falsch, der Flugsteig zählt. Sprich beide Sinnabschnitte und betone, was sich ändert.",
+				"model": "When you arrive | meet me by the GATE, not by the CAFÉ.",
+				"criteria": [
+					"Sprich in Sinnabschnitten.",
+					"Betone beide Orte.",
+					"Korrigiere den Treffpunkt klar."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Sprechgruppen",
+			"tiles": [
+				{
+					"label": "When you arrive at the station",
+					"detail": ""
+				},
+				{
+					"label": "meet me",
+					"detail": ""
+				},
+				{
+					"label": "by the ticket machines",
+					"detail": ""
+				}
+			]
+		},
+		"speaking": true,
+		"listening": true,
+		"listeningAccent": "en-GB"
+	},
+	{
+		"id": "e8-purpose",
+		"stage": "language",
+		"title": "Instead of guessing",
+		"skill": "Statt einer Handlung eine Alternative nennen und mit so that den Zweck erklären",
+		"tracks": [
+			"M"
+		],
+		"bindings": [
+			"E8 1.2"
+		],
+		"paragraphs": [
+			"„Instead of“ führt die ausgelassene Alternative ein. Steht danach ein Verb, nutzt du die ing-Form: „Instead of guessing“. „So that“ führt einen Zweck ein und leitet einen vollständigen Nebensatz ein: „so that everyone can follow“."
+		],
+		"takeaway": "Instead of + ing zeigt die Alternative. So that + Subjekt + Verb erklärt den Zweck.",
+		"material": "Instead of printing a new map, we put a large sign by the door so that everyone could find the room. We asked a helper to repeat the directions instead of guessing. I put the time on the sign so that late visitors could plan their trip.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which words introduce the purpose?",
+			"answer": "so that",
+			"wrong": [
+				"instead of",
+				"in front of"
+			],
+			"explanation": "So that beantwortet hier die Frage „Wozu?“."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: Instead of … (guess), ask for help.",
+				"answers": [
+					"guessing"
+				],
+				"feedback": "Nach instead of folgt bei einem Verb die ing-Form."
+			},
+			{
+				"prompt": "Complete: Repeat it so … everyone can hear.",
+				"answers": [
+					"that"
+				],
+				"feedback": "So that verbindet die Handlung mit dem beabsichtigten Ergebnis."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Wähle die Form",
+					"before": "Instead of",
+					"after": ", we put up a sign.",
+					"options": [
+						"printing a map",
+						"print a map",
+						"to print a map"
+					],
+					"answer": "printing a map",
+					"explanation": "Printing folgt auf instead of."
+				},
+				{
+					"label": "Ergänze den Zweck",
+					"before": "We put up a sign so that",
+					"after": ".",
+					"options": [
+						"visitors could find us",
+						"could finding us",
+						"find us easily"
+					],
+					"answer": "visitors could find us",
+					"explanation": "Der Zweck-Nebensatz braucht Subjekt und Verb."
+				},
+				{
+					"label": "Erkenne die ausgelassene Handlung",
+					"before": "Instead of guessing, we asked Lee. We did not",
+					"after": ".",
+					"options": [
+						"guess",
+						"ask Lee",
+						"speak"
+					],
+					"answer": "guess",
+					"explanation": "Guessing ist die ersetzte Handlung."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Empfehlung mit instead of und erkläre ihren Zweck mit so that.",
+				"model": "Instead of guessing, ask a helper so that you can find the right room.",
+				"criteria": [
+					"Nenne die ausgelassene Handlung.",
+					"Schlage eine Alternative vor.",
+					"Erkläre den Zweck."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Du organisierst eine Führung. Statt lange Listen zu drucken, möchtest du ein großes Schild nutzen, damit auch verspätete Besucher den Treffpunkt finden. Begründe deinen Plan auf Englisch.",
+				"model": "Instead of printing long lists, we'll put a large sign by the entrance so that late visitors can find the meeting point.",
+				"criteria": [
+					"Nutze die ing-Form.",
+					"Benenne die umsetzbare Alternative.",
+					"Bilde einen vollständigen Zweck-Nebensatz."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Alternative und Zweck",
+			"tiles": [
+				{
+					"label": "Instead of printing",
+					"detail": "was wir ließen"
+				},
+				{
+					"label": "we put a sign",
+					"detail": "was wir taten"
+				},
+				{
+					"label": "so that visitors could find us",
+					"detail": "wozu"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-north-america",
+		"stage": "culture",
+		"title": "Canada, the USA and Jamaica",
+		"skill": "Nordamerika und Karibik auf einer Karte verorten und Sprachräume vergleichen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 2",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Eine Landkarte zeigt Orte und Richtungen. Welche Sprachen Menschen vor Ort verwenden, erfährst du aus weiteren Quellen. Englisch und Französisch sind Amtssprachen Kanadas. Auf Jamaika ist Englisch Amtssprache; viele Menschen sprechen auch Jamaikanisch, das auch Patois oder Patwa heißt."
+		],
+		"takeaway": "Trenne Lage, Amtssprache und die Sprachen, die Menschen im Alltag verwenden.",
+		"material": "Canada lies north of the contiguous United States. Alaska is part of the United States and lies west of northwestern Canada. Jamaica is an island in the Caribbean Sea, south of Cuba. Canada has English and French as official languages. First Nations, Inuit and Métis are distinct Indigenous peoples in Canada. In Jamaica, English is official, and Jamaican Patois is also widely spoken.",
+		"materialLabel": "Länderprofil",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8",
+			"canada",
+			"jamaica"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which island on the map lies south of Cuba?",
+			"answer": "Jamaica",
+			"wrong": [
+				"Alaska",
+				"Canada"
+			],
+			"explanation": "Jamaika liegt in der Karibik südlich von Kuba."
+		},
+		"practice": [
+			{
+				"prompt": "Which island is just north of Jamaica? (one name)",
+				"answers": [
+					"Cuba"
+				],
+				"feedback": "Die Karte zeigt Kuba nördlich von Jamaika."
+			},
+			{
+				"prompt": "Name Canada's other official language besides English. (one word)",
+				"answers": [
+					"French"
+				],
+				"feedback": "Auf Bundesebene sind Englisch und Französisch Amtssprachen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Alaska zuordnen",
+					"before": "Alaska is part of",
+					"after": ".",
+					"options": [
+						"the United States",
+						"Canada",
+						"Jamaica"
+					],
+					"answer": "the United States",
+					"explanation": "Alaska ist ein US-Bundesstaat westlich des nordwestlichen Kanadas."
+				},
+				{
+					"label": "Alltag in Jamaika",
+					"before": "Alongside English, many people speak",
+					"after": ".",
+					"options": [
+						"Jamaican Patois",
+						"only French",
+						"only German"
+					],
+					"answer": "Jamaican Patois",
+					"explanation": "Patois ist im jamaikanischen Alltag verbreitet."
+				},
+				{
+					"label": "Vielfalt in Kanada",
+					"before": "",
+					"after": "",
+					"options": [
+						"First Nations, Inuit and Métis are distinct Indigenous peoples",
+						"Everyone in Canada speaks the same languages",
+						"There are no Indigenous languages in Canada"
+					],
+					"answer": "First Nations, Inuit and Métis are distinct Indigenous peoples",
+					"explanation": "Die drei Sammelbezeichnungen stehen für verschiedene indigene Völker und Gemeinschaften."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Nutze die Karte. Beschreibe auf Englisch die Lage Jamaikas und Alaskas und nenne Kanadas Amtssprachen.",
+				"model": "Jamaica is south of Cuba. Alaska is west of northwestern Canada and part of the USA. Canada's official languages are English and French.",
+				"criteria": [
+					"Verorte Jamaika zu Kuba.",
+					"Verorte Alaska zu Kanada und nenne den Staat.",
+					"Nenne beide Amtssprachen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Erkläre einer Austauschgruppe auf Englisch den Unterschied zwischen Amtssprache und Alltagssprache am Beispiel Jamaikas und Kanadas.",
+				"model": "In Jamaica, English is official, and many people also use Jamaican Patois. Canada has two official languages, English and French, and is also home to Indigenous languages. People can use several languages in daily life.",
+				"criteria": [
+					"Nenne Englisch und Patois für Jamaika.",
+					"Nenne beide Amtssprachen und weitere Sprachen für Kanada.",
+					"Erkläre, warum eine Amtssprache den Alltag nicht vollständig beschreibt."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Karte lesen",
+			"tiles": [
+				{
+					"label": "Nordwesten",
+					"detail": "Alaska neben Kanada"
+				},
+				{
+					"label": "Norden",
+					"detail": "Kanada"
+				},
+				{
+					"label": "Südosten",
+					"detail": "Jamaika südlich von Kuba"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-regions",
+		"stage": "culture",
+		"title": "From Denali to the Everglades",
+		"skill": "Natur und Alltag in zwei US-Regionen vergleichen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 2",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Vergleiche konkrete Orte und dieselbe Jahreszeit. Denali liegt in Alaska, die Everglades in Südflorida. Im Sommer musst du in Denali auch mit kühlen Tagen rechnen; in den Everglades ist der Sommer meist warm, feucht und regnerisch. Plane Ausrüstung für den jeweiligen Ort."
+		],
+		"takeaway": "Sag, welchen Ort und welche Jahreszeit du vergleichst.",
+		"material": "Visitor cards: Denali, Alaska — Mountain weather can change quickly. Pack layers and be ready for cool conditions even in summer. Everglades, South Florida — Summer is warm, humid and rainy. Plan for rain and warm conditions. A visitor in either park should check current ranger advice before a trip.",
+		"materialLabel": "Übersicht nach Informationen des National Park Service",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8",
+			"denali",
+			"everglades"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which description fits summer in the Everglades?",
+			"answer": "Warm, humid and rainy",
+			"wrong": [
+				"Cold and dry all summer",
+				"The same as every part of Alaska"
+			],
+			"explanation": "Das bezieht sich auf den Park in Südflorida."
+		},
+		"practice": [
+			{
+				"prompt": "What should Denali visitors pack? (one word)",
+				"answers": [
+					"layers"
+				],
+				"feedback": "Schichten lassen sich bei wechselndem Wetter anpassen."
+			},
+			{
+				"prompt": "Whose advice should visitors check? (one word)",
+				"answers": [
+					"ranger"
+				],
+				"feedback": "Hinweise des Parks können sich kurzfristig ändern."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Denali im Sommer",
+					"before": "In Denali, pack",
+					"after": ".",
+					"options": [
+						"layers",
+						"only a swimsuit",
+						"only sandals"
+					],
+					"answer": "layers",
+					"explanation": "Kühle Bedingungen sind auch im Sommer möglich."
+				},
+				{
+					"label": "Südflorida im Sommer",
+					"before": "The Everglades are often",
+					"after": "in summer.",
+					"options": [
+						"humid",
+						"frozen",
+						"dry all season"
+					],
+					"answer": "humid",
+					"explanation": "Viele Sommertage sind feucht."
+				},
+				{
+					"label": "Gute Planung",
+					"before": "",
+					"after": "",
+					"options": [
+						"Check current park advice",
+						"Use the same forecast for both parks",
+						"Assume mountain weather stays the same"
+					],
+					"answer": "Check current park advice",
+					"explanation": "Aktuelle Hinweise sind an beiden Orten wichtig."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Vergleiche die beiden Parks im Sommer auf Englisch. Nenne je eine passende Vorbereitung.",
+				"model": "Denali can be cool even in summer, so pack layers. The Everglades are humid and rainy, so bring protection from rain.",
+				"criteria": [
+					"Nenne beide Orte.",
+					"Beschreibe den Unterschied.",
+					"Empfiehl je eine Vorbereitung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ein Freund möchte von Denali in die Everglades reisen. Erkläre auf Englisch, was er beim Packen ändern sollte und warum er Hinweise für beide Parks prüfen sollte.",
+				"model": "Keep your layers for Denali's cool conditions. Take light rain protection for the warm Everglades. Check both parks' advice because weather and local conditions can change.",
+				"criteria": [
+					"Beziehe dich auf beide Regionen.",
+					"Begründe zwei Packentscheidungen.",
+					"Begründe die Prüfung vor Ort."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Sommervergleich",
+			"tiles": [
+				{
+					"label": "Denali",
+					"detail": "Schichten einpacken"
+				},
+				{
+					"label": "Everglades",
+					"detail": "Regen und Wärme"
+				},
+				{
+					"label": "beide",
+					"detail": "Hinweise prüfen"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-city",
+		"stage": "culture",
+		"title": "Many languages, one city",
+		"skill": "Mehrsprachigkeit in New York beschreiben und Bräuche respektvoll vergleichen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 2",
+			"E8 5"
+		],
+		"paragraphs": [
+			"New York ist mehrsprachig. Die erfundene Geschichte zeigt, wie Menschen bei einem Stadtteilfest mehrere Sprachen nutzen können. Beschreibe Beobachtungen genau: „At this event the signs are in two languages“ ist konkreter als eine Aussage über alle Menschen einer Stadt."
+		],
+		"takeaway": "Vergleiche konkrete Feste oder Situationen und frage nach, bevor du verallgemeinerst.",
+		"material": "Fictional neighbourhood story: At a street fair in Queens, Jules helps at an information desk. A food stall has a sign in English and Spanish. At home, Jules speaks Bengali with his grandmother and English with his cousin. A visitor asks about the lanterns. The organiser says families at this event can make a lantern, share a story or just watch. Some neighbours join every year; others come for the first time.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8",
+			"nyc"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which statement stays close to what Jules sees?",
+			"answer": "This stall has a sign in two languages.",
+			"wrong": [
+				"Everyone in New York speaks Spanish.",
+				"Everyone at the fair has the same traditions."
+			],
+			"explanation": "Der Text belegt das Schild an diesem Stand."
+		},
+		"practice": [
+			{
+				"prompt": "Where in New York is the fair? (one word)",
+				"answers": [
+					"Queens"
+				],
+				"feedback": "Queens ist ein Stadtbezirk von New York City."
+			},
+			{
+				"prompt": "Which language does Jules speak with his grandmother? (one word)",
+				"answers": [
+					"Bengali"
+				],
+				"feedback": "Die Geschichte nennt zwei familiäre Sprachsituationen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Offene Frage zum Fest",
+					"before": "",
+					"after": "",
+					"options": [
+						"What do people do with the lanterns",
+						"Why do all New Yorkers do the same thing",
+						"Why does nobody else have festivals"
+					],
+					"answer": "What do people do with the lanterns",
+					"explanation": "Die erste Frage lädt zu einer Erklärung ein."
+				},
+				{
+					"label": "Vergleiche ohne Verallgemeinerung",
+					"before": "",
+					"after": "",
+					"options": [
+						"At our school fair we usually sell snacks",
+						"Every family in Germany sells snacks",
+						"All fairs in Queens are exactly alike"
+					],
+					"answer": "At our school fair we usually sell snacks",
+					"explanation": "Die Aussage bleibt beim eigenen Beispiel."
+				},
+				{
+					"label": "Höfliche Ablehnung",
+					"before": "",
+					"after": "",
+					"options": [
+						"No, thanks. I'd like to watch first",
+						"Your lantern activity is silly",
+						"Do it yourself"
+					],
+					"answer": "No, thanks. I'd like to watch first",
+					"explanation": "Du kannst ein Angebot freundlich ablehnen und Interesse zeigen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Beschreibe auf Englisch zwei Situationen, in denen im Text verschiedene Sprachen gebraucht werden.",
+				"model": "The stall has a sign in English and Spanish. Jules speaks Bengali with his grandmother and English with his cousin.",
+				"criteria": [
+					"Beschreibe das Schild.",
+					"Nenne die Gesprächssituationen.",
+					"Beziehe dich auf die Figuren im Text."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Vergleiche ein Fest, das du kennst, mit dem erfundenen Stadtteilfest. Frage auf Englisch nach einer Tradition und lehne eine Einladung freundlich ab.",
+				"model": "At our school fair we run games. At this fair people can make lanterns. What are the lanterns for? Thanks for asking, but I'd like to watch first.",
+				"criteria": [
+					"Vergleiche zwei konkrete Beispiele.",
+					"Stelle eine offene Frage.",
+					"Lehne höflich ab."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Ein Stadtteilfest",
+			"tiles": [
+				{
+					"label": "Stand",
+					"detail": "zweisprachiges Schild"
+				},
+				{
+					"label": "Familie",
+					"detail": "mehrere Sprachen"
+				},
+				{
+					"label": "Fest",
+					"detail": "verschiedene Arten mitzumachen"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-camp-travel",
+		"stage": "culture",
+		"title": "Getting to camp",
+		"skill": "Reiseinfos vom Bahnhof bis zum Campingplatz vergleichen und höflich handeln",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2",
+			"E8 2",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Lies eine Reiseübersicht von links nach rechts: Station, Umstieg, Ziel. Vergleiche bei Bus und Auto nicht nur die Abfahrtszeit, sondern auch die Strecke zum Eingang. An der Rezeption helfen dir höfliche Wünsche mit „Could we …?“ und „We'd like to …“."
+		],
+		"takeaway": "Plane die ganze Verbindung und frage höflich nach dem nächsten Schritt.",
+		"material": "Fictional camp guide: The station shuttle leaves at 11:20 and takes 25 minutes. It stops at the camp entrance. By car, use the north car park and walk ten minutes to reception. Reception opens at noon. If you arrive early, wait by the visitor shelter. At checkout, return your cabin key to the front desk before ten.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What can shuttle passengers do before noon?",
+			"answer": "Wait by the visitor shelter.",
+			"wrong": [
+				"Check out a key right away.",
+				"Park at the north car park."
+			],
+			"explanation": "Der Shuttle erreicht den Eingang um 11:45, die Rezeption öffnet um zwölf."
+		},
+		"practice": [
+			{
+				"prompt": "Where does the shuttle stop? (at …)",
+				"answers": [
+					"at the camp entrance"
+				],
+				"feedback": "Der Bus fährt direkt zum Eingang."
+			},
+			{
+				"prompt": "What must guests return at checkout? (their …)",
+				"answers": [
+					"their cabin key"
+				],
+				"feedback": "Den Schlüssel geben sie am Empfang ab."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Reisezeit berechnen",
+					"before": "The shuttle arrives at",
+					"after": ".",
+					"options": [
+						"11:45",
+						"11:25",
+						"12:20"
+					],
+					"answer": "11:45",
+					"explanation": "Zur Abfahrt um 11:20 kommen 25 Minuten Fahrzeit."
+				},
+				{
+					"label": "Parkplatz wählen",
+					"before": "Drivers should use the",
+					"after": ".",
+					"options": [
+						"north car park",
+						"shelter",
+						"station platform"
+					],
+					"answer": "north car park",
+					"explanation": "Die Übersicht nennt den Nordparkplatz ausdrücklich für Autos."
+				},
+				{
+					"label": "Höflich einchecken",
+					"before": "",
+					"after": "",
+					"options": [
+						"We'd like to check in, please",
+						"Give us a key now",
+						"We left our keys on the bus"
+					],
+					"answer": "We'd like to check in, please",
+					"explanation": "Die erste Aussage formuliert den Wunsch höflich."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe auf Englisch eine Wegnotiz für Busreisende mit Abfahrt, Ankunft und Warteort.",
+				"model": "Take the 11:20 shuttle. It arrives at the camp entrance at 11:45. Wait by the visitor shelter until noon.",
+				"criteria": [
+					"Berechne die Ankunft.",
+					"Nenne den Warteort.",
+					"Erkläre die Wartezeit."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ihr kommt diesmal mit dem Auto. Erkläre einer Mitfahrerin den Weg und spiele anschließend einen höflichen Check-in und Check-out.",
+				"model": "Park in the north car park and walk ten minutes to reception. We'd like to check in, please. At checkout: Here's our cabin key. Could you check that everything is settled?",
+				"criteria": [
+					"Beschreibe den Weg vom Parkplatz.",
+					"Formuliere eine höfliche Bitte beim Einchecken.",
+					"Gib beim Auschecken den Schlüssel zurück."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Weg zum Camp",
+			"tiles": [
+				{
+					"label": "Bus",
+					"detail": "Bahnhof → Eingang"
+				},
+				{
+					"label": "Auto",
+					"detail": "Nordparkplatz → Fußweg"
+				},
+				{
+					"label": "Rezeption",
+					"detail": "ab zwölf"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-cv",
+		"stage": "media",
+		"title": "A CV and a cover email",
+		"skill": "Angaben im tabellarischen Lebenslauf ordnen und ein Anschreiben anpassen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2",
+			"E8 3",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Im tabellarischen Lebenslauf findest du Überschriften wie Education, Experience und Skills. Trage Fakten knapp ein. Im Anschreiben erklärst du mit einem Beispiel, warum sie zur Stelle passen. „I helped younger players“ ist ein Beleg; „I'm good“ bleibt ungenau."
+		],
+		"takeaway": "Lebenslauf: Fakten unter Überschriften. Anschreiben: Anliegen, passender Beleg und höflicher Schluss.",
+		"material": "Fictional profile: Tessa Lang. Education: River School, Year 8. Experience: Saturday sports club, helped younger players learn rules. Skills: English and German; planning games.\n\nEmail: Dear Ms Jones, I am writing to apply for the camp helper job. At my sports club I teach simple rules to younger players, so I can help your games team. I look forward to hearing from you. Kind regards, Tessa Lang.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which detail belongs under Experience?",
+			"answer": "Helped younger players learn rules",
+			"wrong": [
+				"River School, Year 8",
+				"English and German"
+			],
+			"explanation": "Experience beschreibt hier eine bereits ausgeübte Tätigkeit."
+		},
+		"practice": [
+			{
+				"prompt": "Which year is Tessa in? (Year …)",
+				"answers": [
+					"Year 8"
+				],
+				"feedback": "Das Feld Education nennt das Schuljahr."
+			},
+			{
+				"prompt": "Which job does Tessa want? (three words)",
+				"answers": [
+					"camp helper job"
+				],
+				"feedback": "Der erste Satz des Anschreibens nennt die Stelle."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Finde die passende Rubrik",
+					"before": "Planning games belongs under",
+					"after": ".",
+					"options": [
+						"Skills",
+						"Education",
+						"Name"
+					],
+					"answer": "Skills",
+					"explanation": "Das Planen von Spielen ist eine Fähigkeit."
+				},
+				{
+					"label": "Beginne das formelle Schreiben",
+					"before": "",
+					"after": "",
+					"options": [
+						"Dear Ms Jones",
+						"Hey you",
+						"See you around"
+					],
+					"answer": "Dear Ms Jones",
+					"explanation": "Die Anrede nennt die Ansprechpartnerin."
+				},
+				{
+					"label": "Belege die Eignung",
+					"before": "",
+					"after": "",
+					"options": [
+						"I teach simple rules to younger players",
+						"I'm really good at everything",
+						"I want any job you have"
+					],
+					"answer": "I teach simple rules to younger players",
+					"explanation": "Das konkrete Beispiel erklärt die Verbindung zur Spielgruppe."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Fülle auf Englisch drei Felder für Tessas Lebenslauf aus: Education, Experience, Skills.",
+				"model": "Education: River School, Year 8. Experience: helped younger players at a sports club. Skills: planning games; English and German.",
+				"criteria": [
+					"Nutze alle drei Rubriken.",
+					"Ordne die Informationen passend zu.",
+					"Schreibe knappe Angaben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Tessa bewirbt sich nun bei einem zweisprachigen Informationsstand. Schreibe ihr ein kurzes, formelles Anschreiben mit einem anderen Eignungsbeleg.",
+				"model": "Dear Ms Jones, I am writing to apply for the information desk job. I speak English and German and have helped new players understand rules at my sports club. I would enjoy helping visitors. Kind regards, Tessa Lang",
+				"criteria": [
+					"Nenne die neue Stelle.",
+					"Begründe die Eignung mit passenden Angaben.",
+					"Nutze einen formellen Einstieg und Schluss."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Bewerbungsmappe",
+			"tiles": [
+				{
+					"label": "Education",
+					"detail": "Schuljahr"
+				},
+				{
+					"label": "Experience",
+					"detail": "was du getan hast"
+				},
+				{
+					"label": "Anschreiben",
+					"detail": "warum das passt"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-comic",
+		"stage": "media",
+		"title": "One more panel",
+		"skill": "Eine Bildergeschichte mit einer passenden Fortsetzung ergänzen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 3"
+		],
+		"paragraphs": [
+			"In einer Bildergeschichte tragen Bilder und Sprechblasen unterschiedliche Informationen. Eine leere Bank kann zeigen, dass jemand noch fehlt. Ein Satz wie „I hope she saw my message“ zeigt die Gedanken einer Figur. Eine Fortsetzung sollte beides aufnehmen und darf eine neue Lösung hinzufügen."
+		],
+		"takeaway": "Verbinde eine sichtbare Beobachtung mit dem, was eine Figur sagt oder denkt.",
+		"material": "Three-panel story outline: Panel one: Mel waits by a bench with two tickets. “I hope Jo saw my message.” Panel two: At the other bus stop, Jo looks at a phone with no signal. “Which stop did Mel mean?” Panel three: A bus pulls up beside Mel. The driver holds a sign: “Last bus to the camp.”",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why hasn't Jo reached Mel yet?",
+			"answer": "Jo does not know which stop to use.",
+			"wrong": [
+				"Jo already has both tickets.",
+				"Jo has already arrived at the camp."
+			],
+			"explanation": "Die zweite Szene nennt die Unsicherheit und das fehlende Netz."
+		},
+		"practice": [
+			{
+				"prompt": "How many tickets does Mel have? (one word)",
+				"answers": [
+					"two"
+				],
+				"feedback": "Die erste Bildbeschreibung nennt zwei Tickets."
+			},
+			{
+				"prompt": "Where is Jo waiting? (at …)",
+				"answers": [
+					"at the other bus stop"
+				],
+				"feedback": "Das erklärt, warum beide sich nicht sehen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Lies das Bilddetail",
+					"before": "",
+					"after": "",
+					"options": [
+						"Two tickets suggest Mel is waiting for someone",
+						"Two tickets prove Jo is already on the bus",
+						"Two tickets mean the bus has left"
+					],
+					"answer": "Two tickets suggest Mel is waiting for someone",
+					"explanation": "Die zwei Fahrkarten stützen zusammen mit Mels Aussage diese Lesart."
+				},
+				{
+					"label": "Bewahre den Zeitdruck",
+					"before": "The driver says it's the",
+					"after": ".",
+					"options": [
+						"last bus",
+						"first bus",
+						"bus to town"
+					],
+					"answer": "last bus",
+					"explanation": "Die dritte Szene erhöht den Zeitdruck."
+				},
+				{
+					"label": "Sinnvolle Frage an den Fahrer",
+					"before": "",
+					"after": "",
+					"options": [
+						"Does this bus stop where Jo is waiting",
+						"Can I buy train tickets here",
+						"Why are all camps closed"
+					],
+					"answer": "Does this bus stop where Jo is waiting",
+					"explanation": "Die Frage greift das Missverständnis direkt auf."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ergänze eine vierte Szene auf Englisch mit Bildbeschreibung und zwei kurzen Sprechblasen.",
+				"model": "Panel four: Mel shows the driver a map. Mel: “Does this bus stop by the library?” Driver: “Yes, that's our next stop.”",
+				"criteria": [
+					"Beschreibe, was man sieht.",
+					"Nutze zwei Sprechblasen.",
+					"Greife das Problem mit den zwei Haltestellen auf."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe aus Jos Sicht eine kurze Fortsetzung als Geschichte. Löse das Problem mit den Haltestellen und zeige, warum Jo erleichtert ist.",
+				"model": "Jo saw a bus turn the corner. Mel was by the front window, waving both tickets. “You found me!” Jo said as the driver opened the door. Jo felt relieved because they could still get to camp together.",
+				"criteria": [
+					"Wechsle zu Jos Sicht.",
+					"Löse das zuvor gezeigte Problem.",
+					"Erkläre Jos Gefühl in der Handlung."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Storyboard",
+			"tiles": [
+				{
+					"label": "1",
+					"detail": "Mel hat zwei Fahrkarten"
+				},
+				{
+					"label": "2",
+					"detail": "Jo hat kein Netz"
+				},
+				{
+					"label": "3",
+					"detail": "Der letzte Bus kommt"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-media-club",
+		"stage": "media",
+		"title": "The headline and the clip",
+		"skill": "Einen Beitrag zu einer Serie erschließen und eine persönliche Nachricht schreiben",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 3",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Überschrift, Bildunterschrift und Quelle geben unterschiedliche Hinweise. Eine Überschrift kann neugierig machen. Entscheidend ist, worauf sich die Aussage bezieht: „Ending revealed“ über einem Fanclip belegt das Ende einer Serie erst, wenn Inhalt und Quelle es stützen."
+		],
+		"takeaway": "Prüfe Überschrift, Bildunterschrift und Quelle, bevor du einen Beitrag weiterleitest.",
+		"material": "Youth magazine page: “Camp Mystery: ending revealed?” A picture shows two actors beside a locked gate. The caption says “Rehearsal, not a scene from the final episode.” The short clip was made by a fan using rehearsal pictures. In a separate interview, the producer says the next episode airs on Friday. The producer does not describe its ending. Editor's note: Tell us how you avoid spoilers in your group chat.",
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What can readers confirm from the interview?",
+			"answer": "The next episode airs on Friday.",
+			"wrong": [
+				"The ending has been shown.",
+				"The actors really find a locked gate."
+			],
+			"explanation": "Die Produzentin nennt den Sendetag, aber kein Ende."
+		},
+		"practice": [
+			{
+				"prompt": "Who made the short clip? (a …)",
+				"answers": [
+					"a fan"
+				],
+				"feedback": "Der Clip stammt weder vom Sender noch von der Produktion."
+			},
+			{
+				"prompt": "What does the picture actually show? (one word)",
+				"answers": [
+					"rehearsal"
+				],
+				"feedback": "Die Bildunterschrift ordnet das Bild ein."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Unterscheide Probe und Folge",
+					"before": "The caption says the picture is from",
+					"after": ".",
+					"options": [
+						"a rehearsal",
+						"the final episode",
+						"a live news report"
+					],
+					"answer": "a rehearsal",
+					"explanation": "Das Foto gehört zur Probe."
+				},
+				{
+					"label": "Prüfe die Behauptung über das Ende",
+					"before": "",
+					"after": "",
+					"options": [
+						"The page gives no confirmed ending",
+						"The headline confirms everything",
+						"A picture always proves the ending"
+					],
+					"answer": "The page gives no confirmed ending",
+					"explanation": "Die Frage und das Probenfoto geben keinen Beleg für das Ende."
+				},
+				{
+					"label": "Schütze den Gruppenchat vor Spoilern",
+					"before": "",
+					"after": "",
+					"options": [
+						"Mark possible spoilers before sharing",
+						"Post the ending in the title",
+						"Send the clip without saying what it is"
+					],
+					"answer": "Mark possible spoilers before sharing",
+					"explanation": "Ein Hinweis lässt anderen die Wahl."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreib einem Freund auf Englisch, wann die Folge kommt und warum der Clip das Ende nicht belegt.",
+				"model": "The next episode is on Friday. The clip was made by a fan, and the pictures are from a rehearsal.",
+				"criteria": [
+					"Nenne den bestätigten Sendetag.",
+					"Nenne die Urheberschaft.",
+					"Erkläre die Bildunterschrift."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen kurzen englischen Leserbrief an das Jugendmagazin. Erkläre eine Regel für den Klassenchat und begründe sie am Beispiel des Clips.",
+				"model": "Dear editor, our group should label clips as guesses or confirmed news before sharing them. This clip uses rehearsal photos, so it does not show the ending. A warning also lets people avoid spoilers. Best wishes, Sam",
+				"criteria": [
+					"Nutze eine passende persönliche Anrede.",
+					"Begründe eine Medienregel mit einem Beleg.",
+					"Schließe den Brief passend ab."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Seite lesen",
+			"tiles": [
+				{
+					"label": "Überschrift",
+					"detail": "eine Frage"
+				},
+				{
+					"label": "Bildunterschrift",
+					"detail": "Probe"
+				},
+				{
+					"label": "Interview",
+					"detail": "Freitag bestätigt"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-dictionary",
+		"stage": "methods",
+		"title": "Fine sand, fine weather",
+		"skill": "Wörterbuchbeispiele, Aussprache und Schreibweise mit dem Kontext abgleichen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 1.2",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Ein Wörterbucheintrag kann mehrere Bedeutungen haben. Lies die Beispiele und prüfe das Wort daneben. Bei „fine sand“ geht es um kleine Körner. „A fine day“ beschreibt angenehmes Wetter. Lautschrift und Schreibweise stehen beim Stichwort; die Grammatikübersicht hilft bei ähnlichen Wendungen."
+		],
+		"takeaway": "Prüfe ein Wörterbuchbeispiel im ganzen Satz und lies bei Bedarf Aussprache und Schreibweise nach.",
+		"material": "Mini dictionary: fine /faɪn/, adjective — 1. good or pleasant (a fine day); 2. made of very small pieces (fine sand); 3. well or healthy (I'm fine). book /bʊk/ — noun: a book to read; verb: to reserve (book a room). Grammar note: We say a little time, but a few minutes.",
+		"materialLabel": "Wörterbuch-Auszug für diese Übung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does book mean in “I'd like to book a room”?",
+			"answer": "reserve",
+			"wrong": [
+				"read",
+				"write"
+			],
+			"explanation": "Vor a room steht book hier als Verb für reservieren."
+		},
+		"practice": [
+			{
+				"prompt": "Which word matches /faɪn/? (one word)",
+				"answers": [
+					"fine"
+				],
+				"feedback": "Vergleiche den Eintrag und seine Lautschrift."
+			},
+			{
+				"prompt": "Complete with the grammar note: We have a … minutes.",
+				"answers": [
+					"few"
+				],
+				"feedback": "Minutes ist ein zählbarer Plural."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Sandkörner",
+					"before": "In “fine sand”, fine means",
+					"after": ".",
+					"options": [
+						"made of small pieces",
+						"pleasant weather",
+						"healthy"
+					],
+					"answer": "made of small pieces",
+					"explanation": "Sand liefert den passenden Zusammenhang."
+				},
+				{
+					"label": "Persönliches Befinden",
+					"before": "In “I'm fine”, fine means",
+					"after": ".",
+					"options": [
+						"I'm well",
+						"I'm tiny",
+						"I'm a room"
+					],
+					"answer": "I'm well",
+					"explanation": "Der Satz beantwortet eine Frage nach dem Befinden."
+				},
+				{
+					"label": "Wortart erkennen",
+					"before": "In “Can we book a room?”, book is",
+					"after": ".",
+					"options": [
+						"a verb",
+						"an adjective",
+						"a noun"
+					],
+					"answer": "a verb",
+					"explanation": "Nach can erwartet der Satz das Verb."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Erkläre auf Deutsch zwei Bedeutungen von fine und sag, wie du sie unterscheidest.",
+				"model": "Fine sand bedeutet feiner Sand mit kleinen Körnern. A fine day ist ein schöner Tag. Ich vergleiche jeweils das Nomen und das Wörterbuchbeispiel.",
+				"criteria": [
+					"Nenne zwei Bedeutungen.",
+					"Beziehe dich auf die passenden Wörter.",
+					"Nenne deine Nachschlagestrategie."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Ein Freund versteht „I need to book a room, but I have little time“ falsch. Erkläre auf Deutsch beide Teile und verwende Wörterbuch und Grammatikhinweis.",
+				"model": "Book ist hier das Verb reservieren, weil a room dahintersteht. Little time bedeutet wenig Zeit. Time ist hier eine nicht zählbare Menge.",
+				"criteria": [
+					"Wähle die passende Bedeutung von book.",
+					"Begründe die Wortart aus dem Satz.",
+					"Erkläre little time mit dem Grammatikhinweis."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Nachschlagen",
+			"tiles": [
+				{
+					"label": "Satzumgebung",
+					"detail": "room"
+				},
+				{
+					"label": "Wortart",
+					"detail": "Verb"
+				},
+				{
+					"label": "passende Bedeutung",
+					"detail": "reservieren"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-spelling",
+		"stage": "methods",
+		"title": "Check before you send",
+		"skill": "Häufige Wörter im Bewerbungskontext mit Wörterbuch und Wortbild überprüfen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Kontrolliere einen Entwurf in zwei Durchgängen: erst Inhalt, dann Schreibweise. Suche bei Unsicherheit das Stichwort, vergleiche Buchstabe für Buchstabe und lies den korrigierten Satz noch einmal. In „address“ stehen zwei d und zwei s; „experience“ beginnt mit ex."
+		],
+		"takeaway": "Prüfe verdächtige Wörter einzeln und lies danach den ganzen Satz.",
+		"material": "Draft: Please send the form to my adress. I have experiense with children and I am avaliable on Saturdays.\n\nDictionary strip: address /əˈdres/ — Adresse; experience /ɪkˈspɪəriəns/ — Erfahrung; available /əˈveɪləbəl/ — verfügbar.\n\nRevised: Please send the form to my address. I have experience with children and I am available on Saturdays.",
+		"materialLabel": "Wörterbuch-Auszug für diese Übung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which spelling means “verfügbar”?",
+			"answer": "available",
+			"wrong": [
+				"avaliable",
+				"availible"
+			],
+			"explanation": "Vergleiche das Wortbild: a-v-a-i-l-a-b-l-e."
+		},
+		"practice": [
+			{
+				"prompt": "Correct: adress.",
+				"answers": [
+					"address"
+				],
+				"feedback": "Vergleiche die Verdopplung von d und s."
+			},
+			{
+				"prompt": "Correct: experiense.",
+				"answers": [
+					"experience"
+				],
+				"feedback": "Das Wort endet auf ence."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Empfangsadresse",
+					"before": "Send it to my",
+					"after": ".",
+					"options": [
+						"address",
+						"adress",
+						"addres"
+					],
+					"answer": "address",
+					"explanation": "Address hat zwei d und am Ende zwei s."
+				},
+				{
+					"label": "Erfahrung nennen",
+					"before": "I have",
+					"after": "with children.",
+					"options": [
+						"experience",
+						"experiense",
+						"experiance"
+					],
+					"answer": "experience",
+					"explanation": "Der Eintrag zeigt das Wortende ence."
+				},
+				{
+					"label": "Zeitliche Verfügbarkeit",
+					"before": "I am",
+					"after": "on Saturday.",
+					"options": [
+						"available",
+						"avaliable",
+						"availible"
+					],
+					"answer": "available",
+					"explanation": "Vergleiche die Buchstabenfolge a-v-a-i-l-a-b-l-e."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe die drei korrigierten Wörter in zwei vollständigen englischen Sätzen aus dem Entwurf.",
+				"model": "Please send the form to my address. I have experience with children and am available on Saturdays.",
+				"criteria": [
+					"Schreibe address korrekt.",
+					"Schreibe experience korrekt.",
+					"Schreibe available korrekt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Eine Freundin schreibt „I am avaliable at the sports club. I have no experiense.“ Korrigiere die Wörter und füge einen höflichen englischen Satz hinzu, der nach dem Starttermin fragt.",
+				"model": "I am available at the sports club. I have no experience yet. Could you tell me when the job starts, please?",
+				"criteria": [
+					"Prüfe beide Wörter an der Vorlage.",
+					"Bewahre die Aussage über fehlende Erfahrung.",
+					"Formuliere eine höfliche Frage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Korrekturfolge",
+			"tiles": [
+				{
+					"label": "adress → address",
+					"detail": ""
+				},
+				{
+					"label": "experiense → experience",
+					"detail": ""
+				},
+				{
+					"label": "avaliable → available",
+					"detail": ""
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-word-families",
+		"stage": "methods",
+		"title": "From help to helpful",
+		"skill": "Wörter nach Thema, Wortart, Wortfamilie und Bausteinen ordnen",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 4"
+		],
+		"paragraphs": [
+			"Zu einer Wortfamilie gehören Wörter mit einem gemeinsamen Stamm: help, helper, helpful und helpless. Das Suffix „-er“ kann eine Person bezeichnen. „-ful“ und „-less“ geben oft Gegensätze an. Präfixe wie „dis-“, „un-“ und „im-“ können Bedeutungen verändern. Prüfe ganze Wörter mit Beispielen.",
+			"In „employment“ bildet -ment aus employ ein Nomen. „Usable“ ist dagegen ein Adjektiv und bedeutet „benutzbar“. Das Präfix un- macht in „unusable“ daraus „nicht benutzbar“. Nicht jeder Baustein passt zu jedem Wortstamm; vergleiche ein Wörterbuchbeispiel."
+		],
+		"takeaway": "Ordne Wörter nach Stamm und Funktion und lerne sie in einem kurzen Beispiel.",
+		"material": "Word map: job → help visitors (verb), a helper (noun), helpful advice (adjective), feel helpless (adjective). Other families: pay → payment; agree → disagreement; possible → impossible; use → usable; employ → employment. Topic group “camp jobs” can contain members of several word families, such as helpers, training and equipment.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which item belongs to the word family of help?",
+			"answer": "helpful",
+			"wrong": [
+				"payment",
+				"training"
+			],
+			"explanation": "Helpful enthält denselben Stamm wie help."
+		},
+		"practice": [
+			{
+				"prompt": "Complete: A person who helps is a … .",
+				"answers": [
+					"helper"
+				],
+				"feedback": "Die Endung er bezeichnet hier die Person."
+			},
+			{
+				"prompt": "Complete with the opposite: possible → … .",
+				"answers": [
+					"impossible"
+				],
+				"feedback": "Hier macht im die Bedeutung zum Gegenteil."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Nach Wortart sortieren",
+					"before": "A payment is",
+					"after": ".",
+					"options": [
+						"a noun",
+						"a verb",
+						"an adjective"
+					],
+					"answer": "a noun",
+					"explanation": "Payment kann mit einem Artikel stehen und bezeichnet eine Zahlung."
+				},
+				{
+					"label": "Gegensatz erschließen",
+					"before": "Advice that gives useful help is",
+					"after": ".",
+					"options": [
+						"helpful",
+						"helpless",
+						"impossible"
+					],
+					"answer": "helpful",
+					"explanation": "Ful zeigt hier, dass die Hilfe vorhanden ist."
+				},
+				{
+					"label": "Thema und Familie trennen",
+					"before": "Which pair shares a topic but no word stem?",
+					"after": "",
+					"options": [
+						"helper and equipment",
+						"help and helper",
+						"helpful and helpless"
+					],
+					"answer": "helper and equipment",
+					"explanation": "Eine Wortgruppe zum Thema Job kann mehrere Stämme enthalten."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erstelle eine englische Wortfamilie zu help mit einem Verb, einem Nomen und einem Adjektiv. Gib zu jeder Form ein kurzes Beispiel.",
+				"model": "Verb: help visitors. Noun: a new helper. Adjective: helpful advice.",
+				"criteria": [
+					"Verwende denselben Stamm.",
+					"Ordne die Formen ein.",
+					"Gib ein Beispiel zu jeder Form."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Erweitere eine Wortkarte zum Thema Job um zwei neue Familien. Markiere, wie ein Präfix oder Suffix die Bedeutung verändert.",
+				"model": "Pay → payment: “I checked the payment.” Agree → disagreement: “We had a disagreement.” Payment names the result of paying; dis- shows that the people do not agree.",
+				"criteria": [
+					"Nutze zwei verschiedene Wortfamilien.",
+					"Erkläre einen Präfix- oder Suffixeffekt.",
+					"Schreibe passende Beispielsätze."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Wortfamilie",
+			"tiles": [
+				{
+					"label": "help",
+					"detail": "Tätigkeit"
+				},
+				{
+					"label": "helper",
+					"detail": "Person"
+				},
+				{
+					"label": "helpful / helpless",
+					"detail": "Eigenschaften"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-learning-log",
+		"stage": "methods",
+		"title": "A listening and reading log",
+		"skill": "Hör- und Lesestrategien auswählen, testen und im Lernprotokoll festhalten",
+		"tracks": [
+			"R",
+			"M"
+		],
+		"bindings": [
+			"E8 4",
+			"E8 5"
+		],
+		"paragraphs": [
+			"Wähle die Technik passend zu deinem Ziel. Für das Thema hörst oder liest du zunächst grob. Für eine Abfahrt suchst du gezielt nach Zahlen. Für einen Schluss verknüpfst du mehrere Hinweise. Halte im Lernprotokoll fest, was du geprüft hast und was du beim nächsten Mal ändern willst."
+		],
+		"takeaway": "Halte Ziel, Strategie, Beleg und nächsten Schritt fest.",
+		"material": "Learning log: Goal — Find the time and place of the camp talk. First pass — The notice was about a change. Second pass — I wrote down “Thursday, ten” and “library”. Check — The speaker said “not in the hall”, so the hall is the old place. Next time — I will make a “new” column and an “old” column before listening.",
+		"materialLabel": "Übungsbeispiel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r8",
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which technique is best for finding just the new time?",
+			"answer": "Listen for the time on the second pass.",
+			"wrong": [
+				"Translate every sentence first.",
+				"Read the heading and stop."
+			],
+			"explanation": "Gezieltes Zuhören beantwortet die konkrete Frage nach der Zeit."
+		},
+		"practice": [
+			{
+				"prompt": "On which day is the talk? (one word)",
+				"answers": [
+					"Thursday"
+				],
+				"feedback": "Die Notiz enthält Tag und Uhrzeit."
+			},
+			{
+				"prompt": "Where is the talk now? (one word)",
+				"answers": [
+					"library"
+				],
+				"feedback": "Die Halle war der alte Ort."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Worum geht's grob?",
+					"before": "In the first pass, record",
+					"after": ".",
+					"options": [
+						"a change in the plan",
+						"every sentence word for word",
+						"the speaker's birthday"
+					],
+					"answer": "a change in the plan",
+					"explanation": "Beim ersten Durchgang genügt das Thema."
+				},
+				{
+					"label": "Prüfe, was schon ersetzt wurde",
+					"before": "“Not in the hall” means the hall is",
+					"after": ".",
+					"options": [
+						"the old place",
+						"the new place",
+						"the new day"
+					],
+					"answer": "the old place",
+					"explanation": "Die Verneinung schließt die Halle als Treffpunkt aus."
+				},
+				{
+					"label": "Wähle eine sinnvolle Verbesserung",
+					"before": "",
+					"after": "",
+					"options": [
+						"Make old and new columns",
+						"Ignore every place name",
+						"Never listen again"
+					],
+					"answer": "Make old and new columns",
+					"explanation": "Zwei Spalten machen Änderungen sichtbar."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Schreibe auf Deutsch einen Lernprotokoll-Eintrag zu Ziel, Strategie und überprüftem Ergebnis.",
+				"model": "Ziel: neue Zeit und Ort finden. Strategie: beim zweiten Hören Zeit und Ort gezielt notieren. Ergebnis: Donnerstag um zehn in der Bibliothek, nicht in der Halle.",
+				"criteria": [
+					"Nenne ein konkretes Ziel.",
+					"Wähle die passende Strategie.",
+					"Notiere das überprüfbare Ergebnis."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Übertrage die Strategie auf eine fiktive Anzeige: Statt Samstag um neun am Bahnhof trifft sich der Club Sonntag um zehn am See. Halte auf Deutsch deine Notizen und deinen nächsten Lernschritt fest.",
+				"model": "Alt: Samstag, neun, Bahnhof. Neu: Sonntag, zehn, See. Ich habe zuerst nach dem Änderungswort „statt“ gesucht. Beim nächsten Hörtext prüfe ich nach dem Notieren, welche Angaben verneint wurden.",
+				"criteria": [
+					"Trenne alt und neu vollständig.",
+					"Begründe die gewählte Suchtechnik.",
+					"Plane einen konkreten nächsten Schritt."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Lernprotokoll",
+			"tiles": [
+				{
+					"label": "Ziel",
+					"detail": "Zeit und Ort"
+				},
+				{
+					"label": "Beleg",
+					"detail": "Donnerstag, zehn, Bibliothek"
+				},
+				{
+					"label": "Anpassung",
+					"detail": "alte und neue Angaben trennen"
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-interview-clues",
+		"stage": "methods",
+		"title": "What did the interviewer imply?",
+		"skill": "Im M-Zug aus unterbrochenen Antworten und indirekten Hinweisen Schlüsse ziehen",
+		"tracks": [
+			"M"
+		],
+		"bindings": [
+			"E8 1.1",
+			"E8 4"
+		],
+		"paragraphs": [
+			"Beim inferierenden Hören ziehst du aus mehreren Aussagen einen Schluss. Eine Unterbrechung ändert nicht automatisch das Thema. Höre nach „Where were we?“ auf die wieder aufgenommene Frage. Halte Beobachtung und Schluss in getrennten Spalten fest."
+		],
+		"takeaway": "Notiere erst Belege, dann deinen begründeten Schluss.",
+		"material": "Interviewer: We're looking for someone to welcome visitors at the cycling event. Alex: I usually repair bikes with my uncle, but I'd like to try something different. Interviewer: How do you feel about working outside? Speaker: Sorry to interrupt. The event has moved to the riverside. Interviewer: Thanks. Where were we? Right, most of the shift will be outside. Alex: That's fine. At school I help new pupils find their rooms. I could make a simple direction sign. Interviewer: That would save visitors time. Let's talk about Saturday. Alex: I can come after lunch, but not before.",
+		"materialLabel": "Fiktives Übungsskript",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m8"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is Alex probably hoping to try?",
+			"answer": "Helping visitors find their way",
+			"wrong": [
+				"Repairing more bikes with his uncle",
+				"Working only in the morning"
+			],
+			"explanation": "Alex möchte etwas anderes ausprobieren und nennt zwei Ideen für Besucherhilfe."
+		},
+		"practice": [
+			{
+				"prompt": "Where has the event moved? (one word with article)",
+				"answers": [
+					"the riverside"
+				],
+				"feedback": "Die Ortsänderung kommt in der Unterbrechung."
+			},
+			{
+				"prompt": "When can Alex come? (after …)",
+				"answers": [
+					"after lunch"
+				],
+				"feedback": "Die letzte Antwort schließt den Vormittag aus."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Zurück zur Frage",
+					"before": "After the interruption they talk about",
+					"after": ".",
+					"options": [
+						"working outside",
+						"repairing a car",
+						"the lunch menu"
+					],
+					"answer": "working outside",
+					"explanation": "„Where were we?“ leitet zurück zur Arbeit draußen."
+				},
+				{
+					"label": "Erster Beleg für den Schluss",
+					"before": "At school Alex",
+					"after": ".",
+					"options": [
+						"helps new pupils find rooms",
+						"organises all lessons",
+						"cooks lunch"
+					],
+					"answer": "helps new pupils find rooms",
+					"explanation": "Die Erfahrung zeigt praktische Orientierungshilfe."
+				},
+				{
+					"label": "Grenze des Schlusses",
+					"before": "",
+					"after": "",
+					"options": [
+						"We know when Alex is free, but not whether Alex got the job",
+						"We know Alex got the job",
+						"We know Alex can come before lunch"
+					],
+					"answer": "We know when Alex is free, but not whether Alex got the job",
+					"explanation": "Die Zusage fehlt und Alex hat erst nach dem Mittagessen Zeit."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Notiere auf Englisch zwei belegte Fakten und nenne einen plausiblen Schluss über Alex' Eignung.",
+				"model": "Alex helps new pupils find rooms and could make direction signs. Alex might be good at helping visitors find their way.",
+				"criteria": [
+					"Nutze zwei Belege.",
+					"Formuliere den Schluss vorsichtig.",
+					"Verknüpfe ihn mit der Stelle."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Empfehlung für den Veranstalter. Erkläre, was du erschlossen hast, und stell eine Rückfrage zur Einsatzzeit.",
+				"model": "Alex could welcome visitors because Alex has helped new pupils and suggested a sign. The event is outdoors, which is fine for Alex. Could the shift start after lunch?",
+				"criteria": [
+					"Begründe die Empfehlung mit zwei Hinweisen.",
+					"Nenne die Arbeit draußen.",
+					"Kläre die mögliche Schichtzeit."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Inferieren",
+			"tiles": [
+				{
+					"label": "Thema",
+					"detail": "Besucher empfangen"
+				},
+				{
+					"label": "Unterbrechung",
+					"detail": "neuer Ort"
+				},
+				{
+					"label": "Schluss",
+					"detail": "Alex kann gut Orientierung geben"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB"
+	}
+]
