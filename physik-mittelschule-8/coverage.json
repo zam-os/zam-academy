@@ -1,0 +1,822 @@
+{
+  "curriculum": {
+    "R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/regelklasse",
+    "M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/mittlere-reife-klasse"
+  },
+  "curriculum_sha256": {
+    "R": "b07d6348c5ee779439fe31d742a31d2d4f73571bd736de44e582e35de537e62c",
+    "M": "d22820431ebbfb128cc10ab02dd79e78fc4a07a898e254889639236a65ab4775"
+  },
+  "checked": "2026-11-29",
+  "scope": {
+    "sections": [
+      "1",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.5"
+    ],
+    "note": "Physics part of Natur und Technik 8: Lernbereich 1 from the physics perspective, sections 2.1 to 2.4 and 3.5 (physics and biology perspective). Section 2.5 (energetics of chemical reactions) and the biology and chemistry sections 3.1 to 3.4 and 4.1 to 4.4 belong to the other parts of the subject and are not covered here.",
+    "not_covered": [
+      "2.5",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4"
+    ]
+  },
+  "neighbours": [
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/nt/regelklasse",
+      "title": "LehrplanPLUS - Mittelschule - 7 - Natur und Technik - Fachlehrpläne",
+      "sha256": "436a7deae94f0cbb6bd357f900533c440bcbf4475b9179a09965d63ddc6446f8"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/7/nt/mittlere-reife-klasse",
+      "title": "LehrplanPLUS - Mittelschule - 7 - Natur und Technik - Fachlehrpläne",
+      "sha256": "2eeee7889a84c2c72313117f7a180046cf1fa5b5445bcb792e18701fdda90bc5"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/regelklasse",
+      "title": "LehrplanPLUS - Mittelschule - 9 - Natur und Technik - Fachlehrpläne",
+      "sha256": "6c63aec0bf65b751d8f9e83a619ce211884351310b48bc084cde58edfc9c8f86"
+    },
+    {
+      "uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/mittlere-reife-klasse",
+      "title": "LehrplanPLUS - Mittelschule - 9 - Natur und Technik - Fachlehrpläne",
+      "sha256": "b602ed8e2fe0773fea1110f03acc778ec2146112239e902636715cddf720b0ee"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R-1-1",
+      "track": "R",
+      "lb": "1",
+      "competence": "stellen Hypothesen auf, planen dazu unter Anleitung einfache Untersuchungen, führen diese unter Beachtung von Umweltaspekten überwiegend angeleitet durch, dokumentieren ihre gewonnenen Erkenntnisse und wenden überwiegend angeleitet fachspezifische Formen zur Veranschaulichung und einfache Formen der Mathematisierung an.",
+      "lessons": [
+        "hypothesen",
+        "elektromagnet"
+      ],
+      "status": "supported",
+      "evidence": "The lab compares two virtual drop tests and checks that only one quantity changes; tasks practise Je-desto hypotheses, proportional predictions and the protocol order. Carrying out real investigations and documenting them stays in class."
+    },
+    {
+      "id": "R-1-2",
+      "track": "R",
+      "lb": "1",
+      "competence": "interpretieren erhobene oder recherchierte Daten, prüfen sie angeleitet auf Relevanz und setzen diese zur Eingangshypothese in Beziehung.",
+      "lessons": [
+        "hypothesen"
+      ],
+      "status": "implemented",
+      "evidence": "Tasks interpret measured bounce heights, check their relevance to the question and decide whether a hypothesis is confirmed or falsified."
+    },
+    {
+      "id": "R-1-3",
+      "track": "R",
+      "lb": "1",
+      "competence": "verwenden Laborgeräte und chemische Reagenzien sachgerecht.",
+      "lessons": [
+        "bewerten"
+      ],
+      "status": "supported",
+      "evidence": "The lesson justifies safe handling of power supplies, magnets and meters. Chemical reagents and hands-on lab equipment belong to the chemistry lessons and the classroom."
+    },
+    {
+      "id": "R-1-4",
+      "track": "R",
+      "lb": "1",
+      "competence": "verwenden Modelle zur Beschreibung von komplexen Funktionen und Abläufen.",
+      "lessons": [
+        "bewerten",
+        "magnetfeld",
+        "elektromotor",
+        "viertaktmotor"
+      ],
+      "status": "implemented",
+      "evidence": "Field lines, the electron model, the DC motor model and the four-stroke model are introduced as models with stated limits."
+    },
+    {
+      "id": "R-1-5",
+      "track": "R",
+      "lb": "1",
+      "competence": "zeigen angeleitet einfache Verknüpfungen zwischen gesellschaftlichen, technischen sowie ökologischen Entwicklungen und Erkenntnissen der Naturwissenschaften auf.",
+      "lessons": [
+        "bewerten",
+        "motoren-alltag",
+        "kraftwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Lessons link the electric motor, power plants and energy use to everyday life, technology and the environment."
+    },
+    {
+      "id": "R-1-6",
+      "track": "R",
+      "lb": "1",
+      "competence": "planen Arbeitsabläufe überwiegend angeleitet, protokollieren in angemessener Form und reflektieren ihre Ergebnisse.",
+      "lessons": [
+        "hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "The lesson names the parts of a protocol and orders the steps of the scientific method; writing and reflecting on a real protocol stays in class."
+    },
+    {
+      "id": "R-1-7",
+      "track": "R",
+      "lb": "1",
+      "competence": "stellen naturwissenschaftliche Sachverhalte angemessen dar und diskutieren Arbeitsergebnisse in verschiedenen Sozialformen.",
+      "lessons": [
+        "bewerten",
+        "hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Drawings, tables and the formula collection model appropriate representations; discussing results in groups stays in class."
+    },
+    {
+      "id": "R-1-8",
+      "track": "R",
+      "lb": "1",
+      "competence": "recherchieren in unterschiedlichen Quellen zu vorgegebenen Fragestellungen zu einem naturwissenschaftlichen Thema.",
+      "lessons": [
+        "bewerten",
+        "energiemessung",
+        "kraftwerke"
+      ],
+      "status": "supported",
+      "evidence": "The lessons name reliable sources (electricity bill, official agencies such as the Umweltbundesamt) for current prices and figures; the research itself happens outside the app."
+    },
+    {
+      "id": "R-1-9",
+      "track": "R",
+      "lb": "1",
+      "competence": "verwenden Fachsprache, um naturwissenschaftliche Zusammenhänge sachgerecht zu beschreiben und in angemessener sprachlicher Form weiterzugeben.",
+      "lessons": [
+        "hypothesen",
+        "elektromotor",
+        "ohr"
+      ],
+      "status": "implemented",
+      "evidence": "Explanations, quick checks and recall cards use the technical terms of the LehrplanPLUS consistently."
+    },
+    {
+      "id": "R-1-10",
+      "track": "R",
+      "lb": "1",
+      "competence": "vergleichen die Folgen zweier Handlungsoptionen, um selbständig zu naturwissenschaftlich begründeten Entscheidungen zu gelangen.",
+      "lessons": [
+        "bewerten",
+        "motoren-alltag",
+        "energiesparen"
+      ],
+      "status": "implemented",
+      "evidence": "Tasks compare the consequences of two options (e-bike or car, leaf blower or rake, old or efficient appliance) and ask for a justified decision."
+    },
+    {
+      "id": "R-1-11",
+      "track": "R",
+      "lb": "1",
+      "competence": "nutzen Fachwissen, um Risiken und Sicherheitsmaßnahmen bei Experimenten, im Alltag und bei modernen Technologien zu begründen.",
+      "lessons": [
+        "bewerten",
+        "hochspannung",
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Safety rules for experiments, overhead lines and hearing protection are justified with physics."
+    },
+    {
+      "id": "R-1-12",
+      "track": "R",
+      "lb": "1",
+      "competence": "unterscheiden bei naturwissenschaftlichen Fragestellungen zwischen sachlichen und wertenden Aussagen.",
+      "lessons": [
+        "bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "The statement-sorting lab and its tasks separate factual from evaluative statements."
+    },
+    {
+      "id": "R-2.1-1",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "leiten aus der Wirkung von Dauermagneten Anwendungsmöglichkeiten für den Alltag ab.",
+      "lessons": [
+        "dauermagnete"
+      ],
+      "status": "implemented",
+      "evidence": "Lab tests materials and pole pairs; tasks derive everyday applications from attraction and repulsion."
+    },
+    {
+      "id": "R-2.1-2",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "beschreiben Gemeinsamkeiten und Unterschiede von Stabmagneten und stromdurchflossenen Leitern, indem sie die Magnetfelder vergleichen und deren Feldlinienbilder skizzieren.",
+      "lessons": [
+        "magnetfeld",
+        "leiterfeld"
+      ],
+      "status": "implemented",
+      "evidence": "Labs show field lines with direction around a bar magnet and around a wire; tasks compare both fields. Sketching field-line pictures on paper is practised in class."
+    },
+    {
+      "id": "R-2.1-3",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "beschreiben die Abhängigkeit der Magnetfeldstärke einer Spule von Windungszahl, Stromstärke und Eisenkern, um die Funktion eines Elektromagneten zu erklären.",
+      "lessons": [
+        "elektromagnet"
+      ],
+      "status": "implemented",
+      "evidence": "Lab varies number of turns, current and iron core; tasks use Je-desto statements and the proportional model."
+    },
+    {
+      "id": "R-2.1-4",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "beschreiben Anwendungen von Elektromagneten in Alltag und Technik.",
+      "lessons": [
+        "elektromagnet-alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Lessons explain the lifting magnet and the bell; the M path adds the relay as a second application."
+    },
+    {
+      "id": "R-2.1-5",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "erklären die Funktionsweise eines Elektromotors anhand des Leiterschaukelversuchs.",
+      "lessons": [
+        "leiterschaukel",
+        "elektromotor"
+      ],
+      "status": "implemented",
+      "evidence": "The conductor-swing lab shows the force on a current in a magnetic field and leads to the DC motor; the M path predicts the Lorentz force with the right-hand rule."
+    },
+    {
+      "id": "R-2.1-6",
+      "track": "R",
+      "lb": "2.1",
+      "competence": "beschreiben Geräte, die Elektromotoren enthalten, und bewerten deren Einsatz im Alltag.",
+      "lessons": [
+        "motoren-alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Lab and tasks describe devices with electric motors and evaluate their use."
+    },
+    {
+      "id": "R-2.2-1",
+      "track": "R",
+      "lb": "2.2",
+      "competence": "erklären anhand von Experimenten, wie sich eine Induktionsspannung erzeugen lässt und von welchen Faktoren sie abhängt.",
+      "lessons": [
+        "induktion"
+      ],
+      "status": "implemented",
+      "evidence": "Virtual experiment with magnet and coil; tasks cover turns, field strength and speed of change, dynamo and shaking torch."
+    },
+    {
+      "id": "R-2.2-2",
+      "track": "R",
+      "lb": "2.2",
+      "competence": "beschreiben den grundlegenden Unterschied zwischen Wechsel- und Gleichspannung mithilfe des Modells der Elektronenbewegung.",
+      "lessons": [
+        "wechselspannung"
+      ],
+      "status": "implemented",
+      "evidence": "Oscilloscope and electron model contrast DC and AC; frequency in hertz."
+    },
+    {
+      "id": "R-2.2-3",
+      "track": "R",
+      "lb": "2.2",
+      "competence": "beschreiben die Funktionsweise eines Generators als eine Anwendung der Induktion.",
+      "lessons": [
+        "generator"
+      ],
+      "status": "implemented",
+      "evidence": "Generator lab with rotation speed, frequency and peak voltage; applications in emergency and power-plant generators."
+    },
+    {
+      "id": "R-2.2-4",
+      "track": "R",
+      "lb": "2.2",
+      "competence": "beschreiben Aufbau und Funktionsweise eines modernen Transformators, um Anwendungen aus Alltag und Technik zu erklären.",
+      "lessons": [
+        "transformator"
+      ],
+      "status": "implemented",
+      "evidence": "Transformer lab and tasks with U1 : U2 = N1 : N2 on the unloaded transformer; applications in substations, power supplies and furnaces."
+    },
+    {
+      "id": "R-2.3-1",
+      "track": "R",
+      "lb": "2.3",
+      "competence": "stellen Energieumwandlungsketten zu Vorgängen aus Alltag und Technik dar, um das Prinzip der Energieerhaltung unter Beachtung des Aspektes der Energieentwertung abzuleiten.",
+      "lessons": [
+        "energieformen",
+        "energieumwandlung"
+      ],
+      "status": "implemented",
+      "evidence": "Energy chains for everyday processes; the bouncing-ball lab shows conservation and devaluation of energy."
+    },
+    {
+      "id": "R-2.3-2",
+      "track": "R",
+      "lb": "2.3",
+      "competence": "beschreiben mithilfe eines Modells die Funktionsweise eines modernen Viertaktmotors im Überblick und führen diese auf das Prinzip der Energieumwandlung zurück.",
+      "lessons": [
+        "viertaktmotor"
+      ],
+      "status": "implemented",
+      "evidence": "Crank-angle model of the four strokes with valves, piston and energy conversion."
+    },
+    {
+      "id": "R-2.3-3",
+      "track": "R",
+      "lb": "2.3",
+      "competence": "unterscheiden zwischen alltagssprachlicher und physikalischer Bedeutung des Begriffs Leistung und wenden einfache Formen der Mathematisierung an.",
+      "lessons": [
+        "leistung"
+      ],
+      "status": "implemented",
+      "evidence": "Everyday versus physical meaning of power; tasks with P = U · I and the units W, kW, MW."
+    },
+    {
+      "id": "R-2.3-4",
+      "track": "R",
+      "lb": "2.3",
+      "competence": "bestimmen und vergleichen die jeweils benötigte elektrische Energie von Elektrogeräten, stellen einfache Kostenrechnungen an und entwickeln Möglichkeiten, um aktiv zum Energiesparen beizutragen.",
+      "lessons": [
+        "energiemessung",
+        "energiesparen"
+      ],
+      "status": "implemented",
+      "evidence": "Energy-meter lab, cost calculations from meter readings and measures for saving energy."
+    },
+    {
+      "id": "R-2.4-1",
+      "track": "R",
+      "lb": "2.4",
+      "competence": "ordnen Kraftwerkstypen entsprechende Energieumwandlungsketten zu und benennen wesentliche technische Bestandteile.",
+      "lessons": [
+        "kraftwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Tour through thermal, hydro and wind plants with their energy chains and components."
+    },
+    {
+      "id": "R-2.4-2",
+      "track": "R",
+      "lb": "2.4",
+      "competence": "bewerten anhand des Wirkungsgrades die Energieumwandlung in Kraftwerken und die Effizienz der eingesetzten Technik.",
+      "lessons": [
+        "wirkungsgrad"
+      ],
+      "status": "implemented",
+      "evidence": "Efficiency lab with rounded reference values; tasks calculate and evaluate efficiency and mention economic efficiency."
+    },
+    {
+      "id": "R-2.4-3",
+      "track": "R",
+      "lb": "2.4",
+      "competence": "begründen die Übertragung elektrischer Energie vom Kraftwerk bis zu den Nutzerinnen und Nutzern mittels Hochspannung unter physikalischen Gesichtspunkten.",
+      "lessons": [
+        "hochspannung"
+      ],
+      "status": "implemented",
+      "evidence": "Transmission lab compares line current and heat loss at four voltages; substations step up and down."
+    },
+    {
+      "id": "R-3.5-1",
+      "track": "R",
+      "lb": "3.5",
+      "competence": "beschreiben die Ausbreitung des Schalls von seiner Entstehung bis zum Geräusch, um die Funktion des Ohrs als Empfänger von Schallschwingungen zu erläutern und daraus auf die Notwendigkeit des Gehörschutzes zu schließen.",
+      "lessons": [
+        "schall",
+        "ohr",
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Sound source and particle model, the path of sound through the ear and the need for hearing protection."
+    },
+    {
+      "id": "R-3.5-2",
+      "track": "R",
+      "lb": "3.5",
+      "competence": "beschreiben die Tonhöhe von akustischen Schwingungen mit dem Fachbegriff Frequenz und formulieren Je-desto-Beziehungen.",
+      "lessons": [
+        "tonhoehe"
+      ],
+      "status": "implemented",
+      "evidence": "String lab and oscilloscope relate frequency and pitch with Je-desto statements."
+    },
+    {
+      "id": "R-3.5-3",
+      "track": "R",
+      "lb": "3.5",
+      "competence": "erläutern Maßnahmen zum Lärmschutz in ihrer Umgebung, um daraus Verhaltensweisen zur Anpassung eigener Hörgewohnheiten abzuleiten, mit denen sie zum Schutz ihres eigenen Gehörs beitragen.",
+      "lessons": [
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Noise lab with measures at the source, on the path and at the ear; tasks derive personal listening habits."
+    },
+    {
+      "id": "M-1-1",
+      "track": "M",
+      "lb": "1",
+      "competence": "stellen Hypothesen auf, planen dazu unter Anleitung einfache Untersuchungen, führen diese unter Beachtung von Umweltaspekten überwiegend angeleitet durch, dokumentieren ihre gewonnenen Erkenntnisse und wenden überwiegend angeleitet fachspezifische Formen zur Veranschaulichung sowie einfache Formen der Mathematisierung an.",
+      "lessons": [
+        "hypothesen",
+        "elektromagnet"
+      ],
+      "status": "supported",
+      "evidence": "The lab compares two virtual drop tests and checks that only one quantity changes; tasks practise Je-desto hypotheses, proportional predictions and the protocol order. Carrying out real investigations and documenting them stays in class."
+    },
+    {
+      "id": "M-1-2",
+      "track": "M",
+      "lb": "1",
+      "competence": "interpretieren erhobene oder recherchierte Daten, prüfen sie angeleitet auf Relevanz und setzen diese zur Eingangshypothese in Beziehung.",
+      "lessons": [
+        "hypothesen"
+      ],
+      "status": "implemented",
+      "evidence": "Tasks interpret measured bounce heights, check their relevance to the question and decide whether a hypothesis is confirmed or falsified."
+    },
+    {
+      "id": "M-1-3",
+      "track": "M",
+      "lb": "1",
+      "competence": "verwenden Laborgeräte und chemische Reagenzien sachgerecht.",
+      "lessons": [
+        "bewerten"
+      ],
+      "status": "supported",
+      "evidence": "The lesson justifies safe handling of power supplies, magnets and meters. Chemical reagents and hands-on lab equipment belong to the chemistry lessons and the classroom."
+    },
+    {
+      "id": "M-1-4",
+      "track": "M",
+      "lb": "1",
+      "competence": "verwenden Modelle zur Beschreibung von komplexen Funktionen und Abläufen.",
+      "lessons": [
+        "bewerten",
+        "magnetfeld",
+        "elektromotor",
+        "viertaktmotor"
+      ],
+      "status": "implemented",
+      "evidence": "Field lines, the electron model, the DC motor model and the four-stroke model are introduced as models with stated limits."
+    },
+    {
+      "id": "M-1-5",
+      "track": "M",
+      "lb": "1",
+      "competence": "zeigen angeleitet einfache Verknüpfungen zwischen gesellschaftlichen, technischen sowie ökologischen Entwicklungen und Erkenntnissen der Naturwissenschaften auf.",
+      "lessons": [
+        "bewerten",
+        "motoren-alltag",
+        "kraftwerke",
+        "kraftwerke-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "Lessons link the electric motor, power plants and energy use to everyday life, technology and the environment."
+    },
+    {
+      "id": "M-1-6",
+      "track": "M",
+      "lb": "1",
+      "competence": "planen Arbeitsabläufe überwiegend angeleitet, protokollieren in angemessener Form und reflektieren ihre Ergebnisse.",
+      "lessons": [
+        "hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "The lesson names the parts of a protocol and orders the steps of the scientific method; writing and reflecting on a real protocol stays in class."
+    },
+    {
+      "id": "M-1-7",
+      "track": "M",
+      "lb": "1",
+      "competence": "stellen naturwissenschaftliche Sachverhalte angemessen dar und diskutieren Arbeitsergebnisse in verschiedenen Sozialformen.",
+      "lessons": [
+        "bewerten",
+        "hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Drawings, tables and the formula collection model appropriate representations; discussing results in groups stays in class."
+    },
+    {
+      "id": "M-1-8",
+      "track": "M",
+      "lb": "1",
+      "competence": "recherchieren in unterschiedlichen Quellen zu vorgegebenen Fragestellungen zu einem naturwissenschaftlichen Thema.",
+      "lessons": [
+        "bewerten",
+        "energiemessung",
+        "kraftwerke-vergleichen"
+      ],
+      "status": "supported",
+      "evidence": "The lessons name reliable sources (electricity bill, official agencies such as the Umweltbundesamt) for current prices and figures; the research itself happens outside the app."
+    },
+    {
+      "id": "M-1-9",
+      "track": "M",
+      "lb": "1",
+      "competence": "verwenden Fachsprache, um naturwissenschaftliche Zusammenhänge sachgerecht zu beschreiben und in angemessener sprachlicher Form weiterzugeben.",
+      "lessons": [
+        "hypothesen",
+        "elektromotor",
+        "ohr"
+      ],
+      "status": "implemented",
+      "evidence": "Explanations, quick checks and recall cards use the technical terms of the LehrplanPLUS consistently."
+    },
+    {
+      "id": "M-1-10",
+      "track": "M",
+      "lb": "1",
+      "competence": "vergleichen die Folgen zweier Handlungsoptionen, um selbständig zu naturwissenschaftlich begründeten Entscheidungen zu gelangen.",
+      "lessons": [
+        "bewerten",
+        "motoren-alltag",
+        "energiesparen"
+      ],
+      "status": "implemented",
+      "evidence": "Tasks compare the consequences of two options (e-bike or car, leaf blower or rake, old or efficient appliance) and ask for a justified decision."
+    },
+    {
+      "id": "M-1-11",
+      "track": "M",
+      "lb": "1",
+      "competence": "nutzen Fachwissen, um Risiken und Sicherheitsmaßnahmen bei Experimenten, im Alltag und bei modernen Technologien zu begründen.",
+      "lessons": [
+        "bewerten",
+        "hochspannung",
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Safety rules for experiments, overhead lines and hearing protection are justified with physics."
+    },
+    {
+      "id": "M-1-12",
+      "track": "M",
+      "lb": "1",
+      "competence": "unterscheiden bei naturwissenschaftlichen Fragestellungen zwischen sachlichen und wertenden Aussagen.",
+      "lessons": [
+        "bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "The statement-sorting lab and its tasks separate factual from evaluative statements."
+    },
+    {
+      "id": "M-2.1-1",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "leiten aus der Wirkung von Dauermagneten Anwendungsmöglichkeiten für den Alltag ab.",
+      "lessons": [
+        "dauermagnete"
+      ],
+      "status": "implemented",
+      "evidence": "Lab tests materials and pole pairs; tasks derive everyday applications from attraction and repulsion."
+    },
+    {
+      "id": "M-2.1-2",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "beschreiben Gemeinsamkeiten und Unterschiede von Stabmagneten und stromdurchflossenen Leitern, indem sie die Magnetfelder vergleichen und deren Feldlinienbilder skizzieren.",
+      "lessons": [
+        "magnetfeld",
+        "leiterfeld"
+      ],
+      "status": "implemented",
+      "evidence": "Labs show field lines with direction around a bar magnet and around a wire; tasks compare both fields. Sketching field-line pictures on paper is practised in class."
+    },
+    {
+      "id": "M-2.1-3",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "beschreiben die Abhängigkeit der Magnetfeldstärke einer Spule von Windungszahl, Stromstärke und Eisenkern, um die Funktion eines Elektromagneten zu erklären.",
+      "lessons": [
+        "elektromagnet"
+      ],
+      "status": "implemented",
+      "evidence": "Lab varies number of turns, current and iron core; tasks use Je-desto statements and the proportional model."
+    },
+    {
+      "id": "M-2.1-4",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "beschreiben Anwendungen von Elektromagneten in Alltag und Technik.",
+      "lessons": [
+        "elektromagnet-alltag",
+        "relais"
+      ],
+      "status": "implemented",
+      "evidence": "Lessons explain the lifting magnet and the bell; the M path adds the relay as a second application."
+    },
+    {
+      "id": "M-2.1-5",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "beschreiben die wirkenden Kräfte beim Leiterschaukelversuch und sagen mithilfe der Drei-Finger-Regel die Richtung der sich ergebenden Lorentzkraft korrekt voraus, um daraus die Funktionsweise eines Elektromotors abzuleiten.",
+      "lessons": [
+        "leiterschaukel",
+        "dreifingerregel",
+        "elektromotor"
+      ],
+      "status": "implemented",
+      "evidence": "The conductor-swing lab shows the force on a current in a magnetic field and leads to the DC motor; the M path predicts the Lorentz force with the right-hand rule."
+    },
+    {
+      "id": "M-2.1-6",
+      "track": "M",
+      "lb": "2.1",
+      "competence": "beschreiben Geräte, die Elektromotoren enthalten, und bewerten deren Einsatz im Alltag.",
+      "lessons": [
+        "motoren-alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Lab and tasks describe devices with electric motors and evaluate their use."
+    },
+    {
+      "id": "M-2.2-1",
+      "track": "M",
+      "lb": "2.2",
+      "competence": "erklären anhand von Experimenten, wie sich eine Induktionsspannung erzeugen lässt und von welchen Faktoren sie abhängt.",
+      "lessons": [
+        "induktion"
+      ],
+      "status": "implemented",
+      "evidence": "Virtual experiment with magnet and coil; tasks cover turns, field strength and speed of change, dynamo and shaking torch."
+    },
+    {
+      "id": "M-2.2-2",
+      "track": "M",
+      "lb": "2.2",
+      "competence": "beschreiben den grundlegenden Unterschied zwischen Wechsel- und Gleichspannung mithilfe des Modells der Elektronenbewegung.",
+      "lessons": [
+        "wechselspannung",
+        "amplitude-periode"
+      ],
+      "status": "implemented",
+      "evidence": "Oscilloscope and electron model contrast DC and AC; amplitude, period and frequency are read and calculated."
+    },
+    {
+      "id": "M-2.2-3",
+      "track": "M",
+      "lb": "2.2",
+      "competence": "beschreiben die Funktionsweise eines Generators als eine Anwendung der Induktion.",
+      "lessons": [
+        "generator"
+      ],
+      "status": "implemented",
+      "evidence": "Generator lab with rotation speed, frequency and peak voltage; applications in emergency and power-plant generators."
+    },
+    {
+      "id": "M-2.2-4",
+      "track": "M",
+      "lb": "2.2",
+      "competence": "vergleichen Generator und Elektromotor anhand von Aufbau sowie Funktion und erkennen so die Umkehrbarkeit der Energieumwandlung.",
+      "lessons": [
+        "motor-generator"
+      ],
+      "status": "implemented",
+      "evidence": "Lab runs one machine as motor and as generator, including regenerative braking."
+    },
+    {
+      "id": "M-2.2-5",
+      "track": "M",
+      "lb": "2.2",
+      "competence": "beschreiben Aufbau und Funktionsweise eines modernen Transformators, um Anwendungen aus Alltag und Technik zu erklären.",
+      "lessons": [
+        "transformator",
+        "trafo-stromstaerke"
+      ],
+      "status": "implemented",
+      "evidence": "Transformer labs and tasks with U1 : U2 = N1 : N2 and I1 : I2 = N2 : N1; applications in substations, power supplies and furnaces."
+    },
+    {
+      "id": "M-2.3-1",
+      "track": "M",
+      "lb": "2.3",
+      "competence": "stellen Energieumwandlungsketten zu Vorgängen aus Alltag und Technik dar, um das Prinzip der Energieerhaltung unter Beachtung des Aspektes der Energieentwertung abzuleiten.",
+      "lessons": [
+        "energieformen",
+        "energieumwandlung"
+      ],
+      "status": "implemented",
+      "evidence": "Energy chains for everyday processes; the bouncing-ball lab shows conservation and devaluation of energy; 1 J = 1 Nm = 1 Ws."
+    },
+    {
+      "id": "M-2.3-2",
+      "track": "M",
+      "lb": "2.3",
+      "competence": "beschreiben mithilfe eines Modells die Funktionsweise eines modernen Viertaktmotors und führen diese auf das Prinzip der Energieumwandlung zurück.",
+      "lessons": [
+        "viertaktmotor"
+      ],
+      "status": "implemented",
+      "evidence": "Crank-angle model of the four strokes with valves, piston and energy conversion."
+    },
+    {
+      "id": "M-2.3-3",
+      "track": "M",
+      "lb": "2.3",
+      "competence": "unterscheiden zwischen alltagssprachlicher und physikalischer Bedeutung des Begriffs Leistung und wenden einfache Formen der Mathematisierung an.",
+      "lessons": [
+        "leistung"
+      ],
+      "status": "implemented",
+      "evidence": "Everyday versus physical meaning of power; tasks with P = U · I and the units mW to GW and VA."
+    },
+    {
+      "id": "M-2.3-4",
+      "track": "M",
+      "lb": "2.3",
+      "competence": "berechnen, bestimmen und vergleichen die jeweils benötigte elektrische Energie von Elektrogeräten, stellen einfache Kostenrechnungen an und entwickeln Möglichkeiten, um aktiv zum Energiesparen beizutragen.",
+      "lessons": [
+        "energiemessung",
+        "elektrische-energie",
+        "energiesparen"
+      ],
+      "status": "implemented",
+      "evidence": "Energy-meter lab, calculations with E = P · t and E = U · I · t, cost calculations and measures for saving energy."
+    },
+    {
+      "id": "M-2.4-1",
+      "track": "M",
+      "lb": "2.4",
+      "competence": "ordnen Kraftwerkstypen entsprechende Energieumwandlungsketten zu und benennen wesentliche technische Bestandteile.",
+      "lessons": [
+        "kraftwerke"
+      ],
+      "status": "implemented",
+      "evidence": "Tour through thermal, hydro and wind plants with their energy chains and components."
+    },
+    {
+      "id": "M-2.4-2",
+      "track": "M",
+      "lb": "2.4",
+      "competence": "vergleichen unterschiedliche Kraftwerkstypen hinsichtlich Wirkungsgrad, Wirtschaftlichkeit und Umweltverträglichkeit.",
+      "lessons": [
+        "wirkungsgrad",
+        "kraftwerke-vergleichen"
+      ],
+      "status": "implemented",
+      "evidence": "Efficiency lab and a comparison card per plant type for efficiency, economic efficiency and environmental impact; current figures are researched in official sources."
+    },
+    {
+      "id": "M-2.4-3",
+      "track": "M",
+      "lb": "2.4",
+      "competence": "begründen die Übertragung elektrischer Energie vom Kraftwerk bis zu den Nutzerinnen und Nutzern mittels Hochspannung unter physikalischen Gesichtspunkten.",
+      "lessons": [
+        "hochspannung"
+      ],
+      "status": "implemented",
+      "evidence": "Transmission lab compares line current and heat loss at four voltages; substations step up and down."
+    },
+    {
+      "id": "M-3.5-1",
+      "track": "M",
+      "lb": "3.5",
+      "competence": "beschreiben die Ausbreitung des Schalls von seiner Entstehung bis zum Geräusch, um die Funktion des Ohrs als Empfänger von Schallschwingungen zu erläutern und daraus auf die Notwendigkeit des Gehörschutzes zu schließen.",
+      "lessons": [
+        "schall",
+        "ohr",
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Sound source and particle model, the path of sound through the ear and the need for hearing protection."
+    },
+    {
+      "id": "M-3.5-2",
+      "track": "M",
+      "lb": "3.5",
+      "competence": "beschreiben Lautstärke und Tonhöhe von Schwingungen mit den Fachbegriffen Amplitude und Frequenz und formulieren Je-desto-Beziehungen.",
+      "lessons": [
+        "tonhoehe",
+        "lautstaerke"
+      ],
+      "status": "implemented",
+      "evidence": "String and oscilloscope labs relate frequency to pitch and amplitude to loudness with Je-desto statements."
+    },
+    {
+      "id": "M-3.5-3",
+      "track": "M",
+      "lb": "3.5",
+      "competence": "erläutern Maßnahmen zum Lärmschutz in ihrer Umgebung, um daraus Verhaltensweisen zur Anpassung eigener Hörgewohnheiten abzuleiten, mit denen sie zum Schutz ihres eigenen Gehörs beitragen.",
+      "lessons": [
+        "gehoerschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Noise lab with measures at the source, on the path and at the ear; tasks derive personal listening habits."
+    }
+  ]
+}
