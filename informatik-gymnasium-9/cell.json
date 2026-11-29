@@ -1600,7 +1600,7 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "zaehle(n) zählt mit i von 1 bis n alle i, für die n % i == 0 gilt. Deute den Zweck und ändere die Methode so, dass Primzahlen 0 liefern.",
-          "concept": "Sie zählt die Teiler; mit Start bei 2 und Bedingung i < n zählt sie nur echte Teiler.",
+          "concept": "Sie zählt die Teiler; mit Start bei 2 und i < n zählt sie nur Teiler außer 1 und n.",
           "source_link": "https://academy.zam-os.org/informatik-gymnasium-9/#lesson=inf9-algorithmen-analysieren",
           "sample_solution": "Für 2, 3, 5 und 7 liefert zaehle den Wert 2, für 8 den Wert 4, für 12 den Wert 6: Die Methode zählt die Teiler von n, denn n % i == 0 heißt, dass i die Zahl n ohne Rest teilt. Startet i bei 2 und läuft die Wiederholung nur, solange i < n gilt, werden 1 und n nicht mitgezählt. Primzahlen haben dann keinen gezählten Teiler, die Methode liefert 0. Nach der Änderung testest du erneut, etwa mit 13 (Ergebnis 0) und 12 (Ergebnis 4).",
           "choice_distractors": [

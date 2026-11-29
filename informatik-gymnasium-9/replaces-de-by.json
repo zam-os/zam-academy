@@ -5,7 +5,7 @@
   "source": "Thomas, Claude-Code-Desktop-Chat zum Paket Informatik 9 Gymnasium am 2026-11-29: Auf die Frage „Gibst du den Mapping-Vorschlag (2 A, 0 B, 6 C) in #239 frei?“ antwortete er „Freigeben“. Die Freigabe umfasst den Vorschlag unverändert, einschließlich der Grade-8-Zelle und G8 J01 als Kategorie A.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
-  "neighbouring_grade_review": "Geprüft wurden alle de-by-Zellen zu Informatik am Gymnasium in zam-os/zam (gleicher Commit). Die Zelle de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung beruft sich auf einen Fachlehrplan „gymnasium/8/informatik“, den es nicht gibt (die Adresse leitet auf die Startseite von LehrplanPLUS um; laut Fachprofil Informatik gibt es Informatik in 6 und 7 in Natur und Technik, in 9 und 10 im NTG und in 11 für alle). Ihre Themen Tabellenschema, Primärschlüssel und SQL-Abfragen stehen heute in Informatik 9 LB 2, deshalb nimmt dieses Paket sie in den Vorschlag auf. Frage an Thomas: Soll diese Zelle hier abgebildet werden? de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen gehört zur eigenen Jahrgangsstufe. de-by:gymnasium-7-informatik-objektorientierung-hypertext-datenstrukturen ist bereits in nt-gymnasium-7 abgebildet, de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume bleibt einem späteren Paket Informatik 10 vorbehalten.",
+  "neighbouring_grade_review": "Geprüft wurden alle de-by-Zellen zu Informatik am Gymnasium in zam-os/zam (gleicher Commit). Die Zelle de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung beruft sich auf einen Fachlehrplan „gymnasium/8/informatik“, den es nicht gibt (die Adresse leitet auf die Startseite von LehrplanPLUS um; laut Fachprofil Informatik gibt es Informatik in 6 und 7 in Natur und Technik, in 9 und 10 im NTG und in 11 für alle). Ihre Themen Tabellenschema, Primärschlüssel und SQL-Abfragen stehen heute in Informatik 9 LB 2, deshalb bildet dieses Paket sie ab; Thomas hat das mit der Freigabe vom 2026-11-29 bestätigt. de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen gehört zur eigenen Jahrgangsstufe. de-by:gymnasium-7-informatik-objektorientierung-hypertext-datenstrukturen ist bereits in nt-gymnasium-7 abgebildet, de-by:gymnasium-10-informatik-rekursion-dynamische-datenstrukturen-baeume bleibt einem späteren Paket Informatik 10 vorbehalten.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-8-informatik-relationale-datenbanken-sql-modellierung-kvt.json",
@@ -35,7 +35,7 @@
       "category": "A",
       "academy_slug": "inf9-datenmodell-primaerschluessel",
       "action": "replace",
-      "reason": "Gleicher atomarer Abruf: die bestimmende Eigenschaft eines Primärschlüssels, ein in jedem Datensatz eindeutiger Wert. Die alte Antwort ergänzt „niemals NULL“; NULL-Werte gehören nicht zu den Inhalten von Informatik 9, deshalb fragt der Nachfolger nur nach der Eindeutigkeit. Ob das noch derselbe Abruf ist oder Kategorie C, entscheidet Thomas."
+      "reason": "Gleicher atomarer Abruf: die bestimmende Eigenschaft eines Primärschlüssels, ein in jedem Datensatz eindeutiger Wert. Die alte Antwort ergänzt „niemals NULL“; NULL-Werte gehören nicht zu den Inhalten von Informatik 9, deshalb fragt der Nachfolger nur nach der Eindeutigkeit. Thomas hat die Zeile mit der Freigabe vom 2026-11-29 als Kategorie A bestätigt."
     },
     {
       "de_by_cell": "de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung",

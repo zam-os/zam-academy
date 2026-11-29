@@ -234,6 +234,8 @@ describe("Subject details checked in review", () => {
     expect(divisorCount(6, 1, false)).toBe(4);
     expect(divisorCount(6, 2, true)).toBe(2);
     expect(divisorCount(13, 2, true)).toBe(0);
+    // The modified loop counts the divisors other than 1 and n: 12 → 2, 3, 4, 6
+    expect(divisorCount(12, 2, true)).toBe(4);
     // preisMitRabatt(25) at preis 80 returns 60 with int arithmetic
     expect(discounted(80, 25)).toBe(60);
     expect(discounted(50, 15)).toBe(43);

@@ -617,7 +617,7 @@ const interpretAlgorithm = cases(
       "Du sollst zaehle(n) so ändern, dass für Primzahlen 0 herauskommt. Was musst du ändern?",
       "i bei 2 starten lassen und nur bis i < n zählen",
       ["Nur den Rückgabewert um 2 verringern", "Die Wiederholung ganz entfernen"],
-      "Dann werden nur echte Teiler zwischen 1 und n gezählt. Primzahlen haben keine.",
+      "Dann zählt die Methode nur die Teiler außer 1 und n. Eine Primzahl wird nur von 1 und sich selbst geteilt, deshalb liefert sie 0.",
       "Welche Teiler hat jede Zahl?",
     ),
   ],
