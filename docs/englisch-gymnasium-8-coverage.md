@@ -40,6 +40,23 @@ mediation, authentic audio and film, independent research, presentation
 feedback and extended reading. The coverage matrix will distinguish these
 forms of support from app exercises.
 
+## First grammar lessons
+
+The first three lessons use the Grade 7 English shell's data shapes. Each
+lesson has a worked example, an interactive comparison with three workshop
+goals, a quick check, two short answers and a guided and transfer task.
+The lesson and explorer data live in
+[`src/curriculum`](../englisch-gymnasium-8/src/curriculum/).
+
+| Grade 8 area | Lesson | What the interactive example shows |
+| --- | --- | --- |
+| 1.2 Grammar | `e8-gerund-infinitive-meaning` | A change after `stop` switches between ending an activity and pausing for a purpose. The `remember` example switches between looking back and remembering a task. |
+| 1.2 Grammar | `e8-two-object-verbs` | A sentence can start with the recipient or the thing. An `explain` example marks the limit of the recipient-first pattern. |
+| 1.2 Grammar | `e8-passive-across-tenses` | Changing the time context changes the form of `be`. The past participle stays in place. |
+
+These lessons cover part of the grammar area. The remaining lessons, app
+wiring, complete coverage matrix, ZAM cell and release checks are pending.
+
 ## Legacy cards
 
 The existing Grade 8 legacy cell combines several curriculum levels. Its
@@ -53,7 +70,7 @@ The Grade 7 history decisions are recorded in the existing [mapping][mapping7].
 Grade 9 legacy item `01K8G9J0000000000000000J01` tests how `stop doing` and
 `stop to do` change meaning, a Grade 8 expectation in both language tracks.
 A future proposal needs a single package owner for that item before any
-history can move. The first module will use original examples.
+history can move. The first lessons use original examples.
 
 [e7]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/englisch/1-fremdsprache
 [e8]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache

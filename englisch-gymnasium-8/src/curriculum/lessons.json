@@ -1,0 +1,332 @@
+[
+	{
+		"id": "e8-gerund-infinitive-meaning",
+		"stage": "verb-patterns",
+		"title": "Stop filming or stop to film?",
+		"skill": "An der Verbform erkennen, was aufhört, was der Zweck ist oder wann etwas passiert.",
+		"bindings": [
+			"1.2 Grammatik"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Nach stop kann sich die Bedeutung mit der nächsten Verbform ändern. We stopped filming bedeutet: Wir haben mit dem Filmen aufgehört. We stopped to film the boats bedeutet: Wir haben eine andere Tätigkeit unterbrochen, um die Boote zu filmen.",
+			"Remember doing blickt auf etwas zurück, das du bereits getan hast: I remember locking the door. Remember to do bedeutet: Denk daran, etwas zu tun. In I remembered to lock the door hat die Person daran gedacht und die Tür abgeschlossen.",
+			"Lies zuerst die Situation. Frage bei stop, welche Handlung endet. Frage bei remember, ob die Handlung bereits Teil einer Erinnerung ist oder als Aufgabe ansteht."
+		],
+		"material": "At the river, Sam and I stopped to film the boats. Then we stopped filming because our battery was low. I remember taking one last photo. Remember to charge the camera before tomorrow’s trip!",
+		"materialLabel": "Nachricht vom Fluss",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "You are running and pause so you can take a photo. Which sentence fits?",
+			"answer": "I stopped to take a photo.",
+			"wrong": [
+				"I stopped taking photos.",
+				"I remembered taking a photo."
+			],
+			"explanation": "Die Person unterbricht das Laufen. To take a photo nennt den Zweck der Pause."
+		},
+		"takeaway": "stop doing: damit aufhören. stop to do: anhalten, um etwas zu tun. remember doing: sich an die Handlung erinnern. remember to do: daran denken, die Handlung zu erledigen.",
+		"practice": [
+			{
+				"prompt": "It started to rain, so we stopped ___ the boats. (Wir hörten mit dem Fotografieren auf. Verwende photograph.)",
+				"answers": [
+					"photographing"
+				],
+				"feedback": "Hier endet das Fotografieren. Setze nach stopped die -ing-Form ein."
+			},
+			{
+				"prompt": "Before you record, remember ___ the microphone. (Denk daran, es zu testen. Verwende test.)",
+				"answers": [
+					"to test"
+				],
+				"feedback": "Das Testen steht noch an. Ergänze to und die Grundform."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write two sentences about Leo. He was cycling and paused to buy water. Later he stopped drinking when it was his turn to speak. Start both sentences with ‘Leo stopped …’.",
+				"model": "Leo stopped to buy water. Later, Leo stopped drinking when it was his turn to speak.",
+				"criteria": [
+					"Der Infinitiv nennt den Zweck der Pause.",
+					"Die -ing-Form bezeichnet die Handlung, mit der Leo aufhört.",
+					"Die zwei Sätze unterscheiden die Situationen klar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short message to a friend after a school trip. Say what your group paused to do, what you remember doing and what your friend should remember to do next time.",
+				"model": "On our way to the station, we stopped to look at a mural. I remember finding a tiny bird painted in the corner. Remember to bring your sketchbook next time!",
+				"criteria": [
+					"stop to + Verb nennt den Zweck der Pause.",
+					"remember + -ing bezieht sich auf ein vergangenes Erlebnis.",
+					"remember to + Verb gibt eine Aufgabe für das nächste Mal an."
+				]
+			}
+		},
+		"workshop": {
+			"kind": "transform",
+			"goals": [
+				{
+					"label": "Maya macht beim Gehen eine Pause, um den Fluss aufzunehmen.",
+					"before": "Maya stopped",
+					"after": "the river.",
+					"options": [
+						"to record",
+						"recording",
+						"record"
+					],
+					"answer": "to record",
+					"explanation": "To record zeigt, wozu Maya eine Pause macht."
+				},
+				{
+					"label": "Die Gruppe beendet die Aufnahme wegen des Windes.",
+					"before": "We stopped",
+					"after": "because of the wind.",
+					"options": [
+						"recording",
+						"to record",
+						"record"
+					],
+					"answer": "recording",
+					"explanation": "Recording benennt die Tätigkeit, mit der die Gruppe aufhört."
+				},
+				{
+					"label": "Noah erinnert sich daran, dass er die Datei gestern gespeichert hat.",
+					"before": "Noah remembers",
+					"after": "the file yesterday.",
+					"options": [
+						"saving",
+						"to save",
+						"saved"
+					],
+					"answer": "saving",
+					"explanation": "Saving blickt auf das bereits geschehene Speichern zurück."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-two-object-verbs",
+		"stage": "passive",
+		"title": "Who gets the ticket?",
+		"skill": "Empfänger und Sache erkennen und den Empfänger zum Subjekt im Passiv machen.",
+		"bindings": [
+			"1.2 Grammatik"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Manche Verben können im Aktiv zwei Objekte haben. In The guide showed us a map ist us die Personengruppe, der etwas gezeigt wurde. A map ist die Sache, die gezeigt wurde. In The guide showed a map to us drücken beide Objekte dieselben Rollen aus.",
+			"Beim persönlichen Passiv wird die Person zum Subjekt: We were shown a map. Das Objektpronomen us wird zu we. Die Sache bleibt im Satz. Du kannst auch die Sache zum Subjekt machen: A map was shown to us.",
+			"Die Konstruktion hängt vom Verb ab. Bei explain nutzt du normalerweise explain something to someone: The guide explained the rule to us. Im Passiv kann die Regel vorn stehen: The rule was explained to us."
+		],
+		"material": "The museum guide showed us a floor plan. A volunteer gave Lina a ticket. After the tour, the museum sent the group a message. Which person or thing would you put first in a report?",
+		"materialLabel": "Drei Sätze aus einem Museumsbericht",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Put the visitors first: A volunteer gave the visitors two maps.",
+			"answer": "The visitors were given two maps.",
+			"wrong": [
+				"The visitors was given two maps.",
+				"The visitors were gave two maps."
+			],
+			"explanation": "The visitors ist Mehrzahl, also were. Auf were folgt die dritte Verbform given."
+		},
+		"takeaway": "Bei give, send oder show kann der Empfänger im Passiv das Subjekt werden. Setze be in die passende Form und ergänze die dritte Verbform.",
+		"practice": [
+			{
+				"prompt": "The guide gave me a badge. → I ___ a badge. (Ergänze die zwei Wörter im Passiv.)",
+				"answers": [
+					"was given"
+				],
+				"feedback": "Me wird zu I. Im simple past brauchst du was und die dritte Verbform von give."
+			},
+			{
+				"prompt": "Amina sent us two photos. → We ___ two photos. (Ergänze die zwei Wörter im Passiv.)",
+				"answers": [
+					"were sent"
+				],
+				"feedback": "We braucht were. Bei send lautet die dritte Verbform sent."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite ‘The guide showed them a photo’ twice. Begin with ‘They’ once and ‘A photo’ once.",
+				"model": "They were shown a photo. A photo was shown to them.",
+				"criteria": [
+					"Im ersten Satz steht die Personengruppe als Subjekt.",
+					"Im zweiten Satz steht das Foto als Subjekt und der Empfänger folgt auf to.",
+					"Were shown und was shown stimmen mit dem jeweiligen Subjekt überein."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write two sentences for a museum newsletter. Readers want to know what the new volunteers received and which message was sent to all visitors. Use a passive sentence beginning with the people, then one beginning with the thing.",
+				"model": "The new volunteers were given blue badges. A short welcome message was sent to all visitors.",
+				"criteria": [
+					"Satz eins beginnt mit den Empfängern und nennt die Sache.",
+					"Satz zwei beginnt mit der Nachricht und verwendet to beim Empfänger.",
+					"Beide Sätze verwenden be und die passende dritte Verbform."
+				]
+			}
+		},
+		"workshop": {
+			"kind": "transform",
+			"goals": [
+				{
+					"label": "Mache die Empfänger zum Subjekt: The guide showed them a plan.",
+					"before": "They",
+					"after": "a plan.",
+					"options": [
+						"were shown",
+						"was shown",
+						"were showed"
+					],
+					"answer": "were shown",
+					"explanation": "Them wird zu they. Mit Mehrzahl und simple past heißt es were shown."
+				},
+				{
+					"label": "Mache die Sache zum Subjekt: The guide showed them a plan.",
+					"before": "A plan",
+					"after": "to them.",
+					"options": [
+						"was shown",
+						"were shown",
+						"was showed"
+					],
+					"answer": "was shown",
+					"explanation": "A plan ist Einzahl. Im Passiv steht was shown."
+				},
+				{
+					"label": "Die Regel soll vorn stehen: The guide explained the rule to us.",
+					"before": "The rule",
+					"after": "to us.",
+					"options": [
+						"was explained",
+						"was explain",
+						"were explained"
+					],
+					"answer": "was explained",
+					"explanation": "Bei explain bleibt die Person hinter to."
+				}
+			]
+		}
+	},
+	{
+		"id": "e8-passive-across-tenses",
+		"stage": "passive",
+		"title": "What happened to the tickets?",
+		"skill": "Zeitform und Anzahl bei be wählen und die dritte Verbform erkennen.",
+		"bindings": [
+			"1.2 Grammatik"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Im Passiv steht im Vordergrund, was mit dem Subjekt geschieht. A volunteer checks the tickets every Friday wird zu The tickets are checked every Friday. Die Person kann mit by ergänzt werden, wenn sie für die Nachricht wichtig ist.",
+			"Das Verb be zeigt im Passiv Zeit und Anzahl. Jeden Freitag: are checked. Letzten Freitag: were checked. Bis jetzt: have been checked. Morgen: will be checked. Das Wort checked bleibt in allen vier Varianten gleich.",
+			"Bei unregelmäßigen Verben brauchst du ebenfalls die dritte Form: write – wrote – written. Im Satz The notice was written yesterday steht was für die Vergangenheit und written für das, was geschah."
+		],
+		"material": "The posters are put up every Monday. The posters were put up yesterday. The posters have already been put up. The posters will be put up tomorrow.",
+		"materialLabel": "Vier Meldungen von der Theatergruppe",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "The box office finishes the work tomorrow. Which sentence announces that in the passive?",
+			"answer": "The tickets will be printed tomorrow.",
+			"wrong": [
+				"The tickets were printed tomorrow.",
+				"The tickets will printed tomorrow."
+			],
+			"explanation": "Tomorrow zeigt hier die Zukunft an. Nach will brauchst du be und die dritte Verbform printed."
+		},
+		"takeaway": "Das Passiv braucht eine passende Form von be und die dritte Verbform. Bei have/has kommt been, bei will die Grundform be.",
+		"practice": [
+			{
+				"prompt": "The notice ___ yesterday. (Setze write ins Passiv im simple past.)",
+				"answers": [
+					"was written"
+				],
+				"feedback": "Yesterday verlangt hier das simple past. Nimm was und written."
+			},
+			{
+				"prompt": "All the tickets ___, so we can hand them out now. (Setze print ins Passiv im present perfect.)",
+				"answers": [
+					"have been printed"
+				],
+				"feedback": "Für eine bis jetzt abgeschlossene Aufgabe passt have been plus dritte Verbform."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three passive updates about the posters. Use put up with ‘every Monday’, ‘yesterday’ and ‘tomorrow’.",
+				"model": "The posters are put up every Monday. They were put up yesterday. They will be put up tomorrow.",
+				"criteria": [
+					"Die Routine steht im simple present.",
+					"Der Rückblick steht im simple past.",
+					"Der Ausblick enthält will be + dritte Verbform."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a three-sentence update for the school play. Say what happens to bags at every rehearsal, which notice was written yesterday and which jobs have already been finished. Use a different passive tense each time.",
+				"model": "Bags are kept beside the door during every rehearsal. The new rehearsal notice was written yesterday. The tickets have already been printed.",
+				"criteria": [
+					"Die Routine hat eine passende Form von be im simple present.",
+					"Die Meldung über gestern hat eine passende Form von be im simple past.",
+					"Das Ergebnis bis jetzt enthält have oder has, been und die dritte Verbform."
+				]
+			}
+		},
+		"workshop": {
+			"kind": "transform",
+			"goals": [
+				{
+					"label": "Ein Aushang beschreibt die Routine in der Woche.",
+					"before": "The doors",
+					"after": "at eight every weekday.",
+					"options": [
+						"are opened",
+						"were opened",
+						"will be opened"
+					],
+					"answer": "are opened",
+					"explanation": "Für eine Routine passt das simple present. The doors ist Mehrzahl."
+				},
+				{
+					"label": "Melde eine einzelne abgeschlossene Reparatur von gestern.",
+					"before": "The door",
+					"after": "yesterday.",
+					"options": [
+						"was repaired",
+						"were repaired",
+						"has been repaired"
+					],
+					"answer": "was repaired",
+					"explanation": "Yesterday nennt einen abgeschlossenen Zeitpunkt. The door ist Einzahl."
+				},
+				{
+					"label": "Melde, was inzwischen erledigt ist.",
+					"before": "All the labels",
+					"after": "now.",
+					"options": [
+						"have been printed",
+						"have printed",
+						"has been printed"
+					],
+					"answer": "have been printed",
+					"explanation": "Für das Ergebnis bis jetzt passt das present perfect. Im Passiv braucht es been und printed."
+				}
+			]
+		}
+	}
+]
