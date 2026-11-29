@@ -52,7 +52,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "e8-linking",
 		term: "Gedanken verknüpfen",
-		rule: "Moreover ergänzt. On the other hand stellt eine andere Sicht dazu.",
+		rule: "Moreover fügt einen weiteren Punkt in dieselbe Richtung hinzu. On the other hand leitet eine andere Sicht ein.",
 		example: "On the one hand, it’s cheap. On the other hand, it takes longer.",
 	},
 ] as const;

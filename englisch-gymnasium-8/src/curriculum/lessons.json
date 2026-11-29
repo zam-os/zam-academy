@@ -3210,7 +3210,7 @@
 			"3"
 		],
 		"paragraphs": [
-			"Moreover ergänzt einen Grund. Mit on the one hand … on the other hand zeigst du zwei Seiten. Ein Satz wie On the one hand, the street is quieter. On the other hand, some families need a different route macht die Gegenüberstellung klar.",
+			"Moreover fügt einen weiteren Punkt in dieselbe Richtung hinzu. Mit on the one hand … on the other hand zeigst du zwei Seiten. Ein Satz wie On the one hand, the street is quieter. On the other hand, some families need a different route macht die Gegenüberstellung klar.",
 			"Fortunately bewertet einen Ausgang positiv, frankly leitet eine offene Einschätzung ein und of course eignet sich für etwas, das du als selbstverständlich mit dem Gegenüber teilst. Setze solche Wörter gezielt ein und erkläre deine Sicht mit einem Beispiel."
 		],
 		"material": "On the one hand, the new entrance makes the schoolyard quieter. On the other hand, some pupils have a longer walk. Moreover, the nearby bus stop is often crowded. Fortunately, the school is asking pupils for suggestions.",
@@ -3236,7 +3236,7 @@
 				"answers": [
 					"moreover"
 				],
-				"feedback": "Moreover ergänzt einen weiteren Vorteil."
+				"feedback": "Moreover fügt einen weiteren Punkt in dieselbe Richtung hinzu."
 			},
 			{
 				"prompt": "___, nobody missed the bus. (zum Glück)",
@@ -3249,7 +3249,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Write four sentences for the school paper. Contrast two views about a new entrance and add one reason or comment.",
+				"prompt": "Write four sentences for the school paper. Contrast two views about a new entrance. Use moreover to add a point and fortunately to comment on a positive development.",
 				"model": "On the one hand, the new entrance reduces noise. On the other hand, it adds five minutes to some walks. Moreover, the path can get crowded. Fortunately, we can send the school suggestions.",
 				"criteria": [
 					"Beide Seiten werden genannt.",
@@ -3276,7 +3276,7 @@
 					{
 						"id": "add",
 						"label": "Moreover",
-						"note": "Fügt ein weiteres Argument hinzu."
+						"note": "Fügt einen weiteren Punkt in dieselbe Richtung hinzu."
 					},
 					{
 						"id": "contrast",
@@ -3293,8 +3293,8 @@
 			"goals": [
 				{
 					"answer": "add",
-					"label": "Wähle die Verbindung für einen zusätzlichen Grund.",
-					"explanation": "Moreover fügt einen Punkt hinzu."
+					"label": "Wähle die Verbindung für einen weiteren Punkt in derselben Richtung.",
+					"explanation": "Moreover fügt einen weiteren Punkt in dieselbe Richtung hinzu."
 				},
 				{
 					"answer": "comment",

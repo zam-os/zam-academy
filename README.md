@@ -127,6 +127,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Natur und Technik 6 Mittelschule (LehrplanPLUS Bayern) | [`nt-mittelschule-6/`](nt-mittelschule-6/) | https://academy.zam-os.org/nt-mittelschule-6/ | `zam-academy:nt-mittelschule-6` |
 | Grade 7 Natur und Technik, Bavarian Mittelschule (R7 and M7) | [nt-mittelschule-7/](nt-mittelschule-7/) | https://academy.zam-os.org/nt-mittelschule-7/ | `zam-academy:nt-mittelschule-7` |
 | Informatik 6 Gymnasium (LehrplanPLUS Bayern, Natur und Technik 6 Schwerpunkt Informatik) | [`informatik-gymnasium-6/`](informatik-gymnasium-6/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-6` |
+| Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Geschichte 6 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-6/`](geschichte-gymnasium-6/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-6` |
@@ -253,7 +254,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Latein 8 Gymnasium (2. Fremdsprache): cd latein-gymnasium-8-l2 (dev server on :5297)
 # English 6 Gymnasium (2. FS): cd englisch-2fs-gymnasium-6 (dev server on :5281)
 # English 7 Gymnasium (second foreign language): cd englisch-2fs-gymnasium-7 (dev server on :5286)
-# English 8 Gymnasium (first foreign language): cd englisch-gymnasium-8 (dev server on :5309)
+# English 8 Gymnasium (first foreign language): cd englisch-gymnasium-8 (dev server on :5310)
 # English 8 Gymnasium (second foreign language): cd englisch-2fs-gymnasium-8 (dev server on :5299)
 # French 6 Gymnasium (2. FS): cd franzoesisch-2fs-gymnasium-6 (dev server on :5282)
 # German 5 Gymnasium: cd deutsch-gymnasium-5 (dev server on :5249)
@@ -277,6 +278,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)
+# Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
@@ -377,6 +379,8 @@ The [Physik 7 Gymnasium package](physik-gymnasium-7/) covers Natur und Technik 7
 The [Natur und Technik 7 Gymnasium course](nt-gymnasium-7/) is listed in the atlas under its full subject name and in the Grade 7 Gymnasium Informatics slot. Its overview opens the existing Physics app and adds 12 Informatics lessons and 36 related ZAM cards. The offline bundle includes both focuses. See the [combined curriculum coverage](docs/nt-gymnasium-7-coverage.md).
 
 The [Informatik 6 Gymnasium package](informatik-gymnasium-6/) covers Natur und Technik – Schwerpunkt Informatik 6 (`NT6 2.1–2.3`) with 12 lessons, interactive workshops and SVG labs across all three learning areas, two-level exercises, and 36 linked ZAM cards. Its [coverage matrix](informatik-gymnasium-6/coverage.json) maps all 14 Kompetenzerwartungen and 18 content bullets verbatim against LehrplanPLUS Bayern. The [curriculum and legacy review](docs/informatik-gymnasium-6-coverage.md) documents the mapping Thomas approved on 2026-11-15 for the eight cards of `de-by:gymnasium-6-natur-technik-informatik-vektorgrafik-texte` (2 A, 6 C keep-active); from cell version 2026.11.2 the two A successors declare `replaces`. It also flags the Grade 5 cell `de-by:gymnasium-5-natur-technik-mikroskop-experiment-oop` (`J05–J08`), which `biologie-gymnasium-5` maps.
+
+The [Informatik 9 Gymnasium package](informatik-gymnasium-9/) covers the Fachlehrplan Informatik 9 for the naturwissenschaftlich-technologisches Gymnasium (NTG; every lesson carries `tracks: ["NTG"]`, every atom binds `track: "NTG"`) with 19 lessons in four stages: functions, data flow diagrams, cell references, WENN and tested spreadsheet models (LB 1); object models, table schemas and SQL queries with select, from, where and linked conditions on a local members table (LB 2); classes, Java declarations, value assignment and state, methods, control structures, analysing foreign algorithms, generalisation and inheritance with overriding (LB 3); data protection law, access rights in multi-user databases and data mining (LB 4). It has 19 SVG workshops (57 goals), two exercise levels per lesson and 57 linked ZAM cards. Its [coverage matrix](informatik-gymnasium-9/coverage.json) maps all 19 Kompetenzerwartungen and 17 content bullets verbatim (`node scripts/check-curriculum.mjs`: 0 missing). There is no Fachlehrplan Informatik 8 at the Bavarian Gymnasium, which is why this package starts at grade 9. Its [legacy mapping](informatik-gymnasium-9/replaces-de-by.json) for the cells `de-by:gymnasium-8-informatik-relationale-datenbanken-sql-modellierung` and `de-by:gymnasium-9-informatik-oop-klassen-vererbung-algorithmen` was approved by Thomas on 2026-11-29 (2 A `replaces`, 0 B, 6 C `keep-active`, validated by `informatik-gymnasium-9/scripts/validate-migration.mjs`). See [Curriculum coverage and legacy review](docs/informatik-gymnasium-9-coverage.md).
 
 The [Biologie 6 Gymnasium package](biologie-gymnasium-6/) covers Natur und Technik 6, Schwerpunkt Biologie (`NT6 1.1–1.5`) with 44 lessons in nine stations, 12 interactive models (fair test, microscope, seed dispersal, germination, waterweed, phototropism, body shape, body temperature, frog metamorphosis, echolocation, vertebrate key, pond food web), 59 drawings, two-level writing tasks and 88 linked ZAM cards. Its [coverage matrix](biologie-gymnasium-6/coverage.json) maps all 45 Kompetenzerwartungen of Lernbereich 1 verbatim. The [curriculum and legacy review](docs/biologie-gymnasium-6-coverage.md) records the approved mapping for both Grade 6 biology cells (3 A transfers and 13 C keep-active items).
 
