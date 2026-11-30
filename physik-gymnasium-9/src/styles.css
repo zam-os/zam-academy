@@ -806,6 +806,9 @@ select {
 .lesson-heading h1 {
   max-width: 48rem;
   font-size: clamp(1.9rem, 4vw, 3rem);
+  /* Long compounds such as "Strahlungsgleichgewicht" break on phones. */
+  hyphens: auto;
+  overflow-wrap: break-word;
 }
 .period {
   color: var(--muted);
