@@ -1,0 +1,905 @@
+[
+	{
+		"id": "d9-klischees-diskriminierung",
+		"stage": "sprache",
+		"title": "Sprachliche Klischees und diskriminierenden Sprachgebrauch erkennen",
+		"skill": "Erkenne Klischees und abwertende Ausdrücke, beurteile ihre Wirkung und finde respektvolle Alternativen.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Ein sprachliches Klischee ist eine abgegriffene, vereinfachende Wendung, die eine Gruppe auf ein angebliches Merkmal festlegt, etwa „typisch Mädchen“ oder „die Jugend von heute“. Solche Formulierungen verallgemeinern: Sie schreiben allen Mitgliedern einer Gruppe dieselbe Eigenschaft zu und verdecken, wie verschieden Menschen sind.",
+			"Diskriminierend ist ein Sprachgebrauch, wenn er Menschen wegen eines Merkmals wie Herkunft, Geschlecht, Behinderung oder Aussehen abwertet oder ausgrenzt. Oft liegt die Abwertung im Beiklang eines Wortes oder in einer Verallgemeinerung. Prüfe deshalb: Wird jemand auf ein Merkmal reduziert? Würde ich selbst so beschrieben werden wollen? Eine respektvolle Alternative nennt das konkrete Verhalten einer Person statt eines Gruppenmerkmals."
+		],
+		"material": "Chatnachrichten aus einer Projektgruppe:\nLukas: „Die Präsentation macht Sara, Mädchen können sowas schöner gestalten.“\nIda: „Und Tom rechnet, der ist eh so ein Nerd.“\nLukas: „Frag bloß nicht die Neuen aus der 9c, die checken eh nix.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Klischees schreiben einer ganzen Gruppe ein Merkmal zu; diskriminierende Sprache wertet Menschen wegen eines Merkmals ab. Nenne stattdessen das konkrete Verhalten einer Person.",
+		"lehrplan": "D9 · 4.1",
+		"check": {
+			"wrong": "Ein besonders origineller Vergleich",
+			"explanation": "Ein Klischee ist abgegriffen und vereinfacht. Es legt eine ganze Gruppe auf ein angebliches Merkmal fest."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist an „Mädchen können sowas schöner gestalten“ problematisch?",
+				"options": [
+					"Der Satz schreibt allen Mädchen dieselbe Fähigkeit zu und legt Sara auf ihr Geschlecht fest.",
+					"Der Satz enthält einen Rechtschreibfehler.",
+					"Der Satz ist zu höflich."
+				],
+				"answer": "Der Satz schreibt allen Mädchen dieselbe Fähigkeit zu und legt Sara auf ihr Geschlecht fest.",
+				"feedback": "Auch ein scheinbares Lob kann ein Klischee sein: Sara wird nicht wegen ihres Könnens gewählt, sondern wegen ihres Geschlechts."
+			},
+			{
+				"prompt": "Welche Alternative zu Idas Satz ist respektvoll?",
+				"options": [
+					"„Tom rechnet, weil er beim Mathe-Wettbewerb gut war.“",
+					"„Tom rechnet, der ist halt komisch.“",
+					"„Tom rechnet, so wie alle Jungs.“"
+				],
+				"answer": "„Tom rechnet, weil er beim Mathe-Wettbewerb gut war.“",
+				"feedback": "Die Alternative nennt eine konkrete Leistung statt eines abwertenden Etiketts oder eines Gruppenmerkmals."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in den Chatnachrichten drei problematische Formulierungen und erkläre jeweils, worin die Verallgemeinerung oder Abwertung besteht.",
+				"model": "„Mädchen können sowas schöner gestalten“: Allen Mädchen wird dieselbe Fähigkeit zugeschrieben; Sara wird auf ihr Geschlecht reduziert. „so ein Nerd“: Das Etikett wertet Tom ab und legt ihn auf ein Bild fest. „die Neuen aus der 9c, die checken eh nix“: Eine ganze Gruppe wird pauschal als unfähig abgewertet.",
+				"criteria": ["Drei Stellen bestimmt", "Verallgemeinerung erklärt", "Abwertung benannt"]
+			},
+			"2": {
+				"prompt": "Schreibe die Chatnachrichten so um, dass die Aufgaben nach Fähigkeiten und Interessen verteilt werden, und begründe eine Änderung.",
+				"model": "„Sara gestaltet die Präsentation, weil sie das bei unserem letzten Projekt toll gemacht hat. Tom übernimmt die Berechnungen, er macht das gern. Fragen wir doch auch die Neuen aus der 9c, ob jemand mitmachen will.“ Begründung: Statt einer Gruppe ein Merkmal zuzuschreiben, nenne ich das konkrete Verhalten oder Interesse einer Person.",
+				"criteria": ["Keine Verallgemeinerung mehr", "Begründung über Verhalten", "Änderung erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Klischee zur genauen Aussage",
+			"steps": [
+				{
+					"label": "Klischee",
+					"text": "Gruppe statt Person",
+					"detail": "Der Satz schreibt allen Mädchen dieselbe Fähigkeit zu.",
+					"blocks": [
+						{ "text": "„Mädchen können sowas schöner.“", "label": "Verallgemeinerung", "tone": "subject" },
+						{ "text": "Sara wird auf ihr Geschlecht reduziert", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Etikett",
+					"text": "abwertender Beiklang",
+					"detail": "„Nerd“ klingt hier abwertend und legt Tom auf ein Bild fest.",
+					"blocks": [
+						{ "text": "„so ein Nerd“", "label": "Etikett", "tone": "subject" },
+						{ "text": "abwertender Beiklang", "label": "Konnotation", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Genau",
+					"text": "Verhalten benennen",
+					"detail": "Die neue Fassung nennt, was eine Person konkret kann oder getan hat.",
+					"blocks": [
+						{ "text": "„weil sie das letzte Mal toll gestaltet hat“", "label": "konkretes Verhalten", "tone": "subject" },
+						{ "text": "respektvoll und genau", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Aufgabenverteilung im Chat", "label": "Situation", "tone": "subject" }]
+			}
+		},
+		"extension": "Achtet eine Woche lang in Medien oder Werbung auf sprachliche Klischees. Sammelt Beispiele und besprecht in der Klasse respektvolle Alternativen."
+	},
+	{
+		"id": "d9-manipulation-sprache",
+		"stage": "sprache",
+		"title": "Manipulation durch Sprache durchschauen",
+		"skill": "Erkenne mit dem Vier-Seiten-Modell, wie Wortwahl, Wiederholung und suggestive Bilder einen versteckten Appell transportieren.",
+		"bindings": ["4.1", "1.3"],
+		"paragraphs": [
+			"Nach dem Kommunikationsmodell von Friedemann Schulz von Thun hat jede Nachricht vier Seiten: Sachinhalt (worüber ich informiere), Selbstkundgabe (was ich von mir zeige), Beziehung (was ich von dir halte) und Appell (wozu ich dich bringen will). Manipulation versteckt oft einen Appell hinter scheinbar sachlicher Information, damit der Empfänger ihn nicht prüft.",
+			"Typische Mittel sind eine wertende Wortwahl („Chaos“, „Rettung“), Wiederholungen, die eine Behauptung einprägen, und suggestive Bilder, die Gefühle wecken („eine Welle aus Müll“). Auch Fragen können manipulieren, wenn sie eine Antwort unterstellen. Du durchschaust Manipulation, wenn du den Sachinhalt vom versteckten Appell trennst und fragst, welche Belege tatsächlich genannt werden."
+		],
+		"material": "Flugblatt einer Gruppe vor der Wahl der Schülervertretung: „Seit Jahren herrscht in der Mensa das Chaos. Chaos beim Anstehen, Chaos beim Essen, Chaos beim Aufräumen. Eine Welle aus Müll überrollt jeden Tag unseren Pausenhof. Willst du wirklich, dass alles so bleibt? Nur wir bringen endlich Ordnung. Wähl Liste 2!“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Trenne mit dem Vier-Seiten-Modell Sachinhalt und Appell. Wertende Wörter, Wiederholungen, suggestive Bilder und Suggestivfragen ersetzen oft fehlende Belege.",
+		"lehrplan": "D9 · 4.1 / 1.3",
+		"check": {
+			"wrong": "Den Sachinhalt",
+			"explanation": "Manipulation versteckt den Appell, damit der Empfänger ihn nicht prüft. Der Sachinhalt dient dabei oft nur als Tarnung."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Mittel nutzt „Chaos beim Anstehen, Chaos beim Essen, Chaos beim Aufräumen“?",
+				"options": [
+					"Wiederholung eines wertenden Wortes",
+					"Sachliche Zahlenangabe",
+					"Höfliche Bitte"
+				],
+				"answer": "Wiederholung eines wertenden Wortes",
+				"feedback": "Das dreimal wiederholte „Chaos“ prägt ein Gefühl ein, ohne einen Beleg zu liefern."
+			},
+			{
+				"prompt": "Was ist der versteckte Appell von „Willst du wirklich, dass alles so bleibt?“",
+				"options": [
+					"Wähle Liste 2, damit sich etwas ändert.",
+					"Beschreibe, wie die Mensa heute aussieht.",
+					"Erzähle von deinem Mittagessen."
+				],
+				"answer": "Wähle Liste 2, damit sich etwas ändert.",
+				"feedback": "Die Suggestivfrage unterstellt, dass alles schlecht ist, und drängt zur Zustimmung zu Liste 2."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Benenne im Flugblatt drei manipulative Mittel mit Textstelle und erkläre jeweils die Wirkung.",
+				"model": "Wertende Wortwahl und Wiederholung: „Chaos … Chaos … Chaos“ prägt ein Gefühl von Unordnung ein, ohne Belege zu nennen. Suggestives Bild: „Eine Welle aus Müll überrollt“ übertreibt und weckt Ekel und Angst. Suggestivfrage: „Willst du wirklich, dass alles so bleibt?“ unterstellt, dass alles schlecht ist, und drängt zur Zustimmung.",
+				"criteria": ["Drei Mittel benannt", "Je eine Textstelle", "Wirkung erklärt"]
+			},
+			"2": {
+				"prompt": "Untersuche das Flugblatt mit dem Vier-Seiten-Modell: Formuliere für jede Seite eine Aussage und beurteile, ob der Sachinhalt belegt ist.",
+				"model": "Sachinhalt: In Mensa und Pausenhof gibt es Probleme mit Anstehen und Müll. Selbstkundgabe: Die Gruppe stellt sich als einzige Lösung dar. Beziehung: Die Leser werden als Unzufriedene angesprochen, die nur noch zustimmen müssen. Appell: Wähle Liste 2. Beurteilung: Der Sachinhalt wird nicht belegt; es fehlen Zahlen, Beispiele und konkrete Vorschläge. Der Appell steht deshalb auf schwachem Grund.",
+				"criteria": ["Vier Seiten formuliert", "Appell erkannt", "Belege geprüft"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vier Seiten einer Nachricht",
+			"steps": [
+				{
+					"label": "Sachinhalt",
+					"text": "Worüber?",
+					"detail": "Behauptet wird Unordnung in Mensa und Pausenhof, ohne Beleg.",
+					"blocks": [
+						{ "text": "„Chaos in der Mensa“", "label": "Sachinhalt", "tone": "subject" },
+						{ "text": "keine Zahlen, kein Beispiel", "label": "Beleg", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Selbstkundgabe und Beziehung",
+					"text": "Wer spricht zu wem?",
+					"detail": "Die Gruppe zeigt sich als Retterin und spricht die Leser als Unzufriedene an.",
+					"blocks": [
+						{ "text": "„Nur wir bringen Ordnung.“", "label": "Selbstkundgabe", "tone": "subject" },
+						{ "text": "„Willst du wirklich …?“", "label": "Beziehung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Appell",
+					"text": "Wozu?",
+					"detail": "Alle Mittel führen zum Appell, der am Ende offen ausgesprochen wird: Wähl Liste 2.",
+					"blocks": [
+						{ "text": "„Wähl Liste 2!“", "label": "Appell", "tone": "subject" },
+						{ "text": "Gefühl statt Argument", "label": "Manipulation", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Flugblatt vor der Wahl", "label": "Nachricht", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersucht Wahlplakate, Werbung oder Beiträge in sozialen Medien mit dem Vier-Seiten-Modell und sammelt Beispiele für versteckte Appelle."
+	},
+	{
+		"id": "d9-naehe-distanz",
+		"stage": "sprache",
+		"title": "Konzeptionell und medial mündlich oder schriftlich",
+		"skill": "Unterscheide das Medium einer Äußerung von ihrer Konzeption und erkläre, wann Sprache der Nähe oder der Distanz passt.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Medial mündlich ist eine Äußerung, wenn sie gesprochen wird; medial schriftlich, wenn sie geschrieben wird. Davon unabhängig ist ihre Konzeption: Konzeptionell mündlich ist Sprache der Nähe, spontan, umgangssprachlich, mit Abkürzungen und unvollständigen Sätzen. Konzeptionell schriftlich ist Sprache der Distanz, geplant, vollständig und genau.",
+			"Beide Ebenen können auseinanderfallen: Eine Chatnachricht ist medial schriftlich, aber oft konzeptionell mündlich („kommst du? bin gleich da“). Eine vorgelesene Radiomeldung ist medial mündlich, aber konzeptionell schriftlich. Für eine Nachricht an eine Lehrkraft oder eine Bewerbung wählst du konzeptionell schriftliche Sprache, auch wenn du sie schnell am Handy tippst."
+		],
+		"material": "Drei Äußerungen:\nA · Sprachnachricht von Emre an seinen Freund: „Ey, wo bist du? Ich steh schon am Kino, beeil dich mal.“\nB · Chatnachricht von Emre an seine Klassenlehrerin: „hey, bin morgen krank, sry“\nC · Eine Nachrichtensprecherin liest im Radio vor: „Der Stadtrat hat am Dienstag beschlossen, die Lindenstraße dauerhaft für den Autoverkehr zu sperren.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Das Medium sagt, ob gesprochen oder geschrieben wird; die Konzeption, ob Sprache der Nähe oder der Distanz vorliegt. Wähle die Konzeption nach Situation und Empfänger.",
+		"lehrplan": "D9 · 4.1",
+		"check": {
+			"wrong": "Medial und konzeptionell schriftlich",
+			"explanation": "Die Chatnachricht ist geschrieben, klingt aber spontan und vertraut wie gesprochene Sprache."
+		},
+		"cases": [
+			{
+				"prompt": "Wie ist Äußerung C einzuordnen?",
+				"options": [
+					"Medial mündlich, konzeptionell schriftlich",
+					"Medial schriftlich, konzeptionell mündlich",
+					"Medial und konzeptionell mündlich"
+				],
+				"answer": "Medial mündlich, konzeptionell schriftlich",
+				"feedback": "Die Meldung wird gesprochen, ist aber geplant, vollständig und genau formuliert."
+			},
+			{
+				"prompt": "Was ist an Äußerung B unpassend?",
+				"options": [
+					"Sie ist konzeptionell mündlich, obwohl sie sich an eine Lehrkraft richtet.",
+					"Sie ist zu lang.",
+					"Sie ist medial schriftlich."
+				],
+				"answer": "Sie ist konzeptionell mündlich, obwohl sie sich an eine Lehrkraft richtet.",
+				"feedback": "Gegenüber einer Lehrkraft ist Sprache der Distanz angemessen: Anrede, vollständige Sätze, keine Abkürzungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Äußerungen A, B und C jeweils nach Medium und Konzeption ein und nenne ein Merkmal als Beleg.",
+				"model": "A: medial mündlich, konzeptionell mündlich; Beleg: „Ey“ und „beeil dich mal“ sind spontan und vertraut. B: medial schriftlich, konzeptionell mündlich; Beleg: Kleinschreibung und die Abkürzung „sry“. C: medial mündlich, konzeptionell schriftlich; Beleg: ein vollständiger, genau formulierter Satz mit dem Fachwort „Stadtrat“.",
+				"criteria": ["Drei Einordnungen", "Medium und Konzeption getrennt", "Je ein Merkmal"]
+			},
+			"2": {
+				"prompt": "Schreibe Emres Nachricht B als konzeptionell schriftliche Nachricht an die Klassenlehrerin und erkläre zwei Änderungen.",
+				"model": "„Sehr geehrte Frau Kaiser, leider bin ich krank und kann morgen nicht in die Schule kommen. Meine Eltern melden mich zusätzlich im Sekretariat ab. Viele Grüße, Emre Yilmaz, Klasse 9b“ Änderungen: Ich verwende eine Anrede und vollständige Sätze statt „hey“ und „sry“, weil die Nachricht an eine Lehrkraft geht. Ich nenne meinen vollständigen Namen und die Klasse, damit sie genau weiß, wer schreibt.",
+				"criteria": ["Anrede und Gruß", "Vollständige Sätze ohne Abkürzungen", "Zwei Änderungen erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Medium und Konzeption",
+			"steps": [
+				{
+					"label": "Nähe",
+					"text": "Sprachnachricht A",
+					"detail": "Gesprochen und spontan: medial und konzeptionell mündlich.",
+					"blocks": [
+						{ "text": "„Ey, wo bist du?“", "label": "medial mündlich", "tone": "subject" },
+						{ "text": "Sprache der Nähe", "label": "konzeptionell mündlich", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Chat",
+					"text": "Nachricht B",
+					"detail": "Geschrieben, aber spontan wie gesprochen: medial schriftlich, konzeptionell mündlich.",
+					"blocks": [
+						{ "text": "„hey, bin morgen krank, sry“", "label": "medial schriftlich", "tone": "subject" },
+						{ "text": "Sprache der Nähe", "label": "konzeptionell mündlich", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Distanz",
+					"text": "Radiomeldung C",
+					"detail": "Gesprochen, aber geplant und genau: medial mündlich, konzeptionell schriftlich.",
+					"blocks": [
+						{ "text": "„Der Stadtrat hat … beschlossen“", "label": "medial mündlich", "tone": "subject" },
+						{ "text": "Sprache der Distanz", "label": "konzeptionell schriftlich", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Drei Äußerungen", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Sammle einen Tag lang Beispiele aus deinem Alltag, etwa Chats, Durchsagen oder Briefe, und ordne sie nach Medium und Konzeption."
+	},
+	{
+		"id": "d9-distanz-wertung",
+		"stage": "sprache",
+		"title": "Mittel der Distanzierung und Wertung untersuchen",
+		"skill": "Erkenne, wie Konjunktiv, distanzierende Wörter, Anführungszeichen und wertende Ausdrücke die Haltung eines Textes zeigen.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Mit Mitteln der Distanzierung zeigt ein Text, dass er eine Aussage nicht als eigene übernimmt: mit dem Konjunktiv der indirekten Rede („Der Verein teilte mit, das Flutlicht sei fertig“), mit Wörtern wie „angeblich“, „sogenannt“ oder „nach eigenen Angaben“ und mit Anführungszeichen um ein fremdes Wort. So bleibt erkennbar, wer eine Behauptung aufstellt.",
+			"Wertungen zeigen die Haltung des Verfassers: wertende Adjektive („mutig“, „grell“), Verben wie „behaupten“ statt „sagen“ oder Modalwörter wie „leider“ und „zum Glück“. Solche Mittel tragen auch zum Zusammenhang eines Textes bei, weil sie eine durchgehende Haltung erkennbar machen. In einem Bericht sind Wertungen fehl am Platz, in einem Kommentar sind sie erwünscht."
+		],
+		"material": "Zwei Zeitungsmeldungen zum selben Ereignis:\nA · „Der Sportverein teilte mit, das neue Flutlicht sei pünktlich fertig geworden. Anwohner kritisieren die Helligkeit.“\nB · „Der Sportverein behauptet, das sogenannte ‚Lichtwunder‘ sei pünktlich fertig geworden. Leider müssen die Anwohner nun jeden Abend unter der grellen Beleuchtung leiden.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Konjunktiv, „angeblich“, „sogenannt“ und Anführungszeichen distanzieren; wertende Adjektive, Verben und Modalwörter zeigen die Haltung des Verfassers.",
+		"lehrplan": "D9 · 4.1",
+		"check": {
+			"wrong": "selbstverständlich",
+			"explanation": "„angeblich“ zeigt, dass der Schreiber die Behauptung nur wiedergibt und nicht für sicher hält."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Meldung wertet deutlich?",
+				"options": [
+					"Meldung B, mit „behauptet“, „sogenannte“, „Leider“ und „grellen“",
+					"Meldung A, weil sie den Konjunktiv nutzt",
+					"Beide gleich stark"
+				],
+				"answer": "Meldung B, mit „behauptet“, „sogenannte“, „Leider“ und „grellen“",
+				"feedback": "Meldung A gibt beide Seiten neutral wieder. B zweifelt den Verein an und ergreift Partei für die Anwohner."
+			},
+			{
+				"prompt": "Welche Wirkung haben die Anführungszeichen um ‚Lichtwunder‘?",
+				"options": [
+					"Sie machen das Wort lächerlich und zeigen, dass der Schreiber es nicht teilt.",
+					"Sie kennzeichnen ein Fremdwort.",
+					"Sie kennzeichnen eine wörtliche Rede des Schreibers."
+				],
+				"answer": "Sie machen das Wort lächerlich und zeigen, dass der Schreiber es nicht teilt.",
+				"feedback": "Zusammen mit „sogenannte“ setzen die Anführungszeichen ironischen Abstand zum Ausdruck des Vereins."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in Meldung B ein Mittel der Distanzierung und zwei Mittel der Wertung und erkläre ihre Wirkung.",
+				"model": "Distanzierung: „sogenannte“ und die Anführungszeichen um „Lichtwunder“ zeigen, dass der Schreiber den Ausdruck des Vereins nicht übernimmt und ihn ironisch sieht. Wertung: „behauptet“ unterstellt, dass die Aussage zweifelhaft ist; „Leider“ und „grellen“ zeigen, dass der Schreiber auf der Seite der Anwohner steht.",
+				"criteria": ["Distanzierung bestimmt", "Zwei Wertungen", "Wirkung erklärt"]
+			},
+			"2": {
+				"prompt": "Schreibe Meldung B in einen neutralen Bericht um. Erkläre an zwei Beispielen, welche Mittel du entfernt oder ersetzt hast.",
+				"model": "„Der Sportverein teilte mit, das neue Flutlicht sei pünktlich fertig geworden. Anwohner beklagen, die Beleuchtung sei abends sehr hell.“ Ich habe „behauptet“ durch das neutrale „teilte mit“ ersetzt. „Leider“ und „grellen“ habe ich gestrichen und die Kritik als Aussage der Anwohner im Konjunktiv wiedergegeben.",
+				"criteria": ["Neutraler Bericht", "Konjunktiv für fremde Aussagen", "Zwei Änderungen erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Mittel, eine Haltung",
+			"steps": [
+				{
+					"label": "Konjunktiv",
+					"text": "fremde Aussage",
+					"detail": "Der Konjunktiv zeigt: Das sagt der Verein, nicht der Schreiber.",
+					"blocks": [
+						{ "text": "das Flutlicht sei fertig", "label": "Konjunktiv", "tone": "subject" },
+						{ "text": "neutral wiedergegeben", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Distanzierung",
+					"text": "sogenannt",
+					"detail": "„sogenannt“ und Anführungszeichen setzen sich von einem fremden Wort ab, hier ironisch.",
+					"blocks": [
+						{ "text": "das sogenannte ‚Lichtwunder‘", "label": "Distanzierung", "tone": "subject" },
+						{ "text": "ironischer Abstand", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Wertung",
+					"text": "leider, grell",
+					"detail": "Modalwort und Adjektiv zeigen, dass der Schreiber die Anwohner unterstützt.",
+					"blocks": [
+						{ "text": "Leider … grellen Beleuchtung", "label": "Wertung", "tone": "subject" },
+						{ "text": "Partei für die Anwohner", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Neues Flutlicht am Sportplatz", "label": "Ereignis", "tone": "subject" }]
+			}
+		},
+		"extension": "Vergleiche zwei Zeitungsberichte zum selben Ereignis und markiere alle Mittel der Distanzierung und Wertung."
+	},
+	{
+		"id": "d9-satzbau-textfunktion",
+		"stage": "sprache",
+		"title": "Satzbau und Textzusammenhang: das Vorfeld nutzen",
+		"skill": "Beschreibe, wie Vorfeld und Verteilung auf Haupt- und Nebensatz den Textzusammenhang und die Gewichtung steuern.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Im deutschen Aussagesatz steht das finite Verb an zweiter Stelle; davor liegt das Vorfeld. Was du ins Vorfeld stellst, wird zum Ausgangspunkt des Satzes. Meist steht dort Bekanntes, das an den vorigen Satz anknüpft, und Neues folgt weiter hinten: „Ben fand einen Brief. Der Brief hatte keinen Absender.“ So entsteht ein flüssiger Textzusammenhang.",
+			"Auch die Verteilung auf Haupt- und Nebensatz hat eine Funktion: Im Hauptsatz steht meist die wichtigere Aussage, der Nebensatz liefert Umstände wie Grund, Gegengrund oder Zeit. „Obwohl er Angst hatte, öffnete Ben den Brief“ macht das Öffnen zur Hauptsache; „Ben hatte große Angst, als er den Brief öffnete“ macht die Angst zur Hauptsache. Diese Strukturen kannst du beim Untersuchen und Gestalten von Texten bewusst nutzen."
+		],
+		"material": "Zwei Fassungen desselben Textanfangs:\nA · „Ben fand am Morgen einen Brief. Einen Absender hatte der Brief nicht. Ben öffnete ihn vorsichtig.“\nB · „Ben fand am Morgen einen Brief. Der Brief hatte keinen Absender. Vorsichtig öffnete Ben ihn.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Stelle Bekanntes ins Vorfeld, um anzuknüpfen, und Neues nach hinten. Was dir wichtiger ist, gehört in den Hauptsatz.",
+		"lehrplan": "D9 · 4.2",
+		"check": {
+			"wrong": "Das Objekt",
+			"explanation": "Im Aussagesatz steht das finite Verb immer an zweiter Stelle. Was davor steht, bildet das Vorfeld."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher zweite Satz knüpft flüssiger an „Ben fand am Morgen einen Brief.“ an?",
+				"options": [
+					"„Der Brief hatte keinen Absender.“",
+					"„Einen Absender hatte der Brief nicht.“",
+					"„Keinen Absender gab es.“"
+				],
+				"answer": "„Der Brief hatte keinen Absender.“",
+				"feedback": "„Der Brief“ greift das Bekannte auf; das Neue, der fehlende Absender, steht am Ende."
+			},
+			{
+				"prompt": "Was bewirkt „Vorsichtig öffnete Ben ihn.“ im Vergleich zu „Ben öffnete ihn vorsichtig.“?",
+				"options": [
+					"Die Art, wie Ben den Brief öffnet, wird als Ausgangspunkt hervorgehoben.",
+					"Es wird betont, dass Ben und nicht jemand anderes den Brief öffnet.",
+					"Es wird betont, dass der Brief keinen Absender hat."
+				],
+				"answer": "Die Art, wie Ben den Brief öffnet, wird als Ausgangspunkt hervorgehoben.",
+				"feedback": "Ein Umstand im Vorfeld fällt auf, weil dort sonst meist das Subjekt steht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in beiden Fassungen, was jeweils im Vorfeld steht, und erkläre, welche Fassung flüssiger anknüpft.",
+				"model": "A: „Ben“, „Einen Absender“, „Ben“. B: „Ben“, „Der Brief“, „Vorsichtig“. Fassung B knüpft flüssiger an, weil „Der Brief“ das Bekannte aus dem ersten Satz aufgreift und das Neue, den fehlenden Absender, ans Ende stellt. In A beginnt der zweite Satz mit Neuem; das wirkt sprunghaft.",
+				"criteria": ["Vorfeld in beiden Fassungen", "Bekanntes und Neues unterschieden", "Begründete Entscheidung"]
+			},
+			"2": {
+				"prompt": "Verbinde „Ben öffnete den Brief.“ und „Er hatte Angst.“ zu einem Satzgefüge, einmal mit dem Öffnen und einmal mit der Angst als Hauptsache. Erkläre den Unterschied.",
+				"model": "Öffnen als Hauptsache: „Obwohl er Angst hatte, öffnete Ben den Brief.“ Das Öffnen steht im Hauptsatz, die Angst wird zum Gegengrund. Angst als Hauptsache: „Ben hatte große Angst, als er den Brief öffnete.“ Jetzt trägt der Hauptsatz die Angst, und das Öffnen wird zum zeitlichen Umstand.",
+				"criteria": ["Zwei Satzgefüge", "Hauptsatz trägt die Hauptsache", "Unterschied erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Das Vorfeld verschieben",
+			"steps": [
+				{
+					"label": "Anknüpfen",
+					"text": "Bekanntes vorn",
+					"detail": "„Der Brief“ greift den vorigen Satz auf; das Neue steht hinten.",
+					"blocks": [
+						{ "text": "Der Brief", "label": "Vorfeld: bekannt", "tone": "subject" },
+						{ "text": "hatte", "label": "finites Verb", "tone": "predicate" },
+						{ "text": "keinen Absender.", "label": "neu", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Neues vorn",
+					"text": "Sprung",
+					"detail": "„Einen Absender“ setzt Neues an den Anfang; der Anschluss wirkt sprunghaft.",
+					"blocks": [
+						{ "text": "Einen Absender", "label": "Vorfeld: neu", "tone": "subject" },
+						{ "text": "hatte", "label": "finites Verb", "tone": "predicate" },
+						{ "text": "der Brief nicht.", "label": "Rest", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Hervorheben",
+					"text": "Umstand vorn",
+					"detail": "„Vorsichtig“ im Vorfeld hebt die Art und Weise hervor.",
+					"blocks": [
+						{ "text": "Vorsichtig", "label": "Vorfeld: Umstand", "tone": "subject" },
+						{ "text": "öffnete", "label": "finites Verb", "tone": "predicate" },
+						{ "text": "Ben ihn.", "label": "Rest", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ben fand am Morgen einen Brief.", "label": "Vorsatz", "tone": "subject" }]
+			}
+		},
+		"extension": "Überarbeite einen eigenen Text: Prüfe bei jedem Satzanfang, ob das Vorfeld an den vorigen Satz anknüpft oder bewusst etwas hervorhebt."
+	},
+	{
+		"id": "d9-redewiedergabe",
+		"stage": "sprache",
+		"title": "Formen der Redewiedergabe sicher verwenden",
+		"skill": "Wähle zwischen direkter Rede, indirekter Rede und Redebericht und nutze passende redeeinleitende Verben.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Fremde Äußerungen kannst du verschieden wiedergeben: als direkte Rede mit Anführungszeichen, als indirekte Rede im Konjunktiv I oder als Redebericht, der den Inhalt zusammenfasst („Sie äußerte sich zur Sperrung“). Stimmt der Konjunktiv I mit dem Indikativ überein, wählst du den Konjunktiv II: „Die Händlerin sagt, sie hätten weniger Kunden“ statt „sie haben“. Ist auch der Konjunktiv II nicht eindeutig, hilft die Umschreibung mit „würde“.",
+			"Das redeeinleitende Verb verrät oft eine Haltung: „sagen“ und „mitteilen“ sind neutral, „behaupten“ zweifelt an, „einräumen“ zeigt ein Zugeständnis, „betonen“ hebt hervor. Wähle es so, dass es die Äußerung genau trifft. In der indirekten Rede passt du außerdem die Pronomen an: Aus „wir“ wird „sie“."
+		],
+		"material": "Aussagen aus einer Sitzung des Stadtrats:\nBürgermeisterin Weber: „Die Sperrung der Lindenstraße bleibt bis Oktober bestehen.“\nHändlerin Frau Öz: „Wir haben seit der Sperrung weniger Kunden.“\nEin Stadtrat: „Ja, es gibt weniger Parkplätze. Aber die Luft ist besser geworden.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "In der indirekten Rede steht der Konjunktiv I; klingt er wie der Indikativ, nimmst du den Konjunktiv II. Wähle das redeeinleitende Verb so, dass es die Äußerung genau trifft.",
+		"lehrplan": "D9 · 4.2",
+		"check": {
+			"wrong": "Den Indikativ",
+			"explanation": "Der Konjunktiv II zeigt eindeutig, dass es sich um eine wiedergegebene Aussage handelt, wenn der Konjunktiv I nicht erkennbar ist."
+		},
+		"cases": [
+			{
+				"prompt": "Welche indirekte Wiedergabe der Aussage von Frau Öz ist korrekt?",
+				"options": [
+					"Frau Öz sagte, sie hätten seit der Sperrung weniger Kunden.",
+					"Frau Öz sagte, wir hätten seit der Sperrung weniger Kunden.",
+					"Frau Öz sagte, sie hatten seit der Sperrung weniger Kunden."
+				],
+				"answer": "Frau Öz sagte, sie hätten seit der Sperrung weniger Kunden.",
+				"feedback": "Das Pronomen wird angepasst, und „hätten“ ersetzt den Konjunktiv I „haben“, der wie der Indikativ klingt."
+			},
+			{
+				"prompt": "Welches redeeinleitende Verb passt zu „Ja, es gibt weniger Parkplätze.“?",
+				"options": ["einräumen", "behaupten", "fordern"],
+				"answer": "einräumen",
+				"feedback": "Der Stadtrat gibt einen Punkt der Gegenseite zu. Das ist ein Zugeständnis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib die Aussagen der Bürgermeisterin und von Frau Öz in indirekter Rede wieder und begründe die gewählten Verbformen.",
+				"model": "Die Bürgermeisterin teilte mit, die Sperrung der Lindenstraße bleibe bis Oktober bestehen. Frau Öz sagte, sie hätten seit der Sperrung weniger Kunden. Begründung: „bleibe“ ist eindeutig Konjunktiv I. Bei „haben“ stimmt der Konjunktiv I mit dem Indikativ überein, deshalb steht der Konjunktiv II „hätten“.",
+				"criteria": ["Pronomen angepasst", "Konjunktiv richtig", "Ersatzform begründet"]
+			},
+			"2": {
+				"prompt": "Schreibe einen kurzen Bericht über die Sitzung, der alle drei Aussagen enthält: eine als Redebericht, eine in indirekter Rede und eine mit passenden redeeinleitenden Verben. Benenne die Formen.",
+				"model": "In der Sitzung äußerte sich die Bürgermeisterin zur Dauer der Sperrung (Redebericht). Die Händlerin Frau Öz sagte, sie hätten seit der Sperrung weniger Kunden (indirekte Rede). Ein Stadtrat räumte ein, es gebe weniger Parkplätze, betonte aber, die Luft sei besser geworden (redeeinleitende Verben „einräumen“ und „betonen“).",
+				"criteria": ["Drei Formen verwendet", "Formen benannt", "Verben treffen die Äußerung"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Eine Aussage, drei Wiedergaben",
+			"steps": [
+				{
+					"label": "Direkte Rede",
+					"text": "wörtlich",
+					"detail": "Der genaue Wortlaut steht in Anführungszeichen.",
+					"blocks": [
+						{ "text": "Frau Öz sagte:", "label": "Redeeinleitung", "tone": "subject" },
+						{ "text": "„Wir haben weniger Kunden.“", "label": "direkte Rede", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Indirekte Rede",
+					"text": "Konjunktiv II als Ersatz",
+					"detail": "„haben“ klingt im Konjunktiv I wie der Indikativ, deshalb steht „hätten“.",
+					"blocks": [
+						{ "text": "Frau Öz sagte,", "label": "Redeeinleitung", "tone": "subject" },
+						{ "text": "sie hätten weniger Kunden.", "label": "Konjunktiv II", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Redebericht",
+					"text": "zusammengefasst",
+					"detail": "Der Redebericht nennt nur, worüber gesprochen wurde.",
+					"blocks": [
+						{ "text": "Frau Öz klagte", "label": "Redeeinleitung", "tone": "subject" },
+						{ "text": "über sinkende Kundenzahlen.", "label": "Redebericht", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Wir haben seit der Sperrung weniger Kunden.“", "label": "Aussage", "tone": "subject" }]
+			}
+		},
+		"extension": "Gib in deinem nächsten Bericht oder deiner nächsten Erörterung jede fremde Aussage in einer passenden Form wieder und prüfe die Verbformen."
+	},
+	{
+		"id": "d9-verdichtung-abstraktion",
+		"stage": "sprache",
+		"title": "Sprachlich verdichten und abstrahieren",
+		"skill": "Verdichte Aussagen mit Nominalisierung, Partizipialattribut und Oberbegriff und beurteile, wann Verdichtung hilft.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Sprache kann Informationen auf verschiedenen Ebenen ihres Systems verdichten. Durch Wortbildung entstehen Zusammensetzungen („Fahrradständer“) und Nominalisierungen („das Anstehen“, „die Verkleinerung“). Ein Partizipialattribut ersetzt einen Relativsatz: „der seit Jahren überfüllte Ständer“ statt „der Ständer, der seit Jahren überfüllt ist“.",
+			"Abstraktion fasst Einzelnes unter einem Oberbegriff zusammen: Räder, Roller und Skateboards werden zu „Fahrzeugen“. Verdichtung und Abstraktion machen Texte knapp und sachlich, etwa in Überschriften, Protokollen oder Stichpunkten. Viele Nominalisierungen hintereinander erschweren aber das Verstehen; in einem Text für Mitschüler ist der Verbalstil oft klarer."
+		],
+		"material": "Zwei Fassungen einer Mitteilung:\nA · Verbalstil: „Weil der Ständer, der seit Jahren überfüllt ist, verkleinert werden soll, haben die Schülerinnen und Schüler protestiert. Sie fordern, dass Räder, Roller und Skateboards sicher abgestellt werden können.“\nB · Nominalstil: „Protest der Schülerschaft gegen die geplante Verkleinerung des seit Jahren überfüllten Fahrradständers; Forderung nach sicheren Abstellplätzen für alle Fahrzeuge.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Nominalisierung, Partizipialattribut und Oberbegriff verdichten. Nutze sie für knappe, sachliche Texte und prüfe, ob deine Leser noch folgen können.",
+		"lehrplan": "D9 · 4.2",
+		"check": {
+			"wrong": "Apposition",
+			"explanation": "Das vorangestellte Partizip „überfüllte“ mit seiner Ergänzung ersetzt den Relativsatz."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Oberbegriff fasst „Räder, Roller und Skateboards“ in Fassung B zusammen?",
+				"options": ["Fahrzeuge", "Abstellplätze", "Schülerschaft"],
+				"answer": "Fahrzeuge",
+				"feedback": "„alle Fahrzeuge“ abstrahiert die Aufzählung zu einem Oberbegriff."
+			},
+			{
+				"prompt": "Für welchen Zweck eignet sich Fassung B besonders?",
+				"options": [
+					"Als Überschrift oder Stichpunkt in einem Protokoll",
+					"Als Erzählung für die Schülerzeitung",
+					"Als Rede vor der Klasse"
+				],
+				"answer": "Als Überschrift oder Stichpunkt in einem Protokoll",
+				"feedback": "Der Nominalstil ist knapp und sachlich. Für eine Rede oder Erzählung wäre er zu schwerfällig."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in Fassung B drei Verdichtungen und nenne jeweils, welche Form der Fassung A sie ersetzen.",
+				"model": "„Protest der Schülerschaft“ ist eine Nominalisierung und ersetzt „die Schülerinnen und Schüler haben protestiert“. „des seit Jahren überfüllten Fahrradständers“ enthält ein Partizipialattribut und ersetzt den Relativsatz „der seit Jahren überfüllt ist“. „alle Fahrzeuge“ abstrahiert die Aufzählung „Räder, Roller und Skateboards“ zu einem Oberbegriff.",
+				"criteria": ["Drei Verdichtungen", "Form benannt", "Entsprechung in A"]
+			},
+			"2": {
+				"prompt": "Verdichte den Satz „Die Schulleitung hat entschieden, dass der Schulhof, der im Sommer neu gepflastert wurde, abends abgeschlossen wird.“ zu einer Überschrift im Nominalstil und erkläre, was dabei verloren geht.",
+				"model": "Überschrift: „Entscheidung der Schulleitung: abendliche Schließung des im Sommer neu gepflasterten Schulhofs“. Die Überschrift ist knapp, aber schwerer zu lesen als der ganze Satz. Außerdem geht der Satzzusammenhang verloren: Man muss selbst erschließen, wer was entschieden hat.",
+				"criteria": ["Nominalisierung verwendet", "Partizipialattribut verwendet", "Verlust erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege der Verdichtung",
+			"steps": [
+				{
+					"label": "Nominalisierung",
+					"text": "Verb wird Nomen",
+					"detail": "„protestieren“ wird zu „Protest“: kürzer, aber ohne handelnde Person im Satzkern.",
+					"blocks": [
+						{ "text": "haben protestiert → Protest", "label": "Nominalisierung", "tone": "subject" },
+						{ "text": "knapp, sachlich", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Partizipialattribut",
+					"text": "Relativsatz wird Attribut",
+					"detail": "Der Relativsatz wird zum vorangestellten Partizip mit seiner Ergänzung.",
+					"blocks": [
+						{ "text": "der seit Jahren überfüllte Ständer", "label": "Partizipialattribut", "tone": "subject" },
+						{ "text": "statt Relativsatz", "label": "Ersatz", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Abstraktion",
+					"text": "Oberbegriff",
+					"detail": "Die Aufzählung wird zu einem Oberbegriff zusammengefasst.",
+					"blocks": [
+						{ "text": "Räder, Roller, Skateboards → Fahrzeuge", "label": "Abstraktion", "tone": "subject" },
+						{ "text": "allgemeiner, weniger anschaulich", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Protest gegen die Verkleinerung", "label": "Thema", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibe ein Protokoll einer Klassensitzung und vergleiche, wo der Nominalstil hilft und wo ein Satz im Verbalstil klarer ist."
+	},
+	{
+		"id": "d9-wortschatz-konnotation",
+		"stage": "sprache",
+		"title": "Den Wortschatz erweitern: Wortfeld, Denotation und Konnotation",
+		"skill": "Erweitere deinen Ausdruck mit Wortfeldern und unterscheide die Grundbedeutung eines Wortes von seinem Beiklang.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Ein Wortfeld umfasst Wörter mit ähnlicher Bedeutung, zum Wortfeld „gehen“ etwa schlendern, eilen, stapfen und schleichen. Wer ein Wortfeld kennt, kann genauer formulieren und Wiederholungen vermeiden. Neue Wörter lernst du am besten in ihrem Zusammenhang, also mit dem Satz aus einem Text, in dem du sie gefunden hast.",
+			"Wörter haben eine Denotation, die sachliche Grundbedeutung, und oft eine Konnotation, den mitschwingenden Beiklang. „Haus“, „Villa“ und „Bruchbude“ bezeichnen alle ein Gebäude zum Wohnen, klingen aber neutral, wohlhabend oder abwertend. Achte beim Lesen und Schreiben auf diesen Beiklang: Er lenkt die Haltung der Leser."
+		],
+		"material": "Zwei Sätze aus Reportagen über denselben Stadtteil:\nA · „In der Siedlung wohnen viele Familien in älteren Mehrfamilienhäusern.“\nB · „In dem Viertel hausen viele Familien in heruntergekommenen Wohnblöcken.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Wortfelder helfen dir, genau zu formulieren. Unterscheide die Grundbedeutung eines Wortes von seinem Beiklang und wähle Wörter bewusst.",
+		"lehrplan": "D9 · 4.2",
+		"check": {
+			"wrong": "Seine Herkunft aus einer anderen Sprache",
+			"explanation": "Die Konnotation ist der Gefühlswert, der neben der sachlichen Bedeutung mitschwingt."
+		},
+		"cases": [
+			{
+				"prompt": "Was unterscheidet die Sätze A und B?",
+				"options": [
+					"Die Grundbedeutung ist ähnlich, der Beiklang von B ist abwertend.",
+					"A und B beschreiben völlig verschiedene Dinge.",
+					"B ist sachlicher als A."
+				],
+				"answer": "Die Grundbedeutung ist ähnlich, der Beiklang von B ist abwertend.",
+				"feedback": "Beide sagen, dass Familien in älteren Häusern wohnen. „hausen“ und „heruntergekommen“ werten aber ab."
+			},
+			{
+				"prompt": "Welches Wort aus dem Wortfeld „gehen“ beschreibt einen langsamen, entspannten Gang?",
+				"options": ["schlendern", "eilen", "stapfen"],
+				"answer": "schlendern",
+				"feedback": "„eilen“ ist schnell, „stapfen“ schwer und mühsam. „schlendern“ ist gemächlich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in Satz B drei Wörter mit abwertendem Beiklang und nenne jeweils ein neutrales Wort mit ähnlicher Grundbedeutung.",
+				"model": "„hausen“ klingt nach ärmlichem Leben, neutral wäre „wohnen“. „heruntergekommen“ wertet ab, neutral wäre „älter“ oder „renovierungsbedürftig“. „Wohnblöcke“ klingt eintönig und abweisend, neutral wäre „Mehrfamilienhäuser“.",
+				"criteria": ["Drei Wörter bestimmt", "Neutrale Alternativen", "Beiklang erklärt"]
+			},
+			"2": {
+				"prompt": "Lege ein Wortfeld zu „sagen“ mit mindestens sechs Wörtern an, ordne sie nach Lautstärke oder Haltung und schreibe zu zwei Wörtern einen Beispielsatz.",
+				"model": "Von leise bis laut: flüstern, murmeln, sagen, rufen, schreien, brüllen. Nach Haltung: behaupten, einräumen, betonen. Beispielsätze: „Lena flüsterte, sie habe Angst.“ „Der Trainer brüllte über den Platz, alle sollten zurücklaufen.“",
+				"criteria": ["Mindestens sechs Wörter", "Sinnvolle Ordnung", "Zwei Beispielsätze"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Gleiche Sache, anderer Beiklang",
+			"steps": [
+				{
+					"label": "Neutral",
+					"text": "Haus",
+					"detail": "„Haus“ bezeichnet nur das Gebäude, ohne Wertung.",
+					"blocks": [
+						{ "text": "Haus", "label": "Denotation: Gebäude zum Wohnen", "tone": "subject" },
+						{ "text": "neutral", "label": "Konnotation", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Aufwertend",
+					"text": "Villa",
+					"detail": "„Villa“ bezeichnet ebenfalls ein Wohngebäude, klingt aber nach Wohlstand.",
+					"blocks": [
+						{ "text": "Villa", "label": "Denotation: Gebäude zum Wohnen", "tone": "subject" },
+						{ "text": "wohlhabend, groß", "label": "Konnotation", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Abwertend",
+					"text": "Bruchbude",
+					"detail": "„Bruchbude“ wertet dasselbe Gebäude stark ab.",
+					"blocks": [
+						{ "text": "Bruchbude", "label": "Denotation: Gebäude zum Wohnen", "tone": "subject" },
+						{ "text": "verfallen, abwertend", "label": "Konnotation", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "ein Gebäude zum Wohnen", "label": "Sache", "tone": "subject" }]
+			}
+		},
+		"extension": "Lege ein Wortschatzheft oder eine digitale Liste an: Notiere zu neuen Wörtern aus deiner Lektüre Bedeutung, Beiklang und den Satz, in dem du sie gefunden hast."
+	},
+	{
+		"id": "d9-komma-zusaetze",
+		"stage": "sprache",
+		"title": "Kommas bei Zusätzen und Nachträgen setzen",
+		"skill": "Grenze Appositionen, nachgestellte Erläuterungen und eingeschobene Sätze nach dem amtlichen Regelwerk mit Kommas ab.",
+		"bindings": ["4.3"],
+		"paragraphs": [
+			"Ein Zusatz tritt zu einem vollständigen Satz hinzu und wird mit Kommas abgegrenzt. Steht er mitten im Satz, setzt du ein Komma davor und eines danach. Dazu gehören Appositionen, also nachgestellte Erläuterungen zu einem Nomen („Herr Kaya, unser Sportlehrer, leitet die AG.“), und eingeschobene Sätze („Eines Tages, es war mitten im Sommer, hagelte es.“).",
+			"Auch nachgestellte Erläuterungen mit „besonders“, „vor allem“, „insbesondere“ oder „und zwar“ werden abgegrenzt: „Wir treffen uns nächste Woche, und zwar am Dienstag.“ Kein Komma steht, wenn ein Wort fest in den Satz eingebunden ist, etwa „Sie kommt leider nicht“, oder wenn eine Berufsbezeichnung mit dem Namen eine Einheit bildet: „Direktorin Engel begrüßt die Gäste.“"
+		],
+		"material": "Entwurf für die Schulhomepage: „Herr Kaya unser Sportlehrer leitet ab Montag die Tischtennis-AG. Die AG trifft sich jede Woche und zwar dienstags in der kleinen Halle. Besonders Anfängerinnen und Anfänger sind willkommen. Die Schläger es gibt zwölf Stück stellt die Schule.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan", "komma-zusaetze"],
+		"takeaway": "Ein Zusatz wird mit Kommas abgegrenzt, mitten im Satz von zwei Kommas eingeschlossen. Fest eingebundene Wörter und Berufsbezeichnungen vor Namen bleiben ohne Komma.",
+		"lehrplan": "D9 · 4.3",
+		"check": {
+			"wrong": "Gar nicht",
+			"explanation": "Eine Apposition mitten im Satz wird auf beiden Seiten abgegrenzt, damit erkennbar bleibt, wo der Satz weitergeht."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz ist richtig gesetzt?",
+				"options": [
+					"„Herr Kaya, unser Sportlehrer, leitet die AG.“",
+					"„Herr Kaya, unser Sportlehrer leitet die AG.“",
+					"„Herr Kaya unser Sportlehrer, leitet die AG.“"
+				],
+				"answer": "„Herr Kaya, unser Sportlehrer, leitet die AG.“",
+				"feedback": "Die Apposition steht mitten im Satz und braucht deshalb ein Komma davor und eines danach."
+			},
+			{
+				"prompt": "Braucht „Besonders Anfängerinnen und Anfänger sind willkommen.“ ein Komma?",
+				"options": [
+					"Nein, „besonders“ ist hier fest in den Satz eingebunden.",
+					"Ja, nach „Besonders“.",
+					"Ja, nach „Anfänger“."
+				],
+				"answer": "Nein, „besonders“ ist hier fest in den Satz eingebunden.",
+				"feedback": "„Besonders“ leitet hier keinen Nachtrag zu einem vollständigen Satz ein, sondern gehört zum Subjekt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Setze im Entwurf alle fehlenden Kommas und begründe jedes mit der Art des Zusatzes.",
+				"model": "„Herr Kaya, unser Sportlehrer, leitet ab Montag die Tischtennis-AG.“ – Apposition, mitten im Satz von zwei Kommas eingeschlossen. „Die AG trifft sich jede Woche, und zwar dienstags in der kleinen Halle.“ – nachgestellte Erläuterung mit „und zwar“. „Die Schläger, es gibt zwölf Stück, stellt die Schule.“ – eingeschobener Satz mit Komma davor und danach. Der Satz mit „Besonders“ bleibt ohne Komma.",
+				"criteria": ["Drei Stellen korrigiert", "Art des Zusatzes benannt", "Satz ohne Komma erkannt"]
+			},
+			"2": {
+				"prompt": "Schreibe vier eigene Sätze über eine Schulveranstaltung: mit einer Apposition, einer Erläuterung mit „vor allem“, einem eingeschobenen Satz und einer Berufsbezeichnung vor einem Namen ohne Komma.",
+				"model": "Frau Lenz, unsere Musiklehrerin, leitet das Konzert. Viele Familien kommen, vor allem die Eltern der Fünftklässler. Das Konzert, es dauert etwa eine Stunde, beginnt um 18 Uhr. Schulleiter Brandt begrüßt die Gäste.",
+				"criteria": ["Apposition mit zwei Kommas", "Erläuterung abgegrenzt", "Berufsbezeichnung ohne Komma"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Zusätze abgrenzen",
+			"steps": [
+				{
+					"label": "Apposition",
+					"text": "Erläuterung zum Nomen",
+					"detail": "Die Apposition steht mitten im Satz und braucht deshalb ein Komma davor und danach.",
+					"blocks": [
+						{ "text": "Herr Kaya,", "label": "Bezugswort", "tone": "subject" },
+						{ "text": "unser Sportlehrer,", "label": "Apposition", "tone": "detail" },
+						{ "text": "leitet die AG.", "label": "Satzrest", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Nachtrag",
+					"text": "und zwar",
+					"detail": "Die nachgestellte Erläuterung präzisiert den Satz und wird mit Komma abgetrennt.",
+					"blocks": [
+						{ "text": "Die AG trifft sich jede Woche,", "label": "vollständiger Satz", "tone": "subject" },
+						{ "text": "und zwar dienstags.", "label": "Nachtrag", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Einschub",
+					"text": "eingeschobener Satz",
+					"detail": "Ein eingeschobener Satz unterbricht den Satz; Kommas schließen ihn ein.",
+					"blocks": [
+						{ "text": "Die Schläger,", "label": "Satzanfang", "tone": "subject" },
+						{ "text": "es gibt zwölf Stück,", "label": "Einschub", "tone": "detail" },
+						{ "text": "stellt die Schule.", "label": "Satzrest", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Herr Kaya unser Sportlehrer leitet die AG", "label": "ohne Satzzeichen", "tone": "subject" }]
+			}
+		},
+		"extension": "Prüfe in einem eigenen Text alle Appositionen und Nachträge und schlage bei Unsicherheit im amtlichen Regelwerk nach."
+	},
+	{
+		"id": "d9-fehlerprofil",
+		"stage": "sprache",
+		"title": "Fehler analysieren und Rechtschreibstrategien gezielt einsetzen",
+		"skill": "Erstelle aus eigenen Fehlern ein Fehlerprofil und wähle für jeden Fehlertyp die passende Strategie.",
+		"bindings": ["4.3"],
+		"paragraphs": [
+			"Eine Fehleranalyse ordnet deine Fehler nach Typen, etwa Groß- und Kleinschreibung, „das“ oder „dass“, Getrennt- und Zusammenschreibung oder Zeichensetzung. Aus der Häufigkeit ergibt sich dein Fehlerprofil: Es zeigt, worauf du beim Korrekturlesen besonders achten musst. So übst du gezielt, statt alles auf einmal zu wiederholen.",
+			"Für jeden Fehlertyp gibt es eine Strategie. Nominalisierungen erkennst du an Begleitwörtern wie einem Artikel, einer Präposition mit Artikel oder „etwas“: „beim Lesen“, „das Gute“, „etwas Schönes“. Bei „das“ oder „dass“ hilft die Ersatzprobe: Lässt sich das Wort durch „dieses“ oder „welches“ ersetzen, schreibst du „das“. Bei Fremdwörtern und Zweifelsfällen schlägst du im Wörterbuch oder im amtlichen Regelwerk nach."
+		],
+		"material": "Ausschnitt aus Leons korrigierter Erörterung:\nSatz 1: „Ich finde das ein Tag ohne Hausaufgaben gut ist.“\nSatz 2: „Beim lesen am Nachmittag erholt man sich.“\nSatz 3: „Das Argument, das oft genannt wird, überzeugt mich nicht.“\nSatz 4: „Etwas schönes wäre auch mehr Zeit für Sport.“\nSatz 5: „Ich glaube, das die meisten zustimmen.“\nDie Lehrkraft hat die Sätze 1, 2, 4 und 5 markiert.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan", "sprache-regelwerk"],
+		"takeaway": "Ordne deine Fehler nach Typen und zähle sie. Wähle für jeden Typ eine Strategie, etwa die Ersatzprobe bei „das“ und die Suche nach Begleitwörtern bei Nominalisierungen.",
+		"lehrplan": "D9 · 4.3",
+		"check": {
+			"wrong": "Mit der Verlängerungsprobe",
+			"explanation": "Die Ersatzprobe zeigt, ob „das“ ein Artikel oder Pronomen ist. Passt „dieses“ oder „welches“ nicht, ist es die Konjunktion „dass“."
+		},
+		"cases": [
+			{
+				"prompt": "Warum ist „Das Argument, das oft genannt wird, …“ richtig geschrieben?",
+				"options": [
+					"„das“ lässt sich durch „welches“ ersetzen; es ist ein Relativpronomen.",
+					"Nach einem Komma steht immer „das“.",
+					"„dass“ steht nur am Satzende."
+				],
+				"answer": "„das“ lässt sich durch „welches“ ersetzen; es ist ein Relativpronomen.",
+				"feedback": "„Das Argument, welches oft genannt wird“ ergibt Sinn. Deshalb steht hier „das“."
+			},
+			{
+				"prompt": "Welches Fehlerprofil ergibt sich aus Leons Ausschnitt?",
+				"options": [
+					"Je zwei Fehler bei „das“ oder „dass“ und bei Nominalisierungen, dazu ein Kommafehler",
+					"Nur Kommafehler",
+					"Nur Fehler bei Fremdwörtern"
+				],
+				"answer": "Je zwei Fehler bei „das“ oder „dass“ und bei Nominalisierungen, dazu ein Kommafehler",
+				"feedback": "Sätze 1 und 5: „dass“; Sätze 2 und 4: Großschreibung; in Satz 1 fehlt außerdem das Komma vor „dass“."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Korrigiere die markierten Sätze und ordne jeden Fehler einem Fehlertyp zu.",
+				"model": "Satz 1: „Ich finde, dass ein Tag ohne Hausaufgaben gut ist.“ – „dass“ statt „das“ und fehlendes Komma vor dem Nebensatz. Satz 2: „Beim Lesen am Nachmittag erholt man sich.“ – Nominalisierung nach „beim“. Satz 4: „Etwas Schönes wäre auch mehr Zeit für Sport.“ – Nominalisierung nach „etwas“. Satz 5: „Ich glaube, dass die meisten zustimmen.“ – „dass“ statt „das“.",
+				"criteria": ["Vier Sätze korrigiert", "Fehlertyp je Fehler", "Komma in Satz 1 ergänzt"]
+			},
+			"2": {
+				"prompt": "Erstelle aus der Korrektur Leons Fehlerprofil und formuliere für die zwei häufigsten Fehlertypen je eine Strategie für das nächste Korrekturlesen.",
+				"model": "Fehlerprofil: „das“ oder „dass“ zweimal, Nominalisierung zweimal, Komma einmal. Strategie für „das“ oder „dass“: Ich setze bei jedem „das“ die Ersatzprobe mit „dieses“ oder „welches“ an; passt sie nicht, schreibe ich „dass“ mit Komma davor. Strategie für Nominalisierungen: Ich suche nach Begleitwörtern wie „beim“, „das“ oder „etwas“ und schreibe das folgende Wort groß.",
+				"criteria": ["Profil mit Häufigkeiten", "Zwei Strategien", "Strategien passen zum Fehlertyp"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Fehlertyp und Strategie",
+			"steps": [
+				{
+					"label": "das oder dass",
+					"text": "Ersatzprobe",
+					"detail": "Passt „welches“, schreibst du „das“; sonst steht die Konjunktion „dass“.",
+					"blocks": [
+						{ "text": "Ich finde, dass …", "label": "Konjunktion", "tone": "subject" },
+						{ "text": "„welches“ passt nicht", "label": "Probe", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Nominalisierung",
+					"text": "Begleitwort",
+					"detail": "„beim“ und „etwas“ zeigen, dass das folgende Wort als Nomen gebraucht wird.",
+					"blocks": [
+						{ "text": "beim Lesen, etwas Schönes", "label": "großgeschrieben", "tone": "subject" },
+						{ "text": "Begleitwort davor", "label": "Probe", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Komma",
+					"text": "Nebensatz",
+					"detail": "Ein mit „dass“ eingeleiteter Nebensatz wird mit Komma abgetrennt.",
+					"blocks": [
+						{ "text": "Ich glaube, dass die meisten zustimmen.", "label": "Komma vor „dass“", "tone": "subject" },
+						{ "text": "Nebensatz abgrenzen", "label": "Regel", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Leons korrigierte Erörterung", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Lege für deine Schulaufgaben ein Fehlerprofil an und notiere nach jeder Korrektur, welcher Fehlertyp seltener geworden ist."
+	}
+]

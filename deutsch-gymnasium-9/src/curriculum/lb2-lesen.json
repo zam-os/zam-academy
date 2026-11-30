@@ -1,0 +1,1360 @@
+[
+	{
+		"id": "d9-lektuere-ganzschrift",
+		"stage": "lesen",
+		"title": "Eine Ganzschrift im Medienverbund erschließen",
+		"skill": "Plane deine Lektüre und vergleiche Buch, Verfilmung oder Graphic Novel zum selben Werk.",
+		"bindings": ["2.1", "2.2", "2.4"],
+		"paragraphs": [
+			"Eine Ganzschrift ist ein ganzes Buch, das du vollständig liest, etwa einen modernen Roman, einen Klassiker oder ein Sachbuch. Plane die Lektüre in Abschnitten und halte nach jedem Abschnitt in Stichworten fest: Was geschieht? Welche Figur verändert sich? Welche Frage nimmst du mit? So behältst du auch bei einem langen Text den Überblick.",
+			"Viele Werke gibt es im Medienverbund: als Buch, Hörbuch, Film oder Graphic Novel. Jede Fassung setzt eigene Schwerpunkte. Eine Graphic Novel erzählt in Panels mit Bild, Sprechblase und Erzählkasten; die Lücke zwischen zwei Panels füllst du beim Lesen selbst. Wenn du Fassungen vergleichst, prüfst du an einer Stelle, was jede zeigt, kürzt oder hinzufügt."
+		],
+		"material": "Lektüreplan von Nele zu einem Jugendroman mit 240 Seiten:\nWoche 1: Seite 1 bis 60. Notiz: „Die Hauptfigur zieht in eine neue Stadt und fühlt sich fremd.“\nWoche 2: Seite 61 bis 120. Notiz: „spannend“\nWoche 3: Seite 121 bis 180. Notiz fehlt.\nWoche 4: Seite 181 bis 240, danach die Verfilmung ansehen.\nNeles Frage: „Warum verschweigt die Hauptfigur ihrer Mutter den Streit in der Schule?“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Halte nach jedem Leseabschnitt Handlung, Veränderung einer Figur und eine offene Frage fest. Vergleiche Fassungen eines Werks an derselben Stelle.",
+		"lehrplan": "D9 · 2.1 / 2.2 / 2.4",
+		"check": {
+			"wrong": "Eine Bewertung mit Sternen",
+			"explanation": "Handlung, Veränderung und offene Frage helfen dir, den Roman später zu deuten und darüber zu schreiben."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Notiz für Woche 2 hilft Nele später beim Schreiben über den Roman?",
+				"options": [
+					"„Die Hauptfigur verschweigt der Mutter den Streit; ich vermute, sie schämt sich.“",
+					"„spannend“",
+					"„Seite 120 erreicht.“"
+				],
+				"answer": "„Die Hauptfigur verschweigt der Mutter den Streit; ich vermute, sie schämt sich.“",
+				"feedback": "Die Notiz hält Handlung und Figur fest und formuliert eine erste Deutung. „Spannend“ sagt nichts über den Inhalt."
+			},
+			{
+				"prompt": "Nele vergleicht Roman und Verfilmung. Wie geht sie sinnvoll vor?",
+				"options": [
+					"Sie wählt eine Szene und prüft, was der Film zeigt, kürzt oder hinzufügt.",
+					"Sie zählt, wie viele Minuten der Film dauert.",
+					"Sie entscheidet nur, welche Fassung ihr besser gefällt."
+				],
+				"answer": "Sie wählt eine Szene und prüft, was der Film zeigt, kürzt oder hinzufügt.",
+				"feedback": "Ein Vergleich an derselben Stelle zeigt, welche Schwerpunkte jede Fassung setzt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbessere Neles Lektüreplan: Formuliere für Woche 2 eine aussagekräftige Notiz und eine offene Frage für den nächsten Abschnitt.",
+				"model": "Notiz Woche 2: Die Hauptfigur findet eine Freundin, verschweigt ihrer Mutter aber den Streit in der Schule und zieht sich zu Hause zurück. Frage für Woche 3: Erfährt die Freundin von dem Streit, und wie reagiert die Mutter, wenn die Wahrheit herauskommt?",
+				"criteria": ["Handlung genannt", "Veränderung der Figur", "Offene Frage"]
+			},
+			"2": {
+				"prompt": "Plane einen Vergleich von Buch und Verfilmung oder Graphic Novel zu einer Ganzschrift deiner Klasse: Wähle eine Szene und nenne drei Vergleichspunkte.",
+				"model": "Szene: der Streit zwischen Hauptfigur und Mutter. Vergleichspunkte: Was erfahre ich im Buch über die Gedanken der Hauptfigur, und wie zeigt der Film sie ohne Worte? Welche Sätze des Dialogs fehlen in der Verfilmung? Welche Musik oder welches Bild fügt der Film hinzu, und wie verändert das die Wirkung?",
+				"criteria": ["Eine Szene gewählt", "Drei Vergleichspunkte", "Wirkung einbezogen"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Werk, drei Fassungen",
+			"steps": [
+				{
+					"label": "Roman",
+					"text": "Gedanken lesen",
+					"detail": "Der Roman kann Gedanken direkt erzählen: Die Hauptfigur schämt sich und schweigt.",
+					"blocks": [
+						{ "text": "„Ich sagte nichts. Ich schämte mich.“", "label": "Innensicht", "tone": "subject" },
+						{ "text": "erzählte Gedanken", "label": "Mittel", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Verfilmung",
+					"text": "Gesicht zeigen",
+					"detail": "Der Film zeigt die Scham über eine Großaufnahme und eine lange Stille.",
+					"blocks": [
+						{ "text": "Großaufnahme, Stille", "label": "Bild und Ton", "tone": "subject" },
+						{ "text": "Gedanken nur angedeutet", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Graphic Novel",
+					"text": "Panels verbinden",
+					"detail": "Zwei Panels: Die Mutter fragt, die Tochter blickt weg. Die Lücke dazwischen füllst du selbst.",
+					"blocks": [
+						{ "text": "Panel: Frage · Panel: Blick weg", "label": "Bildfolge", "tone": "subject" },
+						{ "text": "Lücke deuten", "label": "Leseleistung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Die Hauptfigur verschweigt den Streit.", "label": "Szene", "tone": "subject" }]
+			}
+		},
+		"extension": "Lies mindestens eine Ganzschrift vollständig und tausche dich in der Klasse über deine Notizen aus. Ergänze die Lektüre mit einem Film oder einer Graphic Novel zum selben Werk."
+	},
+	{
+		"id": "d9-lesestrategien",
+		"stage": "lesen",
+		"title": "Die passende Lesestrategie wählen",
+		"skill": "Entscheide nach Leseziel und Medium, ob du punktuell, diagonal, kursorisch, selektiv oder sequenziell liest.",
+		"bindings": ["2.1"],
+		"paragraphs": [
+			"Die Lesestrategie richtet sich nach deinem Ziel. Punktuell liest du, wenn du nur eine bestimmte Angabe suchst, etwa eine Abfahrtszeit. Diagonal überfliegst du einen Text, um zu entscheiden, ob er für dich wichtig ist. Kursorisch liest du zügig im Ganzen, um den Inhalt grob zu erfassen. Selektiv liest du nur die Abschnitte, die zu deiner Frage passen. Sequenziell liest du Schritt für Schritt und vollständig, etwa eine Anleitung.",
+			"Beim analytischen Lesen untersuchst du einen Text kritisch: Was ist die zentrale Aussage? Welche Belege gibt es? Woran erkennst du vertrauenswürdige und problematische Informationen? Dokumentiere dein Verständnis längerer Texte, etwa in Randnotizen, einem Lesetagebuch oder einem digitalen Portfolio."
+		],
+		"material": "Vier Leseaufträge zur Projektwoche „Wasser“:\nA · Im Busfahrplan nachsehen, wann der Bus zum Wasserwerk fährt.\nB · Fünf Suchtreffer zum Grundwasser kurz prüfen, welcher für das Referat taugt.\nC · In einem Sachbuch über Wasser nur das Kapitel zur Trinkwasseraufbereitung lesen.\nD · Die Versuchsanleitung „Wasser filtern“ vor dem Experiment vollständig lesen.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Bestimme zuerst dein Leseziel und wähle dann die Strategie. Lies wichtige Texte analytisch und dokumentiere Kernaussage und Fundort.",
+		"lehrplan": "D9 · 2.1",
+		"check": {
+			"wrong": "Kursorisches Lesen",
+			"explanation": "Beim punktuellen Lesen springst du gezielt zur gesuchten Angabe und liest sonst nichts."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Strategie passt zu Auftrag C, dem Kapitel zur Trinkwasseraufbereitung?",
+				"options": ["Selektives Lesen", "Diagonales Lesen", "Sequenzielles Lesen des ganzen Buchs"],
+				"answer": "Selektives Lesen",
+				"feedback": "Du liest nur den Abschnitt, der zu deiner Frage passt, diesen aber gründlich."
+			},
+			{
+				"prompt": "Welche Strategie passt zu Auftrag D, der Versuchsanleitung?",
+				"options": ["Sequenzielles Lesen", "Diagonales Lesen", "Punktuelles Lesen"],
+				"answer": "Sequenzielles Lesen",
+				"feedback": "Bei einer Anleitung baut jeder Schritt auf dem vorigen auf. Du liest sie vollständig und in der Reihenfolge."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne den vier Leseaufträgen A bis D je eine Lesestrategie zu und begründe eine Zuordnung.",
+				"model": "A: punktuelles Lesen. B: diagonales Lesen. C: selektives Lesen. D: sequenzielles Lesen. Begründung zu D: Bei einer Versuchsanleitung baut jeder Schritt auf dem vorigen auf; wer einen Schritt überspringt, führt den Versuch falsch durch.",
+				"criteria": ["Vier Zuordnungen", "Alle Zuordnungen stimmen", "Eine Begründung"]
+			},
+			"2": {
+				"prompt": "Du sollst für ein Referat klären, ob Mikroplastik im Trinkwasser ein Problem ist. Beschreibe, in welcher Reihenfolge du welche Lesestrategien einsetzt und wie du vertrauenswürdige Informationen erkennst und dokumentierst.",
+				"model": "Zuerst lese ich die Suchtreffer diagonal und wähle Seiten von Behörden oder Forschungseinrichtungen. Dort lese ich selektiv die Abschnitte zum Trinkwasser. Den wichtigsten Text lese ich analytisch: Ich prüfe, wer ihn verfasst hat, wann er erschienen ist und welche Belege er nennt. Kernaussagen und Fundorte halte ich in einer Notiz mit Datum fest.",
+				"criteria": ["Strategien in sinnvoller Folge", "Vertrauenswürdigkeit geprüft", "Dokumentation genannt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Das Ziel bestimmt die Strategie",
+			"steps": [
+				{
+					"label": "Punktuell",
+					"text": "eine Angabe suchen",
+					"detail": "Du springst direkt zur gesuchten Abfahrtszeit und liest sonst nichts.",
+					"blocks": [
+						{ "text": "Abfahrt zum Wasserwerk", "label": "gesuchte Angabe", "tone": "subject" },
+						{ "text": "Rest überspringen", "label": "Vorgehen", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Diagonal",
+					"text": "überfliegen",
+					"detail": "Überschriften, Hervorhebungen und Absatzanfänge zeigen, ob sich ein Suchtreffer lohnt.",
+					"blocks": [
+						{ "text": "Überschrift, Hervorhebung", "label": "Blick", "tone": "subject" },
+						{ "text": "Lohnt sich genaues Lesen?", "label": "Entscheidung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Sequenziell",
+					"text": "Schritt für Schritt",
+					"detail": "Die Anleitung liest du vollständig und in der vorgegebenen Reihenfolge.",
+					"blocks": [
+						{ "text": "erster, zweiter, dritter Schritt", "label": "Reihenfolge", "tone": "subject" },
+						{ "text": "nichts auslassen", "label": "Vorgehen", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Projektwoche „Wasser“", "label": "Leseaufträge", "tone": "subject" }]
+			}
+		},
+		"extension": "Lege für ein längeres Sachthema ein Lesetagebuch oder ein digitales Portfolio an und notiere zu jeder Quelle Lesestrategie, Kernaussage und Fundort."
+	},
+	{
+		"id": "d9-kontext-historizitaet",
+		"stage": "lesen",
+		"title": "Zeitbezug und Zusatzinformationen für das Verständnis nutzen",
+		"skill": "Untersuche einen historischen Text mit Kriterien und beziehe Entstehungszeit und Biografie begründet ein.",
+		"bindings": ["2.1", "2.2"],
+		"paragraphs": [
+			"Du untersuchst einen Text mit ausgewählten Kriterien, zum Beispiel: Wer spricht? Welche Bilder prägen den Text? Welche Haltung wird deutlich? Zusatzinformationen zur Entstehungszeit oder zum Autor können das Verständnis vertiefen. Sie ersetzen aber nicht den Blick auf den Text: Jede Deutung braucht einen Beleg aus dem Text selbst.",
+			"Heinrich Heine veröffentlichte sein Gedicht über die Weber zuerst am 10. Juli 1844 in der Pariser Zeitschrift „Vorwärts!“, wenige Wochen nach dem Aufstand schlesischer Weber im Juni 1844, den preußisches Militär niederschlug. Heine lebte damals in Paris. Mit diesem Wissen erkennst du die Historizität des Textes: Der „dreifache Fluch“ gegen Gott, König und Vaterland kehrt den Wahlspruch der preußischen Landwehr „Mit Gott für König und Vaterland“ um."
+		],
+		"material": "Ein Fluch dem Gotte, zu dem wir gebeten\nIn Winterskälte und Hungersnöthen;\nWir haben vergebens gehofft und geharrt,\nEr hat uns geäfft und gefoppt und genarrt –\nWir weben, wir weben!\n\nEin Fluch dem König, dem König der Reichen,\nDen unser Elend nicht konnte erweichen,\nDer den letzten Groschen von uns erpreßt,\nUnd uns wie Hunde erschießen läßt –\nWir weben, wir weben!\n\nEin Fluch dem falschen Vaterlande,\nWo nur gedeihen Schmach und Schande,\nWo jede Blume früh geknickt,\nWo Fäulniß und Moder den Wurm erquickt –\nWir weben, wir weben!\n\nHeinrich Heine, Die schlesischen Weber, zweite bis vierte Strophe, Fassung von 1847 in der Schreibweise des Drucks",
+		"materialLabel": "Gedichtauszug",
+		"sourceIds": ["lehrplan", "heine", "heine-1844"],
+		"takeaway": "Untersuche zuerst den Text mit Kriterien. Zusatzinformationen zu Zeit und Autor vertiefen die Deutung, wenn du sie mit einem Textbeleg verbindest.",
+		"lehrplan": "D9 · 2.1 / 2.2",
+		"check": {
+			"wrong": "Sie sind nur bei Gedichten erlaubt",
+			"explanation": "Zusatzinformationen erklären einen Zeitbezug. Die Deutung bleibt aber an Textstellen gebunden."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Zusatzinformation erklärt die Anklage gegen den „König der Reichen“?",
+				"options": [
+					"Preußisches Militär schlug im Juni 1844 den Aufstand der schlesischen Weber nieder.",
+					"Heine schrieb auch Liebesgedichte.",
+					"Webstühle wurden damals aus Holz gebaut."
+				],
+				"answer": "Preußisches Militär schlug im Juni 1844 den Aufstand der schlesischen Weber nieder.",
+				"feedback": "Der Vers „Und uns wie Hunde erschießen läßt“ bezieht sich auf diese Gewalt gegen die Weber."
+			},
+			{
+				"prompt": "Welche Deutung verbindet Zusatzinformation und Textbeleg richtig?",
+				"options": [
+					"Der Vers „Und uns wie Hunde erschießen läßt“ spielt auf die Gewalt gegen die Weber 1844 an.",
+					"Weil Heine in Paris lebte, handelt das Gedicht von Frankreich.",
+					"Das Gedicht ist Dichtung, also hat es keinen Zeitbezug."
+				],
+				"answer": "Der Vers „Und uns wie Hunde erschießen läßt“ spielt auf die Gewalt gegen die Weber 1844 an.",
+				"feedback": "Die Deutung nennt einen Vers und erklärt ihn mit dem historischen Ereignis. Der Wohnort des Autors allein belegt nichts."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche die zweite und dritte Strophe mit zwei Kriterien deiner Wahl, zum Beispiel Sprecher und Bildlichkeit. Belege jede Beobachtung mit einem Zitat.",
+				"model": "Sprecher: Die Weber sprechen gemeinsam als „wir“ und klagen an („Wir haben vergebens gehofft und geharrt“). Bildlichkeit: Der Vergleich „wie Hunde“ zeigt, dass sich die Weber entwürdigt und rechtlos fühlen. Haltung: Aus enttäuschter Hoffnung wird ein Fluch gegen Gott und König.",
+				"criteria": ["Zwei Kriterien angewandt", "Je ein Zitat", "Haltung erkannt"]
+			},
+			"2": {
+				"prompt": "Erkläre, wie die Zusatzinformationen zum Aufstand von 1844 und zum Wahlspruch der Landwehr dein Verständnis des „dreifachen Fluchs“ verändern. Trenne dabei Textbeleg und Zusatzinformation.",
+				"model": "Textbeleg: Die Weber verfluchen nacheinander Gott, den König und das „falsche Vaterland“. Zusatzinformation: Im Juni 1844 schlug preußisches Militär den Weberaufstand nieder, und der Wahlspruch der Landwehr lautete „Mit Gott für König und Vaterland“. Deutung: Der Fluch kehrt genau diese drei Werte um. Das Gedicht wird so zu einer politischen Anklage, die sich auf ein reales Ereignis bezieht.",
+				"criteria": ["Textbeleg genannt", "Zusatzinformation getrennt", "Deutung verbindet beides"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Text und Kontext",
+			"steps": [
+				{
+					"label": "Textbefund",
+					"text": "Was steht da?",
+					"detail": "Die Weber verfluchen Gott, König und Vaterland. Das lässt sich am Text belegen.",
+					"blocks": [
+						{ "text": "„Ein Fluch dem König“", "label": "Zitat", "tone": "subject" },
+						{ "text": "Anklage", "label": "Befund", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Zeitbezug",
+					"text": "Wann entstand er?",
+					"detail": "Der Erstdruck erschien am 10. Juli 1844, kurz nach dem niedergeschlagenen Weberaufstand.",
+					"blocks": [
+						{ "text": "Juni 1844: Weberaufstand", "label": "Ereignis", "tone": "subject" },
+						{ "text": "Juli 1844: Erstdruck", "label": "Veröffentlichung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Deutung",
+					"text": "Was folgt daraus?",
+					"detail": "Der dreifache Fluch kehrt den Wahlspruch „Mit Gott für König und Vaterland“ um.",
+					"blocks": [
+						{ "text": "Gott – König – Vaterland", "label": "Wahlspruch umgekehrt", "tone": "subject" },
+						{ "text": "politische Anklage", "label": "Deutung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Die schlesischen Weber", "label": "Gedicht", "tone": "subject" }]
+			}
+		},
+		"extension": "Lies in einem Geschichtsbuch oder Lexikon über den Weberaufstand 1844 nach und prüfe, welche Information deine Deutung wirklich stützt."
+	},
+	{
+		"id": "d9-figuren-grundfragen",
+		"stage": "lesen",
+		"title": "Denkweisen von Figuren reflektieren",
+		"skill": "Erschließe, wie eine Figur denkt und handelt, und verbinde ihr Verhalten mit einer Grundfrage menschlicher Existenz.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Literarische Texte zeigen Figuren in fremden Zeiten, Gesellschaften oder Situationen. Du reflektierst ihre Denkweise, wenn du fragst: Was erwartet die Figur? Was nimmt sie an? Wie begründet sie ihr Handeln, und welche Alternativen hätte sie? In Franz Kafkas Parabel „Vor dem Gesetz“ glaubt der Mann vom Lande, er brauche die Erlaubnis des Türhüters, obwohl das Tor offen steht.",
+			"Aus dem Verhalten der Figur ergibt sich eine Grundfrage, die über den Text hinausweist, etwa: Wie viel Macht geben wir Autoritäten über unser Leben? Der Mann wartet, statt zu handeln, und erfährt erst am Ende, dass der Eingang nur für ihn bestimmt war. Vergleiche die Denkweise der Figur mit deinen eigenen Einstellungen, ohne die Parabel auf eine einzige richtige Lösung zu verkürzen."
+		],
+		"material": "„Merke aber: Ich bin mächtig. Und ich bin nur der unterste Türhüter.“\n„Solche Schwierigkeiten hat der Mann vom Lande nicht erwartet; das Gesetz soll doch jedem und immer zugänglich sein, denkt er, aber als er jetzt den Türhüter in seinem Pelzmantel genauer ansieht, seine große Spitznase, den langen, dünnen, schwarzen tartarischen Bart, entschließt er sich doch lieber zu warten, bis er die Erlaubnis zum Eintritt bekommt.“\n„Hier konnte niemand sonst Einlaß erhalten, denn dieser Eingang war nur für dich bestimmt. Ich gehe jetzt und schließe ihn.“\n\nFranz Kafka, Vor dem Gesetz, 1915, Schreibweise des Erstdrucks",
+		"materialLabel": "Textauszüge",
+		"sourceIds": ["lehrplan", "kafka"],
+		"takeaway": "Frage nach Erwartung, Annahme und Handeln einer Figur. Leite daraus eine Grundfrage ab und vergleiche sie mit deiner eigenen Haltung.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Er hat kein Interesse am Gesetz",
+			"explanation": "Das Tor steht offen, und der Türhüter tritt beiseite. Der Mann entscheidet sich selbst, auf die Erlaubnis zu warten."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Annahme bestimmt das Handeln des Mannes?",
+				"options": [
+					"Ohne Erlaubnis des Türhüters darf er nicht eintreten.",
+					"Hinter dem Tor wartet eine Strafe auf ihn.",
+					"Später wird niemand mehr das Tor bewachen."
+				],
+				"answer": "Ohne Erlaubnis des Türhüters darf er nicht eintreten.",
+				"feedback": "Nach der Warnung des Türhüters wartet er auf die Erlaubnis, obwohl das Tor offen steht."
+			},
+			{
+				"prompt": "Welche Grundfrage lässt sich aus dem Schluss ableiten?",
+				"options": [
+					"Ob man eigene Möglichkeiten verpasst, wenn man nur auf Erlaubnis wartet",
+					"Ob Bestechung am Ende doch zum Ziel führt",
+					"Ob Gesetze auf dem Land strenger sind als in der Stadt"
+				],
+				"answer": "Ob man eigene Möglichkeiten verpasst, wenn man nur auf Erlaubnis wartet",
+				"feedback": "Der Eingang war nur für ihn bestimmt, doch er hat ihn nie betreten. Die Bestechung scheitert im Text."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe in drei Sätzen die Denkweise des Mannes: Was erwartet er, was nimmt er an, und wie handelt er deshalb?",
+				"model": "Der Mann erwartet, dass das Gesetz jedem und immer zugänglich ist. Als der Türhüter ihn abweist und von noch mächtigeren Türhütern erzählt, nimmt er an, dass er ohne Erlaubnis nicht eintreten darf. Deshalb wartet er sein Leben lang, statt es trotz des Verbots zu versuchen.",
+				"criteria": ["Erwartung genannt", "Annahme erkannt", "Handeln abgeleitet"]
+			},
+			"2": {
+				"prompt": "Formuliere eine Grundfrage, die der Text aufwirft, und vergleiche das Verhalten des Mannes mit einer Situation aus deinem eigenen Erfahrungsbereich.",
+				"model": "Grundfrage: Wie viel Macht geben wir Autoritäten über unser Leben? Der Mann wartet auf eine Erlaubnis, obwohl das Tor offen steht. Ähnlich zögert man manchmal, sich für eine Aufgabe zu melden, weil man glaubt, erst gefragt werden zu müssen. Anders als der Mann kann man aber nachfragen, ob eine Regel wirklich gilt.",
+				"criteria": ["Grundfrage formuliert", "Bezug zum Text", "Vergleich mit eigener Erfahrung"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Was der Mann erwartet und was er tut",
+			"steps": [
+				{
+					"label": "Erwartung",
+					"text": "Gesetz für alle",
+					"detail": "Der Mann erwartet, dass das Gesetz „jedem und immer zugänglich“ ist.",
+					"blocks": [
+						{ "text": "„jedem und immer zugänglich“", "label": "Erwartung", "tone": "subject" },
+						{ "text": "Eintritt möglich", "label": "Folgerung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Annahme",
+					"text": "Erlaubnis nötig",
+					"detail": "Nach der Warnung des Türhüters nimmt er an, dass er eine Erlaubnis braucht.",
+					"blocks": [
+						{ "text": "„Ich bin mächtig.“", "label": "Warnung", "tone": "subject" },
+						{ "text": "lieber warten", "label": "Entscheidung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Ende",
+					"text": "Eingang nur für ihn",
+					"detail": "Erst am Ende erfährt er, dass der Eingang nur für ihn bestimmt war.",
+					"blocks": [
+						{ "text": "„nur für dich bestimmt“", "label": "Auflösung", "tone": "subject" },
+						{ "text": "Möglichkeit verpasst", "label": "Deutung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Das Tor zum Gesetz steht offen.", "label": "Ausgangslage", "tone": "subject" }]
+			}
+		},
+		"extension": "Lies die ganze Parabel bei Wikisource und diskutiert in der Klasse, ob eher der Türhüter oder der Mann selbst für das Ende verantwortlich ist."
+	},
+	{
+		"id": "d9-erzaehler-fiktion",
+		"stage": "lesen",
+		"title": "Erzähler und Fiktion unterscheiden",
+		"skill": "Bestimme die Stellung des Erzählers zur erzählten Welt und erkenne Fiktionalitätssignale.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Der Erzähler ist eine Instanz im Text, nicht die Autorin oder der Autor. Seine Stellung zur erzählten Welt kann verschieden sein: Ein Ich-Erzähler ist selbst Figur und hat das Geschehen miterlebt; ein Er- oder Sie-Erzähler steht außerhalb der Handlung. Außerdem kann ein Erzähler nur von außen berichten oder in Figuren hineinsehen und ihre Gedanken kennen.",
+			"Fiktionalitätssignale zeigen, dass ein Text erfunden ist: eine Gattungsangabe wie „Roman“ oder „Erzählungen“, ein Erzähler, der die Gedanken anderer Figuren kennt, eine Formel wie „Es war einmal“ oder unwahrscheinliche Ereignisse. Auch ein Text in der Ich-Form ist deshalb nicht automatisch ein Bericht über das Leben der Autorin."
+		],
+		"material": "Zwei Erzählanfänge aus einem Band mit dem Untertitel „Erzählungen“:\nA · „Ich hatte den Zettel in meiner Jackentasche gefunden, drei Tage vor dem Umzug. Bis heute weiß ich nicht, wer ihn hineingesteckt hat.“\nB · „Lena lächelte, als ihr Vater fragte, ob sie sich auf die neue Schule freue. Sie dachte an den Zettel in ihrer Jacke. Ihr Vater ahnte nichts, er dachte nur an die Kisten im Flur.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Der Erzähler ist eine erfundene Instanz. Bestimme, ob er Figur ist oder außerhalb steht und wessen Inneres er kennt, und achte auf Fiktionalitätssignale.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Der Text ist im Präteritum erzählt",
+			"explanation": "Die Autorin erfindet den Erzähler als Instanz im Text. Das gilt auch, wenn sie eigene Erfahrungen verarbeitet."
+		},
+		"cases": [
+			{
+				"prompt": "Wie steht der Erzähler in Anfang A zur erzählten Welt?",
+				"options": [
+					"Er ist selbst Figur und erzählt rückblickend als Ich.",
+					"Er steht außerhalb und kennt die Gedanken aller Figuren.",
+					"Er ist die Autorin, die von ihrem eigenen Umzug berichtet."
+				],
+				"answer": "Er ist selbst Figur und erzählt rückblickend als Ich.",
+				"feedback": "„Bis heute weiß ich nicht …“ zeigt einen Ich-Erzähler, der rückblickend erzählt und nur sein eigenes Inneres kennt."
+			},
+			{
+				"prompt": "Welches Signal zeigt, dass beide Anfänge fiktional sind?",
+				"options": [
+					"Die Gattungsangabe „Erzählungen“ im Untertitel",
+					"Die Ich-Form in Anfang A",
+					"Die Erwähnung eines Umzugs"
+				],
+				"answer": "Die Gattungsangabe „Erzählungen“ im Untertitel",
+				"feedback": "Die Gattungsangabe kennzeichnet die Texte als erfunden. Ich-Form und Umzug kommen auch in Sachtexten vor."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme für Anfang A und B, ob der Erzähler Figur ist oder außerhalb steht und wessen Inneres er kennt. Belege mit je einer Stelle.",
+				"model": "A: Der Erzähler ist selbst Figur („Ich hatte den Zettel … gefunden“) und kennt nur sein eigenes Inneres; er weiß nicht, wer den Zettel hineingesteckt hat. B: Der Erzähler steht außerhalb der Handlung und kennt das Innere von zwei Figuren („Sie dachte an den Zettel“, „er dachte nur an die Kisten“).",
+				"criteria": ["Stellung in A und B", "Innensicht bestimmt", "Je ein Beleg"]
+			},
+			"2": {
+				"prompt": "Jemand behauptet: „Anfang A ist ein Tagebucheintrag der Autorin.“ Prüfe die Behauptung mit dem Fiktionalitätssignal im Material und erkläre den Unterschied zwischen Autorin und Erzähler.",
+				"model": "Die Behauptung ist nicht belegt. Der Band trägt den Untertitel „Erzählungen“; diese Gattungsangabe kennzeichnet die Texte als erfunden. Auch die Ich-Form beweist nichts: Die Autorin erfindet einen Ich-Erzähler, der als Figur im Text spricht. Selbst wenn sie eigene Erfahrungen verarbeitet, bleibt der Erzähler eine gestaltete Instanz.",
+				"criteria": ["Gattungsangabe als Signal", "Autorin und Erzähler getrennt", "Behauptung begründet geprüft"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Wo steht der Erzähler?",
+			"steps": [
+				{
+					"label": "Ich-Erzähler",
+					"text": "Figur in der Handlung",
+					"detail": "In A erzählt eine Figur rückblickend; sie kennt nur ihr eigenes Inneres.",
+					"blocks": [
+						{ "text": "„Ich hatte den Zettel gefunden“", "label": "Stellung: Figur", "tone": "subject" },
+						{ "text": "kennt nur sich selbst", "label": "Wissen", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Er-Erzähler",
+					"text": "außerhalb mit Innensicht",
+					"detail": "In B steht der Erzähler außerhalb und kennt die Gedanken von Lena und ihrem Vater.",
+					"blocks": [
+						{ "text": "„Sie dachte an den Zettel“", "label": "Stellung: außerhalb", "tone": "subject" },
+						{ "text": "Innensicht in zwei Figuren", "label": "Wissen", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Signal",
+					"text": "Gattungsangabe",
+					"detail": "Der Untertitel „Erzählungen“ kennzeichnet beide Texte als erfunden, auch den in der Ich-Form.",
+					"blocks": [
+						{ "text": "Untertitel „Erzählungen“", "label": "Fiktionalitätssignal", "tone": "subject" },
+						{ "text": "Erzähler ist nicht die Autorin", "label": "Folge", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Zwei Erzählanfänge", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersuche den Erzähler deiner aktuellen Ganzschrift: Ist er Figur oder steht er außerhalb? Wessen Gedanken kennt er?"
+	},
+	{
+		"id": "d9-erlebte-rede",
+		"stage": "lesen",
+		"title": "Innerer Monolog und erlebte Rede",
+		"skill": "Unterscheide Gedankenbericht, erlebte Rede und inneren Monolog an Person und Tempus.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Erzählungen geben Gedanken auf verschiedene Weise wieder. Im Gedankenbericht fasst der Erzähler zusammen: „Lena überlegte, ob sie den Zettel zeigen sollte.“ In der erlebten Rede stehen die Gedanken in der dritten Person und meist im Präteritum, ohne Redeeinleitung, und klingen doch wie die Figur selbst: „Sollte sie den Zettel zeigen? Nein, morgen vielleicht.“",
+			"Im inneren Monolog spricht die Figur ihre Gedanken in der ersten Person und im Präsens aus, ebenfalls ohne Redeeinleitung: „Soll ich ihn zeigen? Nein, morgen vielleicht.“ Erlebte Rede und innerer Monolog bringen dich nah an die Figur heran. Achte darauf, wie Fragen, Ausrufe und abgebrochene Sätze ihre Unruhe spürbar machen."
+		],
+		"material": "Auszug aus einer Erzählung (eigener Text):\nLena stand vor dem Klassenzimmer. Würde jemand sie ansprechen? Bestimmt nicht. Alle kannten sich schon seit Jahren. Sie zog den Zettel aus der Tasche. Wer schreibt so etwas? Wer weiß, dass ich hier bin? Ein Junge hielt ihr die Tür auf.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Erlebte Rede: dritte Person, meist Präteritum, ohne Redeeinleitung. Innerer Monolog: erste Person, Präsens, ohne Redeeinleitung.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Gedanken in Anführungszeichen mit „dachte sie“",
+			"explanation": "In der erlebten Rede fehlt die Redeeinleitung. Person und Tempus gehören zum Erzähler, Wortwahl und Fragen zur Figur."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Form ist „Würde jemand sie ansprechen? Bestimmt nicht.“?",
+				"options": ["Erlebte Rede", "Innerer Monolog", "Gedankenbericht"],
+				"answer": "Erlebte Rede",
+				"feedback": "Die Frage steht in der dritten Person, klingt aber wie Lenas eigener Gedanke, und es fehlt eine Redeeinleitung."
+			},
+			{
+				"prompt": "Welche Form ist „Wer weiß, dass ich hier bin?“?",
+				"options": ["Innerer Monolog", "Erlebte Rede", "Direkte Rede mit Redeeinleitung"],
+				"answer": "Innerer Monolog",
+				"feedback": "Ich-Form und Präsens ohne Redeeinleitung kennzeichnen den inneren Monolog."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme im Auszug je eine Stelle mit erlebter Rede, mit innerem Monolog und mit Erzählerbericht und nenne jeweils das Merkmal.",
+				"model": "Erlebte Rede: „Würde jemand sie ansprechen? Bestimmt nicht.“ – dritte Person, würde-Form, klingt wie Lenas Gedanke. Innerer Monolog: „Wer weiß, dass ich hier bin?“ – erste Person, Präsens. Erzählerbericht: „Sie zog den Zettel aus der Tasche.“ – äußere Handlung, vom Erzähler berichtet.",
+				"criteria": ["Drei Stellen bestimmt", "Merkmal je Form", "Person und Tempus genannt"]
+			},
+			"2": {
+				"prompt": "Schreibe den Gedankenbericht „Lena fragte sich, ob der Junge sie bemerkt hatte, und ärgerte sich über ihre Nervosität.“ einmal als erlebte Rede und einmal als inneren Monolog.",
+				"model": "Erlebte Rede: Hatte der Junge sie bemerkt? Wie peinlich, so nervös zu sein! Innerer Monolog: Hat er mich bemerkt? Wie peinlich, ich bin so nervös!",
+				"criteria": ["Erlebte Rede in dritter Person", "Monolog in Ich-Form und Präsens", "Keine Redeeinleitung"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Gedanke, drei Formen",
+			"steps": [
+				{
+					"label": "Gedankenbericht",
+					"text": "Erzähler fasst zusammen",
+					"detail": "Der Erzähler berichtet über den Gedanken: dritte Person mit Redeeinleitung.",
+					"blocks": [
+						{ "text": "Lena fragte sich,", "label": "Redeeinleitung", "tone": "subject" },
+						{ "text": "ob sie den Zettel zeigen sollte.", "label": "Nebensatz", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Erlebte Rede",
+					"text": "dritte Person, Präteritum",
+					"detail": "Ohne Redeeinleitung, aber in der dritten Person: Der Gedanke klingt wie Lena selbst.",
+					"blocks": [
+						{ "text": "Sollte sie den Zettel zeigen?", "label": "dritte Person, Präteritum", "tone": "subject" },
+						{ "text": "Nein, morgen vielleicht.", "label": "Figurensprache", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Innerer Monolog",
+					"text": "erste Person, Präsens",
+					"detail": "Lena spricht unmittelbar in sich hinein: Ich-Form und Präsens.",
+					"blocks": [
+						{ "text": "Soll ich den Zettel zeigen?", "label": "erste Person, Präsens", "tone": "subject" },
+						{ "text": "Nein, morgen vielleicht!", "label": "Figurensprache", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Lena überlegt, ob sie den Zettel zeigt.", "label": "Situation", "tone": "subject" }]
+			}
+		},
+		"extension": "Suche in deiner Ganzschrift eine Stelle mit erlebter Rede oder innerem Monolog und erkläre, was sie über die Figur verrät."
+	},
+	{
+		"id": "d9-handlung-motivierung",
+		"stage": "lesen",
+		"title": "Handlung und Motivierung in einer Kurzgeschichte untersuchen",
+		"skill": "Zeige, wodurch die Handlung motiviert ist und wie Figurengestaltung und Handlungsschema zusammenwirken.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Die Motivierung einer Handlung erklärt, warum etwas geschieht. Meist ist sie kausal: Ein Ereignis folgt aus einem anderen oder aus dem Charakter und der Lage einer Figur. Die Figurengestaltung liefert die Gründe: Was erfährst du über Eigenschaften, Wünsche und Ängste? Wer die Motivierung erkennt, kann eine Wendung begründet deuten.",
+			"Viele Kurzgeschichten folgen einem Handlungsschema: unvermittelter Einstieg, eine Alltagssituation, ein Wendepunkt und ein offener Schluss. Prüfe, wo der Wendepunkt liegt und was ihn auslöst. Ein offener Schluss verlangt, dass du die Folgen selbst bedenkst, und zwar mit Hinweisen aus dem Text."
+		],
+		"material": "„Der Brief“ (eigener Text):\nBen hatte die Bewerbung für den Schüleraustausch seit Wochen im Rucksack. Seine Mutter wusste davon nichts; sie sprach beim Abendessen nur von den Rechnungen. An diesem Abend fiel der Umschlag aus dem Rucksack. Die Mutter hob ihn auf, las die Adresse und sah Ben lange an. „Warum hast du nichts gesagt?“ Ben zuckte mit den Schultern. Sie legte den Brief auf den Tisch, neben die Rechnungen.",
+		"materialLabel": "Kurzgeschichte",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Erkläre, warum etwas geschieht, mit der Lage und den Eigenschaften der Figuren. Ordne die Geschichte dem Handlungsschema zu und deute den Schluss am Text.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Wie lange die Handlung dauert",
+			"explanation": "Die Motivierung beantwortet die Frage nach dem Warum, etwa warum Ben schweigt."
+		},
+		"cases": [
+			{
+				"prompt": "Warum hat Ben seiner Mutter nichts von der Bewerbung gesagt? Welche Deutung ist im Text motiviert?",
+				"options": [
+					"Er befürchtet, dass der Austausch zu teuer ist; die Mutter spricht nur von Rechnungen.",
+					"Er hat die Bewerbung vergessen.",
+					"Er möchte gar nicht ins Ausland."
+				],
+				"answer": "Er befürchtet, dass der Austausch zu teuer ist; die Mutter spricht nur von Rechnungen.",
+				"feedback": "Die Rechnungen am Anfang und am Schluss stützen diese Deutung. Für die anderen gibt der Text keinen Hinweis."
+			},
+			{
+				"prompt": "Wo liegt der Wendepunkt der Geschichte?",
+				"options": [
+					"Als der Umschlag aus dem Rucksack fällt",
+					"Als die Mutter von den Rechnungen spricht",
+					"Als Ben mit den Schultern zuckt"
+				],
+				"answer": "Als der Umschlag aus dem Rucksack fällt",
+				"feedback": "Erst durch den herausgefallenen Umschlag erfährt die Mutter von der Bewerbung. Die Situation kippt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre die Motivierung von Bens Schweigen mit zwei Textstellen.",
+				"model": "Ben schweigt, weil er die Geldsorgen seiner Mutter kennt: Sie „sprach beim Abendessen nur von den Rechnungen“. Dass sie den Brief am Ende „neben die Rechnungen“ legt, bestätigt, dass Austausch und Geld zusammenhängen. Sein Schweigen ist also durch die Lage der Familie kausal motiviert.",
+				"criteria": ["Grund genannt", "Zwei Textstellen", "Kausale Motivierung erklärt"]
+			},
+			"2": {
+				"prompt": "Ordne die Geschichte dem Handlungsschema zu und deute den offenen Schluss in zwei bis drei Sätzen.",
+				"model": "Einstieg: Die Geschichte beginnt unvermittelt mit der Bewerbung im Rucksack. Alltagssituation: ein Abendessen, bei dem über Rechnungen gesprochen wird. Wendepunkt: Der Umschlag fällt heraus, und die Mutter liest ihn. Schluss: Die Mutter legt den Brief neben die Rechnungen. Das Bild lässt offen, ob sie den Austausch bezahlen kann; es zeigt aber, dass sie Bens Wunsch nun ernst nimmt und abwägt.",
+				"criteria": ["Vier Stationen zugeordnet", "Schlussbild beachtet", "Deutung bleibt am Text"]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Handlungsschema einer Kurzgeschichte",
+			"timeline": {
+				"points": ["Unvermittelter Einstieg", "Alltagssituation", "Wendepunkt", "Offener Schluss"],
+				"active": [1, 2, 3]
+			},
+			"steps": [
+				{
+					"label": "Alltag",
+					"text": "Abendessen",
+					"detail": "Die Mutter spricht nur von Rechnungen. Das erklärt später Bens Schweigen.",
+					"blocks": [
+						{ "text": "Rechnungen beim Abendessen", "label": "Situation", "tone": "subject" },
+						{ "text": "Grund für das Schweigen", "label": "Motivierung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Wendepunkt",
+					"text": "Der Umschlag fällt",
+					"detail": "Ein Zufall bringt das Verschwiegene ans Licht; die Situation kippt.",
+					"blocks": [
+						{ "text": "Der Umschlag fällt heraus.", "label": "Auslöser", "tone": "subject" },
+						{ "text": "Geheimnis entdeckt", "label": "Folge", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Brief neben Rechnungen",
+					"detail": "Das Schlussbild verbindet Wunsch und Geldsorge und lässt die Entscheidung offen.",
+					"blocks": [
+						{ "text": "Brief neben den Rechnungen", "label": "Schlussbild", "tone": "subject" },
+						{ "text": "Entscheidung offen", "label": "Deutung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ben hat eine Bewerbung im Rucksack.", "label": "Einstieg", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersuche in einer Kurzgeschichte aus deinem Lesebuch, wodurch der Wendepunkt motiviert ist, und vergleiche mit einer Partnerperson."
+	},
+	{
+		"id": "d9-drama-konflikt",
+		"stage": "lesen",
+		"title": "Konflikt und Figurenkonstellation im Drama",
+		"skill": "Untersuche Konflikt, Konstellation und Interaktion der Figuren und beziehe Inszenierung und Sprechweise ein.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Im Drama entsteht die Handlung aus einem Konflikt: Figuren verfolgen Ziele, die sich nicht vereinbaren lassen. Die Figurenkonstellation zeigt, wie die Figuren zueinander stehen: als Verbündete, Gegenspieler oder Vermittler. In der Interaktion siehst du, wie sie aufeinander reagieren: Wer drängt, wer weicht aus, wer wechselt die Seite?",
+			"Ein Dramentext ist für die Aufführung geschrieben. Regieanweisungen und Sprechweise lenken die Deutung: Ob ein Satz leise, zögernd oder schneidend gesprochen wird, verändert die Beziehung der Figuren. Untersuche deshalb, welche Inszenierung der Text nahelegt und welche Wirkung eine andere Sprechweise hätte."
+		],
+		"material": "„Die Wahl“, Szene 3 (eigener Text). Im Klassenzimmer. Ronja will Klassensprecherin werden; ihr Freund Malik kandidiert ebenfalls.\nRONJA: Du hast mir versprochen, dass du mich unterstützt.\nMALIK (ohne aufzusehen): Das war, bevor Herr Lenz mich gefragt hat.\nRONJA: Herr Lenz? Seit wann entscheidet ein Lehrer, wer kandidiert?\nELIF (tritt zwischen beide): Können wir nicht erst die Ideen sammeln und dann wählen?\nMALIK (leise): Ich will dir nichts wegnehmen, Ronja.\nRONJA (geht zur Tür, dreht sich um): Dann tu es auch nicht.",
+		"materialLabel": "Dramenszene",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Bestimme den Konflikt über die Ziele der Figuren. Zeige ihre Konstellation und erkläre, wie Regieanweisung und Sprechweise die Beziehung deuten.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Aus dem Bericht eines Erzählers",
+			"explanation": "Ein Drama hat keinen Erzähler. Die Handlung entsteht im Dialog aus den gegensätzlichen Zielen der Figuren."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion hat Elif in der Szene?",
+				"options": [
+					"Sie vermittelt zwischen Ronja und Malik.",
+					"Sie ist Maliks Gegenspielerin.",
+					"Sie entscheidet die Wahl."
+				],
+				"answer": "Sie vermittelt zwischen Ronja und Malik.",
+				"feedback": "Elif tritt zwischen beide und schlägt ein Verfahren vor. Sie ergreift keine Partei."
+			},
+			{
+				"prompt": "Was legt die Regieanweisung „ohne aufzusehen“ für die Inszenierung nahe?",
+				"options": [
+					"Malik weicht Ronjas Blick aus, weil er sich unwohl fühlt.",
+					"Malik hört Ronja gar nicht zu.",
+					"Malik ist wütend auf Ronja."
+				],
+				"answer": "Malik weicht Ronjas Blick aus, weil er sich unwohl fühlt.",
+				"feedback": "Er antwortet auf Ronja, schaut sie aber nicht an. Das passt zu einem schlechten Gewissen wegen des Versprechens."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe den Konflikt der Szene und die Figurenkonstellation. Belege mit zwei Textstellen.",
+				"model": "Konflikt: Ronja und Malik wollen beide Klassensprecher werden, obwohl Malik Ronja seine Unterstützung versprochen hatte („Du hast mir versprochen, dass du mich unterstützt.“). Konstellation: Ronja und Malik sind Gegenspieler, Herr Lenz hat Malik zur Kandidatur bewegt („bevor Herr Lenz mich gefragt hat“), und Elif versucht zu vermitteln.",
+				"criteria": ["Konflikt über Ziele", "Rollen der Figuren", "Zwei Textstellen"]
+			},
+			"2": {
+				"prompt": "Beschreibe zwei verschiedene Sprechweisen für Ronjas letzten Satz „Dann tu es auch nicht.“ und erkläre, wie jede die Beziehung der beiden verändert.",
+				"model": "Schneidend und laut gesprochen wird der Satz zum Ultimatum: Ronja bricht mit Malik, die Freundschaft steht auf dem Spiel. Leise und traurig gesprochen klingt er wie eine Bitte: Ronja gibt Malik eine letzte Chance, und eine Versöhnung bleibt möglich. Die Regieanweisung „dreht sich um“ passt zu beiden Fassungen und verlangt eine Pause vor dem Satz.",
+				"criteria": ["Zwei Sprechweisen", "Wirkung auf die Beziehung", "Bezug zur Regieanweisung"]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Figurenkonstellation in „Die Wahl“",
+			"constellation": {
+				"figures": ["Ronja", "Malik", "Herr Lenz", "Elif"],
+				"relations": [
+					{ "from": 0, "to": 1, "label": "Konflikt um das Amt" },
+					{ "from": 2, "to": 1, "label": "hat ihn gefragt" },
+					{ "from": 3, "to": 0, "label": "vermittelt" }
+				]
+			},
+			"steps": [
+				{
+					"label": "Konflikt",
+					"text": "Ronja gegen Malik",
+					"detail": "Beide wollen dasselbe Amt; Maliks gebrochenes Versprechen verschärft den Konflikt.",
+					"blocks": [
+						{ "text": "„Du hast mir versprochen …“", "label": "Ronja", "tone": "subject" },
+						{ "text": "„Das war, bevor …“", "label": "Malik", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Einfluss",
+					"text": "Herr Lenz",
+					"detail": "Der Lehrer ist nicht auf der Bühne, beeinflusst aber Maliks Entscheidung.",
+					"blocks": [
+						{ "text": "Herr Lenz fragt Malik.", "label": "Einfluss von außen", "tone": "subject" },
+						{ "text": "Malik kandidiert.", "label": "Folge", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Vermittlung",
+					"text": "Elif",
+					"detail": "Elif tritt zwischen beide und schlägt ein Verfahren vor. Die Regieanweisung zeigt ihre Rolle im Raum.",
+					"blocks": [
+						{ "text": "„tritt zwischen beide“", "label": "Regieanweisung", "tone": "subject" },
+						{ "text": "erst Ideen sammeln", "label": "Vorschlag", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Szene 3 im Klassenzimmer", "label": "Drama", "tone": "subject" }]
+			}
+		},
+		"extension": "Spielt die Szene mit zwei unterschiedlichen Sprechweisen und vergleicht, wie das Publikum die Beziehung der Figuren deutet."
+	},
+	{
+		"id": "d9-lyrik-zusammenwirken",
+		"stage": "lesen",
+		"title": "Sprachliche und formale Mittel im Gedicht zusammen deuten",
+		"skill": "Zeige, wie Reim, Kehrreim, Klang und Bildsprache zusammen eine Wirkung erzeugen.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"In einem Gedicht wirken sprachliche Mittel wie Bilder, Vergleiche und Wortwahl mit formalen Mitteln wie Reim, Metrum, Strophenbau und Kehrreim zusammen. Untersuche deshalb nicht nur, welches Mittel vorkommt, sondern was es zusammen mit anderen bewirkt. Eine vollständige Beschreibung hat drei Schritte: Mittel benennen, Textstelle zitieren, Wirkung erklären.",
+			"In Heines „Die schlesischen Weber“ beendet der Kehrreim „Wir weben, wir weben!“ jede Strophe; er klingt wie das gleichmäßige Geräusch des Webstuhls. Zugleich weben die Weber Deutschlands „Leichentuch“, ein Bild für den Untergang des alten Staates. Form und Bild arbeiten zusammen: Die immer gleiche Arbeit wird zur unaufhaltsamen Drohung."
+		],
+		"material": "Im düstern Auge keine Thräne,\nSie sitzen am Webstuhl und fletschen die Zähne:\nDeutschland, wir weben Dein Leichentuch,\nWir weben hinein den dreifachen Fluch –\nWir weben, wir weben!\n\n…\n\nDas Schiffchen fliegt, der Webstuhl kracht,\nWir weben emsig Tag und Nacht –\nAltdeutschland, wir weben Dein Leichentuch,\nWir weben hinein den dreifachen Fluch,\nWir weben, wir weben!\n\nHeinrich Heine, Die schlesischen Weber, erste und letzte Strophe, Fassung von 1847 in der Schreibweise des Drucks. Das „Schiffchen“ ist das Weberschiffchen, das den Faden durch den Webstuhl trägt.",
+		"materialLabel": "Gedichtauszug",
+		"sourceIds": ["lehrplan", "heine"],
+		"takeaway": "Benenne das Mittel, zitiere die Stelle und erkläre die Wirkung. Zeige dann, wie formale und sprachliche Mittel gemeinsam die Aussage tragen.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Textstelle zitieren, nacherzählen, bewerten",
+			"explanation": "Erst mit der erklärten Wirkung wird aus einer Aufzählung von Mitteln eine Deutung."
+		},
+		"cases": [
+			{
+				"prompt": "Wie wirken Klang und Kehrreim in „Das Schiffchen fliegt, der Webstuhl kracht“ zusammen?",
+				"options": [
+					"Das harte „kracht“ und der wiederkehrende Kehrreim machen die pausenlose Arbeit hörbar.",
+					"Der Vers beschreibt eine fröhliche Bootsfahrt.",
+					"Der Kehrreim fehlt, damit das Gedicht ruhig endet."
+				],
+				"answer": "Das harte „kracht“ und der wiederkehrende Kehrreim machen die pausenlose Arbeit hörbar.",
+				"feedback": "Das Schiffchen ist ein Teil des Webstuhls. Klangwörter und Kehrreim erzeugen den Takt der Arbeit."
+			},
+			{
+				"prompt": "Was ist mit „Dein Leichentuch“ gemeint?",
+				"options": [
+					"Ein Bild für den Untergang des alten Deutschlands, den die Weber ankündigen",
+					"Ein Tuch, das die Weber verkaufen wollen",
+					"Ein Vergleich für die Kälte im Winter"
+				],
+				"answer": "Ein Bild für den Untergang des alten Deutschlands, den die Weber ankündigen",
+				"feedback": "Ein Leichentuch bedeckt einen Toten. Die Weber weben es für „Altdeutschland“."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe zwei Gestaltungsmittel der ersten Strophe jeweils in drei Schritten: Mittel, Textstelle, Wirkung.",
+				"model": "Bild: „Deutschland, wir weben Dein Leichentuch“ – die Weber kündigen den Untergang des Staates an; ihre Arbeit wird zur Drohung. Kehrreim: „Wir weben, wir weben!“ – die Wiederholung klingt wie das gleichmäßige Geräusch des Webstuhls und lässt die Arbeit endlos erscheinen.",
+				"criteria": ["Zwei Mittel benannt", "Je eine Textstelle", "Je eine Wirkung"]
+			},
+			"2": {
+				"prompt": "Erkläre an der letzten Strophe, wie ein formales und ein sprachliches Mittel zusammenwirken und die Aussage des Gedichts stützen.",
+				"model": "Formal: Der Paarreim „kracht“ – „Nacht“ und der Kehrreim schaffen einen gleichmäßigen Takt. Sprachlich: Die Verben „fliegt“ und „kracht“ lassen das Weben laut und schnell klingen, und „Tag und Nacht“ zeigt, dass die Arbeit nie aufhört. Zusammen machen sie hörbar, dass die Weber pausenlos arbeiten und dabei unaufhaltsam den Fluch in das Leichentuch weben.",
+				"criteria": ["Formales Mittel benannt", "Sprachliches Mittel benannt", "Zusammenwirken erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Mittel einzeln und zusammen",
+			"steps": [
+				{
+					"label": "Formal",
+					"text": "Reim und Kehrreim",
+					"detail": "Paarreim und Kehrreim erzeugen einen gleichmäßigen Takt wie ein Webstuhl.",
+					"blocks": [
+						{ "text": "kracht – Nacht", "label": "Paarreim", "tone": "subject" },
+						{ "text": "Wir weben, wir weben!", "label": "Kehrreim", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Sprachlich",
+					"text": "Bild und Klang",
+					"detail": "„Leichentuch“ macht die Arbeit zum Bild für den Untergang des Staates.",
+					"blocks": [
+						{ "text": "Dein Leichentuch", "label": "Bild", "tone": "subject" },
+						{ "text": "fliegt, kracht", "label": "Klangwörter", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Zusammen",
+					"text": "Wirkung",
+					"detail": "Der Takt der Arbeit und das Bild des Leichentuchs ergeben eine unaufhaltsame Drohung.",
+					"blocks": [
+						{ "text": "Takt und Leichentuch", "label": "Zusammenwirken", "tone": "subject" },
+						{ "text": "unaufhaltsame Drohung", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Die schlesischen Weber", "label": "Gedicht", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersuche ein Gedicht aus deinem Lesebuch auf dieselbe Weise und stelle das Zusammenwirken von Form und Bild in zwei Sätzen vor."
+	},
+	{
+		"id": "d9-buchbewertung",
+		"stage": "lesen",
+		"title": "Buchbewertungen prüfen und eigene Urteile begründen",
+		"skill": "Vergleiche Bewertungen in Medien und begründe ein eigenes literarisches Werturteil mit Kriterien.",
+		"bindings": ["2.2"],
+		"paragraphs": [
+			"Bücher werden in Rezensionen, auf Buchhandelsportalen, in Videos und in kurzen Clips bewertet. Prüfe, worauf sich ein Urteil stützt: auf ein Kriterium wie Spannung, Sprache, Figurenzeichnung oder Thema, oder nur auf Begeisterung? Achte auch darauf, wer bewertet und ob Werbung dahintersteht.",
+			"Ein begründetes Werturteil nennt ein Kriterium, belegt es am Text und erklärt die Wirkung: „Die Sätze sind kurz und gehetzt; so wird die Unruhe der Hauptfigur spürbar.“ Der ästhetische Reiz eines Textes kann auch darin liegen, dass er Fragen offenlässt oder ungewöhnlich gebaut ist. Ein Urteil darf persönlich sein, muss aber nachvollziehbar bleiben."
+		],
+		"material": "Drei Bewertungen zu einem Jugendroman:\nA · Kurzvideo: „Absolut krass, das beste Buch ever, müsst ihr lesen!!!“ Unter dem Video steht: „Anzeige – vom Verlag zur Verfügung gestellt“.\nB · Kundenbewertung mit zwei Sternen: „Langweilig, ich habe nach zehn Seiten aufgehört.“\nC · Rezension in einer Jugendzeitschrift: „Der Roman erzählt in kurzen, gehetzten Sätzen. So spürt man die Unruhe der Hauptfigur. Das offene Ende lässt manche ratlos, regt aber zum Nachdenken an.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Ein nachvollziehbares Werturteil nennt Kriterium, Beleg und Wirkung. Prüfe bei Bewertungen in Medien, wer urteilt und ob Werbung dahintersteht.",
+		"lehrplan": "D9 · 2.2",
+		"check": {
+			"wrong": "Die Zahl der Sterne in einem Portal",
+			"explanation": "Ein Kriterium mit Beleg lässt sich überprüfen; Begeisterung oder Sterne allein nicht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Bewertung begründet ihr Urteil mit einem Kriterium und einem Beleg?",
+				"options": [
+					"C, weil sie die kurzen Sätze nennt und ihre Wirkung erklärt",
+					"A, weil sie besonders begeistert ist",
+					"B, weil sie ehrlich ist"
+				],
+				"answer": "C, weil sie die kurzen Sätze nennt und ihre Wirkung erklärt",
+				"feedback": "C nennt das Kriterium Sprache, belegt es und erklärt die Wirkung. A und B bleiben beim Gefühl."
+			},
+			{
+				"prompt": "Was folgt aus dem Hinweis „Anzeige – vom Verlag zur Verfügung gestellt“?",
+				"options": [
+					"Das Video ist Werbung; die Begeisterung kann von Verkaufsinteressen beeinflusst sein.",
+					"Das Buch ist deshalb schlecht.",
+					"Das Video ist besonders zuverlässig."
+				],
+				"answer": "Das Video ist Werbung; die Begeisterung kann von Verkaufsinteressen beeinflusst sein.",
+				"feedback": "Eine Anzeige ist nicht automatisch falsch, aber sie ist kein unabhängiges Urteil."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere zu einem Buch, das du gelesen hast, ein begründetes Werturteil mit Kriterium, Beleg und Wirkung.",
+				"model": "Kriterium: Sprache. Beleg: Der Roman erzählt die Flucht der Hauptfigur in sehr kurzen Sätzen, etwa „Ich lief. Niemand folgte. Trotzdem.“ Wirkung: Die kurzen Sätze machen das Tempo und die Angst spürbar; ich habe beim Lesen selbst schneller gelesen. Deshalb halte ich die Sprache für gelungen.",
+				"criteria": ["Kriterium genannt", "Beleg aus dem Text", "Wirkung erklärt"]
+			},
+			"2": {
+				"prompt": "Vergleiche die Bewertungen A und C: Welche ist aussagekräftiger? Begründe mit zwei Merkmalen und beziehe den Hinweis unter dem Video ein.",
+				"model": "Bewertung C ist aussagekräftiger. Erstens nennt sie Kriterien, nämlich die kurzen Sätze und das offene Ende, und erklärt deren Wirkung. Zweitens wägt sie ab, weil sie auch sagt, dass das Ende manche ratlos lässt. Bewertung A drückt nur Begeisterung aus und ist laut Hinweis eine Anzeige des Verlags; ihr Urteil kann also von Werbeinteressen beeinflusst sein.",
+				"criteria": ["Begründete Entscheidung", "Zwei Merkmale", "Werbehinweis einbezogen"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Bewertungen im Vergleich",
+			"steps": [
+				{
+					"label": "Begeisterung",
+					"text": "Kurzvideo A",
+					"detail": "Nur Ausrufe, kein Kriterium; der Hinweis zeigt eine Anzeige.",
+					"blocks": [
+						{ "text": "„das beste Buch ever!!!“", "label": "Urteil", "tone": "subject" },
+						{ "text": "Anzeige des Verlags", "label": "Hintergrund", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Abbruch",
+					"text": "Bewertung B",
+					"detail": "Ehrlich, aber ohne Kriterium: Nach zehn Seiten lässt sich ein Roman kaum beurteilen.",
+					"blocks": [
+						{ "text": "„Langweilig“", "label": "Urteil", "tone": "subject" },
+						{ "text": "nach zehn Seiten", "label": "Grundlage", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Kriterium",
+					"text": "Rezension C",
+					"detail": "Kriterium Sprache mit Beleg und Wirkung; das offene Ende wird abgewogen.",
+					"blocks": [
+						{ "text": "kurze, gehetzte Sätze", "label": "Kriterium mit Beleg", "tone": "subject" },
+						{ "text": "spürbare Unruhe", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Drei Urteile über einen Roman", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibt in der Klasse kurze Rezensionen zu eurer Ganzschrift und vergleicht sie mit Bewertungen auf Portalen oder in Videos."
+	},
+	{
+		"id": "d9-produktiv-gestalten",
+		"stage": "lesen",
+		"title": "Produktiv mit einem literarischen Text umgehen",
+		"skill": "Fülle eine Leerstelle erzählend so, dass sie zur Vorlage passt und dein Textverständnis zeigt.",
+		"bindings": ["2.2", "3.2"],
+		"paragraphs": [
+			"Produktive Aufgaben vertiefen dein Textverständnis: Du schreibst einen inneren Monolog, einen Brief einer Figur oder eine fehlende Szene, oder du spielst eine Szene im Rollenspiel. Entscheidend ist, dass deine Gestaltung zur Vorlage passt: Figuren behalten ihre Eigenschaften, Ort und Zeit stimmen, und die Sprache passt zur Figur.",
+			"Suche zuerst eine Leerstelle: Was erzählt der Text nicht, obwohl es wichtig ist? In „Der Brief“ erfährst du nicht, was die Mutter denkt, als sie den Umschlag liest. Erzähle diese Stelle mit Details, die sich aus dem Text ableiten lassen, etwa den Rechnungen. Prüfe am Ende: Widerspricht etwas der Vorlage?"
+		],
+		"material": "„Der Brief“ (eigener Text):\nBen hatte die Bewerbung für den Schüleraustausch seit Wochen im Rucksack. Seine Mutter wusste davon nichts; sie sprach beim Abendessen nur von den Rechnungen. An diesem Abend fiel der Umschlag aus dem Rucksack. Die Mutter hob ihn auf, las die Adresse und sah Ben lange an. „Warum hast du nichts gesagt?“ Ben zuckte mit den Schultern. Sie legte den Brief auf den Tisch, neben die Rechnungen.",
+		"materialLabel": "Kurzgeschichte",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Fülle eine Leerstelle mit Details, die sich aus dem Text ableiten lassen. Figuren, Ort, Zeit und Sprache müssen zur Vorlage passen.",
+		"lehrplan": "D9 · 2.2 / 3.2",
+		"check": {
+			"wrong": "Der Text wird möglichst lang",
+			"explanation": "Eine produktive Gestaltung zeigt Textverständnis, wenn sie die Vorlage fortführt, ohne ihr zu widersprechen."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz passt in einen inneren Monolog der Mutter?",
+				"options": [
+					"„Ein Austausch … und ich rechne jeden Abend, ob das Geld reicht. Warum hat er nichts gesagt?“",
+					"„Endlich kann ich in den Urlaub fahren!“",
+					"„Bestimmt nur ein Werbebrief, den werfe ich weg.“"
+				],
+				"answer": "„Ein Austausch … und ich rechne jeden Abend, ob das Geld reicht. Warum hat er nichts gesagt?“",
+				"feedback": "Der Satz greift die Rechnungen und ihre Frage aus dem Text auf. Die anderen widersprechen ihrem Verhalten."
+			},
+			{
+				"prompt": "Welche Ergänzung widerspricht der Vorlage?",
+				"options": [
+					"Die Mutter lacht laut und sagt, sie habe längst von der Bewerbung gewusst.",
+					"Die Mutter betrachtet lange die Adresse auf dem Umschlag.",
+					"Die Mutter schiebt die Rechnungen ein Stück zur Seite."
+				],
+				"answer": "Die Mutter lacht laut und sagt, sie habe längst von der Bewerbung gewusst.",
+				"feedback": "Im Text heißt es, die Mutter wusste nichts davon. Diese Ergänzung passt nicht zur Vorlage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen inneren Monolog der Mutter in fünf bis sechs Sätzen für den Moment, in dem sie die Adresse liest.",
+				"model": "Ein Austauschprogramm. Er will weg, für ein halbes Jahr? Und ich habe jeden Abend nur von Rechnungen geredet. Kein Wunder, dass er nichts sagt. Wie sollen wir das bezahlen? Aber er hat sich das alles allein überlegt, er traut sich etwas zu.",
+				"criteria": ["Ich-Form und Präsens", "Bezug auf die Rechnungen", "Passt zur Vorlage"]
+			},
+			"2": {
+				"prompt": "Erzähle die Szene am nächsten Morgen weiter: Ben findet den Brief auf dem Tisch. Schreibe acht bis zehn Sätze, die eine Spur aus dem Schlussbild aufnehmen, und begründe in einem Satz, warum deine Fortsetzung zur Vorlage passt.",
+				"model": "Am nächsten Morgen lag der Umschlag noch auf dem Tisch, aber die Rechnungen waren weg. Daneben stand eine Tasse Kakao, die schon kalt wurde. Seine Mutter war schon zur Arbeit gegangen. Ben setzte sich langsam. Auf dem Umschlag klebte ein gelber Zettel: „Wir reden heute Abend. Mama.“ Er drehte den Zettel um, als stünde dort mehr. Draußen hupte der Bus. Ben steckte den Brief diesmal nicht in den Rucksack, sondern ließ ihn liegen. Begründung: Die Fortsetzung greift das Bild von Brief und Rechnungen auf und lässt die Entscheidung offen wie die Vorlage.",
+				"criteria": ["Spur aus dem Schlussbild", "Figuren bleiben stimmig", "Begründung zur Vorlage"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Eine Leerstelle füllen",
+			"steps": [
+				{
+					"label": "Leerstelle",
+					"text": "Was fehlt?",
+					"detail": "Der Text verrät nicht, was die Mutter beim Lesen denkt.",
+					"blocks": [
+						{ "text": "„sah Ben lange an“", "label": "Textstelle", "tone": "subject" },
+						{ "text": "Gedanken fehlen", "label": "Leerstelle", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Hinweise",
+					"text": "Was weiß ich?",
+					"detail": "Die Rechnungen und die Frage „Warum hast du nichts gesagt?“ geben Richtung und Ton vor.",
+					"blocks": [
+						{ "text": "Rechnungen", "label": "Hinweis", "tone": "subject" },
+						{ "text": "„Warum hast du nichts gesagt?“", "label": "Hinweis", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Gestaltung",
+					"text": "Innerer Monolog",
+					"detail": "Der Monolog verbindet die Sorge ums Geld mit Stolz auf den Sohn und bleibt nah an der Vorlage.",
+					"blocks": [
+						{ "text": "„Wie sollen wir das bezahlen?“", "label": "Sorge", "tone": "subject" },
+						{ "text": "„Er traut sich etwas zu.“", "label": "Stolz", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Der Brief“", "label": "Kurzgeschichte", "tone": "subject" }]
+			}
+		},
+		"extension": "Spielt das Gespräch am nächsten Abend im Rollenspiel. Die Zuschauenden prüfen, ob die Figuren zur Vorlage passen."
+	},
+	{
+		"id": "d9-kommentar-untersuchen",
+		"stage": "lesen",
+		"title": "Einen Kommentar untersuchen",
+		"skill": "Arbeite Kernaussage, Aufbau, Argumentationsweise, Adressatenbezug, Intention und sprachliche Gestaltung heraus.",
+		"bindings": ["2.3"],
+		"paragraphs": [
+			"Ein Kommentar ist ein meinungsbetonter journalistischer Text. Du untersuchst ihn in Schritten: Was ist die Kernaussage, also die Position des Verfassers? Wie ist der Text aufgebaut, etwa Anlass, Argument, Einräumung, Fazit? Wie wird argumentiert, mit Beobachtungen, Zahlen oder Wertungen? An wen richtet sich der Text, und was will er erreichen?",
+			"Achte auch auf die sprachliche Gestaltung: Wertende Wörter, rhetorische Fragen oder Appelle verraten die Haltung. Pragmatische Texte wie Kommentare erweitern dein Wissen über ein Thema und liefern Material für eigene Texte. Gib Kernstellen dabei genau mit Satz- oder Zeilenangabe wieder."
+		],
+		"material": "Kommentar in der Lokalzeitung: „Freie Fahrt für Räder“ (eigener Text)\nSatz 1: Seit Montag ist die Lindenstraße für Autos gesperrt, und schon klagen die ersten Händler.\nSatz 2: Doch wer am Samstag dort war, sah volle Cafés und Familien auf Rädern.\nSatz 3: Natürlich müssen Lieferwagen weiter halten dürfen – das lässt sich mit festen Lieferzeiten regeln.\nSatz 4: Wer jetzt zurück zum Stau will, hat die Zukunft der Stadt nicht verstanden.\nSatz 5: Geben wir der Straße einen Sommer lang eine Chance!",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Bestimme Kernaussage und Aufbau, dann Argumentationsweise, Adressaten und Intention. Belege die sprachliche Gestaltung mit genauen Stellen.",
+		"lehrplan": "D9 · 2.3",
+		"check": {
+			"wrong": "Die Überschrift des Artikels",
+			"explanation": "Die Kernaussage ist die Position, die der Kommentar vertritt. Anlass und Überschrift führen nur zu ihr hin."
+		},
+		"cases": [
+			{
+				"prompt": "Wie lautet die Kernaussage des Kommentars?",
+				"options": [
+					"Die Sperrung der Lindenstraße sollte mindestens einen Sommer lang bleiben.",
+					"Die Händler in der Lindenstraße klagen.",
+					"Lieferwagen brauchen feste Lieferzeiten."
+				],
+				"answer": "Die Sperrung der Lindenstraße sollte mindestens einen Sommer lang bleiben.",
+				"feedback": "Satz 5 bündelt die Position. Die Klage der Händler ist der Anlass, die Lieferzeiten sind ein Detail."
+			},
+			{
+				"prompt": "Wie ist Satz 4 argumentativ zu beurteilen?",
+				"options": [
+					"Er wertet die Gegner pauschal ab, statt ein Argument zu bringen.",
+					"Er belegt die Position mit einer Zahl.",
+					"Er räumt einen Einwand ein."
+				],
+				"answer": "Er wertet die Gegner pauschal ab, statt ein Argument zu bringen.",
+				"feedback": "„hat die Zukunft der Stadt nicht verstanden“ greift die Gegner an, ohne ihre Gründe zu prüfen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Nenne die Kernaussage und beschreibe den Aufbau des Kommentars mit Satzangaben.",
+				"model": "Kernaussage: Die Sperrung der Lindenstraße soll einen Sommer lang bleiben (Satz 5). Aufbau: Anlass und Gegenstimme der Händler (Satz 1), Beobachtung als Gegenargument (Satz 2), Einräumung mit Lösung für Lieferwagen (Satz 3), Abwertung der Gegner (Satz 4), Appell (Satz 5).",
+				"criteria": ["Kernaussage stimmt", "Aufbau vollständig", "Satzangaben"]
+			},
+			"2": {
+				"prompt": "Beurteile Argumentationsweise, Adressatenbezug und sprachliche Gestaltung des Kommentars in einem Absatz. Zitiere zwei Stellen.",
+				"model": "Der Kommentar richtet sich an die Leserschaft der Lokalzeitung und will sie für die Sperrung gewinnen. Er argumentiert mit einer anschaulichen Beobachtung („volle Cafés und Familien auf Rädern“) und räumt einen Einwand fair ein (Satz 3). Satz 4 wertet Gegner dagegen pauschal ab („hat die Zukunft der Stadt nicht verstanden“); das ist kein Argument und kann Händler verärgern. Der Appell „Geben wir der Straße … eine Chance!“ bezieht die Leser mit „wir“ ein.",
+				"criteria": ["Adressaten und Intention", "Zwei Zitate", "Wertung begründet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Bausteine eines Kommentars",
+			"steps": [
+				{
+					"label": "Anlass",
+					"text": "Satz 1",
+					"detail": "Die Sperrung und die Klage der Händler sind der Anlass des Kommentars.",
+					"blocks": [
+						{ "text": "Sperrung, Händler klagen", "label": "Anlass", "tone": "subject" },
+						{ "text": "Gegenstimme", "label": "Funktion", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Einräumung",
+					"text": "Satz 3",
+					"detail": "„Natürlich …“ gibt der Gegenseite teilweise recht und bietet sofort eine Lösung.",
+					"blocks": [
+						{ "text": "„Natürlich müssen Lieferwagen …“", "label": "Einräumung", "tone": "subject" },
+						{ "text": "feste Lieferzeiten", "label": "Lösung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Appell",
+					"text": "Satz 5",
+					"detail": "Der Schluss fordert mit „wir“ zum Handeln auf und bündelt die Position.",
+					"blocks": [
+						{ "text": "„Geben wir der Straße eine Chance!“", "label": "Appell", "tone": "subject" },
+						{ "text": "Leser einbeziehen", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Freie Fahrt für Räder“", "label": "Kommentar", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersuche einen aktuellen Kommentar aus einer Zeitung oder einem Nachrichtenportal nach denselben Schritten."
+	},
+	{
+		"id": "d9-argumentqualitaet",
+		"stage": "lesen",
+		"title": "Die Qualität von Argumenten beurteilen",
+		"skill": "Prüfe, wie Argumente gestützt sind, und beziehe Verfasser und Publikationsort in dein Urteil ein.",
+		"bindings": ["2.3"],
+		"paragraphs": [
+			"Ob ein Argument überzeugt, hängt von seiner Stützung ab. Ein Faktenargument beruft sich auf überprüfbare Tatsachen oder Zahlen. Ein Autoritätsargument stützt sich auf das Urteil anerkannter Fachleute oder Institutionen. Ein normatives Argument beruft sich auf allgemein anerkannte Werte wie Gerechtigkeit oder Gesundheit. Jede dieser Stützungen kann stark oder schwach sein.",
+			"Prüfe deshalb: Stimmen die Angaben, und woher stammen sie? Ist die Autorität für genau diese Frage zuständig und unabhängig? Wird ein Wert nur behauptet oder auf den Fall bezogen? Berücksichtige auch Verfasser und Publikationsort: Die Werbeseite eines Herstellers verfolgt andere Interessen als der Ratgeber einer Verbraucherzentrale. Auf dieser Grundlage entwickelst du deinen eigenen Standpunkt."
+		],
+		"material": "Zwei Texte zur Frage „Sollen Energydrinks an Schulen verkauft werden?“\nA · Werbeseite eines Getränkeherstellers: „Ein Fitnesstrainer empfiehlt: Unser Drink macht dich wach für jede Prüfung! Millionen Jugendliche können nicht irren.“\nB · Ratgeber einer Verbraucherzentrale: „Eine Dose kann so viel Koffein enthalten wie eine Tasse Kaffee. Kinderärztinnen und Kinderärzte raten Kindern und Jugendlichen von Energydrinks ab. Schulen sollen die Gesundheit ihrer Schülerinnen und Schüler schützen.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Bestimme, ob ein Argument mit Fakten, Autoritäten oder Werten gestützt ist, und prüfe die Stützung. Verfasser und Publikationsort gehören zum Urteil.",
+		"lehrplan": "D9 · 2.3",
+		"check": {
+			"wrong": "Faktenargument",
+			"explanation": "Ein Autoritätsargument beruft sich auf anerkannte Fachleute oder Institutionen. Es überzeugt nur, wenn diese für die Frage zuständig sind."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Argumenttyp ist „Eine Dose kann so viel Koffein enthalten wie eine Tasse Kaffee.“?",
+				"options": ["Faktenargument", "Autoritätsargument", "Normatives Argument"],
+				"answer": "Faktenargument",
+				"feedback": "Der Satz macht eine überprüfbare Angabe über den Koffeingehalt."
+			},
+			{
+				"prompt": "Warum ist die Empfehlung des Fitnesstrainers ein schwaches Autoritätsargument?",
+				"options": [
+					"Er ist für die Gesundheit von Jugendlichen nicht zuständig und wirbt für den Hersteller.",
+					"Fitnesstrainer dürfen keine Meinung äußern.",
+					"Es fehlt eine rhetorische Frage."
+				],
+				"answer": "Er ist für die Gesundheit von Jugendlichen nicht zuständig und wirbt für den Hersteller.",
+				"feedback": "Eine Autorität überzeugt nur, wenn sie für die Frage zuständig und unabhängig ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in Text B für jeden der drei Sätze den Argumenttyp und begründe kurz.",
+				"model": "Satz 1 ist ein Faktenargument, weil er eine überprüfbare Angabe zum Koffein macht. Satz 2 ist ein Autoritätsargument, weil er sich auf Kinderärztinnen und Kinderärzte beruft. Satz 3 ist ein normatives Argument, weil er sich auf den Wert des Gesundheitsschutzes stützt.",
+				"criteria": ["Faktenargument erkannt", "Autoritätsargument erkannt", "Normatives Argument erkannt"]
+			},
+			"2": {
+				"prompt": "Beurteile die argumentative Qualität von Text A und B im Vergleich. Beziehe Verfasser und Publikationsort ein und entwickle einen eigenen Standpunkt.",
+				"model": "Text A stammt vom Hersteller und will verkaufen. Sein Autoritätsargument ist schwach, weil ein Fitnesstrainer für die Gesundheit Jugendlicher nicht zuständig ist, und „Millionen Jugendliche können nicht irren“ beruft sich nur auf die Masse. Text B kommt von einer Verbraucherzentrale ohne Verkaufsinteresse und stützt sich auf eine überprüfbare Angabe, auf zuständige Fachleute und auf einen anerkannten Wert. Deshalb überzeugt B mehr. Ich halte einen Verkauf an Schulen für falsch, weil Schulen die Gesundheit schützen sollen.",
+				"criteria": ["Verfasser und Ort einbezogen", "Stützung beider Texte beurteilt", "Eigener Standpunkt begründet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Arten, ein Argument zu stützen",
+			"steps": [
+				{
+					"label": "Fakten",
+					"text": "überprüfbare Angabe",
+					"detail": "Eine Zahl oder Tatsache lässt sich nachprüfen, wenn die Quelle genannt ist.",
+					"blocks": [
+						{ "text": "Koffein wie eine Tasse Kaffee", "label": "Faktenargument", "tone": "subject" },
+						{ "text": "Quelle prüfen", "label": "Prüffrage", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Autorität",
+					"text": "Fachleute",
+					"detail": "Stark ist das Argument nur, wenn die Fachleute zuständig und unabhängig sind.",
+					"blocks": [
+						{ "text": "Kinderärztinnen und Kinderärzte", "label": "Autoritätsargument", "tone": "subject" },
+						{ "text": "zuständig und unabhängig?", "label": "Prüffrage", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Norm",
+					"text": "anerkannter Wert",
+					"detail": "Der Wert muss auf den Fall bezogen werden: Schulen sollen die Gesundheit schützen.",
+					"blocks": [
+						{ "text": "Gesundheit schützen", "label": "Normatives Argument", "tone": "subject" },
+						{ "text": "auf den Fall bezogen?", "label": "Prüffrage", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Energydrinks an Schulen?", "label": "Streitfrage", "tone": "subject" }]
+			}
+		},
+		"extension": "Vergleiche zu einer aktuellen Streitfrage zwei Texte von unterschiedlichen Verfassern und Publikationsorten und beurteile ihre Argumente."
+	},
+	{
+		"id": "d9-webtexte-pruefen",
+		"stage": "lesen",
+		"title": "Webseiten untersuchen: Hypertext und Verlässlichkeit",
+		"skill": "Nutze die Hypertextstruktur gezielt und prüfe Urheber, Veröffentlichungsmedium und Absicht einer Seite.",
+		"bindings": ["2.3", "2.4"],
+		"paragraphs": [
+			"Webseiten sind Hypertexte: Links verbinden Seiten, Menüs und Unterseiten, sodass es keinen festen Leseweg gibt. Verschaffe dir zuerst über Menü und Überschriften einen Überblick und folge dann nur Links, die zu deiner Frage passen. Notiere, über welchen Weg du eine Information gefunden hast, damit du sie wiederfindest.",
+			"Bevor du Informationen übernimmst, prüfst du die Verlässlichkeit: Wer betreibt die Seite? Das steht im Impressum. Ist der Text datiert und belegt? Will die Seite informieren, verkaufen oder eine Meinung durchsetzen? Prüfe eine Behauptung auf einer zweiten, unabhängigen Seite. Überlege auch, wie du selbst Medien nutzt: Welche Seiten siehst du nur, weil eine Suchmaschine oder ein Algorithmus sie dir zuerst zeigt?"
+		],
+		"material": "Suchergebnis zur Frage „Wie viel Wasser braucht eine Jeans?“\nSeite A · Blog „Modefreunde“: kein Impressum, kein Datum, Überschrift „Jeans sind total umweltfreundlich!“, darunter der Link „Hier günstig kaufen“.\nSeite B · Themenseite einer Bundesbehörde für Umwelt: Impressum vorhanden, Stand März 2026, Menüweg Konsum › Kleidung › Baumwolle, Fußnoten mit Quellen.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Lies Hypertexte zielgerichtet und notiere den Weg. Prüfe Betreiber, Datum, Belege und Absicht und gleiche wichtige Angaben mit einer zweiten Quelle ab.",
+		"lehrplan": "D9 · 2.3 / 2.4",
+		"check": {
+			"wrong": "In den Cookie-Einstellungen",
+			"explanation": "Das Impressum nennt, wer für die Seite verantwortlich ist. Fehlt es, ist das ein Warnsignal."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Seite ist für ein Referat verlässlicher?",
+				"options": [
+					"Seite B, weil Betreiber, Datum und Quellen erkennbar sind",
+					"Seite A, weil die Überschrift klar ist",
+					"Beide gleich, weil beide im Internet stehen"
+				],
+				"answer": "Seite B, weil Betreiber, Datum und Quellen erkennbar sind",
+				"feedback": "Bei Seite B lässt sich nachprüfen, wer schreibt und worauf sich die Angaben stützen."
+			},
+			{
+				"prompt": "Was verrät der Link „Hier günstig kaufen“ auf Seite A?",
+				"options": [
+					"Die Seite will vor allem verkaufen.",
+					"Die Seite gehört zu einer Behörde.",
+					"Die Seite ist besonders aktuell."
+				],
+				"answer": "Die Seite will vor allem verkaufen.",
+				"feedback": "Ein Kauf-Link zeigt ein wirtschaftliches Interesse. Die lobende Überschrift ist deshalb mit Vorsicht zu lesen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Prüfe Seite A und B mit drei Fragen zur Verlässlichkeit und notiere jeweils das Ergebnis.",
+				"model": "Wer betreibt die Seite? A: unbekannt, kein Impressum; B: eine Bundesbehörde, Impressum vorhanden. Ist der Text datiert und belegt? A: weder Datum noch Quellen; B: Stand März 2026, Fußnoten mit Quellen. Welche Absicht hat die Seite? A: verkaufen, das zeigt der Kauf-Link; B: informieren.",
+				"criteria": ["Drei Prüffragen", "Ergebnis für beide Seiten", "Absicht erkannt"]
+			},
+			"2": {
+				"prompt": "Beschreibe, wie du auf Seite B über das Menü zu deiner Antwort gelangst, wie du die Angabe gegenprüfst und was du über deine eigene Suche lernst.",
+				"model": "Ich folge dem Menüweg Konsum › Kleidung › Baumwolle, weil Jeans meist aus Baumwolle bestehen, und notiere diesen Weg. Die Wasserangabe prüfe ich auf einer zweiten, unabhängigen Seite, etwa einer Umweltorganisation, und vergleiche Datum und Quelle. Seite A stand in meiner Trefferliste weiter oben; ich darf mich also nicht auf die Reihenfolge der Suchtreffer verlassen.",
+				"criteria": ["Weg im Hypertext", "Gegenprüfung", "Eigene Mediennutzung reflektiert"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Prüfschritte für eine Webseite",
+			"steps": [
+				{
+					"label": "Betreiber",
+					"text": "Impressum",
+					"detail": "Seite A hat kein Impressum, Seite B nennt eine Behörde als Betreiberin.",
+					"blocks": [
+						{ "text": "A: kein Impressum", "label": "Seite A", "tone": "subject" },
+						{ "text": "B: Bundesbehörde", "label": "Seite B", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Belege",
+					"text": "Datum und Quellen",
+					"detail": "Nur Seite B ist datiert und nennt Quellen in Fußnoten.",
+					"blocks": [
+						{ "text": "A: ohne Datum", "label": "Seite A", "tone": "subject" },
+						{ "text": "B: Stand März 2026, Fußnoten", "label": "Seite B", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Absicht",
+					"text": "informieren oder verkaufen",
+					"detail": "Der Kauf-Link verrät die Absicht von Seite A; Seite B will informieren.",
+					"blocks": [
+						{ "text": "A: „Hier günstig kaufen“", "label": "Seite A", "tone": "subject" },
+						{ "text": "B: Themenseite", "label": "Seite B", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Wie viel Wasser braucht eine Jeans?", "label": "Suchfrage", "tone": "subject" }]
+			}
+		},
+		"extension": "Prüfe für dein nächstes Referat jede Webseite mit diesen drei Fragen und notiere Menüweg und Abrufdatum. Vergleicht in der Klasse, welche Seiten euch eure Suchmaschine zuerst zeigt."
+	},
+	{
+		"id": "d9-verfilmung-deutet",
+		"stage": "lesen",
+		"title": "Wie Film und Hörspiel eine Vorlage deuten",
+		"skill": "Analysiere Einstellungsgröße, Ton und Pausen und erkläre, wie sie eine Textvorlage auslegen.",
+		"bindings": ["2.4"],
+		"paragraphs": [
+			"Eine Verfilmung oder ein Hörspiel überträgt einen Text in Bild und Ton. Dabei muss das neue Medium entscheiden, was der Text offenlässt: Wie sieht die Figur aus? Wie klingt ihre Stimme? Liegt Musik unter der Szene oder nur ein Geräusch? Jede dieser Entscheidungen ist eine Deutung der Vorlage.",
+			"Achte auf die Einstellungsgröße: Die Totale zeigt den ganzen Raum und kann Abstand zwischen Figuren sichtbar machen, die Großaufnahme zeigt ein Gesicht und macht Gefühle erkennbar, das Detail lenkt den Blick auf einen Gegenstand. Im Hörspiel übernehmen Geräusche, Pausen und Sprechweise diese Aufgabe. Vergleiche immer mit dem Text: Was betont die Umsetzung, was lässt sie weg?"
+		],
+		"material": "Vorlage aus „Der Brief“: „Die Mutter hob ihn auf, las die Adresse und sah Ben lange an. ‚Warum hast du nichts gesagt?‘ Ben zuckte mit den Schultern. Sie legte den Brief auf den Tisch, neben die Rechnungen.“\nDrehbuchnotiz einer Schulfilm-AG: Einstellung 1, Totale: Küche, Mutter und Ben an entgegengesetzten Enden des Tisches. Einstellung 2, Großaufnahme: das Gesicht der Mutter beim Lesen. Einstellung 3, Detail: der Brief neben den Rechnungen. Keine Musik, nur das Ticken einer Uhr.",
+		"materialLabel": "Textvorlage und Drehbuchnotiz",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Jede Umsetzung entscheidet, was der Text offenlässt, und deutet ihn damit. Erkläre die Wirkung von Einstellung, Ton und Pause im Vergleich mit der Vorlage.",
+		"lehrplan": "D9 · 2.4",
+		"check": {
+			"wrong": "Sie beschleunigt die Handlung",
+			"explanation": "Die Großaufnahme zeigt ein Gesicht bildfüllend. So werden Gefühle sichtbar, die der Text nur andeutet."
+		},
+		"cases": [
+			{
+				"prompt": "Was betont die Totale mit Mutter und Ben an entgegengesetzten Tischenden?",
+				"options": ["Den Abstand zwischen beiden", "Die Einrichtung der Küche", "Die Uhrzeit"],
+				"answer": "Den Abstand zwischen beiden",
+				"feedback": "Die weite Einstellung macht sichtbar, was im Text im Schweigen liegt: die Distanz zwischen Mutter und Sohn."
+			},
+			{
+				"prompt": "Wie deutet das Ticken der Uhr statt Musik die Szene?",
+				"options": [
+					"Es macht die angespannte Stille hörbar und lässt die Zeit vergehen.",
+					"Es zeigt, dass die Familie pünktlich ist.",
+					"Es ersetzt den Dialog vollständig."
+				],
+				"answer": "Es macht die angespannte Stille hörbar und lässt die Zeit vergehen.",
+				"feedback": "Ohne Musik lenkt nichts ab; das Ticken betont, wie lange die Mutter Ben ansieht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre für jede der drei Einstellungen, was sie an der Textstelle betont.",
+				"model": "Die Totale betont den Abstand zwischen Mutter und Sohn, der im Text nur im Schweigen liegt. Die Großaufnahme macht sichtbar, was die Mutter beim Lesen fühlt; der Text sagt nur, dass sie Ben „lange“ ansieht. Das Detail von Brief und Rechnungen hebt das Schlussbild hervor und verbindet Wunsch und Geldsorge.",
+				"criteria": ["Drei Einstellungen erklärt", "Bezug zur Textstelle", "Deutung der Szene"]
+			},
+			"2": {
+				"prompt": "Entwirf eine Hörspielfassung der Szene: Nenne zwei Geräusche, eine Sprechweise für die Frage der Mutter und eine Pause. Erkläre, welche Deutung deine Fassung wählt.",
+				"model": "Geräusche: das Rascheln des Umschlags und das Ticken der Uhr. Sprechweise: Die Mutter fragt leise und enttäuscht, nicht wütend. Pause: Nach der Frage bleiben drei Sekunden Stille, bevor Papier auf den Tisch gelegt wird. Deutung: Meine Fassung zeigt die Mutter verletzt, aber nachdenklich; sie nimmt Bens Wunsch ernst.",
+				"criteria": ["Zwei Geräusche", "Sprechweise und Pause", "Deutung benannt"]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Drei Einstellungen zu einer Szene",
+			"frames": [
+				{ "label": "Küche mit großem Abstand", "shot": "totale", "figures": 2 },
+				{ "label": "Gesicht der Mutter", "shot": "gross" },
+				{ "label": "Brief neben Rechnungen", "shot": "detail", "motif": "brief" }
+			],
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "Abstand zeigen",
+					"detail": "Die weite Einstellung zeigt beide getrennt am Tisch: Die Distanz wird sichtbar.",
+					"blocks": [
+						{ "text": "entgegengesetzte Tischenden", "label": "Bild", "tone": "subject" },
+						{ "text": "Distanz", "label": "Deutung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Großaufnahme",
+					"text": "Gefühl zeigen",
+					"detail": "Das Gesicht der Mutter füllt das Bild; ihr Blick wird zur Frage.",
+					"blocks": [
+						{ "text": "Gesicht beim Lesen", "label": "Bild", "tone": "subject" },
+						{ "text": "Enttäuschung und Sorge", "label": "Deutung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Detail",
+					"text": "Gegenstand betonen",
+					"detail": "Brief neben Rechnungen: Das Detail macht das Schlussbild zum Kern der Szene.",
+					"blocks": [
+						{ "text": "Brief und Rechnungen", "label": "Bild", "tone": "subject" },
+						{ "text": "Wunsch gegen Geldsorge", "label": "Deutung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ticken einer Uhr", "label": "Ton", "tone": "subject" }]
+			}
+		},
+		"extension": "Dreht die Szene mit einem Tablet in drei Einstellungen oder nehmt eine Hörspielfassung auf und vergleicht die Wirkung in der Klasse."
+	}
+]
