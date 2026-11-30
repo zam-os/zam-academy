@@ -1,0 +1,2 @@
+# Preserve byte-exact legacy snapshots on every platform.
+tests/fixtures/*.json -text
