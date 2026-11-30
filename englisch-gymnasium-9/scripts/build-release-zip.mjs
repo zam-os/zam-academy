@@ -88,17 +88,8 @@ Using this offline app does not change a personal ZAM library.
 `;
 writeFileSync(join(bundleDir, "README-START.txt"), readmeTxt, "utf8");
 
-try {
-	execFileSync("zip", ["-r", "-q", zipFilePath, bundleDirName], {
-		cwd: releaseRoot,
-	});
-} catch (error) {
-	// Windows without Info-ZIP: the built-in bsdtar writes the same archive.
-	if (error?.code !== "ENOENT" || process.platform !== "win32") throw error;
-	const tar = join(process.env.SystemRoot ?? "C:\\Windows", "System32", "tar.exe");
-	execFileSync(tar, ["-a", "-c", "-f", zipFilePath, bundleDirName], {
-		cwd: releaseRoot,
-	});
-}
+execFileSync("zip", ["-r", "-q", zipFilePath, bundleDirName], {
+	cwd: releaseRoot,
+});
 
 console.log(`Created release package: ${zipFilePath}`);
