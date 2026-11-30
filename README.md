@@ -73,6 +73,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geographie 10 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-10/`](geographie-gymnasium-10/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-10` |
 | Biologie 5 Gymnasium: Natur und Technik 5, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-5/`](biologie-gymnasium-5/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-5` |
 | Biologie 6 Gymnasium: Natur und Technik 6, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-6/`](biologie-gymnasium-6/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-6` |
+| Grade 8 Biology Gymnasium (Bavaria, all tracks) | [`biologie-gymnasium-8/`](biologie-gymnasium-8/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-8` |
 | Mathematik 11 Gymnasium (LehrplanPLUS Bayern) | [`mathematik-gymnasium-11/`](mathematik-gymnasium-11/) | https://academy.zam-os.org/mathematik-gymnasium-11/ | `zam-academy:mathematik-gymnasium-11` |
 | Mathematik 12 Gymnasium (LehrplanPLUS Bayern) | [`mathematik-gymnasium-12/`](mathematik-gymnasium-12/) | https://academy.zam-os.org/mathematik-gymnasium-12/ | `zam-academy:mathematik-gymnasium-12` |
 | Mathematik 6 Realschule (LehrplanPLUS Bayern, alle Wahlpflichtfächergruppen) | [`mathematik-realschule-6/`](mathematik-realschule-6/) | https://academy.zam-os.org/mathematik-realschule-6/ | `zam-academy:mathematik-realschule-6` |
@@ -287,6 +288,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
+# Grade 8 Biology Gymnasium: cd biologie-gymnasium-8 (dev server on :5313)
 # Geography 7 Gymnasium: cd geographie-gymnasium-7 (dev server on :5274)
 # Geography 10 Gymnasium: cd geographie-gymnasium-10 (dev server on :5302)
 # Geschichte 6 Gymnasium: cd geschichte-gymnasium-6 (dev server on :5259)
