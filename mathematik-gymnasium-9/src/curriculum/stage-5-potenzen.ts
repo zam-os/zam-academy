@@ -525,15 +525,15 @@ export const STAGE_5_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiele:</strong> 8<sup>2/3</sup> = (${rootHtml(3, 8)})² = 2² = 4.<br>16<sup>3/4</sup> = (${rootHtml(4, 16)})³ = 2³ = 8.<br>27<sup>−1/3</sup> = 1 : ${rootHtml(3, 27)} = 1/3.<br>${sqrtHtml("x³")} = x<sup>3/2</sup> für x ≥ 0.</div>
 <div class="merke"><strong>Merke:</strong> a<sup>m/n</sup> = ${rootHtml("n", "a<sup>m</sup>")}. Zum Rechnen ohne Taschenrechner erst die Wurzel ziehen, dann potenzieren.</div>`,
     formulas: [
-      { name: "Rationaler Exponent", html: `a<sup>m/n</sup> = ${rootHtml("n", "a<sup>m</sup>")}`, quantities: "a &gt; 0, n ≥ 2" },
-      { name: "Negativer Exponent", html: "a<sup>−m/n</sup> = 1 : a<sup>m/n</sup>", quantities: "a &gt; 0" },
+      { name: "Rationaler Exponent", html: `a<sup>m/n</sup> = ${rootHtml("n", "a<sup>m</sup>")}`, quantities: "a > 0, n ≥ 2" },
+      { name: "Negativer Exponent", html: "a<sup>−m/n</sup> = 1 : a<sup>m/n</sup>", quantities: "a > 0" },
     ],
     quiz: Q(
-      "Welchen Wert hat 8^(2/3)?",
+      "Welchen Wert hat 8²⁄³?",
       "4",
       "16/3 (etwa 5,33)",
       "2",
-      "8^(2/3) = (∛8)² = 2² = 4. Der Exponent wird nicht mit 8 multipliziert, und ∛8 = 2 ist erst der Zwischenschritt.",
+      "8²⁄³ = (∛8)² = 2² = 4. Der Exponent wird nicht mit 8 multipliziert, und ∛8 = 2 ist erst der Zwischenschritt.",
     ),
     lab: labRationalExponent,
     exercises: [exConvert, exValue],
@@ -551,15 +551,15 @@ export const STAGE_5_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiele:</strong> ${sqrtHtml("x")} · ${rootHtml(3, "x")} = x<sup>1/2</sup> · x<sup>1/3</sup> = x<sup>5/6</sup>.<br>${rootHtml(3, "x²")} : x<sup>1/6</sup> = x<sup>2/3 − 1/6</sup> = x<sup>1/2</sup> = ${sqrtHtml("x")}.<br>(a<sup>3/4</sup>)<sup>2/3</sup> = a<sup>1/2</sup>.</div>
 <div class="merke"><strong>Merke:</strong> Gleiche Basis: beim Multiplizieren Exponenten addieren, beim Dividieren subtrahieren, beim Potenzieren multiplizieren.</div>`,
     formulas: [
-      { name: "Multiplizieren", html: "a<sup>r</sup> · a<sup>s</sup> = a<sup>r + s</sup>", quantities: "a &gt; 0" },
-      { name: "Dividieren", html: "a<sup>r</sup> : a<sup>s</sup> = a<sup>r − s</sup>", quantities: "a &gt; 0" },
-      { name: "Potenzieren", html: "(a<sup>r</sup>)<sup>s</sup> = a<sup>r · s</sup>", quantities: "a &gt; 0" },
+      { name: "Multiplizieren", html: "a<sup>r</sup> · a<sup>s</sup> = a<sup>r + s</sup>", quantities: "a > 0" },
+      { name: "Dividieren", html: "a<sup>r</sup> : a<sup>s</sup> = a<sup>r − s</sup>", quantities: "a > 0" },
+      { name: "Potenzieren", html: "(a<sup>r</sup>)<sup>s</sup> = a<sup>r · s</sup>", quantities: "a > 0" },
     ],
     quiz: Q(
-      "Was ergibt x^(1/2) · x^(1/3) für x > 0?",
-      "x^(5/6)",
-      "x^(1/6)",
-      "x^(2/5)",
+      "Was ergibt x¹⁄² · x¹⁄³ für x > 0?",
+      "x⁵⁄⁶",
+      "x¹⁄⁶",
+      "x²⁄⁵",
       "Gleiche Basis: Exponenten addieren, 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Multipliziert ergäbe sich 1/6, und Zähler und Nenner getrennt zu addieren ist falsch.",
     ),
     lab: labPowerLaws,

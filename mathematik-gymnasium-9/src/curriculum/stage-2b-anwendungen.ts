@@ -654,7 +654,7 @@ export const STAGE_2B_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiel:</strong> h(x) = −0,1x² + x + 1,2 (in m).<br>Abwurfhöhe h(0) = 1,2 m.<br>Scheitel bei x = −1 : (2 · (−0,1)) = 5: h(5) = −2,5 + 5 + 1,2 = 3,7 m.<br>Weite: −0,1x² + x + 1,2 = 0 ⇔ x² − 10x − 12 = 0 ⇒ x = 5 ± ${R("37")}; sinnvoll ist nur x ≈ 11,08 m.</div>
 <div class="merke"><strong>Merke:</strong> Jedes Rechenergebnis im Sachzusammenhang prüfen: Passt die Größenordnung? Ergibt das Vorzeichen Sinn?</div>`,
     formulas: [
-      { name: "Wurfparabel", html: "h(x) = ax² + bx + h₀", quantities: "a &lt; 0, h₀ Abwurfhöhe" },
+      { name: "Wurfparabel", html: "h(x) = ax² + bx + h₀", quantities: "a < 0, h₀ Abwurfhöhe" },
     ],
     quiz: Q(
       "Eine Wurfbahn h(x) = −0,2x² + 2x + 1 hat die Nullstellen x ≈ −0,48 und x ≈ 10,48. Wie weit fliegt der Ball?",

@@ -23,6 +23,9 @@ import type {
   LabValues,
 } from "../src/model/types";
 import { GOAL_WITNESSES } from "./witnesses";
+
+/** An HTML tag or entity: wrong in text the app escapes, where it would show up literally. */
+const PLAIN_TEXT_MARKUP = /<[a-z/!]|&[a-z#0-9]+;/i;
 function labGrid(lab: LabDefinition): LabValues[] {
   const sliders = lab.params.filter((p) => p.type === "range").length;
   if (sliders <= 6) {
@@ -110,6 +113,10 @@ describe("Labore", () => {
             expect(value.length, `${lesson.id}.${readout.key}`).toBeGreaterThan(
               0,
             );
+            // Readout texts are escaped when shown, so markup would appear literally.
+            expect(value, `${lesson.id}.${readout.key}: markup`).not.toMatch(
+              PLAIN_TEXT_MARKUP,
+            );
           }
         }
         const svg = view.render(values, readouts);
@@ -123,6 +130,8 @@ describe("Labore", () => {
         expect(svg, `${lesson.id} draws Infinity`).not.toContain("Infinity");
         expect(svg, `${lesson.id} writes a doubled sign at ${JSON.stringify(values)}`).not.toMatch(/[−+] [−-]\d|[−-] \+/);
         expect(svg, `${lesson.id} writes an ASCII minus at ${JSON.stringify(values)}`).not.toMatch(/>[^<]*(^|[\s(=|:])-\d[^<]*</);
+        // text() escapes its content: an entity passed in would be drawn literally.
+        expect(svg, `${lesson.id} draws an escaped entity`).not.toMatch(/&amp;[a-z#0-9]+;|&lt;[a-z/]/i);
       }
     }
   });
@@ -313,7 +322,15 @@ describe("Aufgaben", () => {
               expect(toleranceOf(field), where).toBeLessThan(
                 Math.abs(field.answer) * 0.05 + 0.06,
               );
+              expect(field.unit, `${where}: markup in unit`).not.toMatch(
+                PLAIN_TEXT_MARKUP,
+              );
             } else {
+              for (const option of field.options) {
+                expect(option, `${where}: markup in an option`).not.toMatch(
+                  PLAIN_TEXT_MARKUP,
+                );
+              }
               expect(field.correctIndex, where).toBeGreaterThanOrEqual(0);
               expect(field.correctIndex, where).toBeLessThan(
                 field.options.length,

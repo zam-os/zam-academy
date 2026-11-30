@@ -204,7 +204,11 @@ function unit(from: Pt, to: Pt): Pt {
   return { x: (to.x - from.x) / len, y: (to.y - from.y) / len };
 }
 
-/** A label beside the middle of a segment, pushed outwards by `offset`. */
+/**
+ * A label beside the middle of a segment, pushed outwards by `offset`. Beside
+ * a slanted or upright side the text starts at that point and runs away from
+ * the line, so a long label never covers the side it names.
+ */
 export function sideLabel(
   a: Pt,
   b: Pt,
@@ -215,7 +219,11 @@ export function sideLabel(
   const mx = (a.x + b.x) / 2;
   const my = (a.y + b.y) / 2;
   const u = unit(a, b);
-  return text(mx - u.y * offset, my + u.x * offset + 4, content, cls, "middle");
+  const nx = -u.y;
+  const ny = u.x;
+  const anchor = nx > 0.3 ? "start" : nx < -0.3 ? "end" : "middle";
+  const gap = anchor === "middle" ? offset : offset * 0.6;
+  return text(mx + nx * gap, my + ny * gap + 4, content, cls, anchor);
 }
 
 /**

@@ -825,7 +825,7 @@ export const STAGE_7_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiele:</strong> sin α = −0,5: Der Taschenrechner liefert −30°, also 330°; der zweite Winkel ist 180° − (−30°) = 210°.<br>cos α = −0,5: Der Taschenrechner liefert 120°; der zweite Winkel ist 360° − 120° = 240°.<br>sin 150° = sin 30° = 0,5.</div>
 <div class="merke"><strong>Merke:</strong> P(cos α | sin α). Gleicher Sinus bei α und 180° − α, gleicher Kosinus bei α und 360° − α. Negative Taschenrechnerwinkel um 360° ergänzen.</div>`,
     formulas: [
-      { name: "Punkt am Einheitskreis", html: "P(cos α | sin α)", quantities: "0° ≤ α &lt; 360°" },
+      { name: "Punkt am Einheitskreis", html: "P(cos α | sin α)", quantities: "0° ≤ α < 360°" },
       { name: "Gleicher Sinus", html: "sin (180° − α) = sin α", quantities: "symmetrisch zur y-Achse" },
       { name: "Gleicher Kosinus", html: "cos (360° − α) = cos α", quantities: "symmetrisch zur x-Achse" },
     ],

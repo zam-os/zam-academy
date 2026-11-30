@@ -904,7 +904,7 @@ export const STAGE_1_DRAFTS: LessonDraft[] = [
 <div class="merke"><strong>Merke:</strong> Bei Produkten und Quotienten darfst du die Radikanden unter einer Wurzel zusammenfassen, bei Summen und Differenzen nicht.</div>`,
     formulas: [
       { name: "Produkt von Wurzeln", html: `${R("a")} · ${R("b")} = ${R("a · b")}`, quantities: "a, b ≥ 0" },
-      { name: "Quotient von Wurzeln", html: `${R("a")} : ${R("b")} = ${R("a : b")}`, quantities: "a ≥ 0, b &gt; 0" },
+      { name: "Quotient von Wurzeln", html: `${R("a")} : ${R("b")} = ${R("a : b")}`, quantities: "a ≥ 0, b > 0" },
     ],
     quiz: Q(
       "Was ergibt √8 · √2?",
@@ -979,7 +979,7 @@ export const STAGE_1_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiele:</strong> ${frac(6, R(3))} = ${frac(`6${R(3)}`, 3)} = 2${R(3)}; so zeigt es auch der Taschenrechner.<br>${frac(1, `${R(5)} − ${R(2)}`)} = ${frac(`${R(5)} + ${R(2)}`, "5 − 2")} = ${frac(`${R(5)} + ${R(2)}`, 3)}.</div>
 <div class="merke"><strong>Merke:</strong> Erweitern, nicht quadrieren: Wer Zähler und Nenner quadriert, ändert den Wert des Bruchs.</div>`,
     formulas: [
-      { name: "Einfache Wurzel im Nenner", html: `${frac("a", R("b"))} = ${frac(`a${R("b")}`, "b")}`, quantities: "b &gt; 0" },
+      { name: "Einfache Wurzel im Nenner", html: `${frac("a", R("b"))} = ${frac(`a${R("b")}`, "b")}`, quantities: "b > 0" },
       { name: "Differenz im Nenner", html: `${frac(1, `${R("p")} − ${R("q")}`)} = ${frac(`${R("p")} + ${R("q")}`, "p − q")}`, quantities: "p ≠ q, p, q ≥ 0" },
     ],
     quiz: Q(

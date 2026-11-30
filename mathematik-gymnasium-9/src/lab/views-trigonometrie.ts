@@ -278,7 +278,7 @@ const cosineLaw: LabView = {
     out += handle("C", C.x, C.y, "Ecke C", "lab-handle lab-handle-b");
     out += infoBox(20, 70, [
       [`α = ${fmt(v.alpha, 0)}°`, "lab-text-ok"],
-      [`Korrekturterm ${corr >= 0 ? "+" : "−"}${fmt(Math.abs(corr), 2)}`, corr > 1e-9 ? "lab-text-bad" : "lab-text"],
+      [`Korrekturterm ${corr === 0 ? "0" : `${corr > 0 ? "+" : "−"}${fmt(Math.abs(corr), 2)}`}`, corr > 1e-9 ? "lab-text-bad" : "lab-text"],
       [Math.abs(v.alpha - 90) < 1e-9 ? "Pythagoras: a² = b² + c²" : "", "lab-text-small"],
     ]);
     return out + "</svg>";

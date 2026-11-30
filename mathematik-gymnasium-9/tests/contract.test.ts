@@ -29,6 +29,9 @@ const ULID_RE = /^[0-9A-HJKMNP-TV-Z]{26}$/;
 const LATER_GRADES =
   /\b(bogenmaß|radiant|sinusfunktion|kosinusfunktion|logarithmus|exponentialfunktion|kugelvolumen|kugeloberfläche|kegel|pyramide|bedingte wahrscheinlichkeit|stochastisch unabhängig|pfadregel|ganzrationale|ableitung|höhensatz|kathetensatz|cavalieri)\b/i;
 
+/** An HTML tag or entity: wrong in a field the app escapes, where it would show up literally. */
+const PLAIN_TEXT_MARKUP = /<[a-z/!]|&[a-z#0-9]+;/i;
+
 type Seg = { type: string; text?: string; tex?: string; speech?: string };
 
 function plainTextOf(item: { question?: string; question_segments?: Seg[]; concept?: string; concept_segments?: Seg[] }) {
@@ -104,6 +107,31 @@ describe("Lehrplan und Lektionsvertrag M9", () => {
         ...(lesson.lab.actions ?? []).map((a) => a.label),
         ...lesson.lab.goals.map((g) => g.text),
       ];
+      // main.ts escapes these fields, so a tag or an entity would show up literally.
+      const plainTexts = [
+        lesson.title,
+        lesson.subtitle,
+        lesson.whyItMatters,
+        lesson.lehrplan,
+        lesson.celebrationMessage,
+        ...lesson.formulas.flatMap((f) => [f.name, f.quantities ?? ""]),
+        lesson.quiz.question,
+        ...lesson.quiz.options,
+        lesson.quiz.explanation,
+        lesson.lab.title,
+        lesson.lab.intro,
+        ...lesson.lab.params.flatMap((p) =>
+          p.type === "state" ? [] : p.type === "choice" ? [p.label, ...p.options.map((o) => o.label)] : [p.label],
+        ),
+        ...lesson.lab.readouts.map((r) => r.label),
+        ...(lesson.lab.actions ?? []).map((a) => a.label),
+        ...lesson.lab.goals.map((g) => g.text),
+      ];
+      for (const txt of plainTexts) {
+        expect(txt, `${lesson.id}: markup in a plain-text field`).not.toMatch(PLAIN_TEXT_MARKUP);
+        // Exponents in plain text are superscript digits (x⁵⁄⁶), never calculator notation.
+        expect(txt, `${lesson.id}: caret exponent in "${txt}"`).not.toMatch(/\^/);
+      }
       for (const txt of lessonTexts) {
         const cleaned = txt.replace(/=[A-Za-z0-9*^+\-/$.,()]+/g, "");
         expect(cleaned, `${lesson.id}: ASCII minus in "${txt}"`).not.toMatch(/(^|[\s(|=])-(?=[\s\d(a-zα-ω])/);

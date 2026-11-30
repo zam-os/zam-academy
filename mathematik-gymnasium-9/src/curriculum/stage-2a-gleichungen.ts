@@ -855,7 +855,7 @@ export const STAGE_2A_DRAFTS: LessonDraft[] = [
 <div class="example"><strong>Beispiel:</strong> f(x) = (x − 1)² − 4 = x² − 2x − 3.<br>Scheitel S(1 | −4), kleinster Funktionswert −4, W = [−4; ∞[. Nullstellen −1 und 3: f(x) &lt; 0 für −1 &lt; x &lt; 3, f(x) &gt; 0 für x &lt; −1 oder x &gt; 3. Fallend für x ≤ 1, steigend für x ≥ 1. Schnittpunkt mit der y-Achse (0 | −3).</div>
 <div class="merke"><strong>Merke:</strong> Der Scheitel teilt den Graphen in einen fallenden und einen steigenden Ast und liefert den Extremwert.</div>`,
     formulas: [
-      { name: "Wertemenge", html: "W = [y<sub>S</sub>; ∞[ für a &gt; 0, W = ]−∞; y<sub>S</sub>] für a &lt; 0", quantities: "y<sub>S</sub> y-Koordinate des Scheitels" },
+      { name: "Wertemenge", html: "W = [y<sub>S</sub>; ∞[ für a &gt; 0, W = ]−∞; y<sub>S</sub>] für a &lt; 0", quantities: "Grenze ist die y-Koordinate des Scheitels" },
       { name: "y-Achsenabschnitt", html: "(0 | f(0)) = (0 | c)", quantities: "c aus y = ax² + bx + c" },
     ],
     quiz: Q(
@@ -883,7 +883,7 @@ export const STAGE_2A_DRAFTS: LessonDraft[] = [
 <div class="merke"><strong>Merke:</strong> Zuerst a, b und c mit Vorzeichen ablesen, dann D berechnen. Bei negativem b ist −b positiv.</div>`,
     formulas: [
       { name: "Lösungsformel", html: `x<sub>1,2</sub> = ${frac(`−b ± ${R("b² − 4ac")}`, "2a")}`, quantities: "a ≠ 0" },
-      { name: "Diskriminante", html: "D = b² − 4ac", quantities: "D &gt; 0: zwei, D = 0: eine, D &lt; 0: keine Lösung" },
+      { name: "Diskriminante", html: "D = b² − 4ac", quantities: "D > 0: zwei, D = 0: eine, D < 0: keine Lösung" },
     ],
     quiz: Q(
       "Wie viele Lösungen hat x² − 6x + 9 = 0?",
@@ -935,7 +935,7 @@ export const STAGE_2A_DRAFTS: LessonDraft[] = [
 <div class="merke"><strong>Merke:</strong> Nullstellen aus der Nullstellenform, Scheitel aus der Scheitelpunktform, y-Achsenabschnitt aus der allgemeinen Form.</div>`,
     formulas: [
       { name: "Allgemeine Form", html: "y = ax² + bx + c", quantities: "c y-Achsenabschnitt" },
-      { name: "Scheitelpunktform", html: "y = a · (x − x<sub>S</sub>)² + y<sub>S</sub>", quantities: "S(x<sub>S</sub> | y<sub>S</sub>)" },
+      { name: "Scheitelpunktform", html: "y = a · (x − x<sub>S</sub>)² + y<sub>S</sub>", quantities: "Scheitel S, a ≠ 0" },
       { name: "Nullstellenform", html: "y = a · (x − x₁) · (x − x₂)", quantities: "x₁, x₂ Nullstellen" },
     ],
     quiz: Q(
