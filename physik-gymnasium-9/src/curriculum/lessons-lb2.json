@@ -83,7 +83,7 @@
       "Mit einem Prisma oder einem optischen Gitter zerlegt man Licht in seine Farben, sein Spektrum. Ein glühender Festkörper wie der Draht einer Glühlampe oder, näherungsweise, die Sonnenoberfläche sendet ein kontinuierliches Spektrum aus: Alle Farben gehen lückenlos ineinander über. Je heißer der Körper ist, desto mehr kurzwelliges, blaues Licht ist dabei.",
       "Ein leuchtendes Gas, etwa in einer Gasentladungsröhre, sendet dagegen nur Licht bestimmter Wellenlängen aus. Sein Spektrum besteht aus einzelnen hellen Linien, einem Emissions-Linienspektrum. Die Lage der Linien ist für jedes Element charakteristisch, wie ein Fingerabdruck. So erkennt man Elemente in Flammen, Lampen und sogar in fernen Sternen.",
       "Schickt man weißes Licht durch ein kaltes Gas, fehlen im kontinuierlichen Spektrum genau die Farben, die dieses Gas leuchtend aussenden würde. Dort erscheinen dunkle Linien: Das ist ein Absorptionsspektrum. Die dunklen Fraunhofer-Linien im Sonnenspektrum entstehen so in den kühleren äußeren Schichten der Sonne. Warum Emission und Absorption bei denselben Farben auftreten, erklärt das Energiestufenmodell der nächsten Lektion.",
-      "Beispiel: Betrachtest du durch ein Gitter eine Glühlampe, siehst du ein lückenloses Farbband. Eine Wasserstoffröhre zeigt dagegen nur vier sichtbare Linien: rot bei 656 nm, türkis bei 486 nm, blau bei 434 nm und violett bei 410 nm. Schickst du das Licht einer Glühlampe durch kalten Natriumdampf, fehlt im Farbband genau das Gelb bei 589 nm, bei dem eine Natriumlampe hell leuchtet."
+      "Beispiel: Betrachtest du durch ein Gitter eine Glühlampe, siehst du ein lückenloses Farbband. Eine Wasserstoffröhre zeigt dagegen nur vier sichtbare Linien: rot bei 656 nm, blaugrün bei 486 nm, blau bei 434 nm und violett bei 410 nm. Schickst du das Licht einer Glühlampe durch kalten Natriumdampf, fehlt im Farbband genau das Gelb bei 589 nm, bei dem eine Natriumlampe hell leuchtet."
     ],
     "formulas": [
       "Kontinuierliches Spektrum: glühende Festkörper",
@@ -194,7 +194,7 @@
           "Subtrahiere 10,20 eV von der Startstufe.",
           "Die sichtbaren Linien liegen zwischen etwa 1,7 eV und 3,2 eV."
         ],
-        "model": "E₃ → E₂: 12,09 eV − 10,20 eV = 1,89 eV (656 nm, rot). E₄ → E₂: 2,55 eV (486 nm, türkis). E₅ → E₂: 2,86 eV (434 nm, blau). Alle drei Übergänge liefern sichtbares Licht; sie gehören zu den Linien des Wasserstoffspektrums.",
+        "model": "E₃ → E₂: 12,09 eV − 10,20 eV = 1,89 eV (656 nm, rot). E₄ → E₂: 2,55 eV (486 nm, blaugrün). E₅ → E₂: 2,86 eV (434 nm, blau). Alle drei Übergänge liefern sichtbares Licht; sie gehören zu den Linien des Wasserstoffspektrums.",
         "criteria": [
           "Drei Differenzen richtig berechnet",
           "Den Linien zugeordnet",

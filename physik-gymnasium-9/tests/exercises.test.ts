@@ -42,8 +42,8 @@ const samples = {
   ], // 2000 J in 5 s; 700 kg lifted 9 m by 4 kW.
   treppenlauf: [
     [255.06, "W"],
-    [7.00434, "s"],
-  ], // 65 kg, 20 steps of 18 cm in 9 s; 70 kg, 24 steps of 17 cm at 400 W.
+    [9.33912, "s"],
+  ], // 65 kg, 20 steps of 18 cm in 9 s; 70 kg, 24 steps of 17 cm at 300 W.
   ladung: [
     [120, "C"],
     [7200, "C"],

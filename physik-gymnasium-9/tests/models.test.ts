@@ -10,6 +10,7 @@ import {
   halfpipeShares,
   heatingState,
   heightEnergy,
+  HYDROGEN_LINES,
   initialModelState,
   innerEnergy,
   kineticEnergy,
@@ -22,6 +23,7 @@ import {
   powerBalance,
   recordExploration,
   setModelValue,
+  spectralRegion,
   speedAt,
   stairPower,
   surfaceTemperature,
@@ -115,6 +117,14 @@ it("uses the values of the lesson examples", () => {
   expect(transition(2, 1)!.nm).toBeCloseTo(486, 0);
   expect(transition(0, 0)!.ev).toBeCloseTo(10.2, 6);
   expect(transition(0, 1)).toBeNull();
+  // The same colour names as in the lessons on spectra and energy levels.
+  expect(HYDROGEN_LINES.map(spectralRegion)).toEqual([
+    "sichtbar, rot",
+    "sichtbar, blaugrün",
+    "sichtbar, blau",
+    "sichtbar, violett",
+  ]);
+  expect(spectralRegion(transition(0, 0)!.nm)).toBe("Ultraviolett");
   expect(atmosphereAbsorption(0.5, { h2o: 1, co2: 1, o3: 1 })).toBeLessThan(
     0.05,
   );

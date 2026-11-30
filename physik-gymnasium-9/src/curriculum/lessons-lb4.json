@@ -277,10 +277,10 @@
         ]
       },
       "2": {
-        "prompt": "Ein Hausbesitzer möchte seine Wand von 16 cm auf 24 cm Dämmung verstärken, lässt aber ein 2 m² großes, schlecht dämmendes Fenster unverändert. Beurteile mit der Analogie, ob sich das lohnt, und nimm begründet Stellung, welche Maßnahme du zuerst empfehlen würdest. Dokumentiere deine Rechnung wie in einem Projektbericht.",
+        "prompt": "Ein Hausbesitzer möchte seine Wand von 16 cm auf 24 cm Dämmung verstärken. Ein 2 m² großes Fenster mit 1 W pro m² und Kelvin, das im Vergleich zur gedämmten Wand schlecht dämmt, bleibt unverändert. Beurteile mit der Analogie, ob sich das lohnt, und nimm begründet Stellung, welche Maßnahme du zuerst empfehlen würdest. Dokumentiere deine Rechnung wie in einem Projektbericht.",
         "hints": [
           "Berechne den Wärmestrom durch die Wand für beide Dicken.",
-          "Vergleiche mit dem Wärmestrom durch das Fenster (1 W pro m² und Kelvin)."
+          "Vergleiche mit dem Wärmestrom durch das Fenster: 2 m² · 1 W/(m² · K) · 20 K."
         ],
         "model": "Mit 16 cm: R = 0,04 K/W + 0,4 K/W = 0,44 K/W, Φ ≈ 45 W. Mit 24 cm: R = 0,64 K/W, Φ ≈ 31 W; die Einsparung beträgt etwa 14 W. Das Fenster lässt parallel dazu 2 m² · 1 W/(m² · K) · 20 K = 40 W durch, mehr als die ganze Wand. Zuerst würde ich deshalb das Fenster verbessern; die dickere Dämmung bringt vergleichsweise wenig. Dabei sind auch Kosten, Material und Lebensdauer abzuwägen.",
         "criteria": [

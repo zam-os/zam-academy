@@ -993,6 +993,7 @@ function modelBody(kind: ModelKind, v: ModelState): string {
           ["Wärmewiderstand Mauerwerk", "0,04 K/W"],
           ["Wärmewiderstand Dämmung", quantity(v.d / 100 / 0.4, "K/W", 3)],
           ["Wärmestrom durch die Wand", quantity(wall, "W", 1)],
+          ["Fenster (Modellwert)", "1 W pro m² und Kelvin"],
         )
       );
     }

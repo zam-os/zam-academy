@@ -109,7 +109,7 @@ export function makeExercise(
       }
       const m = 50 + 5 * a,
         n = 2 * (b + 7),
-        p = 100 * (c + 1);
+        p = 50 * (c + 3);
       return task(
         `Ein Schüler mit ${m} kg will auf einer Treppe mit ${n} Stufen zu je 17 cm eine Hubleistung von ${p} W erreichen. Wie viele Sekunden darf er dafür höchstens brauchen?`,
         (m * 9.81 * n * 0.17) / p,

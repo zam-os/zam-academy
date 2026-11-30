@@ -265,6 +265,29 @@ describe("Curriculum and lessons", () => {
     }
   });
 
+  it("keeps the stair tasks at a climbing speed a pupil can reach", () => {
+    // Height per second from the numbers in the task text: between a brisk
+    // walk and a fast run up the stairs (0,25 m/s to 0,8 m/s).
+    const number = (text: string) => Number(text.replace(",", "."));
+    for (let seed = 1; seed <= 200; seed++) {
+      const one = makeExercise("treppenlauf", createRng(seed), 1);
+      const [, steps, cm, seconds] = one.prompt.match(
+        /(\d+) Stufen zu je (\d+) cm in (\d+) s/,
+      )!;
+      const speed1 = (number(steps) * number(cm)) / 100 / number(seconds);
+      expect(speed1).toBeGreaterThan(0.25);
+      expect(speed1).toBeLessThan(0.8);
+      const two = makeExercise("treppenlauf", createRng(seed), 2);
+      const [, steps2, cm2, watts] = two.prompt.match(
+        /(\d+) Stufen zu je (\d+) cm eine Hubleistung von (\d+) W/,
+      )!;
+      expect(number(watts)).toBeLessThanOrEqual(400);
+      const speed2 = (number(steps2) * number(cm2)) / 100 / two.answer;
+      expect(speed2).toBeGreaterThan(0.25);
+      expect(speed2).toBeLessThan(0.8);
+    }
+  });
+
   it("keeps independent exercise credit and counts the notebook per track", () => {
     const progress = freshProgress();
     const lesson = findLesson("hoehe-bewegung")!;

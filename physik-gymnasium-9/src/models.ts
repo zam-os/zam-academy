@@ -720,8 +720,9 @@ export function transition(fromIndex: number, toIndex: number) {
 export function spectralRegion(nm: number): string {
   if (nm < 380) return "Ultraviolett";
   if (nm > 750) return "Infrarot";
-  if (nm < 450) return "sichtbar, violett";
-  if (nm < 495) return "sichtbar, blau";
+  if (nm < 425) return "sichtbar, violett";
+  if (nm < 470) return "sichtbar, blau";
+  if (nm < 500) return "sichtbar, blaugrün";
   if (nm < 570) return "sichtbar, grün";
   if (nm < 590) return "sichtbar, gelb";
   if (nm < 620) return "sichtbar, orange";
