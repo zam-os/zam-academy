@@ -1,7 +1,7 @@
-import { fmt, frac, MINUS, point, quadratic, sqrtHtml, sum } from "../exercises/format";
+import { coefficient, fmt, frac, linear, MINUS, point, quadratic, sqrtHtml, sum, term } from "../exercises/format";
 import { fenceArea, gaussRows, throwStats } from "../lab/views-quadratisch";
 import type { ExerciseGenerator, LabDefinition } from "../model/types";
-import { Q, task } from "./builders";
+import { countPhrase, Q, task } from "./builders";
 import { choiceField, numberField } from "./helpers";
 import { choice, range } from "./lab-params";
 import type { LessonDraft } from "./make";
@@ -233,10 +233,10 @@ const exLgsModel: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Ein Kletterpark verkauft Karten für Erwachsene, Jugendliche und Kinder. Gruppe A (${C[0][0]} Erwachsene, ${C[0][1]} Jugendliche, ${C[0][2]} Kinder) zahlt ${totals[0]} €, Gruppe B (${C[1][0]}, ${C[1][1]}, ${C[1][2]}) zahlt ${totals[1]} €, Gruppe C (${C[2][0]}, ${C[2][1]}, ${C[2][2]}) zahlt ${totals[2]} €. Stelle ein Gleichungssystem auf und bestimme die drei Preise.`,
+      `Ein Kletterpark verkauft Karten für Erwachsene, Jugendliche und Kinder. Gruppe A (${countPhrase(C[0][0], "Erwachsener", "Erwachsene")}, ${countPhrase(C[0][1], "Jugendlicher", "Jugendliche")}, ${countPhrase(C[0][2], "Kind", "Kinder")}) zahlt ${totals[0]} €, Gruppe B (${C[1][0]}, ${C[1][1]}, ${C[1][2]}) zahlt ${totals[1]} €, Gruppe C (${C[2][0]}, ${C[2][1]}, ${C[2][2]}) zahlt ${totals[2]} €. Stelle ein Gleichungssystem auf und bestimme die drei Preise.`,
       [numberField("Erwachsene", sol[0], "€", 0), numberField("Jugendliche", sol[1], "€", 0), numberField("Kinder", sol[2], "€", 0)],
       "",
-      `Mit e, j, k für die Preise: I: ${C[0][0]}e + ${C[0][1]}j + ${C[0][2]}k = ${totals[0]}, II: ${C[1][0]}e + ${C[1][1]}j + ${C[1][2]}k = ${totals[1]}, III: ${C[2][0]}e + ${C[2][1]}j + ${C[2][2]}k = ${totals[2]}.`,
+      `Mit e, j, k für die Preise: ${["I", "II", "III"].map((name, i) => `${name}: ${sum([[C[i][0], "e"], [C[i][1], "j"], [C[i][2], "k"]])} = ${totals[i]}`).join(", ")}.`,
       `Lösung: <strong>${pa} €</strong> für Erwachsene, <strong>${py} €</strong> für Jugendliche, <strong>${pk} €</strong> für Kinder.`,
       { pa, py, pk },
     );
@@ -323,7 +323,7 @@ const exFractionEquation: ExerciseGenerator = {
         "",
         [numberField("x₁ =", r1, "", 0), numberField("x₂ =", r2, "", 0)],
         "Multipliziere beide Seiten mit x (x ≠ 0) und löse die quadratische Gleichung.",
-        `x² ${q >= 0 ? "+" : MINUS} ${Math.abs(q)} = ${fmt(s, 0)}x ⇒ ${quadratic(1, -s, q)} = 0.`,
+        `x²${term(q, "", false, 0)} = ${s === 0 ? "0" : `${coefficient(s, 0)}x`} ⇒ ${quadratic(1, -s, q)} = 0.`,
         `<strong>x₁ = ${fmt(r1, 0)}</strong>, <strong>x₂ = ${fmt(r2, 0)}</strong>; beide liegen in D.`,
         { r1, r2 },
         { anyOrder: [0, 1] },
@@ -355,11 +355,11 @@ const exLineHyperbola: ExerciseGenerator = {
       const k = -r1 * r2;
       return task(
         1,
-        `Berechne die x-Koordinaten der Schnittpunkte der Geraden g: y = x ${t >= 0 ? "+" : MINUS} ${Math.abs(t)} mit der Hyperbel h: y = ${frac(fmt(k, 0), "x")}.`,
+        `Berechne die x-Koordinaten der Schnittpunkte der Geraden g: y = ${linear(1, t, 0)} mit der Hyperbel h: y = ${frac(fmt(k, 0), "x")}.`,
         "",
         [numberField("x₁ =", r1, "", 0), numberField("x₂ =", r2, "", 0)],
         "Gleichsetzen, mit x multiplizieren und die quadratische Gleichung lösen.",
-        `x ${t >= 0 ? "+" : MINUS} ${Math.abs(t)} = ${frac(fmt(k, 0), "x")} ⇒ ${quadratic(1, t, -k)} = 0.`,
+        `${linear(1, t, 0)} = ${frac(fmt(k, 0), "x")} ⇒ ${quadratic(1, t, -k)} = 0.`,
         `<strong>x₁ = ${fmt(r1, 0)}</strong>, <strong>x₂ = ${fmt(r2, 0)}</strong>.`,
         { r1, r2 },
         { anyOrder: [0, 1] },
@@ -374,10 +374,10 @@ const exLineHyperbola: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Die Gerade g: y = ${fmt(m, 1)}x ${t >= 0 ? "+" : MINUS} ${fmt(Math.abs(t), 1)} schneidet die Hyperbel h: y = ${frac(fmt(k, 1), "x")} zweimal. Berechne die Koordinaten des Schnittpunkts im ersten Quadranten.`,
+      `Die Gerade g: y = ${linear(m, t, 1)} schneidet die Hyperbel h: y = ${frac(fmt(k, 1), "x")} zweimal. Berechne die Koordinaten des Schnittpunkts im ersten Quadranten.`,
       [numberField("x =", r1, "", 2), numberField("y =", y, "", 2)],
       "",
-      `${fmt(m, 1)}x ${t >= 0 ? "+" : MINUS} ${fmt(Math.abs(t), 1)} = ${frac(fmt(k, 1), "x")} ⇒ ${quadratic(m, t, -k, 1)} = 0 ⇒ x = ${fmt(r1, 0)} oder x = ${fmt(r2, 0)}.`,
+      `${linear(m, t, 1)} = ${frac(fmt(k, 1), "x")} ⇒ ${quadratic(m, t, -k, 1)} = 0 ⇒ x = ${fmt(r1, 0)} oder x = ${fmt(r2, 0)}.`,
       `Im ersten Quadranten: <strong>S${point(r1, y, 2)}</strong>.`,
       { m, r1, r2 },
     );
@@ -451,7 +451,7 @@ const exRevenue: ExerciseGenerator = {
       `Ein Kino verkauft bei einem Preis von ${fmt(p0, 2)} € pro Abend ${q0} Karten. Jede Preissenkung um ${fmt(dp, 2)} € bringt ${dq} Karten mehr. Bei welchem Preis ist der Erlös am größten, und wie hoch ist er?`,
       [numberField("Preis", price, "€", 2), numberField("größter Erlös", E, "€", 0)],
       "",
-      `Mit n Preissenkungen: E(n) = (${fmt(p0, 2)} − ${fmt(dp, 2)}n) · (${q0} + ${dq}n); der Scheitel liegt bei n = ${fmt(n, 0)}.`,
+      `Mit n Preissenkungen: E(n) = (${sum([[p0, ""], [-dp, "n"]])}) · (${sum([[q0, ""], [dq, "n"]], 0)}); der Scheitel liegt bei n = ${fmt(n, 0)}.`,
       `Preis <strong>${fmt(price, 2)} €</strong>, Erlös <strong>${fmt(E, 0)} €</strong>.`,
       { p0, dp, q0, dq },
     );

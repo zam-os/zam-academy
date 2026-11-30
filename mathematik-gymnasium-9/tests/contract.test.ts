@@ -412,6 +412,10 @@ describe("ZAM-Zelle und freigegebene Kartenzuordnung M9", () => {
     expect(replacesDeBy.rows.filter((r) => r.action === "retire").map((r) => r.de_by_id)).toEqual(
       (cell.retired_items ?? []).map((r) => r.id),
     );
+    // The cell and the mapping give the retirement the same reason, word for word.
+    expect(replacesDeBy.rows.filter((r) => r.action === "retire").map((r) => r.reason)).toEqual(
+      (cell.retired_items ?? []).map((r) => r.reason),
+    );
     // Only the documented successors transfer a history.
     expect(items.filter((i) => i.replaces).map((i) => i.slug).sort()).toEqual([...successors].sort());
   });

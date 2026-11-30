@@ -1,4 +1,4 @@
-import { fmt, frac, MINUS, sqrtHtml } from "../exercises/format";
+import { coefficient, fmt, frac, MINUS, sqrtHtml } from "../exercises/format";
 import type { ExerciseGenerator, LabDefinition } from "../model/types";
 import { Q, task } from "./builders";
 import { choiceField, intField, numberField } from "./helpers";
@@ -663,12 +663,12 @@ const exCombine: ExerciseGenerator = {
       const c = p + q - r;
       return task(
         1,
-        `Fasse zusammen: ${p}${R(m)} + ${q}${R(m)} − ${r}${R(m)} = ? · ${R(m)}`,
+        `Fasse zusammen: ${p}${R(m)} + ${coefficient(q, 0)}${R(m)} − ${coefficient(r, 0)}${R(m)} = ? · ${R(m)}`,
         "",
         [intField(`Faktor vor ${R(m)}`, c, [{ value: p + q + r, hint: "Der letzte Summand wird subtrahiert." }])],
         `Gleichartige Wurzeln fasst man wie gleichartige Terme zusammen: Distributivgesetz.`,
         `(${p} + ${q} − ${r}) · ${R(m)}.`,
-        `= <strong>${c}${R(m)}</strong>.`,
+        `= <strong>${coefficient(c, 0)}${R(m)}</strong>.`,
         { p, q, r, m },
       );
     }
@@ -683,7 +683,7 @@ const exCombine: ExerciseGenerator = {
         numberField("Gesamtlänge ≈", c * Math.sqrt(m), "m", 2),
       ],
       "",
-      `${R(k1 * k1 * m)} = ${k1}${R(m)}, ${R(k2 * k2 * m)} = ${k2}${R(m)}, ${R(k3 * k3 * m)} = ${k3}${R(m)}.`,
+      `${[k1, k2, k3].filter((k) => k > 1).map((k) => `${R(k * k * m)} = ${k}${R(m)}`).join(", ")}${k1 === 1 ? `; ${R(m)} bleibt` : ""}.`,
       `Gesamtlänge ${c}${R(m)} m ≈ <strong>${fmt(c * Math.sqrt(m), 2)} m</strong>.`,
       { k1, k2, k3, m },
     );

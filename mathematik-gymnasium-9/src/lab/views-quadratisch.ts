@@ -1,4 +1,4 @@
-import { factorForm, fmt, linear, point, quadratic, vertexForm } from "../exercises/format";
+import { factorForm, fmt, linear, paren, point, quadratic, vertexForm } from "../exercises/format";
 import {
   lineHyperbola,
   parabolaThrough,
@@ -147,7 +147,7 @@ const discriminant: LabView = {
     out += zeroDots(plot, zeros);
     out += handle("c", plot.X(0), plot.Y(v.c), "y-Achsenabschnitt c");
     out += infoBox(505, 80, [
-      [`D = ${fmt(v.b * v.b, 0)} − 4 · ${fmt(v.a, 1)} · ${fmt(v.c, 0)}`, "lab-text-small"],
+      [`D = ${fmt(v.b * v.b, 0)} − 4 · ${paren(v.a, 1)} · ${paren(v.c, 0)}`, "lab-text-small"],
       [`D = ${fmt(D, 2)}`, "lab-text-big"],
       [D > 0 ? "zwei Lösungen" : D === 0 ? "genau eine Lösung" : "keine Lösung", D < 0 ? "lab-text-bad" : "lab-text-ok"],
     ], "end");

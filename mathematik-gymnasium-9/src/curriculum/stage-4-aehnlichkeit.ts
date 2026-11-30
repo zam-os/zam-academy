@@ -1,4 +1,4 @@
-import { fmt, frac } from "../exercises/format";
+import { coefficient, fmt, frac, term } from "../exercises/format";
 import type { ExerciseGenerator, LabDefinition } from "../model/types";
 import { Q, task } from "./builders";
 import { choiceField, numberField } from "./helpers";
@@ -435,7 +435,7 @@ const exRayEquation: ExerciseGenerator = {
         "",
         [numberField("x =", x, "", 2)],
         "Mit beiden Nennern multiplizieren (Überkreuzmultiplikation), dann nach x auflösen.",
-        `${q}x = ${p} · (x + ${d}) ⇒ ${q}x − ${p}x = ${p * d} ⇒ ${q - p}x = ${p * d}.`,
+        `${q}x = ${p === 1 ? `x + ${d}` : `${p} · (x + ${d})`} ⇒ ${q}x${term(-p, "x", false, 0)} = ${p * d} ⇒ ${coefficient(q - p, 0)}x = ${p * d}.`,
         `x = <strong>${fmt(x, 2)}</strong>.`,
         { p, q, d },
       );

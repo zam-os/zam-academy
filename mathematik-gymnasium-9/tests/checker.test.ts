@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { checkTask, parseNumberCandidates, wrongAnswerHint } from "../src/exercises/checker";
+import { fmt } from "../src/exercises/format";
 import type { ExerciseTask, NumberField } from "../src/model/types";
 
 const field = (answer: number, digits = 2, label = "x ="): NumberField => ({
@@ -46,6 +47,17 @@ describe("Zahlenprüfung und Hinweise", () => {
     expect(parseNumberCandidates("1.234.567")).toEqual([1234567]);
     expect(checkTask(task([field(1000000, 0)]), ["1.000.000"]).status).toBe("correct");
     expect(checkTask(task([field(1500, 0)]), ["1.500"]).status).toBe("correct");
+  });
+
+  it("writes four digits together and groups five or more with a narrow space, which a learner may type back", () => {
+    expect(fmt(1000, 0)).toBe("1000");
+    expect(fmt(1024, 0)).toBe("1024");
+    expect(fmt(-2535.5, 1)).toBe("−2535,5");
+    expect(fmt(12500, 0)).toBe("12 500");
+    expect(fmt(-1234567.25)).toBe("−1 234 567,25");
+    expect(fmt(3.659091, 6)).toBe("3,659091");
+    for (const typed of [fmt(12500, 0), "12 500", "12500", "12.500"])
+      expect(checkTask(task([field(12500, 0)]), [typed]).status, typed).toBe("correct");
   });
 
   it("reads a point in a whole-number field as thousands only", () => {

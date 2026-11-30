@@ -136,7 +136,7 @@ const exSets: ExerciseGenerator = {
       `Übersetze in die Mengenschreibweise: „${words}“.`,
       [choiceField("Ereignis", [ok, w1, w2], 0)],
       "",
-      "„und“ entspricht dem Schnitt ∩, „oder“ der Vereinigung ∪, „nicht“ dem Gegenereignis.",
+      "„und“ entspricht dem Schnitt ∩, „oder“ der Vereinigung ∪, „nicht“ dem Gegenereignis; „höchstens eines“ heißt „nicht beide“.",
       `„${words}“ ist <strong>${ok}</strong>.`,
       {},
     );
@@ -311,7 +311,7 @@ const exApply: ExerciseGenerator = {
           numberField("P(A ∪ B) =", pu, "", 3, { slips: [{ value: (A.length + B.length) / 6, hint: "Gemeinsame Ergebnisse nur einmal zählen." }] }),
         ],
         "Unvereinbar heißt: A ∩ B ist leer. Dann gilt P(A ∪ B) = P(A) + P(B).",
-        `A ∩ B = ${setText(inter)}; P(A ∪ B) = ${A.length}/6 + ${B.length}/6 − ${inter.length}/6.`,
+        `A ∩ B = ${setText(inter)}; P(A ∪ B) = ${A.length}/6 + ${B.length}/6${inter.length === 0 ? "" : ` − ${inter.length}/6`}.`,
         `<strong>${disjoint ? "unvereinbar" : "nicht unvereinbar"}</strong>, P(A ∪ B) = <strong>${fmt(pu, 3)}</strong>.`,
         { disjoint: disjoint ? 1 : 0 },
       );
@@ -345,8 +345,8 @@ export const STAGE_3_DRAFTS: LessonDraft[] = [
     whyItMatters: "„Mindestens eines“, „beide“ oder „keines“: Erst wenn du solche Beschreibungen genau übersetzt, kannst du richtig rechnen.",
     explanationHtml: `<p>Zwei Ereignisse A und B eines Zufallsexperiments lassen sich verknüpfen:</p>
 <ul><li><strong>Schnitt</strong> A ∩ B: „A und B“ treten beide ein.</li><li><strong>Vereinigung</strong> A ∪ B: „A oder B“ tritt ein, auch beide zusammen.</li><li><strong>Gegenereignis</strong> Ā: „A tritt nicht ein“.</li></ul>
-<p>Im <strong>Mengendiagramm</strong> sind A und B zwei sich überlappende Kreise in der Ergebnismenge Ω. Kombinationen beschreiben auch „nur A“ (A ∩ ${NB}), „keines“ (Ā ∩ ${NB}) und „genau eines“ ((A ∩ ${NB}) ∪ (Ā ∩ B)).</p>
-<div class="example"><strong>Beispiel:</strong> Würfelwurf mit A: „gerade“ = {2; 4; 6} und B: „größer als 3“ = {4; 5; 6}.<br>A ∩ B = {4; 6}, A ∪ B = {2; 4; 5; 6}, Ā = {1; 3; 5}, Ā ∩ ${NB} = {1; 3} („weder gerade noch größer als 3“).</div>
+<p>Im <strong>Mengendiagramm</strong> sind A und B zwei sich überlappende Kreise in der Ergebnismenge Ω. Kombinationen beschreiben auch „nur A“ (A ∩ ${NB}), „keines“ (Ā ∩ ${NB}), „genau eines“ ((A ∩ ${NB}) ∪ (Ā ∩ B)) und „höchstens eines“ (Ā ∪ ${NB}): Höchstens eines heißt „nicht beide“, also das Gegenereignis von A ∩ B.</p>
+<div class="example"><strong>Beispiel:</strong> Würfelwurf mit A: „gerade“ = {2; 4; 6} und B: „größer als 3“ = {4; 5; 6}.<br>A ∩ B = {4; 6}, A ∪ B = {2; 4; 5; 6}, Ā = {1; 3; 5}, Ā ∩ ${NB} = {1; 3} („weder gerade noch größer als 3“), Ā ∪ ${NB} = {1; 2; 3; 5} („höchstens eines“: alles außer A ∩ B = {4; 6}).</div>
 <div class="merke"><strong>Merke:</strong> „und“ ↔ ∩, „oder“ ↔ ∪, „nicht“ ↔ Querstrich. „Mindestens eines“ ist A ∪ B, „keines“ ist Ā ∩ ${NB}.</div>`,
     formulas: [
       { name: "Schnitt", html: "A ∩ B: A und B", quantities: "beide treten ein" },

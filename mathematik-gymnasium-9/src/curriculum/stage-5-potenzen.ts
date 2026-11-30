@@ -1,4 +1,4 @@
-import { fmt, gcd, MINUS, paren, sqrtHtml } from "../exercises/format";
+import { coefficient, fmt, gcd, MINUS, paren, sqrtHtml, term, times } from "../exercises/format";
 import type { ExerciseGenerator, LabDefinition } from "../model/types";
 import { Q, task } from "./builders";
 import { choiceField, numberField } from "./helpers";
@@ -176,14 +176,14 @@ const exSymmetry: ExerciseGenerator = {
       const even = n % 2 === 0;
       return task(
         1,
-        `Welche Symmetrie hat der Graph von f(x) = ${a === -1 ? MINUS : a === 1 ? "" : fmt(a, 0)}x${sup(n)}? Berechne außerdem f(${fmt(x, 0)}).`,
+        `Welche Symmetrie hat der Graph von f(x) = ${coefficient(a, 0)}x${sup(n)}? Berechne außerdem f(${fmt(x, 0)}).`,
         "",
         [
           choiceField("Symmetrie", even ? ["achsensymmetrisch zur y-Achse", "punktsymmetrisch zum Ursprung"] : ["punktsymmetrisch zum Ursprung", "achsensymmetrisch zur y-Achse"], 0),
           numberField(`f(${fmt(x, 0)}) =`, a * power(x, n), "", 0, { slips: [{ value: -a * power(x, n), hint: "Achte auf das Vorzeichen: Eine negative Zahl hoch eine ungerade Zahl bleibt negativ." }] }),
         ],
         "Gerader Exponent: f(−x) = f(x); ungerader Exponent: f(−x) = −f(x).",
-        `n = ${n} ist ${even ? "gerade" : "ungerade"}. f(${fmt(x, 0)}) = ${fmt(a, 0)} · (${fmt(x, 0)})${sup(n)} = ${fmt(a, 0)} · ${fmt(power(x, n), 0)}.`,
+        `n = ${n} ist ${even ? "gerade" : "ungerade"}. f(${fmt(x, 0)}) = ${times(a, `(${fmt(x, 0)})${sup(n)}`, 0)} = ${times(a, paren(power(x, n), 0), 0)}.`,
         `<strong>${even ? "achsensymmetrisch zur y-Achse" : "punktsymmetrisch zum Ursprung"}</strong>, f(${fmt(x, 0)}) = <strong>${fmt(a * power(x, n), 0)}</strong>.`,
         { a, n, x },
       );
@@ -313,7 +313,7 @@ const exPowerEquation: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Löse die Gleichung ${k}x${sup(n)} ${d >= 0 ? "+" : MINUS} ${Math.abs(d)} = ${fmt(rhs, 0)} und begründe mit einer Skizze, warum es genau eine Lösung gibt.`,
+      `Löse die Gleichung ${k}x${sup(n)}${term(d, "", false, 0)} = ${fmt(rhs, 0)} und begründe mit einer Skizze, warum es genau eine Lösung gibt.`,
       [numberField("x =", sol, "", 2, { slips: [{ value: -sol, hint: "Bei ungeradem Exponenten behält die Lösung das Vorzeichen der rechten Seite." }] })],
       "",
       `${k}x${sup(n)} = ${fmt(rhs - d, 0)} ⇒ x${sup(n)} = ${fmt((rhs - d) / k, 0)}. Der Graph von y = x${sup(n)} ist streng monoton steigend und trifft jede waagrechte Gerade genau einmal.`,

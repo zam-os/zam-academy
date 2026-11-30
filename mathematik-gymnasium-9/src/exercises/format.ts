@@ -1,7 +1,9 @@
 /**
  * Number and term formatting the way a German maths lesson writes it:
- * decimal comma, thousands separated by a point, a real minus sign (−) and
- * terms without "+ −" or "1x".
+ * decimal comma, a real minus sign (−), terms without "+ −", "1x" or "+ 0",
+ * and no thousands point: four digits stay together (1000, 1024), from five
+ * digits on a narrow space groups them (12 500). A point after "1" in
+ * "√1.000" would read as a decimal.
  */
 const formatters = new Map<number, Intl.NumberFormat>();
 
@@ -11,6 +13,7 @@ function formatter(maxDigits: number): Intl.NumberFormat {
     cached = new Intl.NumberFormat("de-DE", {
       maximumFractionDigits: maxDigits,
       minimumFractionDigits: 0,
+      useGrouping: false,
     });
     formatters.set(maxDigits, cached);
   }
@@ -19,14 +22,23 @@ function formatter(maxDigits: number): Intl.NumberFormat {
 
 export const MINUS = "−";
 
-/** `fmt(1234.5)` → "1.234,5"; up to `digits` decimals, trailing zeros dropped, "−" for negatives. */
+/** The narrow no-break space that groups the thousands of a number with five or more digits. */
+export const THOUSANDS = " ";
+
+/** `fmt(1234.5)` → "1234,5", `fmt(12500)` → "12 500"; up to `digits` decimals, trailing zeros dropped, "−" for negatives. */
 export function fmt(value: number, digits = 2): string {
   if (!Number.isFinite(value)) return "–";
   const rounded = Number(value.toFixed(digits));
   // Avoid "-0".
-  return formatter(digits)
+  const text = formatter(digits)
     .format(rounded === 0 ? 0 : rounded)
     .replace("-", MINUS);
+  // Only the whole-number part is grouped, never the decimals (3,659091).
+  return text.replace(
+    /^(−?)(\d{5,})/,
+    (_, sign: string, whole: string) =>
+      sign + whole.replace(/\B(?=(\d{3})+$)/g, THOUSANDS),
+  );
 }
 
 /** `fmtUnit(2.5, "cm")` → "2,5 cm". */
@@ -151,6 +163,27 @@ export function quadratic(a: number, b: number, c: number, digits = 2): string {
   );
 }
 
+/**
+ * The number written in front of a term: `coefficient(2.5)` → "2,5",
+ * `coefficient(1)` → "", `coefficient(-1)` → "−". Every generator writes a
+ * factor through this, so no task shows "1x" or "1 · (x − 3)²".
+ */
+export function coefficient(a: number, digits = 2): string {
+  const rounded = round(a, digits);
+  return rounded === 1 ? "" : rounded === -1 ? MINUS : fmt(rounded, digits);
+}
+
+/**
+ * A product with a written dot: `times(2, "(x − 3)²")` → "2 · (x − 3)²",
+ * `times(1, "(x − 3)²")` → "(x − 3)²", `times(-1, "(x − 3)²")` → "−(x − 3)²".
+ */
+export function times(a: number, expression: string, digits = 2): string {
+  const factor = coefficient(a, digits);
+  return factor === "" || factor === MINUS
+    ? `${factor}${expression}`
+    : `${factor} · ${expression}`;
+}
+
 /** `shifted(3)` → "(x − 3)", `shifted(-2)` → "(x + 2)", `shifted(0)` → "x". */
 export function shifted(d: number, digits = 2): string {
   const rounded = round(d, digits);
@@ -160,6 +193,17 @@ export function shifted(d: number, digits = 2): string {
     : `(x + ${fmt(-rounded, digits)})`;
 }
 
+/** `shiftedSquare(3)` → "(x − 3)²", `shiftedSquare(0)` → "x²". */
+export function shiftedSquare(d: number, digits = 2): string {
+  const inner = shifted(d, digits);
+  return inner === "x" ? "x²" : `${inner}²`;
+}
+
+/** `shiftedBare(3)` → "x − 3" without brackets, `shiftedBare(0)` → "x". */
+export function shiftedBare(d: number, digits = 2): string {
+  return shifted(d, digits).replace(/^\((.*)\)$/, "$1");
+}
+
 /** `vertexForm(2, 3, 1)` → "2(x − 3)² + 1". */
 export function vertexForm(
   a: number,
@@ -167,15 +211,7 @@ export function vertexForm(
   e: number,
   digits = 2,
 ): string {
-  const factor =
-    round(a, digits) === 1
-      ? ""
-      : round(a, digits) === -1
-        ? MINUS
-        : fmt(a, digits);
-  const inner = shifted(d, digits);
-  const square = inner === "x" ? "x²" : `${inner}²`;
-  return `${factor}${square}${term(e, "", false, digits)}`;
+  return `${coefficient(a, digits)}${shiftedSquare(d, digits)}${term(e, "", false, digits)}`;
 }
 
 /** `factorForm(1, 2, -5)` → "(x − 2)(x + 5)"; a double root gives a square. */
@@ -185,12 +221,7 @@ export function factorForm(
   x2: number,
   digits = 2,
 ): string {
-  const factor =
-    round(a, digits) === 1
-      ? ""
-      : round(a, digits) === -1
-        ? MINUS
-        : fmt(a, digits);
+  const factor = coefficient(a, digits);
   let f1 = shifted(x1, digits);
   let f2 = shifted(x2, digits);
   if (round(x1, digits) === round(x2, digits)) {

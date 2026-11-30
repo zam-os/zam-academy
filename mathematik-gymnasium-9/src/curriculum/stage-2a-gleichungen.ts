@@ -1,12 +1,19 @@
 import {
+  coefficient,
   factorForm,
   fmt,
   frac,
+  linear,
   MINUS,
   paren,
   point,
   quadratic,
+  shiftedBare,
+  shiftedSquare,
   sqrtHtml,
+  sum,
+  term,
+  times,
   vertexForm,
 } from "../exercises/format";
 import type { ExerciseGenerator, LabDefinition } from "../model/types";
@@ -308,13 +315,13 @@ const exZeroCount: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Die Parabel y = ${fmt(a, 1)} · (x ${d >= 0 ? "+" : MINUS} ${Math.abs(d)})² + e soll durch den Punkt (${fmt(p, 0)} | 0) gehen. Bestimme e und die zweite Nullstelle.`,
+      `Die Parabel y = ${times(a, shiftedSquare(-d), 1)} + e soll durch den Punkt (${fmt(p, 0)} | 0) gehen. Bestimme e und die zweite Nullstelle.`,
       [
         numberField("e =", e, "", 2, { slips: [{ value: -e, hint: "Setze den Punkt ein: 0 = a(p + d)² + e, also e = −a(p + d)²." }] }),
         numberField("zweite Nullstelle x =", other, "", 0),
       ],
       "",
-      `0 = ${fmt(a, 1)} · (${fmt(p, 0)} ${d >= 0 ? "+" : MINUS} ${Math.abs(d)})² + e ⇒ e = ${fmt(e, 2)}.`,
+      `0 = ${times(a, d === 0 ? `${paren(p, 0)}²` : `(${fmt(p, 0)} ${d > 0 ? "+" : MINUS} ${Math.abs(d)})²`, 1)} + e ⇒ e = ${fmt(e, 2)}.`,
       `<strong>e = ${fmt(e, 2)}</strong>; die Nullstellen liegen symmetrisch zu x = ${fmt(-d, 0)}, die zweite ist <strong>x = ${fmt(other, 0)}</strong>.`,
       { a, d, p },
     );
@@ -335,7 +342,7 @@ const exSolveVertexForm: ExerciseGenerator = {
         "",
         [numberField("x₁ =", -d - r, "", 0), numberField("x₂ =", -d + r, "", 0)],
         `Forme nach (x + d)² um und ziehe die Wurzel: zwei Lösungen ±.`,
-        `(x ${d >= 0 ? "+" : MINUS} ${Math.abs(d)})² = ${fmt(r * r, 0)} ⇒ x ${d >= 0 ? "+" : MINUS} ${Math.abs(d)} = ±${r}.`,
+        `${shiftedSquare(-d)} = ${fmt(r * r, 0)} ⇒ ${shiftedBare(-d)} = ±${r}.`,
         `<strong>x₁ = ${fmt(-d - r, 0)}</strong>, <strong>x₂ = ${fmt(-d + r, 0)}</strong>.`,
         { a, d, e },
         { anyOrder: [0, 1] },
@@ -347,10 +354,10 @@ const exSolveVertexForm: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Ein Wasserstrahl folgt dem Bogen y = ${fmt(a, 3)} · (x ${MINUS} ${p})² + ${q} (x und y in m, Düse im Ursprung). In welcher Entfernung von der Düse trifft der Strahl wieder auf den Boden (y = 0)?`,
+      `Ein Wasserstrahl folgt dem Bogen y = ${times(a, `(x ${MINUS} ${p})²`, 3)} + ${q} (x und y in m, Düse im Ursprung). In welcher Entfernung von der Düse trifft der Strahl wieder auf den Boden (y = 0)?`,
       [numberField("Entfernung =", 2 * p, "m", 1, { slips: [{ value: p, hint: "Das ist die Stelle des höchsten Punkts. Gesucht ist die zweite Nullstelle." }] })],
       "",
-      `(x ${MINUS} ${p})² = ${q} : ${fmt(-a, 3)} = ${p * p} ⇒ x = ${p} ± ${p}.`,
+      `(x ${MINUS} ${p})² = ${a === -1 ? "" : `${q} : ${fmt(-a, 3)} = `}${p * p} ⇒ x = ${p} ± ${p}.`,
       `Die Lösung x = 0 ist die Düse, der Strahl trifft bei <strong>${2 * p} m</strong> auf.`,
       { p, q },
     );
@@ -373,7 +380,7 @@ const exComplete: ExerciseGenerator = {
           numberField("y<sub>S</sub> =", c - h * h, "", 0, { slips: [{ value: c + h * h, hint: "Die Ergänzung (b/2)² muss wieder abgezogen werden." }] }),
         ],
         `x² + bx + c = (x + b/2)² − (b/2)² + c.`,
-        `y = (x ${h > 0 ? MINUS : "+"} ${Math.abs(h)})² − ${h * h} ${c >= 0 ? "+" : MINUS} ${Math.abs(c)}.`,
+        `y = ${shiftedSquare(h)} − ${h * h}${term(c, "", false, 0)}.`,
         `y = ${vertexForm(1, h, c - h * h)}, also <strong>S${point(h, c - h * h, 0)}</strong>.`,
         { b, c },
       );
@@ -392,7 +399,7 @@ const exComplete: ExerciseGenerator = {
         numberField("y<sub>S</sub> =", ys, "", 1, { slips: [{ value: c - h * h, hint: "Beim Ausmultiplizieren der Klammer wird die Ergänzung mit a multipliziert." }] }),
       ],
       "",
-      `y = ${fmt(a, 1)} · (x² ${b / a >= 0 ? "+" : MINUS} ${fmt(Math.abs(b / a), 1)}x) ${c >= 0 ? "+" : MINUS} ${fmt(Math.abs(c), 1)} = ${fmt(a, 1)} · [(x ${h > 0 ? MINUS : "+"} ${Math.abs(h)})² − ${h * h}] ${c >= 0 ? "+" : MINUS} ${fmt(Math.abs(c), 1)}.`,
+      `y = ${times(a, `(${sum([[1, "x²"], [b / a, "x"]], 1)})`, 1)}${term(c, "", false, 1)} = ${times(a, `[${shiftedSquare(h)} − ${h * h}]`, 1)}${term(c, "", false, 1)}.`,
       `y = ${vertexForm(a, h, ys)}, also <strong>S${point(h, ys, 1)}</strong>.`,
       { a, h, ys },
     );
@@ -542,7 +549,7 @@ const exFormula: ExerciseGenerator = {
         "",
         [numberField("x₁ =", r1, "", 0), numberField("x₂ =", r2, "", 0)],
         `x₁,₂ = ${frac(`−b ± ${R("b² − 4ac")}`, "2a")}`,
-        `a = ${fmt(a, 0)}, b = ${fmt(b, 0)}, c = ${fmt(c, 0)}; D = ${fmt(b * b, 0)} − 4 · ${fmt(a, 0)} · ${fmt(c, 0)} = ${fmt(discriminant(a, b, c), 0)}.`,
+        `a = ${fmt(a, 0)}, b = ${fmt(b, 0)}, c = ${fmt(c, 0)}; D = ${fmt(b * b, 0)} − 4 · ${paren(a, 0)} · ${paren(c, 0)} = ${fmt(discriminant(a, b, c), 0)}.`,
         `x = ${frac(`${fmt(-b, 0)} ± ${fmt(Math.sqrt(discriminant(a, b, c)), 0)}`, fmt(2 * a, 0))}: <strong>x₁ = ${fmt(r1, 0)}</strong>, <strong>x₂ = ${fmt(r2, 0)}</strong>.`,
         { a, b, c },
         { anyOrder: [0, 1] },
@@ -586,7 +593,7 @@ const exDiscriminant: ExerciseGenerator = {
           choiceField("Anzahl", [opts[n], ...opts.filter((_, i) => i !== n)], 0),
         ],
         "D = b² − 4ac; D > 0: zwei, D = 0: eine, D < 0: keine Lösung.",
-        `D = ${fmt(b * b, 0)} − 4 · ${fmt(a, 0)} · ${c < 0 ? `(${fmt(c, 0)})` : fmt(c, 0)} = ${fmt(D, 0)}.`,
+        `D = ${fmt(b * b, 0)} − 4 · ${paren(a, 0)} · ${paren(c, 0)} = ${fmt(D, 0)}.`,
         `D = ${fmt(D, 0)}: <strong>${opts[n]}</strong>.`,
         { a, b, c },
       );
@@ -622,7 +629,7 @@ const exFactorOut: ExerciseGenerator = {
         "",
         [numberField("x₁ =", 0, "", 0), numberField("x₂ =", r, "", 0, { slips: [{ value: -r, hint: "Aus ax + b = 0 folgt x = −b/a." }] })],
         "x ausklammern und den Satz vom Nullprodukt nutzen: Ein Produkt ist 0, wenn ein Faktor 0 ist.",
-        `x · (${quadratic(0, a, b).replace(/^0$/, "")}) = 0 ⇒ x = 0 oder ${fmt(a, 0)}x ${b >= 0 ? "+" : MINUS} ${Math.abs(b)} = 0.`,
+        `x · (${linear(a, b, 0)}) = 0 ⇒ x = 0 oder ${linear(a, b, 0)} = 0.`,
         `<strong>x₁ = 0</strong>, <strong>x₂ = ${fmt(r, 0)}</strong>.`,
         { a, r },
         { anyOrder: [0, 1] },
@@ -632,13 +639,13 @@ const exFactorOut: ExerciseGenerator = {
     return task(
       2,
       "",
-      `Tom löst ${a}x² = ${a * k}x, indem er durch x teilt, und erhält x = ${k}. Welche Lösung hat er verloren? Gib die vollständige Lösungsmenge an.`,
+      `Tom löst ${coefficient(a, 0)}x² = ${a * k}x, indem er durch x teilt, und erhält x = ${k}. Welche Lösung hat er verloren? Gib die vollständige Lösungsmenge an.`,
       [
         intField("verlorene Lösung", 0),
         choiceField("Lösungsmenge", [`L = {0; ${k}}`, `L = {${k}}`, `L = {${MINUS}${k}; ${k}}`], 0),
       ],
       "",
-      `Teilen durch x ist nur für x ≠ 0 erlaubt. Richtig: ${a}x² − ${a * k}x = 0 ⇒ ${a}x(x − ${k}) = 0.`,
+      `Teilen durch x ist nur für x ≠ 0 erlaubt. Richtig: ${quadratic(a, -a * k, 0)} = 0 ⇒ ${coefficient(a, 0)}x(x − ${k}) = 0.`,
       `Verloren ging <strong>x = 0</strong>; <strong>L = {0; ${k}}</strong>.`,
       { a, k },
     );
@@ -656,14 +663,14 @@ const exSolvability: ExerciseGenerator = {
       const largest = k < 0 ? 0 : p + Math.sqrt(k);
       return task(
         1,
-        `Wie viele Lösungen hat (x ${p >= 0 ? MINUS : "+"} ${Math.abs(p)})² = ${fmt(k, 0)}? Gib die größte Lösung an (bei keiner Lösung 0).`,
+        `Wie viele Lösungen hat ${shiftedSquare(p)} = ${fmt(k, 0)}? Gib die größte Lösung an (bei keiner Lösung 0).`,
         "",
         [
           choiceField("Anzahl", [opts[n], ...opts.filter((_, i) => i !== n)], 0),
           numberField("größte Lösung", largest, "", 0),
         ],
         "Ein Quadrat ist nie negativ: Ist die rechte Seite negativ, gibt es keine Lösung.",
-        k < 0 ? `Die rechte Seite ist negativ, ein Quadrat kann das nicht sein.` : `x ${p >= 0 ? MINUS : "+"} ${Math.abs(p)} = ±${fmt(Math.sqrt(k), 0)}.`,
+        k < 0 ? `Die rechte Seite ist negativ, ein Quadrat kann das nicht sein.` : `${shiftedBare(p)} = ${k === 0 ? "0" : `±${fmt(Math.sqrt(k), 0)}`}.`,
         `<strong>${opts[n]}</strong> Lösung${n === 1 ? "" : "en"}${k >= 0 ? `, größte Lösung <strong>${fmt(largest, 0)}</strong>` : " (Eingabe <strong>0</strong>)"}.`,
         { p, k },
       );
@@ -723,7 +730,7 @@ const exFormChoice: ExerciseGenerator = {
       `Eine Parabel hat die Gleichung y = ${factorForm(a, p, q)}. Begründe mit der Symmetrie, wo ihr Scheitel liegt, und berechne seine Koordinaten.`,
       [numberField("x<sub>S</sub> =", xs, "", 1), numberField("y<sub>S</sub> =", ys, "", 2)],
       "",
-      `Die Parabel ist symmetrisch zur Senkrechten durch den Scheitel; die Nullstellen ${fmt(p, 0)} und ${fmt(q, 0)} liegen gleich weit davon entfernt: x<sub>S</sub> = (${fmt(p, 0)} + ${paren(q, 0)}) : 2.`,
+      `Die Parabel ist symmetrisch zur Senkrechten durch den Scheitel; die Nullstellen ${fmt(p, 0)} und ${fmt(q, 0)} liegen gleich weit davon entfernt: x<sub>S</sub> = ${p === 0 || q === 0 ? fmt(p + q, 0) : `(${fmt(p, 0)} + ${paren(q, 0)})`} : 2.`,
       `<strong>S${point(xs, ys, 2)}</strong>.`,
       { a, p, q },
     );
@@ -744,7 +751,7 @@ const exConvert: ExerciseGenerator = {
         "",
         [numberField("b =", b, "", 0, { slips: [{ value: -b, hint: "(x − p)(x − q) = x² − (p + q)x + pq: Achte auf das Vorzeichen." }] }), numberField("c =", c, "", 0)],
         "(x − p)(x − q) = x² − (p + q)x + p · q, dann mit a multiplizieren.",
-        `(x ${p > 0 ? MINUS : "+"} ${Math.abs(p)})(x ${q > 0 ? MINUS : "+"} ${Math.abs(q)}) = ${quadratic(1, -(p + q), p * q)}.`,
+        `${factorForm(1, p, q)} = ${quadratic(1, -(p + q), p * q)}.`,
         `y = ${quadratic(a, b, c)}: <strong>b = ${fmt(b, 0)}</strong>, <strong>c = ${fmt(c, 0)}</strong>.`,
         { a, p, q },
       );
@@ -757,7 +764,9 @@ const exConvert: ExerciseGenerator = {
       `Gib die Nullstellenform von y = ${vertexForm(a, xs, ys)} an, indem du die Nullstellen berechnest.`,
       [numberField("x₁ =", p, "", 0), numberField("x₂ =", q, "", 0)],
       "",
-      `${fmt(a, 0)} · (x ${xs > 0 ? MINUS : "+"} ${fmt(Math.abs(xs), 1)})² = ${fmt(-ys, 2)} ⇒ (x ${xs > 0 ? MINUS : "+"} ${fmt(Math.abs(xs), 1)})² = ${fmt(-ys / a, 2)}.`,
+      a === 1
+        ? `${shiftedSquare(xs, 1)} = ${fmt(-ys, 2)}.`
+        : `${times(a, shiftedSquare(xs, 1), 0)} = ${fmt(-ys, 2)} ⇒ ${shiftedSquare(xs, 1)} = ${fmt(-ys / a, 2)}.`,
       `Nullstellen <strong>${fmt(p, 0)}</strong> und <strong>${fmt(q, 0)}</strong>: y = ${factorForm(a, p, q)}.`,
       { a, p, q },
       { anyOrder: [0, 1] },

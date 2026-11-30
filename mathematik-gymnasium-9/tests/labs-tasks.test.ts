@@ -130,6 +130,9 @@ describe("Labore", () => {
         expect(svg, `${lesson.id} draws Infinity`).not.toContain("Infinity");
         expect(svg, `${lesson.id} writes a doubled sign at ${JSON.stringify(values)}`).not.toMatch(/[−+] [−-]\d|[−-] \+/);
         expect(svg, `${lesson.id} writes an ASCII minus at ${JSON.stringify(values)}`).not.toMatch(/>[^<]*(^|[\s(=|:])-\d[^<]*</);
+        const drawn = svg.replace(/<[^>]+>/g, " ");
+        expect(drawn, `${lesson.id} writes a negative factor without brackets at ${JSON.stringify(values)}`).not.toMatch(/· −/);
+        expect(drawn, `${lesson.id} writes a coefficient 1 at ${JSON.stringify(values)}`).not.toMatch(/(?<![\d,.])1[a-z√]/);
         // text() escapes its content: an entity passed in would be drawn literally.
         expect(svg, `${lesson.id} draws an escaped entity`).not.toMatch(/&amp;[a-z#0-9]+;|&lt;[a-z/]/i);
       }
@@ -368,6 +371,54 @@ describe("Aufgaben", () => {
         }
       }
     }
+  });
+
+  it("write terms the way a textbook does: no 1x, no − 1 ·, no + 0, no thousands point", () => {
+    // `(?<![\d,.])1` keeps 10x, 2,1x and 0,1x out; the HTML tags become spaces, so a
+    // stacked fraction 1/x is no "1x". A factor 1 in front of a variable or a bracket
+    // with one is flagged, a substitution such as "4 · 1 · (−2)" is not.
+    const notations: Array<[RegExp, string]> = [
+      [/(?<![\d,.])1[a-zα-ω√]/, "coefficient 1"],
+      [/(?<!· )(?<![\d,.])1 · [([]*[a-z]/, "factor 1"],
+      [/[+−] 0(?![\d,.])/, "zero term"],
+      [/· −/, "negative factor without brackets"],
+      [/(?<![\d,.])1 (Erwachsene|Jugendliche|Kinder|Personen|Karten|Lösungen|Nullstellen|Schnittpunkte|Ergebnisse|Schritte)\b/, "plural after 1"],
+      [/\d\.\d{3}(?!\d)/, "thousands point"],
+    ];
+    const problems = new Map<string, string>();
+    for (const lesson of ALL_LESSONS) {
+      for (const generator of lesson.exercises) {
+        for (const level of [1, 2] as const) {
+          for (let counter = 1; counter <= 300; counter++) {
+            const rng = createRng(seedFrom(`${lesson.id}:${level}:${counter}`));
+            const task = generator.make(rng, level);
+            const texts = [
+              task.prompt,
+              ...task.given,
+              ...task.steps,
+              task.formulaHint ?? "",
+              task.feedbackHint ?? "",
+              ...task.fields.flatMap((field) =>
+                field.kind === "choice"
+                  ? [field.label, ...field.options]
+                  : [field.label, ...(field.slips ?? []).map((slip) => slip.hint)],
+              ),
+            ].map((html) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " "));
+            for (const text of texts) {
+              for (const [pattern, name] of notations) {
+                const key = `${generator.id} L${level}: ${name}`;
+                const hit = text.match(pattern);
+                if (hit && !problems.has(key)) {
+                  const at = hit.index ?? 0;
+                  problems.set(key, text.slice(Math.max(0, at - 30), at + 30));
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    expect(Object.fromEntries(problems)).toEqual({});
   });
 
   it("keeps the mathematics behind selected generators exact", () => {

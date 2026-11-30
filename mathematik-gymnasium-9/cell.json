@@ -16,7 +16,7 @@
   "retired_items": [
     {
       "id": "01K8G9A0000000000000000J02",
-      "reason": "Multi-part synthesis on the forms of a parabola, the factor a, the quadratic formula, the discriminant and one worked example. Every part is now its own card in qf-1-parameter to qf-7-darstellungsformen (its example 2x² − 8x + 6 is qf-3-aufgabe). One history must not be spread over several cards, so no successor declares replaces, and the old card leaves active reviews."
+      "reason": "Multi-part synthesis on the three forms of a parabola, the factor a, the quadratic formula, the discriminant and the worked example 2x² − 8x + 6. Every part is now its own card in qf-1-parameter to qf-7-darstellungsformen (the example is qf-3-aufgabe). One history must not be spread over several cards, so no successor declares replaces; the old card leaves active reviews."
     }
   ],
   "atoms": [
@@ -289,31 +289,31 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "x + 3, für x = 1 also 4",
-              "reason": "Das ist die erste binomische Formel; hier steht aber −6x."
+              "text": "für alle x",
+              "reason": "Die Wurzel ist nie negativ, x − 3 ist es für x < 3: √((x − 3)²) = |x − 3|."
             },
             {
-              "text": "|x − 9|, für x = 1 also 8",
-              "reason": "In der Klammer steht die Wurzel aus 9, also 3."
+              "text": "für x ≥ 0",
+              "reason": "Entscheidend ist das Vorzeichen von x − 3, nicht das von x."
             }
           ],
           "question_segments": [
             {
               "type": "text",
-              "text": "Vereinfache "
+              "text": "Für welche x gilt "
             },
             {
               "type": "math",
-              "tex": "\\sqrt{x^2 - 6x + 9}",
-              "speech": "Wurzel aus x Quadrat minus 6 x plus 9"
+              "tex": "\\sqrt{x^2 - 6x + 9} = x - 3",
+              "speech": "Wurzel aus x Quadrat minus 6 x plus 9 gleich x minus 3"
             },
             {
               "type": "text",
-              "text": " und berechne den Wert für x = 1."
+              "text": "?"
             }
           ],
-          "concept": "|x − 3|, für x = 1 also 2",
-          "sample_solution": "Zweite binomische Formel: x² − 6x + 9 = (x − 3)², also √((x − 3)²) = |x − 3|. Für x = 1: |1 − 3| = |−2| = 2.",
+          "concept": "für x ≥ 3",
+          "sample_solution": "Zweite binomische Formel: x² − 6x + 9 = (x − 3)², also √((x − 3)²) = |x − 3|. Das ist x − 3 genau dann, wenn x − 3 ≥ 0 ist, also für x ≥ 3.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qw-2-betrag"
         }
       ]
@@ -433,17 +433,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "−√16 ∈ ℝ und √12 ∈ ℚ",
-              "reason": "−√16 = −4 ist schon ganz, und √12 ist kein Bruch, weil 12 keine Quadratzahl ist."
+              "text": "√12 ∈ ℚ",
+              "reason": "3,46 ist nur ein gerundeter Wert; √12 selbst ist kein Bruch, weil 12 keine Quadratzahl ist."
             },
             {
-              "text": "−√16 ∈ ℕ und √12 ∈ ℝ",
-              "reason": "−4 ist negativ und darum keine natürliche Zahl."
+              "text": "√12 ∈ ℕ",
+              "reason": "Nur die Wurzel aus einer Quadratzahl ist natürlich; 12 ist keine."
             }
           ],
-          "question": "Ordne −√16 und √12 jeweils dem kleinsten passenden Zahlbereich ℕ, ℤ, ℚ oder ℝ zu.",
-          "concept": "−√16 ∈ ℤ und √12 ∈ ℝ",
-          "sample_solution": "−√16 = −4 ist eine ganze, aber keine natürliche Zahl: ℤ. 12 ist keine Quadratzahl, also ist √12 irrational und liegt nur in ℝ.",
+          "question": "Ordne √12 dem kleinsten passenden Zahlbereich ℕ, ℤ, ℚ oder ℝ zu.",
+          "concept": "√12 ∈ ℝ",
+          "sample_solution": "12 ist keine Quadratzahl, also ist √12 irrational: kein Bruch, darum nicht in ℚ, sondern nur in ℝ. Der Wert 3,464… bricht nicht ab und wird nicht periodisch.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qw-3-irrational"
         }
       ]
@@ -685,17 +685,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "√2 · √18 = √20 und √75 : √3 = √72",
-              "reason": "Radikanden werden multipliziert bzw. dividiert, nicht addiert bzw. subtrahiert."
+              "text": "√2 · √18 = √20",
+              "reason": "Radikanden werden multipliziert, nicht addiert."
             },
             {
-              "text": "√2 · √18 = 36 und √75 : √3 = 25",
+              "text": "√2 · √18 = 36",
               "reason": "Aus dem Produkt der Radikanden muss noch die Wurzel gezogen werden."
             }
           ],
-          "question": "Berechne ohne Taschenrechner √2 · √18 und √75 : √3.",
-          "concept": "√2 · √18 = 6 und √75 : √3 = 5",
-          "sample_solution": "√2 · √18 = √36 = 6 und √75 : √3 = √25 = 5.",
+          "question": "Berechne ohne Taschenrechner √2 · √18.",
+          "concept": "√2 · √18 = 6",
+          "sample_solution": "Radikanden multiplizieren: √2 · √18 = √36 = 6.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qw-5-produkt-quotient"
         }
       ]
@@ -1256,18 +1256,18 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "nach oben geöffnet, Scheitel S(2 | 4)",
-              "reason": "a = −0,5 ist negativ: Die Parabel ist nach unten geöffnet."
+              "text": "S(4 | 2)",
+              "reason": "Die x-Koordinate steht in der Klammer, die y-Koordinate am Ende."
             },
             {
-              "text": "nach unten geöffnet, Scheitel S(4 | 2)",
-              "reason": "Die x-Koordinate steht in der Klammer, die y-Koordinate am Ende."
+              "text": "S(0 | 4)",
+              "reason": "(x − 2)² verschiebt den Scheitel um 2 nach rechts; er liegt nicht auf der y-Achse."
             }
           ],
           "question_segments": [
             {
               "type": "text",
-              "text": "Gib Öffnung und Scheitel der Parabel "
+              "text": "Gib den Scheitel der Parabel "
             },
             {
               "type": "math",
@@ -1279,8 +1279,8 @@
               "text": " an."
             }
           ],
-          "concept": "nach unten geöffnet, Scheitel S(2 | 4)",
-          "sample_solution": "a = −0,5 < 0: nach unten geöffnet (und breiter als die Normalparabel). (x − 2)² bedeutet d = −2, also x_S = 2; e = 4. Scheitel S(2 | 4).",
+          "concept": "S(2 | 4)",
+          "sample_solution": "In y = a · (x + d)² + e steht (x − 2)² für d = −2, also x_S = −d = 2; e = 4. Scheitel S(2 | 4). Der Faktor −0,5 ändert nur Öffnung und Form.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qf-1-parameter"
         }
       ]
@@ -1712,12 +1712,12 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "für x < −1 oder x > 3; kleinster Wert −4",
-              "reason": "Die Parabel ist nach oben geöffnet und zwischen den Nullstellen negativ."
+              "text": "für x < −1 oder x > 3",
+              "reason": "Nach oben geöffnet: Außerhalb der Nullstellen ist f positiv, dazwischen negativ."
             },
             {
-              "text": "für −1 < x < 3; kleinster Wert −3",
-              "reason": "−3 ist f(0); der kleinste Wert liegt am Scheitel bei x = 1."
+              "text": "genau für −3 < x < 1",
+              "reason": "Die Nullstellen sind −1 und 3: (x + 1) wird 0 für x = −1."
             }
           ],
           "question_segments": [
@@ -1732,11 +1732,11 @@
             },
             {
               "type": "text",
-              "text": " negativ, und wie groß ist der kleinste Funktionswert?"
+              "text": " negativ?"
             }
           ],
-          "concept": "für −1 < x < 3; kleinster Wert −4",
-          "sample_solution": "Nullstellen −1 und 3, nach oben geöffnet: f(x) < 0 genau zwischen den Nullstellen. Scheitel in der Mitte bei x = 1: f(1) = 2 · (−2) = −4.",
+          "concept": "genau für −1 < x < 3",
+          "sample_solution": "Nullstellen −1 und 3, die Parabel ist nach oben geöffnet: Zwischen den Nullstellen liegt sie unter der x-Achse, also f(x) < 0 genau für −1 < x < 3.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qf-4-eigenschaften"
         }
       ]
@@ -2156,12 +2156,12 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "2x² − 12x + 5 und 2(x − 3)² − 8",
-              "reason": "Auch das Produkt 1 · 5 wird mit 2 multipliziert."
+              "text": "2(x − 3)² + 10",
+              "reason": "10 ist der y-Achsenabschnitt; die y-Koordinate des Scheitels ist f(3) = −8."
             },
             {
-              "text": "2x² − 12x + 10 und 2(x − 3)² + 10",
-              "reason": "Der Scheitel liegt bei x = 3 mit f(3) = 2 · 2 · (−2) = −8."
+              "text": "2(x − 3)² − 4",
+              "reason": "f(3) = 2 · (3 − 1) · (3 − 5) = −8: Auch der Faktor 2 gehört dazu."
             }
           ],
           "question_segments": [
@@ -2176,11 +2176,11 @@
             },
             {
               "type": "text",
-              "text": " in allgemeiner Form und in Scheitelpunktform."
+              "text": " in Scheitelpunktform."
             }
           ],
-          "concept": "2x² − 12x + 10 und 2(x − 3)² − 8",
-          "sample_solution": "Ausmultiplizieren: 2 · (x² − 6x + 5) = 2x² − 12x + 10. Scheitel in der Mitte der Nullstellen bei x = 3 mit f(3) = −8, also f(x) = 2(x − 3)² − 8.",
+          "concept": "2(x − 3)² − 8",
+          "sample_solution": "Der Scheitel liegt in der Mitte der Nullstellen 1 und 5 bei x = 3, f(3) = 2 · 2 · (−2) = −8, also f(x) = 2(x − 3)² − 8.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=qf-7-darstellungsformen"
         }
       ]
@@ -3164,17 +3164,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "P(A ∪ B) = 1 und P(keines) = 0",
-              "reason": "Der Schnitt 0,24 muss abgezogen werden."
+              "text": "P(keines) = 0,4",
+              "reason": "1 − P(A) = 0,4 ist nur Ā; keines heißt Ā ∩ B̄, also 1 − P(A ∪ B)."
             },
             {
-              "text": "P(A ∪ B) = 0,76 und P(keines) = 0,76",
-              "reason": "„Keines“ ist das Gegenereignis: 1 − 0,76 = 0,24."
+              "text": "P(keines) = 0,76",
+              "reason": "0,76 ist P(A ∪ B); keines ist das Gegenereignis: 1 − 0,76."
             }
           ],
-          "question": "Es gilt P(A) = 0,6, P(B) = 0,4 und P(A ∩ B) = 0,24. Berechne P(A ∪ B) und die Wahrscheinlichkeit, dass keines der Ereignisse eintritt.",
-          "concept": "P(A ∪ B) = 0,76 und P(keines) = 0,24",
-          "sample_solution": "P(A ∪ B) = 0,6 + 0,4 − 0,24 = 0,76. Keines: P(Ā ∩ B̄) = 1 − 0,76 = 0,24.",
+          "question": "Es gilt P(A) = 0,6, P(B) = 0,4 und P(A ∩ B) = 0,24. Mit welcher Wahrscheinlichkeit tritt keines der beiden Ereignisse ein?",
+          "concept": "P(keines) = 0,24",
+          "sample_solution": "Additionssatz: P(A ∪ B) = 0,6 + 0,4 − 0,24 = 0,76. Keines ist das Gegenereignis: P(Ā ∩ B̄) = 1 − 0,76 = 0,24.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=wv-3-additionssatz"
         }
       ]
@@ -3870,17 +3870,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "a = −8 und f(−2) = 16",
-              "reason": "2³ = 8, also a = −16 : 8 = −2."
+              "text": "f(−2) = 64",
+              "reason": "a = −16 : 2³ = −2, nicht −16 : 2 = −8."
             },
             {
-              "text": "a = −2 und f(−2) = 4",
-              "reason": "Punktsymmetrie: f(−2) = −f(2) = 16."
+              "text": "f(−2) = 12",
+              "reason": "(−2)³ = −8, nicht 3 · (−2) = −6."
             }
           ],
-          "question": "Der Graph von f(x) = a · x³ geht durch den Punkt (2 | −16). Bestimme a und f(−2).",
-          "concept": "a = −2 und f(−2) = 16",
-          "sample_solution": "−16 = a · 2³ = 8a, also a = −2. Der Graph ist punktsymmetrisch zum Ursprung: f(−2) = −f(2) = 16.",
+          "question": "Der Graph von f(x) = a · x³ geht durch den Punkt (2 | −16). Bestimme f(−2).",
+          "concept": "f(−2) = 16",
+          "sample_solution": "Bei ungeradem Exponenten ist der Graph punktsymmetrisch zum Ursprung: f(−2) = −f(2) = 16. Ebenso mit a: −16 = 8a, a = −2, f(−2) = −2 · (−8) = 16.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=pf-1-graphen"
         }
       ]
@@ -4148,12 +4148,12 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "x hoch 4/3, für x = 16 also 40,3",
-              "reason": "Der Wurzelexponent steht im Nenner."
+              "text": "x hoch 4/3",
+              "reason": "Der Wurzelexponent steht im Nenner, nicht im Zähler."
             },
             {
-              "text": "x hoch 3/4, für x = 16 also 12",
-              "reason": "16 hoch 3/4 = (∜16)³ = 2³ = 8; 16 · 3/4 multipliziert falsch."
+              "text": "x hoch 12",
+              "reason": "Die vierte Wurzel teilt den Exponenten durch 4; 3 · 4 wäre (x³)⁴."
             }
           ],
           "question_segments": [
@@ -4168,11 +4168,11 @@
             },
             {
               "type": "text",
-              "text": " als Potenz und berechne den Wert für x = 16."
+              "text": " für x ≥ 0 als Potenz."
             }
           ],
-          "concept": "x hoch 3/4, für x = 16 also 8",
-          "sample_solution": "∜(x³) = x hoch 3/4. Für x = 16: (∜16)³ = 2³ = 8.",
+          "concept": "x hoch 3/4",
+          "sample_solution": "Der Wurzelexponent 4 kommt in den Nenner, der Exponent 3 in den Zähler: ∜(x³) = x hoch 3/4.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=pf-3-rationale-exponenten"
         }
       ]
@@ -5036,17 +5036,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "etwa 8,66 cm und 5 cm",
-              "reason": "Der Sinus gehört zur Gegenkathete: 10 cm · sin 30° = 5 cm."
+              "text": "Ankathete = 5 cm",
+              "reason": "Der Sinus gehört zur Gegenkathete; die Ankathete ist 10 cm · cos 30°."
             },
             {
-              "text": "5 cm und 5 cm",
-              "reason": "cos 30° ≈ 0,866, nicht 0,5."
+              "text": "Ankathete ≈ 11,55 cm",
+              "reason": "Die Hypotenuse ist die längste Seite: 10 cm · cos 30°, nicht 10 cm : cos 30°."
             }
           ],
-          "question": "Im rechtwinkligen Dreieck sind die Hypotenuse 10 cm und α = 30° gegeben. Berechne Gegenkathete und Ankathete von α.",
-          "concept": "5 cm und etwa 8,66 cm",
-          "sample_solution": "Gegenkathete = 10 cm · sin 30° = 5 cm; Ankathete = 10 cm · cos 30° ≈ 8,66 cm.",
+          "question": "Im rechtwinkligen Dreieck sind die Hypotenuse 10 cm und α = 30° gegeben. Berechne die Ankathete von α.",
+          "concept": "Ankathete ≈ 8,66 cm",
+          "sample_solution": "cos α = Ankathete : Hypotenuse, also Ankathete = 10 cm · cos 30° ≈ 8,66 cm.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=tr-2-sin-cos-tan"
         }
       ]
@@ -5162,17 +5162,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "cos α = 0,4 und tan α = 1,5",
-              "reason": "Nicht sin α + cos α = 1, sondern (sin α)² + (cos α)² = 1."
+              "text": "tan α = 1,5",
+              "reason": "Nicht sin α + cos α = 1, sondern (sin α)² + (cos α)² = 1: cos α = 0,8."
             },
             {
-              "text": "cos α = 0,8 und tan α = 1,33",
-              "reason": "tan α = sin α : cos α = 0,6 : 0,8."
+              "text": "tan α = 1,33",
+              "reason": "tan α = sin α : cos α = 0,6 : 0,8, nicht umgekehrt."
             }
           ],
-          "question": "Für einen spitzen Winkel gilt sin α = 0,6. Berechne cos α und tan α, ohne den Winkel zu bestimmen.",
-          "concept": "cos α = 0,8 und tan α = 0,75",
-          "sample_solution": "cos α = √(1 − 0,36) = √0,64 = 0,8; tan α = 0,6 : 0,8 = 0,75.",
+          "question": "Für einen spitzen Winkel gilt sin α = 0,6. Berechne tan α, ohne den Winkel zu bestimmen.",
+          "concept": "tan α = 0,75",
+          "sample_solution": "cos α = √(1 − 0,36) = √0,64 = 0,8, also tan α = sin α : cos α = 0,6 : 0,8 = 0,75.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=tr-3-zusammenhaenge"
         }
       ]
@@ -5510,17 +5510,17 @@
           "materiality": "material",
           "choice_distractors": [
             {
-              "text": "γ = 70° und a ≈ 9,81 cm",
-              "reason": "Verhältnis vertauscht: a : sin α = c : sin γ."
+              "text": "a ≈ 9,81 cm",
+              "reason": "Verhältnis vertauscht: a = c · sin α : sin γ, nicht c · sin γ : sin α."
             },
             {
-              "text": "γ = 80° und a ≈ 6,22 cm",
-              "reason": "Die Winkelsumme ergibt γ = 180° − 50° − 60° = 70°."
+              "text": "a ≈ 6,22 cm",
+              "reason": "Die Winkelsumme ergibt γ = 180° − 50° − 60° = 70°, nicht 80°."
             }
           ],
-          "question": "Im Dreieck ABC sind c = 8 cm, α = 50° und β = 60° gegeben. Berechne γ und a.",
-          "concept": "γ = 70° und a ≈ 6,52 cm",
-          "sample_solution": "γ = 180° − 50° − 60° = 70°. a = 8 cm · sin 50° : sin 70° ≈ 6,52 cm.",
+          "question": "Im Dreieck ABC sind c = 8 cm, α = 50° und β = 60° gegeben. Berechne a.",
+          "concept": "a ≈ 6,52 cm",
+          "sample_solution": "Zuerst γ = 180° − 50° − 60° = 70°, dann a : sin α = c : sin γ, also a = 8 cm · sin 50° : sin 70° ≈ 6,52 cm.",
           "source_link": "https://academy.zam-os.org/mathematik-gymnasium-9/#lesson=sk-2-sinussatz"
         }
       ]
