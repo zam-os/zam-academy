@@ -104,7 +104,7 @@ const rightTriangle: LabView = {
     out += angleMark(C, B, A, 16, "lab-angle", true);
     out += sideLabel(C, B, `a = ${fmt(v.a, 1)}`, 16);
     out += sideLabel(A, C, `b = ${fmt(v.b, 1)}`, 16);
-    out += sideLabel(A, B, `c ≈ ${fmt(c, 2)}`, 18, "lab-text-ok");
+    out += text((A.x + B.x) / 2 + 10, (A.y + B.y) / 2 - 6, `c ≈ ${fmt(c, 2)}`, "lab-text-ok", "start");
     out += handle("B", B.x, B.y, "Ecke B");
     out += handle("A", A.x, A.y, "Ecke A", "lab-handle lab-handle-b");
     out += infoBox(505, 80, [

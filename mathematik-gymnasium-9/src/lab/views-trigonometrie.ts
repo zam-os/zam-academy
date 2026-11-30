@@ -38,7 +38,7 @@ const ratioAngle: LabView = {
     out += angleMark(A, C, B, 30, "lab-angle-ok");
     out += angleMark(C, A, B, 14, "lab-angle", true);
     out += sideLabel(A, C, "Ankathete", 16, "lab-text-small");
-    out += sideLabel(B, C, "Gegenkathete", 16, "lab-text-small");
+    out += text(C.x + 8, (C.y + B.y) / 2 + 4, "Gegenkathete", "lab-text-small", "start");
     out += text(A.x + 36, A.y - 8, "α", "lab-text-ok");
     out += handle("C", C.x, C.y, "Ecke C (Ankathete)");
     out += handle("B", B.x, B.y, "Ecke B (Gegenkathete)", "lab-handle lab-handle-b");
@@ -64,8 +64,8 @@ const sinCosTan: LabView = {
     out += line(C.x, C.y, B.x, B.y, "lab-side-b");
     out += angleMark(A, C, B, 30, "lab-angle-ok");
     out += angleMark(C, B, A, 14, "lab-angle", true);
-    out += sideLabel(B, A, `H = ${fmt(v.c, 1)}`, 16, "lab-text-ok");
-    out += sideLabel(B, C, `GK ≈ ${fmt(v.c * sinD(v.alpha), 2)}`, 34, "lab-text-b");
+    out += text((A.x + B.x) / 2 - 10, (A.y + B.y) / 2 - 8, `H = ${fmt(v.c, 1)}`, "lab-text-ok", "end");
+    out += text(C.x + 8, (C.y + B.y) / 2 + 4, `GK ≈ ${fmt(v.c * sinD(v.alpha), 2)}`, "lab-text-b", "start");
     out += sideLabel(A, C, `AK ≈ ${fmt(v.c * cosD(v.alpha), 2)}`, 16, "lab-text-a");
     out += handle("B", B.x, B.y, "Ecke B");
     out += infoBox(505, 70, [
