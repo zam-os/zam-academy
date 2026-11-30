@@ -30,7 +30,7 @@ records source checks and the approved transfer of two Grade 7 card histories.
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5312/biologie-gymnasium-8/
+npm run dev         # http://localhost:5313/biologie-gymnasium-8/
 npm run typecheck
 npm test
 npm run build
