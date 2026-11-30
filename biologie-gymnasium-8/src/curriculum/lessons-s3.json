@@ -1,0 +1,546 @@
+[
+  {
+    "id": "b8-pubertaet",
+    "lb": 3,
+    "title": "Pubertät und Körperbilder",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Zwei Menschen im selben Alter entwickeln sich unterschiedlich. Hormone steuern Veränderungen, und Medien prägen Erwartungen an Aussehen und Auftreten.",
+    "paragraphs": [
+      "In der Pubertät aktiviert das Gehirn über Hormone die Eierstöcke oder Hoden. Die Geschlechtsorgane reifen. Je nach Körper können Brustwachstum, erste Menstruation, Produktion von Spermien, Stimmbruch oder stärkere Körperbehaarung einsetzen. Zeitpunkt, Reihenfolge und Tempo unterscheiden sich von Mensch zu Mensch.",
+      "Auch Gefühle, Beziehungen, das Bedürfnis nach Selbstständigkeit und der Umgang mit dem eigenen Körper können sich verändern. Hormone wirken dabei mit. Erfahrungen, Freundschaften und die Umgebung beeinflussen ebenfalls, wie jemand diese Zeit erlebt.",
+      "Körperliche Entwicklung, Geschlechtsidentität und sexuelle Orientierung beschreiben unterschiedliche Aspekte einer Person. Bilder in sozialen Medien sind oft ausgewählt, gefiltert oder bearbeitet. Rollenbilder und Werbung können Erwartungen erzeugen. Unterschiede zwischen Menschen sind Teil der Entwicklung."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an zwei Beispielen, wie sich Körper und Gefühle in der Pubertät verändern können.",
+        "hints": [
+          "Welche körperliche Veränderung kannst du nennen?",
+          "Welche sozialen Einflüsse können mitwirken?"
+        ],
+        "model": "Ein Wachstumsschub oder stärkere Körperbehaarung kann eintreten. Gefühle können intensiver werden, zum Beispiel in neuen Freundschaften. Hormone wirken mit, ebenso Erfahrungen und die Umgebung.",
+        "criteria": [
+          "Ich nenne eine körperliche Veränderung.",
+          "Ich nenne eine psychische oder soziale Veränderung.",
+          "Ich berücksichtige individuelle Unterschiede oder mehrere Einflüsse."
+        ]
+      },
+      "2": {
+        "prompt": "Eine fiktive Anzeige sagt: »Dein Körper sollte mit 14 so aussehen.« Erkläre zwei Probleme mit der Aussage.",
+        "hints": [
+          "Wie repräsentativ ist ein ausgewähltes Bild?",
+          "Wie verläuft Entwicklung im selben Alter?"
+        ],
+        "model": "Die Anzeige nutzt ein ausgewähltes und möglicherweise bearbeitetes Bild, um eine Erwartung zu erzeugen. Menschen entwickeln sich unterschiedlich schnell. Die Anzeige liefert keinen biologisch begründeten Maßstab für das Alter.",
+        "criteria": [
+          "Ich prüfe die Medienabsicht.",
+          "Ich begründe die biologische Vielfalt.",
+          "Ich wende beides auf den Satz an."
+        ]
+      }
+    },
+    "figures": [
+      "pubertaet"
+    ],
+    "example": "Ein Beitrag zeigt scheinbar bei allen Gleichaltrigen dasselbe Aussehen. Die gezeigten Bilder wurden ausgewählt und stellen unterschiedliche Körper und Entwicklungsverläufe kaum dar. Ein einzelnes Bild eignet sich deshalb schlecht als Maßstab.",
+    "takeaway": "Pubertät umfasst körperliche und psychische Veränderungen. Entwicklungstempo und Selbstbild können sich individuell unterscheiden.",
+    "quiz": {
+      "question": "Welche Schlussfolgerung passt zu zwei verschieden weit entwickelten Gleichaltrigen?",
+      "answer": "Entwicklung kann im selben Alter unterschiedlich weit sein.",
+      "wrong": [
+        "Eine Abweichung vom Bild in der Werbung beweist eine Erkrankung.",
+        "Nur Hormone bestimmen alle Gefühle und Entscheidungen."
+      ],
+      "explanation": "Der Beginn und Verlauf der Pubertät sind individuell."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Veränderung oder Erwartung?",
+      "instruction": "Ordne die Beispiele zu.",
+      "categories": [
+        "Körperliche Veränderung",
+        "Psychosoziale Entwicklung",
+        "Medialer Einfluss"
+      ],
+      "entries": [
+        {
+          "text": "Eine Stimme wird im Verlauf der Pubertät tiefer.",
+          "target": 0,
+          "feedback": "Der Kehlkopf und die Stimmlippen verändern sich."
+        },
+        {
+          "text": "Eine Person möchte mehr Entscheidungen selbst treffen.",
+          "target": 1,
+          "feedback": "Selbstständigkeit gehört zur psychosozialen Entwicklung."
+        },
+        {
+          "text": "Ein Filter verändert die Haut und die Körperform im Bild.",
+          "target": 2,
+          "feedback": "Das gezeigte Bild kann Erwartungen an das Aussehen beeinflussen."
+        },
+        {
+          "text": "Die erste Menstruation setzt ein.",
+          "target": 0,
+          "feedback": "Das ist ein möglicher körperlicher Entwicklungsschritt."
+        }
+      ],
+      "conclusion": "Körper, Gefühle und Medien wirken auf das Selbstbild, lassen sich aber als Faktoren unterscheiden."
+    }
+  },
+  {
+    "id": "b8-zyklus",
+    "lb": 3,
+    "title": "Der Menstruationszyklus",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Verfolge parallel, was im Eierstock und in der Gebärmutter geschieht und wie Hormone die beiden Abläufe verbinden.",
+    "paragraphs": [
+      "Der erste Blutungstag ist Tag eins des Zyklus. Ein Teil der Gebärmutterschleimhaut wird abgestoßen. Im Eierstock fördert FSH aus der Hirnanhangdrüse die Reifung eines Follikels, in dem eine Eizelle liegt. Der wachsende Follikel bildet Östrogene, die den Aufbau der Schleimhaut fördern.",
+      "Ein starker LH-Anstieg löst den Eisprung aus. Die Eizelle gelangt in den Eileiter. Aus dem verbleibenden Follikel entsteht der Gelbkörper. Er bildet vor allem Progesteron, das die Gebärmutterschleimhaut auf eine mögliche Einnistung vorbereitet und ihren Erhalt unterstützt.",
+      "Entwickelt sich keine Schwangerschaft, bildet sich der Gelbkörper zurück. Progesteron und Östrogene sinken, die Schleimhaut wird teilweise abgestoßen und eine neue Blutung beginnt. Die Phasen können unterschiedlich lang sein. Das vereinfachte Schaubild eignet sich zur Erklärung der Reihenfolge."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "zyklus"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Zusammenhang zwischen FSH, LH und der Aufgabe des Gelbkörpers.",
+        "hints": [
+          "Was geschieht im Eierstock vor dem Eisprung?",
+          "Worauf wirkt Progesteron?"
+        ],
+        "model": "FSH unterstützt die Reifung eines Follikels. Ein LH-Anstieg löst den Eisprung aus. Danach bildet der Gelbkörper Progesteron und unterstützt so die Gebärmutterschleimhaut.",
+        "criteria": [
+          "Ich ordne FSH richtig zu.",
+          "Ich ordne LH richtig zu.",
+          "Ich ordne Progesteron und seine Wirkung richtig zu."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Kalender behauptet, dass der Eisprung immer an einem festen Tag stattfindet. Begründe, was an einem solchen Modell hilfreich ist und wo seine Grenze liegt.",
+        "hints": [
+          "Was zeigt das Modell zur Reihenfolge?",
+          "Was kann von Zyklus zu Zyklus variieren?"
+        ],
+        "model": "Ein Kalenderbild zeigt gut die Abfolge von Follikelreifung, Eisprung und Gelbkörperphase. Die Dauer der Phasen kann zwischen Personen und Zyklen schwanken. Aus einem Modelltag lässt sich deshalb kein sicherer Eisprungstermin bestimmen.",
+        "criteria": [
+          "Ich nenne einen Modellnutzen.",
+          "Ich erkläre die variable Dauer.",
+          "Ich beurteile den Anspruch des Kalenders."
+        ]
+      }
+    },
+    "figures": [
+      "zyklus"
+    ],
+    "lab": "zyklus",
+    "example": "In einem Zyklus fällt der LH-Anstieg später aus als in einem anderen. Auch der Eisprung kann später liegen. Eine feste Tageszahl eignet sich deshalb kaum als Vorhersage oder als alleinige Verhütungsmethode.",
+    "takeaway": "FSH fördert die Follikelreifung, LH löst den Eisprung aus, Progesteron aus dem Gelbkörper unterstützt die Schleimhaut.",
+    "quiz": {
+      "question": "Welches Hormonsignal löst den Eisprung unmittelbar aus?",
+      "answer": "Ein starker Anstieg von LH.",
+      "wrong": [
+        "Ein Abfall von LH am ersten Blutungstag.",
+        "Die Progesteronabgabe des Gelbkörpers vor seiner Entstehung."
+      ],
+      "explanation": "Der LH-Anstieg geht dem Eisprung voraus."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom ersten Blutungstag zur nächsten Blutung",
+      "instruction": "Ordne die Schritte in einem vereinfachten Zyklus ohne Schwangerschaft.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Die Blutung beginnt, ein neuer Follikel reift heran.",
+          "target": 0,
+          "feedback": "Der erste Blutungstag ist der Zyklusbeginn."
+        },
+        {
+          "text": "Der reifende Follikel bildet Östrogene, die Schleimhaut wächst.",
+          "target": 1,
+          "feedback": "Der Aufbau bereitet die Gebärmutter vor."
+        },
+        {
+          "text": "Ein LH-Anstieg löst den Eisprung aus.",
+          "target": 2,
+          "feedback": "Aus dem verbleibenden Follikel entsteht danach der Gelbkörper."
+        },
+        {
+          "text": "Der Gelbkörper bildet sich zurück, wenn sich keine Schwangerschaft entwickelt.",
+          "target": 3,
+          "feedback": "Die Hormonspiegel fallen und eine neue Blutung folgt."
+        }
+      ],
+      "conclusion": "Der Zyklus verbindet Vorgänge in Gehirn, Eierstock und Gebärmutter."
+    }
+  },
+  {
+    "id": "b8-schwangerschaft",
+    "lb": 3,
+    "title": "Schwangerschaft und Plazenta",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Lerne, wie sich eine Schwangerschaft entwickelt und welche Stoffe zwischen der schwangeren Person und dem Ungeborenen ausgetauscht werden.",
+    "paragraphs": [
+      "Bei einer Befruchtung verschmelzen Eizelle und Spermium meist im Eileiter. Während sich die Zellen teilen, gelangt der frühe Keim in die Gebärmutter. Eine Schwangerschaft beginnt mit der Einnistung in die Gebärmutterschleimhaut. Nach der frühen Embryonalentwicklung wird das Ungeborene als Fötus bezeichnet.",
+      "In der Plazenta liegen mütterlicher Blutraum und kindliche Gefäße dicht beieinander. Die beiden Blutkreisläufe bleiben normalerweise getrennt. Sauerstoff und viele Nährstoffe können zum Kind gelangen, Kohlenstoffdioxid und andere Stoffwechselprodukte in die Gegenrichtung. Die Nabelschnur verbindet das Kind mit der Plazenta.",
+      "Die Austauschfläche lässt auch manche schädlichen Stoffe passieren, darunter Alkohol und Bestandteile von Tabakrauch. Alkohol wegzulassen und Rauch zu meiden schützt die Entwicklung. Schon vor einer geplanten Schwangerschaft können ärztliche Beratung, Impfstatus und Folsäure Thema sein. Fachleute beraten zu Medikamenten und Vorsorge."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "schwangerschaft"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie Sauerstoff zum Kind und Kohlenstoffdioxid von ihm weg gelangen.",
+        "hints": [
+          "Wo liegen die Bluträume nahe beieinander?",
+          "In welche Richtung geht jeweils der Stoff?"
+        ],
+        "model": "An der Plazenta gelangt Sauerstoff in die kindlichen Gefäße und über die Nabelschnur zum Kind. Kohlenstoffdioxid nimmt die Gegenrichtung. Blut aus beiden Kreisläufen mischt sich dabei normalerweise nicht.",
+        "criteria": [
+          "Ich nenne Plazenta und Nabelschnur.",
+          "Ich gebe beide Richtungen richtig an.",
+          "Ich unterscheide Austausch und Blutvermischung."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die fiktive Behauptung, die Plazenta halte jeden schädlichen Stoff zurück. Beziehe einen Vorsorgeschritt ein.",
+        "hints": [
+          "Welche Stoffe sind ein Gegenbeispiel?",
+          "Was folgt daraus für eine Entscheidung?"
+        ],
+        "model": "Alkohol kann die Austauschfläche passieren und die Entwicklung schädigen. Deshalb schützt Alkoholverzicht. Bei Arzneimitteln berät eine Fachperson, welche Mittel in der jeweiligen Situation geeignet sind.",
+        "criteria": [
+          "Ich widerlege die Verallgemeinerung mit einem Beispiel.",
+          "Ich erkläre die Rolle der Austauschfläche.",
+          "Ich begründe einen Vorsorgeschritt."
+        ]
+      }
+    },
+    "figures": [
+      "schwangerschaft"
+    ],
+    "lab": "plazenta",
+    "example": "Die Blutkreisläufe vermischen sich normalerweise nicht. Trotzdem kann Alkohol aus dem mütterlichen Blut über die Plazenta zum Ungeborenen gelangen. Getrennte Kreisläufe schließen einen Stoffaustausch also keineswegs aus.",
+    "takeaway": "Die Plazenta vermittelt Stoffaustausch zwischen normalerweise getrennten Kreisläufen. Vorsorge und das Meiden schädlicher Stoffe schützen die Entwicklung.",
+    "quiz": {
+      "question": "Wie erhält ein Ungeborenes Sauerstoff?",
+      "answer": "Sauerstoff gelangt über die Plazenta aus dem mütterlichen Blut in kindliche Gefäße.",
+      "wrong": [
+        "Das Ungeborene atmet Luft durch seine Lunge.",
+        "Mütterliches Blut strömt direkt durch die Nabelschnur in das Herz des Kindes."
+      ],
+      "explanation": "Sauerstoff überquert die Austauschfläche, obwohl die Blutkreisläufe getrennt sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was geschieht an der Plazenta?",
+      "instruction": "Ordne die Beispiele zu.",
+      "categories": [
+        "Zum Kind",
+        "Zur schwangeren Person",
+        "Vorsorgeschritt"
+      ],
+      "entries": [
+        {
+          "text": "Sauerstoff gelangt in kindliche Gefäße.",
+          "target": 0,
+          "feedback": "Der Sauerstoff dient dem kindlichen Stoffwechsel."
+        },
+        {
+          "text": "Kohlenstoffdioxid wird aus kindlichem Blut abgegeben.",
+          "target": 1,
+          "feedback": "Es gelangt über die Plazenta in den mütterlichen Kreislauf."
+        },
+        {
+          "text": "Alkohol kann die Austauschfläche passieren.",
+          "target": 0,
+          "feedback": "Die Plazenta hält Alkohol nicht vollständig zurück."
+        },
+        {
+          "text": "Bei einem Termin die Einnahme eines Medikaments besprechen.",
+          "target": 2,
+          "feedback": "Fachleute können Nutzen und Risiken einordnen."
+        }
+      ],
+      "conclusion": "Stoffe wechseln über die Austauschfläche in beide Richtungen. Vorsorge berücksichtigt diesen Austausch."
+    }
+  },
+  {
+    "id": "b8-verhuetung",
+    "lb": 3,
+    "title": "Verhütung und Familienplanung",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Vergleiche, an welcher Stelle verschiedene Methoden ansetzen und was zu einer verantwortungsvollen Entscheidung gehört.",
+    "paragraphs": [
+      "Ein Kondom bildet eine Barriere, die Spermien zurückhält. Es senkt bei korrekter Anwendung zusätzlich das Risiko vieler sexuell übertragbarer Infektionen. Fehler bei der Anwendung können den Schutz verringern. Hormonelle Methoden wirken je nach Präparat unterschiedlich. Viele Pillen hemmen den Eisprung und machen den Schleim am Gebärmutterhals schwerer passierbar.",
+      "Eine Kupferspirale wird ärztlich in die Gebärmutter eingesetzt. Freigesetztes Kupfer beeinträchtigt unter anderem Spermien und erschwert die Befruchtung. Sie wirkt langfristig ohne Hormone, kann aber Blutungen verstärken. Kondom, Pille und Kupferspirale unterscheiden sich in Aufwand, Wirkungsweise, Nebenwirkungen und Schutz vor Infektionen.",
+      "Entscheidungen über Verhütung und Kinderwunsch sind persönlich. Beteiligte können Wünsche und Verantwortung besprechen und sich fachlich beraten lassen. Bei ungewollter Schwangerschaft kann eine Schwangerschaftsberatungsstelle über Hilfen, Optionen und einen möglichen Schwangerschaftsabbruch informieren. Bei unerfülltem Kinderwunsch kann ärztliche Beratung Ursachen und Möglichkeiten klären."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "verhuetung"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Kondom und Pille in Wirkungsweise, Anwendung und STI-Schutz.",
+        "hints": [
+          "Welche Methode wirkt als Barriere?",
+          "Welche Unterschiede gibt es beim STI-Schutz?"
+        ],
+        "model": "Ein Kondom hält Spermien zurück und senkt das Risiko vieler STI, wenn es korrekt benutzt wird. Viele Pillen hemmen den Eisprung und müssen regelmäßig eingenommen werden. Sie bieten keinen STI-Schutz.",
+        "criteria": [
+          "Ich erkläre beide Wirkungsweisen.",
+          "Ich unterscheide die Anwendung.",
+          "Ich vergleiche den STI-Schutz."
+        ]
+      },
+      "2": {
+        "prompt": "In einer fiktiven Beratung sind langfristiger, hormonfreier Schutz und zusätzlicher STI-Schutz wichtig. Wäge die Eigenschaften zweier Methoden ab.",
+        "hints": [
+          "Welche Vergleichskriterien nennt der Fall?",
+          "Was kann jede Methode beitragen?"
+        ],
+        "model": "Eine Kupferspirale schützt langfristig ohne Hormone vor Schwangerschaft, braucht aber einen ärztlichen Eingriff und schützt nicht vor STI. Ein Kondom wirkt beim jeweiligen Kontakt als Barriere und senkt das STI-Risiko. Die Kriterien sprechen dafür, beide Eigenschaften getrennt zu besprechen.",
+        "criteria": [
+          "Ich ordne langfristigen Schutz zu.",
+          "Ich ordne STI-Schutz zu.",
+          "Ich berücksichtige einen Nachteil oder Aufwand."
+        ]
+      }
+    },
+    "figures": [
+      "verhuetung"
+    ],
+    "lab": "vergleich",
+    "example": "In einem fiktiven Beratungsgespräch sind Schwangerschaftsschutz, Abstand von Hormonen und STI-Schutz wichtig. Das Kondom ist eine hormonfreie Barriere mit zusätzlichem STI-Schutz. Die Kupferspirale wirkt ohne Hormone langfristig. Die Wahl hängt davon ab, welche Eigenschaften zur Situation passen.",
+    "takeaway": "Vergleiche Wirkungsort, Anwendung, gesundheitliche Aspekte und STI-Schutz. Entscheidungen brauchen freiwillige Zustimmung und verlässliche Informationen.",
+    "quiz": {
+      "question": "Welche Methode bildet eine Barriere und kann zugleich das STI-Risiko senken?",
+      "answer": "Ein korrekt angewandtes Kondom.",
+      "wrong": [
+        "Eine Kupferspirale.",
+        "Eine Pille, die den Eisprung hemmt."
+      ],
+      "explanation": "Ein Kondom verringert den Kontakt mit Körperflüssigkeiten und Schleimhäuten und hält Spermien zurück."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkungsweise zuordnen",
+      "instruction": "Welche der hier verglichenen Methoden passt jeweils?",
+      "categories": [
+        "Kondom",
+        "Viele hormonelle Pillen",
+        "Kupferspirale"
+      ],
+      "entries": [
+        {
+          "text": "Die Barriere trennt Körperflüssigkeiten beim Kontakt.",
+          "target": 0,
+          "feedback": "Ein korrekt verwendetes Kondom wirkt als Barriere."
+        },
+        {
+          "text": "Durch Hormone wird der Eisprung unterdrückt.",
+          "target": 1,
+          "feedback": "Das ist die Hauptwirkung vieler hormoneller Pillen."
+        },
+        {
+          "text": "Freigesetztes Kupfer beeinträchtigt Spermien.",
+          "target": 2,
+          "feedback": "Der Wirkstoff wird in der Gebärmutter freigesetzt."
+        },
+        {
+          "text": "Kann bei korrekter Anwendung das Risiko vieler STI senken.",
+          "target": 0,
+          "feedback": "Die Barriere vermindert bestimmte Übertragungswege."
+        }
+      ],
+      "conclusion": "Eine Methode kann Schwangerschaftsschutz leisten, während zusätzlicher Infektionsschutz eine eigene Frage ist."
+    }
+  },
+  {
+    "id": "b8-sti",
+    "lb": 3,
+    "title": "Sexuell übertragbare Infektionen",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Vergleiche Übertragungswege und passende Schutzmöglichkeiten anhand fiktiver Situationen.",
+    "paragraphs": [
+      "Sexuell übertragbare Infektionen, kurz STI, können durch unterschiedliche Erreger entstehen. Beispielsweise werden HIV oder Hepatitis B unter bestimmten Bedingungen über infektiöse Körperflüssigkeiten übertragen. HPV kann auch über engen Kontakt mit betroffenen Haut- oder Schleimhautbereichen weitergegeben werden.",
+      "Ein Kondom senkt bei korrekter Anwendung das Risiko für HIV und viele andere STI. Bei Infektionen durch Hautkontakt bleiben Bereiche außerhalb der Barriere erreichbar. Impfungen können vor bestimmten Infektionen wie Hepatitis B und vielen relevanten HPV-Typen schützen. Welche Maßnahme passt, hängt vom Übertragungsweg ab.",
+      "Manche STI verursachen lange keine auffälligen Beschwerden. Tests und Beratung nach einem möglichen Kontakt geben Orientierung. HIV wird im gewöhnlichen Miteinander, zum Beispiel beim Umarmen oder am selben Tisch, nicht übertragen. Respektvolles Sprechen über Schutz hilft beiden Beteiligten."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "sti"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum ein Kondom sinnvoll ist und warum Impfungen dennoch eine andere Aufgabe haben.",
+        "hints": [
+          "Welche Kontakte kann eine Barriere verringern?",
+          "Gegen welche Erkrankungen kommen Impfungen infrage?"
+        ],
+        "model": "Ein Kondom verringert den Kontakt mit Körperflüssigkeiten und bedeckten Schleimhäuten. HPV kann auch von nicht bedeckten Hautbereichen übertragen werden. Impfungen bieten Schutz gegen bestimmte HPV-Typen oder zum Beispiel Hepatitis B.",
+        "criteria": [
+          "Ich erkläre die Barriere.",
+          "Ich benenne eine Grenze.",
+          "Ich erkläre die zusätzliche Rolle von Impfungen."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Chat kursiert das Gerücht, man könne HIV beim gemeinsamen Mittagessen bekommen. Formuliere eine respektvolle Richtigstellung und nenne einen Weg zu verlässlichen Informationen.",
+        "hints": [
+          "Welche Übertragungsbedingungen fehlen beim Essen?",
+          "Welche fachliche Quelle würdest du nennen?"
+        ],
+        "model": "Beim gemeinsamen Mittagessen wird HIV nicht übertragen. Eine mögliche Übertragung braucht unter anderem bestimmte infektiöse Körperflüssigkeiten und einen Eintrittsweg. Für verständliche Informationen kann man LIEBESLEBEN oder eine Fachberatungsstelle nutzen.",
+        "criteria": [
+          "Ich stelle den Alltagskontakt richtig dar.",
+          "Ich erkläre die nötigen Bedingungen.",
+          "Ich verweise respektvoll auf eine Fachquelle."
+        ]
+      }
+    },
+    "figures": [
+      "sti"
+    ],
+    "example": "Eine Person sagt, sie könne STI immer am Aussehen erkennen. Das ist falsch, weil Infektionen ohne sichtbare Anzeichen vorliegen können. Informationen zu Übertragungswegen, passender Schutz und bei Bedarf ein Test sind verlässlicher.",
+    "takeaway": "Wähle Schutz nach Übertragungsweg. Barrieren, bestimmte Impfungen, Beratung und Tests erfüllen verschiedene Aufgaben.",
+    "quiz": {
+      "question": "Warum kann man eine STI oft nicht am Aussehen erkennen?",
+      "answer": "Manche Infektionen verursachen lange keine sichtbaren Symptome.",
+      "wrong": [
+        "Alle STI erkennt man nur an der Stimme.",
+        "Wer sich fit fühlt, kann keine STI haben."
+      ],
+      "explanation": "Beschwerdefreie Personen können infiziert sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Risiko und Schutz unterscheiden",
+      "instruction": "Ordne jede Aussage dem passenden Bereich zu.",
+      "categories": [
+        "Übertragungsweg",
+        "Vorbeugung",
+        "Abklärung"
+      ],
+      "entries": [
+        {
+          "text": "Infektiöse Körperflüssigkeit gelangt auf eine Schleimhaut.",
+          "target": 0,
+          "feedback": "Einige Erreger können auf diesem Weg übertragen werden."
+        },
+        {
+          "text": "Eine Schutzimpfung gegen bestimmte HPV-Typen.",
+          "target": 1,
+          "feedback": "Eine Impfung kann vor bestimmten Erregern oder ihren Typen schützen."
+        },
+        {
+          "text": "Nach einem möglichen Kontakt eine Beratungsstelle nach einem Test fragen.",
+          "target": 2,
+          "feedback": "Ein Test kann eine Infektion abklären."
+        },
+        {
+          "text": "Ein Kondom als Barriere verwenden.",
+          "target": 1,
+          "feedback": "Es verringert bestimmte Kontakte, bei denen Erreger übertragen werden können."
+        }
+      ],
+      "conclusion": "Übertragungsweg, Vorbeugung und Abklärung stützen unterschiedliche Entscheidungen."
+    }
+  },
+  {
+    "id": "b8-selbstbestimmung",
+    "lb": 3,
+    "title": "Selbstbestimmung, Grenzen und Medien",
+    "period": "B8 LB 3 · Körper und Entwicklung",
+    "intro": "Übe an fiktiven Fällen, respektvoll über Beziehungen zu sprechen und auf Grenzverletzungen zu reagieren.",
+    "paragraphs": [
+      "Sexualität kann mit Nähe, Partnerbindung, Identität und Fortpflanzung zusammenhängen. Menschen unterscheiden sich in Geschlechtsidentität, sexueller Orientierung und darin, wie sie Beziehungen gestalten. Zur Selbstbestimmung gehört, dass jede Person über den eigenen Körper und persönliche Grenzen entscheidet.",
+      "Zustimmung muss freiwillig sein und kann jederzeit zurückgenommen werden. Druck, Angst oder starker Alkoholrausch können freie Zustimmung verhindern. Schweigen reicht nicht als Zustimmung. Auch weitergeleitete private Bilder, sexualisierte Abwertungen oder wiederholte unerwünschte Nachrichten können Grenzen verletzen.",
+      "Hole bei Belästigung Unterstützung bei einer Vertrauensperson oder einer Fachberatungsstelle. Je nach Situation kannst du blockieren, melden und eine erwachsene Vertrauensperson dazuholen. Leite private Bilder anderer nicht weiter. Prüfe bei Werbung und Clips, welche Körper- oder Rollenbilder gezeigt werden und welche Perspektiven fehlen."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "hilfe"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere zwei respektvolle Reaktionen auf einen sexualisierten Spruch in einem fiktiven Klassenchat.",
+        "hints": [
+          "Wie kannst du der betroffenen Person helfen?",
+          "Was lässt sich tun, ohne den Beitrag weiterzuleiten?"
+        ],
+        "model": "Ich kann der Person schreiben: »Das war nicht in Ordnung. Möchtest du Unterstützung?« Mit ihrem Einverständnis kann ich helfen, die Nachricht zu melden oder eine Vertrauensperson zu finden.",
+        "criteria": [
+          "Ich nehme die betroffene Person ernst.",
+          "Ich schütze ihre Entscheidung.",
+          "Ich nenne einen konkreten Hilfeschritt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein fiktiver Clip stellt Eifersucht und Kontrolle als Beweis von Liebe dar. Prüfe das Rollenbild und formuliere eine respektvolle Alternative.",
+        "hints": [
+          "Welche Handlungen schränken freie Entscheidungen ein?",
+          "Was könnte eine Person stattdessen sagen?"
+        ],
+        "model": "Der Clip stellt Kontrolle als normal dar und blendet Selbstbestimmung aus. Eine respektvolle Alternative wäre: »Ich bin unsicher und würde gern darüber reden. Du entscheidest selbst, mit wem du dich triffst.«",
+        "criteria": [
+          "Ich erkenne die vermittelte Norm.",
+          "Ich erkläre den Bezug zur Selbstbestimmung.",
+          "Ich formuliere eine konkrete, druckfreie Alternative."
+        ]
+      }
+    },
+    "figures": [
+      "selbstbestimmung"
+    ],
+    "example": "Im Klassenchat macht jemand einen sexualisierten Spruch über eine andere Person. Eine respektvolle Reaktion nimmt die betroffene Person ernst, verbreitet den Beitrag nicht weiter und bietet an, gemeinsam eine Vertrauensperson einzubeziehen.",
+    "takeaway": "Frage nach freiwilliger Zustimmung, respektiere Grenzen und hole bei Belästigung Unterstützung.",
+    "quiz": {
+      "question": "Was ist ein Zeichen respektvollen Handelns, wenn jemand unsicher wirkt?",
+      "answer": "Nachfragen und innehalten, bis eine freiwillige Zustimmung klar ist.",
+      "wrong": [
+        "Weitermachen, solange die Person nichts sagt.",
+        "Andere drängen lassen, damit die Person zustimmt."
+      ],
+      "explanation": "Selbstbestimmung braucht eine freie Entscheidung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Reaktion passt?",
+      "instruction": "Ordne die Handlungen den Zielen zu.",
+      "categories": [
+        "Zustimmung klären",
+        "Unterstützung holen",
+        "Medienbild prüfen"
+      ],
+      "entries": [
+        {
+          "text": "»Möchtest du das? Du kannst jederzeit Nein sagen.«",
+          "target": 0,
+          "feedback": "Die Frage respektiert eine freie Entscheidung."
+        },
+        {
+          "text": "Bei unerwünschten Nachrichten eine vertraute erwachsene Person hinzuziehen.",
+          "target": 1,
+          "feedback": "Eine betroffene Person muss damit nicht allein bleiben."
+        },
+        {
+          "text": "Bei einem Clip fragen, wessen Rollenbild als Normalfall gezeigt wird.",
+          "target": 2,
+          "feedback": "Du prüfst, welche Erwartungen das Medium vermittelt."
+        },
+        {
+          "text": "Belästigende Nachrichten auf der Plattform melden.",
+          "target": 1,
+          "feedback": "Eine Meldung kann Betroffene unterstützen, ohne den Inhalt weiterzuverbreiten."
+        }
+      ],
+      "conclusion": "Respektvolle Kommunikation, Rückhalt und Medienkritik schützen Selbstbestimmung."
+    }
+  }
+]

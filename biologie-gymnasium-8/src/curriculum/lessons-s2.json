@@ -1,0 +1,637 @@
+[
+  {
+    "id": "b8-reizreaktion",
+    "lb": 2,
+    "title": "Vom Reiz zur Reaktion",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Du berührst versehentlich etwas Heißes und ziehst die Hand weg. Verfolge die Nachricht vom Sinnesorgan bis zum Muskel.",
+    "paragraphs": [
+      "Sinneszellen erfassen Reize und wandeln sie in Signale um. Afferente Nervenfasern leiten Signale von Sinneszellen zum zentralen Nervensystem aus Gehirn und Rückenmark. Efferente Fasern leiten Signale von dort zu Erfolgsorganen wie Muskeln. Bewusste Wahrnehmung entsteht im Gehirn. Ein einfacher Schutzreflex kann schon im Rückenmark verschaltet sein.",
+      "Dendriten sind verzweigte Fortsätze einer Nervenzelle. Sie nehmen Signale auf. Der Zellkörper verarbeitet eingehende Signale mit. Das Axon ist ein weiterer Fortsatz, der elektrische Impulse zu den Endknöpfchen leitet. Eine isolierende Hülle um das Axon kann die Weiterleitung beschleunigen.",
+      "An einer chemischen Synapse erreichen elektrische Impulse das Endknöpfchen. Dort werden Botenstoffe freigesetzt, diffundieren durch den synaptischen Spalt und binden an Rezeptoren auf der nächsten Zelle. Die Bindung verändert deren Aktivität. Eine Muskelzelle kann dadurch zur Kontraktion angeregt werden."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "nt6"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Weg von der heißen Fläche bis zum Zurückziehen der Hand. Nutze afferent, efferent und Erfolgsorgan.",
+        "hints": [
+          "Wo beginnt die Reizaufnahme?",
+          "In welche Richtung führen die Nervenfasern?"
+        ],
+        "model": "Sinneszellen in der Haut erfassen den Reiz. Afferente Fasern melden ihn ans Rückenmark, wo die Reaktion verschaltet wird. Efferente Fasern führen vom Rückenmark zum Muskel, dem Erfolgsorgan.",
+        "criteria": [
+          "Ich nenne den Reiz und die Sinneszellen.",
+          "Ich unterscheide beide Richtungen.",
+          "Ich benenne das Erfolgsorgan."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Versuch hemmt im Modell die Freisetzung von Botenstoffen an einer Muskel-Synapse. Erkläre, welcher Teil der Reiz-Reaktions-Kette weiter funktioniert und wo sie unterbrochen wird.",
+        "hints": [
+          "Erreicht der Impuls sein Endknöpfchen?",
+          "Was braucht die Muskelzelle als Signal?"
+        ],
+        "model": "Der elektrische Impuls kann noch bis zum Endknöpfchen laufen. Ohne Botenstoff bindet dort nichts an die Rezeptoren der Muskelzelle. An dieser Synapse wird das Signal nicht übertragen und die zugehörige Kontraktion bleibt aus.",
+        "criteria": [
+          "Ich lokalisiere die Unterbrechung.",
+          "Ich unterscheide elektrische Weiterleitung und chemische Übertragung.",
+          "Ich leite die Wirkung auf den Muskel ab."
+        ]
+      }
+    },
+    "figures": [
+      "reizreaktion"
+    ],
+    "review": "Wiederholung aus NT6 · Sinnesleistungen bei Wirbeltieren",
+    "lab": "reiz",
+    "example": "Beim Berühren einer heißen Fläche melden Sinneszellen den Reiz über afferente Fasern. Eine Verschaltung im Rückenmark aktiviert über efferente Fasern einen Muskel. Du ziehst die Hand zurück. Signale zum Gehirn tragen dazu bei, dass du den Schmerz bewusst wahrnimmst.",
+    "takeaway": "Elektrische Impulse laufen entlang von Nervenfasern. Botenstoffe übertragen Signale an chemischen Synapsen auf die nächste Zelle.",
+    "quiz": {
+      "question": "Welcher Weg ist efferent?",
+      "answer": "Vom Rückenmark zum Muskel.",
+      "wrong": [
+        "Von der Haut zum Rückenmark.",
+        "Vom Endknöpfchen durch den synaptischen Spalt."
+      ],
+      "explanation": "Efferente Fasern leiten vom zentralen Nervensystem zum Erfolgsorgan."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Die Nachricht an der Synapse",
+      "instruction": "Ordne die Schritte einer erregenden chemischen Synapse.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ein elektrischer Impuls erreicht das Endknöpfchen.",
+          "target": 0,
+          "feedback": "Das führt zur Ausschüttung von Botenstoff."
+        },
+        {
+          "text": "Botenstoffe werden in den synaptischen Spalt freigesetzt.",
+          "target": 1,
+          "feedback": "Hier wechselt die Form der Signalübertragung."
+        },
+        {
+          "text": "Die Botenstoffe binden an passende Rezeptoren.",
+          "target": 2,
+          "feedback": "Die Moleküle erreichen die nächste Zelle."
+        },
+        {
+          "text": "Die nächste Zelle kann dadurch erregt werden.",
+          "target": 3,
+          "feedback": "Die Rezeptorbindung verändert die Aktivität der Zielzelle."
+        }
+      ],
+      "conclusion": "Zwischen den beiden Zellen wird das Signal chemisch übertragen."
+    }
+  },
+  {
+    "id": "b8-auge",
+    "lb": 2,
+    "title": "Wie das Auge scharf stellt",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Sieh zu, wie sich der Brennpunkt verschiebt, wenn du die Entfernung oder das Korrekturglas im Modell änderst.",
+    "paragraphs": [
+      "Die Hornhaut und die Linse brechen das Licht. Die Pupille ist die Öffnung in der Iris und regelt, wie viel Licht einfällt. Bei scharfer Einstellung entsteht auf der Netzhaut ein verkleinertes und umgekehrtes Bild des Gegenstands. Dort beginnt die Umwandlung in Nervensignale.",
+      "Die Linse kann ihre Form verändern. Beim Nahsehen zieht sich der Ziliarmuskel zusammen, die Linsenbänder entspannen sich und die Linse wird runder. Das Licht wird stärker gebrochen. Beim Fernsehen ist die Linse flacher. Diese Anpassung heißt Akkommodation.",
+      "Bei Kurzsichtigkeit ist zum Beispiel der Augapfel zu lang. Das Bild ferner Gegenstände würde vor der Netzhaut scharf. Eine Zerstreuungslinse verschiebt den Brennpunkt nach hinten. Bei Weitsichtigkeit ist der Augapfel oft zu kurz. Ohne Ausgleich läge der Brennpunkt hinter der Netzhaut. Eine Sammellinse verschiebt ihn nach vorn."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "nt7"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre Kurzsichtigkeit in einem Strahlenbild in Worten. Beschreibe, wo der Fokus liegt und welches Glas ihn verschiebt.",
+        "hints": [
+          "Was siehst du von einem fernen Objekt auf der Netzhaut?",
+          "Welches Glas macht die Strahlen weniger stark konvergent?"
+        ],
+        "model": "Der Brennpunkt liegt vor der Netzhaut, das Licht verteilt sich auf ihr wieder. Ein Zerstreuungsglas schiebt den Brennpunkt nach hinten bis zur Netzhaut und macht das ferne Bild scharf.",
+        "criteria": [
+          "Ich nenne die Lage des Brennpunkts.",
+          "Ich wähle das geeignete Glas.",
+          "Ich erkläre die Richtung der Korrektur."
+        ]
+      },
+      "2": {
+        "prompt": "Im Modell bleibt die Linse flach, obwohl du ein Heft statt der Tafel ansiehst. Erkläre die Auswirkung ohne Brille und nenne eine Modellgrenze.",
+        "hints": [
+          "Wo liegt der Fokus beim nahen Gegenstand ohne zusätzliche Brechkraft?",
+          "Was fehlt dem Modell, wenn es nur Strahlen zeigt?"
+        ],
+        "model": "Beim nahen Gegenstand wäre mehr Brechkraft nötig. Bleibt die Linse flach, läge der Fokus hinter der Netzhaut und die Schrift wird unscharf. Das Strahlenmodell erklärt kaum, wie Sinneszellen und Gehirn die Schrift verarbeiten.",
+        "criteria": [
+          "Ich erkläre die nötige Brechkraft.",
+          "Ich lokalisiere den Fokus.",
+          "Ich nenne eine sinnvolle Modellgrenze."
+        ]
+      }
+    },
+    "figures": [
+      "auge"
+    ],
+    "review": "Wiederholung aus NT7 · Optische Phänomene",
+    "lab": "auge",
+    "example": "Ferner Text an der Tafel ist unscharf. Im Modell liegt der Brennpunkt vor der Netzhaut. Erst das Zerstreuungsglas rückt den Punkt zur Netzhaut und das Tafelbild wird scharf.",
+    "takeaway": "Scharfes Sehen braucht eine Abbildung auf der Netzhaut. Die Augenlinse passt ihre Krümmung an, Brillengläser können einen Sehfehler ausgleichen.",
+    "quiz": {
+      "question": "Wie verändert sich die Linse, wenn du von der Tafel zum Heft blickst?",
+      "answer": "Sie wird runder und bricht das Licht stärker.",
+      "wrong": [
+        "Sie wird flacher und bricht das Licht schwächer.",
+        "Sie bleibt gleich und schiebt die Netzhaut nach hinten."
+      ],
+      "explanation": "Beim Nahsehen nimmt die Brechkraft der Linse zu."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Abbildungen vergleichen",
+      "instruction": "Entscheide, welche Einstellung oder Korrektur passt.",
+      "categories": [
+        "Nahakkommodation",
+        "Zerstreuungsglas",
+        "Sammelglas"
+      ],
+      "entries": [
+        {
+          "text": "Du wechselst vom fernen Fenster zu deinem Heft.",
+          "target": 0,
+          "feedback": "Die Linse wird beim Nahsehen stärker gekrümmt."
+        },
+        {
+          "text": "Der Brennpunkt für die Tafel liegt vor der Netzhaut.",
+          "target": 1,
+          "feedback": "Ein Zerstreuungsglas schwächt die Gesamtbrechkraft."
+        },
+        {
+          "text": "Das Bild würde erst hinter der Netzhaut scharf.",
+          "target": 2,
+          "feedback": "Ein Sammelglas verstärkt die Brechkraft."
+        },
+        {
+          "text": "Der Ziliarmuskel spannt an und die Linsenbänder werden lockerer.",
+          "target": 0,
+          "feedback": "Die Linse kann sich wölben."
+        }
+      ],
+      "conclusion": "Für jeden Fall entscheidest du anhand der Lage des Brennpunkts."
+    }
+  },
+  {
+    "id": "b8-wahrnehmung",
+    "lb": 2,
+    "title": "Netzhaut und Gehirn",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Warum erkennst du in der Dämmerung noch Umrisse, aber kaum Farben? Und warum können gleiche Linien verschieden lang wirken?",
+    "paragraphs": [
+      "Die Netzhaut enthält lichtempfindliche Sinneszellen. Stäbchen reagieren schon auf schwaches Licht und unterstützen das Hell-Dunkel-Sehen. Zapfen brauchen mehr Licht. Verschiedene Zapfentypen tragen zum Farbsehen bei. In der Fovea, der Stelle des schärfsten Sehens, gibt es besonders viele Zapfen.",
+      "Licht verändert die Aktivität der Stäbchen und Zapfen. Nervenzellen der Netzhaut verarbeiten die Signale. Der Sehnerv leitet elektrische Impulse zum Gehirn, das daraus zusammen mit Erfahrungen und Aufmerksamkeit eine Wahrnehmung bildet.",
+      "In einer optischen Täuschung beeinflusst die Umgebung, wie du ein Merkmal wahrnimmst. Beim Suchen nach einer Person auf einem belebten Platz nimmst du manches bewusst wahr und blendest anderes aus. Das nennt man selektive Wahrnehmung."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Begründe, warum Blumen in der Dämmerung weniger farbig aussehen als am Tag.",
+        "hints": [
+          "Welche Sinneszellen arbeiten schon bei wenig Licht?",
+          "Welche Zellen sind für Farbsehen wichtig?"
+        ],
+        "model": "Bei schwachem Licht tragen vor allem Stäbchen zur Wahrnehmung bei. Sie vermitteln Hell-Dunkel-Unterschiede. Die verschiedenen Zapfentypen liefern bei stärkerer Beleuchtung die Signale für das Farbsehen.",
+        "criteria": [
+          "Ich nenne Stäbchen und ihre Aufgabe.",
+          "Ich nenne Zapfen und ihre Aufgabe.",
+          "Ich beziehe beides auf die Beleuchtung."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Bild wirken zwei gleich helle Flecken auf verschiedenen Hintergründen unterschiedlich hell. Entwickle einen einfachen Prüfschritt und erkläre den Eindruck.",
+        "hints": [
+          "Wie könntest du den Hintergrund verdecken?",
+          "Welche Rolle spielt die Umgebung für die Verarbeitung?"
+        ],
+        "model": "Ich decke beide Hintergründe so ab, dass um jeden Fleck dieselbe neutrale Umgebung sichtbar ist. Der Unterschied kann dann kleiner wirken oder verschwinden. Das Gehirn verarbeitet die Helligkeit eines Flecks im Verhältnis zur Umgebung.",
+        "criteria": [
+          "Ich schlage einen passenden Vergleich vor.",
+          "Ich unterscheide Eindruck und Reiz.",
+          "Ich erkläre den Einfluss des Kontexts."
+        ]
+      }
+    },
+    "figures": [
+      "wahrnehmung"
+    ],
+    "lab": "sehen",
+    "example": "Die waagerechten Strecken im Modell sind gleich lang. Ihre schrägen Enden geben einen anderen Längeneindruck. Schalte die Enden aus und vergleiche die beiden Strecken.",
+    "takeaway": "Die Netzhaut wandelt Lichtreize in Nervensignale um. Das Gehirn verarbeitet und deutet diese Signale.",
+    "quiz": {
+      "question": "Welche Sinneszellen sind für scharfes Farbsehen bei Tageslicht in der Fovea besonders wichtig?",
+      "answer": "Zapfen.",
+      "wrong": [
+        "Stäbchen.",
+        "Nervenzellen der Hörschnecke."
+      ],
+      "explanation": "In der Fovea sitzen besonders viele Zapfen. Stäbchen sind vor allem bei schwachem Licht wichtig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer hat welche Aufgabe?",
+      "instruction": "Ordne jedem Vorgang die hauptsächlich beteiligte Struktur zu.",
+      "categories": [
+        "Stäbchen",
+        "Zapfen",
+        "Sehnerv",
+        "Gehirn"
+      ],
+      "entries": [
+        {
+          "text": "Bei schwachem Licht einen Umriss erfassen.",
+          "target": 0,
+          "feedback": "Stäbchen reagieren auf schwaches Licht."
+        },
+        {
+          "text": "Bei Tageslicht einen roten von einem grünen Punkt unterscheiden.",
+          "target": 1,
+          "feedback": "Unterschiedliche Zapfensignale tragen zum Farbsehen bei."
+        },
+        {
+          "text": "Elektrische Impulse aus dem Auge weiterleiten.",
+          "target": 2,
+          "feedback": "Der Sehnerv führt die verarbeiteten Signale weiter."
+        },
+        {
+          "text": "Zwei gleiche Linien je nach Umgebung verschieden lang wahrnehmen.",
+          "target": 3,
+          "feedback": "Das Gehirn deutet die Signale im Zusammenhang."
+        }
+      ],
+      "conclusion": "Die Stationen bilden gemeinsam den Sehvorgang."
+    }
+  },
+  {
+    "id": "b8-gehoer",
+    "lb": 2,
+    "title": "Vom Schall zum Hören",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Folge dem Weg einer Schwingung durch das Ohr und erkunde, warum sowohl Lautstärke als auch Dauer für den Gehörschutz zählen.",
+    "paragraphs": [
+      "Ohrmuschel und Gehörgang leiten Schall zum Trommelfell. Es gerät in Schwingung. Hammer, Amboss und Steigbügel übertragen die Schwingung in dieser Reihenfolge zum ovalen Fenster an der Hörschnecke.",
+      "In der Hörschnecke bewegt sich Flüssigkeit. Haarzellen reagieren auf die Bewegung. Über den Hörnerv gelangen elektrische Signale zum Gehirn, wo die Wahrnehmung von Klängen entsteht. Starke Schallbelastung kann Haarzellen schädigen und einen bleibenden Hörverlust oder Ohrgeräusche verursachen.",
+      "Je lauter Schall ist und je länger er einwirkt, desto größer ist in der Regel das Risiko. Du kannst die Lautstärke senken, mehr Abstand halten, Hörpausen einlegen oder passenden Gehörschutz benutzen. Andere profitieren davon, wenn bei einer Veranstaltung ein ruhigerer Bereich erreichbar ist."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "hoeren"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Begründe zwei Möglichkeiten, wie du das Gehör beim Konzert schützt.",
+        "hints": [
+          "Was ändert den Pegel am Ohr?",
+          "Was verkürzt die Zeit im lauten Bereich?"
+        ],
+        "model": "Ich stelle mich weiter von der Box weg, damit mich weniger Schall erreicht. In einem ruhigeren Bereich lege ich Pausen ein, sodass die laute Belastung kürzer dauert.",
+        "criteria": [
+          "Ich nenne zwei konkrete Maßnahmen.",
+          "Ich erkläre eine Wirkung auf den Pegel.",
+          "Ich beziehe die Dauer mit ein."
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Personen hören über verschiedene Kopfhörer bei einem ähnlichen Pegel. Eine trägt sie fünfzehn Minuten, die andere zwei Stunden. Beurteile den Vergleich.",
+        "hints": [
+          "Welche Größe ist im Beispiel ähnlich?",
+          "Welche Größe verändert die Belastung?"
+        ],
+        "model": "Der Pegel ist ähnlich, aber das Gehör der zweiten Person ist länger belastet. Das erhöht im Allgemeinen das Risiko. Aus den Zeiten allein kann ich ohne den tatsächlichen Pegel keinen Hörschaden ableiten.",
+        "criteria": [
+          "Ich unterscheide Pegel und Dauer.",
+          "Ich begründe, bei wem die Belastung eher höher ist.",
+          "Ich benenne eine Grenze der Aussage."
+        ]
+      }
+    },
+    "figures": [
+      "gehoer"
+    ],
+    "lab": "ohr",
+    "example": "Bei einem Konzert stehst du lange direkt neben einer Box. Durch Abstand und Pausen verringerst du die Belastung. Geeigneter Gehörschutz kann die Belastung zusätzlich senken.",
+    "takeaway": "Das Ohr wandelt mechanische Schwingungen in Nervensignale um. Schütze das Gehör durch leiseres Hören, Abstand, Pausen und geeigneten Gehörschutz.",
+    "quiz": {
+      "question": "Welche Reihenfolge ist im Mittelohr richtig?",
+      "answer": "Hammer → Amboss → Steigbügel.",
+      "wrong": [
+        "Amboss → Hammer → Steigbügel.",
+        "Steigbügel → Amboss → Hammer."
+      ],
+      "explanation": "Der Hammer sitzt am Trommelfell. Der Steigbügel überträgt die Schwingung zum ovalen Fenster."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Eine Schwingung verfolgen",
+      "instruction": "Bringe die Stationen ab dem Trommelfell in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Das Trommelfell schwingt.",
+          "target": 0,
+          "feedback": "Der Schall hat es über den Gehörgang erreicht."
+        },
+        {
+          "text": "Die Gehörknöchelchen übertragen die Schwingung.",
+          "target": 1,
+          "feedback": "Die Schwingung erreicht das ovale Fenster."
+        },
+        {
+          "text": "In der Hörschnecke reagieren Haarzellen auf Bewegungen.",
+          "target": 2,
+          "feedback": "Hier findet die Umwandlung in Signale für das Nervensystem statt."
+        },
+        {
+          "text": "Der Hörnerv leitet Signale zum Gehirn.",
+          "target": 3,
+          "feedback": "Erst im Gehirn entsteht die bewusste Hörwahrnehmung."
+        }
+      ],
+      "conclusion": "Vom Außen- und Mittelohr bis zur Hörschnecke wird Schall mechanisch übertragen."
+    }
+  },
+  {
+    "id": "b8-hormone",
+    "lb": 2,
+    "title": "Hormone und Nervensignale im Vergleich",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Welche Zellen reagieren, wenn ein Hormon über das Blut an vielen Zellen vorbeikommt?",
+    "paragraphs": [
+      "Hormone sind körpereigene Botenstoffe. Hormondrüsen geben sie oft ins Blut ab. So erreichen sie viele Körperregionen. Nur Zielzellen mit einem passenden Rezeptor können auf das Signal reagieren. Die Bindung kann verändern, was eine Zelle tut, etwa wie schnell sie einen Stoff aufnimmt oder freisetzt.",
+      "Im Schlüssel-Schloss-Modell steht ein Schlüssel für das Hormon, das Schloss für den Rezeptor. Es erklärt die Passung. Die Formen in der Zeichnung geben kaum Auskunft über die wirklichen Molekülformen oder über die Schritte, die in der Zelle nach der Bindung folgen.",
+      "Nervenzellen leiten elektrische Impulse auf bestimmten Bahnen. An chemischen Synapsen wirkt der Botenstoff lokal auf eine Nachbarzelle. Ein über das Blut transportiertes Hormon erreicht auch verteilte Zielzellen. Nervenreaktionen sind häufig sehr schnell und zielgerichtet. Hormonwirkungen setzen oft langsamer ein und halten häufig länger an. Es gibt auch schnelle Hormonwirkungen, etwa durch Adrenalin."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mit dem Schlüssel-Schloss-Modell, warum zwei Zellen im selben Blutstrom auf ein Hormon verschieden reagieren.",
+        "hints": [
+          "Was ist der Schlüssel?",
+          "Was ist an den beiden Zellen verschieden?"
+        ],
+        "model": "Das Hormon ist der Schlüssel. Nur die Zelle mit dem passenden Rezeptor, dem Schloss, kann das Signal aufnehmen und darauf reagieren. Der Blutstrom bringt das Hormon an beiden Zellen vorbei.",
+        "criteria": [
+          "Ich ordne beide Modellteile zu.",
+          "Ich unterscheide Verteilung und Wirkung.",
+          "Ich nenne die passende Zielzelle."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche das schnelle Zurückziehen einer Hand mit der Wirkung eines Hormons an mehreren Organen. Nenne Signalwege und einen Geschwindigkeitsunterschied.",
+        "hints": [
+          "Welche Leitungen und Übergänge gibt es in der Reiz-Reaktions-Kette?",
+          "Wie kann ein Hormon viele Regionen erreichen?"
+        ],
+        "model": "Beim Reflex leiten Nervenfasern rasch elektrische Signale zur Verschaltung und zum Muskel, an Synapsen werden Botenstoffe freigesetzt. Ein Hormon verteilt sich im Blut und wirkt an passenden Rezeptoren in mehreren Organen. Viele Hormonwirkungen setzen langsamer ein.",
+        "criteria": [
+          "Ich beschreibe die Nervenbahn.",
+          "Ich beschreibe den Hormonweg.",
+          "Ich vergleiche die Geschwindigkeit mit einer Einschränkung."
+        ]
+      }
+    },
+    "figures": [
+      "hormone"
+    ],
+    "lab": "rezeptor",
+    "example": "Insulin kommt über das Blut an mehreren Organen an. Muskelzellen mit passenden Rezeptoren können dadurch mehr Glukose aufnehmen. Eine Zelle ohne passenden Rezeptor wird durch dieses Signal kaum erreicht, obwohl das Blut an ihr vorbeifließt.",
+    "takeaway": "Nerven leiten entlang von Fasern und über kurze Synapsenspalten. Hormone können über das Blut mehrere Zielorgane erreichen.",
+    "quiz": {
+      "question": "Was entscheidet im Modell, ob eine Zelle auf ein bestimmtes Hormon reagiert?",
+      "answer": "Ein dazu passender Rezeptor.",
+      "wrong": [
+        "Die Nähe zu jedem beliebigen Nerv.",
+        "Ein möglichst großer Zellkern."
+      ],
+      "explanation": "Die Bindung an den passenden Rezeptor löst die spezifische Reaktion aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welchen Weg nimmt das Signal?",
+      "instruction": "Ordne die typischen Merkmale im Vergleich zu.",
+      "categories": [
+        "Nervenbahn",
+        "Hormonweg über das Blut"
+      ],
+      "entries": [
+        {
+          "text": "Ein Signal läuft als elektrischer Impuls entlang eines Axons.",
+          "target": 0,
+          "feedback": "Das Axon gehört zu einer Nervenzelle."
+        },
+        {
+          "text": "Ein Botenstoff erreicht über den Blutstrom mehrere Organe.",
+          "target": 1,
+          "feedback": "So kann ein Hormon in räumlich getrennten Organen wirken."
+        },
+        {
+          "text": "Der chemische Botenstoff überbrückt einen kleinen Spalt direkt zur Nachbarzelle.",
+          "target": 0,
+          "feedback": "Das ist eine chemische Synapse."
+        },
+        {
+          "text": "Eine Drüse gibt den Botenstoff in Blutgefäße ab.",
+          "target": 1,
+          "feedback": "Das Blut verteilt das Signal."
+        }
+      ],
+      "conclusion": "Beide Systeme verwenden auch chemische Signale. Ihre Wege unterscheiden sich."
+    }
+  },
+  {
+    "id": "b8-blutzucker",
+    "lb": 2,
+    "title": "Wie Insulin und Glukagon den Blutzucker regeln",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Verfolge, wie sich nach einer Mahlzeit und in einer Esspause jeweils eine andere Rückkopplung einschaltet.",
+    "paragraphs": [
+      "Glukose gelangt nach dem Essen aus dem Darm ins Blut. Steigt der Blutzuckerspiegel, gibt die Bauchspeicheldrüse vermehrt Insulin ab. Vor allem Muskel- und Fettzellen nehmen mehr Glukose auf. Unter Insulineinfluss speichern Leber und Muskeln Glukose als Glykogen.",
+      "Sinkt der Blutzucker zwischen den Mahlzeiten, schüttet die Bauchspeicheldrüse vermehrt Glukagon aus. Die Leber baut unter anderem Glykogen ab und gibt Glukose ans Blut ab. In beiden Richtungen wirkt die Reaktion der Änderung entgegen. Das heißt negative Rückkopplung.",
+      "Bei Typ-1-Diabetes zerstört eine fehlgeleitete Immunreaktion insulinbildende Zellen. Bei Typ-2-Diabetes reagieren Körperzellen schlechter auf Insulin, und auf Dauer kann auch die Insulinbildung nachlassen. Veranlagung und Lebensbedingungen können das Risiko beeinflussen, unter anderem Bewegungsmangel und weitere Faktoren. Das Modell erklärt einen Teil der Krankheit und eignet sich nicht zur Diagnose."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "diabetes"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Regelkreis nach einer Mahlzeit. Nutze Insulin, Glukose, Leber und Rückkopplung.",
+        "hints": [
+          "Was verändert sich zuerst?",
+          "Wie wirkt die Reaktion auf die Veränderung zurück?"
+        ],
+        "model": "Glukose erhöht nach dem Essen den Blutzuckerspiegel. Insulin fördert die Aufnahme in bestimmte Zellen und die Speicherung unter anderem in der Leber. Dadurch sinkt der Spiegel wieder. Die Wirkung bremst also den ursprünglichen Anstieg.",
+        "criteria": [
+          "Ich nenne die Ausgangsänderung.",
+          "Ich erkläre die Insulinwirkung.",
+          "Ich beschreibe die Rückkopplung."
+        ]
+      },
+      "2": {
+        "prompt": "In einem vereinfachten Modell bleibt nach dem Essen trotz Insulin der Blutzucker lange erhöht. Erkläre eine mögliche Ursache und grenze sie von Typ 1 ab.",
+        "hints": [
+          "Was kann trotz vorhandenem Insulin gestört sein?",
+          "Was geschieht bei Typ 1 mit den insulinbildenden Zellen?"
+        ],
+        "model": "Wenn Zielzellen schwächer auf Insulin reagieren, nehmen sie nach dem Essen weniger Glukose auf. Das kann zu Typ 2 passen. Bei Typ 1 zerstört das Immunsystem insulinbildende Zellen, sodass Insulin fehlt. Das Modell allein entscheidet nicht über eine Diagnose.",
+        "criteria": [
+          "Ich erkläre die schwächere Wirkung.",
+          "Ich grenze den Typ-1-Mechanismus ab.",
+          "Ich bleibe bei einer möglichen Deutung."
+        ]
+      }
+    },
+    "figures": [
+      "blutzucker"
+    ],
+    "lab": "zucker",
+    "example": "Nach einer Mahlzeit steigt der Blutzucker. Mehr Insulin führt zur Aufnahme und Speicherung von Glukose; der Blutzucker sinkt wieder. Bei einer Esspause kann Glukagon über die Leber die Gegenrichtung unterstützen.",
+    "takeaway": "Insulin senkt den Blutzuckerspiegel. Glukagon erhöht ihn über die Leber. Beide wirken Änderungen entgegen.",
+    "quiz": {
+      "question": "Was passiert typischerweise, wenn der Blutzucker in einer Esspause sinkt?",
+      "answer": "Glukagon regt die Leber zur Abgabe von Glukose an.",
+      "wrong": [
+        "Insulin regt die Leber zur Abgabe von Glukose an.",
+        "Glukagon veranlasst alle Muskeln, ihre Glukose direkt ins Blut abzugeben."
+      ],
+      "explanation": "Glukagon wirkt vor allem an der Leber."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Teil der Regelung?",
+      "instruction": "Ordne jede Aussage zu.",
+      "categories": [
+        "Bei hohem Spiegel",
+        "Bei niedrigem Spiegel",
+        "Bei Diabetes"
+      ],
+      "entries": [
+        {
+          "text": "Mehr Insulin fördert Aufnahme und Speicherung von Glukose.",
+          "target": 0,
+          "feedback": "Das bremst den Anstieg des Spiegels."
+        },
+        {
+          "text": "Mehr Glukagon fördert die Abgabe von Glukose aus der Leber.",
+          "target": 1,
+          "feedback": "Das wirkt einem Absinken entgegen."
+        },
+        {
+          "text": "Durch eine Immunreaktion gehen insulinbildende Zellen zugrunde.",
+          "target": 2,
+          "feedback": "Das beschreibt Typ 1."
+        },
+        {
+          "text": "Körperzellen reagieren schlechter auf Insulin als zuvor.",
+          "target": 2,
+          "feedback": "Das ist ein Merkmal von Typ 2."
+        }
+      ],
+      "conclusion": "Aus Aufnahme, Speicherung und Freisetzung ergibt sich ein geregelter Spiegel."
+    }
+  },
+  {
+    "id": "b8-stress",
+    "lb": 2,
+    "title": "Was bei Stress im Körper passiert",
+    "period": "B8 LB 2 · Sinne, Nerven und Hormone",
+    "intro": "Vor einem Vortrag schlägt dein Herz schneller. Verfolge, wie Nerven- und Hormonsystem dabei zusammenarbeiten.",
+    "paragraphs": [
+      "Wenn dein Gehirn eine Situation als Herausforderung oder Gefahr bewertet, wird unter anderem der Sympathikus des vegetativen Nervensystems aktiv. Herzschlag und Atmung können sich beschleunigen. Der Körper stellt rasch Energie zur Verfügung. Dieses System regelt viele Funktionen, ohne dass du sie bewusst steuern musst.",
+      "Nervensignale können zur Freisetzung von Adrenalin aus dem Nebennierenmark führen. Es wirkt über das Blut auf mehrere Organe und unterstützt die schnelle Reaktion. Bei länger anhaltendem Stress kann auch Cortisol, ein Hormon aus der Nebennierenrinde, eine Rolle spielen. Nach der Belastung unterstützt der Parasympathikus die Erholung.",
+      "Kurzzeitiger Stress kann dich auf eine Aufgabe vorbereiten. Häufiger Stress ohne Erholung kann belasten und sich zum Beispiel auf Schlaf und Konzentration auswirken. Pausen, Bewegung, Vorbereitung, ruhiges Atmen oder ein Gespräch können helfen. Wenn dich Stress häufig überfordert, kann eine vertraute Person oder die Schulberatung dich unterstützen."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre zwei körperliche Anzeichen von akutem Stress und nenne eine zu einem Schultag passende Erholungsstrategie.",
+        "hints": [
+          "Welcher Teil des vegetativen Nervensystems ist aktiv?",
+          "Wie erreicht Adrenalin verschiedene Organe?"
+        ],
+        "model": "Der Sympathikus wird aktiv und das Nebennierenmark kann Adrenalin ins Blut abgeben. Herzschlag und Atmung beschleunigen sich. Eine ruhige Pause zwischen zwei Aufgaben kann der Erholung Zeit geben.",
+        "criteria": [
+          "Ich nenne zwei Anzeichen.",
+          "Ich verknüpfe Nerven und Hormone.",
+          "Ich nenne eine konkrete Strategie."
+        ]
+      },
+      "2": {
+        "prompt": "Vor einem einzigen Vortrag ist Noah angespannt. Leila schläft seit mehreren Wochen wegen vieler Aufgaben schlecht. Vergleiche beide Situationen und leite für Leila einen unterstützenden nächsten Schritt ab.",
+        "hints": [
+          "Welche Rolle spielt die Zeit zur Erholung?",
+          "Was könnte Leila mit einer vertrauten Person verändern?"
+        ],
+        "model": "Kurzzeitige Aktivierung kann Noah auf den Vortrag vorbereiten und danach abklingen. Leila fehlt Erholungszeit. Sie könnte mit einer vertrauten Person die Aufgaben sortieren und Pausen einplanen oder Beratung in der Schule nutzen.",
+        "criteria": [
+          "Ich unterscheide kurzzeitige und anhaltende Belastung.",
+          "Ich erkläre die Bedeutung von Erholung.",
+          "Ich schlage eine umsetzbare Unterstützung vor."
+        ]
+      }
+    },
+    "figures": [
+      "stress"
+    ],
+    "lab": "stress",
+    "example": "Vor dem Vortrag spürst du Herzklopfen und feuchte Hände. Die körperliche Reaktion kann dich wach machen. Eine kurze Sprechprobe nimmt Unsicherheit, ein ruhiger Moment davor kann helfen, die Anspannung zu senken.",
+    "takeaway": "Nervensystem und Hormone mobilisieren den Körper bei Stress. Nach der Belastung braucht der Körper Erholung.",
+    "quiz": {
+      "question": "Welche Aussage erklärt den rascheren Herzschlag bei akutem Stress?",
+      "answer": "Sympathikus und Adrenalin können den Herzschlag beschleunigen.",
+      "wrong": [
+        "Ausschließlich eine bewusste Entscheidung beschleunigt den Herzschlag.",
+        "Der Parasympathikus verdrängt Adrenalin aus dem Blut."
+      ],
+      "explanation": "Die Stressreaktion ist ein Zusammenspiel aus vegetativem Nervensystem und Hormonen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vom Auslöser zur Erholung",
+      "instruction": "Ordne typische Teile der Stressreaktion zu.",
+      "categories": [
+        "Auslöser",
+        "Körperreaktion",
+        "Bewältigung"
+      ],
+      "entries": [
+        {
+          "text": "Du sollst unerwartet vor der Klasse sprechen.",
+          "target": 0,
+          "feedback": "Eine als herausfordernd bewertete Situation kann Stress auslösen."
+        },
+        {
+          "text": "Dein Herz schlägt schneller und du atmest schneller.",
+          "target": 1,
+          "feedback": "Sympathikus und Hormone wirken auf den Körper."
+        },
+        {
+          "text": "Du planst eine Probe und eine Pause vor dem Vortrag.",
+          "target": 2,
+          "feedback": "Du verringerst Unsicherheit und schaffst Erholungszeit."
+        },
+        {
+          "text": "Das Nebennierenmark schüttet Adrenalin aus.",
+          "target": 1,
+          "feedback": "Daran zeigt sich das Zusammenspiel von Nerven und Hormonen."
+        }
+      ],
+      "conclusion": "Du kannst Auslöser, Körperreaktion und geeignete Bewältigung getrennt betrachten."
+    }
+  }
+]

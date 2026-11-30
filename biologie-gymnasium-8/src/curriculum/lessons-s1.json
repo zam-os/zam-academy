@@ -1,0 +1,464 @@
+[
+  {
+    "id": "b8-forschungsfrage",
+    "lb": 1,
+    "title": "Von der Beobachtung zum fairen Versuch",
+    "period": "B8 LB 1 · Forschen und beurteilen",
+    "intro": "Unter einer Hecke siehst du mehr Asseln als auf dem Kiesweg. Wie würdest du herausfinden, ob das mit der Feuchtigkeit zusammenhängt?",
+    "paragraphs": [
+      "Aus einer Beobachtung entsteht eine überprüfbare Frage. »Bevorzugen Kellerasseln feuchte Verstecke?« lässt sich untersuchen. Die Hypothese ist eine begründete Vermutung, aus der du eine Vorhersage ableitest. Bei gleicher Temperatur, Helligkeit und Unterlage erwartest du dann mehr Asseln auf der feuchten Seite.",
+      "Ein fairer Vergleich verändert gezielt einen Faktor. In einem Modellversuch vergleichst du zwei gleich große Bereiche, die sich nur in der Feuchtigkeit unterscheiden. Du wechselst die Seiten, wiederholst die Beobachtung und zählst nach derselben Zeit. Eine Lehrkraft plant mit der Klasse eine kurze, schonende Untersuchung und setzt die Tiere anschließend am Fundort zurück.",
+      "Ein Protokoll trennt Frage, Hypothese, Material und Aufbau, Durchführung, Beobachtung, Auswertung und Fehlerquellen. Aus wiederholbaren Beobachtungen können sich Regeln für bestimmte Bedingungen ergeben. Neue Daten oder bessere Messmethoden können eine bisherige Erklärung ändern. Ob Asseln »schön« sind, lässt sich mit einem Versuch kaum entscheiden."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "nt6"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen Vergleich, mit dem du den Einfluss der Helligkeit auf die Wahl eines Asselverstecks prüfen könntest.",
+        "hints": [
+          "Welcher Faktor soll sich unterscheiden?",
+          "Wann und wie würdest du zählen?"
+        ],
+        "model": "Ich vergleiche ein helles und ein dunkles Versteck bei gleicher Feuchtigkeit und Temperatur. Nach gleicher Zeit zähle ich die Tiere. Ich wechsle danach die Seiten und wiederhole den Versuch.",
+        "criteria": [
+          "Ich nenne den veränderten Faktor.",
+          "Ich halte mindestens zwei Bedingungen gleich.",
+          "Ich beschreibe Zählen und Wiederholung."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe prüft, ob Beleuchtung das Pflanzenwachstum beeinflusst. Die hellen Pflanzen stehen wärmer. Erkläre den Einwand und entwirf eine Verbesserung.",
+        "hints": [
+          "Welche zweite Erklärung wäre möglich?",
+          "Wie prüfst du die Wiederholbarkeit?"
+        ],
+        "model": "Die Temperatur könnte das Wachstum ebenfalls verändern. Ich setze Pflanzen derselben Art bei gleicher Temperatur, Wassermenge und Erde unterschiedlicher Beleuchtungsstärke aus. Mehrere Pflanzen pro Gruppe zeigen, ob der Unterschied wiederkehrt.",
+        "criteria": [
+          "Ich benenne den Störfaktor.",
+          "Ich ändere gezielt das Licht.",
+          "Ich erkläre, wozu mehrere Pflanzen dienen."
+        ]
+      }
+    },
+    "figures": [
+      "forschungsfrage"
+    ],
+    "review": "Wiederholung aus NT6 · Phasen des Erkenntniswegs",
+    "lab": "versuch",
+    "example": "Von zehn Asseln sitzen im Modell zunächst sieben auf der feuchten Seite. Nach dem Seitenwechsel sind es acht. Das stützt die Hypothese für diesen Aufbau. Mit nur einem Durchgang oder einem zusätzlichen Lichtunterschied wäre der Schluss schwächer.",
+    "takeaway": "Ändere gezielt einen Faktor, halte die übrigen Bedingungen gleich und prüfe die Vorhersage mehrfach.",
+    "quiz": {
+      "question": "Welcher Aufbau prüft den Einfluss der Feuchtigkeit am klarsten?",
+      "answer": "Gleiche Unterlage und gleiche Helligkeit, aber eine Seite ist feucht.",
+      "wrong": [
+        "Die feuchte Seite ist dunkel und die trockene Seite hell.",
+        "Auf beide Seiten kommt gleich viel Wasser."
+      ],
+      "explanation": "Ein zweiter Unterschied wäre eine mögliche andere Erklärung. Ohne Feuchtigkeitsunterschied fehlt der Vergleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was gehört ins Protokoll?",
+      "instruction": "Ordne die Einträge zu.",
+      "categories": [
+        "Hypothese",
+        "Durchführung",
+        "Beobachtung",
+        "Auswertung"
+      ],
+      "entries": [
+        {
+          "text": "Asseln halten sich häufiger auf der feuchten Seite auf.",
+          "target": 0,
+          "feedback": "Das ist die überprüfbare Erwartung vor dem Versuch."
+        },
+        {
+          "text": "Nach fünf Minuten zählen und im nächsten Durchgang die Seiten wechseln.",
+          "target": 1,
+          "feedback": "Zeitpunkt und Seitenwechsel gehören zur Durchführung."
+        },
+        {
+          "text": "Sieben von zehn Tieren sind rechts, auf der feuchten Seite.",
+          "target": 2,
+          "feedback": "Die Zahl ist eine Beobachtung."
+        },
+        {
+          "text": "Die Verteilung stützt die Feuchtigkeitshypothese in diesem Aufbau.",
+          "target": 3,
+          "feedback": "Die Auswertung verknüpft Ergebnis und Hypothese."
+        }
+      ],
+      "conclusion": "Mit der Trennung kann eine andere Gruppe deinen Schluss aus den Beobachtungen nachvollziehen."
+    }
+  },
+  {
+    "id": "b8-bestimmen",
+    "lb": 1,
+    "title": "Arten bestimmen und draußen beobachten",
+    "period": "B8 LB 1 · Forschen und beurteilen",
+    "intro": "Welche Tiere siehst du an einem Teichrand? Ein Bestimmungsschlüssel führt dich über sichtbare Merkmale zu einer begründeten Antwort.",
+    "paragraphs": [
+      "Ein einfacher Schlüssel stellt nacheinander Fragen zu Merkmalen. Wähle Merkmale, die du sehen kannst, zum Beispiel die Zahl der Beine, einen Flügeldeckel oder die Form der Fühler. Ein Bestimmungsbuch oder ein digitales Nachschlagewerk hilft beim nächsten Schritt. Beobachtungen aus der Natur brauchen oft einen ausführlicheren Schlüssel.",
+      "Lege für eine Beobachtung Ort, Dauer und Suchfläche fest. Halte auch Wetter, Zeitpunkt und auffällige Merkmale fest. Zähle in zwei Flächen nach denselben Regeln und skizziere den Fundort. Weniger Entdeckungen können auch daran liegen, dass du kleinere Tiere schlechter siehst.",
+      "Ein Protokoll trennt die sichtbaren Merkmale von der Zuordnung. Gib bei Unsicherheit die sicher erkennbare Gruppe an. Beobachte Lebewesen möglichst ohne sie zu stören und vergleiche deine Aufzeichnungen anschließend mit einer Darstellung, etwa einer Tabelle oder einem Säulendiagramm."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "nt6"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe einen fairen Vergleich von Krabbeltieren unter zwei Hecken.",
+        "hints": [
+          "Welche Regeln gelten für beide Orte?",
+          "Was würdest du dokumentieren?"
+        ],
+        "model": "Ich suche in gleich großen Flächen gleich lange und möglichst bei gleichem Wetter. Ich notiere Ort, Zeit, Anzahl und sichtbare Merkmale in einer Tabelle und kennzeichne unsichere Bestimmungen.",
+        "criteria": [
+          "Ich halte Suchdauer und Fläche gleich.",
+          "Ich nenne Merkmale und Funddaten.",
+          "Ich mache Unsicherheit sichtbar."
+        ]
+      },
+      "2": {
+        "prompt": "An einer schattigen Stelle findest du mehr Schnecken als auf der Wiese. Erkläre zwei mögliche Deutungen und ergänze eine bessere Untersuchung.",
+        "hints": [
+          "Ist die Anzahl der Funde gleich der Anzahl aller Tiere?",
+          "Warum könnten mehrere Termine helfen?"
+        ],
+        "model": "Der Schattenplatz könnte feuchter sein und günstigere Bedingungen bieten. Auf der Wiese könnten Schnecken auch dichter im Gras verborgen sein. Ich vergleiche mehrere gleich große Flächen bei gleicher Suchdauer an mehreren Tagen und notiere Feuchtigkeit und Sichtbarkeit.",
+        "criteria": [
+          "Ich trenne ökologische Deutung und Suchfehler.",
+          "Ich schlage vergleichbare Flächen vor.",
+          "Ich beachte Wiederholung oder Wetter."
+        ]
+      }
+    },
+    "figures": [
+      "bestimmen"
+    ],
+    "review": "Wiederholung aus NT6 · Ökosystem Gewässer",
+    "lab": "schluessel",
+    "example": "Du erkennst bei einem Tier sechs Beine und harte Flügeldecken. Das passt zu einem Käfer. Gelbe Punkte allein reichen für den genauen Artnamen kaum aus. Ein Foto und ein ausführlicher Schlüssel können beim Vergleich helfen.",
+    "takeaway": "Bestimme mit sichtbaren Merkmalen und dokumentiere auch Unsicherheit und Beobachtungsbedingungen.",
+    "quiz": {
+      "question": "Was gehört in die Beobachtungsspalte deines Protokolls?",
+      "answer": "Sechs Beine und harte Flügeldecken.",
+      "wrong": [
+        "Das Tier ist vermutlich ein bestimmter Marienkäfer.",
+        "Der Teich braucht mehr Schutz."
+      ],
+      "explanation": "Merkmale sind Beobachtungen. Ein Artname ist eine begründete Zuordnung, der Schutz ein Urteil."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fundnotizen sortieren",
+      "instruction": "Ordne die Notizen nach ihrer Funktion im Protokoll.",
+      "categories": [
+        "Merkmal",
+        "Bedingung",
+        "Zuordnung"
+      ],
+      "entries": [
+        {
+          "text": "Sechs Beine und zwei deutlich erkennbare Fühler.",
+          "target": 0,
+          "feedback": "Das sind direkt festgehaltene Merkmale."
+        },
+        {
+          "text": "Fünf Minuten am sonnigen Ufer, am späten Vormittag.",
+          "target": 1,
+          "feedback": "Ort, Dauer und Licht sind Beobachtungsbedingungen."
+        },
+        {
+          "text": "Mit dem Schlüssel komme ich bis zur Gruppe der Käfer.",
+          "target": 2,
+          "feedback": "Das ist eine Zuordnung mit angegebenem Bestimmungsgrad."
+        },
+        {
+          "text": "Der zweite Abschnitt wurde bei Regen untersucht.",
+          "target": 1,
+          "feedback": "Regen kann beeinflussen, was du entdeckst."
+        }
+      ],
+      "conclusion": "Ein Fundbericht wird nachvollziehbar, wenn Merkmal, Zuordnung und Suchbedingungen getrennt bleiben."
+    }
+  },
+  {
+    "id": "b8-daten",
+    "lb": 1,
+    "title": "Daten zeigen und deuten",
+    "period": "B8 LB 1 · Forschen und beurteilen",
+    "intro": "Welche Darstellungsform passt zu deinen Daten? Und wie stark ist ein Ergebnis, wenn ein Messpunkt aus der Reihe fällt?",
+    "paragraphs": [
+      "Eine Tabelle hält einzelne Messwerte fest. Säulen eignen sich für getrennte Gruppen, Punkte für Messpaare und Linien für einen Verlauf in zeitlicher Reihenfolge. Ein Kreisdiagramm zeigt Anteile eines Ganzen. Fluss- und Baumdiagramme zeigen dagegen Abläufe oder Entscheidungen, die keine Zahlenachse brauchen.",
+      "Ein Achsendiagramm nennt Messgröße, Symbol und Einheit, wenn die Größe eine besitzt. Auf der waagerechten Achse steht etwa die Beobachtungszeit t in Minuten. Auf der senkrechten Achse steht die Anzahl n der sichtbaren Tiere. Bei einem Balken- oder Säulendiagramm verzerrt eine abgeschnittene Null oft den Eindruck vom Unterschied.",
+      "Beschreibe zuerst das Muster in den Daten und beziehe es dann auf die Hypothese. Prüfe unklare Messpunkte auf Fehlerquellen, bevor du über ihre Bedeutung entscheidest. Vorwissen und Erwartung können die Deutung beeinflussen. Lass eine andere Person dieselben Daten beschreiben und vergleiche die Erklärungen."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "An drei Tagen werden 4, 7 und 6 Blütenbesuche in je zehn Minuten gezählt. Beschreibe die Achsen, den Verlauf und eine mögliche Fehlerquelle.",
+        "hints": [
+          "Was stand bei jeder Beobachtung fest?",
+          "Was zeigt der dritte Tag im Vergleich zum zweiten?"
+        ],
+        "model": "Ich trage Tag und Zahl der Besuche pro zehn Minuten ein. Von Tag eins zu zwei steigt die Zahl, danach sinkt sie etwas. Unterschiedliches Wetter oder übersehene Tiere können die Zählungen beeinflussen.",
+        "criteria": [
+          "Ich beschrifte beide Achsen.",
+          "Ich beschreibe beide Änderungen korrekt.",
+          "Ich nenne eine plausible Fehlerquelle."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Grafik zeigt 48 und 52 Funde. Ihre senkrechte Achse startet bei 47. Erkläre die Wirkung und schlage einen fairen Vergleich vor.",
+        "hints": [
+          "Wie groß ist die wirkliche Differenz?",
+          "Was lässt sich an der Achse ändern?"
+        ],
+        "model": "Der Unterschied beträgt vier Funde. Mit dem Beginn bei 47 wirken die Säulen viel ungleicher, weil ihre Basishöhe fehlt. Ich zeige beide Säulen ab null und nenne Suchdauer und Fläche.",
+        "criteria": [
+          "Ich berechne die Differenz.",
+          "Ich erkläre die optische Verzerrung.",
+          "Ich schlage eine nachvollziehbare Darstellung vor."
+        ]
+      }
+    },
+    "figures": [
+      "daten"
+    ],
+    "lab": "diagramm",
+    "example": "In einem Übungsdatensatz wurden an drei Vormittagen 4, 7 und 6 Blütenbesuche pro zehn Minuten gezählt. Tag zwei war der höchste. Eine stetige Zunahme zeigen die Werte nicht, und über die Ursache sagen sie allein wenig aus.",
+    "takeaway": "Wähle die Darstellung passend zur Frage. Werte Daten mit Blick auf Streuung, Bedingungen und Hypothese aus.",
+    "quiz": {
+      "question": "Welche Darstellung passt zu drei Zählungen an aufeinanderfolgenden Tagen, wenn du den zeitlichen Verlauf zeigen willst?",
+      "answer": "Ein Liniendiagramm mit den Tagen auf der waagerechten Achse.",
+      "wrong": [
+        "Ein Kreisdiagramm, das alle Tage als Anteile eines Ganzen behandelt.",
+        "Ein Flussdiagramm, das von einer Ursache zu einer Wirkung führt."
+      ],
+      "explanation": "Die Reihenfolge der Tage bleibt auf einer Zeitachse erhalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Darstellung hilft?",
+      "instruction": "Ordne die Frage der naheliegenden Darstellung zu.",
+      "categories": [
+        "Säulen",
+        "Linie",
+        "Kreis",
+        "Fluss"
+      ],
+      "entries": [
+        {
+          "text": "Wie viele Tiere finde ich in drei getrennten Suchflächen?",
+          "target": 0,
+          "feedback": "Säulen vergleichen die gezählten Werte der Flächen."
+        },
+        {
+          "text": "Wie verändert sich die Temperatur im Teich im Lauf eines Tages?",
+          "target": 1,
+          "feedback": "Die Linie zeigt die zeitliche Folge der Messwerte."
+        },
+        {
+          "text": "Welchen Anteil haben die Tiergruppen an allen Funden in einer Fläche?",
+          "target": 2,
+          "feedback": "Die Anteile haben eine gemeinsame Gesamtmenge."
+        },
+        {
+          "text": "Welche Stationen folgen auf den Reiz bis zur Reaktion?",
+          "target": 3,
+          "feedback": "Ein Flussdiagramm zeigt die Reihenfolge ohne Zahlenachse."
+        }
+      ],
+      "conclusion": "Form und Achsen sollen die Frage klarer machen."
+    }
+  },
+  {
+    "id": "b8-modelle-quellen",
+    "lb": 1,
+    "title": "Modelle und Quellen prüfen",
+    "period": "B8 LB 1 · Forschen und beurteilen",
+    "intro": "Ein Modellauge, eine Schulbuchskizze und ein Werbeclip zeigen alle etwas anderes. Frage nach Zweck, Beleg und Grenzen.",
+    "paragraphs": [
+      "Ein Modell hebt Eigenschaften eines Originals hervor. Ein materielles Modellauge lässt Strahlenwege untersuchen. Eine beschriftete Schnittzeichnung zeigt stattdessen die Lage vereinfacht dargestellter Teile. Ein Flussdiagramm eignet sich für die Reihenfolge eines Vorgangs. Ein Modell ist für eine bestimmte Frage brauchbar und lässt andere Merkmale weg.",
+      "In einer Quelle können Beobachtungen, Modellannahmen und Bewertungen vorkommen. Prüfe, wer sie veröffentlicht hat, auf welche Belege sie sich stützt, für wen sie bestimmt ist und welche Absicht sie verfolgt. Vergleiche Text und Abbildung und ziehe bei Widersprüchen eine fachlich unabhängige Quelle heran.",
+      "Ein Modell oder eine Quelle kann einen Zusammenhang plausibel machen. Um etwa die Wirkung eines Mittels zu prüfen, brauchst du Daten aus einem passenden Vergleich. Eine biologisch messbare Frage und die Frage, welche Lösung eine Gemeinschaft wählen soll, erfordern unterschiedliche Arten von Begründungen."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche, was ein beschrifteter Augenquerschnitt und eine verstellbare Linse mit Schirm je zeigen können.",
+        "hints": [
+          "Wo liegt der Schwerpunkt jedes Modells?",
+          "Welche Aufgabe schafft keines der beiden?"
+        ],
+        "model": "Der Querschnitt zeigt die Lage von Hornhaut, Linse und Netzhaut. Linse und Schirm erklären die Lage eines scharfen Bildes. Beide modellieren die Verarbeitung der Signale im Gehirn kaum.",
+        "criteria": [
+          "Ich nenne einen Zweck der Zeichnung.",
+          "Ich nenne einen Zweck des materiellen Modells.",
+          "Ich nenne eine Grenze."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Waldvideo einer Holzfirma behauptet, dass ihre Methode die Artenvielfalt steigert. Erkläre, wie du die Aussage prüfen würdest.",
+        "hints": [
+          "Welche Absicht könnte die Quelle haben?",
+          "Welche Daten wären ein geeigneter Vergleich?"
+        ],
+        "model": "Die Firma kann für ihre Methode werben. Ich prüfe, welche Artengruppen an welchen Orten über welchen Zeitraum erfasst wurden. Ein Vergleich mit ähnlichen Flächen und einer unabhängigen Untersuchung stärkt die Beurteilung.",
+        "criteria": [
+          "Ich beachte die Absicht.",
+          "Ich beschreibe die passenden Daten.",
+          "Ich suche einen unabhängigen Vergleich."
+        ]
+      }
+    },
+    "figures": [
+      "modelle-quellen"
+    ],
+    "example": "Ein Getränkehersteller zeigt in einer selbst entworfenen Grafik eine nach einem Getränk kürzere Reaktionszeit. Ohne Ausgangswerte und Vergleichsgruppe lässt sich daraus wenig ableiten. Die Grafik kann zum Kauf motivieren und bildet einzelne Bedingungen der Messung womöglich nicht ab.",
+    "takeaway": "Prüfe beim Modell die Frage und die Auslassungen. Prüfe bei der Quelle Autor, Belege und Absicht.",
+    "quiz": {
+      "question": "Was kann ein Modellauge mit Linse und Schirm gut zeigen?",
+      "answer": "Wo sich vereinfachte Lichtstrahlen treffen.",
+      "wrong": [
+        "Wie das Gehirn ein Gesicht wiedererkennt.",
+        "Welche Brille einer bestimmten Person genau passt."
+      ],
+      "explanation": "Das Modell zeigt den Strahlenweg. Verarbeitung und individuelle Messung liegen außerhalb seines Zwecks."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beleg, Urteil oder Annahme?",
+      "instruction": "Lies den erfundenen Vergleich und ordne die Aussagen zu.",
+      "categories": [
+        "Beobachtung",
+        "Modellannahme",
+        "Bewertung"
+      ],
+      "entries": [
+        {
+          "text": "Das scharfe Bild liegt hier vor dem Schirm.",
+          "target": 0,
+          "feedback": "Die Lage des Bilds wurde an diesem Aufbau beobachtet."
+        },
+        {
+          "text": "Der Schirm stellt die Netzhaut dar.",
+          "target": 1,
+          "feedback": "Die Gleichsetzung ist eine Vereinfachung des Modells."
+        },
+        {
+          "text": "Unser Produkt ist das beste für deine Augen.",
+          "target": 2,
+          "feedback": "Die Werbung bringt ein Urteil mit Verkaufsabsicht vor."
+        },
+        {
+          "text": "Im Strahlenbild bleibt die Verarbeitung im Gehirn ausgeblendet.",
+          "target": 1,
+          "feedback": "Hier ist beschrieben, welche Modellgrenze gewählt wurde."
+        }
+      ],
+      "materialLabel": "Erfundener Vergleich für die Übung",
+      "material": "Zwei Gruppen testen ein Modellauge. Ein Schulbuch erklärt sein Schema, eine Werbeseite empfiehlt ein Produkt ohne Messvergleich.",
+      "conclusion": "Ein Urteil über ein Produkt braucht eine prüfbare Grundlage und einen passenden Vergleich."
+    }
+  },
+  {
+    "id": "b8-abwaegen",
+    "lb": 1,
+    "title": "Mit Fakten und Werten abwägen",
+    "period": "B8 LB 1 · Forschen und beurteilen",
+    "intro": "Ob eine Entscheidung nachhaltig oder gesundheitsförderlich ist, hängt auch davon ab, welche Folgen dir wichtig sind.",
+    "paragraphs": [
+      "Ein Sachargument beschreibt eine prüfbare Folge. Ein Wert benennt, was in der Entscheidung wichtig ist, etwa Gesundheit, Klimaschutz, Bezahlbarkeit oder Teilhabe. Sammle mehrere Optionen und prüfe positive und negative Folgen aus ökologischer, sozialer und wirtschaftlicher Sicht.",
+      "Lokale und globale Folgen können verschieden sein. Ein sicherer Fahrradweg zur Schule stärkt vor Ort die selbstständige Mobilität und kann Autofahrten ersetzen. Auf längeren Strecken kann ein Bus mehr Kinder erreichen, kostet aber Geld und braucht verlässliche Verbindungen.",
+      "Beim Gesundheitsschutz können mehrere Interessen zusammenkommen. Bei einem Schulfest möchtest du Musik hören und gleichzeitig das Gehör anderer schützen. Lautstärke, Abstand und Dauer sind sachliche Einflussgrößen. Rücksicht, Freude und Zugang zur Veranstaltung sind Werte für deine Entscheidung."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "hoeren"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Beim Schulfest wünschen sich manche eine laute Bühne und andere Ruhe. Schlage eine Lösung vor und begründe sie aus beiden Blickwinkeln.",
+        "hints": [
+          "Wie verändern Abstand und Dauer die Belastung?",
+          "Wer könnte von deinem Vorschlag profitieren?"
+        ],
+        "model": "Ich halte die Lautstärke in einem verträglichen Rahmen und biete einen ruhigeren Bereich an. Abstand und Pausen können die Belastung verringern. Damit können Menschen bleiben, die sonst wegen der Lautstärke gehen würden.",
+        "criteria": [
+          "Ich nenne eine Maßnahme.",
+          "Ich verknüpfe sie mit einer sachlichen Folge.",
+          "Ich beachte mindestens zwei Interessen."
+        ]
+      },
+      "2": {
+        "prompt": "Die Klasse kann für einen Ausflug zwischen Bus und mehreren Autos wählen. Wäge je einen Vorteil in zwei Bereichen ab und nenne eine fehlende Information.",
+        "hints": [
+          "Wie viele Personen fahren mit?",
+          "Was bedeuten Kosten, Zugang und Emissionen hier?"
+        ],
+        "model": "Ein gut ausgelasteter Bus kann pro Person Emissionen sparen und ermöglicht die Anfahrt ohne ein eigenes Auto. Mehrere Autos können auf dem Land flexible Einstiege erlauben. Ich brauche Auslastung, Kosten und Fahrstrecke, um die Optionen zu vergleichen.",
+        "criteria": [
+          "Ich beziehe zwei Nachhaltigkeitsbereiche ein.",
+          "Ich nenne Vor- oder Nachteile beider Optionen.",
+          "Ich begründe, welche Daten fehlen."
+        ]
+      }
+    },
+    "figures": [
+      "abwaegen"
+    ],
+    "example": "Für einen Pausenhof schlagen zwei Gruppen entweder mehr Stellplätze oder eine geschützte Radabstellanlage vor. Ein begründetes Urteil nennt, wer von welcher Lösung profitiert, was sie kostet und welche Fahrten sie ermöglichen oder ersetzen kann.",
+    "takeaway": "Trenne belegbare Folgen von Wertungen, vergleiche Optionen und begründe deine Gewichtung.",
+    "quiz": {
+      "question": "Welcher Satz enthält eine überprüfbare Beobachtung?",
+      "answer": "Vor der Schule kamen heute 24 Kinder mit dem Rad an.",
+      "wrong": [
+        "Gesundheit soll uns besonders wichtig sein.",
+        "Einen breiteren Weg fände ich fairer."
+      ],
+      "explanation": "Die Zahl kann man nach festgelegten Regeln beobachten und überprüfen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Musik beim Schulfest",
+      "instruction": "Ordne die Aussagen für eine begründete Entscheidung.",
+      "categories": [
+        "Prüfbare Folge",
+        "Wert",
+        "Handlungsoption"
+      ],
+      "entries": [
+        {
+          "text": "Weiter von der Box entfernt kommt bei gleichem Betrieb meist weniger Schall an.",
+          "target": 0,
+          "feedback": "Der Unterschied im Schallpegel ist messbar."
+        },
+        {
+          "text": "Auch empfindliche Personen sollen dabei sein können.",
+          "target": 1,
+          "feedback": "Das formuliert Teilhabe als Wert."
+        },
+        {
+          "text": "Richte einen ruhigeren Bereich abseits der Lautsprecher ein.",
+          "target": 2,
+          "feedback": "Das ist eine konkrete Handlungsoption."
+        },
+        {
+          "text": "Wer länger direkt an der Box steht, ist länger lautem Schall ausgesetzt.",
+          "target": 0,
+          "feedback": "Die Dauer lässt sich beobachten."
+        }
+      ],
+      "conclusion": "Mit Fakten und Werten kannst du erklären, warum du eine Lösung wählst."
+    }
+  }
+]
