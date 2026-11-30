@@ -1,0 +1,544 @@
+[
+	{
+		"id": "e9-consumer-choices",
+		"stage": "media",
+		"title": "Buy less, choose well?",
+		"skill": "Das Konsumverhalten Jugendlicher beschreiben, nachhaltige Entscheidungen begründen und eigene Gewohnheiten mit denen anderer vergleichen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"un-consumption"
+		],
+		"paragraphs": [
+			"Fast fashion bezeichnet billige Kleidung, die schnell hergestellt und oft nur kurz getragen wird. Ihre Herstellung verbraucht viel Wasser und Energie. Alternativen sind Second-Hand-Kauf, Tauschen, Reparieren oder einfach weniger kaufen.",
+			"Wichtige Wörter: carbon footprint (CO₂-Fußabdruck), impulse buy (Spontankauf), durable (langlebig), to swap (tauschen), to upcycle (aus Altem etwas Neues machen). Mit ihnen sprichst du über eigene Entscheidungen.",
+			"Vergleiche Werte ohne zu urteilen: In my family we repair things, whereas my e-pal’s family recycles almost everything. Frage dich auch, woher deine Gewohnheiten kommen, etwa aus der Familie, aus dem Freundeskreis oder aus der Werbung."
+		],
+		"material": "My no-new-clothes year, by Chloe (15), Brisbane. Last January I made a promise: no new clothes for twelve months. At first it was hard, especially when my favourite influencer posted a new collection. Instead, I swapped clothes with friends and bought two jackets at an op shop. I learned to fix a broken zip, which saved me forty dollars. My carbon footprint is probably smaller now, but the best part is that I think more before I buy.",
+		"materialLabel": "Blogeintrag aus Brisbane",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is an impulse buy?",
+			"answer": "Something you buy suddenly without planning it.",
+			"wrong": [
+				"Something you repair instead of buying it.",
+				"Something you swap with a friend."
+			],
+			"explanation": "Ein impulse buy ist ein spontaner, ungeplanter Kauf."
+		},
+		"takeaway": "Nachhaltig konsumieren: weniger kaufen, tauschen (swap), reparieren, Second-Hand kaufen (in Australien im op shop) · fast fashion, carbon footprint, impulse buy · Gewohnheiten vergleichen, ohne zu urteilen.",
+		"practice": [
+			{
+				"prompt": "Chloe ___ clothes with her friends instead of buying new ones. (swap im simple past)",
+				"answers": [
+					"swapped"
+				],
+				"feedback": "Swap bedeutet tauschen; im simple past wird das p verdoppelt."
+			},
+			{
+				"prompt": "She bought two jackets at an op ___. (australisch für Second-Hand-Laden)",
+				"answers": [
+					"shop"
+				],
+				"feedback": "Op shop ist die Kurzform von opportunity shop."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences about your own shopping habits: one thing you buy often, one impulse buy and one sustainable choice.",
+				"model": "I often buy snacks after school. My last impulse buy was a phone case that I didn’t really need. A sustainable choice I make is buying second-hand books.",
+				"criteria": [
+					"Die drei geforderten Punkte sind beantwortet.",
+					"Wörter wie impulse buy oder second-hand sind passend verwendet.",
+					"Die Sätze sind konkret."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare Chloe’s challenge with the habits of young people you know. Is a no-new-clothes year a good idea for teenagers? Write a short comment with arguments for and against.",
+				"model": "Chloe’s challenge shows that you can live well without new clothes. It saves money and reduces waste, which is good for the environment. On the other hand, many teenagers grow quickly and sometimes need new things. Social media and pressure from friends also make it hard to resist. In my opinion, a shorter challenge, for example three months, could be a realistic start.",
+				"criteria": [
+					"Argumente dafür und dagegen sind genannt.",
+					"Der Vergleich bezieht Erfahrungen Gleichaltriger ein.",
+					"Eine begründete eigene Meinung schließt den Text ab."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Tauschen, reparieren oder gebraucht kaufen?",
+				"pieces": [
+					{
+						"id": "swap",
+						"label": "Swap",
+						"note": "Mit anderen tauschen, ohne Neues zu kaufen."
+					},
+					{
+						"id": "repair",
+						"label": "Repair",
+						"note": "Etwas Kaputtes wieder brauchbar machen."
+					},
+					{
+						"id": "secondhand",
+						"label": "Buy second-hand",
+						"note": "Gebrauchte Dinge kaufen, etwa im op shop."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "repair",
+					"label": "Chloe näht einen kaputten Reißverschluss wieder an.",
+					"explanation": "Sie repariert die Jacke und spart so vierzig Dollar."
+				},
+				{
+					"answer": "secondhand",
+					"label": "Chloe kauft zwei Jacken in einem Laden für gebrauchte Kleidung.",
+					"explanation": "Im op shop kauft sie Second-Hand-Kleidung."
+				},
+				{
+					"answer": "swap",
+					"label": "Chloe gibt einer Freundin ein T-Shirt und bekommt dafür einen Pulli.",
+					"explanation": "Beim Tauschen entsteht kein neuer Kauf."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-commercials",
+		"stage": "media",
+		"title": "How adverts persuade",
+		"skill": "Werbespots als appellative Texte erschließen: Zielgruppe, Botschaft und Mittel der Überzeugung erkennen und bewerten.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lp",
+			"asa"
+		],
+		"paragraphs": [
+			"Werbung will dich zu etwas bewegen: kaufen, mitmachen, eine Meinung übernehmen. Frage zuerst: Wer ist die Zielgruppe (target group)? Was ist die Botschaft? Welche Gefühle sollen entstehen?",
+			"Typische Mittel sind ein einprägsamer Slogan, bekannte Personen (celebrity endorsement), der Eindruck, dass alle mitmachen (bandwagon effect), Zeitdruck (Only today!) und Bilder, die Freiheit, Freundschaft oder Erfolg zeigen.",
+			"Beurteile, ob die Werbung Informationen liefert oder vor allem Gefühle weckt. In Großbritannien prüft die Advertising Standards Authority, ob Werbung irreführend ist."
+		],
+		"material": "[Sunrise over a beach. Three friends run into the waves.] Voice-over: Long day? Big dreams? [A famous surfer opens a can.] Surfer: I drink WaveUp before every competition. Voice-over: Join the WaveUp crowd. Everyone’s talking about it. [Text on screen: Only this week: two cans for the price of one!] Slogan: WaveUp. Ride your day.",
+		"materialLabel": "Drehbuch eines erfundenen Werbespots",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which technique is ‘Everyone’s talking about it’?",
+			"answer": "The bandwagon effect.",
+			"wrong": [
+				"Celebrity endorsement.",
+				"Time pressure."
+			],
+			"explanation": "Die Werbung erweckt den Eindruck, dass alle mitmachen, damit niemand außen vor bleiben will."
+		},
+		"takeaway": "Werbung analysieren: Zielgruppe, Botschaft, Gefühle · Mittel: Slogan, celebrity endorsement, bandwagon effect, Zeitdruck, starke Bilder · bewerten: Information oder Gefühl?",
+		"practice": [
+			{
+				"prompt": "Young people who like sport are the target ___ of this advert. (Zielgruppe)",
+				"answers": [
+					"group"
+				],
+				"feedback": "Target group: die Menschen, die erreicht werden sollen."
+			},
+			{
+				"prompt": "‘Only this week!’ creates time ___. (Druck)",
+				"answers": [
+					"pressure"
+				],
+				"feedback": "Time pressure soll schnelle Käufe auslösen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the WaveUp advert in three sentences: target group, two techniques and the feeling it wants to create.",
+				"model": "The advert targets young, sporty people. It uses a famous surfer and the claim that everyone is talking about the drink. It wants viewers to feel free, full of energy and part of a group.",
+				"criteria": [
+					"Die Zielgruppe ist begründet genannt.",
+					"Zwei Mittel sind richtig bezeichnet.",
+					"Die beabsichtigte Wirkung ist beschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short comment for your school magazine: Should influencers be allowed to advertise energy drinks to teenagers? Use the techniques from this lesson in your argument.",
+				"model": "In my view, influencers should not advertise energy drinks to teenagers. Many young people trust them, so celebrity endorsement is very powerful. Adverts also use the bandwagon effect and make it seem as if everyone drinks them. Some people say that teenagers can decide for themselves. However, the drinks contain a lot of caffeine and sugar, so clear rules would protect young people better.",
+				"criteria": [
+					"Die eigene Meinung ist klar formuliert.",
+					"Mindestens zwei Werbemittel sind in die Argumentation eingebunden.",
+					"Ein Gegenargument ist berücksichtigt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "advert"
+			},
+			"goals": [
+				{
+					"answer": "celebrity",
+					"label": "Ein berühmter Surfer trinkt das Getränk vor jedem Wettkampf.",
+					"explanation": "Celebrity endorsement: Das Ansehen der Person soll auf das Produkt übergehen."
+				},
+				{
+					"answer": "slogan",
+					"label": "WaveUp. Ride your day.",
+					"explanation": "Der kurze Slogan soll sich einprägen und gute Laune versprechen."
+				},
+				{
+					"answer": "urgency",
+					"label": "Only this week: two cans for the price of one!",
+					"explanation": "Zeitdruck soll zum schnellen Kauf drängen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-media-risks",
+		"stage": "media",
+		"title": "Check it before you share it",
+		"skill": "Potenziale und Risiken digitaler Medien abwägen und Online-Informationen mit gezielten Prüfschritten bewerten.",
+		"bindings": [
+			"3",
+			"4",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"safer-internet"
+		],
+		"paragraphs": [
+			"Digitale Medien helfen beim Lernen, Informieren und Kontakthalten. Sie haben aber auch Risiken: Algorithmen zeigen dir vor allem, was dich lange festhält; Falschinformationen verbreiten sich schnell; persönliche Daten können missbraucht werden; Cybermobbing verletzt Menschen.",
+			"Bevor du etwas teilst oder in einem Referat verwendest, prüfst du: Wer steht hinter der Seite? Wann wurde der Inhalt veröffentlicht? Welche Belege gibt es? Was sagen andere, unabhängige Quellen?",
+			"Für die letzte Frage öffnest du einen neuen Tab und suchst nach der Quelle selbst, statt nur auf der Seite zu bleiben (lateral reading). Online-Wörterbücher und Online-Lexika sind gute Startpunkte, aber nicht das Ende einer Recherche."
+		],
+		"material": "BREAKING!!! Scientists say that sharks are disappearing from Australia’s beaches because of surfers. Share before it’s deleted! (posted by @truth_wave_news, no date, no link) Your check: The account was created last week. No scientist and no study are named. A search finds no report by a research institute or a news site.",
+		"materialLabel": "Erfundener Beitrag und Prüfnotiz",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a good first step before you share a surprising post?",
+			"answer": "Find out who published it and check other sources.",
+			"wrong": [
+				"Share it quickly before it is deleted.",
+				"Count the likes it has got."
+			],
+			"explanation": "Herkunft und unabhängige Quellen zeigen, ob eine Behauptung belegt ist."
+		},
+		"takeaway": "Medien: Chancen (lernen, informieren, verbinden) und Risiken (Algorithmen, Falschinformation, Daten, Cybermobbing) · prüfen: Wer? Wann? Welche Belege? Was sagen andere Quellen?",
+		"practice": [
+			{
+				"prompt": "The post gives no date and no ___ to a source. (Verweis im Netz)",
+				"answers": [
+					"link"
+				],
+				"feedback": "Ohne Link oder Quelle lässt sich die Behauptung nicht prüfen."
+			},
+			{
+				"prompt": "Checking a source in a new tab is called lateral ___. (Lesen)",
+				"answers": [
+					"reading"
+				],
+				"feedback": "Lateral reading: die Quelle von außen prüfen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Check the shark post with three questions and answer each one in a short sentence.",
+				"model": "Who posted it? An unknown account that was created last week. When was it posted? There is no date. Is there any evidence? No scientist or study is named, and no reliable news site reports it.",
+				"criteria": [
+					"Drei sinnvolle Prüffragen sind gestellt.",
+					"Die Antworten beziehen sich auf das Material.",
+					"Das Ergebnis der Prüfung wird deutlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short guide for younger pupils with five tips on how to use social media safely and how to check information.",
+				"model": "Think before you post: photos can stay online for a long time. Keep your passwords and your address private. If someone bullies you online, save the messages and tell an adult. Check who is behind a surprising post. Look for the same story on a reliable news site before you share it.",
+				"criteria": [
+					"Tipps zur Sicherheit und zur Prüfung von Informationen sind enthalten.",
+					"Die Tipps sind konkret und für Jüngere verständlich.",
+					"Imperative und kurze Sätze machen den Text klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wer? Wann? Welche Belege?",
+				"pieces": [
+					{
+						"id": "who",
+						"label": "Who posted it?",
+						"note": "Ein unbekanntes Konto, erst letzte Woche erstellt."
+					},
+					{
+						"id": "when",
+						"label": "When was it posted?",
+						"note": "Kein Datum: Die Aktualität lässt sich nicht prüfen."
+					},
+					{
+						"id": "evidence",
+						"label": "Any evidence?",
+						"note": "Kein Name, keine Studie, kein Link."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "evidence",
+					"label": "Der Beitrag nennt keine Wissenschaftlerin und keine Studie.",
+					"explanation": "Ohne Belege bleibt die Behauptung unbewiesen."
+				},
+				{
+					"answer": "who",
+					"label": "Das Konto gibt es erst seit einer Woche.",
+					"explanation": "Ein neues, unbekanntes Konto ist keine verlässliche Quelle."
+				},
+				{
+					"answer": "when",
+					"label": "Du weißt nicht, ob der Beitrag von heute oder von vor fünf Jahren ist.",
+					"explanation": "Ohne Datum kannst du die Aktualität nicht einschätzen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-letter-to-editor",
+		"stage": "media",
+		"title": "Write a letter to the editor",
+		"skill": "Einen Leserbrief zu einem aktuellen Problem aus dem Bereich Bildung logisch aufbauen, mit Beispielen argumentieren und angemessen formulieren.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein Leserbrief reagiert auf einen Artikel. Zu Beginn nennst du den Anlass (I am writing in response to your article … of 12 May), danach deine Meinung.",
+			"Im Hauptteil folgen zwei oder drei Argumente, jedes mit Begründung und anschaulichem Beispiel. Verknüpfungen wie Firstly, Moreover, However und Therefore zeigen den logischen Aufbau. Ein Gegenargument, das du entkräftest, macht deinen Brief überzeugender.",
+			"Am Schluss fasst du zusammen oder machst einen Vorschlag. Der Ton bleibt sachlich und höflich. Du beginnst mit Dear Editor und unterschreibst mit Namen und Wohnort."
+		],
+		"material": "Dear Editor, I am writing in response to your article ‘Should phones be banned at school?’ of 12 May. In my opinion, a total ban is not the answer. Firstly, we use our phones for research in many lessons; last week our class checked sources for a history project in minutes. Moreover, many pupils need them to contact their parents after school. However, I agree that phones distract us during lessons. Therefore, I suggest that phones should stay in our bags unless a teacher asks us to use them. Yours faithfully, Jonas Weber, Landshut",
+		"materialLabel": "Leserbrief an eine Lokalzeitung",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence states the reason for writing a letter to the editor?",
+			"answer": "I am writing in response to your article of 12 May.",
+			"wrong": [
+				"Therefore, I suggest a compromise.",
+				"Moreover, many pupils need their phones."
+			],
+			"explanation": "Der Anlass gehört an den Anfang und nennt den Artikel, auf den du antwortest."
+		},
+		"takeaway": "Leserbrief: Anlass mit Bezug auf den Artikel, Meinung, Argumente mit Beispielen, entkräftetes Gegenargument, Vorschlag oder Fazit · sachlicher Ton · Dear Editor.",
+		"practice": [
+			{
+				"prompt": "___, many pupils need their phones to contact their parents. (Außerdem)",
+				"answers": [
+					"moreover",
+					"furthermore"
+				],
+				"feedback": "Moreover fügt ein weiteres Argument in dieselbe Richtung hinzu."
+			},
+			{
+				"prompt": "I am writing in ___ to your article. (als Antwort auf)",
+				"answers": [
+					"response"
+				],
+				"feedback": "In response to: als Antwort auf."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the opening and one argument with an example for a letter to the editor about a plan to shorten the summer holidays.",
+				"model": "Dear Editor, I am writing in response to your article about shorter summer holidays. In my opinion, this plan is a mistake. Firstly, many families use the long holidays to visit relatives abroad; my family, for example, needs at least three weeks to visit my grandparents in Portugal.",
+				"criteria": [
+					"Der Anlass mit Bezug auf den Artikel ist genannt.",
+					"Die Meinung ist klar formuliert.",
+					"Das Argument ist mit einem Beispiel gestützt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a complete letter to the editor (about 150 words) about a current problem in education, for example lessons that start very early, homework at weekends or school uniforms.",
+				"model": "Dear Editor, I am writing in response to your article ‘Too early for school?’ of 3 March. In my opinion, lessons should start at 8:30 instead of 7:45. Firstly, many teenagers are very tired in the morning; in our class, several pupils regularly fall asleep in the first lesson. Moreover, pupils who live in villages have to catch buses before seven. Some people argue that a later start would mean longer afternoons. However, this could be solved with shorter breaks. Therefore, I suggest that schools test a later start for one term. Yours faithfully, Anna Huber, Rosenheim",
+				"criteria": [
+					"Der Brief ist vollständig aufgebaut.",
+					"Zwei Argumente und ein entkräftetes Gegenargument sind enthalten.",
+					"Verknüpfungen machen den logischen Aufbau sichtbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Aufbau eines Leserbriefs",
+				"pieces": [
+					{
+						"id": "occasion",
+						"label": "Reason for writing",
+						"note": "Bezug auf den Artikel mit Datum."
+					},
+					{
+						"id": "argument",
+						"label": "Argument + example",
+						"note": "Eine Begründung mit anschaulichem Beispiel."
+					},
+					{
+						"id": "suggestion",
+						"label": "Suggestion",
+						"note": "Ein Vorschlag oder ein Fazit am Schluss."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "suggestion",
+					"label": "Jonas schlägt vor, dass Handys in der Tasche bleiben, außer eine Lehrkraft erlaubt sie.",
+					"explanation": "Der Vorschlag schließt den Brief ab und bietet eine Lösung an."
+				},
+				{
+					"answer": "occasion",
+					"label": "Jonas verweist auf den Artikel vom 12. Mai.",
+					"explanation": "Der Anlass steht am Anfang des Leserbriefs."
+				},
+				{
+					"answer": "argument",
+					"label": "Jonas erzählt vom Geschichtsprojekt, bei dem die Klasse Quellen prüfte.",
+					"explanation": "Das Beispiel stützt sein erstes Argument."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-report-comment",
+		"stage": "media",
+		"title": "Report or comment?",
+		"skill": "Zeitungsbericht und Kommentar unterscheiden, Information und Meinung trennen und die Haltung des Verfassers erschließen.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein Bericht (news report) informiert sachlich: Wer? Was? Wann? Wo? Warum? Die wichtigsten Informationen stehen am Anfang. Meinungen erscheinen nur als Zitate anderer Personen.",
+			"Ein Kommentar (comment) bewertet ein Ereignis. Du erkennst ihn an wertenden Adjektiven (a disappointing decision), an Ausdrücken wie I believe oder clearly, an rhetorischen Fragen und an Forderungen.",
+			"Die Haltung des Verfassers steht nicht immer ausdrücklich im Text. Achte darauf, welche Fakten er auswählt, welche Wörter er wählt und welche Seite mehr Platz bekommt."
+		],
+		"material": "Report: On Tuesday, the town council of Bayside voted 7 to 4 to close the public pool in October. The council said that repairs would cost 2 million dollars. A spokesperson for the swimming club called the decision ‘a sad day’. Comment: What a short-sighted decision! Once again, the council has chosen to save money at the expense of young people. Where are children supposed to learn to swim now? Surely a town of 30,000 people deserves a pool.",
+		"materialLabel": "Bericht und Kommentar aus einer erfundenen Lokalzeitung",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence expresses the writer’s own opinion?",
+			"answer": "What a short-sighted decision!",
+			"wrong": [
+				"The council voted 7 to 4 to close the pool.",
+				"The council said that repairs would cost 2 million dollars."
+			],
+			"explanation": "Short-sighted ist eine Wertung des Verfassers; die anderen Sätze geben überprüfbare Informationen wieder."
+		},
+		"takeaway": "Bericht: sachlich, W-Fragen, Meinungen nur als Zitate · Kommentar: Wertung, wertende Adjektive, rhetorische Fragen, Forderungen · Haltung an Auswahl und Wortwahl erkennen.",
+		"practice": [
+			{
+				"prompt": "‘Where are children supposed to learn to swim now?’ is a ___ question. (rhetorisch)",
+				"answers": [
+					"rhetorical"
+				],
+				"feedback": "Eine rhetorische Frage erwartet keine Antwort; sie bewertet."
+			},
+			{
+				"prompt": "In a report, opinions appear only as ___ from other people. (Zitate)",
+				"answers": [
+					"quotes",
+					"quotations"
+				],
+				"feedback": "Der Bericht zitiert Meinungen, bewertet aber nicht selbst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Find two facts in the report and two signals of opinion in the comment.",
+				"model": "Facts: The council voted 7 to 4 to close the pool. Repairs would cost 2 million dollars. Opinion signals: the adjective short-sighted and the rhetorical question ‘Where are children supposed to learn to swim now?’",
+				"criteria": [
+					"Zwei Fakten stammen aus dem Bericht.",
+					"Zwei Meinungssignale sind richtig benannt.",
+					"Fakten und Meinungen sind klar getrennt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a current local or school issue, or use the pool story, and write a short report and a short comment of about 60 words each.",
+				"model": "Report: On Monday, our school announced that the cafeteria will close at 1 pm from next week. The head teacher said that there were not enough staff. Parents will receive a letter on Friday. Comment: Closing the cafeteria early is a bad idea. Many of us have lessons in the afternoon and need a warm meal. Surely the school can find a better solution, for example volunteers from the parents’ association.",
+				"criteria": [
+					"Der Bericht bleibt sachlich und beantwortet W-Fragen.",
+					"Der Kommentar enthält eine klare Wertung mit Begründung.",
+					"Die beiden Texte unterscheiden sich deutlich in Wortwahl und Absicht."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Information oder Meinung?",
+				"pieces": [
+					{
+						"id": "fact",
+						"label": "Fact (report)",
+						"note": "Eine überprüfbare Angabe, etwa ein Abstimmungsergebnis."
+					},
+					{
+						"id": "quote",
+						"label": "Quoted opinion",
+						"note": "Die Meinung einer anderen Person, als Zitat im Bericht."
+					},
+					{
+						"id": "opinion",
+						"label": "Writer’s opinion",
+						"note": "Eine Wertung des Verfassers, etwa durch short-sighted."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "quote",
+					"label": "A spokesperson for the swimming club called the decision ‘a sad day’.",
+					"explanation": "Der Bericht gibt diese Meinung als Zitat wieder, ohne selbst zu werten."
+				},
+				{
+					"answer": "opinion",
+					"label": "Surely a town of 30,000 people deserves a pool.",
+					"explanation": "Surely und deserves zeigen die Wertung des Verfassers."
+				},
+				{
+					"answer": "fact",
+					"label": "The town council voted 7 to 4.",
+					"explanation": "Das Abstimmungsergebnis lässt sich überprüfen."
+				}
+			]
+		}
+	}
+]

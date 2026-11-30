@@ -1,0 +1,773 @@
+[
+	{
+		"id": "e9-aus-nz-english",
+		"stage": "language-methods",
+		"title": "Arvo, servo and chilly bin",
+		"skill": "Typische Wörter des australischen und neuseeländischen Englisch erkennen und in neutrales britisches Englisch übertragen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Australisches und neuseeländisches Englisch haben eigene Wörter. Viele sind Kurzformen mit -ie oder -o: brekkie (breakfast), arvo (afternoon), servo (petrol station), sunnies (sunglasses).",
+			"Manche Wörter bedeuten etwas anderes als in Großbritannien. In Australien sind thongs Flip-Flops; in Neuseeland heißen sie jandals. Eine Kühlbox heißt in Australien esky, in Neuseeland chilly bin, und ein dairy ist in Neuseeland ein kleiner Laden an der Ecke.",
+			"Im neuseeländischen Englisch hört man auch Wörter aus dem te reo Māori, zum Beispiel kia ora (hallo, danke) oder whānau (Familie). In formellen Texten verwendest du die umgangssprachlichen Wörter sparsam."
+		],
+		"material": "Liam (Sydney): G’day! Want to come to the beach this arvo? Bring your sunnies and your thongs. Ruby (Auckland): Sweet as! In New Zealand we call them jandals, by the way. Liam: Ha! We can stop at the servo on the way and get some ice for the esky. Ruby: The esky? At home that’s a chilly bin!",
+		"materialLabel": "Chat zwischen Sydney und Auckland",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "An Australian friend says, ‘Bring your thongs.’ What should you bring?",
+			"answer": "Flip-flops.",
+			"wrong": [
+				"Sunglasses.",
+				"A cool box."
+			],
+			"explanation": "Thongs sind in Australien Flip-Flops; in Neuseeland sagt man jandals."
+		},
+		"takeaway": "Australien: arvo, brekkie, servo, sunnies, thongs, esky · Neuseeland: jandals, chilly bin, dairy, kia ora · in formellen Texten neutrale Wörter verwenden.",
+		"practice": [
+			{
+				"prompt": "Want to come to the beach this ___? (australisch für afternoon)",
+				"answers": [
+					"arvo"
+				],
+				"feedback": "Arvo ist die australische Kurzform von afternoon."
+			},
+			{
+				"prompt": "In New Zealand, flip-flops are called ___.",
+				"answers": [
+					"jandals"
+				],
+				"feedback": "Jandals ist das neuseeländische Wort."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite Liam’s first message in neutral British English: ‘G’day! Want to come to the beach this arvo? Bring your sunnies and your thongs.’",
+				"model": "Hello! Would you like to come to the beach this afternoon? Bring your sunglasses and your flip-flops.",
+				"criteria": [
+					"Alle australischen Wörter sind ersetzt.",
+					"Die Bedeutung bleibt gleich.",
+					"Der Ton ist freundlich und neutral."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short dialogue (six lines) between a teenager from Australia and one from New Zealand who are planning a picnic. Use at least four words from this lesson correctly.",
+				"model": "Ruby: Kia ora, Liam! Picnic in the park this arvo? Liam: Sounds great. I’ll bring sandwiches and some drinks in the esky. Ruby: I’ll bring my chilly bin too. Liam: Two cool boxes? Sweet as. Ruby: Don’t forget your sunnies. Liam: Or my thongs. Sorry, my jandals!",
+				"criteria": [
+					"Mindestens vier Wörter der Lektion sind richtig verwendet.",
+					"Die Wörter passen zur jeweiligen Varietät.",
+					"Der Dialog ist verständlich und natürlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Australisch oder neuseeländisch?",
+				"pieces": [
+					{
+						"id": "arvo",
+						"label": "arvo (AUS)",
+						"note": "Afternoon, der Nachmittag."
+					},
+					{
+						"id": "chilly",
+						"label": "chilly bin (NZ)",
+						"note": "Eine Kühlbox; in Australien sagt man esky."
+					},
+					{
+						"id": "servo",
+						"label": "servo (AUS)",
+						"note": "A petrol station, eine Tankstelle."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "servo",
+					"label": "Unterwegs wollen die beiden an der Tankstelle Eis kaufen.",
+					"explanation": "Servo ist das australische Wort für die Tankstelle."
+				},
+				{
+					"answer": "arvo",
+					"label": "Liam will am Nachmittag an den Strand.",
+					"explanation": "This arvo bedeutet this afternoon."
+				},
+				{
+					"answer": "chilly",
+					"label": "Ruby nennt die Kühlbox so, wie man in Neuseeland sagt.",
+					"explanation": "In Neuseeland heißt die Kühlbox chilly bin."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-conversational-phrases",
+		"stage": "language-methods",
+		"title": "So do I. Me neither.",
+		"skill": "Mit Kurzantworten wie So do I, Neither do I oder Me neither zustimmen oder widersprechen und fehlende Wörter umschreiben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Stimmst du einer bejahten Aussage zu, sagst du So do I oder umgangssprachlich Me too: ‘I love surfing.’ – ‘So do I.’ Das Hilfsverb passt sich an: ‘I’m tired.’ – ‘So am I.’ ‘I can swim.’ – ‘So can I.’",
+			"Stimmst du einer verneinten Aussage zu, sagst du Neither do I oder umgangssprachlich Me neither: ‘I don’t like horror films.’ – ‘Neither do I.’ Bist du anderer Meinung, antwortest du mit dem Hilfsverb: ‘I love horror films.’ – ‘Oh, I don’t.’",
+			"Weitere Wendungen halten ein Gespräch am Laufen: Fair enough. That makes sense. You’re kidding! Fehlt dir ein Wort, hilft eine Umschreibung: It’s a kind of … / It’s the thing you use to …"
+		],
+		"material": "Zoe: I’m so tired today. Kai: So am I. I didn’t sleep well. Zoe: I can’t stand early tests. Kai: Neither can I. Zoe: I love Fridays, though. Kai: So do I! Zoe: I haven’t done the homework yet. Kai: Oh, I have. I did it on the bus. Zoe: You’re kidding!",
+		"materialLabel": "Gespräch auf dem Schulweg",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "‘I don’t like horror films.’ You agree. What do you say?",
+			"answer": "Neither do I.",
+			"wrong": [
+				"So do I.",
+				"Neither don’t I."
+			],
+			"explanation": "Bei Zustimmung zu einer verneinten Aussage: Neither + Hilfsverb + I, umgangssprachlich Me neither."
+		},
+		"takeaway": "Zustimmung: So + Hilfsverb + I (So am I, So can I), nach einer Verneinung Neither + Hilfsverb + I, umgangssprachlich Me too und Me neither · Widerspruch: Oh, I do. / Oh, I don’t. · Umschreibung: It’s a kind of …",
+		"practice": [
+			{
+				"prompt": "‘I can’t stand early tests.’ – ‘Neither ___ I.’ (Hilfsverb)",
+				"answers": [
+					"can"
+				],
+				"feedback": "Das Hilfsverb aus der Aussage wird übernommen: can."
+			},
+			{
+				"prompt": "‘I’m so tired today.’ – ‘So ___ I.’ (Hilfsverb)",
+				"answers": [
+					"am"
+				],
+				"feedback": "Nach I’m antwortest du mit So am I."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "React with a short answer. Agree with (a) and (b), and disagree with (c): (a) ‘I’ve never been to Australia.’ (b) ‘I was late this morning.’ (c) ‘I don’t like pizza.’",
+				"model": "(a) Neither have I. (b) So was I. (c) Oh, I do!",
+				"criteria": [
+					"Das Hilfsverb passt jeweils zur Aussage.",
+					"Nach der Verneinung steht neither.",
+					"Der Widerspruch ist mit dem Hilfsverb formuliert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a chat (eight lines) between two exchange students who compare their likes and habits. Use at least four different short answers and one paraphrase for a word you don’t know.",
+				"model": "Tom: I love pretzels. Sara: So do I! Tom: I don’t like that orange cheese thing on them, though. Sara: Neither do I. It’s a kind of soft cheese with paprika, isn’t it? Tom: Exactly. I was in Munich last weekend. Sara: Oh, I wasn’t. I stayed at home. Tom: Come with us next time!",
+				"criteria": [
+					"Mindestens vier verschiedene Kurzantworten sind richtig.",
+					"Eine Umschreibung ersetzt ein unbekanntes Wort.",
+					"Der Chat wirkt wie ein echtes Gespräch."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Zustimmen oder widersprechen?",
+				"pieces": [
+					{
+						"id": "so",
+						"label": "So do I.",
+						"note": "Zustimmung zu einer bejahten Aussage."
+					},
+					{
+						"id": "neither",
+						"label": "Neither do I.",
+						"note": "Zustimmung zu einer verneinten Aussage."
+					},
+					{
+						"id": "contradict",
+						"label": "Oh, I do.",
+						"note": "Widerspruch zu einer verneinten Aussage."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "neither",
+					"label": "Zoe sagt: I don’t like Mondays. Du magst Montage auch nicht.",
+					"explanation": "Neither do I stimmt einer verneinten Aussage zu."
+				},
+				{
+					"answer": "contradict",
+					"label": "Zoe sagt: I don’t like Mondays. Du magst Montage aber.",
+					"explanation": "Oh, I do widerspricht mit dem betonten Hilfsverb."
+				},
+				{
+					"answer": "so",
+					"label": "Zoe sagt: I love Fridays. Du liebst Freitage auch.",
+					"explanation": "So do I stimmt einer bejahten Aussage zu."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-argument-words",
+		"stage": "language-methods",
+		"title": "Words that build an argument",
+		"skill": "Meinungen abgestuft ausdrücken und einen argumentativen Text mit passendem Wortschatz zusammenhängend gestalten.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Meinungen lassen sich abstufen: I’m convinced that … (sehr sicher), I think … oder In my view … (neutral), I tend to think … (vorsichtig). Für Zustimmung mit Einwand: I agree that …, but … oder That’s true; however, …",
+			"Verknüpfungswörter machen die Logik sichtbar: Ergänzung (moreover, furthermore, in addition), Gegensatz (however, on the other hand, whereas), Folge (therefore, as a result), Beispiel (for example, for instance), Schluss (to sum up, all in all).",
+			"Zusammenhang (Kohärenz) entsteht auch durch Rückverweise: this problem, these reasons, such ideas. So verbindest du einen Satz mit dem vorherigen, ohne Wörter zu wiederholen."
+		],
+		"material": "I’m convinced that schools should offer more outdoor lessons. Firstly, fresh air helps pupils concentrate. For example, our class understood the water cycle much better after a lesson by the river. Moreover, outdoor lessons are good for our health. On the other hand, the weather can be a problem. However, this problem could be solved with a simple shelter. Therefore, I believe every school should try at least one outdoor lesson a week.",
+		"materialLabel": "Argumentativer Absatz",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word introduces a result?",
+			"answer": "Therefore",
+			"wrong": [
+				"Moreover",
+				"For instance"
+			],
+			"explanation": "Therefore zeigt eine Folgerung; moreover ergänzt, for instance leitet ein Beispiel ein."
+		},
+		"takeaway": "Meinung abstufen (I’m convinced, In my view, I tend to think) · verknüpfen: moreover (Ergänzung), however oder whereas (Gegensatz), therefore (Folge), for example (Beispiel), to sum up (Schluss) · Rückverweise wie this problem schaffen Zusammenhang.",
+		"practice": [
+			{
+				"prompt": "The weather can be a problem. However, ___ problem could be solved with a shelter. (Rückverweis)",
+				"answers": [
+					"this"
+				],
+				"feedback": "This problem verweist zurück und vermeidet eine Wiederholung."
+			},
+			{
+				"prompt": "___ the one hand, outdoor lessons are fun; on the other hand, they need planning. (Gegenüberstellung)",
+				"answers": [
+					"on"
+				],
+				"feedback": "On the one hand … on the other hand stellt zwei Seiten gegenüber."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Link the ideas with suitable words: (a) Cycling to school is healthy. It is cheap. (b) It can be dangerous in winter. Many pupils take the bus then. (c) Some roads have no cycle paths. The town should build more.",
+				"model": "(a) Cycling to school is healthy. Moreover, it is cheap. (b) However, it can be dangerous in winter; as a result, many pupils take the bus then. (c) Some roads have no cycle paths. Therefore, the town should build more.",
+				"criteria": [
+					"Ergänzung, Gegensatz und Folge sind sprachlich unterschieden.",
+					"Die Verknüpfungswörter passen zur Logik.",
+					"Satzzeichen und Satzbau sind richtig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an argumentative paragraph (about 100 words): Should pupils be allowed to choose some of their subjects in Year 9? Use graded opinion phrases, three different linking words and one back-reference.",
+				"model": "In my view, pupils should be allowed to choose at least one subject in Year 9. Firstly, they would be more motivated if they could follow their interests. For instance, a pupil who loves technology could take a robotics course. Moreover, choosing a subject teaches young people to make decisions. On the other hand, some pupils might choose only easy subjects. However, this risk could be reduced if teachers gave advice. To sum up, I tend to think that a limited choice would do more good than harm.",
+				"criteria": [
+					"Die Meinung ist abgestuft formuliert.",
+					"Mindestens drei verschiedene Verknüpfungswörter sind passend eingesetzt.",
+					"Ein Rückverweis verbindet zwei Sätze."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Aufgabe hat das Wort?",
+				"pieces": [
+					{
+						"id": "add",
+						"label": "moreover",
+						"note": "Fügt ein Argument in dieselbe Richtung hinzu."
+					},
+					{
+						"id": "contrast",
+						"label": "however",
+						"note": "Leitet einen Gegensatz oder einen Einwand ein."
+					},
+					{
+						"id": "result",
+						"label": "therefore",
+						"note": "Zieht eine Folgerung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "contrast",
+					"label": "Das Wetter ist ein Problem, aber ein Unterstand würde helfen.",
+					"explanation": "However leitet die Gegenposition zum Wetterproblem ein."
+				},
+				{
+					"answer": "result",
+					"label": "Also sollte jede Schule mindestens eine Stunde pro Woche im Freien versuchen.",
+					"explanation": "Therefore zieht die Folgerung aus den Argumenten."
+				},
+				{
+					"answer": "add",
+					"label": "Außerdem ist Unterricht im Freien gesund.",
+					"explanation": "Moreover ergänzt ein weiteres Argument."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-sentence-linking",
+		"stage": "language-methods",
+		"title": "Linking sentences in English and German",
+		"skill": "Möglichkeiten der Satzverknüpfung im Englischen mit dem Deutschen vergleichen und typische Übertragungsfehler vermeiden.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Im deutschen Nebensatz steht das Verb am Ende: weil ich müde war. Im Englischen bleibt die Reihenfolge Subjekt, Verb, Objekt auch im Nebensatz erhalten: because I was tired.",
+			"Kommas setzt das Englische sparsamer. Vor that steht kein Komma (She said that she was tired), im Deutschen schon (Sie sagte, dass sie müde war). Auch notwendige Relativsätze stehen im Englischen ohne Komma.",
+			"Das Englische verkürzt Sätze gern mit Partizipien, wo das Deutsche einen Nebensatz braucht: Not knowing the way, we asked a girl. Auf Deutsch heißt das: Weil wir den Weg nicht kannten, fragten wir ein Mädchen. Wähle beim Übertragen für jede Sprache die passende Verknüpfung."
+		],
+		"material": "When we arrived in Sydney, it was raining. I knew that the trip would be long. Having missed the last bus, we took a taxi to the hostel. The girl who showed us the way was from Perth. We were tired because we had been awake for thirty hours.",
+		"materialLabel": "Reisetagebuch mit verschiedenen Verknüpfungen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which is the correct English version of ‚weil ich müde war‘?",
+			"answer": "because I was tired",
+			"wrong": [
+				"because I tired was",
+				"because was I tired"
+			],
+			"explanation": "Im englischen Nebensatz bleibt die Wortstellung Subjekt, Verb erhalten; das Verb wandert nicht ans Ende."
+		},
+		"takeaway": "Englische Nebensätze: Subjekt, Verb, Objekt, kein Verb am Ende · kein Komma vor that · Partizipialkonstruktionen ersetzen oft deutsche Nebensätze.",
+		"practice": [
+			{
+				"prompt": "Ich wusste, dass die Reise lang wird. → I knew ___ the trip would be long. (Konjunktion ohne Komma davor)",
+				"answers": [
+					"that"
+				],
+				"feedback": "Vor that steht im Englischen kein Komma."
+			},
+			{
+				"prompt": "Da wir den Bus verpasst hatten, nahmen wir ein Taxi. → ___ missed the bus, we took a taxi. (Partizip der Vorzeitigkeit)",
+				"answers": [
+					"having"
+				],
+				"feedback": "Having + 3. Form ersetzt den deutschen Nebensatz."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Translate into English and watch the word order and the commas: (a) ‚Ich glaube, dass es morgen regnet.‘ (b) ‚Wir blieben zu Hause, weil wir krank waren.‘",
+				"model": "(a) I think that it will rain tomorrow. (b) We stayed at home because we were ill.",
+				"criteria": [
+					"Vor that steht kein Komma.",
+					"Im Nebensatz steht das Verb nach dem Subjekt.",
+					"Die Zeitformen passen zum Englischen."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Schreibe für jüngere Schülerinnen und Schüler drei Tipps auf Deutsch, wie das Englische Sätze anders verknüpft als das Deutsche. Gib zu jedem Tipp ein englisches Beispiel.",
+				"model": "Tipp 1: Im englischen Nebensatz rutscht das Verb nicht ans Ende: because I was tired. Tipp 2: Vor that steht kein Komma: She said that she was late. Tipp 3: Englisch verkürzt gern mit Partizipien: Having finished our homework, we went out. Auf Deutsch braucht man dafür einen Nebensatz: Nachdem wir die Hausaufgaben erledigt hatten, gingen wir hinaus.",
+				"criteria": [
+					"Drei Unterschiede sind richtig erklärt.",
+					"Jeder Tipp hat ein englisches Beispiel.",
+					"Die Erklärung ist für Jüngere verständlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Deutsch und Englisch verknüpfen anders",
+				"pieces": [
+					{
+						"id": "order",
+						"label": "word order",
+						"note": "because I was tired: Das Verb bleibt hinter dem Subjekt."
+					},
+					{
+						"id": "comma",
+						"label": "no comma before that",
+						"note": "I knew that …: ohne Komma."
+					},
+					{
+						"id": "participle",
+						"label": "participle clause",
+						"note": "Having missed the bus, …: statt eines Nebensatzes."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "participle",
+					"label": "Aus ‚Nachdem wir den Bus verpasst hatten‘ wird eine Partizipialkonstruktion.",
+					"explanation": "Having missed the bus ersetzt den deutschen Nebensatz."
+				},
+				{
+					"answer": "comma",
+					"label": "Aus ‚Ich wusste, dass …‘ wird ein englischer Satz.",
+					"explanation": "I knew that … steht ohne Komma vor that."
+				},
+				{
+					"answer": "order",
+					"label": "Aus ‚weil wir dreißig Stunden wach gewesen waren‘ wird ein englischer Nebensatz.",
+					"explanation": "because we had been awake …: Subjekt und Verb stehen vorne."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-lingua-franca",
+		"stage": "language-methods",
+		"title": "English as a lingua franca",
+		"skill": "Die Rolle des Englischen als Verkehrssprache erklären und die eigene Sprache an Situation, Fachgebiet und internationales Publikum anpassen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Englisch ist eine Verkehrssprache (lingua franca): Menschen mit verschiedenen Muttersprachen verständigen sich darüber, etwa in Wissenschaft, Wirtschaft, Luftfahrt oder im Internet. Viele, die Englisch sprechen, haben eine andere Erstsprache.",
+			"Im Gespräch mit internationalen Partnern hilft klares Englisch: kurze Sätze, wenige Redewendungen und kein Slang. It’s a piece of cake versteht vielleicht nicht jeder; It’s very easy schon.",
+			"In Fachgebieten gibt es feste Wendungen und Fachwörter, die genau sein müssen. In der Luftfahrt verwenden Pilotinnen und Piloten zum Beispiel festgelegte Ausdrücke wie Roger oder Mayday. Passe deinen Wortschatz immer an den Zusammenhang an."
+		],
+		"material": "Online meeting of an international youth project. Kenji (Japan): Can everyone hear me? Elif (Turkey): Yes, loud and clear. Lucas (Brazil): Sorry, could you speak a bit more slowly? Kenji: Of course. We need to finish the poster by Friday. Elif: That’s a piece of cake. Lucas: Sorry, a piece of …? Elif: Oh, I mean it’s very easy. Kenji: Great. Let’s check the deadline again: Friday, 5 pm Central European Time.",
+		"materialLabel": "Videokonferenz eines internationalen Jugendprojekts",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why did Lucas not understand Elif at first?",
+			"answer": "She used an idiom that not everyone knows.",
+			"wrong": [
+				"She spoke Turkish instead of English.",
+				"She gave the wrong deadline."
+			],
+			"explanation": "A piece of cake ist eine Redewendung. In internationalen Gesprächen ist ein einfacher Ausdruck oft klarer."
+		},
+		"takeaway": "Englisch als lingua franca: Verständigung zwischen Menschen mit verschiedenen Erstsprachen · klar sprechen: kurze Sätze, wenig Slang und wenige Redewendungen, nachfragen · Fachsprache genau verwenden.",
+		"practice": [
+			{
+				"prompt": "‘That’s a piece of cake’ means ‘That’s very ___’.",
+				"answers": [
+					"easy"
+				],
+				"feedback": "Die Redewendung bedeutet: sehr einfach."
+			},
+			{
+				"prompt": "Sorry, could you speak a bit more ___? (langsamer)",
+				"answers": [
+					"slowly"
+				],
+				"feedback": "Mit could you speak more slowly bittest du höflich um langsameres Sprechen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite these sentences in clear international English: (a) ‘Let’s touch base next week.’ (b) ‘The test was a piece of cake.’ (c) ‘I’m gonna be late, mate.’",
+				"model": "(a) Let’s talk again next week. (b) The test was very easy. (c) I’m going to be late, my friend.",
+				"criteria": [
+					"Redewendungen sind durch klare Ausdrücke ersetzt.",
+					"Umgangssprache ist neutral formuliert.",
+					"Die Bedeutung bleibt erhalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are presenting your school to an international group in a video call. Write five tips for yourself on how to make sure everyone understands you.",
+				"model": "Speak slowly and clearly. Use short sentences and avoid slang. Explain German words such as Gymnasium. Show pictures or key words on a slide. At the end, ask: Is that clear? Do you have any questions?",
+				"criteria": [
+					"Die Tipps passen zu einem internationalen Publikum.",
+					"Sprachliche und mediale Hilfen sind enthalten.",
+					"Die Tipps sind konkret formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Klar für alle?",
+				"pieces": [
+					{
+						"id": "idiom",
+						"label": "Idiom",
+						"note": "A piece of cake: nicht für alle verständlich."
+					},
+					{
+						"id": "clear",
+						"label": "Clear expression",
+						"note": "It’s very easy: international verständlich."
+					},
+					{
+						"id": "check",
+						"label": "Checking question",
+						"note": "Could you speak more slowly? oder Is that clear?"
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "idiom",
+					"label": "Elif verwendet zuerst eine Redewendung.",
+					"explanation": "A piece of cake ist eine Redewendung, die nicht alle kennen."
+				},
+				{
+					"answer": "clear",
+					"label": "Elif erklärt, was sie gemeint hat.",
+					"explanation": "It’s very easy ist für alle verständlich."
+				},
+				{
+					"answer": "check",
+					"label": "Lucas bittet Kenji, langsamer zu sprechen.",
+					"explanation": "Mit einer höflichen Rückfrage sichert Lucas das Verständnis."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-intonation",
+		"stage": "language-methods",
+		"title": "Melody, rhythm and stress",
+		"skill": "Satzmelodie, Rhythmus und sinnvolle Betonung beim flüssigen Sprechen bewusst einsetzen.",
+		"bindings": [
+			"1.1",
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Im Englischen tragen Inhaltswörter (Nomen, Verben, Adjektive) die Betonung. Kleine Funktionswörter wie to, and, of oder can werden oft schwach gesprochen: I want to /tə/ go. So entsteht der typische Rhythmus.",
+			"Bei Aussagen und bei Fragen mit Fragewort fällt die Stimme am Ende: Where do you live? ↘ Bei Ja-Nein-Fragen steigt sie meist: Do you live here? ↗ Bei einem question tag fällt sie, wenn du dir sicher bist, und steigt, wenn du wirklich fragst.",
+			"Mit der Betonung lenkst du die Aufmerksamkeit. In I like TEA geht es um das Getränk und nicht um Kaffee; betonst du I, geht es um die Person."
+		],
+		"material": "Where do you live? I live in Perth. Do you like it there? Yes, I love it. It’s a beautiful city, isn’t it? It is. But I want to see Sydney too. Can you show me some photos? Of course I can.",
+		"materialLabel": "Kurzdialog zum Hören und Nachsprechen",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does your voice usually move at the end of ‘Do you live here?’",
+			"answer": "It rises.",
+			"wrong": [
+				"It falls.",
+				"It stays exactly the same."
+			],
+			"explanation": "Ja-Nein-Fragen enden meist mit steigender Stimme, Fragen mit Fragewort mit fallender."
+		},
+		"takeaway": "Inhaltswörter betonen, Funktionswörter schwach sprechen · fallende Melodie bei Aussagen und Fragen mit Fragewort, steigende bei Ja-Nein-Fragen · question tag: fallend, wenn du sicher bist, steigend bei einer echten Frage.",
+		"practice": [
+			{
+				"prompt": "Questions with where, what or why usually end with a ___ intonation. (fallend)",
+				"answers": [
+					"falling"
+				],
+				"feedback": "Fragen mit Fragewort enden meist fallend."
+			},
+			{
+				"prompt": "In ‘I want to go’, the word to is usually ___. (schwach gesprochen)",
+				"answers": [
+					"weak"
+				],
+				"feedback": "Funktionswörter wie to werden oft schwach gesprochen: /tə/."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mark the intonation (↗ or ↘) at the end of each sentence and read them aloud: (a) Where are you from? (b) Are you from Perth? (c) It’s hot today, isn’t it? (You are sure.)",
+				"model": "(a) Where are you from? ↘ (b) Are you from Perth? ↗ (c) It’s hot today, isn’t it? ↘ (falling, because I am sure)",
+				"criteria": [
+					"Die Frage mit Fragewort ist fallend markiert.",
+					"Die Ja-Nein-Frage ist steigend markiert.",
+					"Der question tag ist passend zur Sicherheit markiert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a 30-second introduction of yourself. Write the stressed words in capital letters, add two intonation arrows and rehearse it until it sounds fluent.",
+				"model": "Hi, I’m LENA, and I LIVE in REGENSBURG. ↘ I LOVE SWIMMING and DRAWING. Have you ever BEEN to BAVARIA? ↗ You should VISIT us! ↘",
+				"criteria": [
+					"Die betonten Inhaltswörter sind markiert.",
+					"Zwei Melodiepfeile passen zum Satztyp.",
+					"Der Text wurde mehrmals laut geübt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wohin geht die Stimme?",
+				"pieces": [
+					{
+						"id": "falling",
+						"label": "↘ falling",
+						"note": "Aussage oder Frage mit Fragewort."
+					},
+					{
+						"id": "rising",
+						"label": "↗ rising",
+						"note": "Ja-Nein-Frage oder echte Rückfrage."
+					},
+					{
+						"id": "weak",
+						"label": "weak form",
+						"note": "Ein Funktionswort, schwach gesprochen: to /tə/, can /kən/."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rising",
+					"label": "Wie endet die Frage Can you show me some photos?",
+					"explanation": "Eine Ja-Nein-Frage endet meist mit steigender Stimme."
+				},
+				{
+					"answer": "weak",
+					"label": "Wie klingt can am Anfang von Can you show me …?",
+					"explanation": "Unbetontes can wird schwach gesprochen: /kən/."
+				},
+				{
+					"answer": "falling",
+					"label": "Wie endet die Frage Where do you live?",
+					"explanation": "Fragen mit Fragewort enden meist mit fallender Stimme."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-learning-plan",
+		"stage": "language-methods",
+		"title": "Your learning plan",
+		"skill": "Den eigenen Lernprozess planen: Fehlerquellen erkennen, Wortschatz vernetzen und unbekannte Wörter selbstständig erschließen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"4"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein Fehlerprotokoll zeigt dir, wo deine typischen Fehler liegen, etwa bei Zeitformen, Wortstellung oder Rechtschreibung. Notiere den Fehler, die Korrektur und eine Regel. Nach einiger Zeit erkennst du Muster.",
+			"Wortschatz behältst du besser, wenn du ihn vernetzt: in Wortfamilien (to employ, employer, employee, employment), in Mindmaps zu Themen und mit eigenen Beispielsätzen. Ergänze Wörter zu deinen eigenen Interessen, etwa zu deinem Hobby.",
+			"Unbekannte Wörter erschließt du oft selbst: über die Wortbildung (un-employ-ment), über ähnliche deutsche Wörter (international) und über den Zusammenhang. Erst wenn das nicht reicht, schlägst du im Wörterbuch nach."
+		],
+		"material": "My error log. Mistake: I am living here since 2020. Correction: I have lived here since 2020. Rule: since and for go with the present perfect. Mistake: He said, that he was tired. Correction: He said that he was tired. Rule: no comma before that. Mistake: I look forward to see you. Correction: I look forward to seeing you. Rule: look forward to + -ing. Pattern: I often copy German structures.",
+		"materialLabel": "Auszug aus einem Fehlerprotokoll",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the most useful entry in an error log?",
+			"answer": "The mistake, the correction and a rule.",
+			"wrong": [
+				"Only the number of mistakes.",
+				"Only the teacher’s grade."
+			],
+			"explanation": "Erst mit Korrektur und Regel kannst du den Fehler beim nächsten Mal vermeiden."
+		},
+		"takeaway": "Lernplan: Fehlerprotokoll mit Fehler, Korrektur und Regel · Wortschatz in Wortfamilien, Mindmaps und eigenen Beispielsätzen vernetzen · unbekannte Wörter über Wortbildung, Deutsch und Zusammenhang erschließen.",
+		"practice": [
+			{
+				"prompt": "employ – employer – employee – ___ (Nomen für Beschäftigung)",
+				"answers": [
+					"employment"
+				],
+				"feedback": "Die Endung -ment bildet das Nomen employment."
+			},
+			{
+				"prompt": "I look forward to ___ you. (see als -ing-Form)",
+				"answers": [
+					"seeing"
+				],
+				"feedback": "Nach look forward to steht die -ing-Form."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Work out the meaning of the words in quotation marks from word formation or context and explain how you did it: (a) ‘unexpectedly’ in ‘The museum was unexpectedly closed.’ (b) ‘skateboarder’ in ‘She is a talented skateboarder.’",
+				"model": "(a) Unexpectedly means ‘in a way that nobody expected’: un- means not, expect is a verb I know, and -ly makes an adverb. (b) A skateboarder is a person who rides a skateboard: the ending -er names a person, as in teacher.",
+				"criteria": [
+					"Beide Bedeutungen sind richtig erschlossen.",
+					"Die Wortbildung ist als Strategie genannt.",
+					"Die Erklärung ist nachvollziehbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Make a learning plan for the next four weeks: name two of your typical mistakes and one strategy for each, and add five words on a topic you are interested in to your personal vocabulary list.",
+				"model": "Mistake 1: I forget the -s in the third person singular. Strategy: I underline every he, she or it in my texts and check the verb. Mistake 2: I put a comma before that. Strategy: I add this rule to my error log and check every text for it. My football words: penalty, referee, to score, offside, a draw.",
+				"criteria": [
+					"Zwei typische Fehler sind konkret benannt.",
+					"Jede Strategie passt zum Fehler.",
+					"Fünf persönliche Wörter gehören zu einem Interessengebiet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Werkzeuge für deinen Lernplan",
+				"pieces": [
+					{
+						"id": "log",
+						"label": "Error log",
+						"note": "Fehler, Korrektur und Regel notieren."
+					},
+					{
+						"id": "family",
+						"label": "Word family",
+						"note": "Verwandte Wörter gemeinsam lernen: employ, employer, employment."
+					},
+					{
+						"id": "context",
+						"label": "Context clues",
+						"note": "Die Bedeutung aus dem Zusammenhang erschließen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "family",
+					"label": "Du verstehst unemployment, weil du employ, un- und -ment kennst.",
+					"explanation": "Die Wortfamilie hilft dir, das neue Wort zu erschließen."
+				},
+				{
+					"answer": "log",
+					"label": "Du merkst, dass du immer wieder ein Komma vor that setzt.",
+					"explanation": "Im Fehlerprotokoll erkennst du solche wiederkehrenden Fehler."
+				},
+				{
+					"answer": "context",
+					"label": "Du verstehst ein neues Wort, weil der Satz davor es erklärt.",
+					"explanation": "Der Zusammenhang liefert die Bedeutung."
+				}
+			]
+		}
+	}
+]

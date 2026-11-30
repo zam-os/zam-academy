@@ -98,6 +98,14 @@ jobs:
         run: |
           node scripts/verify-release.mjs
           node scripts/verify-browser.mjs
+      - name: Check Gymnasium English 9 (1. Fremdsprache) curriculum, offline bundle and headless Chrome
+        if: matrix.app == 'englisch-gymnasium-9'
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+        run: |
+          node scripts/check-curriculum.mjs
+          node scripts/verify-release.mjs
+          node scripts/verify-browser.mjs
       - name: Check Gymnasium English 8 (2. Fremdsprache) in headless Chrome
         if: matrix.app == 'englisch-2fs-gymnasium-8'
         env:
@@ -521,3 +529,5 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-8/scripts/validate-cell.mjs
       - name: Verify Grade 8 Gymnasium English (1. Fremdsprache) cell install and fresh enrolment
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-8/scripts/validate-cell.mjs
+      - name: Move the three approved Englisch 9 Gymnasium (1. Fremdsprache) histories and preserve both cards on conflict
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-9/scripts/validate-migration.mjs

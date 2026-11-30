@@ -1,0 +1,675 @@
+[
+	{
+		"id": "e9-school-chart",
+		"stage": "school-work",
+		"title": "Explain the Bavarian school system",
+		"skill": "Ein deutsches Schaubild zum bayerischen Schulsystem adressatengerecht ins Englische übertragen und deutsche Begriffe erklären.",
+		"bindings": [
+			"1.1",
+			"2"
+		],
+		"sourceIds": [
+			"lp",
+			"bildungsweg"
+		],
+		"paragraphs": [
+			"Gäste aus dem Ausland kennen das bayerische Schulsystem meist nicht. Beim Sprachmitteln wählst du aus, was dein Gegenüber wissen will, und erklärst deutsche Begriffe, statt sie nur zu übersetzen: Gymnasium wird zu a secondary school that leads to the Abitur.",
+			"Nach der Grundschule (Jahrgangsstufen 1 bis 4) wechseln die Kinder an die Mittelschule, die Realschule oder das Gymnasium. Das Gymnasium führt bis zur Jahrgangsstufe 13 und endet mit dem Abitur, mit dem man an einer Universität studieren kann. Nach den Abschlüssen der Realschule und der Mittelschule beginnen viele eine Ausbildung.",
+			"Lass Einzelheiten weg, die dein Gegenüber nicht braucht. Ein Vergleich hilft: The Abitur is similar to A levels in England, because you need it to go to university."
+		],
+		"material": "Schaubild: Grundschule (Jahrgangsstufen 1–4) → Mittelschule (5–9, im M-Zug bis 10): qualifizierender Abschluss der Mittelschule oder mittlerer Schulabschluss · Realschule (5–10): Realschulabschluss · Gymnasium (5–13): Abitur (allgemeine Hochschulreife). Ein Wechsel zwischen den Schularten ist möglich.",
+		"materialLabel": "Schaubild zum bayerischen Schulsystem (deutsch)",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Your Australian e-pal asks what the Abitur is. Which explanation helps most?",
+			"answer": "It’s the qualification at the end of the Gymnasium that lets you go to university.",
+			"wrong": [
+				"It’s the German word for a primary school.",
+				"It’s a test that all pupils take after Year 4."
+			],
+			"explanation": "Die Erklärung nennt Schulart, Zeitpunkt und Zweck; genau das braucht dein Gegenüber."
+		},
+		"takeaway": "Ein Schaubild mitteln: auswählen, deutsche Begriffe erklären (Gymnasium = a secondary school that leads to the Abitur), Vergleiche nutzen und unwichtige Einzelheiten weglassen.",
+		"practice": [
+			{
+				"prompt": "Children go to primary school from Year 1 to Year ___. (Zahl als englisches Wort)",
+				"answers": [
+					"four"
+				],
+				"feedback": "Die Grundschule umfasst die Jahrgangsstufen 1 bis 4."
+			},
+			{
+				"prompt": "The Abitur is similar to A ___ in England. (englischer Abschluss)",
+				"answers": [
+					"levels"
+				],
+				"feedback": "A levels sind in England der übliche Weg an die Universität."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain the Bavarian school system to your e-pal from Melbourne in four English sentences. Use the chart.",
+				"model": "In Bavaria, all children go to primary school for four years. After that, they go to a Mittelschule, a Realschule or a Gymnasium. The Gymnasium lasts until Year 13 and ends with the Abitur, which you need for university. The other two schools lead to school-leaving certificates, and many students then start an apprenticeship.",
+				"criteria": [
+					"Die Schularten und ihre Abschlüsse sind richtig wiedergegeben.",
+					"Deutsche Begriffe sind erklärt oder verglichen.",
+					"Die Erklärung bleibt kurz und verständlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your e-pal asks whether pupils can change school types and which school would suit a pupil who wants to become a car mechanic. Answer with reasons.",
+				"model": "Yes, under certain conditions pupils can change between the school types, for example from a Realschule to a Gymnasium. For someone who wants to become a car mechanic, a Mittelschule or a Realschule can be a good choice, because many students start an apprenticeship after their school-leaving certificate. In the end, it depends on the pupil’s interests and grades.",
+				"criteria": [
+					"Die Frage nach dem Wechsel ist sachlich beantwortet.",
+					"Die Empfehlung ist begründet.",
+					"Die Antwort berücksichtigt die Lage der Person."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Wege nach der Grundschule",
+				"pieces": [
+					{
+						"id": "mittelschule",
+						"label": "Mittelschule",
+						"note": "Bis Jahrgangsstufe 9 oder im M-Zug bis 10; danach beginnen viele eine Ausbildung."
+					},
+					{
+						"id": "realschule",
+						"label": "Realschule",
+						"note": "Bis Jahrgangsstufe 10; sie endet mit dem Realschulabschluss."
+					},
+					{
+						"id": "gymnasium",
+						"label": "Gymnasium",
+						"note": "Bis Jahrgangsstufe 13; das Abitur öffnet den Weg an die Universität."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "gymnasium",
+					"label": "Welche Schule führt zum Abitur?",
+					"explanation": "Das Gymnasium endet nach Jahrgangsstufe 13 mit dem Abitur."
+				},
+				{
+					"answer": "mittelschule",
+					"label": "Welche Schule kann schon nach Jahrgangsstufe 9 mit einem Abschluss enden?",
+					"explanation": "Nach Jahrgangsstufe 9 gibt es den qualifizierenden Abschluss der Mittelschule."
+				},
+				{
+					"answer": "realschule",
+					"label": "Nach welcher Schule hast du den Realschulabschluss?",
+					"explanation": "Die Realschule endet nach Jahrgangsstufe 10 mit ihrem eigenen Abschluss."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-uk-schools",
+		"stage": "school-work",
+		"title": "School in England",
+		"skill": "Wichtige Einrichtungen und Abschlüsse des Schulsystems in England beschreiben und mit Bayern vergleichen.",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"uk-curriculum",
+			"uk-qualifications"
+		],
+		"paragraphs": [
+			"In England beginnt die Schulpflicht mit fünf Jahren. Die primary school dauert bis Year 6, danach folgt die secondary school. Die meisten staatlichen secondary schools nehmen alle Kinder auf (comprehensive schools); in einigen Gegenden gibt es auch grammar schools mit Aufnahmeprüfung.",
+			"Am Ende von Year 11, mit etwa 16 Jahren, legen die Schülerinnen und Schüler die GCSEs ab, Prüfungen in vielen einzelnen Fächern. Danach lernen sie bis 18 weiter, etwa in der sixth form, und legen oft A levels in meist drei Fächern ab. Sie sind der übliche Weg an die Universität.",
+			"Private Schulen heißen independent schools; einige sehr alte und bekannte nennt man verwirrenderweise public schools. Schottland hat ein eigenes System mit anderen Abschlüssen."
+		],
+		"material": "Hi! I’m Sophie, and I’m in Year 10 at a comprehensive school in Leeds. Like everyone in my year, I wear a school uniform. Next summer, at the end of Year 11, I’ll take my GCSEs in nine subjects. After that I want to stay on in the sixth form and do A levels in biology, chemistry and maths, because I’d like to study medicine at university.",
+		"materialLabel": "Sophie stellt ihre Schule vor",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "When do pupils in England usually take their GCSEs?",
+			"answer": "At the end of Year 11, at about 16.",
+			"wrong": [
+				"At the end of primary school, at about 11.",
+				"At the end of Year 13, at about 18."
+			],
+			"explanation": "Die GCSEs stehen am Ende von Year 11; die A levels folgen meist zwei Jahre später."
+		},
+		"takeaway": "England: primary school bis Year 6, secondary school (meist comprehensive), GCSEs am Ende von Year 11, danach sixth form und A levels als Weg zur Universität, independent schools als Privatschulen.",
+		"practice": [
+			{
+				"prompt": "Most state secondary schools in England are ___ schools. (nehmen alle Kinder auf)",
+				"answers": [
+					"comprehensive"
+				],
+				"feedback": "Comprehensive schools nehmen Kinder ohne Aufnahmeprüfung auf."
+			},
+			{
+				"prompt": "After their GCSEs many pupils stay on in the sixth ___. (Oberstufe)",
+				"answers": [
+					"form"
+				],
+				"feedback": "In der sixth form bereiten sich viele auf die A levels vor."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences comparing Sophie’s school life with yours: uniform, exams at 16 and what comes after.",
+				"model": "Sophie wears a school uniform, but at my Gymnasium we wear our own clothes. She takes her GCSEs at the end of Year 11, while I don’t take big final exams at that age. After that she wants to do A levels in the sixth form, and I will stay at my school until the Abitur.",
+				"criteria": [
+					"Drei Vergleichspunkte sind genannt.",
+					"Verknüpfungen wie but oder while zeigen Unterschiede.",
+					"Die englischen Fachbegriffe sind richtig verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "An English family is moving to Bavaria with their 14-year-old daughter. Write an email that explains two important differences between school in England and school in Bavaria.",
+				"model": "Dear Mr and Mrs Taylor, there are two big differences you should know about. First, in Bavaria children go to different types of secondary school after Year 4, while most English pupils go to a comprehensive school. Second, there are no GCSEs here: at a Gymnasium, pupils stay until Year 13 and then take the Abitur, which is similar to A levels. I hope this helps. Best wishes, Lena",
+				"criteria": [
+					"Zwei Unterschiede sind klar erklärt.",
+					"Vergleichswörter wie similar to oder while sind passend verwendet.",
+					"Anrede und Schluss passen zu einer E-Mail."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Drei Schwellen im englischen Schulsystem",
+				"pieces": [
+					{
+						"id": "primary",
+						"label": "Year 6 · primary ends",
+						"note": "Mit etwa elf Jahren wechseln die Kinder an die secondary school."
+					},
+					{
+						"id": "gcse",
+						"label": "Year 11 · GCSEs",
+						"note": "Mit etwa 16 Jahren: Prüfungen in vielen Fächern."
+					},
+					{
+						"id": "alevels",
+						"label": "Year 13 · A levels",
+						"note": "Mit etwa 18 Jahren: meist drei Fächer, der Weg zur Universität."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "alevels",
+					"label": "Sophie will Medizin studieren. Welche Prüfungen braucht sie dafür?",
+					"explanation": "Für die Universität braucht sie A levels, etwa in Biologie, Chemie und Mathematik."
+				},
+				{
+					"answer": "gcse",
+					"label": "Sophie legt im nächsten Sommer Prüfungen in neun Fächern ab.",
+					"explanation": "Am Ende von Year 11 stehen die GCSEs."
+				},
+				{
+					"answer": "primary",
+					"label": "Ab hier besuchen die Kinder eine secondary school.",
+					"explanation": "Nach Year 6 endet die primary school."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-us-schools",
+		"stage": "school-work",
+		"title": "High school in the USA",
+		"skill": "Stufen, Bezeichnungen und Abschlüsse des Schulsystems der USA beschreiben.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"usa-education"
+		],
+		"paragraphs": [
+			"In den USA reicht die Schulzeit vom kindergarten bis zur 12. Klasse (K–12). Je nach Bundesstaat und Schulbezirk heißen die Stufen elementary school, middle school oder junior high und high school. Für Bildung sind vor allem die Bundesstaaten und die örtlichen Schulbezirke zuständig.",
+			"Die high school umfasst meist die Klassen 9 bis 12. Die Jahrgänge heißen freshman (9), sophomore (10), junior (11) und senior (12). Wer die Anforderungen erfüllt, erhält am Ende das high school diploma.",
+			"Noten werden oft als Buchstaben von A bis F vergeben und zu einem Durchschnitt verrechnet, der GPA (grade point average). Viele gehen danach aufs college: an ein zweijähriges community college oder ein vierjähriges college oder eine university. Achtung: Eine public school ist in den USA eine staatliche Schule."
+		],
+		"material": "Hi, I’m Marcus from Ohio. I’m a sophomore at Lincoln High School, so I’m in tenth grade. Our school year starts in August and ends in May. My favourite class is robotics, and I play on the soccer team. I’m working hard on my GPA, because I want to go to a four-year college. My older sister graduated last spring and got her high school diploma; now she goes to a community college.",
+		"materialLabel": "Marcus stellt seine High School vor",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Marcus is a sophomore. Which grade is he in?",
+			"answer": "Tenth grade.",
+			"wrong": [
+				"Ninth grade.",
+				"Twelfth grade."
+			],
+			"explanation": "Freshman steht für die 9., sophomore für die 10., junior für die 11. und senior für die 12. Klasse."
+		},
+		"takeaway": "USA: K–12 mit elementary, middle school (oder junior high) und high school · freshman, sophomore, junior, senior · high school diploma · GPA · community college oder vierjähriges college · public school = staatliche Schule.",
+		"practice": [
+			{
+				"prompt": "Students in twelfth grade are called ___. (Abschlussjahrgang, Plural)",
+				"answers": [
+					"seniors"
+				],
+				"feedback": "Seniors sind im letzten Jahr der high school."
+			},
+			{
+				"prompt": "At the end of high school, students get a high school ___. (Abschlusszeugnis)",
+				"answers": [
+					"diploma"
+				],
+				"feedback": "Das high school diploma bestätigt den Schulabschluss."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Use the US terms: Write three sentences about Marcus and his sister (grade, average, what comes after high school).",
+				"model": "Marcus is a sophomore, so he is in tenth grade. He is working on his GPA because he wants to go to a four-year college. His sister has got her high school diploma and now goes to a community college.",
+				"criteria": [
+					"Die Jahrgangsbezeichnung ist richtig erklärt.",
+					"GPA und diploma sind richtig verwendet.",
+					"Der Unterschied zwischen den colleges ist erkennbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "In England, the term public school is used for some old private schools. In the USA, a public school is a state school. Write a short paragraph for a vocabulary blog that explains this difference.",
+				"model": "Be careful with the term public school. In the USA, a public school is a free school that is run by the state or the local school district. In England, however, some old and famous private schools are traditionally called public schools, although most people simply say independent schools. So an American public school is almost the opposite of an English public school.",
+				"criteria": [
+					"Beide Bedeutungen sind richtig erklärt.",
+					"Der Gegensatz ist mit however oder although verdeutlicht.",
+					"Der Text eignet sich für ein Vokabelblog."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Die drei Schulstufen in den USA",
+				"pieces": [
+					{
+						"id": "elementary",
+						"label": "elementary school",
+						"note": "Vom kindergarten bis etwa zur 5. Klasse."
+					},
+					{
+						"id": "middle",
+						"label": "middle school",
+						"note": "Meist die Klassen 6 bis 8."
+					},
+					{
+						"id": "high",
+						"label": "high school",
+						"note": "Meist die Klassen 9 bis 12; am Ende steht das diploma."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "high",
+					"label": "Marcus ist sophomore.",
+					"explanation": "Die 10. Klasse gehört zur high school."
+				},
+				{
+					"answer": "elementary",
+					"label": "Hier lernen Kinder nach dem kindergarten lesen und schreiben.",
+					"explanation": "Die elementary school beginnt nach dem kindergarten."
+				},
+				{
+					"answer": "middle",
+					"label": "Diese Stufe liegt zwischen Grundschule und high school.",
+					"explanation": "Die middle school umfasst meist die Klassen 6 bis 8."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-world-of-work",
+		"stage": "school-work",
+		"title": "Placements, holiday jobs, a year abroad",
+		"skill": "Anforderungen der heutigen Berufswelt beschreiben und Praktikum, Ferienjob und Auslandsaufenthalt vergleichen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"working-holiday"
+		],
+		"paragraphs": [
+			"Ein Praktikum heißt im britischen Englisch oft work experience oder placement, im amerikanischen Englisch internship. Du lernst einen Beruf kennen, verdienst dabei aber meist nichts. Ein Ferienjob (holiday job, im US-Englisch summer job) bringt Geld und Erfahrung.",
+			"Arbeitgeber erwarten neben Fachwissen (hard skills) auch persönliche Fähigkeiten (soft skills): Zuverlässigkeit, Teamfähigkeit, Kommunikation und die Bereitschaft, Neues zu lernen. Belege solche Fähigkeiten immer mit einem Beispiel.",
+			"Ein Aufenthalt im Ausland, etwa ein Schüleraustausch, ein Freiwilligendienst oder später ein Working-Holiday-Jahr in Australien oder Neuseeland, stärkt Sprache und Selbstständigkeit. Die genauen Regeln findest du auf den offiziellen Seiten des Ziellandes."
+		],
+		"material": "Q: Why did you choose a placement at a hotel? Leonie: I’d like to work in tourism one day, and I wanted to find out whether I’m good at dealing with guests. Q: What did you learn? Leonie: That reliability is everything. If you’re late, someone else has to do your job. I also learned to stay polite when a guest was rude. Q: Would you recommend a stay abroad? Leonie: Absolutely. After my Abitur I’m going to do a working holiday in New Zealand, picking fruit and working in hostels.",
+		"materialLabel": "Interview aus einem Jugendmagazin",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word do Americans usually use for a Praktikum?",
+			"answer": "internship",
+			"wrong": [
+				"holiday job",
+				"apprenticeship"
+			],
+			"explanation": "Im amerikanischen Englisch heißt das Praktikum internship; im britischen Englisch oft work experience oder placement."
+		},
+		"takeaway": "Praktikum: work experience oder placement (BrE), internship (AmE) · Ferienjob: holiday job oder summer job · soft skills wie Zuverlässigkeit und Teamfähigkeit mit Beispielen belegen.",
+		"practice": [
+			{
+				"prompt": "Leonie learned that ___ is everything: if you’re late, someone else has to do your job. (Zuverlässigkeit)",
+				"answers": [
+					"reliability"
+				],
+				"feedback": "Reliability bedeutet Zuverlässigkeit."
+			},
+			{
+				"prompt": "Skills like teamwork and communication are called ___ skills. (persönliche Fähigkeiten)",
+				"answers": [
+					"soft"
+				],
+				"feedback": "Soft skills sind persönliche und soziale Fähigkeiten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare a work placement and a holiday job in three sentences: aim, pay and one skill you can learn.",
+				"model": "A work placement helps you find out whether a job suits you, while a holiday job is mainly a way to earn money. During a placement you usually don’t get paid. In both, you can learn to be reliable and to work in a team.",
+				"criteria": [
+					"Ziel und Bezahlung sind verglichen.",
+					"Eine Fähigkeit ist genannt.",
+					"Vergleichswörter wie while oder both sind verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short text for your school magazine: Which soft skills do young people need for today’s world of work? Name three and give an example for each.",
+				"model": "Many employers say that soft skills are just as important as good grades. First, you need to be reliable: if you promise to start at eight, you are there at eight. Second, teamwork matters, for example when you prepare an event together. Third, you should be open to learning new things, such as a new computer program. You can practise these skills at school, in clubs and in holiday jobs.",
+				"criteria": [
+					"Drei soft skills sind genannt.",
+					"Jede Fähigkeit hat ein passendes Beispiel.",
+					"Der Text ist gegliedert und richtet sich an Gleichaltrige."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Praktikum, Ferienjob oder Auslandsaufenthalt?",
+				"pieces": [
+					{
+						"id": "placement",
+						"label": "Work placement",
+						"note": "Einen Beruf kennenlernen, meist ohne Bezahlung."
+					},
+					{
+						"id": "holidayjob",
+						"label": "Holiday job",
+						"note": "In den Ferien arbeiten und Geld verdienen."
+					},
+					{
+						"id": "abroad",
+						"label": "Stay abroad",
+						"note": "Im Ausland leben, lernen oder arbeiten, etwa beim Austausch oder Working Holiday."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "abroad",
+					"label": "Leonie will nach dem Abitur in Neuseeland Obst pflücken und in Hostels arbeiten.",
+					"explanation": "Ein Working-Holiday-Jahr ist ein Aufenthalt im Ausland."
+				},
+				{
+					"answer": "placement",
+					"label": "Leonie prüft, ob ihr die Arbeit mit Hotelgästen liegt.",
+					"explanation": "Das Praktikum dient dazu, einen Beruf kennenzulernen."
+				},
+				{
+					"answer": "holidayjob",
+					"label": "Du arbeitest im August in einer Eisdiele, um für ein Fahrrad zu sparen.",
+					"explanation": "Ein Ferienjob bringt vor allem Geld."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-application",
+		"stage": "school-work",
+		"title": "CV and covering letter",
+		"skill": "Einen englischen Lebenslauf gliedern und ein Bewerbungsschreiben für ein Praktikum formell und überzeugend verfassen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"cv"
+		],
+		"paragraphs": [
+			"Ein englischer Lebenslauf (CV, im US-Englisch résumé) beginnt mit Name und Kontaktdaten. Es folgen Ausbildung, Erfahrung, Fähigkeiten und Interessen, jeweils mit dem neuesten Eintrag zuerst. Ein Foto und das Geburtsdatum sind in Großbritannien und den USA meist nicht üblich.",
+			"Das Bewerbungsschreiben (covering letter, im US-Englisch cover letter) hat einen klaren Aufbau: Anlass, Gründe und Eignung mit Belegen, freundlicher Schluss. Kennst du den Namen, schreibst du Dear Ms Carter und schließt im britischen Englisch mit Yours sincerely. Kennst du ihn nicht, schreibst du Dear Sir or Madam und Yours faithfully.",
+			"Schreibe formell: keine Kurzformen wie I’m, sondern I am, und keine Umgangssprache. Belege jede Stärke: I am used to working in a team, as I have organised our class’s charity run for two years."
+		],
+		"material": "Dear Ms Carter, I am writing to apply for a two-week work placement at Harbour View Hotel in July, as advertised on your website. I am a Year 9 student at a Gymnasium in Würzburg, and I am interested in a career in tourism. I have helped at our school’s reception desk on open days, so I am used to welcoming visitors. I speak German and good English, and I am learning French. I would be grateful for the opportunity to gain experience in your hotel. I look forward to hearing from you. Yours sincerely, Leonie Schmitt",
+		"materialLabel": "Bewerbungsschreiben für ein Praktikum",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "You don’t know the name of the person you are writing to. How do you begin and end a British formal letter?",
+			"answer": "Dear Sir or Madam … Yours faithfully",
+			"wrong": [
+				"Dear Sir or Madam … Yours sincerely",
+				"Hi there … Cheers"
+			],
+			"explanation": "Ohne Namen: Dear Sir or Madam und Yours faithfully. Mit Namen: Dear Ms Carter und Yours sincerely."
+		},
+		"takeaway": "CV: Kontaktdaten, Ausbildung, Erfahrung, Fähigkeiten, Interessen, Neuestes zuerst, meist ohne Foto · Brief: Anlass, Eignung mit Belegen, Schluss · Dear Ms … / Yours sincerely, Dear Sir or Madam / Yours faithfully · keine Kurzformen.",
+		"practice": [
+			{
+				"prompt": "I am writing to ___ for a two-week work placement. (sich bewerben)",
+				"answers": [
+					"apply"
+				],
+				"feedback": "Apply for: sich um etwas bewerben."
+			},
+			{
+				"prompt": "I look forward to ___ from you. (hear als -ing-Form)",
+				"answers": [
+					"hearing"
+				],
+				"feedback": "Nach look forward to steht das Gerundium."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the education and experience sections of a CV for a Year 9 pupil who is applying for a placement at a bookshop. Put the newest entry first.",
+				"model": "Education: since 2022 Gymnasium Bamberg, currently in Year 9; 2018–2022 primary school in Bamberg. Experience: since 2025 helper at the school library, once a week; summer 2026 volunteer at the town reading festival.",
+				"criteria": [
+					"Ausbildung und Erfahrung sind getrennt.",
+					"Der neueste Eintrag steht jeweils oben.",
+					"Die Angaben sind knapp und eindeutig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a covering letter (about 120 words) for a work placement at an animal shelter. You know the name of the manager: Mr James Hill.",
+				"model": "Dear Mr Hill, I am writing to apply for a one-week work placement at your animal shelter during the Easter holidays. I am a Year 9 student, and I would like to become a vet. I have looked after our neighbours’ dogs several times, so I am used to feeding and walking animals. I am reliable and patient, and I am not afraid of hard work. I would be very grateful for the chance to learn more about caring for animals. I look forward to hearing from you. Yours sincerely, Tim Becker",
+				"criteria": [
+					"Anrede und Schluss passen zum bekannten Namen.",
+					"Anlass, Eignung mit Belegen und Schluss sind gegliedert.",
+					"Der Brief ist formell und enthält keine Kurzformen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Drei Teile eines Bewerbungsschreibens",
+				"pieces": [
+					{
+						"id": "reason",
+						"label": "Reason for writing",
+						"note": "Welche Stelle, wann, und wo sie ausgeschrieben war."
+					},
+					{
+						"id": "evidence",
+						"label": "Skills + evidence",
+						"note": "Stärken mit einem konkreten Beleg."
+					},
+					{
+						"id": "closing",
+						"label": "Polite closing",
+						"note": "Dank, Ausblick und passende Schlussformel."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "evidence",
+					"label": "Leonie hat am Tag der offenen Tür an der Rezeption geholfen.",
+					"explanation": "Das Erlebnis belegt, dass sie Gäste empfangen kann."
+				},
+				{
+					"answer": "closing",
+					"label": "Leonie freut sich auf eine Antwort und unterschreibt mit Yours sincerely.",
+					"explanation": "Der Schluss blickt nach vorn und nutzt die passende Formel."
+				},
+				{
+					"answer": "reason",
+					"label": "Leonie nennt das Praktikum im Juli und wo sie die Anzeige gefunden hat.",
+					"explanation": "Der Anlass steht am Anfang des Briefs."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-job-interview",
+		"stage": "school-work",
+		"title": "In the interview",
+		"skill": "Ein Bewerbungsgespräch in einer Rolle simulieren: Fragen verstehen, mit Beispielen antworten und selbst Fragen stellen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Im Bewerbungsgespräch hörst du typische Fragen: Tell me a little about yourself. Why do you want to work here? What are your strengths? Antworte vollständig, aber knapp, und belege deine Aussagen mit einem Beispiel.",
+			"Bei der Frage nach Schwächen nennst du eine echte, aber nicht entscheidende Schwäche und sagst, wie du daran arbeitest: I sometimes take on too much, so I now plan my week in advance.",
+			"Bleib höflich und eher formell: Good morning, and thank you for inviting me. Verstehst du eine Frage nicht, fragst du nach: Sorry, could you repeat the question, please? Am Ende stellst du selbst eine Frage, etwa What would a typical day look like?"
+		],
+		"material": "Manager: Good morning, Leonie. Please take a seat. Why would you like to do your placement with us? Leonie: Good morning, and thank you for inviting me. I’m interested in tourism, and your hotel has guests from all over the world. Manager: What are your strengths? Leonie: I’m good at staying calm. For example, at our school’s open day a visitor got lost, and I helped her find the right room. Manager: And your weaknesses? Leonie: I’m sometimes shy on the phone, so I’ve started practising calls with friends. Manager: Do you have any questions? Leonie: Yes. What would a typical day look like for me?",
+		"materialLabel": "Bewerbungsgespräch im Hotel (Übungsskript)",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "The manager asks about your weaknesses. Which answer is best?",
+			"answer": "I’m sometimes shy on the phone, so I practise calls with friends.",
+			"wrong": [
+				"I don’t have any weaknesses.",
+				"I’m always late, but that’s normal."
+			],
+			"explanation": "Eine echte, aber lösbare Schwäche mit einem Plan wirkt ehrlich und überlegt."
+		},
+		"takeaway": "Bewerbungsgespräch: höflich begrüßen, knapp und mit Beispielen antworten, eine Schwäche mit Lösung nennen, bei Unklarheit nachfragen und am Ende eine eigene Frage stellen.",
+		"practice": [
+			{
+				"prompt": "Sorry, could you ___ the question, please? (wiederholen)",
+				"answers": [
+					"repeat"
+				],
+				"feedback": "Mit could you repeat … fragst du höflich nach."
+			},
+			{
+				"prompt": "Good morning, and thank you for ___ me. (invite als -ing-Form)",
+				"answers": [
+					"inviting"
+				],
+				"feedback": "Nach for steht das Gerundium."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Answer two interview questions for a placement at a sports shop: ‘Why do you want to work here?’ and ‘What are your strengths?’ Give an example.",
+				"model": "I’d like to work here because I play handball and I’m interested in sports equipment. One of my strengths is that I explain things clearly; for example, I often help younger players in my club with their training plans.",
+				"criteria": [
+					"Beide Fragen sind beantwortet.",
+					"Ein Beispiel belegt die Stärke.",
+					"Der Ton ist höflich und sachlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Role-play a complete interview with a partner, or write it as a script: greeting, three questions with answers including a weakness, your own question and a polite goodbye.",
+				"model": "Manager: Good afternoon, please sit down. Tell me a little about yourself. You: I’m fifteen, I go to a Gymnasium in Augsburg, and I love working with computers. Manager: Why our company? You: You develop apps for schools, and I’d like to see how that works. Manager: Do you have any weaknesses? You: I sometimes start too many projects at once, so I now use a to-do list. Manager: Any questions? You: Yes. Will I work in a team? Manager: Yes, with our designers. You: Great. Thank you for your time. Goodbye.",
+				"criteria": [
+					"Alle Teile des Gesprächs sind enthalten.",
+					"Die Schwäche ist mit einer Lösung verbunden.",
+					"Eine eigene Frage und ein höflicher Abschluss fehlen nicht."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Antworten im Bewerbungsgespräch",
+				"pieces": [
+					{
+						"id": "strength",
+						"label": "Strength + example",
+						"note": "Eine Stärke nennen und mit einem Erlebnis belegen."
+					},
+					{
+						"id": "weakness",
+						"label": "Weakness + plan",
+						"note": "Eine lösbare Schwäche und was du dagegen tust."
+					},
+					{
+						"id": "ownquestion",
+						"label": "Your own question",
+						"note": "Zeigt Interesse am Betrieb."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ownquestion",
+					"label": "Leonie fragt nach einem typischen Arbeitstag.",
+					"explanation": "Eine eigene Frage zeigt Interesse an der Arbeit im Hotel."
+				},
+				{
+					"answer": "strength",
+					"label": "Leonie erzählt, wie sie am Tag der offenen Tür ruhig geblieben ist.",
+					"explanation": "Das Erlebnis belegt ihre Stärke."
+				},
+				{
+					"answer": "weakness",
+					"label": "Leonie übt Telefonate mit Freunden.",
+					"explanation": "So arbeitet sie an ihrer Schüchternheit am Telefon."
+				}
+			]
+		}
+	}
+]
