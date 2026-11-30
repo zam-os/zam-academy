@@ -1,0 +1,279 @@
+[
+  {
+    "id": "b8-sukzession",
+    "lb": 6,
+    "title": "Wie sich ein Lebensraum verändert",
+    "period": "B8 LB 6 · Ökosysteme im Wandel",
+    "intro": "Beobachte, wie sich eine Kiesbank im Lauf der Zeit verändern kann und welche Spuren natürliche Vorgänge oder menschliche Eingriffe hinterlassen.",
+    "paragraphs": [
+      "Sukzession bezeichnet die Änderung der Zusammensetzung einer Lebensgemeinschaft über die Zeit. Auf einer neu freigelegten Kiesbank können sich zunächst Pionierpflanzen ansiedeln. Bewuchs und abgelagertes Feinmaterial verändern den Standort. Je nach Feuchte, Überflutung und Nachschub an Samen können später andere Arten hinzukommen, etwa Weiden.",
+      "Das ist kein festes Programm. Hochwasser kann Teile der Kiesbank wieder freilegen. An einem ungenutzten Ufer laufen viele Prozesse ohne direkte Steuerung ab. Eine Kulturlandschaft wird durch Nutzung geprägt: Regelmäßige Mahd hält etwa eine Wiese offen. Auch kultivierte Flächen können für bestimmte Arten wertvoll sein.",
+      "Vergleiche Karten, Fotos oder Beobachtungsprotokolle vom selben Ort zu verschiedenen Zeiten. Achte auf Wasserstände, Jahreszeiten und Hinweise auf Nutzung, etwa Schnittspuren oder einen Damm. Frage, ob die Veränderung auch ohne den Eingriff plausibel wäre. Arten lassen sich mit einem regionalen Bestimmungsschlüssel überprüfen."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "nt6",
+      "auen"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe eine mögliche Entwicklung auf einer neuen Kiesbank und erkläre, wie Hochwasser sie beeinflusst.",
+        "hints": [
+          "Welche Pflanzen kommen früh mit wenig Boden zurecht?",
+          "Was kann eine Überflutung verändern?"
+        ],
+        "model": "Zuerst können Pionierpflanzen wachsen. Feines Material kann sich sammeln und weitere Pflanzen können sich ansiedeln. Starkes Hochwasser kann Bewuchs entfernen und wieder offenen Kies schaffen.",
+        "criteria": [
+          "Ich beschreibe das frühe Stadium.",
+          "Ich nenne eine mögliche spätere Veränderung.",
+          "Ich erkläre eine Wirkung des Hochwassers."
+        ]
+      },
+      "2": {
+        "prompt": "Ein verwildertes Foto einer alten Wiese und ein Foto der einst gemähten Fläche liegen vor. Erkläre, welche Daten du für die Ursache der Veränderung suchen würdest.",
+        "hints": [
+          "Zeigen die Bilder denselben Ort zur selben Jahreszeit?",
+          "Welche Spuren und Unterlagen zur Nutzung gibt es?"
+        ],
+        "model": "Ich prüfe Ort, Datum und Jahreszeit und suche Aufzeichnungen zur Mahd. Bei einem Besuch erfasse ich typische Pflanzen und vergleiche die Fläche mit einer weiterhin gemähten Wiese. So kann ich eine eingestellte Nutzung besser von anderen Ursachen unterscheiden.",
+        "criteria": [
+          "Ich prüfe die Vergleichbarkeit der Bilder.",
+          "Ich nenne Daten zur Nutzung.",
+          "Ich erläutere einen Vergleich vor Ort."
+        ]
+      }
+    },
+    "figures": [
+      "sukzession"
+    ],
+    "review": "Wiederholung aus NT6 · Lebewesen und unbelebte Umwelt im Ökosystem",
+    "lab": "sukzession",
+    "example": "Auf alten Fotos ist eine Fläche kurzrasig, auf neueren wachsen junge Weiden. Die Auskunft, dass die Mahd eingestellt wurde, gibt einen Hinweis. Jetzt können Sträucher aufkommen. Ein ergänzender Vergleich benachbarter Flächen zeigt, welche anderen Faktoren mitwirken könnten.",
+    "takeaway": "Sukzession ändert Lebensgemeinschaften. Störungen und Nutzung beeinflussen ihren Verlauf.",
+    "quiz": {
+      "question": "Warum führt eine Kiesbank nicht überall zur gleichen späteren Vegetation?",
+      "answer": "Standort, Samen und wiederkehrende Störungen unterscheiden sich.",
+      "wrong": [
+        "Sukzession folgt stets derselben Artenliste und Dauer.",
+        "Veränderungen entstehen ausschließlich durch Menschen."
+      ],
+      "explanation": "Feuchtigkeit, Hochwasser und Samenangebot können den Verlauf verändern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Spuren entlang eines Ufers",
+      "instruction": "Ordne die Beobachtungen zu.",
+      "categories": [
+        "Natürlicher Einfluss",
+        "Menschlicher Eingriff",
+        "Ursache noch offen"
+      ],
+      "entries": [
+        {
+          "text": "Ein Hochwasser lagert nach starkem Regen frischen Kies ab.",
+          "target": 0,
+          "feedback": "Wasser transportiert Material und verändert den Standort."
+        },
+        {
+          "text": "Eine Wiese wird jährlich zur gleichen Zeit gemäht.",
+          "target": 1,
+          "feedback": "Die Nutzung hält die Fläche offen."
+        },
+        {
+          "text": "Zwischen zwei Fotos sind Büsche verschwunden, ohne weitere Angaben.",
+          "target": 2,
+          "feedback": "Hochwasser, Entfernung oder andere Ursachen sind denkbar."
+        },
+        {
+          "text": "Ein Ufer wird mit einer geraden Steinmauer befestigt.",
+          "target": 1,
+          "feedback": "Die Struktur wurde durch einen Eingriff verändert."
+        }
+      ],
+      "conclusion": "Vergleichsdaten und Spuren helfen, natürliche Vorgänge und menschliche Einflüsse auseinanderzuhalten."
+    }
+  },
+  {
+    "id": "b8-renaturierung",
+    "lb": 6,
+    "title": "Fluss und Aue gestalten",
+    "period": "B8 LB 6 · Ökosysteme im Wandel",
+    "intro": "In einer Gemeinde stehen Hochwasserschutz, Lebensräume und landwirtschaftliche Flächen zur Diskussion. Vergleiche mehrere Entwürfe.",
+    "paragraphs": [
+      "Eine Aue ist der Bereich neben einem Fluss, der bei Hochwasser zeitweise überschwemmt wird. Begradigung und Befestigung engen den Fluss oft ein. Fließt Hochwasser rasch durch einen Abschnitt, können Überflutungsräume und vielfältige Uferlebensräume fehlen. Weiter flussabwärts können Risiken anders aussehen als direkt am Eingriff.",
+      "Renaturierung kann dem Fluss mehr Raum geben, etwa durch zurückverlegte Deiche oder wieder angebundene Seitenarme. Eine breitere Aue kann Wasser zeitweise aufnehmen und neue Lebensräume bieten. Wie viel das für einen Ort bewirkt, hängt von Gelände, Abfluss und Bebauung ab. Fachleute vergleichen dafür Daten und Modelle.",
+      "Nachhaltige Entscheidungen betrachten ökologische, soziale und wirtschaftliche Folgen. Bei einer Planung können Artenvielfalt, Schutz von Häusern, Naherholung, Landwirtschaft, Kosten und unterschiedliche Interessen zählen. Alternativen wie ein Uferrandstreifen, eine Teilöffnung oder Flächentausch können Konflikte mindern."
+    ],
+    "sourceIds": [
+      "lehrplan",
+      "auen"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche einen engen Fluss mit einem Fluss mit angebundener Aue. Erkläre zwei mögliche Folgen bei Hochwasser oder für Arten.",
+        "hints": [
+          "Wo kann sich Wasser verteilen?",
+          "Welche Lebensräume entstehen am Ufer?"
+        ],
+        "model": "Im engen Fluss fehlt Platz für Wasser, das rasch weiterfließen kann. In der angebundenen Aue kann ein Teil des Wassers zeitweise Platz finden. Wechselnd feuchte Flächen schaffen mehr unterschiedliche Lebensräume.",
+        "criteria": [
+          "Ich vergleiche beide Varianten.",
+          "Ich erkläre die mögliche Wasserwirkung.",
+          "Ich beziehe Lebensräume ein."
+        ]
+      },
+      "2": {
+        "prompt": "Eine fiktive Gemeinde will eine Aue erweitern. Ein Betrieb verliert Fläche und ein Wohngebiet braucht Schutz. Begründe einen Vorschlag und nenne Daten, die du vor der Wahl brauchst.",
+        "hints": [
+          "Welche Maßnahme berücksichtigt beide Anliegen?",
+          "Welche Angaben zum Gelände und zur Nutzung fehlen?"
+        ],
+        "model": "Ich würde eine Teilöffnung in geeigneten Bereichen untersuchen und dem Betrieb Alternativflächen anbieten. Ich brauche Karten zu Überflutung, Wohngebiet und Nutzung sowie Angaben zu Kosten und Arten. Dann kann ich Schutz, Lebensräume und die Folgen für den Betrieb vergleichen.",
+        "criteria": [
+          "Ich berücksichtige mehrere Interessen.",
+          "Ich begründe eine machbare Option.",
+          "Ich nenne geeignete Daten."
+        ]
+      }
+    },
+    "figures": [
+      "renaturierung"
+    ],
+    "lab": "aue",
+    "example": "Für eine neue Überschwemmungsfläche würde ein Teil einer intensiv genutzten Wiese frei. Die Gemeinde vergleicht Gewinn an Lebensraum und Rückhaltefläche mit den Folgen für den Betrieb. Ein Flächentausch kann eine Option sein.",
+    "takeaway": "Vergleiche beim Eingriff in einen Fluss die Folgen vor Ort und flussabwärts sowie die Interessen der Beteiligten.",
+    "quiz": {
+      "question": "Was kann eine wieder angeschlossene Aue bei Hochwasser leisten?",
+      "answer": "Sie kann zeitweise Wasser aufnehmen und Lebensräume bieten.",
+      "wrong": [
+        "Sie verhindert unter allen Bedingungen jedes Hochwasser.",
+        "Sie verengt den Fluss automatisch zusätzlich."
+      ],
+      "explanation": "Eine Aue schafft Überschwemmungsraum. Ihre genaue Wirkung hängt vom Ort ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Perspektive steht im Vordergrund?",
+      "instruction": "Ordne die Argumente zu. Ein Argument kann in der Wirklichkeit mehrere Bereiche berühren.",
+      "categories": [
+        "Ökologie",
+        "Soziales",
+        "Wirtschaft"
+      ],
+      "entries": [
+        {
+          "text": "Ein Seitenarm bietet weiteren Arten einen Lebensraum.",
+          "target": 0,
+          "feedback": "Das ist eine ökologische Wirkung."
+        },
+        {
+          "text": "Zugängliche Wege erlauben vielen Menschen Erholung.",
+          "target": 1,
+          "feedback": "Das ist ein sozialer Nutzen."
+        },
+        {
+          "text": "Die Gemeinde muss Flächen kaufen und den Umbau finanzieren.",
+          "target": 2,
+          "feedback": "Das ist vor allem ein wirtschaftlicher Aufwand."
+        },
+        {
+          "text": "Ein Betrieb verliert einen Teil seiner Anbaufläche.",
+          "target": 2,
+          "feedback": "Das kann Einnahmen und betriebliche Möglichkeiten beeinflussen."
+        }
+      ],
+      "conclusion": "Für eine Entscheidung begründest du, welche Folgen am Ort besonders wiegen."
+    }
+  },
+  {
+    "id": "b8-stoffstroeme",
+    "lb": 6,
+    "title": "Globale Stoffströme und dein Handlungsspielraum",
+    "period": "B8 LB 6 · Ökosysteme im Wandel",
+    "intro": "Verfolge den Weg von Rohstoffen durch Herstellung, Nutzung und Rückgabe eines Smartphones. Wo lässt sich der Materialbedarf verändern?",
+    "paragraphs": [
+      "Ein globaler Stoffstrom beschreibt, wie Stoffe über Länder und Wirtschaftsstufen bewegt, genutzt und verändert werden. Für ein Smartphone werden Rohstoffe gewonnen, Bauteile hergestellt und zusammengebaut. Transporte verbinden diese Schritte. Am Ende können Geräte weitergegeben, gesammelt, zerlegt oder teilweise recycelt werden.",
+      "Rohstoffgewinnung und Herstellung können Lebensräume, Wasser, Energiebedarf und Arbeitsbedingungen beeinflussen. Der ökologische Fußabdruck schätzt die beanspruchte biologisch produktive Fläche etwa für Ressourcen und die Aufnahme bestimmter Abfälle. Ein solcher Wert ist ein Modell und erfasst nicht alle Umwelt- und Sozialfolgen eines Produkts.",
+      "Längere Nutzung, Reparatur, Weitergabe und geeignete Rückgabe können den Bedarf an neuen Rohstoffen senken. Recycling gewinnt einen Teil der Materialien zurück und benötigt selbst Energie. Politische Entscheidungen zu Reparierbarkeit, Rücknahme, Lieferketten und Beschaffung können ganze Stoffströme verändern. Du kannst dich etwa über Schülervertretung oder Gemeinde an Entscheidungen beteiligen."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere die Stationen eines Handys von Rohstoffen bis zur Rückgabe. Erkläre, wo Reparatur wirkt.",
+        "hints": [
+          "Welche Stationen liegen vor deinem Kauf?",
+          "Wie wirkt eine längere Nutzungsdauer?"
+        ],
+        "model": "Auf Rohstoffabbau und Verarbeitung folgen Bauteile, Montage, Transport, Nutzung und Rückgabe. Eine Reparatur verlängert die Nutzung und kann einen Neukauf verschieben. Dadurch werden Rohstoffe für ein neues Gerät vorerst eingespart.",
+        "criteria": [
+          "Ich nenne den Weg in sinnvoller Reihenfolge.",
+          "Ich ordne Reparatur richtig ein.",
+          "Ich erkläre die mögliche Wirkung."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Schule beschafft regelmäßig Geräte. Vergleiche eine persönliche und eine politische Möglichkeit, Rohstoffbedarf und soziale Folgen zu beeinflussen.",
+        "hints": [
+          "Wer kann Nutzungsdauer oder Beschaffung ändern?",
+          "Welche Folge erfasst ein einzelner Umweltwert kaum?"
+        ],
+        "model": "Einzelne können Geräte pflegen und länger nutzen. Die Schulträgerin kann langlebige, reparierbare Geräte beschaffen und Anforderungen an Arbeitsbedingungen stellen. Ein Fußabdruck allein zeigt die sozialen Folgen der Herstellung nur unzureichend.",
+        "criteria": [
+          "Ich unterscheide die Handlungsebenen.",
+          "Ich verbinde sie mit Materialbedarf und sozialen Folgen.",
+          "Ich nenne eine Grenze des Umweltindikators."
+        ]
+      }
+    },
+    "figures": [
+      "stoffstroeme"
+    ],
+    "lab": "stoffe",
+    "example": "Wird ein Schulgerät repariert, kann es länger genutzt und ein Neukauf aufgeschoben werden. Die Entscheidung hängt davon ab, ob Reparatur möglich und sinnvoll ist. Eine gemeinsame Beschaffungsregel wirkt über viele Geräte hinweg und kann Ersatzteile und Nutzungsdauer berücksichtigen.",
+    "takeaway": "Verfolge den gesamten Stoffweg. Bewerte ökologische, soziale und wirtschaftliche Folgen und vergleiche persönliche mit politischen Handlungsmöglichkeiten.",
+    "quiz": {
+      "question": "Was kann den Bedarf an neu gewonnenem Material direkt verringern?",
+      "answer": "Ein funktionsfähiges Gerät länger nutzen und bei Bedarf reparieren.",
+      "wrong": [
+        "Ein funktionierendes Gerät möglichst oft vorsorglich ersetzen.",
+        "Alle alten Geräte im Restmüll entsorgen."
+      ],
+      "explanation": "Wenn der Neukauf ausbleibt oder sich verschiebt, werden für dieses Gerät vorerst keine neuen Rohstoffe benötigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hebel entlang der Kette",
+      "instruction": "Ordne die Beispiele den jeweiligen Stationen zu.",
+      "categories": [
+        "Gewinnung und Herstellung",
+        "Nutzung",
+        "Rücknahme"
+      ],
+      "entries": [
+        {
+          "text": "Gestein wird abgebaut und Metall für Bauteile aufbereitet.",
+          "target": 0,
+          "feedback": "Das ist ein Teil der Materialbereitstellung."
+        },
+        {
+          "text": "Eine Schule lässt einen austauschbaren Akku ersetzen.",
+          "target": 1,
+          "feedback": "Reparatur kann die Nutzungszeit verlängern."
+        },
+        {
+          "text": "Eine Sammelstelle gibt ein Altgerät zur Aufbereitung weiter.",
+          "target": 2,
+          "feedback": "So können Teile und Stoffe in die Wiederverwendung oder Verwertung gelangen."
+        },
+        {
+          "text": "Bei der Beschaffung werden auch Arbeitsbedingungen in der Bauteilproduktion betrachtet.",
+          "target": 0,
+          "feedback": "Das betrifft die soziale Seite der Herstellung."
+        }
+      ],
+      "conclusion": "An jeder Station entstehen andere Möglichkeiten, Materialbedarf und Folgen zu beeinflussen."
+    }
+  }
+]

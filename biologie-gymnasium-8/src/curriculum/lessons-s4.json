@@ -1,0 +1,274 @@
+[
+  {
+    "id": "b8-attrappen",
+    "lb": 4,
+    "title": "Reize, innere Faktoren und Attrappen",
+    "period": "B8 LB 4 · Verhalten und Lernen",
+    "intro": "Warum reagiert ein Tier auf ein Modell? Untersuche, welche Merkmale und welche innere Bereitschaft im Modellversuch mitwirken.",
+    "paragraphs": [
+      "Verhalten entsteht aus äußeren Reizen und inneren Faktoren. Farbe, Form oder Bewegung können Reaktionen auslösen. Hunger, Jahreszeit oder Fortpflanzungsbereitschaft verändern, wie wahrscheinlich ein Tier reagiert. Ein Schlüsselreiz ist ein auffälliges Merkmal oder eine Merkmalskombination, die eine bestimmte Reaktion auslösen kann.",
+      "Bei einem Attrappenversuch vergleichst du künstliche Modelle. Beim Stichling lässt sich das Abwehrverhalten eines revierbereiten Männchens anhand eines Modells mit rotem Bauch untersuchen. Wenn nur die Bauchfarbe variiert, lässt sich ihre Wirkung von Bewegung und Form trennen. Auch Vergleichsattrappen und mehrere Durchgänge sind wichtig.",
+      "Definiere vor der Untersuchung, was du zählst, etwa Annäherungen in derselben Zeit. Beschreibe erst, was zu sehen war, und deute dann das Ergebnis. Das digitale Modell zeigt eine mögliche Beziehung, keine Messung an echten Tieren."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen Attrappenvergleich, mit dem du die Wirkung von Bewegung auf das Beutefangverhalten prüfen kannst.",
+        "hints": [
+          "Worin unterscheiden sich die Attrappen?",
+          "Welche Reaktion würdest du zählen?"
+        ],
+        "model": "Zwei Attrappen haben dieselbe Farbe und Form. Eine wird bewegt und die andere bleibt ruhig. Ich zähle in gleich langen Durchgängen etwa Annäherungen und vergleiche Tiere in ähnlicher Fressbereitschaft.",
+        "criteria": [
+          "Ich variiere gezielt die Bewegung.",
+          "Ich halte andere Merkmale gleich.",
+          "Ich lege ein beobachtbares Maß fest."
+        ]
+      },
+      "2": {
+        "prompt": "Eine rote Attrappe wird im Sommer häufig angegriffen, im Winter kaum. Bewerte die Aussage, die Farbe erkläre alles.",
+        "hints": [
+          "Was ist zwischen den Jahreszeiten sonst verschieden?",
+          "Wie würdest du die Einflüsse getrennt vergleichen?"
+        ],
+        "model": "Die Farbe bleibt gleich, während etwa Fortpflanzungsbereitschaft und Temperatur variieren können. Ich vergleiche gleichartige rote und graue Attrappen in beiden Situationen. So erkenne ich, ob Farbe und innere Bereitschaft zusammenwirken.",
+        "criteria": [
+          "Ich nenne einen weiteren Faktor.",
+          "Ich entwerfe einen passenden Vergleich.",
+          "Ich formuliere den Schluss vorsichtig."
+        ]
+      }
+    },
+    "figures": [
+      "attrappen"
+    ],
+    "lab": "attrappe",
+    "example": "In einem fiktiven Versuch nähert sich ein revierbereiter Stichling einer roten Attrappe häufig, einer grauen selten. Außerhalb der Fortpflanzungszeit ist die Reaktion auf beide gering. Farbe und innere Bereitschaft sind damit zwei mögliche Einflussgrößen.",
+    "takeaway": "Variiere im Attrappenversuch ein Merkmal und beachte auch die innere Bereitschaft des Tiers.",
+    "quiz": {
+      "question": "Welcher Vergleich prüft die Bauchfarbe einer Attrappe möglichst gezielt?",
+      "answer": "Gleiche Form und Bewegung, aber unterschiedliche Bauchfarbe.",
+      "wrong": [
+        "Eine große rote bewegt sich, eine kleine graue ruht.",
+        "Beide Attrappen sind rot und haben dieselbe Form."
+      ],
+      "explanation": "Nur bei sonst gleichen Reizen lässt sich der Farbunterschied isoliert untersuchen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beobachten und erklären",
+      "instruction": "Ordne die Beschreibungen zu.",
+      "categories": [
+        "Äußerer Reiz",
+        "Innerer Faktor",
+        "Beobachtung"
+      ],
+      "entries": [
+        {
+          "text": "Auf der Attrappe befindet sich ein rotes Feld.",
+          "target": 0,
+          "feedback": "Die Farbe kann von außen wahrgenommen werden."
+        },
+        {
+          "text": "Das Männchen ist in Fortpflanzungsbereitschaft.",
+          "target": 1,
+          "feedback": "Diese Bereitschaft beeinflusst die Reaktion."
+        },
+        {
+          "text": "Das Tier nähert sich dreimal in der Beobachtungszeit.",
+          "target": 2,
+          "feedback": "Das Verhalten ist als Ereignis gezählt."
+        },
+        {
+          "text": "Eine Beuteattrappe bewegt sich.",
+          "target": 0,
+          "feedback": "Bewegung ist ein von außen wahrnehmbares Merkmal."
+        }
+      ],
+      "conclusion": "Eine äußere Eigenschaft, ein innerer Zustand und ein beobachtetes Verhalten sind drei verschiedene Dinge."
+    }
+  },
+  {
+    "id": "b8-praegung",
+    "lb": 4,
+    "title": "Angeborene Anteile, Erfahrung und Prägung",
+    "period": "B8 LB 4 · Verhalten und Lernen",
+    "intro": "Was lässt sich aus Beobachtungen über genetische Voraussetzungen und frühe Erfahrungen schließen?",
+    "paragraphs": [
+      "Viele Verhaltensweisen haben genetisch bedingte und erworbene Anteile. Tritt ein Verhalten schon beim ersten passenden Reiz ohne einschlägige Vorerfahrung auf, ist das ein Hinweis auf einen genetisch bedingten Anteil. Wiederholte, gezielte Änderungen nach einer Erfahrung sprechen dafür, dass Lernen mitwirkt.",
+      "Historische Kaspar-Hauser-Versuche verglichen Verhalten bei unterschiedlicher Vorerfahrung. Die damaligen Aufzuchtbedingungen können selbst das Verhalten beeinflussen und werfen Tierschutzfragen auf. Für eine Beurteilung nutzt du beschriebene Beobachtungen und Daten. Du wiederholst die Isolation von Tieren dafür nicht.",
+      "Prägung ist eine Form des frühen Lernens in einer begrenzten empfindlichen Phase. Bei bestimmten Arten können Jungtiere einem Objekt folgen, das sie in dieser Phase erleben. Die Bereitschaft zum Folgen hat genetische Voraussetzungen. Welches Objekt sie tatsächlich erkennen und ihm folgen, hängt von der Erfahrung ab."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre bei der Nachfolgeprägung, welcher Anteil genetisch vorbereitet und welcher erworben sein kann.",
+        "hints": [
+          "Gibt es die Bereitschaft zum Folgen schon früh?",
+          "Wovon hängt das vertraute Objekt ab?"
+        ],
+        "model": "Jungtiere bringen die Bereitschaft mit, einem geeigneten Objekt zu folgen. Welches Objekt vertraut wird, lernen sie durch Kontakt in einer frühen empfindlichen Phase.",
+        "criteria": [
+          "Ich nenne die genetische Voraussetzung.",
+          "Ich nenne den Lernanteil.",
+          "Ich erkläre die Rolle der frühen Phase."
+        ]
+      },
+      "2": {
+        "prompt": "Junge Tiere aus einer Gruppe finden auf Anhieb Futter an einem neuen Ort, über ihre Vorgeschichte weiß man wenig. Erkläre, welche Daten du für einen besseren Schluss brauchst.",
+        "hints": [
+          "Welche Erfahrungen könnten unbemerkt geblieben sein?",
+          "Welche Beobachtungen ließen sich schonend vergleichen?"
+        ],
+        "model": "Ich brauche Angaben zu früheren Futterorten und ähnlichen Reizen. Ich vergleiche mehrere Tiere mit dokumentierten unterschiedlichen Erfahrungen in derselben neuen Umgebung. Erst dann kann ich einschätzen, ob ein erworbener Anteil naheliegt.",
+        "criteria": [
+          "Ich beachte die Vorgeschichte.",
+          "Ich schlage einen Vergleich vor.",
+          "Ich erkläre, warum eine Einzelbeobachtung wenig aussagt."
+        ]
+      }
+    },
+    "figures": [
+      "praegung"
+    ],
+    "example": "In einem fiktiven Vergleich folgen frisch geschlüpfte Entenküken zuerst einem bewegten Objekt. Die Gruppen erleben unterschiedliche Objekte und folgen danach bevorzugt dem jeweils vertrauten. Das spricht für eine genetische Bereitschaft zum Folgen und einen erworbenen Bezug zum konkreten Objekt.",
+    "takeaway": "Verhalten kann auf genetischen Voraussetzungen beruhen und durch Erfahrung mitgestaltet werden.",
+    "quiz": {
+      "question": "Was lernen Jungtiere bei der Nachfolgeprägung in dem Beispiel?",
+      "answer": "Welchem konkreten Objekt sie bevorzugt folgen.",
+      "wrong": [
+        "Dass sie erstmals Beine bekommen.",
+        "Dass jede Erfahrung in jedem Alter gleich wirksam ist."
+      ],
+      "explanation": "Die Bereitschaft zum Folgen und die Wahl des vertrauten Objekts lassen sich unterscheiden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was stützen die Beobachtungen?",
+      "instruction": "Ordne die Daten jeweils dem naheliegendsten Schluss zu.",
+      "categories": [
+        "Hinweis auf genetischen Anteil",
+        "Hinweis auf Lernen",
+        "Für einen Schluss zu wenig"
+      ],
+      "entries": [
+        {
+          "text": "Ohne Übung löst derselbe Reiz bei vielen Jungtieren ein ähnliches Verhalten aus.",
+          "target": 0,
+          "feedback": "Das ist ein Hinweis auf einen genetischen Beitrag."
+        },
+        {
+          "text": "Nach früher Erfahrung folgen die Gruppen jeweils ihrem vertrauten Objekt.",
+          "target": 1,
+          "feedback": "Die konkrete Zuordnung verändert sich mit der Erfahrung."
+        },
+        {
+          "text": "Ein einmalig beobachteter Vogel weicht einem Gegenstand aus.",
+          "target": 2,
+          "feedback": "Ohne Vergleich ist seine Vorerfahrung unklar."
+        },
+        {
+          "text": "Über die Aufzucht einer beobachteten Gruppe ist nichts bekannt.",
+          "target": 2,
+          "feedback": "So fehlen Informationen, um Erfahrung von anderen Einflüssen zu trennen."
+        }
+      ],
+      "conclusion": "Beobachtungen stützen eine Deutung stärker, wenn sich die Vergleichsgruppen gezielt unterscheiden."
+    }
+  },
+  {
+    "id": "b8-konditionierung",
+    "lb": 4,
+    "title": "Lernen durch Signale und Folgen",
+    "period": "B8 LB 4 · Verhalten und Lernen",
+    "intro": "Wann kündigt ein Signal etwas an? Wann verändert eine Folge das Verhalten?",
+    "paragraphs": [
+      "Bei klassischer Konditionierung wird ein zunächst neutraler Reiz wiederholt mit einem Reiz gekoppelt, der schon eine Reaktion auslöst. Futter löst beim Hund Speichelfluss aus. Kündigt ein Ton wiederholt Futter an, kann schließlich schon der Ton Speichelfluss auslösen. Der Ton ist dann ein konditionierter Reiz.",
+      "Bei operanter Konditionierung verändert die Folge eines Verhaltens, wie häufig es auftritt. Ein Hund setzt sich freiwillig. Folgt darauf eine Belohnung, kann er sich künftig häufiger setzen. Ob die Belohnung tatsächlich verstärkt, erkennst du an der Veränderung des beobachteten Verhaltens.",
+      "Ein Experiment braucht einen Vergleich. Bei klassischer Konditionierung kannst du ein gekoppeltes Signal mit einer Gruppe vergleichen, in der Signal und Ereignis zeitlich unabhängig sind. Für operantes Lernen prüfst du, ob eine Folge auf die Handlung abgestimmt ist. Du kannst die Unterschiede am Modell prüfen. Reale Untersuchungen an Tieren brauchen fachliche Planung und Tierschutz."
+    ],
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre beim Beispiel Ton und Futter, wieso nach mehreren Durchgängen schon der Ton eine Reaktion auslösen kann.",
+        "hints": [
+          "Was löst Futter von Anfang an aus?",
+          "Welche Information lernt das Tier über den Ton?"
+        ],
+        "model": "Futter löst zunächst Speichelfluss aus. Wenn der Ton das Futter mehrfach ankündigt, wird er zum gelernten Signal. Danach kann bereits der Ton Speichelfluss auslösen.",
+        "criteria": [
+          "Ich nenne die ursprüngliche Reaktion.",
+          "Ich erkläre die wiederholte Kopplung.",
+          "Ich nenne die gelernte Reaktion."
+        ]
+      },
+      "2": {
+        "prompt": "Plane einen Modellvergleich für die Frage, ob eine Belohnung das Berühren eines Ziels häufiger macht.",
+        "hints": [
+          "Wann erhält die Vergleichsgruppe dieselbe Belohnung?",
+          "Was würdest du vor und nach dem Vergleich zählen?"
+        ],
+        "model": "Im Modell folgt bei einer Gruppe die Belohnung auf jede Zielberührung. Die Vergleichsgruppe erhält sie unabhängig von Zielberührungen. Unter gleichen Bedingungen zähle ich vor und nach der Übung die Berührungen pro Beobachtungszeit.",
+        "criteria": [
+          "Ich mache die Folge in einer Gruppe von der Handlung abhängig.",
+          "Ich nenne eine sinnvolle Kontrolle.",
+          "Ich lege ein Beobachtungsmaß fest."
+        ]
+      }
+    },
+    "figures": [
+      "konditionierung"
+    ],
+    "lab": "lernen",
+    "example": "Ein Hund speichelt bei einem Ton, der Futter ankündigt. Das ist klassische Konditionierung. Der Hund setzt sich häufiger, wenn auf das Hinsetzen eine Belohnung folgt. Das ist operante Konditionierung. Beide Lernformen können in derselben Situation mitwirken.",
+    "takeaway": "Klassisch verknüpft ein Lebewesen zwei Reize. Operant verknüpft es sein Verhalten mit dessen Folge.",
+    "quiz": {
+      "question": "Welches Beispiel zeigt operante Konditionierung?",
+      "answer": "Ein Hund setzt sich häufiger, wenn darauf eine Belohnung folgt.",
+      "wrong": [
+        "Ein Futtergeruch löst ohne vorheriges Training Speichelfluss aus.",
+        "Ein lange mit Futter gekoppelter Ton löst später Speichelfluss aus."
+      ],
+      "explanation": "Bei operantem Lernen wird ein gezeigtes Verhalten durch seine Folge verändert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was wird miteinander verknüpft?",
+      "instruction": "Wähle die passende Erklärung für die beschriebenen Veränderungen.",
+      "categories": [
+        "Klassisch",
+        "Operant",
+        "Reaktion ohne Konditionierung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Ton kündigt Futter an und löst danach allein Speichelfluss aus.",
+          "target": 0,
+          "feedback": "Zwei Reize wurden gekoppelt."
+        },
+        {
+          "text": "Ein Tier berührt häufiger ein Ziel, nachdem darauf eine Belohnung folgte.",
+          "target": 1,
+          "feedback": "Eine Folge verändert die Häufigkeit einer Handlung."
+        },
+        {
+          "text": "Schon beim ersten Kontakt löst Futter Speichelfluss aus.",
+          "target": 2,
+          "feedback": "Die Reaktion auf den ursprünglichen Reiz braucht hier keine Kopplung."
+        },
+        {
+          "text": "Ein Hund bringt öfter einen Ball, weil danach ein Spiel beginnt.",
+          "target": 1,
+          "feedback": "Das Spiel ist die Folge des Ballbringens und kann es verstärken."
+        }
+      ],
+      "conclusion": "Die Reihenfolge allein hilft wenig. Frage, ob das Tier zwei Reize oder Handlung und Folge verknüpft."
+    }
+  }
+]

@@ -1,0 +1,406 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie",
+  "checked": "2026-11-29",
+  "curriculum_sha256": "49c7f8b46ff9e0b467fd1be99b5d655c7f0c0a35e49510f871be3e2660952289",
+  "school_type": "gymnasium",
+  "grade": 8,
+  "subject": "biologie",
+  "scope": "One Fachlehrplan for all Ausbildungsrichtungen. Lernbereich 1 runs across the year and has no separate hours in the source.",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "hours": null
+    },
+    {
+      "lb": 2,
+      "title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+      "hours": 20
+    },
+    {
+      "lb": 3,
+      "title": "Fortpflanzung und Individualentwicklung des Menschen",
+      "hours": 10
+    },
+    {
+      "lb": 4,
+      "title": "Verhalten – genetisch bedingt und erlernt",
+      "hours": 10
+    },
+    {
+      "lb": 5,
+      "title": "Suchtgefahren und Gesundheit",
+      "hours": 6
+    },
+    {
+      "lb": 6,
+      "title": "Ökosysteme unter dem Einfluss des Menschen",
+      "hours": 10
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "position": 1,
+      "competence": "formulieren ausgehend von einfach strukturierten Alltags- und Naturphänomenen biologische Fragestellungen und planen hypothesengeleitet z. B. Beobachtungen und Experimente zu deren vorwiegend qualitativer Beantwortung.",
+      "lessons": [
+        "b8-forschungsfrage"
+      ],
+      "status": "implemented",
+      "evidence": "The assel comparison separates observation, testable question, hypothesis, prediction, control conditions and repeated trials."
+    },
+    {
+      "lb": 1,
+      "position": 2,
+      "competence": "führen einfache naturwissenschaftliche Untersuchungen zu vorgegebenen und eigenen Themen und Fragestellungen durch. Dabei fertigen sie mit Hilfestellung ein naturwissenschaftliches Protokoll an.",
+      "lessons": [
+        "b8-forschungsfrage"
+      ],
+      "status": "supported",
+      "evidence": "The lesson plans a fair comparison and practises the structure of an investigation record with fictional results.",
+      "in_class": "The class conducts an actual investigation and makes its own protocol."
+    },
+    {
+      "lb": 1,
+      "position": 3,
+      "competence": "beobachten Lebewesen und ihre Lebenserscheinungen auch in der natürlichen Umgebung anhand von vorgegebenen und eigenen Kriterien. Sie dokumentieren mit Hilfestellungen in einem naturwissenschaftlichen Protokoll strukturiert ihre Beobachtungen, werten sie aus und veranschaulichen sie.",
+      "lessons": [
+        "b8-bestimmen",
+        "b8-daten"
+      ],
+      "status": "supported",
+      "evidence": "The shore survey sets comparable search conditions and documents features and counts. The chart model visualises a supplied data series.",
+      "in_class": "Learners observe organisms outdoors and document, evaluate and present their own observations."
+    },
+    {
+      "lb": 1,
+      "position": 4,
+      "competence": "bestimmen häufig vorkommende Lebewesen mithilfe ausgewählter Bestimmungshilfen (z. B. Bestimmungsbuch, digitales Nachschlagewerk), um ihre Artenkenntnis zu erweitern.",
+      "lessons": [
+        "b8-bestimmen",
+        "b8-sukzession"
+      ],
+      "status": "supported",
+      "evidence": "A three-branch practice key lets learners distinguish common pond groups by legs, movement and shell. The course explains when a regional key is needed.",
+      "in_class": "An actual field guide is used to identify real organisms to species."
+    },
+    {
+      "lb": 1,
+      "position": 5,
+      "competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen und setzen diese zur Eingangshypothese in Beziehung.",
+      "lessons": [
+        "b8-daten",
+        "b8-forschungsfrage",
+        "b8-attrappen"
+      ],
+      "status": "implemented",
+      "evidence": "Learners compare chart forms and detect a distorted axis or confounder before evaluating an observation against a hypothesis."
+    },
+    {
+      "lb": 1,
+      "position": 6,
+      "competence": "erklären die Bedeutung des naturwissenschaftlichen Erkenntnisweges zur Erweiterung des Wissens und schätzen ab, ob eine vorgegebene Fragestellung mithilfe biologischer Methoden zu beantworten ist.",
+      "lessons": [
+        "b8-forschungsfrage",
+        "b8-modelle-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "Learners distinguish testable questions from value judgments and consider repetition, alternative evidence and a model’s fit to a question."
+    },
+    {
+      "lb": 1,
+      "position": 7,
+      "competence": "beschreiben Wechselwirkungen und Prozesse (z. B. im menschlichen Organismus, zur Suchtentstehung, zum Einfluss des Menschen auf Ökosysteme)mithilfe von Modellen und schätzen die Grenzen von Modellen ab.",
+      "lessons": [
+        "b8-modelle-quellen",
+        "b8-reizreaktion",
+        "b8-blutzucker",
+        "b8-suchtkreislauf",
+        "b8-renaturierung"
+      ],
+      "status": "implemented",
+      "evidence": "The eye comparison and process models identify what each diagram represents and what it omits."
+    },
+    {
+      "lb": 1,
+      "position": 8,
+      "competence": "beantworten biologische Fragestellungen, indem sie vorgegebene, auf einfachen Texten und wenigen Darstellungsformen beruhende, auch digitale, Quellen auswerten. Dabei berücksichtigen sie u. a. die Intention der jeweiligen Quelle.",
+      "lessons": [
+        "b8-modelle-quellen",
+        "b8-daten"
+      ],
+      "status": "implemented",
+      "evidence": "A fictional advert’s chart is evaluated against its text, author, purpose and missing comparison; the diagram task checks visualisation effects."
+    },
+    {
+      "lb": 1,
+      "position": 9,
+      "competence": "wägen Folgen menschlichen Handelns auf die lokale und globale nachhaltige Entwicklung ab und erörtern Handlungsoptionen, indem sie vorgegebene Pro- und Kontra-Argumente (z. B. zum Einkaufsverhalten oder zur Transportmittelnutzung) auswerten, um bewusste, wertorientierte Entscheidungen treffen zu können.",
+      "lessons": [
+        "b8-abwaegen",
+        "b8-renaturierung",
+        "b8-stoffstroeme"
+      ],
+      "status": "implemented",
+      "evidence": "The transport transfer compares effects and missing data; the river and smartphone cases contrast ecological, social and economic effects at different scales."
+    },
+    {
+      "lb": 1,
+      "position": 10,
+      "competence": "wägen Folgen von eigenen Verhaltensweisen sowie Verhaltensweisen anderer für die eigene Gesundheit und die Gesundheit anderer ab, um bewusste, wertorientierte Entscheidungen für die Gesunderhaltung (z. B. des Gehörs) treffen zu können.",
+      "lessons": [
+        "b8-abwaegen",
+        "b8-gehoer",
+        "b8-stress"
+      ],
+      "status": "implemented",
+      "evidence": "The school event and listening dose examples let learners weigh evidence and values and justify actions that also consider other people."
+    },
+    {
+      "lb": 2,
+      "position": 1,
+      "competence": "beschreiben den Aufbau einer Nervenzelle und die Kommunikation zwischen den verschiedenen Elementen einer Reiz-Reaktions-Kette, um das komplexe Zusammenwirken von Sinnesorganen, Nervensystem und Erfolgsorganen bei der Reaktion des Organismus auf Reize zu erklären.",
+      "lessons": [
+        "b8-reizreaktion"
+      ],
+      "status": "implemented",
+      "evidence": "The neuron schematic identifies dendrites, cell body, axon and terminals. The signal and synapse exercises distinguish afferent and efferent paths and electrical from chemical communication."
+    },
+    {
+      "lb": 2,
+      "position": 2,
+      "competence": "erklären die Wahrnehmung von Licht als Zusammenwirken von lichtbrechendem Apparat des Auges, den Sehsinneszellen der Netzhaut sowie dem Gehirn und leiten Ursachen von Sehfehlern sowie Möglichkeiten für deren Korrektur ab.",
+      "lessons": [
+        "b8-auge",
+        "b8-wahrnehmung"
+      ],
+      "status": "implemented",
+      "evidence": "The eye lab tests accommodation and corrective lenses. The visual perception lesson contrasts rods and cones and isolates the context in an optical illusion."
+    },
+    {
+      "lb": 2,
+      "position": 3,
+      "competence": "leiten aus den Kenntnissen zum Hörvorgang Maßnahmen zur Vermeidung von Hörschäden ab.",
+      "lessons": [
+        "b8-gehoer",
+        "b8-abwaegen"
+      ],
+      "status": "implemented",
+      "evidence": "The ear schematic and ordering exercise trace sound. The exposure comparison and school event case connect volume, duration, distance and protection."
+    },
+    {
+      "lb": 2,
+      "position": 4,
+      "competence": "beschreiben mithilfe von Modellvorstellungen den Wirkungsmechanismus von Hormonen und deren Bedeutung für die Informationsübertragung im menschlichen Körper.",
+      "lessons": [
+        "b8-hormone"
+      ],
+      "status": "implemented",
+      "evidence": "The receptor model shows a hormone circulating past multiple cells and highlights compatible target cells."
+    },
+    {
+      "lb": 2,
+      "position": 5,
+      "competence": "erläutern die Regulation des Blutzuckerspiegels durch Hormone und stellen einen Zusammenhang zwischen Lebensgewohnheiten sowie Veranlagung und dem Auftreten von Diabetes her, indem sie erklären, welche Faktoren die Regulation des Blutzuckerspiegels beeinflussen.",
+      "lessons": [
+        "b8-blutzucker"
+      ],
+      "status": "implemented",
+      "evidence": "The relative glucose plot compares a meal, fasting and reduced insulin action. The lesson distinguishes both regulatory hormones and includes multifactorial causes and predisposition."
+    },
+    {
+      "lb": 2,
+      "position": 6,
+      "competence": "erklären das Auftreten körperlicher Symptome bei der Stressreaktion durch das Zusammenspiel von Nervensystem und hormonellen Faktoren und nutzen ihre Kenntnisse für die individuelle Stressbewältigung.",
+      "lessons": [
+        "b8-stress"
+      ],
+      "status": "implemented",
+      "evidence": "The model compares short and sustained activation. The text distinguishes sympathetic nerves, adrenaline, cortisol and recovery, and the transfer proposes specific support."
+    },
+    {
+      "lb": 2,
+      "position": 7,
+      "competence": "vergleichen die Informationsübertragung im Nervensystem mit der Informationsübertragung durch Hormone.",
+      "lessons": [
+        "b8-hormone",
+        "b8-reizreaktion"
+      ],
+      "status": "implemented",
+      "evidence": "The sorting and transfer tasks compare signal route, target selectivity and typical timing across nerves and hormones."
+    },
+    {
+      "lb": 3,
+      "position": 1,
+      "competence": "verständigen sich in medizinischen und gesellschaftlichen Kontexten sowie in Partnerschaften in geeigneter Sprache und respektvoll über Sexualität und begegnen medial vermittelter sexueller Belästigung und Gewalt sowie der unterschwelligen Bedrohung durch sexualisierten, abwertenden Sprachgebrauch angemessen.",
+      "lessons": [
+        "b8-selbstbestimmung",
+        "b8-sti"
+      ],
+      "status": "supported",
+      "evidence": "Fictional messages help learners phrase a respectful response and choose supportive actions. The STI transfer applies respectful scientific language to misinformation.",
+      "in_class": "Live classroom discussion and supported role-play rehearse communication with other people."
+    },
+    {
+      "lb": 3,
+      "position": 2,
+      "competence": "bewerten unterschiedliche Verhaltensweisen im Hinblick auf die sexuelle Selbstbestimmung, die Achtung von persönlicher Würde und freier Selbstentfaltung und stellen Rollen- und Körperbilder und die Sexualisierung von Alltagsthemen in den Medien infrage.",
+      "lessons": [
+        "b8-selbstbestimmung",
+        "b8-pubertaet"
+      ],
+      "status": "implemented",
+      "evidence": "The media examples identify body and role ideals and evaluate fictional choices about consent, dignity and autonomy."
+    },
+    {
+      "lb": 3,
+      "position": 3,
+      "competence": "charakterisieren psychische und physische Veränderungen während der Pubertät als Teil eines biologischen Entwicklungsprozesses, um diese Veränderungen dadurch bei sich und bei anderen besser annehmen und verstehen zu können. Dabei erkennen sie den Einfluss der Medien auf eigene Vorstellungen von Sexualität und Schönheit.",
+      "lessons": [
+        "b8-pubertaet"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson compares physical development, feelings and social factors, and critiques a fictional edited image and developmental stereotype."
+    },
+    {
+      "lb": 3,
+      "position": 4,
+      "competence": "beschreiben den Menstruationszyklus und erklären dessen Steuerung durch das Zusammenspiel verschiedener Hormone.",
+      "lessons": [
+        "b8-zyklus"
+      ],
+      "status": "implemented",
+      "evidence": "The phase model links FSH, oestrogens, LH and progesterone to ovarian and uterine events, then tests the limits of calendar predictions."
+    },
+    {
+      "lb": 3,
+      "position": 5,
+      "competence": "bewerten verschiedene Verhaltensweisen im Vorfeld und während der Schwangerschaft im Hinblick auf mögliche gesundheitliche Folgen für das Kind.",
+      "lessons": [
+        "b8-schwangerschaft"
+      ],
+      "status": "implemented",
+      "evidence": "The diagram tracks oxygen, carbon dioxide and alcohol across the placenta. The transfer uses this exchange to explain a preventive choice."
+    },
+    {
+      "lb": 3,
+      "position": 6,
+      "competence": "erklären die Wirkungsweise verschiedener Methoden der Empfängnisregulation, um deren Vor- und Nachteile abzuwägen und so Familienplanung aktiv und verantwortlich gestalten zu können.",
+      "lessons": [
+        "b8-verhuetung",
+        "b8-selbstbestimmung"
+      ],
+      "status": "implemented",
+      "evidence": "The interactive comparison and two written cases weigh mechanisms, application, health and STI protection; the discussion situates counselling, consent and family planning."
+    },
+    {
+      "lb": 3,
+      "position": 7,
+      "competence": "nutzen Wissen zu sexuell übertragbaren Erkrankungen und deren Übertragungswegen, um sich und andere vor einer Infektion zu schützen.",
+      "lessons": [
+        "b8-sti"
+      ],
+      "status": "implemented",
+      "evidence": "The comparison and transfer link HIV and other examples to transmission routes and appropriate barriers, vaccination, testing and advice."
+    },
+    {
+      "lb": 4,
+      "position": 1,
+      "competence": "beobachten und vergleichen einfache Verhaltensweisen auch mithilfe von Attrappenversuchen, um sie als Ergebnis des Zusammenwirkens von inneren Faktoren und reaktionsauslösenden Reizen zu beschreiben.",
+      "lessons": [
+        "b8-attrappen"
+      ],
+      "status": "supported",
+      "evidence": "The fixed-shape stickleback model varies colour and readiness independently. Learners specify comparable observations and a conclusion.",
+      "in_class": "Any real animal observation or decoy study is selected and supervised by the teacher."
+    },
+    {
+      "lb": 4,
+      "position": 2,
+      "competence": "beurteilen auf der Grundlage von Daten aus Verhaltensbeobachtungen, ob eine Verhaltensweise v. a. auf genetisch bedingten oder erworbenen Anteilen beruht.",
+      "lessons": [
+        "b8-praegung",
+        "b8-attrappen"
+      ],
+      "status": "implemented",
+      "evidence": "Learners compare first responses and differences after experience and evaluate how much the supplied cases support heredity, learning or neither conclusion."
+    },
+    {
+      "lb": 4,
+      "position": 3,
+      "competence": "planen Experimente zur Konditionierung, um die Beeinflussbarkeit von Verhaltensweisen durch Umwelteinflüsse zu ermitteln, und grenzen ggf. die Lernfähigkeit des Menschen von der anderer Lebewesen ab.",
+      "lessons": [
+        "b8-konditionierung"
+      ],
+      "status": "implemented",
+      "evidence": "The contrast model distinguishes classical and operant mechanisms from a control; the written transfer plans a comparison with equal rewards and counted behaviour."
+    },
+    {
+      "lb": 5,
+      "position": 1,
+      "competence": "erläutern die Grenze zwischen Genuss und Sucht, um sich eigener Suchtrisiken bewusst zu werden.",
+      "lessons": [
+        "b8-genuss-abhaengigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Two fictional cases compare enjoyment, habit, risky use and multiple warning signs, rather than inferring dependence from play time."
+    },
+    {
+      "lb": 5,
+      "position": 2,
+      "competence": "erklären mithilfe von Modellen die Entstehung von Suchtverhalten, beschreiben Folgen für Betroffene und sind dadurch für die Gefahren einer Sucht sensibilisiert.",
+      "lessons": [
+        "b8-suchtkreislauf",
+        "b8-genuss-abhaengigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "A loop highlights trigger, craving, relief and later consequences, and learners sort effects and propose support at two points."
+    },
+    {
+      "lb": 5,
+      "position": 3,
+      "competence": "erklären die Bedeutung von Lebenskompetenzen für eine starke Persönlichkeit, die die Anforderungen des Alltags bewältigen kann und ihre Zufriedenheit nicht von bestimmten Verhaltensweisen oder Substanzen abhängig macht, um Strategien für die eigene Persönlichkeitsentwicklung ableiten zu können.",
+      "lessons": [
+        "b8-lebenskompetenzen",
+        "b8-stress"
+      ],
+      "status": "implemented",
+      "evidence": "Fictional stress and peer pressure cases practise naming a boundary, breaking a problem into steps, taking recovery time and finding support."
+    },
+    {
+      "lb": 6,
+      "position": 1,
+      "competence": "charakterisieren die Veränderung eines ortsnahen Ökosystems im Lauf der Zeit, um die Entwicklung dieses Ökosystems unter dem Einfluss des Menschen von einer natürlichen Entwicklung zu unterscheiden.",
+      "lessons": [
+        "b8-sukzession",
+        "b8-bestimmen"
+      ],
+      "status": "supported",
+      "evidence": "The succession model shows pioneers, later vegetation and disruption. A local meadow photo exercise asks for evidence of both management and natural change.",
+      "in_class": "The class studies an actual nearby ecosystem through visits, observations and site records."
+    },
+    {
+      "lb": 6,
+      "position": 2,
+      "competence": "beschreiben Eingriffe des Menschen in die Natur, erörtern Handlungsoptionen unter dem Aspekt einer nachhaltigen Entwicklung und treffen so begründete Entscheidungen für oder gegen diese Eingriffe.",
+      "lessons": [
+        "b8-renaturierung",
+        "b8-abwaegen"
+      ],
+      "status": "implemented",
+      "evidence": "The floodplain comparison contrasts water level and river design, and the decision case weighs habitat, homes, farm land and costs."
+    },
+    {
+      "lb": 6,
+      "position": 3,
+      "competence": "bewerten die Beeinflussung globaler Stoffströme unter dem Aspekt der nachhaltigen Entwicklung und beschreiben politische und persönliche Möglichkeiten, Einfluss auf diese Systeme zu nehmen.",
+      "lessons": [
+        "b8-stoffstroeme",
+        "b8-abwaegen"
+      ],
+      "status": "implemented",
+      "evidence": "The smartphone material-flow model identifies personal and policy levers. The tasks evaluate the footprint model and social, ecological and economic effects."
+    }
+  ]
+}
