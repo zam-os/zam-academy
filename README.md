@@ -127,6 +127,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Natur und Technik 5 Mittelschule (LehrplanPLUS Bayern) | [`nt-mittelschule-5/`](nt-mittelschule-5/) | Built by Pages on merge | `zam-academy:nt-mittelschule-5` |
 | Natur und Technik 6 Mittelschule (LehrplanPLUS Bayern) | [`nt-mittelschule-6/`](nt-mittelschule-6/) | https://academy.zam-os.org/nt-mittelschule-6/ | `zam-academy:nt-mittelschule-6` |
 | Grade 7 Natur und Technik, Bavarian Mittelschule (R7 and M7) | [nt-mittelschule-7/](nt-mittelschule-7/) | https://academy.zam-os.org/nt-mittelschule-7/ | `zam-academy:nt-mittelschule-7` |
+| Natur und Technik 8 Mittelschule (LehrplanPLUS Bayern, R8 und M8) | [`nt-mittelschule-8/`](nt-mittelschule-8/) | Built by Pages on merge | `zam-academy:nt-mittelschule-8` |
 | Informatik 6 Gymnasium (LehrplanPLUS Bayern, Natur und Technik 6 Schwerpunkt Informatik) | [`informatik-gymnasium-6/`](informatik-gymnasium-6/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-6` |
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
@@ -238,6 +239,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 5 Mittelschule: cd nt-mittelschule-5 (dev server on :5243)
 # Natur und Technik 6 Mittelschule: cd nt-mittelschule-6 (dev server on :5250)
 # Grade 7 Natur und Technik: cd nt-mittelschule-7 (dev server on :5264)
+# Natur und Technik 8 Mittelschule: cd nt-mittelschule-8 (dev server on :5312)
 # Wirtschaft und Beruf 7 Mittelschule: cd wirtschaft-mittelschule-7 (dev server on :5278)
 # Wirtschaft und Beruf 8 Mittelschule: cd wirtschaft-mittelschule-8 (dev server on :5304)
 # Mathematik 7 Gymnasium: cd mathematik-gymnasium-7 (dev server on :5242)
