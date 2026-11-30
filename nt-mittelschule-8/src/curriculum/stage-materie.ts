@@ -313,11 +313,34 @@ export const STAGE_MATERIE = makeStage(
 				{
 					id: "zaehlen",
 					make: (rng, level) => {
+						if (level === 2) {
+							// Transfer: from the drawing to the noble-gas rule (oxygen, chlorine, nitrogen).
+							const [strokes, dots] = rng.pick([
+								[2, 2],
+								[3, 1],
+								[1, 3],
+							]);
+							const n = strokes * 2 + dots;
+							return numberTask(level, {
+								prompt: `Ein Atom ist mit ${strokes} Strichen und ${dots} Punkten gezeichnet. Wie viele Elektronen muss es aufnehmen, damit seine Außenschale mit 8 Elektronen voll ist?`,
+								given: [`Striche: ${strokes}`, `Punkte: ${dots}`, "volle Außenschale: 8 Elektronen"],
+								hint: "",
+								answer: 8 - n,
+								unit: "",
+								digits: 0,
+								label: "Elektronen",
+								steps: [`Außenelektronen: ${strokes} · 2 + ${dots} = ${n}`, `8 − ${n}`, `<strong>${8 - n}</strong>`],
+								slips: [
+									{ value: n, hint: "Das ist die Zahl der Außenelektronen. Gefragt ist, wie viele bis 8 fehlen." },
+									{ value: 8 - strokes - dots, hint: "Ein Strich steht für zwei Elektronen." },
+								],
+							});
+						}
 						const strokes = rng.int(0, 4);
 						const dots = rng.int(strokes === 0 ? 1 : 0, Math.min(4 - strokes, 2));
 						const n = strokes * 2 + dots;
 						return numberTask(level, {
-							prompt: level === 1 ? `Um ein Elementsymbol sind ${strokes} Striche und ${dots} Punkte gezeichnet. Wie viele Außenelektronen sind das?` : `In einer Valenzstrichformel stehen ${strokes} Elektronenpaare und ${dots} einzelne Elektronen um ein Atom. Wie viele Außenelektronen hat es?`,
+							prompt: `Um ein Elementsymbol sind ${strokes} Striche und ${dots} Punkte gezeichnet. Wie viele Außenelektronen sind das?`,
 							given: [`Striche: ${strokes}`, `Punkte: ${dots}`],
 							hint: "Strich = 2 Elektronen, Punkt = 1 Elektron",
 							answer: n,

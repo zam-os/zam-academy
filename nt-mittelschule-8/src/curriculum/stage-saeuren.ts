@@ -181,7 +181,7 @@ export const STAGE_SAEUREN = makeStage(
 			section: "4.3",
 			why: "Zitronensaft, Seife und Rohrreiniger unterscheiden sich in einer Zahl: dem pH-Wert. Mit Blaukrautsaft kannst du ihn sogar in der Küche bestimmen.",
 			text: [
-				"<strong>Indikatoren</strong> sind Farbstoffe, die ihre Farbe ändern, je nachdem ob eine Lösung sauer, neutral oder basisch ist. <strong>Universalindikator</strong> wird in sauren Lösungen rot bis gelb, in neutralen grün und in basischen blau bis violett. <strong>Blaukrautsaft</strong> (Rotkohlsaft) wird sauer rot, neutral violett und basisch blau bis grün.",
+				"<strong>Indikatoren</strong> sind Farbstoffe, die ihre Farbe ändern, je nachdem ob eine Lösung sauer, neutral oder basisch ist. <strong>Universalindikator</strong> wird in sauren Lösungen rot bis gelb, in neutralen grün und in basischen blau bis violett. <strong>Blaukrautsaft</strong> (Rotkohlsaft) wird sauer rot bis rosa, neutral violett, basisch blau bis grün und stark basisch gelb.",
 				"Die <strong>pH-Skala</strong> reicht von 0 bis 14. Unter 7 ist eine Lösung <strong>sauer</strong>, genau 7 ist <strong>neutral</strong>, über 7 ist sie <strong>basisch</strong> (alkalisch). Je kleiner der pH-Wert, desto stärker sauer; je größer, desto stärker basisch.",
 				"Richtwerte: Zitronensaft etwa 2, Essig etwa 3, reines Wasser 7, Seifenlösung etwa 10, Rohrreiniger-Lösung etwa 13. Basische Lösungen nennt man auch <strong>Laugen</strong>.",
 			],

@@ -44,6 +44,9 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
 			lesson.lab.intro,
 			...lesson.lab.goals.map((g) => g.text),
 			...lesson.lab.params.map((p) => ("label" in p ? p.label : "")),
+			...lesson.lab.readouts.map((r) => r.label),
+			lesson.whyItMatters,
+			lesson.celebrationMessage,
 		].join(" ").replace(/<[^>]+>/g, " ");
 		expect(withoutThousands(shown)).not.toMatch(noAsciiNumbers);
 		expect(lesson.celebrationMessage.length).toBeGreaterThan(20);

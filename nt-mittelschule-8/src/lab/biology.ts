@@ -31,7 +31,8 @@ export function remainingShare(microbes: number, weeks: number): number {
 /** Yoghurt in the model: lactic acid bacteria work best at 42 °C and die from about 55 °C. */
 export function yoghurtRate(temperature: number): number {
 	if (temperature >= 55) return 0;
-	return Math.max(0, 1 - ((temperature - 42) / 12) ** 2);
+	// Below about 30 °C the bacteria still work, only very slowly.
+	return Math.max(0.05, 1 - ((temperature - 42) / 12) ** 2);
 }
 
 export function yoghurtPh(starter: number, temperature: number, hours: number): number {
@@ -121,9 +122,9 @@ export const SUBSTANCE_FACTS = [
 		others: "Unfälle im Straßenverkehr, Streit und Gewalt",
 	},
 	{
-		name: "Nikotin (Rauchen, Vapes)",
-		acute: "Herz schlägt schneller, Blutgefäße verengen sich; macht sehr schnell abhängig",
-		long: "Lungenkrebs, Herzinfarkt, Schlaganfall, Raucherhusten",
+		name: "Nikotin und Tabak (Rauchen, Vapes)",
+		acute: "Nikotin: Herz schlägt schneller, Blutgefäße verengen sich; macht sehr schnell abhängig",
+		long: "Der Tabakrauch verursacht Lungenkrebs, Herzinfarkt, Schlaganfall und Raucherhusten; das Nikotin hält die Abhängigkeit aufrecht",
 		others: "Passivrauchen schädigt Mitmenschen, besonders Kinder",
 	},
 ] as const;

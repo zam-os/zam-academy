@@ -146,16 +146,18 @@ export const STAGE_ENTWICKLUNG = makeStage(
 								steps: ["Rechne von der nächsten Periode zurück.", `${len} − 14`, `<strong>etwa Tag ${len - 14}</strong>`],
 							});
 						}
-						const start = rng.pick([1, 3, 5, 8]);
+						// The next period must still fall in March: start + cycle ≤ 31.
+						const cycle = rng.pick([26, 27, 28, 29, 30]);
+						const start = rng.int(1, 31 - cycle);
 						return numberTask(level, {
-							prompt: `Die letzte Periode begann am ${start}. März, der Zyklus dauert meist ${len} Tage. An welchem Märztag beginnt voraussichtlich die nächste Periode?`,
-							given: [`Beginn: ${start}. März`, `${len} Tage`],
+							prompt: `Die letzte Periode begann am ${start}. März, der Zyklus dauert meist ${cycle} Tage. An welchem Märztag beginnt voraussichtlich die nächste Periode?`,
+							given: [`Beginn: ${start}. März`, `${cycle} Tage`],
 							hint: "",
-							answer: start + len,
+							answer: start + cycle,
 							unit: "",
 							digits: 0,
 							label: "Märztag",
-							steps: ["Zähle die Zykluslänge dazu.", `${start} + ${len}`, `<strong>${start + len}. März</strong>`],
+							steps: ["Zähle die Zykluslänge dazu.", `${start} + ${cycle}`, `<strong>${start + cycle}. März</strong>`],
 						});
 					},
 				},
@@ -389,7 +391,7 @@ export const STAGE_ENTWICKLUNG = makeStage(
 			why: "Sexuell übertragbare Infektionen sind häufig und verlaufen oft ohne Beschwerden. Wer sich schützt und testen lässt, schützt auch andere.",
 			text: [
 				"<strong>Sexuell übertragbare Infektionen</strong> (STI) werden beim Sex über Schleimhäute und Körperflüssigkeiten übertragen. Erreger sind Viren (HIV, HPV, Hepatitis B) und Bakterien (Chlamydien, Syphilis). Viele verlaufen anfangs ohne Beschwerden; man kann andere anstecken, ohne es zu wissen.",
-				"<strong>Schutz</strong>: Kondome verringern das Risiko deutlich. Gegen <strong>HPV</strong> (kann Genitalwarzen und Krebs verursachen) und <strong>Hepatitis B</strong> gibt es Impfungen, die schon im Jugendalter empfohlen werden. Bei Beschwerden oder nach einem Risiko hilft ein <strong>Test</strong>; dann sollte man auch Partnerinnen und Partner informieren.",
+				"<strong>Schutz</strong>: Kondome verringern das Risiko deutlich. Gegen <strong>HPV</strong> (kann Genitalwarzen und Krebs verursachen) und <strong>Hepatitis B</strong> gibt es Impfungen, die schon im Kindes- und Jugendalter empfohlen werden. Bei Beschwerden oder nach einem Risiko hilft ein <strong>Test</strong>; dann sollte man auch Partnerinnen und Partner informieren.",
 				"<strong>Behandlung</strong>: Bakterielle STI wie Chlamydien und Syphilis lassen sich mit Antibiotika heilen; unbehandelt können Chlamydien unfruchtbar machen. HIV ist nicht heilbar, aber gut behandelbar. Vertrauliche Informationen gibt es bei Gesundheitsämtern, Ärztinnen und auf <a href=\"https://www.liebesleben.de/\" target=\"_blank\" rel=\"noopener\">liebesleben.de</a>.",
 			],
 			example: "Bei einer Routineuntersuchung erfährt eine junge Frau, dass sie Chlamydien hat, obwohl sie keine Beschwerden hatte. Sie nimmt ein Antibiotikum und informiert ihren Partner, damit auch er sich behandeln lässt. Künftig verwenden beide Kondome.",

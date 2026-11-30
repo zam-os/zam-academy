@@ -107,8 +107,7 @@ export function octetStep(z: number): number {
 
 export function chargeText(charge: number): string {
 	if (charge === 0) return "neutral";
-	const n = Math.abs(charge);
-	return (n === 1 ? "" : String(n)) + (charge > 0 ? "+" : "−");
+	return Math.abs(charge) + (charge > 0 ? "+" : "−");
 }
 
 /** Charge after `change` electrons (negative: given away). */
@@ -194,7 +193,7 @@ export const SOLUTIONS = [
 ] as const;
 
 export function phWord(ph: number): string {
-	if (ph < 7) return ph <= 3 ? "stark sauer" : "sauer";
+	if (ph < 7) return ph < 3 ? "stark sauer" : "sauer";
 	if (ph === 7) return "neutral";
 	return ph >= 11 ? "stark basisch" : "basisch";
 }

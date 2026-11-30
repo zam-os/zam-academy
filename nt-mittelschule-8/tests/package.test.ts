@@ -398,6 +398,19 @@ describe("biology models", () => {
 	});
 });
 
+describe("plausible tasks", () => {
+	it("keeps the next period inside March and names every red-cabbage colour the lab can show", () => {
+		const generator = ALL_LESSONS.find((lesson) => lesson.id === "zyklus")!.exercises.find((e) => e.id === "eisprung")!;
+		for (let seed = 1; seed <= 200; seed++) {
+			const field = generator.make(createRng(seed), 2).fields[0];
+			if (field.kind === "number") expect(field.answer).toBeLessThanOrEqual(31);
+		}
+		const text = ALL_LESSONS.find((lesson) => lesson.id === "ph-wert")!.explanationHtml;
+		const cabbage = text.slice(text.indexOf("Blaukrautsaft"));
+		for (let ph = 0; ph <= 14; ph++) expect(cabbage).toContain(indicatorColour(1, ph).name);
+	});
+});
+
 describe("feedback", () => {
 	it("gives a targeted hint for typical slips", () => {
 		const lesson = ALL_LESSONS.find((entry) => entry.id === "transformator")!;

@@ -4,7 +4,7 @@ import { STAGE_MAGNETISMUS } from "./stage-2-magnetismus";
 import { STAGE_INDUKTION } from "./stage-3-induktion";
 import { STAGE_ENERGIE } from "./stage-4-energie";
 import { STAGE_KRAFTWERKE } from "./stage-5-kraftwerke";
-import { STAGE_SCHALL } from "./stage-6-schall";
+import { STAGE_SCHALL } from "./stage-11-schall";
 import { STAGE_REAKTIONSENERGIE } from "./stage-reaktionsenergie";
 import { STAGE_MIKROORGANISMEN } from "./stage-mikroorganismen";
 import { STAGE_INFEKTIONEN } from "./stage-infektionen";

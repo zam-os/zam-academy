@@ -108,7 +108,7 @@ export const STAGE_INFEKTIONEN = makeStage(
 			text: [
 				"Infektionskrankheiten werden durch <strong>Erreger</strong> ausgelöst: <strong>Bakterien</strong> (z. B. Borreliose), <strong>Viren</strong> (z. B. FSME, Grippe) oder <strong>Pilze</strong> (z. B. Fußpilz). Sie gelangen über <strong>Übertragungswege</strong> in den Körper: Tröpfchen beim Husten, Kontakt, Stiche von Zecken oder Blut.",
 				"Jede Infektionskrankheit verläuft in <strong>Phasen</strong>: Bei der <strong>Infektion</strong> dringen Erreger ein. In der <strong>Inkubationszeit</strong> vermehren sie sich, man merkt noch nichts. Dann folgt die <strong>Krankheit</strong> mit Beschwerden, schließlich die <strong>Gesundung</strong>.",
-				"In Bayern übertragen Zecken zwei Krankheiten: <strong>FSME</strong> (Virus; gegen sie gibt es eine Impfung) und <strong>Borreliose</strong> (Bakterium; typisch ist eine ringförmige Rötung, die Wanderröte; Behandlung mit Antibiotikum). <strong>Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.</strong>",
+				"In Bayern übertragen Zecken vor allem zwei Krankheiten: <strong>FSME</strong> (Virus; gegen sie gibt es eine Impfung) und <strong>Borreliose</strong> (Bakterium; typisch ist eine ringförmige Rötung, die Wanderröte; Behandlung mit Antibiotikum). <strong>Antibiotika wirken nur gegen Bakterien, nicht gegen Viren.</strong>",
 			],
 			example: "Nach einer Wanderung entdeckt Tom eine Zecke. Er entfernt sie mit einer Pinzette. Zwei Wochen später bildet sich um die Stelle ein roter Ring, der größer wird. Die Ärztin erkennt eine Borreliose und verschreibt ein Antibiotikum.",
 			rule: "Erreger sind Bakterien, Viren oder Pilze. Verlauf: Infektion, Inkubation, Krankheit, Gesundung. Antibiotika helfen nur gegen Bakterien.",

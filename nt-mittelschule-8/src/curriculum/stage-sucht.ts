@@ -23,12 +23,12 @@ const stagesLab: LabDefinition = {
 
 const substancesLab: LabDefinition = {
 	kind: "substances",
-	title: "Alkohol und Nikotin",
+	title: "Alkohol, Nikotin und Tabak",
 	intro: "Wähle ein Suchtmittel und eine Sicht: Was passiert sofort, was auf lange Sicht, und wen gefährdet es außer dir?",
 	params: [select("s", "Suchtmittel", SUBSTANCE_FACTS.map((f) => f.name)), select("view", "Sicht", SUBSTANCE_VIEWS)],
 	readouts: [
 		{ key: "fact", label: "Fakten", emphasis: true, compute: (v) => [SUBSTANCE_FACTS[v.s].acute, SUBSTANCE_FACTS[v.s].long, SUBSTANCE_FACTS[v.s].others][v.view] },
-		{ key: "law", label: "Jugendschutz", compute: (v) => (v.s === 0 ? "Das Jugendschutzgesetz begrenzt Alkohol für Jugendliche; Schnaps erst ab 18." : "Tabak, E-Zigaretten und Vapes werden nicht an unter 18-Jährige verkauft.") },
+		{ key: "law", label: "Jugendschutz", compute: (v) => (v.s === 0 ? "Bier, Wein und Sekt erst ab 16, Schnaps und andere Spirituosen erst ab 18 (Jugendschutzgesetz)." : "Tabak, E-Zigaretten und Vapes werden nicht an unter 18-Jährige verkauft.") },
 	],
 	goals: [
 		goal("others", "Finde eine Gefahr von Alkohol für andere Menschen.", (v) => v.s === 0 && v.view === 2),
@@ -109,7 +109,7 @@ export const STAGE_SUCHT = makeStage(
 				], [
 					{ q: "Lea denkt ständig an ihr Handy und wird nervös ohne es. Welche Form von Abhängigkeit zeigt sich?", right: "Psychische Abhängigkeit, stoffungebunden", wrong: ["Körperliche Abhängigkeit, stoffgebunden", "Keine, das ist immer normal"], why: "Starkes Verlangen nach einem Verhalten." },
 					{ q: "Warum ist Sucht nie nur das Problem der betroffenen Person?", right: "Sie hat soziale Folgen für Familie, Freunde und Schule.", wrong: ["Weil Sucht ansteckend ist.", "Weil andere immer schuld sind."], why: "Beziehungen und Verpflichtungen leiden." },
-					{ q: "Warum reicht es nicht, einem Süchtigen zu sagen: „Hör einfach auf“?", right: "Abhängigkeit bedeutet gerade, dass man die Kontrolle verloren hat.", wrong: ["Weil Süchtige nicht zuhören wollen.", "Weil Aufhören verboten ist."], why: "Oft braucht es fachliche Hilfe." },
+					{ q: "Warum reicht es nicht, einem Menschen mit einer Sucht zu sagen: „Hör einfach auf“?", right: "Abhängigkeit bedeutet gerade, dass man die Kontrolle verloren hat.", wrong: ["Weil Menschen mit einer Sucht nicht zuhören wollen.", "Weil Aufhören verboten ist."], why: "Oft braucht es fachliche Hilfe." },
 				]),
 				choicePool("praevention", "Nein sagen, reden, Halt im Leben", [
 					{ q: "Was schützt vor Sucht?", right: "Hobbys, gute Freundschaften und Selbstvertrauen", wrong: ["Gruppendruck nachgeben", "Probleme verdrängen"], why: "Schutzfaktoren stärken." },

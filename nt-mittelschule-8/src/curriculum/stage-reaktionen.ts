@@ -118,7 +118,7 @@ export const STAGE_REAKTIONEN = makeStage(
 				], [
 					{ q: "Ein Apfel wird an der Schnittfläche braun. Was passiert?", right: "Stoffe im Apfel reagieren mit Sauerstoff aus der Luft.", wrong: ["Der Apfel trocknet nur aus.", "Der Apfel schmilzt."], why: "Ein neuer, brauner Stoff entsteht." },
 					{ q: "Welcher Haushaltsvorgang ist nur physikalisch?", right: "Kaffee in heißem Wasser lösen", wrong: ["Ein Ei braten", "Brot toasten"], why: "Beim Lösen entsteht kein neuer Stoff." },
-					{ q: "Warum ist Kochen eines Eis eine chemische Reaktion?", right: "Das Eiweiß verändert sich dauerhaft und wird fest.", wrong: ["Weil das Wasser kocht.", "Weil das Ei schwerer wird."], why: "Beim Abkühlen wird es nicht wieder flüssig." },
+					{ q: "Warum ist es eine chemische Reaktion, wenn man ein Ei kocht?", right: "Das Eiweiß verändert sich dauerhaft und wird fest.", wrong: ["Weil das Wasser kocht.", "Weil das Ei schwerer wird."], why: "Beim Abkühlen wird es nicht wieder flüssig." },
 				]),
 			],
 			done: "Du erkennst chemische Reaktionen an Phänomenen und an der Stoffumwandlung.",

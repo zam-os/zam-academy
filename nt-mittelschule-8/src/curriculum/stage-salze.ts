@@ -353,7 +353,7 @@ export const STAGE_SALZE = makeStage(
 			text: [
 				"<strong>Kochsalz</strong> (Natriumchlorid) ist kristallin (würfelförmige Kristalle), hart und <strong>spröde</strong>: Es zerspringt beim Draufschlagen, statt sich zu verbiegen. Es ist gut <strong>wasserlöslich</strong> und schmilzt erst bei 801 °C. Seine Lösung leitet den elektrischen Strom, weil sie bewegliche Ionen enthält.",
 				"<strong>Verwendungen</strong>: Speisesalz würzt und konserviert. <strong>Streusalz</strong> senkt den Gefrierpunkt von Wasser, sodass Eis auf Straßen taut. Metallsalze färben <strong>Silvesterraketen</strong>, Düngesalze versorgen Pflanzen mit Mineralstoffen.",
-				"<strong>Umwelt und Gesundheit</strong>: Streusalz schädigt Straßenbäume und lässt Fahrzeuge und Brücken rosten; umweltfreundlicher ist Splitt. Feuerwerk hinterlässt Feinstaub und Metallsalze, überschüssiger Dünger gelangt in Gewässer. Der Körper braucht Salz, doch zu viel davon kann auf Dauer den Blutdruck erhöhen; für Erwachsene wird höchstens etwa 6 g Salz am Tag empfohlen.",
+				"<strong>Umwelt und Gesundheit</strong>: Streusalz schädigt Straßenbäume und lässt Fahrzeuge und Brücken rosten; umweltfreundlicher ist Splitt. Feuerwerk hinterlässt Feinstaub und Metallsalze, überschüssiger Dünger gelangt in Gewässer. Der Körper braucht Salz, doch zu viel davon kann auf Dauer den Blutdruck erhöhen; die Deutsche Gesellschaft für Ernährung nennt für Erwachsene einen <a href=\"https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/\" target=\"_blank\" rel=\"noopener\">Orientierungswert von bis zu 6 g Speisesalz am Tag</a>, etwa einen Teelöffel.",
 			],
 			example: "Auf einer vereisten Straße wird Streusalz gestreut. Salzwasser gefriert erst unterhalb von 0 °C, das Eis taut. Das Salzwasser fließt aber an den Straßenrand und schädigt dort die Wurzeln der Bäume. Viele Gemeinden streuen deshalb auf Gehwegen Splitt statt Salz.",
 			rule: "Kochsalz ist kristallin, spröde und wasserlöslich. Salze werden vielseitig genutzt, belasten in großen Mengen aber Umwelt und Gesundheit.",
@@ -377,7 +377,8 @@ export const STAGE_SALZE = makeStage(
 					id: "salzmenge",
 					make: (rng, level) => {
 						if (level === 1) {
-							const per = rng.pick([1.2, 1.5, 2, 2.5]);
+							// Rounded DGE table value: one slice of Graubrot (45 g) contains about 0,6 g salt.
+							const per = rng.pick([0.5, 0.6, 0.7]);
 							const n = rng.pick([2, 3, 4]);
 							return numberTask(level, {
 								prompt: `Eine Scheibe Brot enthält etwa ${fmt(per, 1)} g Salz. Wie viel Salz nimmst du mit ${n} Scheiben auf?`,
@@ -391,7 +392,7 @@ export const STAGE_SALZE = makeStage(
 						}
 						const eaten = rng.pick([3.5, 4.2, 4.8, 5.1]);
 						return numberTask(level, {
-							prompt: `Empfohlen sind für Erwachsene höchstens etwa 6 g Salz am Tag. Bis zum Abend hat jemand schon ${fmt(eaten, 1)} g gegessen. Wie viel Salz bleibt bis zur Grenze?`,
+							prompt: `Für Erwachsene gilt ein Orientierungswert von bis zu 6 g Salz am Tag. Bis zum Abend hat jemand schon ${fmt(eaten, 1)} g gegessen. Wie viel Salz bleibt bis zur Grenze?`,
 							given: ["Grenze: 6 g", `gegessen: ${fmt(eaten, 1)} g`],
 							hint: "",
 							answer: 6 - eaten,
