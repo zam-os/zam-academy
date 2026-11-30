@@ -1,0 +1,108 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B8 LB 1",
+      "title": "Erkenntnisse gewinnen, kommunizieren und bewerten",
+      "shortTitle": "Forschen und beurteilen",
+      "icon": "⌕"
+    },
+    {
+      "lb": 2,
+      "code": "B8 LB 2",
+      "title": "Informationsaufnahme, ‑verarbeitung und Reaktion beim Menschen",
+      "shortTitle": "Sinne, Nerven und Hormone",
+      "icon": "◉"
+    },
+    {
+      "lb": 3,
+      "code": "B8 LB 3",
+      "title": "Fortpflanzung und Individualentwicklung des Menschen",
+      "shortTitle": "Körper und Entwicklung",
+      "icon": "◇"
+    },
+    {
+      "lb": 4,
+      "code": "B8 LB 4",
+      "title": "Verhalten – genetisch bedingt und erlernt",
+      "shortTitle": "Verhalten und Lernen",
+      "icon": "↝"
+    },
+    {
+      "lb": 5,
+      "code": "B8 LB 5",
+      "title": "Suchtgefahren und Gesundheit",
+      "shortTitle": "Sucht und Gesundheit",
+      "icon": "✦"
+    },
+    {
+      "lb": 6,
+      "code": "B8 LB 6",
+      "title": "Ökosysteme unter dem Einfluss des Menschen",
+      "shortTitle": "Ökosysteme im Wandel",
+      "icon": "❋"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB · LehrplanPLUS Biologie 8",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie"
+    },
+    {
+      "id": "nt6",
+      "label": "ISB · Natur und Technik 6",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/nt_gym"
+    },
+    {
+      "id": "nt7",
+      "label": "ISB · Natur und Technik 7",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/7/nt_gym"
+    },
+    {
+      "id": "hoeren",
+      "label": "WHO · Sicher hören (Englisch)",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening/"
+    },
+    {
+      "id": "diabetes",
+      "label": "diabinfo · Diabetes Typ 1 und Typ 2",
+      "url": "https://www.diabinfo.de/fachkreise/apothekerinnen-und-apotheker-sowie-ptas/grundlagen/krankheitsbild-diabetes-mellitus.html"
+    },
+    {
+      "id": "schwangerschaft",
+      "label": "BIÖG · Schwangerschaft",
+      "url": "https://www.familienplanung.de/schwangerschaft/"
+    },
+    {
+      "id": "verhuetung",
+      "label": "BIÖG · Verhütung",
+      "url": "https://www.familienplanung.de/verhuetung/"
+    },
+    {
+      "id": "sti",
+      "label": "LIEBESLEBEN · STI und Übertragungswege",
+      "url": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/sti-uebertragungswege/"
+    },
+    {
+      "id": "hilfe",
+      "label": "Hilfe-Portal Sexueller Missbrauch",
+      "url": "https://www.hilfe-portal-missbrauch.de/startseite"
+    },
+    {
+      "id": "sucht",
+      "label": "BIÖG · Null Alkohol – Voll Power",
+      "url": "https://www.kenn-dein-limit.de/alkoholverzicht/null-alkohol/"
+    },
+    {
+      "id": "auen",
+      "label": "Umweltbundesamt · Nutzen renaturierter Flüsse",
+      "url": "https://www.umweltbundesamt.de/leistungen-nutzen-renaturierter-fluesse"
+    },
+    {
+      "id": "zyklus",
+      "label": "BIÖG · Hormone und Fruchtbarkeit",
+      "url": "https://www.familienplanung.de/kinderwunsch/schwanger-werden/fruchtbarkeit-untersuchungen-bei-der-frau/"
+    }
+  ]
+}
