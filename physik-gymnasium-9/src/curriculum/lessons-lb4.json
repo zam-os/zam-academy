@@ -1,0 +1,294 @@
+[
+  {
+    "id": "ozeane",
+    "lb": 4,
+    "section": "4.1",
+    "title": "Ozeane: Energiespeicher und Meeresspiegel",
+    "period": "Ph9 4.1 · Klima",
+    "intro": "Warum erwärmt sich die Luft langsamer, als es die Treibhausgase allein erwarten ließen?",
+    "tracks": ["NTG"],
+    "paragraphs": [
+      "Die Ozeane bedecken den größten Teil der Erdoberfläche und enthalten eine riesige Wassermasse. Weil Wasser eine große spezifische Wärmekapazität hat, kann es viel Energie aufnehmen und erwärmt sich dabei nur wenig. Der weitaus größte Teil der zusätzlichen Energie, die die Erde durch den verstärkten Treibhauseffekt aufnimmt, fließt in die Ozeane. Das dämpft die Erwärmung der Luft; die Energie ist aber nicht verschwunden, sondern im Wasser gespeichert.",
+      "Wasser dehnt sich bei Erwärmung aus. Erwärmt sich eine hohe Wassersäule auch nur um Bruchteile eines Kelvins, steigt ihre Oberfläche messbar. Diese thermische Ausdehnung ist eine der Ursachen für den Anstieg des Meeresspiegels; die andere große Ursache ist Schmelzwasser von Gletschern und Eisschilden an Land. Schmelzendes Meereis hebt den Meeresspiegel dagegen kaum, weil schwimmendes Eis bereits so viel Wasser verdrängt, wie es beim Schmelzen ergibt.",
+      "Mit einfachen Modellrechnungen lassen sich Größenordnungen abschätzen. Für 1 m² Meeresoberfläche betrachtet man eine Wassersäule bestimmter Tiefe und rechnet mit ΔE = c · m · ΔT. Für die Ausdehnung rechnet man mit einem Modellwert von 0,0002 pro Kelvin; er hängt in Wirklichkeit von Temperatur und Salzgehalt ab. Solche Abschätzungen ersetzen keine Messungen, zeigen aber, welche Effekte groß und welche klein sind.",
+      "Beispiel: Unter 1 m² Meeresoberfläche liegt bis 100 m Tiefe eine Wassersäule von 100 m³, also etwa 100 000 kg. Sie um 0,1 K zu erwärmen, braucht 4,19 kJ/(kg · K) · 100 000 kg · 0,1 K ≈ 42 MJ. Die ganze Luftsäule über demselben Quadratmeter hat nur etwa 10 000 kg und braucht pro Kelvin rund 10 MJ. Erwärmt sich eine 1000 m tiefe Wassersäule um 0,5 K, steigt ihre Oberfläche um 1000 m · 0,0002 · 0,5 = 0,1 m = 10 cm."
+    ],
+    "formulas": [
+      "Energie einer Wassersäule: ΔE = c · m · ΔT mit m = 1000 kg pro m³",
+      "Wasser: etwa 4,19 MJ pro m³ und Kelvin",
+      "Thermische Ausdehnung (Modell): Δh = h · 0,0002 pro K · ΔT",
+      "Luftsäule über 1 m²: etwa 10 000 kg, rund 10 MJ pro Kelvin"
+    ],
+    "sourceIds": ["lp", "ipcc", "geo10"],
+    "model": "ozean",
+    "calculation": "ozean",
+    "takeaway": "Ozeane speichern den größten Teil der zusätzlichen Energie und dämpfen so die Erwärmung der Luft; warmes Meerwasser dehnt sich aus und hebt den Meeresspiegel.",
+    "quiz": {
+      "question": "Warum steigt die Lufttemperatur langsamer, als es ohne Ozeane der Fall wäre?",
+      "answer": "Die Ozeane nehmen wegen ihrer großen Masse und Wärmekapazität viel Energie auf.",
+      "wrong": ["Die Ozeane reflektieren das Sonnenlicht vollständig.", "Wasser kann keine Energie speichern."],
+      "explanation": "Die Energie fließt zum großen Teil ins Wasser, das sich dabei nur wenig erwärmt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Dämpfen oder Meeresspiegel heben?",
+      "instruction": "Ordne jeden Vorgang seiner wichtigsten Wirkung zu.",
+      "categories": ["Dämpft die Erwärmung der Luft", "Hebt den Meeresspiegel", "Hebt den Meeresspiegel kaum"],
+      "entries": [
+        { "text": "Große Wassermasse mit hoher spezifischer Wärmekapazität", "target": 0, "feedback": "Sie nimmt viel Energie auf." },
+        { "text": "Wärmeres Meerwasser dehnt sich aus.", "target": 1, "feedback": "Thermische Ausdehnung." },
+        { "text": "Gletscher an Land schmelzen.", "target": 1, "feedback": "Neues Wasser gelangt ins Meer." },
+        { "text": "Strömungen bringen Energie in tiefere Wasserschichten.", "target": 0, "feedback": "So kann noch mehr Wasser Energie aufnehmen." },
+        { "text": "Schwimmendes Meereis schmilzt.", "target": 2, "feedback": "Es verdrängt sein Schmelzwasser bereits." }
+      ],
+      "conclusion": "Die Ozeane bremsen die Erwärmung der Luft, tragen aber selbst zum Anstieg des Meeresspiegels bei."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell eine Erwärmung von 0,1 K ein und erhöhe die Tiefe der Wassersäule. Bestimme, ab welcher Tiefe mehr als 400 MJ pro m² nötig sind, und vergleiche mit der Energie, die die ganze Luftsäule darüber um 1 K erwärmt.",
+        "hints": [
+          "4,19 MJ pro m³ und Kelvin",
+          "Luftsäule: rund 10 MJ pro Kelvin"
+        ],
+        "model": "Für 0,1 K braucht jeder Meter Wassertiefe 0,419 MJ pro m². Bei 1000 m sind es 419 MJ, bei 900 m erst 377 MJ. Mit 419 MJ ließe sich die Luftsäule darüber um etwa 40 K erwärmen; schon eine winzige Erwärmung des Ozeans speichert also sehr viel Energie.",
+        "criteria": [
+          "Tiefe 1000 m bestimmt",
+          "Energie pro Meter Tiefe genutzt",
+          "Vergleich mit der Luftsäule gezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Entnimm den Hauptaussagen des Weltklimarats (Deutsche IPCC-Koordinierungsstelle) und dem Lehrplan Geographie 10 Informationen zur Energieaufnahme der Ozeane und zum Meeresspiegel. Bereite eine Kurzpräsentation für deine Klasse vor, die eine eigene Abschätzung zur thermischen Ausdehnung enthält und erklärt, welchen Beitrag die Physik zum Verständnis leistet.",
+        "hints": [
+          "Notiere jede Zahl mit Fundstelle.",
+          "Rechne die Ausdehnung einer Wassersäule mit selbst gewählten Werten."
+        ],
+        "model": "Eine gute Präsentation nennt aus der Quelle, welcher Anteil der zusätzlichen Energie in die Ozeane geht und wie stark der Meeresspiegel gestiegen ist, jeweils mit Fundstelle. Sie rechnet zum Beispiel: 700 m Wasser, um 0,3 K erwärmt, heben sich um 700 m · 0,0002 · 0,3 ≈ 4 cm. Die Physik liefert die Grundlagen: Wärmekapazität erklärt die Speicherwirkung, thermische Ausdehnung einen Teil des Anstiegs.",
+        "criteria": [
+          "Informationen mit Fundstelle",
+          "Eigene Abschätzung richtig gerechnet",
+          "Beitrag der Physik benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "rueckkopplungen",
+    "lb": 4,
+    "section": "4.1",
+    "title": "Rückkopplungen und Kippelemente im Klimasystem",
+    "period": "Ph9 4.1 · Klima",
+    "intro": "Warum kann eine kleine Erwärmung eine größere nach sich ziehen?",
+    "tracks": ["NTG"],
+    "paragraphs": [
+      "Eine Rückkopplung liegt vor, wenn die Folge einer Änderung auf ihre Ursache zurückwirkt. Bei einer verstärkenden, positiven Rückkopplung vergrößert die Folge die ursprüngliche Änderung. Ein Beispiel ist die Eis-Albedo-Rückkopplung: Wird es wärmer, schmilzt Eis; die dunklere Wasser- oder Landfläche reflektiert weniger Sonnenlicht und absorbiert mehr, und es wird noch wärmer. Auch Wasserdampf wirkt verstärkend, weil wärmere Luft mehr Wasserdampf aufnehmen kann, der selbst ein Treibhausgas ist.",
+      "Bei einer dämpfenden, negativen Rückkopplung wirkt die Folge der Änderung entgegen. Die wichtigste ist die stärkere Abstrahlung: Ein wärmerer Körper strahlt mehr Energie ab. Dadurch stellt sich nach einer Störung ein neues Gleichgewicht ein. In einem einfachen Modell kommt in jeder Runde das f-Fache der vorigen Erwärmung hinzu; die Gesamterwärmung ist dann Anstoß / (1 − f). Für f = 0,5 verdoppelt sich der Anstoß.",
+      "Kippelemente sind Teile des Klimasystems, die nach Überschreiten einer Schwelle in einen neuen Zustand übergehen können, der sich selbst erhält, etwa das Abschmelzen großer Eisschilde oder eine Abschwächung der Umwälzströmung im Atlantik. Solche Änderungen können langsam ablaufen, aber auf menschlichen Zeitskalen kaum umkehrbar sein. Wie nah welche Schwellen liegen, ist Gegenstand der Forschung; das Potsdam-Institut für Klimafolgenforschung stellt dazu Informationen bereit.",
+      "Beispiel: Schnee und Eis reflektieren einen großen Teil des Sonnenlichts, offenes Meerwasser nur einen kleinen. Im Modell reflektiert eine Eisfläche 80 % und Wasser 10 % von 300 W/m² Sonnenstrahlung. Schmilzt das Eis, steigt die absorbierte Leistung von 60 W/m² auf 270 W/m², also um 210 W/m². Diese zusätzliche Energie erwärmt das Wasser, und noch mehr Eis schmilzt: eine verstärkende Rückkopplung."
+    ],
+    "formulas": [
+      "Verstärkende Rückkopplung: Folge vergrößert die Änderung",
+      "Dämpfende Rückkopplung: Folge wirkt der Änderung entgegen",
+      "Modell: Gesamterwärmung = Anstoß / (1 − f)",
+      "Absorbierte Leistung = (1 − reflektierter Anteil) · Einstrahlung"
+    ],
+    "sourceIds": ["lp", "pik", "ipcc"],
+    "model": "rueckkopplung",
+    "calculation": "rueckkopplung",
+    "takeaway": "Verstärkende Rückkopplungen wie die Eis-Albedo-Rückkopplung vergrößern eine Erwärmung, dämpfende wie die stärkere Abstrahlung begrenzen sie; Kippelemente können Schwellen überschreiten.",
+    "quiz": {
+      "question": "Was kennzeichnet eine verstärkende Rückkopplung?",
+      "answer": "Die Folge einer Änderung vergrößert die ursprüngliche Änderung.",
+      "wrong": ["Die Folge macht die Änderung rückgängig.", "Sie ist für das Klima immer günstig."],
+      "explanation": "„Positiv“ heißt hier verstärkend, nicht gut."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rückkopplung oder Kippelement?",
+      "instruction": "Ordne jeden Vorgang richtig ein.",
+      "categories": ["Verstärkende Rückkopplung", "Dämpfende Rückkopplung", "Kippelement"],
+      "entries": [
+        { "text": "Weniger Eis reflektiert weniger Sonnenlicht.", "target": 0, "feedback": "Mehr Absorption, mehr Erwärmung." },
+        { "text": "Wärmere Luft nimmt mehr Wasserdampf auf, der selbst ein Treibhausgas ist.", "target": 0, "feedback": "Die Erwärmung wird verstärkt." },
+        { "text": "Eine wärmere Erdoberfläche strahlt mehr Energie ab.", "target": 1, "feedback": "Das wirkt der Erwärmung entgegen." },
+        { "text": "Der grönländische Eisschild schmilzt nach Überschreiten einer Schwelle weiter ab.", "target": 2, "feedback": "Ein sich selbst erhaltender neuer Zustand." },
+        { "text": "Die Umwälzströmung im Atlantik schwächt sich ab.", "target": 2, "feedback": "Ein Kippelement im Ozean." }
+      ],
+      "conclusion": "Rückkopplungen bestimmen, wie stark eine Störung wirkt; Kippelemente können das System in einen neuen Zustand bringen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell einen Anstoß von 1 K ein und vergleiche die Faktoren −0,4; 0 und 0,5. Beschreibe die Säulen der einzelnen Runden und erkläre den Unterschied zwischen dämpfender und verstärkender Rückkopplung.",
+        "hints": [
+          "Welche Vorzeichen haben die Beiträge der Runden?",
+          "Gesamterwärmung = Anstoß / (1 − f)"
+        ],
+        "model": "Ohne Rückkopplung bleibt es bei 1 K. Mit f = 0,5 kommen 0,5 K, 0,25 K und immer kleinere Beiträge hinzu; insgesamt 2 K. Mit f = −0,4 wirken die Runden abwechselnd entgegen und verstärkend, zusammen bleibt etwa 0,71 K: Die Rückkopplung dämpft den Anstoß.",
+        "criteria": [
+          "Drei Fälle beschrieben",
+          "Gesamtwerte richtig",
+          "Dämpfen und Verstärken unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Informiere dich beim Potsdam-Institut für Klimafolgenforschung über zwei Kippelemente. Erkläre für eines, welche Rückkopplung es antreibt, und begründe, warum Kippelemente auch dann wichtig sind, wenn sie langsam ablaufen.",
+        "hints": [
+          "Was passiert nach Überschreiten der Schwelle?",
+          "Lässt sich der Zustand leicht wieder umkehren?"
+        ],
+        "model": "Beispiel Grönländischer Eisschild: Schmilzt seine Oberfläche, liegt sie tiefer und damit in wärmerer Luft, und weniger Eis reflektiert Sonnenlicht; beides verstärkt das Schmelzen. Nach Überschreiten einer Schwelle erhält sich der Prozess selbst. Auch wenn er Jahrhunderte dauert, ist er auf menschlichen Zeitskalen kaum umkehrbar und hebt den Meeresspiegel langfristig erheblich.",
+        "criteria": [
+          "Zwei Kippelemente genannt",
+          "Antreibende Rückkopplung erklärt",
+          "Irreversibilität begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "klimadebatte",
+    "lb": 4,
+    "section": "4.1",
+    "title": "Alternative Erklärungen der Erderwärmung prüfen",
+    "period": "Ph9 4.1 · Klima",
+    "intro": "Könnte nicht auch die Sonne schuld sein?",
+    "tracks": ["NTG"],
+    "paragraphs": [
+      "Im Internet finden sich viele Erklärungen für die beobachtete Erderwärmung, die den menschlichen Einfluss bestreiten: eine stärkere Sonne, natürliche Klimaschwankungen, Vulkane oder Wärme, die aus dem Ozean in die Luft verlagert wird. Naturwissenschaftlich prüft man solche Hypothesen, indem man aus jeder eine Vorhersage ableitet und sie mit Messungen vergleicht. Eine Hypothese, deren Vorhersagen den Messungen widersprechen, scheidet als Hauptursache aus.",
+      "Hilfreich sind Fingerabdrücke, die nur eine Ursache hinterlässt. Eine stärkere Sonne würde die ganze Atmosphäre erwärmen; mehr Treibhausgase erwärmen dagegen die untere Atmosphäre und lassen die obere, die Stratosphäre, abkühlen, weil sie dort mehr Energie ins All abstrahlen. Gemessen wird eine Abkühlung der Stratosphäre, zu der auch der Ozonabbau beiträgt. Satelliten messen außerdem, dass im Absorptionsbereich von CO₂ weniger Infrarotstrahlung ins All entweicht. Und die Energie im Ozean nimmt zu; er gibt also nicht im Großen Energie an die Luft ab.",
+      "Bei Quellen im Internet lohnt sich der Blick auf Stimmigkeit und Interessen: Wer ist der Autor, wer finanziert ihn, wer profitiert von einer Aussage? Werden Daten offengelegt und von unabhängigen Fachleuten geprüft? Werden einzelne kalte Winter als Gegenbeweis angeführt, obwohl Klima langjährige Mittelwerte beschreibt? Naturwissenschaftliche Arbeitsweisen machen die Debatte überprüfbar. Forschende sind frei in ihren Fragen, tragen aber Verantwortung dafür, Ergebnisse ehrlich und mit ihren Unsicherheiten darzustellen.",
+      "Beispiel: Eine Webseite behauptet, die Erwärmung komme von einer stärkeren Sonne. Wäre das so, müsste sich auch die Stratosphäre in etwa 15 km bis 50 km Höhe erwärmen. Beobachtet wird aber, dass sie sich abkühlt, während sich die untere Atmosphäre erwärmt. Genau das sagt die Physik für mehr Treibhausgase voraus. Die Behauptung passt also nicht zu den Messungen."
+    ],
+    "formulas": [
+      "Hypothese prüfen: Vorhersage ableiten und mit Messungen vergleichen",
+      "Fingerabdruck der Treibhausgase: untere Atmosphäre wärmer, Stratosphäre kälter",
+      "Klima: langjährige Mittelwerte, Wetter: einzelne Tage"
+    ],
+    "sourceIds": ["lp", "ipcc", "dwd", "uba-climate"],
+    "model": "fingerabdruck",
+    "takeaway": "Alternative Erklärungen prüft man an ihren Vorhersagen: Eine stärkere Sonne passt nicht zur kühleren Stratosphäre, mehr Treibhausgase schon.",
+    "quiz": {
+      "question": "Welche Beobachtung spricht gegen eine stärkere Sonne als Hauptursache der Erwärmung?",
+      "answer": "Die Stratosphäre kühlt sich ab, während sich die untere Atmosphäre erwärmt.",
+      "wrong": ["Im Sommer ist es wärmer als im Winter.", "Es gibt weiterhin kalte Winter."],
+      "explanation": "Eine stärkere Sonne würde die ganze Atmosphäre erwärmen; die Abkühlung oben ist ein Fingerabdruck der Treibhausgase."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ist die Quelle verlässlich?",
+      "instruction": "Ordne jedes Merkmal einer Internetquelle ein.",
+      "categories": ["Spricht für Verlässlichkeit", "Spricht gegen Verlässlichkeit"],
+      "entries": [
+        { "text": "Daten und Methoden sind offengelegt.", "target": 0, "feedback": "Andere können nachprüfen." },
+        { "text": "Unabhängige Fachleute haben den Text begutachtet.", "target": 0, "feedback": "Das ist eine Qualitätskontrolle." },
+        { "text": "Der Autor wird von einem Unternehmen bezahlt, das vom Ergebnis profitiert.", "target": 1, "feedback": "Ein möglicher Interessenkonflikt." },
+        { "text": "Ein einzelner kalter Winter gilt als Widerlegung.", "target": 1, "feedback": "Wetter ist nicht Klima." },
+        { "text": "Die Aussagen passen zu mehreren unabhängigen Messreihen.", "target": 0, "feedback": "Stimmigkeit stärkt eine Aussage." },
+        { "text": "Es wird nur eine einzige Wetterstation betrachtet.", "target": 1, "feedback": "Eine Station ist nicht die ganze Erde." }
+      ],
+      "conclusion": "Stimmigkeit, Offenlegung und Unabhängigkeit sind wichtiger als Überschriften."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe im Modell alle drei Hypothesen an allen drei Prüfmerkmalen. Fasse in einer Tabelle zusammen, welche Hypothese zu welcher Beobachtung passt, und ziehe ein Fazit.",
+        "hints": [
+          "Neun Kombinationen",
+          "Eine Hauptursache muss zu allen Beobachtungen passen."
+        ],
+        "model": "Die stärkere Sonne passt zur steigenden Energie im Ozean, aber nicht zur kühleren Stratosphäre und nicht zur geringeren Abstrahlung im CO₂-Bereich. Die Umverteilung aus dem Ozean passt zu keiner Beobachtung, denn dann müsste die Energie im Ozean sinken. Nur mehr Treibhausgase passen zu allen drei Beobachtungen; sie sind als Hauptursache am besten begründet.",
+        "criteria": [
+          "Alle Kombinationen geprüft",
+          "Widersprüche benannt",
+          "Begründetes Fazit"
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere im Internet eine Seite, die eine alternative Erklärung für die Erderwärmung vertritt. Setze dich mit ihren Argumenten physikalisch auseinander, erörtere die Interessenlage der Autoren und bewerte die Quelle nach Stimmigkeit und Korrektheit. Vergleiche mit einer Fachquelle wie dem Deutschen Wetterdienst.",
+        "hints": [
+          "Welche Vorhersage folgt aus der Behauptung, und passt sie zu den Messungen?",
+          "Wer betreibt die Seite, und wer könnte davon profitieren?"
+        ],
+        "model": "Eine gute Antwort nennt Titel und Betreiber der Seite, gibt ihr Hauptargument wieder und prüft es an einem Fingerabdruck, etwa der Abkühlung der Stratosphäre oder der zunehmenden Energie im Ozean. Sie untersucht Finanzierung und Ziele der Autoren, achtet auf herausgegriffene Einzelwerte und fehlende Belege und vergleicht mit der Darstellung des Deutschen Wetterdienstes. Das Urteil ist begründet und nennt, was die Seite richtig und was sie falsch darstellt.",
+        "criteria": [
+          "Argument physikalisch geprüft",
+          "Interessenlage erörtert",
+          "Begründete Bewertung mit Vergleichsquelle"
+        ]
+      }
+    }
+  },
+  {
+    "id": "daemmung",
+    "lb": 4,
+    "section": "4.2",
+    "title": "Projekt: Wärmedämmung wie ein Stromkreis berechnen",
+    "period": "Ph9 4.2 · Vertiefung prozessbezogener Kompetenzen",
+    "intro": "Wie viel Energie spart eine Dämmschicht an der Hauswand?",
+    "tracks": ["NTG"],
+    "optional": true,
+    "paragraphs": [
+      "Durch eine Hauswand fließt im Winter Energie von innen nach außen, angetrieben vom Temperaturunterschied. Das erinnert an einen Stromkreis: Der Temperaturunterschied ΔT entspricht der Spannung, der Wärmestrom Φ (Energie pro Zeit, in Watt) der Stromstärke und der Wärmewiderstand R der Wand dem elektrischen Widerstand. Es gilt Φ = ΔT / R, wie I = U / R.",
+      "Der Wärmewiderstand einer Schicht ist R = d / (λ · A). Dabei ist d die Dicke, A die Fläche und λ die Wärmeleitfähigkeit des Stoffes: Mauerwerk hat typischerweise einige Zehntel W/(m · K), Dämmstoffe nur etwa 0,04 W/(m · K). Liegen Schichten hintereinander, wie Putz, Mauer und Dämmung, sind sie in Reihe geschaltet: Ihre Wärmewiderstände addieren sich. Liegen Flächen nebeneinander, wie Fenster und Wand, sind sie parallel geschaltet: Ihre Wärmeströme addieren sich.",
+      "Daraus folgen Regeln für das Dämmen: Eine dickere Dämmschicht senkt den Wärmestrom durch die Wand stark, aber nicht beliebig, und eine schlecht gedämmte Stelle parallel dazu, etwa ein Fenster oder eine Wärmebrücke, kann den Gesamtverlust bestimmen. In einem Projekt dokumentierst du eigene Messungen, etwa an Dämmstoffproben mit Thermometern, wertest Quellen aus, präsentierst Ergebnisse und beziehst begründet Stellung zu Nutzen und Risiken einer Dämmmaßnahme.",
+      "Beispiel: Eine 10 m² große Wand aus 24 cm Mauerwerk mit λ = 0,6 W/(m · K) hat den Wärmewiderstand R = 0,24 m / (0,6 W/(m · K) · 10 m²) = 0,04 K/W. Bei 20 K Temperaturunterschied fließen Φ = 20 K / 0,04 K/W = 500 W. Mit 12 cm Dämmung (λ = 0,04 W/(m · K)) kommen R = 0,12 m / (0,04 W/(m · K) · 10 m²) = 0,3 K/W hinzu: zusammen 0,34 K/W und nur noch etwa 59 W."
+    ],
+    "formulas": [
+      "Wärmestrom: Φ = ΔT / R (wie I = U / R)",
+      "Wärmewiderstand einer Schicht: R = d / (λ · A)",
+      "Schichten hintereinander: Wärmewiderstände addieren sich",
+      "Flächen nebeneinander: Wärmeströme addieren sich"
+    ],
+    "sourceIds": ["lp", "uba-saving"],
+    "model": "daemmung",
+    "calculation": "daemmung",
+    "takeaway": "Dämmschichten liegen in Reihe und addieren ihre Wärmewiderstände; Fenster und Wand liegen parallel und addieren ihre Wärmeströme.",
+    "quiz": {
+      "question": "Wie verhalten sich die Wärmewiderstände von Schichten, die hintereinander liegen?",
+      "answer": "Sie addieren sich.",
+      "wrong": ["Der kleinste bestimmt allein den Wärmestrom.", "Sie heben sich gegenseitig auf."],
+      "explanation": "Wie Widerstände in Reihe: Die Energie muss alle Schichten nacheinander durchqueren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Reihe oder parallel?",
+      "instruction": "Ordne jede Aussage der Schaltungsart in der Wärme-Strom-Analogie zu.",
+      "categories": ["Wie eine Reihenschaltung", "Wie eine Parallelschaltung"],
+      "entries": [
+        { "text": "Putz, Mauer und Dämmplatte liegen hintereinander.", "target": 0, "feedback": "Die Energie durchquert alle Schichten." },
+        { "text": "Fenster und Wand liegen nebeneinander in derselben Außenwand.", "target": 1, "feedback": "Zwei Wege für die Energie." },
+        { "text": "Die Wärmewiderstände addieren sich.", "target": 0, "feedback": "Wie R₁ + R₂ in Reihe." },
+        { "text": "Die Wärmeströme addieren sich.", "target": 1, "feedback": "Wie die Zweigströme parallel." },
+        { "text": "Eine schlecht gedämmte Stelle bestimmt einen großen Teil des Verlusts.", "target": 1, "feedback": "Der Weg mit kleinem Widerstand führt viel Strom." }
+      ],
+      "conclusion": "Mit der Analogie lassen sich Dämmmaßnahmen wie Schaltungen berechnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erhöhe im Modell die Dämmung von 0 cm in Schritten bis 20 cm. Beschreibe, wie der Wärmestrom durch die Wand abnimmt, und berechne ihn für 8 cm Dämmung selbst.",
+        "hints": [
+          "R = 0,04 K/W + d / (0,04 W/(m · K) · 10 m²)",
+          "Φ = 20 K / R"
+        ],
+        "model": "Schon wenige Zentimeter senken den Wärmestrom stark, später wird die Abnahme kleiner. Für 8 cm: R = 0,04 K/W + 0,08 m / 0,4 W/K = 0,04 K/W + 0,2 K/W = 0,24 K/W, also Φ = 20 K / 0,24 K/W ≈ 83 W statt 500 W ohne Dämmung.",
+        "criteria": [
+          "Abnehmenden Effekt beschrieben",
+          "Reihenschaltung der Widerstände genutzt",
+          "Wärmestrom richtig berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Hausbesitzer möchte seine Wand von 16 cm auf 24 cm Dämmung verstärken, lässt aber ein 2 m² großes, schlecht dämmendes Fenster unverändert. Beurteile mit der Analogie, ob sich das lohnt, und nimm begründet Stellung, welche Maßnahme du zuerst empfehlen würdest. Dokumentiere deine Rechnung wie in einem Projektbericht.",
+        "hints": [
+          "Berechne den Wärmestrom durch die Wand für beide Dicken.",
+          "Vergleiche mit dem Wärmestrom durch das Fenster (1 W pro m² und Kelvin)."
+        ],
+        "model": "Mit 16 cm: R = 0,04 K/W + 0,4 K/W = 0,44 K/W, Φ ≈ 45 W. Mit 24 cm: R = 0,64 K/W, Φ ≈ 31 W; die Einsparung beträgt etwa 14 W. Das Fenster lässt parallel dazu 2 m² · 1 W/(m² · K) · 20 K = 40 W durch, mehr als die ganze Wand. Zuerst würde ich deshalb das Fenster verbessern; die dickere Dämmung bringt vergleichsweise wenig. Dabei sind auch Kosten, Material und Lebensdauer abzuwägen.",
+        "criteria": [
+          "Beide Wärmeströme berechnet",
+          "Parallelen Fensterstrom einbezogen",
+          "Begründete Empfehlung mit Abwägung"
+        ]
+      }
+    }
+  }
+]

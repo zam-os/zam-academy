@@ -1,0 +1,2 @@
+# Keep the fetched official page byte-exact (it contains two CRLF line ends) for its SHA-256.
+tests/fixtures/curriculum.html -text -whitespace

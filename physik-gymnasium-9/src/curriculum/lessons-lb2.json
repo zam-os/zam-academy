@@ -1,0 +1,292 @@
+[
+  {
+    "id": "photonen",
+    "lb": 2,
+    "section": "2",
+    "title": "Das Photonenmodell des Lichts",
+    "period": "Ph9 2 · Atome",
+    "intro": "Warum bringt schwaches UV-Licht eine Leuchtfarbe zum Leuchten, helles rotes Licht aber nicht?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Im Photonenmodell besteht Licht aus einzelnen Energieportionen, den Photonen. Die Energie eines Photons hängt nur von der Farbe des Lichts ab: Rotes Licht hat Photonen mit wenig Energie, blaues und violettes Licht Photonen mit mehr Energie. Jenseits des Violetts folgt die unsichtbare Ultraviolettstrahlung mit noch energiereicheren Photonen, jenseits des Rots die Infrarotstrahlung mit energieärmeren.",
+      "Die Helligkeit einer Lichtquelle sagt dagegen, wie viele Photonen pro Sekunde ankommen. Eine helle rote Lampe sendet viele energiearme Photonen, eine schwache UV-Lampe wenige energiereiche. Photonenenergien gibt man oft in Elektronenvolt an: 1 eV ist die Energie, die ein Teilchen mit der Elementarladung beim Durchlaufen von 1 V aufnimmt, also E = e · 1 V ≈ 1,602 · 10⁻¹⁹ J. Sichtbares Licht hat Photonen zwischen etwa 1,7 eV (rot) und 3,2 eV (violett).",
+      "Viele Wirkungen hängen davon ab, ob ein einzelnes Photon genug Energie hat. Eine Leuchtfarbe leuchtet nur, wenn jedes Photon die nötige Anregungsenergie mitbringt; viele schwache Photonen können sich nicht zusammentun. Ebenso können UV-Photonen Moleküle in Hautzellen und im Auge verändern: Sonnenbrand, Augenschäden und ein höheres Hautkrebsrisiko sind die Folge. Infrarotstrahlung erwärmt vor allem; gefährlich wird sie erst bei großer Intensität.",
+      "Beispiel: Eine Leuchtfarbe braucht zur Anregung Photonen mit mindestens 2,6 eV. Blaues Licht von 450 nm hat Photonen mit etwa 2,8 eV, UV-Licht von 365 nm mit etwa 3,4 eV: Beide bringen die Farbe zum Leuchten, und sie strahlt grünes Licht mit etwa 2,3 eV ab. Rotes Licht von 650 nm hat Photonen mit nur etwa 1,9 eV. Auch eine sehr helle rote Lampe schickt zwar mehr Photonen, aber keines hat genug Energie."
+    ],
+    "formulas": [
+      "Photonenenergie hängt von der Farbe ab: rot ≈ 1,9 eV, grün ≈ 2,3 eV, blau ≈ 2,8 eV",
+      "1 eV ≈ 1,602 · 10⁻¹⁹ J",
+      "Helligkeit: Anzahl der Photonen pro Sekunde",
+      "Ultraviolett: energiereicher als violett; Infrarot: energieärmer als rot"
+    ],
+    "sourceIds": ["lp", "bfs-uv", "bfs-uv-effects"],
+    "model": "fluoreszenz",
+    "takeaway": "Die Farbe bestimmt die Energie eines Photons, die Helligkeit die Zahl der Photonen. Was ein einzelnes Photon nicht schafft, schaffen auch viele nicht.",
+    "quiz": {
+      "question": "Warum löst helles rotes Licht keine Fluoreszenz aus, schwaches UV-Licht aber schon?",
+      "answer": "Ein einzelnes rotes Photon hat zu wenig Energie für die Anregung.",
+      "wrong": ["Rotes Licht ist insgesamt zu schwach.", "UV-Licht ist immer heller als rotes Licht."],
+      "explanation": "Die Anregung braucht pro Photon eine Mindestenergie. Mehr rote Photonen ändern daran nichts."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Strahlungsbereiche und ihre Wirkungen",
+      "instruction": "Ordne jede Aussage dem passenden Strahlungsbereich zu.",
+      "categories": ["Ultraviolett", "Sichtbares Licht", "Infrarot"],
+      "entries": [
+        { "text": "Kann Sonnenbrand verursachen.", "target": 0, "feedback": "UV-Photonen verändern Moleküle der Haut." },
+        { "text": "Wird auf der Haut vor allem als Wärme gespürt.", "target": 2, "feedback": "Infrarotstrahlung erwärmt." },
+        { "text": "Regt Leuchtfarbe unter einer Schwarzlichtlampe an.", "target": 0, "feedback": "Schwarzlicht ist UV-Licht." },
+        { "text": "Photonen zwischen etwa 1,7 eV und 3,2 eV", "target": 1, "feedback": "Das ist der Bereich von Rot bis Violett." },
+        { "text": "Wird von Wärmebildkameras aufgenommen.", "target": 2, "feedback": "Warme Körper strahlen Infrarot ab." }
+      ],
+      "conclusion": "Je größer die Photonenenergie, desto eher kann Strahlung Moleküle verändern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Probiere im Modell alle Lichtquellen bei geringer und großer Helligkeit aus. Erkläre mit dem Photonenmodell, warum die Helligkeit über das Leuchten der Farbe nicht entscheidet.",
+        "hints": [
+          "Vergleiche die Energie eines Photons mit 2,6 eV.",
+          "Was ändert sich, wenn du nur die Helligkeit erhöhst?"
+        ],
+        "model": "Die Farbe leuchtet nur bei Blau und UV, weil nur deren Photonen mindestens 2,6 eV haben. Mehr Helligkeit bedeutet mehr Photonen pro Sekunde, aber nicht mehr Energie pro Photon. Bei Rot oder Infrarot bleibt die Farbe deshalb dunkel, egal wie hell die Lampe ist; bei Blau oder UV leuchtet sie heller, wenn mehr Photonen ankommen.",
+        "criteria": [
+          "Mindestenergie pro Photon genannt",
+          "Helligkeit als Photonenanzahl gedeutet",
+          "Beobachtung bei Rot und UV erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Sonnenmilch steht „Schutz vor UV-A und UV-B“, auf einer Wärmelampe „Infrarot für die Muskulatur“. Beurteile mit dem Photonenmodell, warum vor UV-Strahlung geschützt wird, Infrarotstrahlung aber gezielt eingesetzt wird. Nutze die Seite des Bundesamts für Strahlenschutz.",
+        "hints": [
+          "Welche Photonen können Moleküle in der Haut verändern?",
+          "Wann wird auch Infrarotstrahlung gefährlich?"
+        ],
+        "model": "UV-Photonen haben mehr Energie als sichtbares Licht und können Moleküle in Hautzellen verändern; das führt zu Sonnenbrand und erhöht langfristig das Hautkrebsrisiko, deshalb schützt man sich. Infrarot-Photonen haben zu wenig Energie dafür; sie erwärmen das Gewebe nur. Gefährlich wird Infrarotstrahlung bei großer Intensität durch Verbrennungen, daher hält man bei Wärmelampen Abstand.",
+        "criteria": [
+          "Photonenenergie von UV und IR verglichen",
+          "Wirkung von UV auf Moleküle begründet",
+          "Risiko von IR durch Intensität eingeordnet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "spektren",
+    "lb": 2,
+    "section": "2",
+    "title": "Kontinuierliche Spektren und Linienspektren",
+    "period": "Ph9 2 · Atome",
+    "intro": "Warum zeigt eine Natriumlampe nur eine gelbe Linie?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Mit einem Prisma oder einem optischen Gitter zerlegt man Licht in seine Farben, sein Spektrum. Ein glühender Festkörper wie der Draht einer Glühlampe oder, näherungsweise, die Sonnenoberfläche sendet ein kontinuierliches Spektrum aus: Alle Farben gehen lückenlos ineinander über. Je heißer der Körper ist, desto mehr kurzwelliges, blaues Licht ist dabei.",
+      "Ein leuchtendes Gas, etwa in einer Gasentladungsröhre, sendet dagegen nur Licht bestimmter Wellenlängen aus. Sein Spektrum besteht aus einzelnen hellen Linien, einem Emissions-Linienspektrum. Die Lage der Linien ist für jedes Element charakteristisch, wie ein Fingerabdruck. So erkennt man Elemente in Flammen, Lampen und sogar in fernen Sternen.",
+      "Schickt man weißes Licht durch ein kaltes Gas, fehlen im kontinuierlichen Spektrum genau die Farben, die dieses Gas leuchtend aussenden würde. Dort erscheinen dunkle Linien: Das ist ein Absorptionsspektrum. Die dunklen Fraunhofer-Linien im Sonnenspektrum entstehen so in den kühleren äußeren Schichten der Sonne. Warum Emission und Absorption bei denselben Farben auftreten, erklärt das Energiestufenmodell der nächsten Lektion.",
+      "Beispiel: Betrachtest du durch ein Gitter eine Glühlampe, siehst du ein lückenloses Farbband. Eine Wasserstoffröhre zeigt dagegen nur vier sichtbare Linien: rot bei 656 nm, türkis bei 486 nm, blau bei 434 nm und violett bei 410 nm. Schickst du das Licht einer Glühlampe durch kalten Natriumdampf, fehlt im Farbband genau das Gelb bei 589 nm, bei dem eine Natriumlampe hell leuchtet."
+    ],
+    "formulas": [
+      "Kontinuierliches Spektrum: glühende Festkörper",
+      "Emissions-Linienspektrum: leuchtende Gase, typisch für jedes Element",
+      "Absorptionsspektrum: dunkle Linien im kontinuierlichen Spektrum",
+      "Wasserstoff sichtbar: 656 nm, 486 nm, 434 nm, 410 nm; Natrium: 589 nm"
+    ],
+    "sourceIds": ["lp"],
+    "model": "spektrum",
+    "takeaway": "Glühende Festkörper liefern kontinuierliche Spektren, leuchtende Gase Linienspektren; kaltes Gas erzeugt dunkle Linien an denselben Stellen.",
+    "quiz": {
+      "question": "Woran erkennt man ein Element in seinem Linienspektrum?",
+      "answer": "An der Lage seiner Linien",
+      "wrong": ["An der Helligkeit des ganzen Spektrums", "An der Breite des Spalts im Spektroskop"],
+      "explanation": "Jedes Element hat Linien bei ganz bestimmten Wellenlängen, unabhängig von der Helligkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Spektrum entsteht?",
+      "instruction": "Ordne jeder Lichtquelle die Art ihres Spektrums zu.",
+      "categories": ["Kontinuierliches Spektrum", "Emissions-Linienspektrum", "Absorptionsspektrum"],
+      "entries": [
+        { "text": "Glühender Draht einer Glühlampe", "target": 0, "feedback": "Ein glühender Festkörper leuchtet in allen Farben." },
+        { "text": "Leuchtende Neonröhre", "target": 1, "feedback": "Ein leuchtendes Gas zeigt Linien." },
+        { "text": "Sonnenlicht mit den dunklen Fraunhofer-Linien", "target": 2, "feedback": "Kühlere Gase der Sonne absorbieren." },
+        { "text": "Gelbe Natriumdampflampe einer Straßenbeleuchtung", "target": 1, "feedback": "Leuchtender Natriumdampf." },
+        { "text": "Weißes Licht nach dem Durchgang durch kalten Wasserstoff", "target": 2, "feedback": "Es fehlen die Wasserstofffarben." }
+      ],
+      "conclusion": "Leuchten oder Durchleuchten eines Gases ergibt helle oder dunkle Linien an denselben Stellen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell die vier Lichtquellen. Beschreibe für jede, wie ihr Spektrum aussieht, und ordne es einem der drei Spektrentypen zu.",
+        "hints": [
+          "Gibt es Lücken im Farbband oder nur einzelne Linien?",
+          "Sind die Linien hell oder dunkel?"
+        ],
+        "model": "Die Glühlampe zeigt ein lückenloses Farbband: kontinuierlich. Die Wasserstofflampe zeigt vier helle Linien und die Natriumlampe eine gelbe Linie: Emissions-Linienspektren. Hinter kaltem Natriumdampf hat das Farbband eine dunkle Linie bei 589 nm: ein Absorptionsspektrum.",
+        "criteria": [
+          "Alle vier Quellen beschrieben",
+          "Richtig den drei Typen zugeordnet",
+          "Lage der Natriumlinie genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Im Spektrum eines Sterns findest du dunkle Linien bei 656 nm, 486 nm und 589 nm. Begründe, welche Elemente in seiner äußeren Hülle vorkommen, und erkläre, warum man dafür nicht zum Stern fliegen muss.",
+        "hints": [
+          "Vergleiche mit den Emissionslinien von Wasserstoff und Natrium.",
+          "Wo entstehen dunkle Linien?"
+        ],
+        "model": "656 nm und 486 nm sind Wasserstofflinien, 589 nm ist die Natriumlinie. In der kühleren Hülle des Sterns absorbieren also Wasserstoff und Natrium das Licht aus dem heißen Inneren. Weil jedes Element seine Linien an festen Stellen hat, genügt das Licht des Sterns, um seine Zusammensetzung zu bestimmen.",
+        "criteria": [
+          "Wasserstoff und Natrium zugeordnet",
+          "Absorption in der kühleren Hülle erklärt",
+          "Fingerabdruck-Idee genutzt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "energiestufen",
+    "lb": 2,
+    "section": "2",
+    "title": "Das Energiestufenmodell des Atoms",
+    "period": "Ph9 2 · Atome",
+    "intro": "Wie entsteht die rote Linie des Wasserstoffs?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Ein Atom kann nicht beliebig viel Energie besitzen, sondern nur bestimmte Werte: Es hat diskrete Energiestufen. Die tiefste ist der Grundzustand, die höheren sind angeregte Zustände. Durch einen Stoß oder durch Absorption eines Photons kann ein Atom auf eine höhere Stufe gelangen. Nach kurzer Zeit fällt es auf eine tiefere Stufe zurück und sendet dabei ein Photon aus.",
+      "Die Energie des ausgesandten Photons ist genau die Differenz der beiden Energiestufen: E(Photon) = E(oben) − E(unten). Weil nur bestimmte Stufen existieren, gibt es auch nur bestimmte Photonenenergien und damit nur bestimmte Farben: Das erklärt das Linienspektrum. Absorbieren kann ein Atom nur Photonen, deren Energie genau zu einem Stufenunterschied passt; deshalb liegen die dunklen Absorptionslinien an denselben Stellen wie die hellen Emissionslinien.",
+      "Ein Atom, das auf eine hohe Stufe angeregt wurde, kann über Zwischenstufen zurückfallen und dabei mehrere Photonen aussenden. Die Summe ihrer Energien ist dann gleich der Energie, die es aufgenommen hat. Kleine Stufenabstände liefern Infrarot, mittlere sichtbares Licht und große Ultraviolett.",
+      "Beispiel: Beim Wasserstoffatom liegen über dem Grundzustand die Stufen E₂ = 10,20 eV, E₃ = 12,09 eV und E₄ = 12,75 eV. Springt das Atom von E₃ auf E₂, sendet es ein Photon mit 12,09 eV − 10,20 eV = 1,89 eV aus: die rote Linie bei 656 nm. Der Übergang von E₄ auf E₂ liefert 2,55 eV (486 nm). Der Sprung von E₂ in den Grundzustand liefert 10,20 eV, also unsichtbares Ultraviolett."
+    ],
+    "formulas": [
+      "Photonenenergie beim Übergang: E = E(oben) − E(unten)",
+      "Absorption nur bei passender Photonenenergie",
+      "Wasserstoff über dem Grundzustand: 10,20 eV; 12,09 eV; 12,75 eV; 13,06 eV",
+      "Faustregel: Wellenlänge in nm ≈ 1240 / Energie in eV"
+    ],
+    "sourceIds": ["lp"],
+    "model": "energiestufen",
+    "calculation": "energiestufen",
+    "takeaway": "Atome haben diskrete Energiestufen. Ein Photon trägt genau die Differenz zweier Stufen; daher die einzelnen Linien.",
+    "quiz": {
+      "question": "Ein Atom springt von 12,09 eV auf 10,20 eV. Welche Energie hat das ausgesandte Photon?",
+      "answer": "1,89 eV",
+      "wrong": ["22,29 eV", "12,09 eV"],
+      "explanation": "Das Photon trägt die Differenz der Stufen: 12,09 eV − 10,20 eV = 1,89 eV."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Wie eine Spektrallinie entsteht",
+      "instruction": "Bringe die Vorgänge in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        { "text": "Das Atom befindet sich im Grundzustand.", "target": 0, "feedback": "Die tiefste Energiestufe." },
+        { "text": "Es nimmt durch einen Stoß Energie auf und erreicht eine höhere Stufe.", "target": 1, "feedback": "Das ist die Anregung." },
+        { "text": "Es fällt nach kurzer Zeit auf eine tiefere Stufe zurück.", "target": 2, "feedback": "Angeregte Zustände bleiben nicht lange bestehen." },
+        { "text": "Ein Photon mit der Energiedifferenz wird ausgesandt.", "target": 3, "feedback": "E = E(oben) − E(unten)" },
+        { "text": "Im Spektrum erscheint eine Linie mit passender Farbe.", "target": 4, "feedback": "Die Photonenenergie bestimmt die Farbe." }
+      ],
+      "conclusion": "Jede Linie gehört zu einem bestimmten Übergang zwischen zwei Energiestufen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Probiere im Modell alle Übergänge, die auf E₂ enden. Berechne ihre Photonenenergien aus den Stufen und vergleiche mit den Wasserstofflinien im sichtbaren Bereich.",
+        "hints": [
+          "Subtrahiere 10,20 eV von der Startstufe.",
+          "Die sichtbaren Linien liegen zwischen etwa 1,7 eV und 3,2 eV."
+        ],
+        "model": "E₃ → E₂: 12,09 eV − 10,20 eV = 1,89 eV (656 nm, rot). E₄ → E₂: 2,55 eV (486 nm, türkis). E₅ → E₂: 2,86 eV (434 nm, blau). Alle drei Übergänge liefern sichtbares Licht; sie gehören zu den Linien des Wasserstoffspektrums.",
+        "criteria": [
+          "Drei Differenzen richtig berechnet",
+          "Den Linien zugeordnet",
+          "Sichtbaren Bereich begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Modellatom hat die Stufen 0 eV, 2,1 eV und 3,4 eV. Es wird mit Photonen verschiedener Energien bestrahlt: 1,3 eV, 2,1 eV, 2,5 eV und 3,4 eV. Begründe, welche Photonen ein Atom im Grundzustand absorbieren kann und welche Photonen es danach aussenden kann.",
+        "hints": [
+          "Absorption nur bei passendem Stufenunterschied aus dem Grundzustand",
+          "Zurück geht es direkt oder über die Zwischenstufe."
+        ],
+        "model": "Aus dem Grundzustand passen nur 2,1 eV (auf die zweite Stufe) und 3,4 eV (auf die dritte Stufe); 1,3 eV und 2,5 eV passen zu keinem Unterschied ab 0 eV und werden nicht absorbiert. Von 3,4 eV kann das Atom direkt mit einem 3,4-eV-Photon zurückfallen oder über die Zwischenstufe mit 1,3 eV und danach 2,1 eV.",
+        "criteria": [
+          "Zwei absorbierbare Energien begründet",
+          "Nicht passende Energien ausgeschlossen",
+          "Alle möglichen Emissionen genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "atmosphaere",
+    "lb": 2,
+    "section": "2",
+    "title": "Das Absorptionsspektrum der Erdatmosphäre",
+    "period": "Ph9 2 · Atome",
+    "intro": "Warum kommt Sonnenlicht durch die Luft, Wärmestrahlung der Erde aber kaum?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Auch die Gase der Erdatmosphäre absorbieren nur bestimmte Wellenlängen. Stickstoff und Sauerstoff, die Hauptbestandteile der Luft, absorbieren sichtbares Licht und Infrarot kaum. Wasserdampf, Kohlenstoffdioxid und Ozon dagegen haben breite Absorptionsbereiche, vor allem im Infrarot; Ozon absorbiert zusätzlich fast die ganze ultraviolette Strahlung unterhalb von etwa 0,3 µm.",
+      "Das Absorptionsdiagramm der Atmosphäre entsteht durch Überlagerung der Diagramme der einzelnen Gase: Wo eines der Gase stark absorbiert, kommt auch insgesamt wenig Strahlung durch. Für Wellenlängen verwendet man in diesem Bereich die Einheit Mikrometer: 1 µm = 1000 nm. Die Achse ist meist logarithmisch geteilt, damit Ultraviolett, sichtbares Licht und fernes Infrarot nebeneinander Platz haben.",
+      "Das Sonnenlicht hat sein Maximum im sichtbaren Bereich um 0,5 µm. Dort ist die Atmosphäre weitgehend durchlässig, ein großer Teil erreicht den Boden. Die Erdoberfläche strahlt als viel kühlerer Körper im Infrarot ab, mit einem Maximum um 10 µm. In diesem Bereich absorbieren Wasserdampf und Kohlenstoffdioxid einen großen Teil; nur das atmosphärische Fenster zwischen etwa 8 µm und 13 µm lässt Strahlung direkt ins All.",
+      "Beispiel: Im Diagramm des Wasserdampfs gibt es breite Absorptionsbanden um 6 µm und oberhalb von etwa 20 µm, im Diagramm des CO₂ starke Banden um 4,3 µm und um 15 µm, im Diagramm des Ozons eine Bande um 9,6 µm und die starke Absorption im Ultraviolett. Legt man die drei Diagramme übereinander, absorbiert die Atmosphäre fast überall dort, wo eines der Gase absorbiert. Zwischen 8 µm und 13 µm bleibt ein Fenster, das nur die Ozonbande unterbricht."
+    ],
+    "formulas": [
+      "Gesamtabsorption: Überlagerung der Absorption aller Gase",
+      "1 µm = 1000 nm",
+      "Sonnenlicht: Maximum um 0,5 µm; Wärmestrahlung der Erde: Maximum um 10 µm",
+      "Atmosphärisches Fenster: etwa 8 µm bis 13 µm"
+    ],
+    "sourceIds": ["lp", "uba-greenhouse"],
+    "model": "atmosphaere",
+    "takeaway": "Die Atmosphäre lässt das sichtbare Sonnenlicht weitgehend durch, absorbiert aber große Teile der Infrarotstrahlung der Erde.",
+    "quiz": {
+      "question": "Warum gelangt ein großer Teil des sichtbaren Sonnenlichts bis zum Erdboden?",
+      "answer": "Die Gase der Atmosphäre absorbieren im sichtbaren Bereich kaum.",
+      "wrong": ["Sichtbares Licht hat zu viel Energie, um absorbiert zu werden.", "Die Atmosphäre reflektiert sichtbares Licht nach unten."],
+      "explanation": "Im sichtbaren Bereich hat keines der wichtigen Gase eine starke Absorptionsbande."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer absorbiert wo?",
+      "instruction": "Ordne jedem Wellenlängenbereich zu, wodurch die Atmosphäre dort vor allem geprägt ist.",
+      "categories": ["Vor allem Ozon", "Vor allem Kohlenstoffdioxid", "Vor allem Wasserdampf", "Kaum Absorption"],
+      "entries": [
+        { "text": "Ultraviolett unterhalb von 0,3 µm", "target": 0, "feedback": "Die Ozonschicht hält diese Strahlung zurück." },
+        { "text": "Infrarot um 15 µm", "target": 1, "feedback": "Die stärkste CO₂-Bande." },
+        { "text": "Infrarot um 6 µm", "target": 2, "feedback": "Eine breite Wasserdampfbande." },
+        { "text": "Sichtbares Licht um 0,5 µm", "target": 3, "feedback": "Hier ist die Atmosphäre durchlässig." },
+        { "text": "Infrarot um 11 µm", "target": 3, "feedback": "Mitten im atmosphärischen Fenster." },
+        { "text": "Infrarot um 4,3 µm", "target": 1, "feedback": "Eine zweite starke CO₂-Bande." }
+      ],
+      "conclusion": "Das Gesamtdiagramm ist die Überlagerung der einzelnen Gase."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Schalte im Modell die Gase einzeln und gemeinsam ein. Beschreibe, welche Bereiche jedes Gas beiträgt und welcher Bereich auch mit allen drei Gasen durchlässig bleibt.",
+        "hints": [
+          "Achte auf die Wellenlängen der Banden.",
+          "Wo bleibt die blaue Kurve auch mit allen Gasen niedrig?"
+        ],
+        "model": "Wasserdampf absorbiert breit um 6 µm und oberhalb von etwa 20 µm, CO₂ um 4,3 µm und um 15 µm, Ozon im Ultraviolett und um 9,6 µm. Mit allen Gasen absorbiert die Atmosphäre in diesen Bereichen zusammen. Durchlässig bleiben das sichtbare Licht und das Fenster zwischen etwa 8 µm und 13 µm, das nur die Ozonbande unterbricht.",
+        "criteria": [
+          "Beiträge aller drei Gase beschrieben",
+          "Überlagerung erklärt",
+          "Sichtbaren Bereich und Fenster genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre mit dem Absorptionsdiagramm, warum zusätzliches Kohlenstoffdioxid die Wärmeabstrahlung der Erde ins All verringert, während es das Sonnenlicht kaum schwächt.",
+        "hints": [
+          "Wo liegen Sonnenlicht und Wärmestrahlung der Erde?",
+          "Wo liegen die CO₂-Banden?"
+        ],
+        "model": "Sonnenlicht liegt vor allem um 0,5 µm, wo CO₂ nicht absorbiert; es erreicht weiterhin den Boden. Die Wärmestrahlung der Erde liegt um 10 µm und reicht bis über 15 µm. Dort absorbiert CO₂ stark, besonders um 15 µm und an den Rändern dieser Bande. Mehr CO₂ verbreitert den Bereich, in dem die Strahlung des Bodens nicht direkt ins All gelangt.",
+        "criteria": [
+          "Lage der beiden Strahlungen genannt",
+          "CO₂-Bande im Infrarot zugeordnet",
+          "Folge für die Abstrahlung begründet"
+        ]
+      }
+    }
+  }
+]
