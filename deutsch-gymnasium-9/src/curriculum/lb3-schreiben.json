@@ -843,7 +843,7 @@
 		"stage": "schreiben",
 		"title": "Texte auf Textlogik prüfen und überarbeiten",
 		"skill": "Beurteile eigene und fremde Texte auf Widersprüche, Lücken und Bezüge und überarbeite sie selbständig.",
-		"bindings": ["3.3"],
+		"bindings": ["3.3", "4.1"],
 		"paragraphs": [
 			"Textlogik bedeutet, dass die Gedanken eines Textes nachvollziehbar zusammenhängen. Prüfe beim Überarbeiten, ob sich Aussagen widersprechen, ob ein Gedankenschritt fehlt, ob Konnektoren wie „deshalb“ oder „jedoch“ die richtige Beziehung ausdrücken und ob klar ist, worauf sich Pronomen beziehen.",
 			"Gehe dabei in Durchgängen vor: Lies zuerst nur auf den Gedankengang, dann auf Verknüpfungen und Bezüge und zuletzt auf Sprache und Rechtschreibung. Markiere Problemstellen, bevor du sie änderst, und frage dich bei jeder Änderung, ob der Zusammenhang danach klarer ist."
@@ -852,7 +852,7 @@
 		"materialLabel": "Übungsmaterial",
 		"sourceIds": ["lehrplan"],
 		"takeaway": "Prüfe in getrennten Durchgängen Gedankengang, Verknüpfungen und Bezüge. Jeder Konnektor muss die Beziehung ausdrücken, die zwischen den Gedanken wirklich besteht.",
-		"lehrplan": "D9 · 3.3",
+		"lehrplan": "D9 · 3.3 / 4.1",
 		"check": {
 			"wrong": "Ob der Text möglichst lang ist",
 			"explanation": "Textlogik betrifft den Zusammenhang der Gedanken. Rechtschreibung prüfst du in einem eigenen, späteren Durchgang."
@@ -967,7 +967,7 @@
 					"Sie löscht den ganzen Satz."
 				],
 				"answer": "Sie prüft, ob „obwohl“ die gemeinte Beziehung ausdrückt, und nimmt die Änderung dann an.",
-				"feedback": "„Obwohl“ drückt den Gegensatz aus: Paula ist trotz der Bedeutung der Übung für den freien Tag."
+				"feedback": "„Obwohl“ drückt den Gegensatz aus: Paula ist für den freien Tag, auch wenn Übung wichtig ist."
 			}
 		],
 		"tasks": {

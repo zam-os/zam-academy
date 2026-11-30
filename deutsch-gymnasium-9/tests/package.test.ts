@@ -70,9 +70,9 @@ describe("Grade 9 Gymnasium package", () => {
 	it("pins the public lesson and card identifiers and an independent storage namespace", () => {
 		expect(LESSONS.map((lesson) => lesson.id)).toEqual(contract.lessons);
 		expect(LESSONS).toHaveLength(49);
-		expect(items).toHaveLength(98);
+		expect(items).toHaveLength(99);
 		const entries = [...cell.atoms, ...items];
-		expect(new Set(entries.map((entry) => entry.id)).size).toBe(147);
+		expect(new Set(entries.map((entry) => entry.id)).size).toBe(148);
 		expect(
 			entries.every((entry) => /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/.test(entry.id)),
 		).toBe(true);
@@ -86,7 +86,7 @@ describe("Grade 9 Gymnasium package", () => {
 		});
 		expect(STORAGE_KEY).toBe("deutsch_gym9_progress_v1");
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
-		expect(cell.description).toContain("49 Lektionen und 98 Wiederholungsfragen");
+		expect(cell.description).toContain("49 Lektionen und 99 Wiederholungsfragen");
 	});
 
 	it("maps each expectation bidirectionally and binds the MuG profile to its track", () => {
@@ -225,9 +225,17 @@ describe("Grade 9 Gymnasium package", () => {
 			}
 
 			const atom = cell.atoms.find(({ slug }) => slug === lesson.id);
-			expect(atom?.practice_items).toHaveLength(2);
+			// One point per card: the free-indirect-speech lesson splits its
+			// distinguishing features over three cards.
+			expect(atom?.practice_items).toHaveLength(
+				lesson.id === "d9-erlebte-rede" ? 3 : 2,
+			);
 			if (!atom) throw new Error("Missing atom");
-			const [fast, recall] = atom.practice_items as Item[];
+			const [fast, recall, ...more] = atom.practice_items as Item[];
+			for (const extra of more) {
+				expect(extra.tier).toBe("tier2_synthesis");
+				expect(extra.sample_solution?.length).toBeGreaterThan(35);
+			}
 			expect(fast).toMatchObject({
 				tier: "tier1_fast",
 				question: lesson.quiz.question,

@@ -22,7 +22,7 @@ The neighbouring curricula were fetched on the same day ([Grade 8](https://www.l
 
 ## Legacy review history
 
-Thomas approved the card mapping on 2026-11-30 in the Claude Code session that coordinates the Gymnasium 9 packages: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“. The approval was given before the mapping was drawn up and reached this package through the coordinating session. The [mapping](../deutsch-gymnasium-9/replaces-de-by.json) inventories all four items of the Grade 9 cell against a byte-exact LF snapshot (`de-by-gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik`, SHA-256 `8a4e7d6e…a201`, zam-os/zam at `9befcb94`).
+Thomas approved the card mapping on 2026-11-30 himself, in the chat of the Claude Code session that coordinates the Gymnasium 9 packages: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“. The approval was given before the mapping was drawn up and covers the history transfers of this mapping. The [mapping](../deutsch-gymnasium-9/replaces-de-by.json) inventories all four items of the Grade 9 cell against a byte-exact LF snapshot (`de-by-gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik`, SHA-256 `8a4e7d6e…a201`, zam-os/zam at `9befcb94`).
 
 | Old item | Category | Action | Successor | Reason |
 | --- | --- | --- | --- | --- |

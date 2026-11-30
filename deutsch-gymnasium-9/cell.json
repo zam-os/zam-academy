@@ -3,7 +3,7 @@
 	"tile_id": "zam-academy:deutsch-gymnasium-9",
 	"version": "2026.11.2",
 	"title": "Deutsch 9 Gymnasium (ZAM Academy)",
-	"description": "49 Lektionen und 98 Wiederholungsfragen für Deutsch in Jahrgangsstufe 9 am Gymnasium in Bayern, einschließlich des Profilbereichs am Musischen Gymnasium.",
+	"description": "49 Lektionen und 99 Wiederholungsfragen für Deutsch in Jahrgangsstufe 9 am Gymnasium in Bayern, einschließlich des Profilbereichs am Musischen Gymnasium.",
 	"publisher": "ZAM Academy",
 	"sources": [
 		{
@@ -917,15 +917,15 @@
 					"slug": "d9-erlebte-rede-check",
 					"tier": "tier1_fast",
 					"bloom_level": 2,
-					"question": "Woran erkennst du erlebte Rede?",
-					"concept": "Gedanken in der dritten Person, meist im Präteritum, ohne Redeeinleitung",
+					"question": "In welcher grammatischen Person stehen die Gedanken einer Figur in der erlebten Rede?",
+					"concept": "In der dritten Person",
 					"language": "de",
 					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Gedanken in der dritten Person, meist im Präteritum, ohne Redeeinleitung",
-							"Gedanken in der ersten Person im Präsens"
+							"In der dritten Person",
+							"In der ersten Person"
 						],
 						"correct_index": 0
 					}
@@ -935,11 +935,22 @@
 					"slug": "d9-erlebte-rede-recall",
 					"tier": "tier2_synthesis",
 					"bloom_level": 3,
-					"question": "Woran erkennst du einen inneren Monolog?",
-					"concept": "Gedanken in der ersten Person und im Präsens, ohne Redeeinleitung",
+					"question": "Was unterscheidet den inneren Monolog von der erlebten Rede?",
+					"concept": "Er steht in der ersten Person",
 					"language": "de",
 					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
-					"sample_solution": "Im inneren Monolog spricht die Figur ihre Gedanken unmittelbar aus, etwa „Wer weiß, dass ich hier bin?“. Es gibt kein „dachte sie“; Ich-Form und Präsens bringen die Leserin ganz nah an die Figur."
+					"sample_solution": "Im inneren Monolog sagt die Figur „ich“: „Wer weiß, dass ich hier bin?“ Die erlebte Rede gibt denselben Gedanken in der dritten Person wieder. Meist steht der Monolog außerdem im Präsens, die erlebte Rede im Präteritum."
+				},
+				{
+					"id": "01M8PVMFR7TSRYN0FT330VP3VG",
+					"slug": "d9-erlebte-rede-redeeinleitung",
+					"tier": "tier2_synthesis",
+					"bloom_level": 3,
+					"question": "Was unterscheidet die erlebte Rede vom Gedankenbericht?",
+					"concept": "Ihr fehlt eine Redeeinleitung wie „sie dachte“",
+					"language": "de",
+					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-erlebte-rede",
+					"sample_solution": "Der Gedankenbericht fasst zusammen: „Lena fragte sich, ob sie den Zettel zeigen sollte.“ Die erlebte Rede lässt die Einleitung weg und gibt den Gedanken unmittelbar wieder: „Sollte sie den Zettel zeigen?“"
 				}
 			]
 		},
@@ -2379,11 +2390,11 @@
 					"slug": "d9-naehe-distanz-recall",
 					"tier": "tier2_synthesis",
 					"bloom_level": 3,
-					"question": "Was kennzeichnet konzeptionell schriftliche Sprache?",
-					"concept": "Sie ist geplant, vollständig und genau, eine Sprache der Distanz",
+					"question": "Ist eine vorgelesene Radiomeldung konzeptionell mündlich oder konzeptionell schriftlich?",
+					"concept": "Konzeptionell schriftlich",
 					"language": "de",
 					"source_link": "https://academy.zam-os.org/deutsch-gymnasium-9/#lesson=d9-naehe-distanz",
-					"sample_solution": "Konzeptionell mündliche Sprache ist spontan und vertraut, mit Abkürzungen und unvollständigen Sätzen. Konzeptionell schriftliche Sprache ist geplant und genau, egal ob sie gesprochen oder geschrieben wird, etwa eine vorgelesene Radiomeldung."
+					"sample_solution": "Die Meldung wird gesprochen, ist also medial mündlich. Sie ist aber geplant, vollständig und genau formuliert: Sprache der Distanz und damit konzeptionell schriftlich."
 				}
 			]
 		},

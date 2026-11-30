@@ -1,6 +1,6 @@
 # Grade 9 German · Bavarian Gymnasium
 
-The package has 49 lessons with 98 ZAM practice cards. The four common units cover listening and speaking (9 lessons), reading and media (15), writing (11), and language and spelling (10). Four lessons form the profile area of the Musisches Gymnasium (MuG). The starting package version is 0.0 and Grade 9 teacher review is pending.
+The package has 49 lessons with 99 ZAM practice cards. The four common units cover listening and speaking (9 lessons), reading and media (15), writing (11), and language and spelling (10). Four lessons form the profile area of the Musisches Gymnasium (MuG). The starting package version is 0.0 and Grade 9 teacher review is pending.
 
 Each lesson has two explanatory paragraphs with a worked example, a key rule, three selectable model states with goals that start open, a quick check, two cases and a writing task on each of two levels with a model answer and a three-point self-assessment. Besides the text and sentence models, learners work with a scaled bar chart, two storyboards, two figure constellations, three timelines and a formal outline. The package ships no recordings: the two listening texts are read aloud by another person and stay folded until the learner opens them. Drafts and progress stay in the current browser profile under `deutsch_gym9_progress_v1`; a small marker next to every draft field explains this, and "Lokalen Fortschritt zurücksetzen" deletes the drafts too.
 

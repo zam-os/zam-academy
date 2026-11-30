@@ -36,7 +36,7 @@ chmodSync(join(bundle, "Start-Mac.command"), 0o755);
 chmodSync(join(bundle, "start-linux.sh"), 0o755);
 writeFileSync(
 	join(bundle, "README-START.txt"),
-	`ZAM ACADEMY · DEUTSCH 9 GYMNASIUM\n\n1. Extract this ZIP.\n2. Open ${app} in your browser or use the matching starter.\n\nNo installation, server or account is needed. The package contains 49 lessons,\n98 case decisions and guided and transfer tasks. All visuals are embedded.\nDrafts and progress remain in this browser.\n\nThe app uses model answers and self-assessment for writing. Class discussions,\ndebates, presentations, performances, independent research and complete works\ncomplement the app. The MuG profile adds a further complete book or film.\n\nVersion 0.0 indicates that teacher review is pending. The Academy catalog lists\n98 ZAM practice cards. Source links require a connection and open on a click.\n`,
+	`ZAM ACADEMY · DEUTSCH 9 GYMNASIUM\n\n1. Extract this ZIP.\n2. Open ${app} in your browser or use the matching starter.\n\nNo installation, server or account is needed. The package contains 49 lessons,\n98 case decisions and guided and transfer tasks. All visuals are embedded.\nDrafts and progress remain in this browser.\n\nThe app uses model answers and self-assessment for writing. Class discussions,\ndebates, presentations, performances, independent research and complete works\ncomplement the app. The MuG profile adds a further complete book or film.\n\nVersion 0.0 indicates that teacher review is pending. The Academy catalog lists\n99 ZAM practice cards. Source links require a connection and open on a click.\n`,
 );
 const zip = join(release, `${name}-offline.zip`);
 execFileSync("zip", ["-r", "-q", zip, name], { cwd: release });
