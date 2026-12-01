@@ -298,7 +298,7 @@ function atmosphereChart(v: ModelState): string {
   return diagram(
     "Absorption der Atmosphäre (schematisch)",
     any
-      ? `Blau: Überlagerung der eingeschalteten Gase. Bei 10 µm absorbieren sie zusammen etwa ${fmt(100 * atmosphereAbsorption(10.5, v), 0)} %, bei 15 µm etwa ${fmt(100 * atmosphereAbsorption(15, v), 0)} %.`
+      ? `Blau: Überlagerung der eingeschalteten Gase. Im atmosphärischen Fenster bei 11 µm absorbieren sie zusammen etwa ${fmt(100 * atmosphereAbsorption(11, v), 0)} %, bei 15 µm etwa ${fmt(100 * atmosphereAbsorption(15, v), 0)} %.`
       : "Ohne absorbierende Gase ist die Modellatmosphäre bei allen Wellenlängen durchlässig.",
     rect(lx(0.3), 24, lx(2) - lx(0.3), 8, "gold") +
       label("Sonnenlicht", lx(0.3), 18, "gold") +
@@ -943,7 +943,7 @@ function modelBody(kind: ModelKind, v: ModelState): string {
       const total = feedbackTotal(v.dt0, v.f);
       return bars(
         "Erwärmung durch Anstoß und Rückkopplung",
-        `Anstoß ${quantity(v.dt0, "K", 1)}; mit dem Faktor ${fmt(v.f, 1)} ergibt sich insgesamt ${quantity(total, "K", 2)}.`,
+        `Anstoß ${quantity(v.dt0, "K", 1)}; die Balken zeigen die ersten vier Runden. Mit dem Faktor ${fmt(v.f, 1)} nähert sich die Erwärmung nach unendlich vielen Runden dem Grenzwert ${quantity(total, "K", 2)}.`,
         [
           ...steps.map((value, n) => ({
             label: n ? `Runde ${n}` : "Anstoß",
@@ -951,7 +951,7 @@ function modelBody(kind: ModelKind, v: ModelState): string {
             text: fmt(value, 2),
             colour: (n ? "gold" : "blue") as "gold" | "blue",
           })),
-          { label: "Summe", value: total, text: fmt(total, 2), colour: "pink" },
+          { label: "Grenzwert", value: total, text: fmt(total, 2), colour: "pink" },
         ],
         5,
         "lab-svg",

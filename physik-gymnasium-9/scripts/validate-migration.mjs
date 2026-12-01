@@ -14,7 +14,7 @@ const mapping = JSON.parse(read("replaces-de-by.json"));
 const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 
 assert.equal(mapping.status, "approved");
-assert.equal(mapping.approved, "2026-11-30");
+assert.equal(mapping.approved, "2026-12-01");
 const legacyTiles = mapping.sources.map((source) => {
   const bytes = read(source.file);
   assert.equal(createHash("sha256").update(bytes).digest("hex"), source.sha256, source.file);

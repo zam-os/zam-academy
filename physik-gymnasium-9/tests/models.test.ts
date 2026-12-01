@@ -170,3 +170,20 @@ it("uses the values of the lesson examples", () => {
       expect(s.potential + s.kinetic + s.inner).toBeCloseTo(100, 9);
     }
 });
+
+it("names the wavelength it computes and calls the infinite sum a limit", () => {
+  // The caption reads the absorption at the wavelength it names.
+  const atmosphere = visibleText(
+    renderModelOutput("atmosphaere", { h2o: 1, co2: 1, o3: 1 }),
+  );
+  expect(atmosphere).toContain(
+    `bei 11 µm absorbieren sie zusammen etwa ${Math.round(100 * atmosphereAbsorption(11, { h2o: 1, co2: 1, o3: 1 }))} %`,
+  );
+  // The bars show the first rounds; the last bar is the limit, not their sum.
+  const feedback = visibleText(
+    renderModelOutput("rueckkopplung", { dt0: 1, f: 0.5 }),
+  );
+  expect(feedback).toContain("Grenzwert");
+  expect(feedback).not.toContain("Summe");
+  expect(feedback).toContain("dem Grenzwert 2 K");
+});

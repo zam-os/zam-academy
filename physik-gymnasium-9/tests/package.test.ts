@@ -440,7 +440,7 @@ describe("ZAM", () => {
     );
     expect(oldIds).toHaveLength(16);
     expect(mapping.status).toBe("approved");
-    expect(mapping.approved).toBe("2026-11-30");
+    expect(mapping.approved).toBe("2026-12-01");
     expect(mapping.source).toContain("Ich gebe die Kartenzuordnung frei");
     expect(mapping.source).toContain(
       "ich nehme auch die Vorschläge zur Nachbarschaft an",

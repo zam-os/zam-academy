@@ -266,10 +266,10 @@
       "1": {
         "prompt": "Erhöhe im Modell die Dämmung von 0 cm in Schritten bis 20 cm. Beschreibe, wie der Wärmestrom durch die Wand abnimmt, und berechne ihn für 8 cm Dämmung selbst.",
         "hints": [
-          "R = 0,04 K/W + d / (0,04 W/(m · K) · 10 m²)",
+          "R = 0,04 K/W + d / (0,04 W/(m · K) · 10 m²); setze d in Metern ein.",
           "Φ = 20 K / R"
         ],
-        "model": "Schon wenige Zentimeter senken den Wärmestrom stark, später wird die Abnahme kleiner. Für 8 cm: R = 0,04 K/W + 0,08 m / 0,4 W/K = 0,04 K/W + 0,2 K/W = 0,24 K/W, also Φ = 20 K / 0,24 K/W ≈ 83 W statt 500 W ohne Dämmung.",
+        "model": "Schon wenige Zentimeter senken den Wärmestrom stark, später wird die Abnahme kleiner. Für 8 cm: 0,04 W/(m · K) · 10 m² = 0,4 W · m/K, also R = 0,04 K/W + 0,08 m / (0,4 W · m/K) = 0,04 K/W + 0,2 K/W = 0,24 K/W, also Φ = 20 K / 0,24 K/W ≈ 83 W statt 500 W ohne Dämmung.",
         "criteria": [
           "Abnehmenden Effekt beschrieben",
           "Reihenschaltung der Widerstände genutzt",

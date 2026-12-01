@@ -45,7 +45,7 @@ Each link was fetched on 2026-11-30 and its page title read from the HTML:
 
 ## Legacy card migration
 
-Thomas approved the card mapping in the Claude Code session coordinating the Gymnasium 9 packages on 2026-11-30 („Ich gebe die Kartenzuordnung frei“) and, in the same session, the neighbouring-grade proposals („ich nehme auch die Vorschläge zur Nachbarschaft an“). Both statements were given before the mapping was drawn up.
+Thomas approved the card mapping in the Claude Code session coordinating the Gymnasium 9 packages on 2026-11-30 („Ich gebe die Kartenzuordnung frei“) and, in the same session, the neighbouring-grade proposals („ich nehme auch die Vorschläge zur Nachbarschaft an“). Both statements were given before the mapping was drawn up. On 2026-12-01, in the Claude Code session that reviewed and merged PR 244, he confirmed the finished mapping („Freigabe für Kartenübernahme ist erteilt“); `approved` carries that date.
 
 The [approved mapping](../physik-gymnasium-9/replaces-de-by.json) inventories 16 items in four legacy cells from zam-os/zam at commit `9befcb94`. Byte-exact LF snapshots with their SHA-256 sit in `physik-gymnasium-9/tests/fixtures/`.
 
