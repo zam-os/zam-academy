@@ -37,6 +37,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | French 8 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-8/`](franzoesisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-8` |
 | French 6 Gymnasium (Bavaria, 1. FS) | [`franzoesisch-gymnasium-6/`](franzoesisch-gymnasium-6/) | https://academy.zam-os.org/franzoesisch-gymnasium-6/ | `zam-academy:franzoesisch-gymnasium-6` |
 | French 5 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-5/`](franzoesisch-gymnasium-5/) | https://academy.zam-os.org/franzoesisch-gymnasium-5/ | `zam-academy:franzoesisch-gymnasium-5` |
+| French 9 Gymnasium (Bavaria, second foreign language) | [`franzoesisch-gymnasium-9/`](franzoesisch-gymnasium-9/) | https://academy.zam-os.org/franzoesisch-gymnasium-9/ | `zam-academy:franzoesisch-gymnasium-9` |
 | Englisch 5 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-5/`](englisch-mittelschule-5/) | https://academy.zam-os.org/englisch-mittelschule-5/ | `zam-academy:englisch-mittelschule-5` |
 | Englisch 6 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-6/`](englisch-mittelschule-6/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-6` |
 | Grade 8 English, Bavarian Mittelschule (LehrplanPLUS) | [`englisch-mittelschule-8/`](englisch-mittelschule-8/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-8` |
@@ -288,6 +289,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 8 Gymnasium (first foreign language): cd franzoesisch-gymnasium-8 (dev server on :5308)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
+# French 9 Gymnasium: cd franzoesisch-gymnasium-9 (dev server on :5256)
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)

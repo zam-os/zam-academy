@@ -1,0 +1,54 @@
+{
+	"schema": 1,
+	"status": "proposal-only",
+	"approved": null,
+	"source_repository": "https://github.com/zam-os/zam",
+	"source": "Inventory checked on 2026-12-01 in tests/fixtures/curriculum/ and src/kernel/library/bundled-cells.ts of zam-os/zam: one French Gymnasium grade 9 legacy cell with four items (J01-J04). Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried to avoid double-mapping; whether any of their topics belong to this grade 9 mapping is a question for Thomas in the PR. No history transfer is proposed or approved here.",
+	"source_commit": "e6a235f75fe87b9d57af38bd61011027b891492c",
+	"sources": [
+		{
+			"file": "tests/fixtures/curriculum/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
+			"tile_id": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"version": "2026.08.1",
+			"sha256": "05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J01",
+			"de_by_question": "Welcher Ausdruck verlangt im Französischen zwingend den Modus 'Subjonctif' im folgenden Nebensatz mit que?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Subjonctif is a grade 10 target in the current LehrplanPLUS, not grade 9; no successor is claimed and the old card stays active until Thomas decides."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J02",
+			"de_by_question": "Systematisiere den Subjonctif / Conditionnel und Si-Sätze (mehrteilige Aufgabe, siehe altes Item).",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Subjonctif systematics are grade 10 content; no successor is claimed and the old card stays active until Thomas decides."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J03",
+			"de_by_question": "Welche Zeitform folgt im französischen Si-Satz Typ II (Irrealis der Gegenwart) direkt auf die Konjunktion 'si'?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Si type II overlaps the grade 9 core (f9-si-types), but the A/B/C category and any successor require Thomas's explicit approval; until then the old card stays active."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
+			"de_by_id": "01K8G9M0000000000000000J04",
+			"de_by_question": "Systematisiere den Subjonctif / Conditionnel und Si-Sätze (mehrteilige Aufgabe, siehe altes Item).",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Conditionnel and si types I-III overlap the grade 9 core (f9-si-types), but the A/B/C category and any successor require Thomas's explicit approval; until then the old card stays active."
+		}
+	]
+}
