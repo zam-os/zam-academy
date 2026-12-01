@@ -1,0 +1,431 @@
+[
+	{
+		"id": "e9-short-story",
+		"stage": "literature",
+		"title": "The medal: an open ending",
+		"skill": "Eine Kurzgeschichte erschließen, Figuren, Wendepunkt und offenes Ende deuten und eine Fortsetzung schreiben.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Kurzgeschichten (short stories) sind kurz, haben wenige Figuren und eine überschaubare Handlung und spielen oft in kurzer Zeit. Sie beginnen häufig mitten im Geschehen und enden offen: Du sollst selbst weiterdenken.",
+			"Achte auf den Wendepunkt (turning point), an dem sich für die Hauptfigur etwas ändert, und auf die Erzählperspektive. Ein first-person narrator erzählt als Ich, ein third-person narrator erzählt von außen über he oder she.",
+			"Einen ersten Deutungsversuch begründest du mit einer Textstelle: Maybe Sam forgives his brother, because he does not shout at him and writes him a note instead. Beim Weiterschreiben bleibst du bei Figuren, Ort und Ton der Geschichte."
+		],
+		"material": "The Medal. Sam found the medal on the kitchen floor, bent in the middle. His brother Josh stood by the door, his face red. ‘I only wanted to try it on,’ Josh said. Sam had trained for two years for that swimming race. He said nothing. He picked up the medal and went to his room. Through the wall he could hear Josh crying. Sam looked at the medal for a long time. Then he took a pencil and wrote something on a piece of paper. He folded it, opened his door and slid the paper under Josh’s door. Then he waited.",
+		"materialLabel": "Originalkurzgeschichte",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the story have an open ending?",
+			"answer": "We never learn what Sam wrote or how Josh reacts.",
+			"wrong": [
+				"The story tells us how Josh reacts to the note.",
+				"The story ends when the brothers make up."
+			],
+			"explanation": "Der Inhalt des Zettels und Joshs Reaktion bleiben offen; die Leserinnen und Leser deuten selbst."
+		},
+		"takeaway": "Short story: wenige Figuren, kurze Zeit, Beginn mitten im Geschehen, Wendepunkt, oft offenes Ende · Deutungen mit einer Textstelle begründen · eine Fortsetzung passt zu Figuren und Ton.",
+		"practice": [
+			{
+				"prompt": "The story is told by a ___-person narrator. (Erzählperspektive, Zahl als Wort)",
+				"answers": [
+					"third"
+				],
+				"feedback": "Der Erzähler spricht von Sam als he: ein third-person narrator."
+			},
+			{
+				"prompt": "Sam had trained for two years for that swimming ___. (Wettkampf)",
+				"answers": [
+					"race"
+				],
+				"feedback": "Der Satz zeigt, wie viel Sam die Medaille bedeutet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Answer in three sentences: How does Sam feel when he finds the medal? What is the turning point? What could the note say? Use evidence from the text.",
+				"model": "At first Sam is probably shocked and angry, because he says nothing and leaves the kitchen. The turning point comes when he hears Josh crying and takes a pencil. The note could say ‘It’s okay’, because Sam slides it under Josh’s door instead of shouting at him.",
+				"criteria": [
+					"Gefühl und Wendepunkt sind mit dem Text belegt.",
+					"Die Vermutung zum Zettel ist begründet.",
+					"Vorsichtige Wörter wie probably oder could kennzeichnen Deutungen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a continuation or an alternative ending of about 100 words from Josh’s point of view. Keep the characters and the mood.",
+				"model": "I heard the paper slide across the floor and stared at it for a while. My hands were shaking when I opened it. There were only four words: ‘Let’s fix it together.’ I wiped my face and knocked on Sam’s door. He was sitting on his bed with the medal. Without a word, he held out one end, and I took it. We pressed slowly, and the medal bent back until it was almost straight. ‘Almost as good as new,’ Sam said. I knew it wasn’t, but I smiled anyway.",
+				"criteria": [
+					"Die Fortsetzung ist aus Joshs Sicht in der Ich-Form erzählt.",
+					"Figuren, Ort und Stimmung passen zur Geschichte.",
+					"Ein Detail aus dem Original wird aufgegriffen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Bausteine der Kurzgeschichte",
+				"pieces": [
+					{
+						"id": "opening",
+						"label": "Sudden opening",
+						"note": "Die Geschichte beginnt direkt mit der verbogenen Medaille."
+					},
+					{
+						"id": "turning",
+						"label": "Turning point",
+						"note": "Sam hört Josh weinen und greift zum Stift."
+					},
+					{
+						"id": "ending",
+						"label": "Open ending",
+						"note": "Was auf dem Zettel steht, bleibt offen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ending",
+					"label": "Sam schiebt den Zettel unter die Tür und wartet.",
+					"explanation": "Die Geschichte endet, bevor wir Joshs Reaktion erfahren."
+				},
+				{
+					"answer": "opening",
+					"label": "Ohne Vorgeschichte findet Sam die verbogene Medaille.",
+					"explanation": "Kurzgeschichten beginnen oft mitten im Geschehen."
+				},
+				{
+					"answer": "turning",
+					"label": "Sam ändert sein Verhalten, nachdem er Josh weinen hört.",
+					"explanation": "Hier wendet sich die Handlung: Sam schreibt, statt zu schweigen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-short-play",
+		"stage": "literature",
+		"title": "The last bus: a scene on stage",
+		"skill": "Eine kurze Theaterszene lesen und spielen: Regieanweisungen, Dialog und Konflikt erkennen und eine Rolle gestalten.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein Theaterstück besteht fast nur aus Dialog. Was die Figuren fühlen, zeigt sich in dem, was sie sagen und tun. Regieanweisungen (stage directions) stehen meist kursiv oder in Klammern und sagen, wie gesprochen oder gespielt wird.",
+			"Kurze Stücke (short plays) drehen sich oft um einen Konflikt zwischen wenigen Figuren. Frage: Was will jede Figur? Was steht ihr im Weg? Wo spitzt sich der Konflikt zu?",
+			"Wenn du eine Rolle spielst, nutze Stimme, Pausen, Blick und Haltung. Eine Pause vor einer wichtigen Antwort kann mehr zeigen als viele Worte."
+		],
+		"material": "The Last Bus\n\n(A bus stop at night. MAYA (15) checks her phone. LEO (15) runs in.)\nLEO: (out of breath) Did I miss it?\nMAYA: (without looking up) Two minutes ago.\nLEO: You could have asked the driver to wait!\nMAYA: (finally looks at him) Like you waited for me at the party?\n(Pause.)\nLEO: (quietly) That wasn’t … I didn’t know you were still there.\nMAYA: (puts her phone away) Well. Now we’re both here.\n(The lights fade.)",
+		"materialLabel": "Originalszene: The Last Bus",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do the words in brackets, such as ‘(quietly)’, tell the actors?",
+			"answer": "How to speak or act.",
+			"wrong": [
+				"What the audience should say.",
+				"Where the next scene takes place."
+			],
+			"explanation": "Stage directions geben an, wie gesprochen und gespielt wird."
+		},
+		"takeaway": "Short play: Dialog und stage directions, wenige Figuren, ein Konflikt, eine Zuspitzung · beim Spielen Stimme, Pause, Blick und Haltung bewusst einsetzen.",
+		"practice": [
+			{
+				"prompt": "Words like ‘(quietly)’ are called stage ___. (Anweisungen)",
+				"answers": [
+					"directions"
+				],
+				"feedback": "Stage directions stehen in Klammern oder kursiv."
+			},
+			{
+				"prompt": "Maya is hurt because Leo didn’t ___ for her at the party. (warten)",
+				"answers": [
+					"wait"
+				],
+				"feedback": "Like you waited for me at the party? zeigt den eigentlichen Konflikt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe the conflict between Maya and Leo in three sentences and name the moment when it becomes clear.",
+				"model": "On the surface, the conflict is about the missed bus. In fact, Maya is hurt because Leo left the party without her. This becomes clear when she asks, ‘Like you waited for me at the party?’ and there is a pause.",
+				"criteria": [
+					"Der vordergründige und der eigentliche Konflikt sind unterschieden.",
+					"Die Schlüsselstelle ist zitiert.",
+					"Die Pause ist als Signal gedeutet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write the next part of the scene (six to eight lines) with at least three stage directions. Then rehearse it with a partner.",
+				"model": "LEO: (sits down on the bench) The next bus comes in forty minutes. MAYA: (sighs) Great. LEO: (after a pause) I looked for you, you know. I thought you’d already gone. MAYA: (looks at him) You could have texted. LEO: (takes out his phone and shows her the screen) I did. Three times. MAYA: (reads, then laughs softly) My battery died at nine.",
+				"criteria": [
+					"Die Fortsetzung enthält mindestens drei Regieanweisungen.",
+					"Der Konflikt entwickelt sich glaubwürdig weiter.",
+					"Die Sprache passt zu den Figuren."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was zeigt die Szene?",
+				"pieces": [
+					{
+						"id": "direction",
+						"label": "Stage direction",
+						"note": "Sagt, wie gespielt wird, zum Beispiel (quietly)."
+					},
+					{
+						"id": "surface",
+						"label": "Surface conflict",
+						"note": "Der verpasste Bus."
+					},
+					{
+						"id": "real",
+						"label": "Real conflict",
+						"note": "Die Party, auf der Leo nicht auf Maya gewartet hat."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "direction",
+					"label": "Maya steckt ihr Handy weg.",
+					"explanation": "(puts her phone away) ist eine Regieanweisung: Maya wendet sich Leo zu."
+				},
+				{
+					"answer": "real",
+					"label": "Worum geht es Maya wirklich?",
+					"explanation": "Sie ist verletzt, weil Leo auf der Party nicht auf sie gewartet hat."
+				},
+				{
+					"answer": "surface",
+					"label": "Worüber streiten die beiden zu Beginn?",
+					"explanation": "Zuerst geht es scheinbar nur um den verpassten Bus."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-poem-song",
+		"stage": "literature",
+		"title": "Lines that rhyme",
+		"skill": "Gedichte und Songtexte mit Fachbegriffen beschreiben und ihre Wirkung deuten.",
+		"bindings": [
+			"1.2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein Gedicht (poem) ist in Verse (lines) und Strophen (stanzas) gegliedert. Ein Songtext hat oft Strophen (verses) und einen Refrain (chorus), der sich wiederholt. Die Stimme, die im Gedicht spricht, heißt speaker. Sie kann eine erfundene Figur sein.",
+			"Wichtige Mittel sind Reim (rhyme), Wiederholung (repetition), der Vergleich mit like oder as (simile) und die Metapher (metaphor), die etwas ohne like gleichsetzt: My heart is a drum. Beschreibe immer auch die Wirkung.",
+			"So gehst du beim Deuten vor: Mittel benennen, Textstelle zitieren, Wirkung erklären. The metaphor ‘silver lines of light’ makes the rails look beautiful, although they take someone away."
+		],
+		"material": "Summer at the Station\n\nThe train is late, the air is hot,\nthe clock ticks like a nervous heart.\nI hold the ticket you forgot:\none more day, and we’re apart.\n\nThe rails are silver lines of light\nthat pull you far from me tonight.",
+		"materialLabel": "Originalgedicht",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "‘The clock ticks like a nervous heart.’ Which device is this?",
+			"answer": "A simile.",
+			"wrong": [
+				"A metaphor.",
+				"A rhetorical question."
+			],
+			"explanation": "Der Vergleich mit like macht die Zeile zu einem simile; eine Metapher setzt ohne like gleich."
+		},
+		"takeaway": "Gedicht und Song: line, stanza, verse, chorus, speaker · rhyme, repetition, simile (like oder as), metaphor · deuten: Mittel nennen, zitieren, Wirkung erklären.",
+		"practice": [
+			{
+				"prompt": "‘The rails are silver lines of light’ is a ___. (Gleichsetzung ohne like)",
+				"answers": [
+					"metaphor"
+				],
+				"feedback": "Die Schienen werden ohne like mit Lichtstreifen gleichgesetzt."
+			},
+			{
+				"prompt": "In a song, the part that is repeated is the ___. (Refrain)",
+				"answers": [
+					"chorus"
+				],
+				"feedback": "Der chorus wiederholt sich zwischen den Strophen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe the poem in three sentences: the speaker’s situation, one device with a quotation and its effect.",
+				"model": "The speaker is waiting at a hot station and will soon be separated from someone. The simile ‘the clock ticks like a nervous heart’ shows how tense the speaker feels. The rhymes make the poem sound like a song, so the sad mood is easy to remember.",
+				"criteria": [
+					"Die Situation ist richtig erfasst.",
+					"Ein Mittel ist benannt und zitiert.",
+					"Die Wirkung ist erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose an English song you like. Describe its chorus and one image or comparison, and explain how the song makes you feel. Quote no more than one line.",
+				"model": "In the song I chose, the chorus repeats one short line three times. This repetition makes the song feel energetic, as if the singer cannot stop. In one verse, the singer compares the city at night to an ocean, which creates a feeling of being small and free at the same time. Whenever I hear the chorus, I feel like going for a run.",
+				"criteria": [
+					"Der Refrain ist beschrieben.",
+					"Ein Bild oder Vergleich ist benannt und gedeutet.",
+					"Die eigene Wirkung ist begründet, ohne den Text abzuschreiben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welches Mittel steckt in der Zeile?",
+				"pieces": [
+					{
+						"id": "simile",
+						"label": "Simile",
+						"note": "Ein Vergleich mit like oder as."
+					},
+					{
+						"id": "metaphor",
+						"label": "Metaphor",
+						"note": "Eine Gleichsetzung ohne like."
+					},
+					{
+						"id": "rhyme",
+						"label": "Rhyme",
+						"note": "Gleicher Klang am Zeilenende."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rhyme",
+					"label": "light und tonight am Ende der letzten Zeilen",
+					"explanation": "Die gleichen Klänge am Zeilenende bilden einen Reim."
+				},
+				{
+					"answer": "simile",
+					"label": "the clock ticks like a nervous heart",
+					"explanation": "Like verbindet die Uhr mit einem nervösen Herzen: ein Vergleich."
+				},
+				{
+					"answer": "metaphor",
+					"label": "Die Schienen werden mit Lichtstreifen gleichgesetzt.",
+					"explanation": "Ohne like entsteht eine Metapher."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-film-character",
+		"stage": "literature",
+		"title": "How a film shows a character",
+		"skill": "In einer Filmsequenz erkennen, wie Bild, Ton und Reaktionen anderer eine Figur zeichnen, und Untertitel gezielt nutzen.",
+		"bindings": [
+			"1.1",
+			"3"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Filme zeigen Figuren direkt und indirekt. Direkt sagt jemand, wie eine Figur ist. Indirekt erfährst du es durch Kleidung, Handlungen, Sprache, Mimik und durch die Art, wie andere auf sie reagieren.",
+			"Auch filmische Mittel zeichnen Figuren: Eine Nahaufnahme (close-up) zeigt Gefühle im Gesicht; Musik kann Spannung oder Wärme erzeugen; Licht kann eine Figur freundlich oder bedrohlich wirken lassen.",
+			"Untertitel (subtitles) helfen bei schnellen Dialogen. Schau eine Szene zuerst mit englischen Untertiteln, um alles zu verstehen, und dann ohne, um auf Bild und Ton zu achten."
+		],
+		"material": "Shot 1: A long shot of a crowded school corridor. Everyone is laughing and talking. Shot 2: A close-up of Ava’s face. She is looking at the floor, and her headphones are on. Quiet piano music starts. Shot 3: A boy bumps into her; her notebook falls, and drawings of birds spill out. Shot 4: A girl kneels down, picks up a drawing and says, ‘Wow, did you draw this?’ Ava smiles for the first time. The music becomes warmer.",
+		"materialLabel": "Storyboard einer Originalszene",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How do we learn that Ava is talented?",
+			"answer": "Another character admires her drawing.",
+			"wrong": [
+				"Ava tells everyone that she is talented.",
+				"A narrator says it in a voice-over."
+			],
+			"explanation": "Wir erfahren es indirekt, durch die Reaktion einer anderen Figur."
+		},
+		"takeaway": "Figurenzeichnung im Film: direkt (jemand sagt es) und indirekt (Aussehen, Handlung, Sprache, Reaktionen) · Mittel: close-up, Musik, Licht · Untertitel erst nutzen, dann weglassen.",
+		"practice": [
+			{
+				"prompt": "A shot that shows a face from very near is a ___. (Nahaufnahme)",
+				"answers": [
+					"close-up",
+					"close up",
+					"closeup"
+				],
+				"feedback": "Ein close-up zeigt Gefühle im Gesicht."
+			},
+			{
+				"prompt": "The words at the bottom of the screen are ___. (Untertitel)",
+				"answers": [
+					"subtitles"
+				],
+				"feedback": "Subtitles helfen bei schnellen Dialogen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe Ava in three sentences: one thing we see, one thing we hear and what both tell us about her.",
+				"model": "In a close-up we see Ava looking at the floor with her headphones on. We hear quiet piano music, which makes her seem lonely. This tells us that she is shy and feels alone at school.",
+				"criteria": [
+					"Ein Bildelement und ein Tonelement sind genannt.",
+					"Beide werden auf Avas Charakter bezogen.",
+					"Die Beschreibung steht im simple present."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a short scene (four shots) that introduces a new character without saying directly what he or she is like. Describe each shot and explain the effect.",
+				"model": "Shot 1: A long shot of an empty football pitch in the rain. Shot 2: A boy kicks a ball at the goal again and again, alone. Shot 3: A close-up of his muddy shoes and his determined face. Shot 4: The coach watches from a window and nods. Effect: Without words, we learn that the boy is determined and hard-working, and the coach’s nod suggests that his effort will be noticed.",
+				"criteria": [
+					"Vier Einstellungen sind beschrieben.",
+					"Die Figur wird indirekt charakterisiert.",
+					"Die Wirkung der Mittel ist erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "film-character"
+			},
+			"goals": [
+				{
+					"answer": "reaction",
+					"label": "Woran erkennst du, dass Ava ein Talent hat, obwohl sie es nicht sagt?",
+					"explanation": "Das Mädchen bewundert die Zeichnung; die Reaktion zeigt Avas Talent."
+				},
+				{
+					"answer": "closeup",
+					"label": "Was zeigt dir Avas Unsicherheit am deutlichsten?",
+					"explanation": "Die Nahaufnahme zeigt ihren gesenkten Blick und die Kopfhörer."
+				},
+				{
+					"answer": "music",
+					"label": "Was verändert sich hörbar, als Ava lächelt?",
+					"explanation": "Die Musik wird wärmer und unterstreicht den Stimmungswechsel."
+				}
+			]
+		}
+	}
+]
