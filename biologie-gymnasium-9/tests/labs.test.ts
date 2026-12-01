@@ -53,11 +53,59 @@ it("keeps earlier exploration goals checked after changing controls", () => {
   expect(trackedGoals(def, state).map((goal) => goal.met)).toEqual([true, true, false]);
 });
 
-it("verifies complementary DNA base pairing and soil water retention order", () => {
-  const dnaState = LABS.dna.init();
-  applyControl(dnaState, "seq", "ATGCCA");
-  applyControl(dnaState, "mode", "richtig");
-  expect(LABS.dna.readout(dnaState)).toContain("TGCGGT".replace("GCGGT", "ACGGT"));
+it("verifies complementary DNA base pairing, percentages, karyogram counts, selection progression and soil water retention", () => {
+  const dnaAt = LABS.dna.init();
+  applyControl(dnaAt, "seq", "ATGCCA");
+  applyControl(dnaAt, "mode", "richtig");
+  expect(LABS.dna.readout(dnaAt)).toContain("ATGCCA und TACGGT");
+  for (const base of ["A: 25 %", "T: 25 %", "G: 25 %", "C: 25 %"]) {
+    expect(LABS.dna.draw(dnaAt)).toContain(base);
+  }
+  expect(LABS.dna.goals(dnaAt).map((g) => g.met)).toEqual([true, false, false]);
+
+  const dnaAtRich = { ...dnaAt };
+  applyControl(dnaAtRich, "seq", "AATTCG");
+  expect(LABS.dna.readout(dnaAtRich)).toContain("AATTCG und TTAAGC");
+  for (const base of ["A: 33 %", "T: 33 %", "G: 17 %", "C: 17 %"]) {
+    expect(LABS.dna.draw(dnaAtRich)).toContain(base);
+  }
+  expect(LABS.dna.goals(dnaAtRich).map((g) => g.met)).toEqual([false, true, false]);
+
+  const dnaGcRich = { ...dnaAt };
+  applyControl(dnaGcRich, "seq", "GGCCAT");
+  expect(LABS.dna.readout(dnaGcRich)).toContain("GGCCAT und CCGGTA");
+  for (const base of ["A: 17 %", "T: 17 %", "G: 33 %", "C: 33 %"]) {
+    expect(LABS.dna.draw(dnaGcRich)).toContain(base);
+  }
+  expect(LABS.dna.goals(dnaGcRich).map((g) => g.met)).toEqual([false, false, true]);
+
+  const dnaGcWrong = { ...dnaGcRich };
+  applyControl(dnaGcWrong, "mode", "falsch");
+  expect(LABS.dna.readout(dnaGcWrong)).toContain("G–G");
+  expect(LABS.dna.readout(dnaGcWrong)).not.toContain("A kann nicht mit A paaren");
+
+  const karyoReg = LABS.karyogramm.init();
+  expect(LABS.karyogramm.draw(karyoReg)).toContain("Paare 1–20 &amp; 22");
+  expect(LABS.karyogramm.draw(karyoReg)).toContain("42 Autosomen");
+  expect(LABS.karyogramm.draw(karyoReg)).toContain("2 Kopien (regulär)");
+  expect(LABS.karyogramm.readout(karyoReg)).toContain("44 Autosomen und 2 Gonosomen");
+  const karyoTri = { ...karyoReg };
+  applyControl(karyoTri, "meiosis", "fehler");
+  expect(LABS.karyogramm.draw(karyoTri)).toContain("3 Kopien (Trisomie 21)");
+  expect(LABS.karyogramm.readout(karyoTri)).toContain("45 Autosomen und 2 Gonosomen");
+
+  const selLight = LABS.selektion.init();
+  expect(LABS.selektion.readout(selLight)).toContain("10 helle und 10 dunkle Käfer");
+  applyControl(selLight, "bg", "hell");
+  applyControl(selLight, "gen", 6);
+  expect(LABS.selektion.readout(selLight)).toContain("17 helle und 3 dunkle Käfer");
+  applyControl(selLight, "gen", 8);
+  expect(LABS.selektion.readout(selLight)).toContain("19 helle und 1 dunkle Käfer");
+
+  const selDark = { ...selLight };
+  applyControl(selDark, "bg", "dunkel");
+  applyControl(selDark, "gen", 6);
+  expect(LABS.selektion.readout(selDark)).toContain("3 helle und 17 dunkle Käfer");
 
   const sand = LABS.bodenwasser.init();
   applyControl(sand, "soil", "sand");

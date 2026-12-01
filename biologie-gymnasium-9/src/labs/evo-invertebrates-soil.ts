@@ -55,6 +55,13 @@ export const fossilien: LabDef = {
   },
 };
 
+function darkBeetleCount(variant: string, bg: string, gen: number): number {
+  if (variant !== "ja") return 0;
+  return bg === "dunkel"
+    ? Math.min(19, Math.round(10 + gen * 1.15))
+    : Math.max(1, Math.round(10 - gen * 1.15));
+}
+
 export const selektion: LabDef = {
   title: "Variabilität und Selektion über Generationen",
   prompt: "Wähle Untergrund und genetische Ausgangsvielfalt und verfolge den Populationswandel über bis zu 8 Generationen.",
@@ -62,7 +69,7 @@ export const selektion: LabDef = {
   controls: () => [
     choice("var", "Erbliche Farbunterschiede zu Beginn", [
       ["nein", "Nur helle Käfer (keine Variabilität)"],
-      ["ja", "Gemischt: 18 hell + 2 dunkel"],
+      ["ja", "Gemischt: 10 hell + 10 dunkel"],
     ]),
     choice("bg", "Waldbodenfarbe (Selektion durch Vögel)", [
       ["hell", "Heller Sandboden"],
@@ -77,10 +84,7 @@ export const selektion: LabDef = {
   ],
   draw: (s) => {
     const g = Number(s.gen);
-    let dark = 0;
-    if (s.var === "ja") {
-      dark = s.bg === "dunkel" ? Math.min(19, Math.round(2 + g * 2.1)) : Math.max(1, Math.round(2 - g * 0.15));
-    }
+    const dark = darkBeetleCount(String(s.var), String(s.bg), g);
     const light = 20 - dark;
     return svg(
       640,
@@ -103,7 +107,7 @@ export const selektion: LabDef = {
     if (s.var === "nein")
       return "Keine genetische Variabilität vorhanden: Auch über viele Generationen auf dunklem Boden kann sich kein dunkler Typ anreichern.";
     const g = Number(s.gen);
-    const dark = s.bg === "dunkel" ? Math.min(19, Math.round(2 + g * 2.1)) : Math.max(1, Math.round(2 - g * 0.15));
+    const dark = darkBeetleCount(String(s.var), String(s.bg), g);
     return `Generation ${fmtDe(g)} auf ${s.bg === "dunkel" ? "dunklem" : "hellem"} Boden: ${fmtDe(20 - dark)} helle und ${fmtDe(dark)} dunkle Käfer.`;
   },
 };

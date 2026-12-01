@@ -221,6 +221,10 @@ async function assertCourse(theme, width) {
         figures: document.querySelectorAll("#main .lesson-figure").length,
         expButtons: document.querySelectorAll("#main .exp-btn").length,
         expParts: document.querySelectorAll("#main .exp-part").length,
+        stageIconOk: (() => {
+          const box = document.querySelector("#main .lesson-heading .stage-inline-icon svg")?.getBoundingClientRect();
+          return !!box && box.width > 10 && box.width <= 28 && box.height > 10 && box.height <= 28;
+        })(),
         choices: document.querySelectorAll("#main [data-choice]").length,
         workshop: !!document.querySelector("#main #check-workshop"),
         lab: document.querySelector("#main [data-lab]")?.dataset.lab ?? null,
@@ -237,6 +241,7 @@ async function assertCourse(theme, width) {
           figures: lesson.figures.length,
           expButtons: lesson.figures.length * 4,
           expParts: lesson.figures.length * 4,
+          stageIconOk: true,
           choices: 3,
           workshop: true,
           lab: lesson.lab ?? null,
@@ -246,6 +251,9 @@ async function assertCourse(theme, width) {
         `${lesson.id} level ${level}, ${theme}, ${width}px`,
       );
       if (saveScreenshots && width === 1280 && level === 1) {
+        if (["b9-dna-modell", "b9-genommutationen", "b9-evolutionsfaktoren"].includes(lesson.id)) {
+          await screenshot(`lesson-${lesson.id}-${theme}`);
+        }
         if (lesson.lab) await screenshotAt(`lab-${lesson.id}-${theme}`, ".lab");
         if (showcaseFigures.includes(lesson.id)) {
           await screenshotAt(`fig-${lesson.id}-${theme}`, ".lesson-figure");
@@ -284,7 +292,7 @@ try {
   assert.ok((figClick.detail?.length ?? 0) > 20);
 
   const dna = await evaluate(`(() => {
-    document.querySelector('[data-lab-set="seq"][data-lab-value="GGTACT"]').click();
+    document.querySelector('[data-lab-set="seq"][data-lab-value="GGCCAT"]').click();
     document.querySelector('[data-lab-set="mode"][data-lab-value="richtig"]').click();
     return {
       goals: document.querySelector("[data-lab-count]").textContent,
@@ -293,8 +301,8 @@ try {
     };
   })()`);
   assert.match(dna.goals, /^1 \/ 3/);
-  assert.match(dna.message, /Komplementäre DNA-Stränge: GGTACT und CCATGA/);
-  assert.match(dna.diagram, /GGTACT mit Gegenstrang CCATGA/);
+  assert.match(dna.message, /Komplementäre DNA-Stränge: GGCCAT und CCGGTA/);
+  assert.match(dna.diagram, /GGCCAT mit Gegenstrang CCGGTA/);
   if (saveScreenshots) await screenshotAt("dna-lab-active-mobile", ".lab");
 
   await route("#lesson=b9-boden-biotop&level=2");

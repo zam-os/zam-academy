@@ -15,7 +15,7 @@ const ICON_PATHS: Record<number, string> = {
 
 export function stageIcon(lb: number): string {
   const path = ICON_PATHS[lb] ?? ICON_PATHS[1];
-  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
+  return `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${path}</svg>`;
 }
 
 export function heroPanorama(): string {

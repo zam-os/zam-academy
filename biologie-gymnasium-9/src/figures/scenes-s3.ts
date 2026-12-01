@@ -411,9 +411,9 @@ export function meiose(active = 0): ExplorerFigureOutput {
 export function karyogramm(active = 0): ExplorerFigureOutput {
   const parts: ExplorerPart[] = [
     {
-      label: "Autosomenpaare 1–20",
+      label: "Autosomen (Paare 1–20 & 22)",
       detail:
-        "Im menschlichen Karyogramm werden alle nicht-geschlechtsbestimmenden Chromosomen (Autosomen) nach Größe geordnet paarweise dargestellt.",
+        "Im menschlichen Karyogramm werden alle 22 nicht-geschlechtsbestimmenden Chromosomenpaare (Autosomen) nach Größe geordnet dargestellt – hier die übrigen 21 Paare (1–20 und 22) neben Paar 21.",
     },
     {
       label: "Paar 21 mit drei Kopien",
@@ -434,7 +434,7 @@ export function karyogramm(active = 0): ExplorerFigureOutput {
   const body = `${panel(6, 6, 748, 240)}
     ${label(24, 32, "Ausschnitt aus einem geordneten menschlichen Karyogramm", "lbl small strong", "start")}
     ${expGroup(0, active, parts[0].label, `${cardBox(20, 48, 232, 182, P.teal, active === 0)}
-      ${label(136, 72, "Autosomen (Paare 1–20)", "lbl tiny strong")}
+      ${label(136, 72, "Autosomen (Paare 1–20 & 22)", "lbl tiny strong")}
       ${[50, 100, 150, 200].map((x, idx) => `<rect x="${x}" y="${86 + idx * 6}" width="8" height="${46 - idx * 6}" rx="4" fill="${P.teal}"/><rect x="${x + 12}" y="${86 + idx * 6}" width="8" height="${46 - idx * 6}" rx="4" fill="${P.teal}"/>`).join("")}
       ${labels(136, 168, "Paarweise nach abnehmender\nGröße sortiert (je 2 Kopien)", "lbl tiny muted", "middle", 16)}`)}
     ${expGroup(1, active, parts[1].label, `${cardBox(266, 48, 156, 182, P.amber, active === 1)}

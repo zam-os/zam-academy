@@ -989,7 +989,9 @@ article[data-lb] .lesson-heading {
   padding-left: 1.2rem;
 }
 article[data-lb] .lesson-heading .eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   background: var(--stage-grad, var(--accent));
   color: #fff;
   padding: 0.25rem 0.6rem;
@@ -1695,9 +1697,17 @@ article[data-lb] .panel {
   height: 1.45rem;
   flex-shrink: 0;
 }
-.panel h2 .stage-inline-icon {
+.stage-inline-icon {
   display: inline-flex;
   align-items: center;
+  flex-shrink: 0;
+}
+.stage-inline-icon svg {
+  display: block;
+  width: 1.05rem;
+  height: 1.05rem;
+}
+.panel h2 .stage-inline-icon {
   margin-right: 0.4rem;
   vertical-align: -0.2rem;
 }

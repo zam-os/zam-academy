@@ -50,8 +50,8 @@ export const protein: LabDef = {
 
 const DNA_SEQS: Record<string, string> = {
   ATGCCA: "ATGCCA",
-  GGTACT: "GGTACT",
-  CGTATG: "CGTATG",
+  AATTCG: "AATTCG",
+  GGCCAT: "GGCCAT",
 };
 const COMP: Record<string, string> = { A: "T", T: "A", G: "C", C: "G" };
 
@@ -62,8 +62,8 @@ export const dna: LabDef = {
   controls: () => [
     choice("seq", "Basensequenz (6 Basen)", [
       ["ATGCCA", "A–T–G–C–C–A"],
-      ["GGTACT", "G–G–T–A–C–T"],
-      ["CGTATG", "C–G–T–A–T–G"],
+      ["AATTCG", "A–A–T–T–C–G"],
+      ["GGCCAT", "G–G–C–C–A–T"],
     ]),
     choice("mode", "Paarungsregel am Gegenstrang", [
       ["falsch", "Ungeprüft (gleiche Basen)"],
@@ -71,9 +71,9 @@ export const dna: LabDef = {
     ]),
   ],
   goals: (s) => [
-    { text: "Ergänze A–T–G–C–C–A korrekt komplementär.", met: s.seq === "ATGCCA" && s.mode === "richtig" },
-    { text: "Wähle eine Sequenz mit gleich viel A, T, G und C und prüfe den Gegenstrang.", met: s.seq === "GGTACT" && s.mode === "richtig" },
-    { text: "Untersuche C–G–T–A–T–G mit komplementärer Paarung.", met: s.seq === "CGTATG" && s.mode === "richtig" },
+    { text: "Ergänze A–T–G–C–C–A komplementär und prüfe, dass in der Doppelhelix alle vier Basen je 25 % erreichen.", met: s.seq === "ATGCCA" && s.mode === "richtig" },
+    { text: "Untersuche die A–T-reiche Sequenz A–A–T–T–C–G mit komplementärem Gegenstrang (je 33 % A und T).", met: s.seq === "AATTCG" && s.mode === "richtig" },
+    { text: "Prüfe bei der G–C-reichen Sequenz G–G–C–C–A–T, dass im Doppelstrang Anteil G = Anteil C (je 33 %) gilt.", met: s.seq === "GGCCAT" && s.mode === "richtig" },
   ],
   draw: (s) => {
     const top = DNA_SEQS[String(s.seq)] ?? "ATGCCA";
@@ -126,8 +126,9 @@ export const dna: LabDef = {
       .split("")
       .map((b) => (s.mode === "richtig" ? COMP[b] : b))
       .join("");
+    const first = top[0];
     if (s.mode !== "richtig")
-      return `Nicht komplementär (${top} gegen ${bot}): A kann nicht mit A paaren – erst A–T und G–C halten den Strangdurchmesser gleich.`;
+      return `Nicht komplementär (${top} gegen ${bot}): Gleiche Basen wie ${first}–${first} passen räumlich nicht zueinander – erst A–T und G–C halten den Strangdurchmesser gleich.`;
     return `Komplementäre DNA-Stränge: ${top} und ${bot}. Damit gilt in jeder intakten Doppelhelix exakt Anteil A = Anteil T sowie Anteil G = Anteil C.`;
   },
 };
@@ -324,8 +325,8 @@ export const karyogramm: LabDef = {
       `${panel(6, 6, 628, 198)}
        ${label(28, 34, `Befundformel: ${formula} (${fmtDe(total)} Chromosomen)`, "lbl small strong", "start")}
        <rect x="40" y="64" width="160" height="114" rx="10" fill="var(--surface)" stroke="${P.teal}" stroke-width="1.8"/>
-       ${label(120, 88, "Paare 1–20", "lbl small strong")}
-       ${labels(120, 122, "40 Autosomen\n(je paarweise)", "lbl tiny muted", "middle", 16)}
+       ${label(120, 88, "Paare 1–20 & 22", "lbl small strong")}
+       ${labels(120, 122, "42 Autosomen\n(je paarweise)", "lbl tiny muted", "middle", 16)}
        <rect x="220" y="64" width="170" height="114" rx="10" fill="var(--surface)" stroke="${tri ? P.red : P.teal}" stroke-width="2.2"/>
        ${label(305, 88, "Position 21", "lbl small strong")}
        <rect x="275" y="106" width="12" height="36" rx="5" fill="${P.amber}"/>
@@ -341,7 +342,7 @@ export const karyogramm: LabDef = {
   },
   readout: (s) =>
     s.meiosis === "fehler"
-      ? `47, ${s.sex}, +21: Durch ein Nicht-Trennen in der Meiose liegt Chromosom 21 dreimal vor. Das verändert phänotypische Merkmale, ist aber sachlich von konkret behandelbaren Begleiterkrankungen zu unterscheiden.`
+      ? `47, ${s.sex}, +21: 45 Autosomen und 2 Gonosomen – durch ein Nicht-Trennen in der Meiose liegt Chromosom 21 dreimal vor. Das verändert phänotypische Merkmale, ist aber sachlich von konkret behandelbaren Begleiterkrankungen zu unterscheiden.`
       : `46, ${s.sex}: Regulärer doppelter Chromosomensatz aus 44 Autosomen und 2 Gonosomen.`,
 };
 
