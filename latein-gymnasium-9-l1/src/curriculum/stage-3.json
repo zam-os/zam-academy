@@ -1,0 +1,716 @@
+[
+  {
+    "id": "l9-martial-diaulus",
+    "stage": "spott",
+    "title": "Diaulus wechselt den Beruf",
+    "skill": "Ein Epigramm in Aufbau, Form und Pointe erschließen",
+    "bindings": [
+      "L9-20",
+      "L9-21",
+      "L9-22",
+      "L9-26",
+      "L9-27"
+    ],
+    "paragraphs": [
+      "Martial stammt aus Bilbilis in Hispanien und schreibt im Rom der frühen Kaiserzeit. Das Epigramm ist eine knappe Gedichtform, deren Name auf die Inschrift zurückgeht. Bei Martial kann ein kurzer Aufbau eine überraschende Pointe vorbereiten. In 1,47 reichen zwei Verse.",
+      "nuper und nunc laden dazu ein, den Berufswechsel für einen Bruch zu halten. quod … facit, fecerat et … verschränkt Gegenwart und Vergangenheit. Das spöttische Urteil ergibt sich aus der Andeutung: Als Arzt habe er bereits dafür gesorgt, dass Menschen starben. vispillo bezeichnet hier einen Bestatter oder Leichenträger."
+    ],
+    "material": "Nuper erat medicus, nunc est vispillo Diaulus:\nquod vispillo facit, fecerat et medicus.",
+    "materialLabel": "Martial, Epigrammata 1,47 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "martial"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Berufe, eine Wirkung",
+      "caption": "Öffne die Zeitangaben und die Stelle, an der der Witz kippt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Früher",
+          "badge": "Erwartung",
+          "detail": "Der Arztberuf lässt an Heilen denken.",
+          "latin": "nuper erat medicus"
+        },
+        {
+          "id": "part-2",
+          "label": "Heute",
+          "badge": "Kontrast",
+          "detail": "Seine neue Arbeit hat mit Bestattungen zu tun.",
+          "latin": "nunc est vispillo"
+        },
+        {
+          "id": "part-3",
+          "label": "Schluss",
+          "badge": "Pointe",
+          "detail": "Der Text behauptet spöttisch, im Ergebnis habe sich gar nichts geändert.",
+          "latin": "facit … fecerat"
+        }
+      ]
+    },
+    "takeaway": "Beschreibe erst die Erwartung des Anfangs, dann den Umschlag und den Hinweis, der ihn auslöst.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worin liegt der Witz?",
+      "answer": "Der Wechsel erscheint als Fortsetzung dessen, was der Arzt schon tat.",
+      "wrong": [
+        "Diaulus wechselt vom Bestatter zum Arzt.",
+        "Der Sprecher erklärt, warum Ärzte niemals sterben."
+      ],
+      "explanation": "facit und fecerat verbinden beide Tätigkeiten über die angedeutete Wirkung."
+    },
+    "practice": [
+      {
+        "prompt": "Welches Adverb eröffnet den Blick auf die Vergangenheit?",
+        "answers": [
+          "nuper"
+        ],
+        "feedback": "nuper bedeutet „vor Kurzem“."
+      },
+      {
+        "prompt": "Welches Tempus ist fecerat?",
+        "answers": [
+          "Plusquamperfekt"
+        ],
+        "feedback": "fecerat blickt auf seine frühere Tätigkeit zurück."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Identifiziere die Zeitachse.",
+          "before": "nuper ↔ nunc",
+          "after": "",
+          "options": [
+            "früher ↔ jetzt",
+            "oben ↔ unten",
+            "morgens ↔ abends"
+          ],
+          "answer": "früher ↔ jetzt",
+          "explanation": "Die Adverbien machen den Berufswechsel sichtbar."
+        },
+        {
+          "label": "Bilde den Relativsatz nach.",
+          "before": "quod vispillo facit",
+          "after": "",
+          "options": [
+            "was er als Bestatter tut",
+            "weil ein Bestatter arbeitet",
+            "wer den Arzt anstellt"
+          ],
+          "answer": "was er als Bestatter tut",
+          "explanation": "quod leitet einen Relativsatz ein."
+        },
+        {
+          "label": "Erkenne die Schlussfunktion.",
+          "before": "fecerat et medicus",
+          "after": "",
+          "options": [
+            "Pointe durch Gleichsetzung",
+            "neue Zeitangabe",
+            "unabhängiger Bericht"
+          ],
+          "answer": "Pointe durch Gleichsetzung",
+          "explanation": "Der Schluss gibt dem scheinbaren Berufsbruch eine neue Lesart."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze beide Verse und gib die unausgesprochene Beschuldigung in einem eigenen Satz wieder.",
+        "model": "Vor Kurzem war Diaulus noch Arzt, jetzt ist er Bestatter. Was er als Bestatter tut, hatte er schon als Arzt getan. Martial unterstellt scherzhaft, dass seine Patienten starben, statt geheilt zu werden.",
+        "criteria": [
+          "Berufsfolge und Tempora stimmen.",
+          "quod und et sinnvoll übertragen.",
+          "Zwischen Aussage und Andeutung unterschieden."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Begründe mit zwei Textmerkmalen, warum das Stück ein pointiertes Epigramm ist. Erkläre, was verloren geht, wenn der Schluss zuerst verraten wird.",
+        "model": "Zwei Verse geben einen knappen Berufswechsel und eine überraschende Schlusswendung. nuper und nunc stellen einen Unterschied her, facit und fecerat ziehen die Tätigkeiten dann zusammen. Wer den Schluss zuerst kennt, erwartet diesen Umschlag bereits.",
+        "criteria": [
+          "Gattungszuordnung mit zwei konkreten Merkmalen.",
+          "Lateinische Belege korrekt verwendet.",
+          "Erwartung und Pointe in Beziehung gesetzt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-martial-sabidius",
+    "stage": "spott",
+    "title": "Sabidius in zwei Übersetzungen",
+    "skill": "Wiederholung, Wortwahl und Satzbau am Original prüfen",
+    "bindings": [
+      "L9-20",
+      "L9-21",
+      "L9-22",
+      "L9-25",
+      "L9-44"
+    ],
+    "paragraphs": [
+      "Non amo te rahmt das Gedicht. Der Sprecher kündigt mit quare eine Begründung an, die er nach eigener Aussage nicht geben kann. Im zweiten Vers führt hoc tantum dieselbe Ablehnung als einzige Auskunft wieder ein. Sabidi ist der Vokativ und markiert die direkte Anrede.",
+      "Vergleiche zwei deutsche Fassungen. A: „Ich mag dich nicht, Sabidius, und kann nicht sagen, warum. / Nur das kann ich sagen: Ich mag dich nicht.“ B: „Sabidius, ich kann dir keinen Grund nennen: / Ich kann dir nur sagen, dass du mir unsympathisch bist.“ A erhält die Wiederholung im Wortlaut. B glättet den Satzbau, gibt die Klammer aber auf."
+    ],
+    "material": "Non amo te, Sabidi, nec possum dicere quare:\nhoc tantum possum dicere, non amo te.",
+    "materialLabel": "Martial, Epigrammata 1,32 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "martial",
+      "brown"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Wie die Ablehnung den Text einrahmt",
+      "caption": "Wähle die beiden Enden und die ausgesparte Begründung dazwischen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Beginn",
+          "badge": "Wiederholung",
+          "detail": "Die Ablehnung eröffnet das Gedicht und richtet sich an Sabidius.",
+          "latin": "Non amo te"
+        },
+        {
+          "id": "part-2",
+          "label": "Mitte",
+          "badge": "Erwartung",
+          "detail": "Die Frage nach einem Grund wird aufgerufen und bleibt unbeantwortet.",
+          "latin": "nec possum dicere quare"
+        },
+        {
+          "id": "part-3",
+          "label": "Ende",
+          "badge": "Klammer",
+          "detail": "Die unveränderte Rückkehr schließt den Kreis.",
+          "latin": "non amo te"
+        }
+      ]
+    },
+    "takeaway": "Beurteile Übersetzungen nach Form, Wortwahl und Satzbau. Begründe jeweils, welche Wirkung erhalten bleibt.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Wahl erhält die Klammer am genauesten?",
+      "answer": "zweimal dieselbe deutsche Formulierung für non amo te",
+      "wrong": [
+        "zweimal ein anderes Synonym für dicere",
+        "Reimwörter an beiden Versenden ohne Wiederholung"
+      ],
+      "explanation": "Die Klammer beruht auf dem identischen Wortlaut am Anfang und Ende."
+    },
+    "practice": [
+      {
+        "prompt": "Wie heißt die Form der Anrede, etwa bei Sabidi?",
+        "answers": [
+          "Vokativ",
+          "Vocativ"
+        ],
+        "feedback": "Sabidi ist der Vokativ zu Sabidius."
+      },
+      {
+        "prompt": "Welches Wort bedeutet „nur“ im zweiten Vers?",
+        "answers": [
+          "tantum"
+        ],
+        "feedback": "hoc tantum = nur dies."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne die Anrede.",
+          "before": "Sabidi",
+          "after": "",
+          "options": [
+            "Vokativ",
+            "Akkusativobjekt",
+            "Ablativ der Zeit"
+          ],
+          "answer": "Vokativ",
+          "explanation": "Der Sprecher redet Sabidius direkt an."
+        },
+        {
+          "label": "Finde die Wortwiederholung.",
+          "before": "non amo te … non amo te",
+          "after": "",
+          "options": [
+            "Rahmen",
+            "Steigerung mit Superlativ",
+            "rhetorische Frage"
+          ],
+          "answer": "Rahmen",
+          "explanation": "Wörtlich dieselbe Aussage steht an beiden Rändern."
+        },
+        {
+          "label": "Beurteile Fassung B.",
+          "before": "dass du mir unsympathisch bist",
+          "after": "",
+          "options": [
+            "flüssiger Nebensatz, abgeschwächte Klammer",
+            "gleiche Wiederholung wie im Original",
+            "Wortwahl ohne jede Wertung"
+          ],
+          "answer": "flüssiger Nebensatz, abgeschwächte Klammer",
+          "explanation": "Der Nebensatz ändert die Form des Schlusses."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Vergleiche A und B an non amo te und hoc tantum. Welche Fassung gibt die Zweiteilung klarer wieder?",
+        "model": "A wiederholt die Ablehnung und leitet sie mit „Nur das“ wieder ein. B macht aus dem zweiten Vers einen dass-Satz und lässt die gleichlautende erste Ablehnung weg. A erhält deshalb die Struktur des lateinischen Zweizeilers deutlicher.",
+        "criteria": [
+          "Je ein Bezug zu A und B.",
+          "Zwei lateinische Belege.",
+          "Urteil über die Struktur begründet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Entwirf eine dritte deutsche Fassung für den Vortrag. Erläutere Wortwahl, Versaufteilung und Satzbau und vergleiche deine Fassung mit A.",
+        "model": "„Ich kann dich nicht leiden, Sabidius. Warum? Ich weiß es nicht. / Was weiß ich dann? Ich kann dich nicht leiden.“ Die Umgangssprache macht den Ton schärfer. Der Zeilenwechsel und die Klammer bleiben, neue Fragen machen die Gedankenführung mündlicher als in A.",
+        "criteria": [
+          "Eigenständige Fassung mit nachvollziehbarer Wortwahl.",
+          "Form und Satzbau geprüft.",
+          "Änderung gegenüber A und Original benannt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-martial-metrik",
+    "stage": "spott",
+    "title": "Hexameter und Pentameter lesen",
+    "skill": "Ein elegisches Distichon gliedern und den Vortrag vorbereiten",
+    "bindings": [
+      "L9-22",
+      "L9-23",
+      "L9-24"
+    ],
+    "paragraphs": [
+      "Ein elegisches Distichon verbindet einen daktylischen Hexameter mit einem Pentameter. Ein Daktylus besteht aus einer langen und zwei kurzen Silben (— ◡ ◡), ein Spondeus aus zwei langen (— —). Ein Vokal kann von Natur aus lang sein. Eine Silbe kann auch durch folgende Konsonanten metrisch lang sein, etwa pos vor s in possum.",
+      "Der Hexameter hat sechs Füße. In seinen ersten vier Füßen können Daktylen und Spondeen wechseln. Fuß fünf ist gewöhnlich ein Daktylus, Fuß sechs hat das Schema — ×. Der Pentameter hat zwei Hälften mit festem Einschnitt. In der zweiten Hälfte stehen zwei Daktylen und eine Schlusssilbe. In Vers 2 von Sabidius fällt der Einschnitt nach possum: hoc tan | tum pos | sum ‖ dī ce re | nōn a mo | tē.",
+      "Beim Vortrag sind Wortakzent und metrische Silbenlänge zwei verschiedene Dinge. Sprich zuerst sinnbezogen und dann mit Aufmerksamkeit für die Silbenlängen. Im Vers ist das letzte o von amo kurz. Setze den deutlichen Einschnitt nach possum und lass die wiederholte Ablehnung zur Geltung kommen."
+    ],
+    "material": "Non amo te, Sabidi, nec possum dicere quare:\nhoc tantum possum dicere, non amo te.",
+    "materialLabel": "Martial, Epigrammata 1,32 · Original für den Vortrag",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "martial"
+    ],
+    "diagram": {
+      "kind": "meter",
+      "title": "Das Distichon aus Martial 1,32",
+      "caption": "Lies die beiden Versschemata. Öffne anschließend die Anleitung zum Vortrag.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Hexameter",
+          "badge": "Vers 1",
+          "detail": "— ◡ ◡ | — ◡ ◡ | — — | — — | — ◡ ◡ | — ×. nec, pos und sum sind durch folgende Konsonanten lang.",
+          "latin": "nōn a mo | tē Sa bi | dī nec | pos sum | dī ce re | quā rē"
+        },
+        {
+          "id": "part-2",
+          "label": "Pentameter",
+          "badge": "Vers 2",
+          "detail": "— — | — — | — ‖ — ◡ ◡ | — ◡ ◡ | ×. Die Wortgrenze nach possum fällt mit dem festen Einschnitt zusammen.",
+          "latin": "hoc tan | tum pos | sum ‖ dī ce re | nōn a mo | tē"
+        },
+        {
+          "id": "part-3",
+          "label": "Vortrag",
+          "badge": "Pointe",
+          "detail": "Lies den Zweizeiler laut. Halte die Kürzen leicht, pausiere nach possum und mache die Wiederholung hörbar.",
+          "latin": "dicere, non amo te"
+        }
+      ]
+    },
+    "takeaway": "Ein Distichon hat zwei verschiedene Verse. Längen, Einschnitt und Satzsinn helfen dir beim Vortrag.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was unterscheidet den Pentameter in diesem Distichon?",
+      "answer": "ein fester Einschnitt nach possum",
+      "wrong": [
+        "er hat gar keinen Einschnitt",
+        "er beginnt immer mit zwei Daktylen"
+      ],
+      "explanation": "Die erste Hälfte kann Spondeen enthalten. Beide Hälften grenzen nach possum aneinander."
+    },
+    "practice": [
+      {
+        "prompt": "Aus wie vielen Versfüßen besteht ein daktylischer Hexameter? Gib eine Zahl ein.",
+        "answers": [
+          "6",
+          "sechs"
+        ],
+        "feedback": "Hexa- steht für sechs."
+      },
+      {
+        "prompt": "Wie heißt der Versfuß aus zwei langen Silben?",
+        "answers": [
+          "Spondeus",
+          "Spondee",
+          "Spondeios"
+        ],
+        "feedback": "Der Spondeus hat das Schema — —."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Identifiziere den Versfuß.",
+          "before": "— ◡ ◡",
+          "after": "",
+          "options": [
+            "Daktylus",
+            "Spondeus",
+            "Jambus"
+          ],
+          "answer": "Daktylus",
+          "explanation": "Eine Länge, zwei Kürzen."
+        },
+        {
+          "label": "Bestimme die Positionslänge.",
+          "before": "pos vor s in possum",
+          "after": "",
+          "options": [
+            "metrisch lang",
+            "metrisch kurz",
+            "elidiert"
+          ],
+          "answer": "metrisch lang",
+          "explanation": "Die Silbengrenze liegt zwischen zwei s."
+        },
+        {
+          "label": "Finde den Einschnitt.",
+          "before": "hoc tantum possum ‖ dicere …",
+          "after": "",
+          "options": [
+            "nach possum",
+            "mitten in dicere",
+            "am Ende von Vers 2"
+          ],
+          "answer": "nach possum",
+          "explanation": "Der Einschnitt trennt die beiden Hälften."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Markiere die Füße von Vers 2 und den Einschnitt. Lies die Stelle mit der Pause laut. Vergleiche anschließend deine Markierung.",
+        "model": "hoc tan | tum pos | sum ‖ dī ce re | nōn a mo | tē. Nach possum mache ich eine erkennbare Pause und lese die Schlusswendung zusammenhängend.",
+        "criteria": [
+          "Erste Hälfte zeigt zwei Spondeen und die Länge.",
+          "Einschnitt nach possum und zwei Daktylen in der zweiten Hälfte.",
+          "Die Pause ist beim eigenen Vortrag hörbar."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Markiere Vers 1, begründe bei nec und pos die Längen und trage beide Verse laut vor. Bitte jemanden, mitzuhören, oder nimm dich außerhalb der App auf und hör dir die Stelle an.",
+        "model": "nōn a mo | tē Sa bi | dī nec | pos sum | dī ce re | quā rē. Bei nec folgt auf den Vokal c + p, bei pos s + s. Ich halte die erste Ablehnung hörbar und wiederhole sie mit klarer Schlusswirkung.",
+        "criteria": [
+          "Sechs Füße richtig abgeteilt.",
+          "Zwei Positionslängen fachlich erklärt.",
+          "Rückmeldung oder Selbstbeobachtung zum Vortrag festgehalten."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-martial-werte",
+    "stage": "spott",
+    "title": "Spott, Status und schöne Zähne",
+    "skill": "Antithese und römische Wertvorstellungen diskutieren",
+    "bindings": [
+      "L9-20",
+      "L9-21",
+      "L9-22",
+      "L9-27",
+      "L9-28",
+      "L9-29",
+      "L9-30"
+    ],
+    "paragraphs": [
+      "Martial kontrastiert schwarze mit schneeweißen Zähnen. nigros und niveos gehören beide zu dentes, bei Laecania ist das Verb habet mitgedacht. Die Frage Quae ratio est? schiebt zwischen Beobachtung und Erklärung einen Moment der Spannung.",
+      "haec bezeichnet hier die zuletzt genannte Laecania, illa die zuerst genannte Thais. emptos steht gegen suos: Die einen Zähne sind gekauft, die anderen gehören Thais von Natur aus. Die Pointe kann Geld, künstliches Aussehen und Status bloßstellen. Zugleich macht sie die Körper beider Frauen zum Gegenstand öffentlichen Spotts. Vergleichbare Mechanismen kannst du bei Bildkommentaren in sozialen Medien untersuchen."
+    ],
+    "material": "Thais habet nigros, niveos Laecania dentes.\nQuae ratio est? Emptos haec habet, illa suos.",
+    "materialLabel": "Martial, Epigrammata 5,43 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "zaehne"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Gegensätze im Zweizeiler",
+      "caption": "Vergleiche Farbe, Herkunft und die Zuschreibung von Prestige.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Aussehen",
+          "badge": "Antithese",
+          "detail": "Das Paar schwarz und schneeweiß setzt die Anfangsspannung.",
+          "latin": "nigros ↔ niveos"
+        },
+        {
+          "id": "part-2",
+          "label": "Besitz",
+          "badge": "Pointe",
+          "detail": "Gekauft und eigen geben dem sichtbaren Unterschied eine überraschende Erklärung.",
+          "latin": "emptos ↔ suos"
+        },
+        {
+          "id": "part-3",
+          "label": "Wirkung",
+          "badge": "Spott",
+          "detail": "Der Text hinterfragt äußeres Prestige und greift zugleich das Aussehen Einzelner an."
+        }
+      ]
+    },
+    "takeaway": "Lege bei Satire getrennt dar, welche Norm das Gedicht angreift und wen der Witz trifft.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wen bezeichnet haec im zweiten Vers?",
+      "answer": "Laecania, die zuletzt Genannte",
+      "wrong": [
+        "Thais, die zuerst Genannte",
+        "beide Frauen gemeinsam"
+      ],
+      "explanation": "haec verweist hier auf Laecania. Ihr sind die gekauften Zähne zugeordnet."
+    },
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wort steht für „gekauft“?",
+        "answers": [
+          "emptos"
+        ],
+        "feedback": "emptos gehört zu den ergänzten dentes."
+      },
+      {
+        "prompt": "Wie heißt der deutliche Gegensatz von nigros und niveos als Stilmittel?",
+        "answers": [
+          "Antithese",
+          "Gegensatz",
+          "Kontrast"
+        ],
+        "feedback": "Schwarz und schneeweiß werden einander gegenübergestellt."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Verbinde Wörter im Satz.",
+          "before": "nigros … dentes",
+          "after": "",
+          "options": [
+            "schwarze Zähne",
+            "schwarze Kleidung",
+            "ein schwarzer Gegenstand"
+          ],
+          "answer": "schwarze Zähne",
+          "explanation": "Adjektiv und Nomen sind Akkusativ Plural maskulin."
+        },
+        {
+          "label": "Ergänze das ausgelassene Verb.",
+          "before": "niveos Laecania dentes",
+          "after": "",
+          "options": [
+            "habet",
+            "est",
+            "vendit"
+          ],
+          "answer": "habet",
+          "explanation": "Die parallele Konstruktion übernimmt habet aus der ersten Hälfte."
+        },
+        {
+          "label": "Ordne den Besitz zu.",
+          "before": "illa suos",
+          "after": "",
+          "options": [
+            "Thais hat ihre eigenen.",
+            "Laecania hat ihre eigenen.",
+            "Beide haben gekaufte Zähne."
+          ],
+          "answer": "Thais hat ihre eigenen.",
+          "explanation": "illa weist hier auf die früher genannte Thais."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze beide Verse. Erkläre mit haec und illa, welcher Person die gekauften Zähne zugeschrieben werden.",
+        "model": "Thais hat schwarze, Laecania schneeweiße Zähne. Wie kommt das? Laecanias Zähne sind gekauft, Thais hat ihre eigenen. haec verweist auf Laecania, illa auf Thais.",
+        "criteria": [
+          "Farbkontrast erhalten.",
+          "Pronomen richtig zugeordnet.",
+          "Frage und Pointe klar erkennbar."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche das Epigramm mit einem ausgedachten spöttischen Kommentar über ein bearbeitetes Profilbild. Welche Kritik wäre möglich, ohne eine Person öffentlich herabzusetzen?",
+        "model": "Beide können den Abstand zwischen Außendarstellung und Wirklichkeit aufgreifen. Ein Kommentar über den vermeintlichen Makel einer identifizierbaren Person setzt diese herab. Eine Satire über den Druck, Bilder ständig zu bearbeiten, könnte dieselbe Norm angreifen, ohne jemanden namentlich bloßzustellen.",
+        "criteria": [
+          "Gemeinsamer Mechanismus mit Textbezug.",
+          "Eine Grenze des Vergleichs oder des Spotts.",
+          "Eine Alternative richtet sich gegen eine Norm oder ein Verhalten."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-martial-rezeption",
+    "stage": "spott",
+    "title": "Von Sabidius zu Doctor Fell",
+    "skill": "Eine spätere Bearbeitung mit Martial vergleichen und selbst gestalten",
+    "bindings": [
+      "L9-29",
+      "L9-30",
+      "L9-31",
+      "L9-48"
+    ],
+    "paragraphs": [
+      "In dem Tom Brown zugeschriebenen englischen Gedicht Doctor Fell kehrt die wiederholte Ablehnung des Sabidius wieder. Brown tauscht Namen und Sprache aus und macht aus zwei lateinischen Versen einen englischen Vierzeiler mit Reim. Die Wendung aus dem Schluss bleibt als Wiederholung hörbar.",
+      "Bearbeitungen zeigen, welche Teile eines Textes in einem neuen Zusammenhang funktionieren. Eine kurze wiederkehrende Formel ist gut zu merken und kann sich schnell verbreiten. Entscheidend für die Bewertung ist auch, gegen wen und vor welchem Publikum sie eingesetzt wird. Eine literarische Rollenrede und ein wiederholt weitergeschickter persönlicher Angriff haben unterschiedliche Folgen."
+    ],
+    "material": "Non amo te, Sabidi, nec possum dicere quare:\nhoc tantum possum dicere, non amo te.",
+    "materialLabel": "Martial, Epigrammata 1,32 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "martial",
+      "brown"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Was beim Übertragen bleibt",
+      "caption": "Vergleiche das lateinische Original, das englische Gedicht und einen eigenen Entwurf.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Antike",
+          "badge": "Martial",
+          "detail": "Der identische Satz rahmt das Distichon.",
+          "latin": "non amo te"
+        },
+        {
+          "id": "part-2",
+          "label": "Frühe Neuzeit",
+          "badge": "Brown",
+          "detail": "Name und Reimschema ändern sich. Die zentrale Wiederholung bleibt."
+        },
+        {
+          "id": "part-3",
+          "label": "Eigener Versuch",
+          "badge": "Gestaltung",
+          "detail": "Ein komischer Text über einen Gegenstand kann dieselbe Technik ohne Angriff auf eine Person verwenden."
+        }
+      ]
+    },
+    "takeaway": "Ein Rezeptionsdokument übernimmt ein Muster und verändert es für ein neues Publikum.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was trägt den Wiedererkennungseffekt bei Brown?",
+      "answer": "die kreisförmige Rückkehr zur Ablehnung",
+      "wrong": [
+        "ein unveränderter lateinischer Eigenname",
+        "das lateinische Versmaß ohne Änderung"
+      ],
+      "explanation": "Der wiederholte Satz bleibt als Rahmung erkennbar, auch wenn Form und Name wechseln."
+    },
+    "practice": [
+      {
+        "prompt": "Wie heißt der Angesprochene im englischen Gedicht? Verwende den ausgeschriebenen Titel.",
+        "answers": [
+          "Doctor Fell",
+          "Doktor Fell",
+          "Dr. Fell",
+          "Dr Fell"
+        ],
+        "feedback": "Die University of Toronto führt das Gedicht unter Doctor Fell."
+      },
+      {
+        "prompt": "Wie viele Verse hat Martials Original hier?",
+        "answers": [
+          "2",
+          "zwei"
+        ],
+        "feedback": "Es ist ein elegisches Distichon."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne die Übersetzungsentscheidung.",
+          "before": "Sabidi → Doctor Fell",
+          "after": "",
+          "options": [
+            "neuer Adressat",
+            "Beibehaltung desselben Namens",
+            "Weglassen der Anrede"
+          ],
+          "answer": "neuer Adressat",
+          "explanation": "Brown überträgt den Text in einen anderen Kontext."
+        },
+        {
+          "label": "Finde das wiedererkennbare Mittel.",
+          "before": "Beginn und Schluss",
+          "after": "",
+          "options": [
+            "Wiederholung der Ablehnung",
+            "Erklärung der Ablehnung",
+            "Wechsel des Sprechers"
+          ],
+          "answer": "Wiederholung der Ablehnung",
+          "explanation": "Die Erklärung wird weiterhin verweigert."
+        },
+        {
+          "label": "Prüfe eine respektvolle Bearbeitung.",
+          "before": "eigener Zweizeiler",
+          "after": "",
+          "options": [
+            "Witz über einen Gegenstand",
+            "Name einer Mitschülerin als Ziel",
+            "bloße Wiederholung eines Gerüchts"
+          ],
+          "answer": "Witz über einen Gegenstand",
+          "explanation": "Das Muster lässt sich auf einen Gegenstand übertragen."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Lies das englische Gedicht im Material. Vergleiche Zeilenzahl und Wiederholung mit Martial. Belege eine Beobachtung an der lateinischen Formulierung.",
+        "model": "Martial verwendet zwei Verse, bei Brown sind es vier gereimte Verse. Der Name ändert sich, aber wie das doppelte non amo te öffnet und schließt bei Brown dieselbe Ablehnung das Gedicht.",
+        "criteria": [
+          "Beide Textformen erkannt.",
+          "Wiederholung belegt.",
+          "Eine Änderung benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Schreibe einen Zweizeiler über eine klemmende Tür, verwende eine Klammer wie Martial und erläutere, wie sich das Ziel des Spotts durch deine Wahl ändert.",
+        "model": "Ich trau dir nicht, du Tür, und weiß nicht recht, wieso. / Ich weiß nur ganz genau: Ich trau dir nicht, du Tür. Die Klammer bewahrt das sprachliche Spiel. Durch die sprechend behandelte Tür fällt der Spott nicht auf eine benannte Person.",
+        "criteria": [
+          "Klammer durch Wiederholung erkennbar.",
+          "Eigene, passende Situation.",
+          "Wirkungsunterschied zum personenbezogenen Spott erklärt."
+        ]
+      }
+    },
+    "relatedText": {
+      "label": "Doctor Fell · Tom Brown zugeschrieben",
+      "language": "en",
+      "text": "I do not love thee, Doctor Fell.\nThe reason why, I cannot tell;\nBut this I know, and know full well,\nI do not love thee, Doctor Fell."
+    }
+  }
+]

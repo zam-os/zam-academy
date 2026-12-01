@@ -1,0 +1,435 @@
+[
+  {
+    "id": "l9-historisches-praesens",
+    "stage": "satz",
+    "title": "Präsens mitten in der Vergangenheit",
+    "skill": "Tempusformen erkennen und erzählend übersetzen",
+    "bindings": [
+      "L9-35",
+      "L9-36",
+      "L9-39",
+      "L9-40"
+    ],
+    "paragraphs": [
+      "Historisches Präsens ist grammatisch Präsens und erzählt Ereignisse der Vergangenheit. Ein vorangehendes Datum oder ein vergangener Nebensatz ist ein Signal. In Caesars Passage leitet ubi … certiores facti sunt den Vorgang ein. mittunt führt danach die Handlung weiter.",
+      "Im neutralen deutschen Bericht passt oft das Präteritum: „Als die Helvetier von seiner Ankunft erfahren hatten, schickten sie Gesandte zu ihm.“ Willst du die Szene lebendig erzählen, kannst du das Präsens in einer durchgängig gestalteten Passage nutzen. Prüfe, ob die Vorzeitigkeit auch dann erkennbar bleibt."
+    ],
+    "material": "Ubi de eius adventu Helvetii certiores facti sunt, legatos ad eum mittunt nobilissimos civitatis […] qui dicerent sibi esse in animo sine ullo maleficio iter per provinciam facere […].",
+    "materialLabel": "Caesar, De bello Gallico 1,7,3 · Original (gekürzt)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar",
+      "phaedrus"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Zwei Tempora auf einer Erzählachse",
+      "caption": "Folge von der Nachricht über die Gesandtschaft bis zur deutschen Fassung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Zuvor",
+          "badge": "Perfekt",
+          "detail": "Die Nachricht erreicht die Helvetier zuerst.",
+          "latin": "certiores facti sunt"
+        },
+        {
+          "id": "part-2",
+          "label": "Danach",
+          "badge": "Historisches Präsens",
+          "detail": "Caesar erzählt ein vergangenes Ereignis im Präsens.",
+          "latin": "legatos ad eum mittunt"
+        },
+        {
+          "id": "part-3",
+          "label": "Im Deutschen",
+          "badge": "Bewusste Wahl",
+          "detail": "„Schickten“ ist im erzählenden Rückblick möglich. Der zeitliche Abstand bleibt erhalten."
+        }
+      ]
+    },
+    "takeaway": "Bestimme die lateinische Form und entscheide dann, welches deutsche Erzähltempus im Zusammenhang trägt.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was rechtfertigt „schickten“ für mittunt?",
+      "answer": "Der Satz erzählt ein vergangenes Ereignis.",
+      "wrong": [
+        "mittunt ist lateinisches Perfekt.",
+        "Das Verb steht nie im Präsens."
+      ],
+      "explanation": "Die Form ist Präsens. Der Erzählzusammenhang liegt in der Vergangenheit."
+    },
+    "practice": [
+      {
+        "prompt": "Nenne die finite Präsensform des Hauptsatzes.",
+        "answers": [
+          "mittunt"
+        ],
+        "feedback": "mittunt = sie schicken."
+      },
+      {
+        "prompt": "Welches Wort leitet den Zeitnebensatz ein?",
+        "answers": [
+          "ubi"
+        ],
+        "feedback": "ubi bedeutet in diesem Zusammenhang „als“."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme das Einleitungswort.",
+          "before": "ubi",
+          "after": "",
+          "options": [
+            "als",
+            "damit",
+            "obwohl"
+          ],
+          "answer": "als",
+          "explanation": "ubi macht den zeitlichen Anschluss sichtbar."
+        },
+        {
+          "label": "Prüfe die Verbform.",
+          "before": "mittunt",
+          "after": "",
+          "options": [
+            "3. Person Plural Präsens",
+            "3. Person Singular Perfekt",
+            "1. Person Plural Futur"
+          ],
+          "answer": "3. Person Plural Präsens",
+          "explanation": "Die Endung -nt steht für die 3. Person Plural."
+        },
+        {
+          "label": "Wähle eine passende erzählende Wiedergabe.",
+          "before": "legatos ad eum mittunt",
+          "after": "",
+          "options": [
+            "sie schickten Gesandte zu ihm",
+            "sie hatten ihn als Gesandten geschickt",
+            "er schickt Gesandte zu ihnen"
+          ],
+          "answer": "sie schickten Gesandte zu ihm",
+          "explanation": "Subjekt sind die Helvetier, das Ziel ist Caesar."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze bis civitatis im deutschen Erzähltempus und benenne die lateinischen Tempora beider Teilsätze.",
+        "model": "Als die Helvetier von seiner Ankunft erfahren hatten, schickten sie die angesehensten Männer ihres Stammes als Gesandte zu ihm. facti sunt ist Perfekt, mittunt Präsens.",
+        "criteria": [
+          "Zeitliche Reihenfolge erhalten.",
+          "Tempora korrekt bestimmt.",
+          "nobilissimos civitatis sinnvoll eingebunden."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Übertrage in Phaedrus' Schlussszene lacerat in zwei deutsche Erzählweisen: Rückblick und szenischer Gegenwartsstil. Erkläre den Unterschied und vergleiche mit mittunt.",
+        "model": "Rückblick: „Darauf packte er das Lamm und zerriss es.“ Szene: „Da packt er das Lamm und zerreißt es.“ Beide Präsensformen im Lateinischen erzählen vergangene Handlungen. Die deutsche Gegenwart kann die Szene unmittelbar wirken lassen.",
+        "criteria": [
+          "Zwei konsistente Tempusfassungen.",
+          "Wirkung nachvollziehbar erläutert.",
+          "Beide lateinischen Formen einbezogen."
+        ]
+      }
+    },
+    "relatedText": {
+      "label": "Phaedrus, Fabulae 1,1,13 · Vergleichsvers",
+      "language": "la",
+      "text": "Atque ita correptum lacerat iniusta nece."
+    }
+  },
+  {
+    "id": "l9-oratio-obliqua",
+    "stage": "satz",
+    "title": "Wer spricht in der indirekten Rede?",
+    "skill": "AcI, Reflexivbezüge und Konjunktive in Caesars Text auflösen",
+    "bindings": [
+      "L9-35",
+      "L9-36",
+      "L9-37",
+      "L9-38",
+      "L9-39",
+      "L9-40"
+    ],
+    "paragraphs": [
+      "In der oratio obliqua gibt der Erzähler die Rede anderer wieder. Aussagen stehen oft im AcI, abhängige Nebensätze typischerweise im Konjunktiv. In Caesars Passage berichten die Gesandten für die Helvetier. sibi esse in animo heißt „sie hätten vor“. Der Dativ sibi verweist hier auf die helvetische Seite. Das ausführende Subjekt von rogare ist aus der Gesandtschaft zu ergänzen.",
+      "propterea quod aliud iter haberent nullum gibt den von den Gesandten behaupteten Grund wieder: „weil sie keinen anderen Weg hätten“. Der Konjunktiv haberent markiert, dass die Begründung zur wiedergegebenen Rede gehört. ut … liceat enthält die Bitte um Erlaubnis. Im Deutschen können Konjunktiv oder ein klarer Redeeinleiter die Perspektive sichtbar machen."
+    ],
+    "material": "qui dicerent sibi esse in animo sine ullo maleficio iter per provinciam facere, propterea quod aliud iter haberent nullum: rogare ut eius voluntate id sibi facere liceat.",
+    "materialLabel": "Caesar, De bello Gallico 1,7,3 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Drei Ebenen der indirekten Rede",
+      "caption": "Öffne Rahmen, Aussage und abhängige Begründung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Erzählrahmen",
+          "badge": "Gesandte",
+          "detail": "Der Relativsatz bezeichnet den Auftrag der Gesandten: Sie sollten sagen.",
+          "latin": "qui dicerent"
+        },
+        {
+          "id": "part-2",
+          "label": "Aussage",
+          "badge": "AcI",
+          "detail": "Die helvetische Seite erklärt ihr Vorhaben.",
+          "latin": "sibi esse in animo …"
+        },
+        {
+          "id": "part-3",
+          "label": "Begründung",
+          "badge": "Konjunktiv",
+          "detail": "Die Begründung gehört zu dem, was die Gesandten sagen.",
+          "latin": "quod … haberent"
+        }
+      ]
+    },
+    "takeaway": "Finde den Sprecher, grenze die wiedergegebene Rede ab und entscheide für jede Aussage, wer damit gemeint ist.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Weshalb steht haberent im Konjunktiv?",
+      "answer": "Der Grund ist Teil der wiedergegebenen Rede.",
+      "wrong": [
+        "Es steht ein selbständiger Wunsch.",
+        "quod setzt in jedem lateinischen Satz Konjunktiv voraus."
+      ],
+      "explanation": "Der abhängige Grund gehört zur Aussage der Gesandten."
+    },
+    "practice": [
+      {
+        "prompt": "Welches Verb steht im AcI der Absicht? Nenne die Form im Text.",
+        "answers": [
+          "esse"
+        ],
+        "feedback": "esse gehört zu in animo esse."
+      },
+      {
+        "prompt": "Bestimme das Tempus von haberent.",
+        "answers": [
+          "Imperfekt"
+        ],
+        "feedback": "haberent ist Konjunktiv Imperfekt von habere."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Finde den Redeauftrag.",
+          "before": "qui dicerent",
+          "after": "",
+          "options": [
+            "die sagen sollten",
+            "die schon alles gesagt hatten",
+            "die Caesar schickte"
+          ],
+          "answer": "die sagen sollten",
+          "explanation": "Der konjunktivische Relativsatz drückt hier einen Zweck aus."
+        },
+        {
+          "label": "Ordne den Bezug zu.",
+          "before": "sibi esse in animo",
+          "after": "",
+          "options": [
+            "die Helvetier hätten vor",
+            "Caesar habe vor",
+            "die Römer hätten vor"
+          ],
+          "answer": "die Helvetier hätten vor",
+          "explanation": "sibi folgt der Perspektive der indirekten Rede."
+        },
+        {
+          "label": "Bestimme die Funktion.",
+          "before": "ut … liceat",
+          "after": "",
+          "options": [
+            "Inhalt der Bitte",
+            "Ort der Unterredung",
+            "Begründung des Erzählers"
+          ],
+          "answer": "Inhalt der Bitte",
+          "explanation": "Die Helvetier erbitten Caesars Erlaubnis."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Ausschnitt bis nullum. Beginne mit „Sie sollten erklären …“ und kennzeichne auch den Grund als Teil der Rede.",
+        "model": "Sie sollten erklären, die Helvetier hätten vor, ohne irgendeinen Schaden durch die Provinz zu ziehen, weil sie keinen anderen Weg hätten.",
+        "criteria": [
+          "Absicht und Grund sind unterscheidbar.",
+          "Die Helvetier sind der richtige Bezug.",
+          "haberent wird als wiedergegebener Grund verarbeitet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Stelle die Aussage und den Grund als direkte Rede der Gesandten auf Deutsch dar. Vergleiche Personalformen und Bezüge mit deiner indirekten Fassung und erkläre, welche Perspektive der Erzähler auswählt.",
+        "model": "„Wir haben vor, ohne Schaden durch die Provinz zu ziehen. Wir haben keinen anderen Weg.“ Das Wir steht in der indirekten Rede als helvetisches sie bzw. sibi. Caesar rahmt die Rede ein und überliefert, welche Gründe die Gesandten vorbrachten.",
+        "criteria": [
+          "Sprecherwechsel in beiden Fassungen erkennbar.",
+          "sibi und die Verbformen sinnvoll erklärt.",
+          "Wiedergabe und Erzählerrahmen unterschieden."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-satzgefuege",
+    "stage": "satz",
+    "title": "Ein Satz mit zwei Tiefen",
+    "skill": "Ablativus absolutus sowie Relativsatz und AcI am Original wiederholen",
+    "bindings": [
+      "L9-35",
+      "L9-37",
+      "L9-38",
+      "L9-40",
+      "L9-41",
+      "L9-43",
+      "L9-49"
+    ],
+    "paragraphs": [
+      "Finde zuerst constituerunt und duxerunt als finite Verben der Hauptsätze. adducti und permoti stehen im Nominativ Plural und beziehen sich auf das unausgesprochene Subjekt. his rebus und auctoritate liefern jeweils den Grund. Zum Vergleich: In Nepos' ceteris remotis stehen beide Glieder im Ablativ und bilden einen Ablativus absolutus.",
+      "ea quae verbindet ein Akkusativobjekt mit seinem Relativsatz. In biennium sibi satis esse ist biennium der Akkusativ zum Infinitiv esse. Bei ad eas res conficiendas stimmt conficiendas mit res überein. Übersetze zweckbezogen: „um diese Vorhaben zu erledigen“. Solche KNG-Signale helfen, ein langes Gefüge aufzuteilen."
+    ],
+    "material": "His rebus adducti et auctoritate Orgetorigis permoti constituerunt ea quae ad proficiscendum pertinerent comparare. […] Ad eas res conficiendas biennium sibi satis esse duxerunt.",
+    "materialLabel": "Caesar, De bello Gallico 1,3,1–2 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar",
+      "nepos"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Satzkern, Ergänzung, Ausbau",
+      "caption": "Öffne die Ebenen der beiden Sätze. Die Bausteine nennen jeweils eine konkrete Form.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Satzkern",
+          "badge": "Prädikate",
+          "detail": "Die beiden finiten Hauptverben bedeuten beschlossen und hielten für.",
+          "latin": "constituerunt · duxerunt"
+        },
+        {
+          "id": "part-2",
+          "label": "Ergänzung",
+          "badge": "AcI",
+          "detail": "Zwei Jahre seien für sie ausreichend.",
+          "latin": "biennium sibi satis esse"
+        },
+        {
+          "id": "part-3",
+          "label": "Ausbau",
+          "badge": "Gerundiv",
+          "detail": "Die Kasuskongruenz zeigt die Zusammengehörigkeit. Der Ausdruck hat eine Zweckbedeutung.",
+          "latin": "ad eas res conficiendas"
+        }
+      ]
+    },
+    "takeaway": "Ordne finite Verben zuerst zu. Prüfe danach KNG, Nebensatzgrenzen und Infinitive.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum sind his rebus adducti kein Ablativus absolutus?",
+      "answer": "adducti steht im Nominativ und bezieht sich auf das Satzsubjekt.",
+      "wrong": [
+        "rebus steht im Nominativ.",
+        "adducti ist ein finites Verb."
+      ],
+      "explanation": "Ein Ablativus absolutus mit Partizip hat beide Bestandteile im Ablativ."
+    },
+    "practice": [
+      {
+        "prompt": "Nenne den Infinitiv im AcI nach duxerunt.",
+        "answers": [
+          "esse"
+        ],
+        "feedback": "biennium ist sein Akkusativsubjekt."
+      },
+      {
+        "prompt": "Auf welches Wort bezieht sich quae?",
+        "answers": [
+          "ea"
+        ],
+        "feedback": "ea quae = das, was."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Form zu.",
+          "before": "adducti",
+          "after": "",
+          "options": [
+            "PPP im Nominativ Plural",
+            "Partizip im Ablativ",
+            "finites Prädikat"
+          ],
+          "answer": "PPP im Nominativ Plural",
+          "explanation": "Das PPP bezieht sich auf die Helvetier."
+        },
+        {
+          "label": "Erkenne die Infinitivkonstruktion.",
+          "before": "biennium sibi satis esse",
+          "after": "",
+          "options": [
+            "AcI",
+            "Ablativus absolutus",
+            "Partizip Präsens Aktiv"
+          ],
+          "answer": "AcI",
+          "explanation": "Das Akkusativsubjekt und esse gehören zusammen."
+        },
+        {
+          "label": "Deute die Präpositionalgruppe.",
+          "before": "ad eas res conficiendas",
+          "after": "",
+          "options": [
+            "um diese Vorhaben zu erledigen",
+            "weil sie die Vorhaben erledigt hatten",
+            "obwohl die Vorhaben gelangen"
+          ],
+          "answer": "um diese Vorhaben zu erledigen",
+          "explanation": "ad und Gerundiv geben den Zweck an."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Satz ab Ad eas res. Markiere AcI und Gerundivgruppe in deiner Lösung.",
+        "model": "Um diese Vorhaben zu erledigen, hielten sie zwei Jahre für ausreichend. ad eas res conficiendas gibt den Zweck. biennium sibi satis esse ist der AcI nach duxerunt.",
+        "criteria": [
+          "Zweck der Gerundivgruppe richtig.",
+          "AcI idiomatisch wiedergegeben.",
+          "Beide Konstruktionen benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Caesars his rebus adducti mit Nepos' ceteris remotis. Suche die Konstruktionen in der Übersicht „Nachschlagen“ oder in deiner Schulgrammatik. Gib beide als deutschen Nebensatz wieder und begründe den Unterschied.",
+        "model": "„Weil sie durch diese Umstände dazu gebracht wurden“ und „nachdem die übrigen Personen entfernt worden waren“. adducti ist kongruent mit dem Hauptsatzsubjekt, während ceteris und remotis eine eigene Gruppe im Ablativ bilden.",
+        "criteria": [
+          "Beide Gruppen sinnvoll übersetzt.",
+          "KNG und Bezüge erläutert.",
+          "Funktionsunterschied zwischen PC und Ablativus absolutus erklärt."
+        ]
+      }
+    },
+    "relatedText": {
+      "label": "Nepos, Hannibal 2,4 · Vergleichsstelle",
+      "language": "la",
+      "text": "Simul me ad aram adduxit […] eamque ceteris remotis tenentem iurare iussit numquam me in amicitia cum Romanis fore."
+    }
+  }
+]

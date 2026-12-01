@@ -1,0 +1,565 @@
+[
+  {
+    "id": "l9-phaedrus-bach",
+    "stage": "fabel",
+    "title": "Wolf und Lamm am Bach",
+    "skill": "Ort, Figuren und Handlung aus drei Versen erschließen",
+    "bindings": [
+      "L9-01",
+      "L9-02",
+      "L9-04",
+      "L9-42",
+      "L9-45",
+      "L9-47"
+    ],
+    "paragraphs": [
+      "Phaedrus überträgt griechische Fabelstoffe aus der aesopischen Tradition in lateinische Verse. Er schreibt in der frühen Kaiserzeit. Tiere sprechen und handeln wie Menschen. In dieser Fabel verrät schon der Schauplatz etwas über die Machtverhältnisse.",
+      "venerant ist Plusquamperfekt: Beide waren zum selben Bach gekommen. stabat beschreibt danach die Lage. superior und inferior geben zunächst die Position am Wasser an. Übersetze sinngemäß: Der Wolf stand weiter oben, das Lamm weit unterhalb. Halte die räumliche Aussage und deine Deutung zunächst auseinander."
+    ],
+    "material": "Ad rivum eundem lupus et agnus venerant,\nsiti compulsi; superior stabat lupus,\nlongeque inferior agnus.",
+    "materialLabel": "Phaedrus, Fabulae 1,1,1–3 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phaedrus",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "river",
+      "title": "Am selben Bach",
+      "caption": "Folge der Fließrichtung vom Wolf zum Lamm.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Zum Bach",
+          "badge": "Ausgangslage",
+          "detail": "Beide Tiere kommen wegen ihres Durstes an denselben Bach.",
+          "latin": "ad rivum eundem"
+        },
+        {
+          "id": "part-2",
+          "label": "Oberlauf",
+          "badge": "Wolf",
+          "detail": "Der Wolf steht stromaufwärts. Das Wasser fließt von ihm weg.",
+          "latin": "superior stabat lupus"
+        },
+        {
+          "id": "part-3",
+          "label": "Unterlauf",
+          "badge": "Lamm",
+          "detail": "Für das Lamm ist es unmöglich, den Bach weiter oben zu trüben.",
+          "latin": "longeque inferior agnus"
+        }
+      ]
+    },
+    "takeaway": "Beim ersten Lesen genügen Figuren, Ort und Lage. Eine Deutung braucht einen Beleg.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welcher Hinweis klärt die räumliche Lage?",
+      "answer": "superior und inferior",
+      "wrong": [
+        "venerant und stabat",
+        "lupus und agnus"
+      ],
+      "explanation": "Die Komparative stellen die Positionen oberhalb und unterhalb einander gegenüber."
+    },
+    "practice": [
+      {
+        "prompt": "Bestimme das Tempus von venerant.",
+        "answers": [
+          "Plusquamperfekt"
+        ],
+        "feedback": "venerant = sie waren gekommen."
+      },
+      {
+        "prompt": "Wer steht weiter unten? Antworte mit dem lateinischen Wort.",
+        "answers": [
+          "agnus"
+        ],
+        "feedback": "Hinter inferior steht agnus."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Finde den gemeinsamen Ort.",
+          "before": "ad rivum eundem",
+          "after": "",
+          "options": [
+            "am selben Bach",
+            "an zwei Bächen",
+            "am Waldrand"
+          ],
+          "answer": "am selben Bach",
+          "explanation": "eundem gehört zu rivum und bedeutet „denselben“."
+        },
+        {
+          "label": "Ordne die Position zu.",
+          "before": "superior",
+          "after": "",
+          "options": [
+            "Wolf stromaufwärts",
+            "Lamm stromaufwärts",
+            "beide auf gleicher Höhe"
+          ],
+          "answer": "Wolf stromaufwärts",
+          "explanation": "superior gehört zum Wolf."
+        },
+        {
+          "label": "Ordne die Zeitform zu.",
+          "before": "venerant",
+          "after": "",
+          "options": [
+            "sie waren gekommen",
+            "sie kommen",
+            "sie werden kommen"
+          ],
+          "answer": "sie waren gekommen",
+          "explanation": "Das Plusquamperfekt blickt vom erzählten Geschehen aus zurück."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die drei Verse. Teile deine Fassung in Ankunft und Aufstellung der Tiere.",
+        "model": "Wolf und Lamm waren, vom Durst getrieben, an denselben Bach gekommen. Weiter oben stand der Wolf, weit unten das Lamm.",
+        "criteria": [
+          "Ankunft im Plusquamperfekt.",
+          "Durst als Grund der Ankunft.",
+          "Die Positionen beider Tiere sind korrekt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erkläre mit zwei lateinischen Belegen, wie die räumliche Anordnung einen späteren Streit vorbereitet. Formuliere eine überprüfbare Vermutung.",
+        "model": "superior stabat lupus und inferior agnus legen die Fließrichtung fest. Falls der Wolf dem Lamm vorwirft, ihm das Wasser zu trüben, kann das Lamm den Vorwurf mit der beobachtbaren Strömung widerlegen.",
+        "criteria": [
+          "Zwei lateinische Belege.",
+          "Fließrichtung richtig erklärt.",
+          "Vermutung klar als solche erkennbar."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-phaedrus-dialog",
+    "stage": "fabel",
+    "title": "Anklage und Gegenbeweis",
+    "skill": "Den Dialog gliedern und die Funktion der rhetorischen Frage erklären",
+    "bindings": [
+      "L9-01",
+      "L9-02",
+      "L9-03",
+      "L9-41"
+    ],
+    "paragraphs": [
+      "Der Wolf spricht zuerst. Seine Frage mit cur setzt bereits voraus, dass das Lamm etwas getan hat. mihi und bibenti gehören zusammen: „mir, während ich trank“. Die Verschachtelung turbulentam … aquam umschließt den Vorwurf.",
+      "Das Lamm antwortet mit einer rhetorischen Frage. Qui bedeutet hier „wie“. Die Frage fordert keine Auskunft, sondern bestreitet die Möglichkeit. A te … ad meos haustus benennt anschließend die Fließrichtung. Eine Paraphrase gibt diesen Gedankengang in eigenen Worten wieder."
+    ],
+    "material": "«Cur» inquit «turbulentam fecisti mihi\naquam bibenti?» Laniger contra timens:\n«Qui possum, quaeso, facere quod quereris, lupe?\nA te decurrit ad meos haustus liquor.»",
+    "materialLabel": "Phaedrus, Fabulae 1,1,4–8 · Original (Ausschnitt)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phaedrus"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Der Streit in drei Sprechakten",
+      "caption": "Wechsle vom Vorwurf über die Gegenfrage zum Beweis.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vorwurf",
+          "badge": "Wolf",
+          "detail": "Die Frage setzt eine Schuld voraus und fordert Rechtfertigung.",
+          "latin": "cur … fecisti?"
+        },
+        {
+          "id": "part-2",
+          "label": "Gegenfrage",
+          "badge": "Lamm",
+          "detail": "Das Lamm signalisiert: Wie sollte ich das überhaupt können?",
+          "latin": "qui possum … ?"
+        },
+        {
+          "id": "part-3",
+          "label": "Gegenbeweis",
+          "badge": "Lamm",
+          "detail": "Das Wasser fließt vom Wolf zur Trinkstelle des Lamms.",
+          "latin": "a te … ad meos haustus"
+        }
+      ]
+    },
+    "takeaway": "Ordne eine rhetorische Frage ihrer Funktion im Gespräch zu. Prüfe, welche Behauptung sie voraussetzt oder bestreitet.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was leistet die Frage des Lamms?",
+      "answer": "Sie bestreitet, dass es die Tat begangen haben kann.",
+      "wrong": [
+        "Sie bittet um den Weg zum Bach.",
+        "Sie gesteht, das Wasser getrübt zu haben."
+      ],
+      "explanation": "Die anschließende Fließrichtung liefert die Begründung für die Gegenfrage."
+    },
+    "practice": [
+      {
+        "prompt": "Mit welchem Fragewort beginnt der Wolf?",
+        "answers": [
+          "cur"
+        ],
+        "feedback": "cur = warum."
+      },
+      {
+        "prompt": "Wie heißt liquor in der Szene? Nenne das deutsche Wort.",
+        "answers": [
+          "Wasser",
+          "das Wasser"
+        ],
+        "feedback": "Gemeint ist das Bachwasser."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Funktion zu.",
+          "before": "cur … fecisti?",
+          "after": "",
+          "options": [
+            "Vorwurf",
+            "Lob",
+            "neutrale Begrüßung"
+          ],
+          "answer": "Vorwurf",
+          "explanation": "Die Formulierung behandelt die behauptete Tat als gegeben."
+        },
+        {
+          "label": "Bestimme die Sprechhaltung.",
+          "before": "qui possum … ?",
+          "after": "",
+          "options": [
+            "rhetorische Gegenfrage",
+            "ehrliche Bitte um Rat",
+            "Befehl"
+          ],
+          "answer": "rhetorische Gegenfrage",
+          "explanation": "Der folgende Satz erklärt, warum es unmöglich ist."
+        },
+        {
+          "label": "Finde die Richtung.",
+          "before": "a te … ad meos haustus",
+          "after": "",
+          "options": [
+            "vom Wolf zum Lamm",
+            "vom Lamm zum Wolf",
+            "gegen die Fließrichtung"
+          ],
+          "answer": "vom Wolf zum Lamm",
+          "explanation": "a markiert den Ausgangspunkt und ad das Ziel."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die beiden Fragen. Gib danach in einem Satz wieder, wie das Lamm seinen Einwand begründet.",
+        "model": "„Warum hast du mir, als ich trank, das Wasser trüb gemacht?“ – „Wie kann ich bitte tun, worüber du dich beklagst, Wolf?“ Das Lamm begründet seinen Einwand damit, dass das Wasser vom Wolf zu ihm fließt.",
+        "criteria": [
+          "Beide Sprecher sind erkennbar.",
+          "bibenti ist verständlich wiedergegeben.",
+          "Gegenbeweis stimmt mit der Fließrichtung überein."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erläutere, wie sich die beiden Fragen in ihrer Wirkung unterscheiden. Zitiere cur und qui possum und formuliere eine neutrale Frage zum gleichen Sachverhalt.",
+        "model": "cur unterstellt bereits eine Tat und setzt das Lamm unter Druck. qui possum bestreitet die Möglichkeit. Neutral wäre: „Warum ist das Wasser hier trüb geworden?“ Dann bleibt offen, wer oder was die Ursache ist.",
+        "criteria": [
+          "Je ein Beleg und eine Funktion.",
+          "Unterschied zwischen Vorwurf und Gegenwehr.",
+          "Neutrale Frage lässt die Ursache offen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-phaedrus-moral",
+    "stage": "fabel",
+    "title": "Aus Vorwänden wird Gewalt",
+    "skill": "Schlusspointe, Moral und einen heutigen Vergleich begründen",
+    "bindings": [
+      "L9-01",
+      "L9-02",
+      "L9-03",
+      "L9-05",
+      "L9-48"
+    ],
+    "paragraphs": [
+      "Nach dem ersten Gegenbeweis behauptet der Wolf, das Lamm habe ihn vor einem halben Jahr beschimpft. Das Lamm war da noch gar nicht geboren. Der Wolf schiebt daraufhin die Schuld dem Vater zu. Die Fabel macht damit eine Folge aus Vorwurf, Widerlegung und neuem Vorwand sichtbar.",
+      "iniusta nece bewertet die Tat als ungerecht. Im Schluss erklärt die Moral die Tierhandlung zur Aussage über Menschen. fictis causis heißt „mit erfundenen Gründen“. Für einen heutigen Vergleich kannst du etwa prüfen, woran eine Gruppe einen Vorwand erkennt und wie sie jemanden vor unfairen Anschuldigungen schützen kann."
+    ],
+    "material": "«Pater hercle tuus» ille inquit «male dixit mihi»;\natque ita correptum lacerat iniusta nece.\nHaec propter illos scripta est homines fabula\nqui fictis causis innocentes opprimunt.",
+    "materialLabel": "Phaedrus, Fabulae 1,1,12–15 · Original (Schluss)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "phaedrus"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Wie sich die Begründung verschiebt",
+      "caption": "Prüfe, wie sich Handlung und Moral verbinden.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Behauptung",
+          "badge": "Anlass",
+          "detail": "Der Wolf beginnt mit einer überprüfbaren Beschuldigung.",
+          "latin": "turbulentam … aquam"
+        },
+        {
+          "id": "part-2",
+          "label": "Ersatzvorwurf",
+          "badge": "Ausweichmanöver",
+          "detail": "Die Beschuldigung wechselt die Person, sobald die vorherigen Vorwürfe scheitern.",
+          "latin": "pater … tuus"
+        },
+        {
+          "id": "part-3",
+          "label": "Moral",
+          "badge": "Übertragung",
+          "detail": "Die Fabel richtet den Blick auf Menschen, die erfundene Gründe als Vorwand benutzen.",
+          "latin": "fictis causis"
+        }
+      ]
+    },
+    "takeaway": "Die Moral verallgemeinert die Handlung. Ein heutiger Vergleich benennt auch Unterschiede zur Fabel.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wer ist mit qui am Ende gemeint?",
+      "answer": "Menschen, die Unschuldige mit Vorwänden unterdrücken",
+      "wrong": [
+        "alle, die am Bach trinken",
+        "Menschen, die Tierfabeln schreiben"
+      ],
+      "explanation": "qui greift illos … homines auf. Der Relativsatz benennt das Verhalten dieser Menschen."
+    },
+    "practice": [
+      {
+        "prompt": "Welches Adjektiv bewertet in iniusta nece die Tötung?",
+        "answers": [
+          "iniusta"
+        ],
+        "feedback": "iniusta = ungerecht."
+      },
+      {
+        "prompt": "Wie übersetzt du fictis causis? Nenne zwei deutsche Wörter ohne Präposition.",
+        "answers": [
+          "erfundene Gründe",
+          "erfundenen Gründen",
+          "erdachte Gründe",
+          "erdachten Gründen"
+        ],
+        "feedback": "Im Satz passt der instrumentale Ablativ „mit erfundenen Gründen“."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne den Ersatz für den alten Vorwurf.",
+          "before": "pater … tuus",
+          "after": "",
+          "options": [
+            "Angriff auf den Vater",
+            "Entschuldigung beim Lamm",
+            "Rücknahme der Anschuldigung"
+          ],
+          "answer": "Angriff auf den Vater",
+          "explanation": "Der Wolf hält am Konflikt fest und tauscht die Begründung aus."
+        },
+        {
+          "label": "Ordne das Erzählerurteil zu.",
+          "before": "iniusta nece",
+          "after": "",
+          "options": [
+            "ungerechte Tötung",
+            "zufälliger Tod",
+            "gerechte Strafe"
+          ],
+          "answer": "ungerechte Tötung",
+          "explanation": "iniusta legt die Wertung offen."
+        },
+        {
+          "label": "Bestimme die Ebene.",
+          "before": "qui fictis causis …",
+          "after": "",
+          "options": [
+            "Moral über menschliches Verhalten",
+            "Beschreibung der Landschaft",
+            "direkte Rede des Lamms"
+          ],
+          "answer": "Moral über menschliches Verhalten",
+          "explanation": "Der Schluss wendet die Tiergeschichte auf Menschen an."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die beiden Schlussverse. Paraphrasiere die Moral anschließend für jemanden, der den Text nicht gelesen hat.",
+        "model": "Diese Fabel ist wegen jener Menschen geschrieben worden, die Unschuldige mit erfundenen Gründen unterdrücken. Wer sich bereits entschieden hat, einer Person zu schaden, kann immer neue Vorwände erfinden.",
+        "criteria": [
+          "Propter und der Relativsatz sind erfasst.",
+          "Die Moral wird verallgemeinert.",
+          "Übersetzung und Paraphrase sind getrennt erkennbar."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erfinde einen kurzen Dialog über eine unbelegte Anschuldigung in einer Gruppe. Markiere einen Vorwand und erläutere, wo deine Szene von Phaedrus abweicht.",
+        "model": "„Du hast den Zettel weggenommen.“ – „Ich war auf dem Schulhof.“ – „Dann hast du jemanden geschickt!“ Der zweite Vorwurf rettet den ersten ohne Beleg. Anders als in der Fabel kann die Gruppe nach unabhängigen Belegen fragen und die Anschuldigung zurückweisen.",
+        "criteria": [
+          "Neue Szene zeigt ein Ausweichmanöver.",
+          "Fabelbezug mit nachvollziehbarer Entsprechung.",
+          "Ein Unterschied oder eine Handlungsmöglichkeit wird benannt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-phaedrus-rabe",
+    "stage": "fabel",
+    "title": "Der Rabe hört zu gern Lob",
+    "skill": "Eine neue Fabel erschließen und ihre Moral mit Wolf und Lamm vergleichen",
+    "bindings": [
+      "L9-01",
+      "L9-02"
+    ],
+    "paragraphs": [
+      "Der Rabe hält ein Stück Käse im Schnabel. Der Fuchs lobt sein Gefieder und deutet dann an, dass ihm nur noch eine Stimme zum Ruhm fehle. Si vocem haberes, nulla prior ales foret ist ein Irrealis der Gegenwart: Wenn du eine Stimme hättest, wäre kein Vogel vornehmer als du. Das Lob lockt den Raben dazu, den Schnabel zu öffnen.",
+      "Der Erzähler nennt den Raben stultus und den Fuchs dolosa. Die am Anfang der Fabel stehende Moral warnt vor trügerischem Lob. Bei Wolf und Lamm steht die Moral am Schluss und entlarvt erfundene Anklagen. Beide Fabeln zeigen, wie Figuren mit Sprache ihr eigenes Ziel verfolgen."
+    ],
+    "material": "O qui tuarum, corve, pennarum est nitor!\nQuantum decoris corpore et vultu geris!\nSi vocem haberes, nulla prior ales foret.\nAt ille stultus, dum vult vocem ostendere,\nemisit ore caseum, quem celeriter\ndolosa vulpes avidis rapuit dentibus.",
+    "materialLabel": "Phaedrus, Fabulae 1,13,6–11 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "rabe",
+      "phaedrus"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Vom Lob zum Verlust",
+      "caption": "Öffne die drei Schritte und verfolge, wie der Fuchs das Verhalten des Raben steuert.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Lob",
+          "badge": "Gefieder",
+          "detail": "Der Fuchs lobt, was der Rabe an sich sieht.",
+          "latin": "pennarum … nitor"
+        },
+        {
+          "id": "part-2",
+          "label": "Lockmittel",
+          "badge": "Stimme",
+          "detail": "Die Bedingung bringt den Raben dazu, etwas zu beweisen.",
+          "latin": "si vocem haberes"
+        },
+        {
+          "id": "part-3",
+          "label": "Folge",
+          "badge": "Käse",
+          "detail": "Der Rabe öffnet den Schnabel. Der Fuchs schnappt sich den Käse.",
+          "latin": "emisit ore caseum"
+        }
+      ]
+    },
+    "takeaway": "Unterscheide, was eine Figur sagt, von dem, was sie mit ihren Worten erreichen will.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Absicht erklärt das Lob am besten?",
+      "answer": "Der Fuchs will den Raben zum Öffnen des Schnabels bringen.",
+      "wrong": [
+        "Der Fuchs will dem Raben Singen beibringen.",
+        "Der Fuchs erwartet von ihm eine Erklärung zur Herkunft des Käses."
+      ],
+      "explanation": "Die Folge verrät, was das Lob bewirken sollte: Der Fuchs nimmt den fallenden Käse."
+    },
+    "practice": [
+      {
+        "prompt": "Bestimme den Modus von haberes.",
+        "answers": [
+          "Konjunktiv"
+        ],
+        "feedback": "haberes ist Konjunktiv Imperfekt."
+      },
+      {
+        "prompt": "Welches Adjektiv beschreibt den Fuchs als listig?",
+        "answers": [
+          "dolosa"
+        ],
+        "feedback": "dolosa gehört zu vulpes."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute den Ausruf.",
+          "before": "pennarum … nitor",
+          "after": "",
+          "options": [
+            "Glanz deiner Federn",
+            "Farbe deiner Stimme",
+            "Fehlen deiner Flügel"
+          ],
+          "answer": "Glanz deiner Federn",
+          "explanation": "pennarum gehört als Genitiv zu nitor."
+        },
+        {
+          "label": "Bestimme die Konstruktion.",
+          "before": "si vocem haberes … foret",
+          "after": "",
+          "options": [
+            "Irrealis der Gegenwart",
+            "indirekte Frage",
+            "Aufforderung an mehrere Personen"
+          ],
+          "answer": "Irrealis der Gegenwart",
+          "explanation": "Beide Verbformen stehen im Konjunktiv Imperfekt."
+        },
+        {
+          "label": "Finde das Bezugswort.",
+          "before": "caseum, quem … rapuit",
+          "after": "",
+          "options": [
+            "quem bezieht sich auf den Käse",
+            "quem bezieht sich auf den Raben",
+            "quem bezieht sich auf die Federn"
+          ],
+          "answer": "quem bezieht sich auf den Käse",
+          "explanation": "Der Relativsatz sagt, was der Fuchs mit dem Käse tut."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die vier Verse von Si vocem bis dentibus. Unterteile deine Fassung in Lockmittel und Folge.",
+        "model": "„Wenn du eine Stimme hättest, wäre kein Vogel vornehmer als du.“ Der törichte Rabe ließ beim Versuch, seine Stimme zu zeigen, den Käse aus dem Schnabel fallen. Der listige Fuchs schnappte ihn schnell mit gierigen Zähnen.",
+        "criteria": [
+          "Bedingung als Irrealis übersetzt.",
+          "Rabe und Fuchs handeln in der richtigen Reihenfolge.",
+          "quem verständlich auf den Käse bezogen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche, wie der Fuchs mit Lob und der Wolf mit Vorwürfen Macht ausüben. Belege die beiden Mechanismen am Wortlaut und beziehe die Position der Moral ein.",
+        "model": "Der Fuchs setzt mit si vocem haberes einen Anreiz, sich zu beweisen. Der Wolf übt mit cur … fecisti Druck aus, indem er Schuld voraussetzt. Bei Rabe und Fuchs warnt die Moral im Voraus. Bei Wolf und Lamm legt sie nach der Handlung offen, woran sich Vorwände erkennen lassen.",
+        "criteria": [
+          "Ein Beleg pro Fabel.",
+          "Mechanismen unterscheiden sich nachvollziehbar.",
+          "Position und Funktion beider Moralen benannt."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,628 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein",
+  "curriculum_sha256": "b52fbc9790e6c20655e774738d60f0700d4d44a024072053f1c455a1b718cf47",
+  "checked": "2026-12-01",
+  "neighbours": [
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/latein/1-fremdsprache",
+      "fixture": "tests/fixtures/lehrplanplus-l8-1fs.html",
+      "sha256": "512ee3430ac24e4f44f35fe25d6e50ada9d2779f40c82cea36a4efd61fde9f05",
+      "boundary": "Grade 8 L1 treats the gerundive and advanced syntax. Grade 9 revisits these as reading tools."
+    },
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+      "fixture": "tests/fixtures/lehrplanplus-l10.html",
+      "sha256": "f044ae000702901dae6bd183acedb88837c72629ecd7a8fe2045f3446c6eaee5",
+      "boundary": "Grade 10 expands toward speech and letter and toward Catullus and Ovid. The grade 9 package centres on transition reading, historical prose and Martial."
+    }
+  ],
+  "areas": [
+    {
+      "lb": "1.1",
+      "title": "Übergangslektüre",
+      "hours": null
+    },
+    {
+      "lb": "1.2",
+      "title": "Macht und Politik",
+      "hours": null
+    },
+    {
+      "lb": "1.3",
+      "title": "Spott mit spitzer Feder",
+      "hours": null
+    },
+    {
+      "lb": "2.1",
+      "title": "Wortschatz",
+      "hours": null
+    },
+    {
+      "lb": "2.2",
+      "title": "Formen- und Satzlehre",
+      "hours": null
+    },
+    {
+      "lb": "3",
+      "title": "Methodik",
+      "hours": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "L9-01",
+      "lb": "1.1",
+      "competence": "übersetzen (ggf. adaptierte) Originaltexte in einer Auswahl aus einem oder mehreren der folgenden Autoren bzw. Werke zu folgenden Themenbereichen in angemessenes Deutsch: Fabelhaftes, Fiktionales, Spannendes: Phaedrus, Fabeln; Hygin, Fabulae; Gellius, Noctes Atticae; Gesta Romanorum; Historia Apollonii regis Tyri; Amerigo Vespucci, Mundus novus; weitere geeignete Prosatexte von der Antike bis zur Neuzeit; Das Buch der Bücher: Vulgata, z. B. Joseph und seine Brüder, biblische Gleichnisse.",
+      "lessons": [
+        "l9-phaedrus-bach",
+        "l9-phaedrus-dialog",
+        "l9-phaedrus-moral",
+        "l9-phaedrus-rabe"
+      ],
+      "evidence": "Original excerpts from Phaedrus, Fabulae 1,1 and 1,13, with guided and independent translation.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-02",
+      "lb": "1.1",
+      "competence": "arbeiten die Gliederung von Texten der Übergangslektüre heraus, paraphrasieren deren Inhalt und weisen unter Anleitung Bezüge zwischen Textform und Inhalt nach.",
+      "lessons": [
+        "l9-phaedrus-bach",
+        "l9-phaedrus-dialog",
+        "l9-phaedrus-moral",
+        "l9-phaedrus-rabe"
+      ],
+      "evidence": "Plot and dialogue diagrams, spoken turns and a comparison of the two morals.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-03",
+      "lb": "1.1",
+      "competence": "benennen rhetorische Stilmittel, weisen deren Verwendung in Texten der Übergangslektüre nach und beschreiben ihre Funktion im Bezug zum Inhalt.",
+      "lessons": [
+        "l9-phaedrus-dialog",
+        "l9-phaedrus-moral"
+      ],
+      "evidence": "Rhetorical question, word placement and narrative judgment supported by quotations.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-04",
+      "lb": "1.1",
+      "competence": "ordnen die gelesenen Autoren bzw. Werke der Übergangslektüre und deren Inhalte in einen literaturgeschichtlichen und ggf. historischen Zusammenhang ein.",
+      "lessons": [
+        "l9-phaedrus-bach"
+      ],
+      "evidence": "Aesopic tradition and the early imperial setting of Phaedrus.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-05",
+      "lb": "1.1",
+      "competence": "nehmen zu inhaltlichen Fragen und Problemen Stellung, die sich aus der Beschäftigung mit den Texten der Übergangslektüre ergeben, auch vor dem Hintergrund ihrer eigenen Lebenswirklichkeit.",
+      "lessons": [
+        "l9-phaedrus-moral"
+      ],
+      "evidence": "Learner writes a dialogue and discusses group responses to an unfounded accusation.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-06",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Nepos, De viris illustribus (Biografie) und Caesar, De bello Gallico (Commentarius) sowie Texte über Caesar, z. B. von Velleius Paterculus; aus Sueton, Vita Caesaris in angemessenes Deutsch.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-hannibal-schwur",
+        "l9-caesar-gallien",
+        "l9-caesar-perspektive",
+        "l9-caesar-recht",
+        "l9-sueton-rubikon"
+      ],
+      "evidence": "Original extracts from Hannibal, De bello Gallico and Divus Iulius with sample translations.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-07",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Biografie und Commentarius heraus.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-caesar-gallien",
+        "l9-caesar-perspektive"
+      ],
+      "evidence": "Portrait opening and judgment, geographical division, report and response.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-08",
+      "lb": "1.2",
+      "competence": "erkennen sprachliche und stilistische Gestaltungsmerkmale von Originaltexten aus Biografie und Commentarius und erklären unter Anleitung das Zusammenspiel von Textform und -inhalt.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-caesar-gallien",
+        "l9-caesar-perspektive"
+      ],
+      "evidence": "Antithesis, naming perspective and third-person narration.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-09",
+      "lb": "1.2",
+      "competence": "ordnen Vertreter der Gattungen Biografie und Commentarius, deren Werke sowie die darin beschriebenen wichtigsten Ereignisse in einen historischen und literaturgeschichtlichen Zusammenhang ein.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-hannibal-schwur",
+        "l9-caesar-recht",
+        "l9-sueton-rubikon"
+      ],
+      "evidence": "Late Republic and imperial biography, Punic War and exile, Gallic campaign and the Rubicon.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-10",
+      "lb": "1.2",
+      "competence": "erläutern im Zusammenhang mit der Darstellung von Leben und Werk herausragender historischer Persönlichkeiten römische Wertbegriffe.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-hannibal-schwur",
+        "l9-wortfamilie-werte"
+      ],
+      "evidence": "Virtus, prudentia and fides translated in their narrative contexts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-11",
+      "lb": "1.2",
+      "competence": "erkennen bei der Lektüre von Originaltexten aus Biografie und Commentarius Grundmuster menschlichen Verhaltens, die ihnen auch aus ihrer eigenen Lebenswelt bekannt sein können, und erörtern verschiedene Aspekte der Handlungsweise historisch bedeutsamer Persönlichkeiten.",
+      "lessons": [
+        "l9-hannibal-schwur",
+        "l9-caesar-perspektive",
+        "l9-caesar-recht"
+      ],
+      "evidence": "Trust in exile, competing accounts of a decision and a question about power and authority.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-12",
+      "lb": "1.2",
+      "competence": "erkennen in Rezeptionsdokumenten die in den Originaltexten aus Biografie und Commentarius vorgestellten Persönlichkeiten und Stoffe wieder und analysieren die unterschiedlichen Darstellungsarten und -absichten.",
+      "lessons": [
+        "l9-hannibal-schwur",
+        "l9-sueton-rubikon",
+        "l9-quellenwerkstatt"
+      ],
+      "evidence": "Original sources compared with Turner’s painting and Caesar’s later biographical reception.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-13",
+      "lb": "1.2",
+      "competence": "arbeiten aus einer Biografie des Cornelius Nepos die römische Sicht auf Politiker oder Heeresführer anderer Völker heraus und beschreiben deren Machterwerb und Machtverlust.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-hannibal-schwur"
+      ],
+      "evidence": "Roman terms for a Carthaginian leader, his military command, defeat and exile.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-14",
+      "lb": "1.2",
+      "competence": "erfassen bei der Lektüre einer Biografie des Cornelius Nepos gattungstypische Elemente antiker Darstellung bedeutender historischer Persönlichkeiten.",
+      "lessons": [
+        "l9-nepos-portraet",
+        "l9-hannibal-schwur"
+      ],
+      "evidence": "Opening identification, contrast and characterisation through an anecdote.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-15",
+      "lb": "1.2",
+      "competence": "vergleichen antike und moderne Lebensbeschreibungen.",
+      "lessons": [
+        "l9-nepos-portraet"
+      ],
+      "evidence": "Learner compares Nepos’s explanation with a modern two-sentence profile written for the exercise.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-16",
+      "lb": "1.2",
+      "competence": "arbeiten aus Caesars De bello Gallico besondere Merkmale einer propagandistisch-manipulativen Rechtfertigungsschrift heraus.",
+      "lessons": [
+        "l9-caesar-gallien",
+        "l9-caesar-perspektive",
+        "l9-caesar-recht"
+      ],
+      "evidence": "Contextual analysis of the Roman viewpoint, account of the response and claim of precedent.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-17",
+      "lb": "1.2",
+      "competence": "erfassen die Fragwürdigkeit von Caesars Vorgehen in Gallien, nehmen zum Verhältnis von Macht und Recht aus heutiger Sicht Stellung und erörtern die Problematik römischer Eroberungspolitik und Expansionsbestrebungen.",
+      "lessons": [
+        "l9-caesar-recht",
+        "l9-caesar-perspektive"
+      ],
+      "evidence": "Comparison of the positions, contemporary questions and consequences of conquest.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-18",
+      "lb": "1.2",
+      "competence": "vergleichen die Selbstdarstellung Caesars mit Darstellungen seiner Person in weiteren antiken Texten (z. B. von Velleius Paterculus, Sueton) oder modernen Abhandlungen.",
+      "lessons": [
+        "l9-sueton-rubikon"
+      ],
+      "evidence": "Suetonius’s dramatic anecdote compared with Caesar’s self-presentation in a report about a different event.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-19",
+      "lb": "1.2",
+      "competence": "erkennen die Bedeutung der Ausdehnung des Imperium Romanum für die Entwicklung des europäischen Kulturraums.",
+      "lessons": [
+        "l9-caesar-recht"
+      ],
+      "evidence": "Alesia, later Latin-language spread and longer-term European cultural effects.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-20",
+      "lb": "1.3",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs in einer Auswahl aus Martials Epigrammen in angemessenes Deutsch.",
+      "lessons": [
+        "l9-martial-diaulus",
+        "l9-martial-sabidius",
+        "l9-martial-werte"
+      ],
+      "evidence": "Three original epigrams and learner translation or translation comparison.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-21",
+      "lb": "1.3",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Martials Epigrammen heraus.",
+      "lessons": [
+        "l9-martial-diaulus",
+        "l9-martial-sabidius",
+        "l9-martial-werte"
+      ],
+      "evidence": "Opening expectations, reversals, framing and final punch lines.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-22",
+      "lb": "1.3",
+      "competence": "erkennen sprachliche, stilistische und dichterische Gestaltungsmerkmale in Originaltexten aus Martials Epigrammen und erklären unter Anleitung das Zusammenspiel von Textform und -inhalt.",
+      "lessons": [
+        "l9-martial-diaulus",
+        "l9-martial-sabidius",
+        "l9-martial-metrik",
+        "l9-martial-werte"
+      ],
+      "evidence": "Temporal contrast, lexical repetition, meter and antithesis tied to effects.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-23",
+      "lb": "1.3",
+      "competence": "analysieren auf der Basis von Grundbegriffen der Metrik und Prosodie und eines Überblicks über die wichtigsten Versfüße lateinische Verse (elegisches Distichon, ggf. weitere Versmaße).",
+      "lessons": [
+        "l9-martial-metrik"
+      ],
+      "evidence": "First and second verses of 1,32, including quantity, feet and the fixed break.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-24",
+      "lb": "1.3",
+      "competence": "tragen lateinische Verse in korrekter Prosodie und Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l9-martial-metrik"
+      ],
+      "evidence": "Guided recitation and listening checklist. A learner or another listener judges the actual oral delivery.",
+      "status": "supported"
+    },
+    {
+      "id": "L9-25",
+      "lb": "1.3",
+      "competence": "vergleichen verschiedene Übersetzungen eines kurzen Originaltextes aus Martials Epigrammen nach vorgegebenen Kriterien (u. a. äußere Form, Wortwahl, Satzbau) untereinander und mit dem Original.",
+      "lessons": [
+        "l9-martial-sabidius"
+      ],
+      "evidence": "Two German versions with criteria for form, syntax and diction.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-26",
+      "lb": "1.3",
+      "competence": "weisen Originaltexte von Martial ihrer Gattung (Epigramm) zu und belegen ihre Entscheidung am Text.",
+      "lessons": [
+        "l9-martial-diaulus"
+      ],
+      "evidence": "Two-verse form and punch line justified with evidence.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-27",
+      "lb": "1.3",
+      "competence": "ordnen Martial als Vertreter der Gattung Epigramm sowie sein Werk in einen historischen, sozial- und literaturgeschichtlichen Zusammenhang ein.",
+      "lessons": [
+        "l9-martial-diaulus",
+        "l9-martial-werte"
+      ],
+      "evidence": "Early imperial Rome, Bilbilis, the origin of the genre and audience judgments about wealth and appearance.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-28",
+      "lb": "1.3",
+      "competence": "untersuchen in den Epigrammen Martials den Umgang mit römischen Wertvorstellungen.",
+      "lessons": [
+        "l9-martial-werte"
+      ],
+      "evidence": "Wealth and social expectations interpreted through purchased teeth.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-29",
+      "lb": "1.3",
+      "competence": "erfassen in den Epigrammen Martials den dichterisch-satirischen Umgang mit menschlichen Schwächen und nehmen zu Möglichkeiten und Grenzen von Spott in der Kunst Stellung.",
+      "lessons": [
+        "l9-martial-werte",
+        "l9-martial-rezeption"
+      ],
+      "evidence": "Target and limits of ridicule, with a choice of respectful creative framing.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-30",
+      "lb": "1.3",
+      "competence": "erkennen bei der Lektüre von Texten aus Martials Epigrammen menschliche Verhaltensweisen und typische Situationen, die ihnen auch aus ihrer eigenen Lebenswelt bekannt sein können, und vergleichen Martials epigrammatischen Spott mit aktuellen Formen öffentlicher Herabsetzung anderer Personen (z. B. Cybermobbing).",
+      "lessons": [
+        "l9-martial-werte",
+        "l9-martial-rezeption"
+      ],
+      "evidence": "Comparison with fictional social media comments and public repetition.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-31",
+      "lb": "1.3",
+      "competence": "erfassen an Rezeptionsdokumenten die Wirkungsmacht von Martials Dichtung.",
+      "lessons": [
+        "l9-martial-rezeption"
+      ],
+      "evidence": "Comparison with Doctor Fell, attributed to Tom Brown.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-32",
+      "lb": "2.1",
+      "competence": "geben in Ergänzung zu ihrem Grundwortschatz, den sie durch stete Umwälzung und systematische Wiederholung nach wortkundlichen Prinzipien sichern, zu neu erworbenen Wörtern und Wendungen eines lektürebegleitenden Wortschatzes sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l9-lexikon-kontext",
+        "l9-wortfamilie-werte"
+      ],
+      "evidence": "Selected reading vocabulary, idioms and cultural terms in context.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-33",
+      "lb": "2.1",
+      "competence": "wählen mithilfe des Wörterbuchs die kontextspezifische Bedeutung von (mehrdeutigen) Wörtern aus.",
+      "lessons": [
+        "l9-lexikon-kontext"
+      ],
+      "evidence": "Model entries with alternative senses and government. School dictionary transfer.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-34",
+      "lb": "2.1",
+      "competence": "erschließen aufbauend auf ihren Kenntnissen im Wortschatz und in der Wortbildungslehre sowie unter Berücksichtigung des Kontextes und lektüretypischer Besonderheiten die Bedeutung unbekannter Wörter.",
+      "lessons": [
+        "l9-wortfamilie-werte",
+        "l9-lexikon-kontext"
+      ],
+      "evidence": "Prefix and word families, governed forms and context.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-35",
+      "lb": "2.2",
+      "competence": "geben in Ergänzung zu ihrem Grundwissen in Formen- und Satzlehre, das sie durch systematische Wiederholung sichern und vertiefen, zu weiteren lektürerelevanten Sprachphänomenen die Fachbegriffe an (u. a. historisches Präsens, oratio obliqua).",
+      "lessons": [
+        "l9-historisches-praesens",
+        "l9-oratio-obliqua",
+        "l9-satzgefuege"
+      ],
+      "evidence": "Term retrieval and revision of participles, gerundive and AcI.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-36",
+      "lb": "2.2",
+      "competence": "erkennen lektürerelevante Besonderheiten in Laut-, Formen- und Satzlehre: Tempora: historisches Präsens; Modi: u. a. Konjunktiv in der oratio obliqua; satzwertige Konstruktion: AcI in der oratio obliqua.",
+      "lessons": [
+        "l9-historisches-praesens",
+        "l9-oratio-obliqua"
+      ],
+      "evidence": "Historical present and the AcI and subjunctive in reported speech.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-37",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch unter zielgerichteter Nutzung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l9-satzgefuege",
+        "l9-oratio-obliqua"
+      ],
+      "evidence": "Grammar reference and a task requiring a participial comparison. A school grammar can be consulted externally.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-38",
+      "lb": "2.2",
+      "competence": "erkennen, benennen und untersuchen zunehmend sicher auch komplexe syntaktische Zusammenhänge und Strukturen in Originaltexten.",
+      "lessons": [
+        "l9-satzgefuege",
+        "l9-oratio-obliqua",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Clause and construction analysis in Caesar and Nepos.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-39",
+      "lb": "2.2",
+      "competence": "erkennen und beschreiben weitere Unterschiede zwischen lateinischem und deutschem Sprachgebrauch.",
+      "lessons": [
+        "l9-historisches-praesens",
+        "l9-oratio-obliqua",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Comparison of Latin and German report tense, speech, and sentence structure.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-40",
+      "lb": "2.2",
+      "competence": "übersetzen literarische Texte im Bewusstsein der Besonderheiten des Sprachgebrauchs (u. a. im Satzbau) in angemessenes Deutsch.",
+      "lessons": [
+        "l9-historisches-praesens",
+        "l9-oratio-obliqua",
+        "l9-satzgefuege",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Translation choices checked at the sentence and narrative level.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-41",
+      "lb": "3",
+      "competence": "analysieren erst unter Anleitung, dann zunehmend selbständig lektürerelevante sprachliche Einzelphänomene und komplexe Strukturen in Texten der Übergangslektüre und in literarischen Originaltexten.",
+      "lessons": [
+        "l9-phaedrus-dialog",
+        "l9-satzgefuege",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Guided original analysis, followed by new comparisons and independent revision.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-42",
+      "lb": "3",
+      "competence": "wenden verschiedene Übersetzungsstrategien bei Texten der Übergangslektüre und bei Originaltexten an.",
+      "lessons": [
+        "l9-phaedrus-bach",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Skimming, constituent analysis and revision illustrated in transition reading and an original report.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-43",
+      "lb": "3",
+      "competence": "erkennen grundlegende Ordnungsprinzipien eines lateinisch-deutschen Schulwörterbuchs (u. a. wörtliche und übertragene Bedeutungen, Junkturen, Kasusrektion) sowie einer Grammatik und nutzen diese Hilsmittel zunehmend selbständig bei der Arbeit mit Texten.",
+      "lessons": [
+        "l9-lexikon-kontext",
+        "l9-satzgefuege"
+      ],
+      "evidence": "Grammar reference, context, dictionary models and real dictionary practice outside the app.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-44",
+      "lb": "3",
+      "competence": "vergleichen eigene und fremde Übersetzungen lateinischer Texte untereinander und mit dem Original und nehmen zur eigenen Übersetzungsleistung kritisch Stellung.",
+      "lessons": [
+        "l9-martial-sabidius",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Own drafts are compared with other solutions, including explicit revision against Latin.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-45",
+      "lb": "3",
+      "competence": "erfassen Inhalte lateinischer Texte u. a. durch kursorisches Lesen.",
+      "lessons": [
+        "l9-phaedrus-bach",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Opening skims for agents, places and the likely topic.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-46",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l9-lesestrategien",
+        "l9-quellenwerkstatt"
+      ],
+      "evidence": "Learner uses a bilingual edition or a translation to verify an interpretation and extend context.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-47",
+      "lb": "3",
+      "competence": "wenden unter Anleitung Methoden zur Erschließung lateinischer Texte an.",
+      "lessons": [
+        "l9-phaedrus-bach",
+        "l9-lesestrategien"
+      ],
+      "evidence": "Guided orientation, marker words, construction and verification.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-48",
+      "lb": "3",
+      "competence": "interpretieren lateinische Texte u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l9-phaedrus-moral",
+        "l9-martial-rezeption"
+      ],
+      "evidence": "A new dialogue and a new epigram use the original structures as a basis.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-49",
+      "lb": "3",
+      "competence": "ordnen ihre Wissensbestände im Zuge der Wiederholung ihrer Grundkenntnisse systematisch unter Nutzung geeigneter Hilfsmittel (u. a. Wortkunde, Grammatik) und zunehmend eigenverantwortlich.",
+      "lessons": [
+        "l9-wortfamilie-werte",
+        "l9-satzgefuege",
+        "l9-quellenwerkstatt"
+      ],
+      "evidence": "Lexical families, forms reference and a note layout for independent revision.",
+      "status": "implemented"
+    },
+    {
+      "id": "L9-50",
+      "lb": "3",
+      "competence": "nutzen zum Bewältigen fachbezogener Aufgabenstellungen zielgerichtet verschiedene Möglichkeiten der Informationsbeschaffung (z. B. Internetrecherche, Ausstellungsbesuch).",
+      "lessons": [
+        "l9-quellenwerkstatt"
+      ],
+      "evidence": "Search plan, an online museum and an external school or library edition; an actual visit is outside the app.",
+      "status": "supported"
+    },
+    {
+      "id": "L9-51",
+      "lb": "3",
+      "competence": "wählen je nach Anforderungssituation geeignete Methoden der Sicherung und Präsentation von Arbeitsergebnissen aus (z. B. Visualisierungstechniken unter Nutzung geeigneter digitaler Medien) und wenden sie sach- und adressatenbezogen an.",
+      "lessons": [
+        "l9-quellenwerkstatt"
+      ],
+      "evidence": "Plan and rubric for a two-column presentation. The actual delivery and audience response occur outside the app.",
+      "status": "supported"
+    }
+  ],
+  "optional_lessons": []
+}

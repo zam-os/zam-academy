@@ -1,0 +1,287 @@
+[
+  {
+    "id": "l9-lexikon-kontext",
+    "stage": "woerter",
+    "title": "Welche Bedeutung passt?",
+    "skill": "Wörterbuchartikel, Kasusrektion und Junkturen gezielt nutzen",
+    "bindings": [
+      "L9-32",
+      "L9-33",
+      "L9-34",
+      "L9-43"
+    ],
+    "paragraphs": [
+      "Beim Nachschlagen führt die gebeugte Form zur Grundform. Ein kurzer Musterartikel zu facere, facio, feci, factum enthält die Grundbedeutung „machen, tun“. iter facere heißt „reisen, einen Weg zurücklegen“. certiorem facere mit Akkusativ heißt „jemanden benachrichtigen“. Feste Wortgruppen heißen Junkturen. Sie steuern die Wortwahl ebenso wie das Thema des Satzes.",
+      "Eine Kasusangabe verrät, wie ein Wort seine Ergänzung anschließt. Im Musterartikel zu potiri, potior, potitus sum steht häufig „sich bemächtigen + Ablativ“, daneben ist der Genitiv belegt. Bei Caesar steht totius Galliae imperio potiri. imperio ist hier Ablativ. Übersetze die ganze Gruppe mit „die Herrschaft über ganz Gallien gewinnen“."
+    ],
+    "material": "pacem et amicitiam confirmare\niter per provinciam facere\nin amicitia cum Romanis fore",
+    "materialLabel": "Originale Wortgruppen aus Caesar (1,3,1 und 1,7,3) und Nepos (Hannibal 2,4)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar",
+      "nepos"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Wort zum Wörterbuch und zurück",
+      "caption": "Sieh dir an, wie aus dem Wörterbuchangebot eine passende Übersetzung wird.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Form",
+          "badge": "Lemma",
+          "detail": "Den Infinitiv und die Stammformen findest du unter demselben Wörterbucheintrag.",
+          "latin": "facere, facio, feci, factum"
+        },
+        {
+          "id": "part-2",
+          "label": "Umgebung",
+          "badge": "Junktur",
+          "detail": "Mit iter ergibt sich „reisen“ oder „einen Weg zurücklegen“.",
+          "latin": "iter facere"
+        },
+        {
+          "id": "part-3",
+          "label": "Prüfung",
+          "badge": "Kontext",
+          "detail": "Das geplante Ziel ist ein Durchzug durch die Provinz.",
+          "latin": "per provinciam"
+        }
+      ]
+    },
+    "takeaway": "Suche zuerst die Grundform, dann die passende Wortgruppe oder Kasusangabe und prüfe sie am Satz.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wann passt „jemanden benachrichtigen“?",
+      "answer": "bei aliquem certiorem facere",
+      "wrong": [
+        "bei iter facere",
+        "bei pacem confirmare"
+      ],
+      "explanation": "certiorem facere ist eine feste Wendung. aliquem ist die Person, die benachrichtigt wird."
+    },
+    "practice": [
+      {
+        "prompt": "Bestimme den Kasus von imperio in imperio potiri.",
+        "answers": [
+          "Ablativ"
+        ],
+        "feedback": "potiri regiert hier den Ablativ."
+      },
+      {
+        "prompt": "Nenne das deutsche Fachwort für eine feste Wortverbindung.",
+        "answers": [
+          "Junktur",
+          "Junkturverbindung",
+          "feste Wendung",
+          "Wendung"
+        ],
+        "feedback": "Eine Junktur ist eine feste oder typische Verbindung."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Finde eine passende Wiedergabe.",
+          "before": "iter per provinciam facere",
+          "after": "",
+          "options": [
+            "durch die Provinz ziehen",
+            "eine Provinz erbauen",
+            "einen Weg zerstören"
+          ],
+          "answer": "durch die Provinz ziehen",
+          "explanation": "iter facere bezeichnet das Zurücklegen eines Wegs."
+        },
+        {
+          "label": "Bilde die Wendung nach.",
+          "before": "pacem et amicitiam confirmare",
+          "after": "",
+          "options": [
+            "Frieden und Freundschaft festigen",
+            "um Frieden bitten",
+            "jemanden über Frieden unterrichten"
+          ],
+          "answer": "Frieden und Freundschaft festigen",
+          "explanation": "confirmare heißt hier „festigen“."
+        },
+        {
+          "label": "Bestimme den Suchbegriff.",
+          "before": "feci →",
+          "after": "",
+          "options": [
+            "facere",
+            "fugere",
+            "fateri"
+          ],
+          "answer": "facere",
+          "explanation": "feci ist die erste Person Singular Perfekt von facere."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Nutze den Musterartikel. Übersetze die beiden Caesar-Wortgruppen. Begründe, warum „einen Weg machen“ im zweiten Beispiel unpassend klingt.",
+        "model": "„Frieden und Freundschaft festigen“ und „durch die Provinz ziehen“. iter facere bezeichnet einen Weg, den jemand zurücklegt. „Einen Weg machen“ könnte im Deutschen bedeuten, einen Weg anzulegen.",
+        "criteria": [
+          "Beide Wortgruppen vollständig.",
+          "Wendung statt isolierter Grundbedeutung genutzt.",
+          "Entscheidung am Sachzusammenhang erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Schlage potiri in deinem Schulwörterbuch nach oder nutze den Musterartikel. Notiere den Eintrag, die Kasusangabe und deine Übersetzung der ganzen Gruppe totius Galliae imperio potiri. Erkläre den Bezug von Galliae.",
+        "model": "potiri, potior, potitus sum. Bei Caesar steht der Ablativ imperio. totius Galliae ist Genitiv und hängt von imperio ab. „Die Herrschaft über ganz Gallien gewinnen.“",
+        "criteria": [
+          "Grundform und Kasusrektion genannt.",
+          "totius Galliae korrekt eingebunden.",
+          "Kontextgerechte Übersetzung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-wortfamilie-werte",
+    "stage": "woerter",
+    "title": "Wortfamilien und römische Werte",
+    "skill": "Lektürewortschatz erschließen und Bedeutungshypothesen prüfen",
+    "bindings": [
+      "L9-10",
+      "L9-32",
+      "L9-34",
+      "L9-49"
+    ],
+    "paragraphs": [
+      "Ein verwandtes Wort gibt dir eine erste Spur. iustus und iniustus unterscheiden sich durch die verneinende Vorsilbe in-. In iniusta nece stimmen Adjektiv und Nomen im Ablativ überein. Das ergibt „durch einen ungerechten Tod“ oder im Satz sinngemäß „auf ungerechte Weise“. Prüfe auch das Thema: Nicht jedes in- verneint, etwa in intrare.",
+      "fides, fidelis und infidelis teilen die Vorstellung von Vertrauen bzw. Treue. fides kann je nach Situation auch Verlässlichkeit, Zusicherung oder Schutz meinen. In iureiurando ac fide sichern die Gallier eine gemeinsame Unternehmung durch Eid und Treue. virtus kann Tapferkeit bezeichnen. Bei Nepos umfasst das Wort auch die Tüchtigkeit eines Feldherrn."
+    ],
+    "material": "unius virtutem\niureiurando ac fide\niniusta nece",
+    "materialLabel": "Schlüsselstellen bei Nepos (Hannibal 1,3), Caesar (7,2,2) und Phaedrus (1,1,13)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nepos",
+      "alesia",
+      "phaedrus"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Vom Wortstamm zur Lesart",
+      "caption": "Ordne drei Wortfamilien an den Stellen ein, an denen sie Bedeutung gewinnen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Recht",
+          "badge": "Wortbildung",
+          "detail": "Das verneinende in- macht aus gerecht ungerecht.",
+          "latin": "iustus → iniustus"
+        },
+        {
+          "id": "part-2",
+          "label": "Treue",
+          "badge": "Wortfamilie",
+          "detail": "Im Bündniskontext geht es um gegenseitige Verlässlichkeit.",
+          "latin": "fides → fidelis"
+        },
+        {
+          "id": "part-3",
+          "label": "Tüchtigkeit",
+          "badge": "Wertbegriff",
+          "detail": "Für Hannibal steht das Wort für die Leistung und Tapferkeit eines Feldherrn.",
+          "latin": "virtus → virtutem"
+        }
+      ]
+    },
+    "takeaway": "Bilde eine Bedeutungshypothese aus Wortfamilie und Satz. Prüfe danach, welche deutsche Bedeutung zur Handlung passt.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Lesart ist für fides im gemeinsamen Eid am besten begründet?",
+      "answer": "Treue als gegenseitige Verlässlichkeit",
+      "wrong": [
+        "persönliches Aussehen",
+        "ein zufälliger Glücksfall"
+      ],
+      "explanation": "iusiurandum und das Verhalten der Verbündeten zeigen die bindende Bedeutung."
+    },
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wort bedeutet „treu“ und gehört zu fides?",
+        "answers": [
+          "fidelis"
+        ],
+        "feedback": "fidelis heißt „treu, zuverlässig“."
+      },
+      {
+        "prompt": "Welche Vorsilbe verneint iustus?",
+        "answers": [
+          "in",
+          "in-"
+        ],
+        "feedback": "iniustus ist das Gegenteil von iustus."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erschließe die neue Form.",
+          "before": "iniustus",
+          "after": "",
+          "options": [
+            "ungerecht",
+            "besonders gerecht",
+            "völlig unbeteiligt"
+          ],
+          "answer": "ungerecht",
+          "explanation": "Hier verneint die Vorsilbe die Bedeutung des Grundworts."
+        },
+        {
+          "label": "Wähle die kontextuelle Bedeutung.",
+          "before": "unius virtutem",
+          "after": "",
+          "options": [
+            "Tüchtigkeit eines Einzelnen",
+            "Reichtum eines Einzelnen",
+            "Zahl der Bürger"
+          ],
+          "answer": "Tüchtigkeit eines Einzelnen",
+          "explanation": "Nepos beurteilt die Leistungen Hannibals."
+        },
+        {
+          "label": "Ordne den Begriff in die Situation ein.",
+          "before": "iureiurando ac fide",
+          "after": "",
+          "options": [
+            "Bindung der Verbündeten",
+            "Eröffnung eines Handelsgeschäfts",
+            "Schilderung von Regen"
+          ],
+          "answer": "Bindung der Verbündeten",
+          "explanation": "Eid und Verlässlichkeit sollen den gemeinsamen Plan sichern."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Bilde eine kleine Wortfamilie zu fides. Übersetze dann iureiurando ac fide und erkläre, was die Wörter im Zusammenhang einer Absprache leisten.",
+        "model": "fides – fidelis – infidelis: Treue – zuverlässig – unzuverlässig. „Durch einen Eid und gegenseitige Treue.“ Beide sollen sichern, dass sich die Beteiligten aufeinander verlassen können.",
+        "criteria": [
+          "Mindestens drei Wörter und Bedeutungen.",
+          "Eid und Treue sinnvoll übersetzt.",
+          "Zusammenhang der Zusicherung erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche virtus bei Nepos mit dem heutigen Begriff Zivilcourage. Erkläre eine Gemeinsamkeit und einen Unterschied und begründe, ob „Zivilcourage“ in der Hannibal-Stelle als Übersetzung passt.",
+        "model": "Beide können Mut einschließen. Zivilcourage meint heute das Eingreifen für andere trotz persönlicher Nachteile. Nepos lobt hier militärische und persönliche Leistung. Deshalb trifft „Tüchtigkeit“ den Kontext eher.",
+        "criteria": [
+          "Beide Wertvorstellungen sinnvoll erklärt.",
+          "Unterschied ist am Kontext begründet.",
+          "Vertretbare deutsche Wortwahl mit Begründung."
+        ]
+      }
+    }
+  }
+]
