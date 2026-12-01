@@ -1,0 +1,829 @@
+[
+	{
+		"id": "d9-zuhoeren-rueckmeldung",
+		"stage": "sprechen",
+		"title": "Einem Fachreferat zuhören und Rückmeldung geben",
+		"skill": "Erfasse Aussage, Absicht und Stützung und gib eine wertschätzende, konkrete Rückmeldung.",
+		"bindings": ["1.1"],
+		"paragraphs": [
+			"Bei einem Referat zu einem Fachthema hörst du auf drei Ebenen zu: Was ist die zentrale Aussage? Welche Absicht verfolgt die Person, die spricht? Womit stützt sie ihre Aussage? Notiere dazu Stichwörter statt ganzer Sätze. Einen Fachbegriff, den du nicht verstehst, schreibst du als Frage für die Diskussion auf.",
+			"Eine gute Rückmeldung ist wertschätzend und konkret. Sie nennt eine gelungene Stelle mit Grund, dann eine Stelle, die unklar blieb, und schlägt einen nächsten Schritt vor. Zum Beispiel: „Dein Satz über den nassen Boden hat erklärt, wie Torf entsteht. Unklar blieb mir, was ‚wieder vernässen‘ für die Landwirte heißt. Ein Foto könnte das zeigen.“ Bewerte danach auch dein eigenes Gesprächsverhalten: Hast du ausreden lassen und nachgefragt, statt zu unterbrechen?"
+		],
+		"material": "Jonas, Referat „Moore als Klimaschützer“ (Auszug): „Moore bedecken nur einen kleinen Teil der Landfläche, speichern aber sehr viel Kohlenstoff. Der Grund: Im nassen Boden zersetzen sich abgestorbene Pflanzen kaum, sie werden zu Torf. Wird ein Moor trockengelegt, kommt Luft an den Torf, und er gibt den Kohlenstoff als Kohlendioxid ab. Deshalb fordern Naturschutzverbände, trockengelegte Moore wieder zu vernässen. Für Landwirte bedeutet das allerdings, dass sie diese Flächen anders nutzen müssen.“",
+		"materialLabel": "Übungsmaterial · Text zum Vorlesen",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Höre auf Aussage, Absicht und Stützung. Gib Rückmeldung zu einer gelungenen und einer unklaren Stelle und schlage einen nächsten Schritt vor.",
+		"lehrplan": "D9 · 1.1",
+		"check": {
+			"wrong": "Unklare Beiträge sofort unterbrechen",
+			"explanation": "Wer ausreden lässt und fremde Positionen korrekt wiedergibt, nimmt andere ernst und macht eine sachliche Auseinandersetzung möglich."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Rückmeldung zu Jonas’ Referat ist konkret und wertschätzend?",
+				"options": [
+					"„Dein Satz über den nassen Boden hat erklärt, wie Torf entsteht. Was heißt ‚wieder vernässen‘ für die Landwirte genau?“",
+					"„Das war ganz okay, aber irgendwie zu lang.“",
+					"„Moore sind langweilig, nimm lieber ein anderes Thema.“"
+				],
+				"answer": "„Dein Satz über den nassen Boden hat erklärt, wie Torf entsteht. Was heißt ‚wieder vernässen‘ für die Landwirte genau?“",
+				"feedback": "Die Rückmeldung nennt eine gelungene Stelle mit Grund und eine konkrete offene Frage."
+			},
+			{
+				"prompt": "Welche Funktion hat Jonas’ letzter Satz über die Landwirte?",
+				"options": [
+					"Er nennt einen Nachteil, damit das Publikum die Forderung abwägen kann.",
+					"Er widerlegt die Forderung der Naturschutzverbände.",
+					"Er wiederholt die Hauptaussage des Referats."
+				],
+				"answer": "Er nennt einen Nachteil, damit das Publikum die Forderung abwägen kann.",
+				"feedback": "„Allerdings“ leitet eine Gegenseite ein. Jonas widerlegt die Forderung nicht, er zeigt ihre Folgen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lass dir den Auszug vorlesen. Notiere danach die zentrale Aussage, die Absicht und die Stützung in drei Stichpunkten.",
+				"model": "Aussage: Moore speichern viel Kohlenstoff; trockengelegte Moore geben ihn als Kohlendioxid ab. Absicht: über den Klimanutzen von Mooren informieren und die Forderung nach Wiedervernässung verständlich machen. Stützung: Im nassen Boden entsteht Torf, an der Luft zersetzt er sich.",
+				"criteria": ["Speichern und Abgeben genannt", "Informierende Absicht", "Torf als Stützung"]
+			},
+			"2": {
+				"prompt": "Formuliere eine Rückmeldung an Jonas mit einer gelungenen Stelle, einer unklaren Stelle und einem Vorschlag. Bewerte danach in einem Satz dein eigenes Zuhörverhalten.",
+				"model": "Gelungen: Mit dem nassen Boden hast du einfach erklärt, warum Torf entsteht. Unklar: Was bedeutet „wieder vernässen“ für die Landwirte genau? Vorschlag: Zeige ein Foto eines vernässten Moors und nenne eine neue Nutzung. Ich habe zugehört, ohne zu unterbrechen, und meine Frage notiert.",
+				"criteria": ["Gelungene Stelle mit Grund", "Unklarheit als Frage", "Eigenes Verhalten bewertet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Ebenen des Zuhörens",
+			"steps": [
+				{
+					"label": "Aussage",
+					"text": "Was wird behauptet?",
+					"detail": "Moore speichern viel Kohlenstoff und geben ihn ab, wenn sie austrocknen.",
+					"blocks": [
+						{ "text": "Moore speichern Kohlenstoff", "label": "Aussage", "tone": "subject" },
+						{ "text": "trocken: Abgabe als Gas", "label": "Folge", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Absicht",
+					"text": "Was soll erreicht werden?",
+					"detail": "Jonas will informieren und die Forderung nach Wiedervernässung nachvollziehbar machen.",
+					"blocks": [
+						{ "text": "informieren", "label": "Absicht", "tone": "subject" },
+						{ "text": "Forderung verständlich machen", "label": "Ziel", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Stützung",
+					"text": "Womit wird es begründet?",
+					"detail": "Die Erklärung des Torfs stützt die Aussage. Der Satz über die Landwirte zeigt eine Gegenseite.",
+					"blocks": [
+						{ "text": "Torf im nassen Boden", "label": "Begründung", "tone": "subject" },
+						{ "text": "Nachteil für Landwirte", "label": "Gegenseite", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Jonas spricht über Moore.", "label": "Referat", "tone": "subject" }]
+			}
+		},
+		"extension": "Gib nach einem Referat in deiner Klasse eine Rückmeldung nach diesem Muster. Bitte eine Partnerperson, dein Zuhörverhalten zu beobachten und dir zu sagen, ob du andere ausreden lässt und nachfragst."
+	},
+	{
+		"id": "d9-hoertext-zusammenfassen",
+		"stage": "sprechen",
+		"title": "Einen gesprochenen Text zusammenfassen",
+		"skill": "Fasse wesentliche Aussagen in eigenen Worten zusammen und erkenne, was strittig ist.",
+		"bindings": ["1.1"],
+		"paragraphs": [
+			"Wer einen Hörtext zusammenfasst, gibt nur das Wesentliche wieder: Thema, Kernaussagen und Ergebnis. Beispiele, Wiederholungen und Füllwörter lässt du weg. Du schreibst im Präsens und mit eigenen Worten. Wörtliche Rede gibst du als Bericht wieder: „Die Schülersprecherin kritisiert, dass …“",
+			"Viele Hörbeiträge enthalten eine Streitfrage. Halte zuerst fest, welche Positionen es gibt und mit welchem Hauptgrund jede Seite argumentiert. Erst danach beziehst du selbst Stellung. So trennst du die Wiedergabe sauber von deiner eigenen Erörterung."
+		],
+		"material": "Schulradio, Beitrag „Handy in der Pause?“. Moderatorin: „Seit diesem Schuljahr dürfen an unserer Schule Handys in der Pause nicht mehr benutzt werden. Die Schulleitung begründet das mit mehr Bewegung und weniger Streit in Chats. Schülersprecherin Lea sieht das anders: Viele Jugendliche organisieren in der Pause ihre Nachmittage, außerdem wurde die Regel ohne die Schülervertretung beschlossen. Herr Kaya, Sportlehrer, berichtet dagegen, dass seit dem Verbot mehr Schülerinnen und Schüler Tischtennis spielen. Am Ende des Schuljahres soll die Regel gemeinsam ausgewertet werden.“",
+		"materialLabel": "Übungsmaterial · Text zum Vorlesen",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Fasse Thema, Kernaussagen und Ergebnis im Präsens zusammen. Trenne die Positionen eines Streitpunkts von deiner eigenen Stellungnahme.",
+		"lehrplan": "D9 · 1.1",
+		"check": {
+			"wrong": "Alle Beispiele in der Reihenfolge des Beitrags",
+			"explanation": "Erst wenn beide Positionen mit ihrem Hauptgrund festgehalten sind, kannst du fair abwägen und Stellung nehmen."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz fasst den Beitrag zutreffend zusammen?",
+				"options": [
+					"Der Beitrag stellt das Handyverbot in der Pause mit Gründen dafür und dagegen vor; die Regel soll am Schuljahresende ausgewertet werden.",
+					"Lea findet das Verbot schlecht, weil sie ihr Handy braucht.",
+					"Herr Kaya spielt in der Pause Tischtennis mit der Klasse."
+				],
+				"answer": "Der Beitrag stellt das Handyverbot in der Pause mit Gründen dafür und dagegen vor; die Regel soll am Schuljahresende ausgewertet werden.",
+				"feedback": "Die Zusammenfassung nennt Thema, beide Seiten und das Ergebnis. Die anderen Sätze greifen ein Detail heraus oder geben es falsch wieder."
+			},
+			{
+				"prompt": "Welcher Punkt ist im Beitrag strittig?",
+				"options": [
+					"Ob das Handyverbot sinnvoll ist und fair beschlossen wurde",
+					"Ob die Schulleitung das Verbot beschlossen hat",
+					"Ob die Schule Tischtennisplatten hat"
+				],
+				"answer": "Ob das Handyverbot sinnvoll ist und fair beschlossen wurde",
+				"feedback": "Lea kritisiert Inhalt und Verfahren der Regel. Dass die Schulleitung sie beschlossen hat, bestreitet niemand."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Fasse den Beitrag in drei bis vier Sätzen im Präsens zusammen. Nenne Thema, beide Positionen mit ihrem Hauptgrund und das geplante Ergebnis.",
+				"model": "Der Schulradiobeitrag behandelt das neue Handyverbot in der Pause. Die Schulleitung begründet es mit mehr Bewegung und weniger Streit in Chats; ein Sportlehrer beobachtet, dass mehr Jugendliche Tischtennis spielen. Die Schülersprecherin kritisiert, dass viele ihre Nachmittage in der Pause planen und die Schülervertretung nicht beteiligt wurde. Am Schuljahresende soll die Regel gemeinsam ausgewertet werden.",
+				"criteria": ["Thema im ersten Satz", "Beide Positionen mit Grund", "Präsens und eigene Worte"]
+			},
+			"2": {
+				"prompt": "Erörtere den strittigen Punkt in einem kurzen Absatz: Gib zuerst beide Positionen sachlich wieder und beziehe dann begründet Stellung.",
+				"model": "Strittig ist, ob das Handyverbot in der Pause sinnvoll ist. Für das Verbot spricht, dass sich Jugendliche mehr bewegen und weniger in Chats streiten. Dagegen spricht, dass viele in der Pause ihren Nachmittag organisieren und die Schülervertretung übergangen wurde. Ich halte eine Probephase für richtig, die mit der Schülervertretung ausgewertet wird, weil so beide Anliegen geprüft werden.",
+				"criteria": ["Positionen getrennt wiedergegeben", "Eigene Stellung erkennbar", "Stellung begründet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Hörtext zur Zusammenfassung",
+			"steps": [
+				{
+					"label": "Thema",
+					"text": "Worum geht es?",
+					"detail": "Thema ist das neue Handyverbot in der Pause. Es gehört in den ersten Satz.",
+					"blocks": [
+						{ "text": "Handyverbot in der Pause", "label": "Thema", "tone": "subject" },
+						{ "text": "neue Schulregel", "label": "Anlass", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Positionen",
+					"text": "Wer meint was?",
+					"detail": "Schulleitung und Sportlehrer stützen das Verbot, die Schülersprecherin kritisiert Inhalt und Verfahren.",
+					"blocks": [
+						{ "text": "mehr Bewegung", "label": "Dafür", "tone": "subject" },
+						{ "text": "ohne Schülervertretung beschlossen", "label": "Dagegen", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Ergebnis",
+					"text": "Wie geht es weiter?",
+					"detail": "Die Regel wird am Schuljahresende gemeinsam ausgewertet. Das gehört in den Schlusssatz.",
+					"blocks": [
+						{ "text": "gemeinsame Auswertung", "label": "Ergebnis", "tone": "subject" },
+						{ "text": "am Schuljahresende", "label": "Zeitpunkt", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ein Schulradiobeitrag läuft.", "label": "Hörtext", "tone": "subject" }]
+			}
+		},
+		"extension": "Höre einen echten Radio- oder Podcastbeitrag zu einem Schulthema. Fasse ihn nach dem ersten Hören aus deinen Notizen zusammen und vergleiche danach mit einer Partnerperson."
+	},
+	{
+		"id": "d9-interpretierend-vortragen",
+		"stage": "sprechen",
+		"title": "Texte interpretierend vortragen",
+		"skill": "Mache deine Deutung eines Textes durch Tempo, Pausen und Betonung hörbar.",
+		"bindings": ["1.2"],
+		"paragraphs": [
+			"Ein interpretierender Vortrag zeigt, wie du einen Text verstehst. Kläre vorher die Stimmung und die Haltung der Sprechenden. Markiere dann im Text: Pausen mit einem senkrechten Strich, betonte Wörter durch Unterstreichen und Tempowechsel mit Pfeilen. Jede Markierung soll sich mit dem Text begründen lassen.",
+			"In Heinrich Heines Gedicht „Die schlesischen Weber“ klagen die Weber an. Der Kehrreim „Wir weben, wir weben!“ kann bei jeder Wiederholung härter klingen, weil der Fluch von Strophe zu Strophe wächst. Eine Schulnachricht liest du dagegen ruhig und gleichmäßig vor: Dort soll die Stimme informieren, nicht deuten. So hilft der passende Vortrag den Zuhörenden, den Text zu verstehen."
+		],
+		"material": "Im düstern Auge keine Thräne,\nSie sitzen am Webstuhl und fletschen die Zähne:\nDeutschland, wir weben Dein Leichentuch,\nWir weben hinein den dreifachen Fluch –\nWir weben, wir weben!\n\n…\n\nDas Schiffchen fliegt, der Webstuhl kracht,\nWir weben emsig Tag und Nacht –\nAltdeutschland, wir weben Dein Leichentuch,\nWir weben hinein den dreifachen Fluch,\nWir weben, wir weben!\n\nHeinrich Heine, Die schlesischen Weber, erste und letzte Strophe, Fassung von 1847 in der Schreibweise des Drucks",
+		"materialLabel": "Gedichtauszug",
+		"sourceIds": ["lehrplan", "heine"],
+		"takeaway": "Kläre zuerst Stimmung und Haltung. Markiere dann Pausen, Betonungen und Tempowechsel so, dass sie deine Deutung hörbar machen.",
+		"lehrplan": "D9 · 1.2",
+		"check": {
+			"wrong": "Wie viele Verse die vortragende Person auswendig kennt",
+			"explanation": "Tempo, Pausen und Betonung machen hörbar, welche Stimmung und welche Haltung du im Text erkannt hast."
+		},
+		"cases": [
+			{
+				"prompt": "Wie trägst du den Kehrreim „Wir weben, wir weben!“ passend zur Anklage vor?",
+				"options": [
+					"Mit jeder Strophe härter, weil der Fluch wächst",
+					"Immer leise und fröhlich, weil Weben ein Handwerk ist",
+					"So schnell wie möglich, damit das Gedicht kurz bleibt"
+				],
+				"answer": "Mit jeder Strophe härter, weil der Fluch wächst",
+				"feedback": "Die Steigerung im Vortrag folgt der Steigerung im Text: Der Fluch gilt Gott, dem König und dem Vaterland."
+			},
+			{
+				"prompt": "Wie liest du eine Schulnachricht über neue Busfahrzeiten vor?",
+				"options": [
+					"Ruhig, deutlich und gleichmäßig, weil sie informieren soll",
+					"Dramatisch mit langen Pausen, damit sie spannend wirkt",
+					"Flüsternd, damit alle genau zuhören"
+				],
+				"answer": "Ruhig, deutlich und gleichmäßig, weil sie informieren soll",
+				"feedback": "Ein Sachtext braucht einen sachlichen Vortrag. Dramatische Pausen würden eine Deutung hineinlegen, die der Text nicht hat."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere die erste Strophe für einen Vortrag: Gib zwei Pausen, drei betonte Wörter und einen Tempowechsel an und begründe eine Entscheidung.",
+				"model": "Pausen: nach „Thräne“ und nach „Zähne“. Betont: „fletschen“, „Leichentuch“, „Fluch“. Tempowechsel: Der Kehrreim wird langsamer gesprochen. Begründung: Die Weber sprechen eine Anklage aus, deshalb sollen „Leichentuch“ und „Fluch“ hart klingen.",
+				"criteria": ["Zwei Pausen markiert", "Drei betonte Wörter", "Eine Entscheidung begründet"]
+			},
+			"2": {
+				"prompt": "Vergleiche, wie du den Kehrreim in der ersten und in der letzten Strophe vorträgst, und begründe den Unterschied mit dem Text.",
+				"model": "In der ersten Strophe spreche ich „Wir weben, wir weben!“ gedämpft und bitter. In der letzten Strophe ist der dreifache Fluch ausgesprochen, und das Weben läuft „Tag und Nacht“; deshalb spreche ich lauter und mit kurzen, harten Silben. Die Steigerung macht hörbar, dass die Anklage wächst.",
+				"criteria": ["Erste und letzte Strophe verglichen", "Textstelle als Beleg", "Steigerung gedeutet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Eine Zeile, drei Vortragsweisen",
+			"steps": [
+				{
+					"label": "Gleichmäßig",
+					"text": "ohne Deutung",
+					"detail": "Alle Wörter gleich laut: Man hört den Text, aber nicht, dass die Weber anklagen.",
+					"blocks": [
+						{ "text": "Wir weben, wir weben!", "label": "gleiches Tempo", "tone": "subject" },
+						{ "text": "keine Betonung", "label": "Wirkung: neutral", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Bitter",
+					"text": "gedämpft",
+					"detail": "Leise und langsam mit Pause: Der Kehrreim klingt nach Erschöpfung und unterdrückter Wut.",
+					"blocks": [
+						{ "text": "Wir weben | wir weben!", "label": "Pause", "tone": "subject" },
+						{ "text": "leise, langsam", "label": "Wirkung: bedrückt", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Anklagend",
+					"text": "gesteigert",
+					"detail": "Lauter mit harten Silben: Die Wiederholung wird zur Drohung. Das passt zum dreifachen Fluch.",
+					"blocks": [
+						{ "text": "WIR weben, WIR weben!", "label": "Betonung", "tone": "subject" },
+						{ "text": "lauter, hart", "label": "Wirkung: Drohung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Wir weben, wir weben!", "label": "Kehrreim", "tone": "subject" }]
+			}
+		},
+		"extension": "Trage die beiden Strophen einer Partnerperson vor und frage, welche Stimmung sie gehört hat. Stimmt sie mit deiner Deutung überein?"
+	},
+	{
+		"id": "d9-praesentieren",
+		"stage": "sprechen",
+		"title": "Präsentieren: Sprechformen und Medien gezielt einsetzen",
+		"skill": "Kombiniere erzählendes, informierendes und argumentierendes Sprechen und wähle Medien, die deine Aussage stützen.",
+		"bindings": ["1.2"],
+		"paragraphs": [
+			"Eine überzeugende Präsentation hat eine klare Struktur: Einstieg, Hauptteil mit wenigen Gliederungspunkten und Schluss mit Kernaussage. Die Sprechformen kannst du kombinieren. Ein kurzes Erlebnis weckt im Einstieg Interesse (erzählend), der Hauptteil erklärt den Sachverhalt (informierend), und der Schluss bezieht begründet Stellung (argumentierend).",
+			"Medien unterstützen deine Aussage, sie ersetzen sie nicht. Eine Folie trägt eine Kernaussage und wenige Stichpunkte; ein Foto oder eine Karte zeigt etwas schneller als ein langer Satz. Lies nicht von der Folie ab: Karteikarten mit Stichwörtern helfen dir, möglichst frei zu sprechen. Nenne die Quellen von Zahlen und Bildern."
+		],
+		"material": "Folienentwurf für ein Referat über das Wattenmeer. Überschrift: „Das Wattenmeer“. Text: „Das Wattenmeer ist ein Küstengebiet an der Nordsee, das etwa zweimal am Tag bei Ebbe trockenfällt und bei Flut wieder überspült wird. Es ist Lebensraum für viele Muscheln, Würmer und Vögel. Viele Zugvögel rasten dort, um Nahrung aufzunehmen, bevor sie weiterfliegen.“ Die Folie enthält sechs Zeilen Fließtext, kein Bild und keine Quellenangabe.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Gliedere klar und kombiniere die Sprechformen nach ihrer Aufgabe. Eine Folie trägt eine Kernaussage mit wenigen Stichpunkten und nennt ihre Quellen.",
+		"lehrplan": "D9 · 1.2",
+		"check": {
+			"wrong": "Möglichst viele Bilder ohne Beschriftung",
+			"explanation": "Eine Kernaussage mit wenigen Stichpunkten lässt dem Publikum Zeit zum Zuhören. Den Rest erklärst du frei."
+		},
+		"cases": [
+			{
+				"prompt": "Was verbessert den Folienentwurf am meisten?",
+				"options": [
+					"Den Fließtext durch eine Kernaussage, drei Stichpunkte, ein beschriftetes Foto und eine Quellenangabe ersetzen",
+					"Die Schrift verkleinern, damit noch mehr Text passt",
+					"Den Text beim Vortrag Wort für Wort vorlesen"
+				],
+				"answer": "Den Fließtext durch eine Kernaussage, drei Stichpunkte, ein beschriftetes Foto und eine Quellenangabe ersetzen",
+				"feedback": "So stützt die Folie den freien Vortrag. Mehr Text oder Ablesen lenken vom Sprechen ab."
+			},
+			{
+				"prompt": "Welcher Einstieg wählt passend die erzählende Form?",
+				"options": [
+					"„Als ich im Sommer barfuß durchs Watt lief, sank ich bei jedem Schritt ein und hörte es überall knistern.“",
+					"„Ich halte heute ein Referat über das Wattenmeer.“",
+					"„Das Wattenmeer ist ein Küstengebiet an der Nordsee.“"
+				],
+				"answer": "„Als ich im Sommer barfuß durchs Watt lief, sank ich bei jedem Schritt ein und hörte es überall knistern.“",
+				"feedback": "Ein kurzes Erlebnis weckt Interesse. Die beiden anderen Sätze kündigen nur an oder informieren schon."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite den Folienentwurf: Formuliere eine Überschrift mit Kernaussage und drei Stichpunkte und gib an, welches Bild und welche Quelle du ergänzt.",
+				"model": "Überschrift: Das Wattenmeer – Lebensraum zwischen Ebbe und Flut. Stichpunkte: fällt etwa zweimal am Tag trocken; Lebensraum für Muscheln, Würmer und Vögel; Rastplatz für Zugvögel. Bild: beschriftetes Foto von Vögeln im Watt. Quelle: Website des Nationalparks mit Abrufdatum.",
+				"criteria": ["Kernaussage in der Überschrift", "Höchstens drei Stichpunkte", "Bild und Quelle genannt"]
+			},
+			"2": {
+				"prompt": "Plane ein dreiminütiges Referat zum Wattenmeer: Gib für Einstieg, Hauptteil und Schluss jeweils die Sprechform und ein passendes Medium an.",
+				"model": "Einstieg, erzählend: ein kurzes Erlebnis im Watt, dazu ein Foto. Hauptteil, informierend: wie Ebbe und Flut den Lebensraum prägen und welche Tiere dort leben, dazu eine Karte und ein einfaches Schaubild. Schluss, argumentierend: warum das Watt als Rastplatz der Zugvögel geschützt werden sollte, dazu eine Folie mit der Kernaussage.",
+				"criteria": ["Drei Teile mit Sprechform", "Ein Medium je Teil", "Schluss bezieht Stellung"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Eine Folie, drei Fassungen",
+			"steps": [
+				{
+					"label": "Textfolie",
+					"text": "Fließtext",
+					"detail": "Sechs Zeilen Fließtext: Das Publikum liest, statt zuzuhören.",
+					"blocks": [
+						{ "text": "Das Wattenmeer ist ein Küstengebiet …", "label": "Fließtext", "tone": "subject" },
+						{ "text": "keine Quelle", "label": "Problem", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Stichpunktfolie",
+					"text": "Kernaussage",
+					"detail": "Eine Kernaussage und drei Stichpunkte: Die Folie stützt, was du frei sagst.",
+					"blocks": [
+						{ "text": "Lebensraum zwischen Ebbe und Flut", "label": "Kernaussage", "tone": "subject" },
+						{ "text": "drei Stichpunkte", "label": "Aufbau", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Bildfolie",
+					"text": "Foto mit Quelle",
+					"detail": "Ein beschriftetes Foto mit Quellenangabe macht den Lebensraum anschaulich; du erklärst dazu.",
+					"blocks": [
+						{ "text": "Foto: Vögel im Watt", "label": "Medium", "tone": "subject" },
+						{ "text": "Quelle und Abrufdatum", "label": "Nachweis", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Das Wattenmeer", "label": "Folie", "tone": "subject" }]
+			}
+		},
+		"extension": "Halte das Referat vor der Klasse. Lass dir rückmelden, ob du frei gesprochen hast und ob die Folien deine Aussage gestützt haben."
+	},
+	{
+		"id": "d9-rhetorik-stimme",
+		"stage": "sprechen",
+		"title": "Rhetorische Mittel sach- und adressatengerecht einsetzen",
+		"skill": "Wähle rhetorische Mittel passend zu Sache und Publikum und unterstütze sie mit Stimme und Körpersprache.",
+		"bindings": ["1.2"],
+		"paragraphs": [
+			"Rhetorische Mittel lenken die Aufmerksamkeit. Bei einer Anapher beginnen aufeinanderfolgende Sätze oder Verse mit demselben Wort. Eine Klimax steigert schrittweise bis zum stärksten Ausdruck („lästig, teuer, eine Schande“). Eine rhetorische Frage erwartet keine Antwort, sondern legt eine nahe („Wer will schon in einem Schulhaus lernen, das nach Müll riecht?“).",
+			"Sachgerecht ist ein Mittel, wenn es zum Inhalt passt und nicht übertreibt. Adressatengerecht ist es, wenn es zum Publikum und zur Situation passt: Vor dem Elternbeirat wirkt eine sachliche Aufzählung mit einer rhetorischen Frage überzeugender als eine Kette von Ausrufen. Stimme und Körpersprache verstärken das Mittel, zum Beispiel eine Pause vor dem Höhepunkt der Klimax und Blickkontakt bei der rhetorischen Frage."
+		],
+		"material": "Redeentwurf von Mia für die Schulversammlung zur Mülltrennung: „Jeden Tag landen Brotpapier, Flaschen und Joghurtbecher im selben Eimer. Jeden Tag sortiert der Hausmeister danach von Hand nach. Jeden Tag ärgern wir uns über volle Mülleimer. Wer will schon in einem Schulhaus lernen, das nach Müll riecht? Unser Müll ist lästig, er ist teuer, er ist eine Schande für unsere Schule. Drei farbige Eimer pro Klassenzimmer kosten wenig.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Benenne das Mittel und seine Wirkung. Wähle es nach Sache und Publikum und unterstütze es mit Pause, Betonung und Blickkontakt.",
+		"lehrplan": "D9 · 1.2",
+		"check": {
+			"wrong": "Rhetorische Frage",
+			"explanation": "Bei der Anapher steht dasselbe Wort am Anfang aufeinanderfolgender Sätze, zum Beispiel „Jeden Tag … Jeden Tag …“."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Mittel nutzt Mia mit „lästig, … teuer, … eine Schande“?",
+				"options": ["Klimax", "Anapher", "Rhetorische Frage"],
+				"answer": "Klimax",
+				"feedback": "Die drei Ausdrücke steigern sich bis zum stärksten Wort am Ende. Das ist eine Klimax."
+			},
+			{
+				"prompt": "Mia hält die Rede vor dem Elternbeirat. Welche Änderung ist adressatengerecht?",
+				"options": [
+					"Sie ergänzt, was die Eimer kosten und wer sie leert, und behält die rhetorische Frage.",
+					"Sie ersetzt alle Sätze durch Ausrufe mit drei Ausrufezeichen.",
+					"Sie spricht schneller, damit mehr Zeit für Fragen bleibt."
+				],
+				"answer": "Sie ergänzt, was die Eimer kosten und wer sie leert, und behält die rhetorische Frage.",
+				"feedback": "Eltern wollen wissen, was der Vorschlag kostet und wie er umgesetzt wird. Ausrufe ersetzen keine Information."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Benenne in Mias Entwurf drei rhetorische Mittel mit Textstelle und erkläre bei einem die Wirkung.",
+				"model": "Anapher: „Jeden Tag … Jeden Tag … Jeden Tag“. Rhetorische Frage: „Wer will schon in einem Schulhaus lernen, das nach Müll riecht?“ Klimax: „lästig …, teuer …, eine Schande“. Die Anapher betont, dass das Problem dauerhaft besteht, und prägt sich ein.",
+				"criteria": ["Drei Mittel richtig benannt", "Textstellen zitiert", "Wirkung eines Mittels erklärt"]
+			},
+			"2": {
+				"prompt": "Schreibe Mias Schluss für den Elternbeirat neu: Nutze genau ein rhetorisches Mittel sachgerecht und notiere zwei Hinweise für Stimme oder Körpersprache.",
+				"model": "Neuer Schluss: „Drei farbige Eimer pro Klassenzimmer kosten wenig, und der Hausmeister müsste nicht mehr nachsortieren. Wäre das nicht einen Versuch wert?“ Mittel: rhetorische Frage. Hinweise: vor der Frage eine kurze Pause machen; bei der Frage Blickkontakt mit dem Elternbeirat halten.",
+				"criteria": ["Genau ein Mittel", "Sachlich für Eltern", "Zwei Vortragshinweise"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Mittel, drei Wirkungen",
+			"steps": [
+				{
+					"label": "Anapher",
+					"text": "Jeden Tag …",
+					"detail": "Die Wiederholung am Satzanfang macht hörbar, dass das Problem dauerhaft besteht.",
+					"blocks": [
+						{ "text": "Jeden Tag … Jeden Tag …", "label": "Anapher", "tone": "subject" },
+						{ "text": "Dauer betonen", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Rhetorische Frage",
+					"text": "Wer will schon …?",
+					"detail": "Die Frage verlangt keine Antwort; das Publikum denkt die Antwort selbst.",
+					"blocks": [
+						{ "text": "Wer will schon …?", "label": "Rhetorische Frage", "tone": "subject" },
+						{ "text": "Zustimmung nahelegen", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Klimax",
+					"text": "lästig, teuer, Schande",
+					"detail": "Die Steigerung führt zum stärksten Wort am Ende. Eine Pause davor verstärkt sie.",
+					"blocks": [
+						{ "text": "lästig – teuer – Schande", "label": "Klimax", "tone": "subject" },
+						{ "text": "Pause vor dem Höhepunkt", "label": "Stimme", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Mias Rede zur Mülltrennung", "label": "Redeentwurf", "tone": "subject" }]
+			}
+		},
+		"extension": "Trage deinen Schluss vor und lass jemanden notieren, ob Pause und Blickkontakt das rhetorische Mittel unterstützt haben."
+	},
+	{
+		"id": "d9-gespraeche-steuern",
+		"stage": "sprechen",
+		"title": "Kommunikationsprobleme erkennen und Gespräche steuern",
+		"skill": "Erkläre Missverständnisse mit einem einfachen Kommunikationsmodell und lenke ein Gespräch fair und lösungsorientiert.",
+		"bindings": ["1.3"],
+		"paragraphs": [
+			"Nach einem einfachen Kommunikationsmodell verschlüsselt ein Sender eine Nachricht, und ein Empfänger entschlüsselt sie. Missverständnisse entstehen, wenn beide nicht denselben Code oder denselben Hintergrund haben, wenn der Kanal gestört ist oder wenn der Empfänger etwas anderes erwartet. Ein Begriff, den der Sender nicht erklärt, kann so ganz anders ankommen als gemeint.",
+			"Gesprächssteuerung hält ein Gespräch fair und lösungsorientiert: Du fasst zusammen („Wir haben bisher zwei Ideen …“), führst zum Thema zurück, verteilst das Wort und schlägst einen nächsten Schritt vor. Achte auch auf Rollen und Beziehungen: Wer bestimmt, wer zieht sich zurück? Wenn jemand dauernd unterbricht, sprichst du das Verhalten an, nicht die Person."
+		],
+		"material": "Gruppenarbeit für den Projekttag. Elias: „Wir machen den Stand mit Upcycling.“ Hanna: „Super, ich bringe alte T-Shirts zum Bemalen mit.“ Elias: „Nein, Upcycling heißt: Wir bauen aus Paletten Möbel.“ Hanna: „Warum sagst du das nicht gleich? Immer entscheidest du alles allein.“ Jana hat seit zehn Minuten nichts gesagt.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Missverständnisse entstehen oft durch einen unterschiedlichen Code. Fasse zusammen, verteile das Wort und sprich Verhalten an, nicht die Person.",
+		"lehrplan": "D9 · 1.3",
+		"check": {
+			"wrong": "Nur durch eine absichtliche Lüge des Senders",
+			"explanation": "Sender und Empfänger müssen eine Nachricht gleich verschlüsseln und entschlüsseln. Ein unterschiedlich verstandener Begriff genügt für ein Missverständnis."
+		},
+		"cases": [
+			{
+				"prompt": "Warum verstehen Elias und Hanna „Upcycling“ unterschiedlich?",
+				"options": [
+					"Sie verbinden mit dem Begriff verschiedene Bedeutungen, also einen unterschiedlichen Code.",
+					"Hanna hat absichtlich falsch zugehört.",
+					"Der Raum war zu laut."
+				],
+				"answer": "Sie verbinden mit dem Begriff verschiedene Bedeutungen, also einen unterschiedlichen Code.",
+				"feedback": "Elias hat den Begriff nicht erklärt. Hanna entschlüsselt ihn mit ihrer eigenen Bedeutung."
+			},
+			{
+				"prompt": "Wie steuerst du das Gespräch jetzt lösungsorientiert?",
+				"options": [
+					"„Wir meinen offenbar Verschiedenes mit Upcycling. Jana, was wäre dir lieber: Möbel oder T-Shirts?“",
+					"„Elias, du bestimmst wirklich immer alles.“",
+					"„Dann machen wir eben gar keinen Stand.“"
+				],
+				"answer": "„Wir meinen offenbar Verschiedenes mit Upcycling. Jana, was wäre dir lieber: Möbel oder T-Shirts?“",
+				"feedback": "Die Zusammenfassung klärt das Missverständnis, und die Frage bezieht Jana ein. Ein Vorwurf verschärft nur den Streit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre das Missverständnis zwischen Elias und Hanna mit dem Sender-Empfänger-Modell und nenne eine Rückfrage, die es verhindert hätte.",
+				"model": "Elias ist der Sender und meint mit „Upcycling“ den Bau von Möbeln aus Paletten. Hanna als Empfängerin entschlüsselt den Begriff als Bemalen alter T-Shirts. Beide nutzen also einen unterschiedlichen Code. Die Rückfrage „Was genau wollen wir upcyceln?“ hätte das Missverständnis verhindert.",
+				"criteria": ["Sender und Empfänger zugeordnet", "Unterschiedlicher Code erklärt", "Passende Rückfrage"]
+			},
+			"2": {
+				"prompt": "Beschreibe das Rollenverhalten in der Gruppe. Formuliere dann drei Sätze, mit denen du als Gesprächsleitung zusammenfasst, Jana einbeziehst und einen nächsten Schritt vorschlägst.",
+				"model": "Elias trifft Entscheidungen allein und wirkt bestimmend, Hanna reagiert gekränkt, Jana zieht sich zurück. Zusammenfassen: „Wir haben zwei Ideen: Möbel aus Paletten und bemalte T-Shirts.“ Einbeziehen: „Jana, welche Idee passt besser zu unserem Stand?“ Nächster Schritt: „Lasst uns bis Freitag für beide Ideen Material und Kosten notieren und dann abstimmen.“",
+				"criteria": ["Rollen beschrieben", "Jana einbezogen", "Nächster Schritt vereinbart"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Wo die Nachricht kippt",
+			"steps": [
+				{
+					"label": "Sender",
+					"text": "Elias verschlüsselt",
+					"detail": "Elias meint mit „Upcycling“ Möbel aus Paletten, erklärt das aber nicht.",
+					"blocks": [
+						{ "text": "Upcycling = Möbelbau", "label": "Sender: Elias", "tone": "subject" },
+						{ "text": "Begriff ohne Erklärung", "label": "Code", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Empfängerin",
+					"text": "Hanna entschlüsselt",
+					"detail": "Hanna versteht „Upcycling“ als T-Shirts bemalen. Der Code unterscheidet sich.",
+					"blocks": [
+						{ "text": "Upcycling = T-Shirts bemalen", "label": "Empfängerin: Hanna", "tone": "subject" },
+						{ "text": "anderer Code", "label": "Missverständnis", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Steuerung",
+					"text": "Gespräch lenken",
+					"detail": "Eine Zusammenfassung macht beide Bedeutungen sichtbar, eine Frage bezieht Jana ein.",
+					"blocks": [
+						{ "text": "„Wir meinen Verschiedenes.“", "label": "Zusammenfassen", "tone": "subject" },
+						{ "text": "„Jana, was meinst du?“", "label": "Wort verteilen", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Wir machen den Stand mit Upcycling.“", "label": "Nachricht", "tone": "subject" }]
+			}
+		},
+		"extension": "Übernimm in einer echten Gruppenarbeit die Gesprächsleitung. Notiere danach, welche Steuerungssätze geholfen haben und wer zu Wort gekommen ist."
+	},
+	{
+		"id": "d9-bewerbungsgespraech",
+		"stage": "sprechen",
+		"title": "Im Vorstellungsgespräch sicher reagieren",
+		"skill": "Frage nach, knüpfe an und wähle das passende Sprachregister.",
+		"bindings": ["1.3"],
+		"paragraphs": [
+			"In einem Vorstellungsgespräch, etwa für ein Praktikum, sprichst du in gepflegter Standardsprache: vollständige Sätze, Sie-Anrede und keine Jugendsprache. Du knüpfst an eine Frage an, indem du ihren Kernbegriff aufgreifst, und belegst Aussagen über dich mit einem Beispiel („Ich arbeite gern genau, zum Beispiel …“).",
+			"Nachfragen ist kein Zeichen von Schwäche: Wenn du eine Frage nicht verstehst, bittest du um eine Erklärung. Auf einen kritischen Einwand reagierst du sachlich, indem du ihn aufgreifst und eine Lösung nennst. Am Ende stellst du selbst eine vorbereitete Frage, zum Beispiel zum Ablauf des Praktikums."
+		],
+		"material": "Probegespräch für ein Praktikum in einer Gärtnerei. Frau Berger: „Warum möchten Sie Ihr Praktikum bei uns machen?“ Tim: „Keine Ahnung, war halt in der Nähe.“ Frau Berger: „Unsere Arbeitstage beginnen um sieben Uhr. Ist das für Sie ein Problem?“ Tim: „Boah, krass früh.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Sprich in gepflegter Standardsprache mit Sie-Anrede. Greife die Frage auf, belege mit einem Beispiel und frage nach, wenn etwas unklar ist.",
+		"lehrplan": "D9 · 1.3",
+		"check": {
+			"wrong": "Fachsprache mit möglichst vielen Fremdwörtern",
+			"explanation": "Gepflegte Standardsprache mit Sie-Anrede zeigt Respekt und ist für alle verständlich."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Antwort auf „Warum möchten Sie Ihr Praktikum bei uns machen?“ knüpft an und ist angemessen?",
+				"options": [
+					"„Ich interessiere mich für Pflanzen und möchte erleben, wie eine Gärtnerei arbeitet. Zu Hause pflege ich unser Gemüsebeet.“",
+					"„Weil meine Freunde woanders keinen Platz bekommen haben.“",
+					"„Das steht doch in meiner Bewerbung.“"
+				],
+				"answer": "„Ich interessiere mich für Pflanzen und möchte erleben, wie eine Gärtnerei arbeitet. Zu Hause pflege ich unser Gemüsebeet.“",
+				"feedback": "Die Antwort greift den Betrieb auf und belegt das Interesse mit einem Beispiel."
+			},
+			{
+				"prompt": "Du verstehst die Frage „Wie gehen Sie mit Kritik um?“ nicht genau. Was sagst du?",
+				"options": [
+					"„Meinen Sie Kritik an meiner Arbeit im Praktikum?“",
+					"„Kritik finde ich doof.“",
+					"Du schweigst, bis die nächste Frage kommt."
+				],
+				"answer": "„Meinen Sie Kritik an meiner Arbeit im Praktikum?“",
+				"feedback": "Eine höfliche Rückfrage klärt, was gemeint ist. Danach kannst du gezielt antworten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Tims beide Antworten neu: angemessenes Register, Anknüpfung an die Frage und ein Beispiel oder eine Lösung.",
+				"model": "Zur ersten Frage: „Ich möchte mein Praktikum bei Ihnen machen, weil ich gern draußen arbeite und mich für Pflanzen interessiere. Zu Hause kümmere ich mich um unseren Garten.“ Zur zweiten Frage: „Ein Beginn um sieben Uhr ist für mich kein Problem. Ich nehme den Bus um halb sieben und bin pünktlich.“",
+				"criteria": ["Sie-Anrede und Standardsprache", "Frage aufgegriffen", "Beispiel oder Lösung"]
+			},
+			"2": {
+				"prompt": "Bereite dich auf ein Vorstellungsgespräch für ein Praktikum deiner Wahl vor: Notiere eine Antwort auf einen kritischen Einwand und zwei eigene Fragen an den Betrieb.",
+				"model": "Einwand: „Sie haben noch keine Erfahrung im Büro.“ Antwort: „Das stimmt. Ich arbeite aber sicher mit dem Computer und lerne neue Programme schnell; zum Beispiel habe ich unsere Klassenzeitung gestaltet.“ Eigene Fragen: „Welche Aufgaben übernehmen Praktikantinnen und Praktikanten bei Ihnen?“ und „Gibt es eine feste Ansprechperson?“",
+				"criteria": ["Einwand sachlich aufgegriffen", "Belegendes Beispiel", "Zwei eigene Fragen"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Eine Frage, drei Antworten",
+			"steps": [
+				{
+					"label": "Umgangssprache",
+					"text": "„Boah, krass früh.“",
+					"detail": "Jugendsprache wirkt im Vorstellungsgespräch respektlos und beantwortet die Frage nicht.",
+					"blocks": [
+						{ "text": "„Boah, krass früh.“", "label": "Register: umgangssprachlich", "tone": "subject" },
+						{ "text": "keine Antwort", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Knapp",
+					"text": "„Nein.“",
+					"detail": "Sprachlich korrekt, aber ohne Anknüpfung: Frau Berger erfährt nicht, wie Tim pünktlich sein will.",
+					"blocks": [
+						{ "text": "„Nein, kein Problem.“", "label": "Register: standardsprachlich", "tone": "subject" },
+						{ "text": "ohne Beleg", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Angemessen",
+					"text": "Anknüpfen und belegen",
+					"detail": "Die Antwort greift „sieben Uhr“ auf und nennt eine Lösung. Das wirkt zuverlässig.",
+					"blocks": [
+						{ "text": "„Um sieben Uhr bin ich da: Ich nehme den Bus um halb sieben.“", "label": "Register: gepflegt", "tone": "subject" },
+						{ "text": "Lösung genannt", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Ist sieben Uhr ein Problem für Sie?“", "label": "Frage", "tone": "subject" }]
+			}
+		},
+		"extension": "Übt ein Vorstellungsgespräch im Rollenspiel und tauscht danach die Rollen. Die beobachtende Person achtet auf Register, Anknüpfung und Blickkontakt."
+	},
+	{
+		"id": "d9-debatte",
+		"stage": "sprechen",
+		"title": "Eine Debatte vorbereiten, führen und mitschreiben",
+		"skill": "Entwickle eine Position, reagiere sachlich auf Argumente und halte das Ergebnis in einer strukturierten Mitschrift fest.",
+		"bindings": ["1.3", "3.1"],
+		"paragraphs": [
+			"Eine Debatte beginnt mit einer Streitfrage, die man mit Ja oder Nein beantworten kann („Soll unsere Schule einen Schulgarten anlegen?“). Im Team sammelt ihr Argumente für beide Seiten und ordnet sie nach Gewicht. In der Eröffnung nennt jede Seite ihre Position, in der freien Aussprache knüpft ihr an fremde Argumente an („Du sagst …, aber …“), und in der Schlussrunde nennt jede Person ihre begründete Haltung.",
+			"Eine strukturierte Mitschrift trennt die Seiten: Pro- und Contra-Argumente stehen getrennt, in Stichworten und mit Namen. Darunter hältst du fest, worauf man sich geeinigt hat und welche Fragen offen sind. So kannst du am Ende das Gesprächsergebnis zusammenfassen, ohne eine Seite zu bevorzugen."
+		],
+		"material": "Debatte der 9b: „Soll unsere Schule einen Schulgarten anlegen?“ Pro, Emma: Ein Garten macht Biologie anschaulich, weil man Pflanzen wachsen sieht. Contra, Leon: Wer gießt in den Sommerferien? Pro, Can: Das kann eine Garten-AG mit Gießplan übernehmen; auch Eltern haben Hilfe angeboten. Contra, Sofia: Die Fläche hinter der Turnhalle ist bisher unser Bolzplatz. Ergebnis: Alle sind für einen Versuch, wenn ein Teil des Bolzplatzes erhalten bleibt. Offen ist, wer die Kosten für Erde und Werkzeug trägt.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Die Streitfrage lässt sich mit Ja oder Nein beantworten. Knüpfe an fremde Argumente an und trenne in der Mitschrift Pro, Contra, Einigung und offene Fragen.",
+		"lehrplan": "D9 · 1.3 / 3.1",
+		"check": {
+			"wrong": "Als Behauptung mit Ausrufezeichen",
+			"explanation": "Eine Entscheidungsfrage mit „Soll …?“ teilt die Debatte klar in eine Pro- und eine Contra-Seite."
+		},
+		"cases": [
+			{
+				"prompt": "Wie knüpft Can sachlich an Leons Einwand an?",
+				"options": [
+					"Er greift die Ferienfrage auf und nennt eine Lösung: eine AG mit Gießplan und Hilfe der Eltern.",
+					"Er wirft Leon vor, nur keine Lust auf Gartenarbeit zu haben.",
+					"Er wiederholt Emmas Argument zur Biologie."
+				],
+				"answer": "Er greift die Ferienfrage auf und nennt eine Lösung: eine AG mit Gießplan und Hilfe der Eltern.",
+				"feedback": "Can nimmt den Einwand ernst und antwortet auf genau diesen Punkt. Ein persönlicher Vorwurf wäre unsachlich."
+			},
+			{
+				"prompt": "Welche Notiz zum Ergebnis ist neutral und vollständig?",
+				"options": [
+					"Einigung: Versuch, wenn ein Teil des Bolzplatzes bleibt. Offen: Wer trägt die Kosten für Erde und Werkzeug?",
+					"Pro hat gewonnen, der Garten kommt.",
+					"Sofia war dagegen, weil sie Fußball spielt."
+				],
+				"answer": "Einigung: Versuch, wenn ein Teil des Bolzplatzes bleibt. Offen: Wer trägt die Kosten für Erde und Werkzeug?",
+				"feedback": "Die Notiz hält Einigung und offene Frage fest, ohne eine Seite zu bewerten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lege zur Debatte eine strukturierte Mitschrift an: Pro- und Contra-Argumente mit Namen in Stichworten, darunter Einigung und offene Frage.",
+				"model": "Pro: Emma – Biologie wird anschaulich; Can – AG mit Gießplan, Eltern helfen. Contra: Leon – Gießen in den Sommerferien ungeklärt; Sofia – Fläche ist der Bolzplatz. Einigung: Versuch, wenn ein Teil des Bolzplatzes erhalten bleibt. Offen: Wer trägt die Kosten für Erde und Werkzeug?",
+				"criteria": ["Seiten getrennt mit Namen", "Stichworte statt Sätze", "Einigung und offene Frage"]
+			},
+			"2": {
+				"prompt": "Bereite für die Contra-Seite eine Eröffnungsrede mit zwei Argumenten vor und formuliere eine sachliche Reaktion auf Emmas Argument.",
+				"model": "Eröffnung: „Wir sind gegen einen Schulgarten in dieser Form. Erstens ist das Gießen in den sechs Wochen Sommerferien nicht gesichert. Zweitens würde der einzige Bolzplatz wegfallen, den viele in der Pause nutzen.“ Reaktion auf Emma: „Du sagst, ein Garten macht Biologie anschaulich. Das stimmt, aber dafür würden auch Hochbeete auf dem Schulhof genügen, und der Bolzplatz bliebe erhalten.“",
+				"criteria": ["Position klar eröffnet", "Zwei Argumente", "An Emma angeknüpft"]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Ablauf einer Debatte",
+			"timeline": {
+				"points": ["Streitfrage", "Eröffnung", "Freie Aussprache", "Schlussrunde", "Mitschrift"],
+				"active": [1, 2, 4]
+			},
+			"steps": [
+				{
+					"label": "Eröffnung",
+					"text": "Position nennen",
+					"detail": "Jede Seite stellt ihre Position mit dem wichtigsten Argument vor.",
+					"blocks": [
+						{ "text": "Biologie wird anschaulich", "label": "Eröffnung Pro", "tone": "subject" },
+						{ "text": "Ferien ungeklärt", "label": "Eröffnung Contra", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Aussprache",
+					"text": "Anknüpfen",
+					"detail": "Can greift Leons Einwand auf und nennt eine Lösung. So reagiert man sachlich.",
+					"blocks": [
+						{ "text": "„Du fragst nach den Ferien …“", "label": "Anknüpfen", "tone": "subject" },
+						{ "text": "AG mit Gießplan", "label": "Lösung", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Mitschrift",
+					"text": "Ergebnis sichern",
+					"detail": "Einigung und offene Frage stehen unter den Argumenten beider Seiten.",
+					"blocks": [
+						{ "text": "Versuch mit Teil des Bolzplatzes", "label": "Einigung", "tone": "subject" },
+						{ "text": "Wer zahlt Erde und Werkzeug?", "label": "Offen", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Soll unsere Schule einen Schulgarten anlegen?", "label": "Streitfrage", "tone": "subject" }]
+			}
+		},
+		"extension": "Führt die Debatte in der Klasse mit verteilten Rollen durch. Eine Person schreibt mit und trägt am Ende das Ergebnis vor; danach wertet ihr gemeinsam aus, wer sachlich angeknüpft hat."
+	},
+	{
+		"id": "d9-szenisch-spielen",
+		"stage": "sprechen",
+		"title": "Mit Standbild und Rolleninterview eine Szene verstehen",
+		"skill": "Nutze elementare Spielformen, um Beziehungen und innere Haltungen von Figuren sichtbar zu machen.",
+		"bindings": ["1.4"],
+		"paragraphs": [
+			"Elementare Spielformen des Theaters helfen dir, einen Text von innen zu verstehen. Im Standbild stellt ihr eine Situation regungslos dar: Abstand, Haltung, Blickrichtung und Höhe zeigen die Beziehung der Figuren. Beim Hilfs-Ich tritt jemand hinter eine Figur des Standbilds und spricht in der Ich-Form aus, was sie in diesem Moment denkt.",
+			"Im Rolleninterview beantwortet jemand in der Rolle Fragen der Klasse, zum Beispiel: „Warum hast du so lange gewartet?“ Die Antworten müssen zum Text passen. Medien können helfen: Ein Foto des Standbilds lässt sich neben die Textstelle legen und vergleichen. Prüfe jede Spielentscheidung am Text."
+		],
+		"material": "„Da das Tor zum Gesetz offen steht wie immer und der Türhüter beiseite tritt, bückt sich der Mann, um durch das Tor in das Innere zu sehen.“\n„Der Türhüter gibt ihm einen Schemel und läßt ihn seitwärts von der Tür sich niedersetzen. Dort sitzt er Tage und Jahre.“\n„Der Türhüter muß sich tief zu ihm hinunterneigen, denn der Größenunterschied hat sich sehr zu ungunsten des Mannes verändert.“\n\nFranz Kafka, Vor dem Gesetz, 1915, Schreibweise des Erstdrucks",
+		"materialLabel": "Textauszüge",
+		"sourceIds": ["lehrplan", "kafka"],
+		"takeaway": "Abstand, Haltung, Blick und Höhe zeigen im Standbild die Beziehung der Figuren. Hilfs-Ich und Rolleninterview machen Gedanken hörbar; prüfe alles am Text.",
+		"lehrplan": "D9 · 1.4",
+		"check": {
+			"wrong": "Die Reihenfolge aller Handlungsschritte",
+			"explanation": "Ein Standbild hält einen Moment fest. Abstand, Haltung, Blick und Höhe machen die Beziehung der Figuren sichtbar."
+		},
+		"cases": [
+			{
+				"prompt": "Wie stellst du im Standbild das Ende der Parabel dar?",
+				"options": [
+					"Der Türhüter beugt sich tief über den Mann, der klein auf dem Schemel sitzt.",
+					"Beide stehen gleich groß nebeneinander und lachen.",
+					"Der Mann geht durch das offene Tor."
+				],
+				"answer": "Der Türhüter beugt sich tief über den Mann, der klein auf dem Schemel sitzt.",
+				"feedback": "Der Text betont den Größenunterschied am Ende. Die Höhe im Standbild macht ihn sichtbar."
+			},
+			{
+				"prompt": "Welche Antwort im Rolleninterview passt zum Mann vom Lande?",
+				"options": [
+					"„Ich wollte warten, bis ich die Erlaubnis bekomme. Der Türhüter schien mir das einzige Hindernis.“",
+					"„Ich bin sofort hineingegangen.“",
+					"„Der Türhüter war mein bester Freund.“"
+				],
+				"answer": "„Ich wollte warten, bis ich die Erlaubnis bekomme. Der Türhüter schien mir das einzige Hindernis.“",
+				"feedback": "Im Text entschließt sich der Mann zu warten, und der erste Türhüter scheint ihm das einzige Hindernis."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Plane ein Standbild zum Anfang und eines zum Ende der Parabel. Beschreibe jeweils Abstand, Höhe und Blick und nenne die Textstelle.",
+				"model": "Anfang: Der Türhüter steht aufrecht neben dem offenen Tor, der Mann bückt sich davor und blickt hinein; Textstelle „bückt sich der Mann, um durch das Tor in das Innere zu sehen“. Ende: Der Mann sitzt zusammengesunken auf dem Schemel, der Türhüter beugt sich tief zu ihm hinunter; Textstelle „der Größenunterschied hat sich sehr zu ungunsten des Mannes verändert“.",
+				"criteria": ["Zwei Standbilder geplant", "Abstand, Höhe und Blick", "Textstelle je Bild"]
+			},
+			"2": {
+				"prompt": "Formuliere zwei Sätze für ein Hilfs-Ich hinter dem Mann am Ende und zwei Fragen für ein Rolleninterview mit dem Türhüter.",
+				"model": "Hilfs-Ich des Mannes: „Ich habe mein ganzes Leben hier gewartet. Warum ist niemand sonst gekommen?“ Fragen an den Türhüter: „Warum hast du dem Mann nicht früher gesagt, dass der Eingang nur für ihn bestimmt war?“ und „Warum hast du seine Geschenke angenommen?“",
+				"criteria": ["Hilfs-Ich in der Ich-Form", "Gedanken passen zum Text", "Zwei offene Fragen"]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Beziehungen im Standbild",
+			"constellation": {
+				"figures": ["Mann vom Lande", "Türhüter", "Tor"],
+				"relations": [
+					{ "from": 0, "to": 1, "label": "bittet um Eintritt" },
+					{ "from": 1, "to": 2, "label": "steht davor" },
+					{ "from": 0, "to": 2, "label": "sieht den Glanz" }
+				]
+			},
+			"steps": [
+				{
+					"label": "Anfang",
+					"text": "Bitte",
+					"detail": "Der Mann bittet um Eintritt; im Standbild bückt er sich und steht tiefer als der Türhüter.",
+					"blocks": [
+						{ "text": "Mann bückt sich", "label": "Haltung", "tone": "subject" },
+						{ "text": "Türhüter aufrecht", "label": "Gegenüber", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Mitte",
+					"text": "Warten",
+					"detail": "Der Türhüter steht zwischen Mann und Tor; der Mann sitzt seitwärts auf dem Schemel.",
+					"blocks": [
+						{ "text": "Türhüter am Tor", "label": "Position", "tone": "subject" },
+						{ "text": "Mann seitwärts auf dem Schemel", "label": "Abstand", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Ende",
+					"text": "Glanz",
+					"detail": "Der Mann erkennt im Dunkel einen Glanz aus der Tür; der Türhüter beugt sich tief zu ihm hinunter.",
+					"blocks": [
+						{ "text": "Glanz aus der Tür", "label": "Blick", "tone": "subject" },
+						{ "text": "Türhüter beugt sich hinunter", "label": "Höhe", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Vor dem Gesetz steht ein Türhüter.", "label": "Ausgangslage", "tone": "subject" }]
+			}
+		},
+		"extension": "Baut die Standbilder in der Gruppe, fotografiert sie und vergleicht die Fotos mit den Textstellen. Führt danach ein Rolleninterview mit dem Türhüter."
+	}
+]

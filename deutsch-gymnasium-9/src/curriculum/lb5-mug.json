@@ -1,0 +1,379 @@
+[
+	{
+		"id": "d9-mug-gestalten",
+		"stage": "mug",
+		"title": "MuG: Einen Gedichtabend fächerverbindend gestalten",
+		"skill": "Plane eine Inszenierung, in der Sprache, Bild, Musik und Raum gemeinsam wirken.",
+		"bindings": ["5"],
+		"tracks": ["MuG"],
+		"paragraphs": [
+			"Am Musischen Gymnasium gestaltet ihr Texte für das Schulleben, etwa einen Gedichtabend, eine Ausstellung oder einen Videobeitrag. Fächerverbindend heißt: Deutsch, Musik und Kunst arbeiten zusammen. Jede Entscheidung soll sich aus dem Text begründen lassen, zum Beispiel warum ein Gedicht von einem Chor oder von einer einzelnen Stimme gesprochen wird.",
+			"Plant zuerst die Wirkung, dann die Mittel: Welche Stimmung soll das Publikum erleben? Danach wählt ihr Licht, Projektion, Musik und Aufstellung. Die produktive Auseinandersetzung mit einem Bild, etwa einer Projektion hinter den Sprechenden, kann dem Text eine zweite Ebene geben. Probt vor Publikum und prüft, ob die geplante Wirkung ankommt."
+		],
+		"material": "Planungsnotiz für einen Gedichtabend zum Thema „Arbeit und Gerechtigkeit“:\nText: Heinrich Heines „Die schlesischen Weber“.\nIdeen: Sprechchor aus fünf Personen · Projektion einer Zeichnung eines Webstuhls · Trommel im Takt des Kehrreims · Licht, das von Strophe zu Strophe kälter wird.\nOffene Frage der Kunstgruppe: Soll am Ende ein Foto aus der heutigen Textilindustrie gezeigt werden?",
+		"materialLabel": "Projektplanung",
+		"sourceIds": ["lehrplan", "heine"],
+		"takeaway": "Plant zuerst die Wirkung und begründet jede Entscheidung zu Stimme, Musik, Bild und Licht mit dem Text. Prüft die Wirkung in einer Probe vor Publikum.",
+		"lehrplan": "D9 · 5 · MuG",
+		"check": {
+			"wrong": "Die Länge der Pause",
+			"explanation": "Erst wenn die gewünschte Wirkung feststeht, lassen sich Licht, Musik und Aufstellung begründet auswählen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Begründung für die Trommel im Takt des Kehrreims ist textnah?",
+				"options": [
+					"Sie macht das gleichmäßige Weben hörbar und steigert die Drohung.",
+					"Trommeln sind laut und machen Spaß.",
+					"Die Musikgruppe wollte unbedingt mitspielen."
+				],
+				"answer": "Sie macht das gleichmäßige Weben hörbar und steigert die Drohung.",
+				"feedback": "Die Begründung bezieht sich auf den Kehrreim und seine Wirkung im Gedicht."
+			},
+			{
+				"prompt": "Wie beantwortet ihr die offene Frage der Kunstgruppe sinnvoll?",
+				"options": [
+					"Ihr probiert beide Fassungen vor Publikum aus und prüft, ob das Foto den Zeitbezug klärt oder vom Gedicht ablenkt.",
+					"Ihr zeigt das Foto ohne Begründung.",
+					"Ihr verzichtet grundsätzlich auf alle Bilder."
+				],
+				"answer": "Ihr probiert beide Fassungen vor Publikum aus und prüft, ob das Foto den Zeitbezug klärt oder vom Gedicht ablenkt.",
+				"feedback": "Eine Probe zeigt, ob das Bild dem Text eine zweite Ebene gibt oder die Aufmerksamkeit abzieht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lege für die erste und die letzte Strophe fest, wie Stimme, Licht und Musik eingesetzt werden, und begründe eine Entscheidung mit dem Text.",
+				"model": "Erste Strophe: eine einzelne Stimme spricht leise, gedämpftes graues Licht, die Trommel schlägt nur im Kehrreim. Letzte Strophe: der ganze Chor spricht, kaltes blaues Licht, die Trommel schlägt durchgehend. Begründung: In der letzten Strophe weben die Weber „emsig Tag und Nacht“; der durchgehende Takt und der Chor machen hörbar, dass die Anklage gewachsen ist.",
+				"criteria": ["Zwei Strophen geplant", "Stimme, Licht und Musik", "Textnahe Begründung"]
+			},
+			"2": {
+				"prompt": "Entwirf einen fächerverbindenden Ablaufplan für den Gedichtabend mit drei Programmpunkten und nenne für jeden die beteiligten Fächer und die gewünschte Wirkung.",
+				"model": "Erstens, Einstieg: Die Kunstklasse projiziert eine Zeichnung eines Webstuhls, dazu erklingt ein Musikstück mit gleichmäßigem Rhythmus; Kunst und Musik; Wirkung: Arbeitsatmosphäre. Zweitens, Gedicht: Ein Sprechchor trägt Heines Weberlied vor, die Trommel verstärkt den Kehrreim; Deutsch und Musik; Wirkung: wachsende Anklage. Drittens, Ausklang: Projektion eines heutigen Fotos aus der Textilindustrie mit einer Frage an das Publikum; Kunst und Deutsch; Wirkung: Bezug zur Gegenwart.",
+				"criteria": ["Drei Programmpunkte", "Fächer je Punkt", "Wirkung je Punkt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Gedicht, drei Gestaltungsebenen",
+			"steps": [
+				{
+					"label": "Stimme",
+					"text": "Sprechchor",
+					"detail": "Fünf Sprechende machen aus den Webern eine Gemeinschaft, die gemeinsam anklagt.",
+					"blocks": [
+						{ "text": "Chor statt Einzelstimme", "label": "Stimme", "tone": "subject" },
+						{ "text": "gemeinsame Anklage", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Klang",
+					"text": "Trommel",
+					"detail": "Der Takt der Trommel nimmt das gleichmäßige Weben auf.",
+					"blocks": [
+						{ "text": "Trommel im Kehrreim", "label": "Musik", "tone": "subject" },
+						{ "text": "Arbeit wird hörbar", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Bild",
+					"text": "Projektion und Licht",
+					"detail": "Ein projizierter Webstuhl und immer kälteres Licht geben dem Text eine zweite Ebene.",
+					"blocks": [
+						{ "text": "Webstuhl, kaltes Licht", "label": "Bild", "tone": "subject" },
+						{ "text": "Stimmung verdunkelt sich", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Gedichtabend „Arbeit und Gerechtigkeit“", "label": "Projekt", "tone": "subject" }]
+			}
+		},
+		"extension": "Gestaltet mit Musik- und Kunstgruppen einen Gedichtabend oder einen Videobeitrag für eure Schule und holt nach der Aufführung Rückmeldungen ein."
+	},
+	{
+		"id": "d9-mug-wort-bild-ton",
+		"stage": "mug",
+		"title": "MuG: Die Wechselwirkung von Wort, Bild und Ton untersuchen",
+		"skill": "Untersuche, wie Wort, Bild und Ton einander verstärken, ergänzen oder widersprechen.",
+		"bindings": ["5"],
+		"tracks": ["MuG"],
+		"paragraphs": [
+			"In Film, Musikvideo, Comic oder Bühne wirken Wort, Bild und Ton zusammen. Sie können einander verstärken (dunkle Bilder, düstere Musik, bedrohlicher Text), ergänzen (das Bild zeigt, was der Text offenlässt) oder einander widersprechen. Ein Widerspruch, etwa fröhliche Musik zu einer traurigen Aussage, erzeugt Irritation oder Ironie und lenkt den Blick auf den Gegensatz.",
+			"Untersuche deshalb jede Ebene einzeln und dann ihr Zusammenspiel: Was sagt der Text? Was zeigt das Bild? Was hört man? Beschreibe die Beziehung dann mit den Begriffen verstärken, ergänzen oder widersprechen und erkläre die Wirkung auf das Publikum."
+		],
+		"material": "Storyboard eines Kurzfilms einer Schulklasse zu einem Herbstgedicht:\nEinstellung 1, Totale: ein leerer Spielplatz im Nebel. Ton: leise Klaviermusik. Sprecherin: „Der Sommer ist vorbei.“\nEinstellung 2, Nahaufnahme: ein Kind lacht auf der Schaukel. Ton: dieselbe Klaviermusik. Sprecherin: „Und doch ist etwas geblieben.“\nEinstellung 3, Detail: ein buntes Blatt auf einer Pfütze. Ton: fröhliche Blasmusik. Sprecherin: „Es ist alles verloren.“",
+		"materialLabel": "Storyboard",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Untersuche Wort, Bild und Ton zuerst einzeln, dann ihr Zusammenspiel. Benenne, ob sie einander verstärken, ergänzen oder widersprechen, und erkläre die Wirkung.",
+		"lehrplan": "D9 · 5 · MuG",
+		"check": {
+			"wrong": "Sie hat keine Wirkung",
+			"explanation": "Der Gegensatz zwischen Musik und Aussage fällt auf. Er kann die Aussage infrage stellen oder ironisch wirken lassen."
+		},
+		"cases": [
+			{
+				"prompt": "Wie verhalten sich Bild und Wort in Einstellung 2?",
+				"options": [
+					"Sie ergänzen einander: Das lachende Kind zeigt, was geblieben ist.",
+					"Sie widersprechen einander.",
+					"Das Bild hat keinen Bezug zum Text."
+				],
+				"answer": "Sie ergänzen einander: Das lachende Kind zeigt, was geblieben ist.",
+				"feedback": "Der Text sagt nur „etwas“; das Bild zeigt, was gemeint sein könnte."
+			},
+			{
+				"prompt": "Wie verhalten sich Ton und Wort in Einstellung 3?",
+				"options": [
+					"Sie widersprechen einander: Fröhliche Blasmusik steht gegen „Es ist alles verloren.“",
+					"Sie verstärken einander.",
+					"Sie ergänzen einander ohne Spannung."
+				],
+				"answer": "Sie widersprechen einander: Fröhliche Blasmusik steht gegen „Es ist alles verloren.“",
+				"feedback": "Der Gegensatz zwischen fröhlicher Musik und trauriger Aussage erzeugt Ironie."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme für alle drei Einstellungen die Beziehung von Wort, Bild und Ton und begründe jeweils kurz.",
+				"model": "Einstellung 1: Die Ebenen verstärken einander; leerer Spielplatz, Nebel, leise Musik und „Der Sommer ist vorbei“ erzeugen Wehmut. Einstellung 2: Bild und Wort ergänzen einander; das lachende Kind zeigt, was „geblieben“ ist. Einstellung 3: Ton und Bild widersprechen dem Wort; die fröhliche Musik und das bunte Blatt stehen gegen „Es ist alles verloren“.",
+				"criteria": ["Drei Beziehungen bestimmt", "Je eine Begründung", "Fachbegriffe verwendet"]
+			},
+			"2": {
+				"prompt": "Deute den Widerspruch in Einstellung 3: Welche Wirkung hat er, und wie verändert er die Aussage des ganzen Films? Schlage eine verstärkende Alternative vor und vergleiche.",
+				"model": "Der Widerspruch erzeugt Ironie: Die fröhliche Musik und das bunte Blatt lassen „Es ist alles verloren“ übertrieben klingen. Der Film sagt dadurch, dass der Herbst nicht nur Verlust bedeutet. Eine verstärkende Alternative wäre ein welkes braunes Blatt mit leiser Klaviermusik; dann bliebe der Schluss ernst und traurig, die Ironie aber ginge verloren.",
+				"criteria": ["Ironie erkannt", "Aussage des Films gedeutet", "Alternative verglichen"]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Wort, Bild und Ton in drei Einstellungen",
+			"frames": [
+				{ "label": "leerer Spielplatz im Nebel", "shot": "totale", "figures": 0 },
+				{ "label": "lachendes Kind auf der Schaukel", "shot": "nah" },
+				{ "label": "buntes Blatt auf einer Pfütze", "shot": "detail", "motif": "blatt" }
+			],
+			"steps": [
+				{
+					"label": "Verstärken",
+					"text": "Einstellung 1",
+					"detail": "Nebel, Leere, leise Musik und „Der Sommer ist vorbei“ tragen dieselbe Wehmut.",
+					"blocks": [
+						{ "text": "„Der Sommer ist vorbei.“", "label": "Wort", "tone": "subject" },
+						{ "text": "leise Klaviermusik", "label": "Ton", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Ergänzen",
+					"text": "Einstellung 2",
+					"detail": "Das lachende Kind zeigt, was der Satz „etwas ist geblieben“ offenlässt.",
+					"blocks": [
+						{ "text": "„Und doch ist etwas geblieben.“", "label": "Wort", "tone": "subject" },
+						{ "text": "lachendes Kind", "label": "Bild", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Widersprechen",
+					"text": "Einstellung 3",
+					"detail": "Fröhliche Blasmusik gegen „Es ist alles verloren“: Der Gegensatz wirkt ironisch.",
+					"blocks": [
+						{ "text": "„Es ist alles verloren.“", "label": "Wort", "tone": "subject" },
+						{ "text": "fröhliche Blasmusik", "label": "Ton", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Kurzfilm zu einem Herbstgedicht", "label": "Projekt", "tone": "subject" }]
+			}
+		},
+		"extension": "Untersucht ein Musikvideo oder eine Filmszene in der Gruppe Ebene für Ebene und stellt die Ergebnisse mit Standbildern vor."
+	},
+	{
+		"id": "d9-mug-ganzschrift",
+		"stage": "mug",
+		"title": "MuG: Eine weitere Ganzschrift themenorientiert erschließen",
+		"skill": "Erschließe eine weitere Ganzschrift vom 19. Jahrhundert bis zur Gegenwart oder einen Film unter einer Leitfrage.",
+		"bindings": ["5"],
+		"tracks": ["MuG"],
+		"paragraphs": [
+			"Im Profilbereich liest du eine weitere Ganzschrift aus der Zeit vom 19. Jahrhundert bis zur Gegenwart oder untersuchst einen Film. Themenorientiert heißt: Du verfolgst eine Leitfrage durch das ganze Werk, etwa „Wie gehen Figuren mit Ungerechtigkeit um?“ So verbindest du die Lektüre mit dem, was du in diesem Schuljahr über Figuren, Erzähler und Zeitbezug gelernt hast.",
+			"Lege zu deiner Leitfrage ein Lektüreportfolio an: Stellen mit Seitenzahl oder Minutenangabe, eine kurze Deutung und deine Fragen. Am Ende vergleichst du die Stellen und formulierst eine begründete Antwort auf die Leitfrage. Beziehe dabei den Zeitbezug ein: Wie spiegelt das Werk seine Entstehungszeit?"
+		],
+		"material": "Portfolio-Einträge zu einem Roman, Leitfrage „Wie gehen Figuren mit Ungerechtigkeit um?“:\nStelle 1, Seite 34: Die Hauptfigur schweigt, als ihr Freund zu Unrecht beschuldigt wird.\nStelle 2, Seite 112: Sie widerspricht dem Lehrer zum ersten Mal öffentlich.\nStelle 3, Seite 230: Sie organisiert eine Unterschriftenliste für ihren Freund.\nEigene Frage: Warum ändert sie sich gerade nach Stelle 2?",
+		"materialLabel": "Lektüreportfolio",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Verfolge eine Leitfrage durch das ganze Werk und halte Stellen mit Fundort, Deutung und Frage fest. Beantworte die Leitfrage am Ende mit allen Stellen und dem Zeitbezug.",
+		"lehrplan": "D9 · 5 · MuG",
+		"check": {
+			"wrong": "Alle Figuren alphabetisch aufzulisten",
+			"explanation": "Eine Leitfrage bündelt die Lektüre: Du sammelst Stellen, die sie beantworten, und vergleichst sie am Ende."
+		},
+		"cases": [
+			{
+				"prompt": "Was zeigen die drei Stellen zusammen?",
+				"options": [
+					"Eine Entwicklung der Hauptfigur vom Schweigen zum Handeln",
+					"Dass die Hauptfigur sich nie verändert",
+					"Dass der Lehrer die Hauptfigur ist"
+				],
+				"answer": "Eine Entwicklung der Hauptfigur vom Schweigen zum Handeln",
+				"feedback": "Von Stelle zu Stelle wird die Figur mutiger. Erst der Vergleich macht die Entwicklung sichtbar."
+			},
+			{
+				"prompt": "Welche Antwort auf die Leitfrage ist am besten begründet?",
+				"options": [
+					"„Die Hauptfigur lernt, Ungerechtigkeit nicht hinzunehmen: Sie schweigt zuerst, widerspricht dann und handelt am Ende.“",
+					"„Die Figuren sind ungerecht.“",
+					"„Der Roman ist spannend.“"
+				],
+				"answer": "„Die Hauptfigur lernt, Ungerechtigkeit nicht hinzunehmen: Sie schweigt zuerst, widerspricht dann und handelt am Ende.“",
+				"feedback": "Die Antwort bezieht alle drei Stellen ein und beantwortet die Leitfrage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Wähle eine Leitfrage für eine Ganzschrift oder einen Film deiner Wahl und lege drei Portfolio-Einträge mit Fundort, Deutung und Frage an.",
+				"model": "Leitfrage: Wie wird Freundschaft auf die Probe gestellt? Eintrag 1, Seite 20: Die Freunde teilen ein Geheimnis; Deutung: Vertrauen ist die Grundlage; Frage: Wer verrät es? Eintrag 2, Seite 88: Einer bricht das Versprechen; Deutung: Der Druck von außen ist stärker; Frage: Hätte er anders handeln können? Eintrag 3, Seite 150: Versöhnung am See; Deutung: Freundschaft braucht Vergebung; Frage: Bleibt etwas zurück?",
+				"criteria": ["Leitfrage formuliert", "Drei Einträge mit Fundort", "Deutung und Frage je Eintrag"]
+			},
+			"2": {
+				"prompt": "Beantworte die Leitfrage zu den Portfolio-Einträgen im Material in einem Absatz. Beziehe alle drei Stellen ein und erkläre, wie du den Zeitbezug des Romans prüfen würdest.",
+				"model": "Die Hauptfigur geht mit Ungerechtigkeit zunehmend mutiger um. Zuerst schweigt sie, als ihr Freund beschuldigt wird (Seite 34); nach ihrem ersten öffentlichen Widerspruch gegenüber dem Lehrer (Seite 112) wächst ihr Mut, bis sie selbst eine Unterschriftenliste organisiert (Seite 230). Der Wendepunkt liegt also im öffentlichen Widerspruch. Den Zeitbezug würde ich mit dem Erscheinungsjahr und Informationen über die Autorin prüfen, etwa ob der Roman auf Debatten seiner Zeit über Zivilcourage antwortet.",
+				"criteria": ["Alle drei Stellen", "Entwicklung gedeutet", "Zeitbezug geprüft"]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Eine Leitfrage durch das ganze Werk",
+			"timeline": {
+				"points": ["Schweigen, Seite 34", "Widerspruch, Seite 112", "Handeln, Seite 230", "Antwort auf die Leitfrage"],
+				"active": [0, 1, 3]
+			},
+			"steps": [
+				{
+					"label": "Stelle 1",
+					"text": "Schweigen",
+					"detail": "Die Hauptfigur nimmt die Ungerechtigkeit noch hin.",
+					"blocks": [
+						{ "text": "schweigt bei der Beschuldigung", "label": "Seite 34", "tone": "subject" },
+						{ "text": "Ohnmacht", "label": "Deutung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Stelle 2",
+					"text": "Widerspruch",
+					"detail": "Der erste öffentliche Widerspruch ist der Wendepunkt ihrer Entwicklung.",
+					"blocks": [
+						{ "text": "widerspricht dem Lehrer", "label": "Seite 112", "tone": "subject" },
+						{ "text": "Wendepunkt", "label": "Deutung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Ergebnis",
+					"text": "Antwort",
+					"detail": "Aus dem Vergleich der Stellen ergibt sich eine begründete Antwort auf die Leitfrage.",
+					"blocks": [
+						{ "text": "vom Schweigen zum Handeln", "label": "Entwicklung", "tone": "subject" },
+						{ "text": "Der Mut wächst.", "label": "Antwort", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Wie gehen Figuren mit Ungerechtigkeit um?", "label": "Leitfrage", "tone": "subject" }]
+			}
+		},
+		"extension": "Lies im Profilbereich eine weitere Ganzschrift oder untersuche einen Film unter einer Leitfrage und stelle dein Portfolio in der Klasse vor."
+	},
+	{
+		"id": "d9-mug-literarisch-schreiben",
+		"stage": "mug",
+		"title": "MuG: Nach Musik, Film oder Text eigene literarische Texte schreiben",
+		"skill": "Greife Stimmung, Motiv oder Form eines Musikstücks, Films oder Textes auf und gestalte daraus einen eigenen literarischen Text.",
+		"bindings": ["5"],
+		"tracks": ["MuG"],
+		"paragraphs": [
+			"Eigene literarische Texte entstehen oft aus der Auseinandersetzung mit Kunst: Ein Musikstück gibt einen Rhythmus vor, ein Film ein Bild, ein Gedicht eine Form. Wähle zuerst, was du übernimmst: die Stimmung, ein Motiv oder eine Form wie den Kehrreim. Dann gestaltest du damit etwas Eigenes, ohne die Vorlage zu kopieren.",
+			"Beim Schreiben eines Gedichts zu einem Musikstück kannst du zum Beispiel den Takt in der Länge der Verse aufnehmen oder eine wiederkehrende Melodie in einem Kehrreim. Überarbeite deinen Text laut: Klingt er so, wie du die Musik erlebt hast? Notiere am Ende in einem Satz, was du aus der Vorlage übernommen hast und was dein eigener Beitrag ist."
+		],
+		"material": "Höreindruck einer Schülerin zu einem langsamen Klavierstück in Moll: „Immer wieder dieselben vier Töne, wie Regentropfen. In der Mitte wird es lauter und drängender, dann wieder ganz leise. Am Ende bleibt ein einzelner Ton stehen.“",
+		"materialLabel": "Höreindruck",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Lege fest, ob du Stimmung, Motiv oder Form übernimmst, und gestalte damit etwas Eigenes. Benenne am Ende, was aus der Vorlage stammt und was von dir.",
+		"lehrplan": "D9 · 5 · MuG",
+		"check": {
+			"wrong": "Welche Sätze du wörtlich abschreibst",
+			"explanation": "Wer weiß, was er übernimmt, kann die Vorlage nutzen und trotzdem einen eigenen Text gestalten."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Gedichtzeile nimmt den Höreindruck „dieselben vier Töne, wie Regentropfen“ auf?",
+				"options": [
+					"„Tropf, tropf, tropf, tropf – der Regen zählt mit“",
+					"„Die Sonne brennt auf den Strand“",
+					"„Ich schreibe heute einen Brief“"
+				],
+				"answer": "„Tropf, tropf, tropf, tropf – der Regen zählt mit“",
+				"feedback": "Die vier gleichen Silben bilden die vier Töne nach und greifen das Bild der Regentropfen auf."
+			},
+			{
+				"prompt": "Wie gestaltest du das Ende des Gedichts passend zum „einzelnen Ton“?",
+				"options": [
+					"Mit einer letzten, sehr kurzen Zeile, die allein steht",
+					"Mit einer langen Aufzählung",
+					"Mit einem lauten Ausruf in Großbuchstaben"
+				],
+				"answer": "Mit einer letzten, sehr kurzen Zeile, die allein steht",
+				"feedback": "Eine einzelne kurze Zeile wirkt wie der Ton, der am Ende stehen bleibt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe ein Gedicht mit drei Strophen zum Höreindruck. Nutze einen Kehrreim für die wiederkehrenden Töne, gestalte den lauteren Mittelteil anders als den Rahmen und ende mit einer einzelnen kurzen Zeile.",
+				"model": "Vier Töne am Fenster,\nsie fallen und fallen.\nTropf, tropf, tropf, tropf.\n\nDann rauscht es und drängt es,\ndie Straße wird Fluss.\nTropf, tropf, tropf, tropf!\n\nVier Töne am Fenster,\nsie fallen ganz leise.\nTropf, tropf, tropf, tropf.\nEin Ton.",
+				"criteria": ["Kehrreim verwendet", "Mittelteil hebt sich ab", "Kurze Schlusszeile"]
+			},
+			"2": {
+				"prompt": "Wähle ein Gedicht, eine Filmszene oder ein Musikstück, das du kennst. Schreibe dazu einen kurzen eigenen Text und erkläre in zwei Sätzen, was du übernommen hast und was dein eigener Beitrag ist.",
+				"model": "Meine Vorlage ist Heines Gedicht „Die schlesischen Weber“.\n\nDie Kartons sind schwer, die Halle ist kalt.\nWir packen, wir packen!\n\nSchon graut der Morgen, das Band hält nicht an.\nWir packen, wir packen!\n\nÜbernommen habe ich den Kehrreim und den Blick auf harte Arbeit. Mein eigener Beitrag ist die heutige Arbeitswelt in einem Versandlager.",
+				"criteria": ["Vorlage genannt", "Eigener Text gestaltet", "Übernahme und Eigenes erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Von der Musik zum Gedicht",
+			"steps": [
+				{
+					"label": "Stimmung",
+					"text": "leise, traurig",
+					"detail": "Moll und langsames Tempo werden zu einer stillen, wehmütigen Stimmung.",
+					"blocks": [
+						{ "text": "langsam, Moll", "label": "Musik", "tone": "subject" },
+						{ "text": "Wehmut im Gedicht", "label": "Übernahme", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Wiederholung",
+					"text": "Kehrreim",
+					"detail": "Die vier wiederkehrenden Töne werden zu einem Kehrreim.",
+					"blocks": [
+						{ "text": "vier Töne immer wieder", "label": "Musik", "tone": "subject" },
+						{ "text": "„Tropf, tropf, tropf, tropf.“", "label": "Kehrreim", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "einzelner Ton",
+					"detail": "Der stehende Ton am Ende wird zu einer einzelnen, kurzen Schlusszeile.",
+					"blocks": [
+						{ "text": "ein Ton bleibt stehen", "label": "Musik", "tone": "subject" },
+						{ "text": "„Ein Ton.“", "label": "Schlusszeile", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ein Klavierstück in Moll", "label": "Vorlage", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibt im Profilbereich Texte zu einem Musikstück oder Film und tragt sie bei einer Lesung mit musikalischer Begleitung vor."
+	}
+]
