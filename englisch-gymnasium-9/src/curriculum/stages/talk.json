@@ -1,0 +1,565 @@
+[
+	{
+		"id": "e9-podcast",
+		"stage": "talk",
+		"title": "Notes from Perth",
+		"skill": "Ein längeres Interview aus Australien in zwei Durchgängen verstehen und dabei gezielt Stichpunkte notieren.",
+		"bindings": [
+			"1.1",
+			"4"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Beim ersten Hören achtest du auf Thema, Personen und Wendepunkt. Beim zweiten Hören notierst du Details: Tage, Zahlen, Orte und Gründe. Schreibe dabei nur Schlüsselwörter, keine ganzen Sätze.",
+			"Abkürzungen und Zeichen sparen Zeit: → für eine Folge, + für einen Vorteil, b/c für because. Wendungen wie the main reason was oder what surprised me most kündigen wichtige Informationen an; dort lohnt sich ein Stichpunkt.",
+			"Australisches Englisch klingt anders als britisches. Viele Vokale klingen breiter, und manche Sprecherinnen heben am Satzende die Stimme, auch bei Aussagen. Der Inhalt bleibt derselbe; konzentriere dich auf die Schlüsselwörter."
+		],
+		"material": "Host: G’day and welcome to Youth Voices from Perth. Today I’m talking to Jade, who spent a work-experience week at a marine research centre. Jade, why did you choose it? Jade: Mainly because I love the ocean. I’ve been diving since I was twelve, and I wanted to see what scientists actually do all day. Host: And what did they do? Jade: Honestly, less diving than I expected. On Monday and Tuesday I sorted water samples in the lab. On Wednesday we went out on a boat and counted fish along the reef. What surprised me most was the paperwork: every sample needs a label, a date and the exact location. Host: Would you do it again? Jade: Definitely. I’m going to apply for a holiday job there next summer. The main thing I learned is that patience matters as much as passion.",
+		"materialLabel": "Übungsinterview aus Perth (Westaustralien)",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-AU",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What surprised Jade most during her work-experience week?",
+			"answer": "How much careful paperwork every sample needs.",
+			"wrong": [
+				"How often the scientists went diving.",
+				"How easy it was to count the fish."
+			],
+			"explanation": "Jade sagt: What surprised me most was the paperwork. Jede Probe braucht ein Etikett, ein Datum und den genauen Fundort."
+		},
+		"takeaway": "Erst Thema und Wendepunkt hören, dann gezielt Details notieren: Schlüsselwörter, Zahlen, Abkürzungen und Zeichen statt ganzer Sätze.",
+		"practice": [
+			{
+				"prompt": "Jade has been diving since she was ___. (Zahl als englisches Wort)",
+				"answers": [
+					"twelve"
+				],
+				"feedback": "Jade sagt: I’ve been diving since I was twelve."
+			},
+			{
+				"prompt": "On Wednesday the team counted ___ along the reef.",
+				"answers": [
+					"fish"
+				],
+				"feedback": "Am Mittwoch zählte das Team vom Boot aus Fische am Riff."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Take notes with keywords only: activities, surprise, plan. Then write two sentences about Jade’s week.",
+				"model": "Notes: lab → water samples; boat → count fish; surprise: paperwork (label, date, place); plan: holiday job. Jade sorted samples in the lab and counted fish from a boat. She was surprised by the paperwork and wants to apply for a holiday job at the centre.",
+				"criteria": [
+					"Die Notizen nennen Tätigkeiten, Überraschung und Plan.",
+					"Die Notizen bestehen aus Schlüsselwörtern oder Zeichen.",
+					"Die zwei Sätze geben die Notizen richtig wieder."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Use your notes to report to your class: What did Jade expect, what was the reality, and what did she learn?",
+				"model": "Jade expected to dive a lot because she loves the ocean. In reality, she spent most of the week in the lab and on a boat, where she sorted water samples and counted fish. She learned that patience matters as much as passion, and now she wants a holiday job at the centre.",
+				"criteria": [
+					"Erwartung und Wirklichkeit sind gegenübergestellt.",
+					"Mindestens zwei Details stammen aus dem Interview.",
+					"Jades Erkenntnis ist genannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zwei Hördurchgänge mit Stichpunkten",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Main topic",
+						"note": "Jade berichtet über ihre Praktikumswoche in einem Meeresforschungszentrum."
+					},
+					{
+						"id": "detail",
+						"label": "Detail with a day",
+						"note": "Montag und Dienstag sortierte sie Wasserproben im Labor."
+					},
+					{
+						"id": "plan",
+						"label": "Next step",
+						"note": "Sie will sich im nächsten Sommer um einen Ferienjob dort bewerben."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "plan",
+					"label": "Du notierst, was Jade als Nächstes vorhat.",
+					"explanation": "I’m going to apply for a holiday job kündigt ihren Plan an."
+				},
+				{
+					"answer": "gist",
+					"label": "Du notierst nach dem ersten Hören nur das Thema.",
+					"explanation": "Das Thema trägt alle Details: eine Arbeitswoche in der Meeresforschung."
+				},
+				{
+					"answer": "detail",
+					"label": "Du ergänzt beim zweiten Hören eine Tätigkeit mit Wochentag.",
+					"explanation": "On Monday and Tuesday … in the lab liefert Tag und Tätigkeit."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-discussion",
+		"stage": "talk",
+		"title": "Can I just come in here?",
+		"skill": "In einer Diskussion höflich unterbrechen, das Thema wechseln und wieder aufnehmen und den eigenen Standpunkt strukturiert vertreten.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"In einer Diskussion unterbrichst du höflich mit Wendungen wie Sorry to interrupt, but … oder Can I just come in here? Danach nennst du gleich deinen Punkt, damit die anderen wieder zu Wort kommen.",
+			"Mit By the way … oder That reminds me … wechselst du das Thema. Mit Going back to what you said about … greifst du einen früheren Punkt wieder auf. Kurze Signale wie I see, Really? oder Right zeigen, dass du zuhörst; man nennt sie backchannel signals.",
+			"Deinen Standpunkt vertrittst du in drei Schritten: Meinung, Grund, Beispiel. In my view, phones should stay in our bags during lessons, because notifications distract us. Last week, three phones buzzed during our test."
+		],
+		"material": "Teacher: Today’s question: Should our school have a phone-free day every week? Lena, you start. Lena: In my view, it’s a great idea, because we’d talk to each other more at break. Last month our class tried it during project week, and … Tom: Sorry to interrupt, but what about emergencies? Lena: Good point. Parents could still call the school office. Tom: I see. By the way, the school app sends us the homework list. How would we get it? Mia: Can I just come in here? Teachers could put it on the noticeboard. Going back to what Lena said about breaks, I think the playground would be much livelier without phones. Teacher: Right. So we have one argument for, one concern and one solution.",
+		"materialLabel": "Klassendiskussion (Übungsskript)",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Mia wants to speak while the others are still talking. Which phrase is polite and fits this moment?",
+			"answer": "Can I just come in here?",
+			"wrong": [
+				"Going back to what you said …",
+				"Stop talking, it’s my turn now."
+			],
+			"explanation": "Can I just come in here? bittet freundlich um das Wort. Going back to … greift dagegen einen früheren Punkt auf."
+		},
+		"takeaway": "Unterbrechen: Sorry to interrupt, but … · Thema wechseln: By the way … · zurückkehren: Going back to … · zuhören: I see, Really? · Standpunkt: Meinung, Grund, Beispiel.",
+		"practice": [
+			{
+				"prompt": "Sorry to ___, but what about emergencies? (höflich unterbrechen)",
+				"answers": [
+					"interrupt"
+				],
+				"feedback": "Sorry to interrupt, but … leitet eine höfliche Unterbrechung ein."
+			},
+			{
+				"prompt": "___ back to what Lena said about breaks, I think … (zu einem früheren Punkt zurückkehren)",
+				"answers": [
+					"going"
+				],
+				"feedback": "Going back to … nimmt ein früheres Thema wieder auf."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three short turns for a discussion about a longer lunch break: interrupt politely, give your opinion with a reason, and return to an earlier point.",
+				"model": "Sorry to interrupt, but I’d like to add something. In my view, a longer lunch break would help us relax, because we often have six lessons in a row. Going back to what Sam said about the timetable, school could end ten minutes later.",
+				"criteria": [
+					"Eine höfliche Unterbrechung ist enthalten.",
+					"Die Meinung ist mit einem Grund verbunden.",
+					"Ein früherer Punkt wird ausdrücklich wieder aufgenommen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare notes for a discussion on ‘Homework should be optional’. Your assigned side is against. Include a backchannel signal, a topic change and an example.",
+				"model": "I see your point, but in my view homework should not be optional, because practice at home helps us remember new grammar. For example, I only understood the passive after doing exercises at home. By the way, optional homework could be unfair, because some pupils get much more help at home than others.",
+				"criteria": [
+					"Der zugewiesene Standpunkt wird klar vertreten.",
+					"Ein Beispiel stützt das Argument.",
+					"Ein Zuhörsignal und ein Themenwechsel sind enthalten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Gesprächsstrategien sortieren",
+				"pieces": [
+					{
+						"id": "interrupt",
+						"label": "Can I just come in?",
+						"note": "Damit bittest du höflich um das Wort."
+					},
+					{
+						"id": "return",
+						"label": "Going back to …",
+						"note": "Damit greifst du einen früheren Punkt wieder auf."
+					},
+					{
+						"id": "backchannel",
+						"label": "I see. / Really?",
+						"note": "Kurze Signale zeigen, dass du zuhörst."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "interrupt",
+					"label": "Tom spricht schon lange, und du willst einen Einwand einbringen.",
+					"explanation": "Can I just come in here? unterbricht freundlich und kündigt deinen Beitrag an."
+				},
+				{
+					"answer": "return",
+					"label": "Du möchtest auf Lenas Punkt zu den Pausen zurückkommen.",
+					"explanation": "Going back to … verbindet deinen Beitrag mit einem früheren Gedanken."
+				},
+				{
+					"answer": "backchannel",
+					"label": "Du willst zeigen, dass du Tom zuhörst, ohne das Wort zu übernehmen.",
+					"explanation": "I see oder Really? signalisieren Aufmerksamkeit und lassen Tom weitersprechen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-video-application",
+		"stage": "talk",
+		"title": "Apply on video",
+		"skill": "In einer kurzen Videobewerbung zusammenhängend über Interessen, Erfahrungen und Ziele berichten.",
+		"bindings": [
+			"1.1",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Manche Betriebe und Austauschprogramme bitten um eine kurze Videobewerbung von ein bis zwei Minuten. Du sprichst frei, freundlich und klar gegliedert: Begrüßung und Name, Ziel, Erfahrung mit Beispiel, Stärke mit Beleg, Abschluss.",
+			"Erfahrungen überzeugen, wenn sie konkret sind. Statt I’m good with children sagst du: I’ve helped at our sports club’s summer camp for two years, so I know how to keep a group of eight-year-olds busy.",
+			"Für Erfahrungen bis heute passt das present perfect (I’ve helped …), für abgeschlossene Ereignisse das simple past (Last summer I worked …). Am Ende bietest du ein Gespräch an: I’d be happy to tell you more in an interview."
+		],
+		"material": "Hi, I’m Paul Wagner. I’m fifteen and I go to a Gymnasium in Regensburg. I’d like to do my two-week work placement at your bike shop. I’ve been repairing my family’s bikes since I was eleven, and last summer I helped at our town’s bike repair café. There I learned to fix brakes and to explain each step to the owners. I enjoy working with my hands, and I’m reliable: I’ve trained with my football team every Tuesday for three years. Thank you for watching. I’d be happy to tell you more in an interview.",
+		"materialLabel": "Skript einer Videobewerbung",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence makes Paul’s experience concrete?",
+			"answer": "Last summer I helped at our town’s bike repair café.",
+			"wrong": [
+				"I am a very good person.",
+				"I like lots of different things."
+			],
+			"explanation": "Der Satz nennt Zeit, Ort und Tätigkeit. So wird die Erfahrung für den Betrieb überprüfbar."
+		},
+		"takeaway": "Videobewerbung: Begrüßung und Name, Ziel, Erfahrung mit konkretem Beispiel, Stärke mit Beleg, freundlicher Abschluss.",
+		"practice": [
+			{
+				"prompt": "I’ve ___ repairing my family’s bikes since I was eleven. (present perfect progressive: be)",
+				"answers": [
+					"been"
+				],
+				"feedback": "I’ve been repairing … betont eine Tätigkeit, die bis heute andauert."
+			},
+			{
+				"prompt": "I’d be happy to tell you more in an ___. (Vorstellungsgespräch)",
+				"answers": [
+					"interview"
+				],
+				"feedback": "Mit diesem Satz bietest du ein persönliches Gespräch an."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the middle part of a video application for a placement at an animal shelter: one experience with time and situation, and one strength with evidence.",
+				"model": "Last year I looked after our neighbours’ two dogs for three weeks while they were on holiday. I’m patient: I taught our younger dog to walk on a lead.",
+				"criteria": [
+					"Die Erfahrung nennt Zeit und Situation.",
+					"Eine Stärke wird mit einem Beleg gestützt.",
+					"Die Zeitformen passen zu den Erlebnissen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write and rehearse a one-minute video application for a holiday job of your choice: greeting, aim, two experiences, a strength and a closing sentence.",
+				"model": "Hi, I’m Lea Huber. I’m fifteen and I’d like to work at your ice-cream café this summer. I’ve helped at our school café since Year 7, so I can handle money during busy breaks. Last year I also sold cakes at our village festival. I’m friendly and reliable: I’ve never missed a shift at the school café. Thank you for watching. I’d be happy to tell you more in an interview.",
+				"criteria": [
+					"Begrüßung, Ziel und Abschluss sind vorhanden.",
+					"Zwei Erfahrungen sind konkret beschrieben.",
+					"Die Stärke ist belegt, und der Ton bleibt höflich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Aufbau einer Videobewerbung",
+				"pieces": [
+					{
+						"id": "opening",
+						"label": "Name and aim",
+						"note": "Wer spricht, und wofür bewirbt sich die Person?"
+					},
+					{
+						"id": "evidence",
+						"label": "Experience + example",
+						"note": "Ein konkretes Erlebnis zeigt, was die Person schon kann."
+					},
+					{
+						"id": "closing",
+						"label": "Thanks and next step",
+						"note": "Ein freundlicher Abschluss bietet ein Gespräch an."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "evidence",
+					"label": "Paul erzählt vom Reparaturcafé im letzten Sommer.",
+					"explanation": "Das Erlebnis belegt sein handwerkliches Können."
+				},
+				{
+					"answer": "closing",
+					"label": "Paul bedankt sich und bietet ein Gespräch an.",
+					"explanation": "I’d be happy to tell you more … öffnet den nächsten Schritt."
+				},
+				{
+					"answer": "opening",
+					"label": "Paul nennt Namen, Alter und den gewünschten Praktikumsplatz.",
+					"explanation": "Am Anfang steht, wer spricht und worum es geht."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-survey-talk",
+		"stage": "talk",
+		"title": "Present your survey",
+		"skill": "Ergebnisse einer Umfrage zur Mediennutzung strukturiert vortragen und Werte aus einem Diagramm genau versprachlichen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein kurzer Vortrag hat drei Teile: Einleitung mit Thema und Methode, Hauptteil mit den wichtigsten Ergebnissen und Schluss mit einer Folgerung. Wegweiser wie First, … Let’s now look at … To sum up, … führen dein Publikum.",
+			"Beschreibe ein Diagramm genau: The bar chart shows … The largest group … is followed by … Only … Nenne immer, wer befragt wurde und wie viele Personen es waren. Bei 25 Befragten sind 11 Stimmen fast die Hälfte, aber keine Mehrheit.",
+			"Trenne Befund und Deutung. Eleven pupils chose video apps ist ein Befund. This may be because many use them for music too ist eine Vermutung; vorsichtige Wörter wie may oder might zeigen das."
+		],
+		"material": "Good morning. Our group asked all 25 pupils in class 9b one question: Which kind of app do you use most in your free time? First, the most popular choice: video apps with eleven votes, followed by messaging apps with nine. Only five pupils named music apps. Let’s now look at what this means. Video apps are clearly the most popular, but they do not have a majority, because fourteen pupils chose something else. To sum up, video and messaging apps got the most votes in our class. Next, we would like to find out how long people use these apps each day.",
+		"materialLabel": "Kurzvortrag zu einer Klassenumfrage (erfundene Übungswerte)",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Eleven of 25 pupils chose video apps. Which sentence describes this correctly?",
+			"answer": "Almost half of the class chose video apps.",
+			"wrong": [
+				"Most of the class chose video apps.",
+				"A quarter of the class chose video apps."
+			],
+			"explanation": "Elf von 25 sind 44 Prozent: fast die Hälfte, aber keine Mehrheit."
+		},
+		"takeaway": "Vortrag: Einleitung mit Thema und Methode, Ergebnisse mit Wegweisern, Schluss. Werte genau benennen (the largest group, followed by, only) und Vermutungen mit may oder might kennzeichnen.",
+		"practice": [
+			{
+				"prompt": "Video apps are ___ by messaging apps. (an zweiter Stelle folgen)",
+				"answers": [
+					"followed"
+				],
+				"feedback": "X is followed by Y: Y kommt an zweiter Stelle."
+			},
+			{
+				"prompt": "To ___ up, video and messaging apps got the most votes. (zusammenfassen)",
+				"answers": [
+					"sum"
+				],
+				"feedback": "To sum up leitet den Schluss ein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe this survey in three sentences: 30 pupils were asked; sports apps 15, games 10, news apps 5.",
+				"model": "We asked 30 pupils which kind of app they use most. Sports apps came first with 15 votes, exactly half of the total, followed by games with ten votes. Only five pupils named news apps.",
+				"criteria": [
+					"Befragte und Anzahl sind genannt.",
+					"Die Reihenfolge der Werte ist richtig beschrieben.",
+					"Ausdrücke wie followed by oder only sind passend verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a two-minute talk about a media survey you could do in your class. Write the introduction, two signposts and a conclusion with a careful interpretation.",
+				"model": "Good morning. We want to find out how pupils in our class use their phones after school. We are going to ask everyone how many hours they spend online on a school day and on a Saturday. First, we will show the results in a bar chart. Let’s then look at the difference between the two days. To sum up, a higher number on Saturdays might show that pupils simply have more free time at weekends.",
+				"criteria": [
+					"Thema und Methode stehen in der Einleitung.",
+					"Mindestens zwei Wegweiser gliedern den Vortrag.",
+					"Die Deutung ist mit may oder might vorsichtig formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "bars",
+				"caption": "Klasse 9b: Welche App nutzt du in der Freizeit am meisten? (25 Befragte, erfundene Übungswerte)",
+				"pieces": [
+					{
+						"id": "video",
+						"label": "Video apps",
+						"value": 11,
+						"note": "Elf Stimmen: die größte Gruppe, aber keine Mehrheit."
+					},
+					{
+						"id": "messaging",
+						"label": "Messaging",
+						"value": 9,
+						"note": "Neun Stimmen: der zweite Platz."
+					},
+					{
+						"id": "music",
+						"label": "Music apps",
+						"value": 5,
+						"note": "Fünf Stimmen: die kleinste Gruppe."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "music",
+					"label": "Welche Säule meint der Satz Only five pupils named …?",
+					"explanation": "Only betont den kleinsten Wert: fünf von 25."
+				},
+				{
+					"answer": "video",
+					"label": "Welche Gruppe ist die größte, hat aber keine Mehrheit?",
+					"explanation": "Elf von 25 sind weniger als die Hälfte; vierzehn wählten etwas anderes."
+				},
+				{
+					"answer": "messaging",
+					"label": "Welche Säule ist mit is followed by gemeint?",
+					"explanation": "Die Messaging-Apps folgen mit neun Stimmen auf die Video-Apps."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-oral-mediation",
+		"stage": "talk",
+		"title": "Explain the house rules",
+		"skill": "Regeln für einen längeren Schüleraustausch mündlich und sinngemäß ins Englische übertragen und auf Nachfragen eingehen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Beim Sprachmitteln übersetzt du nicht Wort für Wort. Du wählst aus, was die andere Person wirklich wissen muss, und sagst es einfach und klar.",
+			"Regeln gibst du mit You have to …, You’re (not) allowed to … oder You should … wieder. Überrascht eine Regel, begründest du sie kurz: Most shops are closed on Sundays here, so we usually do our shopping on Saturday.",
+			"Fehlt dir ein Wort, umschreibe es: Restmüll kannst du als household waste that can’t go in the recycling bins umschreiben. Prüfe am Ende mit einer Rückfrage, ob alles klar ist: Is that clear? Do you have any questions?"
+		],
+		"material": "Liebe Gastschülerin, herzlich willkommen bei uns! Unter der Woche essen wir um 18:30 Uhr zu Abend. Gib bitte bis 16 Uhr Bescheid, wenn du nicht dabei bist. Am Wochenende kannst du bis 23 Uhr ausgehen; sag uns aber vorher, mit wem du unterwegs bist und wohin du gehst. Das WLAN-Passwort hängt am Kühlschrank. Bitte dusche nicht länger als zehn Minuten, weil wir das Wasser mit Strom erhitzen. Papier, Plastik und Restmüll kommen in verschiedene Tonnen in der Garage. Sonntags haben die Geschäfte geschlossen.",
+		"materialLabel": "Brief der Gastfamilie (deutsch)",
+		"materialLanguage": "de",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Your Australian exchange partner asks about shopping on Sundays. What do you say?",
+			"answer": "The shops are closed on Sundays, so we shop on Saturday.",
+			"wrong": [
+				"You have to shower for ten minutes on Sundays.",
+				"The shops open at 4 pm on Sundays."
+			],
+			"explanation": "Die Gastfamilie schreibt, dass sonntags die Geschäfte geschlossen haben. Ein kurzer Tipp hilft der Gastschülerin beim Planen."
+		},
+		"takeaway": "Sprachmitteln: auswählen, was die Person braucht, Regeln mit have to, (not) allowed to und should wiedergeben, Unbekanntes umschreiben und am Ende nachfragen.",
+		"practice": [
+			{
+				"prompt": "On weekdays, dinner is at 6:30. You ___ to tell the family by 4 pm if you can’t come. (müssen)",
+				"answers": [
+					"have"
+				],
+				"feedback": "You have to … gibt eine Pflicht wieder."
+			},
+			{
+				"prompt": "At weekends you’re ___ to go out until 11 pm. (dürfen)",
+				"answers": [
+					"allowed"
+				],
+				"feedback": "You’re allowed to … gibt eine Erlaubnis wieder."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "It is Saturday, and your guest from Melbourne wants to meet friends in town. She asks: ‘What do I need to know for this evening?’ Answer in three sentences.",
+				"model": "It’s Saturday, so you’re allowed to go out until 11 pm. Before you leave, you have to tell the family who you’re meeting and where you’re going. The Wi-Fi password is on the fridge if you need to message them.",
+				"criteria": [
+					"Nur die Regeln für den Abend sind ausgewählt.",
+					"Pflicht und Erlaubnis sind sprachlich unterschieden.",
+					"Die Antwort ist kurz und für die Gastschülerin verständlich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your guest asks why she can’t take long showers and where to put an empty yoghurt pot. Explain both points and paraphrase any word you don’t know.",
+				"model": "The family heats the water with electricity, so they ask you to shower for ten minutes at most. Empty plastic things like your yoghurt pot go into the bin for plastic in the garage. The family keeps paper in a separate bin and has another one for household waste that can’t go in either recycling bin.",
+				"criteria": [
+					"Der Grund für die Duschregel ist genannt.",
+					"Die Mülltrennung ist verständlich umschrieben.",
+					"Die Antwort bleibt sinngemäß und übersetzt nicht Wort für Wort."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was braucht die Gastschülerin?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "duty",
+						"label": "You have to …",
+						"note": "Eine Pflicht: Bescheid geben, wenn du nicht zum Essen kommst."
+					},
+					{
+						"id": "permission",
+						"label": "You’re allowed to …",
+						"note": "Eine Erlaubnis: am Wochenende bis 23 Uhr ausgehen."
+					},
+					{
+						"id": "paraphrase",
+						"label": "Paraphrase",
+						"note": "Eine Umschreibung: everything that isn’t paper or plastic."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "paraphrase",
+					"label": "Dir fehlt das englische Wort für Restmüll.",
+					"explanation": "Everything that isn’t paper or plastic umschreibt Restmüll verständlich."
+				},
+				{
+					"answer": "permission",
+					"label": "Du erklärst, wie lange die Gastschülerin am Samstag ausgehen darf.",
+					"explanation": "You’re allowed to go out until 11 pm gibt die Erlaubnis wieder."
+				},
+				{
+					"answer": "duty",
+					"label": "Du erklärst, was unter der Woche vor dem Abendessen nötig ist.",
+					"explanation": "You have to tell the family by 4 pm gibt die Pflicht wieder."
+				}
+			]
+		}
+	}
+]

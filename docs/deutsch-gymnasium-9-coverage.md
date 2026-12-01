@@ -8,7 +8,7 @@ The package follows the [Bavarian LehrplanPLUS Fachlehrplan for Grade 9](https:/
 | D9 LB 2 · Lesen – mit Texten und weiteren Medien umgehen | All Ausbildungsrichtungen | 14 | 15 |
 | D9 LB 3 · Schreiben | All Ausbildungsrichtungen | 13 | 11 |
 | D9 LB 4 · Sprachgebrauch und Sprache untersuchen und reflektieren | All Ausbildungsrichtungen | 8 | 10 |
-| D9 LB 5 · Profilbereich am MuG | Musisches Gymnasium (`tracks: ["MuG"]`, atoms `track: "MuG"`) | 4 | 4 |
+| D9 LB 5 · Profilbereich am MuG | Musisches Gymnasium (`tracks: ["MuG"]`, atom `curricula` bindings with `track: "MuG"`) | 4 | 4 |
 
 Sixteen expectations are marked `supported`: all of LB 1, the reading of complete works (2.1.1, 2.2.6), the use of online media (2.4.1), word-processing and team revision (3.1.5, 3.3.2) and the MuG staging and additional complete work (5.1, 5.3). Their lessons provide worked models and tasks and name the practice that stays in class: live discussions and debates, presentations, performances, listening to authentic audio, research and reading whole books. The package ships no recordings; the two listening texts are read aloud by another person.
 

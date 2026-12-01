@@ -373,7 +373,7 @@
 			"Ein informierender Text verschafft Leserinnen und Lesern Orientierung zu einem Sachthema. Du wertest dazu Materialien aus, etwa einen Sachtext, eine Grafik oder selbst recherchierte Quellen, und wählst nur aus, was zur Leitfrage passt. Fachbegriffe erklärst du beim ersten Gebrauch, zum Beispiel mit einem Einschub: „Lebensmittelverschwendung, also das Wegwerfen noch essbarer Lebensmittel, …“",
 			"Zahlen aus einer Grafik gibst du genau wieder und nennst die Bezugsgröße: Was wurde wann und bei wem gezählt? Vergleiche helfen beim Verstehen („mehr als dreimal so viele wie“). Prüfe vor dem Schreiben, ob deine Aussage wirklich aus dem Material folgt. Deine eigene Meinung gehört nicht in einen informierenden Text."
 		],
-		"material": "M1 · Grafik einer Schulumfrage (fiktive Werte): weggeworfene Pausenbrote in der Woche vom 9. bis 13. November, gezählt in den Mülleimern der Klassen 5 bis 10. Montag 12, Dienstag 18, Mittwoch 9, Donnerstag 24, Freitag 30.\nM2 · Notiz der Schülervertretung: „Am Donnerstag und am Freitag gab es in der Mensa jeweils ein Pausenangebot mit Brezen.“",
+		"material": "M1 · Grafik einer Zählung in der Schule (fiktive Werte): weggeworfene Pausenbrote in der Woche vom 9. bis 13. November, gezählt in den Mülleimern der Klassen 5 bis 10. Montag 12, Dienstag 18, Mittwoch 9, Donnerstag 24, Freitag 30.\nM2 · Notiz der Schülervertretung: „Am Donnerstag und am Freitag gab es in der Mensa jeweils ein Pausenangebot mit Brezen.“",
 		"materialLabel": "Übungsmaterial",
 		"sourceIds": ["lehrplan"],
 		"takeaway": "Gib Zahlen mit Bezugsgröße genau wieder und erkläre Fachbegriffe. Trenne, was das Material zeigt, von dem, was du nur vermutest.",
@@ -412,13 +412,13 @@
 			},
 			"2": {
 				"prompt": "Verfasse für die Schülerzeitung einen informierenden Absatz zur Leitfrage „Wie viel Essen wird bei uns weggeworfen?“. Erkläre den Begriff Lebensmittelverschwendung, nutze M1 und M2 und trenne Befund und Vermutung.",
-				"model": "Lebensmittelverschwendung, also das Wegwerfen noch essbarer Lebensmittel, gibt es auch an unserer Schule. In der Umfragewoche fanden sich in den Mülleimern der Klassen 5 bis 10 insgesamt 93 Pausenbrote, allein am Freitag 30. Am Donnerstag und Freitag, als die Mensa Brezen anbot, waren es mit 24 und 30 die höchsten Werte. Ob das Angebot die Ursache ist, lässt sich aus der Umfrage nicht sicher ablesen; dazu wäre eine längere Zählung nötig.",
+				"model": "Lebensmittelverschwendung, also das Wegwerfen noch essbarer Lebensmittel, gibt es auch an unserer Schule. In dieser Woche fanden sich in den Mülleimern der Klassen 5 bis 10 insgesamt 93 Pausenbrote, allein am Freitag 30. Am Donnerstag und Freitag, als die Mensa Brezen anbot, waren es mit 24 und 30 die höchsten Werte. Ob das Angebot die Ursache ist, lässt sich aus der Zählung nicht sicher ablesen; dazu wäre eine längere Zählung nötig.",
 				"criteria": ["Begriff erklärt", "Zahlen korrekt", "Befund und Vermutung getrennt"]
 			}
 		},
 		"visual": {
 			"kind": "chart",
-			"title": "Weggeworfene Pausenbrote in der Umfragewoche",
+			"title": "Weggeworfene Pausenbrote vom 9. bis 13. November",
 			"chart": {
 				"unit": "Weggeworfene Pausenbrote",
 				"max": 30,

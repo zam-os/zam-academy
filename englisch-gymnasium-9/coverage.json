@@ -1,0 +1,522 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache",
+	"checked": "2026-11-30",
+	"curriculum_sha256": "641e981175255eac9a9d1eb4dd924cdf0506d08446baefc46d3fea34ca4bdd9c",
+	"scope": "Bavaria, Gymnasium Grade 9, English as the first foreign language (fifth year), one Fachlehrplan for all Ausbildungsrichtungen; no Profilbereich.",
+	"indexing": "E9-01–E9-42 follow the top-level expectations and topic entries in source order. Nested grammar sublists remain part of their expectation.",
+	"hours": null,
+	"hours_note": "The Fachlehrplan does not specify hours per learning area.",
+	"neighbours": {
+		"grade8": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/1-fremdsprache",
+			"sha256": "8cd6b4d9288c4850da390823734e80ae19ce56cf583df8ad832dfaf3290d022c",
+			"note": "Grade 8 introduces stop doing / to do and remember doing / to do, the passive in different tenses and verbs with two objects; Grade 9 repeats the -ing forms as an overview."
+		},
+		"grade10": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+			"sha256": "b5df8660245c9a1b8dc3ea8028acbc083bc0e51dd70628aeca4ae4b619a9a3bd",
+			"note": "Grade 10 has one plan for both language sequences; it revises tenses, passive, conditionals, reported speech and adjective/adverb, and its topics are Scotland, African Americans in the USA, youth culture and music."
+		}
+	},
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "E9-01",
+			"lb": "1.1",
+			"competence": "verstehen längere, auch anspruchsvollere Sprachäußerungen und Gespräche sowie zunehmend auch authentische Hör- und Hörsehtexte (z. B. Interviews, einfache Diskussionsrunden, kurze Dokumentationen, Hörspiele, Podcasts, commercials, tutorials) in Varietäten der Standardsprache (auch AUS/NZ) zu unterrichtsnahen Themen, die themenverwandtes, weitgehend bekanntes bzw. erschließbares Sprachmaterial beinhalten, auch wenn diese unter realistischen Bedingungen geäußert werden.",
+			"lessons": [
+				"e9-podcast",
+				"e9-new-zealand",
+				"e9-intonation"
+			],
+			"status": "supported",
+			"evidence": "Original interviews and dialogues with Australian, New Zealand and British voices rehearse two-pass listening with an installed local voice or a partner. Authentic recordings, discussion rounds, documentaries, radio plays and commercials stay in class."
+		},
+		{
+			"id": "E9-02",
+			"lb": "1.1",
+			"competence": "erfassen den Inhalt von Texten, entnehmen ihnen Global- und umfassendere Detailinformationen, ggf. auch anhand visueller Elemente des Quellenmaterials, und erkennen ggf. die Absichten und Gefühlslagen der Sprecherinnen und Sprecher.",
+			"lessons": [
+				"e9-podcast",
+				"e9-new-zealand",
+				"e9-film-character"
+			],
+			"status": "supported",
+			"evidence": "Pupils separate gist from detail, note plans and feelings and connect visual and sound signals in a storyboard. Natural audio and film material extends this in class."
+		},
+		{
+			"id": "E9-03",
+			"lb": "1.1",
+			"competence": "verstehen anspruchsvollere und differenziertere, vermehrt auch authentische Sachtexte (z. B. Reiseberichte, Interviews aus Magazinen, Artikel aus Jugendzeitschriften, Blogbeiträge) zu einem breiteren Spektrum allgemeiner Themen und kürzere literarische Texte.",
+			"lessons": [
+				"e9-world-of-work",
+				"e9-consumer-choices",
+				"e9-first-australians",
+				"e9-short-story"
+			],
+			"status": "supported",
+			"evidence": "A magazine interview, a blog post, a school-magazine article and an original short story practise reading factual and literary texts. Authentic magazine and online texts remain classroom and independent reading."
+		},
+		{
+			"id": "E9-04",
+			"lb": "1.1",
+			"competence": "erschließen geeignete längere Texte weitgehend selbständig, auch mithilfe des zweisprachigen Wörterbuchs, und wenden dabei Verfahren des extensiven Lesens an; ggf. werten sie diese als Quelle für eigene Texte und Präsentationen aus.",
+			"lessons": [
+				"e9-short-story",
+				"e9-first-australians",
+				"e9-learning-plan"
+			],
+			"status": "supported",
+			"evidence": "Pupils infer word meanings, back interpretations with quotations and plan how to use sources for a talk. Extensive reading of longer texts with a bilingual dictionary remains independent work."
+		},
+		{
+			"id": "E9-05",
+			"lb": "1.1",
+			"competence": "stellen Sachverhalte aus einem breiteren Themenspektrum klar und zusammenhängend dar; sie berichten detaillierter über Interessen, Erfahrungen und Ereignisse (auch im Hinblick auf Schule, Konsum- und Medienverhalten Jugendlicher sowie in Videobewerbungen) und bringen eigene Meinungen, Gefühle und Reaktionen zunehmend differenziert zum Ausdruck.",
+			"lessons": [
+				"e9-video-application",
+				"e9-survey-talk",
+				"e9-consumer-choices"
+			],
+			"status": "supported",
+			"evidence": "Pupils script and rehearse a video application, a survey talk and an opinion on consumer habits; the app saves notes but does not record or assess speech."
+		},
+		{
+			"id": "E9-06",
+			"lb": "1.1",
+			"competence": "gestalten Gespräche (auch in ersten, ggf. virtuellen, Bewerbungssituationen) selbständig mit und wenden auch anspruchsvollere Gesprächsstrategien an (z. B. höfliches Unterbrechen, Themenwechsel und ‑wiederaufnahme, backchannel signals), vertreten in Diskussionen den eigenen oder zugewiesenen Standpunkt und äußern eigene Gedanken strukturiert.",
+			"lessons": [
+				"e9-discussion",
+				"e9-job-interview"
+			],
+			"status": "supported",
+			"evidence": "Discussion turns with polite interruption, topic change, return and backchannel signals and a scripted job interview are rehearsed with a partner. Live discussions remain classroom practice."
+		},
+		{
+			"id": "E9-07",
+			"lb": "1.1",
+			"competence": "präsentieren Arbeitsergebnisse und halten ggf. ein kurzes Referat aus einem erweiterten Themenspektrum weitgehend frei (z. B. Information über Praktikum, Schulart, ethnische Gruppen, Umfrageergebnisse zur Mediennutzung), wobei sie adressatengerecht und strukturiert vortragen und dabei zunehmend geeignete mediale Darstellungsformen einsetzen.",
+			"lessons": [
+				"e9-survey-talk",
+				"e9-first-australians"
+			],
+			"status": "supported",
+			"evidence": "Pupils structure a survey talk with signposts and a chart and plan a source-based talk on First Nations Australians. Giving the talk to an audience stays in class."
+		},
+		{
+			"id": "E9-08",
+			"lb": "1.1",
+			"competence": "verfassen längere, zunehmend anspruchsvolle Texte (z. B. Leserbrief zu einem aktuellen Problem aus dem Bereich Bildung, Bewerbungsschreiben für ein Praktikum) zu einem breiteren Spektrum allgemeiner Themen.",
+			"lessons": [
+				"e9-letter-to-editor",
+				"e9-application"
+			],
+			"status": "implemented",
+			"evidence": "A letter to the editor on an education problem and a covering letter for a placement are written on two levels and compared with model answers and criteria."
+		},
+		{
+			"id": "E9-09",
+			"lb": "1.1",
+			"competence": "drücken Meinungen, Gefühle und Gedanken klar strukturiert aus und achten dabei auf sprachliche Korrektheit, überzeugende Argumentation (v. a. logischer Aufbau, anschauliche Beispiele) sowie angemessene sprachliche Gestaltung (v. a. Sprachebene, Verknüpfungen), berücksichtigen dabei Mitteilungsabsicht und Adressatenbezug und gestalten ihre Texte ggf. kreativ.",
+			"lessons": [
+				"e9-letter-to-editor",
+				"e9-argument-words",
+				"e9-consumer-choices"
+			],
+			"status": "implemented",
+			"evidence": "Pupils grade opinions, link arguments logically, add concrete examples and adapt register in letters and comments."
+		},
+		{
+			"id": "E9-10",
+			"lb": "1.1",
+			"competence": "übertragen mündlich in einer Vielzahl von Alltagssituationen Informationen überwiegend spontan meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche) bzw. geben den Inhalt auch längerer Gespräche sinngemäß wieder, z. B. im Rahmen eines auch längerfristigen Schüleraustausches zu beachtende Regeln und Vorgaben, Diskussion zu Schulsystemen, Videoclip zum Konsumverhalten Jugendlicher.",
+			"lessons": [
+				"e9-oral-mediation"
+			],
+			"status": "supported",
+			"evidence": "House rules for a long-term exchange are selected and passed on in English with paraphrases. Spontaneous oral mediation with a real partner stays in class."
+		},
+		{
+			"id": "E9-11",
+			"lb": "1.1",
+			"competence": "übertragen in schriftlicher und mündlicher Form auch komplexere situativ eingebettete Texte zu einem breiteren Spektrum allgemeiner Themen (z. B. Reiseblog zu Australien, einfacher Artikel zu Folgen der Kolonialisierung, digitales Schaubild zum bayerischen Bildungssystem) sinngemäß meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche), wobei sie unter Berücksichtigung von Adressaten- und Situationsbezug auf die Auswahl von Informationen achten und Strategien zur Umschreibung und Umformulierung zunehmend flexibel einsetzen.",
+			"lessons": [
+				"e9-school-chart",
+				"e9-commonwealth"
+			],
+			"status": "implemented",
+			"evidence": "A German chart of the Bavarian school system and a simple German article on the consequences of colonisation are mediated into English for an Australian e-pal."
+		},
+		{
+			"id": "E9-12",
+			"lb": "1.2",
+			"competence": "beherrschen einen angemessen differenzierten Grundwortschatz (darunter die meisten unregelmäßigen Verben) und idiomatische Wendungen zu ersten berufsbezogenen sowie zu einem breiteren Spektrum persönlicher Situationen und den unter 9.5 aufgeführten Themengebieten (wichtige Begriffe aus den Bereichen Konsum- und Medienverhalten, Nachhaltigkeit sowie zur Beschreibung von Bildungssystemen, Berufswelt und zur Erstellung von Bewerbungen).",
+			"lessons": [
+				"e9-world-of-work",
+				"e9-application",
+				"e9-consumer-choices",
+				"e9-uk-schools"
+			],
+			"status": "implemented",
+			"evidence": "Selected vocabulary for the world of work, applications, consumption, sustainability and school systems is practised in gap fills and tasks. The textbook and class work extend the basic vocabulary."
+		},
+		{
+			"id": "E9-13",
+			"lb": "1.2",
+			"competence": "verfügen in größerem Umfang über einen an ihren individuellen Interessen orientierten ergänzenden Wortschatz.",
+			"lessons": [
+				"e9-learning-plan"
+			],
+			"status": "supported",
+			"evidence": "Pupils start a personal vocabulary list on a topic of their choice; building it up over time is their own work."
+		},
+		{
+			"id": "E9-14",
+			"lb": "1.2",
+			"competence": "beherrschen conversational phrases (z. B. Kurzantworten wie So do I. / Me neither.) und setzen Strategien zur Umschreibung und Umformulierung flexibel ein.",
+			"lessons": [
+				"e9-conversational-phrases",
+				"e9-oral-mediation"
+			],
+			"status": "implemented",
+			"evidence": "Short answers such as So am I, Neither can I and Oh, I do are chosen by auxiliary, and paraphrases replace missing words."
+		},
+		{
+			"id": "E9-15",
+			"lb": "1.2",
+			"competence": "verfügen über den erforderlichen Wortschatz zu zunehmend differenzierter persönlicher Meinungsäußerung, zur Realisierung von Schreibabsichten in argumentativen Texten und zur Schaffung von Textkohärenz.",
+			"lessons": [
+				"e9-argument-words",
+				"e9-letter-to-editor"
+			],
+			"status": "implemented",
+			"evidence": "Graded opinion phrases, linking words for addition, contrast, result and example, and back-references create coherent arguments."
+		},
+		{
+			"id": "E9-16",
+			"lb": "1.2",
+			"competence": "verwenden differenzierteren Wortschatz zur Versprachlichung bildlicher und grafischer Darstellungen sowie grundlegende, für die Texterschließung und ‑interpretation notwendige Fachbegriffe.",
+			"lessons": [
+				"e9-survey-talk",
+				"e9-poem-song",
+				"e9-short-story"
+			],
+			"status": "implemented",
+			"evidence": "Pupils describe chart values precisely and use terms such as narrator, turning point, simile, metaphor, stanza and chorus."
+		},
+		{
+			"id": "E9-17",
+			"lb": "1.2",
+			"competence": "kennen typische Wortschatzelemente einer weiteren englischen Sprachvarietät (AUS/NZ).",
+			"lessons": [
+				"e9-aus-nz-english",
+				"e9-consumer-choices"
+			],
+			"status": "implemented",
+			"evidence": "Australian and New Zealand words such as arvo, servo, esky, thongs, jandals, chilly bin and op shop are recognised and rendered in neutral English."
+		},
+		{
+			"id": "E9-18",
+			"lb": "1.2",
+			"competence": "äußern sich sprachlich und stilistisch angemessen und drücken sich zunehmend differenziert aus: Relativsätze: non-defining; satzkommentierende Relativsätze Modalverben: would, used to Zeitenfolge: Übersicht Tempus/Aspekt, Übersicht über Ausdrucksmöglichkeiten der Zukunft Partizipialkonstruktionen, v. a. als Mittel der Satzverknüpfung und ‑verkürzung Funktionen der -ing-Formen und Abgrenzung zu Infinitivkonstruktionen (Übersicht) sprachliche Mittel zum Ausdruck der Emphase und der Hervorhebung, v. a. Emphase mit do",
+			"lessons": [
+				"e9-non-defining",
+				"e9-comment-clauses",
+				"e9-would-used-to",
+				"e9-tense-overview",
+				"e9-future-forms",
+				"e9-participle-clauses",
+				"e9-participle-relative",
+				"e9-ing-forms",
+				"e9-emphasis"
+			],
+			"status": "implemented",
+			"evidence": "Nine lessons cover non-defining and comment clauses, would and used to, the tense and aspect overview, future forms, participle clauses for linking and shortening, functions of -ing forms against infinitive constructions and emphasis with do."
+		},
+		{
+			"id": "E9-19",
+			"lb": "1.2",
+			"competence": "geben Äußerungen anderer wieder: indirekte Rede in allen Zeitstufen",
+			"lessons": [
+				"e9-reported-statements",
+				"e9-reported-questions"
+			],
+			"status": "implemented",
+			"evidence": "Statements are reported with backshift across tenses and shifted pronouns and time words; questions and requests use if/whether, statement word order and tell/ask + to."
+		},
+		{
+			"id": "E9-20",
+			"lb": "1.2",
+			"competence": "sprechen flüssig und in annähernd natürlichem Tempo, achten dabei zunehmend auf Satzmelodie und ‑rhythmus und betonen sinnvoll.",
+			"lessons": [
+				"e9-intonation"
+			],
+			"status": "supported",
+			"evidence": "Pupils mark stress and rising or falling intonation and rehearse with a local voice or a partner; fluency is not assessed by the app."
+		},
+		{
+			"id": "E9-21",
+			"lb": "2",
+			"competence": "verfügen über Grundkenntnisse zu ausgewählten geographischen, historischen, gesellschaftlichen, politischen, kulturellen und aktuellen Gegebenheiten in mehreren englischsprachigen Ländern und gewinnen Einblicke in die Bildungssysteme in den jeweiligen Zielsprachenländern.",
+			"lessons": [
+				"e9-australia-map",
+				"e9-australia-history",
+				"e9-australia-government",
+				"e9-new-zealand",
+				"e9-school-chart",
+				"e9-uk-schools",
+				"e9-us-schools"
+			],
+			"status": "implemented",
+			"evidence": "Maps, timelines and comparisons cover Australia and New Zealand and the school systems of England, the USA and Bavaria."
+		},
+		{
+			"id": "E9-22",
+			"lb": "2",
+			"competence": "hinterfragen ihre eigenen Wertvorstellungen und Verhaltensweisen im Vergleich mit denen englischsprachiger Jugendlicher kritisch, auch im Hinblick auf Konsumverhalten und Nachhaltigkeit, lassen eigene Sichtweisen erkennen und zeigen Bewusstsein für die kulturelle und historische Prägung bestimmter Werte und Normen; so begegnen sie anderen Kulturen mit neu gewonnenem Verständnis.",
+			"lessons": [
+				"e9-consumer-choices",
+				"e9-australia-history"
+			],
+			"status": "supported",
+			"evidence": "Pupils compare their own consumer habits with a peer’s blog and explain two views of 26 January. Real exchange with English-speaking peers stays outside the app."
+		},
+		{
+			"id": "E9-23",
+			"lb": "2",
+			"competence": "ordnen neue, kulturell bedingte Erfahrungen ein und bewältigen Alltagssituationen kulturell, sozial und sprachlich (v. a. Umgangsformen, Register) angemessen.",
+			"lessons": [
+				"e9-oral-mediation",
+				"e9-job-interview",
+				"e9-lingua-franca"
+			],
+			"status": "supported",
+			"evidence": "House rules, interview etiquette and clear international English practise appropriate manners and register; real encounters remain partner and classroom work."
+		},
+		{
+			"id": "E9-24",
+			"lb": "3",
+			"competence": "erschließen im Rahmen des Hör‑/Hörsehverstehens und des Leseverstehens den Inhalt informierender, erzählender, appellativer und argumentativer Texte, z. B. Zeitungsberichte und ‑kommentare, Leserbriefe, Reportagen, Interviews, commercials, Kurzgeschichten.",
+			"lessons": [
+				"e9-commercials",
+				"e9-report-comment",
+				"e9-letter-to-editor",
+				"e9-short-story"
+			],
+			"status": "implemented",
+			"evidence": "A commercial script, a report and a comment, a letter to the editor and a short story are analysed for content and purpose."
+		},
+		{
+			"id": "E9-25",
+			"lb": "3",
+			"competence": "beantworten auch komplexere Inhaltsfragen und einfachere Fragen zur formalen Gestaltung von Texten (inhaltliche Strukturierung, auffällige sprachliche sowie für das jeweilige Medium typische Gestaltungsmittel), erfassen implizite Informationen (z. B. Sprecherhaltung, Wirkungsabsicht), deuten offene Aussagen, unterscheiden zwischen Information und Meinungsäußerung und geben wesentliche Aspekte anspruchsvollerer Texte zusammenfassend wieder; sie versprachlichen Informationen aus bildlichen und grafischen Darstellungen, z. B. aus Info-Grafiken, Statistiken, Fotos, Illustrationen.",
+			"lessons": [
+				"e9-report-comment",
+				"e9-commercials",
+				"e9-survey-talk",
+				"e9-poem-song"
+			],
+			"status": "implemented",
+			"evidence": "Pupils separate information from opinion, infer the writer’s attitude, name persuasive and poetic devices and put chart data into words."
+		},
+		{
+			"id": "E9-26",
+			"lb": "3",
+			"competence": "beschäftigen sich mit erzählenden, poetischen und dramatischen Texten (literarische Kurzformen wie short story, short play, Gedicht und Song; ggf. Lektüren) und Filmsequenzen, erfahren deren unmittelbare emotionale Wirkung und gelangen zu ersten eigenständigen Deutungsversuchen.",
+			"lessons": [
+				"e9-short-story",
+				"e9-short-play",
+				"e9-poem-song",
+				"e9-film-character"
+			],
+			"status": "implemented",
+			"evidence": "An original short story, short play, poem and storyboard lead to first interpretations backed by quotations. Class readers and authentic films remain classroom work."
+		},
+		{
+			"id": "E9-27",
+			"lb": "3",
+			"competence": "verfassen eigene begründete Stellungnahmen unter Berücksichtigung der für das Medium typischen Gestaltungskriterien, erläutern und kommentieren Texte (auch bildliche und grafische Darstellungen sowie deren Einsatz in unterschiedlichen Medien), stellen Sachverhalte dar und erstellen sachliche Schreiben, z. B. Lebenslauf, Bewerbung, Leserbrief.",
+			"lessons": [
+				"e9-application",
+				"e9-letter-to-editor",
+				"e9-consumer-choices"
+			],
+			"status": "implemented",
+			"evidence": "A CV, a covering letter, a letter to the editor and a comment are written with the conventions of each text type."
+		},
+		{
+			"id": "E9-28",
+			"lb": "3",
+			"competence": "erstellen selbständig eigene Texte und setzen bei ihren kreativen Schreibversuchen (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten, Entwurf alternativer Handlungsverläufe) zunehmend eigenständig gestalterische Mittel ein; sie simulieren auch weniger vertraute Kommunikationssituationen (z. B. Bewerbungsgespräch) und versetzen sich dabei in zugeteilte Rollen.",
+			"lessons": [
+				"e9-short-story",
+				"e9-short-play",
+				"e9-job-interview"
+			],
+			"status": "implemented",
+			"evidence": "Pupils continue a story from another point of view, write the next part of a scene with stage directions and simulate a job interview."
+		},
+		{
+			"id": "E9-29",
+			"lb": "3",
+			"competence": "entnehmen jugendgemäßen, sprachlich angemessenen authentischen Filmsequenzen (z. B. Literaturverfilmungen, einfache Reportagen, Dokumentationen, Nachrichten), auch zu komplexeren Themen und Problemen, wichtige Informationen, ggf. unter Nutzung von Untertiteln; sie nehmen weitere filmische Gestaltungsmittel (z. B. Figurenzeichnung) in ihrer Wirkung bewusst wahr.",
+			"lessons": [
+				"e9-film-character"
+			],
+			"status": "supported",
+			"evidence": "A storyboard shows how a close-up, music and other characters’ reactions build a character, with advice on subtitles. Authentic film sequences are watched in class."
+		},
+		{
+			"id": "E9-30",
+			"lb": "3",
+			"competence": "erkennen durch die Beschäftigung mit unterschiedlichen Texten zunehmend selbständig Potenziale und Risiken von Medien.",
+			"lessons": [
+				"e9-media-risks",
+				"e9-commercials"
+			],
+			"status": "implemented",
+			"evidence": "Pupils weigh potentials and risks of social media, check a viral post and evaluate persuasive techniques in advertising."
+		},
+		{
+			"id": "E9-31",
+			"lb": "4",
+			"competence": "gestalten ihren Lernprozess zunehmend selbständig, indem sie Strategien zur Vernetzung, Strukturierung und Memorierung von Sprachmaterial (v. a. von Wortschatz und Grammatik, vermehrt auch anhand lehrwerksunabhängiger Materialien) anwenden und sich dabei an ihrem individuellen Wissensstand und an für sie geeigneten Lernstrategien orientieren; sie nutzen ihr Wissen um ihre persönlichen Stärken, aber auch um ihre Schwächen und Fehlerquellen weitgehend selbständig und verbessern dadurch ihre Sprachkompetenz.",
+			"lessons": [
+				"e9-learning-plan"
+			],
+			"status": "implemented",
+			"evidence": "An error log with mistake, correction and rule, word families and a four-week plan turn personal error sources into strategies."
+		},
+		{
+			"id": "E9-32",
+			"lb": "4",
+			"competence": "wenden zur weitestgehend selbständigen Texterschließung und ‑erstellung ein breites Spektrum an Strategien des Lese- und Hör‑/Hörsehverstehens (v. a. note taking) sowie der mündlichen und schriftlichen Sprachproduktion an; sie erschließen dabei in der Regel selbständig die Bedeutung unbekannter Wörter mithilfe von Kenntnissen der Wortbildung, des Deutschen sowie ggf. weiterer Erstsprachen und Fremdsprachen, des Kontextes und ihres Weltwissens.",
+			"lessons": [
+				"e9-podcast",
+				"e9-learning-plan"
+			],
+			"status": "implemented",
+			"evidence": "Note taking with keywords, abbreviations and symbols, and meaning from word formation, German and context are practised."
+		},
+		{
+			"id": "E9-33",
+			"lb": "4",
+			"competence": "nutzen das Lehrwerk, verfügbare Zusatzmaterialien und andere geeignete Medien, auch in digitaler Form, zum weitestgehend selbständigen Nachschlagen und Lernen sowie zur Erstellung und Überarbeitung von Texten; sie entnehmen verschiedenen analogen und digitalen Medien (auch Online‑Wörterbücher, ‑Enzyklopädien, englischsprachige Internetseiten und Videos) weitgehend sicher und gezielt Informationen für eigene Recherchen und überprüfen deren Quellen kritisch und weitgehend selbständig.",
+			"lessons": [
+				"e9-media-risks",
+				"e9-first-australians"
+			],
+			"status": "supported",
+			"evidence": "Pupils apply who/when/evidence checks and lateral reading and plan source use; real online research is independent work."
+		},
+		{
+			"id": "E9-34",
+			"lb": "5",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e9-oral-mediation",
+				"e9-video-application",
+				"e9-job-interview"
+			],
+			"status": "supported",
+			"evidence": "Exchange, application and interview situations from the topic list are rehearsed in writing and with a partner."
+		},
+		{
+			"id": "E9-35",
+			"lb": "5",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e9-lingua-franca",
+				"e9-new-zealand",
+				"e9-sentence-linking"
+			],
+			"status": "implemented",
+			"evidence": "English as a lingua franca, te reo Māori in New Zealand and contrasts between English and German sentence linking are explored."
+		},
+		{
+			"id": "E9-36",
+			"lb": "5",
+			"competence": "Australien: Einblicke in Geschichte, politische Verhältnisse, postkoloniale Entwicklungen (auch Commonwealth), Geographie, Gesellschaft, Rolle der Aborigines; Exkurs zu Neuseeland",
+			"lessons": [
+				"e9-australia-map",
+				"e9-australia-history",
+				"e9-australia-government",
+				"e9-commonwealth",
+				"e9-first-australians",
+				"e9-new-zealand"
+			],
+			"status": "implemented",
+			"evidence": "Six lessons cover geography, history, the political system, postcolonial developments and the Commonwealth, the role of Aboriginal and Torres Strait Islander peoples and an excursion to New Zealand."
+		},
+		{
+			"id": "E9-37",
+			"lb": "5",
+			"competence": "Einblicke in das Bildungswesen im UK und den USA: Institutionen und Abschlüsse",
+			"lessons": [
+				"e9-uk-schools",
+				"e9-us-schools"
+			],
+			"status": "implemented",
+			"evidence": "School stages, institutions and qualifications in England and the USA are placed on timelines and compared with Bavaria."
+		},
+		{
+			"id": "E9-38",
+			"lb": "5",
+			"competence": "Anforderungen der heutigen Berufswelt, v. a. Praktikum, Ferienjob, Auslandsaufenthalt",
+			"lessons": [
+				"e9-world-of-work",
+				"e9-video-application",
+				"e9-application",
+				"e9-job-interview"
+			],
+			"status": "implemented",
+			"evidence": "Placements, holiday jobs and stays abroad, soft skills, a video application, a CV, a covering letter and an interview are practised."
+		},
+		{
+			"id": "E9-39",
+			"lb": "5",
+			"competence": "Konsum- und Medienverhalten von Jugendlichen, auch im Hinblick auf Nachhaltigkeit",
+			"lessons": [
+				"e9-consumer-choices",
+				"e9-survey-talk",
+				"e9-media-risks"
+			],
+			"status": "implemented",
+			"evidence": "A no-new-clothes blog, a class media survey and a media-risk check deal with teenage consumption, media use and sustainability."
+		},
+		{
+			"id": "E9-40",
+			"lb": "5",
+			"competence": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e9-report-comment"
+			],
+			"status": "supported",
+			"evidence": "A fictional local news story trains report and comment; the transfer task asks pupils to choose and research a current issue themselves."
+		},
+		{
+			"id": "E9-41",
+			"lb": "5",
+			"competence": "Sprachreflexion: verschiedene Möglichkeiten der Satzverknüpfung, auch im Unterschied zum Deutschen; Englisch als Verkehrssprache; Bewusstsein für adäquaten Sprachgebrauch (fachsprachlicher Wortschatz, feste Wendungen, Strukturen) in ausgewählten Kontexten; Rolle einer Minderheitensprache in einem englischsprachigen Land",
+			"lessons": [
+				"e9-sentence-linking",
+				"e9-lingua-franca",
+				"e9-new-zealand"
+			],
+			"status": "implemented",
+			"evidence": "Sentence linking in English and German, English as a lingua franca with adequate technical and fixed expressions, and te reo Māori as a minority language are covered."
+		},
+		{
+			"id": "E9-42",
+			"lb": "5",
+			"competence": "Literatur: kurze literarische Texte, z. B. short story, short play, Gedicht, Song",
+			"lessons": [
+				"e9-short-story",
+				"e9-short-play",
+				"e9-poem-song"
+			],
+			"status": "implemented",
+			"evidence": "An original short story, short play and poem, and a task on a song of the pupil’s choice, cover the short literary forms."
+		}
+	]
+}

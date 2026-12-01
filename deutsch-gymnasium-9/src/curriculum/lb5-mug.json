@@ -329,12 +329,12 @@
 		"tasks": {
 			"1": {
 				"prompt": "Schreibe ein Gedicht mit drei Strophen zum Höreindruck. Nutze einen Kehrreim für die wiederkehrenden Töne, gestalte den lauteren Mittelteil anders als den Rahmen und ende mit einer einzelnen kurzen Zeile.",
-				"model": "Vier Töne am Fenster,\nsie fallen und fallen.\nTropf, tropf, tropf, tropf.\n\nDann rauscht es und drängt es,\ndie Straße wird Fluss,\nund alles wird lauter, bis es aufhören muss.\n\nVier Töne am Fenster,\nsie fallen und fallen.\nTropf.\n\nEin Ton.",
+				"model": "Vier Töne am Fenster,\nsie fallen und fallen.\nTropf, tropf, tropf, tropf.\n\nDann rauscht es und drängt es,\ndie Straße wird Fluss.\nTropf, tropf, tropf, tropf!\n\nVier Töne am Fenster,\nsie fallen ganz leise.\nTropf, tropf, tropf, tropf.\nEin Ton.",
 				"criteria": ["Kehrreim verwendet", "Mittelteil hebt sich ab", "Kurze Schlusszeile"]
 			},
 			"2": {
 				"prompt": "Wähle ein Gedicht, eine Filmszene oder ein Musikstück, das du kennst. Schreibe dazu einen kurzen eigenen Text und erkläre in zwei Sätzen, was du übernommen hast und was dein eigener Beitrag ist.",
-				"model": "Vorlage: Heines „Die schlesischen Weber“. Eigener Text: „Wir packen, wir packen, die Nacht ist schon alt, / die Kartons sind schwer, und die Halle ist kalt. / Wir packen, wir packen!“ Übernommen habe ich den Kehrreim und den Blick auf harte Arbeit. Mein eigener Beitrag ist die heutige Arbeitswelt in einem Versandlager.",
+				"model": "Meine Vorlage ist Heines Gedicht „Die schlesischen Weber“.\n\nDie Kartons sind schwer, die Halle ist kalt.\nWir packen, wir packen!\n\nSchon graut der Morgen, das Band hält nicht an.\nWir packen, wir packen!\n\nÜbernommen habe ich den Kehrreim und den Blick auf harte Arbeit. Mein eigener Beitrag ist die heutige Arbeitswelt in einem Versandlager.",
 				"criteria": ["Vorlage genannt", "Eigener Text gestaltet", "Übernahme und Eigenes erklärt"]
 			}
 		},

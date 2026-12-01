@@ -589,7 +589,7 @@
 			},
 			"2": {
 				"prompt": "Verdichte den Satz „Die Schulleitung hat entschieden, dass der Schulhof, der im Sommer neu gepflastert wurde, abends abgeschlossen wird.“ zu einer Überschrift im Nominalstil und erkläre, was dabei verloren geht.",
-				"model": "Überschrift: „Entscheidung der Schulleitung: abendliche Schließung des im Sommer neu gepflasterten Schulhofs“. Die Überschrift ist knapp, aber schwerer zu lesen als der ganze Satz. Außerdem geht der Satzzusammenhang verloren: Man muss selbst erschließen, wer was entschieden hat.",
+				"model": "Überschrift: „Entscheidung der Schulleitung: abendliche Schließung des im Sommer neu gepflasterten Schulhofs“. Die Überschrift fasst den Beschluss knapp zusammen. Das Verb „abschließen“ im Ausgangssatz macht deutlich, dass jemand den Hof zusperrt. Das Wort „Schließung“ lässt offen, wie der Hof gesperrt wird.",
 				"criteria": ["Nominalisierung verwendet", "Partizipialattribut verwendet", "Verlust erklärt"]
 			}
 		},
@@ -722,11 +722,11 @@
 		"id": "d9-komma-zusaetze",
 		"stage": "sprache",
 		"title": "Kommas bei Zusätzen und Nachträgen setzen",
-		"skill": "Grenze Appositionen, nachgestellte Erläuterungen und eingeschobene Sätze nach dem amtlichen Regelwerk mit Kommas ab.",
+		"skill": "Grenze lockere Appositionen, nachgestellte Erläuterungen und eingeschobene Sätze nach dem amtlichen Regelwerk mit Kommas ab.",
 		"bindings": ["4.3"],
 		"paragraphs": [
-			"Ein Zusatz tritt zu einem vollständigen Satz hinzu und wird mit Kommas abgegrenzt. Steht er mitten im Satz, setzt du ein Komma davor und eines danach. Dazu gehören Appositionen, also nachgestellte Erläuterungen zu einem Nomen („Herr Kaya, unser Sportlehrer, leitet die AG.“), und eingeschobene Sätze („Eines Tages, es war mitten im Sommer, hagelte es.“).",
-			"Auch nachgestellte Erläuterungen mit „besonders“, „vor allem“, „insbesondere“ oder „und zwar“ werden abgegrenzt: „Wir treffen uns nächste Woche, und zwar am Dienstag.“ Kein Komma steht, wenn ein Wort fest in den Satz eingebunden ist, etwa „Sie kommt leider nicht“, oder wenn eine Berufsbezeichnung mit dem Namen eine Einheit bildet: „Direktorin Engel begrüßt die Gäste.“"
+			"Ein Zusatz tritt zu einem vollständigen Satz hinzu und wird mit Kommas abgegrenzt. Steht er mitten im Satz, setzt du ein Komma davor und eines danach. Dazu gehören lockere Appositionen, die ein Nomen nachträglich erläutern („Herr Kaya, unser Sportlehrer, leitet die AG.“), und eingeschobene Sätze („Eines Tages, es war mitten im Sommer, hagelte es.“).",
+			"Auch nachgestellte Erläuterungen mit „besonders“, „vor allem“, „insbesondere“ oder „und zwar“ werden abgegrenzt: „Wir treffen uns nächste Woche, und zwar am Dienstag.“ Kein Komma steht, wenn ein Wort fest in den Satz eingebunden ist, etwa „Sie kommt leider nicht“, oder wenn eine Berufsbezeichnung mit dem Namen eine Einheit bildet: „Direktorin Engel begrüßt die Gäste.“ Solche festen Verbindungen heißen auch enge Appositionen."
 		],
 		"material": "Entwurf für die Schulhomepage: „Herr Kaya unser Sportlehrer leitet ab Montag die Tischtennis-AG. Die AG trifft sich jede Woche und zwar dienstags in der kleinen Halle. Besonders Anfängerinnen und Anfänger sind willkommen. Die Schläger es gibt zwölf Stück stellt die Schule.“",
 		"materialLabel": "Übungsmaterial",
@@ -735,7 +735,7 @@
 		"lehrplan": "D9 · 4.3",
 		"check": {
 			"wrong": "Gar nicht",
-			"explanation": "Eine Apposition mitten im Satz wird auf beiden Seiten abgegrenzt, damit erkennbar bleibt, wo der Satz weitergeht."
+			"explanation": "Eine lockere Apposition mitten im Satz bekommt ein Komma davor und danach. Bei einer festen Verbindung wie „Direktorin Engel“ setzt du kein Komma."
 		},
 		"cases": [
 			{
@@ -746,7 +746,7 @@
 					"„Herr Kaya unser Sportlehrer, leitet die AG.“"
 				],
 				"answer": "„Herr Kaya, unser Sportlehrer, leitet die AG.“",
-				"feedback": "Die Apposition steht mitten im Satz und braucht deshalb ein Komma davor und eines danach."
+				"feedback": "Die Wortgruppe „unser Sportlehrer“ erläutert hier den Namen. Als eingeschobener Zusatz braucht sie ein Komma davor und eines danach."
 			},
 			{
 				"prompt": "Braucht „Besonders Anfängerinnen und Anfänger sind willkommen.“ ein Komma?",
@@ -762,11 +762,11 @@
 		"tasks": {
 			"1": {
 				"prompt": "Setze im Entwurf alle fehlenden Kommas und begründe jedes mit der Art des Zusatzes.",
-				"model": "„Herr Kaya, unser Sportlehrer, leitet ab Montag die Tischtennis-AG.“ – Apposition, mitten im Satz von zwei Kommas eingeschlossen. „Die AG trifft sich jede Woche, und zwar dienstags in der kleinen Halle.“ – nachgestellte Erläuterung mit „und zwar“. „Die Schläger, es gibt zwölf Stück, stellt die Schule.“ – eingeschobener Satz mit Komma davor und danach. Der Satz mit „Besonders“ bleibt ohne Komma.",
+				"model": "„Herr Kaya, unser Sportlehrer, leitet ab Montag die Tischtennis-AG.“ – lockere Apposition, mitten im Satz von zwei Kommas eingeschlossen. „Die AG trifft sich jede Woche, und zwar dienstags in der kleinen Halle.“ – nachgestellte Erläuterung mit „und zwar“. „Die Schläger, es gibt zwölf Stück, stellt die Schule.“ – eingeschobener Satz mit Komma davor und danach. Der Satz mit „Besonders“ bleibt ohne Komma.",
 				"criteria": ["Drei Stellen korrigiert", "Art des Zusatzes benannt", "Satz ohne Komma erkannt"]
 			},
 			"2": {
-				"prompt": "Schreibe vier eigene Sätze über eine Schulveranstaltung: mit einer Apposition, einer Erläuterung mit „vor allem“, einem eingeschobenen Satz und einer Berufsbezeichnung vor einem Namen ohne Komma.",
+				"prompt": "Schreibe vier eigene Sätze über eine Schulveranstaltung: mit einer lockeren Apposition, einer Erläuterung mit „vor allem“, einem eingeschobenen Satz und einer Berufsbezeichnung vor einem Namen ohne Komma.",
 				"model": "Frau Lenz, unsere Musiklehrerin, leitet das Konzert. Viele Familien kommen, vor allem die Eltern der Fünftklässler. Das Konzert, es dauert etwa eine Stunde, beginnt um 18 Uhr. Schulleiter Brandt begrüßt die Gäste.",
 				"criteria": ["Apposition mit zwei Kommas", "Erläuterung abgegrenzt", "Berufsbezeichnung ohne Komma"]
 			}
@@ -778,7 +778,7 @@
 				{
 					"label": "Apposition",
 					"text": "Erläuterung zum Nomen",
-					"detail": "Die Apposition steht mitten im Satz und braucht deshalb ein Komma davor und danach.",
+					"detail": "Die lockere Apposition ist ein Zusatz. Hier steht sie mitten im Satz und braucht ein Komma davor und danach.",
 					"blocks": [
 						{ "text": "Herr Kaya,", "label": "Bezugswort", "tone": "subject" },
 						{ "text": "unser Sportlehrer,", "label": "Apposition", "tone": "detail" },
@@ -819,7 +819,7 @@
 		"bindings": ["4.3"],
 		"paragraphs": [
 			"Eine Fehleranalyse ordnet deine Fehler nach Typen, etwa Groß- und Kleinschreibung, „das“ oder „dass“, Getrennt- und Zusammenschreibung oder Zeichensetzung. Aus der Häufigkeit ergibt sich dein Fehlerprofil: Es zeigt, worauf du beim Korrekturlesen besonders achten musst. So übst du gezielt, statt alles auf einmal zu wiederholen.",
-			"Für jeden Fehlertyp gibt es eine Strategie. Nominalisierungen erkennst du an Begleitwörtern wie einem Artikel, einer Präposition mit Artikel oder „etwas“: „beim Lesen“, „das Gute“, „etwas Schönes“. Bei „das“ oder „dass“ hilft die Ersatzprobe: Lässt sich das Wort durch „dieses“ oder „welches“ ersetzen, schreibst du „das“. Bei Fremdwörtern und Zweifelsfällen schlägst du im Wörterbuch oder im amtlichen Regelwerk nach."
+			"Für jeden Fehlertyp gibt es eine Strategie. Nominalisierungen erkennst du an Begleitwörtern wie einem Artikel, einer Präposition mit Artikel oder „etwas“: „beim Lesen“, „das Gute“, „etwas Schönes“. Prüfe, welches Wort als Nomen gebraucht wird. In „etwas frisches Brot“ bleibt „frisches“ klein, denn es beschreibt das Nomen „Brot“. Bei „das“ oder „dass“ hilft die Ersatzprobe: Lässt sich das Wort durch „dieses“ oder „welches“ ersetzen, schreibst du „das“. Bei Fremdwörtern und Zweifelsfällen schlägst du im Wörterbuch oder im amtlichen Regelwerk nach."
 		],
 		"material": "Ausschnitt aus Leons korrigierter Erörterung:\nSatz 1: „Ich finde das ein Tag ohne Hausaufgaben gut ist.“\nSatz 2: „Beim lesen am Nachmittag erholt man sich.“\nSatz 3: „Das Argument, das oft genannt wird, überzeugt mich nicht.“\nSatz 4: „Etwas schönes wäre auch mehr Zeit für Sport.“\nSatz 5: „Ich glaube, das die meisten zustimmen.“\nDie Lehrkraft hat die Sätze 1, 2, 4 und 5 markiert.",
 		"materialLabel": "Übungsmaterial",
@@ -828,7 +828,7 @@
 		"lehrplan": "D9 · 4.3",
 		"check": {
 			"wrong": "Mit der Verlängerungsprobe",
-			"explanation": "Die Ersatzprobe zeigt, ob „das“ ein Artikel oder Pronomen ist. Passt „dieses“ oder „welches“ nicht, ist es die Konjunktion „dass“."
+			"explanation": "Artikel und Pronomen schreibst du „das“, etwa wenn „dieses“ oder „welches“ passt. Leitet das Wort einen Inhaltssatz ein, wie in „Ich finde, dass …“, schreibst du „dass“."
 		},
 		"cases": [
 			{
@@ -860,7 +860,7 @@
 			},
 			"2": {
 				"prompt": "Erstelle aus der Korrektur Leons Fehlerprofil und formuliere für die zwei häufigsten Fehlertypen je eine Strategie für das nächste Korrekturlesen.",
-				"model": "Fehlerprofil: „das“ oder „dass“ zweimal, Nominalisierung zweimal, Komma einmal. Strategie für „das“ oder „dass“: Ich setze bei jedem „das“ die Ersatzprobe mit „dieses“ oder „welches“ an; passt sie nicht, schreibe ich „dass“ mit Komma davor. Strategie für Nominalisierungen: Ich suche nach Begleitwörtern wie „beim“, „das“ oder „etwas“ und schreibe das folgende Wort groß.",
+				"model": "Fehlerprofil: „das“ oder „dass“ zweimal, Nominalisierung zweimal, Komma einmal. Bei „das“ probiere ich „dieses“ oder „welches“ aus. Wenn das Wort einen Inhaltssatz einleitet, schreibe ich „dass“ und trenne den Nebensatz mit einem Komma ab. Bei Begleitwörtern wie „beim“, „das“ oder „etwas“ prüfe ich, welches Wort als Nomen gebraucht wird. Dieses Wort schreibe ich groß.",
 				"criteria": ["Profil mit Häufigkeiten", "Zwei Strategien", "Strategien passen zum Fehlertyp"]
 			}
 		},
@@ -871,7 +871,7 @@
 				{
 					"label": "das oder dass",
 					"text": "Ersatzprobe",
-					"detail": "Passt „welches“, schreibst du „das“; sonst steht die Konjunktion „dass“.",
+					"detail": "Im Beispiel leitet „dass“ einen Inhaltssatz ein. Die Ersatzprobe mit „welches“ passt hier nicht.",
 					"blocks": [
 						{ "text": "Ich finde, dass …", "label": "Konjunktion", "tone": "subject" },
 						{ "text": "„welches“ passt nicht", "label": "Probe", "tone": "predicate" }
@@ -880,7 +880,7 @@
 				{
 					"label": "Nominalisierung",
 					"text": "Begleitwort",
-					"detail": "„beim“ und „etwas“ zeigen, dass das folgende Wort als Nomen gebraucht wird.",
+					"detail": "„Beim“ und „etwas“ geben dir einen Hinweis. Prüfe, ob das Wort wie „Lesen“ oder „Schönes“ die Rolle eines Nomens übernimmt.",
 					"blocks": [
 						{ "text": "beim Lesen, etwas Schönes", "label": "großgeschrieben", "tone": "subject" },
 						{ "text": "Begleitwort davor", "label": "Probe", "tone": "predicate" }

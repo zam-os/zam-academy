@@ -313,7 +313,7 @@
 			},
 			"2": {
 				"prompt": "Formuliere eine Grundfrage, die der Text aufwirft, und vergleiche das Verhalten des Mannes mit einer Situation aus deinem eigenen Erfahrungsbereich.",
-				"model": "Grundfrage: Wie viel Macht geben wir Autoritäten über unser Leben? Der Mann wartet auf eine Erlaubnis, obwohl das Tor offen steht. Ähnlich zögert man manchmal, sich für eine Aufgabe zu melden, weil man glaubt, erst gefragt werden zu müssen. Anders als der Mann kann man aber nachfragen, ob eine Regel wirklich gilt.",
+				"model": "Grundfrage: Wie viel Macht geben wir Autoritäten über unser Leben? Der Mann wartet auf eine Erlaubnis, obwohl das Tor offen steht. Ähnlich zögert man manchmal, sich für eine Aufgabe zu melden, weil man glaubt, erst gefragt werden zu müssen. In der Schule würde ich eine Lehrkraft fragen, ob es überhaupt eine solche Regel gibt.",
 				"criteria": ["Grundfrage formuliert", "Bezug zum Text", "Vergleich mit eigener Erfahrung"]
 			}
 		},
@@ -362,13 +362,13 @@
 		"skill": "Bestimme die Stellung des Erzählers zur erzählten Welt und erkenne Fiktionalitätssignale.",
 		"bindings": ["2.2"],
 		"paragraphs": [
-			"Der Erzähler ist eine Instanz im Text, nicht die Autorin oder der Autor. Seine Stellung zur erzählten Welt kann verschieden sein: Ein Ich-Erzähler ist selbst Figur und hat das Geschehen miterlebt; ein Er- oder Sie-Erzähler steht außerhalb der Handlung. Außerdem kann ein Erzähler nur von außen berichten oder in Figuren hineinsehen und ihre Gedanken kennen.",
-			"Fiktionalitätssignale zeigen, dass ein Text erfunden ist: eine Gattungsangabe wie „Roman“ oder „Erzählungen“, ein Erzähler, der die Gedanken anderer Figuren kennt, eine Formel wie „Es war einmal“ oder unwahrscheinliche Ereignisse. Auch ein Text in der Ich-Form ist deshalb nicht automatisch ein Bericht über das Leben der Autorin."
+			"Ein literarischer Text hat eine erzählende Stimme. Prüfe, ob sie als Figur zur erzählten Welt gehört oder außerhalb der Geschichte steht. In A handelt die erzählende Figur selbst und spricht von sich als „ich“. In B erzählt eine Stimme außerhalb der Geschichte von Lena und ihrem Vater. Prüfe außerdem, wessen Gedanken und Gefühle im Text wiedergegeben werden.",
+			"Fiktionalitätssignale sind Hinweise darauf, dass du einen Text als erfundene Geschichte lesen kannst. Achte auf Gattungsangaben wie „Roman“ oder „Erzählungen“, auf den Einblick in die Gedanken mehrerer Figuren und auf Formeln wie „Es war einmal“. Auch die Ich-Form passt zu einer erfundenen Geschichte."
 		],
 		"material": "Zwei Erzählanfänge aus einem Band mit dem Untertitel „Erzählungen“:\nA · „Ich hatte den Zettel in meiner Jackentasche gefunden, drei Tage vor dem Umzug. Bis heute weiß ich nicht, wer ihn hineingesteckt hat.“\nB · „Lena lächelte, als ihr Vater fragte, ob sie sich auf die neue Schule freue. Sie dachte an den Zettel in ihrer Jacke. Ihr Vater ahnte nichts, er dachte nur an die Kisten im Flur.“",
 		"materialLabel": "Übungsmaterial",
 		"sourceIds": ["lehrplan"],
-		"takeaway": "Der Erzähler ist eine erfundene Instanz. Bestimme, ob er Figur ist oder außerhalb steht und wessen Inneres er kennt, und achte auf Fiktionalitätssignale.",
+		"takeaway": "Prüfe, ob die erzählende Stimme als Figur in der Geschichte vorkommt. Untersuche dann, wessen Inneres der Text zeigt und welche Hinweise auf eine erfundene Geschichte du findest.",
 		"lehrplan": "D9 · 2.2",
 		"check": {
 			"wrong": "Der Text ist im Präteritum erzählt",
@@ -383,28 +383,28 @@
 					"Er ist die Autorin, die von ihrem eigenen Umzug berichtet."
 				],
 				"answer": "Er ist selbst Figur und erzählt rückblickend als Ich.",
-				"feedback": "„Bis heute weiß ich nicht …“ zeigt einen Ich-Erzähler, der rückblickend erzählt und nur sein eigenes Inneres kennt."
+				"feedback": "Das erzählende Ich hat den Zettel selbst gefunden. „Bis heute weiß ich nicht …“ zeigt, dass es rückblickend erzählt und seine eigene Sicht wiedergibt."
 			},
 			{
-				"prompt": "Welches Signal zeigt, dass beide Anfänge fiktional sind?",
+				"prompt": "Welches Signal spricht dafür, beide Anfänge als fiktional zu lesen?",
 				"options": [
 					"Die Gattungsangabe „Erzählungen“ im Untertitel",
 					"Die Ich-Form in Anfang A",
 					"Die Erwähnung eines Umzugs"
 				],
 				"answer": "Die Gattungsangabe „Erzählungen“ im Untertitel",
-				"feedback": "Die Gattungsangabe kennzeichnet die Texte als erfunden. Ich-Form und Umzug kommen auch in Sachtexten vor."
+				"feedback": "Der Untertitel „Erzählungen“ legt eine fiktionale Lesart nahe. Die Ich-Form und der Umzug sind auch in einem Tagebuch möglich."
 			}
 		],
 		"tasks": {
 			"1": {
 				"prompt": "Bestimme für Anfang A und B, ob der Erzähler Figur ist oder außerhalb steht und wessen Inneres er kennt. Belege mit je einer Stelle.",
-				"model": "A: Der Erzähler ist selbst Figur („Ich hatte den Zettel … gefunden“) und kennt nur sein eigenes Inneres; er weiß nicht, wer den Zettel hineingesteckt hat. B: Der Erzähler steht außerhalb der Handlung und kennt das Innere von zwei Figuren („Sie dachte an den Zettel“, „er dachte nur an die Kisten“).",
+				"model": "In A handelt der Erzähler selbst („Ich hatte den Zettel … gefunden“). Der Ausschnitt zeigt nur seine Sicht. Er weiß nicht, wer den Zettel hineingesteckt hat. B: Der Erzähler steht außerhalb der Handlung und kennt das Innere von zwei Figuren („Sie dachte an den Zettel“, „er dachte nur an die Kisten“).",
 				"criteria": ["Stellung in A und B", "Innensicht bestimmt", "Je ein Beleg"]
 			},
 			"2": {
 				"prompt": "Jemand behauptet: „Anfang A ist ein Tagebucheintrag der Autorin.“ Prüfe die Behauptung mit dem Fiktionalitätssignal im Material und erkläre den Unterschied zwischen Autorin und Erzähler.",
-				"model": "Die Behauptung ist nicht belegt. Der Band trägt den Untertitel „Erzählungen“; diese Gattungsangabe kennzeichnet die Texte als erfunden. Auch die Ich-Form beweist nichts: Die Autorin erfindet einen Ich-Erzähler, der als Figur im Text spricht. Selbst wenn sie eigene Erfahrungen verarbeitet, bleibt der Erzähler eine gestaltete Instanz.",
+				"model": "Der Untertitel „Erzählungen“ spricht dafür, A als fiktionalen Text zu lesen. Die Autorin gestaltet eine Figur, die als „ich“ erzählt. Aus der Ich-Form allein lässt sich kein Tagebucheintrag der Autorin ableiten.",
 				"criteria": ["Gattungsangabe als Signal", "Autorin und Erzähler getrennt", "Behauptung begründet geprüft"]
 			}
 		},
@@ -415,10 +415,10 @@
 				{
 					"label": "Ich-Erzähler",
 					"text": "Figur in der Handlung",
-					"detail": "In A erzählt eine Figur rückblickend; sie kennt nur ihr eigenes Inneres.",
+					"detail": "In A erzählt eine Figur rückblickend aus ihrer eigenen Sicht.",
 					"blocks": [
 						{ "text": "„Ich hatte den Zettel gefunden“", "label": "Stellung: Figur", "tone": "subject" },
-						{ "text": "kennt nur sich selbst", "label": "Wissen", "tone": "predicate" }
+						{ "text": "eigene Innensicht", "label": "Wissen", "tone": "predicate" }
 					]
 				},
 				{
@@ -433,10 +433,10 @@
 				{
 					"label": "Signal",
 					"text": "Gattungsangabe",
-					"detail": "Der Untertitel „Erzählungen“ kennzeichnet beide Texte als erfunden, auch den in der Ich-Form.",
+					"detail": "Der Untertitel „Erzählungen“ gibt bei beiden Anfängen einen Hinweis auf Fiktion.",
 					"blocks": [
 						{ "text": "Untertitel „Erzählungen“", "label": "Fiktionalitätssignal", "tone": "subject" },
-						{ "text": "Erzähler ist nicht die Autorin", "label": "Folge", "tone": "detail" }
+						{ "text": "eine mögliche Lesart", "label": "Fiktion", "tone": "detail" }
 					]
 				}
 			],
@@ -673,7 +673,7 @@
 			},
 			"2": {
 				"prompt": "Beschreibe zwei verschiedene Sprechweisen für Ronjas letzten Satz „Dann tu es auch nicht.“ und erkläre, wie jede die Beziehung der beiden verändert.",
-				"model": "Schneidend und laut gesprochen wird der Satz zum Ultimatum: Ronja bricht mit Malik, die Freundschaft steht auf dem Spiel. Leise und traurig gesprochen klingt er wie eine Bitte: Ronja gibt Malik eine letzte Chance, und eine Versöhnung bleibt möglich. Die Regieanweisung „dreht sich um“ passt zu beiden Fassungen und verlangt eine Pause vor dem Satz.",
+				"model": "Schneidend und laut gesprochen wird der Satz zum Ultimatum: Ronja bricht mit Malik, die Freundschaft steht auf dem Spiel. Leise und traurig gesprochen klingt er wie eine Bitte: Ronja gibt Malik eine letzte Chance, und eine Versöhnung bleibt möglich. Die Regieanweisung „dreht sich um“ passt zu beiden Fassungen. Eine kurze Pause vor dem Satz kann beide Wirkungen verstärken.",
 				"criteria": ["Zwei Sprechweisen", "Wirkung auf die Beziehung", "Bezug zur Regieanweisung"]
 			}
 		},

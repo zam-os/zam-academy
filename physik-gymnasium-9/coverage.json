@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "checked": "2026-11-30",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/physik",
+  "curriculum_sha256": "a7abdea1d9f13cbe8139212da0ea99f4e4912727e760641eb4a6e65b206ef2e4",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "physik",
+  "tracks": {
+    "alle": "All Gymnasium tracks (Ph9 1–3).",
+    "NTG": "Additional profile area (Ph9 4)."
+  },
+  "core_lessons": 30,
+  "learning_areas": [
+    {
+      "lb": "1.1",
+      "title": "Mechanische Energie",
+      "hours": 15
+    },
+    {
+      "lb": "1.2",
+      "title": "Elektrische Energie",
+      "hours": 11
+    },
+    {
+      "lb": "2",
+      "title": "Atome",
+      "hours": 8
+    },
+    {
+      "lb": "3.1",
+      "title": "Das Teilchenmodell",
+      "hours": 10
+    },
+    {
+      "lb": "3.2",
+      "title": "Thermischer Energietransport und Einflüsse auf unser Klima",
+      "hours": 12
+    },
+    {
+      "lb": "4.1",
+      "title": "Klima",
+      "hours": 10,
+      "track": "NTG"
+    },
+    {
+      "lb": "4.2",
+      "title": "Vertiefung prozessbezogener Kompetenzen anhand ausgewählter weiterer Inhalte",
+      "hours": 18,
+      "track": "NTG"
+    }
+  ],
+  "optional_lessons": [
+    "daemmung"
+  ],
+  "scope_note": "Section 4.1 is mandatory for the NTG and has three lessons. Section 4.2 names a list of suggested topics from which schools choose; this package offers one optional project on building insulation with the thermal-electrical analogy. The other suggested topics (energy in the human body, energy supply and energy mix, renewable sources, vehicle technology, pressure in liquids and gases, spectra of thermal radiators) are not covered. Energy mix and other current statistics are left to research in official sources.",
+  "rows": [
+    {
+      "lb": "1.1",
+      "track": "alle",
+      "competence": "beschreiben qualitativ Vorgänge in Technik und Natur mithilfe der Umwandlung von Energieformen, insbesondere der kinetischen Energie, der Höhenenergie und der Spannenergie. Dazu entnehmen sie Informationen aus unterschiedlichen Quellen (z. B. Texten, Bilderfolgen, Videoclips) und verwenden fachsprachlich korrekte Formulierungen sowie verschiedene Darstellungsformen.",
+      "lessons": [
+        "energieformen"
+      ],
+      "status": "implemented",
+      "evidence": "The half-pipe model shows how height, kinetic and inner energy shares change along the track; a workshop sorts conversions, and the Level 2 task turns a video commentary into technical language."
+    },
+    {
+      "lb": "1.1",
+      "track": "alle",
+      "competence": "nutzen das Prinzip der Energieerhaltung, um bei Energieumwandlungen mechanische Energieformen quantitativ zu bilanzieren und Größen zu berechnen.",
+      "lessons": [
+        "hoehe-bewegung",
+        "energiebilanz"
+      ],
+      "status": "implemented",
+      "evidence": "Two lessons compute height and kinetic energy and set up frictionless energy balances (falling stone, roller coaster) with generated tasks on both levels."
+    },
+    {
+      "lb": "1.1",
+      "track": "alle",
+      "competence": "beziehen die Prozessgröße Arbeit bei der Anwendung des Prinzips der Energieerhaltung ein. Sie beschreiben mit den Größen Energie und Arbeit mechanische Vorgänge in alltagsrelevanten Kontexten und führen mit ihnen einfache Berechnungen durch.",
+      "lessons": [
+        "arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "The ramp model compares lifting and pushing with equal work; the lesson defines work as transferred energy, W = F · s, and shows that lifting work does not depend on the path."
+    },
+    {
+      "lb": "1.1",
+      "track": "alle",
+      "competence": "unterscheiden deutlich zwischen den Größen Kraft, Energie, Arbeit und Leistung, indem sie Zusammenhänge zwischen diesen Größen und ihren Einheiten herstellen sowie fachsprachlich korrekte Formulierungen verwenden, die sie von alltagssprachlichen bewusst trennen.",
+      "lessons": [
+        "kraft-energie-leistung"
+      ],
+      "status": "implemented",
+      "evidence": "Units N, J and W are related (1 J = 1 N · m, 1 W = 1 J/s); a workshop separates the four quantities and the Level 2 task corrects everyday sentences."
+    },
+    {
+      "lb": "1.1",
+      "track": "alle",
+      "competence": "planen unter Anleitung ein Experiment zur Bestimmung der Leistung des menschlichen Körpers oder technischer Geräte. Sie führen es selbständig durch und halten ihre Ergebnisse eigenständig in einem strukturierten Versuchsprotokoll fest. Dabei berücksichtigen sie relevante Sicherheitsbestimmungen.",
+      "lessons": [
+        "leistung-messen"
+      ],
+      "status": "supported",
+      "evidence": "The stair model plans the measurement and shows the effect of a timing uncertainty of 0,2 s; a notebook slot records the protocol. Learners carry out the experiment with school equipment."
+    },
+    {
+      "lb": "1.2",
+      "track": "alle",
+      "competence": "beschreiben elektrische Ladungen als Vielfache der Elementarladung und nutzen mechanische Analogien, um den Zusammenhang zwischen Stromstärke und Ladung zu präzisieren.",
+      "lessons": [
+        "ladung"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson treats charge as a multiple of the elementary charge, Q = I · t and mAh, with a water and traffic analogy and its limits; the model counts charge and electrons."
+    },
+    {
+      "lb": "1.2",
+      "track": "alle",
+      "competence": "veranschaulichen ausgehend von ihren Kenntnissen zur potentiellen Energie in der Mechanik und einem Modell des elektrischen Stromkreises die elektrische Potentialdifferenz und schließen mithilfe des Energiekonzepts auf die an einem elektrischen Bauteil umgesetzte Energie. Sie nutzen das Modell auch zur Ausschärfung der Analyse von Stromstärken und Spannungen in elektrischen Schaltungen mit maximal drei Widerständen.",
+      "lessons": [
+        "potential",
+        "drei-widerstaende"
+      ],
+      "status": "implemented",
+      "evidence": "A potential model (ski lift and descent) links voltage to energy per coulomb, E = Q · U; a second lesson analyses series, parallel and mixed circuits with three resistors via node potentials."
+    },
+    {
+      "lb": "1.2",
+      "track": "alle",
+      "competence": "erstellen selbständig die Leistungsbilanz zu einer vorgegebenen Schaltung mit mehreren Widerständen. Dazu identifizieren sie benötigte Größen und setzen Stromstärke- und Spannungsmessgeräte sachgerecht zur selbständigen Messung dieser Größen ein.",
+      "lessons": [
+        "leistungsbilanz"
+      ],
+      "status": "supported",
+      "evidence": "The model and exercises build power balances for series and parallel circuits, and the lesson explains meter placement and measurement steps. The measurement itself is a class experiment with a notebook slot."
+    },
+    {
+      "lb": "1.2",
+      "track": "alle",
+      "competence": "vergleichen an einem elektrischen Gerät aus ihrem Erfahrungsbereich die aufgenommene elektrische Leistung mit der genutzten und schließen damit auf den Wirkungsgrad der Energieumwandlungen. Sie formulieren mit Hilfestellung eine adressatengerechte Bewertung der Umweltverträglichkeit des Geräts und reflektieren, dass sich Bewertungen aufgrund der Auswahl und Gewichtung von Aspekten unterscheiden können.",
+      "lessons": [
+        "wirkungsgrad"
+      ],
+      "status": "supported",
+      "evidence": "The energy-flow model and tasks compute efficiency and energy in kWh; a guided writing task frames an addressee-oriented evaluation with criteria and weighting. Choosing and measuring a real device happens at home or in class."
+    },
+    {
+      "lb": "2",
+      "track": "alle",
+      "competence": "verwenden das Photonenmodell, um experimentelle Beobachtungen, z. B. zur Fluoreszenzanregung durch unterschiedliche Lichtquellen, plausibel zu machen. Sie beurteilen die von Photonen unterschiedlicher Spektralbereiche ausgehenden Risiken.",
+      "lessons": [
+        "photonen"
+      ],
+      "status": "implemented",
+      "evidence": "The fluorescence model shows that photon energy, not brightness, decides excitation; the lesson and a transfer task assess UV and infrared risks with the linked BfS pages."
+    },
+    {
+      "lb": "2",
+      "track": "alle",
+      "competence": "erklären Emissions- und Absorptionsspektren auf der Grundlage des Energiestufenmodells des Atoms sowie des Photonenmodells des Lichts und führen einfache Berechnungen mit Energiewerten durch.",
+      "lessons": [
+        "spektren",
+        "energiestufen"
+      ],
+      "status": "implemented",
+      "evidence": "One lesson compares continuous, emission and absorption spectra; the second explains them with discrete energy levels and computes photon energies from level differences."
+    },
+    {
+      "lb": "2",
+      "track": "alle",
+      "competence": "interpretieren ein Diagramm zum Absorptionsverhalten der Erdatmosphäre als Überlagerung von Absorptionsdiagrammen verschiedener Gase.",
+      "lessons": [
+        "atmosphaere"
+      ],
+      "status": "implemented",
+      "evidence": "A schematic absorption chart overlays water vapour, carbon dioxide and ozone, marks the solar and terrestrial ranges and the window between 8 µm and 13 µm."
+    },
+    {
+      "lb": "3.1",
+      "track": "alle",
+      "competence": "identifizieren im Rahmen des Teilchenmodells die mittlere kinetische Energie der Teilchen als Maß für die Temperatur und begründen damit die absolute Temperaturskala.",
+      "lessons": [
+        "temperatur"
+      ],
+      "status": "implemented",
+      "evidence": "The particle model links absolute temperature to mean kinetic energy, introduces 0 K = −273,15 °C and practises conversions and the doubling of kinetic energy."
+    },
+    {
+      "lb": "3.1",
+      "track": "alle",
+      "competence": "übertragen unter Verwendung dynamischer Visualisierungen ihre Kenntnisse über mechanische Energieformen auf das Teilchenmodell und deuten damit die innere Energie.",
+      "lessons": [
+        "innere-energie"
+      ],
+      "status": "implemented",
+      "evidence": "An interactive particle model with arrows and energy bars that change with the sliders shows inner energy as the sum of kinetic and potential particle energy and separates it from temperature."
+    },
+    {
+      "lb": "3.1",
+      "track": "alle",
+      "competence": "interpretieren die Änderung des Aggregatzustandes, insbesondere von Wasser, als Aufnahme bzw. Abgabe von potentieller Energie. Hierbei unterscheiden sie bewusst zwischen Modell- und Realitätsebene.",
+      "lessons": [
+        "aggregatzustand"
+      ],
+      "status": "implemented",
+      "evidence": "The heating curve of ice shows the melting and boiling plateaus; the lesson interprets them as potential energy of the particles and separates model and reality."
+    },
+    {
+      "lb": "3.1",
+      "track": "alle",
+      "competence": "veranschaulichen den Druck im Rahmen des Teilchenmodells und nutzen ihn neben Temperatur und Volumen, um den Zustand eines Gases zu beschreiben.",
+      "lessons": [
+        "gasdruck"
+      ],
+      "status": "implemented",
+      "evidence": "The gas model shows pressure from particle impacts and how particle number, volume and temperature describe the state; tasks use p = F / A."
+    },
+    {
+      "lb": "3.1",
+      "track": "alle",
+      "competence": "erklären in Kontexten aus Technik und Natur Druckänderungen eines Gases mithilfe halbquantitativer Aussagen über die Abhängigkeit des Drucks von Temperatur und Volumen. Sie identifizieren Bereiche höheren und niedrigeren Drucks und erkennen Druckunterschiede als Ursache für Teilchenströme.",
+      "lessons": [
+        "druckaenderung"
+      ],
+      "status": "implemented",
+      "evidence": "Semi-quantitative factor rules (half volume, double pressure; pressure proportional to absolute temperature) and a valve model show pressure differences driving particle flows."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "formulieren Hypothesen zur Abhängigkeit der Temperaturerhöhung einer Flüssigkeit oder eines festen Körpers von verschiedenen Größen und planen weitgehend selbständig ein Experiment zu deren Überprüfung. Sie führen den Versuch selbständig durch und halten ihre Ergebnisse in einem strukturierten Versuchsprotokoll fest.",
+      "lessons": [
+        "waermekapazitaet"
+      ],
+      "status": "supported",
+      "evidence": "The lesson and model use ΔE = c · m · ΔT and plan the hypothesis-driven experiment; a notebook slot holds the protocol. Learners plan and perform the experiment themselves in class."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "beziehen die Prozessgröße Wärme bei der Anwendung des Prinzips der Energieerhaltung ein und grenzen diese von der Größe Arbeit anhand von Beispielen ab. Sie verwenden den Begriff Wärme in fachsprachlich korrekten Formulierungen, die sie von alltagssprachlichen bewusst trennen.",
+      "lessons": [
+        "waerme-arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "The energy-balance model separates work and heat, ΔU = W + Q, and the workshop and tasks distinguish technical from everyday wording."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "beschreiben anhand ausgewählter Beispiele Ursachen und Prozesse des thermischen Energietransports: Wärmeleitung, Konvektion und Wärmestrahlung. Sie nutzen diese Kenntnisse, um in physikalisch schlüssigen Argumentationen die Vorgänge zu erklären, die zur Erwärmung der Erdatmosphäre führen.",
+      "lessons": [
+        "waermetransport"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson explains conduction, convection and radiation and argues how the atmosphere is heated from the ground; the vacuum-flask model blocks each path."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "führen ein vorgegebenes Experiment zum Treibhauseffekt selbständig durch, dokumentieren ihre Beobachtungen bei der Variation von Parametern und ziehen aus diesen Beobachtungen Schlussfolgerungen über das physikalische System Erdatmosphäre.",
+      "lessons": [
+        "treibhausversuch"
+      ],
+      "status": "supported",
+      "evidence": "Simulated example data, a fair-test workshop and the limits of the jar model prepare the given greenhouse experiment; learners perform it and record their own data in the notebook."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "stellen graphisch Energieflüsse in der Erdatmosphäre dar und erkennen daran den Einfluss von Treibhausgasen auf die Temperatur der Erdoberfläche im Strahlungsgleichgewicht. Dazu nutzen sie auch geeignete Simulationssoftware.",
+      "lessons": [
+        "strahlungsgleichgewicht"
+      ],
+      "status": "implemented",
+      "evidence": "A one-layer radiation model draws the energy flows, shows the equilibrium surface temperature for different absorption and links the PhET simulation."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "entnehmen einer fachwissenschaftlichen Quelle Informationen zu Ursprung und Konsequenzen anthropogener Einflüsse auf das Klima der Erde und analysieren die physikalisch schlüssige Argumentationsweise in dieser Quelle.",
+      "lessons": [
+        "klimaquelle"
+      ],
+      "status": "supported",
+      "evidence": "The argument-chain model and the workshop structure observation, cause, mechanism and consequence; the task asks learners to analyse a linked official source (IPCC coordination office, UBA, DWD) themselves."
+    },
+    {
+      "lb": "3.2",
+      "track": "alle",
+      "competence": "stellen Maßnahmen zur Einhaltung aktueller Klimaschutzziele auf persönlicher und gesellschaftlicher Ebene zusammen und diskutieren ihre Relevanz.",
+      "lessons": [
+        "klimaschutz"
+      ],
+      "status": "supported",
+      "evidence": "Energy-saving calculations in kWh support the discussion; current targets are researched in the Federal Climate Protection Act and UBA pages, not stated from memory. The discussion takes place in class."
+    },
+    {
+      "lb": "4.1",
+      "track": "NTG",
+      "competence": "entnehmen mehreren vorgegebenen Quellen unterschiedlicher Niveaus Informationen zu weiteren relevanten physikalischen Aspekten des Klimasystems und identifizieren dabei die Beiträge der Physik zum Erkenntnisfortschritt in diesem Themenbereich. Sie fassen diese Informationen zusammen und bereiten sie für eine Präsentation adressatenbezogen auf, an geeigneten Stellen (z. B. Energieaufnahme durch die Ozeane) verbunden mit Abschätzungen aufgrund einfacher Modellrechnungen.",
+      "lessons": [
+        "ozeane",
+        "rueckkopplungen"
+      ],
+      "status": "supported",
+      "evidence": "Two NTG lessons provide model estimates for ocean energy uptake, thermal expansion and the ice-albedo feedback, and introduce tipping elements; learners gather information from the given sources and present it in class."
+    },
+    {
+      "lb": "4.1",
+      "track": "NTG",
+      "competence": "recherchieren im Internet alternative Erklärungsansätze für die beobachtbare Erderwärmung. Sie setzen sich mit deren Argumenten auf der Basis physikalischer Erkenntnisse auseinander und erörtern die Interessenlagen der Autoren. Sie bewerten Quellen im Internet im Hinblick auf Stimmigkeit und Korrektheit der Argumentation. Sie sind sich der Bedeutung der naturwissenschaftlichen Arbeitsweise für die Objektivierung der Klimadebatte bewusst.",
+      "lessons": [
+        "klimadebatte"
+      ],
+      "status": "supported",
+      "evidence": "The fingerprint model tests three hypotheses against observations, and a workshop assesses source reliability; the internet research and the discussion of the authors' interests are done by the learners."
+    },
+    {
+      "lb": "4.2",
+      "track": "NTG",
+      "competence": "dokumentieren selbständig experimentelle Untersuchungen sowie durch andere fachtypische Arbeitsweisen (z. B. Auswertung vorgegebener oder recherchierter Quellen) gewonnene Ergebnisse, ggf. unter Verwendung angemessener Formen der Mathematisierung. Hierbei legen sie die Struktur der Dokumentation nach fachlichen Gesichtspunkten selbständig fest und setzen vorgegebene Darstellungsformen sach- und adressatengerecht ein.",
+      "lessons": [
+        "daemmung"
+      ],
+      "status": "supported",
+      "evidence": "The optional insulation project uses the thermal-electrical analogy with a model and calculations; learners document their own measurements or source work in the notebook."
+    },
+    {
+      "lb": "4.2",
+      "track": "NTG",
+      "competence": "präsentieren Arbeitsergebnisse sach- und adressatengerecht in mündlichen Beiträgen, Referaten oder anhand von Dokumentationen und tauschen sich in geführten Diskussionen über Arbeitsergebnisse konstruktiv aus. Hierbei verwenden sie fachsprachlich korrekte Formulierungen.",
+      "lessons": [
+        "daemmung"
+      ],
+      "status": "supported",
+      "evidence": "The insulation project ends in a recommendation that learners present and discuss in class; the app provides a model answer and criteria for self-assessment."
+    },
+    {
+      "lb": "4.2",
+      "track": "NTG",
+      "competence": "nehmen bei mündlichem und schriftlichem Meinungsaustausch einen begründeten Standpunkt ein. Sie wägen Nutzen und Risiken technischer Anwendungen für Mensch und Umwelt nach selbständig ausgewählten Kriterien ab. Hierbei beziehen sie bereits erworbene Fachkenntnisse sowie selbständig gewonnene Arbeitsergebnisse mit ein.",
+      "lessons": [
+        "daemmung"
+      ],
+      "status": "supported",
+      "evidence": "The Level 2 task weighs the benefit of thicker insulation against a poorly insulated window and asks for a reasoned position including costs and materials; the exchange of views happens in class."
+    }
+  ]
+}
