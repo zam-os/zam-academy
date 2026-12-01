@@ -359,7 +359,7 @@ export function sdgHandlungsfelder(active = 0): ExplorerFigureOutput {
     "Globale Handlungsfelder und die 17 UN-Nachhaltigkeitsziele (SDGs)",
     [
       {
-        head: "Soziale Ziele (SDG 1, 2, 4)",
+        head: "Soziale Ziele (SDG 1–4)",
         body: "Armut & Hunger beenden\nHochwertige Bildung weltweit\nGesundheit für alle fördern",
         colour: P.teal,
         detail:
