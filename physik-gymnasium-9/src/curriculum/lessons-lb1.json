@@ -1,0 +1,805 @@
+[
+  {
+    "id": "energieformen",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Energieformen und Energieumwandlungen",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Woher hat ein Trampolinspringer den Schwung für den nächsten Sprung?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Energie ist eine Größe, die in vielen Formen vorkommt: als Höhenenergie eines angehobenen Körpers, als kinetische Energie eines bewegten Körpers, als Spannenergie einer gespannten Feder oder eines Bogens, als innere Energie eines warmen Körpers, als elektrische oder chemische Energie und als Strahlungsenergie des Lichts. Bei allen Vorgängen wird Energie von einer Form in eine andere umgewandelt oder von einem Körper auf einen anderen übertragen.",
+      "Das Prinzip der Energieerhaltung sagt: In einem abgeschlossenen System bleibt die Gesamtenergie gleich. Energie entsteht nicht aus dem Nichts und verschwindet nicht. Sagt jemand „Die Energie ist verbraucht“, meint er fachsprachlich: Die Energie liegt jetzt in einer Form vor, die wir kaum noch nutzen können, meist als innere Energie der Umgebung. Energieflussdiagramme und Bilderfolgen helfen, solche Umwandlungsketten darzustellen.",
+      "Reibung und Luftwiderstand wandeln einen Teil der mechanischen Energie in innere Energie um. Deshalb erreicht eine Schaukel ohne Anschwung bei jeder Schwingung etwas weniger Höhe. Die Gesamtenergie ist dabei trotzdem erhalten; nur die Summe aus Höhenenergie, kinetischer Energie und Spannenergie nimmt ab.",
+      "Beispiel: Ein Trampolinspringer ist am höchsten Punkt kurz in Ruhe; seine Energie liegt dort als Höhenenergie vor. Im Fall wird Höhenenergie in kinetische Energie umgewandelt. Im Tuch wird die kinetische Energie in Spannenergie umgewandelt, bis er im tiefsten Punkt kurz ruht. Danach läuft die Kette rückwärts. Weil ein kleiner Teil in innere Energie von Tuch und Luft übergeht, springt er ohne eigenen Schwung etwas weniger hoch."
+    ],
+    "formulas": [
+      "Energie E in Joule (J)",
+      "Mechanische Energieformen: Höhenenergie, kinetische Energie, Spannenergie",
+      "Energieerhaltung: Die Gesamtenergie eines abgeschlossenen Systems bleibt gleich."
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "halfpipe",
+    "takeaway": "Energie wird umgewandelt und übertragen, aber nie verbraucht. Reibung wandelt mechanische Energie in innere Energie um.",
+    "quiz": {
+      "question": "Welche Energieumwandlung findet statt, wenn ein Apfel vom Baum fällt?",
+      "answer": "Höhenenergie wird in kinetische Energie umgewandelt.",
+      "wrong": [
+        "Kinetische Energie wird in Höhenenergie umgewandelt.",
+        "Durch die Fallbewegung entsteht neue Energie."
+      ],
+      "explanation": "Beim Fall nimmt die Höhe ab und die Geschwindigkeit zu: Höhenenergie wird zu kinetischer Energie. Energie entsteht dabei nicht neu."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umwandlungen erkennen",
+      "instruction": "Ordne jedem Vorgang die wichtigste Energieumwandlung zu.",
+      "categories": [
+        "Höhenenergie → kinetische Energie",
+        "Kinetische Energie → Höhenenergie",
+        "Spannenergie → kinetische Energie",
+        "Kinetische Energie → Spannenergie"
+      ],
+      "entries": [
+        { "text": "Ein Apfel fällt vom Baum.", "target": 0, "feedback": "Die Höhe nimmt ab, die Geschwindigkeit zu." },
+        { "text": "Eine Achterbahn fährt den nächsten Hügel hinauf.", "target": 1, "feedback": "Sie wird langsamer und gewinnt an Höhe." },
+        { "text": "Ein Pfeil wird mit einem Bogen abgeschossen.", "target": 2, "feedback": "Der gespannte Bogen gibt seine Energie an den Pfeil ab." },
+        { "text": "Ein Springer sinkt in das Trampolintuch ein.", "target": 3, "feedback": "Er wird langsamer, das Tuch wird gespannt." },
+        { "text": "Ein Ball rollt eine Rampe hinunter.", "target": 0, "feedback": "Wie beim Apfel wird Höhenenergie zu kinetischer Energie." }
+      ],
+      "conclusion": "Eine Umwandlungskette beschreibt, in welcher Reihenfolge eine Energieform in die nächste übergeht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lass die Skaterin im Modell durch die Halfpipe rollen. Beschreibe mit den Fachbegriffen, wie sich die Energieformen am Start, am tiefsten Punkt und am Umkehrpunkt verteilen.",
+        "hints": [
+          "Wo ist sie am höchsten, wo am schnellsten?",
+          "Welche Energieform kommt mit Reibung hinzu?"
+        ],
+        "model": "Am Start liegt die ganze Energie als Höhenenergie vor. Bis zum tiefsten Punkt wird sie in kinetische Energie umgewandelt; dort ist die Skaterin am schnellsten. Bis zum Umkehrpunkt wird kinetische Energie wieder zu Höhenenergie. Mit Reibung geht ein Teil in innere Energie über, deshalb kehrt sie tiefer um.",
+        "criteria": [
+          "Drei Stellen mit passender Energieform beschrieben",
+          "Umwandlungsrichtung genannt",
+          "Reibung als Umwandlung in innere Energie gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Video zum Stabhochsprung sagt ein Sprecher: „Der Springer verbraucht beim Anlauf viel Energie, die dann im Stab verloren geht.“ Beschreibe die Energieumwandlungen beim Sprung und verbessere die Aussage fachsprachlich.",
+        "hints": [
+          "Welche Energieformen treten nacheinander auf: Anlauf, gebogener Stab, höchster Punkt?",
+          "Wo bleibt die Energie, die angeblich verloren geht?"
+        ],
+        "model": "Beim Anlauf erhält der Springer kinetische Energie aus der chemischen Energie seiner Muskeln. Beim Einstechen wird kinetische Energie in Spannenergie des Stabes umgewandelt, die der Stab wieder abgibt; am höchsten Punkt liegt die Energie vor allem als Höhenenergie vor. Energie wird nicht verbraucht oder verloren: Ein Teil wird durch Reibung und Verformung in innere Energie umgewandelt.",
+        "criteria": [
+          "Umwandlungskette in richtiger Reihenfolge",
+          "„Verbrauchen“ und „Verlieren“ durch Umwandeln ersetzt",
+          "Innere Energie als nicht genutzte Form genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "hoehe-bewegung",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Höhenenergie und kinetische Energie berechnen",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Wie viel Energie steckt in einem Sprung vom Dreimeterbrett?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die Höhenenergie eines Körpers gegenüber einem gewählten Nullniveau berechnest du mit E = m · g · h. Dabei ist m die Masse, g der Ortsfaktor (auf der Erde 9,81 N/kg) und h die Höhe über dem Nullniveau. Das Nullniveau darfst du frei wählen, etwa den Boden oder die Wasseroberfläche; wichtig ist, dass du es in einer Rechnung beibehältst.",
+      "Die kinetische Energie eines Körpers mit der Masse m und der Geschwindigkeit v ist E = ½ · m · v². Die Geschwindigkeit geht quadratisch ein: Verdoppelt sich v, vervierfacht sich die kinetische Energie. Deshalb ist der Bremsweg eines doppelt so schnellen Autos ungefähr viermal so lang.",
+      "Beide Formeln ergeben die Einheit Joule: 1 N/kg · 1 kg · 1 m = 1 N · m = 1 J und 1 kg · (1 m/s)² = 1 kg · m²/s² = 1 J. Achte beim Rechnen darauf, Gramm in Kilogramm und km/h in m/s umzurechnen, bevor du einsetzt.",
+      "Beispiel: Eine Schülerin mit 50 kg steht auf einem 3 m hohen Sprungturm. Ihre Höhenenergie gegenüber der Wasseroberfläche beträgt E = 50 kg · 9,81 N/kg · 3 m = 1471,5 J, also rund 1,5 kJ. Ein Ball mit 0,5 kg und 10 m/s hat E = ½ · 0,5 kg · (10 m/s)² = 25 J. Fliegt er doppelt so schnell, sind es 100 J."
+    ],
+    "formulas": [
+      "Höhenenergie: E = m · g · h",
+      "Kinetische Energie: E = ½ · m · v²",
+      "g = 9,81 N/kg",
+      "1 J = 1 N · m = 1 kg · m²/s²"
+    ],
+    "sourceIds": ["lp"],
+    "model": "energiegroessen",
+    "calculation": "energiegroessen",
+    "takeaway": "Die Höhenenergie wächst proportional mit Masse und Höhe; die kinetische Energie wächst mit dem Quadrat der Geschwindigkeit.",
+    "quiz": {
+      "question": "Wie ändert sich die kinetische Energie eines Fahrrads, wenn sich seine Geschwindigkeit verdoppelt?",
+      "answer": "Sie vervierfacht sich.",
+      "wrong": ["Sie verdoppelt sich.", "Sie bleibt gleich, weil die Masse gleich bleibt."],
+      "explanation": "In E = ½ · m · v² steht v im Quadrat: (2 · v)² = 4 · v²."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was passiert mit der Energie?",
+      "instruction": "Ordne jeder Änderung zu, wie sich die betroffene Energie ändert.",
+      "categories": ["Sie verdoppelt sich.", "Sie vervierfacht sich.", "Sie bleibt gleich."],
+      "entries": [
+        { "text": "Die Höhe eines Körpers wird verdoppelt (Höhenenergie).", "target": 0, "feedback": "E = m · g · h ist proportional zur Höhe." },
+        { "text": "Die Geschwindigkeit wird verdoppelt (kinetische Energie).", "target": 1, "feedback": "v steht im Quadrat." },
+        { "text": "Die Masse wird verdoppelt (kinetische Energie).", "target": 0, "feedback": "Die Masse steht ohne Quadrat in der Formel." },
+        { "text": "Ein Körper wird auf gleicher Höhe zur Seite getragen (Höhenenergie).", "target": 2, "feedback": "Die Höhe über dem Nullniveau ändert sich nicht." }
+      ],
+      "conclusion": "Wer die Formeln kennt, kann Änderungen abschätzen, ohne neu zu rechnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 2 kg in 5 m Höhe ein. Berechne die Höhenenergie selbst und vergleiche mit der Anzeige. Wie schnell müsste ein Körper mit 2 kg sein, um dieselbe Energie als kinetische Energie zu haben?",
+        "hints": [
+          "Setze in E = m · g · h ein.",
+          "Löse ½ · m · v² = E nach v auf."
+        ],
+        "model": "E = 2 kg · 9,81 N/kg · 5 m = 98,1 J. Aus ½ · 2 kg · v² = 98,1 J folgt v² = 98,1 m²/s², also v ≈ 9,9 m/s. Ein Körper mit 2 kg und knapp 10 m/s hat dieselbe Energie wie in 5 m Höhe.",
+        "criteria": [
+          "Höhenenergie richtig berechnet",
+          "Gleichung nach v aufgelöst",
+          "Ergebnis mit Einheit angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Auto (1200 kg) fährt einmal mit 50 km/h und einmal mit 100 km/h. Vergleiche die kinetischen Energien und begründe damit, warum sich der Bremsweg bei doppelter Geschwindigkeit etwa vervierfacht.",
+        "hints": [
+          "Rechne km/h in m/s um: Teile durch 3,6.",
+          "Die Bremsen müssen die ganze kinetische Energie umwandeln."
+        ],
+        "model": "50 km/h sind etwa 13,9 m/s, 100 km/h etwa 27,8 m/s. E = ½ · 1200 kg · (13,9 m/s)² ≈ 116 kJ und E ≈ 463 kJ, also das Vierfache. Bei gleicher Bremskraft ist die umgewandelte Energie proportional zum Bremsweg; deshalb wird er etwa viermal so lang.",
+        "criteria": [
+          "Geschwindigkeiten umgerechnet",
+          "Beide Energien berechnet und verglichen",
+          "Zusammenhang zum Bremsweg begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "energiebilanz",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Energieerhaltung: mechanische Bilanzen",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Wie schnell ist ein Stein, der aus 5 m Höhe fällt?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Wenn Reibung und Luftwiderstand keine Rolle spielen, bleibt die Summe aus Höhenenergie, kinetischer Energie und Spannenergie gleich. Diese Energieerhaltung erlaubt Rechnungen, ohne den Bewegungsablauf im Einzelnen zu kennen: Du vergleichst nur einen Anfangszustand mit einem Endzustand.",
+      "So stellst du eine Bilanz auf: Wähle das Nullniveau der Höhe. Schreibe für den Anfangszustand alle Energieformen auf, dann für den Endzustand. Setze beide Summen gleich und löse nach der gesuchten Größe auf. Prüfe am Ende die Einheit und ob das Ergebnis plausibel ist.",
+      "Beim freien Fall aus der Ruhe gilt m · g · h = ½ · m · v². Die Masse kürzt sich heraus: v = √(2 · g · h). Ohne Luftwiderstand kommen deshalb ein leichter und ein schwerer Körper gleich schnell unten an. Umgekehrt steigt ein senkrecht geworfener Ball bis h = v² / (2 · g).",
+      "Beispiel: Ein Stein fällt aus 5 m Höhe; die Luftreibung vernachlässigen wir. Oben ist seine Energie m · g · h, unten ½ · m · v². Gleichsetzen und durch m teilen ergibt v = √(2 · 9,81 m/s² · 5 m) ≈ 9,9 m/s. Wirfst du einen Ball mit 6 m/s senkrecht nach oben, steigt er bis h = (6 m/s)² / (2 · 9,81 m/s²) ≈ 1,83 m."
+    ],
+    "formulas": [
+      "Energiebilanz: Energie am Anfang = Energie am Ende",
+      "Freier Fall aus der Ruhe: v = √(2 · g · h)",
+      "Steighöhe: h = v² / (2 · g)"
+    ],
+    "sourceIds": ["lp"],
+    "model": "energiebilanz",
+    "calculation": "energiebilanz",
+    "takeaway": "Ohne Reibung bleibt die Summe der mechanischen Energien gleich. Gleichsetzen von Anfangs- und Endzustand liefert die gesuchte Größe.",
+    "quiz": {
+      "question": "Eine leichte und eine schwere Kugel fallen ohne Luftwiderstand aus 5 m Höhe. Welche ist unten schneller?",
+      "answer": "Beide sind gleich schnell.",
+      "wrong": ["Die schwere Kugel", "Die leichte Kugel"],
+      "explanation": "In m · g · h = ½ · m · v² kürzt sich die Masse heraus; v hängt nur von g und h ab."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Eine Bilanz in Schritten",
+      "instruction": "Bringe die Schritte einer Energiebilanz in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        { "text": "Nullniveau der Höhe festlegen", "target": 0, "feedback": "Ohne Nullniveau ist die Höhenenergie nicht bestimmt." },
+        { "text": "Alle Energieformen im Anfangszustand notieren", "target": 1, "feedback": "Zum Beispiel nur Höhenenergie, wenn der Körper ruht." },
+        { "text": "Alle Energieformen im Endzustand notieren", "target": 2, "feedback": "Am Boden etwa nur kinetische Energie." },
+        { "text": "Beide Summen gleichsetzen", "target": 3, "feedback": "Das ist die Energieerhaltung." },
+        { "text": "Nach der gesuchten Größe auflösen und die Einheit prüfen", "target": 4, "feedback": "Ein Plausibilitätscheck gehört dazu." }
+      ],
+      "conclusion": "Eine Bilanz vergleicht nur zwei Zustände; was dazwischen passiert, muss man nicht kennen, solange keine Reibung wirkt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 20 m Starthöhe ein. Bestimme die Höhe, bei der Höhenenergie und kinetische Energie gleich groß sind, und berechne die Geschwindigkeit an dieser Stelle.",
+        "hints": [
+          "Die Hälfte der Gesamtenergie ist dort kinetische Energie.",
+          "Die Fallhöhe bis zu diesem Punkt bestimmt v."
+        ],
+        "model": "Bei 10 m Höhe ist die Hälfte der Höhenenergie in kinetische Energie umgewandelt. Der Wagen ist 10 m gefallen: v = √(2 · 9,81 m/s² · 10 m) ≈ 14 m/s.",
+        "criteria": [
+          "Höhe 10 m begründet",
+          "Fallhöhe statt Starthöhe verwendet",
+          "Geschwindigkeit richtig berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Achterbahn hat auf dem ersten Hügel (30 m) eine Geschwindigkeit von 2 m/s. Ein Fahrgast behauptet, im Tal (5 m Höhe) sei sie 25-mal so schnell, weil sie 25 m tiefer liegt. Prüfe die Behauptung mit einer Energiebilanz ohne Reibung.",
+        "hints": [
+          "Oben hat der Wagen Höhenenergie und kinetische Energie.",
+          "Teile die Bilanz durch die Masse."
+        ],
+        "model": "Pro Kilogramm gilt oben ½ · (2 m/s)² + 9,81 m/s² · 30 m = 2 + 294,3 = 296,3 J/kg und im Tal ½ · v² + 9,81 m/s² · 5 m. Also ½ · v² = 247,25 J/kg und v ≈ 22,2 m/s. Das ist etwa das Elffache, nicht das 25-fache: Die Geschwindigkeit wächst nicht proportional zur Höhendifferenz.",
+        "criteria": [
+          "Beide Energieformen oben berücksichtigt",
+          "Bilanz richtig aufgelöst",
+          "Behauptung begründet widerlegt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "arbeit",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Arbeit: Energie zuführen und entziehen",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Spart eine Rampe Arbeit, wenn man eine Kiste anhebt?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Arbeit ist ein Maß für die mechanische Energie, die einem System über eine Kraft längs eines Weges zugeführt oder entzogen wird. Wirkt die Kraft F in Richtung des Weges s, ist die Arbeit W = F · s. Ihre Einheit ist wie bei der Energie das Joule: 1 J = 1 N · m. Energie beschreibt einen Zustand, Arbeit dagegen einen Vorgang: Sie ist eine Prozessgröße.",
+      "Hebst du einen Körper an, verrichtest du Hubarbeit; seine Höhenenergie nimmt um genau diesen Betrag zu. Bremst ein Fahrrad, entziehen die Bremsen dem Fahrrad durch Arbeit kinetische Energie, die als innere Energie in Bremsen und Felgen auftritt. Hältst du eine Tasche nur ruhig fest, verrichtest du im physikalischen Sinn keine Arbeit, auch wenn du müde wirst.",
+      "Die Hubarbeit hängt nicht vom Weg ab, nur von der Gewichtskraft und dem Höhenunterschied. Auf einer reibungsfreien Rampe brauchst du weniger Kraft, legst dafür aber einen längeren Weg zurück; das Produkt aus Kraft und Weg bleibt gleich. Mit Reibung wird der Weg über die Rampe sogar aufwendiger, weil zusätzlich Reibungsarbeit anfällt.",
+      "Beispiel: Eine Kiste mit 20 kg soll 1,5 m hoch auf eine Ladefläche. Senkrecht gehoben braucht sie F = 20 kg · 9,81 N/kg = 196,2 N über 1,5 m: W = 294,3 J. Über eine reibungsfreie, 3 m lange Rampe genügt die halbe Kraft von 98,1 N über den doppelten Weg: W = 98,1 N · 3 m = 294,3 J."
+    ],
+    "formulas": [
+      "Arbeit: W = F · s (Kraft in Wegrichtung)",
+      "Hubarbeit: W = m · g · h",
+      "Einheit: 1 J = 1 N · m"
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "hubarbeit",
+    "calculation": "arbeit",
+    "takeaway": "Arbeit überträgt mechanische Energie. Die Hubarbeit hängt nur von Gewichtskraft und Höhenunterschied ab, nicht vom Weg.",
+    "quiz": {
+      "question": "Eine Kiste wird einmal senkrecht und einmal über eine reibungsfreie Rampe auf dieselbe Höhe gebracht. Wie verhalten sich die beiden Hubarbeiten?",
+      "answer": "Sie sind gleich groß.",
+      "wrong": ["Über die Rampe ist sie kleiner.", "Senkrecht ist sie kleiner."],
+      "explanation": "Über die Rampe ist die Kraft kleiner, der Weg aber entsprechend länger. Die Hubarbeit ist m · g · h."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Arbeit im physikalischen Sinn",
+      "instruction": "Entscheide, ob bei dem Vorgang Arbeit verrichtet wird und ob Energie zugeführt oder entzogen wird.",
+      "categories": ["Arbeit führt Energie zu", "Arbeit entzieht Energie", "Keine Arbeit"],
+      "entries": [
+        { "text": "Ein Kran hebt eine Last.", "target": 0, "feedback": "Die Höhenenergie der Last nimmt zu." },
+        { "text": "Ein Radfahrer bremst bis zum Stillstand.", "target": 1, "feedback": "Die Bremsen entziehen kinetische Energie." },
+        { "text": "Du hältst eine Tasche ruhig in der Hand.", "target": 2, "feedback": "Es gibt keinen Weg in Kraftrichtung." },
+        { "text": "Ein Puck gleitet reibungsfrei mit gleichem Tempo geradeaus.", "target": 2, "feedback": "Keine Kraft in Wegrichtung, keine Arbeit." },
+        { "text": "Ein Bogen wird gespannt.", "target": 0, "feedback": "Die Spannenergie des Bogens nimmt zu." }
+      ],
+      "conclusion": "Arbeit wird nur verrichtet, wenn eine Kraft längs eines Weges wirkt; sie ändert dabei eine Energie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell das senkrechte Heben mit einer 3 m und einer 6 m langen Rampe. Notiere jeweils Kraft, Weg und Arbeit und formuliere eine Regel.",
+        "hints": [
+          "Lies die Werte für drei Einstellungen ab.",
+          "Was bleibt gleich, was ändert sich?"
+        ],
+        "model": "Senkrecht: 196,2 N über 1,5 m. Rampe 3 m: 98,1 N über 3 m. Rampe 6 m: 49,05 N über 6 m. In allen Fällen ist W = 294,3 J. Regel: Was man an Kraft spart, muss man an Weg zusetzen; die Hubarbeit bleibt gleich.",
+        "criteria": [
+          "Drei Wertepaare notiert",
+          "Gleiche Arbeit erkannt",
+          "Regel zu Kraft und Weg formuliert"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Lieferant behauptet: „Mit der langen Rampe muss ich weniger Arbeit verrichten, deshalb bin ich weniger erschöpft.“ Nimm Stellung und berücksichtige auch die Reibung.",
+        "hints": [
+          "Ohne Reibung: Ist die Arbeit kleiner?",
+          "Was ändert die Reibung auf dem längeren Weg?"
+        ],
+        "model": "Ohne Reibung ist die Hubarbeit gleich; er braucht nur weniger Kraft, die er länger aufbringt. Mit Reibung muss er auf dem längeren Weg zusätzlich Reibungsarbeit verrichten; die Gesamtarbeit ist dann sogar größer. Er ist weniger erschöpft, weil die kleinere Kraft angenehmer ist, nicht weil er Arbeit spart.",
+        "criteria": [
+          "Gleiche Hubarbeit ohne Reibung",
+          "Zusätzliche Reibungsarbeit erkannt",
+          "Kraft und Arbeit sauber unterschieden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kraft-energie-leistung",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Kraft, Energie, Arbeit und Leistung unterscheiden",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Wer leistet mehr: wer schneller die Treppe hinaufläuft oder wer schwerer ist?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Im Alltag gehen die Wörter Kraft, Energie, Arbeit und Leistung durcheinander: „Ich habe keine Kraft mehr“, „Das kostet Energie“, „Sie hat viel geleistet“. In der Physik hat jedes Wort eine feste Bedeutung. Eine Kraft (Einheit Newton) verformt einen Körper oder ändert seine Bewegung. Energie (Joule) beschreibt den Zustand eines Systems. Arbeit (Joule) gibt an, wie viel Energie bei einem Vorgang durch eine Kraft längs eines Weges übertragen wird.",
+      "Leistung gibt an, wie schnell Energie umgewandelt oder übertragen wird: P = ΔE / Δt, bei mechanischen Vorgängen auch P = W / t. Die Einheit ist das Watt: 1 W = 1 J/s. Wer dieselbe Arbeit in kürzerer Zeit verrichtet, hat die größere Leistung. Die Energie, die über eine Zeit umgesetzt wird, ist E = P · t; daher stammt auch die Einheit Kilowattstunde: 1 kWh = 1000 W · 3600 s = 3,6 MJ.",
+      "Die Einheiten verbinden die Größen: 1 J = 1 N · m und 1 W = 1 J/s = 1 N · m/s. Prüfe in jeder Rechnung, ob die Einheit zur gesuchten Größe passt. Ein Ergebnis in Newton kann keine Energie sein, ein Ergebnis in Joule keine Leistung.",
+      "Beispiel: Zwei Jugendliche mit je 60 kg laufen eine Treppe mit 3 m Höhenunterschied hinauf. Beide verrichten dieselbe Hubarbeit W = 60 kg · 9,81 N/kg · 3 m = 1765,8 J. Die eine braucht 4 s und erreicht P = 1765,8 J / 4 s ≈ 441 W, die andere braucht 6 s und erreicht P ≈ 294 W. Gleiche Arbeit, verschiedene Leistung."
+    ],
+    "formulas": [
+      "Kraft F in Newton (N)",
+      "Energie E und Arbeit W in Joule (J): 1 J = 1 N · m",
+      "Leistung: P = ΔE / Δt = W / t in Watt (W): 1 W = 1 J/s",
+      "1 kWh = 3,6 MJ"
+    ],
+    "sourceIds": ["lp"],
+    "model": "leistung",
+    "calculation": "leistung",
+    "takeaway": "Kraft in N, Energie und Arbeit in J, Leistung in W: Leistung sagt, wie schnell Energie umgesetzt wird.",
+    "quiz": {
+      "question": "Welche Einheit gehört zur Leistung?",
+      "answer": "Watt (1 W = 1 J/s)",
+      "wrong": ["Joule", "Newton"],
+      "explanation": "Leistung ist Energie pro Zeit; Joule ist die Einheit der Energie, Newton die der Kraft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Größen, vier Bedeutungen",
+      "instruction": "Ordne jeder Aussage die passende physikalische Größe zu.",
+      "categories": ["Kraft", "Energie", "Arbeit", "Leistung"],
+      "entries": [
+        { "text": "Wird in Newton gemessen und kann einen Körper verformen.", "target": 0, "feedback": "Das ist eine Kraft." },
+        { "text": "Beschreibt den Zustand eines angehobenen Körpers.", "target": 1, "feedback": "Höhenenergie ist eine Energieform." },
+        { "text": "Gibt an, wie viel Energie eine Kraft längs eines Weges überträgt.", "target": 2, "feedback": "Das ist die Arbeit W = F · s." },
+        { "text": "Gibt an, wie schnell Energie umgewandelt wird.", "target": 3, "feedback": "Leistung ist Energie pro Zeit." },
+        { "text": "Wird in Watt angegeben.", "target": 3, "feedback": "1 W = 1 J/s." },
+        { "text": "Steckt in einer gespannten Feder.", "target": 1, "feedback": "Spannenergie ist ein Zustand." }
+      ],
+      "conclusion": "Die Einheit verrät oft schon, um welche Größe es sich handelt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 60 kg ein und verändere die Zeit von 10 s auf 2 s. Beschreibe, was mit Arbeit und Leistung passiert, und berechne die Leistung für 6 s.",
+        "hints": [
+          "Hängt die Hubarbeit von der Zeit ab?",
+          "P = W / t"
+        ],
+        "model": "Die Hubarbeit bleibt bei 60 kg · 9,81 N/kg · 3 m = 1765,8 J, weil Masse und Höhe gleich bleiben. Die Leistung steigt, je kürzer die Zeit ist. Bei 6 s ist P = 1765,8 J / 6 s = 294,3 W.",
+        "criteria": [
+          "Arbeit als konstant erkannt",
+          "Leistung umgekehrt zur Zeit beschrieben",
+          "294,3 W berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Verbessere die Sätze fachsprachlich und begründe jede Änderung: „Der Motor hat eine Kraft von 2 kW.“ – „Beim Bergwandern verbrauche ich viel Leistung.“ – „Ein Akku speichert 50 Watt.“",
+        "hints": [
+          "Welche Einheit passt zu welcher Größe?",
+          "Wird Energie verbraucht oder umgewandelt?"
+        ],
+        "model": "„Der Motor hat eine Leistung von 2 kW“, denn kW ist die Einheit der Leistung. „Beim Bergwandern wandle ich viel chemische Energie um und verrichte Hubarbeit“, denn Leistung wird nicht verbraucht und Energie nur umgewandelt. „Ein Akku speichert 50 Wh Energie“, denn gespeichert wird Energie, etwa in Wattstunden oder Joule.",
+        "criteria": [
+          "Drei Sätze richtig verbessert",
+          "Mit Einheiten begründet",
+          "„Verbrauchen“ durch Umwandeln ersetzt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "leistung-messen",
+    "lb": 1,
+    "section": "1.1",
+    "title": "Experiment: die eigene Leistung bestimmen",
+    "period": "Ph9 1.1 · Mechanische Energie",
+    "intro": "Wie viel Watt bringst du beim Treppenlaufen?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Deine Hubleistung beim Treppenlaufen bestimmst du aus drei Messgrößen: deiner Masse m (Waage), dem senkrechten Höhenunterschied h (Stufenhöhe mal Anzahl der Stufen) und der Zeit t (Stoppuhr). Daraus folgt P = m · g · h / t. Genauso lässt sich die Leistung eines technischen Geräts messen, etwa eines Elektromotors, der ein Massestück anhebt.",
+      "Plane das Experiment, bevor du misst: Formuliere die Frage, lege die Messgrößen und Geräte fest, kläre, wer stoppt und wie oft wiederholt wird. Sicherheitsregeln gehören zur Planung: trockene, freie Treppe, Handlauf, kein Wettrennen mit Gedränge, Schuhe mit gutem Halt. Niemand muss an seine Grenze gehen.",
+      "Jede Messung ist unsicher. Die Reaktionszeit beim Stoppen liegt bei etwa 0,2 s; bei kurzen Laufzeiten wirkt sie sich stärker aus. Mehrere Durchgänge und ein Mittelwert machen das Ergebnis verlässlicher. Ein strukturiertes Versuchsprotokoll enthält Frage, Aufbau, Messwerte mit Einheiten, Auswertung und eine Diskussion der Fehlerquellen.",
+      "Beispiel: Eine Schülerin mit 55 kg läuft 18 Stufen zu je 17 cm in 6,5 s hinauf. Die Höhe ist h = 18 · 0,17 m = 3,06 m, die Hubarbeit W = 55 kg · 9,81 N/kg · 3,06 m ≈ 1651 J und die Leistung P ≈ 1651 J / 6,5 s ≈ 254 W. Mit ±0,2 s Unsicherheit liegt sie zwischen etwa 246 W und 262 W."
+    ],
+    "formulas": [
+      "Hubleistung: P = m · g · h / t",
+      "Höhe aus Stufen: h = Anzahl · Stufenhöhe",
+      "Mittelwert aus mehreren Durchgängen"
+    ],
+    "sourceIds": ["lp", "measurement"],
+    "model": "treppenlauf",
+    "calculation": "treppenlauf",
+    "takeaway": "Hubleistung = Masse · Ortsfaktor · Höhenunterschied / Zeit. Die Zeitmessung ist bei kurzen Läufen die größte Unsicherheit.",
+    "quiz": {
+      "question": "Welche Größen brauchst du, um deine Hubleistung beim Treppenlaufen zu bestimmen?",
+      "answer": "Masse, Höhenunterschied und Zeit",
+      "wrong": ["Nur die Zeit und die Länge der Treppe", "Masse und Geschwindigkeit am oberen Ende"],
+      "explanation": "P = m · g · h / t: Es zählt der senkrechte Höhenunterschied, nicht die Länge der Treppe."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Versuchsprotokoll aufbauen",
+      "instruction": "Bringe die Abschnitte des Protokolls in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        { "text": "Fragestellung und Vermutung formulieren", "target": 0, "feedback": "Was willst du herausfinden?" },
+        { "text": "Messgrößen, Geräte und Sicherheitsregeln festlegen", "target": 1, "feedback": "Waage, Maßband, Stoppuhr, trockene Treppe." },
+        { "text": "Mehrmals messen und Werte mit Einheiten notieren", "target": 2, "feedback": "Wiederholungen machen das Ergebnis verlässlicher." },
+        { "text": "Leistung berechnen und Mittelwert bilden", "target": 3, "feedback": "P = m · g · h / t für jeden Durchgang." },
+        { "text": "Messunsicherheiten und Grenzen diskutieren", "target": 4, "feedback": "Etwa die Reaktionszeit beim Stoppen." }
+      ],
+      "conclusion": "Das Protokoll macht deine Messung für andere nachvollziehbar und prüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane mit dem Modell deine Messung: Stelle 20 Stufen zu je 17 cm und eine Zeit von 8 s ein. Berechne die Leistung für eine Person mit 55 kg und nenne zwei Sicherheitsregeln für den Versuch.",
+        "hints": [
+          "Rechne die Höhe in Meter um.",
+          "Denke an die Treppe und an das Verhalten der Gruppe."
+        ],
+        "model": "h = 20 · 0,17 m = 3,4 m. W = 55 kg · 9,81 N/kg · 3,4 m ≈ 1834 J und P ≈ 1834 J / 8 s ≈ 229 W. Sicherheitsregeln: Die Treppe ist trocken und frei, und es läuft immer nur eine Person ohne Gedränge.",
+        "criteria": [
+          "Höhe richtig bestimmt",
+          "Leistung mit Einheit berechnet",
+          "Zwei sinnvolle Sicherheitsregeln"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Gruppen messen dieselbe Person auf derselben Treppe: Gruppe A erhält 410 W, Gruppe B 330 W. Gruppe A hat die Treppenlänge statt der Höhe verwendet. Erkläre die Abweichung und schlage zwei Verbesserungen für die Messung vor.",
+        "hints": [
+          "Welche Strecke gehört in die Hubarbeit?",
+          "Wie lässt sich die Zeitmessung verbessern?"
+        ],
+        "model": "In die Hubarbeit gehört der senkrechte Höhenunterschied. Die Treppenlänge ist größer als die Höhe, deshalb erhält Gruppe A eine zu große Arbeit und Leistung. Verbesserungen: Stufenhöhe messen und mit der Stufenzahl multiplizieren; mehrere Durchgänge stoppen und mitteln, am besten mit zwei Stoppuhren.",
+        "criteria": [
+          "Höhe statt Weglänge als Ursache erkannt",
+          "Richtung der Abweichung begründet",
+          "Zwei passende Verbesserungen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ladung",
+    "lb": 1,
+    "section": "1.2",
+    "title": "Ladung, Elementarladung und Stromstärke",
+    "period": "Ph9 1.2 · Elektrische Energie",
+    "intro": "Wie viele Elektronen fließen in einer Minute durch eine Lampe?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Elektrische Ladung tritt nur in Portionen auf. Die kleinste frei vorkommende Portion ist die Elementarladung e ≈ 1,602 · 10⁻¹⁹ C. Ein Elektron trägt die Ladung −e, ein Proton +e. Jede Ladung eines Körpers ist ein ganzzahliges Vielfaches der Elementarladung: Q = N · e. Weil e so klein ist, gehören schon zu 1 C über sechs Trillionen Elementarladungen.",
+      "Die Stromstärke gibt an, wie viel Ladung pro Zeit durch einen Leiterquerschnitt fließt: I = Q / t, also Q = I · t. Eine Stromstärke von 1 A bedeutet, dass in jeder Sekunde 1 C durch den Querschnitt tritt. Die Einheit Coulomb ist deshalb 1 C = 1 A · s; Akkus geben ihre Ladung oft in Milliamperestunden an: 1 mAh = 0,001 A · 3600 s = 3,6 C.",
+      "Eine mechanische Analogie hilft: Die Ladung entspricht einer Wassermenge, die Stromstärke der Wassermenge pro Sekunde in einem Rohr. Ebenso kann man an einer Straße die Zahl der vorbeifahrenden Autos (Ladung) und die Autos pro Minute (Stromstärke) unterscheiden. Wie jede Analogie hat auch diese Grenzen: Elektronen bewegen sich im Draht sehr langsam, obwohl die Lampe sofort leuchtet.",
+      "Beispiel: Durch eine Lampe fließen 0,5 A eine Minute lang. Dann fließt die Ladung Q = 0,5 A · 60 s = 30 C. Das sind N = 30 C / (1,602 · 10⁻¹⁹ C) ≈ 1,9 · 10²⁰ Elektronen. Ein Handyakku mit 3000 mAh speichert Q = 3 A · 3600 s = 10 800 C."
+    ],
+    "formulas": [
+      "Elementarladung: e ≈ 1,602 · 10⁻¹⁹ C",
+      "Q = N · e",
+      "Q = I · t, 1 C = 1 A · s",
+      "1 mAh = 3,6 C"
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "ladung",
+    "calculation": "ladung",
+    "takeaway": "Jede Ladung ist ein Vielfaches der Elementarladung. Stromstärke ist Ladung pro Zeit: Q = I · t.",
+    "quiz": {
+      "question": "Welche Ladung fließt, wenn eine Stromstärke von 2 A eine halbe Minute lang fließt?",
+      "answer": "60 C",
+      "wrong": ["1 C", "4 C"],
+      "explanation": "Q = I · t = 2 A · 30 s = 60 C; die Zeit muss in Sekunden eingesetzt werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mechanische Analogien zuordnen",
+      "instruction": "Ordne jedem Bild aus dem Alltag die elektrische Größe zu, für die es steht.",
+      "categories": ["Ladung Q", "Stromstärke I", "Elementarladung e"],
+      "entries": [
+        { "text": "Die Wassermenge in einem Eimer", "target": 0, "feedback": "Eine Menge entspricht der Ladung." },
+        { "text": "Die Wassermenge pro Sekunde durch ein Rohr", "target": 1, "feedback": "Menge pro Zeit entspricht der Stromstärke." },
+        { "text": "Ein einzelnes Sandkorn in einem Sandhaufen", "target": 2, "feedback": "Die kleinste Portion entspricht der Elementarladung." },
+        { "text": "Autos pro Minute an einer Zählstelle", "target": 1, "feedback": "Anzahl pro Zeit: Stromstärke." },
+        { "text": "Alle Autos, die an einem Tag vorbeigefahren sind", "target": 0, "feedback": "Die Gesamtmenge entspricht der Ladung." }
+      ],
+      "conclusion": "Ladung ist eine Menge, Stromstärke eine Menge pro Zeit; die Elementarladung ist die kleinste Portion."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell eine Stromstärke von 0,2 A ein und finde die Zeit, nach der genau 1 C geflossen ist. Wie viele Elementarladungen sind das ungefähr?",
+        "hints": [
+          "t = Q / I",
+          "N = Q / e"
+        ],
+        "model": "t = 1 C / 0,2 A = 5 s. N = 1 C / (1,602 · 10⁻¹⁹ C) ≈ 6,2 · 10¹⁸ Elementarladungen. Weil die Elementarladung so klein ist, bestehen schon 5 s Stromfluss bei 0,2 A aus Trillionen einzelner Elektronen.",
+        "criteria": [
+          "Zeit 5 s bestimmt",
+          "Anzahl richtig abgeschätzt",
+          "Zehnerpotenz korrekt geschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Akku hat 2500 mAh. Ein Gerät zieht im Mittel 0,25 A. Berechne die gespeicherte Ladung in Coulomb und die Betriebsdauer. Erkläre, warum die Angabe in mAh für eine Ladung steht.",
+        "hints": [
+          "mAh in A · s umrechnen",
+          "t = Q / I"
+        ],
+        "model": "Q = 2,5 A · 3600 s = 9000 C. t = 9000 C / 0,25 A = 36 000 s = 10 h. Milliamperestunden sind Stromstärke mal Zeit, und Q = I · t ist eine Ladung.",
+        "criteria": [
+          "Ladung in C berechnet",
+          "Betriebsdauer richtig",
+          "mAh als Produkt aus Stromstärke und Zeit erklärt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "potential",
+    "lb": 1,
+    "section": "1.2",
+    "title": "Spannung als Potentialdifferenz",
+    "period": "Ph9 1.2 · Elektrische Energie",
+    "intro": "Was hat ein Skilift mit einer Batterie zu tun?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "In der Mechanik hängt die Höhenenergie eines Körpers von seiner Höhe ab. Im Stromkreis gibt es eine entsprechende Größe: das elektrische Potential. Die Quelle hebt die Ladungen auf ein höheres Potential, wie ein Skilift die Skifahrer auf den Berg bringt. In den Bauteilen sinkt das Potential wieder, wie bei der Abfahrt, und die Ladungen geben Energie ab. Den Minuspol legen wir meist als Nullniveau fest: 0 V.",
+      "Die Spannung zwischen zwei Punkten ist der Unterschied ihrer Potentiale: U = φ₁ − φ₂. Sie gibt an, wie viel Energie jedes Coulomb Ladung zwischen den Punkten umsetzt: 1 V = 1 J/C. Für die an einem Bauteil umgesetzte Energie gilt deshalb E = Q · U. Entlang einer Leitung ohne Bauteil ändert sich das Potential praktisch nicht.",
+      "In einer Reihenschaltung gibt jedes Coulomb seine Energie nacheinander an die Widerstände ab; die Potentialstufen ergeben zusammen die Quellenspannung. Am größeren Widerstand ist die Stufe größer, weil durch beide dieselbe Stromstärke fließt. Das Höhenmodell hat Grenzen: Ladungen fallen nicht durch die Schwerkraft, und es gibt keinen „Berg“ im Draht.",
+      "Beispiel: Eine 6-V-Quelle treibt Strom durch R₁ = 10 Ω und R₂ = 20 Ω in Reihe. Der Pluspol liegt auf 6 V, der Minuspol auf 0 V. Es fließen I = 6 V / 30 Ω = 0,2 A. An R₁ sinkt das Potential um 0,2 A · 10 Ω = 2 V auf 4 V, an R₂ um 4 V auf 0 V. Fließen 5 C durch R₂, werden dort E = 5 C · 4 V = 20 J umgesetzt."
+    ],
+    "formulas": [
+      "Spannung als Potentialdifferenz: U = φ₁ − φ₂",
+      "1 V = 1 J/C",
+      "Energie an einem Bauteil: E = Q · U"
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "potential",
+    "calculation": "potential",
+    "takeaway": "Die Spannung ist ein Potentialunterschied: Sie gibt die Energie pro Coulomb an, und E = Q · U.",
+    "quiz": {
+      "question": "Was bedeutet eine Spannung von 1 V zwischen zwei Punkten?",
+      "answer": "Jedes Coulomb Ladung setzt zwischen den Punkten 1 J Energie um.",
+      "wrong": ["Pro Sekunde fließt 1 C zwischen den Punkten.", "Die Ladungen bewegen sich mit 1 m/s."],
+      "explanation": "1 V = 1 J/C: Spannung ist Energie pro Ladung. Ladung pro Sekunde ist die Stromstärke."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Das Potentialmodell",
+      "instruction": "Ordne jede Aussage dem Teil des Stromkreises zu, den sie beschreibt.",
+      "categories": ["Quelle", "Bauteil mit Widerstand", "Leitung"],
+      "entries": [
+        { "text": "Hebt die Ladungen auf ein höheres Potential.", "target": 0, "feedback": "Die Quelle führt den Ladungen Energie zu." },
+        { "text": "Das Potential sinkt; die Ladungen geben Energie ab.", "target": 1, "feedback": "Im Bauteil wird Energie umgesetzt." },
+        { "text": "Das Potential bleibt praktisch gleich.", "target": 2, "feedback": "Eine gute Leitung hat kaum Widerstand." },
+        { "text": "Entspricht im Höhenmodell dem Skilift.", "target": 0, "feedback": "Der Lift bringt nach oben." },
+        { "text": "Entspricht im Höhenmodell der Abfahrt.", "target": 1, "feedback": "Bergab wird Energie abgegeben." }
+      ],
+      "conclusion": "Quelle hebt, Bauteil senkt, Leitung hält das Potential."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 12 V und R₂ = 50 Ω ein. Lies die Potentiale an den drei Stellen ab und berechne, wie viel Energie 2 C an R₂ abgeben.",
+        "hints": [
+          "Zwischen R₁ und R₂ liegt das mittlere Potential.",
+          "E = Q · U₂"
+        ],
+        "model": "I = 12 V / 60 Ω = 0,2 A. Potentiale: 12 V am Pluspol, 12 V − 2 V = 10 V zwischen R₁ und R₂, 0 V am Minuspol. An R₂ liegen 10 V; 2 C geben dort E = 2 C · 10 V = 20 J ab.",
+        "criteria": [
+          "Drei Potentiale angegeben",
+          "Spannung an R₂ als Differenz bestimmt",
+          "Energie richtig berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Gegenüber dem Minuspol misst du an Punkt A 9 V und an Punkt B 3 V. Ein Bauteil zwischen A und B setzt in 10 s 12 J um. Bestimme die Stromstärke durch das Bauteil und erkläre deinen Rechenweg mit dem Potentialmodell.",
+        "hints": [
+          "Die Spannung ist die Potentialdifferenz.",
+          "Aus E = Q · U folgt Q; dann I = Q / t."
+        ],
+        "model": "Die Spannung am Bauteil ist 9 V − 3 V = 6 V. Aus E = Q · U folgt Q = 12 J / 6 V = 2 C. In 10 s fließen also I = 2 C / 10 s = 0,2 A. Jedes Coulomb fällt im Bauteil um 6 V und gibt dabei 6 J ab.",
+        "criteria": [
+          "Spannung als Differenz bestimmt",
+          "Ladung aus der Energie berechnet",
+          "Stromstärke 0,2 A begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drei-widerstaende",
+    "lb": 1,
+    "section": "1.2",
+    "title": "Schaltungen mit bis zu drei Widerständen analysieren",
+    "period": "Ph9 1.2 · Elektrische Energie",
+    "intro": "Wie teilt sich der Strom auf, wenn ein Widerstand vor zwei Zweigen liegt?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Mit dem Potentialmodell lassen sich auch verzweigte Schaltungen sicher analysieren. Bestimme zuerst die Potentiale an den Knoten, also an den Verbindungspunkten. Die Spannung an einem Widerstand ist die Differenz der Potentiale an seinen Enden; mit I = U / R folgt die Stromstärke durch ihn. Am Knoten teilt sich der Strom auf, und die Teilströme ergeben zusammen den Strom, der ankommt.",
+      "In einer Reihenschaltung fließt durch alle Widerstände derselbe Strom; das Potential sinkt in Stufen, und die Stufen sind proportional zu den Widerständen. In einer Parallelschaltung liegen alle Zweige zwischen denselben zwei Knoten, also an derselben Spannung. Durch den kleineren Widerstand fließt dann der größere Strom.",
+      "In einer gemischten Schaltung liegt etwa R₁ vor zwei parallelen Zweigen. Der ganze Strom fließt durch R₁, danach teilt er sich auf. Das Potential am Knoten hinter R₁ bestimmt, welche Spannung an beiden Zweigen liegt. Wird ein Zweig hinzugefügt, fließt insgesamt mehr Strom; dann sinkt das Potential an R₁ stärker, und am Knoten bleibt weniger Spannung übrig.",
+      "Beispiel: An einer 12-V-Quelle liegt R₁ = 10 Ω vor zwei parallelen Zweigen mit R₂ = 30 Ω und R₃ = 15 Ω. Am Knoten misst du 6 V gegenüber dem Minuspol. An R₁ liegen 12 V − 6 V = 6 V, also fließen I₁ = 6 V / 10 Ω = 0,6 A. Beide Zweige liegen an 6 V: I₂ = 6 V / 30 Ω = 0,2 A und I₃ = 6 V / 15 Ω = 0,4 A. Zusammen sind das wieder 0,6 A."
+    ],
+    "formulas": [
+      "Spannung an einem Widerstand: Potentialdifferenz seiner Enden",
+      "I = U / R für jeden einzelnen Widerstand",
+      "Am Knoten: Summe der abfließenden Ströme = ankommender Strom"
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "drei-widerstaende",
+    "calculation": "drei-widerstaende",
+    "takeaway": "Erst die Knotenpotentiale, dann die Spannungen als Differenzen, dann die Ströme mit I = U / R.",
+    "quiz": {
+      "question": "Zwei Widerstände verbinden einen Knoten mit 4 V und den Minuspol. Welche Spannung liegt an jedem von ihnen?",
+      "answer": "4 V",
+      "wrong": ["2 V", "8 V"],
+      "explanation": "Beide liegen zwischen denselben Punkten mit 4 V und 0 V; die Potentialdifferenz ist für beide 4 V."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Schaltungstypen erkennen",
+      "instruction": "Ordne jede Aussage der Schaltung zu, für die sie typisch ist.",
+      "categories": ["Reihenschaltung", "Parallelschaltung", "Gemischte Schaltung"],
+      "entries": [
+        { "text": "Die Ladungen durchlaufen nacheinander alle Widerstände.", "target": 0, "feedback": "Es gibt nur einen Weg." },
+        { "text": "Alle Zweige liegen an derselben Potentialdifferenz.", "target": 1, "feedback": "Sie verbinden dieselben Knoten." },
+        { "text": "Der Strom durch R₁ teilt sich danach auf zwei Zweige auf.", "target": 2, "feedback": "R₁ liegt vor einem Parallelzweig." },
+        { "text": "Die Potentialstufen sind proportional zu den Widerständen.", "target": 0, "feedback": "Gleicher Strom, Stufe U = I · R." },
+        { "text": "Der kleinere Widerstand führt den größeren Strom.", "target": 1, "feedback": "Gleiche Spannung, I = U / R." }
+      ],
+      "conclusion": "Wer die Knotenpotentiale kennt, kann jede dieser Schaltungen Schritt für Schritt berechnen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Reihenschaltung mit R₃ = 20 Ω ein. Bestimme die Stromstärke und die Potentiale an den beiden Verbindungspunkten.",
+        "hints": [
+          "In der Reihe addieren sich die Widerstände zum Gesamtwiderstand.",
+          "Das Potential sinkt an jedem Widerstand um I · R."
+        ],
+        "model": "Der Gesamtwiderstand ist 10 Ω + 30 Ω + 20 Ω = 60 Ω, also I = 12 V / 60 Ω = 0,2 A. Nach R₁ liegt das Potential bei 12 V − 2 V = 10 V, nach R₂ bei 10 V − 6 V = 4 V; an R₃ fällt es um die restlichen 4 V auf 0 V.",
+        "criteria": [
+          "Stromstärke bestimmt",
+          "Zwei Potentiale angegeben",
+          "Stufen ergeben zusammen 12 V"
+        ]
+      },
+      "2": {
+        "prompt": "Im gemischten Kreis (12 V, R₁ = 10 Ω, R₂ = 30 Ω) wird R₃ von 60 Ω auf 15 Ω verkleinert. Beschreibe mit dem Potentialmodell, wie sich das Knotenpotential und die Ströme ändern, und begründe, warum der Strom durch R₂ dabei kleiner wird.",
+        "hints": [
+          "Was passiert mit dem Gesamtstrom, wenn ein Zweig leichter durchlässig wird?",
+          "Was bedeutet ein größerer Strom durch R₁ für das Potential am Knoten?"
+        ],
+        "model": "Ein kleinerer R₃ lässt mehr Strom durch den Parallelteil; insgesamt fließt mehr Strom durch R₁. Dadurch sinkt das Potential an R₁ stärker, und am Knoten bleibt weniger übrig: von 8 V auf 6 V. R₂ liegt am Knoten, also fließt durch ihn weniger Strom (von etwa 0,27 A auf 0,2 A), obwohl an ihm nichts verändert wurde.",
+        "criteria": [
+          "Größeren Gesamtstrom erkannt",
+          "Sinkendes Knotenpotential begründet",
+          "Kleineren Strom durch R₂ erklärt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "leistungsbilanz",
+    "lb": 1,
+    "section": "1.2",
+    "title": "Leistungsbilanz einer Schaltung",
+    "period": "Ph9 1.2 · Elektrische Energie",
+    "intro": "Wohin geht die Leistung einer Quelle, die zwei Widerstände versorgt?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die elektrische Leistung eines Bauteils ist das Produkt aus der Spannung an ihm und der Stromstärke durch ihn: P = U · I. Das folgt aus E = Q · U und Q = I · t: Pro Sekunde fließt die Ladung I, und jedes Coulomb setzt die Energie U um. Die in einer Zeit t umgesetzte Energie ist E = P · t = U · I · t.",
+      "Eine Leistungsbilanz zeigt, wohin die Leistung der Quelle geht: Die Leistung, die die Quelle abgibt, ist gleich der Summe der Leistungen an allen Widerständen. Um sie experimentell zu prüfen, misst du an jedem Widerstand Spannung und Stromstärke und an der Quelle beides ebenfalls. Strommessgeräte schaltest du in Reihe zum Bauteil, Spannungsmessgeräte parallel dazu; beginne mit dem größten Messbereich.",
+      "In der Reihenschaltung setzt der größere Widerstand die größere Leistung um, weil an ihm die größere Spannung liegt. In der Parallelschaltung ist es umgekehrt: Am kleineren Widerstand fließt bei gleicher Spannung der größere Strom. Kleine Abweichungen in der Messung entstehen durch die Messgeräte selbst, durch Leitungen und durch Ablesefehler.",
+      "Beispiel: R₁ = 10 Ω und R₂ = 20 Ω liegen in Reihe an 6 V. Die Stromstärke ist 0,2 A. Du misst U₁ = 2 V und U₂ = 4 V. Die Leistungen sind P₁ = 2 V · 0,2 A = 0,4 W und P₂ = 4 V · 0,2 A = 0,8 W. Die Quelle gibt P = 6 V · 0,2 A = 1,2 W ab: genau die Summe."
+    ],
+    "formulas": [
+      "Elektrische Leistung: P = U · I",
+      "Elektrische Energie: E = P · t = U · I · t",
+      "Leistung der Quelle = Summe der Leistungen der Bauteile"
+    ],
+    "sourceIds": ["lp", "lp8"],
+    "model": "leistungsbilanz",
+    "calculation": "leistungsbilanz",
+    "takeaway": "P = U · I für jedes Bauteil; die Leistung der Quelle verteilt sich vollständig auf die Bauteile.",
+    "quiz": {
+      "question": "Wie hängt die Leistung der Quelle mit den Leistungen der Widerstände zusammen?",
+      "answer": "Sie ist gleich der Summe der Leistungen an den Widerständen.",
+      "wrong": ["Sie ist gleich der größten Einzelleistung.", "Sie ist doppelt so groß wie die Summe."],
+      "explanation": "Energieerhaltung: Was die Quelle pro Sekunde abgibt, setzen die Widerstände pro Sekunde um."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Die Leistungsbilanz messen",
+      "instruction": "Bringe die Schritte des Schülerexperiments in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        { "text": "Schaltung bei ausgeschalteter Quelle nach Schaltplan aufbauen", "target": 0, "feedback": "Erst aufbauen, dann einschalten." },
+        { "text": "Strommessgerät in Reihe, Spannungsmessgerät parallel anschließen; größten Messbereich wählen", "target": 1, "feedback": "So schützt du die Messgeräte." },
+        { "text": "Quelle einschalten und U und I an jedem Widerstand messen", "target": 2, "feedback": "Jede Messung mit Einheit notieren." },
+        { "text": "Leistungen berechnen und mit der Leistung der Quelle vergleichen", "target": 3, "feedback": "P = U · I für jedes Bauteil." },
+        { "text": "Abweichungen durch Messgeräte und Leitungen diskutieren", "target": 4, "feedback": "Kleine Unterschiede sind normal." }
+      ],
+      "conclusion": "Die Messung bestätigt die Energieerhaltung im Stromkreis innerhalb der Messunsicherheit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell die Parallelschaltung mit R₂ = 30 Ω ein. Berechne die Leistungen beider Widerstände und der Quelle und prüfe die Bilanz.",
+        "hints": [
+          "Beide Widerstände liegen an 6 V.",
+          "Erst I = U / R, dann P = U · I."
+        ],
+        "model": "I₁ = 6 V / 10 Ω = 0,6 A und I₂ = 6 V / 30 Ω = 0,2 A. P₁ = 6 V · 0,6 A = 3,6 W und P₂ = 6 V · 0,2 A = 1,2 W. Die Quelle liefert 0,8 A bei 6 V, also 4,8 W = 3,6 W + 1,2 W.",
+        "criteria": [
+          "Beide Ströme bestimmt",
+          "Beide Leistungen berechnet",
+          "Bilanz geprüft"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe misst an einer Reihenschaltung: Quelle 6,0 V und 0,20 A, R₁: 1,9 V und 0,20 A, R₂: 3,9 V und 0,20 A. Erstelle die Leistungsbilanz und deute die Abweichung.",
+        "hints": [
+          "Berechne alle drei Leistungen.",
+          "Wo könnten die fehlenden Zehntelvolt geblieben sein?"
+        ],
+        "model": "Die Quelle gibt 6,0 V · 0,20 A = 1,2 W ab; R₁ setzt 0,38 W und R₂ 0,78 W um, zusammen 1,16 W. Die fehlenden 0,04 W entsprechen 0,2 V, die an den Leitungen, Steckverbindungen und am Strommessgerät abfallen oder als Ableseunsicherheit entstehen. Innerhalb der Messunsicherheit gilt die Bilanz.",
+        "criteria": [
+          "Drei Leistungen berechnet",
+          "Abweichung beziffert",
+          "Sinnvolle Ursache genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wirkungsgrad",
+    "lb": 1,
+    "section": "1.2",
+    "title": "Wirkungsgrad und die Bewertung eines Geräts",
+    "period": "Ph9 1.2 · Elektrische Energie",
+    "intro": "Wie viel der aufgenommenen Energie nutzt ein Gerät wirklich?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Ein elektrisches Gerät nimmt elektrische Leistung auf und wandelt sie in andere Formen um. Nur ein Teil davon ist erwünscht: bei einer Lampe das Licht, bei einem Motor die mechanische Leistung, bei einem Föhn die warme Luft. Der Rest geht meist als innere Energie an Gerät und Umgebung. Der Wirkungsgrad ist das Verhältnis η = genutzte Leistung / aufgenommene Leistung; über eine Zeit gilt ebenso η = genutzte Energie / aufgenommene Energie.",
+      "Der Wirkungsgrad ist eine Zahl ohne Einheit, oft in Prozent angegeben. Er ist bei realen Geräten immer kleiner als 1, also kleiner als 100 %. Energie geht dabei nicht verloren; sie wird nur in eine Form umgewandelt, die wir für den gewünschten Zweck nicht nutzen können. Die aufgenommene Energie misst der Stromzähler in Kilowattstunden: E = P · t.",
+      "Ob ein Gerät umweltverträglich ist, hängt nicht nur vom Wirkungsgrad ab. Wichtig sind auch die Betriebsdauer, der Energiebedarf bei Herstellung und Entsorgung, die verwendeten Rohstoffe und die Lebensdauer. Wer verschiedene Aspekte auswählt oder unterschiedlich gewichtet, kann zu verschiedenen Bewertungen kommen. Eine gute Bewertung nennt deshalb ihre Kriterien und begründet die Gewichtung für die Adressaten.",
+      "Beispiel: Ein Elektromotor nimmt bei 6 V eine Stromstärke von 1,5 A auf, also 9 W. Er hebt ein Massestück von 1 kg in 3 s um 1,5 m. Die genutzte Leistung ist 1 kg · 9,81 N/kg · 1,5 m / 3 s ≈ 4,9 W. Der Wirkungsgrad ist η ≈ 4,9 W / 9 W ≈ 0,55, also etwa 55 %. Die übrigen 4,1 W erwärmen Motor und Umgebung."
+    ],
+    "formulas": [
+      "Wirkungsgrad: η = genutzte Leistung / aufgenommene Leistung",
+      "η = genutzte Energie / aufgenommene Energie, immer kleiner als 1",
+      "Energie: E = P · t, 1 kWh = 3,6 MJ"
+    ],
+    "sourceIds": ["lp", "uba-saving"],
+    "model": "wirkungsgrad",
+    "calculation": "wirkungsgrad",
+    "takeaway": "Wirkungsgrad = genutzte durch aufgenommene Leistung; der nicht genutzte Rest geht meist als innere Energie an die Umgebung.",
+    "quiz": {
+      "question": "Ein Gerät nimmt 200 W auf und gibt 50 W als genutzte Leistung ab. Wie groß ist der Wirkungsgrad?",
+      "answer": "25 %",
+      "wrong": ["75 %", "4 %"],
+      "explanation": "η = 50 W / 200 W = 0,25 = 25 %; 75 % sind der nicht genutzte Anteil."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Genutzt oder nicht genutzt?",
+      "instruction": "Ordne jede Energieform danach ein, ob sie beim jeweiligen Gerät genutzt wird.",
+      "categories": ["Genutzte Energie", "Nicht genutzte Energie"],
+      "entries": [
+        { "text": "Licht einer Schreibtischlampe", "target": 0, "feedback": "Dafür ist die Lampe da." },
+        { "text": "Erwärmung des Lampengehäuses", "target": 1, "feedback": "Diese Wärme ist unerwünscht." },
+        { "text": "Hubarbeit eines Krans", "target": 0, "feedback": "Der Kran soll heben." },
+        { "text": "Erwärmung der Motorwicklung", "target": 1, "feedback": "Sie entsteht ungewollt im Draht." },
+        { "text": "Geräusch eines Föhns", "target": 1, "feedback": "Schall ist hier nicht erwünscht." },
+        { "text": "Warme Luft aus einem Föhn", "target": 0, "feedback": "Beim Föhn ist die Erwärmung der Zweck." }
+      ],
+      "conclusion": "Was genutzt ist, hängt vom Zweck des Geräts ab; Wärme kann erwünscht oder unerwünscht sein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell ein Gerät mit 60 W und 20 % Wirkungsgrad ein. Gib genutzte und nicht genutzte Leistung an und berechne die aufgenommene Energie in 10 h in kWh.",
+        "hints": [
+          "Genutzte Leistung = η · aufgenommene Leistung",
+          "E = P · t, dann durch 1000 teilen"
+        ],
+        "model": "Genutzt werden 0,2 · 60 W = 12 W, nicht genutzt 48 W. In 10 h nimmt das Gerät 60 W · 10 h = 600 Wh = 0,6 kWh auf, davon werden nur 0,12 kWh genutzt.",
+        "criteria": [
+          "Beide Leistungen richtig",
+          "Energie in kWh umgerechnet",
+          "Genutzten Anteil der Energie genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Wähle ein elektrisches Gerät aus deinem Alltag, etwa einen Wasserkocher oder eine Lampe. Bestimme mit Typenschild und Messung oder Recherche Leistung und typische Nutzungsdauer und formuliere für deine Familie eine kurze Bewertung seiner Umweltverträglichkeit mit zwei Kriterien. Erkläre, warum eine andere Person zu einem anderen Urteil kommen könnte.",
+        "hints": [
+          "Kriterien: Wirkungsgrad, Energiebedarf pro Jahr, Lebensdauer, Herstellung",
+          "Wie würde jemand urteilen, dem der Preis oder der Komfort wichtiger ist?"
+        ],
+        "model": "Beispiel Wasserkocher: Er erwärmt das Wasser direkt und hat einen hohen Wirkungsgrad; wird nur so viel Wasser erhitzt wie nötig, ist der Energiebedarf gering. Kritisch sind Kalk und eine kurze Lebensdauer billiger Geräte. Wer den Wirkungsgrad stärker gewichtet, urteilt positiv; wer Herstellung und Lebensdauer betont, kann zu einem vorsichtigeren Urteil kommen. Bewertungen hängen von Auswahl und Gewichtung der Aspekte ab.",
+        "criteria": [
+          "Zwei Kriterien begründet verwendet",
+          "Adressatengerechtes Urteil formuliert",
+          "Abhängigkeit von der Gewichtung reflektiert"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,871 @@
+[
+  {
+    "id": "temperatur",
+    "lb": 3,
+    "section": "3.1",
+    "title": "Temperatur und absolute Temperaturskala",
+    "period": "Ph9 3.1 · Das Teilchenmodell",
+    "intro": "Gibt es eine tiefste Temperatur?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Im Teilchenmodell bestehen alle Stoffe aus kleinsten Teilchen, die sich ständig ungeordnet bewegen. Je höher die Temperatur, desto schneller bewegen sie sich im Mittel. Die Temperatur ist ein Maß für die mittlere kinetische Energie der Teilchen: Nicht jedes Teilchen ist gleich schnell, aber der Durchschnitt bestimmt die Temperatur.",
+      "Kühlt man einen Körper immer weiter ab, wird die mittlere kinetische Energie der Teilchen immer kleiner. Im Modell wäre sie am absoluten Nullpunkt null; kälter kann es nicht werden. Diese tiefste Temperatur liegt bei −273,15 °C. Die absolute Temperaturskala, die Kelvin-Skala, beginnt genau dort: 0 K. Sie hat keine negativen Werte.",
+      "Ein Temperaturunterschied von 1 K ist genauso groß wie einer von 1 °C; nur der Nullpunkt ist verschoben: T in K = ϑ in °C + 273,15. Proportional zur mittleren kinetischen Energie ist die absolute Temperatur. Verdoppelt sich T in Kelvin, verdoppelt sich die mittlere kinetische Energie der Teilchen; eine Verdopplung der Celsius-Temperatur bedeutet das nicht.",
+      "Beispiel: Ein Gas hat 27 °C, also T = 27 + 273,15 = 300,15 K, rund 300 K. Wird es auf 54 °C erwärmt, steigt T nur auf rund 327 K, die mittlere kinetische Energie also nur um etwa 9 %. Verdoppeln würde sie sich erst bei 600 K, also bei etwa 327 °C."
+    ],
+    "formulas": [
+      "T in K = ϑ in °C + 273,15",
+      "Absoluter Nullpunkt: 0 K = −273,15 °C",
+      "Temperaturdifferenz: 1 K = 1 °C",
+      "Absolute Temperatur ∝ mittlere kinetische Energie der Teilchen"
+    ],
+    "sourceIds": ["lp"],
+    "model": "temperatur",
+    "calculation": "temperatur",
+    "takeaway": "Die absolute Temperatur ist proportional zur mittleren kinetischen Energie der Teilchen; sie beginnt am absoluten Nullpunkt bei −273,15 °C.",
+    "quiz": {
+      "question": "Welcher Celsius-Temperatur entspricht der absolute Nullpunkt 0 K?",
+      "answer": "−273,15 °C",
+      "wrong": ["0 °C", "−100 °C"],
+      "explanation": "Die Kelvin-Skala ist gegenüber der Celsius-Skala um 273,15 verschoben; 0 °C sind 273,15 K."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kelvin oder Celsius?",
+      "instruction": "Ordne jede Aussage der Skala zu, für die sie gilt.",
+      "categories": ["Nur Kelvin-Skala", "Nur Celsius-Skala", "Beide Skalen"],
+      "entries": [
+        { "text": "Der Nullpunkt liegt beim absoluten Nullpunkt.", "target": 0, "feedback": "0 K ist die tiefste Temperatur." },
+        { "text": "Der Nullpunkt liegt beim Gefrierpunkt von Wasser bei Normaldruck.", "target": 1, "feedback": "So ist die Celsius-Skala festgelegt." },
+        { "text": "Ein Temperaturunterschied von einem Grad ist gleich groß.", "target": 2, "feedback": "1 K entspricht 1 °C." },
+        { "text": "Negative Werte sind möglich.", "target": 1, "feedback": "In Kelvin gibt es keine negativen Temperaturen." },
+        { "text": "Doppelter Zahlenwert bedeutet doppelte mittlere kinetische Energie.", "target": 0, "feedback": "Nur die absolute Temperatur ist proportional dazu." }
+      ],
+      "conclusion": "Für Aussagen über die Teilchenenergie braucht man die absolute Temperatur."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 300 K, 600 K und 0 K ein. Beschreibe jeweils die Bewegung der Teilchen und gib die Temperaturen auch in Grad Celsius an.",
+        "hints": [
+          "ϑ = T − 273,15",
+          "Was zeigen die Pfeile bei 0 K?"
+        ],
+        "model": "300 K sind 26,85 °C; die Teilchen bewegen sich ungeordnet. Bei 600 K, also 326,85 °C, ist ihre mittlere kinetische Energie doppelt so groß, die Pfeile sind länger. Bei 0 K = −273,15 °C hätten die Teilchen im Modell keine Bewegungsenergie mehr; tiefer geht es nicht.",
+        "criteria": [
+          "Drei Temperaturen umgerechnet",
+          "Teilchenbewegung beschrieben",
+          "Absoluten Nullpunkt gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Jemand behauptet: „Wenn ich Luft von 10 °C auf 20 °C erwärme, bewegen sich die Teilchen im Mittel mit doppelt so viel Energie.“ Prüfe die Aussage und berechne, auf welche Celsius-Temperatur die Luft wirklich erwärmt werden müsste.",
+        "hints": [
+          "Rechne in Kelvin um.",
+          "Verdopple die absolute Temperatur."
+        ],
+        "model": "10 °C sind 283,15 K und 20 °C sind 293,15 K; die mittlere kinetische Energie steigt nur um etwa 3,5 %. Für die doppelte Energie braucht man 2 · 283,15 K = 566,3 K, also etwa 293 °C. Die Aussage verwechselt die Celsius-Skala mit der absoluten Temperatur.",
+        "criteria": [
+          "In Kelvin umgerechnet",
+          "Kleine Änderung begründet",
+          "Richtige Zieltemperatur bestimmt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "innere-energie",
+    "lb": 3,
+    "section": "3.1",
+    "title": "Innere Energie im Teilchenmodell",
+    "period": "Ph9 3.1 · Das Teilchenmodell",
+    "intro": "Hat eine Badewanne mit lauwarmem Wasser mehr Energie als eine heiße Tasse Tee?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die Teilchen eines Körpers bewegen sich und haben deshalb kinetische Energie. Zwischen ihnen wirken außerdem anziehende Kräfte; wie bei Federn oder bei einem angehobenen Körper hängt ihre potentielle Energie von ihren Abständen ab. Die Summe der kinetischen und potentiellen Energien aller Teilchen eines Körpers heißt innere Energie.",
+      "Die innere Energie hängt von der Temperatur ab, aber auch von der Anzahl der Teilchen und vom Aggregatzustand. Ein großer Körper enthält bei gleicher Temperatur mehr Teilchen und damit mehr innere Energie als ein kleiner. Temperatur und innere Energie sind deshalb verschiedene Größen: Die Temperatur beschreibt den Mittelwert pro Teilchen, die innere Energie die Summe über alle Teilchen.",
+      "Dynamische Visualisierungen am Computer zeigen das Modell: Die Teilchen sind Kugeln, die sich bewegen und über Federn aneinander gebunden sind. Das ist eine Modellvorstellung. Echte Teilchen sind keine Kugeln, und sie werden nicht selbst warm oder weich; nur der Körper als Ganzes hat eine Temperatur.",
+      "Beispiel: Eine Badewanne mit 150 kg Wasser von 40 °C und eine Tasse mit 0,2 kg Tee von 80 °C: Die Teilchen im Tee bewegen sich im Mittel schneller, der Tee hat die höhere Temperatur. Die Wanne enthält aber 750-mal so viele Teilchen; ihre innere Energie ist viel größer. Gießt man den Tee in die Wanne, gibt er trotzdem Energie ab: Der Energiestrom geht vom Körper mit höherer Temperatur zu dem mit niedrigerer."
+    ],
+    "formulas": [
+      "Innere Energie = Summe der kinetischen und potentiellen Energien aller Teilchen",
+      "Temperatur: Maß für die mittlere kinetische Energie eines Teilchens",
+      "Mehr Teilchen bei gleicher Temperatur: mehr innere Energie"
+    ],
+    "sourceIds": ["lp"],
+    "model": "teilchen",
+    "takeaway": "Innere Energie ist die Summe aller Teilchenenergien; die Temperatur ist ein Mittelwert. Ein großer kühler Körper kann mehr innere Energie haben als ein kleiner heißer.",
+    "quiz": {
+      "question": "Was versteht man unter der inneren Energie eines Körpers?",
+      "answer": "Die Summe der kinetischen und potentiellen Energien aller seiner Teilchen",
+      "wrong": ["Die Temperatur des Körpers", "Die Höhenenergie des Körpers über dem Boden"],
+      "explanation": "Die innere Energie fasst die Energie aller Teilchen zusammen; die Temperatur ist nur ein Maß für den Mittelwert der kinetischen Energie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Anteil ändert sich?",
+      "instruction": "Ordne jede Beobachtung dem Anteil der inneren Energie zu, der sich vor allem ändert.",
+      "categories": ["Kinetischer Anteil", "Potentieller Anteil"],
+      "entries": [
+        { "text": "Die Teilchen bewegen sich schneller hin und her.", "target": 0, "feedback": "Das ist Bewegungsenergie." },
+        { "text": "Beim Schmelzen lösen sich die Teilchen aus ihren festen Plätzen.", "target": 1, "feedback": "Ihre Abstände und Bindungen ändern sich." },
+        { "text": "Die Temperatur eines Körpers steigt.", "target": 0, "feedback": "Temperatur misst die mittlere kinetische Energie." },
+        { "text": "Anziehende Kräfte zwischen den Teilchen werden beim Verdampfen überwunden.", "target": 1, "feedback": "Dabei steigt die potentielle Energie." },
+        { "text": "Gasteilchen stoßen heftiger gegen die Gefäßwand.", "target": 0, "feedback": "Sie sind im Mittel schneller." }
+      ],
+      "conclusion": "Temperaturänderungen betreffen vor allem den kinetischen, Zustandsänderungen den potentiellen Anteil."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verdopple im Modell die Teilchenzahl bei gleicher Temperatur und erhöhe danach nur die Temperatur. Beschreibe, wie sich der kinetische und der potentielle Anteil der inneren Energie jeweils ändern.",
+        "hints": [
+          "Vergleiche die Säulen vor und nach jeder Änderung.",
+          "Was bleibt pro Teilchen gleich?"
+        ],
+        "model": "Bei doppelter Teilchenzahl verdoppeln sich beide Anteile, weil doppelt so viele Teilchen dieselbe mittlere Energie haben; die innere Energie verdoppelt sich. Steigt nur die Temperatur, wächst vor allem der kinetische Anteil, weil sich die Teilchen schneller bewegen; der potentielle Anteil bleibt im Modell gleich.",
+        "criteria": [
+          "Wirkung der Teilchenzahl beschrieben",
+          "Wirkung der Temperatur beschrieben",
+          "Beide Anteile unterschieden"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Eisberg hat eine Temperatur von −10 °C, eine Tasse Tee 80 °C. Ein Mitschüler sagt: „Der Tee hat mehr innere Energie, weil er heißer ist.“ Beurteile die Aussage mit dem Teilchenmodell und erkläre, in welche Richtung Energie fließt, wenn man den Tee auf den Eisberg gießt.",
+        "hints": [
+          "Wovon hängt die innere Energie außer der Temperatur ab?",
+          "Wovon hängt die Richtung des Energiestroms ab?"
+        ],
+        "model": "Die Aussage stimmt nicht: Der Eisberg enthält unvorstellbar viel mehr Teilchen, seine innere Energie ist trotz der niedrigeren Temperatur viel größer. Die Temperatur gibt nur die mittlere kinetische Energie pro Teilchen an. Energie fließt trotzdem vom heißen Tee zum kälteren Eis, denn die Richtung des Energiestroms bestimmt der Temperaturunterschied, nicht die innere Energie.",
+        "criteria": [
+          "Teilchenzahl als Grund genannt",
+          "Temperatur als Mittelwert erklärt",
+          "Richtung des Energiestroms begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aggregatzustand",
+    "lb": 3,
+    "section": "3.1",
+    "title": "Aggregatzustände ändern: Energie für die Teilchenabstände",
+    "period": "Ph9 3.1 · Das Teilchenmodell",
+    "intro": "Warum wird siedendes Wasser nicht heißer als 100 °C?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Im festen Zustand sitzen die Teilchen auf festen Plätzen und schwingen nur. Im flüssigen Zustand sind sie gegeneinander verschiebbar, im gasförmigen bewegen sie sich frei mit großen Abständen. Beim Schmelzen und Verdampfen müssen die anziehenden Kräfte zwischen den Teilchen teilweise oder ganz überwunden werden. Dabei nimmt die potentielle Energie der Teilchen zu.",
+      "Solange ein Stoff schmilzt oder siedet, bleibt seine Temperatur gleich, obwohl weiter Energie zugeführt wird. Die zugeführte Energie erhöht die potentielle Energie der Teilchen, nicht ihre mittlere kinetische Energie. Im Temperatur-Zeit-Diagramm entstehen waagrechte Abschnitte. Beim Erstarren und Kondensieren gibt der Stoff dieselbe Energie wieder ab. Deshalb besprühen Obstbauern Blüten bei Frost mit Wasser: Beim Gefrieren gibt das Wasser Energie ab, und die Blüte bleibt bei etwa 0 °C.",
+      "Wasser ist ein besonderer Stoff: Es schmilzt bei Normaldruck bei 0 °C und siedet bei 100 °C, und zum Verdampfen braucht es besonders viel Energie. Wichtig ist, Modell- und Realitätsebene zu trennen: Der Stoff schmilzt, wird flüssig oder heiß; die Teilchen im Modell ändern nur ihre Anordnung, Abstände und Bewegung. Ein einzelnes Wassermolekül ist weder fest noch flüssig.",
+      "Beispiel: Ein Becher mit 100 g Eis von −20 °C wird mit gleichbleibender Leistung erwärmt. Erst steigt die Temperatur bis 0 °C. Dann bleibt sie stehen, bis alles Eis geschmolzen ist; diese Phase dauert etwa achtmal so lang wie die Erwärmung des Eises. Danach steigt die Temperatur bis 100 °C und bleibt beim Sieden wieder stehen, bis das Wasser verdampft ist. Das Sieden dauert mehr als fünfmal so lang wie das Erwärmen von 0 °C auf 100 °C."
+    ],
+    "formulas": [
+      "Schmelzen, Verdampfen: Energie wird aufgenommen, potentielle Energie der Teilchen steigt",
+      "Erstarren, Kondensieren: dieselbe Energie wird abgegeben",
+      "Wasser bei Normaldruck: Schmelzen bei 0 °C, Sieden bei 100 °C"
+    ],
+    "sourceIds": ["lp"],
+    "model": "erwaermungskurve",
+    "takeaway": "Beim Schmelzen und Sieden bleibt die Temperatur gleich: Die zugeführte Energie erhöht die potentielle Energie der Teilchen.",
+    "quiz": {
+      "question": "Warum bleibt die Temperatur von siedendem Wasser bei 100 °C, obwohl die Herdplatte weiter Energie zuführt?",
+      "answer": "Die Energie erhöht die potentielle Energie der Teilchen, nicht ihre mittlere kinetische Energie.",
+      "wrong": ["Das Wasser kann keine Energie mehr aufnehmen.", "Die Energie geht vollständig an die Luft verloren."],
+      "explanation": "Beim Verdampfen werden die Anziehungskräfte zwischen den Teilchen überwunden; dafür wird die zugeführte Energie gebraucht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Energie aufnehmen oder abgeben?",
+      "instruction": "Entscheide für jeden Übergang, ob der Stoff dabei Energie aufnimmt oder abgibt.",
+      "categories": ["Nimmt Energie auf", "Gibt Energie ab"],
+      "entries": [
+        { "text": "Schmelzen", "target": 0, "feedback": "Die Teilchen lösen sich aus ihren Plätzen." },
+        { "text": "Erstarren", "target": 1, "feedback": "Die Teilchen werden wieder fester gebunden." },
+        { "text": "Verdampfen", "target": 0, "feedback": "Die Anziehungskräfte werden überwunden." },
+        { "text": "Kondensieren", "target": 1, "feedback": "Deshalb wärmt Wasserdampf an einer kalten Scheibe." },
+        { "text": "Sublimieren: fest wird direkt gasförmig", "target": 0, "feedback": "Wie Schmelzen und Verdampfen zusammen." },
+        { "text": "Resublimieren: Raureif entsteht aus Wasserdampf", "target": 1, "feedback": "Der umgekehrte Weg gibt Energie ab." }
+      ],
+      "conclusion": "Wird die Anordnung lockerer, nimmt der Stoff Energie auf; wird sie fester, gibt er Energie ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lass im Modell die Heizdauer von 0 min bis 10 min laufen. Beschreibe die vier Abschnitte der Erwärmungskurve und erkläre die beiden waagrechten Abschnitte mit dem Teilchenmodell.",
+        "hints": [
+          "Wann steigt die Temperatur, wann nicht?",
+          "Wofür wird die Energie in den waagrechten Abschnitten gebraucht?"
+        ],
+        "model": "Zuerst wird das Eis von −20 °C auf 0 °C erwärmt. Dann schmilzt es bei 0 °C; die Temperatur bleibt gleich, weil die Energie die Teilchen aus ihren festen Plätzen löst. Danach wird das Wasser bis 100 °C erwärmt. Beim Sieden bleibt die Temperatur wieder gleich, weil die Energie die Anziehung zwischen den Teilchen überwindet; ihre potentielle Energie steigt, ihre mittlere kinetische Energie nicht.",
+        "criteria": [
+          "Vier Abschnitte beschrieben",
+          "Waagrechte Abschnitte mit potentieller Energie erklärt",
+          "Temperatur als mittlere kinetische Energie genutzt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Lexikon schreibt: „Beim Schmelzen werden die Eisteilchen weich und warm.“ Verbessere den Satz, indem du Modell- und Realitätsebene trennst, und erkläre, warum ein Eiswürfel ein Getränk stärker kühlt als gleich viel Wasser von 0 °C.",
+        "hints": [
+          "Was gehört zum Stoff, was zu den Teilchen im Modell?",
+          "Welche Energie braucht das Eis zusätzlich zum Erwärmen?"
+        ],
+        "model": "Besser: „Beim Schmelzen wird das Eis flüssig; im Teilchenmodell lösen sich die Teilchen aus ihren festen Plätzen und ihre potentielle Energie steigt.“ Weich oder warm wird nur der Stoff, nicht ein Teilchen. Ein Eiswürfel muss erst schmelzen; dafür nimmt er viel Energie aus dem Getränk auf, ohne dass seine Temperatur steigt. Wasser von 0 °C nimmt diese Energie nicht auf, es wird nur erwärmt.",
+        "criteria": [
+          "Modell- und Realitätsebene getrennt",
+          "Schmelzenergie als zusätzliche Energieaufnahme erkannt",
+          "Kühlwirkung begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gasdruck",
+    "lb": 3,
+    "section": "3.1",
+    "title": "Der Druck eines Gases im Teilchenmodell",
+    "period": "Ph9 3.1 · Das Teilchenmodell",
+    "intro": "Wie entsteht der Druck in einem Fahrradreifen?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die Teilchen eines Gases bewegen sich schnell und ungeordnet und stoßen ständig gegen die Wände ihres Gefäßes. Jeder Stoß übt eine winzige Kraft auf die Wand aus. Die vielen Stöße zusammen wirken wie eine gleichmäßige Kraft auf jede Fläche. Der Druck ist der Quotient aus dieser Kraft und der Fläche: p = F / A. Seine Einheit ist das Pascal, 1 Pa = 1 N/m²; oft verwendet man 1 bar = 100 000 Pa = 1000 hPa.",
+      "Der Druck wird größer, wenn mehr Teilchen in einem Raum sind, weil dann mehr Stöße pro Sekunde die Wand treffen. Er wird auch größer, wenn die Teilchen schneller sind, also bei höherer Temperatur: Sie stoßen dann häufiger und heftiger. Wird dasselbe Gas auf ein kleineres Volumen zusammengedrückt, treffen mehr Teilchen pro Sekunde die Wand, und der Druck steigt ebenfalls.",
+      "Den Zustand eines Gases beschreibt man deshalb mit drei Zustandsgrößen: Druck, Temperatur und Volumen. Ändert sich eine davon, ändert sich meist mindestens eine andere. Ein Manometer misst den Druck, ein Thermometer die Temperatur; das Volumen ergibt sich aus dem Gefäß. Der Druck wirkt in einem Gas in alle Richtungen gleich.",
+      "Beispiel: Der Luftdruck an der Erdoberfläche beträgt etwa 1 bar = 100 000 Pa. Auf eine Fläche von 1 cm² = 0,0001 m² wirkt dadurch die Kraft F = p · A = 100 000 N/m² · 0,0001 m² = 10 N, so viel wie die Gewichtskraft eines Körpers mit etwa 1 kg. Wir spüren diese Kraft nicht, weil die Luft von allen Seiten gleich drückt und auch in unserem Körper Druck herrscht."
+    ],
+    "formulas": [
+      "Druck: p = F / A",
+      "1 Pa = 1 N/m², 1 bar = 100 000 Pa = 1000 hPa",
+      "Zustandsgrößen eines Gases: Druck, Temperatur, Volumen"
+    ],
+    "sourceIds": ["lp"],
+    "model": "gasdruck",
+    "calculation": "gasdruck",
+    "takeaway": "Gasdruck entsteht durch die Stöße der Teilchen gegen die Wand. Mehr Teilchen, schnellere Teilchen oder weniger Volumen bedeuten mehr Druck.",
+    "quiz": {
+      "question": "Wie entsteht der Druck eines Gases im Teilchenmodell?",
+      "answer": "Durch die Stöße der Teilchen gegen die Gefäßwand",
+      "wrong": ["Durch das Gewicht der ruhenden Teilchen auf dem Boden", "Durch eine Abstoßung der Teilchen von der Wand ohne Berührung"],
+      "explanation": "Die Teilchen bewegen sich ständig; ihre vielen Stöße ergeben eine Kraft auf jede Fläche."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Zustandsgrößen",
+      "instruction": "Ordne jede Beschreibung der passenden Zustandsgröße zu.",
+      "categories": ["Druck", "Temperatur", "Volumen"],
+      "entries": [
+        { "text": "Wie oft und wie heftig Teilchen pro Sekunde gegen eine Fläche stoßen", "target": 0, "feedback": "Das ergibt Kraft pro Fläche." },
+        { "text": "Mittlere kinetische Energie der Teilchen", "target": 1, "feedback": "Gemessen als absolute Temperatur." },
+        { "text": "Raum, den das Gas einnimmt", "target": 2, "feedback": "Bei einem Gas der ganze verfügbare Raum." },
+        { "text": "Wird mit einem Manometer gemessen.", "target": 0, "feedback": "Das Manometer zeigt den Druck." },
+        { "text": "Wird in Kelvin angegeben.", "target": 1, "feedback": "Die absolute Temperatur." },
+        { "text": "Ändert sich, wenn ein Kolben verschoben wird.", "target": 2, "feedback": "Der Kolben verändert den Raum." }
+      ],
+      "conclusion": "Druck, Temperatur und Volumen beschreiben gemeinsam den Zustand eines Gases."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verändere im Modell nacheinander Teilchenzahl, Volumen und Temperatur. Beschreibe jeweils mit dem Teilchenmodell, warum sich der Druck ändert.",
+        "hints": [
+          "Achte auf die Zahl der Stöße pro Sekunde.",
+          "Was ändert sich an den Teilchen bei höherer Temperatur?"
+        ],
+        "model": "Mehr Teilchen bedeuten mehr Stöße pro Sekunde, der Druck steigt. Ein kleineres Volumen bedeutet, dass die Teilchen die Wand öfter treffen; der Druck steigt ebenfalls. Bei höherer Temperatur sind die Teilchen schneller und stoßen öfter und heftiger gegen die Wand, auch dann steigt der Druck.",
+        "criteria": [
+          "Alle drei Änderungen beschrieben",
+          "Mit Stößen pro Sekunde begründet",
+          "Temperatur als Teilchengeschwindigkeit gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fenster ist 1,2 m breit und 1,5 m hoch. Berechne die Kraft, mit der die Außenluft bei 1 bar darauf drückt, und erkläre, warum die Scheibe trotzdem nicht zerbricht.",
+        "hints": [
+          "Rechne die Fläche in m² und den Druck in N/m².",
+          "Drückt nur die Außenluft?"
+        ],
+        "model": "A = 1,2 m · 1,5 m = 1,8 m². F = 100 000 N/m² · 1,8 m² = 180 000 N, so viel wie die Gewichtskraft von etwa 18 t. Die Scheibe hält, weil die Luft im Zimmer mit fast demselben Druck von innen dagegen drückt; die Kräfte heben sich nahezu auf.",
+        "criteria": [
+          "Fläche und Kraft richtig berechnet",
+          "Größenordnung eingeordnet",
+          "Gegendruck von innen erklärt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "druckaenderung",
+    "lb": 3,
+    "section": "3.1",
+    "title": "Druckänderungen und Teilchenströme",
+    "period": "Ph9 3.1 · Das Teilchenmodell",
+    "intro": "Warum wird eine Spraydose in der Sonne gefährlich?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Für ein eingeschlossenes Gas gelten einfache halbquantitative Aussagen. Bleibt die Temperatur gleich, steigt der Druck, wenn das Volumen kleiner wird: Halbes Volumen ergibt doppelten Druck, ein Drittel des Volumens dreifachen Druck. Bleibt das Volumen gleich, steigt der Druck mit der absoluten Temperatur: Steigt T in Kelvin um 10 %, steigt auch der Druck um etwa 10 %.",
+      "Viele Alltagsbeobachtungen lassen sich so erklären. In einer zugehaltenen Luftpumpe steigt der Druck beim Zusammendrücken. Eine verschlossene Spraydose in der prallen Sonne kann platzen, weil der Druck mit der Temperatur steigt. Ein Glas mit heiß eingefüllter Marmelade lässt sich nach dem Abkühlen schwer öffnen, weil innen ein geringerer Druck herrscht als außen.",
+      "Stehen zwei Bereiche mit unterschiedlichem Druck miteinander in Verbindung, entsteht ein Teilchenstrom vom höheren zum niedrigeren Druck: Luft strömt aus einem Reifen, wenn man das Ventil öffnet, und Wind weht vom Hochdruck- zum Tiefdruckgebiet. Beim Einatmen vergrößert sich der Brustraum; der Druck in der Lunge sinkt unter den Außendruck, und Luft strömt hinein.",
+      "Beispiel: In einer zugehaltenen Luftpumpe sind 100 cm³ Luft bei 1 bar. Drückst du den Kolben langsam auf 50 cm³ zusammen, sodass die Temperatur gleich bleibt, verdoppelt sich der Druck auf etwa 2 bar. In einer verschlossenen Dose herrschen bei 7 °C, also 280 K, 3 bar. Erwärmt sie sich in der Sonne auf 35 °C, also 308 K, steigt die absolute Temperatur um 10 % und der Druck um etwa 10 % auf 3,3 bar."
+    ],
+    "formulas": [
+      "Gleiche Temperatur: halbes Volumen, doppelter Druck",
+      "Gleiches Volumen: Druck wächst proportional zur absoluten Temperatur",
+      "Teilchenstrom vom höheren zum niedrigeren Druck"
+    ],
+    "sourceIds": ["lp"],
+    "model": "druckaenderung",
+    "calculation": "druckaenderung",
+    "takeaway": "Kleineres Volumen oder höhere absolute Temperatur erhöhen den Druck eines eingeschlossenen Gases. Druckunterschiede treiben Teilchenströme an.",
+    "quiz": {
+      "question": "Bei gleicher Temperatur wird das Volumen eines eingeschlossenen Gases halbiert. Wie ändert sich der Druck?",
+      "answer": "Er verdoppelt sich.",
+      "wrong": ["Er halbiert sich.", "Er bleibt gleich."],
+      "explanation": "Im halben Volumen treffen doppelt so viele Teilchen pro Sekunde auf jede Fläche."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Warum ändert sich der Druck?",
+      "instruction": "Ordne jeder Beobachtung die passende Ursache zu.",
+      "categories": ["Volumen ändert sich", "Temperatur ändert sich", "Druckunterschied treibt einen Teilchenstrom"],
+      "entries": [
+        { "text": "Die Luft in einer zugehaltenen Pumpe wird zusammengedrückt.", "target": 0, "feedback": "Kleineres Volumen, höherer Druck." },
+        { "text": "Eine verschlossene Spraydose liegt in der prallen Sonne.", "target": 1, "feedback": "Höhere Temperatur, höherer Druck." },
+        { "text": "Beim Öffnen des Ventils zischt Luft aus dem Reifen.", "target": 2, "feedback": "Innen ist der Druck höher." },
+        { "text": "Ein heiß gefülltes Marmeladenglas sitzt nach dem Abkühlen fest.", "target": 1, "feedback": "Kühlere Luft im Glas, geringerer Druck." },
+        { "text": "Wind weht vom Hochdruck- zum Tiefdruckgebiet.", "target": 2, "feedback": "Ein Teilchenstrom gleicht den Unterschied aus." }
+      ],
+      "conclusion": "Drücke ändern sich durch Volumen und Temperatur; Unterschiede gleichen sich durch Strömung aus."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell bei 300 K das Volumen auf 50 % und danach auf 200 %. Gib den Druck jeweils an und erkläre mit dem Teilchenmodell, in welche Richtung bei geöffnetem Ventil Luft strömt.",
+        "hints": [
+          "Vergleiche den Druck mit dem Außendruck von 1 bar.",
+          "Teilchen strömen vom höheren zum niedrigeren Druck."
+        ],
+        "model": "Bei 50 % ist der Druck 2 bar: Die Teilchen treffen die Wand doppelt so oft. Öffnet man das Ventil, strömt Luft hinaus. Bei 200 % ist der Druck 0,5 bar, kleiner als außen; bei offenem Ventil strömt Luft von außen hinein, bis sich die Drücke angeglichen haben.",
+        "criteria": [
+          "Beide Drücke richtig",
+          "Mit Stößen pro Fläche begründet",
+          "Richtung der Strömung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Ball wird im 27 °C warmen Raum mit 1,5 bar (absoluter Druck) aufgepumpt und dann auf eine Terrasse mit −3 °C gelegt. Schätze halbquantitativ ab, wie sich der Druck im Ball ändert, und erkläre, warum er sich weicher anfühlt.",
+        "hints": [
+          "Rechne beide Temperaturen in Kelvin um.",
+          "Um wie viel Prozent ändert sich die absolute Temperatur?"
+        ],
+        "model": "27 °C sind 300 K, −3 °C sind 270 K: Die absolute Temperatur sinkt um 10 %. Bei fast gleichem Volumen sinkt auch der Druck um etwa 10 %, auf rund 1,35 bar. Die Teilchen sind langsamer und stoßen seltener und schwächer gegen die Hülle; der Ball gibt beim Drücken leichter nach.",
+        "criteria": [
+          "Temperaturen in Kelvin",
+          "Prozentuale Änderung begründet",
+          "Mit Teilchenstößen erklärt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "waermekapazitaet",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Temperaturerhöhung und spezifische Wärmekapazität",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Warum dauert es so lange, bis Nudelwasser kocht?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Wie stark sich ein Körper erwärmt, hängt von drei Größen ab: von der zugeführten Energie, von seiner Masse und von seinem Stoff. Bei gleicher Energie erwärmt sich eine kleine Wassermenge stärker als eine große. Und bei gleicher Masse erwärmt sich Kupfer viel stärker als Wasser. Daraus entstehen Hypothesen, die du im Experiment prüfen kannst, etwa mit einem Tauchsieder bekannter Leistung.",
+      "Der Zusammenhang lautet ΔE = c · m · ΔT. Die stoffabhängige Größe c heißt spezifische Wärmekapazität; sie gibt an, wie viel Energie man braucht, um 1 kg des Stoffes um 1 K zu erwärmen. Wasser hat mit etwa 4,19 kJ/(kg · K) eine sehr große spezifische Wärmekapazität, Aluminium etwa 0,90 kJ/(kg · K) und Kupfer etwa 0,38 kJ/(kg · K). Deshalb speichern Meere und Wärmflaschen viel Energie.",
+      "Plane das Experiment so, dass du immer nur eine Größe veränderst: etwa die Wassermenge bei gleicher Heizdauer, oder die Heizdauer bei gleicher Wassermenge. Rühre um, miss die Temperatur in festen Zeitabständen und trage die Temperaturerhöhung über der zugeführten Energie auf. Aus der Steigung der Geraden folgt c. Achte auf heißes Wasser und auf den Tauchsieder, der nur im Wasser eingeschaltet sein darf.",
+      "Beispiel: Um 2 kg Wasser von 20 °C auf 100 °C zu erwärmen, braucht man ΔE = 4,19 kJ/(kg · K) · 2 kg · 80 K ≈ 670 kJ. Ein Wasserkocher mit 2000 W bräuchte dafür ohne Verluste t = 670 400 J / 2000 W ≈ 335 s, also gut 5,5 min. Dieselbe Energie würde 2 kg Kupfer um etwa 670 kJ / (0,38 kJ/(kg · K) · 2 kg) ≈ 880 K erwärmen."
+    ],
+    "formulas": [
+      "ΔE = c · m · ΔT",
+      "c von Wasser ≈ 4,19 kJ/(kg · K)",
+      "c von Aluminium ≈ 0,90 kJ/(kg · K), von Kupfer ≈ 0,38 kJ/(kg · K)"
+    ],
+    "sourceIds": ["lp", "measurement"],
+    "model": "waermekapazitaet",
+    "calculation": "waermekapazitaet",
+    "takeaway": "Die Temperaturerhöhung wächst mit der zugeführten Energie und sinkt mit Masse und spezifischer Wärmekapazität: ΔE = c · m · ΔT.",
+    "quiz": {
+      "question": "Welche Größe gibt an, wie viel Energie man braucht, um 1 kg eines Stoffes um 1 K zu erwärmen?",
+      "answer": "Die spezifische Wärmekapazität",
+      "wrong": ["Die innere Energie", "Die Dichte"],
+      "explanation": "Die spezifische Wärmekapazität c ist eine Stoffeigenschaft mit der Einheit kJ/(kg · K)."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Experiment zur Temperaturerhöhung",
+      "instruction": "Bringe die Schritte des Schülerexperiments in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        { "text": "Hypothese formulieren: Die Temperaturerhöhung hängt von … ab.", "target": 0, "feedback": "Etwa von der Masse des Wassers." },
+        { "text": "Eine Größe verändern, die anderen konstant halten", "target": 1, "feedback": "Nur so lässt sich die Ursache zuordnen." },
+        { "text": "Umrühren und die Temperatur in festen Zeitabständen messen", "target": 2, "feedback": "So entsteht eine Messreihe." },
+        { "text": "Temperaturerhöhung über der zugeführten Energie auftragen", "target": 3, "feedback": "Energie = Leistung · Zeit." },
+        { "text": "Aus der Steigung die spezifische Wärmekapazität bestimmen und Verluste diskutieren", "target": 4, "feedback": "Ein Teil der Energie erwärmt Gefäß und Luft." }
+      ],
+      "conclusion": "Ein gutes Experiment verändert nur eine Größe und dokumentiert alle Werte im Protokoll."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche im Modell Wasser, Aluminium und Kupfer bei 0,4 kg und 10 kJ. Berechne die Temperaturerhöhung für Wasser selbst und ordne die Stoffe nach ihrer Erwärmung.",
+        "hints": [
+          "ΔT = ΔE / (c · m)",
+          "Kleines c bedeutet starke Erwärmung."
+        ],
+        "model": "Für Wasser: ΔT = 10 kJ / (4,19 kJ/(kg · K) · 0,4 kg) ≈ 6,0 K. Aluminium erwärmt sich um etwa 27,8 K, Kupfer um etwa 65,8 K. Je kleiner die spezifische Wärmekapazität, desto stärker erwärmt sich der Stoff bei gleicher Energie und Masse.",
+        "criteria": [
+          "Wasser richtig berechnet",
+          "Reihenfolge der Stoffe",
+          "Mit c begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe erwärmt 0,5 kg Wasser mit einem 300-W-Tauchsieder 2 min lang und misst 15 K Temperaturerhöhung. Bestimme daraus die spezifische Wärmekapazität und erkläre, warum der Wert vom Tabellenwert abweicht.",
+        "hints": [
+          "Zugeführte Energie = Leistung · Zeit",
+          "Wohin geht ein Teil der Energie außer ins Wasser?"
+        ],
+        "model": "ΔE = 300 W · 120 s = 36 000 J = 36 kJ. c = 36 kJ / (0,5 kg · 15 K) = 4,8 kJ/(kg · K). Der Wert ist größer als 4,19 kJ/(kg · K), weil ein Teil der Energie Becher, Tauchsieder und Luft erwärmt; im Wasser kommt weniger an, als die Rechnung annimmt.",
+        "criteria": [
+          "Energie richtig berechnet",
+          "c bestimmt",
+          "Abweichung mit Verlusten begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "waerme-arbeit",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Wärme und Arbeit: zwei Wege zur inneren Energie",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Warum wird eine Luftpumpe beim Pumpen warm, obwohl niemand sie erhitzt?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die innere Energie eines Körpers kann sich auf zwei Arten ändern. Durch Arbeit: Eine Kraft wirkt längs eines Weges, etwa beim Zusammendrücken von Luft, beim Reiben oder beim Bohren. Oder durch Wärme: Wegen eines Temperaturunterschieds fließt Energie von selbst vom wärmeren zum kälteren Körper, etwa von der Herdplatte zum Topf. Beide sind Prozessgrößen, beide werden in Joule gemessen.",
+      "Das Prinzip der Energieerhaltung gilt auch hier: ΔU = W + Q. Die Änderung der inneren Energie ist gleich der am Körper verrichteten Arbeit plus der ihm zugeführten Wärme. Gibt der Körper Wärme ab oder verrichtet er selbst Arbeit, zählen diese Beiträge negativ. Am Ergebnis erkennt man nicht, auf welchem Weg die Energie kam: Eine warme Pumpe könnte gerieben oder erhitzt worden sein.",
+      "In der Fachsprache ist Wärme keine Eigenschaft eines Körpers. Ein Körper „enthält“ keine Wärme, sondern innere Energie; Wärme ist die Energie, die wegen eines Temperaturunterschieds übertragen wird. Sätze wie „Die Kälte kommt herein“ beschreiben in Wahrheit Wärme, die nach draußen fließt.",
+      "Beispiel: Beim schnellen Pumpen verrichtest du an der Luft in der Pumpe pro Stoß eine Arbeit von etwa 30 J, und die Luft gibt währenddessen kaum Wärme ab. Ihre innere Energie steigt um etwa 30 J; Luft und Pumpe werden warm. Eine Tasse Tee, die 20 kJ Wärme an die Umgebung abgibt und an der keine Arbeit verrichtet wird, verliert 20 kJ innere Energie: ΔU = 0 kJ + (−20 kJ) = −20 kJ."
+    ],
+    "formulas": [
+      "ΔU = W + Q",
+      "Arbeit W: Energieübertragung durch Kraft längs eines Weges",
+      "Wärme Q: Energieübertragung wegen eines Temperaturunterschieds",
+      "Abgegebene Wärme und vom Körper verrichtete Arbeit zählen negativ"
+    ],
+    "sourceIds": ["lp"],
+    "model": "waerme-arbeit",
+    "calculation": "waerme-arbeit",
+    "takeaway": "Innere Energie ändert sich durch Arbeit oder durch Wärme: ΔU = W + Q. Wärme ist übertragene Energie, kein Inhalt eines Körpers.",
+    "quiz": {
+      "question": "Welche Formulierung ist fachsprachlich korrekt?",
+      "answer": "Der heiße Tee gibt Wärme an die Umgebung ab.",
+      "wrong": ["Der heiße Tee enthält viel Wärme.", "Die Kälte dringt in den Tee ein."],
+      "explanation": "Wärme ist übertragene Energie; ein Körper hat innere Energie, aber er enthält keine Wärme."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Arbeit oder Wärme?",
+      "instruction": "Entscheide, auf welchem Weg sich die innere Energie jeweils ändert.",
+      "categories": ["Durch Arbeit", "Durch Wärme"],
+      "entries": [
+        { "text": "Du reibst deine Hände aneinander.", "target": 0, "feedback": "Eine Kraft wirkt längs eines Weges." },
+        { "text": "Tee kühlt in der Tasse ab.", "target": 1, "feedback": "Energie fließt zur kälteren Umgebung." },
+        { "text": "Luft wird in einer Pumpe zusammengedrückt.", "target": 0, "feedback": "Der Kolben verrichtet Arbeit an der Luft." },
+        { "text": "Ein Topf steht auf der heißen Herdplatte.", "target": 1, "feedback": "Ein Temperaturunterschied treibt den Energiestrom." },
+        { "text": "Ein Hammer schlägt mehrmals auf einen Nagel.", "target": 0, "feedback": "Der Nagel wird durch Arbeit warm." },
+        { "text": "Die Sonne erwärmt einen dunklen Stein.", "target": 1, "feedback": "Energieübertragung durch Strahlung von der heißen Sonne ist Wärme." }
+      ],
+      "conclusion": "Arbeit braucht eine Kraft längs eines Weges, Wärme einen Temperaturunterschied."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell zwei verschiedene Wege ein, die die innere Energie um 20 kJ erhöhen. Beschreibe für beide einen passenden Vorgang aus dem Alltag.",
+        "hints": [
+          "Einmal nur Arbeit, einmal nur Wärme",
+          "ΔU = W + Q"
+        ],
+        "model": "Weg 1: W = 20 kJ und Q = 0 kJ, etwa beim Bohren in ein Werkstück. Weg 2: Q = 20 kJ und W = 0 kJ, etwa wenn ein Topf auf der Herdplatte erwärmt wird. In beiden Fällen ist ΔU = 20 kJ; am Ergebnis sieht man den Weg nicht.",
+        "criteria": [
+          "Zwei passende Einstellungen",
+          "Je ein Alltagsvorgang",
+          "Gleiches ΔU begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Beim Bremsen wandeln die Bremsen eines Fahrrads 6 kJ kinetische Energie in innere Energie der Bremsscheibe um; gleichzeitig gibt die Scheibe 2 kJ Wärme an die Luft ab. Bestimme die Änderung der inneren Energie der Scheibe und beschreibe den Vorgang fachsprachlich mit den Begriffen Arbeit und Wärme.",
+        "hints": [
+          "Welche Größe ist hier Arbeit, welche Wärme?",
+          "Abgegebene Wärme zählt negativ."
+        ],
+        "model": "Die Reibungskraft verrichtet an der Scheibe die Arbeit W = 6 kJ; die Scheibe gibt die Wärme Q = −2 kJ ab. ΔU = 6 kJ + (−2 kJ) = 4 kJ: Die innere Energie der Scheibe steigt um 4 kJ, sie wird wärmer. Wärme fließt, weil die Scheibe wärmer ist als die Luft.",
+        "criteria": [
+          "Arbeit und Wärme richtig zugeordnet",
+          "ΔU mit Vorzeichen berechnet",
+          "Fachsprachlich korrekt beschrieben"
+        ]
+      }
+    }
+  },
+  {
+    "id": "waermetransport",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Wärmeleitung, Konvektion und Wärmestrahlung",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Wie gelangt die Energie der Sonne in die Luft über dem Boden?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Ein Temperaturunterschied ist die Ursache für einen Energiestrom vom wärmeren zum kälteren Ort. Er kann auf drei Wegen erfolgen. Bei der Wärmeleitung geben die Teilchen ihre Energie durch Stöße an die Nachbarteilchen weiter, ohne dass sich der Stoff als Ganzes bewegt. Metalle leiten sehr gut, Luft, Holz und Kunststoffe schlecht; deshalb dämmen Stoffe mit eingeschlossener Luft.",
+      "Bei der Konvektion strömt ein erwärmtes Gas oder eine erwärmte Flüssigkeit und nimmt die Energie mit. Warme Luft dehnt sich aus, hat eine geringere Dichte und steigt auf, kühlere Luft sinkt ab. So verteilt ein Heizkörper Energie im Raum, und so entstehen Aufwinde, Wolken und Meeresströmungen. Bei der Wärmestrahlung sendet jeder Körper Infrarotstrahlung aus; sie braucht keinen Stoff und erreicht uns sogar von der Sonne durch den leeren Weltraum.",
+      "Diese drei Wege erklären auch, wie sich die Erdatmosphäre erwärmt. Das Sonnenlicht erwärmt zunächst vor allem den Erdboden, nicht die Luft. Der warme Boden erwärmt die Luft direkt über ihm durch Wärmeleitung, die erwärmte Luft steigt durch Konvektion auf. Zugleich strahlt der Boden Infrarotstrahlung ab, die zum Teil von Treibhausgasen der Luft absorbiert wird.",
+      "Beispiel: An einem sonnigen Tag absorbiert ein dunkler Acker die Strahlung der Sonne und wird warm. Die Luft direkt darüber erwärmt sich durch Wärmeleitung, dehnt sich aus und steigt als warme Luftblase auf: Konvektion. Gleichzeitig strahlt der warme Boden Infrarotstrahlung ab, die zum Teil von Wasserdampf und Kohlenstoffdioxid absorbiert wird. So gelangt Energie auf drei Wegen vom Boden in die Atmosphäre."
+    ],
+    "formulas": [
+      "Ursache des Energiestroms: Temperaturunterschied",
+      "Wärmeleitung: Weitergabe durch Teilchenstöße, ohne Strömung",
+      "Konvektion: strömender Stoff nimmt Energie mit",
+      "Wärmestrahlung: Infrarotstrahlung, auch durch das Vakuum"
+    ],
+    "sourceIds": ["lp", "uba-greenhouse"],
+    "model": "thermoskanne",
+    "takeaway": "Energie fließt vom Warmen zum Kalten durch Wärmeleitung, Konvektion und Wärmestrahlung; die Atmosphäre wird vor allem vom Boden aus erwärmt.",
+    "quiz": {
+      "question": "Welcher Weg des Energietransports funktioniert auch im Vakuum?",
+      "answer": "Wärmestrahlung",
+      "wrong": ["Wärmeleitung", "Konvektion"],
+      "explanation": "Leitung und Konvektion brauchen Teilchen; Strahlung breitet sich auch ohne Stoff aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Wege der Energie",
+      "instruction": "Ordne jeder Beobachtung den Weg des Energietransports zu, der sie vor allem erklärt.",
+      "categories": ["Wärmeleitung", "Konvektion", "Wärmestrahlung"],
+      "entries": [
+        { "text": "Der Griff eines Metalllöffels im heißen Tee wird warm.", "target": 0, "feedback": "Die Energie wandert durch das Metall." },
+        { "text": "Über einem Heizkörper steigt warme Luft auf.", "target": 1, "feedback": "Die Luft strömt und nimmt Energie mit." },
+        { "text": "Die Sonne erwärmt die Erde durch den leeren Weltraum.", "target": 2, "feedback": "Strahlung braucht keinen Stoff." },
+        { "text": "Am Lagerfeuer spürst du die Wärme im Gesicht.", "target": 2, "feedback": "Infrarotstrahlung des Feuers." },
+        { "text": "Über dem sonnigen Boden steigen warme Luftblasen auf und bilden Wolken.", "target": 1, "feedback": "Aufwind ist Konvektion." },
+        { "text": "Der Topfboden gibt Energie an das Wasser direkt darüber ab.", "target": 0, "feedback": "Durch den direkten Kontakt." }
+      ],
+      "conclusion": "Oft wirken alle drei Wege gleichzeitig; einer überwiegt meist."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche im Modell die Thermoskanne. Erkläre für jede der drei Maßnahmen, welchen Transportweg sie behindert und warum.",
+        "hints": [
+          "Was fehlt im Vakuum?",
+          "Was macht eine verspiegelte Fläche mit Strahlung?"
+        ],
+        "model": "Das Vakuum zwischen den Wänden enthält kaum Teilchen; Wärmeleitung und Konvektion durch die Wand sind deshalb fast unmöglich. Die verspiegelten Wände reflektieren die Infrarotstrahlung des Tees zurück und senden selbst wenig aus. Der Verschluss verhindert, dass warme Luft und Dampf oben aufsteigen und entweichen.",
+        "criteria": [
+          "Vakuum gegen Leitung und Konvektion",
+          "Spiegel gegen Strahlung",
+          "Verschluss gegen Konvektion an der Öffnung"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre in einer physikalisch schlüssigen Argumentation, warum es in der Atmosphäre mit zunehmender Höhe meist kälter wird, obwohl man dort der Sonne näher ist.",
+        "hints": [
+          "Was erwärmt die Sonne zuerst: Boden oder Luft?",
+          "Auf welchen Wegen gelangt die Energie in die Luft?"
+        ],
+        "model": "Das Sonnenlicht durchquert die Luft größtenteils, ohne absorbiert zu werden, und erwärmt zuerst den Boden. Die Luft erhält ihre Energie vom Boden: durch Wärmeleitung in der bodennahen Schicht, durch Konvektion aufsteigender Luft und durch die Infrarotstrahlung des Bodens, die Treibhausgase absorbieren. Die Energiequelle der Luft liegt also unten; je weiter weg vom Boden, desto kälter ist es meist. Die paar Kilometer näher zur Sonne spielen bei 150 Millionen Kilometer Abstand keine Rolle.",
+        "criteria": [
+          "Boden als erste Energiesenke erkannt",
+          "Drei Transportwege genannt",
+          "Argumentation schlüssig aufgebaut"
+        ]
+      }
+    }
+  },
+  {
+    "id": "treibhausversuch",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Modellversuch zum Treibhauseffekt",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Erwärmt sich Luft mit viel CO₂ unter einer Lampe stärker?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Im Modellversuch zum Treibhauseffekt stehen zwei gleiche, verschlossene Gläser mit Thermometer vor einer Lampe. Glas A enthält Luft, Glas B Luft mit einem hohen Anteil Kohlenstoffdioxid. Die Lampe erwärmt den dunklen Boden der Gläser; der Boden strahlt Infrarotstrahlung ab. Man misst in festen Zeitabständen die Temperaturen und vergleicht.",
+      "Damit der Vergleich aussagekräftig ist, darf sich nur eine Größe unterscheiden: die Gasfüllung. Abstand zur Lampe, Glasart, Bodenfarbe, Starttemperatur und Messzeitpunkte müssen gleich sein. Danach kann man weitere Parameter verändern, etwa den Lampenabstand, und beobachten, wie sich das System verhält. Alle Beobachtungen gehören mit Uhrzeit und Einheit ins Protokoll.",
+      "Ein Modellversuch hat Grenzen. In einem geschlossenen Glas kann warme Luft nicht aufsteigen; das Glas verhindert also auch Konvektion, die es in der Atmosphäre gibt. Die Gasmenge, die Lampe statt der Sonne und die Glaswand weichen von der Erdatmosphäre ab. Der Versuch zeigt deshalb nur, dass CO₂ Infrarotstrahlung absorbiert und das Gas dadurch zusätzlich erwärmt; die genaue Stärke des Treibhauseffekts der Erde lässt sich mit ihm nicht bestimmen.",
+      "Beispiel: Zwei Gläser stehen 40 cm vor der Lampe. Eine Gruppe misst nach 20 min in Glas A etwa 6 K, in Glas B etwa 7 K Temperaturerhöhung. Rückt die Lampe auf 20 cm heran, werden beide Gläser deutlich wärmer, und der Unterschied zwischen ihnen wächst. Solche Werte sind Beispiele; eure eigenen Messwerte können abweichen, weil Lampe, Gläser und Gasmenge verschieden sind."
+    ],
+    "formulas": [
+      "Fairer Vergleich: nur eine Größe verändern",
+      "CO₂ absorbiert Infrarotstrahlung des erwärmten Bodens",
+      "Grenze: Das Glas verhindert auch Konvektion"
+    ],
+    "sourceIds": ["lp", "uba-greenhouse"],
+    "model": "treibhausversuch",
+    "takeaway": "Der Modellversuch zeigt, dass CO₂ die Infrarotstrahlung des Bodens absorbiert; seine Grenzen muss man bei jeder Schlussfolgerung mitdenken.",
+    "quiz": {
+      "question": "Warum darf sich bei diesem Versuch nur die Gasfüllung zwischen den Gläsern unterscheiden?",
+      "answer": "Sonst lässt sich ein Temperaturunterschied keiner Ursache zuordnen.",
+      "wrong": ["Damit beide Thermometer gleich anzeigen", "Weil die Lampe sonst zu heiß wird"],
+      "explanation": "Wenn sich zwei Größen unterscheiden, weiß man nicht, welche den Unterschied verursacht hat."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Durchführung, Grenze oder Schluss?",
+      "instruction": "Ordne jede Aussage zum Modellversuch richtig ein.",
+      "categories": ["Gehört zur fairen Durchführung", "Grenze des Modellversuchs", "Schlussfolgerung"],
+      "entries": [
+        { "text": "Beide Gläser stehen gleich weit von der Lampe entfernt.", "target": 0, "feedback": "So bleibt die Einstrahlung gleich." },
+        { "text": "Im geschlossenen Glas kann warme Luft nicht aufsteigen.", "target": 1, "feedback": "Konvektion ist unterbunden." },
+        { "text": "Kohlenstoffdioxid absorbiert Infrarotstrahlung vom erwärmten Boden.", "target": 2, "feedback": "Das erklärt die stärkere Erwärmung." },
+        { "text": "Die Erdatmosphäre hat keine Glaswand.", "target": 1, "feedback": "Ein wichtiger Unterschied zum Versuch." },
+        { "text": "Die Thermometer werden zu festen Zeiten abgelesen.", "target": 0, "feedback": "So sind die Werte vergleichbar." },
+        { "text": "Das Glas mit mehr CO₂ erwärmt sich bei gleichen Bedingungen stärker.", "target": 2, "feedback": "Das ist das Ergebnis des Vergleichs." }
+      ],
+      "conclusion": "Wer Schlussfolgerungen zieht, nennt auch die Grenzen des Modells."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Lass im Modell beide Gläser 20 Minuten lang bei 40 cm Abstand laufen, einmal mit Luft und einmal mit viel CO₂ in Glas B. Beschreibe den Verlauf der beiden Kurven und notiere, welche Größen du für einen fairen Vergleich konstant hältst.",
+        "hints": [
+          "Wie steigt die Temperatur am Anfang, wie am Ende?",
+          "Welche Bedingungen müssen gleich sein?"
+        ],
+        "model": "Beide Temperaturen steigen am Anfang schnell und später langsamer, bis sie sich einem Endwert nähern. Mit viel CO₂ in Glas B liegt seine Kurve über der von Glas A; nach 20 min ist es etwa 1 K wärmer. Konstant bleiben Lampenabstand, Glasart, Bodenfarbe, Starttemperatur und Messzeitpunkte.",
+        "criteria": [
+          "Kurvenverlauf beschrieben",
+          "Unterschied zwischen den Gläsern genannt",
+          "Konstante Größen aufgezählt"
+        ]
+      },
+      "2": {
+        "prompt": "Führt den Modellversuch in der Klasse selbst durch und tragt eure Werte ins Versuchsnotizbuch ein. Variiert danach einen Parameter. Zieht eine Schlussfolgerung über die Erdatmosphäre und nennt zwei Grenzen eures Versuchs.",
+        "hints": [
+          "Was zeigt der Vergleich über CO₂ und Infrarotstrahlung?",
+          "Worin unterscheidet sich ein Glas von der Atmosphäre?"
+        ],
+        "model": "Eine mögliche Auswertung: Das Glas mit mehr CO₂ erwärmte sich bei gleichen Bedingungen stärker; bei kleinerem Lampenabstand stiegen beide Temperaturen. Daraus folgt, dass CO₂ Infrarotstrahlung des Bodens absorbiert und so Energie im System hält; ähnlich wirken Treibhausgase in der Atmosphäre. Grenzen: Das geschlossene Glas verhindert Konvektion, und die CO₂-Menge ist viel größer als in der Luft, deshalb lässt sich die Stärke der Erwärmung der Erde nicht übertragen.",
+        "criteria": [
+          "Eigene Beobachtung beschrieben",
+          "Vorsichtige Schlussfolgerung gezogen",
+          "Zwei Grenzen genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "strahlungsgleichgewicht",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Energieflüsse und Strahlungsgleichgewicht der Erde",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Wie kalt wäre die Erde ohne Treibhausgase?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Die Erde erhält Energie durch die Strahlung der Sonne und gibt Energie durch Infrarotstrahlung ins All ab. Bleibt ihre Temperatur im Mittel gleich, ist sie im Strahlungsgleichgewicht: Sie strahlt so viel Energie ab, wie sie absorbiert. Ein warmer Körper strahlt mehr ab als ein kühler; deshalb stellt sich die Temperatur ein, bei der Abstrahlung und Absorption gleich sind.",
+      "In einem einfachen Modell absorbiert die Atmosphäre einen Teil der Infrarotstrahlung des Bodens und strahlt diese Energie je zur Hälfte nach oben ins All und nach unten zum Boden zurück. Der Boden erhält dadurch zusätzlich zur Sonnenstrahlung eine Gegenstrahlung. Er muss sich erwärmen, bis er so viel abstrahlt, dass insgesamt wieder genauso viel Energie ins All entweicht, wie von der Sonne ankommt. Diesen natürlichen Treibhauseffekt verursachen vor allem Wasserdampf und Kohlenstoffdioxid.",
+      "Zusätzliche Treibhausgase aus menschlichen Aktivitäten verstärken diesen Effekt. Für eine Weile entweicht weniger Energie, als ankommt; die Erde nimmt Energie auf und erwärmt sich, bis sich ein neues Gleichgewicht bei höherer Temperatur einstellt. Energieflussdiagramme stellen das mit Pfeilen dar, deren Breite die Leistung pro Quadratmeter zeigt. Simulationen, etwa die PhET-Simulation zum Treibhauseffekt, lassen diese Flüsse verändern.",
+      "Beispiel: Im einfachsten Modell absorbiert die Erde im Mittel etwa 240 W/m² Sonnenstrahlung (Modellwert); das Sonnenlicht durchquert die Modellatmosphäre ungehindert und wird am Boden absorbiert. Ohne Treibhausgase müsste der Boden dieselbe Leistung direkt abstrahlen; das gelingt bei etwa 255 K, also −18 °C. Absorbiert die Atmosphäre 80 % der Bodenstrahlung und strahlt die Hälfte davon zurück, stellt sich ein neues Gleichgewicht bei etwa 290 K, also rund 17 °C, ein. Das Modell ist stark vereinfacht, zeigt aber die Größe des Effekts."
+    ],
+    "formulas": [
+      "Strahlungsgleichgewicht: absorbierte Leistung = abgestrahlte Leistung",
+      "Gegenstrahlung: Atmosphäre strahlt einen Teil der Energie zum Boden zurück",
+      "Mehr Treibhausgase: neues Gleichgewicht bei höherer Oberflächentemperatur"
+    ],
+    "sourceIds": ["lp", "phet", "uba-greenhouse"],
+    "model": "strahlungsgleichgewicht",
+    "calculation": "strahlungsgleichgewicht",
+    "takeaway": "Im Gleichgewicht strahlt die Erde so viel ab, wie sie absorbiert. Treibhausgase verschieben dieses Gleichgewicht zu einer wärmeren Oberfläche.",
+    "quiz": {
+      "question": "Was gilt für die Erde im Strahlungsgleichgewicht?",
+      "answer": "Sie strahlt im Mittel so viel Energie ab, wie sie von der Sonne absorbiert.",
+      "wrong": ["Sie strahlt gar keine Energie ab.", "Sie absorbiert mehr, als sie abstrahlt, und erwärmt sich ständig."],
+      "explanation": "Gleichgewicht heißt: Energiezufuhr und Energieabgabe sind gleich, die mittlere Temperatur bleibt gleich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Pfeile im Energieflussdiagramm",
+      "instruction": "Ordne jeden Pfeil des Diagramms der Art der Strahlung zu.",
+      "categories": ["Sonnenstrahlung (kurzwellig)", "Infrarotstrahlung (langwellig)"],
+      "entries": [
+        { "text": "Strahlung von der Sonne zur Erdoberfläche", "target": 0, "feedback": "Vor allem sichtbares Licht." },
+        { "text": "Strahlung vom Erdboden nach oben", "target": 1, "feedback": "Der Boden strahlt im Infrarot." },
+        { "text": "Gegenstrahlung der Atmosphäre zum Boden", "target": 1, "feedback": "Die Atmosphäre strahlt im Infrarot." },
+        { "text": "An Wolken reflektiertes Sonnenlicht", "target": 0, "feedback": "Reflektiert bleibt es kurzwellig." },
+        { "text": "Abstrahlung der Atmosphäre in den Weltraum", "target": 1, "feedback": "Auch das ist Infrarotstrahlung." }
+      ],
+      "conclusion": "Herein kommt vor allem kurzwellige, hinaus geht langwellige Strahlung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle im Modell 240 W/m² ein und verändere den Anteil, den die Atmosphäre absorbiert, von 0 bis 0,9. Notiere die Oberflächentemperaturen für 0; 0,5 und 0,8 und prüfe für einen Fall, dass ins All so viel entweicht, wie absorbiert wird.",
+        "hints": [
+          "Lies die Temperaturen in °C ab.",
+          "Addiere die beiden Pfeile, die ins All gehen."
+        ],
+        "model": "Ohne Absorption ist die Oberfläche etwa −18 °C kalt, bei 0,5 etwa 1 °C, bei 0,8 etwa 17 °C. Bei 0,8 strahlt der Boden etwa 400 W/m² ab; 20 % davon, also etwa 80 W/m², gehen direkt ins All, und die Atmosphäre strahlt die Hälfte von etwa 320 W/m², also 160 W/m², nach oben. Zusammen sind das 240 W/m², so viel wie absorbiert.",
+        "criteria": [
+          "Drei Temperaturen notiert",
+          "Bilanz ins All gebildet",
+          "Gleichgewicht erkannt"
+        ]
+      },
+      "2": {
+        "prompt": "Zeichne ein Energieflussdiagramm der Erde mit Sonnenstrahlung, Bodenstrahlung, Gegenstrahlung und Abstrahlung ins All. Erkläre damit, warum zusätzliche Treibhausgase die Oberflächentemperatur erhöhen, obwohl die Sonne nicht stärker scheint. Vergleiche das Modellergebnis mit der mittleren Temperatur der Erdoberfläche, die du beim Deutschen Wetterdienst recherchierst.",
+        "hints": [
+          "Was passiert zuerst mit der Abstrahlung ins All?",
+          "Wie stellt sich das Gleichgewicht wieder ein?"
+        ],
+        "model": "Mehr Treibhausgase absorbieren mehr Bodenstrahlung, sodass zunächst weniger Energie ins All entweicht, als von der Sonne absorbiert wird; gleichzeitig wächst die Gegenstrahlung. Die Erde nimmt Energie auf und erwärmt sich. Der wärmere Boden strahlt mehr ab, bis wieder so viel Energie ins All gelangt, wie ankommt: Das neue Gleichgewicht liegt bei höherer Temperatur. Das Einschichtmodell liefert etwa 17 °C und liegt damit in derselben Größenordnung wie die recherchierte Mitteltemperatur; Wolken, Konvektion und mehrere Schichten fehlen im Modell.",
+        "criteria": [
+          "Diagramm mit vier Flüssen",
+          "Ungleichgewicht und neues Gleichgewicht erklärt",
+          "Modellgrenze beim Vergleich genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "klimaquelle",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Eine Quelle zum Klimawandel physikalisch auswerten",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Woran erkennt man eine physikalisch schlüssige Argumentation?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Fachwissenschaftliche Quellen zum Klimawandel, etwa die Berichte des Weltklimarats IPCC, die Seiten des Umweltbundesamts oder des Deutschen Wetterdienstes, beschreiben Ursprung und Konsequenzen menschlicher Einflüsse auf das Klima. Um eine solche Quelle auszuwerten, suchst du die einzelnen Glieder ihrer Argumentation: Beobachtungen und Messungen, die Ursache, den physikalischen Mechanismus und die Folgen.",
+      "Eine Argumentation ist physikalisch schlüssig, wenn jedes Glied belegt ist und die Glieder zusammenpassen. Die Ursache muss über einen bekannten Mechanismus zur beobachteten Wirkung führen: Mehr CO₂ absorbiert mehr Infrarotstrahlung, die Gegenstrahlung wächst, die Oberfläche erwärmt sich. Die Folgen müssen sich aus der Erwärmung ergeben, etwa die Ausdehnung von Meerwasser und das Abschmelzen von Gletschern an Land.",
+      "Achte auf die Art jeder Aussage. Beobachtungen beschreiben Gemessenes, Erklärungen nennen Mechanismen, Projektionen beschreiben mögliche Entwicklungen unter Annahmen. Fachquellen geben dazu an, wie sicher eine Aussage ist, etwa mit „sehr wahrscheinlich“. Zahlen solltest du immer der Quelle selbst entnehmen und mit ihrer Herkunft notieren; aus dem Gedächtnis zitierte Zahlen sind keine Belege.",
+      "Beispiel: Eine Quelle nennt Messreihen, nach denen sich die Erde seit Beginn der Industrialisierung erwärmt hat (Beobachtung). Als Ursprung führt sie den Anstieg der Treibhausgase durch menschliche Aktivitäten an, vor allem durch die Verbrennung fossiler Energieträger (Ursache). Der Mechanismus ist die Absorption von Infrarotstrahlung, die du aus dem Absorptionsdiagramm kennst. Daraus folgt unter anderem ein Anstieg des Meeresspiegels (Folge). Du prüfst, ob jedes Glied belegt ist und ob die Glieder physikalisch zusammenpassen."
+    ],
+    "formulas": [
+      "Argumentationskette: Beobachtung, Ursache, Mechanismus, Folge",
+      "Mechanismus: Absorption von Infrarotstrahlung durch Treibhausgase",
+      "Aussagearten: Beobachtung, Erklärung, Projektion"
+    ],
+    "sourceIds": ["lp", "ipcc", "uba-climate", "dwd"],
+    "model": "argumentkette",
+    "takeaway": "Eine schlüssige Argumentation verbindet belegte Beobachtungen über einen physikalischen Mechanismus mit Ursache und Folgen.",
+    "quiz": {
+      "question": "Woran erkennst du eine physikalisch schlüssige Argumentation in einer Quelle?",
+      "answer": "Behauptungen werden mit Messungen und einem physikalischen Mechanismus begründet.",
+      "wrong": ["Die Quelle verwendet viele Fachwörter.", "Die Quelle nennt möglichst viele Zahlen ohne Herkunft."],
+      "explanation": "Fachwörter und Zahlen allein beweisen nichts; entscheidend sind Belege und ein passender Mechanismus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen einer Klimaquelle",
+      "instruction": "Ordne jede Aussage der Art zu, die sie in der Argumentation hat.",
+      "categories": ["Beobachtung oder Messung", "Physikalische Erklärung", "Projektion"],
+      "entries": [
+        { "text": "Messreihen zeigen einen Anstieg der CO₂-Konzentration seit der Industrialisierung.", "target": 0, "feedback": "Das ist gemessen." },
+        { "text": "CO₂ absorbiert Infrarotstrahlung und strahlt einen Teil zur Erde zurück.", "target": 1, "feedback": "Das ist der Mechanismus." },
+        { "text": "Bei weiter steigenden Emissionen wird eine stärkere Erwärmung erwartet.", "target": 2, "feedback": "Eine Entwicklung unter Annahmen." },
+        { "text": "Satelliten messen im Absorptionsbereich von CO₂ weniger Abstrahlung ins All.", "target": 0, "feedback": "Auch das ist eine Messung." },
+        { "text": "Wärmeres Meerwasser dehnt sich aus.", "target": 1, "feedback": "Eine physikalische Begründung für den Anstieg des Meeresspiegels." },
+        { "text": "Der Meeresspiegel wird in den kommenden Jahrzehnten weiter steigen.", "target": 2, "feedback": "Eine Aussage über die Zukunft." }
+      ],
+      "conclusion": "Eine gute Auswertung trennt Messungen, Erklärungen und Projektionen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Baue im Modell eine physikalisch schlüssige Kette aus Ursache, Mechanismus und Folge. Erkläre für eine der verworfenen Ursachen, warum sie nicht passt.",
+        "hints": [
+          "Welcher Mechanismus folgt aus dem Absorptionsdiagramm?",
+          "Lies die Begründung unter der Kette."
+        ],
+        "model": "Schlüssig ist: mehr CO₂ aus fossilen Energieträgern, Absorption von Infrarotstrahlung, Meerwasser dehnt sich aus. Wasserdampf aus Kühltürmen passt nicht als Hauptursache, weil er nach wenigen Tagen ausregnet; wie viel Wasserdampf die Luft enthält, hängt vor allem von ihrer Temperatur ab.",
+        "criteria": [
+          "Schlüssige Kette gebildet",
+          "Mechanismus physikalisch benannt",
+          "Eine verworfene Ursache begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Wähle eine der verlinkten Fachquellen (IPCC-Koordinierungsstelle, Umweltbundesamt oder Deutscher Wetterdienst). Entnimm ihr je eine Aussage zu Ursprung und zu Konsequenzen menschlicher Einflüsse auf das Klima mit Fundstelle. Analysiere, ob die Argumentation physikalisch schlüssig ist, und ordne jede Aussage als Beobachtung, Erklärung oder Projektion ein.",
+        "hints": [
+          "Notiere den genauen Abschnitt, aus dem die Aussage stammt.",
+          "Prüfe: Ist der Mechanismus genannt, der Ursache und Wirkung verbindet?"
+        ],
+        "model": "Eine gute Antwort zitiert zwei Aussagen mit Fundstelle, etwa zum Ursprung der zusätzlichen Treibhausgase aus der Verbrennung fossiler Energieträger und zu einer Folge wie dem Anstieg des Meeresspiegels. Sie zeigt, dass die Quelle die Ursache über die Absorption von Infrarotstrahlung mit der Erwärmung verbindet, und unterscheidet gemessene Beobachtungen von Projektionen mit Wahrscheinlichkeitsangaben.",
+        "criteria": [
+          "Zwei Aussagen mit Fundstelle",
+          "Schlüssigkeit am Mechanismus geprüft",
+          "Aussagearten unterschieden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "klimaschutz",
+    "lb": 3,
+    "section": "3.2",
+    "title": "Maßnahmen für den Klimaschutz bewerten",
+    "period": "Ph9 3.2 · Thermischer Energietransport und Einflüsse auf unser Klima",
+    "intro": "Wie viel bringt es, Geräte ganz auszuschalten?",
+    "tracks": ["ANDERE", "NTG"],
+    "paragraphs": [
+      "Klimaschutz bedeutet vor allem, weniger Treibhausgase auszustoßen. Weil ein großer Teil davon bei der Bereitstellung von Energie entsteht, helfen zwei Wege: weniger Energie benötigen und Energie aus Quellen gewinnen, die wenig Treibhausgase verursachen. Maßnahmen gibt es auf persönlicher Ebene, etwa beim Heizen, Fahren und Einschalten von Geräten, und auf gesellschaftlicher Ebene, etwa durch Gesetze, Ausbau erneuerbarer Energien und Infrastruktur.",
+      "Welche Ziele gerade gelten, legen Gesetze und Beschlüsse fest; in Deutschland das Bundes-Klimaschutzgesetz. Diese Ziele und die aktuellen Zahlen recherchierst du in der Quelle selbst, denn sie werden angepasst. Die Physik hilft beim Bewerten: Wie viel Energie spart eine Maßnahme wirklich? Dazu rechnest du mit E = P · t in Kilowattstunden und vergleichst mit dem gesamten Energiebedarf.",
+      "Die Relevanz einer Maßnahme hängt von ihrer Größe, von der Zahl der Menschen, die sie umsetzen, und von ihrer Dauer ab. Eine kleine Einsparung pro Gerät kann bei Millionen Geräten viel ausmachen; eine große einmalige Maßnahme kann wichtiger sein als viele kleine. Gute Diskussionen nennen Kriterien und begründen, warum sie eine Maßnahme für wichtig halten.",
+      "Beispiel: Ein Fernseher braucht im Standby 2 W und ist das ganze Jahr eingesteckt. In einem Jahr sind das E = 2 W · 8760 h = 17 520 Wh ≈ 17,5 kWh. Wird eine 40-W-Lampe, die täglich 5 h leuchtet, durch eine gleich helle Lampe mit 6 W ersetzt, spart man (40 W − 6 W) · 5 h · 365 = 62 050 Wh ≈ 62 kWh im Jahr. Ob das viel ist, zeigt erst der Vergleich mit dem Energiebedarf eines Haushalts, den du recherchierst."
+    ],
+    "formulas": [
+      "E = P · t, Jahr: t = 365 · Stunden pro Tag",
+      "1 kWh = 1000 Wh = 3,6 MJ",
+      "Einsparung = Leistungsunterschied · Betriebsdauer"
+    ],
+    "sourceIds": ["lp", "ksg", "uba-policy", "uba-saving"],
+    "model": "einsparung",
+    "calculation": "einsparung",
+    "takeaway": "Klimaschutzmaßnahmen lassen sich mit E = P · t vergleichen; aktuelle Ziele und Zahlen kommen aus offiziellen Quellen, nicht aus dem Gedächtnis.",
+    "quiz": {
+      "question": "Ein Gerät braucht im Standby 2 W und ist das ganze Jahr eingesteckt. Wie viel Energie ist das pro Jahr ungefähr?",
+      "answer": "Etwa 17,5 kWh",
+      "wrong": ["Etwa 2 kWh", "Etwa 730 kWh"],
+      "explanation": "Ein Jahr hat 8760 h: 2 W · 8760 h = 17 520 Wh ≈ 17,5 kWh."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Persönlich oder gesellschaftlich?",
+      "instruction": "Ordne jede Maßnahme der Ebene zu, auf der sie vor allem umgesetzt wird.",
+      "categories": ["Persönliche Ebene", "Gesellschaftliche Ebene"],
+      "entries": [
+        { "text": "Kurze Wege mit dem Fahrrad statt mit dem Auto fahren", "target": 0, "feedback": "Eine eigene Entscheidung." },
+        { "text": "Wind- und Solaranlagen ausbauen", "target": 1, "feedback": "Dafür braucht es Planung und Gesetze." },
+        { "text": "Geräte ganz ausschalten statt Standby", "target": 0, "feedback": "Das kann jede und jeder sofort tun." },
+        { "text": "Vorgaben zur Dämmung neuer Gebäude", "target": 1, "feedback": "Gesetzliche Regeln." },
+        { "text": "Die Raumtemperatur im Winter etwas senken", "target": 0, "feedback": "Eine Gewohnheit im eigenen Haushalt." },
+        { "text": "Den öffentlichen Nahverkehr ausbauen", "target": 1, "feedback": "Eine Aufgabe von Städten und Ländern." }
+      ],
+      "conclusion": "Beide Ebenen ergänzen sich; viele persönliche Entscheidungen brauchen gesellschaftliche Angebote."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bestimme im Modell den Jahresbedarf eines Ladegeräts mit 5 W, das rund um die Uhr in der Steckdose steckt. Wie viel sparst du, wenn es nur noch 4 h am Tag eingesteckt ist?",
+        "hints": [
+          "E = P · Stunden pro Tag · 365",
+          "Berechne beide Fälle und die Differenz."
+        ],
+        "model": "Rund um die Uhr: 5 W · 24 h · 365 = 43 800 Wh = 43,8 kWh. Bei 4 h am Tag: 5 W · 4 h · 365 = 7300 Wh = 7,3 kWh. Die Einsparung beträgt 36,5 kWh im Jahr.",
+        "criteria": [
+          "Beide Jahresbedarfe berechnet",
+          "Differenz bestimmt",
+          "Einheit kWh korrekt"
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere im Bundes-Klimaschutzgesetz oder beim Umweltbundesamt, welches Ziel Deutschland für die Treibhausgasneutralität festgelegt hat. Stelle zwei persönliche und zwei gesellschaftliche Maßnahmen zusammen, schätze für eine persönliche Maßnahme die Einsparung in kWh ab und diskutiere ihre Relevanz.",
+        "hints": [
+          "Notiere das Ziel mit Fundstelle.",
+          "Vergleiche deine Einsparung mit einer größeren Maßnahme."
+        ],
+        "model": "Eine gute Antwort nennt das recherchierte Ziel mit Paragraf und Stand der Quelle. Persönliche Maßnahmen: Geräte ganz ausschalten, Raumtemperatur senken; gesellschaftliche: Ausbau erneuerbarer Energien, Dämmvorgaben. Eine Abschätzung wie „Standby von 5 W rund um die Uhr vermeiden spart 43,8 kWh im Jahr“ zeigt, dass einzelne Geräte wenig ausmachen, viele Haushalte zusammen aber deutlich mehr; große Hebel liegen beim Heizen, beim Verkehr und bei der Stromerzeugung.",
+        "criteria": [
+          "Ziel mit Quelle angegeben",
+          "Vier Maßnahmen auf zwei Ebenen",
+          "Einsparung berechnet und Relevanz diskutiert"
+        ]
+      }
+    }
+  }
+]
