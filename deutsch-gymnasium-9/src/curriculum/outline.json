@@ -1,0 +1,66 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Rückmeldung, Präsentation, Rhetorik, Gespräch und Debatte",
+			"icon": "◉"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Erzähler, erlebte Rede, Drama, Lyrik, Kommentar und Verfilmung",
+			"icon": "▤"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Kommentar, Erörterung, Gliederung und Interpretation",
+			"icon": "✎"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Klischees, Manipulation, Redewiedergabe, Verdichtung und Komma",
+			"icon": "Aa"
+		},
+		{
+			"id": "mug",
+			"title": "Profilbereich am MuG",
+			"subtitle": "Für das Musische Gymnasium: Gestalten, Wort, Bild und Ton, Werk und eigene Texte",
+			"icon": "♫"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"label": "LehrplanPLUS · Deutsch 9, Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/deutsch"
+		},
+		{
+			"id": "sprache-regelwerk",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+		},
+		{
+			"id": "komma-zusaetze",
+			"label": "Amtliches Regelwerk 2024 · § 72 Komma bei Zusätzen",
+			"url": "https://grammis.ids-mannheim.de/rechtschreibung/6202"
+		},
+		{
+			"id": "kafka",
+			"label": "Franz Kafka · Vor dem Gesetz (1915) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Vor_dem_Gesetz"
+		},
+		{
+			"id": "heine",
+			"label": "Heinrich Heine · Die schlesischen Weber (1847) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Die_schlesischen_Weber"
+		},
+		{
+			"id": "heine-1844",
+			"label": "Heinrich Heine · Die armen Weber (Erstdruck 1844) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Die_armen_Weber"
+		}
+	]
+}

@@ -1,0 +1,1023 @@
+[
+	{
+		"id": "d9-kommentar-schreiben",
+		"stage": "schreiben",
+		"title": "Einen Kommentar schreiben: Grundformen kombinieren",
+		"skill": "Verbinde einen erzählenden Einstieg, einen informierenden Teil und eine klare Argumentation zu einem Kommentar.",
+		"bindings": ["3.1", "3.2"],
+		"paragraphs": [
+			"Ein Kommentar vertritt eine Meinung zu einem aktuellen Anlass. Er kombiniert die Grundformen des Schreibens: Ein kurzer erzählender oder schildernder Einstieg führt anschaulich zum Thema, ein informierender Teil nennt den Sachverhalt, und der argumentierende Hauptteil begründet die Position. Am Schluss steht ein Fazit oder ein Appell.",
+			"Der erzählende Einstieg ist kein Selbstzweck: Er zeigt eine Szene, die das Problem greifbar macht, zum Beispiel: „Kurz vor acht drängen sich zwanzig Räder um drei freie Bügel.“ Danach wechselst du in den sachlichen Ton. Achte darauf, dass jeder Teil seine Aufgabe erfüllt und deine Position im ganzen Text erkennbar bleibt."
+		],
+		"material": "Anlass für die Schülerzeitung: Die Schule plant, den Fahrradständer zu verkleinern, um Platz für Parkplätze des Kollegiums zu schaffen.\nNotizen: Jeden Morgen kommen etwa 150 Schülerinnen und Schüler mit dem Rad. Schon jetzt stehen Räder an Zäunen und Bäumen. Für das Kollegium gibt es 40 Parkplätze, morgens sind meist alle belegt.\nGegenargument: Lehrkräfte mit langem Arbeitsweg brauchen einen Parkplatz.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Ein Kommentar kombiniert Grundformen: Der erzählende Einstieg zeigt das Problem, der informierende Teil den Sachverhalt, der argumentierende Teil begründet die Position.",
+		"lehrplan": "D9 · 3.1 / 3.2",
+		"check": {
+			"wrong": "Er fasst alle Argumente zusammen",
+			"explanation": "Eine kurze Szene macht das Problem anschaulich und weckt Interesse. Die Begründung folgt im argumentierenden Teil."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Einstieg ist für den Kommentar am besten geeignet?",
+				"options": [
+					"„Kurz vor acht schiebt Lina ihr Rad zum dritten Mal um den Ständer: kein Platz. Am Ende kettet sie es an einen Baum.“",
+					"„In diesem Kommentar geht es um Fahrradständer.“",
+					"„Fahrräder gibt es schon seit dem 19. Jahrhundert.“"
+				],
+				"answer": "„Kurz vor acht schiebt Lina ihr Rad zum dritten Mal um den Ständer: kein Platz. Am Ende kettet sie es an einen Baum.“",
+				"feedback": "Die Szene zeigt das Platzproblem anschaulich. Die anderen Sätze kündigen nur an oder schweifen ab."
+			},
+			{
+				"prompt": "Welcher Satz gehört in den informierenden Teil?",
+				"options": [
+					"„Etwa 150 Schülerinnen und Schüler kommen täglich mit dem Rad; für das Kollegium gibt es 40 Parkplätze.“",
+					"„Wer den Ständer verkleinert, hat nichts verstanden!“",
+					"„Lina flucht leise.“"
+				],
+				"answer": "„Etwa 150 Schülerinnen und Schüler kommen täglich mit dem Rad; für das Kollegium gibt es 40 Parkplätze.“",
+				"feedback": "Der informierende Teil nennt Angaben sachlich und ohne Wertung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe zum Anlass einen erzählenden Einstieg von zwei bis drei Sätzen und einen informierenden Absatz mit den Angaben aus den Notizen.",
+				"model": "Einstieg: Kurz vor acht schiebt Lina ihr Rad zum dritten Mal um den Ständer. Kein Bügel ist frei, also kettet sie es an einen Baum. Information: Die Schule plant, den Fahrradständer zu verkleinern, um mehr Parkplätze für das Kollegium zu schaffen. Jeden Morgen kommen etwa 150 Schülerinnen und Schüler mit dem Rad; schon jetzt stehen Räder an Zäunen und Bäumen. Für das Kollegium gibt es 40 Parkplätze, die meist alle belegt sind.",
+				"criteria": ["Anschauliche Szene", "Sachlicher Informationsteil", "Angaben korrekt übernommen"]
+			},
+			"2": {
+				"prompt": "Schreibe den argumentierenden Hauptteil und den Schluss des Kommentars: zwei Argumente, eine Auseinandersetzung mit dem Gegenargument und ein Fazit.",
+				"model": "Den Fahrradständer zu verkleinern, wäre ein Fehler. Erstens reicht der Platz schon heute nicht: Räder an Bäumen werden beschädigt und versperren Wege. Zweitens sollte eine Schule fördern, dass Jugendliche mit dem Rad kommen, weil das gesund ist und den Verkehr vor dem Schulhaus entlastet. Zwar brauchen Lehrkräfte mit langem Arbeitsweg einen Parkplatz; dafür ließe sich aber eine Fahrgemeinschaftsbörse einrichten, statt den Rädern Platz zu nehmen. Mein Fazit: Der Ständer muss bleiben, besser noch wachsen.",
+				"criteria": ["Zwei Argumente", "Gegenargument aufgegriffen", "Klares Fazit"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Grundformen in einem Kommentar",
+			"steps": [
+				{
+					"label": "Erzählen",
+					"text": "Einstieg",
+					"detail": "Eine kurze Szene mit Lina macht das Platzproblem greifbar.",
+					"blocks": [
+						{ "text": "Lina kettet ihr Rad an einen Baum.", "label": "Szene", "tone": "subject" },
+						{ "text": "Problem anschaulich", "label": "Aufgabe", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Informieren",
+					"text": "Sachverhalt",
+					"detail": "Zahlen und Plan der Schule werden sachlich genannt, ohne Wertung.",
+					"blocks": [
+						{ "text": "150 Räder, 40 Parkplätze", "label": "Angaben", "tone": "subject" },
+						{ "text": "sachlicher Ton", "label": "Aufgabe", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Argumentieren",
+					"text": "Hauptteil und Fazit",
+					"detail": "Argumente, Gegenargument und Fazit begründen die Position.",
+					"blocks": [
+						{ "text": "Der Ständer muss bleiben.", "label": "Position", "tone": "subject" },
+						{ "text": "Gründe und Fazit", "label": "Aufgabe", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Der Fahrradständer soll kleiner werden.", "label": "Anlass", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibe einen Kommentar zu einem aktuellen Thema deiner Schule für die Schülerzeitung. Lass eine Partnerperson prüfen, ob die drei Grundformen ihre Aufgabe erfüllen."
+	},
+	{
+		"id": "d9-stilmittel-schreiben",
+		"stage": "schreiben",
+		"title": "Sprachliche Mittel beim Schreiben gezielt einsetzen",
+		"skill": "Setze Tempuswechsel, Übertreibung und rhetorische Frage bewusst und sparsam ein.",
+		"bindings": ["3.1"],
+		"paragraphs": [
+			"Beim Schreiben kannst du sprachliche Mittel gezielt nutzen. Ein Tempuswechsel vom Präteritum ins Präsens, das szenische Präsens, rückt den Höhepunkt einer Erzählung nah heran. Eine Übertreibung, die Hyperbel, macht ein Gefühl oder ein Problem drastisch deutlich: „Ich habe tausendmal gewartet.“ Eine rhetorische Frage bindet Leserinnen und Leser in einen argumentierenden Text ein.",
+			"Wirkung entsteht durch gezielten und sparsamen Einsatz. Ein Tempuswechsel wirkt nur am Höhepunkt, nicht in jedem Absatz; eine Übertreibung passt in eine Erzählung oder Glosse, in einem sachlichen Bericht wirkt sie unseriös. Frage dich bei jedem Mittel: Welche Wirkung will ich erreichen, und passt sie zur Textsorte?"
+		],
+		"material": "Entwurf einer Erzählung: „Der Bus fuhr um die Ecke. Ich rannte los. Meine Tasche schlug gegen meine Beine. Die Türen schlossen sich gerade, als ich ankam.“\nEntwurf eines Leserbriefs: „Die Bushaltestelle ist zu weit von der Schule entfernt. Viele kommen deshalb bei Regen nass und zu spät an.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Setze ein sprachliches Mittel nur dort ein, wo es eine Wirkung hat, und prüfe, ob es zur Textsorte passt.",
+		"lehrplan": "D9 · 3.1",
+		"check": {
+			"wrong": "Er macht den Text sachlicher",
+			"explanation": "Das szenische Präsens lässt den Höhepunkt so wirken, als geschähe er gerade jetzt."
+		},
+		"cases": [
+			{
+				"prompt": "An welcher Stelle des Erzählentwurfs passt ein Wechsel ins Präsens am besten?",
+				"options": [
+					"Beim Satz über die sich schließenden Türen, dem Höhepunkt",
+					"Beim ersten Satz, damit alles spannend ist",
+					"Nirgends, weil ein Tempuswechsel immer falsch ist"
+				],
+				"answer": "Beim Satz über die sich schließenden Türen, dem Höhepunkt",
+				"feedback": "Der Wechsel wirkt am stärksten am Höhepunkt. Am Anfang würde er verpuffen."
+			},
+			{
+				"prompt": "Welche Ergänzung des Leserbriefs nutzt eine rhetorische Frage passend?",
+				"options": [
+					"„Wer will schon jeden Morgen zwanzig Minuten durch den Regen laufen?“",
+					"„Die Haltestelle ist eine Million Kilometer entfernt!“",
+					"„Gestern regnete es.“"
+				],
+				"answer": "„Wer will schon jeden Morgen zwanzig Minuten durch den Regen laufen?“",
+				"feedback": "Die Frage legt Zustimmung nahe. Die maßlose Übertreibung würde den Leserbrief unseriös machen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe den Erzählentwurf so um, dass der Höhepunkt im szenischen Präsens steht und eine Übertreibung die Hektik zeigt.",
+				"model": "Der Bus fuhr um die Ecke. Ich rannte los, meine Tasche schlug gegen meine Beine. Jetzt renne ich, so schnell ich in meinem ganzen Leben noch nie gerannt bin. Die Türen schließen sich – genau vor meiner Nase.",
+				"criteria": ["Präsens erst am Höhepunkt", "Eine Übertreibung", "Wirkung bleibt glaubwürdig"]
+			},
+			"2": {
+				"prompt": "Ergänze den Leserbrief um eine rhetorische Frage und ein zweites gezielt gewähltes Mittel. Begründe bei beiden, warum sie zur Textsorte passen.",
+				"model": "Ergänzung: „Wer will schon jeden Morgen zwanzig Minuten durch den Regen laufen? Eine Haltestelle direkt vor der Schule würde dieses Problem mit einem Schlag lösen.“ Die rhetorische Frage bindet die Leser ein und legt Zustimmung nahe; das passt zum argumentierenden Leserbrief. „Mit einem Schlag“ ist eine bildhafte Zuspitzung, die den Vorschlag einprägsam macht, ohne die Fakten zu verfälschen.",
+				"criteria": ["Rhetorische Frage passend", "Zweites Mittel benannt", "Bezug zur Textsorte"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Satz, drei Gestaltungen",
+			"steps": [
+				{
+					"label": "Präteritum",
+					"text": "Bericht",
+					"detail": "Im Präteritum bleibt der Höhepunkt auf Abstand: ruhig und erzählt.",
+					"blocks": [
+						{ "text": "Die Türen schlossen sich.", "label": "Präteritum", "tone": "subject" },
+						{ "text": "Abstand", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Szenisches Präsens",
+					"text": "Höhepunkt",
+					"detail": "Der Wechsel ins Präsens zieht die Leserin mitten in den Moment.",
+					"blocks": [
+						{ "text": "Die Türen schließen sich.", "label": "Präsens", "tone": "subject" },
+						{ "text": "unmittelbare Nähe", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Übertreibung",
+					"text": "Hyperbel",
+					"detail": "Die Übertreibung macht die Verzweiflung spürbar, darf aber nicht jeden Satz prägen.",
+					"blocks": [
+						{ "text": "so schnell wie noch nie in meinem Leben", "label": "Hyperbel", "tone": "subject" },
+						{ "text": "drastisches Gefühl", "label": "Wirkung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Der Bus fährt ab.", "label": "Situation", "tone": "subject" }]
+			}
+		},
+		"extension": "Überarbeite eine eigene Erzählung oder Glosse: Markiere, wo du ein sprachliches Mittel bewusst einsetzt, und streiche eines, das keine Wirkung hat."
+	},
+	{
+		"id": "d9-zitieren-belegen",
+		"stage": "schreiben",
+		"title": "Material und Zitate richtig in eigene Texte einbauen",
+		"skill": "Übernimm Informationen, Aussagen und Zitate zielführend, sprachlich und formal richtig und mit Quellenangabe.",
+		"bindings": ["3.1"],
+		"paragraphs": [
+			"Wenn du mit Material schreibst, übernimmst du Informationen auf drei Arten: als direktes Zitat in Anführungszeichen, als indirekte Wiedergabe im Konjunktiv oder als Paraphrase mit eigenen Worten. In jedem Fall nennst du die Quelle, zum Beispiel „(M2, Z. 3)“. Ein Zitat muss wörtlich stimmen; Auslassungen kennzeichnest du mit drei Punkten in eckigen Klammern: […]",
+			"Ein Zitat muss sich grammatisch in deinen Satz einfügen. Änderst du dabei einen Buchstaben oder eine Endung, setzt du die Änderung in eckige Klammern: Der Text stellt fest, dass „[v]iele Jugendliche […] weniger als acht Stunden“ schlafen (M2, Z. 1). Wähle nur Zitate, die deine Aussage wirklich stützen, und erkläre danach, was sie zeigen. Ein Zitat ohne Erklärung bleibt ein Fremdkörper."
+		],
+		"material": "M2 · Auszug aus einem Sachtext (eigener Text):\nZeile 1: Viele Jugendliche schlafen unter der Woche weniger als acht Stunden.\nZeile 2: Wer abends lange auf das Handy schaut, schläft oft später ein.\nZeile 3: Schulen mit späterem Unterrichtsbeginn berichten von wacheren Schülerinnen und Schülern.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Zitiere wörtlich, kennzeichne Auslassungen und Änderungen mit eckigen Klammern und nenne immer die Quelle. Erkläre jedes Zitat.",
+		"lehrplan": "D9 · 3.1",
+		"check": {
+			"wrong": "Gar nicht, weil man Zitate frei kürzen darf",
+			"explanation": "Drei Punkte in eckigen Klammern zeigen, dass im Original an dieser Stelle etwas steht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Übernahme ist formal richtig?",
+				"options": [
+					"Laut M2 schlafen Jugendliche oft später ein, wenn sie abends lange aufs Handy schauen (M2, Z. 2).",
+					"Jugendliche schauen abends lange aufs Handy, deshalb sind sie faul.",
+					"„Wer abends lange auf das Handy schaut, schläft immer später ein.“ (M2)"
+				],
+				"answer": "Laut M2 schlafen Jugendliche oft später ein, wenn sie abends lange aufs Handy schauen (M2, Z. 2).",
+				"feedback": "Die Paraphrase gibt den Inhalt richtig wieder und nennt die Zeile. Das dritte Zitat verfälscht „oft“ zu „immer“."
+			},
+			{
+				"prompt": "Welches Zitat stützt die Forderung nach einem späteren Unterrichtsbeginn am besten?",
+				"options": [
+					"„Schulen mit späterem Unterrichtsbeginn berichten von wacheren Schülerinnen und Schülern.“ (M2, Z. 3)",
+					"„Wer abends lange auf das Handy schaut, schläft oft später ein.“ (M2, Z. 2)",
+					"„Viele Jugendliche“ (M2, Z. 1)"
+				],
+				"answer": "„Schulen mit späterem Unterrichtsbeginn berichten von wacheren Schülerinnen und Schülern.“ (M2, Z. 3)",
+				"feedback": "Nur dieses Zitat spricht direkt über den Unterrichtsbeginn. Zielführend zitieren heißt, die passende Stelle zu wählen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Baue die Aussage aus Zeile 1 auf zwei Arten in einen eigenen Satz ein: einmal als direktes Zitat, einmal als Paraphrase. Gib jeweils die Quelle an.",
+				"model": "Direktes Zitat: Der Text stellt fest: „Viele Jugendliche schlafen unter der Woche weniger als acht Stunden“ (M2, Z. 1). Paraphrase: Nach M2 bekommen viele Jugendliche an Schultagen nicht einmal acht Stunden Schlaf (M2, Z. 1).",
+				"criteria": ["Zitat wörtlich", "Paraphrase mit eigenen Worten", "Quelle zweimal angegeben"]
+			},
+			"2": {
+				"prompt": "Schreibe einen Absatz für eine Erörterung zur Frage „Sollte der Unterricht später beginnen?“. Nutze ein gekürztes Zitat mit Auslassung, erkläre, was es zeigt, und gib die Quelle an.",
+				"model": "Ein späterer Unterrichtsbeginn könnte die Konzentration verbessern. So berichten „Schulen mit späterem Unterrichtsbeginn […] von wacheren Schülerinnen und Schülern“ (M2, Z. 3). Das zeigt, dass die Uhrzeit des Unterrichts beeinflussen kann, wie aufmerksam Jugendliche sind. Wer wacher ist, kann besser mitarbeiten.",
+				"criteria": ["Auslassung richtig gekennzeichnet", "Zitat erklärt", "Quelle angegeben"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Drei Arten, Material zu übernehmen",
+			"steps": [
+				{
+					"label": "Direktes Zitat",
+					"text": "wörtlich",
+					"detail": "Der Wortlaut steht in Anführungszeichen, danach folgt die Quelle.",
+					"blocks": [
+						{ "text": "„Viele Jugendliche schlafen …“", "label": "Zitat", "tone": "subject" },
+						{ "text": "(M2, Z. 1)", "label": "Quelle", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Indirekte Wiedergabe",
+					"text": "Konjunktiv",
+					"detail": "Die Aussage steht im Konjunktiv; „schliefen“ ersetzt den Konjunktiv I, der hier wie der Indikativ klingt.",
+					"blocks": [
+						{ "text": "Der Text sagt, viele Jugendliche schliefen weniger als acht Stunden", "label": "Konjunktiv", "tone": "subject" },
+						{ "text": "(M2, Z. 1)", "label": "Quelle", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Paraphrase",
+					"text": "eigene Worte",
+					"detail": "Der Inhalt wird mit eigenen Worten wiedergegeben; die Quelle bleibt nötig.",
+					"blocks": [
+						{ "text": "Viele bekommen an Schultagen keine acht Stunden Schlaf", "label": "Paraphrase", "tone": "subject" },
+						{ "text": "(M2, Z. 1)", "label": "Quelle", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "M2, Zeile 1", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Übernimm in deiner nächsten Erörterung jede Information mit Quellenangabe. Lass eine Partnerperson prüfen, ob deine Zitate wörtlich stimmen."
+	},
+	{
+		"id": "d9-ideen-entfaltung",
+		"stage": "schreiben",
+		"title": "Ideen sammeln, ordnen und thematisch entfalten",
+		"skill": "Sammle Ideen, ordne sie mit einem passenden Ordnungssystem und wähle die thematische Entfaltung für deine Textsorte.",
+		"bindings": ["3.2"],
+		"paragraphs": [
+			"Am Anfang eines Textes sammelst du Ideen, etwa mit einem Cluster, einer Mindmap oder einer Stichwortliste. Danach ordnest du sie: Eine Mindmap ordnet nach Oberbegriffen, eine Tabelle nach Pro und Contra, ein Zeitstrahl nach der Reihenfolge. Welches Ordnungssystem passt, hängt vom Schreibauftrag und von deinen Adressaten ab.",
+			"Die thematische Entfaltung beschreibt, wie ein Text sein Thema entwickelt: deskriptiv, also beschreibend, narrativ, also erzählend in zeitlicher Folge, explikativ, also erklärend mit Ursache und Wirkung, oder argumentativ, also begründend mit These und Argumenten. Eine Erörterung entfaltet ihr Thema argumentativ, eine Vorgangsbeschreibung deskriptiv. Einzelne Absätze können dabei auch eine andere Entfaltung haben."
+		],
+		"material": "Schreibauftrag: „Verfasse für die Elternzeitung einen Text, der begründet, warum unsere Schule einen Wasserspender bekommen soll.“\nIdeensammlung im Cluster: Plastikflaschen sparen · Leitungswasser ist kontrolliert · Konzentration braucht Flüssigkeit · Kosten für Gerät und Wartung · Standort in der Aula · Hygiene: Wer reinigt? · Schulen in der Nachbarstadt haben schon einen.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Ordne Ideen mit einem System, das zu Auftrag und Adressaten passt. Wähle die thematische Entfaltung nach der Textsorte und plane sie Absatz für Absatz.",
+		"lehrplan": "D9 · 3.2",
+		"check": {
+			"wrong": "Deskriptiv",
+			"explanation": "Eine Erörterung entwickelt ihr Thema mit These und Argumenten, also argumentativ."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Ordnungssystem passt zu den Ideen für den Elterntext?",
+				"options": [
+					"Eine Tabelle mit Gründen dafür und offenen Fragen",
+					"Ein Zeitstrahl nach Uhrzeiten",
+					"Eine alphabetische Liste"
+				],
+				"answer": "Eine Tabelle mit Gründen dafür und offenen Fragen",
+				"feedback": "Der Text soll begründen und Einwände klären. Eine Tabelle trennt beides übersichtlich."
+			},
+			{
+				"prompt": "Welche thematische Entfaltung passt zum Schreibauftrag?",
+				"options": [
+					"Argumentativ, mit erklärenden Teilen",
+					"Narrativ, als Erlebniserzählung",
+					"Deskriptiv, als Gerätebeschreibung"
+				],
+				"answer": "Argumentativ, mit erklärenden Teilen",
+				"feedback": "Der Auftrag verlangt eine Begründung. Erklärende Absätze können zeigen, warum Trinken die Konzentration fördert."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Ideen aus dem Cluster in eine Tabelle mit den Spalten „Gründe dafür“ und „Fragen und Einwände“.",
+				"model": "Gründe dafür: Plastikflaschen sparen; Leitungswasser ist kontrolliert; Konzentration braucht Flüssigkeit; Schulen in der Nachbarstadt haben schon einen. Fragen und Einwände: Kosten für Gerät und Wartung; Hygiene, also wer reinigt; Standort in der Aula.",
+				"criteria": ["Alle Ideen zugeordnet", "Zuordnung stimmig", "Einwände getrennt"]
+			},
+			"2": {
+				"prompt": "Plane den Elterntext: Nenne für Einleitung, drei Absätze im Hauptteil und Schluss jeweils den Inhalt und die thematische Entfaltung.",
+				"model": "Einleitung, narrativ: eine kurze Szene aus der Hitzewoche, als viele keine Flasche dabeihatten. Hauptteil, Absatz 1, explikativ: warum ausreichend Trinken die Konzentration fördert. Absatz 2, argumentativ: Ein Spender spart Plastikflaschen und bietet kontrolliertes Leitungswasser. Absatz 3, argumentativ: Einwände zu Kosten und Hygiene aufgreifen und Lösungen nennen, etwa einen Wartungsvertrag. Schluss, argumentativ: Bitte an den Elternbeirat, den Antrag zu unterstützen.",
+				"criteria": ["Alle Teile geplant", "Entfaltung je Teil", "Passend für Eltern"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Thema, drei Entfaltungen",
+			"steps": [
+				{
+					"label": "Narrativ",
+					"text": "erzählend",
+					"detail": "In zeitlicher Folge: Eine Szene aus der Hitzewoche führt zum Thema.",
+					"blocks": [
+						{ "text": "In der Hitzewoche hatte Ben keine Flasche dabei …", "label": "narrativ", "tone": "subject" },
+						{ "text": "zeitliche Folge", "label": "Ordnung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Explikativ",
+					"text": "erklärend",
+					"detail": "Ursache und Wirkung: Warum fördert ausreichendes Trinken die Konzentration?",
+					"blocks": [
+						{ "text": "Wer zu wenig trinkt, ermüdet schneller.", "label": "explikativ", "tone": "subject" },
+						{ "text": "Ursache und Wirkung", "label": "Ordnung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Argumentativ",
+					"text": "begründend",
+					"detail": "These und Argumente: Die Schule soll einen Wasserspender bekommen.",
+					"blocks": [
+						{ "text": "Ein Spender spart Plastikflaschen.", "label": "argumentativ", "tone": "subject" },
+						{ "text": "These und Begründung", "label": "Ordnung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ein Wasserspender für die Schule", "label": "Thema", "tone": "subject" }]
+			}
+		},
+		"extension": "Plane deinen nächsten Schulaufsatz mit einem Ordnungssystem deiner Wahl und notiere am Rand die Entfaltung jedes Absatzes."
+	},
+	{
+		"id": "d9-informieren-material",
+		"stage": "schreiben",
+		"title": "Mit Material informieren und Begriffe erklären",
+		"skill": "Werte Text und Grafik aus und schreibe einen informierenden Text, der Begriffe und Sachverhalte erklärt.",
+		"bindings": ["3.2", "2.3"],
+		"paragraphs": [
+			"Ein informierender Text verschafft Leserinnen und Lesern Orientierung zu einem Sachthema. Du wertest dazu Materialien aus, etwa einen Sachtext, eine Grafik oder selbst recherchierte Quellen, und wählst nur aus, was zur Leitfrage passt. Fachbegriffe erklärst du beim ersten Gebrauch, zum Beispiel mit einem Einschub: „Lebensmittelverschwendung, also das Wegwerfen noch essbarer Lebensmittel, …“",
+			"Zahlen aus einer Grafik gibst du genau wieder und nennst die Bezugsgröße: Was wurde wann und bei wem gezählt? Vergleiche helfen beim Verstehen („mehr als dreimal so viele wie“). Prüfe vor dem Schreiben, ob deine Aussage wirklich aus dem Material folgt. Deine eigene Meinung gehört nicht in einen informierenden Text."
+		],
+		"material": "M1 · Grafik einer Zählung in der Schule (fiktive Werte): weggeworfene Pausenbrote in der Woche vom 9. bis 13. November, gezählt in den Mülleimern der Klassen 5 bis 10. Montag 12, Dienstag 18, Mittwoch 9, Donnerstag 24, Freitag 30.\nM2 · Notiz der Schülervertretung: „Am Donnerstag und am Freitag gab es in der Mensa jeweils ein Pausenangebot mit Brezen.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Gib Zahlen mit Bezugsgröße genau wieder und erkläre Fachbegriffe. Trenne, was das Material zeigt, von dem, was du nur vermutest.",
+		"lehrplan": "D9 · 3.2 / 2.3",
+		"check": {
+			"wrong": "Genaue Zahlen mit Bezugsgröße",
+			"explanation": "Ein informierender Text bleibt sachlich. Deine Meinung gehört in einen Kommentar oder eine Erörterung."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz gibt die Grafik richtig wieder?",
+				"options": [
+					"Am Freitag wurden mit 30 die meisten Pausenbrote weggeworfen, am Mittwoch mit 9 die wenigsten.",
+					"Jeden Tag wurden 30 Pausenbrote weggeworfen.",
+					"Am Montag wurde kein Pausenbrot weggeworfen."
+				],
+				"answer": "Am Freitag wurden mit 30 die meisten Pausenbrote weggeworfen, am Mittwoch mit 9 die wenigsten.",
+				"feedback": "Der Satz nennt Höchst- und Tiefstwert richtig. Am Montag waren es 12."
+			},
+			{
+				"prompt": "Was darfst du aus M1 und M2 zusammen schließen?",
+				"options": [
+					"An den Tagen mit Brezenangebot wurden mehr Brote weggeworfen; ob das die Ursache ist, zeigt das Material nicht.",
+					"Das Brezenangebot ist die Ursache für alle weggeworfenen Brote.",
+					"Die Mensa sollte geschlossen werden."
+				],
+				"answer": "An den Tagen mit Brezenangebot wurden mehr Brote weggeworfen; ob das die Ursache ist, zeigt das Material nicht.",
+				"feedback": "Ein zeitliches Zusammentreffen beweist keine Ursache. Die dritte Aussage ist eine Meinung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe drei Sätze zur Grafik: Nenne Thema und Bezugsgröße, den höchsten und den niedrigsten Wert und die Gesamtzahl der Woche.",
+				"model": "Die Grafik zeigt, wie viele Pausenbrote in der Woche vom 9. bis 13. November in den Klassen 5 bis 10 weggeworfen wurden. Am Freitag waren es mit 30 die meisten, am Mittwoch mit 9 die wenigsten. Insgesamt wurden in dieser Woche 93 Pausenbrote weggeworfen.",
+				"criteria": ["Thema und Bezugsgröße", "Höchst- und Tiefstwert", "Gesamtzahl 93"]
+			},
+			"2": {
+				"prompt": "Verfasse für die Schülerzeitung einen informierenden Absatz zur Leitfrage „Wie viel Essen wird bei uns weggeworfen?“. Erkläre den Begriff Lebensmittelverschwendung, nutze M1 und M2 und trenne Befund und Vermutung.",
+				"model": "Lebensmittelverschwendung, also das Wegwerfen noch essbarer Lebensmittel, gibt es auch an unserer Schule. In dieser Woche fanden sich in den Mülleimern der Klassen 5 bis 10 insgesamt 93 Pausenbrote, allein am Freitag 30. Am Donnerstag und Freitag, als die Mensa Brezen anbot, waren es mit 24 und 30 die höchsten Werte. Ob das Angebot die Ursache ist, lässt sich aus der Zählung nicht sicher ablesen; dazu wäre eine längere Zählung nötig.",
+				"criteria": ["Begriff erklärt", "Zahlen korrekt", "Befund und Vermutung getrennt"]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Weggeworfene Pausenbrote vom 9. bis 13. November",
+			"chart": {
+				"unit": "Weggeworfene Pausenbrote",
+				"max": 30,
+				"ticks": [0, 10, 20, 30],
+				"bars": [
+					{ "label": "Montag", "value": 12 },
+					{ "label": "Dienstag", "value": 18 },
+					{ "label": "Mittwoch", "value": 9 },
+					{ "label": "Donnerstag", "value": 24 },
+					{ "label": "Freitag", "value": 30 }
+				],
+				"emphasis": [[4], [2, 4], [3, 4]]
+			},
+			"steps": [
+				{
+					"label": "Höchstwert",
+					"text": "Freitag",
+					"detail": "Der Freitag hat mit 30 den höchsten Wert der Woche.",
+					"blocks": [
+						{ "text": "Freitag: 30", "label": "Höchstwert", "tone": "subject" },
+						{ "text": "von 93 in der Woche", "label": "Bezug", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Vergleich",
+					"text": "Mittwoch und Freitag",
+					"detail": "Am Freitag wurden mehr als dreimal so viele Brote weggeworfen wie am Mittwoch.",
+					"blocks": [
+						{ "text": "9 und 30", "label": "Werte", "tone": "subject" },
+						{ "text": "mehr als dreimal so viele", "label": "Vergleich", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Zusammenhang",
+					"text": "Brezenangebot",
+					"detail": "Donnerstag und Freitag fallen mit dem Brezenangebot zusammen; eine Ursache beweist das nicht.",
+					"blocks": [
+						{ "text": "Donnerstag 24, Freitag 30", "label": "Befund", "tone": "subject" },
+						{ "text": "Ursache nur vermutet", "label": "Vorsicht", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "M1 und M2", "label": "Material", "tone": "subject" }]
+			}
+		},
+		"extension": "Recherchiere eine verlässliche Quelle zur Lebensmittelverschwendung in Deutschland, notiere Herausgeber und Datum und ergänze deinen Text um eine Angabe mit Quellenangabe."
+	},
+	{
+		"id": "d9-literarischen-text-deuten",
+		"stage": "schreiben",
+		"title": "Über einen literarischen Text informieren und ihn deuten",
+		"skill": "Stelle Inhalt, Aufbau und Gestaltung im Zusammenhang dar und formuliere eine begründete erste Deutungshypothese.",
+		"bindings": ["3.2"],
+		"paragraphs": [
+			"Wenn du einen literarischen Text untersuchst, informierst du zuerst in einem Basissatz über Autor, Titel, Textsorte, Erscheinungsjahr und Thema. Dann gibst du den Inhalt knapp wieder und beschreibst den Aufbau. Danach untersuchst du ausgewählte Gestaltungsmittel, immer mit Zitat und Funktion.",
+			"Eine Deutungshypothese ist eine begründete Vermutung über die Aussage des ganzen Textes. Du formulierst sie vorsichtig, etwa: „Die Parabel lässt sich so verstehen, dass …“, und stützt sie mit dem Zusammenwirken von Inhalt, Aufbau und Gestaltung. Eine gute Hypothese ist am Text prüfbar: Textstellen können sie bestätigen oder widerlegen."
+		],
+		"material": "Notizen zu Franz Kafkas „Vor dem Gesetz“ (1915):\nInhalt: Ein Mann vom Lande bittet einen Türhüter um Eintritt in das Gesetz, wartet nach dessen Verbot sein Leben lang vor dem offenen Tor und erfährt sterbend, dass der Eingang nur für ihn bestimmt war.\nAufbau: kurze Ausgangslage, lange Zeit des Wartens, Schlussdialog mit überraschender Pointe.\nGestaltung: Erzählung im Präsens; Steigerung „einer mächtiger als der andere“; am Ende ein Glanz, „der unverlöschlich aus der Türe des Gesetzes bricht“.",
+		"materialLabel": "Arbeitsnotizen",
+		"sourceIds": ["lehrplan", "kafka"],
+		"takeaway": "Informiere im Basissatz, beschreibe Inhalt und Aufbau und untersuche Mittel mit Zitat und Funktion. Formuliere eine prüfbare Deutungshypothese.",
+		"lehrplan": "D9 · 3.2",
+		"check": {
+			"wrong": "Die Meinung, ob der Text gefällt",
+			"explanation": "Eine Deutungshypothese sagt, was der ganze Text bedeuten könnte, und lässt sich an Textstellen prüfen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Deutungshypothese ist am Text prüfbar?",
+				"options": [
+					"„Die Parabel lässt sich so verstehen, dass der Mann seine Möglichkeit verpasst, weil er fremder Macht mehr glaubt als sich selbst.“",
+					"„Kafka hatte beim Schreiben bestimmt schlechte Laune.“",
+					"„Die Parabel ist langweilig, weil nichts passiert.“"
+				],
+				"answer": "„Die Parabel lässt sich so verstehen, dass der Mann seine Möglichkeit verpasst, weil er fremder Macht mehr glaubt als sich selbst.“",
+				"feedback": "Diese Hypothese bezieht sich auf das Verhalten des Mannes und lässt sich an Textstellen prüfen."
+			},
+			{
+				"prompt": "Wie stützt der Aufbau diese Hypothese?",
+				"options": [
+					"Die lange Wartezeit und die Pointe am Schluss zeigen erst am Ende, was der Mann verpasst hat.",
+					"Der Text hat einen Titel.",
+					"Der Text ist in Absätze gegliedert."
+				],
+				"answer": "Die lange Wartezeit und die Pointe am Schluss zeigen erst am Ende, was der Mann verpasst hat.",
+				"feedback": "Die Pointe deutet die ganze Wartezeit neu. So arbeiten Aufbau und Aussage zusammen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe einen Basissatz zu Kafkas „Vor dem Gesetz“ und beschreibe den Aufbau in zwei Sätzen.",
+				"model": "In Franz Kafkas Parabel „Vor dem Gesetz“ aus dem Jahr 1915 geht es um einen Mann, der sein Leben lang vergeblich auf den Eintritt in das Gesetz wartet. Der Text beginnt mit einer kurzen Ausgangslage, in der der Türhüter den Eintritt verweigert. Es folgt eine lange Zeit des Wartens, und ein knapper Schlussdialog endet mit einer überraschenden Pointe.",
+				"criteria": ["Alle Angaben im Basissatz", "Aufbau in Abschnitten", "Sachlich im Präsens"]
+			},
+			"2": {
+				"prompt": "Formuliere eine Deutungshypothese und stütze sie mit einem Inhaltselement, einem Aufbauelement und einem Gestaltungsmittel mit Zitat.",
+				"model": "Deutungshypothese: Die Parabel lässt sich so verstehen, dass der Mann seine eigene Möglichkeit verpasst, weil er der Macht des Türhüters mehr glaubt als dem offenen Tor. Inhalt: Das Tor steht offen, doch der Mann wartet auf eine Erlaubnis. Aufbau: Die lange Wartezeit endet erst in der Pointe, dass der Eingang „nur für dich bestimmt“ war. Gestaltung: Die Steigerung „einer mächtiger als der andere“ zeigt, wie die Angst vor immer größerer Macht den Mann lähmt.",
+				"criteria": ["Hypothese vorsichtig formuliert", "Inhalt, Aufbau und Gestaltung", "Zitat mit Funktion"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Befund zur Deutung",
+			"steps": [
+				{
+					"label": "Inhalt",
+					"text": "Was geschieht?",
+					"detail": "Der Mann wartet vor einem offenen Tor auf eine Erlaubnis.",
+					"blocks": [
+						{ "text": "offenes Tor, langes Warten", "label": "Inhalt", "tone": "subject" },
+						{ "text": "Ist eine Erlaubnis nötig?", "label": "Frage", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Aufbau",
+					"text": "Wie ist es geordnet?",
+					"detail": "Die Pointe am Schluss deutet alles Vorherige neu.",
+					"blocks": [
+						{ "text": "Warten, dann Pointe", "label": "Aufbau", "tone": "subject" },
+						{ "text": "„nur für dich bestimmt“", "label": "Wendung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Hypothese",
+					"text": "Was bedeutet es?",
+					"detail": "Die Hypothese verbindet Inhalt, Aufbau und Gestaltung zu einer prüfbaren Aussage.",
+					"blocks": [
+						{ "text": "verpasste eigene Möglichkeit", "label": "Deutungshypothese", "tone": "subject" },
+						{ "text": "am Text prüfbar", "label": "Anspruch", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„Vor dem Gesetz“", "label": "Parabel", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibe zu einem Text aus deinem Lesebuch eine vollständige Untersuchung. Lass eine Partnerperson prüfen, ob deine Hypothese durch Textstellen gestützt ist."
+	},
+	{
+		"id": "d9-eroertern-material",
+		"stage": "schreiben",
+		"title": "Materialgestützt erörtern: Einleitung, Belege und Schluss",
+		"skill": "Erörtere eine Frage unter Bezugnahme auf Material, erkläre Sachverhalte und formuliere eine abwägende Schlussfolgerung.",
+		"bindings": ["3.2"],
+		"paragraphs": [
+			"In einer materialgestützten Erörterung beantwortest du eine Frage, indem du Argumente entwickelst und mit Material belegst. Die Einleitung führt zum Thema hin, etwa mit einem aktuellen Anlass, und endet mit der Erörterungsfrage. Im Hauptteil erklärst du Sachverhalte, die deine Leser zum Verständnis brauchen, und baust Belege aus dem Material mit Quellenangabe ein.",
+			"Der Schluss wägt ab: Er fasst das Ergebnis zusammen, gewichtet die Argumente und macht deinen Standpunkt deutlich, zum Beispiel: „Insgesamt überwiegen für mich die Vorteile, weil …“. Ein Ausblick oder eine Forderung kann folgen. Neue Argumente gehören nicht in den Schluss."
+		],
+		"material": "Frage: „Sollte an unserer Schule ein Tag pro Woche ohne Hausaufgaben eingeführt werden?“\nM1 · Umfrage der Schülervertretung: 68 von 100 befragten Schülerinnen und Schülern wünschen sich einen Tag ohne Hausaufgaben.\nM2 · Aussage einer Lehrerin: „Übung nach dem Unterricht festigt das Gelernte, aber sie muss nicht jeden Tag stattfinden.“\nM3 · Elternbrief: Viele Familien wünschen sich mehr gemeinsame Zeit am Nachmittag.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Die Einleitung führt zur Frage, der Hauptteil belegt Argumente mit Material und Quellenangabe, der Schluss wägt ab und zeigt deinen Standpunkt ohne neues Argument.",
+		"lehrplan": "D9 · 3.2",
+		"check": {
+			"wrong": "Der eigene Standpunkt",
+			"explanation": "Der Schluss bündelt und gewichtet, was du im Hauptteil begründet hast. Ein neues Argument bliebe dort unbegründet."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz baut M1 korrekt als Beleg ein?",
+				"options": [
+					"Der Wunsch ist verbreitet: 68 von 100 Befragten möchten einen Tag ohne Hausaufgaben (M1).",
+					"Alle wollen keine Hausaufgaben mehr (M1).",
+					"Die Umfrage ist sowieso unwichtig."
+				],
+				"answer": "Der Wunsch ist verbreitet: 68 von 100 Befragten möchten einen Tag ohne Hausaufgaben (M1).",
+				"feedback": "Die Zahl wird genau wiedergegeben und mit Quelle belegt. „Alle“ verfälscht die Umfrage."
+			},
+			{
+				"prompt": "Welcher Schlusssatz wägt ab und zeigt den Standpunkt?",
+				"options": [
+					"„Insgesamt überwiegen für mich die Vorteile, weil ein freier Tag Erholung schafft und Übung an den anderen Tagen möglich bleibt.“",
+					"„Außerdem könnte man noch die Ferien verlängern.“",
+					"„Das muss jeder selbst wissen.“"
+				],
+				"answer": "„Insgesamt überwiegen für mich die Vorteile, weil ein freier Tag Erholung schafft und Übung an den anderen Tagen möglich bleibt.“",
+				"feedback": "Der Satz gewichtet und begründet den Standpunkt. Die Ferien wären ein neues Thema, der dritte Satz weicht aus."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine Einleitung zur Frage, die von M1 als Anlass ausgeht und mit der Erörterungsfrage endet.",
+				"model": "Bei einer Umfrage der Schülervertretung wünschten sich 68 von 100 Befragten einen Tag in der Woche ohne Hausaufgaben (M1). Auch viele Familien hoffen auf mehr gemeinsame Zeit am Nachmittag (M3). Es stellt sich deshalb die Frage, ob an unserer Schule ein Tag pro Woche ohne Hausaufgaben eingeführt werden sollte.",
+				"criteria": ["Anlass aus dem Material", "Quellenangabe", "Endet mit der Frage"]
+			},
+			"2": {
+				"prompt": "Schreibe einen Argumentationsabsatz mit einem Beleg aus M2 und einen abwägenden Schluss.",
+				"model": "Ein hausaufgabenfreier Tag muss das Lernen nicht schwächen. Eine Lehrerin betont, dass Übung das Gelernte festigt, „aber sie muss nicht jeden Tag stattfinden“ (M2). Wer an vier Tagen übt, wiederholt also weiterhin regelmäßig und gewinnt am fünften Tag Zeit zur Erholung. Schluss: Insgesamt überwiegen für mich die Vorteile, weil ein freier Tag Erholung und Familienzeit schafft, ohne die Übung abzuschaffen. Die Schule sollte den Tag ein Halbjahr lang erproben und danach gemeinsam auswerten.",
+				"criteria": ["Beleg mit Quelle", "Sachverhalt erklärt", "Abwägender Schluss mit Standpunkt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Bausteine der Erörterung",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Anlass und Frage",
+					"detail": "Die Umfrage führt zum Thema; die Einleitung endet mit der Frage.",
+					"blocks": [
+						{ "text": "68 von 100 wünschen sich einen freien Tag", "label": "Anlass (M1)", "tone": "subject" },
+						{ "text": "Sollte … eingeführt werden?", "label": "Frage", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Argument mit Beleg",
+					"detail": "Das Argument wird mit M2 belegt und der Sachverhalt erklärt.",
+					"blocks": [
+						{ "text": "Übung muss nicht täglich sein", "label": "Beleg (M2)", "tone": "subject" },
+						{ "text": "an vier Tagen weiter üben", "label": "Erklärung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Abwägen",
+					"detail": "Der Schluss gewichtet, zeigt den Standpunkt und bringt kein neues Argument.",
+					"blocks": [
+						{ "text": "Die Vorteile überwiegen.", "label": "Standpunkt", "tone": "subject" },
+						{ "text": "Probehalbjahr", "label": "Ausblick", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ein Tag ohne Hausaufgaben?", "label": "Erörterungsfrage", "tone": "subject" }]
+			}
+		},
+		"extension": "Schreibe eine vollständige materialgestützte Erörterung zur Frage und vergleiche deinen Schluss mit dem einer Partnerperson."
+	},
+	{
+		"id": "d9-gegenargumente-entkraeften",
+		"stage": "schreiben",
+		"title": "Auf Gegenargumente eingehen und sie entkräften",
+		"skill": "Greife ein Gegenargument fair auf, räume Berechtigtes ein und entkräfte es mit einem stärkeren Gedanken.",
+		"bindings": ["3.2"],
+		"paragraphs": [
+			"Eine überzeugende Erörterung verschweigt die Gegenseite nicht. Du gibst das Gegenargument zuerst fair wieder („Man könnte einwenden, dass …“), räumst ein, was daran berechtigt ist („Zwar …“), und entkräftest es dann („…, doch …“). So zeigst du, dass du abwägst und nicht nur behauptest.",
+			"Es gibt mehrere Wege, ein Argument zu entkräften: Du zeigst, dass eine Annahme nicht stimmt, dass die Folge kleiner ist als behauptet, dass es eine Lösung für das Problem gibt oder dass ein anderes Argument schwerer wiegt. Ein persönlicher Angriff auf die Gegenseite ist dagegen kein Argument."
+		],
+		"material": "Gegenargument zur Frage „Sollte ein Tag pro Woche ohne Hausaufgaben eingeführt werden?“: „Wenn ein Tag ohne Hausaufgaben ist, vergessen die Schülerinnen und Schüler den Stoff, und vor Schulaufgaben wird es noch stressiger.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Gib das Gegenargument fair wieder, räume den berechtigten Kern ein und entkräfte es sachlich: mit falscher Annahme, kleinerer Folge, einer Lösung oder einem schwereren Argument.",
+		"lehrplan": "D9 · 3.2",
+		"check": {
+			"wrong": "Erstens …, zweitens …",
+			"explanation": "Mit „zwar“ räumst du den berechtigten Kern ein, mit „doch“ leitest du die Entkräftung ein."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Entkräftung ist sachlich?",
+				"options": [
+					"„Zwar ist regelmäßiges Üben wichtig, doch an vier Tagen pro Woche bleibt genug Zeit dafür.“",
+					"„Das sagen nur Leute, die keine Freizeit haben.“",
+					"„Das stimmt nicht, Punkt.“"
+				],
+				"answer": "„Zwar ist regelmäßiges Üben wichtig, doch an vier Tagen pro Woche bleibt genug Zeit dafür.“",
+				"feedback": "Der Satz räumt den berechtigten Kern ein und zeigt, dass die Folge kleiner ist als behauptet."
+			},
+			{
+				"prompt": "Mit welcher Strategie entkräftet „Vor Schulaufgaben kann der freie Tag ausnahmsweise entfallen.“ das Gegenargument?",
+				"options": [
+					"Er bietet eine Lösung für das genannte Problem an.",
+					"Er zeigt, dass die Annahme falsch ist.",
+					"Er greift die Gegenseite persönlich an."
+				],
+				"answer": "Er bietet eine Lösung für das genannte Problem an.",
+				"feedback": "Der Stress vor Schulaufgaben wird ernst genommen und durch eine Ausnahme gelöst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib das Gegenargument fair wieder, räume einen berechtigten Teil ein und entkräfte ihn in drei Sätzen.",
+				"model": "Man könnte einwenden, dass Schülerinnen und Schüler ohne tägliche Hausaufgaben den Stoff vergessen. Zwar festigt regelmäßige Übung das Gelernte, doch ein einzelner freier Tag unterbricht diese Regelmäßigkeit kaum, weil an vier Tagen weiter geübt wird. Wer ausgeruht ist, lernt am nächsten Tag sogar konzentrierter.",
+				"criteria": ["Gegenargument fair wiedergegeben", "Einräumung mit „zwar“", "Sachliche Entkräftung"]
+			},
+			"2": {
+				"prompt": "Entkräfte den zweiten Teil des Gegenarguments („vor Schulaufgaben wird es noch stressiger“) auf zwei verschiedene Arten und benenne jeweils die Strategie.",
+				"model": "Lösung anbieten: Vor einer Schulaufgabe kann der freie Tag ausnahmsweise entfallen, sodass niemand Übungszeit verliert. Gewichten: Selbst wenn es vor einzelnen Schulaufgaben enger wird, wiegt die Erholung in den übrigen Wochen schwerer, weil sie den Stress dauerhaft senkt.",
+				"criteria": ["Zwei Entkräftungen", "Strategie je Entkräftung benannt", "Bezug auf den Stress-Einwand"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Einräumen und entkräften",
+			"steps": [
+				{
+					"label": "Wiedergeben",
+					"text": "Man könnte einwenden …",
+					"detail": "Die Gegenseite wird fair und vollständig genannt.",
+					"blocks": [
+						{ "text": "Man könnte einwenden,", "label": "Einleitung", "tone": "subject" },
+						{ "text": "dass der Stoff vergessen wird.", "label": "Gegenargument", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Einräumen",
+					"text": "Zwar …",
+					"detail": "Der berechtigte Kern des Einwands wird anerkannt.",
+					"blocks": [
+						{ "text": "Zwar festigt Übung das Gelernte,", "label": "Einräumung", "tone": "subject" },
+						{ "text": "berechtigter Kern", "label": "Funktion", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Entkräften",
+					"text": "doch …",
+					"detail": "Ein stärkerer Gedanke zeigt, warum der Einwand nicht trägt.",
+					"blocks": [
+						{ "text": "doch an vier Tagen wird weiter geübt.", "label": "Entkräftung", "tone": "subject" },
+						{ "text": "Folge kleiner als behauptet", "label": "Strategie", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "„… vergessen den Stoff.“", "label": "Einwand", "tone": "subject" }]
+			}
+		},
+		"extension": "Sammelt zu einer Streitfrage eurer Klasse Gegenargumente und entkräftet sie reihum. Prüft gemeinsam, welche Strategie jeweils genutzt wurde."
+	},
+	{
+		"id": "d9-eroerterung-gliedern",
+		"stage": "schreiben",
+		"title": "Eine Erörterung linear, antithetisch oder nach Sachgebieten gliedern",
+		"skill": "Wähle den Aufbau einer Erörterung, verknüpfe die Argumente schlüssig und bilde die Struktur in einer formalen Gliederung ab.",
+		"bindings": ["3.2", "4.1"],
+		"paragraphs": [
+			"Eine lineare Erörterung führt Argumente für eine Position aus und steigert sie bis zum stärksten. Eine antithetische Erörterung stellt Pro und Contra gegenüber: nach dem Sanduhr-Prinzip in zwei Blöcken, zuerst die Gegenseite vom stärksten zum schwächsten Argument, dann die eigene Seite vom schwächsten zum stärksten, oder nach dem Pingpong-Prinzip im Wechsel. Eine Gliederung nach Sachgebieten ordnet die Argumente nach Bereichen wie Lernen, Gesundheit und Familie.",
+			"Gliedernde Formulierungen verknüpfen die Argumente im Text: „Zunächst …“, „Ein weiteres Argument ist …“, „Schwerer wiegt jedoch …“, „Abschließend …“. Eine formale Gliederung bildet die Struktur vor dem Schreiben ab, alphanumerisch mit Buchstaben und Ziffern oder numerisch, wobei jeder Unterpunkt die Nummer seines Oberpunkts trägt. Die Punkte einer Ebene formulierst du einheitlich."
+		],
+		"material": "Erörterungsfrage: „Sollte an unserer Schule ein Tag pro Woche ohne Hausaufgaben eingeführt werden?“\nGesammelte Argumente:\nPro – Erholung senkt Stress · mehr Zeit für Familie und Hobbys · Übung an vier Tagen reicht.\nContra – Stoff wird vergessen · vor Schulaufgaben wird es enger · manche Eltern wünschen tägliche Übung.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Wähle linear, antithetisch oder nach Sachgebieten. Beim Sanduhr-Prinzip steht dein stärkstes Argument am Ende; gliedernde Formulierungen und eine formale Gliederung machen die Struktur sichtbar.",
+		"lehrplan": "D9 · 3.2 / 4.1",
+		"check": {
+			"wrong": "In beliebiger Reihenfolge",
+			"explanation": "Die eigene Seite endet mit dem stärksten Argument. So bleibt es den Lesern am deutlichsten im Gedächtnis."
+		},
+		"cases": [
+			{
+				"prompt": "Wo steht beim Sanduhr-Prinzip dein stärkstes Argument?",
+				"options": ["Am Ende des Hauptteils", "Am Anfang des Hauptteils", "In der Einleitung"],
+				"answer": "Am Ende des Hauptteils",
+				"feedback": "Die eigene Seite steigert sich bis zum stärksten Argument und führt direkt zum Schluss."
+			},
+			{
+				"prompt": "Welche gliedernde Formulierung leitet zum stärksten eigenen Argument über?",
+				"options": ["„Schwerer wiegt jedoch, dass …“", "„Zunächst ist zu sagen, dass …“", "„Es war einmal …“"],
+				"answer": "„Schwerer wiegt jedoch, dass …“",
+				"feedback": "„Schwerer wiegt“ kündigt eine Steigerung an. „Zunächst“ passt zum ersten Argument."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle zur Frage eine alphanumerische Gliederung für eine antithetische Erörterung nach dem Sanduhr-Prinzip mit je zwei Argumenten.",
+				"model": "A Einleitung: Umfrage der Schülervertretung. B Ist ein hausaufgabenfreier Tag sinnvoll? I Gegen einen freien Tag: 1 Der Stoff wird vergessen. 2 Vor Schulaufgaben wird es enger. II Für einen freien Tag: 1 Familie und Hobbys bekommen mehr Zeit. 2 Erholung senkt den Stress. C Schluss: Die Vorteile überwiegen; Probehalbjahr.",
+				"criteria": ["Ebenen A, B, I, 1 korrekt", "Contra vor Pro", "Stärkstes Argument zuletzt"]
+			},
+			"2": {
+				"prompt": "Schreibe die Überleitung von der Gegenseite zur eigenen Seite und den Übergang zum stärksten Argument mit gliedernden Formulierungen. Erkläre, warum die Reihenfolge überzeugt.",
+				"model": "Überleitung: „Diesen Einwänden stehen jedoch gewichtige Gründe für einen freien Tag gegenüber.“ Übergang: „Schwerer als alle anderen Gründe wiegt jedoch, dass regelmäßige Erholung den Stress dauerhaft senkt.“ Begründung: Wer mit dem stärksten Argument endet, hinterlässt den nachhaltigsten Eindruck, und die gliedernden Formulierungen zeigen den Lesern, wo sie im Gedankengang stehen.",
+				"criteria": ["Überleitung formuliert", "Übergang zum stärksten Argument", "Reihenfolge begründet"]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Drei Gliederungen zur selben Frage",
+			"steps": [
+				{
+					"label": "Linear",
+					"text": "nur Pro, steigernd",
+					"detail": "Alle Argumente stützen eine Position; das stärkste steht am Ende.",
+					"blocks": [
+						{ "label": "A", "text": "Einleitung: Umfrage der Schülervertretung", "tone": "depth-0" },
+						{ "label": "B", "text": "Gründe für einen freien Tag", "tone": "depth-0" },
+						{ "label": "I", "text": "Übung an vier Tagen reicht", "tone": "depth-1" },
+						{ "label": "II", "text": "mehr Zeit für Familie und Hobbys", "tone": "depth-1" },
+						{ "label": "III", "text": "Erholung senkt Stress", "tone": "depth-1" },
+						{ "label": "C", "text": "Schluss: Probehalbjahr", "tone": "depth-0" }
+					]
+				},
+				{
+					"label": "Antithetisch",
+					"text": "Sanduhr-Prinzip",
+					"detail": "Erst die Gegenseite vom stärksten zum schwächsten Argument, dann die eigene Seite vom schwächsten zum stärksten.",
+					"blocks": [
+						{ "label": "A", "text": "Einleitung: Umfrage der Schülervertretung", "tone": "depth-0" },
+						{ "label": "B", "text": "Ist ein freier Tag sinnvoll?", "tone": "depth-0" },
+						{ "label": "I", "text": "Gegen einen freien Tag", "tone": "depth-1" },
+						{ "label": "1", "text": "Der Stoff wird vergessen.", "tone": "depth-2" },
+						{ "label": "2", "text": "Vor Schulaufgaben wird es enger.", "tone": "depth-2" },
+						{ "label": "II", "text": "Für einen freien Tag", "tone": "depth-1" },
+						{ "label": "1", "text": "Mehr Zeit für Familie und Hobbys", "tone": "depth-2" },
+						{ "label": "2", "text": "Erholung senkt Stress.", "tone": "depth-2" },
+						{ "label": "C", "text": "Schluss: Die Vorteile überwiegen.", "tone": "depth-0" }
+					]
+				},
+				{
+					"label": "Sachgebiete",
+					"text": "numerisch nach Bereichen",
+					"detail": "Die Argumente werden nach Bereichen geordnet; jeder Unterpunkt trägt die Nummer seines Oberpunkts.",
+					"blocks": [
+						{ "label": "1", "text": "Einleitung: Umfrage der Schülervertretung", "tone": "depth-0" },
+						{ "label": "2", "text": "Ein freier Tag aus drei Blickwinkeln", "tone": "depth-0" },
+						{ "label": "2.1", "text": "Lernen: Übung an vier Tagen, Gefahr des Vergessens", "tone": "depth-1" },
+						{ "label": "2.2", "text": "Gesundheit: Erholung senkt Stress", "tone": "depth-1" },
+						{ "label": "2.3", "text": "Familie: mehr gemeinsame Zeit", "tone": "depth-1" },
+						{ "label": "3", "text": "Schluss: Probehalbjahr", "tone": "depth-0" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "label": "Frage", "text": "Ein Tag ohne Hausaufgaben?", "tone": "depth-0" }]
+			}
+		},
+		"extension": "Gliedere deine nächste Erörterung vor dem Schreiben formal. Lass prüfen, ob die Überleitungen im Text zur Gliederung passen."
+	},
+	{
+		"id": "d9-textlogik-pruefen",
+		"stage": "schreiben",
+		"title": "Texte auf Textlogik prüfen und überarbeiten",
+		"skill": "Beurteile eigene und fremde Texte auf Widersprüche, Lücken und Bezüge und überarbeite sie selbständig.",
+		"bindings": ["3.3", "4.1"],
+		"paragraphs": [
+			"Textlogik bedeutet, dass die Gedanken eines Textes nachvollziehbar zusammenhängen. Prüfe beim Überarbeiten, ob sich Aussagen widersprechen, ob ein Gedankenschritt fehlt, ob Konnektoren wie „deshalb“ oder „jedoch“ die richtige Beziehung ausdrücken und ob klar ist, worauf sich Pronomen beziehen.",
+			"Gehe dabei in Durchgängen vor: Lies zuerst nur auf den Gedankengang, dann auf Verknüpfungen und Bezüge und zuletzt auf Sprache und Rechtschreibung. Markiere Problemstellen, bevor du sie änderst, und frage dich bei jeder Änderung, ob der Zusammenhang danach klarer ist."
+		],
+		"material": "Absatz aus einer Erörterung: „Ein Tag ohne Hausaufgaben senkt den Stress. Deshalb lernen viele Schüler am Wochenende mehr. Die Lehrer haben dann weniger zu korrigieren. Sie freuen sich. Jedoch ist regelmäßige Übung wichtig, deshalb sollte der freie Tag eingeführt werden.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Prüfe in getrennten Durchgängen Gedankengang, Verknüpfungen und Bezüge. Jeder Konnektor muss die Beziehung ausdrücken, die zwischen den Gedanken wirklich besteht.",
+		"lehrplan": "D9 · 3.3 / 4.1",
+		"check": {
+			"wrong": "Ob der Text möglichst lang ist",
+			"explanation": "Textlogik betrifft den Zusammenhang der Gedanken. Rechtschreibung prüfst du in einem eigenen, späteren Durchgang."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Problem hat der Satz „Sie freuen sich.“?",
+				"options": [
+					"Es bleibt unklar, worauf sich „Sie“ bezieht.",
+					"Er ist zu lang.",
+					"Er enthält einen Rechtschreibfehler."
+				],
+				"answer": "Es bleibt unklar, worauf sich „Sie“ bezieht.",
+				"feedback": "„Sie“ kann die Lehrer oder die Schüler meinen. Ein unklarer Bezug stört den Zusammenhang."
+			},
+			{
+				"prompt": "Welche Überarbeitung des zweiten Satzes ist logisch?",
+				"options": [
+					"„Wer weniger gestresst ist, kann sich am nächsten Schultag besser konzentrieren.“",
+					"„Deshalb lernen viele Schüler am Wochenende noch mehr.“",
+					"„Deshalb ist der Montag schön.“"
+				],
+				"answer": "„Wer weniger gestresst ist, kann sich am nächsten Schultag besser konzentrieren.“",
+				"feedback": "Dieser Satz folgt aus dem ersten und führt das Argument weiter."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere im Absatz drei Stellen mit Problemen der Textlogik und benenne jeweils das Problem.",
+				"model": "„Deshalb lernen viele Schüler am Wochenende mehr“: Die Folgerung ergibt sich nicht aus dem ersten Satz. „Sie freuen sich“: Der Bezug von „Sie“ ist unklar. „Jedoch ist regelmäßige Übung wichtig, deshalb sollte der freie Tag eingeführt werden“: „deshalb“ verbindet einen Einwand mit einer Folgerung, die ihm widerspricht.",
+				"criteria": ["Drei Stellen gefunden", "Problem jeweils benannt", "Konnektoren geprüft"]
+			},
+			"2": {
+				"prompt": "Überarbeite den Absatz so, dass der Gedankengang logisch ist. Behalte die Position bei und erkläre zwei deiner Änderungen.",
+				"model": "Überarbeitung: „Ein Tag ohne Hausaufgaben senkt den Stress. Wer weniger gestresst ist, kann sich am nächsten Schultag besser konzentrieren. Zwar ist regelmäßige Übung wichtig, doch an den übrigen vier Tagen bleibt genug Zeit dafür. Deshalb sollte der freie Tag eingeführt werden.“ Änderungen: Die unpassende Folgerung über das Wochenende habe ich durch einen Satz ersetzt, der aus dem Stress-Argument folgt. Den Widerspruch am Ende habe ich mit „zwar … doch“ aufgelöst, sodass „deshalb“ wieder eine echte Folgerung einleitet.",
+				"criteria": ["Position beibehalten", "Widersprüche beseitigt", "Zwei Änderungen erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Durchgänge beim Überarbeiten",
+			"steps": [
+				{
+					"label": "Gedankengang",
+					"text": "erster Durchgang",
+					"detail": "Folgt jeder Satz aus dem vorigen? Der Satz über das Wochenende tut es nicht.",
+					"blocks": [
+						{ "text": "weniger Stress → mehr Lernen am Wochenende?", "label": "Lücke", "tone": "subject" },
+						{ "text": "Folgerung ersetzen", "label": "Überarbeitung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Verknüpfung",
+					"text": "zweiter Durchgang",
+					"detail": "Drückt jeder Konnektor die richtige Beziehung aus? Das letzte „deshalb“ nicht.",
+					"blocks": [
+						{ "text": "jedoch … deshalb", "label": "Widerspruch", "tone": "subject" },
+						{ "text": "zwar … doch … deshalb", "label": "Überarbeitung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Bezug",
+					"text": "dritter Durchgang",
+					"detail": "Ist klar, worauf sich die Pronomen beziehen? Bei „Sie freuen sich“ nicht.",
+					"blocks": [
+						{ "text": "„Sie freuen sich.“", "label": "unklarer Bezug", "tone": "subject" },
+						{ "text": "streichen oder klären", "label": "Überarbeitung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Ein Absatz aus einer Erörterung", "label": "Entwurf", "tone": "subject" }]
+			}
+		},
+		"extension": "Tauscht eure Erörterungen und prüft sie in drei Durchgängen. Gebt einander zu jeder markierten Stelle einen Verbesserungsvorschlag."
+	},
+	{
+		"id": "d9-digital-im-team",
+		"stage": "schreiben",
+		"title": "Im Team und mit digitalen Werkzeugen überarbeiten",
+		"skill": "Nutze Methoden wie Textlupe und Schreibkonferenz und setze Kommentar- und Änderungsfunktionen eines Textverarbeitungsprogramms gezielt ein.",
+		"bindings": ["3.1", "3.3"],
+		"paragraphs": [
+			"Beim Überarbeiten im Team helfen feste Methoden. Bei der Textlupe wandert dein Text durch die Gruppe; jede Person notiert, oft zu einem vereinbarten Schwerpunkt wie Aufbau oder Sprache, was ihr gefällt, was ihr auffällt und welchen Tipp sie hat. In der Schreibkonferenz liest die Verfasserin vor, die anderen geben Rückmeldung, und sie entscheidet selbst, was sie ändert.",
+			"Ein Textverarbeitungsprogramm unterstützt diese Arbeit: Mit der Kommentarfunktion schreibst du Hinweise an den Rand, ohne den Text zu verändern. Mit „Änderungen nachverfolgen“ bleibt jede Änderung sichtbar, bis die Verfasserin sie annimmt oder ablehnt. Formatvorlagen für Überschriften sorgen für eine einheitliche Gliederung; die Rechtschreibprüfung ersetzt aber nicht das eigene Korrekturlesen."
+		],
+		"material": "Rückmeldungen zu Paulas Erörterung im Textverarbeitungsprogramm:\nKommentar 1 (Jonas): „Gut, dass du mit der Umfrage beginnst!“\nKommentar 2 (Mira): „Hier fehlt die Quelle zur Zahl 68.“\nKommentar 3 (Jonas): „Schreib das besser.“\nNachverfolgte Änderung (Mira): Im Satz „Ich bin für den freien Tag, weil Übung wichtig ist.“ ist „weil“ durch „obwohl“ ersetzt.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Gib Rückmeldung zu einer konkreten Stelle mit einem umsetzbaren Vorschlag. Kommentare und nachverfolgte Änderungen lassen der Verfasserin die Entscheidung.",
+		"lehrplan": "D9 · 3.1 / 3.3",
+		"check": {
+			"wrong": "Seitenzahlen einfügen",
+			"explanation": "Mit „Änderungen nachverfolgen“ bleibt jede Korrektur sichtbar, und die Verfasserin entscheidet über sie."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Kommentar hilft Paula beim Überarbeiten am meisten?",
+				"options": [
+					"Kommentar 2, weil er eine konkrete Stelle und ein Problem nennt",
+					"Kommentar 3, weil er kurz ist",
+					"Kommentar 1, weil er nur lobt"
+				],
+				"answer": "Kommentar 2, weil er eine konkrete Stelle und ein Problem nennt",
+				"feedback": "Mit dem Hinweis auf die fehlende Quelle weiß Paula genau, was sie ändern soll."
+			},
+			{
+				"prompt": "Wie geht Paula mit Miras nachverfolgter Änderung um?",
+				"options": [
+					"Sie prüft, ob „obwohl“ die gemeinte Beziehung ausdrückt, und nimmt die Änderung dann an.",
+					"Sie lehnt jede Änderung grundsätzlich ab.",
+					"Sie löscht den ganzen Satz."
+				],
+				"answer": "Sie prüft, ob „obwohl“ die gemeinte Beziehung ausdrückt, und nimmt die Änderung dann an.",
+				"feedback": "„Obwohl“ drückt den Gegensatz aus: Paula ist für den freien Tag, auch wenn Übung wichtig ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Kommentar 3 so um, dass er Paula wirklich hilft, und schreibe einen eigenen Textlupen-Eintrag zum Schwerpunkt Argumente mit Lob, Auffälligkeit und Tipp.",
+				"model": "Kommentar 3 neu: „Im zweiten Absatz fehlt ein Beispiel; ergänze, wofür ein freier Nachmittag Zeit schafft.“ Textlupe, Schwerpunkt Argumente: Lob: Dein Stress-Argument ist überzeugend begründet. Auffälligkeit: Das Familien-Argument steht ohne Beleg da. Tipp: Nutze den Elternbrief als Beleg.",
+				"criteria": ["Konkrete Stelle", "Umsetzbarer Vorschlag", "Lob, Auffälligkeit, Tipp"]
+			},
+			"2": {
+				"prompt": "Plane die Überarbeitung einer Gruppenerörterung im Textverarbeitungsprogramm: Lege fest, wer welchen Schwerpunkt prüft, welche Funktionen ihr nutzt und wie die Verfasserin am Ende entscheidet.",
+				"model": "Jonas prüft den Aufbau, Mira die Argumente und Belege, ich die Sprache. Alle schreiben Hinweise mit der Kommentarfunktion; direkte Korrekturen machen wir nur mit „Änderungen nachverfolgen“. Für die Überschriften nutzen wir Formatvorlagen, damit die Gliederung einheitlich ist. Am Ende geht Paula alle Kommentare durch, nimmt Änderungen an oder lehnt sie ab und liest den Text noch einmal selbst Korrektur.",
+				"criteria": ["Schwerpunkte verteilt", "Funktionen gezielt genutzt", "Verfasserin entscheidet"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Werkzeuge beim Überarbeiten",
+			"steps": [
+				{
+					"label": "Kommentar",
+					"text": "Hinweis am Rand",
+					"detail": "Ein Kommentar verändert den Text nicht; er nennt eine Stelle und einen Vorschlag.",
+					"blocks": [
+						{ "text": "„Hier fehlt die Quelle zur Zahl 68.“", "label": "Kommentar", "tone": "subject" },
+						{ "text": "Text bleibt unverändert", "label": "Wirkung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Änderung",
+					"text": "nachverfolgt",
+					"detail": "Die Änderung bleibt sichtbar, bis Paula sie annimmt oder ablehnt.",
+					"blocks": [
+						{ "text": "weil → obwohl", "label": "Änderung", "tone": "subject" },
+						{ "text": "annehmen oder ablehnen", "label": "Entscheidung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Textlupe",
+					"text": "im Team",
+					"detail": "Jede Person prüft einen Schwerpunkt und notiert Lob, Auffälligkeit und Tipp.",
+					"blocks": [
+						{ "text": "Lob · Auffälligkeit · Tipp", "label": "Textlupe", "tone": "subject" },
+						{ "text": "ein Schwerpunkt pro Person", "label": "Arbeitsteilung", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [{ "text": "Paulas Erörterung", "label": "Dokument", "tone": "subject" }]
+			}
+		},
+		"extension": "Überarbeitet einen gemeinsamen Text in einem Textverarbeitungsprogramm mit Kommentaren und nachverfolgten Änderungen. Die Verfasserin entscheidet am Ende über jede Änderung."
+	}
+]
