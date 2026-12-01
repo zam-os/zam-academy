@@ -34,6 +34,7 @@ export interface LessonDiagram {
 export interface Practice {
 	prompt: string;
 	answers: string[];
+	hint: string;
 	feedback: string;
 }
 
@@ -76,6 +77,7 @@ export interface Lesson {
 		question: string;
 		answer: string;
 		wrong: [string, string];
+		hint: string;
 		explanation: string;
 	};
 	takeaway: string;

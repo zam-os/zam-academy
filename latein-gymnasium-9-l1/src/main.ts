@@ -409,7 +409,7 @@ document
 	?.addEventListener("click", () =>
 		showDialog(
 			"Mit ZAM behalten",
-			`<p>Zu diesem Paket gehören 66 Wiederholungsfragen. In ZAM findest du sie im Import „Aus der ZAM Academy“. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>. Dein Lernfortschritt in dieser App bleibt im Browser.</p>`,
+			`<p>Die Wiederholungsfragen zu diesem Paket findest du in ZAM im Import „Aus der ZAM Academy“. Die Zelle heißt <strong>${esc(ZAM_CELL_ID)}</strong>. Dein Lernfortschritt in dieser App bleibt im Browser.</p>`,
 		),
 	);
 document.querySelector("#reset")?.addEventListener("click", () => {

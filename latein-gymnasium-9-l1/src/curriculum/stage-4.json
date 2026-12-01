@@ -58,7 +58,8 @@
         "bei iter facere",
         "bei pacem confirmare"
       ],
-      "explanation": "certiorem facere ist eine feste Wendung. aliquem ist die Person, die benachrichtigt wird."
+      "explanation": "certiorem facere ist eine feste Wendung. aliquem ist die Person, die benachrichtigt wird.",
+      "hint": "Lies bei facere den ganzen Wörterbuchartikel. Welche feste Verbindung nennt eine Person im Akkusativ?"
     },
     "practice": [
       {
@@ -66,7 +67,8 @@
         "answers": [
           "Ablativ"
         ],
-        "feedback": "potiri regiert hier den Ablativ."
+        "feedback": "potiri regiert hier den Ablativ.",
+        "hint": "Prüfe die Kasusangabe bei potiri und wende sie auf imperio an."
       },
       {
         "prompt": "Nenne das deutsche Fachwort für eine feste Wortverbindung.",
@@ -76,7 +78,8 @@
           "feste Wendung",
           "Wendung"
         ],
-        "feedback": "Eine Junktur ist eine feste oder typische Verbindung."
+        "feedback": "Eine Junktur ist eine feste oder typische Verbindung.",
+        "hint": "Gesucht ist der Fachbegriff aus dem ersten Absatz für Verbindungen wie iter facere."
       }
     ],
     "workshop": {
@@ -158,12 +161,13 @@
       "fides, fidelis und infidelis teilen die Vorstellung von Vertrauen bzw. Treue. fides kann je nach Situation auch Verlässlichkeit, Zusicherung oder Schutz meinen. In iureiurando ac fide sichern die Gallier eine gemeinsame Unternehmung durch Eid und Treue. virtus kann Tapferkeit bezeichnen. Bei Nepos umfasst das Wort auch die Tüchtigkeit eines Feldherrn."
     ],
     "material": "unius virtutem\niureiurando ac fide\niniusta nece",
-    "materialLabel": "Schlüsselstellen bei Nepos (Hannibal 1,3), Caesar (7,2,2) und Phaedrus (1,1,13)",
+    "materialLabel": "Schlüsselstellen bei Nepos (Hannibal 1,2), Caesar (7,2,2) und Phaedrus (1,1,13)",
     "materialLanguage": "la",
     "sourceIds": [
       "nepos",
       "alesia",
-      "phaedrus"
+      "phaedrus",
+      "nepos-de"
     ],
     "diagram": {
       "kind": "comparison",
@@ -202,7 +206,8 @@
         "persönliches Aussehen",
         "ein zufälliger Glücksfall"
       ],
-      "explanation": "iusiurandum und das Verhalten der Verbündeten zeigen die bindende Bedeutung."
+      "explanation": "iusiurandum und das Verhalten der Verbündeten zeigen die bindende Bedeutung.",
+      "hint": "Achte auf den Eid. Was müssen die Verbündeten voneinander erwarten können?"
     },
     "practice": [
       {
@@ -210,7 +215,8 @@
         "answers": [
           "fidelis"
         ],
-        "feedback": "fidelis heißt „treu, zuverlässig“."
+        "feedback": "fidelis heißt „treu, zuverlässig“.",
+        "hint": "Gesucht ist das Adjektiv aus der Wortfamilie, das eine zuverlässige Person beschreibt."
       },
       {
         "prompt": "Welche Vorsilbe verneint iustus?",
@@ -218,7 +224,8 @@
           "in",
           "in-"
         ],
-        "feedback": "iniustus ist das Gegenteil von iustus."
+        "feedback": "iniustus ist das Gegenteil von iustus.",
+        "hint": "Vergleiche die ersten Buchstaben von iustus und iniustus. Welche Ergänzung ändert den Sinn?"
       }
     ],
     "workshop": {

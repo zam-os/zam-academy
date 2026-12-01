@@ -60,7 +60,8 @@
         "venerant und stabat",
         "lupus und agnus"
       ],
-      "explanation": "Die Komparative stellen die Positionen oberhalb und unterhalb einander gegenüber."
+      "explanation": "Die Komparative stellen die Positionen oberhalb und unterhalb einander gegenüber.",
+      "hint": "Achte auf superior und inferior und darauf, mit welcher Figur jede Form verbunden ist."
     },
     "practice": [
       {
@@ -68,14 +69,16 @@
         "answers": [
           "Plusquamperfekt"
         ],
-        "feedback": "venerant = sie waren gekommen."
+        "feedback": "venerant = sie waren gekommen.",
+        "hint": "Vergleiche -erant mit -erat. Welche Vergangenheit liegt vor der erzählten Szene?"
       },
       {
         "prompt": "Wer steht weiter unten? Antworte mit dem lateinischen Wort.",
         "answers": [
           "agnus"
         ],
-        "feedback": "Hinter inferior steht agnus."
+        "feedback": "Hinter inferior steht agnus.",
+        "hint": "Orientiere dich an inferior und suche das unmittelbar folgende Nomen."
       }
     ],
     "workshop": {
@@ -157,7 +160,7 @@
       "Das Lamm antwortet mit einer rhetorischen Frage. Qui bedeutet hier „wie“. Die Frage fordert keine Auskunft, sondern bestreitet die Möglichkeit. A te … ad meos haustus benennt anschließend die Fließrichtung. Eine Paraphrase gibt diesen Gedankengang in eigenen Worten wieder."
     ],
     "material": "«Cur» inquit «turbulentam fecisti mihi\naquam bibenti?» Laniger contra timens:\n«Qui possum, quaeso, facere quod quereris, lupe?\nA te decurrit ad meos haustus liquor.»",
-    "materialLabel": "Phaedrus, Fabulae 1,1,4–8 · Original (Ausschnitt)",
+    "materialLabel": "Phaedrus, Fabulae 1,1,5–8 · Original (Ausschnitt)",
     "materialLanguage": "la",
     "sourceIds": [
       "phaedrus"
@@ -199,7 +202,8 @@
         "Sie bittet um den Weg zum Bach.",
         "Sie gesteht, das Wasser getrübt zu haben."
       ],
-      "explanation": "Die anschließende Fließrichtung liefert die Begründung für die Gegenfrage."
+      "explanation": "Die anschließende Fließrichtung liefert die Begründung für die Gegenfrage.",
+      "hint": "Prüfe, ob das Lamm eine Auskunft erwartet oder mit dem folgenden Satz einen früheren Vorwurf widerlegt."
     },
     "practice": [
       {
@@ -207,7 +211,8 @@
         "answers": [
           "cur"
         ],
-        "feedback": "cur = warum."
+        "feedback": "cur = warum.",
+        "hint": "Suche das erste Wort der Rede des Wolfs. Es leitet die Frage nach dem Grund ein."
       },
       {
         "prompt": "Wie heißt liquor in der Szene? Nenne das deutsche Wort.",
@@ -215,7 +220,8 @@
           "Wasser",
           "das Wasser"
         ],
-        "feedback": "Gemeint ist das Bachwasser."
+        "feedback": "Gemeint ist das Bachwasser.",
+        "hint": "Achte auf decurrit und haustus. Was fließt vom Wolf zur Trinkstelle des Lamms?"
       }
     ],
     "workshop": {
@@ -340,7 +346,8 @@
         "alle, die am Bach trinken",
         "Menschen, die Tierfabeln schreiben"
       ],
-      "explanation": "qui greift illos … homines auf. Der Relativsatz benennt das Verhalten dieser Menschen."
+      "explanation": "qui greift illos … homines auf. Der Relativsatz benennt das Verhalten dieser Menschen.",
+      "hint": "Suche das Bezugswort des Relativsatzes im vorhergehenden Vers und prüfe, wen die Moral anspricht."
     },
     "practice": [
       {
@@ -348,7 +355,8 @@
         "answers": [
           "iniusta"
         ],
-        "feedback": "iniusta = ungerecht."
+        "feedback": "iniusta = ungerecht.",
+        "hint": "Suche das Adjektiv, das den Tod als Folge einer ungerechten Handlung kennzeichnet."
       },
       {
         "prompt": "Wie übersetzt du fictis causis? Nenne zwei deutsche Wörter ohne Präposition.",
@@ -358,7 +366,8 @@
           "erdachte Gründe",
           "erdachten Gründen"
         ],
-        "feedback": "Im Satz passt der instrumentale Ablativ „mit erfundenen Gründen“."
+        "feedback": "Im Satz passt der instrumentale Ablativ „mit erfundenen Gründen“.",
+        "hint": "Bestimme beide Wörter und gib die Wortgruppe ohne das deutsche „mit“ wieder."
       }
     ],
     "workshop": {
@@ -481,7 +490,8 @@
         "Der Fuchs will dem Raben Singen beibringen.",
         "Der Fuchs erwartet von ihm eine Erklärung zur Herkunft des Käses."
       ],
-      "explanation": "Die Folge verrät, was das Lob bewirken sollte: Der Fuchs nimmt den fallenden Käse."
+      "explanation": "Die Folge verrät, was das Lob bewirken sollte: Der Fuchs nimmt den fallenden Käse.",
+      "hint": "Beobachte, was der Rabe nach dem Lob mit dem Schnabel macht und wer davon profitiert."
     },
     "practice": [
       {
@@ -489,14 +499,16 @@
         "answers": [
           "Konjunktiv"
         ],
-        "feedback": "haberes ist Konjunktiv Imperfekt."
+        "feedback": "haberes ist Konjunktiv Imperfekt.",
+        "hint": "Schau auf die Form im si-Satz eines Irrealis der Gegenwart."
       },
       {
         "prompt": "Welches Adjektiv beschreibt den Fuchs als listig?",
         "answers": [
           "dolosa"
         ],
-        "feedback": "dolosa gehört zu vulpes."
+        "feedback": "dolosa gehört zu vulpes.",
+        "hint": "Suche das Adjektiv im Nominativ neben vulpes. avidis gehört zu dentibus."
       }
     ],
     "workshop": {

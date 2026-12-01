@@ -58,7 +58,8 @@
         "Diaulus wechselt vom Bestatter zum Arzt.",
         "Der Sprecher erklärt, warum Ärzte niemals sterben."
       ],
-      "explanation": "facit und fecerat verbinden beide Tätigkeiten über die angedeutete Wirkung."
+      "explanation": "facit und fecerat verbinden beide Tätigkeiten über die angedeutete Wirkung.",
+      "hint": "Lies facit und fecerat zusammen. In welcher Hinsicht stellt der Schluss beide Berufe auf eine Ebene?"
     },
     "practice": [
       {
@@ -66,14 +67,16 @@
         "answers": [
           "nuper"
         ],
-        "feedback": "nuper bedeutet „vor Kurzem“."
+        "feedback": "nuper bedeutet „vor Kurzem“.",
+        "hint": "Suche die Entsprechung zu nunc in der ersten Vershälfte."
       },
       {
         "prompt": "Welches Tempus ist fecerat?",
         "answers": [
           "Plusquamperfekt"
         ],
-        "feedback": "fecerat blickt auf seine frühere Tätigkeit zurück."
+        "feedback": "fecerat blickt auf seine frühere Tätigkeit zurück.",
+        "hint": "Vergleiche fecerat mit fecit. Wie wird die Vorzeitigkeit zum erzählten Geschehen ausgedrückt?"
       }
     ],
     "workshop": {
@@ -199,7 +202,8 @@
         "zweimal ein anderes Synonym für dicere",
         "Reimwörter an beiden Versenden ohne Wiederholung"
       ],
-      "explanation": "Die Klammer beruht auf dem identischen Wortlaut am Anfang und Ende."
+      "explanation": "Die Klammer beruht auf dem identischen Wortlaut am Anfang und Ende.",
+      "hint": "Markiere Anfang und Ende des Originals. Was muss eine Übersetzung an beiden Stellen erhalten?"
     },
     "practice": [
       {
@@ -208,14 +212,16 @@
           "Vokativ",
           "Vocativ"
         ],
-        "feedback": "Sabidi ist der Vokativ zu Sabidius."
+        "feedback": "Sabidi ist der Vokativ zu Sabidius.",
+        "hint": "Unterscheide die direkte Anrede von der Form des Subjekts."
       },
       {
         "prompt": "Welches Wort bedeutet „nur“ im zweiten Vers?",
         "answers": [
           "tantum"
         ],
-        "feedback": "hoc tantum = nur dies."
+        "feedback": "hoc tantum = nur dies.",
+        "hint": "Suche das Adverb direkt hinter hoc."
       }
     ],
     "workshop": {
@@ -339,7 +345,8 @@
         "er hat gar keinen Einschnitt",
         "er beginnt immer mit zwei Daktylen"
       ],
-      "explanation": "Die erste Hälfte kann Spondeen enthalten. Beide Hälften grenzen nach possum aneinander."
+      "explanation": "Die erste Hälfte kann Spondeen enthalten. Beide Hälften grenzen nach possum aneinander.",
+      "hint": "Suche in Vers 2 die Wortgrenze, an der der Vers in zwei Hälften zerfällt."
     },
     "practice": [
       {
@@ -348,7 +355,8 @@
           "6",
           "sechs"
         ],
-        "feedback": "Hexa- steht für sechs."
+        "feedback": "Hexa- steht für sechs.",
+        "hint": "Zähle die durch einfache Trennstriche markierten Füße im ersten Versschema."
       },
       {
         "prompt": "Wie heißt der Versfuß aus zwei langen Silben?",
@@ -357,7 +365,8 @@
           "Spondee",
           "Spondeios"
         ],
-        "feedback": "Der Spondeus hat das Schema — —."
+        "feedback": "Der Spondeus hat das Schema — —.",
+        "hint": "Vergleiche das Schema — — mit — ◡ ◡. Gesucht ist der Name des Fußes ohne Kürzen."
       }
     ],
     "workshop": {
@@ -483,7 +492,8 @@
         "Thais, die zuerst Genannte",
         "beide Frauen gemeinsam"
       ],
-      "explanation": "haec verweist hier auf Laecania. Ihr sind die gekauften Zähne zugeordnet."
+      "explanation": "haec verweist hier auf Laecania. Ihr sind die gekauften Zähne zugeordnet.",
+      "hint": "Ordne zuerst die beiden Frauen aus Vers 1 in der Reihenfolge ihres Auftretens. haec bezeichnet hier die näher genannte."
     },
     "practice": [
       {
@@ -491,7 +501,8 @@
         "answers": [
           "emptos"
         ],
-        "feedback": "emptos gehört zu den ergänzten dentes."
+        "feedback": "emptos gehört zu den ergänzten dentes.",
+        "hint": "Suche im zweiten Vers das Gegenwort zu suos. Es bezieht sich ebenfalls auf die Zähne."
       },
       {
         "prompt": "Wie heißt der deutliche Gegensatz von nigros und niveos als Stilmittel?",
@@ -500,7 +511,8 @@
           "Gegensatz",
           "Kontrast"
         ],
-        "feedback": "Schwarz und schneeweiß werden einander gegenübergestellt."
+        "feedback": "Schwarz und schneeweiß werden einander gegenübergestellt.",
+        "hint": "Gesucht ist der Begriff für die Gegenüberstellung von Schwarz und Schneeweiß."
       }
     ],
     "workshop": {
@@ -623,7 +635,8 @@
         "ein unveränderter lateinischer Eigenname",
         "das lateinische Versmaß ohne Änderung"
       ],
-      "explanation": "Der wiederholte Satz bleibt als Rahmung erkennbar, auch wenn Form und Name wechseln."
+      "explanation": "Der wiederholte Satz bleibt als Rahmung erkennbar, auch wenn Form und Name wechseln.",
+      "hint": "Lies bei beiden Gedichten den ersten und letzten Satz laut."
     },
     "practice": [
       {
@@ -634,7 +647,8 @@
           "Dr. Fell",
           "Dr Fell"
         ],
-        "feedback": "Die University of Toronto führt das Gedicht unter Doctor Fell."
+        "feedback": "Die University of Toronto führt das Gedicht unter Doctor Fell.",
+        "hint": "Schau in die Überschrift des englischen Begleittexts und schreibe den Titel aus."
       },
       {
         "prompt": "Wie viele Verse hat Martials Original hier?",
@@ -642,7 +656,8 @@
           "2",
           "zwei"
         ],
-        "feedback": "Es ist ein elegisches Distichon."
+        "feedback": "Es ist ein elegisches Distichon.",
+        "hint": "Zähle die Zeilen im lateinischen Original."
       }
     ],
     "workshop": {

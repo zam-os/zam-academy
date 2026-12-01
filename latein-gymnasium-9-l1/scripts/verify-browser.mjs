@@ -217,11 +217,7 @@ try {
 	await evaluate(
 		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.wrong[0])}).click()`,
 	);
-	assert.ok(
-		!(
-			await evaluate('document.querySelector("#quiz-feedback").innerText')
-		).includes(first.quiz.explanation),
-	);
+	assert.equal(await evaluate('document.querySelector("#quiz-feedback").innerText'), first.quiz.hint);
 	await evaluate(
 		`Array.from(document.querySelectorAll('.quiz-choice')).find(el=>el.textContent===${JSON.stringify(first.quiz.answer)}).click()`,
 	);

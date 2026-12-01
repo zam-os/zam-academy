@@ -57,7 +57,8 @@
         "mittunt ist lateinisches Perfekt.",
         "Das Verb steht nie im Präsens."
       ],
-      "explanation": "Die Form ist Präsens. Der Erzählzusammenhang liegt in der Vergangenheit."
+      "explanation": "Die Form ist Präsens. Der Erzählzusammenhang liegt in der Vergangenheit.",
+      "hint": "Trenne die lateinische Form von der erzählten Zeit. Wann geschieht der Aufbruch der Gesandten?"
     },
     "practice": [
       {
@@ -65,14 +66,16 @@
         "answers": [
           "mittunt"
         ],
-        "feedback": "mittunt = sie schicken."
+        "feedback": "mittunt = sie schicken.",
+        "hint": "Suche das Verb, das ausdrückt, was die Gesandten tun. Die Nachricht steht im Nebensatz."
       },
       {
         "prompt": "Welches Wort leitet den Zeitnebensatz ein?",
         "answers": [
           "ubi"
         ],
-        "feedback": "ubi bedeutet in diesem Zusammenhang „als“."
+        "feedback": "ubi bedeutet in diesem Zusammenhang „als“.",
+        "hint": "Gesucht ist das erste Wort des Ausschnitts, das du hier mit „als“ wiedergibst."
       }
     ],
     "workshop": {
@@ -203,22 +206,25 @@
         "Es steht ein selbständiger Wunsch.",
         "quod setzt in jedem lateinischen Satz Konjunktiv voraus."
       ],
-      "explanation": "Der abhängige Grund gehört zur Aussage der Gesandten."
+      "explanation": "Der abhängige Grund gehört zur Aussage der Gesandten.",
+      "hint": "Frage, wer die andere Route bestreitet. Gehört der Grund zur Erzählung oder zur übermittelten Aussage?"
     },
     "practice": [
       {
-        "prompt": "Welches Verb steht im AcI der Absicht? Nenne die Form im Text.",
+        "prompt": "Welcher Infinitiv gehört zum Ausdruck in animo? Nenne die Form im Text.",
         "answers": [
           "esse"
         ],
-        "feedback": "esse gehört zu in animo esse."
+        "feedback": "esse gehört zu in animo esse.",
+        "hint": "Suche den Infinitiv, der mit in animo die feste Wendung „vorhaben“ bildet."
       },
       {
         "prompt": "Bestimme das Tempus von haberent.",
         "answers": [
           "Imperfekt"
         ],
-        "feedback": "haberent ist Konjunktiv Imperfekt von habere."
+        "feedback": "haberent ist Konjunktiv Imperfekt von habere.",
+        "hint": "Vergleiche die Endung von haberent mit dicerent und bestimme die Zeitform im Konjunktiv."
       }
     ],
     "workshop": {
@@ -346,7 +352,8 @@
         "rebus steht im Nominativ.",
         "adducti ist ein finites Verb."
       ],
-      "explanation": "Ein Ablativus absolutus mit Partizip hat beide Bestandteile im Ablativ."
+      "explanation": "Ein Ablativus absolutus mit Partizip hat beide Bestandteile im Ablativ.",
+      "hint": "Vergleiche die Endung von adducti mit der Form von rebus. Welche Personengruppe ist zu der Handlung gebracht worden?"
     },
     "practice": [
       {
@@ -354,14 +361,16 @@
         "answers": [
           "esse"
         ],
-        "feedback": "biennium ist sein Akkusativsubjekt."
+        "feedback": "biennium ist sein Akkusativsubjekt.",
+        "hint": "Suche in der Gruppe mit biennium die Verbform ohne Personenendung."
       },
       {
         "prompt": "Auf welches Wort bezieht sich quae?",
         "answers": [
           "ea"
         ],
-        "feedback": "ea quae = das, was."
+        "feedback": "ea quae = das, was.",
+        "hint": "Das gesuchte Pronomen steht direkt vor quae und bezeichnet das, was beschafft wird."
       }
     ],
     "workshop": {

@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
 import cell from "../cell.json";
 import coverage from "../coverage.json";
+import sourceChecks from "../source-checks.json";
 import { findLesson, LESSONS, STAGES, SOURCES } from "../src/curriculum";
-import { checkPractice, quizFeedback, quizOptions } from "../src/practice";
+import { checkPractice, esc, practiceFeedback, quizFeedback, quizOptions } from "../src/practice";
 import { renderDiagram } from "../src/diagrams";
-import { workshopGoals } from "../src/workshop";
+import { renderWorkshop, workshopGoals } from "../src/workshop";
 import { lessonLink, parseTrainingDeepLink, trainingBaseUrl } from "../src/zam/zam-link";
 import lessonIds from "./fixtures/lesson-ids.json";
 
@@ -58,7 +59,8 @@ describe.each(LESSONS)("$id", (lesson) => {
 		const options = quizOptions(lesson);
 		expect(new Set(options).size).toBe(3);
 		expect(quizFeedback(lesson, lesson.quiz.answer)).toContain(lesson.quiz.explanation);
-		expect(quizFeedback(lesson, lesson.quiz.wrong[0])).not.toContain(lesson.quiz.explanation);
+		expect(lesson.quiz.hint).toBeTruthy();
+		expect(quizFeedback(lesson, lesson.quiz.wrong[0])).toBe(lesson.quiz.hint);
 		expect(lesson.practice).toHaveLength(2);
 		lesson.practice.forEach((practice, index) => {
 			for (const answer of practice.answers) {
@@ -67,6 +69,9 @@ describe.each(LESSONS)("$id", (lesson) => {
 				expect(checkPractice(lesson.practice, answers)).toEqual([true, true]);
 			}
 			expect(practice.feedback).toBeTruthy();
+			expect(practice.hint).toBeTruthy();
+			expect(practiceFeedback(practice, false)).toBe(practice.hint);
+			expect(practiceFeedback(practice, true)).toBe(practice.feedback);
 		});
 		expect(checkPractice(lesson.practice, ["", ""])).toEqual([false, false]);
 	});
@@ -85,6 +90,49 @@ describe.each(LESSONS)("$id", (lesson) => {
 		}
 		expect(workshopGoals(lesson.workshop, lesson.workshop.goals.map(({ answer }) => answer))).toEqual([true, true, true]);
 	});
+});
+
+it("renders each workshop goal with all three correct-answer positions across the learning path", () => {
+	const positions = Array.from({ length: 3 }, () => new Set<number>());
+	for (const lesson of LESSONS) {
+		const html = renderWorkshop(lesson);
+		const selects = [...html.matchAll(/<select id="workshop-\d"[^>]*>(.*?)<\/select>/g)];
+		expect(selects).toHaveLength(3);
+		for (const [index, select] of selects.entries()) {
+			const [placeholder, ...options] = [...select[1].matchAll(/<option value="([^"]*)">/g)]
+				.map(([, value]) => value);
+			const goal = lesson.workshop.goals[index];
+			expect(placeholder).toBe("");
+			expect([...options].sort()).toEqual(goal.options.map(esc).sort());
+			const position = options.indexOf(esc(goal.answer));
+			expect(position).toBeGreaterThanOrEqual(0);
+			positions[index].add(position);
+		}
+	}
+	for (const position of positions) expect(position).toEqual(new Set([0, 1, 2]));
+});
+
+it("uses the corrected section references in the tested edition, exercise and card", () => {
+	const portrait = findLesson("l9-nepos-portraet")!;
+	const vocabulary = findLesson("l9-wortfamilie-werte")!;
+	const sources = findLesson("l9-quellenwerkstatt")!;
+	const lessonIds = [portrait.id, vocabulary.id, sources.id];
+	for (const lesson of [portrait, vocabulary, sources]) {
+		expect(lesson.materialLabel).toMatch(/1,2\b/);
+		expect(lesson.sourceIds).toContain("nepos-de");
+	}
+	expect(findLesson("l9-phaedrus-dialog")?.materialLabel).toContain("1,1,5–8");
+	expect(sources.quiz.answer).toBe("Nepos, Hannibal 1,2: unius virtutem");
+	expect(sources.tasks[1].model).toContain("Nepos, Hannibal 1,2 | unius virtutem");
+	const card = cell.atoms.find(({ slug }) => slug === sources.id)?.practice_items
+		.find(({ slug }) => slug === "l9-quellenwerkstatt-check");
+	expect(card?.concept).toBe(sources.quiz.answer);
+	expect(card?.fast_check?.options[0]).toBe(sources.quiz.answer);
+	expect(sourceChecks.passages_verified).toBe(sourceChecks.passages.length);
+	expect(new Set(sourceChecks.passages.map(({ lesson }) => lesson))).toEqual(new Set(LESSONS.map(({ id }) => id)));
+	for (const id of lessonIds) {
+		expect(sourceChecks.passages.some(({ lesson, source }) => lesson === id && source === "nepos-de")).toBe(true);
+	}
 });
 
 it("ships one atom and three linked cards per lesson", () => {

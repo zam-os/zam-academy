@@ -19,10 +19,11 @@
       "Der Schlusssatz stellt multorum und unius gegenüber. Nepos erklärt den ausbleibenden Sieg mit dem Neid der eigenen Bürger (invidia) und deutet Hannibals Leistung mit dem römischen Wertbegriff virtus. Hier passt „Tüchtigkeit“ oder „Tapferkeit“. In der ersten Hälfte von Satz 2 steht ein Irrealis der Vergangenheit."
     ],
     "material": "Hannibal, Hamilcaris filius, Carthaginiensis. […] quod nisi domi civium suorum invidia debilitatus esset, Romanos videtur superare potuisse. Sed multorum obtrectatio devicit unius virtutem.",
-    "materialLabel": "Nepos, Hannibal 1,1 und 1,3 · Original (Auszüge)",
+    "materialLabel": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)",
     "materialLanguage": "la",
     "sourceIds": [
-      "nepos"
+      "nepos",
+      "nepos-de"
     ],
     "diagram": {
       "kind": "comparison",
@@ -61,7 +62,8 @@
         "Ihm fehlte von Anfang an militärische Umsicht.",
         "Es gab keine Kämpfe gegen Rom."
       ],
-      "explanation": "invidia civium suorum weist auf die eigenen Mitbürger."
+      "explanation": "invidia civium suorum weist auf die eigenen Mitbürger.",
+      "hint": "Suche im Satz mit quod nisi das Wort, das den Grund für die Schwächung Hannibals nennt."
     },
     "practice": [
       {
@@ -71,21 +73,23 @@
           "eines einzelnen",
           "eines"
         ],
-        "feedback": "Der Genitiv von unus bezieht sich auf Hannibal."
+        "feedback": "Der Genitiv von unus bezieht sich auf Hannibal.",
+        "hint": "Stelle unius und multorum nebeneinander. Welcher Genitiv bezeichnet eine einzelne Person?"
       },
       {
         "prompt": "Welcher lateinische Wertbegriff steht am Ende? Schreib die Grundform.",
         "answers": [
           "virtus"
         ],
-        "feedback": "virtutem ist der Akkusativ von virtus."
+        "feedback": "virtutem ist der Akkusativ von virtus.",
+        "hint": "Suche den letzten Akkusativ des Abschnitts und gib den Nominativ an."
       }
     ],
     "workshop": {
       "goals": [
         {
           "label": "Ordne die Person ein.",
-          "before": "Karthaginiensis",
+          "before": "Carthaginiensis",
           "after": "",
           "options": [
             "Karthager",
@@ -205,7 +209,8 @@
         "Sich als römischen Gesandten ausgeben",
         "Seine Niederlage bei Zama datieren"
       ],
-      "explanation": "Die Episode antwortet auf Zweifel an seiner fides."
+      "explanation": "Die Episode antwortet auf Zweifel an seiner fides.",
+      "hint": "Erinnere dich an die Zweifel des Königs. Was soll der Eid über Hannibals Haltung zu Rom zeigen?"
     },
     "practice": [
       {
@@ -213,14 +218,16 @@
         "answers": [
           "futurum esse"
         ],
-        "feedback": "fore ist ein alternativer Infinitiv Futur von esse."
+        "feedback": "fore ist ein alternativer Infinitiv Futur von esse.",
+        "hint": "Schreibe den Infinitiv Futur von esse als Partizip Futur im Akkusativ Singular mit esse."
       },
       {
         "prompt": "Welches Wort bedeutet „niemals“?",
         "answers": [
           "numquam"
         ],
-        "feedback": "numquam bestimmt den Inhalt des Eides."
+        "feedback": "numquam bestimmt den Inhalt des Eides.",
+        "hint": "Suche das Adverb direkt nach iussit. Es verneint die Freundschaft für alle Zeit."
       }
     ],
     "workshop": {
@@ -238,7 +245,7 @@
           "explanation": "Der Vater befiehlt dem Sohn den Eid."
         },
         {
-          "label": "Bestimme das Bezugswort.",
+          "label": "Worauf verweist eam?",
           "before": "eam tenentem",
           "after": "",
           "options": [
@@ -247,7 +254,7 @@
             "Romanis"
           ],
           "answer": "aram",
-          "explanation": "eam verweist auf den Altar, an dem der Junge steht."
+          "explanation": "eam verweist auf aram. tenentem bezieht sich auf den Jungen, der den Altar umfasst."
         },
         {
           "label": "Prüfe, was die Kunst in den Mittelpunkt stellt.",
@@ -266,7 +273,7 @@
     "tasks": {
       "1": {
         "language": "de",
-        "prompt": "Übersetze ab iurare iussit. Erkläre das Zeitverhältnis von fore und nenne den Adressaten der Erzählsituation.",
+        "prompt": "Übersetze ab „iurare iussit“. Erkläre das Zeitverhältnis von fore und nenne den Adressaten der Erzählsituation.",
         "model": "Er befahl mir zu schwören, ich würde niemals mit den Römern befreundet sein. Die Freundschaft wäre aus Sicht des Eids zukünftig. Hannibal erzählt die Geschichte Antiochos.",
         "criteria": [
           "Befehl und Schwur sind unterschieden.",
@@ -299,11 +306,11 @@
       "L9-16"
     ],
     "paragraphs": [
-      "Caesar eröffnet seinen Commentarius über den Gallischen Krieg mit einer Dreiteilung. Er ordnet Leserinnen und Lesern einen fremden Raum. quarum bezieht sich auf partes, zu aliam und tertiam ergänzt man jeweils partem. Das römische Gallienbild lässt sich als Schema lesen.",
+      "Caesar eröffnet seinen Commentarius über den Gallischen Krieg mit einer Dreiteilung. Er ordnet Leserinnen und Lesern einen fremden Raum. quarum bezieht sich auf partes, zu aliam und tertiam ergänzt du jeweils partem. Das römische Gallienbild lässt sich als Schema lesen.",
       "ipsorum lingua und nostra setzen einheimische und römische Benennungen gegeneinander. Ergänze bei nostra gedanklich lingua: „in unserer Sprache“. Die einfache Gliederung ist eine Darstellung Caesars. Der römische Provinzraum im Süden ist vom hier dreigeteilten Raum zu unterscheiden."
     ],
-    "material": "Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. Hi omnes lingua, institutis, legibus inter se differunt.",
-    "materialLabel": "Caesar, De bello Gallico 1,1,1–2 · Original (Auszug)",
+    "material": "Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. Hi omnes lingua, institutis, legibus inter se differunt. Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit.",
+    "materialLabel": "Caesar, De bello Gallico 1,1,1–2 · Original",
     "materialLanguage": "la",
     "sourceIds": [
       "caesar"
@@ -317,7 +324,7 @@
           "id": "part-1",
           "label": "Nordosten",
           "badge": "Belgae",
-          "detail": "Marne und Seine nennt Caesar als Grenze zu den Galli.",
+          "detail": "Caesar nennt Marne (Matrona) und Seine (Sequana) als Grenze zu den Galli.",
           "latin": "unam incolunt Belgae"
         },
         {
@@ -331,7 +338,7 @@
           "id": "part-3",
           "label": "Südwesten",
           "badge": "Aquitani",
-          "detail": "Die Garonne trennt Aquitani und Galli. Die römische Provinz liegt weiter im Südosten.",
+          "detail": "Caesar nennt die Garonne (Garumna) als Grenze zu den Galli. Die römische Provinz liegt weiter im Südosten.",
           "latin": "aliam Aquitani"
         }
       ]
@@ -345,7 +352,8 @@
         "auf die Sprache der Aquitani",
         "auf die Sprache aller drei Gruppen"
       ],
-      "explanation": "nostra ergänzt lingua und bildet den Gegensatz zu ipsorum."
+      "explanation": "nostra ergänzt lingua und bildet den Gegensatz zu ipsorum.",
+      "hint": "Vergleiche ipsorum lingua mit dem ausgelassenen lingua bei nostra. Wessen Stimme hörst du bei „unser“?"
     },
     "practice": [
       {
@@ -353,7 +361,8 @@
         "answers": [
           "partes"
         ],
-        "feedback": "quarum ist Genitiv Plural feminin."
+        "feedback": "quarum ist Genitiv Plural feminin.",
+        "hint": "Vergleiche Genus und Numerus von quarum mit den Nomina vor dem Relativsatz."
       },
       {
         "prompt": "Wie nennt die dritte Gruppe sich in ihrer eigenen Sprache?",
@@ -362,7 +371,8 @@
           "Kelten",
           "die Kelten"
         ],
-        "feedback": "Der Text setzt Celtae und Galli in Beziehung."
+        "feedback": "Der Text setzt Celtae und Galli in Beziehung.",
+        "hint": "Suche den Namen nach ipsorum lingua. Der zweite Name steht bei nostra."
       }
     ],
     "workshop": {
@@ -418,12 +428,12 @@
       },
       "2": {
         "language": "de",
-        "prompt": "Vergleiche deine deutsche Fassung mit Caesars Aufbau. Erkläre, was die Dreiteilung verständlich macht und was sie über die Menschen offenlässt.",
-        "model": "Die Reihe unam – aliam – tertiam macht aus dem Raum drei übersichtliche Teile. Hi omnes nennt Sprache, Einrichtungen und Gesetze als Unterschiede, ohne damit die Vielfalt innerhalb der Gruppen zu zeigen. Ich würde das als Caesars Ordnung des Raums beschriften.",
+        "prompt": "Vergleiche deine deutsche Fassung mit Caesars Aufbau. Ordne im Schaubild mithilfe von „Gallos ab Aquitanis …“ die drei Flüsse den beiden Grenzen zu. Erkläre, was die Dreiteilung verständlich macht und was sie über die Menschen offenlässt.",
+        "model": "Die Reihe unam – aliam – tertiam gliedert den Raum. Die Garonne trennt Galli und Aquitani, Marne und Seine trennen Galli und Belgae. Hi omnes nennt Sprache, Einrichtungen und Gesetze als Unterschiede. Die Vielfalt innerhalb der Gruppen bleibt offen.",
         "criteria": [
           "Lateinische Gliederung zitiert.",
           "Eine Stärke und eine Grenze des Schemas.",
-          "Perspektive als Caesars Darstellung bezeichnet."
+          "Die Flüsse sind am lateinischen Text den beiden Grenzen zugeordnet."
         ]
       }
     }
@@ -488,7 +498,8 @@
         "in der ersten Person Singular",
         "in der zweiten Person Plural"
       ],
-      "explanation": "Er tritt als Figur namens Caesar auf. Das kann wie ein Bericht eines Außenstehenden wirken."
+      "explanation": "Er tritt als Figur namens Caesar auf. Das kann wie ein Bericht eines Außenstehenden wirken.",
+      "hint": "Frage dich, wie der Erzähler über Caesar spricht: mit „ich“, als Anrede oder mit seinem Namen."
     },
     "practice": [
       {
@@ -496,14 +507,16 @@
         "answers": [
           "maturat"
         ],
-        "feedback": "maturat heißt „er beeilt sich“."
+        "feedback": "maturat heißt „er beeilt sich“.",
+        "hint": "Überspringe die Infinitive und den Nebensatz. Gesucht ist das erste finite Verb in der Handlungskette."
       },
       {
         "prompt": "Welches Wort nennt die Provinz aus römischer Sicht „unsere“?",
         "answers": [
           "nostram"
         ],
-        "feedback": "nostram ist ein Signal für die Zugehörigkeit des Erzählers."
+        "feedback": "nostram ist ein Signal für die Zugehörigkeit des Erzählers.",
+        "hint": "Suche das Possessivwort direkt bei provinciam."
       }
     ],
     "workshop": {
@@ -629,7 +642,8 @@
         "Caesar beruft sich auf ein von beiden Seiten vereinbartes Gesetz.",
         "Die Helvetier lehnen jede Absprache ab."
       ],
-      "explanation": "more et exemplo populi Romani nennt die römische, nicht eine gemeinsame Grundlage."
+      "explanation": "more et exemplo populi Romani nennt die römische, nicht eine gemeinsame Grundlage.",
+      "hint": "Vergleiche Caesars Absage mit der Bitte der Helvetier. Wessen Praxis wird als Begründung genannt?"
     },
     "practice": [
       {
@@ -637,14 +651,16 @@
         "answers": [
           "ullo"
         ],
-        "feedback": "In der Verneinung mit sine passt „ohne irgendeinen Schaden“."
+        "feedback": "In der Verneinung mit sine passt „ohne irgendeinen Schaden“.",
+        "hint": "Suche das Adjektiv zwischen der Präposition und dem Nomen für den Schaden."
       },
       {
         "prompt": "Wie lautet der lateinische Infinitiv zu „geben“ im zweiten Ausschnitt?",
         "answers": [
           "dare"
         ],
-        "feedback": "iter dare = den Durchzug gewähren."
+        "feedback": "iter dare = den Durchzug gewähren.",
+        "hint": "Suche die Form nach iter ulli per provinciam und gib sie als Infinitiv an."
       }
     ],
     "workshop": {
@@ -768,7 +784,8 @@
         "eine administrative Liste von Provinzen",
         "eine Landbeschreibung ohne handelnde Person"
       ],
-      "explanation": "inquit führt den Ausspruch als dramatische Rede ein."
+      "explanation": "inquit führt den Ausspruch als dramatische Rede ein.",
+      "hint": "Achte auf inquit. Wie gestaltet Sueton den Moment, in dem Caesar selbst das Wort ergreift?"
     },
     "practice": [
       {
@@ -776,14 +793,16 @@
         "answers": [
           "inquit"
         ],
-        "feedback": "inquit heißt „sagte er“."
+        "feedback": "inquit heißt „sagte er“.",
+        "hint": "Gesucht ist die Form für „sagte er“, die den Ausspruch rahmt."
       },
       {
         "prompt": "Wovon sagt Sueton, er sei geworfen? Nenne das lateinische Nomen.",
         "answers": [
           "alea"
         ],
-        "feedback": "alea bezeichnet hier den Würfel."
+        "feedback": "alea bezeichnet hier den Würfel.",
+        "hint": "Suche das Nomen zwischen iacta und est und gib es auf Latein an."
       }
     ],
     "workshop": {
@@ -817,11 +836,11 @@
           "before": "Suetons Niederschrift",
           "after": "",
           "options": [
-            "spätere Kaiserzeit",
+            "mehr als ein Jahrhundert nach Caesar",
             "vor dem Gallischen Krieg",
             "unmittelbar beim Rubikon"
           ],
-          "answer": "spätere Kaiserzeit",
+          "answer": "mehr als ein Jahrhundert nach Caesar",
           "explanation": "Sueton schrieb mehr als ein Jahrhundert nach Caesar."
         }
       ]

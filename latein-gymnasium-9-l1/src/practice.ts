@@ -39,28 +39,29 @@ export function checkPractice(
 	);
 }
 
-/** Stable answer order with different correct positions across lessons. */
-export function quizOptions(lesson: Lesson): string[] {
-	const options = [lesson.quiz.answer, ...lesson.quiz.wrong];
+/** Keep each answer order stable when a learner reopens the exercise. */
+export function orderOptions(options: readonly string[], key: string): string[] {
 	let seed = 2166136261;
-	for (const character of lesson.id)
+	for (const character of key)
 		seed = Math.imul(seed ^ character.charCodeAt(0), 16777619) >>> 0;
 	const offset = seed % options.length;
 	return [...options.slice(offset), ...options.slice(0, offset)];
+}
+
+export function quizOptions(lesson: Lesson): string[] {
+	return orderOptions([lesson.quiz.answer, ...lesson.quiz.wrong], lesson.id);
 }
 
 /** Keep a wrong attempt useful without exposing the prepared solution. */
 export function quizFeedback(lesson: Lesson, selected: string): string {
 	return selected === lesson.quiz.answer
 		? `Richtig. ${lesson.quiz.explanation}`
-		: "Noch einmal überlegen. Prüfe die Frage und die passende Stelle im Material oder in der Regel.";
+		: lesson.quiz.hint;
 }
 
 /** A solved field may show its explanation; unfinished fields retain the task. */
 export function practiceFeedback(item: Practice, correct: boolean): string {
-	return correct
-		? item.feedback
-		: "Noch prüfen. Vergleiche deine Antwort mit der Formen- und Satzregel im Material.";
+	return correct ? item.feedback : item.hint;
 }
 
 export const canReview = (text: string): boolean => text.trim().length >= 20;
