@@ -1,0 +1,123 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B9 LB 1",
+      "title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "shortTitle": "Forschen und bewerten",
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B9 LB 2",
+      "title": "Mikroorganismen in der Biotechnologie",
+      "shortTitle": "Mikroorganismen & Biotechnologie",
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B9 LB 3",
+      "title": "Genetik und Gentechnik",
+      "shortTitle": "Genetik und Gentechnik",
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B9 LB 4",
+      "title": "Evolution",
+      "shortTitle": "Evolution",
+      "icon": "lb4"
+    },
+    {
+      "lb": 5,
+      "code": "B9 LB 5",
+      "title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+      "shortTitle": "Vielfalt der Wirbellosen",
+      "icon": "lb5"
+    },
+    {
+      "lb": 6,
+      "code": "B9 LB 6",
+      "title": "Ökosystem Boden",
+      "shortTitle": "Ökosystem Boden",
+      "icon": "lb6"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB · LehrplanPLUS Biologie 9",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie"
+    },
+    {
+      "id": "nt6",
+      "label": "ISB · Natur und Technik 6",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/6/nt_gym"
+    },
+    {
+      "id": "bio8",
+      "label": "ISB · LehrplanPLUS Biologie 8",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/biologie"
+    },
+    {
+      "id": "bio10",
+      "label": "ISB · LehrplanPLUS Biologie 10",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie"
+    },
+    {
+      "id": "hygiene",
+      "label": "BfR · Lebensmittelinfektionen im Privathaushalt",
+      "url": "https://www.bfr.bund.de/de/fragen_und_antworten_zum_schutz_vor_lebensmittelinfektionen_im_privathaushalt-193687.html"
+    },
+    {
+      "id": "bioenergie",
+      "label": "Umweltbundesamt · Bioenergie",
+      "url": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie"
+    },
+    {
+      "id": "pnd",
+      "label": "BIÖG · Pränataldiagnostik",
+      "url": "https://www.familienplanung.de/schwangerschaft/praenataldiagnostik/"
+    },
+    {
+      "id": "pid",
+      "label": "Deutscher Ethikrat · Präimplantationsdiagnostik",
+      "url": "https://www.ethikrat.org/publikationen/stellungnahmen/praeimplantationsdiagnostik/"
+    },
+    {
+      "id": "keimbahn",
+      "label": "Deutscher Ethikrat · Eingriffe in die menschliche Keimbahn",
+      "url": "https://www.ethikrat.org/publikationen/stellungnahmen/eingriffe-in-die-menschliche-keimbahn/"
+    },
+    {
+      "id": "archaeopteryx",
+      "label": "Natural History Museum · Archaeopteryx (Englisch)",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html"
+    },
+    {
+      "id": "insekten-bfn",
+      "label": "BfN · Insekten",
+      "url": "https://www.bfn.de/insekten"
+    },
+    {
+      "id": "insekten-lfu",
+      "label": "LfU Bayern · Insekten",
+      "url": "https://www.lfu.bayern.de/natur/bayaz/artenschutz_tiere/insekten/index.htm"
+    },
+    {
+      "id": "boden-lfu",
+      "label": "LfU Bayern · Boden",
+      "url": "https://www.lfu.bayern.de/boden/index.htm"
+    },
+    {
+      "id": "boden-schutz",
+      "label": "Umweltbundesamt · Boden schützen",
+      "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/boden-schuetzen"
+    },
+    {
+      "id": "boden-belastung",
+      "label": "Umweltbundesamt · Bodenbelastungen",
+      "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen"
+    }
+  ]
+}

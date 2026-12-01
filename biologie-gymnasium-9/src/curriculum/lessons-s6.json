@@ -1,0 +1,255 @@
+[
+  {
+    "id": "b9-boden-biotop",
+    "lb": 6,
+    "title": "Boden untersuchen: Horizonte, Korngröße und Wasserkapazität",
+    "period": "B9 LB 6 · Ökosystem Boden",
+    "intro": "Unter deinen Füßen liegt kein toter Dreck, sondern ein fein geschichtetes Ökosystem. Warum trocknet ein Sandboden nach Regen blitzschnell aus, während im Tonboden oft Pfützen stehen?",
+    "paragraphs": [
+      "Das Ökosystem Boden gliedert sich in das unbelebte Biotop (Mineralpartikel unterschiedlicher Korngröße, Luft, Wasser, Nährsalze, Temperatur und pH-Wert) und die belebte Biozönose aus Wurzeln, Pilzen, Bakterien, Regenwürmern, Springschwänzen, Milben, Käferlarven und Kleinsäugern. Im senkrechten Bodenprofil bilden sich über Jahrzehnte und Jahrhunderte charakteristische Bodenhorizonte: Oben liegt eine lockere Streu- und dunkle Humusschicht (Oberboden / A-Horizont), darunter folgen oft ein mineralischer Unterboden (B-Horizont) und das verwitternde Ausgangsgestein (C-Horizont).",
+      "Die Korngröße der Mineralteilchen bestimmt maßgeblich Luft- und Wasserhaushalt eines Bodens: Grober Sand (0,063 bis 2 mm) lässt weite Poren, durch die Wasser rasch nach unten versickert – er ist gut durchlüftet, besitzt aber eine geringe Wasserkapazität. Extrem feiner Ton (unter 0,002 mm) bildet winzige Poren mit sehr hoher Oberfläche: Er hält zwar sehr viel Wasser fest, gibt es aber teils schwer ab und vernässt oder verdichtet leicht bei Sauerstoffmangel.",
+      "Ein ausgewogener Lehmboden aus Sand, Schluff und Ton kombiniert gute Durchlüftung mit hoher nutzbarer Wasserkapazität und stabiler Krümelstruktur – ideale Voraussetzungen für Bodenlebewesen und Pflanzenwurzeln. Bei einer Bodenuntersuchung im Unterricht prüfst du Horizontdicke, Fingerprobe der Bodenart, Wasserdurchlaufzeit, pH-Wert und zählst oder bestimmst Bodentiere mit Becherlupe und Berlese-Apparat."
+    ],
+    "example": "Gießt du je 100 ml Wasser auf gleich hohe trockene Proben aus Sand, Lehm und Ton, laufen beim Sand nach wenigen Minuten oft schon 75 ml wieder unten ab (ca. 25 ml gehalten), während Lehm rund 55 ml und feiner Ton bis über 70 ml zurückhalten.",
+    "takeaway": "Korngröße, Porenraum und Horizontbildung prägen Luft-, Wasser- und Nährstoffangebot des Bodenbiotops – Lehm verbindet als Mischung aus Sand, Schluff und Ton hohe Wasserkapazität mit guter Durchlüftung.",
+    "sourceIds": ["lehrplan", "boden-lfu", "boden-schutz"],
+    "figures": ["bodenprofil"],
+    "lab": "bodenwasser",
+    "quiz": {
+      "question": "Warum versickert Regenwasser in einem reinen Sandboden viel schneller als in einem Lehmboden?",
+      "answer": "Die groben Sandkörner bilden weite Poren mit wenig Haftfläche, die das Wasser kaum gegen die Schwerkraft festhalten.",
+      "wrong": [
+        "Sandkörner stoßen Wassermoleküle chemisch ab wie heißes Öl.",
+        "Im Sandboden wachsen deutlich mehr Regenwürmer als in jedem Lehmboden."
+      ],
+      "explanation": "Große Korngrößen ergeben weite Grobporen, durch die Wasser rasch abfließt. Feine Mittelporen im Lehm binden Wasser gegen die Schwerkraft und bleiben doch wurzelverfügbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bodenhorizonte und Korngrößen zuordnen",
+      "instruction": "Ordne jede Beschreibung der passenden Struktur im Bodenprofil zu.",
+      "categories": ["Streuschicht & Oberboden (Humus)", "Unterboden (Mineralzone)", "Sandboden (grobe Körner)", "Tonboden (feinste Teilchen)"],
+      "entries": [
+        {
+          "text": "Dunkel gefärbt, stark durchwurzelt und Heimat der meisten Zersetzer und Regenwürmer.",
+          "target": 0,
+          "feedback": "Der Oberboden ist am reichsten an Humus, Sauerstoff und Bodenleben."
+        },
+        {
+          "text": "Heller und humusärmer; enthält verwitterte Mineralstoffe und weniger Bodenlebewesen.",
+          "target": 1,
+          "feedback": "Der Unterboden leitet allmählich zum Ausgangsgestein über."
+        },
+        {
+          "text": "Fühlt sich beim Verreiben deutlich körnig an, lässt Wasser rasch durchlaufen und trocknet schnell aus.",
+          "target": 2,
+          "feedback": "Grobe Körner bedeuten weite Poren und geringe Wasserspeicherung."
+        },
+        {
+          "text": "Lässt sich feucht dünn ausrollen, speichert viel Wasser, neigt aber bei Staunässe zu Luftmangel.",
+          "target": 3,
+          "feedback": "Winzige Poren halten Wasser fest, lassen aber kaum Sauerstoff nachströmen."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel von Mineralgerüst, Humus, Porenluft und Wasser schafft ein tragfähiges Bodenbiotop."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe einen einfachen Vergleichsversuch, um die Wasserkapazität von Sand- und Lehmboden aus dem Schulumfeld messbar zu vergleichen, und nenne drei notwendige Konstanten.",
+        "hints": [
+          "Wie misst du, wie viel Wasser tatsächlich im Boden zurückgeblieben ist?",
+          "Welche Maße müssen bei beiden Proben exakt übereinstimmen?"
+        ],
+        "model": "Ich fülle zwei identische Trichter mit gleich viel getrocknetem, locker eingefülltem Sand bzw. Lehm (gleiches Trockengewicht, etwa 100 g) auf ein Filterpapier über einem Messzylinder. Anschließend gieße ich oben langsam jeweils genau 100 ml Wasser auf und messe nach dem Abtropfen nach 15 min das durchgelaufene Wasservolumen im Zylinder. Die Differenz zu 100 ml ergibt die gespeicherte Wassermenge. Konstanten sind Trockenmasse, Einfüllhöhe, Trichtergröße und aufgegossenes Wasservolumen.",
+        "criteria": [
+          "Ich beschreibe den Messaufbau zur Bestimmung des zurückgehaltenen Wassers.",
+          "Ich nenne klare Konstanten (z. B. Bodenmasse, Wasservolumen, Trichter und Wartezeit).",
+          "Ich erkläre, wie die Wasserkapazität aus aufgegossenem minus abgelaufenem Volumen berechnet wird."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Sportplatz wurde mit schwerem Bauschutt und reinem Tonuntergrund statt einer krümeligen Oberbodenschicht abgedeckt. Nach heftigem Sommerregen steht tagelang Wasser auf dem Platz, und die Gräser wurzeln nur zwei Zentimeter flach. Begründe beide Beobachtungen.",
+        "hints": [
+          "Warum versickert das Wasser im verdichteten Ton kaum?",
+          "Was fehlt den Graswurzeln in staunassen, feinstporigen Schichten?"
+        ],
+        "model": "Die winzigen Tonpartikel und die Verdichtung durch den Untergrund lassen kaum Grob- und Mittelporen übrig, sodass Regenwasser nicht rasch abfließen kann und an der Oberfläche staut. In diesen wassergefüllten Feinporen verdrängt das Stauwasser die Bodenluft; den Graswurzeln und Bodenorganismen fehlt der nötige Sauerstoff für die Zellatmung in tieferen Schichten. Daher bleiben die Wurzeln dicht unter der Oberfläche und der Rasen kümmert trotz viel Wasser.",
+        "criteria": [
+          "Ich erkläre das Wasserstauen aus extrem feinen Poren bzw. fehlenden Grobporen.",
+          "Ich verknüpfe Staunässe mit Sauerstoffmangel im Wurzelraum.",
+          "Ich begründe das flache Wurzelwachstum der Gräser schlüssig."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-humus-kohlenstoff",
+    "lb": 6,
+    "title": "Nahrungsnetz, Humusbildung und Kohlenstoffatomkreislauf",
+    "period": "B9 LB 6 · Ökosystem Boden",
+    "intro": "Jeden Herbst fallen tonnenweise Blätter auf den Waldboden – doch der Wald erstickt nicht im Laub. Wer verwandelt abgestorbene Pflanzenreste in fruchtbaren Humus und gibt den Kohlenstoff an die Luft zurück?",
+    "paragraphs": [
+      "Im Boden arbeiten vielfältige Organismen in einem dichten Nahrungsnetz zusammen. Produzenten (grüne Pflanzen) bauen durch Photosynthese aus Kohlenstoffdioxid und Wasser energiereiche organische Stoffe auf. Pflanzenfressende Konsumenten und räuberische Bodentiere (wie Laufkäfer, Hundertfüßer und Maulwürfe) geben Energie von Stufe zu Stufe weiter – dabei geht bei jedem Stoffwechselschritt ein großer Teil als Wärme verloren, sodass Energie das Ökosystem in einem offenen Fluss durchläuft.",
+      "Die entscheidende Rückführung übernehmen Destruenten (Zersetzer): Regenwürmer, Asseln und Springschwänze zerkleinern Falllaub mechanisch, ziehen es tief in den Boden und mischen organische Reste im Verdauungskanal mit Mineralteilchen zu fruchtbaren Ton-Humus-Komplexen (Humusbildung). Anschließend zerlegen Pilze und stoffwechselvielfältige Bakterien den Humus über längere Zeit vollständig wieder zu anorganischen Mineralstoffen wie Nitrat, Phosphat und Wasser – die Mineralisierung, von der neue Pflanzenwurzeln leben.",
+      "Auf atomarer Ebene beschreibt der einfache Kohlenstoffatomkreislauf diesen Weg lückenlos: Grüne Pflanzen entnehmen atmosphärisches Kohlenstoffdioxid und binden die Kohlenstoffatome in organische Biomasse. Über Konsumenten und schließlich Destruenten gelangen die Kohlenstoffatome bei der Zellatmung (und Gärung) schrittweise als Kohlenstoffdioxid zurück in Bodenluft und Atmosphäre – derselbe Atomvorrat zirkuliert immer wieder."
+    ],
+    "example": "Ein herabgefallenes Buchenblatt wird zunächst von Bodenpilzen aufgeweicht, dann von einem Regenwurm in seine Röhre gezogen, zerkleinert und als krümeliger Wurmkot ausgeschieden. Bodenbakterien bauen die organischen Moleküle in den nächsten Monaten weiter ab: Seine Mineralstoffe stehen der Buche im Frühjahr wieder zur Verfügung, und die Kohlenstoffatome entweichen als Kohlenstoffdioxid zurück in die Waldluft.",
+    "takeaway": "Energie durchläuft den Boden in einer Einbahnstraße, während Regenwürmer, Pilze und Bakterien über Humusbildung und Mineralisierung den geschlossenen Kohlenstoffatomkreislauf antreiben.",
+    "sourceIds": ["lehrplan", "boden-lfu", "boden-schutz"],
+    "figures": ["kohlenstoff"],
+    "lab": "kohlenstoff",
+    "quiz": {
+      "question": "Worin unterscheiden sich Energiefluss und Kohlenstoffatomkreislauf im Ökosystem Boden grundlegend?",
+      "answer": "Die Kohlenstoffatome kehren über Destruenten als Kohlenstoffdioxid immer wieder in den Kreislauf zurück, während genutzte Energie als Wärme abfließt.",
+      "wrong": [
+        "Regenwürmer erzeugen durch Reibung völlig neue Sonnenenergie für Pflanzen.",
+        "Sowohl Energie als auch Mineralstoffe werden im Boden unendlich ohne Lichtzufuhr neu recycelt."
+      ],
+      "explanation": "Materie (Atome wie Kohlenstoff) bleibt im Ökosystem erhalten und zirkuliert. Energie geht bei jeder Zellatmung teilweise als Wärme verloren und muss stets neu durch Sonnenlicht und Photosynthese einfließen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Herbstlaub über Humus zum neuen Pflanzenwachstum",
+      "instruction": "Bringe den Abbau- und Kreislaufweg eines Kohlenstoffatoms in die passende Folge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5"],
+      "entries": [
+        {
+          "text": "Pflanzen nehmen Kohlenstoffdioxid aus der Luft auf und bilden durch Photosynthese Blätter.",
+          "target": 0,
+          "feedback": "Produzenten binden anorganisches Kohlenstoffdioxid in energiereiche Biomasse."
+        },
+        {
+          "text": "Abgestorbene Blätter fallen zu Boden und werden von Pilzen aufgeweicht sowie vom Regenwurm zerkleinert.",
+          "target": 1,
+          "feedback": "Bodentiere vergrößern die Oberfläche und durchmischen Laub mit Mineralien."
+        },
+        {
+          "text": "Aus teilzersetzten Resten entsteht dunkler, wasser- und nährstoffspeichernder Dauerhumus.",
+          "target": 2,
+          "feedback": "Humus stabilisiert das Bodengefüge über längere Zeiträume."
+        },
+        {
+          "text": "Bakterien und Pilze mineralisieren den Humus vollständig zu einfachen Mineralsalzen und Kohlenstoffdioxid.",
+          "target": 3,
+          "feedback": "Mineralisierung gibt Nährsalze in den Boden und Kohlenstoffdioxid in die Luft zurück."
+        },
+        {
+          "text": "Neue Pflanzenwurzeln nehmen die Mineralsalze auf, und Blätter binden das Kohlenstoffdioxid erneut.",
+          "target": 4,
+          "feedback": "Damit schließt sich der einfache Kohlenstoffatomkreislauf."
+        }
+      ],
+      "conclusion": "Humusbildung speichert vorübergehend, Mineralisierung schließt den Atomkreislauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Arbeitsteilung zwischen Regenwürmern und stoffwechselvielfältigen Bakterien bei der Humusbildung und Mineralisierung.",
+        "hints": [
+          "Was tut der Regenwurm mechanisch mit dem Falllaub, und was entsteht im Darm?",
+          "Welche Aufgabe übernehmen die mikroskopisch kleinen Bakterien am Ende?"
+        ],
+        "model": "Regenwürmer ziehen abgestorbene Pflanzenteile von der Oberfläche in den Boden, zerkleinern sie mechanisch und scheiden nährstoffreiche Mischungen aus organischem Material und Tonmineralien aus (Förderung der Humusbildung und Lockerung des Bodens). Durch diese Vergrößerung der Oberfläche erleichtern sie Bakterien und Pilzen den weiteren Angriff: Stoffwechselvielfältige Bakterien spalten selbst schwer abbaubare organische Stoffe unter aeroben wie anaeroben Bedingungen vollständig auf und setzen bei der Mineralisierung wasserlösliche Mineralsalze für Pflanzen sowie Kohlenstoffdioxid frei.",
+        "criteria": [
+          "Ich beschreibe Einziehen, Zerkleinern und Durchmischen durch Regenwürmer.",
+          "Ich unterscheide Humusbildung von vollständiger Mineralisierung.",
+          "Ich erkläre den chemischen Endabbau durch vielfältige Bakterien."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einem gepflegten Parkrasen wird im Herbst über viele Jahre hinweg ausnahmslos jedes abgefallene Blatt abgeharkt und abtransportiert, ohne dass Kompost zurückkehrt. Leite drei langfristige Folgen für die Biozönose und die Bodenfruchtbarkeit her.",
+        "hints": [
+          "Welche Nahrungsgrundlage wird Bodentieren und Destruenten entzogen?",
+          "Was geschieht langfristig mit Humusanteil, Wasserspeicher und Nährsalznachschub?"
+        ],
+        "model": "Erstens fehlt Regenwürmern, Pilzen und Bodenbakterien ihre wichtigste Nahrungs- und Energiequelle, sodass ihre Arten- und Individuenzahl stark abnimmt. Zweitens sinkt ohne Nachschub an organischer Substanz der Humusgehalt im Oberboden, wodurch die Krümelstruktur zerfällt, weniger Wasser gespeichert wird und der Boden leichter verschlämmt. Drittens werden dem Kreislauf laufend Mineralstoffe entzogen, sodass auch das Gras schwächer wächst, sofern nicht extern gedüngt wird.",
+        "criteria": [
+          "Ich benenne den Nahrungsentzug für Destruenten und den Rückgang der Bodenbiodiversität.",
+          "Ich leite den Abbau von Humus und sinkende Wasserspeicherung ab.",
+          "Ich erkläre die Unterbrechung der Mineralstoff-Nachlieferung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-bodenschutz",
+    "lb": 6,
+    "title": "Boden nutzen, Gefährdungen erkennen und nachhaltig schützen",
+    "period": "B9 LB 6 · Ökosystem Boden",
+    "intro": "Der Mensch bezieht fast seine gesamte Nahrung und einen großen Teil seines sauberen Trinkwassers über gesunde Böden – doch Versiegelung, schwere Maschinen und Überdüngung setzen dieser dünnen Schicht zu.",
+    "paragraphs": [
+      "Ein fruchtbarer Boden bildet sich in Mitteleuropa im Schnitt mit kaum einem Millimeter in zehn Jahren – er ist damit aus menschlicher Sicht praktisch nicht erneuerbar. Zugleich erbringt er unersetzliche Leistungen: Er liefert Anbau- und Weideflächen für Lebensmittel, filtert und reinigt Regenwasser auf dem Weg ins Grundwasser und speichert gigantische Mengen Kohlenstoff im Humus.",
+      "Menschliche Eingriffe greifen oft verkettet in dieses System ein: Flächenversiegelung durch Straßen, Parkplätze und Gewerbebauten kappt Bodenleben, Versickerung und Pflanzenwuchs komplett. Schwere Landmaschinen und Befahren bei Nässe führen zur Bodenverdichtung, zerstören das luftreiche Porennetz und lassen Starkregen oberflächlich abfließen. Auf schutzlos brachliegenden Hangäckern spült Wasser oder weht Wind die fruchtbarste Oberbodenschicht ab (Erosion), während übermäßige Düngung und Schadstoffeinträge Bodenorganismen schädigen und Grundwasser mit Nitrat belasten.",
+      "Nachhaltige Bodenbewirtschaftung setzt gezielt bei diesen Ursachen an: Abwechslungsreiche Fruchtfolgen und Zwischenfrüchte halten den Boden das ganze Jahr über durchwurzelt und geschützt; schonende Bodenbearbeitung, angepasster Reifendruck und organische Kompost- oder Gründüngung fördern Regenwürmer und Humusaufbau; und im Siedlungsbau helfen Entsiegelung, wasserdurchlässige Beläge und kompaktes Bauen auf bereits genutzten Flächen."
+    ],
+    "example": "Wird ein Maisfeld auf einem Hang im Winter völlig kahl gepflügt belassen, schwemmt ein einziger Starkregen oft mehrere Tonnen humusreichen Oberboden pro Hektar ins nächste Tal. Eine winterharte Zwischenfrucht wie Senf oder Kleegras hält die Krume dagegen mit ihrem Wurzelnetz sicher fest.",
+    "takeaway": "Gesunde Böden sichern Ernährung, sauberes Trinkwasser und Klimaschutz; nachhaltige Bewirtschaftung und begrenzter Flächenverbrauch schützen diese extrem langsam entstehende Lebensgrundlage.",
+    "sourceIds": ["lehrplan", "boden-lfu", "boden-schutz", "boden-belastung"],
+    "figures": ["bodenschutz"],
+    "quiz": {
+      "question": "Welche verkettete Wirkung hat eine starke Bodenverdichtung durch zu schwere Fahrzeuge bei nassem Boden?",
+      "answer": "Die Poren werden zusammengedrückt, Luft und Wasser dringen schlechter ein, Bodenleben schwindet und Oberflächenabfluss sowie Erosion steigen.",
+      "wrong": [
+        "Der Humusgehalt verdoppelt sich sofort und Regenwürmer bohren doppelt so leicht.",
+        "Wasser versickert zehnmal schneller ins Grundwasser, sodass Pfützen unmöglich werden."
+      ],
+      "explanation": "Verdichtung zerstört vor allem die wichtigen Grob- und Mittelporen. Fehlt das Porennetz, leiden Wurzeln und Bodentiere an Sauerstoffmangel, und Regenwasser fließt mit Bodenmaterial oben ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gefährdungen und nachhaltige Schutzmaßnahmen einordnen",
+      "instruction": "Ordne jede Beschreibung der passenden Gefährdung bzw. Gegenmaßnahme zu.",
+      "categories": ["Versiegelung", "Verdichtung & Erosion", "Überdüngung & Schadstoffe", "Nachhaltiger Bodenschutz"],
+      "entries": [
+        {
+          "text": "Asphaltierung einer früheren Ackerfläche für ein neues Logistikzentrum",
+          "target": 0,
+          "feedback": "Versiegelung trennt Boden dauerhaft von Luft, Wasser, Pflanzen und Insekten ab."
+        },
+        {
+          "text": "Befahren nassen Lehmbodens mit schweren Erntewagen am Hang ohne Winterbegrünung",
+          "target": 1,
+          "feedback": "Porendruck plus offener Hang beschleunigen Staunässe und Bodenabtrag durch Regen."
+        },
+        {
+          "text": "Zu viel Gülle im Spätherbst und Anreicherung von Schwermetallen aus Abgasen oder Abfall",
+          "target": 2,
+          "feedback": "Überschüssiges Nitrat sickert ins Trinkwasser, und Schadstoffe vergiften Zersetzer."
+        },
+        {
+          "text": "Fruchtfolge mit Zwischenfrüchten, Kompost und Entsiegelung ungenutzter Hofflächen",
+          "target": 3,
+          "feedback": "Dauerhafte Durchwurzelung, Humusaufbau und offene Flächen erhalten Bodenfunktionen."
+        }
+      ],
+      "conclusion": "Bodenschutz erfordert sowohl angepasste Landwirtschaft als auch sparsamen Umgang mit neuer Baufläche."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei zentrale Nutzen des Ökosystems Boden für den Menschen und erkläre an einem Beispiel, wie Bodenverdichtung und Erosion zusammenhängen.",
+        "hints": [
+          "Was brauchen wir zum Essen und Trinken, das direkt vom Boden abhängt?",
+          "Was passiert mit Regenwasser, wenn es nicht mehr in verdichteten Boden eindringen kann?"
+        ],
+        "model": "Der Boden liefert erstens die Anbau- und Weideflächen für nahezu unsere gesamte Nahrungsmittelproduktion und reinigt zweitens versickerndes Regenwasser als riesiger natürlicher Filter auf dem Weg zum Grundwasser und Trinkwasser. Wird der Boden durch schwere Maschinen verdichtet, werden die Poren zerdrückt, sodass Regenwasser nicht mehr versickern kann. Stattdessen fließt das Wasser oberflächlich ab und reißt auf unbedeckten Flächen die wertvollste, humusreiche Oberbodenschicht mit sich fort (Erosion).",
+        "criteria": [
+          "Ich nenne Nahrungsproduktion und Trinkwasserfilterung als Nutzen.",
+          "Ich beschreibe die Verkleinerung der Poren bei Verdichtung.",
+          "Ich leite den verstärkten Oberflächenabfluss als Auslöser von Erosion ab."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Bauernhof möchte langfristig ohne Kunstdünger-Überschuss hohe Erträge sichern und gleichzeitig seinen Boden vor Erosion schützen. Schlage drei aufeinander abgestimmte Maßnahmen nachhaltiger Bodenbewirtschaftung vor und begründe sie biologisch.",
+        "hints": [
+          "Wie bleiben Äcker über Winter geschützt und durchwurzelt?",
+          "Welche Rolle spielen vielfältige Fruchtfolgen und stickstoffbindende Pflanzen wie Klee?"
+        ],
+        "model": "Erstens sät der Hof nach der Ernte winterharte Zwischenfrüchte (etwa Kleegras oder Phacelia): Ihre Wurzeln halten die Krume gegen Wasser- und Winderosion fest, füttern das Bodenleben und liefern beim Einarbeiten neuen Humus. Zweitens plant er eine weite Fruchtfolge einschließlich Hülsenfrüchten wie Klee oder Ackerbohnen, die in Symbiose mit Knöllchenbakterien Luftstickstoff auf natürliche Weise binden und übermäßigen Mineraldünger ersparen. Drittens nutzt er bodenschonende Reifen bei trockenem Boden und reduziert tiefes Pflügen, damit Regenwurmgänge und Porenstruktur erhalten bleiben.",
+        "criteria": [
+          "Ich schlage Zwischenfrüchte bzw. Bodenbedeckung gegen Erosion vor.",
+          "Ich begründe abwechslungsreiche Fruchtfolge / organische bzw. Gründüngung.",
+          "Ich integriere schonende Bodenbearbeitung zum Schutz von Poren und Regenwürmern."
+        ]
+      }
+    }
+  }
+]

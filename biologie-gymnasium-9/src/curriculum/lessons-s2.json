@@ -1,0 +1,334 @@
+[
+  {
+    "id": "b9-prokaryoten-pilze",
+    "lb": 2,
+    "title": "Bakterien und Pilze: Bau, Teilung und Wachstum",
+    "period": "B9 LB 2 · Mikroorganismen & Biotechnologie",
+    "intro": "In Joghurtbechern, Komposthaufen und Biogasanlagen arbeiten unsichtbar kleine Organismen. Was unterscheidet winzige Bakterienzellen von Hefen und Schimmelpilzen, und wie schnell vermehren sie sich?",
+    "paragraphs": [
+      "Bakterien sind einzellige Prokaryoten. Eine Bakterienzelle besitzt außen meist eine stabile Zellwand und darunter eine Zellmembran, die das Zellinnere umschließt. Im Zellplasma liegt die genetische Information frei als ringförmiges Erbgutmolekül vor – ein echter Zellkern fehlt, und auf weitere membranumschlossene Zellorganellen verzichtet der einfache Grundbauplan.",
+      "Pilze wie einzellige Bäckerhefen oder fädige Schimmelpilze gehören dagegen zu den Eukaryoten. Ihre Zellen besitzen neben einer Zellwand und einer Zellmembran einen echten Zellkern, der ihre Erbinformation umschließt, sowie typische Organellen wie Mitochondrien und Vakuolen. Hefen vermehren sich häufig ungeschlechtlich durch Sprossung, Schimmelpilze über weit verbreitete Sporen.",
+      "Bakterien vermehren sich ungeschlechtlich durch Zweiteilung: Nach Verdopplung der Erbinformation schnürt sich eine Mutterzelle in zwei gleiche Tochterzellen durch. Bei konstanten, günstigen Bedingungen verdoppelt sich die Zellzahl in jeder Generationszeit – es entsteht ein exponentielles Populationswachstum, bis Nährstoffe knapp werden oder Abfallprodukte bremsen. Unter ungünstigen Bedingungen bilden einige Bakterienarten widerstandsfähige Überdauerungsstadien (Endosporen), die Trockenheit und sogar kurzzeitiges Erhitzen überstehen."
+    ],
+    "example": "Startet eine Bakterienkultur mit 1000 Zellen und teilt sich alle 20 min, stehen nach 20 min 2000 Zellen, nach 40 min 4000, nach 60 min 8000 und nach 2 h (6 Teilungen) bereits 1000 · 2 · 2 · 2 · 2 · 2 · 2 = 64000 Zellen bereit.",
+    "takeaway": "Prokaryotische Bakterien besitzen keinen Zellkern, teilen sich rasant durch Zweiteilung und überdauern Notzeiten teils als Sporen; Pilze wie Hefen und Schimmel sind dagegen Eukaryoten mit Zellkern.",
+    "sourceIds": ["lehrplan", "hygiene"],
+    "figures": ["proEukaryot"],
+    "lab": "wachstum",
+    "quiz": {
+      "question": "Welches Merkmal unterscheidet eine Bakterienzelle eindeutig von einer Hefezelle?",
+      "answer": "Die Erbinformation liegt bei der Bakterienzelle ohne Zellkern im Zellplasma vor.",
+      "wrong": [
+        "Nur die Hefezelle besitzt außen eine Zellmembran um das Zellplasma.",
+        "Bakterienzellen besitzen besonders viele Mitochondrien für schnelle Teilung."
+      ],
+      "explanation": "Sowohl Bakterien als auch Hefen haben Zellmembran und Zellwand. Doch nur die eukaryotische Hefezelle schützt ihre Erbinformation in einem Zellkern und besitzt Organellen wie Mitochondrien."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Prokaryot, Pilz oder gemeinsames Merkmal?",
+      "instruction": "Ordne die Aussagen den passenden Mikroorganismengruppen zu.",
+      "categories": ["Typisch für Bakterien (Prokaryoten)", "Typisch für Hefen und Schimmel (Eukaryoten)", "Trifft auf beide Gruppen zu"],
+      "entries": [
+        {
+          "text": "Die Erbinformation liegt ohne Kernhülle direkt im Zellplasma.",
+          "target": 0,
+          "feedback": "Das Fehlen eines Zellkerns ist das zentrale Kennzeichen der Prokaryoten."
+        },
+        {
+          "text": "Die Zellen enthalten einen von einer Membran umgebenen Zellkern.",
+          "target": 1,
+          "feedback": "Pilze sind Eukaryoten und lagern ihr Erbgut im Zellkern."
+        },
+        {
+          "text": "Eine Zellwand und eine Zellmembran grenzen die Zelle nach außen ab.",
+          "target": 2,
+          "feedback": "Sowohl Bakterien als auch Pilzzellen besitzen Zellmembran und Zellwand."
+        },
+        {
+          "text": "Bei Nährstoffmangel können manche Arten extrem hitzeresistente Endosporen bilden.",
+          "target": 0,
+          "feedback": "Bakterielle Endosporen dienen dem Überdauern ungünstiger Lebensbedingungen."
+        }
+      ],
+      "conclusion": "Der Vergleich von Bauplan und Vermehrung zeigt, warum beide Gruppen unterschiedliche Rollen in Biotechnologie und Hygiene spielen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Kultur startet mit 500 Bakterien, deren Generationszeit bei 37 °C genau 30 min beträgt. Berechne die Zellzahl nach 2 Stunden bei ungebremster Teilung und erkläre, warum das Wachstum im Glas später abflacht.",
+        "hints": [
+          "Wie viele 30-Minuten-Schritte passen in 2 Stunden?",
+          "Welche Ressourcen im geschlossenen Gefäß werden knapp?"
+        ],
+        "model": "In 2 Stunden finden 4 Zweiteilungen statt. Aus 500 Zellen werden 1000, 2000, 4000 und nach 2 Stunden 8000 Zellen. Später flacht die Wachstumskurve ab, weil im geschlossenen Glas Nährstoffe aufgebraucht werden und sich eigene Stoffwechselprodukte wie Säuren anreichern, die weitere Teilungen hemmen.",
+        "criteria": [
+          "Ich ermittle 4 Teilungsschritte und das korrekte Ergebnis von 8000 Zellen.",
+          "Ich erkläre das exponentielle Verdopplungsmuster.",
+          "Ich nenne Nährstoffverbrauch und Anreicherung von Abfallstoffen als Begrenzung."
+        ]
+      },
+      "2": {
+        "prompt": "Warum reichen 80 °C heißes Wasser zum kurzzeitigen Abspülen manchmal nicht aus, um alle späteren Keimentwicklungen in einer Vorratsdose zu verhindern?",
+        "hints": [
+          "Welche Überlebensform bilden bestimmte Bakterien bei Stress?",
+          "Was geschieht mit diesen Formen, wenn die Dose danach warm gelagert wird?"
+        ],
+        "model": "Während aktive Bakterien- und Hefezellen bei 80 °C meist absterben, überstehen bakterielle Überdauerungsstadien wie Endosporen solche Temperaturen unbeschadet. Sobald die Dose anschließend bei Zimmertemperatur Feuchtigkeit und Nährstoffe bietet, keimen diese Sporen wieder zu teilungsfähigen Bakterien aus und vermehren sich exponentiell.",
+        "criteria": [
+          "Ich unterscheide aktive Zellen von Überdauerungsstadien (Sporen).",
+          "Ich erkläre das Überleben bei 80 °C.",
+          "Ich beschreibe das erneute Auskeimen bei günstigen Bedingungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-gaerung-atmung",
+    "lb": 2,
+    "title": "Stoffwechsel: Gärung, Zellatmung und Biotechnologie",
+    "period": "B9 LB 2 · Mikroorganismen & Biotechnologie",
+    "intro": "Dasselbe Mehl und derselbe Zucker liefern mit Backhefe einmal einen lockeren Hefeteig, unter Luftabschluss mit Fruchtsaft dagegen Alkohol – und in einer Biogasanlage erzeugen Mikroorganismen sogar brennbares Methan.",
+    "paragraphs": [
+      "Viele Mikroorganismen leben heterotroph, sie benötigen also organische Stoffe wie Zucker als Energie- und Baustoffquelle. Steht genügend Sauerstoff zur Verfügung, nutzen zum Beispiel Backhefen oder Schimmelpilze die aerobe Zellatmung: Traubenzucker (Glucose) + Sauerstoff → Kohlenstoffdioxid + Wasser (unter großer Energiefreisetzung). Im lockeren Brotteig entstehen so viele kleine Gasbläschen und reichlich Energie für die Vermehrung.",
+      "Fehlt Sauerstoff, schalten manche Mikroorganismen auf anaerobe Gärungswege um, die deutlich weniger Energie pro Zuckermolekül liefern. Hefen führen die alkoholische Gärung durch: Traubenzucker (Glucose) → Ethanol + Kohlenstoffdioxid. Milchsäurebakterien betreiben dagegen die Milchsäuregärung: Milchzucker oder Traubenzucker → Milchsäure. Durch die gebildete Säure sinkt der pH-Wert, das Milcheiweiß gerinnt zu Joghurt, und viele unerwünschte Fäulniskeime werden verdrängt.",
+      "Die Biotechnologie nutzt diese Stoffwechselvielfalt gezielt in der Lebensmittel- und Futtermittelherstellung – etwa Milchsäurebakterien für Joghurt, Käse, Sauerkraut und Silage als Tierfutter, Hefen zum Backen sowie ausgewählte Edelschimmelpilze für Camembert. In sauerstofffreien Fermentern von Biogasanlagen bauen spezialisierte Methanbildner (Archaeen) organische Reststoffe und Gülle schrittweise unter Bildung von Methan und Kohlenstoffdioxid ab und liefern erneuerbare Energie."
+    ],
+    "example": "In einem geschlossenen Gärbehälter mit Traubensaft steigt zunächst der Anteil an Kohlenstoffdioxid, und aus 180 g Traubenzucker entstehen über die alkoholische Gärung rund 92 g Ethanol und 88 g Kohlenstoffdioxid, ohne dass Sauerstoff verbraucht wird.",
+    "takeaway": "Unter Sauerstoff nutzen Mikroorganismen die Zellatmung; ohne Sauerstoff liefern alkoholische Gärung, Milchsäuregärung und Methanbildung der Biotechnologie zentrale Stoffe für Nahrung, Futter und Bioenergie.",
+    "sourceIds": ["lehrplan", "bioenergie"],
+    "figures": ["stoffwechsel"],
+    "lab": "bioreaktor",
+    "quiz": {
+      "question": "Welches Reaktionsschema beschreibt die Milchsäuregärung bei der Joghurtherstellung richtig?",
+      "answer": "Zucker → Milchsäure (ohne Sauerstoffbedarf, geringe Energiefreisetzung)",
+      "wrong": [
+        "Zucker + Sauerstoff → Kohlenstoffdioxid + Wasser",
+        "Zucker → Ethanol + Kohlenstoffdioxid + Sauerstoff"
+      ],
+      "explanation": "Milchsäurebakterien bauen Zucker ohne Sauerstoff direkt zu Milchsäure ab; dabei entsteht kein Alkohol und kein zusätzliches Gas."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stoffwechselweg und Nutzung zuordnen",
+      "instruction": "Ordne die Anwendungen dem zugrundeliegenden Stoffwechseltyp zu.",
+      "categories": ["Alkoholische Gärung (anaerob)", "Milchsäuregärung (anaerob)", "Zellatmung (aerob)", "Methanbildung (anaerob)"],
+      "entries": [
+        {
+          "text": "Hefen vergären Traubensaft im luftdichten Gärfass zu Wein und Kohlenstoffdioxid.",
+          "target": 0,
+          "feedback": "Ohne Sauerstoff produzieren Hefen Ethanol und Kohlenstoffdioxid."
+        },
+        {
+          "text": "Bakterien säuern Weißkohl zu Sauerkraut und Grünschnitt im Silo zu Viehfutter an.",
+          "target": 1,
+          "feedback": "Gebildete Milchsäure senkt den pH-Wert und macht Futter und Gemüse haltbar."
+        },
+        {
+          "text": "Mit reichlich Luft durchmischte Bäckerhefe vermehrt sich in einer Nährlösung besonders schnell.",
+          "target": 2,
+          "feedback": "Aerobe Zellatmung setzt viel Energie pro Zuckermolekül für Wachstum und Teilung frei."
+        },
+        {
+          "text": "Im luftdichten Fermenter entsteht aus Gülle und Pflanzenresten brennbares Biogas.",
+          "target": 3,
+          "feedback": "Streng anaerobe Methanbildner liefern Methan als Energieträger."
+        }
+      ],
+      "conclusion": "Sauerstoffzufuhr und Auswahl der Mikroorganismen steuern im Bioreaktor genau das gewünschte Produkt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Zellatmung und alkoholische Gärung bei Backhefe anhand von Sauerstoffbedarf, Endprodukten und Energieausbeute.",
+        "hints": [
+          "Was entsteht neben Kohlenstoffdioxid in beiden Fällen?",
+          "Warum vermehrt sich Hefe mit Sauerstoffzufuhr schneller?"
+        ],
+        "model": "Die Zellatmung benötigt Sauerstoff und wandelt Traubenzucker vollständig zu Kohlenstoffdioxid und Wasser um; dabei wird sehr viel Energie für rasche Zellvermehrung frei. Die alkoholische Gärung läuft ohne Sauerstoff ab, liefert neben Kohlenstoffdioxid den energiereichen Reststoff Ethanol und stellt den Hefezellen deutlich weniger Energie pro Zuckermolekül bereit.",
+        "criteria": [
+          "Ich nenne für beide Prozesse die richtigen Ausgangs- und Endstoffe.",
+          "Ich gebe den Unterschied beim Sauerstoffbedarf korrekt an.",
+          "Ich vergleiche die frei werdende Energiemenge pro Zuckermolekül."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Biogasanlage fällt plötzlich eine Rühr- und Heizungsstörung auf, sodass Luft in den Fermenter gelangt und die Temperatur stark sinkt. Erkläre die Folgen für die Methanbildung und die Gaszusammensetzung.",
+        "hints": [
+          "Vertragen Methanbildner freien Sauerstoff?",
+          "Wie beeinflusst Kälte die Stoffwechselgeschwindigkeit von Mikroorganismen?"
+        ],
+        "model": "Methanbildner benötigen streng sauerstofffreie Bedingungen; eindringender Sauerstoff hemmt oder schädigt ihren Stoffwechsel, sodass die Methanausbeute einbricht und stattdessen aerobe Mikroorganismen Kohlenstoffdioxid bilden. Gleichzeitig verlangsamt das Absinken der Temperatur alle enzymatischen Reaktionen im Fermenter, wodurch der Abbau der Biomasse stark abnimmt.",
+        "criteria": [
+          "Ich erkläre die Hemmung streng anaerober Methanbildner durch Sauerstoff.",
+          "Ich leite eine sinkende Methanbildung bzw. Veränderung der Gasanteile ab.",
+          "Ich begründe den Temperatureffekt auf die Stoffwechselgeschwindigkeit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-lebensmittelhygiene",
+    "lb": 2,
+    "title": "Lebensmittelverderb und Küchenhygiene",
+    "period": "B9 LB 2 · Mikroorganismen & Biotechnologie",
+    "intro": "Warum verdirbt frische Milch oder rohes Geflügel bei Zimmertemperatur oft innerhalb weniger Stunden, während eine geschlossene Trockennudelpackung monatelang hält?",
+    "paragraphs": [
+      "Lebensmittel verderben, wenn unerwünschte Bakterien oder Schimmelpilze über Hände, Küchengeräte, Schädlinge oder die Luft auf feuchte, nährstoffreiche Speisen gelangen und sich dort vermehren. Bei ihrem Stoffwechsel zersetzen sie Eiweiße, Fette und Kohlenhydrate, bilden unangenehme Geruchs- und Säurenstoffe, Gase oder teilweise giftige Ausscheidungen und verändern Aussehen sowie Konsistenz.",
+      "Wie rasch ein Lebensmittel verdirbt, hängt direkt von Vermehrung und Ausbreitung der Keime ab: Wärme zwischen 20 °C und 40 °C sowie ungeschützte Feuchtigkeit beschleunigen die Zweiteilung extrem. Besonders riskant sind leicht verderbliche Lebensmittel mit einem Verbrauchsdatum (etwa rohes Hackfleisch oder frischer Fisch), die nach Ablauf dieses Datums nicht mehr gegessen werden dürfen. Das Mindesthaltbarkeitsdatum (MHD) gibt dagegen nur an, bis wann Qualität und Geschmack bei richtiger Lagerung sicher erhalten bleiben – viele Produkte sind danach noch einwandfrei.",
+      "Wirksame Lebensmittelhygiene unterbricht Ausbreitung und Vermehrung: Händewaschen vor dem Kochen, getrennte Schneidebretter und Messer für rohes Fleisch und Salat (Vermeidung von Kreuzkontamination), lückenlose Kühlung bei höchstens 7 °C im Kühlschrank (noch kälter im untersten Fach), sauberes Abdecken von Resten sowie gründliches Durcherhitzen auf über 70 °C im Kern."
+    ],
+    "example": "Wird auf demselben ungespülten Brett zuerst rohes Hähnchenfleisch geschnitten und direkt danach frischer Salat zubereitet, gelangen Bakterien per Kreuzkontamination auf den unerhitzten Salat und können sich dort bei Wärme bis zum Abend stark vermehren.",
+    "takeaway": "Lebensmittelverderb entsteht durch Wachstum und Stoffwechsel von Mikroorganismen; saubere Trennung roher Waren, Kühlung unter 7 °C und ausreichendes Erhitzen schützen zuverlässig.",
+    "sourceIds": ["lehrplan", "hygiene"],
+    "figures": ["hygiene"],
+    "lab": "kuehlkette",
+    "quiz": {
+      "question": "Worin unterscheiden sich Verbrauchsdatum und Mindesthaltbarkeitsdatum (MHD) bei Lebensmitteln?",
+      "answer": "Nach Ablauf des Verbrauchsdatums droht Gesundheitsgefahr durch Keime; nach Ablauf des MHD prüft man mit Augen, Nase und Geschmack.",
+      "wrong": [
+        "Beide Daten bedeuten rechtlich, dass das Produkt sofort weggeworfen werden muss.",
+        "Das MHD gilt nur für rohes Hackfleisch, das Verbrauchsdatum nur für Nudeln und Reis."
+      ],
+      "explanation": "Leicht verderbliche tierische Produkte tragen ein Verbrauchsdatum zum Schutz vor Infektionen. Das MHD ist eine Qualitätsgarantie des Herstellers, kein Verfallsstempel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Risiko erkennen und Hygieneregel ableiten",
+      "instruction": "Ordne die Alltagssituationen in der Küche der passenden Bewertung zu.",
+      "categories": ["Hohes Verderb- oder Infektionsrisiko", "Gute Hygienepraxis"],
+      "entries": [
+        {
+          "text": "Rohes Geflügelfleisch und Salatgemüse nacheinander auf demselben Holzbrett schneiden",
+          "target": 0,
+          "feedback": "Ohne gründliche Reinigung überträgt das Brett Keime auf roh verzehrtes Gemüse."
+        },
+        {
+          "text": "Gekochte Reste nach kurzem Abkühlen abgedeckt im Kühlschrank unter 7 °C lagern",
+          "target": 1,
+          "feedback": "Schnelles Kühlen und Abdecken bremsen Zweiteilung und neue Besiedlung."
+        },
+        {
+          "text": "Einen angeschimmelten Joghurt nach Abnehmen der grünen Schicht weiteressen",
+          "target": 0,
+          "feedback": "Schimmelpilzfäden und Pilzgifte durchziehen weiche Lebensmittel längst unsichtbar."
+        },
+        {
+          "text": "Speisen auf über 70 °C durchgaren und vor dem Anrichten frisch gewaschene Hände nutzen",
+          "target": 1,
+          "feedback": "Hitze tötet aktive Keime ab und Händewaschen stoppt die Übertragung."
+        }
+      ],
+      "conclusion": "Verderb lässt sich am wirksamsten verhindern, indem Übertragung gestoppt und Temperatur sowie Feuchte kontrolliert werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei konkrete Maßnahmen beim Einkauf und Zubereiten von frischem Hackfleisch und begründe jede Regel kurz biologisch.",
+        "hints": [
+          "Was passiert bei zu warmer Lagerung während der Heimfahrt mit der Zellteilung?",
+          "Warum darf der Kontakt zu roh gegessenen Beilagen nicht stattfinden?"
+        ],
+        "model": "Erstens transportiere ich Hackfleisch in einer Kühltasche und lagere es im kältesten Fach (unter 4 bis 7 °C), weil niedrige Temperaturen die Zweiteilung der Bakterien verlangsamen. Zweitens verarbeite ich es vor Ablauf des Verbrauchsdatums auf einem eigenen Schneidebrett, um eine Kreuzkontamination auf rohes Gemüse zu verhindern. Drittens brate ich es vollständig auf über 70 °C durch, damit aktive Krankheitserreger abgetötet werden.",
+        "criteria": [
+          "Ich begründe Kühlung über Verlangsamung der Teilungsrate.",
+          "Ich nenne getrennte Arbeitsflächen gegen Keimübertragung.",
+          "Ich begründe gründliches Erhitzen sowie Beachten des Verbrauchsdatums."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einem älteren Stück Hartkäse und auf einer reifen Erdbeere zeigt sich jeweils eine kleine Schimmelstelle. Warum sollte man in beiden Fällen unterschiedlich oder vorsichtig handeln?",
+        "hints": [
+          "Wie unterscheidet sich der Wassergehalt von Erdbeere und sehr festem Hartkäse?",
+          "Wo breiten sich Hyphen und Stoffwechselgifte besonders schnell aus?"
+        ],
+        "model": "Bei wasserreichen, weichen Lebensmitteln wie der Erdbeere (oder auch Brot und Konfitüre) wachsen die feinen Pilzfäden (Hyphen) und wasserlöslichen Pilzgifte rasch durch die gesamte Frucht, weshalb man die betroffenen Erdbeeren und direkt berührende Früchte entsorgt. Bei sehr festem Hartkäse ohne Risse dringen die Hyphen langsamer ein, sodass im Haushalt dort oft großzügiges Abschneiden der befallenen Schicht möglich ist – bei geringstem Zweifel schützt vollständiges Entsorgen.",
+        "criteria": [
+          "Ich erkläre die Rolle von Wassergehalt und unsichtbaren Pilzfäden.",
+          "Ich unterscheide weiche, saftige Lebensmittel von festem Hartkäse.",
+          "Ich leite eine sichere Verhaltensregel ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-konservierung",
+    "lb": 2,
+    "title": "Konservierungsmethoden und Lebensmittelqualität",
+    "period": "B9 LB 2 · Mikroorganismen & Biotechnologie",
+    "intro": "Ob Tiefkühlerbsen, Trockenobst, H-Milch oder Sauerkraut: Jede Konservierung bremst Mikroorganismen anders – und verändert dabei Geschmack, Vitamine und Textur ganz unterschiedlich.",
+    "paragraphs": [
+      "Um Lebensmittel länger haltbar zu machen, entzieht man Mikroorganismen mindestens eine ihrer Lebensgrundlagen oder zerstört die Zellen direkt. Kühlen (unter 7 °C) und Tiefgefrieren (minus 18 °C) verlangsamen oder stoppen Stoffwechsel und Zellteilung, töten aktive Keime und Sporen jedoch nicht vollständig ab.",
+      "Wärmeverfahren arbeiten gezielt mit Temperatur und Zeit: Pasteurisieren erhitzt kurz auf rund 72 bis 85 °C, zerstört die meisten aktiven Erreger und erhält viele Vitamine und den frischen Geschmack, erfordert aber weitere Kühlung. Ultrahocherhitzen (etwa 135 °C für wenige Sekunden) oder Sterilisieren in Konserven bei über 120 °C unter Druck inaktiviert auch hitzeresistente Sporen, verändert allerdings Eiweiße, Aromen und hitzeempfindliche Vitamine spürbarer.",
+      "Weitere Methoden entziehen frei verfügbares Wasser oder senken den pH-Wert: Trocknen (Dörren, Gefriertrocknen) entzieht Wasser, starkes Salzen oder Zuckern bindet Wasser osmotisch, und Einlegen in Essig oder Milchsäuregärung schafft ein saures Milieu, in dem Fäulniserreger kaum wachsen können. So stehen lange Lagerfähigkeit und Energieersparnis stets im Vergleich zu Nährwert, Vitaminverlust und Geschmacksveränderung."
+    ],
+    "example": "Frisch pasteurisierte Milch bleibt gekühlt rund zehn Tage frisch und schmeckt fast wie Rohmilch. H-Milch hält ungeöffnet bei Raumtemperatur mehrere Monate, schmeckt durch die 135-°C-Erhitzung aber leicht karamellig-gekocht und verliert einen etwas höheren Anteil empfindlicher Vitamine.",
+    "takeaway": "Konservierungsverfahren hemmen Mikroorganismen durch Kälte, Hitze, Wasserentzug oder Säure – und verlangen immer einen Abgleich zwischen Haltbarkeit und Erhalt von Vitaminen und Geschmack.",
+    "sourceIds": ["lehrplan", "hygiene"],
+    "figures": ["konservierung"],
+    "lab": "konservierung",
+    "quiz": {
+      "question": "Warum bleiben bei minus 18 °C tiefgefrorene Lebensmittel jahrelang haltbar, verderben nach dem Auftauen aber ähnlich schnell wie frische?",
+      "answer": "Tiefkühlen stoppt zwar Teilung und Stoffwechsel der Mikroorganismen, tötet aber viele Zellen und Sporen nicht ab.",
+      "wrong": [
+        "Bei minus 18 °C werden sämtliche Bakterien und Überdauerungsstadien restlos zerstört.",
+        "Durch das Einfrieren wandelt sich das Wasser dauerhaft in Konservierungssalz um."
+      ],
+      "explanation": "Kälte wirkt keimhemmend, nicht keimtötend. Nach dem Auftauen werden die überlebenden Mikroorganismen bei Wärme sofort wieder aktiv."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkprinzip der Konservierung erkennen",
+      "instruction": "Ordne die Konservierungsbeispiele ihrem Hauptprinzip zu.",
+      "categories": ["Hitzeinaktivierung", "Kältehemmung", "Wasserentzug / Wasserbindung", "Absenkung des pH-Werts"],
+      "entries": [
+        {
+          "text": "H-Milch wird für wenige Sekunden auf 135 °C erhitzt und keimfrei verpackt.",
+          "target": 0,
+          "feedback": "Ultrahocherhitzen zerstört Zellen und Sporen durch Hitze."
+        },
+        {
+          "text": "Gartenbeeren werden bei −18 °C eingelagert.",
+          "target": 1,
+          "feedback": "Eiskristalle und niedrige Temperatur legen den Zellstoffwechsel still."
+        },
+        {
+          "text": "Apfelringe werden gedörrt und Früchte mit viel Zucker zu Konfitüre eingekocht.",
+          "target": 2,
+          "feedback": "Trocknen und hoher Zuckergehalt entziehen Mikroorganismen das freie Wasser."
+        },
+        {
+          "text": "Gurken werden in Essigsud oder durch Milchsäuregärung haltbar gemacht.",
+          "target": 3,
+          "feedback": "Ein stark saurer pH-Wert hemmt Fäulnisbakterien."
+        }
+      ],
+      "conclusion": "Jedes Verfahren greift an einem anderen Punkt der Lebensansprüche von Mikroorganismen an."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Pasteurisieren und Sterilisieren anhand von Temperatur, Wirkung auf Sporen, Kühlbedarf und Auswirkung auf die Lebensmittelqualität.",
+        "hints": [
+          "Welches Verfahren erreicht deutlich über 100 °C?",
+          "Was passiert mit empfindlichen Vitaminen und dem Eigengeschmack?"
+        ],
+        "model": "Pasteurisieren arbeitet bei rund 72 bis 85 °C, tötet aktive Krankheitserreger ab, lässt aber viele Sporen am Leben, weshalb das Produkt anschließend gekühlt werden muss; Geschmack und hitzeempfindliche Vitamine bleiben weitgehend erhalten. Sterilisieren erreicht über 120 °C unter Druck, inaktiviert auch Bakteriensporen und erlaubt ungekühlte Lagerung über Monate, verändert dafür Konsistenz, Aroma und Vitamingehalt stärker.",
+        "criteria": [
+          "Ich nenne typische Temperaturbereiche und unterschiedliche Wirkung auf Sporen.",
+          "Ich erkläre die Folge für den Kühlbedarf nach der Herstellung.",
+          "Ich vergleiche den Erhalt von Geschmack und Vitaminen."
+        ]
+      },
+      "2": {
+        "prompt": "Für eine mehrtägige Wanderung ohne Kühlung möchtest du Obst, Käse und eine warme Mahlzeit mitnehmen. Wähle passende Konservierungsformen aus und begründe deine Wahl unter Qualitäts- und Sicherheitsaspekten.",
+        "hints": [
+          "Welche Lebensmittel brauchen wenig Wasser oder schützende Säure?",
+          "Wie vermeidest du Verderb bei mehreren Tagen ohne Strom?"
+        ],
+        "model": "Statt frischer Beeren nehme ich Trockenobst mit, weil der Wasserentzug Schimmel und Bakterien ohne Kühlung über Wochen hemmt und das Gewicht niedrig bleibt. Beim Käse wähle ich lange gereiften Hartkäse mit niedrigem Wassergehalt und Salzschutz statt frischen Weichkäses. Für die abendliche Mahlzeit eignen sich sterilisierte Konserven oder vakuumierte Trockenmischungen, da sie frei von aktiven Keimen und Sporen sind und vor dem Essen aufgekocht werden.",
+        "criteria": [
+          "Ich wähle Verfahren, die ohne Kühlung sicher vor Verderb schützen.",
+          "Ich erkläre die jeweiligen Wirkprinzipien (Wasserentzug, Salz, Sterilisation).",
+          "Ich wäge Gewicht, Sicherheit und Nährwert bzw. Geschmack sinnvoll ab."
+        ]
+      }
+    }
+  }
+]

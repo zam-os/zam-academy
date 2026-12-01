@@ -1,0 +1,497 @@
+[
+  {
+    "id": "b9-skelett-bewegung",
+    "lb": 5,
+    "title": "Außenskelett, Innenskelett und Hydroskelett",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Wie bewegt sich ein Hirschkäfer mit hartem Panzer, ein Mensch mit inneren Knochen und ein weicher Regenwurm ganz ohne feste Stützen?",
+    "paragraphs": [
+      "Damit Muskeln überhaupt Kraft auf einen Körper übertragen können, brauchen sie ein Widerlager – ein Skelett. Wirbeltiere wie Mensch, Frosch oder Vogel besitzen ein knöchernes oder knorpeliges Innenskelett im Körperinneren, an dem die Muskeln außen ansetzen. Es wächst kontinuierlich mit, schützt Gehirn und Organe, begrenzt aber bei sehr kleinen Körpermaßen oft die Hebelkraft im Verhältnis zum Gewicht.",
+      "Insekten (und andere Gliederfüßer) besitzen dagegen ein festes, gegliedertes Außenskelett aus dem zähen Polysaccharid Chitin (häufig mit wachsartiger Verdunstungsschutzschicht). Die Muskeln liegen im Inneren dieser steifen Chitinröhren und ziehen an Vorsprüngen der Innenwand. Das Außenskelett schützt wirksam vor Verletzungen und Austrocknung und erlaubt eine extreme Hebelwirkung bei geringer Körpermasse – da es aber nicht mitwächst, sind regelmäßige Häutungen nötig.",
+      "Ringelwürmer wie der Regenwurm nutzen ein ganz anderes Prinzip: das Hydroskelett. Jedes Körpersegment ist ein flüssigkeitsgefülltes, geschlossenes Polster. Zieht sich die äußere Ringmuskulatur zusammen, presst die kaum zusammendrückbare Flüssigkeit das Segment lang und dünn; zieht sich danach die innere Längsmuskulatur zusammen, wird das Segment wieder kurz und dick. Zusammen mit kleinen Borsten am Untergrund schiebt sich der Regenwurm so abwechselnd durch den Boden."
+    ],
+    "example": "Beim Sprung einer Heuschrecke liegen die kräftigen Streckmuskeln im verdickten Oberschenkel (Femur) im Inneren der Chitinröhre und spannen eine elastische Federstelle am Gelenk. Beim Lösen schnellt der Unterschenkel durch Hebelwirkung des Außenskeletts explosionsartig nach hinten.",
+    "takeaway": "Innenskelett (Wirbeltiere), Chitin-Außenskelett (Insekten) und flüssigkeitsgefülltes Hydroskelett (Ringelwürmer) lösen dieselbe Aufgabe – Widerlager für Muskeln – je nach Körpergröße und Lebensraum evolutionär unterschiedlich.",
+    "sourceIds": ["lehrplan", "insekten-bfn"],
+    "figures": ["skelettVergleich"],
+    "lab": "skelett",
+    "quiz": {
+      "question": "Wo setzen bei einem Insektenbein die Beuge- und Streckmuskeln an?",
+      "answer": "Im Inneren des hohlen, gegliederten Chitin-Außenskeletts an der Innenseite der Panzerwand.",
+      "wrong": [
+        "Außen um einen inneren, laufend mitwachsenden Knochen herum.",
+        "Rund um eine flüssigkeitsgefüllte, weiche Körperröhre ohne feste Gelenke."
+      ],
+      "explanation": "Bei Insekten bildet der Chitinpanzer eine feste äußere Röhre mit weichen Gelenkhäuten; sämtliche Bewegungsmuskeln liegen geschützt im Inneren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Skelettbaupläne sicher unterscheiden",
+      "instruction": "Ordne die Aussagen dem passenden Skeletttyp zu.",
+      "categories": ["Chitin-Außenskelett (Insekt)", "Knöchernes Innenskelett (Wirbeltier)", "Hydroskelett (Regenwurm)"],
+      "entries": [
+        {
+          "text": "Muskeln setzen innen an einer steifen Außenhülle an; Wachstum erfordert Häutung.",
+          "target": 0,
+          "feedback": "Ein festes Außenskelett muss beim Wachsen regelmäßig abgeworfen werden."
+        },
+        {
+          "text": "Muskeln greifen von außen an mitwachsende Knochenhebel an.",
+          "target": 1,
+          "feedback": "Das Innenskelett von Wirbeltieren wächst lebendig mit dem Körper mit."
+        },
+        {
+          "text": "Flüssigkeitsdruck in Segmentkammern wirkt als Gegenspieler von Ring- und Längsmuskeln.",
+          "target": 2,
+          "feedback": "Ohne feste Teile liefert nicht-komprimierbare Flüssigkeit den Gegendruck."
+        },
+        {
+          "text": "Bietet kleinen Landtieren zugleich mechanischen Schutz und eine Wachsschicht gegen Austrocknung.",
+          "target": 0,
+          "feedback": "Chitinpanzer plus Wachshaut ermöglichen das Leben selbst in sehr trockenen Habitaten."
+        }
+      ],
+      "conclusion": "Jeder Skeletttyp zeigt spezifische Stärken für den jeweiligen Lebensraum und schränkt zugleich andere Möglichkeiten ein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche das gegliederte Chitin-Außenskelett eines Käfers mit dem Innenskelett eines Vogels anhand von drei Merkmalen: Lage der Muskulatur, Wachstum und Schutzfunktion.",
+        "hints": [
+          "Liegen die Muskeln innen oder außen am Stützsystem?",
+          "Was muss ein Käfer beim Heranwachsen tun, was ein Vogel nicht braucht?"
+        ],
+        "model": "Beim Käfer liegen die Muskeln innerhalb der festen Chitinröhren, beim Vogel außen um die lebenden Knochen. Das Außenskelett kann nicht einfach mitwachsen, weshalb Insektenlarven sich wiederholt häuten müssen, während das Innenskelett des Vogels kontinuierlich wächst. Dafür bietet das Chitin-Außenskelett gleichzeitig einen Rundumschutz vor Verletzungen und Verdunstung, während ein Innenskelett diese Aufgaben der Haut und Muskulatur überlässt.",
+        "criteria": [
+          "Ich unterscheide Muskelansatz innen vs. außen.",
+          "Ich erkläre Häutungszwang vs. Mitwachsen.",
+          "Ich vergleiche die Schutz- und Verdunstungsschutzfunktion."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre schrittweise, wie sich ein Regenwurm mithilfe seines Hydroskeletts durch eine lockere Erdröhre vorwärtsbewegt, und warum dies ohne feste Borsten kaum gelänge.",
+        "hints": [
+          "Was passiert mit einem Segment, wenn sich nur die Ringmuskulatur zusammenzieht?",
+          "Welchen Zweck erfüllen die winzigen Borsten an der Körperunterseite?"
+        ],
+        "model": "Die Segmente des Regenwurms sind mit kaum zusammendrückbarer Flüssigkeit gefüllt. Zieht sich im vorderen Abschnitt die Ringmuskulatur zusammen, strecken sich die Segmente dünn und schieben den Vorderkörper nach vorn, während hintere Segmente mit ausgefahrenen Borsten im Boden verankert bleiben. Anschließend verankert sich der Vorderteil mit seinen Borsten, und die Längsmuskulatur verkürzt und verdickt die Segmente, sodass das Hinterteil nachgezogen wird – ohne Borsten würde der Wurm an Ort und Stelle hin- und herrutschen.",
+        "criteria": [
+          "Ich beschreibe das Gegenspiel von Ring- und Längsmuskeln über die Flüssigkeit.",
+          "Ich ordne Dünn-Strecken und Dick-Verkürzen den jeweiligen Muskeln zu.",
+          "Ich begründe die Verankerungsfunktion der Borsten für die Vorwärtsbewegung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-fortbewegung-lebensraeume",
+    "lb": 5,
+    "title": "Fortbewegung von Insekten an Land, in der Luft und im Wasser",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Sechs Beine nach immer demselben Grundbauplan – und doch springt das Heupferd meterweit, gräbt die Maulwurfsgrille Gänge, rudert der Gelbrandkäfer im Teich und summt die Schwebfliege auf der Stelle!",
+    "paragraphs": [
+      "Alle erwachsenen Insekten teilen denselben Grundbauplan aus Kopf, Brust (Thorax) mit drei Segmenten – die jeweils ein Beinpaar tragen – und Hinterleib (Abdomen). Auf der Basis dieses einheitlichen Laufbeins aus Hüfte, Schenkelring, Schenkel, Schiene und gegliedertem Fuß (Tarsus) sind im Laufe der Evolution hochspezialisierte Werkzeuge für unterschiedlichste Lebensräume entstanden.",
+      "An Land laufen Laufkäfer stabil im Dreibeingang (immer drei Beine gleichzeitig am Boden: zwei einer Seite und eines der Gegenseite). Feldheuschrecken besitzen stark vergrößerte Hinterschenkel als Sprungbeine; Maulwurfsgrillen haben breite, schaufelförmige Grabbeine mit Zähnen; Honigbienen tragen am Hinterbein Pollenkörbchen mit Borstenkämmen (Sammelbeine). Im Wasser vergrößern Gelbrandkäfer und Rückenschwimmer ihre hinteren Schwimmbeine durch dicht stehende Haar- und Borstensäume, die beim Rückstoß abklappen und eine breite Paddelfläche bilden.",
+      "In der Luft beherrschen Insekten als einzige Wirbellose den aktiven Flug. Zwei Flügelpaare am zweiten und dritten Brustsegment (bei Käfern das vordere Paar als harte Schutzdecke, bei Fliegen das hintere Paar als stabilisierende Schwingkölbchen) werden durch kräftige indirekte oder direkte Brustmuskeln mit bis zu mehreren hundert Schlägen pro Sekunde bewegt – so erschließen Libellen, Bienen und Falter den Luftraum perfekt."
+    ],
+    "example": "Beim schnellen Gehen einer Waldameise bleiben stets das linke Vorder- und Hinterbein zusammen mit dem rechten Mittelbein auf dem Boden (stabiles Dreieck), während die anderen drei Beine vorschwingen – so kippt das Tier selbst an senkrechten Baumstämmen nie ab.",
+    "takeaway": "Aus demselben Grundbauplan der drei Beinpaare und zwei Flügelpaare sind durch Selektion maßgeschneiderte Spezialformen für Land, Boden, Wasser und Luft entstanden.",
+    "sourceIds": ["lehrplan", "insekten-bfn", "insekten-lfu"],
+    "figures": ["insektenbeine"],
+    "quiz": {
+      "question": "Welchen besonderen Vorteil bietet ein Ruder- oder Schwimmbein beim Gelbrandkäfer gegenüber einem gewöhnlichen Laufbein?",
+      "answer": "Abklappbare Schwimmborsten vergrößern die Fläche beim Rückstoß und legen sich beim Vorziehen stromlinienförmig an.",
+      "wrong": [
+        "Es enthält schwere Knochen, damit der Käfer am Teichgrund laufen kann.",
+        "Es trägt harte Grabzähne, mit denen der Käfer tief in trockenen Lehm gräbt."
+      ],
+      "explanation": "Die beweglichen Borstensäume drücken beim Schlag nach hinten viel Wasser weg, klappen beim Nach-vorn-Holen aber ein, um wenig Widerstand zu erzeugen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beintypen und Lebensräume einheimischer Insekten",
+      "instruction": "Ordne jede Insektenart anhand der Körperanpassung ihrem Hauptbewegungsraum zu.",
+      "categories": ["Schnelles Laufen auf dem Boden", "Graben unter der Erde", "Schwimmen im Gewässer", "Aktiver Flug in der Luft"],
+      "entries": [
+        {
+          "text": "Goldlaufkäfer mit schlanken Beinen und stabilem Dreibeinwechsel auf Waldwegen",
+          "target": 0,
+          "feedback": "Schlanke Laufbeine mit Krallen und stabiler Dreiecksgang erlauben rasche Jagd am Boden."
+        },
+        {
+          "text": "Maulwurfsgrille mit breiten, bezahnten Vorderschaufeln im Gartenboden",
+          "target": 1,
+          "feedback": "Die schaufelförmigen Grabbeine durchpflügen lockere Erde effektiv."
+        },
+        {
+          "text": "Gelbrandkäfer mit abgeflachtem Körper und behaarten Hinterbeinen im Weiher",
+          "target": 2,
+          "feedback": "Stromlinienform und beborstete Schwimmbeine treiben den Käfer kraftvoll durchs Wasser."
+        },
+        {
+          "text": "Blaugrüne Mosaikjungfer (Libelle) mit zwei unabhängig steuerbaren häutigen Flügelpaaren",
+          "target": 3,
+          "feedback": "Libellen steuern alle vier Flügel direkt an und beherrschen Stehen und Rückwärtsflug."
+        }
+      ],
+      "conclusion": "Trotz abgewandelter Form lassen sich bei allen Arten dieselben Grundglieder des Insektenbeins wiedererkennen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei Körperabschnitte eines Insekts, gib die genaue Lage und Anzahl von Beinen und Flügeln an und beschreibe zwei abgewandelte Beinformen bei heimischen Arten.",
+        "hints": [
+          "An welchem Körperabschnitt sitzen sowohl alle Beine als auch die Flügel?",
+          "Denke zum Beispiel an Heuschrecke, Biene, Maulwurfsgrille oder Gelbrandkäfer."
+        ],
+        "model": "Ein Insekt gliedert sich in Kopf, Brust (Thorax) und Hinterleib (Abdomen). An den drei Segmenten der Brust sitzen insgesamt sechs Beine (drei Paare) sowie in der Regel zwei Flügelpaare am zweiten und dritten Brustabschnitt. Bei der Feldheuschrecke sind die Hinterbeine durch kräftige Schenkel zu Sprungbeinen umgebildet, beim Gelbrandkäfer tragen abgeflachte Hinterbeine Schwimmborsten zum Paddeln im Wasser.",
+        "criteria": [
+          "Ich benenne Kopf, Brust (Thorax) und Hinterleib (Abdomen).",
+          "Ich ordne drei Beinpaare und in der Regel zwei Flügelpaare dem Brustabschnitt zu.",
+          "Ich beschreibe zwei konkrete Beinspezialisierungen mit heimischen Beispielen."
+        ]
+      },
+      "2": {
+        "prompt": "Warum bleiben Laufkäfer auch bei voller Geschwindigkeit über rauen Waldboden stabil, und warum kippen Käfer im Vergleich zu einem zweibeinigen Läufer kaum um?",
+        "hints": [
+          "Wie viele Beine haben im Dreibeingang stets Bodenkontakt?",
+          "Was bildet geometrisch immer eine sichere Auflagefläche?"
+        ],
+        "model": "Beim Dreibeingang der Insekten berühren ständig drei Beine – etwa linkes Vorderbein, rechtes Mittelbein und linkes Hinterbein – gleichzeitig den Untergrund, während die drei übrigen vorschwingen. Diese drei Auflagepunkte spannen ein breites Stützdreieck auf, innerhalb dessen der Körperschwerpunkt dauerhaft liegt. Daher steht das Tier in jedem Augenblick statisch stabil und kippt auch über Steinchen nicht ab.",
+        "criteria": [
+          "Ich erkläre das abwechselnde Dreieck aus je drei aufgesetzten Beinen.",
+          "Ich verknüpfe den Körperschwerpunkt mit der Aufspannfläche des Dreiecks.",
+          "Ich erkläre die hohe Stabilität auch auf unebenem Boden."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-stofftransport-atmung",
+    "lb": 5,
+    "title": "Tracheensystem, offener Kreislauf und Hautatmung",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Das Blut einer Biene ist meist farblos statt rot – wie gelangen dennoch riesige Mengen Sauerstoff in ihre blitzschnellen Flugmuskeln?",
+    "paragraphs": [
+      "Wirbeltiere atmen über konzentrierte Gasaustauschflächen wie Lungenbläschen oder Kiemen, und ein geschlossener Blutkreislauf mit rotem Blutfarbstoff (Hämoglobin) transportiert Sauerstoff und Nährstoffe bis in alle Organe. Auch Ringelwürmer wie der Regenwurm nutzen einen geschlossenen Blutkreislauf mit rotem Blutfarbstoff in Kapillaren unter der feuchten Haut: Bei ihnen erfolgt der Gasaustausch als Hautatmung direkt durch die gesamte feuchte Körperoberfläche.",
+      "Insekten lösen den Sauerstofftransport völlig anders: Sie haben einen offenen Blutkreislauf, in dem ein langes Rückengefäß (Schlauchherz) die Körperflüssigkeit (Hämolymphe) nach vorn pumpt, wo sie frei in die Körperhöhlen austritt und die Organe umspült. Diese Hämolymphe transportiert zwar Nährstoffe und Hormone und enthält Abwehrzellen, übernimmt aber im Regelfall keinen Sauerstofftransport.",
+      "Für die Atmung durchzieht ein dicht verzweigtes Netz aus stabilen, luftgefüllten Röhrchen – das Tracheensystem – den gesamten Insektenkörper. Über regulierbare Atemöffnungen (Stigmen) an den Körperseiten strömt Luft in immer feinere Tracheolen direkt bis an die einzelnen Muskelzellen. So erreicht gasförmiger Sauerstoff auf extrem kurzem Weg die Flugmuskeln; gleichzeitig begrenzt dieser Diffusionsweg aber die maximale Körpergröße von Landinsekten."
+    ],
+    "example": "Beim Flug einer Honigbiene arbeiten die Flugmuskeln so intensiv wie kaum ein Säugetiermuskel. Weil tausende feinste Tracheolen den Sauerstoff direkt in Gasform bis an die Muskelfasern führen, ist kein Umweg über langsameren Bluttransport nötig.",
+    "takeaway": "Insekten trennen Gastransport (Tracheensystem direkt zu den Zellen) und Nährstoffverteilung (offener Blutkreislauf) – im Gegensatz zum geschlossenen Kreislauf mit Haut-, Kiemen- oder Lungenatmung bei Regenwürmern und Wirbeltieren.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["atmungKreislauf"],
+    "quiz": {
+      "question": "Wozu dient bei den meisten Insekten der offene Blutkreislauf vor allem – und wozu nicht?",
+      "answer": "Er verteilt Nährstoffe und Hormone über die Hämolymphe, übernimmt aber nicht die Sauerstoffversorgung der Muskeln.",
+      "wrong": [
+        "Er pumpt sauerstoffreiches Blut durch geschlossene Lungenkapillaren zu den Tracheen.",
+        "Er leitet ausschließlich flüssiges Wasser durch das Chitin-Außenskelett nach außen."
+      ],
+      "explanation": "Den Sauerstoff liefern bei Insekten die luftgefüllten Tracheen auf direktem Weg an die Gewebe; die frei strömende Hämolymphe verteilt Nährstoffe, Abfallstoffe und Hormone."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Atmung und Kreislauf dreier Tiergruppen vergleichen",
+      "instruction": "Ordne jedes Merkmal der passenden Tiergruppe zu.",
+      "categories": ["Insekt (z. B. Biene)", "Ringelwurm (z. B. Regenwurm)", "Wirbeltier (z. B. Vogel/Mensch)"],
+      "entries": [
+        {
+          "text": "Verzweigtes Röhrensystem (Tracheen) bringt Luft direkt bis an die einzelnen Muskelzellen.",
+          "target": 0,
+          "feedback": "Nur Gliederfüßer wie Insekten besitzen luftgefüllte Tracheen statt Lungen oder Hautatmung."
+        },
+        {
+          "text": "Gasaustausch direkt über die stets feuchte Körperoberfläche mit darunterliegendem geschlossenen Kapillarnetz.",
+          "target": 1,
+          "feedback": "Der Regenwurm atmet über seine feuchte Haut und verteilt den Sauerstoff im geschlossenen Blutkreislauf."
+        },
+        {
+          "text": "Offener Blutkreislauf mit schlauchförmigem Rückengefäß; Hämolymphe umspült frei die Organe.",
+          "target": 0,
+          "feedback": "Insekten besitzen keinen geschlossenen Gefäßring bis in alle Organe."
+        },
+        {
+          "text": "Gekammertes Herz pumpt rotes Blut durch geschlossene Gefäße über Lungen bzw. Kiemen zum Körper.",
+          "target": 2,
+          "feedback": "Wirbeltiere kombinieren konzentrierte Atemorgane mit geschlossenem Hochdruckkreislauf."
+        }
+      ],
+      "conclusion": "Unterschiedliche Körperbaupläne koppeln Kreislauf und Atmung unterschiedlich aneinander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den Weg des Sauerstoffs bis in einen Muskel bei einem Regenwurm und einer Hummel.",
+        "hints": [
+          "Wo tritt der Sauerstoff jeweils in den Körper ein?",
+          "Welche Struktur übernimmt im Inneren den Transport bis zur Muskelzelle?"
+        ],
+        "model": "Beim Regenwurm tritt der Sauerstoff durch die feuchte Hautoberfläche ein (Hautatmung), gelangt dort in feine Blutgefäße und wird im geschlossenen Blutkreislauf bis zur Muskulatur transportiert. Bei der Hummel gelangt Luft durch seitliche Atemöffnungen (Stigmen) direkt in verzweigte Luftröhrchen (Tracheen), die als feinste Endästchen gasförmigen Sauerstoff ohne Mitwirkung des offenen Blutkreislaufs unmittelbar an jede Flugmuskelzelle liefern.",
+        "criteria": [
+          "Ich beschreibe Eintritt und geschlossenen Bluttransport beim Regenwurm.",
+          "Ich beschreibe Stigmen und Tracheenweg bei der Hummel.",
+          "Ich mache klar, dass der offene Blutkreislauf der Hummel dabei keinen Sauerstoff befördert."
+        ]
+      },
+      "2": {
+        "prompt": "Warum können über ein reines Tracheensystem auf dem heutigen Festland keine elefantengroßen Insekten leben?",
+        "hints": [
+          "Wie bewegt sich Sauerstoff in den engsten Tracheenverzweigungen – per Pumpe oder Diffusion?",
+          "Wie ändert sich das Verhältnis von Körpervolumen zu Weglänge, wenn ein Tier riesig wird?"
+        ],
+        "model": "Im Tracheensystem strömt der Sauerstoff in den feinen Ästen überwiegend durch Diffusion bis zu den Zellen. Bei sehr großen Körpermaßen würden die Röhrchenwege zu lang und ihr benötigter Anteil am Körpervolumen so riesig, dass kaum noch Raum für Muskeln und Organe bliebe und dennoch zu wenig Sauerstoff tief im Körper ankäme. Außerdem müsste das Außenskelett beim Wachsen und Häuten ein enormes Eigengewicht tragen.",
+        "criteria": [
+          "Ich erkläre die abnehmende Effektivität der Gasdiffusion über lange Wege.",
+          "Ich verknüpfe zunehmende Körpergröße mit Platz- und Versorgungsproblemen der Tracheen.",
+          "Ich erwähne gegebenenfalls ergänzend das Gewicht des Außenskeletts."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-mundwerkzeuge",
+    "lb": 5,
+    "title": "Mundwerkzeuge der Insekten und Bedeutung für den Menschen",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Käfer zerbeißen festes Holz oder Blätter, Schmetterlinge entrollen einen langen Saugrüssel bis tief in Blütenkelche, und Stechmücken durchstechen Haut bis zur Blutkapillare – und trotzdem nutzen alle dieselben Ausgangsteile!",
+    "paragraphs": [
+      "Der Kopf vieler Insekten trägt denselben Satz gegliederter Mundwerkzeuge: Oberlippe, kräftige Oberkiefer (Mandibeln), gegliederte Unterkiefer (Maxillen) und Unterlippe. Je nach Nahrungsquelle wurden diese Bausteine in der Evolution stark abgewandelt – ein klassisches Beispiel für funktionelle Anpassung auf gemeinsamer Bauplangrundlage.",
+      "Beißend-kauende Mundwerkzeuge (Laufkäfer, Heuschrecke, Libelle) zerkleinern mit zangenartigen Oberkiefern feste Pflanzenkost oder Beutetiere. Leckend-saugende Mundwerkzeuge (Honigbiene, Stubenfliege) verbinden kleine Kiefer oder Kissen mit einem ausfahrbaren Rüssel für Nektar, Pollen und flüssige Nahrung. Stechend-saugende Stechborsten (Stechmücke, Blattlaus) durchbohren Haut oder Leitungsbahnen von Pflanzen, während der aufgerollte Saugrüssel der Schmetterlinge aus den stark verlängerten Unterkiefern besteht.",
+      "Die Nutzung so vieler Nahrungsquellen durch Insekten hat tiefgreifende Folgen für den Menschen: Auf der positiven Seite bestäuben Bienen, Hummeln, Schwebfliegen und Falter den Großteil unserer Obst-, Gemüse- und Ölpflanzen, und Mistkäfer oder Fliegenlarven zersetzen als Destruenten organische Abfälle und halten Böden fruchtbar. Auf der negativen Seite treten einige blutsaugende Insekten (wie bestimmte Stechmücken oder Flöhe) als gefährliche Krankheitsüberträger auf, und pflanzenfressende Arten (etwa Kartoffelkäfer, Borkenkäfer oder Blattläuse) können in Monokulturen zu erheblichen Ernteschäden und Nahrungskonkurrenz führen."
+    ],
+    "example": "Beim Schmetterling fehlen kräftige Beißkiefer vollständig; stattdessen legen sich die extrem verlängerten Teile beider Unterkiefer zu einem flexiblen Doppelrohr zusammen, der nach dem Trinken platzsparend unter dem Kopf eingerollt wird.",
+    "takeaway": "Abgewandelte Mundwerkzeuge erschließen Insekten feste, flüssige und versteckte Nahrungsquellen – und machen sie für Menschen zugleich zu unverzichtbaren Bestäubern und Zersetzern wie auch zu möglichen Schädlingen und Krankheitsüberträgern.",
+    "sourceIds": ["lehrplan", "insekten-bfn", "insekten-lfu"],
+    "figures": ["mundwerkzeuge"],
+    "quiz": {
+      "question": "Welche vier Haupttypen von Mundwerkzeugen ermöglichen Insekten die Nutzung ganz verschiedener Nahrungsquellen?",
+      "answer": "Beißend-kauend, leckend-saugend, stechend-saugend und saugend (Rollrüssel).",
+      "wrong": [
+        "Knorpelzähne, Kiemenreusen, Hornplatten und Saugfüßchen.",
+        "Ausschließlich zwei völlig starre Greifzangen ohne jede Abwandlung."
+      ],
+      "explanation": "Aus demselben Grundbaukasten von Ober- und Unterkiefer entstanden je nach fester Nahrung, Flüssigkeiten, tiefen Blüten oder Pflanzen-/Blutsaft die vier bekannten Typen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mundwerkzeuge, Nahrung und Folgen für den Menschen",
+      "instruction": "Ordne jedes Insekt seinem Mundwerkzeugtyp und der Nahrungsquelle zu.",
+      "categories": ["Beißend-kauend (feste Nahrung)", "Leckend-saugend (Pollen, Nektar, Flüssiges)", "Stechend-saugend (Blut oder Pflanzensaft)", "Saugender Rollrüssel (tiefer Nektar)"],
+      "entries": [
+        {
+          "text": "Feldheuschrecke zerkleinert Grashalme mit scharfen Oberkiefern.",
+          "target": 0,
+          "feedback": "Kräftige Mandibeln schneiden und zermahlen feste Pflanzengewebe."
+        },
+        {
+          "text": "Honigbiene nimmt Nektar aus flachen Blüten auf und formt Wachs mit ihren Kiefern.",
+          "target": 1,
+          "feedback": "Der leckend-saugende Rüssel erreicht Nektar, während erhaltene Oberkiefer Wachs bearbeiten."
+        },
+        {
+          "text": "Blattlaus sticht Pflanzenleitungsbahnen an; weibliche Stechmücke zapft Blutkapillaren an.",
+          "target": 2,
+          "feedback": "Feine Stechborsten dringen in Gefäße ein und können dabei Viren oder Parasiten übertragen."
+        },
+        {
+          "text": "Tagpfauenauge entrollt seinen langen Rüssel bis an den Grund röhrenförmiger Blüten.",
+          "target": 3,
+          "feedback": "Der lange Rollrüssel erreicht tief liegenden Nektar und bestäubt dabei die Blüte."
+        }
+      ],
+      "conclusion": "So spezialisiert sich jeder Typ auf eine Nische, dass verschiedene Insekten dieselbe Wiese ohne direkte Konkurrenz teilen können."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle zwei positive und zwei negative Auswirkungen der Nahrungsnutzung von Insekten für den Menschen an konkreten Beispielen dar.",
+        "hints": [
+          "Was leisten Nektarsammler und Aas- oder Kotfresser?",
+          "Welche Probleme verursachen Pflanzenfresser auf dem Feld und Blutsauger beim Stich?"
+        ],
+        "model": "Positiv wirken Insekten erstens als Bestäuber (z. B. Honigbienen und Hummeln für Obst- und Rapsblüten, wodurch erst hohe Ernten entstehen) und zweitens als Destruenten (z. B. Mistkäfer und Fliegenlarven, die Dung und abgestorbene Reste zerkleinern und Nährstoffe dem Boden zurückführen). Negativ wirken erstens Pflanzenfresser wie Kartoffelkäfer oder Blattläuse als Nahrungskonkurrenten in der Landwirtschaft und zweitens bestimmte stechend-saugende Arten wie Malariamücken oder Zecken (als Spinnentierverwandte) bzw. Stechmücken als Überträger von Krankheitserregern.",
+        "criteria": [
+          "Ich nenne Bestäubung und Zersetzung (Destruenten) als positive Leistungen.",
+          "Ich nenne Ernteschäden und Krankheitsübertragung als negative Auswirkungen.",
+          "Ich belege jeden Punkt mit passenden Insektenbeispielen."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Obstwiese wird ein stark wirkendes Breitband-Insektizid gespritzt, um Blattläuse vollständig zu beseitigen. Begründe, welche unerwünschten Folgen diese Maßnahme im nächsten Sommer für die Apfelernte und den Boden haben kann.",
+        "hints": [
+          "Unterscheidet ein Breitbandmittel zwischen Blattlaus, Marienkäfer und Wildbiene?",
+          "Wer übernimmt die Bestäubung der Apfelblüten und das Zerkleinern des Falllaubs?"
+        ],
+        "model": "Ein Breitband-Insektizid tötet nicht nur die stechend-saugenden Blattläuse, sondern auch nützliche Bestäuber wie Wild- und Honigbienen sowie natürliche Blattlausfeinde wie Schwebfliegen- und Marienkäferlarven und Bodeninsekten. Ohne Bestäuber sinkt der Fruchtansatz der Apfelbäume stark, ohne Räuber vermehren sich neu einfliegende Blattläuse ungehemmter als zuvor, und am Boden verlangsamt sich die Zersetzung organischer Reste.",
+        "criteria": [
+          "Ich erkläre die fehlende Zielgenauigkeit gegen Bestäuber, Nützlinge und Bodenbewohner.",
+          "Ich zeige den Rückgang der Apfelbestäubung.",
+          "Ich benenne Störung natürlicher Gegenspieler und des Bodenabbaus."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-fortpflanzung-metamorphose",
+    "lb": 5,
+    "title": "Fortpflanzung, Häutung und Metamorphose",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Blattläuse bringen im Sommer ohne Männchen dutzende Töchter zur Welt, Regenwürmer sind Zwitter, und aus einer unscheinbaren Raupe schlüpft nach der Puppenruhe ein völlig anders gebauter Schmetterling!",
+    "paragraphs": [
+      "Bei Wirbellosen findet sich eine erstaunliche Vielfalt an Fortpflanzungsformen: Die meisten Insekten und Wirbeltiere pflanzen sich zweigeschlechtlich mit Befruchtung fort und sichern so genetische Rekombination. Daneben nutzen manche Insekten zeitweise oder dauerhaft eine eingeschlechtliche Fortpflanzung (Parthenogenese / Jungfernzeugung): Bei Blattläusen entstehen im Sommer aus unbefruchteten Eizellen blitzschnell Massen genetisch gleicher Weibchen, und bei der Honigbiene entwickeln sich aus unbefruchteten Eiern die männlichen Drohnen. Regenwürmer sind Zwitter (ein Tier bildet sowohl Ei- als auch Spermienzellen und tauscht bei der Paarung mit einem Partner Spermien aus), während Süßwasserpolypen (Hydra) sich sogar ungeschlechtlich durch Knospung kleiner Ableger vermehren können.",
+      "Weil das Chitin-Außenskelett nicht mitwächst, müssen Insektenlarven sich wiederholt häuten. Dabei wird unter dem alten Panzer eine neue, noch weiche Kutikula gebildet, der alte Panzer platzt längs auf, das Tier kriecht heraus, dehnt die neue Hülle mit geschluckter Luft oder Wasser und lässt sie aushärten.",
+      "Die Individualentwicklung erfolgt als allmähliche Verwandlung (hemimetabole Metamorphose, z. B. bei Heuschrecken und Wanzen: Ei → mehrere der erwachsenen Form immer ähnlichere Larven mit Flügelansätzen → erwachsenes Tier ohne Puppenruhe) oder als vollkommene Verwandlung (holometabole Metamorphose, z. B. bei Schmetterlingen, Käfern und Bienen: Ei → Raupe/Larve → unbewegliche Puppe mit Umbau der Organe → erwachsenes Insekt). Gesteuert wird dies durch zwei Hormone: Das Häutungshormon (Ecdyson) löst jede Häutung aus; solange viel Juvenilhormon im Körper vorliegt, bleibt das Tier nach der Häutung eine Larve. Sinkt das Juvenilhormon ab, führt die nächste Häutung zur Puppe und schließlich zum geschlechtsreifen, geflügelten Insekt."
+    ],
+    "example": "Bei der Entwicklung des Kohlweißlings frisst die Raupe mit beißenden Mundwerkzeugen Kohlblätter und vermeidet damit Nahrungskonkurrenz mit dem späteren Falter, der über seinen Rollrüssel Nektar saugt – beides wird über denselben Bauplan in zwei völlig getrennte Lebensabschnitte gelegt.",
+    "takeaway": "Neben zweigeschlechtlicher Vermehrung nutzen Wirbellose Parthenogenese, Zwittrigkeit und Knospung; Wachstum erfordert Häutungen, und Hormone steuern allmähliche oder vollkommene Metamorphose.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["metamorphose"],
+    "lab": "metamorphose",
+    "quiz": {
+      "question": "Was löst im Körper einer Schmetterlingsraupe bei der Häutung den Übergang zur Puppe statt zu einer größeren Raupe aus?",
+      "answer": "Ein Ausschütten von Häutungshormon bei gleichzeitig stark abgesunkener Konzentration an Juvenilhormon.",
+      "wrong": [
+        "Das plötzliche Absterben aller Körperzellen durch äußeren Frost.",
+        "Eine Verdreifachung des Juvenilhormons genau am Ende des Larvenlebens."
+      ],
+      "explanation": "Das Häutungshormon gibt den Startschuss für die Häutung, während das Juvenilhormon die Richtung bestimmt: viel Juvenilhormon → nächste Larvenstufe; wenig bzw. kein Juvenilhormon → Puppe und danach Falter."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fortpflanzung und Verwandlung einordnen",
+      "instruction": "Ordne die Beispiele der passenden biologischen Form zu.",
+      "categories": ["Parthenogenese (eingeschlechtlich)", "Zwittrigkeit / Knospung", "Allmähliche Verwandlung", "Vollkommene Verwandlung"],
+      "entries": [
+        {
+          "text": "Blattlausweibchen erzeugen im Sommer ohne Befruchtung schnell viele Töchter.",
+          "target": 0,
+          "feedback": "Aus unbefruchteten Eizellen entstehen ohne Männchen sofort nächste Generationen."
+        },
+        {
+          "text": "Regenwürmer tauschen bei der Paarung gegenseitig Spermien aus; Süßwasserpolypen schnüren Tochterpolypen ab.",
+          "target": 1,
+          "feedback": "Regenwürmer sind Zwitter, und Hydra kann sich ungeschlechtlich durch Knospung vermehren."
+        },
+        {
+          "text": "Aus dem Ei einer Heuschrecke schlüpfen immer größere Nymphen ohne Puppenstadium.",
+          "target": 2,
+          "feedback": "Bei der allmählichen Verwandlung wachsen Flügelanlagen von Häutung zu Häutung."
+        },
+        {
+          "text": "Ein Maikäfer entwickelt sich über einen bodenlebenden Engerling und ein Puppenstadium zum Käfer.",
+          "target": 3,
+          "feedback": "Larve, Puppe und erwachsenes Tier nutzen völlig verschiedene Nahrung und Lebensräume."
+        }
+      ],
+      "conclusion": "Unterschiedliche Entwicklungs- und Fortpflanzungsweisen erschließen jeweils eigene ökologische Chancen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche allmähliche und vollkommene Metamorphose anhand der Entwicklungsstadien, des Lebensraums der Larven und des ökologischen Vorteils.",
+        "hints": [
+          "Welches Stadium besitzt nur die vollkommene Verwandlung?",
+          "Warum stehen Raupe und Schmetterling nicht in direkter Nahrungskonkurrenz?"
+        ],
+        "model": "Bei der allmählichen Verwandlung schlüpfen aus dem Ei Larven, die dem erwachsenen Tier schon stark ähneln, meist denselben Lebensraum sowie ähnliche Mundwerkzeuge teilen und ohne Puppenruhe über Häutungen Flügel und Geschlechtsreife erlangen. Bei der vollkommenen Verwandlung unterscheiden sich Larve (z. B. fressende Raupe oder Wasserlarve) und erwachsenes Insekt (z. B. saugender Falter oder fliegende Mücke) stark und werden über eine Umbau-Puppenphase getrennt. Dadurch vermeiden Jung- und Alttiere innerhalb derselben Art jede Nahrungskonkurrenz.",
+        "criteria": [
+          "Ich nenne beide Stadiumsabfolgen korrekt (mit vs. ohne Puppe).",
+          "Ich vergleiche Ähnlichkeit, Lebensraum und Mundwerkzeuge.",
+          "Ich begründe die Vermeidung von innerartlicher Konkurrenz bei der vollkommenen Verwandlung."
+        ]
+      },
+      "2": {
+        "prompt": "Blattläuse vermehren sich im warmen Juni eingeschlechtlich per Parthenogenese, im Herbst wechseln sie aber plötzlich zur zweigeschlechtlichen Fortpflanzung mit Eiablage. Erkläre den doppelten evolutionären Vorteil dieses Wechsels.",
+        "hints": [
+          "Welchen Zeit- und Mengenvorteil bringt Parthenogenese auf einem saftigen Rosenzweig?",
+          "Was gewinnen befruchtete Wintereier durch Meiose und Befruchtung für das nächste Frühjahr?"
+        ],
+        "model": "Im Juni nutzen Blattläuse die Parthenogenese, weil jedes einzelne Weibchen ohne zeitraubende Partnersuche sofort genetisch identische Töchter absetzen kann und eine günstige Nahrungsquelle exponentiell schnell besiedelt. Zum Herbst hin sichern Meiose und Befruchtung in der zweigeschlechtlichen Generation dagegen eine Neukombination der Erbanlagen sowie frostresistente Wintereier, sodass Nachkommen im nächsten Frühjahr variabler auf veränderte Pflanzenabwehr oder Klima reagieren können.",
+        "criteria": [
+          "Ich erkläre das schnelle Populationswachstum ohne Partnersuche im Sommer.",
+          "Ich nenne genetische Neukombination durch zweigeschlechtliche Fortpflanzung im Herbst.",
+          "Ich verknüpfe Wintereier mit dem Überdauern der kalten Jahreszeit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-nerven-sinne-kommunikation",
+    "lb": 5,
+    "title": "Strickleiternervensystem, Facettenauge und Kommunikation",
+    "period": "B9 LB 5 · Vielfalt der Wirbellosen",
+    "intro": "Wie verarbeitet eine Biene mit einem winzigen Kopf blitzschnell Flugkurven, erkennt ultraviolette Blütenmuster und verrät im stockdunklen Stock die Richtung zur nächsten Kleewiese?",
+    "paragraphs": [
+      "Wirbeltiere besitzen ein stark zentralisiertes Nervensystem auf der Rückenseite aus Gehirn und Rückenmark. Insekten und Ringelwürmer tragen dagegen ein Strickleiternervensystem auf der Bauchseite: Jedes Körpersegment besitzt ein Paar Nervenknoten (Ganglien), die quer und längs wie eine Strickleiter verknüpft sind – beim Insekt verschmelzen im Kopf mehrere Ganglien zu einem leistungsfähigen Oberschlundganglion (»Gehirn«), während Brustganglien Lauf- und Flugbewegungen weitgehend eigenständig koordinieren.",
+      "Die großen, unbeweglichen Facettenaugen der Insekten bestehen aus hunderten bis tausenden Einzelaugen (Ommatidien) – im Gegensatz zum beweglichen Linsenauge der Wirbeltiere. Das Facettenauge liefert zwar ein grober gerastertes Bild ohne feine Schärfe auf große Ferne, reagiert aber mit bis zu über 200 Bildern pro Sekunde extrem schnell auf Bewegungen und bietet ein riesiges Blickfeld. Viele Blütenbesucher wie die Honigbiene sehen zudem ein verschobenes Farbspektrum: Sie nehmen UV-Licht (Ultraviolett) wahr, sehen jedoch langwelliges Rot kaum und erkennen so verborgene Saftmale auf Blüten.",
+      "Zur Kommunikation inner- und zwischenartlich nutzen Insekten vielfältige Signale: optisch warnen auffällige Trachten ungenießbarer Arten (Warnen), ahmen harmlose Schwebfliegen wehrhafte Wespen nach (Mimikry) oder verschmelzen Stabschrecken und wandelnde Blätter mit ihrer Umgebung (Mimese); chemisch locken artspezifische Duftstoffe (Pheromone) über Kilometer Partner an oder warnen im Stock; akustisch zirpen Heuschrecken durch Reibung; und taktil tanzen Bienen im dunklen Stock (Schwänzeltanz) als Grundlage hochorganisierter Staatenbildung."
+    ],
+    "example": "Eine Löwenzahnblüte wirkt für unser Auge einheitlich gelb. Unter einer UV-Kamera (wie für das Bienenauge) erscheinen die äußeren Blütenblätter stark UV-reflektierend, während das Zentrum UV-Licht schluckt und als dunkles Zielkreuz den Weg zu Nektar und Pollen weist.",
+    "takeaway": "Insekten verknüpfen ein bauchseitiges Strickleiternervensystem mit bewegungsstarken Facettenaugen und einem feinen System aus optischen, chemischen, akustischen und taktilen Signalen bis hin zur Staatenbildung.",
+    "sourceIds": ["lehrplan", "insekten-bfn", "insekten-lfu"],
+    "figures": ["sinneKommunikation"],
+    "lab": "facettenauge",
+    "quiz": {
+      "question": "Worin liegt der wesentliche Vorteil des Facettenauges einer Libelle im Vergleich zum Linsenauge eines Menschen?",
+      "answer": "Es löst schnelle Bewegungen zeitlich wesentlich feiner auf und deckt gleichzeitig ein sehr großes Blickfeld ab.",
+      "wrong": [
+        "Es kann mit einer beweglichen Linse auf jeden beliebigen Abstand detailgenau scharfstellen.",
+        "Es erlaubt auf hundert Meter Entfernung das scharfe Erkennen winziger Buchstaben."
+      ],
+      "explanation": "Während unser Linsenauge weit schärfer sieht, punktet das Facettenauge durch eine extrem hohe zeitliche Auflösung (über 200 Bilder pro Sekunde) und Rundumsicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Signale und Schutztrachten der Insekten",
+      "instruction": "Ordne die biologischen Beispiele dem passenden Signal- oder Tarnprinzip zu.",
+      "categories": ["Mimese (Umgebung tarnend nachahmen)", "Mimikry (wehrhafte Art nachahmen)", "Chemisches Signal (Pheromon)", "Taktiles Signal im Insektenstaat"],
+      "entries": [
+        {
+          "text": "Eine grüne Stabheuschrecke sieht in Ruhestellung täuschend ähnlich wie ein dünner Zweig aus.",
+          "target": 0,
+          "feedback": "Mimese täuscht durch Ähnlichkeit mit unbeachteten Umweltteilen wie Zweigen oder Blättern."
+        },
+        {
+          "text": "Eine harmlose, stachellose Schwebfliege trägt dasselbe gelb-schwarze Bandmuster wie eine Wespe.",
+          "target": 1,
+          "feedback": "Bei der Mimikry schützt sich eine wehrlose Art durch das Warnsignal einer wehrhaften."
+        },
+        {
+          "text": "Ein weibliches Nachtpfauenauge lockt Männchen über Kilometer mit einem winzigen Duftstoffstrahl.",
+          "target": 2,
+          "feedback": "Art- und geschlechtsspezifische Duftstoffe heißen Pheromone."
+        },
+        {
+          "text": "Eine Sammelbiene berührt Nestgenossinnen im dunklen Stock während ihres Schwänzeltanzes.",
+          "target": 3,
+          "feedback": "Über Vibrations- und Berührungssignale übermittelt der Tanz Richtung und Entfernung zur Tracht."
+        }
+      ],
+      "conclusion": "Vielfältige Sinneskanäle sichern sowohl das eigene Überleben als auch die Arbeitsteilung im Insektenstaat."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Lage, Bauprinzip und Zentralisation des Nervensystems von Regenwurm, Honigbiene und Vogel.",
+        "hints": [
+          "Wo im Körper verläuft das Hauptnervensystem jeweils – bauchseitig oder rückenseitig?",
+          "Wie stark sind die Knoten im Kopfbereich zusammengefasst?"
+        ],
+        "model": "Beim Vogel liegt das stark zentralisierte Nervensystem aus großem Gehirn und Rückenmark geschützt auf der Rückenseite in Schädel und Wirbelsäule. Regenwurm und Honigbiene besitzen dagegen ein bauchseitiges Strickleiternervensystem mit paarigen Ganglien in den Segmenten. Während beim Regenwurm die Segmentknoten recht gleichmäßig verteilt bleiben, zeigt die Honigbiene eine deutliche Weiterentwicklung der Zentralisation: Im Kopf und in der Brust verschmelzen mehrere Ganglien zu größeren Zentren für Sinnesverarbeitung und Flugsteuerung.",
+        "criteria": [
+          "Ich stelle rückenseitig (Wirbeltier) gegen bauchseitiges Strickleiternervensystem.",
+          "Ich vergleiche die Zentralisation bei Regenwurm, Biene und Vogel.",
+          "Ich erkläre die Rolle verschmolzener Kopf- bzw. Brustganglien bei Insekten."
+        ]
+      },
+      "2": {
+        "prompt": "Viele rein rot blühende Gartenblumen werden in unseren Breiten von Honigbienen kaum angeflogen, obwohl sie Nektar bieten – während gelbe, blaue oder violett gezeichnete Blüten reich besucht werden. Erkläre dieses Beobachtungsmuster anhand der Sinnesleistung der Biene.",
+        "hints": [
+          "Welchen Wellenlängenbereich sieht das Bienenauge im Vergleich zum Menschen?",
+          "Welche Rolle spielen UV-Saftmale auf vielen gelben oder blauen Blüten?"
+        ],
+        "model": "Das Farbseh-Spektrum der Honigbiene ist gegenüber dem des Menschen zu kürzeren Wellenlängen verschoben: Bienen nehmen Ultraviolett (UV), Blau und Grün-Gelb sehr gut wahr, sind aber für reines Rot weitgehend unempfindlich (rotblind), sodass rein rote Blüten ohne UV-Reflexion für sie dunkel vor dem grünen Laub erscheinen. Gelbe, blaue oder violette Blüten tragen zudem oft UV-Muster als Wegweiser zum Nektar, weshalb Bienen diese zuverlässig erkennen und anfliegen.",
+        "criteria": [
+          "Ich benenne die Verschiebung des Sehspektrums hin zu UV statt Rot.",
+          "Ich erkläre die schlechte Erkennbarkeit rein roter Blüten vor dunklem Grund.",
+          "Ich verknüpfe UV-Saftmale mit der sicheren Blütenfindung."
+        ]
+      }
+    }
+  }
+]
