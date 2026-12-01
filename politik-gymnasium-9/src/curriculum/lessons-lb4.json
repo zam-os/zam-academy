@@ -1,0 +1,511 @@
+[
+  {
+    "id": "pg9-globalisierung-dimensionen",
+    "lb": 4,
+    "title": "Globalisierung: Politische und gesellschaftliche Dimensionen",
+    "period": "LB 4 · Globalisierung verstehen und mitgestalten",
+    "intro": "Ein Smartphone vereint Rohstoffe, Patente und Arbeit aus Dutzenden Ländern, und globale Krisen wirken bis in dein Klassenzimmer. Was kennzeichnet die politische und gesellschaftliche Dimension von Globalisierung?",
+    "grundwissen": [
+      "Globalisierung",
+      "Vernetzung",
+      "Interdependenz",
+      "Weltgesellschaft"
+    ],
+    "paragraphs": [
+      "Globalisierung beschreibt die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft, Kultur und Kommunikation über nationale Grenzen hinweg. Sie zeigt sich nicht nur im internationalen Handel von Waren, sondern prägt auch politische Entscheidungen und das gesellschaftliche Zusammenleben.",
+      "In der politischen Dimension entstehen Probleme, die kein Nationalstaat mehr allein lösen kann – etwa Klimawandel, grenzüberschreitende Umweltverschmutzung, internationale Finanzströme, globale Lieferketten, Fluchtbewegungen oder Cybersicherheit. Staaten sind gegenseitig voneinander abhängig (Interdependenz) und müssen über völkerrechtliche Verträge, internationale Konferenzen und gemeinsame Standards zusammenarbeiten.",
+      "In der gesellschaftlichen Dimension verbinden digitale Medien, Reisen, Sport, Musik, Wissenschaft und Migration Menschen auf allen Kontinenten enger als je zuvor. Ideen, Modetrends und Protestbewegungen verbreiten sich in Sekunden weltweit; gleichzeitig wächst bei manchen Menschen die Sorge vor kultureller Vereinheitlichung oder vor Verlust von Kontrolle.",
+      "Um diese Entwicklungen sachlich einzuordnen, solltest du verschiedene Quellen heranziehen – etwa Statistiken von Bundeszentrale für politische Bildung, Berichte internationaler Organisationen und Erfahrungsberichte aus unterschiedlichen Weltregionen – und nicht nur eine einzelne Perspektive betrachten."
+    ],
+    "takeaway": "Globalisierung bedeutet weltweite Verflechtung über Grenzen hinweg; politisch erzeugt sie gegenseitige Abhängigkeit und Abstimmungsbedarf zwischen Staaten, gesellschaftlich prägt sie Alltag, Kultur und Kommunikation.",
+    "sourceIds": [
+      "lehrplan",
+      "bpb-globalisierung",
+      "wiki-globalisierung",
+      "klexikon-globalisierung"
+    ],
+    "figures": [
+      "globalisierungDimensionen"
+    ],
+    "quiz": {
+      "question": "Was drückt der Begriff „Interdependenz“ in der politischen Dimension der Globalisierung aus?",
+      "answer": "Staaten und Gesellschaften sind gegenseitig so eng verflochten, dass nationale Entscheidungen Wirkungen im Ausland entfalten und globale Probleme gemeinsame Lösungen erfordern.",
+      "wrong": [
+        "Jeder einzelne Staat entscheidet vollständig abgeschottet ohne Folgen für seine Nachbarn.",
+        "Internationale Politik beschränkt sich seit der Digitalisierung nur noch auf den Briefverkehr."
+      ],
+      "explanation": "Interdependenz heißt wechselseitige Abhängigkeit – sichtbar etwa bei Lieferketten, Klimaschutz oder digitalen Plattformen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beispiele den Dimensionen der Globalisierung zuordnen",
+      "instruction": "Ordne vier Alltagsbeobachtungen schwerpunktmäßig der passenden Dimension von Globalisierung zu.",
+      "categories": [
+        "Politische Dimension",
+        "Gesellschaftliche & kulturelle Dimension",
+        "Wirtschaftlich-technische Verflechtung"
+      ],
+      "entries": [
+        {
+          "text": "Über 190 Staaten verhandeln auf einer internationalen Konferenz über gemeinsame Regeln zur Reduktion von Treibhausgasen.",
+          "target": 0,
+          "feedback": "Grenzüberschreitende Regelsetzung zwischen Staaten gehört zur politischen Dimension."
+        },
+        {
+          "text": "Jugendliche in München, Nairobi und Seoul teilen über soziale Netzwerke ähnliche Musiktrends und digitale Sprachcodes.",
+          "target": 1,
+          "feedback": "Alltägliche Kultur, Kommunikation und Lebenswelten zeigen die gesellschaftliche Verflechtung."
+        },
+        {
+          "text": "Ein einziger Laptop wird aus seltenen Erden, Chips, Software und Bauteilen aus über zwanzig Ländern gefertigt.",
+          "target": 2,
+          "feedback": "Globale Arbeitsteilung und Lieferketten prägen die wirtschaftlich-technische Verflechtung."
+        },
+        {
+          "text": "Staaten einigen sich auf gemeinsame Regeln für Kinderrechte und sichere Arbeitsbedingungen entlang internationaler Lieferketten.",
+          "target": 0,
+          "feedback": "Verbindliche Menschenrechts- und Arbeitsstandards über Grenzen hinweg sind politische Gestaltungsaufgaben."
+        }
+      ],
+      "conclusion": "Globalisierung wirkt nie nur wirtschaftlich – ihre politischen und gesellschaftlichen Seiten greifen eng ineinander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen der politischen und der gesellschaftlichen Dimension von Globalisierung anhand je eines konkreten Beispiels.",
+        "hints": [
+          "Denke politisch an grenzüberschreitende Regeln und Abkommen zwischen Staaten.",
+          "Denke gesellschaftlich an Alltag, Medien, Kultur, Sport oder globale Jugendkontakte."
+        ],
+        "model": "Die politische Dimension der Globalisierung zeigt sich darin, dass Probleme wie der Klimawandel, grenzüberschreitender Datenschutz oder Menschenrechte in Lieferketten nicht mehr von einem Staat allein geregelt werden können, sondern internationale Verträge und Zusammenarbeit erfordern. Die gesellschaftliche Dimension beschreibt dagegen, wie sich Alltag, Kommunikation und Lebenswelten vernetzen – etwa wenn Jugendliche weltweit ähnliche Musik, Streaming-Angebote oder digitale Protestbewegungen teilen und internationale Begegnungen in Schule und Verein zunehmen.",
+        "criteria": [
+          "Politische und gesellschaftliche Dimension klar unterschieden",
+          "Je ein konkretes, passendes Beispiel geliefert",
+          "Begriff der Verflechtung bzw. Interdependenz sinnvoll genutzt"
+        ]
+      },
+      "2": {
+        "prompt": "„Globalisierung bedeutet nur, dass internationale Konzerne überall dieselben Produkte verkaufen.“ Prüfe diese Aussage und zeige, was sie übersieht.",
+        "hints": [
+          "Prüfe kulturelle Austauschprozesse, politische Kooperation, digitale Vernetzung und lokale Gegenbewegungen.",
+          "Berücksichtige auch unterschiedliche Perspektiven aus verschiedenen Weltregionen."
+        ],
+        "model": "Die Aussage verengt Globalisierung einseitig auf den Konsum globaler Marken und übersieht zentrale politische und gesellschaftliche Seiten. Zwar verbreiten große Konzerne weltweit ähnliche Produkte, doch gleichzeitig vernetzen sich Bürgerinnen, Wissenschaftler und Jugendinitiativen über Ländergrenzen hinweg, tauschen medizinisches Wissen aus oder kämpfen gemeinsam für Menschenrechte und Umweltschutz. Außerdem entstehen oft Mischformen aus globalen Einflüssen und regionaler Kultur statt bloßer Gleichförmigkeit. Eine sachliche Analyse muss daher wirtschaftliche, politische und gesellschaftliche Perspektiven zusammendenken.",
+        "criteria": [
+          "Verengung auf Konsum und Konzerne klar zurückgewiesen",
+          "Politische und gesellschaftliche Dimensionen differenziert ergänzt",
+          "Ausgewogenes Urteil auf Basis mehrerer Perspektiven formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-globalisierung-chancen-risiken",
+    "lb": 4,
+    "title": "Chancen und Herausforderungen für Einzelne und Gesellschaft",
+    "period": "LB 4 · Globalisierung verstehen und mitgestalten",
+    "intro": "Günstige Produkte, Austauschprogramme und weltweite Information auf der einen Seite – Arbeitsplatzverlagerung, ungleiche Löhne und Umweltbelastung auf der anderen. Wer gewinnt und wer trägt Kosten?",
+    "grundwissen": [
+      "Chancen der Globalisierung",
+      "Globalisierungsrisiken",
+      "Lieferkette",
+      "Soziale Ungleichheit"
+    ],
+    "paragraphs": [
+      "Globalisierung wirkt sich auf einzelne Menschen und ganze Gesellschaften sehr unterschiedlich aus. Zu den Chancen für viele Einzelne gehören ein breiteres Warenangebot zu oft günstigeren Preisen, internationale Studien- und Austauschprogramme, schneller Zugang zu weltweitem Wissen sowie neue Arbeitsplätze in exportstarken Branchen und digitalen Berufen.",
+      "Auf gesellschaftlicher Ebene können internationaler Handel und technischer Austausch Wohlstand mehren, medizinische Forschung beschleunigen und internationale Krisenreaktionen erleichtern. Besonders hoch qualifizierte Beschäftigte und gut vernetzte Regionen profitieren davon häufig überdurchschnittlich.",
+      "Dem stehen spürbare Herausforderungen gegenüber: Unternehmen verlagern Teile ihrer Produktion dorthin, wo Löhne und Umweltauflagen niedriger sind. Dadurch geraten manche heimische Arbeitsplätze in der Industrie unter Druck, während Arbeiterinnen und Arbeiter in Produktionsländern teilweise unter unsicheren Bedingungen zu Niedrigstlöhnen arbeiten. Lange Transportwege belasten das Klima, und nationale Regierungen ringen um Steuereinnahmen gegenüber global tätigen Konzernen.",
+      "Eine ausgewogene Bewertung fragt daher stets nach den Verliererinnen, Gewinnern und politischen Regeln: Globalisierung ist kein unabänderliches Naturgesetz, sondern lässt sich durch internationale Arbeitsstandards, faire Handelsbedingungen und soziale Absicherung gestalten."
+    ],
+    "takeaway": "Globalisierung bringt Wissenszugang, Vielfalt, Austausch und Wohlstandschancen, aber auch Arbeitsplatzdruck, soziale Ungleichheit in Lieferketten und ökologische Belastungen – die Verteilung hängt maßgeblich von politischen Regeln ab.",
+    "sourceIds": [
+      "lehrplan",
+      "bpb-globalisierung",
+      "wiki-globalisierung",
+      "wiki-fairtrade"
+    ],
+    "figures": [
+      "chancenHerausforderungen"
+    ],
+    "lab": "globalisierungPerspektivenLab",
+    "quiz": {
+      "question": "Warum entstehen durch Globalisierung sowohl Chancen als auch Konflikte innerhalb einer Gesellschaft?",
+      "answer": "Weil Vorteile wie Wissenszugang, Austausch und Exportgewinne sowie Risiken wie Lohndruck oder Standortverlagerung verschiedene Gruppen unterschiedlich stark treffen.",
+      "wrong": [
+        "Weil ausnahmslos alle Menschen in jedem Land genau denselben Vorteil erhalten.",
+        "Weil internationale Kontakte gesetzlich verboten sind, sobald Waren importiert werden."
+      ],
+      "explanation": "Chancen und Belastungen verteilen sich ungleich nach Qualifikation, Region und politischer Regulierung – genau daraus entsteht politischer Gestaltungsbedarf."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Folgen der Globalisierung nach Perspektive und Wirkung einordnen",
+      "instruction": "Ordne vier konkrete Folgen weltweiter Verflechtung der passenden Bewertungskategorie zu.",
+      "categories": [
+        "Chance für Einzelne & Gesellschaft",
+        "Herausforderung / Risiko",
+        "Politische Gestaltungsaufgabe"
+      ],
+      "entries": [
+        {
+          "text": "Schülerinnen nutzen internationale Austauschprogramme und digitale Lernangebote weltweit.",
+          "target": 0,
+          "feedback": "Mobilität und grenzüberschreitender Wissensaustausch erweitern individuelle Perspektiven."
+        },
+        {
+          "text": "Textilarbeiterinnen nähen unter Zeitdruck ohne ausreichenden Arbeitsschutz für den Weltmarkt.",
+          "target": 1,
+          "feedback": "Ausbeuterische Bedingungen am Anfang von Lieferketten sind eine zentrale Schattenseite unregulierten Wettbewerbs."
+        },
+        {
+          "text": "Staaten vereinbaren Mindeststeuern und verbindliche Sorgfaltspflichten für Unternehmen in Lieferketten.",
+          "target": 2,
+          "feedback": "Politische Rahmenregeln sollen fairen Wettbewerb und Menschenrechtsschutz sicherstellen."
+        },
+        {
+          "text": "Heimische Betriebe kämpfen bei steigender internationaler Konkurrenz mit Standortverlagerungen.",
+          "target": 1,
+          "feedback": "Strukturwandel kann Regionen und Beschäftigte vor schwierige Anpassungen stellen."
+        }
+      ],
+      "conclusion": "Wer Globalisierung bewertet, muss Chancen und Kosten aus Sicht verschiedener Betroffener gemeinsam betrachten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle am Beispiel der Textil- oder Elektronikbranche zwei Chancen und zwei Herausforderungen der Globalisierung für Jugendliche in Deutschland und Menschen in Produktionsländern gegenüber.",
+        "hints": [
+          "Denke bei Jugendlichen hier an Preise, Vielfalt und technische Möglichkeiten vs. Transparenz und Nachhaltigkeit.",
+          "Denke in Produktionsländern an neue Arbeitsplätze vs. Lohn-, Schutz- und Umweltprobleme."
+        ],
+        "model": "In der Elektronik- oder Textilbranche schafft Globalisierung für Jugendliche in Deutschland vielfältige, bezahlbare Angebote und schnellen Zugang zu moderner Technik; in Produktionsländern entstehen durch Exportfabriken wiederum wichtige Einkommensmöglichkeiten und Arbeitsplätze. Zugleich drohen in beiden Regionen Herausforderungen: Bei uns führt Wegwerfkonsum zu Ressourcenverschwendung und Druck auf heimische Betriebe, während Beschäftigte in manchen Produktionsländern unter niedrigen Löhnen, langen Arbeitszeiten, fehlendem Arbeitsschutz und verschmutzten Gewässern leiden.",
+        "criteria": [
+          "Konkretes Branchenbeispiel (Textil oder Elektronik) durchgehend genutzt",
+          "Zwei Chancen und zwei Herausforderungen sachlich benannt",
+          "Perspektive sowohl von Jugendlichen hier als auch von Menschen in Produktionsländern einbezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Politikerin fordert, Grenzen wieder komplett für ausländische Waren zu schließen, um heimische Arbeitsplätze zu schützen. Bewerte diesen Vorschlag anhand absehbarer Folgen.",
+        "hints": [
+          "Prüfe neben möglichen kurzfristigen Schutzeffekten auch Gegenmaßnahmen anderer Staaten, Exportverluste, höhere Preise und fehlende globale Kooperation.",
+          "Nenne eine realistischere Alternative (z. B. faire Handelsregeln, Umwelt- und Sozialstandards)."
+        ],
+        "model": "Eine vollständige Abschottung würde einem exportorientierten Land wie Deutschland massiv schaden: Andere Staaten würden ebenfalls Zölle verhängen, sodass Millionen Arbeitsplätze in Exportbranchen gefährdet wären; gleichzeitig stiegen Verbraucherpreise und fehlten wichtige Vorprodukte. Sinnvoller als Abschottung ist eine gezielte politische Gestaltung der Globalisierung – etwa durch verbindliche Sozial- und Umweltstandards in Handelsabkommen, faire Steuerregeln und Weiterbildung für Beschäftigte im Strukturwandel.",
+        "criteria": [
+          "Wirtschaftliche und gesellschaftliche Folgen vollständiger Abschottung realistisch geprüft",
+          "Exportabhängigkeit und internationale Gegenreaktionen bedacht",
+          "Begründetes Urteil mit konstruktiver politischer Alternative formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-globale-handlungsfelder-sdgs",
+    "lb": 4,
+    "title": "Globale Handlungsfelder und die 17 UN-Nachhaltigkeitsziele (SDGs)",
+    "period": "LB 4 · Globalisierung verstehen und mitgestalten",
+    "intro": "Klimakrise, Armut, sauberes Wasser oder hochwertige Bildung enden nicht an Staatsgrenzen. Warum braucht es globale Kooperation wie die 17 UN-Nachhaltigkeitsziele?",
+    "grundwissen": [
+      "Nachhaltige Entwicklung",
+      "SDGs (Agenda 2030)",
+      "Internationale Kooperation",
+      "Freifahrerproblem"
+    ],
+    "paragraphs": [
+      "Viele zentrale Herausforderungen des einundzwanzigsten Jahrhunderts – darunter Klimawandel, Verlust der Artenvielfalt, Pandemien, Armut, Hunger und ungleiche Bildungschancen – sind globale Handlungsfelder. Emissionen aus einem Land erwärmen das weltweite Klima, und Krankheitserreger oder Finanzkrisen machen an keinem Schlagbaum halt.",
+      "Einzelne Staaten stoßen hier an strukturelle Grenzen, die sich am sogenannten Freifahrerproblem (Trittbrettfahrerproblem) zeigen: Wenn ein Land allein strengen Klimaschutz durchsetzt und Geld investiert, trägt es zunächst die Kosten allein, während alle Staaten vom stabileren Klima profitieren – wer nicht mitzieht, spart kurzfristig Geld. Deshalb braucht es verlässliche internationale Kooperation, klare Regeln und gemeinsame Kontrollmechanismen.",
+      "Ein weltweiter Orientierungsrahmen dafür sind die 2015 von allen UN-Mitgliedstaaten beschlossenen 17 Ziele für nachhaltige Entwicklung (Sustainable Development Goals, SDGs) der Agenda 2030. Sie verbinden soziale, ökologische und wirtschaftliche Ziele – etwa Keine Armut (SDG 1), Hochwertige Bildung (SDG 4), Sauberes Wasser und Sanitäreinrichtungen (SDG 6), Weniger Ungleichheiten (SDG 10) und Maßnahmen zum Klimaschutz (SDG 13).",
+      "Die SDGs gelten ausdrücklich für alle Länder – sowohl für ärmere Staaten als auch für Industrienationen wie Deutschland, die ihren hohen Ressourcenverbrauch senken und gerechte globale Partnerschaften stärken müssen. Weil sie rechtlich nicht einklagbar sind, hängt ihr Erfolg vom politischen Willen, transparenten Messdaten und gesellschaftlichem Druck ab."
+    ],
+    "takeaway": "Globale Probleme wie Klimawandel oder Armut erfordern internationale Kooperation, um Alleingänge und Trittbrettfahrerei zu überwinden; die 17 UN-Nachhaltigkeitsziele (SDGs) verbinden soziale, ökologische und wirtschaftliche Aufgaben für alle Staaten.",
+    "sourceIds": [
+      "lehrplan",
+      "un-sdgs",
+      "wiki-sdgs",
+      "bpb-globalisierung"
+    ],
+    "figures": [
+      "sdgHandlungsfelder"
+    ],
+    "lab": "sdgKooperationLab",
+    "quiz": {
+      "question": "Warum reichen rein nationale Maßnahmen einzelner Staaten bei Handlungsfeldern wie dem Klimaschutz nicht aus?",
+      "answer": "Weil Emissionen global wirken und einzelne Vorreiter sonst Kosten tragen, während andere Staaten ohne gemeinsame Abkommen als Trittbrettfahrer untätig bleiben könnten.",
+      "wrong": [
+        "Weil Gesetze eines einzelnen Landes überhaupt nicht mehr für Unternehmen im eigenen Land gelten.",
+        "Weil die 17 UN-Nachhaltigkeitsziele ausschließlich für Länder außerhalb Europas verabschiedet wurden."
+      ],
+      "explanation": "Globale Güter wie ein stabiles Klima lassen sich nur gemeinsam wirksam schützen – genau darauf zielen internationale Verträge und die Agenda 2030 ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Globale Herausforderungen den passenden SDGs und Kooperationsgründen zuordnen",
+      "instruction": "Ordne vier Aussagen über globale Handlungsfelder der passenden Kategorie zu.",
+      "categories": [
+        "Soziales & Bildung (z. B. SDG 1, 4)",
+        "Umwelt & Ressourcen (z. B. SDG 6, 13)",
+        "Warum Kooperation nötig ist"
+      ],
+      "entries": [
+        {
+          "text": "Weltweiter Ausbau kostenfreien Schulbesuchs und gleicher Lernchancen für Mädchen und Jungen (SDG 4).",
+          "target": 0,
+          "feedback": "Hochwertige Bildung für alle gehört zur sozialen Säule nachhaltiger Entwicklung."
+        },
+        {
+          "text": "Schutz von Trinkwasserressourcen und Senkung globaler Treibhausgasemissionen (SDG 6 und 13).",
+          "target": 1,
+          "feedback": "Ökologische Belastungsgrenzen verlangen Schutz von Wasser, Klima und Ökosystemen."
+        },
+        {
+          "text": "Verhinderung des Freifahrerproblems durch überprüfbare Klimaziele und gemeinsame Technologieförderung.",
+          "target": 2,
+          "feedback": "Erst Verträge, Transparenz und gegenseitige Unterstützung schaffen Vertrauen für gemeinsames Handeln."
+        },
+        {
+          "text": "Überwindung extremer Armut und Ausbau sozialer Sicherungssysteme (SDG 1).",
+          "target": 0,
+          "feedback": "Armutsbekämpfung bildet das erste Ziel der Agenda 2030."
+        }
+      ],
+      "conclusion": "Die Agenda 2030 zeigt, dass soziale Gerechtigkeit, wirtschaftliche Entwicklung und Umweltschutz weltweit zusammengehören."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem konkreten SDG (z. B. SDG 13 Klimaschutz oder SDG 4 Hochwertige Bildung), warum das Problem global zusammenhängt und warum internationale Kooperation zwischen Staaten notwendig ist.",
+        "hints": [
+          "Benenne das konkrete Problem und seine grenzüberschreitenden Ursachen bzw. Folgen.",
+          "Zeige, was passiert, wenn jeder Staat nur für sich handelt (Stichwort Freifahrerproblem / gemeinsame Verantwortung)."
+        ],
+        "model": "Beim Klimaschutz (SDG 13) verursachen Treibhausgase aus Industrie, Verkehr und Energie eines Landes Erderwärmung rund um den Globus, sodass gerade ärmere Länder besonders unter Dürren oder Stürmen leiden. Würde nur ein einzelner Staat seine Emissionen streng senken, andere aber nichts ändern, bliebe das globale Ziel verfehlt und Unternehmen könnten einfach ausweichen. Deshalb sind verbindliche internationale Abkommen, faire Klimafinanzierung für stärker betroffene Staaten und gemeinsame Kontrollen unverzichtbar.",
+        "criteria": [
+          "Konkretes SDG zutreffend ausgewählt und erklärt",
+          "Grenzüberschreitender Zusammenhang verständlich dargelegt",
+          "Notwendigkeit internationaler Kooperation überzeugend begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Kritiker bemängeln, dass die 17 UN-Nachhaltigkeitsziele (SDGs) völkerrechtlich nicht einklagbar sind. Bewerte, ob ein solcher globaler Zielkatalog trotzdem politischen Nutzen hat.",
+        "hints": [
+          "Prüfe die Schwäche fehlender Sanktionen gegen den politischen Wert gemeinsamer Ziele und Vergleichbarkeit.",
+          "Beziehe die Rolle von Medien, NGOs und Parlamenten bei der Kontrolle von Regierungen ein."
+        ],
+        "model": "Dass kein Gericht einen Staat direkt zur Erfüllung einzelner SDG-Unterziele verurteilen kann, ist tatsächlich eine Schwäche, weil Regierungen Versprechen bei Krisen leichter verschieben. Dennoch ist die Agenda 2030 weit mehr als wirkungslose Rhetorik: Alle Staaten haben sich auf messbare Ziele geeinigt, müssen regelmäßig Datenberichte vorlegen und lassen sich weltweit vergleichen. Dadurch erhalten Parlamente, Medien, Kommunen und zivilgesellschaftliche Gruppen klare Maßstäbe, um Regierungen an ihren eigenen Zusagen zu messen und politischen Druck aufzubauen.",
+        "criteria": [
+          "Grenze fehlender Einklagbarkeit realistisch anerkannt",
+          "Funktionen wie Messbarkeit, Transparenz und öffentlicher Vergleich herausgearbeitet",
+          "Differenziertes Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-einflussnahme-global",
+    "lb": 4,
+    "title": "Eigene Einflussnahme in einer globalisierten Welt",
+    "period": "LB 4 · Globalisierung verstehen und mitgestalten",
+    "intro": "Kannst du als Einzelne oder Einzelner in der 9. Klasse überhaupt etwas an globalen Missständen ändern – und wo sollte zusätzlich politisches Handeln ansetzen?",
+    "grundwissen": [
+      "Bewusster Konsum",
+      "Fairer Handel",
+      "Zivilgesellschaftliche Teilhabe",
+      "Strukturelle Verantwortung"
+    ],
+    "paragraphs": [
+      "Angesichts weltweiter Lieferketten oder des globalen Klimawandels entsteht leicht das Gefühl von Ohnmacht: „Auf mich allein kommt es sowieso nicht an.“ Gleichzeitig zeigen viele Initiativen, dass einzelne Bürgerinnen und Bürger – auch Jugendliche – durchaus Einfluss nehmen können, wenn sie verschiedene Handlungsebenen klug verbinden.",
+      "Eine direkte Einflussmöglichkeit bietet der bewusste Konsum im Alltag: Wer Kleidung länger trägt, Geräte reparieren lässt, auf glaubwürdige Sozial- und Umweltsiegel achtet oder Produkte aus fairem Handel wählt, sendet Nachfragesignale. Noch stärker wirken solche Schritte, wenn sie sichtbar geteilt werden – etwa wenn eine Schule gemeinsam auf fair gehandelte Produkte, Müllvermeidung oder Reparaturtage umstellt.",
+      "Neben dem Einkaufskorb steht dir demokratisches Handeln offen: Du kannst dich über globale Zusammenhänge gründlich informieren, Petitionen unterstützen, in Umwelt-, Menschenrechts- oder Eine-Welt-Gruppen mitarbeiten und Politikerinnen vor Ort oder in Wahlkreisen gezielt auf globale Standards ansprechen.",
+      "Wichtig ist dabei eine ehrliche Reflexion der Grenzen: Verbraucherinnen und Verbraucher können im Supermarkt kaum jede einzelne Lieferkette bis zur Rohstoffmine prüfen und tragen bei knappem Budget unterschiedliche Spielräume. Deshalb ersetzt individueller Verzicht niemals wirksame Gesetze, verbindliche Unternehmenspflichten und internationale Politik – er verstärkt sie vielmehr von unten."
+    ],
+    "takeaway": "Einzelne können durch bewussten Konsum, schulische Projekte, Information und politisches Engagement Einfluss auf globale Handlungsfelder nehmen – entscheidend bleibt jedoch die Verbindung mit politischen Regeln.",
+    "sourceIds": [
+      "lehrplan",
+      "wiki-fairtrade",
+      "wiki-politische-partizipation",
+      "un-sdgs"
+    ],
+    "figures": [
+      "einflussHebelGlobal"
+    ],
+    "quiz": {
+      "question": "Warum reicht individuelles Einkaufsverhalten allein meist nicht aus, um globale Arbeits- oder Umweltprobleme zu lösen?",
+      "answer": "Weil Konsumentinnen Lieferketten nicht vollständig überblicken können und unterschiedliche Geldbeutel haben – dauerhaft gerechte Standards brauchen zusätzlich klare politische Gesetze.",
+      "wrong": [
+        "Weil Geschäfte gesetzlich verpflichtet sind, faire Produkte wieder aus dem Regal zu nehmen.",
+        "Weil Jugendliche vor dem 18. Geburtstag grundsätzlich keine Kaufentscheidungen treffen."
+      ],
+      "explanation": "Individuelles Handeln setzt wichtige Impulse und zeigt Nachfrage, ersetzt aber keine politischen Rahmenbedingungen für alle Unternehmen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Handlungsmöglichkeiten auf globaler Ebene unterscheiden",
+      "instruction": "Ordne vier konkrete Handlungsschritte Jugendlicher der passenden Wirkungsform zu.",
+      "categories": [
+        "Individuelles Alltagshandeln",
+        "Gemeinsames Schul- oder Jugendprojekt",
+        "Politischer Druck & Regulierung"
+      ],
+      "entries": [
+        {
+          "text": "Reparatur und Weiterverwendung eines vorhandenen Smartphones statt jährlichem Neukauf.",
+          "target": 0,
+          "feedback": "Ressourcenschonender Konsum im eigenen Alltag spart Rohstoffe und Elektroschrott."
+        },
+        {
+          "text": "Die SMV organisiert eine Kleidertauschbörse und informiert über Textillieferketten in der Aula.",
+          "target": 1,
+          "feedback": "Gemeinschaftliche Aktionen vervielfachen den Effekt und stärken Bewusstsein in der Schulfamilie."
+        },
+        {
+          "text": "Eine Jugendgruppe unterstützt eine Petition für strenge Kontrollen gegen Kinderarbeit in Lieferketten.",
+          "target": 2,
+          "feedback": "Politische Beteiligung zielt auf verbindliche Regeln für alle Marktteilnehmer."
+        },
+        {
+          "text": "Beim Einkauf von Schokolade oder Sportbällen gezielt auf unabhängige Fair-Trade-Siegel achten.",
+          "target": 0,
+          "feedback": "Bewusste Kaufentscheidungen unterstützen bessere Bedingungen für Produzentinnen."
+        }
+      ],
+      "conclusion": "Am wirksamsten wird eigenes Engagement, wenn Alltagshandeln, gemeinsame Projekte und politische Forderungen ineinandergreifen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei Möglichkeiten, wie du im eigenen Alltag oder in der Schule Einfluss auf ein Handlungsfeld der Globalisierung (z. B. Kleidung, Elektronik oder Klima) nehmen kannst, und erkläre eine Grenze reinen Konsumverhaltens.",
+        "hints": [
+          "Verbinde persönliche Konsumentscheidungen, gemeinsame Schulaktionen und politische Beteiligung.",
+          "Begründe die Grenze über fehlende Transparenz, unterschiedliche Preise oder Freiwilligkeit."
+        ],
+        "model": "Beim Thema Elektronik oder Kleidung kann ich erstens Geräte und Kleidung länger nutzen und reparieren lassen, zweitens mit der Klasse oder SMV eine Tauschbörse oder Informationsaktion starten und drittens über Petitionen oder Gespräche mit Abgeordneten politische Regeln für nachhaltige Lieferketten einfordern. Eine klare Grenze reinen Konsumverhaltens liegt darin, dass Einzelne nicht alle Produktionsbedingungen durchschauen können und sich teurere faire Produkte nicht jeder Haushalt gleich gut leisten kann – deshalb braucht es zusätzlich verbindliche Gesetze.",
+        "criteria": [
+          "Drei konkrete Einflussmöglichkeiten (Alltag, Schule/Gruppe, Politik) benannt",
+          "Handlungsfeld der Globalisierung sinnvoll einbezogen",
+          "Grenze reinen Konsumverhaltens überzeugend begründet"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion sagt ein Mitschüler: „Ob ich fair einkaufe oder weniger fliege, ändert in Deutschland bei acht Milliarden Menschen auf der Welt genau gar nichts.“ Formuliere eine differenzierte Antwort.",
+        "hints": [
+          "Nimm das Größenverhältnis ernst, zeige aber die Rolle von Vorbildern, Marktsignalen und politischem Engagement.",
+          "Stelle heraus, wie persönliches Handeln und gemeinsamer politischer Druck zusammenhängen."
+        ],
+        "model": "Richtig ist, dass eine einzelne Person allein den Weltmarkt nicht umsteuert – niemand sollte globale Krisen nur auf den Schultern Einzelner abladen. Falsch ist jedoch der Schluss, eigenes Verhalten sei bedeutungslos: Marktsignale entstehen immer aus vielen Einzelentscheidungen, und glaubwürdiges Engagement in Schule, Gemeinde und Politik beginnt bei eigenem konsequentem Handeln. Wer im Alltag bewusst entscheidet und dies mit Initiativen oder Forderungen nach fairen Gesetzen verbindet, verstärkt gesellschaftlichen Wandel deutlich.",
+        "criteria": [
+          "Berechtigten Kern des Einwands (Einzelner vs. Weltmarkt) anerkannt",
+          "Bedeutung von Summation, Vorbildwirkung und politischem Engagement dargelegt",
+          "Stimmiges, selbstreflektiertes Urteil zum eigenen Verhalten formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-staat-und-zivilgesellschaft-global",
+    "lb": 4,
+    "title": "Staatliche und zivilgesellschaftliche Akteure im Globalisierungsprozess",
+    "period": "LB 4 · Globalisierung verstehen und mitgestalten",
+    "intro": "Bei globalen Krisen wirken Ministerien wie das BMZ, kirchliche Hilfswerke und unabhängige NGOs wie Amnesty International oder Ärzte ohne Grenzen zusammen – mit ganz unterschiedlichen Stärken und Grenzen.",
+    "grundwissen": [
+      "BMZ (Entwicklungszusammenarbeit)",
+      "Nichtregierungsorganisation (NGO)",
+      "Kirchliche Hilfsorganisationen",
+      "Zivilgesellschaft"
+    ],
+    "paragraphs": [
+      "Um globale Herausforderungen wie Armut, Naturkatastrophen, medizinische Notlagen oder Menschenrechtsverletzungen zu bewältigen, reichen staatliche Maßnahmen oder private Spenden allein selten aus. Im Globalisierungsprozess greifen staatliche Akteure und Akteure der Zivilgesellschaft ineinander.",
+      "Auf staatlicher Seite koordiniert in Deutschland das Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) langfristige Entwicklungszusammenarbeit, schließt Regierungsabkommen mit Partnerländern, fördert Bildungs- und Infrastrukturprogramme und vertritt Deutschland in internationalen Gremien. Staaten verfügen über große finanzielle Mittel und können Gesetze sowie Abkommen vereinbaren, sind aber oft an diplomatische Rücksichten und Parlamentshaushalte gebunden.",
+      "Zur Zivilgesellschaft gehören Nichtregierungsorganisationen (NGOs) wie Amnesty International (Menschenrechtsbeobachtung und politische Kampagnen) oder Ärzte ohne Grenzen (unabhängige medizinische Nothilfe in Krisengebieten) sowie kirchliche Hilfsorganisationen (etwa Misereor, Brot für die Welt oder Caritas international). Sie arbeiten meist näher an den betroffenen Menschen vor Ort, können Regierungen offen kritisieren und leisten über lokale Partner schnelle Hilfe.",
+      "Zugleich stößt auch die Zivilgesellschaft an Grenzen: NGOs haben keine gesetzgebende Macht, hängen stark von Spenden oder Fördermitteln ab und erhalten in autoritären Staaten oft keinen Zugang. Erst ein kritisches, ergänzendes Zusammenspiel – staatliche Rahmenverträge plus zivilgesellschaftliche Kontrolle und Nothilfe vor Ort – schafft belastbare Gestaltungsspielräume."
+    ],
+    "takeaway": "Staatliche Entwicklungspolitik (z. B. BMZ) bietet langfristige Mittel und Verträge, während NGOs (z. B. Amnesty International, Ärzte ohne Grenzen) und kirchliche Hilfswerke unabhängig, kritisch und nah an Betroffenen arbeiten; erst ihr Zusammenspiel schließt Lücken.",
+    "sourceIds": [
+      "lehrplan",
+      "bmz",
+      "amnesty",
+      "msf",
+      "wiki-ngo",
+      "wiki-entwicklungspolitik"
+    ],
+    "figures": [
+      "akteureGlobalNetz"
+    ],
+    "lab": "akteureGlobalLab",
+    "kriterien": {
+      "title": "Kriterienkatalog · Staatliche und zivilgesellschaftliche Akteure vergleichen",
+      "steps": [
+        "Auftrag & Legitimation: Handelt ein Akteur demokratisch beauftragt für den Staat (z. B. BMZ) oder freiwillig aus der Zivilgesellschaft?",
+        "Finanzierung & Unabhängigkeit: Kommt das Geld aus Steuermitteln, Spenden oder gemischten Fördertöpfen – und welche Bindung folgt daraus?",
+        "Arbeitsweise: Setzt der Akteur auf Verträge/Gesetze, medizinische Nothilfe, langfristige Partnerschaften oder öffentliche Menschenrechtsberichte?",
+        "Gestaltungsgrenzen: Wo stoßen Diplomatie, Spendenabhängigkeit oder fehlender Zugang im Krisenland an Grenzen?"
+      ]
+    },
+    "quiz": {
+      "question": "Worin liegt eine typische Stärke zivilgesellschaftlicher Organisationen wie Amnesty International oder Ärzte ohne Grenzen im Vergleich zu staatlichen Ministerien?",
+      "answer": "Sie können unabhängig von diplomatischen Rücksichten Missstände öffentlich benennen und mit lokalen Partnern flexibel in Krisenregionen helfen.",
+      "wrong": [
+        "Sie dürfen ausländische Regierungen mit eigenen Streitkräften absetzen oder verbindliche Weltgesetze erlassen.",
+        "Sie finanzieren ihre gesamte Arbeit ohne Spenden direkt aus eigenen Steuern."
+      ],
+      "explanation": "NGOs besitzen keine staatliche Hoheitsgewalt, gewinnen aber gerade durch politische Unabhängigkeit, Spendenunterstützung und Vor-Ort-Netzwerke hohe Glaubwürdigkeit und Flexibilität."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Staatliche, kirchliche und unabhängige zivilgesellschaftliche Akteure unterscheiden",
+      "instruction": "Ordne vier typische Handlungsweisen globaler Akteure der passenden Gruppe zu.",
+      "categories": [
+        "Staatlicher Akteur (z. B. BMZ)",
+        "Kirchliche Hilfsorganisation",
+        "Unabhängige NGO (z. B. Amnesty / Ärzte ohne Grenzen)"
+      ],
+      "entries": [
+        {
+          "text": "Verhandelt langfristige Regierungsabkommen mit Partnerstaaten und stellt Steuermittel für Wasser- und Bildungsprogramme bereit.",
+          "target": 0,
+          "feedback": "Verträge zwischen Staaten und öffentliche Haushaltsmittel sind zentrale Instrumente des BMZ."
+        },
+        {
+          "text": "Dokumentiert weltweit Menschenrechtsverletzungen unabhängig von Regierungen und macht Druck auf Staaten über Öffentlichkeit und Briefaktionen.",
+          "target": 2,
+          "feedback": "Unabhängiges Monitoring und öffentlicher Einsatz für Menschenrechte kennzeichnen Organisationen wie Amnesty International."
+        },
+        {
+          "text": "Kooperiert langfristig mit örtlichen Kirchen- und Gemeindestrukturen für ländliche Entwicklung und Katastrophenvorsorge.",
+          "target": 1,
+          "feedback": "Kirchliche Hilfswerke arbeiten oft über dauerhaft verankerte lokale Partnernetzwerke vor Ort."
+        },
+        {
+          "text": "Entsendet in akuten Kriegen oder Epidemien medizinische Teams unabhängig von politischen Konfliktparteien.",
+          "target": 2,
+          "feedback": "Unparteiische medizinische Nothilfe steht im Zentrum von Organisationen wie Ärzte ohne Grenzen."
+        }
+      ],
+      "conclusion": "Staatliche Programme, kirchliche Partnernetze und unabhängige NGOs erfüllen sich gegenseitig ergänzende Aufgaben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche an einer globalen Herausforderung (z. B. medizinische Krisenhilfe oder Menschenrechtsschutz in Lieferketten) die Rolle eines staatlichen Akteurs (BMZ) mit der einer NGO (z. B. Ärzte ohne Grenzen oder Amnesty International).",
+        "hints": [
+          "Stelle Ressourcen, rechtliche Möglichkeiten und Arbeitsweisen gegenüber.",
+          "Zeige an deinem Beispiel, wie beide Akteure sich ergänzen."
+        ],
+        "model": "Bei einer schweren Naturkatastrophe oder Versorgungskrise kann das BMZ als staatliches Ministerium große Haushaltsmittel freigeben, bilaterale Hilfsabkommen schließen und langfristigen Wiederaufbau von Schulen oder Kliniken finanzieren; allerdings braucht staatliche Hilfe diplomatische Abstimmung und Zeit. Eine NGO wie Ärzte ohne Grenzen leistet dagegen dank Spendenfinanzierung und unabhängiger Teams sehr schnell medizinische Nothilfe direkt bei den Betroffenen, stößt aber bei dauerhafter Infrastruktur an finanzielle und rechtliche Grenzen. Erst gemeinsam decken Akuthilfe und langfristiger Wiederaufbau die Notlage wirksam ab.",
+        "criteria": [
+          "Rolle des BMZ (Verträge, Steuermittel, Langfristigkeit) korrekt dargestellt",
+          "Rolle einer konkreten NGO (Schnelligkeit, Unabhängigkeit, Spenden) präzise beschrieben",
+          "Ergänzendes Zusammenwirken am Beispiel nachvollziehbar erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Warum arbeiten manche internationale NGOs (wie Ärzte ohne Grenzen oder Amnesty International) bewusst ohne staatliche Gelder, während andere zivilgesellschaftliche Organisationen staatliche Projektzuschüsse des BMZ annehmen? Bewerte beide Strategien.",
+        "hints": [
+          "Prüfe das Spannungsverhältnis zwischen finanzieller Reichweite und politischer Unabhängigkeit bzw. Kritikfähigkeit.",
+          "Beziehe die Glaubwürdigkeit in Konfliktgebieten mit ein."
+        ],
+        "model": "Organisationen, die bewusst vollständig oder weitgehend auf staatliche Zuschüsse verzichten, schützen damit ihre politische Unabhängigkeit und Glaubwürdigkeit: In Konfliktgebieten akzeptieren Konfliktparteien medizinische Hilfe oft eher, wenn sie nicht mit einer fremden Regierung verknüpft ist, und Menschenrechtsorganisationen können Regierungen ohne Rücksicht auf Förderverträge scharf kritisieren. Andere Hilfswerke nehmen für langfristige Bildungs- oder Wasserprojekte gezielt öffentliche BMZ-Mittel an, weil sich große Infrastrukturprogramme allein aus Privatspenden kaum dauerhaft tragen ließen. Solange Transparenz und klare Prüfkriterien gelten, ist gerade diese Vielfalt verschiedener Strategien eine Stärke der Zivilgesellschaft.",
+        "criteria": [
+          "Ziel völliger Unabhängigkeit und Glaubwürdigkeit bei NGOs überzeugend erklärt",
+          "Nutzen staatlicher Projektförderung (Reichweite, Langfristigkeit) nachvollziehbar gewürdigt",
+          "Begründetes Urteil zum Nebeneinander beider Ansätze formuliert"
+        ]
+      }
+    }
+  }
+]

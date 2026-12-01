@@ -1,0 +1,963 @@
+[
+  {
+    "id": "pg9-politik-alltag-jugend",
+    "lb": 1,
+    "title": "Wo Politik deinen Alltag prägt",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Politik findet nicht nur in Parlamenten statt: Schulwege, Freizeitangebote, digitale Regeln und Taschengeld-Rahmenbedingungen hängen von politischen Entscheidungen ab.",
+    "review": "Wiederholung aus PuG 8 (LB 1 & 4): Jugendphase als Lebensphase und lokale Mitwirkung",
+    "grundwissen": [
+      "Politische Entscheidung",
+      "Betroffenheit",
+      "Lebenswelt",
+      "Gemeinwohl"
+    ],
+    "paragraphs": [
+      "Viele Jugendliche verbinden Politik zuerst mit Nachrichten aus Berlin oder dem Ausland. Tatsächlich greifen politische Beschlüsse täglich in deinen Alltag ein: Ob ein Schulbus rechtzeitig fährt, wie viel Geld eine Gemeinde für ein Jugendzentrum bereitstellt, welche Altersgrenze für einen Kinofilm gilt und welche Rechte du als Schülerin oder Schüler in der Schule hast, beruht auf Gesetzen, Verordnungen und Haushaltsbeschlüssen.",
+      "Politische Entscheidungen wirken dabei auf unterschiedlichen Ebenen: Die Kommune entscheidet über Radwege, Sportplätze und Jugendtreffs; der Freistaat Bayern regelt Schule und Bildung; der Bund beschließt Gesetze etwa zum Jugendschutz; internationale Vereinbarungen wie die UN-Kinderrechtskonvention setzen weltweite Schutzstandards. Wer untersucht, wie Politik Jugendliche betrifft, schaut deshalb nicht nur auf eine Ebene, sondern fragt: Wer entscheidet, wer profitiert und wer trägt die Kosten oder Einschränkungen?",
+      "Weil Jugendliche selbst von solchen Entscheidungen betroffen sind, gehört zu einer lebendigen Demokratie neben der „Politik für Jugendliche“ auch „Politik von Jugendlichen“. Wenn junge Menschen eigene Interessen formulieren, Umfragen in ihrer Altersgruppe auswerten oder Anträge im Schülerrat einbringen, verändern sie den Blick der Entscheidungsträger auf jugendliche Lebenswelten.",
+      "Gerade weil politische Maßnahmen verschiedene Gruppen unterschiedlich treffen – etwa Pendlerinnen, Autofahrer und jugendliche Radfahrende bei der Aufteilung von Verkehrsflächen –, geht es in der Politik fast immer darum, Interessen abzuwägen und tragfähige Kompromisse für das Gemeinwohl zu finden."
+    ],
+    "takeaway": "Politische Entscheidungen auf kommunaler, Landes-, Bundes- und internationaler Ebene prägen den Alltag Jugendlicher unmittelbar – deshalb sind eigene Interessenwahrnehmung und Abwägung entscheidend.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil",
+      "bpb-lexikon",
+      "wiki-politische-partizipation"
+    ],
+    "figures": [
+      "politikAlltagEbenen"
+    ],
+    "quiz": {
+      "question": "Warum greifen politische Entscheidungen auf mehreren Ebenen in den Alltag Jugendlicher ein?",
+      "answer": "Weil Zuständigkeiten wie Schulgebäude, Bildungspolitik, Jugendschutz und Kinderrechte auf Kommune, Land, Bund und internationale Ebene verteilt sind.",
+      "wrong": [
+        "Weil alle Regeln für Freizeit, Schule und Medien allein im Rathaus der Heimatgemeinde beschlossen werden.",
+        "Weil Jugendliche erst ab dem 18. Geburtstag überhaupt von Gesetzen und Haushaltsbeschlüssen betroffen sind."
+      ],
+      "explanation": "Jugendliche erleben Entscheidungen der Kommune (z. B. Jugendtreff, Radweg), des Landes (Schulrecht), des Bundes (Jugendschutzgesetz) und internationaler Abkommen parallel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Alltagssituationen der passenden politischen Ebene zuordnen",
+      "instruction": "Ordne vier konkrete Entscheidungen, die Jugendliche betreffen, der jeweils zuständigen Ebene zu.",
+      "categories": [
+        "Kommune",
+        "Freistaat Bayern",
+        "Bund / International"
+      ],
+      "entries": [
+        {
+          "text": "Ausbau der beleuchteten Fahrradabstellplätze am örtlichen Schulzentrum",
+          "target": 0,
+          "feedback": "Schulwege, örtliche Infrastruktur und kommunale Jugendeinrichtungen gestaltet die Gemeinde bzw. der Landkreis."
+        },
+        {
+          "text": "Festlegung der Stundentafel und der Lehrpläne für das bayerische Gymnasium",
+          "target": 1,
+          "feedback": "Bildung und Schulwesen liegen in Deutschland bei den Bundesländern – hier beim Freistaat Bayern."
+        },
+        {
+          "text": "Gesetzliche Altersgrenze von 18 Jahren für den Verkauf von Tabakwaren",
+          "target": 2,
+          "feedback": "Das Jugendschutzgesetz gilt bundesweit und wird vom Bund beschlossen."
+        },
+        {
+          "text": "Verpflichtung der Staaten in der UN-Kinderrechtskonvention, Kinder vor Ausbeutung zu schützen",
+          "target": 2,
+          "feedback": "Die UN-Kinderrechtskonvention ist ein internationales Völkerrechtsabkommen."
+        }
+      ],
+      "conclusion": "Wer ein jugendpolitisches Anliegen einbringen will, muss zuerst prüfen, auf welcher Ebene die Entscheidung tatsächlich fällt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Beispiele aus deinem Alltag, die auf politischen Entscheidungen beruhen, und erkläre jeweils, warum neben Erwachsenen auch Jugendliche ein Mitspracherecht haben sollten.",
+        "hints": [
+          "Wähle je ein Beispiel aus deinem unmittelbaren Umfeld (z. B. Busverbindung, Jugendtreff, Schulhof) und ein überregionales Thema (z. B. Jugendschutz, Schulregelungen).",
+          "Begründe das Mitspracherecht mit der direkten Betroffenheit und Alltagserfahrung von Jugendlichen."
+        ],
+        "model": "Ein sicheres Radwegenetz zur Schule hängt von kommunalen Beschlüssen zum Straßenbau und Haushalt ab; gesetzliche Regeln für digitale Plattformen oder Altersfreigaben stammen von Bundes- und Landesebene. Da Jugendliche diese Angebote und Regeln täglich nutzen, kennen sie reale Probleme vor Ort aus erster Hand. Wenn ihre Perspektive fehlt, können Entscheidungen an den tatsächlichen Bedürfnissen junger Menschen vorbeigehen.",
+        "criteria": [
+          "Zwei konkrete Alltagsbeispiele mit politischem Bezug genannt",
+          "Zuständige Ebenen (z. B. Kommune vs. Land/Bund) erkennbar unterschieden",
+          "Nachvollziehbare Begründung für jugendliches Mitspracherecht aus Betroffenheit"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt plant, ein ungenutztes Grundstück entweder als Parkplatz für Pendlerinnen und Pendler oder als offenen Sport- und Jugendtreff zu gestalten. Analysiere den Interessenkonflikt und entwickle ein begründetes Gestaltungsurteil.",
+        "hints": [
+          "Stelle die Interessen beider Gruppen sachlich gegenüber und benenne mögliche Folgen für Verkehr und Freizeit.",
+          "Prüfe, ob eine Kompromisslösung (z. B. Teilfläche, Parkpalette, zeitliche Nutzung) beiden Seiten teilweise gerecht wird."
+        ],
+        "model": "Während Berufstätige aus dem Umland auf verlässliche Parkmöglichkeiten angewiesen sind, fehlt Jugendlichen im Viertel oft ein kostenfreier Raum für Bewegung und Begegnung. Ein reiner Parkplatz würde die Aufenthaltsqualität senken, ein reiner Jugendplatz ohne Verkehrsalternative das Parkproblem verschärfen. Sinnvoll ist ein abgestufter Kompromiss: Auf dem Grundstück entsteht ein kompakter Jugend- und Sportbereich mit Lärmschutz, während Parkplätze am Ortsrand mit besserer Bus- oder Radanbindung verknüpft werden. So werden Schutz- und Beteiligungsbedürfnisse Jugendlicher ernst genommen, ohne Verkehrsfragen zu ignorieren.",
+        "criteria": [
+          "Konkurrierende Interessen (Pendler vs. Jugendliche) sachgerecht gegenübergestellt",
+          "Abwägung von Folgen und Gemeinwohl erkennbar",
+          "Begründetes Gestaltungsurteil mit konkretem Lösungsansatz formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-jugend-interesse-studien",
+    "lb": 1,
+    "title": "Politisches Interesse Jugendlicher: Alter, Sozialisation und Studien",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Interessieren sich Jugendliche heute weniger oder nur anders für Politik – und welche Rolle spielen Alter und soziales Umfeld dabei?",
+    "grundwissen": [
+      "Politisches Interesse",
+      "Politische Sozialisation",
+      "Engagement",
+      "Jugendstudie"
+    ],
+    "paragraphs": [
+      "Studien wie die Shell Jugendstudie untersuchen seit Jahrzehnten, wie stark sich junge Menschen in Deutschland für Politik interessieren und auf welche Weise sie sich engagieren. Dabei zeigt sich kein pauschales Desinteresse: Das politische Interesse schwankt über die Jahre, hängt aber deutlich vom Lebensalter und von der politischen Sozialisation ab.",
+      "Jüngere Teenager interessieren sich häufig zunächst für Themen aus ihrem direkten Umfeld – etwa Schule, Klima, Tier- oder Jugendschutz –, während mit steigendem Alter und zunehmender Betroffenheit von Ausbildung, Steuern oder Wahlen auch das Interesse an gesamtgesellschaftlichen Fragen wächst. Ebenso stark wirkt die Sozialisation: Wer in Familie, Freundeskreis oder Schule erlebt, dass über aktuelle Themen sachlich diskutiert wird und die eigene Meinung zählt, entwickelt eher ein stabiles politisches Interesse.",
+      "Wichtig ist zudem die Unterscheidung zwischen klassischem Parteienengagement und projektbezogenem Engagement. Viele Jugendliche meiden langfristige Gremien, engagieren sich aber aktiv in Klimainitiativen, der SMV, Jugendverbänden oder über digitale Kampagnen.",
+      "Damit Umfragen und Jugendstudien nicht falsch interpretiert werden, musst du genau hinsehen: Welche Altersgruppe wurde befragt? Wurde nach „Interesse an Politik“ allgemein oder nach konkreten Themen wie Umwelt und Bildung gefragt? Erst diese Fragen zeigen, was Zahlen wirklich aussagen."
+    ],
+    "takeaway": "Politisches Interesse Jugendlicher wächst oft mit dem Alter und hängt stark von politischer Sozialisation in Familie, Schule und Peergroup ab; Engagement zeigt sich häufig themen- statt parteibezogen.",
+    "sourceIds": [
+      "lehrplan",
+      "shell-jugend",
+      "bpb-lexikon",
+      "wiki-empirische-sozialforschung"
+    ],
+    "figures": [
+      "sozialisationInteresse"
+    ],
+    "lab": "jugendInteresseLabor",
+    "kriterien": {
+      "title": "Kriterienkatalog · Jugendstudien und Umfragen kritisch lesen",
+      "steps": [
+        "Stichprobe prüfen: Welche Altersgruppe, Schulformen und Stichprobengröße wurden befragt?",
+        "Fragestellung trennen: Wurde allgemein nach „Politik“ oder nach konkreten Sachthemen gefragt?",
+        "Sozialisation mitdenken: Werden Unterschiede nach Alter, Elternhaus und Bildung sichtbar?",
+        "Engagementformen unterscheiden: Werden neben Parteien auch Projekte, SMV und Online-Initiativen erfasst?"
+      ]
+    },
+    "quiz": {
+      "question": "Was zeigt der Begriff „Sozialisationsabhängigkeit“ beim politischen Interesse Jugendlicher?",
+      "answer": "Gesprächsklima in Familie, Schule und Freundeskreis beeinflusst stark, ob Jugendliche Politik als zugänglich und relevant erleben.",
+      "wrong": [
+        "Politisches Interesse wird ausschließlich durch das exakte Geburtsjahr biologisch festgelegt.",
+        "Nur Jugendliche, die bereits Mitglied einer Partei sind, besitzen eine politische Meinung."
+      ],
+      "explanation": "Politische Sozialisation beschreibt den Lernprozess durch Umfeld und Erfahrungen: Wo Diskussionen und Mitbestimmung erlebt werden, steigt meist auch das politische Interesse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Befunde einer Schülerumfrage richtig einordnen",
+      "instruction": "Untersuche die folgende fiktive Stufenumfrage und ordne die vier Auswertungssätze der passenden Kategorie zu.",
+      "dataTable": {
+        "title": "Fiktive Umfrage an einem bayerischen Gymnasium (n = 120, Modellwerte)",
+        "unit": "Anteil",
+        "rows": [
+          { "label": "Interesse an Politik allgemein (Klasse 7)", "value": 34 },
+          { "label": "Interesse an Politik allgemein (Klasse 10)", "value": 58 },
+          { "label": "Interesse an Klima-, Schul- oder Netzthemen", "value": 76 },
+          { "label": "Mitglied in einer Jugendpartei", "value": 4 }
+        ],
+        "note": "Angaben in Prozent (fiktives Unterrichtsbeispiel). Mehrere Antworten zu Themen und Engagement waren möglich."
+      },
+      "categories": [
+        "Beleg durch Tabelle",
+        "Fehlschluss / Übertreibung",
+        "Erklärungsansatz (Sozialisation)"
+      ],
+      "entries": [
+        {
+          "text": "Das allgemeine Politikinteresse liegt in Klasse 10 mit 58 % höher als in Klasse 7 mit 34 %.",
+          "target": 0,
+          "feedback": "Das zeigt den altersbezogenen Anstieg direkt aus den ablesbaren Modellwerten."
+        },
+        {
+          "text": "Weil nur 4 % in einer Jugendpartei sind, interessiert sich fast niemand für gesellschaftliche Themen.",
+          "target": 1,
+          "feedback": "Ein Fehlschluss: 76 % interessieren sich für konkrete Themen – Parteimitgliedschaft bildet Engagement allein nicht ab."
+        },
+        {
+          "text": "Schulische Politikprojekte und Gespräche zu Hause können erklären, warum höhere Jahrgänge Politik greifbarer finden.",
+          "target": 2,
+          "feedback": "Das ordnet den Unterschied sinnvoll durch Lern- und Sozialisationserfahrungen ein."
+        },
+        {
+          "text": "Konkrete Themen wie Klima, Schule und Netzpolitik erreichen deutlich mehr Jugendliche als die abstrakte Frage nach Politik.",
+          "target": 0,
+          "feedback": "Der Vergleich zwischen 76 % und 34 % bzw. 58 % belegt genau diesen Unterschied."
+        }
+      ],
+      "conclusion": "Gute Datenauswertung trennt strikt zwischen dem, was Zahlen direkt zeigen, unzulässigen Pauschalschlüssen und sozialwissenschaftlichen Erklärungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mithilfe der Begriffe „Altersabhängigkeit“ und „Sozialisationsabhängigkeit“, warum sich zwei gleichaltrige Neuntklässlerinnen unterschiedlich stark für Politik interessieren können.",
+        "hints": [
+          "Zeige kurz, was Jugendstudien zur Rolle von Alter und Umfeld beobachten.",
+          "Nenne ein konkretes Beispiel aus Familie, Schule oder Freundeskreis."
+        ],
+        "model": "Zwar steigt das politische Interesse im Durchschnitt mit dem Alter, doch gleichaltrige Jugendliche unterscheiden sich stark durch ihre politische Sozialisation. Wenn eine Jugendliche zu Hause regelmäßig Nachrichten diskutiert und in der SMV erlebt, dass Anträge etwas verändern, entsteht Interesse an Politik. Fehlt ein solcher Austausch im Umfeld oder wird Politik als fern erlebt, bleibt das Interesse trotz gleichen Alters oft geringer.",
+        "criteria": [
+          "Beide Begriffe (Alters- und Sozialisationsabhängigkeit) korrekt verwendet",
+          "Unterschiedliche Interessen bei gleichem Alter durch Sozialisation erklärt",
+          "Konkretes Umfeldbeispiel (Familie, Schule oder Peergroup) angeführt"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Zeitung steht die Schlagzeile: „Jugend unpolitisch – kaum noch Jugendliche in Parteien!“ Bewerte diese Aussage mithilfe der Unterscheidung zwischen parteiförmigem und themenbezogenem Engagement.",
+        "hints": [
+          "Prüfe die Schlagzeile kritisch auf verengte Kriterien.",
+          "Beziehe alternative Beteiligungsformen Jugendlicher und mögliche Datenlücken ein."
+        ],
+        "model": "Die Schlagzeile greift zu kurz, weil sie politisches Interesse ausschließlich an formaler Parteimitgliedschaft misst. Viele Jugendliche engagieren sich jedoch gezielt und zeitlich begrenzt für einzelne Themen – etwa in der Schülermitverantwortung, bei Klimainitiativen, in Vereinen oder über Petitionen. Wer nur Parteibücher zählt, übersieht reale Beteiligungsbereitschaft, muss aber ebenso prüfen, welche sozialen Gruppen sich tatsächlich einbringen und wo Hürden bestehen.",
+        "criteria": [
+          "Verengung der Schlagzeile auf Parteien klar kritisiert",
+          "Themen- und projektbezogenes Engagement mit Beispielen benannt",
+          "Differenziertes Sach- und Werturteil inklusive Grenzen oder Beteiligungshürden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-mitwirkung-jugendliche",
+    "lb": 1,
+    "title": "Mitwirkung Jugendlicher im demokratischen Staat",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Auch vor dem 18. Geburtstag bist du in unserer Demokratie nicht rechtlos: Welche offiziellen und informellen Wege stehen Jugendlichen offen?",
+    "grundwissen": [
+      "Partizipation",
+      "Schülermitverantwortung (SMV)",
+      "Jugendparlament",
+      "Landesschülerrat"
+    ],
+    "paragraphs": [
+      "Wer erst ab 18 Jahren an Landtags- oder Bundestagswahlen teilnehmen darf, fragt sich manchmal, ob Jugendliche vorher überhaupt etwas ausrichten können. Tatsächlich kennt der demokratische Staat eine ganze Reihe von Mitwirkungsmöglichkeiten für Kinder und Jugendliche – innerhalb der Schule, in der Gemeinde, auf Landesebene und durch freiwillige Initiativen.",
+      "In der Schule vertritt die Schülermitverantwortung (SMV) mit Klassensprecherinnen, Klassensprechern und Schülersprecherinnen die Interessen der Schülerschaft im Schulforum. In Bayern vernetzen sich gewählte Schülervertretungen über Bezirke bis hin zum Landesschülerrat, der das Kultusministerium bei wichtigen Schulfragen berät.",
+      "Auf kommunaler Ebene bieten viele bayerische Städte und Gemeinden Jugendparlamente, Jugendbeiräte oder Jugendforen an; außerdem verpflichtet das Sozialgesetzbuch (SGB VIII) Kommunen bei Planungen der Jugendhilfe zur Beteiligung junger Menschen. Daneben wirken junge Menschen über Vereine, den Bayerischen Jugendring (BJR), Bürgerversammlungen, Anhörungen oder Petitionen mit.",
+      "Jeder Mitwirkungsweg hat dabei eigene Handlungsspielräume und Grenzen: Ein Jugendparlament darf oft Anträge in den Stadtrat einbringen und erhält manchmal ein eigenes Projektbudget, besitzt aber meist kein direktes Abstimmungsrecht über den gesamten Gemeindehaushalt. Wer diese Unterschiede kennt, wählt gezielt das passende Instrument."
+    ],
+    "takeaway": "Jugendliche können schon vor der Volljährigkeit über SMV, Landesschülerrat, Jugendparlamente, Jugendverbände und Petitionen mitwirken; ihre Wirksamkeit hängt vom rechtlichen Gewicht des Gremiums ab.",
+    "sourceIds": [
+      "lehrplan",
+      "bjr",
+      "wiki-jugendparlament",
+      "wiki-landesschuelerrat"
+    ],
+    "figures": [
+      "mitwirkungStufen"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet ein kommunales Jugendparlament typischerweise vom gewählten Gemeinderat?",
+      "answer": "Es vertritt jugendliche Anliegen durch Anträge, Beratung oder eigene Projektbudgets, hat aber rechtlich nicht die volle Entscheidungsmacht des Gemeinderats.",
+      "wrong": [
+        "Es kann allein und ohne Zustimmung des Gemeinderats alle kommunalen Steuersätze festlegen.",
+        "Es darf nur einmal alle zehn Jahre über Schulferien in ganz Deutschland abstimmen."
+      ],
+      "explanation": "Jugendparlamente stärken Beteiligung und bringen jugendliche Perspektiven ins Rathaus, doch die verbindliche Beschlussfassung für die Gemeinde liegt verfassungsrechtlich beim gewählten Gemeinderat."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beteiligungsmöglichkeiten nach Ebene und Reichweite einordnen",
+      "instruction": "Ordne vier Wege der Jugendbeteiligung der passenden Institution und Wirkung zu.",
+      "categories": [
+        "Schule & Landesebene",
+        "Kommune vor Ort",
+        "Freiwillige Initiative"
+      ],
+      "entries": [
+        {
+          "text": "Antrag der Schülersprecherinnen im Schulforum zur Neugestaltung der Pausenordnung",
+          "target": 0,
+          "feedback": "Die SMV vertritt Schülerinnen und Schüler direkt innerhalb der Schulgemeinschaft."
+        },
+        {
+          "text": "Stellungnahme des Landesschülerrats zu geänderten Prüfungs- oder Unterrichtsregeln in Bayern",
+          "target": 0,
+          "feedback": "Der Landesschülerrat bündelt die Schülervertretung auf bayerischer Landesebene."
+        },
+        {
+          "text": "Rede- und Antragsrecht eines Jugendbeirats im Jugendhilfeausschuss einer Stadt",
+          "target": 1,
+          "feedback": "Jugendbeiräte und -parlamente sind direkt in der Kommunalpolitik verankert."
+        },
+        {
+          "text": "Gründung einer schulübergreifenden Projektgruppe für ein kostenloses Repair-Café im Stadtteil",
+          "target": 2,
+          "feedback": "Eigenständige Jugendinitiativen gestalten den Alltag direkt aus der Zivilgesellschaft heraus."
+        }
+      ],
+      "conclusion": "Schulische, kommunale und freiwillige Wege greifen ineinander – zusammen erweitern sie den politischen Handlungsspielraum Jugendlicher erheblich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle zwei offizielle Mitwirkungsmöglichkeiten für Jugendliche in Schule oder Kommune vor und erkläre jeweils eine konkrete Chance sowie eine Grenze.",
+        "hints": [
+          "Wähle z. B. SMV/Schulforum und ein kommunales Jugendparlament oder das Petitionsrecht.",
+          "Unterscheide zwischen Beratungs-/Antragsrecht und verbindlicher Entscheidungsgewalt."
+        ],
+        "model": "Über die SMV und das Schulforum können Schülerinnen und Schüler schulische Regeln, Projekttage oder Hausordnungsfragen direkt mit Lehrkräften und Eltern beraten; eine Grenze ist, dass gesetzliche Vorgaben des Kultusministeriums nicht vor Ort aufgehoben werden können. In einem kommunalen Jugendparlament gewinnen Jugendliche Gehör im Rathaus und verwalten oft ein eigenes Projektbudget, besitzen aber meist kein eigenes Stimmrecht über den gesamten Gemeindehaushalt.",
+        "criteria": [
+          "Zwei konkrete Beteiligungsformen Jugendlicher korrekt benannt",
+          "Jeweils eine realistische Chance herausgearbeitet",
+          "Rechtliche bzw. praktische Grenze sachgerecht beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion schlägt ein Jugendrat vor, für kommunale Jugendprojekte künftig ein verbindliches Vetorecht im Gemeinderat einzuführen. Erörtere Vor- und Nachteile dieses Vorschlags.",
+        "hints": [
+          "Bedenke das Ziel stärkerer Jugendbeteiligung einerseits und die demokratische Legitimation gewählter Räte andererseits.",
+          "Prüfe alternative Zwischenlösungen wie verpflichtende Anhörungen oder eigene Budgets."
+        ],
+        "model": "Ein verbindliches Vetorecht würde verhindern, dass Interessen junger Menschen im Gemeinderat einfach übergangen werden, und gäbe der Jugendbeteiligung spürbares Gewicht. Andererseits ist der Gemeinderat durch alle Wahlberechtigten demokratisch legitimiert und trägt die Gesamtverantwortung für den Haushalt – ein einzelnes Gremium ohne Gesamtverantwortung könnte wichtige Infrastrukturprojekte blockieren. Sinnvoller als ein volles Veto sind daher verpflichtende Anhörungen bei Jugendthemen, ein Rederecht im Rat und ein verlässliches eigenes Jugendbudget.",
+        "criteria": [
+          "Argumente für mehr Gewicht der Jugendbeteiligung abgewogen",
+          "Demokratische Legitimation und Gesamtverantwortung des Gemeinderats berücksichtigt",
+          "Eigenständiges, begründetes Urteil mit Alternativvorschlag formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-konfliktaustragung-methoden",
+    "lb": 1,
+    "title": "Methoden politischer Konfliktaustragung: Demonstration bis Online-Petition",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Wie tragen Bürgerinnen und Jugendliche politische Konflikte aus – und welche Chancen und Grenzen haben Demonstrationen, Petitionen oder Bürgerdialoge?",
+    "grundwissen": [
+      "Konfliktaustragung",
+      "Versammlungsfreiheit",
+      "Online-Petition",
+      "Bürgerdialog"
+    ],
+    "paragraphs": [
+      "In einer offenen Gesellschaft prallen unterschiedliche Interessen aufeinander – etwa bei der Frage, ob eine Buslinie gestrichen, ein Bolzplatz bebaut oder eine Schulregel geändert wird. Demokratische Politik unterdrückt solche Konflikte nicht, sondern regelt sie friedlich, öffentlich und innerhalb klarer Verfassungsgrenzen.",
+      "Zu den bekanntesten Methoden zählen Demonstrationen, offizielle Petitionen an Parlamente, Online-Petitionen auf Plattformen, Unterschriftenaktionen, Leserbriefe und moderierte Bürgerdialoge. Das Grundgesetz schützt diese Beteiligung ausdrücklich: Artikel 8 garantiert die Versammlungsfreiheit für friedliche Versammlungen ohne Waffen, Artikel 17 sichert allen – auch Jugendlichen – das Recht zu, sich schriftlich mit Bitten oder Beschwerden an Volksvertretungen zu wenden.",
+      "Dabei unterscheiden sich die Methoden stark in Aufwand, Sichtbarkeit und rechtlicher Verbindlichkeit. Eine Demonstration macht ein Anliegen unübersehbar in der Öffentlichkeit und erzeugt politischen Druck, löst aber allein noch keinen Detailkompromiss aus. Eine Online-Petition erreicht schnell tausende Unterschriften per Klick, besitzt aber außerhalb amtlicher Petitionsportale keine rechtliche Bindung und verleitet manchmal zu bloßem „Klick-Aktivismus“ ohne tiefere Debatte.",
+      "Demokratische Konfliktaustragung findet ihre Grenze dort, wo Gewalt angewendet, zu Hass aufgerufen oder der Rechtsstaat missachtet wird. Konstruktive Protestformen verbinden Aufmerksamkeit mit sachlichen Lösungsvorschlägen und Gesprächsbereitschaft."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 8 Abs. 1 und Art. 17",
+      "quote": "Alle Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und ohne Waffen zu versammeln. … Jedermann hat das Recht, sich einzeln oder in Gemeinschaft mit anderen schriftlich mit Bitten oder Beschwerden an die zuständigen Stellen und an die Volksvertretung zu wenden.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (Art. 8 Abs. 1 und Art. 17 GG)"
+    },
+    "takeaway": "Demonstrationen, Petitionen und Dialogformate machen Konflikte friedlich sichtbar; sie unterscheiden sich in Reichweite und Verbindlichkeit und sind an Gewaltfreiheit und Rechtsstaatlichkeit gebunden.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art8",
+      "gg-art17",
+      "wiki-demonstration",
+      "wiki-online-petition"
+    ],
+    "figures": [
+      "konfliktMethodenVergleich"
+    ],
+    "lab": "konfliktMethodenLab",
+    "quiz": {
+      "question": "Worin liegt ein wesentlicher Unterschied zwischen einer formellen Petition nach Art. 17 GG und einer privaten Online-Petition?",
+      "answer": "Eine formelle Petition richtet sich direkt an die Volksvertretung bzw. zuständige Stelle und muss geprüft und beantwortet werden; private Online-Petitionen erzeugen vor allem öffentlichen Druck.",
+      "wrong": [
+        "Private Online-Petitionen gelten automatisch als verbindliches Gesetz, sobald 100 Menschen klicken.",
+        "Formelle Petitionen nach dem Grundgesetz dürfen ausschließlich von Volljährigen eingereicht werden."
+      ],
+      "explanation": "Art. 17 GG gilt für jedermann – auch für Jugendliche – und verpflichtet den Petitionsausschuss zur Prüfung; private Plattformen sind rechtlich unverbindliche Unterschriftensammlungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Methoden der Konfliktaustragung nach Stärke und Grenze zuordnen",
+      "instruction": "Ordne die vier Aussagen den passenden politischen Methoden zu.",
+      "categories": [
+        "Demonstration",
+        "Formelle Petition",
+        "Online-Petition (Plattform)",
+        "Moderierter Bürgerdialog"
+      ],
+      "entries": [
+        {
+          "text": "Schafft hohe öffentliche Sichtbarkeit auf der Straße, verlangt aber Organisation und bleibt an Friedlichkeit gebunden.",
+          "target": 0,
+          "feedback": "Versammlungen nach Art. 8 GG machen Anliegen öffentlich sichtbar, sind aber kein direktes Gesetzgebungsinstrument."
+        },
+        {
+          "text": "Bietet ein verbrieftes Prüfungsrecht beim Landtags- oder Kommunalausschuss für jedermann.",
+          "target": 1,
+          "feedback": "Das Petitionsrecht nach Art. 17 GG garantiert Prüfung und Bescheid durch die zuständige Volksvertretung."
+        },
+        {
+          "text": "Ermöglicht schnelle digitale Unterstützung über große Entfernungen, birgt aber das Risiko geringer Verbindlichkeit.",
+          "target": 2,
+          "feedback": "Plattform-Petitionen bündeln Reichweite, entfalten jedoch nur politischen statt rechtlichen Druck."
+        },
+        {
+          "text": "Bringt Konfliktparteien und Fachleute an einen Tisch, erreicht aber oft weniger öffentliche Aufmerksamkeit.",
+          "target": 3,
+          "feedback": "Dialogformate suchen konkrete Kompromisse, erfordern aber Bereitschaft aller Seiten."
+        }
+      ],
+      "conclusion": "Keine Methode allein reicht für alle Konflikte – oft wirkt erst die Verbindung aus Öffentlichkeit, formaler Eingabe und sachlichem Dialog."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine angemeldete Demonstration mit einer Online-Petition am Beispiel der geplanten Schließung eines Jugendbads. Nenne je eine Chance und eine Grenze.",
+        "hints": [
+          "Achte auf öffentliche Sichtbarkeit, Mobilisierungsaufwand und rechtliche Verbindlichkeit.",
+          "Beziehe die verfassungsrechtliche Grundlage friedlichen Protests mit ein."
+        ],
+        "model": "Eine angemeldete Demonstration vor dem Rathaus nutzt das Grundrecht der Versammlungsfreiheit und zeigt durch präsente Bürgerinnen und Bürger, wie stark der Protest vor Ort verankert ist; ihre Grenze liegt im höheren Organisationsaufwand und darin, dass sie noch keinen Finanzierungsbeschluss ersetzt. Eine Online-Petition gewinnt schnell viele Unterstützerinnen und Unterstützer, ist aber rechtlich unverbindlich und ersetzt oft keine tiefergehende Auseinandersetzung.",
+        "criteria": [
+          "Demonstration und Online-Petition am Fallbeispiel konkret verglichen",
+          "Je eine Chance und eine Grenze pro Methode benannt",
+          "Friedlichkeit bzw. rechtliche Unverbindlichkeit korrekt berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einem Streit um eine Verkehrsberuhigung blockieren Aktivistinnen unangekündigt dauerhaft die Zufahrt eines Krankenhauses. Bewerte diese Konfliktform anhand demokratischer Spielregeln.",
+        "hints": [
+          "Trenne zwischen legitimer Meinungsäußerung bzw. Versammlungsfreiheit und der Gefährdung von Rechten Dritter.",
+          "Prüfe das Kriterium der Verhältnismäßigkeit und der Rechtsstaatlichkeit."
+        ],
+        "model": "Politischer Protest darf im Rechtsstaat spürbar und unbequem sein, solange er friedlich bleibt und elementare Rechtsgüter achtet. Eine Blockade einer Krankenhauszufahrt überschreitet diese Grenze jedoch deutlich, weil Leben und Gesundheit von Patientinnen und Patienten gefährdet werden und damit das Grundrecht anderer auf körperliche Unversehrtheit verletzt wird. Demokratische Konfliktaustragung muss daher auf legale, verhältnismäßige Protestformen wie angemeldete Kundgebungen an anderer Stelle, Petitionen oder Ratssitzungen ausweichen.",
+        "criteria": [
+          "Spannungsverhältnis zwischen Protestfreiheit und Rechten anderer (Gesundheit/Leben) erkannt",
+          "Grenze durch Rechtsstaatlichkeit und Verhältnismäßigkeit präzise begründet",
+          "Konstruktive demokratische Alternativen benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-grundgesetz-strukturprinzipien",
+    "lb": 1,
+    "title": "Das Grundgesetz: Vier Strukturprinzipien unserer Demokratie",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Welche vier tragenden Grundsätze machen die verfassungsmäßige Ordnung der Bundesrepublik Deutschland aus – und warum schützt das Grundgesetz sie besonders?",
+    "review": "Querverweis zu Geschichte 9: Deutschland und die Siegermächte 1945–1949 (Entstehung des Grundgesetzes)",
+    "grundwissen": [
+      "Demokratieprinzip",
+      "Bundesstaat",
+      "Rechtsstaat",
+      "Sozialstaat"
+    ],
+    "paragraphs": [
+      "Nach dem Scheitern der Weimarer Republik und der nationalsozialistischen Diktatur entwarf der Parlamentarische Rat 1948/49 das Grundgesetz (in Kraft getreten am 23. Mai 1949) als bewusste Antwort auf die Zerstörung von Freiheit und Recht. Artikel 20 des Grundgesetzes legt dafür die vier tragenden Strukturprinzipien (auch Staatsstrukturprinzipien) unseres Staates fest: Demokratie, Bundesstaat, Rechtsstaat und Sozialstaat – ergänzt um die Staatsform der Republik.",
+      "Das Demokratieprinzip bedeutet: „Alle Staatsgewalt geht vom Volke aus.“ Bürgerinnen und Bürger bestimmen durch freie, geheime Wahlen und Abstimmungen, wer auf Zeit regiert; Parlamente kontrollieren die Regierung, und Minderheiten bleiben geschützt. Das Bundesstaatsprinzip (Föderalismus) teilt staatliche Aufgaben zwischen Bund und den 16 Bundesländern auf, damit Macht nicht an einer Stelle gebündelt wird und Länder wie Bayern etwa Schule oder Polizei eigenständig gestalten.",
+      "Das Rechtsstaatsprinzip bindet Gesetzgebung, Verwaltung und Gerichte an Verfassung und Gesetz. Niemand darf willkürlich verurteilt werden; unabhängige Gerichte prüfen staatliches Handeln, und alle Eingriffe müssen verhältnismäßig sein. Das Sozialstaatsprinzip verpflichtet den Staat, für soziale Sicherheit, gerechte Lebenschancen und Schutz in Notlagen zu sorgen – etwa bei Krankheit, Arbeitslosigkeit oder Jugendhilfe.",
+      "Weil diese Strukturprinzipien unsere Freiheit dauerhaft sichern, schützt sie die Ewigkeitsklausel in Artikel 79 Absatz 3 GG: Selbst eine Zweidrittelmehrheit im Parlament darf Demokratie, Bundesstaat, Rechtsstaat, Sozialstaat oder die Menschenwürde nicht abschaffen."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 20 Abs. 1 bis 3",
+      "quote": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat. Alle Staatsgewalt geht vom Volke aus. … Die Gesetzgebung ist an die verfassungsmäßige Ordnung, die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (Art. 20 Abs. 1–3 GG)"
+    },
+    "takeaway": "Art. 20 GG verankert Demokratie, Bundesstaat, Rechtsstaat und Sozialstaat als unveränderliche Strukturprinzipien, die durch die Ewigkeitsklausel (Art. 79 Abs. 3 GG) vor einer Abschaffung geschützt sind.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art20",
+      "gg-art79",
+      "wiki-grundgesetz",
+      "wiki-staatsstruktur"
+    ],
+    "figures": [
+      "strukturprinzipienHaus"
+    ],
+    "quiz": {
+      "question": "Was bewirkt die Ewigkeitsklausel in Art. 79 Abs. 3 GG für die Strukturprinzipien aus Art. 20 GG?",
+      "answer": "Sie verbietet selbst verfassungsändernden Mehrheiten, die Grundprinzipien wie Demokratie, Bundesstaatlichkeit oder Menschenwürde abzuschaffen.",
+      "wrong": [
+        "Sie verhindert, dass jemals ein neues Gesetz zu Steuern, Umwelt oder Schulen verabschiedet werden darf.",
+        "Sie schreibt vor, dass eine einmal gewählte Regierung dauerhaft im Amt bleiben muss."
+      ],
+      "explanation": "Art. 79 Abs. 3 GG zieht aus der Geschichte der Weimarer Republik die Lehre, dass Demokratie und Grundwerte nicht auf legalem Weg beseitigt werden dürfen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verfassungsmerkmale dem richtigen Strukturprinzip zuordnen",
+      "instruction": "Ordne vier konkrete Regelungen des Staates den vier Strukturprinzipien des Art. 20 GG zu.",
+      "categories": [
+        "Demokratie",
+        "Bundesstaat",
+        "Rechtsstaat",
+        "Sozialstaat"
+      ],
+      "entries": [
+        {
+          "text": "Regelmäßige freie und geheime Wahlen sowie Kontrolle der Regierung durch das Parlament",
+          "target": 0,
+          "feedback": "Volkssouveränität und Herrschaft auf Zeit sind Kernelemente der Demokratie."
+        },
+        {
+          "text": "Aufteilung von Aufgaben zwischen dem Bund und den 16 Bundesländern wie Bayern",
+          "target": 1,
+          "feedback": "Das Bundesstaatsprinzip (Föderalismus) verteilt Macht vertikal zwischen Gesamtstaat und Ländern."
+        },
+        {
+          "text": "Unabhängige Gerichte überprüfen, ob Behörden und Polizei rechtmäßig gehandelt haben",
+          "target": 2,
+          "feedback": "Die Bindung aller staatlichen Gewalt an Gesetz und Recht ist das Herzstück des Rechtsstaats."
+        },
+        {
+          "text": "Staatliche Unterstützung für Familien, Jugendhilfe und Absicherung bei Arbeitslosigkeit",
+          "target": 3,
+          "feedback": "Der Sozialstaat gleicht soziale Risiken aus und sichert eine menschenwürdige Existenz."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel aller vier Strukturprinzipien macht unsere Verfassungsordnung stabil, freiheitlich und sozial."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in eigenen Worten die vier Strukturprinzipien des Art. 20 GG und veranschauliche eines davon mit einem konkreten Beispiel aus dem Alltag Jugendlicher.",
+        "hints": [
+          "Benenne Demokratie, Bundesstaat, Rechtsstaat und Sozialstaat jeweils in einem knappen Satz.",
+          "Beispielidee: Föderalismus bei den Schulferien oder Rechtsstaat bei einem Einspruch gegen einen Bußgeldbescheid."
+        ],
+        "model": "Im Grundgesetz stehen vier zentrale Strukturprinzipien: Nach dem Demokratieprinzip geht alle Staatsgewalt vom Volk aus und wird durch Wahlen und Parlamente ausgeübt. Das Bundesstaatsprinzip verteilt Aufgaben zwischen Bund und Bundesländern. Das Rechtsstaatsprinzip bindet Staat und Verwaltung an Recht und Gesetz und garantiert unabhängige Gerichte. Der Sozialstaat sorgt für Ausgleich und Unterstützung in Notlagen. Für Jugendliche zeigt sich etwa der Bundesstaat unmittelbar daran, dass Bayern eigene Schulferien und Lehrpläne festlegt.",
+        "criteria": [
+          "Alle vier Strukturprinzipien (Demokratie, Bundesstaat, Rechtsstaat, Sozialstaat) korrekt erklärt",
+          "Eindeutiges, passendes Alltagsbeispiel für Jugendliche gewählt",
+          "Zusammenhang zum Grundgesetz (Art. 20 GG) hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Vorschlag fordert, künftig alle 16 Bundesländer abzuschaffen und das Land zentral von einer einzigen Regierung zu lenken, weil das schneller wäre. Prüfe diesen Vorschlag anhand von Art. 20 und Art. 79 Abs. 3 GG.",
+        "hints": [
+          "Untersuche zunächst, welches Strukturprinzip betroffen ist und welchen Schutz Art. 79 Abs. 3 GG vorsieht.",
+          "Bewerte zusätzlich politisch, welchen Wert Machtteilung und regionale Nähe haben."
+        ],
+        "model": "Die vollständige Abschaffung der Bundesländer verstößt gegen das Bundesstaatsprinzip aus Art. 20 Abs. 1 GG und wäre durch die Ewigkeitsklausel in Art. 79 Abs. 3 GG unzulässig. Auch inhaltlich hat die Aufteilung der Staatsgewalt einen hohen Wert: Sie verhindert eine gefährliche Machtkonzentration an einer einzigen Stelle und erlaubt regional angepasste Lösungen, etwa in der Kultur- und Schulpolitik. Zwar kann Abstimmung zwischen Bund und Ländern Zeit kosten, doch der Schutz der Demokratie wiegt schwerer als bloße Schnelligkeit.",
+        "criteria": [
+          "Verfassungsrechtliche Unzulässigkeit über Art. 20 Abs. 1 und Art. 79 Abs. 3 GG erkannt",
+          "Sinn des Föderalismus (Machtbegrenzung, regionale Anpassung) gegen Effizienz abgewogen",
+          "Klares, normativ begründetes Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-menschenwuerde-grundrechte",
+    "lb": 1,
+    "title": "Menschenwürde und Grundrechte als unverzichtbare Basis",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Warum steht die Menschenwürde ganz am Anfang des Grundgesetzes – und wie schützen Grundrechte dich im Alltag gegenüber dem Staat?",
+    "grundwissen": [
+      "Menschenwürde",
+      "Grundrechte",
+      "Abwehrrechte",
+      "Grundrechtsbindung"
+    ],
+    "paragraphs": [
+      "„Die Würde des Menschen ist unantastbar.“ Dieser erste Satz des Grundgesetzes ist mehr als ein feierlicher Wunsch: Er bildet das ethische Fundament der gesamten Verfassung. Jeder Mensch besitzt allein durch sein Menschsein einen unbedingten Wert und darf niemals zum bloßen Objekt staatlicher Willkür erniedrigt werden.",
+      "Daraus folgen in Artikel 1 bis 19 des Grundgesetzes die Grundrechte. Sie sind vor allem Abwehrrechte der Bürgerinnen und Bürger gegen Übergriffe des Staates: Meinungs- und Pressefreiheit (Art. 5 GG), Versammlungsfreiheit (Art. 8 GG), Glaubensfreiheit (Art. 4 GG) oder Schutz der Privatsphäre bewahren einen freien Raum für deine persönliche Entfaltung.",
+      "Gleichzeitig unterscheiden wir Menschenrechte, die jedem Menschen in Deutschland zustehen (wie Menschenwürde oder Meinungsfreiheit), von Bürgerrechten, die an die deutsche Staatsangehörigkeit anknüpfen (wie das Wahlrecht in Art. 38 GG oder die Versammlungsfreiheit nach dem Wortlaut des Art. 8 GG, wobei einfaches Recht auch allen Einwohnerinnen und Einwohnern Versammlungen ermöglicht). Artikel 1 Absatz 3 GG stellt klar: Alle Grundrechte binden Gesetzgebung, Verwaltung und Gerichte unmittelbar als geltendes Recht.",
+      "Grundrechte gelten allerdings nicht grenzenlos. Wo deine Freiheit auf die Würde, die Ehre oder die Gesundheit eines anderen Menschen trifft – etwa bei Beleidigungen oder Drohungen im Netz –, müssen Gesetzgeber und Gerichte einen verhältnismäßigen Ausgleich zwischen den Rechten aller Beteiligten finden."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 1 Abs. 1 und 3",
+      "quote": "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt. … Die nachfolgenden Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (Art. 1 Abs. 1 und 3 GG)"
+    },
+    "takeaway": "Art. 1 GG macht die unantastbare Menschenwürde zur obersten Richtschnur und verpflichtet jede staatliche Gewalt unmittelbar auf die Grundrechte; Freiheitsrechte finden ihre Grenze an den Rechten anderer.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art1",
+      "gg-art5",
+      "klexikon-grundgesetz"
+    ],
+    "figures": [
+      "grundrechteSchutzschild"
+    ],
+    "quiz": {
+      "question": "Was bedeutet die Aussage in Art. 1 Abs. 3 GG, dass die Grundrechte „unmittelbar geltendes Recht“ sind?",
+      "answer": "Behörden, Polizei, Gerichte und Parlamente müssen Grundrechte direkt beachten – sie sind keine unverbindlichen Empfehlungen.",
+      "wrong": [
+        "Grundrechte gelten erst dann, wenn ein Bürger vorab einen schriftlichen Antrag im Rathaus stellt.",
+        "Nur der Bundespräsident muss die Grundrechte beachten, nicht aber Schulen oder Kommunen."
+      ],
+      "explanation": "Anders als reine Programmsätze verpflichten Grundrechte alle drei Staatsgewalten sofort und können vor Gericht eingeklagt werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Grundrechtsschutz und Schranken am Fallbeispiel prüfen",
+      "instruction": "Ordne vier Aussagen aus dem Alltag von Jugendlichen dem passenden Grundrechtsprinzip zu.",
+      "categories": [
+        "Schutz der Menschenwürde",
+        "Freiheits- & Abwehrrecht",
+        "Grenze durch Rechte anderer"
+      ],
+      "entries": [
+        {
+          "text": "Eine Schülerin veröffentlicht in der Schülerzeitung eine sachliche Kritik an fehlenden Fahrradständern.",
+          "target": 1,
+          "feedback": "Sachliche Kritik an Missständen ist durch die Meinungs- und Pressefreiheit in Art. 5 GG geschützt."
+        },
+        {
+          "text": "Ein Gesetz verbietet jede Form von Folter oder erniedrigender Behandlung durch Sicherheitskräfte.",
+          "target": 0,
+          "feedback": "Der Staat darf Menschen niemals zum bloßen Objekt erniedrigen – das schützt Art. 1 Abs. 1 GG absolut."
+        },
+        {
+          "text": "Ein Nutzer wird zur Rechenschaft gezogen, weil er eine Mitschülerin im Klassenchat mit Morddrohungen überzieht.",
+          "target": 2,
+          "feedback": "Die Meinungsfreiheit endet dort, wo Würde, Sicherheit und persönliche Rechte anderer verletzt werden."
+        },
+        {
+          "text": "Eine Behörde darf persönliche Daten von Jugendlichen nicht ohne klare gesetzliche Grundlage auswerten.",
+          "target": 1,
+          "feedback": "Grundrechte wirken als Abwehrrechte gegen unbefugte staatliche Eingriffe in die Privatsphäre."
+        }
+      ],
+      "conclusion": "Grundrechte schützen deinen Freiraum gegen den Staat, setzen aber gegenseitigen Respekt zwischen allen Menschen voraus."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel der Meinungsfreiheit (Art. 5 GG), warum Grundrechte einerseits unverzichtbar für das Zusammenleben in der Demokratie sind, andererseits aber Grenzen haben.",
+        "hints": [
+          "Zeige, wofür freie Meinungsäußerung in einer Demokratie nötig ist (Debatte, Kritik an Politik).",
+          "Benenne Beispiele für rechtliche Grenzen (Beleidigung, Verleumdung, Aufruf zu Gewalt)."
+        ],
+        "model": "Ohne Meinungsfreiheit nach Art. 5 GG könnten Bürgerinnen und Bürger Missstände nicht offen ansprechen, Politik nicht kritisieren und sich keine unabhängige Meinung bilden – Demokratie wäre unmöglich. Trotzdem gilt dieses Recht nicht schrankenlos: Beleidigungen, bewusste Falschbehauptungen über Personen oder Aufrufe zu Gewalt verletzen die Menschenwürde und die Persönlichkeitsrechte anderer und sind deshalb gesetzlich begrenzt.",
+        "criteria": [
+          "Bedeutung der Meinungsfreiheit für die Demokratie klar erläutert",
+          "Rechtliche Grenzen (z. B. Persönlichkeitsrechte, Ehre, Menschenwürde) konkret benannt",
+          "Zusammenhang zwischen Freiheit und Verantwortung erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Diskussion behauptet jemand: „Echte Demokratie heißt, dass die Mehrheit einfach alles beschließen darf – auch die Abschaffung der Grundrechte einer kleinen Minderheit.“ Nimm dazu begründet Stellung.",
+        "hints": [
+          "Unterscheide zwischen bloßer Mehrheitsherrschaft und einer wertgebundenen Demokratie unter dem Grundgesetz.",
+          "Nutze Art. 1 Abs. 1 und 3 GG sowie den Begriff der Menschenwürde als Prüfstein."
+        ],
+        "model": "Diese Behauptung verkennt den Charakter unserer Verfassung: Das Grundgesetz gründet auf einer wehrhaften, wertgebundenen Demokratie, nicht auf schrankenloser Mehrheitsherrschaft. Weil die Menschenwürde in Art. 1 GG unantastbar ist und alle Staatsgewalten unmittelbar an die Grundrechte gebunden sind, stehen auch Minderheiten unter unverzichtbarem Schutz. Eine Mehrheit darf deshalb niemandem Grundrechte willkürlich entziehen – sonst würde sie die Basis der Demokratie selbst zerstören.",
+        "criteria": [
+          "Unterschied zwischen Mehrheitsentscheid und verfassungsrechtlicher Schranke geklärt",
+          "Bezug auf Menschenwürde (Art. 1 GG) und Grundrechtsbindung hergestellt",
+          "Überzeugende demokratische Stellungnahme zum Minderheitenschutz formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-un-kinderrechte",
+    "lb": 1,
+    "title": "UN-Kinderrechtskonvention: Rechte von Kindern weltweit",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Welche besonderen Rechte stehen Kindern und Jugendlichen bis 18 Jahren weltweit zu – und wo klaffen Anspruch und Wirklichkeit auseinander?",
+    "grundwissen": [
+      "UN-Kinderrechtskonvention",
+      "Kindeswohl",
+      "Schutzrechte",
+      "Beteiligungsrechte"
+    ],
+    "paragraphs": [
+      "Am 20. November 1989 verabschiedeten die Vereinten Nationen das Übereinkommen über die Rechte des Kindes (UN-Kinderrechtskonvention, KRK). Fast alle Staaten der Erde – darunter Deutschland seit 1992 – haben diesen völkerrechtlichen Vertrag ratifiziert und sich verpflichtet, alle Menschen unter 18 Jahren besonders zu schützen und zu fördern.",
+      "Die 54 Artikel der Konvention lassen sich übersichtlich in drei Säulen gliedern: Schutzrechte (etwa Schutz vor Gewalt, Krieg, wirtschaftlicher Ausbeutung und gefährlicher Kinderarbeit), Förderrechte (Recht auf Gesundheit, sauberes Wasser, Bildung und Spiel) sowie Beteiligungsrechte (Recht auf Information, freie Meinungsäußerung und altersgemäße Anhörung bei Entscheidungen, die Kinder betreffen). Über allem steht das Prinzip des Kindeswohlvorrangs (Art. 3 KRK).",
+      "Zwischen völkerrechtlichem Anspruch und tatsächlicher Umsetzung bestehen weltweit erhebliche Unterschiede. Während viele Staaten Gesetze gegen Kinderarbeit und Schulpflicht verankert haben, arbeiten global weiterhin Millionen Minderjährige unter ausbeuterischen Bedingungen, fehlen vielerorts sichere Schulwege oder werden Mädchen vom Unterricht ausgeschlossen. Auch in wohlhabenden Ländern zeigen sich Defizite, etwa bei Kinderarmut, Bildungsungleichheit oder mangelnder Beteiligung in Kommunen.",
+      "Wer sich über die Lage in verschiedenen Staaten informiert und Ergebnisse – zum Beispiel in Form verständlicher Kindernachrichten – vorstellt, muss belastbare Quellen wie Berichte von UNICEF oder UN-Ausschüssen nutzen, Zahlen sauber prüfen und Lebenswirklichkeiten ohne Klischees erklären."
+    ],
+    "takeaway": "Die UN-Kinderrechtskonvention schützt alle Menschen unter 18 Jahren durch Schutz-, Förder- und Beteiligungsrechte unter dem Vorrang des Kindeswohls; ihre Umsetzung bleibt eine weltweite politische Aufgabe.",
+    "sourceIds": [
+      "lehrplan",
+      "unicef-kinderrechte",
+      "kinderrechte-de",
+      "wiki-kinderrechte",
+      "wiki-kinderarbeit",
+      "klexikon-kinderrechte"
+    ],
+    "figures": [
+      "kinderrechteSaeulen"
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog · Kindernachrichten zu Kinderrechten gestalten",
+      "steps": [
+        "Altersgerechte Sprache: Fachbegriffe wie Schutzrecht oder Ratifizierung kurz und anschaulich erklären.",
+        "Geprüfte Fakten nutzen: Seriöse Berichte (z. B. UNICEF, Kinderhilfswerke) heranziehen statt Gerüchte.",
+        "Konkretes Beispiel zeigen: An einem einzelnen Land oder Kinderrecht verdeutlichen, was verbessert werden muss.",
+        "Handlungsblick eröffnen: Benennen, was Staat, Hilfsorganisationen und Jugendliche selbst tun können."
+      ]
+    },
+    "quiz": {
+      "question": "Für wen gelten die Rechte der UN-Kinderrechtskonvention rechtlich?",
+      "answer": "Für alle Menschen bis zur Vollendung des 18. Lebensjahres, sofern das nationale Recht die Volljährigkeit nicht früher festlegt.",
+      "wrong": [
+        "Ausschließlich für Grundschulkinder bis zum zehnten Geburtstag.",
+        "Nur für Kinder in Staaten, die selbst noch kein eigenes Schulsystem aufgebaut haben."
+      ],
+      "explanation": "Artikel 1 der UN-Kinderrechtskonvention definiert grundsätzlich jeden Menschen unter 18 Jahren als Kind – Jugendrechte sind also Kinderrechte."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Artikel der Kinderrechtskonvention den drei Säulen zuordnen",
+      "instruction": "Ordne vier zentrale Rechte aus der UN-Kinderrechtskonvention der passenden Säule zu.",
+      "categories": [
+        "Schutzrecht",
+        "Förderrecht",
+        "Beteiligungsrecht"
+      ],
+      "entries": [
+        {
+          "text": "Schutz vor wirtschaftlicher Ausbeutung und gesundheitsgefährdender Kinderarbeit (Art. 32 KRK)",
+          "target": 0,
+          "feedback": "Hier steht die Abwehr von Gefahren, Gewalt und Ausbeutung im Vordergrund – ein klassisches Schutzrecht."
+        },
+        {
+          "text": "Recht auf unentgeltlichen Zugang zu Bildung und gesundheitlicher Versorgung (Art. 24 & 28 KRK)",
+          "target": 1,
+          "feedback": "Förderrechte schaffen die Voraussetzungen für gute Entwicklung und Zukunftschancen."
+        },
+        {
+          "text": "Recht, in allen das Kind berührenden Angelegenheiten gehört zu werden (Art. 12 KRK)",
+          "target": 2,
+          "feedback": "Art. 12 KRK verankert die aktive Teilhabe und Berücksichtigung der Meinung Jugendlicher."
+        },
+        {
+          "text": "Recht auf Schutz vor körperlicher und seelischer Gewalt sowie Missbrauch (Art. 19 KRK)",
+          "target": 0,
+          "feedback": "Der Schutz der Unversehrtheit gehört zu den grundlegenden Schutzrechten."
+        }
+      ],
+      "conclusion": "Erst das Zusammenwirken von Schutz, Förderung und Beteiligung sichert ein würdevolles Aufwachsen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die drei Säulen der UN-Kinderrechtskonvention (Schutz-, Förder- und Beteiligungsrechte) und nenne zu jeder Säule ein konkretes Beispiel.",
+        "hints": [
+          "Denke an Beispiele aus Schutz vor Ausbeutung, Zugang zu Schule/Gesundheit und Mitsprache.",
+          "Erwähne kurz das übergeordnete Prinzip des Kindeswohls."
+        ],
+        "model": "Die UN-Kinderrechtskonvention stellt das Kindeswohl in den Mittelpunkt und teilt sich in drei Gruppen: Schutzrechte bewahren Minderjährige unter anderem vor Gewalt und ausbeuterischer Kinderarbeit. Förderrechte sichern Entwicklungschancen, etwa durch das Recht auf Schulbildung und medizinische Versorgung. Beteiligungsrechte ermöglichen es Kindern und Jugendlichen, sich zu informieren, ihre Meinung frei zu äußern und bei Entscheidungen angehört zu werden – beispielsweise bei der Gestaltung eines Spielplatzes oder Schulprojekts.",
+        "criteria": [
+          "Alle drei Säulen (Schutz, Förderung, Beteiligung) zutreffend erklärt",
+          "Zu jeder Säule ein passendes konkretes Beispiel gegeben",
+          "Altersgrenze (unter 18 Jahren) bzw. Kindeswohlprinzip erwähnt"
+        ]
+      },
+      "2": {
+        "prompt": "Für eine Schülersendung (Kindernachrichten) sollst du erklären, warum trotz fast weltweiter Unterzeichnung der UN-Kinderrechtskonvention vielerorts noch Kinderrechte verletzt werden. Formuliere einen sachlichen, adressatengerechten Beitrag.",
+        "hints": [
+          "Erkläre verständlich, dass eine Unterschrift allein Gesetze vor Ort und wirtschaftliche Mittel noch nicht automatisch schafft.",
+          "Vermeide Panik oder Mitleidsklischees und benenne Kontroll- und Hilfsansätze."
+        ],
+        "model": "Fast jedes Land der Erde hat die UN-Kinderrechtskonvention unterschrieben – doch ein Vertrag auf Papier schützt noch kein Kind allein. In manchen Regionen fehlen Geld für kostenlose Schulen, sichere Arbeitsplätze für Eltern oder unabhängige Gerichte, die Verstöße bestrafen. In Krisen- und Kriegsgebieten brechen Schutzsysteme oft ganz zusammen. Deshalb überprüfen UN-Ausschüsse regelmäßig die Lage in jedem Land, während Hilfsorganisationen und Regierungen Bildung fördern und faire Lieferketten durchsetzen müssen.",
+        "criteria": [
+          "Ursachen für Umsetzungslücken (Ressourcen, fehlende Kontrollen, Krisen) sachlich erklärt",
+          "Adressatengerechte, verständliche Sprache im Stil von Kindernachrichten",
+          "Kontrolle oder Handlungsansätze zur Verbesserung der Umsetzung benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-jugendschutz-recht-medien",
+    "lb": 1,
+    "title": "Jugendschutz im Alltag und in den Medien (JuSchG, FSK, USK)",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Altersgrenzen für Film, Spiel, Alkohol oder Tabak wirken manchmal bevormundend – welchen Sinn haben sie, und wo stößt gesetzlicher Jugendschutz im Netz an Grenzen?",
+    "grundwissen": [
+      "Jugendschutzgesetz (JuSchG)",
+      "FSK",
+      "USK",
+      "Jugendmedienschutz"
+    ],
+    "paragraphs": [
+      "Jugendschutz soll Kinder und Jugendliche vor gesundheitlichen Schäden, Suchtrisiken und überfordernden Medieninhalten bewahren, ohne ihre Entwicklung zur Selbstständigkeit unnötig einzuengen. Deshalb steigen rechtliche Freigaben in Deutschland stufenweise mit dem Alter und berücksichtigen in manchen Situationen auch die Begleitung durch eine personensorgeberechtigte Person (meist die Eltern).",
+      "Im Jugendschutzgesetz (JuSchG) sind unter anderem Abgabegrenzen in der Öffentlichkeit geregelt: Nach § 10 JuSchG dürfen Tabakwaren und andere nikotinhaltige Erzeugnisse (auch E-Zigaretten) in der Öffentlichkeit überhaupt nicht an Kinder und Jugendliche unter 18 Jahren abgegeben werden. Nach § 9 JuSchG sind Branntwein und branntweinhaltige Getränke erst ab 18 Jahren erlaubt; Bier, Wein und Sekt dürfen erst ab 16 Jahren abgegeben werden – Jugendliche ab 14 Jahren dürfen sie nur in Begleitung einer personensorgeberechtigten Person konsumieren.",
+      "Im Medienbereich prüfen die Freiwillige Selbstkontrolle der Filmwirtschaft (FSK) für Filme und die Unterhaltungssoftware Selbstkontrolle (USK) für digitale Spiele Altersfreigaben nach den Stufen 0, 6, 12, 16 und 18 Jahren. Bei Kinofilmen ab 12 Jahren erlaubt die sogenannte Parental Guidance-Regel den Besuch bereits ab 6 Jahren, wenn eine personensorgeberechtigte Person begleitet. Für Online-Angebote gelten zusätzlich der Jugendmedienschutz-Staatsvertrag (JMStV) und die Aufsicht durch die Kommission für Jugendmedienschutz (KJM).",
+      "Während Ladentheken und Kinokassen früher Altersgrenzen leicht kontrollieren konnten, stehen staatliche Regeln in sozialen Netzwerken vor neuen Herausforderungen: Algorithmische Feeds, Falschmeldungen, Gewaltvideos oder versteckte Kaufanreize lassen sich über reine Altersabfragen per Klick kaum aufhalten. Deshalb braucht gesetzlicher Jugendschutz immer eine Ergänzung durch eigene Medienkompetenz und kritische Reflexion."
+    ],
+    "takeaway": "Altersgrenzen im JuSchG (Tabak/Spirituosen 18, Bier/Wein 16), FSK und USK schützen Gesundheit und Entwicklung stufenweise; im Netz muss gesetzlicher Jugendschutz durch eigene Medienkompetenz ergänzt werden.",
+    "sourceIds": [
+      "lehrplan",
+      "juschg",
+      "fsk",
+      "usk",
+      "kjm",
+      "wiki-jugendschutz",
+      "wiki-jugendmedienschutz"
+    ],
+    "figures": [
+      "jugendschutzAltersstufen"
+    ],
+    "lab": "jugendschutzPruefer",
+    "quiz": {
+      "question": "Welche Regelung gilt nach § 10 JuSchG für Tabak- und nikotinhaltige Produkte in der Öffentlichkeit?",
+      "answer": "Sie dürfen an Personen unter 18 Jahren weder abgegeben noch darf ihnen der Konsum in der Öffentlichkeit gestattet werden.",
+      "wrong": [
+        "Sie dürfen bereits ab 14 Jahren frei gekauft werden, sofern ein Freund über 16 dabei ist.",
+        "Die Altersgrenze für Tabak liegt wie bei Bier und Wein bei 16 Jahren."
+      ],
+      "explanation": "Während Bier, Wein und Sekt ab 16 Jahren freigegeben sind, gilt für Tabak, E-Zigaretten und Spirituosen in Deutschland ein striktes Abgabe- und Konsumverbot unter 18 Jahren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rechtliche Jugendschutz-Regeln auf konkrete Fälle anwenden",
+      "instruction": "Ordne vier Alltagssituationen rechtlich nach JuSchG, FSK und USK ein.",
+      "categories": [
+        "Erlaubt",
+        "Nur mit personensorgeberechtigter Begleitung",
+        "Rechtlich nicht erlaubt"
+      ],
+      "entries": [
+        {
+          "text": "Eine 16-Jährige kauft im Supermarkt Tabakzigaretten für eine Party.",
+          "target": 2,
+          "feedback": "Nach § 10 JuSchG ist die Abgabe von Tabakwaren an alle Personen unter 18 Jahren verboten."
+        },
+        {
+          "text": "Ein 10-Jähriger geht zusammen mit seiner Mutter ins Kino zu einem Film mit FSK 12.",
+          "target": 1,
+          "feedback": "Bei Filmen ab 12 Jahren greift die gesetzliche Begleitregelung ab 6 Jahren in Begleitung einer personensorgeberechtigten Person."
+        },
+        {
+          "text": "Ein 15-Jähriger möchte an der Kasse ein Spiel mit USK-16-Kennzeichnung kaufen.",
+          "target": 2,
+          "feedback": "Altersfreigaben der USK sind gesetzlich verbindliche Abgabegrenzen – ohne Ausnahme an der Kasse."
+        },
+        {
+          "text": "Eine 16-Jährige bestellt im Restaurant eine Apfelschorle oder ein Glas Wein.",
+          "target": 0,
+          "feedback": "Nach § 9 JuSchG sind Bier, Wein und Sekt ab 16 Jahren erlaubt (alkoholfreie Getränke ohnehin)."
+        }
+      ],
+      "conclusion": "Das Jugendschutzgesetz verbindet feste Schutzgrenzen bei Suchtmitteln und Medien mit schrittweiser Verantwortung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Sinn von Altersgrenzen im Jugendschutz am Beispiel von Alkohol/Tabak (§§ 9 und 10 JuSchG) sowie Medienfreigaben (FSK/USK) und gib an, warum die Grenzen unterschiedlich hoch ausfallen.",
+        "hints": [
+          "Vergleiche das Sucht- und Gesundheitsrisiko junger Körper mit schrittweiser Selbstverantwortung.",
+          "Nenne die wichtigsten Altersstufen (16 vs. 18 im JuSchG, FSK/USK-Stufen)."
+        ],
+        "model": "Altersgrenzen im Jugendschutz sollen verhindern, dass Kinder und Jugendliche dauerhafte Gesundheitsschäden erleiden oder von Medieninhalten überfordert werden, bevor sie Risiken sicher einschätzen können. Weil Nikotin und hochprozentiger Alkohol besonders stark süchtig machen und ein wachsendes Gehirn schädigen, liegt die Grenze nach §§ 9 und 10 JuSchG bei 18 Jahren, bei Bier und Wein bei 16 Jahren. FSK und USK stufen Filme und Spiele feiner (0, 6, 12, 16, 18 Jahre), damit Jugendliche Medien Schritt für Schritt altersgemäß nutzen lernen.",
+        "criteria": [
+          "Schutzzweck (Gesundheits-, Sucht- und Entwicklungsschutz) klar erläutert",
+          "Rechtliche Stufen (JuSchG 16/18 sowie FSK/USK) korrekt genannt",
+          "Unterschiedliche Höhen der Grenzen schlüssig begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Im historischen Vergleich fiel früher auf, dass strenge Regeln vor allem für Kino, Printmedien und Kneipen galten, während heute soziale Netzwerke den Alltag prägen. Beurteile, wie wirksamer Jugendschutz im digitalen Raum gestaltet sein sollte.",
+        "hints": [
+          "Zeige die Schwäche rein technischer Klick-Bestätigungen („Ich bin über 16“).",
+          "Verbinde gesetzliche Pflichten für Plattformen (z. B. Meldewege, altersgerechte Voreinstellungen) mit eigener Medienreflexion."
+        ],
+        "model": "Alte Zugangsbeschränkungen an Kassen oder im Kino lassen sich nicht eins zu eins auf internationale Internetplattformen übertragen, weil einfache Altersabfragen leicht umgangen werden. Ein wirksamer moderner Jugendschutz darf deshalb weder auf Verbote verzichten noch alles allein auf Jugendliche abwälzen: Er braucht klare gesetzliche Pflichten für Plattformbetreiber – etwa sichere Standardeinstellungen, Meldeverfahren und konsequente Kontrolle durch die KJM – und zugleich starke Medienbildung, damit Jugendliche Manipulation, Suchtdesign und problematische Inhalte selbst erkennen und meiden.",
+        "criteria": [
+          "Grenzen klassischer Zugangskontrollen im Vergleich zum digitalen Raum herausgearbeitet",
+          "Zusammenspiel aus staatlicher Plattformregulierung und individueller Medienkompetenz dargestellt",
+          "Ausgewogenes, begründetes Urteil für eigenes Handeln und Politik formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-lokale-jugendpolitik",
+    "lb": 1,
+    "title": "Lokale Jugendpolitik: Akteure, Themen und Expertenbefragung",
+    "period": "LB 1 · Politik für Jugendliche, Politik von Jugendlichen",
+    "intro": "Wer gestaltet Jugendpolitik direkt in deinem Landkreis oder deiner Stadt – und wie bereitest du eine professionelle Expertenbefragung dazu vor?",
+    "grundwissen": [
+      "Jugendamt",
+      "Lokale Jugendpolitik",
+      "Expertenbefragung",
+      "Öffentlichkeitsarbeit"
+    ],
+    "paragraphs": [
+      "Lokale Jugendpolitik entscheidet darüber, welche Treffpunkte, Beratungsstellen, Ferienprogramme, Sportmöglichkeiten und Beteiligungsformate es für junge Menschen vor Ort gibt. Zu den wichtigsten Akteuren zählen das kommunale Jugendamt (auf Grundlage des SGB VIII), gewählte Jugendparlamente, Stadt- und Kreisjugendringe unter dem Dach des Bayerischen Jugendrings (BJR) sowie auf bayerischer Schul- und Landesebene der Landesschülerrat.",
+      "Während Jugendämter beispielsweise für Jugendarbeit, Schulsozialarbeit, Kinderschutz und Förderung von Vereinen zuständig sind, vertreten Jugendringe und Jugendparlamente die Interessen junger Menschen gegenüber Stadtrat, Kreistag und Bürgermeisterin oder Landrat. Aktuelle Herausforderungen liegen oft in der Finanzierung freiwilliger Jugendräume, bezahlbarer Mobilität im ländlichen Raum, digitaler Infrastruktur an Schulen und psychosozialen Beratungsangeboten.",
+      "Um solche Fragen fundiert zu untersuchen, eignet sich eine strukturierte Expertenbefragung – etwa mit der Jugendbeauftragten der Gemeinde, einer Mitarbeiterin des Jugendamts oder dem Vorsitzenden des Jugendparlaments. Im Unterschied zu einem spontanen Plausch erfordert eine Expertenbefragung klare Leitfragen, vorab vereinbarte Rahmenbedingungen (Einverständnis zur Veröffentlichung, Tonmitschnitt oder Protokoll) und eine sorgfältige Nachprüfung von Fakten.",
+      "Die Ergebnisse lassen sich anschließend als sachlicher Artikel für die Schülerzeitung oder einen Schulblog aufbereiten: Ein guter Beitrag nennt die Rolle der befragten Person, trennt wörtliche Zitate sauber von eigener Einordnung und zeigt verständlich, welche Handlungsmöglichkeiten für Jugendliche vor Ort bestehen."
+    ],
+    "takeaway": "In der lokalen Jugendpolitik wirken Jugendamt, Jugendparlamente, Jugendringe (BJR) und Schülerräte zusammen; eine gute Expertenbefragung verlangt klare Leitfragen, Faktenprüfung und saubere Präsentation.",
+    "sourceIds": [
+      "lehrplan",
+      "sgb8",
+      "bjr",
+      "wiki-jugendamt",
+      "wiki-jugendparlament",
+      "wiki-landesschuelerrat"
+    ],
+    "figures": [
+      "jugendpolitikAkteure"
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog · Leitfaden für eine Expertenbefragung in der lokalen Jugendpolitik",
+      "steps": [
+        "Rolle klären: Zuständigkeit der befragten Person (z. B. Jugendamt vs. Jugendparlament) vorab recherchieren.",
+        "Offene Leitfragen stellen: Nach konkreten Herausforderungen, Haushaltsgrenzen und Beispielen fragen statt bloßer Ja/Nein-Fragen.",
+        "Rechte beachten: Einwilligung für Notizen, Zitate und Veröffentlichung vor dem Gespräch einholen.",
+        "Trennscharf auswerten: Aussagen der Expertin oder des Experten sichtbar von eigener Bewertung im Blog oder Artikel abgrenzen."
+      ]
+    },
+    "quiz": {
+      "question": "Welche Aufgabe unterscheidet das kommunale Jugendamt von einem freiwilligen Jugendparlament?",
+      "answer": "Das Jugendamt ist eine gesetzlich verankerte Fachbehörde (SGB VIII) für Jugendhilfe, Beratung und Kinderschutz; ein Jugendparlament ist eine politische Interessenvertretung Jugendlicher.",
+      "wrong": [
+        "Das Jugendamt wird geheim von Schülerinnen und Schülern gewählt und entwirft schulische Lehrpläne.",
+        "Ein Jugendparlament darf im Auftrag des Bundes Familiengerichte einberufen."
+      ],
+      "explanation": "Jugendamt und Jugendparlament ergänzen sich: Das Jugendamt erfüllt gesetzliche Aufgaben der Kinder- und Jugendhilfe, während Jugendparlamente jugendliche Anliegen politisch bündeln."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Fünf Schritte einer Expertenbefragung sinnvoll ordnen",
+      "instruction": "Bringe die Phasen einer schulischen Expertenbefragung zur lokalen Jugendpolitik in die richtige zeitliche Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1. Thema eingrenzen und Zuständigkeit passender Akteure vor Ort recherchieren",
+          "target": 0,
+          "feedback": "Ohne Vorwissen über Aufgaben von Jugendamt, Kommune oder Jugendparlament gehen Fragen am Kern vorbei."
+        },
+        {
+          "text": "2. Interviewanfrage stellen, offenen Fragenleitfaden entwickeln und Einwilligung klären",
+          "target": 1,
+          "feedback": "Eine strukturierte Vorbereitung sichert offene Antworten und rechtlich saubere Zitate."
+        },
+        {
+          "text": "3. Gespräch sachlich führen, gezielt nachfragen und Aussagen protokollieren",
+          "target": 2,
+          "feedback": "Aktives Zuhören und Nachfragen klären Widersprüche oder fehlende Details direkt im Gespräch."
+        },
+        {
+          "text": "4. Antworten anhand weiterer Daten prüfen und Zitate ggf. zur Freigabe vorlegen",
+          "target": 3,
+          "feedback": "Die Gegenprüfung verhindert Missverständnisse und erhöht die journalistische Genauigkeit."
+        },
+        {
+          "text": "5. Ergebnisse für Schülerzeitung oder Blog verständlich veröffentlichen",
+          "target": 4,
+          "feedback": "Erst die Veröffentlichung macht Herausforderungen und Beteiligungswege in der Schulgemeinschaft sichtbar."
+        }
+      ],
+      "conclusion": "Mit klarer Vorbereitung, fairer Gesprächsführung und Gegenprüfung wird aus einer Befragung ein verlässlicher Beitrag."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle zwei Akteure der lokalen oder bayerischen Jugendpolitik kurz vor und formuliere drei offene Interviewfragen, mit denen du ein aktuelles Jugendproblem in deiner Gemeinde untersuchen würdest.",
+        "hints": [
+          "Wähle z. B. das Jugendamt und das Jugendparlament bzw. den Stadt-/Kreisjugendring.",
+          "Vermeide reine Ja/Nein-Fragen und frage gezielt nach Ursachen, Finanzierung und Beteiligungschancen."
+        ],
+        "model": "In der lokalen Jugendpolitik nimmt das kommunale Jugendamt gesetzliche Aufgaben der Kinder- und Jugendhilfe nach dem SGB VIII wahr, während ein Jugendparlament oder Jugendring Anliegen junger Menschen in die Kommunalpolitik trägt. Geeignete Interviewfragen lauten: 1. Welche Themen nennen Jugendliche in unserer Kommune derzeit als besonders dringlich? 2. Woran scheitern jugendpolitische Ideen vor Ort am häufigsten – eher an Finanzen, Recht oder fehlender Beteiligung? 3. Wie können Schülerinnen und Schüler der neunten Klasse ihr Anliegen am wirksamsten einbringen?",
+        "criteria": [
+          "Zwei relevante Akteure mit ihren unterschiedlichen Aufgaben zutreffend beschrieben",
+          "Drei offene, zielgerichtete Interviewfragen formuliert",
+          "Bezug zur lokalen Jugendpolitik klar erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Expertenbefragung behauptet ein Kommunalpolitiker pauschal: „Wir brauchen keinen offenen Jugendtreff, weil junge Leute heute ohnehin nur zu Hause am Handy sitzen.“ Entwirf eine sachliche journalistische Einordnung für einen Schulblog.",
+        "hints": [
+          "Stelle der Behauptung Erkenntnisse über Freizeitbedürfnisse, unterschiedliche Lebenslagen und soziale Ungleichheit entgegen.",
+          "Bleibe fair im Ton, trenne Zitat von Kritik und benenne, welche empirischen Daten fehlen."
+        ],
+        "model": "Im Interview lehnte der Politiker einen offenen Jugendtreff mit dem Verweis ab, Jugendliche verbrächten ihre Freizeit ohnehin nur am Smartphone. Diese Einschätzung greift jedoch zu kurz: Sie stützt sich auf ein Klischee statt auf eine aktuelle Befragung der Jugendlichen vor Ort. Studien zur Lebenswelt junger Menschen zeigen, dass reale Treffpunkte außerhalb von Schule und Elternhaus gerade für soziale Kontakte und für Jugendliche aus beengten Wohnverhältnissen wichtig bleiben. Bevor ein Treffpunkt gestrichen wird, müsste die Gemeinde deshalb konkrete Nutzungszahlen und eine echte Jugendbefragung vorlegen.",
+        "criteria": [
+          "Zitat sauber wiedergegeben und klar von der eigenen Einordnung getrennt",
+          "Pauschales Klischee mit sozialwissenschaftlichen Argumenten und fehlenden Belegen entkräftet",
+          "Sachlicher Ton eines Zeitungs- oder Blogbeitrags getroffen"
+        ]
+      }
+    }
+  }
+]

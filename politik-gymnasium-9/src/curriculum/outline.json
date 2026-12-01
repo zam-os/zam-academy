@@ -1,0 +1,413 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "LB 1",
+      "hours": "ca. 18 Std.",
+      "title": "Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "shortTitle": "Jugend & Grundgesetz",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l8 4v5c0 5-3.4 8.5-8 10-4.6-1.5-8-5-8-10V7l8-4Z\"/><path d=\"M9 12l2 2 4-4\"/></svg>"
+    },
+    {
+      "lb": 2,
+      "code": "LB 2",
+      "hours": "ca. 14 Std.",
+      "title": "Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "shortTitle": "Wandel & Gleichheit",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v18\"/><path d=\"M5 7h14\"/><path d=\"M5 7l-2.5 6a3.5 3.5 0 0 0 5 0L5 7Z\"/><path d=\"M19 7l-2.5 6a3.5 3.5 0 0 0 5 0L19 7Z\"/><path d=\"M8 21h8\"/></svg>"
+    },
+    {
+      "lb": 3,
+      "code": "LB 3",
+      "hours": "ca. 14 Std.",
+      "title": "Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "shortTitle": "Kommune & Bayern",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h18\"/><path d=\"M5 10V19M10 10V19M14 10V19M19 10V19\"/><path d=\"M3 19h18\"/><path d=\"M3 10l9-6 9 6\"/></svg>"
+    },
+    {
+      "lb": 4,
+      "code": "LB 4",
+      "hours": "ca. 10 Std.",
+      "title": "Globalisierung verstehen und mitgestalten",
+      "shortTitle": "Globalisierung",
+      "icon": "<svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18\"/><path d=\"M12 3a14 14 0 0 1 0 18\"/><path d=\"M12 3a14 14 0 0 0 0 18\"/></svg>"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB Bayern · LehrplanPLUS Politik und Gesellschaft 9 (SWG)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/pug"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB Bayern · Fachprofil Politik und Gesellschaft Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/pug"
+    },
+    {
+      "id": "bpb-lexikon",
+      "label": "bpb · Das Politiklexikon",
+      "url": "https://www.bpb.de/kurz-knapp/lexika/politiklexikon/"
+    },
+    {
+      "id": "bpb-soziale-situation",
+      "label": "bpb · Die soziale Situation in Deutschland",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/soziale-situation-in-deutschland/"
+    },
+    {
+      "id": "bpb-globalisierung",
+      "label": "bpb · Globalisierung (Zahlen und Fakten)",
+      "url": "https://www.bpb.de/kurz-knapp/zahlen-und-fakten/globalisierung/"
+    },
+    {
+      "id": "shell-jugend",
+      "label": "Shell · Shell Jugendstudie 2024",
+      "url": "https://www.shell.de/ueber-uns/initiativen/shell-jugendstudie-2024.html"
+    },
+    {
+      "id": "gg-art1",
+      "label": "Grundgesetz · Art. 1 (Menschenwürde und Grundrechtsbindung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_1.html"
+    },
+    {
+      "id": "gg-art3",
+      "label": "Grundgesetz · Art. 3 (Gleichheit vor dem Gesetz)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_3.html"
+    },
+    {
+      "id": "gg-art5",
+      "label": "Grundgesetz · Art. 5 (Meinungs- und Pressefreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_5.html"
+    },
+    {
+      "id": "gg-art8",
+      "label": "Grundgesetz · Art. 8 (Versammlungsfreiheit)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_8.html"
+    },
+    {
+      "id": "gg-art17",
+      "label": "Grundgesetz · Art. 17 (Petitionsrecht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_17.html"
+    },
+    {
+      "id": "gg-art20",
+      "label": "Grundgesetz · Art. 20 (Strukturprinzipien der Demokratie)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_20.html"
+    },
+    {
+      "id": "gg-art28",
+      "label": "Grundgesetz · Art. 28 (Kommunale Selbstverwaltung)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_28.html"
+    },
+    {
+      "id": "gg-art79",
+      "label": "Grundgesetz · Art. 79 (Ewigkeitsklausel)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_79.html"
+    },
+    {
+      "id": "agg",
+      "label": "Allgemeines Gleichbehandlungsgesetz (AGG)",
+      "url": "https://www.gesetze-im-internet.de/agg/"
+    },
+    {
+      "id": "juschg",
+      "label": "Jugendschutzgesetz (JuSchG)",
+      "url": "https://www.gesetze-im-internet.de/juschg/"
+    },
+    {
+      "id": "sgb8",
+      "label": "Sozialgesetzbuch Achtes Buch (SGB VIII · Kinder- und Jugendhilfe)",
+      "url": "https://www.gesetze-im-internet.de/sgb_8/"
+    },
+    {
+      "id": "bayverf",
+      "label": "Bayerische Verfassung · amtliche Fassung",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayVerf"
+    },
+    {
+      "id": "baygo",
+      "label": "Gemeindeordnung für den Freistaat Bayern (BayGO)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayGO"
+    },
+    {
+      "id": "baylkr",
+      "label": "Landkreisordnung für den Freistaat Bayern (BayLKrO)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayLKrO"
+    },
+    {
+      "id": "baybezo",
+      "label": "Bezirksordnung für den Freistaat Bayern (BayBezO)",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayBezO"
+    },
+    {
+      "id": "baylandtag",
+      "label": "Bayerischer Landtag · Aufgaben und Gesetzgebung",
+      "url": "https://www.bayern.landtag.de/"
+    },
+    {
+      "id": "bayern-portal",
+      "label": "Bayerisches Landesportal · Staatsregierung",
+      "url": "https://www.bayern.de/"
+    },
+    {
+      "id": "bayverfgh",
+      "label": "Bayerischer Verfassungsgerichtshof",
+      "url": "https://www.bayern.verfassungsgerichtshof.de/bayverfgh/"
+    },
+    {
+      "id": "bjr",
+      "label": "Bayerischer Jugendring (BJR)",
+      "url": "https://www.bjr.de/"
+    },
+    {
+      "id": "fsk",
+      "label": "FSK · Freiwillige Selbstkontrolle der Filmwirtschaft",
+      "url": "https://www.fsk.de/"
+    },
+    {
+      "id": "usk",
+      "label": "USK · Unterhaltungssoftware Selbstkontrolle",
+      "url": "https://usk.de/"
+    },
+    {
+      "id": "kjm",
+      "label": "KJM · Kommission für Jugendmedienschutz",
+      "url": "https://www.kjm-online.de/"
+    },
+    {
+      "id": "unicef-kinderrechte",
+      "label": "UNICEF Deutschland · UN-Kinderrechtskonvention",
+      "url": "https://www.unicef.de/informieren/ueber-uns/fuer-kinderrechte/un-kinderrechtskonvention"
+    },
+    {
+      "id": "kinderrechte-de",
+      "label": "kinderrechte.de · Praxisportal für Kinderrechte",
+      "url": "https://www.kinderrechte.de/"
+    },
+    {
+      "id": "destatis-bevoelkerung",
+      "label": "Statistisches Bundesamt · Bevölkerung in Deutschland",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/_inhalt.html"
+    },
+    {
+      "id": "un-sdgs",
+      "label": "UNRIC · 17 Ziele für nachhaltige Entwicklung (SDGs)",
+      "url": "https://unric.org/de/17ziele/"
+    },
+    {
+      "id": "bmz",
+      "label": "BMZ · Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung",
+      "url": "https://www.bmz.de/de"
+    },
+    {
+      "id": "amnesty",
+      "label": "Amnesty International Deutschland",
+      "url": "https://www.amnesty.de/"
+    },
+    {
+      "id": "msf",
+      "label": "Ärzte ohne Grenzen Deutschland",
+      "url": "https://www.aerzte-ohne-grenzen.de/"
+    },
+    {
+      "id": "klexikon-grundgesetz",
+      "label": "Klexikon · Grundgesetz",
+      "url": "https://klexikon.zum.de/wiki/Grundgesetz"
+    },
+    {
+      "id": "klexikon-kinderrechte",
+      "label": "Klexikon · Kinderrechte",
+      "url": "https://klexikon.zum.de/wiki/Kinderrechte"
+    },
+    {
+      "id": "klexikon-globalisierung",
+      "label": "Klexikon · Globalisierung",
+      "url": "https://klexikon.zum.de/wiki/Globalisierung"
+    },
+    {
+      "id": "wiki-politische-partizipation",
+      "label": "Wikipedia · Politische Partizipation",
+      "url": "https://de.wikipedia.org/wiki/Politische_Partizipation"
+    },
+    {
+      "id": "wiki-demonstration",
+      "label": "Wikipedia · Demonstration",
+      "url": "https://de.wikipedia.org/wiki/Demonstration"
+    },
+    {
+      "id": "wiki-online-petition",
+      "label": "Wikipedia · Online-Petition",
+      "url": "https://de.wikipedia.org/wiki/Online-Petition"
+    },
+    {
+      "id": "wiki-grundgesetz",
+      "label": "Wikipedia · Grundgesetz für die Bundesrepublik Deutschland",
+      "url": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland"
+    },
+    {
+      "id": "wiki-staatsstruktur",
+      "label": "Wikipedia · Staatsstrukturprinzip",
+      "url": "https://de.wikipedia.org/wiki/Staatsstrukturprinzip"
+    },
+    {
+      "id": "wiki-kinderrechte",
+      "label": "Wikipedia · UN-Kinderrechtskonvention",
+      "url": "https://de.wikipedia.org/wiki/UN-Kinderrechtskonvention"
+    },
+    {
+      "id": "wiki-kinderarbeit",
+      "label": "Wikipedia · Kinderarbeit",
+      "url": "https://de.wikipedia.org/wiki/Kinderarbeit"
+    },
+    {
+      "id": "wiki-jugendschutz",
+      "label": "Wikipedia · Jugendschutzgesetz (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Jugendschutzgesetz_(Deutschland)"
+    },
+    {
+      "id": "wiki-jugendmedienschutz",
+      "label": "Wikipedia · Jugendmedienschutz-Staatsvertrag",
+      "url": "https://de.wikipedia.org/wiki/Jugendmedienschutz-Staatsvertrag"
+    },
+    {
+      "id": "wiki-jugendamt",
+      "label": "Wikipedia · Jugendamt",
+      "url": "https://de.wikipedia.org/wiki/Jugendamt"
+    },
+    {
+      "id": "wiki-jugendparlament",
+      "label": "Wikipedia · Kinder- und Jugendparlament",
+      "url": "https://de.wikipedia.org/wiki/Jugendparlament"
+    },
+    {
+      "id": "wiki-landesschuelerrat",
+      "label": "Wikipedia · Landesschülerrat in Bayern",
+      "url": "https://de.wikipedia.org/wiki/Landessch%C3%BClerrat_in_Bayern"
+    },
+    {
+      "id": "wiki-sozialer-wandel",
+      "label": "Wikipedia · Sozialer Wandel",
+      "url": "https://de.wikipedia.org/wiki/Sozialer_Wandel"
+    },
+    {
+      "id": "wiki-geschlechterrolle",
+      "label": "Wikipedia · Geschlechterrolle",
+      "url": "https://de.wikipedia.org/wiki/Geschlechterrolle"
+    },
+    {
+      "id": "wiki-migrationshintergrund",
+      "label": "Wikipedia · Migrationshintergrund",
+      "url": "https://de.wikipedia.org/wiki/Migrationshintergrund"
+    },
+    {
+      "id": "wiki-gleichheit",
+      "label": "Wikipedia · Gleichheitssatz",
+      "url": "https://de.wikipedia.org/wiki/Gleichheitssatz"
+    },
+    {
+      "id": "wiki-generationengerechtigkeit",
+      "label": "Wikipedia · Generationengerechtigkeit",
+      "url": "https://de.wikipedia.org/wiki/Generationengerechtigkeit"
+    },
+    {
+      "id": "wiki-gerechtigkeit",
+      "label": "Wikipedia · Gerechtigkeit",
+      "url": "https://de.wikipedia.org/wiki/Gerechtigkeit"
+    },
+    {
+      "id": "wiki-toleranz",
+      "label": "Wikipedia · Toleranz",
+      "url": "https://de.wikipedia.org/wiki/Toleranz"
+    },
+    {
+      "id": "wiki-empirische-sozialforschung",
+      "label": "Wikipedia · Empirische Sozialforschung",
+      "url": "https://de.wikipedia.org/wiki/Empirische_Sozialforschung"
+    },
+    {
+      "id": "wiki-validitaet",
+      "label": "Wikipedia · Validität",
+      "url": "https://de.wikipedia.org/wiki/Validit%C3%A4t"
+    },
+    {
+      "id": "wiki-datenschutz",
+      "label": "Wikipedia · Datenschutz",
+      "url": "https://de.wikipedia.org/wiki/Datenschutz"
+    },
+    {
+      "id": "wiki-kommunalpolitik",
+      "label": "Wikipedia · Kommunalpolitik",
+      "url": "https://de.wikipedia.org/wiki/Kommunalpolitik"
+    },
+    {
+      "id": "wiki-gemeinde-bayern",
+      "label": "Wikipedia · Gemeinde (Deutschland)",
+      "url": "https://de.wikipedia.org/wiki/Gemeinde_(Deutschland)"
+    },
+    {
+      "id": "wiki-landkreis",
+      "label": "Wikipedia · Landkreis",
+      "url": "https://de.wikipedia.org/wiki/Landkreis"
+    },
+    {
+      "id": "wiki-bezirk-bayern",
+      "label": "Wikipedia · Bezirk (Bayern)",
+      "url": "https://de.wikipedia.org/wiki/Bezirk_(Bayern)"
+    },
+    {
+      "id": "wiki-buergerbegehren",
+      "label": "Wikipedia · Bürgerbegehren",
+      "url": "https://de.wikipedia.org/wiki/B%C3%BCrgerbegehren"
+    },
+    {
+      "id": "wiki-bayverf",
+      "label": "Wikipedia · Verfassung des Freistaates Bayern",
+      "url": "https://de.wikipedia.org/wiki/Verfassung_des_Freistaates_Bayern"
+    },
+    {
+      "id": "wiki-landtag",
+      "label": "Wikipedia · Bayerischer Landtag",
+      "url": "https://de.wikipedia.org/wiki/Bayerischer_Landtag"
+    },
+    {
+      "id": "wiki-bayerische-staatsregierung",
+      "label": "Wikipedia · Bayerische Staatsregierung",
+      "url": "https://de.wikipedia.org/wiki/Bayerische_Staatsregierung"
+    },
+    {
+      "id": "wiki-foederalismus",
+      "label": "Wikipedia · Föderalismus in Deutschland",
+      "url": "https://de.wikipedia.org/wiki/F%C3%B6deralismus_in_Deutschland"
+    },
+    {
+      "id": "wiki-subsidiaritaet",
+      "label": "Wikipedia · Subsidiarität",
+      "url": "https://de.wikipedia.org/wiki/Subsidiarit%C3%A4t"
+    },
+    {
+      "id": "wiki-globalisierung",
+      "label": "Wikipedia · Globalisierung",
+      "url": "https://de.wikipedia.org/wiki/Globalisierung"
+    },
+    {
+      "id": "wiki-sdgs",
+      "label": "Wikipedia · Ziele für nachhaltige Entwicklung",
+      "url": "https://de.wikipedia.org/wiki/Ziele_f%C3%BCr_nachhaltige_Entwicklung"
+    },
+    {
+      "id": "wiki-fairtrade",
+      "label": "Wikipedia · Fairer Handel",
+      "url": "https://de.wikipedia.org/wiki/Fairer_Handel"
+    },
+    {
+      "id": "wiki-entwicklungspolitik",
+      "label": "Wikipedia · Entwicklungspolitik",
+      "url": "https://de.wikipedia.org/wiki/Entwicklungspolitik"
+    },
+    {
+      "id": "wiki-ngo",
+      "label": "Wikipedia · Nichtregierungsorganisation",
+      "url": "https://de.wikipedia.org/wiki/Nichtregierungsorganisation"
+    }
+  ]
+}
