@@ -11,11 +11,11 @@
 			"lp"
 		],
 		"paragraphs": [
-			"Australisches und neuseeländisches Englisch haben eigene Wörter. Viele sind Kurzformen mit -ie oder -o: brekkie (breakfast), arvo (afternoon), servo (petrol station), sunnies (sunglasses).",
+			"Australisches und neuseeländisches Englisch teilen viele Wörter. In Australien hörst du zum Beispiel die Kurzformen brekkie (breakfast), arvo (afternoon), servo (petrol station) und sunnies (sunglasses).",
 			"Manche Wörter bedeuten etwas anderes als in Großbritannien. In Australien sind thongs Flip-Flops; in Neuseeland heißen sie jandals. Eine Kühlbox heißt in Australien esky, in Neuseeland chilly bin, und ein dairy ist in Neuseeland ein kleiner Laden an der Ecke.",
 			"Im neuseeländischen Englisch hört man auch Wörter aus dem te reo Māori, zum Beispiel kia ora (hallo, danke) oder whānau (Familie). In formellen Texten verwendest du die umgangssprachlichen Wörter sparsam."
 		],
-		"material": "Liam (Sydney): G’day! Want to come to the beach this arvo? Bring your sunnies and your thongs. Ruby (Auckland): Sweet as! In New Zealand we call them jandals, by the way. Liam: Ha! We can stop at the servo on the way and get some ice for the esky. Ruby: The esky? At home that’s a chilly bin!",
+		"material": "Liam (Sydney): G’day! Want to come to the beach this arvo? Bring your sunnies and your thongs.\nRuby (Auckland): Sweet as! In New Zealand we call them jandals, by the way.\nLiam: Ha! We can stop at the servo on the way and get some ice for the esky.\nRuby: The esky? At home that’s a chilly bin!",
 		"materialLabel": "Chat zwischen Sydney und Auckland",
 		"materialLanguage": "en",
 		"quiz": {
@@ -59,7 +59,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write a short dialogue (six lines) between a teenager from Australia and one from New Zealand who are planning a picnic. Use at least four words from this lesson correctly.",
-				"model": "Ruby: Kia ora, Liam! Picnic in the park this arvo? Liam: Sounds great. I’ll bring sandwiches and some drinks in the esky. Ruby: I’ll bring my chilly bin too. Liam: Two cool boxes? Sweet as. Ruby: Don’t forget your sunnies. Liam: Or my thongs. Sorry, my jandals!",
+				"model": "Ruby: Kia ora, Liam! Fancy a picnic in the park?\nLiam: Sure! Let’s meet this arvo. I’ll bring some drinks in the esky.\nRuby: Sweet as! I’ll bring the sandwiches in my chilly bin.\nLiam: It’ll be sunny, so bring your sunnies.\nRuby: And my jandals! Shall we meet by the big tree?\nLiam: Great. See you there!",
 				"criteria": [
 					"Mindestens vier Wörter der Lektion sind richtig verwendet.",
 					"Die Wörter passen zur jeweiligen Varietät.",
@@ -168,7 +168,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write a chat (eight lines) between two exchange students who compare their likes and habits. Use at least four different short answers and one paraphrase for a word you don’t know.",
-				"model": "Tom: I love pretzels. Sara: So do I! Tom: I don’t like that orange cheese thing on them, though. Sara: Neither do I. It’s a kind of soft cheese with paprika, isn’t it? Tom: Exactly. I was in Munich last weekend. Sara: Oh, I wasn’t. I stayed at home. Tom: Come with us next time!",
+				"model": "Tom: I love pretzels.\nSara: So do I!\nTom: I don’t know the name of that orange dip we had with them.\nSara: Neither do I. It’s a kind of soft cheese with paprika.\nTom: I was in Munich last weekend.\nSara: Oh, I wasn’t. I watched the match on TV.\nTom: So did I! I watched it at my cousin’s place.\nSara: Let’s watch the next match together.",
 				"criteria": [
 					"Mindestens vier verschiedene Kurzantworten sind richtig.",
 					"Eine Umschreibung ersetzt ein unbekanntes Wort.",
@@ -339,8 +339,8 @@
 			"lp"
 		],
 		"paragraphs": [
-			"Im deutschen Nebensatz steht das Verb am Ende: weil ich müde war. Im Englischen bleibt die Reihenfolge Subjekt, Verb, Objekt auch im Nebensatz erhalten: because I was tired.",
-			"Kommas setzt das Englische sparsamer. Vor that steht kein Komma (She said that she was tired), im Deutschen schon (Sie sagte, dass sie müde war). Auch notwendige Relativsätze stehen im Englischen ohne Komma.",
+			"Im deutschen Nebensatz steht das Verb am Ende: weil ich müde war. Im englischen Nebensatz steht das Subjekt vor dem Verb: because I was tired.",
+			"Kommas setzt das Englische sparsamer. Eine Ergänzung mit that schließt direkt ans Verb an (She said that she was tired). Im Deutschen steht vor dass ein Komma (Sie sagte, dass sie müde war). Auch notwendige Relativsätze stehen im Englischen ohne Komma.",
 			"Das Englische verkürzt Sätze gern mit Partizipien, wo das Deutsche einen Nebensatz braucht: Not knowing the way, we asked a girl. Auf Deutsch heißt das: Weil wir den Weg nicht kannten, fragten wir ein Mädchen. Wähle beim Übertragen für jede Sprache die passende Verknüpfung."
 		],
 		"material": "When we arrived in Sydney, it was raining. I knew that the trip would be long. Having missed the last bus, we took a taxi to the hostel. The girl who showed us the way was from Perth. We were tired because we had been awake for thirty hours.",
@@ -363,7 +363,7 @@
 				"answers": [
 					"that"
 				],
-				"feedback": "Vor that steht im Englischen kein Komma."
+				"feedback": "Zwischen knew und der Ergänzung mit that steht kein Komma."
 			},
 			{
 				"prompt": "Da wir den Bus verpasst hatten, nahmen wir ein Taxi. → ___ missed the bus, we took a taxi. (Partizip der Vorzeitigkeit)",
@@ -379,7 +379,7 @@
 				"prompt": "Translate into English and watch the word order and the commas: (a) ‚Ich glaube, dass es morgen regnet.‘ (b) ‚Wir blieben zu Hause, weil wir krank waren.‘",
 				"model": "(a) I think that it will rain tomorrow. (b) We stayed at home because we were ill.",
 				"criteria": [
-					"Vor that steht kein Komma.",
+					"Der that-Satz schließt ohne Komma direkt an think an.",
 					"Im Nebensatz steht das Verb nach dem Subjekt.",
 					"Die Zeitformen passen zum Englischen."
 				]
@@ -387,7 +387,7 @@
 			"2": {
 				"language": "de",
 				"prompt": "Schreibe für jüngere Schülerinnen und Schüler drei Tipps auf Deutsch, wie das Englische Sätze anders verknüpft als das Deutsche. Gib zu jedem Tipp ein englisches Beispiel.",
-				"model": "Tipp 1: Im englischen Nebensatz rutscht das Verb nicht ans Ende: because I was tired. Tipp 2: Vor that steht kein Komma: She said that she was late. Tipp 3: Englisch verkürzt gern mit Partizipien: Having finished our homework, we went out. Auf Deutsch braucht man dafür einen Nebensatz: Nachdem wir die Hausaufgaben erledigt hatten, gingen wir hinaus.",
+				"model": "Tipp 1: Im englischen Nebensatz rutscht das Verb nicht ans Ende: because I was tired. Tipp 2: Der that-Satz schließt direkt ans Verb an. She said that she was late. Tipp 3: Englisch verkürzt gern mit Partizipien: Having finished our homework, we went out. Auf Deutsch braucht man dafür einen Nebensatz: Nachdem wir die Hausaufgaben erledigt hatten, gingen wir hinaus.",
 				"criteria": [
 					"Drei Unterschiede sind richtig erklärt.",
 					"Jeder Tipp hat ein englisches Beispiel.",
@@ -487,7 +487,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Rewrite these sentences in clear international English: (a) ‘Let’s touch base next week.’ (b) ‘The test was a piece of cake.’ (c) ‘I’m gonna be late, mate.’",
-				"model": "(a) Let’s talk again next week. (b) The test was very easy. (c) I’m going to be late, my friend.",
+				"model": "(a) Let’s talk again next week. (b) The test was very easy. (c) I’m going to be late.",
 				"criteria": [
 					"Redewendungen sind durch klare Ausdrücke ersetzt.",
 					"Umgangssprache ist neutral formuliert.",
@@ -610,7 +610,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Prepare a 30-second introduction of yourself. Write the stressed words in capital letters, add two intonation arrows and rehearse it until it sounds fluent.",
-				"model": "Hi, I’m LENA, and I LIVE in REGENSBURG. ↘ I LOVE SWIMMING and DRAWING. Have you ever BEEN to BAVARIA? ↗ You should VISIT us! ↘",
+				"model": "Hi, I’m LENA and I LIVE in REGENSBURG. ↘ After SCHOOL I like SWIMMING, and at WEEKENDS I DRAW pictures of old BUILDINGS. My favourite PLACE to draw is the old BRIDGE by the RIVER. Do you have a favourite PLACE in your TOWN? ↗",
 				"criteria": [
 					"Die betonten Inhaltswörter sind markiert.",
 					"Zwei Melodiepfeile passen zum Satztyp.",
@@ -677,7 +677,7 @@
 			"Wortschatz behältst du besser, wenn du ihn vernetzt: in Wortfamilien (to employ, employer, employee, employment), in Mindmaps zu Themen und mit eigenen Beispielsätzen. Ergänze Wörter zu deinen eigenen Interessen, etwa zu deinem Hobby.",
 			"Unbekannte Wörter erschließt du oft selbst: über die Wortbildung (un-employ-ment), über ähnliche deutsche Wörter (international) und über den Zusammenhang. Erst wenn das nicht reicht, schlägst du im Wörterbuch nach."
 		],
-		"material": "My error log. Mistake: I am living here since 2020. Correction: I have lived here since 2020. Rule: since and for go with the present perfect. Mistake: He said, that he was tired. Correction: He said that he was tired. Rule: no comma before that. Mistake: I look forward to see you. Correction: I look forward to seeing you. Rule: look forward to + -ing. Pattern: I often copy German structures.",
+		"material": "My error log\n\nMistake: I am living here since 2020. Correction: I have lived here since 2020. Rule: If you still live here now, use the present perfect. Since 2020 tells us when it started. For three years tells us how long it has lasted. For can also describe a finished period: I lived in Munich for three years.\n\nMistake: He said, that he was tired. Correction: He said that he was tired. Rule: No comma between said and the that-clause.\n\nMistake: I look forward to see you. Correction: I look forward to seeing you. Rule: look forward to + -ing.\n\nPattern: I often copy German structures.",
 		"materialLabel": "Auszug aus einem Fehlerprotokoll",
 		"materialLanguage": "en",
 		"quiz": {

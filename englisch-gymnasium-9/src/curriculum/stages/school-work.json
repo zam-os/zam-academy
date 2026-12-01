@@ -15,9 +15,9 @@
 		"paragraphs": [
 			"Gäste aus dem Ausland kennen das bayerische Schulsystem meist nicht. Beim Sprachmitteln wählst du aus, was dein Gegenüber wissen will, und erklärst deutsche Begriffe, statt sie nur zu übersetzen: Gymnasium wird zu a secondary school that leads to the Abitur.",
 			"Nach der Grundschule (Jahrgangsstufen 1 bis 4) wechseln die Kinder an die Mittelschule, die Realschule oder das Gymnasium. Das Gymnasium führt bis zur Jahrgangsstufe 13 und endet mit dem Abitur, mit dem man an einer Universität studieren kann. Nach den Abschlüssen der Realschule und der Mittelschule beginnen viele eine Ausbildung.",
-			"Lass Einzelheiten weg, die dein Gegenüber nicht braucht. Ein Vergleich hilft: The Abitur is similar to A levels in England, because you need it to go to university."
+			"Lass Einzelheiten weg, die dein Gegenüber nicht braucht. Ein Vergleich hilft: The Abitur and A levels in England are both common routes to university."
 		],
-		"material": "Schaubild: Grundschule (Jahrgangsstufen 1–4) → Mittelschule (5–9, im M-Zug bis 10): qualifizierender Abschluss der Mittelschule oder mittlerer Schulabschluss · Realschule (5–10): Realschulabschluss · Gymnasium (5–13): Abitur (allgemeine Hochschulreife). Ein Wechsel zwischen den Schularten ist möglich.",
+		"material": "Nach der Grundschule (Jahrgangsstufen 1–4) gibt es mehrere Wege.\n→ Mittelschule (5–9, im M-Zug bis 10): erfolgreicher oder qualifizierender Abschluss der Mittelschule, mittlerer Schulabschluss\n→ Realschule (5–10): Realschulabschluss\n→ Gymnasium (5–13): Abitur (allgemeine Hochschulreife)\nEin Wechsel zwischen den Schularten ist möglich.",
 		"materialLabel": "Schaubild zum bayerischen Schulsystem (deutsch)",
 		"materialLanguage": "de",
 		"quiz": {
@@ -51,7 +51,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Explain the Bavarian school system to your e-pal from Melbourne in four English sentences. Use the chart.",
-				"model": "In Bavaria, all children go to primary school for four years. After that, they go to a Mittelschule, a Realschule or a Gymnasium. The Gymnasium lasts until Year 13 and ends with the Abitur, which you need for university. The other two schools lead to school-leaving certificates, and many students then start an apprenticeship.",
+				"model": "In Bavaria, all children go to primary school for four years. After that, they go to a Mittelschule, a Realschule or a Gymnasium. The Gymnasium lasts until Year 13 and ends with the Abitur, which qualifies you to apply to university. The other two schools lead to school-leaving certificates, and many students then start an apprenticeship.",
 				"criteria": [
 					"Die Schularten und ihre Abschlüsse sind richtig wiedergegeben.",
 					"Deutsche Begriffe sind erklärt oder verglichen.",
@@ -126,7 +126,7 @@
 			"uk-qualifications"
 		],
 		"paragraphs": [
-			"In England beginnt die Schulpflicht mit fünf Jahren. Die primary school dauert bis Year 6, danach folgt die secondary school. Die meisten staatlichen secondary schools nehmen alle Kinder auf (comprehensive schools); in einigen Gegenden gibt es auch grammar schools mit Aufnahmeprüfung.",
+			"In England beginnt die Schulpflicht mit fünf Jahren. Die primary school dauert bis Year 6, danach folgt die secondary school. Die meisten staatlichen secondary schools sind comprehensive schools. Sie wählen ihre Schülerinnen und Schüler nicht nach schulischer Leistung aus. In einigen Gegenden gibt es auch grammar schools mit Aufnahmeprüfung.",
 			"Am Ende von Year 11, mit etwa 16 Jahren, legen die Schülerinnen und Schüler die GCSEs ab, Prüfungen in vielen einzelnen Fächern. Danach lernen sie bis 18 weiter, etwa in der sixth form, und legen oft A levels in meist drei Fächern ab. Sie sind der übliche Weg an die Universität.",
 			"Private Schulen heißen independent schools; einige sehr alte und bekannte nennt man verwirrenderweise public schools. Schottland hat ein eigenes System mit anderen Abschlüssen."
 		],
@@ -146,7 +146,7 @@
 		"takeaway": "England: primary school bis Year 6, secondary school (meist comprehensive), GCSEs am Ende von Year 11, danach sixth form und A levels als Weg zur Universität, independent schools als Privatschulen.",
 		"practice": [
 			{
-				"prompt": "Most state secondary schools in England are ___ schools. (nehmen alle Kinder auf)",
+				"prompt": "Most state secondary schools in England are ___ schools. (keine Auswahl nach schulischer Leistung)",
 				"answers": [
 					"comprehensive"
 				],
@@ -208,7 +208,7 @@
 				{
 					"answer": "alevels",
 					"label": "Sophie will Medizin studieren. Welche Prüfungen braucht sie dafür?",
-					"explanation": "Für die Universität braucht sie A levels, etwa in Biologie, Chemie und Mathematik."
+					"explanation": "Für ihr Medizinstudium möchte Sophie A levels in Biologie, Chemie und Mathematik machen."
 				},
 				{
 					"answer": "gcse",
@@ -237,11 +237,11 @@
 			"usa-education"
 		],
 		"paragraphs": [
-			"In den USA reicht die Schulzeit vom kindergarten bis zur 12. Klasse (K–12). Je nach Bundesstaat und Schulbezirk heißen die Stufen elementary school, middle school oder junior high und high school. Für Bildung sind vor allem die Bundesstaaten und die örtlichen Schulbezirke zuständig.",
+			"In den USA reicht die Schulzeit vom kindergarten bis zur 12. Klasse (K–12). Eine häufige Einteilung ist elementary school vom kindergarten bis Klasse 5, middle school von Klasse 6 bis 8 und high school von Klasse 9 bis 12. Die Einteilung kann je nach Bundesstaat und Schulbezirk abweichen. Für Bildung sind vor allem die Bundesstaaten und die örtlichen Schulbezirke zuständig.",
 			"Die high school umfasst meist die Klassen 9 bis 12. Die Jahrgänge heißen freshman (9), sophomore (10), junior (11) und senior (12). Wer die Anforderungen erfüllt, erhält am Ende das high school diploma.",
-			"Noten werden oft als Buchstaben von A bis F vergeben und zu einem Durchschnitt verrechnet, der GPA (grade point average). Viele gehen danach aufs college: an ein zweijähriges community college oder ein vierjähriges college oder eine university. Achtung: Eine public school ist in den USA eine staatliche Schule."
+			"Noten werden oft als Buchstaben von A bis F vergeben und zu einem Durchschnitt verrechnet, der GPA (grade point average). Viele gehen danach aufs college: an ein zweijähriges community college oder ein vierjähriges college oder eine university. Eine public school in den USA wird öffentlich finanziert und erhebt kein Schulgeld."
 		],
-		"material": "Hi, I’m Marcus from Ohio. I’m a sophomore at Lincoln High School, so I’m in tenth grade. Our school year starts in August and ends in May. My favourite class is robotics, and I play on the soccer team. I’m working hard on my GPA, because I want to go to a four-year college. My older sister graduated last spring and got her high school diploma; now she goes to a community college.",
+		"material": "Hi, I’m Marcus from Ohio. I’m a sophomore at Lincoln High School, so I’m in tenth grade. Our school year starts in August and ends in May. My favorite class is robotics, and I play on the soccer team. I’m working hard on my GPA, because I want to go to a four-year college. My older sister graduated last spring and got her high school diploma; now she goes to a community college.",
 		"materialLabel": "Marcus stellt seine High School vor",
 		"materialLanguage": "en",
 		"quiz": {
@@ -275,7 +275,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Use the US terms: Write three sentences about Marcus and his sister (grade, average, what comes after high school).",
-				"model": "Marcus is a sophomore, so he is in tenth grade. He is working on his GPA because he wants to go to a four-year college. His sister has got her high school diploma and now goes to a community college.",
+				"model": "Marcus is a sophomore, so he is in tenth grade. He is working on his GPA because he wants to go to a four-year college. His sister earned her high school diploma and now attends a community college.",
 				"criteria": [
 					"Die Jahrgangsbezeichnung ist richtig erklärt.",
 					"GPA und diploma sind richtig verwendet.",
@@ -284,8 +284,8 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "In England, the term public school is used for some old private schools. In the USA, a public school is a state school. Write a short paragraph for a vocabulary blog that explains this difference.",
-				"model": "Be careful with the term public school. In the USA, a public school is a free school that is run by the state or the local school district. In England, however, some old and famous private schools are traditionally called public schools, although most people simply say independent schools. So an American public school is almost the opposite of an English public school.",
+				"prompt": "In England, the term public school is used for some old private schools. In the USA, a public school is a publicly funded school. Write a short paragraph for a vocabulary blog that explains this difference.",
+				"model": "Be careful with the term public school. In the USA, a public school receives public funding and does not charge tuition. In England, however, some old and famous private schools are traditionally called public schools, although most people simply say independent schools. So an American public school is almost the opposite of an English public school.",
 				"criteria": [
 					"Beide Bedeutungen sind richtig erklärt.",
 					"Der Gegensatz ist mit however oder although verdeutlicht.",
@@ -323,8 +323,8 @@
 				},
 				{
 					"answer": "elementary",
-					"label": "Hier lernen Kinder nach dem kindergarten lesen und schreiben.",
-					"explanation": "Die elementary school beginnt nach dem kindergarten."
+					"label": "Diese Schulstufe umfasst in vielen Bezirken den kindergarten und die Klassen 1 bis 5.",
+					"explanation": "Der kindergarten gehört in diesem Modell schon zur elementary school."
 				},
 				{
 					"answer": "middle",
@@ -510,7 +510,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write a covering letter (about 120 words) for a work placement at an animal shelter. You know the name of the manager: Mr James Hill.",
-				"model": "Dear Mr Hill, I am writing to apply for a one-week work placement at your animal shelter during the Easter holidays. I am a Year 9 student, and I would like to become a vet. I have looked after our neighbours’ dogs several times, so I am used to feeding and walking animals. I am reliable and patient, and I am not afraid of hard work. I would be very grateful for the chance to learn more about caring for animals. I look forward to hearing from you. Yours sincerely, Tim Becker",
+				"model": "Dear Mr Hill, I am writing to apply for a one-week work placement at your animal shelter during the Easter holidays. I am a Year 9 student, and I would like to become a vet. I have looked after our neighbours’ dogs several times, so I am used to feeding and walking animals. I am reliable and patient. At our school garden club, I take care of the plants every Friday and keep a record of what needs to be done. I can work any day during the first week of the holidays. I would be very grateful for the chance to learn more about caring for animals. I look forward to hearing from you. Yours sincerely, Tim Becker",
 				"criteria": [
 					"Anrede und Schluss passen zum bekannten Namen.",
 					"Anlass, Eignung mit Belegen und Schluss sind gegliedert.",

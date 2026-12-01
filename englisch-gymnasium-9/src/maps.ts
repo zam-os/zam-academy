@@ -180,8 +180,9 @@ export function renderMapSvg(id: MapId): string {
 			<text class="svg-region-label" x="440" y="96">Coral</text>
 			<text class="svg-region-label" x="444" y="112">Sea</text>
 			<text class="svg-region-label" x="150" y="150">Outback</text>
-			<text class="svg-region-label" x="350" y="160">Queensland</text>
-			<text class="svg-region-label" x="400" y="326">Tasmania</text>
+			<text class="svg-region-label" x="330" y="160">Queensland</text>
+			<path class="svg-map-leader" d="M365 302 H383" aria-hidden="true"/>
+			<text class="svg-island-label" x="359" y="307" text-anchor="end">Tasmania</text>
 			${markerPins(data.places)}
 		</svg>`;
 	}
@@ -190,11 +191,12 @@ export function renderMapSvg(id: MapId): string {
 		<text class="compass" x="430" y="30">N ↑</text>
 		<path class="svg-land" d="M238 18 L252 30 L262 60 L280 88 L300 100 L330 118 L352 128 L346 146 L322 160 L316 186 L296 204 L276 222 L262 214 L256 192 L232 176 L214 160 L226 146 L246 130 L256 108 L246 82 L236 52 L230 30 Z"/>
 		<path class="svg-land" d="M252 236 L276 232 L286 248 L284 268 L272 292 L250 312 L222 326 L188 334 L150 334 L126 322 L122 302 L146 288 L176 272 L204 258 L228 244 Z"/>
-		<text class="svg-region-label" x="300" y="80">North Island</text>
-		<text class="svg-region-label" x="262" y="312">South Island</text>
+		<text class="svg-island-label" x="286" y="153" text-anchor="middle">North Island</text>
+		<text class="svg-island-label" x="179" y="319" text-anchor="middle">South Island</text>
 		<text class="svg-region-label" x="40" y="180">Tasman Sea</text>
-		<text class="svg-region-label" x="364" y="230">Pacific Ocean</text>
-		<text class="svg-river-label" x="300" y="236">Cook Strait</text>
+		<text class="svg-region-label" x="352" y="275">Pacific Ocean</text>
+		<path class="svg-map-leader" d="M281 226 H295" aria-hidden="true"/>
+		<text class="svg-river-label" x="300" y="230">Cook Strait</text>
 		${markerPins(data.places)}
 	</svg>`;
 }

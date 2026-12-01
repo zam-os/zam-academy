@@ -554,11 +554,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "Why is ‘Uluru, that lies in the Northern Territory, …’ wrong?",
-					"concept": "A non-defining relative clause after a comma needs which, never that.",
+					"concept": "The clause adds information about Uluru. Use which as the subject of lies.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "Uluru is already clear, so the relative clause only adds information and stands between commas. In such clauses you use who, which or whose, but never that: Uluru, which lies in the Northern Territory, …"
+							"text": "Uluru is already identified. Commas set off the clause that adds information. Which is the subject of lies in this sentence: Uluru, which lies in the Northern Territory, …"
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-non-defining"
@@ -689,12 +689,12 @@
 					"language": "en",
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
-					"question": "When can you use would for the past, and when only used to?",
-					"concept": "Would only for repeated past actions; used to also for past states.",
+					"question": "How do used to and would differ when you describe a past habit or state?",
+					"concept": "Used to can describe past habits and states. Would can describe repeated past actions in a story.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "Every Sunday she would pick lemons (a repeated action: would or used to). We used to live near Adelaide (a state: only used to, because verbs such as live, have, know and like describe states)."
+							"text": "Every Sunday she would pick lemons describes a repeated action. You could also say she used to pick lemons. For a state such as having a big garden at the time, say My grandma used to have a big garden."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-would-used-to"
@@ -1179,12 +1179,12 @@
 					"language": "en",
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
-					"question": "What does ‘tomorrow’ become in reported speech?",
+					"question": "What can tomorrow become in reported speech if you report the statement several days later?",
 					"concept": "The next day.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "‘Tomorrow I will go out on the boat.’ → She said that she would go out on the boat the next day (or the following day). Time words shift because the report is made later."
+							"text": "‘Tomorrow I will go out on the boat.’ → She said that she would go out on the boat the next day (or the following day). The day is counted from when she first spoke."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-reported-statements"
@@ -1746,11 +1746,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "What is the Treaty of Waitangi?",
-					"concept": "The 1840 agreement between the British Crown and many Māori chiefs.",
+					"concept": "The 1840 agreement between the British Crown and Māori leaders.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "On 6 February 1840, representatives of the British Crown and many Māori chiefs signed the Treaty of Waitangi (Te Tiriti o Waitangi). The English and Māori versions differ in important points, which is still discussed today."
+							"text": "Representatives of the British Crown and Māori leaders first signed Te Tiriti o Waitangi on 6 February 1840. More Māori leaders signed it over the following months. The English and Māori texts differ in important ways."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-new-zealand"
@@ -1909,11 +1909,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "What is a comprehensive school in England?",
-					"concept": "A state secondary school that takes pupils without an entrance exam.",
+					"concept": "A state secondary school that admits pupils of different academic abilities.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "Most state secondary schools in England are comprehensive schools: they take pupils of all abilities from their area. Grammar schools, which exist in some areas, select pupils with an exam."
+							"text": "A comprehensive school admits pupils of different academic abilities. In some areas there are also grammar schools, which select pupils by academic ability."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-uk-schools"
@@ -1970,7 +1970,7 @@
 					"language": "en",
 					"tier": "tier1_fast",
 					"bloom_level": 1,
-					"question": "A US student is a sophomore. Which grade is the student in?",
+					"question": "A US high school student is a sophomore. Which grade is the student in?",
 					"concept": "Tenth grade.",
 					"fast_check": {
 						"type": "binary_choice",
@@ -1989,11 +1989,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "What is a public school in the USA?",
-					"concept": "A free school run by the state or the local school district.",
+					"concept": "A publicly funded school that does not charge tuition.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "In the USA, public schools are paid for with public money and run by local school districts. In England, by contrast, some old private schools are traditionally called public schools."
+							"text": "US public schools receive public funding and do not charge tuition. Many of them are run by local school districts. In England, by contrast, some old private schools are traditionally called public schools."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-us-schools"
@@ -2526,7 +2526,7 @@
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "Instead of staying on one page, you search for the author, the website or the claim in a new tab. If reliable sources report nothing about it, the claim is doubtful."
+							"text": "Open a new tab to look up the author, the website or the claim. Look for independent evidence. If you cannot verify the claim, leave it unverified and avoid sharing it as fact."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-media-risks"
@@ -2691,11 +2691,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "How do opinions appear in a news report?",
-					"concept": "Only as quotations from other people.",
+					"concept": "The report tells readers whose opinion it is, using a quote or a paraphrase.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "A report stays factual and answers who, what, when, where and why. If it contains opinions, they are quoted: A spokesperson called the decision ‘a sad day’. A comment, by contrast, gives the writer’s own judgement."
+							"text": "A reporter can quote a spokesperson who called the closure ‘a sad day’. The report could also say that the swimming club was disappointed, according to its spokesperson. Both versions make clear whose view is being reported."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-report-comment"
@@ -2765,11 +2765,11 @@
 					"tier": "tier1_fast",
 					"bloom_level": 1,
 					"question": "What is typical of the ending of a short story?",
-					"concept": "It is often open, so readers have to think on.",
+					"concept": "It is often open, leaving readers to imagine what might happen next.",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"It is often open, so readers have to think on.",
+							"It is often open, leaving readers to imagine what might happen next.",
 							"It always explains what happens to every character."
 						],
 						"correct_index": 0
@@ -3007,12 +3007,12 @@
 					"language": "en",
 					"tier": "tier1_fast",
 					"bloom_level": 1,
-					"question": "What does a close-up usually show in a film?",
-					"concept": "A character’s feelings in the face.",
+					"question": "What can a close-up of a character’s face show?",
+					"concept": "Their expression and emotions.",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"A character’s feelings in the face.",
+							"Their expression and emotions.",
 							"The whole setting of a scene."
 						],
 						"correct_index": 0
@@ -3313,11 +3313,11 @@
 					"tier": "tier2_synthesis",
 					"bloom_level": 2,
 					"question": "Do you put a comma before that in ‘She said that she was tired’?",
-					"concept": "No, English has no comma before that.",
+					"concept": "There is no comma between said and the that-clause.",
 					"sample_solution": [
 						{
 							"type": "text",
-							"text": "German needs a comma before dass: Sie sagte, dass sie müde war. English has no comma before that: She said that she was tired."
+							"text": "In English, the that-clause directly follows said: She said that she was tired. In German, a comma separates the dass-clause: Sie sagte, dass sie müde war."
 						}
 					],
 					"source_link": "https://academy.zam-os.org/englisch-gymnasium-9/#lesson=e9-sentence-linking"

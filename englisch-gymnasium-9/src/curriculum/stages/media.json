@@ -245,7 +245,7 @@
 				"answers": [
 					"link"
 				],
-				"feedback": "Ohne Link oder Quelle lässt sich die Behauptung nicht prüfen."
+				"feedback": "Ohne verlinkten Beleg suchst du selbst nach unabhängigen Quellen."
 			},
 			{
 				"prompt": "Checking a source in a new tab is called lateral ___. (Lesen)",
@@ -259,7 +259,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Check the shark post with three questions and answer each one in a short sentence.",
-				"model": "Who posted it? An unknown account that was created last week. When was it posted? There is no date. Is there any evidence? No scientist or study is named, and no reliable news site reports it.",
+				"model": "Who posted it? An unknown account that was created last week. When was it posted? There is no date. Is there any evidence? No scientist or study is named, and I found no independent report. I would leave the claim unverified and not share it.",
 				"criteria": [
 					"Drei sinnvolle Prüffragen sind gestellt.",
 					"Die Antworten beziehen sich auf das Material.",
@@ -381,7 +381,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write a complete letter to the editor (about 150 words) about a current problem in education, for example lessons that start very early, homework at weekends or school uniforms.",
-				"model": "Dear Editor, I am writing in response to your article ‘Too early for school?’ of 3 March. In my opinion, lessons should start at 8:30 instead of 7:45. Firstly, many teenagers are very tired in the morning; in our class, several pupils regularly fall asleep in the first lesson. Moreover, pupils who live in villages have to catch buses before seven. Some people argue that a later start would mean longer afternoons. However, this could be solved with shorter breaks. Therefore, I suggest that schools test a later start for one term. Yours faithfully, Anna Huber, Rosenheim",
+				"model": "Dear Editor,\n\nI am writing in response to your article ‘Too early for school?’ of 3 March. In my opinion, lessons should start at 8:30 instead of 7:45.\n\nFirstly, many teenagers are tired in the morning. In our class, several pupils regularly fall asleep in the first lesson, and they miss important instructions. Moreover, pupils who live in villages have to catch buses before seven. Last winter, I often waited at the bus stop in the dark for twenty minutes.\n\nSome people argue that a later finish would clash with football practice or music lessons. However, schools could test a later start on two days a week, after asking local clubs which afternoons would work best. At the end of one term, pupils and teachers could compare how alert the class was on those days.\n\nYours faithfully,\nAnna Huber, Rosenheim",
 				"criteria": [
 					"Der Brief ist vollständig aufgebaut.",
 					"Zwei Argumente und ein entkräftetes Gegenargument sind enthalten.",
@@ -443,11 +443,11 @@
 			"lp"
 		],
 		"paragraphs": [
-			"Ein Bericht (news report) informiert sachlich: Wer? Was? Wann? Wo? Warum? Die wichtigsten Informationen stehen am Anfang. Meinungen erscheinen nur als Zitate anderer Personen.",
+			"Ein Bericht (news report) informiert sachlich: Wer? Was? Wann? Wo? Warum? Die wichtigsten Informationen stehen am Anfang. Bei einer Meinung nennt der Bericht, von wem sie stammt. Er kann die Person direkt zitieren oder ihre Aussage in eigenen Worten wiedergeben.",
 			"Ein Kommentar (comment) bewertet ein Ereignis. Du erkennst ihn an wertenden Adjektiven (a disappointing decision), an Ausdrücken wie I believe oder clearly, an rhetorischen Fragen und an Forderungen.",
 			"Die Haltung des Verfassers steht nicht immer ausdrücklich im Text. Achte darauf, welche Fakten er auswählt, welche Wörter er wählt und welche Seite mehr Platz bekommt."
 		],
-		"material": "Report: On Tuesday, the town council of Bayside voted 7 to 4 to close the public pool in October. The council said that repairs would cost 2 million dollars. A spokesperson for the swimming club called the decision ‘a sad day’. Comment: What a short-sighted decision! Once again, the council has chosen to save money at the expense of young people. Where are children supposed to learn to swim now? Surely a town of 30,000 people deserves a pool.",
+		"material": "Report: On Tuesday, the town council of Bayside voted 7 to 4 to close the public pool in October. The council said that repairs would cost 2 million dollars. A spokesperson for the swimming club called the decision ‘a sad day’.\n\nComment: What a short-sighted decision! Once again, the council has chosen to save money at the expense of young people. Where are children supposed to learn to swim now? Surely a town of 30,000 people deserves a pool.",
 		"materialLabel": "Bericht und Kommentar aus einer erfundenen Lokalzeitung",
 		"materialLanguage": "en",
 		"quiz": {
@@ -460,7 +460,7 @@
 			],
 			"explanation": "Short-sighted ist eine Wertung des Verfassers; die anderen Sätze geben überprüfbare Informationen wieder."
 		},
-		"takeaway": "Bericht: sachlich, W-Fragen, Meinungen nur als Zitate · Kommentar: Wertung, wertende Adjektive, rhetorische Fragen, Forderungen · Haltung an Auswahl und Wortwahl erkennen.",
+		"takeaway": "Bericht: sachlich, W-Fragen, Meinungen mit Angabe, von wem sie stammen · Kommentar: Wertung, wertende Adjektive, rhetorische Fragen, Forderungen · Haltung an Auswahl und Wortwahl erkennen.",
 		"practice": [
 			{
 				"prompt": "‘Where are children supposed to learn to swim now?’ is a ___ question. (rhetorisch)",
@@ -470,10 +470,10 @@
 				"feedback": "Eine rhetorische Frage erwartet keine Antwort; sie bewertet."
 			},
 			{
-				"prompt": "In a report, opinions appear only as ___ from other people. (Zitate)",
+				"prompt": "If a reporter repeats a speaker’s exact words, this is a direct ___. (Zitat)",
 				"answers": [
-					"quotes",
-					"quotations"
+					"quote",
+					"quotation"
 				],
 				"feedback": "Der Bericht zitiert Meinungen, bewertet aber nicht selbst."
 			}
@@ -482,7 +482,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Find two facts in the report and two signals of opinion in the comment.",
-				"model": "Facts: The council voted 7 to 4 to close the pool. Repairs would cost 2 million dollars. Opinion signals: the adjective short-sighted and the rhetorical question ‘Where are children supposed to learn to swim now?’",
+				"model": "Facts: The council voted 7 to 4 to close the pool. The council estimated the cost of repairs at 2 million dollars. Opinion signals: the adjective short-sighted and the rhetorical question ‘Where are children supposed to learn to swim now?’",
 				"criteria": [
 					"Zwei Fakten stammen aus dem Bericht.",
 					"Zwei Meinungssignale sind richtig benannt.",
@@ -492,7 +492,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Choose a current local or school issue, or use the pool story, and write a short report and a short comment of about 60 words each.",
-				"model": "Report: On Monday, our school announced that the cafeteria will close at 1 pm from next week. The head teacher said that there were not enough staff. Parents will receive a letter on Friday. Comment: Closing the cafeteria early is a bad idea. Many of us have lessons in the afternoon and need a warm meal. Surely the school can find a better solution, for example volunteers from the parents’ association.",
+				"model": "Report: On Monday, our school announced that the cafeteria will close at 1 pm from next week. It currently stays open until 2 pm. The head teacher said the school did not have enough staff for the final hour. Parents will receive a letter on Friday. Pupils with afternoon lessons will still be able to eat their own food in the dining hall.\n\nComment: Closing the cafeteria at 1 pm is a mistake. Our science class ends at 1:15 on Tuesdays, so we will miss lunch even though we have two more lessons. Of course the school cannot ask its staff to work extra hours. But it could let us order a meal in the morning and collect it during the afternoon break.",
 				"criteria": [
 					"Der Bericht bleibt sachlich und beantwortet W-Fragen.",
 					"Der Kommentar enthält eine klare Wertung mit Begründung.",

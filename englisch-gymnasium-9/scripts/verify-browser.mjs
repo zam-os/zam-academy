@@ -243,6 +243,27 @@ try {
 	session = workTab.sessionId;
 	for (const lesson of lessons) {
 		await route(`#lesson=${lesson.id}&level=1`);
+		const islandNames = {
+			"e9-australia-map": ["Tasmania"],
+			"e9-new-zealand": ["North Island", "South Island"],
+		}[lesson.id];
+		if (islandNames) {
+			const labels = await evaluate(`(() => {
+				const map = document.querySelector(".geo-map");
+				const islands = map.querySelectorAll("path.svg-land");
+				return Array.from(map.querySelectorAll(".svg-island-label"), (label, index) => {
+					const box = label.getBBox();
+					const centre = new DOMPoint(box.x + box.width / 2, box.y + box.height / 2);
+					const name = label.textContent;
+					if (name !== "Tasmania") return [name, islands[index].isPointInFill(centre)];
+					const leader = label.previousElementSibling;
+					const placed = leader.matches("path.svg-map-leader") &&
+						islands[1].isPointInFill(leader.getPointAtLength(leader.getTotalLength()));
+					return [name, placed];
+				});
+			})()`);
+			assert.deepEqual(labels, islandNames.map((name) => [name, true]));
+		}
 		const result = await evaluate(`(() => {
 			const goals = ${JSON.stringify(lesson.workshop.goals)};
 			const question = document.querySelector("#workshop-question");

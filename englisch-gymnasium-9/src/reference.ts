@@ -4,7 +4,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "e9-non-defining",
 		term: "Nicht notwendige Relativsätze",
-		rule: "Eine Zusatzinformation steht zwischen Kommas und beginnt mit who, which oder whose, nie mit that.",
+		rule: "Kommas trennen die Zusatzinformation ab. Einleiten kannst du sie mit who, which, whose, where oder when. That ist hier ausgeschlossen.",
 		example: "Uluru, which lies in the Northern Territory, is sacred to the Anangu.",
 	},
 	{
@@ -16,7 +16,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "e9-would-used-to",
 		term: "used to und would",
-		rule: "Used to beschreibt frühere Gewohnheiten und Zustände, would nur wiederholte Handlungen in Erzählungen.",
+		rule: "Used to beschreibt frühere Gewohnheiten und Zustände. Would passt zu wiederholten Handlungen in Erzählungen. Be used to mit einem Nomen, Pronomen oder einer -ing-Form bedeutet an etwas gewöhnt sein.",
 		example: "We used to live near Adelaide. Every Sunday we would make lemonade.",
 	},
 	{
@@ -40,7 +40,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "e9-participle-relative",
 		term: "Verkürzte Relativsätze",
-		rule: "Relativpronomen und Hilfsverb fallen weg: -ing bei aktiver, 3. Form bei passiver Bedeutung.",
+		rule: "Ein Partizip direkt nach dem Nomen ersetzt den Relativsatz: -ing bei aktiver Bedeutung, die 3. Form bei passiver Bedeutung.",
 		example: "Children living on cattle stations learn online. Lessons given by teachers reach them.",
 	},
 	{
@@ -58,7 +58,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "e9-reported-statements",
 		term: "Indirekte Rede: Aussagen",
-		rule: "Nach einem einleitenden Verb in der Vergangenheit rückt die Zeitform eine Stufe zurück; Pronomen, Orts- und Zeitangaben passen sich an.",
+		rule: "Nach einem einleitenden Verb in der Vergangenheit rückt die Zeitform meist eine Stufe zurück. Pronomen sowie Orts- und Zeitangaben ändern sich je nach Blickwinkel. Gilt die Aussage noch, ist auch die ursprüngliche Zeitform möglich.",
 		example: "Peter said that he had bought a new car the day before.",
 	},
 	{

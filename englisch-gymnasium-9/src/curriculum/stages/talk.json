@@ -238,7 +238,7 @@
 			"Erfahrungen überzeugen, wenn sie konkret sind. Statt I’m good with children sagst du: I’ve helped at our sports club’s summer camp for two years, so I know how to keep a group of eight-year-olds busy.",
 			"Für Erfahrungen bis heute passt das present perfect (I’ve helped …), für abgeschlossene Ereignisse das simple past (Last summer I worked …). Am Ende bietest du ein Gespräch an: I’d be happy to tell you more in an interview."
 		],
-		"material": "Hi, I’m Paul Wagner, I’m fifteen and I go to a Gymnasium in Regensburg. I’d like to do my two-week work placement at your bike shop. I’ve been repairing my family’s bikes since I was eleven, and last summer I helped at our town’s bike repair café. There I learned to fix brakes and to explain each step to the owners. I enjoy working with my hands, and I’m reliable: I’ve trained with my football team every Tuesday for three years. Thank you for watching. I’d be happy to tell you more in an interview.",
+		"material": "Hi, I’m Paul Wagner. I’m fifteen and I go to a Gymnasium in Regensburg. I’d like to do my two-week work placement at your bike shop. I’ve been repairing my family’s bikes since I was eleven, and last summer I helped at our town’s bike repair café. There I learned to fix brakes and to explain each step to the owners. I enjoy working with my hands, and I’m reliable: I’ve trained with my football team every Tuesday for three years. Thank you for watching. I’d be happy to tell you more in an interview.",
 		"materialLabel": "Skript einer Videobewerbung",
 		"materialLanguage": "en",
 		"speaking": true,
@@ -283,7 +283,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write and rehearse a one-minute video application for a holiday job of your choice: greeting, aim, two experiences, a strength and a closing sentence.",
-				"model": "Hi, I’m Lea Huber, I’m fifteen, and I’d like to work at your ice-cream café this summer. I’ve helped at our school café since Year 7, so I can handle money during busy breaks. Last year I also sold cakes at our village festival. I’m friendly and reliable: I’ve never missed a shift at the school café. Thank you for watching. I’d be happy to tell you more in an interview.",
+				"model": "Hi, I’m Lea Huber. I’m fifteen and I’d like to work at your ice-cream café this summer. I’ve helped at our school café since Year 7, so I can handle money during busy breaks. Last year I also sold cakes at our village festival. I’m friendly and reliable: I’ve never missed a shift at the school café. Thank you for watching. I’d be happy to tell you more in an interview.",
 				"criteria": [
 					"Begrüßung, Ziel und Abschluss sind vorhanden.",
 					"Zwei Erfahrungen sind konkret beschrieben.",
@@ -351,7 +351,7 @@
 			"Beschreibe ein Diagramm genau: The bar chart shows … The largest group … is followed by … Only … Nenne immer, wer befragt wurde und wie viele Personen es waren. Bei 25 Befragten sind 11 Stimmen fast die Hälfte, aber keine Mehrheit.",
 			"Trenne Befund und Deutung. Eleven pupils chose video apps ist ein Befund. This may be because many use them for music too ist eine Vermutung; vorsichtige Wörter wie may oder might zeigen das."
 		],
-		"material": "Good morning. Our group asked all 25 pupils in class 9b one question: Which kind of app do you use most in your free time? First, the largest group: eleven pupils chose video apps. They are followed by messaging apps with nine votes. Only five pupils named music apps. Let’s now look at what this means. Video apps are clearly the most popular, but they do not have a majority, because fourteen pupils chose something else. To sum up, our class uses screens mainly to watch and to chat. Next, we would like to find out how long people use these apps each day.",
+		"material": "Good morning. Our group asked all 25 pupils in class 9b one question: Which kind of app do you use most in your free time? First, the most popular choice: video apps with eleven votes, followed by messaging apps with nine. Only five pupils named music apps. Let’s now look at what this means. Video apps are clearly the most popular, but they do not have a majority, because fourteen pupils chose something else. To sum up, video and messaging apps got the most votes in our class. Next, we would like to find out how long people use these apps each day.",
 		"materialLabel": "Kurzvortrag zu einer Klassenumfrage (erfundene Übungswerte)",
 		"materialLanguage": "en",
 		"speaking": true,
@@ -375,7 +375,7 @@
 				"feedback": "X is followed by Y: Y kommt an zweiter Stelle."
 			},
 			{
-				"prompt": "To ___ up, our class uses screens mainly to watch and to chat. (zusammenfassen)",
+				"prompt": "To ___ up, video and messaging apps got the most votes. (zusammenfassen)",
 				"answers": [
 					"sum"
 				],
@@ -386,7 +386,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Describe this survey in three sentences: 30 pupils were asked; sports apps 15, games 10, news apps 5.",
-				"model": "We asked 30 pupils which kind of app they use most. Exactly half of them chose sports apps, followed by games with ten votes. Only five pupils named news apps.",
+				"model": "We asked 30 pupils which kind of app they use most. Sports apps came first with 15 votes, exactly half of the total, followed by games with ten votes. Only five pupils named news apps.",
 				"criteria": [
 					"Befragte und Anzahl sind genannt.",
 					"Die Reihenfolge der Werte ist richtig beschrieben.",
@@ -465,7 +465,7 @@
 		"paragraphs": [
 			"Beim Sprachmitteln übersetzt du nicht Wort für Wort. Du wählst aus, was die andere Person wirklich wissen muss, und sagst es einfach und klar.",
 			"Regeln gibst du mit You have to …, You’re (not) allowed to … oder You should … wieder. Überrascht eine Regel, begründest du sie kurz: Most shops are closed on Sundays here, so we usually do our shopping on Saturday.",
-			"Fehlt dir ein Wort, umschreibe es: Statt Restmüll sagst du everything that isn’t paper or plastic. Prüfe am Ende mit einer Rückfrage, ob alles klar ist: Is that clear? Do you have any questions?"
+			"Fehlt dir ein Wort, umschreibe es: Restmüll kannst du als household waste that can’t go in the recycling bins umschreiben. Prüfe am Ende mit einer Rückfrage, ob alles klar ist: Is that clear? Do you have any questions?"
 		],
 		"material": "Liebe Gastschülerin, herzlich willkommen bei uns! Unter der Woche essen wir um 18:30 Uhr zu Abend. Gib bitte bis 16 Uhr Bescheid, wenn du nicht dabei bist. Am Wochenende kannst du bis 23 Uhr ausgehen; sag uns aber vorher, mit wem du unterwegs bist und wohin du gehst. Das WLAN-Passwort hängt am Kühlschrank. Bitte dusche nicht länger als zehn Minuten, weil wir das Wasser mit Strom erhitzen. Papier, Plastik und Restmüll kommen in verschiedene Tonnen in der Garage. Sonntags haben die Geschäfte geschlossen.",
 		"materialLabel": "Brief der Gastfamilie (deutsch)",
@@ -512,7 +512,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Your guest asks why she can’t take long showers and where to put an empty yoghurt pot. Explain both points and paraphrase any word you don’t know.",
-				"model": "The family heats the water with electricity, so they ask you to shower for ten minutes at most. Empty plastic things like your yoghurt pot go into the bin for plastic in the garage. There are separate bins for paper and for everything that isn’t paper or plastic.",
+				"model": "The family heats the water with electricity, so they ask you to shower for ten minutes at most. Empty plastic things like your yoghurt pot go into the bin for plastic in the garage. The family keeps paper in a separate bin and has another one for household waste that can’t go in either recycling bin.",
 				"criteria": [
 					"Der Grund für die Duschregel ist genannt.",
 					"Die Mülltrennung ist verständlich umschrieben.",
