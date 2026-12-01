@@ -5,7 +5,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const name = "ZAM-Academy-Franzoesisch-Gymnasium-9";
+const name = "ZAM-Academy-Franzoesisch-2FS-Gymnasium-9";
 const zip = join(root, "release", `${name}-offline.zip`);
 const html = readFileSync(join(root, "dist/index.html"));
 assert.deepEqual(

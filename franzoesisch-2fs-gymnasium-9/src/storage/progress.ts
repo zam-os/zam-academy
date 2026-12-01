@@ -2,7 +2,7 @@ import { CORE_LESSONS, LESSONS } from "../curriculum";
 import { canReview } from "../practice";
 import type { Level } from "../types";
 
-export const STORAGE_KEY = "franzoesisch_gym9_academy_progress_v1";
+export const STORAGE_KEY = "franzoesisch_2fs_gym9_academy_progress_v1";
 export interface ListeningEvidence {
 	synthetic: boolean;
 	partner: boolean;

@@ -3,6 +3,7 @@ import cell from "../cell.json";
 import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
+import legacy from "./fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json";
 import {
 	CORE_LESSONS,
 	findLesson,
@@ -37,7 +38,7 @@ import { clockLabel, numberParts, workshopGoals } from "../src/workshop";
 const items = cell.atoms.flatMap((a) => a.practice_items);
 
 describe("Grade 9 second-language French teaching contract", () => {
-	it("has eight stages of five lessons, three goals and three cards per lesson", () => {
+	it("has six stages of four lessons, three goals and three cards per lesson", () => {
 		expect(LESSONS).toHaveLength(24);
 		expect(CORE_LESSONS).toHaveLength(24);
 		expect(
@@ -155,6 +156,73 @@ describe("Grade 9 second-language French teaching contract", () => {
 		).toBe(false);
 	});
 });
+describe("review fixes: cards, texts and workshops", () => {
+	it("rejects filler apply questions and fragment sample solutions", () => {
+		for (const item of items.filter((i) => i.tier === "tier2_synthesis")) {
+			expect(item.question).not.toMatch(/Wie wendest du die Regel aus/);
+			expect(item.sample_solution).not.toMatch(/Die geübte Zielform|die Zielform dieser Lektion/);
+			expect(item.sample_solution!.trim().split(/\s+/).length).toBeGreaterThan(1);
+			expect(item.sample_solution!.length).toBeGreaterThan(8);
+		}
+	});
+	it("has a unique second paragraph per lesson with no template shell", () => {
+		const p2 = LESSONS.map((l) => l.paragraphs[1]);
+		expect(new Set(p2).size).toBe(24);
+		for (const l of LESSONS)
+			expect(l.paragraphs.join(" ")).not.toContain(
+				"So wird aus einer Regel eine Aussage, die wirklich von dir stammt",
+			);
+	});
+	it("has no duplicate option sets within a workshop and none reached at start", () => {
+		for (const l of LESSONS) {
+			const sets = l.workshop.goals.map((g) => [...g.options].sort().join("|"));
+			expect(new Set(sets).size).toBe(3);
+			expect(workshopGoals(l.workshop, ["", "", ""])).toEqual([
+				false,
+				false,
+				false,
+			]);
+			expect(
+				workshopGoals(
+					l.workshop,
+					l.workshop.goals.map((g) => g.answer),
+				),
+			).toEqual([true, true, true]);
+		}
+	});
+	it("teaches tout, the Élysée treaty and advice without si", () => {
+		const text = (id: string) => findLesson(id)!.paragraphs.join(" ");
+		expect(text("f9-indefinis")).toContain("tout");
+		expect(text("f9-amitie-22-janvier")).toContain("1963");
+		expect(text("f9-amitie-22-janvier")).toContain("Élysée-Vertrag");
+		expect(text("f9-conseils-conditions")).not.toContain(
+			"Si tu es fatigué, tu devrais dormir",
+		);
+		expect(text("f9-lecture-jeunesse")).toContain("suspense");
+		expect(text("f9-lecture-jeunesse")).toContain("[sys.pɑ̃s]");
+		expect(text("f9-film-vlog")).toContain("Lautschrift");
+	});
+	it("maps every legacy snapshot id exactly once, snapshot-driven", () => {
+		const oldIds = legacy.atoms.flatMap((a) =>
+			a.practice_items.map((i) => i.id),
+		);
+		expect(oldIds).toEqual([
+			"01K8G9M0000000000000000J01",
+			"01K8G9M0000000000000000J02",
+			"01K8G9M0000000000000000J03",
+			"01K8G9M0000000000000000J04",
+		]);
+		// SHA-256 over the LF bytes of this byte-exact snapshot is pinned in
+		// replaces-de-by.json sources (05c52885…, verified against zam-os/zam).
+		expect(mapping.sources[0].sha256).toBe(
+			"05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2",
+		);
+		for (const id of oldIds)
+			expect(mapping.rows.filter((r) => r.de_by_id === id)).toHaveLength(1);
+		expect(mapping.approved).toBeNull();
+	});
+});
+
 describe("interactive number and time models", () => {
 	it("preserves the whole number throughout the slider range", () => {
 		for (let n = 0; n <= 100; n++) {
@@ -205,7 +273,7 @@ describe("answer handling, progress and routes", () => {
 	it("recovers corrupted state and isolates its storage key", () => {
 		for (const raw of [null, "null", "[]", "42", "bad json"])
 			expect(parseProgress(raw)).toEqual(freshProgress());
-		expect(STORAGE_KEY).toBe("franzoesisch_gym9_academy_progress_v1");
+		expect(STORAGE_KEY).toBe("franzoesisch_2fs_gym9_academy_progress_v1");
 		const p = parseProgress(
 			JSON.stringify({ workshopDone: ["bad", "f9-futur-simple", "f9-futur-simple"] }),
 		);

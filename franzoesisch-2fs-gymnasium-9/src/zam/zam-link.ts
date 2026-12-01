@@ -1,8 +1,8 @@
 import type { Level } from "../types";
 
 export const ZAM_ACADEMY_APP_URL =
-	"https://academy.zam-os.org/franzoesisch-gymnasium-9/";
-export const ZAM_CELL_ID = "zam-academy:franzoesisch-gymnasium-9";
+	"https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/";
+export const ZAM_CELL_ID = "zam-academy:franzoesisch-2fs-gymnasium-9";
 export const lessonLink = (id: string): string =>
 	`${ZAM_ACADEMY_APP_URL}#lesson=${encodeURIComponent(id)}`;
 

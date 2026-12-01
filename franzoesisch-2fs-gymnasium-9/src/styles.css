@@ -1175,6 +1175,28 @@ dialog::backdrop {
 .neighbourhood b {
 	font-size: 3rem;
 }
+.diagram-explorer,
+.indefinis-explorer {
+	padding: 1rem;
+	background: var(--accent-soft);
+	border-radius: 14px;
+}
+.diagram-explorer svg {
+	width: 100%;
+}
+.diagram-explorer .bar {
+	fill: var(--stage-color);
+}
+.focus-pin {
+	fill: var(--stage-color);
+	stroke: var(--surface);
+	stroke-width: 2;
+}
+.focus-region {
+	fill: var(--accent-soft);
+	stroke: var(--stage-color);
+	stroke-width: 2;
+}
 .clock-explorer {
 	display: grid;
 	grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);

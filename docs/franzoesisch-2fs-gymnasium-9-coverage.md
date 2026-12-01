@@ -1,18 +1,18 @@
 # Französisch 9 Gymnasium — curriculum check and legacy-card inventory
 
-Package: `franzoesisch-gymnasium-9` (Französisch, Gymnasium grade 9, 2. Fremdsprache, inferred Lernjahr 4).
+Package: `franzoesisch-2fs-gymnasium-9` (Französisch, Gymnasium grade 9, 2. Fremdsprache, inferred Lernjahr 4).
 
 ## Curriculum check
 
-- Official source fetched live on 2026-12-01: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/2-fremdsprache (SHA-256 `8d89c7bcab532f77294ad1c2e6e835b78a9ce7a689130054ce8779bd68be0a91`, saved as `franzoesisch-gymnasium-9/tests/fixtures/lehrplanplus-f9.html`).
+- Official source fetched live on 2026-12-01: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/2-fremdsprache (SHA-256 `8d89c7bcab532f77294ad1c2e6e835b78a9ce7a689130054ce8779bd68be0a91`, saved as `franzoesisch-2fs-gymnasium-9/tests/fixtures/lehrplanplus-f9.html`).
 - Neighbour grade 10 fetched live on 2026-12-01: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/franzoesisch/1-2-fremdsprache (SHA-256 `1ba49289e12aef837c88cf7462b1f32c235fd535ee83b8296dd171af2ab3343a`). Grade 10 introduces subjonctif, discours indirect au passé, voix passive and receptive passé simple; these are excluded from grade 9.
-- `franzoesisch-gymnasium-9/coverage.json` holds 48 rows (F9-01 to F9-48). Verbatim check on 2026-12-01: 48 rows, 0 not found (whitespace-normalised search in the stripped page text; `scripts/check-curriculum.mjs` re-runs this in `npm test`).
+- `franzoesisch-2fs-gymnasium-9/coverage.json` holds 48 rows (F9-01 to F9-48). Verbatim check on 2026-12-01: 48 rows, 0 not found (whitespace-normalised search in the stripped page text; `scripts/check-curriculum.mjs` re-runs this in `npm test`).
 - The official page specifies no hours per learning area (`hours: null`).
 - Expectations that cannot happen fully in an app (natural-speed listening/viewing, live speaking and discussion, real-time mediation, pronunciation judgement, real intercultural encounters, audio/video production, self-evaluation and current-event research) are marked `supported`, never `implemented`.
 
 ## Lessons
 
-Six stages with four lessons each (24 total): Ton avenir; Si … alors; Kurz und klar; Ton avis compte; France et Suisse; Textes et médias. Only three new grammar targets are taught: conditionnel présent/passé with si clauses I–III, pronoms adverbiaux y/en, and futur simple with the irregular stems s'en aller, fuir, recevoir, suivre. No teacher videos are included.
+Six stages with four lessons each (24 total): Ton avenir; Si … alors; Kurz und klar; Ton avis compte; France et Suisse; Textes et médias. Four new grammar targets are taught: futur simple with irregular stems, conditionnel présent/passé with si clauses I–III, pronoms adverbiaux y/en, and déterminants et pronoms indéfinis (chaque, chacun/e, plusieurs, quelques, tout). No teacher videos are included.
 
 ## Legacy-card inventory (proposal-only)
 
@@ -25,4 +25,4 @@ One legacy cell exists in zam-os/zam: `de-by:gymnasium-9-franzoesisch-subjonctif
 | J03 | Si clause type II | keep-active for now — overlaps f9-si-types, but A/B/C and any successor need Thomas's approval |
 | J04 | Conditionnel and si types I–III | keep-active for now — overlaps the grade 9 core, but A/B/C and any successor need Thomas's approval |
 
-`franzoesisch-gymnasium-9/replaces-de-by.json` records this as `proposal-only` with `approved: null`. The cell declares no `replaces` and no `retired_items`, so all four old cards stay active and no review history moves. Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried to avoid double-mapping; whether any of their topics belong to this mapping is a question for Thomas in the PR.
+`franzoesisch-2fs-gymnasium-9/replaces-de-by.json` records this as `proposal-only` with `approved: null`. The cell declares no `replaces` and no `retired_items`, so all four old cards stay active and no review history moves. Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried to avoid double-mapping; whether any of their topics belong to this mapping is a question for Thomas in the PR.

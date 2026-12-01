@@ -8,7 +8,7 @@ The package has 24 lessons in six stages, 72 visual construction goals, 48 const
 
 ```bash
 npm ci
-npm run dev   # http://localhost:5256/franzoesisch-gymnasium-9/
+npm run dev   # http://localhost:5325/franzoesisch-2fs-gymnasium-9/
 npm test
 npm run build
 npm run package:zip
@@ -18,6 +18,10 @@ npm run package:zip
 
 `npm test` checks both source hashes and all 48 verbatim coverage rows before running Vitest. Cards live only in `cell.json`. The 96 atom/item ULIDs, lesson anchors and slugs are pinned in `tests/fixtures/public-contract.json`. Keep them stable and edit the cell directly.
 
-`replaces-de-by.json` is proposal-only (`approved: null`): the four legacy items J01–J04 stay active, the cell declares no `replaces` and no `retired_items`, and no history transfer happens until Thomas approves an A/B/C mapping. See the curriculum and inventory record in `../docs/franzoesisch-gymnasium-9-coverage.md`.
+`replaces-de-by.json` is proposal-only (`approved: null`): the four legacy items J01–J04 stay active, the cell declares no `replaces` and no `retired_items`, and no history transfer happens until Thomas approves an A/B/C mapping. See the curriculum and inventory record in `../docs/franzoesisch-2fs-gymnasium-9-coverage.md`.
 
 No teacher videos are included; videos are added in a separate, verified step.
+
+## Note for parents and teachers
+
+Learner texts and progress stay only in the browser profile on this device (localStorage); nothing is sent to a server. If a device or browser account is shared, learners should delete their texts and progress at the end via “Lokalen Fortschritt zurücksetzen” — this also deletes all drafts. Teachers can check learning through the tasks learners show them, not through this app.

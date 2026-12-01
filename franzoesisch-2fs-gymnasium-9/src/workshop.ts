@@ -53,14 +53,15 @@ export function clockLabel(hour: number, minute: number): string {
 	return `${base}${m ? ` ${m === 15 ? "quinze" : m === 30 ? "trente" : "quarante-cinq"}` : ""}`;
 }
 function illustration(lesson: Lesson): string {
-	if (["f9-grand-est-strasbourg", "f9-suisse-francais", "f9-versailles-sonnenkoenig"].includes(lesson.id))
-		return renderFranceMap();
+	if (lesson.id === "f9-grand-est-strasbourg") return renderFranceMap("strasbourg");
+	if (lesson.id === "f9-suisse-francais") return renderFranceMap("suisse");
+	if (lesson.id === "f9-versailles-sonnenkoenig") return renderFranceMap("versailles");
 	if (lesson.id === "f9-diagramme-decrire")
-		return `<figure class="neighbourhood"><span>← à gauche<br><b>⌂</b><br>la maison</span><span>devant ↓<br>🐈<br>le chat</span><span>à droite →<br><b>♧</b><br>le parc</span></figure>`;
+		return `<figure class="diagram-explorer"><figcaption><strong lang="fr">Le diagramme montre les loisirs des jeunes.</strong> Funktionswortschatz: <span lang="fr">la plupart des élèves</span> (die meisten), <span lang="fr">plusieurs</span> (mehrere), <span lang="fr">quelques</span> (einige), <span lang="fr">on peut conclure que …</span> (man kann folgern, dass …).</figcaption><svg viewBox="0 0 360 180" role="img" aria-label="Balkendiagramm: Sport 60 Prozent, Musik 25 Prozent, Lesen 15 Prozent"><rect x="40" y="30" width="180" height="24" class="bar"/><text x="226" y="47" lang="fr">le sport · 60 %</text><rect x="40" y="70" width="75" height="24" class="bar"/><text x="121" y="87" lang="fr">la musique · 25 %</text><rect x="40" y="110" width="45" height="24" class="bar"/><text x="91" y="127" lang="fr">la lecture · 15 %</text></svg><p class="small" lang="fr">La plupart des élèves font du sport, plusieurs écoutent de la musique et quelques élèves lisent.</p></figure>`;
 	if (lesson.workshop.kind === "clock")
 		return `<div class="clock-explorer"><svg viewBox="0 0 220 220" role="img" aria-label="Uhr zum Einstellen"><circle cx="110" cy="110" r="95" class="clock-face"/>${Array.from({ length: 12 }, (_, i) => `<text x="${110 + 78 * Math.sin((i * Math.PI) / 6)}" y="${115 - 78 * Math.cos((i * Math.PI) / 6)}" text-anchor="middle">${i || 12}</text>`).join("")}<line id="hour-hand" x1="110" y1="110" x2="110" y2="58"/><line id="minute-hand" x1="110" y1="110" x2="110" y2="30"/><circle cx="110" cy="110" r="5"/></svg><div><label for="clock-hour">Stunde (24 Stunden)</label><input id="clock-hour" type="range" min="0" max="23" value="15"><label for="clock-minute">Minuten</label><select id="clock-minute"><option value="0">00</option><option value="15">15</option><option value="30" selected>30</option><option value="45">45</option></select><p id="clock-readout" lang="fr" aria-live="polite"></p></div></div>`;
 	if (lesson.id === "f9-indefinis")
-		return `<div class="number-explorer"><label for="number-slider">Zahl zerlegen: 0 bis 100</label><input id="number-slider" type="range" min="0" max="100" value="81"><div id="number-parts" aria-live="polite"></div><p class="small">Die Bausteine zeigen die Zahlbildung in Frankreich, etwa 60 + 11 und 20 + 20 + 20 + 20 + 1.</p></div>`;
+		return `<div class="indefinis-explorer"><p><strong>Déterminants et pronoms indéfinis:</strong></p><ul lang="fr"><li><b>chaque</b> + Nomen im Singular: chaque élève</li><li><b>chacun / chacune</b> allein: chacun travaille</li><li><b>plusieurs / quelques</b>: plusieurs projets, quelques idées</li><li><b>tout / toute / tous / toutes</b>: tous sont prêts</li><li><b>la plupart de</b>: la plupart des élèves</li></ul><p class="small">chaque begleitet ein Nomen, chacun steht allein, tout fasst alle zusammen.</p></div>`;
 	return "";
 }
 export function renderWorkshop(lesson: Lesson): string {

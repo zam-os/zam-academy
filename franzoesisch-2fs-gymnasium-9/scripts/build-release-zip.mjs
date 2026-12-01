@@ -14,13 +14,13 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const rootDir = resolve(__dirname, "..");
 const distHtml = join(rootDir, "dist", "index.html");
 const releaseRoot = join(rootDir, "release");
-const bundleDirName = "ZAM-Academy-Franzoesisch-Gymnasium-9";
+const bundleDirName = "ZAM-Academy-Franzoesisch-2FS-Gymnasium-9";
 const bundleDir = join(releaseRoot, bundleDirName);
 const zipFilePath = join(
 	releaseRoot,
-	"ZAM-Academy-Franzoesisch-Gymnasium-9-offline.zip",
+	"ZAM-Academy-Franzoesisch-2FS-Gymnasium-9-offline.zip",
 );
-const appFile = "ZAM-Academy-Franzoesisch-Gymnasium-9.html";
+const appFile = "ZAM-Academy-Franzoesisch-2FS-Gymnasium-9.html";
 
 if (!existsSync(distHtml)) {
 	throw new Error(

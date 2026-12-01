@@ -92,7 +92,17 @@ export const FRANCE_RIVERS = {
 const path = (points: readonly MapPoint[]) =>
 	points.map(([x, y], i) => `${i ? "L" : "M"}${x} ${y}`).join(" ");
 
-export function renderFranceMap(): string {
+export type MapFocus = "strasbourg" | "suisse" | "versailles";
+const FOCUS_MARKERS: Record<MapFocus, string> = {
+	strasbourg:
+		'<g data-map-focus-marker="strasbourg"><circle cx="430" cy="105" r="7" class="focus-pin"/><text x="440" y="100">Strasbourg</text><text x="400" y="80">Grand Est</text><text x="452" y="130">Deutschland →</text></g>',
+	suisse:
+		'<g data-map-focus-marker="suisse"><rect x="400" y="250" width="90" height="55" class="focus-region"/><text x="408" y="275">Suisse</text><text x="408" y="292">Suisse romande (Ouest)</text><circle cx="420" cy="262" r="5" class="focus-pin"/><text x="428" y="258">Genève</text></g>',
+	versailles:
+		'<g data-map-focus-marker="versailles"><circle cx="252" cy="128" r="7" class="focus-pin"/><text x="200" y="150">Versailles</text><text x="262" y="112">Paris →</text></g>',
+};
+export function renderFranceMap(focus?: MapFocus): string {
+	const marker = focus ? FOCUS_MARKERS[focus] : "";
 	return `<figure class="france-map"><svg viewBox="0 0 600 440" role="img" aria-label="Lernskizze des europäischen Festlands Frankreichs: Städte, Flüsse, Meere und Gebirge. Norden ist oben.">
 	<rect width="600" height="440" rx="18" class="sea"/>
 	<path class="land" d="${path(FRANCE_LAND)} Z"/>
@@ -110,7 +120,7 @@ export function renderFranceMap(): string {
 				`<circle data-city="${id}" cx="${city.pin[0]}" cy="${city.pin[1]}" r="5"/><text data-city-label="${id}" x="${city.labelAt[0]}" y="${city.labelAt[1]}">${city.name}</text>`,
 		)
 		.join("")}<text x="79" y="109">Bretagne</text></g>
-	</svg><figcaption>Lernskizze · europäisches Festland · nicht maßstäblich. Lage und Flussverlauf sind vereinfacht. Die Rhône mündet westlich von Marseille ins Mittelmeer.</figcaption></figure>
+	${marker}</svg><figcaption>Lernskizze · europäisches Festland · nicht maßstäblich. Lage und Flussverlauf sind vereinfacht. Die Rhône mündet westlich von Marseille ins Mittelmeer.</figcaption></figure>
 	<div class="map-controls" aria-label="Kartenebenen">${[
 		["cities", "Städte"],
 		["rivers", "Flüsse"],
