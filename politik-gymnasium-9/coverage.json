@@ -1,0 +1,263 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/pug",
+  "checked": "2026-12-01",
+  "curriculum_sha256": "015a917bf4b33edc0050e802225523e032eb4d9fb21f70a99d54ead11a6cafb4",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "pug",
+  "scope": "Politik und Gesellschaft 9 Gymnasium (SWG, LehrplanPLUS Bayern): Alle vier verpflichtenden Lernbereiche (ca. 56 Std.) in 28 Lektionen (ohne Profilbereich).",
+  "track": "SWG (Sozialwissenschaftliches Gymnasium); in Jahrgangsstufe 9 ist PuG Pflichtfach der Ausbildungsrichtung.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 1,
+      "competence": "untersuchen (z. B. anhand von Studien oder eigenen Umfragen unter Gleichaltrigen) konkrete Auswirkungen politischer Entscheidungen auf Kinder und Jugendliche sowie das Interesse von Jugendlichen an Politik.",
+      "lessons": [
+        "pg9-politik-alltag-jugend",
+        "pg9-jugend-interesse-studien"
+      ],
+      "status": "supported",
+      "evidence": "pg9-politik-alltag-jugend ordnet politische Ebenen im Jugendalltag ein und pg9-jugend-interesse-studien analysiert Alters- und Sozialisationsabhängigkeit an einer fiktiven Stufenumfrage sowie im Jugend-Interesse-Modell; eigene Umfragen unter Gleichaltrigen finden in der Schule statt."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 2,
+      "competence": "analysieren Mitwirkungsmöglichkeiten Jugendlicher im demokratischen Staat, um eigene politische Handlungsspielräume zu erkennen.",
+      "lessons": [
+        "pg9-mitwirkung-jugendliche"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-mitwirkung-jugendliche untersucht SMV, Landesschülerrat, kommunale Jugendparlamente, SGB VIII und Petitionen mit Chancen und rechtlichen Grenzen in Schaubild, Werkstatt und Aufgaben."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 3,
+      "competence": "verstehen anhand eines aktuellen Beispiels Methoden politischer Konfliktaustragung und bewerten deren Chancen und Grenzen bei der Lösung politischer und gesellschaftlicher Herausforderungen.",
+      "lessons": [
+        "pg9-konfliktaustragung-methoden"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-konfliktaustragung-methoden vergleicht Demonstration (Art. 8 GG), formelle Petition (Art. 17 GG), Online-Petition und Bürgerdialog inklusive Methoden-Simulator und Fallbewertung zu Grenzen friedlichen Protests."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 4,
+      "competence": "kennen die Strukturprinzipien des Grundgesetzes und erfassen dessen Wert als unverzichtbare Basis für das Zusammenleben in unserer Demokratie.",
+      "lessons": [
+        "pg9-grundgesetz-strukturprinzipien",
+        "pg9-menschenwuerde-grundrechte"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-grundgesetz-strukturprinzipien vermittelt Demokratie, Bundesstaat, Rechtsstaat, Sozialstaat (Art. 20 GG) und Ewigkeitsklausel (Art. 79 Abs. 3 GG); pg9-menschenwuerde-grundrechte erschließt Menschenwürde und Grundrechtsbindung nach Art. 1 GG."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 5,
+      "competence": "informieren sich über Einhaltung und Umsetzung der UN-Kinderrechte in verschiedenen Staaten der Welt und stellen ihre Ergebnisse in einer Präsentation vor, z. B. in Form von Kindernachrichten.",
+      "lessons": [
+        "pg9-un-kinderrechte"
+      ],
+      "status": "supported",
+      "evidence": "pg9-un-kinderrechte erklärt die drei Säulen (Schutz, Förderung, Beteiligung), globale Umsetzungslücken sowie einen Kriterienkatalog für Kindernachrichten; Recherche zu einem Staat und reale Präsentation erfolgen im Unterricht."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 6,
+      "competence": "untersuchen an Beispielen – ggf. im historischen oder internationalen Vergleich – die Notwendigkeit von rechtlichen Regelungen zum Jugendschutz, u. a. im Bereich der Medien, und reflektieren vor diesem Hintergrund eigenes Handeln.",
+      "lessons": [
+        "pg9-jugendschutz-recht-medien"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-jugendschutz-recht-medien erarbeitet Altersgrenzen im JuSchG (§§ 9, 10), FSK, USK und JMStV/KJM inklusive interaktivem Jugendschutz-Prüfer sowie Reflexionsaufgaben zum digitalen Medienschutz."
+    },
+    {
+      "lb": "1",
+      "section": "PuG9 Lernbereich 1: Auswirkungen von Politik erfahren – Politik für Jugendliche, Politik von Jugendlichen",
+      "position": 7,
+      "competence": "ermitteln (z. B. im Rahmen einer selbst organisierten Expertenbefragung) aktuelle Herausforderungen der lokalen Jugendpolitik und präsentieren ihre Erkenntnisse, z. B. in schulischen Veröffentlichungen, in Form eines Zeitungsartikels oder eines Blogs.",
+      "lessons": [
+        "pg9-lokale-jugendpolitik"
+      ],
+      "status": "supported",
+      "evidence": "pg9-lokale-jugendpolitik erschließt Jugendamt, Jugendparlament, BJR und Landesschülerrat samt Leitfaden und Zeitungs-/Blog-Aufgabe; die reale Expertenbefragung und schulische Veröffentlichung finden vor Ort statt."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 1,
+      "competence": "vollziehen nach, dass sich aus dem Wandel der Gesellschaft politische Handlungsfelder ergeben, indem sie an einem Beispiel rechtliche und soziale Besonderheiten gesellschaftlicher Rollenbilder im zeitlichen Wandel analysieren.",
+      "lessons": [
+        "pg9-rollenbilder-wandel",
+        "pg9-migration-teilhabe-wandel"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-rollenbilder-wandel analysiert den rechtlichen und sozialen Wandel von der Hausfrauenehe über 1958/1977/1994 bis zu heutigen Vereinbarkeitsfragen; pg9-migration-teilhabe-wandel vertieft Wandel und Teilhabe im Kontext von Migration."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 2,
+      "competence": "werten unterschiedliche Lebensläufe und -entwürfe nach verschiedenen Kriterien aus und erkennen sowie bewerten Faktoren für die Veränderung sozialen Verhaltens.",
+      "lessons": [
+        "pg9-migration-teilhabe-wandel",
+        "pg9-lebenslaeufe-entwuerfe"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-lebenslaeufe-entwuerfe vergleicht Normalbiografien und pluralisierte Lebensentwürfe nach Schul-/Berufsausbildung, Eheschließung und Familienform im interaktiven Explorer."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 3,
+      "competence": "analysieren den in der Verfassung garantierten Grundsatz der Gleichheit vor dem Gesetz an Fallbeispielen und nehmen auf dieser Basis differenziert Stellung zur grundsätzlichen Umsetzung dieses Grundrechts in unserer Gesellschaft.",
+      "lessons": [
+        "pg9-gleichheit-vor-dem-gesetz"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-gleichheit-vor-dem-gesetz prüft Art. 3 Abs. 1–3 GG, AGG und Generationengerechtigkeit anhand von Fallbeispielen im Gleichheits-Prüfstand und Stellungnahmeaufgaben."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 4,
+      "competence": "erkennen anhand von Beispielen das Spannungsfeld zwischen Recht und Gerechtigkeit in einer demokratischen Gesellschaft.",
+      "lessons": [
+        "pg9-recht-und-gerechtigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-recht-und-gerechtigkeit trennt positives Recht von Gerechtigkeitsprinzipien (Leistung, Bedarf, Chancen, Verfahren) und untersucht konkrete Verteilungs- und Härtefälle."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 5,
+      "competence": "verstehen tolerante und partnerschaftliche Verhaltensweisen als grundlegend für gesamtgesellschaftlichen Zusammenhalt und orientieren auch ihren persönlichen Umgang mit anderen daran.",
+      "lessons": [
+        "pg9-toleranz-partnerschaft"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-toleranz-partnerschaft grenzt Toleranz von Gleichgültigkeit ab, bestimmt die Grenze an Menschenwürde und Gewaltfreiheit und übt Zivilcourage am Klassenchat-Fall."
+    },
+    {
+      "lb": "2",
+      "section": "PuG9 Lernbereich 2: Zusammenhalten früher und heute – den gesellschaftlichen Wandel verstehen",
+      "position": 6,
+      "competence": "gestalten eine einfache sozialwissenschaftliche Erhebung (z. B. zu Rollenbildern im Wandel) und nutzen dafür geeignete Medien und Darstellungsformen, z. B. Diagramm.",
+      "lessons": [
+        "pg9-soziologische-erhebung"
+      ],
+      "status": "supported",
+      "evidence": "pg9-soziologische-erhebung trainiert Validität, Neutralität, Datenschutz und Null-Achsen-Diagramme im interaktiven Qualitätslabor; die Durchführung der eigenen Erhebung in der Lerngruppe bleibt im Unterricht."
+    },
+    {
+      "lb": "3",
+      "section": "PuG9 Lernbereich 3: Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "position": 1,
+      "competence": "überblicken die wesentlichen politischen Akteure und deren Aufgaben auf kommunaler Ebene, um die Kommune als bürgernahe politische Ebene zu begreifen.",
+      "lessons": [
+        "pg9-kommunale-selbstverwaltung",
+        "pg9-landkreis-bezirk-bayern"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-kommunale-selbstverwaltung und pg9-landkreis-bezirk-bayern erschließen Gemeinde, Landkreis und Bezirk mit Bürgermeister, Gemeinderat, Landrat, Kreistag und Bezirkstag."
+    },
+    {
+      "lb": "3",
+      "section": "PuG9 Lernbereich 3: Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "position": 2,
+      "competence": "leiten ausgehend von zentralen Bestimmungen der Bayerischen Verfassung wesentliche Aufgaben und Kompetenzen der zentralen Organe auf Landesebene ab und vollziehen deren Zusammenwirken im Freistaat Bayern nach.",
+      "lessons": [
+        "pg9-bayerische-verfassung-organe",
+        "pg9-zusammenwirken-freistaat"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-bayerische-verfassung-organe und pg9-zusammenwirken-freistaat leiten aus Art. 2, 5 und 74 BayVerf Aufgaben und Zusammenspiel von Landtag, Staatsregierung, Verfassungsgerichtshof und Volksgesetzgebung (inklusive Labor) ab."
+    },
+    {
+      "lb": "3",
+      "section": "PuG9 Lernbereich 3: Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "position": 3,
+      "competence": "analysieren eine überschaubare kommunale oder landespolitische Fragestellung, diskutieren Lösungsansätze und reflektieren Möglichkeiten persönlichen Engagements in diesem Zusammenhang (z. B. Verfassen eines Aufrufs in sozialen Netzwerken oder Mithilfe bei der Organisation einer Informationsveranstaltung), um eine wertschätzende Grundhaltung gegenüber der Mitwirkung in Politik und Gesellschaft zu entwickeln.",
+      "lessons": [
+        "pg9-kommunale-aufgaben-finanzierung",
+        "pg9-lokalpolitisches-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-kommunale-aufgaben-finanzierung prüft Streitfälle kommunaler Finanzierung (Straßenbau vs. Jugendtreff) in Werkstatt und Haushaltslabor; pg9-lokalpolitisches-engagement gestaltet und reflektiert konkrete Aufrufe und Infoveranstaltungen."
+    },
+    {
+      "lb": "3",
+      "section": "PuG9 Lernbereich 3: Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "position": 4,
+      "competence": "erfassen anhand von Beispielen die grundlegende Aufgabenverteilung zwischen kommunaler Ebene und Landesebene, um Vor- und Nachteile zentraler und dezentraler Verteilung politischer Entscheidungskompetenzen zu bewerten.",
+      "lessons": [
+        "pg9-aufgabenverteilung-foederalismus"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-aufgabenverteilung-foederalismus erklärt Subsidiarität sowie eigenen/übertragenen Wirkungskreis und bewertet zentrale vs. dezentrale Entscheidungen im Zuständigkeits-Kompass."
+    },
+    {
+      "lb": "3",
+      "section": "PuG9 Lernbereich 3: Politik mitgestalten in der Kommune und im Freistaat Bayern",
+      "position": 5,
+      "competence": "informieren sich (z. B. im Rahmen einer Erkundung oder einer Internetrecherche) über Aufgaben und die Region betreffende Herausforderungen eines politischen Organs auf Kommunal- oder Landesebene und präsentieren die Erkenntnisse in geeigneter Form, z. B. durch eine Schautafel im Schulgebäude.",
+      "lessons": [
+        "pg9-lokalpolitisches-engagement"
+      ],
+      "status": "supported",
+      "evidence": "pg9-lokalpolitisches-engagement stellt Arbeitsschritte und Kriterienkatalog für eine Organ-Erkundung samt Schautafel bereit; die reale Vor-Ort-Erkundung und Ausstellung im Schulgebäude erfolgen in der Schule."
+    },
+    {
+      "lb": "4",
+      "section": "PuG9 Lernbereich 4: Globalisierung verstehen und mitgestalten",
+      "position": 1,
+      "competence": "setzen sich mit der politischen und gesellschaftlichen Dimension von Globalisierung auseinander und analysieren mithilfe verschiedener Quellen wesentliche Chancen und Herausforderungen, die sich im Zusammenhang mit der Globalisierung für Einzelne und die Gesellschaft ergeben.",
+      "lessons": [
+        "pg9-globalisierung-dimensionen",
+        "pg9-globalisierung-chancen-risiken"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-globalisierung-dimensionen und pg9-globalisierung-chancen-risiken analysieren politische/gesellschaftliche Dimensionen sowie Chancen und Risiken im Perspektivencheck-Labor."
+    },
+    {
+      "lb": "4",
+      "section": "PuG9 Lernbereich 4: Globalisierung verstehen und mitgestalten",
+      "position": 2,
+      "competence": "identifizieren ein aktuelles Handlungsfeld der Globalisierung und erkennen die Notwendigkeit internationaler Kooperation zur Lösung globaler Probleme.",
+      "lessons": [
+        "pg9-globale-handlungsfelder-sdgs"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-globale-handlungsfelder-sdgs analysiert SDGs der Agenda 2030 und begründet internationale Zusammenarbeit im SDG-Kooperationslabor anhand des Freifahrerproblems."
+    },
+    {
+      "lb": "4",
+      "section": "PuG9 Lernbereich 4: Globalisierung verstehen und mitgestalten",
+      "position": 3,
+      "competence": "erkennen Möglichkeiten eigener Einflussnahme auf ein aktuelles Handlungsfeld der Globalisierung, um das persönliche Verhalten in einer globalisierten Welt zu reflektieren.",
+      "lessons": [
+        "pg9-einflussnahme-global"
+      ],
+      "status": "implemented",
+      "evidence": "pg9-einflussnahme-global unterscheidet bewussten Alltag, Schulprojekte und politische Beteiligung und reflektiert Möglichkeiten sowie Grenzen individuellen Konsums."
+    },
+    {
+      "lb": "4",
+      "section": "PuG9 Lernbereich 4: Globalisierung verstehen und mitgestalten",
+      "position": 4,
+      "competence": "analysieren und präsentieren an einem Beispiel das Zusammenwirken von staatlichen und zivilgesellschaftlichen Akteuren bei globalen Herausforderungen und bewerten deren Gestaltungsspielräume und -grenzen.",
+      "lessons": [
+        "pg9-staat-und-zivilgesellschaft-global"
+      ],
+      "status": "supported",
+      "evidence": "pg9-staat-und-zivilgesellschaft-global vergleicht BMZ, kirchliche Hilfsorganisationen und NGOs wie Amnesty International und Ärzte ohne Grenzen im Akteure-Mix-Labor; die eigene Präsentation eines Fallbeispiels bleibt im Unterricht."
+    }
+  ]
+}

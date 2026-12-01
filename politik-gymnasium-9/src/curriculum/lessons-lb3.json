@@ -1,0 +1,747 @@
+[
+  {
+    "id": "pg9-kommunale-selbstverwaltung",
+    "lb": 3,
+    "title": "Kommunale Ebene: Gemeinde, Bürgermeister und Gemeinderat",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Ob Radweg, Grundschule oder Feuerwehrhaus – viele Entscheidungen des Alltags fallen direkt in der Gemeinde. Welche Organe tragen die kommunale Selbstverwaltung in Bayern?",
+    "review": "Wiederholung aus PuG 8 (LB 4): Politik als Gestaltungsmittel und kommunale Mitwirkung Jugendlicher",
+    "grundwissen": [
+      "Kommunale Selbstverwaltung",
+      "Gemeinderat",
+      "Erster Bürgermeister",
+      "Bürgerentscheid"
+    ],
+    "paragraphs": [
+      "Die Kommune (Gemeinde, Markt oder Stadt) ist die bürgernächste politische Ebene in Deutschland. Artikel 28 Absatz 2 Satz 1 des Grundgesetzes und Artikel 11 Absatz 2 der Bayerischen Verfassung garantieren den Gemeinden das Recht auf kommunale Selbstverwaltung: Sie dürfen alle Angelegenheiten der örtlichen Gemeinschaft in eigener Verantwortung im Rahmen der Gesetze regeln.",
+      "Die wichtigsten politischen Organe auf Gemeindeebene in Bayern sind der Gemeinderat (in Städten Stadtrat) und die Erste Bürgermeisterin bzw. der Erste Bürgermeister (in kreisfreien und Großen Kreisstädten Oberbürgermeisterin bzw. Oberbürgermeister). Beide werden direkt von den wahlberechtigten Bürgerinnen und Bürgern in Kommunalwahlen auf sechs Jahre gewählt.",
+      "Der Gemeinderat ist kein klassisches Parlament, sondern rechtlich ein Verwaltungsorgan – dennoch übernimmt er vor Ort die zentrale politische Willensbildung: Er beschließt den Haushalt, erlässt Ortssatzungen (z. B. zur Straßenreinigung oder Bebauung), entscheidet über kommunale Freizeitangebote und kontrolliert die Gemeindeverwaltung. Der Erste Bürgermeister führt den Vorsitz im Gemeinderat, leitet die Verwaltung und vertritt die Gemeinde nach außen.",
+      "Neben diesen gewählten Vertretungsorganen kennt Bayern in Gemeinden direkte Beteiligungsformen: Bürgerversammlungen geben Gelegenheit zur direkten Aussprache, und über ein Bürgerbegehren können Wahlberechtigte einen verbindlichen Bürgerentscheid über eine kommunale Frage herbeiführen."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 28 Abs. 2 S. 1",
+      "quote": "Den Gemeinden muß das Recht gewährleistet sein, alle Angelegenheiten der örtlichen Gemeinschaft im Rahmen der Gesetze in eigener Verantwortung zu regeln.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (Art. 28 Abs. 2 S. 1 GG)"
+    },
+    "takeaway": "Die kommunale Selbstverwaltung (Art. 28 GG, Art. 11 BayVerf) wird in Bayern vor Ort vor allem durch den direkt gewählten Gemeinderat (Stadtrat) und den Ersten Bürgermeister sowie Bürgerversammlungen und Bürgerentscheide getragen.",
+    "sourceIds": [
+      "lehrplan",
+      "gg-art28",
+      "bayverf",
+      "baygo",
+      "wiki-kommunalpolitik",
+      "wiki-gemeinde-bayern"
+    ],
+    "figures": [
+      "gemeindeOrgane"
+    ],
+    "quiz": {
+      "question": "Was sichert das Grundrecht bzw. die institutionelle Garantie der kommunalen Selbstverwaltung (Art. 28 Abs. 2 GG)?",
+      "answer": "Gemeinden dürfen örtliche Angelegenheiten wie Bauplanung, lokale Freizeitangebote oder Feuerwehren im Rahmen der Gesetze eigenverantwortlich regeln.",
+      "wrong": [
+        "Jede Gemeinde darf Bundesgesetze und Grundrechte auf ihrem Gebiet außer Kraft setzen.",
+        "Allein die bayerische Staatsregierung ernennt jeden Bürgermeister ohne Beteiligung der Bevölkerung."
+      ],
+      "explanation": "Kommunale Selbstverwaltung schützt die Eigenständigkeit der Gemeinden bei örtlichen Aufgaben, bleibt aber stets an Verfassung und Gesetze gebunden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Akteure und Instrumente auf Gemeindeebene unterscheiden",
+      "instruction": "Ordne vier Aufgaben der passenden kommunalen Instanz in Bayern zu.",
+      "categories": [
+        "Gemeinderat / Stadtrat",
+        "Erste Bürgermeisterin / Erster Bürgermeister",
+        "Bürgerschaft direkt"
+      ],
+      "entries": [
+        {
+          "text": "Beschließt den jährlichen Gemeindehaushalt sowie örtliche Bebauungspläne und Satzungen.",
+          "target": 0,
+          "feedback": "Haushalt, Satzungen und grundlegende Gemeindeprojekte beschließt der gewählte Gemeinderat."
+        },
+        {
+          "text": "Leitet die Gemeindeverwaltung im Alltag, bereitet Sitzungen vor und vertritt die Kommune nach außen.",
+          "target": 1,
+          "feedback": "Der Erste Bürgermeister führt die laufenden Verwaltungsgeschäfte und repräsentiert die Gemeinde."
+        },
+        {
+          "text": "Bringt durch Unterschriften ein Bürgerbegehren auf den Weg, um einen Bürgerentscheid auszulösen.",
+          "target": 2,
+          "feedback": "Bürgerbegehren und Bürgerentscheid ermöglichen unmittelbare Sachabstimmungen in der Kommune."
+        },
+        {
+          "text": "Berät in öffentlichen Ausschusssitzungen über die Sanierung der gemeindeeigenen Grundschule.",
+          "target": 0,
+          "feedback": "Gemeinderat und seine Ausschüsse beraten und beschließen über örtliche Investitionen."
+        }
+      ],
+      "conclusion": "Zusammenspiel von gewähltem Rat, Verwaltungsspitze und direkter Bürgerbeteiligung macht die Gemeinde bürgernah."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre kurz, was „kommunale Selbstverwaltung“ bedeutet, und grenze die Aufgaben von Gemeinderat und Erstem Bürgermeister in Bayern voneinander ab.",
+        "hints": [
+          "Verweise auf Art. 28 Abs. 2 GG bzw. Art. 11 BayVerf und den Begriff der örtlichen Gemeinschaft.",
+          "Unterscheide zwischen Beschlussgremium (Rat) und Verwaltungsleitung/Außenvertretung."
+        ],
+        "model": "Kommunale Selbstverwaltung bedeutet nach Art. 28 Abs. 2 GG und Art. 11 BayVerf, dass Gemeinden ihre eigenen örtlichen Angelegenheiten wie Kitas, Feuerwehr, Kulturangebote oder örtliche Straßen im Rahmen der Gesetze selbst regeln dürfen. In Bayern beschließt dafür der direkt gewählte Gemeinderat (Stadtrat) den Haushalt und örtliche Satzungen und kontrolliert die Verwaltung. Der ebenfalls direkt gewählte Erste Bürgermeister führt den Vorsitz im Rat, leitet das Rathaus im Alltag und vertritt die Gemeinde nach außen.",
+        "criteria": [
+          "Kommunale Selbstverwaltung mit Verfassungsbezug präzise erklärt",
+          "Aufgaben des Gemeinderats (Haushalt, Satzungen, Beschlüsse) korrekt dargestellt",
+          "Rolle des Ersten Bürgermeisters (Verwaltungsleitung, Vorsitz, Vertretung) klar abgegrenzt"
+        ]
+      },
+      "2": {
+        "prompt": "Warum gelten Kommunen oft als „Schule der Demokratie“, und weshalb ist es dennoch wichtig, dass auch über kommunale Entscheidungen kritisch berichtet wird?",
+        "hints": [
+          "Beziehe Bürgernähe, Überschaubarkeit und direkte Betroffenheit im Alltag ein.",
+          "Bedenke mögliche Risiken wie Kirchturmdenken, geringe Wahlbeteiligung oder Verfilzung vor Ort."
+        ],
+        "model": "Kommunen sind besonders bürgernah: Entscheidungen über Radwege, Vereine oder Schulen wirken unmittelbar im eigenen Wohnort, und politische Akteure sind persönlich ansprechbar – dadurch erleben Menschen Demokratie konkret. Trotzdem braucht auch Lokalpolitik kritische Kontrolle durch Lokalpresse, Jugendräte und Öffentlichkeit. Wo alle sich kennen, drohen sonst einseitige Interessen von Stammgruppen, zu wenig Rücksicht auf Minderheiten oder sinkende Aufmerksamkeit für wichtige Zukunftsprojekte.",
+        "criteria": [
+          "Chancen der Bürgernähe und Lernfunktion begründet",
+          "Risiken auf lokaler Ebene (z. B. Interessenverflechtung, geringe Aufmerksamkeit) reflektiert",
+          "Rolle kritischer Öffentlichkeit nachvollziehbar bewertet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-landkreis-bezirk-bayern",
+    "lb": 3,
+    "title": "Dreistufige Kommunalverwaltung in Bayern: Gemeinde, Landkreis, Bezirk",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Nicht alles schafft eine kleine Gemeinde allein – deshalb gibt es in Bayern über den Gemeinden noch Landkreise und als dritte kommunale Ebene die Bezirke.",
+    "grundwissen": [
+      "Landkreis",
+      "Landrat",
+      "Kreistag",
+      "Bezirkstag"
+    ],
+    "paragraphs": [
+      "Während manche Aufgaben wie ein Kinderspielplatz oder die Feuerwehr direkt in einer einzelnen Gemeinde gelöst werden können, übersteigen weiterführende Schulen, Krankenhäuser, Kreisstraßen, Abfallwirtschaft oder der öffentliche Nahverkehr oft die Finanz- und Verwaltungskraft einer kleinen Kommune. Deshalb baut Bayerns kommunale Selbstverwaltung auf drei Ebenen auf: Gemeinde (bzw. kreisfreie Stadt), Landkreis und Bezirk.",
+      "Der Landkreis fasst mehrere kreisangehörige Gemeinden zusammen. Seine Hauptorgane sind der direkt gewählte Kreistag sowie die Landrätin bzw. der Landrat, die das Landratsamt leiten. Das Landratsamt erfüllt dabei eine doppelte Rolle: als kommunale Behörde des Landkreises und zugleich als untere staatliche Verwaltungsbehörde des Freistaats (z. B. im Ausländer- oder Naturschutzrecht). Große Städte wie München, Nürnberg, Augsburg oder Regensburg sind kreisfrei und erledigen Gemeinde- und Landkreisaufgaben aus einer Hand.",
+      "Eine besondere bayerische Stärke ist die dritte kommunale Ebene: die sieben Bezirke (Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken, Schwaben). Jede Bürgerin und jeder Bürger wählt parallel zum Landtag den Bezirkstag, der wiederum die Bezirkstagspräsidentin oder den Bezirkstagspräsidenten wählt.",
+      "Die Bezirke übernehmen vor allem überörtliche Sozial- und Gesundheitsaufgaben (etwa Hilfen für Menschen mit Behinderung, Pflegeeinrichtungen, psychiatrische Kliniken) sowie Aufgaben der regionalen Kulturpflege, Heimatgeschichte und Fischereifachberatung."
+    ],
+    "takeaway": "Bayern gliedert die kommunale Selbstverwaltung dreistufig in Gemeinden, Landkreise (Kreistag & Landrat) und sieben Bezirke (Bezirkstag für überörtliche Sozial-, Gesundheits- und Kulturaufgaben).",
+    "sourceIds": [
+      "lehrplan",
+      "baylkr",
+      "baybezo",
+      "wiki-landkreis",
+      "wiki-bezirk-bayern"
+    ],
+    "figures": [
+      "kommunalEbenenBayern"
+    ],
+    "quiz": {
+      "question": "Welche Aufgaben liegen in Bayern typischerweise beim Bezirk als dritter kommunaler Ebene?",
+      "answer": "Überörtliche Sozialhilfen (z. B. für Menschen mit Behinderung und Pflege), Bezirkskliniken und regionale Kulturpflege.",
+      "wrong": [
+        "Das Verlegen von Straßenlaternen in einzelnen Nebenstraßen der Wohngemeinde.",
+        "Die Außen- und Verteidigungspolitik der Bundesrepublik Deutschland."
+      ],
+      "explanation": "Die sieben bayerischen Bezirke entlasten Gemeinden und Landkreise bei besonders spezialisierten und kostenintensiven Sozial-, Gesundheits- und Kulturaufgaben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgaben den drei bayerischen Kommunalebenen zuordnen",
+      "instruction": "Ordne vier konkrete öffentliche Aufgaben der zuständigen Ebene in Bayern zu.",
+      "categories": [
+        "Gemeinde / Stadt",
+        "Landkreis (Kreistag / Landrat)",
+        "Bezirk (Bezirkstag)"
+      ],
+      "entries": [
+        {
+          "text": "Ausweisung neuer Wohnbaugebiete und Unterhalt des örtlichen Jugendtreffs",
+          "target": 0,
+          "feedback": "Bauleitplanung und örtliche Jugendeinrichtungen gehören zu den klassischen Gemeindeaufgaben."
+        },
+        {
+          "text": "Trägerschaft von Realschulen und Gymnasien im Umland, Abfallentsorgung und überörtlicher Schülerverkehr",
+          "target": 1,
+          "feedback": "Für weiterführende Schulen im Kreisgebiet, Kreisstraßen und Abfallwirtschaft sorgt der Landkreis."
+        },
+        {
+          "text": "Eingliederungshilfe für Menschen mit schweren Behinderungen und Betrieb psychiatrischer Fachkliniken",
+          "target": 2,
+          "feedback": "Spezialisierte soziale Hilfen und Fachkliniken übernimmt in Bayern der Bezirk."
+        },
+        {
+          "text": "Führung eines Freilichtmuseums zur regionalen Bau- und Kulturgeschichte Schwaben oder Oberbayerns",
+          "target": 2,
+          "feedback": "Regionale Kultur- und Heimatpflege auf Regierungsbezirksebene gehört zum Bezirk."
+        }
+      ],
+      "conclusion": "Gemeinde, Landkreis und Bezirk bündeln Aufgaben genau dort, wo Größe, Fachwissen und Finanzkraft zusammenpassen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die drei kommunalen Ebenen in Bayern (Gemeinde, Landkreis, Bezirk) mit ihren jeweiligen Hauptorganen und jeweils einer typischen Aufgabe dar.",
+        "hints": [
+          "Nenne zu jeder Ebene das gewählte Gremium bzw. die Spitze und ein konkretes Beispiel.",
+          "Erwähne kurz die Besonderheit kreisfreier Städte und des Bezirks als dritter Ebene."
+        ],
+        "model": "In Bayern gibt es drei kommunale Ebenen: Auf der untersten Ebene stehen die Gemeinden (Gemeinderat und Erster Bürgermeister), die etwa Bauleitplanung, Spielplätze oder Wasserversorgung organisieren. Darauf folgen die Landkreise (Kreistag und Landrat), die beispielsweise Gymnasien, Kreisstraßen, Abfallwirtschaft und den ÖPNV übernehmen (kreisfreie Städte bündeln beide Stufen). Als dritte bayerische Besonderheit kümmern sich die sieben Bezirke (Bezirkstag) um überörtliche Sozial- und Pflegehilfen, psychiatrische Kliniken und regionale Kulturpflege.",
+        "criteria": [
+          "Alle drei Ebenen (Gemeinde, Landkreis, Bezirk) vollständig genannt",
+          "Passende Organe (Rat/Bürgermeister, Kreistag/Landrat, Bezirkstag) richtig zugeordnet",
+          "Jeweils ein treffendes Aufgabenbeispiel angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Schülerinnen einer kleinen Landgemeinde fragen, warum ihr Gymnasium vom Landkreis statt von ihrem eigenen Dorf getragen wird. Erkläre den Grund anhand von Leistungsfähigkeit und Einzugsbereich.",
+        "hints": [
+          "Berücksichtige Schülerzahlen, Baukosten, Lehrpersonal-Ausstattung und Fairness unter Nachbargemeinden.",
+          "Stelle den Bezug zum Gedanken gemeinsamer Aufgabenerfüllung her."
+        ],
+        "model": "Eine kleine Gemeinde mit wenigen tausend Einwohnerinnen und Einwohnern hat weder genügend Schülerinnen und Schüler noch die nötigen Steuermittel, um ein komplettes Gymnasium mit Fachräumen, Turnhalle und Schulbussen allein zu bauen und zu unterhalten. Da Jugendliche aus vielen umliegenden Dörfern dasselbe Gymnasium besuchen, übernimmt der Landkreis als gemeinsamer Zusammenschluss die Schulträgerschaft. So verteilt er die hohen Kosten gerecht über die Kreisumlage auf alle Gemeinden und sichert gleichwertige Lernbedingungen.",
+        "criteria": [
+          "Kosten- und Finanzkraft einer einzelnen kleinen Gemeinde nachvollziehbar bewertet",
+          "Überörtlichen Einzugsbereich von Schülerinnen und Schülern berücksichtigt",
+          "Faire Lastenteilung durch den Landkreis verständlich begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-bayerische-verfassung-organe",
+    "lb": 3,
+    "title": "Bayerische Verfassung: Landtag, Staatsregierung und Verfassungsgerichtshof",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Bayern besitzt seit 1946 eine eigene Verfassung. Welche zentralen Verfassungsorgane üben auf Landesebene Gesetzgebung, Regierung und Verfassungskontrolle aus?",
+    "review": "Querverweis zu Geschichte 9: Wiederaufbau demokratischer Strukturen in Bayern nach 1945 (Bayerische Verfassung von 1946)",
+    "grundwissen": [
+      "Bayerische Verfassung",
+      "Bayerischer Landtag",
+      "Bayerische Staatsregierung",
+      "Bayerischer Verfassungsgerichtshof"
+    ],
+    "paragraphs": [
+      "Als Bundesstaat innerhalb der Bundesrepublik Deutschland besitzt der Freistaat Bayern eine eigene Staatsqualität und eine eigene Landesverfassung. Die Bayerische Verfassung trat bereits am 8. Dezember 1946 nach einem Volksentscheid in Kraft – noch vor dem Grundgesetz. Artikel 2 legt fest, dass Bayern ein Volksstaat ist, in dem das Volk Träger der Staatsgewalt bleibt.",
+      "Artikel 5 der Bayerischen Verfassung teilt diese Gewalt klar in drei Zweige (Gewaltenteilung): Die gesetzgebende Gewalt (Legislative) steht dem Volk (durch Volksentscheid) und der Volksvertretung zu, dem Bayerischen Landtag. Die Bürgerinnen und Bürger wählen die Abgeordneten alle fünf Jahre im Maximilianeum in München.",
+      "Die vollziehende Gewalt (Exekutive) liegt bei der Bayerischen Staatsregierung und den nachgeordneten Behörden. An der Spitze steht die Ministerpräsidentin bzw. der Ministerpräsident; er oder sie leitet die Kabinettssitzungen, bestimmt die Richtlinien der Politik und ernennt die Staatsministerinnen und Staatsminister mit Zustimmung des Landtags.",
+      "Die richterliche Gewalt (Judikative) wird durch unabhängige Gerichte ausgeübt. Als höchstes Verfassungsorgan der bayerischen Rechtsprechung wacht der Bayerische Verfassungsgerichtshof darüber, dass Landesgesetze und Behörden die Bayerische Verfassung und die dort verankerten Grundrechte achten."
+    ],
+    "sourceExcerpt": {
+      "label": "Bayerische Verfassung · Art. 2 und Art. 5",
+      "quote": "Bayern ist ein Volksstaat. Träger der Staatsgewalt ist das Volk. … Die gesetzgebende Gewalt steht ausschließlich dem Volk und der Volksvertretung zu. Die vollziehende Gewalt liegt in den Händen der Staatsregierung und der nachgeordneten Vollzugsbehörden. Die richterliche Gewalt wird durch unabhängige Richter ausgeübt.",
+      "attribution": "Verfassung des Freistaates Bayern (Art. 2 Abs. 1 und Art. 5 BayVerf)"
+    },
+    "takeaway": "Die Bayerische Verfassung (1946) teilt die Staatsgewalt im Freistaat klar zwischen dem Bayerischen Landtag (plus Volk) als Legislative, der Staatsregierung als Exekutive und den Gerichten inklusive Verfassungsgerichtshof als Judikative.",
+    "sourceIds": [
+      "lehrplan",
+      "bayverf",
+      "baylandtag",
+      "bayern-portal",
+      "bayverfgh",
+      "wiki-bayverf",
+      "wiki-landtag",
+      "wiki-bayerische-staatsregierung"
+    ],
+    "figures": [
+      "verfassungsorganeBayern"
+    ],
+    "quiz": {
+      "question": "Welche Besonderheit nennt Art. 5 Abs. 1 der Bayerischen Verfassung bei der gesetzgebenden Gewalt?",
+      "answer": "Die gesetzgebende Gewalt steht nicht nur dem Bayerischen Landtag, sondern gleichberechtigt auch dem Volk selbst (über Volksbegehren und Volksentscheid) zu.",
+      "wrong": [
+        "Allein der Ministerpräsident erlässt alle Landesgesetze ohne Beratung im Landtag.",
+        "Der Bayerische Verfassungsgerichtshof schreibt die Entwürfe für den jährlichen Staatshaushalt."
+      ],
+      "explanation": "Art. 5 Abs. 1 BayVerf verankert ausdrücklich das Volk neben der Volksvertretung als Gesetzgeber – Ausdruck starker direktdemokratischer Elemente in Bayern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgaben den Verfassungsorganen des Freistaats Bayern zuordnen",
+      "instruction": "Ordne vier konkrete Zuständigkeiten dem passenden bayerischen Verfassungsorgan zu.",
+      "categories": [
+        "Bayerischer Landtag",
+        "Bayerische Staatsregierung",
+        "Bayerischer Verfassungsgerichtshof"
+      ],
+      "entries": [
+        {
+          "text": "Berät und verabschiedet Landesgesetze etwa zum Schul-, Polizei- oder Hochschulrecht sowie den bayerischen Landeshaushalt.",
+          "target": 0,
+          "feedback": "Gesetzgebung und Haushaltsbewilligung gehören zu den Kernaufgaben des Landtags."
+        },
+        {
+          "text": "Führt Gesetze durch Ministerien aus, bestimmt politische Richtlinien durch den Ministerpräsidenten und steuert die Landesverwaltung.",
+          "target": 1,
+          "feedback": "Die Staatsregierung steht an der Spitze der vollziehenden Gewalt (Exekutive)."
+        },
+        {
+          "text": "Prüft Popularklagen von Bürgerinnen und Bürgern oder Verfassungsbeschwerden wegen Verletzung der Bayerischen Verfassung.",
+          "target": 2,
+          "feedback": "Der Verfassungsgerichtshof schützt die Landesverfassung – eine Besonderheit ist die bayerische Popularklage."
+        },
+        {
+          "text": "Wählt den Ministerpräsidenten und kontrolliert Ministerien über Anfragen, Ausschüsse und Untersuchungsausschüsse.",
+          "target": 0,
+          "feedback": "Die Kontrolle der Regierung und die Wahl des Regierungschefs sind zentrale Rechte des Parlaments."
+        }
+      ],
+      "conclusion": "Jedes Verfassungsorgan hat einen klaren Auftrag und kontrolliert oder ergänzt die anderen im Rahmen der Gewaltenteilung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die drei zentralen Verfassungsorgane des Freistaats Bayern (Landtag, Staatsregierung, Verfassungsgerichtshof) vor und ordne jedes der passenden Staatsgewalt zu.",
+        "hints": [
+          "Nutze die Begriffe Legislative, Exekutive und Judikative.",
+          "Nenne zu jedem Organ die jeweilige Hauptaufgabe nach der Bayerischen Verfassung."
+        ],
+        "model": "Nach Art. 5 der Bayerischen Verfassung wird die Staatsgewalt auf drei Organe verteilt: Der direkt gewählte Bayerische Landtag bildet zusammen mit dem Volk die Legislative, beschließt Landesgesetze und den Landeshaushalt, wählt den Ministerpräsidenten und kontrolliert die Regierung. Die Bayerische Staatsregierung mit dem Ministerpräsidenten und den Staatsministern bildet die Exekutive und setzt Gesetze über Ministerien und Behörden um. Der Bayerische Verfassungsgerichtshof gehört zur Judikative und entscheidet verbindlich über Verfassungsstreitigkeiten und Grundrechtsverletzungen nach Landesrecht.",
+        "criteria": [
+          "Alle drei Verfassungsorgane (Landtag, Staatsregierung, Verfassungsgerichtshof) korrekt benannt",
+          "Richtige Zuordnung zu Legislative, Exekutive und Judikative",
+          "Jeweilige Kernkompetenz nach der Bayerischen Verfassung präzise erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Die Bayerische Verfassung gilt seit 1946 und kennt Instrumente wie die Popularklage, mit der jede Person in Bayern ein Landesgesetz wegen Verstoßes gegen bayerische Grundrechte anfechten kann. Bewerte den Nutzen einer solchen Verfassungsbeschwerde bzw. Popularklage.",
+        "hints": [
+          "Überlege, welchen Schutz Bürgerinnen dadurch gegenüber Parlamentsmehrheiten erhalten.",
+          "Berücksichtige auch mögliche Gefahren einer Überlastung und welche Rolle unabhängige Richter dabei spielen."
+        ],
+        "model": "Die Möglichkeit, Landesgesetze direkt vor dem Bayerischen Verfassungsgerichtshof prüfen zu lassen, stärkt den Schutz der Grundrechte erheblich: Selbst eine große Mehrheit im Landtag bleibt an die Bayerische Verfassung gebunden, und auch Einzelne oder Minderheiten können unzulässige Eingriffe abwehren. Zwar muss das Gericht sorgfältig trennen, wo Politik freien Gestaltungsspielraum hat und wo Verfassungsgrenzen verletzt sind, um nicht als Ersatzparlament aufzutreten; insgesamt sichert diese Kontrolle jedoch Vertrauen in Rechtsstaat und Verfassung.",
+        "criteria": [
+          "Schutzfunktion für Grundrechte und Minderheiten gegenüber Parlamentsmehrheiten erkannt",
+          "Spannungsfeld zwischen Verfassungskontrolle und politischem Gestaltungsspielraum des Landtags erwähnt",
+          "Ausgewogene Bewertung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-zusammenwirken-freistaat",
+    "lb": 3,
+    "title": "Zusammenwirken der Organe und Gesetzgebung im Freistaat Bayern",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Wie entsteht in Bayern ein neues Landesgesetz – und wie greifen Landtag, Staatsregierung, Verfassungsgerichtshof und Volksbegehren ineinander?",
+    "grundwissen": [
+      "Landesgesetzgebung",
+      "Parlamentarische Kontrolle",
+      "Volksbegehren",
+      "Volksentscheid"
+    ],
+    "paragraphs": [
+      "Die Verfassungsorgane des Freistaats arbeiten nicht isoliert nebeneinander, sondern in einem engen System aus Kooperation und gegenseitiger Kontrolle. Gesetzesinitiativen im Bayerischen Landtag können von Abgeordneten (bzw. Fraktionen), von der Staatsregierung oder unmittelbar aus dem Volk über ein Volksbegehren eingebracht werden.",
+      "Im parlamentarischen Gesetzgebungsverfahren wird ein Entwurf zunächst in den Fachausschüssen gründlich beraten, oft werden Verbände und Fachleute angehört. Anschließend berät und beschließt das Plenum des Landtags in mehreren Lesungen mit Mehrheit; der Ministerpräsident fertigt das Gesetz aus und es wird im Gesetz- und Verordnungsblatt verkündet. Kommt es zu Streit über die Verfassungsmäßigkeit, kann der Bayerische Verfassungsgerichtshof das Gesetz überprüfen.",
+      "Ein besonderes Markenzeichen der Bayerischen Verfassung ist die direkte Gesetzgebung durch das Volk (Art. 74 BayVerf). Nach einem erfolgreichen Zulassungsantrag (der von mindestens 25 000 Stimmberechtigten unterschrieben sein muss) startet ein Volksbegehren. Tragen sich innerhalb der gesetzlichen Frist mindestens ein Zehntel (10 %) der stimmberechtigten Staatsbürgerinnen und Staatsbürger in die Listen ein, muss der Entwurf dem Landtag vorgelegt werden.",
+      "Lehnt der Landtag das Volksbegehren ab, kommt es zum Volksentscheid, bei dem die Mehrheit der abgegebenen gültigen Stimmen entscheidet (bei Verfassungsänderungen gilt zusätzlich ein Zustimmungsquorum von mindestens 25 % der Stimmberechtigten). So verknüpft Bayern repräsentative Demokratie mit direkter Beteiligung."
+    ],
+    "sourceExcerpt": {
+      "label": "Bayerische Verfassung · Art. 74 Abs. 1 und 3",
+      "quote": "Ein Volksentscheid ist herbeizuführen, wenn ein Zehntel der stimmberechtigten Staatsbürger das Begehren nach Schaffung eines Gesetzes stellt. … Das Volksbegehren ist vom Ministerpräsidenten namens der Staatsregierung unter Darlegung ihrer Stellungnahme dem Landtag zu unterbreiten.",
+      "attribution": "Verfassung des Freistaates Bayern (Art. 74 Abs. 1 und 3 BayVerf)"
+    },
+    "takeaway": "Landesgesetze entstehen in Bayern im Zusammenspiel von Staatsregierung, Landtag und – bei Volksbegehren (25 000 Antragsunterschriften, danach 10 % Eintragung nach Art. 74 BayVerf) – den Stimmberechtigten selbst; der Verfassungsgerichtshof wacht über die Verfassungsgrenzen.",
+    "sourceIds": [
+      "lehrplan",
+      "bayverf",
+      "baylandtag",
+      "bayverfgh",
+      "wiki-buergerbegehren"
+    ],
+    "figures": [
+      "landesgesetzgebungBayern"
+    ],
+    "lab": "bayernOrganeLab",
+    "quiz": {
+      "question": "Wann muss in Bayern nach Art. 74 BayVerf ein Volksentscheid über ein Volksbegehren herbeigeführt werden?",
+      "answer": "Wenn mindestens ein Zehntel (10 %) der stimmberechtigten Staatsbürgerinnen und Staatsbürger das ausgearbeitete Volksbegehren unterstützt und der Landtag den Entwurf nicht unverändert annimmt.",
+      "wrong": [
+        "Bereits sobald 500 Schülerinnen und Schüler einen Wunsch auf einer Webseite äußern.",
+        "Nur wenn sowohl alle Bürgermeister als auch der Verfassungsgerichtshof vorher zustimmen."
+      ],
+      "explanation": "Nach dem Zulassungsantrag (25 000 Unterschriften nach Landeswahlgesetz) verlangt Art. 74 Abs. 1 BayVerf für das erfolgreiche Volksbegehren ein Zehntel (10 %) der Stimmberechtigten; nimmt der Landtag es nicht an, entscheidet das Volk im Volksentscheid."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Weg eines bayerischen Volksbegehrens zum Volksentscheid ordnen",
+      "instruction": "Bringe die fünf Stationen der Volksgesetzgebung in Bayern nach Art. 74 BayVerf und Landeswahlgesetz in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1. Ausarbeitung eines begründeten Gesetzentwurfs und Sammlung von 25 000 Unterschriften für den Zulassungsantrag",
+          "target": 0,
+          "feedback": "Jedes Volksbegehren braucht einen vollständigen Gesetzentwurf und einen gültigen Zulassungsantrag."
+        },
+        {
+          "text": "2. Prüfung der Zulässigkeit (ggf. durch Staatsministerium des Innern und Verfassungsgerichtshof)",
+          "target": 1,
+          "feedback": "Vor der Eintragung wird geprüft, ob das Land zuständig ist und der Entwurf verfassungskonform bleibt."
+        },
+        {
+          "text": "3. Eintragungsfrist im Rathaus: Mindestens 10 % der Stimmberechtigten (ein Zehntel) unterstützen das Begehren",
+          "target": 2,
+          "feedback": "Erst die 10-%-Hürde aus Art. 74 Abs. 1 BayVerf macht das Volksbegehren erfolgreich."
+        },
+        {
+          "text": "4. Vorlage durch den Ministerpräsidenten an den Landtag samt Stellungnahme der Staatsregierung",
+          "target": 3,
+          "feedback": "Der Landtag kann das Gesetz unverändert annehmen – dann wird ein Volksentscheid unnötig – oder ablehnen bzw. einen Gegenentwurf vorlegen."
+        },
+        {
+          "text": "5. Volksentscheid an den Wahlurnen bei Ablehnung durch den Landtag",
+          "target": 4,
+          "feedback": "Im Volksentscheid stimmen die Bürgerinnen und Bürger abschließend über das Gesetz ab."
+        }
+      ],
+      "conclusion": "So wirken Initiativgruppen, Staatsregierung, Verfassungsgerichtshof, Landtag und Stimmberechtigte geordnet zusammen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an den beiden Wegen „Parlamentsgesetzgebung“ und „Volksgesetzgebung“ in Bayern, wie Landtag, Staatsregierung, Verfassungsgerichtshof und Bürgerinnen zusammenwirken.",
+        "hints": [
+          "Beschreibe kurz Initiative, Ausschussberatung und Beschluss im Landtag sowie Kontrolle durch das Gericht.",
+          "Nenne die Hürden (25 000 bzw. ein Zehntel / 10 %) beim bayerischen Volksbegehren."
+        ],
+        "model": "Im regulären Gesetzgebungsverfahren bringt meist die Staatsregierung oder eine Fraktion einen Entwurf in den Landtag ein, Ausschüsse beraten Details und die Mehrheit beschließt das Gesetz; der Verfassungsgerichtshof prüft es bei Klagen auf Verfassungstreue. In der bayerischen Volksgesetzgebung können zudem Bürgerinnen nach einem Zulassungsantrag mit 25 000 Unterschriften ein Volksbegehren starten: Tragen sich mindestens ein Zehntel der Stimmberechtigten ein und lehnt der Landtag den Entwurf ab, entscheidet das Volk direkt im Volksentscheid.",
+        "criteria": [
+          "Zusammenspiel von Regierung, Landtag und Verfassungsgerichtshof richtig erklärt",
+          "Ablauf und Hürden des bayerischen Volksbegehrens (25 000 / 10 %) korrekt benannt",
+          "Verbindung beider Wege nachvollziehbar dargestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Manche fordern, die 10-%-Hürde beim bayerischen Volksbegehren deutlich auf 2 % abzusenken, andere warnen vor zu häufigen Abstimmungen. Erörtere Vor- und Nachteile einer Absenkung.",
+        "hints": [
+          "Wäge niedrigere Zugangsschwellen für kleinere Initiativen gegen Gründlichkeit, Wahlkosten und Stabilität parlamentarischer Kompromisse ab.",
+          "Beziehe die Aufgabe des Landtags als gewähltem Arbeitsparlament mit ein."
+        ],
+        "model": "Eine niedrigere Hürde würde es auch kleineren Bürgerinitiativen ohne große Verbände erleichtern, Themen direkt bis zum Volksentscheid zu bringen, und könnte die politische Beteiligung beleben. Andererseits soll die 10-%-Hürde sicherstellen, dass nur Anliegen mit breitem gesellschaftlichem Rückhalt zu aufwendigen landesweiten Abstimmungen führen; bei einer sehr niedrigen Quote könnten gut organisierte Einzelgruppen häufige Ja/Nein-Abstimmungen erzwingen und den Raum für differenzierte Kompromisse im Landtag schmälern. Eine moderate Modernisierung – etwa zusätzliche digitale Eintragungsmöglichkeiten unter Beibehaltung eines klaren Quorums – erscheint ausgewogener als eine radikale Absenkung.",
+        "criteria": [
+          "Argumente für eine niedrigere Hürde (Chancengleichheit kleinerer Initiativen, Teilhabe) benannt",
+          "Gegenargumente (Schutz vor Dauerabstimmungen, Kompromissfähigkeit des Landtags) geprüft",
+          "Abgewogenes Gestaltungs- oder Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-aufgabenverteilung-foederalismus",
+    "lb": 3,
+    "title": "Aufgabenverteilung: Kommune vs. Freistaat – zentral oder dezentral?",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Sollte der Freistaat möglichst vieles landesweit einheitlich regeln, oder sollten Kommunen vor Ort selbst entscheiden? Genau darum geht es bei der Suche nach der richtigen Aufgabenverteilung.",
+    "grundwissen": [
+      "Subsidiaritätsprinzip",
+      "Zentralismus",
+      "Dezentralisierung",
+      "Pflichtaufgabe"
+    ],
+    "paragraphs": [
+      "Zwischen Kommune und Freistaat Bayern gilt eine abgestufte Aufgabenverteilung, die stark vom Subsidiaritätsprinzip geprägt ist: Was die kleinere, bürgernähere Einheit – also die Gemeinde oder der Landkreis – selbst wirksam regeln kann, soll ihr nicht von einer höheren Ebene abgenommen werden. Erst wenn ein Thema überörtliche Koordination, gleiche Standards oder größere Finanzkraft verlangt, übernimmt das Land.",
+      "Im bayerischen Kommunalrecht unterscheidet man dabei zwischen eigenem und übertragenem Wirkungskreis. Im eigenen Wirkungskreis entscheidet die Kommune selbst – teils bei gesetzlich vorgeschriebenen Pflichtaufgaben (wie Abwasserentsorgung, Brandschutz oder Grundschulgebäuden), teils bei freiwilligen Aufgaben (wie Schwimmbad, Bibliothek oder Jugendzentrum). Im übertragenen Wirkungskreis führt die Kommune staatliche Aufgaben im Auftrag des Freistaats aus, etwa im Melde- oder Passwesen.",
+      "Beide Prinzipien haben klare Vor- und Nachteile: Eine dezentrale Verteilung berücksichtigt örtliche Besonderheiten – etwa Unterschiede zwischen Großstadt und Alpenregion –, stärkt Bürgernähe und schützt vor übermäßiger Machtballung. Zugleich können zwischen reichen und ärmeren Gemeinden Qualitätsunterschiede entstehen, wenn lokale Steuereinnahmen schwanken.",
+      "Eine zentrale Landesregelung (etwa bei Lehrplänen, Schulabschlüssen oder Polizeirecht) schafft dagegen Einheitlichkeit, Rechtssicherheit und gleiche Mindeststandards im ganzen Freistaat, kann aber weniger flexibel auf besondere Situationen in einzelnen Orten eingehen."
+    ],
+    "takeaway": "Das Subsidiaritätsprinzip verteilt Aufgaben zwischen Kommune und Freistaat: Dezentralisierung ermöglicht Bürgernähe und Ortskenntnis, Zentralisierung sichert landesweite Gleichwertigkeit und einheitliche Standards.",
+    "sourceIds": [
+      "lehrplan",
+      "baygo",
+      "gg-art28",
+      "wiki-foederalismus",
+      "wiki-subsidiaritaet"
+    ],
+    "figures": [
+      "zentralDezentralWaage"
+    ],
+    "lab": "aufgabenVerteilungLab",
+    "quiz": {
+      "question": "Was besagt das Subsidiaritätsprinzip für die Aufgabenverteilung zwischen Kommune und Freistaat?",
+      "answer": "Die bürgernähere untere Ebene soll Aufgaben selbst erfüllen, solange sie dazu fähig ist; die höhere Ebene greift nur ein, wenn Aufgaben dort besser oder einheitlich gelöst werden müssen.",
+      "wrong": [
+        "Alle Entscheidungen müssen grundsätzlich zuerst von der Landesregierung allein getroffen werden.",
+        "Keine Gemeinde darf jemals eigene Projekte ohne persönliche Unterschrift des Ministerpräsidenten starten."
+      ],
+      "explanation": "Subsidiarität gibt der kleineren, ortsnahen Gemeinschaft Vorrang und verhindert unnötige Zentralisierung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgaben nach Zuständigkeit und Vorteil einordnen",
+      "instruction": "Ordne vier Themen aus Bayern dem jeweils sinnvollsten Prinzip oder Wirkungskreis zu.",
+      "categories": [
+        "Kommunaler eigener Wirkungskreis",
+        "Übertragener Wirkungskreis (Auftrag des Landes)",
+        "Zentrale Landesregelung (Freistaat)"
+      ],
+      "entries": [
+        {
+          "text": "Die Gemeinde entscheidet über Öffnungszeiten des kommunalen Jugendtreffs und Standort eines neuen Radwegs.",
+          "target": 0,
+          "feedback": "Örtliche Infrastruktur und Freizeitgestaltung lassen sich bürgernah vor Ort am besten regeln."
+        },
+        {
+          "text": "Das Einwohnermeldeamt im Rathaus stellt nach einheitlichen gesetzlichen Vorgaben Personalausweise aus.",
+          "target": 1,
+          "feedback": "Das Pass- und Meldewesen führen Kommunen im übertragenen Wirkungskreis nach staatlichen Regeln aus."
+        },
+        {
+          "text": "Der Freistaat legt einheitliche Abituranforderungen und schulische Kernlehrpläne für ganz Bayern fest.",
+          "target": 2,
+          "feedback": "Vergleichbare Bildungsabschlüsse im ganzen Bundesland verlangen eine zentrale Landesregelung."
+        },
+        {
+          "text": "Der Stadtrat beschließt als Pflichtaufgabe den Ausbau einer kommunalen Kläranlage für die Stadt.",
+          "target": 0,
+          "feedback": "Wasser- und Abwasserentsorgung ist eine eigene Pflichtaufgabe der Gemeinde."
+        }
+      ],
+      "conclusion": "Gute Politik kombiniert ortsnahe Freiheit bei lokalen Bedürfnissen mit einheitlichen Landesstandards dort, wo Vergleichbarkeit zählt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne jeweils zwei Vorteile und zwei Nachteile einer dezentralen (kommunalen) im Vergleich zu einer zentralen (landesweiten) Entscheidungsverteilung am Beispiel des Schul- oder Freizeitbereichs.",
+        "hints": [
+          "Denke bei dezentral an Ortsnähe, Mitsprache und regionale Anpassung vs. finanzielle Ungleichheit.",
+          "Denke bei zentral an gleiche Standards und Vergleichbarkeit vs. geringere Flexibilität vor Ort."
+        ],
+        "model": "Eine dezentrale Aufgabenzuweisung an die Kommunen hat den Vorteil großer Bürgernähe und passgenauer Lösungen, etwa wenn eine Gemeinde ihren Jugendtreff oder Schulbusplan an lokale Bedingungen anpasst; ein Nachteil sind mögliche Ungleichheiten zwischen finanzstarken und klammen Kommunen sowie höherer Abstimmungsaufwand. Zentrale Landesentscheidungen garantieren dagegen einheitliche Standards – etwa beim bayerischen Lehrplan oder Schulabschlüssen – und bündeln Fachwissen, wirken aber vor Ort manchmal starr und weiter weg von den Betroffenen.",
+        "criteria": [
+          "Je zwei treffende Vor- und Nachteile für dezentral vs. zentral benannt",
+          "Konkretes Anwendungsbeispiel (Schule oder Freizeit) sinnvoll integriert",
+          "Fachbegriffe (Subsidiarität/Dezentralisierung) präzise genutzt"
+        ]
+      },
+      "2": {
+        "prompt": "Sollte der Freistaat Bayern landesweit einheitliche Mindestöffnungszeiten für kommunale Jugendzentren gesetzlich vorschreiben, oder sollte jede Gemeinde darüber selbst entscheiden? Begründe dein Urteil.",
+        "hints": [
+          "Wäge Schutz gleicher Jugendchancen in allen Regionen gegen kommunale Selbstverwaltung und unterschiedliche Bedarfe in Dorf und Großstadt ab.",
+          "Prüfe einen Zwischenweg wie gezielte Landesförderung statt starrer Pflichtzeiten."
+        ],
+        "model": "Verpflichtende, identische Öffnungszeiten für alle Kommunen in Bayern würden in den geschützten Kernbereich der kommunalen Selbstverwaltung eingreifen und übersähen reale Unterschiede: Ein Dorf mit wenigen Jugendlichen und starkem Vereinsleben braucht andere Zeiten als ein Großstadtviertel. Gleichzeitig darf Jugendarbeit in finanzschwachen Kommunen nicht völlig wegbrechen. Deshalb sollte die Entscheidung über konkrete Öffnungszeiten dezentral bei Gemeinde und Jugendbeteiligung bleiben, während der Freistaat gezielte Förderprogramme bereitstellt, damit auch ärmere Landkreise verlässliche Jugendangebote finanzieren können.",
+        "criteria": [
+          "Spannungsfeld zwischen gleichen Lebensbedingungen und kommunaler Selbstverwaltung herausgearbeitet",
+          "Unterschiede zwischen ländlichen und städtischen Kommunen beachtet",
+          "Ausgewogenes Entscheidungsurteil mit Förderalternativen formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-kommunale-aufgaben-finanzierung",
+    "lb": 3,
+    "title": "Kommunale Aufgaben und Finanzierung am konkreten Streitfall",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Straßenbau, Abfallbeseitigung, Schwimmbad oder Jugendzentrum – alles kostet Geld. Wie finanzieren Kommunen ihre Aufgaben, und warum geraten Pflicht- und freiwillige Aufgaben oft in Konflikt?",
+    "grundwissen": [
+      "Kommunaler Haushalt",
+      "Pflichtaufgaben",
+      "Freiwillige Aufgaben",
+      "Gewerbesteuer"
+    ],
+    "paragraphs": [
+      "Jede bayerische Gemeinde verwaltet eigene Einnahmen und Ausgaben in einem jährlichen Haushaltsplan. Ihre wichtigsten Einnahmequellen sind eigene Steuern – allen voran die Gewerbesteuer und die Grundsteuer –, Anteile an Einkommen- und Umsatzsteuer, Gebühren und Beiträge für konkrete Leistungen (wie Müllabfuhr, Wasser oder Kindergarten) sowie Finanzzuweisungen vom Freistaat Bayern im kommunalen Finanzausgleich.",
+      "Auf der Ausgabenseite stehen sich Pflichtaufgaben und freiwillige Aufgaben gegenüber. Pflichtaufgaben müssen gesetzlich erfüllt werden: Dazu zählen unter anderem der Bau und Unterhalt von Grundschulen, die Feuerwehr, Wasserversorgung, Abwasser- und Abfallbeseitigung (oft durch den Landkreis) sowie der Erhalt der Gemeindestraßen.",
+      "Freiwillige Aufgaben darf die Gemeinde nach eigenem Ermessen anbieten, soweit Geld übrig ist: Dazu gehören öffentliche Büchereien, Hallenbäder, Musikschulen, Kulturfeste, Sportförderung und oft auch offene Jugendtreffs. Gerade sie machen einen Ort für junge Menschen lebenswert, geraten aber in knappen Haushaltsjahren als Erste unter Spardruck.",
+      "Bei konkreten kommunalen Streitfällen – etwa ob ein Straßenbauprojekt verschoben wird, um ein Jugendfreizeitzentrum zu sanieren, oder ob Gebühren moderat steigen – prallen daher gesetzliche Bindungen, Finanzgrenzen und gesellschaftliche Prioritäten hart aufeinander."
+    ],
+    "takeaway": "Kommunen finanzieren sich aus Gewerbe- und Grundsteuer, Steueranteilen, Gebühren und Landeszuweisungen; in knappen Haushalten konkurrieren gesetzliche Pflichtaufgaben mit lebensnahen freiwilligen Angeboten wie Jugendtreffs.",
+    "sourceIds": [
+      "lehrplan",
+      "baygo",
+      "wiki-kommunalpolitik",
+      "bpb-lexikon"
+    ],
+    "figures": [
+      "kommunaleEinnahmen"
+    ],
+    "lab": "kommunalHaushaltLab",
+    "quiz": {
+      "question": "Warum geraten in Kommunen mit knapper Kasse häufig Jugendtreffs, Bibliotheken oder Schwimmbäder zuerst unter Kürzungsdruck?",
+      "answer": "Weil sie meist freiwillige Aufgaben der Gemeinde sind, während Pflichtaufgaben wie Feuerwehr, Grundschulunterhalt oder Straßenunterhalt gesetzlich erbracht werden müssen.",
+      "wrong": [
+        "Weil Jugendliche rechtlich gar keine kommunalen Einrichtungen besuchen dürfen.",
+        "Weil Gemeinden gesetzlich verboten ist, Geld für Freizeit oder Kultur auszugeben."
+      ],
+      "explanation": "Rechtlich muss eine Gemeinde zuerst ihre Pflichtaufgaben finanzieren; Sparbeschlüsse treffen daher oft die freiwilligen Leistungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kommunale Haushaltsposten analysieren",
+      "instruction": "Prüfe den fiktiven Haushalt der Beispielgemeinde Grünberg und ordne die vier Posten richtig ein.",
+      "dataTable": {
+        "title": "Fiktiver Haushaltsauszug der Gemeinde Grünberg (Modellwerte in Tsd. €)",
+        "unit": "Betrag (Tsd. €)",
+        "rows": [
+          { "label": "Einnahmen: Gewerbe-, Grundsteuer & Anteile", "value": 4200 },
+          { "label": "Einnahmen: Gebühren & Landeszuschüsse", "value": 2800 },
+          { "label": "Pflichtausgaben: Schulen, Feuerwehr, Straßen, Abfall", "value": 5600 },
+          { "label": "Freiwillige Aufgaben: Jugendtreff, Bücherei, Sportbad", "value": 1400 }
+        ],
+        "note": "Fiktives Unterrichtsbeispiel für einen ausgeglichenen Verwaltungshaushalt (7 000 Tsd. € Einnahmen = 7 000 Tsd. € Ausgaben)."
+      },
+      "categories": [
+        "Kommunale Einnahmequelle",
+        "Gesetzliche Pflichtaufgabe",
+        "Freiwillige Aufgabe"
+      ],
+      "entries": [
+        {
+          "text": "Gewerbesteuer ortsansässiger Betriebe und Grundsteuer von Grundstücken",
+          "target": 0,
+          "feedback": "Gewerbe- und Grundsteuer gehören zu den wichtigsten eigenen Steuereinnahmen einer Gemeinde."
+        },
+        {
+          "text": "Instandsetzung einer schadhaften Ortsstraße und laufende Kosten der Freiwilligen Feuerwehr",
+          "target": 1,
+          "feedback": "Verkehrssicherheit und Brandschutz sind gesetzliche Pflichtaufgaben."
+        },
+        {
+          "text": "Wiedereröffnung des sanierungsbedürftigen Jugendtreffs am Nachmittag",
+          "target": 2,
+          "feedback": "Offene Freizeitangebote für Jugendliche sind meist freiwillige Aufgaben, die politische Prioritäten brauchen."
+        },
+        {
+          "text": "Gebühren für Abfallentsorgung und Zuweisungen aus dem bayerischen Finanzausgleich",
+          "target": 0,
+          "feedback": "Leistungsgebühren und Landeszuweisungen ergänzen die eigenen Steuereinnahmen."
+        }
+      ],
+      "conclusion": "Nur wenn Pflicht- und freiwillige Aufgaben klug ausbalanciert und Einnahmen transparent geplant werden, bleibt eine Kommune handlungsfähig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die wichtigsten Einnahmequellen einer bayerischen Gemeinde und erkläre anhand zweier konkreter Beispiele den Unterschied zwischen Pflichtaufgaben und freiwilligen Aufgaben.",
+        "hints": [
+          "Nenne Steuern (Gewerbe-, Grundsteuer, Steueranteile), Gebühren und Landeszuweisungen.",
+          "Unterscheide gesetzlich verpflichtende Leistungen von frei gestaltbaren Angeboten."
+        ],
+        "model": "Bayerische Gemeinden finanzieren sich vor allem über eigene Steuern (Gewerbe- und Grundsteuer), Anteile an Einkommen- und Umsatzsteuer, Gebühren (etwa für Wasser oder Müllabfuhr) sowie Schlüsselzuweisungen des Freistaats. Bei den Ausgaben müssen Pflichtaufgaben wie die Unterhaltung der Grundschule, Straßenbau oder die Feuerwehr zwingend erfüllt werden. Freiwillige Aufgaben wie ein Jugendtreff, eine Gemeindebücherei oder ein Freibad darf der Gemeinderat selbst gestalten – sie stehen aber bei Geldmangel besonders stark unter Spardruck.",
+        "criteria": [
+          "Wichtige kommunale Einnahmen (Steuern, Gebühren, Zuweisungen) vollständig genannt",
+          "Unterschied Pflichtaufgabe vs. freiwillige Aufgabe zutreffend erklärt",
+          "Je mindestens ein passendes Aufgabenbeispiel angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Im Gemeinderat stehen 400 000 € für eine Maßnahme bereit: Entweder wird die Ortsdurchfahrt komplett neu asphaltiert oder der marode Jugendtreff saniert, während die Straße zunächst nur punktuell ausgebessert wird. Entwickle ein begründetes Entscheidungsurteil.",
+        "hints": [
+          "Vergleiche Verkehrssicherheit und gesetzliche Unterhaltspflicht mit sozialem Nutzen und Jugendbeteiligung.",
+          "Prüfe eine gestufte Lösung, die Sicherheit gewährleistet und den Jugendtreff erhält."
+        ],
+        "model": "Eine völlige Vernachlässigung der Ortsdurchfahrt wäre unverantwortlich, weil Verkehrssicherheit eine kommunale Pflichtaufgabe ist und Folgeschäden die Kosten später noch erhöhen würden. Eine reine Luxussanierung der Straße auf Kosten des einzigen Jugendtreffs würde jedoch zentrale soziale Räume für junge Menschen zerstören und Politikverdrossenheit fördern. Sinnvoll ist eine gestufte Kompromisslösung: Gefahrenstellen der Straße werden sofort verkehrssicher ausgebessert, und mit den übrigen Mitteln plus möglicher Jugendförderzuschüsse des Landkreises wird der Jugendtreff schrittweise saniert.",
+        "criteria": [
+          "Konflikt zwischen Pflichtaufgabe (Verkehrssicherheit) und freiwilliger Jugendpolitik erkannt",
+          "Langfristige finanzielle und soziale Folgen abgewogen",
+          "Tragfähiges, begründetes Entscheidungsurteil inklusive Kompromissvorschlag formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg9-lokalpolitisches-engagement",
+    "lb": 3,
+    "title": "Lokalpolitisches Engagement und Erkundung eines politischen Organs",
+    "period": "LB 3 · Politik mitgestalten in der Kommune und im Freistaat Bayern",
+    "intro": "Wie kannst du selbst lokalpolitische Themen voranbringen – und wie erkundest du ein kommunales oder bayerisches Organ so gründlich, dass daraus eine überzeugende Schautafel entsteht?",
+    "grundwissen": [
+      "Lokalpolitisches Engagement",
+      "Öffentlichkeitsarbeit",
+      "Organ-Erkundung",
+      "Schautafel"
+    ],
+    "paragraphs": [
+      "Lokalpolitisches Engagement beginnt selten mit großen Wahlkämpfen, sondern oft vor der eigenen Haustür: Eine Schülergruppe möchte sicherere Fahrradwege, mehr Trinkbrunnen im Ort oder einen öffentlichen Sportplatz. Um Gehör zu finden, stehen vielfältige Wege offen – vom Besuch öffentlicher Gemeinderatssitzungen und sachlichen Anfragen an Fraktionen über eine gut begründete Informationsveranstaltung bis hin zu einem faktenbasierten Aufruf in sozialen Netzwerken oder der Lokalzeitung.",
+      "Dabei zeigt die Praxis sowohl Chancen als auch Herausforderungen: Vor Ort sind Wege zu Entscheidungsträgern kurz, und sichtbare Erfolge motivieren stark. Gleichzeitig braucht lokalpolitisches Engagement Ausdauer, weil Haushaltsberatungen und Bauvorschriften Monate dauern, und erfordert Respekt im Ton – persönliche Angriffe im Netz schaden einem Anliegen meist mehr, als sie nützen.",
+      "Um politische Institutionen wirklich zu verstehen, hilft eine gezielte Erkundung eines Organs auf Kommunal- oder Landesebene (etwa Gemeinderat, Kreistag, Jugendparlament, Landtagsabgeordnetenbüro oder Bayerischer Landtag). Dabei recherchierst du die rechtlichen Aufgaben, wählst eine konkrete regionale Herausforderung und überprüfst Fakten aus verlässlichen Quellen (Protokolle, offizielle Webseiten, ggf. Gespräche).",
+      "Für die Präsentation auf einer Schautafel im Schulgebäude gelten klare Qualitätsregeln: ein aussagekräftiger Titel, knappe strukturierte Textblöcke statt langer Fließtexte, ein klares Schaubild zu Aufgaben und Akteuren, mindestens ein konkretes regionales Problembeispiel samt Lösungsansatz sowie saubere Quellenangaben."
+    ],
+    "takeaway": "Lokalpolitisches Engagement verbindet Ausdauer, Fairness und gute Argumente; eine fundierte Organ-Erkundung präsentiert Aufgaben, regionale Herausforderungen und Quellen übersichtlich – etwa als Schautafel in der Schule.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil",
+      "baylandtag",
+      "wiki-kommunalpolitik",
+      "wiki-politische-partizipation"
+    ],
+    "figures": [
+      "engagementKommuneWege"
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog · Erkundung eines politischen Organs und Schautafel",
+      "steps": [
+        "Amtliche Grundlage klären: Zuständigkeit, Wahlweise und Kompetenzen des Organs aus Verfassung oder Gemeindeordnung belegen.",
+        "Regionales Problem verknüpfen: Ein konkretes aktuelles Thema vor Ort oder im Regierungsbezirk herausgreifen.",
+        "Visuell strukturieren: Klare Überschrift, kurze Stichpunkte, Ablaufgrafik und großen Textabstand für Leserinnen im Schulflur wählen.",
+        "Quellen & Beteiligungsweg nennen: Belege angeben und zeigen, wie Jugendliche selbst mit dem Organ Kontakt aufnehmen können."
+      ]
+    },
+    "quiz": {
+      "question": "Was macht eine Schautafel im Schulgebäude über ein politisches Organ besonders wirkungsvoll?",
+      "answer": "Eine klare Struktur mit knappen Texten, Schaubild zu Aufgaben, aktuellem Regionalbeispiel, Beteiligungshinweis und geprüften Quellen.",
+      "wrong": [
+        "Möglichst fünf dicht gedruckte Seiten Fließtext ohne Überschriften oder Grafiken.",
+        "Reine Meinungsbehauptungen ohne Nennung von Rechtsgrundlagen und Belegen."
+      ],
+      "explanation": "Im Schulflur bleiben Leserinnen nur bei klarer Gliederung, anschaulichem Regionalbezug und verlässlichen Fakten stehen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Planung einer Organ-Erkundung und Schautafel ordnen",
+      "instruction": "Ordne die fünf Arbeitsschritte von der Auswahl eines Organs bis zur fertigen Präsentation in der Schule.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1. Organ wählen (z. B. Gemeinderat, Kreistag oder Bayerischer Landtag) und amtliche Zuständigkeiten klären",
+          "target": 0,
+          "feedback": "Am Anfang steht immer die genaue Bestimmung von Rolle und Rechtsgrundlage des Organs."
+        },
+        {
+          "text": "2. Offizielle Protokolle, Webseiten und eine aktuelle Herausforderung in der eigenen Region recherchieren",
+          "target": 1,
+          "feedback": "Regionale Beispiele machen abstrakte Zuständigkeiten für Mitschülerinnen greifbar."
+        },
+        {
+          "text": "3. Nach Möglichkeit öffentliche Sitzung besuchen oder gezielte Rückfragen an Mandatsträger stellen",
+          "target": 2,
+          "feedback": "Eigene Beobachtungen oder Antworten vor Ort vertiefen die Recherche."
+        },
+        {
+          "text": "4. Fakten prüfen, knappe Texte, Schaubild und Beteiligungswege für die Schautafel entwerfen",
+          "target": 3,
+          "feedback": "Reduktion aufs Wesentliche und visuelle Struktur entscheiden über Verständlichkeit."
+        },
+        {
+          "text": "5. Schautafel im Schulgebäude ausstellen und Mitschülerinnen Rückfragen ermöglichen",
+          "target": 4,
+          "feedback": "Die Präsentation teilt Ergebnisse und regt andere Jugendliche zur politischen Teilhabe an."
+        }
+      ],
+      "conclusion": "Mit systematischer Recherche und klarer Gestaltung wird Politik vor Ort für die ganze Schule sichtbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane ein kleines lokalpolitisches Engagementprojekt (z. B. einen sachlichen Social-Media-Aufruf oder eine schulische Informationsveranstaltung) zu einem konkreten Thema vor Ort und benenne zwei Chancen sowie zwei Herausforderungen.",
+        "hints": [
+          "Wähle ein überschaubares Thema wie Schulbushaltestelle, Radweg oder Jugendbudget.",
+          "Nenne Adressaten, Ziel des Projekts und realistische Hindernisse wie Zeitaufwand oder Reichweite."
+        ],
+        "model": "Für einen besser beleuchteten Fuß- und Radweg zum Bahnhof könnte eine Schülergruppe eine sachliche Informationsveranstaltung im Schulhaus mit Vertretern des Gemeinderats und der Verkehrsplanung organisieren und zuvor über einen kurzen, faktengestützten Social-Media-Aufruf Unterschriften und Fotos von Gefahrenstellen sammeln. Chancen sind direkte Sichtbarkeit bei Entscheidungsträgern und konkretes Lernen demokratischer Praxis; Herausforderungen liegen im Zeitaufwand neben dem Unterricht, in knappen Gemeindekassen und in der Gefahr, dass Diskussionen im Netz ohne Moderation unsachlich werden.",
+        "criteria": [
+          "Konkretes Engagementprojekt mit klarem Adressaten skizziert",
+          "Zwei realistische Chancen benannt",
+          "Zwei plausible Herausforderungen berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Arbeitsgruppe möchte eine Schautafel über den Bezirkstag gestalten, füllt sie aber ausschließlich mit allgemeinen Paragrafen ohne Bezug zur Region und ohne Hinweis auf Mitwirkung. Bewerte diesen Entwurf und schlage gezielte Verbesserungen vor.",
+        "hints": [
+          "Nutze Qualitätskriterien für eine Schautafel (Verständlichkeit, Regionalbezug, Visualisierung, Partizipation).",
+          "Schlage ein konkretes regionales Beispiel für den Bezirk vor."
+        ],
+        "model": "Reine Gesetzestexte verfehlen das Ziel einer Schautafel im Schulgebäude, weil Schülerinnen und Schüler beim Vorbeigehen kaum lange Paragrafenketten lesen und keinen Bezug zu ihrem eigenen Alltag erkennen. Die Gruppe sollte die Kernaufgaben (etwa Bezirkskliniken, Hilfen für Menschen mit Behinderung und regionale Museen) mit einer knappen Grafik erklären, ein konkretes Projekt aus dem eigenen bayerischen Bezirk als Beispiel vorstellen und angeben, wann der Bezirkstag öffentlich tagt oder wie man Anliegen einbringt – natürlich mit sauberer Quellenangabe.",
+        "criteria": [
+          "Schwächen reiner Paragrafen-Listen für eine Ausstellung im Schulhaus treffend kritisiert",
+          "Mindestens drei konkrete Verbesserungen (Grafik, Regionalbeispiel, Beteiligungshinweis, Quellen) benannt",
+          "Fachliche Korrektheit zum Bezirkstag gewahrt"
+        ]
+      }
+    }
+  }
+]
