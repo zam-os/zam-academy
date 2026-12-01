@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "status": "approved",
-  "approved": "2026-11-30",
-  "source": "Thomas, Claude Code session coordinating the Gymnasium 9 packages, 2026-11-30: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“ (given before the mapping was drawn up; they cover the history transfers in this package's own mapping, including the proposed neighbouring-grade cells).",
+  "approved": "2026-12-01",
+  "source": "Thomas, Claude Code session reviewing and merging PR 246 (zam-os/zam-academy), 2026-12-01: „Freigabe zur Kartenübernahme erteilt“, given after the concrete table (3 A, 0 B, 9 C: 1 retire, 8 keep-active, including the A row from the neighbouring Grade 10 trigonometry cell) was laid out in the PR and its reviews. Earlier, in the Claude Code session coordinating the Gymnasium 9 packages, 2026-11-30, before the mapping was drawn up: „Ich gebe die Kartenzuordnung frei“ and „ich nehme auch die Vorschläge zur Nachbarschaft an“.",
   "note": "Approved: 3 A, 0 B, 9 C. Two A rows come from the two Grade 9 cells, one from the neighbouring Grade 10 trigonometry cell (de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass), whose law of cosines LehrplanPLUS now teaches in M9 LB 7.2. One C row is retired (cell retired_items), eight stay active. The two Grade 8 cells are not taken in: mathematik-gymnasium-8 already maps all eight of their items.",
   "source_repository": "zam-os/zam",
   "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
@@ -37,7 +37,7 @@
       "category": "A",
       "academy_slug": "qf-5-diskriminante",
       "action": "replace",
-      "reason": "The same single retrieval: the number of real solutions of ax² + bx + c = 0 when the discriminant is negative (none, L = { }). The successor asks the identical question in qf-5-loesungsformel."
+      "reason": "The same single retrieval: the number of real solutions of ax² + bx + c = 0 when the discriminant is negative (none, L = { }). The successor asks the identical question in the lesson qf-5-loesungsformel."
     },
     {
       "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
@@ -55,7 +55,7 @@
       "category": "A",
       "academy_slug": "tr-2-sinus",
       "action": "replace",
-      "reason": "The same single retrieval: the definition of the sine of an acute angle in a right-angled triangle as opposite side : hypotenuse. The successor asks the identical question in tr-2-sin-cos-tan."
+      "reason": "The same single retrieval: the definition of the sine of an acute angle in a right-angled triangle as opposite side : hypotenuse. The successor asks the identical question in the lesson tr-2-sin-cos-tan."
     },
     {
       "de_by_cell": "de-by:gymnasium-9-mathematik-quadratische-funktionen-pythagoras-trigonometrie",
@@ -109,7 +109,7 @@
       "category": "A",
       "academy_slug": "sk-3-formel",
       "action": "replace",
-      "reason": "Neighbouring-grade cell: the law of cosines is now taught in M9 LB 7.2 (Sinus- und Kosinussatz). The same single retrieval: the formula a² = b² + c² − 2bc · cos α for the side opposite the included angle. The successor asks the identical question in sk-3-kosinussatz."
+      "reason": "Neighbouring-grade cell: the law of cosines is now taught in M9 LB 7.2 (Sinus- und Kosinussatz). The same single retrieval: the formula a² = b² + c² − 2bc · cos α for the side opposite the included angle. The successor asks the identical question in the lesson sk-3-kosinussatz."
     },
     {
       "de_by_cell": "de-by:gymnasium-10-mathematik-trigonometrie-sinus-kosinussatz-bogenmass",

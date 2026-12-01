@@ -380,7 +380,8 @@ describe("ZAM-Zelle und freigegebene Kartenzuordnung M9", () => {
 
   it("records Thomas's approval and maps every one of the twelve legacy items exactly once", () => {
     expect(replacesDeBy.status).toBe("approved");
-    expect(replacesDeBy.approved).toBe("2026-11-30");
+    expect(replacesDeBy.approved).toBe("2026-12-01");
+    expect(replacesDeBy.source).toContain("Freigabe zur Kartenübernahme erteilt");
     expect(replacesDeBy.source).toContain("Ich gebe die Kartenzuordnung frei");
     expect(replacesDeBy.source).toContain("ich nehme auch die Vorschläge zur Nachbarschaft an");
     expect(replacesDeBy.source_repository).toBe("zam-os/zam");

@@ -47,7 +47,7 @@ Gemäß `AGENTS.md` § 1 beansprucht das Paket keine Handlungen außerhalb einer
 
 ## 4. Kartenzuordnung (freigegeben)
 
-Thomas hat die Zuordnung am 2026-11-30 freigegeben, in der Claude-Code-Sitzung, die die Gymnasium-9-Pakete koordiniert: „Ich gebe die Kartenzuordnung frei“ und „ich nehme auch die Vorschläge zur Nachbarschaft an“. Die Freigabe kam, bevor die Zuordnung erstellt war; sie umfasst die Übernahmen dieses Pakets einschließlich der vorgeschlagenen Nachbarzelle.
+Thomas hat die Zuordnung am 2026-12-01 ausdrücklich freigegeben, in der Claude-Code-Sitzung, die PR 246 prüfte und mergte: „Freigabe zur Kartenübernahme erteilt“. Die Freigabe kam, nachdem die Tabelle unten (3 A, 0 B, 9 C) im PR und in seinen Reviews vorlag, und umfasst auch die A-Zeile aus der Nachbarzelle der Jahrgangsstufe 10. Schon am 2026-11-30 hatte er in der Sitzung, die die Gymnasium-9-Pakete koordiniert, vorab zugestimmt: „Ich gebe die Kartenzuordnung frei“ und „ich nehme auch die Vorschläge zur Nachbarschaft an“.
 
 Quellen: `zam-os/zam` bei Commit `9befcb949a97ebdf9fc95c3cfa8a3befabc31244`, bytegleiche LF-Schnappschüsse in [`tests/fixtures/`](../mathematik-gymnasium-9/tests/fixtures/):
 
