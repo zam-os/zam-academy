@@ -194,7 +194,7 @@ describe("ZAM cell", () => {
     }
   });
 
-  it("keeps the Grade 9 and Grade 10 legacy mapping in proposal-only state without shipping replaces", () => {
+  it("transfers only the two approved Grade 9 and Grade 10 histories and accounts for all legacy items", () => {
     const old = new Map(
       [legacy9, legacy10].flatMap((tile) =>
         tile.atoms.flatMap((atom) =>
@@ -202,14 +202,15 @@ describe("ZAM cell", () => {
         ),
       ),
     );
-    const proposals = new Map([
+    const approved = new Map([
       ["01K8G9N0000000000000000J01", "b9-dna-basenpaarung"],
       ["01K8GAE0000000000000000J01", "b9-selektion-prinzip"],
     ]);
     const itemSlugs = new Set(items.map((item) => item.slug));
 
-    expect(mapping.approved).toBeNull();
-    expect(mapping.status).toBe("proposal-only");
+    expect(mapping.approved).toBe("2026-12-01");
+    expect(mapping.status).toBe("approved");
+    expect(mapping.source).toContain("Antigravity chat for Academy PR #249");
     expect(new Set(mapping.rows.map((row) => row.de_by_id))).toEqual(new Set(old.keys()));
     expect(mapping.rows).toHaveLength(old.size);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(2);
@@ -217,10 +218,10 @@ describe("ZAM cell", () => {
 
     for (const row of mapping.rows) {
       expect(row.de_by_cell).toBe(old.get(row.de_by_id));
-      if (proposals.has(row.de_by_id)) {
+      if (approved.has(row.de_by_id)) {
         expect(row.category).toBe("A");
-        expect(row.action).toBe("propose-replace-after-approval");
-        expect(row.academy_slug).toBe(proposals.get(row.de_by_id));
+        expect(row.action).toBe("replace");
+        expect(row.academy_slug).toBe(approved.get(row.de_by_id));
         expect(itemSlugs.has(row.academy_slug!)).toBe(true);
       } else {
         expect(row.category).toBe("C");
@@ -230,6 +231,8 @@ describe("ZAM cell", () => {
     }
 
     expect(cell).not.toHaveProperty("retired_items");
-    expect(items.every((item) => !("replaces" in item))).toBe(true);
+    expect(
+      items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug])),
+    ).toEqual([...approved]);
   });
 });

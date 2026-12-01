@@ -19,13 +19,13 @@ Jede Lektion bietet eine verständliche Erklärung mit Beispiel und Merksatz, ei
 - **Praktische Unterrichtsanteile:** Sechs Kompetenzerwartungen mit realem Mikroskopieren, Freilandbeobachtung, Bestimmungsübungen oder Bodenproben sind in [coverage.json](coverage.json) als `supported` markiert und werden durch Unterrichts- und Exkursionspraxis ergänzt.
 - **Entwicklungsstand:** Startversion `0.0` — eine fachliche Lehrkraftprüfung und kuratierte Erklärvideos (`teacherVideo`) sind noch offen.
 
-Die [Abdeckungsmatrix](coverage.json) ordnet alle 42 Kompetenzerwartungen des LehrplanPLUS wortgetreu den Lektionen zu. Die [Dokumentation zu Lehrplanabdeckung und Bestandsabgleich](../docs/biologie-gymnasium-9-coverage.md) protokolliert alle Quellenprüfungen sowie den Vorschlag (`proposal-only`) zu bestehenden `de-by`-Karten der 9. und benachbarten 10. Jahrgangsstufe in [replaces-de-by.json](replaces-de-by.json).
+Die [Abdeckungsmatrix](coverage.json) ordnet alle 42 Kompetenzerwartungen des LehrplanPLUS wortgetreu den Lektionen zu. Die [Dokumentation zu Lehrplanabdeckung und Kartenzuordnung](../docs/biologie-gymnasium-9-coverage.md) protokolliert alle Quellenprüfungen sowie die genehmigte Übernahme zweier Altkarten-Lernverläufe aus der 9. und benachbarten 10. Jahrgangsstufe in [replaces-de-by.json](replaces-de-by.json).
 
 ## Ausführen und prüfen
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5325/biologie-gymnasium-9/
+npm run dev         # http://localhost:5326/biologie-gymnasium-9/
 npm run typecheck
 npm test
 npm run build

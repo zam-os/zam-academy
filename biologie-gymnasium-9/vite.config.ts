@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/biologie-gymnasium-9/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5325,
+    port: 5326,
     open: false,
   },
   build: {

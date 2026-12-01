@@ -48,26 +48,26 @@ Every external source linked in [`biologie-gymnasium-9/src/curriculum/outline.js
 | `boden-schutz` | `https://www.umweltbundesamt.de/themen/boden-flaeche/boden-schuetzen` | `Boden schützen | Umweltbundesamt` |
 | `boden-belastung` | `https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen` | `Bodenbelastungen | Umweltbundesamt` |
 
-## Legacy card inventory (`proposal-only`)
+## Legacy card migration
 
-[`biologie-gymnasium-9/replaces-de-by.json`](../biologie-gymnasium-9/replaces-de-by.json) inventories all eight existing `de-by` items across both the Grade 9 molecular/Mendelian tile and the neighbouring Grade 10 evolution tile from `zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df`:
+The mapping records the source commit and SHA-256 of each byte-exact fixture across both the Grade 9 molecular/Mendelian tile and the neighbouring Grade 10 evolution tile from `zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df`. On 1 December 2026, Thomas approved both transfers in the Antigravity chat for Academy PR #249 with the words “Kartenübernahmen genehmigt. Bitte als Admin mergen.” The item-by-item review records two A, zero B and six C rows. [Approved mapping](../biologie-gymnasium-9/replaces-de-by.json)
 
 | Legacy tile (`source_path`) | Byte-exact SHA-256 | Inventory treatment |
 | --- | --- | --- |
-| `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `4e35ae7cb68dbcc7d6c1f1ab5471f2ec6496006583d38594d70f96aea6c1c145` | 1× Category A (`01K8G9N0000000000000000J01` → `b9-dna-basenpaarung`), 3× Category C (`keep-active`) |
-| `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `bd3cf1bf00aede858911d1a4d19b9eff1731d64b621419713ee87a0d9d48ad6f` | 1× Category A (`01K8GAE0000000000000000J01` → `b9-selektion-prinzip`), 3× Category C (`keep-active`) |
+| `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `4e35ae7cb68dbcc7d6c1f1ab5471f2ec6496006583d38594d70f96aea6c1c145` | 1× Category A transfer (`01K8G9N0000000000000000J01` → `b9-dna-basenpaarung`), 3× Category C (`keep-active`) |
+| `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `bd3cf1bf00aede858911d1a4d19b9eff1731d64b621419713ee87a0d9d48ad6f` | 1× Category A transfer (`01K8GAE0000000000000000J01` → `b9-selektion-prinzip`), 3× Category C (`keep-active`) |
 
 ### Item-by-item assessment
 
-| `de_by_cell` | `de_by_id` | Category | Proposed action | Successor (`academy_slug`) | Rationale |
+| `de_by_cell` | `de_by_id` | Category | Action | Successor (`academy_slug`) | Rationale |
 | --- | --- | --- | --- | --- | --- |
-| `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `01K8G9N0000000000000000J01` | A | `propose-replace-after-approval` | `b9-dna-basenpaarung` | Same atomic retrieval: complementary base pairing with adenine in DNA (thymine). |
+| `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `01K8G9N0000000000000000J01` | A | `replace` | `b9-dna-basenpaarung` | Same atomic retrieval: complementary base pairing with adenine in DNA (thymine). |
 | `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `01K8G9N0000000000000000J02` | C | `keep-active` | `null` | Composite covering 5'‑3' polarity, H‑bond counts, Okazaki fragments, triplet codon tables, and tRNA cloverleaf detail beyond Grade 9. |
 | `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `01K8G9N0000000000000000J03` | C | `keep-active` | `null` | Asks for Mendel's second law (3:1 / 1:2:1 ratios), not taught in LehrplanPLUS Biologie 9 Gymnasium. |
 | `de-by:gymnasium-9-biologie-molekulargenetik-mendel-proteinbiosynthese` | `01K8G9N0000000000000000J04` | C | `keep-active` | `null` | Composite covering Mendel's three laws, dihybrid 9:3:3:1 crosses, and human pedigree analysis outside Grade 9. |
-| `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `01K8GAE0000000000000000J01` | A | `propose-replace-after-approval` | `b9-selektion-prinzip` | Same atomic retrieval: meaning of natural selection (evolution moves to B9 LB 4 under LehrplanPLUS G9). |
+| `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `01K8GAE0000000000000000J01` | A | `replace` | `b9-selektion-prinzip` | Same atomic retrieval: meaning of natural selection (evolution moves to B9 LB 4 under LehrplanPLUS G9). |
 | `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `01K8GAE0000000000000000J02` | C | `keep-active` | `null` | Composite combining Lamarckism, Darwinian postulates, genetic drift, founder/bottleneck effects, and isolation. |
 | `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `01K8GAE0000000000000000J03` | C | `keep-active` | `null` | Asks explicitly for Remane's homology criteria (criterion of position), which are not named in B9 LB 4. |
 | `de-by:gymnasium-10-biologie-evolutionstheorie-belege-humanevolution` | `01K8GAE0000000000000000J04` | C | `keep-active` | `null` | Composite spanning Remane's homology criteria, molecular clock, and human evolution (`Biologie 10 LB 4`). |
 
-Because `"approved": null` and `"status": "proposal-only"`, `biologie-gymnasium-9/cell.json` (32 atoms, 96 practice items, all `exam_relevant: false`) declares neither `replaces` nor `retired_items`. `biologie-gymnasium-9/scripts/validate-cell.mjs` verifies that both legacy tiles and existing review histories remain completely untouched alongside the new Academy cell.
+Cell version `2026.12.2` (`biologie-gymnasium-9/cell.json`, 32 atoms, 96 practice items, all `exam_relevant: false`) declares both approved `replaces` entries (`01M8SN5T33GNQHXBT7A9GXNQ9D` replacing `01K8G9N0000000000000000J01`, and `01M8SN5TCFKA4A3NC0MVPEKCHE` replacing `01K8GAE0000000000000000J01`) without `retired_items`. [Migration check](../biologie-gymnasium-9/scripts/validate-migration.mjs) installs the official snapshots with real review events and verifies first install, upgrade coexistence for other learners, idempotency, active retention of all six Category C items, and rollback on per-learner card collisions.
