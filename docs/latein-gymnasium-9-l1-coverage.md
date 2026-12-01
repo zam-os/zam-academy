@@ -46,10 +46,11 @@ link also identify the [Tate collection record](https://www.tate.org.uk/art/artw
 
 ## Legacy card history
 
-[The migration proposal](../latein-gymnasium-9-l1/replaces-de-by.json)
+[The approved mapping](../latein-gymnasium-9-l1/replaces-de-by.json)
 accounts for all four items from the old Grade 9 fixture with one A
-candidate and three C rows. The A candidate concerns Caesar's narrative
-third person. L1 Grade 8 already owns the approved transfer for
+transfer and three C rows. The transfer moves the review history for
+Caesar's narrative third person to `l9-caesar-perspektive-check`. Grade 8
+L1 owns the approved transfer for
 `Carthago delenda est`. The two remaining composites stay active because
 they extend beyond a single equivalent retrieval. The neighbouring Grade
 8 cell falls within the earlier Grade 7 L1 review. The old Grade 10 cell
@@ -57,5 +58,6 @@ ties its metrics card to Ovid's epic and supplies no migration candidate
 for this package's Martial lesson.
 
 The old fixture is pinned to its byte-exact SHA-256 from the ZAM checkout.
-The first cell version has a proposal for a later history transfer.
-Approval and bundling follow the Academy publication process.
+The first publication ships the approved mapping. The migration test
+checks fresh installs, repeated installs, installs alongside Grade 8 L1
+in both orders and the collision guard for a learner with both cards.

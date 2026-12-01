@@ -24,22 +24,25 @@ it("displays distinct hexameter and pentameter diagrams with the fixed pentamete
 	expect(reading.detail).toContain("Lies den Zweizeiler laut");
 });
 
-it("keeps every legacy item accounted for with one proposed successor and no live migration", () => {
+it("accounts for every legacy item and applies the one approved transfer", () => {
 	const oldItems = legacy.atoms.flatMap((atom) => atom.practice_items);
 	const newItems = cell.atoms.flatMap((atom) => atom.practice_items);
-	expect(mapping.approved).toBeNull();
-	expect(mapping.status).toBe("proposal-only");
+	expect(mapping.approved).toBe("2026-12-01");
+	expect(mapping.status).toBe("approved");
 	expect(mapping.rows.map(({ de_by_id }) => de_by_id)).toEqual(oldItems.map(({ id }) => id));
 	expect(mapping.rows.every(({ de_by_cell }) => de_by_cell === legacy.tile_id)).toBe(true);
-	const proposed = mapping.rows.filter(({ category }) => category === "A");
-	expect(proposed).toHaveLength(1);
-	expect(proposed[0]).toMatchObject({
+	const transfers = mapping.rows.filter(({ category }) => category === "A");
+	expect(transfers).toEqual([expect.objectContaining({
 		de_by_id: "01K8G9K0000000000000000J03",
-		action: "propose-replace-after-approval",
+		action: "replace",
 		academy_slug: "l9-caesar-perspektive-check",
-	});
-	expect(newItems.filter(({ slug }) => slug === proposed[0].academy_slug)).toHaveLength(1);
+	})]);
+	expect(newItems.filter((item) => "replaces" in item)).toEqual([
+		expect.objectContaining({
+			slug: "l9-caesar-perspektive-check",
+			replaces: ["01K8G9K0000000000000000J03"],
+		}),
+	]);
 	expect(mapping.rows.filter(({ category }) => category === "C").every(({ action, academy_slug }) => action === "keep-active" && academy_slug === null)).toBe(true);
 	expect("retired_items" in cell).toBe(false);
-	expect(newItems.every((item) => !("replaces" in item))).toBe(true);
 });

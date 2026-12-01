@@ -550,6 +550,10 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l1/scripts/validate-migration.mjs
       - name: Verify Grade 8 Gymnasium Latin (2. Fremdsprache) enrolment and recall
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l2/scripts/validate-cell.mjs
+      - name: Verify Grade 9 Gymnasium Latin (1. Fremdsprache) enrolment and recall
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-9-l1/scripts/validate-cell.mjs
+      - name: Verify the approved Grade 9 Gymnasium Latin history migration
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-9-l1/scripts/validate-migration.mjs
       - name: Verify Englisch 8 Gymnasium (2. Fremdsprache) cell install beside the legacy Grade 8 cell
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-8/scripts/validate-cell.mjs
       - name: Verify Grade 8 Gymnasium English (1. Fremdsprache) cell install and fresh enrolment

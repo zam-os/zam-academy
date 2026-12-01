@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-01",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
+  "source": "Thomas in the Codex Desktop chat for Academy PR #248 on 2026-12-01: “Kartenmigration freigegeben. Du darfst als Admin mergen!”",
   "sources": [
     {
       "id": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
@@ -32,7 +33,7 @@
       "de_by_id": "01K8G9K0000000000000000J03",
       "de_by_cell": "de-by:gymnasium-9-latein-gerundium-gerundivum-caesar-originallektuere",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "l9-caesar-perspektive-check",
       "reason": "Both cards ask which grammatical person Caesar uses to report his own actions. The new wording avoids a claim about every passage."
     },

@@ -36,6 +36,6 @@ Open the HTML inside the ZIP in a browser to work offline. The archive
 includes startup scripts for macOS, Windows and Linux.
 
 The [coverage and migration notes](../docs/latein-gymnasium-9-l1-coverage.md)
-record the curriculum boundary, source editions and proposed history
+record the curriculum boundary, source editions and approved history
 mapping. [Source checks](source-checks.json) record the actual page titles
 and the passage comparison.
