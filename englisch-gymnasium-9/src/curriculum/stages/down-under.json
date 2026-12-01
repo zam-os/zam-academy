@@ -1,0 +1,641 @@
+[
+	{
+		"id": "e9-australia-map",
+		"stage": "down-under",
+		"title": "Australia on the map",
+		"skill": "Wichtige Regionen und Orte Australiens auf der Karte verorten und Lage, Klima und Besiedlung verknüpfen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"uluru",
+			"abs"
+		],
+		"paragraphs": [
+			"Australien ist Kontinent und Staat zugleich. Der Staat besteht aus sechs Bundesstaaten (states) und zwei großen Territorien auf dem Festland. Die meisten Menschen leben an den Küsten, vor allem im Südosten und Osten.",
+			"Das Landesinnere ist weithin trocken und dünn besiedelt; man nennt es Outback. Im Zentrum, im Northern Territory, erhebt sich Uluru, ein riesiger Sandsteinfelsen, der für die Anangu heilig ist.",
+			"Vor der Küste von Queensland im Nordosten erstreckt sich das Great Barrier Reef, das größte Korallenriffsystem der Erde. Die Hauptstadt Canberra liegt im Südosten im Landesinneren zwischen Sydney und Melbourne."
+		],
+		"material": "Australia has six states and two major mainland territories. Canberra, the capital, lies inland in the south-east. Sydney, on the east coast, is famous for its harbour, its Opera House and its bridge. In the dry centre, the red sandstone rock of Uluru rises from the plain. Off the coast of Queensland, the Great Barrier Reef stretches for more than 2,000 kilometres.",
+		"materialLabel": "Steckbrief Australien",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Where is Uluru?",
+			"answer": "In the dry centre of Australia, in the Northern Territory.",
+			"wrong": [
+				"Off the coast of Queensland.",
+				"Close to Canberra in the south-east."
+			],
+			"explanation": "Uluru liegt im trockenen Zentrum des Kontinents im Northern Territory."
+		},
+		"takeaway": "Australien: sechs states und zwei große Territorien auf dem Festland, trockenes Outback im Inneren, dicht besiedelte Küsten im Südosten und Osten, Hauptstadt Canberra.",
+		"practice": [
+			{
+				"prompt": "Australia has six ___ and two major mainland territories. (Bundesstaaten)",
+				"answers": [
+					"states"
+				],
+				"feedback": "Australien hat sechs states."
+			},
+			{
+				"prompt": "The Great Barrier Reef lies off the coast of ___. (Bundesstaat im Nordosten)",
+				"answers": [
+					"Queensland"
+				],
+				"feedback": "Das Riff liegt vor der Küste von Queensland."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences for a travel blog: say where Canberra, Uluru and the Great Barrier Reef are.",
+				"model": "Canberra, the capital, lies inland in the south-east of Australia. Uluru rises from the dry plain in the centre, in the Northern Territory. The Great Barrier Reef stretches along the coast of Queensland in the north-east.",
+				"criteria": [
+					"Alle drei Orte sind richtig verortet.",
+					"Die Himmelsrichtungen sind auf Englisch richtig verwendet.",
+					"Eine Apposition oder ein Relativsatz liefert eine Zusatzinformation."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain to a younger pupil why most Australians live near the coast. Use the map and give two reasons.",
+				"model": "Most Australians live near the coast, especially in the south-east. The centre of the continent is very dry, so it is hard to grow food or find water there. The first British colonies were also founded on the coast, and the big cities grew around their harbours.",
+				"criteria": [
+					"Die Verteilung der Bevölkerung ist richtig beschrieben.",
+					"Zwei passende Gründe sind genannt.",
+					"Die Erklärung ist für Jüngere verständlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "australia"
+			},
+			"goals": [
+				{
+					"answer": "canberra",
+					"label": "Hier liegt die Hauptstadt, im Landesinneren zwischen Sydney und Melbourne.",
+					"explanation": "Canberra liegt im Südosten, im Australian Capital Territory."
+				},
+				{
+					"answer": "reef",
+					"label": "Hier tauchst du an Korallen vor der Küste von Queensland.",
+					"explanation": "Das Great Barrier Reef liegt im Nordosten vor der Küste."
+				},
+				{
+					"answer": "uluru",
+					"label": "Dieser Felsen im Zentrum ist für die Anangu heilig.",
+					"explanation": "Uluru liegt im trockenen Zentrum im Northern Territory."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-australia-history",
+		"stage": "down-under",
+		"title": "From the First Fleet to Federation",
+		"skill": "Wichtige Stationen der australischen Geschichte zeitlich ordnen und aus verschiedenen Perspektiven bewerten.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"peo-federation"
+		],
+		"paragraphs": [
+			"Aboriginal peoples leben seit Zehntausenden von Jahren auf dem australischen Kontinent. Die Torres Strait Islander peoples sind die indigenen Gemeinschaften der Inseln zwischen Australien und Papua-Neuguinea. Die First Nations Australiens umfassen viele Gemeinschaften mit eigenen Sprachen und einer engen Bindung an ihr Land und ihre Gewässer.",
+			"1770 segelte James Cook entlang der Ostküste und beanspruchte sie für Großbritannien. Am 26. Januar 1788 erreichte die First Fleet mit Sträflingen (convicts), Soldaten und Siedlern Sydney Cove; die Kolonie New South Wales entstand. Für die Aboriginal peoples begann damit der Verlust von Land und Leben durch Gewalt und eingeschleppte Krankheiten.",
+			"Später entstanden weitere Kolonien. Am 1. Januar 1901 schlossen sich sechs Kolonien zum Commonwealth of Australia zusammen (Federation). Der 26. Januar ist heute als Australia Day Nationalfeiertag; viele First Nations Australians nennen ihn Invasion Day oder Survival Day."
+		],
+		"material": "1770: James Cook sails along the east coast and claims it for Britain. 1788: The First Fleet arrives at Sydney Cove on 26 January. The colony of New South Wales begins as a place for convicts. 1850s: Gold rushes in New South Wales and Victoria bring many new settlers. 1901: Six colonies unite and form the Commonwealth of Australia.",
+		"materialLabel": "Zeitleiste der Kolonialzeit",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What happened in 1901?",
+			"answer": "Six colonies united as the Commonwealth of Australia.",
+			"wrong": [
+				"The First Fleet arrived at Sydney Cove.",
+				"James Cook claimed the east coast for Britain."
+			],
+			"explanation": "Am 1. Januar 1901 entstand durch die Federation der Bundesstaat Commonwealth of Australia."
+		},
+		"takeaway": "Seit Zehntausenden von Jahren: Aboriginal and Torres Strait Islander peoples · 1770: Cook an der Ostküste · 26. Januar 1788: First Fleet in Sydney Cove · 1901: Federation, Commonwealth of Australia.",
+		"practice": [
+			{
+				"prompt": "In 1788 the First ___ arrived at Sydney Cove. (Flotte)",
+				"answers": [
+					"Fleet"
+				],
+				"feedback": "Die First Fleet brachte die ersten Sträflinge, Soldaten und Siedler."
+			},
+			{
+				"prompt": "Many people who were sent to the colony were ___. (verurteilte Gefangene)",
+				"answers": [
+					"convicts"
+				],
+				"feedback": "Convicts waren Verurteilte, vor allem aus Großbritannien und Irland."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Put the events in order and write one sentence about each: Federation, the arrival of the First Fleet, James Cook on the east coast.",
+				"model": "In 1770 James Cook sailed along the east coast and claimed it for Britain. In 1788 the First Fleet arrived at Sydney Cove, and the colony of New South Wales began. In 1901 six colonies united as the Commonwealth of Australia.",
+				"criteria": [
+					"Die Reihenfolge ist richtig.",
+					"Jedes Ereignis hat das richtige Jahr.",
+					"Das simple past ist durchgehend verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "26 January is Australia Day, but many First Nations Australians call it Invasion Day or Survival Day. Explain both views in a short paragraph.",
+				"model": "For many Australians, 26 January is a national holiday that celebrates the country and its people. It marks the arrival of the First Fleet in 1788. For many First Nations Australians, however, the day stands for the beginning of an invasion, the loss of land and the deaths of many people. The name Survival Day also shows that their cultures are still alive.",
+				"criteria": [
+					"Beide Sichtweisen sind fair dargestellt.",
+					"Der historische Anlass des Datums ist genannt.",
+					"Ein Verknüpfungswort wie however stellt die Sichtweisen gegenüber."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Drei Stationen der Kolonialzeit",
+				"pieces": [
+					{
+						"id": "cook",
+						"label": "1770 · Cook",
+						"note": "James Cook beansprucht die Ostküste für Großbritannien."
+					},
+					{
+						"id": "fleet",
+						"label": "1788 · First Fleet",
+						"note": "Sträflinge, Soldaten und Siedler gründen die Kolonie New South Wales."
+					},
+					{
+						"id": "federation",
+						"label": "1901 · Federation",
+						"note": "Sechs Kolonien bilden das Commonwealth of Australia."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "federation",
+					"label": "Sechs Kolonien schließen sich zu einem Bundesstaat zusammen.",
+					"explanation": "Am 1. Januar 1901 entsteht das Commonwealth of Australia."
+				},
+				{
+					"answer": "cook",
+					"label": "Ein britischer Seefahrer beansprucht die Ostküste.",
+					"explanation": "1770 segelt James Cook entlang der Ostküste."
+				},
+				{
+					"answer": "fleet",
+					"label": "Sträflinge und Soldaten erreichen Sydney Cove.",
+					"explanation": "Am 26. Januar 1788 beginnt die Kolonie New South Wales."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-australia-government",
+		"stage": "down-under",
+		"title": "Who governs Australia?",
+		"skill": "Das politische System Australiens beschreiben: konstitutionelle Monarchie, parlamentarische Demokratie und Bundesstaat.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"peo-government"
+		],
+		"paragraphs": [
+			"Australien ist eine konstitutionelle Monarchie. Staatsoberhaupt ist der König, der zugleich König des Vereinigten Königreichs ist. In Australien vertritt ihn der Governor-General. Die Regierung führt der Prime Minister; sie braucht die Unterstützung der Mehrheit im House of Representatives.",
+			"Das Parlament in Canberra hat zwei Kammern: das House of Representatives und den Senate. Die Bürgerinnen und Bürger wählen beide Kammern; für Erwachsene besteht Wahlpflicht.",
+			"Australien ist ein Bundesstaat (federation). Die Bundesregierung ist zum Beispiel für die Verteidigung zuständig, die sechs states unter anderem für Schulen und Krankenhäuser. 1999 stimmte eine Mehrheit in einer Volksabstimmung dagegen, Australien zu einer Republik zu machen."
+		],
+		"material": "Australia is a constitutional monarchy and a federation. The head of state is the King, who is also the monarch of the United Kingdom. In Australia, the Governor-General represents him. The government is led by the Prime Minister, who needs the support of the House of Representatives. Parliament in Canberra has two houses: the House of Representatives and the Senate. Voting is compulsory for adult citizens. In 1999, Australians voted in a referendum on becoming a republic, but the proposal was rejected.",
+		"materialLabel": "Kurzinfo zum politischen System",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Who represents the King in Australia?",
+			"answer": "The Governor-General.",
+			"wrong": [
+				"The Prime Minister.",
+				"The President of the Senate."
+			],
+			"explanation": "Der Governor-General vertritt den König; die Regierung führt der Prime Minister."
+		},
+		"takeaway": "Australien: konstitutionelle Monarchie (König, vertreten durch den Governor-General), parlamentarische Demokratie mit Prime Minister, Parlament aus House of Representatives und Senate in Canberra, Bundesstaat mit sechs states, Wahlpflicht.",
+		"practice": [
+			{
+				"prompt": "The government is led by the Prime ___. (Regierungschef)",
+				"answers": [
+					"Minister"
+				],
+				"feedback": "Der Prime Minister führt die Regierung."
+			},
+			{
+				"prompt": "In Australia, voting is ___ for adult citizens. (verpflichtend)",
+				"answers": [
+					"compulsory"
+				],
+				"feedback": "Compulsory bedeutet verpflichtend."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare Australia and Germany in three sentences: head of state, head of government and the structure of the country.",
+				"model": "Australia’s head of state is the King, represented by the Governor-General, while Germany’s head of state is the Federal President. Both countries have a head of government: the Prime Minister in Australia and the Chancellor in Germany. Both are federations: Australia has six states, and Germany has sixteen Länder.",
+				"criteria": [
+					"Staatsoberhaupt und Regierungschef sind für beide Länder richtig genannt.",
+					"Der Aufbau als Bundesstaat ist verglichen.",
+					"Wörter wie while oder both gliedern den Vergleich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Some Australians want a republic with an Australian head of state. Write a short balanced paragraph with one argument for and one against this change.",
+				"model": "Supporters of a republic argue that an Australian citizen should be head of state, because Australia has made its own decisions for a long time. Opponents say that the current system works well and that changing the constitution would be complicated. In the 1999 referendum a majority voted against a republic, but the question still comes up in public debate.",
+				"criteria": [
+					"Ein Argument dafür und eines dagegen sind genannt.",
+					"Die Volksabstimmung von 1999 ist richtig eingeordnet.",
+					"Der Absatz bleibt sachlich und ausgewogen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wer übernimmt welche Aufgabe?",
+				"pieces": [
+					{
+						"id": "monarch",
+						"label": "Governor-General",
+						"note": "Vertritt den König als Staatsoberhaupt in Australien."
+					},
+					{
+						"id": "pm",
+						"label": "Prime Minister",
+						"note": "Führt die Bundesregierung und braucht die Mehrheit im House of Representatives."
+					},
+					{
+						"id": "states",
+						"label": "State governments",
+						"note": "Die sechs states sind zum Beispiel für Schulen und Krankenhäuser zuständig."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "pm",
+					"label": "Wer leitet die Bundesregierung in Canberra?",
+					"explanation": "Der Prime Minister führt die Regierung, solange er die Mehrheit hat."
+				},
+				{
+					"answer": "states",
+					"label": "Wer ist für die meisten öffentlichen Schulen zuständig?",
+					"explanation": "Schulen gehören vor allem zu den Aufgaben der states."
+				},
+				{
+					"answer": "monarch",
+					"label": "Wer vertritt das Staatsoberhaupt im Land?",
+					"explanation": "Der Governor-General vertritt den König in Australien."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-commonwealth",
+		"stage": "down-under",
+		"title": "From Empire to Commonwealth",
+		"skill": "Postkoloniale Entwicklungen Australiens erklären und das Commonwealth of Nations vom Commonwealth of Australia unterscheiden.",
+		"bindings": [
+			"1.1",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"commonwealth"
+		],
+		"paragraphs": [
+			"Im 19. Jahrhundert gehörten große Teile der Welt zum British Empire, darunter die australischen Kolonien. Nach 1901 entschied Australien immer mehr selbst. Mit dem Australia Act von 1986 endeten die letzten rechtlichen Verbindungen, über die das britische Parlament noch für Australien handeln konnte.",
+			"Das Commonwealth of Nations ist heute ein freiwilliger Zusammenschluss unabhängiger, gleichberechtigter Staaten. Die meisten Mitglieder gehörten früher zum British Empire. Sie arbeiten zum Beispiel bei Demokratie, Bildung und Handel zusammen und treffen sich im Sport bei den Commonwealth Games.",
+			"Verwechsle die Begriffe nicht: Commonwealth of Australia ist der offizielle Name des australischen Bundesstaats. Das Commonwealth of Nations ist eine internationale Organisation, in der Australien Mitglied ist."
+		],
+		"material": "Folgen der Kolonialisierung: Als britische Siedler ab 1788 Kolonien in Australien gründeten, verloren die Aboriginal peoples nach und nach ihr Land. Viele starben durch Gewalt und durch Krankheiten, gegen die sie keine Abwehrkräfte hatten. Heute ist Australien ein unabhängiger Staat. Es ist Mitglied im Commonwealth of Nations, einem freiwilligen Bund unabhängiger Staaten, von denen die meisten früher zum Britischen Weltreich gehörten. Viele Australierinnen und Australier fordern, dass die Geschichte der First Nations in Schulen und im öffentlichen Leben sichtbarer wird.",
+		"materialLabel": "Einfacher Zeitungsartikel (deutsch) zum Sprachmitteln",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the Commonwealth of Nations today?",
+			"answer": "A voluntary association of independent countries that cooperate.",
+			"wrong": [
+				"A military alliance under British command.",
+				"The official name of the Australian federation."
+			],
+			"explanation": "Die Mitglieder sind unabhängig und gleichberechtigt; sie arbeiten freiwillig zusammen."
+		},
+		"takeaway": "British Empire → unabhängige Staaten → Commonwealth of Nations: ein freiwilliger Zusammenschluss unabhängiger, gleichberechtigter Staaten. Commonwealth of Australia: der Name des australischen Bundesstaats.",
+		"practice": [
+			{
+				"prompt": "The Commonwealth of Nations is a ___ association of independent countries. (freiwillig)",
+				"answers": [
+					"voluntary"
+				],
+				"feedback": "Voluntary: Kein Mitglied ist gezwungen, dabei zu sein."
+			},
+			{
+				"prompt": "Most members were once part of the British ___. (Weltreich)",
+				"answers": [
+					"Empire"
+				],
+				"feedback": "Die meisten Mitglieder gehörten früher zum British Empire."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Your Australian e-pal wants to know what the German article says. Write three English sentences about the consequences of colonisation and about Australia today.",
+				"model": "The article says that the Aboriginal peoples slowly lost their land when British settlers founded colonies from 1788 onwards. Many of them died because of violence and diseases they had no protection against. Today Australia is independent and a member of the Commonwealth of Nations, and many people want First Nations history to be more visible in schools.",
+				"criteria": [
+					"Die zentralen Folgen der Kolonialisierung sind sinngemäß wiedergegeben.",
+					"Die Rolle des Commonwealth ist richtig erklärt.",
+					"Die Antwort fasst zusammen und übersetzt nicht Wort für Wort."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain the difference between the Commonwealth of Australia and the Commonwealth of Nations to a classmate who mixes them up. Give one example for each.",
+				"model": "The Commonwealth of Australia is the official name of Australia as a federation; its parliament, for example, meets in Canberra. The Commonwealth of Nations is an international association of independent countries, and Australia is one of its members. Athletes from its member countries compete at the Commonwealth Games.",
+				"criteria": [
+					"Beide Begriffe sind richtig erklärt.",
+					"Für jeden Begriff gibt es ein passendes Beispiel.",
+					"Die Erklärung ist klar gegliedert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vom Empire zum Commonwealth",
+				"pieces": [
+					{
+						"id": "colonies",
+						"label": "from 1788 · colonies",
+						"note": "Britische Kolonien entstehen; die Aboriginal peoples verlieren ihr Land."
+					},
+					{
+						"id": "act",
+						"label": "1986 · Australia Act",
+						"note": "Die letzten rechtlichen Verbindungen zum britischen Parlament enden."
+					},
+					{
+						"id": "today",
+						"label": "today · member",
+						"note": "Australien ist unabhängig und freiwilliges Mitglied im Commonwealth of Nations."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "act",
+					"label": "Das britische Parlament kann keine Gesetze mehr für Australien beschließen.",
+					"explanation": "Der Australia Act von 1986 beendete diese letzten Verbindungen."
+				},
+				{
+					"answer": "today",
+					"label": "Australien arbeitet freiwillig mit anderen unabhängigen Staaten zusammen.",
+					"explanation": "Das Commonwealth of Nations ist ein freiwilliger Zusammenschluss."
+				},
+				{
+					"answer": "colonies",
+					"label": "Die Aboriginal peoples verlieren nach und nach ihr Land.",
+					"explanation": "Ab 1788 gründen britische Siedler Kolonien auf ihrem Land."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-first-australians",
+		"stage": "down-under",
+		"title": "First Nations rights",
+		"skill": "Die Rolle der Aboriginal and Torres Strait Islander peoples in Geschichte und Gegenwart erklären und ihre eigenen Stimmen als Quellen nutzen.",
+		"bindings": [
+			"1.1",
+			"4",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"healing",
+			"niaa"
+		],
+		"paragraphs": [
+			"Aboriginal and Torres Strait Islander peoples sind die ersten Bewohner Australiens. Sie bilden viele verschiedene Gemeinschaften mit eigenen Sprachen. Die Torres Strait Islanders stammen von den Inseln zwischen Queensland und Papua-Neuguinea.",
+			"Lange behaupteten die Kolonialherren, das Land habe niemandem gehört (terra nullius). 1992 entschied das oberste Gericht im Fall Mabo, dass First Nations Peoples Rechte an ihrem traditionellen Land haben können (native title). Vom späten 19. Jahrhundert bis in die 1970er-Jahre nahmen Behörden viele Kinder ihren Familien weg; man spricht von den Stolen Generations.",
+			"Am 13. Februar 2008 entschuldigte sich Premierminister Kevin Rudd im Parlament offiziell bei den Stolen Generations. Wenn du über First Nations Australians schreibst, nutze auch ihre eigenen Organisationen als Quellen und verwende respektvolle Begriffe."
+		],
+		"material": "In 1992, the High Court of Australia decided the Mabo case. Eddie Mabo, a Torres Strait Islander from Mer Island, had fought for ten years for his people’s rights to their land. The court rejected the idea of terra nullius, the claim that the land had belonged to no one. Sixteen years later, on 13 February 2008, Prime Minister Kevin Rudd said sorry to the Stolen Generations, the children who had been taken from their families. Across the country, people watched the apology on big screens.",
+		"materialLabel": "Artikel aus einem Schulmagazin",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What did the High Court reject in the Mabo case in 1992?",
+			"answer": "The claim that the land had belonged to no one before 1788.",
+			"wrong": [
+				"The right of First Nations Peoples to vote.",
+				"The apology to the Stolen Generations."
+			],
+			"explanation": "Das Gericht verwarf terra nullius und erkannte native title an."
+		},
+		"takeaway": "First Nations Australians: Aboriginal and Torres Strait Islander peoples · 1992 Mabo: Ende von terra nullius, native title · Stolen Generations · 13. Februar 2008: National Apology · eigene Stimmen und Organisationen als Quellen nutzen.",
+		"practice": [
+			{
+				"prompt": "The children who were taken from their families are called the Stolen ___.",
+				"answers": [
+					"Generations"
+				],
+				"feedback": "Stolen Generations bezeichnet die Kinder, die ihren Familien weggenommen wurden."
+			},
+			{
+				"prompt": "In 1992 the court recognised native ___, the rights to traditional land. (Rechtstitel)",
+				"answers": [
+					"title"
+				],
+				"feedback": "Native title: Rechte an traditionellem Land."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences for a timeline on First Nations rights: the idea of terra nullius, the Mabo decision and the National Apology.",
+				"model": "After 1788, the colonial government treated the land as terra nullius, as if it had belonged to no one. In 1992, the High Court rejected this idea in the Mabo case and recognised native title. In 2008, Prime Minister Kevin Rudd apologised to the Stolen Generations.",
+				"criteria": [
+					"Alle drei Stationen sind richtig erklärt.",
+					"Die Jahreszahlen stimmen.",
+					"Fachbegriffe wie native title sind richtig verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are preparing a short talk about First Nations Australians. Explain why you would use sources by First Nations organisations, and name two things you would check about any source.",
+				"model": "I would use sources by First Nations organisations because they show how communities see their own history and present. Other sources may describe them only from the outside. For every source I would check who wrote it and when it was published. I would also compare important facts with a second reliable source.",
+				"criteria": [
+					"Der Wert eigener Stimmen ist begründet.",
+					"Zwei Prüfschritte für Quellen sind genannt.",
+					"Die Sprache ist respektvoll und sachlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Drei Stationen und ihre Bedeutung",
+				"pieces": [
+					{
+						"id": "terra",
+						"label": "terra nullius",
+						"note": "Die koloniale Behauptung, das Land habe niemandem gehört."
+					},
+					{
+						"id": "mabo",
+						"label": "1992 · Mabo",
+						"note": "Das Gericht erkennt native title an."
+					},
+					{
+						"id": "apology",
+						"label": "2008 · Apology",
+						"note": "Die offizielle Entschuldigung bei den Stolen Generations."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "apology",
+					"label": "Der Premierminister entschuldigt sich im Parlament.",
+					"explanation": "Am 13. Februar 2008 sagte Kevin Rudd sorry zu den Stolen Generations."
+				},
+				{
+					"answer": "terra",
+					"label": "Mit dieser Behauptung rechtfertigten die Kolonialherren die Landnahme.",
+					"explanation": "Terra nullius bedeutet: Das Land habe niemandem gehört."
+				},
+				{
+					"answer": "mabo",
+					"label": "Eddie Mabos Klage hat nach zehn Jahren Erfolg.",
+					"explanation": "1992 erkennt das Gericht native title an."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-new-zealand",
+		"stage": "down-under",
+		"title": "Kia ora, Aotearoa",
+		"skill": "Neuseeland als weiteres englischsprachiges Land kennenlernen: Lage, Māori, Treaty of Waitangi und die Rolle von te reo Māori als Minderheitensprache.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"waitangi",
+			"reo"
+		],
+		"paragraphs": [
+			"Neuseeland liegt rund 2000 Kilometer südöstlich von Australien und besteht vor allem aus der Nordinsel und der Südinsel. Die Hauptstadt Wellington liegt an der Südspitze der Nordinsel. Auf der Südinsel erheben sich die Southern Alps.",
+			"Die Vorfahren der Māori erreichten Neuseeland vor mehr als 700 Jahren aus Ostpolynesien. Aotearoa ist heute der gebräuchliche Māori-Name für Neuseeland. Am 6. Februar 1840 unterzeichneten Vertreter der britischen Krone und Māori-Anführer erstmals den Treaty of Waitangi (Te Tiriti o Waitangi). In den folgenden Monaten unterschrieben weitere Māori-Anführer in verschiedenen Teilen des Landes. Die englische und die Māori-Fassung unterscheiden sich in wichtigen Punkten; darüber wird bis heute diskutiert.",
+			"Te reo Māori ist eine Minderheitensprache: Nur ein Teil der Bevölkerung spricht sie. Seit 1987 ist sie eine offizielle Sprache Neuseelands. Schulen, Kindergärten und Medien fördern sie, und Wörter wie kia ora (hallo, danke) gehören für viele Neuseeländerinnen und Neuseeländer zum Alltag."
+		],
+		"material": "Kia ora! I’m Aroha, and I live in Rotorua on the North Island. At my school we learn te reo Māori, and many of us have Māori grandparents. My nan didn’t learn the language at school, because for a long time children were discouraged from speaking it. Today there are Māori-language preschools, radio stations and TV programmes. Every year on 6 February we remember the signing of the Treaty of Waitangi in 1840.",
+		"materialLabel": "Hörtext: Aroha aus Rotorua",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-NZ",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Since when has te reo Māori been an official language of New Zealand?",
+			"answer": "Since 1987.",
+			"wrong": [
+				"Since 1840.",
+				"Since 1901."
+			],
+			"explanation": "Der Māori Language Act machte te reo Māori 1987 zu einer offiziellen Sprache."
+		},
+		"takeaway": "Aotearoa New Zealand: Nord- und Südinsel, Hauptstadt Wellington · Māori kamen vor mehr als 700 Jahren · 1840 Treaty of Waitangi · te reo Māori: Minderheitensprache, seit 1987 offiziell.",
+		"practice": [
+			{
+				"prompt": "The Māori name for New Zealand is ___.",
+				"answers": [
+					"Aotearoa"
+				],
+				"feedback": "Aotearoa ist der Māori-Name für Neuseeland."
+			},
+			{
+				"prompt": "The Treaty of Waitangi was signed in ___. (Jahreszahl)",
+				"answers": [
+					"1840"
+				],
+				"feedback": "Der Vertrag wurde 1840 unterzeichnet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences about Aroha’s language: who learns it, why her nan didn’t learn it, and how it is supported today.",
+				"model": "Aroha learns te reo Māori at school, and many of her classmates have Māori grandparents. Her nan didn’t learn the language at school because children were discouraged from speaking it. Today preschools, radio stations and TV programmes support te reo Māori.",
+				"criteria": [
+					"Alle drei Fragen sind beantwortet.",
+					"Die Begründung ist mit because verknüpft.",
+					"Die Fördermaßnahmen sind genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare the role of te reo Māori in New Zealand with a minority language in Germany, for example Sorbian or Frisian. Write a short paragraph.",
+				"model": "Te reo Māori is an official language of New Zealand, but only part of the population speaks it. In Germany, Sorbian is a recognised minority language in parts of Saxony and Brandenburg. Both languages are supported by schools and the media. Without this support, fewer young people would learn them.",
+				"criteria": [
+					"Die Rolle von te reo Māori ist richtig beschrieben.",
+					"Eine zweite Sprache wird sachlich verglichen.",
+					"Gemeinsamkeiten oder Unterschiede sind klar benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "map",
+				"id": "new-zealand"
+			},
+			"goals": [
+				{
+					"answer": "waitangi",
+					"label": "Hier wurde 1840 der Vertrag unterzeichnet.",
+					"explanation": "Waitangi liegt in der Bay of Islands im Norden der Nordinsel."
+				},
+				{
+					"answer": "wellington",
+					"label": "Hier liegt die Hauptstadt an der Südspitze der Nordinsel.",
+					"explanation": "Wellington ist die Hauptstadt Neuseelands."
+				},
+				{
+					"answer": "alps",
+					"label": "Hier erhebt sich das höchste Gebirge des Landes.",
+					"explanation": "Die Southern Alps ziehen sich über die Südinsel."
+				}
+			]
+		}
+	}
+]

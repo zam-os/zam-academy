@@ -1,0 +1,151 @@
+{
+	"checked": "2026-11-30",
+	"stages": [
+		{
+			"id": "talk",
+			"title": "Listen, talk and mediate",
+			"subtitle": "Hören, Diskutieren, Präsentieren und Sprachmittlung",
+			"icon": "◉",
+			"hue": 208
+		},
+		{
+			"id": "structures",
+			"title": "Shape your sentences",
+			"subtitle": "Relativsätze, Zeiten, Partizipien, -ing-Formen, Emphase und indirekte Rede",
+			"icon": "⇄",
+			"hue": 268
+		},
+		{
+			"id": "down-under",
+			"title": "Down Under and Aotearoa",
+			"subtitle": "Australien, Commonwealth und ein Exkurs nach Neuseeland",
+			"icon": "⌖",
+			"hue": 22
+		},
+		{
+			"id": "school-work",
+			"title": "School, work and you",
+			"subtitle": "Bildungssysteme, Praktikum, Lebenslauf und Bewerbung",
+			"icon": "◇",
+			"hue": 150
+		},
+		{
+			"id": "media",
+			"title": "Buy, watch, argue",
+			"subtitle": "Konsum, Werbung, Medien, Leserbrief und Kommentar",
+			"icon": "▣",
+			"hue": 335
+		},
+		{
+			"id": "literature",
+			"title": "Stories, stage and screen",
+			"subtitle": "Kurzgeschichte, Theaterszene, Gedicht, Song und Film",
+			"icon": "✎",
+			"hue": 46
+		},
+		{
+			"id": "language-methods",
+			"title": "Make language work",
+			"subtitle": "Varietäten, Gesprächsfloskeln, Verknüpfungen, Aussprache und Lernplan",
+			"icon": "⋯",
+			"hue": 186
+		}
+	],
+	"sources": [
+		{
+			"id": "lp",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache",
+			"label": "LehrplanPLUS Bayern · Englisch 9 (1. Fremdsprache)"
+		},
+		{
+			"id": "peo-government",
+			"url": "https://peo.gov.au/understand-our-parliament/how-parliament-works/system-of-government/",
+			"label": "System of government - Parliamentary Education Office"
+		},
+		{
+			"id": "peo-federation",
+			"url": "https://peo.gov.au/understand-our-parliament/history-of-parliament/federation/",
+			"label": "Federation - Parliamentary Education Office"
+		},
+		{
+			"id": "uluru",
+			"url": "https://parksaustralia.gov.au/uluru/",
+			"label": "Uluṟu-Kata Tjuṯa National Park | Parks Australia"
+		},
+		{
+			"id": "commonwealth",
+			"url": "https://thecommonwealth.org/about-us",
+			"label": "About us | Commonwealth"
+		},
+		{
+			"id": "healing",
+			"url": "https://healingfoundation.org.au/",
+			"label": "Home | The Healing Foundation"
+		},
+		{
+			"id": "niaa",
+			"url": "https://www.niaa.gov.au/",
+			"label": "Home page | NIAA"
+		},
+		{
+			"id": "waitangi",
+			"url": "https://www.waitangi.org.nz/",
+			"label": "Waitangi Treaty Grounds | Visit, Learn, Educate | Waitangi"
+		},
+		{
+			"id": "reo",
+			"url": "https://www.tetaurawhiri.govt.nz/",
+			"label": "Te Taura Whiri i te Reo Māori - Te Taura Whiri i te Reo Māori"
+		},
+		{
+			"id": "bildungsweg",
+			"url": "https://www.mein-bildungsweg.de/",
+			"label": "Mein Bildungsweg"
+		},
+		{
+			"id": "uk-curriculum",
+			"url": "https://www.gov.uk/national-curriculum",
+			"label": "The national curriculum: Overview - GOV.UK"
+		},
+		{
+			"id": "uk-qualifications",
+			"url": "https://www.gov.uk/what-different-qualification-levels-mean",
+			"label": "What qualification levels mean: Overview - GOV.UK"
+		},
+		{
+			"id": "usa-education",
+			"url": "https://www.usa.gov/education",
+			"label": "Education | USAGov"
+		},
+		{
+			"id": "working-holiday",
+			"url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+			"label": "Working Holiday visa (subclass 417)"
+		},
+		{
+			"id": "cv",
+			"url": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
+			"label": "How to write a CV | Get careers information and advice"
+		},
+		{
+			"id": "un-consumption",
+			"url": "https://www.un.org/sustainabledevelopment/sustainable-consumption-production/",
+			"label": "Sustainable consumption and production"
+		},
+		{
+			"id": "asa",
+			"url": "https://www.asa.org.uk/",
+			"label": "Home - ASA | CAP"
+		},
+		{
+			"id": "safer-internet",
+			"url": "https://saferinternet.org.uk/",
+			"label": "Homepage - UK Safer Internet Centre"
+		},
+		{
+			"id": "abs",
+			"url": "https://www.abs.gov.au/",
+			"label": "Australian Bureau of Statistics"
+		}
+	]
+}

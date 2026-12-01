@@ -1,0 +1,1188 @@
+[
+	{
+		"id": "e9-non-defining",
+		"stage": "structures",
+		"title": "Extra facts between commas",
+		"skill": "Nicht notwendige Relativsätze mit Kommas und who, which oder whose bilden und von notwendigen Relativsätzen unterscheiden.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp",
+			"uluru"
+		],
+		"paragraphs": [
+			"Ein notwendiger Relativsatz (defining relative clause) sagt, welche Person oder Sache gemeint ist: The rangers who work in the park explain the rules. Ohne ihn wüsstest du nicht, welche Ranger gemeint sind. Er steht ohne Kommas.",
+			"Ein nicht notwendiger Relativsatz (non-defining relative clause) fügt nur eine Zusatzinformation hinzu: Uluru, which lies in the Northern Territory, is sacred to the Anangu. Du trennst ihn mit Kommas ab. Für Personen nimmst du who, für Dinge which und für Zugehörigkeit whose. Bei Orts- und Zeitangaben sind auch where und when möglich. That ist hier ausgeschlossen, und das Einleitungswort bleibt stehen.",
+			"Prüfe mit der Weglassprobe: Bleibt der Satz eindeutig, wenn du den Relativsatz streichst? Dann ist er nicht notwendig und bekommt Kommas. Bei Eigennamen wie Sydney oder Uluru ist das fast immer der Fall."
+		],
+		"material": "Uluru, which lies in the Northern Territory, is sacred to the Anangu people. The rangers who work in the national park explain why visitors are no longer allowed to climb the rock. Our guide, whose family comes from the area, showed us old rock paintings. The photos that I took at sunset are my favourites.",
+		"materialLabel": "Reisebericht aus dem Uluṟu-Kata Tjuṯa National Park",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence contains a non-defining relative clause?",
+			"answer": "Uluru, which lies in the Northern Territory, is sacred to the Anangu people.",
+			"wrong": [
+				"The rangers who work in the park explain the rules.",
+				"The photos that I took at sunset are my favourites."
+			],
+			"explanation": "Uluru ist schon eindeutig. Der Relativsatz liefert nur eine Zusatzinformation und steht deshalb zwischen Kommas."
+		},
+		"takeaway": "Non-defining relative clause: Zusatzinformation zwischen Kommas, mit who, which oder whose, nie mit that; das Relativpronomen fällt nie weg.",
+		"practice": [
+			{
+				"prompt": "Our guide, ___ family comes from the area, showed us old rock paintings. (Relativpronomen für Zugehörigkeit)",
+				"answers": [
+					"whose"
+				],
+				"feedback": "Whose zeigt, dass die Familie zum Guide gehört."
+			},
+			{
+				"prompt": "Canberra, ___ is the capital of Australia, was planned as a new city. (Relativpronomen für eine Stadt)",
+				"answers": [
+					"which"
+				],
+				"feedback": "In einem nicht notwendigen Relativsatz steht which, nicht that."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Join the sentences with a non-defining relative clause: (a) Sydney has a famous opera house. Sydney is on the east coast. (b) Mr Brown teaches us geography. Mr Brown has lived in Australia.",
+				"model": "(a) Sydney, which is on the east coast, has a famous opera house. (b) Mr Brown, who has lived in Australia, teaches us geography.",
+				"criteria": [
+					"Beide Relativsätze stehen zwischen Kommas.",
+					"Who steht für die Person, which für die Stadt.",
+					"That wird in keinem der beiden Relativsätze verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write three sentences about a place you know. Use one defining and two non-defining relative clauses.",
+				"model": "Lindau, which lies on an island in Lake Constance, has a pretty harbour. The boat that we took to Bregenz was very full. My aunt, whose flat is near the harbour, showed us the lighthouse.",
+				"criteria": [
+					"Zwei Relativsätze mit Zusatzinformation stehen zwischen Kommas.",
+					"Ein notwendiger Relativsatz steht ohne Kommas.",
+					"Who, which, whose oder that passen zum Bezugswort."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Notwendig, Zusatzinformation oder Fehler?",
+				"pieces": [
+					{
+						"id": "defining",
+						"label": "No commas",
+						"note": "Ein notwendiger Relativsatz sagt, welche Person oder Sache gemeint ist."
+					},
+					{
+						"id": "extra",
+						"label": "Commas + which",
+						"note": "Ein nicht notwendiger Relativsatz fügt eine Zusatzinformation hinzu."
+					},
+					{
+						"id": "mistake",
+						"label": "that after a comma",
+						"note": "Nach einem Komma steht nie that; das wäre ein Fehler."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "mistake",
+					"label": "Uluru, that lies in the Northern Territory, …",
+					"explanation": "Nach dem Komma muss which stehen; that ist in einem nicht notwendigen Relativsatz falsch."
+				},
+				{
+					"answer": "defining",
+					"label": "The rangers who work in the park explain the rules.",
+					"explanation": "Der Relativsatz sagt, welche Ranger gemeint sind; deshalb stehen keine Kommas."
+				},
+				{
+					"answer": "extra",
+					"label": "Uluru, which is sacred to the Anangu, rises from the plain.",
+					"explanation": "Uluru ist eindeutig; der Relativsatz liefert nur eine Zusatzinformation."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-comment-clauses",
+		"stage": "structures",
+		"title": "…, which surprised everyone",
+		"skill": "Mit einem satzkommentierenden Relativsatz (Komma + which) eine Aussage über den ganzen vorangehenden Satz machen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein satzkommentierender Relativsatz bezieht sich nicht auf ein einzelnes Wort, sondern auf den ganzen Satz davor: Our team won the final, which surprised everyone. Gemeint ist: Dass das Team gewonnen hat, überraschte alle.",
+			"Er beginnt immer mit which und steht nach einem Komma. Im Deutschen steht an dieser Stelle was: Wir haben gewonnen, was alle überrascht hat. Im Englischen ist what hier falsch.",
+			"Mit solchen Sätzen kommentierst du Ereignisse knapp: It rained all day, which meant that the barbecue was cancelled. She apologised, which was a nice gesture."
+		],
+		"material": "Last Saturday our school band played at the town festival. The singer lost her voice an hour before the show, which was a disaster. Luckily, our music teacher knew all the songs, which saved the evening. It started to rain during the last song, which nobody minded, because everyone was dancing. The local paper wrote about us the next day, which made us very proud.",
+		"materialLabel": "Bericht für die Schülerzeitung",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence comments on the whole previous clause correctly?",
+			"answer": "It started to rain, which nobody minded.",
+			"wrong": [
+				"It started to rain, what nobody minded.",
+				"It started to rain, that nobody minded."
+			],
+			"explanation": "Für einen Kommentar zum ganzen Satz steht im Englischen which nach einem Komma, nicht what oder that."
+		},
+		"takeaway": "Satzkommentar: Komma + which bezieht sich auf den ganzen Satz davor. Das deutsche was wird hier zu which.",
+		"practice": [
+			{
+				"prompt": "The singer lost her voice, ___ was a disaster. (Kommentar zum ganzen Satz)",
+				"answers": [
+					"which"
+				],
+				"feedback": "Which kommentiert den ganzen Satz davor."
+			},
+			{
+				"prompt": "The paper wrote about us, which ___ us very proud. (make im simple past)",
+				"answers": [
+					"made"
+				],
+				"feedback": "Der ganze Zeitungsbericht machte die Band stolz: which made us proud."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Add a comment clause to each sentence: (a) Our bus was late. (b) Tom found my lost phone.",
+				"model": "(a) Our bus was late, which meant that we missed the first lesson. (b) Tom found my lost phone, which was really kind of him.",
+				"criteria": [
+					"Jeder Kommentar beginnt mit Komma und which.",
+					"Der Kommentar bezieht sich auf den ganzen Satz.",
+					"What wird nicht als Relativpronomen verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short report (four sentences) about a school event that did not go as planned. Use at least two comment clauses.",
+				"model": "Our class planned a picnic by the lake, but the weather forecast was bad, which worried us. On the day, it was sunny, which nobody had expected. We forgot the plates, which made lunch a bit messy. In the end everyone laughed about it, which turned the day into a nice memory.",
+				"criteria": [
+					"Mindestens zwei satzkommentierende Relativsätze sind enthalten.",
+					"Die Kommentare bewerten die Ereignisse sinnvoll.",
+					"Die Zeitformen des Berichts passen zusammen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Worauf bezieht sich which?",
+				"pieces": [
+					{
+						"id": "word",
+						"label": "which → one noun",
+						"note": "Which bezieht sich auf ein einzelnes Nomen davor."
+					},
+					{
+						"id": "clause",
+						"label": "which → whole clause",
+						"note": "Which kommentiert den ganzen Satz davor."
+					},
+					{
+						"id": "wrong",
+						"label": "what after a comma",
+						"note": "What ist hier ein Fehler aus dem Deutschen (was)."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "wrong",
+					"label": "It rained all evening, what nobody minded.",
+					"explanation": "Nach dem Komma muss which stehen; what überträgt das deutsche was falsch."
+				},
+				{
+					"answer": "word",
+					"label": "Our teacher played the old piano, which was out of tune.",
+					"explanation": "Which bezieht sich nur auf the old piano: Das Klavier war verstimmt."
+				},
+				{
+					"answer": "clause",
+					"label": "The singer lost her voice, which was a disaster.",
+					"explanation": "Which bezieht sich auf das ganze Ereignis: Dass sie die Stimme verlor, war eine Katastrophe."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-would-used-to",
+		"stage": "structures",
+		"title": "We used to, we would",
+		"skill": "Vergangene Gewohnheiten mit used to und would ausdrücken und frühere Zustände nur mit used to beschreiben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Used to + Grundform beschreibt, was früher regelmäßig so war und heute nicht mehr gilt: I used to walk to school. Es passt für Handlungen und für Zustände: We used to live near Adelaide. I used to have long hair.",
+			"In Erzählungen kannst du mit would + Grundform berichten, was sich früher wiederholte: Every summer we would drive to the coast. Für einen früheren Zustand wie We used to live near Adelaide verwendest du used to.",
+			"Verneinung und Frage bildest du mit did: I didn’t use to like fish. Did you use to play football? Be used to bedeutet an etwas gewöhnt sein. Darauf folgt ein Nomen, ein Pronomen oder eine -ing-Form: I’m used to cold winters. I’m used to it. I’m used to getting up early."
+		],
+		"material": "When I was little, we used to live in a small town near Adelaide. My grandma used to have a big garden with lemon trees. Every Sunday she would pick lemons, and we would make lemonade together. We didn’t use to have a car, so we would take the bus to the beach. Now I live in Germany. I’m used to cold winters, but I still miss those Sundays.",
+		"materialLabel": "Erinnerungen an Australien",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence describes a past state correctly?",
+			"answer": "My grandma used to have a big garden.",
+			"wrong": [
+				"My grandma would have a big garden.",
+				"My grandma was used to have a big garden."
+			],
+			"explanation": "Einen großen Garten haben ist ein Zustand. Für frühere Zustände passt nur used to, nicht would."
+		},
+		"takeaway": "used to: frühere Gewohnheiten und Zustände · would: wiederholte Handlungen in Erzählungen · Verneinung: didn’t use to · be used to + Nomen, Pronomen oder -ing-Form: an etwas gewöhnt sein.",
+		"practice": [
+			{
+				"prompt": "We ___ use to have a car. (Verneinung mit did)",
+				"answers": [
+					"didn't",
+					"did not"
+				],
+				"feedback": "Die Verneinung lautet didn’t use to, ohne d am Ende von use."
+			},
+			{
+				"prompt": "Every Sunday she ___ pick lemons. (wiederholte Handlung in einer Erzählung, nicht used)",
+				"answers": [
+					"would"
+				],
+				"feedback": "Would beschreibt hier eine wiederholte Handlung in der Erzählung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three sentences about your primary school days: one state with used to, one repeated action with would and one negative sentence with didn’t use to.",
+				"model": "I used to have a red school bag. Every morning my dad would walk with me to the bus stop. I didn’t use to like maths, but now I do.",
+				"criteria": [
+					"Der Zustand steht mit used to.",
+					"Would beschreibt eine wiederholte Handlung.",
+					"Die Verneinung lautet didn’t use to."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ask an older relative or neighbour about their childhood, or imagine it, and write a short paragraph with used to and would. Add one sentence with be used to + -ing about today.",
+				"model": "My grandpa grew up on a farm. He used to get up at five, and before school he would feed the chickens. He didn’t use to have a television. Today he lives in a city flat, and he still isn’t used to hearing traffic all night.",
+				"criteria": [
+					"Used to und would sind passend eingesetzt.",
+					"Kein Zustand steht mit would.",
+					"Be used to + -ing beschreibt eine heutige Gewöhnung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Früherer Zustand, Gewohnheit oder Gewöhnung?",
+				"pieces": [
+					{
+						"id": "state",
+						"label": "used to (state)",
+						"note": "Ein früherer Zustand, der nicht mehr gilt."
+					},
+					{
+						"id": "habit",
+						"label": "would (action)",
+						"note": "Eine wiederholte Handlung in einer Erzählung."
+					},
+					{
+						"id": "accustomed",
+						"label": "be used to",
+						"note": "An etwas gewöhnt sein, etwa an kalte Winter."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "state",
+					"label": "Früher besaß die Familie kein Auto.",
+					"explanation": "We didn’t use to have a car: Ein Auto besitzen ist ein Zustand, deshalb used to."
+				},
+				{
+					"answer": "accustomed",
+					"label": "Die Erzählerin kommt inzwischen gut mit kalten Wintern zurecht.",
+					"explanation": "I’m used to cold winters: Sie ist heute daran gewöhnt."
+				},
+				{
+					"answer": "habit",
+					"label": "Jeden Sonntag pflückte die Großmutter Zitronen.",
+					"explanation": "She would pick lemons: eine wiederholte Handlung in der Erzählung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-tense-overview",
+		"stage": "structures",
+		"title": "Tense and aspect at a glance",
+		"skill": "Zeitformen nach Zeitstufe und Aspekt auswählen: simple oder progressive, mit oder ohne perfect.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Englische Zeitformen verbinden eine Zeitstufe (present, past, future) mit einem Aspekt. Simple zeigt eine Handlung als Ganzes oder als Gewohnheit. Progressive zeigt, dass sie gerade abläuft.",
+			"Perfect verbindet zwei Zeitpunkte. Das present perfect verbindet Vergangenheit und Gegenwart: I’ve lived here since 2020. Das past perfect zeigt, was vor einem anderen Ereignis in der Vergangenheit geschah: When we arrived, the film had started.",
+			"Zeitangaben helfen dir bei der Entscheidung. Yesterday kann mit simple past oder past progressive stehen: I called her yesterday. At six yesterday, she was still working. I’ve lived here for three years reicht bis heute, I lived there for three years beschreibt einen abgeschlossenen Zeitraum. Frage dich immer: Wann? Abgeschlossen? Gerade im Verlauf?"
+		],
+		"material": "Jade lives in Perth. At the moment she is writing a blog post about the reef. Last year she spent a week at a research centre. She has dived on the reef many times since then. When she arrived at the centre, the team had already collected the samples. While she was sorting them, a storm started.",
+		"materialLabel": "Zeitformen in Jades Blog",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence shows that the collecting happened before Jade arrived?",
+			"answer": "When Jade arrived, the team had already collected the samples.",
+			"wrong": [
+				"When Jade arrived, the team has already collected the samples.",
+				"When Jade arrived, the team already collects the samples."
+			],
+			"explanation": "Das past perfect zeigt, dass das Sammeln schon abgeschlossen war, als Jade ankam."
+		},
+		"takeaway": "Zeitform = Zeitstufe + Aspekt. Simple: als Ganzes oder Gewohnheit · progressive: im Verlauf · perfect: Verbindung zu einem späteren Zeitpunkt.",
+		"practice": [
+			{
+				"prompt": "She ___ on the reef many times since then. (present perfect von dive)",
+				"answers": [
+					"has dived"
+				],
+				"feedback": "Since then verbindet die Vergangenheit mit heute: has dived."
+			},
+			{
+				"prompt": "While she ___ sorting them, a storm started. (past progressive: be)",
+				"answers": [
+					"was"
+				],
+				"feedback": "Was sorting zeigt die laufende Handlung, in die der Sturm einbricht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Put the verbs into the right tense: (a) I (live) in Munich since 2019. (b) Yesterday we (watch) a film about Australia. (c) Look! It (snow).",
+				"model": "(a) I have lived in Munich since 2019. (b) Yesterday we watched a film about Australia. (c) Look! It is snowing.",
+				"criteria": [
+					"Since 2019 steht mit dem present perfect.",
+					"Yesterday steht mit dem simple past.",
+					"Look! zeigt eine Handlung im Verlauf."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short blog post (five sentences) about a trip. Use at least four different tenses and name them in brackets.",
+				"model": "Last summer we travelled to the Baltic Sea (simple past). We were walking on the beach when a seal appeared (past progressive, simple past). I had never seen a seal before (past perfect). Since then I have read a lot about seals (present perfect). Right now I am planning our next trip (present progressive).",
+				"criteria": [
+					"Mindestens vier verschiedene Zeitformen sind verwendet.",
+					"Jede Zeitform passt zu ihrem Zeitbezug.",
+					"Die Bezeichnungen der Zeitformen stimmen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Drei Zeitpunkte in Jades Geschichte",
+				"pieces": [
+					{
+						"id": "collected",
+						"label": "had collected",
+						"note": "Past perfect: Das war schon vor ihrer Ankunft abgeschlossen."
+					},
+					{
+						"id": "arrived",
+						"label": "arrived",
+						"note": "Simple past: ein abgeschlossenes Ereignis in der Vergangenheit."
+					},
+					{
+						"id": "dived",
+						"label": "has dived since then",
+						"note": "Present perfect: von damals bis heute."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "dived",
+					"label": "Welche Form verbindet Jades Erlebnis mit heute?",
+					"explanation": "Has dived since then reicht von der Vergangenheit bis in die Gegenwart."
+				},
+				{
+					"answer": "arrived",
+					"label": "Welches Ereignis ist der Bezugspunkt in der Vergangenheit?",
+					"explanation": "Arrived ist der Zeitpunkt, auf den sich das past perfect bezieht."
+				},
+				{
+					"answer": "collected",
+					"label": "Welche Handlung war schon vorbei, als Jade ankam?",
+					"explanation": "Had collected liegt vor dem Bezugspunkt arrived."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-future-forms",
+		"stage": "structures",
+		"title": "Four ways into the future",
+		"skill": "Die Zukunft je nach Absicht mit will, going to, present progressive oder simple present ausdrücken.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Mit will drückst du spontane Entschlüsse, Versprechen und Vermutungen aus: I’ll help you. I think it will rain. Going to drückt einen Plan oder eine Absicht aus: I’m going to apply for a holiday job. Auch eine Vorhersage aufgrund sichtbarer Anzeichen steht mit going to: Look at those clouds. It’s going to rain.",
+			"Das present progressive beschreibt feste Verabredungen mit Zeit oder Ort: I’m meeting Jade at the station at six. Das simple present steht bei Fahrplänen und festen Programmen: The train leaves at 7:15.",
+			"Zum Wiedererkennen: Will be + -ing beschreibt eine Handlung, die zu einem bestimmten Zeitpunkt in der Zukunft gerade abläuft: This time tomorrow I’ll be flying to Sydney."
+		],
+		"material": "Hi Mia! My flight to Sydney leaves at 7:15 tomorrow morning. Mum is driving me to the airport at five. This time tomorrow I’ll be flying over Asia! In Newcastle I’m going to visit my cousin, and we’re going to learn to surf. Don’t worry, I’ll send you lots of photos. Oh no, look at the sky. It’s going to pour down any minute.",
+		"materialLabel": "Nachricht vor dem Abflug",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence describes a fixed arrangement with a time?",
+			"answer": "Mum is driving me to the airport at five.",
+			"wrong": [
+				"I’ll send you lots of photos.",
+				"It’s going to pour down any minute."
+			],
+			"explanation": "Das present progressive mit Uhrzeit zeigt eine feste Verabredung."
+		},
+		"takeaway": "will: spontaner Entschluss, Versprechen, Vermutung · going to: Plan oder sichtbares Anzeichen · present progressive: feste Verabredung · simple present: Fahrplan und Programm.",
+		"practice": [
+			{
+				"prompt": "My flight ___ at 7:15 tomorrow morning. (Fahrplan: leave)",
+				"answers": [
+					"leaves"
+				],
+				"feedback": "Fahrpläne stehen im simple present."
+			},
+			{
+				"prompt": "Look at the sky. It’s ___ to pour down any minute. (sichtbares Anzeichen)",
+				"answers": [
+					"going"
+				],
+				"feedback": "Bei sichtbaren Anzeichen steht going to."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose a future form and name its use: (a) The museum (open) at 10 am. (b) I’m sure you (like) the film. (c) We (visit) Grandma on Sunday; we’ve already told her.",
+				"model": "(a) The museum opens at 10 am (timetable). (b) I’m sure you will like the film (prediction). (c) We are visiting Grandma on Sunday (fixed arrangement).",
+				"criteria": [
+					"Das simple present steht beim festen Programm.",
+					"Will steht bei der Vermutung.",
+					"Das present progressive steht bei der Verabredung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a message to an exchange partner about the first weekend of her visit. Use all four future forms at least once.",
+				"model": "Your train arrives at 4 pm on Friday, and Dad is picking you up at the station. On Saturday we’re going to climb a mountain near our town. I’m sure you’ll love the view. If it rains, I’ll show you our old town instead.",
+				"criteria": [
+					"Alle vier Zukunftsformen kommen vor.",
+					"Jede Form passt zu ihrer Funktion.",
+					"Die Nachricht ist klar und freundlich."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Zukunft passt?",
+				"pieces": [
+					{
+						"id": "plan",
+						"label": "going to (plan)",
+						"note": "Eine Absicht, die schon feststeht."
+					},
+					{
+						"id": "arrangement",
+						"label": "present progressive",
+						"note": "Eine feste Verabredung mit Zeit oder Ort."
+					},
+					{
+						"id": "timetable",
+						"label": "simple present",
+						"note": "Ein Fahrplan oder ein festes Programm."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "timetable",
+					"label": "Die Abflugzeit steht im Flugplan.",
+					"explanation": "My flight leaves at 7:15: Fahrpläne stehen im simple present."
+				},
+				{
+					"answer": "plan",
+					"label": "Mit dem Cousin will sie surfen lernen; das hat sie sich vorgenommen.",
+					"explanation": "We’re going to learn to surf drückt eine Absicht aus."
+				},
+				{
+					"answer": "arrangement",
+					"label": "Die Mutter fährt sie um fünf zum Flughafen; das ist abgemacht.",
+					"explanation": "Mum is driving me … at five: Die Verabredung steht fest."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-participle-clauses",
+		"stage": "structures",
+		"title": "Seeing the waves, we stopped",
+		"skill": "Adverbiale Nebensätze mit Partizipien verkürzen: -ing für aktive, gleichzeitige Handlungen, 3. Form für passive Bedeutung, having + 3. Form für Vorzeitigkeit.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Haben Haupt- und Nebensatz dasselbe Subjekt, kannst du den Nebensatz verkürzen: When we saw the waves, we stopped wird zu Seeing the waves, we stopped. In diesem Beispiel fallen Konjunktion und Subjekt weg. Das Partizip trägt die Bedeutung.",
+			"Das present participle (-ing) steht für eine aktive Handlung, die gleichzeitig geschieht oder einen Grund nennt: Feeling tired, Jade went to bed early. Das past participle (3. Form) hat passive Bedeutung: Opened in 1973, the Opera House is a symbol of Sydney.",
+			"Having + 3. Form zeigt, dass eine Handlung vorher abgeschlossen war: Having finished her report, Jade went diving. Prüfe immer das Subjekt: Walking home, the rain started ist falsch, weil nicht der Regen nach Hause ging."
+		],
+		"material": "Arriving at Bondi Beach, we saw huge waves. Warned by the lifeguards, we stayed between the red and yellow flags. Having watched the surfers for an hour, my brother wanted to try it too. Not knowing how strong the current was, he stayed close to the shore. Tired but happy, we took the bus back to the city.",
+		"materialLabel": "Ein Tag am Bondi Beach",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence shortens ‘After he had watched the surfers, he wanted to try it’?",
+			"answer": "Having watched the surfers, he wanted to try it.",
+			"wrong": [
+				"Watched the surfers, he wanted to try it.",
+				"Having watching the surfers, he wanted to try it."
+			],
+			"explanation": "Having + 3. Form zeigt, dass das Zuschauen vorher abgeschlossen war."
+		},
+		"takeaway": "Partizipialsatz nur bei gleichem Subjekt · -ing: aktiv und gleichzeitig oder Grund · 3. Form: passive Bedeutung · having + 3. Form: vorher abgeschlossen.",
+		"practice": [
+			{
+				"prompt": "___ by the lifeguards, we stayed between the flags. (passive Bedeutung: warn)",
+				"answers": [
+					"warned"
+				],
+				"feedback": "Wir wurden gewarnt; die 3. Form hat passive Bedeutung."
+			},
+			{
+				"prompt": "___ at Bondi Beach, we saw huge waves. (gleichzeitige aktive Handlung: arrive)",
+				"answers": [
+					"arriving"
+				],
+				"feedback": "Arriving zeigt eine aktive Handlung im selben Moment."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Shorten the clauses with a participle: (a) Because she felt nervous, Mia checked her notes again. (b) The bridge was opened in 1932, and it is still a symbol of Sydney. (c) After we had bought tickets, we went to the zoo.",
+				"model": "(a) Feeling nervous, Mia checked her notes again. (b) Opened in 1932, the bridge is still a symbol of Sydney. (c) Having bought tickets, we went to the zoo.",
+				"criteria": [
+					"Das -ing-Partizip nennt den Grund.",
+					"Die 3. Form gibt die passive Bedeutung wieder.",
+					"Having + 3. Form zeigt die Vorzeitigkeit."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short travel report (four sentences) about a day out. Use each type of participle clause once and check that the subject fits.",
+				"model": "Leaving home early, we caught the first train to the lake. Surrounded by mountains, the lake looked like a postcard. Having hired a boat, we rowed to a small island. On the train home, we fell asleep.",
+				"criteria": [
+					"Jede der drei Partizipformen kommt vor.",
+					"Das Subjekt des Hauptsatzes passt zum Partizip.",
+					"Die Bedeutung (gleichzeitig, passiv, vorher) stimmt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "scene",
+				"id": "clause-shortening"
+			},
+			"goals": [
+				{
+					"answer": "past",
+					"label": "Du verkürzt: Because we were warned by the lifeguards, …",
+					"explanation": "Wir wurden gewarnt: Die passive Bedeutung verlangt die 3. Form (Warned by …)."
+				},
+				{
+					"answer": "ing",
+					"label": "Du verkürzt: When we arrived at the beach, …",
+					"explanation": "Arriving at the beach: eine aktive Handlung im selben Moment."
+				},
+				{
+					"answer": "having",
+					"label": "Du verkürzt: After he had watched the surfers, …",
+					"explanation": "Having watched: Das Zuschauen war vorher abgeschlossen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-participle-relative",
+		"stage": "structures",
+		"title": "The children living in the Outback",
+		"skill": "Relativsätze mit einem Partizip verkürzen: -ing für aktive und 3. Form für passive Bedeutung.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Auch Relativsätze lassen sich verkürzen. Aus The girl who is sitting by the window is from Perth wird The girl sitting by the window is from Perth. Relativpronomen und Hilfsverb fallen weg.",
+			"Hat der Relativsatz aktive Bedeutung, steht das -ing-Partizip: people living in the Outback = people who live in the Outback. Hat er passive Bedeutung, steht die 3. Form: the photos taken at Uluru = the photos which were taken at Uluru.",
+			"So wird ein Sachtext kürzer und flüssiger. Das Partizip steht direkt hinter dem Nomen, auf das es sich bezieht. Bei Zusatzinformationen bleiben die Kommas: The Ghan, running from Adelaide to Darwin, crosses the whole continent."
+		],
+		"material": "Children living on remote cattle stations often learn through the School of the Air. Lessons given by teachers in towns like Alice Springs reach pupils hundreds of kilometres away. In the past, the lessons were sent by radio; today most classes use the internet. A boy interviewed by our class said that he meets his classmates in person only a few times a year.",
+		"materialLabel": "Sachtext: Schule im Outback",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase shortens ‘the lessons which are given by teachers’?",
+			"answer": "the lessons given by teachers",
+			"wrong": [
+				"the lessons giving by teachers",
+				"the lessons are given by teachers"
+			],
+			"explanation": "Die Lektionen werden gegeben. Die passive Bedeutung verlangt die 3. Form."
+		},
+		"takeaway": "Verkürzter Relativsatz: Pronomen und Hilfsverb fallen weg · aktiv → -ing (people living …) · passiv → 3. Form (photos taken …).",
+		"practice": [
+			{
+				"prompt": "Children ___ on remote cattle stations often learn through the School of the Air. (aktiv: live)",
+				"answers": [
+					"living"
+				],
+				"feedback": "Die Kinder leben dort; aktive Bedeutung verlangt -ing."
+			},
+			{
+				"prompt": "A boy ___ by our class said that he rarely meets his classmates. (passiv: interview)",
+				"answers": [
+					"interviewed"
+				],
+				"feedback": "Der Junge wurde interviewt; deshalb steht die 3. Form."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Shorten the relative clauses: (a) The train which runs from Adelaide to Darwin is called the Ghan. (b) Most of the people who were asked in our survey use video apps.",
+				"model": "(a) The train running from Adelaide to Darwin is called the Ghan. (b) Most of the people asked in our survey use video apps.",
+				"criteria": [
+					"In (a) steht das -ing-Partizip für die aktive Bedeutung.",
+					"In (b) steht die 3. Form für die passive Bedeutung.",
+					"Relativpronomen und Hilfsverb sind jeweils weggefallen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short fact file (four sentences) about an Australian animal or place. Use at least one -ing participle and one past participle instead of a relative clause.",
+				"model": "Kangaroos are animals living in many parts of Australia. A joey, born after about a month, crawls into its mother’s pouch. Joeys carried in the pouch stay there for several months. Road signs showing kangaroos warn drivers in the countryside.",
+				"criteria": [
+					"Mindestens ein -ing-Partizip ersetzt einen aktiven Relativsatz.",
+					"Mindestens eine 3. Form ersetzt einen passiven Relativsatz.",
+					"Die Partizipien stehen direkt hinter ihrem Bezugswort."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Aktiv, passiv oder unverkürzt?",
+				"pieces": [
+					{
+						"id": "active",
+						"label": "-ing (active)",
+						"note": "Die Personen tun selbst etwas: children living on stations."
+					},
+					{
+						"id": "passive",
+						"label": "3rd form (passive)",
+						"note": "Mit der Person oder Sache wird etwas getan: lessons given by teachers."
+					},
+					{
+						"id": "full",
+						"label": "full relative clause",
+						"note": "Ohne Verkürzung: the boy who was interviewed by our class."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "passive",
+					"label": "the photos which were taken at Uluru, kurz gesagt",
+					"explanation": "Die Fotos wurden aufgenommen: the photos taken at Uluru."
+				},
+				{
+					"answer": "full",
+					"label": "Welche Form steht in: The boy who was interviewed by our class …?",
+					"explanation": "Hier stehen noch Relativpronomen und Hilfsverb; der Satz ist unverkürzt."
+				},
+				{
+					"answer": "active",
+					"label": "pupils who live hundreds of kilometres away, kurz gesagt",
+					"explanation": "Die Schüler leben selbst dort: pupils living hundreds of kilometres away."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-ing-forms",
+		"stage": "structures",
+		"title": "One -ing, different jobs",
+		"skill": "Die Aufgaben von -ing-Formen erkennen und sie von Infinitivkonstruktionen abgrenzen, auch bei Verben mit Bedeutungsunterschied.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Eine -ing-Form kann verschiedene Aufgaben haben: Teil einer Verlaufsform (She is surfing), Gerundium als Nomen (Surfing is fun. I enjoy surfing.), Partizip als Adjektiv (a boring film) oder Partizip in einem verkürzten Satz (Seeing the waves, we stopped).",
+			"Manche Verben verlangen das Gerundium (enjoy, avoid, finish, mind), andere den to-Infinitiv (want, decide, hope, plan). Folgt auf eine Präposition ein Verb, verwendest du die -ing-Form: She’s good at surfing. I’m interested in learning Japanese.",
+			"Bei einigen Verben ändert sich die Bedeutung. He stopped smoking heißt, dass er mit dem Rauchen aufhörte; He stopped to smoke heißt, dass er anhielt, um zu rauchen. Ebenso: I’ll never forget meeting her (Erinnerung) und Don’t forget to call her (Aufgabe), try opening the window (ausprobieren) und try to open the window (sich bemühen)."
+		],
+		"material": "I enjoy surfing, but learning it wasn’t easy. On my first day I tried to stand up on the board twenty times. My coach said, ‘Try bending your knees more.’ It worked! I’ll never forget catching my first wave. After the lesson I stopped to buy an ice cream. Then I stopped checking my phone and just watched the sea. Next time, I mustn’t forget to bring sunscreen.",
+		"materialLabel": "Blogeintrag: Surfen lernen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Welcher Satz bedeutet, dass er mit dem Rauchen aufhörte?",
+			"answer": "He stopped smoking.",
+			"wrong": [
+				"He stopped to smoke.",
+				"He tried smoking."
+			],
+			"explanation": "Stop + -ing bedeutet, mit einer Tätigkeit aufzuhören. Stop + to-Infinitiv nennt den Zweck einer Unterbrechung."
+		},
+		"takeaway": "-ing-Form: Verlaufsform, Gerundium (Nomen) oder Partizip (Adjektiv, verkürzter Satz). Gerundium nach enjoy, avoid, finish und nach Präpositionen, to-Infinitiv nach want, decide, hope. Bedeutungswechsel bei stop, forget, remember und try.",
+		"practice": [
+			{
+				"prompt": "My coach said, ‘Try ___ your knees more.’ (ausprobieren: bend)",
+				"answers": [
+					"bending"
+				],
+				"feedback": "Try + -ing: etwas als Versuch ausprobieren."
+			},
+			{
+				"prompt": "Next time, I mustn’t forget ___ sunscreen. (Aufgabe: bring)",
+				"answers": [
+					"to bring"
+				],
+				"feedback": "Forget to do: eine Aufgabe vergessen, die noch ansteht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Gerund or to-infinitive? (a) We decided (go) to the beach. (b) I avoid (swim) after dark. (c) She’s interested in (learn) to surf.",
+				"model": "(a) We decided to go to the beach. (b) I avoid swimming after dark. (c) She’s interested in learning to surf.",
+				"criteria": [
+					"Nach decide steht der to-Infinitiv.",
+					"Nach avoid steht das Gerundium.",
+					"Nach der Präposition in steht das Gerundium."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write four sentences about learning something new. Use one of the verbs try, forget, remember or stop once with the gerund and once with the to-infinitive and make the difference in meaning clear.",
+				"model": "When I started the guitar, I tried to play a whole song, but my fingers hurt. My teacher said, ‘Try playing more slowly.’ I’ll never forget playing my first song for my family. Now I always remember to tune my guitar before I practise.",
+				"criteria": [
+					"Ein Verb steht einmal mit Gerundium und einmal mit to-Infinitiv.",
+					"Die Bedeutung der beiden Formen passt zur Situation.",
+					"Die übrigen Verben stehen mit der richtigen Form."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Aufgabe hat die -ing-Form?",
+				"pieces": [
+					{
+						"id": "progressive",
+						"label": "progressive verb",
+						"note": "Teil einer Verlaufsform: she is surfing."
+					},
+					{
+						"id": "gerund",
+						"label": "gerund (noun)",
+						"note": "Die -ing-Form ist ein Nomen: Surfing is fun. I enjoy surfing."
+					},
+					{
+						"id": "participle",
+						"label": "-ing as adjective",
+						"note": "Die -ing-Form beschreibt ein Nomen: a boring film."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "gerund",
+					"label": "I’ll never forget catching my first wave.",
+					"explanation": "Catching my first wave ist das Objekt von forget; die -ing-Form ist ein Nomen."
+				},
+				{
+					"answer": "participle",
+					"label": "It was an amazing wave.",
+					"explanation": "Amazing beschreibt das Nomen wave wie ein Adjektiv."
+				},
+				{
+					"answer": "progressive",
+					"label": "My brother is surfing right now.",
+					"explanation": "Is surfing ist eine Verlaufsform: Die Handlung läuft gerade."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-emphasis",
+		"stage": "structures",
+		"title": "I do help!",
+		"skill": "Aussagen mit betontem do verstärken und Satzteile mit It was … who … oder What … is … hervorheben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Mit einer Form von do vor der Grundform verstärkst du eine Aussage, oft als Widerspruch: ‘You never help.’ – ‘I do help!’ In der Vergangenheit steht did: She did call you, but you didn’t answer. Beim Sprechen wird do betont.",
+			"Do hilft auch bei höflichen, nachdrücklichen Aufforderungen: Do sit down. Do help yourself. Das Hauptverb bleibt in der Grundform: He does want to come, nicht He does wants.",
+			"Mit Hervorhebungssätzen rückst du einen Satzteil in den Mittelpunkt: It was Jade who found the turtle (und niemand sonst). What I really need is a break. So betonst du Personen, Dinge oder Gedanken."
+		],
+		"material": "Dad: You never help in the kitchen. Ben: That’s not fair. I do help! I did the dishes yesterday. Dad: Hmm. It was your sister who did the dishes yesterday. Ben: Okay, but I did make the salad. Dad: True. Do sit down, then. What I really want to know is who ate all the cake.",
+		"materialLabel": "Dialog in der Küche",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Ben’s dad says that Ben never helps. Which answer contradicts him with emphasis and is correct?",
+			"answer": "But I do help!",
+			"wrong": [
+				"But I does help!",
+				"But I do helps!"
+			],
+			"explanation": "Do + Grundform verstärkt die Aussage. Nach I steht do, und das Hauptverb bleibt in der Grundform."
+		},
+		"takeaway": "Emphase: do/does/did + Grundform (I do help, she did call) · nachdrückliche Bitte: Do sit down · Hervorhebung: It was … who …, What I need is …",
+		"practice": [
+			{
+				"prompt": "She ___ call you yesterday, but you didn’t answer. (Emphase in der Vergangenheit)",
+				"answers": [
+					"did"
+				],
+				"feedback": "Did + Grundform betont eine vergangene Handlung."
+			},
+			{
+				"prompt": "It was your sister ___ did the dishes. (Hervorhebung einer Person)",
+				"answers": [
+					"who",
+					"that"
+				],
+				"feedback": "It was … who … hebt die Person hervor."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Contradict these statements with emphatic do: (a) You don’t like our school. (b) Tom didn’t finish his project. (c) She doesn’t speak Spanish.",
+				"model": "(a) I do like our school! (b) Tom did finish his project. (c) She does speak Spanish.",
+				"criteria": [
+					"Do, does oder did passt zu Person und Zeit.",
+					"Das Hauptverb steht in der Grundform.",
+					"Jede Antwort widerspricht klar der Aussage."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short dialogue (six lines) in which someone clears up a misunderstanding. Use emphatic do twice and one sentence with It was … who/that … or What … is ….",
+				"model": "A: You forgot my birthday! B: I didn’t. I did buy you a present. A: Then where is it? B: It was your brother who hid it in the garage. A: Really? B: Yes. What I wanted was a surprise. I do hope you like it.",
+				"criteria": [
+					"Emphatisches do steht zweimal richtig.",
+					"Ein Hervorhebungssatz betont eine Person oder Sache.",
+					"Der Dialog klärt ein Missverständnis nachvollziehbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wie wird hier betont?",
+				"pieces": [
+					{
+						"id": "do",
+						"label": "do/did + base form",
+						"note": "Verstärkt eine Aussage oder widerspricht."
+					},
+					{
+						"id": "cleft",
+						"label": "It was … who …",
+						"note": "Hebt eine Person oder Sache hervor."
+					},
+					{
+						"id": "what",
+						"label": "What … is …",
+						"note": "Stellt einen Gedanken an den Anfang."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "what",
+					"label": "Der Vater will wissen, wer den Kuchen gegessen hat, und stellt diesen Gedanken nach vorne.",
+					"explanation": "What I really want to know is … rückt die Frage in den Mittelpunkt."
+				},
+				{
+					"answer": "do",
+					"label": "Ben widerspricht dem Vorwurf, er helfe nie.",
+					"explanation": "I do help! verstärkt die Aussage mit betontem do."
+				},
+				{
+					"answer": "cleft",
+					"label": "Der Vater stellt klar, welche Person gestern abgewaschen hat.",
+					"explanation": "It was your sister who … hebt die Schwester hervor."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-reported-statements",
+		"stage": "structures",
+		"title": "She said she had started",
+		"skill": "Aussagen in der indirekten Rede mit Zeitverschiebung sowie angepassten Pronomen, Orts- und Zeitangaben wiedergeben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Steht das einleitende Verb in der Vergangenheit (said, told me, explained), rückt die Zeitform meist eine Stufe zurück: present → past, present perfect und past → past perfect, will → would, can → could.",
+			"Pronomen sowie Orts- und Zeitangaben ändern sich je nach Blickwinkel. Berichtest du über Jade, wird I zu she. An einem anderen Ort kann aus here ein there werden. Berichtest du an einem späteren Tag, wird today zu that day, yesterday zu the day before und tomorrow zu the next day.",
+			"Keine Zeitverschiebung brauchst du, wenn das einleitende Verb im present steht (She says she is tired) oder wenn eine Aussage noch immer gilt: He said that Canberra is the capital of Australia. In gesprochener Sprache bleibt das simple past oft stehen, wenn die Zeitfolge klar ist."
+		],
+		"material": "Jade on the phone: ‘I started my placement yesterday. I have sorted forty samples today. Tomorrow I will go out on the boat. I can’t wait!’ Mia’s report: Jade told me that she had started her placement the day before. She said that she had sorted forty samples that day. She explained that she would go out on the boat the next day and that she couldn’t wait.",
+		"materialLabel": "Telefonat und Bericht",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Peter said, ‘I bought a new car yesterday.’ How do you report it?",
+			"answer": "Peter said that he had bought a new car the day before.",
+			"wrong": [
+				"Peter said that I had bought a new car the day before.",
+				"Peter said that he has bought a new car yesterday."
+			],
+			"explanation": "Das simple past wird zum past perfect, I wird zu he, und yesterday wird zu the day before."
+		},
+		"takeaway": "Indirekte Rede nach said: Zeitform eine Stufe zurück (present → past, past und present perfect → past perfect, will → would), Pronomen sowie Orts- und Zeitangaben anpassen.",
+		"practice": [
+			{
+				"prompt": "‘I will go out on the boat tomorrow.’ → Jade said she ___ go out on the boat the next day.",
+				"answers": [
+					"would"
+				],
+				"feedback": "Will wird in der indirekten Rede zu would."
+			},
+			{
+				"prompt": "‘I started yesterday.’ → She told me she had started the ___ before.",
+				"answers": [
+					"day"
+				],
+				"feedback": "Yesterday wird zu the day before."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Report what Ben said on Monday: ‘I’m tired. I went to bed late yesterday. I will sleep better tonight.’ Start with: Ben said that …",
+				"model": "Ben said that he was tired. He said that he had gone to bed late the day before and that he would sleep better that night.",
+				"criteria": [
+					"Alle Zeitformen sind zurückverschoben.",
+					"I ist zu he geworden.",
+					"Yesterday und tonight sind angepasst."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Ask a classmate about last weekend and about plans for the next one, or invent the answers. Report three answers with three different backshifts.",
+				"model": "Lena said that she had visited her grandparents in Passau. She told me that they had walked along the Danube and that it had been very windy. She added that she was going to visit them again soon and that her grandma would bake a cake.",
+				"criteria": [
+					"Mindestens drei verschiedene Zeitverschiebungen kommen vor.",
+					"Pronomen und Zeitangaben sind angepasst.",
+					"Verschiedene einleitende Verben wie said, told me oder added sind verwendet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was ändert sich in der indirekten Rede?",
+				"pieces": [
+					{
+						"id": "tense",
+						"label": "tense one step back",
+						"note": "I have sorted → she had sorted."
+					},
+					{
+						"id": "pronoun",
+						"label": "pronoun",
+						"note": "I → she: Die Person ändert sich aus Sicht der Berichtenden."
+					},
+					{
+						"id": "time",
+						"label": "time word",
+						"note": "tomorrow → the next day."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "time",
+					"label": "Mia berichtet am nächsten Tag. Aus today wird that day.",
+					"explanation": "That day bezieht sich auf den Tag, an dem Jade gesprochen hat."
+				},
+				{
+					"answer": "pronoun",
+					"label": "Aus I wird she.",
+					"explanation": "Mia berichtet über Jade; deshalb wird aus I she."
+				},
+				{
+					"answer": "tense",
+					"label": "Aus can wird could.",
+					"explanation": "Auch Modalverben rücken eine Stufe zurück: can → could."
+				}
+			]
+		}
+	},
+	{
+		"id": "e9-reported-questions",
+		"stage": "structures",
+		"title": "He asked where I had come from",
+		"skill": "Fragen, Bitten und Aufforderungen in der indirekten Rede mit Fragewort, if/whether oder to-Infinitiv wiedergeben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Indirekte Fragen haben die Wortstellung eines Aussagesatzes: Subjekt vor Verb. Das Fragehilfsverb do entfällt: ‘Where do you live?’ wird zu He asked me where I lived. Ein Verb wie do in ‘What do you do?’ bleibt erhalten: She asked me what I did. Wenn der ganze Satz eine Frage ist, steht am Ende ein Fragezeichen: Did he ask where I lived?",
+			"Bei Entscheidungsfragen ohne Fragewort steht if oder whether: ‘Are you from Perth?’ → She asked if I was from Perth. Die Zeitverschiebung gilt wie bei Aussagen.",
+			"Aufforderungen und Bitten gibst du mit tell oder ask + Person + (not) to + Grundform wieder: ‘Please wait here.’ → The guide asked us to wait there. ‘Don’t swim here.’ → The lifeguard told us not to swim there."
+		],
+		"material": "At the airport in Sydney, an officer asked me where I had come from. He wanted to know whether I was carrying any food. Then he asked how long I was going to stay. Finally, he told me to open my bag and asked me not to touch the scanner.",
+		"materialLabel": "Ankunft am Flughafen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "‘Where do you live?’ she asked. Which sentence reports the question correctly?",
+			"answer": "She asked me where I lived.",
+			"wrong": [
+				"She asked me where did I live.",
+				"She asked me where do I live?"
+			],
+			"explanation": "In der indirekten Frage steht die Wortstellung eines Aussagesatzes, ohne do und ohne Fragezeichen."
+		},
+		"takeaway": "Indirekte Frage: Fragewort oder if/whether + Wortstellung des Aussagesatzes, kein do, kein Fragezeichen · Aufforderung: tell/ask + Person + (not) to + Grundform.",
+		"practice": [
+			{
+				"prompt": "‘Are you carrying any food?’ → He wanted to know ___ I was carrying any food. (Entscheidungsfrage)",
+				"answers": [
+					"if",
+					"whether"
+				],
+				"feedback": "Ohne Fragewort leitet if oder whether die indirekte Frage ein."
+			},
+			{
+				"prompt": "‘Don’t touch the scanner.’ → He told me ___ to touch the scanner.",
+				"answers": [
+					"not"
+				],
+				"feedback": "Verneinte Aufforderung: tell + Person + not to."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Report the questions and requests of a teacher on a school trip: (a) ‘Have you got your tickets?’ (b) ‘Where is your partner?’ (c) ‘Please stay together.’",
+				"model": "(a) The teacher asked if we had got our tickets. (b) She asked me where my partner was. (c) She asked us to stay together.",
+				"criteria": [
+					"Die Entscheidungsfrage beginnt mit if oder whether.",
+					"Die Wortstellung ist die eines Aussagesatzes.",
+					"Die Bitte steht mit ask + Person + to."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Imagine your first day as an exchange student in Australia. Write five sentences about what people asked you and told you to do. Use different question words, if or whether and a negative request.",
+				"model": "My host mother asked me how my flight had been. My host brother wanted to know whether I had ever seen a kangaroo. At school, a teacher asked me which subjects I liked. She told me to wear a hat at break. The coach asked me not to forget my water bottle.",
+				"criteria": [
+					"Verschiedene Fragewörter und if oder whether kommen vor.",
+					"Die Zeitformen sind zurückverschoben.",
+					"Eine verneinte Aufforderung steht mit not to."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Frage, Entscheidungsfrage oder Aufforderung?",
+				"pieces": [
+					{
+						"id": "wh",
+						"label": "question word",
+						"note": "‘Where do you live?’ → where I lived."
+					},
+					{
+						"id": "ifq",
+						"label": "if / whether",
+						"note": "‘Are you from Perth?’ → if I was from Perth."
+					},
+					{
+						"id": "request",
+						"label": "tell/ask + to",
+						"note": "‘Please wait here.’ → asked us to wait there."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ifq",
+					"label": "Der Beamte wollte wissen, ob du Essen dabeihast.",
+					"explanation": "Eine Entscheidungsfrage ohne Fragewort: whether I was carrying any food."
+				},
+				{
+					"answer": "request",
+					"label": "Er forderte dich auf, die Tasche zu öffnen.",
+					"explanation": "Eine Aufforderung: he told me to open my bag."
+				},
+				{
+					"answer": "wh",
+					"label": "Er fragte, woher du gekommen warst.",
+					"explanation": "Mit Fragewort und Aussagewortstellung: where I had come from."
+				}
+			]
+		}
+	}
+]

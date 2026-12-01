@@ -98,6 +98,14 @@ jobs:
         run: |
           node scripts/verify-release.mjs
           node scripts/verify-browser.mjs
+      - name: Check Gymnasium English 9 (1. Fremdsprache) curriculum, offline bundle and headless Chrome
+        if: matrix.app == 'englisch-gymnasium-9'
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+        run: |
+          node scripts/check-curriculum.mjs
+          node scripts/verify-release.mjs
+          node scripts/verify-browser.mjs
       - name: Check Gymnasium English 8 (2. Fremdsprache) in headless Chrome
         if: matrix.app == 'englisch-2fs-gymnasium-8'
         env:
@@ -121,6 +129,16 @@ jobs:
           node scripts/verify-release.mjs
       - name: Check Grade 8 Gymnasium German in headless Chrome
         if: matrix.app == 'deutsch-gymnasium-8'
+        env:
+          CHROME_BIN: /usr/bin/google-chrome
+        run: node scripts/verify-browser.mjs
+      - name: Check Grade 9 Gymnasium German curriculum and offline bundle
+        if: matrix.app == 'deutsch-gymnasium-9'
+        run: |
+          node scripts/check-curriculum.mjs
+          node scripts/verify-release.mjs
+      - name: Check Grade 9 Gymnasium German in headless Chrome
+        if: matrix.app == 'deutsch-gymnasium-9'
         env:
           CHROME_BIN: /usr/bin/google-chrome
         run: node scripts/verify-browser.mjs
@@ -317,6 +335,8 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-11/scripts/validate-migration.mjs
       - name: Move the seven approved Physik 8 Gymnasium histories and refuse automatic merges
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-8/scripts/validate-migration.mjs
+      - name: Move the three approved Physik 9 Gymnasium histories, keep 13 C cards active and refuse automatic merges
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-9/scripts/validate-migration.mjs
       - name: Move the three approved Chemie 8 Gymnasium histories, keep nine C cards active and refuse automatic merges
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-gymnasium-8/scripts/validate-migration.mjs
       - name: Preserve Mathematik 6 histories while adding fresh cards
@@ -399,6 +419,10 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-7/scripts/validate-migration.mjs
       - name: Verify approved deutsch-gymnasium-8 history migration
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-8/scripts/validate-migration.mjs
+      - name: Verify Deutsch 9 Gymnasium cell enrolment
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-9/scripts/validate-cell.mjs
+      - name: Verify approved deutsch-gymnasium-9 history migration
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-9/scripts/validate-migration.mjs
       - name: Validate approved migration for biologie-gymnasium-6
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-6/scripts/validate-migration.mjs
       - name: Validate approved migration for biologie-gymnasium-8
@@ -525,3 +549,5 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-8/scripts/validate-cell.mjs
       - name: Verify Grade 8 Gymnasium English (1. Fremdsprache) cell install and fresh enrolment
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-8/scripts/validate-cell.mjs
+      - name: Move the three approved Englisch 9 Gymnasium (1. Fremdsprache) histories and preserve both cards on conflict
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-9/scripts/validate-migration.mjs

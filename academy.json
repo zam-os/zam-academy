@@ -839,6 +839,31 @@
       "desc": "35 Lektionen für Englisch als erste Fremdsprache: Gespräche und Sprachmittlung, Satzbau und Passiv, London und Kanada, politische Systeme und US-Geschichte, Schreiben, Film und Lernstrategien. Mit interaktiven Karten, Zeitstrahl, Diagramm und Sprachwerkstätten. LehrplanPLUS Bayern."
     },
     {
+      "id": "englisch-gymnasium-9",
+      "app": "englisch-gymnasium-9",
+      "version": "0.0",
+      "title": "Englisch 9 (1. Fremdsprache)",
+      "fach": "englisch",
+      "grade": 9,
+      "school": "gymnasium",
+      "lessons": 44,
+      "cards": 88,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, talk and mediate",
+        "Shape your sentences",
+        "Down Under and Aotearoa",
+        "School, work and you",
+        "Buy, watch, argue",
+        "Stories, stage and screen",
+        "Make language work"
+      ],
+      "desc": "44 Lektionen für Englisch als erste Fremdsprache: Diskussion, Präsentation und Sprachmittlung, Relativ- und Partizipialsätze, Zeiten, -ing-Formen, Emphase und indirekte Rede, Australien, Commonwealth und Neuseeland, Schulsysteme und Bewerbung, Konsum, Werbung und Medien, Kurzgeschichte, Theaterszene, Gedicht und Film. Mit Karten, Zeitstrahlen, Diagramm und Sprachwerkstätten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "englisch-2fs-gymnasium-6",
       "app": "englisch-2fs-gymnasium-6",
       "version": "0.0",
@@ -1360,6 +1385,21 @@
       "lang": ["de"],
       "gebiete": ["Elektrischer Strom", "Optik", "Mechanik", "Profilbereich am NTG"],
       "desc": "Untersuche Schaltbilder, Lichtstrahlen und Kraftpfeile in 17 Lektionen für alle Ausbildungsrichtungen. Im NTG-Profil kommen zwei Lektionen zu Solarzellen und Elektrizitätsquellen sowie ein wählbarer Forschungsauftrag hinzu. Mit veränderbaren Modellen, Aufgaben auf zwei Stufen und Versuchsnotizbuch. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "physik-gymnasium-9",
+      "app": "physik-gymnasium-9",
+      "version": "0.0",
+      "title": "Physik 9",
+      "fach": "physik",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das NTG",
+      "lessons": 31,
+      "cards": 93,
+      "lang": ["de"],
+      "gebiete": ["Energie als Erhaltungsgröße", "Atome", "Wärmelehre und Klima", "Profilbereich am NTG"],
+      "desc": "Mechanische und elektrische Energie, Photonen, Spektren und Energiestufen, Teilchenmodell, Wärmetransport, Treibhauseffekt und Klimaschutz in 27 Lektionen für alle Ausbildungsrichtungen. Im NTG-Profil kommen drei Lektionen zu Ozeanen, Rückkopplungen und der Klimadebatte sowie ein wählbares Dämmprojekt hinzu. Mit veränderbaren Modellen, Aufgaben auf zwei Stufen und Versuchsnotizbuch. LehrplanPLUS Bayern."
     },
     {
       "id": "chemie-gymnasium-8",
@@ -2792,6 +2832,29 @@
         "Profilbereich am MuG"
       ],
       "desc": "42 interaktive Lektionen mit Hörbeispielen und zwei Aufgabenstufen: Kurzprosa, Drama und Lyrik deuten, journalistische Beiträge prüfen, mit Material argumentieren und Satzstrukturen untersuchen. Vier der 42 Lektionen bilden den Profilbereich für das Musische Gymnasium."
+    },
+    {
+      "id": "deutsch-gymnasium-9",
+      "app": "deutsch-gymnasium-9",
+      "version": "0.0",
+      "title": "Deutsch 9",
+      "fach": "deutsch",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das MuG",
+      "lessons": 49,
+      "cards": 99,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprache und Rechtschreibung",
+        "Profilbereich am MuG"
+      ],
+      "desc": "49 interaktive Lektionen mit zwei Aufgabenstufen: Erzähler, erlebte Rede, Dramenkonflikt und Lyrik deuten, Kommentare und Webseiten prüfen, antithetisch und materialgestützt erörtern, Manipulation, Redewiedergabe und Kommas bei Zusätzen untersuchen. Vier der 49 Lektionen bilden den Profilbereich für das Musische Gymnasium."
     },
     {
       "id": "wirtschaft-mittelschule-7",
