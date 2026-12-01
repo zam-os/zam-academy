@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "checked": "2026-11-30",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/mathematik",
+  "curriculum_sha256": "da429fd6e92f4c5eb263a01183002bf609bd09f7156a138d772c0cadaef8f3e5",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "mathematik",
+  "scope": "full",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "section": "1",
+      "competence": "erläutern die Definition der Quadratwurzel anhand von Beispielen und bestimmen bei angemessen gewählten Zahlen den Wert einer Quadratwurzel (bzw. einen groben Näherungswert dafür) auch im Kopf. Sie vereinfachen einfache vollständig radizierbare Terme, falls nötig unter Verwendung von Beträgen.",
+      "status": "implemented",
+      "lessons": [
+        "qw-1-definition",
+        "qw-2-betrag"
+      ],
+      "evidence": "qw-1-definition (sqrt-square, qw-wurzel-wert, qw-naeherung) definiert die Quadratwurzel und grenzt Werte im Kopf zwischen Quadratzahlen ein; qw-2-betrag (abs-root, qw-betrag-wert, qw-betrag-term) vereinfacht vollständig radizierbare Terme mit Beträgen."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "competence": "verstehen das Grundprinzip eines indirekten Beweises, vollziehen damit den Beweis für die Irrationalität von √2 nach und erläutern diesen; dabei erfassen sie auch, dass das Beweisen eine zentrale Bedeutung für die Mathematik und deren stringenten Aufbau hat. Sie begründen die Notwendigkeit, die Menge der rationalen Zahlen zu erweitern, nennen Quadratwurzeln und andere irrationale Zahlen (u. a. π) als Beispiele reeller nicht rationaler Zahlen und sind sich der kulturhistorischen Bedeutung dieser Zahlbereichserweiterung bewusst.",
+      "status": "implemented",
+      "lessons": [
+        "qw-3-irrational"
+      ],
+      "evidence": "qw-3-irrational (proof-squares, qw-zahlbereich, qw-beweis-schritt) führt den indirekten Beweis für die Irrationalität von √2 Schritt für Schritt, ordnet √2, √3 und π als reelle, nicht rationale Zahlen ein und nennt die kulturhistorische Bedeutung der Zahlbereichserweiterung."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "competence": "erläutern das Heron-Verfahren und bestimmen mithilfe dieses Algorithmus Näherungswerte für Quadratwurzeln, indem sie ihn in ein Tabellenkalkulationsprogramm oder eine andere geeignete Software implementieren. Sie sind sich des iterativen Charakters dieses Verfahrens bewusst.",
+      "status": "supported",
+      "lessons": [
+        "qw-4-heron"
+      ],
+      "evidence": "qw-4-heron (heron-iteration, qw-heron-schritt, qw-heron-tabelle) erklärt den iterativen Algorithmus und übt die Tabellenformel mit relativem und absolutem Zellbezug; das eigene Implementieren in einer Tabellenkalkulation bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "competence": "fassen in dem Bewusstsein, dass die bekannten Rechengesetze auch in der erweiterten Zahlenmenge gelten, in fortlaufender, klar strukturierter Rechnung bei Termen angemessener Komplexität Produkte, Quotienten, Summen und Differenzen von Quadratwurzeln zusammen und vereinfachen dabei auch Potenzen von Wurzeltermen. Ihre Rechenschritte erläutern sie unter gezielter Verwendung von Fachbegriffen; diese setzen sie auch im Rahmen einer fundierten Analyse von Rechenwegen gezielt ein.",
+      "status": "implemented",
+      "lessons": [
+        "qw-5-produkt-quotient",
+        "qw-7-summe-potenz"
+      ],
+      "evidence": "qw-5-produkt-quotient (root-product, qw-produkt, qw-quotient) fasst Produkte und Quotienten zusammen, qw-7-summe-potenz (root-sum, qw-zusammenfassen, qw-binom-wurzel) Summen, Differenzen und Potenzen von Wurzeltermen; eine Fehleranalyse zur binomischen Formel übt das Analysieren von Rechenwegen."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "competence": "formen Wurzelterme ohne Variablen so um, dass Nenner rational sind, und radizieren teilweise, wodurch sie auch entsprechende Ausgaben eines Taschenrechners nachvollziehen und erläutern. Wurzelterme mit Variablen vereinfachen sie durch teilweises Radizieren und stellen das Ergebnis, falls nötig, mithilfe von Beträgen dar.",
+      "status": "implemented",
+      "lessons": [
+        "qw-6-teilweise-radizieren",
+        "qw-8-nenner-rational"
+      ],
+      "evidence": "qw-6-teilweise-radizieren (partial-root, qw-radizieren-zahl, qw-radizieren-variable) radiziert Zahlen und Terme mit Variablen teilweise, auch mit Beträgen, und erklärt Taschenrechnerausgaben; qw-8-nenner-rational (rationalize, qw-nenner-einfach, qw-nenner-binom) macht Nenner rational."
+    },
+    {
+      "lb": 2,
+      "section": "2.1",
+      "competence": "beschreiben für quadratische Funktionen mit Termen der Form a ⋅ (x + d)² + e, wie sich Änderungen der Werte der Parameter a, d und e auf die zugehörige Parabel auswirken; sie bestimmen für Beispiele derart angegebener Funktionen jeweils die Anzahl der Nullstellen und die Lösungen der zugehörigen Gleichung. Zur Untersuchung und Veranschaulichung dieser Zusammenhänge nutzen sie auch eine dynamische Mathematiksoftware.",
+      "status": "supported",
+      "lessons": [
+        "qf-1-parameter",
+        "qf-2-nullstellen-anzahl"
+      ],
+      "evidence": "qf-1-parameter (parabola-ade, qf-scheitel-ablesen, qf-parameter-deuten) zeigt die Wirkung von a, d und e mit Schiebereglern wie in einer dynamischen Mathematiksoftware; qf-2-nullstellen-anzahl (parabola-zeros, qf-nullstellen-anzahl, qf-gleichung-scheitelform) bestimmt Anzahl der Nullstellen und Lösungen. Die Arbeit mit einer externen dynamischen Mathematiksoftware bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 2,
+      "section": "2.1",
+      "competence": "ermitteln durch flexible Nutzung der binomischen Formeln die Koordinaten des Scheitels einer Parabel aus dem zugehörigen Funktionsterm, auch wenn dieser in der Form ax² + bx + c vorliegt, und zeichnen den zugehörigen Graphen.",
+      "status": "supported",
+      "lessons": [
+        "qf-3-scheitel-ergaenzung"
+      ],
+      "evidence": "qf-3-scheitel-ergaenzung (completing-square, qf-ergaenzung, qf-scheitelform-umformen) bestimmt den Scheitel aus ax² + bx + c mit der quadratischen Ergänzung und zeigt den Graphen; das Zeichnen von Hand bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 2,
+      "section": "2.1",
+      "competence": "geben mithilfe des zugehörigen Graphen wesentliche Eigenschaften einer quadratischen Funktion an (Wertemenge, Nullstellen, Intervalle mit positiven bzw. negativen Funktionswerten, Monotonieverhalten, größter Funktionswert, kleinster Funktionswert, Koordinaten des Schnittpunkts des Graphen mit der y-Achse).",
+      "status": "implemented",
+      "lessons": [
+        "qf-4-eigenschaften"
+      ],
+      "evidence": "qf-4-eigenschaften (parabola-properties, qf-eigenschaften, qf-monotonie) liest Wertemenge, Nullstellen, Vorzeichenbereiche, Monotonie, Extremwert und y-Achsenabschnitt am Graphen ab."
+    },
+    {
+      "lb": 2,
+      "section": "2.1",
+      "competence": "erkennen bei der rechnerischen Lösung von quadratischen Gleichungen, wann der Einsatz der Lösungsformel erforderlich ist und wann eine andere Methode (z. B. Ausklammern der Variablen) vorteilhaft ist. Sie lösen damit quadratische Gleichungen reflektiert und schätzen die Richtigkeit ihrer Lösungen durch eine geeignete Skizze ab. Anhand konkreter Beispiele formulieren und veranschaulichen sie auch Aussagen zur Lösbarkeit und zur Lösungsvielfalt quadratischer Gleichungen.",
+      "status": "implemented",
+      "lessons": [
+        "qf-5-loesungsformel",
+        "qf-6-loesungswege"
+      ],
+      "evidence": "qf-5-loesungsformel (discriminant, qf-loesungsformel, qf-diskriminante) löst mit der Lösungsformel und beurteilt die Lösungsvielfalt über die Diskriminante; qf-6-loesungswege (solution-methods, qf-ausklammern, qf-loesbarkeit) wählt Ausklammern oder Wurzelziehen, kontrolliert mit einer Skizze und untersucht die Lösbarkeit mit Parametern."
+    },
+    {
+      "lb": 2,
+      "section": "2.1",
+      "competence": "sind sich bewusst, dass jede der drei Darstellungsformen des Terms einer quadratischen Funktion, die allgemeine Form ax² + bx + c, die Scheitelpunktform a ⋅ (x − xS)² + yS und die Nullstellenform a ⋅ (x − x1) ⋅ (x − x2), Vorteile besitzt, und nutzen diese Formen situationsgerecht, u. a. auch beim Argumentieren.",
+      "status": "implemented",
+      "lessons": [
+        "qf-7-darstellungsformen"
+      ],
+      "evidence": "qf-7-darstellungsformen (three-forms, qf-form-waehlen, qf-umrechnen) wechselt zwischen allgemeiner Form, Scheitelpunktform und Nullstellenform und argumentiert mit der Symmetrie."
+    },
+    {
+      "lb": 2,
+      "section": "2.2",
+      "competence": "stellen lineare Gleichungssysteme mit drei Unbekannten auf, lösen diese systematisch und erläutern den algorithmischen Charakter des angewandten Verfahrens; so berechnen sie insbesondere die Koeffizienten des Terms einer quadratischen Funktion, z. B. aus den Koordinaten dreier Parabelpunkte.",
+      "status": "implemented",
+      "lessons": [
+        "qa-1-lgs-drei",
+        "qa-2-parabel-drei-punkte"
+      ],
+      "evidence": "qa-1-lgs-drei (gauss-steps, qa-lgs-loesen, qa-lgs-aufstellen) stellt Systeme mit drei Unbekannten auf und löst sie schrittweise bis zur Stufenform; qa-2-parabel-drei-punkte (parabola-three-points, qa-parabel-punkte, qa-parabel-sachkontext) berechnet die Koeffizienten aus drei Parabelpunkten."
+    },
+    {
+      "lb": 2,
+      "section": "2.2",
+      "competence": "lösen Bruchgleichungen, die sich unmittelbar auf quadratische Gleichungen zurückführen lassen, und berechnen damit auch die Koordinaten der Schnittpunkte von Geraden mit Hyperbeln.",
+      "status": "implemented",
+      "lessons": [
+        "qa-3-bruchgleichungen"
+      ],
+      "evidence": "qa-3-bruchgleichungen (line-hyperbola, qa-bruchgleichung, qa-gerade-hyperbel) führt Bruchgleichungen auf quadratische Gleichungen zurück, prüft die Definitionsmenge und berechnet Schnittpunkte von Geraden mit Hyperbeln."
+    },
+    {
+      "lb": 2,
+      "section": "2.2",
+      "competence": "beschreiben und lösen innermathematische sowie realitätsnahe Problemstellungen mithilfe quadratischer Funktionen (u. a. Modellierung von Extremwertproblemen); sie erläutern und reflektieren ihre dabei verwendeten Strategien, validieren ihre Ergebnisse im Sachzusammenhang und dokumentieren ihre Lösungswege nachvollziehbar sowie formal korrekt. Es wird ihnen bewusst, dass Optimierungsprobleme in unterschiedlichsten Bereichen auftreten (z. B. Wirtschaftsmathematik, Statistik, Klimaforschung, Versicherungswesen), was ihnen verdeutlicht, dass mathematische Kenntnisse für viele Berufsfelder eine wesentliche Grundlage darstellen.",
+      "status": "supported",
+      "lessons": [
+        "qa-4-extremwert",
+        "qa-5-modellieren"
+      ],
+      "evidence": "qa-4-extremwert (fence-optimum, qa-extremwert-zaun, qa-extremwert-produkt) modelliert Extremwertprobleme mit Zielfunktion und Scheitel, qa-5-modellieren (throw-model, qa-wurf, qa-modell-aufstellen) Wurfbahnen und Bögen mit Validierung im Sachzusammenhang; das schriftliche Dokumentieren und Reflektieren eigener Lösungswege und der Bezug zu Berufsfeldern bleiben Teil des Unterrichts."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "competence": "stellen zwei miteinander verknüpfte Ereignisse mithilfe von Schnitt- oder Vereinigungsmengen dar und nutzen Mengendiagramme sowie Vierfeldertafeln zur Veranschaulichung. Dabei übersetzen sie auch verbale Beschreibungen von Ereignissen in formale und umgekehrt.",
+      "status": "implemented",
+      "lessons": [
+        "wv-1-verknuepfen",
+        "wv-2-vierfeldertafel"
+      ],
+      "evidence": "wv-1-verknuepfen (venn-regions, wv-mengen, wv-uebersetzen) stellt Schnitt, Vereinigung und Gegenereignis im Mengendiagramm dar und übersetzt zwischen verbaler und formaler Beschreibung; wv-2-vierfeldertafel (four-field) veranschaulicht zwei verknüpfte Ereignisse in der Vierfeldertafel."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "competence": "interpretieren, ausgehend von Vierfeldertafeln mit absoluten Häufigkeiten, die zugehörigen relativen Häufigkeiten als Wahrscheinlichkeiten von Ereignissen eines entsprechenden Zufallsexperiments, begründen auf dieser Grundlage den Zusammenhang P(A∪B) = P(A) + P(B) – P(A∩B) und bestimmen Wahrscheinlichkeiten im Kontext zweier miteinander verknüpfter Ereignisse.",
+      "status": "implemented",
+      "lessons": [
+        "wv-2-vierfeldertafel",
+        "wv-3-additionssatz"
+      ],
+      "evidence": "wv-2-vierfeldertafel (four-field, wv-tafel-ergaenzen, wv-tafel-wahrscheinlichkeit) deutet relative Häufigkeiten aus Vierfeldertafeln als Wahrscheinlichkeiten; wv-3-additionssatz (addition-rule, wv-additionssatz, wv-anwenden) begründet den Additionssatz und bestimmt Wahrscheinlichkeiten verknüpfter Ereignisse."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "competence": "erläutern den Begriff der Ähnlichkeit anschaulich und überprüfen, ob zwei Figuren, insbesondere Dreiecke, zueinander ähnlich sind.",
+      "status": "implemented",
+      "lessons": [
+        "ae-1-aehnlichkeit",
+        "ae-2-dreiecke"
+      ],
+      "evidence": "ae-1-aehnlichkeit (similar-rectangles, ae-streckfaktor, ae-aehnlich-pruefen) erklärt Ähnlichkeit über den Ähnlichkeitsfaktor; ae-2-dreiecke (similar-triangles, ae-dreieck-winkel, ae-dreieck-seiten) prüft Dreiecke über Winkel und Seitenverhältnisse."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "competence": "wenden die Strahlensätze bei innermathematischen Problemstellungen sowie in Sachsituationen flexibel an und lösen sich dabei ergebende Bruchgleichungen auch auf der Grundlage ihrer in der Jahrgangsstufe 8 erworbenen Kenntnisse. Dabei erfassen sie die enge Verknüpfung von Geometrie und Algebra.",
+      "status": "implemented",
+      "lessons": [
+        "ae-3-strahlensatz",
+        "ae-4-anwenden"
+      ],
+      "evidence": "ae-3-strahlensatz (ray-theorem, ae-strahlensatz-v, ae-strahlensatz-x) wendet die Strahlensätze in V- und X-Figur an; ae-4-anwenden (tree-height, ae-sachaufgabe-hoehe, ae-bruchgleichung) löst Sachsituationen und die dabei entstehenden Bruchgleichungen."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "competence": "machen an Beispielen die Gesetzmäßigkeiten plausibel, die die Veränderung des Flächeninhalts einer Figur bzw. die Veränderung des Volumens eines Körpers beschreiben, wenn die Figur bzw. der Körper maßstäblich vergrößert oder verkleinert wird. Sie wenden diese Gesetzmäßigkeiten auch in Sachsituationen an.",
+      "status": "implemented",
+      "lessons": [
+        "ae-5-flaeche-volumen"
+      ],
+      "evidence": "ae-5-flaeche-volumen (scale-cube, ae-faktor, ae-sachsituation) macht k² für Flächen und k³ für Volumen plausibel und wendet beides in Sachsituationen an."
+    },
+    {
+      "lb": 5,
+      "section": "5",
+      "competence": "beschreiben für Funktionen mit Termen der Form a ⋅ xⁿ in Abhängigkeit von a und n den Verlauf des zugehörigen Graphen sowie seine Symmetrie; zur Untersuchung und Veranschaulichung nutzen sie auch eine dynamische Mathematiksoftware.",
+      "status": "supported",
+      "lessons": [
+        "pf-1-graphen"
+      ],
+      "evidence": "pf-1-graphen (power-graphs, pf-symmetrie, pf-verlauf) beschreibt Verlauf und Symmetrie von a · xⁿ mit Schiebereglern; die Arbeit mit einer externen dynamischen Mathematiksoftware bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 5,
+      "section": "5",
+      "competence": "verstehen die Definition der allgemeinen Wurzel und sind in der Lage, damit Gleichungen zu lösen, die sich auf die Form xⁿ = c zurückführen lassen. Die Anzahl der Lösungen machen sie durch eine geeignete Skizze plausibel.",
+      "status": "implemented",
+      "lessons": [
+        "pf-2-wurzel-gleichung"
+      ],
+      "evidence": "pf-2-wurzel-gleichung (power-equation, pf-wurzel-wert, pf-gleichung) definiert die allgemeine Wurzel, löst Gleichungen der Form xⁿ = c und begründet die Anzahl der Lösungen am Graphen."
+    },
+    {
+      "lb": 5,
+      "section": "5",
+      "competence": "erläutern, dass Potenzen mit rationalen Exponenten eine alternative Schreibweise für Wurzeln sind, und wandeln davon ausgehend Potenz- und Wurzelschreibweise ineinander um.",
+      "status": "implemented",
+      "lessons": [
+        "pf-3-rationale-exponenten"
+      ],
+      "evidence": "pf-3-rationale-exponenten (rational-exponent, pf-umwandeln, pf-wert) wandelt Potenz- und Wurzelschreibweise ineinander um."
+    },
+    {
+      "lb": 5,
+      "section": "5",
+      "competence": "fassen auf der Grundlage eines vertieften Verständnisses von Termstrukturen unter Anwendung der Rechengesetze für Potenzen mit rationalen Exponenten in fortlaufender, klar strukturierter Rechnung Produkte und Quotienten zusammen, die Potenzen und Wurzeln enthalten.",
+      "status": "implemented",
+      "lessons": [
+        "pf-4-rechengesetze"
+      ],
+      "evidence": "pf-4-rechengesetze (power-laws, pf-gesetze, pf-vereinfachen) fasst Produkte und Quotienten mit Potenzen und Wurzeln mit den Potenzgesetzen in fortlaufender Rechnung zusammen."
+    },
+    {
+      "lb": 6,
+      "section": "6",
+      "competence": "beweisen den Satz des Pythagoras auf der Grundlage eines gefestigten Verständnisses der Struktur mathematischer Sätze und unterscheiden diesen von seiner Umkehrung.",
+      "status": "implemented",
+      "lessons": [
+        "py-1-beweis",
+        "py-2-umkehrung"
+      ],
+      "evidence": "py-1-beweis (pythagoras-proof, py-satz-aufstellen, py-beweis-schritte) beweist den Satz mit dem Ergänzungsbeweis und trennt Voraussetzung und Behauptung; py-2-umkehrung (converse-check, py-umkehrung-pruefen, py-satz-umkehrung) unterscheidet Satz und Umkehrung."
+    },
+    {
+      "lb": 6,
+      "section": "6",
+      "competence": "führen an rechtwinkligen Dreiecken unter flexibler Anwendung des Satzes des Pythagoras Berechnungen durch.",
+      "status": "implemented",
+      "lessons": [
+        "py-3-berechnen"
+      ],
+      "evidence": "py-3-berechnen (pythagoras-triangle, py-seite-berechnen, py-figur) berechnet Hypotenusen, Katheten, Diagonalen und Höhen."
+    },
+    {
+      "lb": 6,
+      "section": "6",
+      "competence": "lösen im Bewusstsein seiner Bedeutung in kulturgeschichtlicher wie auch anwendungspraktischer Hinsicht vielfältige Aufgaben mithilfe des Satzes des Pythagoras und seiner Umkehrung. Ihre Lösungswege erläutern sie anhand aussagekräftiger Skizzen.",
+      "status": "supported",
+      "lessons": [
+        "py-2-umkehrung",
+        "py-4-anwenden"
+      ],
+      "evidence": "py-4-anwenden (distance-points, py-anwendung, py-abstand) und py-2-umkehrung lösen Anwendungsaufgaben in Ebene und Raum mit Satz und Umkehrung; das Erläutern eigener Lösungswege an selbst gezeichneten Skizzen bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 7,
+      "section": "7.1",
+      "competence": "erfassen, dass bei einem rechtwinkligen Dreieck jedes Verhältnis zweier Seitenlängen bereits die Größen aller Innenwinkel festlegt; sie begründen, dass die Vorgabe der Innenwinkel alle Seitenverhältnisse festlegt.",
+      "status": "implemented",
+      "lessons": [
+        "tr-1-seitenverhaeltnisse"
+      ],
+      "evidence": "tr-1-seitenverhaeltnisse (ratio-angle, tr-verhaeltnis, tr-aehnlich-rechtwinklig) begründet über Ähnlichkeit, dass Seitenverhältnisse und Winkel einander festlegen."
+    },
+    {
+      "lb": 7,
+      "section": "7.1",
+      "competence": "identifizieren die Seitenverhältnisse im rechtwinkligen Dreieck als Sinus, Kosinus bzw. Tangens der Größe des jeweils zugehörigen spitzen Innenwinkels und führen durch flexible Verwendung dieser Beziehungen Berechnungen an rechtwinkligen Dreiecken durch.",
+      "status": "implemented",
+      "lessons": [
+        "tr-2-sin-cos-tan"
+      ],
+      "evidence": "tr-2-sin-cos-tan (sin-cos-tan, tr-seite, tr-winkel) definiert Sinus, Kosinus und Tangens und berechnet Seiten und Winkel."
+    },
+    {
+      "lb": 7,
+      "section": "7.1",
+      "competence": "begründen die Zusammenhänge (sin α)² + (cos α)² = 1, tan α = sin α/cos α, cos α = sin (90° − α) und sin α = cos (90° − α).",
+      "status": "implemented",
+      "lessons": [
+        "tr-3-zusammenhaenge"
+      ],
+      "evidence": "tr-3-zusammenhaenge (trig-identities, tr-pythagoras-trig, tr-komplement) begründet (sin α)² + (cos α)² = 1, tan α = sin α : cos α und die Beziehungen zum Ergänzungswinkel."
+    },
+    {
+      "lb": 7,
+      "section": "7.1",
+      "competence": "lösen – ggf. unter Verwendung von Problemlösestrategien (z. B. Einzeichnen von Hilfslinien) – nun auch rechnerisch Anwendungsaufgaben (z. B. aus der Physik oder aus dem Vermessungswesen), die bisher nur konstruktiv lösbar waren, und sind sich ihres entsprechenden Kompetenzzuwachses bewusst. Ihre Lösungswege dokumentieren und präsentieren sie in jeweils angemessener Form, fachsprachlich korrekt sowie unter Verwendung aussagekräftiger Skizzen.",
+      "status": "supported",
+      "lessons": [
+        "tr-4-anwendungen"
+      ],
+      "evidence": "tr-4-anwendungen (elevation-angle, tr-hoehe, tr-dach) löst Anwendungsaufgaben aus Vermessung und Bauwesen mit Hilfslinien; das Präsentieren eigener Lösungswege bleibt Teil des Unterrichts."
+    },
+    {
+      "lb": 7,
+      "section": "7.2",
+      "competence": "veranschaulichen Sinus- und Kosinuswerte von Winkelgrößen zwischen 0° und 360° am Einheitskreis und ermitteln insbesondere das zugehörige Vorzeichen sicher. Sie bestimmen die Größen von Winkeln, die einen vorgegebenen Sinus- oder Kosinuswert besitzen; dabei interpretieren sie von Taschenrechnern ausgegebene negative Winkelgrößen korrekt.",
+      "status": "implemented",
+      "lessons": [
+        "sk-1-einheitskreis"
+      ],
+      "evidence": "sk-1-einheitskreis (unit-circle, sk-vorzeichen, sk-winkel-bestimmen) veranschaulicht Sinus und Kosinus von 0° bis 360° mit Vorzeichen und deutet negative Taschenrechnerwinkel."
+    },
+    {
+      "lb": 7,
+      "section": "7.2",
+      "competence": "vollziehen den Beweis des Sinussatzes nach und interpretieren den Satz des Pythagoras als Spezialfall des Kosinussatzes. Sie lösen mithilfe von Sinus- und Kosinussatz nun auch rechnerisch Anwendungsaufgaben, die bisher nur konstruktiv lösbar waren, und sind sich ihres entsprechenden Kompetenzzuwachses bewusst.",
+      "status": "implemented",
+      "lessons": [
+        "sk-2-sinussatz",
+        "sk-3-kosinussatz"
+      ],
+      "evidence": "sk-2-sinussatz (sine-law, sk-sinussatz-seite, sk-sinussatz-beweis) vollzieht den Beweis des Sinussatzes nach und wendet ihn an; sk-3-kosinussatz (cosine-law, sk-kosinussatz-seite, sk-kosinussatz-winkel) zeigt den Satz des Pythagoras als Spezialfall des Kosinussatzes und löst Anwendungsaufgaben."
+    }
+  ]
+}
