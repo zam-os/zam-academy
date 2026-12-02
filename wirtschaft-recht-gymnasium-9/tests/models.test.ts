@@ -57,6 +57,15 @@ describe("interactive models", () => {
     }
   });
 
+  it("explains changes to the balance sheet total separately from equality of its sides", () => {
+    const notes = [0, 1, 2, 3, 4].map((vorgang) => LABS.bilanz.view({ vorgang, betrag: 100 }).note);
+    expect(notes.every((note) => note.includes("Aktiva und Passiva haben dieselbe Summe."))).toBe(true);
+    expect(notes[1]).toContain("Die Bilanzsumme bleibt unverändert.");
+    expect(notes[2]).toContain("Die Bilanzsumme bleibt unverändert.");
+    expect(notes[3]).toContain(`steigt die Bilanzsumme um 100 € auf ${fmt(1100)} €`);
+    expect(notes[4]).toContain(`sinkt die Bilanzsumme um 100 € auf ${fmt(900)} €`);
+  });
+
   it("exports the plotted data without changing annual results", () => {
     const view = LABS.diagramm.view({ ansicht: 1, jahr: 1 });
     const data = decodeURIComponent(

@@ -311,9 +311,16 @@ export const BILANZ: LabDef = {
   },
   view: ({ vorgang, betrag }) => {
     const { title, delta } = movements[vorgang];
+    const changes = delta.map((direction) => betrag * direction);
     const [werkzeug, bank, darlehen, verbindlichkeit] = [600, 400, 200, 200].map(
-      (n, i) => n + betrag * delta[i],
+      (n, i) => n + changes[i],
     );
+    const total = werkzeug + bank;
+    const totalChange = changes[0] + changes[1];
+    const changeExplanation =
+      totalChange === 0
+        ? "Die Bilanzsumme bleibt unverändert."
+        : `Gegenüber der Ausgangsbilanz ${totalChange > 0 ? "steigt" : "sinkt"} die Bilanzsumme um ${amount(Math.abs(totalChange))} auf ${amount(total)}.`;
     const cells = (entries: Array<[string, number, number]>) =>
       entries
         .map(
@@ -323,18 +330,21 @@ export const BILANZ: LabDef = {
         .join("");
     return {
       figure: `<div class="balance-model"><div><h3>Aktiva</h3><ul>${cells([
-        ["Werkzeuge", werkzeug, betrag * delta[0]],
-        ["Bank", bank, betrag * delta[1]],
-      ])}</ul><strong>${amount(werkzeug + bank)}</strong></div><div><h3>Passiva</h3><ul>${cells([
+        ["Werkzeuge", werkzeug, changes[0]],
+        ["Bank", bank, changes[1]],
+      ])}</ul><strong>${amount(total)}</strong></div><div><h3>Passiva</h3><ul>${cells([
         ["Eigenkapital", 600, 0],
-        ["Darlehen", darlehen, betrag * delta[2]],
-        ["Verbindlichkeiten", verbindlichkeit, betrag * delta[3]],
+        ["Darlehen", darlehen, changes[2]],
+        ["Verbindlichkeiten", verbindlichkeit, changes[3]],
       ])}</ul><strong>${amount(600 + darlehen + verbindlichkeit)}</strong></div></div>`,
       readouts: [
         ["Bilanzveränderung", title],
-        ["Bilanzsumme", amount(werkzeug + bank)],
+        ["Bilanzsumme", amount(total)],
       ],
-      note: "Die Klammern zeigen die Änderung gegenüber der Ausgangsbilanz. Die Summen beider Seiten bleiben gleich hoch.",
+      note:
+        vorgang === 0
+          ? "Aktiva und Passiva haben dieselbe Summe. Wähle einen Geschäftsvorfall, um die Änderungen zu sehen."
+          : `Aktiva und Passiva haben dieselbe Summe. ${changeExplanation} Die Klammern zeigen die Änderungen der einzelnen Posten.`,
     };
   },
 };
