@@ -22,7 +22,7 @@ One legacy cell exists in zam-os/zam: `de-by:gymnasium-9-franzoesisch-subjonctif
 | --- | --- | --- |
 | J01 | Subjonctif trigger expressions | keep-active — subjonctif is a grade 10 target, no grade 9 successor claimed |
 | J02 | Subjonctif systematics | keep-active — grade 10 content, no successor claimed |
-| J03 | Si clause type II | keep-active for now — overlaps f9-si-types, but A/B/C and any successor need Thomas's approval |
-| J04 | Conditionnel and si types I–III | keep-active for now — overlaps the grade 9 core, but A/B/C and any successor need Thomas's approval |
+| J03 | Si clause type II | **A — replace** by `f9-si-types-check` (approved by Thomas on 2026-12-02) |
+| J04 | Conditionnel and si types I–III | keep-active — multi-part card spanning grade 9/10 content, no single successor (approved 2026-12-02) |
 
-`franzoesisch-2fs-gymnasium-9/replaces-de-by.json` records this as `proposal-only` with `approved: null`. The cell declares no `replaces` and no `retired_items`, so all four old cards stay active and no review history moves. Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried to avoid double-mapping; whether any of their topics belong to this mapping is a question for Thomas in the PR.
+`franzoesisch-2fs-gymnasium-9/replaces-de-by.json` records this mapping as approved on 2026-12-02 (Thomas, in the Muse session on PR #251: "Die Kartenübernahme ist genehmigt."). The cell declares `replaces` only for J03 (successor `f9-si-types-check`) and no `retired_items`; J01, J02 and J04 stay active and no other review history moves. `scripts/validate-migration.mjs` proves the transfer. Neighbouring French cells for grades 7, 8, 10 and 11 were inventoried only and are not part of this mapping.

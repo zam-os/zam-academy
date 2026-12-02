@@ -284,6 +284,8 @@ jobs:
           npm i --no-audit --no-fund "zam-core@$ZAM_CORE_VERSION"
       - name: Install every cell into a throw-away library
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node scripts/validate-cells.mjs
+      - name: Move the approved Französisch 2FS Gymnasium 9 history and refuse automatic merges
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-2fs-gymnasium-9/scripts/validate-migration.mjs
       - name: Preserve Chemie histories and refuse automatic merges
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-realschule-9/scripts/validate-migration.mjs
       - name: Preserve Geschichte histories and refuse automatic merges

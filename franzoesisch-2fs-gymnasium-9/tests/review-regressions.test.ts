@@ -118,16 +118,22 @@ describe("map meaning survives schematic simplification", () => {
 });
 
 describe("neighbouring-grade ownership is explicit and transfers no mastery", () => {
-	it("keeps the grade 9 legacy inventory proposal-only and unapproved", () => {
+	it("keeps the approved grade 9 mapping to the one decided transfer", () => {
 		expect(mapping.schema).toBe(1);
 		expect(mapping.source_commit).toMatch(/^[0-9a-f]{40}$/);
 		expect(mapping.source).toContain("src/kernel/library/bundled-cells.ts");
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-12-02");
 		expect(mapping.rows).toHaveLength(4);
 		for (const row of mapping.rows) {
-			expect(row.action).toBe("keep-active");
-			expect(row.academy_slug).toBeNull();
+			if (row.de_by_id === "01K8G9M0000000000000000J03") {
+				expect(row.category).toBe("A");
+				expect(row.action).toBe("replace");
+				expect(row.academy_slug).toBe("f9-si-types-check");
+			} else {
+				expect(row.action).toBe("keep-active");
+				expect(row.academy_slug).toBeNull();
+			}
 		}
 	});
 });

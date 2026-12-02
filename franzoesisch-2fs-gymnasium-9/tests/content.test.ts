@@ -302,7 +302,9 @@ describe("review fixes: cards, texts and workshops", () => {
 		);
 		for (const id of oldIds)
 			expect(mapping.rows.filter((r) => r.de_by_id === id)).toHaveLength(1);
-		expect(mapping.approved).toBeNull();
+		// Approved by Thomas on 2026-12-02: 1 A transfer, 3 C keep-active.
+		expect(mapping.approved).toBe("2026-12-02");
+		expect(mapping.status).toBe("approved");
 	});
 });
 
@@ -374,13 +376,22 @@ describe("answer handling, progress and routes", () => {
 	});
 });
 describe("ZAM content and identifier contracts", () => {
-	it("pins identifiers and has no history transfer", () => {
+	it("pins identifiers and the one approved history transfer", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
-		expect(mapping.approved).toBeNull();
+		expect(mapping.approved).toBe("2026-12-02");
 		expect(mapping.rows).toHaveLength(4);
-		expect(mapping.status).toBe("proposal-only");
-		for (const row of mapping.rows) expect(row.action).toBe("keep-active");
-		expect(JSON.stringify(cell)).not.toMatch(/"replaces"|"retired_items"/);
+		expect(mapping.status).toBe("approved");
+		const transfers = mapping.rows.filter((r) => r.action === "replace");
+		expect(transfers).toHaveLength(1);
+		expect(transfers[0].de_by_id).toBe("01K8G9M0000000000000000J03");
+		expect(transfers[0].academy_slug).toBe("f9-si-types-check");
+		for (const row of mapping.rows.filter((r) => r.action !== "replace"))
+			expect(row.action).toBe("keep-active");
+		expect(JSON.stringify(cell)).not.toMatch(/"retired_items"/);
+		const successor = items.find((i) => i.slug === "f9-si-types-check")!;
+		expect(
+			(successor as { replaces?: string[] }).replaces,
+		).toEqual(["01K8G9M0000000000000000J03"]);
 		expect(
 			cell.atoms.map((a) => ({
 				id: a.id,
