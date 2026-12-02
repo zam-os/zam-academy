@@ -37,6 +37,13 @@ let seq = 0,
 	buffer = "";
 const pending = new Map();
 const closed = new Promise((resolve) => chrome.once("close", resolve));
+// Drain Chrome's stderr: an unread pipe fills up and blocks the browser
+// until Target.createTarget times out (seen on Linux CI).
+let browserLog = "";
+chrome.stderr.setEncoding("utf8");
+chrome.stderr.on("data", (chunk) => {
+	browserLog = (browserLog + chunk).slice(-2500);
+});
 chrome.on("error", (error) => {
 	for (const job of pending.values()) job.reject(error);
 });
