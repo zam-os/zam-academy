@@ -1,0 +1,432 @@
+[
+  {
+    "id": "b9-frage-experiment",
+    "lb": 1,
+    "title": "Fragestellung, Hypothese und quantitative Versuche",
+    "period": "B9 LB 1 · Forschen und bewerten",
+    "intro": "Warum gehen zwei Hefeteige unterschiedlich schnell auf? In der neunten Klasse planst du Versuche nicht nur mit Ja-oder-Nein-Beobachtungen, sondern mit Messwerten und gezielter Variablenkontrolle.",
+    "paragraphs": [
+      "Am Anfang steht eine präzise, überprüfbare Fragestellung zu einem Alltags- oder Naturphänomen, zum Beispiel: »Wie beeinflusst die Temperatur die Kohlenstoffdioxidbildung von Backhefe in Zuckerlösung?« Aus Vorwissen formulierst du eine Hypothese als begründete Vorhersage über den Zusammenhang von Ursache und Wirkung.",
+      "Für einen quantitativen Versuch legst du fest, welche Größe du gezielt veränderst (unabhängige Variable, etwa die Temperatur in °C) und welche Größe du in Zahlen misst (abhängige Variable, etwa das Gasvolumen in Millilitern pro Minute). Alle übrigen Bedingungen wie Hefemenge, Zuckerkonzentration, Flüssigkeitsvolumen und Messdauer bleiben als Konstanten identisch.",
+      "Mindestens ein Kontrollansatz ohne Zuckerlösung oder bei Raumtemperatur zeigt, welche Messwerte ohne den untersuchten Einfluss auftreten. Mehrere parallele Ansätze oder Wiederholungen machen sichtbar, wie stark einzelne Messwerte schwanken, bevor du deine Hypothese stützt oder verwirfst."
+    ],
+    "example": "Bei 10 °C entstehen in 10 min rund 4 ml Gas, bei 20 °C rund 14 ml und bei 35 °C rund 34 ml, während bei 65 °C kein Gas mehr aufsteigt. Die Messreihe stützt die Hypothese bis zu einem Optimum und zeigt gleichzeitig, dass zu hohe Temperatur die Hefezellen schädigt.",
+    "takeaway": "Verändere in einem quantitativen Versuch genau eine unabhängige Variable, miss die abhängige Variable in festen Einheiten und sichere dein Ergebnis durch Konstanten, Kontrolle und Wiederholungen ab.",
+    "sourceIds": ["lehrplan", "bio8"],
+    "review": "Wiederholung aus B8 · Phasen des Erkenntniswegs",
+    "figures": ["erkenntnisweg"],
+    "lab": "versuch",
+    "quiz": {
+      "question": "Welche Größe ist bei einer Temperaturreihe zur Hefegärung die abhängige Variable?",
+      "answer": "Das pro Zeiteinheit gebildete Gasvolumen in Millilitern.",
+      "wrong": [
+        "Die verwendete Hefemenge in Gramm, die in jedem Ansatz gleich bleibt.",
+        "Die gewählte Wasserbadtemperatur, die du selbst vorab einstellst."
+      ],
+      "explanation": "Die unabhängige Variable (Temperatur) stellst du gezielt ein. Die abhängige Variable (Gasvolumen) misst du als Reaktion darauf, während die Hefemenge konstant bleibt."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte eines quantitativen Versuchs ordnen",
+      "instruction": "Bringe die sechs Phasen des Erkenntniswegs in eine schlüssige Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5", "Schritt 6"],
+      "entries": [
+        {
+          "text": "Beobachtung eines Phänomens und Ableiten einer messbaren Fragestellung",
+          "target": 0,
+          "feedback": "Am Beginn steht die präzise Frage aus der Beobachtung."
+        },
+        {
+          "text": "Aufstellen einer begründeten Hypothese mit messbarer Vorhersage",
+          "target": 1,
+          "feedback": "Die Hypothese legt fest, welchen Zusammenhang du erwartest."
+        },
+        {
+          "text": "Festlegen von unabhängiger Variable, Messgröße, Konstanten und Kontrolle",
+          "target": 2,
+          "feedback": "Vor dem Start planst du Variablenkontrolle und Vergleichsansatz."
+        },
+        {
+          "text": "Durchführen der Messung nach gleichem Zeitplan mit Wiederholungen",
+          "target": 3,
+          "feedback": "Erst nach der Planung erhebst du vergleichbare Messwerte."
+        },
+        {
+          "text": "Tabellarische Dokumentation und grafische Auswertung der Messwerte",
+          "target": 4,
+          "feedback": "Rohdaten werden geordnet und als Diagramm sichtbar gemacht."
+        },
+        {
+          "text": "Beurteilung der Hypothese einschließlich möglicher Fehlerquellen",
+          "target": 5,
+          "feedback": "Zum Schluss prüfst du, ob die Daten die Hypothese stützen oder eingrenzen."
+        }
+      ],
+      "conclusion": "Ein sauber geplanter Erkenntnisweg trennt Planung, Messung und Deutung und macht deinen Schluss für andere nachprüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane einen quantitativen Versuch zur Frage, wie stark die Zuckerkonzentration die Gasbildung von Backhefe in 15 min beeinflusst.",
+        "hints": [
+          "Welche Variable veränderst du in Stufen und welche Größe misst du?",
+          "Welche Bedingungen müssen in allen Ansätzen gleich bleiben, und wozu dient ein Ansatz ohne Zucker?"
+        ],
+        "model": "Ich prüfe vier Ansätze mit 0 %, 2 %, 5 % und 10 % Zuckerlösung als unabhängiger Variable. Als abhängige Variable messe ich nach 15 min das aufgefangene Gasvolumen in Millilitern. Temperatur (30 °C), Hefemenge, Flüssigkeitsvolumen und Gefäßform bleiben konstant; der Ansatz mit 0 % Zucker dient als Kontrollversuch. Jeder Ansatz wird dreimal wiederholt.",
+        "criteria": [
+          "Ich benenne unabhängige Variable, abhängige Messgröße und Einheit.",
+          "Ich nenne mindestens drei Konstanten sowie den Kontrollansatz ohne Zucker.",
+          "Ich begründe den Einsatz von Wiederholungen."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe vergleicht Regenwurmaktivität in lockerer Gartenerde bei 15 °C mit verdichtetem Lehmboden bei 22 °C. Bewerte die Aussagekraft dieses Versuchs und entwickle einen verbesserten Versuchsplan.",
+        "hints": [
+          "Wie viele unabhängige Variablen unterscheiden die beiden Ansätze gleichzeitig?",
+          "Wie trennst du die Einflüsse im Labor oder Freiland?"
+        ],
+        "model": "Der Vergleich lässt keinen sicheren Schluss zu, weil Bodenart, Verdichtung und Temperatur gleichzeitig verändert wurden. Jeder Faktor könnte die Aktivität allein oder zusammen beeinflussen. Für eine klare Aussage vergleiche ich zwei Kammern aus derselben Gartenerde bei gleicher Temperatur von 18 °C und gleicher Feuchte, die sich ausschließlich in der Verdichtung unterscheiden, und dokumentiere die Ganglänge über mehrere Tage in zwei parallelen Ansätzen.",
+        "criteria": [
+          "Ich benenne die Vermischung mehrerer Störvariablen als Fehler.",
+          "Ich isoliere genau eine unabhängige Variable bei gleichen übrigen Bedingungen.",
+          "Ich lege eine messbare Zielgröße und einen Vergleich über mehrere Tage fest."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-mikroskop-beobachten",
+    "lb": 1,
+    "title": "Beobachten, Mikroskopieren und Zeichnen",
+    "period": "B9 LB 1 · Forschen und bewerten",
+    "intro": "Mit dem bloßen Auge wirkt ein Wassertropfen oder ein Bodenkrümel leer, unter dem Binokular und Lichtmikroskop zeigt sich eine feine Strukturvielfalt. Wie entsteht daraus eine aussagekräftige Zeichnung?",
+    "paragraphs": [
+      "Das Binokular vergrößert meist 10- bis 40-fach, beleuchtet undurchsichtige Objekte wie Insektenbeine oder Bodenpartikel von oben und liefert ein räumliches Bild. Das Lichtmikroskop durchleuchtet dünne, wasserbenetzte Präparate mit Objektiven und Okular bis etwa 400- oder 1000-fach; die Gesamtvergrößerung ist das Produkt aus Okular- und Objektivvergrößerung.",
+      "Beim Mikroskopieren beginnst du immer mit der kleinsten Objektivvergrößerung, zentrierst das Objekt und stellst mit Grob- und Feintrieb scharf, bevor du ein stärkeres Objektiv einschwenkst. Ab dem 40-fach-Objektiv nutzt du ausschließlich den Feintrieb, damit das Objektiv nicht auf das Deckglas drückt.",
+      "Eine selbständig angefertigte biologische Zeichnung ist kein Kunstwerk mit Schattierungen, sondern eine klare Strichzeichnung mit hartem Bleistift auf weißem Papier. Sie zeigt einen repräsentativen Ausschnitt groß und sauber proportioniert, ergänzt um waagerechte Beschriftungslinien ohne Kreuzungen, Objektnamen, Präparationsart und Gesamtvergrößerung."
+    ],
+    "example": "Bei einem 10-fach-Okular und dem 40-fach-Objektiv beträgt die Gesamtvergrößerung 10 · 40 = 400. Erscheint eine Hefezelle im Okularmikrometer mit einem Durchmesser von 6 Mikrometern, misst sie in der Zeichnung bei 400-facher Vergrößerung auf Maßstab gebracht 2,4 Millimeter oder wird bei noch größerer Abbildung mit einer Maßstabsleiste versehen.",
+    "takeaway": "Stelle vom kleinsten zum größten Objektiv scharf, nutze bei starker Vergrößerung nur den Feintrieb und dokumentiere Beobachtungen mit klarer, maßstabsbezogener Strichzeichnung.",
+    "sourceIds": ["lehrplan", "nt6"],
+    "review": "Wiederholung aus NT6 · Lichtmikroskop und biologische Zeichnung",
+    "figures": ["mikroskop"],
+    "lab": "mikroskop",
+    "quiz": {
+      "question": "Wofür eignet sich ein Binokular besser als ein Durchlicht-Lichtmikroskop?",
+      "answer": "Für die räumliche Betrachtung ganzer, undurchsichtiger Kleintiere wie einer Honigbiene im Auflicht.",
+      "wrong": [
+        "Für die Beobachtung einzelner Bakterienzellen bei 1000-facher Vergrößerung.",
+        "Für das Anfärben sehr dünner Pflanzenquerschnitte unter dem Deckglas."
+      ],
+      "explanation": "Das Binokular arbeitet mit Auflicht und geringerer Vergrößerung, zeigt dafür aber dreidimensionale Oberflächen ganzer Objekte wie Insekten oder Bodenaggregate."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Präparat zur beschrifteten Zeichnung",
+      "instruction": "Ordne die Arbeitsschritte beim Lichtmikroskopieren in der richtigen Abfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5"],
+      "entries": [
+        {
+          "text": "Dünnes Frischpräparat in einem Tropfen Wasser blasenfrei mit Deckglas abdecken",
+          "target": 0,
+          "feedback": "Zuerst entsteht ein möglichst dünnes, flaches Präparat."
+        },
+        {
+          "text": "Kleinstes Objektiv einschwenken und Objekttisch mit dem Grobtrieb fokussieren",
+          "target": 1,
+          "feedback": "Die Übersicht mit dem kleinen Objektiv verhindert Kollisionen."
+        },
+        {
+          "text": "Gewünschte Zelle zentrieren und auf das 40-fach-Objektiv umschwenken",
+          "target": 2,
+          "feedback": "Nur ein zentriertes Objekt bleibt bei höherer Vergrößerung im Blickfeld."
+        },
+        {
+          "text": "Mit dem Feintrieb nachfokussieren und Blende für guten Kontrast einstellen",
+          "target": 3,
+          "feedback": "Bei starker Vergrößerung schützt der Feintrieb Deckglas und Linse."
+        },
+        {
+          "text": "Durchgehende Strichzeichnung mit Titel, Vergrößerung und Beschriftung anfertigen",
+          "target": 4,
+          "feedback": "Die Dokumentation hält nur wirklich Erkennbares sauber beschriftet fest."
+        }
+      ],
+      "conclusion": "Diese Reihenfolge schützt das Gerät und liefert ein klares, auswertbares Beobachtungsprotokoll."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Du möchtest das Facettenauge und die Mundwerkzeuge einer toten Schwebfliege betrachten. Begründe deine Gerätewahl und nenne vier Regeln für deine anschließende Zeichnung.",
+        "hints": [
+          "Kommt durch einen ganzen Fliegenkopf genug Durchlicht?",
+          "Welche Angaben gehören neben die Bleistiftlinien?"
+        ],
+        "model": "Ich wähle das Binokular mit Auflicht, weil ein ganzer Insektenkopf undurchsichtig ist und bei 20- bis 40-facher Vergrößerung Facetten und Rüssel räumlich erkennbar werden. Für meine Zeichnung ziehe ich klare, durchgezogene Linien ohne Schattierungen, zeichne ausreichend groß, beschrifte über waagerechte, sich nicht kreuzende Linien rechts außen und ergänze Objekt, Ansicht und Gesamtvergrößerung.",
+        "criteria": [
+          "Ich begründe das Binokular mit Auflicht und passender Vergrößerung.",
+          "Ich nenne klare Strichführung ohne Schattierung.",
+          "Ich nenne vollständige Beschriftung samt Vergrößerungsangabe."
+        ]
+      },
+      "2": {
+        "prompt": "Beim Umschwenken auf das 40-fach-Objektiv ist das Bild plötzlich grau und unscharf, und du willst schnell mit dem Grobtrieb nachstellen. Warum ist das riskant, und wie gehst du richtig vor?",
+        "hints": [
+          "Wie gering ist der Abstand zwischen 40-fach-Objektiv und Deckglas?",
+          "Wie kehrst du geordnet zur Schärfe zurück?"
+        ],
+        "model": "Bei 40-facher Objektivvergrößerung beträgt der Arbeitsabstand oft weniger als einen Millimeter. Eine schnelle Drehung am Grobtrieb kann die Frontlinse in das Deckglas drücken und beides beschädigen. Richtig ist, zunächst vorsichtig nur am Feintrieb leicht zu drehen, die Blende zu prüfen und im Zweifel auf das kleinste Objektiv zurückzuschwenken, dort neu zu zentrieren und scharfzustellen.",
+        "criteria": [
+          "Ich erkläre die Gefahr für Deckglas und Objektivlinse.",
+          "Ich beschreibe die Arbeit mit dem Feintrieb und der Blende.",
+          "Ich nenne das Zurückkehren zur Übersichtsvergrößerung als sicheren Ausweg."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-vergleichen-bestimmen",
+    "lb": 1,
+    "title": "Merkmale vergleichen und Insekten bestimmen",
+    "period": "B9 LB 1 · Forschen und bewerten",
+    "intro": "Allein in Deutschland leben über 33000 Insektenarten. Wie ordnest du einen unbekannten Käfer oder eine Wanze sicher ein und schließt aus Ähnlichkeiten auf Verwandtschaft?",
+    "paragraphs": [
+      "Beim kriteriengeleiteten Vergleichen legst du zuerst eindeutige Beobachtungsmerkmale fest: Anzahl der Beinpaare, Flügelzahl und -beschaffenheit, Mundwerkzeuge, Fühlerform oder Körpergliederung. Erst nach dem genauen Erfassen unterscheidest du, ob eine Ähnlichkeit auf gemeinsamer Abstammung beruht oder auf ähnlicher Anpassung an einen Lebensraum.",
+      "Ein dichotomer Bestimmungsschlüssel führt dich über eindeutige Entweder-oder-Entscheidungen schrittweise zur passenden Gruppe oder Art. Bei Insekten sind oft Flügeldecken (verhärtete Vorderflügel bei Käfern), halbverhärtete Decken (Wanzen), häutige Flügelpaare (Hautflügler, Libellen) oder Schwingkölbchen statt Hinterflügeln (Zweiflügler) entscheidende Merkmale.",
+      "Im Freiland oder im Schulversuch schützt ein schonender Umgang die Tiere: Du beobachtest sie in einer transparenten Becherlupe kurzzeitig im Schatten, dokumentierst die Merkmale und entlässt sie wieder am Fundort. Digitale Bestimmungs-Apps liefern erste Hinweise, müssen aber stets anhand der sichtbaren Kriterien im Bestimmungsbuch gegengeprüft werden."
+    ],
+    "example": "Eine gefundene Wanze und ein Blattkäfer haben beide sechs Beine und zwei Fühler. Erst der Blick auf die Vorderflügel und die Mundwerkzeuge trennt sie sicher: Der Käfer hat vollständig verhärtete Flügeldecken, die in der Mitte gerade aneinanderstoßen, und beißend-kauende Mundwerkzeuge; die Wanze besitzt einen Stechrüssel und halbverhärtete Vorderflügel mit häutigem Hinterende.",
+    "takeaway": "Kriteriengeleitetes Vergleichen trennt gemeinsame Bauplanmerkmale von oberflächlichen Ähnlichkeiten und führt über eindeutige Ja-Nein-Schritte zur sicheren Bestimmung.",
+    "sourceIds": ["lehrplan", "insekten-bfn", "insekten-lfu"],
+    "figures": ["bestimmen"],
+    "lab": "schluessel",
+    "quiz": {
+      "question": "Woran erkennst du einen Zweiflügler wie eine Schwebfliege sicher im Vergleich zu einer Biene?",
+      "answer": "An nur einem Paar häutiger Flügel und kleinen Schwingkölbchen anstelle des zweiten Flügelpaars.",
+      "wrong": [
+        "An der gelb-schwarzen Warnfärbung am Hinterleib.",
+        "An acht Laufbeinen und fehlenden Fühlern."
+      ],
+      "explanation": "Die gelb-schwarze Färbung ist eine optische Nachahmung (Mimikry). Der Bauplan verrät die Gruppe: Zweiflügler tragen nur ein Vorderflügelpaar und dahinter Schwingkölbchen, Bienen besitzen zwei Flügelpaare."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kriterien von Insektengruppen zuordnen",
+      "instruction": "Ordne die beobachteten Merkmale den passenden Wirbellosengruppen zu.",
+      "categories": ["Käfer", "Zweiflügler", "Wanzen", "Spinnentiere (keine Insekten)"],
+      "entries": [
+        {
+          "text": "Zwei vollständig verhärtete Vorderflügeldecken bilden eine gerade Naht über dem Rücken.",
+          "target": 0,
+          "feedback": "Verhärtete Deckflügel (Elytren) kennzeichnen Käfer."
+        },
+        {
+          "text": "Nur ein häutiges Flügelpaar vorhanden; dahinter sitzen zwei keulenförmige Schwingkölbchen.",
+          "target": 1,
+          "feedback": "Schwingkölbchen (Halteren) ersetzen bei Zweiflüglern die Hinterflügel."
+        },
+        {
+          "text": "Vorderflügel an der Basis lederartig und hinten häutig; eingeklappter Stechrüssel am Kopf.",
+          "target": 2,
+          "feedback": "Halbdecken und Stechrüssel sind charakteristisch für Wanzen."
+        },
+        {
+          "text": "Acht Laufbeine, keine Flügel und keine Fühler; Körper in Vorder- und Hinterleib gegliedert.",
+          "target": 3,
+          "feedback": "Spinnentiere haben acht Beine und zählen nicht zu den Insekten."
+        }
+      ],
+      "conclusion": "Verlässliche Bestimmungsmerkmale stützen sich auf Bauplanstrukturen wie Flügeltyp, Beinzahl und Mundwerkzeuge statt auf bloße Färbung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Bestimmungs-App schlägt für ein gelb-schwarz gestreiftes Tier auf einer Blüte »Honigbiene« vor. Welche drei Kriterien prüfst du am Tier selbst nach?",
+        "hints": [
+          "Vergleiche Flügelzahl, Fühlerlänge und Augenform.",
+          "Welche harmlose Gruppe ahmt Stechimmen häufig optisch nach?"
+        ],
+        "model": "Ich zähle erstens die Flügelpaare: Zwei Flügelpaare sprechen für eine Biene, nur ein Flügelpaar mit Schwingkölbchen für eine Schwebfliege. Zweitens prüfe ich die Fühler (länger und gekniet bei der Biene, sehr kurz bei der Schwebfliege) und drittens die Größe der Facettenaugen. So überprüfe ich den App-Vorschlag kritisch am Körperbau.",
+        "criteria": [
+          "Ich prüfe die Zahl der Flügel bzw. Schwingkölbchen.",
+          "Ich nenne mindestens ein weiteres körperliches Kriterium wie Fühler oder Augen.",
+          "Ich begründe, warum Farbe allein zu Verwechslungen mit Schwebfliegen führt."
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf einen kurzen dichotomen Bestimmungsschlüssel mit drei Entscheidungsfragen, um Regenwurm, Laufkäfer, Kreuzspinne und Schwebfliege eindeutig zu trennen.",
+        "hints": [
+          "Teile zuerst nach vorhandenen Beinen auf.",
+          "Nutze danach Beinzahl und Flügelmerkmal als Entweder-oder-Paare."
+        ],
+        "model": "Schritt 1: Keine gegliederten Beine, Körper geringelt → Regenwurm; gegliederte Beine vorhanden → weiter zu Schritt 2. Schritt 2: Vier Beinpaare (acht Beine), keine Flügel → Kreuzspinne; drei Beinpaare (sechs Beine) → weiter zu Schritt 3. Schritt 3: Vorderflügel zu harten Decken umgebildet → Laufkäfer; nur ein häutiges Flügelpaar plus Schwingkölbchen → Schwebfliege.",
+        "criteria": [
+          "Ich verwende drei klare Entweder-oder-Entscheidungen.",
+          "Jede Entscheidung stützt sich auf beobachtbare Bauplanmerkmale.",
+          "Alle vier Tiere werden eindeutig genau einmal erreicht."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-daten-modelle",
+    "lb": 1,
+    "title": "Daten, Fehlerquellen und alternative Modelle",
+    "period": "B9 LB 1 · Forschen und bewerten",
+    "intro": "Zwei Messreihen widersprechen sich leicht, und für die DNA gibt es das Leiter-, das Doppelhelix- und das Kalottenmodell. Wie schätzt du Datengüte und Modelle kritisch ein?",
+    "paragraphs": [
+      "Erhobene oder recherchierte Daten können zufällige Streuungen (etwa leichte Temperaturschwankungen im Raum) oder systematische Fehler (zum Beispiel eine falsch geeichte Waage oder Ablesefehler immer aus demselben Winkel) enthalten. Indem du Geräte kalibrierst, Blindproben nutzt, mehrfach misst und Ausreißer dokumentierst, verringerst du Fehler gezielt.",
+      "Je nach Fragestellung wechselst du die Darstellungsform: Quantitative Verläufe mit mehreren Datenreihen zeigt ein Liniendiagramm mit beschrifteten Achsen und Einheiten; qualitative Zusammenhänge wie Wechselwirkungen im Boden erfasst ein Begriffsnetz, Stoffumwandlungen ein Wort- oder Reaktionsschema.",
+      "Ein naturwissenschaftliches Modell vereinfacht die Wirklichkeit bewusst, um Struktur oder Ablauf erkennbar zu machen. Deshalb gibt es oft alternative Modelle desselben Sachverhalts – etwa ein zweidimensionales Basenleiter-Schema neben einer räumlichen Doppelhelix. Jedes Modell hat Stärken, aber auch Grenzen: Es lässt Details weg und muss bei neuen empirischen Befunden weiterentwickelt werden. Eine naturwissenschaftliche Theorie wie die Evolutionstheorie fasst viele geprüfte Befunde zusammen und ist keine bloße Vermutung."
+    ],
+    "example": "Beim Bodenversuch versickert Wasser durch eine Probe aus trockener Gartenerde einmal deutlich schneller als in drei Wiederholungen. Ursache war ein Randspalt zwischen Erde und Glaswand. Durch leichtes Andrücken am Rand und vier Wiederholungen wird der systematische Randfehler behoben.",
+    "takeaway": "Prüfe Daten auf zufällige und systematische Fehlerquellen, wähle passende Darstellungsformen und beurteile jedes Modell anhand seiner Aussagekraft und Grenzen.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["modelle"],
+    "quiz": {
+      "question": "Was unterscheidet eine naturwissenschaftliche Theorie wie die Evolutionstheorie von einer Alltagshypothese?",
+      "answer": "Sie erklärt eine Vielzahl wiederholt geprüfter empirischer Befunde und Vorhersagen widerspruchsfrei.",
+      "wrong": [
+        "Sie ist eine unbewiesene Vermutung ohne Beobachtungsdaten.",
+        "Sie gilt nur als Modell, das keine echten Organismen beschreibt."
+      ],
+      "explanation": "Im Alltag bedeutet »Theorie« oft »unbestätigte Vermutung«. In der Biologie bezeichnet eine Theorie ein umfassendes, vielfach durch empirische Daten bestätigtes Erklärungsgebäude."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fehlerquellen und Modellgrenzen zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden Fachaspekt zu.",
+      "categories": ["Systematischer Messfehler", "Zufällige Schwankung", "Modellstärke", "Modellgrenze"],
+      "entries": [
+        {
+          "text": "Das Thermometer zeigt durch eine verschobene Skala bei jeder Messung 1,5 °C zu viel an.",
+          "target": 0,
+          "feedback": "Ein fester Versatz verfälscht alle Werte in dieselbe Richtung und lässt sich durch Kalibrierung beheben."
+        },
+        {
+          "text": "Zwei baugleiche Hefeansätze bilden in 10 min einmal 18 ml und einmal 20 ml Gas.",
+          "target": 1,
+          "feedback": "Kleine Unterschiede zwischen lebenden Zellen führen zu zufälliger Streuung, die Mittelwerte ausgleichen."
+        },
+        {
+          "text": "Das flache Basenleiter-Modell der DNA macht die Regel A–T und G–C auf einen Blick lesbar.",
+          "target": 2,
+          "feedback": "Die Vereinfachung hebt genau das Prinzip der komplementären Basenpaarung klar hervor."
+        },
+        {
+          "text": "Das flache Basenleiter-Modell zeigt nicht, dass beide Stränge schraubenförmig gewunden sind.",
+          "target": 3,
+          "feedback": "Jede Vereinfachung blendet andere Eigenschaften wie die räumliche Verdrillung aus."
+        }
+      ],
+      "conclusion": "Wer Fehlerart und Modellgrenze kennt, zieht keine überzogenen Schlüsse aus Zahlen oder Abbildungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche zwei Modelle des Kohlenstoffatomkreislaufs: ein einfaches Pfeildiagramm mit den vier Stationen Atmosphäre, Pflanze, Tier und Boden sowie ein ausführliches Diagramm mit Zahlen zu jährlichen Flüssen. Nenne für beide je eine Stärke und eine Grenze.",
+        "hints": [
+          "Welches Modell erklärt das Kreislaufprinzip besonders schnell?",
+          "Welches Modell beantwortet Fragen zum menschlichen Einfluss auf Vorräte?"
+        ],
+        "model": "Das einfache Pfeildiagramm macht schnell sichtbar, dass Kohlenstoffatome zwischen Luft, Lebewesen und Boden zirkulieren und nicht verloren gehen; seine Grenze liegt darin, dass es keine Mengen zeigt und menschliche Einträge wie Verbrennung fossiler Energieträger oft ausspart. Das quantitative Flussdiagramm zeigt dagegen, wo sich Vorräte durch Abholzung oder Humusabbau verschieben, setzt aber mehr Vorwissen zum Lesen von Zahlenwerten voraus.",
+        "criteria": [
+          "Ich beschreibe für das einfache Kreislaufmodell eine Stärke und eine Grenze.",
+          "Ich beschreibe für das quantitative Flussmodell eine Stärke und eine Grenze.",
+          "Ich verknüpfe die Modellwahl mit einer konkreten Fragestellung."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Studie über Insektenvielfalt auf zwei Wiesen zählt Gruppe A fünfmal morgens bei Sonnenschein je 15 min, Gruppe B zählt einmal abends bei Regen 5 min lang. Analysiere zwei Fehlerquellen der Datenerhebung und formuliere konkrete Verbesserungen.",
+        "hints": [
+          "Welche äußeren Faktoren bestimmen die Flugaktivität von Insekten?",
+          "Wie vergleichst du Stichproben über die gleiche Beobachtungszeit?"
+        ],
+        "model": "Erstens unterscheiden sich Tageszeit und Witterung stark: Bei Regen und am Abend fliegen deutlich weniger blütenbesuchende Insekten, sodass ein systematischer Erfassungsfehler zulasten von Wiese B entsteht. Zweitens ist die kürzere Zähldauer von 5 min ohne Wiederholung nicht repräsentativ und erhöht die zufällige Abweichung. Verbesserung: Beide Wiesen werden an denselben trockenen Tagen zur selben Tageszeit in gleich großen Flächen jeweils fünfmal für genau 15 min gezählt.",
+        "criteria": [
+          "Ich benenne Wetter/Tageszeit als systematische Verzerrung.",
+          "Ich benenne die zu kurze, einmalige Stichprobe als Qualitätsmangel.",
+          "Ich gebe ein klares, vergleichbares Zählprotokoll für beide Flächen an."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-quellen-bewerten",
+    "lb": 1,
+    "title": "Quellen auswerten und begründet bewerten",
+    "period": "B9 LB 1 · Forschen und bewerten",
+    "intro": "Ob Gentechnik, Pränataldiagnostik oder Pflanzenschutz: Im Netz stehen sachliche Fachberichte neben reißerischen Behauptungen. Wie prüfst du Quellen und fällst ein ausgewogenes Urteil?",
+    "paragraphs": [
+      "Eine verlässliche biologische Quelle nennst du nicht einfach »das Internet«, sondern prüfst Urheber, Belegbasis, Aktualität und Absicht. Schulbücher, begutachtete Fachliteratur, Behörden wie das Bundesinstitut für Risikobewertung oder das Umweltbundesamt sowie Ethikgremien legen Methoden und Quellen offen. Achte auch auf den Adressaten: Ein Fachartikel argumentiert detaillierter als eine kurze Verbraucherinfo.",
+      "Bei gesellschaftlichen Streitfragen trennst du sauber zwischen überprüfbaren Sachaussagen (»Bakterien tragen hier ein menschliches Gen und bilden Insulin«) und Wertaussagen (»Diese Anwendung ist verantwortbar oder sollte eingeschränkt werden«). In einer Gesellschaft sind Werte und Risiken verhandelbar, weshalb verschiedene Betroffene unterschiedliche Kriterien stark gewichten.",
+      "Ein tragfähiges eigenes Urteil benennt die zentrale Bewertungsfrage, sammelt medizinische, ökologische, soziale und rechtliche Gesichtspunkte, wägt Pro- und Kontra-Argumente nachvollziehbar gegeneinander ab und formuliert konkrete Handlungsoptionen. Viele Fragestellungen führen zudem zu spannenden Berufs- und Studienfeldern – von Biotechnologie, Molekularbiologie und Medizin über Agrar- und Bodenwissenschaften bis zu Umweltgutachten und Bioethik."
+    ],
+    "example": "Ein kurzer Blogbeitrag behauptet ohne Messdaten, jedes gentechnisch hergestellte Medikament sei pauschal unsicher. Eine Gegenprüfung bei einer Fachbehörde zeigt dagegen, wie gereinigte Wirkstoffe wie Humaninsulin geprüft, zugelassen und auf Reinheit kontrolliert werden. Damit trennst du pauschale Meinung von belegter Risikoanalyse.",
+    "takeaway": "Prüfe Quellen auf Herkunft, Belege und Perspektive, trenne Sach- von Werturteilen und wäge mehrere Kriterien zu einer begründeten Handlungsoption ab.",
+    "sourceIds": ["lehrplan", "pid", "keimbahn"],
+    "figures": ["bewerten"],
+    "quiz": {
+      "question": "Woran erkennst du bei einer biologischen Online-Quelle am ehesten eine geringe Verlässlichkeit?",
+      "answer": "Es fehlen Autorenangaben, Belege oder Datum, während einzelne Extrembeispiele pauschal verallgemeinert werden.",
+      "wrong": [
+        "Der Beitrag verweist auf Stellungnahmen mehrerer unabhängiger Fachkommissionen.",
+        "Der Text nennt sowohl Chancen als auch Unsicherheiten einer Methode."
+      ],
+      "explanation": "Fehlende Urheber, fehlende Datenbasis und einseitige Zuspitzung deuten auf mangelnde Verlässlichkeit hin. Ausgewogene Darstellung von Chancen und Grenzen ist dagegen ein Qualitätsmerkmal."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sachaussage, Wertung oder Quellenmangel?",
+      "instruction": "Ordne die vier Aussagen zu einer biologischen Streitfrage ein.",
+      "categories": ["Überprüfbare Sachaussage", "Ethische oder soziale Wertung", "Unbelegte Quellenbehauptung", "Konkrete Handlungsoption"],
+      "entries": [
+        {
+          "text": "Bei der Herstellung von Humaninsulin produzieren veränderte Bakterien das Eiweiß in geschlossenen Fermentern.",
+          "target": 0,
+          "feedback": "Der technische Prozess lässt sich fachlich beschreiben und überprüfen."
+        },
+        {
+          "text": "Der Schutz menschlicher Embryonen wiegt in dieser Frage schwerer als eine Ausweitung des Tests.",
+          "target": 1,
+          "feedback": "Die Gewichtung von Grundwerten ist ein ethisches Werturteil."
+        },
+        {
+          "text": "»Experten sagen schon lange, dass moderne Biotechnologie immer gefährlich ist«, ohne Link oder Quelle.",
+          "target": 2,
+          "feedback": "Anonyme Berufungen auf »Experten« ohne Nachweis sind kein brauchbarer Beleg."
+        },
+        {
+          "text": "Vor jedem Einsatz soll eine unabhängige Kommission den Einzelfall prüfen und dokumentieren.",
+          "target": 3,
+          "feedback": "Daraus folgt eine überprüfbare Regelung für das Handeln in der Praxis."
+        }
+      ],
+      "conclusion": "Wer Fakten, Quellenprüfung, Wertmaßstäbe und Handlungsregeln sauber trennt, argumentiert fachlich überzeugend."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne vier konkrete Prüffragen, mit denen du einen Online-Artikel über ein neues biologisches Verfahren vor einem Referat auf seine Eignung untersuchst.",
+        "hints": [
+          "Wer steht hinter der Seite, und welche Belege werden genannt?",
+          "Wie aktuell ist der Beitrag, und richtet er sich an Laien oder Fachleute?"
+        ],
+        "model": "Erstens prüfe ich den Urheber und ein klares Impressum (Forschungseinrichtung, Behörde oder werbefinanziertes Portal). Zweitens kontrolliere ich, ob Zahlen und Aussagen mit konkreten Studien oder Fachquellen belegt sind. Drittens schaue ich auf das Veröffentlichungsdatum und ob neuere Erkenntnisse fehlen. Viertens prüfe ich, für welche Zielgruppe der Text geschrieben ist und ob Gegenargumente fair benannt werden.",
+        "criteria": [
+          "Ich nenne Prüfung von Urheber und möglichen Interessen.",
+          "Ich frage nach konkreten Datenbelegen und Aktualität.",
+          "Ich beachte Zielgruppe und Ausgewogenheit der Darstellung."
+        ]
+      },
+      "2": {
+        "prompt": "Stell dir vor, eine Gemeinde erwägt, statt einer blühenden Randwiese einen geschotterten Parkplatz anzulegen. Formuliere eine abwägende Bewertung mit je zwei Argumenten aus verschiedenen Sichtweisen und einem begründeten Kompromissvorschlag.",
+        "hints": [
+          "Berücksichtige Alltagsnutzen einerseits und Boden- sowie Insektenschutz andererseits.",
+          "Welche Alternativen vermeiden vollständige Versiegelung?"
+        ],
+        "model": "Für den Parkplatz sprechen der kurzfristige Bedarf an Stellplätzen nahe dem Ortskern und gute Begehbarkeit bei Regen. Gegen eine klassische Versiegelung sprechen der Verlust von Lebensraum und Nahrung für blütenbesuchende Insekten sowie die fehlende Versickerung von Niederschlagswasser mit erhöhter Erosions- und Hitzegefahr. Ein sinnvoller Kompromiss nutzt Rasengittersteine auf einem kleineren Teilbereich und erhält am Rand einen breiten, heimisch bepflanzten Blüh- und Bodenstreifen.",
+        "criteria": [
+          "Ich nenne nachvollziehbare Argumente für und gegen die Maßnahme.",
+          "Ich beziehe mindestens zwei Perspektiven (z. B. Nutzung, Ökologie/Boden) ein.",
+          "Ich entwickle eine konkrete, abgewogene Handlungsoption."
+        ]
+      }
+    }
+  }
+]

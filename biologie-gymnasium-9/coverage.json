@@ -1,0 +1,527 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/biologie",
+  "checked": "2026-12-01",
+  "curriculum_sha256": "db60ac5d738ac4bff24da67d96290ae3b1f9493cfe2707c43412bf195066f82a",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "biologie",
+  "scope": "One Fachlehrplan for all Ausbildungsrichtungen in Grade 9. Lernbereich 1 runs across the year and has no separate hours in the official source.",
+  "note": "The official page prints the editing marker [/decision](ggf. auch mit digitalen Hilfsmitteln)[/decision] inside the second competence of Lernbereich 1; it is copied verbatim.",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "hours": null
+    },
+    {
+      "lb": 2,
+      "title": "Mikroorganismen in der Biotechnologie",
+      "hours": 8
+    },
+    {
+      "lb": 3,
+      "title": "Genetik und Gentechnik",
+      "hours": 18
+    },
+    {
+      "lb": 4,
+      "title": "Evolution",
+      "hours": 8
+    },
+    {
+      "lb": 5,
+      "title": "Biodiversität bei Wirbellosen – Variabilität und Angepasstheit",
+      "hours": 16
+    },
+    {
+      "lb": 6,
+      "title": "Ökosystem Boden",
+      "hours": 6
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 1,
+      "competence": "leiten ausgehend von für sie vorstrukturierten Alltags- und Naturphänomenen biologische Fragestellungen ab und planen hypothesengeleitet z. B. Beobachtungen und Experimente zur Beantwortung dieser Fragestellungen vermehrt auch aus quantitativer Sicht.",
+      "lessons": [
+        "b9-frage-experiment"
+      ],
+      "status": "implemented",
+      "evidence": "Die Einstiegslektion leitet aus Alltags- und Naturbeobachtungen überprüfbare, auch quantitative Fragestellungen ab und prüft Hypothesen im fairen Versuchsaufbau mit Störgrößenkontrolle."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 2,
+      "competence": "führen einfache selbstgeplante oder komplexe angeleitete naturwissenschaftliche Untersuchungen durch. Dabei nehmen sie die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten bei bekannten Sachverhalten selbständig und bei unbekannten mit Hilfestellung [/decision](ggf. auch mit digitalen Hilfsmitteln)[/decision] vor.",
+      "lessons": [
+        "b9-frage-experiment",
+        "b9-mikroskop-beobachten",
+        "b9-daten-modelle"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen strukturieren Versuchsplanung, Datentabellen, Diagrammauswertung und Laborprotokolle Schritt für Schritt mit Beispielreihen und Arbeitswerkstätten.",
+      "in_class": "Das tatsächliche Experimentieren mit Labor- und digitalen Messgeräten sowie die eigene Protokollführung finden im Fachraum statt."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 3,
+      "competence": "beobachten Lebewesen und ihre Lebenserscheinungen auch in der natürlichen Umgebung anhand von vorgegebenen und eigenen Kriterien. Sie dokumentieren überwiegend selbständig ihre Beobachtungen, werten sie aus und veranschaulichen sie.",
+      "lessons": [
+        "b9-vergleichen-bestimmen",
+        "b9-boden-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Kriteriengeleitete Beobachtungsbögen für Insekten und Bodenlebewesen bereiten eigene Freilandprotokolle und deren Auswertung strukturiert vor.",
+      "in_class": "Das Beobachten lebender Organismen in ihrer natürlichen Umgebung und das Erstellen eigener Auswertungen bleiben Teil des Unterrichts."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 4,
+      "competence": "verwenden ein Lichtmikroskop oder Binokular, um Präparate zu betrachten, und erstellen selbständig beschriftete Zeichnungen der betrachteten biologischen Strukturen.",
+      "lessons": [
+        "b9-mikroskop-beobachten"
+      ],
+      "status": "supported",
+      "evidence": "Das Mikroskop-Modell trainiert Objektivwahl, Scharfstellen, Gesamtvergrößerung und Maßstabsberechnung sowie die Regeln für beschriftete biologische Zeichnungen.",
+      "in_class": "Das Betrachten echter Präparate unter Lichtmikroskop oder Binokular und das eigenständige Zeichnen von Hand erfolgen im Praktikum."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 5,
+      "competence": "vergleichen Lebewesen und deren Merkmale kriteriengeleitet, um Rückschlüsse auf die Ursachen von Ähnlichkeiten zu ziehen.",
+      "lessons": [
+        "b9-vergleichen-bestimmen",
+        "b9-evolutionsbelege",
+        "b9-skelett-bewegung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen vergleichen Insektenmerkmale, Brückentiere sowie Skelettformen anhand expliziter Kriterien und führen Ähnlichkeiten auf gemeinsame Abstammung oder Konvergenz zurück."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 6,
+      "competence": "systematisieren u. a. Insekten mithilfe ausgewählter Bestimmungshilfen (z. B. Bestimmungsbuch, digitales Nachschlagewerk) und sind sich dadurch der Artenvielfalt der Wirbellosen bewusst.",
+      "lessons": [
+        "b9-vergleichen-bestimmen"
+      ],
+      "status": "supported",
+      "evidence": "Ein interaktiver dichotomer Bestimmungsschlüssel führt über vier Schrittpaare zur Zuordnung ausgewählter Insektengruppen und macht die Formenvielfalt der Wirbellosen sichtbar.",
+      "in_class": "Das Bestimmen lebender oder konservierter Tiere mit realen Bestimmungsbüchern oder digitalen Nachschlagewerken im Freiland bleibt dem Unterricht vorbehalten."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 7,
+      "competence": "interpretieren erhobene oder recherchierte Daten und schätzen deren Gültigkeit ein. Sie benennen mögliche Fehlerquellen und leiten Maßnahmen zur Fehlervermeidung ab.",
+      "lessons": [
+        "b9-daten-modelle",
+        "b9-frage-experiment"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen analysieren Ausreißer, systematische und zufällige Messfehler sowie Stichprobengrößen und leiten konkrete Maßnahmen zur Fehlervermeidung aus Beispieldaten ab."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 8,
+      "competence": "beschreiben ausgewählte Eigenschaften naturwissenschaftlichen Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab (z. B. Evolutionsforschung).",
+      "lessons": [
+        "b9-daten-modelle",
+        "b9-evolutionsbelege"
+      ],
+      "status": "implemented",
+      "evidence": "Am Beispiel der Evolutionstheorie und der DNA-Forschung arbeiten die Lektionen heraus, wie empirische Befunde naturwissenschaftliche Theorien stützen und Modellvorstellungen weiterentwickeln."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 9,
+      "competence": "beschreiben Wechselwirkungen und Stoffwechselprozesse (z. B. Kohlenstoffatomkreislauf, DNA-Replikation) mithilfe von Modellen. Sie entwickeln zu einem Sachverhalt alternative Modelle. Dabei erkennen sie Stärken, Schwächen und Grenzen einzelner Modelle und leiten daraus die Notwendigkeit ab, Modelle kritisch zu betrachten.",
+      "lessons": [
+        "b9-daten-modelle",
+        "b9-dna-modell",
+        "b9-replikation",
+        "b9-humus-kohlenstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lernenden arbeiten mit Modellen zu DNA, Replikation und Kohlenstoffatomkreislauf, vergleichen alternative Darstellungen und prüfen gezielt deren Aussagekraft und Grenzen."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 10,
+      "competence": "beantworten biologische Fragestellungen, indem sie vorgegebene und selbst recherchierte, auch digitale Quellen situations- und adressatengerecht auswerten.",
+      "lessons": [
+        "b9-quellen-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion übt an vorgegebenen Fachinformationen und Quellenbeispielen die Prüfung von Urheber, Belegbasis, Aktualität und Adressatenbezug.",
+      "in_class": "Die eigenständige Internet- und Literaturrecherche sowie das situations- und adressatengerechte Präsentieren der Ergebnisse geschehen im Unterricht."
+    },
+    {
+      "lb": 1,
+      "section": "B9 Lernbereich 1: Erkenntnisse gewinnen – kommunizieren – bewerten",
+      "position": 11,
+      "competence": "bewerten selbständig biologische Sachverhalte und Folgen menschlichen Handelns, indem sie Pro- und Kontra-Argumente formulieren und diese abwägen, um Handlungsoptionen zu entwickeln. Dabei berücksichtigen sie auch die Notwendigkeit des Einbezugs vielfältiger Gesichtspunkte bei der Urteilsfindung.",
+      "lessons": [
+        "b9-quellen-bewerten",
+        "b9-reproduktionsdiagnostik",
+        "b9-gentechnik",
+        "b9-bodenschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Mehrperspektivische Fallwerkstätten und zweistufige Schreibaufgaben trainieren das Abwägen von Pro- und Kontra-Argumenten bei Pränataldiagnostik, Gentechnik und Bodenschutz."
+    },
+    {
+      "lb": 2,
+      "section": "B9 Lernbereich 2: Mikroorganismen in der Biotechnologie",
+      "position": 1,
+      "competence": "erklären die biotechnologische Nutzbarkeit von Mikroorganismen, indem sie deren Besonderheiten im Grundbauplan, bei der Fortpflanzung und im Stoffwechsel beschreiben.",
+      "lessons": [
+        "b9-prokaryoten-pilze",
+        "b9-gaerung-atmung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen grenzen prokaryotische Bakterienzellen von Hefen und Schimmelpilzen ab, modellieren Zweiteilung und exponentielles Wachstum sowie Gärungs- und Biogasprozesse im Bioreaktor."
+    },
+    {
+      "lb": 2,
+      "section": "B9 Lernbereich 2: Mikroorganismen in der Biotechnologie",
+      "position": 2,
+      "competence": "erklären die Bedeutung von Mikroorganismen beim Lebensmittelverderb anhand des Stoffwechsels, der Fortpflanzung und der Ausbreitung von Mikroorganismen und leiten daraus Verhaltensweisen zur Lebensmittelhygiene ab.",
+      "lessons": [
+        "b9-lebensmittelhygiene"
+      ],
+      "status": "implemented",
+      "evidence": "Kühlketten-Labor und Hygienewerkstatt verbinden Vermehrungsrate, Übertragungswege und Überdauerungsstadien mit konkreten Regeln zu Kühlung, Mindesthaltbarkeit und Küchenhygiene."
+    },
+    {
+      "lb": 2,
+      "section": "B9 Lernbereich 2: Mikroorganismen in der Biotechnologie",
+      "position": 3,
+      "competence": "erklären die Wirkungsweise verschiedener Konservierungsmethoden und vergleichen die Auswirkung dieser Methoden auf die Lebensmittelqualität.",
+      "lessons": [
+        "b9-konservierung"
+      ],
+      "status": "implemented",
+      "evidence": "Das Konservierungslabor vergleicht physikalische, chemische und biologische Haltbarmachungsverfahren direkt hinsichtlich Hemmwirkung, Vitaminerhalt, Geschmack und Energiebedarf."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.1 Speicherung und Realisierung genetischer Information",
+      "position": 1,
+      "competence": "erklären verschiedene Funktionen von Proteinen im Organismus anhand ihrer strukturellen Vielfalt.",
+      "lessons": [
+        "b9-proteine"
+      ],
+      "status": "implemented",
+      "evidence": "Ein Aminosäure-Faltungsmodell verdeutlicht, wie unterschiedliche Aminosäureabfolgen spezifische Raumstrukturen erzeugen und so Enzyme, Transport-, Bau- und Abwehrproteine ermöglichen."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.1 Speicherung und Realisierung genetischer Information",
+      "position": 2,
+      "competence": "beschreiben ein Modell der DNA und erklären anhand dieses Modells die Zusammenhänge zwischen ihrer Struktur und ihrer Funktion als Informationsspeicher.",
+      "lessons": [
+        "b9-dna-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Das interaktive DNA-Basenlabor macht das Doppelhelix-Grundmodell mit Zucker-Phosphat-Rückgrat, komplementärer Basenpaarung (A–T, G–C) und Basensequenz als Informationsspeicher begreifbar."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.1 Speicherung und Realisierung genetischer Information",
+      "position": 3,
+      "competence": "erklären das Prinzip der Bildung von Proteinen durch die Proteinbiosynthese und die Rolle der Proteine bei der Merkmalsausbildung.",
+      "lessons": [
+        "b9-proteinbiosynthese"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vermittelt das Grundprinzip von DNA-Abschrift über Boten-RNA bis zur Aminosäurekette am Ribosom und zeigt im Genwirkketten-Labor, wie Enzyme Merkmale ausprägen."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.2 Organisation und Vervielfältigung genetischer Information",
+      "position": 4,
+      "competence": "vergleichen die Organisation des genetischen Materials bei Pro- und Eukaryoten.",
+      "lessons": [
+        "b9-chromosomen"
+      ],
+      "status": "implemented",
+      "evidence": "Schaubild und Vergleichswerkstatt stellen ringförmiges Bakterienchromosom und Plasmide dem eukaryotischen Zellkern mit homologen Chromosomenpaaren, Autosomen und Gonosomen gegenüber."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.2 Organisation und Vervielfältigung genetischer Information",
+      "position": 5,
+      "competence": "erklären die Bedeutung der Replikation von DNA und stellen den Ablauf mithilfe eines einfachen DNA-Modells dar.",
+      "lessons": [
+        "b9-replikation"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erläutert die Bedeutung der Erbgutverdopplung vor der Zellteilung, verfolgt die Entwindung und komplementäre Neusynthese im Modell und unterscheidet Ein- und Zwei-Chromatid-Chromosomen."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.2 Organisation und Vervielfältigung genetischer Information",
+      "position": 6,
+      "competence": "beschreiben die Phasen des Zellzyklus und erklären seine biologische Bedeutung für Wachstum, Reparatur und ungeschlechtliche Fortpflanzung.",
+      "lessons": [
+        "b9-zellzyklus-mitose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Mitose-Labor durchläuft Interphase, Chromatidentrennung und Zellteilung und verknüpft die identische Weitergabe des Erbguts mit Wachstum, Reparatur und ungeschlechtlicher Fortpflanzung."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.3 Veränderung und Neukombination genetischer Information",
+      "position": 7,
+      "competence": "beschreiben das Prinzip der Meiose zur Bildung von Keimzellen und erklären die Bedeutung dieses Prozesses für die geschlechtliche Fortpflanzung und die genetische Vielfalt.",
+      "lessons": [
+        "b9-meiose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Meiose- und Neukombinationslabor zeigt die Reduktionsteilung zu haploiden Keimzellen sowie die zufällige Verteilung homologer Chromosomen bei Meiose und Befruchtung."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.3 Veränderung und Neukombination genetischer Information",
+      "position": 8,
+      "competence": "erklären Genommutationen beim Menschen als Folge von Fehlern bei der Meiose.",
+      "lessons": [
+        "b9-genommutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Das Karyogramm-Labor simuliert Fehlverteilungen ganzer Chromosomen in der Meiose und zeigt am menschlichen Karyogramm, wie Trisomie 21 entsteht."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.3 Veränderung und Neukombination genetischer Information",
+      "position": 9,
+      "competence": "unterscheiden im Kontext von Genommutationen zwischen einer Änderung des Phänotyps und einer Krankheit.",
+      "lessons": [
+        "b9-genommutationen"
+      ],
+      "status": "implemented",
+      "evidence": "Lektionstext, Fallwerkstatt und Reflexionsaufgaben arbeiten sensibel heraus, warum eine abweichende Chromosomenzahl phänotypische Merkmale verändert, eine Veränderung des Phänotyps aber nicht pauschal mit Krankheit gleichzusetzen ist."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.3 Veränderung und Neukombination genetischer Information",
+      "position": 10,
+      "competence": "bewerten medizinische, soziale und ethische Aspekte der reproduktionsmedizinischen Diagnostik, um an gesellschaftlichen Diskussionen aktiv teilnehmen zu können.",
+      "lessons": [
+        "b9-reproduktionsdiagnostik"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion erklärt nicht-invasive und invasive pränatale Diagnostik sowie Präimplantationsdiagnostik nach deutschem Recht und lässt medizinische, soziale und ethische Sichtweisen abwägen."
+    },
+    {
+      "lb": 3,
+      "section": "B9 3.3 Veränderung und Neukombination genetischer Information",
+      "position": 11,
+      "competence": "erläutern die prinzipielle Verfahrensweise zur technischen Neukombination von Erbinformationen und bewerten durch sie geschaffene Möglichkeiten unter medizinischen, gesellschaftlichen und ethischen Aspekten.",
+      "lessons": [
+        "b9-gentechnik"
+      ],
+      "status": "implemented",
+      "evidence": "Das Plasmid-Labor modelliert Isolierung, Schnitt, Einbau von Fremd-DNA und Selektion transgener Bakterien; Werkstatt und Schreibaufgaben prüfen medizinische, ökologische und ethische Fragen."
+    },
+    {
+      "lb": 4,
+      "section": "B9 Lernbereich 4: Evolution",
+      "position": 1,
+      "competence": "beschreiben die Stammesgeschichte der Lebewesen als fortlaufendes Evolutionsgeschehen, das mithilfe von naturwissenschaftlichen Befunden belegt werden kann.",
+      "lessons": [
+        "b9-evolutionsbelege"
+      ],
+      "status": "implemented",
+      "evidence": "Das Fossilien- und Brückentierlabor untersucht fossile Abstammungsreihen und den Mosaikbau des Archaeopteryx als empirische Belege für kontinuierlichen evolutionären Wandel."
+    },
+    {
+      "lb": 4,
+      "section": "B9 Lernbereich 4: Evolution",
+      "position": 2,
+      "competence": "erklären die Entstehung einer heute lebenden Art als evolutionären Prozess, indem sie deren stammesgeschichtliche Entwicklung auf die Wirkung der Evolutionsfaktoren zurückführen.",
+      "lessons": [
+        "b9-evolutionsfaktoren"
+      ],
+      "status": "implemented",
+      "evidence": "Das Selektionslabor zeigt über Generationen, wie genetische Variabilität und Selektionsdruck im Zusammenspiel neue Merkmalsverteilungen einer Population hervorbringen."
+    },
+    {
+      "lb": 4,
+      "section": "B9 Lernbereich 4: Evolution",
+      "position": 3,
+      "competence": "erklären Angepasstheiten an die jeweiligen biotischen und abiotischen Umweltfaktoren als Selektionsvorteil.",
+      "lessons": [
+        "b9-selektionsvorteil"
+      ],
+      "status": "implemented",
+      "evidence": "An biotischen und abiotischen Umweltfaktoren wie Tarnung, Klima oder Räuberdruck prüft die Lektion, warum ein Merkmal erst im jeweiligen Lebensraum zum Selektionsvorteil wird."
+    },
+    {
+      "lb": 4,
+      "section": "B9 Lernbereich 4: Evolution",
+      "position": 4,
+      "competence": "erklären die Bedeutung der geographischen Isolation für die Entstehung der biologischen Vielfalt.",
+      "lessons": [
+        "b9-isolation-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Das Artbildungslabor unterbricht den Genfluss durch geographische Barrieren, lässt Teilpopulationen getrennt evolvieren und erklärt so die Entstehung neuer Arten und biologischer Vielfalt."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.1 Aktive Bewegung",
+      "position": 1,
+      "competence": "vergleichen das Skelett und den Bewegungsapparat von Insekten mit denen von Wirbeltieren und ggf. mit denen einer weiteren Gruppe der Wirbellosen hinsichtlich ihrer Angepasstheiten. Dabei identifizieren sie typische Merkmale der jeweiligen Gruppen und beschreiben die beobachtete Vielfalt unter dem Blickwinkel einer evolutionären Angepasstheit.",
+      "lessons": [
+        "b9-skelett-bewegung"
+      ],
+      "status": "implemented",
+      "evidence": "Das Skelett- und Hebellabor vergleicht das gegliederte Chitin-Außenskelett der Insekten mit dem Wirbeltier-Innenskelett und dem Hydroskelett des Regenwurms als Angepasstheiten."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.1 Aktive Bewegung",
+      "position": 2,
+      "competence": "vergleichen die Angepasstheit der aktiven Bewegung bei Insekten an verschiedene Lebensräume.",
+      "lessons": [
+        "b9-fortbewegung-lebensraeume"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Lauf-, Sprung-, Grab-, Schwimm- und Sammelbeine sowie Insektenflügel in Luft, Wasser und Boden und verbindet Bauprinzipien mit einheimischer Formenkenntnis."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.2 Stoffwechsel: Stoff- und Energieumwandlung",
+      "position": 3,
+      "competence": "vergleichen Vertreter der Insekten mit Wirbeltieren und ggf. Vertretern einer weiteren Gruppe der Wirbellosen hinsichtlich ihrer Angepasstheiten zum Stofftransport und -austausch. Dabei identifizieren sie typische Merkmale der jeweiligen Gruppen und beschreiben die beobachtete Vielfalt unter dem Blickwinkel einer evolutionären Angepasstheit.",
+      "lessons": [
+        "b9-stofftransport-atmung"
+      ],
+      "status": "implemented",
+      "evidence": "Schaubild und Zuordnungswerkstatt vergleichen das Tracheensystem und den offenen Blutkreislauf der Insekten mit der Hautatmung des Regenwurms sowie Kiemen/Lungen und geschlossenem Kreislauf bei Wirbeltieren."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.2 Stoffwechsel: Stoff- und Energieumwandlung",
+      "position": 4,
+      "competence": "vergleichen die Angepasstheiten der Mundwerkzeuge bei Insekten an verschiedene Nahrungsquellen und schätzen die Auswirkungen dieser Nutzung unterschiedlicher Nahrungsquellen auf den Menschen ab.",
+      "lessons": [
+        "b9-mundwerkzeuge"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt vier Mundwerkzeugtypen verschiedenen Nahrungsquellen gegenüber und wägt positive (Bestäubung, Zersetzung) und negative Folgen (Krankheitsübertragung, Erntefraß) für den Menschen ab."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.3 Fortpflanzung, Wachstum und Individualentwicklung",
+      "position": 5,
+      "competence": "vergleichen Vertreter der Insekten untereinander, mit Vertretern der Wirbeltiere und ggf. mit Vertretern weiterer Gruppen der Wirbellosen hinsichtlich ihrer Fortpflanzung. Dabei identifizieren sie typische Merkmale der jeweiligen Gruppen und beschreiben die beobachtete Vielfalt unter dem Blickwinkel einer evolutionären Angepasstheit.",
+      "lessons": [
+        "b9-fortpflanzung-metamorphose"
+      ],
+      "status": "implemented",
+      "evidence": "Verglichen werden zweigeschlechtliche Fortpflanzung und Parthenogenese bei Insekten mit Wirbeltieren sowie Zwittrigkeit beim Regenwurm und Knospung beim Süßwasserpolypen."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.3 Fortpflanzung, Wachstum und Individualentwicklung",
+      "position": 6,
+      "competence": "vergleichen Vertreter der Insekten untereinander und mit Vertretern der Wirbeltiere hinsichtlich ihrer Individualentwicklung. Dabei identifizieren sie typische Merkmale der jeweiligen Gruppen und beschreiben die beobachtete Vielfalt unter dem Blickwinkel einer evolutionären Angepasstheit.",
+      "lessons": [
+        "b9-fortpflanzung-metamorphose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Metamorphose-Labor verknüpft Häutung sowie allmähliche und vollkommene Verwandlung unter dem Einfluss von Häutungs- und Juvenilhormon mit den Entwicklungsmustern der Wirbeltiere."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.4 Informationsaufnahme, Informationsverarbeitung und Reaktion",
+      "position": 7,
+      "competence": "vergleichen das Nervensystem von Insekten mit dem von Wirbeltieren und ggf. dem Nervensystem von Vertretern einer weiteren Gruppe der Wirbellosen. Dabei identifizieren sie typische Merkmale der jeweiligen Gruppen und beschreiben die beobachtete Vielfalt unter dem Blickwinkel einer evolutionären Angepasstheit.",
+      "lessons": [
+        "b9-nerven-sinne-kommunikation"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion kontrastiert das bauchseitige Strickleiternervensystem und die geringere Zentralisation bei Insekten und Ringelwürmern mit dem rückenseitigen Nervensystem der Wirbeltiere."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.4 Informationsaufnahme, Informationsverarbeitung und Reaktion",
+      "position": 8,
+      "competence": "vergleichen Vertreter der Insekten mit Wirbeltieren hinsichtlich ihrer Sinnesorgane und Sinnesleistungen.",
+      "lessons": [
+        "b9-nerven-sinne-kommunikation"
+      ],
+      "status": "implemented",
+      "evidence": "Das Facettenaugen-Labor vergleicht Einzelaugen-Auflösung, Bewegungssehen und UV-Farbensehen der Honigbiene direkt mit dem Linsenauge und Farbsehen der Wirbeltiere."
+    },
+    {
+      "lb": 5,
+      "section": "B9 5.4 Informationsaufnahme, Informationsverarbeitung und Reaktion",
+      "position": 9,
+      "competence": "erklären die Bedeutung verschiedener Signale zur inner- und zwischenartlichen Kommunikation bei Insekten.",
+      "lessons": [
+        "b9-nerven-sinne-kommunikation"
+      ],
+      "status": "implemented",
+      "evidence": "Schaubild, Werkstatt und Aufgaben erläutern Mimese, Mimikry, Warntrachten, Pheromone sowie akustische und taktile Signale bis hin zur Kommunikation im Insektenstaat."
+    },
+    {
+      "lb": 6,
+      "section": "B9 Lernbereich 6: Ökosystem Boden",
+      "position": 1,
+      "competence": "untersuchen Boden, protokollieren die Ergebnisse ggf. mithilfe digitaler Medien und erkunden so das Biotop und die Biozönose des Bodens.",
+      "lessons": [
+        "b9-boden-biotop"
+      ],
+      "status": "supported",
+      "evidence": "Das Bodenwasser-Labor vergleicht Sand-, Lehm- und Tonboden hinsichtlich Korngröße, Porenraum und Wasserkapazität; das Profil-Schaubild erläutert Bodenhorizonte und Bodentiere.",
+      "in_class": "Das Graben und Untersuchen echter Bodenproben im Gelände sowie die digitale Protokollierung der eigenen Messwerte bleiben Teil des Unterrichts."
+    },
+    {
+      "lb": 6,
+      "section": "B9 Lernbereich 6: Ökosystem Boden",
+      "position": 2,
+      "competence": "stellen den Stoff- und Energiefluss innerhalb der Biozönose des Bodens dar und beschreiben die Humusbildung und Mineralisierung als zeitliche Veränderung.",
+      "lessons": [
+        "b9-humus-kohlenstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Nahrungsnetz und Stoffkreislauf-Labor verdeutlichen den gerichteten Energiefluss sowie die Arbeitsteilung von Regenwürmern und stoffwechselvielfältigen Bakterien bei Humusbildung und Mineralisierung."
+    },
+    {
+      "lb": 6,
+      "section": "B9 Lernbereich 6: Ökosystem Boden",
+      "position": 3,
+      "competence": "stellen einen einfachen Kohlenstoffatomkreislauf als Wechselwirkungen zwischen Organismen und zwischen Organismen und unbelebter Materie dar.",
+      "lessons": [
+        "b9-humus-kohlenstoff"
+      ],
+      "status": "implemented",
+      "evidence": "Das Kohlenstoffkreislauf-Labor verknüpft atmosphärisches Kohlenstoffdioxid, Produzenten, Konsumenten und Destruenten zu einem geschlossenen Stoffkreislauf im Bodenökosystem."
+    },
+    {
+      "lb": 6,
+      "section": "B9 Lernbereich 6: Ökosystem Boden",
+      "position": 4,
+      "competence": "beurteilen die Bedeutung des Bodens für eine nachhaltige Produktion von Lebensmitteln, charakterisieren Gefahren für dieses Ökosystem durch die komplexe Verkettung menschlicher Einflüsse und sind sich dabei der Folgen für die Menschen bewusst.",
+      "lessons": [
+        "b9-bodenschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Die Abschlusslektion stellt landwirtschaftliche Nutzung und Trinkwasserfilterung Gefährdungen durch Versiegelung, Verdichtung, Erosion, Überdüngung und Schadstoffe gegenüber und begründet nachhaltige Schutzmaßnahmen."
+    }
+  ]
+}

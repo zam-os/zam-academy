@@ -1,0 +1,113 @@
+{
+  "stages": [
+    {
+      "id": "fabel",
+      "title": "Übergangslektüre",
+      "subtitle": "Phaedrus · Fabel, Dialog und Moral",
+      "icon": "≈",
+      "hue": 173
+    },
+    {
+      "id": "macht",
+      "title": "Macht und Politik",
+      "subtitle": "Nepos, Caesar und Sueton · Perspektiven auf Geschichte",
+      "icon": "⌖",
+      "hue": 26
+    },
+    {
+      "id": "spott",
+      "title": "Spott mit spitzer Feder",
+      "subtitle": "Martial · Pointe, Metrik und Wirkung",
+      "icon": "✦",
+      "hue": 319
+    },
+    {
+      "id": "woerter",
+      "title": "Wortschatz",
+      "subtitle": "Wortfamilien, Wendungen und Wörterbuch",
+      "icon": "Aa",
+      "hue": 215
+    },
+    {
+      "id": "satz",
+      "title": "Formen- und Satzlehre",
+      "subtitle": "Historisches Präsens · indirekte Rede · Wiederholung",
+      "icon": "↳",
+      "hue": 255
+    },
+    {
+      "id": "methode",
+      "title": "Methodik",
+      "subtitle": "Lesen, übersetzen und Ergebnisse sichern",
+      "icon": "✓",
+      "hue": 133
+    }
+  ],
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 9 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein"
+    },
+    {
+      "id": "phaedrus",
+      "label": "Phaedrus · Fabulae 1,1 (Perseus)",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0975.phi001.perseus-lat2%3A1.1/"
+    },
+    {
+      "id": "nepos",
+      "label": "Nepos · Hannibal (Latin Library)",
+      "url": "https://www.ancienttexts.org/library/latinlibrary/nep.han.html"
+    },
+    {
+      "id": "caesar",
+      "label": "Caesar · De bello Gallico, Buch 1",
+      "url": "https://www.thelatinlibrary.com/caesar/gall1.shtml"
+    },
+    {
+      "id": "alesia",
+      "label": "Caesar · De bello Gallico, Buch 7",
+      "url": "https://www.thelatinlibrary.com/caesar/gall7.shtml"
+    },
+    {
+      "id": "sueton",
+      "label": "Sueton · Divus Iulius (Université Grenoble Alpes)",
+      "url": "https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm"
+    },
+    {
+      "id": "rabe",
+      "label": "Phaedrus · Fabulae 1,13 (Universität Basel)",
+      "url": "https://performance.unibas.ch/texte/Corvus.html"
+    },
+    {
+      "id": "nepos-de",
+      "label": "Nepos · Hannibal, lateinisch und deutsch (E. Gottwein)",
+      "url": "https://www.gottwein.de/Lat/nepos/hann01.php"
+    },
+    {
+      "id": "martial",
+      "label": "Martial · Epigrammata, Buch 1 (Wikisource)",
+      "url": "https://la.wikisource.org/wiki/Epigrammaton_liber_I"
+    },
+    {
+      "id": "zaehne",
+      "label": "Martial · Epigrammata 5,43 (Musisque Deoque)",
+      "url": "https://www.mqdq.it/testo/testo/codice/MART%7Cep05%7C043"
+    },
+    {
+      "id": "brown",
+      "label": "Tom Brown · Doctor Fell (University of Toronto)",
+      "url": "https://rpo.library.utoronto.ca/content/doctor-fell"
+    },
+    {
+      "id": "turner",
+      "label": "J. M. W. Turner · Hannibal in den Alpen (Tate)",
+      "url": "https://www.tate.org.uk/art/artworks/turner-snow-storm-hannibal-and-his-army-crossing-the-alps-n00490"
+    },
+    {
+      "id": "turner-repro",
+      "label": "Bildnachweis · Web Gallery of Art / Wikimedia Commons (gemeinfrei)",
+      "url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm,_Hannibal_and_his_Army_Crossing_the_Alps_-_WGA23167.jpg"
+    }
+  ]
+}
