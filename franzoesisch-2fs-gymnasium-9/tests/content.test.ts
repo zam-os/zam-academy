@@ -275,9 +275,12 @@ describe("review fixes: cards, texts and workshops", () => {
 		expect(text("f9-indefinis")).toContain("tout");
 		expect(text("f9-amitie-22-janvier")).toContain("1963");
 		expect(text("f9-amitie-22-janvier")).toContain("Élysée-Vertrag");
-		expect(text("f9-conseils-conditions")).not.toContain(
-			"Si tu es fatigué, tu devrais dormir",
-		);
+		// No learner-facing string anywhere (paragraphs, material, practice,
+		// tasks, workshops, cell) may teach si + présent with a conditionnel
+		// main clause; advice is taught without si, si follows types I-III.
+		const siAdvice = /\bsi tu\b[^.!?]*\b(devrais|pourrais)\b/i;
+		expect(JSON.stringify(LESSONS)).not.toMatch(siAdvice);
+		expect(JSON.stringify(cell)).not.toMatch(siAdvice);
 		expect(text("f9-lecture-jeunesse")).toContain("suspense");
 		expect(text("f9-lecture-jeunesse")).toContain("[sys.pɑ̃s]");
 		expect(text("f9-film-vlog")).toContain("Lautschrift");

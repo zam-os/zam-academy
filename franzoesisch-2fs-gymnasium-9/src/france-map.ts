@@ -95,7 +95,7 @@ const path = (points: readonly MapPoint[]) =>
 export type MapFocus = "strasbourg" | "suisse" | "versailles";
 const FOCUS_MARKERS: Record<MapFocus, string> = {
 	strasbourg:
-		'<g data-map-focus-marker="strasbourg"><circle cx="430" cy="105" r="7" class="focus-pin"/><text x="440" y="100">Strasbourg</text><text x="400" y="80">Grand Est</text><text x="452" y="130">Deutschland →</text></g>',
+		'<g data-map-focus-marker="strasbourg"><circle cx="382" cy="118" r="7" class="focus-pin"/><text x="296" y="112">Strasbourg</text><text x="322" y="88">Grand Est</text><text x="398" y="142">Deutschland →</text></g>',
 	suisse:
 		'<g data-map-focus-marker="suisse"><rect x="400" y="250" width="90" height="55" class="focus-region"/><text x="408" y="275">Suisse</text><text x="408" y="292">Suisse romande (Ouest)</text><circle cx="420" cy="262" r="5" class="focus-pin"/><text x="428" y="258">Genève</text></g>',
 	versailles:

@@ -779,10 +779,10 @@
       "5"
     ],
     "paragraphs": [
-      "Du arbeitest in dieser Lektion an einem klaren Ziel: ratschläge und Bedingungen im Alltag verbinden. Ratschläge gibst du höflich im conditionnel présent, ganz ohne si: Tu devrais te reposer. Tu pourrais essayer. Mit si-Sätzen verbindest du Bedingung und Folge: Tu devrais dormir, wenn du müde bist: Tu es fatigué? Tu devrais te reposer. So bleibst du freundlich und klar, auch im Konflikt. Wiederhole die Formen laut und vergleiche sie mit dem Material, bevor du selbst schreibst.",
+      "Du arbeitest in dieser Lektion an einem klaren Ziel: ratschläge und Bedingungen im Alltag verbinden. Ratschläge gibst du höflich im conditionnel présent, ganz ohne si: Tu devrais te reposer. Tu pourrais essayer. Echte Bedingungen formulierst du getrennt nach den si-Typen I bis III aus der vorigen Lektion. So bleibst du freundlich und klar, auch im Konflikt. Wiederhole die Formen laut und vergleiche sie mit dem Material, bevor du selbst schreibst.",
       "Beispiel: Tu es fatigué? Tu devrais te reposer. Tu pourrais aussi parler avec un ami. Ein Ratschlag steht hier bewusst ohne si: devrais und pourrais im conditionnel présent klingen freundlich statt befehlend. Gib danach einer Freundin oder einem Freund zwei Ratschläge zu Stress, Schlaf und Lernen – ganz ohne si-Satz."
     ],
-    "material": "Conseils pour Karim : Si tu es fatigué, tu devrais te coucher tôt. Tu pourrais aussi demander de l'aide à ton professeur et tu devrais parler calmement avec ton ami.",
+    "material": "Conseils pour Karim : Tu es fatigué ? Tu devrais te coucher tôt. Tu pourrais aussi demander de l'aide à ton professeur et tu devrais parler calmement avec ton ami.",
     "materialLabel": "Eigenes französisches Übungsmaterial · erfundene Personen und Angaben",
     "materialLanguage": "fr",
     "sourceIds": [
@@ -808,7 +808,7 @@
         "feedback": "devoir im conditionnel: tu devrais."
       },
       {
-        "prompt": "Si tu es fatigué, tu ___ dormir. (Ratschlag)",
+        "prompt": "Tu es fatigué, tu ___ dormir tôt. (Ratschlag)",
         "answers": [
           "devrais"
         ],
@@ -826,10 +826,10 @@
         ]
       },
       "2": {
-        "prompt": "Ein Freund streitet sich mit seiner Schwester. Schreibe ihm eine kurze Nachricht mit zwei si-Sätzen und zwei Ratschlägen zur Versöhnung.",
-        "model": "Si tu es en colère, tu devrais respirer calmement. Tu pourrais écouter ta sœur et, si tu as tort, tu devrais t'excuser.",
+        "prompt": "Ein Freund streitet sich mit seiner Schwester. Schreibe ihm eine kurze Nachricht mit zwei Ratschlägen zur Versöhnung und einem echten si-Satz (Typ I).",
+        "model": "Tu es en colère ? Tu devrais respirer calmement. Tu pourrais écouter ta sœur. Si tu as tort, excuse-toi calmement.",
         "criteria": [
-          "Ich verbinde Bedingung und Ratschlag.",
+          "Ich gebe Ratschläge ohne si und einen si-Satz nach Typ I.",
           "Ich schlage Versöhnung vor.",
           "Der Ton bleibt freundlich."
         ]
@@ -1660,7 +1660,7 @@
       "Du arbeitest in dieser Lektion an einem klaren Ziel: informationen, Gedanken und Ratschläge schriftlich darlegen. In persönlichen Briefen und E-Mails legst du Informationen, Gedanken, Bedingungen und Ratschläge dar. Du beginnst mit einer passenden Anrede (Salut, Chère Léa), nutzt Konnektoren wie d'abord, ensuite und parce que und schließt mit einer Grußformel wie À bientôt oder Amitiés. Wiederhole die neuen Formen laut und vergleiche sie mit dem Material, bevor du selbst schreibst oder sprichst.",
       "Beispiel: Salut Léa, tu devrais visiter la cathédrale, c'est magnifique. À bientôt, ton ami Max. Eine freundschaftliche E-Mail verbindet Nachricht und Ratschlag: Anrede mit Salut, Ratschlag mit tu devrais, Schluss mit À bientôt oder Amitiés. Schreibe eine kurze E-Mail an eine Austauschpartnerin oder einen Austauschpartner."
     ],
-    "material": "E-mail de Max : Salut Léa, j'ai une idée pour ton voyage. Si tu vas à Strasbourg, tu devrais visiter la cathédrale et le Parlement européen. Ensuite, tu pourrais goûter une tarte flambée. À bientôt !",
+    "material": "E-mail de Max : Salut Léa, j'ai une idée pour ton voyage. Si tu vas à Strasbourg, visite la cathédrale et le Parlement européen. Ensuite, tu pourrais goûter une tarte flambée. À bientôt !",
     "materialLabel": "Eigenes französisches Übungsmaterial · erfundene Personen und Angaben",
     "materialLanguage": "fr",
     "sourceIds": [
@@ -1679,7 +1679,7 @@
     "takeaway": "Brief/E-Mail: Anrede, Gedanken und Ratschläge mit Konnektoren verbinden, mit À bientôt oder Amitiés schließen.",
     "practice": [
       {
-        "prompt": "Si tu viens, tu ___ visiter la cathédrale. (Ratschlag)",
+        "prompt": "Tu viens chez nous ? Tu ___ visiter le centre-ville. (Ratschlag)",
         "answers": [
           "devrais"
         ],
@@ -1696,7 +1696,7 @@
     "tasks": {
       "1": {
         "prompt": "Schreibe eine kurze E-Mail an einen Freund mit zwei Ratschlägen für seinen Besuch in deiner Stadt.",
-        "model": "Salut Paul, si tu viens chez nous, tu devrais visiter le centre-ville. Tu pourrais aussi goûter notre spécialité. À bientôt !",
+        "model": "Salut Paul, tu viens chez nous ? Tu devrais visiter le centre-ville. Tu pourrais aussi goûter notre spécialité. À bientôt !",
         "criteria": [
           "Ich nutze eine Anrede.",
           "Ich gebe zwei Ratschläge.",

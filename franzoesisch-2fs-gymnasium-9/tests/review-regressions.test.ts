@@ -5,6 +5,7 @@ import {
 	FRANCE_CITIES,
 	FRANCE_LAND,
 	FRANCE_RIVERS,
+	renderFranceMap,
 	type MapPoint,
 } from "../src/france-map";
 import { clockLabel } from "../src/workshop";
@@ -82,6 +83,17 @@ describe("map meaning survives schematic simplification", () => {
 		expect(
 			lineDistance(FRANCE_CITIES.marseille.pin, FRANCE_RIVERS.rhone.points),
 		).toBeGreaterThan(20);
+	});
+	it("keeps the Strasbourg focus pin and its Grand Est label on land", () => {
+		const svg = renderFranceMap("strasbourg");
+		const pin = svg.match(/data-map-focus-marker="strasbourg"><circle cx="([\d.]+)" cy="([\d.]+)"/);
+		expect(pin).not.toBeNull();
+		expect(onLand([Number(pin![1]), Number(pin![2])])).toBe(true);
+		for (const label of ["Strasbourg", "Grand Est"]) {
+			const at = svg.match(new RegExp(`<text x="([\\d.]+)" y="([\\d.]+)">${label}</text>`));
+			expect(at, label).not.toBeNull();
+			expect(onLand([Number(at![1]), Number(at![2])]), label).toBe(true);
+		}
 	});
 	it("keeps city labels beside their pins and river labels beside their lines, on land", () => {
 		for (const city of Object.values(FRANCE_CITIES)) {
