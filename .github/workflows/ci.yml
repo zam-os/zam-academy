@@ -560,3 +560,5 @@ jobs:
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-8/scripts/validate-cell.mjs
       - name: Move the three approved Englisch 9 Gymnasium (1. Fremdsprache) histories and preserve both cards on conflict
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-9/scripts/validate-migration.mjs
+      - name: Validate approved migration for biologie-gymnasium-9
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-9/scripts/validate-migration.mjs

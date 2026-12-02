@@ -1,0 +1,844 @@
+[
+  {
+    "id": "b9-proteine",
+    "lb": 3,
+    "title": "Proteine: Vielfalt aus Aminosäuren und Funktionen",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Muskelfasern, Verdauungsenzyme, Antikörper und Hautfarbstoff-Hersteller bestehen alle aus Proteinen – wie schafft es die Zelle, aus demselben Grundbaukasten völlig verschiedene Werkzeuge zu bauen?",
+    "paragraphs": [
+      "Proteine sind lange Kettenmoleküle aus bis zu zwanzig verschiedenen Aminosäuren als Grundbausteinen. Ähnlich wie aus denselben 26 Buchstaben Millionen Wörter mit völlig unterschiedlicher Bedeutung entstehen, bestimmt allein die Reihenfolge (Sequenz) und Länge der verknüpften Aminosäuren, wie sich die Kette zusammenfaltet.",
+      "Die Anziehungskräfte zwischen verschiedenen Seitenresten der Aminosäuren falten jede Kette in eine ganz bestimmte, einzigartige dreidimensionale Raumstruktur. Schon der Austausch einer einzigen Aminosäure an einer wichtigen Stelle kann diese Form leicht verändern und die Wirkung des gesamten Proteins beeinflussen.",
+      "Erst diese räumliche Gestalt legt die Aufgabe im Körper fest: Bauproteine wie Keratin und Kollagen geben Haaren, Nägeln und Gewebe Festigkeit; Muskelproteine ermöglichen Bewegung; Transportproteine wie Hämoglobin befördern Sauerstoff im Blut; Abwehrproteine (Antikörper) erkennen Krankheitserreger nach dem Schlüssel-Schloss-Prinzip; und Enzyme wirken als hochspezifische Biokatalysatoren, die chemische Reaktionen im Stoffwechsel überhaupt erst schnell genug ablaufen lassen."
+    ],
+    "example": "Ein kurzes Beispielpeptid aus nur 3 Positionen mit 20 möglichen Aminosäuren pro Stelle erlaubt bereits 20 · 20 · 20 = 8000 verschiedene Ketten. Bei typischen Proteinen aus 100 bis 500 Aminosäuren entsteht eine praktisch unermessliche Formenvielfalt.",
+    "takeaway": "Die Reihenfolge der zwanzig Aminosäuren bestimmt die dreidimensionale Faltung eines Proteins – und diese Raumstruktur entscheidet über seine spezifische Funktion als Enzym, Baustoff, Transport- oder Abwehrprotein.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["proteine"],
+    "lab": "protein",
+    "quiz": {
+      "question": "Was legt letztlich fest, welche Funktion ein Protein in der Zelle übernehmen kann?",
+      "answer": "Die Abfolge der Aminosäuren und die daraus entstehende dreidimensionale Raumstruktur.",
+      "wrong": [
+        "Ausschließlich das Gesamtgewicht der Zelle, in der das Protein liegt.",
+        "Die beliebige, stets identische Fadenform aller Kettenmoleküle."
+      ],
+      "explanation": "Die Aminosäuresequenz steuert die räumliche Faltung. Nur eine passende 3D-Form ermöglicht zum Beispiel das aktive Zentrum eines Enzyms oder das Andocken eines Antikörpers."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Struktur und Funktion von Proteinen zuordnen",
+      "instruction": "Ordne die biologischen Beispiele dem passenden Funktionstyp von Proteinen zu.",
+      "categories": ["Enzym (Biokatalysator)", "Bau- und Strukturprotein", "Transportprotein", "Abwehrprotein"],
+      "entries": [
+        {
+          "text": "Amylase im Speichel spaltet lange Stärkeketten rasch in kleinere Zuckerbausteine.",
+          "target": 0,
+          "feedback": "Enzyme beschleunigen Stoffwechselreaktionen mit passgenauem aktivem Zentrum."
+        },
+        {
+          "text": "Kollagenfasern im Bindegewebe und Keratin in Haaren verleihen Reißfestigkeit.",
+          "target": 1,
+          "feedback": "Faserförmige Strukturproteine stützen Zellen und Gewebe."
+        },
+        {
+          "text": "Hämoglobin in roten Blutzellen bindet Sauerstoff in der Lunge und gibt ihn im Muskel ab.",
+          "target": 2,
+          "feedback": "Transportproteine befördern Moleküle gezielt durch Blut oder Membranen."
+        },
+        {
+          "text": "Antikörper im Blut binden genau passende Oberflächenstrukturen eines Grippevirus.",
+          "target": 3,
+          "feedback": "Spezifische Bindungsstellen von Antikörpern markieren Eindringlinge."
+        }
+      ],
+      "conclusion": "Unterschiedliche Aminosäureabfolgen ergeben maßgeschneiderte Werkzeuge für nahezu alle Lebensprozesse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in drei Sätzen den Zusammenhang zwischen Aminosäuresequenz, Raumstruktur und Funktionsverlust bei hohem Fieber über 42 °C.",
+        "hints": [
+          "Was bestimmt die Faltung einer Aminosäurekette?",
+          "Was passiert mit schwachen Bindungen innerhalb des gefalteten Proteins bei zu großer Hitze?"
+        ],
+        "model": "Die Reihenfolge verschiedener Aminosäuren bestimmt über Anziehungs- und Abstoßungskräfte, zu welcher genauen dreidimensionalen Form sich ein Protein faltet. Diese Raumstruktur ist nötig, damit zum Beispiel ein Enzym seine Zielmoleküle nach dem Schlüssel-Schloss-Prinzip bindet. Steigt die Temperatur über 42 °C, zerstört die starke Wärmebewegung die Faltung (Denaturierung), und die lebenswichtigen Enzyme verlieren ihre Funktion.",
+        "criteria": [
+          "Ich verknüpfe Aminosäureabfolge mit der räumlichen Gestalt.",
+          "Ich erkläre die Bedeutung der Form für die spezifische Aufgabe.",
+          "Ich begründe den Funktionsverlust bei Hitze durch Zerstörung der Raumstruktur."
+        ]
+      },
+      "2": {
+        "prompt": "Ein bestimmtes Enzym besteht aus 200 Aminosäuren. An Position 64 wird durch eine Veränderung im Gen eine wasseranziehende gegen eine wasserabweisende Aminosäure ausgetauscht. Begründe, welche Folgen das haben kann.",
+        "hints": [
+          "Wie verändert sich die Faltung um Position 64?",
+          "Welche Auswirkung hat eine verformte Bindungstasche auf die Enzymreaktion?"
+        ],
+        "model": "Durch den Austausch einer Aminosäure ändern sich an dieser Stelle die Anziehungskräfte zur Umgebung und zu benachbarten Kettenabschnitten. Das Protein faltet sich daher unter Umständen anders, was besonders in der Nähe des aktiven Zentrums die genaue Passform für das Ausgangsmolekül verändert. Dadurch arbeitet das Enzym deutlich langsamer oder fällt vollständig aus.",
+        "criteria": [
+          "Ich erkläre veränderte Wechselwirkungen durch unterschiedliche Aminosäureeigenschaften.",
+          "Ich schließe auf eine mögliche Abweichung der räumlichen Faltung.",
+          "Ich übertrage dies nachvollziehbar auf die Aktivität des Enzyms."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-dna-modell",
+    "lb": 3,
+    "title": "DNA-Modell: Struktur und Informationsspeicher",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "In fast jeder Zelle liegt derselbe fadenförmige Bauplan für alle körpereigenen Proteine. Wie speichert ein chemisches Molekül wie die DNA Millionen Buchstaben Information haltbar und ablesbar?",
+    "paragraphs": [
+      "Die Desoxyribonukleinsäure (DNA) besteht im einfachen Modell aus zwei gegenläufigen, schraubenförmig gewundenen Einzelsträngen – einer Doppelhelix. Wie bei einer gedrehten Strickleiter bilden abwechselnde Zuckerbausteine (Desoxyribose) und Phosphatgruppen die beiden stabilen Außenholme (Zucker-Phosphat-Rückgrat).",
+      "Die Sprossen der Leiter werden aus je zwei organischen Basen gebildet, die ins Innere ragen: Adenin (A), Thymin (T), Guanin (G) und Cytosin (C). Jeweils ein Zucker, eine Phosphatgruppe und eine Base bilden zusammen einen Grundbaustein, ein Nukleotid. Die beiden Stränge halten durch schwache Wechselwirkungen (Wasserstoffbrücken) zwischen exakt zueinander passenden Paaren zusammen: Adenin paart stets mit Thymin (A–T), und Guanin paart stets mit Cytosin (G–C).",
+      "Diese komplementäre Basenpaarung hat zwei gewaltige Vorteile: Erstens lässt sich anhand eines Einzelstrangs der genaue Partnerstrang eindeutig ergänzen, was für Reparatur und Vervielfältigung entscheidend ist. Zweitens liegt die eigentliche genetische Information nicht in den überall gleichen Holmen, sondern allein in der genauen Reihenfolge der Basen (Basensequenz) – wie bei einer vierbuchstabigen Geheimschrift."
+    ],
+    "example": "Lautet ein kurzer Abschnitt auf einem DNA-Strang A–T–G–C–C–A–T, dann ergänzt das Gesetz der komplementären Basenpaarung auf dem gegenüberliegenden Strang zwingend die Sequenz T–A–C–G–G–T–A.",
+    "takeaway": "Die DNA ist eine Doppelhelix aus zwei Zucker-Phosphat-Holmen und komplementären Basenpaaren (A–T, G–C); die Reihenfolge der Basen speichert die genetische Information.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["dnaModell"],
+    "lab": "dna",
+    "quiz": {
+      "question": "Wie lauten die komplementären Basen auf dem Gegenstrang zu A–C–G–T–A?",
+      "answer": "T–G–C–A–T",
+      "wrong": [
+        "U–G–C–A–U",
+        "A–C–G–T–A"
+      ],
+      "explanation": "In der doppelsträngigen DNA paart immer Adenin (A) mit Thymin (T) und Guanin (G) mit Cytosin (C). Uracil (U) kommt in der DNA nicht vor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bauteile des DNA-Modells und ihre Aufgabe",
+      "instruction": "Ordne die Bestandteile der DNA ihrer Lage und Funktion zu.",
+      "categories": ["Äußeres Rückgrat (Holme)", "Innerer Informationsträger (Sprossen)", "Grundbaustein aus drei Teilen"],
+      "entries": [
+        {
+          "text": "Wechsel aus Zucker (Desoxyribose) und Phosphatgruppe gibt beiden Strängen festen Halt.",
+          "target": 0,
+          "feedback": "Die Zucker-Phosphat-Ketten bilden die tragenden Außenholme ohne Informationsunterschied."
+        },
+        {
+          "text": "Die komplementären Basenpaare Adenin–Thymin und Guanin–Cytosin bilden die Sprossen.",
+          "target": 1,
+          "feedback": "Ihre Abfolge entlang des Strangs verschlüsselt den genetischen Text."
+        },
+        {
+          "text": "Ein Nukleotid umfasst genau einen Zucker, eine Phosphatgruppe und eine organische Base.",
+          "target": 2,
+          "feedback": "Viele tausend Nukleotide hintereinander ergeben einen DNA-Einzelstrang."
+        },
+        {
+          "text": "Unterschiedliche Basensequenzen entlang der Sprossen bilden verschiedene Gene.",
+          "target": 1,
+          "feedback": "Allein die Basenabfolge codiert für unterschiedliche Proteine."
+        }
+      ],
+      "conclusion": "Gleichbleibendes Rückgrat außen und variable Basensequenz innen verbinden Stabilität mit unbegrenzter Speicherkapazität."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine DNA-Probe eines bestimmten Abschnitts enthält 30 % der Base Adenin (A). Ermittle schrittweise die prozentualen Anteile von Thymin (T), Guanin (G) und Cytosin (C) in dieser Doppelhelix.",
+        "hints": [
+          "Wie verhalten sich die Anteile von A und T in einer intakten Doppelhelix zueinander?",
+          "Wie viel Prozent bleiben gemeinsam für G und C zusammen?"
+        ],
+        "model": "Da in der doppelsträngigen DNA jede Base A immer mit T paart, beträgt der Anteil von Thymin ebenfalls 30 %. Zusammen machen A und T damit 60 % aller Basen aus. Die restlichen 40 % verteilen sich gleichmäßig auf die komplementären Partner Guanin und Cytosin, also jeweils 20 % G und 20 % C.",
+        "criteria": [
+          "Ich schließe von 30 % A direkt auf 30 % T.",
+          "Ich berechne 40 % Restanteil für G und C gemeinsam.",
+          "Ich teile den Rest sauber auf 20 % G und 20 % C auf."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile zwei Darstellungen der DNA: eine zweidimensionale Leiterzeichnung und ein räumliches Kugel-Stab-Doppelhelix-Modell. Nenne für beide je einen Vorteil und eine Grenze.",
+        "hints": [
+          "Welche Darstellung lässt die Basenpaare am leichtesten ablesen?",
+          "Was zeigt nur die räumliche Doppelhelix deutlich?"
+        ],
+        "model": "Die flache Leiterzeichnung macht die feste Basenpaarung A–T und G–C sowie das Ablesen der Basenfolge besonders übersichtlich; ihre Grenze ist, dass sie die schraubenförmige räumliche Verdrillung und Abstände unterschlägt. Das räumliche Doppelhelix-Modell zeigt dagegen realistisch die Schraubendrehung und Lage der Außenholme, erschwert dafür das schnelle Abzählen einzelner Basen auf einen Blick.",
+        "criteria": [
+          "Ich nenne einen Vorteil und eine Grenze des flachen Leiter-Modells.",
+          "Ich nenne einen Vorteil und eine Grenze des räumlichen Doppelhelix-Modells.",
+          "Ich zeige, dass Modelle unterschiedliche Aspekte desselben Moleküls hervorheben."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-proteinbiosynthese",
+    "lb": 3,
+    "title": "Vom Gen zum Merkmal: Proteinbiosynthese und Genwirkkette",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Die DNA bleibt sicher im Zellkern geschützt, während Proteine draußen im Zellplasma gebaut werden. Wie gelangt die Bauanleitung vom Gen zum fertigen Merkmal – etwa zur Blütenfarbe oder Haarpigmentierung?",
+    "paragraphs": [
+      "Ein Gen ist ein begrenzter Abschnitt auf der DNA, der die Information für den Bau eines bestimmten Proteins (oder funktioneller RNA) trägt. Damit die kostbare DNA den Zellkern bei Eukaryoten nicht verlassen muss, erstellt die Zelle zunächst eine einsträngige Arbeitskopie des Gens, die Boten-RNA (mRNA). Dieser erste Schritt heißt Transkription (Abschreiben).",
+      "Die mRNA wandert aus dem Zellkern ins Zellplasma zu den Ribosomen. Dort wird die Basenfolge der Arbeitskopie im Schritt der Translation (Übersetzung) abgelesen: Jeweils eine bestimmte Gruppe aus drei Basen steht für eine bestimmte Aminosäure. Das Ribosom verknüpft die Aminosäuren genau in der vorgegebenen Reihenfolge zu einem Protein, das sich sofort in seine aktive Raumform faltet.",
+      "Ein Gen ist damit noch nicht das äußere Merkmal selbst, sondern liefert zuerst ein Protein – häufig ein Enzym. Oft wirken mehrere Enzyme in einer Genwirkkette nacheinander: Gen 1 liefert Enzym 1 für den ersten Stoffwechselschritt, Gen 2 liefert Enzym 2 für den nächsten Schritt, bis am Ende ein sichtbarer Farbstoff oder ein anderes Merkmal entsteht. Fällt eines dieser Enzyme aus, bricht die Reaktionskette an genau dieser Stelle ab."
+    ],
+    "example": "Für dunklen Haut- und Haarfarbstoff wandelt Enzym 1 einen Ausgangsstoff in ein Zwischenprodukt um, und Enzym 2 formt daraus das braunschwarze Pigment Melanin. Fehlt durch eine Genveränderung ein funktionsfähiges Enzym 2, entsteht trotz intaktem Gen 1 kein Melanin (Albinismus).",
+    "takeaway": "Bei der Proteinbiosynthese wird ein DNA-Gen zuerst in eine mRNA-Kopie umgeschrieben und am Ribosom in eine Aminosäurekette übersetzt; als Enzyme steuern Proteine oft über Genwirkketten die Ausprägung von Merkmalen.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["genZumMerkmal"],
+    "lab": "genwirkkette",
+    "quiz": {
+      "question": "Welche Rolle spielt die Boten-RNA (mRNA) im Grundprinzip der Proteinbiosynthese?",
+      "answer": "Sie überträgt eine bewegliche Abschrift der Geninformation vom Zellkern zu den Ribosomen im Zellplasma.",
+      "wrong": [
+        "Sie baut die ursprüngliche DNA nach der Zellteilung vollständig ab.",
+        "Sie färbt als fertiges Pigment direkt die Blütenblätter einer Pflanze."
+      ],
+      "explanation": "Bei Eukaryoten liegt die DNA geschützt im Zellkern, während die Ribosomen im Zellplasma sitzen. Die mRNA fungiert als transportable Arbeitskopie des benötigten Gens."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Weg vom Gen zum sichtbaren Merkmal",
+      "instruction": "Ordne die fünf Stationen der Merkmalsausbildung in die richtige Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5"],
+      "entries": [
+        {
+          "text": "Die Basensequenz eines DNA-Gens im Zellkern enthält die Bauanleitung für ein Enzym.",
+          "target": 0,
+          "feedback": "Am Anfang steht die gespeicherte Erbinformation auf der DNA."
+        },
+        {
+          "text": "Von diesem Gen wird im Zellkern eine einsträngige Boten-RNA-Kopie (mRNA) erstellt.",
+          "target": 1,
+          "feedback": "Diese Arbeitskopie kann durch die Kernporen ins Zellplasma wandern."
+        },
+        {
+          "text": "Am Ribosom werden anhand der mRNA passende Aminosäuren zur Kette verknüpft.",
+          "target": 2,
+          "feedback": "Das Ribosom übersetzt den Basentext in eine Aminosäurefolge."
+        },
+        {
+          "text": "Die Kette faltet sich zu einem funktionsfähigen Enzym mit spezifischem aktivem Zentrum.",
+          "target": 3,
+          "feedback": "Erst die richtige Raumstruktur macht das Protein als Enzym aktiv."
+        },
+        {
+          "text": "Das Enzym setzt in einer Genwirkkette einen Farbstoff oder ein anderes Merkmal um.",
+          "target": 4,
+          "feedback": "Über Stoffwechselprodukte wird schließlich das sichtbare Merkmal ausgeprägt."
+        }
+      ],
+      "conclusion": "Gene legen Merkmale indirekt über gebildete Proteine fest."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in zusammenhängenden Sätzen, warum zwischen einem Gen und einem sichtbaren Merkmal wie der roten Blütenfarbe einer Blume immer erst Proteine stehen.",
+        "hints": [
+          "Wie wird aus der Basenfolge im Zellkern ein Werkzeug im Zellplasma?",
+          "Welche Aufgabe übernimmt das Protein für den Blütenfarbstoff?"
+        ],
+        "model": "Die DNA-Sequenz eines Gens speichert lediglich die Bauanleitung für die Reihenfolge von Aminosäuren. Über die Boten-RNA als Arbeitskopie baut das Ribosom daraus ein spezifisch gefaltetes Protein. Dieses Protein arbeitet beispielsweise als Enzym, das einen farblosen Vorläuferstoff chemisch in einen roten Blütenfarbstoff umwandelt und so erst das äußere Merkmal hervorbringt.",
+        "criteria": [
+          "Ich benenne die mRNA-Kopie und das Ribosom als Vermittler.",
+          "Ich erkläre die Bildung eines spezifisch gefalteten Proteins.",
+          "Ich beschreibe die Enzymfunktion bei der Herstellung des Merkmalstoffs."
+        ]
+      },
+      "2": {
+        "prompt": "In einer dreischrittigen Genwirkkette entsteht über zwei Zwischenprodukte aus Stoff A schließlich ein blauer Farbstoff D (A → B → C → D durch die Enzyme E1, E2, E3). Zwei weiß blühende Zuchtlinien werden untersucht: Linie 1 reichert Stoff B an, Linie 2 reichert Stoff C an. Bestimme jeweils das defekte Enzym.",
+        "hints": [
+          "Wenn sich ein Zwischenstoff staut, welcher folgende Umwandlungsschritt stockt?",
+          "Welches Enzym arbeitet nach Stoff B und welches nach Stoff C?"
+        ],
+        "model": "In Linie 1 wird Stoff A normal durch Enzym E1 zu Stoff B umgesetzt, danach geht es nicht weiter: Enzym E2 fehlt oder ist defekt, weshalb sich Stoff B anreichert. In Linie 2 arbeiten sowohl E1 als auch E2 normal bis zu Stoff C, aber der letzte Schritt zu Farbstoff D bleibt aus – hier ist Enzym E3 ausgefallen.",
+        "criteria": [
+          "Ich identifiziere für Linie 1 den Ausfall von Enzym E2.",
+          "Ich identifiziere für Linie 2 den Ausfall von Enzym E3.",
+          "Ich begründe beide Zuordnungen schlüssig aus dem Stau des jeweiligen Vorgängerstoffs."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-chromosomen",
+    "lb": 3,
+    "title": "Organisation der Erbinformation bei Pro- und Eukaryoten",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Ein Darmbakterium kommt mit einem einzigen geschlossenen DNA-Ring aus, während eine menschliche Körperzelle rund zwei Meter DNA ordentlich verpackt im mikroskopisch kleinen Zellkern verstauen muss.",
+    "paragraphs": [
+      "Bei Prokaryoten (Bakterien) liegt der Hauptteil der Erbinformation frei im Zellplasma als großes, geschlossenes, ringförmiges Bakterienchromosom ohne Kernhülle vor. Zusätzlich enthalten viele Bakterien ein oder mehrere winzige, ebenfalls ringförmige DNA-Zusatzringe, sogenannte Plasmide. Diese tragen oft nützliche Zusatzgene – etwa für Antibiotikaresistenzen – und können sogar zwischen Bakterien weitergegeben werden.",
+      "Bei Eukaryoten (Pflanzen, Tieren, Pilzen) liegt die DNA im Zellkern und ist auf mehrere lineare, fadenförmige Chromosomen verteilt. Während der Zellteilung wickeln sich diese Fäden mithilfe von Verpackungsproteinen (Histonen) extrem dicht zu deutlich sichtbaren Stäbchen- oder X-Formen auf, damit sie sich ohne Verheddern teilen lassen.",
+      "Körperzellen des Menschen besitzen 46 Chromosomen, also einen doppelten (diploiden) Chromosomensatz aus 23 Paaren. Davon sind 22 Paare sogenannte Autosomen, die bei beiden Geschlechtern paarweise gleich aussehen; jedes Paar besteht aus zwei homologen Chromosomen mit denselben Genorten – eines von der Mutter, eines vom Vater. Das 23. Paar bilden die Geschlechtschromosomen (Gonosomen): in der Regel XX bei weiblichen und XY bei männlichen Zellen."
+    ],
+    "example": "Eine menschliche Hautzelle enthält 44 Autosomen (22 homologe Paare) plus 2 Gonosomen (XX oder XY), zusammen 46 Chromosomen. Eine reife Keimzelle trägt nach der Reduktionsteilung dagegen nur einen einfachen Satz aus 22 Autosomen und einem Gonosom (zusammen 23).",
+    "takeaway": "Prokaryoten tragen ein ringförmiges Bakterienchromosom und Plasmide frei im Zellplasma; Eukaryoten ordnen ihre Erbinformation auf linearen Chromosomen im Zellkern in homologen Paaren aus Autosomen und Gonosomen.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["chromosomen"],
+    "quiz": {
+      "question": "Was versteht man unter zwei homologen Chromosomen in einer menschlichen Körperzelle?",
+      "answer": "Ein zusammengehöriges Chromosomenpaar gleicher Größe mit den gleichen Genorten – eines mütterlicher-, eines väterlicherseits.",
+      "wrong": [
+        "Ein ringförmiges Bakterienchromosom und ein kleines Plasmid in derselben Zelle.",
+        "Das ungleiche X- und Y-Chromosom beim Mann als zwei exakte Kopien."
+      ],
+      "explanation": "Homologe Chromosomen gehören zum selben Chromosomenpaar (z. B. beide Chromosomen Nummer 7), tragen die Gene für dieselben Merkmale am selben Ort, können aber leicht verschiedene Varianten (Allele) enthalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erbgutorganisation Pro- vs. Eukaryoten",
+      "instruction": "Ordne die Strukturen den Bakterien oder eukaryotischen Körperzellen zu.",
+      "categories": ["Bakterium (Prokaryot)", "Menschliche Körperzelle (Eukaryot)"],
+      "entries": [
+        {
+          "text": "Ein großes, ringförmiges Chromosom liegt ohne Kernhülle direkt im Zellplasma.",
+          "target": 0,
+          "feedback": "Bakterien besitzen keinen Zellkern und meist ein ringförmiges Hauptchromosom."
+        },
+        {
+          "text": "Kleine zusätzliche DNA-Ringe (Plasmide) können Zusatzgene tragen.",
+          "target": 0,
+          "feedback": "Plasmide sind typische kleine Zusatzringe in Bakterien und zentral für die Gentechnik."
+        },
+        {
+          "text": "44 Autosomen in 22 homologen Paaren und 2 Gonosomen liegen im Zellkern.",
+          "target": 1,
+          "feedback": "Menschliche Körperzellen besitzen 46 lineare Chromosomen im Zellkern."
+        },
+        {
+          "text": "Die linearen DNA-Fäden verpacken sich vor einer Teilung mit Proteinen extrem dicht.",
+          "target": 1,
+          "feedback": "Nur so bleiben die meterlangen Fäden im Zellkern bei der Teilung unbeschädigt."
+        }
+      ],
+      "conclusion": "Ringförmig und offen bei Prokaryoten vs. linear, verpackt und paarig im Zellkern bei Eukaryoten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den Aufbau des genetischen Materials einer Bakterienzelle mit dem einer menschlichen Körperzelle anhand von drei Kriterien.",
+        "hints": [
+          "Achte auf Lage in der Zelle, Form des Hauptchromosoms und Zusatz-DNA.",
+          "Wie liegen Chromosomen im menschlichen Zellkern vor?"
+        ],
+        "model": "Erstens liegt die DNA bei Bakterien frei im Zellplasma, bei menschlichen Zellen dagegen von einer Kernhülle umschlossen im Zellkern. Zweitens ist das Bakterienchromosom ringförmig geschlossen, während menschliche Chromosomen linear aufgebaut sind. Drittens besitzen Bakterien nur ein Hauptchromosom plus eventuell kleine Zusatzringe (Plasmide), während menschliche Körperzellen 46 Chromosomen in 22 homologen Autosomenpaaren und einem Paar Gonosomen enthalten.",
+        "criteria": [
+          "Ich vergleiche Zellort (ohne vs. mit Zellkern).",
+          "Ich vergleiche Form (ringförmig vs. linear).",
+          "Ich nenne Plasmide bei Bakterien sowie Autosomen und Gonosomen beim Menschen."
+        ]
+      },
+      "2": {
+        "prompt": "Warum ist es falsch zu sagen, dass zwei homologe Chromosomen in einer Körperzelle zu 100 % identisch seien – im Gegensatz zu den beiden Schwesterchromatiden eines verdoppelten Chromosoms?",
+        "hints": [
+          "Woher stammen die beiden Partner eines homologen Chromosomenpaars?",
+          "Wie entsteht dagegen ein Zwei-Chromatid-Chromosom?"
+        ],
+        "model": "Von zwei homologen Chromosomen stammt eines von der Mutter und eines vom Vater. Sie tragen zwar dieselben Genorte in derselben Reihenfolge, können aber unterschiedliche Ausprägungen eines Gens aufweisen (etwa Blutgruppe A auf dem einen und 0 auf dem anderen). Die beiden Schwesterchromatiden eines Zwei-Chromatid-Chromosoms entstehen dagegen durch direkte Kopie desselben Chromosoms vor einer Zellteilung und sind ohne Kopierfehler genetisch identisch.",
+        "criteria": [
+          "Ich erkläre den Unterschied in der Herkunft (mütterlich/väterlich vs. Verdopplung).",
+          "Ich unterscheide gleiche Genorte von möglichen verschiedenen Genvarianten.",
+          "Ich stelle die Identität der Schwesterchromatiden klar dagegen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-replikation",
+    "lb": 3,
+    "title": "DNA-Replikation: Verdopplung der Erbinformation",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Aus einer einzigen befruchteten Eizelle entstehen Milliarden Körperzellen, von denen fast jede den kompletten Bauplan trägt. Wie verdoppelt die Zelle ihre DNA vor jeder Teilung fehlerarm?",
+    "paragraphs": [
+      "Bevor sich eine Zelle teilt, muss ihre gesamte genetische Information exakt verdoppelt werden – dieser Vorgang heißt DNA-Replikation. Ohne diese Verdopplung würde bei jeder Teilung die Hälfte der Bauanleitungen verloren gehen.",
+      "Im einfachen Modell öffnet sich die DNA-Doppelhelix wie ein Reißverschluss: Die schwachen Verbindungen zwischen den Basenpaaren werden schrittweise gelöst, sodass zwei getrennte Einzelstränge freiliegen. An jedem dieser beiden ursprünglichen Stränge lagern sich aus dem Zellkern freie, passende Nukleotide nach der strengen Basenpaarungsregel an – zu jedem A ein T, zu jedem G ein C – und werden zu zwei neuen Tochter-Doppelsträngen verknüpft.",
+      "Da jede neue Doppelhelix aus genau einem alten (erhaltenen) Strang und einem neu aufgebauten Gegenstrang besteht, sind beide Kopien untereinander und mit der Ausgangs-DNA identisch. Auf Chromosomenebene wird dabei aus jedem Ein-Chromatid-Chromosom ein X-förmiges Zwei-Chromatid-Chromosom aus zwei am Zentromer verbundenen, genetisch gleichen Chromatiden."
+    ],
+    "example": "Startet eine Zelle mit dem kurzen Ausgangsstück A–T–C–G (Gegenstrang T–A–G–C), trennt die Replikation beide Stränge. Am ersten lagert sich neu T–A–G–C an, am zweiten A–T–C–G – Ergebnis sind zwei völlig gleiche Doppelstränge aus je einem alten und einem neuen Strang.",
+    "takeaway": "Bei der Replikation dienen beide getrennten DNA-Einzelstränge als Vorlage für komplementäre Gegenstränge, wodurch aus Ein-Chromatid-Chromosomen identische Zwei-Chromatid-Chromosomen entstehen.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["replikation"],
+    "quiz": {
+      "question": "Was kennzeichnet das Prinzip der DNA-Replikation bei beiden entstehenden Doppelhelices?",
+      "answer": "Jede neue Doppelhelix besteht aus einem alten Vorlagestrang und einem komplementär neu aufgebauten Strang.",
+      "wrong": [
+        "Eine Tochterzelle behält die alte Doppelhelix ganz allein, die andere baut beide Stränge völlig frei neu.",
+        "Während der Replikation wird die DNA in kurze Aminosäuren zerlegt."
+      ],
+      "explanation": "Durch Trennung der Einzelstränge und Anlagerung komplementärer Nukleotide (A–T, G–C) enthält jede der beiden neuen Doppelhelices exakt eine alte und eine neue Kette (semikonservatives Prinzip)."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf der DNA-Replikation im Modell",
+      "instruction": "Ordne die vier Phasen der Erbgutverdopplung richtig an.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        {
+          "text": "Die doppelsträngigen Ein-Chromatid-Chromosomen liegen locker im Zellkern vor.",
+          "target": 0,
+          "feedback": "Vor dem Start enthält jedes Chromosom genau einen DNA-Doppelstrang."
+        },
+        {
+          "text": "Die Basenpaare werden wie bei einem Reißverschluss getrennt, sodass Einzelstränge frei liegen.",
+          "target": 1,
+          "feedback": "Nur an freiliegenden Basen können sich neue Bausteine anlagern."
+        },
+        {
+          "text": "An beiden Vorlagesträngen lagern sich freie Nukleotide nach der Regel A–T und G–C an.",
+          "target": 2,
+          "feedback": "Die komplementäre Paarung sichert eine originalgetreue Kopie."
+        },
+        {
+          "text": "Es liegen zwei identische DNA-Doppelstränge als Zwei-Chromatid-Chromosom vor.",
+          "target": 3,
+          "feedback": "Beide Schwesterchromatiden bleiben zunächst verbunden und können nun aufgeteilt werden."
+        }
+      ],
+      "conclusion": "Erst nach abgeschlossener Replikation besitzt jedes Chromosom zwei Chromatiden für die anschließende Zellteilung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie aus einem Ein-Chromatid-Chromosom vor der Zellteilung ein Zwei-Chromatid-Chromosom wird, und warum die strenge Basenpaarung dabei entscheidend ist.",
+        "hints": [
+          "Wie viele DNA-Doppelstränge bilden ein Ein- vs. ein Zwei-Chromatid-Chromosom?",
+          "Was passiert, wenn bei der Kopie falsche Basen gepaart würden?"
+        ],
+        "model": "Ein Ein-Chromatid-Chromosom besteht aus einem einzigen DNA-Doppelstrang. Während der Replikation vor der Zellteilung trennt sich dieser Doppelstrang, und an beiden Einzelsträngen wird je ein neuer komplementärer Strang aufgebaut. Weil nur A mit T und G mit C paaren, entstehen zwei genetisch identische Doppelstränge, die als zwei Schwesterchromatiden zusammenhängen. Ohne strenge Basenpaarung würden Fehler entstehen und Tochterzellen erhielten verfälschte Bauanleitungen.",
+        "criteria": [
+          "Ich ordne Ein- und Zwei-Chromatid-Chromosom der Zahl der DNA-Doppelstränge zu.",
+          "Ich erkläre Trennung und komplementäre Neusynthese beider Stränge.",
+          "Ich begründe die Bedeutung für identische Tochterinformationen."
+        ]
+      },
+      "2": {
+        "prompt": "Bakterien enthalten bereits vor der Zellteilung Kopierfehler-Korrekturmechanismen. Nimm kurz an, eines von einer Million Basenpaaren wird falsch eingebaut – warum teilt sich eine normale Zelle trotzdem ohne unmittelbare Gefahr, und was passiert, wenn eine ganze Kontrollregion betroffen ist?",
+        "hints": [
+          "Wie groß ist die DNA im Vergleich zu einem einzelnen Basenpaar, und arbeiten Reparaturenzyme mit?",
+          "Welche Rolle spielen Kontrollen vor der Zellteilung?"
+        ],
+        "model": "Da ein Chromosom viele Millionen Basenpaare umfasst und nicht jede Stelle sofort eine wichtige Enzymstruktur verändert, bleibt ein einzelner, zudem oft noch durch Reparaturenzyme behobener Fehler meist folgenlos. Betrifft ein verbleibender Fehler jedoch ein zentrales Kontrollgen für die Zellteilung oder wird ein kritisches Enzym unbrauchbar, kann sich die Tochterzelle falsch teilen oder ausfallen.",
+        "criteria": [
+          "Ich setze einzelne Fehler ins Verhältnis zur Gesamtlänge der DNA und Reparatur.",
+          "Ich unterscheide stille/unauffällige Stellen von wichtigen Funktionsgenen.",
+          "Ich leite nachvollziehbare Folgen für die Tochterzelle ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-zellzyklus-mitose",
+    "lb": 3,
+    "title": "Zellzyklus und Mitose",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Schneidest du dir leicht in den Finger, schließt sich die Wunde nach wenigen Tagen mit neuen Hautzellen, die exakt dieselben Chromosomen wie deine übrigen Hautzellen tragen. Wie teilt eine Körperzelle ihr Erbgut so exakt?",
+    "paragraphs": [
+      "Das Leben einer teilungsfähigen Eukaryotenzelle verläuft im Zellzyklus aus einer langen Arbeits- und Vorbereitungsphase, der Interphase, sowie einer vergleichsweise kurzen Teilungsphase aus Kernteilung (Mitose) und Zellteilung (Cytokinese). In der Interphase wächst die Zelle, stellt Proteine her und verdoppelt per Replikation ihre gesamte DNA – aus Ein-Chromatid-Chromosomen werden Zwei-Chromatid-Chromosomen.",
+      "In der Mitose wird das verdoppelte Erbgut gleichmäßig auf zwei neue Zellkerne aufgeteilt. Im vereinfachten Ablauf verdichten sich zunächst die Zwei-Chromatid-Chromosomen zu kompakten Transportformen und die Kernhülle löst sich auf (Prophase). Dann ordnen sie sich genau in der Zellmitte an (Metaphase). Anschließend trennt ein Fasersystem (Spindelapparat) die beiden identischen Chromatiden jedes Chromosoms und zieht sie zu entgegengesetzten Zellpolen (Anaphase). Schließlich bilden sich zwei neue Kernhüllen, die Chromosomen entwinden sich wieder (Telophase), und die Zelle schnürt sich in der Mitte durch.",
+      "Ergebnis der Mitose sind zwei genetisch identische Tochterzellen mit demselben vollständigen Chromosomensatz aus Ein-Chromatid-Chromosomen wie die Ausgangszelle. Damit ermöglicht der Zellzyklus das Wachstum vielzelliger Organismen aus einer einzigen Zelle, die laufende Reparatur und Erneuerung beschädigter Gewebe (Haut, Darmschleimhaut, Blutzellenbildung) sowie die ungeschlechtliche Fortpflanzung vieler Pflanzen über Ausläufer oder Stecklinge."
+    ],
+    "example": "Startet eine menschliche Hautzelle mit 46 Ein-Chromatid-Chromosomen in die Interphase, besitzt sie nach der Replikation 46 Zwei-Chromatid-Chromosomen (92 Chromatiden). In der Mitose wandern je 46 einzelne Chromatiden zu jedem Pol – beide neuen Hautzellen haben exakt wieder 46 Ein-Chromatid-Chromosomen.",
+    "takeaway": "Im Zellzyklus verdoppelt die Interphase jedes Chromosom, und die Mitose verteilt je ein identisches Chromatid auf zwei genetisch gleiche Tochterzellen – Grundlage für Wachstum, Reparatur und ungeschlechtliche Fortpflanzung.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["zellzyklus"],
+    "lab": "mitose",
+    "quiz": {
+      "question": "Was geschieht während der Anaphase der Mitose im vereinfachten Modell?",
+      "answer": "Die beiden Schwesterchromatiden jedes Chromosoms werden getrennt und zu gegenüberliegenden Zellpolen gezogen.",
+      "wrong": [
+        "Ganze homologe Chromosomenpaare werden ohne Trennung zufällig halbiert.",
+        "Die Zelle verdoppelt gerade erst ihre DNA zum Zwei-Chromatid-Chromosom."
+      ],
+      "explanation": "In der Mitose werden in der Anaphase immer die beiden genetisch gleichen Schwesterchromatiden voneinander getrennt, sodass beide Tochterkerne den vollständigen doppelten Chromosomensatz erhalten."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen des Zellzyklus ordnen",
+      "instruction": "Bringe Interphase, Mitose-Schritte und Zellteilung in die richtige Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5"],
+      "entries": [
+        {
+          "text": "Interphase: Die Zelle wächst und verdoppelt alle Chromosomen durch Replikation.",
+          "target": 0,
+          "feedback": "Ohne vorherige Verdopplung in der Interphase würde sich das Erbgut halbieren."
+        },
+        {
+          "text": "Die Zwei-Chromatid-Chromosomen verdichten sich zu Transportformen; Kernhülle löst sich auf.",
+          "target": 1,
+          "feedback": "Dicht verpackte Chromosomen lassen sich unbeschadet bewegen."
+        },
+        {
+          "text": "Alle Chromosomen ordnen sich in der Äquatorialebene (Zellmitte) an.",
+          "target": 2,
+          "feedback": "Die mittige Anordnung erlaubt eine exakt gleiche Verteilung nach beiden Seiten."
+        },
+        {
+          "text": "Spindelfasern ziehen die getrennten Schwesterchromatiden zu entgegengesetzten Zellpolen.",
+          "target": 3,
+          "feedback": "Jeder Pol erhält von jedem Chromosom exakt eine identische Kopie."
+        },
+        {
+          "text": "Neue Kernhüllen entstehen, und zwei genetisch gleiche Tochterzellen schnüren sich ab.",
+          "target": 4,
+          "feedback": "Die entstandenen Zellen enthalten wieder Ein-Chromatid-Chromosomen und beginnen von vorn."
+        }
+      ],
+      "conclusion": "Interphase plus Mitose garantieren verlässliche Weitergabe ohne Informationsverlust."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei biologischen Hauptbedeutungen von Zellzyklus und Mitose und ordne jeder ein konkretes Beispiel aus Natur oder Alltag zu.",
+        "hints": [
+          "Wie wird ein Säugling größer, wie heilt eine Schürfwunde und wie entsteht eine Tochterpflanze am Erdbeer-Ausläufer?",
+          "Bleibt das Erbgut der neuen Zellen gleich oder wird es verändert?"
+        ],
+        "model": "Erstens ermöglicht die Mitose das Wachstum eines Organismus, etwa wenn aus einer befruchteten Eizelle durch laufende Teilungen ein ganzer menschlicher Körper entsteht. Zweitens dient sie der Reparatur und Zellerneuerung, beispielsweise beim Nachwachsen neuer Hautzellen nach einer Verletzung. Drittens bildet sie die Grundlage für ungeschlechtliche Fortpflanzung, etwa wenn eine Erdbeerpflanze über Ausläufer genetisch gleiche Tochterpflanzen erzeugt.",
+        "criteria": [
+          "Ich nenne Wachstum, Reparatur/Ersatz und ungeschlechtliche Fortpflanzung.",
+          "Ich ordne allen drei Bereichen ein treffendes Beispiel zu.",
+          "Ich hebe die genetische Gleichheit der entstandenen Zellen hervor."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Pilzgift blockiert in sich teilenden Wurzelspitzenzellen gezielt den Aufbau des Spindelapparats nach bereits abgelaufener Replikation. Beschreibe, bis wohin der Zellzyklus noch abläuft und welches Problem anschließend auftritt.",
+        "hints": [
+          "Wann wird der Spindelapparat erst benötigt – bei der Replikation oder beim Trennen der Chromatiden?",
+          "Was passiert, wenn keine Trennung der Chromatiden stattfindet?"
+        ],
+        "model": "Die Interphase einschließlich der DNA-Replikation läuft zunächst normal ab, sodass Zwei-Chromatid-Chromosomen entstehen und sich zu Beginn der Mitose noch verdichten können. Da jedoch der Spindelapparat blockiert ist, werden die Schwesterchromatiden nicht ordentlich in der Zellmitte ausgerichtet und nicht zu den beiden Polen getrennt. Dadurch entsteht entweder eine einzelne Zelle mit doppelter Chromosomenzahl, oder die Zellteilung scheitert und das Wurzelwachstum kommt zum Erliegen.",
+        "criteria": [
+          "Ich grenze ab, welche Schritte vor dem Spindelapparat noch ablaufen.",
+          "Ich erkläre das Ausbleiben der Chromatidentrennung.",
+          "Ich leite die Folgen für Chromosomenzahl und Gewebewachstum ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-meiose",
+    "lb": 3,
+    "title": "Meiose und geschlechtliche Fortpflanzung",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Warum gleichen Geschwister ihren Eltern zwar in vielen Zügen, sehen sich aber untereinander fast nie völlig gleich – außer bei eineiigen Zwillingen?",
+    "paragraphs": [
+      "Bei der geschlechtlichen Fortpflanzung verschmelzen eine väterliche Spermienzelle und eine mütterliche Eizelle. Würden beide Keimzellen wie normale Körperzellen einen doppelten (diploiden, 46 Chromosomen) Satz tragen, verdoppelte sich die Chromosomenzahl in jeder Generation auf 92, 184 und immer weiter. Deshalb halbiert eine besondere Reifeteilung in den Keimdrüsen, die Meiose, den Chromosomensatz auf einen einfachen (haploiden) Satz mit 23 Chromosomen.",
+      "Im vereinfachten Ablauf startet die Zelle wie vor einer Mitose mit verdoppelten Zwei-Chromatid-Chromosomen. In der ersten Reifeteilung lagern sich jeweils die beiden homologen Chromosomen (mütterliches und väterliches Partnerchromosom) paarweise zusammen und werden als ganze Chromosomen zufällig auf zwei Tochterzellen verteilt – mal wandert das mütterliche Chromosom 1 mit dem väterlichen Chromosom 2, mal genau umgekehrt. In der zweiten Reifeteilung trennen sich dann die beiden Chromatiden jedes Chromosoms, sodass am Ende vier haploide Keimzellen mit einfachen Chromosomen entstehen.",
+      "Diese zufällige Verteilung der homologen Chromosomen erzeugt gewaltige genetische Vielfalt: Beim Menschen mit 23 Paaren gibt es allein durch diese Neuverteilung über 8 Millionen unterschiedliche Kombinationen pro Elternteil. Durch die anschließende Befruchtung zweier unabhängig gebildeter Keimzellen entsteht eine einzigartige Neukombination mütterlicher und väterlicher Erbanlagen als Motor für individuelle Variabilität."
+    ],
+    "example": "Besitzt eine Modellart nur 2 Chromosomenpaare (4 Chromosomen), liefert die zufällige Verteilung bei der Meiose bereits 2 · 2 = 4 mögliche Keimzell-Kombinationen. Bei 3 Paaren sind es schon 8, beim Menschen mit 23 Paaren über 8,3 Millionen Möglichkeiten ohne Austauschvorgänge.",
+    "takeaway": "Die Meiose halbiert den Chromosomensatz zu haploiden Keimzellen und mischt mütterliche und väterliche Chromosomen zufällig neu – zusammen mit der Befruchtung erzeugt das genetische Vielfalt.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["meiose"],
+    "lab": "meiose",
+    "quiz": {
+      "question": "Worin liegt der wesentliche Unterschied zwischen der ersten Reifeteilung der Meiose und einer Mitose?",
+      "answer": "In der ersten Reifeteilung der Meiose werden ganze homologe Chromosomen voneinander getrennt und zufällig verteilt, nicht Schwesterchromatiden.",
+      "wrong": [
+        "In der Meiose wird der Chromosomensatz von 23 auf 46 Chromosomen verdoppelt.",
+        "Die Meiose läuft bei Menschen täglich in allen Hautzellen zur Wundheilung ab."
+      ],
+      "explanation": "Während die Mitose Schwesterchromatiden trennt und diploide, genetisch gleiche Körperzellen erzeugt, trennt Meiose I homologe Paare und halbiert so die Chromosomenzahl bei zufälliger Neukombination."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mitose und Meiose sicher unterscheiden",
+      "instruction": "Ordne die Merkmale der Mitose oder der Meiose zu.",
+      "categories": ["Mitose", "Meiose"],
+      "entries": [
+        {
+          "text": "Aus einer diploiden Ausgangszelle entstehen zwei genetisch identische diploide Tochterzellen.",
+          "target": 0,
+          "feedback": "Die Mitose erhält die diploide Chromosomenzahl für Wachstum und Reparatur."
+        },
+        {
+          "text": "Aus einer diploiden Ausgangszelle entstehen nach zwei Teilungsschritten vier haploide Keimzellen.",
+          "target": 1,
+          "feedback": "Die Meiose reduziert den Chromosomensatz auf die Hälfte (23 beim Menschen)."
+        },
+        {
+          "text": "Mütterliche und väterliche homologe Chromosomen werden im ersten Schritt zufällig aufgeteilt.",
+          "target": 1,
+          "feedback": "Diese zufällige Aufteilung schafft neue Chromosomenkombinationen."
+        },
+        {
+          "text": "Dient beim Erdbeer-Ausläufer oder bei der Hauterneuerung dem exakten Erbguterhalt.",
+          "target": 0,
+          "feedback": "Ungeschlechtliche Vermehrung und Gewebeersatz beruhen auf der Mitose."
+        }
+      ],
+      "conclusion": "Mitose sichert Konstanz im Körper, Meiose ermöglicht geschlechtliche Fortpflanzung und Vielfalt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in zusammenhängenden Sätzen, warum bei der Bildung von Ei- und Spermienzellen eine Reduktionsteilung nötig ist und wie dabei genetische Vielfalt entsteht.",
+        "hints": [
+          "Was passiert bei der Befruchtung mit der Chromosomenzahl von Eizelle und Spermium?",
+          "Wie verhalten sich mütterliche und väterliche Partnerchromosomen in der ersten Teilung?"
+        ],
+        "model": "Bei der Befruchtung verschmelzen die Zellkerne von Ei- und Spermienzelle. Damit der Nachkomme nicht die doppelte Chromosomenzahl seiner Eltern erhält, halbiert die Meiose den Chromosomensatz in beiden Keimzellen von 46 auf 23. Gleichzeitig verteilen sich in der ersten meiotischen Teilung die mütterlichen und väterlichen homologen Chromosomen unabhängig und zufällig auf die Tochterzellen. Zusammen mit der zufälligen Vereinigung zweier Keimzellen bei der Befruchtung entstehen dadurch genetisch einzigartige Nachkommen.",
+        "criteria": [
+          "Ich begründe die Halbierung der Chromosomenzahl über die folgende Befruchtung.",
+          "Ich erkläre die zufällige Verteilung der homologen Chromosomen.",
+          "Ich nenne beide Quellen der Neukombination (Meiose und Befruchtung)."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Pflanzenart besitzt 6 Chromosomen im doppelten Satz (3 homologe Paare, je ein blaues und ein rotes Chromosom). Berechne die Zahl möglicher Chromosomenkombinationen in den Pollenkörnern und begründe, warum geschlechtliche Nachkommen sich unter schwankender Umwelt oft besser behaupten als reine Stecklinge.",
+        "hints": [
+          "Wie viele Auswahlmöglichkeiten bestehen an jedem der 3 Paare unabhängig?",
+          "Welche Bedeutung hat genetische Variabilität bei Krankheiten oder Trockenheit?"
+        ],
+        "model": "An jedem der 3 homologen Paare kann zufällig entweder die väterliche oder die mütterliche Variante in die Keimzelle gelangen; das ergibt 2 · 2 · 2 = 8 verschiedene Kombinationen in Pollen und Samenanlagen. Im Gegensatz zu genetisch identischen Stecklingen aus Mitosen entstehen so geschlechtliche Nachkommen mit vielfältigen Merkmalskombinationen. Bei plötzlichem Schädlingsbefall oder Klimawandel überlebt unter den vielfältigen Nachkommen wahrscheinlicher ein Teil, während identische Stecklinge geschlossen gefährdet wären.",
+        "criteria": [
+          "Ich berechne 2 hoch 3 = 8 mögliche Kombinationen richtig.",
+          "Ich stelle genetisch identische Stecklinge (Mitose) vielfältigen Samen (Meiose) gegenüber.",
+          "Ich übertrage die Vielfalt sinnvoll auf veränderte Umweltbedingungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-genommutationen",
+    "lb": 3,
+    "title": "Meiosefehler, Karyogramm und Phänotyp",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Normalerweise besitzt jede menschliche Körperzelle 46 Chromosomen. Manchmal trennt sich jedoch ein Chromosomenpaar in der Meiose nicht – was zeigt ein Karyogramm in solchen Fällen, und wie unterscheiden wir Phänotyp und Krankheit?",
+    "paragraphs": [
+      "Bei der Meiose kann es selten zu einer Fehlverteilung (Nondisjunction) kommen: Entweder wandern zwei homologe Chromosomen in der ersten Teilung gemeinsam zum selben Pol, oder zwei Chromatiden trennen sich in der zweiten Teilung nicht. Dadurch entsteht eine Keimzelle mit einem überzähligen Chromosom (24 statt 23) und eine mit einem fehlenden (22 statt 23). Verschmilzt eine Keimzelle mit 24 Chromosomen bei der Befruchtung mit einer regulären Keimzelle (23), entsteht ein Mensch mit 47 Chromosomen – eine Genommutation.",
+      "Sichtbar wird die Zahl und Gestalt der Chromosomen in einem Karyogramm: Dazu färbt man Chromosomen einer sich teilenden Zelle an, fotografiert sie unter dem Mikroskop und ordnet die 22 Autosomenpaare der Größe nach sowie das Gonosomenpaar (XX oder XY). Liegt zum Beispiel Chromosom 21 dreimal statt zweimal vor, spricht man von einer freien Trisomie 21.",
+      "Eine Genommutation verändert das Erscheinungsbild und bestimmte körperliche oder geistige Entwicklungsmerkmale – also den Phänotyp. Gleichzeitig ist eine Veränderung des Phänotyps nicht automatisch mit »Krankheit« gleichzusetzen: Menschen mit Trisomie 21 haben häufig bestimmte äußere Merkmale sowie ein erhöhtes Risiko für einzelne begleitende Organfehlbildungen (etwa am Herzen), die medizinisch behandelt werden können; sie leben jedoch eigenständige Leben und können individuell sehr unterschiedliche Stärken und Fähigkeiten entfalten."
+    ],
+    "example": "In einem menschlichen Karyogramm zählst du 22 Paare aus je zwei Chromosomen, bei Paar 21 jedoch drei statt zwei Chromosomen, dazu XX – die Schreibweise lautet 47, XX, +21 (weiblicher Chromosomensatz mit Trisomie 21).",
+    "takeaway": "Meiosefehler verändern die Chromosomenzahl im Karyogramm (Genommutation wie Trisomie 21); eine veränderte Merkmalsausprägung (Phänotyp) bedeutet nicht pauschal Krankheit, sondern erfordert sachliche medizinische Unterscheidung.",
+    "sourceIds": ["lehrplan", "pnd"],
+    "figures": ["karyogramm"],
+    "lab": "karyogramm",
+    "quiz": {
+      "question": "Wie entsteht eine freie Trisomie 21 bei einem Kind meistens?",
+      "answer": "Durch eine zufällige Fehlverteilung von Chromosom 21 während der Meiose bei der Bildung einer Ei- oder Spermienzelle.",
+      "wrong": [
+        "Durch einen Fehler bei der normalen Hautzellteilung erst im Erwachsenenalter.",
+        "Durch das bewusste Einbauen eines künstlichen Chromosoms während der Kindheit."
+      ],
+      "explanation": "Tritt ein Meiosefehler auf, gelangen zwei Kopien des Chromosoms 21 in eine Keimzelle. Nach der Verschmelzung mit einer normalen Keimzelle liegt Chromosom 21 in jeder Körperzelle dreifach vor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Karyogramm, Ursache und Unterscheidung Phänotyp vs. Krankheit",
+      "instruction": "Ordne die vier Aussagen den passenden fachlichen Kategorien zu.",
+      "categories": ["Ursache (Meiosefehler)", "Befund im Karyogramm", "Änderung des Phänotyps", "Behandelbare Begleiterkrankung"],
+      "entries": [
+        {
+          "text": "Die homologen Chromosomen 21 trennen sich in der ersten meiotischen Teilung nicht.",
+          "target": 0,
+          "feedback": "Das Nicht-Trennen (Nondisjunction) in der Meiose führt zu 24 Chromosomen in der Keimzelle."
+        },
+        {
+          "text": "Unter dem Mikroskop zeigt die geordnete Chromosomenkarte an Position 21 drei Chromosomen.",
+          "target": 1,
+          "feedback": "Das Karyogramm stellt Zahl und Größe der Chromosomenpaare dar."
+        },
+        {
+          "text": "Charakteristische Gesichtsform, geringere Muskelspannung und individuelle Lernentwicklung.",
+          "target": 2,
+          "feedback": "Das sind sichtbare und entwicklungsbezogene Ausprägungen des Phänotyps, an sich keine Krankheit."
+        },
+        {
+          "text": "Ein manchmal gleichzeitig auftretender Herzklappenfehler, der operativ versorgt werden kann.",
+          "target": 3,
+          "feedback": "Organfehlbildungen oder Infektanfälligkeit sind konkrete medizinische Befunde, nicht die Chromosomenzahl selbst."
+        }
+      ],
+      "conclusion": "Eine sachliche Biologie trennt sauber zwischen genetischer Ursache, abweichendem Phänotyp und konkret behandlungsbedürftiger Krankheit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe anhand eines menschlichen Karyogramms, wie man Chromosomen ordnet, woran man das Geschlecht abliest und wie eine Trisomie 21 sofort erkennbar wird.",
+        "hints": [
+          "Nach welchem Merkmal werden die Paare 1 bis 22 sortiert?",
+          "Welches Paar bildet die Ausnahme am Ende des Karyogramms?"
+        ],
+        "model": "In einem menschlichen Karyogramm werden die angefärbten Zwei-Chromatid-Chromosomen einer Zelle nach Größe, Zentromerlage und Bandenmuster sortiert: Die 22 Autosomenpaare liegen der Größe nach geordnet von 1 bis 22, danach folgt das 23. Paar der Gonosomen (XX steht für weiblich, XY für männlich). Bei einer Trisomie 21 finden sich an Position 21 drei einzelne Chromosomen statt zwei, die Gesamtzahl beträgt somit 47.",
+        "criteria": [
+          "Ich beschreibe die Sortierung der Autosomen 1 bis 22.",
+          "Ich erkläre die Bestimmung des Geschlechts über XX bzw. XY.",
+          "Ich benenne die drei Chromosomen an Position 21 (gesamt 47)."
+        ]
+      },
+      "2": {
+        "prompt": "Warum betonen Ärztinnen, Biologen und Verbände, dass man bei einer Genommutation wie Trisomie 21 genau zwischen einer Veränderung des Phänotyps und einer Krankheit unterscheiden sollte?",
+        "hints": [
+          "Was gehört zum normalen Spektrum menschlicher Vielfalt und Lebensqualität?",
+          "Welche konkreten körperlichen Beschwerden müssen dagegen gezielt medizinisch behandelt werden?"
+        ],
+        "model": "Eine Genommutation wie Trisomie 21 verändert zwar typische äußere und entwicklungsbezogene Merkmale – den Phänotyp – eines Menschen, macht den Menschen selbst aber nicht pauschal »krank«. Viele Menschen mit Trisomie 21 fühlen sich gesund, lernen, arbeiten und gestalten ihr Leben aktiv. Davon klar getrennt werden müssen mögliche begleitende Erkrankungen wie ein angeborener Herzfehler oder Sehstörungen, die gezielt medizinisch untersucht und behandelt werden können. Diese Unterscheidung verhindert diskriminierende Gleichsetzungen und fördert medizinisch präzises Handeln.",
+        "criteria": [
+          "Ich erkläre Phänotypänderung als Merkmalsabweichung statt pauschaler Krankheit.",
+          "Ich nenne Beispiele für konkret behandelbare medizinische Begleitsymptome.",
+          "Ich begründe die gesellschaftliche und ethische Bedeutung dieser Unterscheidung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-reproduktionsdiagnostik",
+    "lb": 3,
+    "title": "Pränatale Diagnostik und Präimplantationsdiagnostik bewerten",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Mit Bluttests, Ultraschall, Fruchtwasseruntersuchungen oder Gentests vor dem Einsetzen eines Embryos lassen sich genetische Besonderheiten sehr früh feststellen – doch welche medizinischen, sozialen und ethischen Fragen werfen sie auf?",
+    "paragraphs": [
+      "Unter pränataler Diagnostik (PND) versteht man Untersuchungen am ungeborenen Kind während einer bestehenden Schwangerschaft. Nicht-invasive Verfahren wie Ultraschalluntersuchungen oder die Analyse kindlicher DNA-Bruchstücke im mütterlichen Blut bergen kein körperliches Risiko für das Kind. Invasive Verfahren wie die Fruchtwasseruntersuchung (Amniozentese) liefern ein exaktes Karyogramm des Ungeborenen, sind aber mit einem kleinen Risiko einer Fehlgeburt verbunden.",
+      "Die Präimplantationsdiagnostik (PID) untersucht dagegen einzelne Zellen eines außerhalb des Körpers (durch künstliche Befruchtung) gezeugten Embryos noch vor der Übertragung in die Gebärmutter. In Deutschland ist die PID nach dem Embryonenschutzgesetz grundsätzlich verboten und nur in streng geprüften Ausnahmefällen mit Zustimmung einer Ethikkommission zulässig – etwa wenn beide Eltern Anlage für eine schwerwiegende Erbkrankheit tragen oder eine hohe Gefahr einer Tot- oder Fehlgeburt besteht.",
+      "Beide Verfahren verlangen eine gründliche Abwägung: Medizinisch können gezielte Untersuchungen früh eine optimale Versorgung eines Kindes (zum Beispiel eine Spezialklinik für einen angeborenen Herzfehler) vorbereiten oder Paaren nach wiederholten Fehlgeburten helfen. Gleichzeitig entstehen große persönliche Gewissenskonflikte nach einem Befund sowie die gesellschaftliche Sorge, dass Menschen mit Behinderungen abgewertet oder Eltern unter Druck gesetzt werden könnten, nur noch »genetisch unauffällige« Kinder zu bekommen."
+    ],
+    "example": "Erkennen Ärztinnen per PND vor der Geburt eine behandelbare Herzfehlbildung, kann ein spezialisiertes Team direkt bei der Entbindung bereitstehen. Andererseits belastet ein unsicherer Suchtest werdende Eltern oft stark, ohne eine konkrete Heilung der genetischen Veränderung bieten zu können.",
+    "takeaway": "Pränatale Diagnostik und PID eröffnen frühzeitige medizinische Information, erfordern jedoch wegen Lebensschutz, Eingriffsrisiken und möglicher sozialer Folgen eine sorgfältige ethische Abwägung.",
+    "sourceIds": ["lehrplan", "pnd", "pid"],
+    "figures": ["diagnostik"],
+    "quiz": {
+      "question": "Worin unterscheiden sich Pränataldiagnostik (PND) und Präimplantationsdiagnostik (PID) grundsätzlich?",
+      "answer": "PND untersucht das ungeborene Kind in der bestehenden Schwangerschaft, PID untersucht künstlich gezeugte Embryonen vor dem Einsetzen in die Gebärmutter.",
+      "wrong": [
+        "PID wird ausschließlich bei erwachsenen Blutspendern nach der Geburt durchgeführt.",
+        "PND verwendet immer künstliche Befruchtung außerhalb des Körpers."
+      ],
+      "explanation": "Bei der PID findet zuvor eine künstliche Befruchtung statt und ein untersuchter Embryo wird nur nach strenger Prüfung eingesetzt. PND umfasst Tests während einer bereits laufenden Schwangerschaft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verfahren und Bewertungsgesichtspunkte einordnen",
+      "instruction": "Ordne die Argumente und Fakten den passenden Perspektiven zu.",
+      "categories": ["Medizinischer Aspekt", "Rechtlich-ethischer Aspekt", "Sozialer Aspekt"],
+      "entries": [
+        {
+          "text": "Eine Fruchtwasseruntersuchung liefert ein genaues Karyogramm, trägt aber ein kleines Fehlgeburtsrisiko.",
+          "target": 0,
+          "feedback": "Diagnostische Sicherheit und Eingriffsrisiko sind medizinische Kriterien."
+        },
+        {
+          "text": "Ab wann gilt der Embryo als schutzwürdiges menschliches Leben mit eigenem Lebensrecht?",
+          "target": 1,
+          "feedback": "Der Schutzstatus des Embryos und das Verbot einer freien Auswahl sind ethische Grundfragen."
+        },
+        {
+          "text": "Paare könnten sich gedrängt fühlen, Tests anzunehmen, statt gesellschaftliche Unterstützung für Kinder mit Behinderung zu erwarten.",
+          "target": 2,
+          "feedback": "Erwartungsdruck und Teilhabe in der Gesellschaft betreffen die soziale Perspektive."
+        },
+        {
+          "text": "In Deutschland genehmigt eine interdisziplinäre Ethikkommission PID nur bei hohem Risiko schwerster Erbkrankheiten.",
+          "target": 1,
+          "feedback": "Die enge gesetzliche Begrenzung schützt vor beliebiger Selektion."
+        }
+      ],
+      "conclusion": "Verantwortungsvolle Diskussionen berücksichtigen medizinischen Nutzen, Schutz von Embryonen und gesellschaftlichen Druck gleichermaßen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle einem Paar zwei Unterschiede zwischen einer nicht-invasiven Blutuntersuchung (NIPT) und einer Fruchtwasseruntersuchung (Amniozentese) sachlich gegenüber.",
+        "hints": [
+          "Welches Verfahren greift in die Fruchtblase ein, welches nimmt Blut aus dem Arm der Mutter?",
+          "Wie verhalten sich Suchtest-Hinweis und sichere Chromosomenzählung zueinander?"
+        ],
+        "model": "Die nicht-invasive Blutuntersuchung analysiert DNA-Bruchstücke aus einer Blutprobe der Mutter und verursacht keinerlei Eingriffsrisiko für das Ungeborene, liefert jedoch meist nur Wahrscheinlichkeitsaussagen für häufige Chromosomenbesonderheiten. Die Fruchtwasseruntersuchung entnimmt dagegen Zellen aus der Fruchtblase, erlaubt eine vollständige Analyse des Karyogramms mit hoher Sicherheit, bringt aber durch den Einstich ein kleines Risiko für Komplikationen oder eine Fehlgeburt mit sich.",
+        "criteria": [
+          "Ich nenne das Probenmaterial bzw. den Eingriffsort beider Verfahren.",
+          "Ich vergleiche das körperliche Risiko für das Ungeborene.",
+          "Ich vergleiche die Aussagekraft (Wahrscheinlichkeit vs. vollständiges Karyogramm)."
+        ]
+      },
+      "2": {
+        "prompt": "Warum ist die Präimplantationsdiagnostik (PID) in Deutschland gesetzlich eng begrenzt, obwohl sie Paaren mit bekannter schwerer Erbkrankheit helfen kann? Wägen Pro- und Kontra-Argumente ausgewogen ab.",
+        "hints": [
+          "Welche Erleichterung kann eine PID in Extremfällen bringen?",
+          "Welche Gefahren entstehen, wenn eine freie Auswahl menschlicher Merkmale erlaubt wäre?"
+        ],
+        "model": "Für eine eng begrenzte Zulassung spricht, dass Paare mit sehr hohem Risiko für eine tödliche oder extrem leidvolle Erbkrankheit einen Schwangerschaftskonflikt nach später Pränataldiagnostik vermeiden und eine schwere Erkrankung oder Totgeburt abwenden können. Dagegen sprechen der verfassungsrechtliche Schutz bereits gezeugter Embryonen, die medizinischen Belastungen der künstlichen Befruchtung sowie die Gefahr einer schleichenden Ausweitung hin zur Bewertung von Menschen nach genetischen Wunschmerkmalen. Deshalb beschränkt das deutsche Gesetz die PID auf strenge Ausnahmefälle nach Votum einer Ethikkommission.",
+        "criteria": [
+          "Ich formuliere ein medizinisch-persönliches Pro-Argument für belastete Paare.",
+          "Ich formuliere ethische und gesellschaftliche Kontra-Argumente (Embryonenschutz, Selektionsgefahr).",
+          "Ich ziehe einen begründeten Schluss zur gesetzlichen Eingrenzung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-gentechnik",
+    "lb": 3,
+    "title": "Gentechnik: Fremd-DNA einbauen und bewerten",
+    "period": "B9 LB 3 · Genetik und Gentechnik",
+    "intro": "Früher musste das lebenswichtige Hormon Insulin aufwendig aus Bauchspeicheldrüsen von Schweinen und Rindern gewonnen werden – heute stellen es Bakterien im Fermenter exakt nach menschlicher Bauanleitung her.",
+    "paragraphs": [
+      "Die Gentechnik überträgt gezielt einzelne Gene über Artgrenzen hinweg, weil alle Lebewesen denselben genetischen Grundcode verwenden: Ein Bakterium kann eine menschliche Basensequenz ablesen und das passende Protein herstellen. Im Grundprinzip wird das gewünschte Gen (Fremd-DNA, etwa für Humaninsulin) isoliert und mit einem ringförmigen bakteriellen Plasmid als Genfähre verknüpft.",
+      "Dazu öffnen spezifische Enzyme (»Genschere«-Restriktionsenzyme) das Plasmid und schneiden die Fremd-DNA an genau passenden Enden zurecht. Ein Verknüpfungsenzym (Ligase) verbindet das Plasmid und das menschliche Gen zu einem neuen, veränderten Plasmid. Dieses wird in Bakterienzellen eingeschleust; spezielle Markergene helfen anschließend, nur jene Bakterien auszuwählen, die das veränderte Plasmid wirklich aufgenommen haben. Im geschlossenen Bioreaktor teilen sich diese transgenen Bakterien exponentiell und liefern das gereinigte Protein.",
+      "Wie alle weitreichenden Technologien verlangt auch die Gentechnik eine getrennte Bewertung nach Anwendungsbereichen: In der Medizin (rote Gentechnik) ermöglicht sie verträgliche Wirkstoffe wie Insulin, Gerinnungsfaktoren oder Impfstoffe in hoher Reinheit. In der Landwirtschaft (grüne Gentechnik) stehen Hoffnungen auf trockenheits- oder krankheitsresistente Nutzpflanzen gesellschaftlichen Fragen zu Patenten, ökologischen Wechselwirkungen mit Wildpflanzen und Insekten sowie Wahlfreiheit für Verbraucher gegenüber. Eingriffe in die vererbbare menschliche Keimbahn lehnen Ethikräte wegen unbeherrschbarer Risiken für Nachkommen derzeit ab."
+    ],
+    "example": "Wird das menschliche Insulingen in ein Bakterienplasmid eingebaut und in E.-coli-Bakterien eingebracht, vermehren sich diese im Bioreaktor millionenfach und bilden genau die menschliche Aminosäureabfolge – ohne allergische Reaktionen durch tierisches Insulin.",
+    "takeaway": "Gentechnik baut isolierte Fremd-DNA mithilfe von Enzymen in Plasmide ein, damit Organismen neue Proteine bilden; jede Anwendung muss medizinisch, ökologisch und ethisch eigenständig bewertet werden.",
+    "sourceIds": ["lehrplan", "keimbahn"],
+    "figures": ["gentechnik"],
+    "lab": "plasmid",
+    "quiz": {
+      "question": "Warum nutzen Bakterien beim Einbau des menschlichen Insulingens die menschliche Bauanleitung fehlerfrei für die richtige Aminosäurefolge?",
+      "answer": "Weil Prokaryoten und Eukaryoten im Wesentlichen denselben genetischen Code verwenden.",
+      "wrong": [
+        "Weil Bakterien nach der Aufnahme automatisch einen menschlichen Zellkern bilden.",
+        "Weil das Plasmid die Aminosäuren aus der Luft ohne Ribosomen zusammensetzt."
+      ],
+      "explanation": "Der genetische Code ordnet Basentripletts bei Bakterien wie beim Menschen dieselben Aminosäuren zu. Deshalb versteht das Bakterienribosom die übertragene menschliche Genabschrift."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte zum gentechnisch veränderten Bakterium",
+      "instruction": "Ordne das prinzipielle Verfahren zum Einbau von Fremd-DNA in der richtigen Folge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4", "Schritt 5"],
+      "entries": [
+        {
+          "text": "Gewünschtes Gen (Fremd-DNA) und ringförmiges Bakterienplasmid getrennt isolieren",
+          "target": 0,
+          "feedback": "Zuerst müssen Zielgen und Genfähre (Plasmid) bereitliegen."
+        },
+        {
+          "text": "Beide DNA-Stücke mit demselben Schneideenzym an passenden Enden öffnen",
+          "target": 1,
+          "feedback": "Passgenaue Schnittenden erlauben das gezielte Einpassen."
+        },
+        {
+          "text": "Fremd-DNA mithilfe eines Verknüpfungsenzyms fest in den Plasmidring einbauen",
+          "target": 2,
+          "feedback": "Es entsteht ein neu kombiniertes Plasmid mit dem gewünschten Gen."
+        },
+        {
+          "text": "Verändertes Plasmid in Bakterienzellen einschleusen und erfolgreiche Zellen auswählen",
+          "target": 3,
+          "feedback": "Nur wenige Bakterien nehmen das Plasmid auf und werden über Marker selektiert."
+        },
+        {
+          "text": "Veränderte Bakterien im geschlossenen Bioreaktor vermehren und das Protein reinigen",
+          "target": 4,
+          "feedback": "Nach Aufreinigung enthält das fertige Medikament keine Bakterien mehr."
+        }
+      ],
+      "conclusion": "Schnitt, Einbau, Einschleusen, Auswahl und kontrollierte Vermehrung bilden den Grundablauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe das prinzipielle Vorgehen, um ein Bakterium zur Herstellung von Humaninsulin zu befähigen, und erkläre dabei die Aufgabe des Plasmids.",
+        "hints": [
+          "Was ist ein Plasmid und womit wird es geöffnet?",
+          "Wie wird sichergestellt, dass man später mit den richtigen Bakterien weiterarbeitet?"
+        ],
+        "model": "Zuerst werden das menschliche Insulingen und ein kleines ringförmiges Bakterienplasmid isoliert, das als Genfähre für den Transport in die Bakterienzelle dient. Beide DNA-Moleküle werden mit demselben Schneideenzym geöffnet und durch ein Verknüpfungsenzym zum neu kombinierten Plasmid zusammengefügt. Dieses wird in Bakterien eingeschleust; erfolgreiche Zellen werden über ein zusätzliches Markermerkmal ausgewählt und produzieren dann im geschlossenen Fermenter Humaninsulin.",
+        "criteria": [
+          "Ich erkläre die Rolle des Plasmids als ringförmige Genfähre.",
+          "Ich nenne das Öffnen, Einfügen und Verknüpfen der Fremd-DNA.",
+          "Ich benenne Einschleusen, Auswahl erfolgreicher Zellen und Vermehrung im Fermenter."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die gesellschaftliche und ethische Bewertung der gentechnischen Insulinherstellung im Labor mit dem Anbau gentechnisch veränderter Nutzpflanzen auf offenen Feldern.",
+        "hints": [
+          "Wo bleiben die veränderten Organismen bei der Insulinproduktion?",
+          "Welche Fragen kommen beim offenen Freilandanbau hinzu?"
+        ],
+        "model": "Die medizinische Herstellung von Humaninsulin findet in geschlossenen Bioreaktoren unter strengen Sicherheitsstufen statt; das fertige Medikament ist reines Protein ohne lebende Bakterien, löst keine Allergien wie Tierinsulin aus und gilt ethisch wie medizinisch als hoch sinnvoll. Beim offenen Anbau gentechnisch veränderter Pflanzen kommen dagegen ökologische Fragen nach unkontrollierter Pollenausbreitung auf Wildpflanzen, Wirkungen auf Nützlinge und Insekten sowie wirtschaftliche Sorgen vor Patentabhängigkeiten bei Saatgut hinzu, sodass deutlich kontroverser abgewogen wird.",
+        "criteria": [
+          "Ich begründe den klaren medizinischen Nutzen und die Eindämmung bei Humaninsulin.",
+          "Ich nenne ökologische und wirtschaftliche Kritikpunkte am Freilandanbau.",
+          "Ich zeige, warum eine pauschale Bejahung oder Ablehnung der gesamten Gentechnik zu kurz greift."
+        ]
+      }
+    }
+  }
+]

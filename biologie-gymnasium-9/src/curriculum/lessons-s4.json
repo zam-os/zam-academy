@@ -1,0 +1,338 @@
+[
+  {
+    "id": "b9-evolutionsbelege",
+    "lb": 4,
+    "title": "Fossile Abstammungsreihen und Brückentiere",
+    "period": "B9 LB 4 · Evolution",
+    "intro": "Ein vor rund 150 Millionen Jahren im bayerischen Solnhofen versteinertes Tier trägt Federn und Flügel wie ein Vogel – aber auch Zähne, Krallen an den Flügeln und einen langen knöchernen Schwanz wie ein Dinosaurier.",
+    "paragraphs": [
+      "Die Stammesgeschichte der Lebewesen verläuft nicht in plötzlichen Neuschöpfungen, sondern als fortlaufender Entwicklungsprozess über Millionen Jahre. Naturwissenschaftliche Befunde aus Gesteinsschichten belegen diesen Wandel direkt: Je tiefer eine ungestörte Sedimentschicht liegt, desto älter sind die darin eingeschlossenen Fossilien und desto stärker unterscheiden sie sich oft von heute lebenden Arten.",
+      "Fossile Abstammungsreihen wie die Entwicklung der Pferde von kleinen, mehrzehigen Waldbewohnern mit flachen Backenzähnen zu großen, einzehigen Steppenläufern mit hochkronigen Mahlzähnen dokumentieren schrittweise Anpassungen an veränderte Umweltbedingungen wie die Ausbreitung von Grassteppen. Auch fossile Walreihen zeigen den allmählichen Übergang von vierbeinigen Landraubtieren zu heutigen Meeressäugern.",
+      "Brückentiere (Mosaikformen) wie der aus den Solnhofener Plattenkalken bekannte Urvogel Archaeopteryx vereinen typische Merkmale einer älteren Tiergruppe (bezahnter Kiefer, lange Knochenschwanzwirbelsäule, Handkrallen kleiner Raubdinosaurier) mit neuen Merkmalen einer jüngeren Gruppe (asymmetrische Schwungfedern, Gabelbein). Solche Fossilien belegen keine lineare »Fortschrittsleiter«, sondern verzweigte Verwandtschaftslinien und stützen die Evolutionstheorie als empirisch geprüfte naturwissenschaftliche Erklärung."
+    ],
+    "example": "Archaeopteryx vereint drei klare Reptilien- bzw. Dinosauriermerkmale (Zähne im Kiefer, getrennte Finger mit Krallen, knöcherner Schwanz) mit zwei Vogelmerkmalen (echte Federn an Flügeln und Schwanz sowie ein Gabelbein) in ein und demselben Skelett.",
+    "takeaway": "Fossile Abstammungsreihen und Brückentiere mit Merkmalsmosaik belegen die Stammesgeschichte als fortlaufendes, empirisch untersuchbares Evolutionsgeschehen.",
+    "sourceIds": ["lehrplan", "archaeopteryx", "bio10"],
+    "figures": ["archaeopteryx"],
+    "lab": "fossilien",
+    "quiz": {
+      "question": "Was kennzeichnet ein Brückentier wie Archaeopteryx aus evolutionärer Sicht?",
+      "answer": "Es zeigt in einem Organismus gleichzeitig typische Merkmale zweier verwandter Großgruppen als Mosaikform.",
+      "wrong": [
+        "Es beweist, dass heutige Vögel sich direkt aus modernen Säugetieren entwickelt haben.",
+        "Es ist erst nach dem Aussterben aller heute lebenden Vogelarten entstanden."
+      ],
+      "explanation": "Brückentiere verbinden ursprüngliche Merkmale einer älteren Stammgruppe (hier kleine Theropoden-Dinosaurier) mit abgeleiteten Merkmalen einer jüngeren Gruppe (Vögel) in zeitlich passender Gesteinsschicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale des Brückentiers Archaeopteryx zuordnen",
+      "instruction": "Ordne jedes Skelettmerkmal des Archaeopteryx der jeweiligen Vergleichsgruppe zu.",
+      "categories": ["Merkmal wie bei frühen Raubdinosauriern", "Merkmal wie bei heutigen Vögeln"],
+      "entries": [
+        {
+          "text": "Mit Zähnen besetzte Kiefer ohne Horn­schnabel",
+          "target": 0,
+          "feedback": "Heutige Vögel sind zahnlos; Zähne im Kiefer teilen sie mit ihren Vorfahren."
+        },
+        {
+          "text": "Asymmetrische Schwungfedern an den Vorderextremitäten",
+          "target": 1,
+          "feedback": "Echte Flugfedern finden sich heute ausschließlich bei Vögeln."
+        },
+        {
+          "text": "Lange, gegliederte knöcherne Schwanzwirbelsäule",
+          "target": 0,
+          "feedback": "Moderne Vögel besitzen nur einen kurzen, verschmolzenen Schwanzstummel."
+        },
+        {
+          "text": "Verwachsene Schlüsselbeine zum elastischen Gabelbein (Furcula)",
+          "target": 1,
+          "feedback": "Das Gabelbein stützt den Flugapparat der Vögel und einiger enger Dinosaurierverwandter."
+        }
+      ],
+      "conclusion": "Gerade diese Mischung verschiedener Merkmale im passenden Erdzeitalter belegt den allmählichen Übergang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel der fossilen Pferdereihe, warum der Wandel der Zehenzahl und der Backenzähne mit Veränderungen der Umwelt zusammenhängt.",
+        "hints": [
+          "Wie veränderte sich das Klima vom dichten Wald zur offenen Steppe?",
+          "Welche Rolle spielen hartes Kieselsäure-haltiges Gras und fester Boden?"
+        ],
+        "model": "Als sich frühere Wälder zu trockeneren, offenen Grassteppen wandelten, waren kleine Tiere mit mehreren gespreizten Zehen auf weichem Waldboden im Nachteil. Auf hartem Steppenboden boten längere Beine mit einer einzigen tragenden Mittelzehe (Huf) höhere Laufgeschwindigkeit vor Räubern. Gleichzeitig nutzte die Umstellung von weichem Laub auf hartes, kieselsäurehaltiges Gras die Zähne stark ab, sodass sich über Generationen höhere, schmelzfaltige Backenzähne als vorteilhaft durchsetzten.",
+        "criteria": [
+          "Ich beschreibe den Lebensraumwandel von Wald zu Steppe.",
+          "Ich verknüpfe Hufbildung und Beinlänge mit schnellerer Flucht auf hartem Boden.",
+          "Ich erkläre die Anpassung der Backenzähne an harte Grasnahrung."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Text im Internet behauptet: »Wenn eine Zwischenform fehlt, ist Evolution nur eine unbewiesene Theorie.« Nimm anhand des naturwissenschaftlichen Theoriebegriffs und der Fossilüberlieferung Stellung.",
+        "hints": [
+          "Was bedeutet »Theorie« in den Naturwissenschaften?",
+          "Warum versteinert nur ein winziger Bruchteil aller je lebenden Organismen?"
+        ],
+        "model": "Diese Behauptung verwechselt den alltagssprachlichen Begriff »Theorie« (bloße Vermutung) mit einer naturwissenschaftlichen Theorie, die auf tausenden überprüfbaren Befunden aus Fossilien, Anatomie und Genetik ruht. Zudem entstehen Fossilien nur unter seltenen Bedingungen bei rascher Einbettung unter Luftabschluss, sodass die Überlieferung naturgemäß lückenhaft bleibt. Dennoch zeigen zahlreiche Funde wie Archaeopteryx oder frühe Walformen klare Übergangsmerkmale in der genau passenden geologischen Reihenfolge.",
+        "criteria": [
+          "Ich grenze den naturwissenschaftlichen Theoriebegriff vom Alltagswort ab.",
+          "Ich erkläre geologische Gründe für Lücken in der Fossilüberlieferung.",
+          "Ich nenne Brückentiere und andere Fachdisziplinen als Belege."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-evolutionsfaktoren",
+    "lb": 4,
+    "title": "Erweiterte Evolutionstheorie: Variabilität und Selektion",
+    "period": "B9 LB 4 · Evolution",
+    "intro": "Wie verändert sich eine Population über viele Generationen, ohne dass einzelne Tiere ihre Gene »willentlich« an neue Lebensbedingungen anpassen könnten?",
+    "paragraphs": [
+      "Die erweiterte Evolutionstheorie verbindet Darwins Selektionsgedanken mit moderner Genetik und Ökologie. Der erste Baustein ist die genetische Variabilität innerhalb einer Population: Durch zufällige Mutationen der DNA und durch Rekombination bei der Meiose und Befruchtung unterscheiden sich Individuen derselben Art erblich in Körperbau, Färbung, Stoffwechsel oder Verhalten – völlig ungerichtet und unabhängig davon, ob ein Merkmal gerade nützlich ist.",
+      "Weil stets mehr Nachkommen erzeugt werden, als angesichts begrenzter Ressourcen wie Nahrung, Raum oder Schutzplätze überleben können, wirkt die natürliche Selektion als gerichtete Auslese. Individuen mit Merkmalen, die unter den aktuellen Umweltbedingungen zu besserem Überleben oder mehr Nachkommen führen, haben eine höhere Überlebens- und Fortpflanzungschance.",
+      "Über viele Generationen steigt dadurch der Anteil dieser vorteilhaften Erbanlagen im Genpool der Population. Evolution vollzieht sich immer auf Ebene der Population über Generationen – niemals als gezielte Körperveränderung einzelner Individuen durch Gebrauch oder Nichtgebrauch eines Organs."
+    ],
+    "example": "In einer Käferpopulation entstehen durch zufällige Mutation wenige Tiere mit dunklerer Körperfarbe. Zieht der Boden durch dunkle Vulkanasche nach, übersehen Fressfeinde die dunklen Käfer eher, sodass diese häufiger Nachkommen zeugen und nach zwanzig Generationen die Mehrheit bilden.",
+    "takeaway": "Ungerichtete genetische Variabilität liefert die Vielfalt an Merkmalen, aus der die natürliche Selektion über unterschiedliche Fortpflanzungserfolge Generation für Generation bestimmte Varianten anreichert.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["evolutionsfaktoren"],
+    "lab": "selektion",
+    "quiz": {
+      "question": "Welche Aussage beschreibt das Zusammenspiel von Variabilität und Selektion fachlich richtig?",
+      "answer": "Zufällig entstandene erbliche Unterschiede werden unter bestimmten Umweltbedingungen unterschiedlich erfolgreich vererbt.",
+      "wrong": [
+        "Individuen verändern ihre DNA bewusst, sobald sich ihre Umwelt wandelt.",
+        "Die Umwelt löst genau die passenden Mutationen gezielt nach Bedarf aus."
+      ],
+      "explanation": "Mutationen und Neukombination entstehen ungerichtet. Erst die natürliche Selektion durch Umweltfaktoren sortiert, welche Varianten sich häufiger fortpflanzen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf einer Anpassung über Generationen",
+      "instruction": "Ordne die Schritte einer evolutionären Veränderung in einer Population.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        {
+          "text": "Durch Mutation und Rekombination liegen in der Population verschiedene erbliche Merkmale vor.",
+          "target": 0,
+          "feedback": "Ohne erbliche Ausgangsvielfalt hat die Selektion keinen Ansatzpunkt."
+        },
+        {
+          "text": "Ein Umweltfaktor wie Nahrungsknappheit oder ein Fressfeind wirkt als Selektionsdruck.",
+          "target": 1,
+          "feedback": "Begrenzte Ressourcen und Gefahren treffen unterschiedliche Varianten ungleich."
+        },
+        {
+          "text": "Besser angepasste Individuen überleben häufiger und zeugen im Schnitt mehr Nachkommen.",
+          "target": 2,
+          "feedback": "Der Fortpflanzungserfolg bestimmt, welche Erbanlagen weitergegeben werden."
+        },
+        {
+          "text": "Über viele Generationen verschiebt sich die Häufigkeit der Merkmale in der gesamten Population.",
+          "target": 3,
+          "feedback": "Erst die Veränderung im Genpool über Generationen ist Evolution."
+        }
+      ],
+      "conclusion": "Entscheidend für Evolution ist immer der veränderte Fortpflanzungserfolg erblicher Varianten in der Population."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Auf einer Insel mit vielen großen, harten Samen haben Vögel mit kräftigeren Schnäbeln mehr Nachwuchs. Erkläre diese Entwicklung mithilfe der Begriffe genetische Variabilität und natürliche Selektion.",
+        "hints": [
+          "Gab es unterschiedliche Schnabelformen schon vor der Dürre?",
+          "Was passiert über mehrere Brutperioden mit den Genen für kräftige Schnäbel?"
+        ],
+        "model": "Durch genetische Variabilität aufgrund von Mutationen und Rekombination schlüpfen in der Vogelpopulation Tiere mit leicht unterschiedlich großen und kräftigen Schnäbeln. Wenn nur harte Samen als Nahrung bleiben, können Vögel mit kräftigeren Schnäbeln diese besser knacken, überleben häufiger und ziehen mehr Jungtiere groß. Durch diese natürliche Selektion steigt über viele Generationen der Anteil der Erbanlagen für kräftige Schnäbel in der Population.",
+        "criteria": [
+          "Ich erkläre die Herkunft der vorhandenen Schnabelvielfalt über genetische Variabilität.",
+          "Ich stelle die Nahrungssituation als Selektionsdruck dar.",
+          "Ich begründe die Häufigkeitszunahme über den Fortpflanzungserfolg über Generationen."
+        ]
+      },
+      "2": {
+        "prompt": "Korrigiere den folgenden Fehlsatz: »Die Laufkäfer auf dem dunklen Waldboden haben sich selbst dunkel gefärbt, um nicht gefressen zu werden, und diese Eigenschaft an ihre Kinder vererbt.«",
+        "hints": [
+          "Können Käfer ihre Körperfarbe im Erbgut absichtlich verändern?",
+          "Welcher Prozess erklärt die dunkle Färbung wissenschaftlich?"
+        ],
+        "model": "Der Satz verwechselt zielgerichtete Selbstveränderung mit natürlicher Selektion. Ein einzelner Käfer kann seine erbliche Färbung nicht willentlich anpassen, und eine zu Lebzeiten erworbene Veränderung der Körperhaut verändert nicht die DNA seiner Keimzellen. Vielmehr besaßen durch zufällige Mutation und Rekombination schon vorher einige Käfer dunklere Panzer; auf dunklem Waldboden fielen diese Vögeln seltener auf, pflanzten sich häufiger fort und vererbten ihre dunkleren Varianten auf die nächsten Generationen.",
+        "criteria": [
+          "Ich weise die Vorstellung willentlicher Anpassung bzw. Vererbung erworbener Merkmale zurück.",
+          "Ich setze zufällige genetische Variabilität vor die Auslese.",
+          "Ich erkläre die Zunahme dunkler Käfer durch selektive Prädation und Fortpflanzung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-selektionsvorteil",
+    "lb": 4,
+    "title": "Angepasstheit an biotische und abiotische Faktoren",
+    "period": "B9 LB 4 · Evolution",
+    "intro": "Das weiße Winterfell des Schneehasen schützt ihn im verschneiten Gebirge perfekt – im braunen, schneearmen Herbstwald wird genau dieselbe Farbe zum Nachteil. Was bedeutet also »Angepasstheit«?",
+    "paragraphs": [
+      "Lebewesen stehen in Wechselwirkung mit abiotischen Umweltfaktoren (unbelebte Einflüsse wie Temperatur, Licht, Feuchtigkeit, Wind oder Bodenart) und biotischen Umweltfaktoren (Einflüsse lebender Organismen wie Fressfeinde, Parasiten, Beutetiere, Konkurrenten oder Bestäuber). Jedes Merkmal wirkt dabei in genau diesem konkreten Umfeld.",
+      "Ein erbliches Merkmal bringt einen Selektionsvorteil, wenn es unter den vorherrschenden Umweltbedingungen die Überlebens- oder Fortpflanzungswahrscheinlichkeit gegenüber Artgenossen ohne dieses Merkmal erhöht – etwa wachsartige Insektenhüllen gegen Verdunstung in trockenen Gebieten oder lange Blütenröhren passend zum Rüssel bestimmter Bestäuber.",
+      "Ändern sich die Umweltbedingungen, kann ein früherer Selektionsvorteil wertlos werden oder sogar zum Selektionsnachteil umschlagen. Angepasstheit ist daher niemals »allgemeine Perfektion«, sondern stets das Ergebnis früherer Selektion an bestimmte biotische und abiotische Bedingungen."
+    ],
+    "example": "Ein dichter Haar- oder Schuppenpelz und dunkle Färbung erwärmen ein Hochgebirgsinsekt in kalter Bergsonne schneller (Vorteil am abiotischen Faktor Temperatur), führen auf einer sonnigen Tieflandstraße jedoch rascher zur Überhitzung.",
+    "takeaway": "Ein Merkmal verschafft nur im Zusammenspiel mit den jeweiligen biotischen und abiotischen Umweltfaktoren einen Selektionsvorteil – ändert sich der Lebensraum, ändert sich die Auslese.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["angepasstheit"],
+    "quiz": {
+      "question": "Wann verschafft ein bestimmtes erbliches Merkmal einem Organismus einen Selektionsvorteil?",
+      "answer": "Wenn es in der jeweiligen Umwelt die Chance erhöht, zu überleben und sich erfolgreich fortzupflanzen.",
+      "wrong": [
+        "Wenn es ein Lebewesen unabhängig vom Lebensraum größer und schwerer macht.",
+        "Wenn es in jeder denkbaren Umgebung auf der Erde vorteilhaft bleibt."
+      ],
+      "explanation": "Selektion prüft Merkmale immer relativ zur aktuellen Umwelt: Tarnung, Energiehaushalt oder Abwehr müssen zu den dortigen abiotischen und biotischen Bedingungen passen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Umweltfaktor und Selektionsvorteil einordnen",
+      "instruction": "Ordne die Beispiele dem wirksamen Umweltfaktor zu.",
+      "categories": ["Abiotischer Selektionsfaktor", "Biotischer Selektionsfaktor"],
+      "entries": [
+        {
+          "text": "Eine sehr dicke Wachsschicht auf dem Chitinpanzer schützt Wüstenkäfer vor dem Austrocknen.",
+          "target": 0,
+          "feedback": "Trockenheit und Luftfeuchte sind abiotische (unbelebte) Umweltfaktoren."
+        },
+        {
+          "text": "Die grüne Färbung der Gottesanbeterin tarnt sie zwischen Blättern vor insektenfressenden Vögeln.",
+          "target": 1,
+          "feedback": "Fressfeinde und Beutetiere sind biotische Einflüsse anderer Lebewesen."
+        },
+        {
+          "text": "Verkümmerte Flügel bei Inselinsekten verhindern bei starkem Dauerwind das Abtreiben ins Meer.",
+          "target": 0,
+          "feedback": "Starker Wind ist ein abiotischer Klimafaktor."
+        },
+        {
+          "text": "Eine Schwebfliege mit Wespenzeichnung wird von erfahrenen Vögeln gemieden.",
+          "target": 1,
+          "feedback": "Die Lernreaktion des Fressfeinds gehört zu den biotischen Wechselwirkungen."
+        }
+      ],
+      "conclusion": "Beide Faktorengruppen formen gemeinsam, welche erblichen Merkmale sich in einer Population durchsetzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel der Schneefärbung eines Hasen oder der dunklen/hellen Flügelfarbe von Nachtfaltern auf Baumrinde, warum ein Selektionsvorteil nicht fest für alle Zeiten gilt.",
+        "hints": [
+          "Gegen welchen biotischen Faktor schützt die Färbung?",
+          "Was passiert, wenn Schnee kürzer liegt oder Baumrinde durch Ruß dunkler wird?"
+        ],
+        "model": "Die Tarnfarbe bietet Schutz vor dem biotischen Faktor Fressfeind nur so lange, wie sie mit dem Untergrund übereinstimmt. Liegt durch mildere Winter weniger Schnee auf dunklem Boden, fällt ein weißes Tier Raubvögeln stärker auf und hat plötzlich einen Selektionsnachteil gegenüber früher braun bleibenden Artgenossen. Dasselbe gilt bei rußgeschwärzten Bäumen für helle Falter im Vergleich zu dunkleren Mutanten.",
+        "criteria": [
+          "Ich benenne Tarnung vor Fressfeinden als wirksamen Vorteil.",
+          "Ich zeige den Wandel des Vorteils zum Nachteil bei veränderter Umwelt.",
+          "Ich schließe auf eine mögliche Verschiebung der Merkmalshäufigkeit."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer windumtosten Felseninsel leben Käfer mit verkümmerten Flügeln deutlich häufiger als flugfähige Artgenossen auf dem windgeschützten Festland. Leite den Evolutionsprozess her.",
+        "hints": [
+          "Welcher abiotische Faktor unterscheidet Insel und Festland?",
+          "Warum haben Mutanten mit kurzen oder fehlenden Flügeln auf der Insel mehr Nachkommen?"
+        ],
+        "model": "In der Ausgangspopulation kamen durch genetische Variabilität selten Varianten mit verkürzten Flügeln vor, die auf dem Festland wegen schlechterer Flucht oder Nahrungssuche meist einen Selektionsnachteil hatten. Auf der stark windumtosten Insel weht der abiotische Faktor Wind hochfliegende Käfer jedoch häufig ins offene Meer. Käfer mit verkümmerten Flügeln bleiben bodennah geschützt, überleben öfter und vermehren sich erfolgreicher, sodass diese Variante auf der Insel über Generationen dominiert.",
+        "criteria": [
+          "Ich erkläre die ursprüngliche Vielfalt über Mutationen unabhängig vom Inselwind.",
+          "Ich stelle die entgegengesetzte Selektion auf Festland und windiger Insel klar gegenüber.",
+          "Ich begründe das Überwiegen flugunfähiger Käfer über mehrere Generationen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b9-isolation-artbildung",
+    "lb": 4,
+    "title": "Geographische Isolation und Entstehung der Artenvielfalt",
+    "period": "B9 LB 4 · Evolution",
+    "intro": "Wie konnten aus einer einzigen Festland-Vogelart auf abgelegenen Inselgruppen Dutzende verschiedene Arten mit ganz eigenen Schnäbeln und Gesängen entstehen?",
+    "paragraphs": [
+      "Solange Individuen einer Population sich frei untereinander fortpflanzen, werden neue Erbanlagen im gemeinsamen Genpool immer wieder durchmischt. Entsteht jedoch eine wirksame räumliche Barriere – etwa ein sich absenkender Meeresarm, ein entstehendes Hochgebirge, ein breiter Fluss oder eine verdriftete Inselpopulation –, kommt es zur geographischen Isolation.",
+      "Die getrennten Teilpopulationen tauschen kein Erbgut mehr aus; der Genfluss ist unterbrochen. Beide Gruppen sind nun auf sich gestellt: In ihnen treten unterschiedliche zufällige Mutationen auf, und auf beiden Seiten der Barriere wirken meist abweichende Umweltbedingungen und damit verschiedene Selektionsfaktoren. Oft startet eine kleine Gründerpopulation schon zu Beginn mit einer leicht veränderten Genverteilung.",
+      "Nach vielen tausend Generationen haben sich Körperbau, Verhalten, Fortpflanzungszeiten oder Paarungssignale der getrennten Gruppen so weit auseinanderentwickelt, dass sie sich selbst bei einem späteren Wiedertreffen nicht mehr erfolgreich miteinander kreuzen können – etwa weil ihre Balzgesänge nicht mehr zusammenpassen oder Nachkommen unfruchtbar bleiben. Es sind zwei eigenständige Arten entstanden; auf diesem Weg entsteht über geologische Zeiträume biologische Vielfalt."
+    ],
+    "example": "Gelangt ein kleiner Trupp von Finken auf eine abgelegene Insel mit viel Nektar und wenigen Körnern, unterbricht die Meeresstrecke den Genfluss zum Festland. Über viele Generationen selektiert die Insel auf schmalere Schnäbel und leicht abweichenden Gesang, bis Festland- und Inselform schließlich zwei getrennte Arten bilden.",
+    "takeaway": "Geographische Isolation unterbricht den Genfluss zwischen Teilpopulationen; unabhängige Mutationen und Selektion lassen sie auseinanderentwickeln, bis dauerhafte Fortpflanzungsschranken neue Arten trennen.",
+    "sourceIds": ["lehrplan"],
+    "figures": ["artbildung"],
+    "lab": "isolation",
+    "quiz": {
+      "question": "Welche unmittelbare Folge hat die geographische Isolation für zwei Teilpopulationen?",
+      "answer": "Der Genfluss zwischen den beiden Teilpopulationen wird unterbrochen.",
+      "wrong": [
+        "Beide Teilpopulationen erhalten sofort exakt dieselben neuen Mutationen.",
+        "Die Lebewesen einer Teilpopulation stellen jede geschlechtliche Fortpflanzung ein."
+      ],
+      "explanation": "Eine räumliche Barriere verhindert die gegenseitige Paarung, sodass Erbanlagen nicht mehr zwischen beiden Gruppen ausgetauscht werden und sich jede Population eigenständig verändert."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Von einer Ursprungsart zu zwei Arten",
+      "instruction": "Ordne die fünf Stadien der geographischen Artbildung zeitlich.",
+      "categories": ["Phase 1", "Phase 2", "Phase 3", "Phase 4", "Phase 5"],
+      "entries": [
+        {
+          "text": "Eine einheitliche Ausgangspopulation teilt einen gemeinsamen Genpool mit offenem Genfluss.",
+          "target": 0,
+          "feedback": "Am Anfang steht eine noch zusammenhängende Population derselben Art."
+        },
+        {
+          "text": "Ein Gebirge oder Meeresarm trennt die Population räumlich und unterbricht den Genfluss.",
+          "target": 1,
+          "feedback": "Durch die geographische Barriere können sich beide Gruppen nicht mehr paaren."
+        },
+        {
+          "text": "In beiden Gruppen entstehen unterschiedliche Mutationen unter oft verschiedenen Umweltbedingungen.",
+          "target": 2,
+          "feedback": "Unterschiedliche Selektion und Zufallseffekte verändern beide Genpools getrennt."
+        },
+        {
+          "text": "Körperbau, Paarungssignale oder Lebensrhythmen beider Gruppen weichen stark voneinander ab.",
+          "target": 3,
+          "feedback": "Über lange Zeit bauen sich feste Unterschiede zwischen den Teilpopulationen auf."
+        },
+        {
+          "text": "Selbst bei erneutem Kontakt bleiben beide Gruppen fortpflanzungsmäßig getrennt – zwei Arten sind entstanden.",
+          "target": 4,
+          "feedback": "Erst die dauerhafte Fortpflanzungsbarriere schließt die Artbildung ab."
+        }
+      ],
+      "conclusion": "Aus geographischer Trennung plus eigenständiger Evolution entsteht auf längere Sicht die Vielfalt verwandter Arten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in drei zusammenhängenden Sätzen, warum auf einer weit entfernten Inselgruppe oft deutlich mehr eng verwandte Vogelarten leben als auf einem einzelnen zusammenhängenden Wiesengebiet derselben Fläche.",
+        "hints": [
+          "Was leisten die Wasserstrecken zwischen einzelnen Inseln?",
+          "Warum bleiben entstandene Anpassungen auf den Inseln getrennt?"
+        ],
+        "model": "Die Meeresstrecken zwischen den einzelnen Inseln wirken als geographische Barrieren und unterbrechen den Genfluss zwischen den Vogelgruppen. Auf jeder Insel herrschen andere Nahrungsangebote und Kleinklimata, sodass unabhängige Mutationen und verschiedene Selektionsdrücke jede Teilpopulation in eine eigene Richtung formen. Über lange Zeiträume entwickeln die Inselgruppen abweichende Balzsignale und Körpermerkmale, sodass aus einer Stammart mehrere getrennte Arten nebeneinander entstehen.",
+        "criteria": [
+          "Ich nenne Wasserflächen zwischen Inseln als geographische Barriere gegen Genfluss.",
+          "Ich verknüpfe unterschiedliche Nahrungs- oder Umweltbedingungen mit getrennter Selektion.",
+          "Ich erkläre die Entstehung mehrerer fortpflanzungsmäßig getrennter Arten."
+        ]
+      },
+      "2": {
+        "prompt": "Durch Klimaveränderungen sinkt der Meeresspiegel, sodass zwei vor 500000 Jahren getrennte Teilpopulationen eines Laufkäfers wieder aufeinandertreffen. Woran prüfen Biologinnen und Biologen, ob bereits zwei verschiedene Arten entstanden sind?",
+        "hints": [
+          "Reicht es, auf kleine Farbunterschiede der Flügeldecken zu schauen?",
+          "Was bedeutet der biologische Artbegriff bei erneutem Kontakt?"
+        ],
+        "model": "Ein bloßer Farbunterschied reicht noch nicht, da es sich auch um zwei Varianten einer Art handeln könnte. Entscheidend ist, ob die Käfer beider Gruppen sich unter natürlichen Bedingungen frei untereinander paaren und dauerhaft fruchtbare Nachkommen hervorbringen. Bleiben Paarungssignale unverstanden, passen die Geschlechtsorgane nicht mehr zueinander oder bleiben Nachkommen unfruchtbar, hat sich eine Fortpflanzungsbarriere gebildet und die Trennung in zwei Arten ist abgeschlossen.",
+        "criteria": [
+          "Ich mache deutlich, dass äußere Unterschiede allein noch keine zwei Arten beweisen.",
+          "Ich nutze die erfolgreiche, fruchtbare Fortpflanzung unter natürlichen Bedingungen als Kriterium.",
+          "Ich nenne konkrete Barrieren bei erneutem Kontakt."
+        ]
+      }
+    }
+  }
+]
