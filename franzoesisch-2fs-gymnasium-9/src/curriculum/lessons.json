@@ -75,8 +75,8 @@
           "after": "(visiter) Strasbourg.",
           "options": [
             "visiterons",
-            "-ez",
-            "-ont"
+            "visiterez",
+            "visiteront"
           ],
           "answer": "visiterons",
           "explanation": "visiter + -ons ergibt visiterons."
@@ -87,8 +87,8 @@
           "after": "(prendre) le train.",
           "options": [
             "prendrai",
-            "-ez",
-            "-ont"
+            "prendras",
+            "prendront"
           ],
           "answer": "prendrai",
           "explanation": "prendre verliert das e: prendr- + -ai."
@@ -184,8 +184,8 @@
           "after": "(être) grand, je travaillerai à Strasbourg.",
           "options": [
             "serai",
-            "êtr-",
-            "être-"
+            "êtrai",
+            "êtreai"
           ],
           "answer": "serai",
           "explanation": "être wird zu ser- + -ai."
@@ -196,8 +196,8 @@
           "after": "(recevoir) les informations demain.",
           "options": [
             "recevrons",
-            "êtr-",
-            "être-"
+            "receverons",
+            "recevoirons"
           ],
           "answer": "recevrons",
           "explanation": "recevoir wird zu recevr- + -ons."
@@ -294,8 +294,8 @@
           "after": "(être) architecte.",
           "options": [
             "serai",
-            "le métier",
-            "l'avenir"
+            "suis",
+            "étais"
           ],
           "answer": "serai",
           "explanation": "être im Futur: je serai."
@@ -306,8 +306,8 @@
           "after": "dans une entreprise.",
           "options": [
             "stage",
-            "le métier",
-            "l'avenir"
+            "projet",
+            "voyage"
           ],
           "answer": "stage",
           "explanation": "le stage bedeutet Praktikum."
@@ -515,8 +515,8 @@
           "after": "(vouloir) un conseil.",
           "options": [
             "voudrais",
-            "Vous répétez!",
-            " Répétez vite!"
+            "voudrai",
+            "veux"
           ],
           "answer": "voudrais",
           "explanation": "vouloir: Futurstamm voudr- + -ais."
@@ -527,8 +527,8 @@
           "after": "(pouvoir) m'aider?",
           "options": [
             "pourrais",
-            "Vous répétez!",
-            " Répétez vite!"
+            "pourrai",
+            "peux"
           ],
           "answer": "pourrais",
           "explanation": "pouvoir: pourr- + -ais."
@@ -573,7 +573,7 @@
       "answer": "je serais allé(e)",
       "wrong": [
         "je serai allé(e)",
-        "j'irais demain"
+        "j'aurai allé(e)"
       ],
       "explanation": "Bei être-Verben bildest du das conditionnel passé mit être: je serais allé(e).",
       "optionLanguage": "de"
@@ -649,10 +649,10 @@
           "options": [
             "je serais allé(e)",
             "je serai allé(e)",
-            "j'irais demain"
+            "j'aurai allé(e)"
           ],
           "answer": "je serais allé(e)",
-          "explanation": "Bei être-Verben: je serais allé(e) – conditionnel von être plus participe passé."
+          "explanation": "Bei être-Verben bildest du das conditionnel passé mit être: je serais allé(e)."
         }
       ]
     }
@@ -734,8 +734,8 @@
           "after": "(venir) demain, nous irons en ville.",
           "options": [
             "viens",
-            "das conditionnel présent",
-            "das futur simple"
+            "venais",
+            "viendras"
           ],
           "answer": "viens",
           "explanation": "Typ I: si + présent."
@@ -746,8 +746,8 @@
           "after": "(avoir) le temps, je voyagerais.",
           "options": [
             "avais",
-            "das conditionnel présent",
-            "das futur simple"
+            "ai",
+            "aurais"
           ],
           "answer": "avais",
           "explanation": "Typ II: si + imparfait."
@@ -844,8 +844,8 @@
           "after": "te reposer.",
           "options": [
             "devrais",
-            "dois partir",
-            "vas dormir"
+            "dois",
+            "vas"
           ],
           "answer": "devrais",
           "explanation": "devrais (conditionnel von devoir) macht den Ratschlag freundlich."
@@ -856,8 +856,8 @@
           "after": "aussi parler avec un ami.",
           "options": [
             "pourrais",
-            "devrais crier",
-            "pars vite"
+            "devrais",
+            "peux"
           ],
           "answer": "pourrais",
           "explanation": "pourrais (conditionnel von pouvoir) schlägt eine Möglichkeit freundlich vor."
@@ -872,7 +872,7 @@
             "Repose-toi tout de suite!"
           ],
           "answer": "Tu devrais te reposer.",
-          "explanation": "Tu devrais im conditionnel ist ein freundlicher Ratschlag, kein Befehl."
+          "explanation": "Tu devrais im conditionnel klingt wie ein freundlicher Ratschlag, nicht wie ein Befehl."
         }
       ]
     }
@@ -902,7 +902,7 @@
       "answer": "à Strasbourg (einen Ort)",
       "wrong": [
         "Paul (eine Person)",
-        "vais (das Verb)"
+        "à Paul (eine Person mit à)"
       ],
       "explanation": "y ersetzt hier die Ortsangabe à Strasbourg und steht vor dem Verb.",
       "optionLanguage": "de"
@@ -979,7 +979,7 @@
           "options": [
             "à Strasbourg (einen Ort)",
             "Paul (eine Person)",
-            "vais (das Verb)"
+            "à Paul (eine Person mit à)"
           ],
           "answer": "à Strasbourg (einen Ort)",
           "explanation": "y ersetzt hier die Ortsangabe à Strasbourg und steht vor dem Verb."
@@ -1075,8 +1075,8 @@
           "after": "ai deux.",
           "options": [
             "en",
-            "deux",
-            "trois sœurs"
+            "y",
+            "le"
           ],
           "answer": "en",
           "explanation": "en ersetzt des sœurs; die Zahl deux bleibt stehen: j'en ai deux."
@@ -1283,8 +1283,8 @@
           "after": "les loisirs des jeunes. (zeigt)",
           "options": [
             "montre",
-            "On peut conclure que …",
-            "Je voudrais …"
+            "conclut",
+            "veut"
           ],
           "answer": "montre",
           "explanation": "montre leitet die Themennennung ein."
@@ -1295,8 +1295,8 @@
           "after": "des élèves font du sport. (die meisten)",
           "options": [
             "La plupart",
-            "On peut conclure que …",
-            "Je voudrais …"
+            "Certains",
+            "Plusieurs"
           ],
           "answer": "La plupart",
           "explanation": "La plupart de beschreibt die größte Gruppe."
@@ -1344,7 +1344,7 @@
         "Tu as tort!",
         "C'est nul!"
       ],
-      "explanation": "Mit je ne suis pas d'accord parce que widersprichst du höflich und begründest deine Sicht.",
+      "explanation": "Je ne suis pas d'accord parce que widerspricht und begründet zugleich; Tu as tort und C'est nul greifen die Person an.",
       "optionLanguage": "de"
     },
     "takeaway": "Je pense que / à mon avis eröffnet deine Meinung; mit parce que begründest du sie und reagierst höflich auf andere.",
@@ -1393,8 +1393,8 @@
           "after": "avis, les vlogs sont intéressants. (meiner Meinung nach)",
           "options": [
             "À mon",
-            "Tu as tort!",
-            "C'est nul!"
+            "À ton",
+            "Selon ton"
           ],
           "answer": "À mon",
           "explanation": "À mon avis leitet eine Meinung ein."
@@ -1405,8 +1405,8 @@
           "after": "avec toi. (einverstanden)",
           "options": [
             "d'accord",
-            "Tu as tort!",
-            "C'est nul!"
+            "en désaccord",
+            "pas d'accord"
           ],
           "answer": "d'accord",
           "explanation": "Je suis d'accord bedeutet Zustimmung."
@@ -1421,7 +1421,7 @@
             "C'est nul!"
           ],
           "answer": "Je ne suis pas d'accord parce que …",
-          "explanation": "Mit je ne suis pas d'accord parce que widersprichst du höflich und begründest deine Sicht."
+          "explanation": "Je ne suis pas d'accord parce que widerspricht und begründet zugleich; Tu as tort und C'est nul greifen die Person an."
         }
       ]
     },
@@ -1454,7 +1454,7 @@
         "Il faut crier plus fort.",
         "On ne parle plus jamais."
       ],
-      "explanation": "Ruhig miteinander sprechen ist der faire Lösungsvorschlag.",
+      "explanation": "On pourrait + Infinitiv schlägt vor, statt zu befehlen oder zu schweigen.",
       "optionLanguage": "de"
     },
     "takeaway": "Im Konflikt: Situation beschreiben, eigene Sicht sagen, Lösung vorschlagen – offen und tolerant gegenüber anderen Sichtweisen.",
@@ -1503,8 +1503,8 @@
           "after": "parler calmement. (wir könnten)",
           "options": [
             "pourrait",
-            "Il faut crier plus fort.",
-            "On ne parle plus jamais."
+            "doit",
+            "va"
           ],
           "answer": "pourrait",
           "explanation": "On pourrait schlägt eine Möglichkeit vor."
@@ -1515,8 +1515,8 @@
           "after": "que tu devrais écouter. (ich denke)",
           "options": [
             "pense",
-            "Il faut crier plus fort.",
-            "On ne parle plus jamais."
+            "crie",
+            "ordonne"
           ],
           "answer": "pense",
           "explanation": "Je pense que leitet deine Sicht ein."
@@ -1531,7 +1531,7 @@
             "On ne parle plus jamais."
           ],
           "answer": "On pourrait parler calmement.",
-          "explanation": "Ruhig miteinander sprechen ist der faire Lösungsvorschlag."
+          "explanation": "On pourrait + Infinitiv schlägt vor, statt zu befehlen oder zu schweigen."
         }
       ]
     }
@@ -1561,7 +1561,7 @@
       "answer": "kurze Stichworte",
       "wrong": [
         "ganze ausformulierte Sätze",
-        "nur Bilder ohne Worte"
+        "Bilder ohne Stichworte"
       ],
       "explanation": "Kurze Notizen helfen dir, frei zu sprechen statt abzulesen.",
       "optionLanguage": "de"
@@ -1612,8 +1612,8 @@
           "after": "mon projet. (vorstellen)",
           "options": [
             "présenter",
-            "ganze ausformulierte Sätze",
-            "nur Bilder ohne Worte"
+            "présentez",
+            "présenterai"
           ],
           "answer": "présenter",
           "explanation": "Je vais vous présenter kündigt dein Thema an."
@@ -1624,8 +1624,8 @@
           "after": "? (Fragen)",
           "options": [
             "questions",
-            "ganze ausformulierte Sätze",
-            "nur Bilder ohne Worte"
+            "réponses",
+            "projets"
           ],
           "answer": "questions",
           "explanation": "Mit dieser Frage lädst du das Publikum ein."
@@ -1637,7 +1637,7 @@
           "options": [
             "kurze Stichworte",
             "ganze ausformulierte Sätze",
-            "nur Bilder ohne Worte"
+            "Bilder ohne Stichworte"
           ],
           "answer": "kurze Stichworte",
           "explanation": "Kurze Notizen helfen dir, frei zu sprechen statt abzulesen."
@@ -1722,8 +1722,8 @@
           "after": "visiter la cathédrale.",
           "options": [
             "devrais",
-            "À bientôt",
-            "Madame, Monsieur,"
+            "dois",
+            "veux"
           ],
           "answer": "devrais",
           "explanation": "devrais gibt in der E-Mail einen freundlichen Ratschlag."
@@ -1781,9 +1781,9 @@
       "answer": "Dort sitzt das Europäische Parlament.",
       "wrong": [
         "Dort sitzt die französische Regierung.",
-        "Dort steht der Eiffelturm."
+        "Dort sitzt die EU-Kommission."
       ],
-      "explanation": "Strasbourg ist Standort des Europäischen Parlaments.",
+      "explanation": "Das Europäische Parlament tagt in Strasbourg; Regierung und Eiffelturm sind in Paris.",
       "optionLanguage": "de"
     },
     "takeaway": "Strasbourg im Grand Est: Grenzstadt zu Deutschland und Sitz des Europäischen Parlaments – ein Symbol für Europa.",
@@ -1857,10 +1857,10 @@
           "options": [
             "Dort sitzt das Europäische Parlament.",
             "Dort sitzt die französische Regierung.",
-            "Dort steht der Eiffelturm."
+            "Dort sitzt die EU-Kommission."
           ],
           "answer": "Dort sitzt das Europäische Parlament.",
-          "explanation": "Strasbourg ist Standort des Europäischen Parlaments."
+          "explanation": "Das Europäische Parlament tagt in Strasbourg; Regierung und Eiffelturm sind in Paris."
         }
       ]
     }
@@ -1953,8 +1953,8 @@
           "after": ".",
           "options": [
             "romande",
-            "soixante-dix",
-            "septante-dix"
+            "allemande",
+            "italienne"
           ],
           "answer": "romande",
           "explanation": "La Suisse romande ist der frankophone Teil."
@@ -2109,7 +2109,7 @@
       "answer": "die deutsch-französische Freundschaft",
       "wrong": [
         "der französische Nationalfeiertag",
-        "der Beginn der Ferien"
+        "die Unterzeichnung des Versailler Vertrags"
       ],
       "explanation": "Der 22. Januar steht für die deutsch-französische Freundschaft.",
       "optionLanguage": "de"
@@ -2160,8 +2160,8 @@
           "after": "célèbre l'amitié franco-allemande.",
           "options": [
             "janvier",
-            "der französische Nationalfeiertag",
-            "der Beginn der Ferien"
+            "février",
+            "juillet"
           ],
           "answer": "janvier",
           "explanation": "Der 22. Januar ist der Gedenktag."
@@ -2172,8 +2172,8 @@
           "after": "scolaires montrent cette amitié. (Austausche)",
           "options": [
             "échanges",
-            "der französische Nationalfeiertag",
-            "der Beginn der Ferien"
+            "voyages",
+            "rencontres"
           ],
           "answer": "échanges",
           "explanation": "Schüleraustausche zeigen die Freundschaft."
@@ -2185,7 +2185,7 @@
           "options": [
             "die deutsch-französische Freundschaft",
             "der französische Nationalfeiertag",
-            "der Beginn der Ferien"
+            "die Unterzeichnung des Versailler Vertrags"
           ],
           "answer": "die deutsch-französische Freundschaft",
           "explanation": "Der 22. Januar steht für die deutsch-französische Freundschaft."
@@ -2220,7 +2220,7 @@
         "jedes Wort im Wörterbuch nachschlagen",
         "nur den letzten Satz lesen"
       ],
-      "explanation": "Überschrift, Bilder und bekannte Wörter geben dir die erste Orientierung.",
+      "explanation": "Überschrift und bekannte Wörter geben die erste Orientierung; jedes Wort nachschlagen oder nur den Schluss lesen verfehlt den Text.",
       "optionLanguage": "de"
     },
     "takeaway": "Lesestrategie: Orientierung über Überschrift und Bekanntes, dann gezielt Informationen entnehmen – auch aus mehreren Textteilen.",
@@ -2269,8 +2269,8 @@
           "after": ".",
           "options": [
             "Strasbourg",
-            "jedes Wort im Wörterbuch nachschlagen",
-            "nur den letzten Satz lesen"
+            "Lyon",
+            "Paris"
           ],
           "answer": "Strasbourg",
           "explanation": "Léa zieht nach Strasbourg."
@@ -2281,8 +2281,8 @@
           "after": "dès le premier jour. (Freundin)",
           "options": [
             "amie",
-            "jedes Wort im Wörterbuch nachschlagen",
-            "nur den letzten Satz lesen"
+            "voisine",
+            "cousine"
           ],
           "answer": "amie",
           "explanation": "Emma wird ihre Freundin."
@@ -2297,7 +2297,7 @@
             "nur den letzten Satz lesen"
           ],
           "answer": "Überschrift und bekannte Wörter nutzen",
-          "explanation": "Überschrift, Bilder und bekannte Wörter geben dir die erste Orientierung."
+          "explanation": "Überschrift und bekannte Wörter geben die erste Orientierung; jedes Wort nachschlagen oder nur den Schluss lesen verfehlt den Text."
         }
       ]
     }
@@ -2326,10 +2326,10 @@
       "question": "Worauf achtest du in einem Vlog besonders kritisch?",
       "answer": "auf die Art der Selbstdarstellung",
       "wrong": [
-        "nur auf die Musik",
-        "nur auf die Länge"
+        "auf die Followerzahl",
+        "auf den Drehort"
       ],
-      "explanation": "Die Selbstdarstellung ist ein zentrales filmisches Gestaltungsmittel in Vlogs.",
+      "explanation": "Im Vlog inszeniert sich die Person selbst (Auswahl, Nähe, Kommentar) – das prüfst du kritisch, nicht Followerzahl oder Drehort allein.",
       "optionLanguage": "de"
     },
     "takeaway": "Bei Hörsehtexten wirken Bild, Ton und Sprache zusammen; in Vlogs schätzt du die Selbstdarstellung kritisch ein.",
@@ -2378,8 +2378,8 @@
           "after": "de très près. (Kathedrale)",
           "options": [
             "cathédrale",
-            "nur auf die Musik",
-            "nur auf die Länge"
+            "tour",
+            "place"
           ],
           "answer": "cathédrale",
           "explanation": "Emma filmt die Kathedrale aus der Nähe."
@@ -2390,8 +2390,8 @@
           "after": "ses spectateurs. (beeindrucken)",
           "options": [
             "impressionner",
-            "nur auf die Musik",
-            "nur auf die Länge"
+            "filmer",
+            "montrer"
           ],
           "answer": "impressionner",
           "explanation": "Sie will ihre Zuschauer beeindrucken."
@@ -2402,11 +2402,11 @@
           "after": "",
           "options": [
             "auf die Art der Selbstdarstellung",
-            "nur auf die Musik",
-            "nur auf die Länge"
+            "auf die Followerzahl",
+            "auf den Drehort"
           ],
           "answer": "auf die Art der Selbstdarstellung",
-          "explanation": "Die Selbstdarstellung ist ein zentrales filmisches Gestaltungsmittel in Vlogs."
+          "explanation": "Im Vlog inszeniert sich die Person selbst (Auswahl, Nähe, Kommentar) – das prüfst du kritisch, nicht Followerzahl oder Drehort allein."
         }
       ]
     },
@@ -2489,8 +2489,8 @@
           "after": "» (beim Spaß haben / spielerisch)",
           "options": [
             "amusant",
-            "jedes Wort einzeln übersetzen",
-            "einen Text auswendig lernen"
+            "ennuyant",
+            "fatiguant"
           ],
           "answer": "amusant",
           "explanation": "On apprend en s'amusant steht im Artikel."
@@ -2501,8 +2501,8 @@
           "after": "für Jugendliche. (Ausstellung)",
           "options": [
             "exposition",
-            "jedes Wort einzeln übersetzen",
-            "einen Text auswendig lernen"
+            "école",
+            "bibliothèque"
           ],
           "answer": "exposition",
           "explanation": "Exposition bedeutet Ausstellung."
@@ -2548,9 +2548,9 @@
       "answer": "ihn überarbeiten und Struktur prüfen",
       "wrong": [
         "ihn sofort ohne Lesen abgeben",
-        "ihn nur einmal schnell durchsehen"
+        "ihn nur laut vorlesen"
       ],
-      "explanation": "Überarbeiten unter Anleitung gehört zur Texterstellung dazu.",
+      "explanation": "Überarbeiten heißt Struktur und Konnektoren prüfen und ändern, nicht nur durchsehen oder sofort abgeben.",
       "optionLanguage": "de"
     },
     "takeaway": "Eigene Texte: Vorlage nutzen, Struktur und Konnektoren beachten, überarbeiten – dann als Geschichte, Monolog oder Interview präsentieren.",
@@ -2599,8 +2599,8 @@
           "after": "est ton métier de rêve? (welcher)",
           "options": [
             "Quel",
-            "ihn sofort ohne Lesen abgeben",
-            "ihn nur einmal schnell durchsehen"
+            "Comment",
+            "Où"
           ],
           "answer": "Quel",
           "explanation": "Quel leitet die Interviewfrage ein."
@@ -2611,8 +2611,8 @@
           "after": "journaliste. (werden)",
           "options": [
             "devenir",
-            "ihn sofort ohne Lesen abgeben",
-            "ihn nur einmal schnell durchsehen"
+            "être",
+            "rester"
           ],
           "answer": "devenir",
           "explanation": "Devenir bedeutet werden."
@@ -2624,10 +2624,10 @@
           "options": [
             "ihn überarbeiten und Struktur prüfen",
             "ihn sofort ohne Lesen abgeben",
-            "ihn nur einmal schnell durchsehen"
+            "ihn nur laut vorlesen"
           ],
           "answer": "ihn überarbeiten und Struktur prüfen",
-          "explanation": "Überarbeiten unter Anleitung gehört zur Texterstellung dazu."
+          "explanation": "Überarbeiten heißt Struktur und Konnektoren prüfen und ändern, nicht nur durchsehen oder sofort abgeben."
         }
       ]
     },

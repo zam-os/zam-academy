@@ -165,6 +165,86 @@ describe("review fixes: cards, texts and workshops", () => {
 			expect(item.sample_solution!.length).toBeGreaterThan(8);
 		}
 	});
+	it("has no duplicate tier2 stems and bans the generic Kernregel stem", () => {
+		const tier2 = items.filter((i) => i.tier === "tier2_synthesis");
+		expect(tier2).toHaveLength(48);
+		expect(new Set(tier2.map((i) => i.question)).size).toBe(48);
+		for (const item of tier2) {
+			expect(item.question).not.toContain(
+				"Was ist die Kernregel dieser Lektion in einem Satz?",
+			);
+			expect(item.question).not.toMatch(/Kernregel dieser Lektion/);
+		}
+		for (const item of items) {
+			const distractors = (
+				item as { choice_distractors?: { reason: string }[] }
+			).choice_distractors;
+			if (!distractors) continue;
+			expect(distractors).toHaveLength(2);
+			for (const d of distractors)
+				expect(d.reason.length).toBeGreaterThan(3);
+		}
+	});
+	it("gives every tier2 card a complete retrievable answer", () => {
+		for (const item of items.filter((i) => i.tier === "tier2_synthesis")) {
+			expect(item.sample_solution).toBe(item.concept);
+			expect(item.sample_solution!.trim()).toMatch(/[.?]$/);
+			expect(item.sample_solution).not.toMatch(
+				/^Mit (enfin|d'abord)\.$|^Das conditionnel/,
+			);
+		}
+	});
+	it("pins the fixed workshop options so every option fits its gap", () => {
+		const goals = (id: string) => findLesson(id)!.workshop.goals;
+		expect(goals("f9-si-types")[0].options).toEqual([
+			"viens",
+			"venais",
+			"viendras",
+		]);
+		expect(goals("f9-si-types")[1].options).toEqual([
+			"avais",
+			"ai",
+			"aurais",
+		]);
+		expect(goals("f9-kurzpraesentation")[0].options).toEqual([
+			"présenter",
+			"présentez",
+			"présenterai",
+		]);
+		expect(goals("f9-kurzpraesentation")[1].options).toEqual([
+			"questions",
+			"réponses",
+			"projets",
+		]);
+		expect(goals("f9-amitie-22-janvier")[0].options).toEqual([
+			"janvier",
+			"février",
+			"juillet",
+		]);
+		expect(goals("f9-amitie-22-janvier")[1].options).toEqual([
+			"échanges",
+			"voyages",
+			"rencontres",
+		]);
+		expect(goals("f9-film-vlog")[0].options).toEqual([
+			"cathédrale",
+			"tour",
+			"place",
+		]);
+		expect(goals("f9-film-vlog")[1].options).toEqual([
+			"impressionner",
+			"filmer",
+			"montrer",
+		]);
+		for (const l of LESSONS)
+			for (const g of l.workshop.goals.slice(0, 2)) {
+				expect(new Set(g.options).size).toBe(3);
+				for (const opt of g.options)
+					expect(opt).not.toMatch(
+						/das conditionnel|das futur simple|ganze ausformulierte|nur Bilder|nur auf die/,
+					);
+			}
+	});
 	it("has a unique second paragraph per lesson with no template shell", () => {
 		const p2 = LESSONS.map((l) => l.paragraphs[1]);
 		expect(new Set(p2).size).toBe(24);
