@@ -1,0 +1,59 @@
+{
+	"checked": "2026-12-01",
+	"stages": [
+		{
+			"id": "avenir",
+			"title": "Ton avenir",
+			"subtitle": "Futur, Berufswünsche und Pläne",
+			"icon": "✦",
+			"hue": 210
+		},
+		{
+			"id": "conditions",
+			"title": "Si … alors",
+			"subtitle": "Bedingungen, Ratschläge und Hypothesen",
+			"icon": "?",
+			"hue": 265
+		},
+		{
+			"id": "pronoms",
+			"title": "Kurz und klar",
+			"subtitle": "y, en und unbestimmte Begleiter",
+			"icon": "Aa",
+			"hue": 165
+		},
+		{
+			"id": "opinions",
+			"title": "Ton avis compte",
+			"subtitle": "Meinung, Konflikt und Präsentation",
+			"icon": "↔",
+			"hue": 330
+		},
+		{
+			"id": "france-suisse",
+			"title": "France et Suisse",
+			"subtitle": "Grand Est, Schweiz, Geschichte und Freundschaft",
+			"icon": "◇",
+			"hue": 195
+		},
+		{
+			"id": "textes-medias",
+			"title": "Textes et médias",
+			"subtitle": "Lesen, Film, Sprachmittlung und eigene Texte",
+			"icon": "≋",
+			"hue": 30
+		}
+	],
+	"sources": [
+		{
+			"id": "lp",
+			"label": "ISB · Französisch 9 (2. Fremdsprache), Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/2-fremdsprache"
+		},
+		{
+			"id": "eu-fr",
+			"label": "European Union · France — country profile",
+			"url": "https://european-union.europa.eu/principles-countries-history/eu-countries/france_en"
+		}
+	]
+}
