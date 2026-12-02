@@ -107,6 +107,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | BwR 9 Realschule (LehrplanPLUS Bayern, Zweig II) | [`bwr-realschule-9/`](bwr-realschule-9/) | https://academy.zam-os.org/bwr-realschule-9/ | `zam-academy:bwr-realschule-9` |
 | Wirtschaft und Recht 8 Realschule (Bavaria, LehrplanPLUS, track II) | [`wirtschaft-recht-realschule-8/`](wirtschaft-recht-realschule-8/) | https://academy.zam-os.org/wirtschaft-recht-realschule-8/ | `zam-academy:wirtschaft-recht-realschule-8` |
 | Wirtschaft und Recht 8 Gymnasium (LehrplanPLUS Bayern, Wirtschaftswissenschaftliches Gymnasium) | [`wirtschaft-recht-gymnasium-8/`](wirtschaft-recht-gymnasium-8/) | Built by Pages on merge | `zam-academy:wirtschaft-recht-gymnasium-8` |
+| Grade 9 Economics and Law (Bavarian Gymnasium, WWG) | [wirtschaft-recht-gymnasium-9](wirtschaft-recht-gymnasium-9/) | Built by Pages on merge | `zam-academy:wirtschaft-recht-gymnasium-9` |
 | Wirtschaft und Recht 9 Realschule (LehrplanPLUS Bayern, WPFG I und III) | [`wirtschaft-recht-realschule-9/`](wirtschaft-recht-realschule-9/) | https://academy.zam-os.org/wirtschaft-recht-realschule-9/ | `zam-academy:wirtschaft-recht-realschule-9` |
 | Französisch 9 Realschule (LehrplanPLUS Bayern, Wahlpflichtfächergruppe IIIa, zweite Fremdsprache) | [`franzoesisch-realschule-9/`](franzoesisch-realschule-9/) | https://academy.zam-os.org/franzoesisch-realschule-9/ | `zam-academy:franzoesisch-realschule-9` |
 | Französisch 10 Realschule (LehrplanPLUS Bayern, Wahlpflichtfächergruppe IIIa, zweite Fremdsprache) | [`franzoesisch-realschule-10/`](franzoesisch-realschule-10/) | https://academy.zam-os.org/franzoesisch-realschule-10/ | `zam-academy:franzoesisch-realschule-10` |
@@ -187,6 +188,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # BwR 9: cd bwr-realschule-9 (dev server on :5191)
 # Wirtschaft und Recht 8: cd wirtschaft-recht-realschule-8 (dev server on :5294)
 # Wirtschaft und Recht 8 Gymnasium: cd wirtschaft-recht-gymnasium-8 (dev server on :5300)
+# Grade 9 Economics and Law Gymnasium: cd wirtschaft-recht-gymnasium-9 (dev server on :5327)
 # Wirtschaft und Recht 9: cd wirtschaft-recht-realschule-9 (dev server on :5192)
 # Deutsch 9: cd deutsch-realschule-9 (dev server on :5193)
 # Mathematik 10: cd mathematik-realschule-10 (dev server on :5194)
