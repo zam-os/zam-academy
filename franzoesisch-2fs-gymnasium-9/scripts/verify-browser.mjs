@@ -11,7 +11,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
-const output = process.env.BROWSER_QA_DIR ?? "/private/tmp/zam-f9-browser";
+const output = process.env.BROWSER_QA_DIR ?? join(tmpdir(), "zam-f9-browser");
 mkdirSync(output, { recursive: true });
 const lessons = JSON.parse(readFileSync(`${root}/src/curriculum/lessons.json`));
 // Each run needs fresh evidence: a saved partner checkbox must not flip to false.
@@ -142,7 +142,7 @@ try {
 	}
 	assert.equal(
 		await evaluate('document.querySelectorAll(".lesson-link").length'),
-		40,
+		lessons.length,
 	);
 	let states = 0;
 	for (const theme of ["light", "dark"]) {
