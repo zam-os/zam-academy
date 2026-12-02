@@ -1,0 +1,724 @@
+[
+  {
+    "id": "gpg9-eu-gruendung",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Von der EGKS zur Europäischen Union",
+    "period": "1951 bis heute",
+    "intro": "Wie aus einem Friedensprojekt von sechs Staaten eine Union mit 27 Mitgliedern wurde und warum die Entwicklung der EU heute aus verschiedenen Blickwinkeln bewertet wird.",
+    "review": "Wiederholung aus GPG 8: Nach dem Zweiten Weltkrieg war Europa zerstört und im Kalten Krieg geteilt.",
+    "paragraphs": [
+      "Nach zwei verheerenden Weltkriegen suchten sechs westeuropäische Staaten – Deutschland, Frankreich, Italien, Belgien, die Niederlande und Luxemburg – nach einem Weg, Kriege dauerhaft unmöglich zu machen. Im Jahr 1951 gründeten sie mit dem Vertrag von Paris die Europäische Gemeinschaft für Kohle und Stahl (EGKS, oft Montanunion genannt): Wer Kohle und Stahl gemeinsam kontrolliert, kann nicht mehr heimlich aufrüsten. Mit den Römischen Verträgen von 1957 weiteten die sechs Länder ihre Zusammenarbeit auf einen gemeinsamen Markt (EWG) und die zivile Kernenergie (Euratom) aus. Über mehrere Erweiterungsrunden wuchs die Gemeinschaft: 1973 traten Großbritannien, Irland und Dänemark bei, in den 1980er-Jahren folgten Griechenland, Spanien und Portugal, 1995 Österreich, Schweden und Finnland. Mit dem Vertrag von Maastricht (1992, in Kraft seit 1993) entstand die Europäische Union (EU) mit gemeinsamer Unionsbürgerschaft und der Grundlage für den Euro, der seit 2002 als Bargeld umläuft.",
+      "Nach dem Ende des Kalten Krieges schlossen sich 2004 und 2007 zwölf überwiegend mittel- und osteuropäische Staaten sowie 2013 Kroatien der EU an; nach dem Austritt Großbritanniens (Brexit 2020) zählt die Union 27 Mitgliedstaaten. Aus befürwortender Perspektive hat die EU über Jahrzehnte Frieden, Freizügigkeit beim Reisen, Studieren und Arbeiten sowie ein starkes wirtschaftliches Gewicht gesichert. Kritische Stimmen verweisen dagegen auf langwierige Abstimmungen, unterschiedliche wirtschaftliche Leistungsfähigkeit zwischen den Regionen und Debatten darüber, wie viele Aufgaben nach Brüssel verlagert werden sollten oder welche Staaten neu beitreten können."
+    ],
+    "takeaway": "Die EU entwickelte sich seit 1951 von einer Wirtschaftsgemeinschaft zur Sicherung des Friedens zu einem politischen Staatenverbund von heute 27 Ländern – getragen von Erfolgen bei Frieden und Binnenmarkt, aber auch begleitet von Debatten über Zuständigkeiten und Erweiterung.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "eu-geschichte", "bpb-eu", "klexikon-eu"],
+    "quiz": {
+      "question": "Was war der Hauptgedanke hinter der Gründung der Montanunion (EGKS) im Jahr 1951?",
+      "answer": "Kohle und Stahl gemeinsam zu verwalten, um neue Kriege in Europa unmöglich zu machen",
+      "wrong": [
+        "Bereits 1951 sofort eine gemeinsame europäische Währung und ein gemeinsames Heer einzuführen",
+        "Alle Nationalstaaten schon 1951 aufzulösen und durch eine einzige Regierung in Brüssel zu ersetzen"
+      ],
+      "explanation": "Die gemeinsame Kontrolle von Kohle und Stahl – damals die Schlüsselrohstoffe für Rüstung – verband wirtschaftliche Erholung mit dauerhafter Friedenssicherung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Meilensteine der europäischen Einigung ordnen",
+      "instruction": "Bringe die sechs Schritte der europäischen Integration vom ersten Vertrag bis zum Brexit in die richtige zeitliche Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1951: Sechs Gründerstaaten bilden die Montanunion (EGKS) für Kohle und Stahl",
+          "target": 0,
+          "feedback": "1951 startete die europäische Integration mit dem Vertrag von Paris zwischen sechs westeuropäischen Staaten."
+        },
+        {
+          "text": "1957: Römische Verträge gründen die Europäische Wirtschaftsgemeinschaft (EWG)",
+          "target": 1,
+          "feedback": "1957 erweiterten die sechs Gründerstaaten ihre wirtschaftliche Zusammenarbeit durch EWG und Euratom."
+        },
+        {
+          "text": "1992: Vertrag von Maastricht beschließt die Europäische Union und die Währungsunion",
+          "target": 2,
+          "feedback": "Der Vertrag von Maastricht (1992) bündelte die Zusammenarbeit zur Europäischen Union und führte die Unionsbürgerschaft ein."
+        },
+        {
+          "text": "2002: Der Euro wird als gemeinsames Bargeld in zwölf Staaten eingeführt",
+          "target": 3,
+          "feedback": "Zum 1. Januar 2002 löste der Euro als Bargeld nationale Währungen wie die D-Mark ab."
+        },
+        {
+          "text": "2004: Zehn vorwiegend mittel- und osteuropäische sowie Inselstaaten treten bei",
+          "target": 4,
+          "feedback": "Die große Erweiterung 2004 überwand die frühere Ost-West-Teilung Europas auch institutionell."
+        },
+        {
+          "text": "2020: Großbritannien verlässt als erster Staat die Europäische Union (Brexit)",
+          "target": 5,
+          "feedback": "Seit 2020 zählt die Europäische Union nach dem Austritt des Vereinigten Königreichs 27 Mitgliedstaaten."
+        }
+      ],
+      "conclusion": "Von 1951 über Rom (1957), Maastricht (1992), den Euro (2002) und die Erweiterung 2004 bis zum Brexit 2020 zeigt sich, dass die EU kein starres Gebilde ist, sondern ein historisch gewachsenes Projekt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum die EU aus sechs Ländern entstand und welche zwei verschiedenen Sichtweisen es heute auf ihre Entwicklung gibt.",
+        "hints": [
+          "Nenne den Ausgangspunkt 1951 nach dem Zweiten Weltkrieg.",
+          "Stelle eine positive Errungenschaft einer aktuellen Kritik oder Herausforderung gegenüber."
+        ],
+        "model": "Nach dem Zweiten Weltkrieg gründeten sechs westeuropäische Staaten 1951 die EGKS, um durch gemeinsame Kontrolle von Kohle und Stahl Frieden zu sichern, und bauten diese Zusammenarbeit ab 1957 und 1992 zur EU aus. Viele Menschen schätzen heute die Reisefreiheit, den Frieden in Europa und den gemeinsamen Markt. Kritiker bemängeln dagegen häufig komplizierte Regeln, langsame Entscheidungen bei 27 Mitgliedern und Diskussionen über gerechte Kostenverteilung.",
+        "criteria": [
+          "Der Ausgangspunkt der Friedenssicherung ab 1951/1957 ist korrekt erklärt.",
+          "Die Entwicklung bis zur EU (1992) und den Erweiterungen wird nachvollziehbar genannt.",
+          "Mindestens zwei unterschiedliche Perspektiven (Vorteile und Kritikpunkte) stehen begründet nebeneinander."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Mitschülerin sagt: „Die EU regelt doch eh nur noch Vorschriften für Gurken und Stecker und kostet nur Geld.“ Prüfe diese Aussage anhand historischer Fakten und aktueller Aufgaben der EU.",
+        "hints": [],
+        "model": "Die Aussage greift zu kurz, weil sie einen Teilbereich überbetont und zentrale Aufgaben übersieht. Historisch hat die europäische Einigung ab 1951 entscheidend dazu beigetragen, dass frühere Kriegsgegner wie Deutschland und Frankreich dauerhaft in Frieden leben. Wirtschaftlich und im Alltag bringt der gemeinsame Binnenmarkt mit einheitlichen Standards Vorteile für bayerische Exportbetriebe, sichert Verbraucherrechte und ermöglicht Reisefreiheit im Schengen-Raum. Berechtigt an der Kritik ist jedoch, dass Abstimmungen zwischen 27 Staaten oft langwierig sind und Bürgerinnen und Bürger bei unverständlichen Detailregeln das Gefühl fehlender Mitsprache bekommen können.",
+        "criteria": [
+          "Die pauschale Behauptung wird sachlich eingeordnet und nicht einfach bestätigt oder abgetan.",
+          "Historische Friedensfunktion und wirtschaftliche/alltagspraktische Bedeutung sind belegt.",
+          "Berechtigte Kritikpunkte an Bürokratie oder Schwerfälligkeit werden differenziert benannt."
+        ]
+      }
+    },
+    "figures": ["eu-entwicklung-karte"]
+  },
+  {
+    "id": "gpg9-eu-zusammenarbeit",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Politische und wirtschaftliche Zusammenarbeit in der EU",
+    "period": "Gegenwart",
+    "intro": "Wie Binnenmarkt und EU-Organe zusammenwirken und welche aktuellen Fragen die Union heute bewegen.",
+    "paragraphs": [
+      "Der wirtschaftliche Kern der Europäischen Union ist der gemeinsame Binnenmarkt mit den vier Grundfreiheiten: Waren, Personen, Dienstleistungen und Kapital können sich über Staatsgrenzen hinweg frei bewegen, Zölle im Innern fallen weg. Für eine exportstarke Region wie Bayern bedeutet das planbare Lieferketten und Absatzmärkte ohne Grenzkontrollen im Schengen-Raum. In der Eurozone erleichtert die gemeinsame Währung zusätzlich Vergleiche und Zahlungen, während Länder wie Polen oder Schweden eigene Währungen behalten haben.",
+      "Politisch wirken mehrere Organe zusammen: Die Bürgerinnen und Bürger wählen alle fünf Jahre direkt das Europäische Parlament, das gemeinsam mit dem Rat der Europäischen Union (den Fachministerinnen und Fachministern der Mitgliedstaaten) über EU-Gesetze und den Haushalt entscheidet. Die Europäische Kommission erarbeitet Gesetzesvorschläge und wacht über die Einhaltung der Verträge, der Europäische Rat der Staats- und Regierungschefs gibt die großen politischen Leitlinien vor, und der Europäische Gerichtshof prüft die Rechtmäßigkeit. Nach Artikel 23 des Grundgesetzes wirkt Deutschland an der EU mit, wenn diese demokratischen, rechtsstaatlichen und föderalen Grundsätzen verpflichtet bleibt. Aktuelle Konflikte betreffen etwa den Schutz der Rechtsstaatlichkeit in einzelnen Mitgliedstaaten, eine gemeinsame Asyl- und Migrationsregelung oder die Frage, wie Europa in Energie- und Sicherheitsfragen geschlossener auftreten kann."
+    ],
+    "takeaway": "Der EU-Binnenmarkt garantiert die vier Grundfreiheiten, während EU-Parlament, Ministerrat und Kommission Gesetze gemeinsam tragen – bei aktuellen Fragen wie Energie, Migration oder Rechtsstaatlichkeit prallen oft nationale Interessen aufeinander.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "eu-portal", "bpb-eu", "gg-art23"],
+    "quiz": {
+      "question": "Welche beiden Organe beschließen in der Regel gemeinsam neue EU-Gesetze?",
+      "answer": "Das Europäische Parlament gemeinsam mit dem Rat der Europäischen Union",
+      "wrong": [
+        "Ausschließlich der Präsident des Europäischen Gerichtshofs und der Bundestag",
+        "Die Europäische Zentralbank und die Landesregierungen der Bundesländer"
+      ],
+      "explanation": "Im ordentlichen Gesetzgebungsverfahren bringt die Kommission Vorschläge ein, über die Parlament (Vertretung der Bürger) und Ministerrat (Vertretung der Regierungen) gemeinsam entscheiden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "EU-Organe und Freiheiten des Binnenmarktes zuordnen",
+      "instruction": "Ordne jede Beschreibung der passenden EU-Institution beziehungsweise dem richtigen Bestandteil der Zusammenarbeit zu.",
+      "categories": [
+        "Europäisches Parlament",
+        "Europäische Kommission",
+        "Rat / Europäischer Rat",
+        "EU-Binnenmarkt"
+      ],
+      "entries": [
+        {
+          "text": "Wird alle fünf Jahre direkt von den Bürgerinnen und Bürgern der EU gewählt",
+          "target": 0,
+          "feedback": "Das Europäische Parlament vertritt die EU-Bürgerinnen und -Bürger direkt und verabschiedet zusammen mit dem Ministerrat Gesetze."
+        },
+        {
+          "text": "Schlägt neue EU-Gesetze vor und prüft, ob Mitgliedstaaten Verträge einhalten",
+          "target": 1,
+          "feedback": "Die Europäische Kommission besitzt das Initiativrecht für Gesetzesentwürfe und gilt als Hüterin der Verträge."
+        },
+        {
+          "text": "Vertretung der Regierungen der Mitgliedstaaten, die Leitlinien vorgibt und mitentscheidet",
+          "target": 2,
+          "feedback": "Im Europäischen Rat und im Ministerrat bringen die Regierungen der 27 Mitgliedstaaten ihre nationalen Positionen ein."
+        },
+        {
+          "text": "Freier Verkehr von Waren, Personen, Dienstleistungen und Kapital ohne Binnenzölle",
+          "target": 3,
+          "feedback": "Die vier Grundfreiheiten sind die wirtschaftliche Grundlage des europäischen Binnenmarktes."
+        },
+        {
+          "text": "Ein Handwerksbetrieb aus Niederbayern erledigt ohne Handelszoll einen Auftrag in Oberösterreich",
+          "target": 3,
+          "feedback": "Grenzüberschreitende Aufträge ohne Zölle nutzen direkt die Dienstleistungs- und Warenfreiheit des Binnenmarktes."
+        }
+      ],
+      "conclusion": "In der EU treffen zwei Prinzipien aufeinander: direkte demokratische Vertretung über das Parlament und mitgliedstaatliche Interessen über die Räte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe anhand eines Alltags- oder Betriebsbeispiels aus Bayern, wie sich die wirtschaftliche Zusammenarbeit der EU auswirkt, und nenne eine aktuelle politische Streitfrage in der Union.",
+        "hints": [
+          "Denke an eine der vier Grundfreiheiten (z. B. Waren oder Personen).",
+          "Wähle eine aktuelle Frage wie Klimaschutz, Energie, Rechtsstaatlichkeit oder Migration."
+        ],
+        "model": "Wenn ein Handwerksbetrieb oder Zulieferer aus Bayern Bauteile nach Österreich liefert oder Fachkräfte grenzüberschreitend arbeiten, fallen im EU-Binnenmarkt dank der Waren- und Personenfreizügigkeit keine Zölle an, und der Euro erspart Umtauschgebühren. Gleichzeitig zeigt sich etwa beim Thema Migration oder Klimapolitik ein Konflikt: Manche Staaten fordern solidarische Verteilung und strenge Klimaziele, während andere nationale Entscheidungen und eigene wirtschaftliche Belastungsgrenzen betonen.",
+        "criteria": [
+          "Mindestens eine Grundfreiheit des Binnenmarktes ist konkret am Beispiel erklärt.",
+          "Eine aktuelle politische Fragestellung der EU ist präzise benannt.",
+          "Unterschiedliche Interessen innerhalb der EU werden sachlich dargestellt."
+        ]
+      },
+      "2": {
+        "prompt": "Bei wichtigen Entscheidungen der EU-Außenpolitik gilt oft das Einstimmigkeitsprinzip im Rat. Diskutiere einen Vorteil und ein Problem dieser Regelung für die Handlungsfähigkeit der EU.",
+        "hints": [],
+        "model": "Das Einstimmigkeitsprinzip schützt zunächst die Souveränität auch kleinerer Mitgliedstaaten, weil kein Land bei zentralen Fragen gegen seinen ausdrücklichen Willen überstimmt wird; Beschlüsse haben dadurch eine sehr hohe Rückendeckung. Gleichzeitig erschwert und verlangsamt die Regelung die Handlungsfähigkeit der Union erheblich, weil ein einzelner Staat eine gemeinsame Stellungnahme oder Sanktion blockieren kann. Deshalb wird diskutiert, ob in bestimmten Bereichen qualifizierte Mehrheitsentscheidungen sinnvoller wären.",
+        "criteria": [
+          "Der Schutz kleinerer Staaten bzw. nationaler Souveränität wird als Vorteil genannt.",
+          "Die Blockadegefahr und Verlangsamung bei 27 Staaten wird als Nachteil erläutert.",
+          "Ein begründetes Abwägen zwischen Mitsprache und Handlungsfähigkeit ist erkennbar."
+        ]
+      }
+    },
+    "figures": ["eu-organe-binnenmarkt"]
+  },
+  {
+    "id": "gpg9-eu-erweiterung",
+    "lb": 1,
+    "tracks": ["M"],
+    "lehrplan": "GPG M9 LB 1: Lebensraum Erde (M-Zug)",
+    "title": "EU-Erweiterung: Kriterien, Chancen und Grenzen",
+    "period": "1993 bis heute",
+    "intro": "Welche Bedingungen Beitrittskandidaten erfüllen müssen und welche Vor- und Nachteile eine weitere Aufnahme unterschiedlicher Länder mit sich bringt.",
+    "paragraphs": [
+      "Wenn ein europäisches Land Mitglied der EU werden möchte, reicht ein bloßer Antrag nicht aus. Seit 1993 gelten die Kopenhagener Kriterien: Erstens muss das politische Kriterium erfüllt sein – stabile demokratische Institutionen, Rechtsstaatlichkeit, Wahrung der Menschenrechte sowie Schutz von Minderheiten. Zweitens verlangt das wirtschaftliche Kriterium eine funktionsfähige Marktwirtschaft, die dem Wettbewerb im Binnenmarkt standhält. Drittens muss der Kandidat das gesamte geltende EU-Recht (den sogenannten Acquis communautaire) übernehmen und anwenden können; zudem achtet die EU auf ihre eigene Aufnahmefähigkeit.",
+      "Derzeit führen mehrere Staaten auf dem Westbalkan sowie Länder wie die Ukraine oder die Republik Moldau Verhandlungen oder besitzen den Status als Beitrittskandidat. Befürworter einer Erweiterung betonen, dass eine Aufnahme Demokratie und Frieden stabilisiert, einen größeren gemeinsamen Markt schafft und geopolitische Einflusssphären autoritärer Mächte begrenzt. Kritiker und Skeptiker geben zu bedenken, dass große Unterschiede bei Löhnen, Verwaltung und Rechtsstaatlichkeit zu Spannungen führen, Fördergelder umgeschichtet werden müssten und Entscheidungsprozesse unter noch mehr Staaten ohne interne Reformen schwerfälliger werden könnten."
+    ],
+    "takeaway": "Ein EU-Beitritt setzt Demokratie, Rechtsstaatlichkeit, eine stabile Marktwirtschaft und die Übernahme des EU-Rechts voraus – ob er gelingt, hängt sowohl vom Kandidaten als auch von der Reformfähigkeit der EU ab.",
+    "sourceIds": ["lehrplan-m", "eu-portal", "bpb-eu"],
+    "quiz": {
+      "question": "Was prüft das politische Kriterium der Kopenhagener Kriterien vor einem EU-Beitritt?",
+      "answer": "Stabile Demokratie, Rechtsstaatlichkeit, Menschenrechte und Minderheitenschutz",
+      "wrong": [
+        "Ob das Beitrittsland mindestens 30 Millionen Einwohnerinnen und Einwohner besitzt",
+        "Ob die Hauptstadt des Bewerberlandes bereits den Euro als Zahlungsmittel druckt"
+      ],
+      "explanation": "Vor Beginn und Abschluss der Verhandlungen müssen Grundrechte, unabhängige Gerichte, freie Wahlen und der Schutz von Minderheiten verlässlich gesichert sein."
+    },
+    "labId": "eu-beitritt",
+    "workshop": {
+      "kind": "classify",
+      "title": "Argumente und Kriterien einer EU-Erweiterung prüfen",
+      "instruction": "Ordne jede Aussage dem richtigen Kriterium beziehungsweise der passenden Perspektive (Vorteil vs. Risiko) zu.",
+      "categories": [
+        "Kopenhagener Kriterium",
+        "Chance einer Erweiterung",
+        "Risiko / Herausforderung"
+      ],
+      "entries": [
+        {
+          "text": "Unabhängige Gerichte, Schutz von Minderheiten und freie Wahlen im Bewerberland",
+          "target": 0,
+          "feedback": "Das gehört zum politischen Kopenhagener Kriterium, das vor jedem Beitritt erfüllt sein muss."
+        },
+        {
+          "text": "Stärkere politische Stabilität und demokratische Verankerung in Nachbarregionen Europas",
+          "target": 1,
+          "feedback": "Schon frühere Erweiterungen haben Demokratie und Rechtsstaat in Beitrittsländern gefestigt."
+        },
+        {
+          "text": "Mögliche Blockaden im Ministerrat, wenn noch mehr Staaten bei Einstimmigkeit mitentscheiden",
+          "target": 2,
+          "feedback": "Ohne Reformen der Abstimmungsregeln sinkt bei steigender Mitgliederzahl die Entscheidungsfähigkeit."
+        },
+        {
+          "text": "Funktionsfähige Marktwirtschaft und vollständige Übernahme des geltenden EU-Rechts",
+          "target": 0,
+          "feedback": "Wirtschafts- und Acquis-Kriterium sorgen dafür, dass der gemeinsame Binnenmarkt funktionsfähig bleibt."
+        },
+        {
+          "text": "Große Einkommens- und Strukturunterschiede erfordern hohe Fördermittel und lange Übergangsfristen",
+          "target": 2,
+          "feedback": "Wirtschaftlich schwächere Regionen beanspruchen Strukturfonds, was zu Verteilungskonflikten führen kann."
+        },
+        {
+          "text": "Erweiterung des Binnenmarktes für Unternehmen und Fachkräfte aus Bayern und der EU",
+          "target": 1,
+          "feedback": "Ein größerer Binnenmarkt schafft zusätzliche Handels- und Investitionsmöglichkeiten."
+        }
+      ],
+      "conclusion": "Jede Erweiterung verbindet eine strenge Prüfung der Kopenhagener Kriterien mit einer politischen Abwägung zwischen Stabilitätsgewinn und Anpassungskosten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei Kopenhagener Kriterien und stelle je einen möglichen Vorteil und einen Nachteil einer weiteren EU-Erweiterung gegenüber.",
+        "hints": [
+          "Unterscheide politisches, wirtschaftliches und rechtliches Kriterium.",
+          "Nutze ein Beispiel für eine Chance und eines für eine Belastung oder Grenze."
+        ],
+        "model": "Die Kopenhagener Kriterien fordern erstens Demokratie, Rechtsstaatlichkeit sowie Menschen- und Minderheitenrechte, zweitens eine funktionsfähige Marktwirtschaft und drittens die Übernahme des EU-Rechts. Ein Vorteil weiterer Beitritte liegt darin, dass Frieden, Demokratie und wirtschaftliche Zusammenarbeit in Nachbarregionen wie dem Westbalkan gestärkt werden. Ein Nachteil besteht darin, dass wirtschaftliche Leistungsunterschiede den EU-Haushalt belasten und Beschlüsse zwischen noch mehr Staaten langsamer werden können.",
+        "criteria": [
+          "Alle drei Kopenhagener Kriterien (Politik, Wirtschaft, EU-Recht) sind korrekt erklärt.",
+          "Mindestens ein nachvollziehbarer Vorteil ist begründet.",
+          "Mindestens ein Risiko bzw. eine Grenze für die EU ist abgewogen."
+        ]
+      },
+      "2": {
+        "prompt": "Ein fiktives Bewerberland zeigt starkes Wirtschaftswachstum, schränkt jedoch die Pressefreiheit und die Unabhängigkeit der Gerichte ein. Begründe, wie die EU entscheiden sollte und welche Zwischenschritte statt eines sofortigen Beitritts denkbar sind.",
+        "hints": [],
+        "model": "Die EU darf das Land so lange nicht aufnehmen, wie das politische Kriterium verletzt ist, weil Rechtsstaatlichkeit und Pressefreiheit unverzichtbare Grundlagen der Union bilden. Ein rein wirtschaftlicher Erfolg reicht nicht aus, da unabhängige Gerichte auch für die Anwendung des gemeinsamen EU-Rechts nötig sind. Als Zwischenschritte bieten sich ein Assoziierungsabkommen, schrittweise Handelserleichterungen und gezielte Reformpartnerschaften an, die einen späteren Beitritt klar an messbare Verbesserungen bei Pressefreiheit und Justiz binden.",
+        "criteria": [
+          "Der Vorrang des politischen Kriteriums (Rechtsstaat, Pressefreiheit) vor wirtschaftlichem Wachstum wird begründet.",
+          "Ein sofortiger Beitritt wird argumentativ ausgeschlossen.",
+          "Realistische Alternativen oder Stufen (z. B. Reformauflagen, Assoziierung) werden vorgeschlagen."
+        ]
+      }
+    },
+    "figures": ["eu-kopenhagener-kriterien"]
+  },
+  {
+    "id": "gpg9-globalisierung-formen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Globalisierung: Formen, Ursachen und Welthandel",
+    "period": "Gegenwart",
+    "intro": "Wie Waren, Daten, Ideen und Menschen weltweit vernetzt sind und welche Chancen und Risiken diese Verflechtung mit sich bringt.",
+    "paragraphs": [
+      "Globalisierung beschreibt die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Kommunikation, Umwelt und Alltagskultur. Möglich wurde diese rasche Entwicklung vor allem durch standardisierte Überseecontainer, günstige Luftfracht, weltweite Datennetze und den Abbau vieler Zölle. Ob beim Smartphone aus Bauteilen dutzender Länder, bei internationalen Musiktrends oder bei Klimakonferenzen – kaum ein Lebensbereich bleibt auf nationale Grenzen beschränkt.",
+      "Diese Verflechtung bringt deutliche Chancen mit sich: Verbraucherinnen und Verbraucher finden ein großes Angebot zu oft günstigeren Preisen, Unternehmen erschließen neue Märkte, und Wissen oder medizinische Forschung verbreiten sich schnell. Zugleich entstehen spürbare Risiken: Produzieren Länder einseitig für den Weltmarkt oder verlagern Firmen Arbeitsplätze in Niedriglohnstaaten, geraten heimische Standorte unter Druck und Arbeitnehmerinnen in Produktionsländern arbeiten oft unter schlechten Bedingungen. Zudem zeigte sich in Krisenjahren, wie verwundbar lange Lieferketten bei Halbleitern oder Medikamenten sind und wie stark Transport und weltweiter Konsum die Umwelt belasten."
+    ],
+    "takeaway": "Globalisierung verknüpft Wirtschaft, Kommunikation, Kultur und Politik über alle Kontinente hinweg – sie schafft Wohlstand und Austausch, birgt aber auch soziale, ökologische und politische Abhängigkeiten.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-globalisierung", "hanisau-globalisierung", "klexikon-globalisierung", "lemo-globalisierung"],
+    "quiz": {
+      "question": "Welche Entwicklung hat den weltweiten Warentransport seit der zweiten Hälfte des 20. Jahrhunderts besonders stark beschleunigt?",
+      "answer": "Die Einführung standardisierter Überseecontainer und gesunkene Transport- und Kommunikationskosten",
+      "wrong": [
+        "Das Verbot von Handelsschiffen auf dem Atlantik und die Rückkehr zu lokalen Zöllen",
+        "Die vollständige Abschaffung nationaler Währungen in allen Staaten der Erde"
+      ],
+      "explanation": "Normierte Container erlauben den schnellen Umschlag zwischen Schiff, Bahn und Lkw und senkten gemeinsam mit moderner Telekommunikation die Kosten internationaler Arbeitsteilung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen, Chancen und Risiken der Globalisierung einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils der passenden Kategorie zu.",
+      "categories": [
+        "Wirtschaftliche Verflechtung",
+        "Digitale / kulturelle Verflechtung",
+        "Chance der Globalisierung",
+        "Risiko der Globalisierung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Sportartikelkonzern lässt Entwicklung in Deutschland, Sohlen in Vietnam und Textilien in Indonesien fertigen",
+          "target": 0,
+          "feedback": "Internationale Arbeitsteilung entlang globaler Wertschöpfungsketten ist das Kernmerkmal wirtschaftlicher Globalisierung."
+        },
+        {
+          "text": "Jugendliche in Nürnberg, Tokio und São Paulo nutzen gleichzeitig dieselben Video- und Musikplattformen",
+          "target": 1,
+          "feedback": "Digitale Plattformen verbinden Medienkonsum und Alltagskultur in Echtzeit über Grenzen hinweg."
+        },
+        {
+          "text": "Internationale Forschungsteams teilen Impfstoff- und Medizindaten binnen weniger Tage weltweit",
+          "target": 2,
+          "feedback": "Schneller Wissens- und Technologietransfer gehört zu den großen gesellschaftlichen Chancen weltweiter Vernetzung."
+        },
+        {
+          "text": "Fällt ein wichtiger Zulieferhafen in Ostasien aus, stehen auch in Europa Montagebänder still",
+          "target": 3,
+          "feedback": "Hohe Abhängigkeit von einzelnen Produktionsregionen macht komplexe Lieferketten krisenanfällig."
+        },
+        {
+          "text": "Unternehmen drücken durch Standortverlagerung Löhne und Umweltstandards in ärmeren Staaten",
+          "target": 3,
+          "feedback": "Fehlende soziale und ökologische Mindeststandards gehören zu den zentralen Schattenseiten globalen Wettbewerbs."
+        }
+      ],
+      "conclusion": "Globalisierung betrifft nicht nur Fabriken und Container, sondern Alltag, Arbeitsbedingungen und weltweite Abhängigkeiten gleichermaßen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel eines Kleidungsstücks oder Smartphones zwei verschiedene Formen der Globalisierung und benenne je eine Chance und ein Risiko.",
+        "hints": [
+          "Unterscheide beispielsweise wirtschaftliche Produktion und digitale/kommunikative Vernetzung.",
+          "Beziehe sowohl Käuferinnen und Käufer als auch Arbeiterinnen und die Umwelt ein."
+        ],
+        "model": "Bei einem Smartphone zeigt sich wirtschaftliche Globalisierung daran, dass Rohstoffe aus verschiedenen Kontinenten stammen, Chips in Ostasien gefertigt und Geräte weltweit verkauft werden; gleichzeitig vernetzt es über das Internet Menschen kommunikativ und kulturell rund um den Globus. Eine Chance besteht darin, dass moderne Technik erschwinglich wird und weltweit Wissensaustausch ermöglicht. Ein Risiko liegt in schlechten Arbeitsbedingungen beim Rohstoffabbau, hoher Umweltbelastung und der Abhängigkeit von wenigen Lieferländern.",
+        "criteria": [
+          "Zwei Formen der Globalisierung (z. B. wirtschaftlich und digital/kulturell) sind klar unterschieden.",
+          "Eine begründete Chance ist dargestellt.",
+          "Ein konkretes Risiko (sozial, ökologisch oder wirtschaftlich) ist benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile den Vorschlag, dass Deutschland zur Vermeidung von Lieferkettenrisiken künftig auf alle Importe verzichtet und alles wieder selbst herstellt.",
+        "hints": [],
+        "model": "Ein vollständiger Verzicht auf Importe würde zwar bestimmte Abhängigkeiten verringern, wäre aber wirtschaftlich und technisch kaum umsetzbar, da Deutschland viele Rohstoffe wie seltene Erden, Öl oder bestimmte Agrargüter selbst nicht besitzt. Zudem würden Waren im Alltag drastisch teurer, und eigene Exportarbeitsplätze gingen durch Gegenzölle verloren. Sinnvoller als Abschottung ist daher eine breitere Streuung von Lieferanten, Vorratshaltung bei wichtigen Gütern wie Medikamenten und der gezielte Aufbau eigener Schlüsselproduktionen in Europa.",
+        "criteria": [
+          "Ein kompletter Importstopp wird unter Hinweis auf fehlende Rohstoffe und Exportabhängigkeit kritisch geprüft.",
+          "Folgen für Preise und Arbeitsplätze werden abgewogen.",
+          "Eine differenzierte Alternative (z. B. Diversifizierung von Lieferketten, europäische Zusammenarbeit) wird entwickelt."
+        ]
+      }
+    },
+    "figures": ["globalisierung-weltkarte"]
+  },
+  {
+    "id": "gpg9-bayern-vernetzt",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Bayern und Deutschland in der Weltwirtschaft",
+    "period": "Gegenwart",
+    "intro": "Wie ein bayerischer Industriebetrieb mit der Welt verflochten ist, warum Exportchancen entstehen und welche Risiken bei Lieferketten oder Standortkosten drohen.",
+    "paragraphs": [
+      "Bayern und Deutschland zählen zu den am stärksten in den Welthandel eingebundenen Wirtschaftsräumen Europas. Neben großen Konzernen prägen vor allem mittelständische Industriebetriebe, etwa im Maschinenbau, in der Automobilzulieferung, der Elektrotechnik oder der Medizintechnik, viele Regionen vom Allgäu bis Oberfranken. Ein typischer bayerischer Mittelständler – zum Beispiel ein Betrieb für Antriebs- und Steuerungstechnik in Schwaben oder Franken – bezieht Elektronikbauteile aus Asien und Metallkomponenten aus Nachbarländern, entwickelt und montiert hochspezialisierte Anlagen in Bayern und liefert einen großen Teil davon an Kunden in den EU-Binnenmarkt, die USA oder nach Asien.",
+      "Die Chancen dieser internationalen Vernetzung sind hochqualifizierte Arbeitsplätze, Ausbildungsstellen vor Ort, Innovationsdruck und verlässliche Aufträge aus vielen Weltregionen. Gleichzeitig zeigen sich erhebliche Risiken: Steigende Energiepreise, Handelskonflikte mit Zöllen oder blockierte Seewege verteuern Vorprodukte und verzögern Auslieferungen. Über aktuelle Außenhandelszahlen und Unternehmensdaten berichten laufend das Bayerische Wirtschaftsministerium und das Statistische Bundesamt."
+    ],
+    "takeaway": "Bayerns Wirtschaft lebt von gut ausgebildeten Fachkräften, Forschung und Exporten in alle Welt – genau diese Offenheit macht Betriebe vor Ort aber auch empfindlich gegenüber Lieferstörungen, Zöllen und hohen Energiekosten.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "stmwi-bayern", "destatis-aussenhandel", "bpb-globalisierung"],
+    "quiz": {
+      "question": "Was kennzeichnet viele mittelständische Betriebe in bayerischen Regionen in der Weltwirtschaft?",
+      "answer": "Sie beziehen spezialisierte Vorprodukte international und exportieren fertige Technik in viele Länder",
+      "wrong": [
+        "Sie verkaufen ihre Maschinen gesetzlich vorgeschrieben nur innerhalb des eigenen Landkreises",
+        "Sie fördern alle benötigten Industriemetalle wie Lithium und Kobalt selbst in den Alpen"
+      ],
+      "explanation": "Bayerns Mittelstand verbindet lokale Ausbildung und Entwicklung mit globalem Einkauf von Vorprodukten und weltweitem Export spezialisierter Produkte."
+    },
+    "labId": "lieferkette",
+    "workshop": {
+      "kind": "classify",
+      "title": "Standort Bayern: Verflechtungen, Chancen und Risiken prüfen",
+      "instruction": "Ordne die sechs Beobachtungen aus einem bayerischen Zulieferbetrieb jeweils richtig zu.",
+      "categories": [
+        "Regionale Stärke / Chance",
+        "Globale Abhängigkeit / Risiko",
+        "Strategische Anpassung"
+      ],
+      "entries": [
+        {
+          "text": "Duale Ausbildung und enge Zusammenarbeit mit Hochschulen sichern spezialisierte Fachkräfte",
+          "target": 0,
+          "feedback": "Gut ausgebildete Fachkräfte und Forschungsnähe sind zentrale Standortvorteile Bayerns."
+        },
+        {
+          "text": "Ein fehlender Mikrochip eines einzigen asiatischen Herstellers stoppt die Auslieferung fertiger Anlagen",
+          "target": 1,
+          "feedback": "Einseitige Bezugsquellen (Single Sourcing) machen regionale Betriebe verwundbar."
+        },
+        {
+          "text": "Ein Betrieb beschafft wichtige Bauteile künftig zusätzlich bei einem zweiten Lieferanten in Europa",
+          "target": 2,
+          "feedback": "Eine breitere Streuung der Lieferanten senkt das Ausfallrisiko bei transport- oder krisenbedingten Engpässen."
+        },
+        {
+          "text": "Handelsstreitigkeiten führen zu neuen Einfuhrzöllen in wichtigen Absatzmärkten außerhalb der EU",
+          "target": 1,
+          "feedback": "Zölle außerhalb des Binnenmarktes verteuern Exporte bayerischer Unternehmen."
+        },
+        {
+          "text": "Hohe Exportnachfrage ermöglicht Investitionen in moderne Maschinen am Heimatstandort",
+          "target": 0,
+          "feedback": "Internationale Aufträge sichern Auslastung, Steuereinnahmen und Arbeitsplätze in der Region."
+        },
+        {
+          "text": "Das Unternehmen investiert vor Ort in eigene Photovoltaik und energieeffiziente Fertigung",
+          "target": 2,
+          "feedback": "Geringerer Energieverbrauch mindert Kostenrisiken und verbessert zugleich die Klimabilanz."
+        }
+      ],
+      "conclusion": "Regionale Wettbewerbsfähigkeit entsteht durch das Zusammenspiel von Fachkräften vor Ort und kluger Absicherung internationaler Lieferketten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle am Beispiel eines bayerischen Betriebs dar, wie Beschaffung, Produktion und Absatz weltweit zusammenhängen, und erkläre eine Chance und ein Risiko dieser Vernetzung.",
+        "hints": [
+          "Verfolge den Weg von den Vorprodukten über die Fertigung in Bayern bis zum Export.",
+          "Nutze als Risiko zum Beispiel eine Lieferunterbrechung, Zölle oder Energiekosten."
+        ],
+        "model": "Ein bayerischer Maschinenbauer entwickelt und montiert seine Anlagen mit gut ausgebildeten Fachkräften vor Ort, bezieht dafür aber etwa Elektronikbauteile aus Asien und Metallteile aus dem EU-Ausland und verkauft die fertigen Maschinen weltweit. Eine große Chance sind sichere, qualifizierte Arbeitsplätze und wirtschaftliche Stärke für die Region. Ein Risiko besteht darin, dass blockierte Schifffahrtsrouten oder neue Zölle den Betrieb sofort ausbremsen oder Aufträge verteuern können.",
+        "criteria": [
+          "Der Ablauf Beschaffung – Fertigung in Bayern – Export ist am Beispiel konkret dargestellt.",
+          "Mindestens eine Chance für Arbeitsplätze oder Region ist benannt.",
+          "Mindestens ein Risiko internationaler Abhängigkeit ist nachvollziehbar erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche anhand des Lieferketten-Labors: Welche Vor- und Nachteile hat es, wenn ein bayerischer Betrieb Vorprodukte möglichst billig aus Fernost einkauft statt teurer aus Europa?",
+        "hints": [],
+        "model": "Der Bezug günstiger Vorprodukte aus Fernost senkt kurzfristig die Stückkosten und hilft im internationalen Preiswettbewerb. Allerdings steigen Transportwege, CO₂-Ausstoß und die Anfälligkeit bei Störungen auf den Weltmeeren oder in Krisenzeiten stark an. Eine Mischung aus nahen europäischen Partnern und einem begrenzten Lagerpuffer kostet pro Stück etwas mehr, schützt den Betrieb aber vor teuren Produktionsstillständen und senkt Transportemissionen.",
+        "criteria": [
+          "Kostenersparnis als Vorteil günstiger Fernost-Beschaffung ist benannt.",
+          "Transportemissionen und Lieferketten-Risiken sind gegenübergestellt.",
+          "Die Abwägung zwischen Preis, Versorgungssicherheit und Klima ist begründet."
+        ]
+      }
+    },
+    "figures": ["bayern-global-kette"]
+  },
+  {
+    "id": "gpg9-klimawandel-ursachen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Treibhauseffekt und Ursachen des Klimawandels",
+    "period": "Industrialisierung bis heute",
+    "intro": "Wie der natürliche Treibhauseffekt Leben ermöglicht und warum menschliche Emissionen seit der Industrialisierung das Klimagleichgewicht verschieben.",
+    "review": "Wiederholung aus GPG 8: Energiegewinnung aus fossilen Energieträgern wie Kohle, Öl und Gas setzt gebundenen Kohlenstoff frei.",
+    "paragraphs": [
+      "Ohne eine Atmosphäre wäre es auf der Erde im Durchschnitt rund −18 °C kalt und unbewohnbar. Der natürliche Treibhauseffekt lässt Sonnenlicht weitgehend bis zur Erdoberfläche durch, während Gase wie Wasserdampf, Kohlenstoffdioxid (CO₂) und Methan einen Teil der von der Erde abgegebenen Wärmestrahlung zurückhalten – dadurch liegt die globale Durchschnittstemperatur bei angenehmen etwa +15 °C. Seit Beginn der Industrialisierung greift der Mensch jedoch massiv in diesen Haushalt ein: Durch das Verbrennen von Kohle, Erdöl und Erdgas für Strom, Wärme, Industrie und Verkehr steigt der Anteil von CO₂ in der Atmosphäre rasant. Gleichzeitig verringert die Abholzung großer Wälder die natürliche Aufnahme von CO₂.",
+      "Neben CO₂ tragen weitere vom Menschen freigesetzte Gase zur Erwärmung bei, insbesondere Methan aus Rinderhaltung, Reisanbau und undichten Gasleitungen sowie Lachgas aus überdüngten Böden. Zwar gab es in der Erdgeschichte auch natürliche Klimaschwankungen durch Sonnenaktivität oder Vulkanismus, doch belegen Messdaten von Eisbohrkernen und Wetterstationen eindeutig, dass der schnelle Temperaturanstieg der letzten Jahrzehnte überwiegend durch menschliches Handeln verursacht wird. Weil Industriestaaten historisch besonders viel verbrannt haben und Schwellenländer heute rasant aufholen, stellt sich weltweit die Frage nach gerechter Verantwortung."
+    ],
+    "takeaway": "Der natürliche Treibhauseffekt macht die Erde bewohnbar, aber zusätzliche Treibhausgase aus fossilen Energien, Landnutzung und Landwirtschaft verstärken ihn so stark, dass sich das Klima in historisch einmaligem Tempo erwärmt.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "uba-klima", "bpb-klima", "klexikon-klima"],
+    "quiz": {
+      "question": "Worin liegt der entscheidende Unterschied zwischen dem natürlichen und dem menschengemachten Treibhauseffekt?",
+      "answer": "Der menschengemachte Treibhauseffekt verstärkt durch zusätzliche Gase wie CO₂ und Methan die Wärmespeicherung über das natürliche Maß hinaus",
+      "wrong": [
+        "Beim natürlichen Treibhauseffekt verhindert die Atmosphäre, dass überhaupt Sonnenlicht auf die Erde fällt",
+        "Der menschengemachte Treibhauseffekt entsteht allein durch Veränderungen der Mondumlaufbahn"
+      ],
+      "explanation": "Ohne den natürlichen Treibhauseffekt wäre die Erde vereist; erst der zusätzliche Ausstoß von Treibhausgasen durch den Menschen treibt die schnelle globale Erwärmung an."
+    },
+    "labId": "co2-budget",
+    "workshop": {
+      "kind": "classify",
+      "title": "Natürliche Grundlagen und menschliche Ursachen unterscheiden",
+      "instruction": "Ordne jede Aussage dem natürlichen Treibhauseffekt, den menschlichen Ursachen oder einem typischen Irrtum zu.",
+      "categories": [
+        "Natürlicher Treibhauseffekt",
+        "Menschliche Ursache",
+        "Fehlvorstellung"
+      ],
+      "entries": [
+        {
+          "text": "Spurengase in der Atmosphäre halten einen Teil der Wärmestrahlung zurück und ermöglichen rund +15 °C im Mittel",
+          "target": 0,
+          "feedback": "Genau diese natürliche Wärmespeicherung macht die Erde für Pflanzen, Tiere und Menschen bewohnbar."
+        },
+        {
+          "text": "Verbrennen von Kohle, Erdöl und Erdgas setzt über Millionen Jahre gespeicherten Kohlenstoff frei",
+          "target": 1,
+          "feedback": "Fossile Brennstoffe sind die größte Quelle des zusätzlichen menschengemachten CO₂-Anstiegs."
+        },
+        {
+          "text": "Großflächige Rodung von Regenwäldern und intensive Tierhaltung erhöhen CO₂ und Methan",
+          "target": 1,
+          "feedback": "Landnutzungsänderungen zerstören wichtige CO₂-Senken und erzeugen zusätzliche Treibhausgase."
+        },
+        {
+          "text": "Da sich das Klima vor Millionen Jahren schon einmal wandelte, können heutige Emissionen keine Rolle spielen",
+          "target": 2,
+          "feedback": "Natürliche Zyklen liefen meist viel langsamer ab; die heutige Erwärmung korreliert direkt mit dem schnellen Anstieg von CO₂ seit der Industrialisierung."
+        },
+        {
+          "text": "Ein einzelner kalter Wintertag in Bayern beweist, dass es weltweit nicht wärmer wird",
+          "target": 2,
+          "feedback": "Wetter beschreibt kurzfristige Zustände vor Ort; Klima beschreibt statistische Mittelwerte über mindestens 30 Jahre weltweit."
+        }
+      ],
+      "conclusion": "Wer Ursachen beurteilen will, muss Wetter von Klima und den lebenswichtigen natürlichen Treibhauseffekt von der vom Menschen verursachten Verstärkung sauber trennen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen natürlichem und menschengemachtem Treibhauseffekt und nenne drei wesentliche menschliche Ursachen des Klimawandels.",
+        "hints": [
+          "Beginne mit der Wirkung von Sonnen- und Wärmestrahlung.",
+          "Nenne Energie/Verkehr, Waldrodung und Landwirtschaft als konkrete Emissionsquellen."
+        ],
+        "model": "Beim natürlichen Treibhauseffekt lassen Atmosphäre und Treibhausgase Sonnenstrahlen durch und halten einen Teil der Wärme auf der Erde, sodass im Mittel rund +15 °C herrschen. Durch den Menschen verstärkt sich dieser Effekt gefährlich, weil zusätzliche Treibhausgase in die Luft gelangen. Zu den wichtigsten Ursachen zählen erstens das Verbrennen von Kohle, Öl und Gas für Strom, Heizung und Verkehr, zweitens die Abholzung von Wäldern als CO₂-Speicher und drittens Methan- sowie Lachgasemissionen aus intensiver Landwirtschaft.",
+        "criteria": [
+          "Natürlicher und menschengemachter Treibhauseffekt sind physikalisch verständlich unterschieden.",
+          "Drei menschliche Emissionsquellen sind zutreffend benannt.",
+          "Die Verantwortung menschlichen Handelns wird klar abgeleitet."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile mithilfe des CO₂-Budget-Labors, warum historische Industriestaaten und aufstrebende Schwellenländer oft darüber streiten, wer wie schnell Emissionen senken muss.",
+        "hints": [],
+        "model": "Aus Sicht der Schwellenländer haben alte Industriestaaten wie Deutschland oder die USA über fast 200 Jahre hinweg einen Großteil des begrenzten globalen CO₂-Budgets bereits verbraucht, um Wohlstand aufzubauen; sie erwarten daher stärkere eigene Einsparungen und finanzielle Unterstützung vom Globalen Norden. Industriestaaten verweisen dagegen darauf, dass heute schnell wachsende Volkswirtschaften hohe jährliche Emissionen aufweisen und das Budget nur gemeinsam eingehalten werden kann. Gerechter Klimaschutz erfordert daher schnelle Reduktionen in wohlhabenden Ländern verbunden mit Technologietransfer für eine klimafreundliche Entwicklung weltweit.",
+        "criteria": [
+          "Der Unterschied zwischen historischen Gesamtemissionen und heutigen Jahreswerten wird erklärt.",
+          "Beide Perspektiven (Industrie- und Schwellenländer) sind nachvollziehbar dargestellt.",
+          "Ein begründetes Urteil zur gemeinsamen, aber abgestuften Verantwortung ist formuliert."
+        ]
+      }
+    },
+    "figures": ["treibhauseffekt-schema"]
+  },
+  {
+    "id": "gpg9-klimawandel-folgen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Globale und regionale Folgen des Klimawandels",
+    "period": "Gegenwart und Zukunft",
+    "intro": "Wie die Erderwärmung weltweit Ökosysteme, Küsten und Ernten verändert und welche konkreten Auswirkungen in Bayern sichtbar werden.",
+    "paragraphs": [
+      "Mit jedem Zehntelgrad globaler Erwärmung verändern sich Naturräume rund um den Globus: Gletscher und polare Eisschilde schmelzen schneller ab, zugleich dehnt sich wärmeres Meerwasser aus – der Meeresspiegel steigt und bedroht tief liegende Inselstaaten und Küstenstädte. In vielen Trockengürteln nehmen langanhaltende Dürren, Waldbrände und Ernteausfälle zu, während wärmere Luft anderswo mehr Wasserdampf speichert und heftige Starkregen sowie Tropenstürme verstärkt. Besonders hart trifft es oft Regionen im Globalen Süden, die selbst am wenigsten zum Treibhausgas-Ausstoß beigetragen haben, aber kaum Geld für Deiche oder Bewässerung besitzen.",
+      "Auch in Bayern lassen sich nach Auswertungen des Bayerischen Landesamts für Umwelt (LfU) klare Folgen beobachten: Die Durchschnittstemperatur ist hierzulande bereits stärker gestiegen als im weltweiten Mittel, die wenigen bayerischen Alpengletscher schwinden rapide und verlieren voraussichtlich bald ihre letzten Eisreste. Im Sommer drohen häufigere Hitzewellen in Städten sowie Trockenstress in Fichtenwäldern, was Schädlinge wie den Borkenkäfer begünstigt; im Winter schmilzt die Schneedecke schneller, und Extremniederschläge lassen kleine Bäche wie große Flüsse rasch über die Ufer treten."
+    ],
+    "takeaway": "Der Klimawandel wirkt weltweit durch Meeresspiegelanstieg, Dürren und Extremwetter und zeigt sich auch in Bayern deutlich – etwa durch schmelzende Alpengletscher, trockene Sommerwälder und Starkregen-Hochwasser.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "lfu-klima", "uba-klima", "bpb-klima"],
+    "quiz": {
+      "question": "Warum steigen durch die Erderwärmung gleichzeitig Dürregefahr in einigen und Starkregen-Hochwasser in anderen Regionen?",
+      "answer": "Wärmere Luft trocknet Böden stärker aus und speichert mehr Wasserdampf für Starkregen",
+      "wrong": [
+        "Weil die Erderwärmung in Europa dauerhaft nur zu kälteren Sommern und Dauerfrost führt",
+        "Weil allein schmelzende Eisberge im Nordmeer neue Gewitterwolken über Bayern erzeugen"
+      ],
+      "explanation": "Höhere Temperaturen trocknen Böden bei stabilen Hochdrucklagen rascher aus, erhöhen aber gleichzeitig den Wasserdampfgehalt der Atmosphäre für intensive Starkregen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Folgen des Klimawandels global und in Bayern zuordnen",
+      "instruction": "Ordne die sechs markierten und beschriebenen Folgen den passenden Weltregionen beziehungsweise Bayern zu.",
+      "categories": [
+        "Global (Küste / Polarregion)",
+        "Global (Trockenräume / Tropen)",
+        "Regional in Bayern"
+      ],
+      "entries": [
+        {
+          "text": "Nummer 1 & 2: Schwindende Eismassen in der Arktis und steigender Meeresspiegel vor tiefen Inselstaaten",
+          "target": 0,
+          "feedback": "Eisschmelze an den Polen und Wärmeausdehnung des Ozeans bedrohen weltweit flache Inseln und Küsten."
+        },
+        {
+          "text": "Nummer 3: Ausgedehnte Dürren und Ernteverluste im Sahel sowie am Horn von Afrika",
+          "target": 1,
+          "feedback": "Verschobene Regenzeiten und Hitzewellen verschärfen Hunger und Konflikte um Wasser und Weideland."
+        },
+        {
+          "text": "Nummer 4: Kräftigere Wirbelstürme und Überschwemmungen an den Küsten Süd- und Südostasiens",
+          "target": 1,
+          "feedback": "Wärmere Meeresoberflächen liefern tropischen Stürmen mehr Energie und verstärken Sturmfluten."
+        },
+        {
+          "text": "Nummer 5: Rückgang der bayerischen Alpengletscher (z. B. Zugspitze) und geringere Schneesicherheit",
+          "target": 2,
+          "feedback": "Die Alpengletscher Bayerns schrumpfen sichtbar und verändern den Wasserabfluss im Gebirge."
+        },
+        {
+          "text": "Nummer 6: Hitzestress in Wäldern Nordbayerns (Borkenkäfer) sowie Hochwasser nach Starkregen",
+          "target": 2,
+          "feedback": "Längere Trockenphasen schwächen Fichtenwälder, während plötzliche Unwetter Flüsse und Kanäle überlasten."
+        }
+      ],
+      "conclusion": "Der Klimawandel ist keine ferne Zukunftsmeldung, sondern verändert weltweit Ökosysteme wie auch unsere heimischen Landschaften in Bayern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe jeweils zwei globale Folgen des Klimawandels und zwei konkrete Auswirkungen in Bayern.",
+        "hints": [
+          "Nutze für die globale Sicht Eisregionen, Küsten oder Trockenzonen.",
+          "Denke in Bayern an Alpen, Wälder, Landwirtschaft oder Starkregen."
+        ],
+        "model": "Weltweit steigen durch schmelzende Gletscher und wärmeres Meerwasser die Meeresspiegel und gefährden flache Küstenländer sowie Inselstaaten; außerdem nehmen in vielen Trockenregionen Dürren und Ernteausfälle zu. In Bayern schwinden die letzten Alpengletscher und weniger Schnee verändert den Tourismus sowie den Wasserhaushalt. Zudem leiden Wälder im Sommer unter Trockenheit und Schädlingen, während Starkregen häufiger zu Sturzfluten und Hochwasser führt.",
+        "criteria": [
+          "Zwei unterschiedliche globale Klimafolgen sind sachlich beschrieben.",
+          "Zwei regionale Auswirkungen in Bayern sind konkret benannt.",
+          "Der Zusammenhang zwischen Erwärmung und Folgen ist erkennbar."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum man beim Klimawandel häufig von „Klimagerechtigkeit“ zwischen Industrieländern und vielen Ländern des Globalen Südens spricht.",
+        "hints": [],
+        "model": "Von Klimagerechtigkeit spricht man, weil Ursache und Betroffenheit weltweit sehr ungleich verteilt sind. Wohlhabende Industriestaaten haben über Jahrzehnte den größten Teil der Treibhausgase ausgestoßen und verfügen über Geld für Schutzmaßnahmen wie Dämme oder Klimaanlagen. Viele ärmere Staaten im Globalen Süden haben dagegen pro Kopf nur sehr wenig CO₂ verursacht, leiden aber unter Dürren, Ernteausfällen und steigenden Meeren besonders stark und können sich kaum selbst schützen. Deshalb fordern sie faire Unterstützung bei Anpassung und klimafreundlicher Entwicklung.",
+        "criteria": [
+          "Das Ungleichgewicht zwischen Verursachung und Betroffenheit ist klar herausgearbeitet.",
+          "Unterschiedliche finanzielle Anpassungsmöglichkeiten werden berücksichtigt.",
+          "Die Forderung nach internationaler Unterstützung wird nachvollziehbar beurteilt."
+        ]
+      }
+    },
+    "figures": ["klimafolgen-weltkarte"]
+  },
+  {
+    "id": "gpg9-klimaschutz-massnahmen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 1 · GPG M9 LB 1: Lebensraum Erde",
+    "title": "Klimaschutz: von lokal bis global",
+    "period": "1992 bis heute",
+    "intro": "Welche internationalen Abkommen wie das Pariser Klimaabkommen es gibt und wie Klimaschutz vom Globalen bis in deine Gemeinde reicht.",
+    "paragraphs": [
+      "Weil die Erdatmosphäre keine Staatsgrenzen kennt, erfordert wirksamer Klimaschutz abgestimmte Regeln auf allen Ebenen. Ein früher Meilenstein war die Konferenz von Rio de Janeiro 1992 mit der Agenda 21 unter dem Leitgedanken „Global denken, lokal handeln“. Im Jahr 2015 einigten sich fast alle Staaten der Erde im Pariser Klimaabkommen erstmals völkerrechtlich verbindlich darauf, die globale Erwärmung deutlich unter 2 °C gegenüber dem vorindustriellen Niveau zu halten und möglichst auf 1,5 °C zu begrenzen. Ergänzend verabschiedeten die Vereinten Nationen die Agenda 2030 mit 17 Nachhaltigkeitszielen (SDGs), wobei Ziel 13 ausdrücklich Maßnahmen zum Klimaschutz einfordert.",
+      "Zwischen internationalen Verträgen und dem eigenen Alltag liegen nationale, europäische und kommunale Entscheidungen. Die EU und Deutschland setzen auf den Ausbau erneuerbarer Energien (Wind, Solar, Wärmepumpen), Effizienzstandards für Gebäude und einen steigenden Preis für CO₂-Emissionen. Gleichzeitig bleiben globale Verhandlungen oft zäh, weil nationale Wirtschaftsinteressen bremsen und freiwillige Zusagen vieler Staaten bisher noch nicht ausreichen. Auf lokaler Ebene in Städten und Gemeinden entscheiden Bürgerschaft und Gemeinderäte über sichere Radwege, günstigen Nahverkehr, Fernwärmenetze, Solardächer auf Schulen und unversiegelte Grünflächen – ergänzt durch den eigenen Alltag bei Mobilität, Ernährung und Stromsparen."
+    ],
+    "takeaway": "Vom Pariser Klimaabkommen (2015) und der Agenda 21/2030 bis zu kommunalen Radwegen, Solardächern und eigenen Alltagsentscheidungen greifen globale Abkommen und lokaler Klimaschutz ineinander.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "uba-klimapolitik", "bmz-agenda2030", "bpb-klima"],
+    "quiz": {
+      "question": "Welches konkrete Temperaturziel vereinbarten die Staaten im Pariser Klimaabkommen von 2015?",
+      "answer": "Die Erderwärmung deutlich unter 2 °C zu halten und Anstrengungen auf 1,5 °C zu richten",
+      "wrong": [
+        "Die weltweite Temperatur bis zum Jahr 2030 sofort um genau 5 °C abzukühlen",
+        "Nur noch Regionen nördlich des Polarkreises beim Klimaschutz zu unterstützen"
+      ],
+      "explanation": "Das Pariser Abkommen von 2015 setzt als gemeinsames Ziel „deutlich unter 2 °C“ und möglichst die Begrenzung auf 1,5 °C, verlangt von allen Staaten eigene Klimapläne und sieht regelmäßige Überprüfungen vor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Klimaschutzmaßnahmen den politischen Ebenen zuordnen",
+      "instruction": "Ordne jede Maßnahme gegen den Klimawandel der Ebene zu, auf der sie beschlossen oder umgesetzt wird.",
+      "categories": [
+        "Global (Abkommen / UNO)",
+        "Staat / EU",
+        "Lokal (Kommune / Alltag)"
+      ],
+      "entries": [
+        {
+          "text": "Pariser Klimaabkommen (2015): Staaten melden regelmäßig nationale Klimaziele zur Begrenzung unter 2 °C bzw. auf 1,5 °C",
+          "target": 0,
+          "feedback": "Das Pariser Abkommen ist das zentrale weltweite Rahmenwerk fast aller Staaten unter dem Dach der UNO."
+        },
+        {
+          "text": "Agenda 21 und Agenda 2030 (SDG 13) verankern Klimaschutz als weltweites Nachhaltigkeitsziel",
+          "target": 0,
+          "feedback": "Beide UN-Programme verbinden globale Umweltziele mit konkreten Handlungsaufträgen bis in Kommunen."
+        },
+        {
+          "text": "Gesetzliche Vorgaben für CO₂-Preise, Ausbau von Stromtrassen und Förderung erneuerbarer Energien",
+          "target": 1,
+          "feedback": "Rahmengesetze, Förderprogramme und CO₂-Bepreisung werden von EU, Bund und Ländern beschlossen."
+        },
+        {
+          "text": "Der Gemeinderat baut sichere Radwege zur Schule und stattet die Turnhalle mit Photovoltaik aus",
+          "target": 2,
+          "feedback": "Kommunen gestalten vor Ort Infrastruktur, Gebäudesanierung und Nahverkehr nach dem Prinzip „Global denken, lokal handeln“."
+        },
+        {
+          "text": "Regelmäßig Rad, Bus oder Bahn nutzen, Heizung richtig einstellen und Lebensmittelabfälle vermeiden",
+          "target": 2,
+          "feedback": "Individuelle Entscheidungen sparen im Alltag Emissionen und stützen lokale Angebote, ersetzen aber politische Rahmenregeln nicht."
+        }
+      ],
+      "conclusion": "Globale Abkommen geben die Richtung vor, aber erst Gesetze in Staat und EU sowie konkrete Taten in Gemeinden und im Alltag machen Klimaschutz wirksam."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei globale Programme oder Abkommen zum Klimaschutz und beschreibe zwei konkrete Maßnahmen auf lokaler Ebene in deiner Umgebung oder Schule.",
+        "hints": [
+          "Denke an Rio 1992 (Agenda 21) und Paris 2015.",
+          "Unterscheide, was Gemeinde oder Schule beschließen und was du selbst beitragen kannst."
+        ],
+        "model": "Global gibt es zum einen die Agenda 21 (1992) unter dem Leitspruch „Global denken, lokal handeln“ sowie das Pariser Klimaabkommen von 2015, das die Erderwärmung deutlich unter 2 °C beziehungsweise möglichst auf 1,5 °C begrenzen will. Lokal kann eine Stadt oder Gemeinde beispielsweise den Busverkehr ausbauen, sichere Radwege anlegen und Solaranlagen auf Schuldächern montieren. Im eigenen Alltag helfen häufigeres Radfahren, sparsames Heizen und weniger Lebensmittelverschwendung.",
+        "criteria": [
+          "Zwei globale Abkommen oder Programme (z. B. Paris 2015, Agenda 21/2030) sind zutreffend erklärt.",
+          "Zwei konkrete lokale Maßnahmen sind genannt.",
+          "Das Zusammenwirken zwischen Politik und persönlichem Handeln ist sichtbar."
+        ]
+      },
+      "2": {
+        "prompt": "„Solange andere große Länder weitermachen, bringt Klimaschutz in einer kleinen bayerischen Gemeinde gar nichts.“ Nimm zu dieser Aussage begründet Stellung.",
+        "hints": [],
+        "model": "Die Aussage übersieht, wie globaler und lokaler Klimaschutz zusammenhängen. Zwar löst eine einzelne bayerische Gemeinde die globale Erwärmung nicht allein – dazu braucht es internationale Verträge wie das Pariser Abkommen. Dennoch ist lokales Handeln wichtig: Wenn Tausende Kommunen Energie sparen, erneuerbaren Strom erzeugen und moderne Technik einsetzen, senkt das spürbar Emissionen, spart Energiekosten vor Ort und beweist im Alltag, dass klimafreundliche Lösungen funktionieren. Wer von anderen Ländern Veränderung verlangt, bleibt zudem nur glaubwürdig, wenn er vor der eigenen Tür vorangeht.",
+        "criteria": [
+          "Die Grenze einzelner lokaler Beiträge (globales Problem) wird ehrlich anerkannt.",
+          "Die Bedeutung lokaler Vorbilder, Kosteneinsparungen und Vorbildwirkung wird herausgearbeitet.",
+          "Ein klares, abgewogenes eigenes Urteil wird formuliert."
+        ]
+      }
+    },
+    "figures": ["klimaschutz-ebenen"]
+  }
+]

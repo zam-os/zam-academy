@@ -1,0 +1,767 @@
+[
+  {
+    "id": "gpg9-gedenkstaetten-ns",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Gedenkstätten der NS-Zeit: Dachau und Flossenbürg",
+    "period": "1933 bis heute",
+    "intro": "Warum Konzentrationslager in Bayern errichtet wurden und welche vier Aufgaben Gedenkstätten als außerschulische Lernorte heute erfüllen.",
+    "review": "Wiederholung aus GPG 8: Entrechtung, Verfolgung und Terror der NS-Diktatur ab 1933 sowie die Verbrechen des Zweiten Weltkriegs.",
+    "paragraphs": [
+      "Nur wenige Wochen nach der Machtübertragung an Adolf Hitler errichteten die Nationalsozialisten im März 1933 in Dachau bei München das erste dauerhafte Konzentrationslager (KZ). Es diente der SS als Modell für das gesamte Lagersystem: Zuerst wurden politische Gegner aus Arbeiterbewegung, Kirchen und demokratischen Parteien verschleppt, später kamen Jüdinnen und Juden, Sinti und Roma, Homosexuelle, Zeugen Jehovas sowie Menschen aus den im Zweiten Weltkrieg besetzten Ländern Europas hinzu. In der Oberpfalz entstand 1938 das KZ Flossenbürg, in dem zehntausende Häftlinge aus über 40 Nationen unter unmenschlichen Bedingungen Granit brechen oder später in zahlreichen Außenlagern Rüstungsarbeit leisten mussten; Zehntausende starben durch Hunger, Misshandlung, Krankheiten und gezielte Morde.",
+      "Heute sind Orte wie die KZ-Gedenkstätte Dachau oder Flossenbürg keine Museen im gewöhnlichen Sinn, sondern Gedenkstätten mit vier wichtigen Funktionen: Sie bieten erstens Raum für Trauer und würdiges Gedenken an die Opfer, bewahren zweitens historische Zeugnisse, Dokumente und Überreste vor dem Vergessen, leisten drittens als außerschulische Lernorte politische und historische Bildung für Jugendliche und Erwachsene und mahnen viertens dazu, Antisemitismus, Rassismus und Menschenverachtung heute entschieden entgegenzutreten. Eine reale Exkursion oder virtuelle Vor- und Nachbereitung im Unterricht hilft dir, diesen historischen Ort respektvoll zu erschließen."
+    ],
+    "takeaway": "Gedenkstätten wie Dachau und Flossenbürg erinnern an die Verbrechen der NS-Konzentrationslager und erfüllen vier Aufgaben: Gedenken an die Opfer, Bewahren von Quellen, historische Bildung und Mahnung für unsere Gegenwart.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "kz-dachau", "kz-flossenbuerg", "bpb-ns"],
+    "quiz": {
+      "question": "Welche Bedeutung hatte das im März 1933 errichtete Konzentrationslager Dachau für das NS-Lagersystem?",
+      "answer": "Es war das erste dauerhafte Konzentrationslager und wurde von der SS als Organisationsmodell für spätere Lager genutzt",
+      "wrong": [
+        "Es wurde erst in den letzten Wochen des Jahres 1945 nach der Kapitulation errichtet",
+        "Es diente ausschließlich der Unterbringung freiwilliger Arbeitskräfte gegen regulären Lohn"
+      ],
+      "explanation": "Dachau bestand von März 1933 bis zur Befreiung im April 1945 und prägte das Terror-, Bewachungs- und Verwaltungssystem der SS für weitere Konzentrationslager wie Flossenbürg."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Funktionen von Gedenkstätten und Orte in Bayern zuordnen",
+      "instruction": "Ordne die markierten Orte auf der Bayernkarte (Nummern 1–2) und die Aufgaben von Gedenkstätten jeweils richtig zu.",
+      "categories": [
+        "Gedenkstätten in Bayern (historisch)",
+        "Trauer, Bewahren & Forschung",
+        "Bildung & Mahnung für heute"
+      ],
+      "entries": [
+        {
+          "text": "Nummer 1 (Dachau bei München): Seit März 1933 erstes dauerhaftes KZ, heute internationale Gedenkstätte",
+          "target": 0,
+          "feedback": "Dachau zeigt die gesamte zwölfjährige Geschichte der NS-Verfolgung von 1933 bis zur Befreiung 1945."
+        },
+        {
+          "text": "Nummer 2 (Flossenbürg in der Oberpfalz): 1938 nahe Granitsteinbrüchen errichtet, mit vielen Außenlagern in Bayern",
+          "target": 0,
+          "feedback": "In Flossenbürg und seinen Außenlagern leisteten Menschen aus vielen Ländern Europas tödliche Zwangsarbeit."
+        },
+        {
+          "text": "Namen der Ermordeten dokumentieren, Fundstücke und Häftlingsberichte im Archiv sichern",
+          "target": 1,
+          "feedback": "Gedenkstätten bewahren authentische Spuren und geben den Opfern durch sorgfältige Forschung ihre Namen zurück."
+        },
+        {
+          "text": "Angehörigen und Besuchern einen würdigen Ort des stillen Erinnerns und der Trauer bieten",
+          "target": 1,
+          "feedback": "Respekt vor den Opfern und Raum für stilles Gedenken unterscheiden Gedenkstätten von gewöhnlichen Ausflugszielen."
+        },
+        {
+          "text": "Schulklassen in Projekten verdeutlichen, wie Ausgrenzung entstand und wie Menschenrechte heute geschützt werden",
+          "target": 2,
+          "feedback": "Als außerschulische Lernorte regen Gedenkstätten zum Nachdenken über Demokratie und Zivilcourage an."
+        }
+      ],
+      "conclusion": "Gedenkstätten verbinden historisches Wissen über die NS-Gewaltherrschaft mit der Verantwortung für Menschenwürde in der Gegenwart."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Dachau und Flossenbürg in das System der NS-Gewaltherrschaft ein und erkläre drei Aufgaben, die Gedenkstätten heute erfüllen.",
+        "hints": [
+          "Nenne die Gründungsjahre 1933 bzw. 1938 und betroffene Opfergruppen.",
+          "Greife die Funktionen Gedenken, Dokumentieren/Forschen, Lernen und Mahnen auf."
+        ],
+        "model": "Dachau wurde bereits im März 1933 als erstes dauerhaftes Konzentrationslager für politische Gegner und später weitere verfolgte Gruppen errichtet; Flossenbürg folgte 1938 als Arbeits- und Konzentrationslager im System der SS. Heute sind beide Orte wichtige Gedenkstätten: Sie bewahren erstens historische Überreste und Berichte im Archiv, bieten zweitens einen Ort des Gedenkens für die Opfer und klären drittens Schulklassen sowie Besucher auf, um vor Rassismus, Antisemitismus und Diktatur zu warnen.",
+        "criteria": [
+          "Dachau (1933) und Flossenbürg (1938) sind korrekt als Teil der NS-Gewaltherrschaft eingeordnet.",
+          "Mindestens drei Funktionen von Gedenkstätten (Gedenken, Bewahren/Forschen, Bildung/Mahnung) sind erklärt.",
+          "Die Vorbereitung oder Bedeutung eines außerschulischen Lernorts wird deutlich."
+        ]
+      },
+      "2": {
+        "prompt": "Manchmal fragen Jugendliche vor einem Gedenkstättenbesuch: „Ich habe damals noch nicht gelebt – warum sollen wir uns überhaupt noch mit KZs beschäftigen?“ Schreibe eine begründete Antwort.",
+        "hints": [],
+        "model": "Niemand von uns heute trägt persönliche Schuld an den Verbrechen zwischen 1933 und 1945. Gerade deshalb tragen wir aber die Verantwortung, daraus zu lernen, wie schnell eine Demokratie zerstört werden kann, wenn Minderheiten ausgegrenzt und Grundrechte abgebaut werden. Gedenkstätten zeigen anhand echter Schicksale, wohin Hass und Gleichgültigkeit geführt haben – damit wir heute Antisemitismus, Rassismus und Menschenverachtung früh erkennen und widersprechen.",
+        "criteria": [
+          "Schuld der Täter damals und Verantwortung heutiger Generationen werden sauber getrennt.",
+          "Der Gegenwartsbezug für Demokratie- und Menschenrechtsschutz wird klar begründet.",
+          "Der Ton bleibt sachlich, respektvoll und überzeugend."
+        ]
+      }
+    },
+    "figures": ["gedenkstaetten-bayern-karte"]
+  },
+  {
+    "id": "gpg9-achter-mai-erinnerung",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "8. Mai 1945: Tag der Befreiung und Erinnerungskultur",
+    "period": "1945 bis heute",
+    "intro": "Warum der 8. Mai 1945 zunächst ganz unterschiedlich erlebt wurde und weshalb eine reflektierte Erinnerungskultur dauerhaft notwendig bleibt.",
+    "paragraphs": [
+      "Mit der bedingungslosen Kapitulation der deutschen Wehrmacht endete am 8. Mai 1945 der Zweite Weltkrieg in Europa. Für die Überlebenden der Konzentrationslager, Zwangsarbeiterinnen, Verfolgten und überfallenen Nachbarländer bedeutete dieses Datum die Rettung vor weiterer Vernichtung. In der deutschen Bevölkerung hingegen herrschten lange zwiespältige Gefühle: Viele erlebten neben der Erleichterung über das Ende von Bomben und Tod den Tag zunächst als Niederlage, Zerstörung oder Beginn von Flucht und Besatzung; erst über Jahrzehnte setzte sich eine offene Auseinandersetzung mit der eigenen Verantwortung durch.",
+      "Ein historischer Wendepunkt in der Bundesrepublik war die Rede von Bundespräsident Richard von Weizsäcker am 8. Mai 1985 im Deutschen Bundestag. Er machte deutlich, dass der 8. Mai ein „Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft“ war – auch wenn er für viele Menschen zugleich schweres Leid bedeutete. In der DDR hatte die SED den Tag dagegen oft staatlich verordnet allein als Sieg und Befreiung gedeutet und die Auseinandersetzung mit der Mitverantwortung vieler Bürgerinnen und Bürger zurückgestellt. Eine reflektierte Erinnerungskultur bedeutet heute, weder zu verharmlosen noch zu vergessen, sondern sachlich zu erinnern, Opfer zu achten und Lehren für die Menschenrechte zu ziehen."
+    ],
+    "takeaway": "Der 8. Mai 1945 war das Ende von Krieg und NS-Terror und gilt heute als „Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft“ – eine wache Erinnerungskultur bleibt dauerhaft nötig.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "weizsaecker-1985", "bpb-ns", "kz-dachau"],
+    "quiz": {
+      "question": "Was betonte Bundespräsident Richard von Weizsäcker in seiner Rede am 8. Mai 1985 über das Kriegsende 1945?",
+      "answer": "Dass der 8. Mai ein Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft war",
+      "wrong": [
+        "Dass Deutschland am 8. Mai 1945 den vollständigen militärischen Sieg über alle Nachbarstaaten errungen habe",
+        "Dass man nach vierzig Jahren alle Erinnerungen an Verfolgung und Konzentrationslager beenden solle"
+      ],
+      "explanation": "Weizsäcker sprach sowohl persönliche Schicksale als auch die deutsche Verantwortung ehrlich an und prägte die heute zentrale Einordnung des 8. Mai als Tag der Befreiung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Wandel der Erinnerungskultur am 8. Mai ordnen",
+      "instruction": "Bringe diese vier historischen Schritte im Umgang mit dem Kriegsende und dem Erinnern an die NS-Zeit in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "8. Mai 1945: Bedingungslose Kapitulation beendet den Zweiten Weltkrieg in Europa und die NS-Gewaltherrschaft",
+          "target": 0,
+          "feedback": "Der 8. Mai 1945 markiert die Befreiung der Überlebenden und den Zusammenbruch der NS-Diktatur."
+        },
+        {
+          "text": "1950er-Jahre: In vielen Familien überwiegt in Westdeutschland das Schweigen über Verbrechen und eigene Mitwirkung",
+          "target": 1,
+          "feedback": "In den frühen Nachkriegsjahren standen Wiederaufbau und eigene Kriegsverluste oft vor der Aufarbeitung der NS-Verbrechen."
+        },
+        {
+          "text": "8. Mai 1985: Richard von Weizsäcker würdigt den 8. Mai im Bundestag als „Tag der Befreiung“",
+          "target": 2,
+          "feedback": "Die Rede von 1985 setzte einen Meilenstein für eine selbstkritische und wahrhaftige demokratische Erinnerungskultur."
+        },
+        {
+          "text": "Seit den 1990er-Jahren bis heute: Gedenkstättenarbeit, Stolpersteine und Zeitzeugenprojekte mit jungen Menschen",
+          "target": 3,
+          "feedback": "Da immer weniger Zeitzeuginnen leben, sichern Archive, Gedenkorte und Schulprojekte eine dauerhafte Erinnerungskultur."
+        }
+      ],
+      "conclusion": "Erinnerungskultur entsteht nicht von selbst: Sie musste nach 1945 erkämpft werden und bleibt eine Aufgabe für jede neue Generation."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Begründe, warum der 8. Mai 1945 heute als „Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft“ bewertet wird, obwohl er für viele Deutsche 1945 schmerzhaft war.",
+        "hints": [
+          "Denke an die Situation der Verfolgten und der überfallenen Länder Europas.",
+          "Erkläre, was für Deutschland ohne die Niederlage des NS-Regimes gedroht hätte."
+        ],
+        "model": "Für Häftlinge in den KZs, verfolgte Minderheiten und die überfallenen Völker Europas bedeutete der 8. Mai 1945 unmittelbare Rettung vor Mord und Terror. Für viele Deutsche ging der Tag zwar mit Zerstörung, Verlust von Angehörigen und dem Ende eigener Lebenspläne einher, doch erst der Sturz der NS-Diktatur schuf die Chance auf Freiheit, Rechtsstaatlichkeit und Demokratie. Genau das betonte Richard von Weizsäcker 1985: Die Befreiung von dieser Gewaltherrschaft war die Voraussetzung für einen demokratischen Neuanfang.",
+        "criteria": [
+          "Die unmittelbare Bedeutung für die Opfer und überfallenen Staaten wird beschrieben.",
+          "Das ambivalente Erleben vieler Deutscher 1945 wird sachlich eingeordnet.",
+          "Die Bewertung als Befreiung zur Demokratie (mit Bezug zu 1985) ist schlüssig begründet."
+        ]
+      },
+      "2": {
+        "prompt": "Bald gibt es keine Zeitzeuginnen und Zeitzeugen der NS-Zeit mehr, die aus eigenem Erleben berichten können. Entwickle Vorschläge, wie eine reflektierte Erinnerungskultur lebendig bleiben kann.",
+        "hints": [],
+        "model": "Wenn persönliche Begegnungen mit Zeitzeuginnen nicht mehr möglich sind, gewinnen aufgezeichnete Interviews, authentische Briefe, Gedenkstättenbesuche und digitale Archive an Bedeutung. Wichtig ist, dass Jugendliche nicht bloß Zahlen auswendig lernen, sondern konkrete Biografien aus ihrer Heimatregion – etwa über Stolpersteine oder lokale Archive – erforschen. So bleibt sichtbar, dass Geschichte aus Entscheidungen echter Menschen bestand und dass Respekt vor Minderheiten heute in jeder Klasse und Gemeinde beginnt.",
+        "criteria": [
+          "Der Verlust direkter Zeitzeugengespräche als Herausforderung wird benannt.",
+          "Geeignete Formen lebendiger Erinnerung (Videoarchive, Regionalforschung, Gedenkstätten) werden vorgeschlagen.",
+          "Die Verbindung zur heutigen demokratischen Verantwortung bleibt sichtbar."
+        ]
+      }
+    },
+    "figures": ["erinnerungskultur-achse"]
+  },
+  {
+    "id": "gpg9-ddr-wirtschaft-alltag",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Wirtschaft und Gesellschaft in der DDR",
+    "period": "1949 bis 1989",
+    "intro": "Wie die zentrale Planwirtschaft und die Herrschaft der SED das tägliche Leben in der DDR zwischen Versorgungssicherheit und Freiheitsverlust prägten.",
+    "review": "Wiederholung aus GPG 8: Durch die Potsdamer Konferenz und die Konfrontation der Besatzungsmächte entstanden 1949 zwei deutsche Staaten.",
+    "paragraphs": [
+      "Am 7. Oktober 1949 wurde in der sowjetischen Besatzungszone die Deutsche Demokratische Republik (DDR) gegründet. Staat und Wirtschaft richtete die Sozialistische Einheitspartei Deutschlands (SED) streng nach sowjetischem Vorbild aus: Fabriken und Handelsbetriebe wurden verstaatlicht („Volkseigene Betriebe“, VEB), die Landwirtschaft in Genossenschaften (LPG) zusammengeführt. Eine zentrale Planungsbehörde legte für mehrere Jahre im Voraus fest, welche Mengen produziert und zu welchen Preisen Waren verkauft wurden. Mieten, Grundnahrungsmittel, Strom und Kinderbetreuung blieben staatlich stark verbilligt, und jeder Erwachsene hatte Anspruch auf einen Arbeitsplatz – meist gab es jedoch weder Reisefreiheit noch freie Wahlen.",
+      "Im Alltag prallten soziale Absicherung und tiefe Mängel aufeinander: Weil der Staat Investitionen vor allem in die Schwerindustrie und Subventionen lenkte, fehlte es oft an Ersatzteilen, modernen Maschinen, Südfrüchten oder Telefonanschlüssen; auf einen Pkw „Trabant“ warteten Familien oft über zehn Jahre. Da bis 1961 Millionen meist jüngere Fachkräfte in den Westen flohen, riegelte die DDR-Führung ab dem 13. August 1961 West-Berlin mit der Berliner Mauer und die innerdeutsche Grenze mit Stacheldraht und Selbstschussanlagen ab. Im Innern überwachte das Ministerium für Staatssicherheit (Stasi) Kritik und oppositionelle Gruppen bis in Betriebe und Freundeskreise hinein."
+    ],
+    "takeaway": "Die DDR garantierte Arbeit, Kinderbetreuung und niedrige Grundpreise, scheiterte wirtschaftlich aber zunehmend an starrer Planwirtschaft und veralteten Betrieben und sicherte die SED-Diktatur ab 1961 durch Mauerbau und Stasi-Überwachung.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "lemo-geteilt-krisen", "klexikon-ddr", "hanisau-ddr", "bpb-deutschlandarchiv"],
+    "quiz": {
+      "question": "Warum errichtete die DDR-Führung am 13. August 1961 die Berliner Mauer?",
+      "answer": "Um die massenhafte Abwanderung vor allem junger Fachkräfte in die Bundesrepublik gewaltsam zu stoppen",
+      "wrong": [
+        "Um auf Wunsch der USA und Großbritanniens einen gemeinsamen Freihandelspark anzulegen",
+        "Um den Export von Lebensmitteln aus Bayern nach Sachsen zu beschleunigen"
+      ],
+      "explanation": "Bis August 1961 hatten rund drei Millionen Menschen die DDR über das noch offene West-Berlin verlassen; die Mauer sollte die Abwanderung unterbinden und die Macht der SED sichern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirtschaft und Alltag in der DDR auf Karte und Begriffen prüfen",
+      "instruction": "Ordne die fünf Beschreibungen jeweils der passenden Kategorie (Wirtschaft, Gesellschaft/Alltag oder Machterhalt) zu.",
+      "categories": [
+        "Zentrale Planwirtschaft",
+        "Alltag & soziale Sicherung",
+        "Repression & Abgrenzung"
+      ],
+      "entries": [
+        {
+          "text": "Fünfjahrespläne bestimmen Produktionsmengen und Preise in Volkseigenen Betrieben (VEB)",
+          "target": 0,
+          "feedback": "Zentrale Mengen- und Preisplanung verhinderte Wettbewerb, führte aber zu Ineffizienz und Engpässen."
+        },
+        {
+          "text": "Auf einen Neuwagen oder Handwerkerleistungen warten Familien wegen fehlender Teile oft viele Jahre",
+          "target": 0,
+          "feedback": "Mangelwirtschaft bei Konsumgütern und Ersatzteilen gehörte zum festen Alltag der späteren DDR."
+        },
+        {
+          "text": "Staatlich subventionierte niedrige Mieten, Grundnahrungsmittelpreise und flächendeckende Kitas",
+          "target": 1,
+          "feedback": "Niedrige Grundkosten und hohe Erwerbstätigkeit von Frauen prägten die soziale Wirklichkeit vieler DDR-Bürger."
+        },
+        {
+          "text": "Streng geregelte Ausbildung, Vollbeschäftigung und starke Einbindung in Betriebe und FDJ",
+          "target": 1,
+          "feedback": "Arbeitsplatzsicherheit ging mit starker politischer Steuerung schon im Jugendalter einher."
+        },
+        {
+          "text": "Bau der Berliner Mauer (1961) und flächendeckende Bespitzelung durch die Stasi",
+          "target": 2,
+          "feedback": "Reiseverbote, Schießbefehl an der Grenze und das MfS unterdrückten offene Opposition."
+        }
+      ],
+      "conclusion": "Alltagsleben in der DDR lässt sich nicht auf ein Schlagwort verkürzen: Soziale Grundsicherung stand einer wirtschaftlichen Krise und politischer Unfreiheit gegenüber."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe wichtige Merkmale der wirtschaftlichen und gesellschaftspolitischen Entwicklung in der DDR und erkläre, warum in den 1980er-Jahren Unzufriedenheit wuchs.",
+        "hints": [
+          "Gehe auf VEBs, Planwirtschaft und staatliche Subventionen ein.",
+          "Nenne Umweltprobleme, Warenmangel, fehlende Reisefreiheit und Stasi-Kontrolle."
+        ],
+        "model": "In der DDR bestimmte die Staatspartei SED Politik und Wirtschaft: Verstaatlichte Betriebe (VEB) produzierten nach zentralen Plänen, während Mieten und Grundnahrungsmittel niedrig gehalten wurden und Arbeit garantiert war. In den 1980er-Jahren wuchs jedoch der Unmut, weil veraltete Fabriken und hohe Schulden zu Versorgungslücken und starken Umweltschäden führten, während freie Wahlen, Meinungsfreiheit und Reisefreiheit weiterhin verweigert wurden und die Stasi Kritiker überwachte.",
+        "criteria": [
+          "Wirtschaftsmerkmale (VEB, Planvorgaben, Subventionen, Engpässe) sind zutreffend erklärt.",
+          "Gesellschaftliche Kontrolle (SED-Macht, fehlende Reise- und Meinungsfreiheit, Stasi) wird benannt.",
+          "Gründe für die wachsende Unzufriedenheit sind nachvollziehbar."
+        ]
+      },
+      "2": {
+        "prompt": "Ältere Menschen aus Ostdeutschland erinnern sich heute manchmal sehr unterschiedlich an die DDR: Einige betonen sicheren Halt im Alltag, andere die erlebte Unterdrückung. Erkläre, warum beide Erinnerungen entstehen können.",
+        "hints": [],
+        "model": "Wer in der DDR nicht politisch aneckte, erlebte oft überschaubare Lebenswege, sichere Arbeitsplätze, günstige Mieten, gute Kinderbetreuung und starke Nachbarschaftshilfe – das prägt rückblickend positive Alltagserinnerungen. Wer hingegen wegen eigener Meinung, Ausreisewunsch, kirchlicher Arbeit oder Kultur anders dachte, erlebte Benachteiligung bei Beruf und Studium, Beobachtung durch die Stasi oder sogar Haft. Eine faire geschichtliche Bewertung berücksichtigt Alltagserfahrungen und hält gleichzeitig fest, dass die DDR eine Diktatur ohne Grundrechte war.",
+        "criteria": [
+          "Verständnis für unterschiedliche biografische Alltagserfahrungen wird gezeigt.",
+          "Die Folgen von Anpassung versus politischer Abweichung in einer Diktatur werden herausgearbeitet.",
+          "Die klare Trennung von persönlicher Erinnerung und politischem Systemurteil gelingt."
+        ]
+      }
+    },
+    "figures": ["ddr-deutschland-karte"]
+  },
+  {
+    "id": "gpg9-udssr-glasnost-perestroika",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Reformkurs in der UdSSR: Glasnost und Perestroika",
+    "period": "1985 bis 1991",
+    "intro": "Wie Michail Gorbatschows Reformpolitik der wirtschaftlichen Krise in der Sowjetunion begegnen sollte und weshalb sie den Wandel in ganz Osteuropa anstieß.",
+    "paragraphs": [
+      "Mitte der 1980er-Jahre steckte die Sowjetunion (UdSSR) in einer tiefen Krise: Die starre Planwirtschaft konnte mit der modernen Elektronik im Westen nicht mehr mithalten, Regale in den Geschäften blieben oft leer, und der teure Rüstungswettlauf mit den USA sowie der verlustreiche Krieg in Afghanistan zehrten den Staatshaushalt aus. Als Michail Gorbatschow 1985 an die Spitze der Kommunistischen Partei trat, wollte er den Sozialismus durch Reformen retten und modernisieren – nicht abschaffen. Seine beiden Schlüsselbegriffe lauteten Glasnost (Offenheit: mehr Transparenz, Presse- und Meinungsfreiheit, Benennen von Fehlern) und Perestroika (Umgestaltung: mehr Eigenverantwortung für Betriebe und Öffnung nach außen).",
+      "Entscheidend für Europa wurde Gorbatschows außenpolitische Wende: Er beendete Abrüstungsverhandlungen erfolgreich und gab faktisch die alte Breschnew-Doktrin auf. Ab Ende der 1980er-Jahre griff die Sowjetunion nicht mehr militärisch ein, wenn Bürgerbewegungen in Polen, Ungarn oder der DDR Reformen erkämpften. Während die sowjetische Gesellschaft durch Glasnost offener über Missstände debattierte, lehnte die überalterte SED-Führung unter Erich Honecker jeden Reformkurs ab und ließ sogar die sowjetische Zeitschrift „Sputnik“ in der DDR verbieten – was die eigene Bevölkerung weiter gegen das Regime aufbrachte."
+    ],
+    "takeaway": "Gorbatschows Reformen Glasnost (Offenheit) und Perestroika (Umgestaltung) sollten die kriselnde UdSSR stärken; durch den Verzicht auf militärische Einmischung machten sie den Weg für die demokratischen Umbrüche in Osteuropa und der DDR frei.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "lemo-einheit", "bpb-einheit", "klexikon-wiedervereinigung"],
+    "quiz": {
+      "question": "Was bedeutete Gorbatschows Grundsatz „Glasnost“ ab 1985 in der Sowjetunion?",
+      "answer": "Offenheit und Transparenz, also mehr Meinungsfreiheit und öffentliche Kritik an Missständen",
+      "wrong": [
+        "Den Ausbau einer noch höheren Mauer rund um alle Städte der Sowjetunion",
+        "Die vollständige Abschaffung von Schulen und Zeitungen in russischer Sprache"
+      ],
+      "explanation": "Glasnost bedeutet Offenheit: Medien durften zunehmend über Missstände, Wirtschaftsprobleme und historische Verbrechen berichten, was kritische Debatten erst ermöglichte."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Begriffe und Folgen des Reformkurses in UdSSR und DDR zuordnen",
+      "instruction": "Ordne die fünf Aussagen richtig zu Glasnost, Perestroika oder dem Verhalten der DDR-Führung zu.",
+      "categories": [
+        "Glasnost (Offenheit)",
+        "Perestroika (Umgestaltung)",
+        "Abwehrreaktion der SED in der DDR"
+      ],
+      "entries": [
+        {
+          "text": "Zeitungen und Bürger dürfen offener über Umweltkatastrophen wie Tschernobyl und Versorgungsfehler sprechen",
+          "target": 0,
+          "feedback": "Mehr Informations- und Diskussionsfreiheit war der Kern von Glasnost."
+        },
+        {
+          "text": "Betriebe sollen eigenständiger wirtschaften, damit die Sowjetunion aus der Wirtschaftskrise findet",
+          "target": 1,
+          "feedback": "Perestroika zielte auf eine wirtschaftliche und gesellschaftliche Modernisierung der UdSSR."
+        },
+        {
+          "text": "Gorbatschow und die USA vereinbaren Abrüstung, um Mittel für innere Reformen freizumachen",
+          "target": 1,
+          "feedback": "Außenpolitische Entspannung entlastete die überdehnte sowjetische Wirtschaft im Rahmen des Reformkurses."
+        },
+        {
+          "text": "Erich Honecker und die SED verbieten 1988 die kritische sowjetische Zeitschrift „Sputnik“",
+          "target": 2,
+          "feedback": "Statt sich zu öffnen, zensierte die SED selbst sowjetische Publikationen und verlor weiter an Glaubwürdigkeit."
+        },
+        {
+          "text": "Die SED lehnt jede Reform ab, was Bürgerrechtler in Leipzig und Berlin zusätzlich bestärkt",
+          "target": 2,
+          "feedback": "Beim Besuch Gorbatschows im Oktober 1989 riefen Demonstranten in Ost-Berlin „Gorbi, hilf uns!“."
+        }
+      ],
+      "conclusion": "Gorbatschow schuf den politischen Spielraum von außen – genutzt haben ihn aber die Menschen in Polen, Ungarn und der DDR selbst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Begriffe Glasnost und Perestroika und begründe, warum Gorbatschows Politik für die Menschen in der DDR zum Hoffnungssignal wurde.",
+        "hints": [
+          "Übersetze und erläutere beide russischen Begriffe knapp.",
+          "Erkläre den Zusammenhang mit der Weigerung der UdSSR, Panzer gegen Demonstranten einzusetzen."
+        ],
+        "model": "Glasnost bedeutet Offenheit (mehr Presse- und Meinungsfreiheit), Perestroika steht für die wirtschaftliche und gesellschaftliche Umgestaltung der Sowjetunion. Gorbatschow wollte das sowjetische System ab 1985 reformieren, weil es unter Wirtschaftskrise und Wettrüsten litt. Für die Menschen in der DDR wurde sein Kurs zum Hoffnungssignal, weil erstmals aus Moskau selbst Reformforderungen kamen und klar wurde, dass die UdSSR gewaltlose Demonstrationen nicht mehr militärisch niederschlagen würde.",
+        "criteria": [
+          "Glasnost und Perestroika sind zutreffend definiert.",
+          "Die wirtschaftliche Krisenlage der UdSSR als Auslöser wird genannt.",
+          "Der Rückzug sowjetischer Militärintervention als Signal für die DDR ist erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Analysiere ein Zitat von Michail Gorbatschow aus dem Jahr 1989 sinngemäß: „Gefahren warten nur auf jene, die nicht auf das Leben reagieren.“ Warum passte diese Warnung auf die SED-Führung?",
+        "hints": [],
+        "model": "Die Warnung drückt aus, dass politische Systeme scheitern, wenn sie Reformwünsche der Bevölkerung dauerhaft ignorieren. Genau das tat die SED-Führung 1989: Trotz wachsender Ausreisewellen, Unmut über Wahlfälschungen im Mai 1989 und wirtschaftlichem Niedergang hielt sie an starren Kontrollen fest und verweigerte jeden Dialog. Statt das Regime durch rechtzeitige Zugeständnisse zu stabilisieren, vergrößerte diese Verweigerung den Druck auf den Straßen bis zur Friedlichen Revolution.",
+        "criteria": [
+          "Die Aussage über verweigerte Reformbereitschaft wird treffend gedeutet.",
+          "Konkrete Entwicklungen der DDR Ende der 1980er-Jahre dienen als Beleg.",
+          "Der Zusammenhang zwischen Reformstau und politischem Machtverlust ist logisch dargestellt."
+        ]
+      }
+    },
+    "figures": ["glasnost-perestroika-schema"]
+  },
+  {
+    "id": "gpg9-friedliche-revolution-einheit",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Friedliche Revolution und Deutsche Einheit 1990",
+    "period": "1989 bis 1990",
+    "intro": "Wie mutige Demonstrationen ohne Gewalt die Mauer zum Einsturz brachten und welche Schritte zur Wiedervereinigung am 3. Oktober 1990 führten.",
+    "paragraphs": [
+      "Im Jahr 1989 geriet die DDR unaufhaltsam ins Wanken: Nach offen sichtbaren Wahlfälschungen bei den Kommunalwahlen im Mai protestierten Bürgerrechtlerinnen und Umweltgruppen, während Zehntausende über die im Sommer geöffnete ungarische Grenze nach Österreich oder über die Botschaft in Prag ausreisten. Im Herbst versammelten sich in Leipzig, Dresden und Ost-Berlin Hunderttausende bei den Montagsdemonstrationen – friedlich, mit Kerzen und der Losung „Wir sind das Volk“ und „Keine Gewalt“. Am Abend des 9. November 1989 öffneten überforderte Grenzsoldaten nach einer missverständlichen Pressekonferenz die Grenzübergänge der Berliner Mauer: Menschen aus Ost und West lagen sich weinend in den Armen.",
+      "Schon bald veränderten sich die Parolen zu „Wir sind ein Volk“. Bei der ersten freien Volkskammerwahl am 18. März 1990 siegten Parteien, die eine rasche Einheit befürworteten. Zum 1. Juli 1990 trat die Währungs-, Wirtschafts- und Sozialunion mit Einführung der D-Mark in Kraft. Außenpolitisch stimmten im Zwei-plus-Vier-Vertrag (12. September 1990) die beiden deutschen Staaten sowie die vier Siegermächte USA, UdSSR, Großbritannien und Frankreich der vollen Souveränität Deutschlands zu – verbunden mit der Anerkennung der bestehenden Grenzen, insbesondere zu Polen. Am 3. Oktober 1990 traten die neu gebildeten östlichen Bundesländer der Bundesrepublik bei: dem Tag der Deutschen Einheit."
+    ],
+    "takeaway": "Durch mutigen gewaltlosen Protest („Wir sind das Volk“) fiel am 9. November 1989 die Berliner Mauer; freie Wahlen, die D-Mark und der Zwei-plus-Vier-Vertrag ermöglichten am 3. Oktober 1990 die Deutsche Einheit in Frieden.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "lemo-einheit", "bpb-einheit", "klexikon-wiedervereinigung"],
+    "quiz": {
+      "question": "Was sicherte der Zwei-plus-Vier-Vertrag vom September 1990 vor der Wiedervereinigung ab?",
+      "answer": "Die Zustimmung der vier früheren Siegermächte zur deutschen Einheit und zur vollen Souveränität bei Anerkennung der Grenzen",
+      "wrong": [
+        "Die Verschiebung des Vereinigungstermins um weitere dreißig Jahre bis 2020",
+        "Den sofortigen Austritt Deutschlands aus der Europäischen Gemeinschaft und den Vereinten Nationen"
+      ],
+      "explanation": "Die beiden deutschen Staaten (Zwei) einigten sich mit USA, UdSSR, Großbritannien und Frankreich (Vier) auf volle Souveränität, Verkleinerung der Armee und endgültige Anerkennung der Oder-Neiße-Grenze zu Polen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Der Weg zur Deutschen Einheit 1989–1990",
+      "instruction": "Ordne die fünf historischen Etappen der Friedlichen Revolution und Wiedervereinigung in die korrekte zeitliche Abfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Sommer / Herbst 1989: Massenausreisen über Ungarn und friedliche Montagsdemonstrationen in der DDR",
+          "target": 0,
+          "feedback": "Ausreisebewegung und gewaltlose Montagsdemos entzogen der SED schrittweise die Kontrolle."
+        },
+        {
+          "text": "9. November 1989: Öffnung der Berliner Mauer und der innerdeutschen Grenze",
+          "target": 1,
+          "feedback": "Der 9. November 1989 beendete die 28 Jahre dauernde Abriegelung Berlins."
+        },
+        {
+          "text": "18. März 1990: Erste freie Volkskammerwahl in der DDR",
+          "target": 2,
+          "feedback": "Erstmals wählten die Menschen in der DDR frei und machten den Weg für die Einheitspolitik frei."
+        },
+        {
+          "text": "12. September 1990: Unterzeichnung des Zwei-plus-Vier-Vertrags durch beide deutsche Staaten und vier Siegermächte",
+          "target": 3,
+          "feedback": "Damit waren alle außenpolitischen Voraussetzungen für ein souveränes vereintes Deutschland geklärt."
+        },
+        {
+          "text": "3. Oktober 1990: Beitritt der neuen Bundesländer zur Bundesrepublik („Tag der Deutschen Einheit“)",
+          "target": 4,
+          "feedback": "Am 3. Oktober 1990 wurde Deutschland rechtlich und staatlich wiedervereinigt."
+        }
+      ],
+      "conclusion": "Binnen knapp zwölf Monaten wandelte eine friedliche Revolution aus der Bevölkerung heraus die europäische Nachkriegsordnung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Ursachen für die Friedliche Revolution in der DDR und erkläre die Bedeutung des 9. November 1989 und des 3. Oktober 1990.",
+        "hints": [
+          "Denke bei den Ursachen an Wirtschaftskrise, Wahlfälschung, Reiseverbote und Gorbatschows Reformkurs.",
+          "Unterscheide zwischen Mauerfall (1989) und staatlicher Einheit (1990)."
+        ],
+        "model": "Zu den wichtigsten Ursachen zählten die wirtschaftliche Mangel- und Umweltkrise in der DDR, Unmut über gefälschte Kommunalwahlen im Mai 1989, fehlende Freiheitsrechte sowie das Vorbild von Gorbatschows Reformpolitik. Am 9. November 1989 fiel nach friedlichen Massendemonstrationen die Berliner Mauer. Nach der ersten freien Wahl in der DDR, der Währungsunion und dem Zwei-plus-Vier-Vertrag folgte am 3. Oktober 1990 der staatliche Zusammenschluss zur Deutschen Einheit.",
+        "criteria": [
+          "Innere und äußere Ursachen (Wirtschaft, Freiheit, UdSSR) sind benannt.",
+          "Die unterschiedlichen Ereignisse vom 9. November 1989 und 3. Oktober 1990 werden präzise getrennt.",
+          "Der friedliche Charakter des Umbruchs ist hervorgehoben."
+        ]
+      },
+      "2": {
+        "prompt": "Nach 1990 brachen in Ostdeutschland viele alte Industriebetriebe zusammen, gleichzeitig wurden Städte saniert und Grundrechte gesichert. Erkläre, warum die Jahre nach der Einheit sowohl große Chancen als auch tiefe Enttäuschungen brachten.",
+        "hints": [],
+        "model": "Mit der Einheit gewannen die Menschen in Ostdeutschland Freiheit, Rechtsstaat, Reisemöglichkeiten und moderne Infrastruktur; vielerorts wurden Innenstädte, Straßen und Umwelt saniert. Zugleich führte die plötzliche Umstellung von der Planwirtschaft auf den internationalen Wettbewerb dazu, dass viele unrentable Betriebe durch die Treuhandanstalt geschlossen oder privatisiert wurden und Millionen Menschen vorübergehend ihre Arbeit verloren. Dieses Nebeneinander aus neuem Freiheitsgewinn und schmerzhaften Umbrüchen erklärt viele bis heute anhaltende Debatten zwischen Ost und West.",
+        "criteria": [
+          "Freiheits- und Infrastrukturgewinne durch die Einheit sind benannt.",
+          "Wirtschaftliche Brüche und Arbeitsplatzverluste im Transformationsprozess werden sachlich beschrieben.",
+          "Der Zusammenhang zu späteren ostdeutschen Erfahrungen wird verständlich erklärt."
+        ]
+      }
+    },
+    "figures": ["einheit-1989-1990-zeitstrahl"]
+  },
+  {
+    "id": "gpg9-gesellschaft-wandel-brd",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Wandel der Gesellschaft in der Bundesrepublik seit 1949",
+    "period": "1949 bis heute",
+    "intro": "Wie sich die Zusammensetzung der Bevölkerung in Deutschland durch Flucht, Anwerbeabkommen, Spätaussiedler, Asylsuchende und neue Lebensentwürfe verändert hat.",
+    "paragraphs": [
+      "Die Bevölkerung der Bundesrepublik Deutschland war seit ihrer Gründung im Jahr 1949 nie starr, sondern wandelte sich über Jahrzehnte tiefgreifend. Unmittelbar nach dem Zweiten Weltkrieg fanden über zwölf Millionen Flüchtlinge und Vertriebene aus den früheren Ostgebieten im geteilten Deutschland ein neues Zuhause. Während des wirtschaftlichen Aufschwungs in den 1950er- und 1960er-Jahren fehlten in Fabriken und im Bergbau Arbeitskräfte: Daher schloss die Bundesregierung Anwerbeabkommen für sogenannte „Gastarbeiter“ – unter anderem 1955 mit Italien sowie ab den 1960er-Jahren mit Griechenland, Spanien, der Türkei, Portugal und Jugoslawien. Viele blieben dauerhaft, holten ihre Familien nach und prägten das Alltagsleben und die Wirtschaft mit.",
+      "Nach dem Ende des Kalten Krieges um 1990 kamen zudem zahlreiche Spätaussiedlerinnen und Spätaussiedler aus Osteuropa und den Nachfolgestaaten der Sowjetunion sowie Geflüchtete aus den Jugoslawienkriegen; in den 2010er- und 2020er-Jahren suchten viele Menschen aus Krisenregionen wie Syrien oder der Ukraine Schutz in Deutschland. Parallel veränderten sich die Arbeitswelt durch weniger körperliche Industriearbeit und mehr Dienstleistungen, vielfältige Familienformen sowie eine deutlich steigende Lebenserwartung. Diese Entwicklungen erforderten immer wieder politische Integrationsmaßnahmen wie Sprachkurse und Anerkennung von Abschlüssen. Verlässliche aktuelle Zahlen veröffentlicht das Statistische Bundesamt."
+    ],
+    "takeaway": "Seit 1949 haben Flucht und Vertreibung, die Anwerbung von Arbeitskräften seit 1955, Spätaussiedler, Asylsuchende sowie neue Arbeits- und Familienformen Deutschlands Gesellschaft spürbar vielfältiger und älter gemacht.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-migration", "destatis-migration", "lemo-geteilt-modern"],
+    "quiz": {
+      "question": "Warum schloss die Bundesrepublik ab 1955 sogenannte Anwerbeabkommen mit Ländern wie Italien oder der Türkei?",
+      "answer": "Weil die stark wachsende Wirtschaft im Wirtschaftswunder dringend zusätzliche Arbeitskräfte benötigte",
+      "wrong": [
+        "Weil nach dem Mauerfall 1989 alle deutschen Fabriken geschlossen werden sollten",
+        "Weil im Grundgesetz ab 1955 ein Verbot für einheimische Jugendliche im Handwerk stand"
+      ],
+      "explanation": "Im Boom der 1950er- und 1960er-Jahre reichten die Arbeitskräfte im Inland nicht aus; erst später zeigte sich, dass viele angeworbene Menschen dauerhaft in Deutschland blieben."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Wichtige Etappen der Bevölkerungsveränderung seit 1945",
+      "instruction": "Ordne diese vier prägenden Wanderungs- und Gesellschaftsphasen in die richtige historische Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ab 1945/1949: Integration von Millionen Flüchtlingen und Vertriebenen nach Kriegsende",
+          "target": 0,
+          "feedback": "Die Aufnahme von Millionen Vertriebenen aus den Ostgebieten stellte Städte und Dörfer direkt nach 1945 vor große Aufgaben."
+        },
+        {
+          "text": "Ab 1955 / 1961: Anwerbung von „Gastarbeitern“ für Industrie, Bau und Bergbau",
+          "target": 1,
+          "feedback": "Aus ursprünglich befristet gedachten Arbeitsverträgen wurde durch Familiennachzug dauerhafte Einwanderung."
+        },
+        {
+          "text": "Um 1990: Zuzug von Spätaussiedlerinnen und Spätaussiedlern nach Öffnung des Eisernen Vorhangs",
+          "target": 2,
+          "feedback": "Mit der Auflösung der UdSSR und den Umbrüchen in Osteuropa zogen Millionen Spätaussiedler mit deutschen Wurzeln zu."
+        },
+        {
+          "text": "Seit den 2010er-Jahren bis heute: Schutzsuchende aus Krisengebieten, Fachkräftezuwanderung und Sprachförderung",
+          "target": 3,
+          "feedback": "Asylbewerberinnen, Kriegsflüchtlinge und gezielte Fachkräftezuwanderung prägen heute Integrationskurse und Kommunen."
+        }
+      ],
+      "conclusion": "Deutschland ist durch sehr verschiedene Zuwanderungsphasen über viele Jahrzehnte hinweg zu einer Einwanderungsgesellschaft geworden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei Gruppen, die seit 1949 zur veränderten Zusammensetzung der Bevölkerung in Deutschland beigetragen haben, und beschreibe eine Folge für Politik oder Gesellschaft.",
+        "hints": [
+          "Denke an Vertriebene, angeworbene Arbeitskräfte, Spätaussiedler und Asylbewerberinnen.",
+          "Nenne als Folge zum Beispiel den Bedarf an Sprach- und Integrationsangeboten oder vielfältigere Städte."
+        ],
+        "model": "Seit 1949 veränderten erstens Millionen Vertriebene der Nachkriegszeit, zweitens ab 1955 angeworbene Arbeitskräfte („Gastarbeiter“) und ihre Familien sowie drittens Spätaussiedler und Asylbewerberinnen ab 1990 bzw. in jüngerer Zeit die Gesellschaft deutlich. Eine wichtige Folge ist, dass Staat und Kommunen dauerhaft Aufgaben wie Deutsch- und Integrationskurse, gemeinsame Schulen und die Anerkennung beruflicher Qualifikationen organisieren müssen, während Wirtschaft und Alltag kulturell vielfältiger geworden sind.",
+        "criteria": [
+          "Drei unterschiedliche Zuwanderungsgruppen mit passendem Zeitraum sind genannt.",
+          "Eine konkrete Folge für Gesellschaft oder Integrationspolitik wird beschrieben.",
+          "Historische Ursachen (Wirtschaftswunder, Eiserner Vorhang, Krisen) sind erkennbar."
+        ]
+      },
+      "2": {
+        "prompt": "Warum führte es zu Problemen, dass Politik und Gesellschaft in den 1960er- und 1970er-Jahren viele Arbeitskräfte zwar anwarben, das Wort „Gastarbeiter“ aber lange wörtlich nahmen?",
+        "hints": [],
+        "model": "Der Begriff „Gastarbeiter“ drückte die Erwartung aus, dass die Menschen nach wenigen Jahren wieder in ihre Herkunftsländer zurückkehren würden. Deshalb investierte der Staat lange zu wenig in Sprachkurse, gezielte Schulförderung der Kinder und gleichberechtigte Wohnmöglichkeiten, obwohl ab den 1970er-Jahren Familien nachzogen und dauerhaft blieben. Heute zieht die Politik daraus die Lehre, Integration von Anfang an aktiv durch Sprache, Ausbildung und Teilhabe zu fördern.",
+        "criteria": [
+          "Die ursprüngliche Rückkehrerwartung („Gast“) wird richtig gedeutet.",
+          "Versäumnisse bei früher Sprach-, Wohn- und Bildungsförderung werden benannt.",
+          "Der Vergleich zur heutigen Erkenntnis aktiver Integration ab Beginn wird gezogen."
+        ]
+      }
+    },
+    "figures": ["gesellschaft-wandel-phasen"]
+  },
+  {
+    "id": "gpg9-alterspyramide-demografie",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Alterspyramide und demographischer Wandel",
+    "period": "1950 bis heute",
+    "intro": "Was verschiedene Formen einer Alterspyramide über eine Gesellschaft verraten und welche Folgen eine alternde Bevölkerung für Rente und Alltag hat.",
+    "review": "Wiederholung aus GPG 8: Im Generationenvertrag finanzieren Erwerbstätige mit ihren Beiträgen laufend die Renten älterer Menschen.",
+    "paragraphs": [
+      "Eine Alterspyramide stellt grafisch dar, wie viele Männer (meist links) und Frauen (meist rechts) zu bestimmten Altersjahrgängen gehören. Daran lassen sich Geschichte und Zukunft eines Landes direkt ablesen: Eine breite Basis und eine schmale Spitze – die klassische Pyramidenform – zeigt viele Geburten und eine geringere Lebenserwartung, etwa um 1900 oder heute in vielen wachsenden Staaten. Verengt sich dagegen die Basis durch niedrige Geburtenraten, während die mittleren und oberen Jahrgänge durch höhere Lebenserwartung breiter sind, entsteht in Deutschland zunehmend eine sogenannte Urnen- oder Pilzform – verschärft dadurch, dass die geburtenstarken Jahrgänge der 1950er- und 1960er-Jahre („Babyboomer“) ins Rentenalter aufrücken.",
+      "Dieser demographische Wandel hat weitreichende Folgen für unsere Gesellschaft: Immer weniger Menschen im erwerbsfähigen Alter stehen immer mehr Rentnerinnen und Rentnern gegenüber. Das belastet gesetzliche Renten-, Kranken- und Pflegekassen und verstärkt in Pflege, Handwerk und Technik den Fachkräftemangel. In ländlichen Regionen schließen mitunter Schulen oder Buslinien, während Großstädte wachsen. Politik und Gesellschaft suchen deshalb nach Lösungen wie längerer Lebensarbeitszeit, besserer Vereinbarkeit von Familie und Beruf, gezielter Zuwanderung sowie der Verknüpfung von gesetzlicher und privater Vorsorge (aktuelle Bevölkerungsvorausberechnungen veröffentlicht Destatis)."
+    ],
+    "takeaway": "Deutschlands Altersaufbau wandelt sich von der klassischen Pyramide zur schmalen Urnenform mit vielen Älteren und weniger Jungen – das fordert Renten- und Pflegesysteme, Arbeitsmarkt und regionale Infrastruktur heraus.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "destatis-bevoelkerung", "statistik-bayern"],
+    "quiz": {
+      "question": "Was kennzeichnet eine „Urnenform“ bei einer Alterspyramide?",
+      "answer": "Wenige Geburten an der schmalen Basis und stark besetzte mittlere bis ältere Jahrgänge weiter oben",
+      "wrong": [
+        "Extrem viele Kinder unter zehn Jahren und fast keine Menschen über fünfzig",
+        "Dass in jedem einzelnen Altersjahr genau gleich viele Menschen leben wie hundert Jahre zuvor"
+      ],
+      "explanation": "Durch dauerhaft niedrige Geburtenraten und steigende Lebenserwartung schrumpft die untere Basis der Grafik, während die älteren Gruppen verhältnismäßig breit werden."
+    },
+    "labId": "alterspyramide",
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen der Alterspyramide und Folgen des Wandels erkennen",
+      "instruction": "Ordne diese fünf Aussagen den Grundformen der Alterspyramide oder den Folgen des demographischen Wandels zu.",
+      "categories": [
+        "Pyramiden- / Glockenform",
+        "Urnenform (Alterung)",
+        "Folgen für Gesellschaft & Politik"
+      ],
+      "entries": [
+        {
+          "text": "Breite Basis durch hohe Geburtenzahlen und schmalere Spitze bei geringerer Lebenserwartung",
+          "target": 0,
+          "feedback": "Diese klassische Pyramidenform beschreibt eine junge, rasch wachsende Bevölkerung."
+        },
+        {
+          "text": "Schmale Basis (weniger Kinder) bei gleichzeitig vielen älteren Menschen durch hohe Lebenserwartung",
+          "target": 1,
+          "feedback": "Bei der Urnenform verjüngt sich der Sockel, während die höheren Altersjahrgänge deutlich wachsen."
+        },
+        {
+          "text": "Starker Knick um die Geburtsjahrgänge nach 1945 und Abflachen nach dem „Pillenknick“ ab Ende der 1960er",
+          "target": 1,
+          "feedback": "Historische Ereignisse wie Kriege, Babyboom und Geburtenrückgang bleiben in der Alterspyramide jahrzehntelang sichtbar."
+        },
+        {
+          "text": "Wachsender Bedarf an Pflegekräften sowie Auszubildenden in Handwerk, Pflege und Verwaltung",
+          "target": 2,
+          "feedback": "Wenn geburtenstarke Jahrgänge in Rente gehen, fehlen vielerorts Nachfolgerinnen und Fachkräfte."
+        },
+        {
+          "text": "Diskussion um Rentenalter, Ausbau von Kitas und Anpassung von Buslinien im ländlichen Raum",
+          "target": 2,
+          "feedback": "Staat und Kommunen müssen Sozialversicherung und Infrastruktur auf eine älter werdende Gesellschaft ausrichten."
+        }
+      ],
+      "conclusion": "Alterspyramiden machen langfristige Entwicklungen sichtbar, auf die Sozialstaat, Wirtschaft und Kommunen Jahrzehnte im Voraus reagieren müssen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen der Pyramidenform und der Urnenform und nenne zwei gesellschaftliche Folgen des demographischen Wandels in Deutschland.",
+        "hints": [
+          "Vergleiche das Verhältnis zwischen jüngeren Jahrgängen (Basis) und älteren Jahrgängen (Spitze).",
+          "Beziehe Rentenfinanzierung, Pflege oder Fachkräftemangel mit ein."
+        ],
+        "model": "Eine klassische Alterspyramide hat eine breite Basis aus vielen Kindern und wird nach oben schmaler; eine Urnenform dagegen ist unten schmal (wenige Geburten) und in den mittleren bis oberen Altersstufen breit. In Deutschland führt diese Alterung unter anderem dazu, dass weniger Erwerbstätige über den Generationenvertrag mehr Rentnerinnen und Rentner sowie Pflegebedürftige finanzieren müssen und vielerorts Fachkräfte sowie Auszubildende fehlen.",
+        "criteria": [
+          "Pyramiden- und Urnenform sind anhand der Breite von Basis und oberen Jahrgängen erklärt.",
+          "Ursachen (niedrige Geburtenrate, steigende Lebenserwartung) sind erwähnt.",
+          "Zwei konkrete gesellschaftliche Folgen (z. B. Rente, Pflege, Arbeitsmarkt) sind benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Teste im Alterspyramide-Labor verschiedene Konstellationen. Begründe, warum weder eine Einzelmaßnahme wie Zuwanderung allein noch eine leichte Erhöhung der Geburtenrate sofort alle Folgen löst.",
+        "hints": [],
+        "model": "Selbst wenn die Geburtenrate heute steigt, dauert es rund zwanzig Jahre, bis diese Kinder eine Ausbildung abschließen und Beiträge in die Sozialkassen zahlen; kurzfristig steigt sogar der Bedarf an Kitas und Schulen. Gezielte Zuwanderung von Fachkräften unterstützt den Arbeitsmarkt zwar schneller, erfordert aber Sprachförderung, Wohnraum und gesellschaftliche Integration, und auch Zugewanderte werden später älter. Deshalb braucht Deutschland ein Bündel aus Familienpolitik, besserer Ausbildung vor Ort, Arbeitsmarktbeteiligung und Integration.",
+        "criteria": [
+          "Die Zeitverzögerung bei steigenden Geburtenraten wird realistisch erkannt.",
+          "Chancen und Zusatzanforderungen bei Zuwanderung (Sprache, Integration, eigenes Altern) werden beachtet.",
+          "Ein begründetes Urteil für eine Kombination mehrerer Maßnahmen wird formuliert."
+        ]
+      }
+    },
+    "figures": ["alterspyramide-formen"]
+  },
+  {
+    "id": "gpg9-elfter-september-2001",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Der 11. September 2001: Ursachen und globale Folgen",
+    "period": "2001 und die Folgen",
+    "intro": "Was am 11. September 2001 in den USA geschah, welche Hintergründe das Terrornetzwerk Al-Qaida antrieben und wie diese Anschläge die Weltpolitik veränderten.",
+    "paragraphs": [
+      "Am Morgen des 11. September 2001 entführten 19 Attentäter des islamistischen Terrornetzwerks Al-Qaida vier US-Passagierflugzeuge. Zwei Maschinen steuerten sie in die Zwillingstürme des World Trade Centers in New York, eine dritte in das US-Verteidigungsministerium (Pentagon) nahe Washington; die vierte Maschine stürzte nach Gegenwehr von Passagieren in Pennsylvania ab. Fast 3 000 Menschen aus über 90 Ländern kamen ums Leben. Hinter dem Anschlag standen radikalisierte Netzwerke um Osama bin Laden, die ihren Hass gegen die USA und westliche Demokratien mit politischer Ablehnung westlicher Militärpräsenz im Nahen Osten, den Folgen früherer Konflikte seit dem sowjetisch-afghanischen Krieg und einer extremistischen Auslegung ihrer Ideologie rechtfertigten.",
+      "Die politischen und militärischen Folgen reichten weit über die USA hinaus: Erstmals in seiner Geschichte rief das NATO-Bündnis den Bündnisfall nach Artikel 5 des NATO-Vertrags aus. Weil das Taliban-Regime in Afghanistan Al-Qaida Schutz bot und Osama bin Laden nicht auslieferte, folgten US-geführte Angriffe und eine langjährige internationale Militär- und Stabilisierungsmission (ISAF, auch mit deutscher Bundeswehr-Beteiligung) sowie 2003 ein umstrittener Krieg im Irak. Weltweit verschärften Staaten Sicherheitsgesetze, Datenspeicherungen und Flugkontrollen – und bis heute zeigen Rückblicke auf den Abzug aus Afghanistan 2021, wie schwierig militärische Eingriffe und nachhaltige Stabilisierung sind (für M9 empfiehlt sich ergänzend eine eigene Recherche zu Einzelaspekten und Folgen)."
+    ],
+    "takeaway": "Die Terroranschläge vom 11. September 2001 töteten fast 3 000 Menschen, lösten den ersten NATO-Bündnisfall sowie langjährige Auslandseinsätze unter anderem in Afghanistan aus und veränderten Sicherheitsregeln weltweit bis heute.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-islamismus", "hanisau-terrorismus", "nato"],
+    "quiz": {
+      "question": "Welche bündnispolitische Entscheidung traf die NATO unmittelbar nach den Anschlägen vom 11. September 2001?",
+      "answer": "Sie stellte erstmals in ihrer Geschichte den Bündnisfall nach Artikel 5 des NATO-Vertrags fest",
+      "wrong": [
+        "Sie löste sich noch im selben Monat auf und übergab alle Streitkräfte an die Vereinten Nationen",
+        "Sie beschränkte Sicherheitskontrollen auf den europäischen Schiffsverkehr auf der Donau"
+      ],
+      "explanation": "Ein Angriff auf einen Bündnispartner gilt nach Artikel 5 als Angriff auf alle NATO-Staaten – dieser Fall wurde nach dem 11. September 2001 bislang zum einzigen Mal ausgerufen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Anschlag bis zu langfristigen Folgen: Kette nach 2001",
+      "instruction": "Ordne die vier Ereignisse rund um den 11. September 2001 in die richtige historische Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1980er–1990er-Jahre: Entstehung militanter Netzwerke wie Al-Qaida im Umfeld des Afghanistankrieges",
+          "target": 0,
+          "feedback": "Aus dem Widerstand gegen die sowjetische Besetzung Afghanistans und späterer Ablehnung der USA entstand Al-Qaida."
+        },
+        {
+          "text": "11. September 2001: Entführung von vier US-Flugzeugen, Anschläge auf World Trade Center und Pentagon",
+          "target": 1,
+          "feedback": "Fast 3 000 Menschen starben bei den koordinierten Anschlägen in den USA."
+        },
+        {
+          "text": "Herbst 2001: NATO stellt den Bündnisfall fest; Beginn des internationalen Einsatzes in Afghanistan",
+          "target": 2,
+          "feedback": "Nach Weigerung der Taliban, die Al-Qaida-Führung auszuliefern, stürzten westliche Truppen und afghanische Verbündete die Taliban-Herrschaft."
+        },
+        {
+          "text": "Bis 2021 und heute: Verschärfte globale Sicherheitsregeln, langwierige Konflikte und schwieriger Abzug aus Afghanistan",
+          "target": 3,
+          "feedback": "Der zwanzigjährige Einsatz endete 2021 mit der Rückkehr der Taliban an die Macht – bis heute wird kontrovers über Möglichkeiten und Grenzen militärischer Terrorismusbekämpfung diskutiert."
+        }
+      ],
+      "conclusion": "Der 11. September 2001 markierte eine weltpolitische Zäsur, deren Folgen Sicherheitspolitik, Grundrechtsdebatten und internationale Einsätze bis heute prägen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Ablauf der Anschläge vom 11. September 2001 und nenne eine Ursache sowie zwei konkrete weltweite Folgen.",
+        "hints": [
+          "Nenne Tätergruppe, angegriffene Ziele und Opferdimension.",
+          "Unterscheide zwischen militärischen Folgen (z. B. Afghanistan/NATO) und Alltag/Sicherheit."
+        ],
+        "model": "Am 11. September 2001 entführten Attentäter von Al-Qaida vier Linienflugzeuge und steuerten zwei davon in die Türme des World Trade Centers in New York sowie eines ins Pentagon; fast 3 000 Menschen starben. Als Hintergrund gilt die Radikalisierung von Gruppen um Osama bin Laden gegen die USA und westliche Einflüsse im Nahen Osten. Zu den Folgen gehörten der erstmalige NATO-Bündnisfall mit langjährigen Militäreinsätzen in Afghanistan sowie strengere Sicherheitsgesetze und Flugkontrollen weltweit.",
+        "criteria": [
+          "Ablauf und Ausmaß vom 11. September 2001 sind korrekt beschrieben.",
+          "Hintergründe von Al-Qaida sind sachlich benannt.",
+          "Zwei konkrete Folgen (militärisch und sicherheitspolitisch) sind erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Nach dem 11. September 2001 entschied die US-Regierung 2003 auch den Einmarsch in den Irak – ohne Beweise für Verbindungen zu Al-Qaida oder Massenvernichtungswaffen. Bewerte, welche Folgen ein solches Vorgehen für Vertrauen, Sicherheit und internationales Recht haben kann.",
+        "hints": [],
+        "model": "Ein militärischer Angriff ohne eindeutiges UN-Mandat und ohne tragfähige Beweise untergräbt das Völkerrecht und beschädigt die Glaubwürdigkeit demokratischer Staaten. Im Irak führte der Sturz der Diktatur nicht zu Stabilität, sondern zu jahrelangem Bürgerkrieg, tausenden Toten und neuem Nährboden für extremistische Gruppen wie den späteren „Islamischen Staat“ (IS). Das Beispiel zeigt, dass Terrorismusbekämpfung rechtsstaatliche Beweise, internationale Zusammenarbeit und überzeugende politische Lösungen nach Konflikten braucht.",
+        "criteria": [
+          "Folgen für Völkerrecht und internationale Glaubwürdigkeit werden erfasst.",
+          "Gefahr neuer Eskalation und Radikalisierung durch unüberlegte Kriege wird benannt.",
+          "Ein reflektierter Maßstab für rechtsstaatliche und völkerrechtliche Terrorismusbekämpfung ist erkennbar."
+        ]
+      }
+    },
+    "figures": ["elfter-september-folgenkette"]
+  },
+  {
+    "id": "gpg9-sicherheitspolitik-terrorismus",
+    "lb": 2,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 2 · GPG M9 LB 2: Zeit und Wandel",
+    "title": "Terrorismusbekämpfung und internationale Sicherheitspolitik",
+    "period": "2001 bis heute",
+    "intro": "Welche unterschiedlichen Sicherheits- und Militärmaßnahmen Staaten gegen internationalen Terrorismus einsetzen und wo Freiheit und Kontrolle im Spannungsfeld stehen.",
+    "paragraphs": [
+      "Nach dem 11. September 2001 und späteren Anschlägen in Europa entwickelten Staaten ein breites Bündel an Maßnahmen gegen internationalen Terrorismus. Auf polizeilicher und geheimdienstlicher Ebene tauschen Behörden wie BKA, Verfassungsschutz und europäische Stellen (Europol) Erkenntnisse aus, blockieren Terrorfinanzierung über Banken und setzen auf Kontrollen an Grenzen und Flughäfen. Auf militärischer Ebene beteiligen sich Staatenbündnisse wie NATO oder EU an Einsätzen zur Bekämpfung bewaffneter Terrorgruppen oder zur Ausbildung lokaler Sicherheitskräfte in Krisenregionen.",
+      "Neben Polizei und Militär setzen langfristige Strategien auf Vorbeugung: Aussteigerprogramme, Jugend- und Sozialarbeit sowie internationale Entwicklungszusammenarbeit sollen verhindern, dass Perspektivlosigkeit und Hass junge Menschen in extremistische Netzwerke treiben. Zugleich entsteht in Demokratien eine wichtige Streitfrage: Wie viel staatliche Überwachung – etwa Speicherung von Kommunikationsdaten, Videoüberwachung oder schärfere Gesetze – schützt Bürgerinnen und Bürger wirksam, ohne gleichzeitig Grundrechte wie Privatsphäre und Unschuldsvermutung unverhältnismäßig einzuschränken? Deshalb prüft in Deutschland das Bundesverfassungsgericht immer wieder die Grenzen neuer Sicherheitsgesetze."
+    ],
+    "takeaway": "Wirksame Terrorismusbekämpfung verbindet polizeiliche Ermittlungen, internationale Zusammenarbeit, militärische Schutzmaßnahmen im Notfall und langfristige Prävention – muss in einer Demokratie aber stets Grundrechte und Verhältnismäßigkeit wahren.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-kriege-konflikte", "bpb-islamismus", "bundeswehr"],
+    "quiz": {
+      "question": "Welcher Unterschied besteht zwischen polizeilicher Prävention und langfristiger Ursachenbekämpfung beim Schutz vor Terrorismus?",
+      "answer": "Polizei vereitelt geplante Taten kurzfristig, während Bildung, Sozialarbeit und internationale Zusammenarbeit Radikalisierung vorbeugen",
+      "wrong": [
+        "Polizeiliche Arbeit findet nur auf hoher See statt, während Prävention ausschließlich von Banken bezahlt wird",
+        "Beides bezeichnet exakt das Verbot von Reisepässen für alle Jugendlichen unter 25 Jahren"
+      ],
+      "explanation": "Während Sicherheitsbehörden akute Gefahren abwehren müssen, greift Prävention an sozialen, ideologischen und politischen Wurzeln an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Maßnahmen der Sicherheitspolitik unterscheiden und abwägen",
+      "instruction": "Ordne die fünf Maßnahmen gegen Terrorismus der jeweils passenden Handlungsart zu.",
+      "categories": [
+        "Polizei & Nachrichtendienste",
+        "Militär & internationale Bündnisse",
+        "Prävention & Rechtsstaatsschutz"
+      ],
+      "entries": [
+        {
+          "text": "Austausch von Fahndungshinweisen über Europol und Einfrieren von Konten mutmaßlicher Geldgeber",
+          "target": 0,
+          "feedback": "Grenzüberschreitende Polizeiarbeit und das Austrocknen von Finanzströmen erschweren konkrete Anschlagsvorbereitungen."
+        },
+        {
+          "text": "Einsatz von Streitkräften mit Bundestagsmandat zur Stabilisierung einer Krisenregion",
+          "target": 1,
+          "feedback": "Militärische Maßnahmen sind das äußerste Mittel und bedürfen völkerrechtlicher sowie parlamentarischer Legitimation."
+        },
+        {
+          "text": "Aussteigerprogramme, Schulprojekte gegen Hass im Netz und Bekämpfung von Armut in Krisenstaaten",
+          "target": 2,
+          "feedback": "Prävention stärkt Jugendliche gegen Propaganda und entzieht Terrorgruppen langfristig neuen Zulauf."
+        },
+        {
+          "text": "Gerichtliche Kontrolle durch unabhängige Richterinnen und Richter, bevor Wohnungen oder Daten durchsucht werden",
+          "target": 2,
+          "feedback": "Rechtsstaatliche Schranken schützen die Freiheit aller Bürgerinnen und Bürger auch bei Sicherheitsmaßnahmen."
+        },
+        {
+          "text": "Verstärkte Kontrollen an Flughäfen sowie internationale Abkommen zu Passdaten",
+          "target": 0,
+          "feedback": "Zugangs- und Sicherheitskontrollen erschweren das Einschleusen von Waffen und gesuchten Tätern."
+        }
+      ],
+      "conclusion": "Sicherheitspolitik braucht verschiedene Instrumente – von akuter Gefahrenabwehr über Ursachenbekämpfung bis zum Schutz demokratischer Grundrechte."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle drei verschiedene Ansätze zur Bekämpfung des internationalen Terrorismus dar und erkläre, warum militärische Einsätze allein meist nicht ausreichen.",
+        "hints": [
+          "Unterscheide Sicherheitsbehörden/Polizei, Militär und langfristige Prävention.",
+          "Überlege, was nach einem Militäreinsatz vor Ort für dauerhaften Frieden nötig ist."
+        ],
+        "model": "Gegen internationalen Terrorismus wirken erstens Polizei und Nachrichtendienste durch Ermittlungen, Kontrollen und das Blockieren von Geldströmen, zweitens internationale Militäreinsätze zur Bekämpfung bewaffneter Gruppen und drittens präventive Programme wie Bildung, Aussteigerhilfen und Entwicklungszusammenarbeit. Militärische Maßnahmen allein genügen fast nie, weil Gewalt ohne funktionierende Schulen, Gerichte und Perspektiven für junge Menschen oft neue Konflikte und weiteren Hass schürt.",
+        "criteria": [
+          "Polizeiliche, militärische und präventive Ansätze sind klar benannt.",
+          "Grenzen rein militärischer Lösungen sind nachvollziehbar begründet.",
+          "Die Notwendigkeit internationaler Zusammenarbeit wird deutlich."
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere anhand der Freiheits-Sicherheits-Waage: Sollte der Staat künftig alle privaten Chatnachrichten automatisch mitlesen dürfen, um Terrorpläne früher zu entdecken?",
+        "hints": [],
+        "model": "Für eine umfassende Überwachung spricht auf den ersten Blick, dass Ermittler mögliche Anschlagspläne in verschlüsselten Chats schneller erkennen und Menschenleben retten könnten. Dagegen spricht jedoch ein schwerer Eingriff in das Grundrecht auf Vertraulichkeit der Kommunikation aller Bürgerinnen und Bürger – auch jener, gegen die keinerlei Verdacht vorliegt; zudem weichen professionelle Täter oft auf andere Kanäle aus. In einem Rechtsstaat sollten Eingriffe daher gezielt auf konkrete Verdachtsfälle und nur nach richterlicher Genehmigung beschränkt bleiben.",
+        "criteria": [
+          "Sicherheitsargumente (Gefahrenabwehr) werden ernsthaft geprüft.",
+          "Grundrechtsfolgen für Unbeteiligte (Privatsphäre, Generalverdacht) sind abgewogen.",
+          "Eine verhältnismäßige, rechtsstaatlich begründete Position wird bezogen."
+        ]
+      }
+    },
+    "figures": ["freiheit-sicherheit-waage"]
+  }
+]
