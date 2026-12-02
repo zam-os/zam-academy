@@ -1,0 +1,352 @@
+{
+  "checked": "2026-12-01",
+  "method": "HTTP response and actual page title checked with curl. Reading passages cross-checked against the fetched editions with normalized whitespace, punctuation, Latin v/u and macrons. Translations and analytic prompts are original to this package.",
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 9 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein",
+      "title": "LehrplanPLUS - Gymnasium - 9 - Latein - Fachlehrpläne",
+      "response": "200 https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein"
+    },
+    {
+      "id": "phaedrus",
+      "label": "Phaedrus · Fabulae 1,1 (Perseus)",
+      "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0975.phi001.perseus-lat2%3A1.1/",
+      "title": "Phaedrus, Fabulae, ed. Lucian Mueller, 1.1",
+      "response": "200 https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Aphi0975.phi001.perseus-lat2%3A1.1/"
+    },
+    {
+      "id": "nepos",
+      "label": "Nepos · Hannibal (Latin Library)",
+      "url": "https://www.ancienttexts.org/library/latinlibrary/nep.han.html",
+      "title": "Nepos: Life of Hannibal",
+      "response": "200 https://www.ancienttexts.org/library/latinlibrary/nep.han.html"
+    },
+    {
+      "id": "caesar",
+      "label": "Caesar · De bello Gallico, Buch 1",
+      "url": "https://www.thelatinlibrary.com/caesar/gall1.shtml",
+      "title": "Caesar: Bellum Gallicum I",
+      "response": "200 https://www.thelatinlibrary.com/caesar/gall1.shtml"
+    },
+    {
+      "id": "alesia",
+      "label": "Caesar · De bello Gallico, Buch 7",
+      "url": "https://www.thelatinlibrary.com/caesar/gall7.shtml",
+      "title": "Caesar: Bellum Gallicum VII",
+      "response": "200 https://www.thelatinlibrary.com/caesar/gall7.shtml"
+    },
+    {
+      "id": "sueton",
+      "label": "Sueton · Divus Iulius (Université Grenoble Alpes)",
+      "url": "https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm",
+      "title": "C. Suetoni Tranquilli : Divus Iulius ( Ihm )",
+      "response": "200 https://droitromain.univ-grenoble-alpes.fr/Auteurs_anciens/Suetonius1_lat.gr.htm"
+    },
+    {
+      "id": "rabe",
+      "label": "Phaedrus · Fabulae 1,13 (Universität Basel)",
+      "url": "https://performance.unibas.ch/texte/Corvus.html",
+      "title": "Idg. Bibliothek: Forschung - Projekt Performance",
+      "response": "200 https://performance.unibas.ch/texte/Corvus.html"
+    },
+    {
+      "id": "nepos-de",
+      "label": "Nepos · Hannibal, lateinisch und deutsch (E. Gottwein)",
+      "url": "https://www.gottwein.de/Lat/nepos/hann01.php",
+      "title": "Cornelius Nepos: Hannibal",
+      "response": "200 https://www.gottwein.de/Lat/nepos/hann01.php"
+    },
+    {
+      "id": "martial",
+      "label": "Martial · Epigrammata, Buch 1 (Wikisource)",
+      "url": "https://la.wikisource.org/wiki/Epigrammaton_liber_I",
+      "title": "Epigrammata (Martialis)/Liber I - Wikisource",
+      "response": "200 https://la.wikisource.org/wiki/Epigrammaton_liber_I"
+    },
+    {
+      "id": "zaehne",
+      "label": "Martial · Epigrammata 5,43 (Musisque Deoque)",
+      "url": "https://www.mqdq.it/testo/testo/codice/MART%7Cep05%7C043",
+      "title": "Martialis epigrammata 5, 43",
+      "response": "200 https://www.mqdq.it/testo/testo/codice/MART%7Cep05%7C043"
+    },
+    {
+      "id": "brown",
+      "label": "Tom Brown · Doctor Fell (University of Toronto)",
+      "url": "https://rpo.library.utoronto.ca/content/doctor-fell",
+      "title": "Doctor Fell | RPO",
+      "response": "200 https://rpo.library.utoronto.ca/content/doctor-fell"
+    },
+    {
+      "id": "turner",
+      "label": "J. M. W. Turner · Hannibal in den Alpen (Tate)",
+      "url": "https://www.tate.org.uk/art/artworks/turner-snow-storm-hannibal-and-his-army-crossing-the-alps-n00490",
+      "title": "‘Snow Storm: Hannibal and his Army Crossing the Alps‘, Joseph Mallord William Turner, exhibited 1812 | Tate",
+      "response": "200 https://www.tate.org.uk/art/artworks/turner-snow-storm-hannibal-and-his-army-crossing-the-alps-n00490"
+    },
+    {
+      "id": "turner-repro",
+      "label": "Bildnachweis · Web Gallery of Art / Wikimedia Commons (gemeinfrei)",
+      "url": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm,_Hannibal_and_his_Army_Crossing_the_Alps_-_WGA23167.jpg",
+      "title": "File:Joseph Mallord William Turner - Snow Storm, Hannibal and his Army Crossing the Alps - WGA23167.jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm,_Hannibal_and_his_Army_Crossing_the_Alps_-_WGA23167.jpg"
+    }
+  ],
+  "passages_verified": 36,
+  "passages": [
+    {
+      "lesson": "l9-phaedrus-bach",
+      "material": "main",
+      "segment": 1,
+      "source": "phaedrus",
+      "citation": "Phaedrus, Fabulae 1,1,1–3 · Original"
+    },
+    {
+      "lesson": "l9-phaedrus-dialog",
+      "material": "main",
+      "segment": 1,
+      "source": "phaedrus",
+      "citation": "Phaedrus, Fabulae 1,1,5–8 · Original (Ausschnitt)"
+    },
+    {
+      "lesson": "l9-phaedrus-moral",
+      "material": "main",
+      "segment": 1,
+      "source": "phaedrus",
+      "citation": "Phaedrus, Fabulae 1,1,12–15 · Original (Schluss)"
+    },
+    {
+      "lesson": "l9-phaedrus-rabe",
+      "material": "main",
+      "segment": 1,
+      "source": "rabe",
+      "citation": "Phaedrus, Fabulae 1,13,6–11 · Original"
+    },
+    {
+      "lesson": "l9-nepos-portraet",
+      "material": "main",
+      "segment": 1,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-nepos-portraet",
+      "material": "main",
+      "segment": 2,
+      "source": "nepos-de",
+      "citation": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-hannibal-schwur",
+      "material": "main",
+      "segment": 1,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 2,4 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l9-hannibal-schwur",
+      "material": "main",
+      "segment": 2,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 2,4 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l9-caesar-gallien",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,1,1–2 · Original"
+    },
+    {
+      "lesson": "l9-caesar-perspektive",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,1 · Original"
+    },
+    {
+      "lesson": "l9-caesar-recht",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,3 und 1,8,3 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-caesar-recht",
+      "material": "main",
+      "segment": 2,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,3 und 1,8,3 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-sueton-rubikon",
+      "material": "main",
+      "segment": 1,
+      "source": "sueton",
+      "citation": "Sueton, Divus Iulius 32 · Original (Auszug)"
+    },
+    {
+      "lesson": "l9-martial-diaulus",
+      "material": "main",
+      "segment": 1,
+      "source": "martial",
+      "citation": "Martial, Epigrammata 1,47 · Original"
+    },
+    {
+      "lesson": "l9-martial-sabidius",
+      "material": "main",
+      "segment": 1,
+      "source": "martial",
+      "citation": "Martial, Epigrammata 1,32 · Original"
+    },
+    {
+      "lesson": "l9-martial-metrik",
+      "material": "main",
+      "segment": 1,
+      "source": "martial",
+      "citation": "Martial, Epigrammata 1,32 · Original für den Vortrag"
+    },
+    {
+      "lesson": "l9-martial-werte",
+      "material": "main",
+      "segment": 1,
+      "source": "zaehne",
+      "citation": "Martial, Epigrammata 5,43 · Original"
+    },
+    {
+      "lesson": "l9-martial-rezeption",
+      "material": "main",
+      "segment": 1,
+      "source": "martial",
+      "citation": "Martial, Epigrammata 1,32 · Original"
+    },
+    {
+      "lesson": "l9-martial-rezeption",
+      "material": "related",
+      "segment": 1,
+      "source": "brown",
+      "citation": "Doctor Fell · Tom Brown zugeschrieben"
+    },
+    {
+      "lesson": "l9-lexikon-kontext",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Originale Wortgruppen aus Caesar (1,3,1 und 1,7,3) und Nepos (Hannibal 2,4)"
+    },
+    {
+      "lesson": "l9-lexikon-kontext",
+      "material": "main",
+      "segment": 2,
+      "source": "caesar",
+      "citation": "Originale Wortgruppen aus Caesar (1,3,1 und 1,7,3) und Nepos (Hannibal 2,4)"
+    },
+    {
+      "lesson": "l9-lexikon-kontext",
+      "material": "main",
+      "segment": 3,
+      "source": "nepos",
+      "citation": "Originale Wortgruppen aus Caesar (1,3,1 und 1,7,3) und Nepos (Hannibal 2,4)"
+    },
+    {
+      "lesson": "l9-wortfamilie-werte",
+      "material": "main",
+      "segment": 1,
+      "source": "nepos-de",
+      "citation": "Schlüsselstellen bei Nepos (Hannibal 1,2), Caesar (7,2,2) und Phaedrus (1,1,13)"
+    },
+    {
+      "lesson": "l9-wortfamilie-werte",
+      "material": "main",
+      "segment": 2,
+      "source": "alesia",
+      "citation": "Schlüsselstellen bei Nepos (Hannibal 1,2), Caesar (7,2,2) und Phaedrus (1,1,13)"
+    },
+    {
+      "lesson": "l9-wortfamilie-werte",
+      "material": "main",
+      "segment": 3,
+      "source": "phaedrus",
+      "citation": "Schlüsselstellen bei Nepos (Hannibal 1,2), Caesar (7,2,2) und Phaedrus (1,1,13)"
+    },
+    {
+      "lesson": "l9-historisches-praesens",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,3 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l9-historisches-praesens",
+      "material": "main",
+      "segment": 2,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,3 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l9-historisches-praesens",
+      "material": "related",
+      "segment": 1,
+      "source": "phaedrus",
+      "citation": "Phaedrus, Fabulae 1,1,13 · Vergleichsvers"
+    },
+    {
+      "lesson": "l9-oratio-obliqua",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,3 · Original (Auszug)"
+    },
+    {
+      "lesson": "l9-satzgefuege",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,3,1–2 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-satzgefuege",
+      "material": "main",
+      "segment": 2,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,3,1–2 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-satzgefuege",
+      "material": "related",
+      "segment": 1,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 2,4 · Vergleichsstelle"
+    },
+    {
+      "lesson": "l9-satzgefuege",
+      "material": "related",
+      "segment": 2,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 2,4 · Vergleichsstelle"
+    },
+    {
+      "lesson": "l9-lesestrategien",
+      "material": "main",
+      "segment": 1,
+      "source": "caesar",
+      "citation": "Caesar, De bello Gallico 1,7,1 · Original"
+    },
+    {
+      "lesson": "l9-quellenwerkstatt",
+      "material": "main",
+      "segment": 1,
+      "source": "nepos",
+      "citation": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l9-quellenwerkstatt",
+      "material": "main",
+      "segment": 2,
+      "source": "nepos-de",
+      "citation": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)"
+    }
+  ]
+}

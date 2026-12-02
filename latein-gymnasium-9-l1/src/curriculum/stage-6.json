@@ -1,0 +1,297 @@
+[
+  {
+    "id": "l9-lesestrategien",
+    "stage": "methode",
+    "title": "Vom Überfliegen zur Übersetzung",
+    "skill": "Kursorisch lesen, Satzkern erschließen und Übersetzungen prüfen",
+    "bindings": [
+      "L9-38",
+      "L9-39",
+      "L9-40",
+      "L9-41",
+      "L9-42",
+      "L9-44",
+      "L9-45",
+      "L9-46",
+      "L9-47"
+    ],
+    "paragraphs": [
+      "Beim kursorischen Lesen suchst du zunächst Namen, Orte und Signalwörter. In diesem Absatz ergeben Caesari, provinciam nostram und Genavam eine erste Orientierung. Danach hilft die Konstruktionsmethode: Markiere cum als Start der Nebensatzklammer, finde nuntiatum esset und ordne eos … conari der Nachricht zu.",
+      "Für die Endfassung hilft ein Wechsel der Strategie. Lies deinen Entwurf als deutschen Text, prüfe dann jede Handlung am lateinischen Original. Eine zweisprachige Ausgabe kannst du nutzen, um eine strittige Stelle zu vergleichen. Wenn zwei Fassungen beide stimmen, entscheide nach Zielgruppe, Wortwahl und Lesbarkeit."
+    ],
+    "material": "Caesari cum id nuntiatum esset, eos per provinciam nostram iter facere conari, maturat ab urbe proficisci et quam maximis potest itineribus in Galliam ulteriorem contendit et ad Genavam pervenit.",
+    "materialLabel": "Caesar, De bello Gallico 1,7,1 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Drei Durchgänge durch denselben Satz",
+      "caption": "Springe zwischen Orientierung, Analyse und Überarbeitung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Überfliegen",
+          "badge": "Orientierung",
+          "detail": "Bestimme Beteiligte, Ort und vorläufiges Thema.",
+          "latin": "Caesari · provinciam · Genavam"
+        },
+        {
+          "id": "part-2",
+          "label": "Konstruieren",
+          "badge": "Satzgrenzen",
+          "detail": "Bestimme die Abhängigkeiten, bevor du den ganzen Satz übersetzt.",
+          "latin": "cum … nuntiatum esset"
+        },
+        {
+          "id": "part-3",
+          "label": "Überarbeiten",
+          "badge": "Vergleich",
+          "detail": "Gleiche Inhalt und Wortwahl mit dem Original oder einer zweiten Fassung ab."
+        }
+      ]
+    },
+    "takeaway": "Beginne mit einer Lesefrage. Wähle danach die Methode, die das konkrete Problem löst.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was gehört zum kursorischen ersten Lesen?",
+      "answer": "Namen und zentrale Handlung erfassen",
+      "wrong": [
+        "jede Form vollständig bestimmen",
+        "die fertige Übersetzung vor dem Original übernehmen"
+      ],
+      "explanation": "Das erste Lesen bildet eine Hypothese, die später am Text geprüft wird.",
+      "hint": "Beim ersten Durchgang brauchst du eine Vermutung über Thema und Beteiligte. Detaillierte Formenprüfung kommt danach."
+    },
+    "practice": [
+      {
+        "prompt": "Welcher Name bezeichnet den Zielort? Gib die Grundform oder die Form im Text an.",
+        "answers": [
+          "Genava",
+          "Genavam",
+          "Genf"
+        ],
+        "feedback": "ad Genavam heißt „nach Genf“.",
+        "hint": "Suche den Ortsnamen nach ad am Satzende. Wohin eilt Caesar?"
+      },
+      {
+        "prompt": "Welches Wort eröffnet die abhängige Zeitangabe?",
+        "answers": [
+          "cum"
+        ],
+        "feedback": "cum steht hier bei nuntiatum esset.",
+        "hint": "Die Konstruktion beginnt zwischen Caesari und id. Gesucht ist das Signalwort für „als“."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die erste Strategie.",
+          "before": "Namen und Orte",
+          "after": "",
+          "options": [
+            "kursorisches Lesen",
+            "metrischer Vortrag",
+            "Rückübersetzung"
+          ],
+          "answer": "kursorisches Lesen",
+          "explanation": "Lies zuerst auf Thema und Beteiligte hin."
+        },
+        {
+          "label": "Prüfe eine syntaktische Frage.",
+          "before": "eos … conari",
+          "after": "",
+          "options": [
+            "AcI als Inhalt der Nachricht",
+            "neues Prädikat des Hauptsatzes",
+            "Wunsch des Erzählers"
+          ],
+          "answer": "AcI als Inhalt der Nachricht",
+          "explanation": "Der AcI füllt aus, was Caesar gemeldet wird."
+        },
+        {
+          "label": "Plane den letzten Schritt.",
+          "before": "Eigene Fassung steht",
+          "after": "",
+          "options": [
+            "mit Original und einer anderen Fassung vergleichen",
+            "Original weglegen",
+            "im Deutschen jedes Wort einzeln nachbilden"
+          ],
+          "answer": "mit Original und einer anderen Fassung vergleichen",
+          "explanation": "Auch ein guter Entwurf profitiert vom Abgleich."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Formuliere nach dem Überfliegen eine Inhaltsvermutung und prüfe sie an zwei lateinischen Wörtern. Übersetze dann den Abschnitt bis proficisci.",
+        "model": "Vermutung: Caesar erhält eine Nachricht und bricht auf. nuntiatum esset und proficisci zeigen Meldung und Aufbruch. „Als Caesar die Meldung erhielt, dass sie versuchten, durch unsere Provinz zu ziehen, beeilte er sich, Rom zu verlassen.“",
+        "criteria": [
+          "Vermutung und Textbelege vorhanden.",
+          "Inhalt des AcI erfasst.",
+          "Deutsche Satzgliederung sinnvoll."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche „Er zog in unsere Provinz“ und „Er erfuhr, dass sie durch unsere Provinz ziehen wollten“. Welche Fassung entspricht der gemeldeten Information? Überarbeite deinen Entwurf und begründe eine Veränderung.",
+        "model": "Die zweite Fassung ordnet die Reise mit eos … conari den gemeldeten Personen zu. „Versuchten durchzuziehen“ ist präziser als „ziehen wollten“, weil conari einen Versuch bezeichnet. Caesar ist Empfänger der Meldung.",
+        "criteria": [
+          "Akteure richtig getrennt.",
+          "Eigene Änderung mit lateinischem Beleg begründet.",
+          "Deutsche Satzfassung verständlich."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-quellenwerkstatt",
+    "stage": "methode",
+    "title": "Eine Quelle prüfen und präsentieren",
+    "skill": "Zweisprachige Texte, Bildquellen und Belege gezielt auswerten",
+    "bindings": [
+      "L9-12",
+      "L9-46",
+      "L9-49",
+      "L9-50",
+      "L9-51"
+    ],
+    "paragraphs": [
+      "Stelle vor der Recherche eine Frage, etwa: „Welche Seite Hannibals zeigen Nepos und Turner?“ Suche dann nach passenden Quellenarten. Ein lateinischer Originaltext liefert Formulierungen. Eine zweisprachige Ausgabe hilft, eine Übersetzung zu vergleichen. Der Museumsnachweis zeigt das Werk mit Titel, Urheber und Datierung. Die Quellen beantworten unterschiedliche Fragen.",
+      "Sichere deine Ergebnisse in einer Tabelle mit Quelle, Beleg und Deutung. Im Kurzvortrag genügt oft ein gut lesbares Bilddetail und ein passendes Textzitat. Nenne Autor, Werk, Stelle und bei einem Bild auch die Datierung. Prüfe, ob die Übersetzung deinen Beleg wirklich stützt. Eine Skizze, Pfeile oder drei Stichwörter können dein Ergebnis klarer machen."
+    ],
+    "material": "Hannibal, Hamilcaris filius, Carthaginiensis. […] quod nisi domi civium suorum invidia debilitatus esset, Romanos videtur superare potuisse. Sed multorum obtrectatio devicit unius virtutem.",
+    "materialLabel": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nepos",
+      "nepos-de",
+      "turner",
+      "turner-repro"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Von der Frage zur Mini-Präsentation",
+      "caption": "Wähle Frage, Quellenbeleg und Form der Präsentation.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Frage",
+          "badge": "Untersuchung",
+          "detail": "Was an Hannibal interessiert den Biografen und was den Maler?"
+        },
+        {
+          "id": "part-2",
+          "label": "Beleg",
+          "badge": "Quellenvergleich",
+          "detail": "Zeige eine Textstelle und ein konkretes Bilddetail getrennt mit ihren Fundstellen.",
+          "latin": "unius virtutem"
+        },
+        {
+          "id": "part-3",
+          "label": "Ergebnis",
+          "badge": "Darstellung",
+          "detail": "Trage die Unterschiede mit zwei Bild- oder Textspalten vor. Beende mit einer offenen Frage."
+        }
+      ]
+    },
+    "takeaway": "Ein tragfähiger Vergleich verbindet eine Frage, je einen prüfbaren Beleg und ein begründetes Urteil.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Notiz taugt als überprüfbarer Beleg?",
+      "answer": "Nepos, Hannibal 1,2: unius virtutem",
+      "wrong": [
+        "Hannibal war bestimmt der beste Feldherr.",
+        "Das stand irgendwo im Internet."
+      ],
+      "explanation": "Die Notiz enthält Urheber, Werk, genaue Stelle und Wortlaut.",
+      "hint": "Suche eine Notiz, in der du Autor, Werk, genaue Stelle und Wortlaut überprüfen kannst."
+    },
+    "practice": [
+      {
+        "prompt": "Wie heißt eine Ausgabe mit lateinischem Text neben einer Übersetzung? Nenne ein Adjektiv.",
+        "answers": [
+          "zweisprachig",
+          "bilingual",
+          "zweisprachige"
+        ],
+        "feedback": "Eine zweisprachige Ausgabe ermöglicht den direkten Vergleich.",
+        "hint": "Das Adjektiv benennt, dass Original und Übertragung in zwei Sprachen nebeneinanderstehen."
+      },
+      {
+        "prompt": "Nenne den Maler des verlinkten Alpenbilds mit Nachnamen.",
+        "answers": [
+          "Turner"
+        ],
+        "feedback": "Die Tate führt Joseph Mallord William Turner als Urheber.",
+        "hint": "Lies die Bildunterschrift im Material. Gesucht ist nur der Nachname."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle den Quellentyp.",
+          "before": "unius virtutem",
+          "after": "",
+          "options": [
+            "antiker lateinischer Text",
+            "modernes Gemälde",
+            "englische Gedichtbearbeitung"
+          ],
+          "answer": "antiker lateinischer Text",
+          "explanation": "Die Formulierung stammt von Nepos."
+        },
+        {
+          "label": "Prüfe den Museumsnachweis.",
+          "before": "Turners Alpenbild bei der Tate",
+          "after": "",
+          "options": [
+            "Urheber, Titel und Datierung",
+            "wörtliche Rede Hannibals",
+            "Karte seiner genauen Alpenroute"
+          ],
+          "answer": "Urheber, Titel und Datierung",
+          "explanation": "Der Nachweis beschreibt das Werk."
+        },
+        {
+          "label": "Sichere eine Deutung.",
+          "before": "Belegspalte und Deutungsspalte",
+          "after": "",
+          "options": [
+            "sichtbare Trennung von Fundstelle und Urteil",
+            "ein Titel ohne Quellenbezug",
+            "alle Notizen nur als Werturteil"
+          ],
+          "answer": "sichtbare Trennung von Fundstelle und Urteil",
+          "explanation": "So bleibt die Deutung überprüfbar."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Vergleiche das Gemälde mit dem Nepos-Text. Notiere zu beiden Quelle, Beleg und Deutung. Prüfe deine Übersetzung von virtutem an der zweisprachigen Ausgabe.",
+        "model": "Nepos, Hannibal 1,2 | unius virtutem, „Tüchtigkeit eines Einzelnen“ | der Biograf bewertet Hannibals Leistung. Turner, Alpenbild, 1812 | dunkle Wolke über kleinem Heer | die Natur gefährdet das Unternehmen.",
+        "criteria": [
+          "Zwei geeignete Quellen mit Fundstellen.",
+          "Eine überprüfbare Beobachtung pro Quelle.",
+          "Deutungen passen zu den Belegen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plane eine einminütige Kurzpräsentation mit einer Textstelle und einem Bilddetail. Nenne eine weitere Möglichkeit, eine offene Frage zu prüfen, etwa eine zweisprachige Bibliotheksausgabe.",
+        "model": "Frage: Warum wirkt Hannibal in beiden Quellen verschieden? Links Nepos mit dem Gegensatz multorum und unius, rechts Turners Darstellung des Sturms. Abschluss: Nepos erklärt Scheitern durch menschliche Gegnerschaft, Turner akzentuiert Naturgewalt. Meine Übersetzung von obtrectatio prüfe ich in einer zweiten Ausgabe. Die Biografie kann außerdem zeigen, wie Nepos an anderer Stelle Naturgefahren beschreibt.",
+        "criteria": [
+          "Form und Reihenfolge sind für das Publikum nachvollziehbar.",
+          "Text- und Bildbelege sind konkreten Aussagen zugeordnet.",
+          "Weiterer Rechercheweg prüft eine echte offene Frage."
+        ]
+      }
+    },
+    "art": "turner-hannibal"
+  }
+]

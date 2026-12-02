@@ -1,0 +1,871 @@
+[
+  {
+    "id": "l9-nepos-portraet",
+    "stage": "macht",
+    "title": "Wie Nepos Hannibal vorstellt",
+    "skill": "Biografische Wertung und römische Sicht am Text belegen",
+    "bindings": [
+      "L9-06",
+      "L9-07",
+      "L9-08",
+      "L9-09",
+      "L9-10",
+      "L9-13",
+      "L9-14",
+      "L9-15"
+    ],
+    "paragraphs": [
+      "Cornelius Nepos schreibt in der späten Republik über berühmte Männer. Im Hannibal beginnt er mit Herkunft und Vater. Danach lenkt er die Biografie auf eine Frage: Warum verlor ein so fähiger Gegner Roms? Im ausgelassenen Mittelteil hebt er Hannibals prudentia, seine Umsicht als Feldherr, hervor.",
+      "Der Schlusssatz stellt multorum und unius gegenüber. Nepos erklärt den ausbleibenden Sieg mit dem Neid der eigenen Bürger (invidia) und deutet Hannibals Leistung mit dem römischen Wertbegriff virtus. Hier passt „Tüchtigkeit“ oder „Tapferkeit“. In der ersten Hälfte von Satz 2 steht ein Irrealis der Vergangenheit."
+    ],
+    "material": "Hannibal, Hamilcaris filius, Carthaginiensis. […] quod nisi domi civium suorum invidia debilitatus esset, Romanos videtur superare potuisse. Sed multorum obtrectatio devicit unius virtutem.",
+    "materialLabel": "Nepos, Hannibal 1,1 und 1,2 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nepos",
+      "nepos-de"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Vom Namen zum Charakterurteil",
+      "caption": "Unterscheide Identität, Deutung und Wertung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Herkunft",
+          "badge": "Einleitung",
+          "detail": "Nepos nennt Name, Vater und Herkunft.",
+          "latin": "Hamilcaris filius"
+        },
+        {
+          "id": "part-2",
+          "label": "Möglicher Sieg",
+          "badge": "Rückblick",
+          "detail": "Hannibal hätte nach Ansicht des Erzählers die Römer besiegen können.",
+          "latin": "Romanos … superare potuisse"
+        },
+        {
+          "id": "part-3",
+          "label": "Gegensatz",
+          "badge": "Urteil",
+          "detail": "Die Missgunst vieler steht gegen die Leistung des Einzelnen.",
+          "latin": "multorum … unius"
+        }
+      ]
+    },
+    "takeaway": "Eine Biografie wählt Ereignisse aus und macht aus ihnen ein Bild der Person.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Erklärung gibt Nepos für Hannibals ausbleibenden Sieg?",
+      "answer": "Missgunst im eigenen Lager schwächte ihn.",
+      "wrong": [
+        "Ihm fehlte von Anfang an militärische Umsicht.",
+        "Es gab keine Kämpfe gegen Rom."
+      ],
+      "explanation": "invidia civium suorum weist auf die eigenen Mitbürger.",
+      "hint": "Suche im Satz mit quod nisi das Wort, das den Grund für die Schwächung Hannibals nennt."
+    },
+    "practice": [
+      {
+        "prompt": "Was bedeutet unius hier? Gib die deutsche Wortgruppe an.",
+        "answers": [
+          "eines einzigen",
+          "eines einzelnen",
+          "eines"
+        ],
+        "feedback": "Der Genitiv von unus bezieht sich auf Hannibal.",
+        "hint": "Stelle unius und multorum nebeneinander. Welcher Genitiv bezeichnet eine einzelne Person?"
+      },
+      {
+        "prompt": "Welcher lateinische Wertbegriff steht am Ende? Schreib die Grundform.",
+        "answers": [
+          "virtus"
+        ],
+        "feedback": "virtutem ist der Akkusativ von virtus.",
+        "hint": "Suche den letzten Akkusativ des Abschnitts und gib den Nominativ an."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Person ein.",
+          "before": "Carthaginiensis",
+          "after": "",
+          "options": [
+            "Karthager",
+            "Römer",
+            "Gallier"
+          ],
+          "answer": "Karthager",
+          "explanation": "Die Herkunft eröffnet das Porträt."
+        },
+        {
+          "label": "Bestimme die Textperspektive.",
+          "before": "invidia debilitatus",
+          "after": "",
+          "options": [
+            "Erklärungsversuch des Biografen",
+            "gesichertes wörtliches Zitat Hannibals",
+            "Beschreibung einer Gebirgsroute"
+          ],
+          "answer": "Erklärungsversuch des Biografen",
+          "explanation": "Nepos bietet eine Deutung dafür an, warum Hannibal scheiterte."
+        },
+        {
+          "label": "Finde das Stilmittel.",
+          "before": "multorum ↔ unius",
+          "after": "",
+          "options": [
+            "Antithese",
+            "Anapher",
+            "Lautmalerei"
+          ],
+          "answer": "Antithese",
+          "explanation": "Die Gegensätze verschärfen das Urteil."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sed multorum … virtutem. Begründe deine Wortwahl für virtus.",
+        "model": "Aber die Verleumdung vieler besiegte die Tüchtigkeit eines einzigen. Tüchtigkeit passt, weil Nepos die militärische Leistung Hannibals insgesamt bewertet.",
+        "criteria": [
+          "Genitive vieler und eines Einzelnen zugeordnet.",
+          "devicit als Sieg über etwas verstanden.",
+          "Übersetzung von virtus am Kontext begründet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Nepos mit dieser modernen Kurzbiografie: „Hannibal gewann 216 v. Chr. bei Cannae. 202 v. Chr. unterlag er bei Zama.“ Welche Fragen beantwortet jede Version? Formuliere eine offene Frage.",
+        "model": "Die Kurzbiografie datiert einen Sieg und eine Niederlage. Nepos fragt nach persönlicher Leistung und nach Verantwortung für den Misserfolg. Offen bleibt, welche Belege die Diagnose der Missgunst stützen.",
+        "criteria": [
+          "Unterschied zwischen Datum und Deutung.",
+          "Nepos mit lateinischem Beleg erklärt.",
+          "Offene Frage zur Überprüfbarkeit."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-hannibal-schwur",
+    "stage": "macht",
+    "title": "Hannibals Eid und sein Weg ins Exil",
+    "skill": "Fides, Machterwerb und Machtverlust aus verschiedenen Perspektiven lesen",
+    "bindings": [
+      "L9-06",
+      "L9-09",
+      "L9-10",
+      "L9-11",
+      "L9-12",
+      "L9-13",
+      "L9-14"
+    ],
+    "paragraphs": [
+      "Hannibal erzählt den Eid beim Seleukidenkönig Antiochos. Römische Gesandte haben Misstrauen gegen ihn geweckt. Der Eid soll seine fides, also hier seine Verlässlichkeit gegenüber einem Gegner Roms, beweisen. Derselbe Eid legt ihn auf Feindschaft gegen Rom fest. Frage bei fides stets, wem die Treue gilt.",
+      "Hannibal übernimmt 221 v. Chr. das Heer in Spanien und zieht 218 v. Chr. im Zweiten Punischen Krieg über die Alpen. Der Niederlage bei Zama 202 v. Chr. folgen politische Tätigkeit in Karthago und später Flucht. Gegenüber Antiochos spricht Hannibal als Exilierter auf der Suche nach Einfluss. Turners Gemälde von 1812 setzt dem antiken Wortporträt eine vom Sturm beherrschte Landschaft gegenüber."
+    ],
+    "material": "Simul me ad aram adduxit […] eamque ceteris remotis tenentem iurare iussit numquam me in amicitia cum Romanis fore.",
+    "materialLabel": "Nepos, Hannibal 2,4 · Original (gekürzt)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "nepos",
+      "turner",
+      "turner-repro"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Hannibals Weg zur Macht und ins Exil",
+      "caption": "Öffne Stationen von der Herkunft bis zur Rede bei Antiochos.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Kindheit",
+          "badge": "Eid",
+          "detail": "Der Vater lässt den Jungen am Altar schwören.",
+          "latin": "iurare iussit"
+        },
+        {
+          "id": "part-2",
+          "label": "218 v. Chr.",
+          "badge": "Alpenzug",
+          "detail": "Hannibal zieht als karthagischer Feldherr nach Italien. Turner macht 1812 den Sturm zum Blickfang."
+        },
+        {
+          "id": "part-3",
+          "label": "Nach 202 v. Chr.",
+          "badge": "Niederlage und Exil",
+          "detail": "Nach Zama und seiner späteren Flucht versucht Hannibal bei Antiochos Vertrauen zurückzugewinnen."
+        }
+      ]
+    },
+    "takeaway": "Lies direkte Rede innerhalb einer Biografie als Handlung in einer konkreten Situation.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was will Hannibal mit der Geschichte des Eides bei Antiochos erreichen?",
+      "answer": "Seine Verlässlichkeit als Gegner Roms betonen",
+      "wrong": [
+        "Sich als römischen Gesandten ausgeben",
+        "Seine Niederlage bei Zama datieren"
+      ],
+      "explanation": "Die Episode antwortet auf Zweifel an seiner fides.",
+      "hint": "Erinnere dich an die Zweifel des Königs. Was soll der Eid über Hannibals Haltung zu Rom zeigen?"
+    },
+    "practice": [
+      {
+        "prompt": "Was heißt fore hier? Nenne die gleichwertige Form zum maskulinen Singular me.",
+        "answers": [
+          "futurum esse"
+        ],
+        "feedback": "fore ist ein alternativer Infinitiv Futur von esse.",
+        "hint": "Schreibe den Infinitiv Futur von esse als Partizip Futur im Akkusativ Singular mit esse."
+      },
+      {
+        "prompt": "Welches Wort bedeutet „niemals“?",
+        "answers": [
+          "numquam"
+        ],
+        "feedback": "numquam bestimmt den Inhalt des Eides.",
+        "hint": "Suche das Adverb direkt nach iussit. Es verneint die Freundschaft für alle Zeit."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne den Befehl.",
+          "before": "iurare iussit",
+          "after": "",
+          "options": [
+            "er befahl zu schwören",
+            "er weigerte sich zu schwören",
+            "er fragte nach dem Eid"
+          ],
+          "answer": "er befahl zu schwören",
+          "explanation": "Der Vater befiehlt dem Sohn den Eid."
+        },
+        {
+          "label": "Worauf verweist eam?",
+          "before": "eam tenentem",
+          "after": "",
+          "options": [
+            "aram",
+            "amicitiam",
+            "Romanis"
+          ],
+          "answer": "aram",
+          "explanation": "eam verweist auf aram. tenentem bezieht sich auf den Jungen, der den Altar umfasst."
+        },
+        {
+          "label": "Prüfe, was die Kunst in den Mittelpunkt stellt.",
+          "before": "Turner, Alpenbild",
+          "after": "",
+          "options": [
+            "Sturm und Gefährdung",
+            "das Gespräch am Altar",
+            "die Gesetzgebung in Karthago"
+          ],
+          "answer": "Sturm und Gefährdung",
+          "explanation": "Das Gemälde inszeniert die Naturgewalt, während die Eidszene charakterisiert."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze ab „iurare iussit“. Erkläre das Zeitverhältnis von fore und nenne den Adressaten der Erzählsituation.",
+        "model": "Er befahl mir zu schwören, ich würde niemals mit den Römern befreundet sein. Die Freundschaft wäre aus Sicht des Eids zukünftig. Hannibal erzählt die Geschichte Antiochos.",
+        "criteria": [
+          "Befehl und Schwur sind unterschieden.",
+          "fore ist als nachzeitig gedeutet.",
+          "Antiochos ist als Adressat genannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Nepos' Eidszene und Turners Gemälde im Material. Beschreibe je ein konkretes Gestaltungsmittel und welche Seite Hannibals es erkennbar macht.",
+        "model": "Nepos setzt den lebenslangen Eid in direkte Rede, sodass Hannibal seine Standhaftigkeit selbst behauptet. Turner lässt das Heer unter einer riesigen dunklen Wolke klein wirken. Das macht die Unternehmung gefährdet und zeigt die Grenzen militärischer Macht.",
+        "criteria": [
+          "Textbeleg aus der Eidszene.",
+          "Bilddetail am Werk überprüfbar.",
+          "Unterschied der Wirkungen erklärt."
+        ]
+      }
+    },
+    "art": "turner-hannibal"
+  },
+  {
+    "id": "l9-caesar-gallien",
+    "stage": "macht",
+    "title": "Gallien durch Caesars Augen",
+    "skill": "Eine antike Raumordnung und ihre sprachliche Perspektive erschließen",
+    "bindings": [
+      "L9-06",
+      "L9-07",
+      "L9-08",
+      "L9-16"
+    ],
+    "paragraphs": [
+      "Caesar eröffnet seinen Commentarius über den Gallischen Krieg mit einer Dreiteilung. Er ordnet Leserinnen und Lesern einen fremden Raum. quarum bezieht sich auf partes, zu aliam und tertiam ergänzt du jeweils partem. Das römische Gallienbild lässt sich als Schema lesen.",
+      "ipsorum lingua und nostra setzen einheimische und römische Benennungen gegeneinander. Ergänze bei nostra gedanklich lingua: „in unserer Sprache“. Die einfache Gliederung ist eine Darstellung Caesars. Der römische Provinzraum im Süden ist vom hier dreigeteilten Raum zu unterscheiden."
+    ],
+    "material": "Gallia est omnis divisa in partes tres, quarum unam incolunt Belgae, aliam Aquitani, tertiam qui ipsorum lingua Celtae, nostra Galli appellantur. Hi omnes lingua, institutis, legibus inter se differunt. Gallos ab Aquitanis Garumna flumen, a Belgis Matrona et Sequana dividit.",
+    "materialLabel": "Caesar, De bello Gallico 1,1,1–2 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Caesars Dreiteilung Galliens",
+      "caption": "Das Schema zeigt ungefähre Lagebeziehungen. Antike Räume haben hier keine modernen Staatsgrenzen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Nordosten",
+          "badge": "Belgae",
+          "detail": "Caesar nennt Marne (Matrona) und Seine (Sequana) als Grenze zu den Galli.",
+          "latin": "unam incolunt Belgae"
+        },
+        {
+          "id": "part-2",
+          "label": "Mitte",
+          "badge": "Celtae / Galli",
+          "detail": "Caesar unterscheidet Eigenbezeichnung und römische Benennung.",
+          "latin": "ipsorum lingua Celtae"
+        },
+        {
+          "id": "part-3",
+          "label": "Südwesten",
+          "badge": "Aquitani",
+          "detail": "Caesar nennt die Garonne (Garumna) als Grenze zu den Galli. Die römische Provinz liegt weiter im Südosten.",
+          "latin": "aliam Aquitani"
+        }
+      ]
+    },
+    "takeaway": "Übersetze die Gliederung und beachte, von wem die Namen und Grenzen stammen.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worauf verweist nostra?",
+      "answer": "auf die Sprache des römischen Erzählers und seiner Bezugsgruppe",
+      "wrong": [
+        "auf die Sprache der Aquitani",
+        "auf die Sprache aller drei Gruppen"
+      ],
+      "explanation": "nostra ergänzt lingua und bildet den Gegensatz zu ipsorum.",
+      "hint": "Vergleiche ipsorum lingua mit dem ausgelassenen lingua bei nostra. Wessen Stimme hörst du bei „unser“?"
+    },
+    "practice": [
+      {
+        "prompt": "Was ist das Bezugswort von quarum?",
+        "answers": [
+          "partes"
+        ],
+        "feedback": "quarum ist Genitiv Plural feminin.",
+        "hint": "Vergleiche Genus und Numerus von quarum mit den Nomina vor dem Relativsatz."
+      },
+      {
+        "prompt": "Wie nennt die dritte Gruppe sich in ihrer eigenen Sprache?",
+        "answers": [
+          "Celtae",
+          "Kelten",
+          "die Kelten"
+        ],
+        "feedback": "Der Text setzt Celtae und Galli in Beziehung.",
+        "hint": "Suche den Namen nach ipsorum lingua. Der zweite Name steht bei nostra."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Relativanschluss zu.",
+          "before": "quarum unam",
+          "after": "",
+          "options": [
+            "von denen einen Teil",
+            "von denen ein Volk",
+            "deren eine Sprache"
+          ],
+          "answer": "von denen einen Teil",
+          "explanation": "Das Bezugswort ist partes."
+        },
+        {
+          "label": "Ergänze das ausgelassene Nomen.",
+          "before": "aliam",
+          "after": "",
+          "options": [
+            "partem",
+            "linguam",
+            "provinciam"
+          ],
+          "answer": "partem",
+          "explanation": "Die Aufzählung setzt die drei Teile fort."
+        },
+        {
+          "label": "Bestimme, wer so benennt.",
+          "before": "nostra Galli",
+          "after": "",
+          "options": [
+            "Römer: Galli",
+            "Kelten: Aquitani",
+            "Belgae: Celtae"
+          ],
+          "answer": "Römer: Galli",
+          "explanation": "nostra bedeutet hier „in unserer, der römischen Sprache“."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den ersten Satz bis appellantur. Verwende für unam, aliam und tertiam möglichst klare deutsche Satzanschlüsse.",
+        "model": "Gallien als Ganzes ist in drei Teile geteilt. Einen davon bewohnen die Belgier, einen anderen die Aquitaner und den dritten die Menschen, die in ihrer Sprache Kelten, in unserer Gallier heißen.",
+        "criteria": [
+          "Dreiergliederung vollständig.",
+          "Beide Namen korrekt zugeordnet.",
+          "quarum syntaktisch verarbeitet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche deine deutsche Fassung mit Caesars Aufbau. Ordne im Schaubild mithilfe von „Gallos ab Aquitanis …“ die drei Flüsse den beiden Grenzen zu. Erkläre, was die Dreiteilung verständlich macht und was sie über die Menschen offenlässt.",
+        "model": "Die Reihe unam – aliam – tertiam gliedert den Raum. Die Garonne trennt Galli und Aquitani, Marne und Seine trennen Galli und Belgae. Hi omnes nennt Sprache, Einrichtungen und Gesetze als Unterschiede. Die Vielfalt innerhalb der Gruppen bleibt offen.",
+        "criteria": [
+          "Lateinische Gliederung zitiert.",
+          "Eine Stärke und eine Grenze des Schemas.",
+          "Die Flüsse sind am lateinischen Text den beiden Grenzen zugeordnet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-caesar-perspektive",
+    "stage": "macht",
+    "title": "Caesar erzählt in der Er-Form",
+    "skill": "Erzählerrolle, Tempo und eine Rechtfertigung erkennen",
+    "bindings": [
+      "L9-06",
+      "L9-07",
+      "L9-08",
+      "L9-11",
+      "L9-16",
+      "L9-17"
+    ],
+    "paragraphs": [
+      "Im Jahr 58 v. Chr. erfahren die Römer vom geplanten Zug der Helvetier. In Caesars Text erscheint Caesar als handelnde Figur in der dritten Person. Der Autor ist selbst Beteiligter. Die Er-Form lässt den Commentarius wie einen nüchternen Bericht klingen und kann die Auswahl und Rechtfertigung seines Handelns verdecken.",
+      "Caesari ist Dativ zu nuntiatum esset. eos … conari präzisiert die Nachricht. Die Folge maturat, contendit, pervenit erzählt im Präsens, obwohl der Krieg zurückliegt. quam maximis … itineribus zeigt höchstmögliches Tempo. nostram lässt erkennen, von welcher Seite aus erzählt wird."
+    ],
+    "material": "Caesari cum id nuntiatum esset, eos per provinciam nostram iter facere conari, maturat ab urbe proficisci et quam maximis potest itineribus in Galliam ulteriorem contendit et ad Genavam pervenit.",
+    "materialLabel": "Caesar, De bello Gallico 1,7,1 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Anlass zum entschlossenen Auftritt",
+      "caption": "Öffne Nachricht, Reaktion und Erzählerperspektive.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Nachricht",
+          "badge": "Anlass",
+          "detail": "Caesar erhält die Nachricht vom geplanten Durchzug.",
+          "latin": "Caesari … nuntiatum esset"
+        },
+        {
+          "id": "part-2",
+          "label": "Reaktion",
+          "badge": "Tempo",
+          "detail": "Drei Präsensformen beschleunigen den Bericht über die Reaktion.",
+          "latin": "maturat … contendit … pervenit"
+        },
+        {
+          "id": "part-3",
+          "label": "Perspektive",
+          "badge": "Wertung",
+          "detail": "nostram bindet die Darstellung an die römische Seite.",
+          "latin": "provinciam nostram"
+        }
+      ]
+    },
+    "takeaway": "Unterscheide den Eindruck eines Berichts von der Perspektive des beteiligten Autors.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "In welcher Person erzählt Caesar typischerweise von seinem eigenen Handeln?",
+      "answer": "in der dritten Person",
+      "wrong": [
+        "in der ersten Person Singular",
+        "in der zweiten Person Plural"
+      ],
+      "explanation": "Er tritt als Figur namens Caesar auf. Das kann wie ein Bericht eines Außenstehenden wirken.",
+      "hint": "Frage dich, wie der Erzähler über Caesar spricht: mit „ich“, als Anrede oder mit seinem Namen."
+    },
+    "practice": [
+      {
+        "prompt": "Nenne die erste finite Präsensform der Reaktion.",
+        "answers": [
+          "maturat"
+        ],
+        "feedback": "maturat heißt „er beeilt sich“.",
+        "hint": "Überspringe die Infinitive und den Nebensatz. Gesucht ist das erste finite Verb in der Handlungskette."
+      },
+      {
+        "prompt": "Welches Wort nennt die Provinz aus römischer Sicht „unsere“?",
+        "answers": [
+          "nostram"
+        ],
+        "feedback": "nostram ist ein Signal für die Zugehörigkeit des Erzählers.",
+        "hint": "Suche das Possessivwort direkt bei provinciam."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne den Empfänger zu.",
+          "before": "Caesari",
+          "after": "",
+          "options": [
+            "Caesar erhält die Nachricht",
+            "Caesar überbringt die Nachricht",
+            "Caesar gibt den Durchzug frei"
+          ],
+          "answer": "Caesar erhält die Nachricht",
+          "explanation": "Der Dativ nennt die Person, der etwas gemeldet wird."
+        },
+        {
+          "label": "Nenne die erzählte Bewegung.",
+          "before": "ad Genavam",
+          "after": "",
+          "options": [
+            "nach Genf",
+            "von Genf weg",
+            "durch ganz Italien"
+          ],
+          "answer": "nach Genf",
+          "explanation": "ad bezeichnet hier die Richtung."
+        },
+        {
+          "label": "Beurteile die Erzählwirkung.",
+          "before": "Caesar als Figur in der Er-Form",
+          "after": "",
+          "options": [
+            "berichtshafte Distanz",
+            "Wechsel zur Leseranrede",
+            "Beweis der Unparteilichkeit"
+          ],
+          "answer": "berichtshafte Distanz",
+          "explanation": "Die Er-Form kann Distanz erzeugen, obwohl Autor und Handelnder dieselbe Person sind."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze ab maturat und unterstreiche in deinem Entwurf drei Wörter, die das Tempo der Reaktion zeigen. Setze sie bei Bedarf in Anführungszeichen.",
+        "model": "Er beeilte sich, Rom zu verlassen, eilte in den längstmöglichen Tagesmärschen in das jenseitige Gallien und erreichte Genf. Das Tempo zeigen „beeilte“, „eilte“ und „längstmöglichen“.",
+        "criteria": [
+          "Sinn von ab urbe und ad Genavam erfasst.",
+          "Drei Markierungen hängen nachvollziehbar mit dem lateinischen Text zusammen.",
+          "Historisches Präsens sinnvoll wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Schreibe einen Zweizeiler zur selben Nachricht aus helvetischer Sicht. Vergleiche die Wortwahl mit nostram und begründe, welche Information für ein Urteil über die römische Reaktion fehlt.",
+        "model": "„Unsere Gesandten wollten eine Passage aushandeln. Der römische Feldherr zog rasch nach Genf.“ Caesars nostram macht die Provinz zur römischen Sache. Für ein Urteil wäre wichtig, ob es Belege für eine geplante Gewalttat gab. Die Passage allein zeigt nur die Darstellung einer Seite.",
+        "criteria": [
+          "Zwei Perspektiven klar bezeichnet.",
+          "Deutung mit nostram belegt.",
+          "Fehlende Information für das Urteil konkret benannt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-caesar-recht",
+    "stage": "macht",
+    "title": "Durchzugsrecht und Eroberung",
+    "skill": "Antike Rechtfertigung, heutige Fragen und Folgen der Expansion unterscheiden",
+    "bindings": [
+      "L9-06",
+      "L9-09",
+      "L9-11",
+      "L9-16",
+      "L9-17",
+      "L9-19"
+    ],
+    "paragraphs": [
+      "Die Helvetier lassen erklären, sie wollten ohne Schaden durch die römische Provinz ziehen. Caesar weist die Bitte mit more et exemplo populi Romani zurück: nach Sitte und Vorbild des römischen Volkes. In beiden Textstellen entscheidet die Wiedergabe durch Caesar, welche Argumente wir hören.",
+      "Der Krieg von 58 bis 50 v. Chr. weitete die römische Herrschaft in Gallien aus. 52 v. Chr. endet die Belagerung von Alesia mit Vercingetorix' Kapitulation. In den folgenden Jahrhunderten förderten Verwaltung, Städte und Verkehrswege die Ausbreitung des Lateinischen, aus dem sich in Teilen Europas romanische Sprachen entwickelten. Diese Folgen machen Verlust von Freiheit, Tote und Versklavung nicht ungeschehen."
+    ],
+    "material": "qui dicerent sibi esse in animo sine ullo maleficio iter per provinciam facere, propterea quod aliud iter haberent nullum: rogare ut eius voluntate id sibi facere liceat.\n\n[…] negat se more et exemplo populi Romani posse iter ulli per provinciam dare.",
+    "materialLabel": "Caesar, De bello Gallico 1,7,3 und 1,8,3 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "caesar",
+      "alesia"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Vom Durchzugsstreit zur Herrschaft",
+      "caption": "Vergleiche die Begründungen und springe zu einer späteren Folge.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Helvetier",
+          "badge": "Bitte",
+          "detail": "Sie betonen den beabsichtigten gewaltfreien Durchzug und erklären, keine andere Route zu haben.",
+          "latin": "sine ullo maleficio"
+        },
+        {
+          "id": "part-2",
+          "label": "Caesar",
+          "badge": "Absage",
+          "detail": "Caesar beruft sich auf römische Gewohnheit und Präzedenz.",
+          "latin": "more et exemplo populi Romani"
+        },
+        {
+          "id": "part-3",
+          "label": "Gallien",
+          "badge": "Expansion",
+          "detail": "Auf militärische Eroberung folgen längerfristige Veränderungen von Verwaltung, Verkehr und Sprache."
+        }
+      ]
+    },
+    "takeaway": "Trenne das Argument der Akteure, die militärischen Folgen und dein heutiges Urteil.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was lässt sich aus dem Wortlaut über die Erlaubnis schließen?",
+      "answer": "Caesar rechtfertigt seine Absage mit römischer Praxis.",
+      "wrong": [
+        "Caesar beruft sich auf ein von beiden Seiten vereinbartes Gesetz.",
+        "Die Helvetier lehnen jede Absprache ab."
+      ],
+      "explanation": "more et exemplo populi Romani nennt die römische, nicht eine gemeinsame Grundlage.",
+      "hint": "Vergleiche Caesars Absage mit der Bitte der Helvetier. Wessen Praxis wird als Begründung genannt?"
+    },
+    "practice": [
+      {
+        "prompt": "Welches Adjektiv in sine ullo maleficio bedeutet „irgendeinem“?",
+        "answers": [
+          "ullo"
+        ],
+        "feedback": "In der Verneinung mit sine passt „ohne irgendeinen Schaden“.",
+        "hint": "Suche das Adjektiv zwischen der Präposition und dem Nomen für den Schaden."
+      },
+      {
+        "prompt": "Wie lautet der lateinische Infinitiv zu „geben“ im zweiten Ausschnitt?",
+        "answers": [
+          "dare"
+        ],
+        "feedback": "iter dare = den Durchzug gewähren.",
+        "hint": "Suche die Form nach iter ulli per provinciam und gib sie als Infinitiv an."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Finde eine Zusicherung.",
+          "before": "sine ullo maleficio",
+          "after": "",
+          "options": [
+            "ohne Schaden vorüberziehen",
+            "mit Truppen die Provinz erobern",
+            "nur im Winter verhandeln"
+          ],
+          "answer": "ohne Schaden vorüberziehen",
+          "explanation": "Die Gesandten betonen ihre Absicht."
+        },
+        {
+          "label": "Bestimme Caesars Argumenttyp.",
+          "before": "more et exemplo",
+          "after": "",
+          "options": [
+            "Berufung auf Tradition",
+            "Berufung auf das Wetter",
+            "Verweis auf einen Sprachunterschied"
+          ],
+          "answer": "Berufung auf Tradition",
+          "explanation": "mos und exemplum begründen Caesars behauptete Entscheidung."
+        },
+        {
+          "label": "Ordne eine langfristige Wirkung zu.",
+          "before": "Römische Herrschaft in Gallien",
+          "after": "",
+          "options": [
+            "Verbreitung des Lateinischen",
+            "sofortige Entstehung des modernen Französisch",
+            "Erlöschen aller lokalen Sprachen im Jahr 52 v. Chr."
+          ],
+          "answer": "Verbreitung des Lateinischen",
+          "explanation": "Sprachwandel und Verbreitung dauern viele Generationen."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Ausschnitt ab negat. Nenne in einem eigenen Satz, wem er nach seiner Aussage den Durchzug verweigern muss.",
+        "model": "Er erklärte, nach Sitte und Vorbild des römischen Volkes könne er niemandem den Durchzug durch die Provinz erlauben. ulli weitet die Ablehnung auf jede Person aus.",
+        "criteria": [
+          "negat se posse als verneinte Möglichkeit erfasst.",
+          "more et exemplo richtig verstanden.",
+          "ulli sinngemäß wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Inwiefern kann eine militärische Schutzbegründung auch eine Eroberung vorbereiten? Beurteile den Text mit einem Beleg, einer Frage aus heutiger Sicht und einer langfristigen Folge.",
+        "model": "Caesar beruft sich mit more et exemplo auf römische Praxis und grenzt so den Durchzug ab. Aus heutiger Sicht frage ich, ob Alternativen geprüft und beide Seiten gehört wurden. Die folgende Eroberung änderte langfristig die Verwaltung und Sprachlandschaft. Der spätere Wandel rechtfertigt die Gewalt nicht.",
+        "criteria": [
+          "Ein Beleg und eine benannte Perspektive.",
+          "Ein handlungsbezogenes Urteil oder eine Frage zu Recht und Macht.",
+          "Eine langfristige Folge zeitlich eingeordnet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "l9-sueton-rubikon",
+    "stage": "macht",
+    "title": "Caesar und der Würfel",
+    "skill": "Caesars Selbstdarstellung mit einer antiken Biografie vergleichen",
+    "bindings": [
+      "L9-06",
+      "L9-09",
+      "L9-12",
+      "L9-18"
+    ],
+    "paragraphs": [
+      "49 v. Chr. überschreitet Caesar mit Soldaten den Rubikon und beginnt den offenen Konflikt mit seinen Gegnern in Rom. Sueton schreibt in der Kaiserzeit, deutlich später. Er stellt die Entscheidung als dramatische Szene dar. Die direkte Rede über ein göttliches Zeichen und Gegnerunrecht gehört zu Suetons Darstellung.",
+      "eatur ist unpersönlicher Konjunktiv Präsens Passiv: „Lasst uns gehen“ oder „Man gehe“. iacta … est ist Perfekt Passiv. Sueton inszeniert einen Ausspruch und eine Entscheidung. Caesars Gallienbericht setzt im besprochenen Beispiel auf Handlungen in der dritten Person, um Entschlusskraft sichtbar zu machen."
+    ],
+    "material": "Tunc Caesar: «Eatur», inquit, «quo deorum ostenta et inimicorum iniquitas vocat. Iacta alea est», inquit.",
+    "materialLabel": "Sueton, Divus Iulius 32 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "sueton",
+      "caesar"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Darstellungen Caesars",
+      "caption": "Vergleiche Wortwahl, Erzählform und mögliche Wirkung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Caesar",
+          "badge": "Commentarius",
+          "detail": "Caesar beschreibt eigene Handlungen während des Gallischen Krieges mit Tempo.",
+          "latin": "maturat … contendit"
+        },
+        {
+          "id": "part-2",
+          "label": "Sueton",
+          "badge": "Biografie",
+          "detail": "Sueton verdichtet eine später überlieferte Entscheidung zum markanten Ausspruch.",
+          "latin": "Iacta alea est"
+        },
+        {
+          "id": "part-3",
+          "label": "Vergleich",
+          "badge": "Darstellungsabsicht",
+          "detail": "Beide machen eine Person sichtbar. Der Commentarius zeigt Entschlusskraft, die Anekdote dramatisiert den Wendepunkt."
+        }
+      ]
+    },
+    "takeaway": "Bei einem Quellenvergleich zählen Erzähler, Form, zeitlicher Abstand und Auswahl des Geschehens.",
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Mittel prägt Suetons Rubikon-Szene besonders?",
+      "answer": "direkte Rede an einem Wendepunkt",
+      "wrong": [
+        "eine administrative Liste von Provinzen",
+        "eine Landbeschreibung ohne handelnde Person"
+      ],
+      "explanation": "inquit führt den Ausspruch als dramatische Rede ein.",
+      "hint": "Achte auf inquit. Wie gestaltet Sueton den Moment, in dem Caesar selbst das Wort ergreift?"
+    },
+    "practice": [
+      {
+        "prompt": "Welche Form markiert im Ausschnitt den Sprecherwechsel?",
+        "answers": [
+          "inquit"
+        ],
+        "feedback": "inquit heißt „sagte er“.",
+        "hint": "Gesucht ist die Form für „sagte er“, die den Ausspruch rahmt."
+      },
+      {
+        "prompt": "Wovon sagt Sueton, er sei geworfen? Nenne das lateinische Nomen.",
+        "answers": [
+          "alea"
+        ],
+        "feedback": "alea bezeichnet hier den Würfel.",
+        "hint": "Suche das Nomen zwischen iacta und est und gib es auf Latein an."
+      }
+    ],
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den Modus.",
+          "before": "eatur",
+          "after": "",
+          "options": [
+            "Konjunktiv Präsens",
+            "Indikativ Perfekt",
+            "Infinitiv Präsens"
+          ],
+          "answer": "Konjunktiv Präsens",
+          "explanation": "Unpersönlich gebraucht drückt eatur eine Aufforderung aus."
+        },
+        {
+          "label": "Unterscheide Stil und Inhalt.",
+          "before": "Iacta alea est",
+          "after": "",
+          "options": [
+            "Ausspruch in direkter Rede",
+            "wörtlicher amtlicher Befehl als Urkunde",
+            "Einleitung eines AcI"
+          ],
+          "answer": "Ausspruch in direkter Rede",
+          "explanation": "inquit weist auf direkte Rede."
+        },
+        {
+          "label": "Ordne die zeitliche Ebene zu.",
+          "before": "Suetons Niederschrift",
+          "after": "",
+          "options": [
+            "mehr als ein Jahrhundert nach Caesar",
+            "vor dem Gallischen Krieg",
+            "unmittelbar beim Rubikon"
+          ],
+          "answer": "mehr als ein Jahrhundert nach Caesar",
+          "explanation": "Sueton schrieb mehr als ein Jahrhundert nach Caesar."
+        }
+      ]
+    },
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Suetons Ausschnitt. Erläutere, wie du eatur im Deutschen wiedergibst.",
+        "model": "Da sagte Caesar: „Lasst uns dorthin ziehen, wohin die Zeichen der Götter und das Unrecht unserer Feinde rufen. Der Würfel ist gefallen.“ Lasst uns ziehen gibt die unpersönliche Aufforderung als gemeinsamen Aufbruch wieder.",
+        "criteria": [
+          "Aufforderung erfasst.",
+          "Zeichen und Unrecht als Begründungen übernommen.",
+          "Würfelbild verständlich wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Suetons Szene mit Caesars Reaktion auf die Nachricht der Helvetier. Belege Erzählform und erkläre, welche Wirkung je ein sprachliches Detail erzielt.",
+        "model": "Caesar tritt in maturat als handelnde Figur in der dritten Person auf und wirkt entschlossen. Sueton lässt ihn mit eatur selbst zur Entscheidung sprechen. Die Formel vom Würfel verdichtet den Schritt zum Wendepunkt. Die Texte berichten über verschiedene Ereignisse und wählen unterschiedliche literarische Mittel.",
+        "criteria": [
+          "Beide Ereignisse klar zugeordnet.",
+          "Je eine Form mit Beleg.",
+          "Unterschied der Wirkung erläutert."
+        ]
+      }
+    }
+  }
+]
