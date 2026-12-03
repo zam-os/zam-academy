@@ -937,16 +937,16 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Was unterscheidet eine Fortbildung von einer Weiterbildung?",
-          "concept": "Eine Fortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
+          "question": "Was unterscheidet eine Aufstiegsfortbildung von einer Weiterbildung?",
+          "concept": "Eine Aufstiegsfortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
           "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=bo-aus-weiter-fortbildung",
           "materiality": "material",
-          "sample_solution": "Laura besucht Schulungen zu Wärmepumpen (Weiterbildung) und macht später die Meisterschule mit Aufstiegs-BAföG (Fortbildung).",
+          "sample_solution": "Laura besucht Schulungen zu Wärmepumpen (Weiterbildung) und macht später die Meisterschule mit Aufstiegs-BAföG (Aufstiegsfortbildung).",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Eine Fortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
-              "Eine Fortbildung ist der erste Berufsabschluss nach der Schule."
+              "Eine Aufstiegsfortbildung führt zu einem höheren Abschluss wie Meister, Techniker oder Fachwirt; eine Weiterbildung hält dich im Beruf auf dem Laufenden.",
+              "Eine Aufstiegsfortbildung ist der erste Berufsabschluss nach der Schule."
             ],
             "correct_index": 0
           }
@@ -1994,7 +1994,7 @@
           "concept": "Mit dem effektiven Jahreszins, der alle Kosten enthält (§ 16 PAngV), und den Gesamtkosten.",
           "source_link": "https://academy.zam-os.org/wirtschaft-mittelschule-9/#lesson=wi-kredite",
           "materiality": "material",
-          "sample_solution": "Angebot A mit 4,9 % effektiv kostet 232,08 €, Angebot B mit 12,9 % 633,84 € bei gleicher Laufzeit.",
+          "sample_solution": "Angebot A mit 4,9 % effektiv kostet 226,68 €, Angebot B mit 12,9 % 597,12 € bei gleicher Laufzeit.",
           "fast_check": {
             "type": "binary_choice",
             "options": [

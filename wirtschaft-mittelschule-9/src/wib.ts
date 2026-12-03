@@ -254,10 +254,14 @@ export function investmentMix(dayPct: number, fixedPct: number, stockPct: number
   return { sum, expected, worst, liquid: dayPct };
 }
 
-/** Ratenkredit mit gleichbleibender Monatsrate (Annuität) zum effektiven Jahreszins. */
+/**
+ * Ratenkredit mit gleichbleibender Monatsrate (Annuität) zum effektiven Jahreszins.
+ * Der Effektivzins nach § 16 PAngV ist ein Jahreszins mit monatlicher Verzinsung:
+ * Monatszins i = (1 + p/100)^(1/12) − 1, nicht p/12 (das wäre der nominale Sollzins).
+ */
 export function loanPlan(amount: number, months: number, ratePct: number) {
   if (months <= 0) return { payment: amount, total: amount, interest: 0 };
-  const q = 1 + ratePct / 1200;
+  const q = (1 + ratePct / 100) ** (1 / 12);
   const payment =
     ratePct === 0 ? money(amount / months) : money((amount * q ** months * (q - 1)) / (q ** months - 1));
   const total = money(payment * months);

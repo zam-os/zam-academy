@@ -66,7 +66,7 @@ export const LB3_FIGURES: Record<string, ConceptFigure> = {
     parts: [
       { label: "Ausbildung", note: "Meist dual im Betrieb und in der Berufsschule, zwei bis dreieinhalb Jahre." },
       { label: "Weiterbildung", note: "Kurse und Schulungen halten dich auf dem neuesten Stand." },
-      { label: "Fortbildung und Umschulung", note: "Fortbildung führt zu Meister, Techniker oder Fachwirt (§ 1 Abs. 4 BBiG), Umschulung in einen anderen Beruf (§ 1 Abs. 5 BBiG)." },
+      { label: "Fortbildung und Umschulung", note: "Aufstiegsfortbildung zu Meister oder Fachwirt (§ 1 Abs. 4 Nr. 2 BBiG), Techniker an der Fachschule; Umschulung in einen anderen Beruf (§ 1 Abs. 5 BBiG)." },
     ],
     draw: () =>
       triptych([

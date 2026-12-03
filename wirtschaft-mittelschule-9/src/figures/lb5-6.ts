@@ -110,7 +110,7 @@ export const LB5_6_FIGURES: Record<string, ConceptFigure> = {
       triptych([
         ["Widerruf", (x) => `${P(x, 66, "Ware erhalten: 3. März", "v-blue-fill")}${down(x, 100)}${P(x, 118, "Widerruf: 10. März", "v-green-fill")}${N(x, 176, "14 Tage ohne Grund\nab Erhalt der Ware")}${N(x, 228, "„zahlungspflichtig bestellen“")}`],
         ["Warnzeichen", (x) => `${checkLine(x + 18, 80, "kein Impressum", false)}${checkLine(x + 18, 110, "unrealistisch billig", false)}${checkLine(x + 18, 140, "nur Vorkasse", false)}${checkLine(x + 18, 170, "SMS mit Link: Daten bestätigen", false)}${N(x, 214, "Banking-App direkt öffnen,\nnie den Link")}`],
-        ["Banking", (x) => `${shield(x + 112, 86, 0.9, "v-blue")}${P(x, 122, "zwei Faktoren: Passwort + App", "v-blue-fill", 28)}${P(x, 156, "PIN und TAN nie weitergeben", "v-gold-fill", 28)}${P(x, 190, "Sperr-Notruf 116 116", "v-coral-fill", 28)}${N(x, 240, "grob fahrlässig: volle Haftung")}`],
+        ["Banking", (x) => `${shield(x + 112, 86, 0.9, "v-blue")}${P(x, 122, "zwei Faktoren: Passwort + App", "v-blue-fill", 28)}${P(x, 156, "PIN und TAN nie weitergeben", "v-gold-fill", 28)}${P(x, 190, "Sperr-Notruf 116 116", "v-coral-fill", 28)}${N(x, 240, "grob fahrlässig: meist volle Haftung")}`],
       ]),
   },
 

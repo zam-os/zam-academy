@@ -275,7 +275,7 @@
     "intro": "Online einkaufen und Bankgeschäfte am Handy sind bequem. Damit du dein Geld nicht an Betrüger verlierst und deine Rechte kennst, beurteilst du Sicherheit und Rechtssicherheit.",
     "paragraphs": [
       "Rechtssicherheit beim Onlinekauf: Bei einem Kauf von einem Unternehmen kannst du den Vertrag in der Regel 14 Tage ohne Grund widerrufen (§ 312g, § 355 BGB); bei Waren beginnt die Frist mit dem Erhalt (§ 356). Der Bestellknopf muss eindeutig sein, z. B. „zahlungspflichtig bestellen“ (§ 312j). Fake-Shops erkennst du an fehlendem Impressum, unrealistisch niedrigen Preisen und nur Vorkasse als Zahlungsart. Sicherheit beim Onlinebanking: Freigaben erfolgen mit zwei Faktoren, etwa Passwort und App (starke Kundenauthentifizierung, § 55 ZAG). PIN, Passwort und TAN gibst du nie weiter; Banken fragen nie per E-Mail oder Anruf danach. Geht die Karte verloren, sperrst du sie sofort, etwa über den Sperr-Notruf 116 116. Bei einer nicht autorisierten Zahlung muss die Bank den Betrag erstatten (§ 675u); vor der Sperrmeldung haftest du bei Verlust bis 50 €, bei grober Fahrlässigkeit voll (§ 675v).",
-      "Beispiel: Ben bekommt eine SMS: „Ihr Konto wurde gesperrt, bitte bestätigen Sie Ihre Daten“ mit einem Link. Er klickt nicht, sondern öffnet die Banking-App direkt: Dort ist alles normal, es war Phishing. Am selben Tag bestellt er Sneaker für 120 € in einem Onlineshop mit Impressum und Bezahlung auf Rechnung. Sie kommen am 3. März an, passen nicht, und er widerruft am 10. März per E-Mail, innerhalb der 14 Tage. Seine Freundin hat dagegen die PIN auf die Karte geschrieben; als die Karte gestohlen wird, ist das grob fahrlässig, und sie haftet für die Abbuchungen vor der Sperre."
+      "Beispiel: Ben bekommt eine SMS: „Ihr Konto wurde gesperrt, bitte bestätigen Sie Ihre Daten“ mit einem Link. Er klickt nicht, sondern öffnet die Banking-App direkt: Dort ist alles normal, es war Phishing. Am selben Tag bestellt er Sneaker für 120 € in einem Onlineshop mit Impressum und Bezahlung auf Rechnung. Sie kommen am 3. März an, passen nicht, und er widerruft am 10. März per E-Mail, innerhalb der 14 Tage. Seine Freundin hat dagegen die PIN auf die Karte geschrieben; als die Karte gestohlen wird, ist das in der Regel grob fahrlässig, und sie haftet für die Abbuchungen vor der Sperre."
     ],
     "takeaway": "Online hast du gegenüber Unternehmen meist 14 Tage Widerrufsrecht ab Erhalt der Ware; beim Onlinebanking schützen Zwei-Faktor-Freigabe, Geheimhaltung von PIN und TAN und eine sofortige Sperre über 116 116.",
     "sourceIds": ["lpr", "lpm", "bgb312g", "bgb312j", "bgb355", "bgb356", "zag55", "bgb675u", "bgb675v", "sperrnotruf", "vzphishing", "vzfakeshop", "polizeiphishing"],
@@ -286,7 +286,7 @@
         "Schnell die TAN eingeben, damit das Konto nicht gesperrt wird.",
         "Antworten und nach dem Grund fragen."
       ],
-      "explanation": "Banken fragen nie per E-Mail oder SMS nach PIN oder TAN. Solche Nachrichten sind Phishing. Wer die Daten trotzdem eingibt, handelt grob fahrlässig und kann den Schaden selbst tragen."
+      "explanation": "Banken fragen nie per E-Mail oder SMS nach PIN oder TAN. Solche Nachrichten sind Phishing. Wer die Daten trotzdem eingibt, handelt in der Regel grob fahrlässig und kann den Schaden selbst tragen."
     },
     "workshop": {
       "kind": "classify",
@@ -323,7 +323,7 @@
           "Denke an Phishing, Fake-Shops, Kartenverlust, Widerruf.",
           "Welche Haftungsregeln gelten bei grober Fahrlässigkeit?"
         ],
-        "model": "Ohne Sicherheit verliert man Geld an Betrüger, ohne Rechtssicherheit trauen sich Kunden nicht, online zu kaufen. Meine Regeln: 1. PIN und TAN gebe ich niemals weiter, weil ich sonst grob fahrlässig handle und den Schaden selbst trage. 2. Ich öffne die Bank nur über die App, weil Links in Nachrichten zu Phishing-Seiten führen können. 3. Ich kaufe nur in Shops mit Impressum und sicherer Zahlungsart, weil Fake-Shops oft nur Vorkasse anbieten. 4. Bei Kartenverlust rufe ich sofort 116 116 an, damit meine Haftung auf höchstens 50 € begrenzt bleibt. 5. Ich notiere das Lieferdatum, weil mein Widerrufsrecht 14 Tage ab Erhalt gilt.",
+        "model": "Ohne Sicherheit verliert man Geld an Betrüger, ohne Rechtssicherheit trauen sich Kunden nicht, online zu kaufen. Meine Regeln: 1. PIN und TAN gebe ich niemals weiter, weil ich sonst in der Regel grob fahrlässig handle und den Schaden selbst tragen kann. 2. Ich öffne die Bank nur über die App, weil Links in Nachrichten zu Phishing-Seiten führen können. 3. Ich kaufe nur in Shops mit Impressum und sicherer Zahlungsart, weil Fake-Shops oft nur Vorkasse anbieten. 4. Bei Kartenverlust rufe ich sofort 116 116 an, damit meine Haftung auf höchstens 50 € begrenzt bleibt. 5. Ich notiere das Lieferdatum, weil mein Widerrufsrecht 14 Tage ab Erhalt gilt.",
         "criteria": [
           "Du begründest die Notwendigkeit.",
           "Du stellst fünf konkrete Regeln auf.",

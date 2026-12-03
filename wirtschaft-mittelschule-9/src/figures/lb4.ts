@@ -133,17 +133,17 @@ export const LB4_FIGURES: Record<string, ConceptFigure> = {
   "wi-kredite": {
     title: "Kredite vergleichen: Zins, Rate, Gesamtkosten",
     question: "Welches Kreditangebot passt zu Tims Budget?",
-    alt: "Drei Felder: Angebot A 4,9 % über 36 Monate mit 89,78 € Rate und 232,08 € Kosten, Angebot B 12,9 % mit 100,94 € Rate und 633,84 € Kosten, Dispo 500 € für 30 Tage zu 12 % kostet 5 €.",
-    caption: "A kostet 232,08 €, B 633,84 €; B über 12 Monate kostet 213,72 €, aber 267,81 € Rate übersteigt das Budget.",
+    alt: "Drei Felder: Angebot A 4,9 % über 36 Monate mit 89,63 € Rate und 226,68 € Kosten, Angebot B 12,9 % mit 99,92 € Rate und 597,12 € Kosten, Dispo 500 € für 30 Tage zu 12 % kostet 5 €.",
+    caption: "A kostet 226,68 €, B 597,12 €; B über 12 Monate kostet 201,84 €, aber 266,82 € Rate übersteigt das Budget.",
     parts: [
-      { label: "Angebot A", note: "4,9 % effektiv, 36 Monate: 89,78 € Rate und 232,08 € Kosten." },
-      { label: "Angebot B", note: "12,9 % effektiv, 36 Monate: 100,94 € Rate und 633,84 € Kosten." },
+      { label: "Angebot A", note: "4,9 % effektiv, 36 Monate: 89,63 € Rate und 226,68 € Kosten." },
+      { label: "Angebot B", note: "12,9 % effektiv, 36 Monate: 99,92 € Rate und 597,12 € Kosten." },
       { label: "Dispo und Hilfe", note: "500 € für 30 Tage zu 12 % kosten 5 €; Schuldnerberatung hilft kostenlos." },
     ],
     draw: () =>
       triptych([
-        ["Angebot A", (x) => `${coins(x + 112, 80, 0.9)}${P(x, 114, "4,9 % effektiv, 36 Monate", "v-green-fill")}${P(x, 152, "Rate 89,78 €", "v-blue-fill")}${P(x, 190, "Kosten 232,08 €", "v-gold-fill")}`],
-        ["Angebot B", (x) => `${P(x, 62, "12,9 %, 36 Monate", "v-coral-fill", 28)}${P(x, 96, "Rate 100,94 €, Kosten 633,84 €", "v-soft-fill", 28)}${P(x, 140, "12,9 %, 12 Monate", "v-coral-fill", 28)}${P(x, 174, "Rate 267,81 €: zu hoch", "v-soft-fill", 28)}${N(x, 230, "§ 16 PAngV: effektiver Jahreszins")}`],
+        ["Angebot A", (x) => `${coins(x + 112, 80, 0.9)}${P(x, 114, "4,9 % effektiv, 36 Monate", "v-green-fill")}${P(x, 152, "Rate 89,63 €", "v-blue-fill")}${P(x, 190, "Kosten 226,68 €", "v-gold-fill")}`],
+        ["Angebot B", (x) => `${P(x, 62, "12,9 %, 36 Monate", "v-coral-fill", 28)}${P(x, 96, "Rate 99,92 €, Kosten 597,12 €", "v-soft-fill", 28)}${P(x, 140, "12,9 %, 12 Monate", "v-coral-fill", 28)}${P(x, 174, "Rate 266,82 €: zu hoch", "v-soft-fill", 28)}${N(x, 230, "§ 16 PAngV: effektiver Jahreszins")}`],
         ["Dispo", (x) => `${shield(x + 112, 88, 0.9, "v-gold")}${P(x, 124, "500 · 12 · 30 : 36.000 = 5 €", "v-gold-fill")}${N(x, 182, "nur kurze Engpässe;\nRate muss dauerhaft passen")}${N(x, 230, "Schuldnerberatung: kostenlos")}`],
       ]),
   },

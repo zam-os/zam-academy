@@ -340,7 +340,7 @@ describe("illustrations and dynamic lab diagrams", () => {
     expect(renderFigure("wi-personalwirtschaft")).toContain("67.760 €");
     expect(renderFigure("wi-bargeldloser-zahlungsverkehr")).toContain("35 €");
     expect(renderFigure("wi-geldanlagen")).toContain("2.153,78 €");
-    expect(renderFigure("wi-kredite")).toContain("89,78 €");
+    expect(renderFigure("wi-kredite")).toContain("89,63 €");
     expect(renderFigure("wi-soziale-sicherung")).toContain("21,18 %");
     expect(renderFigure("wi-preisstabilitaet")).toContain("884,39 €");
     expect(renderFigure("re-ausbildungsvertrag")).toContain("37.080 €");
@@ -369,6 +369,6 @@ describe("illustrations and dynamic lab diagrams", () => {
     expect(weekOk).toContain("§ 13");
     const weekBad = renderResult("apprenticeWeek", { ...LABS.apprenticeWeek.defaults, start: 4 });
     expect(weekBad).toContain("Nicht zulässig");
-    expect(renderResult("loanCompare", { ...LABS.loanCompare.defaults, months: 36, rate: "49" })).toContain("89,78 €");
+    expect(renderResult("loanCompare", { ...LABS.loanCompare.defaults, months: 36, rate: "49" })).toContain("89,63 €");
   });
 });

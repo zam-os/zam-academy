@@ -13,7 +13,7 @@
     "takeaway": "Technische Verfahren vergleichst du nach Zeit, Kosten, Qualität, Sicherheit und Umwelt; Maschinen lohnen sich oft erst bei großen Mengen, und Kaufen lohnt ab Kaufpreis geteilt durch Miete pro Tag.",
     "sourceIds": ["lpr", "lpm", "dguv"],
     "quiz": {
-      "question": "Ein Gerät kostet 240 € zum Kaufen oder 30 € Miete pro Tag. Ab wie vielen Nutzungstagen lohnt sich der Kauf?",
+      "question": "Ein Gerät kostet 240 € zum Kaufen oder 30 € Miete pro Tag. Ab wie vielen Nutzungstagen ist der Kauf günstiger oder gleich teuer?",
       "answer": "Ab 8 Tagen.",
       "wrong": [
         "Ab 30 Tagen.",
@@ -57,7 +57,7 @@
           "Zeit, Genauigkeit, Sicherheit, Können, Lärm.",
           "Wer darf in der Schule an welche Maschine?"
         ],
-        "model": "Zeit: Mit der Handsäge brauchen wir für 25 Sitzflächen etwa 5 Stunden, mit der Kreissäge etwa 1 Stunde plus Einrichten. Genauigkeit: Die Kreissäge schneidet gerade und gleichmäßig, von Hand gibt es Abweichungen. Sicherheit: Die Kreissäge ist gefährlich und darf nur unter Aufsicht der Lehrkraft und mit Einweisung bedient werden. Lärm: Die Maschine braucht Gehörschutz. Wir setzen die Kreissäge ein, weil 25 gleiche Teile viel Zeit sparen und genauer werden; die Lehrkraft sägt oder beaufsichtigt, wir übernehmen Anzeichnen und Schleifen.",
+        "model": "Zeit: Mit der Handsäge brauchen wir für 25 Sitzflächen etwa 5 Stunden, mit der Kreissäge etwa 1 Stunde plus Einrichten. Genauigkeit: Die Kreissäge schneidet gerade und gleichmäßig, von Hand gibt es Abweichungen. Sicherheit: Die Kreissäge ist gefährlich; in der Schule bedient sie nur die Lehrkraft. Lärm: Die Maschine braucht Gehörschutz. Wir setzen die Kreissäge ein, weil 25 gleiche Teile viel Zeit sparen und genauer werden; die Lehrkraft sägt, wir übernehmen Anzeichnen, Zureichen und Schleifen.",
         "criteria": [
           "Du vergleichst nach mindestens vier Kriterien.",
           "Du berücksichtigst die Sicherheit.",

@@ -113,9 +113,9 @@ describe("WiB 9 domain calculations", () => {
     expect(compoundInterest(2000, 2.5, 3).balances).toEqual([2050, 2101.25, 2153.78]);
     expect(money(2000 * 0.75)).toBe(1500);
     expect(investmentMix(20, 60, 20)).toMatchObject({ sum: 100, worst: -3.2 });
-    expect(loanPlan(3000, 36, 4.9)).toEqual({ payment: 89.78, total: 3232.08, interest: 232.08 });
-    expect(loanPlan(3000, 36, 12.9)).toMatchObject({ payment: 100.94, interest: 633.84 });
-    expect(loanPlan(3000, 12, 12.9)).toMatchObject({ payment: 267.81, interest: 213.72 });
+    expect(loanPlan(3000, 36, 4.9)).toEqual({ payment: 89.63, total: 3226.68, interest: 226.68 });
+    expect(loanPlan(3000, 36, 12.9)).toMatchObject({ payment: 99.92, interest: 597.12 });
+    expect(loanPlan(3000, 12, 12.9)).toMatchObject({ payment: 266.82, interest: 201.84 });
     expect(dayInterest(500, 12, 30)).toBe(5);
     expect(unemploymentBenefit(1500, true)).toBe(1005);
     expect(unemploymentBenefit(1500, false)).toBe(900);
