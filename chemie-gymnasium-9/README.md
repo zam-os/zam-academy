@@ -21,7 +21,7 @@ Veröffentlicht unter `https://academy.zam-os.org/chemie-gymnasium-9/`.
 
 - **35 Lektionen** mit dreiteiligem interaktiven Entdecker-Schaubild, vollständigem Erklärungstext mit Beispiel und Merksatz, Formelsammlung, Schnellcheck (3 Optionen), interaktivem SVG-Labor (35 eigenständige Modelle/Versuche, 16 mit ziehbaren Griffen, mindestens 3 Ziele) und Aufgabengeneratoren auf zwei Stufen (`Level 1` angeleitet, `Level 2` Transfer).
 - **105 ZAM-Karten** (`cell.json`: 35 Atome 1 : 1 zu den Lektionen, 70 `tier1_fast` mit kuratierten Distraktoren + 35 `tier2_synthesis` mit Musterlösung).
-- **Altzellen-Abgleich:** `replaces-de-by.json` steht im Status `proposal-only` (`"approved": null`); `cell.json` deklariert vor der Freigabe keine `replaces` und keine `retired_items`.
+- **Altzellen-Abgleich:** `replaces-de-by.json` ist freigegeben (`"status": "approved"`, `"approved": "2026-12-03"`); `cell.json` deklariert die 3 Kategorie-A-Ersetzungen (5 Kategorie-C-Karten bleiben aktiv), geprüft durch `scripts/validate-migration.mjs`.
 - **Schreibkonvention & Datenschutz:** Deutsche Dezimalkommata (`fmt()`), echtes Minuszeichen `−` (U+2212), keine Drittanfragen, keine Lehrer-Videos (separater Folgeschritt). Lernstand und Einstellung werden ausschließlich lokal im Browser unter `chemie_gym9_academy_progress_v1` und `chemie_gym9_theme` gespeichert.
 
 ## Entwicklung & Prüfung

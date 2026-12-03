@@ -51,12 +51,12 @@ Inline-Auszeichnungen) geprüft:
   Unterricht stattfinden; die übrigen 29 NTG-Zeilen und 8 CH-Zeilen tragen
   `status: "implemented"`.
 
-## 3. Altzellen-Abgleich (`replaces-de-by.json`, Vorschlag)
+## 3. Altzellen-Abgleich (`replaces-de-by.json`, freigegeben am 2026-12-03)
 
 Gemäß `AGENTS.md` § 6 ist
 [`chemie-gymnasium-9/replaces-de-by.json`](../chemie-gymnasium-9/replaces-de-by.json)
-im Status **`proposal-only`** (`"approved": null`), und `chemie-gymnasium-9/cell.json`
-deklariert **weder `replaces` noch `retired_items`**. Abgeglichen wurden zwei
+seit dem `2026-12-03` **freigegeben** (`"status": "approved"`, `"approved": "2026-12-03"`), und `chemie-gymnasium-9/cell.json`
+deklariert die **3 Kategorie-A-Ersetzungen (`replaces`)** ohne `retired_items`. Abgeglichen wurden zwei
 Altzellen aus `zam-os/zam` (Stand `d1fcaaa1a391c7945f55c7808a6e68bd382706df`):
 
 1. `de-by:gymnasium-9-chemie-redoxreaktionen-oxidationszahlen-elektrochemie`
@@ -73,26 +73,23 @@ und `de-by:gymnasium-8-chemie-stoffe-reaktionen-atommodelle-rutherford` verbleib
 im Abgleich von `chemie-gymnasium-8`, sodass keine Altkarte doppelt beansprucht
 wird.
 
-| Altkarte | Kategorie | Vorgeschlagener Ziel-Slug | Aktion (nach Freigabe) | Begründung (Kurzfassung) |
+| Altkarte | Kategorie | Ziel-Slug | Aktion | Begründung (Kurzfassung) |
 | --- | --- | --- | --- | --- |
 | `01K8G9F…J01` (OZ bei Oxidation) | C | `—` | `keep-active` | Oxidationszahlen gehören nicht zu Chemie 9, sondern zu Jgst. 10/11. |
 | `01K8G9F…J02` (Redox + 6 OZ-Regeln Synthese) | C | `—` | `keep-active` | Mehrteilige Synthese über OZ-Regeln und KGV-Bilanzen (Jgst. 10/11). |
-| `01K8G9F…J03` (Daniell-Element Minuspol/Anode) | A | `c9g-daniell-minuspol-oxidation` | `propose-replace-after-approval` | Derselbe Einzelabruf zur Oxidationselektrode; neuer Prompt entfernt die Selbstbeantwortung „Minuspol (Anode)“. |
+| `01K8G9F…J03` (Daniell-Element Minuspol/Anode) | A | `c9g-daniell-minuspol-oxidation` | `replace` | Derselbe Einzelabruf zur Oxidationselektrode; neuer Prompt entfernt die Selbstbeantwortung „Minuspol (Anode)“. |
 | `01K8G9F…J04` (Spannungsreihe + Daniell + Elektrolyse) | C | `—` | `keep-active` | Mehrteilige Synthese mit Standardpotenzialen $E^0$ (über C9 hinaus). |
-| `01K8G8F…J01` (8. Hauptgruppe / Edelgase) | A | `c9g-edelgase-hauptgruppe` | `propose-replace-after-approval` | Derselbe Einzelabruf zu Edelgasen (in C8 für C9 aktiv gelassen). |
+| `01K8G8F…J01` (8. Hauptgruppe / Edelgase) | A | `c9g-edelgase-hauptgruppe` | `replace` | Derselbe Einzelabruf zu Edelgasen (in C8 für C9 aktiv gelassen). |
 | `01K8G8F…J02` (Schalenmodell + PSE + Ionenbindung) | C | `—` | `keep-active` | Mehrteilige Synthese mit Bohr-Schalen ($2n^2$) und Ionenbindung über C8/C9 verteilt. |
-| `01K8G8F…J03` (Fluor, EN = 4,0) | A | `c9g-fluor-elektronegativitaet` | `propose-replace-after-approval` | Derselbe Einzelabruf zu Fluor als elektronegativstem Element (in C8 für C9 aktiv gelassen). |
+| `01K8G8F…J03` (Fluor, EN = 4,0) | A | `c9g-fluor-elektronegativitaet` | `replace` | Derselbe Einzelabruf zu Fluor als elektronegativstem Element (in C8 für C9 aktiv gelassen). |
 | `01K8G8F…J04` (Elektronenpaarbindung + EN + Dipole) | C | `—` | `keep-active` | Mehrteilige Synthese über C9 LB 4 und LB 5; kein einzelner Nachfolger. |
 
-### Offene Fragen für Thomas vor der Mapping-Freigabe
+### Freigabevermerk
 
-1. Darf die Jahrgang-8-Altzelle `de-by:gymnasium-8-chemie-pse-ionenbindung-elektronenpaarbindung`
-   (deren 4 Karten in `chemie-gymnasium-8` für Chemie 9 aktiv gelassen wurden)
-   in diesen Abgleich übernommen werden?
-2. Bei `01K8G9F…J03` nennt die Altkarte die Antwort „Minuspol (Anode)“ bereits im
-   Fragetext – bleibt Kategorie A gegen `c9g-daniell-minuspol-oxidation` tragfähig
-   oder soll die Karte besser als C aktiv bleiben?
-3. Bleiben die fünf Kategorie-C-Karten (u. a. die drei Oxidationszahl-/Redox-Karten
-   mit Schwerpunkt C10/C11) wie vorgeschlagen aktiv (`keep-active`) statt stillgelegt?
-4. Ist die Abgrenzung bestätigt, `de-by:gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse`
-   weiterhin ausschließlich in `chemie-gymnasium-8` zu führen?
+Thomas gab die Freigabe im Antigravity-Chat für PR #259 am `2026-12-03` mit:
+„Altzellen-Mapping freigegeben. Du darfst als Admin mergne“. Damit treten die drei
+Kategorie-A-Ersetzungen (`replace`) direkt mit der Erstveröffentlichung von
+`chemie-gymnasium-9` in Kraft; alle fünf Kategorie-C-Karten bleiben aktiv
+(`keep-active`), und `de-by:gymnasium-9-chemie-stoechiometrie-saeuren-basen-protolyse`
+verbleibt ausschließlich in `chemie-gymnasium-8`. Die Migrationsprüfung läuft über
+[`chemie-gymnasium-9/scripts/validate-migration.mjs`](../chemie-gymnasium-9/scripts/validate-migration.mjs).

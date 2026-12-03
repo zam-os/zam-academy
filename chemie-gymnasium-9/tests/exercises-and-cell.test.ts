@@ -239,8 +239,8 @@ describe("Learner progress persistence", () => {
   });
 });
 
-describe("ZAM cell and proposal-only legacy mapping", () => {
-  it("contains 35 atoms (1:1 with lessons), 105 cards with frozen ULIDs, NTG + CH bindings, and zero replaces/retirements", () => {
+describe("ZAM cell and approved legacy mapping", () => {
+  it("contains 35 atoms (1:1 with lessons), 105 cards with frozen ULIDs, NTG + CH bindings, and the 3 approved replaces", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.version).toBe("2026.12.1");
     expect("retired_items" in cell).toBe(false);
@@ -292,10 +292,17 @@ describe("ZAM cell and proposal-only legacy mapping", () => {
       for (const pre of atom.prerequisites) expect(atomIds.has(pre.atom_id)).toBe(true);
       for (const item of atom.practice_items as unknown as CellItem[]) {
         expect(item.source_link).toBe(lessonLink(lesson.id));
-        expect(item.replaces).toBeUndefined();
       }
     }
-    expect(items.filter((i) => i.replaces)).toHaveLength(0);
+    expect(
+      items
+        .flatMap((i) => (i.replaces ?? []).map((oldId) => [oldId, i.slug]))
+        .sort((a, b) => a[0].localeCompare(b[0])),
+    ).toEqual([
+      ["01K8G8F0000000000000000J01", "c9g-edelgase-hauptgruppe"],
+      ["01K8G8F0000000000000000J03", "c9g-fluor-elektronegativitaet"],
+      ["01K8G9F0000000000000000J03", "c9g-daniell-minuspol-oxidation"],
+    ]);
   });
 
   it("enforces segment XOR plain text, speech on math segments, typography and curated distractors on tier 1", () => {
@@ -333,9 +340,9 @@ describe("ZAM cell and proposal-only legacy mapping", () => {
     expect(items.filter((i) => i.tier === "tier2_synthesis")).toHaveLength(35);
   });
 
-  it("keeps replaces-de-by.json proposal-only (approved: null, 3 A proposals / 5 C keep-active) with valid successor slugs", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("records Thomas's mapping approval (approved: 2026-12-03, 3 A replace / 5 C keep-active) matching cell.json", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-03");
     type Legacy = { tile_id: string; atoms: Array<{ practice_items: Array<{ id: string }> }> };
     const fixtures = [legacyRedox, legacyPse] as unknown as Legacy[];
     expect(mapping.sources.map((s) => s.tile_id)).toEqual(fixtures.map((t) => t.tile_id));
@@ -348,9 +355,9 @@ describe("ZAM cell and proposal-only legacy mapping", () => {
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(40);
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(slugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);
-        expect(items.find((i) => i.slug === row.academy_slug)?.replaces).toBeUndefined();
+        expect(items.find((i) => i.slug === row.academy_slug)?.replaces).toEqual([row.de_by_id]);
       } else {
         expect(row.category).toBe("C");
         expect(row.action).toBe("keep-active");
