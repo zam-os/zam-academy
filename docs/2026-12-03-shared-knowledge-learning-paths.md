@@ -96,7 +96,7 @@ The same knowledge appears in several packages:
 | Theorem of Pythagoras | `mathematik-realschule-9`, `mathematik-gymnasium-9`, `mathematik-mittelschule-9` |
 | Thales' theorem | `mathematik-realschule-7`, `mathematik-gymnasium-7`, `mathematik-mittelschule-9` |
 | Rule of three (Dreisatz) | `mathematik-realschule-5` and `-6`, `mathematik-gymnasium-5`, `mathematik-mittelschule-7` |
-| Half-life | `physik-realschule-10`, `mathematik-realschule-10`, `mathematik-mittelschule-10` (and `nt-mittelschule-9` in PR 256) |
+| Half-life | `physik-realschule-10`, `mathematik-realschule-10`, `mathematik-mittelschule-10`, and `nt-mittelschule-9` (merged later on 2026-12-03 in PR 256) |
 | Photosynthesis | `biologie-gymnasium-6`, `biologie-gymnasium-11` |
 
 Some of these items are the same retrieval: "Welche Seite eines
