@@ -6,8 +6,8 @@ The [coverage matrix](../wirtschaft-recht-gymnasium-9/coverage.json) records fiv
 
 ## Legacy card scope
 
-- The older Grade 9 tile is about employment law, the social market economy and the business cycle. Its four items remain active. The WWG Grade 9 package has no matching retrievals.
-- The neighbouring Grade 10 tile contains purchase law, legal forms and financing, so the [proposal](../wirtschaft-recht-gymnasium-9/replaces-de-by.json) includes it for review. Three items are proposed for retirement because they need correction or have been split into multiple learning goals. The broad financing and company forms synthesis is proposed to stay active. All four items remain active until there is an approved publication that changes them.
-- The older Grade 8 tile is covered by the [approved Grade 8 mapping](../wirtschaft-recht-gymnasium-8/replaces-de-by.json). Its existing capacity and consumer-law decisions are left with that mapping.
+- The older Grade 9 tile is about employment law, the social market economy and the business cycle. The [approved mapping](../wirtschaft-recht-gymnasium-9/replaces-de-by.json) keeps these four items in active review.
+- The neighbouring Grade 10 tile contains purchase law, legal forms and financing, so the mapping includes its four items. Items J01–J03 retire as corrected or split content. J04 remains active for the broader synthesis on financing and company forms.
+- The [Grade 8 mapping](../wirtschaft-recht-gymnasium-8/replaces-de-by.json) covers the older Grade 8 tile and its capacity and consumer-law decisions.
 
-The Grade 9 cell carries neither replacement nor retirement directives. No learner history transfer depends on publication of this package.
+The migration check installs both legacy tiles, records reviews, and then installs the Grade 9 cell. It verifies the five active cards in the review queue and preservation of the original cards, schedules and review logs across repeated installs. Each Academy card starts with its own review history.

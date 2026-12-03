@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "The Grade 9 file is reviewed in full. The neighbouring Grade 10 file contains purchase law, legal form and financing now taught in WR 9 WWG, so it is included as a scope proposal. The Grade 8 file belongs to the approved Grade 8 mapping.",
+  "status": "approved",
+  "approved": "2026-12-02",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #252, 2026-12-02: „Freigabe für die Zuordnung der Altkarten erteilt! Du darfst als Admin mergen“",
+  "note": "Approved: 0 A, 0 B, 8 C. The four Grade 9 items and the Grade 10 synthesis J04 stay active. Grade 10 items J01–J03 retire as corrected or split content. The Grade 8 file belongs to the approved Grade 8 mapping.",
   "source_repository": "zam-os/zam",
   "source_commit": "9befcb949a97ebdf9fc95c3cfa8a3befabc31244",
   "sources": [
@@ -59,7 +60,7 @@
       "de_by_id": "01K8GAH0000000000000000J01",
       "category": "C",
       "academy_slug": null,
-      "action": "propose-retire-after-approval",
+      "action": "retire",
       "reason": "The old wording specifies no immediate cash payment, which does not rule out complete payment by another means. The new invoice case explicitly says no payment has been made. The corrected case does not inherit mastery automatically."
     },
     {
@@ -67,7 +68,7 @@
       "de_by_id": "01K8GAH0000000000000000J02",
       "category": "C",
       "academy_slug": null,
-      "action": "propose-retire-after-approval",
+      "action": "retire",
       "reason": "This synthesis is split across contract formation, capacity and consumer rights. Its shorthand on cure and subsequent remedies does not cover the current rules for consumer sales."
     },
     {
@@ -75,7 +76,7 @@
       "de_by_id": "01K8GAH0000000000000000J03",
       "category": "C",
       "academy_slug": null,
-      "action": "propose-retire-after-approval",
+      "action": "retire",
       "reason": "The old answer conflates a shareholder’s contribution with company assets. The new item asks which assets generally answer for liabilities of the incorporated company."
     },
     {

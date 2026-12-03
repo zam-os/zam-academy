@@ -26,6 +26,6 @@ The Vite dev server uses port 5327. The release script produces `release/ZAM-Aca
 
 - [Coverage matrix](coverage.json) maps every competence and content item to lesson IDs. For a saved copy of the official HTML, run `node scripts/check-curriculum.mjs <path-to-html>` after installing the app dependencies.
 - [ZAM cell](cell.json) declares one atom per lesson. The practice items link to the lesson through its stable `#lesson=` URL.
-- [Legacy card proposal](replaces-de-by.json) and the [coverage notes](../docs/wirtschaft-recht-gymnasium-9-coverage.md) record the scope and reasoning. The proposal awaits approval and changes no review histories.
+- The [approved legacy card mapping](replaces-de-by.json) and [coverage notes](../docs/wirtschaft-recht-gymnasium-9-coverage.md) document three retirements and five active cards. The three retired cards leave the review queue, and their review histories remain available in the learner’s library.
 
 Package version 0.0 is ready for first publication. Review by a teacher of this grade is open.

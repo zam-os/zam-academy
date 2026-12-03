@@ -99,10 +99,10 @@ it("pins the cell's ULIDs, prerequisite links and lesson deep links", () => {
   }
 });
 
-it("reviews exactly the legacy items in the byte-exact snapshots without enabling migrations", async () => {
-  expect(migration.status).toBe("proposal-only");
-  expect(migration.approved).toBeNull();
-  expect(cell).not.toHaveProperty("retired_items");
+it("applies the approved retirements to exactly the mapped legacy items", async () => {
+  expect(migration.status).toBe("approved");
+  expect(migration.approved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  expect(migration.source).toContain(migration.approved);
   expect(cell.atoms.flatMap((atom) => atom.practice_items).every((item) => !("replaces" in item))).toBe(
     true,
   );
@@ -135,7 +135,12 @@ it("reviews exactly the legacy items in the byte-exact snapshots without enablin
   for (const row of migration.rows) {
     expect(row.category).toBe("C");
     expect(row.academy_slug).toBeNull();
-    expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+    expect(["keep-active", "retire"]).toContain(row.action);
     expect(row.reason.length).toBeGreaterThan(20);
   }
+  const retirements = migration.rows
+    .filter((row) => row.action === "retire")
+    .map((row) => ({ id: row.de_by_id, reason: row.reason }));
+  expect(retirements).toHaveLength(3);
+  expect(cell.retired_items).toEqual(retirements);
 });
