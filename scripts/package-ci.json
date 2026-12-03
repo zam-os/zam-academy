@@ -13,6 +13,7 @@
   "bwr-realschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "bwr-realschule-9": {"cellChecks": ["validate-migration"]},
   "chemie-gymnasium-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
+  "chemie-gymnasium-9": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-10": {"cellChecks": ["validate-migration"]},
   "chemie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-9": {"cellChecks": ["validate-migration"]},
