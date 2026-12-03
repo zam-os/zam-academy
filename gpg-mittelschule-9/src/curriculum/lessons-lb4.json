@@ -1,0 +1,543 @@
+[
+  {
+    "id": "gpg9-konfliktanalyse-methode",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Gesellschaftliche Konflikte systematisch untersuchen",
+    "period": "Methodenwerkzeug · Gegenwart",
+    "intro": "Wie man bei einem aktuellen gesellschaftlichen Konflikt Beteiligte, Ursachen, Verlauf und Auswirkungen geordnet untersucht und für eine Präsentation aufbereitet.",
+    "paragraphs": [
+      "Wo Menschen mit verschiedenen Interessen, Bedürfnissen oder Werten zusammenleben, entstehen gesellschaftliche Konflikte – etwa beim Bau von Windrädern nahe eines Dorfes, bei Debatten um Mietpreise, Streiks im Nahverkehr oder der Nutzung von Jugendflächen in der Gemeinde. Konflikte sind in einer Demokratie nichts Schlechtes, solange sie gewaltfrei und nach fairen Regeln ausgetragen werden. Wer sie verstehen will, braucht jedoch Struktur statt bloßer Bauchgefühle.",
+      "Eine systematische Konfliktanalyse fragt schrittweise: Erstens nach dem Gegenstand (Worum wird konkret gestritten?), zweitens nach den beteiligten Parteien (Wer tritt mit welchen Forderungen auf?), drittens nach den Ursachen (Liegen unterschiedliche wirtschaftliche Interessen, Ängste, fehlende Information oder gegensätzliche Grundwerte zugrunde?) und viertens nach den Auswirkungen (Wer trägt Kosten, Risiken oder Nutzen? Welche Folgen hat der Konflikt für Zusammenhalt und Umwelt?). Für deine eigene Recherche und Präsentation in der Klasse bietet es sich an, aktuelle Regionalzeitungen, Ratsprotokolle und Stellungnahmen von Verbänden gegenüberzustellen."
+    ],
+    "takeaway": "Eine systematische Konfliktanalyse klärt Streitgegenstand, Konfliktparteien, tiefere Ursachen und Auswirkungen – erst diese Ordnung bereitet faire Bewertungen und sachliche Präsentationen vor.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-politisches-system", "bpb-kriege-konflikte"],
+    "quiz": {
+      "question": "Warum sind gesellschaftliche Konflikte in einer offenen Demokratie grundsätzlich normal und oft sogar hilfreich?",
+      "answer": "Weil sie unterschiedliche Interessen sichtbar machen und gewaltfreie Lösungen sowie gerechte Kompromisse ermöglichen",
+      "wrong": [
+        "Weil in einer Demokratie immer die lauteste Person ohne Regeln ihren Willen durchsetzt",
+        "Weil Konflikte erst entstehen dürfen, wenn das Parlament jede Diskussion verboten hat"
+      ],
+      "explanation": "Demokratie unterdrückt Konflikte nicht wie eine Diktatur, sondern regelt sie offen über Argumente, Abstimmungen und faire Verfahren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bausteine einer Konfliktanalyse an einem Beispiel ordnen",
+      "instruction": "Ordne jede Aussage aus dem Beispielkonflikt „Neuer Windpark am Gemeinderand“ dem richtigen Analysebaustein zu.",
+      "materialLabel": "Fallbeispiel zur Konfliktanalyse",
+      "material": "Eine bayerische Marktgemeinde plant drei neue Windräder auf einem Höhenrücken. Ein Teil der Bürgerschaft und ein lokales Unternehmen begrüßen günstigen Ökostrom und Pachteinnahmen; eine Bürgerinitiative fürchtet Schattenwurf, Eingriffe ins Landschaftsbild und Folgen für Greifvögel.",
+      "categories": [
+        "Streitgegenstand & Parteien",
+        "Ursachen des Konflikts",
+        "Auswirkungen & Konfliktfolgen"
+      ],
+      "entries": [
+        {
+          "text": "Geplanter Bau von drei Windrädern zwischen Gemeinderat/Energiegenossenschaft und einer Anwohnerinitiative",
+          "target": 0,
+          "feedback": "Hier sind der konkrete Auslöser und die beiden Hauptakteure eindeutig benannt."
+        },
+        {
+          "text": "Gegensätzliche Interessen und Werte: Klimaschutz & Einnahmen vs. Landschaftsschutz & Sorge vor Lärm",
+          "target": 1,
+          "feedback": "Gesellschaftliche Konflikte entstehen häufig, wenn zwei an sich nachvollziehbare Ziele am selben Ort zusammenstoßen."
+        },
+        {
+          "text": "Geringes Vertrauen durch späte Information der Nachbarschaft vor den ersten Planungsbeschlüssen",
+          "target": 1,
+          "feedback": "Mangelnde Beteiligung im Vorfeld verstärkt Missverständnisse und Verhärtung deutlich."
+        },
+        {
+          "text": "Hitze in Bürgerversammlungen, Verzögerung der Energiewende vor Ort oder rechtliche Klageverfahren",
+          "target": 2,
+          "feedback": "Verfahrensdauer und Atmosphäre im Dorf zählen zu den unmittelbaren Auswirkungen des Konflikts."
+        },
+        {
+          "text": "Mögliche Pachteinnahmen für Kitas und Straßen oder umgekehrt Verlust an Erholungswert am Waldrand",
+          "target": 2,
+          "feedback": "Konflikte verteilen Nutzen und Belastungen auf verschiedene Gruppen oft unterschiedlich."
+        }
+      ],
+      "conclusion": "Wer Streitgegenstand, Parteien, Ursachen und Auswirkungen sauber trennt, behält bei jeder Recherche und Präsentation den roten Faden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die vier Kernfragen einer Konfliktanalyse und wende sie kurz auf das Fallbeispiel „Neuer Windpark“ an.",
+        "hints": [
+          "Frage nach Gegenstand, Parteien, Ursachen und Auswirkungen.",
+          "Achte auf sachliche Sprache ohne Vorverurteilung."
+        ],
+        "model": "Die vier Kernfragen lauten: Worum geht es (Gegenstand), wer ist beteiligt (Parteien), warum entsteht der Streit (Ursachen) und was folgt daraus (Auswirkungen)? Beim Beispiel Windpark geht es um drei geplante Anlagen auf einem Höhenrücken; die Parteien sind Gemeinderat und Projektträger auf der einen Seite sowie die Bürgerinitiative auf der anderen. Ursachen sind unterschiedliche Prioritäten zwischen Klimaschutz und regionaler Energie gegen Natur- und Landschaftsschutz sowie Sorge um Mitsprache; Auswirkungen betreffen sowohl mögliche Steuereinnahmen und CO₂-Einsparung als auch Spannungen im Ort und Belastungen für Anwohnende.",
+        "criteria": [
+          "Alle vier Analyseschritte (Gegenstand, Parteien, Ursachen, Auswirkungen) sind genannt.",
+          "Die Schritte sind schlüssig auf das Fallbeispiel übertragen.",
+          "Beide Konfliktseiten werden fair wiedergegeben."
+        ]
+      },
+      "2": {
+        "prompt": "Bereite eine dreiminütige Klassenpräsentation zu einem aktuellen gesellschaftlichen Konflikt aus deiner Recherche vor (z. B. Wohnraum, Schulweg, Streik oder Bauprojekt). Gliedere deinen Vortrag nachvollziehbar und benenne zwei Quellentypen, auf die du dich stützt.",
+        "hints": [],
+        "model": "Gliederung für eine Präsentation: 1. Einstieg mit aktuellem Anlass und Kernfrage (30 Sekunden), 2. Fakten und Akteure (Wer fordert was? – gestützt auf z. B. amtliche Gemeindedaten und überregionale Qualitätsmedien), 3. Tiefe Ursachen und Auswirkungen anhand eines Schaubilds (1 Minute), 4. Gegenüberstellung zweier gegensätzlicher Sichtweisen und offene Diskussionsfrage an die Klasse (1 Minute). Als Quellen eignen sich etwa Originalstellungnahmen der beteiligten Verbände/Behörden sowie geprüfte Berichte öffentlich-rechtlicher Medien oder der Bundeszentrale für politische Bildung.",
+        "criteria": [
+          "Eine klare zeitliche oder inhaltliche Vortragsgliederung ist erkennbar.",
+          "Zwei seriöse, verschiedene Quellentypen (z. B. Primärstellungnahme und Qualitätsmedium) sind benannt.",
+          "Ursachen, Auswirkungen und Perspektiven stehen im Zentrum der Gliederung."
+        ]
+      }
+    },
+    "figures": ["konfliktanalyse-modell"]
+  },
+  {
+    "id": "gpg9-konflikt-perspektiven",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Perspektivenwechsel und begründetes Urteil",
+    "period": "Urteilsbildung · Gegenwart",
+    "intro": "Wie du in gesellschaftlichen Konflikten zwischen überprüfbaren Fakten (Sachurteil) und deiner eigenen Stellungnahme nach Werten (Werturteil) unterscheidest.",
+    "paragraphs": [
+      "Wer sich zu einem gesellschaftlichen Konflikt eine eigene Meinung bildet, stolpert oft über zwei Fallen: Entweder übernimmt man unkritisch das Urteil der eigenen Gruppe, oder man verwechselt bloße Behauptungen mit belegten Tatsachen. In Politik und Gesellschaft trennt man deshalb zwischen dem Sachurteil und dem Werturteil. Ein Sachurteil beantwortet auf Basis nachprüfbarer Daten und Gesetze, was tatsächlich der Fall ist und welche Folgen eintreten (z. B.: „Wie viele Wohnungen fehlen, wie hoch sind die Kosten, welche Gesetze gelten?“).",
+      "Erst auf dieser Grundlage folgt das Werturteil: Es wägt mithilfe klar genannter Maßstäbe wie Gerechtigkeit, Freiheit, Nachhaltigkeit, Gemeinwohl oder Grundrechtsschutz ab, welche Lösung besser oder verantwortbarer erscheint. Damit dein Werturteil überzeugt, solltest du vorher die Perspektive der Gegenseite ernsthaft einnehmen, ihr stärkstes Argument anerkennen und anschließend begründen, warum deine eigene Abwägung überwiegt. So entstehen faire Debatten und tragfähige Kompromisse."
+    ],
+    "takeaway": "Gute politische Urteile trennen überprüfbare Fakten (Sachurteil) von begründeten Werte-Abwägungen (Werturteil) und prüfen dabei immer zuerst das stärkste Gegenargument der anderen Seite.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-politisches-system"],
+    "quiz": {
+      "question": "Was unterscheidet ein politisches Werturteil von einem Sachurteil?",
+      "answer": "Es bewertet eine Streitfrage nach Maßstäben wie Gerechtigkeit, gestützt auf geprüfte Fakten",
+      "wrong": [
+        "Beim Werturteil muss man keinerlei Gründe oder Fakten nennen, weil jede Meinung gleich richtig ist",
+        "Ein Sachurteil drückt persönliche Gefühle aus, während ein Werturteil nur Zahlen aus Tabellen liest"
+      ],
+      "explanation": "Sachurteile klären Ursache, Wirkung und Rechtslage; Werturteile machen transparent, welche Werte oder Interessen man warum höher gewichtet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sachurteile, Perspektiven und Werturteile unterscheiden",
+      "instruction": "Ordne die fünf Aussagen aus einer Debatte um autofreie Innenstädte richtig zu.",
+      "categories": [
+        "Überprüfbares Sachurteil",
+        "Perspektive einer Gruppe",
+        "Begründetes Werturteil"
+      ],
+      "entries": [
+        {
+          "text": "Messstationen zeigen an Werktagen in der engen Einkaufsstraße erhöhte Stickstoffdioxid- und Lärmwerte",
+          "target": 0,
+          "feedback": "Messwerte und belegbare Daten bilden die Grundlage eines überprüfbaren Sachurteils."
+        },
+        {
+          "text": "Handwerker und Familien vom Dorf befürchten, schwere Einkäufe ohne Auto nicht transportieren zu können",
+          "target": 1,
+          "feedback": "Alltagspraktische Sorgen einzelner betroffener Gruppen müssen bei jeder Abwägung ernst genommen werden."
+        },
+        {
+          "text": "Fußgängerinnen, Kinder und Gastronomie wünschen sich ruhige, sichere Aufenthaltsflächen ohne Abgase",
+          "target": 1,
+          "feedback": "Auch das Bedürfnis nach Sicherheit und Aufenthaltsqualität beschreibt eine nachvollziehbare Perspektive."
+        },
+        {
+          "text": "Weil Gesundheitsschutz und sichere Schulwege schwerer wiegen als Parken direkt vor dem Laden, halte ich eine Fußgängerzone mit Lieferzeiten für richtig",
+          "target": 2,
+          "feedback": "Hier wird ein klares Kriterium (Gesundheit, Sicherheit) gegen Bequemlichkeit abgewogen und eine begründete Position gewählt."
+        },
+        {
+          "text": "Durch eine neue Buslinie stieg die Fahrgastzahl auf dieser Strecke im ersten Jahr um rund ein Fünftel",
+          "target": 0,
+          "feedback": "Beobachtbare Entwicklungen und Zählungen zählen zum Sachurteil."
+        }
+      ],
+      "conclusion": "Wer Sachurteil, Fremdperspektive und eigenes Werturteil auseinanderhält, argumentiert überzeugend statt nur Parolen zu wiederholen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Sachurteil und Werturteil und beschreibe am Thema „Tempolimit oder kostenlose Öffis“, wie ein fairer Perspektivenwechsel gelingt.",
+        "hints": [
+          "Nenne typische Faktenfragen (Sachurteil) und Wertmaßstäbe (Werturteil).",
+          "Formuliere mindestens zwei gegensätzliche Blickwinkel."
+        ],
+        "model": "Ein Sachurteil prüft überprüfbare Fakten, zum Beispiel wie viel CO₂ oder Unfallrisiko sinkt und welche Kosten für Busse und Bahnen entstehen. Ein Werturteil entscheidet anschließend mithilfe von Maßstäben wie Klimaschutz, sozialer Gerechtigkeit oder individueller Freiheit, welche Politik vorzuziehen ist. Für einen Perspektivenwechsel prüft man etwa die Sicht von Pendlerinnen auf dem Land ohne Busanschluss ebenso sorgfältig wie die von Jugendlichen und Städterinnen mit hoher Verkehrsbelastung.",
+        "criteria": [
+          "Sachurteil und Werturteil sind begrifflich präzise getrennt.",
+          "Konkrete Faktenfragen vs. Wertmaßstäbe sind am Beispiel veranschaulicht.",
+          "Ein fairer Perspektivenwechsel ist erkennbar."
+        ]
+      },
+      "2": {
+        "prompt": "Nimm ein Werturteil zu folgender Frage: „Sollen Städte ihre historischen Altstädte tagsüber weitgehend für private Autos sperren?“ Nenne zuerst das stärkste Gegenargument und begründe dann dein eigenes Urteil.",
+        "hints": [],
+        "model": "Das stärkste Argument gegen eine Sperrung lautet, dass Menschen mit Mobilitätseinschränkungen, ältere Bewohnerinnen, Handwerksbetriebe und Bewohner ohne nahen Bahnhof auf erreichbare Zufahrten angewiesen sind und Geschäfte sonst Kunden an Einkaufszentren auf der grünen Wiese verlieren könnten. Trotzdem befürworte ich eine weitgehende Beruhigung historischer Innenstädte, weil Gesundheitsschutz, sichere Wege für Kinder und hohe Aufenthaltsqualität für alle Bewohner Vorrang vor dem privaten Pkw-Durchgangsverkehr haben – vorausgesetzt, Handwerker, Lieferdienste, Menschen mit Behinderung und ein guter Busverkehr erhalten verlässliche Ausnahmen und Zufahrtslösungen.",
+        "criteria": [
+          "Das stärkste Gegenargument wird fair gewürdigt, nicht verzerrt.",
+          "Der eigene Wertmaßstab (z. B. Gesundheit, Sicherheit, Aufenthaltsqualität) ist ausdrücklich benannt.",
+          "Ein differenziertes Urteil mit praktischen Bedingungen oder Ausnahmen wird getroffen."
+        ]
+      }
+    },
+    "figures": ["sachurteil-werturteil"]
+  },
+  {
+    "id": "gpg9-migration-ursachen",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Ursachen und Formen von Migration",
+    "period": "Gegenwart",
+    "intro": "Warum Menschen ihre Heimat verlassen, wie sich freiwillige Migration von Flucht unterscheidet und wie Push- und Pull-Faktoren zusammenwirken.",
+    "paragraphs": [
+      "Unter Migration versteht man die dauerhafte oder längerfristige Verlagerung des Lebensmittelpunkts über Gemeindegrenzen oder Staatsgrenzen hinweg. Dabei unterscheidet man wichtige Formen: Bei freiwilliger Arbeits-, Familien- oder Bildungsmigration suchen Menschen etwa einen besseren Arbeitsplatz, ein Studium oder ziehen zu Angehörigen. Bei erzwungener Migration – also Flucht und Vertreibung – verlassen Menschen ihre Heimat, weil Krieg, Bürgerkrieg, politische Verfolgung, Folter, schwere Menschenrechtsverletzungen oder zerstörte Lebensgrundlagen durch Dürren ihr Leben unmittelbar bedrohen; viele bleiben dabei als Binnenvertriebene innerhalb des eigenen Landes oder in Nachbarstaaten.",
+      "Um Ursachen von Migration genau zu analysieren, nutzt man häufig das Modell der Push- und Pull-Faktoren: Push-Faktoren („Drückfaktoren“) treiben Menschen aus dem Herkunftsgebiet fort – etwa Gewalt, Armut, Arbeitslosigkeit, mangelnde medizinische Versorgung oder Klimaschäden. Pull-Faktoren („Ziehfaktoren“) machen bestimmte Zielregionen attraktiv – etwa Frieden, Rechtsstaatlichkeit, Ausbildungschancen, Lohnniveau sowie bereits bestehende Netzwerke von Verwandten. Meist wirken mehrere wirtschaftliche, politische und persönliche Gründe zusammen."
+    ],
+    "takeaway": "Migration entsteht aus einem Zusammenspiel von Push-Faktoren (wie Krieg, Verfolgung, Perspektivlosigkeit oder Klimakrisen) und Pull-Faktoren (wie Sicherheit, Arbeit und Bildung); rechtlich und menschlich sind freiwillige Zuwanderung und erzwungene Flucht klar zu unterscheiden.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-migration", "hanisau-migration", "hanisau-asyl", "gg-art16a"],
+    "quiz": {
+      "question": "Was versteht man in der Migrationsforschung unter „Push-Faktoren“?",
+      "answer": "Ursachen im Herkunftsland wie Krieg, Armut oder Verfolgung, die Menschen zur Abwanderung drängen",
+      "wrong": [
+        "Besonders hohe Löhne, innere Sicherheit und gute Ausbildungschancen in einem neuen Zielland",
+        "Ausschließlich staatliche Werbekampagnen eines Urlaubslandes für Touristinnen und Touristen"
+      ],
+      "explanation": "Push-Faktoren drücken Menschen aus ihrer Heimat fort, während Pull-Faktoren wie Sicherheit oder Arbeitschancen bestimmte Zielländer anziehen."
+    },
+    "labId": "migration-push-pull",
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen der Migration sowie Push- und Pull-Faktoren zuordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils korrekt als Push-Faktor, Pull-Faktor oder Migrationsform ein.",
+      "categories": [
+        "Push-Faktor (Herkunftsraum)",
+        "Pull-Faktor (Zielraum)",
+        "Form der Migration (Flucht vs. Arbeits-/Bildungsmigration)"
+      ],
+      "entries": [
+        {
+          "text": "Bombardierungen, Verfolgung wegen politischer Überzeugung oder anhaltende Dürre zerstören die Lebensgrundlage",
+          "target": 0,
+          "feedback": "Gewalt, Unfreiheit und Existenzverlust gehören zu den stärksten Push-Faktoren."
+        },
+        {
+          "text": "Rechtssicherheit, funktionierende Schulen für Kinder und gesuchte Fachkräftestellen",
+          "target": 1,
+          "feedback": "Schutz, gute Bildung und berufliche Perspektiven wirken als Pull-Faktoren."
+        },
+        {
+          "text": "Eine Familie flieht vor einem Bürgerkrieg zuerst in ein Nachbarland (erzwungene Flucht)",
+          "target": 2,
+          "feedback": "Weltweit bleibt die Mehrheit von Flüchtlingen zunächst in Nachbarregionen ihres Herkunftslandes."
+        },
+        {
+          "text": "Eine ausgebildete Pflegekraft bewirbt sich gezielt mit Arbeitsvisum in einem bayerischen Krankenhaus",
+          "target": 2,
+          "feedback": "Hier handelt es sich um geplante, legale Arbeitsmigration."
+        },
+        {
+          "text": "Bereits vor Ort lebende Verwandte erleichtern Neuankömmlingen Wohnungssuche und Orientierung",
+          "target": 1,
+          "feedback": "Netzwerke von Familie oder Landsleuten erklären oft, warum bestimmte Städte als Ziel gewählt werden."
+        },
+        {
+          "text": "Hohe Jugendarbeitslosigkeit und Korruption lassen jungen Menschen kaum Aussicht auf ein eigenes Auskommen",
+          "target": 0,
+          "feedback": "Fehlende wirtschaftliche Zukunft verstärkt bei vielen jungen Erwachsenen den Auswanderungsdruck."
+        }
+      ],
+      "conclusion": "Wer Migration verstehen will, schaut zuerst auf die Not oder Ziele der Menschen im Herkunftsland – und unterscheidet sauber zwischen Flucht vor Gefahr und Arbeitszuwanderung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mithilfe von Beispielen den Unterschied zwischen freiwilliger Migration und Flucht sowie zwischen Push- und Pull-Faktoren.",
+        "hints": [
+          "Gib ein Beispiel für geplante Arbeits- oder Bildungsmigration und eines für Schutzsuchende.",
+          "Ordne jedem Begriffspaar konkrete Lebensumstände zu."
+        ],
+        "model": "Bei freiwilliger Migration entscheidet sich jemand etwa für eine Ausbildung oder Arbeitstelle in einem anderen Land, während Menschen auf der Flucht ihr Land verlassen müssen, weil Krieg, Verfolgung oder Existenznot ihr Leben bedrohen. Push-Faktoren wie Bomben, politische Unterdrückung, extreme Armut oder Ernteausfälle drängen Menschen aus der Heimat fort; Pull-Faktoren wie Frieden, Rechtsstaatlichkeit, Lohnarbeit und familiäre Kontakte machen Zielländer attraktiv.",
+        "criteria": [
+          "Freiwillige Migration und erzwungene Flucht sind präzise unterschieden.",
+          "Push- und Pull-Faktoren sind mit konkreten Beispielen erklärt.",
+          "Das Zusammenspiel beider Seiten wird verständlich."
+        ]
+      },
+      "2": {
+        "prompt": "Teste im Migrations-Labor, wie stark Entwicklungszusammenarbeit und Friedenspolitik (Senkung der Push-Faktoren) im Vergleich zu bloßer Abschottung wirken. Begründe deine Beobachtung.",
+        "hints": [],
+        "model": "Wenn im Herkunftsland akuter Krieg, Verfolgung oder Hunger herrschen, ist der Druck zur Flucht so groß, dass selbst strenge Kontrollen an Grenzen Menschen nicht dauerhaft abhalten, sondern oft nur auf gefährlichere Routen und Schlepper ausweichen lassen. Wer hingegen Krisenursachen durch Diplomatie, fairen Handel, Katastrophenhilfe und Ausbildung vor Ort mildert, verbessert das Leben der Menschen in ihrer Heimat und verringert langfristig den Wanderungsdruck spürbar. Gleichzeitig braucht es im Zielland geordnete Regeln für humanitären Schutz und reguläre Arbeitsmigration.",
+        "criteria": [
+          "Die Grenzen reiner Abschottung bei hohem Push-Druck werden realistisch erkannt.",
+          "Die langfristige Wirkung von Ursachenbekämpfung vor Ort ist erläutert.",
+          "Ein ausgewogenes Urteil zwischen humanitärer Verantwortung und Ordnung wird getroffen."
+        ]
+      }
+    },
+    "figures": ["push-pull-migration"]
+  },
+  {
+    "id": "gpg9-migration-politik-region",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Migrationspolitik: Entscheidungen von EU bis Kommune",
+    "period": "Gegenwart",
+    "intro": "Wie Zuständigkeiten von der Europäischen Union über Bund und Freistaat Bayern bis in Landkreise und Gemeinden greifen und welche Chancen wie Herausforderungen entstehen.",
+    "paragraphs": [
+      "Politische Entscheidungen zu Migration und Asyl verteilen sich auf mehrere Ebenen: Auf europäischer Ebene regelt das Gemeinsame Europäische Asylsystem (GEAS) den Außengrenzschutz, verbindliche Solidaritätsregeln zwischen den Mitgliedstaaten und die Zuständigkeit für Asylanträge: Seit Juni 2026 gilt dafür die EU-Verordnung für Asyl- und Migrationsmanagement (Verordnung (EU) 2024/1351), die das frühere Dublin-Verfahren für neue Anträge abgelöst hat (Dublin-Regeln gelten nur noch für zuvor gestellte Anträge). Auf Bundesebene entscheidet das Bundesamt für Migration und Flüchtlinge (BAMF) im gesetzlichen Rahmen – etwa nach Artikel 16a des Grundgesetzes, der Genfer Flüchtlingskonvention oder dem Fachkräfteeinwanderungsgesetz – über Schutzstatus und Aufenthaltserlaubnis.",
+      "Die praktische Aufnahme und Alltagsgestaltung findet jedoch vor Ort in Bayern und den Kommunen statt: Der Freistaat organisiert Erstaufnahme und Verteilung auf die Regierungsbezirke; Landkreise, Städte und Gemeinden stellen Unterkünfte, Kitaplätze, Schulklassen und Verwaltung bereit. Für unsere alternde Gesellschaft bringt Migration wichtige Chancen: Sie mildert den Fachkräftemangel in Pflege, Handwerk, Gastronomie und Technik, bringt kulturelle Vielfalt und neue Initiativen. Gleichzeitig entstehen reale Herausforderungen, wenn Kommunen bei Wohnraum, Lehrkräften, Kitas und Sprachkursen an Kapazitätsgrenzen stoßen und Ängste in der Bevölkerung durch fehlende Begegnung wachsen."
+    ],
+    "takeaway": "Migrationspolitik reicht von EU-Verträgen und BAMF-Verfahren bis in bayerische Landkreise und Schulen – dort liegen sowohl Chancen gegen den Fachkräftemangel als auch konkrete Aufgaben bei Wohnraum, Bildung und sozialem Miteinander.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bamf-start", "bpb-migration", "stmas-bayern", "gg-art16a", "statistik-bayern"],
+    "quiz": {
+      "question": "Welche staatliche Aufgabe übernehmen bayerische Städte, Gemeinden und Landkreise in der Migrationspolitik vor allem?",
+      "answer": "Sie organisieren die örtliche Unterbringung, Kita- und Schulplätze sowie Teilhabe und Unterstützung im Alltag",
+      "wrong": [
+        "Jeder einzelne Gemeinderat beschließt völlig allein über die Außengrenzen der gesamten Europäischen Union",
+        "Die Gemeinden entscheiden eigenmächtig anstelle des BAMF über bundesweite Asylgesetze"
+      ],
+      "explanation": "Während EU und Bund Gesetze und Asylverfahren regeln, tragen Länder und Kommunen vor Ort die konkrete Verantwortung für Unterkunft, Bildung und Integration."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Entscheidungsebenen, Chancen und Herausforderungen unterscheiden",
+      "instruction": "Ordne die fünf Aussagen der zuständigen politischen Ebene beziehungsweise den Chancen und Herausforderungen zu.",
+      "categories": [
+        "EU- und Bundesebene (Recht & Verfahren)",
+        "Region / Kommune vor Ort",
+        "Chancen vs. Herausforderungen"
+      ],
+      "entries": [
+        {
+          "text": "Das BAMF prüft Asylanträge nach Grundgesetz und Flüchtlingskonvention; der Bund regelt Fachkräfteeinwanderung",
+          "target": 0,
+          "feedback": "Aufenthaltsrechtliche Statusentscheidungen und Gesetze liegen bei Bund und EU."
+        },
+        {
+          "text": "Landratsamt und Kommune richten Unterkünfte ein und organisieren Plätze in Kitas sowie Schulen",
+          "target": 1,
+          "feedback": "Hier spüren Familien, Schulen und Ehrenamtliche unmittelbar, wie gut Planung und Mittelausstattung greifen."
+        },
+        {
+          "text": "Bezahlbarer Wohnraum, Kinderbetreuung und Lehrkräfte werden in schnell wachsenden Gemeinden knapp",
+          "target": 2,
+          "feedback": "Überlastete kommunale Infrastruktur gehört zu den drängendsten Herausforderungen vor Ort."
+        },
+        {
+          "text": "Zuwanderer besetzen offene Ausbildungs- und Arbeitsstellen in Pflege, Bau und Handwerk",
+          "target": 2,
+          "feedback": "Angesichts der Alterspyramide bietet erfolgreiche Arbeitsmarktintegration eine zentrale Chance für die Region."
+        },
+        {
+          "text": "Gemeinsame EU-Regeln zu Außengrenzen, Rettung auf See und Verteilung von Schutzsuchenden",
+          "target": 0,
+          "feedback": "Ohne europäische Abstimmung geraten einzelne Staaten schnell in Überlastung."
+        }
+      ],
+      "conclusion": "Gute Migrationspolitik gelingt nur im Zusammenspiel: klare und faire Regeln auf EU- und Bundesebene sowie ausreichend Ressourcen für die Kommunen vor Ort."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Aufgabenverteilung zwischen EU/Bund und deiner Region bei Migration und stelle je zwei Chancen und zwei Herausforderungen für unsere Gesellschaft gegenüber.",
+        "hints": [
+          "Ordne Asylrecht/BAMF und örtliche Unterbringung/Schule den passenden Ebenen zu.",
+          "Beziehe dich bei Chancen auf Demographie und Fachkräfte, bei Herausforderungen auf Infrastruktur und Zusammenhalt."
+        ],
+        "model": "EU und Bund legen durch das Asylrecht, das Fachkräfteeinwanderungsgesetz und BAMF-Prüfungen fest, wer Schutz oder ein Arbeitsvisum erhält. Länder und Kommunen vor Ort sorgen für Unterkünfte, Kitaplätze, Schulen und Begleitung im Alltag. Chancen liegen in der Gewinnung dringend benötigter Fachkräfte und Auszubildender angesichts des demographischen Wandels sowie in kultureller Bereicherung. Herausforderungen sind Engpässe bei bezahlbarem Wohnraum, Lehrkräften und Sprachkursen sowie das Überwinden von Vorurteilen und Ausgrenzung.",
+        "criteria": [
+          "Aufgabenteilung EU/Bund vs. Bayern/Kommune ist sachlich richtig beschrieben.",
+          "Zwei Chancen für Gesellschaft und Wirtschaft sind nachvollziehbar benannt.",
+          "Zwei konkrete Herausforderungen vor Ort werden realistisch beschrieben."
+        ]
+      },
+      "2": {
+        "prompt": "Viele bayerische Bürgermeisterinnen und Bürgermeister fordern mehr Geld und Planungssicherheit von Bund und Land bei der Aufnahme Geflüchteter. Prüfe, warum gerade die kommunale Ebene für den Erfolg von Integration entscheidend ist.",
+        "hints": [],
+        "model": "Während Gesetze am Schreibtisch in Berlin oder Brüssel beschlossen werden, entscheidet sich im Klassenzimmer, auf dem Wohnungsmarkt, beim Kinderarzt und im Sportverein einer Gemeinde, ob Zusammenleben gelingt. Fehlen dort Sprachlehrkräfte, Sozialarbeiter oder bezahlbare Wohnungen, wachsen Überforderung auf allen Seiten und Unmut in der Bevölkerung, obwohl viele Ehrenamtliche helfen wollen. Verlässliche Finanzierung und frühzeitige Information der Kommunen sind deshalb unverzichtbar.",
+        "criteria": [
+          "Die Alltagsrelevanz kommunaler Einrichtungen (Schule, Wohnen, Vereine) ist klar erklärt.",
+          "Folgen fehlender Mittel vor Ort (Überlastung, Spannungen) werden benannt.",
+          "Die Notwendigkeit besserer Abstimmung zwischen Bund, Land und Kommunen ist begründet."
+        ]
+      }
+    },
+    "figures": ["migration-mehrebenen"]
+  },
+  {
+    "id": "gpg9-integration-sprache-beruf",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Sprachliche und berufliche Herausforderungen bei der Integration",
+    "period": "Gegenwart",
+    "intro": "Warum der Spracherwerb und der Einstieg in Ausbildung oder Beruf oft mit großen Hürden verbunden sind und was für erfolgreiche Integration nötig ist.",
+    "paragraphs": [
+      "Integration ist kein einseitiger Vorgang, sondern ein gegenseitiger Prozess: Zugewanderte bringen Bereitschaft ein, Sprache, Regeln und Alltagsgepflogenheiten zu lernen; die aufnehmende Gesellschaft öffnet Türen durch faire Chancen, Offenheit und klare Wege. Die größte Hürde am Anfang ist fast immer die Sprache: Im Alltag genügen einfache Grundsätze nach einigen Monaten – doch für das Bestehen einer Schulprüfung, das Verstehen von Sicherheitsanweisungen im Betrieb oder den Unterricht in der Berufsschule braucht es komplexe Fachsprache.",
+      "Eng damit verknüpft sind berufliche Herausforderungen: Viele Migrantinnen und Migranten haben in ihren Herkunftsländern bereits eine Schule abgeschlossen oder Jahre im Handwerk, Gesundheitswesen oder Büro gearbeitet, doch ihre Zeugnisse und Abschlüsse sind in Deutschland ohne formale Prüfung oft nicht direkt anerkannt. Zudem gelten für Asylbewerberinnen je nach Verfahren zunächst Wartefristen oder Einschränkungen bei der Arbeitserlaubnis; viele kennen das deutsche System der dualen Ausbildung nicht und müssen parallel zu Sprachkursen auch familiäre Sorgen oder unsichere Aufenthaltsperspektiven bewältigen. Manchmal erschweren außerdem Vorurteile bei der Bewerbung den ersten Schritt ins Praktikum."
+    ],
+    "takeaway": "Sprache – insbesondere Fach- und Bildungssprache – sowie die Anerkennung von Abschlüssen, rechtliche Arbeitserlaubnis und Kenntnis des dualen Ausbildungssystems zählen zu den größten sprachlichen und beruflichen Hürden bei der Integration.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "hanisau-integration", "anerkennung", "bamf-integrationskurse", "bpb-migration"],
+    "quiz": {
+      "question": "Warum finden qualifizierte Zugewanderte trotz Berufserfahrung aus ihrem Heimatland oft nicht sofort eine passende Stelle in Deutschland?",
+      "answer": "Ausländische Abschlüsse müssen erst geprüft und anerkannt werden, zudem fehlen anfangs häufig fachsprachliche Deutschkenntnisse",
+      "wrong": [
+        "In Deutschland ist es allen Menschen mit ausländischem Pass grundsätzlich verboten, im Handwerk zu arbeiten",
+        "Andere Länder kennen überhaupt keine Schulen, Werkstätten oder Ausbildungsberufe"
+      ],
+      "explanation": "Anerkennungsverfahren, Nachschulungen an deutsche Standards sowie berufsbezogene Fachsprache brauchen Zeit und gezielte Beratung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sprachliche und berufliche Hürden sowie passende Lösungen verknüpfen",
+      "instruction": "Ordne die fünf Alltagshürden bei der Integration den passenden Herausforderungen und Lösungswegen zu.",
+      "categories": [
+        "Sprachliche Herausforderung",
+        "Berufliche / rechtliche Hürde",
+        "Gegenseitiger Beitrag zum Gelingen"
+      ],
+      "entries": [
+        {
+          "text": "Alltagsdeutsch reicht zwar zum Einkaufen, nicht aber für Sicherheitsregeln und Fachbegriffe in der Berufsschule",
+          "target": 0,
+          "feedback": "Der Sprung von Alltagssprache zur Fachsprache (z. B. B2-Niveau) ist eine der anspruchsvollsten Aufgaben."
+        },
+        {
+          "text": "Ein gelernter Elektriker muss sein ausländisches Zeugnis erst auf Gleichwertigkeit prüfen und ergänzen lassen",
+          "target": 1,
+          "feedback": "Das offizielle Anerkennungsverfahren schützt Qualitätsstandards und eröffnet Zugang zum gelernten Beruf."
+        },
+        {
+          "text": "Unklarheit über Ausbildungsabläufe (duale Ausbildung) oder rechtliche Wartefristen bis zur Arbeitserlaubnis",
+          "target": 1,
+          "feedback": "Komplexe Regeln und lange Wartezeiten ohne Beschäftigung verzögern das Ankommen erheblich."
+        },
+        {
+          "text": "Unvertraute Schriftsysteme oder traumatische Fluchterfahrungen erschweren konzentriertes Lernen am Nachmittag",
+          "target": 0,
+          "feedback": "Zweit- oder Drittschrifterwerb und psychische Belastungen erfordern geduldige, passgenaue Sprachförderung."
+        },
+        {
+          "text": "Betriebe bieten Praktika in einfacher Sprache an; Zugewanderte nutzen konsequent Sprachkurse und Lernangebote",
+          "target": 2,
+          "feedback": "Integration gelingt am besten dort, wo Eigeninitiative und offene Chancen in Betrieben und Klassen zusammenkommen."
+        }
+      ],
+      "conclusion": "Sprachförderung, zügige Arbeitsaufnahme und faire Praktikumsplätze greifen direkt ineinander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle zwei sprachliche und zwei berufliche Herausforderungen dar, vor denen Migrantinnen und Migranten bei der Integration in Deutschland stehen.",
+        "hints": [
+          "Unterscheide Alltagssprache von beruflicher Fachsprache.",
+          "Denke an Anerkennung von Abschlüssen, das duale Ausbildungssystem oder Arbeitserlaubnis."
+        ],
+        "model": "Sprachlich müssen Zugewanderte erstens nicht nur Alltagsdeutsch lernen, sondern auch anspruchsvolle Schul- und Fachsprache für den Beruf beherrschen, und zweitens teils ein völlig neues Schriftsystem oder Lernen neben der Arbeit meistern. Beruflich stehen sie erstens oft vor dem Problem, dass ausländische Schul- oder Berufsabschlüsse erst formal anerkannt werden müssen, und zweitens vor rechtlichen Wartefristen, Vorurteilen oder Unkenntnis über das deutsche System aus dualer Ausbildung und Berufsschule.",
+        "criteria": [
+          "Zwei konkrete sprachliche Herausforderungen sind beschrieben.",
+          "Zwei konkrete berufliche bzw. rechtliche Hürden sind benannt.",
+          "Die enge Verbindung von Sprache und beruflichem Einstieg wird deutlich."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Handwerksmeister überlegt: „Ich würde ja einen jungen Geflüchteten in meiner Werkstatt einstellen, aber mein Team hat Angst vor Sprachproblemen.“ Entwirf einen konkreten Plan, wie ein Einstieg trotzdem gelingen kann.",
+        "hints": [],
+        "model": "Der Meister könnte zunächst mit einem zweiwöchigen Praktikum starten, bei dem Werkzeuge mit kurzen Bild- und Wortkarten zweisprachig beschriftet werden und ein erfahrener Geselle als Pate zur Seite steht. Begleitend besucht der Jugendliche einen Berufssprachkurs oder eine Berufsintegrationsklasse, während über das Jobcenter oder die Handwerkskammer Zuschüsse zur Einstiegsqualifizierung genutzt werden können. Im Arbeitsalltag zeigen sich Handgriffe oft direkt am Werkstück – so wächst gleichzeitig die Fachsprache, und der Betrieb gewinnt einen dringend gesuchten zukünftigen Auszubildenden.",
+        "criteria": [
+          "Die Sorge des Betriebs wird praxisnah aufgegriffen statt abgetan.",
+          "Konkrete Werkzeuge im Betrieb (Praktikum, Pate, begleitender Sprachkurs) sind vorgeschlagen.",
+          "Der gegenseitige Nutzen für Betrieb und Jugendlichen wird sichtbar."
+        ]
+      }
+    },
+    "figures": ["integration-huerden-wege"]
+  },
+  {
+    "id": "gpg9-integration-unterstuetzung",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 4 · GPG M9 LB 4: Lebenswelt",
+    "title": "Unterstützungsmaßnahmen für Integration in der Region",
+    "period": "Gegenwart",
+    "intro": "Welche staatlichen Programme, Beratungsstellen und gesellschaftlichen Initiativen Zugewanderte in Bayern und deiner Region konkret unterstützen.",
+    "paragraphs": [
+      "Damit Integration nicht am Zufall scheitert, greifen in Bayern politische Programme und gesellschaftliches Engagement vor Ort ineinander. Staatlich finanziert und steuert das Bundesamt für Migration und Flüchtlinge (BAMF) Integrationskurse (Sprachkurs plus Orientierungskurs zu Geschichte, Rechtsordnung und Werten) sowie weiterführende Berufssprachkurse. An bayerischen Schulen helfen Deutschklassen und an Berufsschulen spezielle Berufsintegrationsklassen jungen Zugewanderten beim Einstieg in Schulabschluss und Ausbildung. Zusätzlich unterstützen Agentur für Arbeit, Jobcenter und regionale Anerkennungsberatungsstellen beim Übergang in den Beruf.",
+      "Unverzichtbar sind ebenso soziale Beratungsstellen und die Zivilgesellschaft vor Ort: Jugendmigrationsdienste (JMD) begleiten junge Menschen zwischen 12 und 27 Jahren bei Schule, Ausbildung und Alltagsfragen; Kommunen richten Integrationsbeiräte oder Ehrenamtskoordinationen ein. In vielen bayerischen Städten und Landkreisen helfen ehrenamtliche Helferkreise, Nachbarschaftstreffs, Sportvereine, Musikgruppen und Feuerwehren durch Lernpatenschaften, Begleitung zu Behörden und gemeinsame Freizeit. Welche konkreten Stellen in deinem eigenen Landkreis oder deiner Stadt aktiv sind, erfährst du über dein Landratsamt, die Gemeinde-Website oder das Portal der Jugendmigrationsdienste."
+    ],
+    "takeaway": "Integration in der Region stützt sich auf zwei Säulen: staatliche Angebote (wie BAMF-Sprachkurse, bayerische Deutsch- und Berufsintegrationsklassen, JMD und Arbeitsagentur) sowie kommunale und ehrenamtliche Initiativen vor Ort.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bamf-integrationskurse", "jmd", "km-bayern", "stmas-bayern", "anerkennung", "hanisau-integration"],
+    "quiz": {
+      "question": "Welche beiden Bestandteile umfasst ein regulärer Integrationskurs des BAMF?",
+      "answer": "Einen Sprachkurs zum Deutschlernen und einen Orientierungskurs zu Rechtsordnung, Kultur und Geschichte Deutschlands",
+      "wrong": [
+        "Einen medizinischen Erste-Hilfe-Lehrgang sowie eine mehrwöchige Prüfung für den Autoführerschein",
+        "Ausschließlich eine handwerkliche Werkstattprüfung ohne Deutschunterricht und ohne Staatsbürgerkunde"
+      ],
+      "explanation": "Der BAMF-Integrationskurs verbindet Spracherwerb mit Grundwissen über Grundgesetz, Geschichte und das Alltagsleben in Deutschland."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Staatliche und gesellschaftliche Unterstützungsangebote in der Region zuordnen",
+      "instruction": "Ordne die sechs Unterstützungsmaßnahmen jeweils der passenden Säule zu (Staat/Schule vs. Beratung vs. Ehrenamt/Zivilgesellschaft).",
+      "categories": [
+        "Staatliche / schulische Förderung",
+        "Fachberatung & Vermittlung",
+        "Gesellschaft & Ehrenamt vor Ort"
+      ],
+      "entries": [
+        {
+          "text": "BAMF-Integrationskurs und Berufssprachkurs sowie Deutschklassen bzw. Berufsintegrationsklassen in Bayern",
+          "target": 0,
+          "feedback": "Bund und Freistaat stellen durch Sprach- und Schulklassen die systematische Bildungsgrundlage bereit."
+        },
+        {
+          "text": "Agentur für Arbeit und Jobcenter finanzieren Einstiegsqualifizierung oder Weiterbildung",
+          "target": 0,
+          "feedback": "Arbeitsmarktprogramme erleichtern Betrieben und Bewerbern den direkten Start."
+        },
+        {
+          "text": "Jugendmigrationsdienst (JMD) hilft jungen Zugewanderten individuell bei Bewerbungen und Alltagsfragen",
+          "target": 1,
+          "feedback": "JMD-Fachkräfte beraten kostenfrei rund um Schule, Berufsorientierung und persönliche Probleme."
+        },
+        {
+          "text": "Regionale Beratungsstelle unterstützt beim Übersetzen und Anerkennen ausländischer Berufszeugnisse",
+          "target": 1,
+          "feedback": "Anerkennungsberatung verhindert, dass wertvolle Qualifikationen ungenutzt bleiben."
+        },
+        {
+          "text": "Ehrenamtliche Lernpatinnen üben mit Jugendlichen Deutsch und helfen beim Ausfüllen von Formularen",
+          "target": 2,
+          "feedback": "Persönliche Begleitung durch Ehrenamtliche schließt Lücken, die Behörden allein kaum abdecken können."
+        },
+        {
+          "text": "Sportverein, Freiwillige Feuerwehr oder Jugendtreff binden Neuankömmlinge direkt ins Dorf- oder Stadtleben ein",
+          "target": 2,
+          "feedback": "Alltägliche Begegnung im Verein schafft Freundschaften und Vertrauen auf Augenhöhe."
+        }
+      ],
+      "conclusion": "Kein einzelner Akteur schafft Integration allein – das regionale Zusammenspiel von Kursen, Beratung, Schule und offenem Vereinsleben macht den Unterschied."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei politische (staatliche oder kommunale) und zwei gesellschaftliche (ehrenamtliche) Unterstützungsmaßnahmen für Migrantinnen und Migranten in der Region und beschreibe ihren Nutzen.",
+        "hints": [
+          "Wähle auf staatlicher Seite z. B. BAMF-Kurse, Berufsintegrationsklassen oder JMD/Jobcenter.",
+          "Denke auf gesellschaftlicher Seite an Lernpatenschaften, Helferkreise oder Vereine."
+        ],
+        "model": "Zu den politischen und staatlichen Unterstützungsmaßnahmen gehören erstens BAMF-Integrations- und Berufssprachkurse sowie zweitens bayerische Deutschklassen und Berufsintegrationsklassen an Berufsschulen (ergänzt durch Jugendmigrationsdienste und Anerkennungsberatung), die systematisch Sprache, Abschlüsse und den Weg in Arbeit fördern. Gesellschaftlich wirken erstens ehrenamtliche Helferkreise mit Lernpatenschaften und Behördenbegleitung sowie zweitens Sportvereine, Musikgruppen oder Feuerwehren, weil dort echte Begegnungen, Alltagsdeutsch und Freundschaften vor Ort entstehen.",
+        "criteria": [
+          "Zwei konkrete politische/staatliche Angebote sind richtig beschrieben.",
+          "Zwei gesellschaftliche/ehrenamtliche Angebote vor Ort sind benannt.",
+          "Der jeweilige konkrete Nutzen für sprachliche und berufliche Integration wird erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Stell dir vor, in deiner Klasse oder deinem Sportverein kommt eine Jugendliche aus dem Ausland neu dazu, die noch unsicher Deutsch spricht. Beschreibe, wie du und deine Gruppe konkret helfen könnt und wo trotzdem professionelle Stellen (z. B. JMD oder Schule) nötig bleiben.",
+        "hints": [],
+        "model": "Wir als Klasse oder Verein können von Anfang an offen auf sie zugehen, bei Arbeitsaufträgen oder Spielregeln geduldig in klarem Deutsch erklären, eine Sitznachbarin oder einen Trainingspaten einteilen und sie zu gemeinsamen Pausen oder Freizeitaktionen einladen. So fühlt sie sich willkommen und hört täglich lebendiges Deutsch. Bei aufenthaltsrechtlichen Fragen, der Zeugnisanerkennung, gezieltem DaZ-Unterricht oder der Ausbildungsfinanzierung stößt unser Alltagshilfsangebot jedoch an Grenzen – dafür braucht es verlässlich geschulte Lehrkräfte, den Jugendmigrationsdienst und Beratungsstellen in unserer Region.",
+        "criteria": [
+          "Konkrete, realistische Schritte im eigenen Alltag (Schule/Verein) werden benannt.",
+          "Grenzen privater Hilfe werden erkannt und an professionelle Stellen (JMD, Schule, Beratung) verwiesen.",
+          "Eine wertschätzende, realistische Haltung zum Miteinander ist erkennbar."
+        ]
+      }
+    },
+    "figures": ["unterstuetzungsnetz-region"]
+  }
+]

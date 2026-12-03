@@ -1,0 +1,622 @@
+[
+  {
+    "id": "gpg9-wirtschaft-brd-ddr",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "Soziale Marktwirtschaft vs. Planwirtschaft",
+    "period": "1949 bis 1990",
+    "intro": "Wie sich die Wirtschaftsordnungen der Bundesrepublik und der DDR grundlegend unterschieden und welche Vor- und Nachteile beide Systeme im Alltag mit sich brachten.",
+    "paragraphs": [
+      "Mit der deutschen Teilung 1949 entstanden nicht nur zwei Staaten, sondern auch gegensätzliche Wirtschaftsordnungen. In der Bundesrepublik Deutschland entwickelte sich die Soziale Marktwirtschaft, maßgeblich geprägt von Wirtschaftsminister Ludwig Erhard. Hier gehören Unternehmen überwiegend privaten Eigentümerinnen und Eigentümern; Preise und Produktionsmengen bilden sich über Angebot und Nachfrage am Markt. Der Staat greift nicht als zentraler Planer in jeden Betrieb ein, setzt aber rechtliche Regeln für fairen Wettbewerb, Arbeitsrechte und Umweltschutz und sorgt über Steuern sowie Sozialversicherungen für sozialen Ausgleich bei Krankheit, Arbeitslosigkeit und im Alter.",
+      "Die DDR organisierte dagegen eine zentrale Planwirtschaft (Zentralverwaltungswirtschaft). Fabriken, Banken und Geschäfte wurden überwiegend zu Volkseigenen Betrieben (VEB), und staatliche Behörden bestimmten im Fünfjahresplan detailliert Löhne, Preise und Produktionsziele. Beide Systeme hatten spezifische Stärken und Schwächen: Die Soziale Marktwirtschaft ermöglichte hohe Innovationskraft, breiten Wohlstand und eine große Warenvielfalt, kennt aber auch Konjunkturkrisen, Insolvenzen und Arbeitslosigkeit sowie Einkommensunterschiede. Die DDR-Planwirtschaft schützte zunächst Arbeitsplätze und hielt Mieten sowie Grundnahrungsmittel künstlich billig, erstickte jedoch Eigeninitiative, vernachlässigte die Modernisierung der Betriebe und führte zu anhaltender Mangelwirtschaft und hoher Verschuldung."
+    ],
+    "takeaway": "Die Soziale Marktwirtschaft verbindet privaten Wettbewerb und freie Preisbildung mit sozialer Absicherung, während die DDR-Planwirtschaft zwar Arbeitsplätze und Grundpreise staatlich sicherte, langfristig aber an Ineffizienz und Versorgungslücken scheiterte.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-wirtschaft", "hanisau-ddr", "lemo-geteilt-modern"],
+    "quiz": {
+      "question": "Was unterscheidet die Soziale Marktwirtschaft der Bundesrepublik von der Planwirtschaft der DDR am klarsten?",
+      "answer": "Private Unternehmen und freie Preisbildung durch Angebot und Nachfrage – ergänzt um staatlichen Wettbewerbsschutz und Sozialsysteme",
+      "wrong": [
+        "Dass alle Betriebe im Westen ebenfalls Volkseigene Betriebe waren, die einem Fünfjahresplan folgten",
+        "Dass der Staat in der Sozialen Marktwirtschaft alle Preise für Brot und Kleidung im Bundestag festlegt"
+      ],
+      "explanation": "In der Sozialen Marktwirtschaft entscheidet grundsätzlich der Markt über Preise und Produkte; der Staat gibt nur den sozialen und rechtlichen Rahmen vor."
+    },
+    "labId": "systemvergleich-waage",
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale, Stärken und Schwächen beider Wirtschaftsordnungen",
+      "instruction": "Ordne die sechs Aussagen der Sozialen Marktwirtschaft (BRD) oder der Planwirtschaft (DDR) zu.",
+      "categories": [
+        "Soziale Marktwirtschaft (BRD)",
+        "Zentrale Planwirtschaft (DDR)"
+      ],
+      "entries": [
+        {
+          "text": "Preise richten sich nach Angebot und Nachfrage; Betriebe konkurrieren um Kundinnen und Kunden",
+          "target": 0,
+          "feedback": "Wettbewerb und freie Preisbildung schaffen Anreize für neue Produkte und Qualität."
+        },
+        {
+          "text": "Arbeitslosigkeit und Betriebsschließungen bleiben als Risiko bei Konjunkturschwächen möglich",
+          "target": 0,
+          "feedback": "Selbst mit sozialer Sicherung schützt die Marktwirtschaft einzelne Betriebe nicht vor dem Scheitern am Markt."
+        },
+        {
+          "text": "Eine zentrale Behörde legt fest, wie viele Schuhe, Traktoren oder Wohnungen gebaut werden",
+          "target": 1,
+          "feedback": "Fünfjahrespläne steuerten die Produktion von oben herab, konnten auf Wünsche vor Ort aber kaum flexibel reagieren."
+        },
+        {
+          "text": "Recht auf Arbeit und staatlich subventionierte Preise für Miete und Grundnahrungsmittel",
+          "target": 1,
+          "feedback": "Diese soziale Grundsicherung schuf im Alltag Berechenbarkeit, belastete aber den Staatshaushalt schwer."
+        },
+        {
+          "text": "Gewerkschaften und Arbeitgeber verhandeln Löhne eigenständig (Tarifautonomie); soziale Absicherung über Pflichtkassen",
+          "target": 0,
+          "feedback": "Tarifautonomie und Sozialstaat balancieren in der Sozialen Marktwirtschaft wirtschaftliche Freiheit und Schutz."
+        },
+        {
+          "text": "Jahrelange Wartezeiten auf Konsumgüter und fehlende Investitionen in moderne Umwelttechnik",
+          "target": 1,
+          "feedback": "Fehlender Wettbewerb und Devisenmangel ließen viele DDR-Betriebe technisch zurückfallen."
+        }
+      ],
+      "conclusion": "Beide Ordnungen zeigen einen Zielkonflikt zwischen Freiheit, Leistungsanreiz und Sicherheit – die Soziale Marktwirtschaft erwies sich dabei langfristig als deutlich anpassungsfähiger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Soziale Marktwirtschaft (BRD) und Planwirtschaft (DDR) hinsichtlich Eigentum, Preisbildung und je einem Vorteil sowie Nachteil.",
+        "hints": [
+          "Stelle Privateigentum vs. Volkseigentum (VEB) gegenüber.",
+          "Nenne für beide Ordnungen ausdrücklich einen Pluspunkt und eine Kehrseite."
+        ],
+        "model": "In der Sozialen Marktwirtschaft der Bundesrepublik herrschen Privateigentum an Unternehmen und freie Preisbildung durch Angebot und Nachfrage, ergänzt durch staatliche Sozialsysteme; Vorteil sind Innovation, Wohlstand und breites Warenangebot, Nachteil das Risiko von Arbeitslosigkeit und sozialer Ungleichheit. In der Planwirtschaft der DDR gehörten Betriebe als VEB überwiegend dem Staat, der Mengen und Preise zentral festlegte; Vorteil waren sichere Arbeitsplätze und günstige Grundpreise, Nachteil dagegen Mangelwirtschaft, geringe Produktivität und hohe Verschuldung.",
+        "criteria": [
+          "Eigentumsform und Preisbildung sind für beide Systeme korrekt verglichen.",
+          "Mindestens ein Vorteil und ein Nachteil der Sozialen Marktwirtschaft sind genannt.",
+          "Mindestens ein Vorteil und ein Nachteil der DDR-Planwirtschaft sind genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre mithilfe des Systemvergleich-Labors, warum das Wort „sozial“ in „Soziale Marktwirtschaft“ entscheidend ist und wann ein zu starker Eingriff trotzdem schaden könnte.",
+        "hints": [],
+        "model": "Reiner ungezügelter Wettbewerb könnte Kranke, Ältere oder Arbeitslose ohne Einkommen zurücklassen und Monopole entstehen lassen; deshalb greift der Sozialstaat durch Steuern, Arbeitslosen-, Kranken- und Rentenversicherung sowie Kartellgesetze ausgleichend ein. Wenn der Staat allerdings Preise starr vorschreibt, Betriebe mit zu hohen Abgaben erdrückt oder kaum noch Leistungsanreize belässt, verliert die Wirtschaft wie in einer Planwirtschaft an Beweglichkeit und Innovationskraft. Entscheidend ist die Balance zwischen starkem Markt und verlässlichem sozialen Schutz.",
+        "criteria": [
+          "Die Schutzfunktion des „sozialen“ Ausgleichs gegen Marktrisiken wird begründet.",
+          "Grenzen staatlicher Übersteuerung (Leistungsanreize, Bürokratie) werden erkannt.",
+          "Das Gleichgewicht aus Freiheit und sozialer Sicherung ist schlüssig herausgearbeitet."
+        ]
+      }
+    },
+    "figures": ["wirtschaftssysteme-vergleich"]
+  },
+  {
+    "id": "gpg9-demokratie-diktatur-vergleich",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "Demokratie in der BRD und SED-Diktatur in der DDR",
+    "period": "1949 bis 1990",
+    "intro": "Wie sich Freiheit, Wahlen, Medien und Mitbestimmung in der Bundesrepublik von der Einparteienherrschaft in der DDR unterschieden.",
+    "review": "Wiederholung aus GPG 8: In der Bundesrepublik begrenzen Grundgesetz, Gewaltenteilung und unabhängige Gerichte die staatliche Macht.",
+    "paragraphs": [
+      "Politisch standen sich bis 1990 eine parlamentarische Demokratie im Westen und eine sozialistische Diktatur im Osten gegenüber. Im Grundgesetz der Bundesrepublik Deutschland gilt das Prinzip der Volkssouveränität und Gewaltenteilung: Wahlen zum Bundestag, zu den Landtagen und Gemeinderäten sind allgemein, unmittelbar, frei, gleich und geheim; mehrere konkurrierende Parteien werben um Stimmen, eine parlamentarische Opposition kontrolliert die Regierung, und unabhängige Gerichte schützen die einklagbaren Grundrechte bis hin zu Meinungs-, Presse-, Versammlungs- und Reisefreiheit.",
+      "Die DDR bezeichnete sich offiziell zwar ebenfalls als demokratisch, sicherte aber laut Verfassung den Führungsanspruch der Sozialistischen Einheitspartei Deutschlands (SED). Andere zugelassene „Blockparteien“ mussten sich der SED unterordnen. Wahlen erfolgten über eine gemeinsame Einheitsliste, bei der das offene Falten des Stimmzettels ohne Kabine politisch erwartet wurde – echte Auswahl zwischen Regierungsprogrammen gab es nicht. Zeitungen und Fernsehen unterlagen der Zensur, eine unabhängige Verwaltungsgerichtsbarkeit gegen den Staat fehlte, und kritische Jugend- oder Bürgerinitiativen wurden durch Polizei und Stasi verfolgt."
+    ],
+    "takeaway": "Die Bundesrepublik schützt Pluralismus, geheime Auswahlwahlen, Opposition und einklagbare Grundrechte, während die DDR unter der SED-Diktatur Scheinwahlen, Pressezensur und politische Überwachung durchsetzte.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-politisches-system", "klexikon-demokratie", "klexikon-diktatur", "hanisau-ddr"],
+    "quiz": {
+      "question": "Woran zeigte sich konkret, dass Wahlen in der DDR keine freien demokratischen Wahlen waren?",
+      "answer": "Es gab nur eine von der SED gesteuerte Einheitsliste und offenen Druck, auf die geheime Wahlkabine zu verzichten",
+      "wrong": [
+        "Wahlberechtigte durften nur wählen, wenn sie vorher mindestens zehn Jahre im Ausland gelebt hatten",
+        "Die Wahlen fanden alle sechs Monate zwischen acht völlig unabhängigen Oppositionsparteien statt"
+      ],
+      "explanation": "Bei DDR-Volkskammerwahlen standen nur vorgefertigte Einheitslisten zur Abstimmung („Zettelfalten“); Gegenstimmen galten als verdächtig und wurden oft registriert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Demokratie (BRD) und SED-Diktatur (DDR) gegenüberstellen",
+      "instruction": "Ordne jede Beschreibung der parlamentarischen Demokratie in der Bundesrepublik oder der SED-Diktatur in der DDR zu.",
+      "categories": [
+        "Demokratie (Bundesrepublik)",
+        "SED-Diktatur (DDR)"
+      ],
+      "entries": [
+        {
+          "text": "Mehrere konkurrierende Parteien mit echter Opposition und regelmäßigem Regierungswechsel",
+          "target": 0,
+          "feedback": "Parteienvielfalt und echte Abwahlmöglichkeit einer Regierung sind Kernmerkmale einer Demokratie."
+        },
+        {
+          "text": "In der Verfassung festgeschriebene führende Rolle einer einzigen Partei (SED) und geführte Blockparteien",
+          "target": 1,
+          "feedback": "Die SED duldete keine unabhängige Opposition, sondern sicherte ihr Machtmonopol verfassungsrechtlich ab."
+        },
+        {
+          "text": "Unabhängige Presse und das Recht, staatliche Entscheidungen vor Gericht anzufechten",
+          "target": 0,
+          "feedback": "Pressefreiheit und unabhängige Gerichte schützen Bürgerinnen und Bürger vor staatlicher Willkür."
+        },
+        {
+          "text": "Staatliche Lenkung von Zeitungen und Fernsehen („Aktuelle Kamera“) sowie Stasi-Überwachung",
+          "target": 1,
+          "feedback": "Zensierte Medien und das MfS verhinderten eine freie öffentliche Debatte."
+        },
+        {
+          "text": "Ausreisen und Reisen ins westliche Ausland sind stark beschränkt und oft mit Schikanen verbunden",
+          "target": 1,
+          "feedback": "Fehlende Reisefreiheit gehörte zu den schmerzlichsten Alltagseinschränkungen in der DDR."
+        },
+        {
+          "text": "Freie Gewerkschaften, Bürgerinitiativen und Demonstrationen dürfen öffentlich Kritik äußern",
+          "target": 0,
+          "feedback": "Vereinigungs- und Versammlungsfreiheit erlauben gesellschaftlichen Widerspruch ohne staatliche Verfolgung."
+        }
+      ],
+      "conclusion": "Demokratie verlangt freie Auswahl, unabhängige Kontrolle und geschützte Grundrechte – fehlende Opposition und Zensur entlarven eine Scheindemokratie als Diktatur."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Demokratie in der Bundesrepublik und Diktatur in der DDR anhand der Bereiche Wahlen, Medien und Umgang mit Kritik.",
+        "hints": [
+          "Erkläre, was freie, geheime Auswahlwahlen von der Einheitsliste unterscheidet.",
+          "Vergleiche unabhängige Presse und Opposition mit Zensur und MfS."
+        ],
+        "model": "In der Bundesrepublik wählen Bürgerinnen und Bürger geheim zwischen mehreren konkurrierenden Parteien; unabhängige Medien berichten kritisch, und Opposition sowie Gerichte kontrollieren die Regierung. In der DDR dagegen sicherte die SED ihre Alleinherrschaft ab: Bei Wahlen gab es nur eine Einheitsliste ohne echten Machtwechsel, Zeitungen und Rundfunk wurden gelenkt und zensiert, und Kritiker mussten mit Benachteiligung, Bespitzelung durch die Stasi oder Haft rechnen.",
+        "criteria": [
+          "Wahlen (Parteienvielfalt/Geheimwahl vs. Einheitsliste) sind sauber gegenübergestellt.",
+          "Medien (Pressefreiheit vs. Zensur) sind verglichen.",
+          "Umgang mit Opposition/Kritik (Rechtsstaat vs. Verfolgung) wird klar erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Manchmal heißt es über demokratische Entscheidungen: „Streit im Parlament dauert ewig – ein starker Alleinherrscher könnte Probleme viel schneller lösen.“ Diskutiere Vor- und Nachteile demokratischer Entscheidungswege im Vergleich zur Diktatur.",
+        "hints": [],
+        "model": "Richtig ist, dass Diktaturen Beschlüsse ohne lange Parlamentsdebatten oder Einsprüche von Gerichten sehr schnell durchsetzen können – dafür müssen Minderheiten und Betroffene jedoch Fehler, Korruption und Willkür machtlos ertragen, weil es weder Pressefreiheit noch Abwahlmöglichkeiten gibt. Demokratische Verfahren brauchen zwar Zeit für Anhörungen, Kompromisse und Rechtskontrolle, korrigieren aber Irrtümer rechtzeitig, schützen die Grundrechte aller und sichern friedliche Regierungswechsel.",
+        "criteria": [
+          "Die scheinbare Schnelligkeit autoritärer Entscheidungen wird nachvollzogen und kritisch eingeordnet.",
+          "Nachteile einer Diktatur (Willkür, fehlende Fehlerkorrektur, Rechtsverlust) sind klar benannt.",
+          "Vorzüge demokratischer Kompromisse und Kontrolle überwiegen begründet."
+        ]
+      }
+    },
+    "figures": ["demokratie-diktatur-schema"]
+  },
+  {
+    "id": "gpg9-terrorismus-formen-motive",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "Formen und Motive des Terrorismus",
+    "period": "20. und 21. Jahrhundert",
+    "intro": "Was Terrorismus von gewöhnlicher Kriminalität unterscheidet, welche unterschiedlichen Richtungen es gibt und welche Ziele Terroristinnen und Terroristen verfolgen.",
+    "paragraphs": [
+      "Terrorismus bezeichnet den systematischen Einsatz von Gewalt oder die Androhung von Gewalt, um politische, religiöse oder gesellschaftliche Ziele durchzusetzen. Entscheidend ist die doppelte Wirkung: Terroristische Anschläge treffen nicht nur die unmittelbaren Opfer, sondern sollen durch Angst und Schrecken (lateinisch „terror“) die gesamte Gesellschaft einschüchtern, staatliches Vertrauen zerstören und mediale Aufmerksamkeit erzwingen. Damit unterscheidet sich Terrorismus klar von gewöhnlicher Kriminalität, die meist auf persönliche Bereicherung zielt, sowie von friedlichem politischem Protest.",
+      "In Geschichte und Gegenwart treten verschiedene Formen des Terrorismus mit unterschiedlichen Motiven auf: Rechtsextremistischer Terrorismus richtet sich aus Rassismus, Antisemitismus oder Hass auf den demokratischen Staat gezielt gegen Migrantinnen und Migranten, Minderheiten oder Politiker (in Deutschland etwa die Mordserie des NSU, der Mord an Walter Lübcke oder der Anschlag in Hanau 2020). Linksextremistischer Terrorismus wie die „Rote Armee Fraktion“ (RAF) in den 1970er-Jahren wollte Staat und Wirtschaftsordnung gewaltsam stürzen. Religiös-fundamentalistischer bzw. dschihadistischer Terrorismus (wie Al-Qaida oder der sogenannte IS) beruft sich auf eine extremistische Auslegung von Religion und lehnt Freiheit, Gleichberechtigung und Demokratie ab; daneben gibt es ethno-nationalistischen Terrorismus, der gewaltsam Grenzen oder Abspaltungen erzwingen will."
+    ],
+    "takeaway": "Terrorismus setzt systematisch Gewalt gegen Menschen ein, um Angst zu verbreiten und politische oder ideologische Ziele zu erzwingen – seine Motive reichen von Rechtsextremismus und Linksextremismus bis zu religiösem Fundamentalismus und Nationalismus.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-rechtsextremismus", "bpb-linksextremismus", "bpb-islamismus", "hanisau-terrorismus", "klexikon-terrorismus"],
+    "quiz": {
+      "question": "Was unterscheidet einen terroristischen Anschlag von einem gewöhnlichen Raubüberfall?",
+      "answer": "Er setzt gezielt Gewalt ein, um durch Angst politische oder ideologische Ziele durchzusetzen",
+      "wrong": [
+        "Terrorismus findet ausschließlich im Ausland statt und richtet sich niemals gegen Zivilpersonen",
+        "Bei terroristischen Anschlägen werden grundsätzlich keine Regeln des Strafrechts verletzt"
+      ],
+      "explanation": "Während gewöhnliche Kriminalität meist eigene finanzielle Vorteile verfolgt, setzt Terrorismus Schrecken bewusst als politisches Druckmittel ein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen und Motive des Terrorismus richtig zuordnen",
+      "instruction": "Ordne die fünf historischen oder aktuellen Ausprägungen jeweils der passenden Form des Terrorismus zu.",
+      "categories": [
+        "Rechtsextremistischer Terrorismus",
+        "Linksextremistischer Terrorismus",
+        "Religiös-fundamentalistischer Terrorismus",
+        "Ethno-nationalistischer Terrorismus"
+      ],
+      "entries": [
+        {
+          "text": "Anschläge und Morde aus rassistischem oder antisemitischem Hass (z. B. NSU oder Hanau 2020)",
+          "target": 0,
+          "feedback": "Rechtsextremistische Täter bekämpfen die offene Gesellschaft und greifen gezielt Minderheiten und demokratische Vertreter an."
+        },
+        {
+          "text": "Entführungen und Morde durch die RAF in den 1970er-Jahren gegen Vertreter von Staat und Wirtschaft",
+          "target": 1,
+          "feedback": "Die Rote Armee Fraktion wollte die Bundesrepublik durch gezielte Anschläge gewaltsam stürzen."
+        },
+        {
+          "text": "Anschläge von Al-Qaida oder IS unter Berufung auf eine gewaltsame Verzerrung religiöser Gebote",
+          "target": 2,
+          "feedback": "Dschihadistische Gruppen rechtfertigen Terror gegen Andersdenkende und Demokratien mit einer extremistischen Ideologie."
+        },
+        {
+          "text": "Bombenanschläge bewaffneter Separatisten zur erzwungenen Abspaltung einer Region (z. B. historisch ETA/IRA)",
+          "target": 3,
+          "feedback": "Ethno-nationalistische Terrorgruppen setzen Gewalt für territoriale Eigenstaatlichkeit oder nationale Vorherrschaft ein."
+        },
+        {
+          "text": "Gewaltakte zur Einschüchterung jüdischer Gemeinden oder von Geflüchtetenunterkünften aus völkischer Ideologie",
+          "target": 0,
+          "feedback": "Antisemitismus und völkischer Nationalismus zählen zu den Hauptmotiven rechtsextremen Terrors."
+        }
+      ],
+      "conclusion": "So verschieden die Ideologien hinter den Taten sind – gemeinsam ist allen Terrorformen die Verachtung von Menschenleben und demokratischen Regeln."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, was Terrorismus kennzeichnet, und stelle drei verschiedene Formen mit ihren jeweiligen Motiven vor.",
+        "hints": [
+          "Gehe auf das Ziel ein, durch Gewalt Furcht und politischen Druck zu erzeugen.",
+          "Nutze rechtsextremistische, linksextremistische, religiös-fundamentalistische oder ethno-nationalistische Motive."
+        ],
+        "model": "Terrorismus bedeutet, dass Täter gezielt Angst und Schrecken durch Gewalt gegen Menschen verbreiten, um politische oder gesellschaftliche Ziele zu erzwingen. Zu den wichtigsten Formen zählen erstens der rechtsextremistische Terrorismus aus Rassismus, Antisemitismus und Hass auf den demokratischen Staat, zweitens der linksextremistische Terrorismus (wie historisch die RAF), der Wirtschafts- und Staatsordnung gewaltsam umstürzen will, und drittens der religiös-fundamentalistische Terrorismus wie von Al-Qaida oder dem IS, der Demokratie und Andersgläubige bekämpft.",
+        "criteria": [
+          "Die Signal- und Einschüchterungswirkung von Terrorismus ist präzise erklärt.",
+          "Drei unterschiedliche Terrorformen sind klar unterschieden.",
+          "Die jeweiligen Motive sind sachlich und verständlich benannt."
+        ]
+      },
+      "2": {
+        "prompt": "Rechtsextremistische und dschihadistische Terrorgruppen stehen sich scheinbar feindlich gegenüber – und zeigen dennoch ähnliche Muster bei Radikalisierung und Zielen. Vergleiche beide kritisch.",
+        "hints": [],
+        "model": "Beide Strömungen lehnen die freiheitliche Demokratie, Gleichberechtigung und den Schutz von Minderheiten radikal ab. In ihrer Propaganda teilen sie die Welt starr in ein angeblich gutes „Wir“ und böse „Feinde“ auf, nutzen gezielt soziale Medien zur Anwerbung verunsicherter Jugendlicher und halten Gewalt für ein legitimes Mittel. Gleichzeitig befeuert oft eine Extremismusform die andere, weil jede Seite Anschläge der Gegenseite nutzt, um Hass und Polarisierung in der Gesellschaft weiter anzuheizen.",
+        "criteria": [
+          "Gemeinsamkeiten bei Feindbildern, Antidemokratie und Gewaltbereitschaft werden erkannt.",
+          "Die Rolle digitaler Propaganda bei der Radikalisierung wird angesprochen.",
+          "Die gegenseitige Verstärkung von Extremismen ist nachvollziehbar bewertet."
+        ]
+      }
+    },
+    "figures": ["terrorismus-formen-diagramm"]
+  },
+  {
+    "id": "gpg9-terrorismus-bedrohung-freiheit",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "Terrorismus als Bedrohung für Freiheit und Sicherheit",
+    "period": "Gegenwart",
+    "intro": "Warum terroristische Gewalt das Vertrauen in den Rechtsstaat erschüttern soll und wie sich eine wehrhafte Demokratie dagegen behauptet.",
+    "paragraphs": [
+      "Terroristinnen und Terroristen greifen mit wenigen Taten ein zentrales Gut unserer Gesellschaft an: das Gefühl, sich im Alltag frei und sicher bewegen zu können. Wenn Menschen Feste, öffentliche Plätze, Gotteshäuser oder Züge aus Angst meiden, geht ein Stück gelebter Freiheit verloren. Oft verfolgen extremistische Täter genau das Kalkül, den Staat zu überzogenen Reaktionen zu verleiten oder Bevölkerungsgruppen gegeneinander aufzuhetzen – damit Misstrauen wächst und Minderheiten sich ausgegrenzt fühlen.",
+      "Wie reagiert ein demokratischer Rechtsstaat darauf, ohne seine eigenen Werte zu zerstören? Das Grundgesetz baut auf das Konzept der wehrhaften Demokratie: Der Staat darf und muss terroristische Vereinigungen verbieten, Gefährder beobachten und Straftäter hart, aber streng nach Gesetz und mit fairer Gerichtsverhandlung bestrafen. Zugleich schützt er Versammlungs-, Religions- und Meinungsfreiheit und beugt Radikalisierung vor. Entscheidend ist auch die Zivilgesellschaft: Wenn Nachbarschaften, Schulen, Medien und Sportvereine nach Anschlägen Solidarität mit den Betroffenen zeigen und Verschwörungserzählungen widersprechen, verfehlt der Terror sein eigentliches Ziel, unsere Gesellschaft zu spalten."
+    ],
+    "takeaway": "Terrorismus bedroht nicht nur das Leben Einzelner, sondern das Sicherheitsgefühl und das freie Zusammenleben aller – eine wehrhafte Demokratie schützt entschlossen ihre Bürgerinnen und Bürger, hält dabei aber konsequent an Rechtsstaat und Grundrechten fest.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "bpb-politisches-system", "hanisau-terrorismus", "bpb-rechtsextremismus"],
+    "quiz": {
+      "question": "Was ist das politische Kalkül vieler Terrorgruppen gegenüber einer offenen Demokratie?",
+      "answer": "Durch Angst Spaltung in der Gesellschaft zu säen und staatliche Überreaktionen auszulösen",
+      "wrong": [
+        "Durch schnelle parlamentarische Wahlen eine friedliche Regierungsbeteiligung zu erreichen",
+        "Ausschließlich Sachschäden zu verursachen, ohne gesellschaftliche Debatten zu beeinflussen"
+      ],
+      "explanation": "Terrorismus zielt auf Verunsicherung und Polarisierung: Misstrauen zwischen Gruppen und das Abbauen von Freiheiten würden den Angreifern in die Hände spielen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkung von Terrorismus und Antworten der wehrhaften Demokratie",
+      "instruction": "Ordne die fünf Aspekte entweder der Bedrohung durch Terrorismus oder einer wirksamen demokratischen Antwort zu.",
+      "categories": [
+        "Bedrohung für Freiheit & Sicherheit",
+        "Antwort der wehrhaften Demokratie"
+      ],
+      "entries": [
+        {
+          "text": "Menschen meiden aus Sorge vor Gewalt öffentliche Plätze, Feste oder Synagogen und Moscheen",
+          "target": 0,
+          "feedback": "Eingeschränkte Bewegungsfreiheit und Angst im Alltag treffen unmittelbar die Lebensqualität einer freien Gesellschaft."
+        },
+        {
+          "text": "Pauschale Vorwürfe gegen ganze Bevölkerungsgruppen schüren Misstrauen und gesellschaftliche Spaltung",
+          "target": 0,
+          "feedback": "Kollektive Verdächtigungen treiben Keile zwischen Nachbarn – genau das wünschen sich Extremisten."
+        },
+        {
+          "text": "Gezielte Ermittlungen gegen Täter, Verbot verfassungsfeindlicher Gruppen und unabhängige Strafprozesse",
+          "target": 1,
+          "feedback": "Entschlossenes Handeln im Rahmen der Gesetze verbindet Schutz der Bevölkerung mit Rechtsstaatlichkeit."
+        },
+        {
+          "text": "Schutz bedrohter Einrichtungen sowie klare Solidarität von Stadtgesellschaft und Politik mit Opfern",
+          "target": 1,
+          "feedback": "Sichtbarer Schutz und gesellschaftlicher Zusammenhalt nehmen dem Terror seine spaltende Wirkung."
+        },
+        {
+          "text": "Medien prüfen Fakten sorgfältig statt Spekulationen und Hetze im Netz unkontrolliert zu verbreiten",
+          "target": 1,
+          "feedback": "Sachliche Information schützt vor Panikmache und entzieht Gerüchten die Grundlage."
+        }
+      ],
+      "conclusion": "Sicherheit und Freiheit sind keine Gegensätze: Rechtsstaatliche Konsequenz und gelebte Solidarität schützen beide gemeinsam."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Begründe, warum Terrorismus sowohl die Sicherheit als auch die Freiheit aller Menschen in einer Gesellschaft bedroht, und nenne zwei rechtsstaatliche Antworten darauf.",
+        "hints": [
+          "Denke an Angst im Alltag und die Gefahr von Misstrauen zwischen Gruppen.",
+          "Unterscheide staatlichen Schutz (Polizei, Verbot extremistischer Gruppen) und demokratische Regeln (Gerichte, Solidarität)."
+        ],
+        "model": "Terrorismus bedroht die Sicherheit durch unmittelbare Gewalt gegen Unschuldige und die Freiheit dadurch, dass Menschen aus Angst öffentliche Orte meiden und der Staat unter Druck gerät, Grundrechte einzuschränken; zudem versucht Terror, Bevölkerungsgruppen gegeneinander aufzuhetzen. Eine wehrhafte Demokratie antwortet darauf erstens mit konsequenter Strafverfolgung und dem Verbot verfassungsfeindlicher Terrorgruppen unter richterlicher Kontrolle und zweitens durch Prävention, Schutz bedrohter Minderheiten sowie Zusammenhalt in der Zivilgesellschaft.",
+        "criteria": [
+          "Bedrohung für Sicherheit (Gewalt) und Freiheit (Angst, Einschränkungen) wird klar begründet.",
+          "Die Gefahr gesellschaftlicher Spaltung ist benannt.",
+          "Zwei rechtsstaatliche oder gesellschaftliche Antworten sind konkret erläutert."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung nach einem Terroranschlag: „Gefährliche Extremisten sollten ohne Gerichtsverfahren sofort eingesperrt werden können.“",
+        "hints": [],
+        "model": "Diese Forderung ist verständlich aus dem Wunsch nach schneller Sicherheit heraus, würde aber die Grundlagen unseres Rechtsstaates zerstören. Ohne Beweise und ein faires Verfahren vor unabhängigen Gerichten könnten Unschuldige durch Irrtümer oder politische Missbräuche ihre Freiheit verlieren. Ein demokratischer Staat bekämpft Terrorismus wirksam durch gründliche Polizeiarbeit, rechtzeitige Prävention und schnelle rechtsstaatliche Prozesse – nicht durch die Abschaffung von Menschenrechten, denn sonst würde er sich den Methoden seiner Feinde annähern.",
+        "criteria": [
+          "Das Sicherheitsbedürfnis wird ernst genommen, aber rechtlich eingeordnet.",
+          "Die Bedeutung fairer Gerichtsverfahren und Unschuldsvermutung wird begründet.",
+          "Die Gefahr einer Selbstaufgabe demokratischer Werte ist überzeugend herausgearbeitet."
+        ]
+      }
+    },
+    "figures": ["wehrhafte-demokratie-schild"]
+  },
+  {
+    "id": "gpg9-uno-friedenssicherung",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "Die Vereinten Nationen (UNO) und internationale Friedenssicherung",
+    "period": "1945 bis heute",
+    "intro": "Wie die Vereinten Nationen aufgebaut sind, wie Blauhelm-Missionen funktionieren und warum das Vetorecht im Sicherheitsrat Handeln oft erschwert.",
+    "paragraphs": [
+      "Unter dem Eindruck zweier Weltkriege gründeten 51 Staaten im Jahr 1945 die Vereinten Nationen (UNO); heute gehören ihr 193 Mitgliedstaaten an. Ihre Charta nennt als oberste Ziele die Wahrung des Weltfriedens, Schutz der Menschenrechte und friedliche Streitbeilegung. Die wichtigsten Organe sind die Generalversammlung (jedes Land hat dort eine Stimme, Empfehlungen ohne unmittelbaren Zwang), der Generalsekretär als Vermittler sowie der Internationale Gerichtshof (IGH) in Den Haag.",
+      "Das mächtigste Gremium für Frieden und Sicherheit ist der UN-Sicherheitsrat mit 15 Mitgliedern: Zehn werden für je zwei Jahre gewählt, während die fünf Siegermächte von 1945 – USA, Russland, China, Frankreich und Großbritannien – ständige Sitze mit Vetorecht innehaben. Beschließt der Sicherheitsrat Maßnahmen gegen einen Friedensbruch, reichen diese von Vermittlung und wirtschaftlichen Sanktionen über humanitäre Hilfe (etwa durch UN-Hilfswerke) bis zu Blauhelm-Friedensmissionen, die Waffenstillstände überwachen und Zivilistinnen schützen. Legt jedoch eine der fünf Vetomächte ein Veto ein, bleibt der Sicherheitsrat blockiert – eine Schwäche, die in vielen aktuellen Krisen heftig diskutiert wird."
+    ],
+    "takeaway": "Die UNO vereint 193 Staaten für Frieden, Menschenrechte und humanitäre Hilfe; nur der Sicherheitsrat kann verbindliche Sanktionen oder Blauhelm-Einsätze beschließen, wird aber häufig durch das Vetorecht seiner fünf ständigen Mitglieder blockiert.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "un-de", "bpb-int-org", "hanisau-uno", "klexikon-uno"],
+    "quiz": {
+      "question": "Welche Besonderheit besitzen die fünf ständigen Mitglieder des UN-Sicherheitsrates (USA, Russland, China, Frankreich, Großbritannien)?",
+      "answer": "Jedes dieser fünf Länder kann mit seinem Veto einen verbindlichen Beschluss des Sicherheitsrates verhindern",
+      "wrong": [
+        "Sie dürfen in der Generalversammlung niemals an Abstimmungen über Menschenrechte teilnehmen",
+        "Sie wechseln jedes Jahr durch Auslosung unter allen 193 Mitgliedstaaten der UNO"
+      ],
+      "explanation": "Das 1945 eingeführte Vetorecht sollte verhindern, dass Großmächte gegen ihren Willen in Konflikte gezwungen werden – lähmt den Sicherheitsrat heute aber oft, wenn eine Vetomacht selbst beteiligt ist."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Organe und Instrumente der UNO zuordnen",
+      "instruction": "Ordne die fünf Aufgaben jeweils dem richtigen UN-Organ oder Friedensinstrument zu.",
+      "categories": [
+        "UN-Generalversammlung",
+        "UN-Sicherheitsrat",
+        "Blauhelm- & humanitäre Einsätze"
+      ],
+      "entries": [
+        {
+          "text": "Alle 193 Mitgliedstaaten beraten gleichberechtigt über globale Probleme und Menschenrechte",
+          "target": 0,
+          "feedback": "In der Generalversammlung zählt jede Stimme gleich – Beschlüsse sind jedoch meist nicht völkerrechtlich erzwingbar."
+        },
+        {
+          "text": "Beschließt verbindliche Wirtschaftssanktionen oder Mandate für Friedensmissionen – sofern kein Veto fällt",
+          "target": 1,
+          "feedback": "Nur der Sicherheitsrat kann völkerrechtlich verbindliche Zwangsmaßnahmen oder Friedensmandate verhängen."
+        },
+        {
+          "text": "Internationale Soldatinnen und Polizisten überwachen einen vereinbarten Waffenstillstand und schützen Zivilisten",
+          "target": 2,
+          "feedback": "UN-Blauhelme tragen blaue Helme als neutrales Zeichen und benötigen im Kern die Zustimmung der Konfliktparteien oder ein starkes Mandat."
+        },
+        {
+          "text": "Organisationen wie UNICEF oder das Welternährungsprogramm versorgen Geflüchtete mit Nahrung und Medizin",
+          "target": 2,
+          "feedback": "Humanitäre UN-Hilfe rettet in Krisen- und Katastrophengebieten Millionen Menschenleben."
+        },
+        {
+          "text": "Fünf ständige Mitglieder können selbst bei breiter Mehrheit eine Resolution gegen einen Aggressor stoppen",
+          "target": 1,
+          "feedback": "Das Vetorecht der fünf ständigen Mächte ist die größte strukturelle Hürde im Sicherheitsrat."
+        }
+      ],
+      "conclusion": "Die UNO ist als weltweites Gesprächsforum und humanitäre Helferin unersetzlich, stößt bei militärischen Krisen durch das Vetorecht aber oft an schmerzhafte Grenzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle Aufbau und Friedenssicherungs-Instrumente der UNO dar und erkläre, welche Rolle das Vetorecht im Sicherheitsrat spielt.",
+        "hints": [
+          "Nenne Generalversammlung, Sicherheitsrat und Blauhelme/Hilfsorganisationen.",
+          "Unterscheide humanitäre Hilfe, Sanktionen und Blauhelm-Einsätze."
+        ],
+        "model": "Die Vereinten Nationen (193 Staaten) bestehen unter anderem aus der Generalversammlung aller Länder, dem Generalsekretär, dem Internationalen Gerichtshof und dem 15-köpfigen Sicherheitsrat. Um Frieden zu sichern, setzt die UNO Diplomatie, Wirtschaftssanktionen, humanitäre Hilfe (etwa bei Nahrung und Flucht) sowie Blauhelm-Friedenstruppen zur Überwachung von Waffenstillständen ein. Allerdings besitzen fünf ständige Mitglieder (USA, Russland, China, Frankreich, Großbritannien) im Sicherheitsrat ein Vetorecht, mit dem bereits ein Staat verbindliche Beschlüsse blockieren kann.",
+        "criteria": [
+          "Wichtige UN-Organe (Generalversammlung, Sicherheitsrat) sind korrekt beschrieben.",
+          "Humanitäre und militärische/sanktionierende Instrumente sind unterschieden.",
+          "Funktion und Blockadewirkung des Vetorechts werden erklärt."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte den Reformvorschlag: „Das Vetorecht der fünf Großmächte im UN-Sicherheitsrat muss sofort abgeschafft werden.“ Welche Chancen und welche Risiken wären damit verbunden?",
+        "hints": [],
+        "model": "Die Abschaffung des Vetorechts hätte den großen Vorteil, dass keine einzelne Großmacht künftig Resolutionen bei eigenen Konflikten oder Verbrechen blockieren könnte; außerdem spiegelt die Sitzverteilung von 1945 heutige Regionen wie Afrika, Lateinamerika oder Indien nicht ausreichend wider. Das Risiko bestünde jedoch darin, dass Großmächte bei Überstimmung aus der UNO austreten oder Beschlüsse schlicht ignorieren würden – ähnlich dem Scheitern des Völkerbunds vor 1939. Deshalb diskutieren viele Staaten zunächst realistischere Zwischenschritte, etwa das Aussetzen des Vetos bei Völkermord und Kriegsverbrechen.",
+        "criteria": [
+          "Vorteile einer Abschaffung (Handlungsfähigkeit, gerechtere Vertretung) sind erkannt.",
+          "Mögliche Risiken (Austritt oder Ignorieren durch Großmächte) werden bedacht.",
+          "Ein abgewogener Vermittlungs- oder Reformvorschlag wird formuliert."
+        ]
+      }
+    },
+    "figures": ["uno-organe-schema"]
+  },
+  {
+    "id": "gpg9-nato-osze-bundeswehr",
+    "lb": 3,
+    "tracks": ["R", "M"],
+    "lehrplan": "GPG R9 LB 3 · GPG M9 LB 3: Politik und Gesellschaft",
+    "title": "NATO, OSZE, EU und die Rolle der Bundeswehr",
+    "period": "1949 bis heute",
+    "intro": "Wie Bündnisse wie NATO, OSZE und EU Europas Sicherheit organisieren und wann die Bundeswehr humanitäre oder militärische Einsätze übernimmt.",
+    "paragraphs": [
+      "Neben der weltweiten UNO arbeitet Deutschland in regionalen Sicherheits- und Friedensorganisationen mit (Grundlage ist Artikel 24 des Grundgesetzes). Die NATO (Nordatlantikpakt, gegründet 1949) ist ein kollektives Verteidigungsbündnis nordamerikanischer und europäischer Demokratien: Ein militärischer Angriff auf ein Mitglied gilt nach Artikel 5 als Angriff auf alle. Die OSZE (Organisation für Sicherheit und Zusammenarbeit in Europa, 57 Teilnehmerstaaten) setzt dagegen auf breiten Dialog, Vertrauensbildung, Rüstungskontrolle und Wahlbeobachtung von Nordamerika über Europa bis Zentralasien. Auch die EU führt neben wirtschaftlicher Zusammenarbeit zivile Polizeimissionen und militärische Ausbildungsmissionen durch.",
+      "Die Bundeswehr ist nach Artikel 87a des Grundgesetzes die Verteidigungsarmee Deutschlands; Artikel 24 erlaubt die Einordnung in Systeme kollektiver Sicherheit. Als Parlamentsarmee ist sie eng an die Volksvertretung gebunden: Nach Verfassungsrechtsprechung und dem Parlamentsbeteiligungsgesetz (Parlamentsvorbehalt) muss der Deutsche Bundestag jedem bewaffneten Auslandseinsatz vorab zustimmen. Unbewaffnete humanitäre Katastrophenhilfe im Inland (etwa bei Hochwasser) oder reine Hilfeleistungen ohne Waffenanwendung erfordern dagegen kein solches Einsatzmandat. In internationalen Aufgaben zeigen sich sowohl zivile und humanitäre Hilfe als auch Schutzmissionen (etwa im Rahmen von UN oder EU) sowie robuste Abschreckung zur Bündnisverteidigung innerhalb der NATO – stets wird kontrovers abgewogen, wann Diplomatie reicht und wann militärische Abschreckung nötig ist."
+    ],
+    "takeaway": "NATO (kollektive Verteidigung), OSZE (Dialog und Kontrolle) und EU ergänzen die UNO; als Parlamentsarmee darf die Bundeswehr bewaffnete Auslandseinsätze nach Völkerrecht nur mit Zustimmung des Bundestages durchführen, während unbewaffnete Katastrophenhilfe im Inland ohne Einsatzmandat erfolgt.",
+    "sourceIds": ["lehrplan-r", "lehrplan-m", "nato", "hanisau-nato", "osce", "bundeswehr", "bundestag", "gg-art24", "gg-art87a"],
+    "quiz": {
+      "question": "Warum bezeichnet man die Bundeswehr in Deutschland als „Parlamentsarmee“?",
+      "answer": "Weil über jeden bewaffneten Auslandseinsatz der Bundeswehr der gewählte Deutsche Bundestag vorher zustimmen muss",
+      "wrong": [
+        "Weil Soldatinnen und Soldaten der Bundeswehr Gesetze direkt anstelle von Ministerinnen erlassen",
+        "Weil jedes einzelne Bundesland eine eigene Armee im Landtag aufstellt"
+      ],
+      "explanation": "Im Gegensatz zu autoritären Staaten entscheidet nicht eine Regierung allein über Kriegs- oder Auslandseinsätze – die Volksvertretung im Bundestag behält das letzte Wort."
+    },
+    "labId": "friedensmission-mandat",
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgaben von NATO, OSZE und Bundeswehr richtig einordnen",
+      "instruction": "Ordne jede Aufgabe der passenden Organisation oder Einsatzart zu.",
+      "categories": [
+        "NATO (Verteidigungsbündnis)",
+        "OSZE (Dialog & Beobachtung)",
+        "Bundeswehr (Auftrag & Kontrolle)"
+      ],
+      "entries": [
+        {
+          "text": "Beistandsversprechen nach Artikel 5: Ein Angriff auf einen Bündnispartner ist ein Angriff auf alle",
+          "target": 0,
+          "feedback": "Kollektive Verteidigung und Abschreckung bilden den Kern des Nordatlantischen Bündnisses."
+        },
+        {
+          "text": "Entsendet unabhängige Wahlbeobachterinnen und vermittelt bei Rüstungskontrolle zwischen 57 Staaten",
+          "target": 1,
+          "feedback": "Gerade weil auch rivalisierende Staaten Mitglieder sind, schafft die OSZE Gesprächskanäle und Transparenz."
+        },
+        {
+          "text": "Hilft bei schweren Hochwassern oder Waldbränden im Inland als Amtshilfe für zivile Behörden",
+          "target": 2,
+          "feedback": "Humanitäre und technische Katastrophenhilfe im Inland ist eine regelmäßig bewährte Aufgabe der Bundeswehr."
+        },
+        {
+          "text": "Darf bewaffnete Auslandseinsätze nur nach ausdrücklichem Beschluss des Bundestages und im Rahmen des Völkerrechts durchführen",
+          "target": 2,
+          "feedback": "Der Parlamentsvorbehalt sichert demokratische Kontrolle über alle Auslandsmissionen."
+        },
+        {
+          "text": "Sichert das Bündnisgebiet durch gemeinsame Luft- und Seeraumüberwachung mit Partnerstaaten",
+          "target": 0,
+          "feedback": "Bündnisverteidigung durch gemeinsame Übungen und Präsenz soll Angriffe von vornherein abschrecken."
+        }
+      ],
+      "conclusion": "Internationale Friedenssicherung stützt sich auf unterschiedliche Säulen: Abschreckung durch Bündnisse, Dialog durch OSZE und rechtsstaatlich kontrollierte humanitäre wie militärische Einsätze."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die Aufgaben von NATO und OSZE und erkläre anhand eines humanitären und eines militärischen Beispiels den Auftrag der Bundeswehr.",
+        "hints": [
+          "Unterscheide kollektive Verteidigung (NATO) und Vertrauensbildung/Beobachtung (OSZE).",
+          "Denke bei der Bundeswehr an Katastrophenhilfe/Evakuierung einerseits und Bündnisverteidigung/Schutzmission andererseits."
+        ],
+        "model": "Die NATO ist ein militärisches Verteidigungsbündnis mit Beistandspflicht nach Artikel 5, während die OSZE 57 Staaten zum Dialog, zur Rüstungskontrolle und zur Wahlbeobachtung verbindet. Die Bundeswehr schützt als Verteidigungsarmee (Art. 87a GG) Deutschland sowie Bündnispartner – bei bewaffneten Auslandseinsätzen nach Parlamentsbeteiligungsgesetz stets nur mit Zustimmung des Bundestages – und leistet daneben unbewaffnete humanitäre Hilfe wie Katastrophenhilfe bei Hochwasser.",
+        "criteria": [
+          "NATO und OSZE sind in Aufgaben und Struktur korrekt unterschieden.",
+          "Humanitäres und militärisches Einsatzbeispiel der Bundeswehr sind benannt.",
+          "Die Bindung an Bundestag und Völkerrecht ist erwähnt."
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe im Friedensmissions-Labor verschiedene Einsatzlagen. Diskutiere, warum humanitäre Hilfseinsätze und bewaffnete Einsätze in Krisengebieten nicht immer leicht voneinander zu trennen sind.",
+        "hints": [],
+        "model": "Rein humanitäre Einsätze – etwa Wasserversorgung, medizinische Hilfe oder Wiederaufbau – genießen meist hohe Akzeptanz, scheitern in Bürgerkriegsgebieten aber manchmal daran, dass bewaffnete Milizen Hilfstransporte überfallen oder Helfer bedrohen. Umgekehrt birgt jeder bewaffnete Schutz- oder Militäreinsatz das Risiko von Kampfhandlungen, eigenen Opfern und einer Ausweitung des Konflikts. Deshalb müssen Politik und Bundestag vor jedem Mandat genau prüfen, welches völkerrechtliche Mandat vorliegt, ob Schutzkräfte nötig sind und welche politischen Verhandlungen den Einsatz wieder beenden können.",
+        "criteria": [
+          "Chancen und Risiken rein humanitärer Hilfe in unsicheren Regionen werden erfasst.",
+          "Risiken militärischer Einsätze (Eskalation, Opfer) werden realistisch benannt.",
+          "Die Notwendigkeit klarer politischer Ziele und völkerrechtlicher Mandate wird begründet."
+        ]
+      }
+    },
+    "figures": ["sicherheitsarchitektur-europa"]
+  },
+  {
+    "id": "gpg9-politisches-ereignis",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "GPG M9 LB 3: Politik und Gesellschaft (M-Zug)",
+    "title": "Ein aktuelles politisches Ereignis analysieren",
+    "period": "Methodenwerkzeug · Gegenwart",
+    "intro": "Wie du ein aktuelles politisches Ereignis anhand seriöser Quellen aus mehreren Perspektiven beschreibst, den Kernkonflikt benennst und tragfähige Lösungsansätze entwickelst.",
+    "paragraphs": [
+      "Täglich berichten Nachrichten über politische Streitfragen – vom Beschluss über ein neues Jugendticket im Nahverkehr bis hin zu Verhandlungen über EU-Handelsregeln oder Auslandseinsätze. Um sich darin nicht von Schlagzeilen leiten zu lassen, hilft in der M-Klasse eine klare Schrittfolge: Im ersten Schritt klärst du sachlich anhand von mindestens zwei verlässlichen Quellen die Fakten (Wer, Was, Wann, Wo, Wie?). Im zweiten Schritt arbeitest du die unterschiedlichen Perspektiven der Beteiligten heraus: Welche Interessen, Befürchtungen oder Werte vertreten Regierung, Opposition, betroffene Bürgerinnen und Bürger, Verbände oder Partnerstaaten?",
+      "Im dritten Schritt formulierst du den eigentlichen Problemgehalt – also den Zielkonflikt, warum es keine ganz einfache Lösung gibt (zum Beispiel schnelle Entlastung heute gegen langfristige Verschuldung morgen, oder Sicherheit gegen Datenschutz). Im vierten Schritt entwickelst du begründete Lösungsansätze und prüfst deren Folgen, Kosten und Akzeptanz. Die eigentliche Recherche zu einem tagesaktuellen Ereignis übernimmst du im Unterricht anhand aktueller Medienberichte oder Parlamentsdebatten."
+    ],
+    "takeaway": "Ein aktuelles politisches Ereignis erschließt man in vier Schritten: Fakten über mehrere Quellen sichern, Perspektiven der Beteiligten vergleichen, den Zielkonflikt benennen und überprüfbare Lösungsansätze mit Folgenabschätzung entwickeln.",
+    "sourceIds": ["lehrplan-m", "bpb-politisches-system", "bundestag"],
+    "quiz": {
+      "question": "Was bedeutet es, bei einem politischen Ereignis den „Problemgehalt“ herauszuarbeiten?",
+      "answer": "Den zugrunde liegenden Ziel- oder Interessenkonflikt verschiedener Gruppen klar benennen",
+      "wrong": [
+        "Einfach die lauteste Schlagzeile aus sozialen Netzwerken ohne eigene Prüfung abschreiben",
+        "Ausschließlich die Sichtweise einer Partei darstellen und Gegenargumente komplett weglassen"
+      ],
+      "explanation": "Erst wenn klar ist, welche Ziele oder Werte gegeneinanderstehen, lassen sich realistische Kompromisse oder Lösungsansätze entwickeln."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Arbeitsschritte zur Analyse eines aktuellen politischen Ereignisses",
+      "instruction": "Bringe die vier methodischen Arbeitsschritte der Politikanalyse an einem aktuellen Fall in die richtige Reihenfolge.",
+      "materialLabel": "Übungsfall (Beispiel zur Einübung der Methode)",
+      "material": "Im Gemeinderat einer Kreisstadt entbrennt Streit: Um den Schulbusverkehr zu stärken und Busse im Takt fahren zu lassen, soll die zentrale Durchgangsstraße eine eigene Busspur erhalten – dafür fallen rund 40 Parkplätze vor Geschäften weg.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "1. Faktenlage aus mehreren Quellen sichern (Beschlussvorlage, Kosten, betroffene Linien und Parkplatzzahl)",
+          "target": 0,
+          "feedback": "Am Anfang steht eine saubere Bestandsaufnahme ohne Gerüchte oder Übertreibungen."
+        },
+        {
+          "text": "2. Perspektiven sammeln (Schülerinnen/Pendler wollen pünktliche Busse; Einzelhändler fürchten weniger Kunden)",
+          "target": 1,
+          "feedback": "Erst wenn alle betroffenen Gruppen zu Wort kommen, entsteht ein faires Gesamtbild."
+        },
+        {
+          "text": "3. Problemgehalt benennen (Zielkonflikt zwischen klimafreundlicher Mobilität/Taktung und Erreichbarkeit für Pkw-Kunden)",
+          "target": 2,
+          "feedback": "Das Herausarbeiten des Zielkonflikts verhindert bloßes Schwarz-Weiß-Denken."
+        },
+        {
+          "text": "4. Lösungsansätze prüfen (z. B. Probephase mit Busspur zu Stoßzeiten plus Kurzzeitparkplätze in Seitenstraßen)",
+          "target": 3,
+          "feedback": "Durchdachte Lösungen verbinden Maßnahmen mit Nebenfolgen-Prüfung und Erfolgskontrolle."
+        }
+      ],
+      "conclusion": "Mit dieser vierstufigen Methode kannst du jedes aktuelle politische Ereignis in Unterricht und Alltag eigenständig und sachlich analysieren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Wende die vier Analyseschritte auf den Übungsfall „Busspur vs. Parkplätze in der Durchgangsstraße“ an: Beschreibe kurz zwei Perspektiven, den Kernkonflikt und einen konkreten Lösungsansatz.",
+        "hints": [
+          "Stelle Fahrgäste/Umwelt und Einzelhandel/Anwohner gegenüber.",
+          "Überlege einen zeitlich begrenzten Kompromiss oder begleitende Parkleitsysteme."
+        ],
+        "model": "Aus Sicht der Schülerinnen und Pendler beschleunigt eine eigene Busspur Verspätungen weg und macht Busfahren attraktiver; der Einzelhandel befürchtet dagegen Umsatzverluste, wenn 40 Parkplätze vor den Läden wegfallen. Der Problemgehalt liegt im Zielkonflikt zwischen verlässlichem Nahverkehr und bequemer Erreichbarkeit per Auto. Ein realistischer Lösungsansatz wäre eine sechsmonatige Testphase der Busspur nur in den Hauptverkehrszeiten morgens und nachmittags, begleitet von günstigen Kurzzeitparkplätzen in einer nahen Seitenstraße und anschließender Auswertung.",
+        "criteria": [
+          "Mindestens zwei unterschiedliche Interessen/Perspektiven sind sachlich dargestellt.",
+          "Der Zielkonflikt (Problemgehalt) ist treffend benannt.",
+          "Ein konkreter, prüfbarer Lösungsansatz mit Folgenabschätzung wird formuliert."
+        ]
+      },
+      "2": {
+        "prompt": "Wähle ein tagesaktuelles politisches Ereignis aus dieser Woche (Bund, Land, EU oder eigene Gemeinde) und skizziere anhand seriöser Nachrichtenquellen Fakten, zwei gegensätzliche Positionen sowie deinen eigenen Lösungsansatz.",
+        "hints": [],
+        "model": "Beispielstruktur für deine eigene Recherche (Datenstand prüfen): Wähle ein konkretes Thema wie etwa eine geplante Preisanpassung beim Deutschlandticket oder eine kommunale Energieentscheidung. Stelle zunächst knapp anhand zweier seriöser Quellen (z. B. öffentlich-rechtlicher Rundfunk, überregionale Tageszeitung oder Parlamentsbericht) fest, was genau beschlossen werden soll. Vergleiche anschließend die Argumente der Befürworter (z. B. Entlastung der Bürger, Klimanutzen) mit denen der Kritiker (z. B. Finanzierungslücke in Kommunen), benenne den Zielkonflikt und bewerte einen Finanzierungs- oder Umsetzungskompromiss.",
+        "criteria": [
+          "Ein aktuelles Ereignis mit überprüfbarem Faktenkern und Quellenbezug wird benannt.",
+          "Zwei gegensätzliche politische Positionen sind fair herausgearbeitet.",
+          "Problemgehalt und eigener Lösungsansatz stehen im logischen Zusammenhang."
+        ]
+      }
+    },
+    "figures": ["politikzyklus-analyse"]
+  }
+]

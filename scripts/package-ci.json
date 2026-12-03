@@ -79,6 +79,7 @@
   "geschichte-realschule-9": {"cellChecks": ["validate-migration"]},
   "gpg-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "gpg-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "hsu-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
