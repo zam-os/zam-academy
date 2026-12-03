@@ -52,7 +52,7 @@ No teacher videos are included; adding and verifying them is a separate step. No
 
 ## Legacy ZAM cards (`replaces-de-by.json`)
 
-[`englisch-2fs-gymnasium-9/replaces-de-by.json`](../englisch-2fs-gymnasium-9/replaces-de-by.json) has `"status": "proposal-only"` and `"approved": null`. Therefore `englisch-2fs-gymnasium-9/cell.json` (`2026.12.1`) declares **neither `replaces` nor `retired_items`**.
+[`englisch-2fs-gymnasium-9/replaces-de-by.json`](../englisch-2fs-gymnasium-9/replaces-de-by.json) was approved by Thomas on 2026-12-03 (`"status": "approved"`, `"approved": "2026-12-03"`, source recorded in the file). As approved, `englisch-2fs-gymnasium-9/cell.json` (`2026.12.1`) declares **neither `replaces` nor `retired_items`**: all four items stay active here, and no history moves in this cell.
 
 The byte-exact snapshot `tests/fixtures/de-by-gymnasium-9-englisch-participles-gerund-british-empire-commonwealth-kvt.json` comes from `zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df` (`tile_id`: `de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth`, version `2026.08.1`, SHA-256 `8e8b38879bab3c7b221d92c541c88479f59d8e7d79c95449e56f74b2c5fe4bf1`):
 
@@ -65,4 +65,4 @@ The byte-exact snapshot `tests/fixtures/de-by-gymnasium-9-englisch-participles-g
 
 ### Neighbouring-grade `de-by` check
 
-The grade 8 cell `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` is already inventoried in [`englisch-2fs-gymnasium-8/replaces-de-by.json`](../englisch-2fs-gymnasium-8/replaces-de-by.json) (proposal-only, all Category C `keep-active`) and is not claimed here. The neighbouring grade 8 cell J01 (indirect speech) is likewise already transferred in `englisch-gymnasium-9` (`e9-reported-statements-check`) and is not claimed here. No mapping is approved for this package; `approved` stays `null` and Thomas is not asked to approve a second transfer.
+The grade 8 cell `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` is already inventoried in [`englisch-2fs-gymnasium-8/replaces-de-by.json`](../englisch-2fs-gymnasium-8/replaces-de-by.json) (proposal-only, all Category C `keep-active`) and is not claimed here. The neighbouring grade 8 cell J01 (indirect speech) is likewise already transferred in `englisch-gymnasium-9` (`e9-reported-statements-check`) and is not claimed here. Thomas approved this inventory on 2026-12-03; the approval records the keep-active decision and no second transfer takes place.

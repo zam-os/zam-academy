@@ -181,13 +181,13 @@ describe("curriculum and lesson contracts", () => {
 		expect(SCENE_DATA["australia-timeline"].pieces).toHaveLength(3);
 	});
 
-	it("keeps the proposal-only legacy inventory complete without claiming replacements", () => {
+	it("keeps the approved legacy inventory complete without claiming replacements", () => {
 		const itemIds = legacy.atoms.flatMap(({ practice_items }) =>
 			practice_items.map(({ id }) => id),
 		);
 		expect(proposal.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual(itemIds.sort());
-		expect(proposal.status).toBe("proposal-only");
-		expect(proposal.approved).toBeNull();
+		expect(proposal.status).toBe("approved");
+		expect(proposal.approved).toBe("2026-12-03");
 		expect(proposal.rows.every((row) => row.category === "C" && row.action === "keep-active")).toBe(
 			true,
 		);
