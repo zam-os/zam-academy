@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/gpg-mittelschule-9/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5327,
+    port: 5328,
     open: false,
   },
   build: {

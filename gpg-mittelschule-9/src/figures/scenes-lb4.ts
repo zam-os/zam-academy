@@ -125,9 +125,9 @@ export function migrationMehrebenen(): string {
     [
       "mm-eu",
       "Ebene 1: Europäische Union",
-      "Gemeinsames Europäisches Asylsystem, Dublin-Zuständigkeit, Außengrenzschutz und Solidaritätsregeln zwischen Mitgliedstaaten.",
+      "Gemeinsames Europäisches Asylsystem (GEAS): seit Juni 2026 regelt die EU-Verordnung 2024/1351 Zuständigkeit (Nachfolge von Dublin) und Solidaritätsregeln neben dem Außengrenzschutz.",
       "box-blue",
-      "EU · Außengrenzen, Dublin-Regeln & europäische Standards",
+      "EU · Außengrenzen, GEAS-Zuständigkeit & Solidaritätsregeln",
       40,
       720,
     ],

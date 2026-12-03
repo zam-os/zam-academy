@@ -244,9 +244,9 @@ export function sicherheitsarchitekturEuropa(): string {
     .join("");
   const bottom = part(
     "sa-bundeswehr",
-    "Bundeswehr als Parlamentsarmee (Art. 87a / Art. 24 GG)",
-    "Schützt Deutschland und Bündnispartner, leistet Katastrophenhilfe im Inland und darf bewaffnete Auslandseinsätze nur nach Zustimmung des Bundestages durchführen.",
-    `${panel(20, 158, 760, 108, "box-green")}${labels(400, 192, "Bundeswehr (deutsche Parlamentsarmee)\nHumanitäre Hilfe (Hochwasser, Evakuierung)  ·  Bündnisverteidigung & Schutzmandate\nZwingende Kontrolle: Völkerrecht + Zustimmung des Deutschen Bundestages", "lbl small strong", "middle", 22)}`,
+    "Bundeswehr als Parlamentsarmee (GG & Parlamentsbeteiligungsgesetz)",
+    "Art. 87a GG regelt den Verteidigungsauftrag, Art. 24 GG die Mitwirkung in Bündnissen; der Parlamentsvorbehalt für bewaffnete Auslandseinsätze folgt aus Verfassungsrechtsprechung und Parlamentsbeteiligungsgesetz. Unbewaffnete Katastrophenhilfe im Inland braucht kein Bundestagsmandat.",
+    `${panel(20, 158, 760, 108, "box-green")}${labels(400, 192, "Bundeswehr (deutsche Parlamentsarmee)\nUnbewaffnete Katastrophenhilfe  ·  Bündnisverteidigung & Schutzmandate\nBewaffnete Auslandseinsätze: Völkerrecht + Zustimmung des Deutschen Bundestages", "lbl small strong", "middle", 22)}`,
   );
   return svg(
     800,

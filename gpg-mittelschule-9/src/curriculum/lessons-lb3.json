@@ -292,8 +292,8 @@
       "question": "Was ist das politische Kalkül vieler Terrorgruppen gegenüber einer offenen Demokratie?",
       "answer": "Durch Angst Spaltung in der Gesellschaft zu säen und staatliche Überreaktionen auszulösen",
       "wrong": [
-        "Den Rechtsstaat durch möglichst hohe Spenden an Sportvereine und Jugendzentren zu stärken",
-        "Alle Bürgerinnen und Bürger zu einem friedlichen Dialog im Deutschen Bundestag einzuladen"
+        "Durch schnelle parlamentarische Wahlen eine friedliche Regierungsbeteiligung zu erreichen",
+        "Ausschließlich Sachschäden zu verursachen, ohne gesellschaftliche Debatten zu beeinflussen"
       ],
       "explanation": "Terrorismus zielt auf Verunsicherung und Polarisierung: Misstrauen zwischen Gruppen und das Abbauen von Freiheiten würden den Angreifern in die Hände spielen."
     },
@@ -459,9 +459,9 @@
     "intro": "Wie Bündnisse wie NATO, OSZE und EU Europas Sicherheit organisieren und wann die Bundeswehr humanitäre oder militärische Einsätze übernimmt.",
     "paragraphs": [
       "Neben der weltweiten UNO arbeitet Deutschland in regionalen Sicherheits- und Friedensorganisationen mit (Grundlage ist Artikel 24 des Grundgesetzes). Die NATO (Nordatlantikpakt, gegründet 1949) ist ein kollektives Verteidigungsbündnis nordamerikanischer und europäischer Demokratien: Ein militärischer Angriff auf ein Mitglied gilt nach Artikel 5 als Angriff auf alle. Die OSZE (Organisation für Sicherheit und Zusammenarbeit in Europa, 57 Teilnehmerstaaten) setzt dagegen auf breiten Dialog, Vertrauensbildung, Rüstungskontrolle und Wahlbeobachtung von Nordamerika über Europa bis Zentralasien. Auch die EU führt neben wirtschaftlicher Zusammenarbeit zivile Polizeimissionen und militärische Ausbildungsmissionen durch.",
-      "Die Bundeswehr ist nach Artikel 87a des Grundgesetzes die Verteidigungsarmee Deutschlands und als Parlamentsarmee streng an Recht und Demokratie gebunden: Über jeden bewaffneten Auslandseinsatz muss zuvor der Deutsche Bundestag abstimmen. In aktuellen Einsätzen zeigen sich sowohl humanitäre Aufgaben (wie Katastrophenhilfe bei Hochwasser, medizinische Evakuierungen oder Ausbildungs- und Schutzmissionen im Rahmen von UN, EU oder NATO) als auch robuste Abschreckung zur Bündnisverteidigung an den Ostgrenzen der NATO. Stets wird kontrovers diskutiert, wann diplomatischer Druck reicht und wann militärischer Schutz unverzichtbar bleibt."
+      "Die Bundeswehr ist nach Artikel 87a des Grundgesetzes die Verteidigungsarmee Deutschlands; Artikel 24 erlaubt die Einordnung in Systeme kollektiver Sicherheit. Als Parlamentsarmee ist sie eng an die Volksvertretung gebunden: Nach Verfassungsrechtsprechung und dem Parlamentsbeteiligungsgesetz (Parlamentsvorbehalt) muss der Deutsche Bundestag jedem bewaffneten Auslandseinsatz vorab zustimmen. Unbewaffnete humanitäre Katastrophenhilfe im Inland (etwa bei Hochwasser) oder reine Hilfeleistungen ohne Waffenanwendung erfordern dagegen kein solches Einsatzmandat. In internationalen Aufgaben zeigen sich sowohl zivile und humanitäre Hilfe als auch Schutzmissionen (etwa im Rahmen von UN oder EU) sowie robuste Abschreckung zur Bündnisverteidigung innerhalb der NATO – stets wird kontrovers abgewogen, wann Diplomatie reicht und wann militärische Abschreckung nötig ist."
     ],
-    "takeaway": "NATO (kollektive Verteidigung), OSZE (Dialog und Kontrolle) und EU ergänzen die UNO; die Bundeswehr handelt als deutsche Parlamentsarmee bei humanitären wie militärischen Einsätzen nur auf Grundlage von Völkerrecht und Bundestagsmandat.",
+    "takeaway": "NATO (kollektive Verteidigung), OSZE (Dialog und Kontrolle) und EU ergänzen die UNO; als Parlamentsarmee darf die Bundeswehr bewaffnete Auslandseinsätze nach Völkerrecht nur mit Zustimmung des Bundestages durchführen, während unbewaffnete Katastrophenhilfe im Inland ohne Einsatzmandat erfolgt.",
     "sourceIds": ["lehrplan-r", "lehrplan-m", "nato", "hanisau-nato", "osce", "bundeswehr", "bundestag", "gg-art24", "gg-art87a"],
     "quiz": {
       "question": "Warum bezeichnet man die Bundeswehr in Deutschland als „Parlamentsarmee“?",
@@ -518,7 +518,7 @@
           "Unterscheide kollektive Verteidigung (NATO) und Vertrauensbildung/Beobachtung (OSZE).",
           "Denke bei der Bundeswehr an Katastrophenhilfe/Evakuierung einerseits und Bündnisverteidigung/Schutzmission andererseits."
         ],
-        "model": "Die NATO ist ein militärisches Verteidigungsbündnis mit Beistandspflicht nach Artikel 5, während die OSZE 57 Staaten zum Dialog, zur Rüstungskontrolle und zur Wahlbeobachtung verbindet. Die Bundeswehr schützt als Parlamentsarmee Deutschland und die Bündnispartner (militärischer Auftrag, etwa bei der Sicherung der NATO-Ostgrenze) und leistet zugleich humanitäre Einsätze wie Hochwasserhilfe im Inland oder medizinische Evakuierungen aus Krisenregionen – im Ausland stets nur mit Zustimmung des Bundestages.",
+        "model": "Die NATO ist ein militärisches Verteidigungsbündnis mit Beistandspflicht nach Artikel 5, während die OSZE 57 Staaten zum Dialog, zur Rüstungskontrolle und zur Wahlbeobachtung verbindet. Die Bundeswehr schützt als Verteidigungsarmee (Art. 87a GG) Deutschland sowie Bündnispartner – bei bewaffneten Auslandseinsätzen nach Parlamentsbeteiligungsgesetz stets nur mit Zustimmung des Bundestages – und leistet daneben unbewaffnete humanitäre Hilfe wie Katastrophenhilfe bei Hochwasser.",
         "criteria": [
           "NATO und OSZE sind in Aufgaben und Struktur korrekt unterschieden.",
           "Humanitäres und militärisches Einsatzbeispiel der Bundeswehr sind benannt.",
@@ -609,7 +609,7 @@
       "2": {
         "prompt": "Wähle ein tagesaktuelles politisches Ereignis aus dieser Woche (Bund, Land, EU oder eigene Gemeinde) und skizziere anhand seriöser Nachrichtenquellen Fakten, zwei gegensätzliche Positionen sowie deinen eigenen Lösungsansatz.",
         "hints": [],
-        "model": "Beispielstruktur für deine eigene Recherche (Datenstand prüfen): Wähle ein konkretes Thema wie etwa das geplante Deutschlandticket oder eine kommunale Energieentscheidung. Stelle zunächst knapp anhand zweier seriöser Quellen (z. B. öffentlich-rechtlicher Rundfunk, überregionale Tageszeitung oder Parlamentsbericht) fest, was genau beschlossen werden soll. Vergleiche anschließend die Argumente der Befürworter (z. B. Entlastung der Bürger, Klimanutzen) mit denen der Kritiker (z. B. Finanzierungslücke in Kommunen), benenne den Zielkonflikt und bewerte einen Finanzierungs- oder Umsetzungskompromiss.",
+        "model": "Beispielstruktur für deine eigene Recherche (Datenstand prüfen): Wähle ein konkretes Thema wie etwa eine geplante Preisanpassung beim Deutschlandticket oder eine kommunale Energieentscheidung. Stelle zunächst knapp anhand zweier seriöser Quellen (z. B. öffentlich-rechtlicher Rundfunk, überregionale Tageszeitung oder Parlamentsbericht) fest, was genau beschlossen werden soll. Vergleiche anschließend die Argumente der Befürworter (z. B. Entlastung der Bürger, Klimanutzen) mit denen der Kritiker (z. B. Finanzierungslücke in Kommunen), benenne den Zielkonflikt und bewerte einen Finanzierungs- oder Umsetzungskompromiss.",
         "criteria": [
           "Ein aktuelles Ereignis mit überprüfbarem Faktenkern und Quellenbezug wird benannt.",
           "Zwei gegensätzliche politische Positionen sind fair herausgearbeitet.",

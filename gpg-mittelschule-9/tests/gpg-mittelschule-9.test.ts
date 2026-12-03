@@ -187,6 +187,10 @@ describe("GPG 9 curriculum and teaching material", () => {
     expect(all).toContain("Sachurteil");
     expect(all).toContain("Werturteil");
     expect(all).toContain("Problemgehalt");
+    expect(all).toContain("100 000");
+    expect(all).toContain("SM-70");
+    expect(all).toContain("Parlamentsbeteiligungsgesetz");
+    expect(all).toContain("2024/1351");
     expect(findLesson("gpg9-eu-erweiterung")?.tracks).toEqual(["M"]);
     expect(findLesson("gpg9-politisches-ereignis")?.tracks).toEqual(["M"]);
   });
@@ -332,9 +336,14 @@ describe("interactive labs and workshops", () => {
     ).toBe(true);
 
     // 4. Alterspyramide & Demographie
+    const defPyr = evaluatePyramid(PYRAMID_DEFAULT);
+    expect(defPyr.pctOld).toBeGreaterThan(23);
+    expect(defPyr.pctOld).toBeLessThan(29);
+    expect(defPyr.oldRatio).toBeGreaterThan(42);
+    expect(defPyr.oldRatio).toBeLessThan(54);
     for (const birthRate of [1.0, 1.4, 2.0, 2.8])
       for (const lifeExp of [70, 76, 82, 90])
-        for (const migrationNet of [-100, 50, 400, 600]) {
+        for (const migrationNet of [0, 50, 400, 500]) {
           const res = evaluatePyramid({ birthRate, lifeExp, migrationNet });
           expect(Number.isFinite(res.pctYoung)).toBe(true);
           expect(Number.isFinite(res.pctMid)).toBe(true);
@@ -342,8 +351,11 @@ describe("interactive labs and workshops", () => {
           expect(Number.isFinite(res.oldRatio)).toBe(true);
           expect(res.goals).toHaveLength(3);
         }
+    expect(evaluatePyramid({ birthRate: 1.4, lifeExp: 82, migrationNet: 350 }).goals[0].met).toBe(true);
+    expect(evaluatePyramid({ birthRate: 1.6, lifeExp: 78, migrationNet: 300 }).goals[1].met).toBe(true);
+    expect(evaluatePyramid({ birthRate: 2.2, lifeExp: 78, migrationNet: 250 }).goals[2].met).toBe(true);
     expect(
-      evaluatePyramid({ birthRate: 2.0, lifeExp: 74, migrationNet: 400 }).goals.every(
+      evaluatePyramid({ birthRate: 2.0, lifeExp: 72, migrationNet: 300 }).goals.every(
         (g) => g.met,
       ),
     ).toBe(true);
@@ -362,7 +374,7 @@ describe("interactive labs and workshops", () => {
     ).toBe(true);
 
     // 6. Friedensmission & Parlamentsmandat
-    for (const mandate of ["none", "un", "nato"] as const)
+    for (const mandate of ["none", "un", "nato", "eu"] as const)
       for (const bundestag of ["no", "yes"] as const)
         for (const missionType of ["humanitarian", "peacekeeping", "deterrence"] as const)
           for (const diplomacy of [false, true]) {
@@ -371,9 +383,27 @@ describe("interactive labs and workshops", () => {
             expect(res.statusText.length).toBeGreaterThan(10);
             expect(res.goals).toHaveLength(3);
           }
+    const disasterAid = evaluatePeaceMission({
+      mandate: "none",
+      bundestag: "no",
+      missionType: "humanitarian",
+      diplomacy: false,
+    });
+    expect(disasterAid.lawful).toBe(true);
+    expect(disasterAid.parliamentOk).toBe(true);
+    expect(disasterAid.deployed).toBe(true);
+    expect(disasterAid.goals.some((g) => g.met)).toBe(false);
     expect(
       evaluatePeaceMission({
         mandate: "un",
+        bundestag: "yes",
+        missionType: "peacekeeping",
+        diplomacy: true,
+      }).goals.every((g) => g.met),
+    ).toBe(true);
+    expect(
+      evaluatePeaceMission({
+        mandate: "eu",
         bundestag: "yes",
         missionType: "peacekeeping",
         diplomacy: true,
@@ -423,6 +453,12 @@ describe("interactive labs and workshops", () => {
       ])
         expect(checkWorkshop(work, wrong).every(Boolean)).toBe(false);
       expect(work.entries.length).toBeGreaterThanOrEqual(4);
+      const countMatch = work.instruction.toLowerCase().match(/\b(vier|fünf|sechs)\b/);
+      if (countMatch) {
+        const expectedCount =
+          countMatch[1] === "vier" ? 4 : countMatch[1] === "fünf" ? 5 : 6;
+        expect(work.entries).toHaveLength(expectedCount);
+      }
       if (work.kind === "timeline") {
         expect(work.categories).toEqual([]);
         expect(

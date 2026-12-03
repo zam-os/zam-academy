@@ -38,6 +38,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | French 8 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-8/`](franzoesisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-8` |
 | French 6 Gymnasium (Bavaria, 1. FS) | [`franzoesisch-gymnasium-6/`](franzoesisch-gymnasium-6/) | https://academy.zam-os.org/franzoesisch-gymnasium-6/ | `zam-academy:franzoesisch-gymnasium-6` |
 | French 5 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-5/`](franzoesisch-gymnasium-5/) | https://academy.zam-os.org/franzoesisch-gymnasium-5/ | `zam-academy:franzoesisch-gymnasium-5` |
+| French 9 Gymnasium (Bavaria, second foreign language) | [`franzoesisch-2fs-gymnasium-9/`](franzoesisch-2fs-gymnasium-9/) | https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/ | `zam-academy:franzoesisch-2fs-gymnasium-9` |
 | Englisch 5 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-5/`](englisch-mittelschule-5/) | https://academy.zam-os.org/englisch-mittelschule-5/ | `zam-academy:englisch-mittelschule-5` |
 | Englisch 6 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-6/`](englisch-mittelschule-6/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-6` |
 | Grade 8 English, Bavarian Mittelschule (LehrplanPLUS) | [`englisch-mittelschule-8/`](englisch-mittelschule-8/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-8` |
@@ -107,6 +108,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | BwR 9 Realschule (LehrplanPLUS Bayern, Zweig II) | [`bwr-realschule-9/`](bwr-realschule-9/) | https://academy.zam-os.org/bwr-realschule-9/ | `zam-academy:bwr-realschule-9` |
 | Wirtschaft und Recht 8 Realschule (Bavaria, LehrplanPLUS, track II) | [`wirtschaft-recht-realschule-8/`](wirtschaft-recht-realschule-8/) | https://academy.zam-os.org/wirtschaft-recht-realschule-8/ | `zam-academy:wirtschaft-recht-realschule-8` |
 | Wirtschaft und Recht 8 Gymnasium (LehrplanPLUS Bayern, Wirtschaftswissenschaftliches Gymnasium) | [`wirtschaft-recht-gymnasium-8/`](wirtschaft-recht-gymnasium-8/) | Built by Pages on merge | `zam-academy:wirtschaft-recht-gymnasium-8` |
+| Grade 9 Economics and Law (Bavarian Gymnasium, WWG) | [wirtschaft-recht-gymnasium-9](wirtschaft-recht-gymnasium-9/) | Built by Pages on merge | `zam-academy:wirtschaft-recht-gymnasium-9` |
 | Wirtschaft und Recht 9 Realschule (LehrplanPLUS Bayern, WPFG I und III) | [`wirtschaft-recht-realschule-9/`](wirtschaft-recht-realschule-9/) | https://academy.zam-os.org/wirtschaft-recht-realschule-9/ | `zam-academy:wirtschaft-recht-realschule-9` |
 | Französisch 9 Realschule (LehrplanPLUS Bayern, Wahlpflichtfächergruppe IIIa, zweite Fremdsprache) | [`franzoesisch-realschule-9/`](franzoesisch-realschule-9/) | https://academy.zam-os.org/franzoesisch-realschule-9/ | `zam-academy:franzoesisch-realschule-9` |
 | Französisch 10 Realschule (LehrplanPLUS Bayern, Wahlpflichtfächergruppe IIIa, zweite Fremdsprache) | [`franzoesisch-realschule-10/`](franzoesisch-realschule-10/) | https://academy.zam-os.org/franzoesisch-realschule-10/ | `zam-academy:franzoesisch-realschule-10` |
@@ -155,7 +157,7 @@ The rules come from [ADR 2026-10-19](https://github.com/zam-os/zam/blob/main/doc
 - **The app teaches; the cell keeps.** The cards of a topic live only in `<app>/cell.json`, a KVT tile. An app ships no card list or card export of its own, and app and cell change in the same PR.
 - **Cards cite lessons** as `https://academy.zam-os.org/<app>/#lesson=<lesson id>`. The fragment keeps one app = one library topic in ZAM.
 - **Lesson ids are a public contract.** Each app's test pins its lesson ids and checks that every card cites an existing lesson.
-- **CI installs every cell** into a throw-away library with the published `zam-core` (`scripts/validate-cells.mjs`).
+- **CI installs affected cells** into a throw-away library with the published `zam-core` (`scripts/validate-cells.mjs`).
 - **History changes require approval.** The catalog builder refuses cells with `replaces` or `retired_items` unless their `replaces-de-by.json` records a valid approval date and documents exactly those changes: every A/B row is replaced by its one named `academy_slug`, a C row is never replaced (it may be retired), and no undocumented `replaces` or `retired_items` exist. CI tests this safeguard; Pages checks it before building or uploading the site. An unapproved proposal therefore blocks publication.
 - **Local drafts stay unpublished.** Every package has `<app>/publication.json` with schema `1`, status `local-only` or `ready` and its package `version`. The catalog and public registry check exclude `local-only` cells; invalid metadata fails closed. Cell validation still checks drafts. The Pages loop refuses local-only or invalid markers before building or copying any app, even if its list accidentally includes a draft. Publication also requires the Pages entry and explicit release authority.
 - **Every package shows its version.** `0.n` means not yet accepted by a teacher of the grade, `1.n` accepted by one, `2.n` and higher a fully new package type. Every merged change to a package folder raises the minor number: `node scripts/package-version.mjs bump <app>` sets it in `publication.json`, in `academy.json` (the atlas shows it) and in the badge inside the app's `zam-home-link`. CI's `changes` job refuses a changed package whose version did not rise. Only Thomas raises the major number; `approval` in `publication.json` records his decision for that major number. The app shows the status as text next to the version (for example `Version 0.0 · Lehrkraftprüfung offen`), not only as a tooltip. The package version is not the cell `version`, which ZAM reads.
@@ -188,6 +190,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # BwR 9: cd bwr-realschule-9 (dev server on :5191)
 # Wirtschaft und Recht 8: cd wirtschaft-recht-realschule-8 (dev server on :5294)
 # Wirtschaft und Recht 8 Gymnasium: cd wirtschaft-recht-gymnasium-8 (dev server on :5300)
+# Grade 9 Economics and Law Gymnasium: cd wirtschaft-recht-gymnasium-9 (dev server on :5327)
 # Wirtschaft und Recht 9: cd wirtschaft-recht-realschule-9 (dev server on :5192)
 # Deutsch 9: cd deutsch-realschule-9 (dev server on :5193)
 # Mathematik 10: cd mathematik-realschule-10 (dev server on :5194)
@@ -244,7 +247,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Biologie 5 Realschule: cd biologie-realschule-5 (dev server on :5238)
 # Geschichte/Politik/Geographie 5 Mittelschule: cd gpg-mittelschule-5 (dev server on :5241)
 # Geschichte/Politik/Geographie 8 Mittelschule: cd gpg-mittelschule-8 (dev server on :5298)
-# Geschichte/Politik/Geographie 9 Mittelschule: cd gpg-mittelschule-9 (dev server on :5327)
+# Geschichte/Politik/Geographie 9 Mittelschule: cd gpg-mittelschule-9 (dev server on :5328)
 # Politics and Society 6 Mittelschule: cd politik-mittelschule-6 (dev server on :5261)
 # Politics and Society 7 Mittelschule: cd politik-mittelschule-7 (dev server on :5270)
 # Natur und Technik 5 Mittelschule: cd nt-mittelschule-5 (dev server on :5243)
@@ -293,6 +296,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 8 Gymnasium (first foreign language): cd franzoesisch-gymnasium-8 (dev server on :5308)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
+# French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)
@@ -317,7 +321,11 @@ npm run build    # single-file build in dist/index.html
 npm run package:zip   # offline zip in release/
 ```
 
-CI (`.github/workflows/ci.yml`) tests and builds the apps a pull request or push changed and uploads their offline zips as artifacts: an app is tested when a file in its folder changed, every app when the package jobs of the CI workflow changed or the base commit is unknown (`scripts/changed-apps.mjs`). The `cells` job validates every cell on each run. Pages runs no test suites. Pages (`.github/workflows/pages.yml`) publishes `index.html` plus every app's build on each push to `main`.
+CI (`.github/workflows/ci.yml`) tests and builds changed packages, their affected consumers and the packages those checks depend on. It uploads the selected packages' offline ZIPs as artifacts. The `cells` job installs the selected cells in disposable libraries and runs their migration checks. Catalog publication rules and registry consistency are checked on every run. Shared CI changes or an unknown base select all packages. Use `node scripts/changed-apps.mjs <base> --plan` to inspect the selection.
+
+Register package-specific scripts in `scripts/package-ci.json`. `appChecks` runs scripts from the package directory after the offline ZIP build. `cellChecks` runs them from the repository root with `ZAM_CORE` set. Use script basenames without `.mjs`. List cross-package build and test dependencies in `dependsOn`. For checks that only read specific files outside the package, `appInputs` and `cellInputs` accept repository-relative glob patterns and select the corresponding jobs. A browser check that serves a sibling app can use `browserBuild` to build that dependency in its job.
+
+Pages (`.github/workflows/pages.yml`) publishes `index.html` plus every app's build on each push to `main`.
 
 The package for Bavarian Grade 11 introductory biology is documented in the [package README](biologie-gymnasium-11/) and the [curriculum and legacy card comparison](docs/biologie-gymnasium-11-coverage.md). It is for the Einführungsklasse when biology is offered. Teacher review and videos remain open; the Academy listing and app show version 0.
 

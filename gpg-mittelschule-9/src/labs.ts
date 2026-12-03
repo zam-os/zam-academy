@@ -108,7 +108,7 @@ export function evaluateSupplyChain(s: SupplyChainState) {
     },
     {
       id: "co2-low",
-      label: "CO₂-Fußabdruck je Anlage unter 1 100 kg drücken",
+      label: "CO₂-Fußabdruck je Baugruppe unter 1 100 kg drücken",
       met: valid && co2Kg < 1100,
     },
     {
@@ -191,9 +191,9 @@ export function evaluatePyramid(s: PyramidState) {
     Number.isFinite(s.migrationNet) &&
     s.migrationNet >= 0 &&
     s.migrationNet <= 500;
-  const rawYoung = valid ? s.birthRate * 14 : 1;
-  const rawMid = valid ? 34 + (s.migrationNet / 400) * 14 : 1;
-  const rawOld = valid ? Math.max(8, (s.lifeExp - 62) * 1.15) : 1;
+  const rawYoung = valid ? s.birthRate * 13 : 1;
+  const rawMid = valid ? 51 + (s.migrationNet / 400) * 12 : 1;
+  const rawOld = valid ? Math.max(8, (s.lifeExp - 59) * 1.1) : 1;
   const total = rawYoung + rawMid + rawOld;
   const pctYoung = (rawYoung / total) * 100;
   const pctMid = (rawMid / total) * 100;
@@ -207,19 +207,19 @@ export function evaluatePyramid(s: PyramidState) {
         : "Glockenform (ausgeglichen)";
   const goals: LabGoal[] = [
     {
-      id: "mid-52",
-      label: "Anteil im Erwerbsalter (20–64 Jahre) über 52 % halten",
-      met: valid && pctMid > 52,
+      id: "mid-58",
+      label: "Anteil im Erwerbsalter (20–64 Jahre) mindestens 58 % halten",
+      met: valid && pctMid >= 58,
     },
     {
-      id: "ratio-45",
-      label: "Altenquotient unter 45 Ältere je 100 Erwerbsfähige senken",
-      met: valid && oldRatio < 45,
+      id: "ratio-41",
+      label: "Altenquotient unter 41 Ältere je 100 Erwerbsfähige senken",
+      met: valid && oldRatio < 41,
     },
     {
       id: "shape-young",
-      label: "Ausgeglichene Basis erreichen (≥ 28 % unter 20 Jahre und ≥ Anteil 65+)",
-      met: valid && pctYoung >= 28 && pctYoung >= pctOld,
+      label: "Ausgeglichene Basis erreichen (≥ 24 % unter 20 Jahre und ≥ Anteil 65+)",
+      met: valid && pctYoung >= 24 && pctYoung >= pctOld,
     },
   ];
   return { valid, pctYoung, pctMid, pctOld, oldRatio, shapeName, goals };
@@ -279,7 +279,7 @@ export function evaluateSystemScale(s: SystemScaleState) {
 
 /* ---------- 6. Friedensmission & Parlamentsmandat ---------- */
 export interface PeaceMissionState {
-  mandate: "none" | "un" | "nato";
+  mandate: "none" | "un" | "nato" | "eu";
   bundestag: "no" | "yes";
   missionType: "humanitarian" | "peacekeeping" | "deterrence";
   diplomacy: boolean;
@@ -291,31 +291,34 @@ export const PEACE_DEFAULT: PeaceMissionState = {
   diplomacy: false,
 };
 export function evaluatePeaceMission(s: PeaceMissionState) {
-  const lawful = s.mandate !== "none";
-  const parliamentOk = s.missionType === "humanitarian" ? true : s.bundestag === "yes";
+  const isArmed = s.missionType !== "humanitarian";
+  const lawful = !isArmed ? true : s.mandate !== "none";
+  const parliamentOk = !isArmed ? true : s.bundestag === "yes";
   const deployed = lawful && parliamentOk;
-  const statusText = !lawful
-    ? "Einsatz abgelehnt: Es fehlt ein gültiges Mandat (UN-Resolution oder NATO-Bündnisfall)."
-    : !parliamentOk
-      ? "Blockiert im Bundestag: Bewaffnete Auslandseinsätze erfordern zwingend die Parlamentszustimmung."
-      : s.diplomacy
-        ? "Rechtmäßiger Einsatz mit begleitendem OSZE-/Verhandlungspfad zur Konfliktlösung."
-        : "Einsatz genehmigt – ohne politischen Dialog droht jedoch ein Dauerkonflikt.";
+  const statusText = !isArmed
+    ? "Unbewaffnete Katastrophenhilfe zulässig (Amtshilfe bzw. Zustimmung des Empfängerstaates; kein bewaffnetes Einsatzmandat nach Parlamentsbeteiligungsgesetz nötig)."
+    : !lawful
+      ? "Einsatz abgelehnt: Für einen bewaffneten Auslandseinsatz fehlt ein völkerrechtliches Mandat (UN, NATO Art. 5 oder EU-Mission)."
+      : !parliamentOk
+        ? "Blockiert im Bundestag: Bewaffnete Auslandseinsätze erfordern nach dem Parlamentsvorbehalt vorherige Bundestagszustimmung."
+        : s.diplomacy
+          ? "Rechtmäßiger bewaffneter Einsatz mit begleitendem OSZE-/Verhandlungspfad zur Konfliktlösung."
+          : "Bewaffneter Einsatz genehmigt – ohne politischen Dialog droht jedoch ein Dauerkonflikt.";
   const goals: LabGoal[] = [
     {
       id: "peace-law",
-      label: "Völkerrechtliche Grundlage sichern (UN-Mandat oder NATO Art. 5)",
-      met: lawful,
+      label: "Für bewaffnete Mission völkerrechtliches Mandat sichern (UN, NATO oder EU)",
+      met: isArmed && s.mandate !== "none",
     },
     {
       id: "peace-parl",
-      label: "Parlamentsvorbehalt erfüllen: Bewaffnete Mission nur mit Bundestagsmandat",
-      met: lawful && s.bundestag === "yes" && s.missionType !== "humanitarian",
+      label: "Parlamentsvorbehalt erfüllen: Bewaffnete Mission mit Bundestagsmandat genehmigen",
+      met: isArmed && deployed,
     },
     {
       id: "peace-diplomacy",
-      label: "Nachhaltigen Frieden stärken: Legales Mandat mit aktivem Dialog verbinden",
-      met: deployed && s.diplomacy,
+      label: "Nachhaltigen Frieden stärken: Legale bewaffnete Mission mit aktivem Dialog verbinden",
+      met: isArmed && deployed && s.diplomacy,
     },
   ];
   return { lawful, parliamentOk, deployed, statusText, goals };
@@ -432,11 +435,11 @@ function renderSupplyChainSvg(s: SupplyChainState, r: ReturnType<typeof evaluate
     <rect x="${x0}" y="50" width="${barW}" height="20" rx="4" fill="var(--soft)"/>
     <rect x="${x0}" y="50" width="${f1(wRisk)}" height="20" rx="4" fill="${r.supplyRisk < 30 ? "#1f7a3a" : "#d4483b"}"/>
     <text x="${f1(x0 + barW + 10)}" y="65" class="lbl small strong">${r.supplyRisk} %</text>
-    <text x="16" y="102" class="lbl small">CO₂ je Anlage</text>
+    <text x="16" y="102" class="lbl small">CO₂ je Baugruppe</text>
     <rect x="${x0}" y="88" width="${barW}" height="20" rx="4" fill="var(--soft)"/>
     <rect x="${x0}" y="88" width="${f1(wCo2)}" height="20" rx="4" fill="${r.co2Kg < 1100 ? "#1f7a3a" : "#9a4a07"}"/>
     <text x="${f1(x0 + barW + 10)}" y="103" class="lbl small strong">${fmt(r.co2Kg, 0)} kg</text>
-    <text x="16" y="144" class="lbl small strong">Stückkosten im Betrieb: ${fmt(r.unitCost, 0)} € · Lagerpuffer: ${s.bufferDays} Tage</text>
+    <text x="16" y="144" class="lbl small strong">Stückkosten je Baugruppe: ${fmt(r.unitCost, 0)} € · Lagerpuffer: ${s.bufferDays} Tage</text>
   </svg>`;
 }
 
@@ -463,7 +466,7 @@ function renderCo2BudgetSvg(r: ReturnType<typeof evaluateCo2Budget>): string {
     <line x1="${f1(x15)}" y1="88" x2="${f1(x15)}" y2="116" stroke="var(--f-green)" stroke-width="2"/>
     <line x1="${f1(x20)}" y1="88" x2="${f1(x20)}" y2="116" stroke="var(--f-red)" stroke-width="2"/>
     <text x="${f1(x0 + barW + 10)}" y="107" class="lbl small strong">+${fmt(r.tempPath)} °C</text>
-    <text x="16" y="144" class="lbl tiny">Grüne Linie = +1,5 °C (Paris-Ziel) · Rote Linie = +2,0 °C (Obergrenze)</text>
+    <text x="16" y="144" class="lbl tiny">Grüne Linie = +1,5 °C · Rote Linie = +2,0 °C (Paris-Ziel: deutlich unter 2 °C)</text>
   </svg>`;
 }
 
@@ -516,6 +519,7 @@ function renderSystemScaleSvg(r: ReturnType<typeof evaluateSystemScale>): string
 }
 
 function renderPeaceMissionSvg(s: PeaceMissionState, r: ReturnType<typeof evaluatePeaceMission>): string {
+  const isArmed = s.missionType !== "humanitarian";
   const box = (x: number, y: number, w: number, h: number, title: string, sub: string, state: "pass" | "fail" | "idle") => {
     const attrs =
       state === "pass"
@@ -525,10 +529,24 @@ function renderPeaceMissionSvg(s: PeaceMissionState, r: ReturnType<typeof evalua
           : 'fill="var(--soft)" stroke="var(--line)" stroke-width="2"';
     return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" ${attrs}/><text x="${x + w / 2}" y="${y + 22}" text-anchor="middle" fill="var(--ink)" font-size="12" font-weight="700">${esc(title)}</text><text x="${x + w / 2}" y="${y + 40}" text-anchor="middle" fill="var(--ink)" font-size="10.5">${esc(sub)}</text>`;
   };
+  const lawSub = !isArmed
+    ? "Amtshilfe / Zustimmung"
+    : s.mandate === "none"
+      ? "kein Mandat"
+      : s.mandate === "un"
+        ? "UN-Resolution"
+        : s.mandate === "nato"
+          ? "NATO Art. 5"
+          : "EU-Mission";
+  const parlSub = !isArmed
+    ? "kein Mandat nötig"
+    : s.bundestag === "yes"
+      ? "Mandat erteilt"
+      : "keine Mehrheit";
   return `<svg class="figure-svg lab-svg" viewBox="0 0 640 120" role="img" aria-label="Prüfpfad für Auslandseinsätze über Völkerrecht, Bundestagsmandat, Einsatzform und Verhandlungen">
-    ${box(12, 26, 142, 56, "1. Völkerrecht", s.mandate === "none" ? "kein Mandat" : s.mandate === "un" ? "UN-Resolution" : "NATO Art. 5", r.lawful ? "pass" : "fail")}
+    ${box(12, 26, 142, 56, "1. Völkerrecht", lawSub, r.lawful ? "pass" : "fail")}
     <path d="M154 54H174" stroke="var(--ink)" stroke-width="2.5"/>
-    ${box(174, 26, 148, 56, "2. Bundestag", s.missionType === "humanitarian" ? "Amtshilfe / Kat." : s.bundestag === "yes" ? "Mandat erteilt" : "keine Mehrheit", !r.lawful ? "idle" : r.parliamentOk ? "pass" : "fail")}
+    ${box(174, 26, 148, 56, "2. Bundestag", parlSub, !r.lawful ? "idle" : r.parliamentOk ? "pass" : "fail")}
     <path d="M322 54H342" stroke="var(--ink)" stroke-width="2.5"/>
     ${box(342, 26, 136, 56, "3. Einsatz", r.deployed ? "genehmigt" : "gestoppt", r.deployed ? "pass" : "fail")}
     <path d="M478 54H498" stroke="var(--ink)" stroke-width="2.5"/>
@@ -576,14 +594,14 @@ export function renderLab(labId: LabId): string {
   if (labId === "co2-budget") {
     const r = evaluateCo2Budget(CO2_DEFAULT);
     return `<section class="panel lab" data-lab="co2-budget" aria-labelledby="lab-title"><span class="eyebrow">MODELL-LABOR</span><h2 id="lab-title">Globales CO₂-Budget und Klimaziele</h2><p class="small">Vereinfachtes Modell des weltweiten Restbudgets (~ 200 Gt CO₂ ab Ausgangsjahr). Prüfe den Einfluss von Energie, Tempo und Waldschutz.</p><div class="lab-controls">
-      <label><span>Kohle- &amp; Ölanteil weltweit: <output id="out-coalShare">35 %</output></span><input type="range" data-control="coalShare" min="0" max="50" step="5" value="35"></label>
+      <label><span>Kohleanteil an der Weltstromerzeugung: <output id="out-coalShare">35 %</output></span><input type="range" data-control="coalShare" min="0" max="50" step="5" value="35"></label>
       <label><span>Ausbautempo Erneuerbare: <output id="out-renewPace">2 Punkte/Jahr</output></span><input type="range" data-control="renewPace" min="1" max="10" step="1" value="2"></label>
       <label class="toggle"><input type="checkbox" data-control="forestStop"> Abholzung stoppen &amp; Wälder aufforsten</label>
     </div><div id="lab-output" role="status" aria-live="polite">${renderCo2BudgetSvg(r)}${renderGoalsHtml(r.goals)}</div></section>`;
   }
   if (labId === "alterspyramide") {
     const r = evaluatePyramid(PYRAMID_DEFAULT);
-    return `<section class="panel lab" data-lab="alterspyramide" aria-labelledby="lab-title"><span class="eyebrow">MODELL-LABOR</span><h2 id="lab-title">Alterspyramide und Demographie testen</h2><p class="small">Vereinfachtes Bevölkerungsmodell. Beobachte, wie Geburtenrate, Lebenserwartung und Zuwanderung den Altersaufbau verschieben.</p><div class="lab-controls">
+    return `<section class="panel lab" data-lab="alterspyramide" aria-labelledby="lab-title"><span class="eyebrow">MODELL-LABOR</span><h2 id="lab-title">Alterspyramide und Demographie testen</h2><p class="small">Vereinfachtes langfristiges Prognosemodell (Trend bei anhaltenden Werten; reale Destatis-Daten sind oben verlinkt). Beobachte, wie Geburtenrate, Lebenserwartung und Zuwanderung den Altersaufbau verschieben.</p><div class="lab-controls">
       <label><span>Kinder je Frau (Geburtenrate): <output id="out-birthRate">1,4</output></span><input type="range" data-control="birthRate" min="1.2" max="2.6" step="0.2" value="1.4"></label>
       <label><span>Lebenserwartung: <output id="out-lifeExp">82 Jahre</output></span><input type="range" data-control="lifeExp" min="70" max="88" step="2" value="82"></label>
       <label><span>Netto-Zuwanderung (Tsd./Jahr): <output id="out-migrationNet">50</output></span><input type="range" data-control="migrationNet" min="0" max="400" step="50" value="50"></label>
@@ -599,7 +617,7 @@ export function renderLab(labId: LabId): string {
   if (labId === "friedensmission-mandat") {
     const r = evaluatePeaceMission(PEACE_DEFAULT);
     return `<section class="panel lab" data-lab="friedensmission-mandat" aria-labelledby="lab-title"><span class="eyebrow">MODELL-LABOR</span><h2 id="lab-title">Einsatzmandat und Parlamentsvorbehalt prüfen</h2><p class="small">Untersuche, unter welchen rechtlichen und demokratischen Voraussetzungen ein Einsatz der Bundeswehr zulässig ist.</p><div class="lab-controls">
-      <label><span>Völkerrechtliches Mandat</span><select data-control="mandate"><option value="none" selected>Kein Mandat</option><option value="un">UN-Sicherheitsratsmandat</option><option value="nato">NATO-Bündnisfall (Art. 5)</option></select></label>
+      <label><span>Völkerrechtliches Mandat</span><select data-control="mandate"><option value="none" selected>Kein Mandat</option><option value="un">UN-Sicherheitsratsmandat</option><option value="nato">NATO-Bündnisfall (Art. 5)</option><option value="eu">EU-Mission (GSVP)</option></select></label>
       <label><span>Deutscher Bundestag</span><select data-control="bundestag"><option value="no" selected>Keine Zustimmung</option><option value="yes">Zustimmung erteilt</option></select></label>
       <label><span>Einsatzart</span><select data-control="missionType"><option value="humanitarian">Katastrophenhilfe (unbewaffnet)</option><option value="peacekeeping" selected>Bewaffnete Schutzmission</option><option value="deterrence">Bündnisverteidigung</option></select></label>
       <label class="toggle"><input type="checkbox" data-control="diplomacy"> Begleitende Verhandlungen &amp; OSZE-Dialog</label>
@@ -675,7 +693,7 @@ export function bindLab(root: HTMLElement, labId: LabId): void {
       out.innerHTML = `${renderSystemScaleSvg(r)}${renderGoalsHtml(r.goals)}`;
     } else if (labId === "friedensmission-mandat") {
       const s: PeaceMissionState = {
-        mandate: val("mandate")!.value as "none" | "un" | "nato",
+        mandate: val("mandate")!.value as PeaceMissionState["mandate"],
         bundestag: val("bundestag")!.value as "no" | "yes",
         missionType: val("missionType")!.value as "humanitarian" | "peacekeeping" | "deterrence",
         diplomacy: (val("diplomacy") as HTMLInputElement).checked,

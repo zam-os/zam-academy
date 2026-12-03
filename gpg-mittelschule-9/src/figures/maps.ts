@@ -103,7 +103,7 @@ export function euEntwicklungKarte(): string {
     ${part(
       "eu-1951",
       "Gründerstaaten 1951/1957 (EGKS & EWG)",
-      "Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande gründeten 1951 die Montanunion (EGKS) und 1957 die EWG zur Friedenssicherung.",
+      "Belgien, die Bundesrepublik Deutschland, Frankreich, Italien, Luxemburg und die Niederlande gründeten 1951 die Montanunion (EGKS) und 1957 die EWG zur Friedenssicherung.",
       `<rect class="box-blue" x="14" y="${ly}" width="164" height="52" rx="8"/><rect class="eu-core" x="24" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(46, ly + 22, "Gründerstaaten (6)\n1951/1957", "lbl tiny", "start", 14)}`,
     )}
     ${part(
@@ -335,7 +335,7 @@ export function gedenkstaettenBayernKarte(): string {
     ${part(
       "kz-flossenbuerg",
       "Nummer 2: KZ-Gedenkstätte Flossenbürg",
-      "1938 in der Oberpfalz errichtet (Granitsteinbruch, Häftlinge aus über 40 Nationen, über 80 Außenlager). Bewahrt Erinnerungen und erforscht Schicksale.",
+      "1938 in der Oberpfalz errichtet (Granitsteinbruch, rund 100 000 Häftlinge aus über 40 Nationen, über 80 Außenlager). Bewahrt Erinnerungen und erforscht Schicksale.",
       `${marker(fx, fy, 2)}${label(fx + 15, fy + 4, "Flossenbürg", "lbl small strong", "start")}`,
     )}
   `;
