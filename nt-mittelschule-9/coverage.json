@@ -1,0 +1,1126 @@
+{
+	"curriculum": {
+		"R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/regelklasse",
+		"M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/nt/mittlere-reife-klasse"
+	},
+	"curriculum_sha256": {
+		"R": "6c63aec0bf65b751d8f9e83a619ce211884351310b48bc084cde58edfc9c8f86",
+		"M": "b602ed8e2fe0773fea1110f03acc778ec2146112239e902636715cddf720b0ee"
+	},
+	"checked": "2026-12-03",
+	"scope": {
+		"sections": [
+			"1",
+			"2.1",
+			"2.2",
+			"2.3",
+			"2.4",
+			"3.1",
+			"3.2",
+			"4.1",
+			"4.2",
+			"4.3",
+			"4.4",
+			"4.5"
+		],
+		"note": "The whole Fachlehrplan Natur und Technik 9: Lernbereich 1 (scientific methods), 2 (chemistry: carbon as basis of life, raw materials, hydrocarbons, plastics, alcohols and carbohydrates), 3 (biology: cells, genetics and applied genetics) and 4 (physics and human biology: radioactivity, nuclear energy, energy supply, nervous system, communication and information technology). Real experiments, research, model building and discussions are supported, not claimed (status supported).",
+		"not_covered": []
+	},
+	"neighbours": [
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/regelklasse",
+			"title": "LehrplanPLUS - Mittelschule - 8 - Natur und Technik - Fachlehrpläne",
+			"sha256": "b07d6348c5ee779439fe31d742a31d2d4f73571bd736de44e582e35de537e62c"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/nt/mittlere-reife-klasse",
+			"title": "LehrplanPLUS - Mittelschule - 8 - Natur und Technik - Fachlehrpläne",
+			"sha256": "d22820431ebbfb128cc10ab02dd79e78fc4a07a898e254889639236a65ab4775"
+		},
+		{
+			"uri": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/nt/mittlere-reife-klasse",
+			"title": "LehrplanPLUS - Mittelschule - 10 - Natur und Technik - Fachlehrpläne",
+			"sha256": "5df4fe677f9000b87f5bfaa0eff7eea1abdfcb00e98e463aadbf557a1b4fef5b"
+		}
+	],
+	"rows": [
+		{
+			"id": "R-1-1",
+			"track": "R",
+			"lb": "1",
+			"competence": "führen weitgehend selbständig naturwissenschaftliche Untersuchungen durch, werten ihre gewonnenen Ergebnisse aus und wenden fachspezifische Veranschaulichungen sowie einfache Formen der Mathematisierung an.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "supported",
+			"evidence": "The yeast-gas lab plots a model measurement series (gas volume against sugar) with a control without sugar; tasks evaluate tables and proportional values. Real investigations stay in class."
+		},
+		{
+			"id": "R-1-2",
+			"track": "R",
+			"lb": "1",
+			"competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, prüfen sie auf Relevanz und setzen ihre Ergebnisse zur Eingangshypothese in Beziehung.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "implemented",
+			"evidence": "The lab switches on error sources (leaking stopper, cold water bath) and asks whether the model values still support the starting hypothesis; tasks spot the faulty value in a series."
+		},
+		{
+			"id": "R-1-3",
+			"track": "R",
+			"lb": "1",
+			"competence": "zeigen überwiegend angeleitet Verknüpfungen zwischen gesellschaftlichen, technischen sowie ökologischen Entwicklungen auf der einen Seite und Erkenntnissen der Naturwissenschaften auf der anderen Seite auf.",
+			"lessons": [
+				"forschung-bewerten",
+				"kohlenstoffkreislauf",
+				"primaerenergie"
+			],
+			"status": "implemented",
+			"evidence": "Links between science and society: carbon cycle and climate, the changing energy mix and the statements lab on nuclear energy, genetic engineering and alcohol."
+		},
+		{
+			"id": "R-1-4",
+			"track": "R",
+			"lb": "1",
+			"competence": "planen, strukturieren, protokollieren und reflektieren Arbeitsabläufe sowie deren Ergebnisse weitgehend selbständig.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "supported",
+			"evidence": "Tasks put the steps of an investigation in order and check plan, measurement and result against each other; writing and reflecting a real protocol stays in class."
+		},
+		{
+			"id": "R-1-5",
+			"track": "R",
+			"lb": "1",
+			"competence": "diskutieren Arbeitsergebnisse und Sachverhalte unter vorgegebenen Gesichtspunkten sachgerecht.",
+			"lessons": [
+				"forschung-bewerten",
+				"kernenergie-bewerten"
+			],
+			"status": "supported",
+			"evidence": "Learners sort statements into facts, value judgements and unsupported claims and weigh arguments as a basis for a discussion; the discussion itself happens in class."
+		},
+		{
+			"id": "R-1-6",
+			"track": "R",
+			"lb": "1",
+			"competence": "recherchieren in unterschiedlichen Quellen zu einem naturwissenschaftlichen Thema.",
+			"lessons": [
+				"forschung-bewerten",
+				"primaerenergie",
+				"strahlung-nutzen"
+			],
+			"status": "supported",
+			"evidence": "Lessons link official sources (Umweltbundesamt, AG Energiebilanzen, Bundesamt für Strahlenschutz) and ask learners to check claims there; the research itself stays with the learners."
+		},
+		{
+			"id": "R-1-7",
+			"track": "R",
+			"lb": "1",
+			"competence": "beschreiben komplexe Sachverhalte unter Verwendung der Fachsprache.",
+			"lessons": [
+				"messreihe",
+				"alkane",
+				"erbinformation",
+				"nervensystem"
+			],
+			"status": "implemented",
+			"evidence": "Explanations, quick checks and tasks use the terms of the curriculum (homologe Reihe, Chromosom, Gen, Halbwertszeit, Synapse) and ask for the right term."
+		},
+		{
+			"id": "R-1-8",
+			"track": "R",
+			"lb": "1",
+			"competence": "beschreiben und beurteilen Erkenntnisse und Methoden aktueller Forschung und Technik unter Berücksichtigung ethischer sowie gesellschaftlicher Werte.",
+			"lessons": [
+				"forschung-bewerten",
+				"gentechnik",
+				"humangenetik"
+			],
+			"status": "implemented",
+			"evidence": "Insulin from bacteria, prenatal diagnostics and statements on research are described and judged with scientific and ethical arguments kept apart."
+		},
+		{
+			"id": "R-1-9",
+			"track": "R",
+			"lb": "1",
+			"competence": "nutzen Fachwissen zum Bewerten von Risiken und Sicherheitsmaßnahmen bei Experimenten, im Alltag und bei modernen Technologien.",
+			"lessons": [
+				"gefahrstoffe",
+				"strahlungsarten",
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "GHS pictograms and protective measures, shielding of radiation and the reactor lab with control rods and cooling apply knowledge to risks and safety."
+		},
+		{
+			"id": "R-1-10",
+			"track": "R",
+			"lb": "1",
+			"competence": "zeigen an einfachen Beispielen die Chancen und Grenzen naturwissenschaftlichen Handelns auf.",
+			"lessons": [
+				"forschung-bewerten",
+				"gentechnik",
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Opportunities and limits of science: what measurements can decide and what needs values, shown on genetic engineering and nuclear energy."
+		},
+		{
+			"id": "R-2.1-1",
+			"track": "R",
+			"lb": "2.1",
+			"competence": "beschreiben Entstehung, Eigenschaften und Verwendung von fossilen sowie regenerativen Rohstoffen und vergleichen sie hinsichtlich ihrer Vor- und Nachteile.",
+			"lessons": [
+				"rohstoffe"
+			],
+			"status": "implemented",
+			"evidence": "Profiles of oil, gas, coal, wood, rapeseed and potato starch: origin, time scale, use, advantages and drawbacks of fossil and renewable raw materials."
+		},
+		{
+			"id": "R-2.1-2",
+			"track": "R",
+			"lb": "2.1",
+			"competence": "beschreiben den Kohlenstoffkreislauf unter Verwendung von Fachsprache, dabei berücksichtigen sie Aspekte der Nachhaltigkeit und des Treibhauseffekts.",
+			"lessons": [
+				"kohlenstoffkreislauf"
+			],
+			"status": "implemented",
+			"evidence": "Carbon-cycle model with fossil fuels and forests; the lab shows when carbon dioxide in the air rises and links it to the greenhouse effect and sustainability."
+		},
+		{
+			"id": "R-2.1-3",
+			"track": "R",
+			"lb": "2.1",
+			"competence": "beschreiben die Aufbereitung von Erdöl und stellen wichtige Anwendungsbereiche der Erdölfraktionen dar.",
+			"lessons": [
+				"erdoel"
+			],
+			"status": "implemented",
+			"evidence": "Distillation column lab: the floor temperature selects the fraction (refinery gas, petrol, kerosene, diesel, residue) with its chain length and uses."
+		},
+		{
+			"id": "R-2.2-1",
+			"track": "R",
+			"lb": "2.2",
+			"competence": "erläutern die Bedeutung von Methan als Hauptbestandteil von Biogas bzw. Erdgas und stellen die Verbrennung von Methan als Wortgleichung dar.",
+			"lessons": [
+				"methan"
+			],
+			"status": "implemented",
+			"evidence": "Biogas plant lab (substrate, temperature, air) and methane as main component of natural gas and biogas; the combustion as word equation."
+		},
+		{
+			"id": "R-2.2-2",
+			"track": "R",
+			"lb": "2.2",
+			"competence": "schließen vom Molekülbau der homologen Reihe der Alkane auf deren typische Eigenschaften sowie Verwendungsmöglichkeiten in Alltag und Technik.",
+			"lessons": [
+				"alkane"
+			],
+			"status": "implemented",
+			"evidence": "Homologous series of alkanes from methane to decane: structural and molecular formula, boiling points, state at 20 °C and uses."
+		},
+		{
+			"id": "R-2.3-1",
+			"track": "R",
+			"lb": "2.3",
+			"competence": "teilen ausgewählte Kunststoffe aufgrund ihrer Eigenschaften in Gruppen ein, um deren Verwendungsmöglichkeiten aufzuzeigen.",
+			"lessons": [
+				"kunststoffe"
+			],
+			"status": "implemented",
+			"evidence": "Heat test of thermoplastics, thermosets and elastomers with the structure of their molecules and typical uses."
+		},
+		{
+			"id": "R-2.3-2",
+			"track": "R",
+			"lb": "2.3",
+			"competence": "beschreiben den Wertstoffkreislauf eines ausgewählten Kunststoffgegenstandes, wobei sie Möglichkeiten und Grenzen des Recyclings erläutern.",
+			"lessons": [
+				"recycling"
+			],
+			"status": "implemented",
+			"evidence": "Recycling lab: PET bottle, yoghurt pot and socket on deposit, yellow bag, residual waste or littering; material and energy recovery and their limits."
+		},
+		{
+			"id": "R-2.4-1",
+			"track": "R",
+			"lb": "2.4",
+			"competence": "erläutern die Gewinnung von Ethanol und beschreiben seine charakteristischen Eigenschaften.",
+			"lessons": [
+				"ethanol"
+			],
+			"status": "implemented",
+			"evidence": "Fermentation and distillation lab (yeast, temperature, 78 °C boiling point) and the properties of ethanol."
+		},
+		{
+			"id": "R-2.4-2",
+			"track": "R",
+			"lb": "2.4",
+			"competence": "leiten aus der Wirkung von Alkohol auf den menschlichen Körper Verhaltensregeln für einen sinnvollen Umgang mit Alkohol ab.",
+			"lessons": [
+				"alkohol-koerper"
+			],
+			"status": "implemented",
+			"evidence": "Blood-alcohol model (Widmark) with drink, body mass and time, effects per range and rules from the law on youth protection and road traffic."
+		},
+		{
+			"id": "R-2.4-3",
+			"track": "R",
+			"lb": "2.4",
+			"competence": "beschreiben den Aufbau von Kohlenhydraten und leiten daraus die Bedeutung der Glucose als deren Grundbaustein ab.",
+			"lessons": [
+				"kohlenhydrate"
+			],
+			"status": "implemented",
+			"evidence": "Starch and glucose tests on five samples; single, double and multiple sugars with glucose as building block."
+		},
+		{
+			"id": "R-2.4-4",
+			"track": "R",
+			"lb": "2.4",
+			"competence": "erläutern die Bedeutung von Zucker und Stärke für die menschliche Ernährung und leiten daraus Regeln für einen gesundheitsbewussten Umgang mit kohlenhydrathaltigen Produkten ab.",
+			"lessons": [
+				"zucker-ernaehrung"
+			],
+			"status": "implemented",
+			"evidence": "Blood-sugar curves after glucose, white bread and wholemeal bread; tasks on free sugars and rules for a healthy diet."
+		},
+		{
+			"id": "R-3.1-1",
+			"track": "R",
+			"lb": "3.1",
+			"competence": "erläutern Gemeinsamkeiten und Unterschiede in Aufbau und Funktion pflanzlicher und tierischer Zellen, um Zellen als strukturelle und funktionelle Grundbaueinheiten von Lebewesen zu beschreiben.",
+			"lessons": [
+				"zellen"
+			],
+			"status": "implemented",
+			"evidence": "Plant and animal cell compared part by part (membrane, plasma, nucleus, mitochondria, wall, vacuole, chloroplasts) with their functions."
+		},
+		{
+			"id": "R-3.1-2",
+			"track": "R",
+			"lb": "3.1",
+			"competence": "nutzen die Vorstellung über die Aufteilung des doppelten Chromosomensatzes bei der Keimzellenbildung, um die Festlegung des biologischen Geschlechts beim Menschen zu erklären.",
+			"lessons": [
+				"geschlecht"
+			],
+			"status": "implemented",
+			"evidence": "Egg and sperm with 22 + X or 22 + Y and the cross scheme: why half of the children are boys."
+		},
+		{
+			"id": "R-3.1-3",
+			"track": "R",
+			"lb": "3.1",
+			"competence": "beschreiben die Speicherung und Weitergabe von Erbinformationen auf zellulärer Ebene, um die Vererbung von körperlichen Eigenschaften beim Menschen zu erklären.",
+			"lessons": [
+				"erbinformation"
+			],
+			"status": "implemented",
+			"evidence": "Zoom from the human body via cell, nucleus and chromosome to DNA and gene; 46 chromosomes, half from each parent."
+		},
+		{
+			"id": "R-3.1-4",
+			"track": "R",
+			"lb": "3.1",
+			"competence": "erklären den Begriff Mutation wertfrei als Ergebnis einer Veränderung des Erbguts und benennen mögliche Ursachen.",
+			"lessons": [
+				"mutation"
+			],
+			"status": "implemented",
+			"evidence": "Mutation model on a sentence read in triplets: substitution, deletion and insertion with their effect; causes such as radiation and chemicals, described without valuation."
+		},
+		{
+			"id": "R-3.1-5",
+			"track": "R",
+			"lb": "3.1",
+			"competence": "erläutern verschiedene Aspekte einer genetisch bedingten Krankheit beim Menschen. Dabei unterscheiden sie zwischen naturwissenschaftlichen und ethischen Aussagen.",
+			"lessons": [
+				"erbkrankheit",
+				"forschung-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Trisomy 21 from a mis-sorted egg and haemophilia on the X chromosome; statements sorted into scientific and ethical ones."
+		},
+		{
+			"id": "R-3.2-1",
+			"track": "R",
+			"lb": "3.2",
+			"competence": "erläutern an Beispielen die Bedeutung von Mutation und Auslese in Tier- und Pflanzenzucht.",
+			"lessons": [
+				"auslesezuechtung"
+			],
+			"status": "implemented",
+			"evidence": "Selection model over ten generations with and without new mutations; examples from plant and animal breeding."
+		},
+		{
+			"id": "R-3.2-2",
+			"track": "R",
+			"lb": "3.2",
+			"competence": "beschreiben Chancen und Risiken der Gentechnik unter Berücksichtigung gesellschaftlich verhandelbarer Werte, um ihren eigenen Standpunkt zu begründen.",
+			"lessons": [
+				"gentechnik"
+			],
+			"status": "implemented",
+			"evidence": "Steps of producing insulin in bacteria (gene scissors, plasmid, transfer) and arguments on opportunities and risks with the Embryonenschutzgesetz."
+		},
+		{
+			"id": "R-3.2-3",
+			"track": "R",
+			"lb": "3.2",
+			"competence": "diskutieren Möglichkeiten und Grenzen der Humangenetik in einem ausgewählten Bereich unter Berücksichtigung ethischer und gesellschaftlich verhandelbarer Werte.",
+			"lessons": [
+				"humangenetik"
+			],
+			"status": "supported",
+			"evidence": "Ultrasound, blood test and amniocentesis with what they show and their risks, and the Gendiagnostikgesetz (§ 15: medical purposes only, after counselling and with consent); the discussion itself stays in class."
+		},
+		{
+			"id": "R-4.1-1",
+			"track": "R",
+			"lb": "4.1",
+			"competence": "unterscheiden zwischen natürlicher und künstlicher Radioaktivität und beschreiben eine Möglichkeit radioaktive Strahlung nachzuweisen.",
+			"lessons": [
+				"radioaktivitaet"
+			],
+			"status": "implemented",
+			"evidence": "Detector lab with background radiation, granite, potash fertiliser and a test source; Geiger counter, photographic paper and cloud chamber."
+		},
+		{
+			"id": "R-4.1-2",
+			"track": "R",
+			"lb": "4.1",
+			"competence": "beschreiben die Entstehung und die Eigenschaften radioaktiver Strahlung sowie angemessene Maßnahmen zur Abschirmung.",
+			"lessons": [
+				"strahlungsarten"
+			],
+			"status": "implemented",
+			"evidence": "Alpha, beta and gamma radiation through paper, aluminium and lead: what they are, their range and suitable shielding."
+		},
+		{
+			"id": "R-4.1-3",
+			"track": "R",
+			"lb": "4.1",
+			"competence": "nutzen spezifische Halbwertszeiten und Zerfallskurven, um Aussagen über den Zerfall radioaktiver Stoffe zu treffen.",
+			"lessons": [
+				"halbwertszeit"
+			],
+			"status": "implemented",
+			"evidence": "Half-life lab with 1000 model nuclei and the decay curve for iodine‑131, radon‑222, caesium‑137 and carbon‑14."
+		},
+		{
+			"id": "R-4.1-4",
+			"track": "R",
+			"lb": "4.1",
+			"competence": "beschreiben Nutzen und Risiken der Anwendung radioaktiver Stoffe in Medizin und Technik.",
+			"lessons": [
+				"strahlung-nutzen"
+			],
+			"status": "implemented",
+			"evidence": "Radiocarbon dating, medical uses and the dose limit for the public; benefits and risks of radioactive substances."
+		},
+		{
+			"id": "R-4.2-1",
+			"track": "R",
+			"lb": "4.2",
+			"competence": "beschreiben die Kernspaltung von Uran‑235, auch unter energetischen Gesichtspunkten, mit einem Atomkernmodell und erklären die Bedingungen für die Entstehung einer Kettenreaktion.",
+			"lessons": [
+				"kernspaltung"
+			],
+			"status": "implemented",
+			"evidence": "Fission of uranium‑235 in the nucleus model with the energy released and the chain-reaction lab (stops, controlled, uncontrolled)."
+		},
+		{
+			"id": "R-4.2-2",
+			"track": "R",
+			"lb": "4.2",
+			"competence": "wägen Nutzen und Risiken der Energieumwandlung durch Kernspaltung ab, um eine eigene Position durch sachliche Argumente zu stützen.",
+			"lessons": [
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Reactor lab with control rods and cooling, the repository search and arguments on benefits and risks for a reasoned position."
+		},
+		{
+			"id": "R-4.3-1",
+			"track": "R",
+			"lb": "4.3",
+			"competence": "beschreiben Veränderungen der Anteile der Energieträger zur Deckung des Primärenergiebedarfs, um gesellschaftspolitische Entscheidungen nachvollziehen zu können.",
+			"lessons": [
+				"primaerenergie"
+			],
+			"status": "implemented",
+			"evidence": "Energy-mix model with coal, oil and gas, nuclear and renewables and its CO₂ value; official sources and the coal phase-out law explain the changes."
+		},
+		{
+			"id": "R-4.3-2",
+			"track": "R",
+			"lb": "4.3",
+			"competence": "vergleichen ausgewählte regenerative Energieträger, um deren Vor- und Nachteile begründet gegeneinander abzuwägen.",
+			"lessons": [
+				"regenerative-energien"
+			],
+			"status": "implemented",
+			"evidence": "Day profile of solar, wind, biomass and hydro power against demand for three kinds of weather; advantages and drawbacks compared."
+		},
+		{
+			"id": "R-4.4-1",
+			"track": "R",
+			"lb": "4.4",
+			"competence": "beschreiben mithilfe von Modellen den Aufbau und die Funktionsweise des Nervensystems. Dabei ordnen sie den wichtigsten Bestandteilen die korrekten Fachbegriffe zu.",
+			"lessons": [
+				"nervensystem"
+			],
+			"status": "implemented",
+			"evidence": "Path of a stimulus from the sense cells via nerves and brain to the muscle, and the parts of a nerve cell with their technical terms."
+		},
+		{
+			"id": "R-4.4-2",
+			"track": "R",
+			"lb": "4.4",
+			"competence": "erklären die Verarbeitung und Speicherung von Informationen in unserem Gedächtnis mithilfe eines Modells, um daraus Bedingungen für erfolgreiches Lernen abzuleiten.",
+			"lessons": [
+				"gedaechtnis"
+			],
+			"status": "implemented",
+			"evidence": "Memory model with sensory, short- and long-term memory and a forgetting curve depending on attention and spaced repetition."
+		},
+		{
+			"id": "R-4.4-3",
+			"track": "R",
+			"lb": "4.4",
+			"competence": "beschreiben Gefährdungen des Nervensystems, um daraus Handlungsoptionen zu dessen Schutz abzuleiten.",
+			"lessons": [
+				"nervenschutz"
+			],
+			"status": "implemented",
+			"evidence": "Dangers for brain, spinal cord and hearing (fall, diving, loud music, stress) with the matching protective measure."
+		},
+		{
+			"id": "R-4.5-1",
+			"track": "R",
+			"lb": "4.5",
+			"competence": "beschreiben die Funktionsweise von Mikrofon und Lautsprecher bei einem technischen Gerät. Dabei ordnen sie den wichtigsten Bestandteilen die korrekten Fachbegriffe zu.",
+			"lessons": [
+				"mikrofon-lautsprecher"
+			],
+			"status": "implemented",
+			"evidence": "Moving-coil microphone and loudspeaker with membrane, coil and magnet; the oscilloscope shows amplitude and frequency."
+		},
+		{
+			"id": "R-4.5-2",
+			"track": "R",
+			"lb": "4.5",
+			"competence": "begründen den Einsatz verschiedenartiger Sensoren in technischen Geräten.",
+			"lessons": [
+				"sensoren"
+			],
+			"status": "implemented",
+			"evidence": "Light-dependent resistor, thermistor and reed switch with their characteristic curves and devices that use them."
+		},
+		{
+			"id": "R-4.5-3",
+			"track": "R",
+			"lb": "4.5",
+			"competence": "erklären die Funktion technischer Bauteile, welche die Informationsverarbeitung und ‑ausgabe in elektrischen Schaltungen beeinflussen.",
+			"lessons": [
+				"bauteile"
+			],
+			"status": "implemented",
+			"evidence": "Circuit with reed switch and LED in forward and reverse direction; diode, LED and the transistor as switch."
+		},
+		{
+			"id": "M-1-1",
+			"track": "M",
+			"lb": "1",
+			"competence": "führen weitgehend selbständig naturwissenschaftliche Untersuchungen durch, werten ihre gewonnenen Ergebnisse aus und wenden fachspezifische Veranschaulichungen sowie einfache Formen der Mathematisierung an.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "supported",
+			"evidence": "The yeast-gas lab plots a model measurement series (gas volume against sugar) with a control without sugar; tasks evaluate tables and proportional values. Real investigations stay in class."
+		},
+		{
+			"id": "M-1-2",
+			"track": "M",
+			"lb": "1",
+			"competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, prüfen sie auf Relevanz und setzen ihre Ergebnisse zur Eingangshypothese in Beziehung.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "implemented",
+			"evidence": "The lab switches on error sources (leaking stopper, cold water bath) and asks whether the model values still support the starting hypothesis; tasks spot the faulty value in a series."
+		},
+		{
+			"id": "M-1-3",
+			"track": "M",
+			"lb": "1",
+			"competence": "zeigen überwiegend angeleitet Verknüpfungen zwischen gesellschaftlichen, technischen sowie ökologischen Entwicklungen auf der einen Seite und Erkenntnissen der Naturwissenschaften auf der anderen Seite auf.",
+			"lessons": [
+				"forschung-bewerten",
+				"kohlenstoffkreislauf",
+				"primaerenergie"
+			],
+			"status": "implemented",
+			"evidence": "Links between science and society: carbon cycle and climate, the changing energy mix and the statements lab on nuclear energy, genetic engineering and alcohol."
+		},
+		{
+			"id": "M-1-4",
+			"track": "M",
+			"lb": "1",
+			"competence": "planen, strukturieren, protokollieren und reflektieren Arbeitsabläufe sowie deren Ergebnisse weitgehend selbständig.",
+			"lessons": [
+				"messreihe"
+			],
+			"status": "supported",
+			"evidence": "Tasks put the steps of an investigation in order and check plan, measurement and result against each other; writing and reflecting a real protocol stays in class."
+		},
+		{
+			"id": "M-1-5",
+			"track": "M",
+			"lb": "1",
+			"competence": "diskutieren Arbeitsergebnisse und Sachverhalte unter vorgegebenen Gesichtspunkten sachgerecht.",
+			"lessons": [
+				"forschung-bewerten",
+				"kernenergie-bewerten"
+			],
+			"status": "supported",
+			"evidence": "Learners sort statements into facts, value judgements and unsupported claims and weigh arguments as a basis for a discussion; the discussion itself happens in class."
+		},
+		{
+			"id": "M-1-6",
+			"track": "M",
+			"lb": "1",
+			"competence": "recherchieren in unterschiedlichen Quellen zu einem naturwissenschaftlichen Thema.",
+			"lessons": [
+				"forschung-bewerten",
+				"primaerenergie",
+				"strahlung-nutzen"
+			],
+			"status": "supported",
+			"evidence": "Lessons link official sources (Umweltbundesamt, AG Energiebilanzen, Bundesamt für Strahlenschutz) and ask learners to check claims there; the research itself stays with the learners."
+		},
+		{
+			"id": "M-1-7",
+			"track": "M",
+			"lb": "1",
+			"competence": "beschreiben komplexe Sachverhalte unter Verwendung der Fachsprache.",
+			"lessons": [
+				"messreihe",
+				"alkane",
+				"erbinformation",
+				"nervensystem"
+			],
+			"status": "implemented",
+			"evidence": "Explanations, quick checks and tasks use the terms of the curriculum (homologe Reihe, Chromosom, Gen, Halbwertszeit, Synapse) and ask for the right term."
+		},
+		{
+			"id": "M-1-8",
+			"track": "M",
+			"lb": "1",
+			"competence": "beschreiben und beurteilen Erkenntnisse und Methoden aktueller Forschung und Technik unter Berücksichtigung ethischer sowie gesellschaftlicher Werte.",
+			"lessons": [
+				"forschung-bewerten",
+				"gentechnik",
+				"humangenetik"
+			],
+			"status": "implemented",
+			"evidence": "Insulin from bacteria, prenatal diagnostics and statements on research are described and judged with scientific and ethical arguments kept apart."
+		},
+		{
+			"id": "M-1-9",
+			"track": "M",
+			"lb": "1",
+			"competence": "nutzen Fachwissen zum Bewerten von Risiken und Sicherheitsmaßnahmen bei Experimenten, im Alltag und bei modernen Technologien.",
+			"lessons": [
+				"gefahrstoffe",
+				"strahlungsarten",
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "GHS pictograms and protective measures, shielding of radiation and the reactor lab with control rods and cooling apply knowledge to risks and safety."
+		},
+		{
+			"id": "M-1-10",
+			"track": "M",
+			"lb": "1",
+			"competence": "zeigen an einfachen Beispielen die Chancen und Grenzen naturwissenschaftlichen Handelns auf.",
+			"lessons": [
+				"forschung-bewerten",
+				"gentechnik",
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Opportunities and limits of science: what measurements can decide and what needs values, shown on genetic engineering and nuclear energy."
+		},
+		{
+			"id": "M-2.1-1",
+			"track": "M",
+			"lb": "2.1",
+			"competence": "beschreiben Entstehung, Eigenschaften und Verwendung von fossilen sowie regenerativen Rohstoffen und vergleichen sie hinsichtlich ihrer Vor- und Nachteile.",
+			"lessons": [
+				"rohstoffe"
+			],
+			"status": "implemented",
+			"evidence": "Profiles of oil, gas, coal, wood, rapeseed and potato starch: origin, time scale, use, advantages and drawbacks of fossil and renewable raw materials."
+		},
+		{
+			"id": "M-2.1-2",
+			"track": "M",
+			"lb": "2.1",
+			"competence": "beschreiben den Kohlenstoffkreislauf unter Verwendung von Fachsprache, dabei berücksichtigen sie Aspekte der Nachhaltigkeit und des Treibhauseffekts.",
+			"lessons": [
+				"kohlenstoffkreislauf"
+			],
+			"status": "implemented",
+			"evidence": "Carbon-cycle model with fossil fuels and forests; the lab shows when carbon dioxide in the air rises and links it to the greenhouse effect and sustainability."
+		},
+		{
+			"id": "M-2.1-3",
+			"track": "M",
+			"lb": "2.1",
+			"competence": "beschreiben die Aufbereitung von Erdöl, stellen wichtige Anwendungsbereiche der Erdölfraktionen dar und diskutieren deren Nutzung unter Aspekten der Ökologie, Ökonomie und Nachhaltigkeit.",
+			"lessons": [
+				"erdoel",
+				"kohlenstoffkreislauf"
+			],
+			"status": "implemented",
+			"evidence": "Distillation column lab with fractions and uses; tasks weigh the use of oil under ecological, economic and sustainability aspects."
+		},
+		{
+			"id": "M-2.2-1",
+			"track": "M",
+			"lb": "2.2",
+			"competence": "erläutern die Bedeutung von Methan als Hauptbestandteil von Biogas bzw. Erdgas und stellen die Verbrennung von Methan als Wort- und Formelgleichung dar.",
+			"lessons": [
+				"methan",
+				"methan-formelgleichung"
+			],
+			"status": "implemented",
+			"evidence": "Biogas plant lab and methane as main component of natural gas and biogas; combustion as word equation and, counted molecule by molecule, as formula equation."
+		},
+		{
+			"id": "M-2.2-2",
+			"track": "M",
+			"lb": "2.2",
+			"competence": "schließen vom Molekülbau der homologen Reihe der Alkane auf deren typische Eigenschaften sowie Verwendungsmöglichkeiten in Alltag und Technik.",
+			"lessons": [
+				"alkane"
+			],
+			"status": "implemented",
+			"evidence": "Homologous series of alkanes from methane to decane: structural and molecular formula, boiling points, state at 20 °C and uses."
+		},
+		{
+			"id": "M-2.2-3",
+			"track": "M",
+			"lb": "2.2",
+			"competence": "beschreiben die Struktur ausgewählter Isoalkane und vergleichen deren physikalische und chemische Eigenschaften sowie die Verwendung der Isomere.",
+			"lessons": [
+				"isoalkane"
+			],
+			"status": "implemented",
+			"evidence": "Butane and isobutane, pentane and neopentane, octane and isooctane: same formula, different structure, boiling point and use (knock resistance)."
+		},
+		{
+			"id": "M-2.2-4",
+			"track": "M",
+			"lb": "2.2",
+			"competence": "erstellen ausgewählte Molekülmodelle zur homologen Reihe der Alkene, stellen dazu Struktur- und Summenformeln auf und beschreiben ausgewählte Eigenschaften.",
+			"lessons": [
+				"alkene"
+			],
+			"status": "supported",
+			"evidence": "Structural and molecular formulas of ethene to hexene compared with the alkanes, and the bromine-water test as a teacher experiment; building real molecule models stays in class."
+		},
+		{
+			"id": "M-2.3-1",
+			"track": "M",
+			"lb": "2.3",
+			"competence": "teilen ausgewählte Kunststoffe aufgrund ihrer Eigenschaften in Gruppen ein, um deren Verwendungsmöglichkeiten aufzuzeigen.",
+			"lessons": [
+				"kunststoffe"
+			],
+			"status": "implemented",
+			"evidence": "Heat test of thermoplastics, thermosets and elastomers with the structure of their molecules and typical uses."
+		},
+		{
+			"id": "M-2.3-2",
+			"track": "M",
+			"lb": "2.3",
+			"competence": "beschreiben die Reaktion von Ethen zu Polyethylen anhand von Modellen und erläutern ausgewählte Fertigungsverfahren sowie mögliche Produkte aus Polyethylen.",
+			"lessons": [
+				"polyethylen"
+			],
+			"status": "implemented",
+			"evidence": "Chain model from ethene to polyethylene and the processes injection moulding, film blowing and blow moulding with their products."
+		},
+		{
+			"id": "M-2.3-3",
+			"track": "M",
+			"lb": "2.3",
+			"competence": "beschreiben den Wertstoffkreislauf eines ausgewählten Kunststoffgegenstandes und erstellen eine qualitative Ökobilanz, wobei sie Möglichkeiten und Grenzen des Recyclings erläutern.",
+			"lessons": [
+				"recycling"
+			],
+			"status": "supported",
+			"evidence": "Recycling lab: PET bottle, yoghurt pot and socket on deposit, yellow bag, residual waste or littering, and what a life-cycle assessment compares; drawing one up for an item stays in class."
+		},
+		{
+			"id": "M-2.4-1",
+			"track": "M",
+			"lb": "2.4",
+			"competence": "erläutern die Gewinnung von Ethanol und beschreiben seine charakteristischen Eigenschaften.",
+			"lessons": [
+				"ethanol"
+			],
+			"status": "implemented",
+			"evidence": "Fermentation and distillation lab (yeast, temperature, 78 °C boiling point) and the properties of ethanol."
+		},
+		{
+			"id": "M-2.4-2",
+			"track": "M",
+			"lb": "2.4",
+			"competence": "leiten aus der Wirkung von Alkohol auf den menschlichen Körper Verhaltensregeln für einen sinnvollen Umgang mit Alkohol ab.",
+			"lessons": [
+				"alkohol-koerper"
+			],
+			"status": "implemented",
+			"evidence": "Blood-alcohol model (Widmark) with drink, body mass and time, effects per range and rules from the law on youth protection and road traffic."
+		},
+		{
+			"id": "M-2.4-3",
+			"track": "M",
+			"lb": "2.4",
+			"competence": "erstellen ausgewählte Molekülmodelle von Alkoholen, um auf die homologe Reihe der einwertigen Alkanole zu schließen.",
+			"lessons": [
+				"alkanole"
+			],
+			"status": "supported",
+			"evidence": "Homologous series of the monohydric alkanols from methanol to hexanol: formulas, boiling points and miscibility with water; building real molecule models stays in class."
+		},
+		{
+			"id": "M-2.4-4",
+			"track": "M",
+			"lb": "2.4",
+			"competence": "beschreiben den Aufbau von Kohlenhydraten und leiten daraus die Bedeutung der Glucose als deren Grundbaustein ab.",
+			"lessons": [
+				"kohlenhydrate"
+			],
+			"status": "implemented",
+			"evidence": "Starch and glucose tests on five samples; single, double and multiple sugars with glucose as building block."
+		},
+		{
+			"id": "M-2.4-5",
+			"track": "M",
+			"lb": "2.4",
+			"competence": "erläutern die Bedeutung von Zucker und Stärke für die menschliche Ernährung und leiten daraus Regeln für einen gesundheitsbewussten Umgang mit kohlenhydrathaltigen Produkten ab.",
+			"lessons": [
+				"zucker-ernaehrung"
+			],
+			"status": "implemented",
+			"evidence": "Blood-sugar curves after glucose, white bread and wholemeal bread; tasks on free sugars and rules for a healthy diet."
+		},
+		{
+			"id": "M-3.1-1",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "beschreiben die Zellatmung in den Mitochondrien als Umkehrung der Fotosynthese, um die Bereitstellung von Energie aus Zucker im menschlichen Körper zu verstehen.",
+			"lessons": [
+				"zellatmung"
+			],
+			"status": "implemented",
+			"evidence": "Chloroplast and mitochondrion side by side: photosynthesis and cellular respiration as reverse word equations and the energy from sugar."
+		},
+		{
+			"id": "M-3.1-2",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "beschreiben die Stadien der Mitose, um deren Bedeutung für Vermehrung und Wachstum zu erläutern.",
+			"lessons": [
+				"mitose"
+			],
+			"status": "implemented",
+			"evidence": "Mitosis lab through interphase, prophase, metaphase, anaphase and telophase to two daughter cells, with its role in growth and reproduction."
+		},
+		{
+			"id": "M-3.1-3",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "nutzen die Vorstellung über die Aufteilung des doppelten Chromosomensatzes bei der Keimzellenbildung, um die Festlegung des biologischen Geschlechts beim Menschen zu erklären.",
+			"lessons": [
+				"geschlecht"
+			],
+			"status": "implemented",
+			"evidence": "Egg and sperm with 22 + X or 22 + Y and the cross scheme: why half of the children are boys."
+		},
+		{
+			"id": "M-3.1-4",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "beschreiben die Speicherung und Weitergabe von Erbinformationen auf zellulärer Ebene, um die Vererbung von körperlichen Eigenschaften beim Menschen zu erklären.",
+			"lessons": [
+				"erbinformation"
+			],
+			"status": "implemented",
+			"evidence": "Zoom from the human body via cell, nucleus and chromosome to DNA and gene; 46 chromosomes, half from each parent."
+		},
+		{
+			"id": "M-3.1-5",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "erklären den Begriff Mutation wertfrei als Ergebnis einer Veränderung des Erbguts und benennen mögliche Ursachen.",
+			"lessons": [
+				"mutation"
+			],
+			"status": "implemented",
+			"evidence": "Mutation model on a sentence read in triplets: substitution, deletion and insertion with their effect; causes such as radiation and chemicals, described without valuation."
+		},
+		{
+			"id": "M-3.1-6",
+			"track": "M",
+			"lb": "3.1",
+			"competence": "erläutern verschiedene Aspekte einer genetisch bedingten Krankheit beim Menschen. Dabei unterscheiden sie zwischen naturwissenschaftlichen und ethischen Aussagen.",
+			"lessons": [
+				"erbkrankheit",
+				"forschung-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Trisomy 21 from a mis-sorted egg and haemophilia on the X chromosome; statements sorted into scientific and ethical ones."
+		},
+		{
+			"id": "M-3.2-1",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "erläutern die Bedeutung von Auslese und Kombination in Tier- und Pflanzenzucht. Dabei stellen sie Erbgänge in Kreuzungsschemata dar.",
+			"lessons": [
+				"auslesezuechtung",
+				"mendel"
+			],
+			"status": "implemented",
+			"evidence": "Selection over generations and combination breeding with Mendel's cross schemes (GG, Gg, gg) and their ratios."
+		},
+		{
+			"id": "M-3.2-2",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "beschreiben Chancen und Risiken der Gentechnik unter Berücksichtigung gesellschaftlich verhandelbarer Werte, um ihren eigenen Standpunkt zu begründen.",
+			"lessons": [
+				"gentechnik"
+			],
+			"status": "implemented",
+			"evidence": "Steps of producing insulin in bacteria (gene scissors, plasmid, transfer) and arguments on opportunities and risks with the Embryonenschutzgesetz."
+		},
+		{
+			"id": "M-3.2-3",
+			"track": "M",
+			"lb": "3.2",
+			"competence": "diskutieren Möglichkeiten und Grenzen der Humangenetik in einem ausgewählten Bereich unter Berücksichtigung ethischer und gesellschaftlich verhandelbarer Werte.",
+			"lessons": [
+				"humangenetik"
+			],
+			"status": "supported",
+			"evidence": "Ultrasound, blood test and amniocentesis with what they show and their risks, and the Gendiagnostikgesetz (§ 15: medical purposes only, after counselling and with consent); the discussion itself stays in class."
+		},
+		{
+			"id": "M-4.1-1",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "unterscheiden zwischen natürlicher und künstlicher Radioaktivität und beschreiben zwei Möglichkeiten, radioaktive Strahlung nachzuweisen.",
+			"lessons": [
+				"radioaktivitaet"
+			],
+			"status": "implemented",
+			"evidence": "Detector lab with background radiation, granite, potash fertiliser and a test source; Geiger counter, photographic paper and cloud chamber as ways of detection."
+		},
+		{
+			"id": "M-4.1-2",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "beschreiben die Entstehung und die Eigenschaften radioaktiver Strahlung sowie angemessene Maßnahmen zur Abschirmung.",
+			"lessons": [
+				"strahlungsarten"
+			],
+			"status": "implemented",
+			"evidence": "Alpha, beta and gamma radiation through paper, aluminium and lead: what they are, their range and suitable shielding."
+		},
+		{
+			"id": "M-4.1-3",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "stellen radioaktive Zerfälle, bei denen α- und β-Strahlen auftreten, mithilfe von Reaktionsgleichungen dar.",
+			"lessons": [
+				"zerfallsgleichungen"
+			],
+			"status": "implemented",
+			"evidence": "Decay equations for alpha and beta emitters: mass and atomic number of the daughter nucleus set by the learner and checked."
+		},
+		{
+			"id": "M-4.1-4",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "nutzen spezifische Halbwertszeiten und Zerfallskurven, um Aussagen über den Zerfall radioaktiver Stoffe zu treffen.",
+			"lessons": [
+				"halbwertszeit"
+			],
+			"status": "implemented",
+			"evidence": "Half-life lab with 1000 model nuclei and the decay curve for iodine‑131, radon‑222, caesium‑137 and carbon‑14."
+		},
+		{
+			"id": "M-4.1-5",
+			"track": "M",
+			"lb": "4.1",
+			"competence": "beschreiben Nutzen und Risiken der Anwendung radioaktiver Stoffe in Medizin und Technik.",
+			"lessons": [
+				"strahlung-nutzen"
+			],
+			"status": "implemented",
+			"evidence": "Radiocarbon dating, medical uses and the dose limit for the public; benefits and risks of radioactive substances."
+		},
+		{
+			"id": "M-4.2-1",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "beschreiben die Kernspaltung von Uran‑235, auch unter energetischen Gesichtspunkten, mit einem Atomkernmodell und erklären die Bedingungen für die Entstehung einer Kettenreaktion.",
+			"lessons": [
+				"kernspaltung"
+			],
+			"status": "implemented",
+			"evidence": "Fission of uranium‑235 in the nucleus model with the energy released and the chain-reaction lab (stops, controlled, uncontrolled)."
+		},
+		{
+			"id": "M-4.2-2",
+			"track": "M",
+			"lb": "4.2",
+			"competence": "wägen aus unterschiedlichen Perspektiven Nutzen und Risiken der Kernenergie ab, um eine eigene Position durch sachliche Argumente zu stützen.",
+			"lessons": [
+				"kernenergie-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "Reactor lab with control rods and cooling, the repository search and arguments from several perspectives for a reasoned position."
+		},
+		{
+			"id": "M-4.3-1",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "beschreiben Veränderungen der Anteile der Energieträger zur Deckung des Primärenergiebedarfs, um gesellschaftspolitische Entscheidungen nachvollziehen zu können.",
+			"lessons": [
+				"primaerenergie"
+			],
+			"status": "implemented",
+			"evidence": "Energy-mix model with coal, oil and gas, nuclear and renewables and its CO₂ value; official sources and the coal phase-out law explain the changes."
+		},
+		{
+			"id": "M-4.3-2",
+			"track": "M",
+			"lb": "4.3",
+			"competence": "vergleichen ausgewählte regenerative Energieträger, um deren Vor- und Nachteile begründet gegeneinander abzuwägen.",
+			"lessons": [
+				"regenerative-energien"
+			],
+			"status": "implemented",
+			"evidence": "Day profile of solar, wind, biomass and hydro power against demand for three kinds of weather; advantages and drawbacks compared."
+		},
+		{
+			"id": "M-4.4-1",
+			"track": "M",
+			"lb": "4.4",
+			"competence": "beschreiben mithilfe von Modellen den Aufbau und die Funktionsweise des Nervensystems. Dabei ordnen sie den wichtigsten Bestandteilen die korrekten Fachbegriffe zu.",
+			"lessons": [
+				"nervensystem"
+			],
+			"status": "implemented",
+			"evidence": "Path of a stimulus from the sense cells via nerves and brain to the muscle, and the parts of a nerve cell with their technical terms."
+		},
+		{
+			"id": "M-4.4-2",
+			"track": "M",
+			"lb": "4.4",
+			"competence": "erklären die Verarbeitung und Speicherung von Informationen in unserem Gedächtnis mithilfe eines Modells, um daraus Bedingungen für erfolgreiches Lernen abzuleiten.",
+			"lessons": [
+				"gedaechtnis"
+			],
+			"status": "implemented",
+			"evidence": "Memory model with sensory, short- and long-term memory and a forgetting curve depending on attention and spaced repetition."
+		},
+		{
+			"id": "M-4.4-3",
+			"track": "M",
+			"lb": "4.4",
+			"competence": "erklären Reflexe als Schutzmechanismen des Körpers vor Gefahren, indem sie bewusste von unbewussten Handlungen abgrenzen sowie die Verarbeitung des jeweiligen Reizes beschreiben.",
+			"lessons": [
+				"reflexe"
+			],
+			"status": "implemented",
+			"evidence": "Knee-jerk and blink reflex against catching a falling ruler: where each stimulus is processed and how long it takes."
+		},
+		{
+			"id": "M-4.4-4",
+			"track": "M",
+			"lb": "4.4",
+			"competence": "stellen über das vegetative Nervensystem regulierte Körperfunktionen sachgerecht dar.",
+			"lessons": [
+				"vegetatives-nervensystem"
+			],
+			"status": "implemented",
+			"evidence": "Sympathetic and parasympathetic system in rest, fright and sport: heart rate, breathing, digestion and pupils."
+		},
+		{
+			"id": "M-4.4-5",
+			"track": "M",
+			"lb": "4.4",
+			"competence": "beschreiben Gefährdungen des Nervensystems, um daraus Handlungsoptionen zu dessen Schutz abzuleiten.",
+			"lessons": [
+				"nervenschutz"
+			],
+			"status": "implemented",
+			"evidence": "Dangers for brain, spinal cord and hearing (fall, diving, loud music, stress) with the matching protective measure."
+		},
+		{
+			"id": "M-4.5-1",
+			"track": "M",
+			"lb": "4.5",
+			"competence": "beschreiben die Funktionsweise von Mikrofon und Lautsprecher bei einem technischen Gerät. Dabei ordnen sie den wichtigsten Bestandteilen die korrekten Fachbegriffe zu.",
+			"lessons": [
+				"mikrofon-lautsprecher"
+			],
+			"status": "implemented",
+			"evidence": "Moving-coil microphone and loudspeaker with membrane, coil and magnet; the oscilloscope shows amplitude and frequency."
+		},
+		{
+			"id": "M-4.5-2",
+			"track": "M",
+			"lb": "4.5",
+			"competence": "begründen den Einsatz verschiedenartiger Sensoren in technischen Geräten.",
+			"lessons": [
+				"sensoren"
+			],
+			"status": "implemented",
+			"evidence": "Light-dependent resistor, thermistor and reed switch with their characteristic curves and devices that use them."
+		},
+		{
+			"id": "M-4.5-3",
+			"track": "M",
+			"lb": "4.5",
+			"competence": "erklären die Funktion und den Aufbau technischer Bauteile, welche die Informationsverarbeitung und ‑ausgabe in elektrischen Schaltungen beeinflussen.",
+			"lessons": [
+				"bauteile"
+			],
+			"status": "implemented",
+			"evidence": "Circuit with reed switch and LED in forward and reverse direction; structure and function of diode, LED and transistor."
+		},
+		{
+			"id": "M-4.5-4",
+			"track": "M",
+			"lb": "4.5",
+			"competence": "entwerfen Schaltpläne zu einfachen, klar definierten technischen Geräten und bauen diese nach, um ihre Korrektheit zu überprüfen.",
+			"lessons": [
+				"schaltung-entwerfen"
+			],
+			"status": "supported",
+			"evidence": "Twilight alarm with light-dependent resistor, potentiometer and transistor: the lab checks the circuit diagram against the base voltage; building the circuit stays in class."
+		}
+	]
+}

@@ -962,6 +962,31 @@
       "desc": "Das dritte Lernjahr Englisch als zweite Fremdsprache am Gymnasium in 40 Lektionen: Podcasts und Vlogs, present perfect simple vs. progressive, past perfect, Conditional II/III und Mixed Conditionals, Gerund vs. Infinitiv (stop/remember), Verben mit zwei Objekten und Passiv. Dazu Kanada, Wales, US-Südwesten sowie Tudor-England und US-Geschichte mit Karten und Entdeckerwerkstatt. LehrplanPLUS Bayern."
     },
     {
+      "id": "englisch-2fs-gymnasium-9",
+      "app": "englisch-2fs-gymnasium-9",
+      "version": "0.0",
+      "title": "Englisch 9 (2. Fremdsprache)",
+      "fach": "englisch-2fs",
+      "grade": 9,
+      "school": "gymnasium",
+      "lessons": 40,
+      "cards": 120,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Kommunizieren, Diskutieren & Mitteln",
+        "Sätze verknüpfen & betonen",
+        "Zeit, Gewohnheit & Wiedergabe",
+        "Australien, Neuseeland & London",
+        "Schule, Beruf & Zukunft",
+        "Texte, Literatur & Medien",
+        "Sprache reflektieren & selbständig lernen"
+      ],
+      "desc": "Das vierte Lernjahr Englisch als zweite Fremdsprache am Gymnasium in 40 Lektionen: Podcasts aus Australien und Neuseeland, Diskussion und Sprachmittlung, non-defining und kommentierende Relativsätze, Partizipialsätze, Zeiten- und Zukunftsübersicht, indirekte Rede in allen Zeitstufen, Australien mit Aborigines und Commonwealth, London, Schul- und Politiksysteme, Praktikum und Bewerbung sowie Literatur, Film und Medienkritik mit Karten und Werkstätten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "franzoesisch-2fs-gymnasium-6",
       "app": "franzoesisch-2fs-gymnasium-6",
       "version": "0.0",
@@ -3296,6 +3321,28 @@
         "Materie, Stoffe und Technik"
       ],
       "desc": "Das ganze Fach Natur und Technik 8: 56 Lektionen für die Regelklasse, 73 für den M-Zug. Untersuche Elektromagnet, Motor, Generator und Kraftwerk, Energie bei chemischen Reaktionen, Bakterien im Joghurt, dein Immunsystem, Sucht, Zyklus und Schwangerschaft, Schall und Gehör, Atome und Ionen, Säuren, Basen und Salze. 73 einstellbare Modelle und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "nt-mittelschule-9",
+      "app": "nt-mittelschule-9",
+      "version": "0.0",
+      "title": "Natur und Technik 9",
+      "fach": "nt",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse und Mittlere-Reife-Klasse",
+      "lessons": 48,
+      "cards": 144,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliches Arbeiten",
+        "Lebensgrundlage Kohlenstoff",
+        "Mensch und Gesundheit",
+        "Materie, Stoffe und Technik"
+      ],
+      "desc": "Das ganze Fach Natur und Technik 9: 36 Lektionen für die Regelklasse, 47 für den M-Zug. Untersuche Erdöl und Kohlenstoffkreislauf, Alkane, Kunststoffe und Recycling, Alkohol im Körper und Blutzucker, Zellen, Mitose und Vererbung, Radioaktivität und Halbwertszeit, Kernenergie und Energiewende, Nerven und Reflexe, Mikrofon, Sensoren und Alarmanlage. 48 einstellbare Modelle und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
     }
   ]
 }

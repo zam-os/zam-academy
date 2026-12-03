@@ -1,0 +1,116 @@
+{
+	"checked": "2026-12-03",
+	"stages": [
+		{
+			"id": "talk",
+			"title": "Kommunizieren, Diskutieren & Mitteln",
+			"subtitle": "Podcasts aus Australien, Diskussionen, Werbung und Sprachmittlung",
+			"icon": "talk",
+			"hue": 205
+		},
+		{
+			"id": "links",
+			"title": "Sätze verknüpfen & betonen",
+			"subtitle": "Relativsätze, Partizipien, -ing-Übersicht und do-Emphase",
+			"icon": "links",
+			"hue": 265
+		},
+		{
+			"id": "time-speech",
+			"title": "Zeit, Gewohnheit & Wiedergabe",
+			"subtitle": "would, used to, Zeitenübersicht und indirekte Rede in allen Zeiten",
+			"icon": "time-speech",
+			"hue": 285
+		},
+		{
+			"id": "down-under",
+			"title": "Australien, Neuseeland & London",
+			"subtitle": "Geographie, Geschichte, Aborigines, Commonwealth und Großstadt London",
+			"icon": "down-under",
+			"hue": 154
+		},
+		{
+			"id": "future-work",
+			"title": "Schule, Beruf & Zukunft",
+			"subtitle": "Bildungssysteme, Politik, Praktikum, Bewerbung und Konsum",
+			"icon": "future-work",
+			"hue": 38
+		},
+		{
+			"id": "texts-media",
+			"title": "Texte, Literatur & Medien",
+			"subtitle": "Zeitung, Kurzgeschichte, Gedicht, Song, Film und Medienrisiken",
+			"icon": "texts-media",
+			"hue": 14
+		},
+		{
+			"id": "language-methods",
+			"title": "Sprache reflektieren & selbständig lernen",
+			"subtitle": "Varietäten, Verknüpfungen, Redewendungen und Lernstrategien",
+			"icon": "language-methods",
+			"hue": 186
+		}
+	],
+	"sources": [
+		{
+			"id": "lp",
+			"label": "ISB · LehrplanPLUS Englisch 9 (2. Fremdsprache)",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/2-fremdsprache"
+		},
+		{
+			"id": "australia",
+			"label": "Wikipedia · Australia",
+			"url": "https://en.wikipedia.org/wiki/Australia"
+		},
+		{
+			"id": "australia-history",
+			"label": "Wikipedia · History of Australia",
+			"url": "https://en.wikipedia.org/wiki/History_of_Australia"
+		},
+		{
+			"id": "aboriginal",
+			"label": "Wikipedia · Aboriginal Australians",
+			"url": "https://en.wikipedia.org/wiki/Aboriginal_Australians"
+		},
+		{
+			"id": "commonwealth",
+			"label": "Wikipedia · Commonwealth of Nations",
+			"url": "https://en.wikipedia.org/wiki/Commonwealth_of_Nations"
+		},
+		{
+			"id": "new-zealand",
+			"label": "Wikipedia · New Zealand",
+			"url": "https://en.wikipedia.org/wiki/New_Zealand"
+		},
+		{
+			"id": "london",
+			"label": "Wikipedia · London",
+			"url": "https://en.wikipedia.org/wiki/London"
+		},
+		{
+			"id": "london-culture",
+			"label": "Wikipedia · Culture of London",
+			"url": "https://en.wikipedia.org/wiki/Culture_of_London"
+		},
+		{
+			"id": "uk-education",
+			"label": "Wikipedia · Education in the United Kingdom",
+			"url": "https://en.wikipedia.org/wiki/Education_in_the_United_Kingdom"
+		},
+		{
+			"id": "usa-education",
+			"label": "Wikipedia · Education in the United States",
+			"url": "https://en.wikipedia.org/wiki/Education_in_the_United_States"
+		},
+		{
+			"id": "uk-gov",
+			"label": "GOV.UK · How government works",
+			"url": "https://www.gov.uk/government/how-government-works"
+		},
+		{
+			"id": "usa-gov",
+			"label": "USAGov · Branches of the U.S. government",
+			"url": "https://www.usa.gov/branches-of-government"
+		}
+	]
+}
