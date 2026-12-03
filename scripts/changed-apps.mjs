@@ -3,7 +3,7 @@
 //   node scripts/changed-apps.mjs <base commit> [--plan]
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { join, posix, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
 
@@ -72,12 +72,21 @@ export function selectChecks(apps, files, config = {}, before = config, registry
   );
   const dependencies = (app) => config[app]?.dependsOn ?? [];
   const consumers = (app) => apps.filter((candidate) => dependencies(candidate).includes(app));
-  const affected = expandApps([...changed, ...registryApps], consumers);
-  const required = expandApps(affected, dependencies);
-  const selected = apps.filter((app) => required.has(app));
-  const cells = files.some((file) => SHARED_CELL_CHECKS.has(file)) ? apps : selected;
+  const affectedPackages = (seeds) => expandApps(expandApps(seeds, consumers), dependencies);
+  const matchingInputs = (field) =>
+    apps.filter((app) =>
+      config[app]?.[field]?.some((pattern) =>
+        files.some((file) => posix.matchesGlob(file, pattern)),
+      ),
+    );
+  const required = affectedPackages(changed);
+  const appInputs = affectedPackages([...registryApps, ...matchingInputs("appInputs")]);
+  const cellInputs = new Set(matchingInputs("cellInputs"));
+  const cells = files.some((file) => SHARED_CELL_CHECKS.has(file))
+    ? apps
+    : apps.filter((app) => required.has(app) || cellInputs.has(app));
   return {
-    apps: selected,
+    apps: apps.filter((app) => required.has(app) || appInputs.has(app)),
     cells,
     itMigration:
       IT_PACKAGES.some((app) => cells.includes(app)) ||

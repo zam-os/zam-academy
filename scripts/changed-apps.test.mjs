@@ -78,6 +78,32 @@ test("selects both Natur und Technik and its Physics source in either direction"
   }
 });
 
+test("Biology Grade 7 tests theme-key isolation when another Biology app's HTML changes", () => {
+  const packages = ["biologie-gymnasium-9", "biologie-realschule-7", "sql"];
+  const config = readPackageConfig(root);
+  assert.deepEqual(selectChecks(packages, ["biologie-gymnasium-9/index.html"], config), {
+    ...only("biologie-gymnasium-9"),
+    apps: packages.slice(0, 2),
+  });
+  assert.deepEqual(
+    selectChecks(packages, ["biologie-gymnasium-9/cell.json"], config),
+    only("biologie-gymnasium-9"),
+  );
+});
+
+test("Informatik Grade 10 runs its coexistence check when a sibling cell changes", () => {
+  const siblings = ["algorithmen", "datennetze", "sql", "uml"];
+  const consumer = "informatik-realschule-10";
+  const packages = [...siblings, consumer].sort();
+  const config = readPackageConfig(root);
+  for (const app of siblings) {
+    const plan = selectChecks(packages, [`${app}/cell.json`], config);
+    assert.deepEqual(plan.apps, [app]);
+    assert.deepEqual(plan.cells, [app, consumer].sort());
+  }
+  assert.deepEqual(selectChecks(packages, ["sql/index.html"], config), only("sql"));
+});
+
 test("only changes to the registry data used by a package select that package", () => {
   const before = {
     pakete: [

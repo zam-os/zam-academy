@@ -321,7 +321,7 @@ npm run package:zip   # offline zip in release/
 
 CI (`.github/workflows/ci.yml`) tests and builds changed packages, their affected consumers and the packages those checks depend on. It uploads the selected packages' offline ZIPs as artifacts. The `cells` job installs the selected cells in disposable libraries and runs their migration checks. Catalog publication rules and registry consistency are checked on every run. Shared CI changes or an unknown base select all packages. Use `node scripts/changed-apps.mjs <base> --plan` to inspect the selection.
 
-Register package-specific scripts in `scripts/package-ci.json`. `appChecks` runs scripts from the package directory after the offline ZIP build. `cellChecks` runs them from the repository root with `ZAM_CORE` set. Use script basenames without `.mjs`. List cross-package build and test dependencies in `dependsOn`. A browser check that serves a sibling app can use `browserBuild` to build that dependency in its job.
+Register package-specific scripts in `scripts/package-ci.json`. `appChecks` runs scripts from the package directory after the offline ZIP build. `cellChecks` runs them from the repository root with `ZAM_CORE` set. Use script basenames without `.mjs`. List cross-package build and test dependencies in `dependsOn`. For checks that only read specific files outside the package, `appInputs` and `cellInputs` accept repository-relative glob patterns and select the corresponding jobs. A browser check that serves a sibling app can use `browserBuild` to build that dependency in its job.
 
 Pages (`.github/workflows/pages.yml`) publishes `index.html` plus every app's build on each push to `main`.
 

@@ -7,7 +7,7 @@
   "biologie-realschule-10": {"cellChecks": ["validate-migration"]},
   "biologie-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "biologie-realschule-6": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
-  "biologie-realschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
+  "biologie-realschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"], "appInputs": ["biologie-*/index.html"]},
   "biologie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "bwr-realschule-10": {"cellChecks": ["validate-migration"]},
   "bwr-realschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
@@ -83,7 +83,10 @@
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
-  "informatik-realschule-10": {"cellChecks": ["validate-cell"]},
+  "informatik-realschule-10": {
+    "cellChecks": ["validate-cell"],
+    "cellInputs": ["algorithmen/cell.json", "datennetze/cell.json", "sql/cell.json", "uml/cell.json"]
+  },
   "informatik-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "latein-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "latein-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
