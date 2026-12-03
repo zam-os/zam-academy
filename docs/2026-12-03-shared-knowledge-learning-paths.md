@@ -60,6 +60,13 @@ Thomas reviewed the first draft and set the direction this version follows:
 - **Removing a package** keeps learned cards that the remaining packages do
   not bind. They pause and can come back when a later package binds them,
   and then the earlier learning is picked up faster.
+- **The curriculum can change every school year.** Topics drop out and new
+  ones come in, which makes this flexibility especially valuable. The
+  Academy always offers the current curriculum and carries the updated
+  curriculum version at the start of every school year. For special
+  reasons a learner may switch the curriculum year. „Falls für eine neue
+  Lehrplanversion noch kein angepasstes Lernpaket existiert, muss das
+  deutlich ersichtlich sein.“ (Part 6)
 
 ## Terms
 
@@ -148,6 +155,8 @@ From zam-os/zam main at `d1fcaaa1` (2026-11-30):
    must not require edits to the package that owns it.
 5. **Older ZAM versions keep working.** Without the new data they open the
    item's own `source_link`, as today.
+6. **The current curriculum is the default,** and a package that does not
+   match it is marked clearly, wherever a learner chooses or uses it.
 
 ## Part 1: the learning path is the history of onboarded packages
 
@@ -370,6 +379,184 @@ that installing never enrols, and needs no change to existing packages.
    lists those packages, so that their bindings are checked again.
 5. A withdrawn binding carries its explicit entry and reason.
 
+## Part 6: a curriculum version for every school year
+
+### What exists today
+
+- **The school year in Bavaria** begins on 1 August and ends on 31 July
+  (Art. 5 (1) BayEUG, read on gesetze-bayern.de on 2026-12-03).
+- **A Fachlehrplan page names no version and no validity date.** The page
+  for Mathematik 8 Realschule, Zweig I, fetched on 2026-12-03, lists its
+  Lernbereiche and Kompetenzerwartungen. Its text contains none of
+  "gültig", "Stand", "Schuljahr", "Änderung" or "Fassung". The Academy must
+  therefore identify a version itself: by school year, fetch date, the
+  page's SHA-256 and its list of competences.
+- **The packages record their check, not a version.** On main at
+  `2bc6f703`, 141 of 148 packages have a `coverage.json`. All 141 record the
+  date of their curriculum check (`checked`, between 2026-10-20 and
+  2026-12-03, so school year 2026/27). 84 record the page's SHA-256, and
+  135 list every competence verbatim in `rows`. Six use an older schema of
+  their own (Geographie, Biologie, Algorithmen, Datennetze). Seven have no
+  `coverage.json`:
+  `chemie-realschule-9`, `geschichte-realschule-9`,
+  `mathematik-realschule-9`, `physik-realschule-9`, `physik-realschule-10`,
+  `sql` and `uml`.
+- **No package, binding or `academy.json` entry names a curriculum year.** A
+  `lehrplanplus-bayern` binding has school type, grade, subject, track and
+  `topic_code`, so a renumbered Lernbereich could not be told apart from the
+  old one.
+
+### Terms
+
+- **Curriculum version:** the Fachlehrplan of one school type, grade and
+  subject (and track, where the plans differ), as it applies from one school
+  year until it changes. It is named after the school year it starts, for
+  example 2027/28. Every package today serves the version recorded in
+  2026/27.
+- **Adapted package:** a package built for, and checked against, the
+  curriculum version that applies in a given school year.
+
+### The yearly curriculum check
+
+- **When.** Every year before 1 August, so that the Academy carries the
+  curriculum of the school year that begins then. Changes that are known
+  earlier enter earlier. A page can also change during the school year;
+  a repeated hash check flags it for a competence comparison.
+- **What.** For every Fachlehrplan a package serves, fetch the page (live
+  with a browser User-Agent, else the Wayback Machine, as AGENTS.md
+  section 1 describes). Record the date and the SHA-256, extract the
+  Kompetenzerwartungen, and compare them with the package's coverage rows
+  in both directions: rows no longer on the page, and competences on the
+  page that no row lists.
+- **A changed hash alone is no new version.** Pages change navigation and
+  layout. Only changed Lernbereiche, competences or hours start a new
+  version. If nothing changed, the package is confirmed for the new school
+  year.
+- **Tooling.** A script (for example `scripts/curriculum-check.mjs`) fetches
+  and compares for every package with `rows`. The 13 packages with another
+  schema or without `coverage.json` first get coverage in the `rows` form,
+  or a manual check until then.
+- **The result lives in `academy.json`,** not in the package folders: a
+  confirmation changes no package and raises no package version. ZAM already
+  caches `academy.json`, and the atlas renders from it. The example is
+  hypothetical; no change to Mathematik 8 Realschule is known.
+
+```json
+"school_year": "2027/28",
+"curriculum_changes": [
+  {
+    "school": "realschule", "grade": 8, "fach": "mathematik", "tracks": ["I"],
+    "from": "2027/28",
+    "source": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/mathematik/wpfg1",
+    "checked": "2027-07-14", "sha256": "…",
+    "added": ["…"], "dropped": ["…"],
+    "package": null
+  }
+]
+```
+
+- `school_year` is the school year the latest check covers. Until a check
+  covers the current school year, ZAM and the atlas show "Lehrplan 2027/28
+  noch nicht geprüft" instead of presenting the packages as current.
+- Each package entry gains `"curriculum": { "from": "2026/27", "until":
+  null }`. A package whose curriculum version ended gets `until`, the last
+  school year it serves.
+- A change record lists the competences added and dropped per Lernbereich.
+  `package` names the adapted package once it exists; `null` means none
+  exists yet.
+- A phased introduction, with a new plan reaching one grade per year, is a
+  change per grade and school year.
+
+### How a package follows a new curriculum version
+
+**C1: Adapt the package in place.**
+
+- Learners who onboarded it under the old version get atoms of new topics
+  they were never taught.
+- The atoms of dropped topics leave the package, so these learners' cards
+  pause although they learned them.
+- Nobody can return to the old version.
+- Not recommended.
+
+**C2: One package, bindings per curriculum version.**
+
+- Every binding and every lesson names the versions it belongs to. ZAM
+  records the version a learner onboarded, and the app gets a version
+  switch.
+- This keeps one app, but puts a year dimension into cells, into ZAM's
+  record of onboarded packages, and into every app and its tests.
+
+**C3: A new package per curriculum version.**
+
+- The adapted package is a new package for the new version. It binds the
+  previous package's atoms for unchanged topics by reference (Part 4), owns
+  atoms for new topics and leaves out dropped ones.
+- The previous package gets `until`, is frozen, and stays published and
+  onboardable.
+- This fits Parts 1 to 3 without additions. A learner who onboards the
+  adapted package keeps the history of every unchanged atom. Its lessons
+  become the link source, because it is the latest onboarded package.
+  Removing the old package pauses only the atoms of dropped topics.
+- Costs: a new app folder per changed version, copied from the previous
+  one and named with the first school year (for example
+  `mathematik-realschule-8-2027`). It starts at package version 0.0,
+  because a teacher's acceptance of the old version does not cover the new
+  content (hard rule 9).
+
+**Recommendation: C3.** Topics that move to another grade show the benefit
+of shared knowledge elements most clearly. The receiving grade's adapted
+package binds the atom that the old grade's package owns, so nothing is
+duplicated and every learner keeps their history.
+
+### What learners see
+
+- **A school-year selector** in the Academy browser and on the map. It
+  defaults to the current school year, which changes on 1 August, so
+  onboarding always offers the current curriculum. For special reasons a
+  learner switches the year, and both views then show the packages for that
+  year's curriculum versions. The choice is a view setting: the package a
+  learner onboards already fixes its curriculum version.
+- **Every package row and map territory names its version,** for example
+  "Lehrplan ab 2026/27", or "Lehrplan bis 2026/27" for a closed package. The
+  app shows it next to its package version.
+- **No adapted package yet:** if the selected year's curriculum changed and
+  no adapted package exists, the field and the old package carry a clear
+  marker, for example "Für den Lehrplan 2027/28 gibt es noch kein
+  angepasstes Lernpaket". The marker comes with what changed and a link to
+  the official Fachlehrplan. The old package stays usable under that
+  marker.
+- **Learners of an outdated package** see the marker on its row. Once the
+  adapted package is published, ZAM offers it. Onboarding it moves the
+  links, and removing the old package afterwards pauses only the atoms of
+  dropped topics.
+
+### Bindings need their curriculum version
+
+A new version may renumber Lernbereiche. An atom bound by both the old and
+the adapted package would then hold two bindings with the same school type,
+grade and subject but different meanings. ZAM merges bindings, so the atlas
+could no longer tell them apart. A `lehrplanplus-bayern` binding therefore
+names the version it refers to:
+
+- **Recommended:** a new field such as `"curriculum_version": "2027/28"`.
+  A binding without it refers to the version recorded in 2026/27. The field
+  becomes part of the binding's identity in zam-core.
+- **Works today, but misuses the field:** a provider id per version, such as
+  `lehrplanplus-bayern-2027`.
+
+### Fit
+
+- **Hard rule 4** ("Follow the official curriculum, not memory.") gets a
+  date: the current Fachlehrplan is the one of the current school year,
+  checked every year.
+- **Hard rule 6.** A new version adds a package; old packages, lessons,
+  atoms and items keep their ids.
+- **No `replaces`.** Unchanged atoms are bound by the adapted package, not
+  replaced.
+- **Registry test.** `from` comes before `until`, at most one open package
+  serves each field and track, and every change record with `package: null`
+  belongs to a field whose package has `until` set.
+
 ## Migration
 
 | Step | Repository | What | Packages touched |
@@ -379,9 +566,13 @@ that installing never enrols, and needs no change to existing packages.
 | 2 | zam-academy | Pin that zam-core; the CI checks above; an AGENTS.md section "Bind before you duplicate"; a test template for bindings | none |
 | 3 | zam-academy | New packages bind existing atoms where their lessons teach them; existing packages add bindings where a lesson teaches another package's atom and no duplicate exists, such as a "Wiederholung aus M8" lesson | one package per PR |
 | 4 | zam-academy | Merge chosen published duplicates with `replaces` | only pairs Thomas names |
+| 5 | zam-academy | Coverage in the `rows` form for the 13 packages that lack it, or a manual check list for them | those 13 packages |
+| 6 | zam-academy | `scripts/curriculum-check.mjs`, the `academy.json` fields `school_year`, `curriculum` and `curriculum_changes`, and the registry test; shared tooling, own PR | none |
+| 7 | zam-os/zam | The binding's curriculum version in zam-core; the school-year selector and the markers in Studio, Mobile and on the map | none |
+| 8 | zam-academy | The first yearly check, before 1 August 2027; adapted packages (C3) for the plans that changed | per changed plan |
 
 The legacy `de-by` atoms are gone before step 3, so no step interacts with
-them.
+them. Steps 5 to 7 must be done before the first yearly check.
 
 ## Consequences
 
@@ -392,6 +583,10 @@ them.
 - A learner can leave a package without losing what they learned there, and
   the knowledge comes back with its history when a later package binds it.
 - New packages reuse reviewed cards instead of writing duplicates.
+- The current curriculum is explicit for every school year, and a missing
+  adapted package is visible instead of silent.
+- A topic that moves to another grade keeps its cards and every learner's
+  history.
 
 **Harder**
 
@@ -399,6 +594,8 @@ them.
   `uses_atoms` field, before the Academy can share an atom.
 - Every binding needs a content check.
 - An edit to a shared atom concerns every package that binds it.
+- The curriculum check is due every year before 1 August, and every changed
+  curriculum version needs a new package.
 
 **Unchanged**
 
@@ -433,6 +630,16 @@ is a separate change.
    not rewrite them.
 8. **Published duplicates.** Keep them separate (recommended), or merge
    chosen pairs with `replaces`?
+9. **New curriculum version.** A new package per version that binds the
+   unchanged atoms (C3, recommended), or bindings per version inside one
+   package (C2)?
+10. **Year switch.** A view setting in the Academy browser and on the map
+    (recommended), or a choice stored for the learner?
+11. **Deadline.** Is the yearly check due before 1 August, when the
+    Bavarian school year begins (recommended), or before the first day of
+    school in September?
+12. **A binding's curriculum version.** A new field in zam-core
+    (recommended), or a provider id per version?
 
 ## Status history
 
@@ -443,3 +650,7 @@ is a separate change.
   source, removing a package pauses what no other package binds, and
   packages bind shared atoms by reference. The legacy `de-by` routes, the
   track-based ranking and the German file name are dropped.
+- 2026-12-03 — Part 6 added after Thomas's message on yearly curriculum
+  changes: a yearly curriculum check before 1 August, a new package per
+  changed curriculum version, a school-year selector, and a clear marker
+  where no adapted package exists.
