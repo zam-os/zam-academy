@@ -1,62 +1,216 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { test } from "node:test";
+import { fileURLToPath } from "node:url";
 import {
+  affectedRegistryApps,
   changedFilesSince,
+  checksSince,
   discoverApps,
-  packageJobs,
-  selectApps,
+  readPackageConfig,
+  selectChecks,
 } from "./changed-apps.mjs";
 
+const root = fileURLToPath(new URL("..", import.meta.url));
 const apps = ["sql", "uml", "physik-gymnasium-11"];
-const read = (file) =>
-  readFileSync(new URL(`../.github/workflows/${file}`, import.meta.url), "utf8");
+const only = (...selected) => ({ apps: selected, cells: selected, itMigration: false });
 
-test("only packages with a changed file are tested", () => {
+// Package changes often include an atlas entry, the Pages list and docs.
+test("adding package checks selects only that package", () => {
+  const files = [
+    "physik-gymnasium-11/cell.json",
+    "academy.json",
+    "README.md",
+    ".github/workflows/pages.yml",
+    "scripts/package-ci.json",
+  ];
+  const config = { "physik-gymnasium-11": { appChecks: ["verify-release"] } };
+  assert.deepEqual(selectChecks(apps, files, config, {}), only("physik-gymnasium-11"));
   assert.deepEqual(
-    selectApps(apps, ["physik-gymnasium-11/cell.json", "README.md"]),
-    ["physik-gymnasium-11"],
+    selectChecks(apps, ["scripts/package-ci.json"], {}, config),
+    only("physik-gymnasium-11"),
   );
-  assert.deepEqual(selectApps(apps, ["sql/src/main.ts", "uml/index.html"]), [
-    "sql",
-    "uml",
-  ]);
+  assert.deepEqual(selectChecks(apps, ["sql/src/main.ts", "uml/index.html"]), only("sql", "uml"));
 });
 
-test("changes outside every package test no package", () => {
+test("docs, Pages and unrelated registry edits start no package jobs", () => {
   assert.deepEqual(
-    selectApps(apps, ["README.md", "docs/x.md", "academy.json", "sql-notes.md"]),
-    [],
+    selectChecks(apps, [
+      "README.md",
+      "docs/x.md",
+      "academy.json",
+      "sql-notes.md",
+      ".github/workflows/pages.yml",
+    ]),
+    only(),
   );
-  assert.deepEqual(selectApps(apps, []), []);
+  assert.deepEqual(selectChecks(apps, ["sql"]), only());
 });
 
-test("changed package jobs or an unknown base test every package", () => {
-  assert.deepEqual(selectApps(apps, ["README.md"], true), apps);
-  assert.deepEqual(selectApps(apps, null), apps);
+test("follows dependencies and consumers transitively without pulling in unrelated consumers", () => {
+  const packages = ["source", "other", "middle", "consumer", "unrelated"];
+  const config = {
+    middle: { dependsOn: ["source"] },
+    consumer: { dependsOn: ["middle", "other"] },
+    unrelated: { dependsOn: ["other"] },
+  };
+  assert.deepEqual(
+    selectChecks(packages, ["source/cell.json"], config),
+    only("source", "other", "middle", "consumer"),
+  );
+  assert.deepEqual(
+    selectChecks(packages, ["consumer/cell.json"], config),
+    only("source", "other", "middle", "consumer"),
+  );
+});
+
+test("selects both Natur und Technik and its Physics source in either direction", () => {
+  const packages = ["nt-gymnasium-7", "physik-gymnasium-7", "sql"];
+  const config = readPackageConfig(root);
+  for (const app of packages.slice(0, 2)) {
+    assert.deepEqual(
+      selectChecks(packages, [`${app}/cell.json`], config),
+      only(...packages.slice(0, 2)),
+    );
+  }
+});
+
+test("Biology Grade 7 tests theme-key isolation when another Biology app's HTML changes", () => {
+  const packages = ["biologie-gymnasium-9", "biologie-realschule-7", "sql"];
+  const config = readPackageConfig(root);
+  assert.deepEqual(selectChecks(packages, ["biologie-gymnasium-9/index.html"], config), {
+    ...only("biologie-gymnasium-9"),
+    apps: packages.slice(0, 2),
+  });
+  assert.deepEqual(
+    selectChecks(packages, ["biologie-gymnasium-9/cell.json"], config),
+    only("biologie-gymnasium-9"),
+  );
+});
+
+test("Informatik Grade 10 runs its coexistence check when a sibling cell changes", () => {
+  const siblings = ["algorithmen", "datennetze", "sql", "uml"];
+  const consumer = "informatik-realschule-10";
+  const packages = [...siblings, consumer].sort();
+  const config = readPackageConfig(root);
+  for (const app of siblings) {
+    const plan = selectChecks(packages, [`${app}/cell.json`], config);
+    assert.deepEqual(plan.apps, [app]);
+    assert.deepEqual(plan.cells, [app, consumer].sort());
+  }
+  assert.deepEqual(selectChecks(packages, ["sql/index.html"], config), only("sql"));
+});
+
+test("only changes to the registry data used by a package select that package", () => {
+  const before = {
+    pakete: [
+      { app: "uml", lessons: 4 },
+      { app: "other", version: "0.1" },
+    ],
+    faecher: [{ id: "pug", from: 8 }],
+  };
+  const after = structuredClone(before);
+  after.pakete[1].version = "0.2";
+  assert.deepEqual(affectedRegistryApps(before, after), []);
+  after.pakete[0].lessons += 1;
+  assert.deepEqual(affectedRegistryApps(before, after), ["uml"]);
+  after.faecher[0].from = 9;
+  assert.deepEqual(affectedRegistryApps(before, after), ["uml", "politik-realschule-10"]);
+});
+
+test("shared CI changes and an unknown base test every package", () => {
+  assert.deepEqual(selectChecks(apps, [".github/workflows/ci.yml"]), only(...apps));
+  assert.deepEqual(selectChecks(apps, null), only(...apps));
   assert.equal(changedFilesSince(""), null);
   assert.equal(changedFilesSince("0".repeat(40)), null);
   assert.equal(changedFilesSince("not-a-commit"), null);
 });
 
-test("a new step in the cells job leaves the package jobs unchanged", () => {
-  const workflow = read("ci.yml");
-  assert.match(workflow, /^ {2}cells:$/m);
-  const withStep = `${workflow}      - name: New migration\n        run: node x/scripts/validate-migration.mjs\n`;
-  assert.equal(packageJobs(withStep), packageJobs(workflow));
-  assert.notEqual(
-    packageJobs(workflow.replace("- run: npm test", "- run: npm run test")),
-    packageJobs(workflow),
-  );
-  assert.equal(
-    packageJobs("jobs:\n  a:\n    x\n  cells:\n    y\n  b:\n    z\n"),
-    "jobs:\n  a:\n    x\n  b:\n    z\n",
-  );
+test("shared cell validation and the shared IT migration have separate scopes", () => {
+  const packages = ["algorithmen", "datennetze", "uml"];
+  assert.deepEqual(selectChecks(packages, ["scripts/validate-cells.mjs"]), {
+    apps: [],
+    cells: packages,
+    itMigration: true,
+  });
+  assert.deepEqual(selectChecks(packages, ["scripts/validate-it-migration.mjs"]), {
+    ...only(),
+    itMigration: true,
+  });
+  assert.deepEqual(selectChecks(packages, ["datennetze/cell.json"]), {
+    ...only("datennetze"),
+    itMigration: true,
+  });
+});
+
+test("the Git base comparison scopes a config-only change", () => {
+  const cwd = mkdtempSync(join(tmpdir(), "academy-ci-selection-"));
+  try {
+    const git = (...args) =>
+      execFileSync("git", ["-c", "commit.gpgsign=false", ...args], {
+        cwd,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "pipe"],
+      }).trim();
+    git("init", "-q");
+    git("config", "user.name", "Academy CI test");
+    git("config", "user.email", "academy-ci@example.test");
+    for (const folder of ["scripts", "source", "consumer", "unrelated"])
+      mkdirSync(join(cwd, folder));
+    for (const app of ["source", "consumer", "unrelated"])
+      writeFileSync(join(cwd, app, "package.json"), "{}");
+    const config = { consumer: { dependsOn: ["source"] } };
+    writeFileSync(join(cwd, "scripts/package-ci.json"), JSON.stringify(config));
+    git("add", ".");
+    git("commit", "-qm", "Base");
+    const base = git("rev-parse", "HEAD");
+    config.consumer.appChecks = ["verify-release"];
+    writeFileSync(join(cwd, "scripts/package-ci.json"), JSON.stringify(config));
+    git("commit", "-qam", "Add a check for the consumer");
+    assert.deepEqual(checksSince(base, cwd), only("consumer", "source"));
+  } finally {
+    rmSync(cwd, { force: true, recursive: true });
+  }
 });
 
 test("CI finds every package that Pages publishes", () => {
-  const found = discoverApps(new URL("..", import.meta.url).pathname);
-  const pages = read("pages.yml").match(/^\s*for app in (.+); do$/m)[1].split(" ");
-  // CI may test more (local-only drafts), never less: Pages runs no tests.
-  assert.deepEqual(pages.filter((app) => !found.includes(app)), []);
+  const found = discoverApps(root);
+  const workflow = readFileSync(join(root, ".github/workflows/pages.yml"), "utf8");
+  const pages = workflow.match(/^\s*for app in (.+); do$/m)[1].split(" ");
+  assert.deepEqual(
+    pages.filter((app) => !found.includes(app)),
+    [],
+  );
+});
+
+test("package CI configuration only refers to current packages and scripts", () => {
+  const found = new Set(discoverApps(root));
+  for (const [
+    app,
+    { appChecks = [], cellChecks = [], dependsOn = [], browserBuild },
+  ] of Object.entries(readPackageConfig(root))) {
+    assert.ok(found.has(app), app);
+    for (const dependency of dependsOn) {
+      assert.notEqual(dependency, app);
+      assert.ok(found.has(dependency), `${app}: unknown dependency ${dependency}`);
+    }
+    if (browserBuild) {
+      assert.ok(dependsOn.includes(browserBuild), `${app}: browser build is a dependency`);
+      assert.ok(appChecks.includes("verify-browser"), `${app}: missing browser check`);
+    }
+    for (const check of [...appChecks, ...cellChecks]) {
+      if (check === "verify-pages") {
+        const pkg = JSON.parse(readFileSync(join(root, app, "package.json"), "utf8"));
+        assert.ok(pkg.scripts["build:pages"], app);
+      } else {
+        assert.ok(
+          existsSync(join(root, app, "scripts", `${check}.mjs`)),
+          `${app}: missing ${check}`,
+        );
+      }
+    }
+  }
 });

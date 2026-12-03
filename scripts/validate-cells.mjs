@@ -1,12 +1,13 @@
 #!/usr/bin/env node
-// Installs every `<app>/cell.json` into a throw-away ZAM library with the
+// Installs the selected `<app>/cell.json` files into a throw-away ZAM library with the
 // published zam-core, so a cell fails here before it reaches a learner, and
 // checks that every card's curated distractors survive zam-core's own
 // choice-option checks (`checkCandidate`, `checkShownSet`): a distractor
 // outside the length band, or one that normalises to the answer, is dropped
 // at review time and the curation is wasted.
 //
-//   ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-cells.mjs
+//   ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-cells.mjs [<app> ...]
+// With no package arguments, validates every cell.
 //
 // CI installs zam-core at a pinned exact version (see .github/workflows/ci.yml).
 
@@ -17,6 +18,8 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const zam = await import(process.env.ZAM_CORE ?? "zam-core");
+const selected = process.argv.slice(2);
+const apps = selected.length ? selected : readdirSync(root).sort();
 
 /** Every reason zam-core would refuse a card's curated distractors. */
 function distractorProblems(tile) {
@@ -69,7 +72,7 @@ function cardTextProblems(tile) {
 const dir = mkdtempSync(join(tmpdir(), "zam-academy-cells-"));
 let failures = 0;
 try {
-  for (const app of readdirSync(root).sort()) {
+  for (const app of apps) {
     const file = join(root, app, "cell.json");
     if (!existsSync(file)) continue;
     const tile = JSON.parse(readFileSync(file, "utf8"));

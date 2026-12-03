@@ -61,7 +61,7 @@ builds and the tests pass" is not the bar.
    rights, captions, transcript and teacher content approval remain required.
    No recording is currently approved.
 8. **Stay in your package.** Besides the package folder, a new package may
-   touch `academy.json`, `.github/workflows/ci.yml`,
+   touch `academy.json`, `scripts/package-ci.json`,
    `.github/workflows/pages.yml`, `README.md` and `docs/`. Changes to other
    packages go into their own PR.
 9. **Never raise a package's major version yourself.** Version 1 needs a
@@ -279,7 +279,7 @@ worth something only after this check. To find candidates:
 - Every card cites its lesson: `https://academy.zam-os.org/<app>/#lesson=<id>`.
 - Validate with the published zam-core pinned in CI (it installs the cell and
   runs zam-core's distractor checks):
-  `ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-cells.mjs`.
+  `ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-cells.mjs <app>`.
 
 ## 6. Existing ZAM cards: `replaces-de-by.json`
 
@@ -297,10 +297,11 @@ Learners have review histories on them.
 - Keep byte-exact snapshots of the old cells in `<app>/tests/fixtures/` (the
   repo stores LF; hash the LF bytes), list them with their SHA-256 in
   `sources` together with `source_repository` and `source_commit`, and add
-  `<app>/scripts/validate-migration.mjs` with its CI step (as in
-  `bwr-realschule-9`): histories move unchanged, old ids leave active
-  reviews, repeated installs change nothing, and a learner holding cards on
-  both ids makes the install refuse an automatic merge.
+  `<app>/scripts/validate-migration.mjs` registered in `cellChecks` in
+  `scripts/package-ci.json` (as in `bwr-realschule-9`). Check that histories
+  move unchanged, old ids leave active reviews, repeated installs change
+  nothing, and a learner holding cards on both ids makes the install refuse
+  an automatic merge.
 - Old cells follow older curricula. Look also at the `de-by` cells of the
   neighbouring grades for topics that the LehrplanPLUS teaches in your grade
   (Physik 11 Gymnasium: the old grade-10 cells on Kreisbewegung and Wellen),
@@ -314,7 +315,7 @@ Learners have review histories on them.
   that every old id has exactly one row, that each proposed successor slug
   exists once in the cell, and that the cell declares no `replaces` and no
   `retired_items`. It needs no `validate-migration.mjs`; remove the copied
-  one together with its CI step.
+  one together with its `cellChecks` entry.
 - By default (Thomas's decision of 2026-10-22) a new cell ships first
   without `replaces` and `retired_items`; it then needs no approval, and the
   mapping stays a proposal (`"status": "proposal-only"`) until the approved
@@ -379,9 +380,9 @@ outside the repo (`npm init -y && npm i zam-core@<version>`), and
 `<file URL>` = `file:///<scratch folder>/node_modules/zam-core/dist/index.js`:
 
 ```bash
-node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs scripts/package-version.test.mjs
+node --test scripts/*.test.mjs
 node scripts/package-version.mjs check origin/main   # every changed package raised its version
-ZAM_CORE=<file URL> node scripts/validate-cells.mjs
+ZAM_CORE=<file URL> node scripts/validate-cells.mjs <app>
 ZAM_CORE=<file URL> node <app>/scripts/validate-migration.mjs   # when cards are replaced
 ```
 
