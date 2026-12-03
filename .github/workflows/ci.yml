@@ -13,15 +13,11 @@ env:
   NODE_OPTIONS: --no-experimental-webstorage
 
 jobs:
-  # Tests only what changed (scripts/changed-apps.mjs): a package is a
-  # top-level folder with a package.json and is tested when a file in it
-  # changed; every package when the jobs above `cells` changed or the base
-  # commit is unknown. The cells job always runs.
   changes:
     name: changed packages
     runs-on: ubuntu-latest
     outputs:
-      apps: ${{ steps.select.outputs.apps }}
+      plan: ${{ steps.select.outputs.plan }}
     env:
       BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
     steps:
@@ -32,24 +28,23 @@ jobs:
         with:
           node-version: lts/*
       - run: node --test scripts/changed-apps.test.mjs scripts/package-version.test.mjs
-      # Every merged change to a package raises its version (scripts/package-version.mjs).
       - name: Changed packages raise their version
         run: node scripts/package-version.mjs check "$BASE"
       - id: select
         run: |
-          apps=$(node scripts/changed-apps.mjs "$BASE")
-          echo "apps=$apps" >> "$GITHUB_OUTPUT"
-          echo "Testing: $apps" >> "$GITHUB_STEP_SUMMARY"
+          plan=$(node scripts/changed-apps.mjs "$BASE" --plan)
+          echo "plan=$plan" >> "$GITHUB_OUTPUT"
+          echo "CI selection: $plan" >> "$GITHUB_STEP_SUMMARY"
 
   app:
     name: ${{ matrix.app }}
     needs: changes
-    if: needs.changes.outputs.apps != '[]'
+    if: fromJSON(needs.changes.outputs.plan).apps[0] != null
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        app: ${{ fromJSON(needs.changes.outputs.apps) }}
+        app: ${{ fromJSON(needs.changes.outputs.plan).apps }}
     defaults:
       run:
         working-directory: ${{ matrix.app }}
@@ -65,198 +60,12 @@ jobs:
       - run: npm run build
       - name: Offline zip
         run: node scripts/build-release-zip.mjs
-      - name: Check geography curriculum and source snapshots
-        if: matrix.app == 'geographie-realschule-5' || matrix.app == 'geographie-realschule-6'
-        run: node scripts/verify-content.mjs
-      - name: Check self-contained offline bundles
-        if: matrix.app == 'politik-gymnasium-9' || matrix.app == 'politik-gymnasium-8' || matrix.app == 'latein-gymnasium-8-l1' || matrix.app == 'latein-gymnasium-8-l2' || matrix.app == 'latein-gymnasium-7-l2' || matrix.app == 'latein-gymnasium-7-l1' || matrix.app == 'nt-mittelschule-7' || matrix.app == 'nt-mittelschule-8' || matrix.app == 'geschichte-gymnasium-6' || matrix.app == 'geschichte-gymnasium-7' || matrix.app == 'englisch-realschule-6' || matrix.app == 'englisch-realschule-7' || matrix.app == 'informatik-gymnasium-6' || matrix.app == 'informatik-mittelschule-6' || matrix.app == 'informatik-mittelschule-7' || matrix.app == 'biologie-gymnasium-6' || matrix.app == 'nt-mittelschule-6' || matrix.app == 'deutsch-gymnasium-5' || matrix.app == 'geographie-gymnasium-5' || matrix.app == 'biologie-gymnasium-5' || matrix.app == 'nt-mittelschule-5' || matrix.app == 'gpg-mittelschule-5' || matrix.app == 'gpg-mittelschule-8' || matrix.app == 'politik-mittelschule-6' || matrix.app == 'politik-mittelschule-7' || matrix.app == 'biologie-realschule-6' || matrix.app == 'biologie-realschule-7' || matrix.app == 'geographie-realschule-5' || matrix.app == 'deutsch-mittelschule-5' || matrix.app == 'deutsch-mittelschule-6' || matrix.app == 'deutsch-mittelschule-7' || matrix.app == 'deutsch-mittelschule-8' || matrix.app == 'mathematik-mittelschule-5' || matrix.app == 'mathematik-mittelschule-6' || matrix.app == 'mathematik-mittelschule-9' || matrix.app == 'mathematik-mittelschule-10' || matrix.app == 'mathematik-grundschule-4' || matrix.app == 'deutsch-grundschule-4' || matrix.app == 'hsu-grundschule-4' || matrix.app == 'geographie-realschule-8' || matrix.app == 'chemie-realschule-8' || matrix.app == 'deutsch-realschule-10' || matrix.app == 'englisch-realschule-5' || matrix.app == 'englisch-realschule-10' || matrix.app == 'politik-realschule-10' || matrix.app == 'biologie-realschule-5' || matrix.app == 'biologie-realschule-8' || matrix.app == 'informatik-realschule-8' || matrix.app == 'deutsch-realschule-5' || matrix.app == 'deutsch-realschule-8' || matrix.app == 'geschichte-realschule-8' || matrix.app == 'englisch-realschule-8' || matrix.app == 'franzoesisch-realschule-8' || matrix.app == 'franzoesisch-realschule-7' || matrix.app == 'franzoesisch-gymnasium-5' || matrix.app == 'franzoesisch-gymnasium-6' || matrix.app == 'franzoesisch-gymnasium-7' || matrix.app == 'englisch-gymnasium-5' || matrix.app == 'englisch-gymnasium-6' || matrix.app == 'englisch-gymnasium-7' || matrix.app == 'englisch-mittelschule-5' || matrix.app == 'englisch-mittelschule-6' || matrix.app == 'englisch-mittelschule-8' || matrix.app == 'bwr-realschule-7' || matrix.app == 'wirtschaft-mittelschule-7' || matrix.app == 'latein-gymnasium-5' || matrix.app == 'latein-gymnasium-6' || matrix.app == 'latein-gymnasium-6-l2' || matrix.app == 'englisch-2fs-gymnasium-6' || matrix.app == 'franzoesisch-2fs-gymnasium-6' || matrix.app == 'franzoesisch-2fs-gymnasium-7' || matrix.app == 'franzoesisch-2fs-gymnasium-8' || matrix.app == 'franzoesisch-2fs-gymnasium-9' || matrix.app == 'franzoesisch-gymnasium-8' || matrix.app == 'geographie-realschule-7' || matrix.app == 'englisch-2fs-gymnasium-8' || matrix.app == 'geographie-gymnasium-10' || matrix.app == 'wirtschaft-mittelschule-8' || matrix.app == 'chemie-gymnasium-8' || matrix.app == 'informatik-gymnasium-9'
-        run: node scripts/verify-release.mjs
-      - name: Check verbatim Latein 8 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-8-l1'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Latein 7 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-7-l1'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Latein 7 Gymnasium (2. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-7-l2'
-        run: node scripts/check-curriculum.mjs
-      - name: Build the first-language app for the Grade 7 redirect test
-        if: matrix.app == 'franzoesisch-2fs-gymnasium-7'
-        working-directory: franzoesisch-gymnasium-7
-        run: |
-          npm ci
-          npm run build
-      - name: Check Gymnasium French in headless Chrome
-        if: matrix.app == 'franzoesisch-gymnasium-6' || matrix.app == 'franzoesisch-gymnasium-7' || matrix.app == 'franzoesisch-gymnasium-8' || matrix.app == 'franzoesisch-2fs-gymnasium-6' || matrix.app == 'franzoesisch-2fs-gymnasium-7' || matrix.app == 'franzoesisch-2fs-gymnasium-8' || matrix.app == 'franzoesisch-2fs-gymnasium-9'
+      - name: Package-specific checks
+        working-directory: ${{ github.workspace }}
         env:
+          APP: ${{ matrix.app }}
           CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check Gymnasium English 8 (1. Fremdsprache) in headless Chrome
-        if: matrix.app == 'englisch-gymnasium-8'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: |
-          node scripts/verify-release.mjs
-          node scripts/verify-browser.mjs
-      - name: Check Gymnasium English 9 (1. Fremdsprache) curriculum, offline bundle and headless Chrome
-        if: matrix.app == 'englisch-gymnasium-9'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-          node scripts/verify-browser.mjs
-      - name: Check Gymnasium English 8 (2. Fremdsprache) in headless Chrome
-        if: matrix.app == 'englisch-2fs-gymnasium-8'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check Grade 7 Realschule French in headless Chrome
-        if: matrix.app == 'franzoesisch-realschule-7'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check verbatim Englisch 6 Realschule curriculum coverage
-        if: matrix.app == 'englisch-realschule-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Englisch 7 Realschule curriculum coverage
-        if: matrix.app == 'englisch-realschule-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check Grade 8 Gymnasium German curriculum and offline bundle
-        if: matrix.app == 'deutsch-gymnasium-8'
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-      - name: Check Grade 8 Gymnasium German in headless Chrome
-        if: matrix.app == 'deutsch-gymnasium-8'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check Grade 9 Gymnasium German curriculum and offline bundle
-        if: matrix.app == 'deutsch-gymnasium-9'
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-      - name: Check Grade 9 Gymnasium German in headless Chrome
-        if: matrix.app == 'deutsch-gymnasium-9'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check Grade 6 German curriculum and offline bundle
-        if: matrix.app == 'deutsch-realschule-6' || matrix.app == 'deutsch-gymnasium-6'
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-      - name: Check Grade 6 German in headless Chrome
-        if: matrix.app == 'deutsch-realschule-6' || matrix.app == 'deutsch-gymnasium-6'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check Grade 7 Realschule German curriculum and offline bundle
-        if: matrix.app == 'deutsch-realschule-7'
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-      - name: Check Grade 7 Realschule German in headless Chrome
-        if: matrix.app == 'deutsch-realschule-7'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check verbatim Geschichte 6 Realschule curriculum coverage
-        if: matrix.app == 'geschichte-realschule-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geschichte 7 Realschule curriculum coverage
-        if: matrix.app == 'geschichte-realschule-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Grade 5 Gymnasium German curriculum coverage
-        if: matrix.app == 'deutsch-gymnasium-5'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geographie 7 Realschule curriculum coverage
-        if: matrix.app == 'geographie-realschule-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geographie 5 Gymnasium curriculum coverage
-        if: matrix.app == 'geographie-gymnasium-5'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geographie 10 Gymnasium curriculum coverage
-        if: matrix.app == 'geographie-gymnasium-10'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Informatik 6 Gymnasium curriculum coverage
-        if: matrix.app == 'informatik-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Informatik 9 Gymnasium (NTG) curriculum coverage
-        if: matrix.app == 'informatik-gymnasium-9'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Biologie 5 Gymnasium (Natur und Technik 5, Schwerpunkt Biologie) curriculum coverage
-        if: matrix.app == 'biologie-gymnasium-5'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Biologie 6 Gymnasium (Natur und Technik 6, Schwerpunkt Biologie) curriculum coverage
-        if: matrix.app == 'biologie-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geschichte 6 Gymnasium curriculum coverage
-        if: matrix.app == 'geschichte-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Geschichte 7 Gymnasium curriculum coverage and the legacy snapshot
-        if: matrix.app == 'geschichte-gymnasium-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim BwR 7 Realschule curriculum coverage
-        if: matrix.app == 'bwr-realschule-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Englisch 6 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'englisch-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Englisch 7 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'englisch-gymnasium-7'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Latein 5 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-5'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Latein 6 Gymnasium (1. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Latein 6 Gymnasium (2. Fremdsprache) curriculum coverage
-        if: matrix.app == 'latein-gymnasium-6-l2'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Englisch 6 Gymnasium (2. Fremdsprache) curriculum coverage
-        if: matrix.app == 'englisch-2fs-gymnasium-6'
-        run: node scripts/check-curriculum.mjs
-      - name: Check Englisch 6 Gymnasium (2. Fremdsprache) in headless Chrome
-        if: matrix.app == 'englisch-2fs-gymnasium-6'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check verbatim Mittelschule curriculum coverage
-        if: matrix.app == 'informatik-mittelschule-6' || matrix.app == 'nt-mittelschule-6' || matrix.app == 'nt-mittelschule-5' || matrix.app == 'gpg-mittelschule-5' || matrix.app == 'gpg-mittelschule-8' || matrix.app == 'politik-mittelschule-6' || matrix.app == 'politik-mittelschule-7' || matrix.app == 'deutsch-mittelschule-5' || matrix.app == 'deutsch-mittelschule-6' || matrix.app == 'deutsch-mittelschule-7' || matrix.app == 'deutsch-mittelschule-8' || matrix.app == 'mathematik-mittelschule-5' || matrix.app == 'mathematik-mittelschule-6' || matrix.app == 'mathematik-mittelschule-9' || matrix.app == 'mathematik-mittelschule-10' || matrix.app == 'englisch-mittelschule-5' || matrix.app == 'englisch-mittelschule-6' || matrix.app == 'wirtschaft-mittelschule-7' || matrix.app == 'wirtschaft-mittelschule-8'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Politik und Gesellschaft 8 Gymnasium curriculum coverage
-        if: matrix.app == 'politik-gymnasium-8'
-        run: node scripts/check-curriculum.mjs
-      - name: Check verbatim Politik und Gesellschaft 9 Gymnasium curriculum coverage
-        if: matrix.app == 'politik-gymnasium-9'
-        run: node scripts/check-curriculum.mjs
-      - name: Check Natur und Technik 7 curriculum and offline bundle
-        if: matrix.app == 'nt-gymnasium-7'
-        run: |
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
-      - name: Check Natur und Technik 7 in headless Chrome
-        if: matrix.app == 'nt-gymnasium-7'
-        env:
-          CHROME_BIN: /usr/bin/google-chrome
-        run: node scripts/verify-browser.mjs
-      - name: Check the Natur und Technik 7 Pages build
-        if: matrix.app == 'nt-gymnasium-7'
-        run: |
-          npm run build:pages
-          test -f dist/index.html
-          test ! -e dist/physik
-      - name: Rebuild the Natur und Technik 7 bundle when checking its Physics source
-        if: matrix.app == 'physik-gymnasium-7'
-        working-directory: nt-gymnasium-7
-        run: |
-          npm ci
-          npm run package:zip
-          node scripts/check-curriculum.mjs
-          node scripts/verify-release.mjs
+        run: node scripts/run-package-checks.mjs app "$APP"
       - uses: actions/upload-artifact@v4
         with:
           name: zam-academy-${{ matrix.app }}-offline
@@ -265,10 +74,13 @@ jobs:
 
   cells:
     name: cells
+    needs: changes
     runs-on: ubuntu-latest
     env:
       # Pinned exactly; raise it when a cell needs a newer tile format.
       ZAM_CORE_VERSION: 0.54.0
+      CELL_APPS: ${{ toJSON(fromJSON(needs.changes.outputs.plan).cells) }}
+      IT_MIGRATION: ${{ fromJSON(needs.changes.outputs.plan).itMigration }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -276,293 +88,18 @@ jobs:
           node-version: lts/*
       - name: Test catalog publication safeguards and the atlas registry
         run: node --test scripts/build-catalog.test.mjs scripts/academy-registry.test.mjs
+      - name: Build the catalog (requires explicit mapping approval)
+        run: node scripts/build-catalog.mjs "$RUNNER_TEMP/catalog.json"
       - name: Install zam-core
+        if: fromJSON(needs.changes.outputs.plan).cells[0] != null || env.IT_MIGRATION == 'true'
         run: |
           mkdir -p "$RUNNER_TEMP/zam-core"
           cd "$RUNNER_TEMP/zam-core"
           npm init -y >/dev/null
           npm i --no-audit --no-fund "zam-core@$ZAM_CORE_VERSION"
-      - name: Install every cell into a throw-away library
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node scripts/validate-cells.mjs
-      - name: Move the approved Französisch 2FS Gymnasium 9 history and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-2fs-gymnasium-9/scripts/validate-migration.mjs
-      - name: Preserve Chemie histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve Geschichte histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-realschule-9/scripts/validate-migration.mjs
-      - name: Move the two approved Geschichte 8 Gymnasium histories and preserve both cards on conflict
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-gymnasium-8/scripts/validate-migration.mjs
-      - name: Preserve Grade 6 geography histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-realschule-6/scripts/validate-migration.mjs
-      - name: Preserve Geographie histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve Biologie histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-realschule-10/scripts/validate-migration.mjs
-      - name: Preserve Grade 7 Realschule biology histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-realschule-7/scripts/validate-migration.mjs
-      - name: Verify approved nt-gymnasium-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node nt-gymnasium-7/scripts/validate-migration.mjs
-      - name: Move the approved Grade 11 introductory biology history and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-11/scripts/validate-migration.mjs
-      - name: Preserve Physik 10 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-realschule-10/scripts/validate-migration.mjs
+      - name: Validate selected cells and their migrations
+        if: fromJSON(needs.changes.outputs.plan).cells[0] != null
+        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node scripts/run-package-checks.mjs cells "$CELL_APPS"
       - name: Preserve IT histories across both successor cells
+        if: env.IT_MIGRATION == 'true'
         run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node scripts/validate-it-migration.mjs
-      - name: Preserve BwR 9 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node bwr-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve approved Wirtschaft und Recht 8 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-recht-realschule-8/scripts/validate-migration.mjs
-      - name: Retire the approved Wirtschaft und Recht 8 Gymnasium card and keep three active
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-recht-gymnasium-8/scripts/validate-migration.mjs
-      - name: Retire three approved legacy Economics and Law cards and preserve their reviews
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-recht-gymnasium-9/scripts/validate-migration.mjs
-      - name: Preserve Wirtschaft und Recht 9 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-recht-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 10 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-10/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 5 histories while adding fresh cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-5/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 5 Gymnasium histories while adding fresh cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-5/scripts/validate-migration.mjs
-      - name: Move the approved Mathematik 13 Gymnasium histories, keep the C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-13/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 6 Gymnasium histories while adding fresh cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-6/scripts/validate-migration.mjs
-      - name: Move the approved Mathematik 7 Gymnasium histories, keep the C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-7/scripts/validate-cell.mjs
-      - name: Verify approved mathematik-gymnasium-8 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-8/scripts/validate-migration.mjs
-      - name: Move the three approved Mathematik 9 Gymnasium histories, retire one card, keep eight active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-9/scripts/validate-migration.mjs
-      - name: Move the approved Mathematik 11 Gymnasium history, keep the C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-11/scripts/validate-migration.mjs
-      - name: Move the approved Mathematik 12 Gymnasium histories in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-gymnasium-12/scripts/validate-migration.mjs
-      - name: Move the approved Physik 11 Gymnasium histories in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-11/scripts/validate-migration.mjs
-      - name: Move the seven approved Physik 8 Gymnasium histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-8/scripts/validate-migration.mjs
-      - name: Move the three approved Physik 9 Gymnasium histories, keep 13 C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-gymnasium-9/scripts/validate-migration.mjs
-      - name: Move the three approved Chemie 8 Gymnasium histories, keep nine C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-gymnasium-8/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 6 histories while adding fresh cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-6/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 7 histories while adding fresh cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-7/scripts/validate-migration.mjs
-      - name: Preserve Deutsch 9 histories of the retired cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve Mathematik 8 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-realschule-8/scripts/validate-migration.mjs
-      - name: Preserve Physik 8 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-realschule-8/scripts/validate-migration.mjs
-      - name: Preserve Englisch 9 histories and rehearse the proposed mapping in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve Französisch 9 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-realschule-9/scripts/validate-migration.mjs
-      - name: Preserve existing IT histories when adding Informatik 10
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-realschule-10/scripts/validate-cell.mjs
-      - name: Move the seven approved Chemie 10 histories in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-realschule-10/scripts/validate-migration.mjs
-      - name: Preserve Deutsch 10 histories when adding the new practice package
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-10/scripts/validate-cell.mjs
-      - name: Move the two approved Geschichte 10 histories and retire two old cards in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-realschule-10/scripts/validate-migration.mjs
-      - name: Move the two approved BwR 10 histories and retire two old cards in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node bwr-realschule-10/scripts/validate-migration.mjs
-      - name: Preserve existing histories when adding Politik und Gesellschaft 10
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node politik-realschule-10/scripts/validate-cell.mjs
-      - name: Move the approved Biologie 6 Realschule histories, keep the C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-realschule-6/scripts/validate-cell.mjs
-      - name: Preserve existing histories when adding Biologie 8
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-realschule-8/scripts/validate-cell.mjs
-      - name: Preserve existing Geographie histories when adding Geographie 8
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-realschule-8/scripts/validate-cell.mjs
-      - name: Preserve Deutsch 8 histories when adding the new practice package
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-8/scripts/validate-cell.mjs
-      - name: Verify Grade 5 German histories and rehearse the mapping in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-5/scripts/validate-migration.mjs
-      - name: Preserve existing histories when adding History 8
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-realschule-8/scripts/validate-cell.mjs
-      - name: Move the four approved Geschichte 6 histories, keep the C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-realschule-6/scripts/validate-migration.mjs
-      - name: Preserve existing histories when adding French 8
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-realschule-8/scripts/validate-cell.mjs
-      - name: Verify Grade 5 Gymnasium French enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-5/scripts/validate-cell.mjs
-      - name: Verify Grade 6 Gymnasium French enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-6/scripts/validate-cell.mjs
-      - name: Verify franzoesisch-gymnasium-7 cell install and idempotent enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-7/scripts/validate-cell.mjs
-      - name: Verify franzoesisch-2fs-gymnasium-7 cell install and review continuity across the split
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-2fs-gymnasium-7/scripts/validate-cell.mjs
-      - name: Verify franzoesisch-2fs-gymnasium-8 cell install beside the legacy Grade 8 cell
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-2fs-gymnasium-8/scripts/validate-cell.mjs
-      - name: Verify franzoesisch-gymnasium-8 cell install beside the legacy Grade 8 cell
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-8/scripts/validate-cell.mjs
-      - name: Verify approved franzoesisch-gymnasium-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-7/scripts/validate-migration.mjs
-      - name: Verify approved franzoesisch-gymnasium-6 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-gymnasium-6/scripts/validate-migration.mjs
-      - name: Verify Grade 7 Realschule French enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-realschule-7/scripts/validate-cell.mjs
-      - name: Verify approved franzoesisch-realschule-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-realschule-7/scripts/validate-migration.mjs
-      - name: Verify Grade 5 Gymnasium English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-5/scripts/validate-cell.mjs
-      - name: Check the approved Englisch 5 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-5/scripts/validate-migration.mjs
-      - name: Verify Grade 6 Realschule German enrolment and preserve legacy evidence
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-6/scripts/validate-cell.mjs
-      - name: Verify Grade 7 Realschule German enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-7/scripts/validate-cell.mjs
-      - name: Verify approved deutsch-realschule-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-realschule-7/scripts/validate-migration.mjs
-      - name: Verify Grade 7 Gymnasium German enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-7/scripts/validate-cell.mjs
-      - name: Verify Deutsch 8 Gymnasium cell enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-8/scripts/validate-cell.mjs
-      - name: Verify approved deutsch-gymnasium-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-7/scripts/validate-migration.mjs
-      - name: Verify approved deutsch-gymnasium-8 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-8/scripts/validate-migration.mjs
-      - name: Verify Deutsch 9 Gymnasium cell enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-9/scripts/validate-cell.mjs
-      - name: Verify approved deutsch-gymnasium-9 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-9/scripts/validate-migration.mjs
-      - name: Validate approved migration for biologie-gymnasium-6
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-6/scripts/validate-migration.mjs
-      - name: Validate approved migration for biologie-gymnasium-8
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-8/scripts/validate-migration.mjs
-      - name: Validate Grade 6 Gymnasium German cell and preserve legacy history
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-6/scripts/validate-cell.mjs
-      - name: Validate approved migration for physik-realschule-7
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node physik-realschule-7/scripts/validate-migration.mjs
-      - name: Verify Grade 5 Gymnasium German enrolment and preserve legacy evidence
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-gymnasium-5/scripts/validate-cell.mjs
-      - name: Verify Grade 5 Mittelschule English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-mittelschule-5/scripts/validate-cell.mjs
-      - name: Verify Grade 6 Mittelschule English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-mittelschule-6/scripts/validate-cell.mjs
-      - name: Verify Grade 8 Mittelschule English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-mittelschule-8/scripts/validate-cell.mjs
-      - name: Verify Grade 6 Gymnasium English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-6/scripts/validate-cell.mjs
-      - name: Check the approved Englisch 6 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-6/scripts/validate-migration.mjs
-      - name: Verify Grade 7 Gymnasium English enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-7/scripts/validate-cell.mjs
-      - name: Check the approved Englisch 7 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-7/scripts/validate-migration.mjs
-      - name: Verify Grade 6 Gymnasium English (second foreign language) enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-6/scripts/validate-cell.mjs
-      - name: Verify Grade 7 Gymnasium English (second foreign language) enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-7/scripts/validate-cell.mjs
-      - name: Verify the approved Grade 7 Gymnasium second-language English history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-7/scripts/validate-migration.mjs
-      - name: Verify Grade 6 Gymnasium French (second foreign language) enrolment and the unchanged move of its cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node franzoesisch-2fs-gymnasium-6/scripts/validate-cell.mjs
-      - name: Build the catalog (requires explicit mapping approval)
-        run: node scripts/build-catalog.mjs "$RUNNER_TEMP/catalog.json"
-      - name: Preserve Englisch 10 histories when adding fresh practice cards
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-10/scripts/validate-cell.mjs
-      - name: Move the eight approved Chemie 8 histories and retire eight old cards in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node chemie-realschule-8/scripts/validate-migration.mjs
-      - name: Move approved Informatik 6–8 histories to Informatik 8 and retire the C cards in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-realschule-8/scripts/validate-migration.mjs
-      - name: Preserve Englisch 8 histories and rehearse the proposed mapping in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-8/scripts/validate-cell.mjs
-      - name: Preserve Englisch 5 histories and rehearse the proposed mapping in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-5/scripts/validate-migration.mjs
-      - name: Verify Grade 6 Realschule English enrolment and preserve legacy evidence
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-6/scripts/validate-cell.mjs
-      - name: Move the two approved Englisch 7 histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-realschule-7/scripts/validate-migration.mjs
-      - name: Verify the Grade 4 starter enrolment and recall path
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node mathematik-grundschule-4/scripts/validate-cell.mjs
-      - name: Enrol and recall the Grade 4 German draft without touching other histories
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-grundschule-4/scripts/validate-cell.mjs
-      - name: Verify the Grade 4 HSU enrolment and recall path
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node hsu-grundschule-4/scripts/validate-cell.mjs
-      - name: Preserve existing histories when adding Deutsch 7 Mittelschule
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-mittelschule-7/scripts/validate-cell.mjs
-      - name: Preserve existing histories when adding Deutsch 8 Mittelschule
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node deutsch-mittelschule-8/scripts/validate-cell.mjs
-      - name: Move approved Biologie 5 histories to Biologie 5 Realschule in temporary libraries
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-realschule-5/scripts/validate-migration.mjs
-      - name: Check Geographie 7 Gymnasium curriculum statements
-        run: node geographie-gymnasium-7/scripts/check-curriculum.mjs
-      - name: Move approved Geographie 7 Gymnasium histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-gymnasium-7/scripts/validate-migration.mjs
-      - name: Verify approved geographie-gymnasium-10 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-gymnasium-10/scripts/validate-migration.mjs
-      - name: Move the approved Geographie 5 Gymnasium histories and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geographie-gymnasium-5/scripts/validate-migration.mjs
-      - name: Install and enrol Geschichte/Politik/Geographie 5 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node gpg-mittelschule-5/scripts/validate-cell.mjs
-      - name: Install and enrol Geschichte/Politik/Geographie 8 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node gpg-mittelschule-8/scripts/validate-cell.mjs
-      - name: Install and enrol Politik und Gesellschaft 6 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node politik-mittelschule-6/scripts/validate-cell.mjs
-      - name: Install and enrol Politik und Gesellschaft 7 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node politik-mittelschule-7/scripts/validate-cell.mjs
-      - name: Install and enrol Natur und Technik 5 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node nt-mittelschule-5/scripts/validate-cell.mjs
-      - name: Move the approved Biologie 5 Gymnasium histories, retire one composite, keep the other C cards active and refuse automatic merges
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-5/scripts/validate-migration.mjs
-      - name: Install and enrol the local Natur und Technik 6 Mittelschule draft idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node nt-mittelschule-6/scripts/validate-cell.mjs
-      - name: Check the approved Informatik 6 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-gymnasium-6/scripts/validate-migration.mjs
-      - name: Check the approved Informatik 9 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-gymnasium-9/scripts/validate-migration.mjs
-      - name: Check the approved Geschichte 6 Gymnasium history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-gymnasium-6/scripts/validate-migration.mjs
-      - name: Verify approved geschichte-gymnasium-7 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node geschichte-gymnasium-7/scripts/validate-migration.mjs
-      - name: Install and enrol Informatik 6 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-mittelschule-6/scripts/validate-cell.mjs
-      - name: Install and enrol Informatik 7 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node informatik-mittelschule-7/scripts/validate-cell.mjs
-      - name: Verify BwR 7 Realschule enrolment and preserve legacy histories
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node bwr-realschule-7/scripts/validate-cell.mjs
-      - name: Install and enrol Wirtschaft und Beruf 7 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-mittelschule-7/scripts/validate-cell.mjs
-      - name: Install and enrol Wirtschaft und Beruf 8 Mittelschule idempotently
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node wirtschaft-mittelschule-8/scripts/validate-cell.mjs
-      - name: Verify Grade 5 Gymnasium Latin enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-5/scripts/validate-cell.mjs
-      - name: Verify Grade 6 Gymnasium Latin enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-6/scripts/validate-cell.mjs
-      - name: Verify Grade 6 Gymnasium Latin (2. Fremdsprache) enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-6-l2/scripts/validate-cell.mjs
-      - name: Verify Grade 7 Gymnasium Latin (1. Fremdsprache) fresh enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-7-l1/scripts/validate-cell.mjs
-      - name: Verify the approved Grade 7 Gymnasium Latin history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-7-l1/scripts/validate-migration.mjs
-      - name: Verify Grade 7 Gymnasium Latin (2. Fremdsprache) enrolment and history transfer
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-7-l2/scripts/validate-cell.mjs
-      - name: Verify approved latein-gymnasium-7-l2 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-7-l2/scripts/validate-migration.mjs
-      - name: Verify Politik und Gesellschaft 8 Gymnasium enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node politik-gymnasium-8/scripts/validate-cell.mjs
-      - name: Verify Politik und Gesellschaft 9 Gymnasium enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node politik-gymnasium-9/scripts/validate-cell.mjs
-      - name: Verify Grade 8 Gymnasium Latin (1. Fremdsprache) fresh enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l1/scripts/validate-cell.mjs
-      - name: Verify approved latein-gymnasium-8-l1 history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l1/scripts/validate-migration.mjs
-      - name: Verify Grade 8 Gymnasium Latin (2. Fremdsprache) enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-8-l2/scripts/validate-cell.mjs
-      - name: Verify Grade 9 Gymnasium Latin (1. Fremdsprache) enrolment and recall
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-9-l1/scripts/validate-cell.mjs
-      - name: Verify the approved Grade 9 Gymnasium Latin history migration
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node latein-gymnasium-9-l1/scripts/validate-migration.mjs
-      - name: Verify Englisch 8 Gymnasium (2. Fremdsprache) cell install beside the legacy Grade 8 cell
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-2fs-gymnasium-8/scripts/validate-cell.mjs
-      - name: Verify Grade 8 Gymnasium English (1. Fremdsprache) cell install and fresh enrolment
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-8/scripts/validate-cell.mjs
-      - name: Move the three approved Englisch 9 Gymnasium (1. Fremdsprache) histories and preserve both cards on conflict
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node englisch-gymnasium-9/scripts/validate-migration.mjs
-      - name: Validate approved migration for biologie-gymnasium-9
-        run: ZAM_CORE="file://$RUNNER_TEMP/zam-core/node_modules/zam-core/dist/index.js" node biologie-gymnasium-9/scripts/validate-migration.mjs
