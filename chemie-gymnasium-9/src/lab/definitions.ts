@@ -121,13 +121,13 @@ export const EXPERIMENTS: Partial<Record<LabKind, Experiment>> = {
         answer: 0,
       },
       {
-        name: "Ethansäure (konzentrierte Essigsäure) — ätzend und entzündbar (GHS05)",
+        name: "Ethansäure (Essigsäure, 50 %) — ätzend für Haut und Augen (GHS05)",
         observation:
           "GHS05 warnt vor schweren Verätzungen an Haut und Augen: Schutzbrille und Handschuhe tragen, Spritzer sofort mit viel Wasser abspülen.",
         answer: 1,
       },
       {
-        name: "2,4-Dinitrophenylhydrazin-Lösung — giftig und gesundheitsschädlich",
+        name: "2,4-Dinitrophenylhydrazin-Lösung — akut giftig / Gesundheitsgefahr (GHS06, GHS08)",
         observation:
           "Streng geregeltes Nachweisreagenz (GHS06/GHS08): nur im eingeschalteten Abzug nach Unterweisung verwenden, getrennt im Gefahrstoff-Sammelbehälter entsorgen.",
         answer: 2,
@@ -866,7 +866,7 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
     ],
     [
       goal("g-1", "Vergleiche das unedelste Metall der Reihe (Magnesium) mit Silber", (v) => (v.metalA === 0 && v.metalB === 5) || (v.metalA === 5 && v.metalB === 0)),
-      goal("g-2", "Finde für Zink (A) ein Metall B, das Zink nicht reduzieren kann (z. B. Magnesium oder Aluminium)", (v) => v.metalA === 2 && v.metalB < 2),
+      goal("g-2", "Wähle Zink (A) und einen unedleren Partner B, der Zn²⁺-Ionen reduziert (z. B. Magnesium oder Aluminium)", (v) => v.metalA === 2 && v.metalB < 2),
       goal("g-3", "Kombiniere Aluminium mit Kupfer(II)-Ionen (6 übertragene Elektronen)", (v) => (v.metalA === 1 && v.metalB === 4) || (v.metalA === 4 && v.metalB === 1)),
     ],
   ),
@@ -1367,7 +1367,7 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
       read("deltaT", "Temperaturänderung Δϑ", (v) => round(solutionDeltaT(SALT_SOLUTION_DATA[v.salt], v.mass, v.water), 1), "K", 1),
       read("balance", "Energievergleich (Gitter vs. Hydratation)", (v) => {
         const s = SALT_SOLUTION_DATA[v.salt];
-        if (!s.soluble) return `${s.formula} ist schwerlöslich – das Ionengitter bleibt fast vollständig fest.`;
+        if (!s.soluble) return `${s.formula} ist schwerlöslich (ΔE_Lösung ≈ +${fmt(s.solutionEnergyKjPerMol, 0)} kJ/mol): endotherme Bilanz und stark geordnete Hydrathüllen um die zweifach geladenen Ionen verhindern das Lösen.`;
         const diff = s.solutionEnergyKjPerMol;
         return diff < 0
           ? `Exotherm (${fmt(diff, 0)} kJ/mol): Hydratationsenergie überwiegt Gitterenergie → Erwärmung!`

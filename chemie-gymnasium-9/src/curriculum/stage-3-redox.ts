@@ -616,7 +616,7 @@ export const STAGE_REDOX: Stage = {
               "Wie unterscheidet sich die Batterie aus Mg/I₂ von der aus Zn/I₂?",
               "Magnesium ist noch unedler als Zink und liefert deshalb eine höhere Spannung.",
               ["Magnesium bildet den Pluspol statt den Minuspol.", "Bei Mg/I₂ werden keine Elektronen ausgetauscht."],
-              "Stärkerer Elektronendonator → höhere Zellspannung (ca. 1,9 V vs. 1,3 V).",
+              "Stärkerer Elektronendonator → höhere Zellspannung (ca. 2,9 V vs. 1,3 V).",
               "Steht Mg links oder rechts von Zn in der Redoxreihe?",
             ),
           ],

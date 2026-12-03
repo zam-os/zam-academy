@@ -309,6 +309,10 @@ describe("Chemie 9 domain models: scientific invariants", () => {
     expect(bal.ionCoeff).toBe(2);
     expect(bal.electronsTransferred).toBe(2);
     for (const cell of BATTERY_CELLS) expect(cell.voltageV).toBeGreaterThan(0);
+    const znI2 = must(BATTERY_CELLS.find((c) => c.id === "zn-i2"));
+    const mgI2 = must(BATTERY_CELLS.find((c) => c.id === "mg-i2"));
+    expect(mgI2.voltageV).toBeCloseTo(2.9, 1);
+    expect(mgI2.voltageV).toBeGreaterThan(znI2.voltageV);
   });
 
   it("models orbitals, MO hydrogen curve, formal charges, EPA geometry and hydrocarbon E/Z isomerism", () => {

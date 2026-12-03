@@ -455,8 +455,8 @@ export function drawStage4to5(kind: LabKind, v: LabValues, _r: ReadoutValues): s
       out += text(384, 88, `${s.formula}: Δϑ = ${fmt(dt, 1)} K`, dt > 0 ? "lab-text-bad" : dt < 0 ? "lab-text-a" : "lab-text", "middle");
       const latW = Math.min(140, (s.latticeBreakKj / 2500) * 140);
       const hydW = Math.min(140, (Math.abs(s.hydrationKj) / 2500) * 140);
-      out += text(296, 122, "Gitterenergie (+)", "lab-text-small", "start") + rect(296, 130, latW, 22, "lab-bar-b", 'rx="4"');
-      out += text(296, 178, "Hydratationsenergie (−)", "lab-text-small", "start") + rect(296, 186, hydW, 22, "lab-bar-a", 'rx="4"');
+      out += text(296, 122, `Gitter (+${s.latticeBreakKj} kJ/mol)`, "lab-text-small", "start") + rect(296, 130, latW, 22, "lab-bar-b", 'rx="4"');
+      out += text(296, 178, `Hydratation (−${Math.abs(s.hydrationKj)} kJ/mol)`, "lab-text-small", "start") + rect(296, 186, hydW, 22, "lab-bar-a", 'rx="4"');
       out += handle("mass", 296 + ((v.mass - 2) / 18) * 160, 246, "Salzmasse m ziehen");
       out += text(384, 266, `m(Salz) = ${v.mass} g in ${v.water} g Wasser`, "lab-text-tick", "middle");
       return out + caption("Hydratation vs. Gitterenergie bestimmt Erwärmung oder Abkühlung.");

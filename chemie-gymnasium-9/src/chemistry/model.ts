@@ -444,7 +444,7 @@ export const BATTERY_CELLS: BatteryCell[] = [
     anodeReaction: "Mg → Mg²⁺ + 2 e⁻",
     cathodeReaction: "I₂ + 2 e⁻ → 2 I⁻",
     overall: "Mg + I₂ → Mg²⁺ + 2 I⁻",
-    voltageV: 1.9,
+    voltageV: 2.9,
     rechargeable: false,
   },
   {

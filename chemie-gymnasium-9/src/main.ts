@@ -298,7 +298,7 @@ class ChemieApp {
                 <select id="track-filter">
                   <option value="NTG" ${filter === "NTG" ? "selected" : ""}>${esc(TRACK_LONG_LABELS.NTG)}</option>
                   <option value="CH" ${filter === "CH" ? "selected" : ""}>${esc(TRACK_LONG_LABELS.CH)}</option>
-                  <option value="alle" ${filter === "alle" ? "selected" : ""}>Alle 35 Lektionen (vollständige Übersicht)</option>
+                  <option value="alle" ${filter === "alle" ? "selected" : ""}>Alle ${ALL_LESSONS.length} Lektionen (vollständige Übersicht)</option>
                 </select>
               </label>
               <button type="button" class="btn btn-primary" id="continue-btn">Weiter mit ${esc(active.lesson.title)}</button>
