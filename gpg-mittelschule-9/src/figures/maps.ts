@@ -109,14 +109,14 @@ export function euEntwicklungKarte(): string {
     ${part(
       "eu-west",
       "Erweiterungen 1973–1995 (West, Süd, Nord)",
-      "Irland und Dänemark (1973), Griechenland (1981), Spanien und Portugal (1986) sowie Österreich, Schweden und Finnland (1995) traten der Gemeinschaft bei.",
+      "1973 traten Irland, Dänemark und das Vereinigte Königreich bei. Es folgten Griechenland (1981), Spanien und Portugal (1986) sowie Österreich, Schweden und Finnland (1995). Bernstein markiert das Vereinigte Königreich wegen seines späteren Austritts.",
       `<rect class="box-blue" x="190" y="${ly}" width="168" height="52" rx="8"/><rect class="eu-west" x="200" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(222, ly + 22, "West / Süd / Nord\n1973–1995", "lbl tiny", "start", 14)}`,
     )}
     ${part(
       "eu-east",
-      "Osterweiterung 2004–2013 (heute 27 Staaten)",
-      "2004 (10 Staaten), 2007 (Rumänien, Bulgarien) und 2013 (Kroatien) überwanden die frühere Spaltung Europas – heute zählen 27 Staaten zur EU.",
-      `<rect class="box-green" x="370" y="${ly}" width="166" height="52" rx="8"/><rect class="eu-east" x="380" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(402, ly + 22, "Osterweiterung\n2004 / 2007 / 2013", "lbl tiny", "start", 14)}`,
+      "Beitritte von 2004 bis 2013",
+      "Grün markiert die Beitritte dieser Jahre. 2004 kamen zehn Länder hinzu, darunter Polen, Malta und Zypern. Rumänien und Bulgarien folgten 2007, Kroatien 2013.",
+      `<rect class="box-green" x="370" y="${ly}" width="166" height="52" rx="8"/><rect class="eu-east" x="380" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(402, ly + 22, "Beitritte\n2004 / 2007 / 2013", "lbl tiny", "start", 14)}`,
     )}
     ${part(
       "eu-brexit",
@@ -129,7 +129,7 @@ export function euEntwicklungKarte(): string {
   return svg(
     m.proj.width,
     h,
-    "Europakarte zur Entwicklung der Europäischen Union mit den sechs Gründerstaaten 1951/1957, den Erweiterungen bis 1995, den Osterweiterungen 2004–2013 und dem Vereinigten Königreich nach dem Brexit 2020",
+    "Europakarte zur Entwicklung der Europäischen Union mit den sechs Gründerstaaten 1951/1957, den Erweiterungen bis 1995, den Beitritten 2004–2013 und dem Vereinigten Königreich nach dem Brexit 2020",
     body,
   );
 }
