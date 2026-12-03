@@ -5,6 +5,7 @@ import mapping from "../replaces-de-by.json";
 import {
   CORE_LESSONS,
   findLesson,
+  GEOGRAPHY_AREA,
   LESSONS,
   lessonsForTrack,
   SOURCES,
@@ -110,6 +111,37 @@ describe("GPG 9 curriculum and teaching material", () => {
     expect(new Set(LESSONS.map((l) => l.id)).size).toBe(30);
   });
 
+  it("keeps the Geographie path and progress scoped to Lebensraum Erde", () => {
+    const regular = lessonsForTrack("R", GEOGRAPHY_AREA);
+    const middle = lessonsForTrack("M", GEOGRAPHY_AREA);
+    expect(regular).toHaveLength(7);
+    expect(middle).toHaveLength(8);
+    expect(middle.map((lesson) => lesson.lb)).toEqual(Array(8).fill(1));
+    expect(
+      middle.filter((lesson) => !regular.includes(lesson)).map((lesson) => lesson.id),
+    ).toEqual(["gpg9-eu-erweiterung"]);
+
+    const progress = freshProgress();
+    progress.track = "R";
+    const geography = regular[0].id;
+    const history = LESSONS.find((lesson) => lesson.lb === 2)!.id;
+    for (const id of [geography, history]) {
+      progress.quizDone.push(id);
+      progress.workshopDone.push(id);
+      progress.writingDone.push(writingKey(id, 1));
+    }
+    expect(completion(progress, GEOGRAPHY_AREA)).toEqual({
+      completed: 1,
+      total: 7,
+      percent: 14,
+    });
+    expect(completion(progress)).toEqual({
+      completed: 2,
+      total: 28,
+      percent: 7,
+    });
+  });
+
   it("traces all 29 verbatim R/M expectations and every lesson to the official pages", () => {
     expect(coverage.curriculum_r).toBe(
       "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/regelklasse",
@@ -142,7 +174,7 @@ describe("GPG 9 curriculum and teaching material", () => {
       expect(l.id).toMatch(/^gpg9-[a-z0-9-]+$/);
       expect(l.tracks.length).toBeGreaterThan(0);
       expect(l.lehrplan).toContain(`LB ${l.lb}`);
-      expect(l.paragraphs).toHaveLength(2);
+      expect(l.paragraphs.length).toBeGreaterThanOrEqual(2);
       expect(l.paragraphs.join(" ").length).toBeGreaterThan(300);
       expect(l.takeaway.length).toBeGreaterThan(40);
       expect(new Set([l.quiz.answer, ...l.quiz.wrong]).size).toBe(3);

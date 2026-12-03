@@ -1,6 +1,7 @@
 import {
   CURRICULUM_URL,
   findLesson,
+  GEOGRAPHY_AREA,
   LESSONS,
   lessonsForTrack,
   SOURCES,
@@ -64,24 +65,44 @@ const lessonTrackBadge = (lesson: Lesson): string =>
 const trackSelect = (): string =>
   `<label class="level-select">Klassenzug <select id="track"><option value="all" ${progress.track === "all" ? "selected" : ""}>Alle (R &amp; M)</option><option value="R" ${progress.track === "R" ? "selected" : ""}>Regelklasse (R)</option><option value="M" ${progress.track === "M" ? "selected" : ""}>M-Zug (M)</option></select></label>`;
 
+const geographyHash = "#fach=geographie";
+
+function activeArea(): number | undefined {
+  return new URLSearchParams(location.hash.slice(1)).get("fach") === "geographie"
+    ? GEOGRAPHY_AREA
+    : undefined;
+}
+
 function pageUrl(fragment = ""): string {
   const params = new URLSearchParams(location.search);
   params.delete("lesson");
   params.delete("level");
   const search = params.toString();
-  return `${location.pathname}${search ? `?${search}` : ""}${fragment}`;
+  const hash =
+    activeArea() === GEOGRAPHY_AREA
+      ? `${geographyHash}${fragment ? `&${fragment.slice(1)}` : ""}`
+      : fragment;
+  return `${location.pathname}${search ? `?${search}` : ""}${hash}`;
 }
 
 function updateProgressStrip(): void {
-  const stats = completion(progress);
+  const area = activeArea();
+  const stats = completion(progress, area);
   document.getElementById("progress-label")!.textContent =
-    `${trackLabel(progress.track)} · ${stats.completed} / ${stats.total} Lektionen`;
+    `${area === GEOGRAPHY_AREA ? "Geographie · " : ""}${trackLabel(progress.track)} · ${stats.completed} / ${stats.total} Lektionen`;
   (document.getElementById("progress") as HTMLProgressElement).value =
     stats.percent;
 }
 
 function switchView(next: typeof view): void {
   view = next;
+  if (next === "lesson" && activeArea() === GEOGRAPHY_AREA) {
+    const lessons = lessonsForTrack(progress.track, GEOGRAPHY_AREA);
+    if (!lessons.some((lesson) => lesson.id === progress.activeLessonId)) {
+      const nextLesson = lessons.find((lesson) => !isComplete(progress, lesson.id)) ?? lessons[0];
+      progress.activeLessonId = nextLesson.id;
+    }
+  }
   const fragment =
     next === "lesson"
       ? `#lesson=${progress.activeLessonId}&level=${progress.level}`
@@ -138,7 +159,7 @@ function openLesson(id: string): void {
   if (!lesson) return;
   progress.activeLessonId = id;
   view = "lesson";
-  history.pushState(null, "", `#lesson=${encodeURIComponent(id)}`);
+  history.pushState(null, "", pageUrl(`#lesson=${encodeURIComponent(id)}&level=${progress.level}`));
   void persist();
   render();
   window.scrollTo({ top: 0, behavior: "instant" });
@@ -157,20 +178,43 @@ function status(lesson: Lesson): string {
 }
 
 function renderPath(): string {
-  const stats = completion(progress);
-  const visible = lessonsForTrack(progress.track);
-  const rCount = lessonsForTrack("R").length;
-  const mCount = lessonsForTrack("M").length;
+  const area = activeArea();
+  const geography = area === GEOGRAPHY_AREA;
+  const stats = completion(progress, area);
+  const visible = lessonsForTrack(progress.track, area);
+  const rCount = lessonsForTrack("R", area).length;
+  const mCount = lessonsForTrack("M", area).length;
+  const topicGroups = geography
+    ? [
+        { title: "Europäische Union", ids: ["gpg9-eu-gruendung", "gpg9-eu-zusammenarbeit", "gpg9-eu-erweiterung"] },
+        { title: "Globalisierung", ids: ["gpg9-globalisierung-formen", "gpg9-bayern-vernetzt"] },
+        { title: "Klimawandel und Klimaschutz", ids: ["gpg9-klimawandel-ursachen", "gpg9-klimawandel-folgen", "gpg9-klimaschutz-massnahmen"] },
+      ].map(({ title, ids }) =>
+        renderTopic(title, GEOGRAPHY_AREA, visible.filter((lesson) => ids.includes(lesson.id))),
+      )
+    : STAGES.map((stage) =>
+        renderTopic(stage.shortTitle, stage.lb, visible.filter((lesson) => lesson.lb === stage.lb), true),
+      );
   const next = visible.find((l) => !isComplete(progress, l.id)) ?? visible[0];
-  return `<section class="hero"><div><span class="eyebrow">MITTELSCHULE · JAHRGANGSSTUFE 9</span><h1>Global denken.<br>Geschichte erinnern.<br>Frieden sichern.</h1><p>Von der Europäischen Union, Globalisierung und Klimaschutz über NS-Gedenkstätten, DDR, Deutsche Einheit und demographischen Wandel bis zu Terrorismusbekämpfung, UNO, Konfliktanalyse sowie Migration und Integration: Regelklasse und M-Zug gemeinsam.</p><button type="button" class="button accent" data-open="${esc(next.id)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><div class="hero-strip" aria-hidden="true">${STAGES.map((stage) => `<span data-lb="${stage.lb}">${stageIcon(stage.lb)} ${esc(stage.shortTitle)}</span>`).join("")}</div></div><aside class="hero-note"><span class="eyebrow">SO LERNST DU HIER</span><strong>Verstehen → Prüfen → Begründen</strong><p>${LESSONS.length} Lektionen (${rCount} Regelklasse · ${mCount} M-Zug)<br>Interaktive Schaubilder, Karten und sieben Live-Labore</p><p class="small">Eine Lektion ist geschafft, wenn du den Schnellcheck richtig hast, die Werkstatt löst und deine eigene Antwort auf Level 1 mit der Musterantwort vergleichst. Level 2 ist die Transfer-Vertiefung.</p></aside></section>
-  <div class="path-heading"><div><h2>Dein Lernpfad</h2><p>Jede Lektion ist frei zugänglich. Du kannst nach Regelklasse oder M-Zug filtern.</p></div><div class="path-filters">${trackSelect()}</div></div>
-  <div class="stages">${STAGES.map((stage) => {
-    const lessons = visible.filter((lesson) => lesson.lb === stage.lb);
-    const complete = lessons.filter((lesson) =>
-      isComplete(progress, lesson.id),
-    ).length;
-    return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stageIcon(stage.lb)}</span><div><span class="eyebrow">LERNBEREICH ${stage.lb}</span><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lessonTrackBadge(lesson))}${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
-  }).join("")}</div><aside class="notice"><strong>Manches geht nur draußen, im Gespräch und vor Ort</strong><p>Die App bereitet Zusammenhänge und begründete Urteile vor. Eine Exkursion zu KZ-Gedenkstätten wie Dachau oder Flossenbürg, eigene Recherchen zu aktuellen Konflikten, politischen Ereignissen oder den Ereignissen rund um den 11. September 2001 sowie das Erkunden konkreter Integrationsangebote in deiner Gemeinde gehören in den Unterricht. Die Lektionen weisen dich jeweils darauf hin.</p><a href="${CURRICULUM_URL}" target="_blank" rel="noopener">Zum offiziellen Lehrplan</a></aside><button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
+  const heading = geography
+    ? "Geographie für die 9. Klasse"
+    : "Geschichte, Politik und Geographie für die 9. Klasse";
+  const introduction = geography
+    ? "Erkunde, wie die EU gewachsen ist, wie ein Betrieb in Bayern mit der Welt verbunden ist und wie sich der Klimawandel bei uns und anderswo auswirkt."
+    : "Erkunde die Europäische Union und den Klimawandel, die deutsche Nachkriegsgeschichte, internationale Friedenssicherung und das Zusammenleben in einer vielfältigen Gesellschaft.";
+  const subjectSwitch = geography
+    ? `<a class="button secondary" href="#">Alle GPG-Themen</a>`
+    : `<a class="button secondary" href="${geographyHash}">Zum Geographie-Lernpfad</a>`;
+  return `<section class="hero"><div><span class="eyebrow">${geography ? "MITTELSCHULE · LEBENSRAUM ERDE" : "MITTELSCHULE BAYERN"}</span><h1>${heading}</h1><p>${introduction}</p><div class="self-actions"><button type="button" class="button accent" data-open="${esc(next.id)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button>${subjectSwitch}</div></div><aside class="hero-note"><strong>${geography ? "Karten lesen und Zusammenhänge erklären" : "Verstehen und begründen"}</strong><p>${rCount} Lektionen für die Regelklasse · ${mCount} für den M-Zug</p><p class="small">Eine Lektion ist geschafft, wenn du den Schnellcheck richtig hast, die Werkstatt löst und deine eigene Antwort auf Level 1 vergleichst. Auf Level 2 wendest du dein Wissen auf einen neuen Fall an.</p></aside></section>
+  <div class="path-heading"><h2>${geography ? "Geographie-Lernpfad" : "Dein Lernpfad"}</h2><div class="path-filters">${trackSelect()}</div></div>
+  <div class="stages${geography ? " geography-topics" : ""}">${topicGroups.join("")}</div>
+  ${geography ? "" : `<aside class="notice"><strong>Unterricht vor Ort</strong><p>Ergänze die Übungen durch eine Exkursion zu einer KZ-Gedenkstätte wie Dachau oder Flossenbürg. Im Unterricht kannst du auch zu aktuellen Konflikten, politischen Ereignissen und dem 11. September 2001 recherchieren sowie Integrationsangebote in deiner Gemeinde erkunden.</p><a href="${CURRICULUM_URL}" target="_blank" rel="noopener">Zum offiziellen Lehrplan</a></aside>`}
+  <button type="button" id="reset" class="text-button">Lokalen Fortschritt zurücksetzen</button>`;
+}
+
+function renderTopic(title: string, area: number, lessons: Lesson[], showArea = false): string {
+  const complete = lessons.filter((lesson) => isComplete(progress, lesson.id)).length;
+  return `<section class="stage" data-lb="${area}"><div class="stage-header">${showArea ? `<span class="stage-icon" aria-hidden="true">${stageIcon(area)}</span>` : ""}<div>${showArea ? `<span class="eyebrow">LERNBEREICH ${area}</span>` : ""}<h3>${esc(title)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lessonTrackBadge(lesson))}${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
 }
 
 function renderWorkshop(lesson: Lesson): string {
@@ -210,9 +254,10 @@ function renderLesson(): string {
   const options = shuffle([0, 1, 2], `${lesson.id}:quiz`);
   const labels = [lesson.quiz.answer, ...lesson.quiz.wrong];
   const selected = quizSelections.get(lesson.id);
-  const filtered = lessonsForTrack(progress.track);
+  const area = activeArea();
+  const filtered = lessonsForTrack(progress.track, area);
   const inFilter = filtered.some((entry) => entry.id === lesson.id);
-  const visible = inFilter ? filtered : LESSONS;
+  const visible = inFilter ? filtered : lessonsForTrack("all", area);
   const index = visible.indexOf(lesson);
   const trackNotice =
     !inFilter && progress.track !== "all"
@@ -237,9 +282,14 @@ function renderLesson(): string {
 }
 
 function renderReference(): string {
-  return `<section class="reference"><span class="eyebrow">NACHSCHLAGEN</span><h1>Orientierung behalten</h1><p>Die Merksätze helfen beim Wiederholen. Für Zusammenhänge, interaktive Schaubilder, Modelle und Urteile öffnest du die jeweilige Lektion.</p>${STAGES.map(
+  const area = activeArea();
+  const lessons = area === GEOGRAPHY_AREA ? lessonsForTrack(progress.track, area) : LESSONS;
+  const stages = STAGES.filter((stage) => lessons.some((lesson) => lesson.lb === stage.lb));
+  const sourceIds = new Set(["lehrplan-r", "lehrplan-m", ...lessons.flatMap((lesson) => lesson.sourceIds)]);
+  const sources = area === GEOGRAPHY_AREA ? SOURCES.filter((source) => sourceIds.has(source.id)) : SOURCES;
+  return `<section class="reference"><span class="eyebrow">NACHSCHLAGEN</span><h1>Orientierung behalten</h1><p>Die Merksätze helfen beim Wiederholen. Für Zusammenhänge, interaktive Schaubilder, Modelle und Urteile öffnest du die jeweilige Lektion.</p>${stages.map(
     (stage) =>
-      `<section class="panel" data-lb="${stage.lb}"><h2>${stageIcon(stage.lb)} ${esc(stage.shortTitle)}</h2><dl>${LESSONS.filter(
+      `<section class="panel" data-lb="${stage.lb}"><h2>${stageIcon(stage.lb)} ${esc(stage.shortTitle)}</h2><dl>${lessons.filter(
         (lesson) => lesson.lb === stage.lb,
       )
         .map(
@@ -247,7 +297,7 @@ function renderReference(): string {
             `<dt><button type="button" data-open="${lesson.id}" class="text-button">${esc(lesson.title)}</button></dt><dd>${esc(lesson.takeaway)}</dd>`,
         )
         .join("")}</dl></section>`,
-  ).join("")}<section class="panel"><h2>Quellenbasis</h2><p>Lehrplanabgleich und Quellenprüfung: 2. Dezember 2026. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung; alle Karten sind in der App gespeichert (Kartengrundlage: Natural Earth, gemeinfrei).</p><ul class="source-list">${SOURCES.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
+  ).join("")}<section class="panel"><h2>Quellenbasis</h2><p>Der Lehrplan wurde am 2. Dezember 2026 abgeglichen. Verlinkte Angebote öffnen erst, wenn du darauf klickst. Die App selbst benötigt keine externe Verbindung; alle Karten sind in der App gespeichert (Kartengrundlage: Natural Earth, gemeinfrei).</p><ul class="source-list">${sources.map((source) => `<li><a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.label)}</a></li>`).join("")}</ul></section></section>`;
 }
 
 function bindFigures(): void {
@@ -511,7 +561,7 @@ function showZam(): void {
 function showReset(): void {
   const element = dialog(
     "Fortschritt zurücksetzen?",
-    `<p>Die Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte dieser App werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="self-actions"><button type="button" class="button secondary" data-close>Abbrechen</button><button type="button" class="button danger" id="confirm-reset">Zurücksetzen</button></div>`,
+    `<p>Die Schnellchecks, Werkstattabschlüsse, Selbsteinschätzungen und eigenen Texte aus allen GPG-Lernbereichen werden gelöscht. Das lässt sich nicht rückgängig machen.</p><div class="self-actions"><button type="button" class="button secondary" data-close>Abbrechen</button><button type="button" class="button danger" id="confirm-reset">Zurücksetzen</button></div>`,
   );
   element.querySelector("#confirm-reset")!.addEventListener("click", () => {
     progress = freshProgress();
@@ -534,6 +584,9 @@ function applyDeepLink(): void {
   if (link.lessonId) {
     const lesson = findLesson(link.lessonId);
     if (lesson) {
+      if (activeArea() === GEOGRAPHY_AREA && lesson.lb !== GEOGRAPHY_AREA) {
+        history.replaceState(null, "", `#lesson=${lesson.id}&level=${progress.level}`);
+      }
       progress.activeLessonId = lesson.id;
       view = "lesson";
     } else {

@@ -55,7 +55,7 @@ export const FIGURES: Record<string, FigureDef> = {
   "eu-entwicklung-karte": {
     title: "Entwicklung der Europäischen Union",
     caption:
-      "Kartengrundlage: Natural Earth (gemeinfrei). Klicke die vier Phasen unten an, um Details zu den Erweiterungswellen von 1951 bis heute (27 Mitgliedstaaten nach dem Brexit 2020) zu sehen.",
+      "Wähle unten eine Etappe, um die zugehörigen Länder hervorzuheben. Die Karte zeigt heutige Grenzen. Kartengrundlage: Natural Earth (gemeinfrei).",
     draw: euEntwicklungKarte,
   },
   "eu-organe-binnenmarkt": {

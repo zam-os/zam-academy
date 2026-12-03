@@ -81,6 +81,7 @@ und werden nur für das aktuell verwendete Benutzerkonto gespeichert.
 Auf geteilten Schul- oder Familiengeräten solltest du am Ende über
 „Lokalen Fortschritt zurücksetzen“ den Lernstand und deine Texte löschen.
 
+Öffne „Zum Geographie-Lernpfad“ für den Lernbereich „Lebensraum Erde“.
 Im Lernpfad kannst du nach „Alle (R & M)“, „Regelklasse (R)“ oder „M-Zug (M)“ filtern.
 In einer Lektion wählst du unter „Arbeitsweise“ zwischen
 - „Level 1 · mit Leitfragen“ und
