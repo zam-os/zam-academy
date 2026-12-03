@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:gpg-mittelschule-9",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "title": "Geschichte/Politik/Geographie 9 Mittelschule (ZAM Academy)",
   "description": "30 Lektionen zu GPG 9 Mittelschule Bayern (Regelklasse und M-Zug): Europäische Union, Globalisierung, Klimawandel, NS-Gedenkstätten, DDR und Deutsche Einheit, Demographie, Terrorismus, UNO/NATO/OSZE, Konfliktanalyse sowie Migration und Integration. 60 Wiederholungsfragen; Exkursionen und aktuelle Recherchen ergänzen die App. Keine Lernstandsübertragung; Veröffentlichung über die ZAM Academy.",
   "publisher": "ZAM Academy",
@@ -385,12 +385,12 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Was war der Hauptgedanke hinter der Gründung der Montanunion (EGKS) im Jahr 1951?",
-          "concept": "Kohle und Stahl gemeinsam zu verwalten, um neue Kriege in Europa unmöglich zu machen",
+          "concept": "Kohle und Stahl gemeinsam zu verwalten, um die Aufrüstung zu erschweren und Frieden zu sichern",
           "source_link": "https://academy.zam-os.org/gpg-mittelschule-9/#lesson=gpg9-eu-gruendung",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Kohle und Stahl gemeinsam zu verwalten, um neue Kriege in Europa unmöglich zu machen",
+              "Kohle und Stahl gemeinsam zu verwalten, um die Aufrüstung zu erschweren und Frieden zu sichern",
               "Bereits 1951 sofort eine gemeinsame europäische Währung und ein gemeinsames Heer einzuführen"
             ],
             "correct_index": 0

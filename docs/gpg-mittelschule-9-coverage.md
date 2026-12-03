@@ -22,6 +22,14 @@ Den explizit gesellschaftspolitischen Schwerpunkt bilden Lernbereich 3 (*Politik
 | 3 Politik und Gesellschaft | 3 | 4 | 7 (6 R&M, 1 M-only) | M: 3.4 (tagesaktuelle Recherche eines politischen Ereignisses) |
 | 4 Lebenswelt | 3 | 3 | 6 | R & M: 4.1 (aktuelle Recherche/Präsentation), 4.2 (eigene Erörterung lokaler Migrationspolitik), 4.3 (Erkundung örtlicher Integrationsangebote) |
 
+## Geography learning path in version 0.1
+
+The “Zum Geographie-Lernpfad” entry groups learning area 1, “Lebensraum Erde”, by topic. The regular class uses seven lessons. The M track adds the lesson on EU accession criteria and trade-offs, for eight lessons in total. The [coverage matrix](../gpg-mittelschule-9/coverage.json) links the four objectives for each track to the lessons. All eight objective entries matched the live LehrplanPLUS pages on 3 December 2026 after whitespace normalisation.
+
+The updated lessons distinguish the EU single market, the euro area and the Schengen area. They use a Bavarian exporter and an Austria–Bavaria cooperation project to illustrate economic and political links. The EU map highlights the selected accession group and uses present-day borders for orientation.
+
+The cell keeps the established lesson links and card IDs. Version `2026.12.1` clarifies the answer about the purpose of the European Coal and Steel Community. Installing the published cell and then the update in a disposable zam-core library refreshed the wording and preserved the existing learner card record.
+
 ## Nachbarjahrgänge
 
 - **GPG 8 (Regelklasse und M-Zug, [`gpg-mittelschule-8/`](../gpg-mittelschule-8/)):** Behandelt Nordamerika, Energiepolitik, Weimarer Republik, Nationalsozialismus, Zweiten Weltkrieg bis 8. Mai 1945, Besatzungszonen, Verfassungsorgane und Gesetzgebung, Wahlbeteiligung, Sozialstaat, Generationenvertrag sowie Ökolandbau. Daran knüpft GPG 9 bei NS-Gedenkstätten/8. Mai, beim Systemvergleich Demokratie vs. Diktatur und beim demographischen Wandel an.
@@ -29,7 +37,9 @@ Den explizit gesellschaftspolitischen Schwerpunkt bilden Lernbereich 3 (*Politik
 
 ## Verifizierte Quellen
 
-Alle **66 Quellen** in `gpg-mittelschule-9/src/curriculum/outline.json` wurden am 2026-12-02 einmalig abgerufen (HTTP 200) und ihre realen Seitentitel geprüft (Domains: `lehrplanplus.bayern.de`, `european-union.europa.eu`, `bpb.de`, `hanisauland.de`, `klexikon.zum.de`, `hdg.de`, `kz-gedenkstaette-dachau.de`, `gedenkstaette-flossenbuerg.de`, `bundespraesident.de`, `bundestag.de`, `gesetze-im-internet.de`, `bundeswehr.de`, `destatis.de`, `statistik.bayern.de`, `umweltbundesamt.de`, `lfu.bayern.de`, `stmwi.bayern.de`, `stmas.bayern.de`, `km.bayern.de`, `bmz.de`, `un.org`, `nato.int`, `osce.org`, `bamf.de`, `jugendmigrationsdienste.de`, `anerkennung-in-deutschland.de`). Seiten mit 404/403/429-Antworten wurden verworfen. Aktuelle Tagesstatistiken werden nicht aus dem Gedächtnis zitiert, sondern verlinkt.
+On 2 December 2026, the initial 66 URLs in `gpg-mittelschule-9/src/curriculum/outline.json` returned HTTP 200 and their page titles were checked. The domains were `lehrplanplus.bayern.de`, `european-union.europa.eu`, `bpb.de`, `hanisauland.de`, `klexikon.zum.de`, `hdg.de`, `kz-gedenkstaette-dachau.de`, `gedenkstaette-flossenbuerg.de`, `bundespraesident.de`, `bundestag.de`, `gesetze-im-internet.de`, `bundeswehr.de`, `destatis.de`, `statistik.bayern.de`, `umweltbundesamt.de`, `lfu.bayern.de`, `stmwi.bayern.de`, `stmas.bayern.de`, `km.bayern.de`, `bmz.de`, `un.org`, `nato.int`, `osce.org`, `bamf.de`, `jugendmigrationsdienste.de` and `anerkennung-in-deutschland.de`. Pages returning HTTP 403, 404 or 429 were omitted. The lessons link to the current data sources.
+
+On 3 December 2026, the three additional pages and their titles were checked with `curl`. They cover [free movement and Schengen](https://www.europarl.europa.eu/factsheets/de/sheet/147/freizugigkeit), the [Bavarian Export Award 2025](https://www.stmwi.bayern.de/presse/pressemeldungen/495-2025/), and [Interreg Austria–Bavaria projects](https://www.interreg-bayaut.net/unsere-projekte/projekte-2021-2027/).
 
 ## Karten, Entdecker-Grafiken und Labore
 

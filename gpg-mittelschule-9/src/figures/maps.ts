@@ -120,16 +120,16 @@ export function euEntwicklungKarte(): string {
     )}
     ${part(
       "eu-brexit",
-      "Großbritannien: Beitritt 1973, Brexit 2020",
+      "Vereinigtes Königreich: Beitritt 1973, Brexit 2020",
       "Das Vereinigte Königreich trat 1973 bei und verließ als bislang einziges Mitgliedsland nach einem Referendum zum Jahr 2020 die EU.",
-      `<rect class="box-amber" x="548" y="${ly}" width="158" height="52" rx="8"/><rect class="eu-brexit" x="558" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(580, ly + 22, "Großbritannien\nBrexit 2020", "lbl tiny", "start", 14)}`,
+      `<rect class="box-amber" x="548" y="${ly}" width="158" height="52" rx="8"/><rect class="eu-brexit" x="558" y="${ly + 12}" width="14" height="14" rx="3"/>${labels(580, ly + 22, "Vereinigtes Königreich\nBrexit 2020", "lbl tiny", "start", 14)}`,
     )}
   `;
-  const body = `${sea(m)}${land}${cityMarks}${legend}`;
+  const body = `${sea(m)}<g class="eu-countries">${land}</g>${cityMarks}${legend}`;
   return svg(
     m.proj.width,
     h,
-    "Europakarte zur Entwicklung der Europäischen Union mit den sechs Gründerstaaten 1951/1957, den Erweiterungen bis 1995, den Osterweiterungen 2004–2013 und Großbritannien nach dem Brexit 2020",
+    "Europakarte zur Entwicklung der Europäischen Union mit den sechs Gründerstaaten 1951/1957, den Erweiterungen bis 1995, den Osterweiterungen 2004–2013 und dem Vereinigten Königreich nach dem Brexit 2020",
     body,
   );
 }
@@ -255,10 +255,10 @@ export function klimafolgenWeltkarte(): string {
     s.id === "Europe" ? "land ct-europe" : "land",
   );
   const globalPoints: Array<[number, number, number, string, string]> = [
-    [-40, 72, 1, "Arktis & Eisschilde", "Schnellere Erwärmung lässt Meereis und Gletscher schmelzen; der Meeresspiegel steigt."],
+    [-40, 72, 1, "Arktis & Eisschilde", "Schmelzwasser vom grönländischen Eisschild gelangt ins Meer und hebt den Meeresspiegel. Schmelzendes schwimmendes Meereis trägt dazu kaum bei."],
     [172, -10, 2, "Pazifik-Inselstaaten", "Steigende Ozeane und Sturmfluten bedrohen flache Atolle und Trinkwasserbrunnen."],
     [12, 15, 3, "Sahel & Trockenräume", "Längere Dürrephasen lassen Ernten ausfallen und verschärfen Wassermangel."],
-    [90, 22, 4, "Küsten Südasiens", "Heftigere Wirbelstürme und Überschwemmungen gefährden Millionen Menschen in Flussdeltas."],
+    [90, 22, 4, "Küsten Südasiens", "Höhere Meeresspiegel und stärkere Regenfälle bei Wirbelstürmen vergrößern die Überflutungsgefahr in Flussdeltas."],
   ];
   const worldMarkers = globalPoints
     .map(([lon, lat, n, title, info]) => {

@@ -284,12 +284,12 @@ export function isComplete(progress: Progress, id: string): boolean {
   );
 }
 
-export function completion(progress: Progress): {
+export function completion(progress: Progress, area?: number): {
   completed: number;
   total: number;
   percent: number;
 } {
-  const lessons = lessonsForTrack(progress.track);
+  const lessons = lessonsForTrack(progress.track, area);
   const completed = lessons.filter((lesson) =>
     isComplete(progress, lesson.id),
   ).length;

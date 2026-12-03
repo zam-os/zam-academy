@@ -4,6 +4,12 @@ Interaktive Lern-App für das Fach **Geschichte/Politik/Geographie (GPG)** in Ja
 
 An der Mittelschule ist Politik und Gesellschaft gemeinsam mit Geschichte und Geographie im Fachverbund GPG verankert; im Atlas der ZAM Academy öffnen alle drei Pfade (`Geschichte`, `Politik und Gesellschaft`, `Geographie`) dieses Paket.
 
+## Geography learning path
+
+Choose “Zum Geographie-Lernpfad” on the start page or open the [Geography deep link](https://academy.zam-os.org/gpg-mittelschule-9/#fach=geographie). It opens the “Lebensraum Erde” learning area for the regular class (seven lessons) and the M track (eight lessons). The route groups lessons into the European Union, globalisation, and climate change. The offline app offers the same route. Both views use the same local GPG progress and lesson links.
+
+The LehrplanPLUS objectives are mapped for both tracks in [the coverage matrix](coverage.json). The regional trade and cooperation examples cite the Bavarian Ministry of Economic Affairs' 2025 export award and the Interreg Austria–Bavaria project list in the corresponding lesson.
+
 ## Inhalt
 
 - **30 Lektionen** in vier Lernbereichen (`28` für Regelklasse, `30` für M-Zug):
