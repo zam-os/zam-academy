@@ -1,0 +1,557 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/2-fremdsprache",
+	"checked": "2026-12-03",
+	"curriculum_sha256": "6dccf8a5404e15f1fddba3d75916d2ed2f598d11f1818cf1f6023eddcd97fcf2",
+	"neighbours": {
+		"grade8": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/8/englisch/2-fremdsprache",
+			"sha256": "8dd4dc1d9f0f67dc7b673fa4e000ffc620b25cec0889122e8baf4b7973666f06",
+			"note": "Builds on present perfect simple vs. progressive, past perfect, conditionals II/III, gerund/infinitive patterns, passive voice, Canada, Wales and Tudor/US history from Grade 8 as second foreign language."
+		},
+		"grade10": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+			"sha256": "b5df8660245c9a1b8dc3ea8028acbc083bc0e51dd70628aeca4ae4b619a9a3bd",
+			"note": "Grade 10 has one plan for both language sequences; it revises tenses, passive, conditionals and reported speech at a higher level. Those Grade 10 revisions are not part of this Grade 9 second-language package."
+		}
+	},
+	"scope": "Bavarian Gymnasium, grade 9, English as second foreign language (fourth year, after Grundschule English and Grades 6-8 as second foreign language), one common curriculum.",
+	"hours": null,
+	"hours_note": "The official page specifies no hours per learning area.",
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "E9S-01",
+			"lb": "1.1",
+			"competence": "verstehen längere, auch anspruchsvollere Sprachäußerungen und Gespräche sowie zunehmend auch authentische Hör- und Hörsehtexte (z. B. Interviews, Ausschnitte aus Radio- und Fernsehsendungen sowie kurze Dokumentationen, einfache Diskussionsrunden, Werbespots, Podcasts, commercials, tutorials) in Varietäten der Standardsprache (auch AUS/NZ) zu unterrichtsnahen Themen, die themenverwandtes, weitgehend bekanntes bzw. erschließbares Sprachmaterial beinhalten, auch wenn diese unter realistischen Bedingungen geäußert werden.",
+			"lessons": [
+				"e9s-podcast-aus",
+				"e9s-commercials-analyse",
+				"e9s-film-sequences"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-02",
+			"lb": "1.1",
+			"competence": "erfassen den Inhalt von Texten, entnehmen ihnen Global- und umfassendere Detailinformationen, ggf. auch anhand visueller Elemente des Quellenmaterials, und erkennen ggf. die Absichten und Gefühlslagen der Sprecherinnen und Sprecher.",
+			"lessons": [
+				"e9s-podcast-aus",
+				"e9s-commercials-analyse",
+				"e9s-discussion-skills",
+				"e9s-film-sequences"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-03",
+			"lb": "1.1",
+			"competence": "verstehen anspruchsvollere und differenziertere, vermehrt auch authentische Sachtexte (z. B. Reiseberichte, Interviews aus Magazinen, Artikel aus Jugendzeitschriften, Blogbeiträge) zu einem breiteren Spektrum allgemeiner Themen und kürzere literarische Texte.",
+			"lessons": [
+				"e9s-australia-map",
+				"e9s-london-diverse-city",
+				"e9s-short-story-craft",
+				"e9s-news-comment-letter"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-04",
+			"lb": "1.1",
+			"competence": "erschließen geeignete längere Texte weitgehend selbständig, auch mithilfe des zweisprachigen Wörterbuchs, und wenden dabei Verfahren des extensiven Lesens an (z. B. Nutzen von Vorwissen über Thema und Situation, Erkennen wesentlicher Informationen); ggf. werten sie diese als Quelle für eigene Texte und Präsentationen aus.",
+			"lessons": [
+				"e9s-short-story-craft",
+				"e9s-learning-autonomy"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-05",
+			"lb": "1.1",
+			"competence": "stellen Sachverhalte aus einem breiteren Themenspektrum klar und zusammenhängend dar; sie berichten detaillierter über Interessen, Erfahrungen und Ereignisse (auch im Hinblick auf Schule, Konsum- und Medienverhalten Jugendlicher sowie in Videobewerbungen) und bringen eigene Meinungen, Gefühle und Reaktionen zunehmend differenziert zum Ausdruck.",
+			"lessons": [
+				"e9s-short-talk-apply",
+				"e9s-consumption-media-sustainability",
+				"e9s-discussion-skills",
+				"e9s-schools-systems"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-06",
+			"lb": "1.1",
+			"competence": "gestalten Gespräche (auch in ersten, ggf. virtuellen, Bewerbungssituationen) selbständig mit und wenden auch anspruchsvollere Gesprächsstrategien an (z. B. höfliches Unterbrechen, Themenwechsel und ‑wiederaufnahme, backchannel signals); sie vertreten in Diskussionen den eigenen oder zugewiesenen Standpunkt und äußern eigene Gedanken strukturiert.",
+			"lessons": [
+				"e9s-discussion-skills",
+				"e9s-job-interview-roleplay"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-07",
+			"lb": "1.1",
+			"competence": "präsentieren Arbeitsergebnisse und halten ggf. ein kurzes Referat aus einem erweiterten Themenspektrum weitgehend frei (z. B. Informationen über Praktikum, Schulart, ethnische Gruppen, Umfrageergebnisse zur Mediennutzung), wobei sie adressatengerecht und strukturiert vortragen und dabei zunehmend geeignete mediale Darstellungsformen einsetzen.",
+			"lessons": [
+				"e9s-short-talk-apply",
+				"e9s-schools-systems"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-08",
+			"lb": "1.1",
+			"competence": "verfassen längere, zunehmend anspruchsvolle Texte (z. B. Leserbrief zu einem aktuellen Problem aus dem Bereich Bildung, Bewerbungsschreiben für ein Praktikum) zu einem breiteren Spektrum allgemeiner Themen.",
+			"lessons": [
+				"e9s-cv-letter-application",
+				"e9s-news-comment-letter"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-09",
+			"lb": "1.1",
+			"competence": "drücken Meinungen, Gedanken und Gefühle klar strukturiert aus und achten dabei auf sprachliche Korrektheit, überzeugende Argumentation (v. a. logischer Aufbau, anschauliche Beispiele) sowie angemessene sprachliche Gestaltung (v. a. Sprachebene, Verknüpfungen) und berücksichtigen dabei Mitteilungsabsicht und Adressatenbezug und gestalten ihre Texte ggf. kreativ.",
+			"lessons": [
+				"e9s-cv-letter-application",
+				"e9s-linking-commenting",
+				"e9s-creative-continuations"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-10",
+			"lb": "1.1",
+			"competence": "übertragen mündlich in einer Vielzahl von Alltagssituationen Informationen überwiegend spontan meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche) bzw. geben den Inhalt auch längerer Gespräche sinngemäß wieder, z. B. Stadtführung bei Austausch, kurzes Interview oder Videoclip zum Konsum- und Medienverhalten Jugendlicher, einfache Diskussion zu Schulsystemen.",
+			"lessons": [
+				"e9s-mediation-everyday",
+				"e9s-schools-systems"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-11",
+			"lb": "1.1",
+			"competence": "übertragen in schriftlicher und mündlicher Form auch komplexere situativ eingebettete Texte zu einem breiteren Spektrum allgemeiner Themen (z. B. Reiseblog zu Australien, einfacher Artikel zu Folgen der Kolonialisierung, digitales Schaubild zum bayerischen Bildungssystem) sinngemäß meist vom Deutschen ins Englische (und gelegentlich auch vom Englischen ins Deutsche), wobei sie unter Berücksichtigung von Adressaten- und Situationsbezug auf die Auswahl von Informationen achten und Strategien zur Umschreibung und Umformulierung zunehmend flexibel einsetzen.",
+			"lessons": [
+				"e9s-mediation-complex",
+				"e9s-australia-history-commonwealth"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-12",
+			"lb": "1.2",
+			"competence": "beherrschen einen angemessen differenzierten Grundwortschatz (darunter die meisten unregelmäßigen Verben) und idiomatische Wendungen zu ersten berufsbezogenen sowie zu einem breiteren Spektrum persönlicher Situationen und den unter 9.5 aufgeführten Themengebieten (wichtige Begriffe aus den Bereichen Geschichte, Geographie, Kultur, Konsum- und Medienverhalten, Nachhaltigkeit sowie zur Beschreibung von Bildungssystemen, Berufswelt und zur Erstellung von Bewerbungen).",
+			"lessons": [
+				"e9s-australia-map",
+				"e9s-london-diverse-city",
+				"e9s-schools-systems",
+				"e9s-internship-holiday-job",
+				"e9s-consumption-media-sustainability"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-13",
+			"lb": "1.2",
+			"competence": "verfügen in größerem Umfang über einen an ihren individuellen Interessen orientierten ergänzenden Wortschatz.",
+			"lessons": [
+				"e9s-learning-autonomy",
+				"e9s-aus-nz-varieties"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-14",
+			"lb": "1.2",
+			"competence": "strukturieren ihre Gedanken und Äußerungen und stellen sie durch entsprechenden, auch kommentierenden Verknüpfungswortschatz (v. a. moreover, on the one hand ... on the other hand; frankly, fortunately, of course) differenzierter dar.",
+			"lessons": [
+				"e9s-linking-commenting",
+				"e9s-discussion-skills"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-15",
+			"lb": "1.2",
+			"competence": "beherrschen conversational phrases (z. B. Kurzantworten wie So do I. / Me neither.) und setzen Strategien zur Umschreibung und Umformulierung flexibel ein.",
+			"lessons": [
+				"e9s-linking-commenting",
+				"e9s-mediation-everyday",
+				"e9s-discussion-skills"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-16",
+			"lb": "1.2",
+			"competence": "verfügen über den erforderlichen Wortschatz zu zunehmend differenzierter persönlicher Meinungsäußerung, zur Realisierung von Schreibabsichten in argumentativen Texten und zur Schaffung von Textkohärenz.",
+			"lessons": [
+				"e9s-consumption-media-sustainability",
+				"e9s-news-comment-letter",
+				"e9s-linking-commenting"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-17",
+			"lb": "1.2",
+			"competence": "verwenden differenzierteren Wortschatz zur Versprachlichung bildlicher und grafischer Darstellungen sowie grundlegende, für die Texterschließung und ‑interpretation notwendige Fachbegriffe.",
+			"lessons": [
+				"e9s-australia-map",
+				"e9s-london-diverse-city",
+				"e9s-film-sequences"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-18",
+			"lb": "1.2",
+			"competence": "kennen typische Wortschatzelemente einer weiteren englischen Sprachvarietät (AUS/NZ).",
+			"lessons": [
+				"e9s-aus-nz-varieties",
+				"e9s-podcast-aus"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-19",
+			"lb": "1.2",
+			"competence": "äußern sich sprachlich und stilistisch angemessen und drücken sich zunehmend differenziert aus: Nomen: weitere wichtige Aspekte des Artikelgebrauchs; substantivierte Adjektive; Kongruenz Relativsätze: non-defining; satzkommentierende Relativsätze Modalverben: would, used to Zeitenfolge: Übersicht Tempus/Aspekt; Übersicht über Ausdrucksmöglichkeiten der Zukunft Partizipialkonstruktionen, v. a. als Mittel der Satzverknüpfung und ‑verkürzung Funktionen der -ing-Formen und Abgrenzung zu Infinitivkonstruktionen (Übersicht) sprachliche Mittel zum Ausdruck der Emphase und der Hervorhebung, v. a. Emphase mit do",
+			"lessons": [
+				"e9s-articles-nouns",
+				"e9s-relative-nondefining",
+				"e9s-relative-commenting",
+				"e9s-would-usedto",
+				"e9s-tense-aspect-survey",
+				"e9s-future-choices",
+				"e9s-participle-linking",
+				"e9s-participle-shortening",
+				"e9s-ing-infinitive-overview",
+				"e9s-do-emphasis"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-20",
+			"lb": "1.2",
+			"competence": "geben Äußerungen anderer wieder: indirekte Rede in allen Zeitstufen",
+			"lessons": [
+				"e9s-indirect-speech-tenses",
+				"e9s-indirect-questions-commands"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-21",
+			"lb": "1.2",
+			"competence": "sprechen flüssig und in annähernd natürlichem Tempo, beachten dabei zunehmend Satzmelodie und ‑rhythmus und betonen sinnvoll.",
+			"lessons": [
+				"e9s-podcast-aus",
+				"e9s-discussion-skills",
+				"e9s-short-talk-apply"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-22",
+			"lb": "2",
+			"competence": "verfügen über Grundkenntnisse zu ausgewählten geographischen, historischen, politischen, gesellschaftlichen, kulturellen und aktuellen Gegebenheiten in mehreren englischsprachigen Ländern und gewinnen Einblicke in die Bildungssysteme in den jeweiligen Zielsprachenländern.",
+			"lessons": [
+				"e9s-australia-map",
+				"e9s-australia-history-commonwealth",
+				"e9s-london-diverse-city",
+				"e9s-politics-systems",
+				"e9s-schools-systems"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-23",
+			"lb": "2",
+			"competence": "hinterfragen ihre eigenen Wertvorstellungen und Verhaltensweisen im Vergleich mit denen englischsprachiger Jugendlicher kritisch, auch im Hinblick auf Konsumverhalten und Nachhaltigkeit, lassen eigene Sichtweisen erkennen und zeigen Bewusstsein für die kulturelle und historische Prägung bestimmter Werte und Normen; so begegnen sie anderen Kulturen mit neu gewonnenem Verständnis.",
+			"lessons": [
+				"e9s-consumption-media-sustainability",
+				"e9s-aboriginal-perspectives",
+				"e9s-london-diverse-city"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-24",
+			"lb": "2",
+			"competence": "ordnen neue, kulturell bedingte Erfahrungen ein und bewältigen Alltagssituationen kulturell, sozial und sprachlich (v. a. Umgangsformen, Register) angemessen.",
+			"lessons": [
+				"e9s-mediation-everyday",
+				"e9s-aus-nz-varieties",
+				"e9s-job-interview-roleplay"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-25",
+			"lb": "3",
+			"competence": "erschließen im Rahmen des Hör‑/Hörsehverstehens und des Leseverstehens den Inhalt informierender, erzählender, appellativer und argumentativer Texte, z. B. Zeitungsberichte und ‑kommentare, Leserbriefe, Reportagen, Interviews, commercials, Kurzgeschichten.",
+			"lessons": [
+				"e9s-news-comment-letter",
+				"e9s-short-story-craft",
+				"e9s-commercials-analyse"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-26",
+			"lb": "3",
+			"competence": "beantworten auch komplexere Inhaltsfragen und einfachere Fragen zur formalen Gestaltung von Texten (inhaltliche Strukturierung, auffällige sowie für das jeweilige Medium typische sprachliche Gestaltungsmittel), erfassen implizite Informationen (z. B. Sprecherhaltung, Wirkungsabsicht), deuten offene Aussagen, unterscheiden zwischen Information und Meinungsäußerung und geben wesentliche Aspekte anspruchsvollerer Texte zusammenfassend wieder; sie versprachlichen Informationen aus bildlichen und grafischen Darstellungen, z. B. aus Info-Grafiken, Statistiken, Fotos, Illustrationen.",
+			"lessons": [
+				"e9s-news-comment-letter",
+				"e9s-australia-map",
+				"e9s-film-sequences"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-27",
+			"lb": "3",
+			"competence": "beschäftigen sich mit erzählenden, poetischen und dramatischen Texten (literarische Kurzformen wie short story, short play, Gedicht und Song; ggf. Lektüren) und Filmsequenzen, erfahren deren unmittelbare emotionale Wirkung und gelangen zu ersten eigenständigen Deutungsversuchen.",
+			"lessons": [
+				"e9s-short-story-craft",
+				"e9s-poem-song-play",
+				"e9s-film-sequences"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-28",
+			"lb": "3",
+			"competence": "verfassen eigene begründete Stellungnahmen unter Berücksichtigung der für das Medium typischen Gestaltungskriterien, erläutern und kommentieren Texte (auch bildliche und grafische Darstellungen sowie deren Einsatz in unterschiedlichen Medien), stellen Sachverhalte dar und erstellen sachliche Schreiben, z. B. Lebenslauf, Bewerbung, Leserbrief.",
+			"lessons": [
+				"e9s-cv-letter-application",
+				"e9s-news-comment-letter",
+				"e9s-consumption-media-sustainability"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-29",
+			"lb": "3",
+			"competence": "erstellen selbständig eigene Texte und setzen bei ihren kreativen Schreibversuchen (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten, Entwurf alternativer Handlungsverläufe) zunehmend eigenständig gestalterische Mittel ein; sie simulieren auch weniger vertraute Kommunikationssituationen (z. B. Bewerbungsgespräch) und versetzen sich dabei in zugeteilte Rollen.",
+			"lessons": [
+				"e9s-creative-continuations",
+				"e9s-job-interview-roleplay"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-30",
+			"lb": "3",
+			"competence": "entnehmen jugendgemäßen, sprachlich angemessenen authentischen Filmsequenzen (z. B. Literaturverfilmungen, einfache Reportagen, Dokumentationen, Nachrichten), auch zu komplexeren Themen und Problemen, wichtige Informationen, ggf. unter Nutzung von Unte/rtiteln; sie nehmen weitere filmische Gestaltungsmittel (z. B. Figurenzeichnung) in ihrer Wirkung bewusst wahr.",
+			"lessons": [
+				"e9s-film-sequences"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-31",
+			"lb": "3",
+			"competence": "erkennen durch die Beschäftigung mit unterschiedlichen Texten zunehmend selbständig Potenziale und Risiken von Medien.",
+			"lessons": [
+				"e9s-media-risks-ads",
+				"e9s-commercials-analyse"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-32",
+			"lb": "4",
+			"competence": "gestalten ihren Lernprozess zunehmend selbständig, indem sie Strategien zur Vernetzung, Strukturierung und Memorierung von Sprachmaterial (v. a. von Wortschatz und Grammatik, vermehrt auch anhand lehrwerksunabhängiger Materialien) anwenden und sich dabei an ihrem individuellen Wissensstand und an für sie geeigneten Lernstrategien orientieren; sie nutzen ihr Wissen um ihre persönlichen Stärken, aber auch um ihre Schwächen und Fehlerquellen weitgehend selbständig und verbessern dadurch ihre Sprachkompetenz.",
+			"lessons": [
+				"e9s-learning-autonomy"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-33",
+			"lb": "4",
+			"competence": "wenden zur weitgehend selbständigen Texterschließung und ‑erstellung ein breites Spektrum an Strategien des Hör‑/Hörsehverstehens und des Leseverstehens (v. a. extensives und intensives Lesen, note taking) sowie der mündlichen und schriftlichen Sprachproduktion an; sie erschließen dabei weitestgehend selbständig die Bedeutung unbekannter Wörter mithilfe von Kenntnissen der Wortbildung, des Deutschen sowie ggf. weiterer Erst- und Fremdsprachen, des Kontextes und ihres Weltwissens.",
+			"lessons": [
+				"e9s-learning-autonomy",
+				"e9s-podcast-aus",
+				"e9s-short-story-craft"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-34",
+			"lb": "4",
+			"competence": "nutzen das Lehrwerk, verfügbare Zusatzmaterialien und andere geeignete Medien, auch in digitaler Form, zum weitestgehend selbständigen Nachschlagen und Lernen sowie zur Erstellung und Überarbeitung von Texten; sie entnehmen verschiedenen analogen und digitalen Medien (auch Online-Wörterbücher, ‑Enzyklopädien, englischsprachige Internetseiten und Videos) weitgehend sicher und gezielt Informationen für eigene Recherchen und überprüfen deren Quellen kritisch und weitgehend selbständig.",
+			"lessons": [
+				"e9s-learning-autonomy",
+				"e9s-media-risks-ads"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-35",
+			"lb": "5",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e9s-podcast-aus",
+				"e9s-discussion-skills",
+				"e9s-mediation-everyday",
+				"e9s-short-talk-apply"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-36",
+			"lb": "5",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e9s-aus-nz-varieties",
+				"e9s-australia-map",
+				"e9s-london-diverse-city"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-37",
+			"lb": "5",
+			"competence": "Australien: Einblicke in Geschichte, politische Verhältnisse, postkoloniale Entwicklungen (auch Commonwealth), Geographie, Gesellschaft, Rolle der Aborigines; Exkurs zu Neuseeland",
+			"lessons": [
+				"e9s-australia-map",
+				"e9s-australia-history-commonwealth",
+				"e9s-aboriginal-perspectives",
+				"e9s-new-zealand-excursion"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-38",
+			"lb": "5",
+			"competence": "London: Vielfalt einer Großstadt und heutige Rolle als wirtschaftliches und kulturelles Zentrum (v. a. Lebensverhältnisse, Stadtentwicklung, weitere Sehenswürdigkeiten und wichtige/interessante Persönlichkeiten, auch unter Berücksichtigung historischer Aspekte)",
+			"lessons": [
+				"e9s-london-diverse-city",
+				"e9s-london-centre-sights"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-39",
+			"lb": "5",
+			"competence": "Einblicke in das Bildungswesen im UK und den USA: Institutionen und Abschlüsse",
+			"lessons": [
+				"e9s-schools-systems"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-40",
+			"lb": "5",
+			"competence": "Anforderungen der heutigen Berufswelt, v. a. Praktikum, Ferienjob, Auslandsaufenthalt",
+			"lessons": [
+				"e9s-internship-holiday-job",
+				"e9s-cv-letter-application",
+				"e9s-job-interview-roleplay"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-41",
+			"lb": "5",
+			"competence": "Konsum- und Medienverhalten von Jugendlichen, auch im Hinblick auf Nachhaltigkeit",
+			"lessons": [
+				"e9s-consumption-media-sustainability",
+				"e9s-commercials-analyse"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-42",
+			"lb": "5",
+			"competence": "weitere Einblicke in die politischen Systeme des UK und der USA (konstitutionelle Monarchie, Präsidialsystem)",
+			"lessons": [
+				"e9s-politics-systems",
+				"e9s-london-centre-sights"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-43",
+			"lb": "5",
+			"competence": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e9s-media-risks-ads",
+				"e9s-news-comment-letter"
+			],
+			"status": "supported",
+			"evidence": "App provides transcripts, models, checklists and self-check criteria as preparation; authentic recordings, live interaction, extensive reading or teacher feedback remain classroom work with partners and original media."
+		},
+		{
+			"id": "E9S-44",
+			"lb": "5",
+			"competence": "Sprachreflexion: Bewusstsein für bildhaften Sprachgebrauch (Redewendungen, Redensarten, idiomatische Ausdrücke) im Deutschen und Englischen; verschiedene Möglichkeiten der Satzverknüpfung, auch im Unterschied zum Deutschen; Englisch als Verkehrssprache; Bewusstsein für adäquaten Sprachgebrauch (fachsprachlicher Wortschatz, feste Wendungen, Strukturen) in ausgewählten Kontexten; Rolle einer Minderheitensprache in einem englischsprachigen Land",
+			"lessons": [
+				"e9s-figurative-idioms",
+				"e9s-linking-commenting",
+				"e9s-aus-nz-varieties",
+				"e9s-articles-nouns"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		},
+		{
+			"id": "E9S-45",
+			"lb": "5",
+			"competence": "Literatur: kurze literarische Texte, z. B. short story, short play, Gedicht, Song",
+			"lessons": [
+				"e9s-short-story-craft",
+				"e9s-poem-song-play",
+				"e9s-creative-continuations"
+			],
+			"status": "implemented",
+			"evidence": "Lessons practise this expectation directly with explanations, worked examples, interactive workshops, guided practice and two-level tasks with model solutions."
+		}
+	]
+}

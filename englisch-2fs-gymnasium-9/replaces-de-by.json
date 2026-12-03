@@ -1,0 +1,55 @@
+{
+	"schema": 1,
+	"status": "proposal-only",
+	"approved": null,
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"source": "Proposal by the package author (2026-12-03). Not approved; only Thomas approves a card-history mapping.",
+	"neighbouring_grade_review": "Neighbouring de-by cells from zam-os/zam (same commit) were checked: (1) de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa is already inventoried in englisch-2fs-gymnasium-8/replaces-de-by.json (proposal-only, all Category C keep-active) and is not claimed here. (2) The Grade 9 first-language path covers participle clauses and the -ing survey at a comparable point, but modal auxiliaries in the past (must/should/could have done) do not appear in the Grade 9 second-language grammar list (only would, used to), so the composite J02 cannot move here as a whole. Whether J01 should instead stay with the Grade 8 second-language gerund lesson (e8s-gerund-inf-meaning) remains a question for Thomas, because stop/remember contrasts are introduced in Grade 8 and surveyed again in Grade 9.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-9-englisch-participles-gerund-british-empire-commonwealth-kvt.json",
+			"tile_id": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"version": "2026.08.1",
+			"sha256": "8e8b38879bab3c7b221d92c541c88479f59d8e7d79c95449e56f74b2c5fe4bf1"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J01",
+			"de_by_question": "Welche Bedeutung hat der Satz mit Gerundium: 'He stopped smoking.' im Vergleich zu 'He stopped to smoke.'?",
+			"category": "A",
+			"academy_slug": "e9s-ing-infinitive-overview-check",
+			"action": "propose-replace-after-approval",
+			"reason": "Same atomic retrieval: stop plus gerund (give up a habit) versus stop plus to-infinitive (pause in order to do something else). E9 LB 1.2 surveys the -ing forms and their contrast with the infinitive, and e9s-ing-infinitive-overview tests exactly this pair."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J02",
+			"de_by_question": "Analysiere Participle Clauses, Gerund vs. Infinitive und Modal Auxiliaries in the Past: 1. Participle Clauses (Partizipialsätze zur Satzverkürzung):   * Present Participle (-ing): Ersetzt Aktivsätze bei Gleichzeitigkeit oder Kausalität ('Seeing the police, the thief ran away' = When/Because he saw the police...).   * Past Participle (3rd form / -ed): Ersetzt Passivsätze ('Built in 1889, the Eiffel Tower is famous' = As it was built in 1889...).   * Having + Past Participle: Drückt Vorzeitigkeit im Aktiv aus ('Having finished her homework, she met her friends' = After she had finished...), 2. Gerund vs. Infinitive bei Bedeutungsunterschied:   * stop + Gerund (Aufhören mit Tätigkeit) vs. stop + to-Infinitive (Unterbrechung, um etwas anderes zu tun).   * remember / forget + Gerund (Rückblickende Erinnerung an eine vergangene Handlung) vs. + to-Infinitive (Vorausschauend an eine Pflicht denken), 3. Modal Auxiliaries in the Past: must have done (logische Schlussfolgerung), should have done (versäumte Pflicht/Vorwurf), could have done (nicht genutzte Möglichkeit), can't/couldn't have done (Unmöglichkeit).",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Composite of participle clauses, gerund/infinitive meaning contrasts and modal auxiliaries in the past (must/should/could have done). The modal-past part is outside E9 second-language grammar (only would, used to), and no single successor card preserves the whole three-part prompt, so the history must not be spread or replaced here."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J03",
+			"de_by_question": "What is the primary modern purpose of the Commonwealth of Nations, comprising 56 independent member states?",
+			"category": "A",
+			"academy_slug": "e9s-australia-history-commonwealth-check",
+			"action": "propose-replace-after-approval",
+			"reason": "Same atomic retrieval: the modern Commonwealth as a voluntary association of independent states cooperating in democracy, trade, education and culture. E9 LB 5 (Australia, postcolonial developments including Commonwealth) and e9s-australia-history-commonwealth test exactly this purpose."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
+			"de_by_id": "01K8G9J0000000000000000J04",
+			"de_by_question": "Analyse the historical development from the British Empire to the modern Commonwealth and multicultural Britain: 1. The British Empire (Peak in the late 19th/early 20th century):   * 'The empire on which the sun never sets': Covered a quarter of the world's landmass and population.   * Motivations: Economic exploitation (raw materials like tea, spices, cotton, minerals), trade routes, and ideological 'civilizing mission' (Rudyard Kipling's 'White Man's Burden').   * India as the 'Jewel in the Crown', 2. Decolonisation & Independence: Post-WWII decline, Indian Independence in 1947 led by Mahatma Gandhi (non-violent resistance / Satyagraha), 'Wind of Change' across Africa in the 1950s/1960s, 3. The Commonwealth of Nations: 56 voluntary sovereign countries; regular Commonwealth Games and summits promoting democracy, education, and development, 4. Multicultural Britain & Migration: The arrival of the Empire Windrush (1948) from the Caribbean; post-war immigration from South Asia (India, Pakistan, Bangladesh); cultural diversity, culinary fusion, challenges of integration, and contemporary debates on postcolonial identity.",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Four-part composite from the peak British Empire and its motivations through decolonisation (India 1947, Wind of Change) to the modern Commonwealth and multicultural Britain (Windrush 1948, South Asian migration). The Grade 9 second-language plan covers Australia/Commonwealth and diverse London, but no single card preserves this whole historical arc, so it stays active."
+		}
+	]
+}
