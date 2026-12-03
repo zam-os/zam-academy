@@ -1,30 +1,25 @@
-# Shared knowledge across learning paths
+# Shared knowledge across learning paths: the Academy side
 
-**Status:** Draft for decision (ADR draft), revised after Thomas's feedback
-on PR 258. Nothing in this document is decided yet, and no package or cell
-changes with it.\
+**Status:** Draft for decision. Split on 2026-12-03 at Thomas's request: the
+learning-path model and ZAM's decisions are now ADR 2026-12-03 in zam-os/zam
+(`docs/adr/2026-12-03-learning-paths-and-shared-knowledge.md`, proposed in
+[zam-os/zam PR 504](https://github.com/zam-os/zam/pull/504)). This document
+keeps what this repository does. Nothing in it is decided yet, and no
+package or cell changes with it.\
 **Date:** 2026-12-03\
 **Decider:** Thomas (project owner)\
 **Raised:** by Thomas on 2026-12-03 while merging PR 256
 (`nt-mittelschule-9`). There he confirmed that the Realschule and Gymnasium
 `de-by` cells on the same topics stay with their school type.\
 **Related:**
-[ADR 2026-10-19](https://github.com/zam-os/zam/blob/main/docs/adr/2026-10-19-zam-academy-cells.md)
-(Academy cells, links back to the lesson) ·
-[ADR 2026-08-14](https://github.com/zam-os/zam/blob/main/docs/adr/2026-08-14-central-learning-atoms-and-identity.md)
-(five-object model, install never enrols, bonus content) ·
 [ADR 2026-08-14b](https://github.com/zam-os/zam/blob/main/docs/adr/2026-08-14b-published-atom-identity-and-alignment.md)
 (no automatic atom equality) ·
-[ADR 2026-10-13](https://github.com/zam-os/zam/blob/main/docs/adr/2026-10-13-knowledge-atlas.md)
-(knowledge atlas, home region) ·
+[ADR 2026-10-19](https://github.com/zam-os/zam/blob/main/docs/adr/2026-10-19-zam-academy-cells.md)
+(Academy cells, links back to the lesson) ·
 [ADR 2026-10-26](https://github.com/zam-os/zam/blob/main/docs/adr/2026-10-26-curriculum-binding-withdrawals.md)
 (bindings merge, omission is no withdrawal) ·
-[ADR 2026-11-21](https://github.com/zam-os/zam/blob/main/docs/adr/2026-11-21-diagnosed-foundation-gaps.md)
-(foundation gaps) ·
-[ADR 2026-11-22](https://github.com/zam-os/zam/blob/main/docs/adr/2026-11-22-academy-index-browser-and-wizard-removal.md)
-(Academy index browser, wizard removed) ·
 [ADR 2026-11-25](https://github.com/zam-os/zam/blob/main/docs/adr/2026-11-25-private-academy-providers.md)
-(private academies)
+(private academies, namespace and prerequisites)
 
 ## The question
 
@@ -38,16 +33,21 @@ the theorem of Pythagoras. Thomas asked for a concept that
    when a piece of knowledge should be trained anew in the Academy. The
    result is a link `https://academy.zam-os.org/<app>/#lesson=<id>`.
 
+Most of the answer is ZAM's to decide, and it is in the ADR. This repository
+has to provide two things: packages that bind knowledge elements of other
+packages (Part A), and a curriculum version for every school year (Part B).
+
 ## Thomas's direction (2026-12-03, on PR 258)
 
-Thomas reviewed the first draft and set the direction this version follows:
+Thomas reviewed the first draft and set the direction that both documents
+follow:
 
 - **Only academy atoms remain.** The legacy `de-by` school atoms bundled in
   ZAM disappear within a few weeks. After that every atom comes from an
   academy: the ZAM Academy, which is always connected, or a private academy
   (ADR 2026-11-25).
 - **Code names are English.** The first draft's `lernwege.json` is gone;
-  every new identifier here is English.
+  every new identifier is English.
 - **Onboarding** happens through the Academy import, or on the knowledge
   map, which can show the territories of every connected academy.
 - "**The learning path is the history of onboarded packages.**" A package
@@ -66,7 +66,30 @@ Thomas reviewed the first draft and set the direction this version follows:
   curriculum version at the start of every school year. For special
   reasons a learner may switch the curriculum year. „Falls für eine neue
   Lehrplanversion noch kein angepasstes Lernpaket existiert, muss das
-  deutlich ersichtlich sein.“ (Part 6)
+  deutlich ersichtlich sein.“ (Part B)
+- **Most of it is ZAM's to decide.** Thomas asked for the concept to be
+  split, with a second pull request in zam-os/zam.
+
+## The model in ZAM, in brief
+
+The ADR proposes for ZAM:
+
+1. **The learning path** is a per-learner record of onboarded packages.
+   Every way of onboarding writes it, including the Academy import and the
+   territories on the knowledge map.
+2. **The link source** for an atom is the latest active onboarded package
+   that binds it. Without one, it is the known package closest to the latest
+   one, and without package data, the item's own `source_link`.
+3. **Removing a package** keeps every card. Cards that no remaining package
+   binds pause and come back when a later package binds them.
+4. **A package binds atoms of other packages by reference,** in a new tile
+   field `uses_atoms` that zam-core validates.
+5. **Curriculum bindings name their curriculum version.** ZAM reads the
+   Academy's curriculum status from `academy.json` and shows a school-year
+   selector and clear markers.
+
+ZAM's alternatives, open questions and delivery steps are in the ADR. The
+rest of this document is what the Academy builds on that model.
 
 ## Terms
 
@@ -79,13 +102,17 @@ Thomas reviewed the first draft and set the direction this version follows:
   on the item id. Thomas's message calls these shared units cells; this
   document says *knowledge element* and keeps *cell* for the tile file.
 - **Binding:** package P binds atom A to lesson L of P. A package binds its
-  own atoms through their `source_link`. Part 4 adds bindings to atoms that
+  own atoms through their `source_link`. Part A adds bindings to atoms that
   another package owns.
-- **Learning path:** per learner, the packages they onboarded, in order,
-  each with the date it was onboarded and, if it happened, removed.
-- **Link source:** the package whose lesson ZAM opens for an atom.
+- **Curriculum version:** the Fachlehrplan of one school type, grade and
+  subject (and track, where the plans differ), as it applies from one school
+  year until it changes. It is named after the school year it starts, for
+  example 2027/28. Every package today serves the version recorded in
+  2026/27.
+- **Adapted package:** a package built for, and checked against, the
+  curriculum version that applies in a given school year.
 
-## What exists today
+## What exists in this repository
 
 Counted with a Python script over every `*/cell.json` at commit `8d908541`
 (main, 2026-12-03):
@@ -117,168 +144,40 @@ the other. Half-life in Physik 10 is random decay and activity; in
 Mathematik 10 it is a decay factor. ADR 2026-08-14b requires that reusing an
 atom is an editorial act with a named reviewer, never an automatic match.
 
-### What ZAM does today
-
-From zam-os/zam main at `d1fcaaa1` (2026-11-30):
-
-- **No per-learner record of packages.** `installed_tiles` and
-  `tile_atoms` describe the library, not the learner, and installing never
-  enrols (ADR 2026-08-14, Decision 3). Whether a learner holds a package is
-  derived from cards that point at its app URL (`userHoldsAcademyAppCards`).
-- **An atom may come from several tiles.** `tile_atoms` is many to many;
-  curriculum bindings merge; scalars such as card texts and each item's
-  `source_link` are last writer wins (`src/kernel/library/kvt-attach.ts`).
-- **Library topics follow `source_link`** without its fragment (ADR
-  2026-10-02).
-- **Leaving a package is an open question** (ADR 2026-10-19, open question
-  7: "Does one-click enrolment need a one-click way out?").
-- **Cards can already be set aside and brought back.** `cards.detached_at`
-  takes a card out of the queue without touching its FSRS state, and
-  `learner_variants` records which cards it detached so that they can be
-  reattached (`src/kernel/atlas/variants.ts`).
-- **The learner's class came from the removed wizard.** The atlas home
-  region and "Neue Inhalte zeigen" read the last curriculum selection
-  (`learnerScope`), which nothing writes since 2026-11-22.
-- **Private academies stay in their namespace.** They may not reuse a
-  public atom or item id, and prerequisites stay inside one tile (ADR
-  2026-11-25, Decision 5).
-
 ## Requirements
 
 1. **No history is split, moved or invented** without Thomas's approval
-   (hard rule 1). Removing a package deletes no card and no review.
+   (hard rule 1). A binding moves no history.
 2. **Published identifiers stay** (hard rule 6).
-3. **The link follows the learner's own choices,** made on their device. The
-   link carries only package and lesson; the page opens on the learner's
-   click (ADR 2026-10-19, Decision 6).
-4. **A package stays in its folder** (hard rule 8). Binding an existing atom
+3. **A package stays in its folder** (hard rule 8). Binding an existing atom
    must not require edits to the package that owns it.
-5. **Older ZAM versions keep working.** Without the new data they open the
+4. **Older ZAM versions keep working.** Without the new data they open the
    item's own `source_link`, as today.
-6. **The current curriculum is the default,** and a package that does not
+5. **The current curriculum is the default,** and a package that does not
    match it is marked clearly, wherever a learner chooses or uses it.
 
-## Part 1: the learning path is the history of onboarded packages
+## Part A: binding knowledge elements of other packages
 
-ZAM records, per learner, every package they onboard (for example a table
-`learner_packages` with package id, onboarded date and removed date). In a
-team library each member writes only their own rows, like `user_settings`.
+### Why references
 
-- **Two ways in, one record.** The Academy import (ADR 2026-10-19, Decision
-  5, and ADR 2026-11-22) and the territories on the knowledge map both
-  onboard a package, and both write the same entry. The map can show the
-  territories of every connected academy; the ZAM Academy is always
-  connected.
-- **Onboarding package P** installs P's tile and the tiles that own atoms P
-  binds (Part 4), and creates cards for every atom P binds that the learner
-  does not hold yet. Cards the learner already holds keep their history,
-  and paused ones come back (Part 3).
-- **An update of P** (a new cell version) changes nothing in the order.
-- **Onboarding a removed package again** adds a new entry, so it counts as
-  the latest.
-- **The latest package also places the learner.** Its school type and grade
-  can give the atlas its home region and its year for "Neue Inhalte zeigen",
-  which the wizard's selection used to provide.
-- **"Aufgenommen"** means an active entry in the learner's path, instead of
-  cards that point at the app URL.
+The ADR (Decision 4) lets a package bind an atom of another package by
+reference instead of shipping a copy. For this repository that means:
 
-## Part 2: choosing the link source
+- **Every card text exists once.** An edit to a shared atom happens in the
+  package that owns it. With identical copies, every edit would change all
+  copies in one PR and raise the versions of every package that has one.
+  An older copy installed after a newer one (a bundled cell after a catalog
+  update) would put the old wording back and re-test learners.
+- **The repository layout stays.** Knowledge cells without an app, holding
+  only shared atoms, would need a new top-level layout, owners and
+  reviewers for cells without lessons, and a rule for how coarse such a
+  cell is. References can grow into that later without changing an id.
+- **The owning package is not touched** (requirement 3).
 
-For a card's atom ZAM takes the first of these that exists:
+### The format
 
-1. **The learner's onboarded packages that bind the atom, latest onboarded
-   first.** ZAM opens that package's lesson for the atom.
-2. **The first matching known package** that binds the atom, if no
-   onboarded package does. "Known" means a tile ZAM has installed or
-   bundled; the atom's own package is always among them. "Matching" means
-   closest to the learner's latest package: the same school type first, then
-   the same subject, then the nearest grade not above theirs, then the
-   nearest grade above. Ties go to the atom's own package, then to catalog
-   order.
-3. **The item's own `source_link`,** in a ZAM without this data.
-
-**Why the latest, not the first.** A learner who moves from the Realschule
-to the Gymnasium learns in the Gymnasium package now. The first-onboarded
-rule would keep sending them back to the school they left. The earlier
-package keeps its own cards in review for as long as it stays in the path,
-so its knowledge is not forgotten; only its link precedence goes.
-
-**When rule 2 applies.** It applies to an atom that the learner holds
-although no onboarded package binds it:
-
-- a bonus atom from a neighbouring path (ADR 2026-08-14, Decision 6);
-- a paused card that a foundation-gap offer brings back (Part 3);
-- a card kept active after its package was removed, if Thomas chooses that
-  option (open decision 2).
-
-The label names the package when it is not one the learner onboarded, for
-example "Lektion öffnen ↗ · Mathematik 7 Realschule".
-
-### Examples
-
-These examples assume that packages bind shared atoms (Part 4); today no
-atom is shared.
-
-1. **Onboarding.** A learner onboards `mathematik-realschule-8`. Every atom
-   it binds links to its lessons.
-2. **School change.** Later the learner moves to the Gymnasium and onboards
-   `mathematik-gymnasium-7`, which binds some of the same atoms. Those now
-   link to the Gymnasium 7 lessons. Atoms that only Realschule 8 binds still
-   link there and stay in review.
-3. **Removal.** The learner removes `mathematik-realschule-8`. Atoms that
-   Gymnasium 7 binds stay as they are. Atoms that only Realschule 8 bound
-   pause with their history. When the learner onboards
-   `mathematik-gymnasium-9` and it binds some of them, those cards come back.
-4. **An older ZAM** opens the item's own `source_link`.
-
-## Part 3: removing a package
-
-- **Removing P** marks its entry as removed. No card is deleted and no
-  review history changes.
-- **Atoms another active package binds** stay as they are; their link moves
-  to the next package in the history.
-- **Atoms no active package binds** pause. They leave the queue; their FSRS
-  state and review logs stay untouched. ZAM records which cards the removal
-  paused, as `learner_variants` does for detached cards.
-- **They come back** when a package the learner onboards later binds them
-  again. FSRS accounts for the time in between: a card that was stable comes
-  back to a real test, and its history makes relearning faster than a new
-  card. All returning cards are due at once, so the daily limits of the
-  queue spread a large return.
-- **A diagnosed foundation gap** (ADR 2026-11-21) may bring a paused
-  foundation back on the learner's click. Today `foundationGapOffer` skips
-  detached cards, so that ADR needs an amendment.
-- **The removal dialog says what happens,** for example "38 Karten bleiben
-  über Mathematik 7 Gymnasium aktiv, 52 pausieren. Dein Lernstand bleibt
-  erhalten."
-- **Personal cards** from Free Import belong to no package and never pause
-  through this.
-
-This answers ADR 2026-10-19, open question 7.
-
-## Part 4: how a package binds shared knowledge
-
-A package binds its own atoms as today: the atom's `source_link` is the
-package's lesson. Sharing needs a way to bind an atom that another package
-owns.
-
-### Options
-
-**B1: Identical copies.** The binding package ships a copy of the atom in its
-own `cell.json`.
-
-- zam-core already installs this, and `tile_atoms` records both packages.
-- The item's `source_link` is last writer wins, so the copy cannot carry
-  the binding package's lesson there; ZAM would need the link per package
-  and atom anyway.
-- Every edit to the atom changes all copies in one PR and raises the
-  versions of every package that has one. An older copy installed after a
-  newer one (a bundled cell after a catalog update) puts the old wording
-  back and re-tests learners.
-
-**B2: References.** The binding package names the atom and its own lesson
-in a new tile field, and ships no copy. The example shows the format only:
-`mathematik-gymnasium-9` has its own Pythagoras atom today.
+The binding package names the atom and its own lesson in its tile, and
+ships no copy:
 
 ```json
 "uses_atoms": [
@@ -292,35 +191,9 @@ in a new tile field, and ships no copy. The example shows the format only:
 ]
 ```
 
-- Onboarding installs the owning tile too (installing never enrols) and
-  creates cards only for the atoms the package binds.
-- Every card exists once; an edit happens in one place, and no version skew
-  can bring old wording back.
-- The binding's `curricula` place the atom in this package's school type
-  and grade as well; zam-core merges bindings already.
-- Needs zam-core support: validating the field, installing the owning tile
-  on onboarding, and keeping the link per package and atom. The Academy CI
-  then pins that zam-core version.
-
-**B3: Knowledge cells without an app.** Shared atoms move into cells of
-their own, and packages only bind.
-
-- Links now come from packages, so a card no longer needs its own lesson,
-  which removes the main objection to this layout.
-- It still needs a new top-level layout, owners and reviewers for cells
-  without lessons, and a rule for how coarse such a cell is. B2 can grow
-  into it later without changing an id.
-
-| | B1 copies | B2 references | B3 knowledge cells |
-| --- | --- | --- | --- |
-| Card text exists | once per binding package | once | once |
-| zam-core change | link per package and atom | `uses_atoms`, owning tile installed | new cell kind |
-| Edit to a shared atom | every copy, every version | owning package only | knowledge cell only |
-| Old wording after version skew | possible | no | no |
-| Repository layout | unchanged | unchanged | new |
-
-**Recommendation: B2.** It keeps every card in one place, fits the rule
-that installing never enrols, and needs no change to existing packages.
+The example shows the format only. It binds the hypotenuse atom of
+`mathematik-realschule-9` with the binding `mathematik-gymnasium-9` uses for
+its Lernbereich 6; today that package has its own Pythagoras atoms.
 
 ### What a binding must satisfy
 
@@ -335,7 +208,7 @@ that installing never enrols, and needs no change to existing packages.
   lessons stay as they are.
 - **The unit is the atom.** A Gymnasium 7 lesson may teach one atom of a
   Realschule 8 chapter and not the rest, so a package binds single atoms,
-  not whole cells (open decision 5).
+  not whole cells (the ADR's open question 5).
 - **Prerequisites.** A package may declare a prerequisite on an atom it
   binds, because ZAM installs that atom with it. Prerequisites on atoms it
   does not bind stay out of scope, as in ADR 2026-11-25, Decision 5.
@@ -343,8 +216,10 @@ that installing never enrols, and needs no change to existing packages.
   withdrawal (ADR 2026-10-26): removing a binding from a published package
   needs an explicit withdrawal entry with a reason, because it can pause
   learners' cards.
+- **Approval.** The package author and the second-agent review approve a
+  binding, because no history moves (open decision 1).
 
-## Part 5: fit with identifiers, `replaces` and existing packages
+### Fit with identifiers, `replaces` and existing packages
 
 - **Hard rule 6.** Bindings reference published atom ids and lesson ids and
   change neither. Lesson ids never change, so a binding's link stays valid.
@@ -358,8 +233,9 @@ that installing never enrols, and needs no change to existing packages.
   Pythagoras atoms remain separate atoms. A learner who holds both reviews
   both. Merging them would move history with `replaces` (hard rule 1), and
   zam-core refuses the install for a learner who holds cards on both ids, so
-  merge only pairs Thomas names. New packages bind an existing atom instead
-  of writing a duplicate, wherever one of their lessons teaches it.
+  merge only pairs Thomas names (open decision 2). New packages bind an
+  existing atom instead of writing a duplicate, wherever one of their
+  lessons teaches it.
 - **Legacy atoms.** The legacy `de-by` atoms leave ZAM before bindings
   exist, so this concept does not build on them; `replaces-de-by.json`
   mappings stay as they are.
@@ -379,7 +255,7 @@ that installing never enrols, and needs no change to existing packages.
    lists those packages, so that their bindings are checked again.
 5. A withdrawn binding carries its explicit entry and reason.
 
-## Part 6: a curriculum version for every school year
+## Part B: a curriculum version for every school year
 
 ### What exists today
 
@@ -406,16 +282,6 @@ that installing never enrols, and needs no change to existing packages.
   `topic_code`, so a renumbered Lernbereich could not be told apart from the
   old one.
 
-### Terms
-
-- **Curriculum version:** the Fachlehrplan of one school type, grade and
-  subject (and track, where the plans differ), as it applies from one school
-  year until it changes. It is named after the school year it starts, for
-  example 2027/28. Every package today serves the version recorded in
-  2026/27.
-- **Adapted package:** a package built for, and checked against, the
-  curriculum version that applies in a given school year.
-
 ### The yearly curriculum check
 
 - **When.** Every year before 1 August, so that the Academy carries the
@@ -436,16 +302,20 @@ that installing never enrols, and needs no change to existing packages.
   and compares for every package with `rows`. The 13 packages with another
   schema or without `coverage.json` first get coverage in the `rows` form,
   or a manual check until then.
-- **The result lives in `academy.json`,** not in the package folders: a
-  confirmation changes no package and raises no package version. ZAM already
-  caches `academy.json`, and the atlas renders from it. The example is
-  hypothetical; no change to Mathematik 8 Realschule is known.
+
+### The curriculum status in `academy.json`
+
+The result lives in `academy.json`, not in the package folders: a
+confirmation changes no package and raises no package version. ZAM already
+caches `academy.json`, the atlas renders from it, and ZAM reads these fields
+(the ADR, Decision 5). The example is hypothetical; no change to
+Mathematik 8 Realschule is known.
 
 ```json
 "school_year": "2027/28",
 "curriculum_changes": [
   {
-    "school": "realschule", "grade": 8, "fach": "mathematik", "tracks": ["I"],
+    "school": "realschule", "grade": 8, "subject": "mathematik", "tracks": ["I"],
     "from": "2027/28",
     "source": "https://www.lehrplanplus.bayern.de/fachlehrplan/realschule/8/mathematik/wpfg1",
     "checked": "2027-07-14", "sha256": "…",
@@ -456,93 +326,78 @@ that installing never enrols, and needs no change to existing packages.
 ```
 
 - `school_year` is the school year the latest check covers. Until a check
-  covers the current school year, ZAM and the atlas show "Lehrplan 2027/28
-  noch nicht geprüft" instead of presenting the packages as current.
+  covers the current school year, ZAM and the atlas show „Lehrplan 2027/28
+  noch nicht geprüft“ instead of presenting the packages as current.
 - Each package entry gains `"curriculum": { "from": "2026/27", "until":
   null }`. A package whose curriculum version ended gets `until`, the last
   school year it serves.
 - A change record lists the competences added and dropped per Lernbereich.
   `package` names the adapted package once it exists; `null` means none
-  exists yet.
+  exists yet, and ZAM shows the marker „Für den Lehrplan 2027/28 gibt es
+  noch kein angepasstes Lernpaket“ with what changed and a link to the
+  official Fachlehrplan.
 - A phased introduction, with a new plan reaching one grade per year, is a
   change per grade and school year.
+- The new keys are English: a change record says `subject` and `tracks`,
+  where the package entries keep their German `fach` and the display text
+  `zweige`. No existing key is renamed.
 
 ### How a package follows a new curriculum version
 
-**C1: Adapt the package in place.**
+**C1: Adapt the package in place.** Learners who onboarded it under the old
+version would get atoms of new topics they were never taught, their cards
+on dropped topics would pause although they learned them, and nobody could
+return to the old version. Not recommended.
 
-- Learners who onboarded it under the old version get atoms of new topics
-  they were never taught.
-- The atoms of dropped topics leave the package, so these learners' cards
-  pause although they learned them.
-- Nobody can return to the old version.
-- Not recommended.
-
-**C2: One package, bindings per curriculum version.**
-
-- Every binding and every lesson names the versions it belongs to. ZAM
-  records the version a learner onboarded, and the app gets a version
-  switch.
-- This keeps one app, but puts a year dimension into cells, into ZAM's
-  record of onboarded packages, and into every app and its tests.
+**C2: One package, bindings per curriculum version.** Every binding and
+every lesson names the versions it belongs to, and the app gets a version
+switch. This keeps one app, but puts a year dimension into cells, into
+ZAM's record of onboarded packages, and into every app and its tests.
 
 **C3: A new package per curriculum version.**
 
 - The adapted package is a new package for the new version. It binds the
-  previous package's atoms for unchanged topics by reference (Part 4), owns
+  previous package's atoms for unchanged topics by reference (Part A), owns
   atoms for new topics and leaves out dropped ones.
 - The previous package gets `until`, is frozen, and stays published and
   onboardable.
-- This fits Parts 1 to 3 without additions. A learner who onboards the
-  adapted package keeps the history of every unchanged atom. Its lessons
-  become the link source, because it is the latest onboarded package.
-  Removing the old package pauses only the atoms of dropped topics.
+- In ZAM it needs nothing beyond the ADR's Decisions 1 to 4. A learner who
+  onboards the adapted package keeps the history of every unchanged atom.
+  Its lessons become the link source, because it is the latest onboarded
+  package. Removing the old package pauses only the atoms of dropped
+  topics.
 - Costs: a new app folder per changed version, copied from the previous
   one and named with the first school year (for example
   `mathematik-realschule-8-2027`). It starts at package version 0.0,
   because a teacher's acceptance of the old version does not cover the new
   content (hard rule 9).
 
-**Recommendation: C3.** Topics that move to another grade show the benefit
-of shared knowledge elements most clearly. The receiving grade's adapted
-package binds the atom that the old grade's package owns, so nothing is
-duplicated and every learner keeps their history.
+**Recommendation: C3** (the ADR's open question 7). Topics that move to
+another grade show the benefit of shared knowledge elements most clearly.
+The receiving grade's adapted package binds the atom that the old grade's
+package owns, so nothing is duplicated and every learner keeps their
+history.
 
-### What learners see
+### What the packages show
 
-- **A school-year selector** in the Academy browser and on the map. It
-  defaults to the current school year, which changes on 1 August, so
-  onboarding always offers the current curriculum. For special reasons a
-  learner switches the year, and both views then show the packages for that
-  year's curriculum versions. The choice is a view setting: the package a
-  learner onboards already fixes its curriculum version.
-- **Every package row and map territory names its version,** for example
-  "Lehrplan ab 2026/27", or "Lehrplan bis 2026/27" for a closed package. The
-  app shows it next to its package version.
-- **No adapted package yet:** if the selected year's curriculum changed and
-  no adapted package exists, the field and the old package carry a clear
-  marker, for example "Für den Lehrplan 2027/28 gibt es noch kein
-  angepasstes Lernpaket". The marker comes with what changed and a link to
-  the official Fachlehrplan. The old package stays usable under that
-  marker.
-- **Learners of an outdated package** see the marker on its row. Once the
-  adapted package is published, ZAM offers it. Onboarding it moves the
-  links, and removing the old package afterwards pauses only the atoms of
-  dropped topics.
+- **Each app names its curriculum version** next to its package version,
+  for example „Lehrplan ab 2026/27“, or „Lehrplan bis 2026/27“ for a
+  closed package.
+- **ZAM shows the rest** (the ADR, Decision 5): a school-year selector in
+  the Academy list and on the map that defaults to the current school year,
+  the version on every package row and territory, and the marker where no
+  adapted package exists. The old package stays usable under that marker.
 
-### Bindings need their curriculum version
+### Bindings in adapted packages
 
 A new version may renumber Lernbereiche. An atom bound by both the old and
 the adapted package would then hold two bindings with the same school type,
-grade and subject but different meanings. ZAM merges bindings, so the atlas
-could no longer tell them apart. A `lehrplanplus-bayern` binding therefore
-names the version it refers to:
-
-- **Recommended:** a new field such as `"curriculum_version": "2027/28"`.
-  A binding without it refers to the version recorded in 2026/27. The field
-  becomes part of the binding's identity in zam-core.
-- **Works today, but misuses the field:** a provider id per version, such as
-  `lehrplanplus-bayern-2027`.
+grade and subject but different meanings, and ZAM merges bindings. The ADR
+(Decision 5) therefore gives a `lehrplanplus-bayern` binding a
+`curriculum_version`, for example `"2027/28"`. Adapted packages write it on
+every such binding, on their own atoms and in `uses_atoms` alike. A binding
+without it refers to the version recorded in 2026/27, so existing packages
+need no change.
 
 ### Fit
 
@@ -551,6 +406,8 @@ names the version it refers to:
   checked every year.
 - **Hard rule 6.** A new version adds a package; old packages, lessons,
   atoms and items keep their ids.
+- **Hard rule 9.** An adapted package starts at version 0.0 and needs its
+  own teacher acceptance for version 1.
 - **No `replaces`.** Unchanged atoms are bound by the adapted package, not
   replaced.
 - **Registry test.** `from` comes before `until`, at most one open package
@@ -561,14 +418,14 @@ names the version it refers to:
 
 | Step | Repository | What | Packages touched |
 | --- | --- | --- | --- |
-| 0 | zam-academy | This document; Thomas's decisions | none |
-| 1 | zam-os/zam | ADR that amends 2026-10-19 (way out, link source, "Aufgenommen"), 2026-11-21 (paused foundations) and possibly 2026-11-25; kernel: the learning path record, link choice, pause and return, `uses_atoms` in zam-core; release | none |
-| 2 | zam-academy | Pin that zam-core; the CI checks above; an AGENTS.md section "Bind before you duplicate"; a test template for bindings | none |
+| 0 | both | This document and the ADR; Thomas's decisions | none |
+| 1 | zam-os/zam | The ADR's delivery steps 1 to 4: the learning path record, removal with pause and return, the link resolver, `uses_atoms` in zam-core and its release | none |
+| 2 | zam-academy | Pin that zam-core; the CI checks of Part A; an AGENTS.md section "Bind before you duplicate"; a test template for bindings | none |
 | 3 | zam-academy | New packages bind existing atoms where their lessons teach them; existing packages add bindings where a lesson teaches another package's atom and no duplicate exists, such as a "Wiederholung aus M8" lesson | one package per PR |
 | 4 | zam-academy | Merge chosen published duplicates with `replaces` | only pairs Thomas names |
 | 5 | zam-academy | Coverage in the `rows` form for the 13 packages that lack it, or a manual check list for them | those 13 packages |
 | 6 | zam-academy | `scripts/curriculum-check.mjs`, the `academy.json` fields `school_year`, `curriculum` and `curriculum_changes`, and the registry test; shared tooling, own PR | none |
-| 7 | zam-os/zam | The binding's curriculum version in zam-core; the school-year selector and the markers in Studio, Mobile and on the map | none |
+| 7 | zam-os/zam | The ADR's delivery step 5: `curriculum_version` in zam-core, the school-year selector and the markers | none |
 | 8 | zam-academy | The first yearly check, before 1 August 2027; adapted packages (C3) for the plans that changed | per changed plan |
 
 The legacy `de-by` atoms are gone before step 3, so no step interacts with
@@ -578,20 +435,15 @@ them. Steps 5 to 7 must be done before the first yearly check.
 
 **Easier**
 
-- The link follows what the learner chose, and a school change moves it to
-  the new school without a setting.
-- A learner can leave a package without losing what they learned there, and
-  the knowledge comes back with its history when a later package binds it.
 - New packages reuse reviewed cards instead of writing duplicates.
-- The current curriculum is explicit for every school year, and a missing
-  adapted package is visible instead of silent.
 - A topic that moves to another grade keeps its cards and every learner's
   history.
+- The current curriculum is explicit for every school year, and a missing
+  adapted package is visible instead of silent.
 
 **Harder**
 
-- ZAM needs a per-learner record of packages, pause and return, and the
-  `uses_atoms` field, before the Academy can share an atom.
+- The Academy can share an atom only after ZAM's steps and the zam-core pin.
 - Every binding needs a content check.
 - An edit to a shared atom concerns every package that binds it.
 - The curriculum check is due every year before 1 August, and every changed
@@ -613,33 +465,19 @@ is a separate change.
 
 ## Open decisions for Thomas
 
-1. **Latest or first.** Is the latest onboarded package the link source,
-   as you tend to?
-2. **Pause on removal.** Do cards that no remaining package binds pause
-   automatically, or does the removal dialog ask whether to keep them
-   active?
-3. **Fallback.** If no onboarded package binds an atom, is it the known
-   package closest to the latest one (recommended), or plain catalog order?
-4. **Binding mechanism.** References with `uses_atoms` (recommended), or
-   identical copies?
-5. **Binding unit.** Single atoms (recommended), or whole cells?
-6. **Who approves a binding.** The package author plus the second-agent
+1. **Who approves a binding.** The package author plus the second-agent
    review (recommended, since no history moves), or you per binding?
-7. **Across academies.** May a private academy's package bind ZAM Academy
-   atoms? ADR 2026-11-25 today forbids reusing public ids; a reference would
-   not rewrite them.
-8. **Published duplicates.** Keep them separate (recommended), or merge
+2. **Published duplicates.** Keep them separate (recommended), or merge
    chosen pairs with `replaces`?
-9. **New curriculum version.** A new package per version that binds the
-   unchanged atoms (C3, recommended), or bindings per version inside one
-   package (C2)?
-10. **Year switch.** A view setting in the Academy browser and on the map
-    (recommended), or a choice stored for the learner?
-11. **Deadline.** Is the yearly check due before 1 August, when the
-    Bavarian school year begins (recommended), or before the first day of
-    school in September?
-12. **A binding's curriculum version.** A new field in zam-core
-    (recommended), or a provider id per version?
+3. **Deadline.** Is the yearly check due before 1 August, when the
+   Bavarian school year begins (recommended), or before the first day of
+   school in September?
+
+The ADR asks the questions that are ZAM's: latest or first onboarded
+package, an automatic pause on removal, the fallback, references or copies,
+single atoms or whole cells, bindings across academies, a new package or
+per-version bindings for a new curriculum version, the year switch, and a
+binding's curriculum version.
 
 ## Status history
 
@@ -654,3 +492,10 @@ is a separate change.
   changes: a yearly curriculum check before 1 August, a new package per
   changed curriculum version, a school-year selector, and a clear marker
   where no adapted package exists.
+- 2026-12-03 — Split at Thomas's request. The learning path record, the
+  link source, removal, `uses_atoms` in zam-core and the curriculum version
+  in ZAM moved to ADR 2026-12-03 in zam-os/zam (PR 504), together with nine
+  of the twelve open decisions. This document keeps the Academy side:
+  authoring and checking bindings (Part A, from Parts 4 and 5), the yearly
+  curriculum check and the `academy.json` fields (Part B, from Part 6), the
+  Academy's migration steps and three open decisions.
