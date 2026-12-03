@@ -62,7 +62,7 @@ const geneLab: LabDefinition = {
 const prenatalLab: LabDefinition = {
 	kind: "prenatal",
 	title: "Untersuchungen vor der Geburt",
-	intro: "Vergleiche Untersuchungen in der Schwangerschaft und was ein Ergebnis bedeutet. Jede Untersuchung ist freiwillig; Ärztinnen und Ärzte beraten vorher und nachher.",
+	intro: "Vergleiche Untersuchungen in der Schwangerschaft und was ein Ergebnis bedeutet. Jede Untersuchung ist freiwillig; vor und nach einer genetischen Untersuchung wird beraten.",
 	params: [select("m", "Untersuchung", PRENATAL.map((p) => p.name)), select("r", "Ergebnis", RESULTS)],
 	readouts: [
 		{ key: "what", label: "Was untersucht wird", emphasis: true, compute: (v) => PRENATAL[v.m].what || "–" },
@@ -324,7 +324,7 @@ export const STAGE_GENETIK = makeStage(
 				"Bei der <strong>Stammbaumanalyse</strong> zeichnet man auf, wer in einer Familie ein Merkmal oder eine Krankheit hat (Kreis: Frau, Quadrat: Mann, ausgefüllt: betroffen). Daraus schließt man, wie das Merkmal vererbt wird und wie hoch das Risiko für Kinder ist. <strong>Grenzen</strong>: Viele Krankheiten lassen sich nicht vorhersagen oder behandeln; ein Ergebnis kann Eltern vor schwere Entscheidungen stellen. Die Diskussion verbindet Wissen mit Werten wie Lebensschutz, Selbstbestimmung und Respekt vor Menschen mit Behinderung.",
 			],
 			example: "Ein Bluttest zeigt ein erhöhtes Risiko für Trisomie 21. Das ist noch keine Diagnose. Die Eltern werden beraten und entscheiden, ob sie eine Fruchtwasseruntersuchung wollen, die sicher Auskunft gibt, aber ein kleines Risiko hat, oder ob sie darauf verzichten.",
-			rule: "Vorgeburtliche Untersuchungen reichen vom risikofreien Ultraschall bis zur genauen, aber riskanteren Fruchtwasseruntersuchung. Sie sind freiwillig, nur zu medizinischen Zwecken erlaubt und immer mit Beratung verbunden. Ein Bluttest liefert Wahrscheinlichkeiten, keine Diagnose.",
+			rule: "Vorgeburtliche Untersuchungen reichen vom risikofreien Ultraschall bis zur genauen, aber riskanteren Fruchtwasseruntersuchung. Sie sind freiwillig. Vorgeburtliche genetische Untersuchungen sind nur zu medizinischen Zwecken erlaubt und immer mit Aufklärung und genetischer Beratung verbunden (Gendiagnostikgesetz). Ein Bluttest liefert Wahrscheinlichkeiten, keine Diagnose.",
 			formulas: [
 				{ name: "Untersuchungen", html: "Ultraschall · Bluttest · Fruchtwasseruntersuchung", quantities: "ohne Risiko · Wahrscheinlichkeit · Diagnose mit kleinem Risiko" },
 				{ name: "Stammbaum", html: "○ Frau · □ Mann · ausgefüllt: betroffen", quantities: "zeigt den Erbgang in einer Familie" },
@@ -335,7 +335,7 @@ export const STAGE_GENETIK = makeStage(
 				choicePool("untersuchungen", "Ultraschall: kein Risiko · Bluttest: Wahrscheinlichkeit · Fruchtwasser: Diagnose", [
 					{ q: "Welche Untersuchung zählt die Chromosomen des Kindes?", right: "die Fruchtwasseruntersuchung", wrong: ["der Ultraschall", "das Abhören der Herztöne"], why: "Sie gewinnt Zellen des Kindes." },
 					{ q: "Welche Untersuchung hat kein Risiko für das Kind?", right: "der Ultraschall", wrong: ["die Fruchtwasseruntersuchung", "keine"], why: "Schallwellen schaden dem Kind nicht." },
-					{ q: "Wer entscheidet, ob eine vorgeburtliche Untersuchung gemacht wird?", right: "die Schwangere nach Aufklärung und Beratung", wrong: ["allein der Arzt", "die Krankenkasse"], why: "Jede Untersuchung ist freiwillig." },
+					{ q: "Wer entscheidet, ob eine vorgeburtliche genetische Untersuchung gemacht wird?", right: "die Schwangere nach Aufklärung und Beratung", wrong: ["allein der Arzt", "die Krankenkasse"], why: "Jede Untersuchung ist freiwillig." },
 				], [
 					{ q: "Warum gibt es ein Recht auf Nichtwissen?", right: "Niemand soll gezwungen werden, Ergebnisse zu erfahren, die er nicht wissen will.", wrong: ["Weil die Ergebnisse geheim sind", "Weil Ärzte nichts sagen dürfen"], why: "Das schützt die Selbstbestimmung." },
 					{ q: "Warum darf das Geschlecht erst nach der 12. Woche mitgeteilt werden?", right: "Damit es kein Grund für einen Schwangerschaftsabbruch wird.", wrong: ["Weil es vorher nicht feststeht", "Weil Ultraschall vorher nicht geht"], why: "So regelt es das Gendiagnostikgesetz." },

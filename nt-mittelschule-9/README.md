@@ -38,7 +38,8 @@ npm run typecheck
 npm test
 npm run build
 npm run package:zip  # release/ZAM-Academy-Natur-und-Technik-9-Mittelschule-offline.zip
-node scripts/check-curriculum.mjs R9.html M9.html   # official pages, fetched with a browser User-Agent
+node scripts/check-curriculum.mjs                   # committed snapshots in tests/fixtures (CI runs this)
+node scripts/check-curriculum.mjs R9.html M9.html   # live pages, fetched with a browser User-Agent
 ```
 
 Version 0.0. Teacher review is open.

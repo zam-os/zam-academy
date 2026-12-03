@@ -47,7 +47,7 @@ The Regelklasse path has 36 lessons. The M path has 47: 35 lessons are shared wi
 
 Each `evidence` text says what the app provides and what stays in class.
 
-`node scripts/check-curriculum.mjs <R9.html> <M9.html>`, run from the package folder, makes two checks:
+Both pages are committed as snapshots in `nt-mittelschule-9/tests/fixtures/`. `node scripts/check-curriculum.mjs`, run from the package folder, reads these snapshots; CI runs it for every change to the package (`scripts/package-ci.json`). With two arguments, `node scripts/check-curriculum.mjs <R9.html> <M9.html>`, it checks freshly fetched pages instead. Either way it makes two checks:
 
 - the snapshot fingerprints match `curriculum_sha256`;
 - the rows of every section match the official wording and order exactly.

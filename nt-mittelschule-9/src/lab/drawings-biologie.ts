@@ -140,15 +140,17 @@ const CHROMS: Array<[number, string]> = [
 	[10, "nt-chrom-b"],
 ];
 
-function threads(cx: number, cy: number): string {
-	return CHROMS.map(([len, cls], i) => path(`M${cx - 30 + i * 18} ${cy - 18} q10 ${len} -4 ${len + 10} t6 ${len}`, cls + " thin")).join("");
+/** Loose chromosome threads in a nucleus; doubled: each thread copied into two chromatids lying side by side. */
+function threads(cx: number, cy: number, doubled = false): string {
+	const thread = (x: number, len: number, cls: string) => path(`M${x} ${cy - 18} q10 ${len} -4 ${len + 10} t6 ${len}`, cls + " thin");
+	return CHROMS.map(([len, cls], i) => thread(cx - 30 + i * 18, len, cls) + (doubled ? thread(cx - 25 + i * 18, len, cls) : "")).join("");
 }
 
 export function mitosisDrawing(v: LabValues): string {
 	const ph = v.phase;
 	let body = "";
 	const poles = (dx: number) => circle(260 - dx, 166, 5, "ph-dot") + circle(260 + dx, 166, 5, "ph-dot");
-	if (ph === 0) body = ellipse(260, 166, 150, 106, "ch-cell-plasma") + ellipse(260, 166, 150, 106, "ch-cell-membrane") + circle(260, 166, 62, "nt-nucleus") + threads(260, 160);
+	if (ph === 0) body = ellipse(260, 166, 150, 106, "ch-cell-plasma") + ellipse(260, 166, 150, 106, "ch-cell-membrane") + circle(260, 166, 62, "nt-nucleus") + threads(260, 160, true);
 	else if (ph === 1)
 		body =
 			ellipse(260, 166, 150, 106, "ch-cell-plasma") +

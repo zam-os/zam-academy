@@ -36,7 +36,7 @@ const biogasLab: LabDefinition = {
 const equationLab: LabDefinition = {
 	kind: "methane-equation",
 	title: "Methan verbrennen: Teilchen zählen",
-	intro: "Lege Methan- und Sauerstoffmoleküle bereit. Jedes Methanmolekül braucht zwei Sauerstoffmoleküle. In Wirklichkeit entsteht bei Sauerstoffmangel auch giftiges Kohlenstoffmonooxid; das Modell zeigt nur, was vollständig verbrennt.",
+	intro: "Lege Methan- und Sauerstoffmoleküle bereit. Jedes Methanmolekül braucht zwei Sauerstoffmoleküle. In Wirklichkeit entsteht bei Sauerstoffmangel auch giftiges Kohlenstoffmonoxid; das Modell zeigt nur, was vollständig verbrennt.",
 	params: [slider("m", "Methanmoleküle (CH₄)", 1, 4, 1, ""), slider("o", "Sauerstoffmoleküle (O₂)", 1, 8, 1, "")],
 	readouts: [
 		{ key: "burnt", label: "vollständig verbrannte Methanmoleküle", digits: 0, emphasis: true, compute: (v) => methaneBurn(v.m, v.o).burnt },
@@ -247,7 +247,7 @@ export const STAGE_KOHLENWASSERSTOFFE = makeStage(
 				], [
 					{ q: "Welche Gleichung ist richtig ausgeglichen?", right: "CH₄ + 2 O₂ → CO₂ + 2 H₂O", wrong: ["CH₄ + O₂ → CO₂ + H₂O", "CH₄ + 2 O₂ → CO₂ + H₂O"], why: "Nur dort stimmen C, H und O auf beiden Seiten." },
 					{ q: "Warum muss eine Reaktionsgleichung ausgeglichen sein?", right: "Bei Reaktionen gehen keine Atome verloren und es entstehen keine neuen.", wrong: ["Damit sie schöner aussieht", "Weil Moleküle immer paarweise auftreten"], why: "Die Masse bleibt erhalten." },
-					{ q: "Was entsteht, wenn zu wenig Sauerstoff für die vollständige Verbrennung da ist?", right: "Auch giftiges Kohlenstoffmonooxid und Ruß", wrong: ["Nur mehr Wasser", "Reiner Sauerstoff"], why: "Darum brauchen Gasthermen Luftzufuhr und Wartung." },
+					{ q: "Was entsteht, wenn zu wenig Sauerstoff für die vollständige Verbrennung da ist?", right: "Auch giftiges Kohlenstoffmonoxid und Ruß", wrong: ["Nur mehr Wasser", "Reiner Sauerstoff"], why: "Darum brauchen Gasthermen Luftzufuhr und Wartung." },
 				]),
 				choicePool("atome-zaehlen", "Zähle jede Atomsorte links und rechts.", [
 					{ q: "Wie viele Atome hat ein Methanmolekül?", right: "5", wrong: ["4", "2"], why: "1 C-Atom und 4 H-Atome." },

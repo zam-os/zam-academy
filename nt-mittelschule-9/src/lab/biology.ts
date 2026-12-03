@@ -28,7 +28,7 @@ export function organelleRate(organelle: number, light: number): number {
 }
 
 export const MITOSIS_PHASES = [
-	{ name: "Interphase", text: "Der Zellkern ist intakt. Jedes Chromosom wird verdoppelt: Danach besteht es aus zwei gleichen Chromatiden." },
+	{ name: "Interphase", text: "Der Zellkern ist intakt, die Chromosomen liegen als lange, dünne Fäden vor. Jedes Chromosom wird verdoppelt: Am Ende der Interphase besteht es aus zwei gleichen Chromatiden." },
 	{ name: "Prophase", text: "Die Chromosomen verdichten sich und werden sichtbar. Die Kernhülle löst sich auf, Spindelfasern bilden sich." },
 	{ name: "Metaphase", text: "Die Chromosomen ordnen sich in der Mitte der Zelle (Äquatorialebene) an." },
 	{ name: "Anaphase", text: "Die Spindelfasern ziehen die beiden Chromatiden jedes Chromosoms zu den entgegengesetzten Polen." },
@@ -36,12 +36,15 @@ export const MITOSIS_PHASES = [
 	{ name: "zwei Tochterzellen", text: "Zwei Zellen mit genau demselben Erbgut wie die Mutterzelle." },
 ] as const;
 
-/** Chromosomes of the model cell (4) per cell and chromatids per chromosome in each phase. */
+/**
+ * Chromosomes of the model cell (4) per cell and chromatids per chromosome in each phase.
+ * Phase 0 shows the end of the interphase, after the DNA has been copied: two chromatids.
+ */
 export function mitosisCounts(phase: number): { cells: number; chromosomes: number; chromatids: number } {
 	if (phase >= 5) return { cells: 2, chromosomes: 4, chromatids: 1 };
 	if (phase === 4) return { cells: 1, chromosomes: 8, chromatids: 1 };
 	if (phase === 3) return { cells: 1, chromosomes: 8, chromatids: 1 };
-	return { cells: 1, chromosomes: 4, chromatids: phase === 0 ? 1 : 2 };
+	return { cells: 1, chromosomes: 4, chromatids: 2 };
 }
 
 export const SPERM = ["Spermium wählen", "Spermium mit X-Chromosom", "Spermium mit Y-Chromosom"] as const;

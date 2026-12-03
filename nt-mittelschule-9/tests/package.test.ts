@@ -6,7 +6,7 @@ import { ALL_LESSONS, STAGES, continuationLesson, lessonsForTrack, nextLesson, p
 import { checkTask, wrongAnswerHint } from "../src/exercises/checker";
 import { fmt } from "../src/exercises/format";
 import { createRng } from "../src/exercises/rng";
-import { cross, haemophiliaRisk, mitosisCounts, mutate, retention, rulerTime } from "../src/lab/biology";
+import { MITOSIS_PHASES, cross, haemophiliaRisk, mitosisCounts, mutate, retention, rulerTime } from "../src/lab/biology";
 import {
 	alcoholGrams,
 	alkaneFormula,
@@ -255,6 +255,10 @@ describe("biology models", () => {
 
 	it("ends mitosis with two cells and keeps spaced repetition ahead", () => {
 		expect(mitosisCounts(0).cells).toBe(1);
+		// The interphase text ends with doubled chromosomes; the readout must say the same.
+		expect(MITOSIS_PHASES[0].text).toContain("zwei gleichen Chromatiden");
+		expect(mitosisCounts(0).chromatids).toBe(2);
+		expect(mitosisCounts(3).chromatids).toBe(1);
 		expect(mitosisCounts(5).cells).toBe(2);
 		expect(retention(0, 4, 1, 0)).toBe(0);
 		expect(retention(1, 4, 1, 30)).toBeGreaterThan(retention(1, 4, 0, 30));
@@ -296,6 +300,25 @@ describe("physics models", () => {
 		expect(alarmOn(20, 500)).toBe(true);
 		expect(baseVoltage(100, 500)).toBeCloseTo(0.17, 2);
 		expect(alarmOn(100, 500)).toBe(false);
+	});
+});
+
+describe("subject wording", () => {
+	it("avoids the errors found in review", () => {
+		const tasks = ALL_LESSONS.flatMap((lesson) =>
+			lesson.exercises.flatMap((generator) =>
+				[1, 2].flatMap((level) => Array.from({ length: 40 }, (_s, seed) => JSON.stringify(generator.make(createRng(seed + 1), level as 1 | 2)))),
+			),
+		);
+		const text = ALL_LESSONS.map((lesson) => JSON.stringify({ ...lesson, exercises: undefined, lab: { ...lesson.lab, goals: lesson.lab.goals.map((g) => g.text) } }))
+			.concat(tasks)
+			.join(" ");
+		expect(text).not.toMatch(/monooxid/i); // Kohlenstoffmonoxid
+		expect(text).not.toMatch(/Zungenroll|Ohrläppchen/); // no reliable single-gene traits
+		// The Gendiagnostikgesetz binds genetic prenatal tests, not every ultrasound scan.
+		const prenatal = ALL_LESSONS.find((lesson) => lesson.id === "humangenetik")!;
+		expect(prenatal.explanationHtml).not.toContain("nur zu medizinischen Zwecken erlaubt und immer mit Beratung verbunden");
+		expect(prenatal.explanationHtml).toContain("Vorgeburtliche genetische Untersuchungen sind nur zu medizinischen Zwecken erlaubt");
 	});
 });
 
