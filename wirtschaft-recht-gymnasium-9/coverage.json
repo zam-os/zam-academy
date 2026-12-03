@@ -1,0 +1,319 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/wirtschaft-und-recht",
+  "checked": "2026-12-02",
+  "curriculum_sha256": "5dc2452daa693beadd39f7ed68325cb38987cf850a54748cb6539440a96c8d3a",
+  "areas": [
+    {
+      "lb": "1",
+      "hours": 14
+    },
+    {
+      "lb": "2",
+      "hours": 42
+    },
+    {
+      "lb": "2.1",
+      "hours": 18
+    },
+    {
+      "lb": "2.2",
+      "hours": 24
+    }
+  ],
+  "rows": [
+    {
+      "lb": "1",
+      "track": "WWG",
+      "competence": "analysieren die rechtlichen Konsequenzen ihres Handelns. Dabei sind sie sich des Zustandekommens und der rechtlichen Folgen von Verträgen bewusst.",
+      "lessons": [
+        "kaufvertrag",
+        "besitz-eigentum"
+      ],
+      "status": "implemented",
+      "evidence": "Offer and acceptance, purchase obligations and separate performance are explained and applied to two timelines and a counteroffer."
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "competence": "nehmen bei Kaufhandlungen des täglichen Lebens ihre rechtlichen Handlungsmöglichkeiten als beschränkt Geschäftsfähige wahr.",
+      "lessons": [
+        "geschaeftsfaehigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Learners distinguish consent and complete payment and test their effects on the validity of an everyday purchase."
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "competence": "sind sich in konkreten Problemsituationen beim Kauf passender Rechte als Verbraucher bewusst und kommunizieren diese gegenüber dem Verkäufer situationsgerecht.",
+      "lessons": [
+        "sachmangel",
+        "widerruf-beweislast"
+      ],
+      "status": "implemented",
+      "evidence": "Defect and withdrawal cases lead to a recipient, the next legal step and a written message requesting repair."
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "competence": "wenden Rechtsnormen auf konkrete Sachverhalte an. Dazu analysieren sie Rechtsnormen, ggf. in vereinfachter Form, indem sie Tatbestandsmerkmale sowie Rechtsfolgen strukturiert herausarbeiten.",
+      "lessons": [
+        "geschaeftsfaehigkeit",
+        "rechtsnorm"
+      ],
+      "status": "implemented",
+      "evidence": "The model and written work compare the facts with the simplified elements of a legal rule and derive the legal consequence."
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "competence": "analysieren rechtliche Rahmenbedingungen im Hinblick auf zentrale Funktionen des Rechts.",
+      "lessons": [
+        "rechtsnorm",
+        "sachmangel"
+      ],
+      "status": "implemented",
+      "evidence": "The Ratenkauf and pump cases explain protection, legal certainty and dispute resolution."
+    },
+    {
+      "lb": "2.1",
+      "track": "WWG",
+      "competence": "stellen im Rahmen eines Projekts zur Entwicklung eines eigenen Geschäftsmodells wesentliche Elemente eines erfolgreichen Unternehmens systematisch dar. Dabei identifizieren sie den Kernprozess und vollziehen grundlegende unternehmerische Entscheidungen nach.",
+      "lessons": [
+        "geschaeftsidee",
+        "kernprozess",
+        "standort-marketing",
+        "preiskalkulation",
+        "kapitalbedarf",
+        "rechtsform",
+        "projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "The Radklar model links customer need, fulfilment, pricing, marketing, location, finance and legal form. The lessons and project brief prepare learners to build their own model in a real project."
+    },
+    {
+      "lb": "2.1",
+      "track": "WWG",
+      "competence": "wenden im Team grundlegende Methoden des Projektmanagements ergebnisorientiert an. Dabei setzen sie digitale Medien bedarfsgerecht ein.",
+      "lessons": [
+        "projektmanagement"
+      ],
+      "status": "supported",
+      "evidence": "The project brief and workshop model goals, responsibilities, dependencies, shared digital documentation, presentation and evaluation. The class carries out the teamwork and presentation."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "erstellen eine vereinfachte Bilanz, indem sie Vermögenswerte und Kapitalquellen gegenüberstellen.",
+      "lessons": [
+        "bilanzaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "Worked and generated examples align assets and sources of capital and calculate the missing amounts."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "stellen die Auswirkungen von einfachen Geschäftsvorfällen auf die Bilanz dar. Dabei gewinnen sie einen Überblick über das System der doppelten Buchführung.",
+      "lessons": [
+        "bilanzveraenderungen",
+        "bestandskonten"
+      ],
+      "status": "implemented",
+      "evidence": "The balance sheet model shows all four transaction patterns. Booking cases match Soll and Haben against both affected accounts."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "beschreiben die Auswirkungen von einfachen erfolgswirksamen Geschäftsvorfällen. Dabei ist ihnen bewusst, dass Erfolgskonten Unterkonten des Eigenkapitals sind.",
+      "lessons": [
+        "erfolgskonten"
+      ],
+      "status": "implemented",
+      "evidence": "Learners distinguish cash flows from income and expenses, record transactions without VAT and reason about their equity effect."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "ermitteln den Erfolg eines Unternehmens, indem sie die Aufwendungen und Erträge in der Gewinn- und Verlustrechnung (GuV) gegenüberstellen.",
+      "lessons": [
+        "guv-ergebnis",
+        "erfolgskonten"
+      ],
+      "status": "implemented",
+      "evidence": "The GuV lab, written practice and generated tasks derive gains or losses from revenue and expenses."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "analysieren die Bilanz und die Gewinn- und Verlustrechnung von Unternehmen in vereinfachter Form. Dafür ermitteln sie ausgewählte Kennzahlen und interpretieren diese auch im Hinblick auf branchenspezifische Unterschiede.",
+      "lessons": [
+        "kennzahlen",
+        "branchenvergleich",
+        "bilanzaufbau",
+        "guv-ergebnis"
+      ],
+      "status": "implemented",
+      "evidence": "Learners calculate three ratios and interpret them across example businesses with different cost and asset structures."
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "competence": "stellen Informationen aus der Bilanz und GuV oder deren Entwicklung zielgruppenorientiert mithilfe eines Tabellenkalkulationsprogramms grafisch dar.",
+      "lessons": [
+        "diagramme"
+      ],
+      "status": "supported",
+      "evidence": "Two interactive chart views and a downloadable CSV provide data and guidance. Learners create their own audience-appropriate chart in a spreadsheet application."
+    }
+  ],
+  "contents": [
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Zustandekommen von Verträgen",
+      "lessons": [
+        "kaufvertrag"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Rechte und Pflichten aus dem Kaufvertrag",
+      "lessons": [
+        "kaufvertrag"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Verpflichtungsgeschäft, Erfüllungsgeschäft",
+      "lessons": [
+        "besitz-eigentum"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Abgrenzung von Besitz und Eigentum",
+      "lessons": [
+        "besitz-eigentum"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Stufen der Geschäftsfähigkeit",
+      "lessons": [
+        "geschaeftsfaehigkeit"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "rechtliche Handlungsmöglichkeiten des beschränkt Geschäftsfähigen",
+      "lessons": [
+        "geschaeftsfaehigkeit",
+        "rechtsnorm"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "Überblick über grundlegende Ansprüche bzw. Rechte des Käufers bei Vorliegen eines behebbaren Sachmangels beim Verbrauchsgüterkauf",
+      "lessons": [
+        "sachmangel"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "ausgewählte Verbraucherschutzregelungen, u. a. Beweislastumkehr, Widerrufsrecht",
+      "lessons": [
+        "widerruf-beweislast"
+      ]
+    },
+    {
+      "lb": "1",
+      "track": "WWG",
+      "content": "rechtliche Rahmenbedingungen, z. B. Minderjährigenrecht, Gewährleistungsrecht",
+      "lessons": [
+        "geschaeftsfaehigkeit",
+        "sachmangel",
+        "rechtsnorm"
+      ]
+    },
+    {
+      "lb": "2.1",
+      "track": "WWG",
+      "content": "Elemente eines Geschäftsmodells, z. B. Geschäftsidee, Marktchancen, ausgewählte Marketingmaßnahmen, Preiskalkulation, Standortentscheidung, Wahl der Rechtsform, Ermittlung von Kapitalbedarf und Finanzierungsmöglichkeiten, Organisation der Leistungserstellung",
+      "lessons": [
+        "geschaeftsidee",
+        "kernprozess",
+        "standort-marketing",
+        "preiskalkulation",
+        "kapitalbedarf",
+        "rechtsform"
+      ]
+    },
+    {
+      "lb": "2.1",
+      "track": "WWG",
+      "content": "grundlegende Methoden des Projektmanagements, z. B. Zielformulierung, Struktur- und Ablaufplanung, Projektkommunikation, -dokumentation, -präsentation, -evaluation",
+      "lessons": [
+        "projektmanagement"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Aufbau einer Bilanz: Mittelverwendung (Aktiva), Mittelherkunft (Passiva), Anlage-, Umlaufvermögen, Eigen-, Fremdkapital, Gliederung nach Liquidität bzw. Fristigkeit",
+      "lessons": [
+        "bilanzaufbau"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Bilanzveränderungen: Aktiv-, Passivtausch, Bilanzverlängerung, -verkürzung",
+      "lessons": [
+        "bilanzveraenderungen"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Bestandskonten; Erfolgskonten als Unterkonten des Eigenkapitals, u. a. Material-, Personalaufwand, Abschreibungen, Umsatzerlöse",
+      "lessons": [
+        "bestandskonten",
+        "erfolgskonten"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Gewinn- und Verlustrechnung",
+      "lessons": [
+        "guv-ergebnis"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Kennzahlen: Eigenkapitalquote, Eigenkapitalrentabilität, Umsatzrentabilität",
+      "lessons": [
+        "kennzahlen",
+        "branchenvergleich"
+      ]
+    },
+    {
+      "lb": "2.2",
+      "track": "WWG",
+      "content": "Tabellenkalkulationsprogramm: Diagramme",
+      "lessons": [
+        "diagramme"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}
