@@ -1,0 +1,202 @@
+[
+  {
+    "id": "te-technikeinsatz-vergleichen",
+    "lb": 6,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 6 · R9 & M9",
+    "title": "Technische Verfahren und Ausstattung im Projekt vergleichen",
+    "intro": "Im Projekt stellt sich oft die Frage: Machen wir es von Hand oder mit Maschine, mieten oder kaufen wir das Gerät? Du vergleichst Verfahren nach Zeit, Kosten, Qualität und Sicherheit.",
+    "paragraphs": [
+      "Ein technisches Verfahren beschreibt, wie eine Arbeit ausgeführt wird, etwa Streichen mit Rolle oder mit Farbsprühgerät, Sägen mit Handsäge oder Kreissäge. Technische Ausstattung sind die Geräte und Maschinen dafür. Für einen fairen Vergleich legst du Kriterien fest: Zeitbedarf einschließlich Vorbereitung und Reinigung, Kosten für Gerät, Material und Energie, Qualität des Ergebnisses, Sicherheit und nötiges Können sowie Umweltfolgen wie Farbnebel oder Lärm. Ob sich ein Gerät lohnt, hängt oft von der Menge ab: Bei kleinen Flächen frisst die Vorbereitung den Zeitvorteil auf. Bei der Frage Mieten oder Kaufen rechnest du aus, ab wie vielen Tagen der Kauf günstiger ist.",
+      "Beispiel im Lernmodell: Ein Team streicht Wände. Mit der Rolle schafft es 10 m² pro Stunde, mit dem Farbsprühgerät 40 m² pro Stunde, braucht aber 2 Stunden zum Abkleben und Reinigen; dazu kommen 45 € Miete pro Tag und 30 % Farbverlust durch Sprühnebel bei 0,60 € Farbe je m². Bei 40 m²: Rolle 4 Stunden und 24 € Farbe, Sprühgerät 1 + 2 = 3 Stunden und 40 · 0,60 € · 1,3 + 45 € = 76,20 €. Das Gerät spart 1 Stunde für 52,20 € Mehrkosten. Bei 80 m²: Rolle 8 Stunden, Sprühgerät 4 Stunden; es spart 4 Stunden für 59,40 € mehr. Kaufen statt mieten lohnt sich bei 299 € Kaufpreis erst ab 299 : 45 ≈ 6,64, also ab 7 Miettagen."
+    ],
+    "takeaway": "Technische Verfahren vergleichst du nach Zeit, Kosten, Qualität, Sicherheit und Umwelt; Maschinen lohnen sich oft erst bei großen Mengen, und Kaufen lohnt ab Kaufpreis geteilt durch Miete pro Tag.",
+    "sourceIds": ["lpr", "lpm", "dguv"],
+    "quiz": {
+      "question": "Ein Gerät kostet 240 € zum Kaufen oder 30 € Miete pro Tag. Ab wie vielen Nutzungstagen lohnt sich der Kauf?",
+      "answer": "Ab 8 Tagen.",
+      "wrong": [
+        "Ab 30 Tagen.",
+        "Sofort, weil Kaufen immer günstiger ist."
+      ],
+      "explanation": "240 : 30 = 8. Bei 8 Tagen kosten Miete und Kauf gleich viel, ab dem 9. Tag spart der Kauf. Außerdem kommen beim Kauf Lagerung und Wartung hinzu, bei seltener Nutzung ist Mieten oft besser."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Von Hand oder mit Maschine?",
+      "instruction": "Entscheide, welches Verfahren im Projekt sinnvoller ist.",
+      "categories": ["Von Hand", "Mit Maschine"],
+      "entries": [
+        { "text": "Eine kleine Wandfläche von 6 m² nachstreichen.", "target": 0, "feedback": "Bei kleinen Flächen lohnt sich der Aufbau des Sprühgeräts nicht." },
+        { "text": "Für den Schulflohmarkt 120 gleiche Holzschilder zusägen.", "target": 1, "feedback": "Bei vielen gleichen Teilen spart die Maschine viel Zeit." },
+        { "text": "Eine einzige Ecke einer Leiste abschrägen.", "target": 0, "feedback": "Ein Arbeitsgang lohnt kein Einrichten der Maschine." },
+        { "text": "Alle Wände eines 20‑m²‑Zimmers streichen, das leer geräumt ist.", "target": 1, "feedback": "Große, leere Flächen eignen sich für das Sprühgerät." },
+        { "text": "Feine Verzierungen an einem Geschenk gravieren, nur ein Stück.", "target": 0, "feedback": "Ein Einzelstück mit viel Gefühl gelingt oft besser von Hand." }
+      ],
+      "conclusion": "Maschinen sparen Zeit bei Menge und Wiederholung; bei kleinen Einzelarbeiten kostet ihr Aufbau mehr, als er bringt."
+    },
+    "practice": "rentOrBuy",
+    "lab": "toolCompare",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Bohrhammer kostet 180 € oder 25 € Miete pro Tag. Ihr braucht ihn für 3 Tage. Was ist günstiger, und ab wie vielen Tagen würde sich der Kauf lohnen?",
+        "hints": [
+          "Mietkosten = 25 € · Tage.",
+          "Grenze = Kaufpreis : Miete pro Tag."
+        ],
+        "model": "Miete für 3 Tage: 3 · 25 € = 75 €, deutlich günstiger als 180 €. Grenze: 180 : 25 = 7,2, also lohnt sich der Kauf erst ab 8 Tagen.",
+        "criteria": [
+          "Du berechnest die Mietkosten.",
+          "Du vergleichst mit dem Kaufpreis.",
+          "Du berechnest die Grenze und rundest auf."
+        ]
+      },
+      "2": {
+        "prompt": "Für euer Projekt sollen 25 Hocker gebaut werden. Vergleiche das Zusägen der Sitzflächen mit Handsäge und mit Tischkreissäge nach mindestens vier Kriterien und bewerte, welches Verfahren ihr einsetzt.",
+        "hints": [
+          "Zeit, Genauigkeit, Sicherheit, Können, Lärm.",
+          "Wer darf in der Schule an welche Maschine?"
+        ],
+        "model": "Zeit: Mit der Handsäge brauchen wir für 25 Sitzflächen etwa 5 Stunden, mit der Kreissäge etwa 1 Stunde plus Einrichten. Genauigkeit: Die Kreissäge schneidet gerade und gleichmäßig, von Hand gibt es Abweichungen. Sicherheit: Die Kreissäge ist gefährlich und darf nur unter Aufsicht der Lehrkraft und mit Einweisung bedient werden. Lärm: Die Maschine braucht Gehörschutz. Wir setzen die Kreissäge ein, weil 25 gleiche Teile viel Zeit sparen und genauer werden; die Lehrkraft sägt oder beaufsichtigt, wir übernehmen Anzeichnen und Schleifen.",
+        "criteria": [
+          "Du vergleichst nach mindestens vier Kriterien.",
+          "Du berücksichtigst die Sicherheit.",
+          "Deine Bewertung ist begründet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "te-grenzen-machbarkeit",
+    "lb": 6,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 6 · R9 & M9",
+    "title": "Technikeinsatz bewerten: Grenzen der Machbarkeit",
+    "intro": "Nicht alles, was technisch möglich ist, ist im Projekt auch sinnvoll oder erlaubt. Du bewertest, wo Zeit, Geld, Können, Sicherheit, Ausstattung oder Umwelt Grenzen setzen.",
+    "paragraphs": [
+      "Bei jeder Entscheidung über Technik im Projekt prüfst du sechs Grenzen der Machbarkeit: Zeit (Reicht die Projektzeit für Aufbau, Arbeit und Reinigung?), Kosten (Passt das Gerät ins Budget?), Können (Hat jemand die nötige Einweisung oder Erfahrung?), Sicherheit und Vorschriften (Dürfen Schülerinnen und Schüler die Maschine bedienen, welche Schutzausrüstung ist nötig?), Ausstattung (Gibt es Strom, Platz, Absaugung?) und Umwelt (Entstehen Lärm, Staub, Lösungsmittel, Abfall?). Bewerten heißt, nicht nur Vor- und Nachteile aufzuzählen, sondern sie zu gewichten und eine begründete Entscheidung zu treffen. Oft ist ein Kompromiss die beste Lösung, etwa eine einfachere Technik oder die Hilfe eines Profis.",
+      "Beispiel: Eine Klasse möchte für das Projekt Wohnen ein Regal mit einer CNC-Fräse herstellen lassen. Die Schule hat keine eigene Fräse; der Partnerbetrieb würde fräsen, verlangt aber 80 € und hat erst in sechs Wochen Zeit. Die Projektzeit beträgt acht Wochen. Die Klasse bewertet: Zeit knapp, Kosten über dem Budget von 50 €, Können nicht vorhanden, Sicherheit unproblematisch, weil der Betrieb fräst. Sie entscheidet sich, die Teile mit der Stichsäge unter Aufsicht selbst zu sägen und nur die Rückwand beim Betrieb zuschneiden zu lassen; das kostet 15 € und ist nach zwei Wochen fertig."
+    ],
+    "takeaway": "Technikeinsatz bewertest du an den Grenzen Zeit, Kosten, Können, Sicherheit und Vorschriften, Ausstattung und Umwelt; eine gute Entscheidung gewichtet sie und findet notfalls einen Kompromiss.",
+    "sourceIds": ["lpr", "lpm", "dguv", "uba"],
+    "quiz": {
+      "question": "Welche Grenze der Machbarkeit ist betroffen, wenn niemand in der Klasse in eine Maschine eingewiesen ist?",
+      "answer": "Das Können, und damit auch die Sicherheit.",
+      "wrong": [
+        "Nur die Kosten.",
+        "Die Umwelt."
+      ],
+      "explanation": "Ohne Einweisung fehlt das Können, eine Maschine sicher zu bedienen. Deshalb darf sie nicht benutzt werden, bis eine Einweisung erfolgt ist oder eine Fachkraft die Arbeit übernimmt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Grenze?",
+      "instruction": "Ordne jedes Problem der Grenze der Machbarkeit zu, die es betrifft.",
+      "categories": ["Zeit und Kosten", "Können und Sicherheit", "Ausstattung und Umwelt"],
+      "entries": [
+        { "text": "Der Laserschneider kostet 40 € Nutzungsgebühr, das Budget ist fast aufgebraucht.", "target": 0, "feedback": "Ein Budgetproblem betrifft die Kosten." },
+        { "text": "Die Kreissäge darf nur von der Lehrkraft bedient werden.", "target": 1, "feedback": "Vorschriften zur Sicherheit begrenzen den Einsatz." },
+        { "text": "Im Werkraum gibt es keine Absaugung für Schleifstaub.", "target": 2, "feedback": "Fehlende Ausstattung betrifft auch die Gesundheit." },
+        { "text": "Das Lackieren mit Sprühdose belastet die Luft mit Lösungsmitteln.", "target": 2, "feedback": "Umweltfolgen des Verfahrens." },
+        { "text": "Bis zur Präsentation bleiben nur noch drei Projektstunden.", "target": 0, "feedback": "Die Zeit wird knapp." },
+        { "text": "Niemand im Team kann die 3D-Druck-Software bedienen.", "target": 1, "feedback": "Es fehlt das Können." }
+      ],
+      "conclusion": "Wer die Grenzen früh erkennt, plant eine machbare Lösung statt eine, die am Ende scheitert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe den Plan „Wir schweißen ein Metallgestell für einen Tisch“ an den sechs Grenzen der Machbarkeit eines Schulprojekts und entscheide, ob er umsetzbar ist.",
+        "hints": [
+          "Zeit, Kosten, Können, Sicherheit, Ausstattung, Umwelt.",
+          "Gibt es eine einfachere Alternative?"
+        ],
+        "model": "Zeit: Schweißen lernen und ausführen dauert lange. Kosten: Material ist bezahlbar, ein Schweißgerät hat die Schule nicht. Können: niemand ist ausgebildet. Sicherheit: Schweißen erfordert Schutzkleidung, Schutzschild und Fachaufsicht. Ausstattung: keine Absaugung und kein Schweißplatz. Umwelt: Rauch entsteht. Der Plan ist so nicht umsetzbar. Alternative: Ein Gestell aus Holz oder ein Steckgestell aus Metallrohren mit Verbindern; oder ein Partnerbetrieb schweißt, und wir gestalten die Tischplatte.",
+        "criteria": [
+          "Du prüfst alle sechs Grenzen.",
+          "Deine Entscheidung ist begründet.",
+          "Du schlägst eine machbare Alternative vor."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Mitschüler schlägt vor, die Projektplakate statt von Hand mit einem Großformatdrucker der Partnerfirma zu drucken. Bewerte den Technikeinsatz mit gewichteten Kriterien und triff eine Entscheidung.",
+        "hints": [
+          "Lege Gewichte fest, die zusammen 100 % ergeben.",
+          "Bewerte beide Verfahren mit Punkten."
+        ],
+        "model": "Kriterien und Gewichte: Qualität 30 %, Kosten 30 %, Zeit 20 %, eigene Leistung 20 %. Druck: Qualität 5, Kosten 2 (60 € für vier Plakate), Zeit 4, eigene Leistung 2; Nutzwert 1,5 + 0,6 + 0,8 + 0,4 = 3,3. Von Hand: Qualität 3, Kosten 5, Zeit 2, eigene Leistung 5; Nutzwert 0,9 + 1,5 + 0,4 + 1 = 3,8. Wir gestalten die Plakate von Hand, lassen aber das Titelplakat drucken, weil es bei der Präsentation am meisten wirkt und so nur 15 € kostet.",
+        "criteria": [
+          "Du gewichtest Kriterien sinnvoll.",
+          "Du bewertest beide Verfahren nachvollziehbar.",
+          "Du triffst eine begründete Entscheidung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "te-qualitaetskontrolle-testverfahren",
+    "lb": 6,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 6 · M9",
+    "title": "Qualitätskontrolle und professionelle Testverfahren",
+    "intro": "Du vergleichst die Technik deines Projekts mit Realsituationen in Unternehmen: Wie prüfen Betriebe, ob ihre Produkte stimmen, und wie arbeiten professionelle Testinstitute?",
+    "paragraphs": [
+      "In der Produktion legt ein Unternehmen für jedes Merkmal einen Sollwert und eine Toleranz fest, z. B. 500 g Füllmenge mit ± 5 g. Weil nicht jedes Teil einzeln geprüft werden kann, zieht es regelmäßig Stichproben. Liegen Teile außerhalb der Toleranz, sind sie Ausschuss: Ausschussquote = fehlerhafte Teile : geprüfte Teile · 100 %. Steigt die Quote, wird die Maschine nachgestellt; Messgeräte werden regelmäßig kalibriert und Ergebnisse dokumentiert. Professionelle Testinstitute arbeiten nach festen Prüfprogrammen, oft angelehnt an Normen, mit Prüfständen, Laboren, anonymen Einkäufen und vielen Wiederholungen. Im Schulprojekt fehlen Prüfgeräte und Zeit, deshalb sind eure Tests einfacher; das Prinzip gleicher Bedingungen und nachvollziehbarer Bewertung ist aber dasselbe.",
+      "Beispiel im Lernmodell: Eine Müslifabrik füllt Packungen mit Sollwert 500 g ab, Toleranz ± 5 g. Die Maschine ist auf 496 g eingestellt und streut stark. In einer Stichprobe von 20 Packungen liegen 8 außerhalb von 495 g bis 505 g: 8 : 20 · 100 % = 40 % Ausschuss. Die Technikerin stellt den Sollwert auf 500 g und lässt die Dosierung warten, sodass die Streuung kleiner wird. In der nächsten Stichprobe liegt nur noch 1 Packung außerhalb: 1 : 20 · 100 % = 5 %. Euer Schultest von Kopfhörern hat dagegen nur drei Produkte und je eine Messung; ein Institut misst jedes Modell mehrfach unter Laborbedingungen."
+    ],
+    "takeaway": "Unternehmen prüfen Qualität mit Sollwert, Toleranz und Stichproben und berechnen die Ausschussquote; professionelle Tests nutzen feste Prüfprogramme, Prüfstände und viele Wiederholungen, während Schultests einfacher bleiben.",
+    "sourceIds": ["lpm", "dguv"],
+    "quiz": {
+      "question": "Von 50 geprüften Teilen sind 3 fehlerhaft. Wie hoch ist die Ausschussquote?",
+      "answer": "6 %.",
+      "wrong": [
+        "3 %.",
+        "16,67 %."
+      ],
+      "explanation": "Ausschussquote = 3 : 50 · 100 % = 6 %. Die 3 % entstehen, wenn man die Anzahl einfach als Prozent liest; 16,67 % entstehen, wenn man die Zahlen vertauscht und 50 : 3 rechnet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Schulprojekt oder Unternehmen?",
+      "instruction": "Entscheide, ob die Beschreibung eher zum Schultest oder zur professionellen Qualitätskontrolle im Unternehmen passt.",
+      "categories": ["Schultest", "Professionelles Verfahren"],
+      "entries": [
+        { "text": "Drei Trinkflaschen werden je einmal auf Dichtheit geprüft.", "target": 0, "feedback": "Wenige Produkte, einzelne Messung: typisch für die Schule." },
+        { "text": "Alle zwei Stunden werden 20 Packungen gewogen und die Werte im System gespeichert.", "target": 1, "feedback": "Regelmäßige Stichproben mit Dokumentation: Unternehmen." },
+        { "text": "Ein Prüfstand öffnet und schließt einen Reißverschluss 10.000‑mal.", "target": 1, "feedback": "Dauertests mit Prüfständen sind professionell." },
+        { "text": "Die Waage wird regelmäßig mit einem Prüfgewicht kalibriert.", "target": 1, "feedback": "Kalibrierte Messgeräte sind Pflicht in der Qualitätssicherung." },
+        { "text": "Die Klasse bewertet Klang nach eigenem Gehör mit Punkten von 1 bis 5.", "target": 0, "feedback": "Subjektive Bewertung ohne Messgerät: Schultest." }
+      ],
+      "conclusion": "Schultests sind vereinfacht, folgen aber denselben Prinzipien: Kriterien, gleiche Bedingungen, Messung und Dokumentation."
+    },
+    "practice": "qualitySample",
+    "lab": "qualityControl",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Bäcker prüft 40 Brötchen, Sollgewicht 60 g, Toleranz ± 3 g. 6 Brötchen wiegen weniger als 57 g oder mehr als 63 g. Berechne die Ausschussquote und nenne eine Maßnahme.",
+        "hints": [
+          "Ausschussquote = fehlerhaft : geprüft · 100 %.",
+          "Was kann man an der Teigteilmaschine ändern?"
+        ],
+        "model": "Ausschussquote: 6 : 40 · 100 % = 15 %. Maßnahme: Die Teigteilmaschine neu einstellen und kontrollieren, ob sie gleichmäßig teilt; danach eine neue Stichprobe wiegen.",
+        "criteria": [
+          "Du berechnest die Quote richtig.",
+          "Du gibst das Ergebnis in Prozent an.",
+          "Deine Maßnahme passt zum Problem."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche euren Projekttest (z. B. von Kopfhörern oder Trinkflaschen) mit dem Vorgehen eines professionellen Testinstituts. Nenne drei Unterschiede und erkläre, wie ihr euren Test einem Profi-Test ähnlicher machen könntet.",
+        "hints": [
+          "Anzahl der Proben, Messgeräte, Wiederholungen, Normen, anonymer Kauf.",
+          "Was ist in der Schule realistisch?"
+        ],
+        "model": "Unterschiede: 1. Das Institut kauft mehrere Exemplare anonym im Handel, wir testen je ein geliehenes Stück. 2. Es misst mit kalibrierten Geräten auf Prüfständen, wir schätzen den Klang nach Gehör. 3. Es wiederholt Messungen oft und dokumentiert nach einem festen Prüfprogramm, wir messen einmal. Verbesserung: Wir messen die Akkulaufzeit dreimal unter gleichen Bedingungen und bilden den Mittelwert, lassen den Klang blind von fünf Personen bewerten und schreiben vorab ein Prüfprotokoll, an das sich alle halten.",
+        "criteria": [
+          "Du nennst drei echte Unterschiede.",
+          "Du vergleichst mit Realsituationen in Unternehmen oder Instituten.",
+          "Deine Verbesserungen sind in der Schule umsetzbar."
+        ]
+      }
+    }
+  }
+]

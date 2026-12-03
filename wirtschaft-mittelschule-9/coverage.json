@@ -1,0 +1,351 @@
+{
+  "curriculum_r": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/regelklasse",
+  "curriculum_m": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/mittlere-reife-klasse",
+  "curriculum_r_sha256": "9edb502ee2b05231cba1f2839b6557e235816b10b3d787ff9f511956ee80ac00",
+  "curriculum_m_sha256": "c05abfe5c44f83cf71ee71f1f2759af84bfaa7d654ff7c50d1d8eecaa180b95d",
+  "checked": "2026-12-03",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "R",
+      "lb": 1,
+      "competence": "bearbeiten eigenständig komplexe Aufgaben im Projekt (z. B. Wohnen, Testen von Waren und Dienstleistungen) in Kooperation mit den berufsorientierenden Wahlpflichtfächern und wenden dabei die Leittextmethode selbständig an.",
+      "lessons": [
+        "pr-projekt-wohnen",
+        "pr-leittext-selbstaendig",
+        "pr-waren-testen"
+      ],
+      "status": "supported",
+      "evidence": "Die App erarbeitet das Projekt Wohnen nach der vollständigen Handlung (Zeitleiste der Phasen, Flächen-, Farb- und Kostenrechnung), die selbständige Leittextmethode mit eigenen Leitfragen, Zeitplan mit Puffer und Selbstkontrolle sowie einen Warentest mit gewichteten Kriterien im Testlabor; die Durchführung im Team und die Kooperation mit den berufsorientierenden Wahlpflichtfächern bleiben im Unterricht."
+    },
+    {
+      "track": "R",
+      "lb": 2,
+      "competence": "leiten aus einer sich durch Tertiarisierung, Globalisierung und neue Techniken wandelnden Arbeitswelt persönliche Konsequenzen für ihr künftiges Berufsleben ab, insbesondere die Forderung nach Mobilität, Flexibilität und lebenslangem Lernen. Sie belegen dadurch, dass Qualifikation ein wichtiger Bestandteil zur Vorbeugung von Arbeitslosigkeit ist.",
+      "lessons": [
+        "ar-tertiarisierung",
+        "ar-globalisierung-technik",
+        "ar-mobilitaet-lebenslanges-lernen",
+        "ar-beschaeftigungsverhaeltnisse",
+        "ar-arbeitslosigkeit-qualifikation"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Lektionen behandeln Tertiarisierung mit Sektoranteilen, Globalisierung und neue Techniken mit dem Automatisierungslabor, Mobilität, Flexibilität und lebenslanges Lernen mit Pendelzeitaufgaben, Beschäftigungsverhältnisse mit Minijob-Grenze und Zeitarbeit (§ 8 Abs. 1a SGB IV, AÜG) sowie Arten der Arbeitslosigkeit und die Arbeitslosenquote mit Qualifikation als Schutz."
+    },
+    {
+      "track": "R",
+      "lb": 3,
+      "competence": "treffen auf der Grundlage eines selbständig dokumentierten und überprüften Berufswahlprozesses eine begründete Berufsentscheidung.",
+      "lessons": [
+        "bo-berufswahlportfolio",
+        "bo-berufsspezifische-taetigkeiten",
+        "bo-aus-weiter-fortbildung",
+        "bo-berufsentscheidung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen führen durch Portfolio, Abgleich von Anforderungs- und eigenem Profil (Passungslabor), Aus-, Weiter- und Fortbildung (§ 1 BBiG) und eine Nutzwertanalyse mit Plan B; den eigenen Berufswahlprozess dokumentieren und die Entscheidung treffen die Lernenden selbst."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "competence": "erkunden selbständig in Kleingruppen einen Betrieb im regionalen Umfeld und präsentieren die Ergebnisse der Betriebserkundung. Sie untersuchen schwerpunktmäßig die betriebliche Grundfunktion bzw. den Geschäftsprozess Verwaltung (z. B. Planung, Organisation, Kontrolle). Sie beantworten an Beispielen personalpolitische Fragen eines Betriebs und erläutern die soziale und ökologische Verantwortung eines Betriebs.",
+      "lessons": [
+        "wi-verwaltung-erkundung",
+        "wi-personalwirtschaft",
+        "wi-soziale-oekologische-verantwortung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen bereiten die Erkundung mit Leitfragen vor, erklären Planung, Organisation und Kontrolle mit Soll-Ist-Vergleich, berechnen Personalbedarf und Personalkosten im Personallabor und unterscheiden soziale und ökologische Verantwortung; die Erkundung eines Betriebs und die Präsentation finden in Kleingruppen statt."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "competence": "erstellen einen Überblick über die Dienstleistungen von Geldinstituten und erfassen so die wirtschaftliche Bedeutung von Geldinstituten, um deren Angebote für eigene Finanzangelegenheiten zu nutzen. Sie simulieren Geschäftsvorgänge des bargeldlosen Zahlungsverkehrs mit aktuellen Verfahren, um Sicherheit für künftige eigene Geschäftsvorgänge im Zahlungsverkehr zu gewinnen.",
+      "lessons": [
+        "wi-geldinstitute",
+        "wi-bargeldloser-zahlungsverkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen ordnen die Dienstleistungen und Arten von Geldinstituten, erklären ihre Mittlerrolle mit dem Zinsüberschuss und simulieren einen Kontomonat mit Überweisung, Dauerauftrag, Lastschrift und Kartenzahlung im Girolabor."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "competence": "vergleichen Chancen und Risiken verschiedener Geldanlagen und Kredite, um eigene Entscheidungen im Umgang mit Finanzmitteln künftig rechtssicher und verantwortungsbewusst zu treffen.",
+      "lessons": [
+        "wi-geldanlagen",
+        "wi-kredite"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen vergleichen Tagesgeld, Festgeld und Fonds nach Sicherheit, Rentabilität und Liquidität mit Zinseszins und Anlagemix-Labor und Ratenkredite und Dispo über effektiven Jahreszins, Rate und Gesamtkosten im Kreditlabor."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "competence": "unterscheiden und beschreiben grundlegende Elemente der sozialen Marktwirtschaft (Arbeitsmarkt, soziale Sicherung, wirtschaftliches Wachstum und Konjunktur, Preisstabilität) und begründen damit die Notwendigkeit des Bestands und der Weiterentwicklung der sozialen Marktwirtschaft. Sie untersuchen dabei einen Teilbereich vertieft.",
+      "lessons": [
+        "wi-soziale-marktwirtschaft",
+        "wi-arbeitsmarkt",
+        "wi-soziale-sicherung",
+        "wi-wachstum-konjunktur",
+        "wi-preisstabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Lektionen behandeln Markt und sozialen Ausgleich mit dem magischen Viereck (§ 1 StabG), den Arbeitsmarkt mit Arbeitslosengeld (§ 149 SGB III), die Sozialversicherung mit dem Umlagelabor, Wachstum und Konjunkturzyklus mit der BIP-Wachstumsrate und Preisstabilität mit Inflationsrate und Kaufkraftlabor; jede Lektion bietet Aufgaben zur Vertiefung eines Teilbereichs."
+    },
+    {
+      "track": "R",
+      "lb": 5,
+      "competence": "leiten ihre Rechte und Pflichten aus den Aussagen des Berufsausbildungsvertrags ab.",
+      "lessons": [
+        "re-ausbildungsvertrag",
+        "re-rechte-pflichten-ausbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen leiten aus den Mindestinhalten nach § 11 BBiG, Probezeit und Kündigung (§§ 20, 22) sowie den Pflichten nach §§ 13 bis 17 BBiG Rechte und Pflichten von Auszubildenden und Betrieben an Fällen ab."
+    },
+    {
+      "track": "R",
+      "lb": 5,
+      "competence": "untersuchen mithilfe von Fallbeispielen die Aussagen des Jugendarbeitsschutzgesetzes und überprüfen sie insbesondere hinsichtlich ihres angestrebten Ausbildungsberufs, um den Wert des Gesetzes für jugendliche Berufstätige zu erfassen.",
+      "lessons": [
+        "re-jugendarbeitsschutz-ausbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion prüft Arbeitszeit, Berufsschule, Pausen, Ruhezeit, Nachtruhe mit Bäckerei-Ausnahme, Fünf-Tage-Woche und Urlaub nach dem JArbSchG an Fallbeispielen und im Wochenplan-Labor."
+    },
+    {
+      "track": "R",
+      "lb": 5,
+      "competence": "planen Geldgeschäfte, indem sie Angebote der Geldinstitute hinsichtlich rechtlicher Bestimmungen für Jugendliche und Erwachsene vergleichen, damit sie diese Geldgeschäfte künftig unter Beachtung gegebener Rechtsnormen tätigen können.",
+      "lessons": [
+        "re-geldgeschaefte-rechtlich"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Kontoangebote und ordnet Geschäfte nach Geschäftsfähigkeit, Zustimmung der Eltern, Taschengeldparagraf, Familiengericht bei Krediten und Basiskonto für Jugendliche und Erwachsene ein."
+    },
+    {
+      "track": "R",
+      "lb": 5,
+      "competence": "beurteilen die Notwendigkeit von Sicherheit und Rechtssicherheit bei Onlinegeschäften und beim Onlinebanking.",
+      "lessons": [
+        "re-onlinegeschaefte-sicherheit"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion beurteilt Widerrufsrecht, Bestellknopf, Fake-Shops, Phishing, Zwei-Faktor-Freigabe, Kartensperre und Haftung bei Onlinegeschäften und Onlinebanking an Fällen."
+    },
+    {
+      "track": "R",
+      "lb": 6,
+      "competence": "vergleichen und bewerten den Einsatz technischer Verfahren oder die Nutzung technischer Ausstattung bei der Durchführung eines Projekts (z. B. Wohnen oder Testen von Waren und Dienstleistungen).",
+      "lessons": [
+        "te-technikeinsatz-vergleichen",
+        "te-grenzen-machbarkeit"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen vergleichen Rolle und Farbsprühgerät nach Zeit, Kosten und Farbverlust im Gerätelabor, rechnen Mieten gegen Kaufen und bewerten Grenzen der Machbarkeit an einem Projektfall; der reale Technikeinsatz im eigenen Projekt findet im Unterricht statt."
+    },
+    {
+      "track": "M",
+      "lb": 1,
+      "competence": "bearbeiten eigenständig komplexe Aufgaben im Projekt (z. B. Wohnen, Testen von Waren und Dienstleistungen) in Kooperation mit den berufsorientierenden Wahlpflichtfächern. Sie wenden dabei die Leittextmethode selbständig an und bringen ggf. eigene Themenvorschläge mit ein.",
+      "lessons": [
+        "pr-projekt-wohnen",
+        "pr-leittext-selbstaendig",
+        "pr-waren-testen",
+        "pr-themenvorschlag"
+      ],
+      "status": "supported",
+      "evidence": "Die App erarbeitet das Projekt Wohnen nach der vollständigen Handlung (Zeitleiste der Phasen, Flächen-, Farb- und Kostenrechnung), die selbständige Leittextmethode mit eigenen Leitfragen, Zeitplan mit Puffer und Selbstkontrolle sowie einen Warentest mit gewichteten Kriterien im Testlabor und prüft eigene Themenvorschläge an vier Kriterien; die Durchführung im Team und die Kooperation mit den berufsorientierenden Wahlpflichtfächern bleiben im Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "competence": "leiten aus einer sich durch Tertiarisierung, Globalisierung und neue Techniken wandelnden Arbeitswelt persönliche Konsequenzen für ihr künftiges Berufsleben ab, insbesondere die Forderung nach Mobilität, Flexibilität und lebenslangem Lernen. Sie schlussfolgern daraus, dass Qualifikation ein wichtiger Bestandteil zur Vorbeugung von Arbeitslosigkeit ist.",
+      "lessons": [
+        "ar-tertiarisierung",
+        "ar-globalisierung-technik",
+        "ar-mobilitaet-lebenslanges-lernen",
+        "ar-beschaeftigungsverhaeltnisse",
+        "ar-arbeitslosigkeit-qualifikation"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Lektionen behandeln Tertiarisierung mit Sektoranteilen, Globalisierung und neue Techniken mit dem Automatisierungslabor, Mobilität, Flexibilität und lebenslanges Lernen mit Pendelzeitaufgaben, Beschäftigungsverhältnisse mit Minijob-Grenze und Zeitarbeit (§ 8 Abs. 1a SGB IV, AÜG) sowie Arten der Arbeitslosigkeit und die Arbeitslosenquote mit Qualifikation als Schutz."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "dokumentieren, reflektieren und verwalten aktuell und selbständig den eigenen Berufswahlprozess auch im Hinblick auf den eigenen Lebensplanentwurf.",
+      "lessons": [
+        "bo-berufswahlportfolio",
+        "bo-lebensplan-startposition"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen zeigen Aufbau, Datierung und Überprüfung des Berufswahlportfolios und den Abgleich mit einem Lebensplanentwurf; das eigene Portfolio führen die Lernenden selbst."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "erproben unter Anleitung in einem mindestens einwöchigen Betriebspraktikum weitere berufliche Tätigkeiten und reflektieren dabei ihren Berufswahlprozess und ihren persönlichen Berufswunsch. Sie halten mit geeigneten Mitteln ihre Erfahrungen und Beobachtungen fest, um anschließend in selbst gewählter Form darüber zu berichten.",
+      "lessons": [
+        "bo-betriebspraktikum-reflexion"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion zeigt Ziele vor dem Praktikum, das Tagesprotokoll und die Reflexion mit der Rückmeldung des Betriebs; das mindestens einwöchige Praktikum und der Bericht finden außerhalb der App statt."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "hinterfragen ihre persönliche Startposition in den Beruf, analysieren dabei mögliche Hindernisse bei der Berufswahl und stellen einen Zusammenhang zwischen eigenem Berufswunsch und Lebensplanentwurf her.",
+      "lessons": [
+        "bo-lebensplan-startposition"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion analysiert die persönliche Startposition, ordnet Hindernisse als selbst beeinflussbar oder von außen kommend ein und verbindet Berufswunsch und Lebensplanentwurf an einem Fallbeispiel."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "nutzen selbständig Angebote der Berufsberatung sowie weitere Möglichkeiten zur Information für die eigene Berufswahl und vergleichen dabei Anforderungs- und Qualifikationsprofile verschiedener Berufe mit ihrem persönlichen Profil. Dafür nutzen sie die Dokumentation ihres Berufswahlprozesses.",
+      "lessons": [
+        "bo-berufsberatung-informationen",
+        "bo-berufsspezifische-taetigkeiten",
+        "bo-berufsentscheidung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen ordnen Berufsberatung, BERUFENET, Check-U, Lehrstellenbörsen und Messen ihren Fragen zu und vergleichen Anforderungsprofile mit dem eigenen Profil im Passungslabor; den Beratungstermin und die eigene Recherche führen die Lernenden selbst durch."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "erstellen eine inhaltlich vollständige Bewerbungsmappe für einen Ausbildungsplatz und erproben Vorstellungsgespräche. Dabei überprüfen sie ihre inhaltliche und organisatorische Vorbereitung sowie ihre persönliche Wirkung (Kleidung, Gestik, Mimik, Sprache) auf andere.",
+      "lessons": [
+        "bo-bewerbungsmappe-ausbildung",
+        "bo-vorstellungsgespraech"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen klären Inhalt und Form einer vollständigen Bewerbung (auch als PDF), planen die Fristen rückwärts und ordnen Beobachtungen zu Kleidung, Gestik, Mimik und Sprache zu; die eigene Mappe und die Rollenspiele entstehen im Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "verschaffen sich einen Überblick über den regionalen Arbeitsmarkt, besonders unter dem Aspekt des mittleren Schulabschlusses.",
+      "lessons": [
+        "bo-regionaler-arbeitsmarkt",
+        "bo-aus-weiter-fortbildung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt Angebot, Nachfrage und die Angebots-Nachfrage-Relation mit Modellzahlen und die Bedeutung des mittleren Schulabschlusses und verlinkt die Daten des BIBB; die Recherche zum eigenen Agenturbezirk bleibt Aufgabe der Lernenden."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "erkunden selbständig in Kleingruppen einen Betrieb im regionalen Umfeld und präsentieren die Ergebnisse der Betriebserkundung in geeigneter Weise. Sie untersuchen schwerpunktmäßig die betriebliche Grundfunktion bzw. den Geschäftsprozess Verwaltung (z. B. Planung, Organisation, Kontrolle). Sie beantworten an Beispielen personalpolitische Fragen eines Betriebs und erläutern die soziale und ökologische Verantwortung eines Betriebs.",
+      "lessons": [
+        "wi-verwaltung-erkundung",
+        "wi-personalwirtschaft",
+        "wi-soziale-oekologische-verantwortung"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen bereiten die Erkundung mit Leitfragen vor, erklären Planung, Organisation und Kontrolle mit Soll-Ist-Vergleich, berechnen Personalbedarf und Personalkosten im Personallabor und unterscheiden soziale und ökologische Verantwortung; die Erkundung eines Betriebs und die Präsentation finden in Kleingruppen statt."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "erstellen einen Überblick über die Dienstleistungen von Geldinstituten und erfassen so die wirtschaftliche Bedeutung von Geldinstituten, um deren Angebote für eigene Finanzangelegenheiten zu nutzen. Sie simulieren Geschäftsvorgänge des bargeldlosen Zahlungsverkehrs mit aktuellen Verfahren, um Sicherheit für künftige eigene Geschäftsvorgänge im Zahlungsverkehr zu gewinnen.",
+      "lessons": [
+        "wi-geldinstitute",
+        "wi-bargeldloser-zahlungsverkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen ordnen die Dienstleistungen und Arten von Geldinstituten, erklären ihre Mittlerrolle mit dem Zinsüberschuss und simulieren einen Kontomonat mit Überweisung, Dauerauftrag, Lastschrift und Kartenzahlung im Girolabor."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "vergleichen Chancen und Risiken verschiedener Geldanlagen und Kredite, um eigene Entscheidungen im Umgang mit Finanzmitteln künftig rechtssicher und verantwortungsbewusst zu treffen.",
+      "lessons": [
+        "wi-geldanlagen",
+        "wi-kredite"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen vergleichen Tagesgeld, Festgeld und Fonds nach Sicherheit, Rentabilität und Liquidität mit Zinseszins und Anlagemix-Labor und Ratenkredite und Dispo über effektiven Jahreszins, Rate und Gesamtkosten im Kreditlabor."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "unterscheiden und beschreiben grundlegende Elemente der sozialen Marktwirtschaft (Arbeitsmarkt, soziale Sicherung, wirtschaftliches Wachstum und Konjunktur, Preisstabilität) und erkennen dabei die Notwendigkeit des Bestands und der Weiterentwicklung der sozialen Marktwirtschaft. Sie untersuchen dabei einen Teilbereich vertieft.",
+      "lessons": [
+        "wi-soziale-marktwirtschaft",
+        "wi-arbeitsmarkt",
+        "wi-soziale-sicherung",
+        "wi-wachstum-konjunktur",
+        "wi-preisstabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Fünf Lektionen behandeln Markt und sozialen Ausgleich mit dem magischen Viereck (§ 1 StabG), den Arbeitsmarkt mit Arbeitslosengeld (§ 149 SGB III), die Sozialversicherung mit dem Umlagelabor, Wachstum und Konjunkturzyklus mit der BIP-Wachstumsrate und Preisstabilität mit Inflationsrate und Kaufkraftlabor; jede Lektion bietet Aufgaben zur Vertiefung eines Teilbereichs."
+    },
+    {
+      "track": "M",
+      "lb": 5,
+      "competence": "leiten ihre Rechte und Pflichten aus den Aussagen des Berufsausbildungsvertrags ab.",
+      "lessons": [
+        "re-ausbildungsvertrag",
+        "re-rechte-pflichten-ausbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektionen leiten aus den Mindestinhalten nach § 11 BBiG, Probezeit und Kündigung (§§ 20, 22) sowie den Pflichten nach §§ 13 bis 17 BBiG Rechte und Pflichten von Auszubildenden und Betrieben an Fällen ab."
+    },
+    {
+      "track": "M",
+      "lb": 5,
+      "competence": "untersuchen mithilfe von Fallbeispielen die Aussagen des Jugendarbeitsschutzgesetzes und überprüfen sie insbesondere hinsichtlich ihres angestrebten Ausbildungsberufs, um den Wert des Gesetzes für jugendliche Berufstätige zu erfassen.",
+      "lessons": [
+        "re-jugendarbeitsschutz-ausbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion prüft Arbeitszeit, Berufsschule, Pausen, Ruhezeit, Nachtruhe mit Bäckerei-Ausnahme, Fünf-Tage-Woche und Urlaub nach dem JArbSchG an Fallbeispielen und im Wochenplan-Labor."
+    },
+    {
+      "track": "M",
+      "lb": 5,
+      "competence": "planen Geldgeschäfte, indem sie Angebote der Geldinstitute hinsichtlich rechtlicher Bestimmungen für Jugendliche und Erwachsene vergleichen, damit sie diese Geldgeschäfte künftig unter Beachtung gegebener Rechtsnormen tätigen können.",
+      "lessons": [
+        "re-geldgeschaefte-rechtlich"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Kontoangebote und ordnet Geschäfte nach Geschäftsfähigkeit, Zustimmung der Eltern, Taschengeldparagraf, Familiengericht bei Krediten und Basiskonto für Jugendliche und Erwachsene ein."
+    },
+    {
+      "track": "M",
+      "lb": 5,
+      "competence": "beurteilen die Notwendigkeit von Sicherheit und Rechtssicherheit bei Onlinegeschäften und beim Onlinebanking.",
+      "lessons": [
+        "re-onlinegeschaefte-sicherheit"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion beurteilt Widerrufsrecht, Bestellknopf, Fake-Shops, Phishing, Zwei-Faktor-Freigabe, Kartensperre und Haftung bei Onlinegeschäften und Onlinebanking an Fällen."
+    },
+    {
+      "track": "M",
+      "lb": 6,
+      "competence": "vergleichen und bewerten den Einsatz technischer Verfahren oder die Nutzung technischer Ausstattung im Rahmen eines Projekts (z. B. Wohnen oder Testen von Waren und Dienstleistungen).",
+      "lessons": [
+        "te-technikeinsatz-vergleichen",
+        "te-grenzen-machbarkeit"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektionen vergleichen Rolle und Farbsprühgerät nach Zeit, Kosten und Farbverlust im Gerätelabor, rechnen Mieten gegen Kaufen und bewerten Grenzen der Machbarkeit an einem Projektfall; der reale Technikeinsatz im eigenen Projekt findet im Unterricht statt."
+    },
+    {
+      "track": "M",
+      "lb": 6,
+      "competence": "vergleichen den Einsatz technischer Verfahren oder die Nutzung technischer Ausstattung auch mit Realsituationen in Unternehmen (z. B. bei Qualitätskontrollen oder professionellen Testverfahren).",
+      "lessons": [
+        "te-qualitaetskontrolle-testverfahren"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion vergleicht Schultests mit Qualitätskontrolle im Unternehmen (Sollwert, Toleranz, Stichprobe, Ausschussquote im Qualitätslabor) und mit professionellen Testverfahren."
+    }
+  ]
+}

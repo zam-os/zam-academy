@@ -1,0 +1,807 @@
+[
+  {
+    "id": "wi-verwaltung-erkundung",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Betriebserkundung: der Geschäftsprozess Verwaltung",
+    "intro": "In Kleingruppen erkundest du selbständig einen Betrieb in deiner Region und präsentierst die Ergebnisse. Im Mittelpunkt steht diesmal die Verwaltung: Planung, Organisation und Kontrolle.",
+    "paragraphs": [
+      "Jeder Betrieb hat vier Grundfunktionen: Beschaffung, Produktion (oder Leistungserstellung), Absatz und Verwaltung. Die Verwaltung hält den Betrieb zusammen. Planung legt Ziele fest, z. B. Umsatz, Kosten und Personal für das nächste Jahr. Organisation regelt, wer was wann macht: Organigramm, Zuständigkeiten, Abläufe. Kontrolle vergleicht am Ende das Ergebnis mit dem Plan (Soll-Ist-Vergleich) und sucht nach Ursachen für Abweichungen. Für die Erkundung bereitet ihr in der Gruppe Leitfragen vor, verteilt Aufgaben (Fragen stellen, mitschreiben, fotografieren nur mit Erlaubnis), haltet die Antworten fest und präsentiert danach.",
+      "Beispiel: Eine Gruppe erkundet eine Schreinerei mit 14 Beschäftigten. Die Inhaberin erklärt: Für das Quartal hat sie Materialkosten von 12.000 € geplant, tatsächlich waren es 13.080 €. Die Abweichung beträgt 13.080 € − 12.000 € = 1.080 €, also 1.080 : 12.000 · 100 % = 9 % über Plan. Ursache: Der Holzpreis ist gestiegen. Als Konsequenz hat sie die Angebotspreise angepasst und mit dem Lieferanten einen Festpreis für ein halbes Jahr vereinbart. Die Gruppe stellt das in ihrer Präsentation als Kreislauf Planung, Organisation, Kontrolle dar."
+    ],
+    "takeaway": "Die Verwaltung plant Ziele, organisiert Zuständigkeiten und Abläufe und kontrolliert mit dem Soll-Ist-Vergleich, ob die Ziele erreicht wurden; Abweichungen führen zu neuen Plänen.",
+    "sourceIds": ["lpr", "lpm", "ihk"],
+    "quiz": {
+      "question": "Geplant waren Kosten von 8.000 €, tatsächlich angefallen sind 8.400 €. Wie groß ist die Abweichung in Prozent?",
+      "answer": "5 % über Plan.",
+      "wrong": [
+        "400 % über Plan.",
+        "4,76 % über Plan."
+      ],
+      "explanation": "Abweichung = Ist − Soll = 400 €. Bezogen auf den Plan: 400 : 8.000 · 100 % = 5 %. Wer durch das Ist teilt (400 : 8.400), erhält 4,76 %, bezieht sich aber auf die falsche Größe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Planung, Organisation oder Kontrolle?",
+      "instruction": "Ordne jede Tätigkeit aus der Verwaltung der Schreinerei richtig zu.",
+      "categories": ["Planung", "Organisation", "Kontrolle"],
+      "entries": [
+        { "text": "Die Inhaberin legt das Umsatzziel für das nächste Jahr fest.", "target": 0, "feedback": "Ziele festlegen ist Planung." },
+        { "text": "Ein Organigramm zeigt, wer für Einkauf und wer für Montage zuständig ist.", "target": 1, "feedback": "Zuständigkeiten regeln ist Organisation." },
+        { "text": "Die Bürokauffrau vergleicht die Quartalskosten mit dem Plan.", "target": 2, "feedback": "Soll-Ist-Vergleich ist Kontrolle." },
+        { "text": "Der Urlaubsplan für den Sommer wird erstellt, sodass jede Abteilung besetzt ist.", "target": 1, "feedback": "Einsatz von Personal regeln gehört zur Organisation." },
+        { "text": "Für das neue Jahr wird ein Budget für Werkzeuge angesetzt.", "target": 0, "feedback": "Ein Budget ist ein Plan." },
+        { "text": "Die Kundenzufriedenheit wird nach jedem Auftrag mit einem Fragebogen geprüft.", "target": 2, "feedback": "Ergebnisse überprüfen ist Kontrolle." }
+      ],
+      "conclusion": "Planung, Organisation und Kontrolle bilden einen Kreislauf: Was die Kontrolle zeigt, fließt in die nächste Planung ein."
+    },
+    "practice": "budgetControl",
+    "tasks": {
+      "1": {
+        "prompt": "Eine Bäckerei hat für den Monat Energiekosten von 2.500 € geplant; tatsächlich sind es 2.300 €. Berechne die Abweichung in Euro und in Prozent und deute sie.",
+        "hints": [
+          "Abweichung = Ist − Soll.",
+          "Prozent = Abweichung : Soll · 100 %."
+        ],
+        "model": "Abweichung: 2.300 € − 2.500 € = −200 €. In Prozent: −200 : 2.500 · 100 % = −8 %. Die Kosten liegen 8 % unter Plan, z. B. weil ein neuer Ofen weniger Strom braucht.",
+        "criteria": [
+          "Du rechnest Ist minus Soll mit Vorzeichen.",
+          "Du beziehst die Abweichung auf den Plan.",
+          "Du deutest das Ergebnis."
+        ]
+      },
+      "2": {
+        "prompt": "Bereite in deiner Gruppe die Erkundung eines regionalen Betriebs vor: Formuliere je zwei Leitfragen zu Planung, Organisation und Kontrolle, verteile die Aufgaben in der Gruppe und beschreibe, wie ihr die Ergebnisse präsentiert.",
+        "hints": [
+          "Leitfragen sind offen und konkret.",
+          "Denke an Fragen stellen, Mitschreiben, Fotografieren und Präsentation."
+        ],
+        "model": "Planung: Welche Ziele setzt sich der Betrieb für das Jahr? Wie plant er, wie viele Mitarbeiter er braucht? Organisation: Wer ist für welche Abteilung zuständig? Wie werden Aufträge vom Eingang bis zur Rechnung bearbeitet? Kontrolle: Wie prüft der Betrieb, ob Kosten eingehalten wurden? Was passiert, wenn Ziele verfehlt werden? Aufgaben: Ayla stellt die Fragen, Ben schreibt mit, Chris fotografiert nach Erlaubnis, Dana achtet auf die Zeit. Präsentation: ein Plakat mit dem Kreislauf Planung, Organisation, Kontrolle und je einem Beispiel aus dem Betrieb.",
+        "criteria": [
+          "Du formulierst je zwei passende Leitfragen.",
+          "Die Aufgaben sind sinnvoll verteilt.",
+          "Die Präsentationsform passt zum Inhalt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-personalwirtschaft",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Personalpolitische Fragen eines Betriebs",
+    "intro": "Wie viele Leute braucht der Betrieb, woher bekommt er sie, wie entwickelt er sie weiter, und was kosten sie? Das sind personalpolitische Fragen, die du an Beispielen beantwortest.",
+    "paragraphs": [
+      "Die Personalwirtschaft umfasst Personalbedarfsplanung (wie viele Personen mit welcher Qualifikation?), Personalbeschaffung (Stellenanzeige, Ausbildung eigener Fachkräfte, Zeitarbeit), Personalauswahl (Bewerbungen, Vorstellungsgespräch, Einstellungstest), Personaleinsatz (Schichtplan, Urlaubsplan), Personalentwicklung (Weiterbildung, Aufstieg) und Personalfreisetzung (Ruhestand, Kündigung). Personal ist teuer: Zum Bruttolohn kommt der Arbeitgeberanteil zur Sozialversicherung, dazu weitere Kosten. Beim Bedarf rechnet der Betrieb mit den Stunden, die eine Person wirklich arbeitet, also abzüglich Urlaub und Krankheit.",
+      "Beispiel im Lernmodell: Ein Betrieb hat im Monat Aufträge für 2.880 Arbeitsstunden. Eine Vollzeitkraft hat 160 Stunden, davon fallen 10 % durch Urlaub und Krankheit aus: 160 · 0,9 = 144 Stunden. Bedarf: 2.880 : 144 = 20 Personen. Beschäftigt sind 17, also fehlen 3. Eine Fachkraft kostet 2.800 € brutto plus angenommen 21 % Arbeitgeberanteil: 2.800 · 1,21 = 3.388 €. Für 20 Personen sind das 67.760 € im Monat. Der Betrieb stellt zwei Fachkräfte ein und bildet ab September zusätzlich selbst aus, um künftig weniger von der Stellensuche abzuhängen."
+    ],
+    "takeaway": "Der Personalbedarf ergibt sich aus Arbeitsstunden geteilt durch die tatsächlich verfügbaren Stunden je Person, aufgerundet; die Personalkosten umfassen Bruttolohn und Arbeitgeberanteil.",
+    "sourceIds": ["lpr", "lpm", "sgb4_20", "ihk"],
+    "quiz": {
+      "question": "Warum rechnet ein Betrieb bei der Personalplanung nicht mit 160 Stunden pro Person und Monat?",
+      "answer": "Weil Urlaub und Krankheit die tatsächlich verfügbaren Stunden verringern.",
+      "wrong": [
+        "Weil Vollzeitkräfte gesetzlich nur 100 Stunden arbeiten dürfen.",
+        "Weil der Betrieb immer doppelt so viele Leute einstellt wie nötig."
+      ],
+      "explanation": "Mit 160 Stunden wäre der Bedarf zu niedrig geplant, und Aufträge blieben liegen, sobald jemand Urlaub hat oder krank ist. Deshalb zieht man einen Ausfall ab, hier 10 %."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche personalpolitische Frage?",
+      "instruction": "Ordne jede Maßnahme dem richtigen Bereich der Personalwirtschaft zu.",
+      "categories": ["Bedarf und Beschaffung", "Auswahl", "Einsatz und Entwicklung"],
+      "entries": [
+        { "text": "Der Betrieb berechnet, dass im Herbst drei Fachkräfte fehlen.", "target": 0, "feedback": "Bedarf ermitteln ist der erste Schritt." },
+        { "text": "Eine Stellenanzeige wird bei der Jobsuche der Agentur für Arbeit veröffentlicht.", "target": 0, "feedback": "Eine Anzeige dient der Beschaffung." },
+        { "text": "Bewerberinnen machen einen kurzen Einstellungstest.", "target": 1, "feedback": "Tests helfen bei der Auswahl." },
+        { "text": "Der Meister erstellt den Schichtplan für den Dezember.", "target": 2, "feedback": "Schichtpläne regeln den Einsatz." },
+        { "text": "Eine Gesellin besucht auf Firmenkosten die Meisterschule.", "target": 2, "feedback": "Fortbildung ist Personalentwicklung." },
+        { "text": "Nach dem Gespräch vergleicht der Chef drei Kandidaten mit einer Bewertungsliste.", "target": 1, "feedback": "Vergleichen und entscheiden gehört zur Auswahl." }
+      ],
+      "conclusion": "Gute Personalpolitik beginnt beim Bedarf und endet nicht bei der Einstellung: Einsatz und Entwicklung halten Fachkräfte im Betrieb."
+    },
+    "practice": "personnelCost",
+    "lab": "personnelPlan",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Betrieb braucht im Monat 3.400 Arbeitsstunden. Eine Person hat 160 Stunden, 15 % fallen durch Urlaub und Krankheit aus. Wie viele Personen braucht der Betrieb?",
+        "hints": [
+          "Verfügbare Stunden = 160 · 0,85.",
+          "Bedarf = 3.400 : verfügbare Stunden, aufrunden."
+        ],
+        "model": "Verfügbar sind 160 · 0,85 = 136 Stunden je Person. 3.400 : 136 = 25. Der Betrieb braucht 25 Personen.",
+        "criteria": [
+          "Du ziehst den Ausfall richtig ab.",
+          "Du teilst den Stundenbedarf durch die verfügbaren Stunden.",
+          "Du gibst eine ganze Zahl an Personen an."
+        ]
+      },
+      "2": {
+        "prompt": "Einem Handwerksbetrieb fehlen dauerhaft zwei Fachkräfte, auf Stellenanzeigen kommen kaum Bewerbungen. Beantworte die personalpolitische Frage, wie er das Problem lösen kann, und wäge zwei Lösungen mit Kosten und Nutzen ab.",
+        "hints": [
+          "Denke an Ausbildung, Zeitarbeit, Weiterbildung, Arbeitsbedingungen.",
+          "Was wirkt kurzfristig, was langfristig?"
+        ],
+        "model": "Lösung 1: Zeitarbeit. Sie hilft sofort, ist aber teurer als eigene Beschäftigte und die Fachkräfte bleiben dem Betrieb nicht. Lösung 2: selbst ausbilden. Das kostet Ausbildungsvergütung und Zeit des Meisters und wirkt erst nach drei Jahren, bindet aber Fachkräfte an den Betrieb. Ich empfehle beides zu kombinieren: kurzfristig Zeitarbeit, langfristig jedes Jahr einen Azubi einstellen und Arbeitsbedingungen wie flexible Arbeitszeiten verbessern, damit Bewerbungen kommen.",
+        "criteria": [
+          "Du nennst zwei realistische Lösungen.",
+          "Du wägst Kosten und Nutzen ab.",
+          "Du unterscheidest kurzfristige und langfristige Wirkung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-soziale-oekologische-verantwortung",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Soziale und ökologische Verantwortung eines Betriebs",
+    "intro": "Ein Betrieb will Gewinn machen. Er trägt aber auch Verantwortung für seine Beschäftigten, die Region und die Umwelt. Bei der Erkundung fragst du gezielt danach.",
+    "paragraphs": [
+      "Soziale Verantwortung zeigt ein Betrieb gegenüber Beschäftigten und Gesellschaft: Er bildet aus, sorgt für Arbeitsschutz und Gesundheit, zahlt fair, ermöglicht Familie und Beruf, beschäftigt Menschen mit Behinderung und unterstützt Vereine in der Region. Ökologische Verantwortung heißt, Energie und Rohstoffe sparsam einzusetzen, Abfall zu vermeiden, Emissionen zu senken und bei Lieferanten auf Umweltstandards zu achten. Viele Betriebe nutzen dafür ein Umwelt- und Energiemanagement. Verantwortung kostet zunächst Geld, zahlt sich aber oft aus: geringere Energiekosten, zufriedene Beschäftigte, ein guter Ruf bei Kundschaft und Bewerbenden.",
+      "Beispiel: Eine Bäckerei ersetzt in der Backstube 40 Leuchtstoffröhren mit je 58 Watt durch LED-Leuchten mit 24 Watt. Sie brennen 2.500 Stunden im Jahr. Ersparnis: 40 · (58 W − 24 W) · 2.500 h = 3.400.000 Wh = 3.400 kWh. Bei angenommen 0,30 € je kWh spart die Bäckerei 1.020 € im Jahr. Brot vom Vortag gibt sie günstiger ab oder spendet es an die Tafel. Außerdem bietet sie Azubis einen Zuschuss zum Deutschlandticket. Ihre Bewerberzahlen sind gestiegen, seit sie das auf ihrer Website zeigt."
+    ],
+    "takeaway": "Soziale Verantwortung richtet sich an Beschäftigte und Gesellschaft, ökologische an Umwelt und Ressourcen; beide kosten zunächst Geld, senken aber oft Kosten und stärken den Ruf des Betriebs.",
+    "sourceIds": ["lpr", "lpm", "uba", "dguv"],
+    "quiz": {
+      "question": "Welche Maßnahme ist ein Beispiel für ökologische Verantwortung?",
+      "answer": "Die Firma stellt ihre Lieferfahrzeuge auf Elektroantrieb mit Ökostrom um.",
+      "wrong": [
+        "Die Firma bietet Azubis einen Zuschuss zum Fahrticket.",
+        "Die Firma unterstützt den örtlichen Fußballverein."
+      ],
+      "explanation": "Elektrofahrzeuge mit Ökostrom senken Emissionen; das betrifft die Umwelt. Fahrtzuschuss und Vereinsförderung sind soziale Verantwortung gegenüber Beschäftigten und Region."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sozial oder ökologisch?",
+      "instruction": "Ordne jede Maßnahme der sozialen oder der ökologischen Verantwortung zu.",
+      "categories": ["Soziale Verantwortung", "Ökologische Verantwortung"],
+      "entries": [
+        { "text": "Der Betrieb bildet jedes Jahr zwei Jugendliche aus.", "target": 0, "feedback": "Ausbildung ist Verantwortung für junge Menschen." },
+        { "text": "Eine Photovoltaikanlage auf dem Hallendach erzeugt Strom.", "target": 1, "feedback": "Erneuerbare Energie schont die Umwelt." },
+        { "text": "Beschäftigte mit kleinen Kindern dürfen ihre Arbeitszeit flexibel wählen.", "target": 0, "feedback": "Vereinbarkeit von Familie und Beruf ist sozial." },
+        { "text": "Verpackungen werden auf Mehrweg umgestellt.", "target": 1, "feedback": "Abfall vermeiden ist ökologisch." },
+        { "text": "Ein Betriebsarzt bietet Rückenschule für alle an.", "target": 0, "feedback": "Gesundheitsförderung ist soziale Verantwortung." },
+        { "text": "Lieferanten müssen Umweltstandards nachweisen.", "target": 1, "feedback": "Verantwortung in der Lieferkette für die Umwelt." }
+      ],
+      "conclusion": "Viele Betriebe verbinden beides; bei der Erkundung fragst du nach konkreten Maßnahmen statt nach allgemeinen Versprechen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Betrieb tauscht 25 Lampen mit je 60 Watt gegen LED-Lampen mit 10 Watt. Sie brennen 2.000 Stunden im Jahr, eine kWh kostet 0,30 €. Berechne die jährliche Ersparnis in kWh und Euro.",
+        "hints": [
+          "Ersparnis je Lampe: 60 W − 10 W.",
+          "Wattstunden durch 1.000 ergeben kWh."
+        ],
+        "model": "25 · (60 W − 10 W) · 2.000 h = 2.500.000 Wh = 2.500 kWh. 2.500 · 0,30 € = 750 € Ersparnis im Jahr.",
+        "criteria": [
+          "Du berechnest die Leistungsersparnis je Lampe.",
+          "Du rechnest Wattstunden richtig in kWh um.",
+          "Du berechnest die Ersparnis in Euro."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Kunde sagt: „Soziale und ökologische Verantwortung ist nur Werbung, Betriebe wollen doch nur Gewinn.“ Nimm mit Beispielen Stellung und erläutere, woran du echte Verantwortung bei einer Betriebserkundung erkennst.",
+        "hints": [
+          "Wann lohnt sich Verantwortung auch wirtschaftlich?",
+          "Welche Nachweise kann ein Betrieb zeigen?"
+        ],
+        "model": "Teilweise hat der Kunde recht: Manche Betriebe werben mit Umweltschutz, ohne viel zu tun. Echte Verantwortung erkennt man an messbaren Maßnahmen: eine Photovoltaikanlage, gesunkener Energieverbrauch, Ausbildungsquote, ein zertifiziertes Umweltmanagement oder ein Gesundheitsprogramm. Oft lohnt sich Verantwortung sogar: LED spart Stromkosten, und zufriedene Beschäftigte wechseln seltener. Bei der Erkundung frage ich deshalb nach Zahlen und Nachweisen statt nach Leitsätzen.",
+        "criteria": [
+          "Du nimmst begründet Stellung.",
+          "Du nennst konkrete Beispiele.",
+          "Du nennst überprüfbare Merkmale echter Verantwortung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-geldinstitute",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Dienstleistungen und Bedeutung der Geldinstitute",
+    "intro": "Mit dem ersten Ausbildungsgehalt brauchst du ein Girokonto. Geldinstitute bieten aber noch viel mehr, und sie haben für die ganze Wirtschaft eine wichtige Aufgabe.",
+    "paragraphs": [
+      "Geldinstitute bieten vier Gruppen von Dienstleistungen: Zahlungsverkehr (Girokonto, Überweisung, Karten, Onlinebanking), Geldanlage (Tagesgeld, Festgeld, Wertpapiere), Kredite (Dispokredit, Ratenkredit, Baufinanzierung) und Beratung sowie Vermittlung, etwa von Versicherungen. In Deutschland gibt es Sparkassen, Genossenschaftsbanken (Volks- und Raiffeisenbanken), private Banken und Direktbanken ohne Filialen. Ihre wirtschaftliche Bedeutung: Sie sammeln das Geld von Sparern und leihen es an Unternehmen und Haushalte aus, die investieren oder etwas kaufen wollen, und sie wickeln den Zahlungsverkehr ab. Ihr Gewinn stammt vor allem aus dem Unterschied zwischen Kredit- und Sparzinsen sowie aus Gebühren.",
+      "Beispiel mit Modellzahlen: Eine Bank hat 10.000.000 € Einlagen, für die sie 1,5 % Zinsen zahlt: 150.000 € im Jahr. Davon verleiht sie 8.000.000 € als Kredite zu 6 %: 480.000 € Zinseinnahmen. Der Zinsüberschuss beträgt 480.000 € − 150.000 € = 330.000 €. Davon bezahlt die Bank Personal, Gebäude, IT und Kreditausfälle. Für dich heißt das: Kontoführungsgebühren und Zinsen unterscheiden sich von Bank zu Bank, deshalb lohnt ein Vergleich, bevor du ein Konto für dein Ausbildungsgehalt eröffnest."
+    ],
+    "takeaway": "Geldinstitute wickeln den Zahlungsverkehr ab, nehmen Geld zur Anlage an, vergeben Kredite und beraten; sie verbinden Sparer mit Kreditnehmern und verdienen am Zinsunterschied und an Gebühren.",
+    "sourceIds": ["lpr", "lpm", "bbzahlungsverkehr", "zkg31", "einlagensicherung"],
+    "quiz": {
+      "question": "Wie verdient eine Bank im klassischen Geschäft hauptsächlich Geld?",
+      "answer": "Sie verlangt für Kredite höhere Zinsen, als sie für Einlagen zahlt, und nimmt Gebühren.",
+      "wrong": [
+        "Sie druckt das Geld, das sie verleiht, selbst.",
+        "Sie bekommt für jedes Konto Geld vom Staat."
+      ],
+      "explanation": "Der Zinsüberschuss aus Kredit- minus Sparzinsen ist die wichtigste Einnahme, dazu kommen Gebühren. Banknoten gibt nur das Eurosystem der Zentralbanken aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Dienstleistung?",
+      "instruction": "Ordne jedes Angebot der Bank der passenden Dienstleistungsgruppe zu.",
+      "categories": ["Zahlungsverkehr", "Geldanlage", "Kredit"],
+      "entries": [
+        { "text": "Girokonto mit Debitkarte für das Ausbildungsgehalt", "target": 0, "feedback": "Das Girokonto ist die Grundlage des Zahlungsverkehrs." },
+        { "text": "Festgeld für zwei Jahre", "target": 1, "feedback": "Geld fest anlegen ist Geldanlage." },
+        { "text": "Ratenkredit für ein gebrauchtes Auto", "target": 2, "feedback": "Geld leihen ist ein Kredit." },
+        { "text": "Echtzeitüberweisung an einen Freund", "target": 0, "feedback": "Geld übertragen ist Zahlungsverkehr." },
+        { "text": "Sparplan auf einen Aktienfonds", "target": 1, "feedback": "Regelmäßig anlegen ist Geldanlage." },
+        { "text": "Dispokredit auf dem Girokonto", "target": 2, "feedback": "Das Konto überziehen ist ein Kredit." }
+      ],
+      "conclusion": "Für den Start ins Berufsleben brauchst du vor allem ein günstiges Girokonto; Geldanlage und Kredit kommen dazu, wenn du sie gezielt brauchst."
+    },
+    "practice": "interestMargin",
+    "tasks": {
+      "1": {
+        "prompt": "Eine Bank zahlt auf 4.000.000 € Einlagen 2 % Zinsen und verleiht 3.000.000 € zu 7 %. Berechne Zinsausgaben, Zinseinnahmen und Zinsüberschuss für ein Jahr.",
+        "hints": [
+          "Zinsen = Betrag · Zinssatz : 100.",
+          "Zinsüberschuss = Einnahmen − Ausgaben."
+        ],
+        "model": "Zinsausgaben: 4.000.000 € · 2 : 100 = 80.000 €. Zinseinnahmen: 3.000.000 € · 7 : 100 = 210.000 €. Zinsüberschuss: 210.000 € − 80.000 € = 130.000 €.",
+        "criteria": [
+          "Du berechnest beide Zinsbeträge.",
+          "Du bildest den Zinsüberschuss richtig.",
+          "Du gibst Einheiten an."
+        ]
+      },
+      "2": {
+        "prompt": "Erstelle einen Überblick über die Dienstleistungen, die du in den ersten zwei Ausbildungsjahren von einem Geldinstitut brauchst, und begründe, worauf du bei der Auswahl der Bank achtest.",
+        "hints": [
+          "Was brauchst du sofort, was später?",
+          "Vergleiche Gebühren, Erreichbarkeit, Einlagensicherung."
+        ],
+        "model": "Sofort brauche ich ein Girokonto mit Debitkarte und Onlinebanking für die Ausbildungsvergütung, Daueraufträge und Kartenzahlungen. Nach einigen Monaten möchte ich ein Tagesgeldkonto als Notgroschen. Einen Kredit brauche ich nicht. Bei der Auswahl achte ich auf ein kostenloses oder günstiges Konto für Azubis, eine Filiale oder Beratung in der Nähe, eine sichere App und darauf, dass Einlagen bis 100.000 € gesetzlich gesichert sind.",
+        "criteria": [
+          "Du nennst passende Dienstleistungen.",
+          "Du ordnest sie zeitlich.",
+          "Du begründest deine Auswahlkriterien."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-bargeldloser-zahlungsverkehr",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Bargeldloser Zahlungsverkehr mit aktuellen Verfahren",
+    "intro": "Miete per Dauerauftrag, Handyvertrag per Lastschrift, Einkauf mit Karte oder Smartphone: Du simulierst Geschäftsvorgänge, damit du später sicher mit deinem Konto umgehst.",
+    "paragraphs": [
+      "Mit der Überweisung schickst du einen Betrag einmalig an eine IBAN; als Echtzeitüberweisung ist er in Sekunden da, deshalb prüfst du Empfänger und Betrag besonders genau. Ein Dauerauftrag überweist regelmäßig den gleichen Betrag, etwa die Miete. Bei der SEPA-Lastschrift erlaubst du einem Empfänger mit einem Mandat, Beträge abzubuchen; eine autorisierte Lastschrift kannst du innerhalb von acht Wochen zurückgeben (§ 675x BGB). Mit Debitkarte, Kreditkarte oder Smartphone zahlst du an der Kasse und online. Im Kontoauszug oder in der App kontrollierst du alle Buchungen. Rutscht der Kontostand unter null, nutzt du den teuren Dispokredit.",
+      "Beispiel: Paul hat am Monatsanfang 120 € auf dem Konto. Seine Ausbildungsvergütung von 980 € wird gutgeschrieben. Abgebucht werden: Dauerauftrag Miete für das Azubi-Zimmer 300 €, Lastschrift Handyvertrag 25 €, Sparrate 50 €, Kartenzahlungen 690 €. Neuer Kontostand: 120 € + 980 € − 300 € − 25 € − 50 € − 690 € = 35 €. Hätte er 100 € mehr mit Karte bezahlt, stünde das Konto bei −65 €. Bei 12 % Dispozins kostet das für einen Monat etwa 65 € · 12 % : 12 = 0,65 €, und jeder weitere Monat im Minus wird teurer."
+    ],
+    "takeaway": "Überweisung, Dauerauftrag, Lastschrift und Kartenzahlung sind die wichtigsten Verfahren; neuer Kontostand = alter Stand + Gutschriften − Belastungen, und ein Minus kostet teure Dispozinsen.",
+    "sourceIds": ["lpr", "lpm", "bbzahlungsverkehr", "bgb675x", "bgb675l"],
+    "quiz": {
+      "question": "Welches Verfahren passt für die monatliche Miete in gleicher Höhe?",
+      "answer": "Ein Dauerauftrag.",
+      "wrong": [
+        "Eine Echtzeitüberweisung jeden Monat von Hand.",
+        "Eine Kreditkartenzahlung."
+      ],
+      "explanation": "Ein Dauerauftrag überweist automatisch regelmäßig den gleichen Betrag an denselben Empfänger. So vergisst du die Miete nicht. Bei wechselnden Beträgen wäre eine Lastschrift üblich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Zahlungsverfahren?",
+      "instruction": "Wähle für jeden Geschäftsvorgang das passende Verfahren.",
+      "categories": ["Überweisung", "Dauerauftrag", "Lastschrift", "Kartenzahlung"],
+      "entries": [
+        { "text": "Du bezahlst einmalig eine Rechnung des Fahrradladens.", "target": 0, "feedback": "Eine einzelne Rechnung überweist du." },
+        { "text": "Jeden Monat 50 € auf dein Sparkonto.", "target": 1, "feedback": "Gleicher Betrag, regelmäßig: Dauerauftrag." },
+        { "text": "Die Stromrechnung schwankt; der Versorger bucht sie ab.", "target": 2, "feedback": "Wechselnde Beträge mit Mandat: Lastschrift." },
+        { "text": "Einkauf im Supermarkt mit dem Smartphone an der Kasse.", "target": 3, "feedback": "Bezahlen an der Kasse ist eine Kartenzahlung, auch mit dem Handy." },
+        { "text": "Der Mitgliedsbeitrag des Sportvereins wird vierteljährlich eingezogen.", "target": 2, "feedback": "Vereine ziehen Beiträge meist per Lastschrift ein." },
+        { "text": "Die Monatsmiete von 300 € für das Azubi-Zimmer.", "target": 1, "feedback": "Fester Betrag zum festen Termin: Dauerauftrag." }
+      ],
+      "conclusion": "Wer das passende Verfahren nutzt, spart Zeit und vergisst keine Zahlung; den Überblick behältst du über Kontoauszug oder App."
+    },
+    "practice": "accountBalance",
+    "lab": "giroMonth",
+    "tasks": {
+      "1": {
+        "prompt": "Dein Kontostand beträgt 85 €. Gutgeschrieben werden 1.050 € Ausbildungsvergütung. Abgebucht werden 320 € Miete, 30 € Handy, 75 € Sparrate und 640 € Kartenzahlungen. Berechne den neuen Kontostand.",
+        "hints": [
+          "Alter Stand + Gutschriften.",
+          "Alle Belastungen abziehen."
+        ],
+        "model": "85 € + 1.050 € = 1.135 €. Belastungen: 320 € + 30 € + 75 € + 640 € = 1.065 €. Neuer Kontostand: 1.135 € − 1.065 € = 70 €.",
+        "criteria": [
+          "Du addierst die Gutschrift.",
+          "Du ziehst alle Belastungen ab.",
+          "Dein Ergebnis stimmt."
+        ]
+      },
+      "2": {
+        "prompt": "Simuliere deinen ersten Ausbildungsmonat: Lege fest, welche Zahlungen per Dauerauftrag, Lastschrift, Überweisung und Karte laufen, und begründe, wie du verhinderst, dass dein Konto ins Minus rutscht.",
+        "hints": [
+          "Feste Kosten zuerst, Sparrate gleich nach dem Gehalt.",
+          "Wie kontrollierst du laufend den Kontostand?"
+        ],
+        "model": "Dauerauftrag am Monatsersten: Miete 300 € und Sparrate 50 € direkt nach dem Gehaltseingang. Lastschrift: Handyvertrag und Fitnessstudio. Überweisung: einmalig die Rechnung für Arbeitsschuhe. Karte oder Handy: Lebensmittel und Freizeit. Damit ich nicht ins Minus rutsche, teile ich das Geld nach den festen Kosten auf vier Wochen auf, schaue zweimal pro Woche in die App und lasse mir eine Benachrichtigung schicken, wenn der Stand unter 100 € fällt.",
+        "criteria": [
+          "Du ordnest die Zahlungen passenden Verfahren zu.",
+          "Du planst feste Kosten und Sparen zuerst.",
+          "Du nennst eine konkrete Kontrolle des Kontostands."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-geldanlagen",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Chancen und Risiken verschiedener Geldanlagen",
+    "intro": "Wer spart, will sein Geld sicher, gut verzinst und bei Bedarf schnell verfügbar haben. Alles zugleich geht nicht. Das magische Dreieck der Geldanlage zeigt, warum.",
+    "paragraphs": [
+      "Die drei Ziele der Geldanlage sind Sicherheit (das Geld geht nicht verloren), Rentabilität (Ertrag durch Zinsen oder Kursgewinne) und Liquidität (das Geld ist schnell verfügbar). Tagesgeld ist sicher und jederzeit verfügbar, bringt aber wenig Zinsen. Festgeld bringt meist etwas mehr, ist dafür für eine feste Zeit gebunden. Einlagen bei Banken sind in der EU bis 100.000 € je Person und Bank gesetzlich gesichert (§ 8 EinSiG). Aktien und Aktienfonds bieten langfristig höhere Ertragschancen, ihr Wert kann aber stark schwanken, auch für Jahre. Mit dem Zinseszins wachsen Zinsen mit, wenn sie angelegt bleiben.",
+      "Beispiel: Sena legt 2.000 € für drei Jahre zu 2,5 % mit jährlicher Zinsgutschrift an. Nach einem Jahr: 2.000 € + 50 € = 2.050 €. Nach zwei Jahren: 2.050 € + 51,25 € = 2.101,25 €. Nach drei Jahren: 2.101,25 € + 52,53 € = 2.153,78 €. Ihr Freund steckt alles in einen Aktienfonds; im Lernmodell erwartet er im Schnitt 6 % pro Jahr, in einem schlechten Jahr verliert er aber 25 %, aus 2.000 € würden 1.500 €. Sena entscheidet sich für eine Mischung: einen Notgroschen auf Tagesgeld, den Großteil fest angelegt, einen kleinen Teil in einem breit gestreuten Fonds."
+    ],
+    "takeaway": "Keine Geldanlage erfüllt Sicherheit, Rentabilität und Liquidität zugleich am besten; wer streut und einen Notgroschen auf Tagesgeld hält, verbindet die Ziele bewusst.",
+    "sourceIds": ["lpr", "lpm", "einlagensicherung", "einsig8", "ezb"],
+    "quiz": {
+      "question": "Welche Anlage bietet die höchste Liquidität?",
+      "answer": "Tagesgeld.",
+      "wrong": [
+        "Festgeld für zwei Jahre.",
+        "Ein Aktienfonds, der gerade im Minus steht."
+      ],
+      "explanation": "Über Tagesgeld kannst du jederzeit ohne Verlust verfügen. Festgeld ist bis zum Ende der Laufzeit gebunden, und beim Fonds müsstest du in einem schlechten Moment mit Verlust verkaufen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stärke der Anlage",
+      "instruction": "Ordne jeder Aussage das Ziel des magischen Dreiecks zu, das sie beschreibt.",
+      "categories": ["Sicherheit", "Rentabilität", "Liquidität"],
+      "entries": [
+        { "text": "Einlagen sind bis 100.000 € gesetzlich geschützt.", "target": 0, "feedback": "Schutz vor Verlust bedeutet Sicherheit." },
+        { "text": "Über das Tagesgeld kannst du sofort verfügen.", "target": 2, "feedback": "Schnell verfügbar heißt liquide." },
+        { "text": "Ein Aktienfonds hat langfristig höhere Ertragschancen.", "target": 1, "feedback": "Ertrag ist Rentabilität." },
+        { "text": "Festgeld bringt einen höheren Zins als Tagesgeld.", "target": 1, "feedback": "Der höhere Zins betrifft die Rentabilität." },
+        { "text": "Der Kurs einer einzelnen Aktie kann auf null fallen.", "target": 0, "feedback": "Totalverlust ist ein Sicherheitsrisiko." },
+        { "text": "Das Festgeld ist zwei Jahre gebunden.", "target": 2, "feedback": "Gebunden heißt wenig liquide." }
+      ],
+      "conclusion": "Jede Anlage hat Stärken und Schwächen; erst die Mischung passt zu deinen Zielen."
+    },
+    "practice": "savingsInterest",
+    "lab": "investmentMix",
+    "tasks": {
+      "1": {
+        "prompt": "Du legst 5.000 € für zwei Jahre zu 3 % mit jährlicher Zinsgutschrift an. Berechne das Guthaben nach jedem Jahr und die Zinsen insgesamt.",
+        "hints": [
+          "Jahr 1: 5.000 € · 3 : 100.",
+          "Im Jahr 2 wird das neue Guthaben verzinst."
+        ],
+        "model": "Jahr 1: 5.000 € + 150 € = 5.150 €. Jahr 2: 5.150 € + 154,50 € = 5.304,50 €. Zinsen insgesamt: 304,50 €.",
+        "criteria": [
+          "Du berechnest die Zinsen des ersten Jahres.",
+          "Du verzinst im zweiten Jahr das neue Guthaben.",
+          "Du gibst die Gesamtzinsen an."
+        ]
+      },
+      "2": {
+        "prompt": "Du hast 1.500 € gespart und willst in einem Jahr den Führerschein bezahlen, außerdem etwas für die Zeit nach der Ausbildung zurücklegen. Vergleiche Chancen und Risiken von drei Anlagen und entscheide verantwortungsbewusst, wie du das Geld aufteilst.",
+        "hints": [
+          "Geld für ein festes Ziel in einem Jahr darf nicht schwanken.",
+          "Langfristiges Geld verträgt mehr Risiko."
+        ],
+        "model": "Tagesgeld: sicher und jederzeit verfügbar, wenig Zinsen. Festgeld: sicher, etwas mehr Zinsen, aber gebunden. Aktienfonds: höhere Chance, kann aber in einem Jahr deutlich fallen. Den Führerschein brauche ich in einem Jahr; dieses Geld, etwa 1.200 €, lege ich auf Tagesgeld oder Festgeld für zwölf Monate. Die restlichen 300 € lege ich langfristig in einen breit gestreuten Fonds, weil ich sie erst in einigen Jahren brauche und Schwankungen aussitzen kann.",
+        "criteria": [
+          "Du vergleichst drei Anlagen mit Chancen und Risiken.",
+          "Du verbindest Anlagedauer und Risiko.",
+          "Deine Aufteilung ist begründet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-kredite",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Kredite: Chancen, Risiken und Kosten",
+    "intro": "Mit einem Kredit kannst du dir etwas leisten, bevor du das Geld zusammen hast. Das hat einen Preis: Zinsen. Und es hat ein Risiko: Du musst Monat für Monat zurückzahlen.",
+    "paragraphs": [
+      "Ein Ratenkredit wird in gleichen Monatsraten zurückgezahlt; der effektive Jahreszins enthält alle Kosten und muss angegeben werden (§ 16 PAngV), deshalb vergleichst du Angebote immer über ihn. Der Dispokredit ist bequem, aber besonders teuer, weil die Zinsen hoch sind; er eignet sich nur für kurze Engpässe. Auch Ratenkauf und „jetzt kaufen, später zahlen“ sind Kredite. Chancen: Ein Auto für den Weg zur Ausbildung kann sich lohnen. Risiken: Wer zu viele Raten hat, gerät bei einer Kündigung oder Krankheit in Schwierigkeiten; Zahlungsausfälle landen bei Auskunfteien wie der SCHUFA. Wer nicht mehr weiterweiß, findet Hilfe bei einer kostenlosen Schuldnerberatung.",
+      "Beispiel: Tim braucht 3.000 € für einen gebrauchten Roller. Angebot A: 4,9 % effektiv, 36 Monate, Rate 89,78 €, zurückzuzahlen 3.232,08 €, Kosten 232,08 €. Angebot B, Finanzierung beim Händler: 12,9 % effektiv, 36 Monate, Rate 100,94 €, Kosten 633,84 €. Wählt er B mit 12 Monaten, zahlt er zwar nur 213,72 € Zinsen, aber 267,81 € im Monat, das übersteigt sein Budget. Tim nimmt Angebot A. Würde er stattdessen das Konto um 500 € für 30 Tage zu 12 % überziehen, kostete das 500 · 12 · 30 : 36.000 = 5 €."
+    ],
+    "takeaway": "Kredite vergleichst du über den effektiven Jahreszins und die Gesamtkosten; die Monatsrate muss dauerhaft in dein Budget passen, der Dispo ist nur für kurze Engpässe gedacht.",
+    "sourceIds": ["lpr", "lpm", "pangv16", "vzkredit", "schuldnerberatung"],
+    "quiz": {
+      "question": "Woran erkennst du, welches Kreditangebot insgesamt günstiger ist?",
+      "answer": "Am effektiven Jahreszins und an den Gesamtkosten.",
+      "wrong": [
+        "An der niedrigsten Monatsrate.",
+        "Am Sollzins ohne Gebühren."
+      ],
+      "explanation": "Eine niedrige Rate kann durch eine lange Laufzeit entstehen und am Ende mehr kosten. Der effektive Jahreszins enthält alle Kosten und macht Angebote vergleichbar."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sinnvoll oder riskant?",
+      "instruction": "Entscheide, ob die Kreditentscheidung eher sinnvoll oder eher riskant ist.",
+      "categories": ["Eher sinnvoll", "Eher riskant"],
+      "entries": [
+        { "text": "Ein günstiger Ratenkredit für ein Auto, ohne das der Ausbildungsbetrieb nicht erreichbar ist; die Rate passt ins Budget.", "target": 0, "feedback": "Nutzen und Budget passen zusammen." },
+        { "text": "Seit Monaten ist das Girokonto im Dispo.", "target": 1, "feedback": "Der Dispo ist teuer und nur für kurze Engpässe gedacht." },
+        { "text": "Drei Ratenkäufe für Handy, Konsole und Kopfhörer gleichzeitig.", "target": 1, "feedback": "Mehrere kleine Raten summieren sich schnell." },
+        { "text": "Vor dem Kredit wird ein Haushaltsplan gemacht und ein Notgroschen behalten.", "target": 0, "feedback": "So bleibt die Rate auch bei Überraschungen bezahlbar." },
+        { "text": "Das Angebot mit der niedrigsten Rate über 84 Monate wird ohne Vergleich gewählt.", "target": 1, "feedback": "Lange Laufzeit erhöht die Gesamtkosten." },
+        { "text": "Zwei Angebote werden über den effektiven Jahreszins verglichen.", "target": 0, "feedback": "Der Effektivzins macht Angebote vergleichbar." }
+      ],
+      "conclusion": "Ein Kredit ist dann vertretbar, wenn er einem wichtigen Zweck dient, günstig ist und die Rate auch in schlechten Monaten bezahlbar bleibt."
+    },
+    "practice": "creditCost",
+    "lab": "loanCompare",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kredit über 2.400 € wird in 24 Monatsraten zu 108,44 € zurückgezahlt. Berechne den Rückzahlungsbetrag und die Kreditkosten.",
+        "hints": [
+          "Rückzahlung = Rate · Anzahl der Raten.",
+          "Kosten = Rückzahlung − Kreditbetrag."
+        ],
+        "model": "Rückzahlung: 108,44 € · 24 = 2.602,56 €. Kreditkosten: 2.602,56 € − 2.400 € = 202,56 €.",
+        "criteria": [
+          "Du multiplizierst Rate und Anzahl.",
+          "Du ziehst den Kreditbetrag ab.",
+          "Du rechnest exakt mit Cent."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Händler bietet dir ein Handy für 0 € Anzahlung und 24 Raten an; deine Bank bietet einen Ratenkredit an. Beschreibe, wie du die Angebote vergleichst, welche Risiken du prüfst und wann du lieber spart.",
+        "hints": [
+          "Effektiver Jahreszins, Gesamtkosten, Laufzeit.",
+          "Was passiert, wenn dein Einkommen sinkt?"
+        ],
+        "model": "Ich lasse mir für beide Angebote den effektiven Jahreszins und die Gesamtkosten geben und rechne Rate mal Laufzeit minus Kaufpreis. Dann prüfe ich mit meinem Haushaltsplan, ob die Rate auch dann noch passt, wenn eine unerwartete Ausgabe kommt. Ein Handy ist kein notwendiger Kauf; wenn die Rate mein Budget eng macht oder ich schon andere Raten habe, spare ich lieber einige Monate und kaufe dann ohne Kredit, eventuell ein günstigeres Modell.",
+        "criteria": [
+          "Du nennst die richtigen Vergleichsgrößen.",
+          "Du prüfst das Risiko mit deinem Budget.",
+          "Du begründest, wann Sparen besser ist."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-soziale-marktwirtschaft",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Grundelemente der sozialen Marktwirtschaft",
+    "intro": "In Deutschland entscheiden Unternehmen und Haushalte selbst, was sie herstellen und kaufen. Der Staat greift aber ein, wo der Markt allein ungerecht oder ungeschützt wäre. Das ist die soziale Marktwirtschaft.",
+    "paragraphs": [
+      "Die soziale Marktwirtschaft verbindet die Freiheit des Marktes mit sozialem Ausgleich. Zum Markt gehören Privateigentum, Vertragsfreiheit, freie Berufswahl und Wettbewerb, der Preise und Angebot steuert. Der Staat setzt den Rahmen: Das Bundeskartellamt schützt den Wettbewerb, Gesetze schützen Beschäftigte und Verbraucher. Den sozialen Ausgleich schaffen die Sozialversicherungen, der Mindestlohn, Kündigungsschutz, Grundsicherung, Kindergeld und Steuern nach Leistungsfähigkeit. Die Wirtschaftspolitik verfolgt nach § 1 StabG vier Ziele, das magische Viereck: hoher Beschäftigungsstand, stabiles Preisniveau, außenwirtschaftliches Gleichgewicht und stetiges, angemessenes Wirtschaftswachstum. Diese Ziele behandelst du in den folgenden Lektionen einzeln.",
+      "Beispiel: Ein Paketdienst darf frei entscheiden, welche Preise er verlangt und wen er einstellt; das ist Markt. Er muss aber mindestens den gesetzlichen Mindestlohn von 13,90 € zahlen, seine Beschäftigten sind kranken-, renten-, pflege-, arbeitslosen- und unfallversichert, und er darf sich mit Konkurrenten nicht auf Preise absprechen. Wird ein Fahrer arbeitslos, erhält er Arbeitslosengeld und Hilfe bei der Stellensuche. Ohne diesen Rahmen könnten Löhne sehr niedrig sein und ein Unglück eine Familie in Armut stürzen; ohne Markt fehlten Anreize für Leistung und neue Ideen."
+    ],
+    "takeaway": "Die soziale Marktwirtschaft verbindet freien Wettbewerb mit einem staatlichen Rahmen und sozialem Ausgleich; ihre Ziele sind Beschäftigung, Preisstabilität, Wachstum und außenwirtschaftliches Gleichgewicht.",
+    "sourceIds": ["lpr", "lpm", "bpbsozmw", "stabg1", "milog1"],
+    "quiz": {
+      "question": "Welche Aufgabe übernimmt der Staat in der sozialen Marktwirtschaft?",
+      "answer": "Er setzt einen Rahmen für fairen Wettbewerb und sorgt für sozialen Ausgleich.",
+      "wrong": [
+        "Er legt für alle Waren die Preise fest.",
+        "Er hält sich vollständig aus der Wirtschaft heraus."
+      ],
+      "explanation": "Preise bilden sich am Markt. Der Staat schützt den Wettbewerb, setzt Regeln wie den Mindestlohn und organisiert die soziale Sicherung. Eine Planwirtschaft oder ein Markt ganz ohne Regeln wäre etwas anderes."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Markt oder sozialer Ausgleich?",
+      "instruction": "Ordne jedes Merkmal dem Markt oder dem sozialen Ausgleich der sozialen Marktwirtschaft zu.",
+      "categories": ["Freier Markt", "Sozialer Ausgleich"],
+      "entries": [
+        { "text": "Unternehmen bestimmen ihre Preise selbst.", "target": 0, "feedback": "Freie Preisbildung ist Markt." },
+        { "text": "Gesetzlicher Mindestlohn", "target": 1, "feedback": "Der Mindestlohn schützt Beschäftigte mit niedrigem Einkommen." },
+        { "text": "Freie Wahl von Beruf und Arbeitsplatz", "target": 0, "feedback": "Freie Berufswahl gehört zur Marktfreiheit." },
+        { "text": "Arbeitslosenversicherung", "target": 1, "feedback": "Absicherung bei Arbeitslosigkeit ist sozialer Ausgleich." },
+        { "text": "Wettbewerb um Kundschaft", "target": 0, "feedback": "Wettbewerb ist der Motor des Marktes." },
+        { "text": "Kindergeld für Familien", "target": 1, "feedback": "Unterstützung für Familien gleicht soziale Unterschiede aus." }
+      ],
+      "conclusion": "Beide Seiten brauchen einander: Der Markt erwirtschaftet, was der soziale Ausgleich verteilt, und der Ausgleich sichert die Zustimmung zum Markt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die vier Ziele des magischen Vierecks nach § 1 StabG und ordne jedem Ziel ein Beispiel aus deinem Alltag zu.",
+        "hints": [
+          "Beschäftigung, Preise, Wachstum, Außenhandel.",
+          "Wo merkst du das als Jugendliche oder Jugendlicher?"
+        ],
+        "model": "Hoher Beschäftigungsstand: Meine Eltern haben sichere Arbeitsplätze, und es gibt Ausbildungsplätze. Stabiles Preisniveau: Mein Taschengeld reicht im nächsten Jahr noch für dasselbe. Stetiges Wachstum: Betriebe investieren und schaffen neue Stellen. Außenwirtschaftliches Gleichgewicht: Deutschland kann Waren exportieren und importieren, ohne dauerhaft große Ungleichgewichte, z. B. werden Maschinen aus Bayern ins Ausland verkauft und Bananen eingeführt.",
+        "criteria": [
+          "Du nennst alle vier Ziele.",
+          "Die Beispiele passen zu den Zielen.",
+          "Du beziehst dich auf deinen Alltag."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum die soziale Marktwirtschaft erhalten und weiterentwickelt werden muss. Gehe auf eine aktuelle Herausforderung ein, etwa den demografischen Wandel oder die Digitalisierung.",
+        "hints": [
+          "Was würde ohne Markt oder ohne sozialen Ausgleich passieren?",
+          "Welche Anpassung braucht das System wegen der Herausforderung?"
+        ],
+        "model": "Die soziale Marktwirtschaft verbindet Wohlstand durch Wettbewerb mit Schutz für Schwächere; ohne Markt fehlten Anreize, ohne Ausgleich würden viele Menschen bei Krankheit oder Arbeitslosigkeit verarmen. Deshalb muss sie erhalten werden. Sie muss aber weiterentwickelt werden: Durch den demografischen Wandel zahlen weniger Beschäftigte für mehr Rentnerinnen und Rentner. Mögliche Antworten sind mehr Beschäftigung von Frauen und Älteren, Zuwanderung von Fachkräften und ergänzende private Vorsorge. So bleibt das System bezahlbar und gerecht.",
+        "criteria": [
+          "Du begründest den Erhalt mit beiden Seiten.",
+          "Du erklärst eine Herausforderung.",
+          "Du nennst konkrete Weiterentwicklungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-arbeitsmarkt",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Arbeitsmarkt und Absicherung bei Arbeitslosigkeit",
+    "intro": "Auf dem Arbeitsmarkt bieten Menschen ihre Arbeitskraft an und Betriebe fragen sie nach. Wenn beides nicht zusammenpasst, hilft der Staat mit Vermittlung und Geld.",
+    "paragraphs": [
+      "Auf dem Arbeitsmarkt sind die Beschäftigten Anbieter von Arbeit, die Betriebe Nachfrager. Ein hoher Beschäftigungsstand ist ein Ziel der Wirtschaftspolitik. Die Agentur für Arbeit vermittelt Stellen, berät, fördert Weiterbildung und zahlt Arbeitslosengeld. Wer seine Arbeit verliert, muss sich frühzeitig arbeitsuchend melden, in der Regel spätestens drei Monate vor dem Ende des Arbeitsverhältnisses. Arbeitslosengeld erhält, wer zuvor versicherungspflichtig beschäftigt war; es beträgt 60 % des pauschalierten Nettoentgelts, mit Kind 67 % (§ 149 SGB III). Wer keinen Anspruch hat oder dessen Geld nicht reicht, kann Grundsicherungsgeld nach dem SGB II erhalten.",
+      "Beispiel: Herr Kaya verliert seine Stelle als Lagerarbeiter, weil sein Betrieb automatisiert. Sein pauschaliertes Nettoentgelt (Leistungsentgelt) beträgt 1.500 € im Monat. Er hat ein Kind, deshalb erhält er 67 %: 1.500 € · 0,67 = 1.005 € Arbeitslosengeld. Ohne Kind wären es 1.500 € · 0,6 = 900 €. Die Agentur bietet ihm eine Weiterbildung zur Fachkraft für Lagerlogistik an. Er nimmt an, weil er gesehen hat, dass für Fachkräfte mehr Stellen gemeldet sind als für Helfer."
+    ],
+    "takeaway": "Das Arbeitslosengeld beträgt 60 % des Leistungsentgelts, mit Kind 67 %; die Agentur für Arbeit vermittelt, berät und fördert Weiterbildung, damit Arbeitslose wieder eine Stelle finden.",
+    "sourceIds": ["lpr", "lpm", "baalg", "sgb3_136", "sgb3_149", "sgb2_19", "bastatistik"],
+    "quiz": {
+      "question": "Wie hoch ist das Arbeitslosengeld für eine Person ohne Kind?",
+      "answer": "60 % des pauschalierten Nettoentgelts.",
+      "wrong": [
+        "100 % des letzten Bruttolohns.",
+        "Ein fester Betrag, gleich für alle."
+      ],
+      "explanation": "Nach § 149 SGB III beträgt das Arbeitslosengeld 60 %, mit mindestens einem Kind 67 % des Leistungsentgelts, also eines pauschalierten Nettoentgelts. Es hängt deshalb vom bisherigen Verdienst ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Angebot oder Nachfrage?",
+      "instruction": "Entscheide, ob der Fall das Angebot an Arbeit oder die Nachfrage nach Arbeit verändert.",
+      "categories": ["Angebot an Arbeit", "Nachfrage nach Arbeit"],
+      "entries": [
+        { "text": "Viele Babyboomer gehen in Rente.", "target": 0, "feedback": "Weniger Menschen bieten ihre Arbeitskraft an." },
+        { "text": "Ein Autozulieferer baut ein neues Werk und stellt 300 Menschen ein.", "target": 1, "feedback": "Betriebe fragen Arbeit nach." },
+        { "text": "Fachkräfte aus dem Ausland ziehen nach Bayern.", "target": 0, "feedback": "Mehr Menschen bieten Arbeit an." },
+        { "text": "In einer Krise stellen Betriebe keine neuen Leute ein.", "target": 1, "feedback": "Die Nachfrage nach Arbeit sinkt." },
+        { "text": "Mehr Eltern arbeiten in Vollzeit, weil es mehr Kita-Plätze gibt.", "target": 0, "feedback": "Das Arbeitsangebot steigt." },
+        { "text": "Ein Onlinehändler braucht im Dezember viele Aushilfen.", "target": 1, "feedback": "Saisonale Nachfrage nach Arbeit." }
+      ],
+      "conclusion": "Arbeitslosigkeit entsteht, wenn Angebot und Nachfrage nicht zusammenpassen, nach Menge, Ort oder Qualifikation."
+    },
+    "practice": "unemploymentBenefit",
+    "tasks": {
+      "1": {
+        "prompt": "Das Leistungsentgelt einer Verkäuferin beträgt 1.380 € im Monat. Berechne ihr Arbeitslosengeld ohne Kind und mit Kind.",
+        "hints": [
+          "Ohne Kind: 60 %.",
+          "Mit Kind: 67 %."
+        ],
+        "model": "Ohne Kind: 1.380 € · 0,6 = 828 €. Mit Kind: 1.380 € · 0,67 = 924,60 €. Mit Kind erhält sie also 96,60 € mehr im Monat.",
+        "criteria": [
+          "Du verwendest 60 % und 67 % richtig.",
+          "Du rechnest beide Fälle aus.",
+          "Du gibst Euro mit Cent an."
+        ]
+      },
+      "2": {
+        "prompt": "Dein Onkel erfährt, dass sein Arbeitsvertrag in vier Monaten endet. Beschreibe, was er jetzt tun sollte, welche Leistungen er erwarten kann und wie die Agentur für Arbeit ihm helfen kann, schnell wieder eine Stelle zu finden.",
+        "hints": [
+          "Wann muss er sich melden?",
+          "Neben Geld: Vermittlung, Beratung, Weiterbildung."
+        ],
+        "model": "Er sollte sich sofort, spätestens drei Monate vor Vertragsende, bei der Agentur für Arbeit arbeitsuchend melden, sonst droht eine Sperrzeit. Wenn er vorher lang genug versicherungspflichtig beschäftigt war, erhält er Arbeitslosengeld von 60 % seines Leistungsentgelts, mit Kind 67 %. Die Agentur vermittelt Stellenangebote, berät ihn und kann eine Weiterbildung fördern, wenn seine Qualifikation nicht mehr gefragt ist. Er sollte selbst parallel Bewerbungen schreiben.",
+        "criteria": [
+          "Du nennst die frühzeitige Meldung.",
+          "Du beschreibst das Arbeitslosengeld richtig.",
+          "Du nennst Hilfen der Agentur über das Geld hinaus."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-soziale-sicherung",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Soziale Sicherung und der Generationenvertrag",
+    "intro": "Ab deinem ersten Ausbildungsgehalt zahlst du in die Sozialversicherung ein. Sie schützt dich bei Krankheit, Pflegebedürftigkeit, Unfall, Arbeitslosigkeit und im Alter.",
+    "paragraphs": [
+      "Die Sozialversicherung hat fünf Säulen: Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung. Die Beiträge zu den ersten vier zahlen Beschäftigte und Arbeitgeber grundsätzlich je zur Hälfte als Prozentsatz vom Bruttolohn; die Unfallversicherung zahlt der Arbeitgeber allein über die Berufsgenossenschaft. Die Rentenversicherung arbeitet im Umlageverfahren: Die Beiträge der heutigen Beschäftigten zahlen die Renten der heutigen Rentnerinnen und Rentner, ergänzt durch einen Zuschuss aus dem Bundeshaushalt. Das nennt man Generationenvertrag. Wenn weniger Menschen arbeiten und mehr in Rente sind, müssen Beiträge oder Zuschüsse steigen oder Renten langsamer wachsen.",
+      "Beispiel im Lernmodell: 24 Millionen Menschen beziehen im Schnitt 1.200 € Rente, zusammen 28,8 Milliarden € im Monat. Ein Viertel trägt der Bundeszuschuss, drei Viertel, also 21,6 Milliarden €, müssen die Beiträge bringen. 30 Millionen Beschäftigte verdienen im Schnitt 3.400 €, zusammen 102 Milliarden €. Der nötige Beitragssatz beträgt 21,6 : 102 · 100 % ≈ 21,18 %. Arbeiten 32 Millionen Menschen, sinkt er auf etwa 19,85 %. Deshalb ist hohe Beschäftigung so wichtig für die Rente. Die aktuellen Beitragssätze findest du bei der Deutschen Rentenversicherung."
+    ],
+    "takeaway": "Die fünf Säulen der Sozialversicherung sind Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung; die Rente funktioniert im Umlageverfahren, deshalb hängt sie vom Verhältnis der Beitragszahlenden zu den Rentenbeziehenden ab.",
+    "sourceIds": ["lpr", "lpm", "drv", "bmassv", "dguv", "sgb4_20"],
+    "quiz": {
+      "question": "Wer zahlt die Beiträge zur gesetzlichen Unfallversicherung?",
+      "answer": "Der Arbeitgeber allein.",
+      "wrong": [
+        "Beschäftigte und Arbeitgeber je zur Hälfte.",
+        "Die Beschäftigten allein."
+      ],
+      "explanation": "Die Unfallversicherung über die Berufsgenossenschaften wird ganz vom Arbeitgeber finanziert, weil sie ihn von der Haftung für Arbeitsunfälle befreit. Die anderen vier Zweige werden grundsätzlich geteilt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Versicherung zahlt?",
+      "instruction": "Ordne jeden Fall dem Zweig der Sozialversicherung zu, der leistet.",
+      "categories": ["Kranken- und Pflegeversicherung", "Rentenversicherung", "Arbeitslosenversicherung", "Unfallversicherung"],
+      "entries": [
+        { "text": "Eine Azubi bricht sich auf dem Weg zur Arbeit den Arm.", "target": 3, "feedback": "Wegeunfälle sind über die Unfallversicherung abgesichert." },
+        { "text": "Ein Verkäufer hat Grippe und geht zum Arzt.", "target": 0, "feedback": "Arztbesuche zahlt die Krankenversicherung." },
+        { "text": "Eine Rentnerin bekommt monatlich ihre Altersrente.", "target": 1, "feedback": "Altersrente zahlt die Rentenversicherung." },
+        { "text": "Ein Monteur erhält nach der Kündigung Arbeitslosengeld.", "target": 2, "feedback": "Arbeitslosengeld kommt aus der Arbeitslosenversicherung." },
+        { "text": "Ein Großvater braucht täglich Hilfe beim Anziehen.", "target": 0, "feedback": "Pflegebedürftigkeit deckt die Pflegeversicherung." },
+        { "text": "Ein Schreiner verletzt sich an der Kreissäge in der Werkstatt.", "target": 3, "feedback": "Arbeitsunfälle zahlt die Unfallversicherung." }
+      ],
+      "conclusion": "Jede Säule deckt ein anderes Lebensrisiko ab; zusammen bilden sie das Netz der sozialen Sicherung."
+    },
+    "practice": "socialContributions",
+    "lab": "pensionBalance",
+    "tasks": {
+      "1": {
+        "prompt": "Im Lernmodell beträgt der Beitragssatz zur Rentenversicherung 18,6 %, Beschäftigte und Arbeitgeber zahlen je die Hälfte. Wie viel zahlt eine Auszubildende mit 1.000 € Vergütung selbst, und wie viel zahlt ihr Betrieb?",
+        "hints": [
+          "Hälfte des Satzes: 9,3 %.",
+          "1.000 € · 9,3 : 100."
+        ],
+        "model": "Die Hälfte von 18,6 % sind 9,3 %. Die Auszubildende zahlt 1.000 € · 9,3 : 100 = 93 €, der Betrieb ebenfalls 93 €. Zusammen gehen 186 € an die Rentenversicherung.",
+        "criteria": [
+          "Du halbierst den Beitragssatz.",
+          "Du berechnest beide Anteile.",
+          "Du nennst die Summe."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre den Generationenvertrag und beurteile, welche Folgen es hat, wenn künftig auf jeden Rentner weniger Beitragszahlende kommen. Nenne zwei Wege, die Rente zu sichern, mit je einem Nachteil.",
+        "hints": [
+          "Wer zahlt wessen Rente?",
+          "Beiträge, Zuschuss, Rentenhöhe, Beschäftigung."
+        ],
+        "model": "Im Generationenvertrag zahlen die heute Beschäftigten mit ihren Beiträgen die Renten der heutigen Rentnerinnen und Rentner und vertrauen darauf, dass die nächste Generation später ihre Rente zahlt. Kommen weniger Beitragszahlende auf jeden Rentner, reicht das Geld nicht mehr. Weg 1: höhere Beiträge; Nachteil: weniger Netto für Beschäftigte und höhere Kosten für Betriebe. Weg 2: mehr Menschen in Beschäftigung, z. B. Zuwanderung und mehr Vollzeit; Nachteil: braucht Zeit und Integration. Zusätzlich wird private Vorsorge wichtiger.",
+        "criteria": [
+          "Du erklärst das Umlageverfahren richtig.",
+          "Du beschreibst die Folgen des Ungleichgewichts.",
+          "Du nennst zwei Wege mit je einem Nachteil."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-wachstum-konjunktur",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Wirtschaftliches Wachstum und Konjunktur",
+    "intro": "Manchmal brummt die Wirtschaft und Betriebe suchen händeringend Leute, manchmal gibt es Kurzarbeit und Entlassungen. Dieses Auf und Ab heißt Konjunktur.",
+    "paragraphs": [
+      "Das Bruttoinlandsprodukt (BIP) misst den Wert aller Waren und Dienstleistungen, die in einem Jahr im Inland hergestellt werden. Wächst es, spricht man von Wirtschaftswachstum: Wachstumsrate = (BIP neu − BIP alt) : BIP alt · 100 %. Das BIP wächst nicht gleichmäßig, sondern in Wellen, dem Konjunkturzyklus mit vier Phasen: Aufschwung (Nachfrage und Produktion steigen, Betriebe stellen ein), Hochkonjunktur (Kapazitäten ausgelastet, Preise steigen), Abschwung (Nachfrage sinkt, weniger Aufträge) und Tiefstand (hohe Arbeitslosigkeit, Kurzarbeit). Der Staat kann in der Krise mit Investitionen und Kurzarbeitergeld gegensteuern. Angemessenes, stetiges Wachstum ist ein Ziel nach § 1 StabG.",
+      "Beispiel mit Modellzahlen: Das BIP eines Landes steigt von 4.000 Milliarden € auf 4.080 Milliarden €. Wachstumsrate: (4.080 − 4.000) : 4.000 · 100 % = 80 : 4.000 · 100 % = 2 %. Im nächsten Jahr sinkt es auf 4.039,2 Milliarden €: (4.039,2 − 4.080) : 4.080 · 100 % = −1 %, die Wirtschaft schrumpft. Für Azubis zeigt sich das konkret: Im Aufschwung suchen Betriebe Nachwuchs und übernehmen gern, im Abschwung werden weniger Ausbildungsplätze angeboten. Aktuelle Zahlen veröffentlicht das Statistische Bundesamt."
+    ],
+    "takeaway": "Die Wachstumsrate ist die prozentuale Veränderung des BIP; die Konjunktur verläuft in den Phasen Aufschwung, Hochkonjunktur, Abschwung und Tiefstand, die Beschäftigung und Ausbildungsplätze beeinflussen.",
+    "sourceIds": ["lpr", "lpm", "stabg1", "bbgeldpolitik"],
+    "quiz": {
+      "question": "In welcher Konjunkturphase sind die Betriebe voll ausgelastet und die Preise steigen stark?",
+      "answer": "In der Hochkonjunktur (Boom).",
+      "wrong": [
+        "Im Tiefstand.",
+        "Im Abschwung."
+      ],
+      "explanation": "In der Hochkonjunktur ist die Nachfrage so groß, dass Betriebe kaum mehr liefern können; deshalb steigen Preise und Löhne. Im Abschwung und Tiefstand sinken Nachfrage und Auslastung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Konjunkturzyklus",
+      "instruction": "Bringe die Meldungen aus der Zeitung in die Reihenfolge eines Konjunkturzyklus, beginnend mit dem Aufschwung.",
+      "categories": ["1 · Aufschwung", "2 · Hochkonjunktur", "3 · Abschwung", "4 · Tiefstand"],
+      "entries": [
+        { "text": "„Aufträge ziehen an, erste Betriebe stellen wieder ein.“", "target": 0, "feedback": "Steigende Nachfrage und Einstellungen kennzeichnen den Aufschwung." },
+        { "text": "„Lieferzeiten von Monaten, Preise und Löhne steigen kräftig.“", "target": 1, "feedback": "Volle Auslastung und steigende Preise: Hochkonjunktur." },
+        { "text": "„Bestellungen gehen zurück, Lager füllen sich.“", "target": 2, "feedback": "Sinkende Nachfrage: Abschwung." },
+        { "text": "„Viele Betriebe melden Kurzarbeit, die Arbeitslosigkeit ist hoch.“", "target": 3, "feedback": "Kurzarbeit und hohe Arbeitslosigkeit: Tiefstand." }
+      ],
+      "conclusion": "Nach dem Tiefstand beginnt ein neuer Aufschwung; Dauer und Stärke der Phasen sind jedes Mal anders."
+    },
+    "practice": "growthRate",
+    "tasks": {
+      "1": {
+        "prompt": "Das BIP steigt im Modell von 3.500 Milliarden € auf 3.605 Milliarden €. Berechne die Wachstumsrate.",
+        "hints": [
+          "Zuerst die Veränderung berechnen.",
+          "Veränderung : altes BIP · 100 %."
+        ],
+        "model": "Veränderung: 3.605 − 3.500 = 105 Milliarden €. Wachstumsrate: 105 : 3.500 · 100 % = 3 %.",
+        "criteria": [
+          "Du berechnest die Veränderung.",
+          "Du beziehst sie auf das alte BIP.",
+          "Du gibst das Ergebnis in Prozent an."
+        ]
+      },
+      "2": {
+        "prompt": "Die Wirtschaft befindet sich im Abschwung. Erläutere, welche Folgen das für Betriebe, Beschäftigte und Ausbildungsplatzsuchende hat, und welche Maßnahmen der Staat ergreifen kann.",
+        "hints": [
+          "Was passiert mit Aufträgen, Arbeitszeit, Einstellungen?",
+          "Denke an Kurzarbeitergeld und öffentliche Investitionen."
+        ],
+        "model": "Im Abschwung sinken die Aufträge, Betriebe investieren weniger und stellen kaum ein. Beschäftigte müssen mit Kurzarbeit oder Entlassungen rechnen, und Ausbildungsplätze werden knapper, weil Betriebe vorsichtig planen. Der Staat kann mit Kurzarbeitergeld Entlassungen vermeiden, öffentliche Aufträge vergeben, etwa für Schulen und Straßen, und Betriebe fördern, die trotz Krise ausbilden. So stützt er die Nachfrage und verhindert, dass der Abschwung tiefer wird.",
+        "criteria": [
+          "Du nennst Folgen für alle drei Gruppen.",
+          "Du nennst geeignete staatliche Maßnahmen.",
+          "Du erklärst, wie die Maßnahmen wirken."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-preisstabilitaet",
+    "lb": 4,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 4 · R9 & M9",
+    "title": "Preisstabilität und Inflation",
+    "intro": "Wenn die Preise steigen, bekommst du für dein Geld weniger. Preisstabilität ist deshalb ein wichtiges Ziel, und die Europäische Zentralbank wacht darüber.",
+    "paragraphs": [
+      "Inflation bedeutet, dass das allgemeine Preisniveau steigt und die Kaufkraft des Geldes sinkt. Gemessen wird sie mit dem Verbraucherpreisindex (VPI) des Statistischen Bundesamts, der die Preise eines Warenkorbs typischer Ausgaben vergleicht: Inflationsrate = (VPI neu − VPI alt) : VPI alt · 100 %. Die Europäische Zentralbank strebt mittelfristig eine Inflationsrate von 2 % an; dafür verändert sie vor allem die Leitzinsen. Inflation trifft besonders Sparer, deren Zinsen niedriger sind als die Inflationsrate, und Menschen mit festem Einkommen. Wer Schulden mit festem Zins hat, profitiert eher, weil die Schulden real weniger wert werden.",
+      "Beispiel: Der VPI steigt von 120,0 auf 123,6 Punkte. Inflationsrate: (123,6 − 120,0) : 120,0 · 100 % = 3,6 : 120 · 100 % = 3 %. Lea hat 1.000 € auf einem Konto mit 0,5 % Zinsen. Nach 5 Jahren hat sie 1.025,25 €. Bei 3 % Inflation pro Jahr ist dieser Betrag in heutigen Preisen aber nur noch etwa 884,39 € wert: Ihr Geld hat real gut 115 € Kaufkraft verloren. Erst wenn die Zinsen mindestens so hoch sind wie die Inflationsrate, bleibt die Kaufkraft erhalten."
+    ],
+    "takeaway": "Die Inflationsrate ist die prozentuale Veränderung des Verbraucherpreisindex; liegen die Zinsen unter der Inflationsrate, verliert Erspartes an Kaufkraft. Die EZB strebt mittelfristig 2 % an.",
+    "sourceIds": ["lpr", "lpm", "destatisvpi", "ezb", "bbgeldpolitik", "stabg1"],
+    "quiz": {
+      "question": "Dein Sparkonto bringt 1 % Zinsen, die Inflationsrate beträgt 3 %. Was passiert mit deiner Kaufkraft?",
+      "answer": "Sie sinkt, weil die Preise schneller steigen als dein Guthaben.",
+      "wrong": [
+        "Sie steigt, weil du Zinsen bekommst.",
+        "Sie bleibt gleich, weil der Kontostand nicht sinkt."
+      ],
+      "explanation": "Der Kontostand wächst um 1 %, die Preise um 3 %. Für dein Geld bekommst du also real weniger. Man spricht von einem negativen Realzins."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wer gewinnt, wer verliert bei Inflation?",
+      "instruction": "Entscheide, ob die Person durch steigende Preise eher verliert oder eher gewinnt.",
+      "categories": ["Verliert eher", "Gewinnt eher"],
+      "entries": [
+        { "text": "Eine Rentnerin mit festem Einkommen, das nicht steigt.", "target": 0, "feedback": "Festes Einkommen verliert an Kaufkraft." },
+        { "text": "Ein Sparer mit 0,5 % Zinsen bei 4 % Inflation.", "target": 0, "feedback": "Der Realzins ist negativ." },
+        { "text": "Eine Familie mit Baukredit zu festem Zins.", "target": 1, "feedback": "Die Schulden werden real weniger wert." },
+        { "text": "Ein Azubi, dessen Vergütung ein Jahr lang gleich bleibt.", "target": 0, "feedback": "Mit gleicher Vergütung kauft er weniger." },
+        { "text": "Der Staat mit hohen Schulden zu festen Zinsen.", "target": 1, "feedback": "Auch für den Staat sinkt der reale Wert der Schulden." }
+      ],
+      "conclusion": "Inflation verteilt Kaufkraft um: von Sparern und Menschen mit festem Einkommen hin zu Schuldnern mit festem Zins."
+    },
+    "practice": "inflationRate",
+    "lab": "purchasingPower",
+    "tasks": {
+      "1": {
+        "prompt": "Der Verbraucherpreisindex steigt von 115,0 auf 117,3 Punkte. Berechne die Inflationsrate.",
+        "hints": [
+          "Veränderung = 117,3 − 115,0.",
+          "Veränderung : 115 · 100 %."
+        ],
+        "model": "Veränderung: 117,3 − 115,0 = 2,3 Punkte. Inflationsrate: 2,3 : 115 · 100 % = 2 %.",
+        "criteria": [
+          "Du berechnest die Veränderung des Index.",
+          "Du beziehst sie auf den alten Wert.",
+          "Dein Ergebnis stimmt."
+        ]
+      },
+      "2": {
+        "prompt": "Deine Großmutter will dir 2.000 € schenken und rät dir, das Geld auf ein Sparbuch mit 0,5 % Zinsen zu legen. Die Inflationsrate liegt bei 2,5 %. Beurteile den Rat und schlage eine Alternative vor, die zu deinen Zielen passt.",
+        "hints": [
+          "Vergleiche Zinssatz und Inflationsrate.",
+          "Welche Anlagen bringen mehr, und was brauchst du wann?"
+        ],
+        "model": "Das Sparbuch ist sicher, aber mit 0,5 % Zinsen bei 2,5 % Inflation verliert das Geld jedes Jahr etwa 2 % an Kaufkraft. Der Rat schützt also vor Verlust des Betrags, nicht aber vor Verlust der Kaufkraft. Als Alternative lege ich einen Notgroschen auf ein Tagesgeldkonto mit besserem Zins, einen Teil, den ich in zwei Jahren für den Führerschein brauche, als Festgeld, und einen kleinen Teil, den ich lange nicht brauche, in einen breit gestreuten Fonds.",
+        "criteria": [
+          "Du vergleichst Zins und Inflation richtig.",
+          "Du beurteilst den Rat differenziert.",
+          "Deine Alternative passt zu Zielen und Anlagedauer."
+        ]
+      }
+    }
+  }
+]

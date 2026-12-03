@@ -1,0 +1,335 @@
+[
+  {
+    "id": "re-ausbildungsvertrag",
+    "lb": 5,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 5 · R9 & M9",
+    "title": "Der Berufsausbildungsvertrag",
+    "intro": "Bevor die Ausbildung beginnt, schließen du und dein Ausbildungsbetrieb einen Berufsausbildungsvertrag. Was darin stehen muss, regelt das Berufsbildungsgesetz (BBiG).",
+    "paragraphs": [
+      "Der Ausbildende muss den wesentlichen Inhalt des Vertrags spätestens vor Beginn der Ausbildung in Textform festhalten (§ 11 BBiG). Dazu gehören unter anderem: Art, Gliederung und Ziel der Ausbildung, Beginn und Dauer, Ausbildungsmaßnahmen außerhalb des Betriebs, die regelmäßige tägliche Ausbildungszeit, die Dauer der Probezeit, Zahlung und Höhe der Vergütung, die Dauer des Urlaubs, die Voraussetzungen einer Kündigung und die Form des Ausbildungsnachweises. Bist du noch minderjährig, unterschreiben deine Eltern als gesetzliche Vertreter mit. Die Probezeit dauert mindestens einen und höchstens vier Monate (§ 20). In der Probezeit können beide Seiten jederzeit ohne Frist kündigen; danach kann der Betrieb nur aus wichtigem Grund kündigen, du selbst auch mit vier Wochen Frist, wenn du die Ausbildung aufgibst oder einen anderen Beruf lernen willst (§ 22). Eine Kündigung muss schriftlich erfolgen. Die Vergütung steigt mindestens jährlich (§ 17).",
+      "Beispiel: Jana beginnt am 1. September eine dreijährige Ausbildung zur Kauffrau für Büromanagement. Laut Vertrag erhält sie im ersten Jahr 950 €, im zweiten 1.030 € und im dritten 1.110 € im Monat. Über die ganze Ausbildung sind das 12 · 950 € + 12 · 1.030 € + 12 · 1.110 € = 11.400 € + 12.360 € + 13.320 € = 37.080 €. Die Probezeit beträgt drei Monate. Im Oktober merkt Jana, dass ihr der Beruf nicht liegt; sie kann in der Probezeit ohne Frist schriftlich kündigen. Im Februar dürfte sie nur noch mit vier Wochen Frist kündigen und müsste den Grund angeben."
+    ],
+    "takeaway": "Der Ausbildungsvertrag hält die Mindestinhalte nach § 11 BBiG in Textform fest; die Probezeit dauert ein bis vier Monate, in ihr ist eine Kündigung jederzeit möglich, danach nur aus wichtigem Grund oder durch den Azubi mit vier Wochen Frist.",
+    "sourceIds": ["lpr", "lpm", "bbig10", "bbig11", "bbig17", "bbig20", "bbig21", "bbig22"],
+    "quiz": {
+      "question": "Wie lange darf die Probezeit in der Berufsausbildung höchstens dauern?",
+      "answer": "Vier Monate.",
+      "wrong": [
+        "Sechs Monate wie bei vielen Arbeitsverträgen.",
+        "Zwei Wochen."
+      ],
+      "explanation": "Nach § 20 BBiG beträgt die Probezeit mindestens einen und höchstens vier Monate. Die sechs Monate, die du vielleicht kennst, gelten für Arbeitsverträge, nicht für Ausbildungsverträge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kündigung zulässig?",
+      "instruction": "Entscheide, ob die Kündigung nach § 22 BBiG zulässig ist.",
+      "categories": ["Zulässig", "Nicht zulässig"],
+      "entries": [
+        { "text": "In der sechsten Woche der Probezeit kündigt der Betrieb schriftlich ohne Frist und ohne Grund.", "target": 0, "feedback": "In der Probezeit können beide Seiten jederzeit ohne Frist kündigen." },
+        { "text": "Nach der Probezeit kündigt der Betrieb, weil die Aufträge zurückgehen.", "target": 1, "feedback": "Nach der Probezeit kann der Betrieb nur aus wichtigem Grund kündigen; schlechte Auftragslage reicht in der Regel nicht." },
+        { "text": "Im zweiten Jahr kündigt eine Azubi mit vier Wochen Frist, weil sie Pflegefachfrau werden will.", "target": 0, "feedback": "Wer einen anderen Beruf lernen will, kann mit vier Wochen Frist kündigen." },
+        { "text": "Der Ausbilder kündigt per WhatsApp.", "target": 1, "feedback": "Die Kündigung muss schriftlich erfolgen; eine elektronische Form ist ausgeschlossen." },
+        { "text": "Nach der Probezeit kündigt der Betrieb fristlos, weil der Azubi wiederholt Geld aus der Kasse genommen hat.", "target": 0, "feedback": "Diebstahl ist ein wichtiger Grund." }
+      ],
+      "conclusion": "Nach der Probezeit bist du in der Ausbildung gut geschützt; das gilt aber nur, wenn du auch deine Pflichten erfüllst."
+    },
+    "practice": "trainingPayTotal",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Azubi erhält im ersten Jahr 880 €, im zweiten 960 € und im dritten 1.040 € im Monat. Berechne die Vergütung für jedes Jahr und für die gesamte Ausbildung.",
+        "hints": [
+          "Jahresvergütung = Monatsbetrag · 12.",
+          "Die drei Jahre addieren."
+        ],
+        "model": "Jahr 1: 880 € · 12 = 10.560 €. Jahr 2: 960 € · 12 = 11.520 €. Jahr 3: 1.040 € · 12 = 12.480 €. Gesamt: 10.560 € + 11.520 € + 12.480 € = 34.560 €.",
+        "criteria": [
+          "Du rechnest jedes Jahr mit 12 Monaten.",
+          "Du addierst alle drei Jahre.",
+          "Dein Ergebnis stimmt."
+        ]
+      },
+      "2": {
+        "prompt": "Du bekommst deinen Ausbildungsvertrag zur Durchsicht. Erstelle eine Prüfliste mit sechs Punkten, die du vor der Unterschrift kontrollierst, und erkläre, was du tust, wenn ein Punkt fehlt.",
+        "hints": [
+          "Nutze die Mindestinhalte aus § 11 BBiG.",
+          "Wer hilft dir bei Fragen zum Vertrag?"
+        ],
+        "model": "1. Ausbildungsberuf, Ziel und sachliche und zeitliche Gliederung. 2. Beginn und Dauer. 3. Tägliche Ausbildungszeit. 4. Probezeit zwischen einem und vier Monaten. 5. Höhe der Vergütung für jedes Jahr, steigend. 6. Urlaub und Kündigungsvoraussetzungen. Fehlt ein Punkt, spreche ich den Betrieb an und bitte um Ergänzung. Bei Unsicherheit frage ich die Ausbildungsberatung der zuständigen Kammer; meine Eltern unterschreiben mit, solange ich minderjährig bin.",
+        "criteria": [
+          "Deine Prüfliste nennt zentrale Mindestinhalte.",
+          "Du kennst die Grenzen der Probezeit.",
+          "Du nennst ein sinnvolles Vorgehen und eine Anlaufstelle."
+        ]
+      }
+    }
+  },
+  {
+    "id": "re-rechte-pflichten-ausbildung",
+    "lb": 5,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 5 · R9 & M9",
+    "title": "Rechte und Pflichten in der Ausbildung",
+    "intro": "Aus dem Ausbildungsvertrag ergeben sich Pflichten für beide Seiten. Was für den Betrieb Pflicht ist, ist dein Recht, und umgekehrt.",
+    "paragraphs": [
+      "Als Auszubildender musst du dich bemühen, die berufliche Handlungsfähigkeit zu erwerben (§ 13 BBiG). Das heißt: Aufgaben sorgfältig ausführen, an der Berufsschule und an Prüfungen teilnehmen, Weisungen der Ausbilder folgen, die Betriebsordnung beachten, Werkzeuge und Maschinen pfleglich behandeln, über Betriebs- und Geschäftsgeheimnisse schweigen und einen Ausbildungsnachweis führen. Der Ausbildende muss dafür sorgen, dass du alles lernst, was zum Ausbildungsziel gehört, dir Ausbildungsmittel wie Werkzeuge und Werkstoffe kostenlos stellen, dich zum Besuch der Berufsschule anhalten und dir nur Aufgaben geben, die dem Ausbildungszweck dienen (§ 14). Er muss dich für die Berufsschule freistellen (§ 15), dir eine angemessene, jährlich steigende Vergütung zahlen (§ 17) und dir am Ende ein Zeugnis ausstellen (§ 16).",
+      "Beispiel: Max lernt Anlagenmechaniker. In den letzten drei Wochen musste er fast nur das Lager aufräumen und das Auto des Chefs waschen. Das Autowaschen dient nicht dem Ausbildungszweck, und Aufräumen gehört nur in angemessenem Umfang dazu. Max spricht zuerst mit seinem Ausbilder und zeigt ihm seinen Ausbildungsnachweis, in dem die Tätigkeiten stehen. Ändert sich nichts, wendet er sich an die Ausbildungsberatung der Handwerkskammer. Umgekehrt muss Max den Nachweis regelmäßig führen und pünktlich zur Berufsschule gehen; schwänzt er, verletzt er seine Pflichten und riskiert eine Abmahnung."
+    ],
+    "takeaway": "Der Azubi muss lernen, Weisungen folgen, die Berufsschule besuchen, schweigen und den Ausbildungsnachweis führen; der Betrieb muss ausbilden, Ausbildungsmittel kostenlos stellen, freistellen, Vergütung zahlen und ein Zeugnis ausstellen.",
+    "sourceIds": ["lpr", "lpm", "bbig13", "bbig14", "bbig15", "bbig16", "bbig17"],
+    "quiz": {
+      "question": "Wer bezahlt die Werkzeuge, die du für die Ausbildung im Betrieb brauchst?",
+      "answer": "Der Ausbildende stellt sie kostenlos zur Verfügung.",
+      "wrong": [
+        "Du kaufst sie selbst von deiner Vergütung.",
+        "Die Berufsschule."
+      ],
+      "explanation": "Nach § 14 BBiG muss der Ausbildende die Ausbildungsmittel, insbesondere Werkzeuge und Werkstoffe, kostenlos zur Verfügung stellen, soweit sie für die Ausbildung im Betrieb und für die Prüfungen nötig sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wessen Pflicht?",
+      "instruction": "Entscheide, ob die Pflicht beim Azubi oder beim Ausbildungsbetrieb liegt.",
+      "categories": ["Pflicht des Azubis", "Pflicht des Betriebs"],
+      "entries": [
+        { "text": "Den Ausbildungsnachweis regelmäßig führen", "target": 0, "feedback": "§ 13 BBiG: Der Azubi führt den Nachweis." },
+        { "text": "Für die Berufsschule freistellen", "target": 1, "feedback": "§ 15 BBiG: Der Betrieb muss freistellen." },
+        { "text": "Über Kundendaten schweigen", "target": 0, "feedback": "Schweigepflicht über Betriebsgeheimnisse gilt für den Azubi." },
+        { "text": "Ein Zeugnis am Ende der Ausbildung ausstellen", "target": 1, "feedback": "§ 16 BBiG: Der Betrieb stellt das Zeugnis aus." },
+        { "text": "Maschinen pfleglich behandeln", "target": 0, "feedback": "Sorgfalt mit Arbeitsmitteln ist Pflicht des Azubis." },
+        { "text": "Nur Aufgaben übertragen, die dem Ausbildungszweck dienen", "target": 1, "feedback": "§ 14 BBiG verpflichtet den Betrieb." }
+      ],
+      "conclusion": "Rechte und Pflichten sind zwei Seiten derselben Medaille: Die Pflicht des Betriebs ist dein Recht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Leite aus vier Pflichten des Ausbildenden nach §§ 14 bis 17 BBiG je ein Recht ab, das du als Azubi hast.",
+        "hints": [
+          "Pflicht des Betriebs = Recht des Azubis.",
+          "Denke an Ausbilden, Ausbildungsmittel, Freistellung, Vergütung, Zeugnis."
+        ],
+        "model": "Der Betrieb muss mir alles beibringen, was zum Ausbildungsziel gehört; ich habe ein Recht auf eine vollständige Ausbildung. Er muss Werkzeuge kostenlos stellen; ich habe ein Recht auf kostenlose Ausbildungsmittel. Er muss mich für die Berufsschule freistellen; ich habe ein Recht, sie während der Arbeitszeit zu besuchen. Er muss mir eine jährlich steigende Vergütung zahlen; ich habe ein Recht auf diese Vergütung.",
+        "criteria": [
+          "Du nennst vier Pflichten des Betriebs.",
+          "Du leitest daraus passende Rechte ab.",
+          "Du ordnest die Paragrafen richtig zu."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Freundin erzählt: „Mein Chef verlangt, dass ich meine Arbeitshose selbst kaufe und den Ausbildungsnachweis in meiner Freizeit schreibe.“ Prüfe beide Forderungen mithilfe des BBiG und rate ihr, wie sie vorgehen soll.",
+        "hints": [
+          "Was sagt § 14 über Ausbildungsmittel und den Nachweis?",
+          "Wer kann bei Streit vermitteln?"
+        ],
+        "model": "Ausbildungsmittel wie Werkzeuge und Werkstoffe muss der Betrieb nach § 14 BBiG kostenlos stellen; ob Arbeitskleidung dazu gehört, hängt vom Beruf ab. Ist sie vorgeschriebene Schutzkleidung, muss der Betrieb sie stellen; normale Kleidung trägt sie selbst. Den Ausbildungsnachweis muss sie zwar führen (§ 13), der Betrieb muss ihr aber nach § 14 Gelegenheit geben, ihn während der Ausbildungszeit zu schreiben. Ich rate ihr, zuerst ruhig mit dem Ausbilder zu sprechen und den Paragrafen zu nennen; hilft das nicht, wendet sie sich an die Ausbildungsberatung ihrer Kammer.",
+        "criteria": [
+          "Du prüfst beide Forderungen am BBiG.",
+          "Du unterscheidest zwischen berechtigt und unberechtigt.",
+          "Du gibst einen sinnvollen Rat mit Anlaufstelle."
+        ]
+      }
+    }
+  },
+  {
+    "id": "re-jugendarbeitsschutz-ausbildung",
+    "lb": 5,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 5 · R9 & M9",
+    "title": "Das Jugendarbeitsschutzgesetz in der Ausbildung",
+    "intro": "Bist du bei Ausbildungsbeginn noch keine 18, schützt dich das Jugendarbeitsschutzgesetz (JArbSchG) zusätzlich. Du prüfst an Fällen, was es für deinen Ausbildungsberuf bedeutet.",
+    "paragraphs": [
+      "Jugendliche dürfen höchstens 8 Stunden täglich und 40 Stunden wöchentlich arbeiten (§ 8); 8,5 Stunden sind nur erlaubt, wenn an anderen Tagen derselben Woche weniger gearbeitet wird. Die Berufsschulzeit zählt zur Arbeitszeit: Vor einem Unterricht, der vor 9 Uhr beginnt, darfst du nicht beschäftigt werden, und ein Berufsschultag mit mehr als fünf Unterrichtsstunden wird einmal pro Woche mit der durchschnittlichen täglichen Arbeitszeit angerechnet; du musst danach nicht mehr in den Betrieb (§ 9). Dazu kommen Pausen von 30 Minuten bei mehr als 4,5 bis 6 Stunden und 60 Minuten bei mehr als 6 Stunden (§ 11), eine Schichtzeit von höchstens 10 Stunden (§ 12), 12 Stunden Freizeit zwischen zwei Arbeitstagen (§ 13), Arbeit nur zwischen 6 und 20 Uhr (§ 14, mit Ausnahmen etwa für Bäckereien: ab 16 Jahren ab 5 Uhr, ab 17 Jahren ab 4 Uhr), die Fünf-Tage-Woche (§ 15) und Urlaub von 30, 27 oder 25 Werktagen je nach Alter zu Beginn des Kalenderjahres (§ 19). Vor Beginn der Ausbildung brauchst du eine ärztliche Erstuntersuchung (§ 32).",
+      "Beispiel: Lena, 16 Jahre, lernt Bäckerin. Dienstags hat sie Berufsschule mit sechs Unterrichtsstunden; dieser Tag zählt mit 8 Stunden. An vier Tagen arbeitet sie im Betrieb von 5 Uhr bis 14 Uhr mit 60 Minuten Pause: 9 Stunden Schichtzeit minus 1 Stunde Pause gleich 8 Stunden Arbeit. Wochenarbeitszeit: 4 · 8 + 8 = 40 Stunden an fünf Tagen. Der Plan ist zulässig. Wollte der Chef sie wie die 17‑jährigen Kollegen ab 4 Uhr einsetzen, wäre das nicht erlaubt. Weil Lena am 1. Januar 16 Jahre alt war, stehen ihr in diesem Jahr 27 Werktage Urlaub zu."
+    ],
+    "takeaway": "Für Jugendliche in der Ausbildung gelten höchstens 8 Stunden täglich und 40 Stunden wöchentlich einschließlich Berufsschule, Arbeit grundsätzlich zwischen 6 und 20 Uhr, feste Pausen, 12 Stunden Freizeit, die Fünf-Tage-Woche und 25 bis 30 Werktage Urlaub.",
+    "sourceIds": ["lpr", "lpm", "jarbschg8", "jarbschg9", "jarbschg11", "jarbschg12", "jarbschg13", "jarbschg14", "jarbschg15", "jarbschg19", "jarbschg32"],
+    "quiz": {
+      "question": "Wie wird ein Berufsschultag mit mehr als fünf Unterrichtsstunden einmal pro Woche auf die Arbeitszeit angerechnet?",
+      "answer": "Mit der durchschnittlichen täglichen Arbeitszeit; danach muss der Azubi nicht mehr in den Betrieb.",
+      "wrong": [
+        "Gar nicht, weil Schule keine Arbeit ist.",
+        "Nur mit der tatsächlichen Unterrichtszeit von etwa 4,5 Stunden."
+      ],
+      "explanation": "§ 9 JArbSchG verbietet die Beschäftigung an diesem Tag und rechnet ihn mit der durchschnittlichen täglichen Arbeitszeit an, bei einer 40‑Stunden‑Woche mit 8 Stunden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erlaubt nach dem JArbSchG?",
+      "instruction": "Entscheide für jeden Fall eines jugendlichen Azubis, ob er erlaubt ist.",
+      "categories": ["Erlaubt", "Nicht erlaubt"],
+      "entries": [
+        { "text": "Ein 16‑jähriger Bäckerlehrling beginnt um 5 Uhr.", "target": 0, "feedback": "In Bäckereien dürfen Jugendliche ab 16 Jahren ab 5 Uhr arbeiten." },
+        { "text": "Eine 15‑jährige Azubi im Büro beginnt um 5:30 Uhr.", "target": 1, "feedback": "Grundsätzlich erst ab 6 Uhr (§ 14)." },
+        { "text": "Nach sechs Unterrichtsstunden in der Berufsschule soll der Azubi noch drei Stunden in den Betrieb.", "target": 1, "feedback": "Nach einem langen Berufsschultag ist die Beschäftigung verboten (§ 9)." },
+        { "text": "Arbeitsende um 22 Uhr, Arbeitsbeginn am nächsten Tag um 8 Uhr.", "target": 1, "feedback": "Nur 10 Stunden Freizeit; mindestens 12 sind vorgeschrieben (§ 13)." },
+        { "text": "Montag bis Donnerstag je 8 Stunden im Betrieb, Freitag langer Berufsschultag.", "target": 0, "feedback": "32 + 8 = 40 Stunden an fünf Tagen: zulässig." },
+        { "text": "7 Stunden Arbeit mit nur 30 Minuten Pause.", "target": 1, "feedback": "Bei mehr als 6 Stunden sind 60 Minuten Pause Pflicht (§ 11)." }
+      ],
+      "conclusion": "Viele Regeln greifen ineinander; einen Plan prüfst du deshalb immer an allen Grenzen zugleich."
+    },
+    "practice": "apprenticeHours",
+    "lab": "apprenticeWeek",
+    "tasks": {
+      "1": {
+        "prompt": "Ein 17‑jähriger Azubi hat donnerstags einen langen Berufsschultag. An den anderen vier Tagen arbeitet er von 7:30 Uhr bis 16:30 Uhr mit 60 Minuten Pause. Berechne die Wochenarbeitszeit und prüfe, ob der Plan zulässig ist.",
+        "hints": [
+          "Schichtzeit minus Pause ergibt die tägliche Arbeitszeit.",
+          "Der Berufsschultag zählt mit 8 Stunden."
+        ],
+        "model": "Schichtzeit 7:30 bis 16:30 Uhr = 9 Stunden, minus 1 Stunde Pause = 8 Stunden. Vier Tage: 32 Stunden, plus 8 Stunden Berufsschultag = 40 Stunden an fünf Tagen. Arbeit zwischen 6 und 20 Uhr, Schichtzeit unter 10 Stunden, Pause ausreichend: Der Plan ist zulässig.",
+        "criteria": [
+          "Du berechnest die tägliche Arbeitszeit richtig.",
+          "Du rechnest den Berufsschultag an.",
+          "Du prüfst mehrere Grenzen des Gesetzes."
+        ]
+      },
+      "2": {
+        "prompt": "Untersuche für deinen angestrebten Ausbildungsberuf, welche Regeln des Jugendarbeitsschutzgesetzes besonders wichtig sind, und beurteile, welchen Wert das Gesetz für jugendliche Berufstätige hat.",
+        "hints": [
+          "Gibt es in deinem Beruf frühe Arbeitszeiten, Schichten, Wochenenden?",
+          "Wovor schützt dich das Gesetz?"
+        ],
+        "model": "Ich möchte Köchin werden. In der Gastronomie wird abends und am Wochenende gearbeitet. Für mich sind deshalb wichtig: Ab 16 Jahren darf ich in Gaststätten bis 22 Uhr arbeiten, danach brauche ich 12 Stunden Freizeit, die Schichtzeit ist auf 11 Stunden begrenzt, und ich arbeite höchstens 40 Stunden an fünf Tagen. Das Gesetz schützt meine Gesundheit und sorgt dafür, dass mir neben Arbeit und Berufsschule Zeit zum Lernen und Erholen bleibt. Gerade in Branchen mit viel Arbeit ist dieser Schutz wertvoll, weil Jugendliche sich oft nicht trauen, Nein zu sagen.",
+        "criteria": [
+          "Du nennst Regeln, die zu deinem Beruf passen.",
+          "Du begründest, wovor sie schützen.",
+          "Du beurteilst den Wert des Gesetzes."
+        ]
+      }
+    }
+  },
+  {
+    "id": "re-geldgeschaefte-rechtlich",
+    "lb": 5,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 5 · R9 & M9",
+    "title": "Geldgeschäfte von Jugendlichen und Erwachsenen rechtlich planen",
+    "intro": "Mit 15 darfst du nicht alles, was eine Erwachsene darf. Wer ein Konto eröffnet, einen Kredit aufnimmt oder einen Handyvertrag abschließt, muss wissen, welche Regeln für sein Alter gelten.",
+    "paragraphs": [
+      "Mit 18 Jahren bist du volljährig und voll geschäftsfähig (§ 2 BGB). Kinder unter 7 Jahren sind geschäftsunfähig (§ 104), von 7 bis 17 Jahren bist du beschränkt geschäftsfähig (§ 106): Verträge, die dir nicht nur rechtliche Vorteile bringen, brauchen die Zustimmung deiner Eltern (§ 107). Ausnahme ist der Taschengeldparagraf: Was du mit Mitteln bezahlst, die dir zur freien Verfügung überlassen wurden, ist wirksam (§ 110). Ein Girokonto für Minderjährige eröffnet die Bank deshalb nur mit Zustimmung der Eltern, meist als Guthabenkonto ohne Dispo. Einen Kredit für Minderjährige müssten die Eltern beantragen und zusätzlich das Familiengericht genehmigen (§ 1643 mit § 1854 BGB). Jede Verbraucherin und jeder Verbraucher mit rechtmäßigem Aufenthalt in der EU hat Anspruch auf ein Basiskonto (§ 31 ZKG). Volljährige können Kredite selbst aufnehmen und haften dann auch allein.",
+      "Beispiel: Kai ist 16 und beginnt eine Ausbildung. Er vergleicht zwei Girokonten. Bank A: für Azubis 0 € Grundpreis, Karte kostenlos. Bank B: 4,90 € im Monat, jede beleglose Buchung 0,20 €, bei 30 Buchungen im Monat, Karte 12 € im Jahr. Jahreskosten B: 12 · 4,90 € + 12 · 30 · 0,20 € + 12 € = 58,80 € + 72 € + 12 € = 142,80 €. Kai wählt Bank A, seine Eltern unterschreiben mit. Den Handyvertrag mit 24 Monaten Laufzeit kann er ohne Eltern nicht wirksam abschließen; ein Prepaid-Guthaben von seinem Taschengeld dagegen schon."
+    ],
+    "takeaway": "Minderjährige ab 7 Jahren sind beschränkt geschäftsfähig: Konto und Verträge brauchen die Zustimmung der Eltern, Kredite zusätzlich das Familiengericht; ab 18 handelst du allein und haftest auch allein.",
+    "sourceIds": ["lpr", "lpm", "bgb2", "bgb104", "bgb106", "bgb107", "bgb110", "bgb1643", "bgb1854", "zkg31"],
+    "quiz": {
+      "question": "Die 15‑jährige Mia kauft von ihrem Taschengeld ein Buch für 12 €. Ist der Kauf wirksam?",
+      "answer": "Ja, nach dem Taschengeldparagrafen (§ 110 BGB).",
+      "wrong": [
+        "Nein, Minderjährige dürfen gar nichts kaufen.",
+        "Nur, wenn die Eltern den Kassenbon unterschreiben."
+      ],
+      "explanation": "Mia ist beschränkt geschäftsfähig. Bezahlt sie mit Mitteln, die ihr zur freien Verfügung überlassen wurden, ist der Vertrag nach § 110 BGB von Anfang an wirksam."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Allein wirksam?",
+      "instruction": "Entscheide, ob das Geldgeschäft allein wirksam ist oder eine Zustimmung braucht.",
+      "categories": ["Allein wirksam", "Zustimmung nötig"],
+      "entries": [
+        { "text": "Ein 16‑Jähriger kauft vom Taschengeld eine Kinokarte.", "target": 0, "feedback": "Taschengeldparagraf: wirksam." },
+        { "text": "Eine 17‑Jährige schließt einen Handyvertrag über 24 Monate ab.", "target": 1, "feedback": "Laufende Verpflichtungen brauchen die Zustimmung der Eltern." },
+        { "text": "Ein 15‑Jähriger eröffnet ein Girokonto.", "target": 1, "feedback": "Die Bank verlangt die Zustimmung der Eltern." },
+        { "text": "Eine 19‑Jährige nimmt einen Ratenkredit auf.", "target": 0, "feedback": "Volljährige sind voll geschäftsfähig und haften allein." },
+        { "text": "Ein 17‑Jähriger möchte einen Kredit für ein Moped.", "target": 1, "feedback": "Eltern und Familiengericht müssten zustimmen." },
+        { "text": "Ein 14‑Jähriger bekommt ein Geldgeschenk von der Tante.", "target": 0, "feedback": "Ein reines Geschenk bringt nur rechtliche Vorteile (§ 107)." }
+      ],
+      "conclusion": "Das Recht schützt Minderjährige vor Schulden, die sie nicht überblicken; mit 18 endet dieser Schutz."
+    },
+    "practice": "accountFees",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Girokonto kostet 3,50 € im Monat, jede beleglose Buchung 0,15 €, die Karte 10 € im Jahr. Du hast etwa 40 Buchungen im Monat. Berechne die Jahreskosten.",
+        "hints": [
+          "Grundpreis · 12 + Buchungen · Preis · 12.",
+          "Kartenentgelt einmal pro Jahr dazurechnen."
+        ],
+        "model": "Grundpreis: 3,50 € · 12 = 42 €. Buchungen: 40 · 0,15 € · 12 = 72 €. Karte: 10 €. Jahreskosten: 42 € + 72 € + 10 € = 124 €.",
+        "criteria": [
+          "Du rechnest alle Posten auf ein Jahr hoch.",
+          "Du addierst richtig.",
+          "Du gibst die Jahreskosten in Euro an."
+        ]
+      },
+      "2": {
+        "prompt": "Plane die Geldgeschäfte für deinen Ausbildungsstart mit 16 Jahren und vergleiche, was sich ändert, wenn du 18 wirst: Girokonto, Sparplan, Handyvertrag und ein möglicher Kredit für einen Roller.",
+        "hints": [
+          "Welche Geschäfte brauchen die Zustimmung der Eltern?",
+          "Was ändert sich an Rechten und Haftung mit 18?"
+        ],
+        "model": "Mit 16 eröffne ich mit Zustimmung meiner Eltern ein kostenloses Azubi-Girokonto als Guthabenkonto und einen Sparplan; der Handyvertrag läuft über meine Eltern oder mit ihrer Zustimmung. Einen Kredit für den Roller kann ich praktisch nicht aufnehmen, weil Eltern und Familiengericht zustimmen müssten; ich spare deshalb. Mit 18 bin ich voll geschäftsfähig: Ich kann Verträge und Kredite selbst abschließen, hafte aber auch allein. Dann prüfe ich, ob ich das Konto in ein Konto mit Dispo umwandeln will, und verzichte trotzdem auf Schulden für Dinge, die ich nicht dringend brauche.",
+        "criteria": [
+          "Du ordnest die Geschäfte rechtlich richtig ein.",
+          "Du beschreibst die Änderungen mit 18.",
+          "Deine Planung ist verantwortungsbewusst."
+        ]
+      }
+    }
+  },
+  {
+    "id": "re-onlinegeschaefte-sicherheit",
+    "lb": 5,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 5 · R9 & M9",
+    "title": "Sicherheit und Rechtssicherheit bei Onlinegeschäften und Onlinebanking",
+    "intro": "Online einkaufen und Bankgeschäfte am Handy sind bequem. Damit du dein Geld nicht an Betrüger verlierst und deine Rechte kennst, beurteilst du Sicherheit und Rechtssicherheit.",
+    "paragraphs": [
+      "Rechtssicherheit beim Onlinekauf: Bei einem Kauf von einem Unternehmen kannst du den Vertrag in der Regel 14 Tage ohne Grund widerrufen (§ 312g, § 355 BGB); bei Waren beginnt die Frist mit dem Erhalt (§ 356). Der Bestellknopf muss eindeutig sein, z. B. „zahlungspflichtig bestellen“ (§ 312j). Fake-Shops erkennst du an fehlendem Impressum, unrealistisch niedrigen Preisen und nur Vorkasse als Zahlungsart. Sicherheit beim Onlinebanking: Freigaben erfolgen mit zwei Faktoren, etwa Passwort und App (starke Kundenauthentifizierung, § 55 ZAG). PIN, Passwort und TAN gibst du nie weiter; Banken fragen nie per E-Mail oder Anruf danach. Geht die Karte verloren, sperrst du sie sofort, etwa über den Sperr-Notruf 116 116. Bei einer nicht autorisierten Zahlung muss die Bank den Betrag erstatten (§ 675u); vor der Sperrmeldung haftest du bei Verlust bis 50 €, bei grober Fahrlässigkeit voll (§ 675v).",
+      "Beispiel: Ben bekommt eine SMS: „Ihr Konto wurde gesperrt, bitte bestätigen Sie Ihre Daten“ mit einem Link. Er klickt nicht, sondern öffnet die Banking-App direkt: Dort ist alles normal, es war Phishing. Am selben Tag bestellt er Sneaker für 120 € in einem Onlineshop mit Impressum und Bezahlung auf Rechnung. Sie kommen am 3. März an, passen nicht, und er widerruft am 10. März per E-Mail, innerhalb der 14 Tage. Seine Freundin hat dagegen die PIN auf die Karte geschrieben; als die Karte gestohlen wird, ist das grob fahrlässig, und sie haftet für die Abbuchungen vor der Sperre."
+    ],
+    "takeaway": "Online hast du gegenüber Unternehmen meist 14 Tage Widerrufsrecht ab Erhalt der Ware; beim Onlinebanking schützen Zwei-Faktor-Freigabe, Geheimhaltung von PIN und TAN und eine sofortige Sperre über 116 116.",
+    "sourceIds": ["lpr", "lpm", "bgb312g", "bgb312j", "bgb355", "bgb356", "zag55", "bgb675u", "bgb675v", "sperrnotruf", "vzphishing", "vzfakeshop", "polizeiphishing"],
+    "quiz": {
+      "question": "Eine E-Mail deiner angeblichen Bank bittet dich, über einen Link deine TAN zu bestätigen. Was tust du?",
+      "answer": "Nicht klicken, nichts eingeben und die Bank über den bekannten Weg kontaktieren.",
+      "wrong": [
+        "Schnell die TAN eingeben, damit das Konto nicht gesperrt wird.",
+        "Antworten und nach dem Grund fragen."
+      ],
+      "explanation": "Banken fragen nie per E-Mail oder SMS nach PIN oder TAN. Solche Nachrichten sind Phishing. Wer die Daten trotzdem eingibt, handelt grob fahrlässig und kann den Schaden selbst tragen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sicher oder Warnsignal?",
+      "instruction": "Entscheide, ob das Merkmal für ein sicheres Onlinegeschäft spricht oder ein Warnsignal ist.",
+      "categories": ["Spricht für Sicherheit", "Warnsignal"],
+      "entries": [
+        { "text": "Der Shop hat ein vollständiges Impressum mit Anschrift.", "target": 0, "feedback": "Ein Impressum ist Pflicht und ein gutes Zeichen." },
+        { "text": "Markenware für 70 % unter dem üblichen Preis, nur Vorkasse.", "target": 1, "feedback": "Typisch für Fake-Shops." },
+        { "text": "Die Bank-App verlangt für jede Überweisung eine Freigabe mit Fingerabdruck.", "target": 0, "feedback": "Zwei-Faktor-Freigabe schützt dein Konto." },
+        { "text": "Ein Anrufer von der „Bank“ fragt nach deiner TAN.", "target": 1, "feedback": "Banken fragen nie nach TANs." },
+        { "text": "Der Bestellknopf heißt „zahlungspflichtig bestellen“.", "target": 0, "feedback": "So verlangt es § 312j BGB." },
+        { "text": "Ein Link in einer SMS führt auf eine Seite, die aussieht wie deine Bank.", "target": 1, "feedback": "Phishing: Öffne die Bank immer über die App oder die bekannte Adresse." }
+      ],
+      "conclusion": "Rechte nützen nur, wenn du sie kennst, und Sicherheit entsteht vor allem durch dein eigenes Verhalten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Du hast eine Jacke online bei einem Unternehmen bestellt, sie kommt am 5. Mai an. Bis wann kannst du spätestens widerrufen, und wie gehst du vor?",
+        "hints": [
+          "Die Frist beträgt 14 Tage ab Erhalt der Ware.",
+          "Der Widerruf muss eindeutig erklärt werden."
+        ],
+        "model": "Die Frist beginnt mit dem Erhalt am 5. Mai und dauert 14 Tage, sie endet also am 19. Mai. Ich erkläre den Widerruf eindeutig, z. B. per E-Mail oder mit dem Widerrufsformular des Shops, und schicke die Jacke zurück. Den Kaufpreis muss der Händler mir innerhalb von 14 Tagen erstatten.",
+        "criteria": [
+          "Du berechnest die Frist richtig.",
+          "Du beschreibst eine eindeutige Widerrufserklärung.",
+          "Du nennst die Rücksendung."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, warum Sicherheit und Rechtssicherheit bei Onlinegeschäften und beim Onlinebanking notwendig sind. Stelle fünf Regeln für dein eigenes Verhalten auf und begründe jede mit einem Risiko oder einem Recht.",
+        "hints": [
+          "Denke an Phishing, Fake-Shops, Kartenverlust, Widerruf.",
+          "Welche Haftungsregeln gelten bei grober Fahrlässigkeit?"
+        ],
+        "model": "Ohne Sicherheit verliert man Geld an Betrüger, ohne Rechtssicherheit trauen sich Kunden nicht, online zu kaufen. Meine Regeln: 1. PIN und TAN gebe ich niemals weiter, weil ich sonst grob fahrlässig handle und den Schaden selbst trage. 2. Ich öffne die Bank nur über die App, weil Links in Nachrichten zu Phishing-Seiten führen können. 3. Ich kaufe nur in Shops mit Impressum und sicherer Zahlungsart, weil Fake-Shops oft nur Vorkasse anbieten. 4. Bei Kartenverlust rufe ich sofort 116 116 an, damit meine Haftung auf höchstens 50 € begrenzt bleibt. 5. Ich notiere das Lieferdatum, weil mein Widerrufsrecht 14 Tage ab Erhalt gilt.",
+        "criteria": [
+          "Du begründest die Notwendigkeit.",
+          "Du stellst fünf konkrete Regeln auf.",
+          "Jede Regel ist mit einem Risiko oder Recht begründet."
+        ]
+      }
+    }
+  }
+]

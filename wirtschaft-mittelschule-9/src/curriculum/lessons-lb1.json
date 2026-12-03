@@ -1,0 +1,268 @@
+[
+  {
+    "id": "pr-projekt-wohnen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 1 · R9 & M9",
+    "title": "Projekt Wohnen: ein Zimmer für den Ausbildungsstart",
+    "intro": "In der 9. Klasse bearbeitest du ein Projekt mit komplexer Aufgabe zusammen mit den berufsorientierenden Wahlpflichtfächern, etwa Wohnen. Dabei planst du nicht nur, sondern rechnest Material, Zeit und Kosten selbst durch.",
+    "paragraphs": [
+      "Ein Projekt durchläuft fünf Phasen: Projektinitiative (Idee und Ziel), Projektplanung (Arbeitspakete, Zeit, Material, Kosten, Verantwortliche), Projektdurchführung, Projektpräsentation und Projektreflexion. Beim Thema Wohnen arbeiten mehrere Fächer zusammen: In Wirtschaft und Beruf geht es um Kosten, Verträge und Organisation, in Technik um Ausführung und Werkzeuge, in Ernährung und Soziales etwa um eine Küchenausstattung, in Wirtschaft und Kommunikation um Angebote und Dokumentation. Komplex ist die Aufgabe, weil viele Teilaufgaben zusammenpassen müssen und du sie in deiner Gruppe selbst verteilst.",
+      "Beispiel: Ein Team plant, ein Zimmer von 4 m mal 3,5 m mit 2,5 m Raumhöhe für einen Azubi zu streichen. Wandfläche: Umfang 2 · (4 m + 3,5 m) = 15 m, mal 2,5 m Höhe ergibt 37,5 m²; minus Fenster (2 m²) und Tür (2 m²) bleiben 33,5 m². Bei zwei Anstrichen sind das 67 m². Ein Liter Farbe reicht für 8 m², also braucht das Team 67 : 8 ≈ 8,38 Liter. Die Farbe gibt es nur in 5‑Liter‑Eimern zu 34,90 €, deshalb wird aufgerundet: 2 Eimer kosten 69,80 €. Wer die Eimer nicht aufrundet, steht mitten im zweiten Anstrich ohne Farbe da."
+    ],
+    "takeaway": "Ein Projekt läuft über Initiative, Planung, Durchführung, Präsentation und Reflexion; bei Material wie Farbe rechnest du Fläche mal Anstriche durch Ergiebigkeit und rundest auf ganze Gebinde auf.",
+    "sourceIds": ["lpr", "lpm", "profil"],
+    "quiz": {
+      "question": "Die Rechnung ergibt 8,38 Liter Farbe, es gibt nur 5‑Liter‑Eimer. Wie viele Eimer kauft das Team?",
+      "answer": "2 Eimer, weil auf ganze Eimer aufgerundet wird.",
+      "wrong": [
+        "1,68 Eimer, weil 8,38 : 5 = 1,68 ist.",
+        "1 Eimer, weil man immer kaufmännisch abrundet."
+      ],
+      "explanation": "8,38 : 5 ergibt 1,68 Eimer. Teile von Eimern kann man nicht kaufen, und mit einem Eimer fehlt Farbe. Deshalb wird bei Material immer auf das nächste ganze Gebinde aufgerundet: 2 Eimer."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Projektphasen beim Zimmerprojekt",
+      "instruction": "Ordne die Arbeiten des Teams den fünf Projektphasen in der richtigen Reihenfolge zu.",
+      "categories": ["1 · Initiative", "2 · Planung", "3 · Durchführung", "4 · Präsentation", "5 · Reflexion"],
+      "entries": [
+        { "text": "Die Klasse einigt sich auf das Ziel, ein Musterzimmer für einen Azubi zu gestalten.", "target": 0, "feedback": "Idee und Ziel festlegen ist die Projektinitiative." },
+        { "text": "Das Team berechnet Wandfläche, Farbmenge und Kosten und verteilt die Aufgaben.", "target": 1, "feedback": "Material, Kosten und Verantwortliche festlegen gehört zur Planung." },
+        { "text": "Die Wände werden abgeklebt und zweimal gestrichen.", "target": 2, "feedback": "Jetzt wird der Plan umgesetzt: Durchführung." },
+        { "text": "Das Team stellt das Zimmer mit Kostenaufstellung den Eltern vor.", "target": 3, "feedback": "Ergebnisse zeigen ist die Präsentation." },
+        { "text": "Alle vergleichen geplante und tatsächliche Kosten und notieren, was sie nächstes Mal ändern.", "target": 4, "feedback": "Rückblick und Verbesserung sind die Reflexion." }
+      ],
+      "conclusion": "Wer erst plant und am Ende reflektiert, merkt, wo Zeit und Geld falsch geschätzt waren, und macht es beim nächsten Projekt besser."
+    },
+    "practice": "renovationCost",
+    "tasks": {
+      "1": {
+        "prompt": "Berechne für ein Zimmer von 3 m mal 4 m mit 2,5 m Höhe, einem Fenster von 1,5 m² und einer Tür von 2 m² die Wandfläche, die Farbmenge für zwei Anstriche (1 Liter reicht für 8 m²) und die Zahl der 2,5‑Liter‑Eimer.",
+        "hints": [
+          "Wandfläche = 2 · (Länge + Breite) · Höhe − Fenster und Tür.",
+          "Liter = Fläche · Anstriche : 8; Eimer immer aufrunden."
+        ],
+        "model": "Umfang 2 · (3 m + 4 m) = 14 m, mal 2,5 m ergibt 35 m². Minus 1,5 m² und 2 m² bleiben 31,5 m². Zwei Anstriche: 63 m². 63 : 8 ≈ 7,88 Liter. 7,88 : 2,5 ≈ 3,15, also kaufe ich 4 Eimer.",
+        "criteria": [
+          "Du ziehst Fenster und Tür von der Wandfläche ab.",
+          "Du berücksichtigst beide Anstriche.",
+          "Du rundest auf ganze Eimer auf."
+        ]
+      },
+      "2": {
+        "prompt": "Deine Gruppe soll im Projekt Wohnen eine Kostenübersicht für die Erstausstattung einer kleinen Azubi-Wohnung erstellen. Beschreibe, wie ihr die Aufgabe in Arbeitspakete aufteilt, welche Fächer was beitragen und wie ihr am Ende prüft, ob das Budget eingehalten wurde.",
+        "hints": [
+          "Denke an Streichen, Möbel, Küche und Verträge.",
+          "Zum Schluss: geplante Kosten mit tatsächlichen vergleichen."
+        ],
+        "model": "Wir bilden vier Arbeitspakete: Renovierung (Technik: Fläche, Farbe, Werkzeug), Küche (Ernährung und Soziales: Grundausstattung), Möbel und Verträge (Wirtschaft und Beruf: Angebote vergleichen, Strom und Internet) und Dokumentation (Wirtschaft und Kommunikation). Jedes Paket hat eine verantwortliche Person, einen Termin und ein Teilbudget. In der Reflexion stellen wir Soll und Ist in einer Tabelle gegenüber und begründen Abweichungen.",
+        "criteria": [
+          "Du teilst die Aufgabe in sinnvolle Arbeitspakete mit Verantwortlichen.",
+          "Du ordnest Beiträge der Wahlpflichtfächer zu.",
+          "Du beschreibst eine Kontrolle mit Soll und Ist."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pr-leittext-selbstaendig",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 1 · R9 & M9",
+    "title": "Die Leittextmethode selbständig anwenden",
+    "intro": "In der 8. Klasse hat dir die Lehrkraft die Leitfragen vorgegeben. In der 9. Klasse wendest du die Leittextmethode selbständig an: Du formulierst Leitfragen, planst die Zeit und kontrollierst dein Ergebnis selbst.",
+    "paragraphs": [
+      "Die Leittextmethode hat sechs Schritte: Informieren, Planen, Entscheiden, Ausführen, Kontrollieren und Bewerten (Wiederholung aus WiB 8). Selbständig heißt: Du schreibst eigene Leitfragen (Was soll am Ende vorliegen? Welche Informationen fehlen mir? Welches Material und welche Zeit brauche ich?), erstellst einen Arbeitsplan mit Zeitpuffer, besprichst ihn im Fachgespräch und legst vorher fest, woran du ein gutes Ergebnis erkennst. Die Lehrkraft berät nur noch, sie gibt den Weg nicht mehr vor.",
+      "Beispiel: Lea plant für das Projekt einen Prüfstand, mit dem drei Fahrradlampen verglichen werden. Planung 6 Stunden, Bau und Messungen 14 Stunden, Auswertung 4 Stunden ergeben 24 Stunden Arbeitszeit. Erfahrungsgemäß kommt etwas dazwischen, deshalb rechnet sie 25 % Puffer: 24 · 1,25 = 30 Stunden. Pro Woche hat ihre Gruppe 4 Projektstunden, also 30 : 4 = 7,5 Wochen; aufgerundet braucht sie 8 Wochen. Bis zur Präsentation sind es 9 Wochen, der Plan passt mit einer Woche Reserve."
+    ],
+    "takeaway": "Selbständig nach Leittext arbeiten heißt, eigene Leitfragen zu stellen, einen Zeitplan mit Puffer zu machen und das Ergebnis mit vorher festgelegten Kriterien selbst zu kontrollieren.",
+    "sourceIds": ["lpr", "lpm"],
+    "quiz": {
+      "question": "Was unterscheidet die selbständige Anwendung der Leittextmethode in der 9. Klasse von der 8. Klasse?",
+      "answer": "Du formulierst die Leitfragen selbst und planst und kontrollierst deine Arbeit eigenverantwortlich.",
+      "wrong": [
+        "Du lässt die Schritte Planen und Kontrollieren weg, weil du schon Erfahrung hast.",
+        "Die Lehrkraft schreibt dir einen genaueren Arbeitsplan als in der 8. Klasse."
+      ],
+      "explanation": "Die sechs Schritte bleiben gleich. Neu ist, dass du die Leitfragen, den Arbeitsplan und die Kontrollkriterien selbst erstellst; die Lehrkraft berät im Fachgespräch."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Lampentest nach Leittext",
+      "instruction": "Bringe Leas Arbeitsschritte in die Reihenfolge der Leittextmethode.",
+      "categories": ["1 · Informieren", "2 · Planen", "3 · Entscheiden", "4 · Ausführen", "5 · Kontrollieren", "6 · Bewerten"],
+      "entries": [
+        { "text": "Lea schreibt Leitfragen auf und liest nach, wie man Helligkeit in Lux misst.", "target": 0, "feedback": "Eigene Leitfragen und Recherche gehören zum Informieren." },
+        { "text": "Sie legt Arbeitspakete, Material und 30 Stunden mit Puffer fest.", "target": 1, "feedback": "Ein Arbeitsplan mit Zeit und Material ist Planen." },
+        { "text": "Im Fachgespräch wählt sie ein Messgerät aus der Schulwerkstatt statt einer Handy-App.", "target": 2, "feedback": "Varianten besprechen und festlegen ist Entscheiden." },
+        { "text": "Sie baut den Prüfstand und misst jede Lampe dreimal.", "target": 3, "feedback": "Den Plan umsetzen heißt Ausführen." },
+        { "text": "Mit ihrer Checkliste prüft sie, ob alle Messungen unter gleichen Bedingungen liefen.", "target": 4, "feedback": "Das Ergebnis an vorher festgelegten Kriterien prüfen ist Kontrollieren." },
+        { "text": "Sie vergleicht ihre Selbsteinschätzung mit der Rückmeldung der Gruppe und notiert Verbesserungen.", "target": 5, "feedback": "Rückblick auf Ergebnis und Arbeitsweise ist Bewerten." }
+      ],
+      "conclusion": "Selbständigkeit zeigt sich daran, dass du jeden Schritt selbst anstößt und am Ende weißt, was du beim nächsten Mal anders machst."
+    },
+    "practice": "projectSchedule",
+    "tasks": {
+      "1": {
+        "prompt": "Dein Team plant 5 Stunden Planung, 12 Stunden Durchführung und 3 Stunden Präsentation, dazu 20 % Puffer. Ihr habt 3 Projektstunden pro Woche und 8 Wochen Zeit. Prüfe, ob der Plan passt.",
+        "hints": [
+          "Arbeitszeit addieren, dann mal 1,2 für den Puffer.",
+          "Wochen = Gesamtzeit : 3, aufrunden und mit 8 vergleichen."
+        ],
+        "model": "5 + 12 + 3 = 20 Stunden. Mit 20 % Puffer: 20 · 1,2 = 24 Stunden. 24 : 3 = 8 Wochen. Der Plan passt genau, es bleibt aber keine Reserve; ich würde eine Teilaufgabe kürzen oder früher beginnen.",
+        "criteria": [
+          "Du addierst die Arbeitszeit richtig.",
+          "Du rechnest den Puffer dazu.",
+          "Du vergleichst die nötigen Wochen mit den verfügbaren."
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere für ein Projekt deiner Wahl (z. B. Testen von Waren oder Wohnen) fünf eigene Leitfragen und zwei Kontrollkriterien, an denen du am Ende erkennst, ob dein Ergebnis gut ist.",
+        "hints": [
+          "Leitfragen beginnen mit Was, Wie, Womit, Bis wann, Wer.",
+          "Kontrollkriterien müssen überprüfbar sein, z. B. mit Zahl oder Ja/Nein."
+        ],
+        "model": "Projekt: Test von drei Trinkflaschen. Leitfragen: Was soll mein Test zeigen? Welche Kriterien sind für Schülerinnen und Schüler wichtig? Wie messe ich Dichtheit und Gewicht unter gleichen Bedingungen? Welches Material und wie viel Zeit brauche ich? Bis wann muss der Testbericht fertig sein? Kontrollkriterien: Jede Flasche wurde dreimal gleich geprüft (ja/nein), und der Bericht nennt Gewichtung und Gesamturteil für alle drei Flaschen.",
+        "criteria": [
+          "Deine Leitfragen decken Ziel, Information, Material und Zeit ab.",
+          "Deine Kontrollkriterien sind überprüfbar.",
+          "Die Fragen passen zu deinem Projekt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pr-waren-testen",
+    "lb": 1,
+    "tracks": ["R", "M"],
+    "lehrplan": "WiB 9 · LB 1 · R9 & M9",
+    "title": "Waren und Dienstleistungen testen",
+    "intro": "Wer Waren oder Dienstleistungen testet, braucht klare Kriterien, faire Testbedingungen und eine nachvollziehbare Gewichtung. Sonst gewinnt am Ende nur, was dir zufällig gefällt.",
+    "paragraphs": [
+      "Ein Warentest beginnt mit der Frage, wofür das Produkt genutzt wird. Daraus leitest du Kriterien ab (etwa Klang, Akkulaufzeit, Verarbeitung, Preis) und gewichtest sie so, dass die Gewichte zusammen 100 % ergeben. Jedes Produkt erhält pro Kriterium Punkte, z. B. von 1 bis 5. Alle Produkte werden unter gleichen Bedingungen geprüft: gleiche Lautstärke, gleiche Ladezeit, gleiche Testperson. Bei Dienstleistungen wie einem Lieferdienst prüfst du etwa Wartezeit, Freundlichkeit und Preis mit Testkäufen. Am Ende fasst ein Testbericht Vorgehen, Ergebnis und Grenzen des Tests zusammen.",
+      "Beispiel: Drei Kopfhörer werden bewertet. A hat Klang 5, Akku 3, Verarbeitung 4, Preis 2; B hat 3, 5, 3, 4; C hat 4, 4, 5, 3. Mit der Gewichtung Klang 40 %, Akku 20 %, Verarbeitung 20 %, Preis 20 % ergibt sich für A: 5 · 0,4 + 3 · 0,2 + 4 · 0,2 + 2 · 0,2 = 3,8 Punkte, für B 3,6 und für C 4,0. C ist Testsieger. Wer weniger Geld hat und lange unterwegs ist, gewichtet Akku und Preis höher, dann kann B gewinnen. Die Gewichtung muss deshalb offen im Testbericht stehen."
+    ],
+    "takeaway": "Ein fairer Test nutzt begründete Kriterien, Gewichte mit zusammen 100 % und gleiche Testbedingungen für alle Produkte; die Gewichtung steht offen im Testbericht.",
+    "sourceIds": ["lpr", "lpm", "vzfakeshop"],
+    "quiz": {
+      "question": "Warum muss im Testbericht stehen, wie die Kriterien gewichtet wurden?",
+      "answer": "Weil eine andere Gewichtung einen anderen Testsieger ergeben kann.",
+      "wrong": [
+        "Weil die Gewichte immer gleich groß sein müssen.",
+        "Weil das Gesetz für Schultests eine feste Gewichtung vorschreibt."
+      ],
+      "explanation": "Das Gesamturteil ist die Summe aus Punkte mal Gewicht. Gewichtet man Akku und Preis stärker, ändert sich die Reihenfolge. Nur wer die Gewichtung kennt, kann das Urteil nachvollziehen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fair getestet?",
+      "instruction": "Entscheide, ob die Vorgehensweise einen fairen Vergleich ermöglicht oder das Ergebnis verfälscht.",
+      "categories": ["Fairer Test", "Verfälscht das Ergebnis"],
+      "entries": [
+        { "text": "Alle Kopfhörer laufen mit derselben Playlist bei gleicher Lautstärke, bis der Akku leer ist.", "target": 0, "feedback": "Gleiche Bedingungen machen die Akkulaufzeiten vergleichbar." },
+        { "text": "Kopfhörer A wird mit vollem Akku getestet, B nur halb geladen.", "target": 1, "feedback": "Ungleiche Startbedingungen verfälschen den Vergleich." },
+        { "text": "Drei Testpersonen bewerten den Klang, ohne die Marke zu sehen.", "target": 0, "feedback": "Ein Blindtest verhindert, dass die Marke das Urteil beeinflusst." },
+        { "text": "Die Gewichte werden erst nach den Messungen so gewählt, dass das Lieblingsmodell gewinnt.", "target": 1, "feedback": "Die Gewichtung muss vor dem Test feststehen." },
+        { "text": "Bei einem Lieferdienst wird an drei verschiedenen Tagen zur gleichen Uhrzeit bestellt.", "target": 0, "feedback": "Mehrere Testkäufe zu vergleichbaren Zeiten machen eine Dienstleistung vergleichbar." },
+        { "text": "Der Preis wird nur beim teuersten Produkt bewertet.", "target": 1, "feedback": "Jedes Kriterium muss für alle Produkte gleich bewertet werden." }
+      ],
+      "conclusion": "Gleiche Bedingungen, vorher festgelegte Gewichte und mehrere Messungen machen aus einer Meinung ein nachvollziehbares Testergebnis."
+    },
+    "practice": "productTest",
+    "lab": "productTest",
+    "tasks": {
+      "1": {
+        "prompt": "Berechne die Gesamtpunkte der Kopfhörer A (5, 3, 4, 2) und B (3, 5, 3, 4) bei der Gewichtung Klang 20 %, Akku 30 %, Verarbeitung 20 %, Preis 30 %. Welcher gewinnt?",
+        "hints": [
+          "Punkte mal Gewicht als Dezimalzahl, z. B. 20 % = 0,2.",
+          "Die vier Produkte je Kopfhörer addieren."
+        ],
+        "model": "A: 5 · 0,2 + 3 · 0,3 + 4 · 0,2 + 2 · 0,3 = 1 + 0,9 + 0,8 + 0,6 = 3,3. B: 3 · 0,2 + 5 · 0,3 + 3 · 0,2 + 4 · 0,3 = 0,6 + 1,5 + 0,6 + 1,2 = 3,9. Bei dieser Gewichtung gewinnt B.",
+        "criteria": [
+          "Du rechnest die Prozente als Dezimalzahlen.",
+          "Du addierst alle vier Teilwerte.",
+          "Du benennst den Sieger richtig."
+        ]
+      },
+      "2": {
+        "prompt": "Plane einen Test von drei Fahrradschlössern für Schülerinnen und Schüler: Lege Kriterien mit Gewichten fest, beschreibe, wie du jedes Kriterium unter gleichen Bedingungen prüfst, und nenne eine Grenze deines Tests.",
+        "hints": [
+          "Was ist Jugendlichen bei einem Schloss wichtig?",
+          "Welche Prüfung kannst du in der Schule wirklich durchführen?"
+        ],
+        "model": "Kriterien: Sicherheit 40 % (Herstellerangabe und Material prüfen), Gewicht 20 % (wiegen), Handhabung 20 % (fünf Personen öffnen und schließen jedes Schloss), Preis 20 % (Händlerpreise vergleichen). Alle Schlösser werden von denselben Personen in derselben Reihenfolge geprüft. Grenze: Einen echten Aufbruchversuch kann ich nicht nachstellen; dafür verweise ich auf professionelle Tests.",
+        "criteria": [
+          "Deine Gewichte ergeben zusammen 100 %.",
+          "Du beschreibst gleiche Testbedingungen für alle Produkte.",
+          "Du nennst eine ehrliche Grenze deines Tests."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pr-themenvorschlag",
+    "lb": 1,
+    "tracks": ["M"],
+    "lehrplan": "WiB 9 · LB 1 · M9",
+    "title": "Eigene Themenvorschläge für ein Projekt einbringen",
+    "intro": "In der Mittlere-Reife-Klasse bringst du ggf. eigene Themenvorschläge in das Projekt ein. Ein guter Vorschlag ist nicht nur spannend, sondern auch machbar und für andere nützlich.",
+    "paragraphs": [
+      "Ein Themenvorschlag überzeugt, wenn er vier Fragen beantwortet: Passt das Thema zu den berufsorientierenden Wahlpflichtfächern (Technik, Ernährung und Soziales, Wirtschaft und Kommunikation)? Hat eine Zielgruppe einen Nutzen davon, z. B. die Schulfamilie oder ein Seniorenheim? Ist es in der verfügbaren Zeit, mit dem Budget und mit eurem Können machbar? Gibt es ein messbares Ergebnis, etwa ein fertiges Produkt, einen Testbericht oder eine Veranstaltung? Den Vorschlag stellst du kurz schriftlich vor: Ziel, Zielgruppe, grober Zeitplan, Kosten und Beitrag der Fächer.",
+      "Beispiel: Jonas schlägt vor, für die fünften Klassen ein Pausenbrot-Angebot mit Preisvergleich aufzubauen. Ernährung und Soziales plant gesunde Rezepte, Wirtschaft und Kommunikation erstellt Werbeplakat und Kalkulation, Technik baut einen Verkaufsstand. Zeit: 10 Wochen mit je 3 Stunden; Budget: 80 € aus der Klassenkasse; Ergebnis: drei Verkaufstage mit Umsatz- und Rezeptauswertung. Ein zweiter Vorschlag, eine Weltreise-Doku zu drehen, scheitert an Zeit, Kosten und Bezug zu den Wahlpflichtfächern."
+    ],
+    "takeaway": "Ein guter Projektvorschlag passt zu den Wahlpflichtfächern, nützt einer Zielgruppe, ist in Zeit, Geld und Können machbar und hat ein messbares Ergebnis.",
+    "sourceIds": ["lpm"],
+    "quiz": {
+      "question": "Welcher Themenvorschlag ist für ein Projekt der 9. Klasse am besten geeignet?",
+      "answer": "Ein Testbericht über Trinkflaschen für die Schülerzeitung mit Werkstatt-Prüfstand.",
+      "wrong": [
+        "Ein eigener Onlineshop mit echtem Warenverkauf an ganz Deutschland.",
+        "Ein Thema ohne festes Ergebnis, damit die Gruppe flexibel bleibt."
+      ],
+      "explanation": "Der Trinkflaschen-Test verbindet Technik und Wirtschaft, nützt den Leserinnen und Lesern der Schülerzeitung, ist in der Schule machbar und endet mit einem messbaren Ergebnis."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Taugt der Vorschlag?",
+      "instruction": "Entscheide, ob der Themenvorschlag für ein Schulprojekt geeignet ist oder an einem der vier Kriterien scheitert.",
+      "categories": ["Geeignet", "Nicht geeignet"],
+      "entries": [
+        { "text": "Eine Spielecke für den Kindergarten nebenan bauen und übergeben.", "target": 0, "feedback": "Bezug zu Technik, Nutzen für eine Zielgruppe, messbares Ergebnis." },
+        { "text": "Ein eigenes Auto restaurieren, Budget offen.", "target": 1, "feedback": "Kosten und Können sprengen den Rahmen eines Schulprojekts." },
+        { "text": "Ein Pausenverkauf mit Kalkulation und gesunden Rezepten.", "target": 0, "feedback": "Wirtschaft und Kommunikation und Ernährung und Soziales arbeiten sinnvoll zusammen." },
+        { "text": "„Irgendwas mit Social Media“, das Ergebnis klären wir später.", "target": 1, "feedback": "Ohne Ziel und messbares Ergebnis kann man das Projekt weder planen noch bewerten." },
+        { "text": "Einen Stromspar-Check für die Schule mit Messgerät und Bericht an die Schulleitung.", "target": 0, "feedback": "Machbar, nützlich und mit klarem Ergebnis." }
+      ],
+      "conclusion": "Prüfe jeden Vorschlag an den vier Kriterien, bevor du ihn einbringst; so überzeugst du die Gruppe mit Argumenten statt mit Begeisterung allein."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe den Vorschlag „Wir drehen einen Werbefilm für unsere Schule“ an den vier Kriterien eines guten Projektthemas und entscheide, ob du ihn so einbringen würdest.",
+        "hints": [
+          "Kriterien: Bezug zu den Fächern, Nutzen, Machbarkeit, messbares Ergebnis.",
+          "Überlege, was du ändern müsstest, damit er machbar wird."
+        ],
+        "model": "Bezug: Wirtschaft und Kommunikation kann Drehbuch und Schnitt übernehmen, Technik eventuell Licht und Ton. Nutzen: Die Schule kann den Film am Tag der offenen Tür zeigen. Machbarkeit: mit Schulgeräten und 3 Minuten Länge in 8 Wochen machbar, ein langer Film wäre zu viel. Ergebnis: ein fertiger Film mit Vorführung. Ich würde ihn einbringen, aber mit fester Länge und Zeitplan.",
+        "criteria": [
+          "Du prüfst alle vier Kriterien.",
+          "Du begründest deine Entscheidung.",
+          "Du schlägst eine Änderung vor, die das Projekt machbar macht."
+        ]
+      },
+      "2": {
+        "prompt": "Schreibe einen eigenen Themenvorschlag für das Projekt deiner Klasse mit Ziel, Zielgruppe, Beitrag von mindestens zwei Wahlpflichtfächern, Zeitrahmen, Kosten und messbarem Ergebnis.",
+        "hints": [
+          "Halte den Vorschlag kurz, z. B. in sechs Zeilen.",
+          "Rechne mit den Projektstunden deiner Klasse."
+        ],
+        "model": "Thema: Testlabor Schulranzen für die fünften Klassen. Ziel: die drei häufigsten Ranzen auf Gewicht, Rückenfreundlichkeit und Sichtbarkeit testen. Zielgruppe: Eltern der neuen fünften Klassen. Technik baut eine Waage und einen Reflektortest, Wirtschaft und Kommunikation erstellt Bewertungsschema und Infoblatt. Zeitrahmen: 9 Wochen mit je 3 Stunden. Kosten: etwa 25 € für Material. Ergebnis: ein Testbericht und ein Infostand beim Elternabend.",
+        "criteria": [
+          "Dein Vorschlag nennt Ziel und Zielgruppe.",
+          "Mindestens zwei Wahlpflichtfächer tragen etwas bei.",
+          "Zeit, Kosten und Ergebnis sind konkret."
+        ]
+      }
+    }
+  }
+]
