@@ -74,17 +74,17 @@
 				{
 					"label": "Ziel: Musik, Ton & Untertitel",
 					"answer": "sound-music",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
 				},
 				{
 					"label": "Ziel: Absicht & Quellenprüfung",
 					"answer": "critical-check",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
 				},
 				{
 					"label": "Ziel: Figuren, Ort & Handlung",
 					"answer": "visual-story",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
 				}
 			],
 			"visual": {
@@ -168,17 +168,17 @@
 				{
 					"label": "Ziel: Gegensatz ordnen",
 					"answer": "contrast",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. On the one hand und on the other hand strukturieren deine Abwägung."
+					"explanation": "On the one hand und on the other hand strukturieren deine Abwägung."
 				},
 				{
 					"label": "Ziel: Rücksignal geben",
 					"answer": "signal",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Mit I see oder That is true zeigst du, dass du zuhörst, bevor du widersprichst."
+					"explanation": "Mit I see oder That is true zeigst du, dass du zuhörst, bevor du widersprichst."
 				},
 				{
 					"label": "Ziel: Höflich unterbrechen",
 					"answer": "interrupt",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Sorry to interrupt leitet einen Einwand respektvoll ein."
+					"explanation": "Sorry to interrupt leitet einen Einwand respektvoll ein."
 				}
 			],
 			"visual": {
@@ -279,17 +279,17 @@
 				{
 					"label": "Ziel: Absicht & Quellenprüfung",
 					"answer": "critical-check",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
 				},
 				{
 					"label": "Ziel: Figuren, Ort & Handlung",
 					"answer": "visual-story",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
 				},
 				{
 					"label": "Ziel: Musik, Ton & Untertitel",
 					"answer": "sound-music",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
 				}
 			],
 			"visual": {
@@ -374,17 +374,17 @@
 				{
 					"label": "Ziel: Erfahrung belegen",
 					"answer": "proof",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Konkrete Tätigkeiten beweisen deine Stärken besser als allgemeine Adjektive."
+					"explanation": "Konkrete Tätigkeiten beweisen deine Stärken besser als allgemeine Adjektive."
 				},
 				{
 					"label": "Ziel: Schluss mit Ausblick",
 					"answer": "close",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Ein begründeter Wunsch und Dank runden die Bewerbung adressatengerecht ab."
+					"explanation": "Ein begründeter Wunsch und Dank runden die Bewerbung adressatengerecht ab."
 				},
 				{
 					"label": "Ziel: Einstieg und Person",
 					"answer": "hook",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Name, Alter und Ziel machen sofort klar, wer spricht und warum."
+					"explanation": "Name, Alter und Ziel machen sofort klar, wer spricht und warum."
 				}
 			],
 			"visual": {
@@ -456,10 +456,9 @@
 				"prompt": "The crime museum closes today at ___ o'clock. (deutsch: um siebzehn Uhr)",
 				"answers": [
 					"five",
-					"5",
-					"seventeen"
+					"5"
 				],
-				"feedback": "Seventeen hundred hours is five o'clock in the afternoon."
+				"feedback": "The announcement says seventeen hundred hours, which is five o'clock in the afternoon."
 			}
 		],
 		"tasks": {
@@ -487,17 +486,17 @@
 				{
 					"label": "Ziel: Wichtiges auswählen",
 					"answer": "select",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Zeiten, Orte und Folgen brauchst du vollständig, Nebensätze darfst du kürzen."
+					"explanation": "Zeiten, Orte und Folgen brauchst du vollständig, Nebensätze darfst du kürzen."
 				},
 				{
 					"label": "Ziel: Zuhörer im Blick",
 					"answer": "audience",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Formuliere so, dass Gäste ohne Deutsch den nächsten Schritt sofort verstehen."
+					"explanation": "Formuliere so, dass Gäste ohne Deutsch den nächsten Schritt sofort verstehen."
 				},
 				{
 					"label": "Ziel: Umschreiben statt klammern",
 					"answer": "paraphrase",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Bauarbeiten oder Fachwörter erklärst du mit einfachen englischen Worten."
+					"explanation": "Bauarbeiten oder Fachwörter erklärst du mit einfachen englischen Worten."
 				}
 			],
 			"visual": {
@@ -598,17 +597,17 @@
 				{
 					"label": "Ziel: Kulturellen Hinweis erhalten",
 					"answer": "respect",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Der respektvolle Umgang mit heiligen Stätten darf in der Mittlung nicht fehlen."
+					"explanation": "Der respektvolle Umgang mit heiligen Stätten darf in der Mittlung nicht fehlen."
 				},
 				{
 					"label": "Ziel: Zahlen prüfen",
 					"answer": "numbers",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Fast ein Tag Flug und tausende Kilometer Entfernung verändern die Reiseplanung."
+					"explanation": "Fast ein Tag Flug und tausende Kilometer Entfernung verändern die Reiseplanung."
 				},
 				{
 					"label": "Ziel: Kernsatz sichern",
 					"answer": "headline",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Jahreszeit, Entfernung und Verbot sind ohne Zusatzwissen verständlich zu übertragen."
+					"explanation": "Jahreszeit, Entfernung und Verbot sind ohne Zusatzwissen verständlich zu übertragen."
 				}
 			],
 			"visual": {
@@ -707,17 +706,17 @@
 				{
 					"label": "Ziel: which und who wählen",
 					"answer": "whichwho",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Which steht für Sachen und Orte, who für Personen."
+					"explanation": "Which steht für Sachen und Orte, who für Personen."
 				},
 				{
 					"label": "Ziel: Kommas als Klammer",
 					"answer": "commas",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Zwei Kommas schließen die Zusatzinformation ein wie eine gesprochene Klammer."
+					"explanation": "Zwei Kommas schließen die Zusatzinformation ein wie eine gesprochene Klammer."
 				},
 				{
 					"label": "Ziel: Weglassprobe machen",
 					"answer": "omit",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Bleibt der Hauptsatz vollständig, ist der Relativsatz nicht-bestimmend."
+					"explanation": "Bleibt der Hauptsatz vollständig, ist der Relativsatz nicht-bestimmend."
 				}
 			],
 			"visual": {
@@ -814,17 +813,17 @@
 				{
 					"label": "Ziel: Folge benennen",
 					"answer": "effect",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Oft nennt der Kommentarsatz eine Folge oder Bewertung wie was uns freute."
+					"explanation": "Oft nennt der Kommentarsatz eine Folge oder Bewertung wie was uns freute."
 				},
 				{
 					"label": "Ziel: Satzbezug erkennen",
 					"answer": "wholelink",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Kommentiert which die ganze Aussage, steht ein satzkommentierender Satz vor dir."
+					"explanation": "Kommentiert which die ganze Aussage, steht ein satzkommentierender Satz vor dir."
 				},
 				{
 					"label": "Ziel: Wortbezug erkennen",
 					"answer": "wordlink",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Erklärt der Satz ein Nomen, handelt es sich um einen gewöhnlichen Relativsatz."
+					"explanation": "Erklärt der Satz ein Nomen, handelt es sich um einen gewöhnlichen Relativsatz."
 				}
 			],
 			"visual": {
@@ -924,17 +923,17 @@
 				{
 					"label": "Ziel: Gleiches Subjekt prüfen",
 					"answer": "samesubject",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Nur bei gleichem Subjekt darfst du den Nebensatz zum Partizip verkürzen."
+					"explanation": "Nur bei gleichem Subjekt darfst du den Nebensatz zum Partizip verkürzen."
 				},
 				{
 					"label": "Ziel: Zeit und Grund erhalten",
 					"answer": "meaningkeep",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Die verkürzte Form muss Gleichzeitigkeit oder Begründung weiter klar zeigen."
+					"explanation": "Die verkürzte Form muss Gleichzeitigkeit oder Begründung weiter klar zeigen."
 				},
 				{
 					"label": "Ziel: Ing-Form bilden",
 					"answer": "ingform",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Walking oder Feeling leitet den verkürzten Satz ohne Hilfsverb ein."
+					"explanation": "Walking oder Feeling leitet den verkürzten Satz ohne Hilfsverb ein."
 				}
 			],
 			"visual": {
@@ -1033,17 +1032,17 @@
 				{
 					"label": "Ziel: Passiv verkürzen",
 					"answer": "past-short",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Das Vergangenheitspartizip verkürzt passive Nebensätze wie Built beside the harbour."
+					"explanation": "Das Vergangenheitspartizip verkürzt passive Nebensätze wie Built beside the harbour."
 				},
 				{
 					"label": "Ziel: Gleichzeitigkeit verknüpfen",
 					"answer": "ing-link",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Die ing-Form verkürzt Zeit- und Grund-Sätze bei gleichem Subjekt."
+					"explanation": "Die ing-Form verkürzt Zeit- und Grund-Sätze bei gleichem Subjekt."
 				},
 				{
 					"label": "Ziel: Vorzeitigkeit zeigen",
 					"answer": "having-first",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Having plus Vergangenheitspartizip zeigt eine abgeschlossene Vorhandlung im Aktiv."
+					"explanation": "Having plus Vergangenheitspartizip zeigt eine abgeschlossene Vorhandlung im Aktiv."
 				}
 			],
 			"visual": {
@@ -1124,17 +1123,17 @@
 				{
 					"label": "Ziel: Infinitiv erkennen",
 					"answer": "infinitiveuse",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Mit to zeigt der Infinitiv oft Zweck oder eine noch ausstehende Handlung."
+					"explanation": "Mit to zeigt der Infinitiv oft Zweck oder eine noch ausstehende Handlung."
 				},
 				{
 					"label": "Ziel: Gerundium erkennen",
 					"answer": "gerunduse",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Als Subjekt oder nach Präposition steht die ing-Form wie ein Nomen."
+					"explanation": "Als Subjekt oder nach Präposition steht die ing-Form wie ein Nomen."
 				},
 				{
 					"label": "Ziel: Partizip erkennen",
 					"answer": "participleuse",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. In verkürzten Sätzen verknüpft die ing-Form zwei Handlungen desselben Subjekts."
+					"explanation": "In verkürzten Sätzen verknüpft die ing-Form zwei Handlungen desselben Subjekts."
 				}
 			],
 			"visual": {
@@ -1232,17 +1231,17 @@
 				{
 					"label": "Ziel: Vergangenheit mit did betonen",
 					"answer": "pastdid",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. I did enjoy nutzt did und danach die Grundform des Verbs."
+					"explanation": "I did enjoy nutzt did und danach die Grundform des Verbs."
 				},
 				{
 					"label": "Ziel: Grundform bewahren",
 					"answer": "baseform",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Nach do und did darf keine Vergangenheitsform des Vollverbs folgen."
+					"explanation": "Nach do und did darf keine Vergangenheitsform des Vollverbs folgen."
 				},
 				{
 					"label": "Ziel: Präsens mit do betonen",
 					"answer": "presentdo",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. I do like zeigt im Präsens eine starke Bestätigung nach Zweifeln."
+					"explanation": "I do like zeigt im Präsens eine starke Bestätigung nach Zweifeln."
 				}
 			],
 			"visual": {
@@ -1290,7 +1289,7 @@
 		"quiz": {
 			"optionLanguage": "en",
 			"question": "Why is used to live correct but would live wrong in the cottage sentence?",
-			"answer": "Because living in the cottage is a past state, and would only retells repeated past actions.",
+			"answer": "Because living in the cottage is a past state, and would only retell repeated past actions.",
 			"wrong": [
 				"Because would can never appear in a story about the past.",
 				"Because the cottage sentence talks about a future plan."
@@ -1340,17 +1339,17 @@
 				{
 					"label": "Ziel: Zustand mit used to",
 					"answer": "stateuse",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Frühere Wohnorte und Vorlieben als Zustand brauchen used to."
+					"explanation": "Frühere Wohnorte und Vorlieben als Zustand brauchen used to."
 				},
 				{
 					"label": "Ziel: Handlung mit would",
 					"answer": "actionwould",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Wiederholte Erzählhandlungen in Erinnerungen kannst du mit would färben."
+					"explanation": "Wiederholte Erzählhandlungen in Erinnerungen kannst du mit would färben."
 				},
 				{
 					"label": "Ziel: Heute-Vergleich hören",
 					"answer": "todaycheck",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Beide Formen deuten an, dass es heute anders sein kann."
+					"explanation": "Beide Formen deuten an, dass es heute anders sein kann."
 				}
 			],
 			"visual": {
@@ -1448,17 +1447,17 @@
 				{
 					"label": "Ziel: Ergebnis bis jetzt",
 					"answer": "resultlens",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Das Perfekt zählt oder bewertet, was bis zum Sprechmoment erreicht ist."
+					"explanation": "Das Perfekt zählt oder bewertet, was bis zum Sprechmoment erreicht ist."
 				},
 				{
 					"label": "Ziel: Vorgang im Fluss",
 					"answer": "processlens",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Die Verlaufsform rückt eine Handlung mitten in ihrem Ablauf ins Bild."
+					"explanation": "Die Verlaufsform rückt eine Handlung mitten in ihrem Ablauf ins Bild."
 				},
 				{
 					"label": "Ziel: Fakt und Gewohnheit",
 					"answer": "factlens",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Das einfache Präsens zeigt, was regelmäßig oder allgemein gilt."
+					"explanation": "Das einfache Präsens zeigt, was regelmäßig oder allgemein gilt."
 				}
 			],
 			"visual": {
@@ -1519,8 +1518,7 @@
 			{
 				"prompt": "We ___ visit Wellington next spring. (deutsch: wir werden Wellington besuchen, geplant)",
 				"answers": [
-					"are going to",
-					"is going to"
+					"are going to"
 				],
 				"feedback": "A planned exchange takes going to; our class as a group accepts are going to in this school context."
 			},
@@ -1558,17 +1556,17 @@
 				{
 					"label": "Ziel: Plan mit going to",
 					"answer": "plangoingto",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Feste Vorhaben und sichtbare Anzeichen zeigst du mit going to."
+					"explanation": "Feste Vorhaben und sichtbare Anzeichen zeigst du mit going to."
 				},
 				{
 					"label": "Ziel: Fahrplan im Präsens",
 					"answer": "timetablesimple",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Abfahrten und Stundenpläne stehen auch für die Zukunft im einfachen Präsens."
+					"explanation": "Abfahrten und Stundenpläne stehen auch für die Zukunft im einfachen Präsens."
 				},
 				{
 					"label": "Ziel: Spontan mit will",
 					"answer": "spontaneouswill",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Plötzliche Entscheidungen und Versprechen formulierst du mit will."
+					"explanation": "Plötzliche Entscheidungen und Versprechen formulierst du mit will."
 				}
 			],
 			"visual": {
@@ -1605,7 +1603,7 @@
 		],
 		"paragraphs": [
 			"In der indirekten Rede verschiebst du nach einem einleitenden Verb in der Vergangenheit die Zeiten einen Schritt zurück und passt Pronomen sowie Zeit- und Ortsangaben an. Aus heute wird so an jenem Tag, aus morgen der folgende Tag.",
-			"Beispiel: Direkt heißt es: „I finished my application yesterday.“ Indirekt sagst du: „Nora said that she had finished her application the day before.“ Gestern wird zum Vortag und das Perfekt der Aussage rückt in die Vorvergangenheit."
+			"Beispiel: Direkt heißt es: „I finished my application yesterday.“ Indirekt sagst du: „Nora said that she had finished her application the day before.“ Gestern wird zum Vortag und das Simple Past der Aussage rückt in die Vorvergangenheit (Past Perfect)."
 		],
 		"material": "Direct: Tom said, “I am working on my CV today and I will send it tomorrow.” Indirect: Tom said that he was working on his CV that day and that he would send it the next day. Direct: Mia said, “I visited London last year.” Indirect: Mia said that she had visited London the year before.",
 		"materialLabel": "Englische Beispiele für indirekte Rede in mehreren Zeitstufen",
@@ -1644,7 +1642,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Setze auf Englisch in indirekte Rede: „Lena said: ‘I am preparing my interview today.’“ Passe Verbform und Zeitangabe an.",
-				"model": "Lena said that she was preparing her interview that day and felt nervous but ready.",
+				"model": "Lena said that she was preparing her interview that day.",
 				"criteria": [
 					"Aufgabe vollständig und in eigenen Worten erfüllt",
 					"Zielform und Wortschatz aus der Lektion sicher genutzt",
@@ -1664,24 +1662,42 @@
 		"workshop": {
 			"goals": [
 				{
-					"label": "Ziel: Aussage verschieben",
-					"answer": "statement-shift",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Will wird zu would, Zeit- und Ortsangaben rücken mit zurück."
+					"label": "Ziel: Pronomen anpassen",
+					"answer": "shift-pronoun",
+					"explanation": "Aus I wird he oder she und aus my wird his oder her, passend zur berichteten Person."
 				},
 				{
-					"label": "Ziel: Frage einbetten",
-					"answer": "question-shift",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Ob-Fragen nutzen whether oder if in Aussageordnung ohne Fragezeichen."
+					"label": "Ziel: Zeitangabe anpassen",
+					"answer": "shift-when",
+					"explanation": "Aus today wird that day, aus tomorrow wird the next day und aus yesterday wird the day before."
 				},
 				{
-					"label": "Ziel: Aufforderung wiedergeben",
-					"answer": "request-shift",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Ask oder tell mit Objekt und to-Infinitiv gibt Bitten indirekt wieder."
+					"label": "Ziel: Zeitform zurückschieben",
+					"answer": "shift-time",
+					"explanation": "Will wird zu would und Simple Past wird zu Past Perfect, wenn said in der Vergangenheit steht."
 				}
 			],
 			"visual": {
-				"kind": "scene",
-				"id": "indirect-flow"
+				"kind": "board",
+				"caption": "Indirekte Rede für Aussagen Schritt für Schritt verschieben",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "shift-time",
+						"label": "Zeitform zurückschieben",
+						"note": "Will wird zu would und Simple Past zu Past Perfect, wenn said in der Vergangenheit steht."
+					},
+					{
+						"id": "shift-pronoun",
+						"label": "Pronomen anpassen",
+						"note": "Aus I wird he oder she und aus my wird his oder her, passend zur berichteten Person."
+					},
+					{
+						"id": "shift-when",
+						"label": "Zeitangabe anpassen",
+						"note": "Aus today wird that day und aus tomorrow wird the next day und aus yesterday wird the day before."
+					}
+				]
 			}
 		}
 	},
@@ -1756,17 +1772,17 @@
 				{
 					"label": "Ziel: Aufforderung wiedergeben",
 					"answer": "request-shift",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Ask oder tell mit Objekt und to-Infinitiv gibt Bitten indirekt wieder."
+					"explanation": "Ask oder tell mit Objekt und to-Infinitiv gibt Bitten indirekt wieder."
 				},
 				{
 					"label": "Ziel: Frage einbetten",
 					"answer": "question-shift",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Ob-Fragen nutzen whether oder if in Aussageordnung ohne Fragezeichen."
+					"explanation": "Ob-Fragen nutzen whether oder if in Aussageordnung ohne Fragezeichen."
 				},
 				{
 					"label": "Ziel: Aussage verschieben",
 					"answer": "statement-shift",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Will wird zu would, Zeit- und Ortsangaben rücken mit zurück."
+					"explanation": "Will wird zu would, Zeit- und Ortsangaben rücken mit zurück."
 				}
 			],
 			"visual": {
@@ -1851,17 +1867,17 @@
 				{
 					"label": "Ziel: Cairns & Great Barrier Reef",
 					"answer": "cairns-reef",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
+					"explanation": "Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
 				},
 				{
 					"label": "Ziel: Sydney (Ostküste)",
 					"answer": "sydney",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
+					"explanation": "Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
 				},
 				{
 					"label": "Ziel: Uluru (Zentrum)",
 					"answer": "uluru",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Uluru steht nahe der Mitte des Kontinents im roten Outback."
+					"explanation": "Uluru steht nahe der Mitte des Kontinents im roten Outback."
 				}
 			],
 			"visual": {
@@ -1947,17 +1963,17 @@
 				{
 					"label": "Ziel: Föderation 1901",
 					"answer": "federation-1901",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Australien wurde Föderation und entwickelte sich zur unabhängigen Nation."
+					"explanation": "Australien wurde Föderation und entwickelte sich zur unabhängigen Nation."
 				},
 				{
 					"label": "Ziel: Commonwealth heute",
 					"answer": "commonwealth-today",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Unabhängige Länder arbeiten freiwillig zusammen und behalten ihre Parlamente."
+					"explanation": "Unabhängige Länder arbeiten freiwillig zusammen und behalten ihre Parlamente."
 				},
 				{
 					"label": "Ziel: Ankunft 1788",
 					"answer": "arrival-1788",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Britische Schiffe erreichten Sydney Cove und die Kolonisation begann."
+					"explanation": "Britische Schiffe erreichten Sydney Cove und die Kolonisation begann."
 				}
 			],
 			"visual": {
@@ -2038,17 +2054,17 @@
 				{
 					"label": "Ziel: Sydney (Ostküste)",
 					"answer": "sydney",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
+					"explanation": "Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
 				},
 				{
 					"label": "Ziel: Cairns & Great Barrier Reef",
 					"answer": "cairns-reef",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
+					"explanation": "Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
 				},
 				{
 					"label": "Ziel: Uluru (Zentrum)",
 					"answer": "uluru",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Uluru steht nahe der Mitte des Kontinents im roten Outback."
+					"explanation": "Uluru steht nahe der Mitte des Kontinents im roten Outback."
 				}
 			],
 			"visual": {
@@ -2130,17 +2146,17 @@
 				{
 					"label": "Ziel: Rotorua (Heiße Quellen)",
 					"answer": "rotorua",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. In Rotorua dampfen heiße Quellen neben Māori-Versammlungshäusern."
+					"explanation": "In Rotorua dampfen heiße Quellen neben Māori-Versammlungshäusern."
 				},
 				{
 					"label": "Ziel: Auckland (Norden)",
 					"answer": "auckland",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Auckland liegt im Norden der Nordinsel zwischen zwei Häfen."
+					"explanation": "Auckland liegt im Norden der Nordinsel zwischen zwei Häfen."
 				},
 				{
 					"label": "Ziel: Wellington (Hauptstadt)",
 					"answer": "wellington",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Wellington im Süden der Nordinsel beherbergt Parlament und Nationalmuseum."
+					"explanation": "Wellington im Süden der Nordinsel beherbergt Parlament und Nationalmuseum."
 				}
 			],
 			"visual": {
@@ -2225,17 +2241,17 @@
 				{
 					"label": "Ziel: Brixton & Greenwich",
 					"answer": "brixton-greenwich",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
+					"explanation": "Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
 				},
 				{
 					"label": "Ziel: City & Tower Bridge",
 					"answer": "tower-city",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
+					"explanation": "Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
 				},
 				{
 					"label": "Ziel: Westminster (Parlament)",
 					"answer": "westminster",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. In Westminster debattiert das Parlament an der Themse die Gesetze."
+					"explanation": "In Westminster debattiert das Parlament an der Themse die Gesetze."
 				}
 			],
 			"visual": {
@@ -2317,17 +2333,17 @@
 				{
 					"label": "Ziel: Westminster (Parlament)",
 					"answer": "westminster",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. In Westminster debattiert das Parlament an der Themse die Gesetze."
+					"explanation": "In Westminster debattiert das Parlament an der Themse die Gesetze."
 				},
 				{
 					"label": "Ziel: City & Tower Bridge",
 					"answer": "tower-city",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
+					"explanation": "Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
 				},
 				{
 					"label": "Ziel: Brixton & Greenwich",
 					"answer": "brixton-greenwich",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
+					"explanation": "Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
 				}
 			],
 			"visual": {
@@ -2412,17 +2428,17 @@
 				{
 					"label": "Ziel: Prüfungsalter beachten",
 					"answer": "examages",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Mit sechzehn oder mit dem High-School-Abschluss fallen Entscheidungen zu verschiedenen Zeiten."
+					"explanation": "Mit sechzehn oder mit dem High-School-Abschluss fallen Entscheidungen zu verschiedenen Zeiten."
 				},
 				{
 					"label": "Ziel: Stufen ordnen",
 					"answer": "stagescompare",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Grundschule, Sekundarstufe und weiterführende Stufe zeigen den Weg in jedem Land."
+					"explanation": "Grundschule, Sekundarstufe und weiterführende Stufe zeigen den Weg in jedem Land."
 				},
 				{
 					"label": "Ziel: Türen benennen",
 					"answer": "doorsopen",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Jeder Abschluss öffnet bestimmte Wege zu Ausbildung oder Universität."
+					"explanation": "Jeder Abschluss öffnet bestimmte Wege zu Ausbildung oder Universität."
 				}
 			],
 			"visual": {
@@ -2522,17 +2538,17 @@
 				{
 					"label": "Ziel: Macht kontrollieren",
 					"answer": "powercheck",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Parlament, Kongress und Gerichte begrenzen die Regierung auf unterschiedliche Weise."
+					"explanation": "Parlament, Kongress und Gerichte begrenzen die Regierung auf unterschiedliche Weise."
 				},
 				{
 					"label": "Ziel: Regierung führen",
 					"answer": "govlead",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Premierminister aus dem Parlament und Präsident getrennt vom Kongress führen verschieden."
+					"explanation": "Premierminister aus dem Parlament und Präsident getrennt vom Kongress führen verschieden."
 				},
 				{
 					"label": "Ziel: Staatsoberhaupt benennen",
 					"answer": "headstate",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Monarch und Präsident stehen an der Spitze, aber mit sehr verschiedener Rolle."
+					"explanation": "Monarch und Präsident stehen an der Spitze, aber mit sehr verschiedener Rolle."
 				}
 			],
 			"visual": {
@@ -2631,17 +2647,17 @@
 				{
 					"label": "Ziel: Erfahrung belegen",
 					"answer": "experience-proof",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
 				},
 				{
 					"label": "Ziel: Im Gespräch zeigen",
 					"answer": "interview-show",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
 				},
 				{
 					"label": "Ziel: Anzeige treffen",
 					"answer": "application-match",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
 				}
 			],
 			"visual": {
@@ -2722,17 +2738,17 @@
 				{
 					"label": "Ziel: Anzeige treffen",
 					"answer": "application-match",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
 				},
 				{
 					"label": "Ziel: Erfahrung belegen",
 					"answer": "experience-proof",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
 				},
 				{
 					"label": "Ziel: Im Gespräch zeigen",
 					"answer": "interview-show",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
 				}
 			],
 			"visual": {
@@ -2814,17 +2830,17 @@
 				{
 					"label": "Ziel: Im Gespräch zeigen",
 					"answer": "interview-show",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
 				},
 				{
 					"label": "Ziel: Anzeige treffen",
 					"answer": "application-match",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
 				},
 				{
 					"label": "Ziel: Erfahrung belegen",
 					"answer": "experience-proof",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
 				}
 			],
 			"visual": {
@@ -2909,17 +2925,17 @@
 				{
 					"label": "Ziel: Beispiel nennen",
 					"answer": "examplecase",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Ein konkretes Shirt oder ein Werbeclip macht dein Problem für alle sichtbar."
+					"explanation": "Ein konkretes Shirt oder ein Werbeclip macht dein Problem für alle sichtbar."
 				},
 				{
 					"label": "Ziel: Folge erklären",
 					"answer": "consequencecase",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Wasserverbrauch und Abfall zeigen, warum das Beispiel über den Einzelfall hinaus zählt."
+					"explanation": "Wasserverbrauch und Abfall zeigen, warum das Beispiel über den Einzelfall hinaus zählt."
 				},
 				{
 					"label": "Ziel: Alternative anbieten",
 					"answer": "alternativecase",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Tauschen und Reparieren geben Jugendlichen eine machbare Wahl statt nur eines Verbots."
+					"explanation": "Tauschen und Reparieren geben Jugendlichen eine machbare Wahl statt nur eines Verbots."
 				}
 			],
 			"visual": {
@@ -3020,17 +3036,17 @@
 				{
 					"label": "Ziel: Kommentar erkennen",
 					"answer": "commentform",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Bewertende Adjektive und eine klare These zeigen die Meinung des Kommentars."
+					"explanation": "Bewertende Adjektive und eine klare These zeigen die Meinung des Kommentars."
 				},
 				{
 					"label": "Ziel: Leserbrief erkennen",
 					"answer": "letterform",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Anrede, Argument und Vorschlag richten sich direkt an Zeitung und Öffentlichkeit."
+					"explanation": "Anrede, Argument und Vorschlag richten sich direkt an Zeitung und Öffentlichkeit."
 				},
 				{
 					"label": "Ziel: Bericht erkennen",
 					"answer": "reportform",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Orte, Zeiten und Quellen stehen ohne Wertung im sachlichen Bericht."
+					"explanation": "Orte, Zeiten und Quellen stehen ohne Wertung im sachlichen Bericht."
 				}
 			],
 			"visual": {
@@ -3130,17 +3146,17 @@
 				{
 					"label": "Ziel: Wendung am Schluss",
 					"answer": "twistend",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Die letzte Entscheidung verändert, wie du den Anfang neu verstehst."
+					"explanation": "Die letzte Entscheidung verändert, wie du den Anfang neu verstehst."
 				},
 				{
 					"label": "Ziel: Konflikt erkennen",
 					"answer": "conflictstart",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Ein Streit oder eine schwierige Entscheidung treibt die kurze Handlung voran."
+					"explanation": "Ein Streit oder eine schwierige Entscheidung treibt die kurze Handlung voran."
 				},
 				{
 					"label": "Ziel: Hinweise deuten",
 					"answer": "hintsmiddle",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Gesten und Pausen verraten Gefühle, ohne sie direkt zu benennen."
+					"explanation": "Gesten und Pausen verraten Gefühle, ohne sie direkt zu benennen."
 				}
 			],
 			"visual": {
@@ -3238,17 +3254,17 @@
 				{
 					"label": "Ziel: Bild spüren",
 					"answer": "imagefeel",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Ein starkes Bild wie das Hafenlicht erzeugt Gefühl ohne lange Erklärung."
+					"explanation": "Ein starkes Bild wie das Hafenlicht erzeugt Gefühl ohne lange Erklärung."
 				},
 				{
 					"label": "Ziel: Deutung begründen",
 					"answer": "interpretopen",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Eine offene Deutung wird erst durch eine Textstelle glaubwürdig."
+					"explanation": "Eine offene Deutung wird erst durch eine Textstelle glaubwürdig."
 				},
 				{
 					"label": "Ziel: Stimmen hören",
 					"answer": "voicetone",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Song und Szene leben von Ton, Pause und Wechsel der Sprechenden."
+					"explanation": "Song und Szene leben von Ton, Pause und Wechsel der Sprechenden."
 				}
 			],
 			"visual": {
@@ -3347,17 +3363,17 @@
 				{
 					"label": "Ziel: Einen Hebel ändern",
 					"answer": "onelever",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Nur Fähre oder Boot ändern hält die neue Handlung eng an der Vorlage."
+					"explanation": "Nur Fähre oder Boot ändern hält die neue Handlung eng an der Vorlage."
 				},
 				{
 					"label": "Ziel: Figuren treu bleiben",
 					"answer": "keepfigures",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Noah bleibt ehrlich und mutig, auch wenn sich der Weg zur Hochzeit ändert."
+					"explanation": "Noah bleibt ehrlich und mutig, auch wenn sich der Weg zur Hochzeit ändert."
 				},
 				{
 					"label": "Ziel: Folge zeigen",
 					"answer": "showeffect",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Jede Änderung muss Entscheidung und Schluss sichtbar verändern."
+					"explanation": "Jede Änderung muss Entscheidung und Schluss sichtbar verändern."
 				}
 			],
 			"visual": {
@@ -3456,17 +3472,17 @@
 				{
 					"label": "Ziel: Musik, Ton & Untertitel",
 					"answer": "sound-music",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit Material oder Regel der Lektion. Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
 				},
 				{
 					"label": "Ziel: Figuren, Ort & Handlung",
 					"answer": "visual-story",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
 				},
 				{
 					"label": "Ziel: Absicht & Quellenprüfung",
 					"answer": "critical-check",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
 				}
 			],
 			"visual": {
@@ -3551,17 +3567,17 @@
 				{
 					"label": "Ziel: Beleg fordern",
 					"answer": "evidencecheck",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Link, Messung oder offizielle Seite müssen die Behauptung stützen."
+					"explanation": "Link, Messung oder offizielle Seite müssen die Behauptung stützen."
 				},
 				{
 					"label": "Ziel: Datum prüfen",
 					"answer": "datecheck",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Ohne Datum und Update kann eine alte Meldung als neu erscheinen."
+					"explanation": "Ohne Datum und Update kann eine alte Meldung als neu erscheinen."
 				},
 				{
 					"label": "Ziel: Absender prüfen",
 					"answer": "sendercheck",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Ohne erkennbaren Absender bleibt jede Schockmeldung unglaubwürdig."
+					"explanation": "Ohne erkennbaren Absender bleibt jede Schockmeldung unglaubwürdig."
 				}
 			],
 			"visual": {
@@ -3600,7 +3616,7 @@
 		],
 		"paragraphs": [
 			"Australisches und neuseeländisches Englisch erkennst du an eigenen Wörtern, Aussprache und Höflichkeitsformen, während Englisch weltweit als Verkehrssprache Menschen verbindet. Achte daneben darauf, wie Minderheitensprachen wie Māori oder Sprachen der Aborigines in englischsprachigen Ländern sichtbar bleiben.",
-			"Beispiel: Sagt ein Australier „No worries, mate“ und ein Neuseeländer begrüßt mit „Kia ora“, hörst du lokale Farbe und Respekt vor der Māori-Sprache in einem kurzen Austausch. Beide Formen sind richtiges Englisch in ihrem Kontext."
+			"Beispiel: Sagt ein Australier „No worries, mate“ und ein Neuseeländer begrüßt mit „Kia ora“, hörst du lokale Farbe und Respekt vor der Māori-Sprache in einem kurzen Austausch. Dabei ist „No worries, mate“ australisches Englisch, während „Kia ora“ eine Begrüßung auf Māori ist und Respekt vor der Sprache der Māori zeigt."
 		],
 		"material": "In Brisbane, a guide says, No worries, mate, the arvo tour starts at three. In Wellington, visitors hear Kia ora as a warm Māori greeting in museums and schools. English links travellers worldwide, yet local languages keep history and identity alive in signs, songs and place names.",
 		"materialLabel": "Englischer Text zu australischen und neuseeländischen Varietäten",
@@ -3663,17 +3679,17 @@
 				{
 					"label": "Ziel: Weltsprache nutzen",
 					"answer": "worldlink",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Als Verkehrssprache verbindet Englisch Reisende über Ländergrenzen hinweg."
+					"explanation": "Als Verkehrssprache verbindet Englisch Reisende über Ländergrenzen hinweg."
 				},
 				{
 					"label": "Ziel: Minderheitensprachen achten",
 					"answer": "minorityrespect",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Māori und Sprachen der Aborigines bewahren Geschichte in Namen und Liedern."
+					"explanation": "Māori und Sprachen der Aborigines bewahren Geschichte in Namen und Liedern."
 				},
 				{
 					"label": "Ziel: Regionale Wörter erkennen",
 					"answer": "regionalwords",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Arvo und Kia ora färben Englisch mit Ort und Kultur der Sprechenden."
+					"explanation": "Arvo und Kia ora färben Englisch mit Ort und Kultur der Sprechenden."
 				}
 			],
 			"visual": {
@@ -3774,17 +3790,17 @@
 				{
 					"label": "Ziel: Gegensatz markieren",
 					"answer": "contrastlink",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. On the one hand und on the other hand stellen zwei Seiten sauber gegenüber."
+					"explanation": "On the one hand und on the other hand stellen zwei Seiten sauber gegenüber."
 				},
 				{
 					"label": "Ziel: Zusatz markieren",
 					"answer": "additionlink",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Moreover fügt einen weiteren Grund hinzu, ohne den Satz neu zu beginnen."
+					"explanation": "Moreover fügt einen weiteren Grund hinzu, ohne den Satz neu zu beginnen."
 				},
 				{
 					"label": "Ziel: Haltung markieren",
 					"answer": "commentlink",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Frankly und fortunately zeigen ehrlich, wie du eine Aussage bewertest."
+					"explanation": "Frankly und fortunately zeigen ehrlich, wie du eine Aussage bewertest."
 				}
 			],
 			"visual": {
@@ -3881,17 +3897,17 @@
 				{
 					"label": "Ziel: Ton passend wählen",
 					"answer": "tonechoice",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. In Bewerbung und Prüfung ersetzt du bunte Wendungen durch klare Sachsprache."
+					"explanation": "In Bewerbung und Prüfung ersetzt du bunte Wendungen durch klare Sachsprache."
 				},
 				{
 					"label": "Ziel: Wetterbild verstehen",
 					"answer": "weatheridiom",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Cats and dogs und Eimer meinen beide starken Regen ohne wörtliche Tiere oder Gefäße."
+					"explanation": "Cats and dogs und Eimer meinen beide starken Regen ohne wörtliche Tiere oder Gefäße."
 				},
 				{
 					"label": "Ziel: Glücksbild verstehen",
 					"answer": "luckidiom",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Break a leg und Hals- und Beinbruch wünschen Glück mit absichtlich schrägem Bild."
+					"explanation": "Break a leg und Hals- und Beinbruch wünschen Glück mit absichtlich schrägem Bild."
 				}
 			],
 			"visual": {
@@ -3991,17 +4007,17 @@
 				{
 					"label": "Ziel: Einzelperson mit a nennen",
 					"answer": "singlea",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. A oder an stellt eine einzelne, neue Person oder Sache vor."
+					"explanation": "A oder an stellt eine einzelne, neue Person oder Sache vor."
 				},
 				{
 					"label": "Ziel: Gruppe mit the nennen",
 					"answer": "groupthe",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. The rich oder the unemployed meint alle Menschen dieser Gruppe zusammen."
+					"explanation": "The rich oder the unemployed meint alle Menschen dieser Gruppe zusammen."
 				},
 				{
 					"label": "Ziel: Kongruenz prüfen",
 					"answer": "agreementfit",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Gruppen im Plural und Einzelpersonen im Singular brauchen die passende Verbform."
+					"explanation": "Gruppen im Plural und Einzelpersonen im Singular brauchen die passende Verbform."
 				}
 			],
 			"visual": {
@@ -4101,17 +4117,17 @@
 				{
 					"label": "Ziel: Wort zerlegen",
 					"answer": "wordbuild",
-					"explanation": "Triff die passende Zuordnung und begründe sie mit dem Material oder der Regel der Lektion. Vorsilbe, Stamm und Endung verraten Bedeutung und Familie eines neuen Wortes."
+					"explanation": "Vorsilbe, Stamm und Endung verraten Bedeutung und Familie eines neuen Wortes."
 				},
 				{
 					"label": "Ziel: Wörterbuch gezielt nutzen",
 					"answer": "dictionarycheck",
-					"explanation": "Ordne das Element sicher zu und erkläre den Zusammenhang in eigenen Worten. Nach dem Erschließen sichert das Wörterbuch Aussprache und genauen Gebrauch."
+					"explanation": "Nach dem Erschließen sichert das Wörterbuch Aussprache und genauen Gebrauch."
 				},
 				{
 					"label": "Ziel: Quelle prüfen und datieren",
 					"answer": "sourceaudit",
-					"explanation": "Verbinde das Element mit dem Lektionsziel und nenne ein passendes Beispiel. Nur Medien mit Absender, Datum und Beleg wandern in dein Referat."
+					"explanation": "Nur Medien mit Absender, Datum und Beleg wandern in dein Referat."
 				}
 			],
 			"visual": {

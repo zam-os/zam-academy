@@ -57,6 +57,11 @@ describe("curriculum and lesson contracts", () => {
 				items: practice_items.map(({ slug, id }) => ({ slug, id })),
 			})),
 		).toEqual(contract.atoms);
+		expect(new Set(coverage.rows.map((row) => row.evidence)).size).toBe(45);
+		const atomIds = new Set(cell.atoms.map((atom) => atom.id));
+		expect(cell.atoms.filter((atom) => atom.prerequisites.length > 0).length).toBeGreaterThanOrEqual(15);
+		for (const atom of cell.atoms)
+			for (const pre of atom.prerequisites) expect(atomIds.has(pre.atom_id), atom.slug).toBe(true);
 		const items = cell.atoms.flatMap((atom) => atom.practice_items);
 		expect(items).toHaveLength(120);
 		const ids = [...cell.atoms, ...items].map(({ id }) => id);
@@ -183,17 +188,9 @@ describe("curriculum and lesson contracts", () => {
 		expect(proposal.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual(itemIds.sort());
 		expect(proposal.status).toBe("proposal-only");
 		expect(proposal.approved).toBeNull();
-		expect(
-			proposal.rows.filter((row) => row.category === "A").map(({ de_by_id }) => de_by_id).sort(),
-		).toEqual(["01K8G9J0000000000000000J01", "01K8G9J0000000000000000J03"].sort());
-		for (const row of proposal.rows) {
-			if (row.category === "A")
-				expect(row.action, row.de_by_id).toBe("propose-replace-after-approval");
-			else {
-				expect(row.category, row.de_by_id).toBe("C");
-				expect(row.action, row.de_by_id).toBe("keep-active");
-			}
-		}
+		expect(proposal.rows.every((row) => row.category === "C" && row.action === "keep-active")).toBe(
+			true,
+		);
 		expect(cell).not.toHaveProperty("replaces");
 		for (const atom of cell.atoms) expect(atom).not.toHaveProperty("replaces");
 		const itemSlugs = cell.atoms.flatMap((a) => a.practice_items.map((i) => i.slug));

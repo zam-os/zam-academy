@@ -58,11 +58,11 @@ The byte-exact snapshot `tests/fixtures/de-by-gymnasium-9-englisch-participles-g
 
 | Legacy item | Category | Proposed action | Proposed successor | Reason |
 | --- | :---: | --- | --- | --- |
-| `01K8G9J0000000000000000J01` | A | `propose-replace-after-approval` | `e9s-ing-infinitive-overview-check` | Same atomic `stop smoking` versus `stop to smoke` retrieval; E9 surveys the `-ing` forms against the infinitive. Open for Thomas: the contrast is introduced in grade 8 (`e8s-gerund-inf-meaning`), so he may prefer to keep this history with grade 8. |
+| `01K8G9J0000000000000000J01` | C | `keep-active` | — (transferred in `englisch-gymnasium-9` as `e9-ing-forms-check`) | Already transferred with approval in `englisch-gymnasium-9` (2026-11-30); this cell must not claim the history a second time. |
 | `01K8G9J0000000000000000J02` | C | `keep-active` | — | Three-part composite (participle clauses, gerund/infinitive contrasts, modal auxiliaries in the past). Modal-past forms are outside E9 second-language grammar, and no single card preserves the whole prompt. |
-| `01K8G9J0000000000000000J03` | A | `propose-replace-after-approval` | `e9s-australia-history-commonwealth-check` | Same atomic Commonwealth-purpose retrieval; E9 LB 5 covers postcolonial developments including the Commonwealth. |
+| `01K8G9J0000000000000000J03` | C | `keep-active` | — (transferred in `englisch-gymnasium-9` as `e9-commonwealth-check`) | Already transferred with approval in `englisch-gymnasium-9` (2026-11-30); this cell must not claim the history a second time. |
 | `01K8G9J0000000000000000J04` | C | `keep-active` | — | Four-part Empire-to-Commonwealth-to-multicultural-Britain composite (peak Empire, Gandhi 1947, Wind of Change, Windrush 1948). No single successor preserves the whole arc. |
 
 ### Neighbouring-grade `de-by` check
 
-The grade 8 cell `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` is already inventoried in [`englisch-2fs-gymnasium-8/replaces-de-by.json`](../englisch-2fs-gymnasium-8/replaces-de-by.json) (proposal-only, all Category C `keep-active`) and is not claimed here. The neighbouring grade 8 flag on `J01` (`stop smoking` vs. `stop to smoke`) is now answered by this package's proposal above; Thomas decides whether it moves here or stays assigned to grade 8 on approval.
+The grade 8 cell `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` is already inventoried in [`englisch-2fs-gymnasium-8/replaces-de-by.json`](../englisch-2fs-gymnasium-8/replaces-de-by.json) (proposal-only, all Category C `keep-active`) and is not claimed here. The neighbouring grade 8 cell J01 (indirect speech) is likewise already transferred in `englisch-gymnasium-9` (`e9-reported-statements-check`) and is not claimed here. No mapping is approved for this package; `approved` stays `null` and Thomas is not asked to approve a second transfer.

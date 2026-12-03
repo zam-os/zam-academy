@@ -16,7 +16,7 @@ Each of the 40 lessons includes an interactive visual workshop with three goals 
 
 All 120 ZAM cards (`zam-academy:englisch-2fs-gymnasium-9`, cell version `2026.12.1`) cite their corresponding lesson. The [curriculum matrix](coverage.json) documents all 45 verbatim LehrplanPLUS expectations (`25` `implemented`, `20` `supported`). Authentic recordings and film, spontaneous live discussion and interviews, extensive reading, independent research and teacher feedback stay in classroom practice.
 
-[`replaces-de-by.json`](replaces-de-by.json) records the `proposal-only` inventory (`approved: null`) of the legacy grade 9 cell `de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth` (`2` Category A `propose-replace-after-approval`, `0` Category B, `2` Category C `keep-active`), so `cell.json` declares neither `replaces` nor `retired_items` until Thomas reviews the mapping.
+[`replaces-de-by.json`](replaces-de-by.json) records the `proposal-only` inventory (`approved: null`) of the legacy grade 9 cell `de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth` (`0` Category A, `0` Category B, `4` Category C `keep-active` with reference to the approved `englisch-gymnasium-9` mapping), so `cell.json` declares neither `replaces` nor `retired_items` until Thomas reviews the mapping.
 
 ## Use
 

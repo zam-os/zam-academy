@@ -44,7 +44,7 @@ export const MAP_DATA: Record<
 			{
 				id: "sydney",
 				label: "Sydney (Ostküste)",
-				point: [404, 218],
+				point: [386, 220],
 				note: "Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen.",
 			},
 			{
@@ -285,9 +285,9 @@ export function renderMapSvg(id: MapId): string {
 			<path class="svg-land-alt" d="M354 282 L378 276 L382 292 L358 296 Z"/>
 			<path class="svg-river" d="M382 82 C396 110 408 138 414 168"/>
 			<text class="svg-region-label" x="16" y="200">Indian Ocean</text>
-			<text class="svg-region-label" x="396" y="160">Pacific</text>
+			<text class="svg-region-label" x="430" y="160">Pacific</text>
 			<text class="svg-region-label" x="238" y="140" text-anchor="middle">Outback</text>
-			<text class="svg-region-label" x="330" y="66">Great Barrier Reef</text>
+			<text class="svg-region-label" x="338" y="34" text-anchor="middle">Great Barrier Reef</text>
 			${markerPins(data.places)}
 		</svg>`;
 	}
@@ -298,8 +298,8 @@ export function renderMapSvg(id: MapId): string {
 		<path class="svg-land-alt" d="M238 236 L286 244 L272 288 L230 278 L226 252 Z"/>
 		<text class="svg-region-label" x="150" y="150">Tasman Sea</text>
 		<text class="svg-region-label" x="356" y="150">Pacific</text>
-		<text class="svg-region-label" x="300" y="42" text-anchor="middle">North Island</text>
-		<text class="svg-region-label" x="252" y="310" text-anchor="middle">South Island</text>
+		<text class="svg-region-label" x="292" y="168" text-anchor="middle">North Island</text>
+		<text class="svg-region-label" x="252" y="268" text-anchor="middle">South Island</text>
 		${markerPins(data.places)}
 	</svg>`;
 }

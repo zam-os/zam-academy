@@ -5,7 +5,7 @@
 	"source_repository": "https://github.com/zam-os/zam",
 	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
 	"source": "Proposal by the package author (2026-12-03). Not approved; only Thomas approves a card-history mapping.",
-	"neighbouring_grade_review": "Neighbouring de-by cells from zam-os/zam (same commit) were checked: (1) de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa is already inventoried in englisch-2fs-gymnasium-8/replaces-de-by.json (proposal-only, all Category C keep-active) and is not claimed here. (2) The Grade 9 first-language path covers participle clauses and the -ing survey at a comparable point, but modal auxiliaries in the past (must/should/could have done) do not appear in the Grade 9 second-language grammar list (only would, used to), so the composite J02 cannot move here as a whole. Whether J01 should instead stay with the Grade 8 second-language gerund lesson (e8s-gerund-inf-meaning) remains a question for Thomas, because stop/remember contrasts are introduced in Grade 8 and surveyed again in Grade 9.",
+	"neighbouring_grade_review": "The grade 9 cell de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth is already mapped with approval in englisch-gymnasium-9 (approved 2026-11-30): J01 moves to e9-ing-forms-check, J03 moves to e9-commonwealth-check, J02 and J04 stay keep-active (Category C). This second-language package therefore claims none of the four histories and lists all four as Category C keep-active with reference to englisch-gymnasium-9 (see docs/englisch-gymnasium-9-coverage.md, Decision for englisch-2fs-gymnasium-9). The neighbouring grade 8 cell de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa J01 is likewise already transferred in englisch-gymnasium-9 (e9-reported-statements-check) and is not claimed here.",
 	"sources": [
 		{
 			"file": "tests/fixtures/de-by-gymnasium-9-englisch-participles-gerund-british-empire-commonwealth-kvt.json",
@@ -19,10 +19,10 @@
 			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
 			"de_by_id": "01K8G9J0000000000000000J01",
 			"de_by_question": "Welche Bedeutung hat der Satz mit Gerundium: 'He stopped smoking.' im Vergleich zu 'He stopped to smoke.'?",
-			"category": "A",
-			"academy_slug": "e9s-ing-infinitive-overview-check",
-			"action": "propose-replace-after-approval",
-			"reason": "Same atomic retrieval: stop plus gerund (give up a habit) versus stop plus to-infinitive (pause in order to do something else). E9 LB 1.2 surveys the -ing forms and their contrast with the infinitive, and e9s-ing-infinitive-overview tests exactly this pair."
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Already transferred with approval in englisch-gymnasium-9 (approved 2026-11-30): J01 moves to e9-ing-forms-check for the same stop smoking versus stop to smoke retrieval. This second-language cell must not claim the history a second time, so it stays active here as Category C with reference to englisch-gymnasium-9."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
@@ -31,16 +31,16 @@
 			"category": "C",
 			"academy_slug": null,
 			"action": "keep-active",
-			"reason": "Composite of participle clauses, gerund/infinitive meaning contrasts and modal auxiliaries in the past (must/should/could have done). The modal-past part is outside E9 second-language grammar (only would, used to), and no single successor card preserves the whole three-part prompt, so the history must not be spread or replaced here."
+			"reason": "Composite of participle clauses, gerund/infinitive contrasts and modal auxiliaries in the past; englisch-gymnasium-9 already keeps it active as Category C because modal-past forms are outside grade 9 and no single successor preserves the whole prompt. Same decision here: keep-active."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
 			"de_by_id": "01K8G9J0000000000000000J03",
 			"de_by_question": "What is the primary modern purpose of the Commonwealth of Nations, comprising 56 independent member states?",
-			"category": "A",
-			"academy_slug": "e9s-australia-history-commonwealth-check",
-			"action": "propose-replace-after-approval",
-			"reason": "Same atomic retrieval: the modern Commonwealth as a voluntary association of independent states cooperating in democracy, trade, education and culture. E9 LB 5 (Australia, postcolonial developments including Commonwealth) and e9s-australia-history-commonwealth test exactly this purpose."
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "Already transferred with approval in englisch-gymnasium-9 (approved 2026-11-30): J03 moves to e9-commonwealth-check for the same Commonwealth-purpose retrieval. This second-language cell must not claim the history a second time, so it stays active here as Category C with reference to englisch-gymnasium-9."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth",
@@ -49,7 +49,7 @@
 			"category": "C",
 			"academy_slug": null,
 			"action": "keep-active",
-			"reason": "Four-part composite from the peak British Empire and its motivations through decolonisation (India 1947, Wind of Change) to the modern Commonwealth and multicultural Britain (Windrush 1948, South Asian migration). The Grade 9 second-language plan covers Australia/Commonwealth and diverse London, but no single card preserves this whole historical arc, so it stays active."
+			"reason": "Four-part Empire-to-Commonwealth-to-multicultural-Britain composite; englisch-gymnasium-9 already keeps it active as Category C because no successor preserves the whole arc (peak Empire, Gandhi 1947, Wind of Change, Windrush 1948). Same decision here: keep-active."
 		}
 	]
 }
