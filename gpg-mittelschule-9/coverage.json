@@ -1,0 +1,395 @@
+{
+  "curriculum_r": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/regelklasse",
+  "curriculum_m": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/mittlere-reife-klasse",
+  "checked": "2026-12-02",
+  "curriculum_r_sha256": "bc3f9fb228d982fe8cd426a93a13cb2165ae8cd5c9d32d75dbea1fa5cc2155fc",
+  "curriculum_m_sha256": "82ab68c6d15b5a8771314ea068892b2a6516ad244835d802c2133d3aae9265bc",
+  "school_type": "mittelschule",
+  "grade": 9,
+  "subject": "gpg",
+  "tracks": {
+    "R": "Regelklasse (R9)",
+    "M": "Mittlere-Reife-Klasse (M9)"
+  },
+  "hours": "No hours are allocated to individual Lernbereiche in the fetched Fachlehrpläne.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "R",
+      "lb": 1,
+      "position": 1,
+      "competence": "stellen in Grundzügen die Entwicklung der Europäischen Union von ihrer Gründung bis zur Gegenwart aus unterschiedlichen Perspektiven dar und erörtern aktuelle Fragestellungen.",
+      "lessons": [
+        "gpg9-eu-gruendung",
+        "gpg9-eu-zusammenarbeit"
+      ],
+      "status": "implemented",
+      "evidence": "Interactive Europe map of EU waves 1951–2020, EU institutions & single-market explorer, timeline workshop and two-level tasks debating achievements and criticism.",
+      "additional": "Follow current EU parliamentary or council debates in class."
+    },
+    {
+      "track": "R",
+      "lb": 1,
+      "position": 2,
+      "competence": "beschreiben internationale Verflechtungen Bayerns und Deutschlands und stellen diese Vernetzung an einem regionalen Beispiel dar, um verschiedene Formen, Chancen und Risiken der Globalisierung zu erfassen.",
+      "lessons": [
+        "gpg9-globalisierung-formen",
+        "gpg9-bayern-vernetzt"
+      ],
+      "status": "implemented",
+      "evidence": "World trade route explorer, Bavaria map with global value-chain diagram and live supply-chain lab comparing Asian vs. European sourcing, risks and CO₂.",
+      "additional": "Investigate a real regional enterprise or employer in the learner's own Landkreis."
+    },
+    {
+      "track": "R",
+      "lb": 1,
+      "position": 3,
+      "competence": "erklären die Ursachen und Folgen des Klimawandels in Grundzügen und beurteilen die Verantwortung menschlichen Handelns an dieser Entwicklung.",
+      "lessons": [
+        "gpg9-klimawandel-ursachen",
+        "gpg9-klimawandel-folgen"
+      ],
+      "status": "implemented",
+      "evidence": "Greenhouse-effect diagram, live CO₂-budget lab, world climate-impact map with Bavaria/Alps zoom inset, workshops and tasks on human responsibility.",
+      "additional": "Compare regional LfU Bavaria weather/climate records in class."
+    },
+    {
+      "track": "R",
+      "lb": 1,
+      "position": 4,
+      "competence": "beschreiben lokale und globale Maßnahmen zur Bekämpfung des Klimawandels.",
+      "lessons": [
+        "gpg9-klimaschutz-massnahmen"
+      ],
+      "status": "implemented",
+      "evidence": "Three-level climate protection diagram (Paris 2015, Agenda 21/2030, EU/state, local municipality), level classification and two judgement writing tasks.",
+      "additional": "Plan or inspect a concrete local climate action at school or in the municipality."
+    },
+    {
+      "track": "R",
+      "lb": 2,
+      "position": 1,
+      "competence": "erläutern die vielfältigen Funktionen von Gedenkstätten und Gedenkorten der NS-Zeit (z. B. durch eine Exkursion an außerschulische Lernorte wie etwa Dachau oder Flossenbürg) und ordnen sie in den Kontext der NS-Gewaltherrschaft (vor allem Konzentrationslager) ein. Dadurch verstehen sie die dauerhafte Notwendigkeit einer reflektierten Erinnerungskultur und bewerten den 8. Mai 1945 als „Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft“.",
+      "lessons": [
+        "gpg9-gedenkstaetten-ns",
+        "gpg9-achter-mai-erinnerung"
+      ],
+      "status": "supported",
+      "evidence": "Bavaria map locating Dachau (1933) and Flossenbürg (1938), explorer of four memorial functions, May 8 timeline (1945/1985 Weizsäcker) and tasks on remembrance.",
+      "additional": "An actual excursion to Dachau, Flossenbürg or a local NS memorial site remains an out-of-app school activity."
+    },
+    {
+      "track": "R",
+      "lb": 2,
+      "position": 2,
+      "competence": "stellen die wirtschaftliche und gesellschaftspolitische Entwicklung in der DDR und der UdSSR dar und erläutern die Ursachen für die deutsche Einheit.",
+      "lessons": [
+        "gpg9-ddr-wirtschaft-alltag",
+        "gpg9-udssr-glasnost-perestroika",
+        "gpg9-friedliche-revolution-einheit"
+      ],
+      "status": "implemented",
+      "evidence": "Germany division map (1949–1990), Glasnost/Perestroika flow diagram, Peaceful Revolution timeline (1989–1990) and workshops on GDR crisis and Two-plus-Four Treaty.",
+      "additional": "Interview contemporary witnesses or visit a regional border museum where possible."
+    },
+    {
+      "track": "R",
+      "lb": 2,
+      "position": 3,
+      "competence": "beschreiben Veränderungen in der Zusammensetzung der Gesellschaft seit Gründung der Bundesrepublik Deutschland in Grundzügen und erörtern deren Ursachen und Folgen (z. B. Maßnahmen zur Integration, Alterspyramide).",
+      "lessons": [
+        "gpg9-gesellschaft-wandel-brd",
+        "gpg9-alterspyramide-demografie"
+      ],
+      "status": "implemented",
+      "evidence": "Timeline of societal groups since 1945/1949 (expellees, guest workers 1955+, Spätaussiedler, asylum seekers), pyramid vs. urn comparison and live demographic lab.",
+      "additional": "Look up up-to-date municipal demographic statistics on Destatis/LfStat in class."
+    },
+    {
+      "track": "R",
+      "lb": 2,
+      "position": 4,
+      "competence": "beschreiben Ursachen und Auswirkungen der Anschläge des 11. September 2001 in den USA und diskutieren die unterschiedlichen sicherheits- und militärpolitischen Maßnahmen zur Bekämpfung des internationalen Terrorismus.",
+      "lessons": [
+        "gpg9-elfter-september-2001",
+        "gpg9-sicherheitspolitik-terrorismus"
+      ],
+      "status": "implemented",
+      "evidence": "9/11 timeline & causal chain (Al-Qaida, NATO Art. 5, Afghanistan), liberty-vs-security scale and workshops distinguishing police, military and prevention measures.",
+      "additional": "Discuss current security debates in class with up-to-date media sources."
+    },
+    {
+      "track": "R",
+      "lb": 3,
+      "position": 1,
+      "competence": "vergleichen die wirtschaftlichen und gesellschaftlichen Entwicklungen in der Bundesrepublik Deutschland und der DDR in Grundzügen und diskutieren die Vor- und Nachteile der beiden Gesellschaftsordnungen.",
+      "lessons": [
+        "gpg9-wirtschaft-brd-ddr",
+        "gpg9-demokratie-diktatur-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "Economic systems diagram and live market-vs-social balance lab, democracy-vs-SED-dictatorship comparison (elections, media, rule of law) and two-level judgements.",
+      "additional": "Debate lived experiences and transformation challenges in eastern and western Germany in class."
+    },
+    {
+      "track": "R",
+      "lb": 3,
+      "position": 2,
+      "competence": "nennen Formen des Terrorismus, beschreiben deren unterschiedliche Motive und bewerten diese als Bedrohung für die Freiheit und die Sicherheit.",
+      "lessons": [
+        "gpg9-terrorismus-formen-motive",
+        "gpg9-terrorismus-bedrohung-freiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Four-type terrorism explorer (right-wing, left-wing, Islamist, ethno-nationalist), resilient-democracy pillars and tasks on rule-of-law limits vs. threat.",
+      "additional": "Analyse current extremist threat assessments (e.g. bpb/Verfassungsschutz) with teacher guidance."
+    },
+    {
+      "track": "R",
+      "lb": 3,
+      "position": 3,
+      "competence": "stellen Organisationen der nationalen und internationalen Friedenssicherung dar und diskutieren deren Rolle in aktuellen humanitären und militärischen Einsätzen.",
+      "lessons": [
+        "gpg9-uno-friedenssicherung",
+        "gpg9-nato-osze-bundeswehr"
+      ],
+      "status": "implemented",
+      "evidence": "UN organs explorer (Security Council veto vs. General Assembly), NATO/OSZE/EU/Bundeswehr architecture diagram and live mandate & Bundestag approval lab.",
+      "additional": "Evaluate current UN or Bundeswehr parliamentary mandates using official Bundestag records."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "position": 1,
+      "competence": "recherchieren Ursachen und Auswirkungen eines aktuellen gesellschaftlichen Konfliktes und bewerten diesen aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "gpg9-konfliktanalyse-methode",
+        "gpg9-konflikt-perspektiven"
+      ],
+      "status": "supported",
+      "evidence": "Four-step conflict analysis model, fact-vs-value judgement explorer and guided practice on a model municipal wind-power conflict plus talk outline.",
+      "additional": "Independent online/press research on a current societal conflict and real classroom debate remain outside the app."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "position": 2,
+      "competence": "erklären Ursachen von Migrationsbewegungen, nennen politische Entscheidungen sowie getroffene Maßnahmen in ihrer Region und diskutieren Herausforderungen und Chancen der Migration für unsere Gesellschaft.",
+      "lessons": [
+        "gpg9-migration-ursachen",
+        "gpg9-migration-politik-region"
+      ],
+      "status": "supported",
+      "evidence": "Push-pull model, live migration driver/route-risk lab and EU/federal/Bavaria/municipal responsibility diagram contrasting labour migration and forced flight.",
+      "additional": "Investigating specific up-to-date municipal reception decisions and local figures stays a local classroom research task."
+    },
+    {
+      "track": "R",
+      "lb": 4,
+      "position": 3,
+      "competence": "stellen die beruflichen und sprachlichen Herausforderungen von Migrantinnen und Migranten dar und zeigen politische und gesellschaftliche Unterstützungsmaßnahmen in der Region auf.",
+      "lessons": [
+        "gpg9-integration-sprache-beruf",
+        "gpg9-integration-unterstuetzung"
+      ],
+      "status": "supported",
+      "evidence": "Language/qualification-hurdle explorer, regional support network (BAMF, Deutschklassen/BIK, JMD, recognition, volunteers) and practical class inclusion tasks.",
+      "additional": "Locating real local JMD offices, Helferkreise and municipal programmes requires local research outside the app."
+    },
+    {
+      "track": "M",
+      "lb": 1,
+      "position": 1,
+      "competence": "diskutieren die räumliche und politische Entwicklung der Europäischen Union bis zur Gegenwart aus unterschiedlichen Perspektiven und bewerten Vor- und Nachteile einer weiteren Aufnahme unterschiedlicher Länder.",
+      "lessons": [
+        "gpg9-eu-gruendung",
+        "gpg9-eu-zusammenarbeit",
+        "gpg9-eu-erweiterung"
+      ],
+      "status": "implemented",
+      "evidence": "Europe map 1951–2020, EU institutions/single-market explorer, Copenhagen criteria diagram and live EU-accession lab weighing benefits and limits of enlargement.",
+      "additional": "Evaluate current accession negotiations (e.g. Western Balkans, Ukraine, Moldova) from live EU reports."
+    },
+    {
+      "track": "M",
+      "lb": 1,
+      "position": 2,
+      "competence": "erläutern internationale politische und wirtschaftliche Vernetzungen Bayerns sowie Deutschlands und stellen diese an einem regionalen Beispiel dar, um verschiedene Formen, Chancen und Risiken der Globalisierung zu erfassen.",
+      "lessons": [
+        "gpg9-globalisierung-formen",
+        "gpg9-bayern-vernetzt"
+      ],
+      "status": "implemented",
+      "evidence": "World economic/political/digital interconnection map, Bavarian regional value-chain diagram and live supply-chain lab comparing costs, risks and CO₂.",
+      "additional": "Research a real regional company's international export and supply relationships."
+    },
+    {
+      "track": "M",
+      "lb": 1,
+      "position": 3,
+      "competence": "analysieren die Ursachen sowie Auswirkungen des Klimawandels und beurteilen die Verantwortung menschlichen Handelns an dieser Entwicklung.",
+      "lessons": [
+        "gpg9-klimawandel-ursachen",
+        "gpg9-klimawandel-folgen"
+      ],
+      "status": "implemented",
+      "evidence": "Greenhouse-effect physics diagram, live CO₂-budget and warming-path lab, world climate-impact map with Bavaria inset and tasks on historical vs. current responsibility.",
+      "additional": "Analyse current IPCC/LfU Bayern climate measurement series in class."
+    },
+    {
+      "track": "M",
+      "lb": 1,
+      "position": 4,
+      "competence": "beschreiben lokale und globale Maßnahmen zur Bekämpfung des Klimawandels.",
+      "lessons": [
+        "gpg9-klimaschutz-massnahmen"
+      ],
+      "status": "implemented",
+      "evidence": "Multi-level climate protection diagram (Paris Agreement 2015, Agenda 21/2030, national/EU law, local municipality) and Level-2 transfer judgement.",
+      "additional": "Design or join a real school or municipal climate-protection initiative."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "position": 1,
+      "competence": "erläutern die vielfältigen Funktionen von Gedenkstätten und Gedenkorten der NS-Zeit (z. B. durch eine Exkursion an außerschulische Lernorte wie etwa Dachau oder Flossenbürg) und ordnen sie in den Kontext der NS-Gewaltherrschaft (vor allem Konzentrationslager) ein. Dadurch verstehen sie die dauerhafte Notwendigkeit einer reflektierten Erinnerungskultur und bewerten den 8. Mai 1945 als „Tag der Befreiung vom menschenverachtenden System der nationalsozialistischen Gewaltherrschaft“.",
+      "lessons": [
+        "gpg9-gedenkstaetten-ns",
+        "gpg9-achter-mai-erinnerung"
+      ],
+      "status": "supported",
+      "evidence": "Bavaria memorial map (Dachau, Flossenbürg), four-function explorer, May 8 remembrance axis (1945/1985) and tasks preparing a reflected culture of remembrance.",
+      "additional": "An actual excursion to Dachau, Flossenbürg or another memorial site remains an out-of-app school activity."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "position": 2,
+      "competence": "stellen selbständig die wirtschaftliche und gesellschaftspolitische Entwicklung in der DDR und der UdSSR dar und erläutern die Ursachen für die deutsche Einheit.",
+      "lessons": [
+        "gpg9-ddr-wirtschaft-alltag",
+        "gpg9-udssr-glasnost-perestroika",
+        "gpg9-friedliche-revolution-einheit"
+      ],
+      "status": "implemented",
+      "evidence": "Germany division map, Glasnost/Perestroika causal diagram, Peaceful Revolution timeline and tasks explaining economic/political roots of 1990 unity.",
+      "additional": "Examine primary sources or witness interviews on 1989/1990 independently in class."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "position": 3,
+      "competence": "erklären Veränderungen in der Zusammensetzung der Gesellschaft seit Gründung der Bundesrepublik Deutschland und erörtern deren Ursachen und Folgen (z. B. Alterspyramide, Maßnahmen der Integration).",
+      "lessons": [
+        "gpg9-gesellschaft-wandel-brd",
+        "gpg9-alterspyramide-demografie"
+      ],
+      "status": "implemented",
+      "evidence": "Migration & societal change timeline since 1949, age-pyramid vs. urn comparison, live demographic-ratio lab and transfer critique on ageing and integration.",
+      "additional": "Analyse current Destatis population projection tables in class."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "position": 4,
+      "competence": "recherchieren über Ursachen und Auswirkungen der Anschläge des 11. September 2001 in den USA und diskutieren die unterschiedlichen sicherheits- und militärpolitischen Maßnahmen zur Bekämpfung des internationalen Terrorismus.",
+      "lessons": [
+        "gpg9-elfter-september-2001",
+        "gpg9-sicherheitspolitik-terrorismus"
+      ],
+      "status": "supported",
+      "evidence": "9/11 causal chain, security-vs-liberty balance scale and workshops comparing military, police/intelligence and preventive counter-terrorism measures.",
+      "additional": "Independent student research into specific 9/11 sources and subsequent conflicts takes place outside the app."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "position": 1,
+      "competence": "vergleichen die wirtschaftlichen und gesellschaftlichen Entwicklungen in der Bundesrepublik Deutschland und der DDR unter ausgewählten Aspekten und diskutieren die Vor- und Nachteile beider Gesellschaftsordnungen.",
+      "lessons": [
+        "gpg9-wirtschaft-brd-ddr",
+        "gpg9-demokratie-diktatur-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "Structured comparison of Social Market Economy vs. planned economy (with live balance lab) and parliamentary democracy vs. SED dictatorship.",
+      "additional": "Conduct classroom debates using original FRG/GDR historical materials."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "position": 2,
+      "competence": "erläutern Formen des Terrorismus, beurteilen deren unterschiedliche Motive und bewerten diese als Bedrohung für die Freiheit und die Sicherheit.",
+      "lessons": [
+        "gpg9-terrorismus-formen-motive",
+        "gpg9-terrorismus-bedrohung-freiheit"
+      ],
+      "status": "implemented",
+      "evidence": "Four terrorism forms and motives explorer, resilient-democracy pillars and Level-2 transfer assessing rule-of-law limits vs. state surveillance.",
+      "additional": "Review current Verfassungsschutz reports or bpb dossiers in class."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "position": 3,
+      "competence": "stellen Organisationen der nationalen und internationalen Friedenssicherung dar, begründen deren Funktion innerhalb der internationalen Staatengemeinschaft und diskutieren deren Rolle in aktuellen humanitären und militärischen Einsätzen.",
+      "lessons": [
+        "gpg9-uno-friedenssicherung",
+        "gpg9-nato-osze-bundeswehr"
+      ],
+      "status": "implemented",
+      "evidence": "UN organs and veto diagram, NATO/OSZE/EU/Bundeswehr international-order model and live mandate + Bundestag approval lab for humanitarian vs. armed missions.",
+      "additional": "Track a current Bundestag deployment debate or UN Security Council resolution."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "position": 4,
+      "competence": "beschreiben aus unterschiedlichen Perspektiven ein aktuelles politisches Ereignis, stellen den Problemgehalt dar und entwickeln Lösungsansätze.",
+      "lessons": [
+        "gpg9-politisches-ereignis"
+      ],
+      "status": "supported",
+      "evidence": "Four-step political event analysis tool (facts, perspectives, core conflict, solution design) practised on a realistic municipal bus-lane case plus research task.",
+      "additional": "Analysing a brand-new current political event from live news sources requires external research."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "position": 1,
+      "competence": "recherchieren und präsentieren Ursachen und Auswirkungen eines aktuellen gesellschaftlichen Konfliktes und erörtern diesen aus unterschiedlichen Perspektiven.",
+      "lessons": [
+        "gpg9-konfliktanalyse-methode",
+        "gpg9-konflikt-perspektiven"
+      ],
+      "status": "supported",
+      "evidence": "Conflict analysis schema, fact-vs-value judgement steps, guided case practice and a three-minute presentation outline task.",
+      "additional": "Live research, creating presentation slides and debating in class happen outside the app."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "position": 2,
+      "competence": "analysieren Ursachen von Migrationsbewegungen, stellen politische Entscheidungen und getroffene Maßnahmen in ihrer Region dar und diskutieren Chancen und Herausforderungen der Migration für die Gesellschaft.",
+      "lessons": [
+        "gpg9-migration-ursachen",
+        "gpg9-migration-politik-region"
+      ],
+      "status": "supported",
+      "evidence": "Push-pull migration model, live push/aid/border-risk lab and EU-to-municipality governance explorer discussing opportunities and challenges.",
+      "additional": "Researching current municipal migration figures and local council decisions happens outside the app."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "position": 3,
+      "competence": "stellen die beruflichen und sprachlichen Herausforderungen von Migrantinnen und Migranten dar und erörtern politische und gesellschaftliche Unterstützungsmaßnahmen in der Region.",
+      "lessons": [
+        "gpg9-integration-sprache-beruf",
+        "gpg9-integration-unterstuetzung"
+      ],
+      "status": "supported",
+      "evidence": "Language/qualification-hurdle explorer, Bavarian support network (BAMF, BIK, JMD, recognition, volunteers) and constructive integration planning tasks.",
+      "additional": "Contacting or mapping real local JMD counsellors and volunteer networks in the learner's municipality remains an offline task."
+    }
+  ]
+}

@@ -1,0 +1,4157 @@
+[
+	{
+		"id": "e9s-podcast-aus",
+		"stage": "talk",
+		"title": "Aussie Podcast: Listening Down Under",
+		"skill": "Längere Interviews und Podcasts in australischem Englisch verstehen",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"4",
+			"5"
+		],
+		"paragraphs": [
+			"In der neunten Klasse hörst du längere und anspruchsvollere Beiträge auch in australischem und neuseeländischem Englisch. Höre zuerst auf das Hauptthema und die Haltung der Sprechenden, erst danach auf einzelne Fakten und Zahlen.",
+			"Beispiel: Sagt eine Surferin aus Byron Bay: „The swell was pumping, so we paddled out before breakfast“, erkennst du an „pumping“ ihre Begeisterung und am Zeitwort „before breakfast“ den Ablauf, ohne jedes Wort zu übersetzen."
+		],
+		"material": "Host: Welcome to Coast Check, your surf and ocean podcast from Byron Bay! Today lifesaver Jack tells us why the early patrol matters. Jack: We check the swell at sunrise because rips can change overnight. Last Saturday the water looked calm, yet two visitors were pulled out in minutes. My advice is simple: swim between the red and yellow flags and ask a lifesaver if you are unsure.",
+		"materialLabel": "Englisches Podcast-Transkript (australisches Englisch)",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Jack check the sea at sunrise?",
+			"answer": "Because currents can change overnight and surprise swimmers.",
+			"wrong": [
+				"Because the beach opens only at sunrise for surfers.",
+				"Because visitors ask him to film the sunrise."
+			],
+			"explanation": "Jack explains that rips change overnight, so the morning check keeps swimmers safe between the flags."
+		},
+		"takeaway": "Erst Gesamtaussage und Stimmung sichern, dann gezielt Details und Absichten heraushören.",
+		"practice": [
+			{
+				"prompt": "The lifesaver checks the ___ at sunrise. (deutsch: Strömung am Morgen prüfen)",
+				"answers": [
+					"swell",
+					"swell and the rips"
+				],
+				"feedback": "The passage names the swell check at sunrise as the first safety step."
+			},
+			{
+				"prompt": "Swim between the red and yellow ___ and ask if you are unsure. (deutsch: zwischen den Flaggen schwimmen)",
+				"answers": [
+					"flags"
+				],
+				"feedback": "The advice in the transcript is to stay between the red and yellow flags."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch zwei Höraussagen aus dem Podcast neu: Was prüft Jack am Morgen und welchen Rat gibt er Badegästen? Vergleiche danach mit dem Muster.",
+				"model": "Jack checks the swell and the rips at sunrise because they can change overnight. He advises swimmers to stay between the red and yellow flags and to ask a lifesaver when they feel unsure.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch eine kurze Podcast-Ansage für einen Strand in deiner Region: Begrüße die Hörer, nenne eine Gefahr und gib einen klaren Rat. Nutze dabei eine Zeitangabe und eine Begründung mit because.",
+				"model": "Welcome to River Check from Passau! This morning the current is strong after the rain, so please stay near the shallow bank. Because the water can rise quickly, follow the signs and ask the watch team if you are unsure.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Musik, Ton & Untertitel",
+					"answer": "sound-music",
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+				},
+				{
+					"label": "Ziel: Absicht & Quellenprüfung",
+					"answer": "critical-check",
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+				},
+				{
+					"label": "Ziel: Figuren, Ort & Handlung",
+					"answer": "visual-story",
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "film-media"
+			}
+		},
+		"listening": true,
+		"accent": "en-AU"
+	},
+	{
+		"id": "e9s-discussion-skills",
+		"stage": "talk",
+		"title": "Discussion Round: Interrupting Politely",
+		"skill": "Diskussionen führen, höflich unterbrechen und den eigenen Standpunkt strukturiert vertreten",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"In Diskussionen bringst du deinen Standpunkt geordnet vor und reagierst höflich auf andere. Mit Wendungen wie „Sorry to interrupt, but …“ und Rücksignalen wie „I see“ hältst du das Gespräch offen, ohne unfreundlich zu wirken.",
+			"Beispiel: Auf „Phones help us learn faster“ antwortest du: „I see your point, but sorry to interrupt — short videos also waste a lot of time. On the other hand, a class blog can be useful.“ So verbindest du Zustimmung, Einwand und Gegenbeispiel."
+		],
+		"material": "Mia: Phones should be allowed in every lesson because we can check facts quickly. Ben: I agree that searching is fast. Sorry to interrupt, but many clips pull us away from the task. Teacher: Good interruption, Ben. Mia, how would you answer that worry? Mia: On the one hand phones distract us, on the other hand a shared class blog keeps our research visible for everyone.",
+		"materialLabel": "Englischer Diskussionsausschnitt mit Unterbrechungs- und Rückmeldesignalen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Ben do before he disagrees with Mia?",
+			"answer": "He gives a backchannel signal and interrupts politely before naming his worry.",
+			"wrong": [
+				"He changes the topic to homework without listening to Mia.",
+				"He repeats Mia's sentence word for word to end the talk."
+			],
+			"explanation": "Ben first signals that he follows Mia and only then interrupts politely to add his concern."
+		},
+		"takeaway": "Erst kurz rückmelden, dann höflich unterbrechen und deinen Grund mit einem Beispiel anschließen.",
+		"practice": [
+			{
+				"prompt": "___ to interrupt, but short clips can distract us. (deutsch: Entschuldigung für die Unterbrechung)",
+				"answers": [
+					"Sorry",
+					"sorry"
+				],
+				"feedback": "The polite interruption in the material starts with Sorry to interrupt."
+			},
+			{
+				"prompt": "On the one ___, phones distract us; on the other hand, a blog helps. (deutsch: einerseits)",
+				"answers": [
+					"hand"
+				],
+				"feedback": "The contrast is structured with on the one hand and on the other hand."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch einen höflichen Einwand zu der Aussage „Phones always help learning“: Zeige zuerst Verständnis und nenne dann deine Sorge mit einem Beispiel.",
+				"model": "I see your point, but sorry to interrupt — short videos can also waste a lot of time in class. On the other hand, a class blog can make our research useful for everyone.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Simuliere auf Englisch den Anfang einer Diskussion über Handys im Unterricht: Eine Person vertritt die Erlaubnis, die andere widerspricht höflich und führt das Thema mit einer Rückfrage weiter.",
+				"model": "Lena: Phones should be allowed because we can check facts in seconds. Tom: I see your point, but sorry to interrupt — do you not worry that clips distract us? Lena: That is true, yet a shared blog keeps our work visible. What rule would you accept?",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Gegensatz ordnen",
+					"answer": "contrast",
+					"explanation": "On the one hand und on the other hand strukturieren deine Abwägung."
+				},
+				{
+					"label": "Ziel: Rücksignal geben",
+					"answer": "signal",
+					"explanation": "Mit I see oder That is true zeigst du, dass du zuhörst, bevor du widersprichst."
+				},
+				{
+					"label": "Ziel: Höflich unterbrechen",
+					"answer": "interrupt",
+					"explanation": "Sorry to interrupt leitet einen Einwand respektvoll ein."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Diskussionszüge sicher aufbauen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "signal",
+						"label": "Rücksignal geben",
+						"note": "Mit I see oder That is true zeigst du, dass du zuhörst, bevor du widersprichst."
+					},
+					{
+						"id": "interrupt",
+						"label": "Höflich unterbrechen",
+						"note": "Sorry to interrupt leitet einen Einwand respektvoll ein."
+					},
+					{
+						"id": "contrast",
+						"label": "Gegensatz ordnen",
+						"note": "On the one hand und on the other hand strukturieren deine Abwägung."
+					}
+				]
+			}
+		},
+		"speaking": true
+	},
+	{
+		"id": "e9s-commercials-analyse",
+		"stage": "talk",
+		"title": "Commercials: Selling with Sound and Images",
+		"skill": "Werbespots und Tutorials verstehen und ihre Absicht erkennen",
+		"bindings": [
+			"1.1",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Werbespots verbinden Bilder, Musik und kurze Slogans zu einer klaren Verkaufsabsicht. Frage bei jedem Spot, wer werben will, welches Gefühl erzeugt wird und welche Information absichtlich fehlt.",
+			"Beispiel: Zeigt ein Spot lachende Jugendliche mit einem neuen Getränk und sagt „Taste summer now!“, verkauft er nicht nur Durst, sondern Zugehörigkeit und Sommerstimmung. Der Preis und der Zuckergehalt bleiben unsichtbar."
+		],
+		"material": "Voice-over: New Berry Boost — taste summer now! Film: friends laugh at a beach party, bikes and music everywhere. Small print at the end: Berry Boost, sparkling drink, available this week only. No price and no sugar information appear in the thirty-second spot.",
+		"materialLabel": "Englischer Werbespot (commercial) mit Bildbeschreibung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Verkaufsabsicht verfolgt der Spot vor allem?",
+			"answer": "Er verkauft ein Sommer- und Gemeinschaftsgefühl und drängt mit knapper Zeit zum schnellen Kauf.",
+			"wrong": [
+				"Er erklärt ausführlich Preis und Inhaltsstoffe des Getränks.",
+				"Er warnt vor zu viel Zucker in Erfrischungsgetränken."
+			],
+			"explanation": "Bilder, Musik und der Hinweis auf die knappe Woche erzeugen Gefühl und Kaufdruck, während Preis und Zucker fehlen."
+		},
+		"takeaway": "Entscheide bei Werbung immer zwischen gezeigtem Gefühl, versprochenem Nutzen und fehlender Information.",
+		"practice": [
+			{
+				"prompt": "The spot sells a summer ___ more than facts. (deutsch: eher ein Gefühl als Fakten)",
+				"answers": [
+					"feeling",
+					"feeling of summer and belonging"
+				],
+				"feedback": "The analysis stresses the summer and belonging feeling behind the product."
+			},
+			{
+				"prompt": "No price and no ___ information appear in the spot. (deutsch: keine Zuckerangabe)",
+				"answers": [
+					"sugar"
+				],
+				"feedback": "The transcript explicitly notes that sugar information is missing."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch in drei Sätzen, was der Spot zeigt, welches Gefühl er erzeugt und welche Information fehlt. Vergleiche danach mit dem Muster.",
+				"model": "The spot shows laughing friends at a beach party with music and bikes. It sells a happy summer feeling and a sense of belonging more than product facts. Price and sugar information are missing, and the short offer creates pressure to buy quickly.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf auf Englisch einen ehrlichen Gegenspot für dasselbe Getränk: Nenne Nutzen, Preisrahmen und einen Nachteil offen und formuliere einen Slogan ohne Kaufdruck.",
+				"model": "Berry Boost is a sparkling berry drink for hot afternoons. One bottle costs about one euro and still contains sugar, so enjoy it as a treat, not every day. Berry Boost — fresh taste, honest facts, your choice.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Absicht & Quellenprüfung",
+					"answer": "critical-check",
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+				},
+				{
+					"label": "Ziel: Figuren, Ort & Handlung",
+					"answer": "visual-story",
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+				},
+				{
+					"label": "Ziel: Musik, Ton & Untertitel",
+					"answer": "sound-music",
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "film-media"
+			}
+		},
+		"listening": true,
+		"accent": "en-US"
+	},
+	{
+		"id": "e9s-short-talk-apply",
+		"stage": "talk",
+		"title": "Short Talk: Internship, School and Surveys",
+		"skill": "Kurzes Referat und Videobewerbung klar aufbauen und adressatengerecht vortragen",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Ein kurzes Referat oder eine Videobewerbung braucht einen klaren Aufbau: Einstieg, zwei bis drei Hauptpunkte mit Beispiel und einen Schluss mit Ausblick. Sprich frei von Stichworten und passe Ton und Beispiele an deine Zuhörer an.",
+			"Beispiel: Für ein Praktikum sagst du: „I helped in a bike workshop for two weeks. I repaired brakes, spoke with customers and learned to work in a team. That is why I would like to train as a technician.“ Jeder Satz zeigt eine Erfahrung und begründet deine Bewerbung."
+		],
+		"material": "Cue card — Video application for a holiday job in a bookshop: 1. Hello, I am Nora, fifteen, from Augsburg. 2. Experience: I sorted books in the school library and helped younger pupils find stories. 3. Strengths: I am patient, I love English novels and I can explain plots briefly. 4. Closing: I would love to help in your shop in July and learn how a bookshop works.",
+		"materialLabel": "Englische Stichwortkarte für eine Videobewerbung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Warum wirkt Noras Videobewerbung überzeugend?",
+			"answer": "Weil sie Erfahrung, Stärken und Wunsch mit passenden Beispielen aus der Schulbibliothek belegt.",
+			"wrong": [
+				"Weil sie nur ihren Namen und ihr Alter ohne Beispiele nennt.",
+				"Weil sie verspricht, jeden Fachbegriff auswendig zu lernen."
+			],
+			"explanation": "Überzeugend wird die Bewerbung durch konkrete Erfahrung, passende Stärken und einen begründeten Abschlusswunsch."
+		},
+		"takeaway": "Baue Vortrag und Videobewerbung aus Einstieg, belegter Erfahrung und begründetem Schluss auf.",
+		"practice": [
+			{
+				"prompt": "I sorted books in the school ___ and helped younger pupils. (deutsch: in der Schulbibliothek)",
+				"answers": [
+					"library",
+					"school library"
+				],
+				"feedback": "Nora names the school library as the place of her experience."
+			},
+			{
+				"prompt": "I would love to help in your shop in ___. (deutsch: im Juli helfen)",
+				"answers": [
+					"July",
+					"july"
+				],
+				"feedback": "The closing names July as the planned working month."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch eine kurze Videobewerbung für einen Ferienjob deiner Wahl: Stelle dich vor, nenne eine Erfahrung und begründe deinen Wunsch am Schluss.",
+				"model": "Hello, I am Ben, fifteen, from Regensburg. I repaired bikes in our school workshop and helped neighbours with small fixes. I am careful and friendly, so I would love to work in your bike shop in August and learn from your team.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Halte auf Englisch einen Kurzvortrag über dein Schulsystem für Austauschgäste: Erkläre zwei Besonderheiten mit Beispiel und beende den Vortrag mit einer Einladung zu Fragen.",
+				"model": "Good morning and welcome to our school in Bavaria. First, we choose a school type after primary school and later follow different pathways to our qualifications. Second, many lessons combine theory with projects, for example our science fair each spring. To sum up, our system offers choices but also needs clear guidance. Thank you — what would you like to ask?",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Erfahrung belegen",
+					"answer": "proof",
+					"explanation": "Konkrete Tätigkeiten beweisen deine Stärken besser als allgemeine Adjektive."
+				},
+				{
+					"label": "Ziel: Schluss mit Ausblick",
+					"answer": "close",
+					"explanation": "Ein begründeter Wunsch und Dank runden die Bewerbung adressatengerecht ab."
+				},
+				{
+					"label": "Ziel: Einstieg und Person",
+					"answer": "hook",
+					"explanation": "Name, Alter und Ziel machen sofort klar, wer spricht und warum."
+				}
+			],
+			"visual": {
+				"kind": "timeline",
+				"caption": "Vortrag vom Einstieg bis zum Schluss ordnen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "hook",
+						"label": "Einstieg und Person",
+						"note": "Name, Alter und Ziel machen sofort klar, wer spricht und warum."
+					},
+					{
+						"id": "proof",
+						"label": "Erfahrung belegen",
+						"note": "Konkrete Tätigkeiten beweisen deine Stärken besser als allgemeine Adjektive."
+					},
+					{
+						"id": "close",
+						"label": "Schluss mit Ausblick",
+						"note": "Ein begründeter Wunsch und Dank runden die Bewerbung adressatengerecht ab."
+					}
+				]
+			}
+		},
+		"speaking": true
+	},
+	{
+		"id": "e9s-mediation-everyday",
+		"stage": "talk",
+		"title": "Mediation in Everyday Life: Tours and Interviews",
+		"skill": "Informationen mündlich vom Deutschen ins Englische übertragen und Gespräche sinngemäß wiedergeben",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Bei der Sprachmittlung überträgst du den Sinn, nicht jedes einzelne Wort. Wähle die Informationen aus, die deine Zuhörer für ihre Situation brauchen, und formuliere fehlende Begriffe einfach um.",
+			"Beispiel: Erklärt eine Stadtführerin „Der Dom ist wegen Bauarbeiten nur bis zum Mittag offen“, sagst du auf Englisch: „The cathedral is only open until noon because of building work.“ Bauarbeiten umschreibst du knapp und verständlich."
+		],
+		"material": "Deutsche Ansage bei einer Stadtführung: „Willkommen in Rothenburg! Unsere Führung dauert etwa neunzig Minuten. Die Stadtmauer könnt ihr danach allein besichtigen, aber das Kriminalmuseum schließt heute schon um siebzehn Uhr. Wer müde ist, kann im Marktplatzcafé warten — wir holen euch dort wieder ab.“",
+		"materialLabel": "Deutsche Durchsage für eine Stadtführung (Sprachmittlung ins Englische)",
+		"materialLanguage": "de",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Information muss in der englischen Mittlung unbedingt erhalten bleiben?",
+			"answer": "Dauer der Führung, Schließzeit des Museums und Treffpunkt für müde Gäste im Café.",
+			"wrong": [
+				"Nur der Name der Stadt ohne Zeiten und Orte.",
+				"Dass alle Gäste danach allein weitergehen müssen."
+			],
+			"explanation": "Nur mit Dauer, Schließzeit und Café-Treffpunkt können die Gäste ihren Nachmittag sicher planen."
+		},
+		"takeaway": "Übertrage immer situationsbezogen den Sinn und erkläre schwierige Begriffe mit einfachen Worten.",
+		"practice": [
+			{
+				"prompt": "Our tour takes about ninety ___. (deutsch: etwa neunzig Minuten)",
+				"answers": [
+					"minutes"
+				],
+				"feedback": "The German announcement gives a duration of about ninety minutes."
+			},
+			{
+				"prompt": "The crime museum closes today at ___ o'clock. (deutsch: um siebzehn Uhr)",
+				"answers": [
+					"five",
+					"5"
+				],
+				"feedback": "The announcement says seventeen hundred hours, which is five o'clock in the afternoon."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Übertrage die Durchsage mündlich sinngemäß ins Englische: Begrüße die Gäste, nenne Dauer, Schließzeit und den Warteort für müde Gäste.",
+				"model": "Welcome to Rothenburg! Our guided tour takes about ninety minutes. Afterwards you can visit the town wall on your own, but the crime museum already closes at five today. If you feel tired, you can wait in the café on the market square and we will pick you up there.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Du mittelt ein kurzes Interview zum Medienkonsum: Gib auf Englisch sinngemäß wieder, dass Jugendliche zwar viele Kurzvideos schauen, aber für die Schule lieber längere Erklärungen nutzen und abends das Handy weglegen.",
+				"model": "Many teenagers watch lots of short clips for fun. For school, however, they prefer longer explanations because they can pause and take notes. In the evening, some put their phones away to sleep better and talk with their families.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Wichtiges auswählen",
+					"answer": "select",
+					"explanation": "Zeiten, Orte und Folgen brauchst du vollständig, Nebensätze darfst du kürzen."
+				},
+				{
+					"label": "Ziel: Zuhörer im Blick",
+					"answer": "audience",
+					"explanation": "Formuliere so, dass Gäste ohne Deutsch den nächsten Schritt sofort verstehen."
+				},
+				{
+					"label": "Ziel: Umschreiben statt klammern",
+					"answer": "paraphrase",
+					"explanation": "Bauarbeiten oder Fachwörter erklärst du mit einfachen englischen Worten."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Sprachmittlung nach Situation auswählen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "select",
+						"label": "Wichtiges auswählen",
+						"note": "Zeiten, Orte und Folgen brauchst du vollständig, Nebensätze darfst du kürzen."
+					},
+					{
+						"id": "paraphrase",
+						"label": "Umschreiben statt klammern",
+						"note": "Bauarbeiten oder Fachwörter erklärst du mit einfachen englischen Worten."
+					},
+					{
+						"id": "audience",
+						"label": "Zuhörer im Blick",
+						"note": "Formuliere so, dass Gäste ohne Deutsch den nächsten Schritt sofort verstehen."
+					}
+				]
+			}
+		},
+		"speaking": true
+	},
+	{
+		"id": "e9s-mediation-complex",
+		"stage": "talk",
+		"title": "Mediation: Australia Blog and School Chart",
+		"skill": "Komplexere Texte und Schaubilder sinngemäß übertragen und Informationen gezielt auswählen",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Auch längere Blogtexte und Schaubilder mittelst du auswahlbezogen: Überschriften, Hauptzahlen und Folgen gibst du vollständig wieder, Beispiele kürzt du. Achte darauf, für wen du übersetzt und wozu die Information gebraucht wird.",
+			"Beispiel: Ein deutscher Reiseblog schreibt „Der Flug nach Sydney dauert mit Stopp fast einen Tag, dafür ist der Sommer dort im Dezember.“ Für englische Leser sagst du: „With a stopover, the flight to Sydney takes almost a day, but December is summer there.“ Die Jahreszeiten-Umkehr ist die entscheidende Information."
+		],
+		"material": "Deutscher Reiseblog-Auszug: „Sydney überrascht im Dezember: Während bei uns Winter ist, baden dort Familien am Bondi Beach. Wer Uluru besuchen will, muss noch einen Inlandsflug einplanen, denn der Felsen liegt mitten im Outback, tausende Kilometer von der Küste entfernt. Respektiert bitte die heiligen Stätten der Aborigines und klettert nicht auf den Uluru.“",
+		"materialLabel": "Deutscher Reiseblog zu Australien (Sprachmittlung ins Englische)",
+		"materialLanguage": "de",
+		"sourceIds": [
+			"lp",
+			"australia",
+			"aboriginal"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Umkehrung ist für englische Leser die wichtigste Zusatzinformation?",
+			"answer": "Im Dezember ist in Sydney Sommer, während in Deutschland Winter herrscht.",
+			"wrong": [
+				"Dass Sydney im Dezember besonders leer und kalt ist.",
+				"Dass Uluru direkt an der Küste bei Sydney liegt."
+			],
+			"explanation": "Die vertauschten Jahreszeiten erklären Badestrand im Dezember und sind der Kern der Mittlung."
+		},
+		"takeaway": "Wähle bei Blog und Schaubild Überschrift, Kernzahlen und Folgen aus und kürze nur Beispiele.",
+		"practice": [
+			{
+				"prompt": "In December it is ___ in Sydney. (deutsch: im Dezember Sommer)",
+				"answers": [
+					"summer"
+				],
+				"feedback": "The blog contrasts German winter with summer in Sydney."
+			},
+			{
+				"prompt": "Uluru lies in the middle of the ___, far from the coast. (deutsch: mitten im Outback)",
+				"answers": [
+					"Outback",
+					"outback"
+				],
+				"feedback": "The blog places Uluru in the Outback, thousands of kilometres inland."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Übertrage den Blogauszug sinngemäß ins Englische: Erhalte Jahreszeiten, Entfernung und den respektvollen Hinweis zu Uluru.",
+				"model": "Sydney is surprising in December: while it is winter in Germany, families swim at Bondi Beach there. If you want to visit Uluru, plan a domestic flight, because the rock lies in the middle of the Outback, thousands of kilometres from the coast. Please respect Aboriginal sacred sites and do not climb Uluru.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Mittlung eines Schaubilds: Gib auf Englisch wieder, dass in Bayern nach der Grundschule verschiedene Schularten folgen und der Abschluss vom gewählten Weg abhängt. Erkläre den Begriff Schulart mit einer Umschreibung.",
+				"model": "In Bavaria, pupils move to different types of secondary school after primary school. A school type means a school pathway with its own subjects and final qualification. Which certificate you reach depends on the pathway you choose and how you develop.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Kulturellen Hinweis erhalten",
+					"answer": "respect",
+					"explanation": "Der respektvolle Umgang mit heiligen Stätten darf in der Mittlung nicht fehlen."
+				},
+				{
+					"label": "Ziel: Zahlen prüfen",
+					"answer": "numbers",
+					"explanation": "Fast ein Tag Flug und tausende Kilometer Entfernung verändern die Reiseplanung."
+				},
+				{
+					"label": "Ziel: Kernsatz sichern",
+					"answer": "headline",
+					"explanation": "Jahreszeit, Entfernung und Verbot sind ohne Zusatzwissen verständlich zu übertragen."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Blog und Schaubild gezielt mitteln",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "headline",
+						"label": "Kernsatz sichern",
+						"note": "Jahreszeit, Entfernung und Verbot sind ohne Zusatzwissen verständlich zu übertragen."
+					},
+					{
+						"id": "numbers",
+						"label": "Zahlen prüfen",
+						"note": "Fast ein Tag Flug und tausende Kilometer Entfernung verändern die Reiseplanung."
+					},
+					{
+						"id": "respect",
+						"label": "Kulturellen Hinweis erhalten",
+						"note": "Der respektvolle Umgang mit heiligen Stätten darf in der Mittlung nicht fehlen."
+					}
+				]
+			}
+		},
+		"speaking": true
+	},
+	{
+		"id": "e9s-relative-nondefining",
+		"stage": "links",
+		"title": "Non-Defining Relative Clauses: Extra Information",
+		"skill": "Nicht-bestimmende Relativsätze mit Kommas sicher bilden und verstehen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein nicht-bestimmender Relativsatz gibt Zusatzinformation zu einer bereits klaren Person oder Sache und steht zwischen Kommas. Du kannst ihn weglassen, ohne dass der Hauptsatz seinen Kern verliert.",
+			"Beispiel: „Sydney, which lies on the east coast, has a famous harbour.“ Der Teil zwischen den Kommas ergänzt Sydney, bestimmt die Stadt aber nicht erst näher. Ohne ihn bleibt „Sydney has a famous harbour“ vollständig."
+		],
+		"material": "Sydney, which is Australia's largest city, welcomes visitors from all over the world. The Opera House, which was opened in nineteen seventy-three, stands beside the harbour like white sails. My cousin Emma, who lives near Bondi Beach, surfs before school in summer.",
+		"materialLabel": "Englischer Text mit nicht-bestimmenden Relativsätzen zu Sydney",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What happens if you leave out the clause which is Australia's largest city?",
+			"answer": "The main sentence stays complete because the clause only adds extra information.",
+			"wrong": [
+				"The sentence loses its subject and becomes meaningless.",
+				"The sentence turns into a question about the harbour."
+			],
+			"explanation": "Non-defining clauses sit between commas and can be dropped while the main clause remains complete."
+		},
+		"takeaway": "Setze Zusatzinformation zwischen Kommas und prüfe, ob der Hauptsatz ohne Relativsatz bestehen bleibt.",
+		"practice": [
+			{
+				"prompt": "Sydney, ___ lies on the east coast, has a famous harbour. (deutsch: Sydney, das an der Ostküste liegt)",
+				"answers": [
+					"which"
+				],
+				"feedback": "Places take which in a non-defining relative clause."
+			},
+			{
+				"prompt": "My cousin Emma, ___ lives near Bondi, surfs before school. (deutsch: meine Cousine, die nahe Bondi wohnt)",
+				"answers": [
+					"who"
+				],
+				"feedback": "People take who in a non-defining relative clause."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ergänze auf Englisch den Satz mit einem nicht-bestimmenden Relativsatz: „London, ___, is home to millions of people.“ Nutze eine passende Zusatzinformation aus dem Materialstil.",
+				"model": "London, which stands on the River Thames, is home to millions of people from many cultures.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch zwei Sätze über deine Stadt: Füge in jeden Satz einen nicht-bestimmenden Relativsatz mit Kommas ein, der eine Zusatzinformation gibt, ohne den Hauptsatz zu zerstören.",
+				"model": "Passau, which lies where three rivers meet, has a beautiful old town. Our school, which stands near the station, welcomes exchange pupils every spring.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: which und who wählen",
+					"answer": "whichwho",
+					"explanation": "Which steht für Sachen und Orte, who für Personen."
+				},
+				{
+					"label": "Ziel: Kommas als Klammer",
+					"answer": "commas",
+					"explanation": "Zwei Kommas schließen die Zusatzinformation ein wie eine gesprochene Klammer."
+				},
+				{
+					"label": "Ziel: Weglassprobe machen",
+					"answer": "omit",
+					"explanation": "Bleibt der Hauptsatz vollständig, ist der Relativsatz nicht-bestimmend."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Zusatzinformation zwischen Kommas erkennen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "commas",
+						"label": "Kommas als Klammer",
+						"note": "Zwei Kommas schließen die Zusatzinformation ein wie eine gesprochene Klammer."
+					},
+					{
+						"id": "whichwho",
+						"label": "which und who wählen",
+						"note": "Which steht für Sachen und Orte, who für Personen."
+					},
+					{
+						"id": "omit",
+						"label": "Weglassprobe machen",
+						"note": "Bleibt der Hauptsatz vollständig, ist der Relativsatz nicht-bestimmend."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-relative-commenting",
+		"stage": "links",
+		"title": "Commenting Relative Clauses: What It Means for the Whole Sentence",
+		"skill": "Satzkommentierende Relativsätze erkennen und treffend einsetzen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein satzkommentierender Relativsatz bezieht sich nicht auf ein einzelnes Wort, sondern auf den ganzen vorherigen Satz. Er beginnt meist mit which und bewertet die Folge, zum Beispiel mit „which surprised everyone“.",
+			"Beispiel: „The ferry was cancelled, which meant we stayed another night.“ Das which kommentiert die ganze Absage und ihre Folge, nicht nur das Wort ferry. Ohne diesen Anschluss ginge die Bewertung verloren."
+		],
+		"material": "The school concert finished early, which gave the choir time to celebrate together. Our bus arrived two hours late, which was annoying after the long rehearsal. Lena won the poetry prize, which surprised nobody in her class.",
+		"materialLabel": "Englische Sätze mit satzkommentierenden Relativsätzen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Worauf bezieht sich which in dem Satz „The bus arrived late, which was annoying“?",
+			"answer": "Auf die ganze Verspätung des Busses und ihre ärgerliche Folge.",
+			"wrong": [
+				"Nur auf das einzelne Wort bus als Sache.",
+				"Nur auf das Wort late als Zeitangabe."
+			],
+			"explanation": "Das satzkommentierende which fasst den ganzen vorherigen Satz zusammen und bewertet ihn."
+		},
+		"takeaway": "Frage bei which immer, ob es ein Wort erklärt oder den ganzen Satz kommentiert und fortführt.",
+		"practice": [
+			{
+				"prompt": "The concert finished early, ___ gave us time to celebrate. (deutsch: was uns Zeit gab)",
+				"answers": [
+					"which"
+				],
+				"feedback": "A commenting clause about the whole event starts with which."
+			},
+			{
+				"prompt": "She passed the test, ___ surprised everyone. (deutsch: was alle überraschte)",
+				"answers": [
+					"which"
+				],
+				"feedback": "The surprise comments on the whole result, so which is correct."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbinde auf Englisch die zwei Aussagen mit einem kommentierenden Relativsatz: „The train was cancelled. That meant we missed the match.“",
+				"model": "The train was cancelled, which meant we missed the match.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch zwei Sätze mit kommentierendem which: Berichte von einem unerwarteten Schulergebnis und von einer guten Nachricht und bewerte jede Folge kurz.",
+				"model": "Our team won the final in the last minute, which made the whole school cheer. The library stayed open longer, which helped everyone finish their projects calmly.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Folge benennen",
+					"answer": "effect",
+					"explanation": "Oft nennt der Kommentarsatz eine Folge oder Bewertung wie was uns freute."
+				},
+				{
+					"label": "Ziel: Satzbezug erkennen",
+					"answer": "wholelink",
+					"explanation": "Kommentiert which die ganze Aussage, steht ein satzkommentierender Satz vor dir."
+				},
+				{
+					"label": "Ziel: Wortbezug erkennen",
+					"answer": "wordlink",
+					"explanation": "Erklärt der Satz ein Nomen, handelt es sich um einen gewöhnlichen Relativsatz."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Relativsatz-Arten sicher unterscheiden",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "wordlink",
+						"label": "Wortbezug erkennen",
+						"note": "Erklärt der Satz ein Nomen, handelt es sich um einen gewöhnlichen Relativsatz."
+					},
+					{
+						"id": "wholelink",
+						"label": "Satzbezug erkennen",
+						"note": "Kommentiert which die ganze Aussage, steht ein satzkommentierender Satz vor dir."
+					},
+					{
+						"id": "effect",
+						"label": "Folge benennen",
+						"note": "Oft nennt der Kommentarsatz eine Folge oder Bewertung wie was uns freute."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-participle-linking",
+		"stage": "links",
+		"title": "Participle Clauses I: Linking Actions with -ing",
+		"skill": "Partizipialsätze mit der ing-Form zur Satzverknüpfung nutzen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein Partizipialsatz mit der ing-Form verknüpft zwei Handlungen desselben Subjekts und verkürzt so Zeit- oder Begründungssätze. Er ersetzt zum Beispiel „While she walked …“ durch „Walking …“.",
+			"Beispiel: „Walking along the Thames, we saw the Tower Bridge open.“ Wer geht und wer sieht, ist dieselbe Gruppe, deshalb darf der Nebensatz zu Walking verkürzt werden. Bei verschiedenen Subjekten wäre diese Verkürzung falsch."
+		],
+		"material": "Walking through the national park, the pupils photographed kangaroos from a safe distance. Feeling thirsty after the long track, they rested in the shade. The guide, carrying a large water bottle, explained how dingoes hunt at dusk.",
+		"materialLabel": "Englischer Text mit Partizipialsätzen in der ing-Form",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why can While the pupils walked be shortened to Walking through the park?",
+			"answer": "Because the pupils walk and photograph, so both actions share the same subject.",
+			"wrong": [
+				"Because every long sentence may drop its subject without checking.",
+				"Because kangaroos become the subject of both actions."
+			],
+			"explanation": "Participle shortening works only when main and subordinate clauses share the same subject."
+		},
+		"takeaway": "Verkürze nur, wenn Haupt- und Nebensatz dasselbe Subjekt teilen und die Zeitfolge klar bleibt.",
+		"practice": [
+			{
+				"prompt": "___ along the river, we saw a heron. (deutsch: während wir am Fluss entlanggingen)",
+				"answers": [
+					"Walking",
+					"walking"
+				],
+				"feedback": "Walking shortens the while-clause with the same subject we."
+			},
+			{
+				"prompt": "___ tired, they rested in the shade. (deutsch: weil sie müde waren)",
+				"answers": [
+					"Feeling",
+					"feeling"
+				],
+				"feedback": "Feeling tired gives the reason with the same subject they."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verkürze auf Englisch den Satz mit einem Partizipialsatz: „While we explored London, we visited the British Museum.“",
+				"model": "Exploring London, we visited the British Museum on a rainy afternoon.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch zwei Sätze mit ing-Partizipialsatz: Einmal für eine gleichzeitige Handlung auf einem Ausflug und einmal für eine Begründung nach dem Sport.",
+				"model": "Hiking above the gorge, we watched eagles circle in silence. Feeling exhausted after the final match, the team celebrated quietly with water and fruit.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Gleiches Subjekt prüfen",
+					"answer": "samesubject",
+					"explanation": "Nur bei gleichem Subjekt darfst du den Nebensatz zum Partizip verkürzen."
+				},
+				{
+					"label": "Ziel: Zeit und Grund erhalten",
+					"answer": "meaningkeep",
+					"explanation": "Die verkürzte Form muss Gleichzeitigkeit oder Begründung weiter klar zeigen."
+				},
+				{
+					"label": "Ziel: Ing-Form bilden",
+					"answer": "ingform",
+					"explanation": "Walking oder Feeling leitet den verkürzten Satz ohne Hilfsverb ein."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Partizipialsatz Schritt für Schritt verkürzen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "samesubject",
+						"label": "Gleiches Subjekt prüfen",
+						"note": "Nur bei gleichem Subjekt darfst du den Nebensatz zum Partizip verkürzen."
+					},
+					{
+						"id": "ingform",
+						"label": "Ing-Form bilden",
+						"note": "Walking oder Feeling leitet den verkürzten Satz ohne Hilfsverb ein."
+					},
+					{
+						"id": "meaningkeep",
+						"label": "Zeit und Grund erhalten",
+						"note": "Die verkürzte Form muss Gleichzeitigkeit oder Begründung weiter klar zeigen."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-participle-shortening",
+		"stage": "links",
+		"title": "Participle Clauses II: Shortening with Past and Perfect Forms",
+		"skill": "Verkürzung mit Vergangenheitspartizip und having-Form sicher anwenden",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Das Vergangenheitspartizip verkürzt passive Nebensätze, die having-Form mit Vergangenheitspartizip zeigt eine abgeschlossene Vorhandlung im Aktiv. So schreibst du dichter, ohne die Zeitfolge zu verlieren.",
+			"Beispiel: „Built beside the harbour, the Opera House shines in the sun“ ersetzt „As it was built …“. Und „Having checked the map, we crossed the bridge“ zeigt: Erst prüfen, dann gehen."
+		],
+		"material": "Founded in eighteen fifty-one, the university still teaches students from many countries. Having read the safety rules, the class entered the laboratory. Surrounded by eucalyptus trees, the small town stayed cool even at noon.",
+		"materialLabel": "Englischer Text mit passiven und vorzeitigen Partizipialsätzen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Form drückt eine vorher abgeschlossene aktive Handlung aus?",
+			"answer": "Having mit Vergangenheitspartizip, zum Beispiel Having read the rules.",
+			"wrong": [
+				"Nur die ing-Form ohne having für jede Zeitfolge.",
+				"Das bloße Vergangenheitspartizip ohne Subjektprüfung."
+			],
+			"explanation": "Having plus Vergangenheitspartizip zeigt klar: Die erste Handlung ist vor der zweiten abgeschlossen."
+		},
+		"takeaway": "Entscheide zuerst Aktiv oder Passiv und danach, ob die Nebenhandlung vorher abgeschlossen sein muss.",
+		"practice": [
+			{
+				"prompt": "___ in nineteen hundred, the hall still hosts concerts. (deutsch: im Jahr neunzehnhundert erbaut)",
+				"answers": [
+					"Built",
+					"built"
+				],
+				"feedback": "Built shortens a passive clause about the hall."
+			},
+			{
+				"prompt": "___ finished lunch, we started the tour. (deutsch: nachdem wir gegessen hatten)",
+				"answers": [
+					"Having",
+					"having"
+				],
+				"feedback": "Having finished marks the completed action before the tour."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch mit Partizipialsatz um: „After we had packed our bags, we left the hostel.“",
+				"model": "Having packed our bags, we left the hostel before sunrise.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen Satz mit passivem Partizipialsatz über ein bekanntes Gebäude und einen Satz mit having-Form über deine Vorbereitung auf eine Prüfung.",
+				"model": "Surrounded by gardens, the old library welcomes readers all day. Having revised my notes carefully, I entered the exam room with a calm mind.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Passiv verkürzen",
+					"answer": "past-short",
+					"explanation": "Das Vergangenheitspartizip verkürzt passive Nebensätze wie Built beside the harbour."
+				},
+				{
+					"label": "Ziel: Gleichzeitigkeit verknüpfen",
+					"answer": "ing-link",
+					"explanation": "Die ing-Form verkürzt Zeit- und Grund-Sätze bei gleichem Subjekt."
+				},
+				{
+					"label": "Ziel: Vorzeitigkeit zeigen",
+					"answer": "having-first",
+					"explanation": "Having plus Vergangenheitspartizip zeigt eine abgeschlossene Vorhandlung im Aktiv."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "participle-flow"
+			}
+		}
+	},
+	{
+		"id": "e9s-ing-infinitive-overview",
+		"stage": "links",
+		"title": "-ing Forms at a Glance: Gerund, Participle and Infinitive",
+		"skill": "Funktionen der ing-Formen überblicken und vom Infinitiv abgrenzen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Die ing-Form erscheint als Gerundium nach Präpositionen und bestimmten Verben, als Partizip in verkürzten Sätzen und in Verlaufsformen. Der Infinitiv mit to steht dagegen oft für Zweck oder eine noch ausstehende Handlung, besonders bei Verben mit Bedeutungswechsel wie stop und remember.",
+			"Beispiel: „He stopped smoking“ heißt: Er gab das Rauchen auf. „He stopped to smoke“ heißt: Er hielt an, um zu rauchen. Dieselbe Verbform danach verändert also die ganze Aussage und muss bewusst gewählt werden."
+		],
+		"material": "Swimming in the harbour pool is popular in Sydney. The guide enjoys showing visitors the old docks. After visiting the museum, we decided to take the ferry. Remember to bring water, and remember visiting Uluru at sunrise — it is unforgettable.",
+		"materialLabel": "Englischer Text mit Gerundium, Partizip und Infinitiv im Überblick",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was bedeutet „He stopped to smoke“ im Gegensatz zu „He stopped smoking“?",
+			"answer": "Er hielt an, um zu rauchen, statt dauerhaft mit dem Rauchen aufzuhören.",
+			"wrong": [
+				"Er gab das Rauchen für immer auf und rührte keine Zigarette an.",
+				"Er vergaß beim Anhalten seine Zigaretten im Auto."
+			],
+			"explanation": "Mit to-Infinitiv unterbricht er eine Tätigkeit für einen Zweck, mit ing-Form beendet er sie dauerhaft."
+		},
+		"takeaway": "Entscheide bei jedem Verb zuerst, ob eine stattgefundene oder eine noch geplante Handlung gemeint ist.",
+		"practice": [
+			{
+				"prompt": "___ in the pool is popular here. (deutsch: Schwimmen ist beliebt)",
+				"answers": [
+					"Swimming",
+					"swimming"
+				],
+				"feedback": "Swimming as a subject is a gerund."
+			},
+			{
+				"prompt": "Remember ___ water for the walk! (deutsch: denk daran, Wasser mitzunehmen)",
+				"answers": [
+					"to bring"
+				],
+				"feedback": "Remember plus to-infinitive looks forward to a task still to do."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre auf Englisch den Unterschied in einem Satzpaar mit stop und in einem Satzpaar mit remember. Nutze je ein Beispiel aus dem Sport.",
+				"model": "He stopped running to tie his shoe, but last year he stopped smoking for good health. Remember to stretch before the match, and remember winning the final last spring.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen kurzen Absatz über einen Ausflug: Nutze einmal ein Gerundium als Subjekt, einmal after mit ing-Form und einmal einen to-Infinitiv für einen Zweck.",
+				"model": "Visiting the gorge was the highlight of our trip. After walking for two hours, we stopped to drink water and photograph the cliffs. We decided to return in spring because the light is softer then.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Infinitiv erkennen",
+					"answer": "infinitiveuse",
+					"explanation": "Mit to zeigt der Infinitiv oft Zweck oder eine noch ausstehende Handlung."
+				},
+				{
+					"label": "Ziel: Gerundium erkennen",
+					"answer": "gerunduse",
+					"explanation": "Als Subjekt oder nach Präposition steht die ing-Form wie ein Nomen."
+				},
+				{
+					"label": "Ziel: Partizip erkennen",
+					"answer": "participleuse",
+					"explanation": "In verkürzten Sätzen verknüpft die ing-Form zwei Handlungen desselben Subjekts."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Ing-Form und Infinitiv sicher abgrenzen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "gerunduse",
+						"label": "Gerundium erkennen",
+						"note": "Als Subjekt oder nach Präposition steht die ing-Form wie ein Nomen."
+					},
+					{
+						"id": "participleuse",
+						"label": "Partizip erkennen",
+						"note": "In verkürzten Sätzen verknüpft die ing-Form zwei Handlungen desselben Subjekts."
+					},
+					{
+						"id": "infinitiveuse",
+						"label": "Infinitiv erkennen",
+						"note": "Mit to zeigt der Infinitiv oft Zweck oder eine noch ausstehende Handlung."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-do-emphasis",
+		"stage": "links",
+		"title": "Emphasis with do: Stressing What Really Matters",
+		"skill": "Emphase mit do und Hervorhebung gezielt einsetzen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Mit do betonst du im Präsens eine Aussage besonders stark, zum Beispiel nach einem Widerspruch. In der Vergangenheit nimmst du did, danach folgt immer die Grundform des Verbs.",
+			"Beispiel: Sagt jemand „You do not like museums“, antwortest du betont: „I do like museums — I just dislike long queues.“ Das do trägt deine Korrektur und macht deinen Widerspruch freundlich, aber klar."
+		],
+		"material": "A: You never help with the project. B: I do help — I wrote the survey and the poster! A: You did not enjoy London at all. B: I did enjoy London, especially the markets and the river walk. I just did not enjoy the crowded tube at rush hour.",
+		"materialLabel": "Englischer Dialog mit do-Emphase im Präsens und in der Vergangenheit",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"london"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does speaker B say I do help instead of only I help?",
+			"answer": "To stress the correction after a negative claim and insist the statement is true.",
+			"wrong": [
+				"To turn the sentence into a polite question about the project.",
+				"To replace the main verb help with a noun phrase."
+			],
+			"explanation": "Do-emphasis underlines that the positive statement is true despite the earlier doubt."
+		},
+		"takeaway": "Setze do oder did nur für echte Betonung und lasse danach immer die Grundform folgen.",
+		"practice": [
+			{
+				"prompt": "I ___ like museums, I just dislike long queues. (deutsch: ich mag Museen wirklich)",
+				"answers": [
+					"do"
+				],
+				"feedback": "Present emphasis for I uses do plus the base form."
+			},
+			{
+				"prompt": "I ___ enjoy London, especially the markets. (deutsch: ich habe London wirklich genossen)",
+				"answers": [
+					"did"
+				],
+				"feedback": "Past emphasis uses did plus the base form enjoy."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Antworte auf Englisch betont auf den Vorwurf „You do not practise English at home“: Bestätige deine Übung mit do und nenne ein Beispiel.",
+				"model": "I do practise English at home — I listen to a short podcast every evening and note three new phrases in my book.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen kurzen Dialog: Person A bezweifelt, dass Person B die Hausaufgaben gemacht hat, Person B korrigiert betont mit did und begründet ihre Aussage.",
+				"model": "A: You did not finish the essay yesterday. B: I did finish the essay — I emailed it to our teacher before dinner and added the conclusion this morning.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Vergangenheit mit did betonen",
+					"answer": "pastdid",
+					"explanation": "I did enjoy nutzt did und danach die Grundform des Verbs."
+				},
+				{
+					"label": "Ziel: Grundform bewahren",
+					"answer": "baseform",
+					"explanation": "Nach do und did darf keine Vergangenheitsform des Vollverbs folgen."
+				},
+				{
+					"label": "Ziel: Präsens mit do betonen",
+					"answer": "presentdo",
+					"explanation": "I do like zeigt im Präsens eine starke Bestätigung nach Zweifeln."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Betonung mit do sicher aufbauen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "presentdo",
+						"label": "Präsens mit do betonen",
+						"note": "I do like zeigt im Präsens eine starke Bestätigung nach Zweifeln."
+					},
+					{
+						"id": "pastdid",
+						"label": "Vergangenheit mit did betonen",
+						"note": "I did enjoy nutzt did und danach die Grundform des Verbs."
+					},
+					{
+						"id": "baseform",
+						"label": "Grundform bewahren",
+						"note": "Nach do und did darf keine Vergangenheitsform des Vollverbs folgen."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-would-usedto",
+		"stage": "time-speech",
+		"title": "Would and Used To: Habits Then and Now",
+		"skill": "Would und used to für frühere Gewohnheiten und Vorlieben sicher unterscheiden",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Mit used to beschreibst du frühere Gewohnheiten und Zustände, die heute so nicht mehr gelten. Would erzählt dagegen wiederholte Handlungen in Geschichten aus der Vergangenheit und passt nicht für bloße Zustände wie „used to live“.",
+			"Beispiel: „We used to live near the coast“ nennt einen früheren Zustand. „Every summer we would swim before breakfast“ erzählt eine wiederholte Handlung wie in einer Erinnerungsgeschichte."
+		],
+		"material": "When Grandad was a boy in Cornwall, he used to live in a small cottage by the harbour. Every morning he would cycle to the bakery and would help old Mr Thomas with the boats. He used to love stormy days, but today he prefers calm weather and a warm café.",
+		"materialLabel": "Englischer Erinnerungstext mit used to und would",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is used to live correct but would live wrong in the cottage sentence?",
+			"answer": "Because living in the cottage is a past state, and would only retell repeated past actions.",
+			"wrong": [
+				"Because would can never appear in a story about the past.",
+				"Because the cottage sentence talks about a future plan."
+			],
+			"explanation": "Used to covers past states and habits, while would in stories repeats actions only."
+		},
+		"takeaway": "Prüfe zuerst Zustand oder wiederholte Handlung und wähle danach used to oder would.",
+		"practice": [
+			{
+				"prompt": "He ___ live in a small cottage by the harbour. (deutsch: er wohnte früher in einem Häuschen)",
+				"answers": [
+					"used to"
+				],
+				"feedback": "A past state takes used to, not would."
+			},
+			{
+				"prompt": "Every morning he ___ cycle to the bakery. (deutsch: jeden Morgen fuhr er regelmäßig hin)",
+				"answers": [
+					"would",
+					"used to"
+				],
+				"feedback": "Repeated storytelling action can take would; used to is also accepted here."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch zwei Sätze über deine Kindheit: Einen mit used to für einen früheren Zustand und einen mit would für eine wiederholte Handlung im Sommer.",
+				"model": "I used to live near my primary school and walk there alone. Every summer we would swim in the river after lunch and dry our towels on the warm stones.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen kurzen Absatz über eine ältere Person: Nutze used to für einen früheren Beruf oder Wohnort und would mindestens zweimal für typische Tageshandlungen.",
+				"model": "My grandmother used to work in a small bookshop in York. Every Saturday she would open the shop early and would recommend adventure stories to children. She used to know every regular customer by name.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Zustand mit used to",
+					"answer": "stateuse",
+					"explanation": "Frühere Wohnorte und Vorlieben als Zustand brauchen used to."
+				},
+				{
+					"label": "Ziel: Handlung mit would",
+					"answer": "actionwould",
+					"explanation": "Wiederholte Erzählhandlungen in Erinnerungen kannst du mit would färben."
+				},
+				{
+					"label": "Ziel: Heute-Vergleich hören",
+					"answer": "todaycheck",
+					"explanation": "Beide Formen deuten an, dass es heute anders sein kann."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Used to und would treffend wählen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "stateuse",
+						"label": "Zustand mit used to",
+						"note": "Frühere Wohnorte und Vorlieben als Zustand brauchen used to."
+					},
+					{
+						"id": "actionwould",
+						"label": "Handlung mit would",
+						"note": "Wiederholte Erzählhandlungen in Erinnerungen kannst du mit would färben."
+					},
+					{
+						"id": "todaycheck",
+						"label": "Heute-Vergleich hören",
+						"note": "Beide Formen deuten an, dass es heute anders sein kann."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-tense-aspect-survey",
+		"stage": "time-speech",
+		"title": "Tense and Aspect Survey: Choosing the Right Time Lens",
+		"skill": "Zeiten und Aspekte im Überblick ordnen und bewusst auswählen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Jede Zeitform stellt eine Handlung durch eine andere Linse dar: Das einfache Präsens zeigt Fakten und Gewohnheiten, die Verlaufsform einen Vorgang im Fluss und das Perfekt eine Verbindung zur Gegenwart. Wer die Linse wählt, steuert, was Zuhörer zuerst verstehen.",
+			"Beispiel: „She writes reports“ nennt ihre Gewohnheit. „She is writing a report“ zeigt sie mitten in der Arbeit. „She has written three reports“ zählt das Ergebnis bis jetzt. Alle drei Sätze sind richtig, sagen aber Verschiedenes."
+		],
+		"material": "Tom works in a Sydney bookshop and writes reviews every Friday. Right now he is writing about a novel from New Zealand. He has written twelve reviews this year and has just finished a long one about Māori poetry.",
+		"materialLabel": "Englischer Text zur Zeitenübersicht mit Gewohnheit, Vorgang und Ergebnis",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"new-zealand"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was betont der Satz „He has written twelve reviews this year“ besonders?",
+			"answer": "Das zählbare Ergebnis bis zum jetzigen Zeitpunkt in diesem Jahr.",
+			"wrong": [
+				"Nur den genauen Moment des Schreibens am Schreibtisch.",
+				"Eine abgeschlossene Handlung ohne jeden Gegenwartsbezug."
+			],
+			"explanation": "Das Perfekt verbindet vergangene Handlungen mit ihrem Ergebnis bis jetzt."
+		},
+		"takeaway": "Frage bei jeder Form, ob Fakt, Vorgang oder Ergebnis bis jetzt im Vordergrund stehen soll.",
+		"practice": [
+			{
+				"prompt": "Right now he ___ about a novel. (deutsch: gerade schreibt er über einen Roman)",
+				"answers": [
+					"is writing"
+				],
+				"feedback": "A process happening now takes the present progressive."
+			},
+			{
+				"prompt": "He ___ twelve reviews this year. (deutsch: er hat dieses Jahr zwölf Rezensionen geschrieben)",
+				"answers": [
+					"has written"
+				],
+				"feedback": "A countable result up to now takes the present perfect."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne auf Englisch drei Sätze zu einer Person deiner Wahl: Ein Fakt im einfachen Präsens, ein Vorgang gerade jetzt und ein Ergebnis bis jetzt im Perfekt.",
+				"model": "Mara plays hockey for our school team and trains twice a week. At the moment she is packing her bag for the final. She has scored five goals this season and feels proud.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen Absatz über deinen Schultag: Verbinde Gewohnheiten, einen laufenden Vorgang auf einem Foto und ein Ergebnis dieser Woche in passenden Zeitformen.",
+				"model": "I usually take the bus at seven and read on the way. In this photo I am presenting our Australia project to the class. This week I have finished my slides and have practised the talk twice.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Ergebnis bis jetzt",
+					"answer": "resultlens",
+					"explanation": "Das Perfekt zählt oder bewertet, was bis zum Sprechmoment erreicht ist."
+				},
+				{
+					"label": "Ziel: Vorgang im Fluss",
+					"answer": "processlens",
+					"explanation": "Die Verlaufsform rückt eine Handlung mitten in ihrem Ablauf ins Bild."
+				},
+				{
+					"label": "Ziel: Fakt und Gewohnheit",
+					"answer": "factlens",
+					"explanation": "Das einfache Präsens zeigt, was regelmäßig oder allgemein gilt."
+				}
+			],
+			"visual": {
+				"kind": "timeline",
+				"caption": "Zeitlinsen von Fakt bis Ergebnis ordnen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "factlens",
+						"label": "Fakt und Gewohnheit",
+						"note": "Das einfache Präsens zeigt, was regelmäßig oder allgemein gilt."
+					},
+					{
+						"id": "processlens",
+						"label": "Vorgang im Fluss",
+						"note": "Die Verlaufsform rückt eine Handlung mitten in ihrem Ablauf ins Bild."
+					},
+					{
+						"id": "resultlens",
+						"label": "Ergebnis bis jetzt",
+						"note": "Das Perfekt zählt oder bewertet, was bis zum Sprechmoment erreicht ist."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-future-choices",
+		"stage": "time-speech",
+		"title": "Future Choices: Will, Going To, Present Forms",
+		"skill": "Ausdrucksmöglichkeiten der Zukunft im Überblick sicher wählen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Für die Zukunft wählst du nach Absicht und Sicherheit: Will steht für spontane Entscheidungen und Versprechen, going to für Pläne und sichtbare Anzeichen und das Präsens für feste Fahrpläne. Auch das Perfekt der Zukunft und Verlaufsformen können Pläne färben, entscheidend bleibt deine Mitteilungsabsicht.",
+			"Beispiel: Am Bahnhof sagst du spontan „I will help you with the bag“, für deinen geplanten Auslandsaufenthalt „I am going to spend a term in Wellington“ und für den Fahrplan „The train leaves at six“."
+		],
+		"material": "Our class is going to visit Wellington next spring for an exchange. The ferry leaves at seven in the morning, so we will meet at the harbour at six. Do not worry — I will send you photos every evening, I promise!",
+		"materialLabel": "Englischer Text mit Zukunftsformen für Plan, Fahrplan und Versprechen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"new-zealand"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the text say The ferry leaves and not The ferry will leave?",
+			"answer": "Because a timetable fact is expressed with the present simple, not a spontaneous promise.",
+			"wrong": [
+				"Because ferries can never be talked about with will.",
+				"Because the speaker has no plan to travel at all."
+			],
+			"explanation": "Fixed schedules take the present simple even when they point to the future."
+		},
+		"takeaway": "Entscheide bei jedem Zukunftssatz zuerst, ob Entscheidung, Plan oder Fahrplan gemeint ist.",
+		"practice": [
+			{
+				"prompt": "We ___ visit Wellington next spring. (deutsch: wir werden Wellington besuchen, geplant)",
+				"answers": [
+					"are going to"
+				],
+				"feedback": "A planned exchange takes going to; our class as a group accepts are going to in this school context."
+			},
+			{
+				"prompt": "I ___ send you photos every evening, I promise! (deutsch: ich verspreche es spontan)",
+				"answers": [
+					"will",
+					"'ll"
+				],
+				"feedback": "A spontaneous promise takes will."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch drei Zukunftssätze: Ein spontanes Versprechen mit will, einen festen Plan mit going to und eine Fahrplanzeit im Präsens.",
+				"model": "I will carry your bag upstairs, I promise. We are going to visit London in October and stay with a host family. The train leaves at half past seven, so we meet at seven.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Plane auf Englisch einen Auslandsaufenthalt in kurzen Sätzen: Nenne Ziel und Dauer mit going to, eine spontane Hilfe mit will und eine Abfahrtszeit wie im Fahrplan.",
+				"model": "I am going to spend three months in Wellington and attend a local school. I will write to my host family every Sunday, I promise. The plane leaves at nine in the evening, so we will be at the airport by seven.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Plan mit going to",
+					"answer": "plangoingto",
+					"explanation": "Feste Vorhaben und sichtbare Anzeichen zeigst du mit going to."
+				},
+				{
+					"label": "Ziel: Fahrplan im Präsens",
+					"answer": "timetablesimple",
+					"explanation": "Abfahrten und Stundenpläne stehen auch für die Zukunft im einfachen Präsens."
+				},
+				{
+					"label": "Ziel: Spontan mit will",
+					"answer": "spontaneouswill",
+					"explanation": "Plötzliche Entscheidungen und Versprechen formulierst du mit will."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Zukunft nach Absicht auswählen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "spontaneouswill",
+						"label": "Spontan mit will",
+						"note": "Plötzliche Entscheidungen und Versprechen formulierst du mit will."
+					},
+					{
+						"id": "plangoingto",
+						"label": "Plan mit going to",
+						"note": "Feste Vorhaben und sichtbare Anzeichen zeigst du mit going to."
+					},
+					{
+						"id": "timetablesimple",
+						"label": "Fahrplan im Präsens",
+						"note": "Abfahrten und Stundenpläne stehen auch für die Zukunft im einfachen Präsens."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-indirect-speech-tenses",
+		"stage": "time-speech",
+		"title": "Indirect Speech I: Statements in All Tenses",
+		"skill": "Indirekte Rede für Aussagen in allen Zeitstufen sicher übertragen",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"In der indirekten Rede verschiebst du nach einem einleitenden Verb in der Vergangenheit die Zeiten einen Schritt zurück und passt Pronomen sowie Zeit- und Ortsangaben an. Aus heute wird so an jenem Tag, aus morgen der folgende Tag.",
+			"Beispiel: Direkt heißt es: „I finished my application yesterday.“ Indirekt sagst du: „Nora said that she had finished her application the day before.“ Gestern wird zum Vortag und das Simple Past der Aussage rückt in die Vorvergangenheit (Past Perfect)."
+		],
+		"material": "Direct: Tom said, “I am working on my CV today and I will send it tomorrow.” Indirect: Tom said that he was working on his CV that day and that he would send it the next day. Direct: Mia said, “I visited London last year.” Indirect: Mia said that she had visited London the year before.",
+		"materialLabel": "Englische Beispiele für indirekte Rede in mehreren Zeitstufen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"london"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was geschieht mit „I will send it tomorrow“ in der indirekten Rede nach said?",
+			"answer": "Aus will wird would und aus tomorrow wird the next day, das Pronomen wechselt zu he.",
+			"wrong": [
+				"Die Zeit bleibt unverändert, weil indirekte Rede nie Zeiten verschiebt.",
+				"Nur das Wort tomorrow bleibt gleich, alles andere wird gestrichen."
+			],
+			"explanation": "Nach said in der Vergangenheit rücken Verb, Pronomen und Zeitangabe gemeinsam zurück."
+		},
+		"takeaway": "Verschiebe Zeit, Pronomen und Zeitangaben gemeinsam und prüfe jede Stufe an der direkten Rede.",
+		"practice": [
+			{
+				"prompt": "He said he ___ send it the next day. (deutsch: er sagte, er werde es am nächsten Tag schicken)",
+				"answers": [
+					"would"
+				],
+				"feedback": "Will shifts back to would in reported speech."
+			},
+			{
+				"prompt": "She said she ___ London the year before. (deutsch: sie habe London im Jahr zuvor besucht)",
+				"answers": [
+					"had visited"
+				],
+				"feedback": "Past simple shifts back to past perfect in reported speech."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Setze auf Englisch in indirekte Rede: „Lena said: ‘I am preparing my interview today.’“ Passe Verbform und Zeitangabe an.",
+				"model": "Lena said that she was preparing her interview that day.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Berichte auf Englisch, was zwei Personen gesagt haben: Eine Person beendet heute ihre Bewerbung und schickt sie morgen, eine andere hat letztes Jahr London besucht. Nutze indirekte Rede mit passenden Verschiebungen.",
+				"model": "Ben said that he was finishing his application that day and that he would send it the next day. Anna said that she had visited London the year before and had loved the markets.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Pronomen anpassen",
+					"answer": "shift-pronoun",
+					"explanation": "Aus I wird he oder she und aus my wird his oder her, passend zur berichteten Person."
+				},
+				{
+					"label": "Ziel: Zeitangabe anpassen",
+					"answer": "shift-when",
+					"explanation": "Aus today wird that day, aus tomorrow wird the next day und aus yesterday wird the day before."
+				},
+				{
+					"label": "Ziel: Zeitform zurückschieben",
+					"answer": "shift-time",
+					"explanation": "Will wird zu would und Simple Past wird zu Past Perfect, wenn said in der Vergangenheit steht."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Indirekte Rede für Aussagen Schritt für Schritt verschieben",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "shift-time",
+						"label": "Zeitform zurückschieben",
+						"note": "Will wird zu would und Simple Past zu Past Perfect, wenn said in der Vergangenheit steht."
+					},
+					{
+						"id": "shift-pronoun",
+						"label": "Pronomen anpassen",
+						"note": "Aus I wird he oder she und aus my wird his oder her, passend zur berichteten Person."
+					},
+					{
+						"id": "shift-when",
+						"label": "Zeitangabe anpassen",
+						"note": "Aus today wird that day und aus tomorrow wird the next day und aus yesterday wird the day before."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-indirect-questions-commands",
+		"stage": "time-speech",
+		"title": "Indirect Speech II: Questions, Requests and Advice",
+		"skill": "Fragen und Aufforderungen in indirekter Rede wiedergeben",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ja-Nein-Fragen mittelst du mit if oder whether, W-Fragen behalten ihr Fragewort und Aufforderungen gibst du mit tell oder ask plus to-Infinitiv wieder. Die Wortstellung wird dabei zur Aussageordnung, ein Fragezeichen entfällt.",
+			"Beispiel: Direkt fragst du: „Can you help me tomorrow?“ Indirekt heißt es: „He asked if I could help him the next day.“ Aus der Bitte „Please send the form“ wird „She asked me to send the form.“"
+		],
+		"material": "Direct: “Have you finished your application?” she asked. Indirect: She asked whether I had finished my application. Direct: “Please do not send the photo today,” he said. Indirect: He asked us not to send the photo that day.",
+		"materialLabel": "Englische Beispiele für indirekte Fragen und Aufforderungen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How do you report Please send the form as indirect speech?",
+			"answer": "With ask plus object plus to-infinitive, as in She asked me to send the form.",
+			"wrong": [
+				"With if and a question mark at the end of the sentence.",
+				"With whether and the inverted word order of a direct question."
+			],
+			"explanation": "Requests use ask or tell with an object and the to-infinitive in statement order."
+		},
+		"takeaway": "Entscheide zuerst Fragetyp oder Aufforderung und baue danach die indirekte Form ohne Fragewortstellung.",
+		"practice": [
+			{
+				"prompt": "She asked ___ I had finished my application. (deutsch: ob ich fertig sei)",
+				"answers": [
+					"whether",
+					"if"
+				],
+				"feedback": "Yes-no questions are reported with whether or if."
+			},
+			{
+				"prompt": "He asked us ___ the photo that day. (deutsch: das Foto nicht zu schicken)",
+				"answers": [
+					"not to send"
+				],
+				"feedback": "A negative request is reported as not to send."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gib auf Englisch indirekt wieder: „‘Do you need help with your CV?’ the teacher asked.“ Nutze whether und die passende Zeitverschiebung.",
+				"model": "The teacher asked whether I needed help with my CV and offered to read my draft.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Berichte auf Englisch eine Frage und eine Aufforderung aus einem Bewerbungsgespräch: Frage nach Erfahrung und bitte höflich um das Absenden der Unterlagen bis Freitag.",
+				"model": "The manager asked if I had worked in a shop before. Then she asked me to send my documents by Friday and to call if I had questions.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Aufforderung wiedergeben",
+					"answer": "request-shift",
+					"explanation": "Ask oder tell mit Objekt und to-Infinitiv gibt Bitten indirekt wieder."
+				},
+				{
+					"label": "Ziel: Frage einbetten",
+					"answer": "question-shift",
+					"explanation": "Ob-Fragen nutzen whether oder if in Aussageordnung ohne Fragezeichen."
+				},
+				{
+					"label": "Ziel: Aussage verschieben",
+					"answer": "statement-shift",
+					"explanation": "Will wird zu would, Zeit- und Ortsangaben rücken mit zurück."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "indirect-flow"
+			}
+		}
+	},
+	{
+		"id": "e9s-australia-map",
+		"stage": "down-under",
+		"title": "Australia Map: Coast, Outback and Reef",
+		"skill": "Australiens Geographie mit Küste, Outback und Riff sicher beschreiben",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Australien verbindet dicht besiedelte Küstenstädte im Osten und Süden mit dem weiten, trockenen Outback im Inneren. Wer Entfernungen und Himmelsrichtungen benennt, versteht Reisepläne und Klimaunterschiede sofort besser.",
+			"Beispiel: Sydney liegt an der Ostküste, Uluru fast in der Mitte des Kontinents und das Great Barrier Reef vor der Nordostküste bei Cairns. Ein Flug quer durchs Land dauert Stunden, eine Autofahrt oft Tage."
+		],
+		"material": "Australia stretches from the tropical north to the cooler south. Most people live in coastal cities such as Sydney in the east and Perth in the west. Inland, the red Outback surrounds Uluru, while the Great Barrier Reef lies off Cairns in the north-east and protects thousands of sea animals.",
+		"materialLabel": "Englischer Text zur Geographie Australiens mit Küste, Outback und Riff",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Wo leben die meisten Menschen in Australien vor allem?",
+			"answer": "In Küstenstädten wie Sydney im Osten und Perth im Westen.",
+			"wrong": [
+				"Gleichmäßig verteilt über das gesamte trockene Inland.",
+				"Nur in der Nähe von Uluru in der Mitte des Landes."
+			],
+			"explanation": "Der Text betont die Küstenstädte im Osten und Westen gegenüber dem dünn besiedelten Outback."
+		},
+		"takeaway": "Beschreibe Orte immer mit Küste oder Inland, Himmelsrichtung und Entfernung zum nächsten bekannten Punkt.",
+		"practice": [
+			{
+				"prompt": "Most people live in ___ cities such as Sydney and Perth. (deutsch: in Küstenstädten)",
+				"answers": [
+					"coastal"
+				],
+				"feedback": "The text contrasts coastal cities with the inland Outback."
+			},
+			{
+				"prompt": "The Great Barrier Reef lies off ___ in the north-east. (deutsch: vor Cairns im Nordosten)",
+				"answers": [
+					"Cairns",
+					"cairns"
+				],
+				"feedback": "Cairns is named as the coastal point for the reef."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch die Lage von Sydney, Uluru und dem Riff in je einem Satz. Nutze Küste, Mitte und Nordosten als Orientierung.",
+				"model": "Sydney lies on the east coast and is Australia's largest city. Uluru stands near the centre of the continent in the red Outback. The Great Barrier Reef lies off Cairns in the north-east and shelters thousands of sea animals.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Plane auf Englisch eine Rundreise durch Australien: Beginne in Sydney, fliege ins Zentrum und ende am Riff. Begründe mit Entfernungen, warum Flüge nötig sind.",
+				"model": "We start in Sydney on the east coast and explore the harbour first. Then we fly inland to Uluru because the Outback is thousands of kilometres wide and too far to drive quickly. Finally we fly north-east to Cairns and snorkel carefully at the Great Barrier Reef.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Cairns & Great Barrier Reef",
+					"answer": "cairns-reef",
+					"explanation": "Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
+				},
+				{
+					"label": "Ziel: Sydney (Ostküste)",
+					"answer": "sydney",
+					"explanation": "Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
+				},
+				{
+					"label": "Ziel: Uluru (Zentrum)",
+					"answer": "uluru",
+					"explanation": "Uluru steht nahe der Mitte des Kontinents im roten Outback."
+				}
+			],
+			"visual": {
+				"kind": "map",
+				"id": "australia"
+			}
+		}
+	},
+	{
+		"id": "e9s-australia-history-commonwealth",
+		"stage": "down-under",
+		"title": "Australia, Empire and Commonwealth: From Colony to Partnership",
+		"skill": "Australiens Geschichte und die Rolle des Commonwealth verstehen",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Australien wurde nach britischer Besiedlung Teil eines weltweiten Reiches und ist heute selbständiges Mitglied des Commonwealth. Diese Gemeinschaft verbindet heute viele unabhängige Länder freiwillig durch Sprache, Geschichte und gemeinsame Werte, ohne sie zu regieren.",
+			"Beispiel: Nimmt Australien an Commonwealth-Spielen teil und tauscht sich mit Kanada oder Indien aus, geschieht das als gleichberechtigter Partner. Kein Land befiehlt dort einem anderen seine Gesetze."
+		],
+		"material": "In seventeen eighty-eight British ships reached Sydney Cove and began colonisation. Australia became a federation in nineteen hundred and one and grew into an independent nation. Today it belongs to the Commonwealth of Nations, a voluntary family of independent countries that cooperate in sport, education and development while each keeps its own parliament.",
+		"materialLabel": "Englischer Text zu Kolonialzeit, Föderation und Commonwealth",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia-history",
+			"commonwealth"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the Commonwealth today according to the text?",
+			"answer": "A voluntary family of independent countries cooperating while keeping their own parliaments.",
+			"wrong": [
+				"A single empire ruled directly from London without local laws.",
+				"A sports club that only organises games every four years."
+			],
+			"explanation": "The text stresses voluntary cooperation between independent states with separate parliaments."
+		},
+		"takeaway": "Unterscheide immer zwischen früherer Kolonialherrschaft und heutiger freiwilliger Zusammenarbeit im Commonwealth.",
+		"practice": [
+			{
+				"prompt": "British ships reached Sydney Cove in seventeen ___. (deutsch: im Jahr siebzehnhundertachtundachtzig)",
+				"answers": [
+					"eighty-eight",
+					"eighty eight"
+				],
+				"feedback": "The colonisation date in the text is seventeen eighty-eight."
+			},
+			{
+				"prompt": "Australia became a federation in nineteen ___. (deutsch: im Jahr neunzehnhunderteins)",
+				"answers": [
+					"hundred and one",
+					"hundred one",
+					"oh one"
+				],
+				"feedback": "The federation year given is nineteen hundred and one."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Fasse auf Englisch die Entwicklung in drei Schritten zusammen: Ankunft der Briten, Föderation und heutige Commonwealth-Rolle. Nutze die Zeitangaben aus dem Material.",
+				"model": "British ships reached Sydney Cove in seventeen eighty-eight and colonisation began. Australia became a federation in nineteen hundred and one and developed into an independent nation. Today it cooperates voluntarily in the Commonwealth while keeping its own parliament.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre auf Englisch einem Austauschgast den Unterschied zwischen Empire früher und Commonwealth heute. Nutze dabei die Begriffe Kolonie, selbständig und freiwillig in passenden Sätzen.",
+				"model": "In the past, Australia was a British colony and London held strong power over its future. Today Australia is fully independent and makes its own laws. The modern Commonwealth is voluntary: member countries cooperate as equal partners in sport and education without ruling each other.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Föderation 1901",
+					"answer": "federation-1901",
+					"explanation": "Australien wurde Föderation und entwickelte sich zur unabhängigen Nation."
+				},
+				{
+					"label": "Ziel: Commonwealth heute",
+					"answer": "commonwealth-today",
+					"explanation": "Unabhängige Länder arbeiten freiwillig zusammen und behalten ihre Parlamente."
+				},
+				{
+					"label": "Ziel: Ankunft 1788",
+					"answer": "arrival-1788",
+					"explanation": "Britische Schiffe erreichten Sydney Cove und die Kolonisation begann."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "australia-timeline"
+			}
+		}
+	},
+	{
+		"id": "e9s-aboriginal-perspectives",
+		"stage": "down-under",
+		"title": "Aboriginal Perspectives: Land, Stories and Respect",
+		"skill": "Perspektiven der Aborigines zu Land, Geschichten und Respekt verstehen",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Für viele Aborigines ist Land nicht nur Boden, sondern Heimat von Geschichten, Ahnen und Pflichten über Zehntausende von Jahren. Respektvoller Tourismus hört zu, folgt Regeln an heiligen Stätten und lässt die Deutung den traditionellen Eigentümern.",
+			"Beispiel: Am Uluru bitten die Anangu darum, den Felsen nicht zu besteigen und bestimmte Orte nicht zu fotografieren. Wer diese Regeln beachtet, zeigt Respekt statt nur eine Sehenswürdigkeit abzuhaken."
+		],
+		"material": "Aboriginal peoples have lived in Australia for tens of thousands of years and hold deep connections to Country. At Uluru, the Anangu ask visitors not to climb the rock and to respect sacred sites and stories. Listening first helps guests understand that this land is living culture, not just a photo stop.",
+		"materialLabel": "Englischer Text zu Aborigines, Landverbindung und respektvollem Besuch",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"aboriginal"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was erbitten die Anangu von Gästen am Uluru vor allem?",
+			"answer": "Den Felsen nicht zu besteigen und heilige Stätten sowie Geschichten zu respektieren.",
+			"wrong": [
+				"Möglichst schnell auf den Gipfel zu steigen und Fotos zu teilen.",
+				"Nur geführte Touren ohne jede Erklärung zu buchen."
+			],
+			"explanation": "Der Text nennt Nichtbesteigen und Respekt vor heiligen Stätten als Kern des respektvollen Besuchs."
+		},
+		"takeaway": "Höre zuerst den traditionellen Eigentümern zu und richte dein Verhalten an ihren Regeln für Land und Geschichten aus.",
+		"practice": [
+			{
+				"prompt": "Aboriginal peoples have lived here for tens of ___ of years. (deutsch: seit Zehntausenden von Jahren)",
+				"answers": [
+					"thousands"
+				],
+				"feedback": "The text gives tens of thousands of years of connection to Country."
+			},
+			{
+				"prompt": "Visitors should not ___ Uluru. (deutsch: Uluru nicht besteigen)",
+				"answers": [
+					"climb"
+				],
+				"feedback": "The Anangu request is not to climb the rock."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre auf Englisch in drei Sätzen, warum Land für Aborigines mehr als Landschaft ist und wie Gäste Respekt zeigen. Nutze die Begriffe Geschichten und heilige Stätten.",
+				"model": "For Aboriginal peoples, land holds stories, ancestors and duties passed down for tens of thousands of years. Sacred sites must be treated with care, not as photo stops. Guests show respect by listening first, following local rules and never climbing Uluru.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen kurzen Verhaltenskodex für Schulgruppen am Uluru: Formuliere drei Regeln mit Begründung und einem respektvollen Schlusssatz.",
+				"model": "Listen to Anangu guides before you take photos or walk a track. Do not climb Uluru and stay away from marked sacred sites. Speak quietly, take all rubbish with you and thank your hosts for sharing their living culture with you.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Sydney (Ostküste)",
+					"answer": "sydney",
+					"explanation": "Sydney liegt an der Ostküste und ist Australiens größte Stadt am Hafen."
+				},
+				{
+					"label": "Ziel: Cairns & Great Barrier Reef",
+					"answer": "cairns-reef",
+					"explanation": "Vor Cairns im Nordosten schützt das Riff tausende Meerestiere."
+				},
+				{
+					"label": "Ziel: Uluru (Zentrum)",
+					"answer": "uluru",
+					"explanation": "Uluru steht nahe der Mitte des Kontinents im roten Outback."
+				}
+			],
+			"visual": {
+				"kind": "map",
+				"id": "australia"
+			}
+		}
+	},
+	{
+		"id": "e9s-new-zealand-excursion",
+		"stage": "down-under",
+		"title": "New Zealand Excursion: Aotearoa Between Coast and Culture",
+		"skill": "Neuseeland als Exkurs mit Geographie und Kultur der Māori entdecken",
+		"bindings": [
+			"5"
+		],
+		"paragraphs": [
+			"Neuseeland, auf Māori Aotearoa, verbindet zwei Hauptinseln, Vulkane, Küsten und eine lebendige Māori-Kultur mit der englischen Sprache des Alltags. Ein Exkurs dorthin schärft deinen Blick dafür, wie zwei Kulturen ein Land gemeinsam prägen.",
+			"Beispiel: In Wellington besuchst du das Nationalmuseum und hörst Māori-Begrüßungen, während in Rotorua heiße Quellen dampfen. So erlebst du Natur und Kultur nicht getrennt, sondern als zusammenhängende Geschichte des Landes."
+		],
+		"material": "New Zealand, called Aotearoa in Māori, consists of two main islands with volcanoes, lakes and long coasts. In Rotorua, hot springs steam beside Māori meeting houses, while Wellington, the capital in the south of the North Island, hosts parliament and the national museum. English and Māori shape daily life together.",
+		"materialLabel": "Englischer Text zu Neuseeland mit Inseln, Rotorua und Wellington",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"new-zealand"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the text present as shaping daily life together?",
+			"answer": "English and Māori culture together, from greetings to meeting houses and museums.",
+			"wrong": [
+				"Only volcanic nature without any cultural history.",
+				"Only the parliament buildings in the capital city."
+			],
+			"explanation": "The excursion links landscape with living Māori culture beside English everyday life."
+		},
+		"takeaway": "Beschreibe Neuseeland immer als Zusammenspiel von Landschaft, Māori-Kultur und englischsprachigem Alltag.",
+		"practice": [
+			{
+				"prompt": "New Zealand is called ___ in Māori. (deutsch: auf Māori Aotearoa)",
+				"answers": [
+					"Aotearoa",
+					"aotearoa"
+				],
+				"feedback": "Aotearoa is the Māori name given in the text."
+			},
+			{
+				"prompt": "Hot springs steam beside meeting houses in ___. (deutsch: in Rotorua)",
+				"answers": [
+					"Rotorua",
+					"rotorua"
+				],
+				"feedback": "Rotorua is named for its hot springs and meeting houses."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch Neuseeland in drei Sätzen: Nenne die zwei Hauptinseln, einen Naturort und die Hauptstadt mit ihrer Aufgabe.",
+				"model": "New Zealand has two main islands with volcanoes, lakes and long coasts. In Rotorua, hot springs steam beside Māori meeting houses full of stories. Wellington in the south of the North Island is the capital with parliament and the national museum.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche auf Englisch Australien und Neuseeland für eine Reiseplanung: Nenne je eine Landschaft und einen kulturellen Ort und begründe, welchen du zuerst besuchen würdest.",
+				"model": "In Australia I would visit Uluru in the red Outback and listen to Anangu guides. In New Zealand I would start in Rotorua to see hot springs and a Māori meeting house. I would visit Rotorua first because nature and living culture meet in one place.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Rotorua (Heiße Quellen)",
+					"answer": "rotorua",
+					"explanation": "In Rotorua dampfen heiße Quellen neben Māori-Versammlungshäusern."
+				},
+				{
+					"label": "Ziel: Auckland (Norden)",
+					"answer": "auckland",
+					"explanation": "Auckland liegt im Norden der Nordinsel zwischen zwei Häfen."
+				},
+				{
+					"label": "Ziel: Wellington (Hauptstadt)",
+					"answer": "wellington",
+					"explanation": "Wellington im Süden der Nordinsel beherbergt Parlament und Nationalmuseum."
+				}
+			],
+			"visual": {
+				"kind": "map",
+				"id": "new-zealand"
+			}
+		}
+	},
+	{
+		"id": "e9s-london-diverse-city",
+		"stage": "down-under",
+		"title": "London: A Diverse World City",
+		"skill": "London als vielfältige Großstadt mit Lebensverhältnissen und Stadtentwicklung beschreiben",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"London wächst durch Zuwanderung, Arbeit und Kultur aus aller Welt und zeigt zugleich große Unterschiede zwischen wohlhabenden Vierteln und bezahlbarem Wohnen. Wer die Stadt beschreibt, verbindet Vielfalt mit Fragen nach Miete, Verkehr und Zusammenleben.",
+			"Beispiel: In Camden hörst du viele Sprachen an Marktständen, während in Greenwich Familien am Fluss picknicken und Pendler mit der Bahn ins Zentrum fahren. Beide Orte zeigen London, aber mit ganz unterschiedlichem Alltag und Tempo."
+		],
+		"material": "London is home to millions of people who speak hundreds of languages. In Brixton, Caribbean bakeries stand beside West African shops, while in Greenwich families picnic near the old observatory. Rents stay high, tubes fill at rush hour, yet markets, parks and festivals keep neighbourhoods lively and mixed.",
+		"materialLabel": "Englischer Text zur Vielfalt Londons mit Stadtteilen und Alltag",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"london",
+			"london-culture"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Spannung prägt den Londoner Alltag laut Text besonders?",
+			"answer": "Hohe Mieten und volle Bahnen stehen lebendigen Märkten und gemischten Vierteln gegenüber.",
+			"wrong": [
+				"Nur ruhige Parks ohne Verkehr und Zuwanderung bestimmen die Stadt.",
+				"Alle Stadtteile bieten gleich günstiges Wohnen ohne Unterschiede."
+			],
+			"explanation": "Der Text stellt Vielfalt und Lebensfreude den Problemen Miete und Rushhour gegenüber."
+		},
+		"takeaway": "Beschreibe London immer mit Stadtteil, Alltag der Menschen und einer Herausforderung wie Wohnen oder Verkehr.",
+		"practice": [
+			{
+				"prompt": "People in London speak hundreds of ___. (deutsch: hunderte Sprachen)",
+				"answers": [
+					"languages"
+				],
+				"feedback": "The text stresses hundreds of languages across the city."
+			},
+			{
+				"prompt": "___ stay high and tubes fill at rush hour. (deutsch: die Mieten bleiben hoch)",
+				"answers": [
+					"Rents",
+					"rents"
+				],
+				"feedback": "High rents are named as a central pressure in London life."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch zwei Londoner Stadtteile aus dem Material: Nenne je ein Kennzeichen und eine Stimmung. Vergleiche danach mit dem Muster.",
+				"model": "In Brixton, Caribbean bakeries stand beside West African shops and fill the street with colour and smell. In Greenwich, families picnic near the old observatory while commuters hurry to the station. Both places feel lively, but Greenwich seems calmer at the river.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen Absatz über Chancen und Probleme einer Weltstadt: Nutze London als Beispiel und beende mit deiner eigenen Bewertung in einem Satz.",
+				"model": "London offers jobs, universities and culture from all over the world in one city. At the same time, high rents push young families far from the centre and tubes crowd at rush hour. In my view, London stays exciting only if housing and transport become fairer for everyone.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Brixton & Greenwich",
+					"answer": "brixton-greenwich",
+					"explanation": "Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
+				},
+				{
+					"label": "Ziel: City & Tower Bridge",
+					"answer": "tower-city",
+					"explanation": "Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
+				},
+				{
+					"label": "Ziel: Westminster (Parlament)",
+					"answer": "westminster",
+					"explanation": "In Westminster debattiert das Parlament an der Themse die Gesetze."
+				}
+			],
+			"visual": {
+				"kind": "map",
+				"id": "london"
+			}
+		}
+	},
+	{
+		"id": "e9s-london-centre-sights",
+		"stage": "down-under",
+		"title": "London Centre: Sights, People and History",
+		"skill": "Londons Zentrum als wirtschaftliches und kulturelles Herz mit Geschichte erkunden",
+		"bindings": [
+			"5"
+		],
+		"paragraphs": [
+			"Im Zentrum Londons treffen Parlament, Finanzviertel, Theater und Museen aufeinander und erzählen zugleich Geschichte von Römern, Königen und Migration. Sehenswürdigkeiten verstehst du am besten, wenn du Ort, heutige Aufgabe und eine historische Schicht verbindest.",
+			"Beispiel: In Westminster arbeitet heute das Parlament, wenige Straßen weiter zeigt das British Museum Funde aus aller Welt und am Fluss erinnert die Tower Bridge an Handel und Hafenarbeit vergangener Jahrhunderte."
+		],
+		"material": "At Westminster, parliament debates laws beside the Thames, while the City nearby drives finance and trade. Tourists cross Tower Bridge for views of the Tower, and the British Museum displays objects from many cultures. Famous Londoners from writers to musicians still shape how the world imagines this centre.",
+		"materialLabel": "Englischer Text zu Westminster, City, Tower Bridge und Museum",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"london",
+			"uk-gov"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What meets in central London according to the text?",
+			"answer": "Parliament, finance, sights and museum culture along the Thames in one historic centre.",
+			"wrong": [
+				"Only royal palaces without work, trade or museums.",
+				"Only quiet residential streets far from the river."
+			],
+			"explanation": "The centre combines government, finance, landmarks and collections in a historically layered space."
+		},
+		"takeaway": "Verbinde jede Sehenswürdigkeit mit ihrer heutigen Aufgabe und einer historischen Bedeutung.",
+		"practice": [
+			{
+				"prompt": "Parliament debates laws beside the ___. (deutsch: an der Themse)",
+				"answers": [
+					"Thames",
+					"thames"
+				],
+				"feedback": "Westminster stands beside the River Thames."
+			},
+			{
+				"prompt": "The British Museum displays objects from many ___. (deutsch: aus vielen Kulturen)",
+				"answers": [
+					"cultures"
+				],
+				"feedback": "The museum is described through objects from many cultures."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch drei Orte im Zentrum in je einem Satz: Westminster, die City und die Tower Bridge mit Aufgabe oder Bedeutung.",
+				"model": "At Westminster, parliament debates laws for the whole United Kingdom beside the Thames. The City drives finance and trade with banks and offices from many countries. Tower Bridge opens for ships and gives visitors a famous view of the Tower and the river.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf auf Englisch eine kurze Stadtführung durch das Zentrum: Führe Gäste an drei Orten vorbei, nenne je eine heutige Aufgabe und ende mit einer persönlichen Empfehlung.",
+				"model": "Welcome to central London! First we stand at Westminster, where parliament works beside the Thames. Next we cross to the City, the historic finance district that still moves money worldwide. Finally we walk to Tower Bridge for the best river view — my tip is to return at sunset when the lights reflect on the water.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Westminster (Parlament)",
+					"answer": "westminster",
+					"explanation": "In Westminster debattiert das Parlament an der Themse die Gesetze."
+				},
+				{
+					"label": "Ziel: City & Tower Bridge",
+					"answer": "tower-city",
+					"explanation": "Die City treibt Handel und Finanzen, die Tower Bridge öffnet für Schiffe."
+				},
+				{
+					"label": "Ziel: Brixton & Greenwich",
+					"answer": "brixton-greenwich",
+					"explanation": "Brixton zeigt karibische und westafrikanische Läden, Greenwich Parks am Fluss."
+				}
+			],
+			"visual": {
+				"kind": "map",
+				"id": "london"
+			}
+		}
+	},
+	{
+		"id": "e9s-schools-systems",
+		"stage": "future-work",
+		"title": "School Systems in the UK and USA: Pathways and Qualifications",
+		"skill": "Bildungssysteme im Vereinigten Königreich und in den USA mit Abschlüssen vergleichen",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"In Großbritannien und den USA führen unterschiedliche Schulwege zu verschiedenen Abschlüssen, von der Grundschule bis zur Universität. Wer Systeme vergleicht, achtet auf Alter, Schulstufen und darauf, welcher Abschluss welche Tür öffnet.",
+			"Beispiel: In England besuchen viele Jugendliche nach der Sekundarschule ein College für weiterführende Kurse, in den USA endet die High School oft mit einem Diplom, das den Weg an ein College öffnet. Beide Wege sind gültig, aber anders gegliedert."
+		],
+		"material": "In England, pupils attend primary school, then secondary school, and many take national exams at sixteen before college or sixth form. In the United States, pupils move from elementary and middle school to high school, where they earn a diploma. Both systems lead to universities, but course choices and exam ages differ.",
+		"materialLabel": "Englischer Text zu Schulstufen und Abschlüssen in England und den USA",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"uk-education",
+			"usa-education"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was unterscheidet die Systeme im Text vor allem?",
+			"answer": "Kursauswahl und Prüfungsalter unterscheiden sich trotz ähnlichem Weg zur Universität.",
+			"wrong": [
+				"Nur eines der beiden Systeme führt überhaupt zu einer Universität.",
+				"Beide Systeme kennen keinerlei Prüfungen vor dem Abschluss."
+			],
+			"explanation": "Gemeinsam ist das Universitätsziel, verschieden sind Gliederung und Prüfungszeitpunkte."
+		},
+		"takeaway": "Vergleiche Schulwege immer nach Stufe, Alter und Abschluss statt nur nach Schulnamen.",
+		"practice": [
+			{
+				"prompt": "Many English pupils take national exams at ___. (deutsch: mit sechzehn Jahren)",
+				"answers": [
+					"sixteen",
+					"16"
+				],
+				"feedback": "The text gives sixteen as the age for national exams in England."
+			},
+			{
+				"prompt": "American pupils earn a ___ at high school. (deutsch: ein Diplom erwerben)",
+				"answers": [
+					"diploma"
+				],
+				"feedback": "The high school qualification named is a diploma."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch den Weg in England und in den USA in je zwei Sätzen. Nenne Stufe und Abschluss passend zum Material.",
+				"model": "In England, pupils go from primary to secondary school and many take national exams at sixteen before college. In the USA, pupils pass through elementary and middle school to high school and earn a diploma there. Both routes can lead to university.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche auf Englisch das bayerische System mit England oder den USA: Nenne eine Gemeinsamkeit und zwei Unterschiede mit Stufen oder Abschlüssen.",
+				"model": "Like England, Bavaria has primary school followed by secondary pathways with important exams. Unlike the USA, Bavaria sorts pupils into different school types earlier and offers several certificates. In the USA, most pupils stay together in high school and earn one diploma before college choices widen.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Prüfungsalter beachten",
+					"answer": "examages",
+					"explanation": "Mit sechzehn oder mit dem High-School-Abschluss fallen Entscheidungen zu verschiedenen Zeiten."
+				},
+				{
+					"label": "Ziel: Stufen ordnen",
+					"answer": "stagescompare",
+					"explanation": "Grundschule, Sekundarstufe und weiterführende Stufe zeigen den Weg in jedem Land."
+				},
+				{
+					"label": "Ziel: Türen benennen",
+					"answer": "doorsopen",
+					"explanation": "Jeder Abschluss öffnet bestimmte Wege zu Ausbildung oder Universität."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Schulwege nach Stufe und Abschluss vergleichen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "stagescompare",
+						"label": "Stufen ordnen",
+						"note": "Grundschule, Sekundarstufe und weiterführende Stufe zeigen den Weg in jedem Land."
+					},
+					{
+						"id": "examages",
+						"label": "Prüfungsalter beachten",
+						"note": "Mit sechzehn oder mit dem High-School-Abschluss fallen Entscheidungen zu verschiedenen Zeiten."
+					},
+					{
+						"id": "doorsopen",
+						"label": "Türen benennen",
+						"note": "Jeder Abschluss öffnet bestimmte Wege zu Ausbildung oder Universität."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-politics-systems",
+		"stage": "future-work",
+		"title": "Political Systems: Monarchy and Presidential System",
+		"skill": "Politische Systeme des Vereinigten Königreichs und der USA unterscheiden",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Das Vereinigte Königreich verbindet eine konstitutionelle Monarchie mit einem gewählten Parlament, die USA trennen als Präsidialsystem Regierung, Kongress und Gerichte streng. Wer beide beschreibt, nennt Staatsoberhaupt, Regierung und Kontrolle der Macht.",
+			"Beispiel: In London regiert ein Premierminister mit Mehrheit im Parlament, während die Monarchin oder der Monarch vor allem repräsentiert. In Washington führt ein gewählter Präsident die Regierung und muss Gesetze mit dem Kongress aushandeln."
+		],
+		"material": "In the United Kingdom, a constitutional monarchy, the monarch is head of state while the prime minister leads the government from parliament in Westminster. In the United States, a presidential system, voters elect a president who leads the government separately from Congress, and courts check that laws follow the constitution.",
+		"materialLabel": "Englischer Text zu Monarchie und Präsidialsystem im Vergleich",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"uk-gov",
+			"usa-gov"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Who leads the government in each system according to the text?",
+			"answer": "The prime minister in the UK and the separately elected president in the USA.",
+			"wrong": [
+				"The monarch in both countries without any parliament or congress.",
+				"Only courts lead the government in both systems."
+			],
+			"explanation": "Leadership differs: parliamentary prime minister versus independently elected president."
+		},
+		"takeaway": "Beschreibe jedes System mit Staatsoberhaupt, Regierungsführung und gegenseitiger Kontrolle.",
+		"practice": [
+			{
+				"prompt": "In the UK the ___ leads the government from parliament. (deutsch: der Premierminister führt die Regierung)",
+				"answers": [
+					"prime minister"
+				],
+				"feedback": "The UK government leader named is the prime minister."
+			},
+			{
+				"prompt": "In the USA courts check that laws follow the ___. (deutsch: der Verfassung folgen)",
+				"answers": [
+					"constitution"
+				],
+				"feedback": "Courts check laws against the constitution."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre auf Englisch den Unterschied in vier Sätzen: Nenne Staatsoberhaupt und Regierungsführung für beide Länder.",
+				"model": "In the United Kingdom the monarch is head of state, but the prime minister leads the government from parliament. In the United States voters elect a president as head of state and government leader. The American president works separately from Congress. Courts in the USA check that new laws follow the constitution.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Bewerte auf Englisch, welches System du klarer findest: Begründe mit Machtverteilung und einem Beispiel aus Westminster oder Washington.",
+				"model": "I find the presidential system clearer because voters choose the president directly and Congress can block laws openly. On the other hand, the British system links government closely to parliament debates in Westminster. Both systems need strong courts and free media to control power fairly.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Macht kontrollieren",
+					"answer": "powercheck",
+					"explanation": "Parlament, Kongress und Gerichte begrenzen die Regierung auf unterschiedliche Weise."
+				},
+				{
+					"label": "Ziel: Regierung führen",
+					"answer": "govlead",
+					"explanation": "Premierminister aus dem Parlament und Präsident getrennt vom Kongress führen verschieden."
+				},
+				{
+					"label": "Ziel: Staatsoberhaupt benennen",
+					"answer": "headstate",
+					"explanation": "Monarch und Präsident stehen an der Spitze, aber mit sehr verschiedener Rolle."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Macht in zwei Systemen gegenüberstellen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "headstate",
+						"label": "Staatsoberhaupt benennen",
+						"note": "Monarch und Präsident stehen an der Spitze, aber mit sehr verschiedener Rolle."
+					},
+					{
+						"id": "govlead",
+						"label": "Regierung führen",
+						"note": "Premierminister aus dem Parlament und Präsident getrennt vom Kongress führen verschieden."
+					},
+					{
+						"id": "powercheck",
+						"label": "Macht kontrollieren",
+						"note": "Parlament, Kongress und Gerichte begrenzen die Regierung auf unterschiedliche Weise."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-internship-holiday-job",
+		"stage": "future-work",
+		"title": "Internships, Holiday Jobs and Time Abroad",
+		"skill": "Praktikum, Ferienjob und Auslandsaufenthalt planen und beschreiben",
+		"bindings": [
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Praktikum, Ferienjob und Auslandsaufenthalt zeigen Arbeitgebern, was du kannst und wie selbständig du arbeitest. Beschreibe immer Aufgabe, Dauer und das, was du dabei gelernt hast, statt nur den Ort zu nennen.",
+			"Beispiel: Statt „I worked in a shop“ sagst du genauer: „For three weeks I served customers, checked deliveries and learned to stay calm when the shop was full.“ So wird aus einem Job eine belegte Erfahrung für deine Bewerbung."
+		],
+		"material": "For her internship in a bakery, Fatima worked for two weeks from six in the morning. She weighed ingredients, served customers and learned to plan under time pressure. In summer she will do a holiday job in a café and hopes to spend a school term in New Zealand next year.",
+		"materialLabel": "Englischer Text zu Praktikum, Ferienjob und Auslandsplan",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was macht Fatimas Praktikumsbeschreibung für Arbeitgeber wertvoll?",
+			"answer": "Sie nennt Dauer, konkrete Aufgaben und eine gelernte Fähigkeit unter Zeitdruck.",
+			"wrong": [
+				"Sie nennt nur den Namen der Bäckerei ohne jede Tätigkeit.",
+				"Sie verspricht, ohne Schlaf noch früher aufzustehen."
+			],
+			"explanation": "Aufgaben, Zeitrahmen und Lernergebnis machen die Erfahrung überprüfbar und glaubwürdig."
+		},
+		"takeaway": "Nenne bei jeder Erfahrung Aufgabe, Dauer und eine gelernte Fähigkeit mit Beispiel.",
+		"practice": [
+			{
+				"prompt": "Fatima worked in a bakery for ___ weeks. (deutsch: für zwei Wochen)",
+				"answers": [
+					"two",
+					"2"
+				],
+				"feedback": "The internship duration given is two weeks."
+			},
+			{
+				"prompt": "She learned to plan under time ___. (deutsch: unter Zeitdruck planen)",
+				"answers": [
+					"pressure"
+				],
+				"feedback": "Planning under time pressure is the skill she names."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe auf Englisch ein Praktikum oder einen Ferienjob: Nenne Ort, Dauer, zwei Aufgaben und eine Fähigkeit, die du gelernt hast.",
+				"model": "For my holiday job in a garden centre, I worked for three weeks in July. I watered plants, advised customers and learned to stay friendly when many people needed help at once. The work taught me patience and careful planning.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Plane auf Englisch deinen nächsten Schritt ins Berufsleben: Entscheide dich für Praktikum, Ferienjob oder Auslandsaufenthalt und begründe mit zwei Lernzielen und einem Zeitrahmen.",
+				"model": "Next year I am going to spend a school term in Wellington to improve my English in daily life. I also want a two-week internship in a bookshop before that, so I can learn how ordering and customer advice work. These steps will help me choose between languages and media studies.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Erfahrung belegen",
+					"answer": "experience-proof",
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+				},
+				{
+					"label": "Ziel: Im Gespräch zeigen",
+					"answer": "interview-show",
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+				},
+				{
+					"label": "Ziel: Anzeige treffen",
+					"answer": "application-match",
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "career-steps"
+			}
+		}
+	},
+	{
+		"id": "e9s-cv-letter-application",
+		"stage": "future-work",
+		"title": "CV and Application Letter: Applying with Evidence",
+		"skill": "Lebenslauf und Bewerbungsschreiben klar und überzeugend verfassen",
+		"bindings": [
+			"1.1",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Ein Lebenslauf ordnet deine Daten übersichtlich, das Bewerbungsschreiben verbindet die Anzeige mit deinen Belegen. Jeder Satz im Schreiben beantwortet die Frage, warum gerade du zu dieser Stelle passt.",
+			"Beispiel: Statt „I am good at English“ schreibst du: „I use English daily in our exchange project and presented our survey to guests from Wellington.“ Die Anzeige verlangt Kommunikation, dein Beispiel beweist sie sofort."
+		],
+		"material": "Dear Ms Carter, I am applying for the holiday job in your bookshop because I love English stories and enjoy helping readers. In our school library I sort new books and recommend novels to younger pupils. I am reliable, friendly and free every afternoon in July. I would be glad to attend an interview. Yours sincerely, Nora Klein",
+		"materialLabel": "Englisches Bewerbungsschreiben für einen Ferienjob in einer Buchhandlung",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Wie belegt Nora ihre Eignung im Schreiben vor allem?",
+			"answer": "Durch ihre Tätigkeit in der Schulbibliothek mit Sortieren und Empfehlen von Romanen.",
+			"wrong": [
+				"Durch das Versprechen, alle Bücher der Buchhandlung zu lesen.",
+				"Durch die Aufzählung ihrer Lieblingsfächer ohne Bezug zur Stelle."
+			],
+			"explanation": "Das Beispiel aus der Bibliothek passt genau zu den Aufgaben in der Buchhandlung."
+		},
+		"takeaway": "Verbinde jede Anforderung der Anzeige mit einem kurzen, überprüfbaren Beispiel aus deinem Leben.",
+		"practice": [
+			{
+				"prompt": "I am applying for the holiday job in your ___. (deutsch: in Ihrer Buchhandlung)",
+				"answers": [
+					"bookshop"
+				],
+				"feedback": "The application targets a bookshop holiday job."
+			},
+			{
+				"prompt": "I sort new books and recommend ___ to younger pupils. (deutsch: Romane empfehlen)",
+				"answers": [
+					"novels"
+				],
+				"feedback": "Recommending novels is the library experience she cites."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe auf Englisch ein kurzes Bewerbungsschreiben für ein Praktikum deiner Wahl: Nenne Stelle, eine passende Erfahrung und deine Verfügbarkeit am Schluss.",
+				"model": "Dear Mr Patel, I am applying for the internship in your bike workshop because I repair bikes for friends and enjoy careful manual work. In our school workshop I fixed brakes and explained repairs to younger pupils. I am free for two weeks in June and would be glad to attend an interview. Yours sincerely, Ben Yilmaz",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse auf Englisch einen Leserbrief zu einem Schulproblem, zum Beispiel zu Handyregeln: Stelle deine Meinung klar, belege sie mit zwei Gründen und schließe mit einem Vorschlag.",
+				"model": "Dear Editor, I believe phones should stay in bags during lessons because short clips distract even strong pupils. However, a class blog shows that digital tools can support research when rules are clear. I suggest phone-free lessons with one supervised research phase each week. Yours faithfully, Lena, Year Nine",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Anzeige treffen",
+					"answer": "application-match",
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+				},
+				{
+					"label": "Ziel: Erfahrung belegen",
+					"answer": "experience-proof",
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+				},
+				{
+					"label": "Ziel: Im Gespräch zeigen",
+					"answer": "interview-show",
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "career-steps"
+			}
+		}
+	},
+	{
+		"id": "e9s-job-interview-roleplay",
+		"stage": "future-work",
+		"title": "Job Interview Simulation: Presenting Yourself in Role",
+		"skill": "Bewerbungsgespräche simulieren und eine zugeteilte Rolle sicher spielen",
+		"bindings": [
+			"1.1",
+			"2",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Im Bewerbungsgespräch zeigst du in einer Rolle, wie du Fragen verstehst, Erfahrungen belegst und auch Schwächen ehrlich einordnest. Bereite kurze Geschichten vor, die du auf verschiedene Fragen anwenden kannst.",
+			"Beispiel: Auf „What is your weakness?“ antwortest du nicht mit einer Floskel, sondern so: „I used to rush my homework, so now I plan with a list and finish earlier.“ Schwäche, Gegenmaßnahme und Ergebnis machen deine Antwort glaubwürdig."
+		],
+		"material": "Manager: Why do you want this café job? Applicant: I enjoy serving people and I stayed calm when our school café was full at the fair. Manager: What is a weakness of yours? Applicant: I used to forget small tasks, so now I write a checklist each morning and tick jobs off. That system helped our team finish on time.",
+		"materialLabel": "Englisches Bewerbungsgespräch mit Stärken- und Schwächenfragen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the applicant answer the weakness question convincingly?",
+			"answer": "By naming a real habit, the checklist countermeasure and the successful team result.",
+			"wrong": [
+				"By claiming to have no weakness at all in any situation.",
+				"By blaming the school fair team for every forgotten task."
+			],
+			"explanation": "Weakness plus countermeasure plus result makes the answer honest and credible."
+		},
+		"takeaway": "Beantworte jede Interviewfrage mit Beispiel, Maßnahme und Ergebnis statt mit allgemeinen Adjektiven.",
+		"practice": [
+			{
+				"prompt": "I used to forget small tasks, so now I write a ___ each morning. (deutsch: eine Checkliste schreiben)",
+				"answers": [
+					"checklist"
+				],
+				"feedback": "The checklist is the countermeasure the applicant describes."
+			},
+			{
+				"prompt": "Our team finished on ___ at the fair. (deutsch: pünktlich fertig)",
+				"answers": [
+					"time"
+				],
+				"feedback": "Finishing on time is the result of the new system."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Simuliere auf Englisch ein kurzes Gespräch: Beantworte die Fragen nach deinem Wunsch für einen Ferienjob und nach einer Stärke mit je einem Beispiel.",
+				"model": "Manager: Why do you want this library job? Applicant: I love recommending stories and I helped younger pupils find novels in our school library. Manager: What is your strength? Applicant: I stay patient when it is busy, as I showed at our book fair last spring.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Spiele auf Englisch ein vollständiges Kurzinterview mit drei Fragen: Motivation, Schwäche mit Gegenmaßnahme und Verfügbarkeit. Beende mit einer höflichen Rückfrage.",
+				"model": "Manager: Why our bookshop? Applicant: I sort books in the school library and enjoy advising readers. Manager: Your weakness? Applicant: I used to speak too fast when nervous, so now I breathe, pause and check my notes. Manager: When can you start? Applicant: I am free every afternoon in July. Could you tell me more about the morning shifts?",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Im Gespräch zeigen",
+					"answer": "interview-show",
+					"explanation": "Beispiel, Gegenmaßnahme und Ergebnis überzeugen auch bei Schwächenfragen."
+				},
+				{
+					"label": "Ziel: Anzeige treffen",
+					"answer": "application-match",
+					"explanation": "Jeder Bewerbungssatz verbindet eine Anforderung mit einem Beispiel."
+				},
+				{
+					"label": "Ziel: Erfahrung belegen",
+					"answer": "experience-proof",
+					"explanation": "Aufgabe, Dauer und Lernergebnis machen Praktikum und Job glaubwürdig."
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "career-steps"
+			}
+		},
+		"speaking": true
+	},
+	{
+		"id": "e9s-consumption-media-sustainability",
+		"stage": "future-work",
+		"title": "Consumption, Media and Sustainability: Arguing Your View",
+		"skill": "Konsum und Medienverhalten Jugendlicher nachhaltig bewerten und argumentieren",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"2",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Beim Konsum entscheiden Jugendliche täglich zwischen Wunsch, Preis und Folgen für Umwelt und Gesundheit. Eine gute Argumentation nennt Beispiel, Folge und Alternative, statt nur zu verbieten oder zu loben.",
+			"Beispiel: Statt „Fast fashion is bad“ sagst du genauer: „A cheap shirt may be worn only five times, which wastes water and creates rubbish. Buying one better shirt or swapping clothes lasts longer and saves money.“ So verbindest du Problem, Folge und Lösung."
+		],
+		"material": "Many teenagers order cheap clothes online after seeing short adverts on their phones. A shirt worn only a few times wastes water and quickly becomes rubbish. Swapping clothes with friends, repairing torn seams and choosing fewer, better pieces can cut waste without ending fun or style.",
+		"materialLabel": "Englischer Text zu Modekonsum, Werbung und Nachhaltigkeit",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Alternative schlägt der Text zum Wegwerfkonsum vor allem vor?",
+			"answer": "Kleidung tauschen, reparieren und weniger, aber bessere Stücke kaufen.",
+			"wrong": [
+				"Noch mehr billige Shirts für jeden Anlass neu bestellen.",
+				"Kleidung nach einmaligem Tragen sofort wegwerfen."
+			],
+			"explanation": "Tauschen, Reparieren und bewusster Kauf verlängern die Nutzung und sparen Abfall."
+		},
+		"takeaway": "Argumentiere immer mit Beispiel, Folge und einer machbaren Alternative für den Alltag.",
+		"practice": [
+			{
+				"prompt": "A cheap shirt worn only a few times wastes ___. (deutsch: verschwendet Wasser)",
+				"answers": [
+					"water"
+				],
+				"feedback": "Water waste is the resource cost the text names."
+			},
+			{
+				"prompt": "Swapping clothes and repairing seams can cut ___. (deutsch: Abfall verringern)",
+				"answers": [
+					"waste",
+					"rubbish"
+				],
+				"feedback": "Cutting waste is the benefit of swapping and repairing."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch deine Meinung zum Handykonsum in drei Sätzen: Nenne ein Beispiel, eine Folge und eine nachhaltige Alternative für Freizeit oder Kleidung.",
+				"model": "I often watch adverts that make me want new trainers I do not need. Buying quickly wastes money and resources when shoes are thrown away early. I now repair my shoes, swap clothes with friends and wait a week before any online order.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch eine begründete Stellungnahme für oder gegen ein Handyverbot in der Schule: Nutze einen logischen Aufbau mit zwei Gründen, einem Gegenargument und deinem Schluss.",
+				"model": "In my view, phones should stay off during lessons because adverts and clips distract us from deep work. Moreover, face-to-face talk builds stronger friendships at break. On the other hand, phones help with quick research, so one supervised phase per week is sensible. Overall, clear limits protect learning without banning useful tools completely.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Beispiel nennen",
+					"answer": "examplecase",
+					"explanation": "Ein konkretes Shirt oder ein Werbeclip macht dein Problem für alle sichtbar."
+				},
+				{
+					"label": "Ziel: Folge erklären",
+					"answer": "consequencecase",
+					"explanation": "Wasserverbrauch und Abfall zeigen, warum das Beispiel über den Einzelfall hinaus zählt."
+				},
+				{
+					"label": "Ziel: Alternative anbieten",
+					"answer": "alternativecase",
+					"explanation": "Tauschen und Reparieren geben Jugendlichen eine machbare Wahl statt nur eines Verbots."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Nachhaltig argumentieren mit Folge und Alternative",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "examplecase",
+						"label": "Beispiel nennen",
+						"note": "Ein konkretes Shirt oder ein Werbeclip macht dein Problem für alle sichtbar."
+					},
+					{
+						"id": "consequencecase",
+						"label": "Folge erklären",
+						"note": "Wasserverbrauch und Abfall zeigen, warum das Beispiel über den Einzelfall hinaus zählt."
+					},
+					{
+						"id": "alternativecase",
+						"label": "Alternative anbieten",
+						"note": "Tauschen und Reparieren geben Jugendlichen eine machbare Wahl statt nur eines Verbots."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-news-comment-letter",
+		"stage": "texts-media",
+		"title": "News, Comment and Letter: Fact, Opinion and Argument",
+		"skill": "Zeitungsbericht, Kommentar und Leserbrief nach Information und Meinung unterscheiden",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Ein Bericht informiert sachlich über Ereignis und Quelle, ein Kommentar bewertet mit klarer Meinung und ein Leserbrief reagiert mit Argument und Vorschlag. Wer die Formen trennt, erkennt Absicht und Vertrauenswürdigkeit schneller.",
+			"Beispiel: „The council opened the new library on Monday“ berichtet ein Faktum. „The library is a triumph for young readers“ bewertet als Meinung. Ein Leserbrief verbindet beides: Er dankt für die Bibliothek und schlägt längere Öffnungszeiten vor."
+		],
+		"material": "Report: The city opened a new youth library on Monday with study rooms and free internet. Comment: This library is a triumph because teenagers finally gain a quiet place to learn together. Letter: Dear Editor, please keep the library open until eight, so pupils can study after sports training.",
+		"materialLabel": "Englische Beispiele für Bericht, Kommentar und Leserbrief",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Passage ist ein sachlicher Bericht ohne Wertung?",
+			"answer": "The city opened a new youth library on Monday with study rooms and free internet.",
+			"wrong": [
+				"This library is a triumph for all young readers in town.",
+				"Please keep the library open until eight for everyone."
+			],
+			"explanation": "Nur der erste Satz nennt Ereignis und Ausstattung ohne bewertendes Urteil."
+		},
+		"takeaway": "Prüfe bei jedem Zeitungstext zuerst, ob er informiert, bewertet oder zum Handeln aufruft.",
+		"practice": [
+			{
+				"prompt": "The city opened a new youth ___ on Monday. (deutsch: eine Jugendbibliothek eröffnet)",
+				"answers": [
+					"library"
+				],
+				"feedback": "The report names the youth library opening."
+			},
+			{
+				"prompt": "Please keep the library open until ___. (deutsch: bis acht Uhr offen halten)",
+				"answers": [
+					"eight",
+					"8"
+				],
+				"feedback": "The letter requests opening until eight."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne auf Englisch die drei Formen in je einem Satz: Schreibe einen Berichtssatz, einen Kommentarsatz und einen Leserbriefsatz zu einem Schulthema.",
+				"model": "Report: Our school opened a new media room on Friday with computers and sofas. Comment: This room is a success because pupils can research and relax in one place. Letter: Dear Editor, please add more charging points so laptops last all afternoon.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse auf Englisch einen kurzen Leserbrief zu längeren Bibliothekszeiten: Beginne mit deiner Meinung, belege sie mit zwei Gründen und ende mit einem Vorschlag.",
+				"model": "Dear Editor, I strongly support longer library hours because many pupils can only study after training. A quiet room until eight would also help families without a desk at home. I suggest a trial month with student helpers at the door. Yours faithfully, Jonas, Year Nine",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Kommentar erkennen",
+					"answer": "commentform",
+					"explanation": "Bewertende Adjektive und eine klare These zeigen die Meinung des Kommentars."
+				},
+				{
+					"label": "Ziel: Leserbrief erkennen",
+					"answer": "letterform",
+					"explanation": "Anrede, Argument und Vorschlag richten sich direkt an Zeitung und Öffentlichkeit."
+				},
+				{
+					"label": "Ziel: Bericht erkennen",
+					"answer": "reportform",
+					"explanation": "Orte, Zeiten und Quellen stehen ohne Wertung im sachlichen Bericht."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Textsorten nach Absicht unterscheiden",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "reportform",
+						"label": "Bericht erkennen",
+						"note": "Orte, Zeiten und Quellen stehen ohne Wertung im sachlichen Bericht."
+					},
+					{
+						"id": "commentform",
+						"label": "Kommentar erkennen",
+						"note": "Bewertende Adjektive und eine klare These zeigen die Meinung des Kommentars."
+					},
+					{
+						"id": "letterform",
+						"label": "Leserbrief erkennen",
+						"note": "Anrede, Argument und Vorschlag richten sich direkt an Zeitung und Öffentlichkeit."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-short-story-craft",
+		"stage": "texts-media",
+		"title": "Short Story: Building Tension and Ending Well",
+		"skill": "Kurzgeschichten erschließen und mit Spannung und Schluss gestalten",
+		"bindings": [
+			"1.1",
+			"3",
+			"4",
+			"5"
+		],
+		"paragraphs": [
+			"Eine Kurzgeschichte führt wenige Figuren schnell in einen Konflikt und steigert die Spannung bis zu einer Wendung am Schluss. Achte auf Hinweise im Text, die Gefühle und Absichten nur andeuten, statt sie direkt zu benennen.",
+			"Beispiel: Zittert Leas Hand am Briefkasten und schaut sie zweimal zur Uhr, spürst du ihre Nervosität vor der Entscheidung, auch ohne das Wort nervous. Der Schluss entscheidet dann, ob sie den Brief einwirft oder zerreißt."
+		],
+		"material": "Mia held the letter above the postbox, then pulled it back. Inside was her apology to her best friend after their quarrel about the stolen photo. A bus roared past. Mia took a deep breath, smiled sadly and dropped the letter in. Some words, she thought, must travel even when they hurt.",
+		"materialLabel": "Englische Kurzgeschichte über einen schwierigen Brief",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the story show Mia's nervousness without naming it directly?",
+			"answer": "Through her pulling the letter back, checking the moment and breathing deeply before acting.",
+			"wrong": [
+				"By stating in every sentence that Mia feels nervous and afraid.",
+				"By describing the postbox and the bus in technical detail only."
+			],
+			"explanation": "Actions and pauses imply the feeling instead of labelling it directly."
+		},
+		"takeaway": "Lies Kurzgeschichten auf Konflikt, versteckte Hinweise und die Wendung im letzten Absatz genau.",
+		"practice": [
+			{
+				"prompt": "Mia held the ___ above the postbox, then pulled it back. (deutsch: den Brief über dem Kasten)",
+				"answers": [
+					"letter"
+				],
+				"feedback": "The letter is the object Mia hesitates over."
+			},
+			{
+				"prompt": "She took a deep ___ and dropped the letter in. (deutsch: tief durchatmen)",
+				"answers": [
+					"breath"
+				],
+				"feedback": "A deep breath marks her decision moment."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Fasse auf Englisch die Geschichte in drei Sätzen zusammen: Nenne Konflikt, Zögern und Entscheidung am Schluss.",
+				"model": "Mia wants to apologise to her friend after a quarrel about a stolen photo. She holds her letter over the postbox and pulls it back because sending it feels painful. At last she breathes deeply and posts it, believing honest words must travel even when they hurt.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Setze die Geschichte auf Englisch fort: Schreibe die Antwort der Freundin als kurze Szene mit einem überraschenden, aber glaubwürdigen Schluss.",
+				"model": "Two days later, her friend waited at the school gate with the opened letter in her hand. I stole nothing, she said quietly, but I should have told you the photo scared me. Mia nodded, and together they deleted the picture and took a new one, laughing in the rain.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Wendung am Schluss",
+					"answer": "twistend",
+					"explanation": "Die letzte Entscheidung verändert, wie du den Anfang neu verstehst."
+				},
+				{
+					"label": "Ziel: Konflikt erkennen",
+					"answer": "conflictstart",
+					"explanation": "Ein Streit oder eine schwierige Entscheidung treibt die kurze Handlung voran."
+				},
+				{
+					"label": "Ziel: Hinweise deuten",
+					"answer": "hintsmiddle",
+					"explanation": "Gesten und Pausen verraten Gefühle, ohne sie direkt zu benennen."
+				}
+			],
+			"visual": {
+				"kind": "timeline",
+				"caption": "Kurzgeschichte von Konflikt bis Wendung lesen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "conflictstart",
+						"label": "Konflikt erkennen",
+						"note": "Ein Streit oder eine schwierige Entscheidung treibt die kurze Handlung voran."
+					},
+					{
+						"id": "hintsmiddle",
+						"label": "Hinweise deuten",
+						"note": "Gesten und Pausen verraten Gefühle, ohne sie direkt zu benennen."
+					},
+					{
+						"id": "twistend",
+						"label": "Wendung am Schluss",
+						"note": "Die letzte Entscheidung verändert, wie du den Anfang neu verstehst."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-poem-song-play",
+		"stage": "texts-media",
+		"title": "Poem, Song and Short Play: Feeling Form and Voice",
+		"skill": "Gedicht, Song und kurze Theaterszene in Form und Wirkung erschließen",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Gedicht, Song und kurze Szene wirken durch Klang, Bilder und Stimmen mehr als durch lange Erklärungen. Frage bei jedem Text, welches Bild im Kopf entsteht, welcher Ton mitschwingt und welche Deutung der Schluss offenlässt.",
+			"Beispiel: Vergleicht ein Song die Heimat mit einem „harbour light“, spürst du Schutz und Fernweh zugleich. Erst deine Begründung am Text zeigt, ob diese Deutung trägt oder nur geraten ist."
+		],
+		"material": "Song extract: Carry me home on the harbour light, where the winter waves still sing. Play extract — Storm outside, two friends in a lighthouse kitchen. ANA: Listen, the sea is calling through the wall. JON: Then let us answer with tea and stories until morning.",
+		"materialLabel": "Englischer Song- und Szenenausschnitt mit Hafenlicht und Sturm",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Wirkung erzeugt das Bild harbour light im Song vor allem?",
+			"answer": "Schutz und Heimweh zugleich durch Licht, Hafen und winterliche See.",
+			"wrong": [
+				"Nur eine genaue Wegbeschreibung für Schiffe im Hafen.",
+				"Einen wissenschaftlichen Bericht über Leuchttürme im Winter."
+			],
+			"explanation": "Das Bild verbindet sicheren Hafen mit Sehnsucht und trägt die Stimmung des Songs."
+		},
+		"takeaway": "Verbinde jede Deutung mit einem Bild, einem Klang oder einer Stimme aus dem Text selbst.",
+		"practice": [
+			{
+				"prompt": "Carry me home on the harbour ___. (deutsch: auf dem Hafenlicht)",
+				"answers": [
+					"light"
+				],
+				"feedback": "Harbour light is the central image of the song extract."
+			},
+			{
+				"prompt": "Let us answer with tea and ___ until morning. (deutsch: mit Geschichten antworten)",
+				"answers": [
+					"stories"
+				],
+				"feedback": "Stories are the friends' answer to the storm in the play extract."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Deute auf Englisch das Hafenlicht in drei Sätzen: Nenne das Bild, seine Gefühle und eine Textstelle als Beleg.",
+				"model": "The harbour light suggests safety after a long, cold journey across winter waves. It also creates homesickness because the singer is still out at sea. The words winter waves still sing make the sea sound alive and inviting rather than only dangerous.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse auf Englisch eine kurze Szene mit zwei Stimmen an einem stürmischen Abend: Nutze einen Ort, ein Geräusch von draußen und einen versöhnlichen Schluss.",
+				"model": "Wind shakes the windows of the mountain hut. LEA: The storm sounds like drums on the roof. MAX: Then let us light the lamp, share the last soup and tell stories until the sky clears. Outside, the wind slowly softens over the pines.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Bild spüren",
+					"answer": "imagefeel",
+					"explanation": "Ein starkes Bild wie das Hafenlicht erzeugt Gefühl ohne lange Erklärung."
+				},
+				{
+					"label": "Ziel: Deutung begründen",
+					"answer": "interpretopen",
+					"explanation": "Eine offene Deutung wird erst durch eine Textstelle glaubwürdig."
+				},
+				{
+					"label": "Ziel: Stimmen hören",
+					"answer": "voicetone",
+					"explanation": "Song und Szene leben von Ton, Pause und Wechsel der Sprechenden."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Literarische Kurzformen mit Bild und Stimme deuten",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "imagefeel",
+						"label": "Bild spüren",
+						"note": "Ein starkes Bild wie das Hafenlicht erzeugt Gefühl ohne lange Erklärung."
+					},
+					{
+						"id": "voicetone",
+						"label": "Stimmen hören",
+						"note": "Song und Szene leben von Ton, Pause und Wechsel der Sprechenden."
+					},
+					{
+						"id": "interpretopen",
+						"label": "Deutung begründen",
+						"note": "Eine offene Deutung wird erst durch eine Textstelle glaubwürdig."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-creative-continuations",
+		"stage": "texts-media",
+		"title": "Creative Writing: Continuing and Rewriting Stories",
+		"skill": "Geschichten fortsetzen, ausgestalten und alternative Verläufe entwerfen",
+		"bindings": [
+			"1.1",
+			"3",
+			"5"
+		],
+		"paragraphs": [
+			"Beim kreativen Schreiben behältst du Figuren und Ton der Vorlage bei und veränderst nur einen Hebel, zum Beispiel eine Entscheidung oder einen Ort. So entsteht eine neue Handlung, die trotzdem zur Geschichte passt.",
+			"Beispiel: Wirft Mia ihren Brief nicht ein, sondern zerreißt ihn, muss der Schluss zeigen, wie sie stattdessen persönlich um Entschuldigung bittet. Jede Änderung braucht eine Folge, sonst wirkt sie beliebig."
+		],
+		"material": "Opening: When the ferry left the harbour without him, Noah stood with his ticket in the rain. His sister's wedding on the island would start at noon, and the next boat came at night. In his bag lay the speech he had written for her, funny and honest and far too late — unless the small fishing boat by the pier could help.",
+		"materialLabel": "Englischer Geschichtenaanfang mit verpasster Fähre",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welcher Hebel treibt diese Fortsetzung am stärksten?",
+			"answer": "Die verpasste Fähre zwingt Noah, mit dem Fischerboot eine neue Lösung zu finden.",
+			"wrong": [
+				"Nur das regnerische Wetter ohne jede Entscheidung der Figur.",
+				"Die genaue Beschreibung des Tickets ohne Bezug zur Hochzeit."
+			],
+			"explanation": "Ohne Fähre muss Noah handeln, sonst verpasst er Rede und Hochzeit seiner Schwester."
+		},
+		"takeaway": "Verändere immer nur einen Hebel und zeige seine Folge für Figuren und Schluss glaubwürdig.",
+		"practice": [
+			{
+				"prompt": "Noah stood with his ___ in the rain. (deutsch: mit seinem Ticket im Regen)",
+				"answers": [
+					"ticket"
+				],
+				"feedback": "The ticket in the rain marks the missed departure."
+			},
+			{
+				"prompt": "In his bag lay the ___ he had written for her. (deutsch: die Rede in der Tasche)",
+				"answers": [
+					"speech"
+				],
+				"feedback": "The speech for his sister waits in his bag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Setze die Geschichte auf Englisch in vier Sätzen fort: Lass Noah das Fischerboot erreichen und eine Entscheidung mit Folge treffen.",
+				"model": "Noah ran to the pier and begged the old fisherwoman for help. She studied his wet ticket, then nodded toward her small boat. The crossing was rough, but Noah held his speech dry inside his jacket. He arrived as the music started, breathless and just in time to speak.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen alternativen Verlauf: Noah verpasst auch das Fischerboot und muss seine Rede anders übermitteln. Beende mit einer überraschenden Wendung.",
+				"model": "When the fishing boat also left without him, Noah recorded his speech on his phone beside the harbour bells. His cousin played it at the wedding feast, and everyone laughed and cried at once. At that moment, Noah stepped through the hall door — the night ferry crew had brought him early as a surprise.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Einen Hebel ändern",
+					"answer": "onelever",
+					"explanation": "Nur Fähre oder Boot ändern hält die neue Handlung eng an der Vorlage."
+				},
+				{
+					"label": "Ziel: Figuren treu bleiben",
+					"answer": "keepfigures",
+					"explanation": "Noah bleibt ehrlich und mutig, auch wenn sich der Weg zur Hochzeit ändert."
+				},
+				{
+					"label": "Ziel: Folge zeigen",
+					"answer": "showeffect",
+					"explanation": "Jede Änderung muss Entscheidung und Schluss sichtbar verändern."
+				}
+			],
+			"visual": {
+				"kind": "timeline",
+				"caption": "Fortsetzung mit Hebel und Folge gestalten",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "keepfigures",
+						"label": "Figuren treu bleiben",
+						"note": "Noah bleibt ehrlich und mutig, auch wenn sich der Weg zur Hochzeit ändert."
+					},
+					{
+						"id": "onelever",
+						"label": "Einen Hebel ändern",
+						"note": "Nur Fähre oder Boot ändern hält die neue Handlung eng an der Vorlage."
+					},
+					{
+						"id": "showeffect",
+						"label": "Folge zeigen",
+						"note": "Jede Änderung muss Entscheidung und Schluss sichtbar verändern."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-film-sequences",
+		"stage": "texts-media",
+		"title": "Film Sequences: Reading Figures, Camera and Sound",
+		"skill": "Filmsequenzen mit Figurenzeichnung, Bild und Ton bewusst wahrnehmen",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3"
+		],
+		"paragraphs": [
+			"Im Film erzählen Kamera, Musik und Gesichtsausdruck oft mehr als der Dialog. Achte darauf, aus welcher Nähe du eine Figur siehst, welche Musik ihre Szene färbt und ob Untertitel deine Deutung stützen oder verändern.",
+			"Beispiel: Zeigt die Kamera ein Mädchen erst von fern am Bahnhof und dann groß ihr zitterndes Lächeln, wächst deine Nähe zu ihrer Entscheidung, noch bevor sie ein Wort sagt. Leise Musik verstärkt Hoffnung statt Gefahr."
+		],
+		"material": "A girl waits alone on a windy platform, filmed from far away with grey light and no music. The train arrives, the camera moves close: her hands shake, she smiles bravely. Soft piano begins as she boards, and subtitles show her whisper: I can do this alone.",
+		"materialLabel": "Englische Filmsequenz mit Kamera, Musik und Untertitel",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the camera change your feeling for the girl?",
+			"answer": "It moves from far and grey to close, so her brave smile creates closeness and hope.",
+			"wrong": [
+				"It stays far away, so you never notice her hands or smile.",
+				"It shows only the train without the girl's reaction."
+			],
+			"explanation": "Distance to close-up plus soft piano shifts the scene from loneliness to hopeful courage."
+		},
+		"takeaway": "Beschreibe bei jeder Szene zuerst Bild und Ton und deute erst danach die Absicht der Figuren.",
+		"practice": [
+			{
+				"prompt": "The camera moves close: her hands ___, she smiles bravely. (deutsch: ihre Hände zittern)",
+				"answers": [
+					"shake"
+				],
+				"feedback": "Shaking hands reveal her nervousness in close-up."
+			},
+			{
+				"prompt": "Soft ___ begins as she boards the train. (deutsch: leises Klavier beginnt)",
+				"answers": [
+					"piano"
+				],
+				"feedback": "Soft piano colours the boarding moment with hope."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere auf Englisch die Szene in drei Sätzen: Nenne Kamerawandel, Musik und die Wirkung auf die Figur.",
+				"model": "At first the far, grey shot makes the girl look small and alone on the platform. When the camera moves close, her shaking hands and brave smile create sympathy and tension. Soft piano at boarding turns fear into hope and supports her whispered courage.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf auf Englisch eine eigene kurze Szene für einen Abschied: Beschreibe Kameranähe, ein Geräusch und einen Satz im Untertitel, der die Stimmung wendet.",
+				"model": "A boy stands far at the harbour wall while gulls cry above empty boats. The camera slowly comes closer as he folds his sister's letter into his pocket. Subtitle, his quiet voice: I will write back tonight. Warm evening light replaces the grey sky.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Musik, Ton & Untertitel",
+					"answer": "sound-music",
+					"explanation": "Tempo, Geräusche und Musik verstärken Spannung oder Stimmung."
+				},
+				{
+					"label": "Ziel: Figuren, Ort & Handlung",
+					"answer": "visual-story",
+					"explanation": "Kamerabild, Ort und Mimik zeigen Schauplatz, Konflikt und Sichtweise der Figuren."
+				},
+				{
+					"label": "Ziel: Absicht & Quellenprüfung",
+					"answer": "critical-check",
+					"explanation": "Wer veröffentlicht den Beitrag, welche Belege fehlen und welche Wirkung soll erzielt werden?"
+				}
+			],
+			"visual": {
+				"kind": "scene",
+				"id": "film-media"
+			}
+		},
+		"listening": true,
+		"accent": "en-GB"
+	},
+	{
+		"id": "e9s-media-risks-ads",
+		"stage": "texts-media",
+		"title": "Media Chances and Risks: Checking Sources Critically",
+		"skill": "Chancen und Risiken von Medien erkennen und Quellen kritisch prüfen",
+		"bindings": [
+			"3",
+			"4",
+			"5"
+		],
+		"paragraphs": [
+			"Medien helfen beim Lernen und Austauschen, können aber mit Werbung, Falschmeldungen und Dauerablenkung täuschen. Prüfe Absender, Datum und Belege, bevor du einen Beitrag teilst oder für eine Präsentation nutzt.",
+			"Beispiel: Behauptet ein Kurzvideos, Sydney versinke morgen im Meer, fragst du nach Quelle und Datum und vergleichst mit einer Wetterbehörde. Ohne Beleg bleibt die Behauptung Unterhaltung, keine Information für deine Arbeit."
+		],
+		"material": "Post: SHOCKING! Sydney beach closed forever from tomorrow — share before they delete this!!! No author, no date, no link. Official surf club page, same morning: Bondi open today, flags at the north end, next update at noon with water test results.",
+		"materialLabel": "Englischer Social-Media-Post und offizielle Gegenmeldung zum Vergleich",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Warum ist der erste Post für eine Präsentation ungeeignet?",
+			"answer": "Weil Absender, Datum und Beleg fehlen und nur Schock und Eile erzeugen werden sollen.",
+			"wrong": [
+				"Weil er zu kurz für eine Präsentation über Sydney ist.",
+				"Weil er auf Englisch statt auf Deutsch geschrieben ist."
+			],
+			"explanation": "Ohne Quelle und Nachweis dient der Post der Aufregung, nicht der verlässlichen Information."
+		},
+		"takeaway": "Teile und nutze Beiträge erst, wenn Absender, Datum und ein überprüfbarer Beleg zusammenpassen.",
+		"practice": [
+			{
+				"prompt": "No author, no date, no ___. (deutsch: kein Beleg vorhanden)",
+				"answers": [
+					"link",
+					"evidence"
+				],
+				"feedback": "The warning lists the missing link or evidence."
+			},
+			{
+				"prompt": "Bondi open today, ___ at the north end. (deutsch: Flaggen am Nordende)",
+				"answers": [
+					"flags"
+				],
+				"feedback": "Flags at the north end come from the official surf club page."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche auf Englisch die beiden Meldungen in drei Sätzen: Nenne Absender, Beleg und deine Entscheidung für eine Präsentation.",
+				"model": "The first post has no author, date or link and only creates shock and hurry. The surf club page gives a time, a place and a promised water test update. For my presentation I would use only the official page and check again at noon.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch eine kurze Quellenprüfung für einen Beitrag deiner Wahl: Formuliere drei Prüffragen zu Absender, Datum und Beleg und ende mit deiner Nutzungsentscheidung.",
+				"model": "Who published this clip and can I find the person or organisation? When was it posted, and is a newer update available? Which link, photo or measurement proves the claim? Until all three answers are clear, I will not share or cite the post.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Beleg fordern",
+					"answer": "evidencecheck",
+					"explanation": "Link, Messung oder offizielle Seite müssen die Behauptung stützen."
+				},
+				{
+					"label": "Ziel: Datum prüfen",
+					"answer": "datecheck",
+					"explanation": "Ohne Datum und Update kann eine alte Meldung als neu erscheinen."
+				},
+				{
+					"label": "Ziel: Absender prüfen",
+					"answer": "sendercheck",
+					"explanation": "Ohne erkennbaren Absender bleibt jede Schockmeldung unglaubwürdig."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Quellen vor dem Teilen prüfen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "sendercheck",
+						"label": "Absender prüfen",
+						"note": "Ohne erkennbaren Absender bleibt jede Schockmeldung unglaubwürdig."
+					},
+					{
+						"id": "datecheck",
+						"label": "Datum prüfen",
+						"note": "Ohne Datum und Update kann eine alte Meldung als neu erscheinen."
+					},
+					{
+						"id": "evidencecheck",
+						"label": "Beleg fordern",
+						"note": "Link, Messung oder offizielle Seite müssen die Behauptung stützen."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-aus-nz-varieties",
+		"stage": "language-methods",
+		"title": "AUS/NZ Varieties and English as a World Language",
+		"skill": "Australische und neuseeländische Varietäten und Englisch als Verkehrssprache einordnen",
+		"bindings": [
+			"1.2",
+			"2",
+			"5"
+		],
+		"paragraphs": [
+			"Australisches und neuseeländisches Englisch erkennst du an eigenen Wörtern, Aussprache und Höflichkeitsformen, während Englisch weltweit als Verkehrssprache Menschen verbindet. Achte daneben darauf, wie Minderheitensprachen wie Māori oder Sprachen der Aborigines in englischsprachigen Ländern sichtbar bleiben.",
+			"Beispiel: Sagt ein Australier „No worries, mate“ und ein Neuseeländer begrüßt mit „Kia ora“, hörst du lokale Farbe und Respekt vor der Māori-Sprache in einem kurzen Austausch. Dabei ist „No worries, mate“ australisches Englisch, während „Kia ora“ eine Begrüßung auf Māori ist und Respekt vor der Sprache der Māori zeigt."
+		],
+		"material": "In Brisbane, a guide says, No worries, mate, the arvo tour starts at three. In Wellington, visitors hear Kia ora as a warm Māori greeting in museums and schools. English links travellers worldwide, yet local languages keep history and identity alive in signs, songs and place names.",
+		"materialLabel": "Englischer Text zu australischen und neuseeländischen Varietäten",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia",
+			"new-zealand"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What keeps local identity alive beside world English in the text?",
+			"answer": "Local languages in greetings, signs, songs and place names such as Kia ora.",
+			"wrong": [
+				"Only English place names without any Māori or Aboriginal words.",
+				"Only the afternoon tour time in Brisbane at three."
+			],
+			"explanation": "Varieties and minority languages preserve history beside English as a linking language."
+		},
+		"takeaway": "Ordne jedes neue Wort seiner Region zu und nutze Englisch als Brücke, ohne lokale Sprachen zu übergehen.",
+		"practice": [
+			{
+				"prompt": "The ___ tour starts at three in Brisbane. (deutsch: die Nachmittagstour)",
+				"answers": [
+					"arvo"
+				],
+				"feedback": "Arvo is Australian informal English for afternoon."
+			},
+			{
+				"prompt": "Visitors hear ___ as a Māori greeting in Wellington. (deutsch: Kia ora als Gruß)",
+				"answers": [
+					"Kia ora",
+					"kia ora"
+				],
+				"feedback": "Kia ora is the Māori greeting quoted in the text."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre auf Englisch den Unterschied in drei Sätzen: Was bedeutet arvo, was zeigt Kia ora und wozu dient Englisch weltweit?",
+				"model": "Arvo is Australian informal English for afternoon, as in the arvo tour. Kia ora is a Māori greeting that shows respect for New Zealand's Indigenous language. English as a world language links travellers and students, while local languages keep identity and history alive.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen kurzen Reisehinweis für Aotearoa: Begrüße mit Kia ora, nutze ein australisches oder neuseeländisches Wort erklärt und warne respektvoll vor dem Übersehen lokaler Sprachen.",
+				"model": "Kia ora and welcome to Wellington! Join our arvo walk — that means afternoon walk — through museums and harbour signs. Please learn a few Māori place names as you go, because they carry stories that English alone cannot tell.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Weltsprache nutzen",
+					"answer": "worldlink",
+					"explanation": "Als Verkehrssprache verbindet Englisch Reisende über Ländergrenzen hinweg."
+				},
+				{
+					"label": "Ziel: Minderheitensprachen achten",
+					"answer": "minorityrespect",
+					"explanation": "Māori und Sprachen der Aborigines bewahren Geschichte in Namen und Liedern."
+				},
+				{
+					"label": "Ziel: Regionale Wörter erkennen",
+					"answer": "regionalwords",
+					"explanation": "Arvo und Kia ora färben Englisch mit Ort und Kultur der Sprechenden."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Varietäten und Weltsprache unterscheiden",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "regionalwords",
+						"label": "Regionale Wörter erkennen",
+						"note": "Arvo und Kia ora färben Englisch mit Ort und Kultur der Sprechenden."
+					},
+					{
+						"id": "worldlink",
+						"label": "Weltsprache nutzen",
+						"note": "Als Verkehrssprache verbindet Englisch Reisende über Ländergrenzen hinweg."
+					},
+					{
+						"id": "minorityrespect",
+						"label": "Minderheitensprachen achten",
+						"note": "Māori und Sprachen der Aborigines bewahren Geschichte in Namen und Liedern."
+					}
+				]
+			}
+		},
+		"listening": true,
+		"accent": "en-NZ"
+	},
+	{
+		"id": "e9s-linking-commenting",
+		"stage": "language-methods",
+		"title": "Linking and Commenting: Moreover, Frankly, On the One Hand",
+		"skill": "Verknüpfungswortschatz zum Strukturieren und Kommentieren differenziert nutzen",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Mit Verknüpfungen wie moreover, on the one hand und frankly ordnest du Gedanken und zeigst deine Haltung, ohne lange Erklärungen einzuschieben. Kurze Antwortformen wie „So do I“ und „Me neither“ halten Gespräche flüssig und höflich.",
+			"Beispiel: „On the one hand, phones help with research. Moreover, a class blog makes results visible. Frankly, endless clips still waste our evening.“ Drei kleine Wörter zeigen Gegensatz, Zusatz und ehrliche Wertung auf engem Raum."
+		],
+		"material": "On the one hand, a holiday job teaches independence. Moreover, it helps pupils save for a bike or a trip. Frankly, it should never replace sleep or schoolwork. — I love working with children. — So do I. — I do not like early shifts. — Me neither.",
+		"materialLabel": "Englischer Text mit kommentierenden Verknüpfungen und Kurzantworten",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does frankly add in the sentence Frankly, it should never replace sleep?",
+			"answer": "An honest personal comment that softens and clarifies the speaker's stance.",
+			"wrong": [
+				"A timetable fact about holiday jobs in summer.",
+				"A question that asks for the listener's age."
+			],
+			"explanation": "Frankly marks a candid comment before the main judgement."
+		},
+		"takeaway": "Setze jede Verknüpfung für genau eine Aufgabe ein: Gegensatz, Zusatz oder ehrlichen Kommentar.",
+		"practice": [
+			{
+				"prompt": "___ the one hand, a job teaches independence. (deutsch: einerseits lehrt ein Job Selbständigkeit)",
+				"answers": [
+					"On"
+				],
+				"feedback": "On the one hand opens the contrast structure."
+			},
+			{
+				"prompt": "I do not like early shifts. — Me ___. (deutsch: ich auch nicht)",
+				"answers": [
+					"neither"
+				],
+				"feedback": "Me neither agrees with a negative statement."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbinde auf Englisch drei Aussagen mit passenden Verknüpfungen: Ein Job lehrt Selbständigkeit, er hilft beim Sparen und er darf Schlaf nicht ersetzen. Nutze on the one hand, moreover und frankly.",
+				"model": "On the one hand, a holiday job teaches independence and teamwork. Moreover, it helps you save for a bike or a language trip. Frankly, it should never replace sleep, family time or schoolwork.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Führe auf Englisch einen kurzen Dialog mit Kurzantworten: Stimme einmal positiv mit So do I und einmal negativ mit Me neither zu und begründe jede Zustimmung kurz.",
+				"model": "A: I love presenting our survey to guests. B: So do I — speaking to real listeners makes practice exciting. A: I do not enjoy writing applications late at night. B: Me neither, I plan them after school with a clear list.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Gegensatz markieren",
+					"answer": "contrastlink",
+					"explanation": "On the one hand und on the other hand stellen zwei Seiten sauber gegenüber."
+				},
+				{
+					"label": "Ziel: Zusatz markieren",
+					"answer": "additionlink",
+					"explanation": "Moreover fügt einen weiteren Grund hinzu, ohne den Satz neu zu beginnen."
+				},
+				{
+					"label": "Ziel: Haltung markieren",
+					"answer": "commentlink",
+					"explanation": "Frankly und fortunately zeigen ehrlich, wie du eine Aussage bewertest."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Gedanken mit Verknüpfungen ordnen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "contrastlink",
+						"label": "Gegensatz markieren",
+						"note": "On the one hand und on the other hand stellen zwei Seiten sauber gegenüber."
+					},
+					{
+						"id": "additionlink",
+						"label": "Zusatz markieren",
+						"note": "Moreover fügt einen weiteren Grund hinzu, ohne den Satz neu zu beginnen."
+					},
+					{
+						"id": "commentlink",
+						"label": "Haltung markieren",
+						"note": "Frankly und fortunately zeigen ehrlich, wie du eine Aussage bewertest."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-figurative-idioms",
+		"stage": "language-methods",
+		"title": "Figurative Language: Idioms in German and English",
+		"skill": "Bildhaften Sprachgebrauch und Redewendungen im Deutschen und Englischen vergleichen",
+		"bindings": [
+			"5"
+		],
+		"paragraphs": [
+			"Redewendungen malen Bedeutungen mit Bildern, die wörtlich oft keinen Sinn ergeben. Vergleiche deutsche und englische Bilder, statt Wort für Wort zu übersetzen, und nutze nur Wendungen, deren Ton zu Situation und Publikum passt.",
+			"Beispiel: Deutsch sagst du „Da liegt der Hase im Pfeffer“, englisch eher „That is the heart of the matter“. Beide Bilder meinen den Kern des Problems, nutzen aber völlig verschiedene Küchen- und Körperbilder."
+		],
+		"material": "English: It is raining cats and dogs outside, so the match is off. German friend: Bei uns schüttet es wie aus Eimern! Later, before the exam, she says: Break a leg! He laughs: In German we say Hals- und Beinbruch — both wish luck in a strange, funny way.",
+		"materialLabel": "Englischer Dialog mit Redewendungen zum Wetter und zum Glückwünschen",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was bedeutet Break a leg in diesem Zusammenhang wirklich?",
+			"answer": "Viel Glück vor der Prüfung, trotz des wörtlich seltsamen Beinbildes.",
+			"wrong": [
+				"Einen echten Beinbruch als Warnung vor dem Spiel.",
+				"Dass die Prüfung wegen Regen abgesagt werden muss."
+			],
+			"explanation": "Die Wendung wünscht bildhaft Glück und darf nicht wörtlich übersetzt werden."
+		},
+		"takeaway": "Übersetze Redewendungen immer über ihre Bedeutung und prüfe Bild und Ton in der Zielsprache neu.",
+		"practice": [
+			{
+				"prompt": "It is raining ___ outside, so the match is off. (deutsch: es regnet in Strömen)",
+				"answers": [
+					"cats and dogs"
+				],
+				"feedback": "Raining cats and dogs is the English weather idiom in the dialogue."
+			},
+			{
+				"prompt": "Before the exam she says: Break a ___! (deutsch: viel Glück wünschen)",
+				"answers": [
+					"leg"
+				],
+				"feedback": "Break a leg wishes luck before a performance or exam."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre auf Englisch zwei Wendungen aus dem Material mit eigenen Worten: Eine zum Wetter und eine zum Glückwünschen. Nenne je die gemeinte Bedeutung ohne wörtliche Übersetzung.",
+				"model": "It is raining cats and dogs means it is raining very heavily, so outdoor plans may fail. Break a leg wishes someone good luck before an exam or performance, even though the words sound like an injury.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche auf Englisch eine deutsche und eine englische Redewendung deiner Wahl: Erkläre beide Bilder und entscheide, welche du in einer Bewerbung vermeiden würdest und warum.",
+				"model": "In German we say Tomaten auf den Augen haben when someone misses the obvious, while English says to miss what is right under your nose. Both paint blindness with food or body images. In a formal application I would avoid both and write plainly that I had overlooked a detail.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Ton passend wählen",
+					"answer": "tonechoice",
+					"explanation": "In Bewerbung und Prüfung ersetzt du bunte Wendungen durch klare Sachsprache."
+				},
+				{
+					"label": "Ziel: Wetterbild verstehen",
+					"answer": "weatheridiom",
+					"explanation": "Cats and dogs und Eimer meinen beide starken Regen ohne wörtliche Tiere oder Gefäße."
+				},
+				{
+					"label": "Ziel: Glücksbild verstehen",
+					"answer": "luckidiom",
+					"explanation": "Break a leg und Hals- und Beinbruch wünschen Glück mit absichtlich schrägem Bild."
+				}
+			],
+			"visual": {
+				"kind": "comparison",
+				"caption": "Redewendungen über Bedeutung übersetzen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "weatheridiom",
+						"label": "Wetterbild verstehen",
+						"note": "Cats and dogs und Eimer meinen beide starken Regen ohne wörtliche Tiere oder Gefäße."
+					},
+					{
+						"id": "luckidiom",
+						"label": "Glücksbild verstehen",
+						"note": "Break a leg und Hals- und Beinbruch wünschen Glück mit absichtlich schrägem Bild."
+					},
+					{
+						"id": "tonechoice",
+						"label": "Ton passend wählen",
+						"note": "In Bewerbung und Prüfung ersetzt du bunte Wendungen durch klare Sachsprache."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-articles-nouns",
+		"stage": "language-methods",
+		"title": "Articles, Substantivised Adjectives and Agreement",
+		"skill": "Artikelgebrauch, substantivierte Adjektive und Kongruenz sicher anwenden",
+		"bindings": [
+			"1.2",
+			"5"
+		],
+		"paragraphs": [
+			"Der Artikel zeigt, ob du von einer bestimmten, einer allgemeinen oder gar keiner Sache sprichst, und substantivierte Adjektive wie the rich oder the unemployed meinen ganze Gruppen von Menschen. Achte zugleich darauf, dass Subjekt und Verb in Person und Zahl übereinstimmen.",
+			"Beispiel: „The unemployed need fair chances“ meint die Gruppe der Arbeitslosen als Ganzes mit Verb im Plural. „A volunteer helps an unemployed person“ spricht dagegen von einer einzelnen, noch nicht bestimmten Person mit a und an."
+		],
+		"material": "The young in London often share flats because rents are high. A student from Leeds has found a room near her college, and the college offers advice to the homeless each winter. Everyone agrees that fair housing matters for the whole city.",
+		"materialLabel": "Englischer Text mit substantivierten Adjektiven und Artikelgebrauch",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"london"
+		],
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the text say The young in London often share flats with a plural sense?",
+			"answer": "Because the young as a substantivised adjective means young people as a whole group.",
+			"wrong": [
+				"Because young is a single student's name in this sentence.",
+				"Because flats forces every adjective before it into plural form."
+			],
+			"explanation": "Substantivised adjectives name a whole group and take plural agreement."
+		},
+		"takeaway": "Entscheide bei jedem Artikel zuerst bestimmt oder neu und prüfe danach die Übereinstimmung des Verbs.",
+		"practice": [
+			{
+				"prompt": "___ unemployed need fair chances in the city. (deutsch: die Arbeitslosen brauchen Chancen)",
+				"answers": [
+					"The"
+				],
+				"feedback": "The plus adjective names the whole group of unemployed people."
+			},
+			{
+				"prompt": "___ student from Leeds has found a room. (deutsch: eine Studentin hat ein Zimmer gefunden)",
+				"answers": [
+					"A",
+					"a"
+				],
+				"feedback": "A single, newly introduced person takes the indefinite article a."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere auf Englisch zwei Sätze: Einen über eine Menschengruppe mit substantiviertem Adjektiv und einen über eine einzelne neue Person mit unbestimmtem Artikel.",
+				"model": "The elderly in our town meet in the library for reading mornings. A volunteer from my school helps an elderly neighbour with shopping every Friday.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe auf Englisch einen Absatz über Wohnen in London: Nutze einmal the young oder the unemployed als Gruppe, einmal a oder an für eine Einzelperson und achte auf passende Verbformen.",
+				"model": "The young in London often share small flats because rents keep rising. A student from Leeds has just found a room near her college after months of searching. The homeless need warm shelters in winter, and everyone in the city benefits when housing feels fair and safe.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Einzelperson mit a nennen",
+					"answer": "singlea",
+					"explanation": "A oder an stellt eine einzelne, neue Person oder Sache vor."
+				},
+				{
+					"label": "Ziel: Gruppe mit the nennen",
+					"answer": "groupthe",
+					"explanation": "The rich oder the unemployed meint alle Menschen dieser Gruppe zusammen."
+				},
+				{
+					"label": "Ziel: Kongruenz prüfen",
+					"answer": "agreementfit",
+					"explanation": "Gruppen im Plural und Einzelpersonen im Singular brauchen die passende Verbform."
+				}
+			],
+			"visual": {
+				"kind": "board",
+				"caption": "Artikel und Gruppe sicher bilden",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "groupthe",
+						"label": "Gruppe mit the nennen",
+						"note": "The rich oder the unemployed meint alle Menschen dieser Gruppe zusammen."
+					},
+					{
+						"id": "singlea",
+						"label": "Einzelperson mit a nennen",
+						"note": "A oder an stellt eine einzelne, neue Person oder Sache vor."
+					},
+					{
+						"id": "agreementfit",
+						"label": "Kongruenz prüfen",
+						"note": "Gruppen im Plural und Einzelpersonen im Singular brauchen die passende Verbform."
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "e9s-learning-autonomy",
+		"stage": "language-methods",
+		"title": "Learning Autonomously: Word Formation, Dictionaries and Source Checks",
+		"skill": "Selbständig lernen mit Wortbildung, Wörterbuch und kritischer Quellenprüfung",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"4"
+		],
+		"paragraphs": [
+			"Selbständiges Lernen verbindet Wortbildung, Nachschlagen und Quellenkritik: Unbekannte Wörter erschließt du aus Vorsilben, Wortfamilie und Zusammenhang, bevor du im Wörterbuch prüfst. Für Recherchen vergleichst du mehrere verlässliche Medien und notierst, woher jede Information stammt.",
+			"Beispiel: Begegnet dir „unforgettable“ in einem Reisebericht, zerlegst du es in un, forget und able und prüfst erst danach im Wörterbuch. So lernst du das Wort mit seiner Familie, statt nur eine Übersetzung zu kopieren."
+		],
+		"material": "Word web for travel: unforgettable (un + forget + able), harbour, outback, reef. Dictionary note: arvo, Australian informal for afternoon. Research rule: For our Australia talk we checked the museum page and a geography atlas, noted both dates, and dropped a shocking clip without author or link.",
+		"materialLabel": "Englisches Lernprotokoll mit Wortbildung, Wörterbuch und Recherche",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"lp",
+			"australia"
+		],
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Wie erschließt du unforgettable laut Material zuerst?",
+			"answer": "Durch Zerlegen in Vorsilbe, Wortstamm und Endung, bevor du im Wörterbuch nachschlägst.",
+			"wrong": [
+				"Durch sofortiges Kopieren der ersten Übersetzung ohne Zusammenhang.",
+				"Durch Raten der Bedeutung aus der Länge des Wortes allein."
+			],
+			"explanation": "Wortbildung und Zusammenhang gehen dem Wörterbuch voraus und verankern das Wort in seiner Familie."
+		},
+		"takeaway": "Erschließe neue Wörter zuerst aus Bau und Zusammenhang und sichere jede Recherche mit Quelle und Datum.",
+		"practice": [
+			{
+				"prompt": "Unforgettable splits into un, forget and ___. (deutsch: in Vorsilbe, Stamm und Endung zerlegen)",
+				"answers": [
+					"able"
+				],
+				"feedback": "Able is the suffix that completes the word family example."
+			},
+			{
+				"prompt": "We dropped a shocking clip without author or ___. (deutsch: ohne Absender oder Beleg fallen lassen)",
+				"answers": [
+					"link"
+				],
+				"feedback": "Dropping a clip without author or link follows the research rule."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle auf Englisch ein Wortnetz zu einem Thema deiner Wahl: Zerlege ein langes Wort in seine Teile, notiere zwei Verwandte und einen Beispielsatz.",
+				"model": "Word web for work: application, applicant, apply. Unforgettable splits into un, forget and able and stays in memory through its family. Example: An unforgettable internship taught me how a bookshop orders new novels.",
+				"criteria": [
+					"Aufgabe vollständig und in eigenen Worten erfüllt",
+					"Zielform und Wortschatz aus der Lektion sicher genutzt",
+					"Mit dem Muster verglichen und einen Unterschied verbessert"
+				]
+			},
+			"2": {
+				"prompt": "Plane auf Englisch deine Recherche für ein Referat: Nenne Thema, zwei verlässliche Medien mit Datum und eine Quelle, die du verwirfst, mit Begründung.",
+				"model": "For my London talk I will check the museum page and a city atlas this week and note both update dates. I will drop a dramatic clip without author or link because shock without evidence cannot support a school presentation.",
+				"criteria": [
+					"Übertragung in neue Situation ohne Musterhilfe gelungen",
+					"Argument oder Ablauf logisch und adressatengerecht aufgebaut",
+					"Sprachebene, Verknüpfungen und Schluss überzeugen"
+				]
+			}
+		},
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ziel: Wort zerlegen",
+					"answer": "wordbuild",
+					"explanation": "Vorsilbe, Stamm und Endung verraten Bedeutung und Familie eines neuen Wortes."
+				},
+				{
+					"label": "Ziel: Wörterbuch gezielt nutzen",
+					"answer": "dictionarycheck",
+					"explanation": "Nach dem Erschließen sichert das Wörterbuch Aussprache und genauen Gebrauch."
+				},
+				{
+					"label": "Ziel: Quelle prüfen und datieren",
+					"answer": "sourceaudit",
+					"explanation": "Nur Medien mit Absender, Datum und Beleg wandern in dein Referat."
+				}
+			],
+			"visual": {
+				"kind": "timeline",
+				"caption": "Selbständig vom Wort zur Quelle lernen",
+				"language": "de",
+				"pieces": [
+					{
+						"id": "wordbuild",
+						"label": "Wort zerlegen",
+						"note": "Vorsilbe, Stamm und Endung verraten Bedeutung und Familie eines neuen Wortes."
+					},
+					{
+						"id": "dictionarycheck",
+						"label": "Wörterbuch gezielt nutzen",
+						"note": "Nach dem Erschließen sichert das Wörterbuch Aussprache und genauen Gebrauch."
+					},
+					{
+						"id": "sourceaudit",
+						"label": "Quelle prüfen und datieren",
+						"note": "Nur Medien mit Absender, Datum und Beleg wandern in dein Referat."
+					}
+				]
+			}
+		}
+	}
+]

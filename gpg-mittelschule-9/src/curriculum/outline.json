@@ -1,0 +1,361 @@
+{
+  "checked": "2026-12-02",
+  "stages": [
+    {
+      "lb": 1,
+      "title": "Lebensraum Erde",
+      "shortTitle": "Lebensraum Erde",
+      "icon": "Erde"
+    },
+    {
+      "lb": 2,
+      "title": "Zeit und Wandel",
+      "shortTitle": "Zeit und Wandel",
+      "icon": "Zeit"
+    },
+    {
+      "lb": 3,
+      "title": "Politik und Gesellschaft",
+      "shortTitle": "Politik und Gesellschaft",
+      "icon": "Politik"
+    },
+    {
+      "lb": 4,
+      "title": "Lebenswelt",
+      "shortTitle": "Lebenswelt",
+      "icon": "Lebenswelt"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan-r",
+      "label": "LehrplanPLUS Bayern · GPG 9 Mittelschule (Regelklasse)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/regelklasse"
+    },
+    {
+      "id": "lehrplan-m",
+      "label": "LehrplanPLUS Bayern · GPG 9 Mittelschule (M-Zug)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/mittlere-reife-klasse"
+    },
+    {
+      "id": "eu-portal",
+      "label": "Europäische Union · Offizielles Portal",
+      "url": "https://european-union.europa.eu/index_de"
+    },
+    {
+      "id": "eu-geschichte",
+      "label": "Europäische Union · Geschichte und Pioniere der EU",
+      "url": "https://european-union.europa.eu/principles-countries-history/history-eu_de"
+    },
+    {
+      "id": "bpb-eu",
+      "label": "bpb · Europäische Union",
+      "url": "https://www.bpb.de/themen/europaeische-union/"
+    },
+    {
+      "id": "klexikon-eu",
+      "label": "Klexikon · Europäische Union",
+      "url": "https://klexikon.zum.de/wiki/Europ%C3%A4ische_Union"
+    },
+    {
+      "id": "bpb-globalisierung",
+      "label": "bpb · Globalisierung",
+      "url": "https://www.bpb.de/themen/wirtschaft/globalisierung/"
+    },
+    {
+      "id": "hanisau-globalisierung",
+      "label": "HanisauLand (bpb) · Globalisierung",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/g/globalisierung.html"
+    },
+    {
+      "id": "klexikon-globalisierung",
+      "label": "Klexikon · Globalisierung",
+      "url": "https://klexikon.zum.de/wiki/Globalisierung"
+    },
+    {
+      "id": "stmwi-bayern",
+      "label": "Bayerisches Wirtschaftsministerium · Standortpolitik Bayern",
+      "url": "https://www.stmwi.bayern.de/"
+    },
+    {
+      "id": "destatis-aussenhandel",
+      "label": "Statistisches Bundesamt (Destatis) · Außenhandel",
+      "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/_inhalt.html"
+    },
+    {
+      "id": "bpb-klima",
+      "label": "bpb · Klimawandel",
+      "url": "https://www.bpb.de/themen/klimawandel/"
+    },
+    {
+      "id": "uba-klima",
+      "label": "Umweltbundesamt · Grundlagen des Klimawandels",
+      "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel"
+    },
+    {
+      "id": "uba-klimapolitik",
+      "label": "Umweltbundesamt · Internationale Klimapolitik",
+      "url": "https://www.umweltbundesamt.de/themen/klima-energie/internationale-eu-klimapolitik"
+    },
+    {
+      "id": "lfu-klima",
+      "label": "Bayerisches Landesamt für Umwelt · Klima in Bayern",
+      "url": "https://www.lfu.bayern.de/klima/index.htm"
+    },
+    {
+      "id": "bmz-agenda2030",
+      "label": "BMZ · Die Agenda 2030 für nachhaltige Entwicklung",
+      "url": "https://www.bmz.de/de/agenda-2030"
+    },
+    {
+      "id": "klexikon-klima",
+      "label": "Klexikon · Klimawandel",
+      "url": "https://klexikon.zum.de/wiki/Klimawandel"
+    },
+    {
+      "id": "kz-dachau",
+      "label": "KZ-Gedenkstätte Dachau",
+      "url": "https://www.kz-gedenkstaette-dachau.de/"
+    },
+    {
+      "id": "kz-flossenbuerg",
+      "label": "KZ-Gedenkstätte Flossenbürg",
+      "url": "https://www.gedenkstaette-flossenbuerg.de/de"
+    },
+    {
+      "id": "weizsaecker-1985",
+      "label": "Bundespräsidialamt · Rede Richard von Weizsäckers am 8. Mai 1985",
+      "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Richard-von-Weizsaecker/Reden/1985/05/19850508_Rede.html"
+    },
+    {
+      "id": "bpb-ns",
+      "label": "bpb · Nationalsozialismus und Zweiter Weltkrieg",
+      "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/nationalsozialismus-zweiter-weltkrieg/"
+    },
+    {
+      "id": "lemo-geteilt-krisen",
+      "label": "LeMO (Haus der Geschichte) · Geteiltes Deutschland: Krisenmanagement",
+      "url": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-krisenmanagement"
+    },
+    {
+      "id": "lemo-geteilt-modern",
+      "label": "LeMO (Haus der Geschichte) · Geteiltes Deutschland: Modernisierung",
+      "url": "https://www.hdg.de/lemo/kapitel/geteiltes-deutschland-modernisierung"
+    },
+    {
+      "id": "lemo-einheit",
+      "label": "LeMO (Haus der Geschichte) · Deutsche Einheit",
+      "url": "https://www.hdg.de/lemo/kapitel/deutsche-einheit"
+    },
+    {
+      "id": "lemo-globalisierung",
+      "label": "LeMO (Haus der Geschichte) · Globalisierung",
+      "url": "https://www.hdg.de/lemo/kapitel/globalisierung"
+    },
+    {
+      "id": "bpb-einheit",
+      "label": "bpb · Deutsche Einheit",
+      "url": "https://www.bpb.de/themen/deutsche-einheit/"
+    },
+    {
+      "id": "bpb-deutschlandarchiv",
+      "label": "bpb · Deutschland Archiv",
+      "url": "https://www.bpb.de/themen/deutschlandarchiv/"
+    },
+    {
+      "id": "klexikon-ddr",
+      "label": "Klexikon · Deutsche Demokratische Republik",
+      "url": "https://klexikon.zum.de/wiki/Deutsche_Demokratische_Republik"
+    },
+    {
+      "id": "klexikon-wiedervereinigung",
+      "label": "Klexikon · Wiedervereinigung",
+      "url": "https://klexikon.zum.de/wiki/Wiedervereinigung"
+    },
+    {
+      "id": "hanisau-ddr",
+      "label": "HanisauLand (bpb) · DDR",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/d/ddr.html"
+    },
+    {
+      "id": "destatis-bevoelkerung",
+      "label": "Statistisches Bundesamt (Destatis) · Bevölkerungsentwicklung",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/_inhalt.html"
+    },
+    {
+      "id": "destatis-migration",
+      "label": "Statistisches Bundesamt (Destatis) · Migration und Integration",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Migration-Integration/_inhalt.html"
+    },
+    {
+      "id": "bpb-wirtschaft",
+      "label": "bpb · Themenbereich Wirtschaft",
+      "url": "https://www.bpb.de/themen/wirtschaft/"
+    },
+    {
+      "id": "bpb-politisches-system",
+      "label": "bpb · Politisches System",
+      "url": "https://www.bpb.de/themen/politisches-system/"
+    },
+    {
+      "id": "klexikon-demokratie",
+      "label": "Klexikon · Demokratie",
+      "url": "https://klexikon.zum.de/wiki/Demokratie"
+    },
+    {
+      "id": "klexikon-diktatur",
+      "label": "Klexikon · Diktatur",
+      "url": "https://klexikon.zum.de/wiki/Diktatur"
+    },
+    {
+      "id": "bpb-rechtsextremismus",
+      "label": "bpb · Rechtsextremismus",
+      "url": "https://www.bpb.de/themen/rechtsextremismus/"
+    },
+    {
+      "id": "bpb-linksextremismus",
+      "label": "bpb · Linksextremismus",
+      "url": "https://www.bpb.de/themen/linksextremismus/"
+    },
+    {
+      "id": "bpb-islamismus",
+      "label": "bpb · Islamismus",
+      "url": "https://www.bpb.de/themen/islamismus/"
+    },
+    {
+      "id": "hanisau-terrorismus",
+      "label": "HanisauLand (bpb) · Terrorismus",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/t/terrorismus.html"
+    },
+    {
+      "id": "klexikon-terrorismus",
+      "label": "Klexikon · Terrorismus",
+      "url": "https://klexikon.zum.de/wiki/Terrorismus"
+    },
+    {
+      "id": "bpb-kriege-konflikte",
+      "label": "bpb · Kriege und Konflikte",
+      "url": "https://www.bpb.de/themen/kriege-konflikte/"
+    },
+    {
+      "id": "bpb-int-org",
+      "label": "bpb · Internationale Organisationen",
+      "url": "https://www.bpb.de/themen/internationale-organisationen/"
+    },
+    {
+      "id": "un-de",
+      "label": "Vereinte Nationen · Deutsches Informationszentrum",
+      "url": "https://www.un.org/de/"
+    },
+    {
+      "id": "hanisau-uno",
+      "label": "HanisauLand (bpb) · UNO / Vereinte Nationen",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/u/uno.html"
+    },
+    {
+      "id": "klexikon-uno",
+      "label": "Klexikon · Vereinte Nationen",
+      "url": "https://klexikon.zum.de/wiki/Vereinte_Nationen"
+    },
+    {
+      "id": "nato",
+      "label": "NATO · North Atlantic Treaty Organization",
+      "url": "https://www.nato.int/"
+    },
+    {
+      "id": "hanisau-nato",
+      "label": "HanisauLand (bpb) · NATO",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/n/nato.html"
+    },
+    {
+      "id": "osce",
+      "label": "OSZE · Organisation für Sicherheit und Zusammenarbeit in Europa",
+      "url": "https://www.osce.org/"
+    },
+    {
+      "id": "bundeswehr",
+      "label": "Bundeswehr · Offizielle Website",
+      "url": "https://www.bundeswehr.de/de/"
+    },
+    {
+      "id": "bundestag",
+      "label": "Deutscher Bundestag · Startseite",
+      "url": "https://www.bundestag.de/"
+    },
+    {
+      "id": "gg-art23",
+      "label": "Grundgesetz · Art. 23 (Europäische Union)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_23.html"
+    },
+    {
+      "id": "gg-art24",
+      "label": "Grundgesetz · Art. 24 (Übertragung von Hoheitsrechten)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_24.html"
+    },
+    {
+      "id": "gg-art87a",
+      "label": "Grundgesetz · Art. 87a (Streitkräfte)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_87a.html"
+    },
+    {
+      "id": "gg-art16a",
+      "label": "Grundgesetz · Art. 16a (Asylrecht)",
+      "url": "https://www.gesetze-im-internet.de/gg/art_16a.html"
+    },
+    {
+      "id": "bpb-migration",
+      "label": "bpb · Migration und Integration",
+      "url": "https://www.bpb.de/themen/migration-integration/"
+    },
+    {
+      "id": "hanisau-migration",
+      "label": "HanisauLand (bpb) · Migration",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/m/migration.html"
+    },
+    {
+      "id": "hanisau-asyl",
+      "label": "HanisauLand (bpb) · Asyl",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/a/asyl.html"
+    },
+    {
+      "id": "hanisau-integration",
+      "label": "HanisauLand (bpb) · Integration",
+      "url": "https://www.hanisauland.de/wissen/lexikon/grosses-lexikon/i/integration.html"
+    },
+    {
+      "id": "bamf-start",
+      "label": "BAMF · Bundesamt für Migration und Flüchtlinge",
+      "url": "https://www.bamf.de/DE/Startseite/startseite_node.html"
+    },
+    {
+      "id": "bamf-integrationskurse",
+      "label": "BAMF · Integrationskurse",
+      "url": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"
+    },
+    {
+      "id": "anerkennung",
+      "label": "Anerkennung in Deutschland · Offizielles Portal",
+      "url": "https://www.anerkennung-in-deutschland.de/html/de/index.php"
+    },
+    {
+      "id": "jmd",
+      "label": "Jugendmigrationsdienste (JMD)",
+      "url": "https://www.jugendmigrationsdienste.de/"
+    },
+    {
+      "id": "stmas-bayern",
+      "label": "Bayerisches Sozialministerium (StMAS)",
+      "url": "https://www.stmas.bayern.de/"
+    },
+    {
+      "id": "km-bayern",
+      "label": "Bayerisches Kultusministerium",
+      "url": "https://www.km.bayern.de/"
+    },
+    {
+      "id": "statistik-bayern",
+      "label": "Bayerisches Landesamt für Statistik (LfStat)",
+      "url": "https://www.statistik.bayern.de/"
+    }
+  ]
+}
