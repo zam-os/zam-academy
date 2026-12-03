@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "checked": "2026-12-03",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/geschichte",
+  "curriculum_sha256": "409bf657f48d70bf6baa4421b012f8471cb0581fadcc365d430c8aaec90f2e28",
+  "school_type": "gymnasium",
+  "grade": 9,
+  "subject": "geschichte",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Weimarer Republik – die erste deutsche Demokratie",
+      "hours": 13
+    },
+    {
+      "lb": 2,
+      "title": "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+      "hours": 18
+    },
+    {
+      "lb": 3,
+      "title": "Rechte des Menschen gestern und heute (Längsschnitt)",
+      "hours": 6
+    },
+    {
+      "lb": 4,
+      "title": "Deutschland und die Siegermächte 1945–1949",
+      "hours": 9
+    },
+    {
+      "lb": 5,
+      "title": "Weltpolitik im Kalten Krieg",
+      "hours": 10
+    }
+  ],
+  "core_lessons": 22,
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "erkennen Grundzüge der Entwicklung und wesentliche Faktoren des Scheiterns der Weimarer Demokratie. Sie nutzen diese Erkenntnisse zur Orientierung in Geschichte und Gegenwart, um demokratische Partizipationsmöglichkeiten wertzuschätzen und zu beurteilen, inwieweit Demokratie Gefährdungen ausgesetzt ist.",
+      "lessons": [
+        "novemberrevolution",
+        "weimarer-verfassung",
+        "stabilisierung",
+        "ende-weimar"
+      ],
+      "status": "implemented",
+      "evidence": "Compare participation, constitutional checks, mid-decade stability and the decisions that ended the republic."
+    },
+    {
+      "lb": 1,
+      "competence": "beurteilen am Beispiel der Novemberrevolution 1918 die Rolle des Volkes bei der Neugestaltung des Gemeinwesens.",
+      "lessons": [
+        "novemberrevolution"
+      ],
+      "status": "implemented",
+      "evidence": "Order the events and read the proclamation on the franchise. Assess the different aims of revolutionaries."
+    },
+    {
+      "lb": 1,
+      "competence": "werten die Weimarer Reichsverfassung aus, um sie im Hinblick auf Stärken und Schwächen zu beurteilen.",
+      "lessons": [
+        "weimarer-verfassung"
+      ],
+      "status": "implemented",
+      "evidence": "Read Article 48 alongside a diagram of institutional powers and evaluate the limits of parliamentary control."
+    },
+    {
+      "lb": 1,
+      "competence": "erfassen die Agitation extremer politischer Kräfte und die Inflation in den Krisenjahren bis 1923 als Bedrohung und Belastung für die junge Republik. Dabei berücksichtigen sie insbesondere die Situation in Bayern und den Hitler-Putsch.",
+      "lessons": [
+        "krisenjahr"
+      ],
+      "status": "implemented",
+      "evidence": "Explain hyperinflation and examine a Munich putsch leaflet as evidence of agitation."
+    },
+    {
+      "lb": 1,
+      "competence": "erschließen verschiedenartige Quellen, z. B. Wahlplakate, Karikaturen, Statistiken, mithilfe wesentlicher Kriterien aus einem bekannten Kriterienkatalog. Sie entwickeln dabei eigene Fragestellungen zu den Belastungsfaktoren der Republik wie z. B. zur Rolle der Justiz und präsentieren ihre Ergebnisse.",
+      "lessons": [
+        "krisenjahr",
+        "ende-weimar"
+      ],
+      "status": "supported",
+      "evidence": "Compare a leaflet, an election poster and voting figures. Plan an inquiry about judicial treatment; research and a classroom presentation use these prompts."
+    },
+    {
+      "lb": 1,
+      "competence": "erklären, welche innen- und außenpolitischen Faktoren die vorübergehende Stabilisierung in der Mitte der 1920er-Jahre begünstigten.",
+      "lessons": [
+        "stabilisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Relate currency reform, American credit, Locarno and membership of the League of Nations."
+    },
+    {
+      "lb": 1,
+      "competence": "beschreiben den Aufstieg der Nationalsozialisten und erkennen deren Gefährdungspotenzial für Staat und Gesellschaft. Sie untersuchen, inwiefern der Erfolg der Nationalsozialisten auch auf neue Methoden des Wahlkampfs zurückzuführen ist.",
+      "lessons": [
+        "ende-weimar"
+      ],
+      "status": "implemented",
+      "evidence": "Read a campaign poster and election data, then distinguish means of persuasion from evidence of actual influence."
+    },
+    {
+      "lb": 1,
+      "competence": "erklären das Scheitern der Weimarer Demokratie multikausal, indem sie anspruchsvolle Quellen und Darstellungen nutzen. Sie gewinnen einen eigenen Standpunkt zu der Frage, ob die Weimarer Republik „zum Scheitern verurteilt“ war.",
+      "lessons": [
+        "weimarer-verfassung",
+        "stabilisierung",
+        "ende-weimar"
+      ],
+      "status": "implemented",
+      "evidence": "Weigh long-term weaknesses, the economic crisis and appointments against the earlier period of stabilization."
+    },
+    {
+      "lb": 1,
+      "competence": "gliedern die Geschichte der Weimarer Republik mithilfe der Grundlegenden Daten 1918 Novemberrevolution, 1923 Krisenjahr, 1929 Weltwirtschaftskrise, 30. Januar 1933 Hitler Reichskanzler und verwenden die Grundlegenden Begriffe Weimarer Reichsverfassung bei der Beschreibung historischer Zusammenhänge.",
+      "lessons": [
+        "novemberrevolution",
+        "weimarer-verfassung",
+        "krisenjahr",
+        "ende-weimar"
+      ],
+      "status": "implemented",
+      "evidence": "Sequence the revolution, constitution, 1923 crisis and the path from the economic crisis to the appointment."
+    },
+    {
+      "lb": 2,
+      "competence": "erkennen den Wert des Engagements für unsere freiheitliche demokratische Grundordnung, indem sie sich mit Ideologie, Ausformung und Folgen des nationalsozialistischen Terrorregimes und dessen menschenverachtendem Charakter auseinandersetzen, u. a. im Rahmen einer historischen Exkursion zu einer Gedenkstätte für die Opfer des Nationalsozialismus.",
+      "lessons": [
+        "diktaturaufbau",
+        "dachau",
+        "shoa",
+        "widerstand"
+      ],
+      "status": "supported",
+      "evidence": "Use the Dachau material to prepare an inquiry into letters and censorship; a school-led memorial visit remains a separate activity."
+    },
+    {
+      "lb": 2,
+      "competence": "bewerten vor dem Hintergrund demokratischer Prinzipien Maßnahmen der Nationalsozialisten zu Machtausbau und Systemstabilisierung.",
+      "lessons": [
+        "diktaturaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "Connect a legislative excerpt and a sequence of measures to the dismantling of parliamentary control."
+    },
+    {
+      "lb": 2,
+      "competence": "stellen einen Zusammenhang zwischen NS-Ideologie und politischem Handeln her, indem sie verschiedene Bereiche der NS-Politik untersuchen.",
+      "lessons": [
+        "ns-propaganda",
+        "shoa",
+        "zweiter-weltkrieg"
+      ],
+      "status": "implemented",
+      "evidence": "Connect racial ideology with indoctrination, legal exclusion and occupation policies."
+    },
+    {
+      "lb": 2,
+      "competence": "beurteilen die Aussagekraft von Quellen der Alltagsgeschichte wie Briefen, Tagebucheinträgen oder Fotos, um Fragestellungen zum Lebensalltag im totalitären Staat zu entwickeln und diese zu beantworten. Dabei berücksichtigen sie regionale Aspekte und nutzen für die Recherche und Präsentation ihrer Ergebnisse auch digitale Medien.",
+      "lessons": [
+        "dachau"
+      ],
+      "status": "supported",
+      "evidence": "Study documented traces of censorship and compare plausible source perspectives; the learner plans research and presentation for class."
+    },
+    {
+      "lb": 2,
+      "competence": "analysieren nationalsozialistische Propaganda hinsichtlich ihrer Möglichkeiten zur Manipulation, indem sie z. B. Schulbuchtexte oder Filmausschnitte aus der Zeit des Nationalsozialismus auswerten.",
+      "lessons": [
+        "ns-propaganda"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret the use of classroom imagery in a historical publication linked from the Holocaust Encyclopedia."
+    },
+    {
+      "lb": 2,
+      "competence": "beurteilen die neue Dimension nationalsozialistischer Expansions- und Eroberungspolitik vor dem und im Zweiten Weltkrieg und berücksichtigen dabei insbesondere die Auswirkung auf die Zivilbevölkerung.",
+      "lessons": [
+        "zweiter-weltkrieg"
+      ],
+      "status": "implemented",
+      "evidence": "Sequence expansion into war and explain the consequences of occupation, forced labour and bombing for civilians."
+    },
+    {
+      "lb": 2,
+      "competence": "erkennen den menschenverachtenden Charakter der nationalsozialistischen Ideologie anhand der Entrechtung, Verfolgung und Ermordung der europäischen Juden sowie weiterer Bevölkerungsgruppen.",
+      "lessons": [
+        "shoa",
+        "dachau"
+      ],
+      "status": "implemented",
+      "evidence": "Distinguish discrimination, public violence and systematic murder, with attention to the people and groups persecuted."
+    },
+    {
+      "lb": 2,
+      "competence": "werten anspruchsvolle Quellen und Darstellungen zum Widerstand gegen das NS-Regime anhand wesentlicher Kriterien aus einem bekannten Kriterienkatalog aus, um Möglichkeiten und Grenzen des Widerstandes zu bestimmen.",
+      "lessons": [
+        "widerstand"
+      ],
+      "status": "implemented",
+      "evidence": "Use the sixth White Rose leaflet and contextual material on the July 1944 attempt to compare aims, risks and results."
+    },
+    {
+      "lb": 2,
+      "competence": "gliedern den historischen Zeitraum mithilfe der Grundlegenden Daten 9. November 1938 Novemberpogrome, 1939 – 1945 Zweiter Weltkrieg, 20. Juli 1944 Attentat auf Hitler, 8./9. Mai 1945 bedingungslose Kapitulation Deutschlands und erkennen die sinnstiftende Bedeutung von Daten für die Geschichtskultur.",
+      "lessons": [
+        "shoa",
+        "zweiter-weltkrieg",
+        "widerstand"
+      ],
+      "status": "implemented",
+      "evidence": "Relate the pogroms, the dates of the war, July 1944 and the European surrender to their contexts."
+    },
+    {
+      "lb": 2,
+      "competence": "verwenden die Grundlegenden Begriffe Nationalsozialismus, Antisemitismus, „Volksgemeinschaft“, „Ermächtigungsgesetz“, „Gleichschaltung“, „Nürnberger Gesetze“, Holocaust bzw. Shoa, Konzentrations- und Vernichtungslager bei der Beschreibung historischer Zusammenhänge.",
+      "lessons": [
+        "diktaturaufbau",
+        "ns-propaganda",
+        "shoa",
+        "dachau"
+      ],
+      "status": "implemented",
+      "evidence": "Apply the vocabulary to institutions, exclusion and the different functions of camps."
+    },
+    {
+      "lb": 3,
+      "competence": "erkennen Grund- und Menschenrechte als bedeutende Errungenschaft. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, insbesondere, um die Grund- und Menschenrechte als entscheidenden Teil des Wertekonsenses unserer Gesellschaft zu schätzen.",
+      "lessons": [
+        "menschenrechte-1776-1789",
+        "grundrechte-deutschland",
+        "rechte-durchsetzen"
+      ],
+      "status": "implemented",
+      "evidence": "Compare rights claims, legal guarantees and access to remedies across periods."
+    },
+    {
+      "lb": 3,
+      "competence": "charakterisieren die Stellung des Individuums in der Ständegesellschaft hinsichtlich zentraler Merkmale.",
+      "lessons": [
+        "menschenrechte-1776-1789"
+      ],
+      "status": "implemented",
+      "evidence": "Contrast status by birth and estate privileges with the newer language of equal rights."
+    },
+    {
+      "lb": 3,
+      "competence": "untersuchen selbständig anhand vorgegebener Ausschnitte die amerikanische Unabhängigkeitserklärung und die Menschenrechtserklärung von 1789 als Beispiele für die Wirkung aufklärerischen Denkens.",
+      "lessons": [
+        "menschenrechte-1776-1789"
+      ],
+      "status": "implemented",
+      "evidence": "Compare parallel translated excerpts and distinguish claimed rights from actual participation."
+    },
+    {
+      "lb": 3,
+      "competence": "bewerten anhand von knappen Ausschnitten aus Quellen die Bedeutung der Grund- und Menschenrechte in Deutschland seit 1871. Sie präsentieren ihre Ergebnisse in einer kurzen Argumentation.",
+      "lessons": [
+        "grundrechte-deutschland"
+      ],
+      "status": "supported",
+      "evidence": "Compare constitutional excerpts and draft a short argument; present and discuss the argument in class."
+    },
+    {
+      "lb": 3,
+      "competence": "erkennen die Bedeutung der UN-Menschenrechtscharta und der Europäischen Menschenrechtskonventionen und diskutieren die Probleme der Durchsetzung an einem aktuellen Beispiel.",
+      "lessons": [
+        "rechte-durchsetzen"
+      ],
+      "status": "supported",
+      "evidence": "Trace the European Court judgment on KlimaSeniorinnen from the Convention to measures and review. Use the linked evidence for a classroom discussion."
+    },
+    {
+      "lb": 3,
+      "competence": "wenden die Grundlegenden Daten 1776 amerikanische Unabhängigkeitserklärung, 1789 Französische Revolution, 1871 Reichsgründung, 1918 Novemberrevolution, 30. Januar 1933 Hitler Reichskanzler sowie die Grundlegenden Begriffe Monarchie, Stände, Adel, Bürger, Aufklärung, Menschenrechte, Verfassung, Parlament, Bürgertum, Liberalismus, Demokratie, Weimarer Verfassung, Nationalsozialismus, „Nürnberger Gesetze“ bei der Beschreibung historischer Zusammenhänge sicher an.",
+      "lessons": [
+        "menschenrechte-1776-1789",
+        "grundrechte-deutschland",
+        "diktaturaufbau",
+        "novemberrevolution"
+      ],
+      "status": "implemented",
+      "evidence": "Use a comparative view of 1776, 1789, 1871, 1918/19, 1933 and the ensuing changes to rights."
+    },
+    {
+      "lb": 4,
+      "competence": "erkennen, dass verschiedene Weichenstellungen der Siegermächte zur doppelten Staatsgründung 1949 führten. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um z. B. einzuschätzen, in welchem Ausmaß sich weltpolitische Rahmenbedingungen auf das Leben der Menschen auswirken können.",
+      "lessons": [
+        "potsdam-besatzung",
+        "staatsgruendungen"
+      ],
+      "status": "implemented",
+      "evidence": "Compare map views, trace international decisions and explain their impact on everyday life in West Berlin."
+    },
+    {
+      "lb": 4,
+      "competence": "erklären am Beispiel Bayerns die Situation der Menschen in Deutschland nach Kriegsende, indem sie unterschiedliche Einflussfaktoren berücksichtigen, z. B. die Deutschland-Politik der Siegermächte und die Versorgungsproblematik.",
+      "lessons": [
+        "bayern-neuanfang"
+      ],
+      "status": "implemented",
+      "evidence": "Explain shortages, housing pressure, the role of the US occupation and the Bavarian constitution."
+    },
+    {
+      "lb": 4,
+      "competence": "erkennen auch anhand von Quellen beispielsweise aus digitalen Angeboten Flucht und Vertreibung während und nach dem Zweiten Weltkrieg als drastischen Einschnitt in die Biografie der Betroffenen.",
+      "lessons": [
+        "bayern-neuanfang"
+      ],
+      "status": "implemented",
+      "evidence": "Use the Rehorik case from the Haus der Bayerischen Geschichte to explain loss and a new beginning."
+    },
+    {
+      "lb": 4,
+      "competence": "werten Geschichtskarten aus, um die territorialen Entwicklungen vom Zweiten Weltkrieg bis zur doppelten Staatsgründung zu erklären.",
+      "lessons": [
+        "potsdam-besatzung",
+        "staatsgruendungen"
+      ],
+      "status": "implemented",
+      "evidence": "Interpret occupation and sector maps before comparing the locations and jurisdictions of the new states."
+    },
+    {
+      "lb": 4,
+      "competence": "diskutieren unter Berücksichtigung kurz- und langfristiger Ursachen, ob die deutsche Teilung vor dem Hintergrund der Politik der Alliierten und deren Weltanschauung nach dem Zweiten Weltkrieg unausweichlich war.",
+      "lessons": [
+        "staatsgruendungen"
+      ],
+      "status": "implemented",
+      "evidence": "Draft a reasoned judgment about alternatives to partition for comparison or classroom discussion."
+    },
+    {
+      "lb": 4,
+      "competence": "erörtern in einer schlüssig aufgebauten Argumentation vor dem Hintergrund alliierter Politik und der Lebenssituation in Deutschland Kontinuität und Wandel nach 1945.",
+      "lessons": [
+        "bayern-neuanfang",
+        "staatsgruendungen"
+      ],
+      "status": "implemented",
+      "evidence": "Argue from an example of political change and an example of continuing hardship."
+    },
+    {
+      "lb": 4,
+      "competence": "wenden die Grundlegenden Daten und Begriffe 1946 Verfassung des Freistaats Bayern, 1949 Gründung der beiden deutschen Staaten, Potsdamer Konferenz, Flucht und Vertreibung, Entnazifizierung, Grundgesetz bei der Beschreibung historischer Zusammenhänge sicher an.",
+      "lessons": [
+        "potsdam-besatzung",
+        "bayern-neuanfang",
+        "staatsgruendungen"
+      ],
+      "status": "implemented",
+      "evidence": "Use the dates and concepts across the connected map, statehood and Bavaria tasks."
+    },
+    {
+      "lb": 5,
+      "competence": "erkennen, dass der Gegensatz der Supermächte USA und Sowjetunion und deren Weltanschauungen prägend für die internationale Politik in der zweiten Hälfte des 20. Jahrhunderts waren. Sie nutzen diese Erkenntnis zur Orientierung in Geschichte und Gegenwart, um das Ausmaß des Konfliktes für die Welt und die Menschheit einzuschätzen.",
+      "lessons": [
+        "blockbildung",
+        "kuba-krise",
+        "ostblock-umbruch"
+      ],
+      "status": "implemented",
+      "evidence": "Relate different conceptions of order, alliance systems and the risk of global escalation."
+    },
+    {
+      "lb": 5,
+      "competence": "erläutern die Folgen der Blockbildung für Deutschland und die Welt sowie die Auswirkungen des Kalten Kriegs auf die Menschen in verschiedenen Teilen der Welt.",
+      "lessons": [
+        "blockbildung",
+        "vietnam"
+      ],
+      "status": "implemented",
+      "evidence": "Compare everyday consequences in Germany and Korea and analyse the wider conflict in Vietnam."
+    },
+    {
+      "lb": 5,
+      "competence": "werten anspruchsvolle Quellen und Darstellungen zum Verlauf und zur Lösung der Kuba-Krise anhand wesentlicher Kriterien aus einem bekannten Kriterienkatalog aus, um Bereitschaft zu Diplomatie und Kompromissfähigkeit als ein entscheidendes Mittel zur Erhaltung des Friedens zu erkennen.",
+      "lessons": [
+        "kuba-krise"
+      ],
+      "status": "implemented",
+      "evidence": "Compare Kennedy and Khrushchev messages alongside published diplomatic context and explain the compromise."
+    },
+    {
+      "lb": 5,
+      "competence": "analysieren Bildquellen zum Vietnamkrieg, um den Einfluss der kritischen Berichterstattung auf den politischen Entscheidungsprozess zu erkennen.",
+      "lessons": [
+        "vietnam"
+      ],
+      "status": "implemented",
+      "evidence": "Compare a military image and an AP press image, then check chronology and decide what would establish a political effect."
+    },
+    {
+      "lb": 5,
+      "competence": "analysieren Geschichtskarten sowie Bild- und Textquellen z. B. aus digitalen Angeboten, um den Umbruch im Ostblock ab 1989/90 als Epochenwende erklären zu können.",
+      "lessons": [
+        "ostblock-umbruch"
+      ],
+      "status": "implemented",
+      "evidence": "Use two map views with a press photo, the New Forum appeal and a chronology to compare changes in several countries."
+    },
+    {
+      "lb": 5,
+      "competence": "erklären an einem Beispiel Folgen der Entkolonialisierung, um zu erkennen, dass bestimmte Auswirkungen bis heute sichtbar sind.",
+      "lessons": [
+        "entkolonialisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the 1947 Punjab boundary and the Kashmir line of control with primary archive and UN material."
+    },
+    {
+      "lb": 5,
+      "competence": "gliedern den Zeitraum des Kalten Kriegs selbständig anhand der Grundlegenden Daten 1961/62 Kuba-Krise, ab 1989/90 Umbruch im Ostblock und wenden die Grundlegenden Begriffe Adenauer, Westintegration, Deutsche Frage, Kalter Krieg, NATO, Entkolonialisierung bei der Beschreibung historischer Zusammenhänge sicher an.",
+      "lessons": [
+        "blockbildung",
+        "kuba-krise",
+        "ostblock-umbruch",
+        "entkolonialisierung"
+      ],
+      "status": "implemented",
+      "evidence": "Use key dates and terms in tasks about alliances, the Cuban Missile Crisis, the end of the blocs and partition."
+    }
+  ]
+}
