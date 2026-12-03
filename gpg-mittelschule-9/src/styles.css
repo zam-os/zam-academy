@@ -2698,3 +2698,20 @@ article[data-lb] .panel {
   :root:not([data-theme="light"]) .figure-svg .zone-dry { fill: #8f6b29; }
   :root:not([data-theme="light"]) .figure-svg .zone-ice { fill: #325e88; }
 }
+
+.geography-topics {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  margin-bottom: 1.5rem;
+}
+
+.hero .button {
+  text-decoration: none;
+}
+
+/* Keep neighbouring shapes visible when learners compare accession groups. */
+.figure-svg:has([data-part="eu-1951"].active) .eu-countries .land:not(.eu-core),
+.figure-svg:has([data-part="eu-west"].active) .eu-countries .land:not(.eu-west, .eu-brexit),
+.figure-svg:has([data-part="eu-east"].active) .eu-countries .land:not(.eu-east),
+.figure-svg:has([data-part="eu-brexit"].active) .eu-countries .land:not(.eu-brexit) {
+  opacity: 0.3;
+}

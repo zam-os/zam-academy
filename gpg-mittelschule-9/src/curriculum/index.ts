@@ -19,7 +19,11 @@ export const SOURCES: Source[] = outline.sources;
 export const CURRICULUM_URL = SOURCES[0].url;
 export const findLesson = (id: string) =>
   LESSONS.find((lesson) => lesson.id === id);
-export const lessonsForTrack = (track: TrackFilter): Lesson[] =>
-  track === "all"
-    ? LESSONS
-    : LESSONS.filter((lesson) => lesson.tracks.includes(track));
+export const GEOGRAPHY_AREA = 1;
+
+export const lessonsForTrack = (track: TrackFilter, area?: number): Lesson[] =>
+  LESSONS.filter(
+    (lesson) =>
+      (track === "all" || lesson.tracks.includes(track)) &&
+      (area === undefined || lesson.lb === area),
+  );
