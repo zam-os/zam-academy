@@ -209,6 +209,39 @@ describe("Grade 9 English curriculum and practice", () => {
 		);
 	});
 
+	it("keeps the four review corrections internally consistent", () => {
+		const presentPerfect = byId("e9-present-perfect");
+		expect(presentPerfect.tasks[1].model).toContain(
+			"Since March I have helped in a garden",
+		);
+		expect(presentPerfect.tasks[1].model).toContain(
+			"I have learned to organise tools for six months",
+		);
+		expect(presentPerfect.tasks[1].model).not.toContain(
+			"since March for six months",
+		);
+
+		const contrast = byId("e9-comment-adverbs").workshop.goals.find(
+			({ label }) => label === "Gegensatz",
+		);
+		expect(contrast).toMatchObject({
+			before: "The second bus arrived on time;",
+			answer: "However,",
+		});
+		expect(contrast?.after).toContain("missed the welcome talk");
+
+		const sound = byId("e9-dictionary-and-sound").workshop.goals.find(
+			({ label }) => label === "Lautschrift lesen",
+		);
+		expect(sound?.answer).toBe("the primary stress mark ˈ");
+		expect(sound?.explanation).toContain("IPA-Hauptbetonungszeichen");
+		expect(JSON.stringify(sound)).not.toContain("apostrophe mark");
+
+		const service = byId("e9-service-text-structure").tasks[2].model;
+		expect(service).toContain("The doors were still closed.");
+		expect(service).not.toContain("had not opened");
+	});
+
 	it("renders a real local table with bars and bases all evidence tasks on it", () => {
 		const lesson = byId("e9-infographic-evidence");
 		expect(lesson.dataTable).toEqual({

@@ -24,4 +24,4 @@ npm run build
 npm run package:zip
 ```
 
-Der Entwicklungsserver verwendet Port 5334. Die ZIP-Datei enthält ein eigenständiges `index.html`, das in einem aktuellen Browser direkt geöffnet werden kann.
+Der Entwicklungsserver verwendet Port 5336. Die ZIP-Datei enthält ein eigenständiges `index.html`, das in einem aktuellen Browser direkt geöffnet werden kann.

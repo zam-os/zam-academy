@@ -312,6 +312,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
+# Englisch 9 Mittelschule: cd englisch-mittelschule-9 (dev server on :5336)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)

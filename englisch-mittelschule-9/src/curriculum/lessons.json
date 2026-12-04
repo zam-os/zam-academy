@@ -1420,7 +1420,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Schreibe auf Englisch eine Erfahrung, eine Tätigkeit seit einem Startpunkt, eine Dauer und einen abgeschlossenen Besuch mit yesterday.",
-				"model": "I have visited two workplaces. I have helped in a garden since March for six months. Yesterday I asked about a training route.",
+				"model": "I have visited two workplaces. Since March I have helped in a garden, and I have learned to organise tools for six months. Yesterday I asked about a training route.",
 				"criteria": [
 					"Nutze present perfect für Erfahrung und Dauer.",
 					"Setze since vor den Startpunkt und for vor die Dauer.",
@@ -2042,7 +2042,7 @@
 				},
 				{
 					"label": "Gegensatz",
-					"before": "",
+					"before": "The second bus arrived on time;",
 					"after": "they missed the welcome talk.",
 					"options": [
 						"However,",
@@ -3788,7 +3788,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Schreibe aus Sicht eines fiktiven Teamleiters eine kurze Anfrage zu einem Sicherheitsproblem. Nenne Beobachtung, gewünschte zwei Informationen und Antwortfrist; schütze private Daten.",
-				"model": "Dear facilities team, the warning mat was wet when staff arrived today. The doors had not opened yet. Could you confirm where replacement signs are stored and who checks the entrance? No visitor details are included. Please reply before Friday so we can update the checklist.",
+				"model": "Dear facilities team, the warning mat was wet when staff arrived today. The doors were still closed. Could you confirm where replacement signs are stored and who checks the entrance? No visitor details are included. Please reply before Friday so we can update the checklist.",
 				"criteria": [
 					"Formuliere einen klaren Zweck.",
 					"Stelle zwei konkrete Informationsfragen.",
@@ -4184,12 +4184,12 @@
 					"before": "The final stressed part of /ˌæplɪˈkeɪʃn/ comes after",
 					"after": ".",
 					"options": [
-						"the apostrophe mark ˈ",
+						"the primary stress mark ˈ",
 						"the first vowel only",
 						"the final n always"
 					],
-					"answer": "the apostrophe mark ˈ",
-					"explanation": "Das Zeichen markiert die betonte Silbe."
+					"answer": "the primary stress mark ˈ",
+					"explanation": "U+02C8 ist das IPA-Hauptbetonungszeichen; es steht vor der betonten Silbe."
 				}
 			]
 		},
