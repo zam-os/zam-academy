@@ -60,6 +60,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physics 8 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-8/`](physik-gymnasium-8/) | Built by Pages on merge | `zam-academy:physik-gymnasium-8` |
 | Physik 9 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-9/`](physik-gymnasium-9/) | Built by Pages on merge | `zam-academy:physik-gymnasium-9` |
 | Chemie 8 Gymnasium (LehrplanPLUS Bayern, NTG mit Profilbereich) | [`chemie-gymnasium-8/`](chemie-gymnasium-8/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-8` |
+| Chemie 9 Gymnasium (LehrplanPLUS Bayern, NTG LB 1–5 sowie HG–SWG LB 1, 5, 6) | [`chemie-gymnasium-9/`](chemie-gymnasium-9/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-9` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
@@ -131,6 +132,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | French 8 Realschule (Bavaria, IIIa) | [`franzoesisch-realschule-8/`](franzoesisch-realschule-8/) | Published by Pages on merge | `zam-academy:franzoesisch-realschule-8` |
 | Deutsch 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`deutsch-mittelschule-7/`](deutsch-mittelschule-7/) | https://academy.zam-os.org/deutsch-mittelschule-7/ | `zam-academy:deutsch-mittelschule-7` |
 | Deutsch 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`deutsch-mittelschule-8/`](deutsch-mittelschule-8/) | https://academy.zam-os.org/deutsch-mittelschule-8/ | `zam-academy:deutsch-mittelschule-8` |
+| German 9 Mittelschule (Bavarian LehrplanPLUS, R9 and M9; [coverage](docs/deutsch-mittelschule-9-coverage.md)) | [`deutsch-mittelschule-9/`](deutsch-mittelschule-9/) | Built by Pages on merge | `zam-academy:deutsch-mittelschule-9` |
 | Geschichte/Politik/Geographie 5 Mittelschule (LehrplanPLUS Bayern) | [`gpg-mittelschule-5/`](gpg-mittelschule-5/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-5` |
 | Geschichte/Politik/Geographie 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-8/`](gpg-mittelschule-8/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-8` |
 | Geschichte/Politik/Geographie 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-9/`](gpg-mittelschule-9/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-9` |
@@ -145,9 +147,11 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
+| Informatik 9 Mittelschule (LehrplanPLUS Bayern, R9 und M9) | [`informatik-mittelschule-9/`](informatik-mittelschule-9/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-9` |
 | Geschichte 6 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-6/`](geschichte-gymnasium-6/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-6` |
 | Geschichte 7 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-7/`](geschichte-gymnasium-7/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-7` |
 | History 8 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-8/`](geschichte-gymnasium-8/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-8` |
+| History 9 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-9/`](geschichte-gymnasium-9/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-9` |
 | Wirtschaft und Beruf 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse R7 und M-Zug M7) | [`wirtschaft-mittelschule-7/`](wirtschaft-mittelschule-7/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-7` |
 | Wirtschaft und Beruf 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse R8 und M-Zug M8) | [`wirtschaft-mittelschule-8/`](wirtschaft-mittelschule-8/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-8` |
 | Politik und Gesellschaft 8 Gymnasium (SWG, LehrplanPLUS Bayern) | [`politik-gymnasium-8/`](politik-gymnasium-8/) | Built by Pages on merge | `zam-academy:politik-gymnasium-8` |
@@ -232,6 +236,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physics 8 Gymnasium: cd physik-gymnasium-8 (dev server on :5305)
 # Physik 9 Gymnasium: cd physik-gymnasium-9 (dev server on :5323)
 # Chemie 8 Gymnasium: cd chemie-gymnasium-8 (dev server on :5307)
+# Chemie 9 Gymnasium: cd chemie-gymnasium-9 (dev server on :5331)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
@@ -245,6 +250,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 8 Mittelschule: cd mathematik-mittelschule-8 (dev server on :5233)
 # Deutsch 7 Mittelschule: cd deutsch-mittelschule-7 (dev server on :5234)
 # Deutsch 8 Mittelschule: cd deutsch-mittelschule-8 (dev server on :5235)
+# German 9 Mittelschule: cd deutsch-mittelschule-9 (dev server on :5334)
 # Mathematics 9 Mittelschule: cd mathematik-mittelschule-9 (dev server on :5236)
 # Mathematics 10 Mittelschule: cd mathematik-mittelschule-10 (dev server on :5237)
 # Biologie 5 Realschule: cd biologie-realschule-5 (dev server on :5238)
@@ -309,6 +315,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
+# Informatik 9 Mittelschule: cd informatik-mittelschule-9 (dev server on :5333)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
 # Grade 8 Biology Gymnasium: cd biologie-gymnasium-8 (dev server on :5313)
 # Geography 7 Gymnasium: cd geographie-gymnasium-7 (dev server on :5274)
@@ -316,6 +323,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte 6 Gymnasium: cd geschichte-gymnasium-6 (dev server on :5259)
 # Geschichte 7 Gymnasium: cd geschichte-gymnasium-7 (dev server on :5290)
 # History 8 Gymnasium: cd geschichte-gymnasium-8 (dev server on :5301)
+# History 9 Gymnasium: cd geschichte-gymnasium-9 (dev server on :5332)
 # Politik und Gesellschaft 8 Gymnasium: cd politik-gymnasium-8 (dev server on :5293)
 # Politik und Gesellschaft 9 Gymnasium: cd politik-gymnasium-9 (dev server on :5324)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)

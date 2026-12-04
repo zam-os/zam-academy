@@ -1370,7 +1370,7 @@
     {
       "id": "mathematik-realschule-7",
       "app": "mathematik-realschule-7",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Mathematik 7",
       "fach": "mathematik",
       "grade": 7,
@@ -1511,6 +1511,27 @@
       "lang": ["de"],
       "gebiete": ["Wie Chemiker denken und arbeiten", "Stoffe und ihre Eigenschaften", "Chemische Reaktion", "Chemische Verbindungen und ihre Eigenschaften"],
       "desc": "Chemie 8 im NTG in 39 Lektionen: Stoffe, Gemische und Trennverfahren, Gasnachweise und Gehalt, Energie bei Reaktionen, Daltons Atome, Avogadro und Atommassen, Stoffumsatz und Energieträger, Metalle, Salze, Ionennachweise und Kern-Hülle-Modell. Mit farbigen Modellen, Modellversuchen und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "chemie-gymnasium-9",
+      "app": "chemie-gymnasium-9",
+      "version": "0.0",
+      "title": "Chemie 9",
+      "fach": "chemie",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "NTG (LB 1–5) sowie HG, SG, MuG, WWG, SWG (LB 1, 5, 6)",
+      "lessons": 35,
+      "cards": 105,
+      "lang": ["de"],
+      "gebiete": [
+        "Wie Chemiker denken und arbeiten",
+        "Atombau und gekürztes Periodensystem",
+        "Donator-Akzeptor-Konzept: Elektronenübergänge",
+        "Moleküle und Kohlenwasserstoffe",
+        "Wechselwirkungskonzept und Stoffeigenschaften"
+      ],
+      "desc": "Chemie 9 im NTG (LB 1–5 inkl. Profilbereich in 35 Lektionen) sowie in HG, SG, MuG, WWG und SWG (10 Pflichtlektionen zu Berufsfeldern, Atombau/PSE und Elektronenübergängen; LB 2–4 im Paket Chemie 8): Ionisierungsenergie, Linienspektren, Isotope, Elektrolyse, Gitterenergie, Batterien und Akkus, Orbital-, Valenzstrich- und EPA-Modell, Kohlenwasserstoffe mit E/Z-Isomerie, Elektronegativität, Dipole, funktionelle Gruppen, zwischenmolekulare Kräfte, Wasser und Salzlösen. Mit 35 interaktiven Schaubildern, 35 Laboren und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
     },
     {
       "id": "physik-gymnasium-11",
@@ -2575,6 +2596,28 @@
       "desc": "37 Textwerkstätten für Regelklasse und M-Zug zu Bewerbung, Referat, Erörterung, Protokoll, Konjunktiv und Satzgefügen auf zwei Niveaus. Ganzschriften, echte Gespräche und eigene Recherchen ergänzen die App. LehrplanPLUS Bayern."
     },
     {
+      "id": "deutsch-mittelschule-9",
+      "app": "deutsch-mittelschule-9",
+      "version": "0.0",
+      "title": "Deutsch 9",
+      "fach": "deutsch",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse und M-Zug",
+      "lessons": 35,
+      "cards": 70,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen, Literatur und Medien",
+        "Schreiben",
+        "Sprachgebrauch und Sprache"
+      ],
+      "desc": "35 Lektionen für Regelklasse und M-Zug mit Hörtexten, Schaubildern, Textvergleich, Erörterung und Rechtschreibung. Zwei Aufgabenstufen, Musterlösungen und 70 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "gpg-mittelschule-5",
       "app": "gpg-mittelschule-5",
       "version": "0.0",
@@ -2867,6 +2910,29 @@
       "desc": "25 Lektionen zum langen 19. Jahrhundert mit Quellenwerkstätten, Kartenvergleichen, Zeitleisten, Schaubildern und 75 ZAM-Lernkarten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "geschichte-gymnasium-9",
+      "app": "geschichte-gymnasium-9",
+      "version": "0.0",
+      "title": "Geschichte 9",
+      "fach": "geschichte",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 22,
+      "cards": 66,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Weimarer Republik – die erste deutsche Demokratie",
+        "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+        "Rechte des Menschen gestern und heute (Längsschnitt)",
+        "Deutschland und die Siegermächte 1945–1949",
+        "Weltpolitik im Kalten Krieg"
+      ],
+      "desc": "22 Lektionen zum kurzen 20. Jahrhundert mit Quellenwerkstätten, Kartenvergleichen, Zeitleisten und 66 ZAM-Lernkarten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "informatik-mittelschule-6",
       "app": "informatik-mittelschule-6",
       "version": "0.0",
@@ -2905,6 +2971,27 @@
         "Programmieren"
       ],
       "desc": "12 Lektionen für R7 und M7: Nachrichten sicher austauschen, Rasterbilder und Vektorformen bearbeiten und einen Rover mit Sequenzen, Bedingungen, Schleifen und Variablen programmieren. Interaktive Werkstätten, geführte und Transferaufgaben sowie 36 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-mittelschule-9",
+      "app": "informatik-mittelschule-9",
+      "version": "0.0",
+      "title": "Informatik 9",
+      "fach": "informatik",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse (R9) und Mittlere-Reife-Klasse (M9)",
+      "lessons": 12,
+      "cards": 36,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Digitaler Informationsaustausch",
+        "Datenverarbeitung",
+        "Programmieren"
+      ],
+      "desc": "12 Lektionen für R9 und M9 mit dreiteiligen Entdeckerbildern und Live-SVG-Werkstätten: lokale Netzwerke (Router, Switch, Accesspoint), IP-Adressen ohne Subnetz, vermeintliche Anonymität, DNS/HTTP/HTTPS, Tabellenfunktionen (SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL, WENN) und Diagramme sowie Objekte, Variablen, Teilmethoden und Spieltests. Zwei Aufgabenniveaus und 36 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
       "id": "deutsch-gymnasium-7",
