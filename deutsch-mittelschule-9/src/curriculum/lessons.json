@@ -258,7 +258,7 @@
 			},
 			"2": {
 				"prompt": "Plane eine kurze Ansprache an die Schulleitung für einen zusätzlichen Termin. Gib an, wo eine Folie und eine Sprechpause helfen, und formuliere eine Feedbackfrage.",
-				"model": "„Wie bekommen wir mehr Räder wieder fit?“ Die Folie zeigt die zwölf Reparaturen und die Abweisungen getrennt. Nach der Zahl pausiere ich. „Bitte ermöglicht vier Wochen lang einen zweiten Termin.“ Feedbackfrage: War der Übergang vom Beleg zur Bitte verständlich?",
+				"model": "„Wie bekommen wir mehr Räder wieder fit?“ Meine Folie zeigt die zwölf Reparaturen im November. Nach der Zahl pausiere ich. „Bitte ermöglichen Sie vier Wochen lang einen zweiten Termin, damit mehr Jugendliche ihre Räder reparieren können.“ Feedbackfrage: War der Übergang vom Beleg zur Bitte verständlich?",
 				"criteria": [
 					"Mein Appell nennt eine Handlung und ihren Grund.",
 					"Ich platziere Folie und Pause gezielt.",
@@ -695,12 +695,12 @@
 		"lehrplan": "D9 LB 2.1 (R/M)",
 		"tasks": {
 			"1": {
-				"prompt": "Schreibe einen Satz zur Gesamtzahl und einen zur täglichen Öffnungsdauer. Tipp: Vergleiche Donnerstag und Freitag.",
-				"model": "Am Donnerstag wurden neun Hilfen geleistet, am Freitag sechs. Donnerstag war zwei Stunden geöffnet, Freitag nur eine.",
+				"prompt": "Zeichne drei beschriftete Balken für die Hilfen je Termin. Du kannst im Entwurf pro Hilfe ein ■ setzen. Beschreibe anschließend, was beim Vergleich von Donnerstag und Freitag wegen der verschiedenen Öffnungszeiten auffällt.",
+				"model": "Hilfen je Termin (ein ■ steht für eine Hilfe)\nDienstag\n■■■■\nDonnerstag\n■■■■■■■■■\nFreitag\n■■■■■■\n\nDer längste Balken zeigt neun Hilfen am Donnerstag. Die Werkstatt war an diesem Tag zwei Stunden geöffnet, am Freitag für sechs Hilfen nur eine. Die Balken zeigen hier die Gesamtmengen; für Hilfen je Stunde muss ich die jeweilige Öffnungsdauer einrechnen.",
 				"criteria": [
-					"Ich nenne beide richtigen Werte.",
-					"Ich gebe die richtige Dauer an.",
-					"Ich trenne Menge und Öffnungsdauer."
+					"Ich zeichne drei vergleichbar skalierte Balken.",
+					"Ich beschrifte Termine und Einheit.",
+					"Ich erkläre, welche Öffnungsdauer den Vergleich beeinflusst."
 				]
 			},
 			"2": {
@@ -971,11 +971,11 @@
 				]
 			},
 			"2": {
-				"prompt": "Erfinde zu „Ich sage es jetzt“ einen Mini-Dialog, in dem das Zögern durch Wiederholung sichtbar wird. Vergleiche seine Wirkung mit einem Vers, in dem du dieselbe Situation durch einen Zeilensprung darstellst.",
-				"model": "Drama: NIA: „Ich sage es … ich sage es jetzt.“ Gedicht: „Ich sage es / jetzt.“ Die Wiederholung macht den neuen Anlauf hörbar. Der Zeilensprung gibt „jetzt“ eine eigene Zeile und hebt den Entschluss hervor.",
+				"prompt": "Erfinde zu „Ich sage es jetzt“ einen Mini-Dialog, in dem das Zögern durch Wiederholung hörbar wird. Vergleiche seine Wirkung mit zwei Verszeilen, in denen du dieselbe Situation durch einen Zeilensprung darstellst.",
+				"model": "Drama:\nNIA: „Ich sage es … ich sage es jetzt.“\nMIRA: „Ich höre dir zu.“\n\nGedicht:\n„Ich sage es\njetzt.“\n\nDie Wiederholung macht den neuen Anlauf hörbar. Der Zeilensprung gibt „jetzt“ eine eigene Zeile und hebt den Entschluss hervor.",
 				"criteria": [
 					"Mein Dialog nutzt Wiederholung bewusst.",
-					"Mein Vers enthält einen Zeilensprung.",
+					"Meine beiden Verszeilen sind durch einen Zeilensprung verbunden.",
 					"Ich vergleiche die Wirkungen am Wortlaut."
 				]
 			}
@@ -2033,8 +2033,8 @@
 				]
 			},
 			"2": {
-				"prompt": "Dein Team braucht für seine Projektmappe eine Materialspende. Entwirf Betreff, Anliegen und Abschluss eines kurzen Geschäftsbriefs an einen Betrieb und plane einen geeigneten Ablagebeleg.",
-				"model": "Betreff: Anfrage zu Werkzeug für das Schulprojekt. Sehr geehrte Damen und Herren, könnten Sie uns bis zum 18. Mai drei gebrauchte Maulschlüssel für die Fahrradwerkstatt überlassen? Gern erläutern wir Ihnen unseren Projektplan. Mit freundlichen Grüßen, das Projektteam. In der Mappe dokumentieren wir Anfrage, Versanddatum und Rückmeldung.",
+				"prompt": "Dein Team braucht für ein Schulprojekt eine Materialspende. Entwirf Betreff, Anliegen und Abschluss eines kurzen Geschäftsbriefs an einen Betrieb. Plane, welchen Beleg du in der Projektmappe ablegst.",
+				"model": "Betreff: Anfrage zu Werkzeug für das Schulprojekt\n\nSehr geehrte Damen und Herren,\n\nkönnten Sie uns bis zum 18. Mai drei gebrauchte Maulschlüssel für die Fahrradwerkstatt überlassen? Gern erläutern wir Ihnen unseren Projektplan.\n\nMit freundlichen Grüßen\nLara Koch für das Projektteam\n\nFür die Projektmappe: Anfrage, Versanddatum und Rückmeldung dokumentieren.",
 				"criteria": [
 					"Mein Anliegen ist konkret und höflich.",
 					"Das Medium passt zum Empfänger.",
@@ -2309,7 +2309,8 @@
 					"Mein Vergleich hält Textsorte und Situation möglichst konstant."
 				]
 			}
-		}
+		},
+		"extension": "Suche zwei datierte Texte derselben Sorte, etwa zwei private Briefe aus verschiedenen Zeiten. Vergleiche Anrede und Schreibung und prüfe in einer sprachgeschichtlichen Quelle, welche Unterschiede auch außerhalb deiner beiden Beispiele belegt sind."
 	},
 	{
 		"id": "ironie-und-personifikation",

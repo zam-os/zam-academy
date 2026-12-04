@@ -17,7 +17,7 @@ allocation for individual learning areas.
 | LB 4 Language | 19 | 18 | Adjust register, analyse sentence structure, report speech and justify spelling. R9 adds a capitalization lesson and M9 adds street names and line breaks. |
 
 [`coverage.json`](../deutsch-mittelschule-9/coverage.json) maps all 63 R9 and
-64 M9 expectations. It marks 29 rows per track as supported. These provide
+64 M9 expectations. It marks 31 R9 and 32 M9 rows as supported. These provide
 materials, prompts or criteria for work that still requires classroom or
 independent practice. Examples include audience feedback, a real performance,
 independent research, complete youth novel reading, media production in
