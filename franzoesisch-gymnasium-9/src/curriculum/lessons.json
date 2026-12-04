@@ -11,7 +11,7 @@
 			"4"
 		],
 		"paragraphs": [
-			"Während das futur proche (aller + Infinitiv) aus der Unterstufe oft nahe oder bereits festgelegte Pläne beschreibt, drückt das futur simple Vorhersagen, feste Absichten für die fernere Zukunft und logische Folgen aus. Du erkennst dabei sofort die Systematik: Wie im Englischen will + Infinitiv nutzt das Französische den ganzen Infinitiv als Zukunftsstamm (le radical du futur).",
+			"Während das futur proche (aller + Infinitiv) aus der Unterstufe oft nahe oder bereits festgelegte Pläne beschreibt, drückt das futur simple Vorhersagen, feste Absichten für die fernere Zukunft und logische Folgen aus. Ähnlich wie beim englischen will-future drückst du damit Zukünftiges aus — nur dass das Französische kein Hilfsverb voranstellt, sondern die Zukunfts-Endungen direkt an den Infinitiv als Stamm (le radical du futur) anhängt.",
 			"An den Infinitiv hängst du immer dieselben sechs Endungen, die aus dem Präsens von avoir stammen: -ai, -as, -a, -ons, -ez, -ont. Beispiele: « Demain, je parlerai à mon professeur. » · « Nous finirons ce projet vendredi. » Bei Verben auf -re fällt das stumme Endungs-e vor der Endung weg: prendre wird zu « je prendrai », répondre zu « il répondra ». Bei Verben auf -oyer oder -uyer wird y vor stummem e zu i (j’emploierai), und Verben wie appeler oder acheter passen den Stammvokal wie im Präsens an (j’appellerai, j’achèterai)."
 		],
 		"material": "Dans trois mois, je passerai mon stage dans une entreprise à Lyon. J’observerai le travail d’une équipe de design et je prendrai des notes chaque jour. Le vendredi, nous présenterons nos résultats devant la classe et nous répondrons aux questions.",
@@ -173,7 +173,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Entwirf eine kurze E-Mail (5–6 Sätze) an eine französische Austauschpartnerin über die gemeinsame Projektwoche. Verwende mindestens fünf verschiedene unregelmäßige Zukunftsstämme.",
-				"model": "Chère Camille, pendant la semaine de projet, tu verras d’abord notre lycée et tu auras un emploi du temps spécial. Mardi, nous irons à l’hôtel de ville où le maire viendra nous saluer. Vous pourrez aussi interviewer des élèves de neuvième. Pour le bilan final, il faudra préparer trois diapositives et nous ferons une petite fête le vendredi.",
+				"model": "Chère Camille, pendant la semaine de projet, tu verras d’abord notre lycée et tu auras un emploi du temps spécial. Mardi, nous irons à l’hôtel de ville où le maire viendra nous saluer. Vous pourrez aussi interviewer des élèves de troisième. Pour le bilan final, il faudra préparer trois diapositives et nous ferons une petite fête le vendredi.",
 				"criteria": [
 					"E-Mail-Anrede und zusammenhängender Text eingehalten",
 					"Mindestens fünf verschiedene unregelmäßige Zukunftsstämme korrekt genutzt",
@@ -464,7 +464,7 @@
 		],
 		"paragraphs": [
 			"Bei der Sprachmittlung (la médiation) übersetzt du nicht Wort für Wort, sondern gibst für deine französische Gesprächspartnerin oder deinen Partner genau die Informationen weiter, die für sie wichtig sind. Gerade bei Schule, Ausbildung und Praktikum gibt es Begriffe wie „Schülerbetriebspraktikum“ oder „Bewerbungsschreiben“, für die du flexible Umschreibungen brauchst.",
-			"So klappt die Umschreibung sicher: Nenne zuerst das Wesentliche (wer, was, wann, wo?), ersetze deutsche Schul- und Berufsbegriffe durch verständliche französische Erklärungen (z. B. « une semaine d’observation en entreprise pour les élèves de neuvième » statt eines Kunstworts) und achte auf den Adressaten (duzt du eine Gleichaltrige oder siezt du eine Praktikumsbetreuerin?). Im Gespräch fasst du längere Redebeiträge knapp und logisch zusammen."
+			"So klappt die Umschreibung sicher: Nenne zuerst das Wesentliche (wer, was, wann, wo?), ersetze deutsche Schul- und Berufsbegriffe durch verständliche französische Erklärungen (z. B. « une semaine d’observation en entreprise en classe de troisième (9e année) » statt eines Kunstworts) und achte auf den Adressaten (duzt du eine Gleichaltrige oder siezt du eine Praktikumsbetreuerin?). Im Gespräch fasst du längere Redebeiträge knapp und logisch zusammen."
 		],
 		"material": "Berufsberater im Gespräch mit Jonas (9. Klasse): „In der neunten Klasse machen viele Schülerinnen und Schüler im März ein einwöchiges Betriebspraktikum. Du bewirbst dich zuerst mit einem kurzen Lebenslauf und einem Anschreiben bei einem Betrieb in deiner Nähe. Wenn du dich für Umwelttechnik interessierst, frag am besten rechtzeitig nach, ob dort Praktikumsplätze frei sind, und notiere danach deine Erfahrungen für einen kurzen Bericht.“",
 		"materialLabel": "Ausgangstext · deutsches Gespräch (für Sprachmittlung ins Französische)",
@@ -508,7 +508,7 @@
 			"1": {
 				"language": "fr",
 				"prompt": "Deine französische Austauschpartnerin fragt dich, wie ein Praktikum in der 9. Klasse bei euch abläuft. Gib ihr in 4 französischen Sätzen die wichtigsten Infos aus dem deutschen Gespräch weiter.",
-				"model": "En neuvième classe, nous faisons souvent un stage d’une semaine dans une entreprise en mars. Pour cela, il faut d’abord écrire une courte lettre de motivation et préparer un CV. Si un domaine comme les énergies renouvelables t’intéresse, tu dois demander assez tôt s’il reste une place. À la fin du stage, on rédige un petit rapport avec ses expériences.",
+				"model": "En classe de troisième (en 9e année en Allemagne), nous faisons souvent un stage d’une semaine dans une entreprise en mars. Pour cela, il faut d’abord écrire une courte lettre de motivation et préparer un CV. Si un domaine comme les énergies renouvelables t’intéresse, tu dois demander assez tôt s’il reste une place. À la fin du stage, on rédige un petit rapport avec ses expériences.",
 				"criteria": [
 					"Zeitpunkt und Dauer (März, eine Woche im Betrieb) sinngemäß genannt",
 					"Bewerbungsunterlagen (Anschreiben / Lebenslauf) verständlich erklärt",
@@ -518,7 +518,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Du hilfst im Berufsberatungszentrum einer französischen Schülerin. Erkläre ihr in 5–6 Sätzen (auf Französisch, per Sie oder höflich neutral) die Schritte von der Bewerbung bis zur Auswertung, und umschreibe auch den Begriff „Berufsberater“.",
-				"model": "En Allemagne, un conseiller qui aide les jeunes à choisir un métier explique comment préparer un stage en neuvième. D’abord, l’élève cherche une entreprise près de chez lui et demande assez tôt s’il y a des places disponibles. Ensuite, il envoie un CV et une lettre pour expliquer sa motivation. Pendant cette semaine en mars, il observe le travail quotidien des employés. Enfin, il prend des notes pour présenter son expérience en classe.",
+				"model": "En Allemagne, un conseiller qui aide les jeunes à choisir un métier explique comment préparer un stage en classe de troisième (9e année). D’abord, l’élève cherche une entreprise près de chez lui et demande assez tôt s’il y a des places disponibles. Ensuite, il envoie un CV et une lettre pour expliquer sa motivation. Pendant cette semaine en mars, il observe le travail quotidien des employés. Enfin, il prend des notes pour présenter son expérience en classe.",
 				"criteria": [
 					"Alle Kernschritte aus dem Ausgangstext vollständig und logisch gemittelt",
 					"Deutsche Spezialbegriffe wie Berufsberater oder Betriebspraktikum umschrieben",
@@ -1150,12 +1150,12 @@
 		"quiz": {
 			"optionLanguage": "fr",
 			"question": "Welche Schlussformel passt zu einer formellen E-Mail an einen Praktikumsbetrieb (vous)?",
-			"answer": "Veuillez agréer, Madame, mes salutations distinguées. / Cordialement,",
+			"answer": "Cordialement,",
 			"wrong": [
-				"Bisous et à tout à l’heure !",
-				"Salut mon pote, écris vite !"
+				"Bien à toi,",
+				"Amitiés,"
 			],
-			"explanation": "An unbekannte Erwachsene oder Betriebe schreibt man höflich « Cordialement » (oder noch förmlicher « Je vous prie d’agréer… »)."
+			"explanation": "An unbekannte Erwachsene oder Praktikumsbetriebe schreibst du im höflichen vous-Register « Cordialement, » (oder « Bien à vous, »). « Bien à toi, » nutzt das falsche Pronomen (tu) und « Amitiés, » gehört zu persönlichen Nachrichten an Freunde."
 		},
 		"takeaway": "In Beratungs-Mails verbindest du Reaktion, klare Bedingungen (si + présent / imparfait) und Ratschläge im conditionnel — Anrede und Schlussformel richten sich nach dem Adressaten.",
 		"practice": [
@@ -1366,7 +1366,7 @@
 			"Um nicht ständig denselben Ort oder dasselbe Thema zu wiederholen, benutzt das Französische das Adverbialpronomen « y » (ähnlich wie im Deutschen „dort“, „dorthin“, „daran“, „darüber“). Es ersetzt erstens jede Ortsangabe mit einer Ortspräposition wie à, dans, en, sur, sous oder chez (« Tu vas au stade ? — Oui, j’y vais », « Elle habite en Suisse ? — Oui, elle y habite »). Ausnahme: Kommt der Ort mit de vor („von dort“), nimmst du stattdessen en.",
 			"Zweitens ersetzt y Sachergänzungen und Ideen nach Verben mit der Präposition à, zum Beispiel penser à qc, réfléchir à qc, s’intéresser à qc oder participer à qc (« Tu penses à ton avenir ? — Oui, j’y pense »). Achtung: Geht es um eine Person mit à (parler à ma cousine), ersetzt du die Person durch lui oder leur (« Je lui parle »), niemals durch y! Im Satz steht y direkt vor dem konjugierten Verb oder — bei einem Infinitivgefüge — direkt vor dem Infinitiv (« Je vais y réfléchir », « Elle n’y est pas allée »)."
 		],
-		"material": "— Tu as déjà visité le château de Versailles ?\n— Non, je n’y suis pas encore allé, mais j’y irai avec ma classe en mai.\n— Et tu t’intéresses à l’histoire de cette époque ?\n— Oui, je m’y intéresse beaucoup et je vais y préparer un exposé.",
+		"material": "— Tu as déjà visité le château de Versailles ?\n— Non, je n’y suis pas encore allé, mais j’y irai avec ma classe en mai.\n— Et tu t’intéresses à l’histoire de cette époque ?\n— Oui, je m’y intéresse beaucoup et je vais préparer un exposé sur ce sujet.",
 		"materialLabel": "Kurzer Dialog · eigenes Übungsmaterial (Wiederholungen mit y vermeiden)",
 		"materialLanguage": "fr",
 		"sourceIds": [
@@ -1746,7 +1746,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Fasse die Planung für einen Schulaustausch-Abend in 5–6 Sätzen zusammen und verwende dabei chaque, chacun(e), quelques, plusieurs und la plupart des.",
-				"model": "Pour la soirée d’accueil, chaque famille prépare un plat typique. Quelques élèves de neuvième présentent un diaporama sur Munich et ses monuments. Plusieurs invités suisses ont aussi apporté des chansons. Comme nous avons préparé des jeux en petits groupes, chacun participe facilement aux échanges. La plupart des participants restent jusqu’à vingt et une heures et gardent de bons souvenirs.",
+				"model": "Pour la soirée d’accueil, chaque famille prépare un plat typique. Quelques élèves de troisième présentent un diaporama sur Munich et ses monuments. Plusieurs invités suisses ont aussi apporté des chansons. Comme nous avons préparé des jeux en petits groupes, chacun participe facilement aux échanges. La plupart des participants restent jusqu’à vingt et une heures et gardent de bons souvenirs.",
 				"criteria": [
 					"Alle fünf vorgegebenen Indefinita grammatisch richtig eingesetzt",
 					"Unterschied zwischen Begleiter vor dem Nomen und alleinstehendem Pronomen sauber beachtet",
@@ -1857,7 +1857,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Schreib einen kurzen Vergleich (5–6 Sätze) zwischen den Freizeitinteressen in zwei Schulklassen und verwende dabei mindestens vier verschiedene Formen (z. B. toutes, tous als Pronomen, certaines, différents vor einem Nomen, tout le monde).",
-				"model": "Dans nos deux classes de neuvième, tout le monde n’a pas les mêmes goûts après les cours. Certains élèves jouent dans un club sportif, tandis que certaines préfèrent le théâtre ou la musique. Toutes les activités proposées au lycée ont du succès cette année. Pendant la semaine de projet, nous avons testé différents ateliers, et tous ont beaucoup plu aux participants.",
+				"model": "Dans nos deux classes de troisième, tout le monde n’a pas les mêmes goûts après les cours. Certains élèves jouent dans un club sportif, tandis que certaines préfèrent le théâtre ou la musique. Toutes les activités proposées au lycée ont du succès cette année. Pendant la semaine de projet, nous avons testé différents ateliers, et tous ont beaucoup plu aux participants.",
 				"criteria": [
 					"Mindestens vier Formen (u. a. feminin Plural und Pronomen tous) treffend eingesetzt",
 					"Bedeutungsunterschied und Artikellosigkeit vor dem Nomen sauber eingehalten",
@@ -1869,7 +1869,7 @@
 			"kind": "sentence",
 			"goals": [
 				{
-					"label": "tout angleichen (f. Sg.)",
+					"label": "tout angleichen (m. Sg.)",
 					"before": "Hier, il a plu pendant",
 					"after": "l’après-midi.",
 					"options": [
@@ -2661,6 +2661,7 @@
 				{
 					"label": "Sinnvolle Pausengrenze wählen",
 					"before": "Wo gehört die Grenze zwischen zwei Sinneinheiten hin?",
+					"beforeLanguage": "de",
 					"after": "",
 					"options": [
 						"À quatorze heures, | le train arrive en gare.",
@@ -2673,18 +2674,22 @@
 				{
 					"label": "Melodie am Ende des Nebensatzes",
 					"before": "« Si j’avais le choix, … » — am Komma",
+					"beforeLanguage": "de",
 					"after": "die Stimme.",
+					"afterLanguage": "de",
 					"options": [
 						"steigt leicht",
 						"bricht abrupt ab",
 						"flüstert"
 					],
+					"optionLanguage": "de",
 					"answer": "steigt leicht",
 					"explanation": "Da der Hauptsatz erst noch folgt, steigt die Sprachmelodie am Ende der ersten Sinneinheit leicht an."
 				},
 				{
 					"label": "Bindung (liaison) erkennen",
 					"before": "Wo klingt ein stummes -s als [z] hörbar hinüber?",
+					"beforeLanguage": "de",
 					"after": "",
 					"options": [
 						"nous_avons",
@@ -2823,9 +2828,9 @@
 		"listening": true,
 		"paragraphs": [
 			"Genau wie du in der 8. Klasse Besonderheiten des kanadischen Französisch in Québec entdeckt hast, begegnet dir in der Westschweiz das français de Suisse (auch Helvetismen, des helvétismes, genannt). Ein deutsch- oder schweizerdeutsches Wortverständnis hilft dir hier oft weiter: Viele Ausdrücke sind direkte Lehnprägungen oder erhaltene alte Wörter.",
-			"Am auffälligsten sind die Zahlwörter ab 70: Statt soixante-dix (70) und quatre-vingt-dix (90) sagt man in der ganzen Suisse romande klar und dezimal septante (70) und nonante (90); für 80 hört man in Kantonen wie Waadt (Vaud), Wallis (Valais) und Freiburg huitante (während Genève meist quatre-vingts behält). Typische Alltagswörter sind außerdem un natel (das Handy, abgeleitet von „Nationales Autotelefon“), une action (ein Sonderangebot im Laden) und — genau wie in Québec! — die Mahlzeiten le déjeuner (morgens), le dîner (mittags) und le souper (abends)."
+			"Am auffälligsten sind die Zahlwörter ab 70: Statt soixante-dix (70) und quatre-vingt-dix (90) sagt man in der ganzen Suisse romande klar und dezimal septante (70) und nonante (90); für 80 hört man in Kantonen wie Waadt (Vaud), Wallis (Valais) und Fribourg (Freiburg im Üechtland) huitante (während Genève meist quatre-vingts behält). Typische Alltagswörter sind außerdem un natel (das Handy, abgeleitet von „Nationales Autotelefon“), une action (ein Sonderangebot im Laden) und — genau wie in Québec! — die Mahlzeiten le déjeuner (morgens), le dîner (mittags) und le souper (abends)."
 		],
-		"material": "Nadia (à Lausanne) : Salut Marc ! Tu as reçu mon message sur mon natel ? Au supermarché près de la gare, il y a une action sur le chocolat : neuf francs septante au lieu de douze francs nonante ! Viens avant le dîner à midi et demie, comme ça on aura le temps de discuter avant mon entraînement.",
+		"material": "Nadia (à Lausanne) : Salut Marc ! Tu as reçu mon message sur mon natel ? Au supermarché près de la gare, il y a une action sur le chocolat : neuf francs septante au lieu de douze francs nonante ! Viens avant le dîner à midi et demi, comme ça on aura le temps de discuter avant mon entraînement.",
 		"materialLabel": "Hörskript · eigenes Übungsmaterial (Alltagsnachricht aus Lausanne)",
 		"materialLanguage": "fr",
 		"sourceIds": [
@@ -2910,7 +2915,7 @@
 				},
 				{
 					"label": "Mittagessen in der Romandie",
-					"before": "À midi et demie, toute la famille se retrouve pour le",
+					"before": "À midi et demi, toute la famille se retrouve pour le",
 					"after": ".",
 					"options": [
 						"dîner",
@@ -3509,7 +3514,7 @@
 			"Beim Beschreiben eines Bildes, einer Filmszene oder einer literarischen Figur gehst du vom Ganzen zum Detail (du général au particulier): Was steht im Vordergrund (au premier plan), was im Hintergrund (à l’arrière-plan) und welche Atmosphäre erzeugen Licht, Farben oder Mimik (l’ambiance, l’expression du visage)? Präzise Adjektive und Ortsangaben machen deine Beschreibung anschaulich.",
 			"Eine besonders spannende Textform ist der innere Monolog (le monologue intérieur): Dabei schlüpfst du in die Ich-Perspektive (« je ») einer Figur und formulierst ihre geheimen Gedanken, Zweifel und Wünsche direkt im Moment der Entscheidung. Typisch für einen inneren Monolog sind Fragen an sich selbst (« Que dois-je faire maintenant ? »), kurze Ausrufe, Gedankenstriche und Bedingungssätze (« Si je lui avais parlé hier, tout serait plus simple ! »)."
 		],
-		"material": "Scène d’inspiration : Léo est assis seul devant le quai 4 de la gare de Berne. Au premier plan, sa valise verte est prête à côté du banc ; à l’arrière-plan, un train entre en gare sous la pluie.\nDébut de monologue intérieur : « Bon, le train arrive déjà ! Est-ce que je monte maintenant pour rejoindre mon stage à Lausanne, ou est-ce que j’appelle encore ma famille ? Si j’avais préparé mon sac hier soir, je ne serais pas si nerveux… »",
+		"material": "Scène d’inspiration : Léo est assis seul sur le quai 4 de la gare de Berne. Au premier plan, sa valise verte est prête à côté du banc ; à l’arrière-plan, un train entre en gare sous la pluie.\nDébut de monologue intérieur : « Bon, le train arrive déjà ! Est-ce que je monte maintenant pour rejoindre mon stage à Lausanne, ou est-ce que j’appelle encore ma famille ? Si j’avais préparé mon sac hier soir, je ne serais pas si nerveux… »",
 		"materialLabel": "Szenenimpuls · eigenes Übungsmaterial (Bildbeschreibung und innerer Monolog)",
 		"materialLanguage": "fr",
 		"sourceIds": [
@@ -3783,7 +3788,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Gestalte ein vollständiges Mini-Drehbuch für einen 1-minütigen Videoclip (5–6 Zeilen Dialog + mind. zwei kurze Regiehinweise in Klammern zu Musik, Kamera oder Einblendung) über das Schülerpraktikum einer Neuntklässlerin.",
-				"model": "[Intro : musique dynamique, plan d’ensemble devant une librairie.]\nAnimateur : Salut à tous ! Aujourd’hui, je rencontre Maja, qui termine son stage de neuvième dans une librairie. Maja, quelle a été ta tâche préférée cette semaine ?\nMaja [gros plan, souriante] : J’ai surtout adoré conseiller des clients en français et préparer la vitrine des romans jeunesse !\nAnimateur : As-tu rencontré une difficulté au début ?\nMaja : Oui, au commencement, j’avais peur de parler trop lentement, mais les collègues m’ont beaucoup aidée.\nAnimateur [texte à l’écran : Conseils pour le stage] : Un dernier conseil pour les futurs stagiaires ?\nMaja : Osez poser des questions dès le premier jour ! Merci et à bientôt !",
+				"model": "[Intro : musique dynamique, plan d’ensemble devant une librairie.]\nAnimateur : Salut à tous ! Aujourd’hui, je rencontre Maja, qui termine son stage de troisième dans une librairie. Maja, quelle a été ta tâche préférée cette semaine ?\nMaja [gros plan, souriante] : J’ai surtout adoré conseiller des clients en français et préparer la vitrine des romans jeunesse !\nAnimateur : As-tu rencontré une difficulté au début ?\nMaja : Oui, au commencement, j’avais peur de parler trop lentement, mais les collègues m’ont beaucoup aidée.\nAnimateur [texte à l’écran : Conseils pour le stage] : Un dernier conseil pour les futurs stagiaires ?\nMaja : Osez poser des questions dès le premier jour ! Merci et à bientôt !",
 				"criteria": [
 					"Klarer Clip-Bogen mit Anmoderation, Hauptfragen und Schlussimpuls",
 					"Mindestens zwei gestalterische Regiehinweise (Ton, Kamera oder Einblendung) eingesetzt",
@@ -3909,6 +3914,7 @@
 				{
 					"label": "Deutsche Passivkonstruktion auflösen",
 					"before": "Statt eines steifen Passivs formulierst du für „Anmeldungen werden angenommen“:",
+					"beforeLanguage": "de",
 					"after": "jusqu’au 30 juin.",
 					"options": [
 						"Vous pouvez vous inscrire",
@@ -3987,6 +3993,7 @@
 			},
 			{
 				"prompt": "Was bedeutet der „falsche Freund“ « la lecture » im Vergleich zum englischen lecture? (deutsches Wort)",
+				"answerLanguage": "de",
 				"answers": [
 					"das lesen",
 					"lesen",
@@ -4010,7 +4017,7 @@
 			"2": {
 				"language": "fr",
 				"prompt": "Transfer: Bilde ein kleines französisches Wortnetz (4–5 verbundene Begriffe aus einer Wortfamilie wie z. B. construire / construction oder lire / relire / lecture) und formuliere in 4 Sätzen deine persönliche Lern- und Korrekturstrategie für den Übergang in die 10. Klasse.",
-				"model": "Réseau de mots : lire – relire – la lecture – le lecteur / la lectrice – lisible.\nPour progresser en français avant la dixième classe, j’organise mon vocabulaire par familles de mots et par thèmes. Quand je rencontre un mot nouveau dans un article, j’essaie d’abord de le comprendre grâce au contexte ou à l’anglais, puis je vérifie les faux amis. Après avoir rédigé un texte, je relis toujours les terminaisons des verbes et les accords des pronoms. Enfin, j’évalue régulièrement mes points forts avec les cartes de révision.",
+				"model": "Réseau de mots : lire – relire – la lecture – le lecteur / la lectrice – lisible.\nPour progresser en français avant l’année prochaine, j’organise mon vocabulaire par familles de mots et par thèmes. Quand je rencontre un mot nouveau dans un article, j’essaie d’abord de le comprendre grâce au contexte ou à l’anglais, puis je vérifie les faux amis. Après avoir rédigé un texte, je relis toujours les terminaisons des verbes et les accords des pronoms. Enfin, j’évalue régulièrement mes points forts avec les cartes de révision.",
 				"criteria": [
 					"Stimmige französische Wortfamilie mit Vor-/Nachsilben gebildet",
 					"Sprachvergleich und Selbstkorrektur beim Schreiben konkret beschrieben",
@@ -4024,6 +4031,7 @@
 				{
 					"label": "Kontext im Wörterbuch wählen",
 					"before": "Für „im Laufe des Jahres“ wählst du aus dem Eintrag:",
+					"beforeLanguage": "de",
 					"after": "de l’année.",
 					"options": [
 						"au cours",
@@ -4036,24 +4044,28 @@
 				{
 					"label": "Falschen Freund vermeiden",
 					"before": "Statt « demander » mit dem englischen „demand“ (verlangen) zu verwechseln, merkst du dir: « demander qc » heißt",
+					"beforeLanguage": "de",
 					"after": ".",
 					"options": [
 						"um etwas bitten / nach etwas fragen",
 						"etwas streng verbieten",
 						"etwas ausruhen"
 					],
+					"optionLanguage": "de",
 					"answer": "um etwas bitten / nach etwas fragen",
 					"explanation": "Demander bedeutet fragen oder bitten (engl. to ask), nicht verlangen (exiger)."
 				},
 				{
 					"label": "Wortbildung nutzen",
 					"before": "Das Präfix « re- » in « relire » oder « réécrire » bedeutet:",
+					"beforeLanguage": "de",
 					"after": ".",
 					"options": [
 						"noch einmal",
 						"das Gegenteil",
 						"sehr langsam"
 					],
+					"optionLanguage": "de",
 					"answer": "noch einmal",
 					"explanation": "Die Vorsilbe re-/ré- drückt eine Wiederholung aus: noch einmal lesen oder schreiben."
 				}

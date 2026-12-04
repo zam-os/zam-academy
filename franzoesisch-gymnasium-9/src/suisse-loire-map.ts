@@ -46,6 +46,13 @@ export const LAC_LEMAN = [
 	[84, 266],
 ] as const satisfies readonly MapPoint[];
 
+export const ROMANDIE_LABEL_BOUNDS = [
+	[144, 118],
+	[190, 118],
+	[138, 142],
+	[194, 142],
+] as const satisfies readonly MapPoint[];
+
 export const SUISSE_CITIES = {
 	geneve: { name: "Genève", pin: [68, 262], labelAt: [86, 276] },
 	lausanne: { name: "Lausanne", pin: [128, 224], labelAt: [118, 210] },
@@ -101,7 +108,7 @@ export function renderSuisseMap(): string {
 				<text x="246" y="324">Italie</text>
 				<text x="504" y="32">N ↑</text>
 			</g>
-			<text x="108" y="132" class="zone-label">Suisse romande</text>
+			<text x="166" y="128" text-anchor="middle" class="zone-label">Suisse<tspan x="166" dy="13">romande</tspan></text>
 			<text x="292" y="206" class="small-map-note">Suisse alémanique</text>
 			<text x="356" y="270" text-anchor="middle" class="small-map-note">Tessin<tspan x="356" dy="13">(ital.)</tspan></text>
 			<text x="412" y="168" class="small-map-note">Grisons (rom.)</text>

@@ -30,7 +30,7 @@ import {
 	ZAM_CELL_ID,
 } from "../src/zam/zam-link";
 import { renderExplorer } from "../src/explorers";
-import { workshopGoals, workshopOptions } from "../src/workshop";
+import { renderWorkshop, workshopGoals, workshopOptions } from "../src/workshop";
 
 const items = cell.atoms.map((a) => a.practice_items).flat();
 const visible = (html: string) =>
@@ -284,12 +284,18 @@ describe("Grade 9 first-language French teaching contract", () => {
 		])
 			expect(indef.toLowerCase()).toContain(word);
 		const french = LESSONS.flatMap((l) => [
-			l.material,
-			l.quiz.answer,
-			...l.practice.flatMap((p) => p.answers),
-			...Object.values(l.tasks).map((t) => t.model),
-			...l.workshop.goals.flatMap((g) => [g.before, g.answer, g.after]),
-		]).join(" ");
+			l.materialLanguage === "fr" ? l.material : "",
+			l.quiz.optionLanguage === "fr" ? [l.quiz.answer, ...l.quiz.wrong] : [],
+			l.practice.flatMap((p) => (p.answerLanguage === "de" ? [] : p.answers)),
+			Object.values(l.tasks).map((t) => (t.language === "de" ? "" : t.model)),
+			l.workshop.goals.flatMap((g) => [
+				g.beforeLanguage === "de" ? "" : g.before,
+				g.optionLanguage === "de" ? "" : g.options,
+				g.afterLanguage === "de" ? "" : g.after,
+			]),
+		])
+			.flat(3)
+			.join(" ");
 		// Grade 10 (1./2. FS): subjonctif, discours indirect au passé, voix passive, passé simple, ne … ni … ni / aucun, craindre/se plaindre.
 		expect(french).not.toMatch(
 			/\b(subjonctif|passé simple|voix passive|discours indirect au passé|craindre|se plaindre|aie|aies|ait|ayons|ayez|aient|sois|soit|soyons|soyez|soient|fasse|fasses|fassions|fassiez|fassent|aille|ailles|allions|alliez|aillent|puisse|puisses|puissions|puissiez|puissent|sache|saches|sachions|sachiez|sachent|bien que|pour que|avant que|quoique|sans que|ni\s+\S+\s+ni|aucun|fut|fit|eut|furent|firent|eurent)\b/i,
@@ -297,6 +303,48 @@ describe("Grade 9 first-language French teaching contract", () => {
 		expect(french).not.toMatch(
 			/\b(est|sont|était|étaient|a été|ont été)\s+[a-zàâéèêëîïôûùüç]+é(e|s|es)?\s+par\b/i,
 		);
+		// Whole-package guard across all lesson fields, explorers/maps, and ZAM card text.
+		const wholePackage = [
+			...LESSONS.map((l) => JSON.stringify(l)),
+			...LESSONS.map((l) => visible(renderExplorer(l))),
+			JSON.stringify(cell.atoms),
+		]
+			.join(" ")
+			.replace(/(^|[\s,(«/"])-[a-zàâéèêëîïôûùüç]+/g, " ");
+		expect(wholePackage).not.toMatch(
+			/\b(subjonctif|passé simple|voix passive|discours indirect au passé|craindre|se plaindre|bien que|pour que|avant que|quoique|sans que|ni\s+\S+\s+ni|aucun|fut|fit|eut|furent|firent|eurent)\b/i,
+		);
+		expect(wholePackage).not.toMatch(
+			/\b(aie|aies|ait|ayons|ayez|aient|sois|soit|soyons|soyez|soient|fassions|fassiez|fassent|aille|ailles|allions|alliez|aillent|puisse|puisses|puissions|puissiez|puissent|sachions|sachiez|sachent)\b/,
+		);
+		expect(wholePackage).not.toMatch(
+			/\b(que|qu’|je|tu|il|elle|on|ils|elles)\s+(fasse|fasses|sache|saches)\b/i,
+		);
+		expect(wholePackage).not.toMatch(
+			/\b(est|sont|était|étaient|a été|ont été)\s+[a-zàâéèêëîïôûùüç]+é(e|s|es)?\s+par\b/i,
+		);
+		// Targeted review regressions: French usage, plausible quiz options, and language attributes.
+		expect(JSON.stringify(LESSONS) + JSON.stringify(cell)).not.toMatch(
+			/\b(midi|minuit)\s+et\s+demie\b/i,
+		);
+		expect(findLesson("f9-1-pronom-y")!.material).not.toContain(
+			"y préparer un exposé",
+		);
+		const mailQuiz = findLesson("f9-1-lettre-conseils")!.quiz;
+		expect(mailQuiz.answer).toBe("Cordialement,");
+		expect(mailQuiz.answer).not.toContain("/");
+		expect(findLesson("f9-1-dictionnaire-strategies")!.practice[1].answerLanguage).toBe(
+			"de",
+		);
+		const fluxHtml = renderWorkshop(findLesson("f9-1-intonation-flux")!);
+		expect(fluxHtml).toContain('<span class="word-piece" lang="de">Wo gehört');
+		expect(fluxHtml).toContain('<option lang="de" value="steigt leicht">');
+		expect(fluxHtml).toContain('<span class="word-piece" lang="de">die Stimme.');
+		const presseHtml = renderWorkshop(findLesson("f9-1-mediation-presse")!);
+		expect(presseHtml).toContain('<span class="word-piece" lang="de">Statt eines steifen Passivs');
+		const dictHtml = renderWorkshop(findLesson("f9-1-dictionnaire-strategies")!);
+		expect(dictHtml).toContain('<option lang="de" value="um etwas bitten / nach etwas fragen">');
+		expect(dictHtml).toContain('<option lang="de" value="noch einmal">');
 	});
 	it("writes German learner text with the school conventions", () => {
 		for (const l of LESSONS) {

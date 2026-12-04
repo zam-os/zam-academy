@@ -251,7 +251,7 @@ const mediationStageSteps: Step[] = [
 	{
 		label: "Auswählen",
 		icon: "✓",
-		example: "En neuvième, on fait un stage d’une semaine en mars.",
+		example: "En classe de troisième (9e année), on fait un stage d’une semaine en mars.",
 		detail: "Nur die Informationen weitergeben, die der Partner wirklich braucht.",
 	},
 	{

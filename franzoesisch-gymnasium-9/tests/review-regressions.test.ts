@@ -4,6 +4,7 @@ import {
 	DIAGRAM_BARS,
 	LAC_LEMAN,
 	renderBarChart,
+	ROMANDIE_LABEL_BOUNDS,
 	ROMANDIE_ZONE,
 	SUISSE_CITIES,
 	SUISSE_LAND,
@@ -62,6 +63,11 @@ describe("Swiss map geometry and proportional diagrams", () => {
 		const { geneve, lausanne, fribourg, berne, zurich } = SUISSE_CITIES;
 		for (const city of [geneve, lausanne, fribourg])
 			expect(insidePolygon(city.pin, ROMANDIE_ZONE), city.name).toBe(true);
+		for (const point of ROMANDIE_LABEL_BOUNDS) {
+			expect(insidePolygon(point, ROMANDIE_ZONE), point.join(",")).toBe(true);
+			expect(insidePolygon(point, SUISSE_LAND), point.join(",")).toBe(true);
+			expect(point[1]).toBeLessThan(fribourg.pin[1] - 14);
+		}
 		for (const city of [berne, zurich])
 			expect(insidePolygon(city.pin, ROMANDIE_ZONE), city.name).toBe(false);
 		expect(lineDistance(geneve.pin, LAC_LEMAN)).toBeLessThan(12);

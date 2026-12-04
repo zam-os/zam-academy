@@ -13,6 +13,7 @@ export interface Stage {
 }
 export interface Practice {
 	prompt: string;
+	answerLanguage?: "de" | "fr";
 	answers: string[];
 	feedback: string;
 }
@@ -25,8 +26,11 @@ export interface Task {
 export interface WorkshopGoal {
 	label: string;
 	before: string;
+	beforeLanguage?: "de" | "fr";
 	after: string;
+	afterLanguage?: "de" | "fr";
 	options: [string, string, string];
+	optionLanguage?: "de" | "fr";
 	answer: string;
 	explanation: string;
 }
