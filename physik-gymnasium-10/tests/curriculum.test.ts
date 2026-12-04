@@ -181,7 +181,7 @@ describe("curriculum and the learning path", () => {
   });
 });
 
-describe("ZAM cell and the history proposal", () => {
+describe("ZAM cell and the approved history mapping", () => {
   it("binds one atom and three cards to each stable anchor with the correct official track", () => {
     expect(cell.atoms).toHaveLength(ids.length);
     const seen = new Set<string>();
@@ -224,12 +224,16 @@ describe("ZAM cell and the history proposal", () => {
     }
   });
 
-  it("covers every old item once while keeping the new cell free of history changes", async () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("accounts for every old item and transfers only the approved pair", async () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-04");
+    expect(mapping.source).toContain(
+      "Freigabe erteilt! Du darfst als Admin mergen",
+    );
     expect(cell).not.toHaveProperty("retired_items");
-    const items = cell.atoms.flatMap((atom) => atom.practice_items);
-    expect(items.every((item) => !("replaces" in item))).toBe(true);
+    const items = cell.atoms.flatMap<{ slug: string; replaces?: string[] }>(
+      (atom) => atom.practice_items,
+    );
     const files = import.meta.glob<string>("./fixtures/de-by-*.json", {
       query: "?raw",
       import: "default",
@@ -262,17 +266,18 @@ describe("ZAM cell and the history proposal", () => {
       mapping.rows.map((row) => `${row.de_by_cell}:${row.de_by_id}`).sort(),
     );
     expect(new Set(rows).size).toBe(4);
-    const proposals = mapping.rows.filter((row) => row.category === "A");
-    expect(proposals.map((row) => row.academy_slug)).toEqual([
+    const approved = mapping.rows.filter((row) => row.category === "A");
+    expect(approved.map((row) => row.academy_slug)).toEqual([
       "ph10-alpha-teilchen",
       "ph10-massendefekt",
     ]);
-    for (const row of proposals) {
-      expect(row.action).toBe("propose-replace-after-approval");
-      expect(
-        items.filter(({ slug }) => slug === row.academy_slug),
-      ).toHaveLength(1);
-    }
+    expect(approved.every((row) => row.action === "replace")).toBe(true);
+    const declared = items.flatMap((item) =>
+      (item.replaces ?? []).map((id) => [id, item.slug]),
+    );
+    expect(declared.sort()).toEqual(
+      approved.map((row) => [row.de_by_id, row.academy_slug]).sort(),
+    );
     expect(
       mapping.rows
         .filter((row) => row.category === "C")

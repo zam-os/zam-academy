@@ -17,7 +17,7 @@ The learning path refreshes force diagrams from Ph8 and electrical and mechanica
 
 ## Legacy card dispositions
 
-[The migration proposal](../physik-gymnasium-10/replaces-de-by.json) covers the four items from the Grade 10 nuclear physics cell. It proposes two equivalent single retrievals, alpha-particle composition and the mass defect, as category A. The two synthesis items are C and stay active. One combines separately taught retrievals. The other includes an incorrect claim about maximum binding energy per nucleon. Thomas's explicit approval is required to transfer history.
+[The approved mapping](../physik-gymnasium-10/replaces-de-by.json) covers the four items from the Grade 10 nuclear physics cell. Thomas approved the two category A transfers for alpha-particle composition and the mass defect on 2026-12-04. The two category C synthesis items stay active. One combines separately taught retrievals. The other includes an incorrect claim about maximum binding energy per nucleon.
 
 The review also considered five sources with twenty items that already have a disposition in other packages. Their mapping files are the records for those items.
 
@@ -29,4 +29,4 @@ The review also considered five sources with twenty items that already have a di
 | Grade 11 induction and LC circuits | Follow the [Grade 11 mapping](../physik-gymnasium-11/replaces-de-by.json). Its approved C disposition keeps Lenz-rule item `01K8GB60000000000000000J01` active. Ph10 teaches the rule with its own card. |
 | Grade 11 magnetic fields and particle instruments | Follow the [Grade 11 mapping](../physik-gymnasium-11/replaces-de-by.json). The work on an individual charge and the quantitative instrument questions assess different skills from the Ph10 motor lesson. |
 
-The old Grade 9 electrical cell has published dispositions in [Grade 8](../physik-gymnasium-8/replaces-de-by.json) and [Grade 9](../physik-gymnasium-9/replaces-de-by.json). Grade 10 uses the underlying electrical concepts as prerequisites. The 0.0 cell ships without history-changing directives. Apply approved changes in a follow-up before the ZAM release bundles this cell.
+The old Grade 9 electrical cell has published dispositions in [Grade 8](../physik-gymnasium-8/replaces-de-by.json) and [Grade 9](../physik-gymnasium-9/replaces-de-by.json). Grade 10 uses the underlying electrical concepts as prerequisites. Cell revision 2026.12.2 includes both approved history transfers. The migration check uses disposable libraries to verify preserved FSRS state, review logs, the review queue, repeat installation and rollback when a learner has both cards.
