@@ -1,0 +1,71 @@
+{
+	"schema": 1,
+	"status": "proposal-only",
+	"approved": null,
+	"source": "Proposal by the package author (2026-12-04). Not approved; only Thomas approves a card-history mapping. The neighbouring-grade adoption of Grade 8 J03 is explicitly put to Thomas in the pull request.",
+	"source_repository": "https://github.com/zam-os/zam",
+	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+	"note": "Proposed mapping of the Grade 10 cell de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century: J01 A (anaphora), J02 B (rhetoric composite kept whole), J03 C keep-active (Declaration of Independence is Grade 8 content, E8-41), J04 B (USA-21st-century composite kept whole). One neighbouring-grade item is proposed for adoption: Grade 8 J03 (Martin Luther King, I Have a Dream, March on Washington 1963), which is Grade 10 content (African Americans in the USA, E10 LB 5). Until Thomas approves, the cell declares no replaces and no retired_items.",
+	"neighbouring_grade_review": "Checked on zam-os/main (d1fcaaa1) and on origin/main of zam-academy with git grep over */cell.json and */replaces-de-by.json. The Grade 9 cell de-by:gymnasium-9-englisch-participles-gerund-british-empire-commonwealth is already mapped: J01 and J03 transferred by the approved englisch-gymnasium-9 mapping, all four kept active in englisch-2fs-gymnasium-9; this package does not touch it. The Grade 8 cell de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa: J01 transferred by englisch-gymnasium-9 (reported speech, Grade 9 content); J02 and J04 stay keep-active; J03 (Martin Luther King, I Have a Dream, 1963) is Grade 10 content and is only keep-active in englisch-gymnasium-8, englisch-2fs-gymnasium-8 and englisch-gymnasium-9, so it is free to adopt here. No package transfers or retires any item of the Grade 10 cell. The Grade 11 plan leaves postcolonial and globalisation topics to Grade 11, so no Grade 11 cell is taken in.",
+	"sources": [
+		{
+			"file": "tests/fixtures/de-by-gymnasium-10-englisch-rhetorik-stil-usa-21st-century-kvt.json",
+			"tile_id": "de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century",
+			"version": "2026.08.1",
+			"sha256": "fe731dea868c943a5d484b359a0ea0728fa3b6d459febc502781d6a62d3e23c0"
+		},
+		{
+			"file": "tests/fixtures/de-by-gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa-kvt.json",
+			"tile_id": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"version": "2026.08.1",
+			"sha256": "40e20c194aaf41e16fe7bed855338388b9c046acd57f91884c9ea8fd6d48adb4"
+		}
+	],
+	"rows": [
+		{
+			"de_by_cell": "de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century",
+			"de_by_id": "01K8GAB0000000000000000J01",
+			"de_by_question": "Which rhetorical device is used in Martin Luther King Jr.'s famous speech when he begins successive sentences with the exact words: 'I have a dream...'?",
+			"category": "A",
+			"academy_slug": "e10-speech-analysis-check",
+			"action": "propose-replace-after-approval",
+			"reason": "Same single retrieval: the anaphora in Martin Luther King's I have a dream repetition, against the same distractor of alliteration. Rhetorical devices and speech analysis are Grade 10 content (E10 LB 3 Text- und Medienkompetenzen; African Americans, LB 5). The successor asks the same question with the same binary choice."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century",
+			"de_by_id": "01K8GAB0000000000000000J02",
+			"de_by_question": "Systematise essential rhetorical devices and the methodology of analyzing a political speech in English: 1. Key Stylistic & Rhetorical Devices: Anaphora, Alliteration, Metaphor & Simile, Antithesis, Rhetorical Question, Hyperbole, Tricolon …",
+			"category": "B",
+			"academy_slug": "e10-speech-analysis-composite",
+			"action": "propose-replace-after-approval",
+			"reason": "The whole multi-part prompt (stylistic devices, Aristotle's ethos/pathos/logos and the three-part speech-analysis model) is kept with its full question_segments, concept and sample_solution on one dedicated successor card in the speech-analysis lesson. Speech analysis is squarely Grade 10 content, so the history moves intact rather than being split."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century",
+			"de_by_id": "01K8GAB0000000000000000J03",
+			"de_by_question": "Which foundational 1776 document declared that 'all men are created equal' with unalienable rights to 'Life, Liberty and the pursuit of Happiness'?",
+			"category": "C",
+			"academy_slug": null,
+			"action": "keep-active",
+			"reason": "The Declaration of Independence as a founding document is Grade 8 content (E8-41 Entstehung der USA: Boston Tea Party, Declaration of Independence). Grade 10 references it only as the root of the American Dream, so the item stays active in the Grade 10 cell and is not transferred."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century",
+			"de_by_id": "01K8GAB0000000000000000J04",
+			"de_by_question": "Analyse the key concepts shaping modern US society and politics: 1. The American Dream – Concept vs. Reality … 2. The Civil Rights Movement & Legacy … 3. Melting Pot vs. Salad Bowl … 4. Checks and Balances …",
+			"category": "B",
+			"academy_slug": "e10-american-dream-composite",
+			"action": "propose-replace-after-approval",
+			"reason": "The whole multi-part prompt (American Dream, Civil Rights legacy with King and Malcolm X and Black Lives Matter, melting pot vs salad bowl, and checks and balances) is kept with its full question, concept and sample_solution on one dedicated successor card in the American Dream lesson. The bulk is Grade 10 (African Americans, heutige Situation, LB 5); the checks-and-balances part revises Grade 8 E8-39. The history moves intact on one card."
+		},
+		{
+			"de_by_cell": "de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa",
+			"de_by_id": "01K8G8J0000000000000000J03",
+			"de_by_question": "Which historic civil rights leader delivered the famous 'I Have a Dream' speech during the March on Washington in 1963?",
+			"category": "A",
+			"academy_slug": "e10-civil-rights-check",
+			"action": "propose-replace-after-approval",
+			"reason": "Neighbouring-grade item proposed for adoption (question for Thomas). Same single retrieval: Martin Luther King Jr. delivered I Have a Dream at the 1963 March on Washington, against the same distractor of Abraham Lincoln. The Civil Rights Movement is Grade 10 content (E10 LB 5 African Americans in den USA). It is only keep-active in englisch-gymnasium-8, englisch-2fs-gymnasium-8 and englisch-gymnasium-9, so no history is claimed twice."
+		}
+	]
+}

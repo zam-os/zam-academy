@@ -1,0 +1,658 @@
+[
+	{
+		"id": "e10-tense-review",
+		"stage": "structures",
+		"title": "Tense sequence revisited",
+		"skill": "Simple past, present perfect und past perfect sicher unterscheiden und die Zeitenfolge in Erzählungen und Berichten anwenden.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Das simple past erzählt abgeschlossene Handlungen in der Vergangenheit, oft mit yesterday, last week oder in 1963. Das present perfect verbindet Vergangenes mit der Gegenwart: since, for, already, yet und just sind typische Signalwörter. Es sagt, dass etwas bis jetzt gilt oder gerade erst passiert ist.",
+			"Das past perfect (had + 3. Form) zeigt, was vor einem anderen vergangenen Zeitpunkt schon fertig war: When we arrived, the film had already started. In der Zeitenfolge rückst du eine Stufe zurück, wenn du aus der Vergangenheit auf ein Noch-Früheres blickst.",
+			"Prüfe mit einer Zeitlinie: Liegt alles abgeschlossen in der Vergangenheit, nimm simple past. Gibt es einen Bezug zum Jetzt, nimm present perfect. Gibt es ein Vorheriges in der Vergangenheit, nimm past perfect."
+		],
+		"material": "Rosa Parks refused to give up her seat in 1955. She had already worked for the civil rights movement before that day. Since then, her story has inspired millions. By the time the boycott ended, the buses had been integrated for weeks. Historians have written many books about it, and the museum still tells her story today.",
+		"materialLabel": "Originaler Übungstext zur Zeitenfolge (historischer Bezug)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence correctly uses the past perfect for an earlier past action?",
+			"answer": "When we arrived, the film had already started.",
+			"wrong": [
+				"When we arrived, the film has already started.",
+				"When we arrived, the film already starts."
+			],
+			"explanation": "Das past perfect (had started) zeigt, dass der Film vor der Ankunft begann. Present perfect passt nicht zu einem abgeschlossenen vergangenen Zeitpunkt."
+		},
+		"takeaway": "Simple past: abgeschlossen, oft mit Zeitangabe. Present perfect: Bezug zum Jetzt (since, for, already, yet). Past perfect (had + 3. Form): das Vorherige in der Vergangenheit.",
+		"practice": [
+			{
+				"prompt": "She ___ already worked for the movement before that day. (past perfect von work)",
+				"answers": [
+					"had"
+				],
+				"feedback": "Had + 3. Form bildet das past perfect für das Vorherige in der Vergangenheit."
+			},
+			{
+				"prompt": "Since then, her story ___ inspired millions. (present perfect von inspire)",
+				"answers": [
+					"has"
+				],
+				"feedback": "Has + 3. Form bildet das present perfect mit Bezug zur Gegenwart (since then)."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Put the verbs in the right tense: (a) In 1955 Rosa Parks ___ (refuse) to give up her seat. (b) She ___ (work) for the movement before that day. (c) Since then her story ___ (inspire) millions.",
+				"model": "(a) refused (b) had worked (c) has inspired. Simple past for the finished event in 1955, past perfect for the earlier work, present perfect for the effect up to now.",
+				"criteria": [
+					"Simple past steht für das abgeschlossene Ereignis mit Jahreszahl.",
+					"Past perfect steht für das Vorherige.",
+					"Present perfect steht für den Bezug zur Gegenwart."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short report (5–6 sentences) about a historical event using simple past, present perfect and past perfect at least once each. Mark the signal words you used.",
+				"model": "In 1963 thousands marched on Washington. They had planned the protest for months. Martin Luther King gave his famous speech that day. Since then the speech has become a symbol of hope. Historians have studied its language, and it still moves readers today.",
+				"criteria": [
+					"Alle drei Zeitformen kommen je mindestens einmal vor.",
+					"Signalwörter stützen die Wahl der Zeitform.",
+					"Die Zeitenfolge ist logisch und korrekt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Abgeschlossen, mit Gegenwartsbezug oder vorher?",
+				"pieces": [
+					{
+						"id": "past",
+						"label": "simple past",
+						"note": "Abgeschlossene Handlung in der Vergangenheit, oft mit Zeitangabe."
+					},
+					{
+						"id": "perfect",
+						"label": "present perfect",
+						"note": "Vergangenes mit Bezug zur Gegenwart (since, for, already)."
+					},
+					{
+						"id": "pastperfect",
+						"label": "past perfect",
+						"note": "Das Vorherige in der Vergangenheit (had + 3. Form)."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "pastperfect",
+					"label": "The film had started before we arrived.",
+					"explanation": "Past perfect zeigt die Handlung, die vor einem vergangenen Zeitpunkt schon fertig war."
+				},
+				{
+					"answer": "past",
+					"label": "In 1955 she refused to move.",
+					"explanation": "Simple past steht für ein abgeschlossenes Ereignis mit fester Zeitangabe."
+				},
+				{
+					"answer": "perfect",
+					"label": "Since then her story has inspired millions.",
+					"explanation": "Present perfect verbindet das Vergangene mit der Gegenwart (since then)."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-future-review",
+		"stage": "structures",
+		"title": "Future forms revisited",
+		"skill": "Going-to-future, will-future und timetable-future unterscheiden und situationsgerecht einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Will drückt eine Vermutung, einen spontanen Entschluss oder ein Versprechen aus: I think it will rain. I will help you. Going to steht für einen festen Plan oder eine sichtbare Anzeichen: We are going to visit Edinburgh. Look at those clouds – it is going to rain.",
+			"Das timetable-future nutzt das simple present für Fahrpläne und Programme: The train leaves at 7:15. The conference starts on Monday. Für feste Verabredungen nutzt du das present progressive: I am meeting her at five.",
+			"Prüfe die Absicht: spontan oder Vermutung → will; Plan oder Anzeichen → going to; Fahrplan → simple present; Verabredung → present progressive."
+		],
+		"material": "Our trip to Scotland is planned. We are going to take the night train. It leaves at 21:30 from London. I think it will be cold in the Highlands. Look at the forecast – it is going to snow on Ben Nevis. I am meeting my cousin in Edinburgh at noon. Do not worry, I will send you a photo from the castle.",
+		"materialLabel": "Originaler Übungstext zu Zukunftsformen (Reiseplanung)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses the timetable-future correctly?",
+			"answer": "The train leaves at 21:30.",
+			"wrong": [
+				"The train will leave at 21:30 every day.",
+				"The train is going to leave at 21:30 tomorrow, I guess."
+			],
+			"explanation": "Fahrpläne stehen im simple present (leaves). Will und going to passen nicht zu einem festen Fahrplan."
+		},
+		"takeaway": "Will: Vermutung, spontaner Entschluss, Versprechen. Going to: Plan oder sichtbares Anzeichen. Simple present: Fahrplan. Present progressive: feste Verabredung.",
+		"practice": [
+			{
+				"prompt": "Look at those clouds – it is ___ to rain. (Zukunftsform für sichtbare Anzeichen)",
+				"answers": [
+					"going"
+				],
+				"feedback": "Going to steht für eine Vorhersage aufgrund sichtbarer Anzeichen."
+			},
+			{
+				"prompt": "The conference ___ on Monday. (timetable-future von start)",
+				"answers": [
+					"starts"
+				],
+				"feedback": "Das simple present (starts) steht für einen festen Programm- oder Fahrplan."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose the right future form: (a) I think it ___ (rain) tomorrow. (b) We ___ (visit) Edinburgh; it is all planned. (c) The ferry ___ (depart) at 9:00.",
+				"model": "(a) will rain (b) are going to visit (c) departs. Will for a prediction, going to for a plan, simple present for the timetable.",
+				"criteria": [
+					"Will steht für die Vermutung.",
+					"Going to steht für den Plan.",
+					"Simple present steht für den Fahrplan."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a class trip and write 5 sentences using will, going to, the timetable-future and the present progressive for arrangements. Explain one choice in a short note.",
+				"model": "We are going to visit a museum. The bus leaves at 8:00. I am meeting the guide at the entrance. I think it will be busy, so I will book online. We are going to bring lunch because the café is expensive.",
+				"criteria": [
+					"Vier Zukunftsformen sind korrekt eingesetzt.",
+					"Die Wahl passt zur jeweiligen Situation.",
+					"Eine Entscheidung ist kurz begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Vermutung, Plan oder Fahrplan?",
+				"pieces": [
+					{
+						"id": "will",
+						"label": "will",
+						"note": "Vermutung, spontaner Entschluss oder Versprechen."
+					},
+					{
+						"id": "goingto",
+						"label": "going to",
+						"note": "Fester Plan oder sichtbares Anzeichen."
+					},
+					{
+						"id": "timetable",
+						"label": "simple present",
+						"note": "Fahrplan oder Programm (timetable-future)."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "will",
+					"label": "I think it will rain.",
+					"explanation": "Will drückt eine Vermutung aus."
+				},
+				{
+					"answer": "goingto",
+					"label": "We are going to visit Edinburgh; it is planned.",
+					"explanation": "Going to steht für einen festen Plan."
+				},
+				{
+					"answer": "timetable",
+					"label": "The train leaves at 21:30.",
+					"explanation": "Das simple present steht für einen Fahrplan (timetable-future)."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-passive-review",
+		"stage": "structures",
+		"title": "The passive revisited",
+		"skill": "Das Passiv in verschiedenen Zeitformen bilden und einsetzen, um Handlung oder Ergebnis in den Vordergrund zu rücken.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Das Passiv bildet du mit einer Form von be + 3. Verbform: The bridge is repaired (present), The bridge was repaired (past), The bridge has been repaired (perfect), The bridge is being repaired (progressive). Das Objekt des Aktivsatzes wird zum Subjekt des Passivsatzes.",
+			"Das Passiv rückt die Handlung oder das Ergebnis in den Vordergrund. Den Handelnden kannst du mit by nennen (was signed by Jefferson) oder weglassen, wenn er unwichtig oder unbekannt ist. In Berichten und historischen Texten ist das Passiv deshalb häufig.",
+			"Prüfe: Ist wichtig, WAS getan wurde, nicht WER es tat? Dann passt das Passiv. Achte auf die richtige be-Form für die Zeitstufe und auf die 3. Verbform."
+		],
+		"material": "The Declaration of Independence was signed in 1776. It was written mainly by Thomas Jefferson. Today it is kept in the National Archives. Millions of copies have been printed. The document is studied in schools around the world. Right now a new exhibit is being prepared for visitors.",
+		"materialLabel": "Originaler Übungstext zum Passiv (historischer Bezug)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence is a correct passive in the present perfect?",
+			"answer": "Millions of copies have been printed.",
+			"wrong": [
+				"Millions of copies have printed.",
+				"Millions of copies has been printed."
+			],
+			"explanation": "Present perfect passive: have/has been + 3. Form. Copies ist Plural, also have been printed."
+		},
+		"takeaway": "Passiv = be + 3. Verbform. Die be-Form zeigt die Zeitstufe (is, was, has been, is being). Das Objekt wird zum Subjekt; der Handelnde kann mit by genannt oder weggelassen werden.",
+		"practice": [
+			{
+				"prompt": "The Declaration ___ signed in 1776. (Passiv simple past von sign)",
+				"answers": [
+					"was"
+				],
+				"feedback": "Was + 3. Form bildet das Passiv im simple past."
+			},
+			{
+				"prompt": "A new exhibit is ___ prepared right now. (Passiv progressive: be + ___ + 3. Form)",
+				"answers": [
+					"being"
+				],
+				"feedback": "Is being + 3. Form bildet das Passiv im present progressive."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite in the passive: (a) Jefferson wrote the Declaration. (b) They keep the document in the Archives. (c) Someone has printed millions of copies.",
+				"model": "(a) The Declaration was written by Jefferson. (b) The document is kept in the Archives. (c) Millions of copies have been printed.",
+				"criteria": [
+					"Das Objekt wird jeweils zum Subjekt.",
+					"Die be-Form passt zur Zeitstufe.",
+					"Die 3. Verbform ist korrekt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short museum notice (5 sentences) about a historical object using the passive in at least three different tenses. Leave out the agent where it is unimportant.",
+				"model": "This letter was written in 1863. It has been kept in a private collection for decades. Now it is being restored by experts. The restoration will be finished next month. Visitors can see it once the work is done.",
+				"criteria": [
+					"Das Passiv steht in mindestens drei Zeitformen.",
+					"Der Handelnde ist weggelassen, wo er unwichtig ist.",
+					"Der Text wirkt wie eine sachliche Museumsnotiz."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Aktiv, Passiv oder Handelnde?",
+				"pieces": [
+					{
+						"id": "active",
+						"label": "Active focus",
+						"note": "Im Aktivsatz steht der Handelnde im Vordergrund."
+					},
+					{
+						"id": "passive",
+						"label": "Passive focus",
+						"note": "Im Passivsatz steht die Handlung oder das Ergebnis im Vordergrund."
+					},
+					{
+						"id": "agent",
+						"label": "by + agent",
+						"note": "Der Handelnde kann mit by genannt oder weggelassen werden."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "passive",
+					"label": "The document is kept in the Archives.",
+					"explanation": "Das Passiv rückt die Handlung in den Vordergrund; der Handelnde ist unwichtig."
+				},
+				{
+					"answer": "active",
+					"label": "Jefferson wrote the Declaration.",
+					"explanation": "Im Aktivsatz steht der Handelnde (Jefferson) im Vordergrund."
+				},
+				{
+					"answer": "agent",
+					"label": "It was written by Jefferson.",
+					"explanation": "Mit by wird der Handelnde im Passivsatz genannt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-conditionals-review",
+		"stage": "structures",
+		"title": "Conditionals revisited",
+		"skill": "Konditionalsätze Typ I, II und III sowie Mischformen bilden und ihre Bedeutung unterscheiden.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Typ I beschreibt eine reale Bedingung: if + simple present, will + Grundform (If it rains, we will stay inside). Typ II beschreibt eine irreale oder unwahrscheinliche Bedingung in der Gegenwart: if + simple past, would + Grundform (If I had money, I would travel).",
+			"Typ III beschreibt eine irreale Bedingung in der Vergangenheit: if + past perfect, would have + 3. Form (If she had studied, she would have passed). Mischformen verbinden eine vergangene Bedingung mit einer Folge in der Gegenwart: If I had saved more, I could travel now.",
+			"Prüfe die Zeit und die Realität: real und Zukunft → Typ I; irreale Gegenwart → Typ II; irreale Vergangenheit → Typ III. Nach if steht nie will oder would (außer in höflichen Bitten)."
+		],
+		"material": "If the bus boycott had failed, segregation might have lasted longer. If people protest peacefully, they often win support. If I were a historian, I would study these years. If Rosa Parks had not refused, the boycott might not have started. If we learn from the past, we can act better today.",
+		"materialLabel": "Originaler Übungstext zu Konditionalsätzen (historischer Bezug)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence is a correct type III conditional (unreal past)?",
+			"answer": "If she had studied, she would have passed.",
+			"wrong": [
+				"If she studied, she would have passed.",
+				"If she had studied, she would pass."
+			],
+			"explanation": "Typ III: if + past perfect, would have + 3. Form. Die anderen Mischungen passen nicht zur irrealen Vergangenheit."
+		},
+		"takeaway": "Typ I: if + present, will. Typ II: if + past, would. Typ III: if + past perfect, would have + 3. Form. Mischformen verbinden vergangene Bedingung mit Gegenwart. Nach if kein will/would.",
+		"practice": [
+			{
+				"prompt": "If I ___ a historian, I would study these years. (Typ II von be)",
+				"answers": [
+					"were",
+					"was"
+				],
+				"feedback": "Im Typ II steht were (oder umgangssprachlich was) für alle Personen."
+			},
+			{
+				"prompt": "If she had studied, she would have ___. (3. Form von pass)",
+				"answers": [
+					"passed"
+				],
+				"feedback": "Would have + 3. Form (passed) bildet den Hauptsatz im Typ III."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Complete the conditionals: (a) If it rains, we ___ (stay) inside. (b) If I had money, I ___ (travel). (c) If she had studied, she ___ (pass).",
+				"model": "(a) will stay (b) would travel (c) would have passed. Type I real future, type II unreal present, type III unreal past.",
+				"criteria": [
+					"Typ I nutzt will + Grundform.",
+					"Typ II nutzt would + Grundform.",
+					"Typ III nutzt would have + 3. Form."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write three conditionals about a historical turning point: one type II, one type III and one mixed form. Explain in one sentence what each implies.",
+				"model": "If the boycott failed, segregation would last longer (type II, unreal present). If Parks had not refused, the boycott might not have started (type III, unreal past). If leaders had acted sooner, fewer people would suffer today (mixed, past condition with present result).",
+				"criteria": [
+					"Typ II, Typ III und eine Mischform kommen vor.",
+					"Die Formen sind korrekt gebildet.",
+					"Die jeweilige Bedeutung ist kurz erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Real, irreale Gegenwart oder irreale Vergangenheit?",
+				"pieces": [
+					{
+						"id": "type1",
+						"label": "Type I",
+						"note": "Reale Bedingung: if + present, will."
+					},
+					{
+						"id": "type2",
+						"label": "Type II",
+						"note": "Irreale Gegenwart: if + past, would."
+					},
+					{
+						"id": "type3",
+						"label": "Type III",
+						"note": "Irreale Vergangenheit: if + past perfect, would have + 3. Form."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "type3",
+					"label": "If she had studied, she would have passed.",
+					"explanation": "Typ III beschreibt eine irreale Bedingung in der Vergangenheit."
+				},
+				{
+					"answer": "type1",
+					"label": "If it rains, we will stay inside.",
+					"explanation": "Typ I beschreibt eine reale Bedingung für die Zukunft."
+				},
+				{
+					"answer": "type2",
+					"label": "If I were rich, I would travel.",
+					"explanation": "Typ II beschreibt eine irreale oder unwahrscheinliche Gegenwart."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-reported-review",
+		"stage": "structures",
+		"title": "Reported speech revisited",
+		"skill": "Aussagen, Fragen und Aufforderungen in indirekter Rede wiedergeben, mit Zeitenfolge, verschobenen Pronomen und Zeitangaben.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Nach einem Einleitungswort in der Vergangenheit (said, told, asked) rückt die Zeitform meist eine Stufe zurück: present → past, past → past perfect, will → would. Pronomen sowie Orts- und Zeitangaben ändern sich je nach Blickwinkel: I → she, here → there, today → that day, yesterday → the day before.",
+			"Fragen werden mit if/whether (Ja/Nein-Fragen) oder dem Fragewort eingeleitet und stehen in Aussagesatz-Wortstellung: She asked whether I liked the song. He asked where I lived. Aufforderungen nutzt du mit tell/ask + Person + (not) to: He told me not to touch it.",
+			"Gilt die Aussage noch immer, ist auch die ursprüngliche Zeitform möglich: She said that the earth moves around the sun. Prüfe also, ob der Inhalt noch aktuell ist."
+		],
+		"material": "The guide said that the castle had been built in the twelfth century. She told us that we should not touch the stones. A visitor asked whether the tour was free. Another asked where the exhibition started. The guide explained that it had opened that morning and that it would close at five.",
+		"materialLabel": "Originaler Übungstext zur indirekten Rede (Museumsführung)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Report: She said, 'I am tired today.'",
+			"answer": "She said that she was tired that day.",
+			"wrong": [
+				"She said that she is tired today.",
+				"She said that I was tired that day."
+			],
+			"explanation": "Backshift am → was, Pronomen I → she, Zeitangabe today → that day. Die andere Version verschiebt das Pronomen falsch."
+		},
+		"takeaway": "Indirekte Rede: Zeitform eine Stufe zurück, Pronomen und Orts-/Zeitangaben anpassen. Fragen mit if/whether oder Fragewort + Aussagesatz-Wortstellung; Aufforderungen mit tell/ask + Person + (not) to.",
+		"practice": [
+			{
+				"prompt": "She asked ___ I liked the song. (Einleitungswort für eine Ja/Nein-Frage)",
+				"answers": [
+					"whether",
+					"if"
+				],
+				"feedback": "Whether oder if leitet eine indirekte Ja/Nein-Frage ein."
+			},
+			{
+				"prompt": "He told me not ___ touch the stones. (Aufforderung: tell + Person + not + ___)",
+				"answers": [
+					"to"
+				],
+				"feedback": "Tell/ask + Person + (not) to + Grundform bildet die indirekte Aufforderung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Report: (a) 'I am tired today,' she said. (b) 'Do you like the song?' he asked. (c) 'Do not touch the stones,' the guide told us.",
+				"model": "(a) She said that she was tired that day. (b) He asked whether I liked the song. (c) The guide told us not to touch the stones.",
+				"criteria": [
+					"Die Zeitform ist korrekt zurückverschoben.",
+					"Die Frage steht in Aussagesatz-Wortstellung mit whether/if.",
+					"Die Aufforderung nutzt tell + Person + not to."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Report a short interview (4–5 turns) with a historical figure or witness, using statements, one question and one request. Keep the backshift consistent.",
+				"model": "The witness said that she had seen the march in 1963. She explained that the crowd had been peaceful. I asked whether she had felt afraid. She admitted that she had been nervous but hopeful. She asked us to remember the names of those who had marched.",
+				"criteria": [
+					"Aussagen, eine Frage und eine Aufforderung sind berichtet.",
+					"Backshift und Pronomen sind konsistent.",
+					"Zeit- und Ortsangaben sind angepasst."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zeitenfolge, Wortstellung oder Pronomen?",
+				"pieces": [
+					{
+						"id": "backshift",
+						"label": "Backshift",
+						"note": "Die Zeitform rückt eine Stufe zurück (am → was)."
+					},
+					{
+						"id": "wordorder",
+						"label": "Statement order",
+						"note": "Indirekte Fragen stehen in Aussagesatz-Wortstellung mit if/whether."
+					},
+					{
+						"id": "pronoun",
+						"label": "Shift pronouns",
+						"note": "Pronomen sowie Orts- und Zeitangaben passen sich dem Blickwinkel an."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "wordorder",
+					"label": "She asked whether I liked the song.",
+					"explanation": "Indirekte Fragen nutzen if/whether und die Wortstellung des Aussagesatzes."
+				},
+				{
+					"answer": "backshift",
+					"label": "am becomes was after said.",
+					"explanation": "Nach einem Einleitungswort in der Vergangenheit rückt die Zeitform eine Stufe zurück."
+				},
+				{
+					"answer": "pronoun",
+					"label": "today becomes that day.",
+					"explanation": "Zeit- und Ortsangaben sowie Pronomen ändern sich je nach Blickwinkel."
+				}
+			]
+		}
+	},
+	{
+		"id": "e10-adj-adv-review",
+		"stage": "structures",
+		"title": "Adjective or adverb revisited",
+		"skill": "Adjektive und Adverbien unterscheiden, korrekt bilden und Ausnahmen wie good/well und friendly beachten.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Adjektive beschreiben Nomen oder folgen nach Kopulaverben (be, seem, look, feel): a beautiful song, she looks happy. Adverbien beschreiben Verben, Adjektive oder andere Adverbien: she sings beautifully, very happy, quite quickly. Viele Adverbien enden auf -ly.",
+			"Achtung Ausnahmen: friendly, lovely, lively und silly sind Adjektive, keine Adverbien. Good ist ein Adjektiv, das zugehörige Adverb ist well: she plays well. Fast, hard, late und early behalten ihre Form als Adjektiv und Adverb; hardly bedeutet kaum, nicht hart.",
+			"Prüfe das Bezugswort: Beschreibst du ein Nomen oder einen Zustand → Adjektiv. Beschreibst du eine Handlung oder Eigenschaft → Adverb. Steigerungen: beautiful → more beautiful, well → better."
+		],
+		"material": "The choir sang beautifully. It was a beautiful performance. The young singer looked nervous but sounded confident. She practised hard and improved quickly. Her friendly smile made the audience feel welcome. Everyone agreed that she had done well.",
+		"materialLabel": "Originaler Übungstext zu Adjektiv und Adverb (Konzertbericht)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses the adverb correctly?",
+			"answer": "She sings beautifully.",
+			"wrong": [
+				"She sings beautiful.",
+				"She is a beautifully singer."
+			],
+			"explanation": "Beautifully beschreibt das Verb sings (Adverb). Beautiful ist ein Adjektiv und beschreibt ein Nomen."
+		},
+		"takeaway": "Adjektiv beschreibt Nomen/Zustand, Adverb beschreibt Verb/Adjektiv/Adverb. Viele Adverbien auf -ly; friendly/lovely sind Adjektive; good → well; hardly = kaum.",
+		"practice": [
+			{
+				"prompt": "She plays the piano very ___. (Adverb zu good)",
+				"answers": [
+					"well"
+				],
+				"feedback": "Well ist das Adverb zu good und beschreibt, wie sie spielt."
+			},
+			{
+				"prompt": "It was a ___ performance. (Adjektiv zu beautiful, vor dem Nomen)",
+				"answers": [
+					"beautiful"
+				],
+				"feedback": "Beautiful ist ein Adjektiv und beschreibt das Nomen performance."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Choose adjective or adverb: (a) She sang ___ (beautiful). (b) It was a ___ (beautiful) song. (c) He plays ___ (good).",
+				"model": "(a) beautifully (b) beautiful (c) well. Adverb for the verb sang, adjective before the noun song, well as the adverb of good.",
+				"criteria": [
+					"Das Adverb beschreibt das Verb.",
+					"Das Adjektiv steht vor dem Nomen.",
+					"Well ist als Adverb zu good verwendet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short review (5 sentences) of a performance using at least three adjectives and three adverbs, including one irregular form (good/well) and one -ly trap (friendly).",
+				"model": "The band played well and the crowd reacted warmly. It was a lively show with a friendly atmosphere. The singer looked calm but sang passionately. The audience listened quietly and clapped loudly. Overall it was a good evening.",
+				"criteria": [
+					"Mindestens drei Adjektive und drei Adverbien sind verwendet.",
+					"Eine unregelmäßige Form (good/well) kommt vor.",
+					"Ein -ly-Adjektiv wie friendly ist korrekt eingesetzt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Nomen beschreiben oder Handlung?",
+				"pieces": [
+					{
+						"id": "adj",
+						"label": "Adjective",
+						"note": "Beschreibt ein Nomen oder einen Zustand nach be/look/feel."
+					},
+					{
+						"id": "adv",
+						"label": "Adverb",
+						"note": "Beschreibt ein Verb, Adjektiv oder Adverb, oft auf -ly."
+					},
+					{
+						"id": "irregular",
+						"label": "good / well",
+						"note": "Good ist Adjektiv, well ist das zugehörige Adverb."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "adj",
+					"label": "It was a beautiful song.",
+					"explanation": "Beautiful ist ein Adjektiv und beschreibt das Nomen song."
+				},
+				{
+					"answer": "adv",
+					"label": "She sings beautifully.",
+					"explanation": "Beautifully ist ein Adverb und beschreibt das Verb sings."
+				},
+				{
+					"answer": "irregular",
+					"label": "He plays well.",
+					"explanation": "Well ist das Adverb zu good und beschreibt die Handlung."
+				}
+			]
+		}
+	}
+]

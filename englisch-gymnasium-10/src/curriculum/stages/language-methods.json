@@ -1,0 +1,527 @@
+[
+	{
+		"id": "e10-phrasal-verbs",
+		"stage": "language-methods",
+		"title": "Phrasal verbs and idioms",
+		"skill": "Grundlegende Phrasal Verbs und idiomatische Wendungen verstehen und anwenden, inklusive trennbarer Formen und Reaktionsmuster.",
+		"bindings": ["1.2"],
+		"sourceIds": ["lp", "cambridge", "oxford"],
+		"paragraphs": [
+			"Ein Phrasal Verb besteht aus Verb + Partikel und hat oft eine neue Bedeutung: give up (aufgeben), look up (nachschlagen), look after (sich kümmern), turn down (ablehnen), put off (verschieben). Die Bedeutung erschließt du nicht immer aus den Einzelteilen – lerne sie als Einheit im Kontext.",
+			"Trennbare Phrasal Verbs nehmen ein Objekt zwischen Verb und Partikel: look the word up oder look up the word. Ein Pronomen steht immer dazwischen: look it up, nicht look up it. Untrennbare wie look after bleiben zusammen: look after the baby.",
+			"Idiomatische Wendungen sind feste Bilder: it is raining cats and dogs (starker Regen), break the ice (das Eis brechen). Reaktionsmuster wie So do I oder Neither can I gehören zum Gespräch. Lerne Wendungen in ganzen Sätzen, nicht als isolierte Liste."
+		],
+		"material": "She gave up smoking last year. He looked the word up in the dictionary. Please look it up again. They look after their neighbour’s cat. The company turned down the offer. We had to put off the meeting. When the rain started, it was raining cats and dogs, so we stayed in and broke the ice with a game.",
+		"materialLabel": "Originaler Übungstext zu Phrasal Verbs und Idiomen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence places the pronoun correctly in a separable phrasal verb?",
+			"answer": "He looked it up.",
+			"wrong": ["He looked up it.", "He up looked it."],
+			"explanation": "Bei trennbaren Phrasal Verbs steht ein Pronomen zwischen Verb und Partikel: look it up. Look up it ist falsch."
+		},
+		"takeaway": "Phrasal Verb = Verb + Partikel mit neuer Bedeutung (give up, look up, look after). Trennbar: Pronomen dazwischen (look it up). Untrennbar: look after the baby. Idiome als feste Bilder lernen; Reaktionsmuster (So do I) üben.",
+		"practice": [
+			{
+				"prompt": "She gave ___ smoking last year. (Partikel: aufgeben)",
+				"answers": ["up"],
+				"feedback": "Give up bedeutet aufgeben."
+			},
+			{
+				"prompt": "Please look it ___. (Partikel: nachschlagen, Pronomen dazwischen)",
+				"answers": ["up"],
+				"feedback": "Look it up – das Pronomen steht zwischen Verb und Partikel."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Replace the underlined words with a phrasal verb: (a) She stopped smoking. (b) He searched for the word in the dictionary. (c) They rejected the offer.",
+				"model": "(a) She gave up smoking. (b) He looked the word up. (c) They turned down the offer.",
+				"criteria": [
+					"Give up, look up und turn down sind korrekt verwendet.",
+					"Die Bedeutung passt zum Kontext.",
+					"Die Form ist grammatisch richtig."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short dialogue (6 lines) using three phrasal verbs and one idiom. Include a reaction pattern such as So do I or Neither can I.",
+				"model": "A: I gave up coffee last week. B: So did I! A: Really? I had to put off the decision for days. B: Neither could I at first. A: Let us break the ice with a tea instead. B: Good idea, I will look up a café nearby.",
+				"criteria": [
+					"Drei Phrasal Verbs sind verwendet.",
+					"Ein Idiom ist eingebaut.",
+					"Ein Reaktionsmuster ist korrekt eingesetzt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Bedeutung, trennbar oder Idiom?",
+				"pieces": [
+					{ "id": "meaning", "label": "New meaning", "note": "Verb + Partikel ergibt eine neue Bedeutung, zum Beispiel give up = aufgeben." },
+					{ "id": "separable", "label": "Separable", "note": "Trennbare Phrasal Verbs nehmen ein Pronomen zwischen Verb und Partikel: look it up." },
+					{ "id": "idiom", "label": "Idiom", "note": "Feste Wendungen mit bildlicher Bedeutung, zum Beispiel break the ice." }
+				]
+			},
+			"goals": [
+				{ "answer": "separable", "label": "look it up", "explanation": "Das Pronomen steht zwischen Verb und Partikel – ein trennbares Phrasal Verb." },
+				{ "answer": "idiom", "label": "break the ice", "explanation": "Das ist ein Idiom mit bildlicher Bedeutung: das Eis brechen." },
+				{ "answer": "meaning", "label": "give up = aufgeben", "explanation": "Verb + Partikel ergibt eine neue Bedeutung, die man als Einheit lernt." }
+			]
+		}
+	},
+	{
+		"id": "e10-false-friends",
+		"stage": "language-methods",
+		"title": "Beware of false friends",
+		"skill": "Wichtige false friends zwischen Deutsch und Englisch erkennen und korrekt übersetzen.",
+		"bindings": ["1.2"],
+		"sourceIds": ["lp", "cambridge"],
+		"paragraphs": [
+			"False friends sind Wörter, die ähnlich klingen, aber etwas anderes bedeuten. Actual heißt tatsächlich, nicht aktuell (das ist current). Become heißt werden, nicht bekommen (das ist get oder receive). Chef heißt Küchenchef, nicht Chef im Sinne von Vorgesetztem (das ist boss).",
+			"Weitere Stolpersteine: Handy ist im Englischen praktisch, das Mobiltelefon heißt mobile phone. Gift heißt Geschenk, nicht Gift (das ist poison). Rat heißt Ratte, nicht Rat (das ist advice). Solche Wörter führen leicht zu Missverständnissen, weil das Deutsche eine andere Bedeutung nahelegt.",
+			"Prüfe bei jedem ähnlich klingenden Wort die Bedeutung im Kontext und im Wörterbuch. Lerne false friends als Paare mit der richtigen Übersetzung, damit du sie in eigenen Texten vermeidest."
+		],
+		"material": "The actual cost was higher than expected, not the current cost. She became a teacher, she did not become a book. The chef cooked dinner, while the boss signed the contract. My phone is handy, but in English a mobile phone is not called a handy. The gift was a present, not poison. Be careful with false friends.",
+		"materialLabel": "Originaler Übungstext zu false friends",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the English word actual mean?",
+			"answer": "tatsächlich (real, not current)",
+			"wrong": ["aktuell (current)", "schließlich (finally)"],
+			"explanation": "Actual bedeutet tatsächlich oder wirklich. Aktuell heißt current. Das ist ein klassischer false friend."
+		},
+		"takeaway": "False friends: actual = tatsächlich (nicht aktuell), become = werden (nicht bekommen), chef = Küchenchef (nicht boss), handy = praktisch (nicht Mobiltelefon), gift = Geschenk (nicht poison). Bedeutung im Kontext prüfen.",
+		"practice": [
+			{
+				"prompt": "She ___ a teacher last year. (Verb: werden, nicht bekommen)",
+				"answers": ["became"],
+				"feedback": "Become heißt werden; became ist die Vergangenheitsform."
+			},
+			{
+				"prompt": "The ___ cooked a wonderful dinner. (Nomen: Küchenchef)",
+				"answers": ["chef"],
+				"feedback": "Chef bedeutet Küchenchef; der Vorgesetzte heißt boss."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Correct the false friends: (a) The actual news is from today. (b) I became a letter. (c) The boss cooked the meal.",
+				"model": "(a) The current news is from today. (b) I received a letter. (c) The chef cooked the meal. Actual means real, become means werden, and the person who cooks is the chef.",
+				"criteria": [
+					"Alle drei false friends sind korrigiert.",
+					"Die richtige Bedeutung ist verwendet.",
+					"Die Korrektur ist kurz begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write five sentences that each use one false friend correctly (actual, become, chef, handy, gift). Add the German meaning in brackets.",
+				"model": "The actual reason was simple (tatsächlich). She became a doctor (wurde). The chef prepared the soup (Küchenchef). This tool is handy (praktisch). The gift was a book (Geschenk).",
+				"criteria": [
+					"Fünf false friends sind korrekt verwendet.",
+					"Die deutsche Bedeutung ist angegeben.",
+					"Die Sätze sind sinnvoll."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Tatsächlich, werden oder Küchenchef?",
+				"pieces": [
+					{ "id": "actual", "label": "actual", "note": "Actual bedeutet tatsächlich, nicht aktuell (current)." },
+					{ "id": "become", "label": "become", "note": "Become bedeutet werden, nicht bekommen (get/receive)." },
+					{ "id": "chef", "label": "chef", "note": "Chef bedeutet Küchenchef, nicht Vorgesetzter (boss)." }
+				]
+			},
+			"goals": [
+				{ "answer": "become", "label": "She became a teacher.", "explanation": "Become heißt werden; sie wurde Lehrerin." },
+				{ "answer": "chef", "label": "The chef cooked dinner.", "explanation": "Chef ist der Küchenchef, nicht der Vorgesetzte." },
+				{ "answer": "actual", "label": "the actual cost", "explanation": "Actual bedeutet tatsächlich; die tatsächlichen Kosten." }
+			]
+		}
+	},
+	{
+		"id": "e10-topic-words",
+		"stage": "language-methods",
+		"title": "Words for history and values",
+		"skill": "Einen themengebundenen Aufbauwortschatz zu historischen Entwicklungen, politischem Handeln und weltanschaulichen Fragen beherrschen.",
+		"bindings": ["1.2"],
+		"sourceIds": ["lp", "archives"],
+		"paragraphs": [
+			"Für die Themen des zehnten Schuljahrs brauchst du einen Aufbauwortschatz: historische Begriffe (slavery, segregation, civil rights, amendment, boycott), politisches Handeln (devolution, parliament, vote, protest, law) und weltanschauliche Fragen (equality, justice, freedom, dignity, discrimination).",
+			"Lerne diese Wörter in Zusammenhängen, nicht als lose Liste. Ein Wort wie segregation erschließt sich über den Kontext der getrennten Schulen und Busse; equality über den Kampf um gleiche Rechte. Wortfamilien helfen: equal → equality → equally; discriminate → discrimination.",
+			"Wende den Wortschatz in eigenen Sätzen und Texten an, um ihn zu festigen. Ein thematisches Netz (mind map) verbindet verwandte Begriffe und macht sie abrufbar. So kannst du historische und politische Fragen präzise besprechen."
+		],
+		"material": "Slavery was abolished by an amendment. Segregation kept people apart until the civil rights movement fought for equality. A boycott and peaceful protest put pressure on politicians. Devolution gave Scotland its own parliament. The debate turns on justice, freedom and dignity, and on ending discrimination.",
+		"materialLabel": "Originaler Übungstext zum Aufbauwortschatz Geschichte und Werte",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word means the unfair treatment of people based on group membership?",
+			"answer": "discrimination",
+			"wrong": ["devolution", "amendment"],
+			"explanation": "Discrimination bedeutet Diskriminierung. Devolution ist die Übertragung von Befugnissen, amendment eine Verfassungsänderung."
+		},
+		"takeaway": "Aufbauwortschatz: Geschichte (slavery, segregation, civil rights, amendment, boycott), Politik (devolution, parliament, vote, protest), Werte (equality, justice, freedom, dignity, discrimination). In Kontexten und Wortfamilien lernen.",
+		"practice": [
+			{
+				"prompt": "The civil rights movement fought for ___. (Nomen: Gleichheit)",
+				"answers": ["equality"],
+				"feedback": "Equality bedeutet Gleichheit."
+			},
+			{
+				"prompt": "___ gave Scotland its own parliament. (Nomen: Devolution)",
+				"answers": ["Devolution"],
+				"feedback": "Devolution übertrug Schottland eigene gesetzgebende Befugnisse."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build word families: equal, discriminate, free, just. Write the noun and adverb forms where they exist.",
+				"model": "equal → equality (noun) → equally (adverb). discriminate → discrimination (noun). free → freedom (noun) → freely (adverb). just → justice (noun) → justly (adverb).",
+				"criteria": [
+					"Vier Wortfamilien sind gebildet.",
+					"Nomen- und Adverbformen sind korrekt.",
+					"Die Bedeutung bleibt erkennbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short paragraph (5 sentences) about a historical or political question using at least six topic words. Underline them and explain one in your own words.",
+				"model": "The civil rights movement fought segregation and discrimination. Through boycott and protest it demanded equality and justice. An amendment had abolished slavery, but freedom was not yet real for all. The struggle shows how law and dignity are linked. Segregation means keeping people apart by force of custom or law.",
+				"criteria": [
+					"Mindestens sechs Themenwörter sind verwendet.",
+					"Ein Wort ist in eigenen Worten erklärt.",
+					"Der Absatz ist zusammenhängend."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Geschichte, Politik oder Werte?",
+				"pieces": [
+					{ "id": "history", "label": "History words", "note": "Slavery, segregation, civil rights, amendment, boycott." },
+					{ "id": "politics", "label": "Politics words", "note": "Devolution, parliament, vote, protest, law." },
+					{ "id": "values", "label": "Values words", "note": "Equality, justice, freedom, dignity, discrimination." }
+				]
+			},
+			"goals": [
+				{ "answer": "politics", "label": "devolution, parliament, vote", "explanation": "Das sind Wörter zu politischem Handeln." },
+				{ "answer": "history", "label": "slavery, segregation, boycott", "explanation": "Das sind Wörter zu historischen Entwicklungen." },
+				{ "answer": "values", "label": "equality, justice, dignity", "explanation": "Das sind Wörter zu weltanschaulichen Fragen." }
+			]
+		}
+	},
+	{
+		"id": "e10-pronunciation",
+		"stage": "language-methods",
+		"title": "Stress, pauses and melody",
+		"skill": "Bei längeren freien Äußerungen Satzmelodie und Rhythmus beachten, bewusst Pausen setzen und sinnvoll betonen.",
+		"bindings": ["1.2"],
+		"sourceIds": ["lp"],
+		"speaking": true,
+		"paragraphs": [
+			"Englisch ist ein rhythmischer Sprachtyp: Betonte Silben folgen in etwa regelmäßigem Abstand, unbetonte werden verkürzt. Inhalts Wörter (Nomen, Verben, Adjektive) werden betont, Funktionswörter (Artikel, Präpositionen) meist nicht. Das gibt dem Satz seinen Rhythmus.",
+			"Die Satzmelodie (intonation) steigt oft bei Ja/Nein-Fragen und fällt bei Aussagesätzen und W-Fragen. Bewusste Pausen gliedern längere Äußerungen und geben dem Publikum Zeit. Betonung hebt das Wichtigste hervor: I did not say THAT kann je nach Betonung Verschiedenes bedeuten.",
+			"Übe mit einem Partner oder einer installierten Stimme: Markiere Betonung und Pausen in einem Skript, sprich es laut und vergleiche. Die App nimmt nichts auf und bewertet keine Flüssigkeit; sie hilft dir, die Muster zu erkennen."
+		],
+		"material": "Mark the stress: The MARket Opens at NINE. Pause after sense groups: After the meeting, / we walked to the river. Rising for a yes/no question: Are you COMing? Falling for a statement: We are LEAVing. Stress changes meaning: I did not SAY that (someone else did) versus I did not say THAT (I said something else).",
+		"materialLabel": "Originaler Übungstext zu Betonung, Pausen und Satzmelodie",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What intonation does a yes/no question usually have?",
+			"answer": "Rising at the end.",
+			"wrong": ["Falling at the end.", "No melody at all."],
+			"explanation": "Ja/Nein-Fragen steigen oft am Ende. Aussagesätze und W-Fragen fallen meist."
+		},
+		"takeaway": "Rhythmus: Inhaltswörter betont, Funktionswörter verkürzt. Satzmelodie: Ja/Nein-Frage steigend, Aussage/W-Frage fallend. Pausen gliedern; Betonung hebt Wichtiges hervor und kann Bedeutung ändern.",
+		"practice": [
+			{
+				"prompt": "A yes/no question usually has ___ intonation. (Adjektiv: steigend)",
+				"answers": ["rising"],
+				"feedback": "Ja/Nein-Fragen haben meist steigende (rising) Satzmelodie."
+			},
+			{
+				"prompt": "Content words like nouns and verbs are ___. (Adjektiv: betont)",
+				"answers": ["stressed"],
+				"feedback": "Inhaltswörter werden betont (stressed), Funktionswörter meist nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mark stress and pauses in this sentence and say it aloud: 'After the meeting we walked to the river and talked about the plan.' Write your marked version.",
+				"model": "After the MEEting / we WALKED to the RIver / and TALKED about the PLAN. Content words stressed, pauses after sense groups, falling melody at the end.",
+				"criteria": [
+					"Inhaltswörter sind als betont markiert.",
+					"Pausen gliedern die Sinngruppen.",
+					"Die Satzmelodie ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare a 30-second free utterance on a topic you know. Mark stress, two pauses and the intonation, then rehearse with a partner or a local voice. Note your plan here.",
+				"model": "Topic: why I like history. Stress the key nouns and verbs, pause after each reason, fall at the end of statements and rise on a rhetorical question. I will rehearse aloud and compare with a partner, focusing on rhythm rather than speed.",
+				"criteria": [
+					"Betonung, Pausen und Melodie sind geplant.",
+					"Die Äußerung ist als freies Sprechen angelegt.",
+					"Ein Partner oder eine lokale Stimme ist eingeplant."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Betonung, Pause oder Melodie?",
+				"pieces": [
+					{ "id": "stress", "label": "Stress", "note": "Inhaltswörter werden betont und geben den Rhythmus." },
+					{ "id": "pause", "label": "Pause", "note": "Bewusste Pausen gliedern längere Äußerungen." },
+					{ "id": "intonation", "label": "Intonation", "note": "Satzmelodie: steigend bei Ja/Nein-Fragen, fallend bei Aussagen." }
+				]
+			},
+			"goals": [
+				{ "answer": "intonation", "label": "Are you coming? (steigend)", "explanation": "Ja/Nein-Fragen haben meist steigende Satzmelodie." },
+				{ "answer": "stress", "label": "The MARket Opens at NINE", "explanation": "Betonte Inhaltswörter geben dem Satz seinen Rhythmus." },
+				{ "answer": "pause", "label": "After the meeting, / we walked …", "explanation": "Eine Pause gliedert die Sinngruppen und gibt dem Publikum Zeit." }
+			]
+		}
+	},
+	{
+		"id": "e10-learning-plan",
+		"stage": "language-methods",
+		"title": "Plan your own learning",
+		"skill": "Das eigene Sprachniveau einschätzen (Selbstevaluation), Fehler analysieren und einen individuellen Lernprozess mit passenden Strategien gestalten.",
+		"bindings": ["4"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Selbstevaluation heißt, das eigene Können realistisch einzuschätzen: Was kann ich schon sicher, wo bin ich unsicher? Ein kurzer Check pro Thema zeigt Stärken und Fehlerquellen. Darauf aufbauend wählst du Lernstrategien, die zu dir passen – Vernetzung, Strukturierung, Memorierung.",
+			"Ein Fehlerlogbuch macht Fehler nutzbar: Notiere den Fehler, die Korrektur und die Regel dahinter. So erkennst du Muster (zum Beispiel wiederholt falsche Zeitform nach since) und verhütest sie künftig. Fehlerprophylaxe ist aktives Lernen aus eigenen Fehlern, nicht bloßes Korrigieren.",
+			"Ein Vierwochenplan mit kleinen, konkreten Zielen und Wiederholungen festigt das Gelernte. Plane kurze Einheiten, mische Themen und prüfe dich selbst. Die App speichert deine Notizen lokal; sie bewertet nicht, sondern hilft dir, deinen Prozess zu steuern."
+		],
+		"material": "Error log: Mistake: I live here since 2020. Correction: I have lived here since 2020. Rule: since + present perfect. Self-evaluation: tenses are shaky, vocabulary is strong. Plan: week one tenses, week two passive, week three conditionals, week four mixed review. Ten minutes a day, self-test at the end of each week.",
+		"materialLabel": "Originaler Übungstext zu Selbstevaluation, Fehlerlogbuch und Lernplan",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What three things belong in an error log?",
+			"answer": "The mistake, the correction and the rule behind it.",
+			"wrong": [
+				"Only the corrected sentence.",
+				"A list of new words with no context."
+			],
+			"explanation": "Ein Fehlerlogbuch hält Fehler, Korrektur und Regel fest, damit du Muster erkennst und Fehler verhütest."
+		},
+		"takeaway": "Selbstevaluation: Stärken und Fehlerquellen erkennen. Fehlerlogbuch: Fehler + Korrektur + Regel. Vierwochenplan mit kleinen Zielen, Wiederholung und Selbsttest. Strategien passend zum eigenen Stand wählen.",
+		"practice": [
+			{
+				"prompt": "An error log records the mistake, the correction and the ___. (Nomen: Regel)",
+				"answers": ["rule"],
+				"feedback": "Das Fehlerlogbuch hält Fehler, Korrektur und Regel fest."
+			},
+			{
+				"prompt": "Assessing your own level is called self-___. (Nomen: Evaluation)",
+				"answers": ["evaluation"],
+				"feedback": "Self-evaluation bedeutet Selbsteinschätzung des eigenen Niveaus."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write three error-log entries from your own mistakes: mistake, correction, rule. Then name one strength and one weakness.",
+				"model": "1) I live here since 2020 → I have lived here since 2020 → since + present perfect. 2) She said me → She told me → tell + person. 3) If I would have → If I had → no would after if. Strength: vocabulary. Weakness: tense sequence.",
+				"criteria": [
+					"Drei Einträge mit Fehler, Korrektur und Regel.",
+					"Eine Stärke und eine Schwäche sind benannt.",
+					"Die Regeln sind korrekt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a four-week learning plan based on your self-evaluation: weekly goals, daily time, one strategy per week and a self-test. Note it here.",
+				"model": "Week one: tenses, ten minutes daily, timeline strategy, self-test on Friday. Week two: passive, transformation exercises. Week three: conditionals, mixed sentences. Week four: review all, error-log check. Each week ends with a short self-test to measure progress.",
+				"criteria": [
+					"Vier Wochen mit konkreten Zielen sind geplant.",
+					"Eine Strategie pro Woche ist genannt.",
+					"Ein Selbsttest ist eingeplant."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Einschätzen, Fehler nutzen oder planen?",
+				"pieces": [
+					{ "id": "selfeval", "label": "Self-evaluation", "note": "Das eigene Niveau realistisch einschätzen: Stärken und Fehlerquellen." },
+					{ "id": "errorlog", "label": "Error log", "note": "Fehler, Korrektur und Regel festhalten, um Muster zu erkennen." },
+					{ "id": "plan", "label": "Learning plan", "note": "Ein Vierwochenplan mit kleinen Zielen, Wiederholung und Selbsttest." }
+				]
+			},
+			"goals": [
+				{ "answer": "errorlog", "label": "Fehler, Korrektur, Regel", "explanation": "Das ist ein Fehlerlogbuch-Eintrag, der Fehler nutzbar macht." },
+				{ "answer": "plan", "label": "Woche für Woche mit Selbsttest", "explanation": "Das ist ein Lernplan mit konkreten Zielen und Wiederholung." },
+				{ "answer": "selfeval", "label": "Was kann ich sicher, wo nicht?", "explanation": "Das ist Selbstevaluation des eigenen Sprachniveaus." }
+			]
+		}
+	},
+	{
+		"id": "e10-word-inference",
+		"stage": "language-methods",
+		"title": "Work out new words",
+		"skill": "Die Bedeutung unbekannter Wörter mit Wortbildung, Kontext und Weltwissen erschließen und das einsprachige Wörterbuch gezielt einsetzen.",
+		"bindings": ["1.1", "4"],
+		"sourceIds": ["lp", "oxford", "cambridge"],
+		"paragraphs": [
+			"Unbekannte Wörter erschließt du mit mehreren Techniken. Wortbildung: Präfixe (un-, re-, dis-), Suffixe (-tion, -able, -ly) und Wurzeln geben Hinweise. Unpredictable = un- (nicht) + predict (vorhersagen) + -able (fähig) → nicht vorhersehbar. Verwandte Wörter und Wortfamilien helfen ebenfalls.",
+			"Der Kontext liefert oft die Bedeutung: Ein Satz erklärt, umschreibt oder kontrastiert das neue Wort. Auch dein Weltwissen und das Deutsche (oder weitere Sprachen) können Hinweise geben, ohne dass du jedes Wort nachschlägst. Lies den ganzen Satz, bevor du entscheidest.",
+			"Das einsprachige Wörterbuch (monolingual dictionary) gibt Definition, Beispiel und Aussprache und hält dich im Englischen. Nutze es gezielt für Schlüsselwörter, nicht für jedes Wort. So bleibt der Lesefluss erhalten und du lernst, Bedeutung selbständig zu erschließen."
+		],
+		"material": "The outcome was unpredictable: un- means not, predict means to foretell, and -able means capable of, so unpredictable means not able to be foretold. The context adds a clue: nobody knew what would happen. A monolingual dictionary defines unpredictable as not able to be predicted and gives an example sentence.",
+		"materialLabel": "Originaler Übungstext zur Worterschließung",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the prefix un- in unpredictable mean?",
+			"answer": "not",
+			"wrong": ["again", "before"],
+			"explanation": "Un- bedeutet nicht. Re- bedeutet wieder, pre- bedeutet vor. Unpredictable = nicht vorhersehbar."
+		},
+		"takeaway": "Worterschließung: Wortbildung (Präfix un-/re-/dis-, Suffix -tion/-able/-ly, Wurzel), Kontext, Weltwissen. Einsprachiges Wörterbuch gezielt für Schlüsselwörter nutzen; Lesefluss erhalten.",
+		"practice": [
+			{
+				"prompt": "The prefix re- in rewrite means ___. (Bedeutung)",
+				"answers": ["again"],
+				"feedback": "Re- bedeutet wieder; rewrite heißt wieder schreiben / umschreiben."
+			},
+			{
+				"prompt": "A dictionary in one language is a ___ dictionary. (Adjektiv: einsprachig)",
+				"answers": ["monolingual"],
+				"feedback": "Ein monolingual dictionary ist einsprachig und hält dich im Englischen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Work out the meaning of these words from their parts: disagreement, reusable, hopeless. Explain the prefix or suffix you used.",
+				"model": "disagreement: dis- (not) + agree + -ment (noun) → the state of not agreeing. reusable: re- (again) + use + -able (capable) → able to be used again. hopeless: hope + -less (without) → without hope.",
+				"criteria": [
+					"Alle drei Wörter sind korrekt erschlossen.",
+					"Präfix oder Suffix ist benannt.",
+					"Die Bedeutung ist nachvollziehbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Take a short English text with three unknown words. Infer each from context or word formation, then check one in a monolingual dictionary. Note your reasoning.",
+				"model": "Word one: the context contrasted it with calm, so I inferred restless. Word two: un- plus certain gave uncertain. Word three: I checked resilience in a monolingual dictionary and found the capacity to recover. Context and parts solved two; the dictionary confirmed the third.",
+				"criteria": [
+					"Drei Wörter sind erschlossen.",
+					"Kontext oder Wortbildung ist als Methode genannt.",
+					"Ein Wörterbuch-Check ist dokumentiert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wortbildung, Kontext oder Wörterbuch?",
+				"pieces": [
+					{ "id": "formation", "label": "Word formation", "note": "Präfixe, Suffixe und Wurzeln geben Hinweise auf die Bedeutung." },
+					{ "id": "context", "label": "Context", "note": "Der Satz erklärt, umschreibt oder kontrastiert das neue Wort." },
+					{ "id": "dictionary", "label": "Monolingual dictionary", "note": "Das einsprachige Wörterbuch gibt Definition und Beispiel für Schlüsselwörter." }
+				]
+			},
+			"goals": [
+				{ "answer": "dictionary", "label": "Definition und Beispiel nachschlagen", "explanation": "Das einsprachige Wörterbuch gibt Definition und Beispiel und hält dich im Englischen." },
+				{ "answer": "formation", "label": "un- + predict + -able", "explanation": "Wortbildung erschließt die Bedeutung aus Präfix, Wurzel und Suffix." },
+				{ "answer": "context", "label": "nobody knew what would happen", "explanation": "Der Kontext liefert einen Hinweis auf die Bedeutung von unpredictable." }
+			]
+		}
+	},
+	{
+		"id": "e10-source-check",
+		"stage": "language-methods",
+		"title": "Check your sources",
+		"skill": "Informationen aus analogen und digitalen Medien sicher entnehmen und Quellen kritisch prüfen, auch für eigene Recherchen.",
+		"bindings": ["4"],
+		"sourceIds": ["lp", "fullfact", "bbc-news", "pew"],
+		"paragraphs": [
+			"Für eigene Recherchen nutzt du viele Quellen: Nachrichtenportale, Lexika, offizielle Seiten. Prüfe jede Quelle kritisch: Wer veröffentlicht (who)? Wann wurde es aktualisiert (when)? Welche Belege werden genannt (evidence)? Eine bekannte Marke allein garantiert keine Richtigkeit.",
+			"Lateral reading heißt: Verlasse die Seite und prüfe, was andere seriöse Quellen über sie und ihre Behauptung sagen. Vergleiche mehrere unabhängige Quellen. Achte auf Interessen, Finanzierung und mögliche Voreingenommenheit. Ein Faktencheck wie Full Fact ordnet strittige Behauptungen ein.",
+			"Wähle Informationen gezielt für deine Aufgabe aus und notiere die Quelle, damit du sie belegen kannst. So wird aus einer Suche eine verlässliche Recherche. Gib keine aktuellen Zahlen aus dem Gedächtnis wieder, sondern prüfe sie an der Quelle."
+		],
+		"material": "Before trusting a news portal, ask who runs it, when the article was updated and what evidence it cites. Then read laterally: check what other reliable sources say about the site and the claim. Compare independent sources and watch for bias or funding interests. A fact-checking site can rate a disputed claim. Note the source so you can cite it.",
+		"materialLabel": "Originaler Übungstext zur Quellenprüfung",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does lateral reading mean?",
+			"answer": "Leaving the page to check what other reliable sources say about it.",
+			"wrong": [
+				"Reading the page from top to bottom carefully.",
+				"Trusting a well-known brand without checking."
+			],
+			"explanation": "Lateral reading heißt, die Seite zu verlassen und zu prüfen, was andere seriöse Quellen über sie und ihre Behauptung sagen."
+		},
+		"takeaway": "Quellenprüfung: who, when, evidence. Lateral reading: andere seriöse Quellen prüfen, unabhängige Quellen vergleichen, Interessen beachten. Faktencheck nutzen; Quelle notieren; keine Zahlen aus dem Gedächtnis.",
+		"practice": [
+			{
+				"prompt": "Checking what other sources say about a site is called ___ reading. (Adjektiv)",
+				"answers": ["lateral"],
+				"feedback": "Lateral reading prüft eine Quelle über andere seriöse Seiten."
+			},
+			{
+				"prompt": "The three source questions are who, when and ___. (Nomen: Belege)",
+				"answers": ["evidence"],
+				"feedback": "Die drei Prüffragen sind who, when und evidence."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Apply the who/when/evidence check to a news portal you know and write one sentence per question. Then name one fact-checking source.",
+				"model": "Who: the portal is run by a public broadcaster. When: the article shows a recent update date. Evidence: it cites official minutes and named experts. A fact-checking source I would use is Full Fact.",
+				"criteria": [
+					"Who, when und evidence sind beantwortet.",
+					"Eine Faktencheck-Quelle ist genannt.",
+					"Die Prüfung ist konkret."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a research on a current topic: name a question, two independent reliable sources, how you would read laterally, and how you would cite them. Do not invent statistics.",
+				"model": "Question: how has youth media use changed? Sources: Pew Research Center and a public broadcaster. I would read laterally by checking what other outlets say about each study. I would note author, date and link for citation, and avoid quoting numbers from memory.",
+				"criteria": [
+					"Eine Recherche-Frage ist formuliert.",
+					"Zwei unabhängige seriöse Quellen sind genannt.",
+					"Lateral reading und Zitieren sind geplant."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wer, wann oder Belege?",
+				"pieces": [
+					{ "id": "who", "label": "Who", "note": "Wer veröffentlicht die Quelle, und welche Interessen hat sie?" },
+					{ "id": "when", "label": "When", "note": "Wann wurde die Information veröffentlicht oder aktualisiert?" },
+					{ "id": "evidence", "label": "Evidence", "note": "Welche Belege werden genannt, und stimmen andere Quellen zu?" }
+				]
+			},
+			"goals": [
+				{ "answer": "evidence", "label": "Welche Belege werden genannt?", "explanation": "Die Evidence-Frage prüft Belege und den Abgleich mit anderen Quellen." },
+				{ "answer": "who", "label": "Wer betreibt die Seite?", "explanation": "Die Who-Frage prüft Herausgeber und mögliche Interessen." },
+				{ "answer": "when", "label": "Wann wurde es aktualisiert?", "explanation": "Die When-Frage prüft Aktualität und Datum." }
+			]
+		}
+	}
+]

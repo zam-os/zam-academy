@@ -1,0 +1,455 @@
+[
+	{
+		"id": "e10-slavery-civil-war",
+		"stage": "usa",
+		"title": "Slavery and the Civil War",
+		"skill": "Die historischen Hintergründe der African Americans einordnen: Sklaverei, der Amerikanische Bürgerkrieg und die Abschaffung der Sklaverei durch das 13. Amendment.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "archives", "nps"],
+		"paragraphs": [
+			"Ab 1619 wurden versklavte Afrikaner in die englischen Kolonien gebracht, zuerst nach Virginia. Über Jahrhunderte wurden Millionen Menschen im transatlantischen Sklavenhandel verschleppt und zur Arbeit gezwungen, besonders auf den Plantagen im Süden. Sklaverei war ein System, das Menschen als Eigentum behandelte.",
+			"Der Amerikanische Bürgerkrieg (1861–1865) wurde zwischen den Nordstaaten und den Südstaaten geführt; die Sklaverei war ein zentraler Konfliktpunkt. 1863 verkündete Abraham Lincoln die Emancipation Proclamation, die die Versklavten in den abtrünnigen Südstaaten für frei erklärte. 1865 schaffte das 13. Amendment die Sklaverei in den ganzen USA ab.",
+			"Die Abschaffung war ein entscheidender Schritt, aber nicht das Ende der Ungleichheit. Es folgten Jahrzehnte der Segregation und des Kampfes um Bürgerrechte. Ordne die Ereignisse auf einer Zeitlinie ein, um ihre Reihenfolge und Bedeutung zu verstehen."
+		],
+		"material": "From 1619 enslaved Africans were brought to the English colonies, first to Virginia. The transatlantic slave trade forced millions into labour, especially on southern plantations. The Civil War (1861 to 1865) was fought between the North and the South, with slavery at its centre. In 1863 Abraham Lincoln issued the Emancipation Proclamation. In 1865 the Thirteenth Amendment abolished slavery across the USA.",
+		"materialLabel": "Originaler Übungstext zu Sklaverei und Bürgerkrieg (Jahreszahlen gesichert)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What did the Thirteenth Amendment of 1865 do?",
+			"answer": "It abolished slavery across the USA.",
+			"wrong": [
+				"It gave women the right to vote.",
+				"It declared war on the South."
+			],
+			"explanation": "Das 13. Amendment von 1865 schaffte die Sklaverei in den gesamten USA ab. Das Frauenwahlrecht kam erst 1920 mit dem 19. Amendment."
+		},
+		"takeaway": "Ab 1619 versklavte Afrikaner in den Kolonien. Bürgerkrieg 1861–1865. Emancipation Proclamation 1863 (Lincoln). 13. Amendment 1865 schaffte die Sklaverei ab. Danach folgten Segregation und der Kampf um Bürgerrechte.",
+		"practice": [
+			{
+				"prompt": "The Civil War was fought from 1861 to ___. (Jahreszahl)",
+				"answers": ["1865"],
+				"feedback": "Der Amerikanische Bürgerkrieg dauerte von 1861 bis 1865."
+			},
+			{
+				"prompt": "The Thirteenth Amendment ___ slavery. (Verb: abschaffen, simple past)",
+				"answers": ["abolished"],
+				"feedback": "Abolished bedeutet schaffte ab; das 13. Amendment beendete die Sklaverei."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Place these events on a timeline with one sentence each: first enslaved Africans in Virginia, Emancipation Proclamation, Thirteenth Amendment.",
+				"model": "1619: the first enslaved Africans arrived in Virginia. 1863: Lincoln issued the Emancipation Proclamation. 1865: the Thirteenth Amendment abolished slavery across the USA.",
+				"criteria": [
+					"Die drei Ereignisse stehen in der richtigen Reihenfolge.",
+					"Die Jahreszahlen sind korrekt.",
+					"Ein Satz erklärt jedes Ereignis."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain to a younger pupil why abolishing slavery was important but not the end of inequality, in 4–5 sentences. Use at least two historical terms.",
+				"model": "The Thirteenth Amendment ended legal slavery in 1865, which was a huge step for human dignity. But former enslaved people still faced segregation and unequal laws for decades. The Civil War had freed them, yet freedom did not mean equal rights. That is why the Civil Rights Movement later fought for voting rights and equal treatment.",
+				"criteria": [
+					"Die Bedeutung der Abschaffung ist erklärt.",
+					"Die fortbestehende Ungleichheit ist benannt.",
+					"Mindestens zwei historische Begriffe werden verwendet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Sklaverei, Emanzipation, Abschaffung",
+				"pieces": [
+					{ "id": "c1619", "label": "1619 Virginia", "note": "1619 wurden die ersten versklavten Afrikaner nach Virginia gebracht." },
+					{ "id": "c1863", "label": "1863 Proclamation", "note": "1863 verkündete Lincoln die Emancipation Proclamation." },
+					{ "id": "c1865", "label": "1865 Amendment", "note": "1865 schaffte das 13. Amendment die Sklaverei in den USA ab." }
+				]
+			},
+			"goals": [
+				{ "answer": "c1619", "label": "Wann kamen die ersten versklavten Afrikaner an?", "explanation": "1619 wurden die ersten versklavten Afrikaner in die Kolonie Virginia gebracht." },
+				{ "answer": "c1865", "label": "Wann wurde die Sklaverei abgeschafft?", "explanation": "1865 schaffte das 13. Amendment die Sklaverei in den gesamten USA ab." },
+				{ "answer": "c1863", "label": "Wann verkündete Lincoln die Emanzipation?", "explanation": "1863 verkündete Abraham Lincoln die Emancipation Proclamation." }
+			]
+		}
+	},
+	{
+		"id": "e10-civil-rights",
+		"stage": "usa",
+		"title": "The Civil Rights Movement",
+		"skill": "Den Civil Rights Movement einordnen: Rosa Parks und der Montgomery Bus Boycott, der Marsch auf Washington 1963 und der Civil Rights Act 1964.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "archives-cra", "civil-rights-museum", "king-dream"],
+		"paragraphs": [
+			"Nach dem Bürgerkrieg blieb die Segregation im Süden bestehen: getrennte Schulen, Busse und Einrichtungen für Schwarze und Weiße. Der Civil Rights Movement kämpfte gewaltfrei für gleiche Rechte. 1955 weigerte sich Rosa Parks in Montgomery, Alabama, ihren Busplatz abzugeben; das löste den Montgomery Bus Boycott aus.",
+			"1963 fand der Marsch auf Washington statt, bei dem Martin Luther King Jr. seine Rede „I Have a Dream“ hielt. Der Civil Rights Act von 1964 verbot die Segregation in öffentlichen Einrichtungen und Diskriminierung am Arbeitsplatz. Der Voting Rights Act von 1965 schützte das Wahlrecht.",
+			"Diese Erfolge waren das Ergebnis organisierten, gewaltfreien Protests und vieler unbekannter Mitwirkender. Ordne die Meilensteine auf einer Zeitlinie ein und erkenne, wie moralischer Druck zu politischem Wandel führte."
+		],
+		"material": "After the Civil War, segregation kept Black and white people apart in schools, buses and public places. In 1955 Rosa Parks refused to give up her bus seat in Montgomery, Alabama, sparking the Montgomery Bus Boycott. In 1963 the March on Washington brought hundreds of thousands together, and Martin Luther King Jr. delivered his I Have a Dream speech. The Civil Rights Act of 1964 banned segregation in public places, and the Voting Rights Act of 1965 protected the right to vote.",
+		"materialLabel": "Originaler Übungstext zum Civil Rights Movement (Jahreszahlen gesichert)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which civil rights leader delivered the famous I Have a Dream speech at the March on Washington in 1963?",
+			"answer": "Martin Luther King Jr.",
+			"wrong": ["Abraham Lincoln", "Malcolm X"],
+			"explanation": "Martin Luther King Jr. hielt die Rede „I Have a Dream“ 1963 beim Marsch auf Washington. Lincoln war Präsident im Bürgerkrieg, Malcolm X vertrat einen anderen Ansatz."
+		},
+		"takeaway": "1955 Rosa Parks und Montgomery Bus Boycott. 1963 Marsch auf Washington mit Kings „I Have a Dream“. Civil Rights Act 1964 gegen Segregation, Voting Rights Act 1965 für das Wahlrecht.",
+		"practice": [
+			{
+				"prompt": "Rosa Parks refused to give up her bus seat in ___. (Jahreszahl)",
+				"answers": ["1955"],
+				"feedback": "1955 weigerte sich Rosa Parks in Montgomery, ihren Busplatz abzugeben."
+			},
+			{
+				"prompt": "The Civil Rights Act of 1964 banned ___ in public places. (Nomen: Segregation)",
+				"answers": ["segregation"],
+				"feedback": "Der Civil Rights Act von 1964 verbot die Segregation in öffentlichen Einrichtungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Order these milestones and add one sentence each: Montgomery Bus Boycott, March on Washington, Civil Rights Act, Voting Rights Act.",
+				"model": "1955 Montgomery Bus Boycott began after Rosa Parks refused to move. 1963 the March on Washington heard King's I Have a Dream speech. 1964 the Civil Rights Act banned segregation in public places. 1965 the Voting Rights Act protected the right to vote.",
+				"criteria": [
+					"Die vier Meilensteine stehen in der richtigen Reihenfolge.",
+					"Die Jahreszahlen sind korrekt.",
+					"Ein Satz erklärt jeden Meilenstein."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain how non-violent protest turned moral pressure into political change, using two examples from the movement, in 4–5 sentences.",
+				"model": "The Montgomery Bus Boycott showed economic pressure: Black citizens stopped using the buses for over a year. The March on Washington showed moral pressure: a huge peaceful crowd demanded equal rights. Both made injustice visible to the whole country. This pressure helped pass the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+				"criteria": [
+					"Zwei Beispiele des gewaltfreien Protests sind genannt.",
+					"Der Weg von moralischem Druck zu politischem Wandel ist erklärt.",
+					"Die Gesetze von 1964 und 1965 sind eingeordnet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Boycott, Marsch, Gesetze",
+				"pieces": [
+					{ "id": "c1955", "label": "1955 Boycott", "note": "1955 löste Rosa Parks den Montgomery Bus Boycott aus." },
+					{ "id": "c1963", "label": "1963 March", "note": "1963 fand der Marsch auf Washington mit Kings Rede statt." },
+					{ "id": "c1964", "label": "1964 Act", "note": "1964 verbot der Civil Rights Act die Segregation in öffentlichen Einrichtungen." }
+				]
+			},
+			"goals": [
+				{ "answer": "c1963", "label": "Wann hielt King die Rede I Have a Dream?", "explanation": "1963 hielt Martin Luther King Jr. die Rede beim Marsch auf Washington." },
+				{ "answer": "c1955", "label": "Wann begann der Busboykott?", "explanation": "1955 begann der Montgomery Bus Boycott nach Rosa Parks' Weigerung." },
+				{ "answer": "c1964", "label": "Wann wurde die Segregation verboten?", "explanation": "1964 verbot der Civil Rights Act die Segregation in öffentlichen Einrichtungen." }
+			]
+		}
+	},
+	{
+		"id": "e10-king-malcolm",
+		"stage": "usa",
+		"title": "King and Malcolm X",
+		"skill": "Die Ansätze von Martin Luther King Jr. und Malcolm X vergleichen und ihre gemeinsame Sorge um Freiheit und Würde einordnen.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "king-dream", "civil-rights-museum"],
+		"paragraphs": [
+			"Martin Luther King Jr. setzte auf gewaltfreien zivilen Ungehorsam, inspiriert von Gandhi. Er wollte Integration und gleiche Rechte durch friedlichen Protest, Boykotte und Märsche erreichen. Seine Rede „I Have a Dream“ steht für diese Hoffnung auf eine Gesellschaft, in der Menschen nicht nach ihrer Hautfarbe beurteilt werden.",
+			"Malcolm X vertrat zeitweise Black Nationalism und Selbstverteidigung „by any means necessary“. Er betonte Stolz, Selbstbestimmung und die Rechte der Schwarzen Gemeinschaft. Später löste er sich von der Nation of Islam und suchte breitere internationale Bündnisse für Menschenrechte.",
+			"Beide kämpften gegen Rassismus und für Würde, wählten aber unterschiedliche Wege. Vergleiche ihre Methoden, ohne sie zu vereinfachen: King setzte auf Integration und Gewaltfreiheit, Malcolm X auf Selbstbestimmung und Selbstverteidigung. Beide gehören zur Geschichte der African Americans."
+		],
+		"material": "Martin Luther King Jr. believed in non-violent civil disobedience, inspired by Gandhi. He sought integration through peaceful protest, boycotts and marches. Malcolm X, for a time, advocated Black nationalism and self-defence by any means necessary, stressing pride and self-determination. Later he left the Nation of Islam and sought broader human-rights alliances. Both fought against racism and for dignity, but chose different paths.",
+		"materialLabel": "Originaler Übungstext zum Vergleich von King und Malcolm X",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What was Martin Luther King Jr.'s main approach?",
+			"answer": "Non-violent civil disobedience and integration.",
+			"wrong": [
+				"Armed revolution.",
+				"Complete separation from the USA."
+			],
+			"explanation": "King setzte auf gewaltfreien zivilen Ungehorsam und Integration. Selbstverteidigung und Black Nationalism werden eher Malcolm X zugeordnet."
+		},
+		"takeaway": "King: gewaltfreier ziviler Ungehorsam, Integration (inspiriert von Gandhi). Malcolm X: zeitweise Black Nationalism und Selbstverteidigung, später breitere Menschenrechte. Beide kämpften gegen Rassismus und für Würde.",
+		"practice": [
+			{
+				"prompt": "King believed in non-___ civil disobedience. (Adjektiv: gewaltfrei)",
+				"answers": ["violent"],
+				"feedback": "Non-violent bedeutet gewaltfrei; Kings Ansatz war friedlicher Protest."
+			},
+			{
+				"prompt": "Malcolm X stressed pride and self-___. (Nomen: Bestimmung)",
+				"answers": ["determination"],
+				"feedback": "Self-determination bedeutet Selbstbestimmung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare King and Malcolm X in a short table: method, goal, and one shared concern. Write two sentences per person.",
+				"model": "King: non-violent protest and integration; goal was equal rights in a shared society. Malcolm X: self-defence and Black pride; goal was self-determination and dignity. Shared concern: both fought racism and wanted freedom and respect for African Americans.",
+				"criteria": [
+					"Methode und Ziel beider Personen sind genannt.",
+					"Eine gemeinsame Sorge ist benannt.",
+					"Der Vergleich ist sachlich und nicht vereinfachend."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Why might two leaders choose different paths against the same injustice? Discuss in 4–5 sentences, referring to King and Malcolm X and their historical context.",
+				"model": "Different experiences shape different strategies. King, a minister, trusted moral persuasion and peaceful mass protest. Malcolm X grew up facing violent racism and doubted that appeals to conscience would work. Both responded to the same injustice but judged the risks differently. Their debate shows that a movement can hold more than one approach.",
+				"criteria": [
+					"Unterschiedliche Wege werden mit Kontext erklärt.",
+					"Beide Leader sind sachlich eingeordnet.",
+					"Die gemeinsame Gegnerschaft zum Rassismus bleibt klar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Gewaltfreiheit, Selbstverteidigung oder gemeinsames Ziel?",
+				"pieces": [
+					{ "id": "nonviolence", "label": "Non-violence", "note": "King setzte auf gewaltfreien zivilen Ungehorsam und Integration." },
+					{ "id": "selfdefence", "label": "Self-defence", "note": "Malcolm X betonte zeitweise Selbstverteidigung und Black Nationalism." },
+					{ "id": "shared", "label": "Shared concern", "note": "Beide kämpften gegen Rassismus und für Freiheit und Würde." }
+				]
+			},
+			"goals": [
+				{ "answer": "shared", "label": "Wofür kämpften beide?", "explanation": "Beide kämpften gegen Rassismus und für Freiheit und Würde der African Americans." },
+				{ "answer": "nonviolence", "label": "Wofür steht King?", "explanation": "King setzte auf gewaltfreien zivilen Ungehorsam und Integration." },
+				{ "answer": "selfdefence", "label": "Wofür stand Malcolm X zeitweise?", "explanation": "Malcolm X betonte zeitweise Selbstverteidigung und Black Nationalism." }
+			]
+		}
+	},
+	{
+		"id": "e10-speech-analysis",
+		"stage": "usa",
+		"title": "Analysing a great speech",
+		"skill": "Rhetorische Stilmittel und Überzeugungstechniken in einer politischen Rede erkennen und ihre Wirkung auf das Publikum erklären.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp", "king-dream"],
+		"paragraphs": [
+			"Politische Reden überzeugen durch Stilmittel und durch Ethos, Pathos und Logos. Ethos ist die Glaubwürdigkeit des Sprechers, Pathos die Ansprache der Gefühle, Logos die Argumentation mit Fakten. Eine gute Analyse nennt nicht nur das Mittel, sondern erklärt seine Wirkung auf die Zuhörerschaft.",
+			"Wichtige Stilmittel: Anapher (Wiederholung am Satzanfang, „I have a dream …“), Metapher (bildlicher Vergleich ohne like/as), Antithese (Gegensatz in parallelem Bau), Tricolon (Dreierfigur) und rhetorische Frage. Kings Rede nutzt die Anapher, um eine emotionale Steigerung aufzubauen und die Kernbotschaft zu verstärken.",
+			"Analysiere in drei Schritten: Einleitung (Sprecher, Anlass, Datum, Publikum, These), Hauptteil (Argumentationsgang, Stilmittel mit Zitat und Wirkung) und Schluss (Bewertung der Gesamtwirkung). Die goldene Formel lautet: Zitat → Benennung des Mittels → Funktion und Wirkung."
+		],
+		"material": "In his 1963 speech Martin Luther King Jr. repeats I have a dream at the start of successive sentences. This anaphora builds an emotional crescendo. He calls the Declaration a promissory note, a metaphor for a promise not yet kept. He contrasts the sweltering summer of discontent with an invigorating autumn of freedom, an antithesis. The speech appeals to shared values (pathos), to the founding promise (logos) and to his moral authority (ethos).",
+		"materialLabel": "Originaler Analyse-Übungstext mit kurzen Zitaten aus Kings Rede",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which rhetorical device is used when King begins successive sentences with the exact words I have a dream?",
+			"answer": "Anaphora (repetition at the beginning of clauses)",
+			"wrong": [
+				"Alliteration (repetition of initial consonant sounds)",
+				"Hyperbole (deliberate exaggeration)"
+			],
+			"explanation": "Die Wiederholung derselben Worte am Anfang aufeinanderfolgender Sätze ist eine Anapher. Alliteration wiederholt Anlaute, Hyperbel übertreibt."
+		},
+		"takeaway": "Anapher = Wiederholung am Satzanfang („I have a dream“). Metapher = bildlicher Vergleich ohne like/as. Antithese = Gegensatz im parallelen Bau. Ethos/Pathos/Logos = Glaubwürdigkeit/Gefühl/Argument. Analyse: Zitat → Mittel → Wirkung.",
+		"practice": [
+			{
+				"prompt": "Repeating I have a dream at the start of sentences is an ___. (Stilmittel)",
+				"answers": ["anaphora"],
+				"feedback": "Die Wiederholung am Satzanfang ist eine Anapher (anaphora)."
+			},
+			{
+				"prompt": "An appeal to the audience's emotions is called ___. (griechischer Begriff)",
+				"answers": ["pathos"],
+				"feedback": "Pathos ist die Ansprache der Gefühle; Ethos die Glaubwürdigkeit, Logos die Argumentation."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Identify the device and explain its effect: (a) I have a dream … I have a dream … (b) a promissory note for a promise not kept (c) the sweltering summer of discontent versus an invigorating autumn of freedom.",
+				"model": "(a) Anaphora: the repetition builds emotional intensity and reinforces the core message. (b) Metaphor: it frames the founding promise as a debt still unpaid, making injustice concrete. (c) Antithesis: the contrast sharpens the choice between oppression and freedom.",
+				"criteria": [
+					"Jedes Mittel ist korrekt benannt.",
+					"Die Wirkung auf das Publikum ist erklärt.",
+					"Die Analyse folgt Zitat → Mittel → Wirkung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a three-part analysis of a short speech extract (intro, body with two devices and their effects, conclusion). Use ethos, pathos or logos at least once.",
+				"model": "Intro: King spoke in 1963 at the March on Washington to a huge crowd, urging equal rights. Body: the anaphora I have a dream builds hope (pathos); the promissory-note metaphor turns the founding promise into a logical claim (logos). Conclusion: the devices make the speech both moving and persuasive, which explains its lasting impact.",
+				"criteria": [
+					"Einleitung, Hauptteil und Schluss sind erkennbar.",
+					"Zwei Stilmittel sind mit Wirkung analysiert.",
+					"Ethos, Pathos oder Logos ist verwendet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Anapher, Metapher oder Antithese?",
+				"pieces": [
+					{ "id": "anaphora", "label": "Anaphora", "note": "Wiederholung am Satzanfang, zum Beispiel I have a dream." },
+					{ "id": "metaphor", "label": "Metaphor", "note": "Bildlicher Vergleich ohne like oder as, zum Beispiel a promissory note." },
+					{ "id": "antithesis", "label": "Antithesis", "note": "Gegensatz in parallelem Bau, zum Beispiel summer of discontent versus autumn of freedom." }
+				]
+			},
+			"goals": [
+				{ "answer": "anaphora", "label": "I have a dream … I have a dream …", "explanation": "Die Wiederholung am Satzanfang ist eine Anapher und erzeugt eine emotionale Steigerung." },
+				{ "answer": "antithesis", "label": "summer of discontent versus autumn of freedom", "explanation": "Der Gegensatz im parallelen Bau ist eine Antithese und schärft die Wahl." },
+				{ "answer": "metaphor", "label": "a promissory note for a promise not kept", "explanation": "Der bildliche Vergleich ohne like/as ist eine Metapher und macht die Ungerechtigkeit greifbar." }
+			]
+		}
+	},
+	{
+		"id": "e10-american-dream",
+		"stage": "usa",
+		"title": "The American Dream",
+		"skill": "Den American Dream als Idee und in der heutigen Wirklichkeit einordnen und die Modelle Melting Pot und Salad Bowl unterscheiden.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "archives-doi", "pew"],
+		"paragraphs": [
+			"Der American Dream ist die Vorstellung, dass jeder durch harte Arbeit unabhängig von Herkunft aufsteigen kann – „from rags to riches“. Seine Wurzel liegt in der Unabhängigkeitserklärung von 1776 mit dem Satz, dass alle Menschen gleich geschaffen sind und ein Recht auf Leben, Freiheit und das Streben nach Glück haben.",
+			"Heute wird der Traum kritisch diskutiert: wachsende Einkommensunterschiede, hohe Studien- und Gesundheitskosten und anhaltende Ungleichheit stellen die Frage, ob der Traum für alle erreichbar ist. Die Idee bleibt ein starkes kulturelles Leitbild, aber die Wirklichkeit ist widersprüchlich.",
+			"Zwei Modelle beschreiben die Einwanderungsgesellschaft: Melting Pot (verschiedene Kulturen verschmelzen zu einer einheitlichen amerikanischen Kultur) und Salad Bowl (verschiedene Kulturen behalten ihre Eigenheit und bestehen nebeneinander). Beide Modelle erklären, wie Vielfalt in den USA gedeutet wird."
+		],
+		"material": "The American Dream promises that anyone can rise through hard work, from rags to riches. Its root is the Declaration of Independence of 1776: all men are created equal, with rights to life, liberty and the pursuit of happiness. Today many ask whether the dream is still reachable, given income gaps and high costs. Two models describe immigration: the melting pot, where cultures blend into one, and the salad bowl, where cultures keep their own identity side by side.",
+		"materialLabel": "Originaler Übungstext zum American Dream und zur Einwanderungsgesellschaft",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which 1776 document declared that all men are created equal?",
+			"answer": "The Declaration of Independence",
+			"wrong": ["The Bill of Rights", "The Constitution of 1787"],
+			"explanation": "Die Unabhängigkeitserklärung von 1776 enthält den Satz, dass alle Menschen gleich geschaffen sind. Die Bill of Rights (1791) und die Verfassung (1787) sind andere Dokumente."
+		},
+		"takeaway": "American Dream: Aufstieg durch harte Arbeit (from rags to riches), Wurzel in der Declaration of Independence 1776. Heute kritisch diskutiert. Melting Pot = Verschmelzung, Salad Bowl = Nebeneinander der Kulturen.",
+		"practice": [
+			{
+				"prompt": "The American Dream promises a rise from rags to ___. (Nomen: Reichtum)",
+				"answers": ["riches"],
+				"feedback": "From rags to riches beschreibt den Aufstieg von Armut zu Reichtum."
+			},
+			{
+				"prompt": "In the salad ___ model, cultures keep their own identity. (Nomen)",
+				"answers": ["bowl"],
+				"feedback": "Das Salad-Bowl-Modell beschreibt das Nebeneinander verschiedener Kulturen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain the American Dream in 3 sentences and contrast the melting pot with the salad bowl in 2 sentences.",
+				"model": "The American Dream is the idea that anyone can succeed through hard work regardless of birth. It is rooted in the Declaration of Independence of 1776. Today people debate whether it is still reachable. The melting pot says cultures blend into one American culture. The salad bowl says cultures keep their own identity side by side.",
+				"criteria": [
+					"Der American Dream ist korrekt erklärt.",
+					"Die Wurzel von 1776 ist genannt.",
+					"Melting Pot und Salad Bowl sind unterschieden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Is the American Dream still attainable for everyone? Argue in 5–6 sentences with one ideal, one counter-argument and a conclusion. Suggest a source to research.",
+				"model": "The ideal says hard work leads to success for anyone. Yet rising costs and income gaps make mobility harder for many. Some people still rise from poverty, which keeps the dream alive. Others face barriers linked to race or class. On balance the dream is partly real but not equally reachable. I would research current data at the Pew Research Center.",
+				"criteria": [
+					"Ideal und Gegenargument sind genannt.",
+					"Eine begründete Schlussfolgerung steht am Ende.",
+					"Eine seriöse Quelle zur Recherche ist vorgeschlagen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Ideal, Wirklichkeit oder Identitätsmodell?",
+				"pieces": [
+					{ "id": "ideal", "label": "The ideal", "note": "Aufstieg durch harte Arbeit, unabhängig von der Herkunft (from rags to riches)." },
+					{ "id": "reality", "label": "Today's debate", "note": "Einkommensunterschiede und Kosten stellen die Erreichbarkeit in Frage." },
+					{ "id": "identity", "label": "Identity models", "note": "Melting Pot (Verschmelzung) und Salad Bowl (Nebeneinander) deuten Vielfalt." }
+				]
+			},
+			"goals": [
+				{ "answer": "reality", "label": "Ist der Traum für alle erreichbar?", "explanation": "Die heutige Debatte fragt, ob Einkommensunterschiede und Kosten den Traum unerreichbar machen." },
+				{ "answer": "identity", "label": "Melting Pot oder Salad Bowl?", "explanation": "Diese Modelle beschreiben, wie Einwanderung und kulturelle Vielfalt gedeutet werden." },
+				{ "answer": "ideal", "label": "From rags to riches durch Arbeit", "explanation": "Das Ideal verspricht Aufstieg durch harte Arbeit, unabhängig von der Herkunft." }
+			]
+		}
+	},
+	{
+		"id": "e10-usa-today",
+		"stage": "usa",
+		"title": "African Americans today",
+		"skill": "Politische Folgen und die heutige Situation der African Americans einordnen: Barack Obama, Black Lives Matter und aktuelle Entwicklungen.",
+		"bindings": ["2", "5"],
+		"sourceIds": ["lp", "obama-archive", "pew"],
+		"paragraphs": [
+			"Der Civil Rights Movement hatte politische Folgen: gleiche Rechte wurden gesetzlich verankert, und Schwarze Amerikaner gewannen mehr politische Teilhabe. 2008 wurde Barack Obama als erster African American zum Präsidenten der USA gewählt – ein historischer Meilenstein, der die Möglichkeiten des Wandels zeigte.",
+			"Gleichzeitig bestehen Ungleichheiten fort. Die Bewegung Black Lives Matter (gegründet 2013) macht auf Rassismus und Polizeigewalt aufmerksam und fordert gleiche Behandlung. Sie ist Teil einer andauernden Debatte über Gerechtigkeit und die heutige Situation der African Americans.",
+			"Die heutige Situation ist also widersprüchlich: historische Fortschritte und bleibende Probleme. Für aktuelle Zahlen und Entwicklungen solltest du seriöse Quellen wie das Pew Research Center prüfen, statt Statistiken aus dem Gedächtnis zu nennen."
+		],
+		"material": "The Civil Rights Movement led to legal equal rights and greater political participation. In 2008 Barack Obama was elected as the first African American president of the USA, a historic milestone. Yet inequalities remain. Black Lives Matter, founded in 2013, draws attention to racism and police violence and demands equal treatment. The situation today mixes historic progress with ongoing problems.",
+		"materialLabel": "Originaler Übungstext zur heutigen Situation (Jahreszahlen gesichert)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Who was the first African American president of the USA, elected in 2008?",
+			"answer": "Barack Obama",
+			"wrong": ["Martin Luther King Jr.", "Abraham Lincoln"],
+			"explanation": "Barack Obama wurde 2008 als erster African American zum Präsidenten gewählt. King war Bürgerrechtler, Lincoln Präsident im Bürgerkrieg."
+		},
+		"takeaway": "Politische Folgen: gleiche Rechte, mehr Teilhabe. 2008 Barack Obama als erster schwarzer Präsident. Black Lives Matter (2013) gegen Rassismus und Polizeigewalt. Heute: Fortschritt und bleibende Probleme; aktuelle Zahlen bei seriösen Quellen prüfen.",
+		"practice": [
+			{
+				"prompt": "Barack Obama was elected president in ___. (Jahreszahl)",
+				"answers": ["2008"],
+				"feedback": "2008 wurde Barack Obama als erster African American zum Präsidenten gewählt."
+			},
+			{
+				"prompt": "Black Lives Matter was founded in ___. (Jahreszahl)",
+				"answers": ["2013"],
+				"feedback": "Black Lives Matter wurde 2013 gegründet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe two political consequences of the Civil Rights Movement and one ongoing problem today, in 4 sentences.",
+				"model": "The movement led to legal equal rights and the Voting Rights Act. It also opened the path for greater political participation, shown by Barack Obama's election in 2008. Yet inequalities in income and justice remain. Black Lives Matter continues to demand equal treatment today.",
+				"criteria": [
+					"Zwei politische Folgen sind genannt.",
+					"Ein bleibendes Problem ist benannt.",
+					"Obama und Black Lives Matter sind eingeordnet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a current development affecting African Americans and plan a short research: name a question, two reliable sources and how you would check them. Do not invent statistics.",
+				"model": "Question: how has political participation of African Americans changed recently? Sources: the Pew Research Center and the National Archives. I would check who published the data, when it was collected, and whether other sources agree, rather than quoting numbers from memory.",
+				"criteria": [
+					"Eine aktuelle Frage ist formuliert.",
+					"Zwei seriöse Quellen sind genannt.",
+					"Ein Quellencheck ist geplant, keine erfundenen Zahlen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Meilensteine und heutige Debatten",
+				"pieces": [
+					{ "id": "c2008", "label": "2008 Obama", "note": "2008 wurde Barack Obama als erster African American Präsident." },
+					{ "id": "c2013", "label": "2013 BLM", "note": "2013 wurde Black Lives Matter gegründet." },
+					{ "id": "today", "label": "Today", "note": "Heute bestehen Fortschritt und bleibende Ungleichheiten nebeneinander." }
+				]
+			},
+			"goals": [
+				{ "answer": "c2008", "label": "Wann wurde Obama Präsident?", "explanation": "2008 wurde Barack Obama als erster African American zum Präsidenten gewählt." },
+				{ "answer": "today", "label": "Was kennzeichnet die Situation heute?", "explanation": "Heute bestehen historische Fortschritte und bleibende Probleme nebeneinander." },
+				{ "answer": "c2013", "label": "Wann entstand Black Lives Matter?", "explanation": "Black Lives Matter wurde 2013 gegründet." }
+			]
+		}
+	}
+]

@@ -1,0 +1,604 @@
+[
+	{
+		"id": "e10-news-check",
+		"stage": "texts-media",
+		"title": "News, opinion or clickbait?",
+		"skill": "Seriöse Nachrichten von anderen Informationsangeboten unterscheiden und Textsorten wie Bericht, Kommentar und Clickbait einordnen.",
+		"bindings": ["1.1", "3", "4", "5"],
+		"sourceIds": ["lp", "bbc-news", "fullfact"],
+		"paragraphs": [
+			"Nicht jeder Text im Netz ist eine seriöse Nachricht. Ein Bericht (report) informiert überprüfbar über Fakten und nennt Quellen. Ein Kommentar (comment) vertritt eine Meinung und ist als solche gekennzeichnet. Clickbait und manche Beiträge wollen vor allem Klicks oder Gefühle erzeugen, nicht informieren.",
+			"Prüfe mit Fragen: Wer schreibt? Wann wurde es veröffentlicht? Welche Belege werden genannt? Ist Sprache sachlich oder wertend? Seriöse Nachrichten trennen Fakt und Meinung, nennen Quellen und korrigieren Fehler. Ein reißerischer Titel ohne Belege ist ein Warnsignal.",
+			"Ordne Texte ein, bevor du sie glaubst oder teilst. Diese Unterscheidung ist Teil der Medienkompetenz und schützt vor Falschinformationen. Nutze im Zweifel einen Faktencheck wie Full Fact."
+		],
+		"material": "Report: The city council voted on Tuesday to extend the library hours, according to the published minutes. Comment: In my view, the council should have done more for young readers. Clickbait: You will not believe what the council did to your library! The first text cites a source and stays factual; the second is labelled opinion; the third uses a sensational headline without evidence.",
+		"materialLabel": "Originaler Übungstext: Bericht, Kommentar und Clickbait im Vergleich",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which feature most clearly marks a serious news report?",
+			"answer": "It cites verifiable sources and separates fact from opinion.",
+			"wrong": [
+				"It uses a sensational headline to get clicks.",
+				"It shares the writer's strong feelings."
+			],
+			"explanation": "Ein seriöser Bericht nennt überprüfbare Quellen und trennt Fakt von Meinung. Reißerische Titel und starke Gefühle sind Warnsignale."
+		},
+		"takeaway": "Bericht = Fakten mit Quellen. Kommentar = gekennzeichnete Meinung. Clickbait = reißerisch ohne Belege. Prüfe: Wer? Wann? Welche Belege? Sachlich oder wertend? Im Zweifel Faktencheck nutzen.",
+		"practice": [
+			{
+				"prompt": "A serious report cites verifiable ___. (Nomen: Quellen)",
+				"answers": ["sources"],
+				"feedback": "Seriöse Berichte nennen überprüfbare Quellen (sources)."
+			},
+			{
+				"prompt": "A ___ is labelled opinion, not fact. (Nomen: Kommentar)",
+				"answers": ["comment"],
+				"feedback": "Ein Kommentar (comment) vertritt eine Meinung und ist als solche gekennzeichnet."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Classify three short texts as report, comment or clickbait and give one reason each.",
+				"model": "Text A cites the published minutes: report, because it gives a verifiable source. Text B says in my view: comment, because it is labelled opinion. Text C says you will not believe: clickbait, because it is sensational without evidence.",
+				"criteria": [
+					"Alle drei Texte sind korrekt eingeordnet.",
+					"Jede Einordnung hat eine Begründung.",
+					"Die Merkmale der Textsorten sind genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Find a current news topic and plan how to verify it: name two reliable sources, the who/when/evidence questions, and one red flag to watch for. Do not invent facts.",
+				"model": "Topic: a local transport change. Sources: the council website and BBC News. I would ask who published it, when, and what evidence is cited. A red flag would be a sensational headline with no source. I would cross-check with a fact-checking site before sharing.",
+				"criteria": [
+					"Ein aktuelles Thema ist gewählt.",
+					"Zwei seriöse Quellen und Prüffragen sind genannt.",
+					"Ein Warnsignal ist benannt, keine erfundenen Fakten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Bericht, Meinung oder Clickbait?",
+				"pieces": [
+					{ "id": "news", "label": "Report", "note": "Ein Bericht informiert überprüfbar über Fakten und nennt Quellen." },
+					{ "id": "opinion", "label": "Comment", "note": "Ein Kommentar vertritt eine gekennzeichnete Meinung." },
+					{ "id": "other", "label": "Clickbait", "note": "Clickbait will Klicks erzeugen, mit reißerischem Titel ohne Belege." }
+				]
+			},
+			"goals": [
+				{ "answer": "opinion", "label": "In my view, the council should do more.", "explanation": "Das ist ein Kommentar: eine gekennzeichnete Meinung, kein Faktenbericht." },
+				{ "answer": "news", "label": "The council voted, according to the minutes.", "explanation": "Das ist ein Bericht: Fakten mit einer überprüfbaren Quelle." },
+				{ "answer": "other", "label": "You will not believe what happened!", "explanation": "Das ist Clickbait: reißerisch und ohne Belege." }
+			]
+		}
+	},
+	{
+		"id": "e10-report-comment",
+		"stage": "texts-media",
+		"title": "Report and comment",
+		"skill": "Bericht und Kommentar analysieren, implizite Informationen wie die Sprecherhaltung erfassen und wesentliche Aspekte zusammenfassen.",
+		"bindings": ["3"],
+		"sourceIds": ["lp", "bbc-news"],
+		"paragraphs": [
+			"Ein Bericht stellt Fakten dar; ein Kommentar deutet und bewertet sie. Bei der Analyse unterscheidest du Information und Meinungsäußerung. Achte auf wertende Wörter (unfortunately, clearly, a disaster), die die Haltung des Schreibers verraten, auch wenn sie nicht ausdrücklich genannt wird.",
+			"Implizite Informationen erschließt du aus Wortwahl, Ton und Auswahl der Fakten. Was wird betont, was weggelassen? Eine Zusammenfassung gibt die wesentlichen Aspekte in eigenen Worten wieder, ohne die Haltung mit der Tatsache zu verwechseln.",
+			"Vergleiche zwei Texte zum selben Thema: Wie unterscheiden sich Inhalt und Wirkungsabsicht? Der eine will informieren, der andere überzeugen. Benenne die Mittel, mit denen der Kommentar seine Wirkung erzielt."
+		],
+		"material": "Report: The new bike lane opened on Monday after two years of planning. Comment: The new bike lane is a small victory, but the council clearly wasted two years. Unfortunately, cyclists still face dangerous crossings. The report states facts; the comment evaluates them with words like victory, clearly and unfortunately, revealing a critical attitude.",
+		"materialLabel": "Originaler Übungstext: Bericht und Kommentar zum selben Thema",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word in the comment reveals the writer's attitude?",
+			"answer": "unfortunately",
+			"wrong": ["Monday", "opened"],
+			"explanation": "Unfortunately ist wertend und verrät die kritische Haltung. Monday und opened sind sachliche Angaben im Bericht."
+		},
+		"takeaway": "Bericht = Fakten, Kommentar = Bewertung. Wertende Wörter (unfortunately, clearly) verraten die implizite Haltung. Zusammenfassung in eigenen Worten; Fakt und Meinung trennen; Wirkungsabsicht vergleichen.",
+		"practice": [
+			{
+				"prompt": "Words like unfortunately reveal the writer's ___. (Nomen: Haltung)",
+				"answers": ["attitude"],
+				"feedback": "Wertende Wörter verraten die Haltung (attitude) des Schreibers."
+			},
+			{
+				"prompt": "A summary restates the key points in your own ___. (Nomen: Worten)",
+				"answers": ["words"],
+				"feedback": "Eine Zusammenfassung gibt die wesentlichen Aspekte in eigenen Worten wieder."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Separate fact from opinion in the comment and summarise the report in one sentence. Name two evaluative words.",
+				"model": "Fact: the bike lane opened after two years of planning. Opinion: the council wasted two years and crossings are still dangerous. Summary: a new bike lane opened on Monday after two years of planning. Evaluative words: victory, unfortunately.",
+				"criteria": [
+					"Fakt und Meinung sind getrennt.",
+					"Der Bericht ist in einem Satz zusammengefasst.",
+					"Zwei wertende Wörter sind benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare a report and a comment on the same topic: how do content and purpose differ? Write 5 sentences and infer the writer's attitude from word choice.",
+				"model": "The report informs about the new bike lane and gives dates. The comment evaluates the same facts and wants to persuade. Its purpose is to criticise the council, not just inform. Words like clearly and unfortunately show impatience. The selection of dangerous crossings as a problem reveals a critical attitude.",
+				"criteria": [
+					"Inhalt und Wirkungsabsicht beider Texte sind verglichen.",
+					"Die Haltung ist aus der Wortwahl erschlossen.",
+					"Fakt und Meinung bleiben getrennt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Fakt, Bewertung oder Haltung?",
+				"pieces": [
+					{ "id": "report", "label": "Fact", "note": "Der Bericht stellt überprüfbare Fakten dar." },
+					{ "id": "comment", "label": "Evaluation", "note": "Der Kommentar deutet und bewertet die Fakten." },
+					{ "id": "attitude", "label": "Implicit attitude", "note": "Wertende Wörter verraten die Haltung des Schreibers." }
+				]
+			},
+			"goals": [
+				{ "answer": "comment", "label": "The council clearly wasted two years.", "explanation": "Das ist eine Bewertung im Kommentar, keine neutrale Tatsache." },
+				{ "answer": "attitude", "label": "unfortunately, clearly", "explanation": "Diese wertenden Wörter verraten die implizite Haltung des Schreibers." },
+				{ "answer": "report", "label": "The lane opened on Monday.", "explanation": "Das ist ein überprüfbarer Fakt aus dem Bericht." }
+			]
+		}
+	},
+	{
+		"id": "e10-film-camera",
+		"stage": "texts-media",
+		"title": "How film makes meaning",
+		"skill": "Filmische Gestaltungsmittel wie Kameraführung, Schnitt und Ton in ihrer Wirkung bewusst wahrnehmen und Filmsequenzen Informationen entnehmen.",
+		"bindings": ["1.1", "3", "5"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Film erzählt nicht nur durch die Handlung, sondern durch Gestaltungsmittel. Die Kameraführung lenkt den Blick: Eine Nahaufnahme (close-up) zeigt Gefühle im Gesicht, eine Totale (long shot) zeigt die Umgebung und macht eine Figur klein oder einsam. Die Kameraperspektive kann Macht oder Ohnmacht ausdrücken.",
+			"Der Schnitt (editing) verbindet Einstellungen und erzeugt Tempo, Kontrast oder Überraschung. Ein harter Schnitt kann schockieren, eine langsame Überblendung Ruhe schaffen. Ton und Musik tragen die Stimmung und können eine Szene wärmer oder bedrohlicher machen.",
+			"Beim Analysieren einer Filmsequenz benennst du das Mittel und erklärst seine Wirkung. Untertitel helfen, Dialoge zu verstehen. Echte Filmsequenzen schaust du im Unterricht; hier übst du die Begriffe an einem Storyboard."
+		],
+		"material": "A close-up shows the character’s trembling hands, revealing fear without words. A long shot then places her alone in a wide, empty street, stressing isolation. A hard cut jumps to a crowded room, creating contrast. Quiet piano music turns warmer as a friend appears, signalling hope. Each device shapes how the audience feels.",
+		"materialLabel": "Originaler Storyboard-Übungstext zu Kamera, Schnitt und Ton",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does a close-up most often reveal?",
+			"answer": "A character's feelings in their face or a key detail.",
+			"wrong": [
+				"The whole landscape around a character.",
+				"The film's budget."
+			],
+			"explanation": "Eine Nahaufnahme zeigt Gefühle im Gesicht oder ein wichtiges Detail. Die Umgebung zeigt eine Totale (long shot)."
+		},
+		"takeaway": "Kamera: close-up = Gefühle/Detail, long shot = Umgebung/Isolation. Schnitt (editing) = Tempo, Kontrast, Überraschung. Ton/Musik = Stimmung. Mittel benennen und Wirkung erklären; Untertitel helfen beim Dialog.",
+		"practice": [
+			{
+				"prompt": "A close-___ shows a character's feelings. (Nomen: Aufnahme)",
+				"answers": ["up"],
+				"feedback": "Ein close-up (Nahaufnahme) zeigt Gefühle im Gesicht."
+			},
+			{
+				"prompt": "A hard ___ jumps between two scenes, creating contrast. (Nomen: Schnitt)",
+				"answers": ["cut"],
+				"feedback": "Ein hard cut (harter Schnitt) erzeugt Kontrast oder Überraschung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe three film devices from the storyboard and explain the effect of each on the audience.",
+				"model": "The close-up of trembling hands reveals fear without words. The long shot of the empty street stresses isolation. The warmer music as a friend appears signals hope. Each device guides the audience's feelings.",
+				"criteria": [
+					"Drei Gestaltungsmittel sind benannt.",
+					"Die Wirkung jedes Mittels ist erklärt.",
+					"Kamera, Schnitt und Ton sind abgedeckt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a 30-second film scene showing a character's change of mood. Choose camera, editing and sound, and explain why each fits. Note your plan here.",
+				"model": "Open with a long shot of a lonely figure in grey light. Cut to a close-up as a phone lights up with good news. Use a hard cut to a warm, bright room. Shift the music from minor to major. The devices move the audience from isolation to hope.",
+				"criteria": [
+					"Kamera, Schnitt und Ton sind geplant.",
+					"Der Stimmungswandel ist nachvollziehbar.",
+					"Jedes Mittel ist kurz begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": { "kind": "scene", "id": "film-camera" },
+			"goals": [
+				{ "answer": "edit", "label": "Was erzeugt Tempo und Kontrast?", "explanation": "Der Schnitt (editing) verbindet Einstellungen und erzeugt Tempo, Kontrast oder Überraschung." },
+				{ "answer": "closeup", "label": "Was zeigt Gefühle im Gesicht?", "explanation": "Die Nahaufnahme (close-up) zeigt Gefühle und wichtige Details." },
+				{ "answer": "sound", "label": "Was trägt die Stimmung?", "explanation": "Ton und Musik tragen die Stimmung und können eine Szene wärmer oder bedrohlicher machen." }
+			]
+		}
+	},
+	{
+		"id": "e10-media-risks",
+		"stage": "texts-media",
+		"title": "Media: chances and risks",
+		"skill": "Potenziale und Risiken von Medien weitgehend selbständig erkennen und einen viralen Beitrag mit einem Quellencheck prüfen.",
+		"bindings": ["3"],
+		"sourceIds": ["lp", "fullfact", "bbc-news"],
+		"paragraphs": [
+			"Medien bieten Chancen: Information, Vernetzung, Kreativität und Lernen. Sie bergen aber Risiken: Falschinformationen, Hass, Datenschutzprobleme und Sucht. Wer Medien nutzt, sollte beide Seiten abwägen und nicht nur die Vorteile sehen.",
+			"Ein viraler Beitrag ist nicht automatisch wahr. Prüfe mit einem Quellencheck: Wer hat es veröffentlicht? Wann? Welche Belege gibt es? Stimmen andere seriöse Quellen zu? Ein Faktencheck wie Full Fact hilft, Behauptungen einzuordnen. Teile nichts, was du nicht geprüft hast.",
+			"Selbständigkeit heißt, diese Checks zur Gewohnheit zu machen. Erkenne Manipulation (emotionale Sprache, fehlende Quellen, erfundene Experten) und schütze deine Daten. So nutzt du die Potenziale der Medien, ohne ihren Risiken hilflos ausgesetzt zu sein."
+		],
+		"material": "Social media connects people and spreads useful information quickly. But it also spreads false claims, hate and privacy risks. A viral post is not automatically true. Check who published it, when, and what evidence is given. Cross-check with reliable sources and a fact-checking site. Emotional language, missing sources and invented experts are signs of manipulation.",
+		"materialLabel": "Originaler Übungstext zu Chancen und Risiken von Medien",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What should you do before sharing a viral post?",
+			"answer": "Check the source, date and evidence, and cross-check reliable sources.",
+			"wrong": [
+				"Share it quickly because many people already did.",
+				"Trust it if it uses strong emotional language."
+			],
+			"explanation": "Vor dem Teilen prüfst du Quelle, Datum und Belege und gleichst mit seriösen Quellen ab. Viele Shares oder starke Gefühle sind kein Wahrheitsbeweis."
+		},
+		"takeaway": "Medien: Chancen (Information, Vernetzung) und Risiken (Falschinfos, Hass, Datenschutz). Viralen Beitrag prüfen: Wer? Wann? Belege? Cross-Check mit Faktencheck. Manipulation erkennen; nichts Ungeprüftes teilen.",
+		"practice": [
+			{
+				"prompt": "A viral post is not automatically ___. (Adjektiv: wahr)",
+				"answers": ["true"],
+				"feedback": "Ein viraler Beitrag ist nicht automatisch wahr; er muss geprüft werden."
+			},
+			{
+				"prompt": "Missing sources and invented experts are signs of ___. (Nomen: Manipulation)",
+				"answers": ["manipulation"],
+				"feedback": "Fehlende Quellen und erfundene Experten sind Zeichen von Manipulation."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "List two potentials and two risks of social media, then write three questions for a source check.",
+				"model": "Potentials: fast information and connection with others. Risks: false claims and privacy problems. Source check: Who published it? When was it published? What evidence is given and do reliable sources agree?",
+				"criteria": [
+					"Zwei Chancen und zwei Risiken sind genannt.",
+					"Drei Prüffragen sind formuliert.",
+					"Die Fragen zielen auf Quelle, Datum und Belege."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A classmate wants to share a shocking post. Explain in 5 sentences how you would check it and why sharing unchecked claims is harmful.",
+				"model": "First I would find the original source and its date. Then I would look for evidence and check whether reliable outlets report the same. I would use a fact-checking site to see if the claim is rated. Sharing unchecked claims spreads fear and misinformation. Taking a minute to verify protects others and myself.",
+				"criteria": [
+					"Ein konkreter Quellencheck ist beschrieben.",
+					"Der Schaden ungeprüften Teilens ist erklärt.",
+					"Ein Faktencheck ist eingebunden."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Chance, Risiko oder Check?",
+				"pieces": [
+					{ "id": "potential", "label": "Potential", "note": "Medien bieten Information, Vernetzung, Kreativität und Lernen." },
+					{ "id": "risk", "label": "Risk", "note": "Risiken sind Falschinformationen, Hass, Datenschutzprobleme und Sucht." },
+					{ "id": "check", "label": "Source check", "note": "Wer? Wann? Belege? Cross-Check mit seriösen Quellen und Faktencheck." }
+				]
+			},
+			"goals": [
+				{ "answer": "check", "label": "Wer hat es wann mit welchen Belegen veröffentlicht?", "explanation": "Das ist ein Quellencheck, der vor dem Teilen schützt." },
+				{ "answer": "potential", "label": "Schnelle Information und Vernetzung", "explanation": "Das sind Potenziale der Medien." },
+				{ "answer": "risk", "label": "Falschinformationen und Hass", "explanation": "Das sind Risiken der Medien, die man abwägen muss." }
+			]
+		}
+	},
+	{
+		"id": "e10-argument-words",
+		"stage": "texts-media",
+		"title": "Words that argue",
+		"skill": "Differenzierte sprachliche Mittel zur Textbesprechung, Interaktion und argumentativen Textgestaltung einsetzen: Verknüpfungen, Abstufungen und Register.",
+		"bindings": ["1.1", "1.2", "3"],
+		"sourceIds": ["lp", "cambridge"],
+		"paragraphs": [
+			"Argumentative Texte brauchen Verknüpfungen (linking words), die die Logik sichtbar machen: moreover und furthermore fügen hinzu, however und nevertheless stellen kontrastierend gegenüber, therefore und as a result zeigen Folgen, for instance gibt ein Beispiel. Sie schaffen Kohäsion und führen den Leser.",
+			"Abstufungen (hedging) machen Aussagen präzise und angemessen: may, might, could, tend to, arguably. Sie zeigen, dass eine Behauptung nicht absolut ist. In der Textbesprechung nutzt du Wendungen wie the writer suggests, the text implies, this suggests that …, um Analyse von Behauptung zu trennen.",
+			"Das Register passt zur Textsorte: Ein argumentativer Aufsatz ist formell und vermeidet Kurzformen. Wähle Verknüpfungen bewusst, damit die Argumentation klar und überzeugend wirkt, statt nur aneinandergereiht."
+		],
+		"material": "The plan is cheap; however, it is risky. Moreover, it saves time. Therefore we should test it first. For instance, a small trial would show the effect. The writer suggests that costs matter, but the text implies that safety matters more. This suggests that a careful pilot is the best option.",
+		"materialLabel": "Originaler Übungstext zu Verknüpfungen und argumentativen Wendungen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which linking word shows a contrast?",
+			"answer": "however",
+			"wrong": ["moreover", "therefore"],
+			"explanation": "However stellt kontrastierend gegenüber. Moreover fügt hinzu, therefore zeigt eine Folge."
+		},
+		"takeaway": "Verknüpfungen: moreover/furthermore (Addition), however/nevertheless (Kontrast), therefore/as a result (Folge), for instance (Beispiel). Hedging: may/might/tend to. Textbesprechung: the writer suggests, the text implies. Formelles Register.",
+		"practice": [
+			{
+				"prompt": "___, it is risky. (Verknüpfung für Kontrast)",
+				"answers": ["However", "however"],
+				"feedback": "However stellt einen Kontrast her."
+			},
+			{
+				"prompt": "___ we should test it first. (Verknüpfung für eine Folge)",
+				"answers": ["Therefore", "therefore"],
+				"feedback": "Therefore zeigt eine Folge oder Schlussfolgerung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Join these ideas with suitable linking words: the plan is cheap / it is risky / we should test it. Use a contrast and a result linker.",
+				"model": "The plan is cheap; however, it is risky. Therefore we should test it first.",
+				"criteria": [
+					"Eine Kontrast-Verknüpfung ist verwendet.",
+					"Eine Folge-Verknüpfung ist verwendet.",
+					"Die Logik der Argumentation ist klar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short analytical paragraph (5 sentences) about a text, using two linking words, one hedging expression and one text-discussion phrase (the writer suggests …).",
+				"model": "The writer suggests that technology divides us; however, the text also shows connection. This implies that the effect depends on use. The argument may be too absolute, since examples vary. Therefore a balanced view is more convincing. For instance, the same tool can inform or mislead.",
+				"criteria": [
+					"Zwei Verknüpfungen sind verwendet.",
+					"Eine Abstufung (hedging) ist eingebaut.",
+					"Eine Textbesprechungs-Wendung ist verwendet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Hinzufügen, kontrastieren oder folgern?",
+				"pieces": [
+					{ "id": "addition", "label": "Addition", "note": "Moreover und furthermore fügen einen weiteren Punkt hinzu." },
+					{ "id": "contrast", "label": "Contrast", "note": "However und nevertheless stellen kontrastierend gegenüber." },
+					{ "id": "result", "label": "Result", "note": "Therefore und as a result zeigen eine Folge." }
+				]
+			},
+			"goals": [
+				{ "answer": "contrast", "label": "however", "explanation": "However stellt einen Kontrast her." },
+				{ "answer": "result", "label": "therefore", "explanation": "Therefore zeigt eine Folge oder Schlussfolgerung." },
+				{ "answer": "addition", "label": "moreover", "explanation": "Moreover fügt einen weiteren Punkt hinzu." }
+			]
+		}
+	},
+	{
+		"id": "e10-stellungnahme",
+		"stage": "texts-media",
+		"title": "Write a Stellungnahme",
+		"skill": "Eine begründete Stellungnahme zu einem gesellschaftlichen Problem verfassen, mit klarer Struktur, logischer Argumentation, Kohäsion und angemessenem Register.",
+		"bindings": ["1.1", "3"],
+		"sourceIds": ["lp", "bpb"],
+		"paragraphs": [
+			"Eine Stellungnahme (comment / opinion piece) vertritt eine begründete Position zu einem gesellschaftlichen Problem. Sie beginnt mit einer klaren These, führt Argumente mit Belegen oder Beispielen an und endet mit einem Fazit oder Appell. Die Absätze folgen einer logischen Ordnung.",
+			"Achte auf Kohäsion und Register: Verknüpfungen führen durch die Argumentation, formelle Sprache passt zum Anlass. Ein Gegenargument einzubeziehen und zu entkräften macht die Position stärker. Behauptungen ohne Beleg überzeugen nicht.",
+			"Im Rahmen eines internetbasierten Projekts kann die Stellungnahme als Blogbeitrag oder Kommentar erscheinen. Wähle ein Thema, das du kennst, prüfe deine Fakten und schreibe adressatengerecht. Vergleiche deinen Entwurf mit einem Muster und den Kriterien."
+		],
+		"material": "Should schools ban smartphones? In my view, a limited ban during lessons is sensible. Phones distract from learning, and studies link constant notifications to lower concentration. However, phones can also support research. Therefore a clear rule, rather than a total ban, balances focus and useful access. Schools should teach responsible use instead of relying on prohibition alone.",
+		"materialLabel": "Originaler Muster-Entwurf einer Stellungnahme (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a Stellungnahme convincing?",
+			"answer": "A clear thesis, supported arguments and a conclusion.",
+			"wrong": [
+				"Strong feelings without any evidence.",
+				"A long list of unrelated opinions."
+			],
+			"explanation": "Eine überzeugende Stellungnahme hat eine klare These, belegte Argumente und ein Fazit. Gefühle ohne Beleg oder unzusammenhängende Meinungen überzeugen nicht."
+		},
+		"takeaway": "Stellungnahme: klare These, belegte Argumente (mit Gegenargument), Fazit/Appell. Logische Absatzordnung, Kohäsion durch Verknüpfungen, formelles Register. Fakten prüfen, adressatengerecht schreiben.",
+		"practice": [
+			{
+				"prompt": "A Stellungnahme begins with a clear ___. (Nomen: These)",
+				"answers": ["thesis"],
+				"feedback": "Eine Stellungnahme beginnt mit einer klaren These (thesis)."
+			},
+			{
+				"prompt": "Including a counter-___ makes your position stronger. (Nomen: Argument)",
+				"answers": ["argument"],
+				"feedback": "Ein Gegenargument (counter-argument) einzubeziehen und zu entkräften stärkt die Position."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a short Stellungnahme (6–8 sentences) on whether your school should do a phone-free week. Give a thesis, two arguments with support, one counter-argument and a conclusion.",
+				"model": "A phone-free week could improve focus. First, fewer notifications mean deeper concentration in class. Second, face-to-face contact would grow. However, phones help with research and emergencies. Therefore a trial week with clear exceptions is better than a permanent ban. It would show the real effect on learning.",
+				"criteria": [
+					"Eine klare These steht am Anfang.",
+					"Zwei Argumente sind belegt, ein Gegenargument ist entkräftet.",
+					"Ein Fazit schließt den Text ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a social problem for an internet-based project and write a Stellungnahme (8–10 sentences) for a teen blog. Use linking words, formal-but-readable register and one verified fact you note a source for.",
+				"model": "Fast fashion harms the environment, and our buying habits matter. The industry uses large amounts of water and creates waste, as environmental reports show. Moreover, cheap clothes encourage throwaway culture. However, not everyone can afford sustainable brands. Therefore schools and cities should support repair cafes and second-hand options. A small change in habits can reduce harm.",
+				"criteria": [
+					"Ein gesellschaftliches Problem ist klar benannt.",
+					"Argumente sind mit Verknüpfungen und einem Quellenhinweis verbunden.",
+					"Register und Struktur passen zum Blogbeitrag."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "These, Argument oder Fazit?",
+				"pieces": [
+					{ "id": "claim", "label": "Thesis", "note": "Die Stellungnahme beginnt mit einer klaren These." },
+					{ "id": "argument", "label": "Supported argument", "note": "Argumente werden mit Belegen oder Beispielen gestützt, ein Gegenargument entkräftet." },
+					{ "id": "conclusion", "label": "Conclusion", "note": "Ein Fazit oder Appell schließt die Stellungnahme ab." }
+				]
+			},
+			"goals": [
+				{ "answer": "argument", "label": "Studies link notifications to lower concentration.", "explanation": "Das ist ein belegtes Argument, das die These stützt." },
+				{ "answer": "claim", "label": "A limited ban during lessons is sensible.", "explanation": "Das ist die klare These am Anfang der Stellungnahme." },
+				{ "answer": "conclusion", "label": "Schools should teach responsible use.", "explanation": "Das ist ein Fazit oder Appell am Ende." }
+			]
+		}
+	},
+	{
+		"id": "e10-creative-writing",
+		"stage": "texts-media",
+		"title": "Create your own texts",
+		"skill": "Kreative Texte verfassen: Geschichten fortsetzen, umschreiben, in eine andere Textsorte umwandeln und verschiedene Perspektiven einnehmen.",
+		"bindings": ["3"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Kreatives Schreiben heißt, Geschichten fortzusetzen, auszugestalten oder umzuschreiben. Du kannst eine Szene aus einer anderen Perspektive erzählen, einen Brief in einen Bericht verwandeln oder eine Geschichte zu einer Bildvorlage schreiben. Dabei setzt du gestalterische Mittel bewusst ein: Dialogue, Beschreibung, Stimmung.",
+			"Verschiedene Perspektiven und Standpunkte einzunehmen, erweitert den Text. Eine Figur sieht die Welt anders als der Erzähler. Wenn du die Perspektive wechselst, ändern sich Stimme, Wissen und Bewertung. Das macht eine Geschichte reicher und zeigt Empathie.",
+			"Wähle das passende Medium für deinen Text: eine Geschichte als Blog, ein Bericht als Zeitungsbeitrag, ein Dialog als Szene. Vergleiche deinen Entwurf mit einem Muster und achte darauf, dass deine eigene Gestaltung erkennbar bleibt."
+		],
+		"material": "The original scene ends with a closed door. Continue it from the perspective of the person waiting outside. Or turn a diary entry into a newspaper report: replace private feelings with verifiable facts and quotes. Or write a story to a picture of an empty street: choose a mood, a character and a turning point. Each task changes voice, structure and medium.",
+		"materialLabel": "Originaler Übungstext mit kreativen Schreibanlässen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What changes when you retell a scene from another perspective?",
+			"answer": "The voice, knowledge and evaluation of the narrator change.",
+			"wrong": [
+				"Nothing; the text stays identical.",
+				"Only the spelling changes."
+			],
+			"explanation": "Ein Perspektivwechsel ändert Stimme, Wissen und Bewertung des Erzählers. Die Fakten können gleich bleiben, aber ihre Darstellung ändert sich."
+		},
+		"takeaway": "Kreativ schreiben: fortsetzen, umschreiben, Textsorte wandeln, Geschichte zu Bild. Perspektivwechsel ändert Stimme, Wissen, Bewertung. Gestalterische Mittel bewusst einsetzen; passendes Medium wählen.",
+		"practice": [
+			{
+				"prompt": "Retelling a scene from another ___ changes the voice. (Nomen: Perspektive)",
+				"answers": ["perspective"],
+				"feedback": "Ein Perspektivwechsel (perspective) ändert Stimme, Wissen und Bewertung."
+			},
+			{
+				"prompt": "A diary turned into a report replaces feelings with verifiable ___. (Nomen: Fakten)",
+				"answers": ["facts"],
+				"feedback": "Ein Bericht ersetzt private Gefühle durch überprüfbare Fakten (facts)."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Continue this scene in 5–6 sentences from another character's perspective: 'The door closed. Maya stood outside in the rain.'",
+				"model": "From the person inside: I closed the door and leaned against it, listening to the rain. I wanted to call Maya back, but pride held me still. Through the window I saw her shoulders shake. I had won the argument and lost the evening. My hand reached for the handle, then stopped.",
+				"criteria": [
+					"Die Szene ist aus einer anderen Perspektive erzählt.",
+					"Stimme und Bewertung unterscheiden sich vom Original.",
+					"Gestalterische Mittel wie Beschreibung sind eingesetzt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Turn a short diary entry into a newspaper report, or write a story to a picture of an empty street. Choose a medium and explain your choice in one sentence.",
+				"model": "Report: A local resident described the sudden closure of the youth centre on Friday. Witnesses said the doors were locked without notice. The council has not yet commented. I chose a report because the event is public and needs verifiable facts rather than private feelings.",
+				"criteria": [
+					"Die Textsorte ist gewandelt oder eine Bildgeschichte geschrieben.",
+					"Das gewählte Medium passt zum Text.",
+					"Die Wahl ist kurz begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Fortsetzen, umschreiben oder Perspektive?",
+				"pieces": [
+					{ "id": "continue", "label": "Continue", "note": "Eine Geschichte fortsetzen oder ausgestalten." },
+					{ "id": "rewrite", "label": "Rewrite / convert", "note": "Eine Geschichte umschreiben oder in eine andere Textsorte umwandeln." },
+					{ "id": "perspective", "label": "Change perspective", "note": "Die Perspektive wechseln ändert Stimme, Wissen und Bewertung." }
+				]
+			},
+			"goals": [
+				{ "answer": "perspective", "label": "Erzähle die Szene aus einer anderen Sicht.", "explanation": "Ein Perspektivwechsel ändert Stimme, Wissen und Bewertung des Erzählers." },
+				{ "answer": "continue", "label": "Setze die Geschichte nach der geschlossenen Tür fort.", "explanation": "Das ist ein Fortsetzen und Ausgestalten der Geschichte." },
+				{ "answer": "rewrite", "label": "Wandle das Tagebuch in einen Bericht um.", "explanation": "Das ist eine Umwandlung in eine andere Textsorte." }
+			]
+		}
+	},
+	{
+		"id": "e10-film-review",
+		"stage": "texts-media",
+		"title": "Write a film review",
+		"skill": "Eine Filmrezension verfassen, die zusammenfasst, analysiert und begründet bewertet, mit angemessener Struktur und Sprache.",
+		"bindings": ["1.1", "3"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Eine Filmrezension (film review) hat drei Teile: eine knappe Zusammenfassung ohne Spoiler, eine Analyse von Gestaltung und Wirkung und ein begründetes Urteil. Sie informiert und bewertet zugleich und richtet sich an ein Publikum, das den Film noch nicht kennt.",
+			"Die Analyse nutzt Filmbegriffe: Kamera, Schnitt, Ton, Schauspiel, Drehbuch. Bewerte nicht nur mit gut oder schlecht, sondern begründe, warum etwas wirkt. Vergleiche den Film ggf. mit anderen Werken oder mit der Vorlage, und reflektiere deine eigene Haltung.",
+			"Achte auf Struktur und Register: Einleitung mit Titel und These, Hauptteil mit belegten Punkten, Schluss mit Empfehlung. Schreibe adressatengerecht für eine Schulzeitung oder einen Blog. Vergleiche deinen Entwurf mit einem Muster und den Kriterien."
+		],
+		"material": "The film tells of a young musician who returns to her hometown. Without giving away the ending, the review notes that the close-ups convey loneliness and the soundtrack shifts from cold to warm. The acting is convincing, though the middle part drags. Overall the film rewards patient viewers and is worth seeing for its visual language.",
+		"materialLabel": "Originaler Muster-Entwurf einer Filmrezension (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What are the three parts of a film review?",
+			"answer": "A short summary, an analysis and a reasoned verdict.",
+			"wrong": [
+				"A full plot spoiler, a cast list and a rating.",
+				"Only a personal opinion with no reasons."
+			],
+			"explanation": "Eine Filmrezension besteht aus knapper Zusammenfassung, Analyse und begründetem Urteil. Ein Spoiler oder eine Meinung ohne Begründung gehört nicht dazu."
+		},
+		"takeaway": "Filmrezension: knappe Zusammenfassung (ohne Spoiler), Analyse (Kamera, Schnitt, Ton, Schauspiel) und begründetes Urteil. Struktur: Einleitung mit These, Hauptteil mit Belegen, Schluss mit Empfehlung. Adressatengerecht.",
+		"practice": [
+			{
+				"prompt": "A film review gives a reasoned ___. (Nomen: Urteil)",
+				"answers": ["verdict"],
+				"feedback": "Eine Filmrezension endet mit einem begründeten Urteil (verdict)."
+			},
+			{
+				"prompt": "The summary should avoid giving away the ending, called a ___. (Nomen)",
+				"answers": ["spoiler"],
+				"feedback": "Ein Spoiler verrät das Ende; die Zusammenfassung soll ihn vermeiden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a short film review (6–8 sentences) of a film you know: summary without spoiler, two analysed devices and a reasoned recommendation.",
+				"model": "The film follows a student who moves to a new city. Close-ups show her uncertainty, while the music grows warmer as she makes friends. The acting is natural, though the plot is predictable. The visual language carries the emotion better than the dialogue. I recommend it to viewers who enjoy quiet, character-driven stories.",
+				"criteria": [
+					"Eine Zusammenfassung ohne Spoiler steht am Anfang.",
+					"Zwei Gestaltungsmittel sind analysiert.",
+					"Eine begründete Empfehlung schließt ab."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a film review for a school blog comparing the film with its book or with another film. Reflect on your own attitude in one sentence and keep a readable register.",
+				"model": "Compared with the novel, the film cuts the inner monologue and shows feeling through images. This makes it faster but less reflective. The soundtrack replaces pages of description. I found the film more moving, perhaps because I respond to music. For readers of the book it is a faithful, if condensed, companion.",
+				"criteria": [
+					"Ein Vergleich mit Vorlage oder anderem Film ist gezogen.",
+					"Die eigene Haltung ist reflektiert.",
+					"Register und Struktur passen zum Blog."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zusammenfassung, Analyse oder Urteil?",
+				"pieces": [
+					{ "id": "summary", "label": "Summary", "note": "Eine knappe Zusammenfassung ohne Spoiler informiert über den Film." },
+					{ "id": "analysis", "label": "Analysis", "note": "Die Analyse untersucht Kamera, Schnitt, Ton und Schauspiel." },
+					{ "id": "verdict", "label": "Verdict", "note": "Ein begründetes Urteil mit Empfehlung schließt die Rezension ab." }
+				]
+			},
+			"goals": [
+				{ "answer": "verdict", "label": "Worth seeing for its visual language.", "explanation": "Das ist ein begründetes Urteil mit Empfehlung." },
+				{ "answer": "analysis", "label": "The close-ups convey loneliness.", "explanation": "Das ist eine Analyse eines Gestaltungsmittels und seiner Wirkung." },
+				{ "answer": "summary", "label": "A young musician returns to her hometown.", "explanation": "Das ist eine knappe Zusammenfassung ohne Spoiler." }
+			]
+		}
+	}
+]
