@@ -149,6 +149,36 @@ describe("Politik und Gesellschaft 10 interactive labs", () => {
         rescued.seatsD +
         rescued.seatsE,
     ).toBe(630);
+
+    // Regression against § 5 BWahlG (Sainte-Laguë/Schepers): distinguishes
+    // the statutory divisor method (275/112) from largest-remainder (276/111).
+    const divisorCase = berechneBundestagsSitze({
+      pctA: 42,
+      pctD: 4,
+      klausel: 5,
+      grundmandateD: false,
+    });
+    expect(divisorCase).toMatchObject({
+      seatsA: 275,
+      seatsB: 112,
+      seatsC: 125,
+      seatsD: 0,
+      seatsE: 118,
+    });
+
+    const initialCase = berechneBundestagsSitze({
+      pctA: 22,
+      pctD: 4,
+      klausel: 5,
+      grundmandateD: false,
+    });
+    expect(initialCase).toMatchObject({
+      seatsA: 144,
+      seatsB: 158,
+      seatsC: 171,
+      seatsD: 0,
+      seatsE: 157,
+    });
   });
 
   it("models Einspruchsgesetz vs. Zustimmungsgesetz and Vermittlungsausschuss accurately", () => {

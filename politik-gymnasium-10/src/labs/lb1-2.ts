@@ -62,27 +62,32 @@ export function berechneBundestagsSitze(params: {
   const pctE = 100 - pctA - pctD - pctB - pctC;
   const dImBundestag = pctD >= klausel || grundmandateD;
 
-  const shares = [
-    { key: "A", pct: pctA, ok: true },
-    { key: "B", pct: pctB, ok: true },
-    { key: "C", pct: pctC, ok: true },
-    { key: "D", pct: pctD, ok: dImBundestag },
-    { key: "E", pct: pctE, ok: true },
+  // Sitzverteilung nach § 5 BWahlG (Sainte-Laguë/Schepers, Divisorverfahren mit
+  // Standardrundung): äquivalent zur sequenziellen Vergabe über ungerade Teiler.
+  const parties = [
+    { key: "A", pct: pctA, ok: true, seats: 0 },
+    { key: "B", pct: pctB, ok: true, seats: 0 },
+    { key: "C", pct: pctC, ok: true, seats: 0 },
+    { key: "D", pct: pctD, ok: dImBundestag, seats: 0 },
+    { key: "E", pct: pctE, ok: true, seats: 0 },
   ];
-  const sumOk = shares.reduce((acc, p) => acc + (p.ok ? p.pct : 0), 0);
-  const raw = shares.map((p) => {
-    const exact = p.ok ? (630 * p.pct) / sumOk : 0;
-    const base = Math.floor(exact);
-    return { key: p.key, base, rem: exact - base, ok: p.ok };
-  });
-  let remaining = 630 - raw.reduce((acc, r) => acc + r.base, 0);
-  const order = [...raw]
-    .filter((r) => r.ok)
-    .sort((x, y) => y.rem - x.rem || x.key.localeCompare(y.key));
-  for (let i = 0; i < remaining; i++) {
-    order[i % order.length].base += 1;
+  const eligible = parties.filter((party) => party.ok && party.pct > 0);
+  if (eligible.length > 0) {
+    for (let seat = 0; seat < 630; seat++) {
+      let best = eligible[0];
+      for (let i = 1; i < eligible.length; i++) {
+        const candidate = eligible[i];
+        const diff =
+          candidate.pct * (2 * best.seats + 1) -
+          best.pct * (2 * candidate.seats + 1);
+        if (diff > 0 || (diff === 0 && candidate.key < best.key)) {
+          best = candidate;
+        }
+      }
+      best.seats += 1;
+    }
   }
-  const map = Object.fromEntries(raw.map((r) => [r.key, r.base])) as Record<
+  const map = Object.fromEntries(parties.map((p) => [p.key, p.seats])) as Record<
     string,
     number
   >;
