@@ -140,7 +140,7 @@
 				"feedback": "Die Szene liefert keine Auflösung zur Ursache. Der Klang verbindet Anfang und Ende."
 			},
 			{
-				"prompt": "Welche Beobachtung stützt in einer Bühnenfassung Jonas Unsicherheit?",
+				"prompt": "Woran merkst du in einer Bühnenfassung, dass Jona unsicher wirkt?",
 				"options": [
 					"Jona steht als erster Name im Programmheft.",
 					"Jona flüstert und weicht einen Schritt zurück.",
@@ -159,7 +159,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Erkläre die Wirkung von Flüstern und Pause in der Hörszene.",
-				"model": "Jonas Flüstern wirkt vorsichtig. Vor Miras Antwort dauert es einen Moment, sodass man gespannt bleibt, wie sie auf das Klopfen reagiert.",
+				"model": "Jona flüstert und wirkt dadurch vorsichtig. Vor Miras Antwort entsteht eine Pause. Sie steigert die Spannung, weil man auf Miras Reaktion wartet.",
 				"criteria": [
 					"Ich nenne beide Signale.",
 					"Ich beschreibe je eine Wirkung.",
@@ -168,7 +168,7 @@
 			},
 			"2": {
 				"prompt": "Für eine Verfilmung soll das zweite Klopfen dieselbe Spannung auslösen. Plane zwei Bild- oder Tonentscheidungen und begründe sie.",
-				"model": "Die Kamera bleibt auf Jonas Hand, die über dem Türgriff zögert. Das zweite Klopfen kommt aus dem Off. So ist Jonas Anspannung sichtbar, während die Ursache des Geräuschs verborgen bleibt.",
+				"model": "Eine Nahaufnahme zeigt, wie Jona die Hand über dem Türgriff anhält. Das zweite Klopfen kommt aus dem Off. Die Einstellung zeigt das Zögern, während verborgen bleibt, woher das Klopfen kommt.",
 				"criteria": [
 					"Ich plane zwei konkrete Mittel.",
 					"Ich erkläre ihre jeweilige Wirkung.",
@@ -1477,7 +1477,7 @@
 					"Berger schreibt: „Die Leihfrist beträgt zwei Wochen“ (S. 4, Z. 8)."
 				],
 				"answer": "Berger schreibt: „Die Leihfrist beträgt zwei Wochen“ (S. 4, Z. 8).",
-				"feedback": "Die erste Fassung übernimmt den Wortlaut und nennt die Fundstelle."
+				"feedback": "Das Zitat gibt die Worte „Die Leihfrist beträgt zwei Wochen“ genau wieder und nennt Seite 4, Zeile 8."
 			},
 			{
 				"prompt": "Welche Fassung gibt die Aussage indirekt wieder?",
@@ -2734,8 +2734,8 @@
 		"lehrplan": "D9 LB 4.3 (R)",
 		"tasks": {
 			"1": {
-				"prompt": "Setze „zweite/Zweite“ ein: „Am … Termin liest die … aus dem Klassenteam.“ Du darfst den Artikel anpassen.",
-				"model": "„Am zweiten Termin liest die Zweite aus dem Klassenteam.“ „Zweiten“ begleitet „Termin“, „Zweite“ steht substantiviert.",
+				"prompt": "Setze das Zahlwort „zweite“ in beide Lücken ein. Passe die Endung und die Groß- oder Kleinschreibung an. „Am … Termin liest die … aus dem Klassenteam.“",
+				"model": "„Am zweiten Termin liest die Zweite aus dem Klassenteam.“ „zweiten“ begleitet das Nomen „Termin“ und wird kleingeschrieben. „Zweite“ steht substantiviert und wird großgeschrieben.",
 				"criteria": [
 					"Ich passe die Endung an.",
 					"Ich schreibe beide Formen richtig.",

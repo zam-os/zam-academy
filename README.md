@@ -146,6 +146,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
+| Informatik 9 Mittelschule (LehrplanPLUS Bayern, R9 und M9) | [`informatik-mittelschule-9/`](informatik-mittelschule-9/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-9` |
 | Geschichte 6 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-6/`](geschichte-gymnasium-6/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-6` |
 | Geschichte 7 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-7/`](geschichte-gymnasium-7/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-7` |
 | History 8 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-8/`](geschichte-gymnasium-8/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-8` |
@@ -248,6 +249,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 8 Mittelschule: cd mathematik-mittelschule-8 (dev server on :5233)
 # Deutsch 7 Mittelschule: cd deutsch-mittelschule-7 (dev server on :5234)
 # Deutsch 8 Mittelschule: cd deutsch-mittelschule-8 (dev server on :5235)
+# German 9 Mittelschule: cd deutsch-mittelschule-9 (dev server on :5334)
 # Mathematics 9 Mittelschule: cd mathematik-mittelschule-9 (dev server on :5236)
 # Mathematics 10 Mittelschule: cd mathematik-mittelschule-10 (dev server on :5237)
 # Biologie 5 Realschule: cd biologie-realschule-5 (dev server on :5238)
@@ -311,6 +313,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
+# Informatik 9 Mittelschule: cd informatik-mittelschule-9 (dev server on :5333)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
 # Grade 8 Biology Gymnasium: cd biologie-gymnasium-8 (dev server on :5313)
 # Geography 7 Gymnasium: cd geographie-gymnasium-7 (dev server on :5274)

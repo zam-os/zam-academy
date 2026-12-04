@@ -44,3 +44,16 @@ curriculum fixtures, legacy fixtures and bundled-cell index. It contains
 Academy German up to Grade 8. The Academy Grade 8 inventory remains attached
 to that course. There are zero legacy `de-by` items for this package, so the
 proposal has zero A, B and C rows. The new cell installs independently.
+
+The inventory also considered five cross-school cells on overlapping topics:
+
+| Legacy cell | Existing Academy mapping |
+| --- | --- |
+| `de-by-realschule-7-deutsch-inhaltsangabe-sachtexte-literatur` | [German 7 Realschule](../deutsch-realschule-7/replaces-de-by.json) |
+| `de-by-realschule-7-deutsch-satzstrukturen-adverbialsaetze-kommasetzung` | [German 7 Realschule](../deutsch-realschule-7/replaces-de-by.json) |
+| `de-by-gymnasium-7-deutsch-konjunktiv-indirekte-rede-passiv-syntax` | [German 7 Gymnasium](../deutsch-gymnasium-7/replaces-de-by.json) and the [Grade 6 inventory](../deutsch-gymnasium-6/replaces-de-by.json) |
+| `de-by-gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse` | [German 8 Gymnasium](../deutsch-gymnasium-8/replaces-de-by.json) |
+| `de-by-gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik` | [German 9 Gymnasium](../deutsch-gymnasium-9/replaces-de-by.json) |
+
+Their replacement and keep-active decisions belong to those school types.
+The R9 and M9 lessons use new cards for their own curriculum expectations.
