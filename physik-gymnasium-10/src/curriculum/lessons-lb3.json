@@ -249,7 +249,7 @@
           "Löse zuerst die y-Gleichung.",
           "Setze dieselbe Zeit in die x-Gleichung und vᵧ ein."
         ],
-        "model": "t = √(1,6 / 10) s = 0,4 s, x = 0,8 m und vᵧ = 4 m/s nach unten.",
+        "model": "t = √(2 · 0,8 m / (10 m/s²)) = 0,4 s. Daraus folgen x = 0,8 m und vᵧ = 4 m/s nach unten.",
         "criteria": [
           "Fallzeit richtig",
           "Reichweite richtig",
@@ -341,7 +341,7 @@
           "Rechne in m/s um.",
           "Addiere die beiden Teilwege."
         ],
-        "model": "18 km/h sind 5 m/s. Reaktionsweg = 5 m, Bremsweg = 25 m²/s² / (5 m/s²) = 5 m. Der Anhalteweg beträgt 10 m.",
+        "model": "18 km/h sind 5 m/s. Der Reaktionsweg ist (5 m/s) · 1 s = 5 m. Der Bremsweg ist (5 m/s)² / (2 · 2,5 m/s²) = 5 m. Der Anhalteweg beträgt 5 m + 5 m = 10 m.",
         "criteria": [
           "Umrechnung",
           "Beide Teilwege",

@@ -45,6 +45,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Englisch 5 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-5/`](englisch-mittelschule-5/) | https://academy.zam-os.org/englisch-mittelschule-5/ | `zam-academy:englisch-mittelschule-5` |
 | Englisch 6 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-6/`](englisch-mittelschule-6/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-6` |
 | Grade 8 English, Bavarian Mittelschule (LehrplanPLUS) | [`englisch-mittelschule-8/`](englisch-mittelschule-8/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-8` |
+| Englisch 9 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-9/`](englisch-mittelschule-9/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-9` |
 | Englisch 7 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-7/`](englisch-mittelschule-7/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-7` |
 | Mathematics 5 Mittelschule (Bavaria) | [`mathematik-mittelschule-5/`](mathematik-mittelschule-5/) | Built by Pages on merge | `zam-academy:mathematik-mittelschule-5` |
 | Mathematics 6 Mittelschule (Bavaria) | [`mathematik-mittelschule-6/`](mathematik-mittelschule-6/) | Built by Pages on merge | `zam-academy:mathematik-mittelschule-6` |
@@ -240,7 +241,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemie 8 Gymnasium: cd chemie-gymnasium-8 (dev server on :5307)
 # Chemie 9 Gymnasium: cd chemie-gymnasium-9 (dev server on :5331)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
-# Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5337)
+# Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -315,6 +316,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
+# Englisch 9 Mittelschule: cd englisch-mittelschule-9 (dev server on :5337)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)

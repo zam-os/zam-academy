@@ -405,7 +405,7 @@ function renderLesson(): string {
           })
           .join("")
       : ""
-  }${check(quizDone)}${quizDone ? "✓" : "○"} Schnellcheck</li>${check(workshopDone)}${workshopDone ? "✓" : "○"} Werkstatt gelöst</li>${check(writingDone, "aside-writing")}${writingDone ? "✓" : "○"} Level 1 selbst eingeschätzt</li></ul><p class="small" id="lesson-status">${isComplete(progress, lesson.id) ? "✓ Diese Lektion ist abgeschlossen." : "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein."}</p><p class="small">Level 2 ist eine zusätzliche Vertiefung. Die Kernfortschritte zählen Level 1.</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
+  }${check(quizDone)}${quizDone ? "✓" : "○"} Schnellcheck</li>${check(workshopDone)}${workshopDone ? "✓" : "○"} Werkstatt gelöst</li>${check(writingDone, "aside-writing")}${writingDone ? "✓" : "○"} Schreibaufgabe in Level 1 selbst eingeschätzt</li></ul><p class="small" id="lesson-status">${isComplete(progress, lesson.id) ? "✓ Diese Lektion ist abgeschlossen." : "Bearbeite die offenen Lernschritte. Deine Texte schätzt du selbst ein."}</p></section><section class="aside-card"><h2>Belege & weiterlernen</h2><ul class="source-list">${lesson.sourceIds
     .map((id) => SOURCES.find((source) => source.id === id)!)
     .map(
       (source) =>
@@ -569,7 +569,7 @@ function bindLesson(lesson: Lesson): void {
     main.querySelector("#writing-done")!.textContent = "";
     if (progress.level === 1) {
       const aside = main.querySelector("#aside-writing")!;
-      aside.textContent = "○ Level 1 selbst eingeschätzt";
+      aside.textContent = "○ Schreibaufgabe in Level 1 selbst eingeschätzt";
       aside.classList.remove("done");
     }
     persist();

@@ -236,7 +236,10 @@ describe("ZAM cell and the history proposal", () => {
       eager: true,
     });
     const rows: string[] = [];
-    expect(Object.keys(files)).toHaveLength(6);
+    expect(Object.keys(files)).toHaveLength(1);
+    expect(mapping.sources.map(({ tile_id }) => tile_id)).toEqual([
+      "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+    ]);
     for (const source of mapping.sources) {
       const raw = files[source.file.replace(/^tests/, ".")];
       const bytes = new TextEncoder().encode(raw);
@@ -258,17 +261,18 @@ describe("ZAM cell and the history proposal", () => {
     expect(rows.sort()).toEqual(
       mapping.rows.map((row) => `${row.de_by_cell}:${row.de_by_id}`).sort(),
     );
-    expect(new Set(rows).size).toBe(24);
+    expect(new Set(rows).size).toBe(4);
     const proposals = mapping.rows.filter((row) => row.category === "A");
     expect(proposals.map((row) => row.academy_slug)).toEqual([
       "ph10-alpha-teilchen",
       "ph10-massendefekt",
-      "ph10-lenzsche-regel",
     ]);
-    for (const row of proposals)
+    for (const row of proposals) {
+      expect(row.action).toBe("propose-replace-after-approval");
       expect(
         items.filter(({ slug }) => slug === row.academy_slug),
       ).toHaveLength(1);
+    }
     expect(
       mapping.rows
         .filter((row) => row.category === "C")
