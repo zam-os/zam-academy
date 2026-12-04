@@ -1,0 +1,302 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/mathematik",
+  "checked": "2026-12-04",
+  "curriculum_sha256": "4cb93d45a4cf72c08aee511cb1ab43347ad3ee848b8e7bdd5eab6e751eb0910d",
+  "areas": [
+    {
+      "lb": "1",
+      "title": "Exponentielles Wachstum und Logarithmus",
+      "hours": 18
+    },
+    {
+      "lb": "2",
+      "title": "Zusammengesetzte Zufallsexperimente und stochastische Simulationen",
+      "hours": 15
+    },
+    {
+      "lb": "3",
+      "title": "Sinus- und Kosinusfunktion",
+      "hours": 17
+    },
+    {
+      "lb": "4",
+      "title": "Ganzrationale Funktionen",
+      "hours": 12
+    },
+    {
+      "lb": "5",
+      "title": "Fortführung der Raumgeometrie",
+      "hours": 22
+    }
+  ],
+  "rows": [
+    {
+      "id": "M10-1-1",
+      "lb": "1",
+      "competence": "beschreiben und veranschaulichen die Charakteristika von exponentieller Zunahme und exponentieller Abnahme. Sie grenzen exponentielles Wachstum begründet von linearem Wachstum ab.",
+      "lessons": [
+        "wachstumsvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "Compare fixed differences and ratios in transfer tasks and in the two graphs with equal first step."
+    },
+    {
+      "id": "M10-1-2",
+      "lb": "1",
+      "competence": "beschreiben für Funktionen mit Termen der Form b ⋅ ax in Abhängigkeit von a und b den Verlauf des zugehörigen Graphen und dessen typische Merkmale (Schnittpunkt mit der y‑Achse, asymptotisches Verhalten, Monotonieverhalten) und argumentieren damit. Zur Demonstration und Erläuterung dieser Beziehungen nutzen sie auch eine dynamische Mathematiksoftware.",
+      "lessons": [
+        "exponentialgraph"
+      ],
+      "status": "implemented",
+      "evidence": "Vary signed b and positive a in the graph; read off intercept, end behaviour and monotonicity."
+    },
+    {
+      "id": "M10-1-3",
+      "lb": "1",
+      "competence": "erläutern die Definition des Logarithmus und ermitteln Werte von Logarithmen in einfachen Fällen mithilfe der Definition, andernfalls mit dem Taschenrechner.",
+      "lessons": [
+        "logarithmus"
+      ],
+      "status": "implemented",
+      "evidence": "Read rational powers exactly and use the change-of-base formula for other values."
+    },
+    {
+      "id": "M10-1-4",
+      "lb": "1",
+      "competence": "lösen einfache Exponentialgleichungen und wenden dabei auch die Regel logb(uz) = z ⋅ logb(u) an.",
+      "lessons": [
+        "logarithmus"
+      ],
+      "status": "implemented",
+      "evidence": "Isolate the exponential term and solve by the power rule."
+    },
+    {
+      "id": "M10-1-5",
+      "lb": "1",
+      "competence": "lösen realitätsnahe Aufgabenstellungen im Zusammenhang mit Wachstums- und Abklingvorgängen (z. B. Bevölkerungsentwicklung, radioaktiver Zerfall) graphisch und rechnerisch. Dabei erstellen sie ein für die Realsituation geeignetes Modell, hinterfragen ihre Ergebnisse kritisch, variieren bei Bedarf ihre Modellierung und benennen Grenzen des jeweiligen Modells. Die Lösungswege anderer vollziehen sie nach und kommentieren sie hinsichtlich der Modellierung konstruktiv. Sie bewerten Ergebnisse im Sachzusammenhang, z. B. hinsichtlich von Chancen und Risiken des technologischen Fortschritts.",
+      "lessons": [
+        "schwellenzeit",
+        "wachstumsvergleich"
+      ],
+      "status": "supported",
+      "evidence": "Compare the graph and logarithmic thresholds; vary the factor, interpret half-life and compare discrete and continuous readings. The sensor task changes the model to include background. Learners can compare written reasoning in class."
+    },
+    {
+      "id": "M10-2-1",
+      "lb": "2",
+      "competence": "strukturieren zusammengesetzte Zufallsexperimente mit Baumdiagrammen, auch unter Zurückführung auf Urnenexperimente.",
+      "lessons": [
+        "baumdiagramm"
+      ],
+      "status": "implemented",
+      "evidence": "Vary the urn composition and compare models with and without replacement. Tickets and vouchers transfer the same structure to other settings."
+    },
+    {
+      "id": "M10-2-2",
+      "lb": "2",
+      "competence": "machen anhand von Beispielen die Pfadregeln plausibel und berechnen mithilfe dieser Regeln Wahrscheinlichkeiten.",
+      "lessons": [
+        "pfadregeln"
+      ],
+      "status": "implemented",
+      "evidence": "Multiply probabilities along a path; sum paths for opposite colours and use the complement for at least one success."
+    },
+    {
+      "id": "M10-2-3",
+      "lb": "2",
+      "competence": "simulieren Zufallsexperimente und bestimmen so Näherungswerte für Wahrscheinlichkeiten, die sie noch nicht berechnen können (z. B. zu den „vertauschten Briefen“ oder zum „Ziegenproblem“), bzw. überprüfen berechnete Wahrscheinlichkeiten auf Plausibilität (z. B. zum „Geburtstagsproblem“).",
+      "lessons": [
+        "zufallssimulation"
+      ],
+      "status": "implemented",
+      "evidence": "Count successes over repeated trials for Monty Hall, deranged letters and shared birthdays. The plot contrasts simulated rates with the corresponding model probabilities."
+    },
+    {
+      "id": "M10-2-4",
+      "lb": "2",
+      "competence": "bestimmen mithilfe der Monte-Carlo-Methode unter Einsatz eines Tabellenkalkulationsprogramms oder einer anderen geeigneten Software (z. B. unter Verwendung bedingter Anweisungen) einen Näherungswert für die Kreiszahl π. Sie vergleichen dieses Verfahren mit einem nicht zufallsbasierten Verfahren zur Bestimmung eines Näherungswerts von π, das z. B. auf der Streifenmethode beruht.",
+      "lessons": [
+        "monte-carlo"
+      ],
+      "status": "implemented",
+      "evidence": "Apply the point-in-circle condition, compare a Monte Carlo estimate against the midpoint rectangles of a deterministic strip method."
+    },
+    {
+      "id": "M10-3-1",
+      "lb": "3",
+      "competence": "verstehen das Bogenmaß als alternative Möglichkeit, Winkelgrößen zu beschreiben, und wechseln sicher zwischen Bogen- und Gradmaß. Sie veranschaulichen das Bogenmaß am Einheitskreis.",
+      "lessons": [
+        "bogenmass"
+      ],
+      "status": "implemented",
+      "evidence": "Walk through oriented angles on the unit circle, convert in both directions and find the physical arc length."
+    },
+    {
+      "id": "M10-3-2",
+      "lb": "3",
+      "competence": "veranschaulichen auf der Grundlage ihrer in der Jahrgangsstufe 9 erworbenen Kenntnisse Sinus- und Kosinuswerte von Winkelgrößen zwischen 0 und 2π am Einheitskreis und ermitteln insbesondere das zugehörige Vorzeichen sicher. Sie bestimmen die Größen von Winkeln, die einen vorgegebenen Sinus- oder Kosinuswert besitzen.",
+      "lessons": [
+        "einheitskreis"
+      ],
+      "status": "implemented",
+      "evidence": "Compare coordinates and signs, and find the second angle by reflection in the appropriate coordinate axis."
+    },
+    {
+      "id": "M10-3-3",
+      "lb": "3",
+      "competence": "erläutern, wie sich die Werte von Sinus und Kosinus für Winkelgrößen größer als 2π sowie für negative Winkelgrößen mithilfe des Einheitskreises auf Werte für Winkelgrößen zwischen 0 und 2π zurückführen lassen.",
+      "lessons": [
+        "einheitskreis"
+      ],
+      "status": "implemented",
+      "evidence": "Compare negative angles and angles beyond 360° with their representative within one turn."
+    },
+    {
+      "id": "M10-3-4",
+      "lb": "3",
+      "competence": "leiten mithilfe des Einheitskreises den Verlauf der Graphen der Sinus- und der Kosinusfunktion ab und begründen insbesondere deren Periodizität sowie den Zusammenhang zwischen den beiden Funktionen.",
+      "lessons": [
+        "sinus-kosinus-graph"
+      ],
+      "status": "implemented",
+      "evidence": "Compare the two curves and their quarter-period shift; mark extrema and axis crossings at a sequence of selected angles."
+    },
+    {
+      "id": "M10-3-5",
+      "lb": "3",
+      "competence": "beschreiben für Funktionen mit Termen der Form a ⋅ sin(b ⋅ (x + c)) + d, wie sich Änderungen der Parameter a, b, c und d auf den Funktionsgraphen auswirken. Zur Untersuchung, Demonstration und Erläuterung dieser Zusammenhänge nutzen sie auch eine dynamische Mathematiksoftware.",
+      "lessons": [
+        "sinus-parameter"
+      ],
+      "status": "implemented",
+      "evidence": "Vary all four coefficients and compare amplitude, period, centre line and displacement."
+    },
+    {
+      "id": "M10-3-6",
+      "lb": "3",
+      "competence": "zeichnen für einen gegebenen Funktionsterm der Form a ⋅ sin(b ⋅ (x + c)) + d unter Verwendung geeigneter Merkmale (insbesondere Amplitude und Periode) den zugehörigen Funktionsgraphen und ermitteln umgekehrt aus dem Graphen den zugehörigen Funktionsterm.",
+      "lessons": [
+        "sinus-parameter",
+        "sinus-kosinus-graph"
+      ],
+      "status": "implemented",
+      "evidence": "Sketch with quarter periods and midline crossings, then recover a term from the readouts and the plotted graph."
+    },
+    {
+      "id": "M10-3-7",
+      "lb": "3",
+      "competence": "lösen realitätsbezogene Problemstellungen zu periodischen Vorgängen graphisch und rechnerisch, indem sie geeignete Modellierungen – v. a. mithilfe von Sinus- und Kosinusfunktionen – durchführen und bei Bedarf variieren.",
+      "lessons": [
+        "periodische-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Build a rotating-wheel height model, locate the interval and compute the times and heights."
+    },
+    {
+      "id": "M10-4-1",
+      "lb": "4",
+      "competence": "verstehen ganzrationale Funktionen als Summe von Potenzfunktionen mit ganzzahligen nicht negativen Exponenten und begründen anhand des Funktionsterms (in allgemeiner oder faktorisierter Form) das Verhalten einer ganzrationalen Funktion an den Rändern des Definitionsbereichs. Sie bestimmen in Fällen angemessener Komplexität – auch durch Lösen von biquadratischen Gleichungen mittels Substitution – Nullstellen und deren Vielfachheit und erstellen mit deren Hilfe eine Skizze des Graphen, die sie, z. B. durch reflektierte Verwendung einer geeigneten Software (Funktionenplotter), kontrollieren.",
+      "lessons": [
+        "grad-und-endverhalten",
+        "nullstellen"
+      ],
+      "status": "implemented",
+      "evidence": "Compare general and factored forms, use the leading term for the ends, and use substitution and multiplicity to locate roots and check a sketch against the plotter."
+    },
+    {
+      "id": "M10-4-2",
+      "lb": "4",
+      "competence": "ziehen aus dem Graphen einer ganzrationalen Funktion, soweit möglich, Rückschlüsse auf den Grad der Funktion oder auch auf den zugehörigen Funktionsterm.",
+      "lessons": [
+        "grad-und-endverhalten",
+        "nullstellen"
+      ],
+      "status": "implemented",
+      "evidence": "Infer parity from the end behaviour and inspect roots and multiplicity as constraints on a possible term."
+    },
+    {
+      "id": "M10-4-3",
+      "lb": "4",
+      "competence": "überprüfen rechnerisch sowie durch Analyse der Struktur des Funktionsterms, ob der Graph einer ganzrationalen Funktion Achsensymmetrie bezüglich der y‑Achse bzw. Punktsymmetrie bezüglich des Koordinatenursprungs aufweist.",
+      "lessons": [
+        "symmetrie"
+      ],
+      "status": "implemented",
+      "evidence": "Compare values at opposite inputs, then verify both symmetry conditions by checking the term for all x."
+    },
+    {
+      "id": "M10-5-1",
+      "lb": "5",
+      "competence": "skizzieren Schrägbilder von Pyramiden und Kegeln, zeichnen zugehörige Netze und beschreiben diese Körper sowie ihre Grund- und Mantelflächen mit Fachbegriffen.",
+      "lessons": [
+        "koerpernetze"
+      ],
+      "status": "implemented",
+      "evidence": "Align the edges of oblique projections with their nets; draw oblique views and nets of a pyramid and cone using the lab measurements."
+    },
+    {
+      "id": "M10-5-2",
+      "lb": "5",
+      "competence": "erläutern, inwiefern man gerade Kreiszylinder, gerade Kreiskegel und Kugeln als Rotationskörper interpretieren kann.",
+      "lessons": [
+        "rotationskoerper"
+      ],
+      "status": "implemented",
+      "evidence": "Rotate a rectangle, right triangle and half-disk about a named axis and compare where radius and height come from."
+    },
+    {
+      "id": "M10-5-3",
+      "lb": "5",
+      "competence": "begründen die Formel zur Bestimmung des Oberflächeninhalts eines geraden Kreiskegels; sie verwenden dazu geeignete Skizzen.",
+      "lessons": [
+        "kegel",
+        "koerpernetze"
+      ],
+      "status": "implemented",
+      "evidence": "Derive the sector angle and mantle area by equating arc length to base circumference and compare the net to the cone."
+    },
+    {
+      "id": "M10-5-4",
+      "lb": "5",
+      "competence": "machen, ausgehend von geraden Prismen, z. B. mithilfe des Prinzips von Cavalieri plausibel, dass auch das Volumen eines schiefen Prismas gleich dem Wert des Produkts aus Grundflächeninhalt und Höhe ist. Sie machen die Struktur der Formel zur Bestimmung des Volumens einer Pyramide plausibel.",
+      "lessons": [
+        "prisma-und-pyramide"
+      ],
+      "status": "implemented",
+      "evidence": "Slide a plane through pairs of straight and oblique bodies, reason from equal cross-sectional areas and derive the pyramid factor using a partition of the cube."
+    },
+    {
+      "id": "M10-5-5",
+      "lb": "5",
+      "competence": "machen die Formel zur Bestimmung des Volumens eines Kreiskegels plausibel, indem sie diesen Körper als Grenzfall von Pyramiden betrachten.",
+      "lessons": [
+        "kegel"
+      ],
+      "status": "implemented",
+      "evidence": "Increase the side count of an inscribed polygon; compare its pyramid volume with the limiting cone volume."
+    },
+    {
+      "id": "M10-5-6",
+      "lb": "5",
+      "competence": "machen die Struktur der Formeln zur Bestimmung des Volumens bzw. des Oberflächeninhalts einer Kugel plausibel.",
+      "lessons": [
+        "kugel"
+      ],
+      "status": "implemented",
+      "evidence": "Compare horizontal cross-sections of a hemisphere and a cylinder with a cone removed; explain surface area by radial pyramids and both scaling powers."
+    },
+    {
+      "id": "M10-5-7",
+      "lb": "5",
+      "competence": "nutzen auch in Sachzusammenhängen zur Bestimmung von Volumina, Oberflächeninhalten, Längen und Winkelgrößen flexibel die bisher bekannten Volumen- und Oberflächeninhaltsformeln sowie geometrische Kenntnisse aus anderen Lernbereichen (insbesondere trigonometrische Zusammenhänge, Strahlensatz und Satz des Pythagoras). Ihre Lösungswege entwickeln sie dabei auf der Grundlage eines gewachsenen räumlichen Vorstellungsvermögens anhand von Überlegungen an geeigneten Skizzen, in einfachen Fällen auch im Kopf. Sie dokumentieren ihre Lösungswege nachvollziehbar, präsentieren sie fachsprachlich korrekt in ansprechender und überzeugender Form und beurteilen unterschiedliche Vorgehensweisen vergleichend.",
+      "lessons": [
+        "raumprobleme",
+        "koerpernetze",
+        "kegel",
+        "kugel"
+      ],
+      "status": "supported",
+      "evidence": "Apply Pythagoras, similar triangles and tangent to a labelled section, and compare volume and exterior surface methods for composite solids. Presentation and peer comparison take place in class."
+    }
+  ]
+}
