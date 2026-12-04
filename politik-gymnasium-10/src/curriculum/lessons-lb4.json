@@ -1,0 +1,551 @@
+[
+  {
+    "id": "pg10-aussenpolitik-grundgesetz",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 4 (HG, SG, NTG, MuG, WWG · SWG): Grundzüge der internationalen Zusammenarbeit erfassen",
+    "title": "Grundgesetz und Ziele deutscher Außenpolitik",
+    "period": "LB 4 · Grundzüge der internationalen Zusammenarbeit",
+    "intro": "Deutsche Außenpolitik folgt nicht bloß tagesaktuellen Interessen, sondern steht unter klaren Leitlinien des Grundgesetzes – vom Friedensgebot bis zur Einbindung in ein vereintes Europa.",
+    "review": "Wiederholung aus Geschichte 10: Nachkriegsordnung, Westbindung und Europäische Integration als Lehre aus 1945.",
+    "grundwissen": [
+      "Friedensgebot",
+      "Art. 23–26 GG",
+      "Völkerrechtsfreundlichkeit",
+      "Kollektive Sicherheit"
+    ],
+    "paragraphs": [
+      "Bereits die Präambel des Grundgesetzes nennt ein klares außenpolitisches Ziel: Das deutsche Volk ist von dem Willen beseelt, „als gleichberechtigtes Glied in einem vereinten Europa dem Frieden der Welt zu dienen“. Mehrere Verfassungsartikel übersetzen diesen Auftrag in verbindliches Recht für jede Bundesregierung.",
+      "Artikel 23 Absatz 1 GG verpflichtet Deutschland zur Mitwirkung an der Entwicklung einer demokratischen, rechtsstaatlichen und sozialen Europäischen Union. Artikel 24 erlaubt es dem Bund, Hoheitsrechte auf zwischenstaatliche Einrichtungen zu übertragen und sich einem System gegenseitiger kollektiver Sicherheit einzuordnen, um Frieden und internationale Schiedsgerichtsbarkeit zu stärken.",
+      "Artikel 25 erklärt die allgemeinen Regeln des Völkerrechts zum Bestandteil des Bundesrechts, und Artikel 26 Absatz 1 verbietet ausdrücklich jede Handlung, die das friedliche Zusammenleben der Völker stört oder einen Angriffskrieg vorbereitet. Hinzu tritt der Menschenrechts- und Entwicklungsauftrag, der sich mit Art. 1 Abs. 2 GG verbindet.",
+      "Aus diesen Verfassungsnormen ergeben sich fünf Leitziele deutscher Außenpolitik: Friedenssicherung und Konfliktprävention, europäische Einigung, Schutz von Menschenrechten und Rechtsstaatlichkeit, verlässliche Bündnis- und Völkerrechtstreue sowie Wohlstand durch faire internationale Kooperation und globale Verantwortung."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 26 Abs. 1 Satz 1",
+      "quote": "Handlungen, die geeignet sind und in der Absicht vorgenommen werden, das friedliche Zusammenleben der Völker zu stören, insbesondere die Führung eines Angriffskrieges vorzubereiten, sind verfassungswidrig.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Präambel sowie Art. 1 Abs. 2 und Art. 23–26 GG verpflichten deutsche Außenpolitik auf Frieden, europäische Integration, Völkerrecht, Menschenrechte und kollektive Sicherheit.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-praeambel",
+      "gg-art23",
+      "gg-art24",
+      "gg-art25",
+      "gg-art26",
+      "auswaertiges-amt",
+      "wiki-aussenpolitik-de"
+    ],
+    "figures": [
+      "aussenpolitikZieleGg"
+    ],
+    "quiz": {
+      "question": "Welche grundlegende Vorgabe macht Artikel 26 Absatz 1 des Grundgesetzes für die deutsche Politik?",
+      "answer": "Er erklärt die Vorbereitung eines Angriffskrieges sowie Handlungen zur Störung des friedlichen Zusammenlebens der Völker für verfassungswidrig.",
+      "wrong": [
+        "Er verbietet Deutschland grundsätzlich die Mitgliedschaft in jedem Verteidigungsbündnis oder den Vereinten Nationen.",
+        "Er überträgt die gesamte Leitung der Außenpolitik vom Auswärtigen Amt auf einzelne Bundesländer."
+      ],
+      "explanation": "Während Art. 24 GG Bündnisse kollektiver Sicherheit erlaubt, zieht Art. 26 GG eine unüberschreitbare Grenze gegen Angriffskriege."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Außenpolitische Verfassungsartikel ihren Kernaussagen zuordnen",
+      "instruction": "Ordne vier Artikel des Grundgesetzes ihren jeweils zentralen außenpolitischen Leitprinzipien zu.",
+      "categories": [
+        "Europäische Integration",
+        "Kollektive Sicherheit & Kooperation",
+        "Vorrang des Völkerrechts",
+        "Friedensgebot & Verbot des Angriffskrieges"
+      ],
+      "entries": [
+        {
+          "text": "Art. 23 Abs. 1 GG: Mitwirkung an einer demokratischen, rechtsstaatlichen Europäischen Union",
+          "target": 0,
+          "feedback": "Der Europaartikel verankert Deutschlands Verpflichtung auf die europäische Einigung."
+        },
+        {
+          "text": "Art. 24 Abs. 2 GG: Einordnung in Systeme gegenseitiger kollektiver Sicherheit zur Wahrung des Friedens",
+          "target": 1,
+          "feedback": "Art. 24 ermöglicht die Einbindung in UN, NATO und internationale Schiedsgerichtsbarkeit."
+        },
+        {
+          "text": "Art. 25 GG: Allgemeine Regeln des Völkerrechts sind Bestandteil des Bundesrechts",
+          "target": 2,
+          "feedback": "Die Völkerrechtsfreundlichkeit verpflichtet staatliche Organe auf verbindliche internationale Regeln."
+        },
+        {
+          "text": "Art. 26 Abs. 1 GG: Verbot der Vorbereitung eines Angriffskrieges",
+          "target": 3,
+          "feedback": "Der Friedensauftrag zieht eine strikte Verfassungsgrenze gegen Angriffshandlungen."
+        }
+      ],
+      "conclusion": "Zusammengenommen bilden diese Artikel das verbindliche Verfassungsfundament deutscher Außenpolitik."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei außenpolitische Grundgesetz-Bestimmungen (Präambel oder Art. 23–26 GG) und erkläre, welche Ziele sie der deutschen Außenpolitik vorgeben.",
+        "hints": [
+          "Greife gezielt auf Präambel, Art. 23, Art. 24 oder Art. 26 GG zurück.",
+          "Nenne zu jedem Artikel das damit verbundene politische Ziel."
+        ],
+        "model": "Die Präambel verpflichtet Deutschland auf Frieden in einem vereinten Europa. Art. 23 Abs. 1 GG konkretisiert dies als Auftrag zur Mitwirkung an einer demokratischen und rechtsstaatlichen Europäischen Union. Art. 24 Abs. 2 GG erlaubt den Beitritt zu Systemen kollektiver Sicherheit zur Friedenswahrung, während Art. 26 Abs. 1 GG Angriffskriege ausdrücklich verbietet. So werden Frieden, Kooperation und Rechtsbindung fest verankert.",
+        "criteria": [
+          "Drei konkrete Verfassungsnormen richtig benannt",
+          "Jeweiliges außenpolitisches Ziel präzise erklärt",
+          "Zusammenhang zu internationaler Kooperation dargestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Anhand einer Krise entstehen oft Zielkonflikte zwischen dem Schutz von Menschenrechten im Ausland, eigenen wirtschaftlichen Handelsinteressen und Friedenssicherung. Zeige, wie die Ziele des Grundgesetzes bei der Abwägung helfen.",
+        "hints": [
+          "Stelle am konkreten Spannungsfeld (z. B. Handel vs. Menschenrechte oder Waffenexporte) zwei konkurrierende Ziele gegenüber.",
+          "Erkläre, welche rote Linie Art. 1 Abs. 2 und Art. 26 GG setzen."
+        ],
+        "model": "Bei Konflikten stehen sich häufig kurzfristige Wirtschafts- oder Rohstoffinteressen auf der einen und das Bekenntnis zu Menschenrechten (Art. 1 Abs. 2 GG) sowie das Friedensgebot (Art. 26 GG) auf der anderen Seite gegenüber. Die Verfassung löst nicht jede Einzelfrage schematisch, zieht aber klare Grenzen: So verbietet Art. 26 Abs. 2 GG unkontrollierte Waffenausfuhren und verlangt eine Genehmigung der Bundesregierung; zudem dürfen außenpolitische Partnerschaften nicht gegen das Völkerrecht (Art. 25 GG) verstoßen. Innerhalb dieser Leitplanken muss die Politik Interessen transparent gegeneinander abwägen.",
+        "criteria": [
+          "Konkreten außenpolitischen Zielkonflikt herausgearbeitet",
+          "Normative Leitplanken des Grundgesetzes sachgerecht angewandt",
+          "Abwägung von Werten und Interessen begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-internationale-organisationen",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 4 (HG, SG, NTG, MuG, WWG · SWG): Grundzüge der internationalen Zusammenarbeit erfassen",
+    "title": "Deutschland in internationalen Organisationen: UN, EU, NATO, Europarat und OSZE",
+    "period": "LB 4 · Grundzüge der internationalen Zusammenarbeit",
+    "intro": "Kein Staat löst Klimawandel, Sicherheit, Handel oder Menschenrechtsschutz im Alleingang. Deutschland wirkt deshalb in einem engen Netz internationaler Organisationen mit – jede mit eigenem Auftrag.",
+    "grundwissen": [
+      "Vereinte Nationen (UN)",
+      "Europäische Union (EU)",
+      "NATO & OSZE",
+      "Europarat & G7"
+    ],
+    "paragraphs": [
+      "Deutschland ist tief in internationale staatliche Organisationen eingebunden. Den weltweit größten Rahmen bilden die Vereinten Nationen (UN) mit fast allen souveränen Staaten der Erde: Ihre Charta verpflichtet die Mitglieder auf Weltfrieden, Völkerrecht, Menschenrechte und globale Zusammenarbeit etwa bei Entwicklung und Klimaschutz.",
+      "Die engste politische, wirtschaftliche und rechtliche Integration erlebt Deutschland in der Europäischen Union (EU). Anders als klassische Organisationen besitzt die EU eigene Rechtsetzungsorgane wie Europäisches Parlament, Rat der EU, Europäische Kommission und den Europäischen Gerichtshof; EU-Verordnungen gelten unmittelbar in den Mitgliedstaaten. Vom Europarat – einem eigenständigen Zusammenschluss von 46 europäischen Staaten zum Schutz von Menschenrechten und Rechtsstaatlichkeit mit Sitz in Straßburg – muss man die EU klar unterscheiden.",
+      "Für äußere Sicherheit und kollektive Verteidigung spielt die NATO als transatlantisches Bündnis (Art. 5 des Nordatlantikvertrags: Beistandspflicht im Bündnisfall) eine zentrale Rolle. Ergänzend dient die OSZE (Organisation für Sicherheit und Zusammenarbeit in Europa) von Vancouver bis Wladiwostok als Dialogforum für Rüstungskontrolle, Wahlbeobachtung und Konfliktverhütung.",
+      "Hinzu kommen wirtschafts- und entwicklungspolitische Foren wie G7/G20 oder internationale Umweltkonferenzen. Im Unterricht kannst du gezielt recherchieren, welches Projekt oder aktuelle Thema gerade bei UN, EU, NATO, Europarat oder OSZE auf der Tagesordnung steht – das interaktive Modell unten hilft dir bei der Einordnung."
+    ],
+    "takeaway": "Deutschland arbeitet in spezialisierten Organisationen wie UN (weltweiter Frieden & Menschenrechte), EU (supranationale Integration), NATO (Verteidigungsbündnis), Europarat und OSZE zusammen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "eu-institutionen",
+      "un-charta",
+      "nato-treaty",
+      "osze",
+      "bmz",
+      "wiki-un",
+      "wiki-eu",
+      "wiki-nato",
+      "wiki-europarat",
+      "wiki-osze",
+      "wiki-g7"
+    ],
+    "figures": [
+      "internationaleEinbindung"
+    ],
+    "lab": "organisationenKompassLab",
+    "quiz": {
+      "question": "Worin unterscheidet sich die Europäische Union (EU) rechtlich von klassischen zwischenstaatlichen Organisationen wie Europarat oder OSZE?",
+      "answer": "Die EU besitzt supranationale Befugnisse: Die Mitgliedstaaten haben Hoheitsrechte übertragen, sodass EU-Recht unmittelbar in den Mitgliedsländern gelten kann.",
+      "wrong": [
+        "Die EU hat weder ein eigenes Parlament noch einen eigenen Gerichtshof.",
+        "Der Europarat ist eine Unterabteilung der EU-Kommission ausschließlich für Verteidigung."
+      ],
+      "explanation": "Während Europarat, OSZE und G7 auf klassischer Zusammenarbeit souveräner Staaten beruhen, setzt die EU auf Art. 23 GG beruhend auch unmittelbar verbindliches Recht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgabenfelder den passenden internationalen Organisationen zuordnen",
+      "instruction": "Ordne fünf internationale Aufgaben der Organisation zu, die dafür vorrangig zuständig ist.",
+      "categories": [
+        "UN (Vereinte Nationen)",
+        "EU (Europäische Union)",
+        "NATO",
+        "Europarat / OSZE"
+      ],
+      "entries": [
+        {
+          "text": "Weltweite Friedensmissionen (Blauhelme) und globale Klimarahmenabkommen",
+          "target": 0,
+          "feedback": "Die Vereinten Nationen bilden das globale Dach für Friedenssicherung und globale Abkommen."
+        },
+        {
+          "text": "Gemeinsamer Binnenmarkt, Verbraucherschutzregeln und einheitliche Roaming-Verordnung in Europa",
+          "target": 1,
+          "feedback": "Die EU erlässt verbindliche Binnenmarkt- und Verbraucherschutzregeln für ihre Mitgliedstaaten."
+        },
+        {
+          "text": "Kollektive Verteidigung der Bündnispartner nach Art. 5 des Nordatlantikvertrags",
+          "target": 2,
+          "feedback": "Die NATO bildet das militärische Sicherheits- und Verteidigungsbündnis."
+        },
+        {
+          "text": "Europäische Menschenrechtskonvention und Urteile des Europäischen Gerichtshofs für Menschenrechte (EGMR)",
+          "target": 3,
+          "feedback": "Der Europarat wacht über die Europäische Menschenrechtskonvention – unabhängig von der EU."
+        },
+        {
+          "text": "Entsendung neutraler Wahlbeobachter und Dialog zur Konfliktverhütung in 57 Teilnehmerstaaten",
+          "target": 3,
+          "feedback": "Wahlbeobachtung, Rüstungskontrolle und Vertrauensbildung gehören zu den Kernaufgaben der OSZE."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel dieser verschiedenen Ebenen deckt von Menschenrechten über Handel bis Verteidigung alle Handlungsfelder ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die Hauptaufgaben von UN, EU und NATO kurz gegenüber und zeige anhand eines von dir benannten politischen Feldes, warum Deutschland jeweils auf internationale Zusammenarbeit angewiesen ist.",
+        "hints": [
+          "Nenne die geografische Reichweite und den Kernauftrag von UN, EU und NATO.",
+          "Wähle als Feld z. B. Klimaschutz, sichere Lieferketten oder äußere Sicherheit."
+        ],
+        "model": "Die UN arbeiten weltweit für Frieden, Völkerrecht und globale Herausforderungen wie Armutsbekämpfung oder Klimaschutz. Die EU verbindet europäische Staaten besonders eng über einen gemeinsamen Binnenmarkt und gemeinsames Recht. Die NATO sichert als transatlantisches Verteidigungsbündnis Beistand im Angriffsfall. Im Feld Klimaschutz oder Energieversorgung zeigt sich die Abhängigkeit unmittelbar: Treibhausgase oder Krisen machen an keiner Landesgrenze halt; verbindliche globale und europäische Regeln wirken daher nur gemeinsam.",
+        "criteria": [
+          "UN, EU und NATO nach Auftrag zutreffend unterschieden",
+          "Rolle Deutschlands in der jeweiligen Einbindung erklärt",
+          "Notwendigkeit internationaler Kooperation an einem Feld belegt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Bürgerin verwechselt in einer Diskussion den Europarat mit dem Rat der Europäischen Union und fordert, „wegen neuer Binnenmarktregeln den Europarat zu verlassen“. Kläre das Missverständnis fachlich auf.",
+        "hints": [
+          "Trenne genau zwischen EU-Institutionen (Binnenmarkt, 27 Staaten) und Europarat (Menschenrechte, 46 Staaten).",
+          "Erkläre, welche Rechtsfolgen ein Austritt aus dem Europarat statt der EU tatsächlich hätte."
+        ],
+        "model": "Hier werden zwei völlig getrennte Organisationen verwechselt: Regeln für den Binnenmarkt oder Verbraucherstandards beschließt in der Europäischen Union unter anderem der Rat der Europäischen Union (27 Mitgliedstaaten). Der Europarat in Straßburg ist dagegen kein Organ der EU, sondern eine eigenständige Organisation von 46 Staaten zum Schutz von Demokratie, Rechtsstaatlichkeit und der Europäischen Menschenrechtskonvention. Ein Austritt aus dem Europarat hätte mit Binnenmarktgesetzen nichts zu tun, würde aber den Zugang von Bürgerinnen und Bürgern zum Europäischen Gerichtshof für Menschenrechte beenden.",
+        "criteria": [
+          "Klare rechtliche und institutionelle Trennung zwischen EU und Europarat geleistet",
+          "Unterschiedliche Aufgaben (Binnenmarkt vs. Menschenrechte/EMRK) erklärt",
+          "Tatsächliche Folgen sachlich und verständlich dargestellt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-aussenpolitik-praxis-fall",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 4 (HG, SG, NTG, MuG, WWG · SWG): Grundzüge der internationalen Zusammenarbeit erfassen",
+    "title": "Deutsche Außenpolitik an einem Beispiel nachvollziehen",
+    "period": "LB 4 · Grundzüge der internationalen Zusammenarbeit",
+    "intro": "Wie setzt Deutschland außenpolitische Ziele in konkreten Krisen oder Verhandlungen um? Diplomatie, Entwicklungspolitik, Sanktionen und Krisenprävention greifen ineinander.",
+    "grundwissen": [
+      "Diplomatie",
+      "Entwicklungszusammenarbeit",
+      "Sanktionen & Wirtschaftshilfe",
+      "Krisenprävention"
+    ],
+    "paragraphs": [
+      "Außenpolitik besteht aus weit mehr als Regierungsgipfeln. Das Auswärtige Amt, das Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ), das Bundeskanzleramt sowie der Deutsche Bundestag – etwa bei Mandaten für Auslandseinsätze – nutzen ein breites Spektrum an Instrumenten, um Grundgesetzziele in die Praxis umzusetzen.",
+      "An einem konkreten Handlungsfeld – etwa der internationalen Reaktion auf regionale Konflikte, der Sicherung von Seewegen oder globaler Klima- und Entwicklungszusammenarbeit – lassen sich vier Instrumentenbereiche unterscheiden: Erstens klassische Diplomatie (Verhandlungen, Vermittlung und bilaterale Abkommen). Zweitens Entwicklungszusammenarbeit und humanitäre Hilfe (etwa Aufbauhilfe, Bildung und Katastrophenschutz).",
+      "Drittens stehen wirtschaftliche und rechtliche Mittel bereit: Handelsverträge, Investitionspartnerschaften, im Konfliktfall aber auch gezielte Sanktionen wie Exportbeschränkungen oder eingefrorene Vermögen. Viertens kann Deutschland im Rahmen kollektiver Sicherheitssysteme wie UN oder NATO (Art. 24 GG) zivile Beobachter, Ausbildungshilfe oder – nach Zustimmung des Bundestages – militärische Beiträge zur Friedenssicherung leisten.",
+      "Fast immer muss Außenpolitik dabei mehrere Maßstäbe abwägen: Wie verlässlich sind Zusagen gegenüber Partnern? Schützt die Maßnahme Zivilbevölkerung und Menschenrechte? Welche Nebenwirkungen – etwa auf Preise, Fluchtbewegungen oder langfristige Gesprächskanäle – entstehen im Inland und im Partnerland?"
+    ],
+    "takeaway": "Deutsche Außenpolitik verbindet Diplomatie, humanitäre und entwicklungspolitische Zusammenarbeit, wirtschaftliche Instrumente sowie kollektive Sicherheit unter Kontrolle von Grundgesetz und Bundestag.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "auswaertiges-amt",
+      "bmz",
+      "gg-art24",
+      "wiki-aussenpolitik-de"
+    ],
+    "figures": [
+      "aussenpolitikInstrumente"
+    ],
+    "quiz": {
+      "question": "Welche Rolle spielt der Deutsche Bundestag verfassungsrechtlich bei bewaffneten Auslandseinsätzen der Bundeswehr im Rahmen internationaler Kooperation?",
+      "answer": "Auslandseinsätze der Bundeswehr stehen unter Parlamentsvorbehalt: Der Bundestag muss grundsätzlich vorab zustimmen.",
+      "wrong": [
+        "Das Auswärtige Amt darf jederzeit allein und dauerhaft ohne Parlamentsbeteiligung entscheiden.",
+        "Über jedes Mandat entscheiden ausschließlich die Ministerpräsidenten im Bundesrat per Los."
+      ],
+      "explanation": "Die Bundeswehr gilt als Parlamentsheer; demokratische Kontrolle verlangt ein Mandat des Deutschen Bundestages."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Instrumente deutscher Außenpolitik an einem Fallbeispiel zuordnen",
+      "instruction": "Ordne vier konkrete Maßnahmen in einer internationalen Krise (etwa zur Stabilisierung einer Nachbarregion) den passenden außenpolitischen Instrumenten zu.",
+      "categories": [
+        "Diplomatie & Vermittlung",
+        "Humanitäre Hilfe & Entwicklung",
+        "Wirtschafts- & Rechtsinstrumente",
+        "Kollektive Sicherheit"
+      ],
+      "entries": [
+        {
+          "text": "Die Bundesregierung unterstützt gemeinsam mit EU-Partnern Verhandlungen für einen Waffenstillstand",
+          "target": 0,
+          "feedback": "Gespräche, Krisengipfel und Verhandlungen bilden den Kern diplomatischer Konfliktlösung."
+        },
+        {
+          "text": "Das BMZ und Hilfswerke finanzieren Trinkwasserversorgung, Notunterkünfte und Schulprojekte vor Ort",
+          "target": 1,
+          "feedback": "Humanitäre Hilfe lindert akute Not; Entwicklungszusammenarbeit stärkt langfristige Stabilität."
+        },
+        {
+          "text": "Gemeinsam mit EU-Staaten werden Ausfuhrverbote für Rüstungsgüter gegenüber einem Aggressor verhängt",
+          "target": 2,
+          "feedback": "Wirtschaftliche Sanktionen und Exportkontrollen sollen Rechtsverstöße ohne Waffengewalt verteuern."
+        },
+        {
+          "text": "Nach Mandat des Bundestags beteiligt sich Deutschland an einer UN-Mission zur Überwachung eines Friedensabkommens",
+          "target": 3,
+          "feedback": "Im Rahmen von Art. 24 GG wirkt Deutschland an kollektiver Friedenssicherung mit."
+        }
+      ],
+      "conclusion": "Erst das abgestimmte Zusammenspiel mehrerer ziviler und sicherheitspolitischer Mittel macht Außenpolitik wirksam."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die wichtigsten Instrumente deutscher Außenpolitik und erkläre an einem konkreten Beispiel (z. B. Klimapartnerschaft oder Reaktion auf einen regionalen Konflikt), wie sie ineinandergreifen.",
+        "hints": [
+          "Unterscheide Diplomatie, Entwicklungszusammenarbeit/humanitäre Hilfe, Wirtschaftsinstrumente und kollektive Sicherheit.",
+          "Verknüpfe dein Beispiel mit mindestens einem Ziel aus dem Grundgesetz."
+        ],
+        "model": "Zu den wichtigsten Instrumenten gehören Diplomatie, Entwicklungs- und humanitäre Hilfe, wirtschaftliche Verträge oder Sanktionen sowie Beteiligung an kollektiver Sicherheit. Bei einem regionalen Konflikt versucht Diplomatie beispielsweise zuerst Gesprächskanäle offen zu halten, während humanitäre Hilfe Zivilisten schützt und gezielte EU-Sanktionen Völkerrechtsverstöße sanktionieren. Zugleich achtet der Bundestag bei jeder Beteiligung an UN- oder NATO-Missionen auf das Friedensgebot aus Art. 24 und Art. 26 GG.",
+        "criteria": [
+          "Vier außenpolitische Instrumente benannt und unterschieden",
+          "Zusammenspiel an einem plausiblen Fallbeispiel erklärt",
+          "Grundgesetz-Bezug nachvollziehbar hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere anhand eines Fallbeispiels (etwa Wirtschaftssanktionen oder Entwicklungszusammenarbeit mit Staaten mit eingeschränkter Demokratie), welche Chancen und welche Grenzen die ausgewählten Instrumente haben.",
+        "hints": [
+          "Prüfe bei Sanktionen: Welchen Druck üben sie aus, und wann treffen sie unbeabsichtigt auch die Bevölkerung oder die eigene Wirtschaft?",
+          "Prüfe bei Zusammenarbeit: Wann stärkt sie Zivilgesellschaft, wann stabilisiert sie unliebsame Regierungen?"
+        ],
+        "model": "Wirtschaftssanktionen bieten die Chance, Völkerrechtsverstöße spürbar zu verteuern, ohne direkt militärisch einzugreifen – vorausgesetzt, möglichst viele Staaten schließen sich an. Ihre Grenze liegt darin, dass Sanktionen oft erst langsam wirken, Ausweichhandel über Drittstaaten entsteht und manchmal einfache Bürgerinnen und Bürger unter Preissteigerungen leiden. Ähnlich gilt bei Entwicklungszusammenarbeit: Sie kann Bildung, Gesundheit und Rechtsstaatlichkeit vor Ort stärken, muss aber durch klare Bedingungen vermeiden, korrupte Eliten zu finanzieren. Realistische Außenpolitik prüft daher ständig Nebenfolgen und wirkt im Verbund mit Partnern.",
+        "criteria": [
+          "Chancen des gewählten außenpolitischen Instruments differenziert benannt",
+          "Grenzen und unbeabsichtigte Nebenwirkungen realistisch analysiert",
+          "Begründetes Gesamturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-multilateralismus-grenzen",
+    "lb": 4,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 4 (SWG): Grundzüge der internationalen Zusammenarbeit erfassen",
+    "title": "Chancen und Grenzen multinationaler Zusammenarbeit",
+    "period": "LB 4 · Grundzüge der internationalen Zusammenarbeit (SWG)",
+    "intro": "Multilateralismus setzt auf gemeinsame Regeln vieler Staaten statt auf das Recht des Stärkeren – doch je mehr Länder am Tisch sitzen und Einstimmigkeit gilt, desto schwerer wird der Beschluss.",
+    "grundwissen": [
+      "Multilateralismus",
+      "Unilateralismus",
+      "Einstimmigkeit vs. Mehrheit",
+      "Vetorecht & Blockade"
+    ],
+    "paragraphs": [
+      "Deutsche Außenpolitik setzt traditionell stark auf Multilateralismus: statt Alleingängen (Unilateralismus) oder bloß zweiseitiger Machtdeals (Bilateralismus) suchen viele Staaten gemeinsame, verlässliche Regeln innerhalb internationaler Organisationen wie UN, EU oder Welthandelsorganisation.",
+      "Die Chancen dieser multinationalen Zusammenarbeit sind groß: Gerade mittelgroße Staaten gewinnen durch Bündnisse und gemeinsame Regeln Verlässlichkeit und Schutz vor dem Recht des Stärkeren. Globale Probleme wie Klimaschutz, Pandemiebekämpfung, internationale Finanzregeln oder Rüstungskontrolle lassen sich nur gemeinsam wirksam lösen, und geteilte Kosten entlasten jeden Einzelnen.",
+      "Gleichzeitig stößt multinationale Kooperation im Alltag häufig an harte Grenzen. Wenn 27 EU-Staaten oder fast 200 UN-Mitglieder sehr unterschiedliche Wirtschaftsinteressen, historische Erfahrungen oder politische Systeme mitbringen, dauern Verhandlungen oft sehr lange.",
+      "Besonders deutlich wird das Dilemma an der Abstimmungsregel: Gilt Einstimmigkeit oder ein Vetorecht einzelner Großmächte – etwa bei den fünf ständigen Mitgliedern des Gremiums der Vereinten Nationen zur Friedenssicherung oder in bestimmten EU-Politikbereichen wie der Außenpolitik –, kann ein einziger Staat gemeinsame Beschlüsse komplett blockieren. Mehrheitsentscheidungen erhöhen zwar die Handlungsfähigkeit, stoßen aber oft auf Akzeptanzprobleme bei überstimmten Ländern."
+    ],
+    "takeaway": "Multinationale Zusammenarbeit schützt vor Alleingängen und löst grenzüberschreitende Aufgaben, stößt aber bei gegensätzlichen Interessen, Einstimmigkeitsregeln und fehlender Durchsetzungskraft an Grenzen.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "auswaertiges-amt",
+      "un-charta",
+      "wiki-multilateralismus",
+      "wiki-un"
+    ],
+    "figures": [
+      "multilateralismusWaage"
+    ],
+    "lab": "multilateralismusLab",
+    "quiz": {
+      "question": "Welcher typische Zielkonflikt prägt Abstimmungen in großen multinationalen Organisationen wie EU oder UN?",
+      "answer": "Einstimmigkeit schützt die Souveränität jedes Staates, führt aber leicht zu Blockaden; Mehrheitsregeln ermöglichen schnelles Handeln, können aber überstimmte Staaten verärgern.",
+      "wrong": [
+        "Je mehr Staaten an einem Tisch sitzen, desto schneller wird jedes einzelne Detail ohne Gegenstimme entschieden.",
+        "Im Multilateralismus hat jeder Staat ein Verbot, eigene Interessen oder Vorschläge in Verhandlungen einzubringen."
+      ],
+      "explanation": "Dieser Zielkonflikt zwischen nationaler Souveränität/Akzeptanz und gemeinsamer Handlungsfähigkeit begleitet jede Reformdebatte in EU und UN."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chancen, Grenzen und Entscheidungsformen im Multilateralismus",
+      "instruction": "Ordne vier Aussagen zur internationalen Zusammenarbeit als Chance, Grenze oder institutionellen Lösungsansatz ein.",
+      "categories": [
+        "Chance des Multilateralismus",
+        "Grenze / Blockaderisiko",
+        "Institutioneller Ausweg"
+      ],
+      "entries": [
+        {
+          "text": "Verbindliche internationale Regeln schützen auch kleinere Staaten vor wirtschaftlicher oder militärischer Erpressung.",
+          "target": 0,
+          "feedback": "Regelbasierte Verlässlichkeit verringert Machtungleichgewichte im internationalen System."
+        },
+        {
+          "text": "Ein einziger Staat nutzt das Einstimmigkeitsprinzip als Veto, um eine gemeinsame Stellungnahme oder Sanktion zu verhindern.",
+          "target": 1,
+          "feedback": "Das Einstimmigkeitsgebot macht gemeinsame Beschlüsse bei tiefen Interessenkonflikten blockierbar."
+        },
+        {
+          "text": "Eine Gruppe williger Staaten geht mit qualifizierter Mehrheit oder in vertiefter Zusammenarbeit voran, statt auf den letzten Zögerer zu warten.",
+          "target": 2,
+          "feedback": "Mehrheitsregeln oder Koalitionen der Willigen halten Organisationen trotz Teilblockaden handlungsfähig."
+        },
+        {
+          "text": "Staaten unterlaufen vereinbarte Abkommen heimlich, weil internationale Organisationen meist keine eigene Polizei zur Durchsetzung besitzen.",
+          "target": 1,
+          "feedback": "Ohne verlässliche Kontrolle und Sanktionsmöglichkeiten bleiben Verträge mitunter zahnlos."
+        }
+      ],
+      "conclusion": "Multilateralismus ist anspruchsvoll und oft mühsam, bleibt aber bei globalen Fragen meist alternativlos."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Multilateralismus und Unilateralismus und nenne jeweils zwei Chancen und zwei Grenzen multinationaler Zusammenarbeit.",
+        "hints": [
+          "Definiere kurz: viele Staaten mit gemeinsamen Regeln vs. Alleingang eines Staates.",
+          "Nutze das Multilateralismus-Labor oben, um den Effekt von Teilnehmerzahl und Abstimmungsregel zu beobachten."
+        ],
+        "model": "Multilateralismus bedeutet das gemeinsame Handeln vieler Staaten auf Basis vereinbarter Regeln, während Unilateralismus einseitige Alleingänge eines Staates beschreibt. Chancen des Multilateralismus sind erstens friedliche Konfliktregelung statt Machtpolitik und zweitens wirksame Lösungen für globale Probleme wie Klima oder Handel. Grenzen sind erstens langwierige Verhandlungen und Blockaden durch Einstimmigkeit oder Veto und zweitens fehlende Zwangsmittel, wenn einzelne Staaten Abkommen brechen.",
+        "criteria": [
+          "Multilateralismus und Unilateralismus sauber abgegrenzt",
+          "Zwei Chancen und zwei Grenzen präzise dargestellt",
+          "Einfluss von Entscheidungsregeln berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "In der Europäischen Union wird oft darüber gestritten, ob in der Außenpolitik künftig mit qualifizierter Mehrheit statt einstimmig entschieden werden soll. Beurteile diesen Vorschlag aus deutscher Perspektive.",
+        "hints": [
+          "Prüfe einerseits, wie qualifizierte Mehrheiten Handlungsfähigkeit gegen Einzelvetos erhöhen.",
+          "Bedenke andererseits das Risiko, dass überstimmte Staaten Außenpolitik nicht mittragen oder Deutschland selbst überstimmt werden könnte."
+        ],
+        "model": "Für qualifizierte Mehrheiten in der EU-Außenpolitik spricht, dass einzelne Mitgliedstaaten gemeinsame Reaktionen auf Krisen oder Menschenrechtsverletzungen nicht länger allein durch ihr Veto blockieren könnten. Die EU würde weltweit ernster genommen, was zu Art. 23 GG passt. Dagegen spricht, dass Außen- und Sicherheitspolitik tief in nationale Souveränität und Parlamentsrechte eingreift – wer überstimmt wird, unterstützt Sanktionen oder Missionen oft halbherzig, und auch Deutschland könnte in einer Kernfrage überstimmt werden. Ein kluger Mittelweg sind Mehrheitsentscheidungen in klar abgegrenzten Feldern wie Menschenrechtssanktionen bei gleichzeitigem Respekt vor sicherheitspolitischen Grundinteressen.",
+        "criteria": [
+          "Argument der Handlungsfähigkeit und Glaubwürdigkeit der EU ausgeführt",
+          "Souveränitäts- und Akzeptanzbedenken bei überstimmten Staaten benannt",
+          "Abgewogenes Urteil mit realistischem Kompromissansatz formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-aussenpolitik-medien-debatte",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 4 (HG, SG, NTG, MuG, WWG · SWG): Grundzüge der internationalen Zusammenarbeit erfassen",
+    "title": "Mediale Darstellung außenpolitischer Themen auswerten und urteilen",
+    "period": "LB 4 · Grundzüge der internationalen Zusammenarbeit",
+    "intro": "Ob Krisengipfel, Auslandseinsatz oder Handelsabkommen: Außenpolitik erleben die meisten Menschen nur über Medien. Wie erkennst du Perspektiven, Rahmungen (Framing) und die Bandbreite der Debatte?",
+    "grundwissen": [
+      "Framing (Deutungsrahmen)",
+      "Nachricht vs. Kommentar",
+      "Debattenbandbreite",
+      "Eigenes Urteil"
+    ],
+    "paragraphs": [
+      "Bei außenpolitischen Ereignissen liegt das Geschehen meist weit weg vom eigenen Alltag. Bürgerinnen und Bürger sind deshalb besonders stark auf die Berichterstattung von Nachrichtenagenturen, Zeitungen, Rundfunk und digitalen Plattformen angewiesen. Gleichzeitig ist kaum ein Politikfeld so anfällig für starke Emotionen, verkürzte Feindbilder oder einseitige Parteinahme.",
+      "Um die mediale Darstellung sauber auszuwerten, hilft ein Blick auf drei Ebenen: Erstens die journalistische Darstellungsform – trennt ein Beitrag sauber zwischen überprüfbarer Nachricht (Wer, Was, Wann, Wo?) und wertendem Kommentar? Zweitens die Wortwahl und Bilder (Framing): Wird ein Abkommen etwa als „historischer Durchbruch“, „fauler Kompromiss“ oder „Bedrohung“ gerahmt?",
+      "Drittens zählt die Quellen- und Parteienvielfalt: Welche gesellschaftlichen Gruppen und politischen Parteien kommen zu Wort – Regierung, Opposition, Friedensforschung, Wirtschaft, betroffene Menschen vor Ort? Wer nur ein einziges Medium oder einen kurzen Social-Media-Clip anschaut, sieht oft nur einen kleinen Ausschnitt der gesellschaftlichen Debatte.",
+      "Ein tragfähiges eigenes Urteil entsteht erst, wenn du unterschiedliche seriöse Quellen vergleichst, die jeweiligen Argumente an den außenpolitischen Grundgesetz-Zielen (Frieden, Menschenrechte, internationale Zusammenarbeit) misst und klar begründest, warum dich eine Position am meisten überzeugt."
+    ],
+    "takeaway": "Ausgewogene Medienauswertung trennt Nachricht von Kommentar, erkennt sprachliches Framing, erfasst die Bandbreite gesellschaftlicher und parteipolitischer Positionen und bildet ein begründetes Eigenurteil.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-medien",
+      "auswaertiges-amt",
+      "wiki-aussenpolitik-de"
+    ],
+    "figures": [
+      "medienDebatteAussenpolitik"
+    ],
+    "lab": "medienFramingLab",
+    "kriterien": {
+      "title": "Methode: Mediale Darstellungen außenpolitischer Debatten prüfen",
+      "steps": [
+        "Darstellungsform bestimmen: Handelt es sich um einen sachlichen Nachrichtenbericht, eine Analyse, einen Kommentar oder einen Social-Media-Clip?",
+        "Quellenbasis prüfen: Werden Primärdokumente, Korrespondenten vor Ort oder betroffene Perspektiven nachvollziehbar belegt?",
+        "Framing erkennen: Welche Überschriften, Metaphern oder Bilder lenken die Emotionen der Leserschaft in eine Richtung?",
+        "Debattenbandbreite abbilden: Welche unterschiedlichen Positionen von Parteien, Verbänden und Wissenschaft stehen sich gegenüber – und wie lautet dein begründetes Urteil?"
+      ]
+    },
+    "quiz": {
+      "question": "Woran erkennst du bei der Lektüre außenpolitischer Medienberichte eine Vermischung von Nachricht und Kommentar?",
+      "answer": "Daran, dass ein angeblicher Tatsachenbericht bereits wertende Urteile, Zuspitzungen oder versteckte Handlungsempfehlungen ohne Kennzeichnung als Meinung enthält.",
+      "wrong": [
+        "Daran, dass ein Artikel das genaue Datum und den Ort eines internationalen Gipfeltreffens nennt.",
+        "Daran, dass neben der Position der Bundesregierung auch Einwände der Opposition zitiert werden."
+      ],
+      "explanation": "Qualitätsjournalismus trennt faktenbasierte Berichterstattung klar von erkennbar gekennzeichneten Kommentaren oder Meinungsbeiträgen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Medienbeiträge zur Außenpolitik nach Aussageform und Einseitigkeitsrisiko prüfen",
+      "instruction": "Ordne vier typische mediale Bausteine aus einer außenpolitischen Debatte (z. B. über ein internationales Handels- oder Klimaabkommen) richtig zu.",
+      "categories": [
+        "Faktenorientierte Nachricht",
+        "Kennzeichneter Meinungsbeitrag",
+        "Einseitiges Framing / Verkürzung"
+      ],
+      "entries": [
+        {
+          "text": "Agenturmeldung: „27 Umweltminister beschließen in Brüssel neue Grenzwerte ab 2027; drei Staaten enthalten sich.“",
+          "target": 0,
+          "feedback": "Sachliche W-Fragen ohne wertende Adjektive kennzeichnen eine saubere Nachricht."
+        },
+        {
+          "text": "Kommentar einer Redakteurin mit Namenszeile: „Warum das Abkommen wirtschaftlich mutig, ökologisch aber noch zu zaghaft bleibt.“",
+          "target": 1,
+          "feedback": "Ein ausdrücklich als Kommentar ausgewiesener Text darf und soll argumentativ werten."
+        },
+        {
+          "text": "Kurzer Clip ohne Quellenangabe: „Verrat an allen Bürgern – dieses Abkommen ruiniert heimlich unsere gesamte Zukunft!“",
+          "target": 2,
+          "feedback": "Dramatische Kampfbegriffe ohne Belege und Gegenposition verengen die Debatte massiv."
+        },
+        {
+          "text": "Bericht einer Korrespondentin, die sowohl das Auswärtige Amt als auch eine lokale Umwelt-NGO im Partnerland zitiert.",
+          "target": 0,
+          "feedback": "Mehrperspektivische Recherche vor Ort macht die Bandbreite einer außenpolitischen Frage sichtbar."
+        }
+      ],
+      "conclusion": "Wer verschiedene Medienformate sauber unterscheidet und gezielt Gegenperspektiven liest, urteilt auch in komplexen Weltfragen selbständig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem fiktiven Beispiel – etwa zwei unterschiedlichen Schlagzeilen zu einem internationalen Hilfsprogramm –, was man unter medialem Framing versteht und warum du Nachricht und Kommentar trennen solltest.",
+        "hints": [
+          "Formuliere zwei gegensätzliche Überschriften zum selben Ereignis (z. B. Fokus auf Solidarität vs. Fokus auf Haushaltskosten).",
+          "Begründe, warum erst der Vergleich verschiedener Quellen die ganze Bandbreite zeigt."
+        ],
+        "model": "Ein und dasselbe Hilfsprogramm für ein Krisengebiet lässt sich sprachlich völlig unterschiedlich rahmen: Eine Zeitung titelt „Deutschland stärkt Stabilität und rettet Versorgung vor Ort“, eine andere schreibt „Milliardenbetrag fließt trotz knapper Kassen ins Ausland“. Beide Überschriften wählen wahre Einzelaspekte, setzen aber durch Wortwahl einen unterschiedlichen Deutungsrahmen (Framing). Wer Nachricht und Kommentar trennt, prüft zunächst die neutralen Fakten (Betrag, Ziel, Kontrolle) und vergleicht erst danach die unterschiedlichen politischen Bewertungen, um sich ein eigenes Urteil zu bilden.",
+        "criteria": [
+          "Begriff Framing am eigenen Beispiel anschaulich gemacht",
+          "Notwendigkeit der Trennung von Nachricht und Kommentar erklärt",
+          "Bedeutung des Quellenvergleichs für die eigene Urteilsbildung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Nutze das Medien-Framing-Labor oben: Beschreibe, wie sich das Risiko einer verzerrten Wahrnehmung verändert, wenn jemand sich zu einem außenpolitischen Konflikt nur über kurze Social-Media-Clips informiert, und entwickle ein begründetes Prüfkonzept.",
+        "hints": [
+          "Beobachte im Labor den Unterschied zwischen Social-Media-Clip ohne Prüfungen und Agentur-/Qualitätsbericht mit Gegenposition.",
+          "Stelle ein vierstufiges Prüfkonzept aus den Kriterien auf."
+        ],
+        "model": "Informiert man sich bei einem außenpolitischen Konflikt allein über kurze Social-Media-Clips ohne Quellencheck, dominiert im Labor starkes Framing bei sehr geringer Perspektivenvielfalt: Emotionale Bilder verdrängen Hintergrundwissen und Positionen anderer Parteien oder betroffener Gruppen. Mit einem klaren Prüfkonzept lässt sich diese Verzerrung abbauen: Erstens Darstellungsform klären, zweitens Primärquellen und Vertragstexte nachschlagen, drittens gezielt Berichte aus unterschiedlichen Redaktionen und Fachperspektiven lesen und viertens das eigene Urteil sachlich an Fakten und Zielen des Grundgesetzes überprüfen.",
+        "criteria": [
+          "Verzerrungswirkung isolierter Kurzformate korrekt benannt",
+          "Mehrstufiges Prüfkonzept aus Kriterienkatalog schlüssig angewandt",
+          "Verbindung von Medienkompetenz und politischer Urteilsbildung begründet"
+        ]
+      }
+    }
+  }
+]
