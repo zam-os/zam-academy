@@ -1,11 +1,11 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:geschichte-gymnasium-9",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Geschichte 9 Gymnasium (ZAM Academy)",
   "description": "22 Lektionen zum kurzen 20. Jahrhundert mit Quellenwerkstätten und 66 ZAM-Lernkarten. Gymnasium Bayern, 9. Jahrgangsstufe.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-03T12:00:00Z",
+  "published_at": "2026-12-04T12:25:50Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/geschichte-gymnasium-9/",
@@ -472,6 +472,7 @@
         {
           "id": "01M8YKYCB74VPW9J7X4V8HDNZB",
           "slug": "g9-weimarer-verfassung-artikel-48",
+          "replaces": ["01K8G9R0000000000000000J01"],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -825,6 +826,7 @@
         {
           "id": "01M8YKYCB7GCZDXZ0TED5CSESS",
           "slug": "g9-diktaturaufbau-ermaechtigungsgesetz",
+          "replaces": ["01K8G9R0000000000000000J03"],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

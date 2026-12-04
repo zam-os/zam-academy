@@ -26,26 +26,28 @@ steps to German unity belong to
 
 ## Legacy inventory
 
-[The proposal](../geschichte-gymnasium-9/replaces-de-by.json) records the
+[The approved mapping](../geschichte-gymnasium-9/replaces-de-by.json) records the
 four cards in the same-grade legacy cell and four cards from the adjacent
 Grade 10 cell. Each fixture is a byte-for-byte copy from the ZAM commit
-identified in the proposal.
+identified in the mapping.
 
 | Source | A · same retrieval | B · complete compound prompt | C · keep active |
 | --- | ---: | ---: | ---: |
 | Grade 9 · Weimar Republic, National Socialism and Shoa | 2 | 0 | 2 |
 | Grade 10 · Postwar Germany, Cold War and unity | 0 | 0 | 4 |
 
-The two proposed successors retrieve Article 48 of the Weimar Constitution
-and the Enabling Act promulgated on 24 March 1933. Each of the two old
-Grade 9 synthesis prompts spans several new tasks. Keep both histories
-active. Grade 10 has two cards on later material and two composites that
+Thomas approved both Grade 9 transfers on 4 December 2026. The successors
+retrieve Article 48 of the Weimar Constitution and the Enabling Act
+promulgated on 24 March 1933. Each of the two old Grade 9 synthesis prompts
+spans several new tasks, so both histories stay active. Grade 10 has two
+cards on later material and two composites that
 combine Grade 9 material with detailed treatment of the divided German
-states. The proposal keeps all four histories active for that grade.
+states. All four Grade 10 histories stay active.
 The Grade 12 and 13 subject cells were checked for overlap and stay with
 their upper-secondary scope, including their more extensive compound
 prompts on Weimar, National Socialism and German unity.
 
-The initial Academy cell carries no history transfers or retirements. A
-subsequent change can enable the two transfers after explicit approval and
-must verify the installed migration with zam-core.
+Academy cell version `2026.12.2` declares the two transfers. The package's
+`validate-migration.mjs` check uses the pinned zam-core to verify first
+installation, an upgrade, preservation of schedules and review logs,
+repeat installation, and rollback when a learner has both cards in a pair.

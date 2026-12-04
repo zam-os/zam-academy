@@ -135,7 +135,7 @@ describe("local progress and Academy links", () => {
   });
 });
 
-describe("cell and proposed history migration", () => {
+describe("cell and approved history migration", () => {
   it("has one correctly bound atom per lesson and 66 stable linked practice items", () => {
     expect(publication).toEqual({ schema: 1, status: "ready", version: "0.0" });
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
@@ -170,8 +170,10 @@ describe("cell and proposed history migration", () => {
     }
   });
 
-  it("keeps the snapshots byte-exact and proposes only the two matching transfers", async () => {
-    expect(migration).toMatchObject({ status: "proposal-only", approved: null });
+  it("keeps the snapshots byte-exact and declares exactly the two approved transfers", async () => {
+    expect(migration).toMatchObject({ status: "approved", approved: "2026-12-04" });
+    expect(migration.source).toContain("Lernhistorien-Übernahmen genehmigt.");
+    expect(cell.version).toBe("2026.12.2");
     const records = [legacy9, legacy10].flatMap((old) =>
       old.atoms.flatMap((atom) => atom.practice_items.map((item) => [old.tile_id, item.id])),
     );
@@ -185,7 +187,7 @@ describe("cell and proposed history migration", () => {
     expect(migration.rows.filter((row) => row.category === "A")).toHaveLength(2);
     for (const row of migration.rows) {
       if (row.category === "A") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
       } else {
         expect(row.action).toBe("keep-active");
@@ -193,7 +195,13 @@ describe("cell and proposed history migration", () => {
       }
     }
     expect(cell).not.toHaveProperty("retired_items");
-    for (const item of items) expect(item).not.toHaveProperty("replaces");
+    const declared = items.flatMap((item) =>
+      (item.replaces ?? []).map((oldId) => [oldId, item.slug]),
+    );
+    const approved = migration.rows
+      .filter((row) => row.action === "replace")
+      .map((row) => [row.de_by_id, row.academy_slug]);
+    expect(declared).toEqual(approved);
     expect(migration.rows.filter(({ category }) => category === "C")).toHaveLength(6);
   });
 });

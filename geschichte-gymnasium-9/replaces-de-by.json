@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "Two Grade 9 transfers are proposed. All other histories remain active. The Grade 10 inventory is included to document overlap; its items have no Grade 9 successors.",
+  "status": "approved",
+  "approved": "2026-12-04",
+  "source": "Thomas, 2026-12-04, in the Codex chat for zam-os/zam-academy#260: “Lernhistorien-Übernahmen genehmigt.”",
+  "note": "The approval covers the two Grade 9 A replacements. The other six histories stay active. The Grade 10 rows document curriculum overlap and have no Grade 9 successors.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
   "sources": [
@@ -28,7 +29,7 @@
       "de_by_question": "Welcher berüchtigte Artikel der Weimarer Reichsverfassung von 1919 ermöglichte es dem Reichspräsidenten, mit Notverordnungen am Reichstag vorbei zu regieren und Grundrechte außer Kraft zu setzen?",
       "category": "A",
       "academy_slug": "g9-weimarer-verfassung-artikel-48",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both items ask for Article 48 as the basis for the Reich President’s emergency powers, including temporary suspension of specified fundamental rights."
     },
     {
@@ -96,7 +97,7 @@
       "de_by_question": "Welches Gesetz vom 24. März 1933 schaltete das deutsche Parlament de facto aus und übertrug der Hitler-Regierung die gesetzgebende Gewalt ohne Mitwirkung des Reichstags?",
       "category": "A",
       "academy_slug": "g9-diktaturaufbau-ermaechtigungsgesetz",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both items ask for the same Enabling Act promulgated on 24 March 1933, which permitted laws without the Reichstag."
     },
     {
