@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "checked": "2026-12-04",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/physik",
+  "curriculum_sha256": "6abbe42dd353e93c38e67679fd08defed87e59d4c6b5783e8c255734bee261a2",
+  "school_type": "gymnasium",
+  "grade": 10,
+  "subject": "physik",
+  "tracks": {
+    "alle": "Lernbereiche 1–4 (all Ausbildungsrichtungen)",
+    "NTG": "Lernbereich 5 (additional NTG profile)"
+  },
+  "hours": {
+    "1": 20,
+    "2": 6,
+    "3": 16,
+    "4": 14,
+    "5": 28,
+    "5.1": 10,
+    "5.2": 18
+  },
+  "core_lessons": 21,
+  "optional_lessons": [
+    "wirbelstrom-projekt"
+  ],
+  "scope_note": "The Fachlehrplan lists three experiments in the common curriculum, with at least two carried out by pupils and any remaining one demonstrated in class. Profile experiments in 5.1 are compulsory at the NTG. Section 5.2 has a non-exhaustive list of options; this package follows the eddy-current brake project. Supported competences include activities that require work in class or independent research.",
+  "rows": [
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "beschreiben exemplarisch am magnetischen Feld die grundlegenden Eigenschaften eines Feldes. Sie visualisieren mithilfe von Feldlinien die magnetischen Felder von Permanentmagneten, einer stromdurchflossenen Spule und der Erde. Dazu nutzen sie auch geeignete Software. Sie wenden die Rechte‑Faust-Regel und die Drei‑Finger-Regel zur Bestimmung von Strom-, Magnetfeld- und Kraftrichtung an.",
+      "lessons": [
+        "magnetfelder",
+        "elektromotor"
+      ],
+      "status": "implemented",
+      "evidence": "The field visualisation compares a dipole, a current-carrying coil and Earth. The motor diagram relates current, field and perpendicular force; the quick checks and tasks apply both right-hand rules."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "erklären die Funktionsweise eines selbständig gebauten einfachen Elektromotors und untersuchen Möglichkeiten, seinen Lauf zu variieren.",
+      "lessons": [
+        "elektromotor"
+      ],
+      "status": "supported",
+      "evidence": "The motor model compares force, torque, commutation and the dead position. The transfer task and notebook support planning and diagnosis; pupils build and test the motor in class."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "planen selbständig verschiedene Experimente zur Erzeugung von Induktionsspannungen. Sie führen diese selbständig durch, erstellen ein strukturiertes Versuchsprotokoll und formulieren als Ergebnis Je-desto-Aussagen über die Abhängigkeit der Induktionsspannung von verschiedenen Größen.",
+      "lessons": [
+        "induktion"
+      ],
+      "status": "supported",
+      "evidence": "The two exercise levels require changing one variable at a time, repeat trials and a comparative claim. The lab separates polarity from magnitude; use the notebook for real measurements in class."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "wenden geeignete Regeln und Konzepte an, um grundlegende Induktionsphänomene und beim Generator experimentelle Beobachtungen zu erklären. Hierbei entwickeln sie fachsprachlich korrekte Argumentationsketten und verfassen kurze erläuternde Texte.",
+      "lessons": [
+        "induktion",
+        "generator"
+      ],
+      "status": "implemented",
+      "evidence": "The flux and voltage plots distinguish value from rate of change. Learners explain the opposing torque of a loaded generator in a written argument."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "erklären Aufbau und Funktionsprinzip eines Transformators auf der Grundlage ihrer Kenntnisse zur Induktion. Sie führen Berechnungen zum idealen Transformator durch und begründen mithilfe des Energiekonzepts die gegenläufige Übersetzung von Spannung und Stromstärke.",
+      "lessons": [
+        "transformator"
+      ],
+      "status": "implemented",
+      "evidence": "The model depicts the common flux path and compares voltage, current and power; both task levels calculate ratios for an ideal transformer."
+    },
+    {
+      "lb": 1,
+      "section": "1",
+      "track": "alle",
+      "competence": "reflektieren die Auswirkungen technischer Anwendungen des Elektromagnetismus wie Elektromotor, Generator und Transformator auf die gesellschaftliche Entwicklung am Ende des 19. Jahrhunderts. Sie diskutieren an diesem Beispiel die Wechselwirkung von technologischem Fortschritt und sozialem Wandel und ziehen Parallelen zur Gegenwart.",
+      "lessons": [
+        "elektrifizierung"
+      ],
+      "status": "supported",
+      "evidence": "The electric tram case links motor, generator and transformer to access and investment. The transfer task contrasts early electrification with charging access; discussion with classmates happens in class."
+    },
+    {
+      "lb": 2,
+      "section": "2",
+      "track": "alle",
+      "competence": "schließen aus der Betrachtung zweidimensionaler Bewegungen auf die Erhaltung des Impulses und grenzen ihn gegen den Energieerhaltungssatz ab.",
+      "lessons": [
+        "impuls-vektoren"
+      ],
+      "status": "implemented",
+      "evidence": "The plane diagram adds impulse arrows component by component. The classification and transfer task distinguish the vector balance from the scalar kinetic energy."
+    },
+    {
+      "lb": 2,
+      "section": "2",
+      "track": "alle",
+      "competence": "führen quantitative Betrachtungen einfacher Stoßvorgänge mithilfe des Impulserhaltungssatzes durch, greifen dabei auch auf den Energieerhaltungssatz zurück und erkennen allgemein in Erhaltungssätzen ein grundlegendes Konzept der Physik.",
+      "lessons": [
+        "impuls-stoss"
+      ],
+      "status": "implemented",
+      "evidence": "The collision model compares elastic and perfectly inelastic outcomes. Learners calculate common speed, compare kinetic energy and check momentum in both cases."
+    },
+    {
+      "lb": 2,
+      "section": "2",
+      "track": "alle",
+      "competence": "stellen einen Zusammenhang zwischen der Impulserhaltung und dem Wechselwirkungsgesetz her. Sie erklären in alltagsrelevanten Kontexten, dass Kräfte gemäß dem Wechselwirkungsgesetz stets paarweise auftreten, und unterscheiden ein solches Kräftepaar deutlich von einem Kräftepaar im Gleichgewicht.",
+      "lessons": [
+        "wechselwirkung"
+      ],
+      "status": "implemented",
+      "evidence": "The model shows equal opposite contact forces on different bodies. Learners distinguish these forces from the balanced forces on a scale and connect their impulses."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "track": "alle",
+      "competence": "erstellen und interpretieren Zeit-Ort- und Zeit-Geschwindigkeit-Diagramme von Bewegungen in alltagsrelevanten Kontexten und stellen Beziehungen zwischen den Diagrammen und linearen bzw. quadratischen Bewegungsfunktionen her. Dabei nutzen sie geeignete digitale Hilfsmittel, mit denen sie die Daten erfassen, verarbeiten und sachgerecht darstellen.",
+      "lessons": [
+        "bewegungsdiagramme",
+        "beschleunigung-freier-fall"
+      ],
+      "status": "supported",
+      "evidence": "Linked t–x and t–v plots show constant velocity and acceleration. The tasks construct and interpret plots from supplied points. Real video capture and processing use school equipment."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "track": "alle",
+      "competence": "stellen Hypothesen über Größenabhängigkeiten beim waagrechten Wurf auf und planen auf dieser Grundlage passende Experimente. Sie führen diese selbständig durch und schließen auf die komponentenweise Beschreibung des waagrechten Wurfs.",
+      "lessons": [
+        "waagrechter-wurf"
+      ],
+      "status": "supported",
+      "evidence": "The model holds drop height constant across two launch speeds. The written task plans the control, camera and repetitions. Learners perform an experiment in class."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "track": "alle",
+      "competence": "analysieren die Geschwindigkeitsänderungen beim waagrechten Wurf mithilfe einer geeigneten Darstellung und nutzen die Koordinatenschreibweise für zweidimensionale Bewegungen. Sie vergleichen experimentell festgestellte Werte mit den berechneten, reflektieren über etwaige Unterschiede und begründen diese.",
+      "lessons": [
+        "waagrechter-wurf"
+      ],
+      "status": "supported",
+      "evidence": "The marked trajectory and readouts provide positions and velocity components. The transfer task proposes a measurement comparison and explains timing and launch-angle deviations. Real values are recorded in the notebook."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "track": "alle",
+      "competence": "wenden zur quantitativen Beschreibung von Bewegungen aus ihrer Erfahrungswelt selbständig ausgewählte Darstellungsformen und zentrale physikalische Konzepte an, wie z. B. die Bewegungsfunktionen der Newton’schen Mechanik oder die Erhaltungssätze.",
+      "lessons": [
+        "beschleunigung-freier-fall",
+        "waagrechter-wurf",
+        "anhalteweg"
+      ],
+      "status": "implemented",
+      "evidence": "The tasks let pupils choose a motion representation, derive free-fall or projectile values, and relate stopping distance to energy or constant acceleration."
+    },
+    {
+      "lb": 3,
+      "section": "3",
+      "track": "alle",
+      "competence": "bewerten auf der Grundlage abgeschätzter und berechneter Werte auch kritische Situationen im Straßenverkehr, diskutieren hierfür mögliche Sicherheitsvorkehrungen und reflektieren ihr eigenes Verhalten auch im Hinblick auf mögliche technische Hilfen.",
+      "lessons": [
+        "anhalteweg"
+      ],
+      "status": "supported",
+      "evidence": "The dry and lower-grip comparison calculates stopping distances and calls for a safety judgment. The lesson considers attention, visibility and assistance; group discussion and personal reflection continue in class."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "recherchieren selbständig in unterschiedlichen Quellen zu Themen der Kernphysik (z. B. Entdeckung und Nachweis der Radioaktivität, Eigenschaften der Strahlungsarten, Quarks) und ordnen die gesichteten Quellen in Bezug auf die vorgegebene Aufgabenstellung nach dem Grad ihrer Verwendbarkeit.",
+      "lessons": [
+        "strahlungsarten",
+        "strahlenschutz-urteil"
+      ],
+      "status": "supported",
+      "evidence": "Becquerel’s lecture and the OpenStax chapter give starting points of different types. The transfer task ranks applicability, proximity and purpose. Independent research continues outside the app."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "stellen Zerfallsgleichungen zu α- und β^{-}‑Zerfällen auf, deuten die γ‑Strahlung als eine vom Kern abgegebene Strahlung aus energiereichen Photonen und führen die Umwandlungen der Kerne auf den Aufbau der Nukleonen aus Quarks zurück.",
+      "lessons": [
+        "zerfallsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "The lab compares α, β⁻ and γ transitions. Worked examples and tasks balance nucleon number and charge and relate β⁻ decay to a quark transition."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "erklären mithilfe der Äquivalenz von Masse und Energie die Energiefreisetzung exemplarisch beim α‑Zerfall sowie bei einer einfachen Kernreaktion und erläutern die prinzipielle Funktionsweise eines Kernreaktors.",
+      "lessons": [
+        "masse-energie",
+        "kernreaktor"
+      ],
+      "status": "implemented",
+      "evidence": "The worked example calculates an α-decay energy and the generators sum mass balances. The flow diagram separates reactor operation and residual heat after shutdown."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "bestimmen graphisch aus Zerfallskurven oder mittels Berechnungen die Halbwertszeit radioaktiver Isotope und nutzen sie zur Identifizierung von Isotopen sowie zur Beantwortung anwendungsbezogener Fragestellungen.",
+      "lessons": [
+        "halbwertszeit"
+      ],
+      "status": "implemented",
+      "evidence": "The curve supports reading halving intervals. The exercises account for background, calculate intervals and identify a candidate with a stated limit."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "kategorisieren Argumente in wertenden Kommentaren zu kernphysikalischen Themen in unterschiedlichen Medien (z. B. Zeitungen, Foren, Werbeflyer, Filmen) oder in Diskussionen und prüfen sie auf ihre fachliche Korrektheit. Sie reflektieren über die Interessenlage der Urheber und verfassen eine Stellungnahme.",
+      "lessons": [
+        "strahlenschutz-urteil"
+      ],
+      "status": "supported",
+      "evidence": "The workshop classifies factual and evaluative claims; the transfer task checks an advertising claim and drafts a position. Comparing independently located media or debating them needs external material."
+    },
+    {
+      "lb": 4,
+      "section": "4",
+      "track": "alle",
+      "competence": "formulieren auf der Grundlage ihrer Kenntnisse eine eigene Bewertung zu einem Thema aus dem Bereich Radioaktivität (z. B. medizinische Anwendung und biologische Strahlenwirkung) und beziehen außerfachliche Aspekte mit ein.",
+      "lessons": [
+        "strahlenschutz-urteil"
+      ],
+      "status": "implemented",
+      "evidence": "The lesson separates activity, exposure and biological effect. A diagnostic scenario asks learners to weigh benefit, uncertainty, source interests and alternatives."
+    },
+    {
+      "lb": 5,
+      "section": "5.1",
+      "track": "NTG",
+      "competence": "untersuchen selbständig experimentell grundlegende Eigenschaften von Diode und Transistor; insbesondere interpretieren sie die aufgenommene Kennlinie einer Diode. Für eine vorgegebene Anwendung bauen sie eine einfache elektrische Schaltung aus Halbleiterbauelementen und untersuchen diese selbständig.",
+      "lessons": [
+        "diode-kennlinie",
+        "transistor"
+      ],
+      "status": "supported",
+      "evidence": "The curve and operating point show diode and transistor states. The writing tasks and notebook plan measurements and an LED switching circuit; actual measurements and circuit assembly happen in class."
+    },
+    {
+      "lb": 5,
+      "section": "5.1",
+      "track": "NTG",
+      "competence": "nutzen einfache Modelle, um grundlegende Eigenschaften von Halbleitern, Diode und Transistor zu erklären.",
+      "lessons": [
+        "diode-kennlinie",
+        "transistor"
+      ],
+      "status": "implemented",
+      "evidence": "The texts explain doping, a depletion region and the controlled collector current. The labs and exercises distinguish rectification, switching and amplification."
+    },
+    {
+      "lb": 5,
+      "section": "5.2",
+      "track": "NTG",
+      "competence": "entwickeln physikalische Fragestellungen anknüpfend an ihnen bekannte Alltagssituationen. Um diese zu beantworten, verwenden sie experimentelle Methoden oder andere fachtypische Arbeitsweisen (z. B. Computermodellierung, Mathematisierung); ggf. setzen sie hierbei den Computer als Hilfsmittel zur Erfassung und Verarbeitung von Messwerten ein. Sie vergleichen experimentelle Ergebnisse mit theoretischen Vorhersagen, erklären Abweichungen und reflektieren Möglichkeiten, die experimentelle Untersuchung zu optimieren.",
+      "lessons": [
+        "wirbelstrom-projekt"
+      ],
+      "status": "supported",
+      "evidence": "The optional project formulates a research question, compares model curves for slits and control runs and supplies an experiment design. The real measurement and its uncertainty belong to class."
+    },
+    {
+      "lb": 5,
+      "section": "5.2",
+      "track": "NTG",
+      "competence": "dokumentieren selbständig experimentelle Untersuchungen sowie durch andere fachtypische Arbeitsweisen (z. B. Computermodellierung, Mathematisierung, Quellenarbeit oder Diskussion) gewonnene Ergebnisse. Hierbei legen sie Art und Struktur der Dokumentation nach fachlichen Gesichtspunkten selbständig fest; insbesondere wählen sie die Darstellungsformen sach- und adressatengerecht aus.",
+      "lessons": [
+        "wirbelstrom-projekt"
+      ],
+      "status": "supported",
+      "evidence": "The pupil chooses diagram and recording conventions. The tasks ask for measured and modelled results to be labelled separately; pupils produce their own report in class."
+    },
+    {
+      "lb": 5,
+      "section": "5.2",
+      "track": "NTG",
+      "competence": "präsentieren Arbeitsergebnisse sach- und adressatengerecht in mündlichen Beiträgen, Referaten oder anhand von Dokumentationen, tauschen sich in Diskussionen über Arbeitsergebnisse aus und reflektieren hierbei den eigenen Erkenntnisweg. Sie verwenden fachsprachlich korrekte Formulierungen.",
+      "lessons": [
+        "wirbelstrom-projekt"
+      ],
+      "status": "supported",
+      "evidence": "The transfer task plans a short presentation with a graph, findings and limits. Peer discussion and feedback take place in class."
+    },
+    {
+      "lb": 5,
+      "section": "5.2",
+      "track": "NTG",
+      "competence": "reflektieren Möglichkeiten und Grenzen der physikalischen Erkenntnisgewinnung (z. B. experimentelle Methoden, Mathematisierung, Computermodellierung), Auswirkungen physikalischer Erkenntnisse in historischen und gesellschaftlichen Zusammenhängen sowie Deutungen physikalischer Theorien. Hierbei beziehen sie bereits erworbene Fachkenntnisse sowie selbständig gewonnene Arbeitsergebnisse ein.",
+      "lessons": [
+        "wirbelstrom-projekt"
+      ],
+      "status": "supported",
+      "evidence": "The task evaluates the control measurement, distinguishes drag from magnetic braking and considers what happens at standstill. The full evaluation draws on pupils’ own data."
+    }
+  ]
+}

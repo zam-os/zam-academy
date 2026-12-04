@@ -887,6 +887,32 @@
       "desc": "44 Lektionen für Englisch als erste Fremdsprache: Diskussion, Präsentation und Sprachmittlung, Relativ- und Partizipialsätze, Zeiten, -ing-Formen, Emphase und indirekte Rede, Australien, Commonwealth und Neuseeland, Schulsysteme und Bewerbung, Konsum, Werbung und Medien, Kurzgeschichte, Theaterszene, Gedicht und Film. Mit Karten, Zeitstrahlen, Diagramm und Sprachwerkstätten. LehrplanPLUS Bayern."
     },
     {
+      "id": "englisch-gymnasium-10",
+      "app": "englisch-gymnasium-10",
+      "version": "0.0",
+      "title": "Englisch 10",
+      "fach": "englisch",
+      "grade": 10,
+      "school": "gymnasium",
+      "lessons": 45,
+      "cards": 92,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Listen, talk and mediate",
+        "Revise and sharpen",
+        "Scotland",
+        "African Americans in the USA",
+        "Youth culture and music",
+        "Texts, news and media",
+        "Stories, stage and screen",
+        "Make language work"
+      ],
+      "desc": "45 Lektionen für Englisch 10 (ein Lehrplan für beide Fremdsprachenfolgen): Hören, Diskussion, Präsentation und Sprachmittlung, Grammatikwiederholung (Zeiten, Passiv, Konditionalsätze, indirekte Rede, Adjektiv/Adverb), Schottland, African Americans in den USA (Sklaverei, Bürgerkrieg, Civil Rights, King und Malcolm X, Redeanalyse, American Dream), Jugendkultur, Black Music und Punk Rock, Texte und Medien, Literatur und Lernstrategien. Mit Karte, Zeitstrahlen, Film-Storyboard und Sprachwerkstätten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "englisch-2fs-gymnasium-6",
       "app": "englisch-2fs-gymnasium-6",
       "version": "0.0",
@@ -1129,6 +1155,30 @@
       "desc": "Französisch seit Klasse 5. Übe Austausch- und Konfliktdialoge, Inversionsfragen und lequel, Adverbien, mise en relief, Brüche sowie das plus-que-parfait am Zeitstrahl. Entdecke Strasbourg im Grand Est, Marseille, Lille, Québec, das Mittelalter und Sportfeste mit Karten, Skizzen, Hörskripten und 123 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
+      "id": "franzoesisch-gymnasium-9",
+      "app": "franzoesisch-gymnasium-9",
+      "version": "0.0",
+      "title": "Français 9 (1. Fremdsprache)",
+      "fach": "franzoesisch",
+      "grade": 9,
+      "school": "gymnasium",
+      "lessons": 36,
+      "cards": 108,
+      "lang": [
+        "de",
+        "fr"
+      ],
+      "gebiete": [
+        "Projets, avenir et métiers",
+        "Si … alors : conditions et conseils",
+        "Éviter les répétitions et préciser",
+        "Jeunes, débats et vie sociale",
+        "Suisse, Versailles et 22 janvier",
+        "Romans, vlogs, presse et méthodes"
+      ],
+      "desc": "Das fünfte Französischjahr am Gymnasium (1. Fremdsprache) in 36 Lektionen: futur simple und die Verben s’en aller, fuir, recevoir und suivre, conditionnel présent und passé, si-Sätze I–III, Adverbialpronomen y und en, unbestimmte Begleiter und Pronomen, Diagramme, Streitgespräche, die Suisse romande mit Schweizer Französisch, Ludwig XIV. in Versailles, Loire-Schlösser, der 22. Januar sowie Jugendromane, Vlogs, Sprachmittlung und Wörterbucharbeit. Mit Schweiz-Karte, Architektur- und Balkengrafik, Zeitleisten und 108 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "franzoesisch-gymnasium-6",
       "app": "franzoesisch-gymnasium-6",
       "version": "0.2",
@@ -1277,6 +1327,30 @@
       "desc": "36 Lektionen für Regelklasse und M-Zug mit Bewerbungsgesprächen, Hörtexten, Reiseplanung, Nordamerikakarte und Englischübungen auf zwei Stufen. LehrplanPLUS Bayern."
     },
     {
+      "id": "englisch-mittelschule-9",
+      "app": "englisch-mittelschule-9",
+      "version": "0.0",
+      "title": "Englisch 9",
+      "fach": "englisch",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse und M-Zug",
+      "lessons": 36,
+      "cards": 72,
+      "lang": [
+        "de",
+        "en"
+      ],
+      "gebiete": [
+        "Kommunikation",
+        "Sprachwerkstatt",
+        "Landeskunde",
+        "Texte und Medien",
+        "Lernmethoden"
+      ],
+      "desc": "36 Lektionen für Regelklasse und M-Zug zu Bewerbung, Dienstleistungen, Sprachmittlung, if-clauses type I, Südafrika, Indien, Australien, Neuseeland und Englisch als Weltsprache. Aufgaben und Werkstätten auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
       "id": "mathematik-gymnasium-11",
       "app": "mathematik-gymnasium-11",
       "version": "0.0",
@@ -1346,7 +1420,7 @@
     {
       "id": "mathematik-realschule-7",
       "app": "mathematik-realschule-7",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Mathematik 7",
       "fach": "mathematik",
       "grade": 7,
@@ -1487,6 +1561,42 @@
       "lang": ["de"],
       "gebiete": ["Wie Chemiker denken und arbeiten", "Stoffe und ihre Eigenschaften", "Chemische Reaktion", "Chemische Verbindungen und ihre Eigenschaften"],
       "desc": "Chemie 8 im NTG in 39 Lektionen: Stoffe, Gemische und Trennverfahren, Gasnachweise und Gehalt, Energie bei Reaktionen, Daltons Atome, Avogadro und Atommassen, Stoffumsatz und Energieträger, Metalle, Salze, Ionennachweise und Kern-Hülle-Modell. Mit farbigen Modellen, Modellversuchen und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "chemie-gymnasium-9",
+      "app": "chemie-gymnasium-9",
+      "version": "0.0",
+      "title": "Chemie 9",
+      "fach": "chemie",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "NTG (LB 1–5) sowie HG, SG, MuG, WWG, SWG (LB 1, 5, 6)",
+      "lessons": 35,
+      "cards": 105,
+      "lang": ["de"],
+      "gebiete": [
+        "Wie Chemiker denken und arbeiten",
+        "Atombau und gekürztes Periodensystem",
+        "Donator-Akzeptor-Konzept: Elektronenübergänge",
+        "Moleküle und Kohlenwasserstoffe",
+        "Wechselwirkungskonzept und Stoffeigenschaften"
+      ],
+      "desc": "Chemie 9 im NTG (LB 1–5 inkl. Profilbereich in 35 Lektionen) sowie in HG, SG, MuG, WWG und SWG (10 Pflichtlektionen zu Berufsfeldern, Atombau/PSE und Elektronenübergängen; LB 2–4 im Paket Chemie 8): Ionisierungsenergie, Linienspektren, Isotope, Elektrolyse, Gitterenergie, Batterien und Akkus, Orbital-, Valenzstrich- und EPA-Modell, Kohlenwasserstoffe mit E/Z-Isomerie, Elektronegativität, Dipole, funktionelle Gruppen, zwischenmolekulare Kräfte, Wasser und Salzlösen. Mit 35 interaktiven Schaubildern, 35 Laboren und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "physik-gymnasium-10",
+      "app": "physik-gymnasium-10",
+      "version": "0.0",
+      "title": "Physik 10",
+      "fach": "physik",
+      "grade": 10,
+      "school": "gymnasium",
+      "zweige": "Alle Ausbildungsrichtungen, Profilbereich für das NTG",
+      "lessons": 22,
+      "cards": 66,
+      "lang": ["de"],
+      "gebiete": ["Elektromagnetismus", "Impulserhaltung", "Bewegungen und ihre Modellierung", "Kernphysik", "Profilbereich am NTG"],
+      "desc": "19 Lektionen für alle Ausbildungsrichtungen: Magnetfelder, Induktion, Stöße, waagrechter Wurf, Anhalteweg und Kernphysik. Im NTG-Profil kommen Diode, Transistor und ein wählbares Wirbelstromprojekt hinzu. Mit Modelllaboren, Aufgaben auf zwei Stufen, Formelsammlung und Versuchsnotizbuch. LehrplanPLUS Bayern."
     },
     {
       "id": "physik-gymnasium-11",
@@ -2551,6 +2661,28 @@
       "desc": "37 Textwerkstätten für Regelklasse und M-Zug zu Bewerbung, Referat, Erörterung, Protokoll, Konjunktiv und Satzgefügen auf zwei Niveaus. Ganzschriften, echte Gespräche und eigene Recherchen ergänzen die App. LehrplanPLUS Bayern."
     },
     {
+      "id": "deutsch-mittelschule-9",
+      "app": "deutsch-mittelschule-9",
+      "version": "0.0",
+      "title": "Deutsch 9",
+      "fach": "deutsch",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse und M-Zug",
+      "lessons": 35,
+      "cards": 70,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen, Literatur und Medien",
+        "Schreiben",
+        "Sprachgebrauch und Sprache"
+      ],
+      "desc": "35 Lektionen für Regelklasse und M-Zug mit Hörtexten, Schaubildern, Textvergleich, Erörterung und Rechtschreibung. Zwei Aufgabenstufen, Musterlösungen und 70 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "gpg-mittelschule-5",
       "app": "gpg-mittelschule-5",
       "version": "0.0",
@@ -2843,6 +2975,29 @@
       "desc": "25 Lektionen zum langen 19. Jahrhundert mit Quellenwerkstätten, Kartenvergleichen, Zeitleisten, Schaubildern und 75 ZAM-Lernkarten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "geschichte-gymnasium-9",
+      "app": "geschichte-gymnasium-9",
+      "version": "0.0",
+      "title": "Geschichte 9",
+      "fach": "geschichte",
+      "grade": 9,
+      "school": "gymnasium",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 22,
+      "cards": 66,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Weimarer Republik – die erste deutsche Demokratie",
+        "Nationalsozialismus, Zweiter Weltkrieg und Holocaust",
+        "Rechte des Menschen gestern und heute (Längsschnitt)",
+        "Deutschland und die Siegermächte 1945–1949",
+        "Weltpolitik im Kalten Krieg"
+      ],
+      "desc": "22 Lektionen zum kurzen 20. Jahrhundert mit Quellenwerkstätten, Kartenvergleichen, Zeitleisten und 66 ZAM-Lernkarten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "informatik-mittelschule-6",
       "app": "informatik-mittelschule-6",
       "version": "0.0",
@@ -2881,6 +3036,27 @@
         "Programmieren"
       ],
       "desc": "12 Lektionen für R7 und M7: Nachrichten sicher austauschen, Rasterbilder und Vektorformen bearbeiten und einen Rover mit Sequenzen, Bedingungen, Schleifen und Variablen programmieren. Interaktive Werkstätten, geführte und Transferaufgaben sowie 36 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-mittelschule-9",
+      "app": "informatik-mittelschule-9",
+      "version": "0.0",
+      "title": "Informatik 9",
+      "fach": "informatik",
+      "grade": 9,
+      "school": "mittelschule",
+      "zweige": "Regelklasse (R9) und Mittlere-Reife-Klasse (M9)",
+      "lessons": 12,
+      "cards": 36,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Digitaler Informationsaustausch",
+        "Datenverarbeitung",
+        "Programmieren"
+      ],
+      "desc": "12 Lektionen für R9 und M9 mit dreiteiligen Entdeckerbildern und Live-SVG-Werkstätten: lokale Netzwerke (Router, Switch, Accesspoint), IP-Adressen ohne Subnetz, vermeintliche Anonymität, DNS/HTTP/HTTPS, Tabellenfunktionen (SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL, WENN) und Diagramme sowie Objekte, Variablen, Teilmethoden und Spieltests. Zwei Aufgabenniveaus und 36 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
       "id": "deutsch-gymnasium-7",

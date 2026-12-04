@@ -1,0 +1,387 @@
+[
+	{
+		"id": "e10-novel",
+		"stage": "literature",
+		"title": "Reading a whole novel",
+		"skill": "Einen Roman aus dem 20. oder 21. Jahrhundert als Ganzschrift erschließen: Leseplan, Romanauszug analysieren und den historischen Kontext einordnen.",
+		"bindings": ["1.1", "3", "5"],
+		"sourceIds": ["lp", "oxford"],
+		"paragraphs": [
+			"Ein Roman als Ganzschrift verlangt einen Leseplan: Teile die Lektüre in Abschnitte, notiere nach jedem Kapitel Figuren, Wendepunkte und offene Fragen. Ein Lesetagebuch hilft, den Überblick zu behalten und eigene Deutungen zu entwickeln. Nutze ein Wörterbuch für unbekannte Wörter, ohne den Lesefluss zu verlieren.",
+			"Ein Romanauszug lässt sich mit den Werkzeugen der Literaturanalyse erschließen: Erzählperspektive, Figuren, Handlung, Themen und Motive, Sprache und Form. Ordne den Roman in seine Zeit ein: Ein Werk des 20. oder 21. Jahrhunderts spiegelt historische und gesellschaftliche Fragen seiner Epoche.",
+			"Die eigentliche Ganzschrift liest du im Unterricht oder selbständig; dieses Paket übt die Werkzeuge an einem originalen Auszug und hilft dir, deine Lektüre zu planen. Wähle einen Roman, der dich interessiert, und begründe deine Wahl."
+		],
+		"material": "Original excerpt from a fictional twenty-first-century novel: The train had not moved for an hour. Amara pressed her forehead to the cold window and watched the rain erase the platform. Somewhere behind her a child kept asking whether they were there yet. She thought of the letter in her bag, the one she had not opened. Everything she had planned depended on a sentence she was afraid to read.",
+		"materialLabel": "Originaler Romanauszug aus einem fiktiven Roman des 21. Jahrhunderts (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What helps you keep track of a whole novel?",
+			"answer": "A reading plan with a journal noting characters, turning points and questions.",
+			"wrong": [
+				"Reading the last chapter first to save time.",
+				"Looking up every single word before continuing."
+			],
+			"explanation": "Ein Leseplan mit Lesetagebuch (Figuren, Wendepunkte, Fragen) hilft, den Überblick zu behalten. Jedes Wort nachzuschlagen unterbricht den Lesefluss."
+		},
+		"takeaway": "Ganzschrift: Leseplan in Abschnitten, Lesetagebuch (Figuren, Wendepunkte, Fragen). Auszug analysieren: Erzählperspektive, Figuren, Handlung, Themen, Sprache. Roman in seine Zeit einordnen. Wörterbuch gezielt nutzen.",
+		"practice": [
+			{
+				"prompt": "A reading ___ helps you keep track of a whole novel. (Nomen: Tagebuch)",
+				"answers": ["journal"],
+				"feedback": "Ein Lesetagebuch (reading journal) hält Figuren, Wendepunkte und Fragen fest."
+			},
+			{
+				"prompt": "The narrator’s point of view is called the narrative ___. (Nomen: Perspektive)",
+				"answers": ["perspective"],
+				"feedback": "Die narrative perspective ist die Erzählperspektive."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the excerpt: identify the narrative perspective, the main character, the turning point hinted at, and one theme. Use quotations.",
+				"model": "The perspective is third person, focused on Amara. The turning point is the unopened letter she fears to read. A theme is fear of change versus the need to act. The phrase everything she had planned shows how much depends on one sentence.",
+				"criteria": [
+					"Erzählperspektive und Hauptfigur sind benannt.",
+					"Ein Wendepunkt ist mit Zitat belegt.",
+					"Ein Thema ist genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a twentieth- or twenty-first-century novel for your Ganzschrift. Write a reading plan (sections, journal questions) and explain in two sentences why the novel interests you and what historical question it raises.",
+				"model": "I choose a young-adult novel about migration. Plan: read three sections a week, note the narrator’s changing view of home, and track the family’s decisions. Journal question: what does the protagonist learn about belonging? The novel interests me because it asks how a new country changes identity, a question of our globalised time.",
+				"criteria": [
+					"Ein Roman des 20./21. Jahrhunderts ist gewählt.",
+					"Ein Leseplan mit Tagebuchfragen ist erstellt.",
+					"Interesse und historische Frage sind begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Leseplan, Auszug oder Kontext?",
+				"pieces": [
+					{ "id": "plan", "label": "Reading plan", "note": "Abschnitte einteilen und ein Lesetagebuch führen." },
+					{ "id": "excerpt", "label": "Analyse excerpt", "note": "Erzählperspektive, Figuren, Wendepunkt und Thema erschließen." },
+					{ "id": "context", "label": "Historical context", "note": "Den Roman in die Fragen seiner Epoche einordnen." }
+				]
+			},
+			"goals": [
+				{ "answer": "excerpt", "label": "Wer erzählt, und was ist der Wendepunkt?", "explanation": "Das ist die Analyse des Auszugs: Erzählperspektive, Figuren und Wendepunkt." },
+				{ "answer": "context", "label": "Welche Fragen seiner Zeit spiegelt der Roman?", "explanation": "Das ist die Einordnung in den historischen und gesellschaftlichen Kontext." },
+				{ "answer": "plan", "label": "Wie teile ich die Lektüre ein?", "explanation": "Das ist der Leseplan mit Abschnitten und Lesetagebuch." }
+			]
+		}
+	},
+	{
+		"id": "e10-short-forms",
+		"stage": "literature",
+		"title": "Short story, fable, urban legend",
+		"skill": "Literarische Kurzformen unterscheiden und deuten: short story, Fabel und urban legend, mit ersten eigenständigen Deutungsversuchen.",
+		"bindings": ["1.1", "2", "3", "5"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Eine short story ist eine kurze Erzählung mit wenigen Figuren, einem Wendepunkt und oft einem offenen Ende. Sie verdichtet eine Erfahrung und lädt zur Deutung ein. Eine Fabel ist eine kurze Lehre, oft mit Tieren als Figuren, die eine Moral vermittelt. Eine urban legend ist eine moderne Sage, die als wahr weitererzählt wird, aber meist unbelegt ist.",
+			"Deute Kurzformen, indem du fragst: Was ist der Wendepunkt, welche Stimmung herrscht, was will der Text nahelegen? Belege deine Deutung mit Zitaten. Bei der urban legend prüfe zusätzlich: Welche Ängste oder Werte spiegelt sie, und warum wird sie geglaubt?",
+			"Kurzformen wirken unmittelbar emotional. Äußere deine Gedanken und Gefühle spontan und reflektiere sie dann. Vergleiche die Formen: Die short story deutet, die Fabel belehrt, die urban legend verbreitet eine Botschaft – oft eine Warnung."
+		],
+		"material": "Short story: The lighthouse keeper found a bottle with a note that said only, ‘still waiting’. He looked at the sea and understood. Fable: A fox praised a crow’s voice until the crow sang and dropped its cheese. Urban legend: People share a story of a stranger who left a warning on a parked car; it spreads because it feels true, though no source is ever named.",
+		"materialLabel": "Originale Kurzformen: short story, Fabel und urban legend (Übungstexte)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the main purpose of a fable?",
+			"answer": "To teach a moral, often through animal characters.",
+			"wrong": [
+				"To spread an unverified modern rumour.",
+				"To leave an open ending with no message."
+			],
+			"explanation": "Eine Fabel vermittelt eine Moral, oft mit Tieren als Figuren. Die urban legend verbreitet eine unbelegte moderne Sage."
+		},
+		"takeaway": "Short story: wenige Figuren, Wendepunkt, oft offenes Ende. Fabel: Moral, oft Tiere. Urban legend: moderne, unbelegte Sage, die als wahr gilt. Deuten mit Zitaten; bei urban legend Ängste/Werte und Quellen prüfen.",
+		"practice": [
+			{
+				"prompt": "A fable teaches a ___, often through animals. (Nomen: Moral)",
+				"answers": ["moral"],
+				"feedback": "Eine Fabel vermittelt eine Moral (moral)."
+			},
+			{
+				"prompt": "An urban ___ is a modern story spread as true but unverified. (Nomen: Legende)",
+				"answers": ["legend"],
+				"feedback": "Eine urban legend ist eine moderne, unbelegte Sage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Identify the form of each text (short story, fable, urban legend) and give its message or turning point in one sentence.",
+				"model": "The bottle note is a short story; its turning point is the keeper’s quiet understanding. The fox and crow is a fable; its moral is that flattery can cost you. The car warning is an urban legend; it spreads a warning without a source.",
+				"criteria": [
+					"Alle drei Formen sind korrekt zugeordnet.",
+					"Wendepunkt oder Botschaft ist jeweils genannt.",
+					"Die Zuordnung ist begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose an urban legend you know and analyse in 5 sentences: what fear or value it reflects, why people believe it, and how you would check it.",
+				"model": "The legend of the disappearing hitchhiker reflects fear of strangers and the unknown. People believe it because it feels plausible and is retold by friends. It carries a warning to be careful. I would check whether any news source or police report confirms it. Finding no source would show it is a legend, not a fact.",
+				"criteria": [
+					"Eine urban legend ist gewählt.",
+					"Angst oder Wert und der Grund des Glaubens sind erklärt.",
+					"Ein Quellencheck ist beschrieben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Erzählung, Lehre oder Sage?",
+				"pieces": [
+					{ "id": "shortstory", "label": "Short story", "note": "Kurze Erzählung mit Wendepunkt und oft offenem Ende." },
+					{ "id": "fable", "label": "Fable", "note": "Kurze Lehre mit Moral, oft mit Tieren als Figuren." },
+					{ "id": "urbanlegend", "label": "Urban legend", "note": "Moderne Sage, die als wahr gilt, aber unbelegt ist." }
+				]
+			},
+			"goals": [
+				{ "answer": "fable", "label": "Der Fuchs schmeichelt der Krähe.", "explanation": "Das ist eine Fabel: Tiere als Figuren und eine Moral über Schmeichelei." },
+				{ "answer": "urbanlegend", "label": "Eine Warnung ohne genannte Quelle.", "explanation": "Das ist eine urban legend: eine unbelegte moderne Sage, die als wahr verbreitet wird." },
+				{ "answer": "shortstory", "label": "Der Leuchtturmwärter versteht die Flaschenpost.", "explanation": "Das ist eine short story mit einem stillen Wendepunkt." }
+			]
+		}
+	},
+	{
+		"id": "e10-literary-tools",
+		"stage": "literature",
+		"title": "Tools for interpretation",
+		"skill": "Grundtechniken und Grundbegriffe der literarischen Interpretation anwenden: Thema und Motiv, Gattung, Form, Autor vs. Erzähler, Figuren und Plot.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp", "oxford"],
+		"paragraphs": [
+			"Literarische Interpretation nutzt feste Begriffe. Das Thema (theme) ist die zentrale Frage oder Aussage, das Motiv (motif) ein wiederkehrendes Element, das das Thema stützt. Die Gattung (genre) ordnet den Text (Roman, Kurzgeschichte, Gedicht, Drama), die Form beschreibt Aufbau und Sprache.",
+			"Unterscheide Autor und Erzähler: Der Autor ist die reale Person, der Erzähler (narrator) die Stimme im Text. Ein Ich-Erzähler ist nicht automatisch der Autor. Figuren (characters) werden durch Handlung, Rede und Beschreibung gezeichnet; der Plot ist die Abfolge der Ereignisse mit Konflikt und Wendepunkt.",
+			"Wende diese Begriffe selbständig an: Benenne das Thema, finde Motive, bestimme die Erzählperspektive und beschreibe den Plot. Belege jede Aussage mit einer Textstelle. So wird aus einem Eindruck eine begründete Deutung."
+		],
+		"material": "In the excerpt, the recurring image of the unopened letter is a motif for postponed decisions. The theme is fear of change. The narrator is third person, not the author. The plot turns on whether Amara opens the letter. The character is drawn through her thoughts and the cold window, not through direct description.",
+		"materialLabel": "Originaler Analyse-Übungstext mit literarischen Grundbegriffen",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the difference between author and narrator?",
+			"answer": "The author is the real writer; the narrator is the voice inside the text.",
+			"wrong": [
+				"They are always the same person.",
+				"The narrator writes the book; the author reads it."
+			],
+			"explanation": "Der Autor ist die reale Person, der Erzähler die Stimme im Text. Ein Ich-Erzähler ist nicht automatisch der Autor."
+		},
+		"takeaway": "Thema = zentrale Aussage, Motiv = wiederkehrendes Element. Gattung und Form ordnen den Text. Autor ≠ Erzähler. Figuren durch Handlung/Rede/Beschreibung; Plot = Ereignisfolge mit Konflikt und Wendepunkt. Jede Deutung belegen.",
+		"practice": [
+			{
+				"prompt": "A recurring image that supports the theme is a ___. (Nomen: Motiv)",
+				"answers": ["motif"],
+				"feedback": "Ein Motiv (motif) ist ein wiederkehrendes Element, das das Thema stützt."
+			},
+			{
+				"prompt": "The voice inside the text is the ___, not the author. (Nomen: Erzähler)",
+				"answers": ["narrator"],
+				"feedback": "Der Erzähler (narrator) ist die Stimme im Text, nicht der reale Autor."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Apply the terms to the excerpt: name the theme, one motif, the narrative perspective and the central conflict.",
+				"model": "Theme: fear of change. Motif: the unopened letter. Perspective: third person. Conflict: Amara must decide whether to read the letter that could change her plans.",
+				"criteria": [
+					"Thema und Motiv sind benannt.",
+					"Die Erzählperspektive ist bestimmt.",
+					"Der zentrale Konflikt ist beschrieben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Interpret a short text you know in 6 sentences using theme, motif, narrator and plot, with one quotation for each claim.",
+				"model": "The theme is belonging, shown when the narrator says she felt nowhere at home. The motif of the train recurs at each departure. The narrator is first person, so we only know her view. The plot turns on her decision to stay. The phrase roots in motion captures the conflict. Together these show identity as something negotiated, not fixed.",
+				"criteria": [
+					"Vier Grundbegriffe sind angewendet.",
+					"Jede Aussage ist mit einem Zitat belegt.",
+					"Die Deutung ist zusammenhängend."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Thema, Erzähler oder Plot?",
+				"pieces": [
+					{ "id": "theme", "label": "Theme / motif", "note": "Das Thema ist die zentrale Aussage, das Motiv ein wiederkehrendes Element." },
+					{ "id": "narrator", "label": "Narrator", "note": "Der Erzähler ist die Stimme im Text, nicht der reale Autor." },
+					{ "id": "plot", "label": "Plot", "note": "Der Plot ist die Ereignisfolge mit Konflikt und Wendepunkt." }
+				]
+			},
+			"goals": [
+				{ "answer": "narrator", "label": "Wer spricht im Text?", "explanation": "Das ist der Erzähler (narrator), die Stimme im Text, nicht der Autor." },
+				{ "answer": "theme", "label": "Worum geht es im Kern?", "explanation": "Das ist das Thema, oft durch ein wiederkehrendes Motiv gestützt." },
+				{ "answer": "plot", "label": "Was geschieht, und wo ist der Wendepunkt?", "explanation": "Das ist der Plot: die Abfolge der Ereignisse mit Konflikt und Wendepunkt." }
+			]
+		}
+	},
+	{
+		"id": "e10-poem-song",
+		"stage": "literature",
+		"title": "Poem and song",
+		"skill": "Ein Gedicht und einen Song auf Bildsprache, Rhythmus und Stimmung untersuchen und ihre emotionale Wirkung reflektieren.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Gedichte und Songs verdichten Erfahrung in Bildsprache, Rhythmus und Klang. Ein simile vergleicht mit like oder as (as brave as a lion), eine Metapher ohne (a beacon of hope). Wiederholung, Reim und Rhythmus erzeugen Sog und Betonung. Die Stimmung (mood) entsteht aus Wortwahl und Klang.",
+			"Analysiere, wie die Mittel wirken: Welches Bild erzeugt welche Vorstellung, welcher Rhythmus welche Bewegung? Äußere deine spontane Wirkung und begründe sie dann am Text. Vergleiche Gedicht und Song: Beide nutzen Sprache und Klang, der Song zusätzlich Melodie und Vortrag.",
+			"Reflektiere deine eigene Haltung und altersgemäße Wertfragen: Was spricht dich an, was bleibt fremd? Wähle für die Transferaufgabe einen Song deiner Wahl und untersuche seine Botschaft und Mittel."
+		],
+		"material": "Original poem: The city wakes in grey and gold, / a river threads the sleeping streets. / Her hope is a small stubborn bird / that sings against the morning cold. / The rhyme of gold and cold, the bird as a metaphor for hope, and the steady rhythm build a mood of quiet persistence.",
+		"materialLabel": "Originalgedicht und Analysehinweise (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Her hope is a small stubborn bird is an example of …",
+			"answer": "a metaphor (comparison without like or as)",
+			"wrong": [
+				"a simile (comparison with like or as)",
+				"an alliteration (repeated initial sounds)"
+			],
+			"explanation": "Die Hoffnung wird direkt mit einem Vogel gleichgesetzt, ohne like oder as – das ist eine Metapher. Ein simile nutzt like oder as."
+		},
+		"takeaway": "Simile = Vergleich mit like/as, Metapher = ohne. Wiederholung, Reim, Rhythmus erzeugen Sog. Stimmung aus Wortwahl und Klang. Wirkung äußern und am Text begründen; Gedicht und Song vergleichen.",
+		"practice": [
+			{
+				"prompt": "A comparison with like or as is a ___. (Stilmittel)",
+				"answers": ["simile"],
+				"feedback": "Ein simile vergleicht mit like oder as."
+			},
+			{
+				"prompt": "The feeling a poem creates is its ___. (Nomen: Stimmung)",
+				"answers": ["mood"],
+				"feedback": "Die Stimmung (mood) entsteht aus Wortwahl und Klang."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the poem: identify one metaphor, the rhyme and the mood, and explain the effect of each.",
+				"model": "The metaphor hope is a small stubborn bird makes hope feel alive and persistent. The rhyme of gold and cold links beauty and hardship. The steady rhythm creates calm persistence. Together they build a mood of quiet hope.",
+				"criteria": [
+					"Eine Metapher ist benannt und gedeutet.",
+					"Reim und Rhythmus sind untersucht.",
+					"Die Stimmung ist erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Choose a song you like and analyse its message and two devices in 5–6 sentences. Reflect on why it speaks to you and what value it carries.",
+				"model": "The song I chose repeats a line about starting over, which builds emphasis. Its imagery of dawn suggests hope after failure. The message is resilience. It speaks to me because I face pressure at school. The value it carries is that setbacks are not the end.",
+				"criteria": [
+					"Ein Song ist gewählt und seine Botschaft benannt.",
+					"Zwei Mittel sind analysiert.",
+					"Die eigene Haltung und ein Wert sind reflektiert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Bild, Klang oder Stimmung?",
+				"pieces": [
+					{ "id": "imagery", "label": "Imagery", "note": "Metaphern und similes erzeugen Bilder und Vorstellungen." },
+					{ "id": "rhythm", "label": "Rhythm / rhyme", "note": "Wiederholung, Reim und Rhythmus erzeugen Sog und Betonung." },
+					{ "id": "mood", "label": "Mood", "note": "Die Stimmung entsteht aus Wortwahl und Klang." }
+				]
+			},
+			"goals": [
+				{ "answer": "mood", "label": "Quiet persistence", "explanation": "Das ist die Stimmung, die das Gedicht erzeugt." },
+				{ "answer": "imagery", "label": "Hope is a small stubborn bird", "explanation": "Das ist eine Metapher und erzeugt ein Bild von lebendiger Hoffnung." },
+				{ "answer": "rhythm", "label": "The rhyme of gold and cold", "explanation": "Reim und Rhythmus verbinden Schönheit und Härte und erzeugen Sog." }
+			]
+		}
+	},
+	{
+		"id": "e10-drama",
+		"stage": "literature",
+		"title": "A scene on stage",
+		"skill": "Einen Dramenauszug analysieren: Dialog, Regieanweisungen und Konflikt, und eine zugewiesene Rolle in einer Szene ausgestalten.",
+		"bindings": ["3", "5"],
+		"sourceIds": ["lp"],
+		"paragraphs": [
+			"Ein Drama erzählt durch Dialog und Handlung auf der Bühne. Regieanweisungen (stage directions) in Klammern oder Kursivdruck beschreiben Bewegung, Ton und Ausstattung. Sie zeigen, wie eine Figur spricht oder sich verhält, und sind Teil der Bedeutung, nicht nur Beiwerk.",
+			"Der Konflikt treibt die Szene: Zwei Figuren wollen Verschiedenes. Achte auf Subtext – was zwischen den Zeilen gesagt wird. Eine zugewiesene Rolle auszugestalten heißt, Stimme, Haltung und Motivation der Figur zu übernehmen und den Konflikt spürbar zu machen.",
+			"Analysiere einen Dramenauszug, indem du Dialog, Regieanweisungen und Konflikt benennst und ihre Wirkung erklärst. Schreibe eine Szene weiter oder gestalte eine Rolle mit passenden Regieanweisungen. So erlebst du die unmittelbare Wirkung dramatischer Texte."
+		],
+		"material": "Original scene: MAYA (quietly): You said you would be here. TOM (looking away): I know. (A long pause. The rain grows louder.) MAYA: Then why does it feel like you are already gone? TOM (reaching for her hand, then stopping): I am trying. The stage directions show distance and hesitation; the conflict is between presence and leaving.",
+		"materialLabel": "Originale Dramenszene mit Regieanweisungen (Übungstext)",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do stage directions describe?",
+			"answer": "Movement, tone and setting, showing how a character speaks or behaves.",
+			"wrong": [
+				"Only the spoken dialogue.",
+				"The author’s biography."
+			],
+			"explanation": "Regieanweisungen beschreiben Bewegung, Ton und Ausstattung und zeigen, wie eine Figur spricht oder sich verhält. Sie sind Teil der Bedeutung."
+		},
+		"takeaway": "Drama: Dialog + Regieanweisungen (stage directions: Bewegung, Ton, Ausstattung). Konflikt treibt die Szene; Subtext beachten. Zugewiesene Rolle mit Stimme, Haltung, Motivation ausgestalten.",
+		"practice": [
+			{
+				"prompt": "Stage ___ describe movement and tone. (Nomen: Anweisungen)",
+				"answers": ["directions"],
+				"feedback": "Stage directions (Regieanweisungen) beschreiben Bewegung, Ton und Ausstattung."
+			},
+			{
+				"prompt": "The ___ between two characters drives the scene. (Nomen: Konflikt)",
+				"answers": ["conflict"],
+				"feedback": "Der Konflikt (conflict) treibt die Szene voran."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the scene: name the conflict, explain two stage directions and their effect, and identify one line of subtext.",
+				"model": "The conflict is between staying and leaving. Tom looking away shows avoidance; reaching then stopping shows hesitation. The line I am trying carries subtext: he wants to stay but fears he cannot. The directions make the distance visible without words.",
+				"criteria": [
+					"Der Konflikt ist benannt.",
+					"Zwei Regieanweisungen sind mit Wirkung erklärt.",
+					"Ein Subtext ist identifiziert."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Continue the scene with 4–6 lines of dialogue and at least two stage directions, taking one assigned role. Keep the conflict alive and show the character’s motivation.",
+				"model": "MAYA (steadying her voice): Tell me what you are trying to do. TOM (finally meeting her eyes): Stay. But I do not know how. (The rain softens.) MAYA (taking his hand): Then we learn. TOM (holding her hand): Together. The directions move the scene from distance to a fragile connection.",
+				"criteria": [
+					"Dialog und zwei Regieanweisungen sind geschrieben.",
+					"Eine Rolle ist mit Motivation ausgestaltet.",
+					"Der Konflikt bleibt spürbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Dialog, Regie oder Konflikt?",
+				"pieces": [
+					{ "id": "dialogue", "label": "Dialogue", "note": "Das gesprochene Wort der Figuren trägt die Handlung." },
+					{ "id": "stagedirection", "label": "Stage direction", "note": "Regieanweisungen beschreiben Bewegung, Ton und Ausstattung." },
+					{ "id": "conflict", "label": "Conflict", "note": "Der Konflikt zwischen den Figuren treibt die Szene." }
+				]
+			},
+			"goals": [
+				{ "answer": "stagedirection", "label": "(looking away)", "explanation": "Das ist eine Regieanweisung, die Vermeidung zeigt." },
+				{ "answer": "conflict", "label": "Bleiben oder gehen?", "explanation": "Das ist der Konflikt, der die Szene treibt." },
+				{ "answer": "dialogue", "label": "You said you would be here.", "explanation": "Das ist der Dialog, das gesprochene Wort der Figur." }
+			]
+		}
+	}
+]

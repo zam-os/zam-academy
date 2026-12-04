@@ -1,0 +1,478 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+	"checked": "2026-12-04",
+	"curriculum_sha256": "b5df8660245c9a1b8dc3ea8028acbc083bc0e51dd70628aeca4ae4b619a9a3bd",
+	"scope": "Bavaria, Gymnasium Grade 10, English. One Fachlehrplan serves both language sequences (1. und 2. Fremdsprache); all Ausbildungsrichtungen, no Profilbereich.",
+	"indexing": "E10-01–E10-39 follow the top-level expectations and topic entries in source order. The grammar sublist stays part of its expectation (E10-16).",
+	"hours": null,
+	"hours_note": "The Fachlehrplan does not specify hours per learning area.",
+	"neighbours": {
+		"grade9": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache",
+			"sha256": "641e981175255eac9a9d1eb4dd924cdf0506d08446baefc46d3fea34ca4bdd9c",
+			"note": "Grade 9 (first foreign language) teaches non-defining and comment clauses, would/used to, participle clauses, -ing forms, emphasis and reported speech in all tenses, and Australia/New Zealand. Grade 10 revises grammar and moves to Scotland, African Americans, youth culture and music."
+		},
+		"grade11": {
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+			"sha256": "dc85d863bccb6909b902f23fa041427112a3f2aff2d09ae76ad942f5ab2527fe",
+			"note": "Grade 11 (one plan for both sequences) covers colonisation and the colonial legacy, postcolonial developments (Canada, India, South Africa), the 2020 Black Lives Matter mass protests, world cities (London/New York) and industrialisation/globalisation. Grade 10 touches Black Lives Matter only as part of the African American situation today and leaves the postcolonial and globalisation focus to Grade 11."
+		}
+	},
+	"optional_lessons": [],
+	"rows": [
+		{
+			"id": "E10-01",
+			"lb": "1.1",
+			"competence": "verstehen in natürlichem Tempo, unter realistischen Bedingungen und auch in leichten Abweichungen von der Standardsprache vorgetragene, inhaltlich und sprachlich anspruchsvollere Sprachäußerungen, Gespräche sowie authentische Hör- und Hörsehtexte (z. B. Interviews, Reden, Hörspiele, Dokumentationen, Sketche und Comedy, Filmausschnitte, Trailer, Musikvideos, Internetclips) zu einem breiten Spektrum allgemeiner Themen, die auch unbekanntes, aber in der Regel erschließbares Sprachmaterial beinhalten.",
+			"lessons": [
+				"e10-podcast-scotland"
+			],
+			"status": "supported",
+			"evidence": "An original podcast script about Scotland is rehearsed in two passes with an installed local voice or a partner. Authentic interviews, speeches, documentaries and clips at natural speed stay in class."
+		},
+		{
+			"id": "E10-02",
+			"lb": "1.1",
+			"competence": "entnehmen oben genannten Texten, je nach Schwierigkeitsgrad, sowohl Global- als auch differenziertere Detailinformationen, ggf. auch unter Berücksichtigung visueller/filmischer Gestaltungsmittel, und erfassen Aussage und Wirkungsabsicht der Texte sowie ggf. die Stimmungen und Einstellungen der Sprecherinnen und Sprecher.",
+			"lessons": [
+				"e10-podcast-scotland",
+				"e10-film-camera"
+			],
+			"status": "supported",
+			"evidence": "Pupils separate gist from detail, note the speaker’s aim and mood, and read visual and sound signals in a film storyboard. Natural audio and film material extends this in class."
+		},
+		{
+			"id": "E10-03",
+			"lb": "1.1",
+			"competence": "verstehen vielfältige längere und komplexere, überwiegend authentische Sachtexte (z. B. Zeitungsartikel, Augenzeugenberichte, Nachrichten, Blogbeiträge) und literarische Texte (z. B. short stories, Auszüge aus Jugendromanen, biografische Texte) zu einem breiten Themenspektrum.",
+			"lessons": [
+				"e10-news-check",
+				"e10-short-forms",
+				"e10-novel"
+			],
+			"status": "supported",
+			"evidence": "A news report, an original short story, a fable, an urban legend and a novel excerpt practise reading factual and literary texts. Authentic magazines, novels and online texts remain classroom and independent reading."
+		},
+		{
+			"id": "E10-04",
+			"lb": "1.1",
+			"competence": "erschließen Texte möglichst selbständig und nutzen dabei Hilfsmittel (ein- und zweisprachiges Wörterbuch) und geeignete Lesetechniken; ggf. werten sie diese als Quelle für eigene Texte und Präsentationen aus.",
+			"lessons": [
+				"e10-novel",
+				"e10-word-inference"
+			],
+			"status": "supported",
+			"evidence": "Pupils infer word meanings with a monolingual dictionary and word-formation clues and plan how to use a source for their own text. Extensive reading of a whole novel with a dictionary remains independent work."
+		},
+		{
+			"id": "E10-05",
+			"lb": "1.1",
+			"competence": "stellen vielfältige Sachverhalte zunehmend fundiert, klar strukturiert und überzeugend dar und wählen immer häufiger selbst illustrierende Beispiele; sie berichten über Interessen, Erfahrungen und Ereignisse und bringen eigene Meinungen, Gefühle und Reaktionen klar differenziert zum Ausdruck, auch im Hinblick auf historische Zusammenhänge, soziokulturelle Entwicklungen und unterschiedliche Wertvorstellungen.",
+			"lessons": [
+				"e10-presentation",
+				"e10-discussion"
+			],
+			"status": "supported",
+			"evidence": "Pupils script and rehearse a presentation and a discussion turn, expressing opinions on historical and socio-cultural questions. Live speaking is not recorded or assessed by the app."
+		},
+		{
+			"id": "E10-06",
+			"lb": "1.1",
+			"competence": "beteiligen sich aktiv an längeren, anspruchsvolleren Gesprächen und Diskussionen, nehmen zu den Standpunkten anderer Stellung und verwenden Gesprächsstrategien (v. a. speech fillers, repair strategies), die ihnen spontane und situationsgerechte Äußerungen erlauben.",
+			"lessons": [
+				"e10-discussion"
+			],
+			"status": "supported",
+			"evidence": "Discussion turns with speech fillers and repair strategies are rehearsed with a partner. Longer live discussions remain classroom practice."
+		},
+		{
+			"id": "E10-07",
+			"lb": "1.1",
+			"competence": "präsentieren Arbeitsergebnisse und halten ggf. ein Referat aus einem breiten Themenspektrum (z. B. Darstellen und Kommentieren historischer Ereignisse, sozialer Bewegungen, aktueller Entwicklungen, der Rolle wichtiger Persönlichkeiten, fiktionaler Umsetzungen verschiedener Themen) unter gezieltem Einsatz verschiedener, auch medialer Präsentationstechniken ansprechend, strukturiert und klar sowie adressatengerecht; sie tragen weitgehend frei und flüssig vor und reagieren flexibel auf Nachfragen.",
+			"lessons": [
+				"e10-presentation"
+			],
+			"status": "supported",
+			"evidence": "Pupils structure a Referat with signposts and a media plan and prepare for follow-up questions. Giving the talk to an audience stays in class."
+		},
+		{
+			"id": "E10-08",
+			"lb": "1.1",
+			"competence": "verfassen längere, anspruchsvollere, auch argumentative und zusammenfassende Texte (z. B. Stellungnahme zu einem gesellschaftlichen Problem im Rahmen eines internetbasierten Projekts, Filmrezension) zu einem breiten Spektrum allgemeiner Themen.",
+			"lessons": [
+				"e10-stellungnahme",
+				"e10-film-review"
+			],
+			"status": "implemented",
+			"evidence": "A Stellungnahme on a social problem and a film review are written on two levels and compared with model answers and criteria."
+		},
+		{
+			"id": "E10-09",
+			"lb": "1.1",
+			"competence": "drücken Meinungen, Gefühle und Gedanken klar strukturiert und überzeugend aus und achten dabei auf Kohärenz, die Anordnung und Strukturierung von Absätzen und eine der Textsorte und dem Adressaten angemessene sprachliche, formale und ggf. kreative Gestaltung.",
+			"lessons": [
+				"e10-stellungnahme",
+				"e10-film-review",
+				"e10-argument-words"
+			],
+			"status": "implemented",
+			"evidence": "Pupils order paragraphs, link arguments logically and adapt register in a Stellungnahme and a film review."
+		},
+		{
+			"id": "E10-10",
+			"lb": "1.1",
+			"competence": "agieren in einer Vielzahl von mündlichen Kommunikationssituationen sprachmittelnd bzw. geben den Inhalt zunehmend komplexer Texte und Äußerungen sinngemäß wieder (z. B. Podcast oder Fernsehbeitrag über Schottland, Gespräch über Musik), wobei sie ggf. einzelne Aspekte auswählen.",
+			"lessons": [
+				"e10-oral-mediation"
+			],
+			"status": "supported",
+			"evidence": "A German podcast about Scotland is selected and passed on in English with paraphrases. Spontaneous oral mediation with a real partner stays in class."
+		},
+		{
+			"id": "E10-11",
+			"lb": "1.1",
+			"competence": "übertragen anspruchsvollere Texte zu einem breiteren Spektrum allgemeiner Themen (z. B. Zeitungsartikel oder Internetseite über aktuelle Aspekte der Jugendkultur) sinngemäß vom Deutschen ins Englische (und vereinzelt auch vom Englischen ins Deutsche), wobei sie unter Berücksichtigung von Adressaten- und Situationsbezug Informationen zutreffend auswählen; sie umschreiben dabei flexibel und nutzen ggf. Hilfsmittel (z. B. Wörterbuch, Zusatzmaterial, Lexikon), auch um kulturspezifische Aspekte (z. B. clan, Spießer, „Hotel Mama“) darzustellen.",
+			"lessons": [
+				"e10-written-mediation"
+			],
+			"status": "implemented",
+			"evidence": "A German article on youth culture with culture-specific terms (Hotel Mama, Spießer) is mediated into English for an English-speaking peer."
+		},
+		{
+			"id": "E10-12",
+			"lb": "1.2",
+			"competence": "beherrschen einen hinreichend großen Grundwortschatz (u. a. grundlegende phrasal verbs und wichtige false friends), idiomatische Wendungen bzw. sprachliche Reaktionsmuster zu einem breiten, zunehmend anspruchsvollen Themenspektrum.",
+			"lessons": [
+				"e10-phrasal-verbs",
+				"e10-false-friends"
+			],
+			"status": "implemented",
+			"evidence": "Phrasal verbs, idioms, reaction patterns and important false friends are practised in context and gap fills. The textbook and class work extend the basic vocabulary."
+		},
+		{
+			"id": "E10-13",
+			"lb": "1.2",
+			"competence": "verfügen im Rahmen der unter 10.5 aufgeführten Themengebiete über einen angemessenen themengebundenen Aufbauwortschatz im Zusammenhang mit altersgemäßen und interkulturell bzw. landeskundlich relevanten Erfahrungen sowie grundlegenden gesellschaftlichen, historischen und politischen Fragen, u. a. wichtige Begriffe zu historischen Entwicklungen, politischem Handeln und weltanschaulichen Aspekten.",
+			"lessons": [
+				"e10-topic-words"
+			],
+			"status": "implemented",
+			"evidence": "Selected vocabulary for historical developments, political action and values is practised in gap fills and tasks."
+		},
+		{
+			"id": "E10-14",
+			"lb": "1.2",
+			"competence": "verwenden zunehmend differenzierte sprachliche Mittel zur Textbesprechung, sprachlichen Interaktion sowie zur argumentativen Textgestaltung.",
+			"lessons": [
+				"e10-argument-words"
+			],
+			"status": "implemented",
+			"evidence": "Graded opinion phrases, linking words for addition, contrast, result and example, and hedging create coherent arguments and text discussion."
+		},
+		{
+			"id": "E10-15",
+			"lb": "1.2",
+			"competence": "kennen typische Wortschatzelemente weiterer englischer Sprachvarietäten.",
+			"lessons": [
+				"e10-varieties-register",
+				"e10-scotland-society"
+			],
+			"status": "implemented",
+			"evidence": "Scottish English words (wee, bonnie, loch, ben) and social and regional varieties are recognised and rendered in neutral English."
+		},
+		{
+			"id": "E10-16",
+			"lb": "1.2",
+			"competence": "gestalten Texte sprachlich und stilistisch differenzierter und formulieren situations- und adressatengerecht: Wiederholung und Vertiefung nach Bedarf, v. a.: Zeitenfolge (simple past, present perfect, past perfect, going-to-future, will-future, timetable-future) Passiv Konditionalsätze indirekte Rede Adjektiv/Adverb",
+			"lessons": [
+				"e10-tense-review",
+				"e10-future-review",
+				"e10-passive-review",
+				"e10-conditionals-review",
+				"e10-reported-review",
+				"e10-adj-adv-review"
+			],
+			"status": "implemented",
+			"evidence": "Six revision lessons cover the tense sequence (simple past, present perfect, past perfect, going-to, will and timetable future), the passive, conditionals, reported speech and adjective/adverb, as the plan lists them for repetition and consolidation."
+		},
+		{
+			"id": "E10-17",
+			"lb": "1.2",
+			"competence": "sprechen auch bei längeren, freien Äußerungen und Vorträgen korrekt, berücksichtigen dabei Satzmelodie und ‑rhythmus, setzen bewusst Pausen und betonen sinnvoll.",
+			"lessons": [
+				"e10-pronunciation"
+			],
+			"status": "supported",
+			"evidence": "Pupils mark stress, pauses and rising or falling intonation and rehearse with a local voice or a partner; fluency is not assessed by the app."
+		},
+		{
+			"id": "E10-18",
+			"lb": "2",
+			"competence": "verfügen über erweiterte Grundkenntnisse zu ausgewählten geographischen, kulturellen, politischen und sozialen Gegebenheiten in mehreren englischsprachigen Ländern und gewinnen Einblicke in ihre historische und kulturelle Bedingtheit.",
+			"lessons": [
+				"e10-scotland-map",
+				"e10-scotland-history",
+				"e10-scotland-parliament",
+				"e10-scotland-society",
+				"e10-slavery-civil-war",
+				"e10-civil-rights",
+				"e10-american-dream",
+				"e10-usa-today"
+			],
+			"status": "implemented",
+			"evidence": "Maps, timelines and comparisons cover Scotland’s geography, history, parliament and society and the African American experience from slavery to today, with their historical and cultural conditioning."
+		},
+		{
+			"id": "E10-19",
+			"lb": "2",
+			"competence": "hinterfragen auch durch die Auseinandersetzung mit literarischen und künstlerischen Werken der Zielkulturen Stereotype differenzierter und setzen sich kritisch mit Vorurteilen und Klischees auseinander; sie akzeptieren kulturelle Vielfalt und versetzen sich zunehmend bewusst in die Denkweisen fremdkultureller Partner hinein.",
+			"lessons": [
+				"e10-scotland-society",
+				"e10-king-malcolm",
+				"e10-youth-culture",
+				"e10-short-forms"
+			],
+			"status": "supported",
+			"evidence": "Pupils question Scottish stereotypes, compare two civil-rights approaches and reflect on youth values. Real exchange with English-speaking peers stays outside the app."
+		},
+		{
+			"id": "E10-20",
+			"lb": "2",
+			"competence": "agieren aufgrund ihres Wissens um spezifische Interaktions- und Kommunikationsmuster in ausgewählten englischsprachigen Ländern in Alltagssituationen kulturell angemessen und bewältigen auch interkulturell komplexere Begegnungssituationen.",
+			"lessons": [
+				"e10-oral-mediation",
+				"e10-varieties-register",
+				"e10-written-mediation"
+			],
+			"status": "supported",
+			"evidence": "Mediation, register and variety awareness practise culturally appropriate manners; real encounters remain partner and classroom work."
+		},
+		{
+			"id": "E10-21",
+			"lb": "3",
+			"competence": "erschließen im Rahmen des Hör‑/Hörsehverstehens und des Leseverstehens den Inhalt informierender und argumentativer Texte (z. B. Zeitungsberichte und ‑kommentare, Reportagen, Interviews, Reden, Videoclips) sowie erzählender und dramatischer Texte (z. B. (Jugend‑)Roman, Dramenauszug und literarische Kurzformen wie short story, Fabel, urban legend, Gedicht und Song); sie unterscheiden seriöse Nachrichten von anderen Informationsangeboten.",
+			"lessons": [
+				"e10-news-check",
+				"e10-report-comment",
+				"e10-speech-analysis",
+				"e10-short-forms",
+				"e10-drama",
+				"e10-poem-song"
+			],
+			"status": "implemented",
+			"evidence": "A news report and comment, a speech, an original short story, fable, urban legend, a drama scene and a poem are analysed for content and purpose; serious news is distinguished from other information."
+		},
+		{
+			"id": "E10-22",
+			"lb": "3",
+			"competence": "beantworten komplexere Inhaltsfragen und Fragen zur formalen Gestaltung von Texten zunehmend differenziert, erfassen implizite Informationen (z. B. Sprecherhaltung), deuten offene Aussagen und geben wesentliche Aspekte anspruchsvollerer Texte zusammenfassend wieder; sie vergleichen und ggf. kommentieren Texte im Hinblick auf Inhalt und Wirkungsabsicht; sie wenden bei der Erschließung literarischer Texte Grundtechniken und Grundbegriffe der literarischen Interpretation (z. B. Themen und Motive, Gattung, Form, Autor vs. Erzähler, Figuren, plot) zunehmend selbständig an.",
+			"lessons": [
+				"e10-report-comment",
+				"e10-literary-tools",
+				"e10-short-forms",
+				"e10-novel"
+			],
+			"status": "implemented",
+			"evidence": "Pupils separate information from opinion, infer the writer’s attitude, summarise, compare texts and apply literary terms (theme, motif, genre, author vs narrator, character, plot)."
+		},
+		{
+			"id": "E10-23",
+			"lb": "3",
+			"competence": "vergleichen geeignete Themen in der Literatur und anderen künstlerischen Ausdrucksformen (z. B. Film, Musik), erleben literarische Texte auch in ihrer unmittelbaren emotionalen und ästhetischen Wirkung, äußern spontan ihre Gedanken und Gefühle hierzu und reflektieren eigene Einstellungen und altersgemäße Wertfragen.",
+			"lessons": [
+				"e10-poem-song",
+				"e10-black-music",
+				"e10-punk-rock",
+				"e10-film-review"
+			],
+			"status": "implemented",
+			"evidence": "Pupils compare a poem and a song, relate Black Music and Punk Rock to their social context and reflect on their own values in a film review."
+		},
+		{
+			"id": "E10-24",
+			"lb": "3",
+			"competence": "erstellen eigene argumentative Texte zu bekannten Themen, erläutern und kommentieren Texte (auch bildliche und grafische Darstellungen), stellen Sachverhalte dar und achten dabei insbesondere auf klare Strukturierung, logische Argumentation und Kohäsion sowie angemessene sprachliche Gestaltung, v. a. Register, Verknüpfungen.",
+			"lessons": [
+				"e10-stellungnahme",
+				"e10-argument-words",
+				"e10-report-comment"
+			],
+			"status": "implemented",
+			"evidence": "A Stellungnahme and a comment are written with clear structure, logical argumentation, cohesion and appropriate register and linking."
+		},
+		{
+			"id": "E10-25",
+			"lb": "3",
+			"competence": "erstellen selbständig kreative eigene Texte (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten, Umwandeln in eine andere Textsorte, Verfassen einer Geschichte zu einer Bildvorlage, Verfassen von Nachrichtenbeiträgen), setzen dabei eigenständig gestalterische Mittel ein, stellen eigene Eindrücke und Empfindungen dar und wählen das für den jeweiligen Text geeignete Medium aus; sie setzen sich mit verschiedenen Perspektiven und Standpunkten auseinander und gestalten z. B. bei Diskussionen zugeteilte Rollen entsprechend aus.",
+			"lessons": [
+				"e10-creative-writing",
+				"e10-drama",
+				"e10-short-forms"
+			],
+			"status": "implemented",
+			"evidence": "Pupils continue and rewrite a story, change a text type, write from a picture and take an assigned role in a drama scene."
+		},
+		{
+			"id": "E10-26",
+			"lb": "3",
+			"competence": "entnehmen jugendgemäßen, authentischen Filmsequenzen, auch zu komplexeren Themen und Problemen, wichtige Informationen (ggf. unter Nutzung von Untertiteln) und nehmen weitere filmische Gestaltungsmittel (z. B. Kameraführung, Schnitt) in ihrer Wirkung bewusst wahr.",
+			"lessons": [
+				"e10-film-camera"
+			],
+			"status": "supported",
+			"evidence": "A storyboard shows how camera work, editing and sound build meaning, with advice on subtitles. Authentic film sequences are watched in class."
+		},
+		{
+			"id": "E10-27",
+			"lb": "3",
+			"competence": "erkennen durch die Beschäftigung mit unterschiedlichen Texten weitgehend selbständig Potenziale und Risiken von Medien.",
+			"lessons": [
+				"e10-media-risks"
+			],
+			"status": "implemented",
+			"evidence": "Pupils weigh potentials and risks of social media and check a viral post with a source test."
+		},
+		{
+			"id": "E10-28",
+			"lb": "4",
+			"competence": "schätzen das Niveau ihrer eigenen Sprachbeherrschung weitgehend sicher ein (Selbstevaluation) und gestalten daran orientiert ihren individuellen Lernprozess weitgehend selbständig, indem sie aus einem breiten Spektrum von Lernstrategien (v. a. Verfahren zur Vernetzung, Strukturierung und Memorierung von Sprachmaterial) und Arbeitstechniken die für sie geeigneten auswählen; sie nutzen bewusst verschiedene Methoden der Fehleranalyse und Fehlerprophylaxe.",
+			"lessons": [
+				"e10-learning-plan"
+			],
+			"status": "implemented",
+			"evidence": "A self-evaluation, an error log with mistake, correction and rule, and a four-week plan turn personal error sources into strategies."
+		},
+		{
+			"id": "E10-29",
+			"lb": "4",
+			"competence": "wenden zur weitestgehend selbständigen Texterschließung und ‑erstellung vielfältige Strategien und Techniken des Lese- und Hör‑/Hörsehverstehens sowie der mündlichen und schriftlichen Sprachproduktion an; sie erschließen dabei die Bedeutung unbekannter Wörter mithilfe diverser Worterschließungstechniken und setzen zur Verfügung stehende Hilfsmittel (auch das einsprachige Wörterbuch) gezielt ein.",
+			"lessons": [
+				"e10-word-inference",
+				"e10-podcast-scotland"
+			],
+			"status": "implemented",
+			"evidence": "Note taking with keywords and symbols, and meaning from word formation, context and a monolingual dictionary, are practised."
+		},
+		{
+			"id": "E10-30",
+			"lb": "4",
+			"competence": "nutzen das Lehrwerk, entsprechende Zusatzmaterialien und andere geeignete Medien, auch in digitaler Form, zur selbständigen Informationsentnahme und zum Lernen sowie zur Erstellung und Überarbeitung von Texten; sie entnehmen einer Vielzahl analoger und digitaler Medien (z. B. Nachrichtenportale) sicher und gezielt Informationen auch für eigene Recherchen und überprüfen deren Quellen kritisch.",
+			"lessons": [
+				"e10-source-check",
+				"e10-news-check"
+			],
+			"status": "supported",
+			"evidence": "Pupils apply who/when/evidence checks and lateral reading to news portals and plan source use; real online research is independent work."
+		},
+		{
+			"id": "E10-31",
+			"lb": "5",
+			"competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+			"lessons": [
+				"e10-oral-mediation",
+				"e10-written-mediation"
+			],
+			"status": "supported",
+			"evidence": "Mediation and discussion situations from the topic list are rehearsed in writing and with a partner."
+		},
+		{
+			"id": "E10-32",
+			"lb": "5",
+			"competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der englischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+			"lessons": [
+				"e10-varieties-register",
+				"e10-scotland-society",
+				"e10-american-dream"
+			],
+			"status": "implemented",
+			"evidence": "Scottish society, varieties and register, and the American Dream explore the English language and its cultural spaces."
+		},
+		{
+			"id": "E10-33",
+			"lb": "5",
+			"competence": "Schottland: Einblicke in Geschichte, politische Verhältnisse, Geographie und Gesellschaft",
+			"lessons": [
+				"e10-scotland-map",
+				"e10-scotland-history",
+				"e10-scotland-parliament",
+				"e10-scotland-society"
+			],
+			"status": "implemented",
+			"evidence": "Four lessons cover Scotland’s geography, history, political system and society."
+		},
+		{
+			"id": "E10-34",
+			"lb": "5",
+			"competence": "African Americans in den USA: Einblicke in historische Hintergründe (Sklaverei, Amerikanischer Bürgerkrieg, Civil Rights Movement), wichtige Persönlichkeiten (v. a. Abraham Lincoln, Rosa Parks, Martin Luther King, Malcolm X, Barack Obama), politische Folgen und heutige Situation",
+			"lessons": [
+				"e10-slavery-civil-war",
+				"e10-civil-rights",
+				"e10-king-malcolm",
+				"e10-speech-analysis",
+				"e10-american-dream",
+				"e10-usa-today"
+			],
+			"status": "implemented",
+			"evidence": "Six lessons cover slavery and the Civil War, the Civil Rights Movement, King and Malcolm X, speech analysis, the American Dream and the situation today including Obama and Black Lives Matter."
+		},
+		{
+			"id": "E10-35",
+			"lb": "5",
+			"competence": "Jugendkultur gestern und heute: historisch, sozial und individuell sowie durch technologischen Fortschritt bedingte Wertvorstellungen und Verhaltensweisen, auch unter Berücksichtigung von gender-Fragen",
+			"lessons": [
+				"e10-youth-culture",
+				"e10-written-mediation"
+			],
+			"status": "implemented",
+			"evidence": "A then-and-now comparison and a mediated German article deal with youth culture, technology, values and gender questions."
+		},
+		{
+			"id": "E10-36",
+			"lb": "5",
+			"competence": "Musik im gesellschaftlichen Kontext, z. B. Black Music, Punk Rock",
+			"lessons": [
+				"e10-black-music",
+				"e10-punk-rock"
+			],
+			"status": "implemented",
+			"evidence": "A timeline of Black Music (blues, gospel, jazz, soul, hip-hop) and a Punk Rock workshop place music in its social context."
+		},
+		{
+			"id": "E10-37",
+			"lb": "5",
+			"competence": "aktuelle Ereignisse und Entwicklungen, z. B. in Gesellschaft, Politik und digitaler Welt",
+			"lessons": [
+				"e10-usa-today",
+				"e10-news-check"
+			],
+			"status": "supported",
+			"evidence": "A fictional local news story and a current-events research task train report and comment; pupils choose and research a current issue themselves."
+		},
+		{
+			"id": "E10-38",
+			"lb": "5",
+			"competence": "Sprachreflexion: weitere Einblicke in soziale und regionale Varietäten des Englischen; Unterscheidung verschiedener Register in unterschiedlichen Kommunikationssituationen",
+			"lessons": [
+				"e10-varieties-register",
+				"e10-scotland-society"
+			],
+			"status": "implemented",
+			"evidence": "Social and regional varieties and formal/informal registers are distinguished in selected communication situations."
+		},
+		{
+			"id": "E10-39",
+			"lb": "5",
+			"competence": "Literatur: ein Roman aus dem 20./21. Jahrhundert (ggf. aus dem Bereich Jugendliteratur) als Ganzschrift; kürzere literarische Texte (z. B. Romanauszug, Dramenauszug, short story, Gedicht, Song); Filmausschnitte (ggf. mit Untertiteln)",
+			"lessons": [
+				"e10-novel",
+				"e10-short-forms",
+				"e10-poem-song",
+				"e10-drama",
+				"e10-literary-tools",
+				"e10-film-camera"
+			],
+			"status": "supported",
+			"evidence": "Original short forms (short story, fable, urban legend), a poem, a song task, a drama scene, literary tools and a novel excerpt with a reading plan practise the short literary forms and plan the Ganzschrift; the whole novel and authentic film excerpts remain class and independent work."
+		}
+	]
+}
