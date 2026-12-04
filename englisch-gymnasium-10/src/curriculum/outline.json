@@ -1,0 +1,173 @@
+{
+	"checked": "2026-12-04",
+	"stages": [
+		{
+			"id": "talk",
+			"title": "Listen, talk and mediate",
+			"subtitle": "Hören, Diskutieren, Präsentieren und Sprachmittlung",
+			"icon": "◉",
+			"hue": 208
+		},
+		{
+			"id": "structures",
+			"title": "Revise and sharpen",
+			"subtitle": "Zeiten, Passiv, Konditionalsätze, indirekte Rede, Adjektiv und Adverb",
+			"icon": "⇄",
+			"hue": 268
+		},
+		{
+			"id": "scotland",
+			"title": "Scotland",
+			"subtitle": "Geographie, Geschichte, Parlament und Gesellschaft",
+			"icon": "⌖",
+			"hue": 168
+		},
+		{
+			"id": "usa",
+			"title": "African Americans in the USA",
+			"subtitle": "Sklaverei, Bürgerkrieg, Civil Rights, Reden und die Situation heute",
+			"icon": "★",
+			"hue": 14
+		},
+		{
+			"id": "youth-music",
+			"title": "Youth culture and music",
+			"subtitle": "Jugendkultur, Black Music, Punk Rock, Varietäten und Register",
+			"icon": "♪",
+			"hue": 300
+		},
+		{
+			"id": "texts-media",
+			"title": "Texts, news and media",
+			"subtitle": "Nachrichten, Kommentar, Film, Medienrisiken und argumentatives Schreiben",
+			"icon": "▣",
+			"hue": 335
+		},
+		{
+			"id": "literature",
+			"title": "Stories, stage and screen",
+			"subtitle": "Roman, Kurzformen, Gedicht, Song und Drama",
+			"icon": "✎",
+			"hue": 46
+		},
+		{
+			"id": "language-methods",
+			"title": "Make language work",
+			"subtitle": "Wortschatz, Aussprache, Lernstrategien und Quellenprüfung",
+			"icon": "⋯",
+			"hue": 186
+		}
+	],
+	"sources": [
+		{
+			"id": "lp",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch",
+			"label": "LehrplanPLUS - Gymnasium - 10 - Englisch - Fachlehrpläne"
+		},
+		{
+			"id": "visitscotland",
+			"url": "https://www.visitscotland.com/",
+			"label": "VisitScotland - Scotland's National Tourist Organisation | VisitScotland"
+		},
+		{
+			"id": "historic-env",
+			"url": "https://www.historicenvironment.scot/",
+			"label": "Home | Historic Environment Scotland"
+		},
+		{
+			"id": "parliament-scot",
+			"url": "https://www.parliament.scot/",
+			"label": "Scottish Parliament | Scottish Parliament Website"
+		},
+		{
+			"id": "gov-scot",
+			"url": "https://www.gov.scot/",
+			"label": "The Scottish Government - gov.scot"
+		},
+		{
+			"id": "nrs",
+			"url": "https://www.nrscotland.gov.uk/",
+			"label": "National Records of Scotland (NRS)"
+		},
+		{
+			"id": "gaidhlig",
+			"url": "https://www.gaidhlig.scot/",
+			"label": "Bòrd na Gàidhlig – S e Bòrd na Gàidhlig a' phrìomh bhuidheann phoblach ann an Alba ris a bheil e an urra cor na Gàidhlig a thoirt air adhart agus mar phàirt de sin bidh sinn a' toirt comhairle do Mhinistearan na h-Alba air cùisean Gàidhlig."
+		},
+		{
+			"id": "scotland-org",
+			"url": "https://www.scotland.org/",
+			"label": "The Official Gateway to Scotland | Scotland.org"
+		},
+		{
+			"id": "archives",
+			"url": "https://www.archives.gov/",
+			"label": "National Archives | Home"
+		},
+		{
+			"id": "archives-doi",
+			"url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+			"label": "Declaration of Independence (1776) | National Archives"
+		},
+		{
+			"id": "archives-cra",
+			"url": "https://www.archives.gov/milestone-documents/civil-rights-act",
+			"label": "Civil Rights Act (1964) | National Archives"
+		},
+		{
+			"id": "king-dream",
+			"url": "https://kinginstitute.stanford.edu/encyclopedia/i-have-dream",
+			"label": "\"I Have a Dream\" | The Martin Luther King, Jr. Research and Education Institute"
+		},
+		{
+			"id": "civil-rights-museum",
+			"url": "https://www.civilrightsmuseum.org/",
+			"label": "National Civil Rights Museum | Memphis, TN"
+		},
+		{
+			"id": "nps",
+			"url": "https://www.nps.gov/",
+			"label": "NPS.gov Homepage (U.S. National Park Service)"
+		},
+		{
+			"id": "obama-archive",
+			"url": "https://obamawhitehouse.archives.gov/",
+			"label": "The White House | whitehouse.gov"
+		},
+		{
+			"id": "pew",
+			"url": "https://www.pewresearch.org/",
+			"label": "Pew Research Center | Nonpartisan, nonadvocacy, public opinion polling and data-driven social science research"
+		},
+		{
+			"id": "rockhall",
+			"url": "https://www.rockhall.com/",
+			"label": "Rock & Roll Hall of Fame"
+		},
+		{
+			"id": "cambridge",
+			"url": "https://dictionary.cambridge.org/",
+			"label": "Cambridge Dictionary | English Dictionary, Translations & Thesaurus"
+		},
+		{
+			"id": "oxford",
+			"url": "https://www.oxfordlearnersdictionaries.com/",
+			"label": "Oxford Learner's Dictionaries | Find definitions, translations, and grammar explanations at Oxford Learner's Dictionaries"
+		},
+		{
+			"id": "bbc-news",
+			"url": "https://www.bbc.co.uk/news",
+			"label": "Home - BBC News"
+		},
+		{
+			"id": "fullfact",
+			"url": "https://fullfact.org/",
+			"label": "Full Fact"
+		},
+		{
+			"id": "bpb",
+			"url": "https://www.bpb.de/",
+			"label": "Bundeszentrale für politische Bildung | Startseite | bpb.de"
+		}
+	]
+}
