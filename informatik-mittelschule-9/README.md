@@ -14,7 +14,7 @@ Each of the 12 lessons includes an interactive 3-part inline-SVG explorer diagra
 
 ```bash
 npm ci
-npm run dev          # http://localhost:5332/informatik-mittelschule-9/
+npm run dev          # http://localhost:5333/informatik-mittelschule-9/
 npx tsc --noEmit
 npm test
 npm run build        # single-file build in dist/index.html

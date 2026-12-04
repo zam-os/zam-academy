@@ -59,6 +59,26 @@ that also involve full desktop spreadsheet software (LB 2.1, LB 2.2) or an
 open-ended project implemented from scratch in a desktop IDE (LB 3.2) are
 marked `"status": "supported"` in `coverage.json`, noting what remains in class.
 
+### Didactic framing and ZAM cell conventions
+
+- **Small didactic framing beyond verbatim keywords:** The lessons use the
+  standard school framing **EVA-Prinzip** (*Eingabe → Verarbeitung → Ausgabe*)
+  to structure I/O applications and **Punktnotation** (`drohne.sammle()`) to
+  denote object method calls; both stay compact and serve the curriculum's
+  *Ein- und Ausgabe* and *objektorientierte Arbeitsweise*.
+- **Shared R9/M9 cards in `ms9-diagramme-waehlen`:** Because ZAM binds tracks at
+  the atom level rather than per individual card, all three cards of the shared
+  R/M atom `ms9-diagramme-waehlen` test the common R9/M9 core (pie/bar/column
+  charts, 0-baseline, 25 % = 90°). The M9-only *Liniendiagramm* remains fully
+  covered and marked `(M9)` in the lesson, explorer diagram, live chart
+  workshop and exercises without pushing M9-only recall cards into R9 queues.
+- **Plain spreadsheet/code syntax in `cell.json`:** Following the Informatics
+  sibling cells (`sql`, `algorithmen`, `datennetze`, `informatik-gymnasium-9`,
+  `informatik-mittelschule-7`), typed spreadsheet formulas such as
+  `=WURZEL(B2^2+C2^2)` and `=WENN(B2>=50; 0; 4,90)` are kept as plain syntax
+  strings rather than TeX `question_segments`/`concept_segments`, because the
+  literal spreadsheet syntax is the recall target.
+
 ## Existing ZAM histories
 
 The ZAM inventory at
@@ -66,8 +86,9 @@ The ZAM inventory at
 contains no legacy `de-by` Mittelschule Informatik cells for grades 6 through
 10. The [migration inventory](../informatik-mittelschule-9/replaces-de-by.json)
 therefore records zero sources and zero review-history transfers
-(`"status": "proposal-only"`, `"approved": null`). Related cells of other
-school types remain with their own school types:
+(`"status": "proposal-only"`, `"approved": null`). Whether any overlapping
+Gymnasium or Realschule cells below should remain strictly with their own
+school types is left as an explicit confirmation question for Thomas in the PR:
 
 | Legacy or sibling cell | Overlap in this package |
 | --- | --- |

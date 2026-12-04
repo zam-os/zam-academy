@@ -240,10 +240,10 @@ const percentAndFreq: ExerciseGenerator = {
     const saved = round((basePrice * discount) / 100, 2);
     return {
       prompt:
-        "In einer Preisliste steht der Grundpreis in <code>B2</code> und der feste Rabattsatz für alle Artikel in <code>C1</code>. Berechne den Endpreis und wähle die Formel, die sich ohne Fehler in die Zeilen darunter kopieren lässt.",
+        "In einer Preisliste steht der Grundpreis in <code>B2</code> und der feste Rabattsatz im <strong>Prozentformat</strong> in <code>C1</code> (intern als Dezimalzahl gespeichert). Berechne den Endpreis und wähle die Formel, die sich ohne Fehler in die Zeilen darunter kopieren lässt.",
       given: [
         `Grundpreis (<code>B2</code>): ${basePrice} €`,
-        `Rabattsatz (<code>C1</code>): ${discount} %`,
+        `Rabattsatz (<code>C1</code>, Prozentformat): ${discount} % (Zellwert ${fmt(discount / 100, 2)})`,
       ],
       fields: [
         numberField("Endpreis", finalPrice, "€", 2, {
@@ -260,7 +260,7 @@ const percentAndFreq: ExerciseGenerator = {
         ]),
       ],
       steps: [
-        `Rabatt: ${basePrice} € · ${fmt(discount / 100, 2)} = ${fmt(saved, 2)} € → Endpreis: ${basePrice} € − ${fmt(saved, 2)} € = ${fmt(finalPrice, 2)} €.`,
+        `Im Prozentformat speichert <code>C1</code> den Wert ${fmt(discount / 100, 2)}: Rabatt = ${basePrice} € · ${fmt(discount / 100, 2)} = ${fmt(saved, 2)} € → Endpreis = ${basePrice} € − ${fmt(saved, 2)} € = ${fmt(finalPrice, 2)} €.`,
         "Nur der gemeinsame Rabattsatz in <code>C1</code> wird absolut fixiert (<code>$C$1</code>), während <code>B2</code> zeilenweise mitwandert.",
         `<strong>${fmt(finalPrice, 2)} € · =B2*(1-$C$1)</strong>.`,
       ],
@@ -454,7 +454,7 @@ const lessons = [
         "Als Wiederholung aus Klasse 8 kennst du Zellen (z. B. <code>B2</code>), Zeilen, Spalten und Grundrechenarten mit Formeln. In Klasse 9 nutzt du zusätzlich <strong>vordefinierte Funktionen</strong>. Jede Formel beginnt mit einem Gleichheitszeichen (<code>=</code>), gefolgt vom Funktionsnamen und Klammern für die Argumente.",
         "<code>=SUMME(D2:D4)</code> addiert alle Zellen eines Bereichs (der Doppelpunkt steht für „bis“). <code>=PRODUKT(B2; C2)</code> multipliziert die genannten Zellen (das Semikolon trennt einzelne Argumente). <code>=QUOTIENT(17; 5)</code> liefert den <strong>ganzzahligen Anteil</strong> einer Division (hier 3, ohne Rest). <code>=RUNDEN(D5/3; 2)</code> rundet ein Ergebnis auf die angegebene Zahl von Nachkommastellen.",
       ],
-      "Für das Klassenfest stehen 4 Brezeln in <code>B2</code> und 2,00 € in <code>C2</code>. Mit <code>=PRODUKT(B2; C2)</code> berechnet <code>D2</code> den Preis 8,00 €. Zusammen mit 15,00 € (<code>D3</code>) und 15,00 € (<code>D4</code>) ergibt <code>=SUMME(D2:D4)</code> genau 38,00 €. Geteilt durch 3 Teams liefert <code>=RUNDEN(SUMME(D2:D4)/3; 2)</code> den gerundeten Betrag 12,67 €.",
+      "Für das Klassenfest stehen 4 Brezeln in <code>B2</code> und 2,00 € in <code>C2</code>. Mit <code>=PRODUKT(B2; C2)</code> berechnet <code>D2</code> den Preis 8,00 €. Zusammen mit 15,00 € (<code>D3</code>) und 15,00 € (<code>D4</code>) ergibt <code>=SUMME(D2:D4)</code> in <code>D5</code> genau 38,00 €. In <code>D6</code> liefert <code>=RUNDEN(D5/3; 2)</code> den gerundeten Betrag 12,67 € je Team.",
       fnRule,
     ),
     rule: fnRule,
@@ -483,15 +483,15 @@ const lessons = [
     figureId: "fig-prozent-geometrie",
     html: explain(
       [
-        "In der <strong>Prozentrechnung</strong> steht ein gemeinsamer Prozentsatz (z. B. ein Rabatt von 25 %) oft einmal oben in einer Zelle wie <code>C1</code>. Damit sich der Bezug beim Kopieren der Formel in die nächsten Zeilen nicht verschiebt, machst du ihn mit Dollarzeichen <strong>absolut</strong>: <code>=B2*(1-$C$1)</code>.",
+        "In der <strong>Prozentrechnung</strong> steht ein gemeinsamer Prozentsatz (z. B. 25 % Rabatt) oft einmal oben in einer Zelle wie <code>C1</code>. Ist <code>C1</code> als <strong>Prozent</strong> formatiert, speichert die Tabellenkalkulation intern den Dezimalwert <code>0,25</code> (zeigt aber <code>25 %</code> an). Damit sich der Bezug beim Kopieren der Formel nicht verschiebt, machst du ihn mit Dollarzeichen <strong>absolut</strong>: <code>=B2*(1-$C$1)</code> liefert den Endpreis und <code>=B2*$C$1</code> den Rabattbetrag. Steht in <code>C1</code> stattdessen die nackte Zahl <code>25</code> ohne Prozentformat, teilst du in der Formel durch 100: <code>=B2*(1-$C$1/100)</code>.",
         "Für die <strong>relative Häufigkeit</strong> einer Umfrage teilst du die Anzahl einer Antwort durch die Gesamtzahl aller Stimmen: <code>=B2/$B$5</code>. Formatiert als Prozent ergibt die Summe aller relativen Häufigkeiten genau 100 %. Für <strong>geometrische Berechnungen</strong> nutzt du neben Multiplikationen die Funktion <strong><code>WURZEL</code></strong> – etwa <code>=WURZEL(A2)</code> für die Seite eines Quadrats oder <code>=WURZEL(B2^2+C2^2)</code> für die Diagonale eines Rechtecks.",
       ],
-      "Bei 80 € Grundpreis (<code>B2</code>) und 25 % Rabatt (<code>$C$1</code>) ergibt <code>=B2*(1-$C$1)</code> den Endpreis 60,00 €. Bei einem Rechteck mit 3 cm und 4 cm liefert <code>=WURZEL(B2^2+C2^2)</code> die exakte Diagonale 5 cm.",
+      "Bei 80 € Grundpreis (<code>B2</code>) und 25 % Rabatt im Prozentformat (<code>$C$1</code> speichert <code>0,25</code>) ergibt <code>=B2*(1-$C$1)</code> = 80 · (1 − 0,25) den Endpreis 60,00 € (Rabatt <code>=B2*$C$1</code> = 20,00 €). Bei einem Rechteck mit 3 cm und 4 cm liefert <code>=WURZEL(B2^2+C2^2)</code> die exakte Diagonale 5 cm.",
       modelRule,
     ),
     rule: modelRule,
     terms: [
-      ["Absoluter Bezug ($C$1)", "Bleibt beim Kopieren einer Formel fest.", "Nützlich für feste Prozentsätze oder Gesamtsummen."],
+      ["Absoluter Bezug ($C$1)", "Bleibt beim Kopieren einer Formel fest.", "Im Prozentformat speichert 25 % intern 0,25 (für =B2*(1-$C$1))."],
       ["Relative Häufigkeit", "Anteil einer Gruppe an der Gesamtzahl.", "Formel: =B2/$B$5 (Summe aller Anteile = 100 %)."],
       ["WURZEL(Zahl)", "Berechnet die Quadratwurzel.", "Zum Beispiel Seitenlänge =WURZEL(A2) oder Diagonale."],
     ],
@@ -553,6 +553,20 @@ const lessons = [
             "Texte innerhalb einer Formel werden durch Anführungszeichen von Zellnamen und Funktionen unterschieden.",
             "Wie kennzeichnet die Tabellenkalkulation Text in Formeln?",
           ),
+          cc(
+            "Welcher Vergleichsoperator prüft in einer WENN-Funktion „höchstens 15“ (15 gehört noch dazu)?",
+            "<=15",
+            ["<15", ">=15"],
+            "„Höchstens 15“ schließt die Grenze 15 mit ein, also kleiner oder gleich (<=15).",
+            "Überlege, ob die Zahl 15 selbst die Bedingung erfüllen soll.",
+          ),
+          cc(
+            "Welches Trennzeichen trennt in einer deutschen Tabellenkalkulation die drei Teile innerhalb von WENN(...)?",
+            "Das Semikolon (;)",
+            ["Der Doppelpunkt (:)", "Das Dollarzeichen ($)"],
+            "Argumente einer Funktion werden mit Semikolon getrennt; der Doppelpunkt kennzeichnet Zellbereiche.",
+            "Vergleiche =WENN(B2>=50; 0; 4,90) Zeichen für Zeichen.",
+          ),
         ],
         [
           cc(
@@ -574,6 +588,26 @@ const lessons = [
             ],
             "Wenn B2 < 10 wahr ist, muss der Dann-Wert „nachbestellen“ lauten, nicht „ok“.",
             "Prüfe, welcher Text bei WAHR (weniger als 10 Stück) erscheinen soll.",
+          ),
+          cc(
+            "In C2 steht =WENN(B2>=12; bestanden; \"üben\") und die Tabellenkalkulation meldet #NAME?. Was ist die Ursache?",
+            "Bei bestanden fehlen die Anführungszeichen (\"bestanden\").",
+            [
+              "Die Zahl 12 müsste in Anführungszeichen stehen.",
+              "WENN darf keinen Vergleichsoperator >= enthalten.",
+            ],
+            "Ohne Anführungszeichen sucht das Programm nach einem unbekannten Zellnamen oder Funktionsnamen.",
+            "Vergleiche die Schreibweise von bestanden und \"üben\".",
+          ),
+          cc(
+            "Bei genau 40 € Warenwert (B2) soll ein Rabatt von 10 % über =WENN(B2>=40; B2*0,9; B2) greifen. Wie ändert sich das Ergebnis, wenn jemand B2*0,1 statt B2*0,9 schreibt?",
+            "Die Zelle zeigt nur den Rabattbetrag (4 €) statt des Endpreises (36 €).",
+            [
+              "Die Zelle zeigt weiterhin 36 € Endpreis.",
+              "Die Prüfung B2>=40 wird dadurch FALSCH.",
+            ],
+            "10 % Rabatt bedeuten 90 % Restpreis (· 0,9); · 0,1 berechnet lediglich die Ersparnis.",
+            "Rechne 40 · 0,1 und vergleiche es mit dem gewünschten Endpreis.",
           ),
         ],
       ),
@@ -614,7 +648,7 @@ const lessons = [
         "diagramm-auswahl",
         [
           cc(
-            "Du willst zeigen, wie sich die Durchschnittstemperatur von Januar bis Dezember verändert hat.",
+            "Du willst zeigen, wie sich die Durchschnittstemperatur von Januar bis Dezember verändert hat (M9).",
             "Liniendiagramm",
             ["Kreisdiagramm", "Streifendiagramm"],
             "Monate bilden eine zeitliche Reihenfolge, deren Verlauf eine Linie am klarsten zeigt.",
@@ -626,6 +660,20 @@ const lessons = [
             ["Kreisdiagramm ohne Beschriftung", "Liniendiagramm"],
             "Bei waagerechten Balken lassen sich lange Namen links sauber und lesbar anordnen.",
             "Wo haben lange Beschriftungen am meisten Platz?",
+          ),
+          cc(
+            "Eine Klassenumfrage hat genau eine Antwort pro Person (Summe der Anteile = 100 %). Welcher Diagrammtyp zeigt die Anteile am Ganzen direkt?",
+            "Kreis- oder Streifendiagramm",
+            ["Nur eine unsortierte Textliste", "Liniendiagramm"],
+            "Kreis- und Streifendiagramme stellen Teile eines Ganzen (100 %) maßstäblich dar.",
+            "Achte auf das Stichwort „Anteile am Ganzen (100 %)“.",
+          ),
+          cc(
+            "Vier Klassen (9a, 9b, 9c, 9d) haben unterschiedliche Punktzahlen beim Sportfest erreicht. Welcher Typ vergleicht die vier Werte klar nebeneinander?",
+            "Säulendiagramm",
+            ["Kreisdiagramm", "Liniendiagramm"],
+            "Kurze Kategorienamen mit direkten Größenvergleichen passen ideal in ein Säulendiagramm.",
+            "Kurze Namen und direkter Höhenvergleich sprechen für senkrechte Balken.",
           ),
         ],
         [
@@ -648,6 +696,23 @@ const lessons = [
             ],
             "Zwischen zwei verschiedenen Räumen gibt es keinen zeitlichen Übergang.",
             "Prüfe, ob die x-Achse eine echte zeitliche Folge hat.",
+          ),
+          cc(
+            "Bei einer Umfrage „Welche Hobbys hast du?“ durften mehrere Antworten angekreuzt werden; die Summe beträgt 165 %. Warum scheidet ein Kreisdiagramm aus?",
+            "Ein Kreisdiagramm erfordert Teile eines Ganzen mit exakt 100 % Summe.",
+            [
+              "Ein Kreisdiagramm kann höchstens zwei Farben darstellen.",
+              "Prozentzahlen über 50 % lassen sich im Kreis nicht zeichnen.",
+            ],
+            "Überlappende Mehrfachnennungen ergeben kein 100-%-Ganzes; besser eignet sich ein Balken- oder Säulendiagramm.",
+            "Prüfe, ob sich die Anteile auf genau 100 % ergänzen.",
+          ),
+          cc(
+            "Ein 10 cm langer 100-%-Streifen stellt vier Ausgabenposten dar. Ein Posten hat 35 % Anteil. Wie lang muss sein Abschnitt gezeichnet werden?",
+            "3,5 cm",
+            ["35 cm", "0,35 cm"],
+            "Auf einem 10-cm-Streifen entspricht 1 % genau 0,1 cm, also sind 35 % genau 3,5 cm.",
+            "Berechne 35 % von 10 cm.",
           ),
         ],
       ),

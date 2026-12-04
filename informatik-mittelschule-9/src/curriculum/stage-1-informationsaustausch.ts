@@ -48,16 +48,17 @@ const planSwitchPorts: ExerciseGenerator = {
         ],
       };
     }
-    const pcs = rng.int(3, totalPorts - 5);
+    const level2Ports = rng.pick([10, 12, 16]);
+    const pcs = rng.int(2, level2Ports - 6);
     const printers = rng.pick([1, 2]);
-    // 1 router + 1 accesspoint + printers + pcs
+    // 1 router + 1 accesspoint + printers + pcs (guarantees free >= 3 so free - 3 >= 0)
     const used = pcs + printers + 2;
-    const free = totalPorts - used;
+    const free = level2Ports - used;
     return {
       prompt:
         "Im Klassennetz hängen PCs, Netzwerkdrucker, 1 Accesspoint und 1 Router per Kabel am Switch. Bestimme die freien Switch-Anschlüsse und entscheide, wie sich 3 neue Schultablets verbinden.",
       given: [
-        `Switch-Anschlüsse gesamt: ${totalPorts}`,
+        `Switch-Anschlüsse gesamt: ${level2Ports}`,
         `Verkabelt: ${pcs} PCs, ${printers} Drucker, 1 Accesspoint, 1 Router`,
         "Neu im Raum: 3 Tablets (ohne LAN-Buchse)",
       ],
@@ -66,7 +67,7 @@ const planSwitchPorts: ExerciseGenerator = {
           tolerance: 0,
           slips: [
             {
-              value: totalPorts - pcs - printers,
+              value: level2Ports - pcs - printers,
               hint: "Auch Accesspoint und Router belegen je einen Anschluss am Switch.",
             },
             {
@@ -82,7 +83,7 @@ const planSwitchPorts: ExerciseGenerator = {
       ],
       steps: [
         `Verkabelt am Switch sind ${pcs} + ${printers} + 1 (Accesspoint) + 1 (Router) = ${used} Anschlüsse.`,
-        `Frei bleiben ${totalPorts} − ${used} = ${free} Anschlüsse.`,
+        `Frei bleiben ${level2Ports} − ${used} = ${free} Anschlüsse.`,
         `Die 3 Tablets verbinden sich drahtlos über den Accesspoint: <strong>${free} freie Anschlüsse · WLAN über den Accesspoint</strong>.`,
       ],
     };
@@ -275,6 +276,20 @@ const lessons = [
             "Ein Switch verbindet mehrere verkabelte Geräte gezielt im lokalen Netzwerk.",
             "Welcher Verteiler besitzt viele LAN-Buchsen?",
           ),
+          cc(
+            "Das lokale Schulnetz soll mit dem Internet verbunden werden. Welche Komponente übernimmt diesen Übergang?",
+            "Ein Router",
+            ["Ein Drucker", "Ein einfacher Monitor"],
+            "Ein Router vermittelt Datenpakete zwischen dem lokalen Netz (LAN) und dem Internet.",
+            "Welches Gerät verbindet zwei getrennte Netze?",
+          ),
+          cc(
+            "Welche Verbindungsart eignet sich am besten für fest stehende Computer im Computerraum mit stabiler Geschwindigkeit?",
+            "LAN-Kabel über einen Switch",
+            ["Infrarot-Fernbedienung", "Bluetooth-Lautsprecher"],
+            "Verkabelte LAN-Verbindungen über einen Switch sind störungsarm und zuverlässig.",
+            "Denke an feste Arbeitsplätze mit Netzwerkbuchse.",
+          ),
         ],
         [
           cc(
@@ -296,6 +311,26 @@ const lessons = [
             ],
             "Heimgeräte kombinieren die drei logischen Komponenten in einem Kombigerät.",
             "Überlege, welche drei Funktionen zu Hause gleichzeitig gebraucht werden.",
+          ),
+          cc(
+            "Im obersten Stockwerk der Schule ist das WLAN zu schwach, aber dort liegt ein LAN-Kabel vom Schulswitch. Was solltest du anschließen?",
+            "Einen zusätzlichen Accesspoint am LAN-Kabel",
+            [
+              "Einen zweiten Drucker ohne Netzwerkkabel",
+              "Ein reines Verlängerungskabel für den Bildschirm",
+            ],
+            "Ein am LAN angeschlossener Accesspoint spannt im oberen Stockwerk ein stabiles Funknetz auf.",
+            "Welche Komponente macht aus einem LAN-Anschluss ein WLAN?",
+          ),
+          cc(
+            "Warum reicht ein direktes Kabel zwischen zwei PCs im Informatikraum mit 12 Rechnern nicht aus?",
+            "Ein Direktkabel verbindet nur zwei Geräte; für viele PCs verteilt ein Switch die Pakete gezielt an jeden Port.",
+            [
+              "Weil LAN-Kabel grundsätzlich keine Daten übertragen können.",
+              "Weil ein PC im lokalen Netz nur per Internet mit dem Nachbar-PC sprechen darf.",
+            ],
+            "Erst ein Switch vernetzt alle 12 PCs sternförmig in einem gemeinsamen LAN.",
+            "Vergleiche eine 1-zu-1-Verbindung mit einem Sternnetz am Switch.",
           ),
         ],
       ),
@@ -352,6 +387,23 @@ const lessons = [
             "Der Router bildet die Brücke zwischen dem lokalen Netz (LAN) und dem Internet.",
             "Welches Gerät verbindet zwei verschiedene Netze?",
           ),
+          cc(
+            "Was entsteht, wenn zwei Computer im selben lokalen Netzwerk versehentlich beide die IP-Adresse 192.168.1.15 erhalten?",
+            "Ein Adresskonflikt, sodass Datenpakete nicht eindeutig zugestellt werden können.",
+            [
+              "Die Internetgeschwindigkeit verdoppelt sich automatisch.",
+              "Einer der Computer wird selbst zum DNS-Server.",
+            ],
+            "Innerhalb desselben LAN muss jedes Gerät eine eindeutige IP-Adresse tragen.",
+            "Vergleiche doppelte IP-Adressen mit zwei Häusern, die dieselbe Hausnummer haben.",
+          ),
+          cc(
+            "Welcher Zahlenbereich ist in jedem der vier Blöcke einer IPv4-Adresse erlaubt?",
+            "Ganze Zahlen von 0 bis 255",
+            ["Zahlen von 1 bis 1000", "Nur gerade Zahlen von 2 bis 99"],
+            "Eine IPv4-Adresse besteht aus vier Blöcken mit jeweils ganzen Zahlen zwischen 0 und 255.",
+            "Prüfe die Ober- und Untergrenze jedes Zahlenblocks.",
+          ),
         ],
         [
           cc(
@@ -373,6 +425,26 @@ const lessons = [
             ],
             "Beim Übergang ins Internet tritt der Router mit der öffentlichen Anschluss-IP nach außen auf.",
             "Welche Adresse ist außerhalb des lokalen Netzes gültig?",
+          ),
+          cc(
+            "Ein neuer PC erhält im Schulnetz 192.168.1.1 – genau die lokale Adresse des Routers. Welche Störung ist am wahrscheinlichsten?",
+            "Adresskonflikt mit dem Router: Verbindungen ins Internet brechen ab oder schlagen fehl.",
+            [
+              "Der PC bekommt automatisch eine zweite Tastatur.",
+              "Alle Drucker wechseln sofort auf WLAN.",
+            ],
+            "Die lokale Router-Adresse muss eindeutig für den Router reserviert bleiben.",
+            "Prüfe, welches Gerät im Heim- oder Schulnetz üblicherweise .1 trägt.",
+          ),
+          cc(
+            "Warum kann ein Webserver im Internet einen Antwortbrief nicht direkt an 192.168.1.20 schicken?",
+            "192.168.1.20 ist nur eine lokale Adresse und existiert in Millionen Heimnetzen gleichzeitig; der Server antwortet an die öffentliche IP des Routers.",
+            [
+              "Weil Webserver grundsätzlich keine Zahlen mit Punkten verstehen.",
+              "Weil 20 größer als 255 ist.",
+            ],
+            "Im Internet sind nur öffentliche IP-Adressen eindeutig erreichbar; der Router ordnet die Antwort intern PC B zu.",
+            "Überlege, wie oft es 192.168.1.20 weltweit gibt.",
           ),
         ],
       ),
@@ -432,6 +504,23 @@ const lessons = [
             "Ohne Rücksende-IP könnte der Server dir keine Antwort schicken.",
             "Trenne den angezeigten Benutzernamen von den technischen Verbindungsdaten.",
           ),
+          cc(
+            "Welche Stelle weiß, welchem Internetanschluss eine öffentliche IP-Adresse zu einer bestimmten Uhrzeit zugeteilt war?",
+            "Der Internetanbieter (Provider)",
+            ["Der lokale Drucker", "Der Inkognito-Tab im Browser"],
+            "Der Provider vergibt die öffentlichen IP-Adressen an seine Anschlüsse.",
+            "Wer stellt deinen Internetanschluss bereit?",
+          ),
+          cc(
+            "Was verschwindet nach dem Schließen eines Inkognito-Fensters im Browser tatsächlich?",
+            "Der lokale Browserverlauf und Cookies dieses Fensters auf deinem Gerät",
+            [
+              "Die Server-Logdatei auf dem fremden Webserver",
+              "Die Zuordnung deiner öffentlichen IP beim Provider",
+            ],
+            "Das private Fenster verhindert nur lokale Spuren auf dem eigenen Computer.",
+            "Prüfe, worauf dein Browser überhaupt Einfluss hat.",
+          ),
         ],
         [
           cc(
@@ -453,6 +542,26 @@ const lessons = [
             ],
             "Lokal am geteilten Gerät verhindert ein privates Fenster gespeicherte Sitzungen und Verlaufseinträge.",
             "Unterscheide lokale Spuren auf dem Gerät von Spuren im Netzwerk.",
+          ),
+          cc(
+            "Warum brauchst du zur Zuordnung eines Server-Logs neben der öffentlichen IP-Adresse fast immer auch die genaue Uhrzeit?",
+            "Weil Provider öffentliche IP-Adressen oft dynamisch neu vergeben und derselbe Zahlenwert später einem anderen Anschluss gehören kann.",
+            [
+              "Weil IP-Adressen nur tagsüber gültig sind.",
+              "Weil ohne Uhrzeit kein Browser eine Webseite anzeigen kann.",
+            ],
+            "Erst die Kombination aus öffentlicher IP und exaktem Zeitstempel ordnet den Anschluss eindeutig zu.",
+            "Überlege, ob jeder Hausanschluss für immer dieselbe öffentliche IP behält.",
+          ),
+          cc(
+            "Ein Webserver zeigt in seinem Log 198.51.100.24 – die öffentliche IP der Schule. Warum kennt der Betreiber der Webseite trotzdem nicht sofort deinen Namen?",
+            "Der Webserver sieht nur die öffentliche IP des Schulanschlusses; persönliche Daten kennt der Betreiber nicht ohne Konto oder rechtliche Auskunft.",
+            [
+              "Weil die Schule gar keine IP-Adresse hat.",
+              "Weil alle Schüler dieselbe E-Mail-Adresse teilen müssen.",
+            ],
+            "Anonymität ist zwar nur vermeintlich, aber ein fremder Server sieht zunächst nur die Anschluss-IP, nicht direkt deinen Ausweis.",
+            "Trenne das Wissen des Webservers vom Wissen des Providers.",
           ),
         ],
       ),
@@ -509,6 +618,23 @@ const lessons = [
             "Auf den Request (Anfrage) folgt die Response (Antwort) des Webservers.",
             "Request heißt Anfrage, Response heißt Antwort.",
           ),
+          cc(
+            "Wofür fragt der Browser nach deiner URL-Eingabe zuerst einen DNS-Server?",
+            "Um die passende IP-Adresse zum Domainnamen zu erfahren",
+            [
+              "Um die Schriftart der Webseite zu ändern",
+              "Um den lokalen Switch auszuschalten",
+            ],
+            "DNS übersetzt menschenlesbare Domainnamen in numerische IP-Adressen.",
+            "Vergleiche DNS mit einem Telefonbuch für das Internet.",
+          ),
+          cc(
+            "In der URL https://schule-beispiel.de/plan – welcher Teil gibt an, welche einzelne Seite auf dem Server angefordert wird?",
+            "Der Pfad /plan",
+            ["Das Protokoll https://", "Der Punkt in .de"],
+            "Nach der Domain bezeichnet der Pfad die konkrete Ressource auf dem Webserver.",
+            "Schau dir den letzten Teil hinter dem Schrägstrich an.",
+          ),
         ],
         [
           cc(
@@ -530,6 +656,26 @@ const lessons = [
             ],
             "Wenn die direkte IP funktioniert, steht die Verbindung zum Server – nur die Übersetzung von Name zu IP fehlt.",
             "Welcher Dienst übersetzt Namen in IP-Adressen?",
+          ),
+          cc(
+            "Ein Webserver schickt HTML-Code und Bilder in der HTTP-Response zurück. Welches Programm macht daraus die sichtbare Webseite mit Layout und Links?",
+            "Der Webbrowser auf deinem Gerät",
+            [
+              "Der DNS-Server",
+              "Der Switch im Schulnetz",
+            ],
+            "Der Browser interpretiert HTML, Styles und Bilder und zeichnet die fertige Seite.",
+            "Überlege, welches Programm auf deinem Gerät den Code darstellt.",
+          ),
+          cc(
+            "Warum tippen Menschen im Alltag schule-beispiel.de statt 203.0.113.50 ein, obwohl Computer intern mit IP-Adressen arbeiten?",
+            "Domainnamen sind leicht merkbar und bleiben gleich, selbst wenn sich die IP-Adresse des Servers im DNS ändert.",
+            [
+              "Weil Browser überhaupt keine IP-Adressen verbinden können.",
+              "Weil IP-Adressen nur für E-Mails, nicht für Webseiten gelten.",
+            ],
+            "DNS entkoppelt den merkbaren Namen von der technischen Server-IP.",
+            "Denke an Merkbarkeit und Austauschbarkeit eines Servers.",
           ),
         ],
       ),
@@ -556,6 +702,26 @@ const lessons = [
             "Nur HTTPS schützt Zugangsdaten vor dem Mitlesen im offenen Funknetz.",
             "Vergleiche http:// und https://.",
           ),
+          cc(
+            "Was bestätigt das digitale Zertifikat eines Webservers bei HTTPS?",
+            "Die Echtheit des Servers für die aufgerufene Domain (Authentifizierung)",
+            [
+              "Dass der Download genau 1 Sekunde dauert",
+              "Dass kein Provider deine öffentliche IP kennt",
+            ],
+            "Die Authentifizierung prüft, ob der antwortende Server wirklich zur angezeigten Domain gehört.",
+            "Wofür steht das Wort Authentifizierung?",
+          ),
+          cc(
+            "Welche Datenübertragung lässt sich in einem ungesicherten öffentlichen WLAN am leichtesten im Klartext mitlesen?",
+            "Ein Login-Formular über unverschlüsseltes HTTP",
+            [
+              "Ein Login-Formular über HTTPS mit gültigem Zertifikat",
+              "Eine gespeicherte Textdatei ohne Netzwerkverbindung",
+            ],
+            "Unverschlüsseltes HTTP überträgt Benutzernamen und Passwort lesbar im Klartext.",
+            "Prüfe, welches Protokoll Daten unverschlüsselt sendet.",
+          ),
         ],
         [
           cc(
@@ -577,6 +743,26 @@ const lessons = [
             ],
             "Bei HTTP werden Request und Response im Klartext übertragen.",
             "Was fehlt bei HTTP im Vergleich zu HTTPS?",
+          ),
+          cc(
+            "Dein Browser zeigt beim Aufruf einer HTTPS-Seite eine rote Warnung wegen eines abgelaufenen oder fremden Zertifikats. Wie verhältst du dich richtig?",
+            "Die Seite abbrechen und dort keine Zugangsdaten eingeben, weil die Echtheit nicht gesichert ist.",
+            [
+              "Die Warnung sofort ignorieren und das Passwort zweimal eintippen.",
+              "Von https:// auf http:// wechseln, damit die Warnung verschwindet.",
+            ],
+            "Ein ungültiges Zertifikat kann auf eine Fehlkonfiguration oder einen Angriff hinweisen.",
+            "Welche der beiden HTTPS-Aufgaben schlägt bei einer Zertifikatswarnung fehl?",
+          ),
+          cc(
+            "Schützt HTTPS auch vor der Aufzeichnung deiner öffentlichen IP-Adresse beim Webserver?",
+            "Nein: HTTPS verschlüsselt die Inhalte auf dem Weg, aber der Zielserver benötigt deine öffentliche IP weiterhin für die Verbindung.",
+            [
+              "Ja, HTTPS ersetzt die IP-Adresse vollständig durch ein Zertifikat.",
+              "Ja, mit HTTPS sieht weder Router noch Provider, dass du online bist.",
+            ],
+            "HTTPS schützt Vertraulichkeit und Server-Echtheit, macht dich aber nicht anonym.",
+            "Unterscheide Inhaltsschutz (HTTPS) von Adressierung (IP).",
           ),
         ],
       ),

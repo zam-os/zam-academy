@@ -275,7 +275,7 @@ export const FIGURES: Record<string, FigureDef> = {
     title: "Entdeckerbild: Prozent, relative Häufigkeit und Geometrie",
     caption: "Vergleiche drei typische Rechenmodelle aus Mathematik und Alltag in der Tabellenkalkulation.",
     defaultPartTitle: "1 · Prozentrechnung mit absolutem Bezug",
-    defaultPartInfo: "Steht der Rabattsatz in einer festen Zelle wie C1, fixierst du ihn mit Dollarzeichen ($C$1), damit er beim Kopieren der Formel in andere Zeilen erhalten bleibt.",
+    defaultPartInfo: "Im Prozentformat speichert Zelle C1 den Dezimalwert (z. B. 0,25 für 25 %). Mit Dollarzeichen ($C$1) bleibt der Bezug beim Kopieren fest, sodass =B2*(1-$C$1) den Endpreis und =B2*$C$1 den Rabatt liefert.",
     draw: () =>
       threeColumnFigure("Drei Rechenmodelle: Prozentrechnung, relative Häufigkeit und Geometrie mit WURZEL", [
         {
@@ -283,11 +283,11 @@ export const FIGURES: Record<string, FigureDef> = {
           num: "1",
           cls: "fig-box-amber",
           title: "Prozent & Rabatt",
-          info: "Steht der Rabattsatz in einer festen Zelle wie C1, fixierst du ihn mit Dollarzeichen ($C$1), damit er beim Kopieren der Formel in andere Zeilen erhalten bleibt.",
+          info: "Im Prozentformat speichert Zelle C1 den Dezimalwert (z. B. 0,25 für 25 %). Mit Dollarzeichen ($C$1) bleibt der Bezug beim Kopieren fest, sodass =B2*(1-$C$1) den Endpreis und =B2*$C$1 den Rabatt liefert.",
           body: `
             <rect x="28" y="76" width="158" height="30" rx="7" class="fig-chip"/>
             ${label(107, 96, "=B2*(1-$C$1)", "fig-lbl fig-mono fig-small")}
-            ${labels(107, 130, "80 € mit 25 % Rabatt\n→ Endpreis 60 €", "fig-lbl fig-small", "middle", 16)}`,
+            ${labels(107, 130, "C1 = 0,25 (Format 25 %)\n80 € → Endpreis 60 €", "fig-lbl fig-small", "middle", 16)}`,
         },
         {
           id: "haeufigkeit",

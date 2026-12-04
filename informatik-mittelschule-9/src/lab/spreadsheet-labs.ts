@@ -17,10 +17,12 @@ function sheetValues(v: LabValues) {
     {
       cell: "D5",
       formula: "=SUMME(D2:D4)",
-      label: "Gesamtpreis (SUMME)",
+      label: "Gesamtsumme (SUMME)",
       value: total,
       display: fmtUnit(total, "€", 2),
       highlight: ["D2", "D3", "D4"],
+      row6Label: "Auswertung (D6)",
+      row6Value: "–",
     },
     {
       cell: "D2",
@@ -29,22 +31,28 @@ function sheetValues(v: LabValues) {
       value: d2,
       display: fmtUnit(d2, "€", 2),
       highlight: ["B2", "C2"],
+      row6Label: "Auswertung (D6)",
+      row6Value: "–",
     },
     {
-      cell: "D5",
-      formula: "=QUOTIENT(SUMME(D2:D4); 10)",
+      cell: "D6",
+      formula: "=QUOTIENT(D5; 10)",
       label: "Volle 10-€-Scheine (QUOTIENT)",
       value: Math.floor(total / 10),
       display: `${Math.floor(total / 10)} Scheine`,
-      highlight: ["D2", "D3", "D4"],
+      highlight: ["D5"],
+      row6Label: "Volle 10-€-Scheine",
+      row6Value: `${Math.floor(total / 10)} Scheine`,
     },
     {
-      cell: "D5",
-      formula: "=RUNDEN(SUMME(D2:D4)/3; 2)",
+      cell: "D6",
+      formula: "=RUNDEN(D5/3; 2)",
       label: "Anteil je Team bei 3 Teams (RUNDEN)",
       value: round(total / 3, 2),
       display: fmtUnit(round(total / 3, 2), "€", 2),
-      highlight: ["D2", "D3", "D4"],
+      highlight: ["D5"],
+      row6Label: "Anteil je Team",
+      row6Value: fmtUnit(round(total / 3, 2), "€", 2),
     },
   ] as const;
   return { d2, d3, d4, total, active: formulas[v.fn] };
@@ -56,18 +64,21 @@ export const functionSheetLab: LabDefinition = {
   intro: "Ändere Menge und Einzelpreis in Zeile 2 und vergleiche SUMME, PRODUKT, QUOTIENT und RUNDEN live.",
   params: [
     select("fn", "Aktive Funktion", [
-      "=SUMME(D2:D4)",
-      "=PRODUKT(B2; C2)",
-      "=QUOTIENT(SUMME(D2:D4); 10)",
-      "=RUNDEN(SUMME(D2:D4)/3; 2)",
+      "D5: =SUMME(D2:D4)",
+      "D2: =PRODUKT(B2; C2)",
+      "D6: =QUOTIENT(D5; 10)",
+      "D6: =RUNDEN(D5/3; 2)",
     ]),
     slider("menge", "Menge Brezeln (B2)", 2, 12, 4, "Stk."),
     { type: "range", key: "preis", label: "Einzelpreis Brezeln (C2)", unit: "€", min: 1, max: 4, step: 0.5, value: 2, digits: 2 },
   ],
   readouts: [
-    readout("formel", "Formel in Auswertungszelle", (v) => sheetValues(v).active.formula),
+    readout("formel", "Formel in aktiver Zelle", (v) => {
+      const a = sheetValues(v).active;
+      return `${a.cell}: ${a.formula}`;
+    }),
     readout("ergebnis", "Berechnetes Ergebnis", (v) => sheetValues(v).active.display),
-    readout("summe", "Gesamtsumme D2:D4", (v) => fmtUnit(sheetValues(v).total, "€", 2)),
+    readout("summe", "Gesamtsumme in D5", (v) => fmtUnit(sheetValues(v).total, "€", 2)),
   ],
   goals: [
     goal(
@@ -93,28 +104,29 @@ export const functionSheetLab: LabDefinition = {
     render(v) {
       const { d2, d3, d4, total, active } = sheetValues(v);
       const maxBar = Math.max(48, d2, d3, d4);
-      let body = `<rect x="12" y="12" width="556" height="278" rx="14" class="svg-canvas"/>`;
+      let body = `<rect x="12" y="12" width="556" height="304" rx="14" class="svg-canvas"/>`;
       // Formula bar
       body += `<rect x="26" y="24" width="528" height="28" rx="7" class="svg-urlbar"/>`;
       body += `<text x="38" y="42" class="svg-mono">${active.cell} · fx ${esc(active.formula)} → ${esc(active.display)}</text>`;
 
-      // Spreadsheet table A1:D5
-      const colX = [26, 56, 206, 310, 422, 554];
+      // Spreadsheet table A1:D6 (D2 = PRODUKT, D5 = SUMME, D6 = QUOTIENT/RUNDEN)
+      const colX = [26, 56, 224, 320, 424, 554];
       const rows = [
         ["", "A · Artikel", "B · Menge", "C · Preis", "D · Gesamt"],
         ["2", "Brezeln", `${v.menge}`, fmtUnit(v.preis, "€", 2), fmtUnit(d2, "€", 2)],
         ["3", "Apfelschorle", "6", "2,50 €", "15,00 €"],
         ["4", "Servietten", "5", "3,00 €", "15,00 €"],
-        ["5", active.label, "", "Ergebnis", active.display],
+        ["5", "Gesamtsumme (SUMME)", "", "D2:D4", fmtUnit(total, "€", 2)],
+        ["6", active.row6Label, "", "aus D5", active.row6Value],
       ];
       rows.forEach((row, r) => {
-        const y = 62 + r * 26;
+        const y = 60 + r * 24;
         row.forEach((cell, c) => {
           const x = colX[c];
           const w = colX[c + 1] - x;
           const cellName = `${["", "A", "B", "C", "D"][c]}${r + 1}`;
           const isRef = active.highlight.includes(cellName as never);
-          const isOut = r === 4 && c === 4;
+          const isOut = cellName === active.cell;
           const cls =
             r === 0 || c === 0
               ? "svg-cell-head"
@@ -123,27 +135,27 @@ export const functionSheetLab: LabDefinition = {
                 : isRef
                   ? "svg-cell-ref"
                   : "svg-cell";
-          body += `<rect x="${x}" y="${y}" width="${w}" height="26" class="${cls}"/>`;
-          body += `<text x="${x + (c >= 2 ? w - 8 : 8)}" y="${y + 17}" text-anchor="${c >= 2 ? "end" : "start"}" class="${r === 0 || isOut ? "svg-cell-txt strong" : "svg-cell-txt"}">${esc(cell)}</text>`;
+          body += `<rect x="${x}" y="${y}" width="${w}" height="24" class="${cls}"/>`;
+          body += `<text x="${x + (c >= 2 ? w - 8 : 8)}" y="${y + 16}" text-anchor="${c >= 2 ? "end" : "start"}" class="${r === 0 || isOut ? "svg-cell-txt strong" : "svg-cell-txt"}">${esc(cell)}</text>`;
         });
       });
 
       // Scaled horizontal comparison bars below table
-      body += `<text x="28" y="210" class="svg-kicker">MASSSTÄBLICHER KOSTENVERGLEICH (GESAMT: ${esc(fmtUnit(total, "€", 2))})</text>`;
+      body += `<text x="28" y="224" class="svg-kicker">MASSSTÄBLICHER KOSTENVERGLEICH (GESAMT D5: ${esc(fmtUnit(total, "€", 2))})</text>`;
       const items = [
         { name: "Brezeln (D2)", val: d2, cls: "svg-bar-a" },
         { name: "Schorle (D3)", val: d3, cls: "svg-bar-b" },
         { name: "Servietten (D4)", val: d4, cls: "svg-bar-c" },
       ];
       items.forEach((item, i) => {
-        const y = 220 + i * 21;
+        const y = 234 + i * 22;
         const barW = Math.max(4, Math.round((item.val / maxBar) * 320));
         body += `<text x="28" y="${y + 13}" class="svg-sub">${esc(item.name)}</text>`;
         body += `<rect x="148" y="${y + 2}" width="${barW}" height="14" rx="4" class="${item.cls}"/>`;
         body += `<text x="${156 + barW}" y="${y + 13}" class="svg-mono">${esc(fmtUnit(item.val, "€", 2))}</text>`;
       });
 
-      return svgWrap("Live-Tabellenkalkulation mit Funktionsvorschau und maßstäblichen Kostenbalken", body, 300);
+      return svgWrap("Live-Tabellenkalkulation mit Funktionsvorschau und maßstäblichen Kostenbalken", body, 326);
     },
   },
 };
@@ -184,15 +196,18 @@ export const modelSheetLab: LabDefinition = {
       return fmtUnit(Math.hypot(v.seiteA, v.seiteB), "cm", 2);
     }),
     readout("zusatz", "Zweiter Kennwert", (v) => {
-      if (v.modell === 0) return `Ersparnis: ${fmtUnit(round((v.preis * v.rabatt) / 100, 2), "€", 2)}`;
-      if (v.modell === 1) return `Summe aller Anteile: 100 %`;
+      if (v.modell === 0) {
+        const rate = v.rabatt / 100;
+        return `Rabatt (=B2*$C$1): ${fmtUnit(round(v.preis * rate, 2), "€", 2)} ($C$1 = ${fmt(rate, 2)})`;
+      }
+      if (v.modell === 1) return "Exakte Summe aller Anteile: 100 %";
       return `Fläche (=B2*C2): ${fmtUnit(v.seiteA * v.seiteB, "cm²", 0)}`;
     }),
   ],
   goals: [
     goal(
       "rabatt-60",
-      "Berechne im Rabatt-Modell für 80 € Grundpreis und 25 % Rabatt den Endpreis 60 €.",
+      "Berechne im Rabatt-Modell für 80 € Grundpreis und 25 % Rabatt ($C$1 = 0,25) den Endpreis 60 €.",
       (v) => v.modell === 0 && v.preis === 80 && v.rabatt === 25,
     ),
     goal(
@@ -210,14 +225,15 @@ export const modelSheetLab: LabDefinition = {
     render(v) {
       let body = `<rect x="12" y="12" width="556" height="272" rx="14" class="svg-canvas"/>`;
       if (v.modell === 0) {
-        const rabattEuro = round((v.preis * v.rabatt) / 100, 2);
+        const rate = v.rabatt / 100;
+        const rabattEuro = round(v.preis * rate, 2);
         const endpreis = round(v.preis - rabattEuro, 2);
         const totalW = 500;
         const payW = Math.round((endpreis / v.preis) * totalW);
         const saveW = totalW - payW;
-        body += `<text x="36" y="38" class="svg-kicker">PROZENTRECHNUNG · ABSOLUTER ZELLBEZUG $C$1</text>`;
+        body += `<text x="36" y="38" class="svg-kicker">PROZENTRECHNUNG · PROZENTFORMAT $C$1 = ${esc(fmt(rate, 2))} (${v.rabatt} %)</text>`;
         body += `<rect x="36" y="52" width="508" height="32" rx="7" class="svg-urlbar"/>`;
-        body += `<text x="48" y="73" class="svg-mono">B2 = ${v.preis} €  |  $C$1 = ${v.rabatt} %  |  D2: =B2*(1-$C$1) → ${esc(fmtUnit(endpreis, "€", 2))}</text>`;
+        body += `<text x="48" y="73" class="svg-mono">B2=${v.preis} € | $C$1=${esc(fmt(rate, 2))} (${v.rabatt} %) | D2: =B2*(1-$C$1) → ${esc(fmtUnit(endpreis, "€", 2))}</text>`;
 
         body += `<text x="36" y="120" class="svg-title">Maßstäbliche Aufteilung von ${v.preis} € (100 %)</text>`;
         body += `<rect x="36" y="134" width="${payW}" height="46" rx="6" class="svg-bar-a"/>`;
@@ -226,9 +242,9 @@ export const modelSheetLab: LabDefinition = {
         if (saveW >= 62) {
           body += `<text x="${36 + payW + saveW / 2}" y="162" text-anchor="middle" class="svg-bar-lbl">−${v.rabatt} %</text>`;
         }
-        body += `<text x="36" y="208" class="svg-sub">Zu zahlen: ${esc(fmtUnit(endpreis, "€", 2))} · Rabatt (=B2*$C$1): ${esc(fmtUnit(rabattEuro, "€", 2))}</text>`;
-        body += `<text x="36" y="232" class="svg-sub">Das $-Zeichen hält $C$1 fest, wenn du die Formel nach unten kopierst.</text>`;
-        return svgWrap("Maßstäbliches Rabatt-Modell mit absolutem Zellbezug", body);
+        body += `<text x="36" y="208" class="svg-sub">Zu zahlen: ${esc(fmtUnit(endpreis, "€", 2))} · Rabatt (=B2*$C$1 = ${v.preis} · ${esc(fmt(rate, 2))}): ${esc(fmtUnit(rabattEuro, "€", 2))}</text>`;
+        body += `<text x="36" y="232" class="svg-sub">Im Prozentformat speichert $C$1 intern ${esc(fmt(rate, 2))} (zeigt ${v.rabatt} %); $ hält C1 beim Kopieren fest.</text>`;
+        return svgWrap("Maßstäbliches Rabatt-Modell mit Prozentformat und absolutem Zellbezug", body);
       }
 
       if (v.modell === 1) {
@@ -243,6 +259,14 @@ export const modelSheetLab: LabDefinition = {
         const wA = Math.round((a / total) * stripW);
         const wB = Math.round((b / total) * stripW);
         const wC = stripW - wA - wB;
+        const stripLabel = (prefix: string, pct: number, width: number): string => {
+          if (width >= 76) return `${prefix}: ${fmt(pct, 1)} %`;
+          if (width >= 48) return `${fmt(pct, 1)} %`;
+          return "";
+        };
+        const lblA = stripLabel("A", pA, wA);
+        const lblB = stripLabel("B", pB, wB);
+        const lblC = stripLabel("C", pC, wC);
 
         body += `<text x="36" y="38" class="svg-kicker">RELATIVE HÄUFIGKEIT · =B2/$B$5 (GESAMT: ${total} STIMMEN)</text>`;
         body += `<rect x="36" y="52" width="508" height="30" rx="7" class="svg-urlbar"/>`;
@@ -253,9 +277,9 @@ export const modelSheetLab: LabDefinition = {
         body += `<rect x="${36 + wA}" y="128" width="${wB}" height="44" class="svg-bar-b"/>`;
         body += `<rect x="${36 + wA + wB}" y="128" width="${wC}" height="44" class="svg-bar-c"/>`;
         body += `<rect x="36" y="128" width="${stripW}" height="44" rx="4" fill="none" class="svg-frame"/>`;
-        if (wA >= 56) body += `<text x="${36 + wA / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">A: ${esc(fmt(pA, 0))} %</text>`;
-        if (wB >= 56) body += `<text x="${36 + wA + wB / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">B: ${esc(fmt(pB, 0))} %</text>`;
-        if (wC >= 56) body += `<text x="${36 + wA + wB + wC / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">C: ${esc(fmt(pC, 0))} %</text>`;
+        if (lblA) body += `<text x="${36 + wA / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">${esc(lblA)}</text>`;
+        if (lblB) body += `<text x="${36 + wA + wB / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">${esc(lblB)}</text>`;
+        if (lblC) body += `<text x="${36 + wA + wB + wC / 2}" y="155" text-anchor="middle" class="svg-bar-lbl">${esc(lblC)}</text>`;
 
         // Scale ticks 0%, 25%, 50%, 75%, 100%
         [0, 25, 50, 75, 100].forEach((pct) => {
@@ -263,7 +287,7 @@ export const modelSheetLab: LabDefinition = {
           body += `<line x1="${tx}" y1="172" x2="${tx}" y2="180" class="svg-axis"/>`;
           body += `<text x="${tx}" y="195" text-anchor="middle" class="svg-sub">${pct} %</text>`;
         });
-        body += `<text x="36" y="232" class="svg-sub">Option C (Kino) hat fest 6 Stimmen. Alle Anteile zusammen ergeben 100 %.</text>`;
+        body += `<text x="36" y="232" class="svg-sub">Option C (Kino): fest 6 Stimmen · Exakte Summe = 100 % (Anzeige auf 1 Stelle gerundet).</text>`;
         return svgWrap("Maßstäblicher 100-Prozent-Streifen zur relativen Häufigkeit", body);
       }
 
@@ -433,7 +457,7 @@ interface ChartData {
 
 function chartData(v: LabValues): ChartData {
   if (v.datensatz === 0) {
-    const rad = v.wert1;
+    const rad = v.radAnteil;
     const fuss = 70 - rad;
     return {
       title: "Schulweg der Klasse 9 (Anteile = 100 %)",
@@ -452,7 +476,6 @@ function chartData(v: LabValues): ChartData {
     };
   }
   if (v.datensatz === 1) {
-    const mo = Math.round(v.wert1 / 2); // 5..30 °C
     return {
       title: "Temperaturverlauf Montag bis Freitag (°C)",
       unit: "°C",
@@ -460,7 +483,7 @@ function chartData(v: LabValues): ChartData {
       isSeries: true,
       best: [4],
       labels: ["Mo", "Di", "Mi", "Do", "Fr"],
-      values: [mo, 16, 19, 14, 22],
+      values: [v.tempMo, 16, 19, 14, 22],
       fitNote: (typ) =>
         typ === 4
           ? "Sehr gut geeignet (M9): Zeigt Steigen und Fallen über die Zeit."
@@ -476,7 +499,7 @@ function chartData(v: LabValues): ChartData {
     isSeries: false,
     best: [1],
     labels: ["Robotik-Werkstatt", "Medien-Studio", "Holz-Technik", "Foto-Labor"],
-    values: [v.wert1, 34, 48, 22],
+    values: [v.besucher1, 34, 48, 22],
     fitNote: (typ) =>
       typ === 1
         ? "Sehr gut geeignet: Waagerechte Balken bieten viel Platz für lange Raumnamen."
@@ -507,7 +530,9 @@ export const chartLab: LabDefinition = {
       "Projekträume (lange Namen)",
     ]),
     select("typ", "Diagrammtyp", [...CHART_TYPES]),
-    { ...slider("wert1", "Erster Wert anpassen", 10, 60, 25), step: 5 },
+    { ...slider("radAnteil", "Anteil Fahrrad", 10, 60, 25, "%"), step: 5, showIf: (v) => v.datensatz === 0 },
+    { ...slider("tempMo", "Temperatur Montag", 5, 30, 12, "°C"), step: 1, showIf: (v) => v.datensatz === 1 },
+    { ...slider("besucher1", "Besucher Robotik-Werkstatt", 10, 60, 25), step: 5, showIf: (v) => v.datensatz === 2 },
   ],
   readouts: [
     readout("passung", "Eignung", (v) => chartData(v).fitNote(v.typ)),
@@ -525,7 +550,7 @@ export const chartLab: LabDefinition = {
     goal(
       "kreis-50",
       "Stelle die Schulweg-Anteile als Kreis- oder Streifendiagramm dar und stelle Fahrrad auf genau 50 % (180°).",
-      (v) => v.datensatz === 0 && (v.typ === 2 || v.typ === 3) && v.wert1 === 50,
+      (v) => v.datensatz === 0 && (v.typ === 2 || v.typ === 3) && v.radAnteil === 50,
     ),
     goal(
       "linie-temp",
@@ -543,7 +568,8 @@ export const chartLab: LabDefinition = {
       const data = chartData(v);
       const bars = ["svg-bar-a", "svg-bar-b", "svg-bar-c", "svg-bar-d", "svg-bar-a"];
       const total = data.values.reduce((s, n) => s + n, 0) || 1;
-      const maxVal = Math.max(60, ...data.values);
+      const maxVal = v.datensatz === 1 ? 35 : Math.max(60, ...data.values);
+      const pctDigits = data.isShares ? 0 : 1;
       let body = `<rect x="12" y="12" width="556" height="278" rx="14" class="svg-canvas"/>`;
       body += `<text x="28" y="36" class="svg-title">${esc(data.title)}</text>`;
       const good = data.best.includes(v.typ);
@@ -556,9 +582,10 @@ export const chartLab: LabDefinition = {
         const baseY = 232;
         const topY = 64;
         const plotH = baseY - topY;
+        const ticks = v.datensatz === 1 ? [0, 10, 20, 30] : [0, 20, 40, 60];
         body += `<line x1="62" y1="${topY}" x2="62" y2="${baseY}" class="svg-axis"/>`;
         body += `<line x1="62" y1="${baseY}" x2="546" y2="${baseY}" class="svg-axis"/>`;
-        [0, 20, 40, 60].forEach((tick) => {
+        ticks.forEach((tick) => {
           const y = baseY - (tick / maxVal) * plotH;
           body += `<line x1="58" y1="${y}" x2="546" y2="${y}" class="svg-grid"/>`;
           body += `<text x="52" y="${y + 4}" text-anchor="end" class="svg-sub">${tick}</text>`;
@@ -586,16 +613,16 @@ export const chartLab: LabDefinition = {
           body += `<text x="${startX + w + 8}" y="${y + 19}" class="svg-mono">${val}${esc(data.unit)}</text>`;
         });
       } else if (v.typ === 2) {
-        // Streifendiagramm (100% scaled)
+        // Streifendiagramm (100% scaled, matching decimal precision in bar and legend)
         const sx = 40;
         const sw = 500;
         let cur = sx;
         data.values.forEach((val, i) => {
           const segW = i === data.values.length - 1 ? sx + sw - cur : Math.round((val / total) * sw);
           body += `<rect x="${cur}" y="96" width="${segW}" height="52" class="${bars[i]}"/>`;
-          const pct = Math.round((val / total) * 100);
-          if (segW >= 44) {
-            body += `<text x="${cur + segW / 2}" y="127" text-anchor="middle" class="svg-bar-lbl">${pct} %</text>`;
+          const pct = fmt((val / total) * 100, pctDigits);
+          if (segW >= (pctDigits === 0 ? 40 : 50)) {
+            body += `<text x="${cur + segW / 2}" y="127" text-anchor="middle" class="svg-bar-lbl">${esc(pct)} %</text>`;
           }
           cur += segW;
         });
@@ -608,7 +635,7 @@ export const chartLab: LabDefinition = {
         data.labels.forEach((lbl, i) => {
           const lx = 40 + (i % 2) * 255;
           const ly = 204 + Math.floor(i / 2) * 26;
-          const pct = fmt((data.values[i] / total) * 100, 1);
+          const pct = fmt((data.values[i] / total) * 100, pctDigits);
           body += `<rect x="${lx}" y="${ly - 11}" width="12" height="12" rx="3" class="${bars[i]}"/>`;
           body += `<text x="${lx + 18}" y="${ly}" class="svg-sub">${esc(lbl)}: ${esc(pct)} %</text>`;
         });
@@ -631,8 +658,8 @@ export const chartLab: LabDefinition = {
         body += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" class="svg-frame"/>`;
         data.labels.forEach((lbl, i) => {
           const ly = 96 + i * 32;
-          const pct = fmt((data.values[i] / total) * 100, 0);
-          const deg = fmt((data.values[i] / total) * 360, 0);
+          const pct = fmt((data.values[i] / total) * 100, pctDigits);
+          const deg = fmt((data.values[i] / total) * 360, pctDigits);
           body += `<rect x="292" y="${ly - 11}" width="14" height="14" rx="3" class="${bars[i]}"/>`;
           body += `<text x="314" y="${ly}" class="svg-sub">${esc(lbl)}: ${esc(pct)} % (${esc(deg)}°)</text>`;
         });
@@ -641,19 +668,19 @@ export const chartLab: LabDefinition = {
         const baseY = 232;
         const topY = 64;
         const plotH = baseY - topY;
-        const maxL = v.datensatz === 1 ? 35 : maxVal;
+        const ticks = v.datensatz === 1 ? [0, 10, 20, 30] : [0, 20, 40, 60];
         body += `<line x1="62" y1="${topY}" x2="62" y2="${baseY}" class="svg-axis"/>`;
         body += `<line x1="62" y1="${baseY}" x2="546" y2="${baseY}" class="svg-axis"/>`;
-        [0, 10, 20, 30].forEach((tick) => {
-          if (tick > maxL) return;
-          const y = baseY - (tick / maxL) * plotH;
+        ticks.forEach((tick) => {
+          if (tick > maxVal) return;
+          const y = baseY - (tick / maxVal) * plotH;
           body += `<line x1="58" y1="${y}" x2="546" y2="${y}" class="svg-grid"/>`;
           body += `<text x="52" y="${y + 4}" text-anchor="end" class="svg-sub">${tick}</text>`;
         });
         const stepX = 430 / Math.max(1, data.values.length - 1);
         const pts = data.values.map((val, i) => ({
           x: 92 + i * stepX,
-          y: baseY - (val / maxL) * plotH,
+          y: baseY - (val / maxVal) * plotH,
           val,
           lbl: data.labels[i],
         }));

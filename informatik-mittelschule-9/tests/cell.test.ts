@@ -103,19 +103,13 @@ describe("ZAM cell zam-academy:informatik-mittelschule-9", () => {
     }
   });
 
-  it("keeps cards short and exact, with binary fast checks, distractors and sample solutions", () => {
+  it("keeps cards short and exact, with binary fast checks, tier-1 distractors and sample solutions", () => {
+    // Note: Semantic distractor checks (equals_answer / length_cue) are enforced by zam-core via scripts/validate-cells.mjs.
     for (const item of items) {
       for (const field of ["question", "concept"] as const) {
         expect(item[field] === undefined, `${item.slug}.${field}: plain XOR segments`).toBe(
           item[`${field}_segments`] !== undefined,
         );
-      }
-      if (item.choice_distractors !== undefined) {
-        expect(item.choice_distractors, item.slug).toHaveLength(2);
-        for (const { text, reason } of item.choice_distractors) {
-          expect(text.trim(), item.slug).not.toBe("");
-          expect(reason.trim(), item.slug).not.toBe("");
-        }
       }
       if (item.tier === "tier1_fast") {
         expect(item.fast_check?.options).toHaveLength(2);
@@ -123,9 +117,22 @@ describe("ZAM cell zam-academy:informatik-mittelschule-9", () => {
         expect(item.fast_check?.options[0]).toBe(item.concept);
         expect(item.fast_check?.options[1]).not.toBe(item.concept);
         expect(must(item.concept).length, item.slug).toBeLessThanOrEqual(70);
+        const distractors = must(item.choice_distractors, `${item.slug}: missing choice_distractors`);
+        expect(distractors, item.slug).toHaveLength(2);
+        for (const { text, reason } of distractors) {
+          expect(text.trim(), item.slug).not.toBe("");
+          expect(reason.trim(), item.slug).not.toBe("");
+        }
       } else {
         expect(item.tier).toBe("tier2_synthesis");
         expect(must(item.sample_solution).length, item.slug).toBeGreaterThan(95);
+        if (item.choice_distractors !== undefined) {
+          expect(item.choice_distractors, item.slug).toHaveLength(2);
+          for (const { text, reason } of item.choice_distractors) {
+            expect(text.trim(), item.slug).not.toBe("");
+            expect(reason.trim(), item.slug).not.toBe("");
+          }
+        }
       }
     }
   });

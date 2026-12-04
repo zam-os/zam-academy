@@ -29,12 +29,19 @@ describe("All exercise generators across varied seeds and both levels", () => {
             const task = generator.make(createRng(seedFrom(`${seed}:${level}:${lesson.id}`)), level);
             prompts[level].add(task.prompt);
             for (const text of [task.prompt, ...task.given, ...task.steps, task.formulaHint ?? ""]) {
-              expect(text, `${label}: real minus sign`).not.toMatch(/(^|[\s(:=>])-\d/);
+              const prose = text
+                .replace(/<code>[\s\S]*?<\/code>/g, " ")
+                .replace(/<[^>]+>/g, " ")
+                .replace(/\b\d{1,3}(?:\.\d{1,3}){2,3}\b/g, " ");
+              expect(prose, `${label}: German decimal comma & real minus sign`).not.toMatch(
+                /\d\.\d|(^|[\s(:=>])-\d/,
+              );
               expect(text, label).not.toMatch(/\bNaN\b|undefined|Infinity|\[object/);
             }
             expect(task.fields.length).toBeGreaterThan(0);
             expect(task.steps.length).toBeGreaterThanOrEqual(1);
             if (level === 1) expect(task.formulaHint, `${label}: Level 1 is guided`).toBeTruthy();
+            else expect(task.formulaHint, `${label}: Level 2 hides hint`).toBeUndefined();
             const answers = task.fields.map((field) =>
               field.kind === "choice"
                 ? String(field.correctIndex)

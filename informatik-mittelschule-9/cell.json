@@ -236,7 +236,7 @@
           "question": "Zwei Familien nutzen in ihren Heimnetzen beide die lokale IP 192.168.1.10 für ihren Laptop. Erkläre, warum kein Konflikt entsteht und welche IP ein externer Webserver sieht.",
           "concept": "Lokale IPs gelten nur im eigenen LAN; nach außen zeigt jeder Router seine öffentliche IP.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-ip-adressen",
-          "sample_solution": "Die Adresse 192.168.1.10 ist nur innerhalb des jeweiligen lokalen Netzes eindeutig erforderlich. Beim Zugriff aufs Internet vermittelt jeder Router mit seiner eigenen öffentlichen IP-Adresse des Anschlusses, die der externe Webserver sieht."
+          "sample_solution": "Die Adresse 192.168.1.10 muss nur innerhalb des jeweiligen lokalen Netzes eindeutig zugewiesen sein. Beim Zugriff aufs Internet vermittelt jeder Router mit seiner eigenen öffentlichen IP-Adresse des Anschlusses, die der externe Webserver sieht."
         }
       ]
     },
@@ -666,11 +666,11 @@
           },
           "choice_distractors": [
             {
-              "text": "=SUMME(B2;C2)",
+              "text": "=SUMME(B2; C2)",
               "reason": "Addiert nur die Seiten statt den Satz des Pythagoras anzuwenden."
             },
             {
-              "text": "=PRODUKT(B2;C2)",
+              "text": "=PRODUKT(B2; C2)",
               "reason": "Berechnet den Flächeninhalt statt der Diagonale."
             }
           ]
@@ -795,9 +795,9 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Ab einschließlich 50 € Einkaufswert (in B2) entfallen 4,90 € Versandkosten. Schreibe die passende WENN-Formel und erkläre, warum B2>50 am Grenzwert scheitert.",
-          "concept": "=WENN(B2>=50; 0; 4,90); bei B2>50 bliebe 50 € fälschlich kostenpflichtig.",
+          "concept": "=WENN(B2>=50; 0; 4,90); bei > 50 blieben 50 € fälschlich kostenpflichtig.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-wenn-funktion",
-          "sample_solution": "Die richtige Formel lautet =WENN(B2>=50; 0; 4,90). Genau bei 50 € ist 50 >= 50 wahr, sodass der Dann-Wert 0 ausgegeben wird. Mit >50 wäre 50 > 50 falsch und ein Einkauf von exakt 50 € müsste fälschlich 4,90 € Versand zahlen."
+          "sample_solution": "Die richtige Formel lautet =WENN(B2>=50; 0; 4,90). Genau bei 50 € ist 50 ≥ 50 wahr, sodass der Dann-Wert 0 ausgegeben wird. Mit dem Operator > wäre 50 > 50 falsch und ein Einkauf von exakt 50 € müsste fälschlich 4,90 € Versand zahlen."
         }
       ]
     },
@@ -858,14 +858,14 @@
             "type": "binary_choice",
             "options": [
               "Kreis- und Streifendiagramm",
-              "Linien- und Punktdiagramme"
+              "Säulen- und Balkendiagramme"
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "Linien- und Punktdiagramme",
-              "reason": "Liniendiagramme zeigen zeitliche Verläufe, keine Anteile an 100 %."
+              "text": "Säulen- und Balkendiagramme",
+              "reason": "Säulen- und Balkendiagramme vergleichen Einzelwerte, betonen aber nicht das 100-%-Ganze."
             },
             {
               "text": "Fluss- und Struktogramme",
@@ -875,29 +875,29 @@
         },
         {
           "id": "01M8Z02FY7YBGBAQZGSXD0WWM4",
-          "slug": "ms9-diagramme-waehlen-linie",
+          "slug": "ms9-diagramme-waehlen-balken",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Welcher Diagrammtyp (M9) eignet sich am besten für einen Temperaturverlauf über zwölf Monate?",
-          "concept": "Das Liniendiagramm",
+          "question": "Wann eignet sich ein waagerechtes Balkendiagramm besser als ein Säulendiagramm?",
+          "concept": "Bei langen Kategorienamen",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Das Liniendiagramm",
-              "Das Kreisdiagramm"
+              "Bei langen Kategorienamen",
+              "Bei Summen über 100 Prozent"
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "Das Kreisdiagramm",
-              "reason": "Temperaturen über Monate bilden keine Anteile an einem Ganzen."
+              "text": "Bei Summen über 100 Prozent",
+              "reason": "Verwechselt die Beschriftungsbreite mit der 100-%-Bedingung für Kreisdiagramme."
             },
             {
-              "text": "Das Streifendiagramm",
-              "reason": "Ein 100-%-Streifen bildet keine zeitliche Trendkurve ab."
+              "text": "Bei genau einem Einzelwert",
+              "reason": "Verwechselt den Vergleich mehrerer Kategorien mit einer einzelnen Kennzahl."
             }
           ]
         },
@@ -907,10 +907,10 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 2,
-          "question": "Du hast drei Datensätze: (1) Schulweg-Anteile (Summe 100 %, Fahrrad 25 %), (2) Besucher von 4 Projekträumen mit langen Namen, (3) Temperaturen Mo–Fr. Wähle je den passenden Diagrammtyp und gib den Kreiswinkel für 25 % an.",
-          "concept": "1 Kreis/Streifen (25 % = 90°), 2 Balkendiagramm, 3 Liniendiagramm.",
+          "question": "Du hast zwei Datensätze: (1) Schulweg-Anteile (Summe 100 %, Fahrrad 25 %) und (2) Besucher von 4 Projekträumen mit langen Namen. Wähle je den passenden Diagrammtyp, begründe die 0-Achse und gib den Kreiswinkel für 25 % an.",
+          "concept": "1 Kreis/Streifen (25 % = 90°), 2 Balkendiagramm; Wertachse startet bei 0.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-diagramme-waehlen",
-          "sample_solution": "Für die Schulweg-Anteile passt ein Kreis- oder Streifendiagramm; 25 % entsprechen im Kreis 0,25 · 360° = 90°. Für die langen Raumnamen passt ein waagerechtes Balkendiagramm mit viel Platz für Beschriftungen. Für den Temperaturverlauf von Montag bis Freitag eignet sich ein Liniendiagramm."
+          "sample_solution": "Für die Schulweg-Anteile passt ein Kreis- oder Streifendiagramm; 25 % entsprechen im Kreis 0,25 · 360° = 90°. Für die vier Projekträume mit langen Namen passt ein waagerechtes Balkendiagramm mit Platz für Beschriftungen. Die Wertachse startet bei 0, damit Längenverhältnisse nicht optisch verzerrt werden."
         }
       ]
     },
@@ -960,7 +960,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Was steht beim Methodenaufruf drohneA.sammle() vor und was hinter dem Punkt?",
+          "question": "Was steht beim Methodenaufruf drohne.sammle() vor und was hinter dem Punkt?",
           "concept": "Vor dem Punkt das Objekt, dahinter die Methode",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-objekte-bausteine",
           "fast_check": {
@@ -1361,7 +1361,7 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 2,
-          "question": "In deinem Spiel gewinnt man ab 3 Punkten, aber bei genau 3 Punkten erscheint „Weiter“, negative Eingaben werden addiert und Runde 2 startet mit 4 Punkten. Nenne die drei passenden Korrekturen.",
+          "question": "In deinem Spiel gewinnst du ab 3 Punkten, aber bei genau 3 Punkten erscheint „Weiter“, negative Eingaben werden addiert und Runde 2 startet mit 4 Punkten. Nenne die drei passenden Korrekturen.",
           "concept": "Bedingung auf ≥ 3 ändern, Eingabe < 0 abweisen, Variablen beim Neustart auf 0 setzen.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-9/#lesson=ms9-spiel-testen-optimieren",
           "sample_solution": "Erstens änderst du die Gewinnbedingung von punkte > 3 auf punkte ≥ 3, damit der Grenzwert 3 gewinnt. Zweitens ergänzt du eine Eingabeprüfung, die negative Werte mit einer klaren Meldung abweist. Drittens setzt du in einer Teilmethode spielZuruecksetzen() die Variable punkte vor jeder neuen Runde auf 0 zurück und wiederholst alle drei Tests."

@@ -62,6 +62,11 @@ for (const track of ["R", "M"]) {
   const contents = coverage.contents.filter((row) => row.track === track);
   const covered = new Set([...rows.flatMap((row) => row.lessons), ...coverage.optional_lessons]);
   assert.deepEqual(covered, ids, `${track}9 coverage links all lessons exactly by id`);
+  const validStatuses = new Set(["implemented", "supported"]);
+  for (const row of rows) {
+    assert.ok(validStatuses.has(row.status), `${track}9 LB ${row.lb}: invalid status ${row.status}`);
+    assert.ok(typeof row.evidence === "string" && row.evidence.trim().length > 0, `${track}9 LB ${row.lb}: missing evidence`);
+  }
   for (const row of [...rows, ...contents]) {
     assert.ok(row.lessons.length > 0, `${track}9 LB ${row.lb}: empty lesson mapping`);
     for (const id of row.lessons) assert.ok(ids.has(id), `${track}9 LB ${row.lb}: unknown lesson ${id}`);

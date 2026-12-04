@@ -56,11 +56,25 @@ describe("LehrplanPLUS Informatik R9 and M9", () => {
       expect(new Set(lesson.quiz.options).size).toBe(3);
       expect(lesson.quiz.explanation.length).toBeGreaterThan(40);
       expect([...quizOrder(lesson)].sort((a, b) => a - b)).toEqual([0, 1, 2]);
-      // Strip inline <code> blocks (IPv4 dotted notation, URLs, formulas) before checking German decimal comma & minus conventions.
-      const proseOnly = lesson.explanationHtml
-        .replace(/<code>[\s\S]*?<\/code>/g, " ")
-        .replace(/<[^>]+>/g, " ");
-      expect(proseOnly, lesson.id).not.toMatch(/\d\.\d|(^|[\s(:=>])-\d/);
+      // Strip inline <code> blocks and dotted IPv4 literals before checking German decimal comma & minus conventions.
+      const cleanProse = (raw: string) =>
+        raw
+          .replace(/<code>[\s\S]*?<\/code>/g, " ")
+          .replace(/<[^>]+>/g, " ")
+          .replace(/\b\d{1,3}(?:\.\d{1,3}){2,3}\b/g, " ");
+      const proseTexts = [
+        lesson.explanationHtml,
+        lesson.quiz.question,
+        ...lesson.quiz.options,
+        lesson.quiz.explanation,
+        ...lesson.formulas.flatMap((f) => [f.name, f.html, f.quantities]),
+        lesson.lab.title,
+        lesson.lab.intro,
+        ...lesson.lab.goals.map((g) => g.text),
+      ];
+      for (const text of proseTexts) {
+        expect(cleanProse(text), lesson.id).not.toMatch(/\d\.\d|(^|[\s(:=>])-\d/);
+      }
 
       const fig = FIGURES[lesson.figureId];
       expect(fig, `${lesson.id}: figureId ${lesson.figureId}`).toBeDefined();
@@ -69,6 +83,7 @@ describe("LehrplanPLUS Informatik R9 and M9", () => {
       expect(markup).toContain("<svg");
       expect(markup).not.toMatch(/NaN|undefined|Infinity/);
       expect([...markup.matchAll(/data-part="/g)]).toHaveLength(3);
+      expect(cleanProse(fig.defaultPartInfo), lesson.figureId).not.toMatch(/\d\.\d|(^|[\s(:=>])-\d/);
     }
     expect(usedFigures.size).toBe(Object.keys(FIGURES).length);
   });
@@ -80,6 +95,9 @@ describe("LehrplanPLUS Informatik R9 and M9", () => {
       const contents = coverage.contents.filter((row) => row.track === track);
       expect(rows).toHaveLength(7);
       expect(contents).toHaveLength(7);
+      expect(rows.filter((row) => row.status === "implemented")).toHaveLength(4);
+      expect(rows.filter((row) => row.status === "supported")).toHaveLength(3);
+      for (const row of rows) expect(["implemented", "supported"]).toContain(row.status);
       for (const [index, lb] of MODULES.entries()) {
         expect(rows.filter((row) => row.lb === lb)).toHaveLength([3, 2, 2][index]);
         expect(contents.filter((row) => row.lb === lb)).toHaveLength([3, 2, 2][index]);
@@ -149,7 +167,7 @@ const witnesses: Record<(typeof LESSON_IDS)[number], Move[]> = {
     [{ szenario: 2, wert: 40, op: 1 }],
   ],
   "ms9-diagramme-waehlen": [
-    [{ datensatz: 0, typ: 3, wert1: 50 }],
+    [{ datensatz: 0, typ: 3, radAnteil: 50 }],
     [{ datensatz: 1, typ: 4 }],
     [{ datensatz: 2, typ: 1 }],
   ],
@@ -234,10 +252,34 @@ describe("Live inline-SVG workshops", () => {
       operate("ms9-url-dns-http-https", [{ proto: 1, seite: 1, mitleser: 1 }, "run"]).drawing,
     ).toContain("Zertifikat geprüft");
 
-    // Proportional 50% = 180° in pie chart
+    // Spreadsheet function cells cleanly separated: D2 (PRODUKT), D5 (SUMME), D6 (QUOTIENT/RUNDEN)
+    expect(operate("ms9-tabellen-funktionen", [{ fn: 1 }]).readouts.formel).toBe("D2: =PRODUKT(B2; C2)");
+    expect(operate("ms9-tabellen-funktionen", [{ fn: 0 }]).readouts.formel).toBe("D5: =SUMME(D2:D4)");
+    expect(operate("ms9-tabellen-funktionen", [{ fn: 2 }]).readouts.formel).toBe("D6: =QUOTIENT(D5; 10)");
+    expect(operate("ms9-tabellen-funktionen", [{ fn: 3 }]).readouts.formel).toBe("D6: =RUNDEN(D5/3; 2)");
+
+    // Discount model states decimal percent-format storage ($C$1 = 0,25) consistently with =B2*(1-$C$1)
+    const discount = operate("ms9-prozent-haeufigkeit-geometrie", [{ modell: 0, preis: 80, rabatt: 25 }]);
+    expect(discount.readouts.hauptwert).toBe("60 €");
+    expect(discount.readouts.zusatz).toContain("$C$1 = 0,25");
+    expect(discount.drawing).toContain("$C$1=0,25 (25 %)");
+
+    // Survey strip uses identical 1-decimal precision as formula bar (8/2/6 => 50 % · 12,5 % · 37,5 %, never 101 %)
+    const survey = operate("ms9-prozent-haeufigkeit-geometrie", [{ modell: 1, stimmenA: 8, stimmenB: 2 }]);
+    expect(survey.reached.map((g) => g.id)).toContain("haeufigkeit-50");
+    expect(survey.drawing).toContain(">A: 50 %<");
+    expect(survey.drawing).toContain(">12,5 %<");
+    expect(survey.drawing).toContain(">C: 37,5 %<");
+    expect(survey.drawing).not.toContain(">B: 13 %<");
+    expect(survey.drawing).not.toContain(">C: 38 %<");
+
+    // Proportional 50% = 180° in pie chart AND 1:1 temperature slider without scaling mismatch
     expect(
-      operate("ms9-diagramme-waehlen", [{ datensatz: 0, typ: 3, wert1: 50 }]).readouts.kennzahl,
+      operate("ms9-diagramme-waehlen", [{ datensatz: 0, typ: 3, radAnteil: 50 }]).readouts.kennzahl,
     ).toContain("180°");
+    const temp = operate("ms9-diagramme-waehlen", [{ datensatz: 1, typ: 4, tempMo: 25 }]);
+    expect(temp.readouts.kennzahl).toBe("Mo: 25 °C");
+    expect(temp.drawing).toContain(">25°C<");
 
     // WENN boundary > vs >=
     expect(operate("ms9-wenn-funktion", [{ szenario: 1, wert: 12, op: 0 }]).readouts.ausgabe).toBe(

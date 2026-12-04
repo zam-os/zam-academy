@@ -311,7 +311,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
-# Informatik 9 Mittelschule: cd informatik-mittelschule-9 (dev server on :5332)
+# Informatik 9 Mittelschule: cd informatik-mittelschule-9 (dev server on :5333)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
 # Grade 8 Biology Gymnasium: cd biologie-gymnasium-8 (dev server on :5313)
 # Geography 7 Gymnasium: cd geographie-gymnasium-7 (dev server on :5274)
