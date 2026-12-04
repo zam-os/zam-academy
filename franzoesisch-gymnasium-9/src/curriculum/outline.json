@@ -1,0 +1,104 @@
+{
+	"checked": "2026-12-04",
+	"stages": [
+		{
+			"id": "f1-avenir",
+			"title": "Projets, avenir et métiers",
+			"subtitle": "Futur simple, neue Verben, Traumjob, Praktikum und Vortrag",
+			"icon": "→",
+			"hue": 205
+		},
+		{
+			"id": "f1-hypotheses",
+			"title": "Si … alors : conditions et conseils",
+			"subtitle": "Conditionnel présent/passé, si-Sätze I–III, Ratschläge und Alltag",
+			"icon": "?",
+			"hue": 275
+		},
+		{
+			"id": "f1-precision",
+			"title": "Éviter les répétitions et préciser",
+			"subtitle": "Adverbialpronomen y/en, Indefinita und Diagramme",
+			"icon": "⇄",
+			"hue": 335
+		},
+		{
+			"id": "f1-societe",
+			"title": "Jeunes, débats et vie sociale",
+			"subtitle": "Hörtexte, Lebensstil, Meinung, Rollen und Konnektoren",
+			"icon": "💬",
+			"hue": 28
+		},
+		{
+			"id": "f1-suisse-histoire",
+			"title": "Suisse, Versailles et 22 janvier",
+			"subtitle": "Westschweiz, Versailles & Loire, 22. Januar und Aktualität",
+			"icon": "◈",
+			"hue": 150
+		},
+		{
+			"id": "f1-textes-methodes",
+			"title": "Romans, vlogs, presse et méthodes",
+			"subtitle": "Jugendliteratur, Monologe, Vlogs, Sprachmittlung und Wörterbuch",
+			"icon": "▤",
+			"hue": 235
+		}
+	],
+	"sources": [
+		{
+			"id": "lp-f1",
+			"label": "ISB · Französisch 9 (1. Fremdsprache), Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/1-fremdsprache"
+		},
+		{
+			"id": "dfjw-prog",
+			"label": "DFJW · Programme, Aus- und Fortbildungen",
+			"url": "https://www.dfjw.org/programme-aus-und-fortbildungen"
+		},
+		{
+			"id": "dfjw-histoire",
+			"label": "DFJW · Geschichte des Deutsch-Französischen Jugendwerks",
+			"url": "https://www.dfjw.org/institution/die-geschichte-des-deutsch-franzoesischen-jugendwerks"
+		},
+		{
+			"id": "suisse-ch",
+			"label": "ch.ch · Informations officielles des autorités suisses",
+			"url": "https://www.ch.ch/fr/"
+		},
+		{
+			"id": "suisse-bfs",
+			"label": "Portail Statistique Suisse · Langues",
+			"url": "https://statistik.admin.ch/fr/themes/population/langues"
+		},
+		{
+			"id": "versailles-histoire",
+			"label": "Château de Versailles · L’histoire",
+			"url": "https://www.chateauversailles.fr/decouvrir/histoire"
+		},
+		{
+			"id": "chambord",
+			"label": "Château de Chambord · Site officiel",
+			"url": "https://www.chambord.org/"
+		},
+		{
+			"id": "chenonceau",
+			"label": "Château de Chenonceau · Site officiel",
+			"url": "https://www.chenonceau.com/"
+		},
+		{
+			"id": "eu-fr",
+			"label": "Europäische Union · Frankreich – EU-Land",
+			"url": "https://european-union.europa.eu/principles-countries-history/eu-countries/france_de"
+		},
+		{
+			"id": "fete-musique",
+			"label": "Ministère de la Culture · Fête de la musique",
+			"url": "https://fetedelamusique.culture.gouv.fr/"
+		},
+		{
+			"id": "letour",
+			"label": "Tour de France · Site officiel",
+			"url": "https://www.letour.fr/fr"
+		}
+	]
+}
