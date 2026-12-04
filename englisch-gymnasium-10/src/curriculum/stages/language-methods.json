@@ -37,7 +37,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Replace the underlined words with a phrasal verb: (a) She stopped smoking. (b) He searched for the word in the dictionary. (c) They rejected the offer.",
+				"prompt": "Replace the bracketed words with a phrasal verb: (a) She [stopped] smoking. (b) He [searched for] the word in the dictionary. (c) They [rejected] the offer.",
 				"model": "(a) She gave up smoking. (b) He looked the word up. (c) They turned down the offer.",
 				"criteria": [
 					"Give up, look up und turn down sind korrekt verwendet.",
@@ -85,7 +85,7 @@
 			"Weitere Stolpersteine: Handy ist im Englischen praktisch, das Mobiltelefon heißt mobile phone. Gift heißt Geschenk, nicht Gift (das ist poison). Rat heißt Ratte, nicht Rat (das ist advice). Solche Wörter führen leicht zu Missverständnissen, weil das Deutsche eine andere Bedeutung nahelegt.",
 			"Prüfe bei jedem ähnlich klingenden Wort die Bedeutung im Kontext und im Wörterbuch. Lerne false friends als Paare mit der richtigen Übersetzung, damit du sie in eigenen Texten vermeidest."
 		],
-		"material": "The actual cost was higher than expected, not the current cost. She became a teacher, she did not become a book. The chef cooked dinner, while the boss signed the contract. My phone is handy, but in English a mobile phone is not called a handy. The gift was a present, not poison. Be careful with false friends.",
+		"material": "The actual cost was higher than expected, not the current cost. She became a teacher; become means werden, while bekommen is get or receive. The chef cooked dinner, while the boss signed the contract. My phone is handy, but in English a mobile phone is not called a handy. The gift was a present, not poison. Be careful with false friends.",
 		"materialLabel": "Originaler Übungstext zu false friends",
 		"materialLanguage": "en",
 		"quiz": {
@@ -234,7 +234,7 @@
 			"Die Satzmelodie (intonation) steigt oft bei Ja/Nein-Fragen und fällt bei Aussagesätzen und W-Fragen. Bewusste Pausen gliedern längere Äußerungen und geben dem Publikum Zeit. Betonung hebt das Wichtigste hervor: I did not say THAT kann je nach Betonung Verschiedenes bedeuten.",
 			"Übe mit einem Partner oder einer installierten Stimme: Markiere Betonung und Pausen in einem Skript, sprich es laut und vergleiche. Die App nimmt nichts auf und bewertet keine Flüssigkeit; sie hilft dir, die Muster zu erkennen."
 		],
-		"material": "Mark the stress: The MARket Opens at NINE. Pause after sense groups: After the meeting, / we walked to the river. Rising for a yes/no question: Are you COMing? Falling for a statement: We are LEAVing. Stress changes meaning: I did not SAY that (someone else did) versus I did not say THAT (I said something else).",
+		"material": "Mark the stress: The MARket OPENS at NINE. Pause after sense groups: After the meeting, / we walked to the river. Rising for a yes/no question: Are you COMing? Falling for a statement: We are LEAVing. Stress changes meaning: SHE did not say that (someone else did), She did not SAY that (she wrote it), versus She did not say THAT (she said something else).",
 		"materialLabel": "Originaler Übungstext zu Betonung, Pausen und Satzmelodie",
 		"materialLanguage": "en",
 		"quiz": {
@@ -260,7 +260,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Mark stress and pauses in this sentence and say it aloud: 'After the meeting we walked to the river and talked about the plan.' Write your marked version.",
+				"prompt": "Mark stress and pauses in this sentence and say it aloud: ’After the meeting we walked to the river and talked about the plan.’ Write your marked version.",
 				"model": "After the MEEting / we WALKED to the RIver / and TALKED about the PLAN. Content words stressed, pauses after sense groups, falling melody at the end.",
 				"criteria": [
 					"Inhaltswörter sind als betont markiert.",

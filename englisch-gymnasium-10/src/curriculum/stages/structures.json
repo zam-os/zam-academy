@@ -230,7 +230,7 @@
 		],
 		"paragraphs": [
 			"Das Passiv bildet du mit einer Form von be + 3. Verbform: The bridge is repaired (present), The bridge was repaired (past), The bridge has been repaired (perfect), The bridge is being repaired (progressive). Das Objekt des Aktivsatzes wird zum Subjekt des Passivsatzes.",
-			"Das Passiv rückt die Handlung oder das Ergebnis in den Vordergrund. Den Handelnden kannst du mit by nennen (was signed by Jefferson) oder weglassen, wenn er unwichtig oder unbekannt ist. In Berichten und historischen Texten ist das Passiv deshalb häufig.",
+			"Das Passiv rückt die Handlung oder das Ergebnis in den Vordergrund. Den Handelnden kannst du mit by nennen (was written by Jefferson) oder weglassen, wenn er unwichtig oder unbekannt ist. In Berichten und historischen Texten ist das Passiv deshalb häufig.",
 			"Prüfe: Ist wichtig, WAS getan wurde, nicht WER es tat? Dann passt das Passiv. Achte auf die richtige be-Form für die Zeitstufe und auf die 3. Verbform."
 		],
 		"material": "The Declaration of Independence was signed in 1776. It was written mainly by Thomas Jefferson. Today it is kept in the National Archives. Millions of copies have been printed. The document is studied in schools around the world. Right now a new exhibit is being prepared for visitors.",
@@ -387,7 +387,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Write three conditionals about a historical turning point: one type II, one type III and one mixed form. Explain in one sentence what each implies.",
-				"model": "If the boycott failed, segregation would last longer (type II, unreal present). If Parks had not refused, the boycott might not have started (type III, unreal past). If leaders had acted sooner, fewer people would suffer today (mixed, past condition with present result).",
+				"model": "If I were a historian, I would study these years (type II, unreal present). If the boycott had failed, segregation would have lasted longer (type III, unreal past). If Parks had not refused, the boycott might not have started (type III, unreal past). If leaders had acted sooner, fewer people would suffer today (mixed, past condition with present result).",
 				"criteria": [
 					"Typ II, Typ III und eine Mischform kommen vor.",
 					"Die Formen sind korrekt gebildet.",
@@ -449,7 +449,7 @@
 		],
 		"paragraphs": [
 			"Nach einem Einleitungswort in der Vergangenheit (said, told, asked) rückt die Zeitform meist eine Stufe zurück: present → past, past → past perfect, will → would. Pronomen sowie Orts- und Zeitangaben ändern sich je nach Blickwinkel: I → she, here → there, today → that day, yesterday → the day before.",
-			"Fragen werden mit if/whether (Ja/Nein-Fragen) oder dem Fragewort eingeleitet und stehen in Aussagesatz-Wortstellung: She asked whether I liked the song. He asked where I lived. Aufforderungen nutzt du mit tell/ask + Person + (not) to: He told me not to touch it.",
+			"Fragen werden mit if/whether (Ja/Nein-Fragen) oder dem Fragewort eingeleitet und stehen in Aussagesatz-Wortstellung: She asked whether I liked the song. He asked where I lived. Aufforderungen gibst du mit tell/ask + Person + (not) to: He told me not to touch it.",
 			"Gilt die Aussage noch immer, ist auch die ursprüngliche Zeitform möglich: She said that the earth moves around the sun. Prüfe also, ob der Inhalt noch aktuell ist."
 		],
 		"material": "The guide said that the castle had been built in the twelfth century. She told us that we should not touch the stones. A visitor asked whether the tour was free. Another asked where the exhibition started. The guide explained that it had opened that morning and that it would close at five.",
@@ -457,13 +457,13 @@
 		"materialLanguage": "en",
 		"quiz": {
 			"optionLanguage": "en",
-			"question": "Report: She said, 'I am tired today.'",
+			"question": "Report: She said, ’I am tired today.’",
 			"answer": "She said that she was tired that day.",
 			"wrong": [
-				"She said that she is tired today.",
+				"She said that she was tired today.",
 				"She said that I was tired that day."
 			],
-			"explanation": "Backshift am → was, Pronomen I → she, Zeitangabe today → that day. Die andere Version verschiebt das Pronomen falsch."
+			"explanation": "Backshift am → was, Pronomen I → she, Zeitangabe today → that day. Eine Fehlwahl verschiebt das Pronomen falsch (I statt she), die andere behält today statt that day."
 		},
 		"takeaway": "Indirekte Rede: Zeitform eine Stufe zurück, Pronomen und Orts-/Zeitangaben anpassen. Fragen mit if/whether oder Fragewort + Aussagesatz-Wortstellung; Aufforderungen mit tell/ask + Person + (not) to.",
 		"practice": [
@@ -486,7 +486,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Report: (a) 'I am tired today,' she said. (b) 'Do you like the song?' he asked. (c) 'Do not touch the stones,' the guide told us.",
+				"prompt": "Report: (a) ’I am tired today,’ she said. (b) ’Do you like the song?’ he asked. (c) ’Do not touch the stones,’ the guide told us.",
 				"model": "(a) She said that she was tired that day. (b) He asked whether I liked the song. (c) The guide told us not to touch the stones.",
 				"criteria": [
 					"Die Zeitform ist korrekt zurückverschoben.",
@@ -522,7 +522,7 @@
 					},
 					{
 						"id": "pronoun",
-						"label": "Shift pronouns",
+						"label": "Shift pronouns & time",
 						"note": "Pronomen sowie Orts- und Zeitangaben passen sich dem Blickwinkel an."
 					}
 				]
@@ -649,8 +649,8 @@
 				},
 				{
 					"answer": "irregular",
-					"label": "He plays well.",
-					"explanation": "Well ist das Adverb zu good und beschreibt die Handlung."
+					"label": "good → well, nicht goodly",
+					"explanation": "Good ist ein Adjektiv, well das unregelmäßige Adverb; eine Form goodly gibt es nicht."
 				}
 			]
 		}

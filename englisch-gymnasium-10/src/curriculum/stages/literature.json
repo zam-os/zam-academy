@@ -32,7 +32,7 @@
 				"feedback": "Ein Lesetagebuch (reading journal) hält Figuren, Wendepunkte und Fragen fest."
 			},
 			{
-				"prompt": "The narrator's point of view is called the narrative ___. (Nomen: Perspektive)",
+				"prompt": "The narrator’s point of view is called the narrative ___. (Nomen: Perspektive)",
 				"answers": ["perspective"],
 				"feedback": "Die narrative perspective ist die Erzählperspektive."
 			}
@@ -51,7 +51,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Choose a twentieth- or twenty-first-century novel for your Ganzschrift. Write a reading plan (sections, journal questions) and explain in two sentences why the novel interests you and what historical question it raises.",
-				"model": "I choose a young-adult novel about migration. Plan: read three sections a week, note the narrator's changing view of home, and track the family's decisions. Journal question: what does the protagonist learn about belonging? The novel interests me because it asks how a new country changes identity, a question of our globalised time.",
+				"model": "I choose a young-adult novel about migration. Plan: read three sections a week, note the narrator’s changing view of home, and track the family’s decisions. Journal question: what does the protagonist learn about belonging? The novel interests me because it asks how a new country changes identity, a question of our globalised time.",
 				"criteria": [
 					"Ein Roman des 20./21. Jahrhunderts ist gewählt.",
 					"Ein Leseplan mit Tagebuchfragen ist erstellt.",
@@ -88,7 +88,7 @@
 			"Deute Kurzformen, indem du fragst: Was ist der Wendepunkt, welche Stimmung herrscht, was will der Text nahelegen? Belege deine Deutung mit Zitaten. Bei der urban legend prüfe zusätzlich: Welche Ängste oder Werte spiegelt sie, und warum wird sie geglaubt?",
 			"Kurzformen wirken unmittelbar emotional. Äußere deine Gedanken und Gefühle spontan und reflektiere sie dann. Vergleiche die Formen: Die short story deutet, die Fabel belehrt, die urban legend verbreitet eine Botschaft – oft eine Warnung."
 		],
-		"material": "Short story: The lighthouse keeper found a bottle with a note that said only, still waiting. He looked at the sea and understood. Fable: A fox praised a crow’s voice until the crow sang and dropped its cheese. Urban legend: People share a story of a stranger who left a warning on a parked car; it spreads because it feels true, though no source is ever named.",
+		"material": "Short story: The lighthouse keeper found a bottle with a note that said only, ‘still waiting’. He looked at the sea and understood. Fable: A fox praised a crow’s voice until the crow sang and dropped its cheese. Urban legend: People share a story of a stranger who left a warning on a parked car; it spreads because it feels true, though no source is ever named.",
 		"materialLabel": "Originale Kurzformen: short story, Fabel und urban legend (Übungstexte)",
 		"materialLanguage": "en",
 		"quiz": {
@@ -118,7 +118,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Identify the form of each text (short story, fable, urban legend) and give its message or turning point in one sentence.",
-				"model": "The bottle note is a short story; its turning point is the keeper's quiet understanding. The fox and crow is a fable; its moral is that flattery can cost you. The car warning is an urban legend; it spreads a warning without a source.",
+				"model": "The bottle note is a short story; its turning point is the keeper’s quiet understanding. The fox and crow is a fable; its moral is that flattery can cost you. The car warning is an urban legend; it spreads a warning without a source.",
 				"criteria": [
 					"Alle drei Formen sind korrekt zugeordnet.",
 					"Wendepunkt oder Botschaft ist jeweils genannt.",
@@ -328,7 +328,7 @@
 			"answer": "Movement, tone and setting, showing how a character speaks or behaves.",
 			"wrong": [
 				"Only the spoken dialogue.",
-				"The author's biography."
+				"The author’s biography."
 			],
 			"explanation": "Regieanweisungen beschreiben Bewegung, Ton und Ausstattung und zeigen, wie eine Figur spricht oder sich verhält. Sie sind Teil der Bedeutung."
 		},
@@ -358,8 +358,8 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "Continue the scene with 4–6 lines of dialogue and two stage directions, taking one assigned role. Keep the conflict alive and show the character's motivation.",
-				"model": "MAYA (steadying her voice): Tell me what you are trying to do. TOM (finally meeting her eyes): Stay. But I do not know how. (The rain softens.) MAYA (taking his hand): Then we learn. The directions move the scene from distance to a fragile connection.",
+				"prompt": "Continue the scene with 4–6 lines of dialogue and two stage directions, taking one assigned role. Keep the conflict alive and show the character’s motivation.",
+				"model": "MAYA (steadying her voice): Tell me what you are trying to do. TOM (finally meeting her eyes): Stay. But I do not know how. (The rain softens.) MAYA (taking his hand): Then we learn. TOM (holding her hand): Together. The directions move the scene from distance to a fragile connection.",
 				"criteria": [
 					"Dialog und zwei Regieanweisungen sind geschrieben.",
 					"Eine Rolle ist mit Motivation ausgestaltet.",

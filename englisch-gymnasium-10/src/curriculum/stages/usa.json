@@ -51,7 +51,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Explain to a younger pupil why abolishing slavery was important but not the end of inequality, in 4–5 sentences. Use at least two historical terms.",
-				"model": "The Thirteenth Amendment ended legal slavery in 1865, which was a huge step for human dignity. But former enslaved people still faced segregation and unequal laws for decades. The Civil War had freed them, yet freedom did not mean equal rights. That is why the Civil Rights Movement later fought for voting rights and equal treatment.",
+				"model": "The Thirteenth Amendment ended legal slavery in 1865, which was a huge step for human dignity. But formerly enslaved people still faced segregation and unequal laws for decades. The Civil War had freed them, yet freedom did not mean equal rights. That is why the Civil Rights Movement later fought for voting rights and equal treatment.",
 				"criteria": [
 					"Die Bedeutung der Abschaffung ist erklärt.",
 					"Die fortbestehende Ungleichheit ist benannt.",
@@ -115,7 +115,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Order these milestones and add one sentence each: Montgomery Bus Boycott, March on Washington, Civil Rights Act, Voting Rights Act.",
-				"model": "1955 Montgomery Bus Boycott began after Rosa Parks refused to move. 1963 the March on Washington heard King's I Have a Dream speech. 1964 the Civil Rights Act banned segregation in public places. 1965 the Voting Rights Act protected the right to vote.",
+				"model": "1955 Montgomery Bus Boycott began after Rosa Parks refused to move. 1963 the March on Washington heard King’s I Have a Dream speech. 1964 the Civil Rights Act banned segregation in public places. 1965 the Voting Rights Act protected the right to vote.",
 				"criteria": [
 					"Die vier Meilensteine stehen in der richtigen Reihenfolge.",
 					"Die Jahreszahlen sind korrekt.",
@@ -167,7 +167,7 @@
 		"materialLanguage": "en",
 		"quiz": {
 			"optionLanguage": "en",
-			"question": "What was Martin Luther King Jr.'s main approach?",
+			"question": "What was Martin Luther King Jr.’s main approach?",
 			"answer": "Non-violent civil disobedience and integration.",
 			"wrong": [
 				"Armed revolution.",
@@ -239,7 +239,7 @@
 			"Wichtige Stilmittel: Anapher (Wiederholung am Satzanfang, „I have a dream …“), Metapher (bildlicher Vergleich ohne like/as), Antithese (Gegensatz in parallelem Bau), Tricolon (Dreierfigur) und rhetorische Frage. Kings Rede nutzt die Anapher, um eine emotionale Steigerung aufzubauen und die Kernbotschaft zu verstärken.",
 			"Analysiere in drei Schritten: Einleitung (Sprecher, Anlass, Datum, Publikum, These), Hauptteil (Argumentationsgang, Stilmittel mit Zitat und Wirkung) und Schluss (Bewertung der Gesamtwirkung). Die goldene Formel lautet: Zitat → Benennung des Mittels → Funktion und Wirkung."
 		],
-		"material": "In his 1963 speech Martin Luther King Jr. repeats I have a dream at the start of successive sentences. This anaphora builds an emotional crescendo. He calls the Declaration a promissory note, a metaphor for a promise not yet kept. He contrasts the sweltering summer of discontent with an invigorating autumn of freedom, an antithesis. The speech appeals to shared values (pathos), to the founding promise (logos) and to his moral authority (ethos).",
+		"material": "In his 1963 speech Martin Luther King Jr. repeats I have a dream at the start of successive sentences. He calls the Declaration a promissory note for a promise not yet kept. He contrasts the sweltering summer of discontent with an invigorating autumn of freedom. The repetition builds an emotional crescendo (pathos); the argument rests on the founding promise (logos) and on his moral authority and shared values (ethos).",
 		"materialLabel": "Originaler Analyse-Übungstext mit kurzen Zitaten aus Kings Rede",
 		"materialLanguage": "en",
 		"quiz": {
@@ -260,7 +260,7 @@
 				"feedback": "Die Wiederholung am Satzanfang ist eine Anapher (anaphora)."
 			},
 			{
-				"prompt": "An appeal to the audience's emotions is called ___. (griechischer Begriff)",
+				"prompt": "An appeal to the audience’s emotions is called ___. (griechischer Begriff)",
 				"answers": ["pathos"],
 				"feedback": "Pathos ist die Ansprache der Gefühle; Ethos die Glaubwürdigkeit, Logos die Argumentation."
 			}
@@ -367,7 +367,7 @@
 				"caption": "Ideal, Wirklichkeit oder Identitätsmodell?",
 				"pieces": [
 					{ "id": "ideal", "label": "The ideal", "note": "Aufstieg durch harte Arbeit, unabhängig von der Herkunft (from rags to riches)." },
-					{ "id": "reality", "label": "Today's debate", "note": "Einkommensunterschiede und Kosten stellen die Erreichbarkeit in Frage." },
+					{ "id": "reality", "label": "Today’s debate", "note": "Einkommensunterschiede und Kosten stellen die Erreichbarkeit in Frage." },
 					{ "id": "identity", "label": "Identity models", "note": "Melting Pot (Verschmelzung) und Salad Bowl (Nebeneinander) deuten Vielfalt." }
 				]
 			},
@@ -417,7 +417,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Describe two political consequences of the Civil Rights Movement and one ongoing problem today, in 4 sentences.",
-				"model": "The movement led to legal equal rights and the Voting Rights Act. It also opened the path for greater political participation, shown by Barack Obama's election in 2008. Yet inequalities in income and justice remain. Black Lives Matter continues to demand equal treatment today.",
+				"model": "The movement led to legal equal rights and the Voting Rights Act. It also opened the path for greater political participation, shown by Barack Obama’s election in 2008. Yet inequalities in income and justice remain. Black Lives Matter continues to demand equal treatment today.",
 				"criteria": [
 					"Zwei politische Folgen sind genannt.",
 					"Ein bleibendes Problem ist benannt.",

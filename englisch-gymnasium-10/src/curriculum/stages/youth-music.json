@@ -41,7 +41,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Compare two youth cultures (one past, one today) in 4 sentences: their music or media, their values and one gender-related change.",
-				"model": "The 1960s hippies valued peace and community and protested against war. Today's youth use social networks to connect and campaign. Both question authority, but today's tools are digital. Gender roles are discussed more openly now than in the 1960s.",
+				"model": "The 1960s hippies valued peace and community and protested against war. Today’s youth use social networks to connect and campaign. Both question authority, but today’s tools are digital. Gender roles are discussed more openly now than in the 1960s.",
 				"criteria": [
 					"Eine vergangene und eine heutige Jugendkultur sind verglichen.",
 					"Musik/Medien und Werte sind benannt.",
@@ -84,11 +84,11 @@
 		"bindings": ["3", "5"],
 		"sourceIds": ["lp", "rockhall", "civil-rights-museum"],
 		"paragraphs": [
-			"Black Music ist tief mit der Geschichte der African Americans verbunden. Ihre Wurzeln liegen in Work Songs und Spirituals der Versklavten. Ende des 19. Jahrhunderts entstand im Süden der Blues, aus dem sich Gospel und Jazz entwickelten. Jazz wurde in New Orleans geboren und prägte die Musik des 20. Jahrhunderts.",
+			"Black Music ist tief mit der Geschichte der African Americans verbunden. Ihre Wurzeln liegen in Work Songs und Spirituals der Versklavten. Ende des 19. Jahrhunderts entstand im Süden der Blues; Gospel wächst aus Spirituals und Kirchenliedern, und Jazz nimmt den Blues als eine Quelle unter mehreren. Jazz wurde in New Orleans geboren und prägte die Musik des 20. Jahrhunderts.",
 			"Soul verband in den 1950er- und 1960er-Jahren Gospel mit Rhythm and Blues und wurde zum Soundtrack des Civil Rights Movement. Hip-Hop entstand in den 1970er-Jahren in der Bronx in New York und gab marginalisierten Jugendlichen eine Stimme. Jede dieser Formen trägt soziale Erfahrung und Protest in sich.",
 			"Musik ist also nicht nur Unterhaltung, sondern ein Spiegel der Gesellschaft. Ordne die Formen auf einer Zeitlinie ein und erkenne, wie Black Music Geschichte, Identität und Widerstand ausdrückt."
 		],
-		"material": "Black Music is rooted in the work songs and spirituals of enslaved people. In the late nineteenth century the blues emerged in the South, leading to gospel and jazz. Jazz was born in New Orleans. Soul blended gospel with rhythm and blues in the 1950s and 1960s and became a soundtrack of the Civil Rights Movement. Hip-hop began in the 1970s in the Bronx, New York, giving marginalised youth a voice.",
+		"material": "Black Music is rooted in the work songs and spirituals of enslaved people. In the late nineteenth century the blues emerged in the South; gospel grows from spirituals and church songs, and jazz takes the blues as one source among several. Jazz was born in New Orleans. Soul blended gospel with rhythm and blues in the 1950s and 1960s and became a soundtrack of the Civil Rights Movement. Hip-hop began in the 1970s in the Bronx, New York, giving marginalised youth a voice.",
 		"materialLabel": "Originaler Übungstext zu Black Music im gesellschaftlichen Kontext",
 		"materialLanguage": "en",
 		"quiz": {
@@ -202,7 +202,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Why does punk still influence youth culture today? Argue in 5 sentences, linking its rebellion and DIY idea to a current example.",
-				"model": "Punk's DIY idea lives on whenever young people create their own media. Today anyone can publish music or zines online without a label. Its rebellious attitude still inspires protest against injustice. The raw sound influences modern genres. So punk remains a model for self-made, critical youth culture.",
+				"model": "Punk’s DIY idea lives on whenever young people create their own media. Today anyone can publish music or zines online without a label. Its rebellious attitude still inspires protest against injustice. The raw sound influences modern genres. So punk remains a model for self-made, critical youth culture.",
 				"criteria": [
 					"Die bleibende Wirkung des Punk ist erklärt.",
 					"Rebellion und DIY sind mit einem heutigen Beispiel verbunden.",
@@ -268,7 +268,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Rewrite this informal message in formal register: 'Hey, wanna know if the trip is still on? Cheers.' Then label the register of each version.",
+				"prompt": "Rewrite this informal message in formal register: ’Hey, wanna know if the trip is still on? Cheers.’ Then label the register of each version.",
 				"model": "Informal: Hey, wanna know if the trip is still on? Cheers. Formal: Dear Sir or Madam, I am writing to ask whether the trip is still scheduled. Yours faithfully.",
 				"criteria": [
 					"Die formelle Version vermeidet Kurzformen und Umgangssprache.",
@@ -278,7 +278,7 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "Explain in 5 sentences why a social variety like AAVE is not 'wrong English', and why register still matters in different situations.",
+				"prompt": "Explain in 5 sentences why a social variety like AAVE is not ’wrong English’, and why register still matters in different situations.",
 				"model": "AAVE follows its own consistent grammatical rules, so it is a variety, not an error. Judging it as wrong reflects prejudice, not linguistics. Different varieties carry identity and history. Register still matters because a job application and a chat have different expectations. Choosing the right register shows awareness, not that one variety is better.",
 				"criteria": [
 					"AAVE ist als regelhafte Varietät erklärt.",

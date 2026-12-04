@@ -16,7 +16,7 @@
 		"paragraphs": [
 			"Schottland liegt im Norden der Insel Großbritannien. Man unterscheidet grob die Highlands im Norden und Nordwesten, die Central Lowlands in der Mitte und die Southern Uplands im Süden. Die meisten Menschen leben in den Central Lowlands, wo auch Glasgow und Edinburgh liegen.",
 			"Edinburgh ist die Hauptstadt und Sitz des Scottish Parliament. Glasgow ist die größte Stadt und liegt am River Clyde im Westen. Ben Nevis bei Fort William ist mit 1345 m der höchste Berg des Vereinigten Königreichs. Viele Inseln wie Skye, die Hebriden, Orkney und Shetland gehören zu Schottland.",
-			"Präge dir die relative Lage ein: Ben Nevis liegt nordwestlich, Glasgow westlich und Edinburgh östlich der Central Lowlands. Eine Lernskizze ist nicht maßstäblich, aber die Himmelsrichtungen stimmen."
+			"Präge dir die relative Lage ein: Ben Nevis liegt nordwestlich davon in den Highlands, Glasgow im Westen und Edinburgh im Osten der Central Lowlands. Eine Lernskizze ist nicht maßstäblich, aber die Himmelsrichtungen stimmen."
 		],
 		"material": "Scotland is the northern part of Great Britain. The Highlands lie in the north and west, the Central Lowlands in the middle. Edinburgh, the capital, is on the east coast at the Firth of Forth. Glasgow, the largest city, is on the River Clyde in the west. Ben Nevis, near Fort William, is the highest mountain in the British Isles at 1345 metres. Islands such as Skye and the Hebrides lie off the west coast.",
 		"materialLabel": "Originaler geografischer Übungstext zu Schottland",
@@ -51,7 +51,7 @@
 		"tasks": {
 			"1": {
 				"language": "en",
-				"prompt": "Describe Scotland's geography in 4 sentences: the three regions, the capital, the largest city and the highest mountain. Give their relative positions.",
+				"prompt": "Describe Scotland’s geography in 4 sentences: the three regions, the capital, the largest city and the highest mountain. Give their relative positions.",
 				"model": "Scotland has the Highlands in the north and west, the Central Lowlands in the middle and the Southern Uplands in the south. Edinburgh, the capital, is in the east. Glasgow, the largest city, is in the west on the River Clyde. Ben Nevis, the highest mountain, is in the north-west Highlands.",
 				"criteria": [
 					"Die drei Regionen sind genannt.",
@@ -124,7 +124,7 @@
 				"An independent Scottish republic.",
 				"The Scottish Parliament in Edinburgh."
 			],
-			"explanation": "1707 vereinte England und Schottland zum Königreich Großbritannien mit einem Parlament in Westminster. Das Scottish Parlament in Edinburgh entstand erst 1999 wieder."
+			"explanation": "1707 vereinte England und Schottland zum Königreich Großbritannien mit einem Parlament in Westminster. Das Scottish Parliament in Edinburgh entstand erst 1999 wieder."
 		},
 		"takeaway": "1603 Union der Kronen, 1707 Act of Union (Großbritannien, Westminster), 1746 Culloden, 1999 Scottish Parliament wieder in Edinburgh (Devolution = eigene Befugnisse im Gesamtstaat).",
 		"practice": [
@@ -269,7 +269,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Compare the Scottish Parliament with the Bavarian Landtag in 4–5 sentences: what is similar, what is different? Use the terms devolution and reserved matters.",
-				"model": "Both the Scottish Parliament and the Bavarian Landtag make laws for their own region. Scotland's powers are devolved from the UK, while Bavaria is a federal state with its own constitution. Defence and foreign policy are reserved to Westminster, just as they belong to the German federal level. Scotland has a First Minister, Bavaria a Ministerpräsident.",
+				"model": "Both the Scottish Parliament and the Bavarian Landtag make laws for their own region. Scotland’s powers are devolved from the UK, while Bavaria is a federal state with its own constitution. Defence and foreign policy are reserved to Westminster, just as they belong to the German federal level. Scotland has a First Minister, Bavaria a Ministerpräsident.",
 				"criteria": [
 					"Ähnlichkeiten und Unterschiede sind benannt.",
 					"Devolution und reserved matters werden verwendet.",

@@ -64,8 +64,8 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "A friend only has one minute. Mediate the podcast for them in English: give the gist, one surprising detail and the speaker's aim. Do not read the transcript.",
-				"model": "The podcast says Scotland is a living country, not a museum. Surprisingly, the weather changes four times a day in the Highlands. The speaker wants us to travel flexibly and talk to locals rather than follow a fixed schedule.",
+				"prompt": "A friend only has one minute. Mediate the podcast for them in English: give the gist, one surprising detail and the speaker’s aim. Do not read the transcript.",
+				"model": "The podcast says Scotland is a living country, not a museum. Surprisingly, the weather can show four seasons in one afternoon in the Highlands. The speaker wants us to travel flexibly and talk to locals rather than follow a fixed schedule.",
 				"criteria": [
 					"Der Globalinhalt ist in einem Satz erfasst.",
 					"Ein überraschendes Detail ist ausgewählt.",
@@ -175,7 +175,7 @@
 			},
 			"2": {
 				"language": "en",
-				"prompt": "With a partner, discuss whether your class should do a phone-free week. Take turns, respond to each other's view and repair at least one misunderstanding. Note your own arguments here.",
+				"prompt": "With a partner, discuss whether your class should do a phone-free week. Take turns, respond to each other’s view and repair at least one misunderstanding. Note your own arguments here.",
 				"model": "I see your point that phones distract us, but I use mine to look up words. Let me put it another way: maybe we keep phones for research only. I agree up to a point, however a full week feels too strict. What I mean is, a trial day would show us the effect.",
 				"criteria": [
 					"Eigene Argumente sind notiert.",
