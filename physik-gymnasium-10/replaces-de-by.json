@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "status": "proposal-only",
+  "approved": null,
+  "source": null,
+  "source_repository": "https://github.com/zam-os/zam",
+  "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
+  "sources": [
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz-kvt.json",
+      "tile_id": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "version": "2026.08.1",
+      "sha256": "2c2782a2d43ce5a6d68fa15be1e44485796251abea6179d9ac939441228bde51"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze-kvt.json",
+      "tile_id": "de-by:gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze",
+      "version": "2026.08.1",
+      "sha256": "602a9f477641ee75243b969421945634d9e997079825aff083ed0065d7eaa8a4"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-10-physik-wellenlehre-akustik-doppler-effekt-kvt.json",
+      "tile_id": "de-by:gymnasium-10-physik-wellenlehre-akustik-doppler-effekt",
+      "version": "2026.08.1",
+      "sha256": "0459a2a6780f3b06e5ea70a38a0ed6120681673339064759a13728f775d11af3"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-physik-induktion-schwingkreis-wechselstrom-kvt.json",
+      "tile_id": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "version": "2026.08.1",
+      "sha256": "3d45c91fb1ec444bc439bc64566a99b9ce81c561a24618b1e80d87d76671829c"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron-kvt.json",
+      "tile_id": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "version": "2026.08.1",
+      "sha256": "de79c9e40083d89a0a6f05901c16b0efbc1eee5d967117e98eb912e84b926b98"
+    },
+    {
+      "file": "tests/fixtures/de-by-gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome-kvt.json",
+      "tile_id": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "version": "2026.08.1",
+      "sha256": "efdeddb7dc57ba35ad8c2d047e4ad2bf8c0342a7f689d296a69bb3ed66f1183e"
+    }
+  ],
+  "rows": [
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J01",
+      "de_by_question": "Woraus besteht die ionisierende Alphastrahlung ( Alpha -Strahlung) physikalisch?",
+      "category": "A",
+      "academy_slug": "ph10-alpha-teilchen",
+      "action": "propose-replace-after-approval",
+      "reason": "Both prompts retrieve the helium-4 nucleus, with two protons and two neutrons."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J02",
+      "de_by_question": "Analysiere die drei radioaktiven Strahlungsarten und das Zerfallsgesetz: 1. Die Strahlungsarten im Vergleich: * Alpha -Zerfall: Aussendung eines Helium-4-Kerns ( Helium mit Massenzahl 4 und Kernladungszahl …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis combines radiation, full decay equations, the decay constant and activity. Ph10 distributes the in-scope skills across distinct cards."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J03",
+      "de_by_question": "Warum ist die gemessene Masse eines stabilen Atomkerns stets kleiner als die Summe der Massen seiner einzelnen freien Protonen und Neutronen (Massendefekt)?",
+      "category": "A",
+      "academy_slug": "ph10-massendefekt",
+      "action": "propose-replace-after-approval",
+      "reason": "Both prompts retrieve the release of binding energy and corresponding decrease in rest mass on forming a bound nucleus."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kernphysik-radioaktivitaet-zerfallsgesetz",
+      "de_by_id": "01K8GA50000000000000000J04",
+      "de_by_question": "Analysiere den Massendefekt, die Bindungsenergie und die Kernreaktionen: 1. Der Massendefekt Delta m: * Beim Zusammenschluss freier Nukleonen zu einem Kern ist die Kernmasse m Kern kleiner als die Summe der …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The synthesis contains an incorrect claim about the highest binding energy per nucleon and combines separate nuclear-energy topics."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze",
+      "de_by_id": "01K8GA60000000000000000J01",
+      "de_by_question": "In welche Richtung wirkt die Zentripetalkraft F Z, die einen Körper auf einer kreisförmigen Bahn hält?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This circular-motion item follows the published Grade 11 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze",
+      "de_by_id": "01K8GA60000000000000000J02",
+      "de_by_question": "Analysiere die Kinematik und Dynamik der gleichförmigen Kreisbewegung: 1. Kinematische Grundgrößen: * Umlaufdauer T & Drehfrequenz f: f gleich 1 durch T (in Hertz gleich 1 pro Sekunde). * …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Circular motion, centripetal acceleration and curve calculations belong to the Grade 11 package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze",
+      "de_by_id": "01K8GA60000000000000000J03",
+      "de_by_question": "Wie lautet das 3. Keplersche Gesetz über das Verhältnis der Umlaufzeiten T eins, T zwei zweier Planeten zu den großen Halbachsen a eins, a zwei ihrer Bahnellipsen?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Kepler retrieval follows the published Grade 11 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-kreisbewegung-gravitation-kepler-gesetze",
+      "de_by_id": "01K8GA60000000000000000J04",
+      "de_by_question": "Analysiere das Newtonsche Gravitationsgesetz und die Keplerschen Planetengesetze: 1. Das Gravitationsgesetz (Isaac Newton, 1687): F G gleich G mal m eins mal m zwei durch r Quadrat, mit G ungefähr 6,674 mal …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This gravitation and Kepler synthesis is considered by the Grade 11 package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-wellenlehre-akustik-doppler-effekt",
+      "de_by_id": "01K8GA40000000000000000J01",
+      "de_by_question": "Welche Interferenzbedingung führt bei der Überlagerung zweier kohärenter Wellen mit dem Gangunterschied Delta s zu vollständiger destruktiver Interferenz (Auslöschung)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Interference follows the published Grade 11 mapping."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-wellenlehre-akustik-doppler-effekt",
+      "de_by_id": "01K8GA40000000000000000J02",
+      "de_by_question": "Analysiere mechanische Wellen, Wellengrundgleichung und Interferenz: 1. Wellenbegriff & Wellentypen: * Welle: Räumliche und zeitliche Ausbreitung einer mechanischen Schwingung; transportiert Energie und …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Waves and interference belong to the Grade 11 package."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-wellenlehre-akustik-doppler-effekt",
+      "de_by_id": "01K8GA40000000000000000J03",
+      "de_by_question": "Was nimmt ein ruhender Beobachter wahr, wenn sich eine Schallquelle (z. B. ein Krankenwagen mit Sirene) mit hoher Geschwindigkeit auf ihn zubewegt (Doppler-Effekt)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Doppler is outside the Grade 10 Fachlehrplan. Grade 11 already records the disposition."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-10-physik-wellenlehre-akustik-doppler-effekt",
+      "de_by_id": "01K8GA40000000000000000J04",
+      "de_by_question": "Analysiere stehende Wellen und den akustischen Doppler-Effekt: 1. Stehende Wellen (Stationäre Wellen): * Entstehen durch Überlagerung zweier gegenläufiger Wellen gleicher Frequenz und Amplitude (z. B. durch …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "This combined standing-wave and Doppler task already has a Grade 11 disposition."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J01",
+      "de_by_question": "Was besagt die Lenzsche Regel über die Richtung eines durch elektromagnetische Induktion hervorgerufenen Stroms?",
+      "category": "A",
+      "academy_slug": "ph10-lenzsche-regel",
+      "action": "propose-replace-after-approval",
+      "reason": "Both prompts retrieve the opposing effect of the induced current on the causal change."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J02",
+      "de_by_question": "Analysiere das Induktionsgesetz, die Lenzsche Regel und die Selbstinduktion: 1. Magnetischer Fluss großes Phi: * großes Phi gleich Vektor B mal Vektor A gleich B mal A mal Kosinus von Alpha (Einheit: 1 …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Grade 10 teaches induction qualitatively; the old synthesis also asks for formal flux and self-induction calculations."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J03",
+      "de_by_question": "Wie lautet die Thomsonsche Schwingungsgleichung für die Periodendauer T eines ungedämpften elektromagnetischen LC-Schwingkreises?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The LC period formula is outside the Grade 10 Fachlehrplan."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
+      "de_by_id": "01K8GB60000000000000000J04",
+      "de_by_question": "Analysiere den elektromagnetischen LC-Schwingkreis und den Übergang zum Hertzschen Dipol: 1. Der elektromagnetische Schwingungszyklus (LC-Kreis): * t gleich 0: Kondensator voll geladen ( Q gleich Q null, U …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The full LC and Hertzian dipole synthesis is outside the Grade 10 Fachlehrplan."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J01",
+      "de_by_question": "Warum verrichtet die reine magnetische Lorentzkraft Vektor F L gleich q mal, Vektor v kreuz Vektor B an einem geladenen Teilchen physikalisch niemals Arbeit ( W gleich 0) und ändert daher nur die …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old retrieval concerns work on a single free charge. The Grade 10 motor lesson asks about the direction of the force on a conductor."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J02",
+      "de_by_question": "Analysiere das magnetische Feld, die Lorentzkraft und die Kreisbahn im Magnetfeld: 1. Das magnetische Feld & Flussdichte Vektor B: * Homogenes Magnetfeld einer langen Zylinderspule: B gleich My null mal My …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Grade 10 practises directions qualitatively. The synthesis also asks for field magnitudes and electron circular-motion calculations."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J03",
+      "de_by_question": "Welche Bedingung muss die Geschwindigkeit v eines geladenen Teilchens erfüllen, um einen Wien-Geschwindigkeitsfilter mit gekreuztem E - und B -Feld geradlinig und unabgelenkt zu passieren?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "A crossed-field velocity selector is outside the Grade 10 Fachlehrplan."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
+      "de_by_id": "01K8GB50000000000000000J04",
+      "de_by_question": "Analysiere moderne physikalische Messinstrumente und Teilchenbeschleuniger: 1. Der Wien-Geschwindigkeitsfilter (Wilhelm Wien, 1897): * Gekreuztes elektrisches und magnetisches Feld ( Vektor E senkrecht zu …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Mass spectrometry, cyclotron and quantitative Hall effect are outside the Grade 10 Fachlehrplan."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J01",
+      "de_by_question": "Welche physikalische Bedeutung hat die Fläche unter dem Graphen in einem Geschwindigkeits-Zeit-Diagramm ( v - t -Diagramm)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old answer calls the signed area the distance travelled. The new card distinguishes displacement from distance; retain the old item pending explicit disposition."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J02",
+      "de_by_question": "Analysiere die Bewegungsgesetze der Kinematik und ihre Diagramme: 1. Gleichförmige geradlinige Bewegung ( v gleich konstant, a gleich 0): * Weg-Zeit-Gesetz: s von t gleich v mal t plus s null (lineare …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old multi-part retrieval includes a full set of equations and a specific worked problem. Grade 10 splits the skills, and the old text also describes a nonzero-start line as passing through the origin."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J03",
+      "de_by_question": "Wie lautet das 2. Newtonsche Axiom (Grundgesetz der Dynamik / Aktionsprinzip)?",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Grade 8 already replaces this item as ph8-zweites-newton; there is no new history action."
+    },
+    {
+      "de_by_cell": "de-by:gymnasium-9-physik-mechanik-kinematik-dynamik-newton-axiome",
+      "de_by_id": "01K8G9D0000000000000000J04",
+      "de_by_question": "Erkläre die drei fundamentalen Newtonschen Axiome der klassischen Mechanik: 1. 1. Newtonsches Axiom (Trägheitsprinzip / Lex Prima): * Ein Körper verharrt im Zustand der Ruhe oder der gleichförmigen …",
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "The old item asks for all three laws together; the Grade 10 lesson practises interaction pairs and momentum conservation."
+    }
+  ]
+}

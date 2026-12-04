@@ -1,0 +1,275 @@
+[
+  {
+    "id": "impuls-vektoren",
+    "lb": 2,
+    "title": "Impuls in zwei Richtungen",
+    "period": "Ph10 · Lernbereich 2 · alle Ausbildungsrichtungen",
+    "intro": "Setze Impulspfeile zusammen und vergleiche die Bilanz in x- und y-Richtung.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Der Impuls p⃗ = m · v⃗ eines Körpers zeigt in Richtung seiner Geschwindigkeit. In einem System ohne nennenswerten äußeren Kraftstoß bleibt der Gesamtimpuls erhalten. Wenn zwei Körper in verschiedene Richtungen laufen, addierst du zuerst alle x-Komponenten und dann alle y-Komponenten.",
+      "Die kinetische Energie Eₖᵢₙ = ½ · m · v² besitzt keine Richtung. Sie kann beim Stoß in innere Energie oder Schall übergehen. Gesamtenergie bleibt erhalten. Der Gesamtimpuls bleibt als Vektor erhalten, auch wenn die Bewegungsenergie nach einem Stoß kleiner ist.",
+      "Beispiel: Auf einem nahezu reibungsfreien Tisch haben zwei Gleiter vor einem Stoß die Impulse (3; 0) kg·m/s und (0; 4) kg·m/s. Der Gesamtimpuls ist (3; 4) kg·m/s und sein Betrag 5 kg·m/s. Die beiden Einzelbeträge zu 7 kg·m/s zu addieren würde die Richtungen übergehen."
+    ],
+    "takeaway": "Impuls ist eine Vektorgröße. Bilanziere jede Richtung für sich.",
+    "formulas": [
+      "p⃗ = m · v⃗",
+      "pₓ,ges = Σ pₓ und pᵧ,ges = Σ pᵧ",
+      "Eₖᵢₙ = ½ · m · v²"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Zwei gleich große Impulse zeigen genau entgegengesetzt. Wie groß ist der Gesamtimpuls?",
+      "answer": "Null.",
+      "wrong": [
+        "Doppelt so groß wie ein Einzelimpuls.",
+        "So groß wie ein Einzelimpuls."
+      ],
+      "explanation": "In derselben Achse heben sich gleiche Beträge mit entgegengesetzten Vorzeichen auf."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Impuls und Energie unterscheiden",
+      "instruction": "Ordne die Aussage zu.",
+      "categories": [
+        "Impuls",
+        "Kinetische Energie",
+        "Beides"
+      ],
+      "entries": [
+        {
+          "text": "Die Summe wird komponentenweise berechnet.",
+          "target": 0,
+          "feedback": "Richtung ist ein Teil des Impulses."
+        },
+        {
+          "text": "Das Vorzeichen einer Geschwindigkeit ändert diese Größe bei gleichem Betrag nicht.",
+          "target": 1,
+          "feedback": "Das Quadrat des Betrags ist für beide Richtungen gleich."
+        },
+        {
+          "text": "Die Bewegung und die Masse des Körpers spielen eine Rolle.",
+          "target": 2,
+          "feedback": "Beide Größen hängen von m und v ab."
+        }
+      ],
+      "conclusion": "Impulspfeile addierst du vektoriell, Energiewerte als Zahlen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Gleiter hat (4; 1) kg·m/s, ein zweiter (−1; 3) kg·m/s. Berechne den Gesamtimpuls und seinen Betrag.",
+        "hints": [
+          "Addiere x zu x und y zu y.",
+          "Nutze für den Betrag den Satz des Pythagoras."
+        ],
+        "model": "Gesamtimpuls (3; 4) kg·m/s, der Betrag ist √(3² + 4²) kg·m/s = 5 kg·m/s.",
+        "criteria": [
+          "Komponenten richtig zugeordnet",
+          "Gesamtvektor berechnet",
+          "Betrag mit Einheit"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Gleiter waren zusammen in Ruhe. Nach einer Trennung misst du beim einen (0,6; −0,8) kg·m/s. Sage voraus, was beim anderen zu messen ist, und erkläre, woher die Bewegungsenergie kommen kann.",
+        "hints": [
+          "Vergleiche den Gesamtimpuls vorher und nachher.",
+          "Überlege, welche Energie im System gespeichert sein könnte."
+        ],
+        "model": "Der zweite Impuls ist (−0,6; 0,8) kg·m/s, wenn der äußere Kraftstoß vernachlässigbar ist. Eine gespannte Feder zwischen den Gleitern kann Spannenergie in Bewegungsenergie umwandeln.",
+        "criteria": [
+          "Annahme zum System",
+          "Beide Vorzeichen richtig",
+          "Energiequelle plausibel"
+        ]
+      }
+    },
+    "model": "vectors",
+    "calculation": "vectors"
+  },
+  {
+    "id": "impuls-stoss",
+    "lb": 2,
+    "title": "Stöße mit Impuls und Energie berechnen",
+    "period": "Ph10 · Lernbereich 2 · alle Ausbildungsrichtungen",
+    "intro": "Vergleiche abprallende und zusammenhängende Wagen.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Wähle für den eindimensionalen Stoß eine positive Richtung. Dann erhält jede Geschwindigkeit ein Vorzeichen. In der kurzen Stoßzeit kann der äußere Kraftstoß klein sein, obwohl große innere Kontaktkräfte auftreten. Der Gesamtimpuls der beiden Wagen bleibt dann erhalten.",
+      "Nach einem vollkommen unelastischen Stoß fahren beide gemeinsam weiter. Teile den Gesamtimpuls durch die Gesamtmasse. Bei einem vollkommen elastischen Stoß kommt zur Impulsbilanz die Erhaltung der kinetischen Energie hinzu. Bei gleichen Massen tauschen die Wagen dann ihre Geschwindigkeiten.",
+      "Beispiel: Ein Wagen mit 2 kg und 3 m/s stößt auf einen ruhenden Wagen mit 1 kg und koppelt an. Vorher ist der Impuls 6 kg·m/s, hinterher fahren 3 kg mit 2 m/s weiter. Die Bewegungsenergie sinkt von 9 J auf 6 J. Die übrigen 3 J werden etwa in Verformung, innere Energie und Schall umgewandelt."
+    ],
+    "takeaway": "Der Gesamtimpuls bleibt in beiden idealisierten Stoßarten gleich. Die Bewegungsenergie bleibt beim elastischen Stoß erhalten.",
+    "formulas": [
+      "p_vor = p_nach (äußerer Kraftstoß vernachlässigbar)",
+      "v_gemeinsam = (m₁ · v₁ + m₂ · v₂) / (m₁ + m₂)"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was bleibt bei einem vollkommen unelastischen Stoß ohne äußeren Kraftstoß erhalten?",
+      "answer": "Der Gesamtimpuls und die Gesamtenergie.",
+      "wrong": [
+        "Nur die Bewegungsenergie und der Gesamtimpuls.",
+        "Nur der Betrag jeder einzelnen Geschwindigkeit."
+      ],
+      "explanation": "Ein Teil der Bewegungsenergie geht in andere Energieformen über. Der Gesamtimpuls bleibt erhalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stoßmodelle zuordnen",
+      "instruction": "Ordne entsprechend der beschriebenen Beobachtung zu.",
+      "categories": [
+        "Vollkommen elastisch",
+        "Vollkommen unelastisch",
+        "Außenwirkung relevant"
+      ],
+      "entries": [
+        {
+          "text": "Die Wagen hängen nach dem Stoß zusammen.",
+          "target": 1,
+          "feedback": "Beide teilen sich eine gemeinsame Endgeschwindigkeit."
+        },
+        {
+          "text": "Die Bewegungsenergie beider Wagen bleibt zusammen gleich.",
+          "target": 0,
+          "feedback": "Bei vernachlässigbarer Außenwirkung kennzeichnet das den ideal elastischen Stoß."
+        },
+        {
+          "text": "Eine fest montierte Bremse drückt während des Stoßes deutlich gegen einen Wagen.",
+          "target": 2,
+          "feedback": "Der Kraftstoß von außen gehört in die Bilanz."
+        }
+      ],
+      "conclusion": "Achte auf die Systemgrenze und auf die Energieformen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei Wagen mit je 1 kg fahren mit 4 m/s und −2 m/s. Sie koppeln an. Berechne die gemeinsame Geschwindigkeit und die Änderung der Bewegungsenergie.",
+        "hints": [
+          "Addiere die vorzeichenbehafteten Impulse.",
+          "Vergleiche beide kinetischen Energien."
+        ],
+        "model": "Der Impuls ist 2 kg·m/s. Gemeinsam fahren 2 kg mit 1 m/s. Vorher sind es 8 J + 2 J = 10 J, nachher 1 J. Die kinetische Energie nimmt um 9 J ab.",
+        "criteria": [
+          "Vorzeichen berücksichtigt",
+          "Endgeschwindigkeit richtig",
+          "9 J als Abnahme erkannt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein gleich schwerer Wagen steht vor dir. Ein anderer rollt mit 2 m/s auf ihn zu. Du misst danach 0,4 m/s und 1,6 m/s in derselben Richtung. Ist der Stoß elastisch? Begründe mit beiden Bilanzen.",
+        "hints": [
+          "Die gleiche Masse kannst du in der Impulsbilanz ausklammern.",
+          "Vergleiche die Summe der Geschwindigkeitsquadrate."
+        ],
+        "model": "Die Geschwindigkeitssummen vor und nach dem Stoß sind jeweils 2 m/s; bei gleichen Massen passt die Impulsbilanz. Die Quadratsummen sind 4 und 2,72 in (m/s)². Die Bewegungsenergie hat abgenommen, also war der Stoß nicht vollkommen elastisch.",
+        "criteria": [
+          "Impulsbilanz mit Masse",
+          "Quadratsummen richtig",
+          "Schluss aus Bewegungsenergie"
+        ]
+      }
+    },
+    "model": "collision",
+    "calculation": "collision"
+  },
+  {
+    "id": "wechselwirkung",
+    "lb": 2,
+    "title": "Kräftepaar oder Kräftegleichgewicht?",
+    "period": "Ph10 · Lernbereich 2 · alle Ausbildungsrichtungen",
+    "intro": "Sieh nach, auf welchen Körper jeder Kraftpfeil wirkt.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Wenn A auf B eine Kraft ausübt, übt B auf A gleichzeitig eine gleich große, entgegengesetzte Kraft aus. Dieses Kräftepaar verteilt sich auf zwei Körper. In der Impulsbilanz für beide heben sich die inneren Kraftstöße vektoriell auf: Gleiche Kraftbeträge wirken im selben Zeitraum.",
+      "Ein Kräftegleichgewicht betrachtest du an einem einzigen Körper. Dort ergeben alle Kräfte zusammen null. Ein Buch auf dem Tisch wird von der Erde nach unten gezogen und vom Tisch nach oben gedrückt. Die beiden Kräfte greifen am Buch an und können sich ausgleichen.",
+      "Beispiel: Beim Abstoßen auf Rollbrettern drückt Kim mit 20 N auf Ali. Ali drückt mit 20 N entgegengesetzt auf Kim. Bei 0,5 s Kontaktzeit ändern sich die Impulse um je 10 N·s in Gegenrichtungen. Der leichtere Mensch erhält bei gleicher Impulsänderung die größere Geschwindigkeitsänderung."
+    ],
+    "takeaway": "Wechselwirkung verbindet zwei Körper. Gleichgewicht ist eine Bilanz an einem Körper.",
+    "formulas": [
+      "F⃗(A auf B) = −F⃗(B auf A)",
+      "Δp⃗ = F⃗ · Δt bei konstanter Kraft"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Welche Kraft ist die Gegenkraft zur Kraft der Erde auf das liegende Buch?",
+      "answer": "Die Gravitationskraft des Buches auf die Erde.",
+      "wrong": [
+        "Die Stützkraft des Tisches auf das Buch.",
+        "Das Gewicht des Tisches."
+      ],
+      "explanation": "Die Gegenkraft wirkt auf den jeweils anderen Körper derselben Wechselwirkung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Angriffspunkte prüfen",
+      "instruction": "Sortiere die Kräftepaare.",
+      "categories": [
+        "Wechselwirkung",
+        "Gleichgewicht am Körper",
+        "Weder noch"
+      ],
+      "entries": [
+        {
+          "text": "Kims Hand auf Alis Hand und Alis Hand auf Kims Hand.",
+          "target": 0,
+          "feedback": "Jede Kraft greift an einer anderen Hand an."
+        },
+        {
+          "text": "Bei einem ruhenden Buch: Gewichtskraft und Stützkraft am Buch.",
+          "target": 1,
+          "feedback": "Beide wirken am Buch und addieren sich zu null."
+        },
+        {
+          "text": "Beim beschleunigenden Fahrrad: Vortrieb und Luftwiderstand mit verschiedenem Betrag.",
+          "target": 2,
+          "feedback": "Beide wirken am Fahrrad, ergeben aber keine Null."
+        }
+      ],
+      "conclusion": "Benenne bei jeder Kraft, wer drückt oder zieht und wer die Kraft erfährt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei Rollbretter stoßen sich 0,25 s lang mit je 40 N ab. Berechne beide Impulsänderungen und den Gesamtwert.",
+        "hints": [
+          "Markiere einmal die positive Richtung.",
+          "Rechne Δp = F · Δt."
+        ],
+        "model": "Eines erhält +10 N·s, das andere −10 N·s. Zusammen ist die Änderung null. Für das Gesamtsystem wurden äußere Kräfte in Rollrichtung vernachlässigt.",
+        "criteria": [
+          "Beide Impulsänderungen",
+          "Entgegengesetzte Richtung",
+          "Systembedingung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Person drückt auf einer Waage mit ihrer Hand von oben auf einen festen Handlauf. Sie sagt, die Anzeige steige. Prüfe ihre Aussage mithilfe des Wechselwirkungsgesetzes und des Kräftegleichgewichts.",
+        "hints": [
+          "Frage zuerst nach der Gegenkraft des Handlaufs.",
+          "Bilanziere anschließend die Vertikalkräfte an der Person."
+        ],
+        "model": "Die Person drückt nach unten auf den Handlauf, der sie nach oben drückt. Bei diesem Drücken würde die Anzeige sinken, weil das Kräftegleichgewicht der Person jetzt eine kleinere Stützkraft der Waage verlangt. Eine steigende Anzeige passt dazu, dass die Person am Handlauf nach oben zieht und dieser sie nach unten zieht.",
+        "criteria": [
+          "Wechselwirkung am Handlauf",
+          "Gleichgewicht an der Person",
+          "Widerspruch der Aussage erkannt"
+        ]
+      }
+    },
+    "model": "interaction"
+  }
+]
