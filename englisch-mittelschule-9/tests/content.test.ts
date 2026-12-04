@@ -225,7 +225,7 @@ describe("Grade 9 English curriculum and practice", () => {
 			({ label }) => label === "Gegensatz",
 		);
 		expect(contrast).toMatchObject({
-			before: "The second bus arrived on time;",
+			before: "The second bus arrived on time.",
 			answer: "However,",
 		});
 		expect(contrast?.after).toContain("missed the welcome talk");
