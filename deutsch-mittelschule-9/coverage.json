@@ -1,0 +1,1302 @@
+{
+	"curriculum": {
+		"R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/regelklasse",
+		"M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/deutsch/mittlere-reife-klasse"
+	},
+	"checked": "2026-12-04",
+	"curriculum_r_sha256": "8f00cd6f3c7246faafe62f1614be934bad66d6e70f138d51c7f52d0274654dcb",
+	"curriculum_m_sha256": "235f0ccb452e658242ea686afc6f1fd52f16f64dcabbd6e18f2b448f881ee24b",
+	"rows": [
+		{
+			"track": "R",
+			"lb": "1.1",
+			"competence": "verfolgen Gesprächsbeiträge anderer und nehmen diese reflektierend auf. Dabei verstehen sie wesentliche Informationen, geben diese wieder und hinterfragen sie.",
+			"lessons": [
+				"hoertext-werkstatt"
+			],
+			"status": "implemented",
+			"evidence": "The audio brief and transfer task elicit positions, evidence and a critical follow-up."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"competence": "verstehen auch komplexe gesprochene Texte vollständig und stellen gezielte Nachfragen in angemessener Form.",
+			"lessons": [
+				"hoertext-werkstatt"
+			],
+			"status": "implemented",
+			"evidence": "Learners listen twice, identify the decision procedure and write a specific follow-up question."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"competence": "analysieren verbale und nonverbale Äußerungen (z. B. Stimmführung, Körpersprache).",
+			"lessons": [
+				"hoerspiel-wirkung"
+			],
+			"status": "supported",
+			"evidence": "The scene and cases identify what voice, movement and context can suggest. Comparing live expressions and discussing readings stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.1",
+			"competence": "untersuchen bei Hörmedien (z. B. literarisches Hörspiel) Inhaltselemente, stilistische Mittel, symbolische Ausdrucksmittel und Strukturelemente.",
+			"lessons": [
+				"hoerspiel-wirkung"
+			],
+			"status": "implemented",
+			"evidence": "The staged clip and its transcript let learners explain the repeated knock, pauses, and open ending."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"competence": "leisten freie Redebeiträge, indem sie auch anekdotisch bzw. humorvoll erzählen, sachlogisch und prägnant berichten und in darstellenden und appellativen Sprechsituationen adressatengerecht argumentieren.",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "Learners distinguish anecdote, report and appeal and plan opening and close. Free delivery with an audience stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"competence": "gestalten umfassend recherchierte und sachlogisch strukturierte Vorträge und Präsentationen (z. B. für die Projektprüfung) und berücksichtigen bei Planung und Gestaltung adressaten- sowie situationsbezogene Körpersprache, Rhythmisierung, differenziertes Sprechverhalten und strukturierende sowie veranschaulichende Medien (z. B. Präsentationsprogramm, Mindmap).",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The project outline connects evidence, slide, pause and listener. Independent research and the live presentation stay with the learner and class."
+		},
+		{
+			"track": "R",
+			"lb": "1.2",
+			"competence": "reflektieren eigenes und fremdes Gesprächsverhalten nach selbst erarbeiteten Kriterien und geben fundiert Feedback.",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The case and transfer task formulate observable presentation feedback. Peer feedback on a live talk stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.3",
+			"competence": "beteiligen sich konstruktiv an Gesprächen und führen schulische und außerschulische Gespräche versiert. Sie verhalten sich auch nonverbal der Situation angemessen.",
+			"lessons": [
+				"vier-seiten"
+			],
+			"status": "supported",
+			"evidence": "The workshop practises clarification, register and possible interpretations of one utterance. Authentic conversations and nonverbal feedback stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.3",
+			"competence": "reflektieren ihr eigenes und das Gesprächsverhalten ihrer Mitschülerinnen und Mitschüler kriterienorientiert, indem sie beobachten, werten und Rückmeldung geben.",
+			"lessons": [
+				"moderation-und-lernziel",
+				"vier-seiten"
+			],
+			"status": "supported",
+			"evidence": "Learners use observable criteria and propose focused feedback. Peer and self-observation in a real conversation stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.3",
+			"competence": "vertreten begründet ihre eigene Meinung, indem sie z. B. auf Gesprächsbeiträge eingehen, sie zusammenfassen, ergänzen und gegeneinander abwägen, verschiedene Standpunkte akzeptieren, geeignete Lösungsstrategien finden und Kompromisse schließen. Sie wählen die passende Sprachebene versiert und berücksichtigen Inhalts- und Beziehungsebene (z. B. durch Arbeit mit dem Vier-Ohren-Modell).",
+			"lessons": [
+				"vier-seiten",
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "The tasks practise fair paraphrase, weighting a concern, register and a concrete compromise. Discussing and changing a live position stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.3",
+			"competence": "leiten und moderieren versiert Gespräche, fassen Zwischenergebnisse zusammen, stellen Argumente gegenüber, führen Entscheidungen oder Kompromisse herbei und reflektieren im Anschluss die Gespräche.",
+			"lessons": [
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "Learners draft a moderation plan, interim summary and testable compromise. Facilitating a full discussion and reflecting together stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.3",
+			"competence": "reflektieren kritisch ihr Lernverhalten sowie das ihrer Mitschülerinnen und Mitschüler, führen Lerngespräche und bewerten ihren Lernerfolg. Davon ausgehend setzen sie sich angemessene Ziele, um Lernstrategien zu verbessern.",
+			"lessons": [
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "The transfer task turns specific feedback into an observable next step and check. Peer learning conversations and long-term reflection stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.4",
+			"competence": "setzen nach der Auseinandersetzung mit medial unterschiedlich vermittelten Texten sprechgestaltende Mittel und verschiedene Ausdrucksformen bewusst ein und praktizieren unterschiedliche Formen szenischen Darstellens.",
+			"lessons": [
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "Learners derive voice and actions from a role biography and move a source scene between media. Rehearsal and staging with other learners stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.4",
+			"competence": "reflektieren szenische Darstellungen (z. B. Theaterbesuch), beschreiben die Wirkung der einzelnen Aspekte hinsichtlich der stimmlichen Variation, des Ausdruck in Mimik, Gestik sowie Körperhaltung und diskutieren Handlungsalternativen.",
+			"lessons": [
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "The cases compare body movement and an alternative action. Watching and discussing a complete performance stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "1.4",
+			"competence": "stellen eigene Erlebnisse, Haltungen und Situationen szenisch dar, unterstützen Aussagen durch ein angemessenes Repertoire an sprachlichen, nonverbalen sowie stimmlichen Mitteln, sind sich deren Wirkung bewusst und setzen diese auch im Alltag ein (z. B. telefonisches oder direktes Bewerbungsgespräch).",
+			"lessons": [
+				"telefonat-bewerbung",
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "A call script combines an appropriate greeting, follow-up, and confirmation with scene planning. Role play and feedback on voice and gesture stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "2.1",
+			"competence": "wenden erworbene Lese- und Texterschließungstechniken (z. B. diagonales und reflektierendes Lesen) eigenständig in kontinuierlichen und diskontinuierlichen Texten an, visualisieren Gelesenes grafisch und strukturiert, um die Wirkung verschiedener Darstellungsweisen zu beschreiben.",
+			"lessons": [
+				"lesestrategien-grafik"
+			],
+			"status": "implemented",
+			"evidence": "Learners scan the material, check its unit and denominator, and switch between two graphical comparisons."
+		},
+		{
+			"track": "R",
+			"lb": "2.1",
+			"competence": "recherchieren zu Texten zusätzliches Hintergrundwissen aus unterschiedlichen Medien und nutzen die Zusatzinformationen (z. B. biografischer oder historischer Kontext) für die Textinterpretation.",
+			"lessons": [
+				"kontext-recherche"
+			],
+			"status": "supported",
+			"evidence": "The dossier distinguishes text evidence from an archive note and an unverified claim. Independent research across real media stays with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "2.2",
+			"competence": "deuten komplexe Texte, indem sie Erwartungen formulieren, ihre Interpretation mit Zitaten belegen, literarische Grundmuster und Figuren als Repräsentanten für Werthaltungen erkennen sowie sich mit anderen darüber austauschen.",
+			"lessons": [
+				"kurzgeschichte-deutung"
+			],
+			"status": "supported",
+			"evidence": "The short story models a values conflict, justified interpretation and a change of perspective. Open exchange about alternative readings stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "2.2",
+			"competence": "unterscheiden literarische Formen, diskutieren ihre spezifische Wirkung und stellen Bezüge zwischen Werk, Autorenbiografie und Entstehungszeit her.",
+			"lessons": [
+				"gedicht-und-drama",
+				"kontext-recherche"
+			],
+			"status": "supported",
+			"evidence": "Learners compare form and effect, then prepare a source-based contextual reading. Discussion and independent work on a published text and its author stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "2.2",
+			"competence": "nutzen Leseempfehlungen (z. B. Rezensionen, Bestsellerlisten) zur Auswahl eines Jugendbuchs und erschließen dessen Inhalt, indem sie produktive und analytische Methoden anwenden.",
+			"lessons": [
+				"jugendbuch-werkstatt"
+			],
+			"status": "supported",
+			"evidence": "The workshop combines a recommendation, a reading-test question and a creative response with evidence. Selecting and reading a complete book stay with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "2.2",
+			"competence": "wenden im Rahmen der Erschließung und Analyse von anspruchsvollen literarischen Texten Fachbegriffe (z. B. zu sprachlichen Phänomenen wie rhetorischen Mitteln) sicher an.",
+			"lessons": [
+				"gedicht-und-drama",
+				"kurzgeschichte-deutung"
+			],
+			"status": "implemented",
+			"evidence": "Learners use literary terms for line breaks, stage directions, perspective and an open ending."
+		},
+		{
+			"track": "R",
+			"lb": "2.3",
+			"competence": "entnehmen aus anspruchsvollen Texten unterschiedlicher Medien gezielt Informationen zur Entwicklung von Standpunkten und zur interessengeleiteten Ausweitung von Kenntnissen (z. B. zu lebensbedeutsamen, auch berufsorientierenden Themen).",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "supported",
+			"evidence": "Learners extract evidence from a notice and a list and practise a follow-up research question. Independent work with longer real-world sources stays with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "2.3",
+			"competence": "werten zu einem vorgegebenen Thema kontinuierliche und diskontinuierliche Texte aus unterschiedlichen Medien aus, indem sie die Textfunktion analysieren, wesentliche Textaussagen unter der Verwendung von Zitaten herausarbeiten und begründet Schlussfolgerungen ziehen.",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "implemented",
+			"evidence": "The tasks match each conclusion to its source, quote the appeal and check overlapping counts."
+		},
+		{
+			"track": "R",
+			"lb": "2.3",
+			"competence": "erkennen und beurteilen die Intention von Texten aus unterschiedlichen Medien (z. B. Information, Kritik, Appell) und deuten sie unter Einbeziehung der Sprachcodes hinsichtlich ihres Informationsgehalts.",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "implemented",
+			"evidence": "An appeal and a list are compared for function, audience, wording and evidential limits."
+		},
+		{
+			"track": "R",
+			"lb": "2.4",
+			"competence": "prüfen und bewerten die Wirkung von ausgewählten Gestaltungsmitteln sowie die Vermischung von Realität und Fiktion in unterschiedlichen medialen Darstellungen (z. B. Reality-TV).",
+			"lessons": [
+				"storyboard-und-schnitt"
+			],
+			"status": "implemented",
+			"evidence": "Learners reveal the last frame and distinguish shot, plausible inference and staged scene."
+		},
+		{
+			"track": "R",
+			"lb": "2.4",
+			"competence": "unterscheiden und werten komplexe Darstellungsmittel sowie spezifische sprachliche Mittel unterschiedlicher medialer Darbietungsformen eines Stoffs (z. B. Vergleich von Computerspiel mit Film, Hörbuch, Graphic Novel oder Buch) und nutzen dies zur eigenen Produktion medialer Produkte.",
+			"lessons": [
+				"storyboard-und-schnitt"
+			],
+			"status": "supported",
+			"evidence": "The transfer task compares a film storyboard with an audio treatment using media terms. Producing the full clip or audio version stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "2.4",
+			"competence": "nutzen geeignete Medien, die sie sich selbständig beschaffen (z. B. aus Bücherei, Mediathek), zur Freizeitgestaltung sowie zum alltäglichen Mediengenuss und reflektieren ihren Medienkonsum sowie seine Folgen kritisch. Dabei beziehen sie die Erfahrungen ihrer Mitschülerinnen und Mitschüler sowie empirisches Material aus verschiedenen Medien ein.",
+			"lessons": [
+				"medienprotokoll-und-teilen"
+			],
+			"status": "supported",
+			"evidence": "The practice guide connects a media log, external data and alternative library or media-library choices. Selecting real media and comparing learner experiences and empirical data stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "2.4",
+			"competence": "nutzen aktuelle digitale Medien und soziale Netzwerke eigenständig, kritisch sowie verantwortungsbewusst und beachten dabei wesentliche rechtliche und soziale Grundlagen.",
+			"lessons": [
+				"medienprotokoll-und-teilen"
+			],
+			"status": "supported",
+			"evidence": "Learners check source and consent in a mock chat and decide how to respond. Responsible use in actual networks stays with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "2.4",
+			"competence": "verwenden für Präsentationen und zur kreativen Produktion selbständig technische Hilfsmittel und Programme.",
+			"lessons": [
+				"storyboard-und-schnitt",
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The story and presentation tasks specify framing, sound and a useful visual. Operating production and presentation software stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "3.1",
+			"competence": "strukturieren und gestalten kontinuierliche und diskontinuierliche Texte dem Zweck entsprechend sowie adressatengerecht und nutzen die Möglichkeiten der elektronischen Datenverarbeitung (z. B. Textverarbeitung, Tabellenkalkulation, Präsentationsprogramme).",
+			"lessons": [
+				"formular-und-layout"
+			],
+			"status": "supported",
+			"evidence": "Learners choose a table or prose, then adapt a layout for print and screen. Practice with document and spreadsheet software stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "3.1",
+			"competence": "füllen häufig benutzte Formulare selbständig aus, auch digital.",
+			"lessons": [
+				"formular-und-layout"
+			],
+			"status": "implemented",
+			"evidence": "The guided task fills fields with fictional data, then checks required format and date."
+		},
+		{
+			"track": "R",
+			"lb": "3.1",
+			"competence": "integrieren direkte und indirekte Zitate zweckentsprechend und formgerecht in eigene Texte und geben auch Quellen richtig und vollständig an.",
+			"lessons": [
+				"zitieren-und-quelle"
+			],
+			"status": "implemented",
+			"evidence": "Learners quote a sentence, paraphrase with attribution and give a complete source for the material."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "entwickeln selbständig einen geordneten und auf das Schreibziel funktional ausgerichteten Schreibplan (z. B. Fragen und Arbeitshypothesen formulieren, Gliederung erstellen) und reflektieren die Funktionalität des Schreibplans.",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "Learners sort claims around a guiding question, plan a table and justify what to retain."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "nutzen beim Schreiben eigener Texte (z. B. produktives und kreatives Schreiben) bewusst gestalterische und sprachliche Mittel des Erzählens (z. B. Metaphern, Wiederholungen).",
+			"lessons": [
+				"erzaehltechnik"
+			],
+			"status": "implemented",
+			"evidence": "Learners write with a chosen perspective, repetition and metaphor, then explain the effect."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "informieren über Sachverhalte, Gegebenheiten und Vorgänge (z. B. aus Dokumentationen, Features) und halten Arbeitsergebnisse zusammenfassend in Form von sachlogisch aufgebauten kontinuierlichen und diskontinuierlichen Texten fest.",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "The report task asks for a coherent summary and a table that respects the data limits."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "wenden angeleitet Formen zur Informationsverdichtung an (z. B. Inhaltszusammenfassung, Exzerpt).",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "The workshop distinguishes excerption from summary and practises an abstract with a source constraint."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "erörtern aktuelle Themen, indem sie Argumente beschreiben, unterschiedliche Standpunkte gewichten und entkräften sowie Schlussfolgerungen ziehen (Stellungnahme) und nutzen zur Darstellung von Sachverhalten und Problemen auch journalistische Textformen (z. B. Kritik, Reportage).",
+			"lessons": [
+				"stellungnahme-abwaegen",
+				"textvergleich-und-journalismus"
+			],
+			"status": "implemented",
+			"evidence": "Learners weigh a counterargument, justify a conditional conclusion and compare journalistic forms."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "setzen sprachliche Mittel des argumentierenden Schreibens zielgerichtet in eigenen Texten ein (z. B. Verstärkung von Wertungen durch Indikativ, Konjunktiv).",
+			"lessons": [
+				"stellungnahme-abwaegen",
+				"indirekte-rede"
+			],
+			"status": "implemented",
+			"evidence": "The tasks make learners choose modality deliberately and distinguish a reported proposition from a claim."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "stellen die Ergebnisse einer Textuntersuchung auch im Vergleich mehrerer Texte aufgabenbezogen dar und achten auf die formal und stilistisch unterschiedlichen Gestaltungsweisen der Textsorten.",
+			"lessons": [
+				"textvergleich-und-journalismus"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare both texts by one criterion, support the comparison with wording and draft contrasting genres."
+		},
+		{
+			"track": "R",
+			"lb": "3.2",
+			"competence": "erstellen in Kooperation mit dem Fach Wirtschaft und Beruf und den berufsorientierenden Zweigen formalisierte Texte (z. B. Projektmappe, Annonce), auch für das Berufswahlportfolio, und beachten dabei sowohl die Intention als auch das passende Medium (z. B. Onlinebewerbung).",
+			"lessons": [
+				"projektmappe-und-bewerbung",
+				"formular-und-layout"
+			],
+			"status": "supported",
+			"evidence": "A project record, portal application and business letter model formal contexts and media choices. Cross-subject portfolio work and the real application process stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "3.3",
+			"competence": "überprüfen fremde und eigene Texte hinsichtlich der konkret formulierten Überarbeitungsziele (z. B. Inhalt, sprachliche sowie stilistische Gestaltung) und wenden selbständig Strategien und Verfahren zur Überarbeitung an. Bei Rückmeldungen an Mitschülerinnen und Mitschüler achten sie auf einen respektvollen Umgang miteinander.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "supported",
+			"evidence": "Learners revise a draft in stages and formulate specific feedback. Live peer exchange stays in the classroom writing conference."
+		},
+		{
+			"track": "R",
+			"lb": "3.3",
+			"competence": "wenden zur Textrevision situationsabhängig bekannte Feedbackmethoden an.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "supported",
+			"evidence": "The transfer task asks for useful feedback criteria and follow-through. Peer feedback and using the selected method on a real draft stay in class."
+		},
+		{
+			"track": "R",
+			"lb": "3.3",
+			"competence": "nutzen zur fehlerfreien Gestaltung eigener Texte neben Nachschlagewerken auch die Möglichkeiten von Textverarbeitungsprogrammen.",
+			"lessons": [
+				"texte-revidieren",
+				"rechtschreibstrategien"
+			],
+			"status": "supported",
+			"evidence": "The correction routine uses a dictionary and evaluates suggested software changes in context. Independent work in a word processor stays with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "3.3",
+			"competence": "reflektieren und bewerten den eigenen Schreibprozess und setzen sich Ziele für weitere Schreibaufgaben.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "implemented",
+			"evidence": "The rubric and transfer task ask for a personal, observable next writing goal."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "erklären die Herkunft und Bedeutung ausgewählter Begriffe aus Fachsprachen und diskutieren die Merkmale einzelner Fachsprachen.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "supported",
+			"evidence": "Learners explain a technical term's meaning and origin, then select a register. Comparing and discussing terminology from other subjects stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "unterscheiden Sprachvarietäten (z. B. Soziolekt, Regiolekt) und beschreiben deren Eigenschaften, um über variable Sprachregister zu verfügen und um Zusammenhänge von Sprache und Umfeld zu erkennen.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "implemented",
+			"evidence": "The examples separate group or regional varieties from situation-based register choices."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "erkennen Gemeinsamkeiten und Unterschiede im gegenwärtigen und vergangenen Sprachgebrauch des Deutschen (z. B. Schreibung von Anredepronomen, Weglassen von Artikeln).",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare a reconstructed letter and chat, then plan a fair comparison across periods."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "reflektieren Unterschiede und Gemeinsamkeiten verschiedener Sprachen (z. B. Englisch, Herkunftssprachen der Schülerinnen und Schüler), um ihre Sprachbewusstheit zu erweitern.",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare subject and verb forms in equivalent German and English messages."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "beschreiben und diskutieren die Wirkung metaphorischer Formen des Sprachgebrauchs (z. B. Ironie und Personifikation), um Kommunikationsabsichten zu verstehen und sich selbst angemessen zu verständigen.",
+			"lessons": [
+				"ironie-und-personifikation"
+			],
+			"status": "implemented",
+			"evidence": "Learners describe an effect of irony and personification and write for two situations."
+		},
+		{
+			"track": "R",
+			"lb": "4.1",
+			"competence": "analysieren die Sprache in digitalen Formaten (z. B. Chat, soziale Netzwerke) und vergleichen sie mit der Standardsprache im Hinblick auf unterschiedliche sprachliche Mittel.",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners explain a chat ellipsis and rewrite it as a complete formal message."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "setzen den erweiterten Fach- und Bildungswortschatz in allen Fächern ein, um sich situationsgemäß treffend auszudrücken.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "supported",
+			"evidence": "Learners describe a technical finding with precise vocabulary and explain what changes for other audiences. Using terminology independently across school subjects stays in class."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "verfügen über Wortbildungsmöglichkeiten (z. B. Reduktion) und setzen diese situations- und sachbezogen ein.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "Learners distinguish shortening, compounding and inflection and use them in a report."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "unterscheiden die bekannten Wortarten und setzen ihre Kenntnisse sach- und situationsgerecht ein.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "The workshop uses word-class probes and distinguishes a noun, adjective and verb in context."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "flektieren Wörter der ihnen bekannten Wortarten sicher, um diese Kenntnis für das eigene Sprachhandeln zu nutzen.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "Learners change verb person, noun number and the endings of article and adjective in a new sentence."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "verwenden zunehmend die indirekte Rede zur distanzierten, berichtenden Wiedergabe von Äußerungen.",
+			"lessons": [
+				"indirekte-rede"
+			],
+			"status": "implemented",
+			"evidence": "The transfer task changes attribution, time reference and verb forms when reporting two statements."
+		},
+		{
+			"track": "R",
+			"lb": "4.2",
+			"competence": "setzen ihre Kenntnisse über Satzglieder und Satzgliedteile zum variantenreichen Sprachhandeln ein.",
+			"lessons": [
+				"satzglieder-und-attribute"
+			],
+			"status": "implemented",
+			"evidence": "Learners move a complete constituent with its attributes, then choose the first constituent by purpose."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "setzen bekannte und weitere Regeln der deutschen Rechtschreibung richtig ein (Großschreibung nach Numeralien, von Namen, Titeln).",
+			"lessons": [
+				"grossschreibung-und-titel"
+			],
+			"status": "implemented",
+			"evidence": "Ordinal forms, place names and titles are corrected and explained in context."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "schreiben Zweifelsfälle der Getrennt- und Zusammenschreibung (z. B. Peripheriebereiche) richtig.",
+			"lessons": [
+				"wortgrenzen-und-strassen"
+			],
+			"status": "implemented",
+			"evidence": "The transfer task checks the meaning of free speaking and free acquittal against spacing."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "schreiben häufig vorkommende Wörter mit rechtschriftlichen Besonderheiten sowie Fremdwörter und Fachbegriffe richtig.",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "implemented",
+			"evidence": "Learners correct frequent loanwords and identify which spelling positions to remember."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "wenden gesicherte Rechtschreibstrategien zur individuellen Fehlervermeidung und Fehlerbehebung in selbst verfassten und fremden Texten an (z. B. in einem Gespräch über Rechtschreibung).",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "implemented",
+			"evidence": "Learners select extension, derivation or dictionary lookup and explain their choices."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "setzen grammatikalisches Wissen zur Rechtschreibung ein (z. B. adjektivisch gebrauchte Wörter mit sein oder werden) und nutzen morphematische Zusammenhänge (z. B. Vorsilben aus Fremdsprachen) für einen rechtschriftlich gesicherten Wortschatz.",
+			"lessons": [
+				"rechtschreibstrategien",
+				"wortgrenzen-und-strassen"
+			],
+			"status": "implemented",
+			"evidence": "Learners use a word family, a loan prefix and the function of predicates to reason about spelling."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "erkennen eigene Fehlerschwerpunkte und bearbeiten diese mit ausgewählten Übungen zur Verbesserung der eigenen Rechtschreibleistung.",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "supported",
+			"evidence": "The transfer task uses an individual error pattern and plans a later transfer check. Self-selected practice and sustained progress measurement stay with the learner."
+		},
+		{
+			"track": "R",
+			"lb": "4.3",
+			"competence": "wenden bekannte und weitere Regeln der Zeichensetzung (z. B. Zeichensetzung von Gedankenstrich und Apostroph) an und verbessern Fehler in eigenen und fremden Texten.",
+			"lessons": [
+				"apostroph-und-gedankenstrich"
+			],
+			"status": "implemented",
+			"evidence": "The correction task applies apostrophes, paired dashes and subordinate-clause commas."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"competence": "verfolgen Gesprächsbeiträge anderer sinnerfassend und vernetzend. Dabei verstehen sie wesentliche Informationen, sichern sie, geben diese wieder und hinterfragen sie kritisch.",
+			"lessons": [
+				"hoertext-werkstatt"
+			],
+			"status": "implemented",
+			"evidence": "The audio brief and transfer task elicit positions, evidence and a critical follow-up."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"competence": "erschließen Inhalt und Gehalt komplexer gesprochener Texte anhand von Verständnisfragen.",
+			"lessons": [
+				"hoertext-werkstatt"
+			],
+			"status": "implemented",
+			"evidence": "Learners listen twice, identify the decision procedure and write a specific follow-up question."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"competence": "interpretieren verbale und nonverbale Äußerungen (z. B. Stimmführung, Körpersprache).",
+			"lessons": [
+				"hoerspiel-wirkung"
+			],
+			"status": "supported",
+			"evidence": "The scene and cases identify what voice, movement and context can suggest. Comparing live expressions and discussing readings stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.1",
+			"competence": "untersuchen und werten bei Hörmedien (z. B. literarisches Hörspiel) Inhaltselemente, stilistische Mittel und Strukturelemente.",
+			"lessons": [
+				"hoerspiel-wirkung"
+			],
+			"status": "implemented",
+			"evidence": "The staged clip and its transcript let learners explain the repeated knock, pauses, and open ending."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"competence": "leisten freie Redebeiträge, indem sie auch anekdotisch oder ironisch erzählen, sachlogisch sowie prägnant berichten (z. B. in Referaten und Präsentationen) und entwickelnd sowie appellierend mit klarem Adressatenbezug argumentieren.",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "Learners distinguish anecdote, report and appeal and plan opening and close. Free delivery with an audience stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"competence": "gestalten versiert klar strukturierte, anschauliche Vorträge und Präsentationen (z. B. Vorbereitung zur Projektprüfung) und berücksichtigen bei Planung und Gestaltung adressaten- sowie situationsbezogen Körpersprache, Rhythmisierung, differenziertes Sprechverhalten und unterstützende Präsentationsmedien.",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The project outline connects evidence, slide, pause and listener. Independent research and the live presentation stay with the learner and class."
+		},
+		{
+			"track": "M",
+			"lb": "1.2",
+			"competence": "beurteilen eigenes und fremdes Vortragsverhalten, indem sie erarbeitete Feedbackmethoden selbständig nutzen.",
+			"lessons": [
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The case and transfer task formulate observable presentation feedback. Peer feedback on a live talk stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.3",
+			"competence": "beteiligen sich konstruktiv an Gesprächen und setzen versiert verbale und nonverbale Mittel ein.",
+			"lessons": [
+				"vier-seiten"
+			],
+			"status": "supported",
+			"evidence": "The workshop practises clarification, register and possible interpretations of one utterance. Authentic conversations and nonverbal feedback stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.3",
+			"competence": "reflektieren kriterienorientiert ihr eigenes Gesprächsverhalten, bewerten das Gesprächsverhalten ihrer Mitschülerinnen und Mitschüler kritisch und geben konstruktiv Rückmeldung.",
+			"lessons": [
+				"moderation-und-lernziel",
+				"vier-seiten"
+			],
+			"status": "supported",
+			"evidence": "Learners use observable criteria and propose focused feedback. Peer and self-observation in a real conversation stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.3",
+			"competence": "diskutieren und debattieren, indem sie ihren eigenen Standpunkt begründet, nachvollziehbar und differenziert darstellen und ggf. verändern. Sie wählen die passende Sprachebene (z. B. Dialekt, Standardsprache, Fachsprache) versiert und berücksichtigen Inhalts- und Beziehungsebene nach einem Kommunikationsmodell.",
+			"lessons": [
+				"vier-seiten",
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "The tasks practise fair paraphrase, weighting a concern, register and a concrete compromise. Discussing and changing a live position stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.3",
+			"competence": "leiten mithilfe von selbst erstellten Moderationsplänen versiert Gespräche, indem sie das Gespräch im Fluss halten, Argumente einander gegenüberstellen, Inhalte zusammenfassen, Entscheidungen oder Kompromisse herbeiführen, und reflektieren im Anschluss die Gespräche.",
+			"lessons": [
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "Learners draft a moderation plan, interim summary and testable compromise. Facilitating a full discussion and reflecting together stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.3",
+			"competence": "reflektieren ihr Lernverhalten im Hinblick auf die Abschlussprüfung, indem sie sich angemessene Ziele setzen, Lernschritte planen und Lernerfolge erkennen.",
+			"lessons": [
+				"moderation-und-lernziel"
+			],
+			"status": "supported",
+			"evidence": "The transfer task turns specific feedback into an observable next step and check. Peer learning conversations and long-term reflection stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.4",
+			"competence": "setzen nach der Auseinandersetzung mit der Rollenbiografie verschiedene Ausdrucksformen und sprechgestaltende Mittel bewusst ein und praktizieren unterschiedliche Formen szenischen Darstellens.",
+			"lessons": [
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "Learners derive voice and actions from a role biography and move a source scene between media. Rehearsal and staging with other learners stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.4",
+			"competence": "reflektieren szenische Darstellungen (z. B. Theaterbesuch), beschreiben die Wirkung der einzelnen Aspekte hinsichtlich der stimmlichen Variation, des Ausdruck in Mimik, Gestik sowie Körperhaltung und diskutieren Handlungsalternativen.",
+			"lessons": [
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "The cases compare body movement and an alternative action. Watching and discussing a complete performance stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "1.4",
+			"competence": "adaptieren Texte, die durch unterschiedliche Medien dargestellt werden, und nutzen ein angemessenes Repertoire an sprachlichen, körpersprachlichen sowie stimmlichen Mitteln zur szenischen Darstellung.",
+			"lessons": [
+				"szenenwerkstatt"
+			],
+			"status": "supported",
+			"evidence": "The transfer task replaces stage movement with sound and dialogue. Actual performance, voice and peer reflection stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "2.1",
+			"competence": "wenden Lese- und Texterschließungstechniken eigenständig in komplexen kontinuierlichen und diskontinuierlichen Texten an und visualisieren Gelesenes grafisch sowie strukturiert.",
+			"lessons": [
+				"lesestrategien-grafik"
+			],
+			"status": "implemented",
+			"evidence": "Learners scan the material, check its unit and denominator, and switch between two graphical comparisons."
+		},
+		{
+			"track": "M",
+			"lb": "2.1",
+			"competence": "recherchieren eigenverantwortlich zu Texten zusätzliches Hintergrundwissen aus unterschiedlichen Medien und nutzen die Zusatzinformationen (z. B. biografischer, historischer oder soziokultureller Kontext) für die Textinterpretation.",
+			"lessons": [
+				"kontext-recherche"
+			],
+			"status": "supported",
+			"evidence": "The dossier distinguishes text evidence from an archive note and an unverified claim. Independent research across real media stays with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "2.2",
+			"competence": "interpretieren eigenständig komplexe Texte, indem sie Erwartungen formulieren, ihre Deutungen mit Zitaten belegen, literarische Figuren als Archetypen und Repräsentanten für Werthaltungen erkennen und sich mit anderen darüber austauschen.",
+			"lessons": [
+				"kurzgeschichte-deutung"
+			],
+			"status": "supported",
+			"evidence": "The short story models a values conflict, justified interpretation and a change of perspective. Open exchange about alternative readings stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "2.2",
+			"competence": "unterscheiden eigenständig literarische Textsorten, diskutieren ihre spezifische Wirkung und stellen Bezüge zwischen Werk, Autorenbiografie und Entstehungszeit her.",
+			"lessons": [
+				"gedicht-und-drama",
+				"kontext-recherche"
+			],
+			"status": "supported",
+			"evidence": "Learners compare form and effect, then prepare a source-based contextual reading. Discussion and independent work on a published text and its author stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "2.2",
+			"competence": "erschließen ein auf der Basis von Leseempfehlungen (z. B. Rezensionen, Bestsellerlisten) selbst ausgewähltes Jugendbuch eigenständig mithilfe produktiver und analytischer Methoden.",
+			"lessons": [
+				"jugendbuch-werkstatt"
+			],
+			"status": "supported",
+			"evidence": "The workshop combines a recommendation, a reading-test question and a creative response with evidence. Selecting and reading a complete book stay with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "2.2",
+			"competence": "wenden im Rahmen der Interpretation schwieriger literarischer Texte Fachbegriffe eigenständig und sicher an (z. B. auktoriale Erzählperspektive, Zeilensprung).",
+			"lessons": [
+				"gedicht-und-drama",
+				"kurzgeschichte-deutung"
+			],
+			"status": "implemented",
+			"evidence": "Learners use literary terms for line breaks, stage directions, perspective and an open ending."
+		},
+		{
+			"track": "M",
+			"lb": "2.3",
+			"competence": "entnehmen aus komplexen, eigenständig recherchierten Texten aus unterschiedlichen Medien gezielt Informationen zur Entwicklung von Standpunkten und zur interessengeleiteten Ausweitung von Kenntnissen (z. B. zu lebensbedeutsamen, auch berufsorientierenden Themen).",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "supported",
+			"evidence": "Learners extract evidence from a notice and a list and practise a follow-up research question. Independent work with longer real-world sources stays with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "2.3",
+			"competence": "werten selbständig kontinuierliche und diskontinuierliche Texte aus unterschiedlichen Medien aus, indem sie die Textfunktion analysieren, wesentliche Textaussagen unter der Verwendung von Zitaten herausarbeiten und begründet Schlussfolgerungen ziehen.",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "implemented",
+			"evidence": "The tasks match each conclusion to its source, quote the appeal and check overlapping counts."
+		},
+		{
+			"track": "M",
+			"lb": "2.3",
+			"competence": "erkennen die Intention unterschiedlicher Texte (z. B. Information, Kritik, Appell) auch unter Einbeziehung ihrer Sprachcodes und beurteilen Texte kritisch hinsichtlich ihres Informationsgehalts.",
+			"lessons": [
+				"sachtext-quellenvergleich"
+			],
+			"status": "implemented",
+			"evidence": "An appeal and a list are compared for function, audience, wording and evidential limits."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "erkennen und werten die Wirkung grundlegender Darstellungsmittel audiovisueller und digitaler Medien sowie die Vermischung von Realität und Fiktion in medialen Darstellungen (z. B. Scripted Reality).",
+			"lessons": [
+				"storyboard-und-schnitt"
+			],
+			"status": "implemented",
+			"evidence": "Learners reveal the last frame and distinguish shot, plausible inference and staged scene."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "interpretieren komplexe Darstellungsmittel sowie spezifische sprachliche Merkmale medialer Darbietungsformen eines Motivs (z. B. Vergleich von Computerspiel mit Film, Hörbuch, Graphic Novel oder Buch) unter Verwendung von Fachbegriffen und erstellen eigene mediale Produkte.",
+			"lessons": [
+				"storyboard-und-schnitt"
+			],
+			"status": "supported",
+			"evidence": "The transfer task compares a film storyboard with an audio treatment using media terms. Producing the full clip or audio version stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "nutzen geeignete Medien, die sie sich selbständig beschaffen (z. B. aus Bücherei, Mediathek), zur Freizeitgestaltung sowie zum Mediengenuss.",
+			"lessons": [
+				"medienprotokoll-und-teilen"
+			],
+			"status": "supported",
+			"evidence": "Learners compare media purposes and are prompted to select suitable media from a library. Finding and using library or media-library items independently stays with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "reflektieren ihren Medienkonsum sowie seine Folgen kritisch (z. B. Medienprotokoll) und beziehen dabei die Erfahrungen ihrer Mitschülerinnen und Mitschüler sowie empirisches Material aus verschiedenen Medien ein.",
+			"lessons": [
+				"medienprotokoll-und-teilen"
+			],
+			"status": "supported",
+			"evidence": "A two-day example and comparison guide support a reasoned observation. Personal logging, peer exchange and comparison with empirical data stay with the learner and class."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "verwenden die aktuellen digitalen Medien und sozialen Netzwerke kritisch und verantwortungsbewusst unter Beachtung wesentlicher rechtlicher und sozialer Grundlagen.",
+			"lessons": [
+				"medienprotokoll-und-teilen"
+			],
+			"status": "supported",
+			"evidence": "Learners check source and consent in a mock chat and decide how to respond. Responsible use in actual networks stays with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "2.4",
+			"competence": "nutzen für Präsentationen und zur kreativen Produktion selbständig und zielorientiert anspruchsvolle technische Hilfsmittel und Programme.",
+			"lessons": [
+				"storyboard-und-schnitt",
+				"freier-vortrag"
+			],
+			"status": "supported",
+			"evidence": "The story and presentation tasks specify framing, sound and a useful visual. Operating production and presentation software stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "3.1",
+			"competence": "nutzen situations- und adressatenbezogen digitale und nichtdigitale Medien zum Verfassen eigener Texte und wählen für eine textkohärente Darstellung spezifische Gestaltungselemente (z. B. Sprache, Layout).",
+			"lessons": [
+				"formular-und-layout"
+			],
+			"status": "supported",
+			"evidence": "Learners choose a table or prose, then adapt a layout for print and screen. Practice with document and spreadsheet software stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "3.1",
+			"competence": "füllen auch differenzierte Formulare selbständig aus, auch digital (z. B. Onlinebewerbungen).",
+			"lessons": [
+				"formular-und-layout"
+			],
+			"status": "implemented",
+			"evidence": "The guided task fills fields with fictional data, then checks required format and date."
+		},
+		{
+			"track": "M",
+			"lb": "3.1",
+			"competence": "integrieren direkte und indirekte Zitate zielorientiert in eigene Texte und geben auch Quellen zweckentsprechend und formgerecht an.",
+			"lessons": [
+				"zitieren-und-quelle"
+			],
+			"status": "implemented",
+			"evidence": "Learners quote a sentence, paraphrase with attribution and give a complete source for the material."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "entwickeln selbständig einen geordneten, auf das Schreibziel funktional ausgerichteten Schreibplan zu komplexen Sachverhalten und reflektieren das Ergebnis.",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "Learners sort claims around a guiding question, plan a table and justify what to retain."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "wenden im Rahmen des produktiven Schreibens verschiedene Erzähltechniken an und setzen dabei sprachlich gestalterische Mittel bewusst ein (z. B. Metaphern, rhetorische Fragen).",
+			"lessons": [
+				"erzaehltechnik"
+			],
+			"status": "implemented",
+			"evidence": "Learners write with a chosen perspective, repetition and metaphor, then explain the effect."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "nutzen das heuristische Schreiben zur Klärung des eigenen Standpunkts.",
+			"lessons": [
+				"schreibdenken-m9"
+			],
+			"status": "implemented",
+			"evidence": "Learners turn a divergent draft into a conditional thesis and identify what could change the conclusion."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "informieren über Sachverhalte, Gegebenheiten und Vorgänge (z. B. aus Sachbüchern, Diskussionen, Dokumentationen) und halten Arbeitsergebnisse zusammenfassend in Form von sachlogisch aufgebauten kontinuierlichen und diskontinuierlichen Texten fest.",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "The report task asks for a coherent summary and a table that respects the data limits."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "wenden Formen zur Informationsverdichtung an (z. B. Exzerpt, Abstract).",
+			"lessons": [
+				"schreibplan-und-verdichten"
+			],
+			"status": "implemented",
+			"evidence": "The workshop distinguishes excerption from summary and practises an abstract with a source constraint."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "nehmen zu aktuellen Themen Stellung, indem sie Thesen formulieren, Argumente und Gegenargumente benennen und gewichten sowie Schlussfolgerungen ziehen und nutzen für das Erörtern bzw. zur Darstellung von Problemen auch journalistische Textformen (z. B. Kritik, Leitartikel).",
+			"lessons": [
+				"stellungnahme-abwaegen",
+				"textvergleich-und-journalismus"
+			],
+			"status": "implemented",
+			"evidence": "Learners weigh a counterargument, justify a conditional conclusion and compare journalistic forms."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "setzen sprachliche Mittel des argumentierenden Schreibens zielgerichtet in eigenen Texten ein (z. B. Verstärkung von Wertungen und Appellen durch Modalität, Modalverben, Modaladverbien).",
+			"lessons": [
+				"stellungnahme-abwaegen",
+				"indirekte-rede"
+			],
+			"status": "implemented",
+			"evidence": "The tasks make learners choose modality deliberately and distinguish a reported proposition from a claim."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "stellen die Ergebnisse bei Textuntersuchungen auch im Vergleich mehrerer Texte strukturiert dar und achten auf die formale und stilistisch unterschiedliche Gestaltungsweise der Textsorten.",
+			"lessons": [
+				"textvergleich-und-journalismus"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare both texts by one criterion, support the comparison with wording and draft contrasting genres."
+		},
+		{
+			"track": "M",
+			"lb": "3.2",
+			"competence": "erstellen in Kooperation mit dem Fach Wirtschaft und Beruf und den berufsorientierenden Wahlpflichtfächern formalisierte Texte (z. B. Projektmappe, Geschäftsbrief), auch für das Berufswahlportfolio, und wählen situationsangemessen das geeignete Medium.",
+			"lessons": [
+				"projektmappe-und-bewerbung",
+				"formular-und-layout"
+			],
+			"status": "supported",
+			"evidence": "A project record, portal application and business letter model formal contexts and media choices. Cross-subject portfolio work and the real application process stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "3.3",
+			"competence": "überprüfen fremde sowie eigene Texte kritisch und achten auf Angemessenheit und Wirksamkeit sprachlicher Gestaltungsmittel mit Blick auf Situations- und Adressatenbezug. Bei Rückmeldungen an Mitschülerinnen und Mitschüler achten sie auf einen respektvollen Umgang miteinander.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "supported",
+			"evidence": "Learners revise a draft in stages and formulate specific feedback. Live peer exchange stays in the classroom writing conference."
+		},
+		{
+			"track": "M",
+			"lb": "3.3",
+			"competence": "nutzen zur Textrevision situationsabhängig bekannte Feedbackmethoden.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "supported",
+			"evidence": "The transfer task asks for useful feedback criteria and follow-through. Peer feedback and using the selected method on a real draft stay in class."
+		},
+		{
+			"track": "M",
+			"lb": "3.3",
+			"competence": "überarbeiten eigene Texte inhaltlich, sprachlich und orthographisch (z. B. durch Kürzungen, Änderung von Formulierungen).",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "implemented",
+			"evidence": "Three revision passes separate content, wording and spelling. Learners evaluate a proposed correction in context."
+		},
+		{
+			"track": "M",
+			"lb": "3.3",
+			"competence": "reflektieren und bewerten den eigenen Schreibprozess eigenverantwortlich und setzen sich Ziele für weitere Schreibaufgaben.",
+			"lessons": [
+				"texte-revidieren"
+			],
+			"status": "implemented",
+			"evidence": "The rubric and transfer task ask for a personal, observable next writing goal."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "erklären die Herkunft und Bedeutung ausgewählter Begriffe aus Fachsprachen und zeigen die Merkmale unterschiedlicher Fachsprachen auf.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "supported",
+			"evidence": "Learners explain a technical term's meaning and origin, then select a register. Comparing and discussing terminology from other subjects stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "unterscheiden weitere Sprachvarietäten (z. B. Soziolekt, geschlechtsspezifische Sprache) und beschreiben deren Eigenschaften, um über variable Sprachregister zu verfügen und um Zusammenhänge von Sprache und sozialen Verhältnissen zu reflektieren.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "implemented",
+			"evidence": "The examples separate group or regional varieties from situation-based register choices."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "erkennen Phänomene des Sprachwandels (z. B. Weglassen von Artikeln, Rückgang der Genitivverwendung).",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare a reconstructed letter and chat, then plan a fair comparison across periods."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "reflektieren Unterschiede und Gemeinsamkeiten verschiedener Sprachen (z. B. Englisch, Herkunftssprachen der Schülerinnen und Schüler), auch um bestimmte Sprachentwicklungen (z. B. Modeerscheinungen, Neubildungen) einzuschätzen.",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners compare subject and verb forms in equivalent German and English messages."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "beschreiben die Wirkung weiterer rethorischer Formen des Sprachgebrauchs (z. B. Ironie, Personifikation), um Kommunikationsabsichten zu verstehen und sich selbst angemessen zu verständigen.",
+			"lessons": [
+				"ironie-und-personifikation"
+			],
+			"status": "implemented",
+			"evidence": "Learners describe an effect of irony and personification and write for two situations."
+		},
+		{
+			"track": "M",
+			"lb": "4.1",
+			"competence": "analysieren die Sprache in digitalen Formaten (z. B. Chat, soziale Netzwerke) und vergleichen sie mit der Standardsprache im Hinblick auf unterschiedliche sprachliche Mittel (z. B. Ellipse, Reduktion).",
+			"lessons": [
+				"sprachwandel-und-chat"
+			],
+			"status": "implemented",
+			"evidence": "Learners explain a chat ellipsis and rewrite it as a complete formal message."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "setzen den erweiterten Fach- und Bildungswortschatz in allen Fächern ein, um sich situationsangemessen fachspezifisch auszudrücken.",
+			"lessons": [
+				"fachwort-und-register"
+			],
+			"status": "supported",
+			"evidence": "Learners describe a technical finding with precise vocabulary and explain what changes for other audiences. Using terminology independently across school subjects stays in class."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "nutzen Wortbildungsmöglichkeiten (z. B. Reduktion) bei der Analyse und Produktion von Texten.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "Learners distinguish shortening, compounding and inflection and use them in a report."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "unterscheiden die bekannten Wortarten und setzen ihre Kenntnisse beim reflektierten Sprachhandeln ein.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "The workshop uses word-class probes and distinguishes a noun, adjective and verb in context."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "flektieren Wörter der ihnen bekannten Wortarten sicher, um diese Kenntnis für das eigene Sprachhandeln zu nutzen.",
+			"lessons": [
+				"wortbildung-und-flexion"
+			],
+			"status": "implemented",
+			"evidence": "Learners change verb person, noun number and the endings of article and adjective in a new sentence."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "verwenden die indirekte Rede zur distanzierten, berichtenden Wiedergabe von Äußerungen.",
+			"lessons": [
+				"indirekte-rede"
+			],
+			"status": "implemented",
+			"evidence": "The transfer task changes attribution, time reference and verb forms when reporting two statements."
+		},
+		{
+			"track": "M",
+			"lb": "4.2",
+			"competence": "setzen ihre Kenntnisse über Satzglieder beim mündlichen und schriftlichen Sprachhandeln ein.",
+			"lessons": [
+				"satzglieder-und-attribute"
+			],
+			"status": "implemented",
+			"evidence": "Learners move a complete constituent with its attributes, then choose the first constituent by purpose."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "wenden Regeln der deutschen Rechtschreibung richtig an: Getrennt- und Zusammenschreibung (z. B. Peripheriebereich, zwei Möglichkeiten, Entstehung neuer Wörter wie anhand, mithilfe, aufgrund), Schreibung von Straßennamen, Worttrennung.",
+			"lessons": [
+				"wortgrenzen-und-strassen",
+				"strassennamen-und-trennung"
+			],
+			"status": "implemented",
+			"evidence": "Learners practise acceptable spacing variants, names ending in a place-derived adjective and line-break rules."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "schreiben geläufige Wörter mit rechtschriftlichen Besonderheiten sowie häufig vorkommende Fremdwörter und Fachbegriffe richtig.",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "implemented",
+			"evidence": "Learners correct frequent loanwords and identify which spelling positions to remember."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "wenden gesicherte Rechtschreibstrategien zur individuellen Fehlervermeidung und Fehlerbehebung in selbst verfassten und fremden Texten an (z. B. in einem Rechtschreibgespräch).",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "implemented",
+			"evidence": "Learners select extension, derivation or dictionary lookup and explain their choices."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "setzen grammatikalisches Wissen und morphematische Zusammenhänge zur Rechtschreibung ein.",
+			"lessons": [
+				"rechtschreibstrategien",
+				"wortgrenzen-und-strassen"
+			],
+			"status": "implemented",
+			"evidence": "Learners use a word family, a loan prefix and the function of predicates to reason about spelling."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "erkennen individuelle Fehlerschwerpunkte und arbeiten an diesen mit selbst ausgewählten Trainingsprogrammen, um ihre Rechtschreibleistung zu verbessern.",
+			"lessons": [
+				"rechtschreibstrategien"
+			],
+			"status": "supported",
+			"evidence": "The transfer task uses an individual error pattern and plans a later transfer check. Self-selected practice and sustained progress measurement stay with the learner."
+		},
+		{
+			"track": "M",
+			"lb": "4.3",
+			"competence": "wenden die Regeln der Zeichensetzung (z. B. Gedankenstrich und Apostroph) sicher an und verbessern Fehler in eigenen und fremden Texten.",
+			"lessons": [
+				"apostroph-und-gedankenstrich"
+			],
+			"status": "implemented",
+			"evidence": "The correction task applies apostrophes, paired dashes and subordinate-clause commas."
+		}
+	]
+}

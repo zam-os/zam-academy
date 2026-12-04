@@ -131,6 +131,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | French 8 Realschule (Bavaria, IIIa) | [`franzoesisch-realschule-8/`](franzoesisch-realschule-8/) | Published by Pages on merge | `zam-academy:franzoesisch-realschule-8` |
 | Deutsch 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`deutsch-mittelschule-7/`](deutsch-mittelschule-7/) | https://academy.zam-os.org/deutsch-mittelschule-7/ | `zam-academy:deutsch-mittelschule-7` |
 | Deutsch 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`deutsch-mittelschule-8/`](deutsch-mittelschule-8/) | https://academy.zam-os.org/deutsch-mittelschule-8/ | `zam-academy:deutsch-mittelschule-8` |
+| German 9 Mittelschule (Bavarian LehrplanPLUS, R9 and M9; [coverage](docs/deutsch-mittelschule-9-coverage.md)) | [`deutsch-mittelschule-9/`](deutsch-mittelschule-9/) | Built by Pages on merge | `zam-academy:deutsch-mittelschule-9` |
 | Geschichte/Politik/Geographie 5 Mittelschule (LehrplanPLUS Bayern) | [`gpg-mittelschule-5/`](gpg-mittelschule-5/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-5` |
 | Geschichte/Politik/Geographie 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-8/`](gpg-mittelschule-8/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-8` |
 | Geschichte/Politik/Geographie 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-9/`](gpg-mittelschule-9/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-9` |
