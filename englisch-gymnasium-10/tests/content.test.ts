@@ -72,8 +72,8 @@ describe("curriculum and lesson contracts", () => {
 			for (const id of row.lessons)
 				expect(LESSONS.find((lesson) => lesson.id === id)?.bindings, row.id).toContain(row.lb);
 		}
-		expect(coverage.rows.filter((row) => row.status === "implemented")).toHaveLength(24);
-		expect(coverage.rows.filter((row) => row.status === "supported")).toHaveLength(15);
+		expect(coverage.rows.filter((row) => row.status === "implemented")).toHaveLength(23);
+		expect(coverage.rows.filter((row) => row.status === "supported")).toHaveLength(16);
 		for (const lesson of LESSONS) {
 			expect(lesson.bindings, lesson.id).toEqual([
 				...new Set(
@@ -156,7 +156,18 @@ describe("curriculum and lesson contracts", () => {
 		]) {
 			expect(germanField).not.toMatch(/\d\.\d/);
 		}
-		for (const text of [...lesson.paragraphs, lesson.material, lesson.takeaway])
+		for (const text of [
+			...lesson.paragraphs,
+			lesson.material,
+			lesson.takeaway,
+			lesson.skill,
+			lesson.materialLabel,
+			lesson.quiz.explanation,
+			...lesson.practice.map((item) => item.feedback),
+			...Object.values(lesson.tasks).flatMap((task) => task.criteria),
+			...lesson.workshop.goals.flatMap((goal) => [goal.label, goal.explanation]),
+			...workshopPieces(lesson.workshop.visual).map((piece) => piece.note),
+		])
 			expect(text, lesson.id).not.toMatch(/'/);
 		expect(new Set(quizOptions(lesson)).size).toBe(3);
 		const pieces = workshopPieces(lesson.workshop.visual);

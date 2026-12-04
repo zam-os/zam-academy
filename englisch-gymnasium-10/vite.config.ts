@@ -7,7 +7,7 @@ export default defineConfig({
 	base: "/englisch-gymnasium-10/",
 	plugins: [viteSingleFile()],
 	server: {
-		port: 5335,
+		port: 5336,
 		strictPort: true,
 		open: false,
 	},

@@ -24,8 +24,8 @@ The Grade 10 page specifies no hours per learning area. The
 expectations and topic entries (E10-01 to E10-39); the grammar sublist stays part
 of its expectation (E10-16). `npm test` runs `scripts/check-curriculum.mjs`, which
 compares every whitespace-normalised `competence` with the snapshot
-(`39 verbatim curriculum rows found`) and checks all three hashes. 24 rows are
-implemented and 15 supported; supported rows name what stays in class (live
+(`39 verbatim curriculum rows found`) and checks all three hashes. 23 rows are
+implemented and 16 supported; supported rows name what stays in class (live
 conversation and presentation, authentic recordings and films, a class novel,
 independent research).
 

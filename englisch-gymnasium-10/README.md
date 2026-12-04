@@ -29,7 +29,7 @@ npm run dev
 npm run package:zip
 ```
 
-The dev server uses port 5335. The offline ZIP contains a self-contained HTML
+The dev server uses port 5336. The offline ZIP contains a self-contained HTML
 file and launchers for Windows, macOS and Linux. Progress and optional drafts
 stay in this browser. The reset button clears both. The app never sends the
 drafts or records speech.
