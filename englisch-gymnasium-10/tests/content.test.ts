@@ -251,21 +251,17 @@ describe("curriculum and lesson contracts", () => {
 	});
 });
 
-describe("proposal-only legacy mapping", () => {
-	const proposedIds = [
-		"01K8GAB0000000000000000J01",
-		"01K8GAB0000000000000000J02",
-		"01K8GAB0000000000000000J03",
-		"01K8GAB0000000000000000J04",
-		"01K8G8J0000000000000000J03",
-	];
+describe("approved legacy mapping", () => {
+	const legacyIds = legacyTiles.flatMap((tile) =>
+		tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
+	);
 
-	it("is a proposal that documents every mapped legacy item once", () => {
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+	it("records Thomas's approval and documents every legacy item once", () => {
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-12-04");
+		expect(mapping.source).toContain("Freigabe erteilt");
 		expect(mapping.sources.map(({ tile_id }) => tile_id)).toEqual([legacy10.tile_id, legacy8.tile_id]);
-		expect(mapping.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual([...proposedIds].sort());
-		for (const id of proposedIds) expect(legacyItems.map(({ id }) => id)).toContain(id);
+		expect(mapping.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual([...legacyIds].sort());
 		for (const row of mapping.rows) {
 			expect(row.reason.length, row.de_by_id).toBeGreaterThan(40);
 			if (row.category === "C") {
@@ -273,19 +269,30 @@ describe("proposal-only legacy mapping", () => {
 				expect(row.action).toBe("keep-active");
 			} else {
 				expect(["A", "B"]).toContain(row.category);
-				expect(row.action).toBe("propose-replace-after-approval");
+				expect(row.action).toBe("replace");
 				expect(items.filter(({ slug }) => slug === row.academy_slug)).toHaveLength(1);
 			}
 		}
 	});
 
-	it("declares no replacements or retirements until Thomas approves", () => {
+	it("declares exactly the approved replacements and retires nothing", () => {
+		const declared = items
+			.flatMap(({ slug, replaces }) => (replaces ?? []).map((id) => [id, slug]))
+			.sort();
+		const approvedRows = mapping.rows
+			.filter(({ action }) => action === "replace")
+			.map(({ de_by_id, academy_slug }) => [de_by_id, academy_slug])
+			.sort();
+		expect(declared).toEqual(approvedRows);
+		expect(approvedRows).toEqual([
+			["01K8G8J0000000000000000J03", "e10-civil-rights-check"],
+			["01K8GAB0000000000000000J01", "e10-speech-analysis-check"],
+			["01K8GAB0000000000000000J02", "e10-speech-analysis-composite"],
+			["01K8GAB0000000000000000J04", "e10-american-dream-composite"],
+		]);
 		expect(cell).not.toHaveProperty("replaces");
 		expect(cell).not.toHaveProperty("retired_items");
-		for (const atom of atoms) {
-			expect(atom).not.toHaveProperty("replaces");
-			for (const item of atom.practice_items) expect(item).not.toHaveProperty("replaces");
-		}
+		for (const atom of atoms) expect(atom).not.toHaveProperty("replaces");
 	});
 
 	it("keeps each A successor on the same retrieval and each B composite whole", () => {

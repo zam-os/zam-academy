@@ -43,6 +43,7 @@ npm run build
 node scripts/verify-browser.mjs
 node scripts/verify-release.mjs
 ZAM_CORE=<file URL of zam-core's dist/index.js> node ../scripts/validate-cells.mjs englisch-gymnasium-10
+ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-migration.mjs
 ```
 
 `verify-browser.mjs` uses the default macOS Chrome path or the path in
@@ -53,8 +54,7 @@ progress and reset.
 See the [curriculum matrix](coverage.json), [source-title checks](source-checks.json)
 and [curriculum and legacy notes](../docs/englisch-gymnasium-10-coverage.md).
 The [ZAM cell](cell.json) uses stable lesson deep links. The [legacy
-mapping](replaces-de-by.json) is a proposal only (`approved: null`): it proposes
-two A replacements, two B composite transfers and one C keep-active for the
-Grade 10 cell, plus the adoption of one neighbouring Grade 8 item. The cell
-declares no `replaces` or `retired_items` until Thomas approves. Package version
-0.0 awaits teacher review.
+mapping](replaces-de-by.json) was approved by Thomas on 2026-12-04: four review
+histories move to their successors (Grade 10 J01/J02/J04 and neighbouring
+Grade 8 J03), four legacy cards stay active and nothing is retired. Package
+version 0.0 awaits teacher review.

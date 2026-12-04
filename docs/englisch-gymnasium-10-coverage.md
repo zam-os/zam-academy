@@ -60,29 +60,31 @@ ushistory.org, migrationpolicy.org) are not linked. The lessons give no current
 statistics from memory; the American Dream and USA-today tasks ask pupils to
 research at the Pew Research Center.
 
-## Legacy cards (proposal only)
+## Legacy cards (approved)
 
-The [mapping](../englisch-gymnasium-10/replaces-de-by.json) is a **proposal**
-(`status: proposal-only`, `approved: null`). Only Thomas approves a card-history
-mapping. The fixtures match the bytes at zam-os/zam commit
-`d1fcaaa1a391c7945f55c7808a6e68bd382706df`. Until approval the cell declares no
-`replaces` and no `retired_items`, so the package publishes at version 0.0 without
-a history transfer.
+The [mapping](../englisch-gymnasium-10/replaces-de-by.json) was **approved by
+Thomas on 2026-12-04** („Freigabe erteilt! Du darfst als Admin mergen!“, given in
+the OpenCode session after the two open questions were put to him). The fixtures
+match the bytes at zam-os/zam commit
+`d1fcaaa1a391c7945f55c7808a6e68bd382706df`. The cell declares exactly the four
+approved `replaces` and no `retired_items`; the histories ship with this first
+publication.
 
 ### Grade 10 cell `de-by:gymnasium-10-englisch-rhetorik-stil-usa-21st-century`
 
-| Item | Category | Proposed decision |
+| Item | Category | Decision |
 | --- | :---: | --- |
-| J01 | A | Replace with `e10-speech-analysis-check`: the anaphora in King's *I have a dream*, against the same alliteration distractor. |
-| J02 | B | Keep the whole rhetoric composite (devices, ethos/pathos/logos, three-part analysis model) with its full question_segments and sample_solution on `e10-speech-analysis-composite`. |
+| J01 | A | Replaced by `e10-speech-analysis-check`: the anaphora in King's *I have a dream*, against the same alliteration distractor. |
+| J02 | B | The whole rhetoric composite (devices, ethos/pathos/logos, three-part analysis model) is kept with its full question_segments and sample_solution on `e10-speech-analysis-composite`. |
 | J03 | C | Keep active. The Declaration of Independence as a founding document is Grade 8 content (E8-41); Grade 10 references it only as the root of the American Dream. |
-| J04 | B | Keep the whole USA-21st-century composite (American Dream, Civil Rights legacy, melting pot/salad bowl, checks and balances) with its full question and sample_solution on `e10-american-dream-composite`. The checks-and-balances part revises Grade 8 E8-39. |
+| J04 | B | The whole USA-21st-century composite (American Dream, Civil Rights legacy, melting pot/salad bowl, checks and balances) is kept with its full question and sample_solution on `e10-american-dream-composite`. The checks-and-balances part revises Grade 8 E8-39. |
 
-### Neighbouring-grade item proposed for adoption (question for Thomas)
+### Adopted neighbouring-grade item
 
-| Cell | Item | Category | Proposed decision |
+| Cell | Item | Category | Decision |
 | --- | --- | :---: | --- |
-| `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` | J03 | A | Replace with `e10-civil-rights-check`: Martin Luther King Jr. delivered *I Have a Dream* at the 1963 March on Washington, against the same Abraham Lincoln distractor. The Civil Rights Movement is Grade 10 content (E10 LB 5). |
+| `de-by:gymnasium-8-englisch-past-perfect-passive-indirect-speech-usa` | J03 | A | Replaced by `e10-civil-rights-check`: Martin Luther King Jr. delivered *I Have a Dream* at the 1963 March on Washington, against the same Abraham Lincoln distractor. The Civil Rights Movement is Grade 10 content (E10 LB 5). |
+| same cell | J01, J02, J04 | C | Keep active, not claimed here. J01 (reported speech) was already transferred by `englisch-gymnasium-9`; J02 and J04 are composites that stay active as in the approved `englisch-gymnasium-8` mapping. |
 
 Before proposing the adoption, `git grep` over `*/cell.json` and
 `*/replaces-de-by.json` found Grade 8 J03 only as `keep-active` in
@@ -93,9 +95,12 @@ Grade 10 cell. The Grade 9 cell is already mapped by `englisch-gymnasium-9`
 does not touch it. Grade 8 J01 (reported speech) was transferred by
 `englisch-gymnasium-9` and is not claimed here.
 
-**Open question for Thomas in the pull request:** should the neighbouring Grade 8
-J03 (Martin Luther King) be adopted into this Grade 10 mapping, and are the two B
-composite transfers (J02, J04) acceptable as whole-card history moves?
+**Result:** 4 replaces (2 A, 2 B) and 4 C keep-active; nothing is retired.
+`scripts/validate-migration.mjs` installs both legacy cells and this cell in
+throw-away libraries: the four histories move unchanged, the four old items leave
+active reviews, the four C cards stay active, all 92 cards enrol fresh, repeated
+installs change nothing, and a learner holding cards on an old item and its
+successor makes the install refuse and roll back.
 
 [e9]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/englisch/1-fremdsprache
 [e10]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch
