@@ -136,6 +136,7 @@
   "physik-realschule-10": {"cellChecks": ["validate-migration"]},
   "physik-realschule-7": {"cellChecks": ["validate-migration"]},
   "physik-realschule-8": {"cellChecks": ["validate-migration"]},
+  "politik-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "politik-gymnasium-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "politik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "politik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
