@@ -29,7 +29,7 @@ const documents: ReadonlyArray<[id: string, label: string, url: string]> = [
   ["ermaechtigung", "Reichsgesetzblatt · Ermächtigungsgesetz mit Wortlaut (Wikisource)", "https://de.wikisource.org/wiki/Gesetz_zur_Behebung_der_Not_von_Volk_und_Reich"],
   ["indoktrination", "USHMM · Schule und Indoktrination mit Buchseite (Englisch)", "https://encyclopedia.ushmm.org/content/en/article/indoctrinating-youth"],
   ["dachau", "KZ-Gedenkstätte Dachau · Digitales Gedenkbuch", "https://www.kz-gedenkstaette-dachau.de/forschung-und-sammlung/digitales-gedenkbuch/"],
-  ["dachau-briefe", "KZ-Gedenkstätte Dachau · Archivzugang zu Häftlingsbriefen", "https://www.kz-gedenkstaette-dachau.de/nachrichten/dokumentenuebergabe-im-nordrhein-westfaelischen-landtag/"],
+  ["dachau-briefe", "KZ-Gedenkstätte Dachau · Bericht über Häftlingsbriefe und Postzensur", "https://www.kz-gedenkstaette-dachau.de/nachrichten/dokumentenuebergabe-im-nordrhein-westfaelischen-landtag/"],
   ["weltkrieg", "DHM · Der Zweite Weltkrieg", "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg"],
   ["besatzung", "USHMM · Der Überfall auf die Sowjetunion", "https://encyclopedia.ushmm.org/content/de/article/invasion-of-the-soviet-union-june-1941"],
   ["kriegsende", "US National Archives · Japans Kapitulation (Englisch)", "https://www.archives.gov/milestone-documents/surrender-of-japan"],

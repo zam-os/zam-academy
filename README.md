@@ -315,7 +315,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte 6 Gymnasium: cd geschichte-gymnasium-6 (dev server on :5259)
 # Geschichte 7 Gymnasium: cd geschichte-gymnasium-7 (dev server on :5290)
 # History 8 Gymnasium: cd geschichte-gymnasium-8 (dev server on :5301)
-# History 9 Gymnasium: cd geschichte-gymnasium-9 (dev server on :5331)
+# History 9 Gymnasium: cd geschichte-gymnasium-9 (dev server on :5332)
 # Politik und Gesellschaft 8 Gymnasium: cd politik-gymnasium-8 (dev server on :5293)
 # Politik und Gesellschaft 9 Gymnasium: cd politik-gymnasium-9 (dev server on :5324)
 # Grade 9 Biology Gymnasium: cd biologie-gymnasium-9 (dev server on :5326)

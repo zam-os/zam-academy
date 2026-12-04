@@ -26,7 +26,7 @@ npm run build
 npm run package:zip
 ```
 
-The development server uses port 5331. The build in `dist/index.html` runs
+The development server uses port 5332. The build in `dist/index.html` runs
 offline. The release script packages it with launchers and `cell.json` in
 `release/ZAM-Academy-Geschichte-9-Gymnasium-offline.zip`. Source links open
 when clicked and require connectivity. Progress and drafts are stored in the
