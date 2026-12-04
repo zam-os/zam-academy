@@ -692,25 +692,28 @@ export const bundestagswahlLab: LabDef = {
       },
       { name: `Partei E (${fmtDe(res.pctE)} %)`, seats: res.seatsE, col: P.plum },
     ];
-    const halfX = 220 + (316 / 320) * 372;
+    const barX = 212;
+    const barW = 290;
+    const halfX = barX + (316 / 320) * barW;
     return svg(
       620,
-      250,
+      254,
       "Sitzverteilung im Bundestag mit 630 festen Sitzen",
-      `${panel(8, 8, 604, 234, "panel-bg")}
-       ${label(24, 32, `630 Sitze gesamt · A + B: ${fmtDe(res.seatsA + res.seatsB)} Sitze (Mehrheit ab 316)`, "lbl small strong", "start")}
+      `${panel(8, 8, 604, 238, "panel-bg")}
+       ${label(24, 30, `630 Sitze gesamt · A + B: ${fmtDe(res.seatsA + res.seatsB)} Sitze (Mehrheit ab 316)`, "lbl small strong", "start")}
+       ${label(halfX, 48, "316", "lbl tiny muted")}
        ${rows
          .map((r, i) => {
-           const y = 52 + i * 32;
-           const w = Math.max(0, (r.seats / 320) * 372);
+           const y = 58 + i * 30;
+           const w = Math.max(0, (r.seats / 320) * barW);
            return `${label(24, y + 14, r.name, "lbl tiny strong", "start")}
-             <rect x="220" y="${y + 2}" width="372" height="16" rx="6" fill="var(--line)" opacity="0.45"/>
-             <rect x="220" y="${y + 2}" width="${w > 0 ? Math.max(5, w).toFixed(1) : 0}" height="16" rx="6" fill="${r.col}"/>
-             ${label(592, y - 1, `${fmtDe(r.seats)} Sitze`, "lbl tiny strong", "end")}`;
+             <rect x="${barX}" y="${y + 2}" width="${barW}" height="15" rx="6" fill="var(--line)" opacity="0.45"/>
+             <rect x="${barX}" y="${y + 2}" width="${w > 0 ? Math.max(5, w).toFixed(1) : 0}" height="15" rx="6" fill="${r.col}"/>
+             ${label(592, y + 14, `${fmtDe(r.seats)} Sitze`, "lbl tiny strong", "end")}`;
          })
          .join("")}
-       <line x1="${halfX.toFixed(1)}" y1="46" x2="${halfX.toFixed(1)}" y2="206" stroke="var(--f-ink)" stroke-width="1.5" stroke-dasharray="4 3"/>
-       ${labels(24, 224, `Unberücksichtigte Zweitstimmen: ${fmtDe(res.unberuecksichtigtPct)} % · Koalition A + B: ${res.seatsA + res.seatsB >= 316 ? "eigene Mehrheit" : "ohne Mehrheit (Dreierbündnis nötig)"}`, "lbl tiny strong", "start", 14)}`,
+       <line x1="${halfX.toFixed(1)}" y1="53" x2="${halfX.toFixed(1)}" y2="206" stroke="var(--f-ink)" stroke-width="1.5" stroke-dasharray="4 3"/>
+       ${labels(24, 228, `Unberücksichtigte Zweitstimmen: ${fmtDe(res.unberuecksichtigtPct)} % · Koalition A + B: ${res.seatsA + res.seatsB >= 316 ? "eigene Mehrheit" : "ohne Mehrheit (Dreierbündnis nötig)"}`, "lbl tiny strong", "start", 14)}`,
     );
   },
   readout: (s) => {

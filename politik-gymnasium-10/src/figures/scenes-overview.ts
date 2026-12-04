@@ -13,7 +13,7 @@ export function heroPanorama(): string {
      <rect x="0" y="114" width="860" height="46" fill="var(--f-land)"/>
      <line x1="0" y1="114" x2="860" y2="114" stroke="var(--f-line)" stroke-width="1.5"/>
      <!-- 1: Werte & Grundrechte -->
-     <path d="M108 32 L144 46 V72 C144 92 128 104 108 110 C88 104 72 92 72 72 V46 Z" fill="var(--f-panel)" stroke="${P.teal}" stroke-width="2.5"/>
+     <path d="M108 30 L154 45 V74 C154 94 133 106 108 112 C83 106 62 94 62 74 V45 Z" fill="var(--f-panel)" stroke="${P.teal}" stroke-width="2.5"/>
      ${label(108, 76, "Art. 1 · 20 · 79", "lbl tiny strong")}
      ${label(108, 134, "1 · Werte & Grundrechte", "lbl tiny strong")}
      <!-- 2: Wahl & Pluralismus -->

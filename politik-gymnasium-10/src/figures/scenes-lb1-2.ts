@@ -259,39 +259,39 @@ export function verfassungsSchutzring(active = 0): ExplorerFigureOutput {
   ];
   const diagram = svg(
     640,
-    240,
+    248,
     "Schutzarchitektur der wehrhaften Demokratie: Art. 1, Art. 20 und Art. 79 Abs. 2–3 GG",
-    `${panel(8, 8, 624, 224, "panel-bg")}
+    `${panel(8, 8, 624, 232, "panel-bg")}
      ${label(320, 32, "Dreifacher Schutzring des Grundgesetzes (Wehrhafte Demokratie)", "lbl small strong")}
      ${expGroup(
        3,
        active,
        parts[3].label,
-       `<rect class="exp-frame" x="44" y="48" width="552" height="168" rx="22" fill="var(--surface)" stroke="${P.red}" stroke-width="2.5"/>
+       `<rect class="exp-frame" x="44" y="48" width="552" height="176" rx="22" fill="var(--surface)" stroke="${P.red}" stroke-width="2.5"/>
         ${label(320, 72, "Art. 79 Abs. 3 GG · Ewigkeitsklausel (unantastbarer Kern)", "lbl tiny strong")}`,
      )}
      ${expGroup(
        2,
        active,
        parts[2].label,
-       `<rect class="exp-frame" x="78" y="84" width="484" height="118" rx="16" fill="var(--accent-soft)" stroke="${P.amber}" stroke-width="2"/>
+       `<rect class="exp-frame" x="78" y="84" width="484" height="126" rx="16" fill="var(--accent-soft)" stroke="${P.amber}" stroke-width="2"/>
         ${label(320, 105, "Art. 79 Abs. 2 GG · 2/3 Bundestag + 2/3 Bundesrat für sonstige Artikel", "lbl tiny strong")}`,
      )}
      ${expGroup(
        0,
        active,
        parts[0].label,
-       `<rect class="exp-frame" x="104" y="120" width="206" height="68" rx="12" fill="var(--surface)" stroke="${P.teal}" stroke-width="2.2"/>
+       `<rect class="exp-frame" x="104" y="120" width="206" height="76" rx="12" fill="var(--surface)" stroke="${P.teal}" stroke-width="2.2"/>
         ${label(207, 145, "Art. 1 GG · Menschenwürde", "lbl tiny strong")}
-        ${label(207, 165, "Unmittelbare Bindung (Abs. 3)", "lbl tiny muted")}`,
+        ${label(207, 168, "Unmittelbare Bindung (Abs. 3)", "lbl tiny muted")}`,
      )}
      ${expGroup(
        1,
        active,
        parts[1].label,
-       `<rect class="exp-frame" x="330" y="120" width="206" height="68" rx="12" fill="var(--surface)" stroke="${P.blue}" stroke-width="2.2"/>
+       `<rect class="exp-frame" x="330" y="120" width="206" height="76" rx="12" fill="var(--surface)" stroke="${P.blue}" stroke-width="2.2"/>
         ${label(433, 145, "Art. 20 GG · Strukturprinzipien", "lbl tiny strong")}
-        ${label(433, 165, "Demokratie · Rechts- · Sozial- · Bundesstaat", "lbl tiny muted")}`,
+        ${labels(433, 163, "Demokratie · Rechtsstaat\nSozialstaat · Bundesstaat", "lbl tiny muted", "middle", 14)}`,
      )}`,
   );
   return { svg: diagram, parts };
