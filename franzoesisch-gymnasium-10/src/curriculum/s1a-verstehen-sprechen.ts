@@ -1,10 +1,9 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 1, erster Teil: Kommunikative Fertigkeiten (Kompetenzerwartungen 1.1.1 bis 1.1.6): längere Hör-
- * und Hörsehtexte, anspruchsvollere Lesetexte, Konflikt- und Dienstleistungsgespräche, Kurzpräsentation,
- * Erfahrungen und Pläne, Meinungen und Gefühle. Die App spielt keinen Ton ab und nimmt keine Sprache auf:
- * Hören und Sprechen übst du mit Transkripten, Gesprächsbausteinen und schriftlichen Planungen.
+ * Stufe 1, erster Teil: Kommunikative Fertigkeiten aus 1.1: Hör-/Hörsehtexte, Lesen, Präsentation,
+ * Meinung/Gefühle, Dienstleistung und Bewerbung sowie Erfahrungen und Pläne. Die App spielt keinen Ton
+ * ab und nimmt keine Sprache auf; sie liefert Transkripte, Gesprächsbausteine und schriftliche Planungen.
  */
 export const S1A: Lesson[] = [
   {
@@ -381,7 +380,7 @@ export const S1A: Lesson[] = [
           "Schreibe den vollständigen Text einer Kurzpräsentation (acht bis zehn Sätze) über ein Buch, eine Serie oder ein soziales Projekt. Er soll eine Frage an das Publikum, zwei Punkte im Hauptteil und eine begründete Bewertung enthalten.",
         hints: ["Nutze d’abord, ensuite, pour conclure.", "Begründe deine Bewertung mit parce que oder car."],
         model:
-          "Bonjour à tous! Est-ce que vous lisez des BD? Aujourd’hui, je vais vous présenter « Le Petit Prince » d’Antoine de Saint-Exupéry. D’abord, l’histoire: un pilote tombe en panne dans le désert et rencontre un petit garçon qui vient d’une autre planète. Ensuite, les personnages: le renard, la rose et le roi montrent les défauts des adultes. Le livre est court, mais il fait réfléchir. Pour conclure, je vous le conseille, car il parle de l’amitié d’une manière très simple. Merci de votre attention!",
+          "Bonjour à tous! Est-ce que vous aimez les livres courts qui font réfléchir? Aujourd’hui, je vais vous présenter « Le Petit Prince » d’Antoine de Saint-Exupéry. D’abord, l’histoire: un pilote tombe en panne dans le désert et rencontre un petit garçon qui vient d’une autre planète. Ensuite, les personnages: le renard et la rose aident le Petit Prince à comprendre l’amitié; les adultes rencontrés sur les planètes représentent des défauts. Le livre est court, mais il fait réfléchir. Pour conclure, je vous le conseille, car il parle de l’amitié d’une manière très simple. Merci de votre attention!",
         criteria: ["Der Text hat Einleitung mit Frage, Hauptteil mit zwei Punkten und Schluss.", "Die Bewertung ist begründet.", "Gliederungswörter verbinden die Teile."],
       },
     },

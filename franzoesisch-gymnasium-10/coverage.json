@@ -11,8 +11,8 @@
     "F1",
     "F2"
   ],
-  "core_lessons": 68,
-  "scope_note": "Französisch 10 gilt am bayerischen Gymnasium gemeinsam für die 1. und 2. Fremdsprache. Die 51 Kompetenzerwartungen und sieben ausdrücklich gelisteten Themeninhalte werden in einer gemeinsamen Lernreihe abgedeckt; zwei Sprachfolgen benötigen keine getrennten Cellen.",
+  "core_lessons": 64,
+  "scope_note": "Französisch 10 gilt am bayerischen Gymnasium gemeinsam für die 1. und 2. Fremdsprache. Die 51 Kompetenzerwartungen und sieben ausdrücklich gelisteten Themeninhalte werden in 64 curriculumsgebundenen Kernlektionen abgedeckt; vier kleine optionale landeskundliche Ergänzungen stammen aus dem übernommenen Französisch-10-Shell. Beide Sprachfolgen benötigen deshalb keine getrennten Cellen.",
   "neighbours": [
     {
       "grade": 9,
@@ -679,8 +679,8 @@
         "fr-strategien",
         "fr-fehlerprotokoll"
       ],
-      "status": "implemented",
-      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“; „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+      "status": "supported",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“ und „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ üben Planung, Auswahl und Reflexion in Skripten und schriftlichen Aufgaben; echte Hör-/Hörsehtexte und flüssige mündliche Produktion werden mit authentischen Medien und Partnern im Unterricht umgesetzt."
     },
     {
       "lb": 7,
@@ -689,11 +689,7 @@
       "kind": "expectation",
       "competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
       "lessons": [
-        "fr-soziales-engagement",
-        "fr-stars",
-        "fr-errungenschaften",
         "fr-berufswelt",
-        "fr-frankophonie",
         "fr-aktuelle-themen",
         "fr-14-juillet",
         "fr-nice-grenoble-maghreb",
@@ -702,8 +698,8 @@
         "fr-bande-dessinee",
         "fr-langues-arabe"
       ],
-      "status": "implemented",
-      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Berufs- und Arbeitswelt in Frankreich“ sowie 8 weitere Wiederholungslektionen: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+      "status": "supported",
+      "evidence": "Die Kernlektionen zu 14. Juli, Berufsleben, Nice/Grenoble und Maghreb, Film, Jugendroman, Comics, Sprache und Aktualität verbinden die Kompetenzen aus Lernbereichen 1–4 mit schriftlich planbaren und analysierbaren Kommunikationssituationen; echte Gespräche, Präsentationen und aktuelle Live-Recherche bleiben im Unterricht."
     },
     {
       "lb": 7,
@@ -712,10 +708,6 @@
       "kind": "expectation",
       "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und Kultur auseinander.",
       "lessons": [
-        "fr-soziales-engagement",
-        "fr-stars",
-        "fr-errungenschaften",
-        "fr-frankophonie",
         "fr-14-juillet",
         "fr-nice-grenoble-maghreb",
         "fr-cinema-francais",
@@ -723,7 +715,7 @@
         "fr-langues-arabe"
       ],
       "status": "implemented",
-      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Die Frankophonie: Französisch in Afrika und in Übersee“ sowie 5 weitere Wiederholungslektionen: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+      "evidence": "Die Kernlektionen zu 14. Juli, Nice/Grenoble und Maghreb, französischem Film, Jugendroman und Mehrsprachigkeit lassen Lernende kulturelle Darstellungen belegen, Perspektiven vergleichen und mit eigener Lebenswirklichkeit abwägen."
     },
     {
       "lb": 7,
@@ -756,7 +748,6 @@
       "kind": "content",
       "competence": "Geographie: Leben in einer größeren französischen Stadt – Chancen und Probleme (Verkehr, Wohnraum, ethnische und soziale Vielfalt, Arbeit, Kultur), u. a. anhand der Städte Nice und Grenoble ein Land des Maghreb",
       "lessons": [
-        "fr-frankophonie",
         "fr-nice-grenoble-maghreb"
       ],
       "status": "implemented",
@@ -794,14 +785,12 @@
       "kind": "content",
       "competence": "Kunst, Kultur und Literatur: le cinéma français: ein Film (ggf. in Ausschnitten) des 21. Jahrhunderts ein Jugendroman in Auszügen kurzer Einblick in die Vielfalt französischsprachiger Comics",
       "lessons": [
-        "fr-stars",
-        "fr-errungenschaften",
         "fr-cinema-francais",
         "fr-roman-jeunesse",
         "fr-bande-dessinee"
       ],
       "status": "implemented",
-      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Un film français du XXIe siècle“; „Un roman jeunesse en extraits“ sowie 1 weitere Wiederholungslektionen: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+      "evidence": "„Un film français du XXIe siècle“, „Un roman jeunesse en extraits“ und „La bande dessinée francophone“ decken die ausdrücklich genannten Bereiche Film, Jugendroman und Comics mit eigenen Analyse- und Kreativaufgaben ab."
     },
     {
       "lb": 7,
@@ -815,5 +804,12 @@
       "status": "implemented",
       "evidence": "„Mehrsprachigkeit und arabische Einflüsse“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
     }
-  ]
+  ],
+  "optional_lessons": [
+    "fr-soziales-engagement",
+    "fr-stars",
+    "fr-errungenschaften",
+    "fr-frankophonie"
+  ],
+  "optional_note": "Vier kleine landeskundliche Ergänzungen aus dem früher übernommenen Französisch-10-Realschule-Shell. Der Gymnasial-F10-Fachlehrplan nennt diese Themen nicht ausdrücklich; die Lektionen bleiben sichtbar, werden aber nicht als Abdeckung einer Gymnasialkompetenz gezählt."
 }

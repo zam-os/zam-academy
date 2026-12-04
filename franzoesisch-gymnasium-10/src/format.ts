@@ -1,6 +1,6 @@
 const nf = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 });
 
-export const fmt = (value: number): string => nf.format(value);
+export const fmt = (value: number): string => nf.format(value).replace("-", "−");
 
 export const money = (value: number): number => Math.round((value + Number.EPSILON) * 100) / 100;
 

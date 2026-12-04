@@ -49,6 +49,28 @@ assert.equal(
   coverage.rows.filter((row) => row.kind === "content").length,
   7,
 );
+assert.equal(coverage.core_lessons + coverage.optional_lessons.length, 68);
+assert.deepEqual(coverage.optional_lessons, [
+  "fr-soziales-engagement",
+  "fr-stars",
+  "fr-errungenschaften",
+  "fr-frankophonie",
+]);
+const mappedLessons = new Set(
+  coverage.rows.flatMap((row) => row.lessons),
+);
+for (const lesson of coverage.optional_lessons)
+  assert.equal(mappedLessons.has(lesson), false, lesson);
+for (const atom of cell.atoms) {
+  const lesson = new URL(atom.source_link).hash.slice("#lesson=".length);
+  if (coverage.optional_lessons.includes(lesson)) {
+    assert.equal(
+      atom.curricula.some((entry) => entry.provider === "lehrplanplus-bayern"),
+      false,
+      lesson,
+    );
+  }
+}
 const text = pageText(source);
 const missing = coverage.rows
   .filter((row) => !text.includes(row.competence.replace(/\s+/g, " ").trim()))

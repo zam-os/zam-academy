@@ -1,7 +1,7 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 5: Text- und Medienkompetenzen (Kompetenzerwartungen 3.1 bis 3.7): Texte mit Strategien
+ * Stufe 5: Text- und Medienkompetenzen (Kompetenzerwartungen 3.1 bis 3.8): Texte mit Strategien
  * erschließen und Fragen zum Global- und Detailverstehen beantworten, Textpassagen zusammenfassen,
  * problembehaftete Situationen im Rollenspiel, kreative Chatbeiträge mit Bildern, Aufbau formeller und
  * persönlicher Schreiben und Argumentationsstränge analysieren und selbst schreiben.

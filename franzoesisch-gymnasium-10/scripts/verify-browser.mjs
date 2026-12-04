@@ -224,6 +224,10 @@ try {
     );
     await evaluate('document.querySelector("#sources-note").open = true');
     assert.ok(await evaluate("document.querySelectorAll('#sources-note a').length >= 10"));
+    assert.match(
+      await evaluate("document.querySelector('#sources-note').innerText"),
+      /Hinweis für Eltern und Lehrkräfte/,
+    );
     if (width === 1280) await screenshot(`sources-${theme}`);
     await send("Target.closeTarget", { targetId: tab.targetId });
     targets.pop();

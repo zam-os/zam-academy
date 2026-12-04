@@ -110,7 +110,7 @@ export const S4: Lesson[] = [
     paragraphs: [
       "Deutschland und Frankreich haben zwischen 1870 und 1945 dreimal Krieg gegeneinander geführt. Nach dem Zweiten Weltkrieg wollten Politiker beider Länder einen neuen Weg. Am 9. Mai 1950 schlug der französische Außenminister **Robert Schuman** vor, die Kohle- und Stahlproduktion gemeinsam zu verwalten. Daraus entstand 1951 die Europäische Gemeinschaft für Kohle und Stahl, ein Anfang der heutigen **Europäischen Union**. Der 9. Mai ist deshalb der Europatag.",
       "Am **22. Januar 1963** unterzeichneten der französische Präsident **Charles de Gaulle** und der deutsche Bundeskanzler **Konrad Adenauer** in Paris den **Élysée-Vertrag** (le traité de l’Élysée). Beide Regierungen versprachen, sich regelmäßig zu treffen und vor allem die Jugend zusammenzubringen. Noch im selben Jahr wurde das **Deutsch-Französische Jugendwerk** (DFJW, französisch OFAJ) gegründet, das seitdem Austausche, Praktika und Begegnungen fördert. Der 22. Januar ist heute der Deutsch-Französische Tag.",
-      "Die Freundschaft lebt vor allem im Alltag: Es gibt mehr als 2 000 **Städtepartnerschaften** (les jumelages), viele Schulpartnerschaften, den deutsch-französischen Fernsehsender **Arte** und zahlreiche gemeinsame Ausbildungs- und Studiengänge. 2019 erneuerten beide Länder ihre Zusammenarbeit im **Vertrag von Aachen**. Für Europa gelten Deutschland und Frankreich als wichtiges Paar: Wenn sie sich einig sind, kommen in der EU oft Lösungen zustande.",
+      "Die Freundschaft lebt vor allem im Alltag: Zahlreiche **Städtepartnerschaften** (les jumelages), viele Schulpartnerschaften, der deutsch-französische Fernsehsender **Arte** und gemeinsame Ausbildungs- und Studiengänge verbinden Menschen. Die aktuelle Zahl der Partnerschaften wird über offizielle Quellen geprüft. 2019 erneuerten beide Länder ihre Zusammenarbeit im **Vertrag von Aachen**. Für Europa gelten Deutschland und Frankreich als wichtiges Paar: Wenn sie sich einig sind, kommen in der EU oft Lösungen zustande.",
       "Auf Französisch sprichst du darüber mit Wörtern wie la réconciliation (Versöhnung), l’amitié franco-allemande, un jumelage, une ville jumelée, un échange scolaire, la paix (Frieden), l’Union européenne. Typische Fehler: « franco-allemand » klein und mit Bindestrich, aber « les Français » und « les Allemands » groß; und nicht « la amitié », sondern l’amitié.",
     ],
     terms: [
@@ -120,7 +120,7 @@ export const S4: Lesson[] = [
       { term: "réconciliation", text: "Die Versöhnung, hier zwischen Deutschland und Frankreich nach den Kriegen." },
     ],
     takeaway:
-      "Nach drei Kriegen (1870–1945) folgten Versöhnung und Zusammenarbeit: Schuman-Plan 1950 (Anfang der EU), Élysée-Vertrag am 22. Januar 1963 (de Gaulle, Adenauer), DFJW/OFAJ 1963, mehr als 2 000 jumelages, Arte, Vertrag von Aachen 2019.",
+      "Nach drei Kriegen (1870–1945) folgten Versöhnung und Zusammenarbeit: Schuman-Plan 1950 (Anfang der EU), Élysée-Vertrag am 22. Januar 1963 (de Gaulle, Adenauer), DFJW/OFAJ 1963, viele jumelages, Arte, Vertrag von Aachen 2019. Aktuelle Zahlen werden in offiziellen Quellen recherchiert.",
     sourceIds: ["lp", "elysee", "dfjw"],
     quiz: {
       question: "Wer unterzeichnete 1963 den Élysée-Vertrag?",
@@ -184,7 +184,7 @@ export const S4: Lesson[] = [
           "Schreibe einen Artikel (acht bis zehn Sätze) auf Französisch für die Schülerzeitung eurer Partnerschule zum Deutsch-Französischen Tag: Erkläre kurz die Geschichte, nenne zwei Formen der Freundschaft heute und sage, was sie dir persönlich bedeutet.",
         hints: ["Gliedere: Titel, Geschichte, heute, persönliche Meinung.", "Verwende la réconciliation, le traité de l’Élysée, un jumelage, un échange."],
         model:
-          "Le 22 janvier, une journée pour l’amitié. Il y a plus de soixante ans, la France et l’Allemagne étaient des ennemies. Après la Seconde Guerre mondiale, elles ont choisi la réconciliation. Le 22 janvier 1963, Charles de Gaulle et Konrad Adenauer ont signé le traité de l’Élysée. La même année, l’OFAJ a été créé pour les jeunes. Aujourd’hui, il existe plus de 2 000 jumelages entre villes françaises et allemandes. Grâce aux échanges scolaires, beaucoup d’élèves ont des amis dans l’autre pays. Moi, j’ai fait un échange à Dijon l’année dernière, et ma correspondante est devenue une vraie amie. Pour moi, cette amitié est la preuve que la paix en Europe se construit avec les gens.",
+          "Le 22 janvier, une journée pour l’amitié. Il y a plus de soixante ans, la France et l’Allemagne étaient ennemies. Après la Seconde Guerre mondiale, elles ont choisi la réconciliation. Le 22 janvier 1963, Charles de Gaulle et Konrad Adenauer ont signé le traité de l’Élysée. La même année, l’OFAJ a été créé pour les jeunes. Aujourd’hui, de nombreux jumelages relient des villes françaises et allemandes. Grâce aux échanges scolaires, beaucoup d’élèves ont des amis dans l’autre pays. Moi, j’ai fait un échange à Dijon l’année dernière, et ma correspondante est devenue une vraie amie. Pour moi, cette amitié est la preuve que la paix en Europe se construit avec les gens.",
         criteria: ["Die geschichtlichen Angaben sind richtig.", "Zwei heutige Formen der Freundschaft sind genannt.", "Eine persönliche Stellungnahme schließt den Artikel ab."],
       },
     },

@@ -19,7 +19,12 @@ export { EDITORIAL_DATE, SOURCES, STAGES } from "./sources";
 /** The place of a lesson in the Fachlehrplan, for example "F10 LB 1.2: Grammatik". */
 function placed(lesson: Lesson): Lesson {
   const unit = UNITS[lesson.unit];
-  return { ...lesson, lehrplan: `F10 LB ${unit?.plan ?? lesson.unit}: ${unit?.title ?? lesson.unit}` };
+  return {
+    ...lesson,
+    lehrplan: lesson.optional
+      ? "Optionale landeskundliche Ergänzung · nicht als F10-Lehrplanabdeckung gezählt"
+      : `F10 LB ${unit?.plan ?? lesson.unit}: ${unit?.title ?? lesson.unit}`,
+  };
 }
 
 export const LESSONS: Lesson[] = [
@@ -42,8 +47,7 @@ export const LESSONS: Lesson[] = [
       UNIT_ORDER.indexOf(b.unit as (typeof UNIT_ORDER)[number])
   );
 
-/** Every lesson belongs to the Fachlehrplan; there are no optional ones. */
-export const CORE_LESSONS: Lesson[] = LESSONS;
+export const CORE_LESSONS: Lesson[] = LESSONS.filter((lesson) => !lesson.optional);
 
 export function findLesson(id: string): Lesson | undefined {
   return LESSONS.find((lesson) => lesson.id === id);

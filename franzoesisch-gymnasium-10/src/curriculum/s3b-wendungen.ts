@@ -1,7 +1,7 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 3, zweiter Teil: Wendungen, Wortbildung und Aussprache (Kompetenzerwartungen 1.2.1.5 bis 1.2.1.10,
+ * Stufe 3, zweiter Teil: Wendungen, Wortbildung und Aussprache (Kompetenzerwartungen 1.2.1.3 bis 1.2.1.8,
  * 1.2.3.1 und 1.2.3.2): Wertungen und Gefühle mit festen Wendungen im Subjonctif, Ratschläge und Befehle mit
  * dem Imperativ von être und avoir, Ersatzformen für das deutsche Passiv, Konnektoren wie même si und
  * pendant que, Umschreibung, Erschließen über Präfixe und Suffixe und Aussprache mit elektronischen Hilfen.

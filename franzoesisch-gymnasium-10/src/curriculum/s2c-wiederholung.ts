@@ -1,7 +1,7 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 2, dritter Teil: Texte selbstständig sprachlich optimieren (Kompetenzerwartung 1.2.2.4). Der Plan
+ * Stufe 2, dritter Teil: Texte selbstständig sprachlich optimieren (Kompetenzerwartung 1.2.2.5). Der Plan
  * nennt dafür die Wiederholung wichtiger Grammatikinhalte: regelmäßige und unregelmäßige Verben, Zeiten und
  * Modi, Stellung und Angleichung des Adjektivs, Objektpronomen mit ihrer Stellung, die Verneinungen und
  * komplexe Sätze (die komplexen Sätze übt die Lektion zu den Strukturwörtern in Stufe 1).

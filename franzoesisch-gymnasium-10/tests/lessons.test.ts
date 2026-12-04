@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ALL_EXPECTATIONS, findLesson, LESSONS, SOURCES, STAGES, UNIT_ORDER, UNITS } from "../src/curriculum";
 import { ROUND_SIZE } from "../src/exercises/practice";
+import { fmt } from "../src/format";
 import type { ChooseItem, CommaItem, Lesson } from "../src/model/types";
 import {
   checkChoose,
@@ -88,6 +89,33 @@ function checkChooseItem(item: ChooseItem, where: string) {
 }
 
 describe("lesson contract", () => {
+  it("formats negative German numbers with the real minus sign", () => {
+    expect(fmt(-12.5)).toBe("−12,5");
+  });
+  it("uses German decimal and minus conventions in learner-facing task text", () => {
+    for (const lesson of LESSONS) {
+      const learnerText = [
+        lesson.title,
+        lesson.intro,
+        ...lesson.paragraphs,
+        lesson.takeaway,
+        lesson.quiz.question,
+        lesson.quiz.answer,
+        ...lesson.quiz.wrong,
+        lesson.quiz.explanation,
+        ...lesson.tasks[1].hints,
+        lesson.tasks[1].prompt,
+        lesson.tasks[1].model,
+        ...lesson.tasks[2].hints,
+        lesson.tasks[2].prompt,
+        lesson.tasks[2].model,
+      ];
+      for (const text of learnerText) {
+        expect(text, lesson.id).not.toMatch(/\d\.\d/);
+        expect(text, lesson.id).not.toMatch(/-\d/);
+      }
+    }
+  });
   it("has unique, well-formed ids and every lesson belongs to a known unit of the Fachlehrplan", () => {
     const ids = LESSONS.map((l) => l.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -108,8 +136,12 @@ describe("lesson contract", () => {
   });
   it("names its place in the Fachlehrplan on every lesson", () => {
     for (const l of LESSONS) {
-      expect(l.lehrplan, l.id).toMatch(/^F10 LB \d(\.\d)?: .{8,}/);
-      expect(l.lehrplan, l.id).toContain(`LB ${UNITS[l.unit].plan}:`);
+      if (l.optional) {
+        expect(l.lehrplan, l.id).toMatch(/^Optionale landeskundliche Ergänzung/);
+      } else {
+        expect(l.lehrplan, l.id).toMatch(/^F10 LB \d(\.\d)?: .{8,}/);
+        expect(l.lehrplan, l.id).toContain(`LB ${UNITS[l.unit].plan}:`);
+      }
     }
   });
   it("lists the lessons in stage order, and within a stage in the order of the plan's units", () => {

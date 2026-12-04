@@ -135,6 +135,9 @@ describe("a learner can finish every lesson through the page", () => {
   it("opens with the lesson a ZAM card links to", () => {
     expect($(".lesson-title").textContent).toBe(LESSONS[0].title);
     expect($("#progress-count").textContent).toBe(`0 / ${CORE_LESSONS.length}`);
+    expect(document.querySelector("#sources-note")?.textContent).toContain(
+      "Hinweis für Eltern und Lehrkräfte",
+    );
   });
   it("keeps the lesson list behind a button on narrow screens and closes it after a choice", () => {
     const button = $<HTMLButtonElement>("#menu-button");
@@ -352,8 +355,9 @@ describe("a learner can finish every lesson through the page", () => {
   it("shows the map and links every lesson", () => {
     click($("#map-button"));
     expect(all(".map-card")).toHaveLength(7);
-    expect(all(".map-lesson.done").length).toBe(CORE_LESSONS.length);
-    expect(document.body.textContent).toContain("Alle Lektionen sind geschafft");
+    expect(all(".map-lesson.done:not(.optional)").length).toBe(CORE_LESSONS.length);
+    expect(all(".map-lesson.optional")).toHaveLength(LESSONS.length - CORE_LESSONS.length);
+    expect(document.body.textContent).toContain("Alle Kernlektionen sind geschafft");
   });
   it("puts the focus back on a button of the practice round after it was drawn again", () => {
     const lesson = findLesson("fr-ce-qui-ce-que");
@@ -372,7 +376,9 @@ describe("a learner can finish every lesson through the page", () => {
     const stale = JSON.stringify(parseProgress(null));
     localStorage.setItem(STORAGE_KEY, stale);
     window.dispatchEvent(new StorageEvent("storage", { key: STORAGE_KEY, newValue: stale }));
-    expect(all(".map-lesson.done").length).toBe(CORE_LESSONS.length);
+    expect(all(".map-lesson.done:not(.optional)").length).toBe(
+      CORE_LESSONS.length,
+    );
     expect(completion(parseProgress(localStorage.getItem(STORAGE_KEY))).done).toBe(0);
     click($("[data-lesson]"));
     expect(completion(parseProgress(localStorage.getItem(STORAGE_KEY))).done).toBe(CORE_LESSONS.length);

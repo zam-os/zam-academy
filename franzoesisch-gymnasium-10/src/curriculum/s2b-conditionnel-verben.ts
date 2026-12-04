@@ -1,9 +1,8 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 2, zweiter Teil: Grammatik für Wünsche, Ratschläge und nicht erfüllbare Bedingungen
- * (Kompetenzerwartung 1.2.2.2) und die neuen unregelmäßigen Verben courir, recevoir, suivre und vivre
- * (Kompetenzerwartung 1.2.2.3).
+ * Stufe 2: gezielte Wiederholung von conditionnel, si-Sätzen sowie unregelmäßigen Verben für die
+ * selbstständige Textoptimierung (Kompetenz 1.2.2.5).
  */
 export const S2B: Lesson[] = [
   {
@@ -456,7 +455,7 @@ export const S2B: Lesson[] = [
       "**Suivre** heißt folgen, aber auch einen Kurs besuchen oder eine Ausbildung machen. Präsens: je suis, tu suis, il suit, nous suivons, vous suivez, ils suivent. Passé composé: j’ai suivi. Futur: je suivrai. Wendungen: suivre un cours, suivre une formation (eine Ausbildung machen), suivre l’actualité (die Nachrichten verfolgen), suivre quelqu’un sur les réseaux sociaux. Wie suivre geht poursuivre (fortsetzen, verfolgen).",
       "Achtung: **je suis** ist die Form von être und von suivre. Der Zusammenhang entscheidet: « Je suis fatigué » (être), « Je suis un cours de cuisine » (suivre, mit Objekt), « Suivez-moi! » (folgen Sie mir). Wenn nach je suis ein Nomen als Objekt steht, ist es meist suivre.",
       "**Vivre** heißt leben. Präsens: je vis, tu vis, il vit, nous vivons, vous vivez, ils vivent. Passé composé: j’ai **vécu** (unregelmäßiges Partizip). Imparfait: je vivais. Futur: je vivrai. Wie vivre geht survivre (überleben). Vivre und habiter: habiter heißt wohnen (an einem Ort), vivre heißt leben, auch im weiten Sinn: « Elle vit seule. », « On ne vit qu’une fois. », « J’ai vécu deux ans au Sénégal. »",
-      "Typische Fehler: « j’ai vivé » statt j’ai vécu, « ils suivont » statt ils suivent, « il vive » statt il vit (vive ist eine andere Form, die du in Vive la France! kennst) und die Verwechslung von je suis (être) und je suis (suivre). Die Formen von suivre und vivre im Singular klingen gleich: je suis, tu suis, il suit [sɥi]; je vis, tu vis, il vit [vi].",
+      "Typische Fehler: « j’ai vivé » statt j’ai vécu, « ils suivont » statt ils suivent, « il vive » statt il vit (vive ist eine andere Form, die du in Vive la France! kennst) und die Verwechslung von je suis (être) und je suis (suivre). Innerhalb der jeweiligen Konjugation klingen die Singularformen gleich: Bei suivre lauten je suis, tu suis und il suit [sɥi], bei vivre je vis, tu vis und il vit [vi].",
     ],
     terms: [
       { term: "suivre", text: "Folgen; einen Kurs besuchen. je suis, nous suivons, ils suivent; j’ai suivi; futur je suivrai." },

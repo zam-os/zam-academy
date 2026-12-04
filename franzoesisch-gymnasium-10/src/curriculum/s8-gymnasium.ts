@@ -11,7 +11,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       "Du bildest den subjonctif présent, erkennst seine wichtigsten Auslöser und verwendest die unregelmäßigen Verben sicher.",
     paragraphs: [
       "Der subjonctif steht nicht einfach für eine Vergangenheit oder Zukunft, sondern zeigt im que-Satz eine Bewertung, einen Wunsch, eine Notwendigkeit, einen Zweifel oder ein Gefühl. Bei regelmäßigen Verben gehst du vom Stamm der 3. Person Plural Präsens aus: ils finissent gibt finiss-; daran stehen -e, -es, -e, -ions, -iez, -ent. Beispiel: « Il faut que nous finissions ce travail ».",
-      "Der Hauptsatz und der que-Satz brauchen normalerweise verschiedene Subjekte. « Je veux partir » steht mit Infinitiv, aber « Je veux que tu partes » mit subjonctif. Typische Auslöser sind il faut que, vouloir que, être content que, avoir peur que, douter que und Regretter que. Nach je pense que oder je sais que folgt in einer bejahten Aussage meist der Indikativ, weil Gewissheit, nicht Subjektivität, ausgedrückt wird.",
+      "Der Hauptsatz und der que-Satz brauchen normalerweise verschiedene Subjekte. « Je veux partir » steht mit Infinitiv, aber « Je veux que tu partes » mit subjonctif. Typische Auslöser sind il faut que, vouloir que, être content que, avoir peur que, douter que und regretter que. Nach je pense que oder je sais que folgt in einer bejahten Aussage meist der Indikativ, weil Gewissheit, nicht Subjektivität, ausgedrückt wird.",
       "Lerne die häufigen Sonderformen: être – que je sois; avoir – que tu aies; faire – qu’il fasse; aller – qu’ils aillent; pouvoir – que nous puissions; savoir – que vous sachiez. Die Verben « craindre » und « se plaindre » behalten ihre Bedeutung genau: Je crains que le train ne parte tôt und Elle se plaint que les pauses soient trop courtes. In craindre que wird ne häufig als sogenanntes explétives ne verwendet; es verneint die Handlung nicht.",
     ],
     terms: [
@@ -166,11 +166,11 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       "Passiv = être in der benötigten Zeit + angeglichenes participe passé + gegebenenfalls par/de. Für eine natürliche französische Perspektive können on oder eine pronominale Konstruktion besser sein als eine wörtliche Passivübersetzung.",
     sourceIds: ["lp", "lingolia"],
     quiz: {
-      question: "Welche Passivform ist korrekt angeglichen?",
+      question: "Welche Phrase beschreibt im passé composé korrekt, dass mehrere Türen geschlossen wurden?",
       answer: "Les portes ont été fermées.",
-      wrong: ["Les portes seront fermées demain.", "Les portes avaient été fermées avant."],
+      wrong: ["La porte principale a été fermée.", "Le portail principal a été fermé."],
       explanation:
-        "Les portes ist feminin Plural. Im passé composé steht être im passiven Hilfsverbteil und das participe passé fermé erhält -es: ont été fermées.",
+        "Les portes ist feminin Plural. Im passé composé lautet die Form ont été fermées. Die anderen Optionen beschreiben nur eine einzelne Tür oder einen männlichen Zugang.",
     },
     workshop: {
       kind: "choose",
@@ -199,7 +199,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       1: {
         prompt: "Bilde aus drei Aktivsätzen Passivsätze: « Les élèves rangent la salle. », « Une association a financé le projet. », « Le maire ouvrira le centre. » Passe das participe passé an.",
         hints: ["Das frühere direkte Objekt wird neues Subjekt.", "Präsens, passé composé und futur behalten ihre Zeit im être-Teil."],
-        model: "La salle est rangée par les élèves. Le projet a été financé par une association. Le centre sera ouvert par le maire. Chaque verbe être reprend la Zeit des trois Aktivsätze und das participe passé folgt jeweils dem neuen Subjekt.",
+        model: "La salle est rangée par les élèves. Le projet a été financé par une association. Le centre sera ouvert par le maire. Chaque forme d’être reprend le temps des trois phrases actives, et chaque participe passé suit le nouveau sujet.",
         criteria: ["Drei Aktivsätze sind grammatisch ins Passiv übertragen.", "Être steht in der passenden Zeit.", "Jedes participe passé ist angeglichen."],
       },
       2: {
@@ -408,7 +408,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       1: {
         prompt: "Erkläre in sechs französischen Sätzen, was am 14. Juli 1789, 14. Juli 1790 und heute jeweils gefeiert wird. Nenne anschließend eine heutige Feierform.",
         hints: ["Trenne Ereignis, Einheitsfeier und heutige Repräsentation.", "Ein Feuerwerk oder eine lokale Fête genügt als heutiges Beispiel."],
-        model: "Le 14 juillet 1789, des Parisiens prirent la Bastille, symbole du pouvoir absolu. Le 14 juillet 1790, la Fête de la Fédération mit l’accent sur l’unité et la Constitution. En 1880, cette date devint la fête nationale. Aujourd’hui, il y a un défilé officiel, des concerts et des feux d’artifice. Dans les villes, des fêtes de quartier permettent aussi une participation locale. Ce jour relie donc mémoire, institutions et fête publique.",
+        model: "Le 14 juillet 1789, des Parisiens prirent la Bastille, symbole du pouvoir absolu. Le 14 juillet 1790, la Fête de la Fédération a mis l’accent sur l’unité et la Constitution. En 1880, cette date devint la fête nationale. Aujourd’hui, il y a un défilé officiel, des concerts et des feux d’artifice. Dans les villes, des fêtes de quartier permettent aussi une participation locale. Ce jour relie donc mémoire, institutions et fête publique.",
         criteria: ["1789 und 1790 werden nicht verwechselt.", "Eine heutige Feierform ist genannt.", "Erinnerung und heutige politische Funktion sind getrennt."],
       },
       2: {
@@ -454,7 +454,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       instruction: "Ordne jede fiktive Notiz dem passenden Kriterium zu und prüfe, ob eine Quelle nötig wäre.",
       categories: ["Chancen", "Belastungen", "Perspektive / Sprache"],
       entries: [
-        { text: "Une ligne de tram relie le campus à deux quartiers populaires.", target: 0, feedback: "Die Verbindung kann Zugang zu Bildung und Arbeit verbessern; sie ist eine Verkehrs- und Chanchenaussage." },
+        { text: "Une ligne de tram relie le campus à deux quartiers populaires.", target: 0, feedback: "Die Verbindung kann Zugang zu Bildung und Arbeit verbessern; sie ist eine Aussage zur Chance durch Verkehrsanbindung." },
         { text: "Les loyers près de la mer laissent peu d’options aux apprentis et aux jeunes.", target: 1, feedback: "Hohe Wohnkosten begrenzen den Zugang junger Menschen; das ist eine konkrete Belastung." },
         { text: "Dans une interview, trois élèves expliquent qu’ils passent d’une langue à l’autre.", target: 2, feedback: "Die Stimmen belegen eine individuelle mehrsprachige Perspektive, nicht die Sprache des ganzen Landes." },
         { text: "La ville investit dans un festival créé avec des associations de quartier.", target: 0, feedback: "Kulturelle Teilhabe und Zusammenarbeit können eine Chance für lokale Öffentlichkeit sein." },
@@ -551,7 +551,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       2: {
         prompt: "Wähle in der Unterrichtsrecherche einen französischen Film des 21. Jahrhunderts. Schreibe eine kurze Rezension mit Werkdaten, Konflikt, zwei Gestaltungsmitteln, begründeter Empfehlung und Altersgruppe. Prüfe jede aktuelle Angabe.",
         hints: ["Nenngrenzen: nicht mehr Werk versprechen als die Szene zeigt.", "Aktuelle Verfügbarkeit oder Altersfreigabe nur nach Prüfung nennen."],
-        model: "Für den ausgewählten Film notiere ich zuerst Titel, Regie und Erscheinungsjahr aus einer verlässlichen Quelle. Le conflit principal oppose un personnage à une décision qui transforme ses relations. Un plan rapproché révèle ses hésitations, tandis qu’un son hors champ maintient le contexte social. Je recommande ce film aux élèves qui aiment observer les liens familiaux, sans prétendre qu’il représente tous les jeunes en France. Les données sur le public et les mentions actuelles doivent encore être vérifiées dans une source officielle.",
+        model: "Je note d’abord le titre du film, le nom de la réalisatrice ou du réalisateur et l’année dans une source fiable. Le conflit principal oppose un personnage à une décision qui transforme ses relations. Un gros plan révèle ses hésitations, tandis qu’un son hors champ maintient le contexte social. Je recommande ce film aux élèves qui aiment observer les liens familiaux, sans prétendre qu’il représente tous les jeunes en France. Je vérifie encore le public et les informations actuelles dans une source officielle.",
         criteria: ["Werkdaten und Kontext sind als prüfbare Angaben markiert.", "Zwei filmische Mittel tragen die Wertung.", "Eine Zielgruppe wird begründet genannt."],
       },
     },
@@ -593,10 +593,10 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
         { t: "À huit heures, le collège était encore vide. " },
         { t: "Mina sortit la lettre de son sac et la relut", label: 0, feedback: "Das Herausnehmen und erneute Lesen sind sichtbare Handlungsschritte." },
         { t: " devant la salle d’anglais. " },
-        { t: "Elle ne voulait plus prétendre", label: 1, feedback: "Der Wunsch zeigt ihre innere Haltung und ist relevant für die Charakterisierung." },
+        { t: "Elle ne voulait plus faire semblant", label: 1, feedback: "Der Wunsch zeigt ihre innere Haltung und ist relevant für die Charakterisierung." },
         { t: " devant ses amis. " },
-        { t: "Je ne pouvais pas savoir ce que Bilal pensait", label: 2, feedback: "Die Formulierung begrenzt das Wissen der Ich-Erzählerin und markiert die Perspektive." },
-        { t: ", mais je vis qu’il m’attendait. " },
+        { t: "Mina ne pouvait pas savoir ce que Bilal pensait", label: 2, feedback: "Die Formulierung begrenzt das Wissen der personalen Erzählinstanz und markiert die Perspektive." },
+        { t: ", mais elle vit qu’il l’attendait. " },
         { t: "La pluie marquait des points sur la vitre", label: 0, feedback: "Die Bewegung des Regens ist beobachtbare Handlung/Atmosphäre im Raum." },
         { t: ", puis la sonnerie annonça le début du cours." },
       ],
@@ -605,9 +605,9 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
     casework: {
       title: "Die Perspektive einer Erzählung prüfen",
       story:
-        "In einem Auszug sagt Mina: « Je ne peux pas savoir ce que Bilal pense. » Später erzählt sie, wie er ihr im Flur eine Tür offenhält. Die Aufgabenmischung enthält die Behauptung: « Bilal hatte den ganzen Tag auf Mina gewartet. »",
+        "In einem Auszug heißt es: « Mina ne pouvait pas savoir ce que Bilal pensait. » Später wird erzählt, wie er ihr im Flur eine Tür offenhält. Die Aufgabenmischung enthält die Behauptung: « Bilal hatte den ganzen Tag auf Mina gewartet. »",
       steps: [
-        { question: "Welche Information ist durch den Text gesichert?", options: ["Mina weiß nicht, was Bilal denkt; sie sieht eine Handlung.", "Bilal denkt den ganzen Tag ausschließlich an Mina und ihre Reaktion.", "Bilal hat seit mehreren Stunden im Flur auf genau diesen Moment gewartet."], answer: 0, explanation: "Die Ich-Perspektive grenzt sicher Gedachtes von beobachtetem Verhalten ab." },
+        { question: "Welche Information ist durch den Text gesichert?", options: ["Mina weiß nicht, was Bilal denkt; sie sieht eine Handlung.", "Bilal denkt den ganzen Tag ausschließlich an Mina und ihre Reaktion.", "Bilal hat seit mehreren Stunden im Flur auf genau diesen Moment gewartet."], answer: 0, explanation: "Die personale Perspektive grenzt sicher Gedachtes von beobachtetem Verhalten ab." },
         { question: "Wie vergleichst du Mina und Bilal fair?", options: ["Nach Beziehung, Handlung und jeweiligen Belegen.", "Nach ihrer äußeren Kleidung und der persönlichen Sympathie der Leserin.", "Nur nach Minas einzelner Behauptung über ihn ohne eigene Textbelege."], answer: 0, explanation: "Ein Vergleich braucht gleiche Kriterien; Minas Sicht auf Bilal muss als Perspektive markiert bleiben." },
         { question: "Was passt in den Kern der Zusammenfassung?", options: ["Mina liest einen Brief und zweifelt; Bilal wartet und hält die Tür.", "Der gesamte Schultag wird Wort für Wort mit jeder Nebenhandlung wiederholt.", "Mina und Bilal verkörpern pauschal den typischen Jugendlichen ihrer Gesellschaft."], answer: 0, explanation: "Ein Kern enthält zentrale Handlung und Kontrast; Wiederholung und Verallgemeinerung fehlen." },
       ],
@@ -618,13 +618,13 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       1: {
         prompt: "Fasse den Auszug oben in 70 bis 90 französischen Wörtern zusammen und stelle Mina und Bilal nur über beobachtbare Hinweise dar. Markiere anschließend den Satz, der die Perspektivgrenze zeigt.",
         hints: ["Die Zusammenfassung braucht Vergangenheit, Problem und Wendepunkt.", "Nichts behaupten, was Mina nicht wissen kann."],
-        model: "Mina arrive tôt au collège avec une lettre qu’elle relit devant la salle d’anglais. Elle ne veut plus prétendre devant ses amis. Comme narratrice, elle précise qu’elle ignore ce que Bilal pense, mais elle voit qu’il l’attend. La pluie crée une atmosphère tendue. Cette scène révèle surtout le doute de Mina et un geste possible de soutien de Bilal. Elle ne permet pas de connaître ses pensées. Die Perspektivgrenze ist: « Elle ne peut pas savoir ce que Bilal pense. »",
+        model: "Mina arrive tôt au collège avec une lettre qu’elle relit devant la salle d’anglais. Elle ne veut plus faire semblant devant ses amis. La narration précise qu’elle ignore ce que Bilal pense, mais elle voit qu’il l’attend. La pluie crée une atmosphère tendue. Cette scène révèle surtout le doute de Mina et un geste possible de soutien de Bilal. Elle ne permet pas de connaître ses pensées. Die Perspektivgrenze ist: « Mina ne peut pas savoir ce que Bilal pense. »",
         criteria: ["Die zentrale Handlung ist in 70 bis 90 Wörtern gefasst.", "Nur Beobachtbares wird Bilal zugeschrieben.", "Die Perspektivgrenze ist klar markiert."],
       },
       2: {
         prompt: "Erfinde den nächsten Ausschnitt eines Jugendromans. Verwende zwei Figuren, eine innere Unsicherheit, einen sichtbaren Wendepunkt und eine Stelle, die die Erzählperspektive begrenzt. Schreibe 120 bis 160 Wörter.",
         hints: ["Wende die Handlung, ohne Gedanken anderer Figuren zu behaupten.", "Nutze eine Sprache, die für 15- bis 16-Jährige glaubwürdig bleibt."],
-        model: "Quand la sonnerie retentit, Mina rangea la lettre. Bilal ne souriait pas comme d’habitude, mais il lui fit signe d’avancer. Je pensais qu’il allait parler de mon message, pourtant il ouvrit seulement la porte. Dans le couloir, il déclara: « Tu n’as pas besoin de décider aujourd’hui. » Je ne savais pas s’il voulait me protéger ou gagner du temps. Pour la première fois, j’ai montré ma lettre. Il la lut sans la prendre. Au troisième paragraphe, son expression changea. « Alors nous allons répondre ensemble », dit-il. Mina sentit qu’elle pouvait respirer. Le changement ne réglait pas son problème, mais il transformait la solitude en décision partagée.",
+        model: "Quand la sonnerie retentit, Mina rangea la lettre. Bilal ne souriait pas comme d’habitude, mais il lui fit signe d’avancer. Elle pensa qu’il allait parler de son message; pourtant, il ouvrit seulement la porte. Dans le couloir, il déclara: « Tu n’as pas besoin de décider aujourd’hui. » Elle ne savait pas s’il voulait la protéger ou gagner du temps. Pour la première fois, elle montra sa lettre. Il la lut sans la prendre. Au troisième paragraphe, son expression changea. « Alors nous allons répondre ensemble », dit-il. Mina sentit qu’elle pouvait respirer. Le changement ne réglait pas son problème, mais il transformait la solitude en décision partagée.",
         criteria: ["Zwei Figuren und ein klarer Wendepunkt sind vorhanden.", "Eine innere Unsicherheit ist plausibel formuliert.", "Die Perspektivbegrenzung verhindert Gedankenlesen."],
       },
     },
@@ -709,7 +709,7 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
     paragraphs: [
       "Französisch hat über unterschiedliche Kontakte Wörter aus dem Arabischen aufgenommen. Beispiele wie algèbre, chiffre, zéro, coton oder magasin stammen historisch aus dem Arabischen oder wurden über kulturelle Vermittlungswege weitergegeben. Die heutige Schreibung und Aussprache sind französisch geprägt. Wortgeschichte bedeutet nicht, dass jede heute ähnlich klingende Silbe aus derselben Herkunft stammt; du brauchst ein Wörterbuch oder eine verlässliche etymologische Angabe.",
       "Mehrsprachigkeit ist zugleich gesellschaftliche Praxis. In französischen Städten und im Maghreb können Sprecherinnen und Sprecher je nach Familie, Schule, Adresse und Alltagssituation zwischen Sprachen oder Varietäten wechseln. Der Wechsel ist keine fehlerhafte Mischform, sondern eine kommunikative Fähigkeit. In der Klasse beschreiben wir Sprache ohne Wertung und unterscheiden Herkunftssprache, Lernsprache, Amtssprache und Verkehrssprache.",
-      "Sprachreflexion nutzt Deutsch, Englisch und Französisch als Vergleichssystem. Das Passiv heißt Aktivbereich mit anderer Perspektive, das Temps-Konzept ordnet Zeitbezüge, und der Modus zeigt Aussagehaltung oder Abhängigkeit. Wörter wie temps, tense und tense? im Englischen können andere Bedeutungen tragen; deshalb vergleichst du Struktur und Bezeichnung, statt nur fremdsprachige Termini zu übersetzen.",
+      "Sprachreflexion nutzt Deutsch, Englisch und Französisch als Vergleichssystem. Das französische Passiv und das deutsche Passiv zeigen dieselbe Perspektivveränderung, wählen aber nicht immer dieselben Konstruktionen. Das Tempus ordnet einen Vorgang zeitlich ein; der Modus zeigt Aussageweise oder Abhängigkeit. Das französische temps und das englische tense oder time haben nicht vollständig dieselbe Bedeutung. Vergleiche daher Funktion und Satzbau statt fremdsprachige Begriffe nur zu übersetzen.",
     ],
     terms: [
       { term: "étymologie", text: "Die gesicherte historische Herkunft und Entwicklung eines Wortes; ähnlich klingende Wörter reichen nicht als Beweis." },
@@ -735,10 +735,10 @@ export const GYMNASIUM_EXTRAS: Lesson[] = [
       entries: [
         { text: "Le dictionnaire indique que le mot algèbre est venu en français par un chemin de transmission arabe.", target: 0, feedback: "Die Herkunft ist mit Wörterbuchangabe und Übernahmeweg belegt." },
         { text: "Le même groupe parle français à l’école et arabe avec un parent, selon la situation.", target: 1, feedback: "Der Sprachwechsel reagiert auf Gesprächspartner und Kontext; er ist eine Form von Mehrsprachigkeit." },
-        { text: "Le français utilise subjonctif après il faut que, l’allemand peut une andere Struktur wählen.", target: 2, feedback: "Modus und Satzbau werden als Systemunterschied verglichen." },
+        { text: "Le français utilise le subjonctif après il faut que; l’allemand peut choisir une autre structure.", target: 2, feedback: "Modus und Satzbau werden als Systemunterschied verglichen." },
         { text: "Deux mots se ressemblent; sans source, tu ne conclus pas qu’ils ont la même origine.", target: 0, feedback: "Ähnlichkeit ist Hypothese, nicht Etymologie; eine Quelle ist nötig." },
         { text: "Une élève choisit la langue qui rend une émotion plus précise dans cette conversation.", target: 1, feedback: "Sprachwahl kann kommunikative Präzision und Zugehörigkeit ausdrücken." },
-        { text: "Le passif et la voix passive déplacent le focus, aber on oder Aktiv können natürlicher wirken.", target: 2, feedback: "Deutsch und Französisch teilen ein Perspektivkonzept, unterscheiden sich jedoch in Gebrauch und Konstruktionen." },
+        { text: "Le passif allemand et la voix passive française changent la perspective, mais le français préfère parfois on.", target: 2, feedback: "Deutsch und Französisch teilen ein Perspektivkonzept, unterscheiden sich jedoch in Gebrauch und Konstruktionen." },
       ],
       conclusion: "Herkunft, Sprache im Kontext und grammatisches System sind drei verschiedene Fragen. Sie benötigen je andere Belege.",
     },

@@ -164,11 +164,11 @@ function render() {
         return `<details class="stage" data-lb="${s.lb}" ${s.lb === lesson.lb ? "open" : ""}><summary><span class="stage-glyph" aria-hidden="true">${s.glyph}</span><span class="stage-name">${esc(s.title)}</span><span class="stage-count">${d.done}/${d.total}</span></summary>${entries
           .map(
             (l) =>
-              `<button class="lesson-link ${l.id === lesson.id && view === "lesson" ? "active" : ""}" data-lesson="${l.id}" ${l.id === lesson.id && view === "lesson" ? 'aria-current="step"' : ""}><span class="lesson-dot" aria-hidden="true">${isComplete(p, l.id) ? "✓" : "·"}</span><span class="sr-only lesson-state">${isComplete(p, l.id) ? "geschafft: " : ""}</span>${esc(l.title)}</button>`,
+              `<button class="lesson-link ${l.id === lesson.id && view === "lesson" ? "active" : ""}" data-lesson="${l.id}" ${l.id === lesson.id && view === "lesson" ? 'aria-current="step"' : ""}><span class="lesson-dot" aria-hidden="true">${isComplete(p, l.id) ? "✓" : l.optional ? "+" : "·"}</span><span class="sr-only lesson-state">${isComplete(p, l.id) ? "geschafft: " : ""}</span>${l.optional ? '<span class="sr-only">Optionale Ergänzung: </span>' : ""}${esc(l.title)}</button>`,
           )
           .join("")}</details>`;
       }).join("")}</nav>
-      <p class="small">${CORE_LESSONS.length} Lektionen in sieben Stufen<br>Ohne Anmeldung. Lokal gespeichert.</p></aside>
+      <p class="small">${CORE_LESSONS.length} Kernlektionen + ${LESSONS.length - CORE_LESSONS.length} Ergänzungen<br>Ohne Anmeldung. Lokal gespeichert.</p></aside>
     <main id="lesson" tabindex="-1" data-lb="${view === "map" ? 0 : lesson.lb}"><div id="storage-warning" class="notice" ${persistent ? "hidden" : ""}>Dieser Browser erlaubt das Speichern gerade nicht. Du kannst weiterlernen; dein Fortschritt bleibt nur bis zum Schließen erhalten.</div>
     ${view === "map" ? mapHtml() : lessonHtml(lesson)}${footerHtml()}</main></div><div id="celebrate" class="celebrate" role="status" aria-live="polite"></div>`;
   document.querySelectorAll<HTMLButtonElement>("[data-lesson]").forEach((b) => {
@@ -240,7 +240,7 @@ function afterProgress(lesson: Lesson, wasComplete = false) {
   persist();
   const nowComplete = isComplete(p, lesson.id);
   updateEvidence();
-  if (nowComplete && !wasComplete) {
+  if (!lesson.optional && nowComplete && !wasComplete) {
     const d = stageDone(lesson.lb);
     celebrate(
       d.done === d.total
@@ -257,10 +257,10 @@ function mapHtml(): string {
     const d = stageDone(s.lb);
     const percent = d.total ? Math.round((d.done / d.total) * 100) : 0;
     return `<section class="map-card" data-lb="${s.lb}"><div class="map-head"><span class="map-glyph" aria-hidden="true">${s.glyph}</span><div><h2>${esc(s.title)}</h2><p>${esc(s.subtitle)}</p></div><span class="ring" style="--pct:${percent}" role="img" aria-label="${percent} Prozent geschafft"><b>${d.done}/${d.total}</b></span></div>
-        <ul class="map-lessons">${entries.map((l) => `<li><button data-lesson="${l.id}" class="map-lesson ${isComplete(p, l.id) ? "done" : ""}"><span aria-hidden="true">${isComplete(p, l.id) ? "✓" : l.unit}</span>${isComplete(p, l.id) ? '<span class="sr-only">geschafft: </span>' : ""}${esc(l.title)}</button></li>`).join("")}</ul></section>`;
+        <ul class="map-lessons">${entries.map((l) => `<li><button data-lesson="${l.id}" class="map-lesson ${l.optional ? "optional" : ""} ${isComplete(p, l.id) ? "done" : ""}"><span aria-hidden="true">${isComplete(p, l.id) ? "✓" : l.optional ? "+" : l.unit}</span>${isComplete(p, l.id) ? '<span class="sr-only">geschafft: </span>' : ""}${l.optional ? '<span class="sr-only">optionale Ergänzung: </span>' : ""}${esc(l.title)}</button></li>`).join("")}</ul></section>`;
   }).join("");
   const next = CORE_LESSONS.find((l) => !isComplete(p, l.id));
-  return `<div class="hero"><span class="eyebrow">Lernlandkarte</span><h1>Dein Weg durch Französisch 10</h1><p>Sieben Stufen, ${c.total} Lektionen. Jede Lektion verbindet eine Erklärung mit einem Schnellcheck, einer Werkstatt, einem Textfall und einer eigenen Schreibaufgabe. ${c.done ? `Bisher geschafft: ${c.done}.` : "Starte, wo du willst."}</p>${next ? `<button class="primary" data-lesson="${next.id}">${c.done ? "Weiterlernen" : "Los geht’s"}: ${esc(next.title)} →</button>` : '<p class="notice">Alle Lektionen sind geschafft. Wiederhole mit ZAM, was du behalten willst.</p>'}</div><div class="map-grid">${cards}</div>`;
+  return `<div class="hero"><span class="eyebrow">Lernlandkarte</span><h1>Dein Weg durch Französisch 10</h1><p>Sieben Stufen: ${c.total} Kernlektionen plus ${LESSONS.length - CORE_LESSONS.length} optionale landeskundliche Ergänzungen. Jede Lektion verbindet eine Erklärung mit einem Schnellcheck, einer Werkstatt, einem Textfall und einer eigenen Schreibaufgabe. ${c.done ? `Bisher geschafft: ${c.done}.` : "Starte, wo du willst."}</p>${next ? `<button class="primary" data-lesson="${next.id}">${c.done ? "Weiterlernen" : "Los geht’s"}: ${esc(next.title)} →</button>` : '<p class="notice">Alle Kernlektionen sind geschafft. Du kannst noch optionale Ergänzungen üben oder mit ZAM wiederholen.</p>'}</div><div class="map-grid">${cards}</div>`;
 }
 
 const WORKSHOP_NAME = {
@@ -731,7 +731,7 @@ function bindWriting(l: Lesson) {
 }
 
 function footerHtml() {
-  return `<details id="sources-note" class="panel"><summary>Quellen und Behalten mit ZAM</summary><h2>Wie du mit dieser App lernst</h2><p>Jede Lektion erklärt ein Thema, lässt dich an französischen Sätzen und Texten arbeiten und endet mit einer eigenen Schreibaufgabe. Die App prüft Markierungen, Zuordnungen und Auswahlen genau; deine Texte vergleichst du mit einem Beispiel und schätzt sie selbst ein. Hören und Sprechen kann sie nicht prüfen: Die Lektionen bereiten beides vor, und du übst es mit anderen oder mit Tonaufnahmen aus dem Unterricht.</p><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Jede Karte führt direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Nachschlagen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Französisch 10 gilt für die 1. und 2. Fremdsprache am bayerischen Gymnasium. Fortschritt und eigene Texte bleiben nur in diesem Browserprofil. Kein Konto, keine Telemetrie und keine externen Laufzeitanfragen. Stand: ${EDITORIAL_DATE}.</p><p class="small">Teilst du dieses Gerät oder Benutzerkonto mit anderen? Setze am Ende mit dem Button den gesamten Lernstand und alle Texte zurück.</p><button type="button" class="quiet" id="reset-progress">Lernstand und eigene Texte zurücksetzen</button></details>`;
+  return `<details id="sources-note" class="panel"><summary>Quellen und Behalten mit ZAM</summary><h2>Wie du mit dieser App lernst</h2><p>Jede Lektion erklärt ein Thema, lässt dich an französischen Sätzen und Texten arbeiten und endet mit einer eigenen Schreibaufgabe. Die App prüft Markierungen, Zuordnungen und Auswahlen genau; deine Texte vergleichst du mit einem Beispiel und schätzt sie selbst ein. Hören und Sprechen kann sie nicht prüfen: Die Lektionen bereiten beides vor, und du übst es mit anderen oder mit Tonaufnahmen aus dem Unterricht.</p><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Jede Karte führt direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Hinweis für Eltern und Lehrkräfte</h2><p>Antworten, eigene Texte und Häkchen werden nur in diesem Browserprofil gespeichert. Sie werden weder verschickt noch ausgewertet und nicht mit anderen Geräten abgeglichen. Teilen sich mehrere Kinder ein Benutzerkonto, löscht „Lernstand und eigene Texte zurücksetzen“ am Ende sowohl Fortschritt als auch alle Texte. Die App ersetzt weder den Unterricht noch die Rückmeldung durch eine Lehrkraft.</p><h2>Nachschlagen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Französisch 10 gilt für die 1. und 2. Fremdsprache am bayerischen Gymnasium. Fortschritt und eigene Texte bleiben nur in diesem Browserprofil. Kein Konto, keine Telemetrie und keine externen Laufzeitanfragen. Stand: ${EDITORIAL_DATE}.</p><p class="small">Teilst du dieses Gerät oder Benutzerkonto mit anderen? Setze am Ende mit dem Button den gesamten Lernstand und alle Texte zurück.</p><button type="button" class="quiet" id="reset-progress">Lernstand und eigene Texte zurücksetzen</button></details>`;
 }
 
 // Another tab saved progress: take it over, without drawing this page anew.

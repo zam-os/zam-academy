@@ -138,6 +138,8 @@ export type Practice =
 export interface Lesson {
   /** Public contract: ZAM cards cite it as #lesson=<id>. */
   id: string;
+  /** Visible supplement, but not counted as curriculum coverage or learning progress. */
+  optional?: boolean;
   lb: number;
   /** The Fachlehrplan's own unit number, for example "4.2". */
   unit: string;

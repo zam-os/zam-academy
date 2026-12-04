@@ -5,7 +5,10 @@ Paket folgt dem gemeinsamen [LehrplanPLUS-Fachlehrplan](https://www.lehrplanplus
 
 ## Lernpfad
 
-Die 68 Lektionen verteilen sich auf sieben Stufen:
+Die 68 Lektionen verteilen sich auf sieben Stufen. Davon sind 64 direkt an den
+Gymnasialplan gebunden; vier kleine landeskundliche Lektionen aus dem
+übernommenen Französisch-10-Shell sind in `coverage.json` ausdrücklich als
+`optional_lessons` gekennzeichnet.
 
 1. **Verstehen und sich mitteilen**: Hör- und Lesestrategien, weniger vertraute Präsentationen, Diskussion, Gefühlssprache, Dienstleistung, Bewerbung, strukturierte Texte, Argumentation, Sprachmittlung und flexible Umschreibung.
 2. **Grammatik**: `subjonctif présent`, `discours indirect au passé`, indirekte Fragen mit `ce qui`/`ce que`, `voix passive`, Passiversatz, rezeptives `passé simple`, Angleichung und gezielte Wiederholung.
@@ -25,7 +28,8 @@ Fortschritt und Entwürfe bleiben unter
 `franzoesisch_gym10_academy_progress_v1` lokal in diesem Browserprofil. Neben
 dem Schreibfeld erklärt ein klickbarer Hinweis das geteilte Benutzerkonto; der
 Button **„Lernstand und eigene Texte zurücksetzen“** löscht Fortschritt und alle
-Texte.
+Texte. Unter „Quellen und Behalten mit ZAM“ steht derselbe Hinweis ausdrücklich
+für Eltern und Lehrkräfte.
 
 ## ZAM
 
@@ -57,7 +61,7 @@ ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
 ```
 
 Am 4. Dezember 2026 wurden die Curriculumssuite mit `58` verbatimen Zeilen und
-`0` fehlenden Treffern sowie die Vitest-Suite mit `745` Tests geprüft. Der reale
+`0` fehlenden Treffern sowie die Vitest-Suite geprüft. Der reale
 Headless-Browsercheck öffnete `340` Lektion-/Niveau-/Ansichts-/Theme-Zustände in
 Desktop und bei 375 px, prüfte Lernpfad, Quellen, 68 Lektionen, den Reset und
 fand keine externen Laufzeitanfragen. Die Releaseprüfung bestätigte das exakte

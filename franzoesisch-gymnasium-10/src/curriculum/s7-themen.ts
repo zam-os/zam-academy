@@ -1,15 +1,14 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 7: Themengebiete (Kompetenzerwartungen 5.1 und 5.2). Der Plan nennt soziales Engagement (15 Stunden),
- * französischsprachige Persönlichkeiten aus Kultur, Sport und Medien (15), französische Errungenschaften (10),
- * deutsch-französische Freundschaft (15, in Stufe 4), Berufs- und Arbeitswelt (15), Frankophonie (10) und
- * aktuelle Themen. Aussagen über lebende Personen beschränken sich auf lange bekannte Leistungen;
- * aktuelle Themen übt die App an einem erfundenen Beispiel.
+ * Stufe 7: Der Gymnasialplan nennt aktuelle Anlässe und Aspekte des Berufslebens. Vier Lektionen aus dem
+ * Realschule-Shell bleiben als kleine, ausdrücklich optionale landeskundliche Ergänzung erhalten
+ * (soziales Engagement, Stars, Errungenschaften, Frankophonie); ihre IDs stehen in coverage.json.
  */
 export const S7: Lesson[] = [
   {
     id: "fr-soziales-engagement",
+    optional: true,
     lb: 7,
     unit: "5",
     covers: ["5.1", "5.2"],
@@ -93,13 +92,14 @@ export const S7: Lesson[] = [
           "Vergleiche in einem Text für die Website eurer Partnerschule (acht bis zehn Sätze) das Engagement junger Menschen in Deutschland und Frankreich: je ein Beispiel aus beiden Ländern, Gemeinsamkeiten, Unterschiede und dein eigenes Engagement oder Interesse.",
         hints: ["Nutze alors que für Unterschiede und comme für Gemeinsamkeiten.", "Ende mit einem persönlichen Satz."],
         model:
-          "En France comme en Allemagne, beaucoup de jeunes s’engagent pour les autres. En France, les jeunes de 16 à 25 ans peuvent faire un service civique de six à douze mois. En Allemagne, il existe le FSJ, une année de volontariat dans le social ou l’environnement. Les deux ressemblent beaucoup. Pour l’aide alimentaire, il y a les Restos du Cœur en France et les Tafeln en Allemagne. Une différence: en France, le Téléthon est une très grande action nationale, alors qu’en Allemagne, les collectes sont plus régionales. Moi, je suis membre de la jeunesse des pompiers dans mon village. Après la Gymnasium, j’aimerais bien faire un FSJ dans un hôpital.",
+          "En France comme en Allemagne, beaucoup de jeunes s’engagent pour les autres. En France, les jeunes de 16 à 25 ans peuvent faire un service civique de six à douze mois. En Allemagne, il existe le FSJ, une année de volontariat dans le social ou l’environnement. Les deux ressemblent beaucoup. Pour l’aide alimentaire, il y a les Restos du Cœur en France et les Tafeln en Allemagne. Une différence: en France, le Téléthon est une très grande action nationale, alors qu’en Allemagne, les collectes sont plus régionales. Moi, je suis membre de la jeunesse des pompiers dans mon village. Après le lycée, j’aimerais bien faire un FSJ dans un hôpital.",
         criteria: ["Je ein Beispiel aus beiden Ländern ist richtig dargestellt.", "Gemeinsamkeiten und Unterschiede sind benannt.", "Ein persönlicher Bezug schließt den Text ab."],
       },
     },
   },
   {
     id: "fr-stars",
+    optional: true,
     lb: 7,
     unit: "5",
     covers: ["5.1", "5.2", "5.8"],
@@ -188,6 +188,7 @@ export const S7: Lesson[] = [
   },
   {
     id: "fr-errungenschaften",
+    optional: true,
     lb: 7,
     unit: "5",
     covers: ["5.1", "5.2", "5.8"],
@@ -366,6 +367,7 @@ export const S7: Lesson[] = [
   },
   {
     id: "fr-frankophonie",
+    optional: true,
     lb: 7,
     unit: "5",
     covers: ["5.1", "5.2", "5.5"],

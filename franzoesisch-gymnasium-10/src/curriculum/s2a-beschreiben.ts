@@ -1,9 +1,8 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 2, erster Teil: Grammatik zum differenzierten Beschreiben und Werten (Kompetenzerwartung 1.2.2.1):
- * ne … pas non plus und ne … que, die Relativpronomen ce qui und ce que, die Adverbien auf -ment und
- * einige unregelmäßige Adverbien (vraiment, gentiment, constamment, bien, mal).
+ * Wiederholung aus anderen Bereichen von F10: Verneinung, Relativpronomen und Adverbien zur sprachlichen
+ * Optimierung eigener Texte (Kompetenz 1.2.2.5; Verneinung bindet zusätzlich 1.2.1.6).
  */
 export const S2A: Lesson[] = [
   {
@@ -292,7 +291,7 @@ export const S2A: Lesson[] = [
     casework: {
       title: "Eine Bewertung im Internet",
       story:
-        "Jemand schreibt über ein Hotel: « Le personnel nous a accueillis très gentiment. La chambre était vraiment propre. Malheureusement, le wifi marchait mal. Évidemment, on y retournera! »",
+        "Jemand schreibt über ein Hotel: « Le personnel nous a accueillis très gentiment. La chambre était vraiment propre. Malheureusement, le wifi marchait mal. Évidemment, nous avons signalé le problème à la réception. »",
       steps: [
         {
           question: "Warum steht « gentiment » und nicht « gentil »?",

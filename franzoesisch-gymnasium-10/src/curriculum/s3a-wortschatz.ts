@@ -1,9 +1,8 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 3, erster Teil: Wortschatz (Kompetenzerwartungen 1.2.1.1 bis 1.2.1.3): bekannten Wortschatz in
- * neuen Zusammenhängen anwenden, themenbezogener Wortschatz für Bewerbung, Umweltschutz und soziales
- * Engagement und individueller Wortschatz zu Berufswünschen und eigenen Interessen.
+ * Stufe 3, erster Teil: Wortschatz aus 1.2.1.1, 1.2.1.2 und 1.2.1.8: Grund- und individueller Wortschatz,
+ * Bewerbung, gesellschaftliche Themen und selbständiges Erschließen neuer Wörter.
  */
 export const S3A: Lesson[] = [
   {
@@ -58,7 +57,7 @@ export const S3A: Lesson[] = [
       steps: [
         {
           question: "Wie stellst du dich passend vor?",
-          options: ["J’ai seize ans et je suis en dixième classe d’une Gymnasium.", "Je suis seize ans et je vais dans une école en Bavière.", "Salut! Moi, c’est Max, et toi, tu t’appelles comment?"],
+          options: ["J’ai seize ans et je suis en seconde dans un lycée en Bavière.", "Je suis seize ans et je vais dans une école en Bavière.", "Salut! Moi, c’est Max, et toi, tu t’appelles comment?"],
           answer: 0,
           explanation: "Alter mit avoir, dazu die Schule. Je suis seize ans ist falsch, salut und toi sind zu locker.",
         },
@@ -92,7 +91,7 @@ export const S3A: Lesson[] = [
           "Schreibe eine kurze lettre de motivation (acht bis zehn Sätze) für ein vierwöchiges Praktikum in einer Buchhandlung in Lyon: Anrede, Bezug auf die Anzeige, Motivation, zwei Stärken, Verfügbarkeit, höflicher Schluss.",
         hints: ["Beginne mit Madame, Monsieur und beziehe dich auf l’offre parue sur votre site.", "Schließe mit Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées."],
         model:
-          "Madame, Monsieur, j’ai lu avec intérêt votre offre de stage parue sur votre site. Je suis élève en dixième classe dans une Gymnasium en Bavière et j’apprends le français depuis quatre ans. J’adore les livres et je voudrais découvrir le métier de libraire. Je suis curieuse et j’aime conseiller les gens. De plus, je suis ponctuelle et je travaille bien en équipe. Ce stage me permettrait aussi d’améliorer mon français. Je suis disponible du 1er au 28 août. Je serais très heureuse de vous rencontrer pour un entretien. Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. Anna Berger",
+          "Madame, Monsieur, j’ai lu avec intérêt votre offre de stage parue sur votre site. Je suis élève en classe de seconde dans un lycée de Bavière et j’apprends le français depuis quatre ans. J’adore les livres et je voudrais découvrir le métier de libraire. Je suis curieuse et j’aime conseiller les gens. De plus, je suis ponctuelle et je travaille bien en équipe. Ce stage me permettrait aussi d’améliorer mon français. Je suis disponible du 1er au 28 août. Je serais très heureuse de vous rencontrer pour un entretien. Je vous prie d’agréer, Madame, Monsieur, mes salutations distinguées. Anna Berger",
         criteria: ["Alle Teile eines Anschreibens sind vorhanden.", "Motivation und zwei Stärken sind konkret.", "Ton und Formeln sind formell."],
       },
     },
@@ -271,7 +270,7 @@ export const S3A: Lesson[] = [
           "Schreibe einen kurzen Text (acht Sätze) für eine französische Schülerzeitung: Welchen Beruf möchtest du später ausüben, was macht man dort, warum passt er zu dir? Verwende mindestens sechs Wörter aus deiner persönlichen Liste.",
         hints: ["Beginne mit Plus tard, je voudrais devenir …", "Nenne Tätigkeiten, Ort, Eigenschaften und einen Grund."],
         model:
-          "Plus tard, je voudrais devenir pâtissière. Une pâtissière prépare des gâteaux, des tartes et des desserts. Elle travaille dans une pâtisserie ou dans la cuisine d’un restaurant. Il faut se lever très tôt, parfois à quatre heures du matin. Pour ce métier, on doit être créatif, précis et patient. Moi, j’adore décorer des gâteaux pour ma famille. L’année dernière, j’ai fait un stage dans une pâtisserie et j’ai appris à faire des macarons. Après la Gymnasium, je vais commencer un apprentissage.",
+          "Plus tard, je voudrais devenir pâtissière. Une pâtissière prépare des gâteaux, des tartes et des desserts. Elle travaille dans une pâtisserie ou dans la cuisine d’un restaurant. Il faut se lever très tôt, parfois à quatre heures du matin. Pour ce métier, on doit être créatif, précis et patient. Moi, j’adore décorer des gâteaux pour ma famille. L’année dernière, j’ai fait un stage dans une pâtisserie et j’ai appris à faire des macarons. Après le lycée, je vais commencer un apprentissage.",
         criteria: ["Mindestens sechs eigene Wörter sind richtig verwendet.", "Tätigkeiten, Ort, Eigenschaften und Grund sind enthalten.", "Der Beruf steht nach être oder devenir ohne Artikel."],
       },
     },

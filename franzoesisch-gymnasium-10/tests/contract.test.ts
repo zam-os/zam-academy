@@ -63,15 +63,17 @@ describe("public learning contract", () => {
           topic_code: STAGE_CODES[lesson.lb][0],
           topic_title: STAGE_CODES[lesson.lb][1],
         },
-        {
-          provider: "lehrplanplus-bayern",
-          school_type: "gymnasium",
-          grade: 10,
-          subject: "franzoesisch",
-          topic_code: PLAN_CODES[lesson.unit][0],
-          topic_title: PLAN_CODES[lesson.unit][1],
-          exam_relevant: true,
-        },
+        ...(lesson.optional
+          ? []
+          : [{
+              provider: "lehrplanplus-bayern",
+              school_type: "gymnasium",
+              grade: 10,
+              subject: "franzoesisch",
+              topic_code: PLAN_CODES[lesson.unit][0],
+              topic_title: PLAN_CODES[lesson.unit][1],
+              exam_relevant: true,
+            }]),
       ]);
     }
   });
@@ -95,9 +97,18 @@ describe("public learning contract", () => {
         if (item.tier === "tier1_fast") {
           expect(item.fast_check?.options[item.fast_check.correct_index]).toBe(item.concept);
           expect(item.choice_distractors).toHaveLength(2);
+          for (const distractor of item.choice_distractors ?? []) {
+            expect(distractor.reason.length).toBeGreaterThan(35);
+            expect(distractor.reason).toContain(distractor.text);
+            expect(distractor.reason).not.toMatch(
+              /^Verwechselt einen häufigen Oberflächenhinweis|^Vermischt eine plausible/,
+            );
+          }
         } else {
           expect(JSON.stringify(item.sample_solution).length).toBeGreaterThan(60);
         }
+        if (item.slug.endsWith("-kern"))
+          expect(item.concept).not.toMatch(/(?:\b3\.|\b22\.)$/);
       }
       expect(atom.practice_items[0].tier).toBe("tier1_fast");
       expect(atom.practice_items[1].tier).toBe("tier2_synthesis");
@@ -181,6 +192,7 @@ describe("curriculum coverage", () => {
     competence: string;
     lessons: string[];
     evidence: string;
+    status: "implemented" | "supported";
   }>;
   it("accounts for all 51 expectations and seven explicit topic entries in plan order", () => {
     expect(rows).toHaveLength(58);
@@ -197,18 +209,36 @@ describe("curriculum coverage", () => {
       expect(row.evidence.length).toBeGreaterThan(30);
       expect(row.lessons.length).toBeGreaterThan(0);
     }
-    expect(coverage.core_lessons).toBe(LESSONS.length);
+    expect(coverage.core_lessons).toBe(
+      LESSONS.length - coverage.optional_lessons.length,
+    );
     expect(coverage.curriculum).toBe("https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/franzoesisch/1-2-fremdsprache");
     expect(coverage.sequences).toEqual(["F1", "F2"]);
   });
   it("lists for every competence exactly the lessons that name it, and every lesson at least once", () => {
+    const optional = new Set(coverage.optional_lessons);
     for (const row of rows) {
-      const taught = LESSONS.filter((l) => l.covers.includes(row.code)).map((l) => l.id);
+      const taught = LESSONS
+        .filter((l) => !optional.has(l.id) && l.covers.includes(row.code))
+        .map((l) => l.id);
       expect(row.lessons, row.code).toEqual(taught);
       for (const id of row.lessons) expect(findLesson(id), id).toBeDefined();
     }
     const covered = new Set(rows.flatMap((r) => r.lessons));
-    expect(covered).toEqual(new Set(LESSONS.map((l) => l.id)));
+    expect(covered).toEqual(
+      new Set(LESSONS.filter((l) => !optional.has(l.id)).map((l) => l.id)),
+    );
+    expect(coverage.optional_lessons).toEqual([
+      "fr-soziales-engagement",
+      "fr-stars",
+      "fr-errungenschaften",
+      "fr-frankophonie",
+    ]);
+    for (const id of coverage.optional_lessons) {
+      expect(findLesson(id), id).toBeDefined();
+      expect(covered.has(id), id).toBe(false);
+    }
+    expect(coverage.optional_note.length).toBeGreaterThan(80);
   });
   it("names the seven stages and says what stays outside the app", () => {
     expect(STAGES.map((s) => s.title)).toHaveLength(7);
@@ -217,6 +247,10 @@ describe("curriculum coverage", () => {
     const rowOf = (code: string) => rows.find((r) => r.code === code)?.evidence ?? "";
     expect(rowOf("1.1.1")).toMatch(/Audio/);
     expect(rowOf("1.2.3.1")).toMatch(/Audio/);
+    expect(rowOf("4.6")).toMatch(/authentischen Medien|Partnern/);
+    expect(rowOf("5.1")).toMatch(/Unterricht/);
+    expect(rows.find((row) => row.code === "4.6")?.status).toBe("supported");
+    expect(rows.find((row) => row.code === "5.1")?.status).toBe("supported");
   });
 });
 

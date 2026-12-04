@@ -20,9 +20,16 @@ Die Matrix [`coverage.json`](../franzoesisch-gymnasium-10/coverage.json) enthäl
 - 51 Kompetenzerwartungen aus Lernbereich 1.1 bis 5;
 - 7 ausdrücklich gelistete Themeninhalte aus Lernbereich 5.
 
+64 Lektionen decken diese Zeilen unmittelbar ab. Vier kurze landeskundliche
+Lektionen (`fr-soziales-engagement`, `fr-stars`, `fr-errungenschaften`,
+`fr-frankophonie`) stammen aus dem übernommenen Realschule-Shell, gehören aber
+nicht zu den ausdrücklich gelisteten Gymnasialthemen. Sie stehen in
+`optional_lessons`, werden in keiner Curriculumszeile als Abdeckung gezählt und
+machen bewusst nur einen kleinen Ergänzungsanteil des 68-Lektionen-Pakets aus.
+
 `node franzoesisch-gymnasium-10/scripts/check-curriculum.mjs` prüft alle 58
-Texte wortgleich im Snapshot und meldet `0 missing`. Die Matrix kennzeichnet 46
-Zeilen `implemented` und 12 `supported`; reale Hörsituationen, spontane
+Texte wortgleich im Snapshot und meldet `0 missing`. Die Matrix kennzeichnet 44
+Zeilen `implemented` und 14 `supported`; reale Hörsituationen, spontane
 Gespräche, Aussprache, Live-Sprachmittlung, Film- und Live-Recherche bleiben
 mit nachvollziehbarem Umfang außerhalb der App.
 
@@ -101,16 +108,44 @@ F10-Abruf; die Passiv-, Maghreb- und Francophonie-Inhalte wären nur Teile der
 alten Sammelkarten. Ohne Thomas’ ausdrückliche Zustimmung enthält `cell.json`
 weder `replaces` noch `retired_items`.
 
+Die benachbarten Abbildungen wurden ebenfalls geprüft: Sowohl
+[`franzoesisch-gymnasium-9`](../franzoesisch-gymnasium-9/replaces-de-by.json)
+als auch
+[`franzoesisch-2fs-gymnasium-9`](../franzoesisch-2fs-gymnasium-9/replaces-de-by.json)
+betrachten dieselbe Klasse-9-Legacy-Zelle. Ihre bisherigen Entscheidungen sind
+disjunkt: `J03` wird ausschließlich von der genehmigten 2FS-9-Abbildung nach
+`f9-si-types-check` übertragen; dieses Paket lässt sie deshalb C. `J01` und
+`J02` wurden dort wegen des heute gültigen F10-Ziels aktiv gelassen. Deshalb ist
+F10 der richtige Ort für die neue A/B-Entscheidung. Eine Genehmigung muss beide
+Vorgänger-Proposals widerspruchsfrei aktualisieren.
+
+Auch die Legacy-Zellen der Klassen 11 bis 13 wurden am selben `zam-os/zam`-
+Commit inventarisiert, aber nicht in dieses Mapping aufgenommen:
+
+| Stufe | Alter Bestand | Warum außerhalb F10 |
+| --- | --- | --- |
+| 11 | Existentialismus, Camus/L'absurde, Ionesco/Beckett | klassische Oberstufenliteratur und Philosophie; keine F10-Singular-Kompetenz |
+| 12 | `La Haine`, Banlieues, Immigration, Laïcität 1905 | spezialisierte gesellschaftliche Analyse oberhalb des F10-Plans |
+| 13 | Négritude, OIF/Francophonie, Québec und Tahar Ben Jelloun | breite kulturpolitische und literarische Sammelkarten; nur lose thematische Überschneidung mit dem einen F10-Maghreb-Land |
+
+Ihre SHA-256-Werte am Prüfcommit wurden als Nachweis festgehalten:
+`75fffc55cd79e4e580f66127e7ee16ec3305203f4748e3b857392e9e8f3e76a2` (F11),
+`cda884d9ebeed31d7bf06447c30ea54626834c6119cac15582aaee2c9336eb89` (F12)
+und `87780b3a5c1d3f02e501e82e59bd0fd5712ca71faedb4bf9475c5a3ebff203e4`
+(F13).
+
 **Offene Freigabeentscheidung für Thomas:** Darf der Klasse-9-Subjonctif-Satz
 mit dem obigen A/B-Vorschlag nach Genehmigung in die Nachfolgerkarten
 übertragen werden, oder soll auch eine der beiden Zuordnungen Kategorie C
-bleiben?
+bleiben? Zusätzlich: Soll die genehmigte `J03`-Übertragung ausdrücklich über
+die 2FS-9-Zelle erfolgen, obwohl sie dadurch nur Lernenden mit dieser Zelle
+zugeordnet wird?
 
 ## Ausgeführte Paketprüfungen
 
 - `npm ci`
 - `npx tsc --noEmit`
-- `npm test`: 745 Tests
+- `npm test`: 747 Tests
 - `npm run package:zip`
 - `node scripts/verify-release.mjs`
 - `node scripts/verify-browser.mjs`: 340 Zustände, Desktop Hell/Dunkel sowie

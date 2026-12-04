@@ -16,7 +16,7 @@ export const S6: Lesson[] = [
     intro:
       "Wörter bleiben, wenn du sie vernetzt: nach Thema, Wortfamilie und Gegenteil, mit Beispielsätzen und regelmäßiger Wiederholung.",
     paragraphs: [
-      "Etwa 600 neue Wörter und Wendungen kommen in Klasse 10 dazu. Einzelne Vokabeln vergisst man schnell; **vernetzte** Wörter bleiben. Ein **Vokabelnetz** (une carte mentale, un réseau de mots) ordnet Wörter um ein Thema: In der Mitte steht zum Beispiel « l’environnement », drumherum Äste für Probleme (la pollution, les déchets), Lösungen (recycler, économiser) und Akteure (une association, les citoyens).",
+      "Der Fachlehrplan verlangt einen größeren, individuell relevanten Wortschatz. Einzelne Vokabeln vergisst man schnell; **vernetzte** Wörter bleiben. Ein **Vokabelnetz** (une carte mentale, un réseau de mots) ordnet Wörter um ein Thema: In der Mitte steht zum Beispiel « l’environnement », drumherum Äste für Probleme (la pollution, les déchets), Lösungen (recycler, économiser) und Akteure (une association, les citoyens).",
       "Netze werden **detaillierter**, wenn du verschiedene Verbindungen nutzt: **Wortfamilien** (protéger, la protection, protecteur), **Synonyme und Gegenteile** (polluer ↔ protéger), **Kollokationen**, also Wörter, die oft zusammen vorkommen (trier les déchets, faire du bénévolat, poser sa candidature), und **Beispielsätze**. Je mehr Verbindungen, desto leichter findest du ein Wort wieder.",
       "Wähle die Methode, die zu **deinem Lerntyp** passt: Netze zeichnen, Karteikarten oder eine App mit Wiederholung in Abständen, Wörter laut sprechen, Sätze schreiben, Zettel in der Wohnung aufhängen. Wichtig ist das **Wiederholen in wachsenden Abständen**: nach einem Tag, nach drei Tagen, nach einer Woche, nach einem Monat. Genau das macht auch ZAM mit den Karten zu dieser App.",
       "Typische Fehler: Wörter ohne Artikel lernen (dann weißt du das Genus nicht), nur Deutsch → Französisch üben und nicht umgekehrt, alles am Vorabend lernen oder Listen ohne Zusammenhang. Lerne Nomen mit Artikel, Verben mit ihrer Ergänzung (aider qn, téléphoner à qn) und jedes Wort mit einem Satz.",
@@ -441,7 +441,7 @@ export const S6: Lesson[] = [
           "Du willst herausfinden, wie viele deutsch-französische Städtepartnerschaften es gibt. Nenne drei französische Suchbegriffe, zwei Quellen, denen du vertrauen würdest, und wie du die Zahl prüfst.",
         hints: ["Nutze Wörter wie jumelage, villes jumelées, franco-allemand.", "Denke an offizielle Stellen und Organisationen."],
         model:
-          "Suchbegriffe: « nombre de jumelages franco-allemands », « villes jumelées France Allemagne », « jumelages chiffres ». Quellen: die Seite des OFAJ und die Seite des Auswärtigen Amts oder der französischen Botschaft. Prüfung: Ich vergleiche die Zahlen beider Quellen und achte auf das Datum; meist heißt es „mehr als 2 000“.",
+          "Suchbegriffe: « nombre de jumelages franco-allemands », « villes jumelées France Allemagne », « jumelages chiffres ». Quellen: die Seite des OFAJ und die Seite des Auswärtigen Amts oder der französischen Botschaft. Prüfung: Ich vergleiche die aktuellen Zahlen beider Quellen, notiere den Stand und übernehme sie erst, wenn sie übereinstimmen oder ausdrücklich eingeordnet sind.",
         criteria: ["Drei passende französische Suchbegriffe sind genannt.", "Zwei verlässliche Quellen sind gewählt.", "Eine sinnvolle Prüfung ist beschrieben."],
       },
       2: {

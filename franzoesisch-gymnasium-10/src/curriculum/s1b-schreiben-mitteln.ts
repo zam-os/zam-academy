@@ -1,7 +1,7 @@
 import type { Lesson } from "../model/types";
 
 /**
- * Stufe 1, zweiter Teil: Schreiben und Sprachmittlung (Kompetenzerwartungen 1.1.7 bis 1.1.14):
+ * Stufe 1, zweiter Teil: Schreiben und Sprachmittlung aus 1.1 (Kompetenzerwartungen 1.1.8 bis 1.1.16):
  * Rechtschreibung, Strukturwörter und komplexe Sätze, längere Texte für Forum, Schülerzeitung und
  * Reisebericht, Stellungnahme, Wiedergabe auf Deutsch, Übersetzen und Sprachmittlung in Problemsituationen.
  */

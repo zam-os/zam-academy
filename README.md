@@ -511,7 +511,8 @@ The [Französisch 9 Gymnasium (1. Fremdsprache) package](franzoesisch-gymnasium-
 
 The [Französisch 10 Gymnasium package](franzoesisch-gymnasium-10/) serves the
 common Grade 10 Fachlehrplan for the 1st and 2nd foreign language with 68
-lessons and 205 ZAM cards. Its seven stages cover communication, subjonctif,
+lessons and 205 ZAM cards: 64 curriculum-bound lessons and four small optional
+landeskunde additions. Its seven stages cover communication, subjonctif,
 indirect speech, passive voice, receptive passé simple, vocabulary and IPA,
 France, Nice/Grenoble and the Maghreb, Franco-German relations, film, youth
 novel, comics, media analysis and learning strategies. The
