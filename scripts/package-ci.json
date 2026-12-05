@@ -91,6 +91,7 @@
   "hsu-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
+  "informatik-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum", "check-project-sql"]},
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},

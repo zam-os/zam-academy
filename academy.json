@@ -2972,6 +2972,27 @@
       "desc": "Fachlehrplan Informatik 9 am NTG in 19 Lektionen: Funktionen und Datenflussdiagramme, Zellbezüge und WENN, Tabellenschema und SQL-Abfragen, Klassen, Methoden, Algorithmen und Vererbung in Java, Datenschutz und Data-Mining. 19 Werkstätten, zwei Aufgabenstufen und 57 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "informatik-gymnasium-10",
+      "app": "informatik-gymnasium-10",
+      "version": "0.0",
+      "title": "Informatik 10",
+      "fach": "informatik",
+      "grade": 10,
+      "school": "gymnasium",
+      "zweige": "Naturwissenschaftlich-technologisches Gymnasium (NTG)",
+      "lessons": 16,
+      "cards": 48,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Relationale Datenbanken und SQL",
+        "Objektorientierte Modellierung und Programmierung",
+        "Projekt Raumbuchung"
+      ],
+      "desc": "Fachlehrplan Informatik 10 am NTG: Klassendiagramme, relationale Schemata, Verknüpfungen und SQL, Arrays, Referenzen, Datenkapselung und Polymorphismus in Java sowie ein SQLite-Projekt zur Raumbuchung. 16 Lektionen mit Werkstätten, zwei Aufgabenstufen und 48 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "geschichte-gymnasium-6",
       "app": "geschichte-gymnasium-6",
       "version": "0.0",
