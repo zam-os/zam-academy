@@ -81,8 +81,12 @@ for (const neighbour of coverage.neighbours) {
   assert.equal(hash(read(neighbour.file)), neighbour.sha256, neighbour.file);
 }
 
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-05");
+assert.match(
+  mapping.source,
+  /Freigabe für Kartenübernahme erteilt/,
+);
 assert.equal(mapping.rows.length, 8);
 assert.equal(cell.retired_items, undefined);
 for (const source of mapping.sources) {
@@ -104,15 +108,24 @@ const itemSlugs = new Set(
 );
 for (const row of mapping.rows) {
   if (row.category === "A" || row.category === "B") {
-    assert.equal(row.action, "propose-replace-after-approval");
+    assert.equal(row.action, "replace");
     assert.equal(itemSlugs.has(row.academy_slug), true, row.academy_slug);
   } else {
     assert.equal(row.action, "keep-active");
     assert.equal(row.academy_slug, undefined);
   }
 }
-for (const atom of cell.atoms)
-  for (const item of atom.practice_items) assert.equal(item.replaces, undefined);
+assert.deepEqual(
+  cell.atoms
+    .flatMap((atom) => atom.practice_items)
+    .filter((item) => item.replaces)
+    .map((item) => [item.slug, item.replaces])
+    .sort(),
+  mapping.rows
+    .filter((row) => row.category === "A" || row.category === "B")
+    .map((row) => [row.academy_slug, [row.de_by_id]])
+    .sort(),
+);
 
 console.log(
   "ok: 58 verbatim rows (51 expectations, 7 contents); 0 missing.",
@@ -121,5 +134,5 @@ console.log(
   "ok: Grade 9 F1, Grade 9 F2, Grade 11 and both legacy cell snapshots match their hashes.",
 );
 console.log(
-  "ok: 8 legacy items mapped as A/B/C; proposal-only and no replaces or retired_items published.",
+  "ok: 8 legacy items mapped as A/B/C; two A/B histories explicitly approved and declared as replaces; six C cards stay active.",
 );

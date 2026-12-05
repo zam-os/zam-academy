@@ -7,7 +7,25 @@ import { ALL_EXPECTATIONS, findLesson, LESSONS, SOURCES, STAGES, UNITS } from ".
 import { lessonLink } from "../src/zam/zam-link";
 import contract from "./fixtures/public-contract.json";
 
-const ITEMS = cell.atoms.flatMap((a) => a.practice_items);
+type ContractItem = {
+  id: string;
+  slug: string;
+  language: string;
+  tier: string;
+  source_link: string;
+  concept: string;
+  question?: string;
+  replaces?: string[];
+  fast_check?: {
+    options: string[];
+    correct_index: number;
+  };
+  choice_distractors?: { text: string; reason: string }[];
+  sample_solution?: unknown;
+};
+const ITEMS = (
+  cell.atoms as unknown as { practice_items: ContractItem[] }[]
+).flatMap((atom) => atom.practice_items);
 /** The stage of the learning path (zam-academy provider) and the Lernbereich of the plan (lehrplanplus-bayern provider). */
 const STAGE_CODES: Record<number, [string, string]> = {
   1: ["stage-1", "Verstehen und sich mitteilen"],
@@ -254,13 +272,19 @@ describe("curriculum coverage", () => {
   });
 });
 
-describe("legacy proposal", () => {
-  it("proposes A and B only and publishes no history transfer yet", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+describe("approved legacy mapping", () => {
+  it("publishes exactly the approved A and B transfers", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-05");
+    expect(mapping.source).toContain("Freigabe für Kartenübernahme erteilt.");
     expect(mapping.rows.map((row) => row.category).sort()).toEqual(["A", "B", "C", "C", "C", "C", "C", "C"]);
     expect(cell).not.toHaveProperty("retired_items");
-    for (const item of ITEMS) expect(item).not.toHaveProperty("replaces");
+    expect(
+      ITEMS.filter((item) => item.replaces).map((item) => [item.slug, item.replaces]),
+    ).toEqual([
+      ["fr10-subjonctif-formes-check", ["01K8G9M0000000000000000J01"]],
+      ["fr10-subjonctif-formes-system", ["01K8G9M0000000000000000J02"]],
+    ]);
     expect(cell.version).toBe("2026.12.1");
   });
 });

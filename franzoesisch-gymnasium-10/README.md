@@ -37,16 +37,16 @@ für Eltern und Lehrkräfte.
 und durch `tests/fixtures/public-contract.json` fixiert. Jede Karte verweist auf
 ihre Lektion in dieser App.
 
-`replaces-de-by.json` ist ausschließlich ein Vorschlag
-(`status: proposal-only`, `approved: null`). Er erfasst acht alte Karten aus
+`replaces-de-by.json` ist ausdrücklich genehmigt
+(`status: approved`, `approved: 2026-12-05`). Er erfasst acht alte Karten aus
 den Gymnasium-Zellen der Klassen 9 und 10:
 
-- A: 1 Vorschlag für den atomaren Auslöserabruf zum `subjonctif`;
-- B: 1 Vorschlag für den vollständigen Subjonctif-Sammelabruf;
+- A: 1 genehmigte Übertragung des atomaren Auslöserabrufs zum `subjonctif`;
+- B: 1 genehmigte Übertragung des vollständigen Subjonctif-Sammelabrufs;
 - C: 6 Vorschläge `keep-active`.
 
-Die ausgelieferte Zelle enthält weder `replaces` noch `retired_items`.
-Lehrhistorien werden erst nach Thomas’ ausdrücklicher Freigabe übertragen.
+Die ausgelieferte Zelle enthält für J01/J02 genau zwei `replaces`, aber keine
+`retired_items`; die sechs C-Karten bleiben aktiv.
 
 ## Prüfen
 
@@ -58,6 +58,7 @@ npm run package:zip
 node scripts/verify-release.mjs
 node scripts/verify-browser.mjs
 ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
+ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```
 
 Am 4. Dezember 2026 wurden die Curriculumssuite mit `58` verbatimen Zeilen und
@@ -66,8 +67,9 @@ Headless-Browsercheck öffnete `340` Lektion-/Niveau-/Ansichts-/Theme-Zustände 
 Desktop und bei 375 px, prüfte Lernpfad, Quellen, 68 Lektionen, den Reset und
 fand keine externen Laufzeitanfragen. Die Releaseprüfung bestätigte das exakte
 selbstenthaltene HTML sowie die drei Starter. Gegen `zam-core@0.54.0` wurden
-alle `205` Karten validiert; die Wiederinstallations- und Koexistenzprüfung
-hielt `213` Karten und acht Legacy-Reviews aktiv.
+alle `205` Karten validiert. Die Migrationsprüfung übertrug die beiden
+genehmigten Historien unverändert, ließ sechs C-Karten aktiv und verwarf eine
+Kollision, bei der eine lernende Person bereits beide IDs hielt.
 
 Das Paket startet als `version: 0.0`; die fachliche Prüfung durch eine
 Lehrkraft steht offen. Lehrvideos wurden noch nicht ergänzt.

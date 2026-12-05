@@ -1,10 +1,10 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
+	"status": "approved",
+	"approved": "2026-12-05",
 	"source_repository": "https://github.com/zam-os/zam",
 	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
-	"source": "Vorschlag des Paketautors (2026-12-04), noch nicht freigegeben. Nur Thomas genehmigt eine Lernhistorien-Übertragung.",
+	"source": "Thomas (@Josefczak) hat die Kartenübernahme im Copilot-Chat zum Pull Request #270 am 2026-12-05 mit genau diesen Worten genehmigt: „Freigabe für Kartenübernahme erteilt.“ Die J03-Übertragung über franzoesisch-2fs-gymnasium-9 bleibt eine bereits genehmigte C-Entscheidung und wird hier nicht erneut verschoben.",
 	"sources": [
 		{
 			"file": "tests/fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
@@ -23,16 +23,16 @@
 			"de_by_id": "01K8G9M0000000000000000J01",
 			"category": "A",
 			"academy_slug": "fr10-subjonctif-formes-check",
-			"action": "propose-replace-after-approval",
-			"reason": "Gleicher atomarer Abruf: Welcher Auslöser verlangt den subjonctif? Der neue Karteikartenschnellcheck fragt in derselben Aufgabenstruktur."
+			"action": "replace",
+			"reason": "Gleicher atomarer Abruf: Welcher Auslöser verlangt den subjonctif? Der neue Karteikartenschnellcheck fragt in derselben Aufgabenstruktur. Thomas hat diese Übertragung am 2026-12-05 genehmigt."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",
 			"de_by_id": "01K8G9M0000000000000000J02",
 			"category": "B",
 			"academy_slug": "fr10-subjonctif-formes-system",
-			"action": "propose-replace-after-approval",
-			"reason": "Die ganze bisherige Mehrteilaufgabe zu Bildung, Auslösern und unregelmäßigen Formen bleibt als eine einzige dedizierte Nachfolgerkarte erhalten; die Historie wird nicht auf mehrere Subjonctif-Karten verteilt."
+			"action": "replace",
+			"reason": "Die ganze bisherige Mehrteilaufgabe zu Bildung, Auslösern und unregelmäßigen Formen bleibt als eine einzige dedizierte Nachfolgerkarte erhalten; die Historie wird nicht auf mehrere Subjonctif-Karten verteilt. Thomas hat diese Übertragung am 2026-12-05 genehmigt."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze",

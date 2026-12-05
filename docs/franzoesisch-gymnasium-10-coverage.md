@@ -93,10 +93,10 @@ gesichert:
    SHA-256 `a70cc872f01a884275c8717260c28f40249f363cf6a25e87d09a69658169974a`,
    4 Karten.
 
-[`replaces-de-by.json`](../franzoesisch-gymnasium-10/replaces-de-by.json) bleibt
-`proposal-only` und `"approved": null`:
+[`replaces-de-by.json`](../franzoesisch-gymnasium-10/replaces-de-by.json) ist
+seit dem 5. Dezember 2026 `approved`:
 
-| Kategorie | Anzahl | Vorschlag |
+| Kategorie | Anzahl | Entscheidung |
 | --- | ---: | --- |
 | A | 1 | `J01` des Klasse-9-Altbestands → `fr10-subjonctif-formes-check` |
 | B | 1 | `J02` des Klasse-9-Altbestands → vollständige Karte `fr10-subjonctif-formes-system` |
@@ -105,8 +105,9 @@ gesichert:
 Der Klasse-10-Altbestand wird nicht aufgeteilt: `gérondif`, zusammengesetzte
 Relativpronomen und Québec gehören heute nicht identisch zum ausdrücklichen
 F10-Abruf; die Passiv-, Maghreb- und Francophonie-Inhalte wären nur Teile der
-alten Sammelkarten. Ohne Thomas’ ausdrückliche Zustimmung enthält `cell.json`
-weder `replaces` noch `retired_items`.
+alten Sammelkarten. Mit Thomas’ ausdrücklicher Zustimmung vom 5. Dezember 2026
+enthält `cell.json` jetzt genau zwei `replaces` für J01/J02; `retired_items`
+bleiben leer, weil alle sechs C-Karten aktiv bleiben.
 
 Die benachbarten Abbildungen wurden ebenfalls geprüft: Sowohl
 [`franzoesisch-gymnasium-9`](../franzoesisch-gymnasium-9/replaces-de-by.json)
@@ -117,7 +118,8 @@ disjunkt: `J03` wird ausschließlich von der genehmigten 2FS-9-Abbildung nach
 `f9-si-types-check` übertragen; dieses Paket lässt sie deshalb C. `J01` und
 `J02` wurden dort wegen des heute gültigen F10-Ziels aktiv gelassen. Deshalb ist
 F10 der richtige Ort für die neue A/B-Entscheidung. Eine Genehmigung muss beide
-Vorgänger-Proposals widerspruchsfrei aktualisieren.
+Vorgänger-Proposals widerspruchsfrei berücksichtigen; dieses Paket ändert jedoch
+keine Dateien der bereits veröffentlichten Nachbarpakete.
 
 Auch die Legacy-Zellen der Klassen 11 bis 13 wurden am selben `zam-os/zam`-
 Commit inventarisiert, aber nicht in dieses Mapping aufgenommen:
@@ -134,12 +136,10 @@ Ihre SHA-256-Werte am Prüfcommit wurden als Nachweis festgehalten:
 und `87780b3a5c1d3f02e501e82e59bd0fd5712ca71faedb4bf9475c5a3ebff203e4`
 (F13).
 
-**Offene Freigabeentscheidung für Thomas:** Darf der Klasse-9-Subjonctif-Satz
-mit dem obigen A/B-Vorschlag nach Genehmigung in die Nachfolgerkarten
-übertragen werden, oder soll auch eine der beiden Zuordnungen Kategorie C
-bleiben? Zusätzlich: Soll die genehmigte `J03`-Übertragung ausdrücklich über
-die 2FS-9-Zelle erfolgen, obwohl sie dadurch nur Lernenden mit dieser Zelle
-zugeordnet wird?
+**Freigabe vom 5. Dezember 2026:** Thomas (@Josefczak) hat im Chat zu PR #270
+die beiden A/B-Übertragungen mit „Freigabe für Kartenübernahme erteilt.“
+genehmigt. Die bereits zuvor genehmigte `J03`-Übertragung bleibt ausdrücklich
+über die 2FS-9-Zelle bestehen und wird hier nicht doppelt abgebildet.
 
 ## Ausgeführte Paketprüfungen
 
@@ -152,5 +152,7 @@ zugeordnet wird?
   375 px, 68 Lektionen, beide Niveaus, Quellenansicht, Reset, keine externen
   Laufzeitanfragen
 - Zellvalidierung und Koexistenzprüfung mit `zam-core@0.54.0`: 205 neue Karten;
-  213 aktive Karten zusammen mit beiden Altzellen, acht unveränderte
-  Legacy-Reviews
+  - `validate-cell.mjs`: 205 neue Karten und idempotente Wiederinstallation.
+  - `validate-migration.mjs`: zwei J01/J02-Historien mit allen FSRS-Daten und
+    Reviews übertragen, sechs C-Karten aktiv; die Kollisionsprüfung lehnte die
+    Zusammenführung bei einer Person mit beiden IDs atomar ab.
