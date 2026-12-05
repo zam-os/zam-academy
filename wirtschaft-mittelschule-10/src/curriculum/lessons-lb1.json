@@ -1,0 +1,135 @@
+[
+  {
+    "id": "pr-schuelerfirma-handlung",
+    "lb": 1,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 1 · M10",
+    "title": "Die Schülerfirma: ein Projekt nach der vollständigen Handlung",
+    "intro": "In der 10. Klasse wendest du die Leittextmethode im Projekt selbständig an, etwa in einer Schülerfirma oder einem Planspiel. Ein Projekt folgt dabei dem Prinzip der vollständigen Handlung: von der Initiative bis zur Reflexion.",
+    "paragraphs": [
+      "Ein Projekt nach dem Prinzip einer vollständigen Handlung durchläuft fünf Phasen: Projektinitiative (Idee und Ziel), Projektplanung (Arbeitspakete, Zeit, Material, Kosten, Verantwortliche), Projektdurchführung, Projektpräsentation und Projektreflexion. In einer Schülerfirma gründet ihr ein kleines Unternehmen auf Zeit: Ihr legt ein Produkt oder eine Dienstleistung fest, kalkuliert Preise, beschafft Material, verkauft und haltet am Ende eine Gewinn-und-Verlust-Rechnung. Ein Planspiel ist eine simulierte Wirtschaftssituation, in der ihr Rollen wie Geschäftsführung, Einkauf oder Vertrieb übernehmt und Entscheidungen trefft. In WiB 9 hast du ein Projekt mit komplexer Aufgabe bearbeitet; jetzt führst du die Schritte selbständig und bringst eigene Themenvorschläge ein.",
+      "Beispiel: Die Schülerfirma PauseSnack verkauft belegte Brötchen beim Schulfest. Geplant sind Einnahmen von 500 € und Ausgaben von 300 €, also ein Gewinn von 200 €. Tatsächlich nimmt sie 560 € ein und gibt 320 € aus, der Gewinn beträgt also 240 €. Im Soll-Ist-Vergleich der Reflexion weicht der Gewinn um 40 € nach oben ab, das sind 40 : 200 · 100 = 20 %. Die Gruppe hält fest, warum mehr verkauft wurde, und überträgt die Erkenntnis auf den nächsten Verkaufstag. Wer nur die Einnahmen betrachtet, übersieht die gestiegenen Ausgaben; erst der Gewinn zeigt den Erfolg."
+    ],
+    "takeaway": "Ein Projekt läuft über Initiative, Planung, Durchführung, Präsentation und Reflexion; in der Schülerfirma prüfst du am Ende den Gewinn mit einem Soll-Ist-Vergleich aus Einnahmen minus Ausgaben.",
+    "sourceIds": ["lpm", "profil", "lpm9"],
+    "quiz": {
+      "question": "Welche Phase folgt im Projekt nach der vollständigen Handlung direkt auf die Projektdurchführung?",
+      "answer": "Die Projektpräsentation, in der das Ergebnis vorgestellt wird.",
+      "wrong": [
+        "Die Projektplanung, weil man nach der Durchführung neu plant.",
+        "Die Projektinitiative, weil man ein neues Thema sucht."
+      ],
+      "explanation": "Die Reihenfolge ist Initiative, Planung, Durchführung, Präsentation und Reflexion. Nach der Durchführung wird das Ergebnis präsentiert; erst danach folgt die Reflexion mit dem Soll-Ist-Vergleich."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Fünf Phasen der Schülerfirma",
+      "instruction": "Ordne die Arbeiten der Schülerfirma den fünf Projektphasen in der richtigen Reihenfolge zu.",
+      "categories": ["1 · Initiative", "2 · Planung", "3 · Durchführung", "4 · Präsentation", "5 · Reflexion"],
+      "entries": [
+        { "text": "Die Klasse beschließt, eine Schülerfirma für einen Pausenverkauf zu gründen, und legt das Ziel fest.", "target": 0, "feedback": "Idee und Ziel festlegen ist die Projektinitiative." },
+        { "text": "Das Team kalkuliert Preise, erstellt einen Einkaufsplan und verteilt die Aufgaben.", "target": 1, "feedback": "Kosten, Material und Verantwortliche festlegen gehört zur Planung." },
+        { "text": "Die Brötchen werden eingekauft, belegt und an drei Tagen verkauft.", "target": 2, "feedback": "Jetzt wird der Plan umgesetzt: Durchführung." },
+        { "text": "Die Schülerfirma stellt ihre Ergebnisse und die Gewinnrechnung der Schulfamilie vor.", "target": 3, "feedback": "Ergebnisse zeigen ist die Präsentation." },
+        { "text": "Alle vergleichen geplante und tatsächliche Einnahmen und Ausgaben und notieren Verbesserungen.", "target": 4, "feedback": "Rückblick mit Soll-Ist-Vergleich ist die Reflexion." }
+      ],
+      "conclusion": "Wer erst plant und am Ende reflektiert, erkennt, wo Zeit und Geld falsch geschätzt waren, und macht es beim nächsten Projekt besser."
+    },
+    "practice": "projectBudget",
+    "tasks": {
+      "1": {
+        "prompt": "Eine Schülerfirma plant Einnahmen von 400 € und Ausgaben von 250 €. Tatsächlich nimmt sie 480 € ein und gibt 300 € aus. Berechne den geplanten und den tatsächlichen Gewinn sowie die Abweichung in Euro und in Prozent.",
+        "hints": [
+          "Gewinn = Einnahmen − Ausgaben, für Plan und Ist getrennt.",
+          "Abweichung = Ist-Gewinn − Plan-Gewinn; Prozent = Abweichung : Plan-Gewinn · 100."
+        ],
+        "model": "Plan: 400 € − 250 € = 150 € Gewinn. Ist: 480 € − 300 € = 180 € Gewinn. Abweichung = 180 € − 150 € = 30 €, also 30 : 150 · 100 = 20 % über Plan. Die Schülerfirma hat mehr verdient als geplant; in der Reflexion prüfen wir, ob das an höheren Preisen oder mehr Verkäufen lag.",
+        "criteria": [
+          "Du berechnest den Gewinn für Plan und Ist als Einnahmen minus Ausgaben.",
+          "Du bestimmst die Abweichung in Euro und in Prozent des Plans.",
+          "Du deutest die Abweichung für die Reflexion."
+        ]
+      },
+      "2": {
+        "prompt": "Eure Klasse soll eine Schülerfirma oder ein Planspiel durchführen. Beschreibe die fünf Phasen der vollständigen Handlung mit konkreten Aufgaben, benenne Verantwortliche und lege fest, wie ihr am Ende den Erfolg mit einem Soll-Ist-Vergleich prüft.",
+        "hints": [
+          "Denke an Produkt, Preise, Einkauf, Verkauf und Dokumentation.",
+          "Zum Schluss: geplante und tatsächliche Einnahmen und Ausgaben gegenüberstellen."
+        ],
+        "model": "Initiative: Wir einigen uns auf einen Pausenverkauf gesunder Snacks. Planung: Einkauf kalkuliert Preise und erstellt einen Materialplan, Vertrieb legt Verkaufstage fest, die Geschäftsführung führt Kasse. Durchführung: Wir kaufen ein, produzieren und verkaufen an drei Tagen. Präsentation: Wir stellen Umsatz, Kosten und Gewinn der Klasse vor. Reflexion: Wir vergleichen Soll und Ist in einer Tabelle, begründen Abweichungen und halten fest, was wir beim nächsten Mal ändern. Jede Phase hat eine verantwortliche Person und einen Termin.",
+        "criteria": [
+          "Du beschreibst alle fünf Phasen mit konkreten Aufgaben.",
+          "Du benennst Verantwortliche für die Arbeitspakete.",
+          "Du legst eine Kontrolle mit Soll und Ist fest."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pr-leittext-selbstaendig",
+    "lb": 1,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 1 · M10",
+    "title": "Leittextmethode selbständig: eigene Themen, eigene Leittexte",
+    "intro": "In der 10. Klasse wendest du die Leittextmethode in jedem Schritt selbständig an. Du bringst eigene Themenvorschläge ein und formulierst gegebenenfalls eigene Leittexte mit Leitfragen, Arbeitsplan und Kontrollkriterien.",
+    "paragraphs": [
+      "Die Leittextmethode hat sechs Schritte: Informieren, Planen, Entscheiden, Ausführen, Kontrollieren und Bewerten (Wiederholung aus WiB 8 und WiB 9). Selbständig heißt: Du schreibst eigene Leitfragen (Was soll am Ende vorliegen? Welche Informationen fehlen mir? Welches Material und welche Zeit brauche ich? Woran erkenne ich ein gutes Ergebnis?), erstellst einen Arbeitsplan mit Zeitpuffer, besprichst ihn im Fachgespräch und kontrollierst das Ergebnis mit vorher festgelegten Kriterien. Die Lehrkraft berät nur noch. Eigene Themenvorschläge überzeugst du mit vier Kriterien: Bezug zu den berufsorientierenden Wahlpflichtfächern, Nutzen für eine Zielgruppe, Machbarkeit in Zeit, Geld und Können sowie ein messbares Ergebnis.",
+      "Beispiel: Ein Team plant das Planspiel Fahrradladen. Planung 8 Stunden, Durchführung 16 Stunden, Präsentation und Reflexion 4 Stunden ergeben 28 Stunden Arbeitszeit. Das Team rechnet 25 % Puffer: 28 · 1,25 = 35 Stunden. Pro Woche stehen 4 Projektstunden zur Verfügung, also 35 : 4 = 8,75 Wochen; aufgerundet braucht es 9 Wochen. Bis zur Präsentation sind es 10 Wochen, der Plan passt mit einer Woche Reserve. Die Leitfragen und Kontrollkriterien formuliert das Team selbst und legt sie der Lehrkraft im Fachgespräch vor."
+    ],
+    "takeaway": "Selbständig nach Leittext arbeiten heißt, eigene Leitfragen und Kontrollkriterien zu formulieren, einen Zeitplan mit Puffer zu machen und das Ergebnis eigenverantwortlich zu prüfen; die Lehrkraft berät im Fachgespräch.",
+    "sourceIds": ["lpm", "lpm9"],
+    "quiz": {
+      "question": "Was gehört zu einem selbständig formulierten Leittext in der 10. Klasse?",
+      "answer": "Eigene Leitfragen, ein eigener Arbeitsplan mit Puffer und eigene Kontrollkriterien.",
+      "wrong": [
+        "Die Lehrkraft schreibt die Leitfragen und den Arbeitsplan vor.",
+        "Nur das Ergebnis wird festgelegt, der Arbeitsweg bleibt offen."
+      ],
+      "explanation": "Selbständigkeit zeigt sich daran, dass du Leitfragen, Arbeitsplan und Kontrollkriterien selbst erstellst und im Fachgespräch besprichst. Die sechs Schritte bleiben gleich; die Lehrkraft berät nur, sie gibt den Weg nicht mehr vor."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Planspiel nach Leittext",
+      "instruction": "Bringe die Arbeitsschritte des Teams in die Reihenfolge der Leittextmethode.",
+      "categories": ["1 · Informieren", "2 · Planen", "3 · Entscheiden", "4 · Ausführen", "5 · Kontrollieren", "6 · Bewerten"],
+      "entries": [
+        { "text": "Das Team schreibt eigene Leitfragen auf und recherchiert, wie ein Fahrradladen kalkuliert.", "target": 0, "feedback": "Eigene Leitfragen und Recherche gehören zum Informieren." },
+        { "text": "Es legt Arbeitspakete, Material und 35 Stunden mit Puffer fest.", "target": 1, "feedback": "Ein Arbeitsplan mit Zeit und Material ist Planen." },
+        { "text": "Im Fachgespräch wählt es ein einfaches Preismodell statt einer komplizierten Kalkulation.", "target": 2, "feedback": "Varianten besprechen und festlegen ist Entscheiden." },
+        { "text": "Das Team spielt den Einkauf, den Verkauf und die Kassenführung durch.", "target": 3, "feedback": "Den Plan umsetzen heißt Ausführen." },
+        { "text": "Mit seiner Checkliste prüft es, ob alle Verkäufe erfasst und die Kosten gedeckt sind.", "target": 4, "feedback": "Das Ergebnis an vorher festgelegten Kriterien prüfen ist Kontrollieren." },
+        { "text": "Es vergleicht die Selbsteinschätzung mit der Rückmeldung der Gruppe und notiert Verbesserungen.", "target": 5, "feedback": "Rückblick auf Ergebnis und Arbeitsweise ist Bewerten." }
+      ],
+      "conclusion": "Selbständigkeit zeigt sich daran, dass du jeden Schritt selbst anstößt und am Ende weißt, was du beim nächsten Mal anders machst."
+    },
+    "practice": "projectSchedule",
+    "tasks": {
+      "1": {
+        "prompt": "Dein Team plant 6 Stunden Planung, 14 Stunden Durchführung und 4 Stunden Abschluss, dazu 20 % Puffer. Ihr habt 3 Projektstunden pro Woche und 9 Wochen Zeit. Prüfe, ob der Plan passt, und berechne die Reserve.",
+        "hints": [
+          "Arbeitszeit addieren, dann mal 1,2 für den Puffer.",
+          "Wochen = Gesamtzeit : 3, aufrunden und mit 9 vergleichen."
+        ],
+        "model": "6 + 14 + 4 = 24 Stunden. Mit 20 % Puffer: 24 · 1,2 = 28,8 Stunden. 28,8 : 3 = 9,6 Wochen, aufgerundet 10 Wochen. Verfügbar sind nur 9 Wochen, der Plan passt nicht; es fehlt eine Woche. Ich würde eine Teilaufgabe kürzen, den Puffer senken oder früher beginnen.",
+        "criteria": [
+          "Du addierst die Arbeitszeit und rechnest den Puffer dazu.",
+          "Du berechnest die nötigen Wochen und rundest auf.",
+          "Du vergleichst mit den verfügbaren Wochen und bewertest das Ergebnis."
+        ]
+      },
+      "2": {
+        "prompt": "Formuliere für ein eigenes Projekt (z. B. eine Schülerfirma oder ein Planspiel) einen kurzen Leittext mit fünf eigenen Leitfragen und zwei überprüfbaren Kontrollkriterien. Begründe, warum dein Thema machbar ist und einen Nutzen hat.",
+        "hints": [
+          "Leitfragen beginnen mit Was, Wie, Womit, Bis wann, Wer.",
+          "Kontrollkriterien müssen überprüfbar sein, z. B. mit Zahl oder Ja/Nein."
+        ],
+        "model": "Projekt: Schülerfirma für einen fairen Pausenverkauf. Leitfragen: Was soll am Ende vorliegen? Welche Produkte kaufen unsere Mitschüler? Wie kalkulieren wir Preise, die die Kosten decken? Welches Material und wie viel Zeit brauchen wir? Bis wann muss der erste Verkauf laufen? Kontrollkriterien: Jeder Verkaufstag ist mit Einnahmen und Ausgaben dokumentiert (ja/nein), und am Ende liegt ein Gewinn über 0 € vor. Das Thema ist machbar, weil wir mit Schulmaterial und einem kleinen Budget arbeiten, und nützt der Schulfamilie ein gesundes Angebot.",
+        "criteria": [
+          "Deine Leitfragen decken Ziel, Information, Material und Zeit ab.",
+          "Deine Kontrollkriterien sind überprüfbar.",
+          "Du begründest Machbarkeit und Nutzen des Themas."
+        ]
+      }
+    }
+  }
+]

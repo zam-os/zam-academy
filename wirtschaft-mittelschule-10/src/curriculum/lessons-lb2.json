@@ -1,0 +1,404 @@
+[
+  {
+    "id": "bo-berufswahlportfolio",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Den Berufswahlprozess abschließend dokumentieren und verwalten",
+    "intro": "In der 10. Klasse dokumentierst, reflektierst und verwaltest du deinen Berufswahlprozess aktuell, selbständig und abschließend – auch im Hinblick auf deinen eigenen Lebensplanentwurf. Das Portfolio wird am Ende der M10 bewusst abgeschlossen.",
+    "paragraphs": [
+      "Ein Berufswahlportfolio (etwa der Berufswahlpass) sammelt alles, was deine Entscheidung trägt: Interessen und Stärken, Praktikumsberichte mit Reflexion, Notizen aus Beratungsgesprächen, Bewerbungsunterlagen und Zu- oder Absagen, Termine und Fristen. In WiB 9 hast du das Portfolio angelegt und deinen Lebensplan entworfen; jetzt führst du es selbständig aktuell und schließt den Prozess ab: Du dokumentierst deine Entscheidung mit Begründung, legst einen Plan B fest und ordnest die Unterlagen so, dass du sie für Bewerbung und Lebensplan nutzen kannst. Verwalten heißt, regelmäßig zu prüfen, was fehlt, was veraltet ist und welcher Termin ansteht.",
+      "Beispiel: Maya aktualisiert vor dem Bewerbungsschluss acht Unterlagen (Zeugnisse, Praktikumsberichte, Beratungsnotizen) zu je 30 Minuten: 8 · 30 = 240 Minuten = 4 Stunden. Sie plant zwei Stunden pro Woche ein und braucht 4 : 2 = 2 Wochen. Der Bewerbungsschluss ist in drei Wochen, der Plan passt mit einer Woche Reserve. Danach hält sie ihre Entscheidung samt Begründung und Plan B im Portfolio fest und schließt den Berufswahlprozess der M10 ab. Wer erst in der letzten Woche anfängt, dem fehlen die Unterlagen genau dann, wenn sie gebraucht werden."
+    ],
+    "takeaway": "Den Berufswahlprozess abschließend verwalten heißt, das Portfolio aktuell zu halten, die Entscheidung mit Begründung und Plan B zu dokumentieren und den Prozess am Ende der M10 bewusst abzuschließen.",
+    "sourceIds": ["lpm", "lpm9", "berufswahlpass", "beratung"],
+    "quiz": {
+      "question": "Was gehört zum abschließenden Verwalten des Berufswahlprozesses in der M10?",
+      "answer": "Die Entscheidung mit Begründung und Plan B dokumentieren und die Unterlagen aktuell halten.",
+      "wrong": [
+        "Das Portfolio wegwerfen, sobald eine Zusage da ist.",
+        "Nur die Noten sammeln, alles andere ist unwichtig."
+      ],
+      "explanation": "Abschließend verwalten bedeutet, den Prozess bewusst zu Ende zu führen: Entscheidung und Plan B festhalten, Unterlagen ordnen und aktuell halten. Das Portfolio bleibt auch nach einer Zusage als Nachweis und für den Lebensplan nützlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was gehört ins Berufswahlportfolio?",
+      "instruction": "Entscheide, ob ein Eintrag in das Berufswahlportfolio gehört oder nicht.",
+      "categories": ["Gehört ins Portfolio", "Gehört nicht ins Portfolio"],
+      "entries": [
+        { "text": "Ein Praktikumsbericht mit eigener Reflexion über die Tätigkeiten.", "target": 0, "feedback": "Praktikumsberichte mit Reflexion belegen die Berufserkundung." },
+        { "text": "Notizen aus einem Gespräch mit der Berufsberatung.", "target": 0, "feedback": "Beratungsnotizen dokumentieren Unterstützung und offene Fragen." },
+        { "text": "Private Chatnachrichten mit Freunden über das Wochenende.", "target": 1, "feedback": "Private Nachrichten haben keinen Bezug zur Berufswahl." },
+        { "text": "Bewerbungsunterlagen samt Zu- und Absagen.", "target": 0, "feedback": "Der Bewerbungsverlauf gehört dokumentiert." },
+        { "text": "Die dokumentierte Entscheidung mit Begründung und Plan B.", "target": 0, "feedback": "Der Abschluss des Prozesses wird mit Begründung festgehalten." },
+        { "text": "Eine Liste der Lieblingsmusik zum Entspannen.", "target": 1, "feedback": "Das ist privat und kein Nachweis der Berufswahl." }
+      ],
+      "conclusion": "Das Portfolio sammelt Nachweise der Berufswahl; private Dinge bleiben draußen. So wird die Entscheidung nachvollziehbar und für Bewerbung und Lebensplan nutzbar."
+    },
+    "practice": "portfolioUpdate",
+    "tasks": {
+      "1": {
+        "prompt": "Du musst vor dem Bewerbungsschluss sechs Unterlagen zu je 25 Minuten aktualisieren und hast zwei Stunden pro Woche Zeit. Berechne die Gesamtzeit in Stunden und die Zahl der Wochen (aufgerundet). Passt der Plan, wenn der Bewerbungsschluss in zwei Wochen ist?",
+        "hints": [
+          "Gesamtzeit = Anzahl · Minuten : 60.",
+          "Wochen = Gesamtzeit : Stunden pro Woche, aufrunden und mit der Frist vergleichen."
+        ],
+        "model": "6 · 25 = 150 Minuten = 2,5 Stunden. 2,5 : 2 = 1,25 Wochen, aufgerundet 2 Wochen. Der Bewerbungsschluss ist in zwei Wochen, der Plan passt genau, aber ohne Reserve. Ich würde eine Unterlage vorziehen oder pro Woche etwas mehr Zeit einplanen, damit nichts liegen bleibt.",
+        "criteria": [
+          "Du rechnest die Minuten in Stunden um.",
+          "Du bestimmst die Wochen und rundest auf.",
+          "Du vergleichst mit der Frist und bewertest den Plan."
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf deinen Lebensplan für die ersten fünf Jahre nach der M10 (Ausbildung oder weitere Schule, Wohnen, Finanzen, Weiterbildung). Welche Unterlagen gehören dafür ins Portfolio, und wie dokumentierst du deine Entscheidung samt Plan B abschließend?",
+        "hints": [
+          "Denke an Ausbildung, FOS/BOS oder Fachschule und an die Zeit danach.",
+          "Das Portfolio soll die Entscheidung und den Plan B belegen."
+        ],
+        "model": "Jahr 1–3: Ausbildung zur Industriekauffrau in einem Betrieb meiner Region. Jahr 4–5: Berufserfahrung und nebenberufliche Fortbildung zur Fachwirtin, dazu ein eigenes Budget und eine kleine Wohnung. Mein Portfolio sammelt Praktikumsberichte, Beratungsnotizen, Zeugnisse und die Bewerbung samt Zusage. Ich dokumentiere die Entscheidung mit Begründung (Passung zu meinen Stärken, regionale Plätze) und lege als Plan B eine schulische Ausbildung fest. So ist der Berufswahlprozess der M10 abgeschlossen und mein Lebensplan tragfähig.",
+        "criteria": [
+          "Dein Lebensplan nennt konkrete Schritte für die ersten fünf Jahre.",
+          "Du benennst die Unterlagen, die ihn im Portfolio belegen.",
+          "Du dokumentierst Entscheidung und Plan B abschließend."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-wege-nach-mittlerem-abschluss",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Wege nach dem mittleren Schulabschluss: FOS, BOS, Fachschule, Ausbildung",
+    "intro": "Nach dem mittleren Schulabschluss steht dir ein erweitertes berufliches Spektrum offen. Du verschaffst dir einen Überblick über weitere schulische Wege und über den regionalen und überregionalen Arbeitsmarkt.",
+    "paragraphs": [
+      "Mit dem mittleren Schulabschluss kannst du eine duale oder schulische Ausbildung beginnen, die Fachoberschule (FOS) besuchen oder über eine abgeschlossene Ausbildung die Berufsoberschule (BOS) ansteuern. Die FOS führt in den Jahrgangsstufen 11 und 12 zur Fachhochschulreife und mit der 13. Klasse zur Hochschulreife. Die BOS richtet sich an alle, die eine Berufsausbildung abgeschlossen haben, und führt in zwei Jahren zur fachgebundenen oder allgemeinen Hochschulreife. An der Fachschule wirst du in etwa zwei Jahren Vollzeit zum staatlich geprüften Techniker oder zu einer vergleichbaren Fachkraft; mit Meister, Techniker oder Fachwirt ist später auch ein Studium ohne Abitur möglich. Welcher Weg passt, hängt von deinem Ziel ab: direkt in den Beruf, über eine Ausbildung zur Hochschule oder über die Fachschule zur Aufstiegsfortbildung.",
+      "Beispiel: Jana vergleicht zwei Wege nach der M10. Weg A: dreijährige Ausbildung zur Industriekauffrau, danach zweijährige BOS und ein dreijähriges Bachelorstudium – zusammen 3 + 2 + 3 = 8 Jahre. Weg B: dreijährige FOS bis zur Hochschulreife und ein dreijähriges Bachelorstudium – zusammen 3 + 3 = 6 Jahre. Weg B ist zwei Jahre kürzer, Weg A bringt aber Berufserfahrung und Ausbildungsvergütung. Beide führen zum Studium; die Entscheidung hängt davon ab, ob Jana erst arbeiten oder direkt weiterlernen will. Die Bildungswege beschreibt das Bayerische Kultusministerium."
+    ],
+    "takeaway": "Nach dem mittleren Schulabschluss führen Ausbildung, FOS, BOS (nach Ausbildung) und Fachschule zu unterschiedlichen Zielen; FOS und BOS öffnen die Hochschule, die Fachschule den Aufstieg zum Techniker.",
+    "sourceIds": ["lpm", "fos", "bos", "fachschule", "aufstieg", "berufenet"],
+    "quiz": {
+      "question": "Welcher Weg setzt eine abgeschlossene Berufsausbildung voraus und führt zur Hochschulreife?",
+      "answer": "Die Berufsoberschule (BOS).",
+      "wrong": [
+        "Die Fachoberschule (FOS), die direkt nach der M10 besucht wird.",
+        "Die Fachschule, die zum staatlich geprüften Techniker führt."
+      ],
+      "explanation": "Die BOS baut auf einer abgeschlossenen Berufsausbildung auf und führt in zwei Jahren zur Hochschulreife. Die FOS wird direkt nach dem mittleren Schulabschluss besucht; die Fachschule führt zum Techniker, nicht zur Hochschulreife."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welcher Weg zu welchem Ziel?",
+      "instruction": "Ordne die Bildungswege dem Ziel zu: Hochschulreife oder berufliche Ausbildung und Aufstieg.",
+      "categories": ["Weg zur Hochschulreife", "Berufliche Ausbildung / Aufstieg"],
+      "entries": [
+        { "text": "FOS mit der 13. Jahrgangsstufe.", "target": 0, "feedback": "Die 13. Klasse der FOS führt zur Hochschulreife." },
+        { "text": "BOS nach abgeschlossener Ausbildung.", "target": 0, "feedback": "Die BOS führt zur fachgebundenen oder allgemeinen Hochschulreife." },
+        { "text": "Duale Ausbildung im Betrieb und in der Berufsschule.", "target": 1, "feedback": "Die duale Ausbildung ist ein beruflicher Weg." },
+        { "text": "Fachschule zum staatlich geprüften Techniker.", "target": 1, "feedback": "Die Fachschule ist eine Aufstiegsfortbildung." },
+        { "text": "Fortbildung zum Meister im Handwerk.", "target": 1, "feedback": "Der Meister ist eine Aufstiegsfortbildung." },
+        { "text": "FOS mit der 12. Jahrgangsstufe (Fachhochschulreife).", "target": 0, "feedback": "Die Fachhochschulreife öffnet das Fachhochschulstudium." }
+      ],
+      "conclusion": "FOS und BOS öffnen die Hochschule, Ausbildung und Fachschule führen in den Beruf und zum Aufstieg. Wer das Ziel kennt, wählt den passenden Weg."
+    },
+    "practice": "schulwegDauer",
+    "tasks": {
+      "1": {
+        "prompt": "Du planst eine dreijährige Ausbildung und danach eine zweijährige Fachschule in Vollzeit. Wie viele Jahre dauert der Weg nach der M10 insgesamt, und wie alt bist du am Ende, wenn du mit 16 Jahren beginnst?",
+        "hints": [
+          "Gesamtjahre = Dauer der Ausbildung + Dauer der Fachschule.",
+          "Alter am Ende = Startalter + Gesamtjahre."
+        ],
+        "model": "3 Jahre Ausbildung + 2 Jahre Fachschule = 5 Jahre nach der M10. Mit 16 begonnen bist du am Ende 16 + 5 = 21 Jahre alt. Danach bist du staatlich geprüfter Techniker und kannst arbeiten oder – je nach Bundesland – auch studieren.",
+        "criteria": [
+          "Du addierst die Dauer beider Abschnitte.",
+          "Du berechnest das Alter am Ende.",
+          "Du benennst den Abschluss des Weges."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche zwei Wege zu einem Bachelorstudium nach der M10: FOS (3 Jahre) plus Studium (3 Jahre) und Ausbildung (3 Jahre) plus BOS (2 Jahre) plus Studium (3 Jahre). Berechne die Dauer beider Wege und den Unterschied. Welchen Weg würdest du wählen und warum?",
+        "hints": [
+          "Addiere die Abschnitte jedes Weges getrennt.",
+          "Unterschied = längerer Weg − kürzerer Weg; bedenke Berufserfahrung und Vergütung."
+        ],
+        "model": "Weg FOS: 3 + 3 = 6 Jahre. Weg Ausbildung/BOS: 3 + 2 + 3 = 8 Jahre. Unterschied: 8 − 6 = 2 Jahre. Der FOS-Weg ist kürzer; der Ausbildungsweg bringt Berufserfahrung, Ausbildungsvergütung und einen Berufsabschluss als Sicherheit. Ich würde den Ausbildungsweg wählen, wenn ich erst praktisch arbeiten will, sonst den FOS-Weg. Beide führen zum Bachelor.",
+        "criteria": [
+          "Du berechnest die Dauer beider Wege und den Unterschied.",
+          "Du berücksichtigst Berufserfahrung und Vergütung.",
+          "Du begründest deine Wahl."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-arbeitsmarkt-beratung",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Ausbildungsmarkt überregional und Beratungsangebote selbständig nutzen",
+    "intro": "Du verschaffst dir einen Überblick über den regionalen und überregionalen Ausbildungsmarkt und nutzt berufswahlunterstützende Beratungsangebote selbständig. In WiB 9 hast du den regionalen Markt unter Anleitung betrachtet; jetzt vergleichst du auch überregional.",
+    "paragraphs": [
+      "Der Ausbildungsmarkt ist regional unterschiedlich: In einer Region suchen viele Jugendliche wenige Plätze, in einer anderen bleiben Plätze unbesetzt. Die Angebots-Nachfrage-Relation (ANR) beschreibt das Verhältnis: Ausbildungsangebote je 100 Nachfragende. Ein Wert unter 100 bedeutet mehr Bewerbende als Plätze. Wer nur lokal sucht, konkurriert mit allen vor Ort; wer überregional sucht, findet in Branchen und Regionen mit günstigerer ANR mehr Chancen. Beratungsangebote helfen selbständig weiter: Check-U erkundet Stärken und passende Berufe, BERUFENET beschreibt Berufe und Voraussetzungen, das Lehrstellenradar zeigt freie Plätze im Handwerk, die Berufsberatung der Bundesagentur begleitet persönlich, und IHK und Handwerkskammern beraten zu Ausbildung und Weiterbildung. Die aktuellen Marktzahlen veröffentlicht die Statistik der Bundesagentur für Arbeit.",
+      "Beispiel: Ein Agenturbezirk meldet im Lernmodell 1.900 Ausbildungsangebote bei 2.000 Nachfragenden: ANR = 1.900 : 2.000 · 100 = 95 – auf 100 Bewerbende kommen 95 Plätze, der Markt ist angespannt. Ein Nachbarbezirk hat im selben Modell 1.200 Angebote bei 1.000 Nachfragenden: ANR = 120, hier bleiben rechnerisch Plätze frei. Wer bereit ist zu pendeln oder umzuziehen, erweitert seinen Markt. Die Zahlen sind ein Lernmodell; echte Werte nennt die Statistik der Bundesagentur für Arbeit."
+    ],
+    "takeaway": "Die ANR zeigt Angebote je 100 Nachfragende; unter 100 ist der Markt angespannt. Wer regional und überregional sucht und Beratungsangebote selbständig nutzt, findet mehr Chancen.",
+    "sourceIds": ["lpm", "lpm9", "beratung", "checku", "berufenet", "lehrstellenradar", "ihk"],
+    "quiz": {
+      "question": "Was bedeutet eine Angebots-Nachfrage-Relation von 95?",
+      "answer": "Auf 100 Nachfragende kommen 95 Ausbildungsangebote.",
+      "wrong": [
+        "95 % der Betriebe bilden aus.",
+        "95 Ausbildungsplätze sind unbesetzt."
+      ],
+      "explanation": "Die ANR = Angebote : Nachfragende · 100. Ein Wert von 95 heißt, dass auf 100 Bewerbende 95 Plätze kommen; der Markt ist angespannt. Er sagt nichts über den Anteil ausbildender Betriebe oder die Zahl unbesetzter Plätze."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welches Angebot hilft bei welcher Frage?",
+      "instruction": "Ordne die Fragen dem passenden Beratungsangebot zu.",
+      "categories": ["Berufsberatung der BA", "Check-U", "BERUFENET", "Lehrstellenradar"],
+      "entries": [
+        { "text": "Welche Berufe passen zu meinen Stärken und Interessen?", "target": 1, "feedback": "Check-U ist der Erkundungstest für passende Berufe." },
+        { "text": "Wo gibt es freie Ausbildungsplätze im Handwerk in meiner Nähe?", "target": 3, "feedback": "Das Lehrstellenradar zeigt freie Plätze im Handwerk." },
+        { "text": "Wie ist ein Beruf aufgebaut, welche Voraussetzungen und Tätigkeiten hat er?", "target": 2, "feedback": "BERUFENET beschreibt Berufe im Detail." },
+        { "text": "Ich brauche einen persönlichen Termin und Hilfe bei meiner Entscheidung.", "target": 0, "feedback": "Die Berufsberatung begleitet persönlich." },
+        { "text": "Ich will meine Ergebnisse mit einer Fachfrau besprechen und einen Plan machen.", "target": 0, "feedback": "Das persönliche Gespräch führt die Berufsberatung." },
+        { "text": "Ich suche eine Ausbildung und will wissen, welche Stärken ich mitbringe.", "target": 1, "feedback": "Check-U hilft, Stärken und passende Berufe zu erkunden." }
+      ],
+      "conclusion": "Jedes Angebot hat eine Stärke: Check-U erkundet, BERUFENET informiert, das Lehrstellenradar zeigt Plätze, die Berufsberatung begleitet persönlich. Wer sie selbständig kombiniert, entscheidet fundiert."
+    },
+    "practice": "trainingMarket",
+    "tasks": {
+      "1": {
+        "prompt": "In einem Agenturbezirk bieten Betriebe 1.700 Ausbildungsplätze an, 2.000 Jugendliche suchen einen Platz. Berechne die Angebots-Nachfrage-Relation und den Unterschied zwischen Angebot und Nachfrage. Ist der Markt angespannt?",
+        "hints": [
+          "ANR = Angebote : Nachfragende · 100.",
+          "Unterschied = Angebote − Nachfragende; unter 100 ist der Markt angespannt."
+        ],
+        "model": "ANR = 1.700 : 2.000 · 100 = 85. Unterschied = 1.700 − 2.000 = −300, es fehlen 300 Plätze. Der Markt ist angespannt, denn die ANR liegt unter 100. Ich würde zusätzlich überregional suchen und die Berufsberatung nutzen.",
+        "criteria": [
+          "Du berechnest die ANR richtig.",
+          "Du bestimmst den Unterschied zwischen Angebot und Nachfrage.",
+          "Du deutest, ob der Markt angespannt ist."
+        ]
+      },
+      "2": {
+        "prompt": "Du willst überregional einen Ausbildungsplatz finden. Beschreibe, welche Beratungsangebote du selbständig in welcher Reihenfolge nutzt und wie du regionale und überregionale Chancen vergleichst. Was musst du bedenken, wenn du für eine Ausbildung pendelst oder umziehst?",
+        "hints": [
+          "Kombiniere Check-U, BERUFENET, Lehrstellenradar und Berufsberatung.",
+          "Denke an ANR, Fahrtkosten, Wohnen und Unterstützung."
+        ],
+        "model": "Zuerst nutze ich Check-U, um passende Berufe einzugrenzen, dann BERUFENET, um Anforderungen zu prüfen. Mit dem Lehrstellenradar und der Ausbildungsplatzsuche der Bundesagentur vergleiche ich freie Plätze regional und überregional und achte auf die ANR. Die Berufsberatung hilft mir, Chancen und einen Plan B festzulegen. Für einen überregionalen Platz prüfe ich Fahrtzeit und -kosten, eine mögliche Unterkunft und Unterstützung wie Berufsausbildungsbeihilfe. So entscheide ich begründet, ob sich der weitere Weg lohnt.",
+        "criteria": [
+          "Du benennst mehrere Beratungsangebote und ihre Reihenfolge.",
+          "Du vergleichst regionale und überregionale Chancen mit der ANR.",
+          "Du bedenkst Pendeln, Wohnen und Finanzierung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-existenzgruendung",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Existenzgründung: unternehmerische Selbständigkeit als Langzeitziel",
+    "intro": "Du vergegenwärtigst dir Existenzgründung und unternehmerische Selbständigkeit als mögliches Langzeitziel. Eine Gründung braucht eine Idee, einen Plan, Kapital und die Bereitschaft, Risiken zu tragen.",
+    "paragraphs": [
+      "Unternehmerische Selbständigkeit heißt, einen eigenen Betrieb zu führen: Du entwickelst eine Geschäftsidee, schreibst einen Businessplan, wählst eine Rechtsform (Einzelunternehmen, GbR oder GmbH), beschaffst Kapital durch Eigenmittel, Kredit oder Förderung und übernimmst die Verantwortung für den Erfolg. Anders als eine Angestellte trägst du das Risiko: Dein Einkommen schwankt, du haftest je nach Rechtsform auch mit dem Privatvermögen und musst dich selbst um Versicherung und Altersvorsorge kümmern. Wichtigste Kennzahl ist der Break-even: die Absatzmenge, ab der die Kosten gedeckt sind. Deckungsbeitrag = Preis − variable Kosten je Stück; Break-even = Fixkosten : Deckungsbeitrag, aufgerundet. Erst darüber hinaus entsteht Gewinn.",
+      "Beispiel: Lea will nach Ausbildung und Berufserfahrung einen Fahrradladen gründen. Fixkosten 2.000 € im Monat (Miete, Versicherung, Strom). Sie kauft ein Rad für 300 € ein und verkauft es für 450 €, der Deckungsbeitrag beträgt 150 €. Break-even: 2.000 : 150 = 13,33, also 14 Räder im Monat. Bei 20 verkauften Rädern rechnet sie 20 · 150 − 2.000 = 1.000 € Gewinn vor Steuern. Verkauft sie nur 10, macht sie 10 · 150 − 2.000 = −500 € Verlust. Die Gründung ist ein Langzeitziel: Lea sammelt erst Erfahrung und Eigenkapital, bevor sie startet."
+    ],
+    "takeaway": "Eine Gründung braucht Idee, Businessplan, Kapital und Risikobereitschaft; der Break-even (Fixkosten : Deckungsbeitrag, aufgerundet) zeigt, ab welcher Menge die Kosten gedeckt sind.",
+    "sourceIds": ["lpm", "existenz", "bpbExistenz", "bpbFormen"],
+    "quiz": {
+      "question": "Was zeigt der Break-even einer Gründung?",
+      "answer": "Ab welcher Absatzmenge die Kosten gedeckt sind und Gewinn entsteht.",
+      "wrong": [
+        "Ab wann der Gründungskredit vollständig zurückgezahlt ist.",
+        "Wie hoch der maximale Gewinn eines Betriebs ist."
+      ],
+      "explanation": "Der Break-even ist die Menge, bei der der gesamte Deckungsbeitrag die Fixkosten deckt: Fixkosten : Deckungsbeitrag, aufgerundet. Darunter macht der Betrieb Verlust, darüber Gewinn. Er sagt nichts über die Kreditrückzahlung oder einen maximalen Gewinn."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Selbständigkeit: Chance oder Risiko?",
+      "instruction": "Ordne die Aussagen zu: Spricht für unternehmerische Selbständigkeit oder ist ein Risiko, das du tragen musst.",
+      "categories": ["Spricht für Selbständigkeit", "Risiko / Verantwortung"],
+      "entries": [
+        { "text": "Du kannst deine eigenen Ideen umsetzen und unabhängig entscheiden.", "target": 0, "feedback": "Eigenständige Gestaltung ist ein Vorteil der Selbständigkeit." },
+        { "text": "Beim Einzelunternehmen haftest du mit deinem Privatvermögen.", "target": 1, "feedback": "Unbeschränkte Haftung ist ein Risiko." },
+        { "text": "Dein Einkommen schwankt von Monat zu Monat.", "target": 1, "feedback": "Schwankendes Einkommen musst du ausgleichen können." },
+        { "text": "Du bist nicht an die Weisungen eines Chefs gebunden.", "target": 0, "feedback": "Unabhängigkeit von Weisungen spricht für Selbständigkeit." },
+        { "text": "Du musst dich selbst um Krankenversicherung und Altersvorsorge kümmern.", "target": 1, "feedback": "Soziale Absicherung liegt in eigener Verantwortung." },
+        { "text": "Du kannst Mitarbeiter einstellen und einen Betrieb aufbauen.", "target": 0, "feedback": "Aufbau und Gestaltung eines Betriebs sind Chancen." }
+      ],
+      "conclusion": "Selbständigkeit bietet Freiheit und Gestaltung, verlangt aber Risikobereitschaft und eigene Absicherung. Wer beides bedenkt, trifft eine tragfähige Entscheidung."
+    },
+    "practice": "startupBreakEven",
+    "lab": "startupPlan",
+    "tasks": {
+      "1": {
+        "prompt": "Eine Gründerin hat Fixkosten von 1.500 € im Monat. Sie verkauft ein Produkt für 25 € bei variablen Kosten von 10 € je Stück. Berechne den Deckungsbeitrag, den Break-even (aufgerundet) und den Gewinn bei 120 verkauften Stück.",
+        "hints": [
+          "Deckungsbeitrag = Preis − variable Kosten.",
+          "Break-even = Fixkosten : Deckungsbeitrag, aufrunden; Gewinn = Menge · Deckungsbeitrag − Fixkosten."
+        ],
+        "model": "Deckungsbeitrag = 25 € − 10 € = 15 €. Break-even = 1.500 : 15 = 100 Stück. Bei 120 Stück: 120 · 15 − 1.500 = 1.800 − 1.500 = 300 € Gewinn. Ab 100 Stück sind die Kosten gedeckt, jeder weitere Verkauf bringt 15 € Gewinn.",
+        "criteria": [
+          "Du berechnest den Deckungsbeitrag.",
+          "Du bestimmst den Break-even und rundest auf.",
+          "Du berechnest den Gewinn bei der gegebenen Menge."
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe die Geschäftsidee eines eigenen kleinen Betriebs oder einer Schülerfirma: Nenne Fixkosten, Preis und variable Kosten, berechne den Break-even und bewerte Chancen und Risiken. Würdest du gründen – als Langzeitziel? Begründe deine Entscheidung.",
+        "hints": [
+          "Wähle realistische Werte und berechne den Break-even.",
+          "Bedenke Haftung, schwankendes Einkommen, Kapital und Erfahrung."
+        ],
+        "model": "Idee: Reparatur- und Verkaufsservice für Fahrräder. Fixkosten 1.200 € im Monat, Preis je Reparatur 40 €, variable Kosten 15 € (Material), Deckungsbeitrag 25 €, Break-even 1.200 : 25 = 48 Reparaturen. Chancen: eigene Ideen, wachsende Nachfrage nach Radverkehr. Risiken: schwankende Aufträge, Haftung, nötig ist Eigenkapital und eine Versicherung. Ich würde nicht sofort gründen, sondern erst eine Ausbildung und Berufserfahrung sammeln und Kapital ansparen – die Selbständigkeit ist ein Langzeitziel, kein Sprung ins Ungewisse.",
+        "criteria": [
+          "Du nennst Fixkosten, Preis und variable Kosten und berechnest den Break-even.",
+          "Du bewertest Chancen und Risiken der Gründung.",
+          "Du begründest deine Entscheidung als Langzeitziel."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-bewerbungsmappe",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Die Bewerbungsmappe überarbeiten: vollständig und formgerecht",
+    "intro": "In WiB 9 hast du eine Bewerbungsmappe erstellt. In der M10 überarbeitest du sie gegebenenfalls: sach- und formgerecht, inhaltlich vollständig und auch für die Online-Bewerbung.",
+    "paragraphs": [
+      "Eine vollständige Bewerbungsmappe für einen Ausbildungsplatz enthält Anschreiben, tabellarischen Lebenslauf, die letzten Schulzeugnisse und Praktikumsbescheinigungen, gegebenenfalls weitere Nachweise. Das Anschreiben ist individuell auf Betrieb und Beruf zugeschnitten, fehlerfrei und nennt, warum du dich genau dort bewirbst. Der Lebenslauf ist lückenlos, aktuell und übersichtlich. Für die Online-Bewerbung fasst du alles in einer PDF-Datei mit sprechendem Dateinamen zusammen, achtest auf eine angemessene Dateigröße und folgst den Vorgaben des Bewerbungsportals. Überarbeiten heißt: Zeugnisse ergänzen, Lücken im Lebenslauf erklären, das Anschreiben an den konkreten Platz anpassen, Rechtschreibung prüfen und die Mappe von einer zweiten Person lesen lassen.",
+      "Beispiel: Du bewirbst dich auf 10 Ausbildungsplätze und passt jedes Anschreiben in 75 Minuten an: 10 · 75 = 750 Minuten = 12,5 Stunden. Bei 3 Stunden pro Woche brauchst du 12,5 : 3 = 4,17, aufgerundet 5 Wochen. Wer die Mappe einmal erstellt und nur den Betriebsnamen tauscht, wirkt austauschbar; wer jedes Anschreiben anpasst, zeigt echtes Interesse. Plane die Zeit vor dem Bewerbungsschluss, nicht danach."
+    ],
+    "takeaway": "Eine vollständige Bewerbungsmappe enthält Anschreiben, Lebenslauf, Zeugnisse und Praktikumsbescheinigungen; online als eine PDF-Datei. Überarbeiten heißt anpassen, ergänzen und prüfen.",
+    "sourceIds": ["lpm", "lpm9", "bewerbung", "baausbildung"],
+    "quiz": {
+      "question": "Was gehört in eine inhaltlich vollständige Bewerbungsmappe für einen Ausbildungsplatz?",
+      "answer": "Anschreiben, Lebenslauf, Zeugnisse und Praktikumsbescheinigungen.",
+      "wrong": [
+        "Nur das Anschreiben, der Rest wird im Gespräch geklärt.",
+        "Zeugnisse und ein Foto, aber kein Lebenslauf."
+      ],
+      "explanation": "Vollständig heißt: Anschreiben, tabellarischer Lebenslauf, die letzten Zeugnisse und Praktikumsbescheinigungen. Nur ein Anschreiben oder Zeugnisse ohne Lebenslauf reichen nicht; der Betrieb will den Werdegang nachvollziehen können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formgerecht oder nachbessern?",
+      "instruction": "Entscheide, ob die Bewerbungsmappe formgerecht und vollständig ist oder ein Fehler nachgebessert werden muss.",
+      "categories": ["Formgerecht und vollständig", "Fehler, der nachgebessert werden muss"],
+      "entries": [
+        { "text": "Das Anschreiben nennt Betrieb und Beruf und ist fehlerfrei.", "target": 0, "feedback": "Ein individuelles, fehlerfreies Anschreiben ist formgerecht." },
+        { "text": "Der Lebenslauf hat eine unerklärte Lücke von zwei Jahren.", "target": 1, "feedback": "Lücken müssen erklärt werden, sonst wirken sie wie ein Versäumnis." },
+        { "text": "Alle Unterlagen sind als eine PDF-Datei mit sprechendem Dateinamen gebündelt.", "target": 0, "feedback": "Eine PDF mit klarem Namen ist für die Online-Bewerbung formgerecht." },
+        { "text": "Die Zeugnisse fehlen und sollen ohne Hinweis nachgereicht werden.", "target": 1, "feedback": "Fehlende Zeugnisse machen die Mappe unvollständig." },
+        { "text": "Das Anschreiben ist für jede Firma gleich, nur der Name wird getauscht.", "target": 1, "feedback": "Ein Austausch-Anschreiben zeigt kein echtes Interesse." },
+        { "text": "Praktikumsbescheinigungen sind beigefügt.", "target": 0, "feedback": "Praktikumsnachweise gehören in die vollständige Mappe." }
+      ],
+      "conclusion": "Vollständigkeit und Form entscheiden mit: individuelle Anschreiben, lückenloser Lebenslauf, alle Nachweise und eine saubere PDF. Wer prüft und anpasst, überzeugt."
+    },
+    "practice": "applicationTimeline",
+    "tasks": {
+      "1": {
+        "prompt": "Du schreibst 8 Bewerbungen und brauchst für jede 90 Minuten, um das Anschreiben anzupassen. Pro Woche hast du 3 Stunden Zeit. Berechne die Gesamtzeit in Stunden und die Zahl der Wochen (aufgerundet).",
+        "hints": [
+          "Gesamtzeit = Anzahl · Minuten : 60.",
+          "Wochen = Gesamtzeit : Stunden pro Woche, aufrunden."
+        ],
+        "model": "8 · 90 = 720 Minuten = 12 Stunden. 12 : 3 = 4 Wochen. Du brauchst vier Wochen für die acht Bewerbungen. Beginne rechtzeitig vor dem Bewerbungsschluss und plane eine Woche Reserve für Korrekturlesen und Nachweise ein.",
+        "criteria": [
+          "Du rechnest die Minuten in Stunden um.",
+          "Du bestimmst die Wochen und rundest auf.",
+          "Du planst den Start vor der Frist."
+        ]
+      },
+      "2": {
+        "prompt": "Du hast eine Bewerbungsmappe aus der M9. Beschreibe, wie du sie für einen konkreten Ausbildungsplatz überarbeitest: Welche Unterlagen prüfst du, welche Fehler suchst du, und wie bereitest du die Online-Bewerbung vor? Wer kann dir Rückmeldung geben?",
+        "hints": [
+          "Prüfe Anschreiben, Lebenslauf, Zeugnisse und Praktikumsnachweise.",
+          "Online: eine PDF, Dateiname, Größe, Vorgaben des Portals."
+        ],
+        "model": "Ich aktualisiere das letzte Zeugnis und ergänze neue Praktikumsbescheinigungen. Im Lebenslauf prüfe ich auf Lücken und aktualisiere die Angaben. Das Anschreiben passe ich an den Betrieb an: Ich nenne den Beruf, warum ich mich dort bewerbe und was ich mitbringe, und lasse es von einer zweiten Person auf Fehler lesen. Für die Online-Bewerbung bündle ich alles als eine PDF mit dem Dateinamen Bewerbung_Name_Beruf, prüfe die Dateigröße und folge den Vorgaben des Portals. Rückmeldung geben mir die Berufsberatung, eine Lehrkraft oder die Familie.",
+        "criteria": [
+          "Du prüfst alle Bestandteile der Mappe.",
+          "Du beschreibst die Vorbereitung der Online-Bewerbung.",
+          "Du benennst eine Rückmeldung gebende Person."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bo-vorstellungsgespraech",
+    "lb": 2,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 2 · M10",
+    "title": "Vorstellungsgespräche erproben: Vorbereitung und persönliche Wirkung",
+    "intro": "Du erprobst Vorstellungsgespräche und überprüfst dabei deine inhaltliche und organisatorische Vorbereitung sowie deine persönliche Wirkung durch Kleidung, Gestik, Mimik und Sprache.",
+    "paragraphs": [
+      "Ein Vorstellungsgespräch will vorbereitet sein. Inhaltlich recherchierst du den Betrieb (Produkte, Leistungen, Ausbildungsaufbau), kennst deinen eigenen Lebenslauf und übst Antworten auf typische Fragen: Warum dieser Beruf? Warum dieser Betrieb? Was sind deine Stärken und Schwächen? Organisatorisch klärst du Termin und Anfahrt, planst einen Zeitpuffer, legst angemessene Kleidung bereit und nimmst Mappe und Notizblock mit. Deine persönliche Wirkung entsteht durch Kleidung (angemessen und gepflegt), Gestik (aufrechte Haltung, ruhige Hände), Mimik (Blickkontakt, freundlicher Gesichtsausdruck) und Sprache (deutlich, höflich, nicht zu schnell). Am Ende stellst du eigene Fragen und notierst danach, was gut lief und was du üben willst.",
+      "Beispiel: Vor dem Gespräch bei einer Bäckerei übt Ben drei Antworten laut und recherchiert Öffnungszeiten und Produkte. Er legt Kleidung bereit, plant die Anfahrt mit 20 Minuten Puffer und nimmt Mappe und Notizblock mit. Im Gespräch sitzt er aufrecht, hält Blickkontakt, spricht deutlich und stellt am Ende zwei eigene Fragen zum Ausbildungsaufbau. Danach wertet er aus: Die Begründung für den Beruf war überzeugend, bei der Frage nach seinen Schwächen war er unsicher – das übt er erneut. Ein Rollenspiel in der Klasse oder mit der Berufsberatung macht die Wirkung sichtbar, bevor es ernst gilt."
+    ],
+    "takeaway": "Ein Vorstellungsgespräch gelingt mit inhaltlicher und organisatorischer Vorbereitung; die persönliche Wirkung entsteht durch Kleidung, Gestik, Mimik und Sprache und lässt sich im Rollenspiel üben.",
+    "sourceIds": ["lpm", "lpm9", "bewerbung", "beratung"],
+    "quiz": {
+      "question": "Woran überprüfst du deine persönliche Wirkung im Vorstellungsgespräch?",
+      "answer": "An Kleidung, Gestik, Mimik und Sprache.",
+      "wrong": [
+        "Nur an der Note im letzten Zeugnis.",
+        "An der Lautstärke, mit der du auftrittst."
+      ],
+      "explanation": "Die persönliche Wirkung entsteht durch Kleidung, Gestik, Mimik und Sprache – also durch Auftreten und Kommunikation. Die Zeugnisnote ist Inhalt, keine Wirkung; Lautstärke allein überzeugt nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stärkt oder schwächt die Wirkung?",
+      "instruction": "Entscheide, ob das Verhalten im Vorstellungsgespräch die Wirkung stärkt oder schwächt.",
+      "categories": ["Stärkt die Wirkung", "Schwächt die Wirkung"],
+      "entries": [
+        { "text": "Du recherchierst den Betrieb und kennst seine Produkte.", "target": 0, "feedback": "Vorbereitung zeigt echtes Interesse." },
+        { "text": "Du kommst fünf Minuten zu spät, ohne anzurufen.", "target": 1, "feedback": "Unpünktlichkeit ohne Hinweis wirkt unzuverlässig." },
+        { "text": "Du hältst Blickkontakt und sitzt aufrecht.", "target": 0, "feedback": "Aufrechte Haltung und Blickkontakt wirken sicher." },
+        { "text": "Du antwortest nur mit Ja und Nein und schaust auf den Boden.", "target": 1, "feedback": "Einsilbige Antworten und gesenkter Blick wirken unsicher." },
+        { "text": "Du stellst am Ende eigene Fragen zum Ausbildungsaufbau.", "target": 0, "feedback": "Eigene Fragen zeigen Interesse und Vorbereitung." },
+        { "text": "Du lästerst über deine alte Schule oder frühere Arbeitgeber.", "target": 1, "feedback": "Abwertende Aussagen wirken unprofessionell." }
+      ],
+      "conclusion": "Vorbereitung, Pünktlichkeit, aufrechte Haltung, Blickkontakt, deutliche Sprache und eigene Fragen stärken die Wirkung. Wer das übt, geht sicherer ins echte Gespräch."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe, wie du dich inhaltlich und organisatorisch auf ein Vorstellungsgespräch vorbereitest. Welche Fragen übst du, was recherchierst du und was planst du für Anfahrt und Unterlagen?",
+        "hints": [
+          "Inhaltlich: Betrieb, eigener Lebenslauf, typische Fragen.",
+          "Organisatorisch: Termin, Anfahrt mit Puffer, Kleidung, Mappe."
+        ],
+        "model": "Inhaltlich recherchiere ich den Betrieb und seine Produkte, kenne meinen Lebenslauf und übe Antworten auf Warum dieser Beruf, Warum dieser Betrieb und meine Stärken und Schwächen. Organisatorisch kläre ich Termin und Anfahrt, plane 20 Minuten Puffer, lege angemessene Kleidung bereit und nehme Mappe und Notizblock mit. Ich überlege mir zwei eigene Fragen an den Betrieb. So bin ich inhaltlich und organisatorisch vorbereitet und wirke sicher.",
+        "criteria": [
+          "Du beschreibst die inhaltliche Vorbereitung.",
+          "Du beschreibst die organisatorische Vorbereitung mit Puffer.",
+          "Du planst eigene Fragen und Unterlagen."
+        ]
+      },
+      "2": {
+        "prompt": "Spiele ein Vorstellungsgespräch mit einer Partnerin oder einem Partner durch und werte es aus: Welche Wirkung erzeugten Kleidung, Gestik, Mimik und Sprache? Was änderst du beim nächsten Mal? Halte fest, wie du deine Vorbereitung überprüfst.",
+        "hints": [
+          "Beobachte Kleidung, Gestik, Mimik und Sprache getrennt.",
+          "Notiere eine Stärke und eine konkrete Verbesserung."
+        ],
+        "model": "Im Rollenspiel wirkte meine Kleidung angemessen, meine Haltung war aufrecht und ich hielt Blickkontakt. Meine Sprache war deutlich, aber ich sprach bei Nervosität zu schnell und antwortete auf die Schwächen-Frage ausweichend. Beim nächsten Mal übe ich diese Antwort und spreche bewusst langsamer. Meine Vorbereitung überprüfe ich, indem ich den Betrieb recherchiere, drei Antworten laut übe und die Anfahrt mit Puffer plane. Das echte Gespräch in der Klasse oder mit der Berufsberatung gibt mir Rückmeldung.",
+        "criteria": [
+          "Du wertest Kleidung, Gestik, Mimik und Sprache aus.",
+          "Du benennst eine Stärke und eine konkrete Verbesserung.",
+          "Du beschreibst, wie du deine Vorbereitung überprüfst."
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,608 @@
+[
+  {
+    "id": "wi-region-unternehmen",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Unternehmen der Region in einer Zusammenschau",
+    "intro": "Du analysierst die regionale Wirtschafts- und Infrastruktur, indem du die charakteristischen Merkmale bedeutsamer Unternehmen der Region in einer Zusammenschau darstellst.",
+    "paragraphs": [
+      "Eine Zusammenschau stellt die wichtigsten Unternehmen einer Region nebeneinander: Branche (Wirtschaftssektor), Rechtsform, Zahl der Beschäftigten, Produkte oder Dienstleistungen und Ausbildungsangebote. Dazu kommt die Infrastruktur, die alle brauchen: Verkehrsanbindung (Straße, Schiene), Energie, Breitband, Schulen und Berufsbildung. Aus der Zusammenschau erkennst du, wovon die Region lebt: Ist sie von Industrie geprägt, von Dienstleistungen oder von wenigen großen Betrieben? Eine Region, die an einem einzigen Großunternehmen hängt, ist verwundbarer als eine mit vielen mittleren Betrieben. Die Merkmale erhebst du durch Recherche, Betriebserkundung und Gespräche; die App übt das Schema mit einer erfundenen Modellregion.",
+      "Beispiel: Im erfundenen Landkreis Musterfeld arbeiten 2 Großunternehmen mit je 1.000 Beschäftigten, 10 mittlere Betriebe mit je 100 und 200 kleine Betriebe mit je 5. Zusammen sind das 2 · 1.000 + 10 · 100 + 200 · 5 = 2.000 + 1.000 + 1.000 = 4.000 Beschäftigte. Die Großunternehmen stellen 2.000 : 4.000 · 100 = 50 % aller Arbeitsplätze. Obwohl es nur zwei große Betriebe sind, hängt die Hälfte der Beschäftigung an ihnen. Die Zusammenschau zeigt außerdem, dass alle drei Gruppen eine gute Verkehrsanbindung und Breitband brauchen; die Berufsschule sichert den Fachkräftenachschub."
+    ],
+    "takeaway": "Eine Zusammenschau zeigt Branche, Rechtsform, Beschäftigte, Produkte und Ausbildung der regionalen Unternehmen plus Infrastruktur; der Anteil einer Gruppe = ihre Beschäftigten : alle · 100 %.",
+    "sourceIds": ["lpm", "bpbStandort", "bpbFormen", "ihk"],
+    "quiz": {
+      "question": "Was gehört in eine Zusammenschau bedeutsamer Unternehmen der Region?",
+      "answer": "Branche, Rechtsform, Beschäftigte, Produkte und Ausbildungsangebote.",
+      "wrong": [
+        "Nur die Namen der Geschäftsführungen.",
+        "Nur der Umsatz des größten Betriebs."
+      ],
+      "explanation": "Die Zusammenschau stellt die charakteristischen Merkmale nebeneinander: Branche, Rechtsform, Beschäftigte, Produkte und Ausbildung, dazu die Infrastruktur. Nur Namen oder nur ein Umsatz zeigen nicht, wovon die Region lebt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welchem Sektor gehört der Betrieb an?",
+      "instruction": "Ordne die Unternehmen der Modellregion dem Wirtschaftssektor zu.",
+      "categories": ["Primär (Urproduktion)", "Sekundär (Industrie/Handwerk)", "Tertiär (Dienstleistung)"],
+      "entries": [
+        { "text": "Musterfeld Maschinenbau GmbH fertigt Werkzeugmaschinen.", "target": 1, "feedback": "Maschinenbau ist Industrie, also sekundär." },
+        { "text": "Süddeutsche Logistik AG transportiert und lagert Güter.", "target": 2, "feedback": "Logistik ist eine Dienstleistung, also tertiär." },
+        { "text": "Ein landwirtschaftlicher Betrieb baut Getreide an.", "target": 0, "feedback": "Landwirtschaft ist Urproduktion, also primär." },
+        { "text": "Elektro Bauer installiert Gebäudetechnik.", "target": 1, "feedback": "Handwerkliche Installation gehört zum sekundären Sektor." },
+        { "text": "Eine Regionalbank verwaltet Einlagen und vergibt Kredite.", "target": 2, "feedback": "Banken sind Dienstleister, also tertiär." },
+        { "text": "Eine Ziegelei stellt Ziegel her.", "target": 1, "feedback": "Ziegelherstellung ist Industrie, also sekundär." }
+      ],
+      "conclusion": "Die Sektoren zeigen, wovon eine Region lebt: Urproduktion, Industrie und Handwerk oder Dienstleistungen. Eine gesunde Mischung macht die Region weniger verwundbar."
+    },
+    "practice": "regionProfile",
+    "tasks": {
+      "1": {
+        "prompt": "In einer Region arbeiten 3 Großunternehmen mit je 800 Beschäftigten, 20 mittlere Betriebe mit je 50 und 300 kleine mit je 4. Berechne die Gesamtzahl der Beschäftigten und den Anteil der Großunternehmen in Prozent.",
+        "hints": [
+          "Gesamt = Summe aus Anzahl · Beschäftigte je Gruppe.",
+          "Anteil = Beschäftigte der Großunternehmen : Gesamt · 100 %."
+        ],
+        "model": "Groß: 3 · 800 = 2.400. Mittel: 20 · 50 = 1.000. Klein: 300 · 4 = 1.200. Gesamt = 2.400 + 1.000 + 1.200 = 4.600. Anteil Groß = 2.400 : 4.600 · 100 ≈ 52,17 %. Mehr als die Hälfte der Beschäftigung hängt an drei großen Betrieben – die Region ist von ihnen abhängig.",
+        "criteria": [
+          "Du berechnest die Beschäftigten je Gruppe und die Gesamtzahl.",
+          "Du bestimmst den Anteil der Großunternehmen in Prozent.",
+          "Du deutest die Abhängigkeit der Region."
+        ]
+      },
+      "2": {
+        "prompt": "Erstelle eine Zusammenschau von drei Unternehmen deiner Region (Recherche): Branche, Rechtsform, Beschäftigte, Produkte und Ausbildungsangebote. Welche Infrastruktur brauchen sie, und was zeigt die Zusammenschau über den Wirtschaftsraum? Was bleibt echte Recherche im Unterricht?",
+        "hints": [
+          "Nutze Websites, IHK oder eine Betriebserkundung für die Merkmale.",
+          "Denke an Verkehr, Energie, Breitband und Berufsschule."
+        ],
+        "model": "Ich recherchiere drei Betriebe meiner Region und trage Branche, Rechtsform, Beschäftigte, Produkte und Ausbildungsplätze in eine Tabelle ein. Alle brauchen eine gute Verkehrsanbindung, Energie und Breitband; die Ausbildung hängt an der Berufsschule. Die Zusammenschau zeigt, ob die Region von Industrie oder Dienstleistung lebt und wie abhängig sie von einzelnen Betrieben ist. Die echte Recherche und eine Betriebserkundung bleiben Unterricht; die App hat mir das Schema und die Anteilrechnung gezeigt.",
+        "criteria": [
+          "Deine Zusammenschau nennt die Merkmale für drei Betriebe.",
+          "Du benennst die nötige Infrastruktur.",
+          "Du deutest den Wirtschaftsraum und grenzt echte Recherche ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-standortfaktoren",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Standortfaktoren vergleichen: hart und weich",
+    "intro": "Du vergleichst wichtige wirtschaftliche Standortfaktoren miteinander. Harte Faktoren sind messbar, weiche betreffen die Lebensqualität; ihre Gewichtung entscheidet, welcher Standort gewinnt.",
+    "paragraphs": [
+      "Standortfaktoren bestimmen, warum ein Betrieb an einem Ort ansässig ist. Harte Faktoren sind messbar: Verkehrsanbindung, Flächen- und Mietkosten, Fachkräfteangebot, Steuern und Abgaben, Nähe zu Markt und Beschaffung. Weiche Faktoren betreffen die Lebensqualität: Image der Region, Freizeitwert, Kultur, Wohnqualität und Schulen. Ein Betrieb gewichtet sie nach seinen Bedürfnissen: Ein flächenintensiver Lagerbetrieb achtet auf günstige Flächen und Autobahnanschluss, ein Technologiebetrieb auf Fachkräfte und ein attraktives Umfeld, damit Beschäftigte bleiben. Mit einer Nutzwertanalyse vergleichst du Standorte: Punkte je Kriterium mal Gewicht, die Gewichte ergeben zusammen 100 %. Je nach Gewichtung gewinnt ein anderer Standort.",
+      "Beispiel: Standort A (Stadt) hat die Punkte Verkehr 5, Fachkräfte 5, Flächenkosten 2, Freizeit 3; Standort B (Land) die Punkte 3, 3, 5, 5. Mit der Gewichtung Verkehr 40 %, Fachkräfte 30 %, Flächenkosten 20 %, Freizeit 10 % ergibt sich für A: 5 · 0,4 + 5 · 0,3 + 2 · 0,2 + 3 · 0,1 = 2 + 1,5 + 0,4 + 0,3 = 4,2; für B: 3 · 0,4 + 3 · 0,3 + 5 · 0,2 + 5 · 0,1 = 1,2 + 0,9 + 1 + 0,5 = 3,6. A gewinnt. Gewichtet ein Betrieb die Flächenkosten mit 50 % und den Rest mit je 10, 10, 30 %, gewinnt B mit 4,6 gegen 2,9. Die Gewichtung muss deshalb offen begründet werden."
+    ],
+    "takeaway": "Harte Standortfaktoren sind messbar (Verkehr, Flächen, Fachkräfte), weiche betreffen die Lebensqualität (Image, Freizeit); die Nutzwertanalyse gewichtet sie zu 100 % und je nach Gewichtung gewinnt ein anderer Standort.",
+    "sourceIds": ["lpm", "bpbStandort", "bpbStrukturpolitik"],
+    "quiz": {
+      "question": "Welcher Standortfaktor ist ein weicher Faktor?",
+      "answer": "Freizeitwert und Image der Region.",
+      "wrong": [
+        "Die Verkehrsanbindung an Autobahn und Schiene.",
+        "Die Grundstücks- und Mietkosten."
+      ],
+      "explanation": "Weiche Faktoren betreffen die Lebensqualität: Image, Freizeit, Kultur, Wohnqualität. Verkehrsanbindung und Grundstückspreise sind messbare harte Faktoren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hart oder weich?",
+      "instruction": "Ordne die Standortfaktoren zu: hart (messbar) oder weich (Lebensqualität).",
+      "categories": ["Harter Standortfaktor", "Weicher Standortfaktor"],
+      "entries": [
+        { "text": "Anschluss an Autobahn und Schiene.", "target": 0, "feedback": "Verkehrsanbindung ist messbar und hart." },
+        { "text": "Angebot an Fachkräften in der Region.", "target": 0, "feedback": "Fachkräfteangebot ist ein harter Faktor." },
+        { "text": "Grundstücks- und Mietkosten.", "target": 0, "feedback": "Kosten sind messbar und hart." },
+        { "text": "Freizeitwert und Erholungsmöglichkeiten.", "target": 1, "feedback": "Freizeitwert ist ein weicher Faktor." },
+        { "text": "Image und Bekanntheit der Region.", "target": 1, "feedback": "Image betrifft die Wahrnehmung und ist weich." },
+        { "text": "Kultur- und Bildungsangebot.", "target": 1, "feedback": "Kultur und Schulen betreffen die Lebensqualität." }
+      ],
+      "conclusion": "Harte Faktoren entscheiden über Kosten und Erreichbarkeit, weiche darüber, ob Menschen gern bleiben. Ein Betrieb braucht beide – je nach Branche unterschiedlich gewichtet."
+    },
+    "practice": "locationScore",
+    "lab": "locationCompare",
+    "tasks": {
+      "1": {
+        "prompt": "Standort A hat die Punkte Verkehr 4, Fachkräfte 3, Flächenkosten 4, Freizeit 2; Standort B die Punkte 2, 4, 3, 5. Gewichtung: Verkehr 30 %, Fachkräfte 30 %, Flächenkosten 20 %, Freizeit 20 %. Berechne die Nutzwerte beider Standorte. Welcher gewinnt?",
+        "hints": [
+          "Nutzwert = Summe aus Punkte · Gewicht als Dezimalzahl.",
+          "Vergleiche beide Nutzwerte."
+        ],
+        "model": "A: 4 · 0,3 + 3 · 0,3 + 4 · 0,2 + 2 · 0,2 = 1,2 + 0,9 + 0,8 + 0,4 = 3,3. B: 2 · 0,3 + 4 · 0,3 + 3 · 0,2 + 5 · 0,2 = 0,6 + 1,2 + 0,6 + 1 = 3,4. B gewinnt knapp mit 3,4 gegen 3,3. Bei dieser Gewichtung zählen Fachkräfte und Freizeit etwas mehr als der Verkehr.",
+        "criteria": [
+          "Du rechnest die Gewichte als Dezimalzahlen.",
+          "Du berechnest beide Nutzwerte vollständig.",
+          "Du benennst den Gewinner."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche zwei Standorte für einen Ausbildungsbetrieb deiner Wahl mit eigenen Gewichten. Begründe, welche Faktoren für dich als Arbeitnehmerin oder Arbeitnehmer zählen (weich) und welche für den Betrieb (hart). Wie ändert sich das Ergebnis, wenn du die Gewichte verschiebst?",
+        "hints": [
+          "Wähle vier Kriterien und Gewichte, die zusammen 100 % ergeben.",
+          "Trenne die Sicht des Betriebs von deiner Sicht als Beschäftigte/r."
+        ],
+        "model": "Für einen Technologiebetrieb gewichte ich Fachkräfte 40 %, Verkehr 20 %, Flächenkosten 10 %, Freizeit und Image 30 %. Der Betrieb achtet stark auf Fachkräfte (hart), ich als Beschäftigter auf Freizeit und Image (weich), damit ich gern bleibe. Verschiebe ich die Gewichte zugunsten der Flächenkosten, gewinnt ein ländlicher Standort; zugunsten der Fachkräfte die Stadt. Die Nutzwertanalyse macht die Entscheidung nachvollziehbar, ersetzt aber nicht die Prüfung der echten Angebote vor Ort.",
+        "criteria": [
+          "Deine Gewichte ergeben zusammen 100 %.",
+          "Du trennst harte Faktoren des Betriebs von weichen Faktoren der Beschäftigten.",
+          "Du beschreibst, wie eine andere Gewichtung das Ergebnis ändert."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-strukturwandel",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Strukturwandel: warum sich die Wirtschaft einer Region wandelt",
+    "intro": "Du ermittelst die Gründe für regionalen wirtschaftlichen Strukturwandel. Technik, Globalisierung und das Wachstum der Dienstleistungen verändern, welche Branchen in einer Region wachsen oder schrumpfen.",
+    "paragraphs": [
+      "Strukturwandel heißt, dass sich die Zusammensetzung der Wirtschaft einer Region verschiebt: Branchen schrumpfen, andere wachsen. Drei Gründe wirken zusammen: technischer Wandel (Automatisierung ersetzt einfache Tätigkeiten), Globalisierung (Produktion wird dorthin verlagert, wo sie günstiger ist) und Tertiarisierung (Dienstleistungen wachsen, weil Nachfrage und Wohlstand steigen – Wiederholung aus WiB 9). Ein Früher-Heute-Vergleich der Beschäftigtenanteile macht den Wandel sichtbar. Für Jugendliche bedeutet das: Einfache Tätigkeiten werden weniger, Fachkraft- und Dienstleistungsberufe nehmen zu; Weiterbildung und Flexibilität werden wichtiger. Strukturpolitik versucht, den Wandel zu gestalten, statt ihn nur hinzunehmen.",
+      "Beispiel: Im Landkreis arbeiten heute 400 Menschen in der Landwirtschaft, 2.600 in Industrie und Handwerk und 7.000 in Dienstleistungen, zusammen 10.000. Die Anteile: Landwirtschaft 4 %, Industrie 26 %, Dienstleistung 70 %. Vor 20 Jahren waren es 800, 5.200 und 4.000 bei ebenfalls 10.000 insgesamt: Landwirtschaft 8 %, Industrie 52 %, Dienstleistung 40 %. Der Industrieanteil fiel um 26 Prozentpunkte, der Dienstleistungsanteil stieg um 30 Prozentpunkte. Gründe: Maschinen ersetzen einfache Fertigung, einige Produktion wurde ins Ausland verlagert, und Pflege, Handel und IT wuchsen. Die Gesamtzahl blieb gleich, aber die Struktur wandelte sich deutlich."
+    ],
+    "takeaway": "Strukturwandel verschiebt die Branchen einer Region durch Technik, Globalisierung und Tertiarisierung; ein Früher-Heute-Vergleich der Sektorenanteile macht ihn sichtbar und zeigt, welche Berufe wachsen.",
+    "sourceIds": ["lpm", "lpm9", "bpbStruktur", "bpbStrukturpolitik", "bpbGlobal"],
+    "quiz": {
+      "question": "Was ist ein Grund für regionalen Strukturwandel?",
+      "answer": "Technischer Wandel, Globalisierung und das Wachstum der Dienstleistungen.",
+      "wrong": [
+        "Strukturwandel entsteht nur durch zufällige Betriebsschließungen.",
+        "Strukturwandel bedeutet, dass alle Regionen gleich wachsen."
+      ],
+      "explanation": "Strukturwandel hat Gründe: Automatisierung ersetzt einfache Tätigkeiten, Produktion wird ins Ausland verlagert, und Dienstleistungen wachsen. Er ist kein Zufall und verläuft regional unterschiedlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ursache oder Folge des Strukturwandels?",
+      "instruction": "Ordne die Aussagen zu: Ursache des Strukturwandels oder Folge, die in der Region sichtbar wird.",
+      "categories": ["Ursache", "Folge"],
+      "entries": [
+        { "text": "Automatisierung ersetzt einfache Tätigkeiten in der Fertigung.", "target": 0, "feedback": "Technischer Wandel ist eine Ursache." },
+        { "text": "Produktion wird ins Ausland verlagert, weil sie dort günstiger ist.", "target": 0, "feedback": "Globalisierung und Verlagerung sind Ursachen." },
+        { "text": "Die Nachfrage nach Pflege, Handel und IT steigt.", "target": 0, "feedback": "Veränderte Nachfrage treibt die Tertiarisierung." },
+        { "text": "Einfache Stellen fallen weg, der Industrieanteil sinkt.", "target": 1, "feedback": "Das ist eine sichtbare Folge des Wandels." },
+        { "text": "Der Dienstleistungsanteil an allen Beschäftigten steigt.", "target": 1, "feedback": "Wachsende Dienstleistungen sind eine Folge." },
+        { "text": "Neue Fachkraftstellen entstehen, die Weiterbildung verlangen.", "target": 1, "feedback": "Neue Anforderungen sind eine Folge des Wandels." }
+      ],
+      "conclusion": "Ursachen wie Technik und Globalisierung führen zu Folgen wie schrumpfender Industrie und wachsenden Dienstleistungen. Wer den Wandel versteht, kann sich mit Weiterbildung darauf einstellen."
+    },
+    "practice": "sectorShares",
+    "tasks": {
+      "1": {
+        "prompt": "In einer Region arbeiten heute 500 in der Landwirtschaft, 3.500 in Industrie und Handwerk und 6.000 in Dienstleistungen. Berechne die Gesamtzahl und die Anteile von Industrie und Dienstleistung in Prozent.",
+        "hints": [
+          "Gesamt = Summe aller drei Sektoren.",
+          "Anteil = Beschäftigte im Sektor : Gesamt · 100 %."
+        ],
+        "model": "Gesamt = 500 + 3.500 + 6.000 = 10.000. Industrie = 3.500 : 10.000 · 100 = 35 %. Dienstleistung = 6.000 : 10.000 · 100 = 60 %. Die Region ist stark von Dienstleistungen geprägt; Industrie spielt mit 35 % noch eine große Rolle, Landwirtschaft mit 5 % eine kleine.",
+        "criteria": [
+          "Du berechnest die Gesamtzahl.",
+          "Du bestimmst die Anteile beider Sektoren in Prozent.",
+          "Du deutest die Struktur der Region."
+        ]
+      },
+      "2": {
+        "prompt": "Beschreibe den Strukturwandel einer dir bekannten Region: Welche Branchen schrumpfen, welche wachsen? Nenne zwei Gründe und zwei Folgen für Ausbildungsplätze. Was können Jugendliche tun, um sich darauf einzustellen?",
+        "hints": [
+          "Denke an Industrie, Handwerk, Dienstleistung und Landwirtschaft.",
+          "Folgen betreffen die Zahl und Art der Ausbildungsplätze."
+        ],
+        "model": "In meiner Region schrumpfen einfache Fertigungsberufe, weil automatisiert und teilweise ins Ausland verlagert wird; Pflege, IT und Handel wachsen. Gründe: technischer Wandel und Globalisierung, dazu steigende Nachfrage nach Dienstleistungen. Folgen: weniger Ausbildungsplätze für einfache Tätigkeiten, mehr für Fachkräfte und Dienstleistungsberufe. Jugendliche können sich mit Weiterbildung, Flexibilität und einer fundierten Berufswahl darauf einstellen – genau das übt der Berufswahlprozess der M10.",
+        "criteria": [
+          "Du benennst schrumpfende und wachsende Branchen.",
+          "Du nennst zwei Gründe und zwei Folgen für Ausbildungsplätze.",
+          "Du beschreibst, wie Jugendliche sich einstellen können."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-standortsicherung",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Standortsicherung: Maßnahmen recherchieren und bewerten",
+    "intro": "Du recherchierst und bewertest mögliche und bereits getroffene Maßnahmen zur Standortsicherung und zur Verbesserung der regionalen Wirtschaftsstruktur, etwa Förderung der Existenzgründung oder bessere Infrastruktur.",
+    "paragraphs": [
+      "Standortsicherung heißt, die Bedingungen so zu verbessern, dass Betriebe bleiben, sich ansiedeln und Arbeitsplätze entstehen. Maßnahmen sind: Förderung von Existenzgründungen, Schaffen und Sichern von Arbeitsplätzen, Optimierung harter Faktoren (Verkehr, Breitband, Gewerbeflächen) und weicher Faktoren (Image, Freizeit, Schulen). Bund und Länder fördern die regionale Wirtschaftsstruktur gemeinsam (Gemeinschaftsaufgabe nach Art. 91a GG). Bewerten heißt, eine Maßnahme an Kosten, Nutzen und Nachhaltigkeit zu prüfen: Wie viele Arbeitsplätze entstehen je eingesetztem Euro? Ist die Wirkung dauerhaft oder nur eine kurzfristige Subvention? Gibt es Mitnahmeeffekte (Betriebe hätten ohnehin investiert)? Die App rechnet mit erfundenen Modellzahlen; die echte Recherche einer Maßnahme deiner Region bleibt Unterricht.",
+      "Beispiel: Ein Förderprogramm gibt im Lernmodell 2 Millionen € für Existenzgründungen aus; jede Gründung kostet im Schnitt 50.000 € Förderung. Das sind 2.000.000 : 50.000 = 40 Gründungen. Jede Gründung schafft im Schnitt 3 Arbeitsplätze, also 40 · 3 = 120 Plätze. Bei 2.400 Arbeitslosen im Landkreis sind das 120 : 2.400 · 100 = 5 %. Die Maßnahme wirkt, löst aber das Problem nicht allein; sie muss mit Infrastruktur und Bildung kombiniert werden. Ob die 40 Gründungen auch ohne Förderung gekommen wären, prüft die Bewertung als Mitnahmeeffekt."
+    ],
+    "takeaway": "Standortsicherung verbessert harte und weiche Faktoren und fördert Gründungen und Arbeitsplätze; bewerten heißt, Kosten, Nutzen, Nachhaltigkeit und Mitnahmeeffekte einer Maßnahme zu prüfen.",
+    "sourceIds": ["lpm", "bpbStrukturpolitik", "gg91a", "existenz"],
+    "quiz": {
+      "question": "Was ist eine Maßnahme zur Standortsicherung?",
+      "answer": "Existenzgründungen fördern und die Infrastruktur verbessern.",
+      "wrong": [
+        "Betriebe schließen, um kurzfristig Kosten zu sparen.",
+        "Alle Subventionen streichen und den Markt allein entscheiden lassen."
+      ],
+      "explanation": "Standortsicherung verbessert die Bedingungen: Förderung von Gründungen, Arbeitsplätze schaffen und sichern, harte und weiche Faktoren optimieren. Betriebe schließen oder alle Förderung streichen schwächt den Standort statt ihn zu sichern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Maßnahme verbessert welchen Faktor?",
+      "instruction": "Ordne die Maßnahmen zu: verbessert harte Faktoren, verbessert weiche Faktoren oder ist keine tragfähige Standortsicherung.",
+      "categories": ["Harte Faktoren verbessern", "Weiche Faktoren verbessern", "Keine tragfähige Standortsicherung"],
+      "entries": [
+        { "text": "Ein Breitbandnetz für Gewerbegebiete ausbauen.", "target": 0, "feedback": "Breitband ist ein harter Infrastruktur-Faktor." },
+        { "text": "Existenzgründungen mit Beratung und Förderung unterstützen.", "target": 0, "feedback": "Gründungsförderung schafft Arbeitsplätze und Betriebe." },
+        { "text": "Das Freizeit- und Kulturangebot der Region verbessern.", "target": 1, "feedback": "Freizeit und Kultur sind weiche Faktoren." },
+        { "text": "Den Berufsschulstandort sichern und modernisieren.", "target": 1, "feedback": "Bildung und Schulen betreffen die Lebensqualität und Fachkräfte." },
+        { "text": "Betriebe ohne Prüfung schließen, um Ausgaben zu sparen.", "target": 2, "feedback": "Das schwächt den Standort statt ihn zu sichern." },
+        { "text": "Nur kurzfristige Subventionen ohne Konzept verteilen.", "target": 2, "feedback": "Ohne Nachhaltigkeit ist das keine tragfähige Sicherung." }
+      ],
+      "conclusion": "Tragfähige Standortsicherung verbessert harte und weiche Faktoren dauerhaft. Kurzfristige Subventionen oder Betriebsschließungen ohne Konzept sichern den Standort nicht."
+    },
+    "practice": "fundingJobs",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Förderprogramm stellt 3 Millionen € bereit; jede geförderte Gründung kostet im Schnitt 60.000 € und schafft 2 Arbeitsplätze. Berechne die Zahl der Gründungen, die entstehenden Arbeitsplätze und ihren Anteil an 3.000 Arbeitslosen in Prozent.",
+        "hints": [
+          "Gründungen = Fördersumme : Kosten je Gründung.",
+          "Arbeitsplätze = Gründungen · Plätze je Gründung; Anteil = Plätze : Arbeitslose · 100 %."
+        ],
+        "model": "Gründungen = 3.000.000 : 60.000 = 50. Arbeitsplätze = 50 · 2 = 100. Anteil = 100 : 3.000 · 100 ≈ 3,33 %. Das Programm schafft 100 Plätze, aber nur für einen kleinen Teil der Arbeitslosen; es muss mit weiteren Maßnahmen kombiniert werden.",
+        "criteria": [
+          "Du berechnest die Zahl der Gründungen.",
+          "Du bestimmst die Arbeitsplätze und ihren Anteil.",
+          "Du bewertest die Reichweite der Maßnahme."
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere eine echte Maßnahme zur Standortsicherung in deiner Region (z. B. ein Förderprogramm, Breitbandausbau oder ein Gewerbepark). Bewerte sie: Was kostet sie, was bringt sie, wer profitiert, und was bleibt offen? Welche Mitnahmeeffekte könnten auftreten?",
+        "hints": [
+          "Nutze Website der Gemeinde, IHK oder des Landkreises für die Maßnahme.",
+          "Prüfe Kosten, Nutzen, Nachhaltigkeit und Mitnahmeeffekte."
+        ],
+        "model": "Ich recherchiere den Breitbandausbau meines Landkreises: Er kostet mehrere Millionen Euro, verbessert einen harten Standortfaktor und nützt Betrieben und Haushalten. Profitieren tun Unternehmen, die auf schnelles Internet angewiesen sind, und Beschäftigte im Homeoffice. Offen bleibt, ob alle Anschlüsse genutzt werden und ob die Investition dauerhaft wirkt. Ein Mitnahmeeffekt wäre, wenn Betriebe ohnehin gekommen wären. Die echte Recherche und Bewertung bleiben Unterricht; die App hat mir das Bewertungsschema gezeigt.",
+        "criteria": [
+          "Du benennst eine konkrete Maßnahme und ihre Kosten.",
+          "Du bewertest Nutzen, Profiteure und Nachhaltigkeit.",
+          "Du bedenkst Mitnahmeeffekte und offene Fragen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-global-verflechtung",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Die Region im globalen Markt: Verflechtungen und Wirtschaftskreislauf",
+    "intro": "Du recherchierst und beurteilst die Verflechtungen des regionalen Wirtschaftsraums mit dem globalen Markt. Exporte und Importe verbinden die Region mit der Welt und wirken auf den Wirtschaftskreislauf.",
+    "paragraphs": [
+      "Regionale Unternehmen sind in den globalen Markt eingebunden: Sie exportieren Produkte und Dienstleistungen, importieren Vorleistungen und Rohstoffe und stehen im Wettbewerb mit Anbietern aus aller Welt. Im erweiterten Wirtschaftskreislauf fließen Exporte als Einnahmen ins Inland und Importe als Ausgaben ins Ausland. Die Exportquote zeigt, wie stark ein Betrieb vom Ausland abhängt: Exporte : Produktion · 100 %. Chancen der Verflechtung sind größere Absatzmärkte und günstigere Vorprodukte; Risiken sind Abhängigkeit von Lieferketten, ausländische Konkurrenz und Zölle. Eine Region, deren Betriebe stark exportieren, profitiert vom Wachstum anderer Länder, spürt aber auch deren Krisen. Die App rechnet mit erfundenen Modellzahlen; echte Außenhandelsdaten nennt das Statistische Bundesamt.",
+      "Beispiel: Die Musterfeld Maschinenbau GmbH produziert im Jahr für 50 Millionen € und exportiert davon 20 Millionen €: Exportquote = 20 : 50 · 100 = 40 %. Sie bezieht Vorleistungen für 8 Millionen € aus dem Ausland. Im Wirtschaftskreislauf bringen die Exporte 20 Millionen € ins Inland, die Importe lassen 8 Millionen € ins Ausland fließen. Gewinnt ein Kunde in Asien, steigt der Umsatz; bricht der Markt ein oder werden Zölle erhoben, spürt der Betrieb das sofort. Die Verflechtung ist Chance und Risiko zugleich."
+    ],
+    "takeaway": "Exporte fließen als Einnahmen ins Inland, Importe als Ausgaben ins Ausland; die Exportquote (Exporte : Produktion · 100 %) zeigt die Abhängigkeit vom globalen Markt – Chance und Risiko zugleich.",
+    "sourceIds": ["lpm", "bpbGlobal", "bpbAussenhandel", "bpbKreislauf", "destatisAussenhandel"],
+    "quiz": {
+      "question": "Was bedeutet eine Exportquote von 40 %?",
+      "answer": "40 % der Produktion werden ins Ausland verkauft.",
+      "wrong": [
+        "40 % der Vorleistungen kommen aus dem Ausland.",
+        "Der Betrieb zahlt 40 % seiner Steuern ans Ausland."
+      ],
+      "explanation": "Die Exportquote = Exporte : Produktion · 100 %. 40 % heißt, dass 40 % der Produktion ins Ausland gehen. Der Anteil importierter Vorleistungen ist eine andere Größe; Steuern haben damit nichts zu tun."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Export oder Import?",
+      "instruction": "Ordne die Vorgänge zu: Geld fließt ins Inland (Export) oder ins Ausland (Import).",
+      "categories": ["Export (Geld ins Inland)", "Import (Geld ins Ausland)"],
+      "entries": [
+        { "text": "Die Maschinenbau GmbH verkauft eine Anlage nach Frankreich.", "target": 0, "feedback": "Verkauf ins Ausland ist ein Export." },
+        { "text": "Eine Bäckerei kauft Getreide aus Kanada.", "target": 1, "feedback": "Einkauf aus dem Ausland ist ein Import." },
+        { "text": "Die Logistik AG transportiert Güter für einen Kunden in den USA.", "target": 0, "feedback": "Auch Dienstleistungen ins Ausland sind Exporte." },
+        { "text": "Ein Autohaus importiert Fahrzeuge aus Japan.", "target": 1, "feedback": "Fahrzeuge aus dem Ausland sind ein Import." },
+        { "text": "Eine Softwarefirma lizenziert ein Programm an Kunden in Brasilien.", "target": 0, "feedback": "Lizenzen ins Ausland sind Dienstleistungsexporte." },
+        { "text": "Ein Supermarkt kauft Olivenöl aus Spanien.", "target": 1, "feedback": "Wareneinkauf aus dem Ausland ist ein Import." }
+      ],
+      "conclusion": "Exporte bringen Geld ins Inland, Importe lassen es ins Ausland fließen. Eine Region ist mit dem globalen Markt verflochten – das schafft Absatzchancen, aber auch Abhängigkeiten."
+    },
+    "practice": "exportShare",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Betrieb produziert im Jahr für 40 Millionen € und exportiert davon 12 Millionen €. Berechne die Exportquote und den Wert der Produktion, der im Inland bleibt.",
+        "hints": [
+          "Exportquote = Exporte : Produktion · 100 %.",
+          "Inlandsabsatz = Produktion − Exporte."
+        ],
+        "model": "Exportquote = 12 : 40 · 100 = 30 %. Inlandsabsatz = 40 − 12 = 28 Millionen €. Der Betrieb verkauft 30 % ins Ausland und 70 % im Inland; er ist weniger exportabhängig als ein Betrieb mit 60 % Exportquote.",
+        "criteria": [
+          "Du berechnest die Exportquote.",
+          "Du bestimmst den Inlandsabsatz.",
+          "Du deutest die Exportabhängigkeit."
+        ]
+      },
+      "2": {
+        "prompt": "Recherchiere die Verflechtungen eines Betriebs deiner Region mit dem globalen Markt: Was exportiert er, was importiert er, welche Chancen und Risiken entstehen? Beurteile, wie abhängig er ist und was eine Krise in einem Absatzmarkt für ihn bedeuten würde.",
+        "hints": [
+          "Nutze Website oder Geschäftsbericht für Export- und Importangaben.",
+          "Bedenke Lieferketten, Konkurrenz, Zölle und Absatzmärkte."
+        ],
+        "model": "Ich recherchiere einen Maschinenbauer meiner Region: Er exportiert Anlagen nach Europa und Asien und importiert Elektronikteile. Chancen sind große Absatzmärkte und günstigere Vorprodukte; Risiken sind Abhängigkeit von Lieferketten, ausländische Konkurrenz und Zölle. Bei einer Krise in Asien bräche ein Teil des Umsatzes weg, und der Betrieb müsste andere Märkte suchen. Die echte Recherche und Beurteilung bleiben Unterricht; die App hat mir Exportquote und Wirtschaftskreislauf gezeigt.",
+        "criteria": [
+          "Du benennst Exporte und Importe des Betriebs.",
+          "Du bewertest Chancen und Risiken der Verflechtung.",
+          "Du beurteilst die Abhängigkeit und die Folge einer Krise."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-innovation-wettbewerb",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Innovation als Voraussetzung für Wettbewerbsfähigkeit",
+    "intro": "Du stellst an Beispielen aus der Region Innovation als Voraussetzung für Wettbewerbsfähigkeit dar. Wer bessere Produkte oder günstigere Verfahren bietet, behauptet sich am Markt.",
+    "paragraphs": [
+      "Innovation heißt, etwas Neues einzuführen, das sich am Markt durchsetzt: ein neues oder verbessertes Produkt (Produktinnovation) oder ein neues Verfahren, das schneller oder günstiger produziert (Prozessinnovation). Wettbewerbsfähigkeit bedeutet, sich gegen andere Anbieter zu behaupten – über Preis, Qualität oder Einzigartigkeit. Ohne Innovation verliert ein Betrieb Aufträge an Anbieter, die besser oder günstiger sind. Innovation kostet Forschung und Entwicklung, muss sich aber amortisieren: Entwicklungskosten : jährlicher Netto-Mehrerlös (Mehrerlös minus Mehrkosten) ergibt die Jahre, bis die Investition zurückverdient ist. Kleine und mittlere Unternehmen innovieren oft schrittweise, große mit eigener Forschung; auch Handwerk und Dienstleistung brauchen Innovation, nicht nur die Industrie.",
+      "Beispiel: Elektro Bauer entwickelt eine smarte Heizungssteuerung. Die Entwicklung kostet 60.000 €. Sie bringt 30.000 € Mehrerlös pro Jahr bei 10.000 € Mehrkosten, also 20.000 € Netto-Mehrerlös. Amortisation: 60.000 : 20.000 = 3 Jahre. Danach verdient die Innovation weiter. Ohne sie hätte der Betrieb Aufträge an Anbieter verloren, die eine moderne Steuerung anbieten. Die Innovation sichert seine Wettbewerbsfähigkeit in der Region. Das Beispiel ist ein Lernmodell; echte Innovationsbeispiele deiner Region recherchierst du im Unterricht."
+    ],
+    "takeaway": "Innovation (neues Produkt oder Verfahren) sichert Wettbewerbsfähigkeit; sie amortisiert sich, wenn die Entwicklungskosten durch den jährlichen Netto-Mehrerlös zurückverdient sind.",
+    "sourceIds": ["lpm", "bpbInnovation", "bpbWettbewerb", "bpbFortschritt"],
+    "quiz": {
+      "question": "Warum ist Innovation eine Voraussetzung für Wettbewerbsfähigkeit?",
+      "answer": "Wer bessere Produkte oder günstigere Verfahren bietet, behauptet sich am Markt.",
+      "wrong": [
+        "Weil Innovation immer staatlich gefördert wird.",
+        "Weil nur große Unternehmen innovieren dürfen."
+      ],
+      "explanation": "Wettbewerbsfähigkeit heißt, sich gegen andere Anbieter zu behaupten. Innovation schafft bessere oder günstigere Angebote; ohne sie verliert ein Betrieb Aufträge. Förderung ist keine Voraussetzung, und auch kleine Betriebe innovieren."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Produkt- oder Prozessinnovation?",
+      "instruction": "Ordne die Innovationen zu: neues oder verbessertes Produkt oder neues Verfahren.",
+      "categories": ["Produktinnovation", "Prozessinnovation"],
+      "entries": [
+        { "text": "Eine neue smarte Heizungssteuerung kommt auf den Markt.", "target": 0, "feedback": "Ein neues Produkt ist eine Produktinnovation." },
+        { "text": "Ein Roboter übernimmt das Schweißen in der Fertigung.", "target": 1, "feedback": "Ein neues Fertigungsverfahren ist eine Prozessinnovation." },
+        { "text": "Eine App ermöglicht Kunden die Online-Terminbuchung.", "target": 0, "feedback": "Eine neue Dienstleistung ist eine Produktinnovation." },
+        { "text": "Eine Maschine stellt schneller auf ein anderes Produkt um.", "target": 1, "feedback": "Schnelleres Umrüsten ist ein verbessertes Verfahren." },
+        { "text": "Ein recycelbares Gehäuse ersetzt das alte Material.", "target": 0, "feedback": "Ein verbesserter Werkstoff ist eine Produktinnovation." },
+        { "text": "Eine digitale Lagerverwaltung ordnet die Bestände automatisch.", "target": 1, "feedback": "Ein neuer Ablauf im Lager ist eine Prozessinnovation." }
+      ],
+      "conclusion": "Produktinnovationen bieten Neues am Markt, Prozessinnovationen produzieren besser oder günstiger. Beide sichern die Wettbewerbsfähigkeit – in Industrie, Handwerk und Dienstleistung."
+    },
+    "practice": "innovationPayoff",
+    "tasks": {
+      "1": {
+        "prompt": "Eine Innovation kostet 80.000 € in der Entwicklung und bringt 40.000 € Mehrerlös pro Jahr bei 15.000 € Mehrkosten. Berechne den jährlichen Netto-Mehrerlös und die Amortisationszeit in Jahren (aufgerundet).",
+        "hints": [
+          "Netto-Mehrerlös = Mehrerlös − Mehrkosten.",
+          "Amortisation = Entwicklungskosten : Netto-Mehrerlös, aufrunden."
+        ],
+        "model": "Netto-Mehrerlös = 40.000 − 15.000 = 25.000 € pro Jahr. Amortisation = 80.000 : 25.000 = 3,2 Jahre, aufgerundet 4 Jahre. Nach vier Jahren ist die Entwicklung zurückverdient; danach bringt die Innovation weiteren Gewinn und sichert die Wettbewerbsfähigkeit.",
+        "criteria": [
+          "Du berechnest den Netto-Mehrerlös.",
+          "Du bestimmst die Amortisationszeit und rundest auf.",
+          "Du deutest den Nutzen nach der Amortisation."
+        ]
+      },
+      "2": {
+        "prompt": "Stelle an einem Beispiel aus deiner Region (Recherche) dar, wie eine Innovation die Wettbewerbsfähigkeit sichert: Was wurde entwickelt, was kostet es, was bringt es, und wer ist der Wettbewerber? Ist es eine Produkt- oder Prozessinnovation?",
+        "hints": [
+          "Wähle einen Betrieb und eine konkrete Neuerung.",
+          "Bedenke Entwicklungskosten, Mehrerlös und Konkurrenz."
+        ],
+        "model": "Ich recherchiere einen Handwerksbetrieb meiner Region, der eine digitale Aufmaß-App eingeführt hat (Prozessinnovation). Die Entwicklung beziehungsweise Einführung kostete einen fünfstelligen Betrag, spart aber Fahrten und Fehler und bringt mehr Aufträge pro Woche. Wettbewerber sind andere Betriebe, die noch analog arbeiten. Die Innovation senkt die Stückkosten und sichert so die Wettbewerbsfähigkeit. Die echte Recherche und Darstellung bleiben Unterricht; die App hat mir Amortisation und Innovationsarten gezeigt.",
+        "criteria": [
+          "Du benennst eine konkrete Innovation und ihre Art.",
+          "Du beschreibst Kosten, Nutzen und Wettbewerber.",
+          "Du erklärst, wie sie die Wettbewerbsfähigkeit sichert."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-rechtsformen-gmbh-ag",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Rechtsformen: GmbH und AG als Kapitalgesellschaften",
+    "intro": "Du informierst dich über Rechtsformen von Unternehmen, insbesondere die Kapitalgesellschaften GmbH und AG. Die Rechtsform entscheidet über Haftung, Kapital und Organe.",
+    "paragraphs": [
+      "Unternehmen wählen eine Rechtsform. Personengesellschaften (Einzelunternehmen, GbR nach § 705 BGB, OHG nach § 105 HGB, KG nach § 161 HGB) haften grundsätzlich unbeschränkt mit dem Privatvermögen – beim KG nur die Komplementäre, die Kommanditisten bis zur Haftsumme. Kapitalgesellschaften (GmbH, AG) sind eigene juristische Personen und haften beschränkt auf das Gesellschaftsvermögen. Die GmbH braucht ein Stammkapital von mindestens 25.000 € (§ 5 GmbHG); die Summe der Geschäftsanteile muss das Stammkapital ergeben, Organe sind Gesellschafterversammlung und Geschäftsführer. Die AG braucht ein Grundkapital von mindestens 50.000 € (§ 7 AktG), das in Aktien zerlegt ist (Stückaktien mit anteiligem Betrag von mindestens 1 €, § 8 AktG); Organe sind Vorstand, Aufsichtsrat und Hauptversammlung. Die AG kann Aktien an der Börse ausgeben und so viel Eigenkapital beschaffen.",
+      "Beispiel: Zwei Gründerinnen starten eine GmbH mit dem Mindeststammkapital von 25.000 €. A übernimmt einen Geschäftsanteil von 15.000 € (60 %), B einen von 10.000 € (40 %); zusammen 25.000 €, genau das Stammkapital. Geht die GmbH pleite, haften die Gründerinnen nicht mit ihrem Privatvermögen – anders als beim Einzelunternehmen. Eine AG braucht mindestens 50.000 € Grundkapital; bei 50.000 Stückaktien entfällt rechnerisch 1 € je Aktie. Die Wahl der Rechtsform hängt von Kapitalbedarf, Haftung und geplanter Größe ab."
+    ],
+    "takeaway": "Personengesellschaften haften unbeschränkt persönlich, Kapitalgesellschaften beschränkt auf das Gesellschaftsvermögen; GmbH ≥ 25.000 € Stammkapital (§ 5 GmbHG), AG ≥ 50.000 € Grundkapital (§ 7 AktG).",
+    "sourceIds": ["lpm", "gmbhg5", "aktg7", "aktg8", "bpbGmbh", "bpbAG", "bpbKapital", "bpbPersonen", "hgb105", "hgb161", "bgb705"],
+    "quiz": {
+      "question": "Wie hoch ist das Mindeststammkapital einer GmbH?",
+      "answer": "25.000 € (§ 5 GmbHG).",
+      "wrong": [
+        "50.000 €, wie bei einer AG.",
+        "1 €, wie der anteilige Betrag einer Stückaktie."
+      ],
+      "explanation": "Das Mindeststammkapital der GmbH beträgt 25.000 € (§ 5 GmbHG). 50.000 € ist das Mindestgrundkapital der AG (§ 7 AktG); 1 € ist der Mindestbetrag einer Stückaktie, kein Stammkapital."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wie haftet die Rechtsform?",
+      "instruction": "Ordne die Rechtsformen zu: unbeschränkte persönliche Haftung oder Haftung beschränkt auf das Gesellschaftsvermögen (beziehungsweise die Haftsumme).",
+      "categories": ["Unbeschränkte persönliche Haftung", "Haftung beschränkt"],
+      "entries": [
+        { "text": "Einzelunternehmen (Inhaber haftet persönlich).", "target": 0, "feedback": "Der Inhaber haftet mit dem Privatvermögen." },
+        { "text": "Gesellschaft bürgerlichen Rechts (GbR).", "target": 0, "feedback": "Die Gesellschafter haften unbeschränkt persönlich." },
+        { "text": "Offene Handelsgesellschaft (OHG).", "target": 0, "feedback": "Alle Gesellschafter haften unbeschränkt." },
+        { "text": "Gesellschaft mit beschränkter Haftung (GmbH).", "target": 1, "feedback": "Die GmbH haftet mit dem Gesellschaftsvermögen." },
+        { "text": "Aktiengesellschaft (AG).", "target": 1, "feedback": "Die AG haftet mit dem Gesellschaftsvermögen." },
+        { "text": "Kommanditist einer KG (bis zur Haftsumme).", "target": 1, "feedback": "Der Kommanditist haftet nur bis zur eingetragenen Haftsumme." }
+      ],
+      "conclusion": "Personengesellschaften haften persönlich, Kapitalgesellschaften beschränkt. Die Rechtsform schützt das Privatvermögen – verlangt aber Mindestkapital und formale Organe."
+    },
+    "practice": "capitalShares",
+    "tasks": {
+      "1": {
+        "prompt": "Eine GmbH wird mit einem Stammkapital von 30.000 € gegründet. Gesellschafter A übernimmt 18.000 €. Berechne den Geschäftsanteil von B und die prozentualen Anteile beider Gesellschafter.",
+        "hints": [
+          "Anteil B = Stammkapital − Anteil A.",
+          "Prozent = Anteil : Stammkapital · 100 %."
+        ],
+        "model": "B = 30.000 − 18.000 = 12.000 €. A hält 18.000 : 30.000 · 100 = 60 %, B hält 12.000 : 30.000 · 100 = 40 %. Die Summe der Geschäftsanteile (18.000 + 12.000 = 30.000 €) ergibt genau das Stammkapital, wie § 5 GmbHG es verlangt.",
+        "criteria": [
+          "Du berechnest den Geschäftsanteil von B.",
+          "Du bestimmst beide prozentualen Anteile.",
+          "Du prüfst, dass die Summe das Stammkapital ergibt."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche GmbH und AG für ein Unternehmen deiner Region: Mindestkapital, Organe, Haftung und Anteilseigner. Welche Rechtsform passt zu welchem Vorhaben? Begründe, warum eine AG eher an die Börse geht als eine GmbH.",
+        "hints": [
+          "GmbH: 25.000 €, Gesellschafterversammlung und Geschäftsführer.",
+          "AG: 50.000 €, Vorstand, Aufsichtsrat, Hauptversammlung, Aktien."
+        ],
+        "model": "Die GmbH braucht 25.000 € Stammkapital, wird von Geschäftsführern geleitet und von der Gesellschafterversammlung kontrolliert; die Anteile sind nicht börsenfähig. Die AG braucht 50.000 € Grundkapital, hat Vorstand, Aufsichtsrat und Hauptversammlung und kann Aktien an der Börse ausgeben. Beide haften beschränkt. Für einen kleinen Familienbetrieb passt die GmbH; für ein großes Vorhaben mit viel Kapitalbedarf die AG, weil sie über Aktien viele Anleger erreichen kann. Eine AG geht eher an die Börse, weil ihre Aktien dafür gemacht sind, breit gehandelt zu werden.",
+        "criteria": [
+          "Du vergleichst Mindestkapital, Organe und Haftung.",
+          "Du ordnest die Rechtsformen passenden Vorhaben zu.",
+          "Du begründest den Börsengang der AG."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-boerse-aktie",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Börse und Aktie: Kapitalbeschaffung und Geldanlage",
+    "intro": "Du gewinnst ein Verständnis für die Aktie als Geldanlagemöglichkeit, indem du dich über die Börse als marktwirtschaftliche Einrichtung informierst. Die Aktie beschafft dem Unternehmen Kapital und bietet dem Anleger Rendite.",
+    "paragraphs": [
+      "Die Börse ist ein organisierter Markt, an dem Angebot und Nachfrage den Kurs bilden; in Deutschland handeln Anleger etwa über Xetra der Deutschen Börse in Frankfurt. Eine Aktie ist ein Anteil am Grundkapital einer AG. Für das Unternehmen ist sie Kapitalbeschaffung: Es gibt Aktien aus, erhält Eigenkapital, muss es nicht zurückzahlen und schüttet bei Gewinn eine Dividende aus. Für private Haushalte ist sie Geldanlage: Der Anleger hofft auf Kursgewinn und Dividende, trägt aber das Risiko fallender Kurse. Die Dividendenrendite = Dividende je Aktie : Kurs · 100 %. Weil Kurse schwanken, ist langfristiges Beobachten wichtiger als tägliches Erschrecken: Über Jahre gleichen sich Ausschläge eher aus, kurzfristig kann der Kurs stark fallen. Wer Aktien kauft, zahlt Stückzahl mal Kurs plus Ordergebühr.",
+      "Beispiel: Die Musterfeld AG gibt 10.000 neue Stückaktien zu 25 € aus und nimmt 250.000 € Eigenkapital ein. Ein Anleger kauft 40 Aktien zu 25 € = 1.000 € plus 10 € Ordergebühr, zahlt also 1.010 €. Die AG schüttet 1,20 € Dividende je Aktie aus: 40 · 1,20 = 48 € im Jahr; die Dividendenrendite beträgt 1,20 : 25 · 100 = 4,8 %. Der Kurs schwankt über die Jahre; der Anleger beobachtet langfristig, statt bei jedem Ausschlag zu verkaufen. Das Beispiel ist ein Lernmodell mit erfundenen Kursen."
+    ],
+    "takeaway": "Die Börse bildet Kurse aus Angebot und Nachfrage; die Aktie ist ein Anteil am Grundkapital einer AG – Kapitalbeschaffung für das Unternehmen, Geldanlage mit Kursgewinn und Dividende (Risiko) für den Anleger.",
+    "sourceIds": ["lpm", "bpbBoerse", "bpbAktien", "bpbAG", "bpbDividende", "bpbDivRendite", "deutscheboerse"],
+    "quiz": {
+      "question": "Was ist eine Aktie?",
+      "answer": "Ein Anteil am Grundkapital einer Aktiengesellschaft.",
+      "wrong": [
+        "Ein Kredit, den ein Anleger einem Unternehmen gibt.",
+        "Eine staatlich garantierte Sparanlage."
+      ],
+      "explanation": "Eine Aktie verbrieft einen Anteil am Grundkapital einer AG; der Aktionär ist Miteigentümer. Ein Kredit wäre eine Anleihe (Fremdkapital), und eine Aktie ist nicht staatlich garantiert – ihr Kurs kann fallen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Primärmarkt oder Sekundärmarkt?",
+      "instruction": "Ordne die Vorgänge zu: Primärmarkt (das Unternehmen bekommt neues Kapital) oder Sekundärmarkt (Anleger handeln untereinander).",
+      "categories": ["Primärmarkt", "Sekundärmarkt"],
+      "entries": [
+        { "text": "Die AG gibt neue Aktien aus (Emission) und nimmt Kapital ein.", "target": 0, "feedback": "Bei der Emission fließt Geld ans Unternehmen." },
+        { "text": "Ein Anleger kauft eine Aktie an der Börse von einem anderen Anleger.", "target": 1, "feedback": "Anleger handeln untereinander, das Unternehmen bekommt nichts." },
+        { "text": "Die AG erhöht das Grundkapital, neue Aktien werden gezeichnet.", "target": 0, "feedback": "Eine Kapitalerhöhung bringt neues Eigenkapital." },
+        { "text": "Ein Anleger verkauft seine Aktie über Xetra.", "target": 1, "feedback": "Der Verkauf an der Börse ist Sekundärmarkt." },
+        { "text": "Ein Anleger zeichnet Aktien bei einer Kapitalerhöhung direkt bei der AG.", "target": 0, "feedback": "Das Zeichnen neuer Aktien ist Primärmarkt." },
+        { "text": "Ein Fonds kauft ein Aktienpaket über die Börse.", "target": 1, "feedback": "Der Kauf über die Börse ist Sekundärmarkt." }
+      ],
+      "conclusion": "Nur am Primärmarkt bekommt das Unternehmen neues Kapital; am Sekundärmarkt handeln Anleger untereinander. Die Börse macht Aktien handelbar und bildet den Kurs."
+    },
+    "practice": "stockTrade",
+    "lab": "stockCourse",
+    "tasks": {
+      "1": {
+        "prompt": "Du kaufst 50 Aktien zu einem Kurs von 30 € und zahlst 12 € Ordergebühr. Die AG schüttet 1,50 € Dividende je Aktie aus. Berechne den Kurswert, die gesamten Kaufkosten, die jährliche Dividende und die Dividendenrendite.",
+        "hints": [
+          "Kurswert = Stückzahl · Kurs; Kaufkosten = Kurswert + Gebühr.",
+          "Dividende = Stückzahl · Dividende je Aktie; Rendite = Dividende je Aktie : Kurs · 100 %."
+        ],
+        "model": "Kurswert = 50 · 30 = 1.500 €. Kaufkosten = 1.500 + 12 = 1.512 €. Dividende = 50 · 1,50 = 75 € im Jahr. Dividendenrendite = 1,50 : 30 · 100 = 5 %. Die Dividende ist ein laufender Ertrag; dazu kommt die Chance auf Kursgewinn – und das Risiko fallender Kurse.",
+        "criteria": [
+          "Du berechnest Kurswert und Kaufkosten.",
+          "Du bestimmst die jährliche Dividende.",
+          "Du berechnest die Dividendenrendite."
+        ]
+      },
+      "2": {
+        "prompt": "Beobachte einen Börsenkurs über mehrere Jahre (Modell oder Recherche): Wie schwankt er, und warum ist langfristiges Beobachten wichtig? Erkläre, wie die AG über Aktien Kapital beschafft und der Anleger Rendite erzielt. Was unterscheidet Primär- und Sekundärmarkt?",
+        "hints": [
+          "Betrachte den Kursverlauf über Jahre, nicht einzelne Tage.",
+          "Rendite = Kursgewinn + Dividende; Kapitalbeschaffung nur bei Ausgabe neuer Aktien."
+        ],
+        "model": "Ein Kurs schwankt kurzfristig stark, über Jahre zeigt sich aber eher der Geschäftsgang. Langfristiges Beobachten verhindert, dass ich bei jedem Ausschlag in Panik verkaufe. Die AG beschafft Kapital, indem sie neue Aktien ausgibt (Primärmarkt); danach handeln Anleger die Aktien untereinander (Sekundärmarkt), ohne dass die AG Geld bekommt. Meine Rendite setzt sich aus Kursgewinn und Dividende zusammen; beide sind nicht garantiert. Das Modell zeigt, warum ein langer Anlagehorizont das Risiko glättet.",
+        "criteria": [
+          "Du beschreibst Kursschwankungen und den Wert langfristigen Beobachtens.",
+          "Du erklärst Kapitalbeschaffung und Rendite.",
+          "Du unterscheidest Primär- und Sekundärmarkt."
+        ]
+      }
+    }
+  },
+  {
+    "id": "wi-aktien-chancen-risiken",
+    "lb": 3,
+    "tracks": ["M"],
+    "lehrplan": "WiB 10 · LB 3 · M10",
+    "title": "Aktien: Chancen und Risiken abwägen und begründet entscheiden",
+    "intro": "Du schätzt Chancen und Risiken von Aktien als Geldanlage und Kapitalbeschaffung ein und triffst eine begründete Entscheidung für oder gegen Aktien. Streuung und ein langer Anlagehorizont mindern das Risiko.",
+    "paragraphs": [
+      "Aktien bieten Chancen: Kursgewinn, Dividende und langfristig oft eine Rendite über der Inflation. Sie tragen Risiken: Der Kurs kann stark fallen, bei einer Pleite ist ein Totalverlust möglich, und die Schwankungen erfordern einen langen Atem. Wer alles auf eine Einzelaktie setzt, trägt das volle Risiko dieses Unternehmens. Ein Aktienfonds streut über viele Unternehmen und Branchen und senkt so das Risiko (Wiederholung des magischen Dreiecks der Geldanlage aus WiB 9: Sicherheit, Rentabilität, Liquidität – keine Anlage erfüllt alle drei zugleich am besten). Sinnvoll ist ein Mix: ein Notgroschen auf dem Tagesgeld, ein breit gestreuter Aktienfonds für den langen Horizont und höchstens ein kleiner Teil in Einzelaktien. Die Entscheidung für oder gegen Aktien hängt von Anlagehorizont, Risikotragfähigkeit und Zielen ab.",
+      "Beispiel: Im Lernmodell werden 1.000 € verglichen. Eine Einzelaktie bringt erwartet 8 %, im schlechten Jahr −35 %; ein Aktienfonds erwartet 6 %, schlechtes Jahr −20 %; Tagesgeld erwartet 2 %, schlechtes Jahr +2 %. Wer alles in die Einzelaktie steckt, riskiert 350 € Verlust. Ein Mix aus 10 % Einzelaktie, 50 % Aktienfonds und 40 % Tagesgeld erwartet 0,1 · 8 + 0,5 · 6 + 0,4 · 2 = 4,6 % und verliert im schlechten Jahr höchstens 0,1 · 35 + 0,5 · 20 − 0,4 · 2 = 12,7 %. Die Modellwerte sind angenommen, keine Prognose; sie zeigen, wie Streuung das Risiko senkt."
+    ],
+    "takeaway": "Aktien bieten Kursgewinn und Dividende, tragen aber Kurs- und Totalverlustrisiko; ein Aktienfonds streut über viele Unternehmen, und ein Mix mit Tagesgeld mindert das schlechte Jahr – die Entscheidung braucht einen langen Horizont.",
+    "sourceIds": ["lpm", "lpm9", "bpbAktien", "bpbFonds", "bpbDivRendite"],
+    "quiz": {
+      "question": "Warum senkt ein Aktienfonds das Risiko gegenüber einer Einzelaktie?",
+      "answer": "Er streut über viele Unternehmen und Branchen.",
+      "wrong": [
+        "Weil Fonds immer staatlich garantiert sind.",
+        "Weil Fonds nie im Kurs fallen."
+      ],
+      "explanation": "Ein Aktienfonds verteilt das Geld auf viele Unternehmen; fällt eines, federn die anderen den Verlust ab. Fonds sind nicht staatlich garantiert und können sehr wohl fallen – nur weniger stark als eine einzelne Aktie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chance oder Risiko der Aktie?",
+      "instruction": "Ordne die Aussagen zu: Chance der Geldanlage Aktie oder Risiko, das du tragen musst.",
+      "categories": ["Chance", "Risiko"],
+      "entries": [
+        { "text": "Dividende als laufender Ertrag bei Gewinn.", "target": 0, "feedback": "Dividenden sind eine Chance auf Ertrag." },
+        { "text": "Kursgewinn bei gutem Geschäftsgang.", "target": 0, "feedback": "Steigende Kurse sind eine Chance." },
+        { "text": "Der Kurs kann stark fallen.", "target": 1, "feedback": "Kursverluste sind ein Risiko." },
+        { "text": "Bei einer Pleite ist ein Totalverlust möglich.", "target": 1, "feedback": "Totalverlust ist das größte Risiko." },
+        { "text": "Langfristig oft Rendite über der Inflation.", "target": 0, "feedback": "Langfristiger Kaufkrafterhalt ist eine Chance." },
+        { "text": "Schwankungen erfordern einen langen Atem.", "target": 1, "feedback": "Wer kurzfristig verkaufen muss, trägt das Schwankungsrisiko." }
+      ],
+      "conclusion": "Aktien verbinden Chancen auf Rendite mit Risiken bis zum Totalverlust. Streuung und ein langer Horizont machen sie tragbarer – eine begründete Entscheidung bedenkt beides."
+    },
+    "practice": "stockRisk",
+    "lab": "aktienMix",
+    "tasks": {
+      "1": {
+        "prompt": "Ein Mix besteht aus 20 % Einzelaktie (erwartet 8 %, schlechtes Jahr −35 %), 50 % Aktienfonds (erwartet 6 %, schlechtes Jahr −20 %) und 30 % Tagesgeld (erwartet 2 %, schlechtes Jahr +2 %). Berechne die erwartete Rendite und den Verlust im schlechten Jahr in Prozent.",
+        "hints": [
+          "Erwartet = Summe aus Anteil · erwartetem Wert.",
+          "Schlechtes Jahr = Summe aus Anteil · schlechtem Wert (Vorzeichen beachten)."
+        ],
+        "model": "Erwartet: 0,2 · 8 + 0,5 · 6 + 0,3 · 2 = 1,6 + 3 + 0,6 = 5,2 %. Schlechtes Jahr: 0,2 · (−35) + 0,5 · (−20) + 0,3 · 2 = −7 − 10 + 0,6 = −16,4 %. Der Mix erwartet 5,2 % und verliert im schlechten Jahr höchstens 16,4 % – weniger als die 35 % einer reinen Einzelaktie. Die Modellwerte sind angenommen.",
+        "criteria": [
+          "Du berechnest die erwartete Rendite des Mixes.",
+          "Du berechnest das schlechte Jahr mit Vorzeichen.",
+          "Du vergleichst mit dem Risiko der Einzelaktie."
+        ]
+      },
+      "2": {
+        "prompt": "Triff eine begründete Entscheidung für oder gegen Aktien als Geldanlage für dich: Bedenke Anlagehorizont, Notgroschen, Streuung sowie Chancen und Risiken. Nutze das magische Dreieck der Geldanlage aus WiB 9 und erkläre, warum du einen Aktienfonds einer Einzelaktie vorziehst oder nicht.",
+        "hints": [
+          "Magisches Dreieck: Sicherheit, Rentabilität, Liquidität.",
+          "Ein langer Horizont und ein Notgroschen machen Aktien tragbarer."
+        ],
+        "model": "Ich entscheide mich für einen breit gestreuten Aktienfonds als Baustein, nicht für eine Einzelaktie. Mein Anlagehorizont ist lang (über zehn Jahre), daher kann ich Schwankungen aussitzen. Zuerst halte ich einen Notgroschen auf dem Tagesgeld (Liquidität und Sicherheit), dann investiere ich einen Teil in den Fonds (Rentabilität). Das magische Dreieck zeigt: Keine Anlage erfüllt alle drei Ziele zugleich; der Fonds streut und senkt das Risiko einer Einzelaktie, ohne die Renditechance ganz aufzugeben. Eine Einzelaktie wäre mir zu riskant, weil ein Totalverlust möglich ist.",
+        "criteria": [
+          "Du triffst eine begründete Entscheidung für oder gegen Aktien.",
+          "Du bedenkest Horizont, Notgroschen und Streuung.",
+          "Du nutzt das magische Dreieck und vergleichst Fonds und Einzelaktie."
+        ]
+      }
+    }
+  }
+]
