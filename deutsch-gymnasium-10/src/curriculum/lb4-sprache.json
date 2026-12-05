@@ -1,0 +1,948 @@
+[
+	{
+		"id": "d10-sprachebenen-register",
+		"stage": "sprache",
+		"title": "Sprachebenen und Register: Fachsprache, Dialekt, Jugendsprache",
+		"skill": "Unterscheide Sprach- und Stilebenen sowie Register und beurteile, was Fachsprache, Dialekt und Jugendsprache leisten und wo ihre Grenzen liegen.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Dieselbe Sache lässt sich auf verschiedenen Sprach- und Stilebenen ausdrücken: gehoben, standardsprachlich, umgangssprachlich oder derb. Ein Register ist die Sprachform, die du je nach Situation, Gegenüber und Zweck wählst, etwa im Bewerbungsgespräch anders als im Klassenchat. Neben der Standardsprache, die überregional verstanden wird, gibt es Varietäten wie Fachsprachen, Dialekte und Jugendsprache.",
+			"Jede Varietät hat Leistungen und Grenzen. Fachsprache ermöglicht präzise Verständigung unter Fachleuten durch eindeutige Fachbegriffe, schließt Laien aber leicht aus. Ein Dialekt wie das Bairische schafft Nähe und regionale Identität, wird außerhalb der Region aber schwerer verstanden. Jugendsprache stiftet Gruppenzugehörigkeit, grenzt ab und ist sprachlich kreativ, veraltet aber schnell. Sprachbewusst ist, wer zwischen den Registern wechseln kann und weiß, wann welches passt."
+		],
+		"material": "Vier Fassungen derselben Nachricht über Jonas nach dem Fußballtraining:\nA, Arztbrief: „Bei dem Patienten liegt eine Distorsion des oberen Sprunggelenks vor.“\nB, Nachricht der Trainerin an die Eltern: „Jonas hat sich beim Training den Knöchel verstaucht.“\nC, Chat unter Freunden: „Bro hat sich beim Kicken voll den Fuß umgeknickt, krass.“\nD, Großvater am Telefon, bairisch: „Der Bua hod si an Fuaß vadraht.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan", "dwds"],
+		"takeaway": "Ein Register ist die an Situation, Gegenüber und Zweck angepasste Sprachform. Fachsprache leistet Präzision, Dialekt Nähe und Identität, Jugendsprache Zugehörigkeit; jede hat Grenzen der Verständlichkeit.",
+		"lehrplan": "D10 · 4.1",
+		"check": {
+			"wrong": "Regionale Herkunft zeigen",
+			"explanation": "Fachsprache dient vor allem der präzisen und eindeutigen Verständigung unter Fachleuten. Regionale Herkunft zeigt eher ein Dialekt."
+		},
+		"cases": [
+			{
+				"prompt": "Warum schreibt die Trainerin Fassung B und nicht Fassung A?",
+				"options": [
+					"Die Eltern sind Laien; die Standardsprache ist für sie eindeutig verständlich.",
+					"Fachsprache ist grundsätzlich falsch.",
+					"Fassung A enthält einen Rechtschreibfehler."
+				],
+				"answer": "Die Eltern sind Laien; die Standardsprache ist für sie eindeutig verständlich.",
+				"feedback": "Das Register richtet sich nach dem Gegenüber. Für Fachleute wäre A genauer, für Eltern ist B angemessen."
+			},
+			{
+				"prompt": "Was leistet Fassung D für das Gespräch zwischen Großvater und Familie?",
+				"options": [
+					"Sie schafft Nähe und Vertrautheit und zeigt regionale Zugehörigkeit.",
+					"Sie ist präziser als ein Arztbrief.",
+					"Sie ist überall in Deutschland gleich gut verständlich."
+				],
+				"answer": "Sie schafft Nähe und Vertrautheit und zeigt regionale Zugehörigkeit.",
+				"feedback": "Ein Dialekt ist keine fehlerhafte Sprache, sondern eine Varietät mit eigener Leistung. Seine Grenze ist die überregionale Verständlichkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Fassungen A bis D je einer Varietät zu und nenne für jede eine typische sprachliche Eigenschaft aus dem Material.",
+				"model": "A ist Fachsprache: Der Fachbegriff „Distorsion“ und die genaue Angabe „oberes Sprunggelenk“ sind präzise. B ist Standardsprache: vollständiger Satz, allgemein verständliche Wörter wie „verstaucht“. C ist Jugendsprache: Anrede „Bro“, Verstärker „voll“ und der Ausruf „krass“. D ist Dialekt, hier Bairisch: Lautformen wie „Fuaß“ und „hod“ und das Wort „Bua“.",
+				"criteria": ["Vier Varietäten richtig", "Merkmal je Fassung", "Belege aus dem Material"]
+			},
+			"2": {
+				"prompt": "Ein Leserbrief behauptet: „Jugendsprache und Dialekt verderben das Deutsche.“ Nimm in einem Absatz begründet Stellung und nutze dabei die Begriffe Register und Varietät.",
+				"model": "Die Behauptung übersieht, dass Jugendsprache und Dialekte Varietäten des Deutschen mit eigenen Leistungen sind. Ein Dialekt schafft Nähe und regionale Identität, Jugendsprache stiftet Zugehörigkeit und ist oft sprachlich kreativ. Problematisch wird eine Varietät erst, wenn sie im falschen Register verwendet wird, etwa Jugendsprache in einer Bewerbung. Wer zwischen den Registern wechseln kann, beherrscht das Deutsche also nicht schlechter, sondern vielfältiger. Entscheidend ist daher nicht das Verbot, sondern die Fähigkeit, für jede Situation die passende Sprachform zu wählen.",
+				"criteria": ["Klare Stellungnahme", "Leistungen von Varietäten", "Begriffe Register und Varietät"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Eine Nachricht, drei Varietäten",
+			"steps": [
+				{
+					"label": "Fachsprache",
+					"text": "präzise, aber exklusiv",
+					"detail": "Fachbegriffe benennen genau, was passiert ist. Laien verstehen sie oft nicht.",
+					"blocks": [
+						{ "text": "Distorsion des oberen Sprunggelenks", "label": "Arztbrief", "tone": "subject" },
+						{ "text": "Präzision", "label": "Leistung", "tone": "predicate" },
+						{ "text": "Laien ausgeschlossen", "label": "Grenze", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Dialekt",
+					"text": "vertraut, aber regional",
+					"detail": "Das Bairische schafft Nähe in der Familie, außerhalb der Region wird es schwerer verstanden.",
+					"blocks": [
+						{ "text": "Der Bua hod si an Fuaß vadraht.", "label": "Großvater", "tone": "subject" },
+						{ "text": "Nähe, Identität", "label": "Leistung", "tone": "predicate" },
+						{ "text": "regionale Reichweite", "label": "Grenze", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Jugendsprache",
+					"text": "zugehörig, aber kurzlebig",
+					"detail": "Jugendsprache zeigt, wer dazugehört. Viele Ausdrücke veralten nach wenigen Jahren.",
+					"blocks": [
+						{ "text": "Bro hat sich voll den Fuß umgeknickt.", "label": "Chat", "tone": "subject" },
+						{ "text": "Zugehörigkeit", "label": "Leistung", "tone": "predicate" },
+						{ "text": "schnell veraltet", "label": "Grenze", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Jonas hat sich den Knöchel verstaucht.", "label": "Standardsprache", "tone": "subject" }
+				]
+			}
+		},
+		"extension": "Sammle eine Woche lang Ausdrücke aus deinem Umfeld, die zu Fachsprache, Dialekt oder Jugendsprache gehören. Schlage drei davon im DWDS nach und prüfe, ob und wie sie dort verzeichnet sind."
+	},
+	{
+		"id": "d10-sprachwandel",
+		"stage": "sprache",
+		"title": "Sprachwandel in Vergangenheit und Gegenwart",
+		"skill": "Beschreibe Erscheinungen des Sprachwandels in Schreibung, Wortschatz, Bedeutung und Grammatik an Texten aus dem 17. und 18. Jahrhundert und an der Gegenwartssprache.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Sprache verändert sich ständig, in der Schreibung, im Wortschatz, in den Wortbedeutungen und in der Grammatik. Ältere Texte zeigen das deutlich. Andreas Gryphius schreibt 1658 „DV sihst/ wohin du sihst nur Eitelkeit auff Erden“: Die Schreibung war noch nicht einheitlich geregelt, und „eitel“ bedeutete damals „nichtig, vergänglich“, nicht wie heute „selbstverliebt“. Kant schreibt 1784 noch „Muthes“ und „Theil“; das „th“ in solchen Wörtern wurde erst mit der Rechtschreibregelung von 1901 abgeschafft.",
+			"Beim Bedeutungswandel unterscheidet man mehrere Richtungen. Bei der Bedeutungsverengung wird die Bedeutung enger: „Hochzeit“ bezeichnete im Mittelalter allgemein ein hohes Fest. Bei der Bedeutungserweiterung wird sie weiter: „Sache“ meinte ursprünglich einen Rechtsstreit. Bei der Bedeutungsverschlechterung wird ein Wort abwertend, wie „Weib“, bei der Bedeutungsverbesserung aufwertend, wie „Marschall“, ursprünglich ein Pferdeknecht. Auch heute wandelt sich Sprache: Neue Wörter wie „googeln“ entstehen, und umgangssprachlich wird der Genitiv nach „wegen“ oft durch den Dativ ersetzt."
+		],
+		"material": "Zwei Textstellen in originaler Schreibung:\nAndreas Gryphius, „Es ist alles eitel“ (Fassung 1658): „DV sihst/ wohin du sihst nur Eitelkeit auff Erden. / Was dieser heute baut/ reist jener morgen ein: / Wo itzund Städte stehn/ wird eine Wiesen seyn“\nImmanuel Kant, „Beantwortung der Frage: Was ist Aufklärung?“ (1784): „Faulheit und Feigheit sind die Ursachen, warum ein so großer Theil der Menschen […]“",
+		"materialLabel": "Originaltexte",
+		"sourceIds": ["gryphius", "kant", "dwds"],
+		"takeaway": "Sprachwandel betrifft Schreibung, Wortschatz, Bedeutung und Grammatik. Beim Bedeutungswandel unterscheidet man Verengung, Erweiterung, Verschlechterung und Verbesserung.",
+		"lehrplan": "D10 · 4.1",
+		"check": {
+			"wrong": "Bedeutungsverengung",
+			"explanation": "„Weib“ war früher eine neutrale Bezeichnung für eine Frau und ist heute abwertend. Das ist eine Bedeutungsverschlechterung."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Erscheinung des Sprachwandels zeigt „Wiesen seyn“ in Gryphius' Vers?",
+				"options": [
+					"Die Schreibung war noch nicht einheitlich geregelt, etwa „seyn“ statt „sein“.",
+					"Das Wort „Wiese“ hat seine Bedeutung verschlechtert.",
+					"Gryphius hat sich verschrieben."
+				],
+				"answer": "Die Schreibung war noch nicht einheitlich geregelt, etwa „seyn“ statt „sein“.",
+				"feedback": "Ältere Schreibungen sind keine Fehler, sondern zeigen den Stand der Sprache ihrer Zeit. Auch „Wiesen“ als Nominativ ist eine ältere Form."
+			},
+			{
+				"prompt": "Welches Beispiel zeigt Sprachwandel in der Gegenwart?",
+				"options": [
+					"„wegen dem Regen“ statt „wegen des Regens“ in der Umgangssprache",
+					"„Muthes“ bei Kant",
+					"„auff Erden“ bei Gryphius"
+				],
+				"answer": "„wegen dem Regen“ statt „wegen des Regens“ in der Umgangssprache",
+				"feedback": "Der Dativ nach „wegen“ breitet sich in der gesprochenen Sprache aus. In der Standardsprache gilt weiter der Genitiv."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche die beiden Textstellen: Nenne drei Unterschiede zur heutigen Schreibung und erkläre die Bedeutung von „eitel“ im Titel des Sonetts.",
+				"model": "Gryphius schreibt „DV“ mit V für U (der Druck setzt das erste Wort in Großbuchstaben), „sihst“ statt „siehst“, „auff“ statt „auf“, „reist“ statt „reißt“ und „seyn“ statt „sein“; Kant schreibt „Theil“ statt „Teil“. Die Schreibung war vor den Rechtschreibregelungen um 1900 noch nicht einheitlich. „Eitel“ bedeutet im Titel „nichtig, vergänglich“: Alles, was Menschen auf der Erde bauen, vergeht wieder.",
+				"criteria": ["Drei Schreibunterschiede", "Bedeutung von „eitel“", "Erklärung mit Textbezug"]
+			},
+			"2": {
+				"prompt": "Ordne „Hochzeit“, „Sache“, „Weib“ und „Marschall“ den vier Richtungen des Bedeutungswandels zu und erkläre an einem selbst gewählten Wort der Gegenwart, wie Sprachwandel heute geschieht.",
+				"model": "„Hochzeit“ zeigt eine Bedeutungsverengung: Aus dem hohen Fest allgemein wurde die Eheschließung. „Sache“ zeigt eine Bedeutungserweiterung: Aus dem Rechtsstreit wurde jeder beliebige Gegenstand oder Sachverhalt. „Weib“ zeigt eine Bedeutungsverschlechterung, „Marschall“ eine Bedeutungsverbesserung vom Pferdeknecht zum hohen militärischen Rang. Gegenwart: Das Verb „googeln“ ist aus dem Namen einer Suchmaschine entstanden und wird inzwischen allgemein für „im Internet suchen“ verwendet; es wird wie ein deutsches Verb konjugiert: „ich googelte, ich habe gegoogelt“.",
+				"criteria": ["Vier richtige Zuordnungen", "Erklärung je Wort", "Gegenwartsbeispiel erklärt"]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Ein Wort wandert durch die Zeit",
+			"steps": [
+				{
+					"label": "Barock",
+					"text": "„eitel“ heißt nichtig",
+					"detail": "Bei Gryphius 1658 bedeutet „Eitelkeit“ Vergänglichkeit alles Irdischen.",
+					"blocks": [
+						{ "text": "nur Eitelkeit auff Erden", "label": "Gryphius 1658", "tone": "subject" },
+						{ "text": "nichtig, vergänglich", "label": "Bedeutung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Aufklärung",
+					"text": "Schreibung im Fluss",
+					"detail": "Kant schreibt 1784 „Muthes“ und „Theil“. Eine einheitliche Rechtschreibung gibt es noch nicht.",
+					"blocks": [
+						{ "text": "Muthes, Theil", "label": "Kant 1784", "tone": "subject" },
+						{ "text": "th erst 1901 abgeschafft", "label": "Schreibung", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Gegenwart",
+					"text": "neue Wörter, neue Formen",
+					"detail": "„eitel“ meint heute selbstverliebt; neue Wörter wie „googeln“ werden wie deutsche Verben gebeugt.",
+					"blocks": [
+						{ "text": "eitel = selbstverliebt", "label": "Bedeutung heute", "tone": "predicate" },
+						{ "text": "googeln, gegoogelt", "label": "neues Wort", "tone": "subject" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Es ist alles eitel", "label": "Titel", "tone": "subject" }
+				]
+			},
+			"timeline": {
+				"points": ["Mittelalter", "Barock 1658", "Aufklärung 1784", "Regelung 1901", "Gegenwart"],
+				"active": [1, 2, 4]
+			}
+		},
+		"extension": "Schlage im DWDS die Wörter „eitel“, „Hochzeit“ und „toll“ nach und lies die Angaben zur Herkunft. Beschreibe, in welche Richtung sich ihre Bedeutung gewandelt hat."
+	},
+	{
+		"id": "d10-sprachkontakt-mehrsprachigkeit",
+		"stage": "sprache",
+		"title": "Sprachkontakt und Mehrsprachigkeit",
+		"skill": "Erkläre, wie Kontakt mit anderen Sprachen das Deutsche verändert, unterscheide Lehnwort, Fremdwort und Scheinanglizismus und reflektiere Mehrsprachigkeit als Ressource.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Sprachen verändern sich, wenn ihre Sprecher miteinander in Kontakt kommen. Das Deutsche hat zu allen Zeiten Wörter aufgenommen: aus dem Lateinischen in der Römerzeit etwa „Fenster“ (fenestra), „Mauer“ (murus) und „Wein“ (vinum), aus dem Französischen im 17. und 18. Jahrhundert „Etage“ oder „Cousine“, aus dem Englischen heute „Team“ oder „chatten“. Ein Lehnwort ist in Aussprache, Schreibung und Beugung so angepasst, dass man die Herkunft kaum noch bemerkt. Ein Fremdwort ist noch als fremd erkennbar, etwa „Toilette“.",
+			"Manche englisch klingenden Wörter gibt es im Englischen so nicht: „Handy“ oder „Beamer“ sind Scheinanglizismen. Umgekehrt hat das Deutsche andere Sprachen beeinflusst, das Englische etwa mit „Kindergarten“ und „Zeitgeist“. Viele Menschen in Deutschland wachsen mehrsprachig auf. Wer im Gespräch zwischen Sprachen wechselt, betreibt Code-Switching; das ist kein Mangel, sondern eine Fähigkeit, Sprachen je nach Situation und Gegenüber gezielt einzusetzen."
+		],
+		"material": "Gespräch in der Pause, aufgeschrieben von Elif:\nElif: „Hast du das Video schon geliked? Ich hab's in die Gruppe geschickt.“\nMarco: „Mein Handy ist leer. Kannst du's mir nachher am Beamer zeigen?“\nElif, zu ihrer Schwester am Telefon: „Abla, ich komme später, wir haben noch Probe.“\nNotiz: „Abla“ ist das türkische Wort für die ältere Schwester.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan", "dwds"],
+		"takeaway": "Sprachkontakt bringt Lehnwörter, die angepasst sind, Fremdwörter, die erkennbar bleiben, und Scheinanglizismen hervor. Mehrsprachigkeit und Code-Switching sind Fähigkeiten, Sprachen situationsgerecht einzusetzen.",
+		"lehrplan": "D10 · 4.1",
+		"check": {
+			"wrong": "Dialektwort",
+			"explanation": "„Handy“ klingt englisch, wird im Englischen aber nicht für das Mobiltelefon verwendet. Solche Wörter heißen Scheinanglizismen."
+		},
+		"cases": [
+			{
+				"prompt": "Was zeigt die Form „geliked“ in Elifs Satz?",
+				"options": [
+					"Ein englisches Verb wird mit deutscher Vorsilbe „ge-“ gebeugt; es wird ins Deutsche eingepasst.",
+					"Elif spricht kein Deutsch.",
+					"Das Wort ist ein Scheinanglizismus."
+				],
+				"answer": "Ein englisches Verb wird mit deutscher Vorsilbe „ge-“ gebeugt; es wird ins Deutsche eingepasst.",
+				"feedback": "Das Partizip mit „ge-“ zeigt grammatische Anpassung. So passt das Deutsche ein fremdes Verb in sein eigenes Verbsystem ein."
+			},
+			{
+				"prompt": "Wie ist Elifs Wechsel ins Türkische am Telefon zu bewerten?",
+				"options": [
+					"Als Code-Switching: Sie wählt für die Schwester die Familiensprache.",
+					"Als Zeichen, dass ihr ein deutsches Wort fehlt",
+					"Als Fehler, den man verbessern muss"
+				],
+				"answer": "Als Code-Switching: Sie wählt für die Schwester die Familiensprache.",
+				"feedback": "Mehrsprachige Menschen wechseln Sprachen gezielt nach Gegenüber und Situation. Das ist eine Fähigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Wörter „Fenster“, „Toilette“, „Handy“, „Team“ und „Kindergarten“ (im Englischen) jeweils einer Erscheinung des Sprachkontakts zu und begründe kurz.",
+				"model": "„Fenster“ ist ein Lehnwort aus dem Lateinischen, vollständig angepasst. „Toilette“ ist ein Fremdwort aus dem Französischen; Aussprache und Schreibung sind noch erkennbar fremd. „Handy“ ist ein Scheinanglizismus, weil das Mobiltelefon im Englischen anders heißt. „Team“ ist ein Anglizismus der Gegenwart, der im Deutschen gebräuchlich ist. „Kindergarten“ ist ein deutsches Wort, das ins Englische entlehnt wurde.",
+				"criteria": ["Fünf Zuordnungen", "Begründungen", "Fachbegriffe richtig"]
+			},
+			"2": {
+				"prompt": "Ein Verein fordert, Anglizismen im Deutschen zu vermeiden. Erörtere in einem Absatz, ob Sprachkontakt eine Gefahr oder eine Bereicherung ist, und beziehe Mehrsprachigkeit ein.",
+				"model": "Sprachkontakt hat das Deutsche zu allen Zeiten verändert: Wörter wie „Fenster“ oder „Mauer“ stammen aus dem Lateinischen und gelten heute als urdeutsch. Zwar können unnötige Anglizismen Menschen ausschließen, die kein Englisch sprechen, etwa wenn Behörden „Service Point“ statt „Auskunft“ schreiben. Doch zeigt die Beugung von Wörtern wie „gechattet“, dass das Deutsche neue Wörter in sein System einpasst, statt sich aufzulösen. Auch Mehrsprachigkeit ist eher Gewinn als Gefahr, weil mehrsprachige Menschen Sprachen situationsgerecht wechseln. Sinnvoll ist daher kein Verbot, sondern ein bewusster Umgang: Anglizismen dort vermeiden, wo ein verständliches deutsches Wort zur Verfügung steht.",
+				"criteria": ["Historisches Beispiel", "Abwägung mit Einräumung", "Mehrsprachigkeit einbezogen"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom fremden zum eigenen Wort",
+			"steps": [
+				{
+					"label": "Fremdwort",
+					"text": "noch erkennbar",
+					"detail": "Aussprache und Schreibung verraten die Herkunft aus dem Französischen.",
+					"blocks": [
+						{ "text": "Toilette", "label": "Französisch", "tone": "subject" },
+						{ "text": "fremd erkennbar", "label": "Stand", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Einpassung",
+					"text": "deutsche Beugung",
+					"detail": "Das englische „chat“ bekommt deutsche Endungen und die Vorsilbe „ge-“.",
+					"blocks": [
+						{ "text": "chatten, gechattet", "label": "Englisch", "tone": "subject" },
+						{ "text": "grammatisch angepasst", "label": "Stand", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Lehnwort",
+					"text": "nicht mehr spürbar",
+					"detail": "„Fenster“ aus lateinisch „fenestra“ ist vollständig eingedeutscht.",
+					"blocks": [
+						{ "text": "Fenster", "label": "Latein", "tone": "subject" },
+						{ "text": "vollständig angepasst", "label": "Stand", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Handy, Beamer", "label": "Scheinanglizismen", "tone": "detail" }
+				]
+			}
+		},
+		"extension": "Sammelt in der Klasse Wörter aus allen Sprachen, die ihr sprecht, die ins Deutsche gelangt sind oder umgekehrt. Prüft ihre Herkunft im DWDS."
+	},
+	{
+		"id": "d10-kommunikation-oeffentlich-privat",
+		"stage": "sprache",
+		"title": "Öffentlich oder privat, mündlich oder schriftlich: Kommunikation einordnen",
+		"skill": "Analysiere Kommunikationsvorgänge in öffentlichen und privaten Zusammenhängen und unterscheide medial und konzeptionell mündliche und schriftliche Kommunikation.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Wiederholung aus D9: Medial unterscheidet man, ob eine Äußerung gesprochen (mündlich) oder geschrieben (schriftlich) übermittelt wird. Konzeptionell unterscheidet man, ob sie wie gesprochene Sprache der Nähe gestaltet ist, spontan, vertraut und mit Ellipsen, oder wie geschriebene Sprache der Distanz, geplant, vollständig und genau. Eine Chatnachricht unter Freunden ist medial schriftlich, aber konzeptionell mündlich. Eine vom Blatt gelesene Rede im Landtag ist medial mündlich, aber konzeptionell schriftlich.",
+			"Hinzu kommt der Unterschied zwischen öffentlicher und privater Kommunikation. Öffentlich ist Kommunikation, wenn ein großes, oft unbekanntes Publikum sie wahrnehmen kann; sie wirkt dauerhaft und verbindlich und wird an anderen Maßstäben gemessen. Privat ist sie im vertrauten Kreis. Digitale Medien verwischen die Grenze: Ein Screenshot macht eine private Nachricht in Sekunden öffentlich. Wer Kommunikation analysiert, fragt deshalb: Wer spricht zu wem, in welchem Medium, in welcher Konzeption, mit welcher Reichweite?"
+		],
+		"material": "Drei Äußerungen von Schülersprecherin Mia zum neuen Handyverbot an ihrer Schule:\nA, Sprachnachricht an ihre Freundin: „Ey, das ist doch Quatsch, oder? Ich mein, im Notfall …“\nB, Beitrag auf dem öffentlichen Schulaccount: „Die Schülervertretung lädt alle Klassen am Donnerstag zu einer Diskussion über die neue Handyregel ein.“\nC, Nachricht im Klassenchat: „wer findet die neue regel auch unfair?? schreibt mal“\nEine Woche später kursiert ein Screenshot von C an der ganzen Schule.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Medial geht es um Laut oder Schrift, konzeptionell um Nähe oder Distanz. Öffentliche Kommunikation erreicht ein großes, unbekanntes Publikum und wirkt dauerhaft; digitale Medien machen Privates schnell öffentlich.",
+		"lehrplan": "D10 · 4.1",
+		"check": {
+			"wrong": "Medial und konzeptionell schriftlich",
+			"explanation": "Die Chatnachricht ist geschrieben, also medial schriftlich, aber spontan und vertraut gestaltet, also konzeptionell mündlich."
+		},
+		"cases": [
+			{
+				"prompt": "Wie ist Äußerung A einzuordnen?",
+				"options": [
+					"Medial mündlich, konzeptionell mündlich, privat",
+					"Medial schriftlich, konzeptionell schriftlich, öffentlich",
+					"Medial mündlich, konzeptionell schriftlich, öffentlich"
+				],
+				"answer": "Medial mündlich, konzeptionell mündlich, privat",
+				"feedback": "Die Sprachnachricht wird gesprochen, ist spontan mit Abbrüchen und Ausrufen gestaltet und an eine Freundin gerichtet."
+			},
+			{
+				"prompt": "Was zeigt der Screenshot von Nachricht C?",
+				"options": [
+					"Eine konzeptionell mündliche Nachricht aus einem halbprivaten Raum wird öffentlich und dort an Maßstäben öffentlicher Rede gemessen.",
+					"Nachrichten im Klassenchat sind immer öffentlich gemeint.",
+					"Mia hat medial mündlich kommuniziert."
+				],
+				"answer": "Eine konzeptionell mündliche Nachricht aus einem halbprivaten Raum wird öffentlich und dort an Maßstäben öffentlicher Rede gemessen.",
+				"feedback": "Als Schülersprecherin wird Mia öffentlich wahrgenommen. Die spontane Chatnachricht wirkt außerhalb des Chats wie eine offizielle Stellungnahme."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne die Äußerungen A bis C nach medial, konzeptionell und öffentlich oder privat ein und belege jede Einordnung mit einem sprachlichen Merkmal.",
+				"model": "A ist medial mündlich, konzeptionell mündlich und privat: Ausruf „Ey“, Rückfrage „oder?“ und Abbruch „im Notfall …“. B ist medial schriftlich, konzeptionell schriftlich und öffentlich: vollständiger, sachlicher Satz mit genauer Angabe von Zeit und Thema. C ist medial schriftlich, konzeptionell mündlich und halbprivat: Kleinschreibung, doppelte Fragezeichen und direkte Aufforderung „schreibt mal“.",
+				"criteria": ["Drei Dimensionen je Äußerung", "Belege", "Fachbegriffe richtig"]
+			},
+			"2": {
+				"prompt": "Analysiere, warum der Screenshot von Nachricht C für Mia zum Problem wird, und formuliere eine öffentliche Stellungnahme, die Mia auf dem Schulaccount veröffentlichen könnte.",
+				"model": "Nachricht C war für den Klassenchat gedacht, also für einen vertrauten Kreis, und ist entsprechend konzeptionell mündlich: spontan, zugespitzt, ohne Begründung. Durch den Screenshot erreicht sie die ganze Schule und wird nun als Aussage der Schülersprecherin gelesen, also an Maßstäben öffentlicher Kommunikation gemessen. Stellungnahme: „Liebe Schulgemeinschaft, eine Nachricht von mir aus einem Klassenchat ist weitergeleitet worden. Sie war spontan formuliert und gibt nicht die Position der Schülervertretung wieder. Wir wollen die neue Handyregel sachlich besprechen und laden alle am Donnerstag zur Diskussion ein. Mia, Schülersprecherin“",
+				"criteria": ["Wechsel privat zu öffentlich erklärt", "Konzeption berücksichtigt", "Angemessene Stellungnahme"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Medium, Konzeption und Reichweite",
+			"steps": [
+				{
+					"label": "Sprachnachricht",
+					"text": "gesprochen, nah, privat",
+					"detail": "Gesprochen, spontan und an eine vertraute Person gerichtet.",
+					"blocks": [
+						{ "text": "„Ey, das ist doch Quatsch, oder?“", "label": "A", "tone": "subject" },
+						{ "text": "medial und konzeptionell mündlich", "label": "Einordnung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Schulaccount",
+					"text": "geschrieben, distanziert, öffentlich",
+					"detail": "Geplant, vollständig und für ein großes Publikum formuliert.",
+					"blocks": [
+						{ "text": "„Die Schülervertretung lädt alle Klassen …“", "label": "B", "tone": "subject" },
+						{ "text": "medial und konzeptionell schriftlich", "label": "Einordnung", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Screenshot",
+					"text": "privat wird öffentlich",
+					"detail": "Die spontane Chatnachricht erreicht die ganze Schule und wird wie eine offizielle Aussage gelesen.",
+					"blocks": [
+						{ "text": "„wer findet die neue regel auch unfair??“", "label": "C", "tone": "subject" },
+						{ "text": "neue Reichweite, neue Maßstäbe", "label": "Folge", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Mia, Schülersprecherin", "label": "Sprecherin", "tone": "subject" }
+				]
+			}
+		},
+		"extension": "Sammle drei eigene Äußerungen eines Tages, etwa eine Sprachnachricht, einen Chat und eine E-Mail. Ordne sie nach Medium, Konzeption und Reichweite ein und überlege, welche du ungern öffentlich sehen würdest."
+	},
+	{
+		"id": "d10-stil-kohaerenz",
+		"stage": "sprache",
+		"title": "Stilbruch, Ironie, Ellipse und Textverknüpfung",
+		"skill": "Untersuche, wie sprachlich-stilistische Mittel wie Stilbruch, Ironie, Ellipse und explizite Textverknüpfung wirken und welche Funktion sie für den Zusammenhang eines Textes haben.",
+		"bindings": ["4.1"],
+		"paragraphs": [
+			"Ein Stilbruch ist der Wechsel in eine Stilebene, die nicht zum übrigen Text passt: „Sehr geehrte Frau Direktorin, die neue Handyregel ist echt mega daneben.“ Unbeabsichtigt stört er den Zusammenhang; beabsichtigt erzeugt er Komik oder Kritik. Ironie sagt das Gegenteil des Gemeinten: „Wieder ein großartiger Montag: Bus verpasst, Regen, Mathe-Ex.“ Der Leser muss sie aus dem Zusammenhang erschließen; Kohärenz entsteht hier erst durch seine Deutung.",
+			"Eine Ellipse lässt Satzteile weg, die man aus dem Zusammenhang ergänzt: „Wer kommt mit? Ich.“ Sie verdichtet und wirkt lebendig. In Heyms „Die Stadt“ fehlt in „Gebären, Tod, gewirktes Einerlei“ das Verb; die verblose Reihung lässt das Leben wie eine gleichförmige Abfolge erscheinen. Explizite Textverknüpfung macht Zusammenhänge dagegen sichtbar: Konnektoren wie „deshalb“ oder „dennoch“, Verweiswörter wie „dies“ oder „dieser Gedanke“ und Pronomen verbinden die Sätze. Sachtexte brauchen viel explizite Verknüpfung, literarische Texte lassen oft bewusst Lücken."
+		],
+		"material": "Drei Sätze für die Schülerzeitung:\nA: „Die Mensa bietet seit Montag ein vegetarisches Gericht an. Das ist ja eine echte Revolution: Nudeln mit Tomatensoße, jetzt jeden Tag.“\nB: „Die Schulleitung hat die Pausen verlängert. Die Schüler sind zufriedener. Der Unterricht endet später.“\nC: „Die Einführung digitaler Endgeräte erfolgte im Rahmen der Umsetzung des Medienkonzepts, und das war echt nice.“\nGeorg Heym, „Die Stadt“ (1911), Vers 9: „Gebären, Tod, gewirktes Einerlei“",
+		"materialLabel": "Übungsmaterial · Heym",
+		"sourceIds": ["heym", "lehrplan"],
+		"takeaway": "Stilbruch und Ironie fordern den Leser heraus, den Zusammenhang selbst herzustellen; die Ellipse verdichtet. Explizite Textverknüpfung mit Konnektoren, Verweiswörtern und Pronomen macht Bezüge sichtbar.",
+		"lehrplan": "D10 · 4.1",
+		"check": {
+			"wrong": "Inversion",
+			"explanation": "Eine Ellipse lässt Satzteile aus, die man aus dem Zusammenhang ergänzt. Eine Inversion stellt nur die Wortfolge um."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Mittel nutzt Satz A, und woran erkennt man es?",
+				"options": [
+					"Ironie: „echte Revolution“ meint das Gegenteil, denn das Angebot ist bescheiden.",
+					"Ellipse: Dem Satz fehlt das Verb.",
+					"Stilbruch: Fachsprache mitten im Chat"
+				],
+				"answer": "Ironie: „echte Revolution“ meint das Gegenteil, denn das Angebot ist bescheiden.",
+				"feedback": "Ironie erkennt man am Widerspruch zwischen Gesagtem und Sachverhalt. Der Leser stellt den Zusammenhang durch seine Deutung her."
+			},
+			{
+				"prompt": "Was fehlt Satz B für einen klaren Zusammenhang?",
+				"options": [
+					"Explizite Verknüpfung, etwa „deshalb“ und „allerdings“",
+					"Eine Ellipse",
+					"Ein Stilbruch"
+				],
+				"answer": "Explizite Verknüpfung, etwa „deshalb“ und „allerdings“",
+				"feedback": "Ohne Konnektoren bleibt offen, ob die Zufriedenheit eine Folge der längeren Pausen ist und wie der spätere Schluss dazu steht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme das stilistische Mittel in Satz C, erkläre seine Wirkung und überarbeite Satz B mit expliziter Textverknüpfung.",
+				"model": "Satz C enthält einen Stilbruch: Auf amtlichen Nominalstil („im Rahmen der Umsetzung des Medienkonzepts“) folgt jugendsprachliches „echt nice“. Unbeabsichtigt wirkt das unfreiwillig komisch; beabsichtigt könnte es den Amtston verspotten. Satz B überarbeitet: „Die Schulleitung hat die Pausen verlängert. Seitdem sind die Schüler zufriedener. Allerdings endet der Unterricht dadurch später.“",
+				"criteria": ["Stilbruch benannt", "Wirkung erklärt", "Konnektoren und Verweise eingefügt"]
+			},
+			"2": {
+				"prompt": "Untersuche die Ellipse in Heyms Vers „Gebären, Tod, gewirktes Einerlei“ und vergleiche ihre Wirkung mit einer explizit verknüpften Fassung, die du selbst formulierst.",
+				"model": "Der Vers ist elliptisch: Er reiht Geburt, Tod und Alltag ohne Verb und ohne Verknüpfung aneinander. Dadurch erscheinen Anfang und Ende des Lebens gleichrangig mit dem „Einerlei“; das Leben in der Stadt wirkt wie eine gleichgültige Abfolge, die niemand handelnd gestaltet. Explizite Fassung: „In der Stadt werden Menschen geboren und sterben, und dazwischen verläuft ihr Leben gleichförmig.“ Diese Fassung ist verständlicher, verliert aber die Verdichtung und die Härte der Reihung; das Verb macht Menschen wieder zu Handelnden, was dem Bild der anonymen Großstadt widerspricht.",
+				"criteria": ["Ellipse beschrieben", "Wirkung gedeutet", "Vergleich mit eigener Fassung"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Lücken lassen oder Bezüge zeigen",
+			"steps": [
+				{
+					"label": "Ellipse",
+					"text": "verdichten",
+					"detail": "Das Verb fehlt; Geburt, Tod und Alltag stehen gleichrangig nebeneinander.",
+					"blocks": [
+						{ "text": "Gebären,", "label": "Nomen", "tone": "subject" },
+						{ "text": "Tod,", "label": "Nomen", "tone": "subject" },
+						{ "text": "gewirktes Einerlei", "label": "Nomen", "tone": "subject" }
+					]
+				},
+				{
+					"label": "Ironie",
+					"text": "Gegenteil meinen",
+					"detail": "Das Lob passt nicht zum Sachverhalt; der Leser erschließt die Kritik.",
+					"blocks": [
+						{ "text": "eine echte Revolution:", "label": "Gesagtes", "tone": "predicate" },
+						{ "text": "Nudeln mit Tomatensoße", "label": "Sachverhalt", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Verknüpfung",
+					"text": "Bezüge zeigen",
+					"detail": "Verweiswort und Konnektor machen Folge und Gegensatz sichtbar.",
+					"blocks": [
+						{ "text": "Seitdem", "label": "Verweis", "tone": "predicate" },
+						{ "text": "sind die Schüler zufriedener.", "label": "Folge", "tone": "subject" },
+						{ "text": "Allerdings", "label": "Gegensatz", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Die Schüler sind zufriedener. Der Unterricht endet später.", "label": "ohne Verknüpfung", "tone": "detail" }
+				]
+			}
+		},
+		"extension": "Suche in einer Glosse oder Satire aus einer Zeitung Beispiele für Ironie und Stilbruch. Erkläre, woran man die Ironie erkennt und was sie kritisiert."
+	},
+	{
+		"id": "d10-sprache-system",
+		"stage": "sprache",
+		"title": "Sprache als System und als Verständigungsmittel",
+		"skill": "Beschreibe die Ebenen des Sprachsystems und das sprachliche Zeichen und reflektiere, wie Bedeutung erst im Gebrauch zwischen Menschen entsteht.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Sprache ist ein System mit mehreren Ebenen. Die Laute und ihre Unterscheidungen untersucht die Phonologie, den Bau der Wörter die Morphologie, den Bau der Sätze die Syntax, die Bedeutung die Semantik und den Gebrauch in Situationen die Pragmatik. Beispiel: Das Wort „Unmündigkeit“ aus Kants Aufsatz besteht aus Vorsilbe „un-“, Stamm „mündig“ und Nachsilbe „-keit“, die das Adjektiv zum Nomen macht. Wer diese Bausteine kennt, kann auch unbekannte Wörter erschließen.",
+			"Ein sprachliches Zeichen verbindet eine Lautform mit einer Vorstellung. Diese Verbindung ist willkürlich (arbiträr): Dass ein Baum „Baum“, „tree“ oder „arbre“ heißt, folgt nicht aus der Sache, sondern aus einer Konvention der Sprachgemeinschaft. Als Verständigungsmittel hängt Sprache zudem von der Situation ab. Der Satz „Es zieht“ ist semantisch eine Feststellung, kann pragmatisch aber eine Bitte sein, das Fenster zu schließen. Verständigung gelingt, wenn Sprecher und Hörer dieselben Zeichen und denselben Situationsrahmen teilen."
+		],
+		"material": "Szene beim Familienessen:\nDie Großmutter sitzt am offenen Fenster und sagt: „Es zieht.“\nDer Enkel antwortet: „Stimmt, es ist windig heute.“ und isst weiter.\nDie Mutter steht auf und schließt das Fenster.\nDazu ein Wort aus Kants Aufsatz von 1784: „Unmündigkeit“.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["kant", "lehrplan"],
+		"takeaway": "Sprache ist ein System aus Lauten, Wörtern, Sätzen, Bedeutungen und Gebrauch. Ihre Zeichen sind arbiträr und konventionell; was eine Äußerung bewirken soll, zeigt erst die Situation.",
+		"lehrplan": "D10 · 4.2",
+		"check": {
+			"wrong": "Jedes Wort ist in allen Sprachen gleich.",
+			"explanation": "Arbiträr heißt: Die Verbindung von Lautform und Bedeutung ist nicht natürlich, sondern durch Konvention festgelegt; deshalb heißt der Baum in jeder Sprache anders."
+		},
+		"cases": [
+			{
+				"prompt": "Warum misslingt die Verständigung zwischen Großmutter und Enkel?",
+				"options": [
+					"Der Enkel versteht die Feststellung wörtlich, die Bitte dahinter erkennt er nicht.",
+					"Der Enkel kennt das Wort „ziehen“ nicht.",
+					"Die Großmutter hat einen grammatischen Fehler gemacht."
+				],
+				"answer": "Der Enkel versteht die Feststellung wörtlich, die Bitte dahinter erkennt er nicht.",
+				"feedback": "Semantisch hat er richtig verstanden, pragmatisch nicht. Die Mutter deutet die Situation und erfüllt die Bitte."
+			},
+			{
+				"prompt": "Welche Ebene untersucht man, wenn man „Unmündigkeit“ in „un-“, „mündig“ und „-keit“ zerlegt?",
+				"options": ["Morphologie", "Syntax", "Phonologie"],
+				"answer": "Morphologie",
+				"feedback": "Die Morphologie untersucht den Bau der Wörter aus Stamm, Vorsilben und Nachsilben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Zerlege „Unmündigkeit“ in seine Bausteine, erkläre die Funktion jedes Bausteins und bilde mit denselben Nachsilben zwei weitere Wörter.",
+				"model": "„Un-“ ist eine Vorsilbe, die verneint; „mündig“ ist der Stamm, ein Adjektiv mit der Bedeutung „selbstständig, volljährig“; „-keit“ ist eine Nachsilbe, die aus dem Adjektiv ein Nomen macht. „Unmündigkeit“ bezeichnet also den Zustand, nicht selbstständig zu sein. Weitere Wörter: „Unabhängigkeit“, „Unsicherheit“.",
+				"criteria": ["Drei Bausteine", "Funktion je Baustein", "Zwei neue Wörter"]
+			},
+			"2": {
+				"prompt": "Erkläre an der Szene beim Familienessen den Unterschied zwischen Semantik und Pragmatik und zeige, warum Sprache als Verständigungsmittel mehr ist als ein Code aus Wörtern.",
+				"model": "Semantisch bedeutet „Es zieht“, dass ein Luftzug spürbar ist; das versteht der Enkel richtig. Pragmatisch ist der Satz aber eine indirekte Bitte, das Fenster zu schließen; das erkennt nur die Mutter, weil sie die Situation deutet: Die Großmutter sitzt am offenen Fenster und friert vermutlich. Sprache funktioniert also nicht wie ein Code, bei dem jedes Zeichen eine feste Bedeutung hat. Verständigung braucht geteiltes Wissen über Situation, Beziehung und Absicht. Deshalb gehört zum Sprachsystem auch die Ebene des Gebrauchs.",
+				"criteria": ["Semantik erklärt", "Pragmatik erklärt", "Reflexion über Verständigung"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ebenen des Sprachsystems",
+			"steps": [
+				{
+					"label": "Wort",
+					"text": "Morphologie",
+					"detail": "Vorsilbe, Stamm und Nachsilbe bauen das Wort.",
+					"blocks": [
+						{ "text": "un-", "label": "Vorsilbe", "tone": "detail" },
+						{ "text": "mündig", "label": "Stamm", "tone": "subject" },
+						{ "text": "-keit", "label": "Nachsilbe", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Zeichen",
+					"text": "arbiträr",
+					"detail": "Dieselbe Vorstellung hat in jeder Sprache eine andere Lautform.",
+					"blocks": [
+						{ "text": "Baum", "label": "Deutsch", "tone": "subject" },
+						{ "text": "tree", "label": "Englisch", "tone": "subject" },
+						{ "text": "arbre", "label": "Französisch", "tone": "subject" }
+					]
+				},
+				{
+					"label": "Gebrauch",
+					"text": "Pragmatik",
+					"detail": "Dieselbe Äußerung kann Feststellung oder Bitte sein.",
+					"blocks": [
+						{ "text": "„Es zieht.“", "label": "Äußerung", "tone": "subject" },
+						{ "text": "Luftzug spürbar", "label": "Semantik", "tone": "detail" },
+						{ "text": "Bitte: Fenster schließen", "label": "Pragmatik", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Laut, Wort, Satz, Bedeutung, Gebrauch", "label": "System", "tone": "subject" }
+				]
+			}
+		},
+		"extension": "Sammle drei Äußerungen aus deinem Alltag, die wörtlich eine Feststellung oder Frage sind, aber etwas anderes bewirken sollen, etwa „Kannst du mir das Salz geben?“. Erkläre jeweils Semantik und Pragmatik."
+	},
+	{
+		"id": "d10-satzbau-textgrammatik",
+		"stage": "sprache",
+		"title": "Satzbau und Textgrammatik: Strukturen und ihre Funktion",
+		"skill": "Beschreibe syntaktische und textgrammatische Strukturen wie Parataxe, Hypotaxe, Satzgliedstellung und Thema-Rhema-Abfolge und nutze ihre Funktion beim Untersuchen und Gestalten von Texten.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Parataxe reiht Hauptsätze aneinander; das wirkt knapp, schnell oder eindringlich. Hypotaxe ordnet Nebensätze unter und drückt logische Beziehungen aus: Begründung mit „weil“, Einräumung mit „obwohl“, Bedingung mit „wenn“. Kant definiert hypotaktisch genau: „Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen.“ Heym reiht in „Die Stadt“ dagegen Eindrücke parataktisch, etwa „Und tausend Fenster stehn die Nacht entlang“. Auch die Stellung der Satzglieder wirkt: Was im Vorfeld vor dem Verb steht, wird betont.",
+			"Die Textgrammatik untersucht, wie Sätze zu einem Text verbunden sind. Die Thema-Rhema-Abfolge beschreibt, dass ein Satz meist an Bekanntes (Thema) anknüpft und dann Neues (Rhema) bringt: „Lessing schrieb 1779 das Drama ‚Nathan der Weise‘. Dieses Drama spielt in Jerusalem zur Zeit der Kreuzzüge.“ Das Neue des ersten Satzes wird zum Thema des zweiten. So entsteht ein Faden, dem der Leser folgen kann. Wer schreibt, nutzt diese Strukturen bewusst: Hypotaxe für Begründungen, Parataxe für Tempo, Thema-Rhema für Übersicht."
+		],
+		"material": "Zwei Fassungen eines Absatzes aus einer Interpretation:\nA: „Saladin stellt eine Frage. Nathan zögert. Er erzählt eine Parabel. Saladin wird ungeduldig. Am Ende ist er begeistert.“\nB: „Weil Saladins Frage nach der wahren Religion gefährlich ist, antwortet Nathan nicht direkt, sondern erzählt eine Parabel. Obwohl Saladin zunächst ungeduldig drängt, ist er am Ende begeistert.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["kant", "heym", "lehrplan"],
+		"takeaway": "Parataxe reiht und gibt Tempo, Hypotaxe zeigt logische Beziehungen. Die Thema-Rhema-Abfolge knüpft Neues an Bekanntes und schafft so einen Faden durch den Text.",
+		"lehrplan": "D10 · 4.2",
+		"check": {
+			"wrong": "Ellipse",
+			"explanation": "Die Unterordnung von Nebensätzen unter einen Hauptsatz heißt Hypotaxe. Die Parataxe reiht dagegen gleichrangige Hauptsätze."
+		},
+		"cases": [
+			{
+				"prompt": "Was leistet Fassung B gegenüber Fassung A?",
+				"options": [
+					"Die Hypotaxe macht Begründung und Gegensatz sichtbar; das passt zur Analyse.",
+					"Fassung B ist kürzer.",
+					"Fassung B nutzt Parataxe für mehr Tempo."
+				],
+				"answer": "Die Hypotaxe macht Begründung und Gegensatz sichtbar; das passt zur Analyse.",
+				"feedback": "„Weil“ und „obwohl“ zeigen, wie die Handlungen zusammenhängen. Fassung A reiht nur Ereignisse."
+			},
+			{
+				"prompt": "Welche Wirkung hat die Parataxe in Heyms Gedicht?",
+				"options": [
+					"Die Eindrücke stehen unverbunden nebeneinander wie Bilder, die auf den Betrachter einstürzen.",
+					"Sie erklärt Ursachen und Folgen genau.",
+					"Sie macht das Gedicht zu einem Sachtext."
+				],
+				"answer": "Die Eindrücke stehen unverbunden nebeneinander wie Bilder, die auf den Betrachter einstürzen.",
+				"feedback": "Die Reihung passt zur Wahrnehmung der Großstadt, die der Sprecher nicht mehr ordnen kann."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bestimme in Fassung B die Nebensätze mit ihrer logischen Beziehung und verbinde die folgenden Sätze nach dem Thema-Rhema-Prinzip: „Kant veröffentlichte 1784 einen Aufsatz. Die Aufklärung ist der Ausgang aus der Unmündigkeit. Der Aufsatz beantwortet die Frage, was Aufklärung ist.“",
+				"model": "„Weil Saladins Frage … gefährlich ist“ ist ein Kausalsatz (Begründung), „Obwohl Saladin zunächst ungeduldig drängt“ ein Konzessivsatz (Einräumung). Thema-Rhema: „Kant veröffentlichte 1784 einen Aufsatz. Dieser Aufsatz beantwortet die Frage, was Aufklärung ist. Aufklärung bestimmt er als den Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit.“",
+				"criteria": ["Zwei Nebensätze bestimmt", "Logische Beziehungen", "Thema-Rhema-Folge"]
+			},
+			"2": {
+				"prompt": "Vergleiche den Satzbau in Kants Definition und in Heyms Vers „Und tausend Fenster stehn die Nacht entlang“ und erkläre, wie der Satzbau jeweils zur Absicht des Textes passt.",
+				"model": "Kant baut seine Definition hypotaktisch: Auf den Hauptsatz „Unmündigkeit ist das Unvermögen“ folgt eine Infinitivgruppe, die genau bestimmt, worin dieses Unvermögen besteht. Der Satzbau passt zum philosophischen Text, der Begriffe genau klären und Leser durch Gründe überzeugen will. Heym reiht dagegen parataktisch, oft mit „Und“ am Versanfang. Die Eindrücke stehen gleichrangig nebeneinander, ohne dass Ursachen genannt werden. Das passt zur expressionistischen Absicht, die Großstadt als überwältigende, ungeordnete Wahrnehmung zu zeigen.",
+				"criteria": ["Hypotaxe bei Kant beschrieben", "Parataxe bei Heym beschrieben", "Funktion je Text"]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Vom Reihen zum Verknüpfen",
+			"steps": [
+				{
+					"label": "Parataxe",
+					"text": "reihen",
+					"detail": "Gleichrangige Hauptsätze stehen nebeneinander; Beziehungen bleiben offen.",
+					"blocks": [
+						{ "text": "Saladin stellt eine Frage.", "label": "Hauptsatz", "tone": "subject" },
+						{ "text": "Nathan zögert.", "label": "Hauptsatz", "tone": "subject" }
+					]
+				},
+				{
+					"label": "Hypotaxe",
+					"text": "begründen",
+					"detail": "Der Nebensatz mit „weil“ nennt den Grund für Nathans Handeln.",
+					"blocks": [
+						{ "text": "Weil die Frage gefährlich ist,", "label": "Kausalsatz", "tone": "detail" },
+						{ "text": "antwortet Nathan nicht direkt.", "label": "Hauptsatz", "tone": "subject" }
+					]
+				},
+				{
+					"label": "Thema-Rhema",
+					"text": "anknüpfen",
+					"detail": "Das Neue des ersten Satzes wird zum Thema des zweiten.",
+					"blocks": [
+						{ "text": "Lessing schrieb ein Drama.", "label": "Rhema: Drama", "tone": "predicate" },
+						{ "text": "Dieses Drama spielt in Jerusalem.", "label": "Thema: Drama", "tone": "subject" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "Saladin stellt eine Frage. Nathan zögert. Er erzählt eine Parabel.", "label": "Fassung A", "tone": "detail" }
+				]
+			}
+		},
+		"extension": "Untersuche einen Absatz aus einem Sachbuch und einen aus einem Roman: Zähle Haupt- und Nebensätze und prüfe, ob die Thema-Rhema-Abfolge eingehalten wird. Erkläre die Unterschiede mit der Absicht der Texte."
+	},
+	{
+		"id": "d10-abstraktion-nominalisierung",
+		"stage": "sprache",
+		"title": "Abstrahieren: Nominalisierung, Oberbegriff, Passiv",
+		"skill": "Verwende Formen der Abstrahierung wie Nominalisierung, Oberbegriffe und Passiv gezielt, etwa in Gliederung und Exzerpt, und reflektiere ihre Funktion und ihre Grenzen.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Wiederholung aus D9: Wer abstrahiert, löst eine Aussage vom Einzelfall. Die Nominalisierung macht aus Verben und Adjektiven Nomen: Aus „weil Familien entlastet werden“ wird „Entlastung der Familien“. Ein Oberbegriff fasst Einzelnes zusammen: Bus, Bahn und Straßenbahn werden zum „öffentlichen Nahverkehr“. Das Passiv und unpersönliche Formen mit „man“ lassen die Handelnden zurücktreten: „Das Alter wird selten überprüft.“",
+			"Abstraktion verdichtet und schafft Überblick. In einer Gliederung sorgen einheitlich nominalisierte Punkte dafür, dass die Gedanken auf einen Blick vergleichbar sind: „Entlastung der Familien“, „Gewöhnung an den Nahverkehr“, „Schutz des Klimas“. In Sachtexten und Exzerpten wirkt der Nominalstil sachlich und knapp. Übertrieben wird er aber schwer lesbar, weil Handlungen und Handelnde verschwinden: „Die Durchführung der Überprüfung der Einhaltung der Regel erfolgt durch die Schulleitung.“ Verständlicher ist: „Die Schulleitung prüft, ob die Regel eingehalten wird.“"
+		],
+		"material": "Stichpunkte von Ben für eine Gliederung zur Frage „Sollte der Nahverkehr für Schüler kostenlos sein?“:\n– weil Familien dann weniger zahlen müssen\n– Jugendliche gewöhnen sich an Bus und Bahn\n– es fahren weniger Eltern mit dem Auto, das ist gut fürs Klima\n– der Landkreis muss viel Geld ausgeben\nSatz aus einer Schulordnung: „Die Durchführung der Überprüfung der Einhaltung der Regel erfolgt durch die Schulleitung.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": ["lehrplan"],
+		"takeaway": "Nominalisierung, Oberbegriffe und Passiv verdichten Aussagen und schaffen Überblick, etwa in Gliederungen. Übertriebener Nominalstil verdeckt Handlungen und Handelnde und wird schwer verständlich.",
+		"lehrplan": "D10 · 4.2",
+		"check": {
+			"wrong": "Konjunktivbildung",
+			"explanation": "Aus dem Verb „entlasten“ wird das Nomen „Entlastung“. Diese Form der Abstrahierung heißt Nominalisierung."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Gliederungspunkt formuliert Bens zweiten Stichpunkt einheitlich nominal?",
+				"options": [
+					"Gewöhnung Jugendlicher an den Nahverkehr",
+					"Jugendliche gewöhnen sich an Bus und Bahn",
+					"Weil Jugendliche sich gewöhnen"
+				],
+				"answer": "Gewöhnung Jugendlicher an den Nahverkehr",
+				"feedback": "Die Nominalisierung „Gewöhnung“ und der Oberbegriff „Nahverkehr“ machen den Punkt knapp und vergleichbar."
+			},
+			{
+				"prompt": "Wie lässt sich der Satz aus der Schulordnung verständlicher formulieren?",
+				"options": [
+					"„Die Schulleitung prüft, ob die Regel eingehalten wird.“",
+					"„Die Überprüfung der Durchführung erfolgt.“",
+					"„Es wird durchgeführt und überprüft.“"
+				],
+				"answer": "„Die Schulleitung prüft, ob die Regel eingehalten wird.“",
+				"feedback": "Das Verb „prüft“ macht die Handlung sichtbar, und die Schulleitung steht als Handelnde am Satzanfang."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Bens vier Stichpunkte als einheitlich nominalisierte Gliederungspunkte und nutze dabei mindestens einen Oberbegriff.",
+				"model": "Entlastung der Familien bei den Fahrtkosten; Gewöhnung Jugendlicher an den Nahverkehr; Schutz des Klimas durch weniger Autofahrten; Belastung des Kreishaushalts. Oberbegriffe: „Nahverkehr“ für Bus und Bahn, „Kreishaushalt“ für das Geld des Landkreises.",
+				"criteria": ["Vier Nominalisierungen", "Einheitliche Form", "Mindestens ein Oberbegriff"]
+			},
+			"2": {
+				"prompt": "Erkläre, warum Nominalisierungen in einer Gliederung sinnvoll, im Fließtext einer Erörterung aber nur begrenzt geeignet sind. Wandle dazu einen deiner Gliederungspunkte in einen verständlichen Satz des Hauptteils um.",
+				"model": "In der Gliederung zeigen nominalisierte Punkte auf einen Blick, welche Gedanken folgen, und sie lassen sich leicht vergleichen und ordnen. Im Fließtext muss der Leser dagegen verstehen, wer was tut und warum; dafür braucht er Verben und Handelnde. Häufen sich Nominalisierungen, wirkt der Text amtlich und schwer lesbar. Umwandlung: Aus „Entlastung der Familien bei den Fahrtkosten“ wird „Wenn Schülerinnen und Schüler kostenlos fahren, müssen Familien weniger für Fahrten zu Verein und Musikschule bezahlen.“",
+				"criteria": ["Funktion in der Gliederung", "Grenze im Fließtext", "Gelungene Umwandlung"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege zur Abstraktion",
+			"steps": [
+				{
+					"label": "Nominalisierung",
+					"text": "Verb wird Nomen",
+					"detail": "Aus einem Nebensatz wird ein knapper Gliederungspunkt.",
+					"blocks": [
+						{ "text": "weil Familien entlastet werden", "label": "verbal", "tone": "detail" },
+						{ "text": "Entlastung der Familien", "label": "nominal", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Oberbegriff",
+					"text": "Einzelnes zusammenfassen",
+					"detail": "Mehrere Einzelbegriffe werden zu einem Begriff gebündelt.",
+					"blocks": [
+						{ "text": "Bus, Bahn, Straßenbahn", "label": "Einzelnes", "tone": "detail" },
+						{ "text": "Nahverkehr", "label": "Oberbegriff", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Grenze",
+					"text": "zu viel Abstraktion",
+					"detail": "Gehäufte Nominalisierungen verdecken, wer was tut.",
+					"blocks": [
+						{ "text": "Durchführung der Überprüfung der Einhaltung", "label": "Nominalstil", "tone": "detail" },
+						{ "text": "Die Schulleitung prüft.", "label": "verbal", "tone": "subject" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "weil Familien dann weniger zahlen müssen", "label": "Bens Stichpunkt", "tone": "detail" }
+				]
+			}
+		},
+		"extension": "Suche in einer Schulordnung oder einem Behördenschreiben einen Satz im Nominalstil und formuliere ihn verbal um. Vergleiche, welche Fassung genauer und welche verständlicher ist."
+	},
+	{
+		"id": "d10-wortschatz-nachschlagen",
+		"stage": "sprache",
+		"title": "Wortschatz erweitern: erschließen und nachschlagen",
+		"skill": "Erweitere deinen Wortschatz an anspruchsvollen Texten, indem du Bedeutungen aus Zusammenhang und Wortbildung erschließt und Nachschlagewerke, auch digitale, gezielt nutzt.",
+		"bindings": ["4.2"],
+		"paragraphs": [
+			"Anspruchsvolle Texte enthalten Wörter, die du nicht kennst oder anders kennst. Drei Strategien helfen: Erschließe die Bedeutung aus dem Zusammenhang, zerlege das Wort in seine Bausteine, und schlage nach. Goethe bestimmt die Novelle als „eine sich ereignete, unerhörte Begebenheit“. „Unerhört“ heißt hier nicht „empörend“, sondern „noch nie gehört, neuartig“; das zeigen der Zusammenhang und die Bausteine „un-“ und „erhört“.",
+			"Digitale Nachschlagewerke wie das Digitale Wörterbuch der deutschen Sprache (DWDS) zeigen Bedeutungen, Beispiele und die Herkunft eines Wortes. Prüfe, welche der angegebenen Bedeutungen zu deinem Text passt, und achte auf Hinweise wie „veraltet“ oder „gehoben“. Für den eigenen Ausdruck helfen Synonyme, aber sie haben unterschiedliche Konnotationen: „Begebenheit“, „Ereignis“ und „Vorfall“ meinen Ähnliches, „Vorfall“ klingt aber oft negativ. Notiere neue Wörter mit einem eigenen Beispielsatz, damit sie in deinen aktiven Wortschatz übergehen."
+		],
+		"material": "Drei Stellen aus den Texten dieses Schuljahres:\nGoethe zu Eckermann (1827): „denn was ist eine Novelle anders als eine sich ereignete, unerhörte Begebenheit.“\nKant (1784): „Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen.“\nGryphius (1658): „DV sihst/ wohin du sihst nur Eitelkeit auff Erden.“",
+		"materialLabel": "Originaltexte",
+		"sourceIds": ["eckermann", "kant", "gryphius", "dwds"],
+		"takeaway": "Erschließe unbekannte Wörter aus Zusammenhang und Wortbildung und prüfe sie im Nachschlagewerk. Wähle die Bedeutung, die zum Text passt, und achte bei Synonymen auf die Konnotation.",
+		"lehrplan": "D10 · 4.2",
+		"check": {
+			"wrong": "Laut und lärmend",
+			"explanation": "Im Zusammenhang der Gattungsbestimmung meint „unerhört“ „noch nie gehört, neuartig“. Die Bedeutung „empörend“ ist die heute geläufigere, passt hier aber nicht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Bedeutung von „Leitung“ passt zu Kants Satz?",
+				"options": [
+					"Anleitung und Führung durch eine andere Person",
+					"Wasser- oder Stromleitung",
+					"Leitung eines Unternehmens"
+				],
+				"answer": "Anleitung und Führung durch eine andere Person",
+				"feedback": "Der Zusammenhang „ohne Leitung eines anderen“ zeigt, dass eine Person gemeint ist, die einen anderen führt."
+			},
+			{
+				"prompt": "Welches Synonym für „Begebenheit“ verändert die Konnotation am stärksten?",
+				"options": ["Vorfall", "Ereignis", "Geschehen"],
+				"answer": "Vorfall",
+				"feedback": "„Vorfall“ wird oft für unangenehme Ereignisse gebraucht. „Ereignis“ und „Geschehen“ sind neutraler."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erschließe „Unvermögen“ aus Kants Satz und „Eitelkeit“ aus Gryphius' Vers mit den drei Strategien und notiere zu beiden einen eigenen Beispielsatz.",
+				"model": "„Unvermögen“: Zusammenhang: Es geht darum, etwas nicht zu können; Bausteine: „un-“ verneint „Vermögen“ im Sinn von „Können, Fähigkeit“; Nachschlagen bestätigt „Unfähigkeit“. Beispielsatz: „Sein Unvermögen, Fehler zuzugeben, belastete die Freundschaft.“ „Eitelkeit“: Zusammenhang: Alles auf Erden vergeht; Bausteine: „eitel“ und „-keit“; Nachschlagen zeigt die ältere Bedeutung „Nichtigkeit, Vergänglichkeit“. Beispielsatz: „Das barocke Gedicht beklagt die Eitelkeit aller irdischen Pracht.“",
+				"criteria": ["Drei Strategien je Wort", "Richtige Bedeutungen", "Eigene Beispielsätze"]
+			},
+			"2": {
+				"prompt": "Lege für die Wörter „unerhört“, „Unmündigkeit“ und „Begebenheit“ je einen Eintrag in einem persönlichen Wortschatzheft an: Bedeutung im Text, heutige Hauptbedeutung, ein Synonym mit Hinweis zur Konnotation und ein eigener Satz.",
+				"model": "„unerhört“: im Text „noch nie gehört, neuartig“; heute meist „empörend“; Synonym „beispiellos“, neutral bis gehoben; Satz: „Die Mondlandung war eine unerhörte Leistung.“ „Unmündigkeit“: im Text „Unfähigkeit, selbst zu denken“; heute rechtlich „Minderjährigkeit“; Synonym „Unselbstständigkeit“, neutral; Satz: „Kant fordert, die Unmündigkeit durch eigenes Denken zu überwinden.“ „Begebenheit“: im Text und heute „Ereignis, Vorkommnis“; Synonym „Vorfall“, oft negativ; Satz: „Die Begebenheit auf dem Deich wurde lange erzählt.“",
+				"criteria": ["Bedeutung im Text", "Synonym mit Konnotation", "Eigene Sätze"]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege zur Wortbedeutung",
+			"steps": [
+				{
+					"label": "Zusammenhang",
+					"text": "deuten",
+					"detail": "Goethe bestimmt eine Gattung; gemeint ist etwas Neues, nicht Empörendes.",
+					"blocks": [
+						{ "text": "unerhörte Begebenheit", "label": "Textstelle", "tone": "subject" },
+						{ "text": "Gattungsbestimmung", "label": "Zusammenhang", "tone": "detail" }
+					]
+				},
+				{
+					"label": "Wortbildung",
+					"text": "zerlegen",
+					"detail": "„un-“ verneint, „erhört“ heißt gehört.",
+					"blocks": [
+						{ "text": "un-", "label": "Vorsilbe", "tone": "detail" },
+						{ "text": "erhört", "label": "Stamm", "tone": "subject" }
+					]
+				},
+				{
+					"label": "Nachschlagen",
+					"text": "prüfen",
+					"detail": "Das Wörterbuch nennt mehrere Bedeutungen; du wählst die passende.",
+					"blocks": [
+						{ "text": "noch nie gehört, neuartig", "label": "passt", "tone": "predicate" },
+						{ "text": "empörend", "label": "passt hier nicht", "tone": "detail" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "unerhört = empörend?", "label": "erster Eindruck", "tone": "detail" }
+				]
+			}
+		},
+		"extension": "Führe ein Wortschatzheft oder eine digitale Liste zu deiner Ganzschrift. Notiere zu jedem neuen Wort Bedeutung im Text, Herkunft aus dem DWDS und einen eigenen Satz."
+	},
+	{
+		"id": "d10-rechtschreibung-fehleranalyse",
+		"stage": "sprache",
+		"title": "Richtig schreiben: Fehler analysieren und Strategien einsetzen",
+		"skill": "Wende Kenntnisse der Orthografie und der Grammatik in eigenen Texten an, erstelle ein Fehlerprofil und setze gezielt Rechtschreibstrategien ein.",
+		"bindings": ["4.3"],
+		"paragraphs": [
+			"Wiederholung aus D9: Ein Fehlerprofil zeigt, welche Fehlerarten in deinen Texten gehäuft vorkommen, etwa „das“ und „dass“, Groß- und Kleinschreibung, Kommasetzung oder Fremdwörter. Statt jeden Fehler einzeln zu verbessern, übst du gezielt die häufigsten. Dafür gibt es Strategien: Die Ersatzprobe unterscheidet „das“ (ersetzbar durch „dieses“ oder „welches“) von der Konjunktion „dass“. Die Artikelprobe zeigt Nominalisierungen: „beim (bei dem) Lesen“, „etwas Neues“, „im (in dem) Allgemeinen“.",
+			"Bei Infinitivgruppen ist das Komma nach dem amtlichen Regelwerk unter anderem dann verpflichtend, wenn sie mit „um“, „ohne“, „statt“, „anstatt“, „außer“ oder „als“ eingeleitet werden: „Viele kommen müde an, ohne gefrühstückt zu haben.“ Vor „dass“ steht immer ein Komma. Grammatische Fehler entstehen oft durch Umbau beim Überarbeiten, etwa „ein spätere Beginn“ statt „ein späterer Beginn“. Lies deshalb deinen Text am Ende Satz für Satz und prüfe gezielt deine häufigsten Fehlerarten."
+		],
+		"material": "Ausschnitt aus Emres Erörterung:\n„Ich bin der Meinung das ein späterer Unterrichtsbeginn sinnvoll wäre. Beim lernen am frühen Morgen fehlt vielen die Konzentration, um etwas neues zu verstehen. Viele Schüler kommen müde an ohne gefrühstückt zu haben. Ein spätere Beginn würde das Lernklima im allgemeinen verbessern.“\nEmres Fehlerprofil aus drei Aufsätzen (eigene Auszählung): Komma 7, das/dass 6, Groß- und Kleinschreibung 5, Grammatik 2.",
+		"materialLabel": "Übungsmaterial · eigene Auszählung",
+		"sourceIds": ["sprache-regelwerk", "lehrplan"],
+		"takeaway": "Ein Fehlerprofil zeigt deine häufigsten Fehlerarten. Übe sie gezielt mit Strategien: Ersatzprobe für das und dass, Artikelprobe für Nominalisierungen, Kommaregeln für Infinitivgruppen und dass-Sätze.",
+		"lehrplan": "D10 · 4.3",
+		"check": {
+			"wrong": "Silbenprobe",
+			"explanation": "Lässt sich „das“ durch „dieses“ oder „welches“ ersetzen, ist es Artikel oder Pronomen. Sonst ist es die Konjunktion „dass“."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Verbesserung des ersten Satzes ist richtig?",
+				"options": [
+					"„Ich bin der Meinung, dass ein späterer Unterrichtsbeginn sinnvoll wäre.“",
+					"„Ich bin der Meinung das, ein späterer Unterrichtsbeginn sinnvoll wäre.“",
+					"„Ich bin der Meinung, das ein späterer Unterrichtsbeginn sinnvoll wäre.“"
+				],
+				"answer": "„Ich bin der Meinung, dass ein späterer Unterrichtsbeginn sinnvoll wäre.“",
+				"feedback": "„das“ lässt sich hier nicht durch „dieses“ ersetzen; es ist die Konjunktion „dass“, und davor steht ein Komma."
+			},
+			{
+				"prompt": "Welche Fehlerart sollte Emre nach seinem Profil zuerst üben?",
+				"options": [
+					"Kommasetzung, weil sie mit sieben Fehlern am häufigsten ist",
+					"Grammatik, weil sie am seltensten ist",
+					"Alle Fehlerarten gleichzeitig"
+				],
+				"answer": "Kommasetzung, weil sie mit sieben Fehlern am häufigsten ist",
+				"feedback": "Ein Fehlerprofil hilft, Übungszeit dort einzusetzen, wo die meisten Fehler entstehen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbessere Emres Ausschnitt vollständig und ordne jeden Fehler einer Fehlerart zu.",
+				"model": "„Ich bin der Meinung, dass ein späterer Unterrichtsbeginn sinnvoll wäre. Beim Lernen am frühen Morgen fehlt vielen die Konzentration, um etwas Neues zu verstehen. Viele Schüler kommen müde an, ohne gefrühstückt zu haben. Ein späterer Beginn würde das Lernklima im Allgemeinen verbessern.“ Fehlerarten: fehlendes Komma vor „dass“ und vor „ohne“ (Komma); „das“ statt „dass“ (das/dass); „lernen“, „neues“, „allgemeinen“ klein statt groß (Groß- und Kleinschreibung, Nominalisierung); „spätere“ statt „späterer“ (Grammatik).",
+				"criteria": ["Alle sieben Fehler verbessert", "Fehlerarten zugeordnet", "Fehlerfreie Fassung"]
+			},
+			"2": {
+				"prompt": "Entwirf für Emre einen Übungsplan für zwei Wochen: Leite aus dem Fehlerprofil zwei Schwerpunkte ab, nenne zu jedem eine Strategie mit Beispiel und beschreibe, wie er den Erfolg überprüft.",
+				"model": "Schwerpunkt 1, Komma: Emre lernt die Signalwörter für Infinitivgruppen (um, ohne, statt, anstatt, außer, als) und setzt vor jedes „dass“ ein Komma. Beispiel: „Er lernt, um die Prüfung zu bestehen.“ Schwerpunkt 2, das und dass: Bei jedem „das“ wendet er die Ersatzprobe an: „Ich weiß, dass (nicht: dieses) es stimmt“ gegenüber „das (dieses) Buch“. Überprüfung: Emre schreibt in jeder Woche einen kurzen Text, liest ihn einmal nur auf Kommas und einmal nur auf „das“ und „dass“ durch und zählt die Fehler. Sinkt ihre Zahl im nächsten Aufsatz deutlich, nimmt er sich die Groß- und Kleinschreibung vor.",
+				"criteria": ["Zwei Schwerpunkte aus dem Profil", "Strategie mit Beispiel", "Erfolgskontrolle"]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Emres Fehlerprofil",
+			"steps": [
+				{
+					"label": "Komma",
+					"text": "häufigste Fehlerart",
+					"detail": "Sieben fehlende Kommas, meist vor „dass“ und bei Infinitivgruppen mit „ohne“ oder „um“.",
+					"blocks": [
+						{ "text": "an, ohne gefrühstückt zu haben", "label": "Regel", "tone": "subject" },
+						{ "text": "Signalwörter lernen", "label": "Strategie", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "das oder dass",
+					"text": "zweithäufigste",
+					"detail": "Die Ersatzprobe mit „dieses“ oder „welches“ entscheidet.",
+					"blocks": [
+						{ "text": "der Meinung, dass", "label": "Konjunktion", "tone": "subject" },
+						{ "text": "Ersatzprobe", "label": "Strategie", "tone": "predicate" }
+					]
+				},
+				{
+					"label": "Groß und klein",
+					"text": "Nominalisierungen",
+					"detail": "Die Artikelprobe zeigt: „beim Lernen“, „etwas Neues“, „im Allgemeinen“.",
+					"blocks": [
+						{ "text": "beim Lernen, etwas Neues", "label": "Nominalisierung", "tone": "subject" },
+						{ "text": "Artikelprobe", "label": "Strategie", "tone": "predicate" }
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{ "text": "drei Aufsätze, 20 Fehler", "label": "Auszählung", "tone": "subject" }
+				]
+			},
+			"chart": {
+				"unit": "Fehler in drei Aufsätzen, eigene Auszählung",
+				"max": 8,
+				"ticks": [0, 2, 4, 6, 8],
+				"bars": [
+					{ "label": "Komma", "value": 7 },
+					{ "label": "das/dass", "value": 6 },
+					{ "label": "Groß/klein", "value": 5 },
+					{ "label": "Grammatik", "value": 2 }
+				],
+				"emphasis": [[0], [1], [2]]
+			}
+		},
+		"extension": "Lege für deine nächsten drei Aufsätze ein eigenes Fehlerprofil an. Schlage zu deiner häufigsten Fehlerart die Regel im amtlichen Regelwerk nach und formuliere sie in eigenen Worten."
+	}
+]

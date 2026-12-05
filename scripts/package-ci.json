@@ -24,6 +24,7 @@
   "deutsch-gymnasium-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "deutsch-gymnasium-7": {"cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-8": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
+  "deutsch-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-gymnasium-9": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "deutsch-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"]},
   "deutsch-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "dependsOn": ["deutsch-mittelschule-5"]},

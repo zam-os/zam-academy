@@ -1,0 +1,1321 @@
+[
+	{
+		"id": "d10-zuhoeren-diskurs",
+		"stage": "sprechen",
+		"title": "Aufmerksam zuhören und differenziert Rückmeldung geben",
+		"skill": "Erfasse Aussage, Absicht und Argumentation eines Beitrags, würdige ihn und prüfe dein eigenes Gesprächsverhalten.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Bevor du auf einen Gesprächsbeitrag antwortest, erfasst du drei Dinge: die Aussage (Was wird behauptet oder vorgeschlagen?), die Absicht (Was will die Person erreichen?) und die Argumentation (Womit stützt sie ihre Aussage?). Eine kurze Wiedergabe mit eigenen Worten prüft dein Verständnis und drückt Wertschätzung aus: „Wenn ich dich richtig verstehe, schlägst du vor, dass …“.",
+			"Eine differenzierte Rückmeldung zu einem längeren Beitrag ist konkret, ausgewogen und mit einem Vorschlag verbunden. Beispiel: „Deine Zahlen zur Wartezeit am Bus haben mich überzeugt. Offen blieb, wer die Aufsicht übernimmt. Nenne dafür ein Beispiel einer anderen Schule.“ Im demokratischen Diskurs lässt du ausreden, gibst Gegenpositionen fair wieder und prüfst nach dem Gespräch dein eigenes Verhalten: Habe ich unterbrochen? Habe ich begründet oder nur wiederholt?"
+		],
+		"material": "Beitrag von Jonas in der Versammlung der Klassensprecher (gekürzt): „Ich schlage vor, dass die Bibliothek in der Mittagspause bis 14 Uhr geöffnet bleibt. Viele Fahrschüler warten über eine Stunde auf den Bus und haben keinen ruhigen Ort zum Lernen. Die Aufsicht könnten Schülerinnen und Schüler der Oberstufe übernehmen. Wenn wir nichts ändern, sitzen weiter alle im Gang.“\nMia: „Das ist doch Quatsch, in die Bibliothek geht eh keiner.“\nPaul: „Du willst die Bibliothek also für die Wartezeit der Fahrschüler öffnen. Dass es zu wenig ruhige Plätze gibt, sehe ich auch. Weißt du, wie viele das Angebot nutzen würden?“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Gib zuerst wieder, was du verstanden hast: Aussage, Absicht und Argumentation. Eine Rückmeldung ist konkret, ausgewogen und enthält einen Vorschlag.",
+		"lehrplan": "D10 · 1.1",
+		"check": {
+			"wrong": "Die eigene Gegenmeinung sofort vortragen",
+			"explanation": "Die Wiedergabe prüft, ob du richtig verstanden hast, und zeigt Wertschätzung. Erst danach antwortest du in der Sache."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Reaktion auf Jonas entspricht den Regeln eines demokratischen Diskurses?",
+				"options": [
+					"Pauls Reaktion: Er gibt den Vorschlag wieder, würdigt das Problem und fragt nach.",
+					"Mias Reaktion: Sie widerspricht kurz und deutlich.",
+					"Keine Reaktion: Man wartet ab, bis Jonas aufgibt."
+				],
+				"answer": "Pauls Reaktion: Er gibt den Vorschlag wieder, würdigt das Problem und fragt nach.",
+				"feedback": "Paul zeigt, dass er zugehört hat, und bringt das Gespräch mit einer sachlichen Frage weiter. Mia wertet ab, ohne zu begründen."
+			},
+			{
+				"prompt": "Welche Rückmeldung zu Jonas' Beitrag ist differenziert?",
+				"options": [
+					"„Das Problem der Fahrschüler hast du klar benannt. Offen ist, wer die Aufsicht übernimmt; nenne dafür ein Beispiel.“",
+					"„Guter Beitrag, weiter so!“",
+					"„Zu lang, das interessiert keinen.“"
+				],
+				"answer": "„Das Problem der Fahrschüler hast du klar benannt. Offen ist, wer die Aufsicht übernimmt; nenne dafür ein Beispiel.“",
+				"feedback": "Die Rückmeldung nennt eine Stärke, eine Lücke und einen umsetzbaren Vorschlag. Pauschales Lob oder Tadel hilft Jonas nicht weiter."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Antworte Jonas so, dass du seine Aussage, seine Absicht und ein Argument wiedergibst. Schließe mit einer gezielten Rückfrage.",
+				"model": "Wenn ich dich richtig verstehe, möchtest du, dass die Bibliothek mittags bis 14 Uhr offen bleibt, damit die Fahrschüler einen ruhigen Ort zum Lernen haben. Du begründest das mit der langen Wartezeit auf den Bus. Meine Frage: Hast du schon mit der Schulleitung gesprochen, ob Oberstufenschüler die Aufsicht übernehmen dürfen?",
+				"criteria": [
+					"Aussage wiedergegeben",
+					"Absicht und Argument benannt",
+					"Gezielte Rückfrage"
+				]
+			},
+			"2": {
+				"prompt": "Gib Mia eine differenzierte Rückmeldung zu ihrem Gesprächsverhalten und formuliere ihren Einwand so, dass er fair und begründet ist.",
+				"model": "Mia, dein Einwand ist wichtig, denn ein Angebot lohnt sich nur, wenn es genutzt wird. Mit „Quatsch“ hast du Jonas' Vorschlag aber abgewertet, ohne einen Grund zu nennen. Fairer wäre: „Ich zweifle, ob genug Schüler kommen, weil die Bibliothek schon jetzt am Nachmittag leer ist. Könnten wir vorher eine kurze Umfrage machen?“",
+				"criteria": [
+					"Verhalten konkret benannt",
+					"Bezug zu fairer Diskussion",
+					"Begründete Alternative formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Antworten auf denselben Vorschlag",
+			"steps": [
+				{
+					"label": "Abwerten",
+					"text": "Meinung ohne Grund",
+					"detail": "Mia antwortet auf die Person und nicht auf die Sache. Das Gespräch stockt.",
+					"blocks": [
+						{
+							"text": "„Das ist doch Quatsch.“",
+							"label": "Reaktion",
+							"tone": "subject"
+						},
+						{
+							"text": "keine Begründung, keine Wiedergabe",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Wiedergeben",
+					"text": "Verstehen sichern",
+					"detail": "Paul gibt Aussage und Absicht wieder und stellt eine Frage. Jonas fühlt sich verstanden.",
+					"blocks": [
+						{
+							"text": "„Du willst die Bibliothek also öffnen …“",
+							"label": "Wiedergabe",
+							"tone": "subject"
+						},
+						{
+							"text": "„Wie viele würden kommen?“",
+							"label": "Rückfrage",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Rückmelden",
+					"text": "Stärke, Lücke, Vorschlag",
+					"detail": "Eine differenzierte Rückmeldung würdigt, benennt eine Lücke und hilft mit einem Vorschlag weiter.",
+					"blocks": [
+						{
+							"text": "Problem klar benannt",
+							"label": "Stärke",
+							"tone": "subject"
+						},
+						{
+							"text": "Aufsicht ungeklärt",
+							"label": "Lücke",
+							"tone": "detail"
+						},
+						{
+							"text": "Beispiel einer Schule nennen",
+							"label": "Vorschlag",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Bibliothek mittags bis 14 Uhr öffnen",
+						"label": "Vorschlag",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Bewerte nach der nächsten Diskussion im Unterricht dein eigenes Gesprächsverhalten mit drei Fragen: Habe ich ausreden lassen? Habe ich Gegenpositionen richtig wiedergegeben? Habe ich meine Meinung begründet?"
+	},
+	{
+		"id": "d10-hoertext-eroertern",
+		"stage": "sprechen",
+		"title": "Einen längeren Hörtext zusammenfassen und Strittiges erörtern",
+		"skill": "Fasse die wesentlichen Aussagen eines gesprochenen Textes zusammen, lege die Absicht dar und erörtere den strittigen Punkt.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Bei einem längeren gesprochenen Text, etwa einem Radiokommentar, einem Vortrag oder einem Podcast, kannst du nicht zurückblättern. Notiere deshalb beim Zuhören nur Schlüsselwörter in drei Spalten: Thema, Kernaussagen, Begründungen. Achte auf Signale wie „erstens“, „entscheidend ist“ oder „zusammengefasst“. Danach fasst du den Text in eigenen Worten und im Präsens zusammen.",
+			"Anschließend legst du dar, was der Sprecher oder die Sprecherin erreichen will, zum Beispiel überzeugen, warnen oder unterhalten. Das Strittige ist die Frage, über die man vernünftig verschiedener Meinung sein kann. Beispiel: Ein Kommentar fordert, Leistungsnachweise am Gymnasium nur noch digital zu schreiben. Strittig ist, ob dadurch die Handschrift verkümmert. Erörtern heißt, Argumente beider Seiten abzuwägen und begründet Stellung zu nehmen."
+		],
+		"material": "Radiokommentar „Schreiben mit der Hand – ein Auslaufmodell?“ (Text zum Vorlesen): „Fast alle Texte, die wir außerhalb der Schule verfassen, tippen wir. Bewerbungen, Hausarbeiten, Nachrichten: Alles entsteht am Bildschirm. Warum also schreiben Schülerinnen und Schüler ihre Prüfungen noch mit dem Füller? Erstens wären getippte Texte leichter zu überarbeiten, weil man Sätze verschieben kann, ohne neu anzufangen. Zweitens könnten Lehrkräfte sie schneller lesen. Gegner wenden ein, dass Mitschriften mit der Hand das Behalten fördern. Doch entscheidend ist, wofür wir die Jugendlichen ausbilden: für eine Arbeitswelt, in der getippt wird. Zusammengefasst: Prüfungen sollten digital werden, und zwar bald.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Beim Zuhören notierst du Thema, Kernaussagen und Begründungen in Stichworten. Dann fasst du zusammen, legst die Absicht dar und erörterst den strittigen Punkt.",
+		"lehrplan": "D10 · 1.1",
+		"check": {
+			"wrong": "Den Text möglichst wörtlich mitschreiben",
+			"explanation": "Wer wörtlich mitschreibt, verpasst den Zusammenhang. Schlüsselwörter in festen Spalten halten Thema, Aussagen und Begründungen fest."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Absicht verfolgt der Radiokommentar?",
+				"options": [
+					"Er will überzeugen, dass Prüfungen bald digital geschrieben werden sollten.",
+					"Er will neutral über die Geschichte des Füllers informieren.",
+					"Er will mit einer erfundenen Geschichte unterhalten."
+				],
+				"answer": "Er will überzeugen, dass Prüfungen bald digital geschrieben werden sollten.",
+				"feedback": "Der Kommentar nennt Gründe, weist einen Einwand zurück und endet mit einer Forderung. Das sind Merkmale eines überzeugenden Textes."
+			},
+			{
+				"prompt": "Welcher Punkt ist im Kommentar strittig und lohnt eine Erörterung?",
+				"options": [
+					"Ob die Handschrift für das Lernen so wichtig ist, dass Prüfungen auf Papier bleiben sollten.",
+					"Ob außerhalb der Schule viele Texte getippt werden.",
+					"Ob Lehrkräfte Prüfungen lesen müssen."
+				],
+				"answer": "Ob die Handschrift für das Lernen so wichtig ist, dass Prüfungen auf Papier bleiben sollten.",
+				"feedback": "Darüber kann man begründet verschiedener Meinung sein. Dass viel getippt wird, bestreitet niemand; es ist eine Tatsachenfeststellung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lass dir den Kommentar vorlesen und fasse ihn danach in drei bis vier Sätzen im Präsens zusammen. Nenne Thema, Forderung und zwei Begründungen.",
+				"model": "Der Radiokommentar beschäftigt sich mit der Frage, ob Prüfungen weiter mit der Hand geschrieben werden sollen. Der Sprecher fordert, sie bald digital schreiben zu lassen. Er begründet das damit, dass getippte Texte leichter zu überarbeiten und schneller zu lesen sind. Den Einwand, dass Handschrift das Behalten fördert, weist er mit dem Hinweis auf die Arbeitswelt zurück.",
+				"criteria": [
+					"Thema genannt",
+					"Forderung im Präsens",
+					"Zwei Begründungen"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere den strittigen Punkt des Kommentars in einem kurzen Text: Nenne ein Argument dafür, ein Argument dagegen und ziehe ein begründetes Fazit.",
+				"model": "Strittig ist, ob Prüfungen digital geschrieben werden sollten. Dafür spricht, dass man getippte Texte leichter überarbeitet: Wer einen Absatz verschieben will, muss nicht neu anfangen. Dagegen spricht, dass nicht alle Schulen genug zuverlässige Geräte haben; fällt ein Laptop aus, ist die Prüfung gefährdet. Ich halte deshalb einen schrittweisen Wechsel für sinnvoll: zuerst in einzelnen Fächern mit Ersatzgeräten, und Mitschriften im Unterricht weiterhin auch mit der Hand.",
+				"criteria": [
+					"Streitfrage benannt",
+					"Pro und Kontra begründet",
+					"Abwägendes Fazit"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Hören zum Urteil",
+			"steps": [
+				{
+					"label": "Notieren",
+					"text": "drei Spalten",
+					"detail": "Beim Zuhören hältst du nur Schlüsselwörter fest: Thema, Kernaussagen, Begründungen.",
+					"blocks": [
+						{
+							"text": "Prüfungen digital?",
+							"label": "Thema",
+							"tone": "subject"
+						},
+						{
+							"text": "bald digital schreiben",
+							"label": "Kernaussage",
+							"tone": "predicate"
+						},
+						{
+							"text": "überarbeiten, schneller lesen",
+							"label": "Begründungen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Absicht darlegen",
+					"text": "Was will der Text?",
+					"detail": "Forderung, Gründe und das Zurückweisen eines Einwands zeigen: Der Kommentar will überzeugen.",
+					"blocks": [
+						{
+							"text": "überzeugen",
+							"label": "Absicht",
+							"tone": "subject"
+						},
+						{
+							"text": "„Zusammengefasst: … bald.“",
+							"label": "Signal",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erörtern",
+					"text": "Streitfrage abwägen",
+					"detail": "Du wägst Argumente beider Seiten ab und kommst zu einem begründeten Urteil.",
+					"blocks": [
+						{
+							"text": "leichter überarbeiten",
+							"label": "Pro",
+							"tone": "predicate"
+						},
+						{
+							"text": "Geräte fallen aus",
+							"label": "Kontra",
+							"tone": "detail"
+						},
+						{
+							"text": "schrittweise wechseln",
+							"label": "Fazit",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ein Radiokommentar, einmal gehört",
+						"label": "Ausgangslage",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Höre einen aktuellen Radiokommentar oder eine Folge eines Nachrichtenpodcasts und fasse sie für deine Klasse zusammen. Benenne den strittigen Punkt und lass die Klasse abstimmen, welche Seite stärker begründet ist."
+	},
+	{
+		"id": "d10-vortragen-interpretierend",
+		"stage": "sprechen",
+		"title": "Literarische Texte interpretierend vortragen",
+		"skill": "Plane Betonung, Pausen und Tempo so, dass dein Vortrag eine Deutung des Textes hörbar macht.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein interpretierender Vortrag ist mehr als fehlerfreies Lesen: Du entscheidest, was der Text bedeutet, und machst diese Deutung hörbar. Dazu markierst du in einer Kopie Betonungen (unterstreichen), Pausen (senkrechter Strich) und Tempo (Pfeil für schneller oder langsamer). Bei Versen achtest du darauf, ob ein Satz über das Versende hinausläuft. Dann liest du ohne Pause weiter, damit der Sinn erhalten bleibt.",
+			"Beispiel: In Lessings „Nathan der Weise“ erzählt Nathan dem Sultan Saladin die Ringparabel. Der Richter rät den streitenden Brüdern: „Es eifre jeder seiner unbestochnen / Von Vorurteilen freien Liebe nach!“ Wer den Rat als Aufforderung versteht, betont „jeder“ und macht nach „nach“ eine längere Pause. Wer die Szene als Fangfrage-Situation liest, spricht Nathans Einleitung langsam und vorsichtig. Jede Vortragsentscheidung lässt sich am Text begründen, und beim Ausprobieren vertiefst du dein Verständnis."
+		],
+		"material": "Gotthold Ephraim Lessing, Nathan der Weise (1779), Dritter Aufzug, siebenter Auftritt, Rat des Richters (Auszug):\n„Es eifre jeder seiner unbestochnen\nVon Vorurteilen freien Liebe nach!\nEs strebe von euch jeder um die Wette,\nDie Kraft des Steins in seinem Ring' an Tag\nZu legen!“",
+		"materialLabel": "Textauszug · Projekt Gutenberg",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Lege vor dem Vortrag deine Deutung fest und markiere Betonung, Pausen und Tempo. Läuft ein Satz über das Versende, liest du ohne Pause weiter.",
+		"lehrplan": "D10 · 1.2",
+		"check": {
+			"wrong": "Am Ende jedes Verses eine Pause machen",
+			"explanation": "Pausen folgen dem Sinn. Läuft ein Satz über das Versende hinaus (Enjambement), zerreißt eine Pause den Zusammenhang."
+		},
+		"cases": [
+			{
+				"prompt": "Der Rat soll als Aufforderung an alle drei Brüder klingen. Welches Wort betonst du im ersten Vers?",
+				"options": [
+					"jeder",
+					"seiner",
+					"nach"
+				],
+				"answer": "jeder",
+				"feedback": "„jeder“ richtet den Rat an alle Brüder gleichermaßen. Diese Betonung macht hörbar, dass keiner bevorzugt wird."
+			},
+			{
+				"prompt": "Wo gehört im Auszug eine Pause hin, die den Sinn stützt?",
+				"options": [
+					"Nach „nach!“, bevor der zweite Teil des Rates beginnt",
+					"Nach „unbestochnen“ am Ende des ersten Verses",
+					"Nach „an Tag“ mitten im Satz"
+				],
+				"answer": "Nach „nach!“, bevor der zweite Teil des Rates beginnt",
+				"feedback": "Nach dem Ausrufezeichen endet ein Gedanke. Die Verse „unbestochnen / Von Vorurteilen“ und „an Tag / Zu legen“ gehören jeweils zusammen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lege für den Auszug fest, welche drei Wörter du betonst und wo du Pausen machst. Begründe zwei deiner Entscheidungen.",
+				"model": "Ich betone „jeder“, „Vorurteilen“ und „Wette“. „jeder“ zeigt, dass der Rat allen Brüdern gilt; „Vorurteilen“ macht deutlich, wovon die Liebe frei sein soll. Eine längere Pause setze ich nach „nach!“, weil dort der erste Teil des Rates endet. Am Ende des ersten und vierten Verses lese ich ohne Pause weiter, weil der Satz dort weiterläuft.",
+				"criteria": [
+					"Drei Betonungen",
+					"Sinnvolle Pausen",
+					"Zwei Begründungen"
+				]
+			},
+			"2": {
+				"prompt": "Plane zwei unterschiedliche Vortragsweisen für den Auszug, die zwei Deutungen hörbar machen. Beschreibe Tempo, Lautstärke und Betonung und erkläre, welche Deutung jeweils entsteht.",
+				"model": "Vortrag A: ruhig, langsam, mit Betonung auf „unbestochnen“ und „Vorurteilen“. So klingt der Rat wie eine weise, nachdenkliche Mahnung. Vortrag B: lebhafter, lauter, mit Betonung auf „um die Wette“ und „an Tag zu legen“. So klingt der Rat wie ein Ansporn zum Wettbewerb im guten Handeln. Beide Deutungen sind am Text belegbar; Vortrag A betont die innere Haltung, Vortrag B das sichtbare Tun.",
+				"criteria": [
+					"Zwei Vortragsweisen",
+					"Gestaltungsmittel genannt",
+					"Deutung jeweils erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Vers, drei Vortragsentscheidungen",
+			"steps": [
+				{
+					"label": "Betonung",
+					"text": "„jeder“ hervorheben",
+					"detail": "Die Betonung auf „jeder“ macht hörbar, dass der Rat allen Brüdern gilt.",
+					"blocks": [
+						{
+							"text": "Es eifre",
+							"label": "Auftakt",
+							"tone": "detail"
+						},
+						{
+							"text": "JEDER",
+							"label": "betont",
+							"tone": "predicate"
+						},
+						{
+							"text": "seiner unbestochnen …",
+							"label": "weiter",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Versübergang",
+					"text": "ohne Pause weiter",
+					"detail": "„unbestochnen / Von Vorurteilen freien Liebe“ gehört zusammen. Eine Pause am Versende würde den Sinn zerreißen.",
+					"blocks": [
+						{
+							"text": "unbestochnen",
+							"label": "Versende",
+							"tone": "subject"
+						},
+						{
+							"text": "→",
+							"label": "keine Pause",
+							"tone": "predicate"
+						},
+						{
+							"text": "Von Vorurteilen freien Liebe",
+							"label": "neuer Vers",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Pause",
+					"text": "nach „nach!“",
+					"detail": "Nach dem Ausrufezeichen endet der erste Teil des Rates. Die Pause gibt dem Gedanken Gewicht.",
+					"blocks": [
+						{
+							"text": "… Liebe nach!",
+							"label": "Satzende",
+							"tone": "subject"
+						},
+						{
+							"text": "| |",
+							"label": "lange Pause",
+							"tone": "predicate"
+						},
+						{
+							"text": "Es strebe …",
+							"label": "zweiter Teil",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Es eifre jeder seiner unbestochnen / Von Vorurteilen freien Liebe nach!",
+						"label": "Vers ohne Markierung",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Trage den Auszug oder ein Gedicht deiner Wahl in der Klasse vor. Lass die Zuhörenden erraten, welche Deutung du hörbar machen wolltest, und vergleicht zwei Vorträge desselben Textes."
+	},
+	{
+		"id": "d10-praesentieren-frei",
+		"stage": "sprechen",
+		"title": "Komplexe Themen frei und adressatengerecht präsentieren",
+		"skill": "Strukturiere eine Präsentation, kombiniere erzählende, informierende und argumentierende Teile und wähle Materialien gezielt aus.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Wer ein komplexes Thema präsentiert, wählt aus: Was muss das Publikum wissen, um mitreden zu können? Eine Präsentation hat einen Einstieg, der Interesse weckt, einen gegliederten Hauptteil und einen Schluss, der das Wichtigste bündelt. Je nach Situation kombinierst du Formen: Eine kurze Erzählung macht ein Problem anschaulich, ein informierender Teil erklärt Begriffe und Zusammenhänge, ein argumentierender Teil begründet eine Einschätzung.",
+			"Beispiel für ein Referat über Lessings Ringparabel: Einstieg mit einer Frage an die Klasse („Welche Religion ist die wahre?“, so fragt Saladin Nathan), dann Information über Lessing und die Aufklärung, danach die Deutung der Parabel und am Schluss die Frage, was Toleranz heute bedeutet. Frei sprichst du mit Karteikarten, auf denen nur Stichwörter stehen. Folien und Materialien unterstützen, sie ersetzen nicht den Vortrag: ein Bild, ein Schaubild oder ein kurzes Zitat pro Folie genügt."
+		],
+		"material": "Folienplan von Elif für ein Referat „Die Ringparabel und die Toleranz“ (zehn Minuten):\nFolie 1: Titel, darunter das vollständige Inhaltsverzeichnis mit 12 Punkten.\nFolie 2: Lessings Lebenslauf von 1729 bis 1781 mit allen Stationen, ganz ausformuliert.\nFolie 3: Die Ringparabel, nacherzählt in 18 Zeilen.\nFolie 4: „Fragen?“\nElifs Notiz: „Ich lese die Folien vor, dann vergesse ich nichts.“",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Eine Präsentation braucht Einstieg, gegliederten Hauptteil und Schluss. Du sprichst frei mit Stichwortkarten; Folien zeigen wenig und unterstützen nur.",
+		"lehrplan": "D10 · 1.2",
+		"check": {
+			"wrong": "Ausformulierte Sätze auf jeder Folie",
+			"explanation": "Ausformulierte Folien verführen zum Ablesen, und das Publikum liest statt zuzuhören. Wenige Stichworte, Bilder oder ein Zitat unterstützen den freien Vortrag."
+		},
+		"cases": [
+			{
+				"prompt": "Was sollte Elif an Folie 2 ändern?",
+				"options": [
+					"Nur drei für das Thema wichtige Stationen mit Jahreszahl zeigen, etwa „1779 Nathan der Weise“.",
+					"Den Lebenslauf in kleinerer Schrift noch vollständiger machen.",
+					"Die Folie weglassen und Lessing gar nicht vorstellen."
+				],
+				"answer": "Nur drei für das Thema wichtige Stationen mit Jahreszahl zeigen, etwa „1779 Nathan der Weise“.",
+				"feedback": "Das Publikum braucht nur die Informationen, die zum Thema Toleranz führen. Eine volle Folie lenkt ab."
+			},
+			{
+				"prompt": "Welcher Einstieg weckt bei der Klasse Interesse und führt zum Thema?",
+				"options": [
+					"Die Frage „Welche Religion ist die wahre?“ an die Klasse, wie Saladin sie Nathan stellt.",
+					"„Mein Referat geht über die Ringparabel. Ich fange jetzt an.“",
+					"Das vollständige Inhaltsverzeichnis vorlesen."
+				],
+				"answer": "Die Frage „Welche Religion ist die wahre?“ an die Klasse, wie Saladin sie Nathan stellt.",
+				"feedback": "Die Frage bezieht das Publikum ein und führt direkt zum Konflikt der Szene."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite Elifs Folienplan: Beschreibe für jede der vier Folien, was darauf stehen sollte und was Elif frei dazu sagt.",
+				"model": "Folie 1: Titel und die Leitfrage „Welche Religion ist die wahre?“; Elif stellt die Frage an die Klasse. Folie 2: drei Stationen (1729 geboren, Aufklärer, 1779 Nathan der Weise); Elif erzählt dazu kurz. Folie 3: ein Bild von drei Ringen und das Zitat „Es eifre jeder …“; Elif erzählt die Parabel frei nach. Folie 4: die Frage „Was heißt Toleranz heute?“ als Überleitung zur Diskussion.",
+				"criteria": [
+					"Wenig Text pro Folie",
+					"Freie Rede vorgesehen",
+					"Einstieg und Schluss gestaltet"
+				]
+			},
+			"2": {
+				"prompt": "Plane eine fünfminütige Präsentation zu einem komplexen Thema deiner Wahl. Lege Einstieg, drei Teile des Hauptteils mit ihrer Form (erzählend, informierend oder argumentierend) und den Schluss fest.",
+				"model": "Thema: Sollen Städte Autos aus der Innenstadt verbannen? Einstieg: kurze Erzählung von einem Schulweg durch eine laute Kreuzung (erzählend). Teil 1: Was ist eine verkehrsberuhigte Zone? Begriffe und ein Beispiel einer Stadt (informierend). Teil 2: Folgen für Handel und Anwohner (informierend, mit einem Schaubild). Teil 3: Meine Einschätzung mit zwei Gründen und einem Einwand (argumentierend). Schluss: Kernaussage in einem Satz und eine Frage an die Klasse.",
+				"criteria": [
+					"Einstieg weckt Interesse",
+					"Formen gezielt kombiniert",
+					"Schluss bündelt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Der Weg durch eine Präsentation",
+			"steps": [
+				{
+					"label": "Einstieg",
+					"text": "Frage an das Publikum",
+					"detail": "Saladins Frage holt die Klasse ins Thema: Welche Religion ist die wahre?",
+					"blocks": [
+						{
+							"text": "„Welche Religion ist die wahre?“",
+							"label": "Einstieg",
+							"tone": "subject"
+						},
+						{
+							"text": "Interesse wecken",
+							"label": "Funktion",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "informieren und deuten",
+					"detail": "Kurz informieren, dann die Parabel frei erzählen und deuten.",
+					"blocks": [
+						{
+							"text": "Lessing und die Aufklärung",
+							"label": "informierend",
+							"tone": "subject"
+						},
+						{
+							"text": "Parabel nacherzählt",
+							"label": "erzählend",
+							"tone": "detail"
+						},
+						{
+							"text": "Deutung: Toleranz durch Tun",
+							"label": "argumentierend",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "bündeln und öffnen",
+					"detail": "Die Kernaussage in einem Satz, dann eine Frage, die in die Diskussion führt.",
+					"blocks": [
+						{
+							"text": "Toleranz zeigt sich im Handeln.",
+							"label": "Kernaussage",
+							"tone": "predicate"
+						},
+						{
+							"text": "Was heißt das heute?",
+							"label": "Frage",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Zehn Minuten zur Ringparabel",
+						"label": "Auftrag",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Einstieg",
+					"Information",
+					"Hauptteil",
+					"Deutung",
+					"Schluss"
+				],
+				"active": [
+					0,
+					2,
+					4
+				]
+			}
+		},
+		"extension": "Halte die geplante Präsentation in der Klasse und lass dir mit drei Kriterien Rückmeldung geben: Struktur erkennbar, frei gesprochen, Folien unterstützen."
+	},
+	{
+		"id": "d10-rhetorik-stimme",
+		"stage": "sprechen",
+		"title": "Rhetorische, stimmliche und nonverbale Mittel gezielt einsetzen",
+		"skill": "Setze Trikolon, rhetorische Frage und Antithese bewusst ein und unterstütze sie mit Stimme, Blick und Haltung.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Rhetorische Mittel lenken die Aufmerksamkeit und machen Gedanken einprägsam. Ein Trikolon nennt drei gleich gebaute Glieder („Wir lesen, wir streiten, wir lernen“). Eine rhetorische Frage verlangt keine Antwort, sondern legt sie nahe („Wer will schon in einem lauten Gang lernen?“). Eine Antithese stellt Gegensätze gegenüber („Nicht der Ring macht beliebt, sondern das Handeln“). Setze solche Mittel sparsam und an wichtigen Stellen ein, sonst wirken sie gekünstelt.",
+			"Stimme und Körper tragen die Wirkung: Vor einer wichtigen Aussage machst du eine kurze Pause, das Schlüsselwort sprichst du etwas lauter oder langsamer. Du hältst Blickkontakt mit mehreren Personen im Raum, stehst sicher auf beiden Beinen und unterstützt Aufzählungen mit einer Handbewegung. Beispiel: Bei „Wir lesen, wir streiten, wir lernen“ steigerst du die Lautstärke leicht und zählst mit der Hand mit; danach folgt eine Pause."
+		],
+		"material": "Schluss einer Rede von Samir zur Wahl des Schülersprechers (Entwurf):\n„Ja, also, ich würde vielleicht sagen, dass die Schülervertretung irgendwie mehr machen könnte. Zum Beispiel beim Pausenhof, bei der Mensa und auch bei den Ausflügen. Ich hoffe, ihr wählt mich, wenn ihr wollt. Danke.“\nBeobachtung der Lehrkraft beim Probevortrag: Samir schaute auf sein Blatt, sprach schnell und hielt die Hände in den Taschen.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Trikolon, rhetorische Frage und Antithese wirken an wenigen wichtigen Stellen. Pause, Betonung, Blickkontakt und offene Haltung verstärken sie.",
+		"lehrplan": "D10 · 1.2",
+		"check": {
+			"wrong": "Eine Bitte um Mitarbeit",
+			"explanation": "Eine rhetorische Frage erwartet keine Antwort; sie legt die Antwort nahe und lenkt so das Denken des Publikums."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Formulierung macht aus Samirs Aufzählung ein wirkungsvolles Trikolon?",
+				"options": [
+					"„Ein Pausenhof zum Bewegen, eine Mensa zum Wohlfühlen, Ausflüge zum Erinnern.“",
+					"„Zum Beispiel beim Pausenhof, bei der Mensa und auch bei den Ausflügen.“",
+					"„Pausenhof und so weiter.“"
+				],
+				"answer": "„Ein Pausenhof zum Bewegen, eine Mensa zum Wohlfühlen, Ausflüge zum Erinnern.“",
+				"feedback": "Drei gleich gebaute Glieder bleiben im Gedächtnis. Die ursprüngliche Aufzählung ist ungleich gebaut und wirkt beiläufig."
+			},
+			{
+				"prompt": "Was sollte Samir beim Vortrag vor allem ändern?",
+				"options": [
+					"Langsamer sprechen, ins Publikum schauen und vor dem letzten Satz eine Pause machen.",
+					"Noch schneller sprechen, damit niemand unterbricht.",
+					"Die Rede vom Blatt ablesen, damit sie fehlerfrei bleibt."
+				],
+				"answer": "Langsamer sprechen, ins Publikum schauen und vor dem letzten Satz eine Pause machen.",
+				"feedback": "Blickkontakt und Pausen geben der Rede Gewicht. Schnelles Ablesen wirkt unsicher."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe Samirs Redeschluss neu. Verwende ein Trikolon und eine rhetorische Frage und streiche die Füllwörter.",
+				"model": "Unsere Schule kann mehr: ein Pausenhof zum Bewegen, eine Mensa zum Wohlfühlen, Ausflüge zum Erinnern. Wer, wenn nicht wir, soll dafür sorgen? Gebt mir eure Stimme, und ich setze mich jede Woche dafür ein.",
+				"criteria": [
+					"Trikolon",
+					"Rhetorische Frage",
+					"Keine Füllwörter"
+				]
+			},
+			"2": {
+				"prompt": "Ergänze deinen neuen Redeschluss um Regieanweisungen für Stimme und Körper: Wo pausierst du, was betonst du, wie setzt du Blick und Hände ein? Begründe zwei Entscheidungen.",
+				"model": "„Unsere Schule kann mehr:“ (Pause, Blick in die Runde) „ein Pausenhof zum Bewegen,“ (Hand zählt eins) „eine Mensa zum Wohlfühlen,“ (zwei) „Ausflüge zum Erinnern.“ (drei, lauter) „Wer, wenn nicht wir,“ (langsam, Blick in die Mitte) „soll dafür sorgen?“ (Pause) „Gebt mir eure Stimme.“ Die Pause nach „mehr“ weckt Spannung auf die Aufzählung. Die langsame rhetorische Frage gibt dem Publikum Zeit, die Antwort selbst zu denken.",
+				"criteria": [
+					"Pausen eingeplant",
+					"Blick und Gestik",
+					"Zwei Begründungen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Ein Redeschluss, drei Mittel",
+			"steps": [
+				{
+					"label": "Trikolon",
+					"text": "drei gleich gebaute Glieder",
+					"detail": "Gleicher Bau, steigende Lautstärke, die Hand zählt mit.",
+					"blocks": [
+						{
+							"text": "ein Pausenhof zum Bewegen",
+							"label": "eins",
+							"tone": "subject"
+						},
+						{
+							"text": "eine Mensa zum Wohlfühlen",
+							"label": "zwei",
+							"tone": "subject"
+						},
+						{
+							"text": "Ausflüge zum Erinnern",
+							"label": "drei, lauter",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Rhetorische Frage",
+					"text": "Antwort nahelegen",
+					"detail": "Langsam gesprochen und mit Blick ins Publikum. Die Antwort denkt jeder selbst: wir.",
+					"blocks": [
+						{
+							"text": "Wer, wenn nicht wir,",
+							"label": "langsam",
+							"tone": "predicate"
+						},
+						{
+							"text": "soll dafür sorgen?",
+							"label": "Pause danach",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Antithese",
+					"text": "Gegensatz zuspitzen",
+					"detail": "Der Gegensatz macht den Kern einprägsam: Taten statt Versprechen.",
+					"blocks": [
+						{
+							"text": "Nicht versprechen,",
+							"label": "These",
+							"tone": "detail"
+						},
+						{
+							"text": "sondern machen.",
+							"label": "Gegensatz",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Ja, also, ich würde vielleicht sagen …“",
+						"label": "Entwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Trage deinen Redeschluss zweimal vor: einmal abgelesen, einmal frei mit Pausen und Blickkontakt. Lass die Zuhörenden vergleichen, welche Fassung überzeugender wirkt."
+	},
+	{
+		"id": "d10-sach-beziehungsebene",
+		"stage": "sprechen",
+		"title": "Sach- und Beziehungsebene unterscheiden",
+		"skill": "Erkläre mit einem Kommunikationsmodell, warum ein Gespräch misslingt, und behebe das Verstehensproblem.",
+		"bindings": [
+			"1.3",
+			"4.1"
+		],
+		"paragraphs": [
+			"Paul Watzlawick beschreibt, dass jede Äußerung einen Inhaltsaspekt und einen Beziehungsaspekt hat. Auf der Sachebene geht es um Informationen, auf der Beziehungsebene darum, wie die Gesprächspartner zueinander stehen: Wer gibt hier Anweisungen? Wird der andere ernst genommen? Friedemann Schulz von Thun hat dieses Modell zum Kommunikationsquadrat mit vier Seiten erweitert. Für die Analyse reicht oft die Frage: Wird auf der Sachebene gesprochen, aber auf der Beziehungsebene gehört?",
+			"Beispiel: In der Projektgruppe sagt Lea: „Die Folien sind immer noch nicht fertig.“ Auf der Sachebene ist das eine Information. Tim hört auf der Beziehungsebene einen Vorwurf („Du bist unzuverlässig“) und antwortet gereizt. Das Gespräch kippt, weil beide auf verschiedenen Ebenen sprechen. Eine Lösung ist die Metakommunikation, also das Sprechen über das Gespräch: „Meinst du das als Vorwurf? Ich habe das so verstanden.“ Auch Ich-Botschaften helfen: „Ich mache mir Sorgen, weil wir morgen präsentieren.“"
+		],
+		"material": "Gespräch in einer Projektgruppe am Abend vor der Präsentation (Chat):\nLea: Die Folien sind immer noch nicht fertig.\nTim: Toll, dass du immer alles kontrollieren musst.\nLea: Ich hab doch nur gesagt, dass sie nicht fertig sind?!\nTim: Ja klar. Mach sie doch selbst, wenn ich alles falsch mache.\nNoah: Leute, wir präsentieren morgen um acht.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Jede Äußerung hat eine Sach- und eine Beziehungsebene. Misslingt ein Gespräch, hilft Metakommunikation: Ihr sprecht darüber, wie eine Äußerung gemeint und verstanden wurde.",
+		"lehrplan": "D10 · 1.3 / 4.1",
+		"check": {
+			"wrong": "Lauter wiederholen, was man gemeint hat",
+			"explanation": "Wiederholen klärt die Sache, aber nicht die Beziehung. Metakommunikation spricht das Missverständnis auf der Beziehungsebene direkt an."
+		},
+		"cases": [
+			{
+				"prompt": "Auf welcher Ebene hört Tim Leas ersten Satz?",
+				"options": [
+					"Auf der Beziehungsebene: Er hört den Vorwurf, unzuverlässig zu sein.",
+					"Auf der Sachebene: Er nimmt die Information über die Folien auf.",
+					"Auf keiner Ebene: Er hat den Satz überlesen."
+				],
+				"answer": "Auf der Beziehungsebene: Er hört den Vorwurf, unzuverlässig zu sein.",
+				"feedback": "Tims Antwort („immer alles kontrollieren“) zeigt, dass er Leas Satz als Urteil über sich versteht."
+			},
+			{
+				"prompt": "Welche Antwort von Lea könnte das Gespräch retten?",
+				"options": [
+					"„Ich glaube, mein Satz kam wie ein Vorwurf an. So war er nicht gemeint. Ich bin nur nervös wegen morgen. Wie kann ich helfen?“",
+					"„Ich habe nur die Wahrheit gesagt.“",
+					"„Dann mache ich eben alles allein.“"
+				],
+				"answer": "„Ich glaube, mein Satz kam wie ein Vorwurf an. So war er nicht gemeint. Ich bin nur nervös wegen morgen. Wie kann ich helfen?“",
+				"feedback": "Lea spricht über das Missverständnis (Metakommunikation), sendet eine Ich-Botschaft und bietet Hilfe an."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erkläre mithilfe von Sach- und Beziehungsebene, warum das Chatgespräch misslingt. Beziehe dich auf zwei Äußerungen.",
+				"model": "Lea meint ihren ersten Satz auf der Sachebene: Die Folien sind noch nicht fertig. Tim hört ihn auf der Beziehungsebene als Vorwurf, dass er unzuverlässig sei, und antwortet mit einem Gegenvorwurf („immer alles kontrollieren“). Lea verteidigt sich auf der Sachebene („nur gesagt“), Tim bleibt auf der Beziehungsebene („wenn ich alles falsch mache“). Weil beide auf verschiedenen Ebenen sprechen, eskaliert der Streit.",
+				"criteria": [
+					"Beide Ebenen erklärt",
+					"Zwei Äußerungen belegt",
+					"Ursache der Eskalation"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe den Chat ab Leas erster Nachricht so neu, dass das Missverständnis gar nicht entsteht oder durch Metakommunikation geklärt wird. Erkläre danach, welche Mittel du eingesetzt hast.",
+				"model": "Lea: Ich bin etwas nervös wegen morgen. Die Folien sind noch nicht fertig. Brauchst du Hilfe bei den letzten zwei? Tim: Danke, Folie 5 wäre super. Ich hänge an der Grafik. Lea: Mach ich. Erklärung: Lea beginnt mit einer Ich-Botschaft und macht so klar, dass es um ihre Sorge geht und nicht um Tims Zuverlässigkeit. Das Hilfsangebot zeigt auf der Beziehungsebene Wertschätzung. Falls Tim den Satz doch als Vorwurf versteht, könnte Lea nachfragen: „Kam das wie ein Vorwurf an?“",
+				"criteria": [
+					"Ich-Botschaft",
+					"Beziehungsebene geklärt",
+					"Mittel erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Ein Satz, zwei Ebenen",
+			"steps": [
+				{
+					"label": "Sachebene",
+					"text": "was Lea meint",
+					"detail": "Lea will informieren: Die Folien sind noch nicht fertig.",
+					"blocks": [
+						{
+							"text": "Folien noch nicht fertig",
+							"label": "Sachebene",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Beziehungsebene",
+					"text": "was Tim hört",
+					"detail": "Tim hört ein Urteil über sich: Du bist unzuverlässig. Er antwortet mit einem Gegenvorwurf.",
+					"blocks": [
+						{
+							"text": "„Du bist unzuverlässig.“",
+							"label": "gehört",
+							"tone": "detail"
+						},
+						{
+							"text": "„immer alles kontrollieren“",
+							"label": "Gegenvorwurf",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Metakommunikation",
+					"text": "über das Gespräch sprechen",
+					"detail": "Noah oder Lea spricht aus, wie der Satz gemeint war. Das Gespräch kehrt zur Sache zurück.",
+					"blocks": [
+						{
+							"text": "„Kam das wie ein Vorwurf an?“",
+							"label": "Klärung",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Ich bin nur nervös.“",
+							"label": "Ich-Botschaft",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„Die Folien sind immer noch nicht fertig.“",
+						"label": "Äußerung",
+						"tone": "subject"
+					}
+				]
+			},
+			"constellation": {
+				"figures": [
+					"Lea",
+					"Tim",
+					"Beziehung",
+					"Sache"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 3,
+						"label": "meint"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "hört"
+					},
+					{
+						"from": 0,
+						"to": 1,
+						"label": "klären"
+					}
+				]
+			}
+		},
+		"extension": "Beobachte ein Gespräch in einer Fernsehsendung oder einer Gruppenarbeit und notiere eine Stelle, an der Sach- und Beziehungsebene auseinanderfallen. Stelle sie der Klasse vor."
+	},
+	{
+		"id": "d10-unfaire-kommunikation",
+		"stage": "sprechen",
+		"title": "Unfaire Strategien erkennen und fair antworten",
+		"skill": "Erkenne persönliche Angriffe, Strohmann und Übertreibung, auch in Talkshows und Kommentarspalten, und antworte sachlich.",
+		"bindings": [
+			"1.3",
+			"4.1"
+		],
+		"paragraphs": [
+			"Kommunikative Fairness heißt: Du greifst Argumente an, nicht Personen; du gibst die Gegenposition so wieder, wie sie gemeint ist; du lässt ausreden und bleibst bei der Wahrheit. Unfaire Strategien verletzen diese Gebote. Beim persönlichen Angriff wird die Person abgewertet statt ihres Arguments („Du bist doch erst fünfzehn“). Beim Strohmann wird die Gegenposition verzerrt, um sie leichter zu widerlegen. Weitere Strategien sind Unterstellungen, Übertreibungen und das Unterbrechen.",
+			"In der medialen Öffentlichkeit, etwa in Talkshows oder Kommentarspalten, wirken solche Strategien besonders stark, weil Zuspitzung Aufmerksamkeit bringt. Beispiel: Eine Schülerin fordert mehr Fahrradwege. Ein Kommentar antwortet: „Die wollen also alle Autos verbieten!“ Das ist ein Strohmann. Eine faire Antwort benennt die Strategie ruhig und kehrt zur Sache zurück: „Ich habe nicht gefordert, Autos zu verbieten. Ich schlage sichere Radwege an zwei Straßen vor.“"
+		],
+		"material": "Ausschnitt aus einer Diskussionssendung zum Thema „Wahlrecht ab 16 bei Bundestagswahlen?“:\nModeratorin: Frau Kaya, Sie sind dafür. Warum?\nSchülerin Kaya: Viele Entscheidungen betreffen uns am längsten, zum Beispiel beim Klimaschutz.\nPolitiker B: Mit sechzehn weiß man doch noch gar nicht, was man will. Sie können ja nicht einmal einen Mietvertrag unterschreiben.\nSchülerin Kaya: Darf ich ausreden …\nPolitiker B: Sie wollen also, dass Kinder über Steuern entscheiden! Das ist absurd.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Fair ist, wer Argumente statt Personen angreift und die Gegenposition richtig wiedergibt. Unfaire Strategien benennst du ruhig und kehrst zur Sache zurück.",
+		"lehrplan": "D10 · 1.3 / 4.1",
+		"check": {
+			"wrong": "Ein Autoritätsargument",
+			"explanation": "Beim Strohmann wird die Gegenposition verzerrt, hier von „Wahlrecht ab 16“ zu „Kinder entscheiden über Steuern“, damit sie leichter zu widerlegen ist."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Strategie nutzt Politiker B in seinem ersten Beitrag?",
+				"options": [
+					"Einen persönlichen Angriff: Er spricht der Schülerin wegen ihres Alters die Urteilskraft ab.",
+					"Ein Faktenargument mit überprüfbaren Zahlen",
+					"Eine faire Einräumung"
+				],
+				"answer": "Einen persönlichen Angriff: Er spricht der Schülerin wegen ihres Alters die Urteilskraft ab.",
+				"feedback": "Er geht nicht auf ihr Argument zum Klimaschutz ein, sondern wertet die Person ab."
+			},
+			{
+				"prompt": "Welche Antwort von Frau Kaya ist fair und wirksam?",
+				"options": [
+					"„Ich habe nicht von Kindern gesprochen, sondern von Sechzehnjährigen. Und mein Argument war: Wir tragen die Folgen am längsten.“",
+					"„Sie sind doch nur gegen uns, weil Sie alt sind.“",
+					"Sie schweigt und lässt den Satz stehen."
+				],
+				"answer": "„Ich habe nicht von Kindern gesprochen, sondern von Sechzehnjährigen. Und mein Argument war: Wir tragen die Folgen am längsten.“",
+				"feedback": "Sie korrigiert den Strohmann ruhig und kehrt zu ihrem Argument zurück, ohne selbst persönlich zu werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Benenne die zwei unfairen Strategien von Politiker B und erkläre jeweils, gegen welches Gebot der Fairness sie verstoßen.",
+				"model": "Im ersten Beitrag greift Politiker B die Person an: Er spricht Frau Kaya wegen ihres Alters die Urteilskraft ab, statt auf ihr Argument zum Klimaschutz einzugehen. Damit verstößt er gegen das Gebot, Argumente statt Personen anzugreifen. Im zweiten Beitrag unterbricht er sie und baut einen Strohmann: Aus „Wahlrecht ab 16“ macht er „Kinder entscheiden über Steuern“. Das verstößt gegen das Gebot, die Gegenposition richtig wiederzugeben.",
+				"criteria": [
+					"Persönlicher Angriff erkannt",
+					"Strohmann erkannt",
+					"Verstoß jeweils erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere für Politiker B einen fairen Gegenbeitrag, der bei seiner Position bleibt. Erkläre, warum er fair ist und trotzdem überzeugen kann.",
+				"model": "„Frau Kaya, Ihr Argument ist ernst zu nehmen: Junge Menschen leben am längsten mit den Folgen. Ich bleibe trotzdem skeptisch, denn bei anderen Rechten wie dem Abschluss eines Mietvertrags gilt die Volljährigkeit; Rechte und Pflichten sollten zusammenpassen.“ Der Beitrag gibt das Gegenargument richtig wieder und würdigt es. Er greift nicht die Person an, sondern stellt ein eigenes Argument dagegen. Das wirkt souverän und lädt zu einer sachlichen Antwort ein.",
+				"criteria": [
+					"Gegenposition korrekt wiedergegeben",
+					"Eigenes Argument statt Angriff",
+					"Fairness begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Strategien, eine Diskussion",
+			"steps": [
+				{
+					"label": "Persönlicher Angriff",
+					"text": "Person statt Argument",
+					"detail": "„Mit sechzehn weiß man doch noch gar nicht, was man will.“ Das Argument zum Klimaschutz bleibt unbeantwortet.",
+					"blocks": [
+						{
+							"text": "„Mit sechzehn weiß man nicht …“",
+							"label": "Angriff",
+							"tone": "detail"
+						},
+						{
+							"text": "Argument übergangen",
+							"label": "Folge",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Strohmann",
+					"text": "Position verzerren",
+					"detail": "Aus „Wahlrecht ab 16“ wird „Kinder entscheiden über Steuern“. Die verzerrte Position ist leicht zu widerlegen.",
+					"blocks": [
+						{
+							"text": "Wahlrecht ab 16",
+							"label": "gesagt",
+							"tone": "subject"
+						},
+						{
+							"text": "„Kinder über Steuern“",
+							"label": "verzerrt",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Faire Antwort",
+					"text": "benennen, zurückkehren",
+					"detail": "Die Strategie wird ruhig benannt, dann geht es um das eigentliche Argument.",
+					"blocks": [
+						{
+							"text": "„Ich sprach von Sechzehnjährigen.“",
+							"label": "richtigstellen",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Wir tragen die Folgen am längsten.“",
+							"label": "zur Sache",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wahlrecht ab 16 bei Bundestagswahlen?",
+						"label": "Streitfrage",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Sieh dir zehn Minuten einer politischen Diskussionssendung an und führe eine Strichliste: Wie oft wird unterbrochen, persönlich angegriffen oder ein Strohmann gebaut? Besprecht in der Klasse, wie das auf euch wirkt."
+	},
+	{
+		"id": "d10-diskussion-leiten",
+		"stage": "sprechen",
+		"title": "Eine Diskussion vorbereiten, leiten und auswerten",
+		"skill": "Plane eine Diskussionsrunde im Team, leite sie demokratisch, greife Argumente auf und fasse die Ergebnisse zusammen.",
+		"bindings": ["1.2", "1.3", "3.1"],
+		"paragraphs": [
+			"Eine Diskussionsrunde wird vorbereitet: Ihr klärt die Streitfrage, verteilt Rollen (Moderation, Teilnehmende mit Positionen, Protokoll) und legt Regeln fest, etwa Redezeit und Reihenfolge. Die Teilnehmenden sammeln vorab Argumente und mögliche Einwände. Wer seinen Standpunkt überzeugend darstellen will, nimmt Einräumungen vor: „Es stimmt, dass …, aber …“. Eine Einräumung zeigt, dass man die Gegenseite ernst nimmt, und macht die eigene Position glaubwürdiger.",
+			"Die Moderation eröffnet mit der Streitfrage, erteilt das Wort, greift Argumente auf („Herr Lang hat das Kostenargument genannt. Was sagen Sie dazu, Frau Ilić?“), fragt gezielt nach, wenn etwas unklar ist, und achtet auf faire Redeanteile. Am Ende fasst sie die Ergebnisse zusammen: Wo herrscht Einigkeit, wo bleibt Dissens, welche Fragen sind offen? So wird eine Diskussion im Sinne einer demokratischen Gesprächskultur durchgeführt und ausgewertet."
+		],
+		"material": "Notizen der Moderatorin Sophie zur Diskussion „Sollen Handys an unserer Schule im Unterricht erlaubt sein?“:\nTeilnehmende: Ben (dafür), Mara (dagegen), Herr Ott (Lehrer, unentschieden)\nBen: Recherche im Unterricht, Vokabel-Apps, in der Arbeitswelt üblich.\nMara: Ablenkung durch Nachrichten, Ungleichheit, weil nicht alle ein neues Gerät haben.\nHerr Ott: Tablets der Schule könnten helfen, aber nur mit klaren Regeln.\nVerlauf: Ben sprach 7 Minuten, Mara 2, Herr Ott 1.",
+		"materialLabel": "Übungsmaterial",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Die Moderation eröffnet mit der Streitfrage, greift Argumente auf, fragt nach, achtet auf faire Redeanteile und fasst Einigkeit, Dissens und offene Fragen zusammen.",
+		"lehrplan": "D10 · 1.2 / 1.3 / 3.1",
+		"check": {
+			"wrong": "Die Moderation entscheidet am Ende, wer recht hat.",
+			"explanation": "Die Moderation leitet und bündelt, sie entscheidet nicht. Ihre Zusammenfassung zeigt Einigkeit, Dissens und offene Fragen."
+		},
+		"cases": [
+			{
+				"prompt": "Ben hat sieben Minuten gesprochen, Mara zwei. Was tut Sophie als Moderatorin?",
+				"options": [
+					"Sie bedankt sich bei Ben und gibt Mara das Wort mit einer Frage zu seinem Argument.",
+					"Sie lässt Ben weiterreden, weil er die meisten Argumente hat.",
+					"Sie bricht die Diskussion ab."
+				],
+				"answer": "Sie bedankt sich bei Ben und gibt Mara das Wort mit einer Frage zu seinem Argument.",
+				"feedback": "Faire Redeanteile gehören zur demokratischen Gesprächskultur. Eine Frage zu Bens Argument verknüpft die Beiträge."
+			},
+			{
+				"prompt": "Welche Äußerung von Mara enthält eine Einräumung?",
+				"options": [
+					"„Es stimmt, dass Vokabel-Apps helfen können. Aber Nachrichten lenken so stark ab, dass der Nutzen verloren geht.“",
+					"„Handys sind schlecht, Punkt.“",
+					"„Ben hat ja keine Ahnung.“"
+				],
+				"answer": "„Es stimmt, dass Vokabel-Apps helfen können. Aber Nachrichten lenken so stark ab, dass der Nutzen verloren geht.“",
+				"feedback": "Mara erkennt ein Argument Bens an und setzt ihr eigenes dagegen. Das wirkt fair und überzeugend."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Sophies Eröffnung der Diskussion: Nenne die Streitfrage, stelle die Teilnehmenden vor und erkläre zwei Gesprächsregeln.",
+				"model": "Herzlich willkommen zu unserer Diskussion: Sollen Handys an unserer Schule im Unterricht erlaubt sein? Ben spricht sich dafür aus, Mara dagegen, und Herr Ott bringt die Sicht einer Lehrkraft ein. Zwei Regeln: Jeder Beitrag dauert höchstens eine Minute, und wer auf einen Vorredner antwortet, gibt zuerst kurz dessen Argument wieder. Ben, warum sind Sie dafür?",
+				"criteria": [
+					"Streitfrage genannt",
+					"Rollen vorgestellt",
+					"Zwei Regeln"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe Sophies Schlusszusammenfassung auf Grundlage ihrer Notizen. Benenne Einigkeit, Dissens und eine offene Frage, ohne selbst Stellung zu nehmen.",
+				"model": "Ich fasse zusammen: Einig sind sich alle, dass digitale Geräte beim Recherchieren und beim Vokabellernen helfen können. Uneinig bleiben Ben und Mara darüber, ob dieser Nutzen die Ablenkung durch Nachrichten überwiegt; Mara weist außerdem auf die ungleiche Ausstattung hin. Herr Ott schlägt Schulgeräte mit klaren Regeln vor. Offen ist, welche Regeln das sein könnten und wer sie festlegt. Diese Frage nehmen wir in die nächste Sitzung des Schulforums mit.",
+				"criteria": [
+					"Einigkeit benannt",
+					"Dissens benannt",
+					"Neutral und mit offener Frage"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Der Ablauf einer Diskussionsrunde",
+			"steps": [
+				{
+					"label": "Vorbereiten",
+					"text": "Frage, Rollen, Regeln",
+					"detail": "Im Team werden Streitfrage, Rollen und Regeln festgelegt und Argumente gesammelt.",
+					"blocks": [
+						{
+							"text": "Handys im Unterricht?",
+							"label": "Streitfrage",
+							"tone": "subject"
+						},
+						{
+							"text": "Moderation, Positionen, Protokoll",
+							"label": "Rollen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Leiten",
+					"text": "aufgreifen, nachfragen",
+					"detail": "Die Moderation verknüpft Beiträge, fragt nach und achtet auf faire Redeanteile.",
+					"blocks": [
+						{
+							"text": "„Ben nannte die Apps. Mara?“",
+							"label": "aufgreifen",
+							"tone": "predicate"
+						},
+						{
+							"text": "7 · 2 · 1 Minuten",
+							"label": "Redeanteile prüfen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Auswerten",
+					"text": "zusammenfassen",
+					"detail": "Einigkeit, Dissens und offene Fragen werden neutral gebündelt und protokolliert.",
+					"blocks": [
+						{
+							"text": "Apps helfen",
+							"label": "Einigkeit",
+							"tone": "subject"
+						},
+						{
+							"text": "Nutzen oder Ablenkung?",
+							"label": "Dissens",
+							"tone": "detail"
+						},
+						{
+							"text": "Welche Regeln?",
+							"label": "offen",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Eine Diskussionsrunde in der Klasse",
+						"label": "Vorhaben",
+						"tone": "subject"
+					}
+				]
+			},
+			"timeline": {
+				"points": [
+					"Vorbereiten",
+					"Eröffnen",
+					"Leiten",
+					"Zusammenfassen",
+					"Protokollieren"
+				],
+				"active": [
+					0,
+					2,
+					3
+				]
+			}
+		},
+		"extension": "Führt die Diskussion zur Handyfrage oder zu einer eigenen Streitfrage in der Klasse durch. Wechselt die Rollen, und eine Person schreibt ein Ergebnisprotokoll."
+	},
+	{
+		"id": "d10-szenisch-interpretieren",
+		"stage": "sprechen",
+		"title": "Szenische Verfahren für die Interpretation nutzen",
+		"skill": "Deute eine Szene mit Standbild, Rollenbiografie und Hilfs-Ich und begründe deine Gestaltung am Text.",
+		"bindings": [
+			"1.4",
+			"2.2"
+		],
+		"paragraphs": [
+			"Szenische Verfahren machen eine Deutung sichtbar und überprüfbar. Im Standbild stellen Spielende eine Situation ohne Bewegung dar: Abstand, Blickrichtung und Haltung zeigen Beziehungen. In einer Rollenbiografie schreibt man in der Ich-Form, was eine Figur denkt und will. Beim Hilfs-Ich tritt jemand hinter eine Figur und spricht aus, was sie in diesem Moment denkt, aber nicht sagt.",
+			"Beispiel Ringparabel: Saladin fragt Nathan, welche Religion die wahre sei; er will ihn in eine Falle locken. In einem Standbild sitzt Saladin erhöht, Nathan steht mit etwas Abstand, den Blick gesenkt. Das Hilfs-Ich hinter Nathan sagt: „Antworte ich falsch, beleidige ich ihn oder meinen Glauben.“ So wird sichtbar, warum Nathan mit einem „Märchen“ antwortet. Mit Medien kannst du die Varianten festhalten: Fotos von zwei Standbildern lassen sich vergleichen und am Text prüfen."
+		],
+		"material": "Ausgangslage im Dritten Aufzug von „Nathan der Weise“: Sultan Saladin braucht Geld und lässt den reichen Kaufmann Nathan rufen. Statt ihn um ein Darlehen zu bitten, stellt er ihm die Frage, welcher Glaube, Judentum, Christentum oder Islam, der wahre sei. Nathan bittet um einen Moment Bedenkzeit. Dann antwortet er mit einer Geschichte von einem Vater, drei Söhnen und einem Ring.",
+		"materialLabel": "Übungsmaterial · nach Lessing",
+		"sourceIds": [
+			"lessing",
+			"lehrplan"
+		],
+		"takeaway": "Standbild, Rollenbiografie und Hilfs-Ich machen Beziehungen und Gedanken sichtbar. Jede szenische Entscheidung begründest du am Text.",
+		"lehrplan": "D10 · 1.4 / 2.2",
+		"check": {
+			"wrong": "Eine Inhaltsangabe der Szene",
+			"explanation": "Das Hilfs-Ich spricht aus, was eine Figur denkt, aber nicht sagt. So wird ihr inneres Erleben deutbar."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Standbild passt zum Beginn der Szene, in dem Saladin die Fangfrage stellt?",
+				"options": [
+					"Saladin erhöht und Nathan zugewandt, Nathan mit Abstand und gesenktem Blick",
+					"Beide umarmen sich lachend.",
+					"Nathan sitzt erhöht, Saladin kniet vor ihm."
+				],
+				"answer": "Saladin erhöht und Nathan zugewandt, Nathan mit Abstand und gesenktem Blick",
+				"feedback": "Das Standbild zeigt Saladins Macht und Nathans vorsichtige Lage. Die Umarmung passt zum Ende der Szene, nicht zum Anfang."
+			},
+			{
+				"prompt": "Was könnte ein Hilfs-Ich hinter Saladin sagen, während Nathan die Parabel erzählt?",
+				"options": [
+					"„Er weicht mir aus. Oder will er mir etwas zeigen, das ich noch nicht sehe?“",
+					"„Saladin ist der Sultan.“",
+					"„Die Szene spielt in Jerusalem.“"
+				],
+				"answer": "„Er weicht mir aus. Oder will er mir etwas zeigen, das ich noch nicht sehe?“",
+				"feedback": "Das Hilfs-Ich formuliert Gedanken und Gefühle. Sachinformationen gehören nicht dazu."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe ein Standbild für den Moment, in dem Saladin seine Frage stellt. Erkläre Abstand, Blick und Haltung beider Figuren.",
+				"model": "Saladin steht leicht erhöht auf einer Stufe, die Arme verschränkt, und blickt Nathan direkt an. Nathan steht zwei Schritte entfernt, den Kopf leicht gesenkt, die Hände vor dem Körper. Die Erhöhung zeigt Saladins Macht, der direkte Blick seine prüfende Absicht. Der Abstand und der gesenkte Blick zeigen, dass Nathan die Gefahr der Frage erkennt und vorsichtig ist.",
+				"criteria": [
+					"Abstand beschrieben",
+					"Blick und Haltung",
+					"Deutung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine kurze Rollenbiografie in der Ich-Form für Nathan in dem Moment, in dem er um Bedenkzeit bittet. Erkläre danach, was das Verfahren über die Szene zeigt.",
+				"model": "Ich bin Nathan, ein Kaufmann in Jerusalem. Der Sultan hat mich nicht wegen Geld gerufen, wie ich dachte, sondern um mich zu prüfen. Sage ich, mein Glaube sei der wahre, beleidige ich ihn. Sage ich, seiner sei es, verleugne ich mich. Ich brauche eine Antwort, die keinem Glauben das Recht abspricht. Vielleicht eine Geschichte. Erklärung: Die Rollenbiografie zeigt, dass Nathans Märchen keine Ausflucht ist, sondern eine kluge Antwort auf eine gefährliche Lage.",
+				"criteria": [
+					"Ich-Form",
+					"Gedanken und Ziel der Figur",
+					"Ertrag für die Deutung"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Ein Standbild zur Fangfrage",
+			"steps": [
+				{
+					"label": "Macht",
+					"text": "Saladin fragt",
+					"detail": "Saladin stellt die Frage von oben herab. Das Standbild zeigt Erhöhung und direkten Blick.",
+					"blocks": [
+						{
+							"text": "erhöht, Arme verschränkt",
+							"label": "Haltung Saladin",
+							"tone": "subject"
+						},
+						{
+							"text": "Welcher Glaube ist wahr?",
+							"label": "Frage",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Vorsicht",
+					"text": "Nathan zögert",
+					"detail": "Nathan hält Abstand und senkt den Blick. Das Hilfs-Ich spricht seine Sorge aus.",
+					"blocks": [
+						{
+							"text": "Abstand, Blick gesenkt",
+							"label": "Haltung Nathan",
+							"tone": "detail"
+						},
+						{
+							"text": "„Jede Antwort ist gefährlich.“",
+							"label": "Hilfs-Ich",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Antwort",
+					"text": "eine Geschichte",
+					"detail": "Nathan wendet sich mit der Parabel an Saladin. Die Beziehung verändert sich von Prüfung zu Gespräch.",
+					"blocks": [
+						{
+							"text": "Vater, drei Söhne, ein Ring",
+							"label": "Parabel",
+							"tone": "subject"
+						},
+						{
+							"text": "Prüfung wird Gespräch",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Saladin lässt Nathan rufen.",
+						"label": "Situation",
+						"tone": "subject"
+					}
+				]
+			},
+			"constellation": {
+				"figures": [
+					"Saladin",
+					"Nathan",
+					"Hilfs-Ich",
+					"Parabel"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Fangfrage"
+					},
+					{
+						"from": 2,
+						"to": 1,
+						"label": "spricht Gedanken"
+					},
+					{
+						"from": 1,
+						"to": 3,
+						"label": "antwortet mit"
+					}
+				]
+			}
+		},
+		"extension": "Stellt in der Klasse zwei Standbilder zur Szene, fotografiert sie und vergleicht: Welche Deutung zeigt jedes Bild, und welches lässt sich besser am Text belegen?"
+	}
+]
