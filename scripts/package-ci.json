@@ -115,6 +115,7 @@
   "mathematik-gymnasium-7": {"cellChecks": ["validate-cell"]},
   "mathematik-gymnasium-8": {"cellChecks": ["validate-migration"]},
   "mathematik-gymnasium-9": {"cellChecks": ["validate-migration"]},
+  "mathematik-gymnasium-10": {"appChecks": ["check-curriculum", "verify-browser"], "cellChecks": ["validate-migration"], "dependsOn": ["mathematik-gymnasium-9"]},
   "mathematik-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"]},
   "mathematik-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"]},
   "mathematik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"]},
