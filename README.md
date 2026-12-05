@@ -150,6 +150,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Grade 7 Natur und Technik, Bavarian Mittelschule (R7 and M7) | [nt-mittelschule-7/](nt-mittelschule-7/) | https://academy.zam-os.org/nt-mittelschule-7/ | `zam-academy:nt-mittelschule-7` |
 | Natur und Technik 8 Mittelschule (LehrplanPLUS Bayern, R8 und M8) | [`nt-mittelschule-8/`](nt-mittelschule-8/) | Built by Pages on merge | `zam-academy:nt-mittelschule-8` |
 | Natur und Technik 9 Mittelschule (LehrplanPLUS Bayern, R9 und M9) | [`nt-mittelschule-9/`](nt-mittelschule-9/) | Built by Pages on merge | `zam-academy:nt-mittelschule-9` |
+| Natur und Technik 10 Mittelschule (LehrplanPLUS Bayern, M10) | [`nt-mittelschule-10/`](nt-mittelschule-10/) | Built by Pages on merge | `zam-academy:nt-mittelschule-10` |
 | Informatik 6 Gymnasium (LehrplanPLUS Bayern, Natur und Technik 6 Schwerpunkt Informatik) | [`informatik-gymnasium-6/`](informatik-gymnasium-6/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-6` |
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Grade 10 Computer Science (Bavarian Gymnasium, NTG) | [`informatik-gymnasium-10/`](informatik-gymnasium-10/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-10` |
@@ -276,6 +277,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Grade 7 Natur und Technik: cd nt-mittelschule-7 (dev server on :5264)
 # Natur und Technik 8 Mittelschule: cd nt-mittelschule-8 (dev server on :5312)
 # Natur und Technik 9 Mittelschule: cd nt-mittelschule-9 (dev server on :5330)
+# Natur und Technik 10 Mittelschule: cd nt-mittelschule-10 (dev server on :5344)
 # Wirtschaft und Beruf 7 Mittelschule: cd wirtschaft-mittelschule-7 (dev server on :5278)
 # Wirtschaft und Beruf 8 Mittelschule: cd wirtschaft-mittelschule-8 (dev server on :5304)
 # Wirtschaft und Beruf 9 Mittelschule: cd wirtschaft-mittelschule-9 (dev server on :5340)
