@@ -99,6 +99,7 @@
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "informatik-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-realschule-10": {
     "cellChecks": ["validate-cell"],
     "cellInputs": ["algorithmen/cell.json", "datennetze/cell.json", "sql/cell.json", "uml/cell.json"]
@@ -155,6 +156,7 @@
   "wirtschaft-mittelschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "wirtschaft-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-recht-gymnasium-8": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-9": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-10": {"cellChecks": ["validate-migration"]},

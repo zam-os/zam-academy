@@ -3233,6 +3233,25 @@
       "desc": "12 Lektionen für R9 und M9 mit dreiteiligen Entdeckerbildern und Live-SVG-Werkstätten: lokale Netzwerke (Router, Switch, Accesspoint), IP-Adressen ohne Subnetz, vermeintliche Anonymität, DNS/HTTP/HTTPS, Tabellenfunktionen (SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL, WENN) und Diagramme sowie Objekte, Variablen, Teilmethoden und Spieltests. Zwei Aufgabenniveaus und 36 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "informatik-mittelschule-10",
+      "app": "informatik-mittelschule-10",
+      "version": "0.0",
+      "title": "Informatik 10",
+      "fach": "informatik",
+      "grade": 10,
+      "school": "mittelschule",
+      "zweige": "Mittlere-Reife-Klasse (M10)",
+      "lessons": 7,
+      "cards": 21,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Datenverarbeitung und Programmieren"
+      ],
+      "desc": "Sieben Lektionen für M10 rund um eine Schülerbücherei: ER-Diagramm, verknüpfte Tabellen in SQLite, Abfragen mit UND und ODER, Suchformulare und eine eigene Bücherei-Auskunft. Mit zwei Aufgabenniveaus und 21 ZAM-Karten."
+    },
+    {
       "id": "deutsch-gymnasium-7",
       "app": "deutsch-gymnasium-7",
       "version": "0.0",
@@ -3370,6 +3389,29 @@
         "Technikeinsatz und Qualitätskontrolle"
       ],
       "desc": "39 Lektionen (31 Regelklasse R9, 39 M-Zug M9) mit zwölf interaktiven Laboren, 39 dreiteiligen Entdeckerbildern, Fallwerkstätten, Rechenaufgaben auf zwei Niveaus und 78 verknüpften ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "wirtschaft-mittelschule-10",
+      "app": "wirtschaft-mittelschule-10",
+      "version": "0.0",
+      "title": "Wirtschaft und Beruf 10",
+      "fach": "wirtschaft",
+      "grade": 10,
+      "school": "mittelschule",
+      "zweige": "M-Zug (M10)",
+      "lessons": 22,
+      "cards": 44,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Projekt und Schülerfirma",
+        "Berufswahl, Wege nach dem mittleren Schulabschluss und Existenzgründung",
+        "Regionale Wirtschaft, Standort, Strukturwandel, Globalisierung, Innovation, GmbH und AG, Börse und Aktie",
+        "Bürgerliches und öffentliches Recht, Handlungsfreiheit, Gerichte und Vertragsfreiheit",
+        "Technische Innovation und Wirtschaft"
+      ],
+      "desc": "22 Lektionen für den M-Zug M10 mit fünf interaktiven Laboren, 22 dreiteiligen Entdeckerbildern, Fallwerkstätten, Rechenaufgaben auf zwei Niveaus und 44 verknüpften ZAM-Karten nach LehrplanPLUS Bayern. WiB 10 wird an der Mittelschule nur in der Mittlere-Reife-Klasse unterrichtet."
     },
     {
       "id": "latein-gymnasium-5",
