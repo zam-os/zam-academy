@@ -1,0 +1,861 @@
+[
+  {
+    "id": "pg10-politikzyklus",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 3 (HG, SG, NTG, MuG, WWG · SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Der Politikzyklus: Wie politische Lösungen und Mehrheiten entstehen",
+    "period": "LB 3 · Politische Institutionen in Deutschland",
+    "intro": "Politische Entscheidungen fallen nicht aus heiterem Himmel: Das Modell des Politikzyklus zeigt, wie aus einem gesellschaftlichen Problem ein Gesetz – und oft sofort neuer Reformbedarf – entsteht.",
+    "grundwissen": [
+      "Politikzyklus",
+      "Auseinandersetzung",
+      "Mehrheitsbildung",
+      "Evaluation / Rückkopplung"
+    ],
+    "paragraphs": [
+      "Ob Deutschlandticket, Schulbauprogramm oder Regeln für künstliche Intelligenz: Politische Prozesse verlaufen meist in wiederkehrenden Phasen, die Politikwissenschaftler im Modell des Politikzyklus beschreiben. Am Beginn steht immer die Problemwahrnehmung (Agenda-Setting): Bürgerinnen, Verbände, Medien oder Parteien machen auf einen Missstand aufmerksam, sodass er auf die politische Tagesordnung gelangt.",
+      "In der zweiten Phase – der Auseinandersetzung – ringen Regierung, Parlamentsfraktionen, Opposition, Interessenverbände und Medien um gegensätzliche Lösungsvorschläge. Weil verschiedene Gruppen unterschiedliche Kosten und Vorteile erwarten, müssen Mehrheiten oft mühsam organisiert werden. In der dritten Phase folgt die Entscheidung: Bundestag, Bundesrat oder Regierung fassen einen verbindlichen Beschluss.",
+      "Danach geht der Prozess weiter: In der vierten Phase – der Umsetzung (Implementation) – vollziehen Behörden, Kommunen oder Gerichte die neuen Regeln im Alltag. In der fünften Phase – der Bewertung (Evaluation) – wird geprüft, ob das Gesetz tatsächlich wirkt oder unerwünschte Nebenfolgen auslöst.",
+      "Aus dieser Bewertung entsteht häufig ein neues Problem – der Kreislauf beginnt von vorn. Das Modell macht sichtbar, dass Demokratie nicht einmalig „fertige“ Lösungen liefert, sondern auf ständiges Ringen um tragfähige Mehrheiten und Korrekturen angelegt ist."
+    ],
+    "takeaway": "Der Politikzyklus (Problem – Auseinandersetzung – Entscheidung – Umsetzung – Bewertung) zeigt Politik als fortlaufenden Prozess des Aushandelns und Überprüfens von Mehrheiten.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-lexikon",
+      "wiki-politikzyklus"
+    ],
+    "figures": [
+      "politikzyklusKreis"
+    ],
+    "lab": "politikzyklusLab",
+    "kriterien": {
+      "title": "Methode: Einen politischen Prozess mit dem Politikzyklus analysieren",
+      "steps": [
+        "Problemdefinition klären: Wer hat das Thema wie auf die politische Tagesordnung gesetzt?",
+        "Akteure und Interessen in der Auseinandersetzung erfassen (Regierung, Opposition, Verbände, Medien).",
+        "Entscheidungsweg und Kompromiss benennen: Wer hat wie Mehrheiten organisiert?",
+        "Umsetzung und Bewertung untersuchen: Welche Folgen zeigen sich in der Praxis, und welcher neue Handlungsbedarf entsteht?"
+      ]
+    },
+    "quiz": {
+      "question": "Warum endet der Politikzyklus im demokratischen Modell nicht einfach mit dem Beschluss eines Gesetzes?",
+      "answer": "Weil erst Umsetzung und Bewertung zeigen, ob die Maßnahme wirkt oder ob Nebenfolgen neue politische Anpassungen auslösen.",
+      "wrong": [
+        "Weil jedes Bundesgesetz automatisch nach zwölf Monaten ohne Abstimmung wieder verfällt.",
+        "Weil Gerichte nach der Umsetzung alle Parteiprogramme durch neue Volksabstimmungen ersetzen."
+      ],
+      "explanation": "Erst die Rückkopplung über Wirkungen und Kritik in Praxis, Medien und Verbänden macht Korrekturen und Lernprozesse in der Demokratie möglich."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein politisches Vorhaben durch den Politikzyklus verfolgen",
+      "instruction": "Bringe die fünf Stationen eines konkreten Bundesprogramms (hier: bezahlbares Nahverkehrsticket) in die richtige Reihenfolge des Politikzyklus.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Problem: Steigende Pendlerkosten und Verkehrsbelastung rücken durch Studien und Medienberichte in den Fokus.",
+          "target": 0,
+          "feedback": "Zuerst wird ein Missstand öffentlich benannt und auf die politische Tagesordnung gesetzt."
+        },
+        {
+          "text": "Auseinandersetzung: Bund, Länder, Verkehrsverbände und Opposition streiten über Preis, Finanzierung und Ausbau.",
+          "target": 1,
+          "feedback": "In dieser Phase prallen unterschiedliche Interessen aufeinander und suchen Verbündete."
+        },
+        {
+          "text": "Entscheidung: Bundestag und Bundesrat verabschieden Finanzierungsgesetz und bundesweite Preisregel.",
+          "target": 2,
+          "feedback": "Die demokratisch legitimierten Organe treffen eine verbindliche Regelung."
+        },
+        {
+          "text": "Umsetzung: Verkehrsunternehmen geben das Ticket aus, Landkreise passen digitale Systeme an.",
+          "target": 3,
+          "feedback": "Verwaltung und Betriebe setzen die beschlossene Politik im Alltag um."
+        },
+        {
+          "text": "Bewertung: Fahrgastzahlen steigen stark, doch ländliche Busverbindungen fehlen – neue Reformdebatte startet.",
+          "target": 4,
+          "feedback": "Die Evaluation deckt Lücken auf und stößt den nächsten Zyklus an."
+        }
+      ],
+      "conclusion": "Jede Phase erklärt, warum demokratische Entscheidungen Zeit brauchen und warum nach dem Gesetz die Debatte weitergeht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die fünf Phasen des Politikzyklus an einem selbst gewählten Beispiel aus Schule, Verkehr oder Digitalpolitik.",
+        "hints": [
+          "Gehe der Reihe nach von Problem und Auseinandersetzung bis Entscheidung, Umsetzung und Bewertung.",
+          "Nenne in der zweiten Phase mindestens zwei beteiligte Akteure mit unterschiedlichen Interessen."
+        ],
+        "model": "Beispiel längere Mensa-Öffnungszeiten oder digitales Schülerticket: In Phase 1 (Problem) weisen Schülerinnen und Eltern darauf hin, dass Nachmittagsunterricht längere Zeiten erfordert. In Phase 2 (Auseinandersetzung) verhandeln SMV, Elternbeirat, Schulleitung und Landkreis über Personal- und Buskosten. In Phase 3 (Entscheidung) beschließt der Kreistag bzw. das Schulgremium einen Kompromiss. In Phase 4 (Umsetzung) wird der neue Plan eingeführt. In Phase 5 (Bewertung) prüft eine Umfrage nach einem Halbjahr die Auslastung – und zeigt eventuellen Nachbesserungsbedarf.",
+        "criteria": [
+          "Alle fünf Phasen des Politikzyklus korrekt angewandt",
+          "Konkurrierende Akteure und Interessen sichtbar gemacht",
+          "Rückkopplung aus der Bewertung zum möglichen Neuansatz erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Manche Beobachter kritisieren politische Debatten als „endlosen Streit“. Erkläre mithilfe des Politikzyklus, warum sichtbare Auseinandersetzung und Nachsteuerung ein Qualitätsmerkmal der Demokratie sind.",
+        "hints": [
+          "Überlege, was fehlt, wenn Phase 2 (Auseinandersetzung) oder Phase 5 (Bewertung) unterdrückt wird.",
+          "Verknüpfe den Zyklus mit der Notwendigkeit, dauerhaft Mehrheiten zu organisieren."
+        ],
+        "model": "Ohne öffentliche Auseinandersetzung bleiben Probleme einzelner Gruppen unbemerkt und Fehlentscheidungen werden spät korrigiert. Im Politikzyklus sorgt die Phase der Auseinandersetzung dafür, dass Kosten, Nebenwirkungen und Alternativen früh auf den Tisch kommen und tragfähige Kompromisse entstehen. Die Phase der Bewertung stellt sicher, dass Gesetze nicht als starr gelten, sondern an veränderte Bedingungen angepasst werden können. Sichtbarer Konflikt ist daher kein Zeichen von Schwäche, sondern Ausdruck lebendiger demokratischer Kontrolle.",
+        "criteria": [
+          "Funktion von Auseinandersetzung für Kompromiss und Fehlervermeidung erklärt",
+          "Bedeutung der Evaluation für lernende Gesetzgebung benannt",
+          "Begründetes Urteil gegen vorschnelle Demokratieskepsis formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-verfassungsorgane-ueberblick",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 3 (HG, SG, NTG, MuG, WWG · SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Die fünf ständigen Verfassungsorgane der Bundesrepublik Deutschland",
+    "period": "LB 3 · Politische Institutionen in Deutschland",
+    "intro": "Bundestag, Bundesrat, Bundesregierung, Bundespräsident und Bundesverfassungsgericht bilden gemeinsam das institutionelle Gerüst unseres Bundesstaates – keines entscheidet allein.",
+    "grundwissen": [
+      "Verfassungsorgan",
+      "Bundestag",
+      "Bundesrat (Art. 50 GG)",
+      "Bundesverfassungsgericht (Art. 93 GG)"
+    ],
+    "paragraphs": [
+      "Das Grundgesetz verteilt die staatliche Gewalt auf fünf ständige Verfassungsorgane auf Bundesebene. Als einziges Bundesorgan wird der Deutsche Bundestag direkt vom Volk gewählt. Er beschließt Bundesgesetze, wählt die Bundeskanzlerin oder den Bundeskanzler, verabschiedet den Bundeshaushalt und kontrolliert die Regierung.",
+      "Über den Bundesrat wirken nach Art. 50 GG die 16 Bundesländer bei der Gesetzgebung und Verwaltung des Bundes sowie in Angelegenheiten der Europäischen Union mit. Seine Mitglieder werden nicht direkt gewählt, sondern von den Landesregierungen entsandt. Je nach Einwohnerzahl führt jedes Land drei bis sechs Stimmen, die nur einheitlich abgegeben werden dürfen.",
+      "Die Bundesregierung (Bundeskanzler und Bundesministerinnen und -minister) bildet die politische Führung der Exekutive: Sie entwickelt Gesetzesvorlagen, leitet die Bundesministerien und vertritt Deutschland außenpolitisch. Staatsoberhaupt ist der Bundespräsident: Er wird für fünf Jahre von der Bundesversammlung gewählt (Art. 54 GG), repräsentiert den Staat nach innen und außen, schlägt dem Bundestag den Kanzlerkandidaten vor und fertigt Gesetze aus.",
+      "Als Hüter der Verfassung wacht schließlich das Bundesverfassungsgericht in Karlsruhe (Art. 93 GG): Es prüft auf Antrag oder über Verfassungsbeschwerden von Bürgerinnen und Bürgern, ob Gesetze und staatliche Handlungen mit dem Grundgesetz vereinbar sind – und kann selbst Parlamentsgesetze für nichtig erklären."
+    ],
+    "takeaway": "Die fünf ständigen Verfassungsorgane (Bundestag, Bundesrat, Bundesregierung, Bundespräsident, Bundesverfassungsgericht) verbinden direkte Volksvertretung, Länderbeteiligung, Regierungsführung und Verfassungskontrolle.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg",
+      "gg-art50",
+      "gg-art54",
+      "gg-art93",
+      "bundestag-aufgaben",
+      "bundesrat",
+      "bundespraesident",
+      "wiki-verfassungsorgan",
+      "wiki-bundestag",
+      "wiki-bundesrat",
+      "wiki-bundespraesident",
+      "wiki-bverfg"
+    ],
+    "figures": [
+      "verfassungsorganeNetz"
+    ],
+    "quiz": {
+      "question": "Welches der fünf ständigen Verfassungsorgane wird unmittelbar von den Bürgerinnen und Bürgern gewählt?",
+      "answer": "Der Deutsche Bundestag.",
+      "wrong": [
+        "Der Bundesrat als Vertretung der Landesregierungen.",
+        "Das Bundesverfassungsgericht in Karlsruhe."
+      ],
+      "explanation": "Allein der Bundestag erhält eine direkte demokratische Wahllegitimation durch das Volk; alle übrigen Organe werden mittelbar über Bundestag, Länder oder Bundesversammlung legitimiert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stationenarbeit: Aufgaben den fünf Verfassungsorganen zuordnen",
+      "instruction": "Ordne fünf zentrale Aufgaben aus dem Grundgesetz dem jeweils zuständigen Verfassungsorgan zu.",
+      "categories": [
+        "Bundestag",
+        "Bundesrat",
+        "Bundesregierung",
+        "Bundespräsident",
+        "Bundesverfassungsgericht"
+      ],
+      "entries": [
+        {
+          "text": "Beschließt Bundeshaushalt und Gesetze und wählt die Bundeskanzlerin bzw. den Bundeskanzler",
+          "target": 0,
+          "feedback": "Budgetrecht, Gesetzgebung und Kanzlerwahl sind Kernaufgaben des Parlaments."
+        },
+        {
+          "text": "Bringt die Interessen der 16 Länder nach Art. 50 GG in die Bundesgesetzgebung ein",
+          "target": 1,
+          "feedback": "Der Bundesrat sichert die föderale Mitwirkung der Bundesländer auf Bundesebene."
+        },
+        {
+          "text": "Entwickelt das Regierungsprogramm, leitet die Bundesministerien und bringt die meisten Gesetzesvorlagen ein",
+          "target": 2,
+          "feedback": "Die Bundesregierung führt die Politik der Exekutive und bereitet Fachgesetze vor."
+        },
+        {
+          "text": "Repräsentiert Deutschland völkerrechtlich, unterzeichnet Gesetze und prüft deren formelle Verfassungsmäßigkeit",
+          "target": 3,
+          "feedback": "Als Staatsoberhaupt fertigt der Bundespräsident Gesetze aus und vertritt die Bundesrepublik nach außen."
+        },
+        {
+          "text": "Hebt auf Verfassungsbeschwerde oder Normenkontrolle ein verfassungswidriges Gesetz auf",
+          "target": 4,
+          "feedback": "Das Bundesverfassungsgericht entscheidet verbindlich über die Auslegung des Grundgesetzes."
+        }
+      ],
+      "conclusion": "Jedes Organ besitzt einen klaren Verfassungsauftrag – erst im Zusammenwirken greifen Legitimation, Föderalismus und Kontrolle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne alle fünf ständigen Verfassungsorgane der Bundesrepublik Deutschland und fasse die Hauptaufgabe jedes Organs in je einem bis zwei präzisen Sätzen zusammen.",
+        "hints": [
+          "Achte auf die Unterscheidung zwischen direkter Wahl (Bundestag), Länderorgan (Bundesrat) und Staatsoberhaupt (Bundespräsident).",
+          "Vergiss nicht das Bundesverfassungsgericht als Kontrollinstanz."
+        ],
+        "model": "Der Bundestag ist das direkt gewählte Parlament, das Gesetze beschließt, den Kanzler wählt und die Regierung kontrolliert. Der Bundesrat vertritt die 16 Bundesländer bei Bundesgesetzen und in EU-Angelegenheiten. Die Bundesregierung aus Kanzler und Ministern führt die Politik und setzt Gesetze durch Ministerien um. Der Bundespräsident ist das Staatsoberhaupt, repräsentiert Deutschland und fertigt Gesetze aus. Das Bundesverfassungsgericht prüft, ob staatliches Handeln und Gesetze dem Grundgesetz entsprechen.",
+        "criteria": [
+          "Alle fünf ständigen Verfassungsorgane vollständig genannt",
+          "Kernaufgaben jedes Organs sachlich richtig wiedergegeben",
+          "Unterschiedliche Legitimationswege erkennbar gemacht"
+        ]
+      },
+      "2": {
+        "prompt": "Warum gibt das Grundgesetz dem Bundesverfassungsgericht die Macht, ein vom gewählten Bundestag beschlossenes Gesetz aufzuheben? Beurteile diese starke Stellung der Verfassungsgerichtsbarkeit.",
+        "hints": [
+          "Verbinde die Frage mit dem Vorrang des Grundgesetzes (Art. 1 Abs. 3, Art. 20 Abs. 3 GG).",
+          "Wäge demokratische Mehrheitsentscheidung gegen Schutz von Grundrechten und Minderheiten ab."
+        ],
+        "model": "Auch der Gesetzgeber ist nach Art. 1 Abs. 3 und Art. 20 Abs. 3 GG an Grundrechte und verfassungsmäßige Ordnung gebunden. Würde allein die Parlamentsmehrheit über die Verfassungsmäßigkeit ihrer eigenen Gesetze urteilen, gäbe es keine neutrale Kontrolle zum Schutz von Minderheiten, Ländern und Grundrechten. Zugleich darf das Bundesverfassungsgericht nicht eigene Politik betreiben, sondern prüft nur rechtliche Grenzen auf Antrag. Damit sichert es den Verfassungsrahmen, innerhalb dessen demokratische Mehrheiten frei entscheiden.",
+        "criteria": [
+          "Vorrang der Verfassung gegenüber einfacher Gesetzesmehrheit begründet",
+          "Spannungsverhältnis zwischen Parlament und Verfassungsgericht reflektiert",
+          "Schützende Rolle für Grundrechte und Rechtsstaat beurteilt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-parlamentarische-demokratie",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 3 (SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Gewaltenteilung, Gewaltenverschränkung und parlamentarische Demokratie",
+    "period": "LB 3 · Politische Institutionen in Deutschland (SWG)",
+    "intro": "In Deutschland stehen Parlament und Regierung sich nicht als getrennte Machtblöcke gegenüber wie in einem Präsidialsystem – sie sind durch Wahl und Vertrauen eng miteinander verschränkt.",
+    "grundwissen": [
+      "Gewaltenteilung",
+      "Gewaltenverschränkung",
+      "Parlamentarisches Regierungssystem",
+      "Kontrolle durch die Opposition"
+    ],
+    "paragraphs": [
+      "Jeder Rechtsstaat braucht Gewaltenteilung: Die gesetzgebende Gewalt (Legislative), die ausführende Gewalt (Exekutive) und die rechtsprechende Gewalt (Judikative) kontrollieren und begrenzen einander (horizontale Gewaltenteilung). In Deutschland kommt die vertikale Gewaltenteilung zwischen Bund, Ländern und Kommunen hinzu.",
+      "Schaut man genauer auf das Verhältnis von Bundestag und Bundesregierung, zeigt sich jedoch keine starre Trennung, sondern eine charakteristische Gewaltenverschränkung: Der Bundestag wählt die Bundeskanzlerin oder den Bundeskanzler aus den Reihen seiner Mehrheitsfraktionen, und viele Ministerinnen und Minister besitzen zugleich ein Bundestagsmandat. Zudem geht ein Großteil der Gesetzesvorlagen von der Bundesregierung aus.",
+      "Die zentrale politische Konfliktlinie verläuft deshalb in einer parlamentarischen Demokratie meistens nicht zwischen „gesamtem Bundestag“ und „Regierung“, sondern zwischen den Regierungsfraktionen mit der von ihnen getragenen Bundesregierung auf der einen Seite und den Oppositionsfraktionen auf der anderen Seite.",
+      "Während die Regierungsmehrheit für Stabilität und Umsetzung ihres Koalitionsprogramms sorgt, übernimmt vor allem die Opposition die öffentliche Regierungskontrolle: durch Kleine und Große Anfragen, Aktuelle Stunden, Untersuchungsausschüsse, Haushaltsdebatten und die Präsentation sichtbarer politischer Alternativen für die nächste Wahl."
+    ],
+    "takeaway": "Deutschlands parlamentarische Demokratie verbindet Gewaltenteilung mit Gewaltenverschränkung zwischen Regierung und Parlamentsmehrheit; öffentliche Kontrolle übernimmt vor allem die Opposition.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art20",
+      "bpb-demokratie",
+      "wiki-gewaltenteilung",
+      "wiki-parlamentarische-demokratie"
+    ],
+    "figures": [
+      "gewaltenverschraenkungBild"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet eine Gewaltenverschränkung im parlamentarischen Regierungssystem Deutschlands?",
+      "answer": "Die Bundesregierung geht aus der Mehrheit des Bundestages hervor und bleibt auf deren politisches Vertrauen angewiesen, während viele Kabinettsmitglieder selbst Abgeordnete sind.",
+      "wrong": [
+        "Richterinnen und Richter des Bundesverfassungsgerichts gehören zugleich dem Bundeskabinett an.",
+        "Der Bundestag darf keine eigenen Anfragen oder Gesetzesänderungen gegenüber der Regierung stellen."
+      ],
+      "explanation": "Während die Judikative strikt unabhängig bleibt, greifen Legislative (Regierungsmehrheit) und Exekutive (Bundesregierung) personell und politisch eng ineinander."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen der Gewaltenteilung und parlamentarischen Kontrolle einordnen",
+      "instruction": "Ordne vier verfassungspolitische Vorgänge der jeweils passenden Kategorie zu.",
+      "categories": [
+        "Gewaltenverschränkung",
+        "Parlamentarische Kontrolle",
+        "Unabhängige Gewaltenteilung"
+      ],
+      "entries": [
+        {
+          "text": "Die Koalitionsfraktionen im Bundestag wählen den Bundeskanzler und stimmen in Grundfragen meist geschlossen mit dem Kabinett.",
+          "target": 0,
+          "feedback": "Regierung und Parlamentsmehrheit stützen einander politisch – typisch für parlamentarische Systeme."
+        },
+        {
+          "text": "Eine Oppositionsfraktion beantragt einen Untersuchungsausschuss und stellt Kleine Anfragen zu Missständen in einem Ministerium.",
+          "target": 1,
+          "feedback": "Minderheitenrechte im Parlament sichern öffentliche Kritik und Aufklärung durch die Opposition."
+        },
+        {
+          "text": "Unabhängige Richterinnen und Richter heben einen rechtswidrigen Verwaltungsakt der Regierung auf.",
+          "target": 2,
+          "feedback": "Die Rechtsprechung (Judikative) bleibt strikt getrennt von Exekutive und Legislative."
+        },
+        {
+          "text": "Der Bundesrat kontrolliert als Länderkammer Vorhaben der Bundesregierung und korrigiert Bundesgesetze mit.",
+          "target": 2,
+          "feedback": "Die vertikale Gewaltenteilung zwischen Bund und Ländern begrenzt Machtkonzentration."
+        }
+      ],
+      "conclusion": "Gewaltenverschränkung macht das Regieren handlungsfähig, während Opposition, Bundesrat und unabhängige Gerichte Machtmissbrauch verhindern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen klassischer Gewaltenteilung und Gewaltenverschränkung in der Bundesrepublik Deutschland.",
+        "hints": [
+          "Benenne zuerst die drei klassischen Staatsgewalten und die Unabhängigkeit der Gerichte.",
+          "Zeige dann, wie Bundestagsmehrheit und Bundesregierung personell und funktional verflochten sind."
+        ],
+        "model": "Klassische Gewaltenteilung trennt Gesetzgebung (Legislative), ausführende Gewalt (Exekutive) und Rechtsprechung (Judikative), damit Macht kontrolliert bleibt. In der parlamentarischen Demokratie Deutschlands besteht jedoch zwischen Legislative und Exekutive eine Gewaltenverschränkung: Die Bundestagsmehrheit wählt den Bundeskanzler, Regierungsmitglieder sitzen oft als Abgeordnete im Parlament und Regierungsvorhaben werden mit der eigenen Parlamentsmehrheit abgestimmt. Strikt getrennt bleibt dagegen die unabhängige Judikative.",
+        "criteria": [
+          "Grundprinzip der Gewaltenteilung (drei Gewalten) korrekt erklärt",
+          "Gewaltenverschränkung zwischen Regierung und Parlamentsmehrheit konkret gezeigt",
+          "Unabhängigkeit der Rechtsprechung klar abgegrenzt"
+        ]
+      },
+      "2": {
+        "prompt": "Warum ist eine handlungsfähige Opposition in einer parlamentarischen Demokratie besonders wichtig, gerade weil Regierung und Parlamentsmehrheit zusammenarbeiten?",
+        "hints": [
+          "Überlege, wer öffentliche Kritik übt, wenn Regierungsfraktionen ihr Kabinett nach außen schützen.",
+          "Nenne konkrete Kontrollinstrumente der Opposition im Bundestag."
+        ],
+        "model": "Weil Regierungsfraktionen und Bundesregierung politisch im selben Boot sitzen, neigen die Mehrheitsabgeordneten dazu, Regierungsvorschläge vor allem intern statt öffentlich zu kritisieren. Genau deshalb braucht die parlamentarische Demokratie eine starke Opposition: Sie deckt durch Anfragen, Debatten und Untersuchungsausschüsse Fehler auf, zwingt die Regierung zur öffentlichen Rechtfertigung und präsentiert den Wählerinnen und Wählern sichtbare Alternativen für den nächsten Machtwechsel.",
+        "criteria": [
+          "Folge der engen Zusammenarbeit von Regierung und Mehrheitsfraktionen erkannt",
+          "Kontroll- und Alternativfunktion der Opposition präzise begründet",
+          "Konkrete parlamentarische Instrumente genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-bundeskanzler-handlungsspielraum",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 3 (HG, SG, NTG, MuG, WWG · SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Stellung und Handlungsspielraum des Bundeskanzlers",
+    "period": "LB 3 · Politische Institutionen in Deutschland",
+    "intro": "Der Bundeskanzler besitzt durch die Richtlinienkompetenz eine starke verfassungsrechtliche Stellung – regiert in der Praxis aber zwischen Koalitionspartnern, Bundesrat und öffentlicher Debatte.",
+    "grundwissen": [
+      "Richtlinienkompetenz (Art. 65 GG)",
+      "Ressort- und Kollegialprinzip",
+      "Konstruktives Misstrauensvotum (Art. 67 GG)",
+      "Koalitionsbindung"
+    ],
+    "paragraphs": [
+      "Das Grundgesetz stattet das Amt des Bundeskanzlers (oder der Bundeskanzlerin) bewusst stark aus – eine Lehre aus den instabilen Regierungen der Weimarer Republik. Nach Art. 63 GG wählt der Bundestag den Kanzler mit absoluter Mehrheit (Kanzlermehrheit). Auf seinen Vorschlag ernennt und entlässt der Bundespräsident die Bundesministerinnen und Bundesminister.",
+      "Für die Regierungsarbeit verknüpft Art. 65 GG drei Prinzipien: Nach dem Kanzlerprinzip bestimmt der Bundeskanzler die Richtlinien der Politik und trägt dafür die Verantwortung (Richtlinienkompetenz). Innerhalb dieser Richtlinien leitet jeder Minister sein Ministerium eigenständig (Ressortprinzip), und bei Meinungsverschiedenheiten zwischen Ministerien entscheidet das Kabinett gemeinsam (Kollegialprinzip).",
+      "Stark abgesichert ist der Kanzler auch gegenüber dem Parlament: Durch ein konstruktives Misstrauensvotum (Art. 67 GG) kann der Bundestag den Kanzler nur abwählen, wenn er zugleich mit Mehrheit seiner Mitglieder einen Nachfolger wählt – bloße Verhinderungsmehrheiten reichen nicht. Mit der Vertrauensfrage (Art. 68 GG) kann der Kanzler zudem um politische Rückendeckung ringen.",
+      "In der politischen Praxis ist der Handlungsspielraum dennoch begrenzt: In Deutschland regieren fast immer Koalitionen aus zwei oder drei Parteien, deren Kompromisse im Koalitionsvertrag stehen. Daneben setzen Mehrheitsverhältnisse im Bundesrat, eigene Fraktionsflügel, Bundesverfassungsgericht, EU-Vorgaben und kritische Medienberichte spürbare Grenzen. Deshalb spricht man statt einer bloßen „Kanzlerdemokratie“ oft treffender von einer Koordinations- und Koalitionsdemokratie."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 65",
+      "quote": "Der Bundeskanzler bestimmt die Richtlinien der Politik und trägt dafür die Verantwortung. Innerhalb dieser Richtlinien leitet jeder Bundesminister seinen Geschäftsbereich selbständig und unter eigener Verantwortung.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Art. 65 und Art. 67 GG verleihen dem Bundeskanzler starke Verfassungsrechte, doch Koalitionspartner, Bundesrat, Fraktionen und Öffentlichkeit bestimmen seinen tatsächlichen Handlungsspielraum.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art63",
+      "gg-art65",
+      "gg-art67",
+      "gg-art68",
+      "bundesregierung",
+      "wiki-bundeskanzler",
+      "wiki-misstrauensvotum"
+    ],
+    "figures": [
+      "kanzlerPrinzipien"
+    ],
+    "lab": "kanzlerSpielraumLab",
+    "quiz": {
+      "question": "Was verlangt ein konstruktives Misstrauensvotum nach Art. 67 GG, um einen amtierenden Bundeskanzler abzusetzen?",
+      "answer": "Der Bundestag muss mit der Mehrheit seiner Mitglieder zugleich eine neue Bundeskanzlerin oder einen neuen Bundeskanzler wählen.",
+      "wrong": [
+        "Der Bundesrat muss lediglich die Ablehnung einer einzigen Gesetzesvorlage beschließen.",
+        "Jede Oppositionspartei darf durch schlichtes Nein ohne eigenen Nachfolgevorschlag den Kanzler stürzen."
+      ],
+      "explanation": "Das „Konstruktive“ am Misstrauensvotum verhindert regierungslose Krisen: Wer stürzt, muss sofort eine eigene Kanzlermehrheit für eine Nachfolge vorweisen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Verfassungsprinzipien und reale Machtgrenzen einordnen",
+      "instruction": "Ordne vier Aussagen zur Rolle des Bundeskanzlers den jeweils passenden Rechtsprinzipien oder politischen Abhängigkeiten zu.",
+      "categories": [
+        "Kanzlerprinzip (Richtlinienkompetenz)",
+        "Ressort- & Kollegialprinzip",
+        "Politische Begrenzung (Koalition / Bundesrat)"
+      ],
+      "entries": [
+        {
+          "text": "Der Bundeskanzler legt in einer Grundsatzfrage den politischen Kurs der gesamten Bundesregierung verbindlich fest.",
+          "target": 0,
+          "feedback": "Art. 65 Satz 1 GG überträgt dem Bundeskanzler die Richtlinienkompetenz."
+        },
+        {
+          "text": "Die Bundesumweltministerin organisiert die Arbeit ihres Hauses selbständig, solange sie im Rahmen der Richtlinien handelt.",
+          "target": 1,
+          "feedback": "Nach dem Ressortprinzip führen Ministerinnen und Minister ihren Geschäftsbereich eigenverantwortlich."
+        },
+        {
+          "text": "Bei Streit zwischen Finanz- und Verkehrsministerium entscheidet die gesamte Bundesregierung per Kabinettsbeschluss.",
+          "target": 1,
+          "feedback": "Das Kollegialprinzip regelt Konflikte zwischen einzelnen Fachressorts im Kabinett."
+        },
+        {
+          "text": "Ein wichtiges Vorhaben muss angepasst werden, weil ein kleinerer Koalitionspartner und mehrere Landesregierungen im Bundesrat sonst nicht zustimmen.",
+          "target": 2,
+          "feedback": "Reale Mehrheiten in Koalition und Bundesrat schränken einseitige Durchgriffe des Kanzlers stark ein."
+        }
+      ],
+      "conclusion": "Verfassungsrechtliche Stärke und politischer Zwang zum Kompromiss halten sich beim Bundeskanzleramt die Waage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die drei Prinzipien der Regierungsarbeit in Art. 65 GG und die Schutzwirkung des konstruktiven Misstrauensvotums (Art. 67 GG).",
+        "hints": [
+          "Nenne Kanzler-, Ressort- und Kollegialprinzip mit jeweils einem knappen Satz.",
+          "Zeige bei Art. 67 GG den Unterschied zu einem bloßen „destruktiven“ Misstrauen."
+        ],
+        "model": "Art. 65 GG verbindet drei Prinzipien: Erstens bestimmt der Bundeskanzler die politischen Richtlinien (Kanzlerprinzip); zweitens leitet jeder Minister sein Ministerium innerhalb dieser Leitlinien selbständig (Ressortprinzip); drittens entscheidet bei Konflikten zwischen Ministerien das Gesamtkabinett (Kollegialprinzip). Zusätzlich schützt Art. 67 GG die Regierungsstabilität durch das konstruktive Misstrauensvotum: Der Bundestag kann den Kanzler nur ablösen, wenn eine absolute Mehrheit gleichzeitig einen Nachfolger wählt.",
+        "criteria": [
+          "Alle drei Prinzipien des Art. 65 GG korrekt erklärt",
+          "Funktionsweise des konstruktiven Misstrauensvotums (Art. 67 GG) präzise dargestellt",
+          "Zusammenhang zu stabiler Regierungsführung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Untersuche anhand des Kanzler-Spielraum-Labors oben, warum der tatsächliche Handlungsspielraum eines Bundeskanzlers in einer Dreierkoalition bei gegenläufiger Bundesratsmehrheit deutlich kleiner ist als auf dem Papier des Art. 65 GG.",
+        "hints": [
+          "Vergleiche die rechtliche Möglichkeit der Richtlinienkompetenz mit den politischen Kosten eines Koalitionsbruchs.",
+          "Beziehe auch Mediendruck, Fraktionsdisziplin und Bundesrat ein."
+        ],
+        "model": "Zwar steht dem Bundeskanzler nach Art. 65 GG formal die Richtlinienkompetenz zu. Setzt er diese jedoch rücksichtslos gegen seine Koalitionspartner ein, riskiert er den Austritt eines Partners und damit den Verlust seiner Bundestagsmehrheit. In einer Dreierkoalition müssen zudem bereits drei verschiedene Parteiprogramme ausbalanciert werden. Kommt eine gegnerische Mehrheit im Bundesrat hinzu, benötigt die Regierung auch Kompromisse mit den Ländern. Damit wird aus einsamer Richtlinienmacht in der Praxis ein ständiges Verhandeln und Moderieren.",
+        "criteria": [
+          "Spannung zwischen verfassungsrechtlicher Kompetenz und politischer Koalitionslogik erklärt",
+          "Einfluss von Bundesrat, Fraktionsgeschlossenheit und Medien einbezogen",
+          "Schlüssige Gesamtbeurteilung des Kanzlerspielraums formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-abgeordnete-art38",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 3 (HG, SG, NTG, MuG, WWG · SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Stellung der Abgeordneten (Art. 38 GG) und Arbeitsweise des Bundestags",
+    "period": "LB 3 · Politische Institutionen in Deutschland",
+    "intro": "Abgeordnete sind nach dem Grundgesetz allein ihrem Gewissen unterworfen – gleichzeitig erwarten Fraktion, eigene Partei und Wahlkreis verlässliche Gefolgschaft. Wie funktioniert dieses Spannungsfeld im Bundestagsalltag?",
+    "grundwissen": [
+      "Freies Mandat (Art. 38 GG)",
+      "Fraktionsdisziplin vs. Fraktionszwang",
+      "Arbeitsparlament",
+      "Ausschüsse und Plenum"
+    ],
+    "paragraphs": [
+      "Artikel 38 Absatz 1 Satz 2 des Grundgesetzes beschreibt die Stellung jeder einzelnen Abgeordneten und jedes einzelnen Abgeordneten eindeutig: Sie sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden und nur ihrem Gewissen unterworfen. Dieses freie Mandat verbietet es Parteien, Verbänden oder Wählergruppen, einem Parlamentarier vorzuschreiben, wie er abzustimmen hat – niemand verliert sein Mandat, wenn er einmal gegen die eigene Fraktion stimmt.",
+      "Im parlamentarischen Alltag entsteht jedoch ein natürliches Spannungsfeld zum Fraktionsprinzip. Weil ein Arbeitsparlament mit 630 Abgeordneten nur handlungsfähig bleibt, wenn sich Gleichgesinnte arbeitsteilig zusammenschließen, bilden die Abgeordneten Fraktionen. In der Regel erwarten die Mitglieder einer Fraktion wechselseitige Verlässlichkeit bei Abstimmungen (Fraktionsdisziplin), die auf Überzeugung und interner Beratung beruht – rechtlicher Fraktionszwang hingegen wäre verfassungswidrig.",
+      "Die meiste Facharbeit des Bundestags findet nicht vor laufenden Kameras im großen Plenarsaal statt, sondern in den Fachausschüssen (etwa für Bildung, Wirtschaft, Inneres oder Umwelt) sowie in den Arbeitsgruppen der Fraktionen. Dort beraten Abgeordnete Entwürfe im Detail, hören Sachverständige und ringen um Kompromisse.",
+      "Das Plenum bildet hingegen die öffentliche Bühne: Hier stellen Rednerinnen und Redner Grundsatzpositionen für die Bürgerinnen und Bürger dar, begründen Beschlüsse und führen abschließende Abstimmungen durch. Wer – wie in der Schule vorbereitet – eine reale Abgeordnete oder einen Abgeordneten befragt, erfährt meist genau diese Mischung aus Wahlkreissprechstunden, Ausschusssitzungen und Fraktionsarbeit."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 38 Abs. 1 Satz 2",
+      "quote": "Sie sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden und nur ihrem Gewissen unterworfen.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Art. 38 GG garantiert das freie Mandat, das rechtlichen Fraktionszwang verbietet; im Arbeitsparlament verbinden Abgeordnete Facharbeit in Ausschüssen, öffentliche Debatten im Plenum und freiwillige Fraktionsdisziplin.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art38",
+      "bundestag-abgeordnete",
+      "bundestag-aufgaben",
+      "wiki-freies-mandat"
+    ],
+    "figures": [
+      "abgeordneteSpannungsfeld"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet zulässige Fraktionsdisziplin von verfassungswidrigem Fraktionszwang?",
+      "answer": "Fraktionsdisziplin beruht auf freiwilliger Abstimmung und Kompromissen innerhalb der Fraktion, während rechtliche Strafen oder Mandatsentzug bei Abweichung (Fraktionszwang) gegen Art. 38 GG verstoßen.",
+      "wrong": [
+        "Fraktionsdisziplin bedeutet, dass jeder Fraktionsvorsitzende einmal monatlich alle Stimmkarten einsammelt.",
+        "Nach Art. 38 GG verliert ein Abgeordneter sofort sein Mandat, sobald er gegen seine Partei stimmt."
+      ],
+      "explanation": "Das freie Mandat schützt das Gewissen des einzelnen Abgeordneten; politische Rücksicht auf das gemeinsame Team bleibt dennoch freiwillig möglich und für Mehrheiten wichtig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Plenum, Fachausschuss und Spannungsfeld des freien Mandats",
+      "instruction": "Ordne vier typische Arbeitsformen im Deutschen Bundestag ihrer jeweiligen Funktion zu.",
+      "categories": [
+        "Fachausschüsse (Arbeitsparlament)",
+        "Plenum (Öffentlichkeit & Beschluss)",
+        "Freies Mandat & Wahlkreis"
+      ],
+      "entries": [
+        {
+          "text": "Zwanzig Abgeordnete beraten nicht-öffentlich mit Umwelt- und Wirtschaftsverbänden über Details eines Gesetzentwurfs.",
+          "target": 0,
+          "feedback": "Fachausschüsse leisten die detaillierte Sacharbeit und Anhörung von Expertinnen und Experten."
+        },
+        {
+          "text": "Die Schlussdebatte über den Bundeshaushalt wird im Fernsehen übertragen und endet mit einer namentlichen Abstimmung.",
+          "target": 1,
+          "feedback": "Im Plenum werden gegensätzliche Positionen vor der Öffentlichkeit begründet und Gesetze beschlossen."
+        },
+        {
+          "text": "Eine Abgeordnete stimmt in einer wichtigen Gewissensfrage anders als ihre eigene Fraktion und begründet dies öffentlich.",
+          "target": 2,
+          "feedback": "Art. 38 Abs. 1 Satz 2 GG garantiert genau diese Gewissensfreiheit ohne Mandatsverlust."
+        },
+        {
+          "text": "Während sitzungsfreier Wochen besucht der Abgeordnete Schulen, Betriebe und Bürgerinitiativen in seiner Heimatregion.",
+          "target": 2,
+          "feedback": "Wahlkreisarbeit verankert parlamentarische Entscheidungen in der Lebensrealität der Bürger."
+        }
+      ],
+      "conclusion": "Im Arbeitsparlament ergänzen sich detaillierte Ausschussarbeit, transparente Plenardebatte und das freie Mandat."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Inhalt des freien Mandats (Art. 38 Abs. 1 Satz 2 GG) und begründe, warum der Bundestag trotzdem Fraktionen und eine gewisse Fraktionsdisziplin braucht.",
+        "hints": [
+          "Gib die Rechte des einzelnen Abgeordneten aus Art. 38 GG genau wieder.",
+          "Zeige auf, was bei 630 unkoordinierten Einzelstimmen passieren würde."
+        ],
+        "model": "Das freie Mandat nach Art. 38 GG besagt, dass Abgeordnete Vertreter des ganzen Volkes sind, keinen verbindlichen Weisungen von Parteien oder Wählern unterliegen und nur ihrem Gewissen folgen. Dennoch funktioniert ein Parlament mit 630 Mitgliedern kaum ohne Arbeitsteilung. Fraktionen ermöglichen Fachexpertise und verlässliche Mehrheiten. Freiwillige Fraktionsdisziplin – nach offener interner Diskussion auch bei strittigen Kompromissen mitzustimmen – sichert Handlungsfähigkeit, solange bei Gewissensfragen Abweichungen ohne Rechtsverlust möglich bleiben.",
+        "criteria": [
+          "Freies Mandat nach Art. 38 GG korrekt erklärt",
+          "Abgrenzung von Fraktionsdisziplin und verbotenem Zwang gezogen",
+          "Nutzen von Fraktionen im Arbeitsparlament begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Bereite für eine mögliche Befragung einer Bundestagsabgeordneten bzw. eines Bundestagsabgeordneten im Unterricht drei gezielte Leitfragen vor, die Arbeitsalltag, Ausschussarbeit und Gewissenskonflikte beleuchten.",
+        "hints": [
+          "Vermeide reine Ja/Nein-Fragen und knüpfe konkret an Art. 38 GG und die Trennung von Ausschuss und Plenum an.",
+          "Begründe kurz bei jeder Frage, welche Erkenntnis du dir davon erhoffst."
+        ],
+        "model": "Erste Frage (Spannungsfeld Art. 38 GG): „Gab es bereits eine Abstimmung, bei der Ihre persönliche Überzeugung oder die Interessen Ihres Wahlkreises vom Fraktionskurs abwichen – und wie sind Sie damit umgegangen?“ (zeigt gelebtes freies Mandat). Zweite Frage (Arbeitsparlament): „Wie viel Zeit nimmt die Detailarbeit im Fachausschuss im Vergleich zu den Reden im Plenum ein, und wie groß ist dort der Einfluss der Opposition?“ (beleuchtet reale Gesetzgebungsarbeit). Dritte Frage (Rückkopplung): „Auf welchem Weg erreichen Anliegen von Jugendlichen aus Ihrem Wahlkreis Sie im Alltag am wirksamsten?“ (verbindet Mandat mit Beteiligung vor Ort).",
+        "criteria": [
+          "Drei offene, durchdachte Interviewfragen formuliert",
+          "Bezug zu Ausschuss/Plenum, Art. 38 GG und Wahlkreisbezug hergestellt",
+          "Erkenntnisziel jeweils kurz begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-gesetzgebungsverfahren",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 3 (HG, SG, NTG, MuG, WWG · SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Das Gesetzgebungsverfahren auf Bundesebene",
+    "period": "LB 3 · Politische Institutionen in Deutschland",
+    "intro": "Von der ersten Idee bis zum Bundesgesetzblatt durchläuft ein Bundesgesetz festgelegte Stationen durch Bundesregierung, Bundestag, Bundesrat und Bundespräsident.",
+    "grundwissen": [
+      "Initiativrecht (Art. 76 GG)",
+      "Drei Lesungen",
+      "Einspruchsgesetz vs. Zustimmungsgesetz",
+      "Vermittlungsausschuss (Art. 77 GG)"
+    ],
+    "paragraphs": [
+      "Wer darf in Deutschland ein Bundesgesetz vorschlagen? Artikel 76 Absatz 1 GG nennt genau drei Initiativberechtigte: die Bundesregierung, Abgeordnete aus der Mitte des Bundestages (in der Regel Fraktionen oder Gruppen ab fünf Prozent der Mitglieder) sowie den Bundesrat. Die weitaus meisten Entwürfe bringt die Bundesregierung ein, weil sie über die Fachministerien verfügt.",
+      "Im Bundestag durchläuft jede Vorlage grundsätzlich drei Lesungen: In der ersten Lesung werden die Grundzüge vorgestellt und die Vorlage an die zuständigen Fachausschüsse überwiesen. Dort prüfen Abgeordnete Details, hören Expertinnen an und schlagen Änderungen vor. In der zweiten Lesung wird einzeln beraten und abgestimmt, in der dritten Lesung folgt nach Schlussdebatte die Schlussabstimmung.",
+      "Danach wird das Gesetz dem Bundesrat zugeleitet (Art. 77 GG). Hier entscheidet sich eine zentrale verfassungsrechtliche Weiche: Bei Zustimmungsgesetzen – etwa wenn Länderverwaltungen, Länderfinanzen oder das Grundgesetz direkt betroffen sind – scheitert das Gesetz, wenn der Bundesrat nicht ausdrücklich zustimmt. Bei Einspruchsgesetzen hingegen kann der Bundesrat zwar den Vermittlungsausschuss anrufen und Einspruch einlegen, der Bundestag kann diesen Einspruch jedoch nach Art. 77 Abs. 4 GG überstimmen (bei einfachem Bundesratseinspruch mit absoluter Bundestagsmehrheit, bei Zweidrittel-Einspruch mit Zweidrittelmehrheit).",
+      "Kommt es zum Konflikt, berät im Vermittlungsausschuss eine gleiche Zahl aus Bundestagsmitgliedern und nicht weisungsgebundenen Bundesratsvertretern nach Kompromissen. Am Ende prüft der Bundespräsident das verfassungsgemäße Zustandekommen, unterzeichnet das Gesetz (Ausfertigung) und lässt es im Bundesgesetzblatt verkünden."
+    ],
+    "takeaway": "Bundesgesetze durchlaufen Initiative (Art. 76 GG), drei Lesungen im Bundestag, Mitwirkung des Bundesrates (Einspruchs- vs. Zustimmungsgesetz, Art. 77 GG) und Ausfertigung durch den Bundespräsidenten.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art76",
+      "gg-art77",
+      "bundestag-gesetzgebung",
+      "wiki-gesetzgebung-de",
+      "wiki-vermittlungsausschuss"
+    ],
+    "figures": [
+      "gesetzgebungSchritte"
+    ],
+    "lab": "gesetzgebungLab",
+    "quiz": {
+      "question": "Was unterscheidet im Bundesgesetzgebungsverfahren ein Zustimmungsgesetz von einem Einspruchsgesetz?",
+      "answer": "Bei einem Zustimmungsgesetz ist die ausdrückliche Zustimmung des Bundesrates zwingend erforderlich; bei einem Einspruchsgesetz kann der Bundestag einen Einspruch des Bundesrates überstimmen.",
+      "wrong": [
+        "Zustimmungsgesetze werden allein von der Bundesregierung ohne Beratung im Bundestag beschlossen.",
+        "Einspruchsgesetze erfordern niemals eine erste Lesung oder Ausschussberatung im Bundestag."
+      ],
+      "explanation": "Art. 77 GG sichert den Ländern bei Kerninteressen ein echtes Vetorecht (Zustimmungsgesetz), während in anderen Bereichen der Bundestag das letzte Wort behält (Einspruchsgesetz)."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Stationen eines Bundesgesetzes nach Art. 76 und 77 GG ordnen",
+      "instruction": "Bringe die fünf Schritte der Gesetzgebung auf Bundesebene in die verfassungsgemäße Abfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Gesetzesinitiative: Bundesregierung, Fraktion aus der Mitte des Bundestages oder Bundesrat bringt die Vorlage ein.",
+          "target": 0,
+          "feedback": "Nach Art. 76 GG liegt das Initiativrecht genau bei diesen drei Akteuren."
+        },
+        {
+          "text": "Drei Lesungen im Bundestag mit intensiver Fachberatung in den Ausschüssen und Schlussabstimmung.",
+          "target": 1,
+          "feedback": "Der Bundestag berät und beschließt den Gesetzestext in drei Lesungen."
+        },
+        {
+          "text": "Beratung im Bundesrat und bei Konflikten Vermittlungsverfahren im gemeinsamen Vermittlungsausschuss.",
+          "target": 2,
+          "feedback": "Bundestag und Bundesrat suchen über Art. 77 Abs. 2 GG bei Streitfällen nach Kompromissen."
+        },
+        {
+          "text": "Abschließende Entscheidung über Zustimmung oder möglichen Einspruch des Bundesrates (bzw. Zurückweisung).",
+          "target": 3,
+          "feedback": "Je nach Gesetzestyp gilt das Votum des Bundesrates oder wird vom Bundestag überstimmt."
+        },
+        {
+          "text": "Ausfertigung durch den Bundespräsidenten und Verkündung im Bundesgesetzblatt.",
+          "target": 4,
+          "feedback": "Nach formeller Prüfung durch das Staatsoberhaupt tritt das Gesetz in Kraft."
+        }
+      ],
+      "conclusion": "Jede Stufe stellt sicher, dass Fachwissen, Bundestagsmehrheit, Länderinteressen und Verfassungstreue geprüft werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei Initiativberechtigten nach Art. 76 GG und erkläre den Ablauf der drei Lesungen im Deutschen Bundestag.",
+        "hints": [
+          "Achte auf den exakten verfassungsrechtlichen Kreis: Bundesregierung, Mitte des Bundestages, Bundesrat.",
+          "Unterscheide beim Ablauf zwischen erster Beratung im Plenum, Ausschussarbeit und zweiter/dritter Lesung."
+        ],
+        "model": "Ein Bundesgesetz dürfen nach Art. 76 Abs. 1 GG die Bundesregierung, die Mitte des Bundestages (z. B. eine Fraktion) und der Bundesrat vorschlagen. Im Bundestag beginnt der Ablauf mit der ersten Lesung, bei der die Grundidee vorgestellt und das Vorhaben in die Fachausschüsse überwiesen wird. Dort folgt die detaillierte Überarbeitung mit Expertinnen und Experten. In der zweiten Lesung stimmt das Plenum über einzelne Bestimmungen und Änderungsanträge ab, und in der dritten Lesung findet nach Schlussdebatte die Gesamtabstimmung statt.",
+        "criteria": [
+          "Alle drei Initiativberechtigten korrekt genannt",
+          "Rolle der drei Lesungen und der Fachausschüsse präzise erklärt",
+          "Chronologie des Parlamentsverfahrens sauber dargestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre im Gesetzgebungslabor oben anhand eines selbst gewählten Testfalls den Unterschied zwischen Einspruchsgesetz und Zustimmungsgesetz. Warum sieht das Grundgesetz beide Formen vor?",
+        "hints": [
+          "Vergleiche im Labor das Ergebnis bei Bundesrats-Ablehnung bzw. Einspruch für beide Gesetzestypen.",
+          "Begründe die Zweiteilung mit dem Bundesstaatsprinzip (Länderverwaltung und -finanzen) und dem Demokratieprinzip."
+        ],
+        "model": "Lehnt der Bundesrat bei einem Zustimmungsgesetz (z. B. mit direkter Auswirkung auf Landessteuern oder Landesbehörden) die Vorlage ab und scheitert der Vermittlungsausschuss, ist das Gesetz endgültig gescheitert. Bei einem Einspruchsgesetz dagegen kann die Bundestagsmehrheit den Einspruch nach Art. 77 Abs. 4 GG überstimmen. Das Grundgesetz wählt diese doppelte Lösung als Balance: Wo eigene Rechte und Verwaltungen der Länder betroffen sind, schützt die Zustimmungspflicht den Föderalismus; bei gesamtstaatlichen Gesetzen wahrt das Letztentscheidungsrecht des direkt gewählten Bundestags die Handlungsfähigkeit der Demokratie.",
+        "criteria": [
+          "Unterschiedliche Rechtsfolge bei Ablehnung im Bundesrat klar herausgearbeitet",
+          "Rolle des Vermittlungsausschusses berücksichtigt",
+          "Verfassungsrechtliche Balance zwischen Demokratie- und Bundesstaatsprinzip begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-gesetzgebung-einfluss",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 3 (SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Einflussnahme im Gesetzgebungsverfahren: Planspiel und Akteure",
+    "period": "LB 3 · Politische Institutionen in Deutschland (SWG)",
+    "intro": "Ein Gesetz entsteht nicht im luftleeren Raum: Bereits lange vor der dritten Lesung wirken Ministerien, Verbände, Medien, Fraktionen und Ländervertreter auf den Text ein.",
+    "grundwissen": [
+      "Planspiel Gesetzgebung",
+      "Referentenentwurf",
+      "Sachverständigenanhörung",
+      "Öffentliche Begleitung"
+    ],
+    "paragraphs": [
+      "Wer ein Gesetzgebungsverfahren im Unterricht als Planspiel nachvollzieht, entdeckt schnell, dass die wichtigsten Weichen oft vor den öffentlichen Reden im Plenum gestellt werden. Beginnt ein Vorhaben als Referentenentwurf in einem Bundesministerium, hören Fachreferate frühzeitig Verbände, Wissenschaft und Bundesländer an. Schon hier fließen technische Details, Praxiserfahrungen und politische Wünsche ein.",
+      "Gelangt die Vorlage in den Bundestag, setzen die Fachausschüsse öffentliche Anhörungen mit Sachverständigen an. Gewerkschaften, Wirtschaftsverbände, Kommunalspitzenverbände oder NGOs nutzen diese Chance, konkrete Formulierungen nachzuschärfen oder vor unerwünschten Nebenwirkungen zu warnen.",
+      "Parallel dazu begleitet die mediale Öffentlichkeit den Prozess: Leitartikel, Recherchen, Umfragen und digitale Kampagnen verstärken Argumente oder setzen Abgeordnete in ihren Wahlkreisen unter Rechtfertigungsdruck. Innerhalb der Koalitionsfraktionen sowie über die Länder im Bundesrat und im Vermittlungsausschuss entstehen weitere Änderungen.",
+      "Entscheidend für die Bewertung bleibt die Frage nach demokratischer Transparenz und Ausgewogenheit: Fachliche Einflussnahme verbessert die Qualität von Gesetzen, solange alle wesentlichen Perspektiven gehört werden und die Verantwortung am Ende klar bei den gewählten Verfassungsorganen liegt."
+    ],
+    "takeaway": "Während des Gesetzgebungsverfahrens wirken Regierung, Abgeordnete, Bundesrat, Verbände und Medien zusammen; demokratisch legitim bleibt der Einfluss durch Transparenz, breite Anhörung und parlamentarische Schlussverantwortung.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bundestag-gesetzgebung",
+      "lobbyregister",
+      "wiki-gesetzgebung-de"
+    ],
+    "figures": [
+      "einflussAkteureGesetz"
+    ],
+    "quiz": {
+      "question": "Zu welchem Zeitpunkt haben Interessengruppen und Fachleute neben den Ausschüssen besonders großen Einfluss auf die Gestaltung eines Regierungsgesetzes?",
+      "answer": "Bereits bei der Vorbereitung des Referentenentwurfs im zuständigen Bundesministerium vor der Einbringung in den Bundestag.",
+      "wrong": [
+        "Erst nachdem der Bundespräsident das fertige Gesetz im Bundesgesetzblatt verkündet hat.",
+        "Ausschließlich in geheimen Sitzungen des Bundesverfassungsgerichts vor der Bundestagswahl."
+      ],
+      "explanation": "Im Ministerium entstehen die technischen Grundlagen des Gesetzestextes; spätere Änderungen durch Ausschüsse, Öffentlichkeit und Bundesrat bauen darauf auf."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einflusswege verschiedener Akteure im Gesetzgebungsprozess bewerten",
+      "instruction": "Ordne vier konkrete Einflussnahmen im Gesetzgebungs-Planspiel den passenden Akteuren und Verfahrensschritten zu.",
+      "categories": [
+        "Exekutive & Fachvorbereitung",
+        "Parlament & Länder",
+        "Gesellschaftliche & mediale Öffentlichkeit"
+      ],
+      "entries": [
+        {
+          "text": "Ministerialbeamtinnen arbeiten Zahlen, Paragrafen und erste Stellungnahmen der Ressorts in den Text ein",
+          "target": 0,
+          "feedback": "Bundesministerien formulieren den fachlichen Rohentwurf und stimmen ihn zwischen den Ressorts ab."
+        },
+        {
+          "text": "Ein Fachausschuss des Bundestages ändert zentrale Paragrafen ab, um Bedenken der Länder im Bundesrat vorzubeugen",
+          "target": 1,
+          "feedback": "Parlamentarische Ausschüsse und der Bundesrat prägen die Mehrheitsfähigkeit des endgültigen Gesetzes."
+        },
+        {
+          "text": "Eine Verbraucherschutz-NGO und eine überregionale Zeitung veröffentlichen Rechenbeispiele zu versteckten Gebühren",
+          "target": 2,
+          "feedback": "Medien und zivilgesellschaftliche Verbände erzeugen öffentlichen Prüfungsdruck auf Abgeordnete."
+        },
+        {
+          "text": "Der Vermittlungsausschuss findet einen Kompromiss zur Finanzverteilung zwischen Bund und Ländern",
+          "target": 1,
+          "feedback": "Im Vermittlungsausschuss verhandeln Vertreter von Bundestag und Bundesrat auf Augenhöhe."
+        }
+      ],
+      "conclusion": "Ein Planspiel zeigt: Gesetzgebung ist kein mechanischer Durchlauf, sondern ein mehrstufiger Aushandlungsprozess mit vielen Prüfstellen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei verschiedene Akteursgruppen außerhalb des Bundestags, die auf ein Bundesgesetz einwirken können, und beschreibe für jede ihren wichtigsten Einflussweg.",
+        "hints": [
+          "Denke an Bundesregierung/Ministerien, Bundesrat, Interessenverbände und Medien.",
+          "Zeige jeweils an welcher Stelle im Verfahren ihr Einfluss ansetzt."
+        ],
+        "model": "Erstens prägen die Bundesministerien die Fachgrundlage bereits bei der Ausarbeitung der Regierungsvorlage. Zweitens bringt der Bundesrat die Interessen der 16 Länder ein – bei Zustimmungsgesetzen sogar mit echtem Vetorecht und im Vermittlungsausschuss. Drittens wirken Interessenverbände und NGOs über Stellungnahmen an Ministerien und Sachverständigenanhörungen in den Bundestagsausschüssen sowie über mediale Kampagnen ein.",
+        "criteria": [
+          "Drei Akteursgruppen außerhalb des Bundestags benannt",
+          "Konkreten Einflussweg und Verfahrenszeitpunkt jeweils erklärt",
+          "Präzise Unterscheidung staatlicher und gesellschaftlicher Akteure"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte in Bezug auf das Planspiel zum Gesetzgebungsverfahren: Ist der starke Einfluss von Fachministerien, Verbänden und Medien eine Gefahr für die Demokratie oder ein Gewinn für gute Gesetze?",
+        "hints": [
+          "Prüfe einerseits den Wert von Sachverstand und öffentlicher Kritik.",
+          "Benenne andererseits Voraussetzungen wie Offenlegung (Lobbyregister), gleiche Anhörungschancen und parlamentarische Schlussentscheidung."
+        ],
+        "model": "Der Einfluss von Ministerien, Verbänden und Medien ist zunächst ein Gewinn, weil Abgeordnete unmöglich in jedem technischen Detail – vom Energierecht bis zur Gesundheitspolitik – allein alles Fachwissen besitzen können. Öffentliche Medienkritik schützt zudem vor blinden Flecken. Eine Gefahr entsteht erst dann, wenn finanzstarke Lobbygruppen einseitig hinter verschlossenen Türen dominieren oder das Parlament Vorlagen nur noch abnickt. Entscheidend bleiben deshalb volle Transparenz im Lobbyregister, ausgewogene Ausschussanhörungen und das freie Prüfungsrecht des Bundestages.",
+        "criteria": [
+          "Beide Seiten (Fachgewinn/Kontrolle vs. Intransparenz/Machtungleichgewicht) abgewogen",
+          "Demokratische Sicherungen (Transparenz, Anhörungsausgleich, Parlamentshoheit) benannt",
+          "Differenziertes Gesamturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-problemloesungsfaehigkeit",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 3 (SWG): Das Zusammenwirken der politischen Institutionen in Deutschland verstehen",
+    "title": "Problemlösungsfähigkeit der parlamentarischen Demokratie prüfen",
+    "period": "LB 3 · Politische Institutionen in Deutschland (SWG)",
+    "intro": "Komplexe Krisen, Klimaschutz, Digitalisierung und soziale Sicherheit fordern schnelles Handeln – gleichzeitig braucht eine Demokratie Mehrheiten, Föderalismus und Rechtsschutz. Wie leistungsfähig ist sie?",
+    "grundwissen": [
+      "Problemlösungsfähigkeit",
+      "Input- und Output-Legitimation",
+      "Reformstau vs. Lernfähigkeit",
+      "Kompromisskultur"
+    ],
+    "paragraphs": [
+      "In Krisen oder vor langfristigen Zukunftsaufgaben wird oft gefragt, ob eine parlamentarische Demokratie mit vielen Kontrollinstanzen zu langsam oder gerade besonders verlässlich reagiert. Politikwissenschaftler unterscheiden dabei zwei Blickwinkel: die Beteiligungsseite (Input-Legitimation: Dürfen alle mitbestimmen und bleiben Grundrechte gewahrt?) und die Ergebnisseite (Output-Legitimation: Löst der Staat tatsächliche Probleme wirksam und bezahlbar?).",
+      "Typische Stärken der parlamentarischen Demokratie liegen in ihrer Fehlerkorrektur und gesellschaftlichen Akzeptanz: Weil Opposition, Bundesrat, Wissenschaft, freie Medien und Gerichte Maßnahmen frühzeitig hinterfragen, werden riskante Schnellschüsse eher abgefangen. Kompromisse tragen oft länger als per Dekret verordnete Beschlüsse.",
+      "Zugleich zeigen sich echte Reibungsverluste: Abstimmungen zwischen mehreren Koalitionspartnern, unterschiedlichen Mehrheiten in Bundestag und Bundesrat sowie komplexe Zuständigkeiten zwischen Bund, Ländern und Kommunen können Vorhaben verlangsamen oder zu kleinteiligen Kompromissen führen.",
+      "Deshalb lässt sich die Problemlösungsfähigkeit nicht pauschal mit Ja oder Nein bewerten, sondern nur am konkreten Fall mithilfe belastbarer Materialien: Wurde das Problem rechtzeitig erkannt? Fanden die Betroffenen Gehör? Wurden klare Finanzierungs- und Umsetzungswege beschlossen, und zeigen überprüfbare Daten später eine messbare Verbesserung?"
+    ],
+    "takeaway": "Die Problemlösungsfähigkeit der Demokratie zeigt sich an der Balance aus fairer Beteiligung (Input), wirksamen Ergebnissen (Output) und der Offenheit, Fehler durch Kritik und Kompromisse zu korrigieren.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-demokratie",
+      "bundestag-aufgaben",
+      "wiki-parlamentarische-demokratie"
+    ],
+    "figures": [
+      "demokratieProblemloesung"
+    ],
+    "quiz": {
+      "question": "Was prüfen Politikwissenschaftler bei der „Output-Legitimation“ demokratischer Politik?",
+      "answer": "Ob politische Entscheidungen drängende gesellschaftliche Probleme tatsächlich wirksam, zielgenau und verlässlich lösen.",
+      "wrong": [
+        "Ob möglichst viele Plakate vor einer Wahl gedruckt wurden.",
+        "Ob eine Regierung völlig ohne Beteiligung von Parlament und Bundesrat regiert."
+      ],
+      "explanation": "Während Input-Legitimation auf Beteiligung und faire Verfahren achtet, misst Output-Legitimation die tatsächliche Wirksamkeit der beschlossenen Lösungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stärken und Herausforderungen demokratischer Problemlösung ordnen",
+      "instruction": "Ordne vier typische Befunde aus der politischen Praxis den Stärken oder den Reibungspunkten der parlamentarischen Demokratie zu.",
+      "categories": [
+        "Stärke demokratischer Problemlösung",
+        "Reibungspunkt / Herausforderung"
+      ],
+      "entries": [
+        {
+          "text": "Durch Kritik von Opposition und Wissenschaft werden handwerkliche Fehler eines Gesetzes vor Inkrafttreten korrigiert.",
+          "target": 0,
+          "feedback": "Offene Debatten und mehrere Prüfinstanzen erhöhen die fachliche Qualität und Fehlerresistenz."
+        },
+        {
+          "text": "Streit um Zuständigkeiten und Finanzierung zwischen Bund und Ländern verzögert Investitionen in Schulen oder Netze.",
+          "target": 1,
+          "feedback": "Föderale und koalitionsinterne Abstimmungen können notwendige Entscheidungen spürbar bremsen."
+        },
+        {
+          "text": "Breit getragene Kompromisse bleiben auch nach einem Regierungswechsel stabil und verlässlich.",
+          "target": 0,
+          "feedback": "Hohe Akzeptanz sichert langfristige Planbarkeit für Bürgerinnen und Unternehmen."
+        },
+        {
+          "text": "Kurzfristige Wahltermine verleiten Regierungen manchmal dazu, langfristig nötige, aber unpopuläre Reformen aufzuschieben.",
+          "target": 1,
+          "feedback": "Das Spannungsverhältnis zwischen Wahlzyklen und Langfristaufgaben ist eine zentrale Herausforderung."
+        }
+      ],
+      "conclusion": "Wer sowohl Stärken als auch Reibungspunkte benennt, beurteilt die Leistungsfähigkeit der Demokratie realistisch statt pauschal."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Input-Legitimation und Output-Legitimation und gib für beide Seiten je ein Beispiel.",
+        "hints": [
+          "Denke beim Input an freie Wahlen, Anhörungen und Grundrechtsbindung.",
+          "Denke beim Output an funktionierende Infrastruktur, Umweltschutz oder soziale Absicherung."
+        ],
+        "model": "Input-Legitimation beschreibt, wie Entscheidungen zustande kommen: durch freie Wahlen, öffentliche Debatten, Anhörung von Betroffenen und Einhaltung von Verfassungsregeln (Beispiel: breite Ausschussanhörung zu einem Verkehrsgesetz). Output-Legitimation fragt dagegen nach dem Ergebnis: Löst die Maßnahme das reale Problem? (Beispiel: Fahren Züge danach tatsächlich zuverlässiger und bezahlbar?). Eine stabile Demokratie benötigt beides zugleich.",
+        "criteria": [
+          "Input-Legitimation (Verfahren und Beteiligung) korrekt erklärt",
+          "Output-Legitimation (Wirksamkeit der Ergebnisse) korrekt erklärt",
+          "Je ein passendes konkretes Beispiel genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Nimm begründet Stellung zur These: „Autoritäre Staaten handeln viel schneller und lösen Zukunftsprobleme deshalb besser als parlamentarische Demokratien.“",
+        "hints": [
+          "Erkenne an, dass autoritäre Systeme Entscheidungen ohne Koalitions- oder Parlamentsverhandlungen schneller verkünden können.",
+          "Prüfe anhand von Fehlerkorrektur, Korruptionskontrolle und Akzeptanz, wo die Demokratie überlegen bleibt."
+        ],
+        "model": "Tatsächlich können autoritäre Systeme Großprojekte oder Verbote ohne Widerspruch von Opposition, Ländern oder freien Medien rascher anordnen. Doch Geschwindigkeit bedeutet nicht Problemlösungskompetenz: Ohne kritische Presse, unabhängige Gerichte und freie Wissenschaft bleiben Fehlplanungen oft lange verdeckt und werden zu spät korrigiert. Demokratische Prozesse wirken im Alltag zwar zäher, bringen aber dank breiter Prüfung, Rechtssicherheit und Korrekturoffenheit oft nachhaltigere Ergebnisse hervor – solange Föderalismus und Verwaltung ausreichend handlungsfähig bleiben.",
+        "criteria": [
+          "Scheinbaren Geschwindigkeitsvorteil autoritärer Systeme sachlich eingeordnet",
+          "Demokratische Lern- und Fehlerkorrekturfähigkeit konkret begründet",
+          "Ausgewogenes Urteil unter Berücksichtigung demokratischer Reformaufgaben formuliert"
+        ]
+      }
+    }
+  }
+]

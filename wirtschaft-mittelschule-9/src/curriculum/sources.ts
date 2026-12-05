@@ -1,0 +1,421 @@
+import type { Track } from "../model/types";
+
+export const EDITORIAL_DATE = "3. Dezember 2026";
+export const CURRICULUM_URL_R =
+  "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/regelklasse";
+export const CURRICULUM_URL_M =
+  "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/mittlere-reife-klasse";
+
+export interface StageSpec {
+  lb: number;
+  title: string;
+  subtitle: string;
+  tracks: Track[];
+  hue: number;
+}
+
+/** One stage per Lernbereich, each with its own accent colour (hue for CSS tokens). */
+export const STAGES: StageSpec[] = [
+  {
+    lb: 1,
+    title: "Projekt",
+    subtitle: "Wohnen, Waren testen und die Leittextmethode selbständig anwenden",
+    tracks: ["R", "M"],
+    hue: 168,
+  },
+  {
+    lb: 2,
+    title: "Arbeit",
+    subtitle: "Wandel der Arbeitswelt, Beschäftigungsformen und Arbeitslosigkeit",
+    tracks: ["R", "M"],
+    hue: 215,
+  },
+  {
+    lb: 3,
+    title: "Berufsorientierung",
+    subtitle: "Berufswahlportfolio, Berufswege und eine begründete Berufsentscheidung",
+    tracks: ["R", "M"],
+    hue: 30,
+  },
+  {
+    lb: 4,
+    title: "Wirtschaft",
+    subtitle: "Verwaltung und Personal, Geldinstitute, Geld anlegen und leihen, soziale Marktwirtschaft",
+    tracks: ["R", "M"],
+    hue: 282,
+  },
+  {
+    lb: 5,
+    title: "Recht",
+    subtitle: "Ausbildungsvertrag, Jugendarbeitsschutz, Geldgeschäfte und sicher online",
+    tracks: ["R", "M"],
+    hue: 350,
+  },
+  {
+    lb: 6,
+    title: "Technik",
+    subtitle: "Technikeinsatz im Projekt vergleichen, Grenzen und Qualitätskontrolle",
+    tracks: ["R", "M"],
+    hue: 128,
+  },
+];
+
+const gii = (path: string) => `https://www.gesetze-im-internet.de/${path}.html`;
+
+/** Every link was fetched on 3 December 2026 and its page title read (see docs). */
+export const SOURCES = [
+  { id: "lpr", label: "LehrplanPLUS · Wirtschaft und Beruf R9 (Regelklasse)", url: CURRICULUM_URL_R },
+  { id: "lpm", label: "LehrplanPLUS · Wirtschaft und Beruf M9 (Mittlere-Reife-Klasse)", url: CURRICULUM_URL_M },
+  {
+    id: "profil",
+    label: "LehrplanPLUS · Fachprofil Wirtschaft und Beruf an der Mittelschule",
+    url: "https://www.lehrplanplus.bayern.de/fachprofil/mittelschule/wib",
+  },
+  {
+    id: "mso",
+    label: "BayMSO Anlage 1 · Stundentafel für die Mittelschule",
+    url: "https://www.gesetze-bayern.de/Content/Document/BayMSO-ANL_1",
+  },
+  { id: "meinberuf", label: "meinBERUF · Bundesagentur für Arbeit", url: "https://www.arbeitsagentur.de/bildung" },
+  { id: "baausbildung", label: "Ausbildung · Bundesagentur für Arbeit", url: "https://www.arbeitsagentur.de/bildung/ausbildung" },
+  { id: "berufenet", label: "BERUFENET · Bundesagentur für Arbeit", url: "https://web.arbeitsagentur.de/berufenet/" },
+  {
+    id: "checku",
+    label: "Check-U · Berufsorientierungstest der Bundesagentur für Arbeit",
+    url: "https://www.arbeitsagentur.de/bildung/welche-ausbildung-welches-studium-passt",
+  },
+  { id: "jobsuche", label: "Jobsuche der Bundesagentur für Arbeit", url: "https://www.arbeitsagentur.de/jobsuche/" },
+  { id: "lehrstellenradar", label: "Lehrstellenradar der Handwerkskammern", url: "https://www.lehrstellen-radar.de/" },
+  { id: "ihk", label: "Industrie- und Handelskammern (IHK)", url: "https://www.ihk.de/" },
+  { id: "bibb", label: "Bundesinstitut für Berufsbildung (BIBB)", url: "https://www.bibb.de/" },
+  { id: "aufstieg", label: "Aufstiegs-BAföG · Förderung der Fortbildung", url: "https://www.aufstiegs-bafoeg.de/" },
+  {
+    id: "baalg",
+    label: "Arbeitsuchend melden und Arbeitslosengeld erhalten · Bundesagentur für Arbeit",
+    url: "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld",
+  },
+  { id: "bastatistik", label: "Statistik der Bundesagentur für Arbeit (Arbeitsmarktzahlen)", url: "https://statistik.arbeitsagentur.de/" },
+  {
+    id: "destatisvpi",
+    label: "Statistisches Bundesamt · Verbraucherpreisindex und Inflationsrate",
+    url: "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/_inhalt.html",
+  },
+  {
+    id: "ezb",
+    label: "Europäische Zentralbank · Inflationsziel von 2 %",
+    url: "https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.de.html",
+  },
+  {
+    id: "bbzahlungsverkehr",
+    label: "Deutsche Bundesbank · Unbarer Zahlungsverkehr",
+    url: "https://www.bundesbank.de/de/aufgaben/unbarer-zahlungsverkehr",
+  },
+  { id: "bbgeldpolitik", label: "Deutsche Bundesbank · Geldpolitik", url: "https://www.bundesbank.de/de/aufgaben/geldpolitik" },
+  { id: "einlagensicherung", label: "Entschädigungseinrichtung deutscher Banken (Einlagensicherung)", url: "https://www.einlagensicherung.de/" },
+  {
+    id: "vzkredit",
+    label: "Verbraucherzentrale · Kredit, Schulden, Insolvenz",
+    url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz",
+  },
+  { id: "schuldnerberatung", label: "meine-schulden.de · Schuldnerberatung finden", url: "https://www.meine-schulden.de/" },
+  { id: "vzphishing", label: "Verbraucherzentrale · Phishing-Radar: Aktuelle Warnungen", url: "https://www.verbraucherzentrale.de/phishing-radar" },
+  { id: "vzfakeshop", label: "Verbraucherzentrale · Fakeshop-Finder", url: "https://www.verbraucherzentrale.de/fakeshopfinder-71560" },
+  {
+    id: "polizeiphishing",
+    label: "Polizeiliche Kriminalprävention · Phishing",
+    url: "https://www.polizei-beratung.de/themen-und-tipps/gefahren-im-internet/phishing/",
+  },
+  { id: "sperrnotruf", label: "Sperr-Notruf 116 116", url: "https://www.sperr-notruf.de/" },
+  { id: "drv", label: "Deutsche Rentenversicherung", url: "https://www.deutsche-rentenversicherung.de/" },
+  { id: "bmassv", label: "BMAS · Sozialversicherung", url: "https://www.bmas.de/DE/Soziales/Sozialversicherung/sozialversicherung.html" },
+  {
+    id: "bmasmindestlohn",
+    label: "BMAS · Mindestlohn: Höhe, Anspruch und aktuelle Regelungen",
+    url: "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html",
+  },
+  { id: "minijob", label: "Minijob-Zentrale · Alles rund um Minijobs", url: "https://www.minijob-zentrale.de/" },
+  {
+    id: "bpbsozmw",
+    label: "bpb · Lexikon der Wirtschaft: soziale Marktwirtschaft",
+    url: "https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/20642/soziale-marktwirtschaft/",
+  },
+  {
+    id: "uba",
+    label: "Umweltbundesamt · Umwelt- und Energiemanagement",
+    url: "https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement",
+  },
+  { id: "dguv", label: "Deutsche Gesetzliche Unfallversicherung (DGUV)", url: "https://www.dguv.de/de/index.jsp" },
+  { id: "bbig1", label: "BBiG § 1 · Ziele und Begriffe der Berufsbildung (Fortbildung, Umschulung)", url: gii("bbig_2005/__1") },
+  { id: "bbig10", label: "BBiG § 10 · Vertrag", url: gii("bbig_2005/__10") },
+  { id: "bbig11", label: "BBiG § 11 · Vertragsabfassung (Mindestinhalte in Textform)", url: gii("bbig_2005/__11") },
+  { id: "bbig13", label: "BBiG § 13 · Verhalten während der Berufsausbildung (Pflichten der Auszubildenden)", url: gii("bbig_2005/__13") },
+  { id: "bbig14", label: "BBiG § 14 · Berufsausbildung (Pflichten der Ausbildenden)", url: gii("bbig_2005/__14") },
+  { id: "bbig15", label: "BBiG § 15 · Freistellung, Anrechnung", url: gii("bbig_2005/__15") },
+  { id: "bbig16", label: "BBiG § 16 · Zeugnis", url: gii("bbig_2005/__16") },
+  { id: "bbig17", label: "BBiG § 17 · Vergütungsanspruch und Mindestvergütung", url: gii("bbig_2005/__17") },
+  { id: "bbig20", label: "BBiG § 20 · Probezeit (ein bis vier Monate)", url: gii("bbig_2005/__20") },
+  { id: "bbig21", label: "BBiG § 21 · Beendigung", url: gii("bbig_2005/__21") },
+  { id: "bbig22", label: "BBiG § 22 · Kündigung", url: gii("bbig_2005/__22") },
+  { id: "jarbschg8", label: "JArbSchG § 8 · Dauer der Arbeitszeit (8 Std. täglich, 40 Std. wöchentlich)", url: gii("jarbschg/__8") },
+  { id: "jarbschg9", label: "JArbSchG § 9 · Berufsschule", url: gii("jarbschg/__9") },
+  { id: "jarbschg11", label: "JArbSchG § 11 · Ruhepausen", url: gii("jarbschg/__11") },
+  { id: "jarbschg12", label: "JArbSchG § 12 · Schichtzeit", url: gii("jarbschg/__12") },
+  { id: "jarbschg13", label: "JArbSchG § 13 · Tägliche Freizeit (12 Std.)", url: gii("jarbschg/__13") },
+  { id: "jarbschg14", label: "JArbSchG § 14 · Nachtruhe", url: gii("jarbschg/__14") },
+  { id: "jarbschg15", label: "JArbSchG § 15 · Fünf-Tage-Woche", url: gii("jarbschg/__15") },
+  { id: "jarbschg19", label: "JArbSchG § 19 · Urlaub", url: gii("jarbschg/__19") },
+  { id: "jarbschg32", label: "JArbSchG § 32 · Erstuntersuchung", url: gii("jarbschg/__32") },
+  { id: "bgb2", label: "BGB § 2 · Eintritt der Volljährigkeit", url: gii("bgb/__2") },
+  { id: "bgb104", label: "BGB § 104 · Geschäftsunfähigkeit", url: gii("bgb/__104") },
+  { id: "bgb106", label: "BGB § 106 · Beschränkte Geschäftsfähigkeit Minderjähriger", url: gii("bgb/__106") },
+  { id: "bgb107", label: "BGB § 107 · Einwilligung des gesetzlichen Vertreters", url: gii("bgb/__107") },
+  { id: "bgb110", label: "BGB § 110 · Bewirken der Leistung mit eigenen Mitteln („Taschengeldparagraf“)", url: gii("bgb/__110") },
+  { id: "bgb1643", label: "BGB § 1643 · Genehmigungsbedürftige Rechtsgeschäfte", url: gii("bgb/__1643") },
+  { id: "bgb1854", label: "BGB § 1854 · Genehmigung für sonstige Rechtsgeschäfte (Nr. 2: Kreditaufnahme)", url: gii("bgb/__1854") },
+  { id: "bgb312g", label: "BGB § 312g · Widerrufsrecht", url: gii("bgb/__312g") },
+  { id: "bgb312j", label: "BGB § 312j · Besondere Pflichten im elektronischen Geschäftsverkehr („zahlungspflichtig bestellen“)", url: gii("bgb/__312j") },
+  { id: "bgb355", label: "BGB § 355 · Widerrufsrecht bei Verbraucherverträgen (14 Tage)", url: gii("bgb/__355") },
+  { id: "bgb356", label: "BGB § 356 · Widerrufsrecht bei Fernabsatzverträgen (Fristbeginn)", url: gii("bgb/__356") },
+  { id: "bgb675l", label: "BGB § 675l · Pflichten des Zahlungsdienstnutzers (Sicherheitsmerkmale schützen, Verlust melden)", url: gii("bgb/__675l") },
+  { id: "bgb675u", label: "BGB § 675u · Haftung des Zahlungsdienstleisters für nicht autorisierte Zahlungen", url: gii("bgb/__675u") },
+  { id: "bgb675v", label: "BGB § 675v · Haftung des Zahlers bei missbräuchlicher Nutzung", url: gii("bgb/__675v") },
+  { id: "bgb675x", label: "BGB § 675x · Erstattungsanspruch bei Lastschriften", url: gii("bgb/__675x") },
+  { id: "zag55", label: "ZAG § 55 · Starke Kundenauthentifizierung", url: gii("zag_2018/__55") },
+  { id: "zkg31", label: "ZKG § 31 · Anspruch auf ein Basiskonto", url: gii("zkg/__31") },
+  { id: "einsig8", label: "EinSiG § 8 · Deckungssumme (100.000 Euro)", url: gii("einsig/__8") },
+  { id: "pangv16", label: "PAngV § 16 · Verbraucherdarlehen (effektiver Jahreszins)", url: gii("pangv_2022/__16") },
+  { id: "sgb4_8", label: "SGB IV § 8 · Geringfügige Beschäftigung, Geringfügigkeitsgrenze", url: gii("sgb_4/__8") },
+  { id: "sgb4_20", label: "SGB IV § 20 · Aufbringung der Mittel der Sozialversicherung", url: gii("sgb_4/__20") },
+  { id: "aueg1", label: "AÜG § 1 · Arbeitnehmerüberlassung (Höchstdauer 18 Monate)", url: gii("a_g/__1") },
+  { id: "aueg8", label: "AÜG § 8 · Grundsatz der Gleichstellung", url: gii("a_g/__8") },
+  { id: "sgb3_136", label: "SGB III § 136 · Anspruch auf Arbeitslosengeld", url: gii("sgb_3/__136") },
+  { id: "sgb3_149", label: "SGB III § 149 · Höhe des Arbeitslosengeldes (60 % bzw. 67 %)", url: gii("sgb_3/__149") },
+  { id: "sgb2_19", label: "SGB II § 19 · Grundsicherungsgeld", url: gii("sgb_2/__19") },
+  { id: "milog1", label: "MiLoG § 1 · Mindestlohn", url: gii("milog/__1") },
+  { id: "stabg1", label: "StabG § 1 · Gesamtwirtschaftliches Gleichgewicht („magisches Viereck“)", url: gii("stabg/__1") },
+];
+
+export const FORMULAS: Array<{ lb: number; name: string; rule: string; lesson: string }> = [
+  {
+    lb: 1,
+    name: "Vollständige Handlung (5 Phasen)",
+    rule: "Projektinitiative → Projektplanung → Projektdurchführung → Projektpräsentation → Projektreflexion",
+    lesson: "pr-projekt-wohnen",
+  },
+  {
+    lb: 1,
+    name: "Wandfläche und Farbbedarf",
+    rule: "Wandfläche = Umfang · Raumhöhe − Fenster und Türen; Liter = Fläche · Anstriche : Ergiebigkeit; Eimer aufrunden",
+    lesson: "pr-projekt-wohnen",
+  },
+  {
+    lb: 1,
+    name: "Leittextmethode (6 Schritte)",
+    rule: "Informieren → Planen → Entscheiden → Ausführen → Kontrollieren → Bewerten",
+    lesson: "pr-leittext-selbstaendig",
+  },
+  {
+    lb: 1,
+    name: "Projektzeit mit Puffer",
+    rule: "Gesamtzeit = Arbeitszeit · (1 + Puffer in % : 100); Wochen = Gesamtzeit : Projektstunden pro Woche (aufrunden)",
+    lesson: "pr-leittext-selbstaendig",
+  },
+  {
+    lb: 1,
+    name: "Testurteil (gewichtete Punkte)",
+    rule: "Gesamtpunkte = Summe aus Punkte · Gewicht; die Gewichte ergeben zusammen 100 %",
+    lesson: "pr-waren-testen",
+  },
+  {
+    lb: 1,
+    name: "Gutes Projektthema (M9)",
+    rule: "Bezug zum Wahlpflichtfach · Nutzen für eine Zielgruppe · machbar in Zeit, Geld und Können · messbares Ergebnis",
+    lesson: "pr-themenvorschlag",
+  },
+  {
+    lb: 2,
+    name: "Wirtschaftssektoren",
+    rule: "Primär: Urproduktion · sekundär: Industrie und Handwerk · tertiär: Dienstleistungen; Anteil = Sektor : alle Erwerbstätigen · 100 %",
+    lesson: "ar-tertiarisierung",
+  },
+  {
+    lb: 2,
+    name: "Antworten auf den Wandel",
+    rule: "Mobilität (Ort) · Flexibilität (Zeit und Aufgaben) · lebenslanges Lernen (Weiterbildung) · Qualifikation",
+    lesson: "ar-mobilitaet-lebenslanges-lernen",
+  },
+  {
+    lb: 2,
+    name: "Minijob-Grenze (§ 8 SGB IV)",
+    rule: "Geringfügigkeitsgrenze = Mindestlohn · 130 : 3, aufgerundet; 2026: 13,90 € · 130 : 3 ≈ 603 € im Monat",
+    lesson: "ar-beschaeftigungsverhaeltnisse",
+  },
+  {
+    lb: 2,
+    name: "Arbeitslosenquote (vereinfacht)",
+    rule: "Quote = Arbeitslose : (Erwerbstätige + Arbeitslose) · 100 %",
+    lesson: "ar-arbeitslosigkeit-qualifikation",
+  },
+  {
+    lb: 3,
+    name: "Berufswahlportfolio",
+    rule: "Interessen und Stärken · Praktikumsberichte · Beratungsnotizen · Bewerbungsunterlagen · Termine und Fristen",
+    lesson: "bo-berufswahlportfolio",
+  },
+  {
+    lb: 3,
+    name: "Wege nach der Schule",
+    rule: "Ausbildung (dual oder schulisch) → Weiterbildung (Anpassung) → Fortbildung (Meister, Techniker, Fachwirt) → ggf. Studium",
+    lesson: "bo-aus-weiter-fortbildung",
+  },
+  {
+    lb: 3,
+    name: "Entscheidungsmatrix",
+    rule: "Nutzwert = Summe aus Punkte · Gewicht; Plan B für den Fall einer Absage festlegen",
+    lesson: "bo-berufsentscheidung",
+  },
+  {
+    lb: 3,
+    name: "Bewerbungsmappe (M9)",
+    rule: "Anschreiben · Lebenslauf · Zeugnisse · Praktikumsbescheinigungen · weitere Nachweise; online als eine PDF-Datei",
+    lesson: "bo-bewerbungsmappe-ausbildung",
+  },
+  {
+    lb: 3,
+    name: "Persönliche Wirkung (M9)",
+    rule: "Kleidung · Gestik · Mimik · Sprache",
+    lesson: "bo-vorstellungsgespraech",
+  },
+  {
+    lb: 3,
+    name: "Angebots-Nachfrage-Relation (M9)",
+    rule: "ANR = Ausbildungsangebote : Nachfragende · 100 (unter 100: mehr Bewerbende als Plätze)",
+    lesson: "bo-regionaler-arbeitsmarkt",
+  },
+  {
+    lb: 4,
+    name: "Vier Grundfunktionen",
+    rule: "Beschaffung · Produktion · Absatz · Verwaltung (Planung, Organisation, Kontrolle)",
+    lesson: "wi-verwaltung-erkundung",
+  },
+  {
+    lb: 4,
+    name: "Soll-Ist-Vergleich",
+    rule: "Abweichung = Ist − Soll; Abweichung in % = Abweichung : Soll · 100",
+    lesson: "wi-verwaltung-erkundung",
+  },
+  {
+    lb: 4,
+    name: "Personalbedarf und Personalkosten",
+    rule: "Personen = Arbeitsstunden : verfügbare Stunden je Person (aufrunden); Personalkosten = Brutto + Arbeitgeberanteil",
+    lesson: "wi-personalwirtschaft",
+  },
+  {
+    lb: 4,
+    name: "Zinsgeschäft der Banken",
+    rule: "Zinsüberschuss = Kreditzinsen − Sparzinsen",
+    lesson: "wi-geldinstitute",
+  },
+  {
+    lb: 4,
+    name: "Kontostand",
+    rule: "Neuer Kontostand = alter Kontostand + Gutschriften − Belastungen; unter 0 €: Dispokredit",
+    lesson: "wi-bargeldloser-zahlungsverkehr",
+  },
+  {
+    lb: 4,
+    name: "Zinsen und Zinseszins",
+    rule: "Z = K · p : 100 (für ein Jahr); mit Zinseszins wächst das Kapital jedes Jahr um p % des neuen Standes",
+    lesson: "wi-geldanlagen",
+  },
+  {
+    lb: 4,
+    name: "Magisches Dreieck der Geldanlage",
+    rule: "Sicherheit · Rentabilität · Liquidität: Keine Anlage erfüllt alle drei Ziele zugleich am besten",
+    lesson: "wi-geldanlagen",
+  },
+  {
+    lb: 4,
+    name: "Kreditkosten",
+    rule: "Kreditkosten = Monatsrate · Anzahl der Raten − Kreditbetrag; Dispo: Z = K · p · t : (100 · 360)",
+    lesson: "wi-kredite",
+  },
+  {
+    lb: 4,
+    name: "Arbeitslosengeld (§ 149 SGB III)",
+    rule: "60 % des Leistungsentgelts, mit Kind 67 %",
+    lesson: "wi-arbeitsmarkt",
+  },
+  {
+    lb: 4,
+    name: "Fünf Säulen der Sozialversicherung",
+    rule: "Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung; Unfallversicherung zahlt der Arbeitgeber allein",
+    lesson: "wi-soziale-sicherung",
+  },
+  {
+    lb: 4,
+    name: "Wachstumsrate",
+    rule: "Wachstum in % = (BIP neu − BIP alt) : BIP alt · 100; Phasen: Aufschwung → Hochkonjunktur → Abschwung → Tiefstand",
+    lesson: "wi-wachstum-konjunktur",
+  },
+  {
+    lb: 4,
+    name: "Inflationsrate",
+    rule: "Inflationsrate = (VPI neu − VPI alt) : VPI alt · 100; Ziel der EZB: 2 % mittelfristig",
+    lesson: "wi-preisstabilitaet",
+  },
+  {
+    lb: 5,
+    name: "Berufsausbildungsvertrag (§§ 11, 20, 22 BBiG)",
+    rule: "Mindestinhalte in Textform · Probezeit 1 bis 4 Monate · in der Probezeit jederzeit kündbar, danach nur aus wichtigem Grund oder mit 4 Wochen bei Berufsaufgabe",
+    lesson: "re-ausbildungsvertrag",
+  },
+  {
+    lb: 5,
+    name: "Pflichten im Ausbildungsverhältnis",
+    rule: "Azubi: lernen, Weisungen folgen, Berufsschule, Ausbildungsnachweis, Schweigepflicht (§ 13) · Betrieb: ausbilden, Ausbildungsmittel kostenlos, freistellen, Vergütung, Zeugnis (§§ 14–17)",
+    lesson: "re-rechte-pflichten-ausbildung",
+  },
+  {
+    lb: 5,
+    name: "Arbeitszeit Jugendlicher in der Ausbildung",
+    rule: "8 Std. täglich, 40 Std. wöchentlich (§ 8) · langer Berufsschultag zählt mit der durchschnittlichen täglichen Arbeitszeit (§ 9) · 6 bis 20 Uhr (§ 14) · 12 Std. Freizeit (§ 13)",
+    lesson: "re-jugendarbeitsschutz-ausbildung",
+  },
+  {
+    lb: 5,
+    name: "Urlaub (§ 19 JArbSchG)",
+    rule: "Unter 16 Jahren: 30 Werktage · unter 17: 27 · unter 18: 25 (Alter zu Beginn des Kalenderjahres)",
+    lesson: "re-jugendarbeitsschutz-ausbildung",
+  },
+  {
+    lb: 5,
+    name: "Geschäftsfähigkeit (§§ 104–110 BGB)",
+    rule: "Unter 7: geschäftsunfähig · 7 bis 17: beschränkt geschäftsfähig (Zustimmung, Taschengeldparagraf) · ab 18: voll geschäftsfähig",
+    lesson: "re-geldgeschaefte-rechtlich",
+  },
+  {
+    lb: 5,
+    name: "Sicher online",
+    rule: "Widerruf 14 Tage (§ 355 BGB) · Button „zahlungspflichtig bestellen“ (§ 312j) · Zwei-Faktor-Freigabe · PIN und TAN nie weitergeben · Sperr-Notruf 116 116",
+    lesson: "re-onlinegeschaefte-sicherheit",
+  },
+  {
+    lb: 6,
+    name: "Mieten oder kaufen?",
+    rule: "Mietkosten = Mietpreis je Tag · Tage; Kauf lohnt ab Kaufpreis : Mietpreis je Tag (aufrunden)",
+    lesson: "te-technikeinsatz-vergleichen",
+  },
+  {
+    lb: 6,
+    name: "Grenzen der Machbarkeit",
+    rule: "Zeit · Kosten · Können · Sicherheit und Vorschriften · Ausstattung · Umwelt",
+    lesson: "te-grenzen-machbarkeit",
+  },
+  {
+    lb: 6,
+    name: "Ausschussquote (M9)",
+    rule: "Ausschussquote = fehlerhafte Teile : geprüfte Teile · 100 %; Toleranz = Sollwert ± erlaubte Abweichung",
+    lesson: "te-qualitaetskontrolle-testverfahren",
+  },
+];
