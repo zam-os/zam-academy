@@ -90,6 +90,7 @@
   "gpg-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "geographie-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"]},
   "hsu-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
@@ -155,6 +156,7 @@
   "wirtschaft-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-recht-gymnasium-8": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-gymnasium-9": {"cellChecks": ["validate-migration"]},
+  "wirtschaft-recht-gymnasium-10": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-realschule-8": {"cellChecks": ["validate-migration"]},
   "wirtschaft-recht-realschule-9": {"cellChecks": ["validate-migration"]}
 }
