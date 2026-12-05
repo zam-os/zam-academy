@@ -1,41 +1,58 @@
-# Latin 9 Gymnasium · First foreign language
+# Latein 10 Gymnasium (Bayern)
 
-This Bavarian ZAM Academy package starts after Grade 8 L1. The official
-curriculum is shared by L1 and L2 from Grade 9. Its 22 German-language
-lessons use original Latin excerpts and short worked examples. Each lesson
-has a three-goal workshop, a quick check, two short-answer questions and
-two written tasks with self-assessment criteria.
+Offlinefähiges Lernpaket für den gemeinsamen LehrplanPLUS-Fachlehrplan von
+Latein 10 als 1. und 2. Fremdsprache am bayerischen Gymnasium. Das Paket enthält
+41 Lektionen in sechs Etappen und 123 verknüpfte ZAM-Karten (drei je Lektion).
+Jede Lektion verbindet Originallektüre und Erklärung mit einer
+Entdeckerwerkstatt, Schnellcheck, Kurzaufgaben und zwei Aufgabenstufen mit
+Muster und Vergleichskriterien.
 
-| Stage | Lessons | Reading and practice |
+## Lernpfad
+
+| Etappe | Lektionen | Schwerpunkt |
 | --- | ---: | --- |
-| Transition reading | 4 | Phaedrus on accusations, flattery and the function of a fable's moral |
-| Power and politics | 6 | Nepos on Hannibal, Caesar's geography and account of the Helvetii, Suetonius at the Rubicon |
-| Satire | 5 | Martial's epigrams, translation comparison, the elegiac couplet and reception |
-| Vocabulary | 2 | Idioms, dictionary entries and cultural vocabulary |
-| Forms and syntax | 3 | Historic present, indirect speech and revision in context |
-| Method | 2 | Skimming, constructing a translation, comparing sources and presenting findings |
+| Rede und Brief | 14 | Ciceros Prozessreden und Plinius’ Briefe: Redeaufbau, Stilmittel, Werte, Briefgattung und Rezeption |
+| Liebe und Leidenschaft | 11 | Catull und Ovids *Ars amatoria*: Elegie, elegisches Distichon, Übersetzungsvergleich und Rezeption |
+| Rom und Europa | 6 | Einhard, *Legenda aurea*, Carmina Burana, Piccolomini und lateinische Inschriften |
+| Wortschatz | 3 | Lektürevokabular, Polysemie und Wendungen im Kontext |
+| Formen- und Satzlehre | 3 | Besonderheiten der Lektüre, Satzperioden und lateinisch-deutscher Sprachvergleich |
+| Methodik | 4 | Kursorisches Lesen, Wörterbuch- und Grammatikarbeit, Übersetzungsvergleich sowie Recherche und Präsentation |
 
-The workshops include a river scene for Phaedrus, a schematic map for
-Caesar, a timeline and a public-domain Turner painting for Hannibal, and
-line-by-line scansion for Martial. The app stores progress and drafts in
-the browser. The cell contains 66 cards, each linked to its lesson. The
-package starts at version 0.0, with teacher review pending.
+Die App enthält Werkstätten, interaktive Schaubilder, eine Formensammlung und
+stabile Deep-Links zu den Lektionen. Das Paket ergänzt Unterricht, den die App
+nicht selbst durchführen oder bewerten kann, insbesondere Vorträge, freies
+Sprechen, das Präsentieren und gemeinsame Projekte. Fortschritt und freiwillige
+Texte bleiben ausschließlich unter `latein_gym10_academy_progress_v1` im
+aktuellen Browser; die App liest, bewertet oder versendet diese Texte nicht.
+„Lokalen Fortschritt zurücksetzen“ löscht Fortschritt und Texte.
 
-## Start and verify
+## Starten und prüfen
+
+Der Entwicklungsserver verwendet Port 5337.
 
 ```sh
 npm ci
 npm run dev
-npm run typecheck
+npx tsc --noEmit
 npm test
+npm run build
 npm run package:zip
 node scripts/verify-browser.mjs
 ```
 
-Open the HTML inside the ZIP in a browser to work offline. The archive
-includes startup scripts for macOS, Windows and Linux.
+`package:zip` baut das selbständige HTML und packt die Startprogramme für
+macOS, Windows und Linux dazu. `verify-browser.mjs` prüft den Lernpfad, beide
+Aufgabenstufen, Desktop- und Mobilansichten sowie lokale Speicherung ohne
+Netzwerkrequests.
 
-The [coverage and migration notes](../docs/latein-gymnasium-9-l1-coverage.md)
-record the curriculum boundary, source editions and approved history
-mapping. [Source checks](source-checks.json) record the actual page titles
-and the passage comparison.
+Die [Lehrplanmatrix](coverage.json) ordnet alle 52 wortwörtlich geprüften
+LehrplanPLUS-Erwartungen den Lektionen zu. [source-checks.json](source-checks.json)
+dokumentiert die 29 Quellen mit realen Seitentiteln und den Vergleich der
+222 lateinischen Textzeilen. Weitere Nachweise, die Abgrenzung zu den
+Jahrgangsstufen 9 und 11 sowie den Kartenvorschlag dokumentiert
+[docs/latein-gymnasium-10-coverage.md](../docs/latein-gymnasium-10-coverage.md).
+
+Version 0.0 steht zur Lehrkraftprüfung bereit. Es gibt noch keine
+Lehrkräfte-Videos. Das erste Bündeln enthält weder `replaces` noch
+`retired_items`; die Zuordnung alter Karten ist ausdrücklich nur ein Vorschlag
+und bleibt bis zu Thomas’ Freigabe gesperrt.

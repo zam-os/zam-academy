@@ -373,7 +373,7 @@ function renderReference(): void {
 	<dt>Lehrgedicht</dt><dd>Eine Anleitung in Versen. Ovids Ars amatoria verspricht eine Kunst des Liebens und spielt mit dem Ernst der Gattung (ars 1,1–8).</dd>
 	<dt>Vita und Legende</dt><dd>Eine Vita beschreibt ein Leben nach dem Vorbild der antiken Biografien (Einhard); eine Legende erzählt, um Verehrung und Belehrung zu stiften (Legenda aurea).</dd>
 	<dt>Inschrift</dt><dd>Öffentlicher Text auf Stein mit Abkürzungen. <span lang="la">In h(onorem) d(omus) d(ivinae)</span> heißt „zu Ehren des göttlichen Kaiserhauses“.</dd></dl></section>
-	<section class="panel"><h2>Verse scandieren</h2><dl class="reference-terms">
+	<section class="panel"><h2>Verse skandieren</h2><dl class="reference-terms">
 	<dt>Hexameter</dt><dd>Sechs Füße: — ◡ ◡ oder — —; der fünfte Fuß ist meist ein Daktylus, der letzte zweisilbig (— ×).</dd>
 	<dt>Pentameter</dt><dd>Zwei Hälften mit festem Einschnitt: — ◡ ◡ (oder — —) | — ◡ ◡ | — ‖ — ◡ ◡ | — ◡ ◡ | ×.</dd>
 	<dt>Quantität</dt><dd>Eine Silbe ist von Natur lang (Diphthong, langer Vokal) oder durch Position lang (zwei folgende Konsonanten, auch x und z).</dd>
