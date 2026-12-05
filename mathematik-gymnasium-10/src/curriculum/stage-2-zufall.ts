@@ -10,7 +10,7 @@ import {
   practice,
   range,
 } from "./builders";
-import { choiceField, numberField } from "./helpers";
+import { choiceField, exactNumber, type NumericalSlip } from "./helpers";
 
 export function urn(red: number, blue: number, replace: number) {
   const size = red + blue;
@@ -229,8 +229,15 @@ const piLab: LabDefinition = {
   actions: runActions,
 };
 
-const probability = (label: string, value: number) =>
-  numberField(label, 100 * value, "%", 2, { tolerance: 0 });
+const probability = (label: string, value: number, ...slips: NumericalSlip[]) =>
+  exactNumber(
+    label,
+    100 * value,
+    "%",
+    2,
+    ...slips.map(([answer, hint]): NumericalSlip => [100 * answer, hint]),
+    [value, "Du hast den Dezimalanteil eingegeben. Wandle ihn in Prozent um."],
+  );
 const pathRule = formula(
   "Pfadregeln",
   "P(Pfad) = Produkt der Astwahrscheinlichkeiten; P(Ereignis) = Summe der passenden Pfade",
@@ -288,6 +295,10 @@ export const CHANCE = [
             probability(
               "Wahrscheinlichkeit =",
               (level === 1 ? blue : red) / (red + blue - 1),
+              [
+                (level === 1 ? blue : red) / (red + blue),
+                "Das erste Los fehlt. Verringere den Nenner beim zweiten Zug um eins.",
+              ],
             ),
           ],
           "Verändere zuerst den Vorrat entsprechend der ersten Ziehung.",
@@ -304,13 +315,27 @@ export const CHANCE = [
           `Ziehe zweimal ohne Zurücklegen aus ${red} roten und ${blue} blauen Kugeln. Wie groß ist die Wahrscheinlichkeit des ersten roten Astes?`,
           `Aus ${red} gültigen und ${blue} ungültigen Gutscheinen wurde zuerst ein gültiger gezogen. Finde die Wahrscheinlichkeit für einen ungültigen beim nächsten Zug und ob sie gegenüber dem ersten Zug gestiegen ist.`,
           level === 1
-            ? [probability("Erster roter Ast =", p.red)]
+            ? [
+                probability("Erster roter Ast =", p.red, [
+                  p.redAfterRed,
+                  "Beim ersten Zug ist der Vorrat noch vollständig.",
+                ]),
+              ]
             : [
-                probability("Nächster ungültiger =", 1 - p.redAfterRed),
+                probability("Nächster ungültiger =", 1 - p.redAfterRed, [
+                  1 - p.red,
+                  "Das ist der Anteil beim ersten Zug. Die gültige Karte wurde inzwischen entfernt.",
+                ]),
                 choiceField(
                   "Im Vergleich zum ersten Zug",
                   ["Gestiegen", "Gesunken", "Unverändert"],
                   0,
+                  {
+                    Gesunken:
+                      "Es gibt weiterhin gleich viele ungültige Gutscheine und insgesamt ein Los weniger.",
+                    Unverändert:
+                      "Die erste Karte wurde entfernt: Der Nenner des Anteils ist kleiner geworden.",
+                  },
                 ),
               ],
           "Bei derselben Zahl günstiger Lose vergrößert ein kleinerer Nenner die Wahrscheinlichkeit.",
@@ -372,7 +397,21 @@ export const CHANCE = [
           level,
           `Eine Urne enthält ${red} rote und ${blue} blaue Kugeln. Berechne P(RR) beim Ziehen ohne Zurücklegen.`,
           `Für ein Tandem werden aus ${red} Personen der Klasse A und ${blue} der Klasse B zwei verschiedene Personen ausgelost. Wie wahrscheinlich sind sie aus verschiedenen Klassen?`,
-          [probability("P =", answer)],
+          [
+            probability(
+              "P =",
+              answer,
+              level === 1
+                ? [
+                    p.red ** 2,
+                    "Die erste rote Kugel fehlt beim zweiten Zug. Die beiden roten Äste haben verschiedene Anteile.",
+                  ]
+                : [
+                    answer / 2,
+                    "Das ist ein einzelner Pfad. Auch die umgekehrte Reihenfolge gehört zum Ereignis.",
+                  ],
+            ),
+          ],
           "Multipliziere zuerst auf dem Pfad; addiere, falls beide Reihenfolgen passen.",
           level === 1
             ? `P(RR) = ${red} : ${red + blue} · ${red - 1} : ${red + blue - 1}.`
@@ -390,7 +429,12 @@ export const CHANCE = [
           level,
           `Ein fairer ${sides}-seitiger Würfel wird zweimal geworfen. Berechne die Wahrscheinlichkeit, dass die höchste Augenzahl ausbleibt.`,
           `Du gewinnst, wenn bei drei Würfen mit einem fairen ${sides}-seitigen Würfel mindestens einmal die höchste Augenzahl fällt. Bestimme deine Gewinnchance.`,
-          [probability("P =", answer)],
+          [
+            probability("P =", answer, [
+              1 - answer,
+              "Das ist die Wahrscheinlichkeit des Gegenereignisses. Lies noch einmal, ob kein Treffer oder mindestens ein Treffer gesucht ist.",
+            ]),
+          ],
           "Bilde erst den Pfad »kein Treffer«. Beim Gewinn ist das das Gegenereignis.",
           `Die Wahrscheinlichkeit für eine kleinere Zahl ist ${sides - 1} : ${sides}; multipliziere sie pro Wurf einmal.`,
           `${fmt(100 * answer)} %`,
@@ -430,12 +474,17 @@ export const CHANCE = [
           `Bei ${n} Versuchen wird ${hits}-mal gewonnen. Berechne die relative Häufigkeit in Prozent.`,
           `Ein Wechselmodell liefert ${hits} Gewinne in ${n} Runden. Um wie viele Prozentpunkte liegt das Ergebnis über der theoretischen Wahrscheinlichkeit 2 : 3?`,
           [
-            numberField(
+            exactNumber(
               level === 1 ? "Häufigkeit =" : "Abstand =",
               100 * (hits / n - (level === 1 ? 0 : 2 / 3)),
               level === 1 ? "%" : "Prozentpunkte",
               2,
-              { tolerance: 0 },
+              [
+                level === 1 ? hits / n : (100 * hits) / n,
+                level === 1
+                  ? "Das ist der Dezimalanteil. Für Prozent multiplizierst du mit 100."
+                  : "Das ist die simulierte Trefferquote. Ziehe die theoretische Trefferquote in Prozent ab.",
+              ],
             ),
           ],
           "Bilde erst Treffer : Versuche. Für Prozentpunkte subtrahierst du zwei Prozentwerte.",
@@ -454,7 +503,12 @@ export const CHANCE = [
           level === 1
             ? [probability("Schätzung =", hits / n)]
             : [
-                choiceField("Modell", ["A", "B"], 0),
+                choiceField("Modell", ["A", "B"], 0, {
+                  B:
+                    mode === 2
+                      ? "Jeder Umschlag wird genau einmal vergeben. Mehrfachbelegung passt nicht zum Experiment."
+                      : "Mehrere Personen können denselben Geburtstag haben. Ohne Wiederholung könnte es keinen Treffer geben.",
+                }),
                 probability("Schätzung =", hits / n),
               ],
           "Prüfe, welche Wiederholung in der realen Situation möglich ist, und bilde den Trefferanteil.",
@@ -502,12 +556,17 @@ export const CHANCE = [
           `Im Einheitsquadrat treffen ${hits} von ${n} Punkten den Viertelkreis. Berechne die Schätzung für π.`,
           `Ein Protokoll meldet ${hits} Treffer unter ${n} Punkten. Wie groß ist die absolute Abweichung der π-Schätzung von π ≈ 3,14159? Runde auf drei Nachkommastellen.`,
           [
-            numberField(
+            exactNumber(
               "Wert =",
               level === 1 ? estimate : Math.abs(estimate - 3.14159),
               "",
               3,
-              { tolerance: 0 },
+              [
+                level === 1 ? hits / n : estimate,
+                level === 1
+                  ? "Du hast den Viertelkreisanteil. Für die Schätzung der ganzen Kreisfläche multiplizierst du ihn mit vier."
+                  : "Das ist die Schätzung für π. Vergleiche sie mit dem angegebenen Referenzwert.",
+              ],
             ),
           ],
           "Bilde viermal den Trefferanteil; beim Abstand nimmst du den Betrag der Differenz.",
@@ -523,14 +582,19 @@ export const CHANCE = [
           `Wie hoch ist das Rechteck, wenn sein Mittelpunkt bei x = ${fmt(x)} liegt?`,
           `Eine Streifennäherung teilt ein Einheitsquadrat in ${strips} Rechtecke. Wie groß ist der Beitrag des ersten Rechtecks zur Schätzung für π?`,
           [
-            numberField(
+            exactNumber(
               "Ergebnis =",
               level === 1
                 ? quarterHeight(x)
                 : (4 * quarterHeight(0.5 / strips)) / strips,
               "",
               3,
-              { tolerance: 0 },
+              [
+                level === 1 ? 1 - x * x : quarterHeight(0.5 / strips) / strips,
+                level === 1
+                  ? "Das ist das Quadrat der Höhe. Ziehe daraus die Wurzel."
+                  : "Das ist die Fläche des Streifens. Für seinen Beitrag zur Schätzung für π vervierfachst du sie.",
+              ],
             ),
           ],
           "Lies die Höhe aus x² + y² = 1 ab. Bei der Fläche gehen Breite und der Faktor 4 ein.",

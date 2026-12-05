@@ -49,7 +49,40 @@ describe("Lehrplan and public lesson contract", () => {
       expect(new Set(lesson.quiz.options).size).toBe(3);
       expect(lesson.explanationHtml).toContain('class="example"');
       expect(lesson.explanationHtml).toContain('class="merke"');
-      expect(lesson.explanationHtml).not.toMatch(/\d\.\d|(?<=[\s(=])-\d/);
+      const learnerText = [
+        lesson.title,
+        lesson.subtitle,
+        lesson.whyItMatters,
+        lesson.explanationHtml,
+        lesson.quiz.question,
+        lesson.quiz.explanation,
+        ...lesson.quiz.options,
+        ...lesson.formulas.flatMap((formula) => [
+          formula.name,
+          formula.html,
+          formula.quantities,
+        ]),
+        lesson.lab.title,
+        lesson.lab.intro,
+        ...lesson.lab.goals.map((goal) => goal.text),
+        ...lesson.lab.params.flatMap((param) =>
+          param.type === "state"
+            ? []
+            : [
+                param.label,
+                ...(param.type === "choice"
+                  ? param.options.map((option) => option.label)
+                  : []),
+              ],
+        ),
+        ...lesson.lab.readouts.map((readout) => readout.label),
+        ...(lesson.lab.actions ?? []).map((action) => action.label),
+      ];
+      for (const text of learnerText) {
+        expect(text.replace(/<[^>]+>/g, " "), lesson.id).not.toMatch(
+          /\d\.\d|(?<=[\s(=])-\d/,
+        );
+      }
       expect(lesson.formulas.length).toBeGreaterThan(0);
     }
   });
@@ -95,6 +128,9 @@ describe("Lehrplan and public lesson contract", () => {
         allSlugs.add(item.slug);
         expect(item.source_link).toBe(atom.source_link);
         expect(item.choice_distractors).toHaveLength(2);
+        for (const distractor of item.choice_distractors) {
+          expect(distractor.reason.trim().length, item.slug).toBeGreaterThan(0);
+        }
         if (item.tier === "tier1_fast") {
           expect(item.fast_check?.options).toHaveLength(2);
           expect(item.fast_check?.correct_index).toBe(0);
@@ -111,6 +147,7 @@ describe("Legacy proposal", () => {
     expect(legacy.status).toBe("proposal-only");
     expect(legacy.approved).toBeNull();
     expect(cell).not.toHaveProperty("retired_items");
+    expect(cell).not.toHaveProperty("replaces");
     const oldIds = new Map<string, string>();
     for (const source of legacy.sources) {
       const raw = fixtureText[`./${source.file.replace(/^tests\//, "")}`];

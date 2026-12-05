@@ -10,7 +10,7 @@ import {
   range,
   signed,
 } from "./builders";
-import { choiceField, numberField } from "./helpers";
+import { choiceField, exactNumber as numeric } from "./helpers";
 
 export const radians = (degrees: number) => (degrees * Math.PI) / 180;
 export const normalized = (degrees: number) => ((degrees % 360) + 360) % 360;
@@ -131,9 +131,6 @@ const period = formula(
   "f(x) = a · sin(b · (x + c)) + d",
   "Amplitude |a|; bei a ≠ 0, b ≠ 0 Periode 2π : |b|; Mittellage d; Verschiebung um −c",
 );
-const numeric = (label: string, value: number, unit = "", digits = 2) =>
-  numberField(label, value, unit, digits, { tolerance: 0 });
-
 export const TRIG = [
   lesson(
     "bogenmass",
@@ -184,6 +181,18 @@ export const TRIG = [
               radians(alpha) * (level === 1 ? 1 : radius),
               level === 1 ? "rad" : "cm",
               level === 1 ? 3 : 2,
+              [
+                (alpha * (level === 1 ? 1 : radius)) / 180,
+                "Der Quotient mit 180 gibt nur einen Anteil von π an. Multipliziere ihn mit π.",
+              ],
+              ...(level === 2
+                ? [
+                    [
+                      radians(alpha),
+                      "Das ist der Winkel im Bogenmaß. Multipliziere ihn für die Bogenlänge mit dem Radius.",
+                    ] as [number, string],
+                  ]
+                : []),
             ),
           ],
           "Teile den Winkel in Grad durch 180 und multipliziere mit π; für die Bogenlänge kommt der Radius hinzu.",
@@ -199,7 +208,14 @@ export const TRIG = [
           level,
           `Rechne ${factor === 1 ? "" : factor}π : ${denom} ins Gradmaß um.`,
           `Ein Rotor dreht ${factor === 1 ? "" : factor}π : ${denom} im Uhrzeigersinn. Welcher vorzeichenbehaftete Winkel in Grad gehört dazu?`,
-          [numeric("α =", level === 1 ? answer : -answer, "°", 0)],
+          [
+            numeric("α =", level === 1 ? answer : -answer, "°", 0, [
+              level === 1 ? 2 * answer : answer,
+              level === 1
+                ? "π Radiant entsprechen einer halben Drehung, also 180°."
+                : "Bei einer Drehung im Uhrzeigersinn ist der Winkel negativ.",
+            ]),
+          ],
           "Eine Einheit π entspricht 180°; der Uhrzeigersinn gibt ein Minus.",
           `Rechne ${factor} · 180 : ${denom}.`,
           fmt(level === 1 ? answer : -answer, 0),
@@ -257,7 +273,12 @@ export const TRIG = [
           [
             ...(level === 1
               ? []
-              : [numeric("Winkel =", normalized(oriented), "°", 0)]),
+              : [
+                  numeric("Winkel =", normalized(oriented), "°", 0, [
+                    oriented,
+                    "Gib den gleichwertigen Winkel innerhalb einer vollen Drehung an. Ziehe 360° ab.",
+                  ]),
+                ]),
             choiceField(
               "Vorzeichen (Kosinus, Sinus)",
               [
@@ -267,6 +288,14 @@ export const TRIG = [
                 "Beide positiv",
               ],
               0,
+              {
+                "Nur Sinus negativ":
+                  "Der Punkt liegt auch links der y-Achse. Seine waagrechte Koordinate ist negativ.",
+                "Nur Kosinus negativ":
+                  "Der Punkt liegt auch unter der x-Achse. Seine Höhe ist negativ.",
+                "Beide positiv":
+                  "Der Winkel liegt zwischen 180° und 270°. Schau im Einheitskreis links unten nach.",
+              },
             ),
           ],
           "Ziehe volle Umdrehungen ab und entscheide, ob der Punkt links/rechts und oben/unten liegt.",
@@ -285,7 +314,16 @@ export const TRIG = [
           level,
           `Gesucht ist der zweite Winkel in [0°; 360°) mit demselben ${isSine ? "Sinus" : "Kosinus"} wie ${angle}°.`,
           `Ein Zeiger hat zwei mögliche Positionen bei derselben ${isSine ? "Höhe" : "waagrechten Koordinate"}. Die erste Position ist ${angle}°. Nach der Spiegelung dreht er jeweils noch eine volle Runde weiter. Welchen Winkel über 360° erhältst du?`,
-          [numeric("Winkel =", level === 1 ? other : other + 360, "°", 0)],
+          [
+            numeric("Winkel =", level === 1 ? other : other + 360, "°", 0, [
+              isSine
+                ? 360 - angle + (level === 1 ? 0 : 360)
+                : 180 - angle + (level === 1 ? 0 : 360),
+              isSine
+                ? "Spiegle an der y-Achse. Dabei bleibt die Höhe gleich."
+                : "Spiegle an der x-Achse. Dabei bleibt die waagrechte Koordinate gleich.",
+            ]),
+          ],
           "Spiegle bei gleichem Sinus an der y-Achse und bei gleichem Kosinus an der x-Achse.",
           `${f}(${angle}°) = ${f}(${other}°). Ein voller Umlauf addiert 360°.`,
           `${level === 1 ? other : other + 360}°`,
@@ -341,7 +379,12 @@ export const TRIG = [
           level,
           `Lies den Sinus bei ${index * 90}° aus den Viertelperioden ab.`,
           `Ein Rad fährt ${k} volle Umdrehungen und zusätzlich ${index * 90}°. Welche relative Höhe (Radius als Einheit) hat der Punkt?`,
-          [numeric("Sinus =", points[index], "", 0)],
+          [
+            numeric("Sinus =", points[index], "", 0, [
+              points[(index + 1) % 4],
+              "Das ist der Kosinuswert. Für den Sinus liest du die senkrechte Koordinate ab.",
+            ]),
+          ],
           "Reduziere um volle Umdrehungen und lies die Höhe des Kreispunkts ab.",
           `Nach ${index} Vierteldrehungen liegt der Sinus bei ${fmt(points[index])}.`,
           fmt(points[index]),
@@ -354,7 +397,14 @@ export const TRIG = [
           level,
           `Ergänze cos(${start}°) = sin(α) mit α genau eine Vierteldrehung größer.`,
           `Eine Sinuskurve hat bei x = ${start}° eine markante Stelle. Wo liegt dieselbe Stelle nach der Verschiebung zur Kosinuskurve? Gib den verschobenen Winkel auch dann mit Vorzeichen an, wenn er negativ ist.`,
-          [numeric("Winkel =", answer, "°", 0)],
+          [
+            numeric("Winkel =", answer, "°", 0, [
+              start + (level === 1 ? -90 : 90),
+              level === 1
+                ? "Gesucht ist das um die Viertelperiode größere Argument für den Sinus."
+                : "Eine Verschiebung des Graphen nach links verringert die x-Koordinate um 90°.",
+            ]),
+          ],
           "Bei cos x = sin(x + 90°) ist das Argument rechts größer, die Kurve liegt nach links versetzt.",
           level === 1
             ? `Sinusargument = ${start}° + 90°.`
@@ -414,8 +464,26 @@ export const TRIG = [
           `Lies Amplitude und Mittellage von f(x) = ${a} · sin(${b === 1 ? "" : `${fmt(b)} · `}x)${signed(d)} ab.`,
           `Der tiefste Graphpunkt liegt bei y = ${fmt(d - a)}, der höchste bei y = ${d + a}. Benachbarte Hochpunkte haben Abstand ${fmt(360 / b)}°. Bestimme d und das positive b für den Sinusansatz.`,
           level === 1
-            ? [numeric("Amplitude =", a), numeric("d =", d)]
-            : [numeric("b =", b), numeric("d =", d)],
+            ? [
+                numeric("Amplitude =", a, "", 2, [
+                  2 * a,
+                  "Die Amplitude ist die halbe Höhendifferenz zwischen Maximum und Minimum.",
+                ]),
+                numeric("d =", d, "", 2, [
+                  d + a,
+                  "Das ist das Maximum. Die Mittellinie liegt zwischen Maximum und Minimum.",
+                ]),
+              ]
+            : [
+                numeric("b =", b, "", 2, [
+                  360 / b,
+                  "Das ist die Periode in Grad. Teile 360° durch diese Periode, um b zu erhalten.",
+                ]),
+                numeric("d =", d, "", 2, [
+                  d - a,
+                  "Das ist das Minimum. Die Mittellinie liegt zwischen Minimum und Maximum.",
+                ]),
+              ],
           "Halbiere die Summe der Extremwerte für d. Im Gradmaß gilt b = 360° : Periode für b > 0.",
           `Minimum und Maximum liegen jeweils ${a} Einheiten von y = ${d} entfernt; die Periode beträgt ${fmt(360 / b)}°.`,
           level === 1
@@ -432,8 +500,22 @@ export const TRIG = [
           `Bestimme den Mittelliniendurchgang x = −c für sin(${b === 1 ? `x${signed(c)}°` : `${b} · (x${signed(c)}°)`}).`,
           `Bei x = ${fmt(shift)}° durchquert eine Welle mit positiven a und b die Mittellinie aufwärts. Die Periode ist ${360 / b}°. Gib b und einen passenden Wert c mit Betrag höchstens 60° an, sodass x + c an genau diesem Durchgang null ist.`,
           level === 1
-            ? [numeric("x =", shift, "°", 0)]
-            : [numeric("b =", b), numeric("c =", c, "°", 0)],
+            ? [
+                numeric("x =", shift, "°", 0, [
+                  c,
+                  "Löse x + c = 0 nach x auf. Die Verschiebung hat das Gegenzeichen zu c.",
+                ]),
+              ]
+            : [
+                numeric("b =", b, "", 2, [
+                  360 / b,
+                  "Die Periode in Grad ist noch nicht der Streckfaktor. Bilde 360° geteilt durch die Periode.",
+                ]),
+                numeric("c =", c, "°", 0, [
+                  shift,
+                  "Der Durchgang liegt bei −c. Für den Parameter c kehrst du das Vorzeichen um.",
+                ]),
+              ],
           "Setze das Argument am gewünschten Durchgang gleich null.",
           `0 = x + c und b · Periode = 360°.`,
           level === 1 ? `x = ${fmt(shift)}°` : `b = ${b}; c = ${fmt(c)}°.`,
@@ -491,10 +573,18 @@ export const TRIG = [
           `Ein Riesenrad startet oben. Achsenhöhe ${d} m, Radius ${A} m, Umlaufzeit ${T} s. Berechne die Höhe nach einer halben Umdrehung.`,
           `Ein Riesenrad fährt von seinem höchsten Punkt (${d + A} m) in ${T} s einmal herum, unten ist die Gondel bei ${d - A} m. Wie hoch ist die Achse, und wann erreicht die Gondel sie zum zweiten Mal?`,
           level === 1
-            ? [numeric("Höhe =", d - A, "m")]
+            ? [
+                numeric("Höhe =", d - A, "m", 2, [
+                  d,
+                  "Nach einer halben Runde bist du am Tiefpunkt. Ziehe den Radius von der Achsenhöhe ab.",
+                ]),
+              ]
             : [
                 numeric("Achsenhöhe =", d, "m"),
-                numeric("Zweite Zeit =", (3 * T) / 4, "s"),
+                numeric("Zweite Zeit =", (3 * T) / 4, "s", 2, [
+                  T / 4,
+                  "Nach einem Viertel der Runde erreicht die Gondel die Achsenhöhe zum ersten Mal. Gesucht ist der zweite Durchgang.",
+                ]),
               ],
           "Kosinus startet bei 1, fällt nach einem Viertel auf null und erreicht nach einer halben Periode −1.",
           `Mittellage = (${d + A} + ${d - A}) : 2; der zweite Nulldurchgang liegt bei drei Vierteln der Periode.`,
@@ -514,6 +604,13 @@ export const TRIG = [
               level === 1 ? "Höhe =" : "t =",
               level === 1 ? d + A / 2 : T / 6,
               level === 1 ? "m" : "s",
+              2,
+              [
+                level === 1 ? A / 2 : (5 * T) / 6,
+                level === 1
+                  ? "Das ist die Höhe über der Achse. Addiere die Achsenhöhe, um die Höhe über dem Boden zu erhalten."
+                  : "Das ist die spätere Durchfahrt beim Aufstieg. Gesucht ist die erste Durchfahrt beim Abstieg.",
+              ],
             ),
           ],
           "Die Höhe über der Achse, geteilt durch den Radius, ergibt den Kosinuswert.",

@@ -123,6 +123,8 @@ export interface ChoiceField {
   label: string;
   options: string[];
   correctIndex: number;
+  /** Misconception-specific feedback, keyed by the displayed option. */
+  wrongHints?: Record<string, string>;
 }
 
 export type AnswerField = NumberField | ChoiceField;

@@ -394,7 +394,7 @@ class MatheApp {
 
     host.innerHTML = `
       <div class="lesson-grid" data-lb="${stage.stageNumber}">
-        <section class="guide">
+        <header class="lesson-intro">
           <div class="stage-pill">${stageIconHtml(stage)} Etappe ${stage.stageNumber} · Lektion ${lesson.stepNumber} von ${stage.lessons.length}</div>
           <h2 class="lesson-title">${esc(lesson.title)}</h2>
           <p class="lesson-subtitle">${esc(lesson.subtitle)}</p>
@@ -410,7 +410,13 @@ class MatheApp {
             ).join("")}
           </select>
           <p class="lehrplan-tag"><span class="muted">${esc(lesson.lehrplan)}</span></p>
+        </header>
 
+        <section class="lab-column" aria-label="Labor">
+          <div class="card lab-card" id="lab-card"></div>
+        </section>
+
+        <section class="guide" aria-label="Erklärung und Aufgaben">
           <div class="why-box"><strong>Warum das wichtig ist:</strong> ${esc(lesson.whyItMatters)}</div>
           ${[lesson.teacherVideo, ...(lesson.additionalTeacherVideos ?? [])]
             .filter((video): video is TeacherVideo => !!video)
@@ -456,10 +462,6 @@ class MatheApp {
             <button type="button" class="btn btn-secondary btn-sm" id="prev-lesson-btn" ${prev ? "" : "disabled"}>← ${prev ? esc(prev.title) : "Anfang"}</button>
             <button type="button" class="btn btn-secondary btn-sm" id="next-lesson-btn" ${next ? "" : "disabled"}>${next ? esc(next.title) : "Ende"} →</button>
           </nav>
-        </section>
-
-        <section class="lab-column">
-          <div class="card lab-card" id="lab-card"></div>
           <div class="card status-card" id="status-card"></div>
           <div class="card zam-card">
             <h4>🧠 In ZAM behalten</h4>

@@ -661,11 +661,23 @@ code {
 
 .lesson-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  grid-template:
+    "intro intro" auto
+    "guide lab" 1fr
+    / minmax(0, 1fr) minmax(0, 1.15fr);
   gap: 1.25rem;
   align-items: start;
 }
 
+.lesson-intro {
+  grid-area: intro;
+}
+
+.guide {
+  grid-area: guide;
+}
+
+.lesson-intro,
 .guide {
   display: flex;
   flex-direction: column;
@@ -673,9 +685,7 @@ code {
 }
 
 .lab-column {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  grid-area: lab;
   position: sticky;
   top: 5.2rem;
 }
@@ -1832,7 +1842,11 @@ dialog:modal {
 
 @media (max-width: 1000px) {
   .lesson-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template:
+      "intro"
+      "lab"
+      "guide"
+      / minmax(0, 1fr);
   }
 
   .lab-column {

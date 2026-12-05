@@ -4,9 +4,10 @@ The live [LehrplanPLUS Mathematik 10 Fachlehrplan](https://www.lehrplanplus.baye
 was retrieved on 2026-12-04. It supplies one shared curriculum for all
 Ausbildungsrichtungen. The [coverage matrix](../mathematik-gymnasium-10/coverage.json)
 maps all 26 expectations to lessons and records the SHA-256 of the live HTML.
-The comparison strips tags and collapses whitespace. Rerun it against the
-saved Fachlehrplan HTML with
-§python3 mathematik-gymnasium-10/scripts/check-curriculum.py <saved-html>§.
+The comparison strips tags and collapses whitespace. CI checks the saved
+Fachlehrplan snapshot. Run
+`node mathematik-gymnasium-10/scripts/check-curriculum.mjs` locally, or pass
+the path of a separately retrieved HTML copy to compare it to the same hash.
 
 | Learning area | Hours | Expectations | Lessons |
 | --- | ---: | ---: | ---: |

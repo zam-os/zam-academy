@@ -33,21 +33,28 @@ export function numberField(
   };
 }
 
-/** Whole-number shortcut (`digits = 0`). */
-export function intField(
+export type NumericalSlip = [value: number, hint: string];
+
+/** Exact answers accept their displayed rounding and recognise these common mistakes. */
+export function exactNumber(
   label: string,
   answer: number,
-  slips?: SlipHint[],
   unit = "",
+  digits = 2,
+  ...slips: NumericalSlip[]
 ): NumberField {
-  return numberField(label, answer, unit, 0, slips ? { slips } : {});
+  return numberField(label, answer, unit, digits, {
+    tolerance: 0,
+    slips: slips.map(([value, hint]) => ({ value, hint })),
+  });
 }
 
-/** A field with selectable options; `correctIndex` points to the right one. */
+/** Option labels keep their feedback when the options are shuffled. */
 export function choiceField(
   label: string,
   options: string[],
   correctIndex: number,
+  wrongHints?: Record<string, string>,
 ): ChoiceField {
-  return { kind: "choice", label, options, correctIndex };
+  return { kind: "choice", label, options, correctIndex, wrongHints };
 }

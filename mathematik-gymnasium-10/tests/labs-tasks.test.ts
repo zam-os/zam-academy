@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ALL_LESSONS } from "../src/curriculum";
+import { ALL_LESSONS, findLessonById } from "../src/curriculum";
 import {
   checkTask,
   toleranceOf,
@@ -279,6 +279,40 @@ describe("Labore", () => {
   });
 });
 
+describe("Simulationen", () => {
+  function reached(lab: LabDefinition, values: LabValues, index: number) {
+    return lab.goals[index].check(values, computeReadouts(lab, values));
+  }
+
+  it("reaches the success-count goals through actions and resets counts when changing mode", () => {
+    const { lab } = findLessonById("zufallssimulation")!.lesson;
+    let values = defaultLabValues(lab);
+    for (const mode of [0, 1, 2]) {
+      values = withChanges(lab, values, { mode });
+      expect(values.n).toBe(0);
+      for (let count = 0; count < 9; count++)
+        values = applyAction(lab, values, "add-100");
+      expect(reached(lab, values, mode)).toBe(false);
+      values = applyAction(lab, values, "add-100");
+      expect(reached(lab, values, mode)).toBe(true);
+    }
+    expect(applyAction(lab, values, "reset").n).toBe(0);
+  });
+
+  it("combines 5,000 sampled points with a 30-strip comparison", () => {
+    const { lab } = findLessonById("monte-carlo")!.lesson;
+    let values = defaultLabValues(lab);
+    for (let count = 0; count < 5; count++)
+      values = applyAction(lab, values, "add-1000");
+    expect(reached(lab, values, 0)).toBe(true);
+    expect(reached(lab, values, 2)).toBe(false);
+    values = withChanges(lab, values, { strips: 30 });
+    expect(values.n).toBe(5000);
+    expect(reached(lab, values, 1)).toBe(true);
+    expect(reached(lab, values, 2)).toBe(true);
+  });
+});
+
 describe("Aufgaben", () => {
   it("generate solvable tasks along the task streams learners get, on both levels", () => {
     for (const lesson of ALL_LESSONS) {
@@ -310,6 +344,7 @@ describe("Aufgaben", () => {
           expect(html, where).not.toMatch(
             /NaN|undefined|Infinity|\+ −|− −|\+ -/,
           );
+          expect(html.replace(/<[^>]+>/g, " "), where).not.toMatch(/\d\.\d/);
           // Negative numbers carry a real minus sign (−), as fmt() writes them.
           expect(
             html.replace(/<[^>]+>/g, " "),
@@ -321,18 +356,15 @@ describe("Aufgaben", () => {
                 Number.isFinite(field.answer),
                 `${where}: ${field.label}`,
               ).toBe(true);
-              if (
-                field.unit === "" &&
-                /^(P\(|h[_₁₂₃]|Relative Häufigkeit)/.test(field.label)
-              ) {
+              if (field.unit === "%") {
                 expect(
                   field.answer,
-                  `${where}: probability in [0; 1]`,
+                  `${where}: percentage in [0; 100]`,
                 ).toBeGreaterThanOrEqual(0);
                 expect(
                   field.answer,
-                  `${where}: probability in [0; 1]`,
-                ).toBeLessThanOrEqual(1);
+                  `${where}: percentage in [0; 100]`,
+                ).toBeLessThanOrEqual(100);
               }
               expect(toleranceOf(field), where).toBeLessThan(
                 Math.abs(field.answer) * 0.05 + 0.06,
@@ -447,6 +479,85 @@ describe("Aufgaben", () => {
         const second = generator.make(createRng(42), 2);
         expect(first.prompt).not.toBe(second.prompt);
         expect(second.formulaHint).toBeUndefined();
+      }
+    }
+  });
+});
+
+describe("Plausibility and misconception feedback", () => {
+  it("preserves the urn decision at the displayed precision over 400 seeds", () => {
+    const { exercises } = findLessonById("baumdiagramm")!.lesson;
+    for (let i = 0; i < 400; i++) {
+      const task = exercises[1].make(createRng(seedFrom(`decision:${i}`)), 2);
+      const counts = /Aus (\d+) gültigen und (\d+) ungültigen/.exec(
+        task.prompt,
+      )!;
+      const [valid, invalid] = counts.slice(1).map(Number);
+      const [p, decision] = task.fields;
+      if (p.kind !== "number" || decision.kind !== "choice")
+        throw new Error("Expected an urn percentage and a decision.");
+      const initial = (100 * invalid) / (valid + invalid);
+      expect(p.answer).toBeCloseTo((100 * invalid) / (valid + invalid - 1));
+      expect(p.answer).toBeGreaterThan(0);
+      expect(p.answer).toBeLessThan(100);
+      expect(Number(p.answer.toFixed(p.digits))).toBeGreaterThan(
+        Number(initial.toFixed(p.digits)),
+      );
+      expect(decision.options[decision.correctIndex]).toBe("Gestiegen");
+    }
+  });
+
+  it("recognises the rounded final count when the task asks how much the count grew", () => {
+    const { exercises } = findLessonById("wachstumsvergleich")!.lesson;
+    const rng = createRng(1);
+    rng.int = () => 4;
+    rng.pick = (items) => items[0];
+    const task = exercises[0].make(rng, 2);
+    // 40 registrations at 10% growth lead to 53.24 in the model, a growth of 13.24.
+    expect(checkTask(task, ["13"]).status).toBe("correct");
+    const finalCount = checkTask(task, ["53"]);
+    expect(finalCount.status).toBe("wrong");
+    expect(wrongAnswerHint(task, finalCount)).toContain(
+      "Das ist der Endbestand.",
+    );
+  });
+
+  it("shows a targeted hint after a real wrong answer in every generator on both levels", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const exercise of lesson.exercises) {
+        for (const level of [1, 2] as const) {
+          const rng = createRng(
+            seedFrom(`slip:${lesson.id}:${exercise.id}:${level}`),
+          );
+          const task = shuffleTaskChoices(exercise.make(rng, level), rng);
+          const answers = answerText(task, "comma");
+          const ran = task.fields.some((field, index) => {
+            const wrong = answers.slice();
+            if (field.kind === "choice") {
+              const option = field.options.findIndex(
+                (text, optionIndex) =>
+                  optionIndex !== field.correctIndex &&
+                  field.wrongHints?.[text],
+              );
+              if (option < 0) return false;
+              wrong[index] = String(option);
+              const result = checkTask(task, wrong);
+              expect(result.status).toBe("wrong");
+              expect(wrongAnswerHint(task, result)).toBe(
+                field.wrongHints?.[field.options[option]],
+              );
+              return true;
+            }
+            const slip = field.slips?.[0];
+            if (!slip) return false;
+            wrong[index] = String(slip.value);
+            const result = checkTask(task, wrong);
+            expect(result.status).toBe("wrong");
+            expect(wrongAnswerHint(task, result)).toBe(slip.hint);
+            return true;
+          });
+          expect(ran, `${lesson.id}/${exercise.id} L${level}`).toBe(true);
+        }
       }
     }
   });

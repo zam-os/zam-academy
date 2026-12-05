@@ -9,7 +9,7 @@ import {
   practice,
   range,
 } from "./builders";
-import { choiceField, numberField } from "./helpers";
+import { choiceField, exactNumber as numeric } from "./helpers";
 
 export const coneVolume = (r: number, h: number) => (Math.PI * r * r * h) / 3;
 export const coneSlant = (r: number, h: number) => Math.hypot(r, h);
@@ -274,9 +274,6 @@ const ball = formula(
   "V = 4 · π · r³ : 3; O = 4 · π · r²",
   "r ist der Radius",
 );
-const numeric = (name: string, value: number, unit: string, digits = 2) =>
-  numberField(name, value, unit, digits, { tolerance: 0 });
-
 export const SOLIDS = [
   lesson(
     "koerpernetze",
@@ -284,7 +281,7 @@ export const SOLIDS = [
     "Schrägbilder und Netze lesen",
     "Schrägbild und Netz zeigen verschiedene Eigenschaften desselben Körpers.",
     "Zeichne für ein Schrägbild zuerst die Grundfläche. Kanten nach hinten erscheinen schräg und kürzer; verdeckte Kanten zeichnest du gestrichelt. Setze bei einem geraden Körper den Fuß der Höhe in die Mitte der Grundfläche und die Spitze senkrecht darüber. Verbinde die Spitze mit den Ecken beziehungsweise mit den seitlichen Randpunkten des Kreises. Ein Körpernetz zeigt die echten Formen: Die quadratische Pyramide hat ein Quadrat mit vier Dreiecken, der Kegel einen Kreis und einen Kreissektor mit Mantellinie als Sektorradius. Die Dreieckshöhe der geraden quadratischen Pyramide reicht von der Spitze zur Mitte einer Grundkante.",
-    "Bei Grundkante 6 cm und Höhe 4 cm hat eine gerade quadratische Pyramide die Seitenhöhe 5 cm, da 3² + 4² = 5². Zeichne je ein Dreieck mit Grundseite 6 cm und Dreieckshöhe 5 cm an alle vier Kanten des Grundquadrats.",
+    "Bei Grundkante 6 cm und Höhe 4 cm hat eine gerade quadratische Pyramide die Seitenhöhe 5 cm, da 3² + 4² = 5². Das Netz besteht aus einem Quadrat mit 6 cm Seitenlänge und vier Dreiecken mit 6 cm Grundseite und 5 cm Dreieckshöhe.",
     "Zeichne im Netz wahre Kantenlängen und unterscheide senkrechte Körperhöhe, Seitenhöhe und Seitenkante.",
     [
       formula(
@@ -303,7 +300,7 @@ export const SOLIDS = [
     geometry(
       "nets",
       "Vom Schrägbild zum Netz",
-      "Ziehe am Maßgriff für die halbe Grundkante beziehungsweise den Radius. Vergleiche die eingezeichneten Kanten. Skizziere beide Schrägbilder und zeichne die Netze für r = 3 cm und h = 4 cm auf Papier.",
+      "Ziehe am Maßgriff und beobachte, welche Kanten im Schrägbild denselben Strecken im Netz entsprechen.",
       goals(
         [
           "Finde die Seitenhöhe 10 cm mit halber Grundkante 6 cm und Höhe 8 cm.",
@@ -326,13 +323,20 @@ export const SOLIDS = [
         const s = coneSlant(r, h);
         return practice(
           level,
-          `Eine gerade quadratische Pyramide hat Grundkante ${2 * r} cm und Höhe ${h} cm. Berechne die Höhe eines seitlichen Dreiecks.`,
+          `Eine gerade quadratische Pyramide hat Grundkante ${2 * r} cm und Höhe ${h} cm. Skizziere das Schrägbild. Berechne die Höhe eines seitlichen Dreiecks und beschrifte damit das Netz.`,
           `Für ein Pappmodell einer geraden Pyramide mit quadratischer Grundkante ${2 * r} cm und Höhe ${h} cm schneidest du vier gleiche Seitendreiecke aus. Wie viel Fläche hat die Pappe für alle vier ohne Klebelaschen?`,
           [
             numeric(
               level === 1 ? "s =" : "M =",
               level === 1 ? s : 4 * r * s,
               level === 1 ? "cm" : "cm²",
+              2,
+              [
+                level === 1 ? Math.hypot(2 * r, h) : r * s,
+                level === 1
+                  ? "Die waagrechte Kathete führt nur bis zur Mitte einer Grundkante und ist halb so lang wie die Grundkante."
+                  : "Das ist die Fläche eines Seitendreiecks. Das Netz hat vier davon.",
+              ],
             ),
           ],
           "Die halbe Grundkante und Körperhöhe sind die Katheten. Im Netz addierst du vier Dreiecksflächen.",
@@ -346,9 +350,16 @@ export const SOLIDS = [
           s = coneSlant(r, h);
         return practice(
           level,
-          `Welchen Radius hat der Mantelsektor für einen geraden Kegel mit r = ${r} cm, h = ${h} cm?`,
+          `Skizziere Schrägbild und Netz für einen geraden Kegel mit r = ${r} cm, h = ${h} cm. Welchen Radius hat der Mantelsektor?`,
           `Ein Bastelbogen für einen geraden Kegel mit r = ${r} cm, h = ${h} cm zeigt einen Mantelsektor mit Radius ${r} cm. Wie viele Zentimeter muss der Sektorradius länger sein?`,
-          [numeric("Länge =", level === 1 ? s : s - r, "cm")],
+          [
+            numeric("Länge =", level === 1 ? s : s - r, "cm", 2, [
+              level === 1 ? r : s,
+              level === 1
+                ? "Das ist der Grundkreisradius. Der Sektorradius ist die längere Mantellinie."
+                : "Das ist der richtige Sektorradius. Gesucht ist seine Verlängerung gegenüber dem bisherigen Radius.",
+            ]),
+          ],
           "Der Sektorradius reicht von der Kegelspitze bis zum Rand des Grundkreises.",
           `Berechne die Mantellinie s = √(${r}² + ${h}²).`,
           fmt(level === 1 ? s : s - r),
@@ -388,10 +399,26 @@ export const SOLIDS = [
           `Ein Rechteck mit Seiten ${a} cm und ${b} cm rotiert um die längere Seite. Bestimme den Radius.`,
           `Ein Rechteck ${a} cm × ${b} cm kann um jede der beiden Seiten rotieren. Welche Achse erzeugt den Zylinder mit der größeren Grundfläche, und welchen Radius hat dieser Zylinder?`,
           level === 1
-            ? [numeric("r =", a, "cm", 0)]
+            ? [
+                numeric("r =", a, "cm", 0, [
+                  b,
+                  "Die längere Seite liegt auf der Achse und ist daher die Höhe. Der Radius steht senkrecht zur Achse.",
+                ]),
+              ]
             : [
-                choiceField("Drehachse", ["Kürzere Seite", "Längere Seite"], 0),
-                numeric("r =", b, "cm", 0),
+                choiceField(
+                  "Drehachse",
+                  ["Kürzere Seite", "Längere Seite"],
+                  0,
+                  {
+                    "Längere Seite":
+                      "Um den größeren Grundkreis zu erhalten, muss die längere Seite den Radius bilden. Sie steht dann senkrecht zur Achse.",
+                  },
+                ),
+                numeric("r =", b, "cm", 0, [
+                  a,
+                  "Die kürzere Seite liegt auf der Drehachse. Der Radius ist die Länge der anderen Seite.",
+                ]),
               ],
           "Die Seite auf der Achse gibt die Höhe; die senkrechte Seite gibt den Radius.",
           level === 1
@@ -409,13 +436,27 @@ export const SOLIDS = [
           `Eine Halbkreisfläche mit Radius ${r} cm rotiert um ihren Durchmesser. Bestimme den Kugeldurchmesser.`,
           `Für eine Kugel mit Durchmesser ${2 * r} cm wird eine ebene Schablone mit einer geraden Drehkante gebaut. Welcher Radius und welche Form sind nötig?`,
           level === 1
-            ? [numeric("Durchmesser =", 2 * r, "cm", 0)]
+            ? [
+                numeric("Durchmesser =", 2 * r, "cm", 0, [
+                  r,
+                  "Das ist der Radius. Der Durchmesser ist doppelt so groß.",
+                ]),
+              ]
             : [
-                numeric("Schablonenradius =", r, "cm", 0),
+                numeric("Schablonenradius =", r, "cm", 0, [
+                  2 * r,
+                  "Die gerade Drehkante ist der Durchmesser. Halbiere ihn für den Radius.",
+                ]),
                 choiceField(
                   "Form",
                   ["Halbkreisfläche", "Rechteck", "Rechtwinkliges Dreieck"],
                   0,
+                  {
+                    Rechteck:
+                      "Ein Rechteck erzeugt einen Zylinder. Die gesuchte Figur hat einen Kreisrand.",
+                    "Rechtwinkliges Dreieck":
+                      "Ein rechtwinkliges Dreieck erzeugt einen Kegel. Die gesuchte Figur hat einen Kreisrand.",
+                  },
                 ),
               ],
           "Die gerade Kante ist der Durchmesser der Halbkreisfläche.",
@@ -459,8 +500,22 @@ export const SOLIDS = [
           `Berechne das Volumen eines schiefen Prismas mit G = ${G} cm² und senkrechter Höhe ${h} cm.`,
           `Ein schiefes Prisma mit Grundfläche ${G} cm² hat das Volumen ${G * h} cm³. Damit soll eine Pyramide gleicher Grundfläche und Höhe verglichen werden. Bestimme die Höhe und das Pyramidenvolumen.`,
           level === 1
-            ? [numeric("V =", G * h, "cm³")]
-            : [numeric("h =", h, "cm"), numeric("V =", (G * h) / 3, "cm³")],
+            ? [
+                numeric("V =", G * h, "cm³", 2, [
+                  (G * h) / 3,
+                  "Der Faktor ein Drittel gehört zur Pyramide. Beim Prisma sind alle parallelen Schnitte gleich groß.",
+                ]),
+              ]
+            : [
+                numeric("h =", h, "cm", 2, [
+                  h * 3,
+                  "Berechne die Höhe aus dem Prismenvolumen. Dafür gilt V = G · h.",
+                ]),
+                numeric("V =", (G * h) / 3, "cm³", 2, [
+                  G * h,
+                  "Das ist das Prismenvolumen. Die Pyramide hat ein Drittel davon.",
+                ]),
+              ],
           "Beim Prisma gilt V = G · h, eine Pyramide mit gleichem G und h hat ein Drittel des Volumens.",
           `V<sub>Prisma</sub> = ${G} · ${h}.`,
           level === 1
@@ -480,6 +535,21 @@ export const SOLIDS = [
               level === 1 ? "Fläche =" : "Höhe =",
               level === 1 ? G * (1 - factor) ** 2 : factor * 100,
               level === 1 ? "cm²" : "%",
+              2,
+              [
+                level === 1 ? G * (1 - factor) : 100 * (1 - factor) ** 2,
+                level === 1
+                  ? "Die Schnittfläche ändert sich quadratisch. Quadriere den Längenfaktor, bevor du mit der Grundfläche multiplizierst."
+                  : "Das ist der Flächenanteil. Ziehe die Wurzel für den Längenanteil und rechne die Höhe von der Grundfläche aus.",
+              ],
+              ...(level === 2
+                ? [
+                    [
+                      100 * (1 - factor),
+                      "Das ist der relative Abstand von der Spitze. Die Frage misst von der Grundfläche aus.",
+                    ] as [number, string],
+                  ]
+                : []),
             ),
           ],
           "Der Längenfaktor ist die Wurzel des Flächenverhältnisses. Von der Spitze aus entspricht er dem Anteil an der Höhe.",
@@ -524,7 +594,24 @@ export const SOLIDS = [
           level,
           `Berechne die Mantelfläche eines geraden Kreiskegels mit Radius ${r} cm und Höhe ${h} cm.`,
           `Ein Pappmodell eines geraden Kegels mit Durchmesser ${2 * r} cm und Höhe ${h} cm soll unten geschlossen sein. Wie viel Pappe wird insgesamt ohne Klebelaschen benötigt?`,
-          [numeric(level === 1 ? "M =" : "O =", answer, "cm²")],
+          [
+            numeric(
+              level === 1 ? "M =" : "O =",
+              answer,
+              "cm²",
+              2,
+              [
+                answer / Math.PI,
+                "In beiden Flächenformeln steht π. Multipliziere damit.",
+              ],
+              [
+                level === 1 ? Math.PI * r * h : Math.PI * r * s,
+                level === 1
+                  ? "Der Mantel verwendet die schräge Mantellinie s, nicht die senkrechte Höhe."
+                  : "Das ist nur die Mantelfläche. Addiere den Grundkreis, weil das Pappmodell unten geschlossen ist.",
+              ],
+            ),
+          ],
           "Halbiere gegebenenfalls den Durchmesser, bestimme s mit Pythagoras und denke an den Grundkreis.",
           `s = √(${r}² + ${h}²); der Mantel ist π · ${r} · s.`,
           `${fmt(answer)} cm²`,
@@ -538,7 +625,24 @@ export const SOLIDS = [
           level,
           `Berechne das Volumen eines Kegels mit Radius ${r} cm und Höhe ${h} cm.`,
           `Ein kegelförmiges Gefäß mit Radius ${r} cm und Höhe ${h} cm wird vollständig gefüllt und in einen Zylinder derselben Grundfläche und Höhe ausgeleert. Welches Volumen ist im Zylinder noch frei?`,
-          [numeric("V =", answer, "cm³")],
+          [
+            numeric(
+              "V =",
+              answer,
+              "cm³",
+              2,
+              [
+                answer / Math.PI,
+                "Die Grundfläche ist ein Kreis. Setze π · r² in die Volumenrechnung ein.",
+              ],
+              [
+                level === 1 ? 3 * answer : coneVolume(r, h),
+                level === 1
+                  ? "Das ist das Zylindervolumen. Der Kegel hat ein Drittel davon."
+                  : "Das ist das eingefüllte Kegelvolumen. Gesucht ist der verbleibende Platz im Zylinder.",
+              ],
+            ),
+          ],
           "Das volle Kegelvolumen ist ein Drittel des entsprechenden Zylindervolumens.",
           `V<sub>Zylinder</sub> = π · ${r}² · ${h}; V<sub>Kegel</sub> = V<sub>Zylinder</sub> : 3.`,
           `${fmt(answer)} cm³`,
@@ -578,8 +682,28 @@ export const SOLIDS = [
           `Berechne das Volumen einer Kugel mit Radius ${r} cm.`,
           `Aus zwei massiven Halbkugeln mit Durchmesser ${2 * r} cm wird eine Kugel zusammengesetzt. Wie viel Material steckt insgesamt darin und wie groß ist ihre äußere Oberfläche?`,
           [
-            numeric("V =", sphereVolume(r), "cm³"),
-            ...(level === 1 ? [] : [numeric("O =", sphereArea(r), "cm²")]),
+            numeric(
+              "V =",
+              sphereVolume(r),
+              "cm³",
+              2,
+              [
+                sphereVolume(r) / Math.PI,
+                "Der Kreisfaktor π gehört zur Volumenformel der Kugel.",
+              ],
+              [
+                sphereVolume(r) / 2,
+                "Das ist das Volumen einer Halbkugel. Für die ganze Kugel brauchst du beide Hälften.",
+              ],
+            ),
+            ...(level === 1
+              ? []
+              : [
+                  numeric("O =", sphereArea(r), "cm²", 2, [
+                    sphereArea(r) + 2 * Math.PI * r ** 2,
+                    "Die beiden ebenen Klebeflächen liegen innen. Sie zählen nicht zur Außenfläche.",
+                  ]),
+                ]),
           ],
           "Der Durchmesser ist doppelt so groß wie der Radius. Die Fuge liegt im Inneren.",
           `V = 4 · π · ${r}³ : 3 und O = 4 · π · ${r}².`,
@@ -594,7 +718,22 @@ export const SOLIDS = [
           level,
           `Der Radius einer Kugel wird mit ${factor} multipliziert. Mit welchem Faktor wächst die Oberfläche?`,
           `Zwei kugelförmige Behälter unterscheiden sich im Volumen um den Faktor ${factor ** 3}. Mit welchem Faktor ist ihre Oberfläche verschieden?`,
-          [numeric("Oberflächenfaktor =", factor ** 2, "", 0)],
+          [
+            numeric(
+              "Oberflächenfaktor =",
+              factor ** 2,
+              "",
+              0,
+              [
+                factor,
+                "Das ist der Radiusfaktor. Die Oberfläche ändert sich mit seinem Quadrat.",
+              ],
+              [
+                factor ** 3,
+                "Das ist der Volumenfaktor. Die Fläche wächst nur mit der zweiten Potenz des Radiusfaktors.",
+              ],
+            ),
+          ],
           "Bestimme bei bekanntem Volumenfaktor zuerst den Radiusfaktor durch die dritte Wurzel.",
           `Vom Radius zur Fläche wird quadriert: ${factor}².`,
           String(factor ** 2),
@@ -608,7 +747,7 @@ export const SOLIDS = [
     "Querschnitte, Winkel und kombinierte Körper",
     "In einer Querschnittsskizze erkennst du, welche Strecken und Formeln zu deinem Problem passen.",
     "Zeichne bei einem geraden Kegel durch die Achse, dann siehst du ein rechtwinkliges Dreieck mit r, h und s. Der Neigungswinkel der Mantellinie gegen die Grundfläche erfüllt tan α = h : r. In einem parallelen Schnitt sind die Teildreiecke ähnlich, also wachsen Schnittkreisradius und Abstand von der Spitze proportional. Bei zusammengesetzten Körpern addierst du die Volumina der Teile; bei der Oberfläche zählen nur außen liegende Flächen. Diese Schritte bauen auf M9 (Pythagoras, Strahlensatz und Trigonometrie) auf.",
-    "Ein Dach ist ein gerader Kegel mit Durchmesser 12 m und Höhe 8 m. Es hat s = 10 m und Neigungswinkel α ≈ 53,13°. Die Dachfläche beträgt 60π m². Ein senkrechter Abstand von 4 m unter der Spitze ergibt im parallelen Schnitt Radius 3 m. Erkläre an deiner Skizze, warum der Durchmesser allein für die Dachfläche nicht ausreicht. Vergleiche für den Schnittkreis eine Lösung mit dem Strahlensatz und eine mit dem Tangens.",
+    "Ein Kegeldach mit Durchmesser 12 m und Höhe 8 m hat Mantellinie √(6² + 8²) m = 10 m. Die Dachfläche beträgt π · 6 · 10 m² = 60π m², der Neigungswinkel ist arctan(8 : 6) ≈ 53,13°. Die Schnittebene 4 m unter der Spitze hat Radius 6 · (4 : 8) m = 3 m. Dasselbe folgt im kleinen Achsdreieck aus 4 : tan α = 3.",
     "Wähle eine aussagekräftige Ebene, kennzeichne Einheiten und überprüfe das Ergebnis an der Skizze.",
     [
       coneSurface,
@@ -681,6 +820,13 @@ export const SOLIDS = [
               level === 1 ? "Radius =" : "Winkel =",
               level === 1 ? r / 2 : (Math.atan2(h, r) * 180) / Math.PI,
               level === 1 ? "m" : "°",
+              2,
+              [
+                level === 1 ? r : (Math.atan2(h, 2 * r) * 180) / Math.PI,
+                level === 1
+                  ? "Das ist der volle Radius. Im halb so hohen Teilkegel halbiert er sich."
+                  : "Im Achsdreieck verwendest du den Radius als Ankathete. Halbiere zuerst den Durchmesser.",
+              ],
             ),
           ],
           "Im Achsschnitt findest du ähnliche Dreiecke. Für den Winkel bilden Höhe und Radius die beiden Katheten.",
@@ -698,7 +844,24 @@ export const SOLIDS = [
           level,
           `Berechne das Volumen eines Zylinders mit r = ${r} cm und h = ${h} cm.`,
           `Eine Figur besteht aus einem Zylinder mit Durchmesser ${2 * r} cm und Höhe ${h} cm und einem Kegel gleicher Grundfläche und Höhe darüber. Berechne das Gesamtvolumen.`,
-          [numeric("V =", level === 1 ? v : v + coneVolume(r, h), "cm³")],
+          [
+            numeric(
+              "V =",
+              level === 1 ? v : v + coneVolume(r, h),
+              "cm³",
+              2,
+              [
+                (level === 1 ? v : v + coneVolume(r, h)) / Math.PI,
+                "Die gemeinsame Grundfläche ist ein Kreis. In ihrem Flächeninhalt steht π.",
+              ],
+              [
+                level === 1 ? v / 3 : 2 * v,
+                level === 1
+                  ? "Ein Drittel der Rechnung ist das Kegelvolumen. Beim Zylinder gibt es diesen Faktor nicht."
+                  : "Der aufgesetzte Teil ist ein Kegel. Sein Volumen ist ein Drittel des Zylindervolumens.",
+              ],
+            ),
+          ],
           "Berechne beide Teile mit derselben Grundfläche. Der Kegel liefert ein Drittel des Zylindervolumens.",
           `Die Grundfläche ist π · ${r}²; beim Zylinder multiplizierst du mit ${h}.`,
           `${fmt(level === 1 ? v : v + coneVolume(r, h))} cm³`,

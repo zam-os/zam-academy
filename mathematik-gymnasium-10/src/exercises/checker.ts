@@ -260,6 +260,18 @@ export function wrongAnswerHint(
     }
   }
 
+  for (const [index, field] of task.fields.entries()) {
+    const response = result.fields[index];
+    if (
+      field.kind !== "choice" ||
+      response.status !== "wrong" ||
+      response.parsed === null
+    )
+      continue;
+    const hint = field.wrongHints?.[field.options[response.parsed]];
+    if (hint) return hint;
+  }
+
   if (!task.anyOrder?.length && numbers.length >= 2) {
     const [first, second] = numbers;
     const a = result.fields[first.index].parsed ?? Number.NaN;

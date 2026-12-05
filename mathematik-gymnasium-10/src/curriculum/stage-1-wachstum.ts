@@ -9,7 +9,7 @@ import {
   practice,
   range,
 } from "./builders";
-import { choiceField, numberField } from "./helpers";
+import { choiceField, exactNumber as number } from "./helpers";
 
 export const exponential = (b: number, a: number, x: number) => b * a ** x;
 export const logarithm = (base: number, value: number) =>
@@ -59,9 +59,6 @@ const log = formula(
   "log<sub>a</sub>(u) = z ⇔ a<sup>z</sup> = u",
   "a > 0, a ≠ 1, u > 0",
 );
-const number = (label: string, value: number, unit = "", digits = 2) =>
-  numberField(label, value, unit, digits, { tolerance: 0 });
-
 export const GROWTH = [
   lesson(
     "wachstumsvergleich",
@@ -112,7 +109,28 @@ export const GROWTH = [
           level,
           `Berechne den Bestand nach zwei Schritten. Start: ${start}, Zunahme: ${percent} % je Schritt.`,
           `Eine Plattform startet mit ${start} Anmeldungen. Der Gesamtbestand steigt drei Monate lang monatlich um ${percent} %. Um wie viele Anmeldungen ist er insgesamt gewachsen? Runde auf ganze Anmeldungen.`,
-          [number("Gesucht =", answer, "", level === 1 ? 2 : 0)],
+          [
+            number(
+              "Gesucht =",
+              answer,
+              "",
+              level === 1 ? 2 : 0,
+              [
+                level === 1
+                  ? start * (1 + 2 * (factor - 1))
+                  : 3 * start * (factor - 1),
+                "Die Zunahme bezieht sich bei jedem Schritt auf den aktuellen Bestand. Multipliziere bei jedem Schritt mit dem Faktor.",
+              ],
+              ...(level === 2
+                ? [
+                    [
+                      Math.round(exponential(start, factor, 3)),
+                      "Das ist der Endbestand. Für den Zuwachs ziehst du den Anfangsbestand ab.",
+                    ] as [number, string],
+                  ]
+                : []),
+            ),
+          ],
           "Wandle die prozentuale Zunahme in einen Faktor um; ziehe für den Zuwachs den Startwert ab.",
           `Der Faktor beträgt ${fmt(factor)}. Nach ${level === 1 ? "zwei" : "drei"} Schritten hast du ihn entsprechend oft multipliziert.`,
           fmt(answer, level === 1 ? 2 : 0),
@@ -128,13 +146,27 @@ export const GROWTH = [
           `Die Werte ${start}, ${fmt(next)} und ${fmt(after)} folgen aufeinander. Bestimme den gemeinsamen Faktor.`,
           `Ein Messwert sinkt von ${start} auf ${fmt(next)} und dann auf ${fmt(after)}. Bestimme den prozentualen Rückgang pro Schritt und wähle das passende Modell.`,
           level === 1
-            ? [number("a =", factor)]
+            ? [
+                number("a =", factor, "", 2, [
+                  1 / factor,
+                  "Teile den späteren Wert durch den früheren. Bei einer Abnahme ist der Faktor kleiner als eins.",
+                ]),
+              ]
             : [
-                number("Rückgang =", 100 * (1 - factor), "%"),
+                number("Rückgang =", 100 * (1 - factor), "%", 2, [
+                  100 * factor,
+                  "Das ist der verbleibende Anteil. Der Rückgang ist der fehlende Anteil bis 100 %.",
+                ]),
                 choiceField(
                   "Modell",
                   ["Exponentiell", "Linear", "Konstant"],
                   0,
+                  {
+                    Linear:
+                      "Vergleiche die beiden absoluten Rückgänge. Bei einem linearen Modell müssten sie gleich sein.",
+                    Konstant:
+                      "Ein konstantes Modell hätte bei allen drei Messungen denselben Wert.",
+                  },
                 ),
               ],
           "Bilde den Quotienten aus dem späteren und dem früheren Wert.",
@@ -189,11 +221,24 @@ export const GROWTH = [
           `Gib zu f(x) = ${term} den y-Achsenabschnitt und den Verlauf an.`,
           `Ein Graph enthält (0 | ${fmt(b)}) und (1 | ${fmt(b * a)}). Am linken oder rechten Rand nähert er sich y = 0. Bestimme die Basis und den Verlauf.`,
           [
-            number(level === 1 ? "f(0) =" : "a =", level === 1 ? b : a),
+            number(level === 1 ? "f(0) =" : "a =", level === 1 ? b : a, "", 2, [
+              level === 1 ? b * a : b - b * a,
+              level === 1
+                ? "Das ist der Wert bei x = 1. Für den Achsenabschnitt setzt du x = 0 ein."
+                : "Der Exponentialfaktor ist ein Quotient. Teile f(1) durch f(0).",
+            ]),
             choiceField(
               "Verlauf",
               ["Steigend", "Fallend", "Konstant"],
               rising ? 0 : 1,
+              {
+                [rising ? "Fallend" : "Steigend"]:
+                  b < 0
+                    ? "Der negative Vorfaktor spiegelt die Potenzkurve und kehrt ihre Richtung um."
+                    : "Vergleiche die Höhe bei x = 0 mit der bei x = 1. Der Startwert ist positiv.",
+                Konstant:
+                  "Bei diesen Parametern sind die Werte bei x = 0 und x = 1 verschieden.",
+              },
             ),
           ],
           "Rechne mit a⁰ = 1 und a¹ = a. Prüfe danach, wie das Vorzeichen von b wirkt.",
@@ -208,7 +253,18 @@ export const GROWTH = [
           level,
           `Berechne f(−1) für f(x) = ${fmt(b)} · ${fmt(a)}<sup>x</sup>.`,
           `Eine Exponentialkurve trifft die y-Achse bei ${fmt(b)} und hat bei x = −1 den Wert ${fmt(b / a, 4)} (gegebenenfalls gerundet). Welche Basis aus 0,5, 2 und 3 passt?`,
-          [number(level === 1 ? "f(−1) =" : "a =", level === 1 ? b / a : a)],
+          [
+            number(
+              level === 1 ? "f(−1) =" : "a =",
+              level === 1 ? b / a : a,
+              "",
+              2,
+              [
+                level === 1 ? b * a : 1 / a,
+                "Bei x = −1 steht der Kehrwert der Basis. Es gilt f(−1) = b : a.",
+              ],
+            ),
+          ],
           "Der Exponent −1 bildet den Kehrwert der Basis.",
           `f(−1) = b : a; hier ist das ${fmt(b)} : ${fmt(a)}.`,
           level === 1 ? fmt(b / a) : fmt(a),
@@ -266,7 +322,12 @@ export const GROWTH = [
           level,
           `Berechne den Logarithmus log<sub>${a}</sub>(${exact}).`,
           `Zwei Kurven treffen sich, wenn ${b} · ${a}<sup>x</sup> = ${x < 0 ? `${b} : ${a ** -x}` : fmt(b * u)}. Bestimme die x-Koordinate.`,
-          [number("x =", x, "", 0)],
+          [
+            number("x =", x, "", 0, [
+              -x,
+              "Beim Kehrwert einer Potenz dreht sich das Vorzeichen des Exponenten um. Prüfe, ob das Argument kleiner oder größer als eins ist.",
+            ]),
+          ],
           "Schreibe das Argument als Potenz der Basis.",
           `${exact} = ${a}<sup>${fmt(x)}</sup>. Beim Schnitt teilst du zuerst durch ${b}.`,
           fmt(x),
@@ -280,7 +341,12 @@ export const GROWTH = [
           level,
           `Löse ${a}<sup>x</sup> = ${u} mit dem Taschenrechner und runde auf zwei Nachkommastellen.`,
           `Ein Skalierungsfaktor ${a} wirkt je Zeiteinheit. Nach welcher Zeit ist das ${u}-Fache erreicht, wenn der Prozess auch zwischen ganzen Zeitschritten dem Modell folgt?`,
-          [number("x =", exponent)],
+          [
+            number("x =", exponent, "", 2, [
+              1 / exponent,
+              "Die Logarithmen stehen vertauscht. Der Logarithmus der Basis gehört in den Nenner.",
+            ]),
+          ],
           "Nutze ln(Zielwert) : ln(Basis) nach dem Teilen durch den Startwert.",
           `x = ln(${u}) : ln(${a}).`,
           fmt(exponent),
@@ -294,7 +360,7 @@ export const GROWTH = [
     "Rechnerische und graphische Modelle vergleichen",
     "Bei einer Halbwertszeit oder einer Kapazitätsgrenze kannst du den passenden Zeitpunkt abschätzen.",
     "Wähle einen Startwert und eine Zeiteinheit. Bei einer Halbwertszeit H gilt B(t) = B(0) · 0,5<sup>t : H</sup>. Eine Schwelle liest du als Schnitt des Graphen mit einer waagrechten Linie ab. Berechne die Zeit anschließend mit einem Logarithmus. Prüfe, ob die reale Situation einen konstanten Faktor hergibt und ob du eine kontinuierliche Zeit oder nur ganze Messschritte angeben sollst.",
-    "Ein Messwert startet bei 80 und halbiert sich alle 4 Stunden. Für die Schwelle 10 sind drei Halbierungen nötig, also 12 Stunden. Ein Restwert von 10 als zusätzlicher Hintergrund würde bedeuten, dass der gesamte Messwert die 10 nur annähert. Prüfe beide Modellannahmen anhand von Messungen. Skizziere die beiden Graphen und prüfe, ob und wo sie die Schwelle schneiden. Vergleicht zu zweit, welche Modellannahme durch mehr Messwerte geprüft werden müsste.",
+    "Ein Signal startet bei 80 Einheiten und halbiert sich alle 4 Stunden. Nach 4, 8 und 12 Stunden liegt es bei 40, 20 und 10 Einheiten. Der Graph schneidet die Schwelle B = 10 also bei t = 12 h. Misst ein Sensor zusätzlich 10 Einheiten konstanten Hintergrund, zeigt er zu denselben Zeiten 50, 30 und 20 Einheiten. Dieser Messwert nähert sich 10 von oben an.",
     "Unterscheide Modellergebnis, Messzeitpunkte und Grenzen der Modellannahmen.",
     [
       formula(
@@ -336,7 +402,27 @@ export const GROWTH = [
           level,
           `Berechne die Zeit, bis ein Bestand mit Halbwertszeit ${half} h auf ${fmt(ratio * 100)} % fällt.`,
           `Ein Sensor zeigt anfangs ${start + 10} Einheiten, davon 10 Einheiten dauerhaften Hintergrund. Das übrige Signal halbiert sich je ${half} h. Wann zeigt der Sensor ${fmt(start * ratio + 10)} Einheiten?`,
-          [number("t =", half * logarithm(0.5, ratio), "h")],
+          [
+            number(
+              "t =",
+              half * logarithm(0.5, ratio),
+              "h",
+              2,
+              [
+                logarithm(0.5, ratio),
+                "Das ist die Anzahl der Halbierungen. Jede Halbierung dauert mehrere Stunden.",
+              ],
+              ...(level === 2
+                ? [
+                    [
+                      half *
+                        logarithm(0.5, (start * ratio + 10) / (start + 10)),
+                      "Die angezeigten Werte enthalten Hintergrund. Ziehe ihn vor dem Teilen von beiden Werten ab.",
+                    ] as [number, string],
+                  ]
+                : []),
+            ),
+          ],
           "Ziehe beim Sensorsignal den Hintergrund ab, bevor du den Quotienten bildest.",
           `Der abklingende Anteil beträgt ${fmt(ratio * 100)} % des anfänglichen Signals; t = ${half} · log₀,₅(${fmt(ratio, 3)}).`,
           `${fmt(half * logarithm(0.5, ratio))} h`,
@@ -356,6 +442,12 @@ export const GROWTH = [
               level === 1 ? time : Math.ceil(time),
               "",
               level === 1 ? 2 : 0,
+              [
+                level === 1 ? Math.ceil(time) : Math.floor(time),
+                level === 1
+                  ? "Das ist der nächste ganze Monat. Gesucht ist der Zeitpunkt im kontinuierlichen Modell."
+                  : "Am früheren Monatsende ist die Schwelle noch nicht erreicht. Prüfe auch das darauffolgende Monatsende.",
+              ],
             ),
           ],
           "Teile die Schwelle durch den Startwert. Bei ganzen Messschritten prüfe die nächste ganze Zahl.",

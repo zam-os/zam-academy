@@ -9,7 +9,7 @@ import {
   practice,
   range,
 } from "./builders";
-import { choiceField, numberField } from "./helpers";
+import { choiceField, exactNumber, type NumericalSlip } from "./helpers";
 
 export const factored = (
   x: number,
@@ -149,8 +149,8 @@ const sym = formula(
   "f(−x) = f(x) oder f(−x) = −f(x)",
   "Erste Gleichung: y-Achse. Zweite Gleichung: Koordinatenursprung. Jeweils für alle x prüfen.",
 );
-const value = (label: string, answer: number, digits = 0) =>
-  numberField(label, answer, "", digits, { tolerance: 0 });
+const value = (label: string, answer: number, ...slips: NumericalSlip[]) =>
+  exactNumber(label, answer, "", 0, ...slips);
 
 export const POLYNOMIALS = [
   lesson(
@@ -196,10 +196,20 @@ export const POLYNOMIALS = [
           `Welchen Grad hat f(x) = ${fmt(a)} · x<sup>${m + n}</sup> + 4x − 1?`,
           `Ein Graph hat Term ${fmt(a)} · (x − 1)${m === 1 ? "" : `<sup>${m}</sup>`} · (x + 2)${n === 1 ? "" : `<sup>${n}</sup>`}. Gib seinen Grad an und entscheide, wohin er rechts strebt.`,
           [
-            value("Grad =", m + n),
+            value("Grad =", m + n, [
+              level === 1 ? 1 : Math.max(m, n),
+              level === 1
+                ? "Der lineare Term hat nicht den höchsten Exponenten. Vergleiche alle Potenzen."
+                : "Beim Multiplizieren der Faktoren addierst du die Exponenten der Leitglieder.",
+            ]),
             ...(level === 1
               ? []
-              : [choiceField("Rechts", ["+∞", "−∞"], a > 0 ? 0 : 1)]),
+              : [
+                  choiceField("Rechts", ["+∞", "−∞"], a > 0 ? 0 : 1, {
+                    [a > 0 ? "−∞" : "+∞"]:
+                      "Rechts ist x positiv. Das Vorzeichen des Leitkoeffizienten bestimmt die Endrichtung.",
+                  }),
+                ]),
           ],
           "Multipliziere in Produktform die jeweils höchsten Potenzen. Rechts ist x positiv.",
           `Das Leitglied ist ${fmt(a)} · x<sup>${m + n}</sup>.`,
@@ -217,11 +227,24 @@ export const POLYNOMIALS = [
           `Der Graph eines Polynoms geht links nach ${left} und rechts nach ${right}. Welche Information über den Grad folgt daraus?`,
           [
             level === 1
-              ? choiceField("Links", ["+∞", "−∞"], left === "+∞" ? 0 : 1)
+              ? choiceField("Links", ["+∞", "−∞"], left === "+∞" ? 0 : 1, {
+                  [left === "+∞" ? "−∞" : "+∞"]:
+                    degree % 2
+                      ? "Links ist x negativ. Eine ungerade Potenz ist dort ebenfalls negativ."
+                      : "Eine gerade Potenz ist auch links positiv. Verwende dann das Vorzeichen des Leitkoeffizienten.",
+                })
               : choiceField(
                   "Grad",
                   ["Gerade", "Ungerade", "Immer genau 2"],
                   degree % 2,
+                  {
+                    [degree % 2 ? "Gerade" : "Ungerade"]:
+                      degree % 2
+                        ? "Die Enden zeigen in entgegengesetzte Richtungen. Das Leitglied muss beim Vorzeichenwechsel von x sein Vorzeichen ändern."
+                        : "Die Enden zeigen in dieselbe Richtung. Das Leitglied behält sein Vorzeichen.",
+                    "Immer genau 2":
+                      "Die Enden verraten nur, ob der Grad gerade oder ungerade ist. Verschiedene Grade können dieselben Endrichtungen haben.",
+                  },
                 ),
           ],
           "Links ist x negativ. Gleiche Endrichtungen hängen mit einer geraden Potenz zusammen.",
@@ -239,7 +262,7 @@ export const POLYNOMIALS = [
     "Faktorisieren, substituieren und skizzieren",
     "Aus Nullstellen und ihrem Verhalten entsteht eine Skizze, die du mit dem Plotter im Labor prüfen kannst.",
     "Setze f(x) gleich null und zerlege in Faktoren. Ein Produkt ist null, sobald ein Faktor null ist. Ein Linearfaktor, der k-mal vorkommt, gibt der Nullstelle Vielfachheit k. Bei geradem k berührt der Graph die Achse, bei ungeradem k wechselt er die Seite. In einer biquadratischen Gleichung ersetze x² durch z ≥ 0. Löse quadratisch und setze für positives z beide Vorzeichen der Wurzel ein; für z = 0 ergibt sich nur x = 0.",
-    "x⁴ − 5x² + 4 = 0 führt zu z² − 5z + 4 = (z − 1)(z − 4) = 0. Damit erhältst du x = −2, −1, 1 und 2. Alle vier Nullstellen sind einfach. Der Grad ist gerade, der Leitkoeffizient positiv, also gehen beide Enden nach oben. Wechsle zwischen den Vorzeichenabschnitten an jeder Nullstelle. Skizziere den Graphen und prüfe die Schnitt- und Berührstellen im Labor zunächst an einem Polynom mit zwei gewählten Nullstellen.",
+    "x⁴ − 5x² + 4 = 0 führt zu z² − 5z + 4 = (z − 1)(z − 4) = 0. Damit erhältst du x = −2, −1, 1 und 2. Alle vier Nullstellen sind einfach. Der Grad ist gerade, der Leitkoeffizient positiv, also gehen beide Enden nach oben. An jeder der vier einfachen Nullstellen wechselt das Vorzeichen. Von rechts nach links ergeben sich die Abschnitte positiv, negativ, positiv, negativ und positiv.",
     "Aus Grad, Leitkoeffizient, Nullstellen und Vielfachheiten skizzierst du die wesentlichen Graphenmerkmale.",
     [
       multiplicity,
@@ -279,13 +302,27 @@ export const POLYNOMIALS = [
         return practice(
           level,
           `Gib die größere positive Nullstelle von (x² − ${r * r}) · (x² − ${s * s}) an.`,
-          `Ein Graph hat Term x⁴ − ${r * r + s * s}x² + ${r * r * s * s}. Bestimme die kleinere und die größere positive Nullstelle und die Zahl aller reellen Nullstellen.`,
+          `Ein Graph hat Term x⁴ − ${r * r + s * s}x² + ${r * r * s * s}. Bestimme die kleinere und die größere positive Nullstelle und die Zahl aller reellen Nullstellen. Skizziere danach den Verlauf anhand der Nullstellen und des Leitglieds.`,
           level === 1
-            ? [value("Größere =", s)]
+            ? [
+                value("Größere =", s, [
+                  s * s,
+                  "Das ist der größere Wert für z. Für x ziehst du daraus die Wurzel.",
+                ]),
+              ]
             : [
-                value("Kleinere =", r),
-                value("Größere =", s),
-                value("Anzahl =", 4),
+                value("Kleinere =", r, [
+                  r * r,
+                  "Das ist der kleinere Wert für z. Für x ziehst du daraus die Wurzel.",
+                ]),
+                value("Größere =", s, [
+                  s * s,
+                  "Das ist der größere Wert für z. Für x ziehst du daraus die Wurzel.",
+                ]),
+                value("Anzahl =", 4, [
+                  2,
+                  "Jede positive Lösung für z ergibt zwei Werte für x, einen positiven und einen negativen.",
+                ]),
               ],
           "Setze z = x². Jede positive Lösung für z ergibt zwei Lösungen für x.",
           `Die Gleichung für z faktorisiert zu (z − ${r * r})(z − ${s * s}) = 0.`,
@@ -303,14 +340,28 @@ export const POLYNOMIALS = [
           `Welche Vielfachheit hat die Nullstelle ${r} in (x − ${r})<sup>${m}</sup> · (x + ${s})?`,
           `Bei x = ${r} wechselt ein Graph des Terms (x − ${r})<sup>${m}</sup> · (x + ${s}) eventuell das Vorzeichen. Wähle das Verhalten und bestimme die andere Nullstelle.`,
           level === 1
-            ? [value("Vielfachheit =", m)]
+            ? [
+                value("Vielfachheit =", m, [
+                  m + 1,
+                  "Das ist der Gesamtgrad. Setze x an der gefragten Nullstelle ein: Nur der Faktor, der dort null wird, zählt für ihre Vielfachheit.",
+                ]),
+              ]
             : [
                 choiceField(
                   "Bei der positiven Nullstelle",
                   ["Berührung", "Vorzeichenwechsel"],
                   m % 2,
+                  {
+                    [m % 2 ? "Berührung" : "Vorzeichenwechsel"]:
+                      m % 2
+                        ? "Der Faktor hat eine ungerade Potenz. Er wechselt sein Vorzeichen an der Nullstelle."
+                        : "Die gerade Potenz behält ihr Vorzeichen auf beiden Seiten der Nullstelle.",
+                  },
                 ),
-                value("Andere Nullstelle =", -s),
+                value("Andere Nullstelle =", -s, [
+                  s,
+                  "Setze den zweiten Faktor x + s gleich null und löse mit dem Gegenzeichen.",
+                ]),
               ],
           "Jeder Faktor liefert seine eigene Nullstelle; die Parität der Vielfachheit bestimmt das Vorzeichenverhalten.",
           `x − ${r} kommt ${m}-mal vor und x + ${s} einmal.`,
@@ -358,8 +409,23 @@ export const POLYNOMIALS = [
               "Symmetrie",
               ["y-Achse", "Ursprung", "Keine von beiden"],
               mode,
+              {
+                "y-Achse":
+                  "Beim Einsetzen von −x ändern sich die ungeraden Terme. Prüfe, ob welche vorkommen.",
+                Ursprung:
+                  "Für Ursprungssymmetrie müssen alle vorkommenden Exponenten ungerade sein. Die Konstante zählt als gerader Exponent.",
+                "Keine von beiden":
+                  "Alle vorkommenden Exponenten haben dieselbe Parität. Vergleiche f(−x) mit f(x) und −f(x).",
+              },
             ),
-            ...(level === 1 ? [] : [value("f(−1) =", atMinusOne)]),
+            ...(level === 1
+              ? []
+              : [
+                  value("f(−1) =", atMinusOne, [
+                    mode === 0 ? 1 - a : 1 - a + (mode === 2 ? 1 : 0),
+                    "Setze −1 mit Klammern ein. Gerade Potenzen ergeben eins, ungerade Potenzen minus eins.",
+                  ]),
+                ]),
           ],
           "Gerade Exponenten behalten beim Einsetzen von −x ihr Vorzeichen. Ungerade wechseln es.",
           `Setze −x in ${term} ein und vergleiche mit f(x) und −f(x).`,
@@ -377,6 +443,12 @@ export const POLYNOMIALS = [
             value(
               level === 1 ? "f(0) =" : "Verschiebung =",
               level === 1 ? d : -d,
+              [
+                level === 1 ? 0 : d,
+                level === 1
+                  ? "Bei x = 0 fällt der Potenzterm weg, aber der konstante Summand bleibt."
+                  : "Der konstante Summand ist positiv. Verschiebe den Graphen nach unten, damit er durch den Ursprung geht.",
+              ],
             ),
           ],
           "Der Ursprung muss bei Punktsymmetrie zu sich selbst passen: f(0) = −f(0).",
