@@ -153,6 +153,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Natur und Technik 10 Mittelschule (LehrplanPLUS Bayern, M10) | [`nt-mittelschule-10/`](nt-mittelschule-10/) | Built by Pages on merge | `zam-academy:nt-mittelschule-10` |
 | Informatik 6 Gymnasium (LehrplanPLUS Bayern, Natur und Technik 6 Schwerpunkt Informatik) | [`informatik-gymnasium-6/`](informatik-gymnasium-6/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-6` |
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
+| Grade 10 Computer Science (Bavarian Gymnasium, NTG) | [`informatik-gymnasium-10/`](informatik-gymnasium-10/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-10` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 9 Mittelschule (LehrplanPLUS Bayern, R9 und M9) | [`informatik-mittelschule-9/`](informatik-mittelschule-9/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-9` |
