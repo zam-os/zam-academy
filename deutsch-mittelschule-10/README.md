@@ -44,6 +44,6 @@ node scripts/check-curriculum.mjs
 npm run package:zip
 ```
 
-Open `dist/index.html` directly or run `npm run dev` on port 5349.
+Open `dist/index.html` directly or run `npm run dev` on port 5350.
 The ZIP contains the single HTML file and launchers for Windows, macOS and Linux.
 The ZAM cell holds 82 practice cards and links each card to its lesson.
