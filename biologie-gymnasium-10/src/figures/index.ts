@@ -46,11 +46,11 @@ function partPanel(parts: ExplorerPart[], activeIndex: number): string {
     .join("")}</div><p class="exp-detail" role="status">${esc(active.detail)}</p></div>`;
 }
 
-export function renderFigure(id: string, activeIndex = 0): string {
+export function renderFigure(id: string, activeIndex = 0, animate = true): string {
   const figure = FIGURES[id];
   if (!figure) return "";
   const rendered = figure.render(activeIndex);
-  return `<figure class="lesson-figure" data-fig="${esc(id)}">${rendered.svg}${partPanel(rendered.parts, activeIndex)}<figcaption><strong>${esc(figure.title)}</strong>${esc(figure.caption)}</figcaption></figure>`;
+  return `<figure class="lesson-figure${animate ? "" : " is-revising"}" data-fig="${esc(id)}">${rendered.svg}${partPanel(rendered.parts, activeIndex)}<figcaption><strong>${esc(figure.title)}</strong>${esc(figure.caption)}</figcaption></figure>`;
 }
 
 export function bindFigures(container: HTMLElement, selections: Map<string, number>): void {
@@ -59,7 +59,7 @@ export function bindFigures(container: HTMLElement, selections: Map<string, numb
     const select = (index: number) => {
       selections.set(id, index);
       const wrapper = document.createElement("div");
-      wrapper.innerHTML = renderFigure(id, index);
+      wrapper.innerHTML = renderFigure(id, index, false);
       const replacement = wrapper.firstElementChild as HTMLElement;
       figEl.replaceWith(replacement);
       bindFigures(replacement.parentElement ?? container, selections);

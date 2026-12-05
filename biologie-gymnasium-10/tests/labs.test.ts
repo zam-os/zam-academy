@@ -12,7 +12,7 @@ function values(control: LabControl): LabValue[] {
 
 it.each(Object.entries(LABS))(
   "%s renders every finite control setting and reaches every goal from an unsolved start",
-  (_, def) => {
+  (kind, def) => {
     const start = def.init();
     expect(def.goals(start)).toHaveLength(3);
     expect(def.goals(start).every((goal) => !goal.met)).toBe(true);
@@ -32,6 +32,7 @@ it.each(Object.entries(LABS))(
       const graphic = def.draw(state);
       expect(graphic).toMatch(/^<svg\b/);
       expect(graphic).toContain('class="lab-scene"');
+      expect(graphic).toContain(`data-lab-scene="${kind}"`);
       expect(graphic).toContain('class="lab-value-bar"');
       expect(graphic).not.toMatch(/NaN|undefined|Infinity/);
       expect(def.readout(state).length).toBeGreaterThan(20);
@@ -84,6 +85,13 @@ it("models enzyme optimum, diffusion factors, ATP pathways, nutrition balance an
   expect(LABS.atp.goals(sprint)[2].met).toBe(true);
 
   const meal = LABS.ernaehrung.init();
+  applyControl(meal, "kohlenhydrate", 80);
+  applyControl(meal, "protein", 0);
+  applyControl(meal, "fett", 0);
+  expect(LABS.ernaehrung.draw(meal)).toContain('class="lab-full-slice"');
+  applyControl(meal, "kohlenhydrate", 0);
+  expect(LABS.ernaehrung.draw(meal)).toContain('class="lab-empty-plate"');
+  expect(LABS.ernaehrung.draw(meal)).not.toContain('class="lab-full-slice"');
   applyControl(meal, "kohlenhydrate", 60);
   applyControl(meal, "protein", 30);
   applyControl(meal, "fett", 20);

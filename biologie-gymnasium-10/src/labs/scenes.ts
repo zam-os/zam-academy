@@ -2,6 +2,17 @@ import { esc } from "../workshop";
 import { P } from "../figures/draw";
 
 type LabBar = [string, number, string];
+export type LabSceneKind =
+  | "versuch"
+  | "enzyme"
+  | "mikrobiom"
+  | "immunisierung"
+  | "ernaehrung"
+  | "verdauung"
+  | "gasaustausch"
+  | "kreislauf"
+  | "atp"
+  | "fossilien";
 
 const number = (value: number) => Math.round(value * 10) / 10;
 const pct = (bars: LabBar[], index: number, fallback = 0) =>
@@ -73,6 +84,9 @@ const microbeScene = (bars: LabBar[]) => {
 
 const immuneScene = (bars: LabBar[]) => {
   const own = pct(bars, 0);
+  const donated = pct(bars, 1);
+  const memory = pct(bars, 2);
+  const antibodyCount = 2 + Math.round((own + donated) / 35);
   return `<g transform="translate(18 18)">
     <path d="M28 30h350" class="lab-flow" stroke="${P.red}" stroke-width="8" fill="none"/>
     <circle cx="78" cy="30" r="${18 + own / 18}" fill="${P.blue}" fill-opacity=".22" stroke="${P.blue}" stroke-width="3" class="lab-pulse"/>
@@ -82,10 +96,14 @@ const immuneScene = (bars: LabBar[]) => {
       [150, 136, P.blue],
       [246, 114, P.blue],
       [320, 142, P.green],
-    ].map(([x, y, color], i) =>
+      [188, 164, P.green],
+      [284, 168, P.green],
+      [352, 112, P.blue],
+      [112, 166, P.blue],
+    ].slice(0, antibodyCount).map(([x, y, color], i) =>
       `<g class="lab-antibody delay-${(i % 3) + 1}" transform="translate(${x} ${y})" stroke="${color}" stroke-width="4" fill="none"><path d="M0 22V0l-16-16M0 0l16-16M-16-16l-8-10M16-16l8-10"/></g>`,
     ).join("")}
-    <path d="M55 178C116 164 141 124 188 112S268 58 352 65" class="lab-curve" fill="none" stroke="${P.green}" stroke-width="5"/>
+    <path d="M55 178C116 164 141 124 188 112S268 58 352 65" class="lab-curve" fill="none" stroke="${P.green}" stroke-width="${2.5 + memory / 25}"/>
     ${labTitle("Aktive und passive Abwehr")}
   </g>`;
 };
@@ -94,14 +112,19 @@ const plateScene = (bars: LabBar[]) => {
   const carb = pct(bars, 0);
   const protein = pct(bars, 1);
   const fat = pct(bars, 2);
-  const total = Math.max(1, carb + protein + fat);
-  const c = carb / total;
-  const p = protein / total;
+  const amount = carb + protein + fat;
+  const c = amount > 0 ? carb / amount : 0;
+  const p = amount > 0 ? protein / amount : 0;
   const point = (angle: number, radius = 72) => [
     195 + Math.cos(angle) * radius,
     98 + Math.sin(angle) * radius,
   ];
   const sector = (start: number, end: number, color: string) => {
+    const sweep = end - start;
+    if (sweep <= 0.0001) return "";
+    if (sweep >= Math.PI * 2 - 0.0001) {
+      return `<circle class="lab-full-slice" cx="195" cy="98" r="72" fill="${color}" fill-opacity=".68" stroke="var(--surface)" stroke-width="4"/>`;
+    }
     const [sx, sy] = point(start);
     const [ex, ey] = point(end);
     const large = end - start > Math.PI ? 1 : 0;
@@ -110,24 +133,36 @@ const plateScene = (bars: LabBar[]) => {
   const a1 = -Math.PI / 2;
   const a2 = a1 + c * Math.PI * 2;
   const a3 = a2 + p * Math.PI * 2;
+  const slices =
+    amount > 0
+      ? `${sector(a1, a2, P.amber)}
+    ${sector(a2, a3, P.blue)}
+    ${sector(a3, a1 + Math.PI * 2, P.purple)}`
+      : `<circle class="lab-empty-plate" cx="195" cy="98" r="72" fill="var(--soft)" stroke="${P.line}" stroke-width="3" stroke-dasharray="8 6"/>
+    <text class="lbl tiny strong" x="195" y="102" text-anchor="middle">keine Zufuhr gewählt</text>`;
   return `<g transform="translate(0 12)">
     <circle cx="195" cy="98" r="88" fill="var(--surface)" stroke="${P.ink}" stroke-width="4"/>
-    ${sector(a1, a2, P.amber)}
-    ${sector(a2, a3, P.blue)}
-    ${sector(a3, a1 + Math.PI * 2, P.purple)}
+    ${slices}
     <circle class="lab-pulse" cx="195" cy="98" r="28" fill="var(--surface)" stroke="${P.ink}" stroke-width="2"/>
     ${labTitle("Makronährstoff-Verteilung")}
   </g>`;
 };
 
-const digestionScene = () =>
+const digestionScene = (bars: LabBar[]) => {
+  const transport = pct(bars, 0);
+  const digestion = pct(bars, 1);
+  const absorption = pct(bars, 2);
+  return (
   `<g transform="translate(18 10)">
-    <path d="M28 80c40-42 74 12 78 55 4 40 46 46 86 35 37-10 65-20 93-1 42 30 68 2 86-24" fill="none" stroke="${P.red}" stroke-width="20" stroke-linecap="round"/>
+    <path d="M28 80c40-42 74 12 78 55 4 40 46 46 86 35 37-10 65-20 93-1 42 30 68 2 86-24" fill="none" stroke="${P.red}" stroke-width="${12 + transport / 12}" stroke-linecap="round"/>
     <path d="M35 77c45-24 64 20 78 55 17 42 48 47 79 38 38-10 62-20 93-2 42 26 66 1 78-23" fill="none" stroke="${P.amber}" stroke-width="6" stroke-dasharray="12 8" class="lab-flow"/>
-    ${particles(12, 44, 62, 320, P.amber)}
+    <circle class="lab-pulse" cx="270" cy="151" r="${8 + digestion / 8}" fill="${P.blue}" fill-opacity=".28" stroke="${P.blue}" stroke-width="2"/>
+    ${particles(Math.max(2, Math.round(absorption / 12)), 44, 62, 320, P.amber)}
     <path d="M112 48v-30M84 18h56" stroke="${P.ink}" stroke-width="4"/>
     ${labTitle("Verdauungsweg im Menschen")}
-  </g>`;
+  </g>`
+  );
+};
 
 const gasScene = (bars: LabBar[]) => {
   const intensity = pct(bars, 2);
@@ -153,7 +188,11 @@ const circulationScene = (bars: LabBar[]) =>
     ${labTitle("Lungen- & Körperkreislauf")}
   </g>`;
 
-const atpScene = (bars: LabBar[]) =>
+const atpScene = (bars: LabBar[]) => {
+  const direct = pct(bars, 0);
+  const aerobic = pct(bars, 1);
+  const anaerobic = pct(bars, 2);
+  return (
   `<g transform="translate(12 16)">
     <ellipse cx="108" cy="105" rx="88" ry="62" fill="${P.purple}" fill-opacity=".18" stroke="${P.purple}" stroke-width="4"/>
     <path d="M55 92c29-35 40 40 70 6s36-28 43 7-25 44-48 24-34-24-65-37Z" fill="none" stroke="${P.purple}" stroke-width="5"/>
@@ -163,10 +202,13 @@ const atpScene = (bars: LabBar[]) =>
       <rect x="57" y="24" width="34" height="48" rx="5" fill="${P.green}" fill-opacity=".64"/>
       <path d="M105 20l-18 31h23l-18 34 46-44h-23l12-21Z" fill="${P.amber}" class="lab-energy"/>
     </g>
-    <path d="M184 104h56" class="lab-flow" stroke="${P.amber}" stroke-width="5" fill="none"/>
-    ${particles(Math.max(3, Math.round(pct(bars, 1) / 18)), 300, 32, 70, P.green, "lab-energy-dot")}
+    <path d="M184 104h56" class="lab-flow" stroke="${P.amber}" stroke-width="${3 + direct / 12}" fill="none"/>
+    ${particles(Math.max(2, Math.round(aerobic / 18)), 300, 32, 70, P.green, "lab-energy-dot")}
+    <path d="M196 142h56" class="lab-flow delay-2" stroke="${P.red}" stroke-width="${2.5 + anaerobic / 16}" fill="none"/>
     ${labTitle("Energiebereitstellung der Zelle")}
-  </g>`;
+  </g>`
+  );
+};
 
 const fossilScene = (bars: LabBar[]) => {
   const evidence = pct(bars, 2);
@@ -184,15 +226,19 @@ const fossilScene = (bars: LabBar[]) => {
   </g>`;
 };
 
-export function renderLabScene(title: string, bars: LabBar[]): string {
-  if (title.includes("Backhefe") || title.includes("Gasbildung")) return yeastScene(bars);
-  if (title.includes("Reaktionsgeschwindigkeit")) return enzymeScene(bars);
-  if (title.includes("Mikrobiom")) return microbeScene(bars);
-  if (title.includes("Spezifischer")) return immuneScene(bars);
-  if (title.includes("Modellmahlzeit")) return plateScene(bars);
-  if (title.includes("Verdauung")) return digestionScene();
-  if (title.includes("Diffusion")) return gasScene(bars);
-  if (title.includes("Körperkreislauf")) return circulationScene(bars);
-  if (title.includes("Energiebeiträge")) return atpScene(bars);
-  return fossilScene(bars);
+const SCENES: Record<LabSceneKind, (bars: LabBar[]) => string> = {
+  versuch: yeastScene,
+  enzyme: enzymeScene,
+  mikrobiom: microbeScene,
+  immunisierung: immuneScene,
+  ernaehrung: plateScene,
+  verdauung: digestionScene,
+  gasaustausch: gasScene,
+  kreislauf: circulationScene,
+  atp: atpScene,
+  fossilien: fossilScene,
+};
+
+export function renderLabScene(scene: LabSceneKind, bars: LabBar[]): string {
+  return SCENES[scene](bars);
 }

@@ -95,6 +95,7 @@ export function mountLab(host: HTMLElement, kind: LabKind, state: LabState): voi
   const choices = host.querySelectorAll<HTMLButtonElement>("[data-lab-set]");
   const ranges = host.querySelectorAll<HTMLInputElement>("[data-lab-range]");
   const refresh = () => {
+    host.querySelector<HTMLElement>("[data-lab-stage]")!.dataset.revised = "true";
     host.querySelector("[data-lab-stage]")!.innerHTML = def.draw(state);
     host.querySelector("[data-lab-readout]")!.textContent = def.readout(state);
     host.querySelector("[data-lab-goals]")!.innerHTML = renderGoals(def, state);

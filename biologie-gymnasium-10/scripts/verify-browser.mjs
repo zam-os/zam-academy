@@ -17,7 +17,10 @@ const showcaseFigures = [
   "b10-erkenntnisweg",
   "b10-oekosystem-mensch",
   "b10-enzyme",
+  "b10-ernaehrung",
   "b10-herz-kreislauf",
+  "b10-geschichte-des-lebens",
+  "b10-mensch-im-natursystem",
   "b10-humanevolution-kulturevolution",
 ];
 const profile = mkdtempSync(join(tmpdir(), "zam-bio10-browser-"));
@@ -283,6 +286,9 @@ try {
     for (const theme of ["light", "dark"]) await assertCourse(theme, width);
   }
 
+  await page("Emulation.setEmulatedMedia", {
+    features: [{ name: "prefers-reduced-motion", value: "no-preference" }],
+  });
   await route("#lesson=b10-enzyme&level=1");
   const figClick = await evaluate(`(() => {
     document.querySelector('.exp-btn[data-part="2"]').click();
@@ -290,11 +296,13 @@ try {
       tabSelected: document.querySelector('.exp-btn[data-part="2"]')?.getAttribute("aria-selected"),
       partPressed: document.querySelector('.exp-part[data-part="2"]')?.getAttribute("aria-pressed"),
       detail: document.querySelector(".exp-detail")?.textContent,
+      sceneAnimation: getComputedStyle(document.querySelector(".bio-scene")).animationName,
     };
   })()`);
   assert.equal(figClick.tabSelected, "true");
   assert.equal(figClick.partPressed, "true");
   assert.ok((figClick.detail?.length ?? 0) > 20);
+  assert.equal(figClick.sceneAnimation, "none");
 
   const enzyme = await evaluate(`(() => {
     document.querySelector('[data-lab-set="temperatur"][data-lab-value="37"]').click();
@@ -303,11 +311,19 @@ try {
       goals: document.querySelector("[data-lab-count]").textContent,
       message: document.querySelector("[data-lab-readout]").textContent,
       diagram: document.querySelector("[data-lab-stage] svg").getAttribute("aria-label"),
+      sceneKey: document.querySelector("[data-lab-scene]").dataset.labScene,
+      sceneAnimation: getComputedStyle(document.querySelector(".lab-scene")).animationName,
+      sceneTransform: document.querySelector(".lab-scene").getAttribute("transform"),
+      sceneCssTransform: getComputedStyle(document.querySelector(".lab-scene")).transform,
     };
   })()`);
   assert.match(enzyme.goals, /^1 \/ 3/);
   assert.match(enzyme.message, /Modelloptimum/);
   assert.match(enzyme.diagram, /Reaktionsgeschwindigkeit/);
+  assert.equal(enzyme.sceneKey, "enzyme");
+  assert.equal(enzyme.sceneAnimation, "none");
+  assert.equal(enzyme.sceneTransform, "translate(18 72)");
+  assert.equal(enzyme.sceneCssTransform, "matrix(1, 0, 0, 1, 18, 72)");
   if (saveScreenshots) await screenshotAt("enzyme-lab-active-mobile", ".lab");
 
   await route("#lesson=b10-gasaustausch&level=2");

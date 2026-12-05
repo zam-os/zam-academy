@@ -237,32 +237,63 @@ const molecules = () =>
    </g>`;
 
 const nutrition = () =>
-  `<g transform="translate(350 150)">
-    <circle r="116" fill="var(--surface)" stroke="${P.ink}" stroke-width="5"/>
-    <path d="M0 0V-110A110 110 0 0 1 105 33Z" fill="${P.amber}" fill-opacity=".72"/>
-    <path d="M0 0l105 33A110 110 0 0 1-55 95Z" fill="${P.blue}" fill-opacity=".65"/>
-    <path d="M0 0l-55 95A110 110 0 0 1 0-110Z" fill="${P.green}" fill-opacity=".62"/>
-    <circle r="33" fill="var(--surface)" stroke="${P.ink}" stroke-width="2"/>
+  `<g transform="translate(124 166)">
+    ${person(0,0,P.blue)}
+    <circle cx="-28" cy="-95" r="18" fill="${P.amber}" fill-opacity=".18" stroke="${P.amber}" stroke-width="3"/>
+    <path d="M-28-110v15l11 6" fill="none" stroke="${P.amber}" stroke-width="3"/>
    </g>
-   ${labelBand(82,244,160,"Kohlenhydrate",P.amber)}
-   ${labelBand(292,244,160,"Proteine",P.blue)}
-   ${labelBand(500,244,160,"Vielfalt & Fette",P.green)}`;
+   <g transform="translate(290 150)">
+    <circle r="76" fill="var(--surface)" stroke="${P.ink}" stroke-width="4"/>
+    <path d="M0 0V-72A72 72 0 0 1 66 24Z" fill="${P.amber}" fill-opacity=".72"/>
+    <path d="M0 0l66 24A72 72 0 0 1-36 62Z" fill="${P.blue}" fill-opacity=".65"/>
+    <path d="M0 0l-36 62A72 72 0 0 1 0-72Z" fill="${P.green}" fill-opacity=".62"/>
+   </g>
+   <g transform="translate(456 142)">
+    <path d="M0-52C-34-14-34 13 0 34 34 13 34-14 0-52Z" fill="${P.purple}" fill-opacity=".3" stroke="${P.purple}" stroke-width="3"/>
+    <circle cx="0" cy="2" r="11" fill="${P.purple}" fill-opacity=".7"/>
+    <path d="M-56 40h112" stroke="${P.line}" stroke-width="2"/>
+    <circle cx="-34" cy="58" r="10" fill="${P.amber}"/>
+    <circle cx="0" cy="58" r="10" fill="${P.green}"/>
+    <circle cx="34" cy="58" r="10" fill="${P.blue}"/>
+   </g>
+   <g transform="translate(622 148)">
+    <path d="M-52-35h104v88h-104Z" fill="${P.sand}" fill-opacity=".45" stroke="${P.earth}" stroke-width="3"/>
+    <path d="M-34-20c18-28 52-28 68 0-10 31-58 31-68 0Z" fill="${P.green}" fill-opacity=".38" stroke="${P.green}" stroke-width="2.5"/>
+    <path d="M26-42v-35h26v35" fill="none" stroke="${P.blue}" stroke-width="5"/>
+    <path d="M24-77h30" stroke="${P.blue}" stroke-width="5"/>
+   </g>
+   ${labelBand(54,248,140,"Bedarf & Alltag",P.blue)}
+   ${labelBand(220,248,140,"Makronährstoffe",P.amber)}
+   ${labelBand(386,248,140,"Mikronährstoffe",P.purple)}
+   ${labelBand(552,248,140,"Praxis & Wasser",P.green)}`;
 
 const enzymeScene = () =>
-  `<g transform="translate(145 72)">
+  `<g transform="translate(55 70)">
     <path d="M0 65C38 0 125 0 154 65C128 155 30 158 0 65Z" fill="${P.blue}" fill-opacity=".22" stroke="${P.blue}" stroke-width="4"/>
     <path d="M154 65l-44-27 2 59Z" fill="var(--f-panel)" stroke="${P.blue}" stroke-width="3"/>
     <path class="scene-substrate" d="M208 42l-43 23 43 23 33-23Z" fill="${P.amber}" fill-opacity=".75" stroke="${P.ink}" stroke-width="2"/>
     ${flow(240,65,158,65,P.amber)}
-    <path d="M250 100h90" stroke="${P.green}" stroke-width="4"/>
-    <path d="M338 82l24 18-24 18" fill="none" stroke="${P.green}" stroke-width="4"/>
   </g>
-  <g transform="translate(500 72)">
-    <path d="M0 30h160M0 78h160" stroke="${P.line}" stroke-width="2"/>
-    <path class="scene-curve" d="M0 144C35 136 65 98 95 69S142 42 160 28" fill="none" stroke="${P.green}" stroke-width="5"/>
+  <g transform="translate(260 62)">
+    <path d="M0 135h130" class="axes"/>
+    <path d="M0 112C34 70 68 50 130 58" fill="none" stroke="${P.green}" stroke-width="5"/>
+    <path d="M0 28c65 0 66 72 130 72" fill="none" stroke="${P.amber}" stroke-width="3" stroke-dasharray="8 5"/>
+    <path d="M56 58l24 20 22-38" fill="none" stroke="${P.blue}" stroke-width="4"/>
   </g>
-  ${labelBand(105,255,230,"Spezifisches aktives Zentrum",P.blue)}
-  ${labelBand(456,255,230,"Aktivitätsoptimum",P.green)}`;
+  <g transform="translate(420 72)">
+    <path d="M0 140h150" class="axes"/>
+    <path d="M0 128C20 119 34 91 55 67S105 33 150 28" fill="none" stroke="${P.blue}" stroke-width="5"/>
+    <path d="M0 28h150" class="guide"/>
+  </g>
+  <g transform="translate(596 66)">
+    <path d="M0 150h154" class="axes"/>
+    <path d="M0 136C28 126 38 82 68 48 88 22 112 33 122 68c8 30 12 54 32 75" class="scene-curve" fill="none" stroke="${P.red}" stroke-width="5"/>
+    <line x1="92" y1="20" x2="92" y2="150" class="guide"/>
+  </g>
+  ${labelBand(45,252,160,"Passung",P.blue)}
+  ${labelBand(238,252,160,"Aktivierungsenergie",P.amber)}
+  ${labelBand(407,252,160,"Sättigung",P.blue)}
+  ${labelBand(574,252,160,"Temperaturoptimum",P.red)}`;
 
 const digestion = () =>
   `<path d="M110 56c45 0 55 24 45 54-10 31-9 55 40 55h290c39 0 57-25 43-50-11-19-3-42 35-42" fill="none" stroke="${P.red}" stroke-width="18" stroke-linecap="round"/>
@@ -294,15 +325,30 @@ const gasExchange = () =>
    ${labelBand(422,260,195,"Blut & Konzentrationsgefälle",P.red)}`;
 
 const circulation = () =>
-  `<path class="scene-flow" d="M350 82C170 68 118 170 210 224c72 42 194 31 244-22 56-60 10-128-104-120" fill="none" stroke="${P.red}" stroke-width="12"/>
-   <path class="scene-flow scene-delay-2" d="M350 91c112 24 132 120 62 148-62 24-158-11-172-72" fill="none" stroke="${P.blue}" stroke-width="8"/>
-   <g transform="translate(350 147)">
-    <path class="scene-heart" d="M0 28C-76-20-54-90 0-48 54-90 76-20 0 28Z" fill="${P.red}" fill-opacity=".5" stroke="${P.red}" stroke-width="4"/>
-    <path d="M-3-47V27" stroke="var(--surface)" stroke-width="3"/>
+  `<g transform="translate(124 142)">
+    ${person(0,24,P.blue)}
+    <path d="M-62-6C-34-66 30-60 54-3" fill="none" stroke="${P.blue}" stroke-width="9" class="scene-flow"/>
+    <path d="M54-3L76-2 59-18" fill="none" stroke="${P.blue}" stroke-width="5"/>
    </g>
-   ${[120,190,470,540].map((x,i)=>`<circle class="scene-flow-dot scene-delay-${i%3+1}" cx="${x}" cy="${i%2?214:90}" r="7" fill="${i%2?P.blue:P.red}"/>`).join("")}
-   ${labelBand(86,258,195,"Körperkreislauf",P.red)}
-   ${labelBand(424,258,195,"Lungenkreislauf",P.blue)}`;
+   <g transform="translate(290 142)">
+    <path d="M-64 0C-40-70 38-68 64-6" fill="none" stroke="${P.red}" stroke-width="10" class="scene-flow scene-delay-2"/>
+    <path d="M-76 4L-54 10-65 26" fill="none" stroke="${P.red}" stroke-width="5"/>
+    ${person(0,28,P.red)}
+   </g>
+   <g transform="translate(456 142)">
+    <path class="scene-heart" d="M0 40C-72-14-49-84 0-45 49-84 72-14 0 40Z" fill="${P.red}" fill-opacity=".45" stroke="${P.red}" stroke-width="4"/>
+    <path d="M-35-20L0-2 35-20M-35 7L0-2 35 7" fill="none" stroke="var(--surface)" stroke-width="5"/>
+   </g>
+   <g transform="translate(622 142)">
+    <circle cx="-34" cy="-34" r="34" fill="${P.amber}" fill-opacity=".25" stroke="${P.amber}" stroke-width="3"/>
+    <circle cx="38" cy="16" r="31" fill="${P.green}" fill-opacity=".24" stroke="${P.green}" stroke-width="3"/>
+    <circle cx="-32" cy="44" r="30" fill="${P.blue}" fill-opacity=".24" stroke="${P.blue}" stroke-width="3"/>
+    <path class="scene-flow" d="M-26-22C18-18 28-4 22 20M-14 48C18 42 48 30 54 16" fill="none" stroke="${P.red}" stroke-width="5"/>
+   </g>
+   ${labelBand(54,248,140,"zur Lunge",P.blue)}
+   ${labelBand(220,248,140,"in den Körper",P.red)}
+   ${labelBand(386,248,140,"Klappen & Druck",P.red)}
+   ${labelBand(552,248,140,"Organe & Stoffe",P.green)}`;
 
 const prevention = () =>
   `<g transform="translate(236 132)">
@@ -348,40 +394,90 @@ const energy = () =>
    ${labelBand(420,260,190,"Sauerstoff & ATP",P.blue)}`;
 
 const earthTimeline = () =>
-  `<path d="M76 226H654" stroke="${P.ink}" stroke-width="5"/>
-   ${[120,270,440,595].map((x,i)=>`<circle cx="${x}" cy="226" r="10" fill="${[P.green,P.blue,P.amber,P.red][i]}" class="scene-pulse scene-delay-${(i%3)+1}"/>`).join("")}
-   <path d="M76 226C160 196 205 130 270 156S387 84 440 105 535 48 595 75" fill="none" stroke="${P.green}" stroke-width="5"/>
-   ${bacterium(112,190,P.green)}
-   ${cell(270,150,30,P.blue)}
-   ${person(440,170,P.earth)}
-   ${person(595,126,P.red)}
-   ${label(120,282,"frühes Leben","lbl tiny strong")}
-   ${label(270,282,"Vielzeller","lbl tiny strong")}
-   ${label(440,282,"Säuger","lbl tiny strong")}
-   ${label(595,282,"Homo sapiens","lbl tiny strong")}`;
+  `<g transform="translate(68 66)">
+    <rect x="0" y="78" width="430" height="48" rx="10" fill="${P.green}" fill-opacity=".17" stroke="${P.green}" stroke-width="2.5"/>
+    <rect x="446" y="78" width="154" height="48" rx="10" fill="${P.red}" fill-opacity=".16" stroke="${P.red}" stroke-width="2.5"/>
+    <path d="M446 58v88M600 58v88" stroke="${P.red}" stroke-width="2" stroke-dasharray="5 4"/>
+    ${label(215,105,"früher, sehr langer Zeitraum","lbl tiny strong")}
+    ${label(523,105,"jüngster Ausschnitt","lbl tiny strong")}
+    ${label(523,66,"Zoom: 300.000 Jahre vergrößert","lbl tiny strong")}
+    ${bacterium(72,44,P.green)}
+    ${cell(250,44,26,P.blue)}
+    <g transform="translate(445 42)">
+      <circle r="10" fill="${P.amber}"/><circle cx="-16" cy="14" r="8" fill="${P.amber}"/><circle cx="18" cy="14" r="8" fill="${P.amber}"/>
+      <path d="M0 10v30M-16 22h32" stroke="${P.amber}" stroke-width="3"/>
+    </g>
+    <g transform="translate(542 38)">
+      <circle cx="0" cy="0" r="16" fill="${P.red}" fill-opacity=".25" stroke="${P.red}" stroke-width="3"/>
+      <path d="M0 16v44M-22 32h44M0 60l-22 28M0 60l22 28" stroke="${P.red}" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <path d="M446 146h154" stroke="${P.red}" stroke-width="3"/>
+    <path d="M446 146v12M600 146v12" stroke="${P.red}" stroke-width="3"/>
+    ${label(74,152,"4,6 Mrd.","lbl tiny strong")}
+    ${label(430,152,"0,6 Mrd.","lbl tiny strong")}
+    ${label(523,172,"Homo sapiens: 300.000 Jahre","lbl tiny strong")}
+   </g>
+   ${labelBand(52,248,145,"System & Gruppen",P.blue)}
+   ${labelBand(218,248,145,"Prokaryoten",P.green)}
+   ${labelBand(384,248,145,"Vielzeller",P.amber)}
+   ${labelBand(550,248,145,"Homo: junger Zoom",P.red)}`;
 
 const naturalSystem = () =>
-  `<path d="M350 84V254M120 84h460M120 84v55M245 84v55M470 84v55M580 84v55" fill="none" stroke="${P.ink}" stroke-width="4"/>
-   <circle cx="350" cy="84" r="17" fill="${P.green}"/>
-   <circle cx="120" cy="139" r="26" fill="${P.blue}" fill-opacity=".35" stroke="${P.blue}" stroke-width="3"/>
-   <circle cx="245" cy="139" r="26" fill="${P.green}" fill-opacity=".35" stroke="${P.green}" stroke-width="3"/>
-   <circle cx="470" cy="139" r="26" fill="${P.amber}" fill-opacity=".35" stroke="${P.amber}" stroke-width="3"/>
-   <circle cx="580" cy="139" r="26" fill="${P.red}" fill-opacity=".35" stroke="${P.red}" stroke-width="3"/>
-   ${person(470,245,P.amber)}
-   ${person(580,245,P.red)}
-   ${labelBand(70,265,190,"Anatomie",P.blue)}
-   ${labelBand(440,265,190,"Molekulare Merkmale",P.red)}`;
+  `<g transform="translate(124 142)">
+    <path d="M0-56v88M-30-32h60M-18-55c-25 28-23 65 0 84M18-55c25 28 23 65 0 84M0-18l-32 26M0-18l32 26" fill="none" stroke="${P.blue}" stroke-width="4"/>
+   </g>
+   <g transform="translate(290 138)">
+    <path d="M-44-70C-44-18 44-18 44 24S-44 66-44 92M44-70C44-18-44-18-44 24S44 66 44 92" fill="none" stroke="${P.green}" stroke-width="5"/>
+    ${[-48,-18,12,42,72].map((y,i)=>`<line x1="${i%2?-26:-42}" y1="${y}" x2="${i%2?26:42}" y2="${y+14}" stroke="${P.green}" stroke-width="2.4"/>`).join("")}
+   </g>
+   <g transform="translate(456 36)">
+    <circle cy="0" r="14" fill="${P.green}"/>
+    <path d="M0 14v54M0 42l-72 38M0 42l72 38" fill="none" stroke="${P.ink}" stroke-width="4"/>
+    ${person(-72,140,P.blue)}
+    <g transform="translate(72 140)" stroke="${P.amber}" stroke-width="5" fill="none" stroke-linecap="round">
+      <circle cy="-58" r="18"/><path d="M0-38v48M0-20l-42 50M0-20l42 50M0 10l-28 56M0 10l28 56M-42 30l-20 32M42 30l20 32"/>
+    </g>
+    ${label(-72,220,"Mensch","lbl tiny strong")}
+    ${label(72,220,"Schimpanse","lbl tiny strong")}
+   </g>
+   <g transform="translate(622 128) scale(.8)">
+    <path d="M0-70L65-35v45c0 58-24 96-65 122-41-26-65-64-65-122v-45Z" fill="${P.green}" fill-opacity=".13" stroke="${P.green}" stroke-width="4"/>
+    <path d="M-35-10h70M-24 8h48M-35 42H35" stroke="${P.green}" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-45 80c25-22 66-22 90 0" fill="none" stroke="${P.green}" stroke-width="4" stroke-dasharray="7 5"/>
+   </g>
+   ${labelBand(54,264,140,"Anatomie",P.blue)}
+   ${labelBand(220,264,140,"Molekülvergleich",P.green)}
+   ${labelBand(386,264,140,"gemeinsamer Vorfahr",P.amber)}
+   ${labelBand(552,264,140,"keine Rangordnung",P.green)}`;
 
 const humanEvolution = () =>
-  `<path d="M82 230H650" stroke="${P.ink}" stroke-width="4"/>
-   ${[120,250,390,540].map((x,i)=>person(x,215,[P.earth,P.purple,P.blue,P.red][i],`scene-hominin scene-delay-${i+1}`)).join("")}
-   <path d="M100 100l58 37 60-24 72 40 68-80 67 55 96-55 93 48" fill="none" stroke="${P.green}" stroke-width="5" stroke-dasharray="10 6" class="scene-flow"/>
-   <circle class="scene-pulse" cx="380" cy="84" r="10" fill="${P.green}"/>
-   <path d="M585 48l48 20-48 20M633 68h-72" stroke="${P.amber}" stroke-width="5" fill="none"/>
-   ${label(120,272,"Australopithecus","lbl tiny strong")}
-   ${label(250,272,"Homo habilis","lbl tiny strong")}
-   ${label(390,272,"Homo erectus","lbl tiny strong")}
-   ${label(540,272,"Homo sapiens","lbl tiny strong")}`;
+  `<g transform="translate(124 150)">
+    <path d="M-58 44C-70-10-30-78 0-60c29-18 69 50 56 104-19 36-85 39-114 0Z" fill="${P.sand}" stroke="${P.earth}" stroke-width="4"/>
+    <path d="M-20 5c22-24 48-24 68 0M-34 52l24-24 34 28" fill="none" stroke="${P.earth}" stroke-width="4"/>
+    <path d="M-64 104h126" stroke="${P.line}" stroke-width="2"/>
+   </g>
+   <g transform="translate(290 126)">
+    <path d="M0 0v36M0 36l-70 52M0 36l70 52M-70 88l-28 50M-70 88l28 50M70 88l-28 50M70 88l28 50" fill="none" stroke="${P.green}" stroke-width="4"/>
+    <circle r="14" fill="${P.green}"/>
+    <circle cx="-98" cy="150" r="18" fill="${P.earth}" fill-opacity=".35" stroke="${P.earth}" stroke-width="3"/>
+    <circle cx="-42" cy="150" r="18" fill="${P.blue}" fill-opacity=".35" stroke="${P.blue}" stroke-width="3"/>
+    <circle cx="42" cy="150" r="18" fill="${P.purple}" fill-opacity=".35" stroke="${P.purple}" stroke-width="3"/>
+    <circle cx="98" cy="150" r="18" fill="${P.red}" fill-opacity=".35" stroke="${P.red}" stroke-width="3"/>
+   </g>
+   <g transform="translate(456 142)">
+    <path d="M-32-70C-32-20 32-20 32 28S-32 70-32 94M32-70C32-20-32-20-32 28S32 70 32 94" fill="none" stroke="${P.green}" stroke-width="5"/>
+    ${[-50,-20,10,40,70].map((y,i)=>`<line x1="${i%2?-20:-32}" y1="${y}" x2="${i%2?20:32}" y2="${y+12}" stroke="${P.green}" stroke-width="2.3"/>`).join("")}
+   </g>
+   <g transform="translate(622 142)">
+    ${person(-42,40,P.blue)}
+    ${person(42,40,P.red)}
+    <path class="scene-flow" d="M-18 8C0-24 26-24 44 8M18 72C0 96-26 96-44 72" fill="none" stroke="${P.amber}" stroke-width="5"/>
+    <path d="M-4-56l-28-18 28-20 28 20Z" fill="${P.amber}" fill-opacity=".7" stroke="${P.earth}" stroke-width="2"/>
+   </g>
+   ${labelBand(54,258,140,"Fossilbefund",P.earth)}
+   ${labelBand(220,258,140,"verzweigte Hypothese",P.green)}
+   ${labelBand(386,258,140,"Vererbung",P.green)}
+   ${labelBand(552,258,140,"kulturelle Weitergabe",P.amber)}`;
 
 const SCENES: Record<string, () => string> = {
   "b10-erkenntnisweg": experiment,
