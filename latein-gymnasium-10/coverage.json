@@ -1,0 +1,724 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+  "curriculum_sha256": "f044ae000702901dae6bd183acedb88837c72629ecd7a8fe2045f3446c6eaee5",
+  "checked": "2026-12-05",
+  "neighbours": [
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/latein",
+      "fixture": "tests/fixtures/lehrplanplus-l9.html",
+      "sha256": "b52fbc9790e6c20655e774738d60f0700d4d44a024072053f1c455a1b718cf47",
+      "boundary": "Grade 9 reads Phaedrus, Nepos, Caesar, Sueton and Martial and repeats the historic present and indirect speech. Grade 10 starts from those tools."
+    },
+    {
+      "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein",
+      "fixture": "tests/fixtures/lehrplanplus-l11.html",
+      "sha256": "acc7d9a7fb45aee632af7a159ff1d300c1ee6ed426c6ef1af3f897fa84dd3e6b",
+      "boundary": "Grade 11 reads Sallust and Cicero's Philippics, Ovid's Metamorphoses and philosophy; none of these authors' Grade 11 works is read here."
+    }
+  ],
+  "areas": [
+    {
+      "lb": "1.1",
+      "title": "Rede und Brief - Kommunikation in der Antike",
+      "hours": null
+    },
+    {
+      "lb": "1.2",
+      "title": "Liebe und Leidenschaft",
+      "hours": null
+    },
+    {
+      "lb": "1.3",
+      "title": "Rom und Europa",
+      "hours": null
+    },
+    {
+      "lb": "2.1",
+      "title": "Wortschatz",
+      "hours": null
+    },
+    {
+      "lb": "2.2",
+      "title": "Formen- und Satzlehre",
+      "hours": null
+    },
+    {
+      "lb": "3",
+      "title": "Methodik",
+      "hours": null
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "id": "L10-01",
+      "lb": "1.1",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Cicero, Prozessreden (Rhetorik) und Plinius d. J., Briefe (Briefliteratur) sowie ggf. als Ergänzung Briefe späterer Epochen in angemessenes Deutsch.",
+      "lessons": [
+        "l10-cicero-leben",
+        "l10-cicero-exordium",
+        "l10-cicero-verres",
+        "l10-cicero-archia",
+        "l10-cicero-ligario",
+        "l10-cicero-peroratio",
+        "l10-cicero-heute",
+        "l10-plinius-sammlung",
+        "l10-plinius-comum",
+        "l10-plinius-calpurnia",
+        "l10-plinius-christen",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia",
+        "l10-piccolomini-brief"
+      ],
+      "evidence": "Guided and independent translation of excerpts from five speeches of Cicero, seven letters of Pliny and one Renaissance letter (Piccolomini).",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-02",
+      "lb": "1.1",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Rhetorik und Briefliteratur unter Berücksichtigung von Gattung und Zeitbezug heraus und belegen ihre Ergebnisse am lateinischen Text.",
+      "lessons": [
+        "l10-cicero-leben",
+        "l10-cicero-exordium",
+        "l10-cicero-verres",
+        "l10-cicero-archia",
+        "l10-cicero-ligario",
+        "l10-cicero-peroratio",
+        "l10-cicero-heute",
+        "l10-plinius-sammlung",
+        "l10-plinius-comum",
+        "l10-plinius-calpurnia",
+        "l10-plinius-christen",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia"
+      ],
+      "evidence": "Each reading lesson separates structure and line of thought in a diagram (frame, thought, conclusion) and asks for the Latin evidence.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-03",
+      "lb": "1.1",
+      "competence": "erkennen sprachliche und stilistische Gestaltungsmerkmale von Originaltexten aus Rhetorik und Briefliteratur, weisen die Verwendung rhetorischer Stilmittel nach und erklären die Funktion der Stilisierungen für die Aussage des jeweiligen Textes.",
+      "lessons": [
+        "l10-cicero-exordium",
+        "l10-cicero-verres",
+        "l10-cicero-ligario",
+        "l10-cicero-peroratio",
+        "l10-cicero-heute",
+        "l10-plinius-calpurnia",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia"
+      ],
+      "evidence": "Rhetorical devices (anaphora, parallelism, tricolon, antithesis, exclamation, apostrophe) are named at the Latin words and their function explained.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-04",
+      "lb": "1.1",
+      "competence": "ordnen Vertreter von Rhetorik und Briefliteratur, deren Werke sowie die darin beschriebenen wichtigsten Ereignisse in einen historischen, sozial- und literaturgeschichtlichen Überblick ein.",
+      "lessons": [
+        "l10-cicero-leben",
+        "l10-cicero-verres",
+        "l10-plinius-sammlung",
+        "l10-plinius-comum",
+        "l10-plinius-christen"
+      ],
+      "evidence": "Timelines place Cicero (106–43 BC) and Pliny (AD 61–113) in their century; letters 4,13, 6,10 and 10,96 supply the social and political setting.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-05",
+      "lb": "1.1",
+      "competence": "erläutern römische Wertbegriffe insbesondere im Zusammenhang mit der Darstellung von Personen und menschlichen Verhaltensweisen in Ciceros Prozessreden und in Plinius’ Briefen.",
+      "lessons": [
+        "l10-cicero-verres",
+        "l10-cicero-archia",
+        "l10-cicero-ligario",
+        "l10-plinius-calpurnia",
+        "l10-plinius-christen",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia"
+      ],
+      "evidence": "Value terms (humanitas, bonitas, misericordia, fides, amicitia) are collected at their passages and compared with today's usage.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-06",
+      "lb": "1.1",
+      "competence": "erkennen bei der Lektüre von Texten aus Rhetorik und Briefliteratur soziale und ethische Problemstellungen, die ihnen aus ihrem eigenen Erfahrungshorizont bekannt sein können, und erörtern Prinzipien menschlicher Kommunikation.",
+      "lessons": [
+        "l10-cicero-ligario",
+        "l10-cicero-heute",
+        "l10-plinius-calpurnia",
+        "l10-plinius-christen",
+        "l10-plinius-menschen"
+      ],
+      "evidence": "Level-2 tasks discuss communication, manipulation and grief against the learners' own experience.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-07",
+      "lb": "1.1",
+      "competence": "vergleichen Rezeptionsdokumente u. a. aus der Literatur und der Kunst mit den in Originaltexten aus Rhetorik und Briefliteratur vorgestellten Persönlichkeiten und Stoffen.",
+      "lessons": [
+        "l10-cicero-leben",
+        "l10-cicero-heute"
+      ],
+      "evidence": "Maccari's fresco of 1880s Cicero and Kennedy's 1963 civis Romanus sum are read as reception documents.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-08",
+      "lb": "1.1",
+      "competence": "arbeiten bei der Lektüre von Texten aus Ciceros Prozessreden gattungstypische Elemente antiker Reden heraus, ordnen sie – ggf. mithilfe ausgewählter theoretischer Texte zur Rhetorik – in das rhetorische System der Antike ein und beschreiben die Abläufe bei der Abfassung einer antiken Rede.",
+      "lessons": [
+        "l10-cicero-system",
+        "l10-cicero-exordium",
+        "l10-cicero-verres",
+        "l10-cicero-ligario",
+        "l10-cicero-peroratio"
+      ],
+      "evidence": "De inventione 1,9–20 supplies the five tasks and six parts; every Cicero lesson locates its excerpt in that system.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-09",
+      "lb": "1.1",
+      "competence": "tragen Originaltexte aus einer Prozessrede Ciceros verständnisgeleitet vor.",
+      "lessons": [
+        "l10-cicero-peroratio"
+      ],
+      "evidence": "Recitation criteria and a three-pass speaking task with observation notes. A listener in class judges the oral delivery.",
+      "status": "supported"
+    },
+    {
+      "id": "L10-10",
+      "lb": "1.1",
+      "competence": "erfassen anhand der Lektüre einer Auswahl aus Ciceros Prozessreden sowie ggf. anhand von antiken und modernen Texten zur Rhetorik den hohen Entwicklungsstand der antiken Redekunst, deren Stellenwert im öffentlichen Leben der Römer und ihren nachhaltigen Einfluss auf die Rhetorik Europas.",
+      "lessons": [
+        "l10-cicero-system",
+        "l10-cicero-leben",
+        "l10-cicero-exordium",
+        "l10-cicero-verres",
+        "l10-cicero-archia",
+        "l10-cicero-ligario",
+        "l10-cicero-peroratio",
+        "l10-cicero-heute"
+      ],
+      "evidence": "Cicero's standing (homo novus, consul, orator before a dictator) and the influence of his rhetoric are stated at the texts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-11",
+      "lb": "1.1",
+      "competence": "vergleichen Originaltexte aus Ciceros Prozessreden nach Inhalt, Aufbau, Darstellungsweise und Zielsetzung mit ausgewählten Reden des 20. und 21. Jahrhunderts und erörtern Möglichkeiten der Beeinflussung durch sprachliche Mittel sowie damit verbundene Gefahren von Manipulation.",
+      "lessons": [
+        "l10-cicero-heute"
+      ],
+      "evidence": "Pro Milone 4 is compared with Kennedy's 1963 Berlin speech and Obama's 2009 inaugural address; manipulation is discussed.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-12",
+      "lb": "1.1",
+      "competence": "arbeiten bei der Lektüre von Texten aus Plinius-Briefen gattungstypische Elemente antiker Briefe heraus.",
+      "lessons": [
+        "l10-plinius-sammlung",
+        "l10-plinius-comum",
+        "l10-plinius-calpurnia",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia"
+      ],
+      "evidence": "Salutatio, Vale, the literary letter (1,1) and the official letter (10,96–97) show the genre's elements.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-13",
+      "lb": "1.1",
+      "competence": "beschreiben ausgehend von der Lektüre von Plinius-Briefen in Grundzügen politische und soziale Verhältnisse in der Kaiserzeit.",
+      "lessons": [
+        "l10-plinius-comum",
+        "l10-plinius-christen",
+        "l10-plinius-menschen",
+        "l10-plinius-amicitia"
+      ],
+      "evidence": "Letters on the school of Comum, the Christians under Trajan, slaves and freedmen, and neglected tombs describe the imperial age.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-14",
+      "lb": "1.1",
+      "competence": "stellen aus Plinius-Briefen Positionen von Menschen der Antike zu Themen ihrer Zeit zusammen und erörtern die Textaussagen vor dem Hintergrund eigener Werthaltungen.",
+      "lessons": [
+        "l10-plinius-christen",
+        "l10-plinius-menschen"
+      ],
+      "evidence": "Pliny' and Trajan's positions are compared with the learner's own values in writing tasks.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-15",
+      "lb": "1.1",
+      "competence": "vergleichen Plinius-Briefe mit schriftlichen Kommunikationsformen des 20./21. Jahrhunderts, v. a. in einer zunehmend von Digitalisierung geprägten Welt.",
+      "lessons": [
+        "l10-plinius-sammlung",
+        "l10-plinius-calpurnia"
+      ],
+      "evidence": "Letter 6,4 is compared with today's messaging; learners write Calpurnia's reply.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-16",
+      "lb": "1.1",
+      "competence": "belegen ggf. an lateinischen Briefen nachantiker Epochen (z. B. aus dem Mittelalter und der Renaissance) Kontinuität und Wandel der Gattung Brief.",
+      "lessons": [
+        "l10-plinius-sammlung",
+        "l10-piccolomini-brief"
+      ],
+      "evidence": "Piccolomini's letters of 1444 keep salutatio and Vale but are printed fiction: continuity and change at one text.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-17",
+      "lb": "1.2",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs aus Catull, Carmina und Ovid, Ars amatoria in angemessenes Deutsch.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-catull-sappho",
+        "l10-catull-odi",
+        "l10-catull-schwenck",
+        "l10-catull-foedus",
+        "l10-catull-miser",
+        "l10-ovid-prooemium",
+        "l10-ovid-daedalus",
+        "l10-ovid-frauen",
+        "l10-liebe-rezeption"
+      ],
+      "evidence": "Nine poems of Catullus (5, 7, 8, 13, 51, 70, 85, 87, 109) and Ovid, ars 1,1–8; 2,21–98; 3,1–28 are translated.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-18",
+      "lb": "1.2",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von Originaltexten aus Catulls Carmina und Ovids Ars amatoria heraus.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-catull-sappho",
+        "l10-catull-odi",
+        "l10-catull-schwenck",
+        "l10-catull-foedus",
+        "l10-catull-miser",
+        "l10-ovid-prooemium",
+        "l10-ovid-daedalus",
+        "l10-ovid-frauen",
+        "l10-liebe-rezeption"
+      ],
+      "evidence": "Diagrams follow the thought of invitation, self-address, didactic programme and mythological argument.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-19",
+      "lb": "1.2",
+      "competence": "erkennen sprachliche, stilistische und dichterische Gestaltungsmerkmale in Originaltexten aus Catulls Carmina und Ovids Ars amatoria und erklären das Zusammenspiel von Textform und -inhalt.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-catull-sappho",
+        "l10-catull-odi",
+        "l10-catull-schwenck",
+        "l10-catull-miser",
+        "l10-ovid-prooemium",
+        "l10-ovid-daedalus",
+        "l10-ovid-frauen",
+        "l10-distichon"
+      ],
+      "evidence": "Form and content are linked at the two-verb epigram, the anaphora of arte, the otium stanza and the couplet.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-20",
+      "lb": "1.2",
+      "competence": "analysieren auf der Grundlage gefestigter Kenntnisse in Metrik und Prosodie selbständig lateinische Verse (elegisches Distichon, ggf. weitere Versmaße) und beschreiben in Grundzügen die Bedeutung des Versbaus für die Textaussage.",
+      "lessons": [
+        "l10-catull-sappho",
+        "l10-distichon"
+      ],
+      "evidence": "Catull 85 and Ovid ars 1,1–2 are scanned foot by foot (elision, shortened -o, pentameter break); c. 51 introduces the hendecasyllable.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-21",
+      "lb": "1.2",
+      "competence": "tragen lateinische Verse in korrekter Prosodie und Metrik verständnisgeleitet vor.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-distichon"
+      ],
+      "evidence": "Recitation notes for the distichon. The actual delivery in correct prosody happens in class or is recorded by the learner.",
+      "status": "supported"
+    },
+    {
+      "id": "L10-22",
+      "lb": "1.2",
+      "competence": "vergleichen verschiedene Übersetzungen eines kurzen Originaltextes aus Catulls Carmina und/oder Ovids Ars amatoria nach vorgegebenen Kriterien (u. a. äußere Form, Wortwahl, Satzbau) untereinander und mit dem Original.",
+      "lessons": [
+        "l10-catull-odi",
+        "l10-catull-schwenck",
+        "l10-uebersetzungen"
+      ],
+      "evidence": "Two package translations of c. 85, Schwenck's 1818 versions of c. 7 and c. 13 and the learner's own version are compared by form, word choice and syntax.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-23",
+      "lb": "1.2",
+      "competence": "untersuchen bei Catulls Carmina und Ovids Ars amatoria die jeweilige Gattungszugehörigkeit und belegen ihre Beobachtungen am Originaltext.",
+      "lessons": [
+        "l10-catull-sappho",
+        "l10-catull-odi",
+        "l10-catull-schwenck",
+        "l10-catull-foedus",
+        "l10-ovid-prooemium",
+        "l10-ovid-frauen",
+        "l10-distichon",
+        "l10-liebe-rezeption"
+      ],
+      "evidence": "Epigram, elegy, didactic poem and hendecasyllabic verse are distinguished at the Latin texts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-24",
+      "lb": "1.2",
+      "competence": "ordnen Catull und Ovid sowie deren Werke in einen historischen, sozial- und literaturgeschichtlichen Zusammenhang ein und erfassen die Bedeutung griechischer Vorbilder (u. a. Sappho, Kallimachos) für die römische Dichtung.",
+      "lessons": [
+        "l10-catull-sappho",
+        "l10-catull-schwenck",
+        "l10-liebe-rezeption"
+      ],
+      "evidence": "A timeline from Sappho (c. 600 BC) and Callimachus to Catull, Vergil and Ovid; c. 51 and c. 7 name the Greek models.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-25",
+      "lb": "1.2",
+      "competence": "untersuchen die Verwendung römischer Wertbegriffe in Catulls Carmina und Ovids Ars amatoria.",
+      "lessons": [
+        "l10-catull-sappho",
+        "l10-catull-foedus",
+        "l10-catull-miser",
+        "l10-ovid-frauen"
+      ],
+      "evidence": "otium, foedus, amicitia, fides, pudicitia and pietas are examined where the poems use them.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-26",
+      "lb": "1.2",
+      "competence": "erkennen bei der Lektüre von Texten aus Catulls Carmina und Ovids Ars amatoria menschliche Verhaltensweisen und typische Situationen, die ihnen auch aus ihrer eigenen Lebenswelt bekannt sein können, und erörtern verschiedene Aspekte zwischenmenschlicher Beziehungen.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-catull-odi",
+        "l10-catull-miser",
+        "l10-ovid-daedalus",
+        "l10-ovid-frauen"
+      ],
+      "evidence": "Separation, invitation, dependence and role expectations are discussed in Level-2 tasks with a position of the learner.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-27",
+      "lb": "1.2",
+      "competence": "erfassen an Rezeptionsdokumenten die Wirkungsmacht der Dichtung von Catull und Ovid (Ars amatoria).",
+      "lessons": [
+        "l10-catull-schwenck",
+        "l10-liebe-rezeption",
+        "l10-uebersetzungen"
+      ],
+      "evidence": "Schwenck's 1818 translations and Delacroix's Ovid among the Scythians (1862) are analysed as reception.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-28",
+      "lb": "1.2",
+      "competence": "erfassen in der Liebesdichtung Catulls poetische Ausdrucksformen leidenschaftlichen Erlebens und nehmen zu verschiedenen Verhaltensweisen in einer Partnerschaft Stellung.",
+      "lessons": [
+        "l10-catull-basia",
+        "l10-catull-odi",
+        "l10-catull-miser"
+      ],
+      "evidence": "The kisses of c. 5, the paradox of c. 85 and the self-address of c. 8 lead to a discussion of behaviour in a partnership.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-29",
+      "lb": "1.2",
+      "competence": "erfassen in Ovids Ars amatoria den spielerischen Umgang mit der Gattung Lehrgedicht und nehmen zum Rollenverständnis in Liebesbeziehungen Stellung.",
+      "lessons": [
+        "l10-ovid-prooemium",
+        "l10-ovid-daedalus",
+        "l10-ovid-frauen"
+      ],
+      "evidence": "Ovid's programme (ars 1,1–8), the Daedalus argument (ars 2) and the weapons for both sexes (ars 3) are read as playful didactic poetry.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-30",
+      "lb": "1.3",
+      "competence": "übersetzen Originaltexte zum Thema des Lernbereichs u. a. aus einem oder mehreren der folgenden nachantiken Autoren bzw. Werke, nämlich Einhard, Vita Karoli Magni; Jacobus de Voragine, Legenda aurea; Piccolomini, De duobus amantibus historia (Euryalus et Lucretia); Carmina Burana mit Vagantenlyrik; geeignete lokalhistorische Texte und Inschriften, in angemessenes Deutsch.",
+      "lessons": [
+        "l10-einhard-vorbild",
+        "l10-einhard-rom",
+        "l10-legenda-georg",
+        "l10-carmina-taberna",
+        "l10-piccolomini-brief",
+        "l10-inschrift-augsburg"
+      ],
+      "evidence": "Excerpts of Einhard (caps. 22, 25, 26), the Legenda aurea, the Carmina Burana, Piccolomini and the Augsburg victory altar are translated.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-31",
+      "lb": "1.3",
+      "competence": "arbeiten Gliederung, Gedankenführung und zentrale Aussagen von nachantiken Originaltexten zum Themenbereich „Rom und Europa“ heraus.",
+      "lessons": [
+        "l10-einhard-vorbild",
+        "l10-einhard-rom",
+        "l10-legenda-georg",
+        "l10-carmina-taberna",
+        "l10-piccolomini-brief",
+        "l10-inschrift-augsburg"
+      ],
+      "evidence": "Each post-antique text is divided into its steps (description, building, legend, stanza, letter, inscription).",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-32",
+      "lb": "1.3",
+      "competence": "erkennen sprachliche, stilistische und ggf. dichterische Gestaltungsmerkmale nachantiker Originaltexte zum Themenbereich „Rom und Europa“ und erklären das Zusammenspiel von Textform und -inhalt.",
+      "lessons": [
+        "l10-einhard-vorbild",
+        "l10-einhard-rom",
+        "l10-legenda-georg",
+        "l10-carmina-taberna",
+        "l10-piccolomini-brief",
+        "l10-inschrift-augsburg"
+      ],
+      "evidence": "The description of a ruler, the pun semibovem virum, the anaphora bibit and the letter form are explained as form and content.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-33",
+      "lb": "1.3",
+      "competence": "belegen an nachantiken Texten Kontinuität und Wandel im Fortleben antiker Formen, Stoffe und Motive und weisen exemplarisch den Einfluss der griechisch-römischen Antike auf die europäische Kulturgeschichte nach.",
+      "lessons": [
+        "l10-einhard-vorbild",
+        "l10-einhard-rom",
+        "l10-legenda-georg",
+        "l10-carmina-taberna",
+        "l10-piccolomini-brief",
+        "l10-inschrift-augsburg"
+      ],
+      "evidence": "Sueton's biographies as model, spolia from Rome and Ravenna, Perseus' myth in the Georg legend, Bacchus in a medieval song, ancient names in a Renaissance novella and Roman formulas on Bavarian stone.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-34",
+      "lb": "2.1",
+      "competence": "geben in systematischer Ergänzung ihres mithilfe der Techniken der Wortschatzarbeit gefestigten und nach wortkundlichen Prinzipien strukturierten Grundwortschatzes zu neu erworbenen Wörtern und Wendungen eines spezifischen Lektürevokabulars sowie zu weiteren Wörtern des Kulturwortschatzes die deutschen Bedeutungen an.",
+      "lessons": [
+        "l10-woerter-prozess"
+      ],
+      "evidence": "The word field of the trial (causa, actor, iudex, damnare) and cultural words (aerarium, ordo, corona, existimatio) with their meaning in the text.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-35",
+      "lb": "2.1",
+      "competence": "erschließen auch mithilfe des Wörterbuchs selbständig die kontextspezifische Bedeutung von (mehrdeutigen) Wörtern.",
+      "lessons": [
+        "l10-woerter-kontext",
+        "l10-woerterbuch"
+      ],
+      "evidence": "causa, sermo, artifex, otium and studium are disambiguated by form, syntax, dictionary and context.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-36",
+      "lb": "2.1",
+      "competence": "erläutern weitere lateinische Wendungen in ihrer wörtlichen und übertragenen Bedeutung und übersetzen sie in angemessenes Deutsch.",
+      "lessons": [
+        "l10-woerter-wendungen"
+      ],
+      "evidence": "Five idioms (in manibus esse, in vento scribere, redire in gratiam, sub oculis parentum, dolendi voluptas) literally and figuratively.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-37",
+      "lb": "2.2",
+      "competence": "arbeiten aufbauend auf ihren bisherigen Grammatikkenntnissen, die sie durch systematische Wiederholung sichern und vertiefen, aus den Originaltexten lektüretypische Besonderheiten des Sprachgebrauchs in Laut-, Formen- und Satzlehre heraus und erläutern den Befund.",
+      "lessons": [
+        "l10-formen-besonderheiten"
+      ],
+      "evidence": "-ere for -erunt, mi for mihi, di for dei, assimilation in attuleris and V for u/v on stone are named and explained.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-38",
+      "lb": "2.2",
+      "competence": "ordnen lektürerelevante Sprachphänomene auch in selbständiger Verwendung einer Grammatik in das grammatikalische Gesamtsystem ein.",
+      "lessons": [
+        "l10-formen-besonderheiten",
+        "l10-woerterbuch"
+      ],
+      "evidence": "The findings are sorted into phonology, morphology and syntax with a grammar lookup task.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-39",
+      "lb": "2.2",
+      "competence": "analysieren die Struktur komplexer Sätze und längerer Satzperioden auch in anspruchsvolleren Originaltexten.",
+      "lessons": [
+        "l10-satz-perioden"
+      ],
+      "evidence": "The first sentence of Pro Caelio is divided into frame, condition, indirect question and causal clause with its ablatives.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-40",
+      "lb": "2.2",
+      "competence": "vergleichen den lateinischen und deutschen Sprachgebrauch, übersetzen im Bewusstsein der Unterschiede dieser beiden Sprachen komplexe Strukturen in angemessenes Deutsch und begründen ihre Entscheidungen.",
+      "lessons": [
+        "l10-satz-sprachvergleich"
+      ],
+      "evidence": "Three sentences show which Latin constructions stay (ut + subjunctive) and which become German subordinate clauses.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-41",
+      "lb": "3",
+      "competence": "wenden ihre sprachlichen Kompetenzen bei der Analyse syntaktischer Strukturen selbständig in neuen Zusammenhängen an, sodass sie Originaltexte zunehmend sicher lesen, verstehen und übersetzen.",
+      "lessons": [
+        "l10-formen-besonderheiten",
+        "l10-satz-perioden",
+        "l10-kursorisch"
+      ],
+      "evidence": "Every reading lesson analyses structures on original texts; the Pro Caelio period and the Catull forms are new contexts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-42",
+      "lb": "3",
+      "competence": "nutzen selbständig bei der Arbeit mit Texten (z. B. zur Lösung von Übersetzungsproblemen) ein lateinisch-deutsches Schulwörterbuch und eine Grammatik.",
+      "lessons": [
+        "l10-woerterbuch"
+      ],
+      "evidence": "A model dictionary and grammar pass (quaestio, lectissimus, uti + ablative) with a note card for each phenomenon.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-43",
+      "lb": "3",
+      "competence": "vergleichen eigene und fremde Übersetzungen literarischer Originaltexte untereinander und mit dem Original im Bewusstsein der Unterschiede von Ausgangs- und Zielsprache und nehmen zu den Befunden kritisch Stellung.",
+      "lessons": [
+        "l10-uebersetzungen"
+      ],
+      "evidence": "Own and foreign translations of Catull 85 and 13 are compared with the original and judged critically.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-44",
+      "lb": "3",
+      "competence": "erfassen Inhalte von Originaltexten u. a. durch kursorisches Lesen.",
+      "lessons": [
+        "l10-kursorisch"
+      ],
+      "evidence": "A 30-second skimming pass with the W-questions on Pliny 2,6, then a check of the hypothesis at single words.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-45",
+      "lb": "3",
+      "competence": "nutzen zweisprachige Ausgaben und Übersetzungen u. a. zur Herstellung größerer inhaltlicher Zusammenhänge.",
+      "lessons": [
+        "l10-uebersetzungen"
+      ],
+      "evidence": "Bilingual editions are used after the own attempt; Schwenck's printed translation stands beside the Latin text.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-46",
+      "lb": "3",
+      "competence": "wenden Methoden zur Erschließung und Auswertung literarischer Werke zunehmend selbständig an.",
+      "lessons": [
+        "l10-catull-schwenck",
+        "l10-liebe-rezeption",
+        "l10-einhard-rom",
+        "l10-kursorisch"
+      ],
+      "evidence": "Skimming, scansion, comparison of translations and source criticism are applied to literary texts.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-47",
+      "lb": "3",
+      "competence": "interpretieren Originaltexte u. a. durch altersgemäße Methoden der produktiven oder kreativen Rezeption, ggf. unter Nutzung geeigneter digitaler Medien.",
+      "lessons": [
+        "l10-plinius-calpurnia",
+        "l10-catull-basia",
+        "l10-catull-miser",
+        "l10-piccolomini-brief"
+      ],
+      "evidence": "Learners write Calpurnia's reply, an answer to Catull, Eurialus' next letter and a message of today.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-48",
+      "lb": "3",
+      "competence": "ordnen und sichern ihre Wissensbestände im Zuge der Wiederholung ihrer Grundkenntnisse systematisch unter Nutzung geeigneter Hilfsmittel (u. a. Wortkunde, Grammatik) selbständig und eigenverantwortlich.",
+      "lessons": [
+        "l10-woerterbuch"
+      ],
+      "evidence": "A note-card system (term, construction, German rendering, reference, own example) and the reference view of the app.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-49",
+      "lb": "3",
+      "competence": "wählen für die Erschließung neuer Lerninhalte gezielt themenbezogene Informationen aus, nutzen dabei geeignete Arbeitsmittel und wenden Medien sachgerecht an.",
+      "lessons": [
+        "l10-recherche-praesentation"
+      ],
+      "evidence": "A research question on Roman policy toward Christians is followed from the primary source to a second source.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-50",
+      "lb": "3",
+      "competence": "nutzen zum Bewältigen auch fächerübergreifender Aufgabenstellungen selbständig verschiedene, auch digitale Fachmedien und Möglichkeiten der Informationsbeschaffung und überprüfen die Rechercheergebnisse kritisch.",
+      "lessons": [
+        "l10-recherche-praesentation"
+      ],
+      "evidence": "Source checks (author, date, proximity) on web and university pages; the search itself happens in class.",
+      "status": "implemented"
+    },
+    {
+      "id": "L10-51",
+      "lb": "3",
+      "competence": "wenden erlernte Präsentationstechniken (z. B. Visualisierung unter Nutzung geeigneter digitaler Medien) auch unter Einsatz ihrer rhetorischen Kenntnisse adressatenbezogen, fachadäquat und überzeugend an.",
+      "lessons": [
+        "l10-recherche-praesentation"
+      ],
+      "evidence": "The one-minute talk follows exordium, narratio, argumentatio and conclusio. The delivery is assessed in class.",
+      "status": "supported"
+    },
+    {
+      "id": "L10-52",
+      "lb": "3",
+      "competence": "organisieren und gestalten ggf. Projekte zur Antike, z. B. einen themenbezogenen Studientag.",
+      "lessons": [
+        "l10-recherche-praesentation"
+      ],
+      "evidence": "A plan for an Antike-Studientag with stations is offered; the project itself is organised in class.",
+      "status": "supported"
+    }
+  ]
+}
