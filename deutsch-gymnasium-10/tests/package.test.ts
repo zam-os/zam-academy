@@ -20,6 +20,7 @@ import {
 	parseTrainingDeepLink,
 } from "../src/zam/zam-link";
 import legacy from "./fixtures/de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht-kvt.json";
+import legacy8 from "./fixtures/de-by-gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse-kvt.json";
 import contract from "./fixtures/public-contract.json";
 
 interface Item {
@@ -35,8 +36,8 @@ interface Item {
 }
 const items: Item[] = cell.atoms.flatMap((atom) => atom.practice_items);
 const byId = new Map(LESSONS.map((lesson) => [lesson.id, lesson]));
-const legacyIds = legacy.atoms.flatMap((atom) =>
-	atom.practice_items.map((item) => item.id),
+const legacyIds = [legacy, legacy8].flatMap((tile) =>
+	tile.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
 );
 
 /** Every learner-facing text of a lesson except the curriculum label. */
@@ -145,9 +146,10 @@ describe("Grade 10 Gymnasium package", () => {
 		expect(coverage.optional_lessons).toEqual([]);
 	});
 
-	it("transfers the approved Reihungsstil history and keeps the other three Grade 10 items active", () => {
-		// Thomas approved the mapping on 2026-12-05; the cell declares exactly
-		// its one A replacement and no retired_items.
+	it("transfers the approved Reihungsstil and Grade 8 novella histories and keeps the other legacy items active", () => {
+		// Thomas approved the mapping on 2026-12-05, including the move of
+		// Grade 8 J03; the cell declares exactly its two A replacements and no
+		// retired_items.
 		expect(mapping).toMatchObject({
 			status: "approved",
 			approved: "2026-12-05",
@@ -156,16 +158,18 @@ describe("Grade 10 Gymnasium package", () => {
 		});
 		expect(mapping.sources).toEqual([
 			expect.objectContaining({ tile_id: legacy.tile_id }),
+			expect.objectContaining({ tile_id: legacy8.tile_id }),
 		]);
 		expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual(
 			[...legacyIds].sort(),
 		);
 		expect(mapping.source).toContain("Approve mapping");
-		expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(1);
-		expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(3);
+		expect(mapping.source).toContain("Yes, move J03");
+		expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(2);
+		expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(6);
 		for (const row of mapping.rows) {
 			expect(row.reason.length).toBeGreaterThan(80);
-			expect(row.de_by_cell).toBe(legacy.tile_id);
+			expect([legacy.tile_id, legacy8.tile_id]).toContain(row.de_by_cell);
 			if (row.category === "A") {
 				expect(row.action).toBe("replace");
 				expect(
@@ -179,6 +183,7 @@ describe("Grade 10 Gymnasium package", () => {
 		expect(cell).not.toHaveProperty("retired_items");
 		const replacing = items.filter((item) => item.replaces);
 		expect(replacing.map((item) => [item.slug, item.replaces])).toEqual([
+			["d10-novelle-rahmen-check", ["01K8G8H0000000000000000J03"]],
 			["d10-lyrik-modern-check", ["01K8GAA0000000000000000J01"]],
 		]);
 		for (const item of items) expect(legacyIds).not.toContain(item.id);
@@ -186,10 +191,9 @@ describe("Grade 10 Gymnasium package", () => {
 			(item) => item.slug === "d10-lyrik-modern-check",
 		);
 		expect(successor?.concept).toBe("Reihungsstil");
-		// The Grade 8 novella item belongs to deutsch-gymnasium-8 until Thomas
-		// decides otherwise; it is named only as an open question.
-		expect(mapping.note).toContain("01K8G8H0000000000000000J03");
-		expect(JSON.stringify(mapping.rows)).not.toContain("01K8G8H");
+		expect(
+			items.find((item) => item.slug === "d10-novelle-rahmen-check")?.concept,
+		).toContain("eine sich ereignete, unerhörte Begebenheit");
 	});
 
 	it.each(LESSONS)(

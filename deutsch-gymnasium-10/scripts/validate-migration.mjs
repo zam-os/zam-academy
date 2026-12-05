@@ -31,8 +31,15 @@ const items = cell.atoms.flatMap((atom) => atom.practice_items);
 const replacements = new Map(
 	items.flatMap((item) => (item.replaces ?? []).map((id) => [id, item.id])),
 );
-assert.equal(replacements.size, 1);
-const [[oldId, successorId]] = replacements;
+// Approved: Grade 10 J01 (Reihungsstil) and Grade 8 J03 (Goethe's novella
+// definition) move their histories; every other legacy item stays active.
+assert.deepEqual(
+	[...replacements.keys()].sort(),
+	mapping.rows
+		.filter((row) => row.category === "A")
+		.map((row) => row.de_by_id)
+		.sort(),
+);
 
 const dir = mkdtempSync(join(tmpdir(), "zam-deutsch-gym10-migration-"));
 const userId = cell.atoms[0].id;
@@ -89,34 +96,36 @@ try {
 		assert.deepEqual(await snapshot(db), after);
 	});
 
-	await withLegacyLibrary("collision.db", async (db) => {
-		const earlier = {
-			...cell,
-			version: "2026.12.0",
-			atoms: cell.atoms.map((atom) => ({
-				...atom,
-				practice_items: atom.practice_items.map(
-					({ replaces, ...item }) => item,
-				),
-			})),
-		};
-		await zam.installKvtTile(db, earlier);
-		await zam.ensureCard(db, successorId, userId);
-		const before = await snapshot(db);
-		assert.ok(before.cards.some((card) => card.token_id === oldId));
-		assert.ok(before.cards.some((card) => card.token_id === successorId));
-		await assert.rejects(
-			() => zam.installKvtTile(db, cell),
-			/card|collision|merge/i,
-		);
-		assert.deepEqual(await snapshot(db), before);
-		assert.equal(
-			Boolean((await zam.getTokenById(db, oldId)).deprecated_at),
-			false,
-		);
-	});
+	for (const [oldId, successorId] of replacements) {
+		await withLegacyLibrary(`collision-${oldId}.db`, async (db) => {
+			const earlier = {
+				...cell,
+				version: "2026.12.0",
+				atoms: cell.atoms.map((atom) => ({
+					...atom,
+					practice_items: atom.practice_items.map(
+						({ replaces, ...item }) => item,
+					),
+				})),
+			};
+			await zam.installKvtTile(db, earlier);
+			await zam.ensureCard(db, successorId, userId);
+			const before = await snapshot(db);
+			assert.ok(before.cards.some((card) => card.token_id === oldId));
+			assert.ok(before.cards.some((card) => card.token_id === successorId));
+			await assert.rejects(
+				() => zam.installKvtTile(db, cell),
+				/card|collision|merge/i,
+			);
+			assert.deepEqual(await snapshot(db), before);
+			assert.equal(
+				Boolean((await zam.getTokenById(db, oldId)).deprecated_at),
+				false,
+			);
+		});
+	}
 	console.log(
-		"ok: 1 card and its review history transfer, 3 legacy cards stay active, reinstall is idempotent, and a collision preserves both cards.",
+		`ok: ${replacements.size} cards and their review histories transfer, ${oldItems.length - replacements.size} legacy cards stay active, reinstall is idempotent, and each collision preserves both cards.`,
 	);
 } finally {
 	rmSync(dir, { recursive: true, force: true });

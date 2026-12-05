@@ -24,21 +24,25 @@ The neighbouring curricula were fetched ([Grade 9](https://www.lehrplanplus.baye
 
 ## Legacy review history
 
-Thomas approved the [mapping](../deutsch-gymnasium-10/replaces-de-by.json) on 2026-12-05 („Approve mapping“, in the Claude Code session that built this package; `"status": "approved"`, `"approved": "2026-12-05"`). The cell (version 2026.12.1) declares the one `replaces` and no `retired_items`. The mapping inventories all four items of the Grade 10 cell against a byte-exact LF snapshot (`de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht`, SHA-256 `f4f452bb…fcf2`, zam-os/zam at `d1fcaaa1`).
+Thomas approved the [mapping](../deutsch-gymnasium-10/replaces-de-by.json) on 2026-12-05 in the Claude Code session that built this package: „Approve mapping“ for the four Grade 10 rows, then „Yes, move J03“ for Goethe's novella definition from the Grade 8 cell (`"status": "approved"`, `"approved": "2026-12-05"`). The cell (version 2026.12.1) declares two `replaces` and no `retired_items`. The mapping inventories all items of two legacy cells against byte-exact LF snapshots from zam-os/zam at `d1fcaaa1`: `de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht` (SHA-256 `f4f452bb…fcf2`) and `de-by-gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse` (SHA-256 `4976d0ee…689c`, byte-identical to the snapshot in `deutsch-gymnasium-8`).
 
-| Old item | Category | Proposed action | Successor | Reason |
+| Old item | Category | Action | Successor | Reason |
 | --- | --- | --- | --- | --- |
-| `01K8GAA0000000000000000J01` Reihungsstil | A | replace | `d10-lyrik-modern-check` | Same single retrieval: the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. |
-| `01K8GAA0000000000000000J02` epoch profile of Expressionism | C | keep-active | – | Multi-part epoch synthesis; the Grade 10 LehrplanPLUS names no epoch besides the Enlightenment. |
-| `01K8GAA0000000000000000J03` Brecht's alienation effect | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
-| `01K8GAA0000000000000000J04` epic and Aristotelian theatre | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
+| G10 `01K8GAA0000000000000000J01` Reihungsstil | A | replace | `d10-lyrik-modern-check` | Same single retrieval: the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. |
+| G10 `01K8GAA0000000000000000J02` epoch profile of Expressionism | C | keep-active | – | Multi-part epoch synthesis; the Grade 10 LehrplanPLUS names no epoch besides the Enlightenment. |
+| G10 `01K8GAA0000000000000000J03` Brecht's alienation effect | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
+| G10 `01K8GAA0000000000000000J04` epic and Aristotelian theatre | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
+| G8 `01K8G8H0000000000000000J01` 3B schema | C | keep-active | – | Already transferred by the approved `deutsch-gymnasium-8` mapping (2026-11-28); not transferred again. |
+| G8 `01K8G8H0000000000000000J02` Erörterung synthesis | C | keep-active | – | Stays active as in the `deutsch-gymnasium-8` mapping; no single successor. |
+| G8 `01K8G8H0000000000000000J03` Goethe's novella definition | A | replace | `d10-novelle-rahmen-check` | Same single retrieval: both answers are „eine sich ereignete, unerhörte Begebenheit“; the novella is a Grade 10 topic (2.2.3). |
+| G8 `01K8G8H0000000000000000J04` drama and narrative synthesis | C | keep-active | – | Stays active as in the `deutsch-gymnasium-8` mapping; no single successor. |
 
-`d10-lyrik-modern-check` declares `replaces: ["01K8GAA0000000000000000J01"]`. [scripts/validate-migration.mjs](../deutsch-gymnasium-10/scripts/validate-migration.mjs) (as in `deutsch-gymnasium-9`) installs the legacy cell in disposable libraries and checks that the Reihungsstil history moves unchanged to the successor, the old id leaves active reviews, J02 to J04 stay active, a repeated install changes nothing, and a learner holding cards on both ids makes the install refuse an automatic merge.
+The Grade 8 cell is listed whole so that the migration check can install it; only J03 changes. As with WR 8 and WR 10, the `deutsch-gymnasium-8` mapping stays as approved: it keeps J03 active, which means only that D8 does not transfer it. [scripts/validate-migration.mjs](../deutsch-gymnasium-10/scripts/validate-migration.mjs) (as in `deutsch-gymnasium-9`) installs both legacy cells in disposable libraries and checks that the two histories move unchanged to their successors, the two old ids leave active reviews, the six other items stay active, a repeated install changes nothing, and for each pair a learner holding cards on both ids makes the install refuse an automatic merge.
 
 ### Neighbouring-grade cells
 
 | Cell | Items | Decision |
 | --- | --- | --- |
-| `de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse` | J01–J04 | Inventoried by `deutsch-gymnasium-8`. Its J03 (Goethe's novella definition, „eine sich ereignete, unerhörte Begebenheit“) is kept active there as a Grade 10 topic; `d10-novelle-rahmen-check` retrieves the same definition. **Open question for Thomas:** should J03 move into this package's mapping as an A replacement? It is not in this mapping, so no card is mapped by two packages. |
+| `de-by:gymnasium-8-deutsch-eroerterung-drama-novelle-textanalyse` | J01–J04 | J03 moves here (approved 2026-12-05, see above); J01, J02 and J04 stay as the `deutsch-gymnasium-8` mapping decided. |
 | `de-by:gymnasium-9-deutsch-eroerterung-literatur-weimarer-klassik` | J01–J04 | Inventoried and approved by `deutsch-gymnasium-9`; not taken over. |
 | `de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus` | J01–J04 | Romanticism and Realism are not taught in Grade 10; not taken over. |
