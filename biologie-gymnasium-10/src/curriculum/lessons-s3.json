@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "b10-offenes-system",
+    "lb": 3,
+    "title": "Der Mensch als offenes System",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Der Körper erhält seine Ordnung nicht von selbst. Dauernd nimmt er Stoffe und Energie auf, wandelt sie um und gibt Wärme sowie Stoffwechselprodukte ab.",
+    "paragraphs": [
+      "Ein offenes System tauscht mit seiner Umgebung Materie und Energie. Beim Menschen gelangen Wasser, Sauerstoff, Makronährstoffe und Mikronährstoffe hinein; ausgeatmetes Kohlenstoffdioxid, Wasser, Wärme und weitere Ausscheidungsstoffe verlassen den Körper.",
+      "Makronährstoffe liefern chemische Energie und Baustoffe. Kohlenhydrate, Fette und Proteine werden für Stoffwechsel, Bewegung, Temperaturregulation, Wachstum und Regeneration unterschiedlich abgebaut oder umgebaut.",
+      "Das System bleibt nur dann funktionsfähig, wenn Aufnahme, Transport, Umsetzung, Speicher und Abgabe aufeinander abgestimmt sind. Eine einzelne Zahl wie „Kalorien“ beschreibt nicht den Baustoffbedarf, Vitamine, Mineralsalze, Wasser oder individuelle Lebensbedingungen."
+    ],
+    "example": "Ein sporttreibender Körper nimmt beim Essen Nährstoffe auf, speichert überschüssige Glucose als Glykogen und Proteine für Reparaturmaterial. Beim Laufen wird chemische Energie in Wärme und muskuläre Arbeit umgesetzt; Kohlenstoffdioxid und Wasser werden abgegeben.",
+    "takeaway": "Der Mensch ist ein offenes System: Stoff- und Energieaufnahme, Umbau, Nutzung, Speicherung und Abgabe müssen zusammenspielen, damit Körperfunktionen erhalten bleiben.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "b10-offenes-system"
+    ],
+    "quiz": {
+      "question": "Warum ist der Mensch biologisch ein offenes System?",
+      "answer": "Er tauscht fortlaufend Materie und Energie mit seiner Umgebung aus.",
+      "wrong": [
+        "Seine Körpermasse bleibt deshalb immer exakt konstant.",
+        "Alle Nährstoffe können dauerhaft gespeichert werden, ohne Stoffabgabe."
+      ],
+      "explanation": "Offene Systeme benötigen Zufluss und Abgabe; interne Umwandlungen können Körpermasse und Energiereserve zeitweise verändern, beenden den Austausch aber nicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stoff- und Energieflüsse im Menschen",
+      "instruction": "Ordne die vier Vorgänge dem passenden Systemschritt zu.",
+      "categories": [
+        "Aufnahme",
+        "Umbau",
+        "Nutzung/Speicher",
+        "Abgabe"
+      ],
+      "entries": [
+        {
+          "text": "Sauerstoff gelangt durch die Lungenbläschen ins Blut.",
+          "target": 0,
+          "feedback": "Gasaufnahme erfolgt über eine Systemgrenze."
+        },
+        {
+          "text": "Proteine werden in kleinere resorbierbare Bausteine zerlegt.",
+          "target": 1,
+          "feedback": "Verdauung wandelt Nahrung chemisch um."
+        },
+        {
+          "text": "Glucose wird als Glykogen in Leber- oder Muskelzellen gespeichert.",
+          "target": 2,
+          "feedback": "Der Stoff bleibt verfügbar und wird zeitlich gepuffert."
+        },
+        {
+          "text": "Kohlenstoffdioxid verlässt über die ausgeatmete Luft den Körper.",
+          "target": 3,
+          "feedback": "Ein Stoffwechselprodukt wird an die Umgebung abgegeben."
+        }
+      ],
+      "conclusion": "Aufnahme, Umbau, Speicherung und Abgabe bilden einen durchgängigen Stofffluss, der den Körper funktionsfähig hält."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle für eine Schulstunde Sport einen Stoff- und Energiefluss vom Essen vor der Stunde bis zur ausgeatmeten Luft danach.",
+        "hints": [
+          "Nenne je einen Aufnahme-, Speicher-, Umwandlungs- und Abgabeschritt.",
+          "Verbinde die Energie mit ATP, Muskelarbeit und Wärme."
+        ],
+        "model": "Aus dem Essen werden Kohlenhydrate verdaut und als Glucose resorbiert. Ein Teil wird als Glykogen gespeichert, bei Belastung wird Glucose abgebaut und die freigesetzte Energie in ATP übertragen. ATP treibt Muskelkontraktion und aktive Transportvorgänge, ein Teil der Energie wird als Wärme abgegeben. Der bei der aeroben Oxidation entstehende Kohlenstoffdioxidanteil gelangt ins Blut und wird ausgeatmet.",
+        "criteria": [
+          "Ich beschreibe mindestens vier zusammenhängende Systemschritte.",
+          "Ich verknüpfe Glucoseabbau mit ATP und Muskelfunktion.",
+          "Ich nenne Kohlenstoffdioxid oder Wasser als Abgabe."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Diät verspricht Gewichtsverlust durch „Energie sparen ohne Stoffe zu verlieren oder aufzunehmen“. Erkläre mit dem Systemmodell, warum die Behauptung physikalisch und biologisch unvollständig ist.",
+        "hints": [
+          "Welche Stoff- und Energieflüsse können sich in der Bilanz verändern?",
+          "Warum ist Körpermasse kein geschlossenes Energiemaß?"
+        ],
+        "model": "Gewicht und Energie sind unterschiedliche Bilanzgrößen. Der Körper nimmt Stoffe und chemische Energie auf, speichert sie und gibt Kohlenstoffdioxid, Wasser, Wärme und andere Produkte ab. Eine sinkende Körpermasse kann durch veränderte Wasser-, Kohlenstoff- oder Proteinspeicher entstehen; daraus folgt nicht, dass Energie verschwindet. Belastbare Aussagen brauchen Messzeitraum, Bilanz und Qualitätskriterien statt einer geschlossenen-System-Behauptung.",
+        "criteria": [
+          "Ich wende das offene System auf Materie und Energie an.",
+          "Ich nenne konkrete Aus- und Einträge.",
+          "Ich trenne kurzfristige Körpermasse von längerfristiger Energie- und Stoffbilanz."
+        ]
+      }
+    },
+    "review": "Wiederholung aus B8 · Nährstoffe, Energie und Stoffwechsel im Organismus"
+  },
+  {
+    "id": "b10-makronaehrstoffe",
+    "lb": 3,
+    "title": "Kohlenhydrate, Fette und Proteine vergleichen",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Traubenzucker, Stärke, Olivenöl und ein Ei enthalten Makronährstoffe mit unterschiedlichen Molekülbausteinen, Speicherformen und Funktionen.",
+    "paragraphs": [
+      "Kohlenhydrate bestehen aus Zuckereinheiten. Glucose und Fructose sind Monosaccharide; Saccharose und Lactose sind Disaccharide; Stärke und Glykogen sind verzweigte oder lineare Polysaccharide aus vielen Glucoseeinheiten und dienen pflanzlicher bzw. tierischer Energiespeicherung.",
+      "Fette bestehen meist aus Glycerin und drei Fettsäureresten. Gerade gesättigte und geknickte ungesättigte Ketten unterscheiden ihre Packung und Schmelzbereiche; manche Fettsäuren sind essenziell und müssen mit der Nahrung aufgenommen werden.",
+      "Proteine sind Ketten aus Aminosäuren. Jede Aminosäure besitzt eine Aminogruppe, eine Carboxygruppe und einen veränderlichen Rest; die Abfolge faltet sich zu spezifischen Strukturen und erlaubt Bau-, Transport-, Abwehr- oder Enzymfunktionen."
+    ],
+    "example": "Ein Kartoffelgericht enthält Stärke, die bei der Verdauung schrittweise in Glucose zerlegt wird. Dieselbe Menge Energie kann in weniger Masse Fett gespeichert werden. Bohnen liefern neben Kohlenhydraten Proteine mit vielen Aminosäuren, die erst zerlegt und dann zu körpereigenen Proteinen neu zusammengesetzt werden.",
+    "takeaway": "Makronährstoffe lassen sich über ihre molekularen Bausteine und Bindungsform unterscheiden: Kohlenhydrate aus Zuckern, Fette aus Fettsäureresten an Glycerin, Proteine aus Aminosäuren.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "b10-makronaehrstoffe"
+    ],
+    "quiz": {
+      "question": "Welche Zuordnung ist molekular korrekt?",
+      "answer": "Stärke ist ein Polysaccharid aus vielen Glucoseeinheiten.",
+      "wrong": [
+        "Olivenöl ist ein Protein aus vielen Aminosäuren.",
+        "Saccharose ist ein Fett aus drei Fettsäureresten."
+      ],
+      "explanation": "Stärke ist die pflanzliche Speicherform vieler verknüpfter Glucosemoleküle; Disaccharide bestehen aus zwei Zuckereinheiten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nahrungsstoffe nach Molekülbau einordnen",
+      "instruction": "Ordne die vier Beispiele der passenden Makronährstoffgruppe zu.",
+      "categories": [
+        "Kohlenhydrat",
+        "Fett",
+        "Protein",
+        "essenzielle Komponente"
+      ],
+      "entries": [
+        {
+          "text": "Glykogen besteht aus vielen verzweigten Glucoseeinheiten.",
+          "target": 0,
+          "feedback": "Die vielen verknüpften Zucker machen Glykogen zum Polysaccharid."
+        },
+        {
+          "text": "Triacylglycerol enthält Glycerin mit drei Fettsäureresten.",
+          "target": 1,
+          "feedback": "Der typische Bau ist der des Speicherfettes."
+        },
+        {
+          "text": "Eine Polypeptidkette faltet sich durch Wechselwirkungen ihrer Aminosäurereste.",
+          "target": 2,
+          "feedback": "Abfolge und Reste bestimmen den Proteinbau."
+        },
+        {
+          "text": "Eine mehrfach ungesättigte Fettsäure kann vom Körper nicht selbst hergestellt werden.",
+          "target": 3,
+          "feedback": "Essenziell bedeutet: Sie muss aus der Nahrung stammen."
+        }
+      ],
+      "conclusion": "Makronährstoffe werden zuerst am Bau der Moleküle und danach an ihrer Körperfunktion unterschieden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne Glucose, Saccharose, Stärke, Glycerin, eine Fettsäure und ein Polypeptid anhand der Bausteine und beschreibe ihre Hauptfunktion in einem Satz.",
+        "hints": [
+          "Glucose ist selbst Zuckerbaustein, Stärke viele Einheiten.",
+          "Proteine und Fette besitzen andere Baugruppen."
+        ],
+        "model": "Glucose und Saccharose sind direkt verwertbares Mono- bzw. Disaccharid; Stärke speichert viele Glucoseeinheiten. Glycerin und Fettsäuren bilden gemeinsam Fette, die Energie langfristig speichern und Membranen oder Signalstoffe unterstützen. Ein Polypeptid aus Aminosäuren liefert nach Faltung Bau-, Transport- oder Enzymproteine. Alle Gruppen können zudem als Ausgangsstoffe im Stoffwechsel dienen.",
+        "criteria": [
+          "Ich benenne die korrekten Molekülbausteine.",
+          "Ich trenne gespeicherte Energie von Funktions- und Baustoffen.",
+          "Ich gehe auf mindestens eine konkrete Spezialisierung ein."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Sportlerin ersetzt ein vollständiges Frühstück durch reines Zuckerwasser gleicher Energie. Bewerte die Alternative anhand aller drei Makronährstoffgruppen und der Körperfunktionen.",
+        "hints": [
+          "Welche Gruppen liefern Baustoffe und längere Sättigung?",
+          "Welche Funktionen kann Energie aus einem Stoff allein nicht ersetzen?"
+        ],
+        "model": "Zuckerwasser liefert rasch Glucoseenergie, aber kaum Proteine für Aufbau und Reparatur, wenig Fette für essenzielle Fettsäuren und keine ausgewogene Verteilung von Mikronährstoffen. Gleiche Energie ist daher nicht dieselbe Ernährungsqualität. Eine balancierte Mahlzeit kombiniert je nach Dauer und Intensität der Aktivität Kohlenhydrate, Proteine, Fette sowie Wasser, Vitamine und Mineralsalze.",
+        "criteria": [
+          "Ich unterscheide Energiegehalt von Stoffvielfalt.",
+          "Ich beziehe Proteine und essenzielle Fettbestandteile ein.",
+          "Ich nenne Mikronährstoffe und individuelle Aktivität als Grenze."
+        ]
+      }
+    },
+    "lab": "ernaehrung"
+  },
+  {
+    "id": "b10-ernaehrung",
+    "lb": 3,
+    "title": "Ausgewogene Ernährung situationsgerecht planen",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Makro- und Mikronährstoffe erfüllen unterschiedliche Aufgaben. Eine gute Ernährungsplanung passt Menge, Vielfalt und Verteilung an Lebensalter, Aktivität und Gesundheit an.",
+    "paragraphs": [
+      "Kohlenhydrate, Fette und Proteine liefern Energie und Baustoffe in unterschiedlichen Anteilen. Mikronährstoffe werden in kleinen Mengen benötigt: Vitamine und Mineralsalze regulieren Stoffwechselreaktionen, Botenprozesse, Knochenaufbau oder Blutbildung.",
+      "Einzelne Superlative wie „viel Protein“ oder „gar kein Fett“ bilden keinen ausgewogenen Bedarf ab. Essenzielle Aminosäuren, Fettsäuren, Vitamine und Mineralsalze müssen über das Essen bereitstehen, ihre Menge hängt aber vom Lebensumstand und soll nicht beliebig vervielfacht werden.",
+      "Eine alltagstaugliche Entscheidung betrachtet Vielfalt, Portionsgröße, Zubereitung, Wasser, Bewegung, Schlaf und mögliche besondere Bedarfe. Gesundheitsversprechen werden anhand belastbarer Empfehlungen geprüft und extreme Mangel- oder Überschussannahmen vermieden."
+    ],
+    "example": "Für eine lange Radtour kann ein Brot mit ballaststoffreichen Kohlenhydraten und Protein als länger verfügbare Grundlage dienen; Wasser gleicht Verluste aus. Kurz vor einem intensiven Abschnitt ist eine kleine leicht verdauliche Kohlenhydratportion praktikabel, während eine große fettreiche Mahlzeit die Magenentleerung verlängern kann.",
+    "takeaway": "Ausgewogene Ernährung verbindet ausreichend Energie, Baustoffe, Vitamine, Mineralsalze und Wasser; sie wird nach Lebensumständen, Qualität, Vielfalt und fachlichen Empfehlungen geplant.",
+    "sourceIds": [
+      "lehrplan",
+      "dge"
+    ],
+    "figures": [
+      "b10-ernaehrung"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt Mikronährstoffe richtig?",
+      "answer": "Vitamine und Mineralsalze werden in kleinen Mengen benötigt und übernehmen spezifische Regulations- und Aufbauaufgaben.",
+      "wrong": [
+        "Je mehr davon gegessen wird, desto größer wird jede Stoffwechselleistung linear.",
+        "Sie liefern ausschließlich Energie und ersetzen Makronährstoffe."
+      ],
+      "explanation": "Mikronährstoffe sind keine Hauptenergiequellen; sie ermöglichen und regulieren spezifische Prozesse, wobei Bedarf und Grenzwerte wichtig sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ernährungsaussagen prüfen",
+      "instruction": "Ordne jede Aussage ihrer bewertbaren Kategorie zu.",
+      "categories": [
+        "Energiebedarf",
+        "Baustoffbedarf",
+        "Mikronährstoff",
+        "Werbeübertreibung"
+      ],
+      "entries": [
+        {
+          "text": "Vor einem langen Lauf wird die Kohlenhydratverfügbarkeit geplant.",
+          "target": 0,
+          "feedback": "Die Aktivität beeinflusst den zeitlichen Energiebedarf."
+        },
+        {
+          "text": "Im Wachstum muss das Essen genügend Protein für neue Zellstrukturen liefern.",
+          "target": 1,
+          "feedback": "Protein liefert Aminosäuren für Aufbau und Reparatur."
+        },
+        {
+          "text": "Vitamin D unterstützt den Mineralstoffwechsel von Knochen.",
+          "target": 2,
+          "feedback": "Das Vitamin hat eine spezifische Regulationsfunktion."
+        },
+        {
+          "text": "Eine beliebige Mega-Dosis einer Vitaminpille macht jede unbalancierte Nahrung vollständig.",
+          "target": 3,
+          "feedback": "Eine Einzeldosis ersetzt weder Vielfalt noch alle Stoffgruppen."
+        }
+      ],
+      "conclusion": "Ernährungsplanung unterscheidet Energie, Baustoffe und spezifische Mikronährstofffunktionen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane für einen langen Lerntag eine ausgewogene Mittagsmahlzeit und begründe sie mit Makro- und Mikronährstoffen, Wasser sowie Sättigung.",
+        "hints": [
+          "Nenne unterschiedliche Nahrungsgruppen statt eines Superfoods.",
+          "Verbinde jede Komponente mit einer konkreten Funktion."
+        ],
+        "model": "Ich kombiniere Vollkornreis oder Kartoffeln für Kohlenhydrate und Ballaststoffe, eine Bohnen- oder Hülsenfruchtkomponente für Proteine, Gemüse für Vitamine und Mineralsalze sowie eine kleine Fettquelle für Verwertung und essenzielle Fettsäuren. Wasser oder ungesüßter Tee gleicht Flüssigkeitsbedarf aus. Menge und Portionsverteilung werden an Hunger, Aktivität und individuelle Verträglichkeit angepasst.",
+        "criteria": [
+          "Ich kombiniere Kohlenhydrate, Proteine und Fette sinnvoll.",
+          "Ich nenne Mikronährstoffe und Wasser.",
+          "Ich passe Menge und Verteilung an einen konkreten Alltag an."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Person mit starker Belastung im Sport hört, dass eine einzige Proteinshake-Zahl den Bedarf jedes Menschen bestimmt. Entwickle eine kritischere Planung mit fachlich offenen Punkten.",
+        "hints": [
+          "Welche Faktoren und welcher Nachweis des Bedarfs fehlen?",
+          "Wie gehst du mit Nahrungsergänzung ohne belegten Mangel um?"
+        ],
+        "model": "Ein fixer Wert ignoriert Körpermasse, Trainingsart, Ausgangsernährung, Alter, Gesundheitslage und Gesamtprotein über den Tag. Ich schätze zuerst die Mahlzeiten und die Zielbelastung, vergleiche mit DGE- oder medizinischer Fachberatung und prüfe, ob ein einzelnes Produkt überhaupt nötig ist. Mehr Protein ersetzt weder Energie aus Kohlenhydraten noch Mikronährstoffe, Wasser oder Regeneration.",
+        "criteria": [
+          "Ich nenne mehrere individuelle Bedarfsfaktoren.",
+          "Ich bewerte Gesamtzufuhr statt eines einzigen Produktes.",
+          "Ich begründe fachliche Beratung bei besonderen Bedarfen."
+        ]
+      }
+    },
+    "lab": "ernaehrung"
+  },
+  {
+    "id": "b10-enzyme",
+    "lb": 3,
+    "title": "Enzyme, Aktivierungsenergie und Reaktionsbedingungen",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Viele Stoffwechselreaktionen wären ohne Enzyme zu langsam. Das Protein selbst verändert sich dabei nicht dauerhaft, seine räumliche Struktur bestimmt aber, was es bindet und wie es wirkt.",
+    "paragraphs": [
+      "Enzyme sind reine Proteinenzyme im betrachteten Unterrichtsmodell. Ihr aktives Zentrum bindet ein Substrat durch räumliche und chemische Passung; der Enzym-Substrat-Komplex senkt die Aktivierungsenergie, das heißt die Anfangsbarriere einer Reaktion.",
+      "Je nach Molekülraum können Enzyme Substrate abbauen, umbauen oder neu verknüpfen. Substratspezifität bezeichnet die passende Bindung, Wirkungsspezifität die Art der katalysierten Reaktion.",
+      "Reaktionsgeschwindigkeit steigt bei zunehmender Substratkonzentration zunächst, weil mehr aktive Zentren belegt werden, nähert sich aber einer Sättigungsgrenze. Temperatur und pH-Wert verändern Beweglichkeit und Proteinstruktur; zu hohe Temperatur oder ungeeigneter pH denaturieren das Enzym und senken Aktivität."
+    ],
+    "example": "Bei niedriger Temperatur treffen sich Enzym und Substrat seltener; bis zu einem Optimum steigt die Reaktionsgeschwindigkeit. Oberhalb davon faltet sich das Protein zunehmend falsch, das aktive Zentrum verliert seine Passung und die Reaktionsgeschwindigkeit fällt trotz noch schnellerer Teilchenbewegung.",
+    "takeaway": "Enzyme senken als spezifische Proteinkatalysatoren die Aktivierungsenergie; Temperatur, pH-Wert und Substratkonzentration bestimmen die Reaktionsgeschwindigkeit innerhalb einer begrenzten Optimumspanne.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-enzyme"
+    ],
+    "quiz": {
+      "question": "Was verändert ein Enzym an einer Reaktion?",
+      "answer": "Es senkt die Aktivierungsenergie und erhöht dadurch die Reaktionsgeschwindigkeit.",
+      "wrong": [
+        "Es liefert dauerhaft zusätzliche chemische Energie, die im Produkt steckt.",
+        "Es verändert seine eigene Peptidkette bei jeder katalysierten Umwandlung."
+      ],
+      "explanation": "Der Katalysator ermöglicht einen anderen Verlauf mit niedrigerer Aktivierungsbarriere und wird im Gesamtprozess nicht dauerhaft verbraucht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Faktoren der Enzymaktivität erklären",
+      "instruction": "Ordne vier Aussagen zur Konzentration, Temperatur, Spezifität und Denaturierung zu.",
+      "categories": [
+        "Substratkonzentration",
+        "Temperaturanstieg",
+        "Spezifität",
+        "Denaturierung"
+      ],
+      "entries": [
+        {
+          "text": "Mehr Substrat führt bis zur Sättigung zu mehr besetzten aktiven Zentren.",
+          "target": 0,
+          "feedback": "Die Rate steigt zunächst mit der Anzahl erfolgreicher Zusammenstöße."
+        },
+        {
+          "text": "Bis zum Optimum bewegen sich Teilchen schneller und treffen häufiger aufeinander.",
+          "target": 1,
+          "feedback": "Die RGT-Regel beschreibt den Teil vor Proteinverlust."
+        },
+        {
+          "text": "Nur das passend geformte Substrat bindet in die definierte Tasche.",
+          "target": 2,
+          "feedback": "Das ist räumliche und chemische Substratspezifität."
+        },
+        {
+          "text": "Bei 75 °C verliert das aktive Zentrum seine Raumstruktur und die Rate sinkt.",
+          "target": 3,
+          "feedback": "Hohe Temperatur verursacht hier irreversible Proteindenaturierung."
+        }
+      ],
+      "conclusion": "Enzymaktivität entsteht aus Teilchenbewegung und Substratbindung, wird aber durch die räumliche Proteinstruktur begrenzt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die Abhängigkeit der Enzymrate von steigender Substratkonzentration bei konstanter Temperatur, pH und Enzymmenge.",
+        "hints": [
+          "Warum steigt die Rate anfangs?",
+          "Was begrenzt sie trotz weiter steigenden Substrats?"
+        ],
+        "model": "Bei niedriger Substratkonzentration treffen nur wenige Substratmoleküle auf freie aktive Zentren; die Rate steigt mit der Konzentration. Ab einer bestimmten Konzentration sind praktisch alle aktiven Zentren ständig belegt und es entsteht ein Maximum. Mehr Substrat kann dann kein schnelleres Gesamtmaximum erzeugen, solange die Enzymmenge gleich bleibt.",
+        "criteria": [
+          "Ich erkläre den anfänglichen Konzentrationseffekt mit Begegnung und Bindung.",
+          "Ich benenne die Sättigung der aktiven Zentren.",
+          "Ich halte Enzymmenge und andere Bedingungen konstant."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Enzym arbeitet bei 20 °C mit 10 µmol pro Minute, bei 30 °C mit 20 µmol pro Minute und bei 70 °C mit 1 µmol pro Minute. Interpretiere die drei Werte mit der RGT-Regel und Denaturierung.",
+        "hints": [
+          "Welche Temperatur liegt vermutlich näher am Optimum?",
+          "Warum darfst du keine lineare Fortsetzung bis 70 °C zeichnen?"
+        ],
+        "model": "Von 20 °C auf 30 °C verdoppelt sich die Rate, was in diesem Bereich zur schnelleren Teilchenbewegung und einer näherungsweisen RGT-Beziehung passt. Bei 70 °C fällt sie trotz hoher Teilchenbewegung stark ab; die Proteinstruktur wird wahrscheinlich zerstört und das aktive Zentrum passt nicht mehr zum Substrat. Das Optimum muss zwischen den Messpunkten oder in deren Nähe liegen, der Versuch zeigt aber noch keine genaue Gradzahl.",
+        "criteria": [
+          "Ich deute den Anstieg in Richtung Optimum.",
+          "Ich erkläre den Abfall über Denaturierung.",
+          "Ich begrenze die Vermutung auf die drei gemessenen Bedingungen."
+        ]
+      }
+    },
+    "lab": "enzyme"
+  },
+  {
+    "id": "b10-verdauung",
+    "lb": 3,
+    "title": "Verdauung: vom Nahrungsstück zu resorbierbaren Teilchen",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Mund, Magen und Dünndarm arbeiten mit Bewegung, Säften und Enzymen zusammen. Wo erfolgen mechanische Zerkleinerung und welcher Schritt macht Makromoleküle klein genug?",
+    "paragraphs": [
+      "Im Mund zerkleinern Zähne, vermischen Speichel und schlucken Peristaltik; Speichelenzyme beginnen beim stärkehaltigen Anteil. Im Magen werden Nahrung und Säure gemischt, Proteine teilweise verändert und der Brei portionsweise weitergegeben.",
+      "Der Dünndarm erhält Galle für die Emulgierung von Fetten und Verdauungssäfte mit Enzymen. Schrittweise werden Kohlenhydrate zu Einfachzuckern, Fette zu Fettsäuren und Glycerinbausteinen sowie Proteine zu Aminosäuren und kleine Peptide zerlegt.",
+      "Peristaltik transportiert den Nahrungsbrei, während Ballaststoffe das Volumen erhöhen und die Bewegung unterstützen. Die Räume, pH-Werte und Enzyme sind angepasst; resorbierbare Teilchen sind klein genug, um die Dünndarmwand zu überwinden."
+    ],
+    "example": "Stärke passiert den Mund unverändert nur als lange Kette? Tatsächlich beginnen passende Enzyme im Speichel die Kette schon zu schneiden. Im Dünndarm wird die Spaltung fortgesetzt, sodass schließlich resorbierbare Zuckerbausteine verfügbar sind; große Stärke- oder Proteinketten könnten die Darmwand nicht einfach passieren.",
+    "takeaway": "Verdauung kombiniert Zerkleinerung, Peristaltik, angepasste pH-Werte und spezifische Enzyme, bis Kohlenhydrate, Fette und Proteine resorbierbare Teilchen bilden.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-verdauung"
+    ],
+    "quiz": {
+      "question": "Warum muss ein Protein vor der Resorption zerlegt werden?",
+      "answer": "Die große gefaltete Kette passt nicht durch die Transportwege der Dünndarmwand; Aminosäuren oder kurze Peptide sind resorbierbar.",
+      "wrong": [
+        "Nur ganze Proteine können durch aktive Transporter der Darmzellen aufgenommen werden.",
+        "Proteine werden ausschließlich für die Fortbewegung des Nahrungsbreis benötigt."
+      ],
+      "explanation": "Die Dünndarmwand nimmt kleine Moleküle auf; große Proteine und polysaccharide Ketten müssen vorher enzymatisch zerlegt werden."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Weg eines stärkehaltigen Bissens",
+      "instruction": "Ordne die sechs Schritte des Transports und Abbaus in der richtigen Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Zähne zerkleinern, Speichel befeuchtet und Stärkeverdauung beginnt.",
+          "target": 0,
+          "feedback": "Die erste mechanische und enzymatische Bearbeitung liegt im Mund."
+        },
+        {
+          "text": "Peristaltik transportiert den Bissen durch die Speiseröhre.",
+          "target": 1,
+          "feedback": "Muskulatur bewegt ihn unabhängig von der Schwerkraft weiter."
+        },
+        {
+          "text": "Der Magen mischt ihn, Proteinstrukturen verändern sich im sauren Milieu.",
+          "target": 2,
+          "feedback": "Der Magen arbeitet als Speicher- und Mischraum."
+        },
+        {
+          "text": "Portionen des Breis gelangen in den Dünndarm.",
+          "target": 3,
+          "feedback": "Dosierte Übergabe verhindert Überlastung."
+        },
+        {
+          "text": "Enzyme zerlegen Kohlenhydrate, Fette und Proteine weiter; Galle emulgiert Fette.",
+          "target": 4,
+          "feedback": "Im Dünndarm werden Makromoleküle resorbierbare Teilchen."
+        },
+        {
+          "text": "Kleine Teilchen werden von der Dünndarmwand aufgenommen.",
+          "target": 5,
+          "feedback": "Erst nach chemischer Zerlegung folgt die Resorption."
+        }
+      ],
+      "conclusion": "Mechanischer Transport, angepasste Reaktionsräume und stufenweise Enzyme bereiten die Aufnahme vor."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem Käsebrot, wie Kohlenhydrat- und Proteinanteil im Verdauungssystem stufenweise transportiert und zerlegt werden.",
+        "hints": [
+          "Nenne zwei Verdauungsräume und je passende Funktion.",
+          "Begründe, warum Resorption erst im Dünndarm folgt."
+        ],
+        "model": "Im Mund wird das Brot zerkleinert, Stärke wird begonnen zu spalten. Nach dem Transport in den Magen wird Proteinstruktur aus dem Käse unter saurem Milieu verändert, während Peristaltik den Brei mischt. Im Dünndarm zerlegen Enzyme Stärke weiter zu Zucker und Proteine zu Aminosäuren oder kurze Peptide. Diese kleinen Teilchen können anschließend resorbiert werden.",
+        "criteria": [
+          "Ich beschreibe mechanische und chemische Schritte.",
+          "Ich trenne Mund, Magen und Dünndarm funktionell.",
+          "Ich verbinde die Zerkleinerung mit der Resorption kleiner Teilchen."
+        ]
+      },
+      "2": {
+        "prompt": "Ein säureabbindendes Medikament wird kurz mit dem Essen genommen und verändert den pH-Wert im Magen. Leite mögliche Folgen für Proteinverdauung und spätere Dünndarmarbeit ab, ohne eine Behandlung zu empfehlen.",
+        "hints": [
+          "Welche Enzyme sind an ihren pH-Wert angepasst?",
+          "Wie könnte eine unterschiedliche Vorarbeit die Dosis im Dünndarm verändern?"
+        ],
+        "model": "Ein höherer Magen-pH kann die dortige Proteinverdauung verlangsamen und verändert zugleich Struktur sowie Keimkontrolle. Größere oder anders zusammengesetzte Teilchen gelangen dann in den Dünndarm, der sie möglicherweise erst mit seinen Enzymen weiter spaltet. Das ist nur eine mögliche Wirkungskette; Medikament, Dosis und Beschwerden müssen fachlich bewertet werden, da Enzyme und Personen unterschiedliche Bedingungen haben.",
+        "criteria": [
+          "Ich verknüpfe pH-Wert mit angepasster Enzymwirkung.",
+          "Ich leite eine Veränderung der Stoffportionen im Dünndarm ab.",
+          "Ich vermeide eine ungesicherte medizinische Empfehlung."
+        ]
+      }
+    },
+    "lab": "verdauung"
+  },
+  {
+    "id": "b10-resorption",
+    "lb": 3,
+    "title": "Dünndarmwand und Resorption",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Eine große Oberfläche allein genügt nicht: Stoffe müssen über dünne Zellschichten, Kapillaren und Lymphgefäße aufgenommen werden. Diffusion und Carrier bieten dafür unterschiedliche Wege.",
+    "paragraphs": [
+      "Darmzotten und Mikrovilli vergrößern die innere Oberfläche. Unter dem Epithel verlaufen Kapillaren für viele wasserlösliche Stoffe sowie Lymphgefäße für Fettpartikel; der Nahrungsbrei bleibt durch Peristaltik an der Austauschfläche vorbei in Bewegung.",
+      "Bei passivem Transport bewegen sich Teilchen entlang eines Konzentrationsgefälles. Diffusion benötigt kein direkt zugeführtes ATP, muss aber eine durchlässige Oberfläche und ausreichend kurze Diffusionsstrecke vorfinden.",
+      "Aktiver Transport durch Carrier kann Moleküle gegen das Gefälle bewegen. Die Membranproteine benötigen Energie, meist aus ATP, und sind spezifisch; dadurch kann der Körper wichtige Stoffe auch bei niedriger Konzentration aufnehmen."
+    ],
+    "example": "Glucose liegt im Darm zunächst reichlich vor und kann über Carrier in die Epithelzellen gelangen. Die Zottenoberfläche erhöht die Zahl der Transportstellen, Kapillaren entfernen aufgenommene Stoffe rasch und erhalten so ein günstiges Konzentrationsgefälle.",
+    "takeaway": "Darmzotten und Mikrovilli schaffen viel Austauschfläche; Diffusion folgt dem Gefälle, spezifischer Carriertransport kann Energie nutzen und den Stofffluss gegen ein Gefälle ermöglichen.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-resorption"
+    ],
+    "quiz": {
+      "question": "Warum verkürzen Kapillaren in einer Darmzotte die Resorption?",
+      "answer": "Das Blut nimmt resorbierte wasserlösliche Stoffe nahe an der Epitheloberfläche auf und hält den Abtransport kurz.",
+      "wrong": [
+        "Kapillaren erzeugen zusätzliche Darmenzyme im Lumen.",
+        "Kapillaren bringen die gesamte Nahrungsmasse direkt in die Blutbahn."
+      ],
+      "explanation": "Struktur und Nähe verkürzen den Diffusionsweg, während nur kleine resorbierte Teilchen in Blut oder Lymphe gelangen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Transport und Struktur koppeln",
+      "instruction": "Ordne die vier Aussagen der passenden Struktur-Funktions-Beziehung zu.",
+      "categories": [
+        "Oberfläche",
+        "kurzer Weg",
+        "Abtransport",
+        "aktiver Transport"
+      ],
+      "entries": [
+        {
+          "text": "Mikrovilli vervielfachen die Grenzfläche jeder Epithelzelle.",
+          "target": 0,
+          "feedback": "Mehr Fläche erlaubt mehr Transportstellen gleichzeitig."
+        },
+        {
+          "text": "Kapillar- und Epithelwand liegen nur wenig voneinander entfernt.",
+          "target": 1,
+          "feedback": "Ein kurzer Weg erhöht den effektiven Stoffaustausch."
+        },
+        {
+          "text": "Das Blut fließt die aufgenommenen Stoffe weg, sodass das Gefälle erhalten bleibt.",
+          "target": 2,
+          "feedback": "Kontinuierlicher Abtransport hält die Konzentrationsdifferenz aufrecht."
+        },
+        {
+          "text": "Ein spezifischer Carrier bindet einen Stoff und bewegt ihn mit ATP-Energie gegen das Gefälle.",
+          "target": 3,
+          "feedback": "Aktiver Transport überwindet die ungünstige Richtung."
+        }
+      ],
+      "conclusion": "Die Dünndarmwand verknüpft Fläche, kurze Strecke, Abtransport und gezielte Membranproteine."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie die Aufnahme eines wasserlöslichen Zuckers durch Oberflächenvergrößerung, Konzentrationsgefälle und Abtransport unterstützt wird.",
+        "hints": [
+          "Nenne Zotten oder Mikrovilli und die Lage der Kapillaren.",
+          "Welche Rolle hat Carriertransport, wenn das Gefälle nachlässt?"
+        ],
+        "model": "Darmzotten und Mikrovilli stellen viele Aufnahmeplätze bereit. Solange die Konzentration im Darminhalt höher ist, kann ein Teil des Zuckers entlang einem Gefälle transportiert werden; Blutkapillaren nehmen den Zucker direkt unter dem Epithel auf und führen ihn ab. Spezifische Carrier können die Aufnahme fortsetzen, wenn das Gefälle ungünstig wird, und benötigen dafür Energie.",
+        "criteria": [
+          "Ich nenne mindestens zwei Oberflächenstrukturen.",
+          "Ich erkläre den Zusammenhang von Abtransport und Gefälle.",
+          "Ich beschreibe einen energiebasierten Carrierweg begründet."
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Erkrankung werden Zotten abgeflacht. Leite drei biologische Folgen für Resorption und Nährstoffversorgung ab, ohne Pauschaldiagnosen zu stellen.",
+        "hints": [
+          "Welche messbaren Größen sinken mit der Oberfläche und Transportstellenzahl?",
+          "Wie wirken sich weniger aufgenommene Baustoffe auf Stoffwechsel aus?"
+        ],
+        "model": "Abgeflachte Zotten verkleinern die Oberfläche und verringern die Zahl verfügbarer Carrier. Dadurch können Stoffe langsamer und weniger vollständig aufgenommen werden; verbleibender Darminhalt wird verändert verarbeitet. Langfristig könnten Nährstoffmangel, Wasserverlust und Wachstumsschäden auftreten, aber Schwere, betroffene Stoffe und Ursache hängen von der Erkrankung ab und müssen fachlich untersucht werden.",
+        "criteria": [
+          "Ich leite Oberfläche und Transportkapazität korrekt ab.",
+          "Ich nenne Folgen für Stoff- oder Wasseraustausch.",
+          "Ich kennzeichne mögliche Folgen als untersuchungsbedürftig."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-gasaustausch",
+    "lb": 3,
+    "title": "Diffusion in Lunge und Gewebe",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Sauerstoff und Kohlenstoffdioxid werden nicht aktiv durch die Lungenbläschen gepumpt. Ihr Transport folgt Konzentrationsunterschieden über eine große, dünne und feuchte Oberfläche.",
+    "paragraphs": [
+      "Viele Lungenbläschen erzeugen zusammen eine große Austauschfläche, während Blutkapillaren und Alveolarepithel die Diffusionsstrecke kurz halten. Sauerstoff diffundiert aus der eingeatmeten Luft über feuchte Membranen in das Blut.",
+      "Die Diffusionsgeschwindigkeit wird durch Fläche, Konzentrationsunterschied und Weglänge beeinflusst. Blutstrom und Belüftung erhalten die Unterschiede: Sauerstoff wird vom Hämoglobin gebunden, Kohlenstoffdioxid wird weiter abgeführt.",
+      "Im arbeitenden Gewebe ist die Sauerstoffkonzentration niedriger und Kohlenstoffdioxid höher. Dadurch kehrt sich die Richtung der relevanten Gradienten um: Sauerstoff wird ins Gewebe abgegeben, Kohlenstoffdioxid aufgenommen und zur Lunge transportiert."
+    ],
+    "example": "Bei gleicher Konzentration tauschen beide Seiten gleich viele Sauerstoffteilchen aus, der Nettofluss ist null. In frischer Einatemluft ist die Sauerstoffkonzentration höher als im ankommenden Blut; gleichzeitig ist Kohlenstoffdioxid im Blut relativ hoch, weshalb beide Gase in entgegengesetzter Richtung diffundieren.",
+    "takeaway": "Gasaustausch beruht auf Diffusion: Große Oberfläche, großer Konzentrationsunterschied und kurze Strecke begünstigen den Nettofluss von Sauerstoff in das Blut und Kohlenstoffdioxid hinaus.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-gasaustausch"
+    ],
+    "quiz": {
+      "question": "Welche Änderung verlangsamt den Gasaustausch am stärksten?",
+      "answer": "Die Diffusionsstrecke wird durch Flüssigkeit oder Entzündung größer.",
+      "wrong": [
+        "Die große Lungenoberfläche wird in viele kleine Austauschräume gegliedert.",
+        "Frisches Blut hält den Konzentrationsunterschied an der Membran aufrecht."
+      ],
+      "explanation": "Mehr Weglänge verringert die Diffusionsrate; viele Lungenbläschen und Blutfluss unterstützen dagegen den Austausch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ficks Prinzip für Lunge und Gewebe",
+      "instruction": "Ordne jede Maßnahme dem wirksamen Faktor der Diffusion zu.",
+      "categories": [
+        "Fläche",
+        "Konzentrationsunterschied",
+        "Strecke",
+        "Transport"
+      ],
+      "entries": [
+        {
+          "text": "Viele dünnwandige Alveolen bilden zusammen eine große Grenzfläche.",
+          "target": 0,
+          "feedback": "Eine große Fläche ermöglicht mehr gleichzeitigen Stoffaustausch."
+        },
+        {
+          "text": "Frische Einatemluft und sauerstoffarmes Blut erhöhen den Gefälleunterschied.",
+          "target": 1,
+          "feedback": "Ein größerer Konzentrationsunterschied erhöht den Nettofluss."
+        },
+        {
+          "text": "Eine zusätzliche Flüssigkeitsschicht verlängert den Weg durch die Membran.",
+          "target": 2,
+          "feedback": "Wachsender Abstand verlangsamt die Diffusion."
+        },
+        {
+          "text": "Kapillarblut führt Sauerstoff weiter und Kohlendioxid heran.",
+          "target": 3,
+          "feedback": "Der Bluttransport erhält die Voraussetzungen am Ort."
+        }
+      ],
+      "conclusion": "Oberfläche, Gradient und Strecke bestimmen Diffusion; Belüftung und Blutstrom erhalten deren Bedingungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einer arbeitenden Muskelzelle die entgegengesetzten Diffusionsrichtungen von Sauerstoff und Kohlenstoffdioxid.",
+        "hints": [
+          "Welche Konzentration verändert sich im Muskel durch Zellatmung?",
+          "Wo wird welches Gas im Blut transportiert?"
+        ],
+        "model": "In der Muskelzelle wird Sauerstoff verbraucht, daher sinkt dort die Sauerstoffkonzentration und O₂ diffundiert aus dem Blut hinein. Zellatmung erzeugt Kohlenstoffdioxid, sodass dessen Konzentration im Gewebe steigt; CO₂ diffundiert daher in das Blut. In der Lunge gelten die umgekehrten Gradienten: Sauerstoff geht aus Alveolen ins Blut, Kohlenstoffdioxid aus dem Blut in die Ausatemluft.",
+        "criteria": [
+          "Ich begründe beide Richtungen mit Konzentrationsunterschieden.",
+          "Ich nenne Zellatmung als Ursache der Gewebekonzentrationen.",
+          "Ich vergleiche den Transportort Lunge mit dem Gewebe."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche eine gesunde Lunge mit einem Modell, bei dem die Oberfläche 25 % kleiner und die Diffusionsstrecke doppelt so lang ist. Welche Folgen sind beim Sport zu erwarten?",
+        "hints": [
+          "Wie wirken Fläche und Weglänge jeweils auf die Diffusionsrate?",
+          "Warum fällt ein Leistungsgrenzwert beim Sport früher als im Ruhezustand auf?"
+        ],
+        "model": "Eine um 25 % kleinere Fläche kann bei gleicher Tiefe nur drei Viertel der Austauschmenge ermöglichen; eine doppelt lange Strecke verlangsamt den Transfer zusätzlich. In Ruhe reichen Reserven oft noch aus, beim Sport steigt der Sauerstoffbedarf und die Kohlenstoffdioxidproduktion, sodass die kleine Austauschleistung schneller begrenzt. Das qualitative Modell nennt die Richtung, nicht die reale Schwere einer Erkrankung.",
+        "criteria": [
+          "Ich wende kleineren Flächeneffekt und längeren Weg korrekt an.",
+          "Ich verknüpfe die Reserve mit höherem Bedarf bei Belastung.",
+          "Ich begrenze das Modell auf qualitative Aussagen."
+        ]
+      }
+    },
+    "lab": "gasaustausch"
+  },
+  {
+    "id": "b10-herz-kreislauf",
+    "lb": 3,
+    "title": "Herz-Kreislauf-System als Transportsystem",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Lungen- und Körperkreislauf bringen Gase, Nährstoffe, Wärme und Abfallstoffe zwischen Umgebung, Zellen und Ausscheidungsorganen in beide Richtungen.",
+    "paragraphs": [
+      "Das Herz trennt durch rechte und linke Kammer zwei Drucksysteme. Der Lungenkreislauf pumpt sauerstoffarmes Blut zur Lunge und Sauerstoff zurück zum linken Herzen; der Körperkreislauf versorgt Organe und kehrt mit Abfallstoffen und weniger Sauerstoff zur rechten Seite zurück.",
+      "Herzklappen öffnen und schließen mit Druckunterschieden und verhindern Rückfluss. Der Herzzyklus besteht aus Füllung, Anspannung/Auswurf und Erschlaffung; Blutdruck entsteht durch Herzarbeit und den Widerstand elastischer Gefäße.",
+      "Erythrocyten transportieren Sauerstoff mit Hämoglobin. Kohlenstoffdioxid wird überwiegend in anderer chemischer Form im Blut bewegt. Das System verbindet Darm, Lunge, Leber, Nieren und Zellen als Stofftransportnetz."
+    ],
+    "example": "Blut, das vom Darm kommt, trägt resorbierte Nährstoffe und passiert die Leber. Gleichzeitig fließt arterielles Blut in einen Muskel; Sauerstoff wird an das Gewebe abgegeben, Kohlenstoffdioxid aufgenommen und das venöse Blut kehrt über die rechte Herzhälfte zur Lunge zurück.",
+    "takeaway": "Das Herz-Kreislauf-System koppelt Lungen- und Körperkreislauf; Kammern, Klappen, Hämoglobin und Gefäßwiderstand transportieren Stoffe zwischen Umgebung und Zellen.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-herz-kreislauf"
+    ],
+    "quiz": {
+      "question": "Welche Aufgabe hat eine Herzklappe?",
+      "answer": "Sie öffnet bei passender Druckrichtung und verhindert Rückfluss des Bluts.",
+      "wrong": [
+        "Sie erzeugt Sauerstoff durch Bindung an Hämoglobin.",
+        "Sie pumpt das Blut eigenständig unabhängig vom Herzmuskel."
+      ],
+      "explanation": "Klappen sind druckgesteuerte Ventile. Der Herzmuskel erzeugt die Kraft, die Klappen halten die Flussrichtung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Sauerstoffmolekül durch den Körperkreislauf",
+      "instruction": "Ordne die Stationen eines Sauerstoffmoleküls vom Lungenbläschen bis zur Zellatmung.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "In der Lunge diffundiert Sauerstoff ins Kapillarblut.",
+          "target": 0,
+          "feedback": "Der Gasaustausch beginnt in der Alveole."
+        },
+        {
+          "text": "Hämoglobin bindet Sauerstoff und transportiert ihn in Lungenvenen.",
+          "target": 1,
+          "feedback": "Die rote Zelle speichert Gas als Transportform."
+        },
+        {
+          "text": "Das Blut gelangt in den linken Vorhof und die linke Herzkammer.",
+          "target": 2,
+          "feedback": "Die linke Seite ist die Pumpe des Körperkreislaufs."
+        },
+        {
+          "text": "Mit dem nächsten Auswurf fließt Blut in die Aorta und zu den Organarterien.",
+          "target": 3,
+          "feedback": "Arterielles Blut wird unter Druck verteilt."
+        },
+        {
+          "text": "Sauerstoff wird in Gewebekapillaren an Muskelzellen abgegeben.",
+          "target": 4,
+          "feedback": "Konzentrationsunterschied treibt die Abgabe."
+        },
+        {
+          "text": "In den Mitochondrien wird Sauerstoff als letzter Elektronenakzeptor der aeroben Zellatmung genutzt.",
+          "target": 5,
+          "feedback": "Das Gas ermöglicht die vollständige Oxidation zur Energiebereitstellung."
+        }
+      ],
+      "conclusion": "Lunge, Herz, Gefäße, Hämoglobin und Gewebe bilden einen gerichteten Stofftransport."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum das Herz als zwei hintereinandergeschaltete Pumpen beschrieben wird und welche Stoffe im Lungen- bzw. Körperkreislauf ausgetauscht werden.",
+        "hints": [
+          "Beginne bei rechter Kammer, Lunge und linker Kammer.",
+          "Benenne Gase, Nährstoffe und Abfallprodukte im Körperkreislauf."
+        ],
+        "model": "Die rechte Kammer pumpt sauerstoffarmes Blut mit geringem Druck in den Lungenkreislauf, wo Sauerstoff aufgenommen und Kohlenstoffdioxid abgegeben wird. Das linke Herz pumpt das oxygenierte Blut mit höherem Druck in den Körper. Dort verlassen Sauerstoff und Nährstoffe das Blut, Kohlenstoffdioxid und andere Abfallstoffe werden aufgenommen und über Venen zur rechten Herzseite zurückgeführt.",
+        "criteria": [
+          "Ich trenne beiden Kreisläufe und Pumpstände korrekt.",
+          "Ich nenne den Gasaustausch der Lunge.",
+          "Ich nenne Stoffaufnahme und -abgabe im Gewebe."
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer undichten Herzklappe fließt ein Teil des Bluts nach dem Auswurf zurück. Leite Folgen für Auswurfmenge, Nachfüllung und Sauerstoffversorgung ab.",
+        "hints": [
+          "Wie ändert ein Rückfluss die effektiv nach vorn beförderte Menge?",
+          "Welche Ausgleichreaktion könnte das Herz kurzfristig zeigen?"
+        ],
+        "model": "Rückfluss vermindert die effektiv in die Arterien gelangende Blutmenge pro Schlag. Das Herz muss bei Belastung mit höherer Frequenz arbeiten oder größer füllen, um denselben Transport zu sichern; gleichzeitig können Füllungsdruck und Belastung steigen. Bei reduziertem Auswurf sinkt die Sauerstoffversorgung besonders unter Belastung. Der reale Schweregrad hängt von Klappe, Rückflussmenge und Anpassung ab und braucht fachliche Messungen.",
+        "criteria": [
+          "Ich erkläre Rückfluss als Verlust der wirksamen Vorwärtsmenge.",
+          "Ich leite eine mögliche Frequenz- oder Füllungsanpassung ab.",
+          "Ich begrenze den medizinischen Schluss auf eine Modellvorhersage."
+        ]
+      }
+    },
+    "lab": "kreislauf"
+  },
+  {
+    "id": "b10-gesundheitsvorsorge",
+    "lb": 3,
+    "title": "Lunge und Kreislauf gesund erhalten",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Bewegung, Tabakrauch, Ernährung, Erste Hilfe, Blutspende und Organspende betreffen Atmung, Gefäße und gesellschaftliche Solidarsysteme unterschiedlich.",
+    "paragraphs": [
+      "Regelmäßige körperliche Aktivität trainiert Muskelzellen, Durchblutung, Sauerstoffversorgung und Herzleistung. Zu hohe Belastung ohne Vorbereitung kann dagegen akut schädigen; persönliche Voraussetzungen und schrittweise Belastung sind wichtig.",
+      "Rauchen schädigt Flimmerepithel, Austauschstrukturen und Gefäßwände; Arteriosklerose verengt und verhärtet Arterien und erhöht das Risiko von Herzinfarkt oder Schlaganfall. Prävention setzt früh an Übertragbarkeit, Ernährung, Bewegung und Rauchfreiheit an.",
+      "Erste Hilfe stabilisiert lebenswichtige Funktionen bis professionelle Hilfe kommt. Blut- und Organspende sind medizinische Solidaritätsangebote mit Eignungs-, Schutz- und Informationsregeln; verlässliche Entscheidungen benötigen Fakten statt Druck oder Mythen."
+    ],
+    "example": "Nach regelmäßiger moderater Bewegung kann das Herz bei gleichem Ruhebedarf mehr Blut pro Schlag fördern; mehr Kapillaren und Mitochondrien verbessern Gewebeversorgung. Das ist eine Anpassung über Zeit, kein sofortiger Effekt einer einzelnen Trainingseinheit.",
+    "takeaway": "Aktive Prävention senkt vermeidbare Belastungen von Lunge und Kreislauf; Erste Hilfe sowie Blut- und Organspende brauchen sichere, fachlich regulierte Verfahren und informierte Entscheidungen.",
+    "sourceIds": [
+      "lehrplan",
+      "herz"
+    ],
+    "figures": [
+      "b10-gesundheitsvorsorge"
+    ],
+    "quiz": {
+      "question": "Warum verbessert langfristiges Ausdauertraining die Sauerstoffversorgung?",
+      "answer": "Herz, Blutvolumen, Kapillarisierung und mitochondriale Nutzung passen sich an wiederholte Belastung an.",
+      "wrong": [
+        "Die Lungenbläschen vervielfachen sich nach jeder einzelnen Trainingseinheit sprunghaft.",
+        "Training verhindert automatisch jede Herz- und Gefäßerkrankung."
+      ],
+      "explanation": "Anpassung erfolgt über Zeit und verändert mehrere Systeme; sie reduziert Risiken, erzeugt aber keine absolute Garantie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vorsorge, Erkrankung und Hilfe unterscheiden",
+      "instruction": "Ordne die Aussage dem biologischen oder gesellschaftlichen Handlungsfeld zu.",
+      "categories": [
+        "aktive Prävention",
+        "Schädigungsmechanismus",
+        "akute Versorgung",
+        "Solidaritätsangebot"
+      ],
+      "entries": [
+        {
+          "text": "Regelmäßige moderate Bewegung wird langsam gesteigert und mit Erholung kombiniert.",
+          "target": 0,
+          "feedback": "Aktive Vorsorge verändert Belastung und Anpassung über Zeit."
+        },
+        {
+          "text": "Ablagerung und Entzündung in Arterien erhöhen Widerstand und können Gefäße verengen.",
+          "target": 1,
+          "feedback": "Das ist ein Mechanismus von Arteriosklerose."
+        },
+        {
+          "text": "Bei Bewusstlosigkeit wird der Notruf ausgelöst und nach Anleitung geholfen.",
+          "target": 2,
+          "feedback": "Erste Hilfe hält Funktionen bis professionelle Versorgung aufrecht."
+        },
+        {
+          "text": "Blutspende unterliegt Eignungsprüfung, Hygiene und Freiwilligkeit.",
+          "target": 3,
+          "feedback": "Gesellschaftliche Hilfe braucht regulierte Sicherheit."
+        }
+      ],
+      "conclusion": "Vorsorge wirkt langfristig, Schädigung erklärt Krankheit, Ersthilfe reagiert akut und Spende folgt regulierten Solidaritätsregeln."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre einem jugendlichen Sporteinsteiger, wie moderates Ausdauertraining Lunge, Herz, Muskeln und Blutversorgung über mehrere Monate beeinflussen kann.",
+        "hints": [
+          "Denke in Anpassungen des Schlagvolumens, Kapillaren und Mitochondrien.",
+          "Nenne Erholung, allmähliche Steigerung und Warnzeichen."
+        ],
+        "model": "Wiederholte moderate Belastung regt Kreislauf und Muskelstoffwechsel an. Das Herz kann pro Schlag mehr Blut fördern, in trainierten Muskeln können Kapillardichte und Sauerstoffnutzung steigen, die Erholungszeit nach Belastung wird günstiger. Belastung wird aber langsam gesteigert, Erholungsphasen und Flüssigkeit gehören dazu; Brustschmerz, Ohnmacht oder ungewöhnliche Atemnot erfordern Unterbrechung und fachliche Hilfe.",
+        "criteria": [
+          "Ich beschreibe mehr als nur schnelleren Herzschlag.",
+          "Ich ordne die Anpassung einem längeren Zeitraum zu.",
+          "Ich nenne sichere Grenzen und Warnzeichen."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre die Aussage „Ein Herzinfarkt ist nur ein Problem alter Menschen, deshalb ist Prävention in Jugendjahren unnötig“ mithilfe von Gefäßentwicklung und Risikofaktoren.",
+        "hints": [
+          "Welche biologischen Veränderungen entwickeln sich über Zeit?",
+          "Wie wirken veränderbare und nicht veränderbare Faktoren?"
+        ],
+        "model": "Gefäßschäden und Arteriosklerose entwickeln sich über Jahre durch Rauchstoffe, Blutdruck, Blutfette, Entzündung und weitere Faktoren; jugendliches Alter bedeutet keine persönliche Risikolosigkeit. Bewegungsmangel, Rauchen und unausgewogene Ernährung können früh beeinflusst werden, während Genetik oder Erkrankungen zusätzlich bestehen. Prävention beginnt daher als Verringerung vermeidbarer Belastung, ohne eine pauschale Altersvorhersage zu machen.",
+        "criteria": [
+          "Ich beschreibe eine zeitlich fortschreitende Gefäßveränderung.",
+          "Ich trenne beeinflussbare von nicht vollständig beeinflussbaren Faktoren.",
+          "Ich begründe frühe Prävention ohne Altersgarantie."
+        ]
+      }
+    },
+    "lab": "kreislauf"
+  },
+  {
+    "id": "b10-atp-zellatmung",
+    "lb": 3,
+    "title": "ATP als mobiler Energieträger",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Glucose enthält viel chemische Energie, Muskelfasern können sie aber nicht direkt für jeden Arbeitsschritt nutzen. ATP überträgt kleine, kurzfristige Energieportionen genau dort, wo sie gebraucht werden.",
+    "paragraphs": [
+      "In einer exothermen Redoxreaktion wird Glucose mit Sauerstoff zu Kohlenstoffdioxid und Wasser oxidiert. Die freigesetzte Energie wird nicht auf einmal genutzt, sondern schrittweise in Teilvorgängen auf ATP übertragen; ein Anteil erscheint als Wärme.",
+      "ATP wird aus ADP und anorganischem Phosphat aufgebaut. Bei der Spaltung der endständigen Phosphatbindung wird Energie für Muskelkontraktion, aktiven Transport oder Biosynthese verfügbar; ADP und Phosphat können wieder zu ATP regeneriert werden.",
+      "ATP ist mobil und universell, wird aber nicht langfristig in großen Vorräten gelagert. Zellen halten durch Zellatmung einen dauernden ATP-ADP-Umlauf aufrecht und koppeln Energieabgabe und -verbrauch."
+    ],
+    "example": "In einer Muskelzelle überträgt die aerobe Oxidation chemische Energie aus Glucose auf viele ATP-Moleküle. Wenn sich ein Myosinprotein verschiebt, wird ATP verbraucht; unmittelbar danach muss Zellatmung das entstandene ADP erneut aufladen.",
+    "takeaway": "ATP ist ein universeller, kurzzeitig verfügbarer Energieträger: Der exotherme Glucoseabbau lädt ATP aus ADP und Phosphat, die Hydrolyse treibt Muskelarbeit, Transport und Aufbau an.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-atp-zellatmung"
+    ],
+    "quiz": {
+      "question": "Warum benötigt die Zelle ATP zusätzlich zu energiereichen Nährstoffen?",
+      "answer": "ATP liefert kleine, universell nutzbare Energieportionen direkt an Arbeitsprozesse und koppelt diese mit Stoffwechsel.",
+      "wrong": [
+        "ATP enthält mehr Gesamtenergie als ein Glucosemolekül.",
+        "ATP ersetzt Glucose dauerhaft und wird nie zu ADP zurückgebildet."
+      ],
+      "explanation": "ATP ist kein großer Langzeitspeicher, sondern ein mobiler Vermittler zwischen Energiequelle und vielen Zellprozessen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "ATP-ADP-Energiekreislauf",
+      "instruction": "Ordne die Schritte von Glucoseabbau bis zum erneuten Aufladen.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Glucose wird unter Sauerstoffzufuhr schrittweise oxidiert.",
+          "target": 0,
+          "feedback": "Der Stoffabbau setzt chemische Energie frei."
+        },
+        {
+          "text": "Ein Teil der Energie bindet ADP und anorganisches Phosphat zu ATP.",
+          "target": 1,
+          "feedback": "Die Kopplung speichert kleine Energieportionen."
+        },
+        {
+          "text": "ATP bindet am Muskel- oder Transportprotein.",
+          "target": 2,
+          "feedback": "Die energiereiche Verbindung erreicht den Arbeitsort."
+        },
+        {
+          "text": "ATP wird in ADP und Phosphat gespalten; Strukturänderung oder Transport wird angetrieben.",
+          "target": 3,
+          "feedback": "Energie wird für konkrete Arbeit verfügbar."
+        },
+        {
+          "text": "ADP und Phosphat kehren in die energieverbrauchende Regeneration des ATP zurück.",
+          "target": 4,
+          "feedback": "Der Kreislauf erhält die Zellversorgung."
+        }
+      ],
+      "conclusion": "ATP wird zyklisch geladen, verteilt, genutzt und wieder aufgebaut."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum „ATP ist der Treibstoff und gleichzeitig ein wiederaufladbarer Akku“ als Modell hilfreich, aber begrenzt ist.",
+        "hints": [
+          "Nenne eine Stärke des Umlaufgedankens.",
+          "Welche chemischen und thermischen Details fehlen?"
+        ],
+        "model": "Das Modell zeigt gut, dass ATP Energie für viele Prozesse transportiert und aus ADP und Phosphat wieder aufgebaut wird. Es grenzt ATP aber fälschlich als aufbewahrten Vorrat ab: ATP wird schnell verbraucht und regeneriert, die Kopplung erfolgt über Stoffwechselreaktionen. Das Akkubild zeigt weder Redoxreaktion noch Wärmeverluste und keine tatsächlich gespeicherte elektrische Ladung.",
+        "criteria": [
+          "Ich erläutere den wiederkehrenden ATP-ADP-Umlauf.",
+          "Ich kritisiere ATP als langfristigen Speicher.",
+          "Ich nenne mindestens ein fehlendes Stoffwechsel- oder Energiedetail."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Zelle erhält für kurze Zeit keinen Sauerstoff. Erkläre anhand des ATP-Modells, warum sie möglicherweise noch Arbeit leistet, aber ihre Gesamtenergieausbeute sinkt.",
+        "hints": [
+          "Welches System kann einen kleinen bestehenden und anaeroben Vorrat nutzen?",
+          "Wie lange reicht ATP ohne aerobe Regeneration?"
+        ],
+        "model": "Vorhandenes ATP und kurz wirksame Phosphatversorgung ermöglichen einige sofortige Arbeitsschritte. Danach kann anaerober Glucoseabbau nur eine kleine ATP-Ausbeute erzeugen; ohne aerobe Oxidation entstehen nicht die vielen ATP-Moleküle pro Glucose. Gleichzeitig sammelt sich Milchsäure bzw. Lactat im Stoffwechsel an und Arbeit wird zeitlich begrenzt. Dauer und Folgen hängen von Zelltyp und Intensität ab.",
+        "criteria": [
+          "Ich trenne vorhandenes ATP von Regeneration.",
+          "Ich vergleiche geringe anaerobe mit hoher aerober Ausbeute.",
+          "Ich erkläre zeitliche Begrenzung ohne absolute Sekundenwerte."
+        ]
+      }
+    },
+    "lab": "atp"
+  },
+  {
+    "id": "b10-aerob-anaerob",
+    "lb": 3,
+    "title": "Aerobe Atmung und Milchsäuregärung vergleichen",
+    "period": "B10 LB 3 · Stoffwechsel im Menschen",
+    "intro": "Bei ruhiger Belastung kommt genug Sauerstoff an; bei sehr intensiver Muskelarbeit kann die aerobe Versorgung den kurzfristigen ATP-Bedarf nicht decken. Der anaerobe Weg liefert schneller ATP, aber deutlich weniger und mit Lactat.",
+    "paragraphs": [
+      "Aerober Glucoseabbau oxidiert Kohlenhydrate bis zu Kohlenstoffdioxid und Wasser. Sauerstoff ermöglicht am Ende die große Energieübertragung auf viele ATP-Moleküle und hält die Regeneration der Reaktionspartner aufrecht.",
+      "Anaerober Abbau in menschlichen Muskelzellen endet bei Milchsäure bzw. Lactat und setzt pro Glucose wesentlich weniger ATP frei. Er kann den vorhandenen Stoffwechsel vorübergehend stützen, wenn ATP schneller benötigt wird als Sauerstoff bereitgestellt wird.",
+      "Ausdauertraining verbessert Bereitstellung und Verarbeitung von Sauerstoff, sodass die aerobe Schwelle bei höherer Leistung erreicht wird. Die Systeme folgen aber nicht als klare Schalter; direktes ATP, aerobe Wege und anaerobe Beiträge überlappen in der Zeit."
+    ],
+    "example": "Bei einem 100-Meter-Sprint dominiert zunächst vorhandenes ATP, danach entstehen große Anteile anaerob. Beim ruhig gelaufenen 5-Kilometer-Lauf sorgt Kreislauf und Aerobie für den größeren Dauerbeitrag; die pro Glucose höhere ATP-Bilanz vermeidet rasche Lactatakkumulation.",
+    "takeaway": "Aerober Glucoseabbau liefert pro Glucose viel ATP und CO₂ plus Wasser; anaerobe Milchsäuregärung liefert schnell wenig ATP und Lactat, bevor Erschöpfung und Erholung begrenzen.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-aerob-anaerob"
+    ],
+    "quiz": {
+      "question": "Welche Aussage zum anaeroben Glucoseabbau ist richtig?",
+      "answer": "Er liefert pro Glucose wenig ATP, kann aber kurzfristig schnelle Energie bereitstellen und bildet Lactat.",
+      "wrong": [
+        "Er oxidiert Glucose vollständig zu Kohlenstoffdioxid und Wasser mit hoher ATP-Ausbeute.",
+        "Er arbeitet nur in Pflanzen und kann in menschlichen Muskelzellen nicht auftreten."
+      ],
+      "explanation": "Im menschlichen Muskel kann Lactatbildung ATP schneller stützen, ist energetisch aber deutlich weniger ergiebig als der aerobe Weg."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Belastungswege zeitlich zuordnen",
+      "instruction": "Ordne die Aussagen dem passenden Energiebeitrag einer Belastung zu.",
+      "categories": [
+        "ATP-Vorrat",
+        "anaerob",
+        "aerob",
+        "Trainingsanpassung"
+      ],
+      "entries": [
+        {
+          "text": "Für die ersten Sekunden steht eine kleine Menge direkt nutzbares ATP bereit.",
+          "target": 0,
+          "feedback": "Der Vorrat ist sehr schnell, aber schnell erschöpft."
+        },
+        {
+          "text": "Milchsäuregärung stützt hohe Leistung, wenn Sauerstoffversorgung nachhinkt.",
+          "target": 1,
+          "feedback": "Der Weg ist schnell und wenig ergiebig."
+        },
+        {
+          "text": "Bei längerer Belastung liefert vollständige Oxidation die meisten ATP-Moleküle.",
+          "target": 2,
+          "feedback": "Aerobe Prozesse sind langfristig effizient."
+        },
+        {
+          "text": "Mehr Kapillaren und Mitochondrien verschieben die Grenze zur Sauerstoffabhängigkeit.",
+          "target": 3,
+          "feedback": "Training verbessert Bereitstellung und Nutzung."
+        }
+      ],
+      "conclusion": "Die Energieversorgung überlagert direkte Vorräte und verschiedene Stoffwechselwege statt einen einzigen Schalter zu verwenden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche einen 30-Sekunden-Sprint mit einem 30-Minuten-Lauf hinsichtlich Sauerstoffbedarf, ATP-Ausbeute und Lactatbeitrag.",
+        "hints": [
+          "Was dominiert in hoher kurzer bzw. in niedriger langer Leistung?",
+          "Warum kann kein System allein alle Arbeit erklären?"
+        ],
+        "model": "Beim Sprint wird sofortiges ATP genutzt, anschließend steigt der schnelle anaerobe Anteil mit Lactat stark an; die ATP-Ausbeute pro Glucose bleibt gering und die Sauerstoffversorgung hinkt zunächst nach. Beim 30-Minuten-Lauf wird die Intensität an die Sauerstoffbereitstellung angepasst, sodass aerobe Zellatmung mit viel ATP aus CO₂/Wasserweg dominiert. Auch dort bestehen die Wege überlagert und der Beginn enthält direkte und anaerobe Anteile.",
+        "criteria": [
+          "Ich vergleiche Dauer und Intensität.",
+          "Ich ordne hohe ATP-Ausbeute dem aeroben und schnelle geringe Ausbeute dem anaeroben Weg zu.",
+          "Ich nenne die Überlappung der Versorgungssysteme."
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Sportlerinnen leisten gleiche Außenarbeit. Die trainierte hält sie länger mit niedrigerem Lactatanstieg durch. Erkläre mindestens drei biologische Anpassungen und eine Messgrenze.",
+        "hints": [
+          "Betrachte Herz, Kapillaren und Mitochondrien.",
+          "Wie kann Lactat allein Trainingszustand nur unvollständig anzeigen?"
+        ],
+        "model": "Ausdauertraining kann Schlagvolumen, Kapillardichte, Hämoglobintransport und mitochondriale Nutzung erhöhen. Dadurch wird Sauerstoff für die aerobe ATP-Bereitstellung früher und länger verfügbar, anaerobe Überschüsse bleiben geringer. Lactat hängt jedoch auch von Intensität, Ernährung, Tagesform und Messzeit ab; eine Einzelmessung beweist weder einen individuellen Trainingszustand noch den exakten Anteil eines Stoffwechselweges.",
+        "criteria": [
+          "Ich nenne drei strukturell oder funktionell passende Anpassungen.",
+          "Ich verbinde sie mit höherer aerober ATP-Bereitstellung.",
+          "Ich begrenze Lactat als isolierten Messwert."
+        ]
+      }
+    },
+    "lab": "atp"
+  }
+]

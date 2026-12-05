@@ -4,6 +4,7 @@
   "biologie-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "biologie-gymnasium-8": {"cellChecks": ["validate-migration"]},
   "biologie-gymnasium-9": {"cellChecks": ["validate-migration"]},
+  "biologie-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-realschule-10": {"cellChecks": ["validate-migration"]},
   "biologie-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "biologie-realschule-6": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},

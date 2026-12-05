@@ -1,0 +1,477 @@
+[
+  {
+    "id": "b10-erkenntnisweg",
+    "lb": 1,
+    "title": "Von der Beobachtung zur Hypothese",
+    "period": "B10 LB 1 · Forschen und bewerten",
+    "intro": "Eine Allergie nach dem Umziehen, weniger Heuschnupfen nach Regen oder schnelleres Muskelermüden beim Training: Wie wird aus einem Naturphänomen eine überprüfbare biologische Frage?",
+    "paragraphs": [
+      "Biologische Fragestellungen grenzen ein beobachtetes Phänomen sachlich ein. Eine gute Frage nennt die verglichenen Bedingungen, die untersuchte Wirkung und, wenn möglich, eine messbare Größe; sie fragt nicht nur, ob etwas besser oder schlechter ist.",
+      "Eine Hypothese ist eine begründete, vorläufige Antwort. Sie verknüpft eine unabhängige Variable, die du gezielt veränderst, mit einer abhängigen Variable, die du beobachtest oder misst, und muss im Versuch bestätigt oder widerlegt werden können.",
+      "Für einen fairen Vergleich bestimmst du vor dem Versuch Kontrollansatz, Konstanten, Wiederholungen und Messzeitpunkte. So erkennst du sowohl einen möglichen Zusammenhang als auch Streuung und Störgrößen."
+    ],
+    "example": "Aus „Pollen machen krank“ wird die Frage: „Wie unterscheidet sich die Zahl von Beschwerden je Stunde an einem regenfreien Tag gegenüber einem Regentag?“ Die Hypothese lautet: Nach längerem Regen sinkt die Zahl, weil weniger Pollen in der Luft schweben.",
+    "takeaway": "Eine testbare Hypothese verbindet unabhängige und abhängige Variable, lässt sich mit kontrollierbaren Daten prüfen und bleibt trotz fachlicher Begründung vorläufig.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-erkenntnisweg"
+    ],
+    "quiz": {
+      "question": "Welche Formulierung ist eine überprüfbare Hypothese?",
+      "answer": "Bei gleicher Arbeit sinkt die Pulsfrequenz schneller, wenn Personen regelmäßig ausdauertrainieren.",
+      "wrong": [
+        "Ausdauertraining ist grundsätzlich gesund und sollte von allen Menschen betrieben werden.",
+        "Ich beobachte eine Gruppe, in der manche Personen schneller atmen als andere."
+      ],
+      "explanation": "Die richtige Aussage verknüpft Trainingsstatus als unabhängige Variable mit der Pulsfrequenz als messbarer abhängiger Größe und lässt sich durch einen kontrollierten Vergleich prüfen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Einen Erkenntnisweg aufbauen",
+      "instruction": "Ordne die sechs Schritte vom Phänomen bis zur begrenzten Schlussfolgerung.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Ein Phänomen wird genau beobachtet und beschrieben.",
+          "target": 0,
+          "feedback": "Beobachtung steht vor Erklärung und Bewertung."
+        },
+        {
+          "text": "Eine präzise biologische Fragestellung wird abgeleitet.",
+          "target": 1,
+          "feedback": "Die Frage grenzt den Untersuchungsgegenstand ein."
+        },
+        {
+          "text": "Eine falsifizierbare Hypothese mit Variablen wird formuliert.",
+          "target": 2,
+          "feedback": "Die Vorhersage liefert den Bezugspunkt für Messungen."
+        },
+        {
+          "text": "Variable, Kontrolle, Konstanten und Wiederholungen werden geplant.",
+          "target": 3,
+          "feedback": "Der Versuchsplan muss Alternativerklärungen ausschließen."
+        },
+        {
+          "text": "Daten werden dokumentiert, ausgegeben und auf Fehler geprüft.",
+          "target": 4,
+          "feedback": "Erst nach der Durchführung folgt die Auswertung."
+        },
+        {
+          "text": "Die Hypothese wird gestützt oder verworfen und die Reichweite begrenzt.",
+          "target": 5,
+          "feedback": "Daten erlauben eine vorläufige, nie eine grenzenlose Aussage."
+        }
+      ],
+      "conclusion": "Der Erkenntnisweg macht die Schritte zwischen Beobachtung, Planung, Daten und Aussage nachprüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere zu der Beobachtung „Nach dem Sport schwitzen trainierte Personen früher als untrainierte“ eine präzise Fragestellung und eine Hypothese.",
+        "hints": [
+          "Benenne die Bedingung, die du vergleichst, und die messbare Zielgröße.",
+          "Setze die vorläufige Erklärung in eine Wenn-dann-Form."
+        ],
+        "model": "Fragestellung: Wie verändert sich die Zeit bis zum ersten sichtbaren Schweißfilm auf der Stirn bei gleicher Tretleistung von trainierten gegenüber untrainierten Personen? Hypothese: Trainierte Personen zeigen bei gleicher Leistung früher Schwitzen, weil ihre Temperaturregulation schneller reagiert. Als abhängige Variable messe ich die Zeit in Minuten unter gleichen Raum- und Belastungsbedingungen.",
+        "criteria": [
+          "Ich nenne eine messbare abhängige Variable.",
+          "Ich formuliere die Hypothese als vorläufigen Zusammenhang.",
+          "Ich kontrolliere mindestens zwei Bedingungen des Vergleichs."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe vermutet, dass Händewaschen vor dem Pausenbrot Erkältungen verhindert, und fragt nur Schülerinnen und Schüler, die zuletzt erkältet waren. Entwickle eine stärkere Untersuchung.",
+        "hints": [
+          "Welche Auswahl verzerrt die Daten und wie lässt sich ein Vergleich erweitern?",
+          "Welche Daten kannst du über Zeit erfassen, ohne Ursachen zu behaupten?"
+        ],
+        "model": "Die Befragung nur erkrankter Personen erfasst keinen Vergleich und kann Erinnerungsfehler verstärken. Ich dokumentiere bei zwei möglichst ähnlichen Klassen über einen definierten Zeitraum, wie oft Hände vor dem Essen gewaschen werden und wie viele krankheitsbedingte Fehltage auftreten. Ich erhebe weitere Einflüsse wie aktuelle Infektionswellen und unterscheide einen beobachteten Zusammenhang von einer bewiesenen Ursache.",
+        "criteria": [
+          "Ich erkenne die einseitige Stichprobe als Verzerrung.",
+          "Ich plane eine Vergleichsgruppe und einen festen Erhebungszeitraum.",
+          "Ich begrenze den Schluss auf den beobachteten Zusammenhang."
+        ]
+      }
+    },
+    "lab": "versuch",
+    "review": "Wiederholung aus B9 · Hypothesen, Variablen und Kontrollansätze"
+  },
+  {
+    "id": "b10-untersuchung-daten",
+    "lb": 1,
+    "title": "Untersuchungen dokumentieren und Daten deuten",
+    "period": "B10 LB 1 · Forschen und bewerten",
+    "intro": "Messwerte sind erst dann biologisch nutzbar, wenn du sie nachvollziehbar dokumentierst, darstellst und gegen Alternativerklärungen prüfst.",
+    "paragraphs": [
+      "Eine Untersuchung wird reproduzierbar, wenn Protokoll, Material, Bedingungen, Einheiten, Zeitpunkte und Fehler festgehalten werden. Digitale Tabellen helfen beim Ordnen, ersetzen aber nicht die Kontrolle der ursprünglichen Messung.",
+      "Bei mehreren Messungen erkennst du Trends durch Mittelwerte und Streuung. Der Mittelwert allein kann Unterschiede verdecken; daher werden Einzelwerte, Wiederholungen und auffällige Abweichungen mitgeführt.",
+      "Die Deutung vergleicht das Ergebnis mit Hypothese und Versuchsplan. Ein einzelner Extremwert, eine kleine Stichprobe oder eine nicht kontrollierte Reaktionsbedingung kann eine scheinbare Beziehung erzeugen oder ein reales Signal abschwächen."
+    ],
+    "example": "Drei Ansätze liefern 12, 14 und 15 ml Gas. Der Mittelwert beträgt 13,7 ml, die Werte liegen aber zwischen 12 und 15 ml. Zwei weitere Werte von 10 und 23 ml machen sichtbar, dass die Streuung größer wird; du prüfst Gefäßtemperatur und Dichtigkeit, statt nur den neuen Mittelwert zu berichten.",
+    "takeaway": "Dokumentiere Rohdaten, Einheiten und Bedingungen; beurteile Trends gemeinsam mit Streuung, Stichprobe und möglichen Fehlerquellen.",
+    "sourceIds": [
+      "lehrplan",
+      "bio9"
+    ],
+    "figures": [
+      "b10-untersuchung-daten"
+    ],
+    "quiz": {
+      "question": "Warum reicht ein Mittelwert allein selten für die Auswertung?",
+      "answer": "Er zeigt nicht, wie stark die Einzelwerte um den Mittelwert streuen.",
+      "wrong": [
+        "Er ersetzt alle Originalmessungen und macht das Protokoll unnötig.",
+        "Er beweist automatisch eine Ursache für den gemessenen Zusammenhang."
+      ],
+      "explanation": "Ein Mittelwert verdichtet Daten, aber die Streuung bleibt für die Beurteilung von Verlässlichkeit und möglichen Störgrößen wichtig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen aus einer Messreihe einordnen",
+      "instruction": "Ordne die vier Beobachtungen ihrer Rolle im Erkenntnisweg zu.",
+      "categories": [
+        "Rohdatum",
+        "Muster",
+        "Fehlerquelle",
+        "begrenzte Deutung"
+      ],
+      "entries": [
+        {
+          "text": "Bei 37 °C wurden in drei Messungen 18, 19 und 18 ml Gas notiert.",
+          "target": 0,
+          "feedback": "Das sind dokumentierte Einzelwerte mit Einheit und Bedingung."
+        },
+        {
+          "text": "Zwischen 25 °C und 37 °C steigt das Gasvolumen in allen Wiederholungen.",
+          "target": 1,
+          "feedback": "Die gleichgerichteten Reihen bilden ein Trendmuster."
+        },
+        {
+          "text": "Ein Ansatz stand neben der geöffneten Ofentür und wurde unbeabsichtigt wärmer.",
+          "target": 2,
+          "feedback": "Die Temperaturabweichung ist eine konkret benannte Störgröße."
+        },
+        {
+          "text": "Das Maximum gilt nur für den geprüften Temperaturbereich und diese Hefemenge.",
+          "target": 3,
+          "feedback": "Die Aussage begrenzt sich auf die Bedingungen der Untersuchung."
+        }
+      ],
+      "conclusion": "Rohdaten, Muster, Fehlerquellen und Aussagen müssen getrennt werden, bevor eine biologische Deutung gelingt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Tabelle enthält 16, 18 und 17 ml Gas bei 37 °C sowie 6, 7 und 6 ml bei 20 °C. Schreibe eine Datenauswertung mit Muster, Streuung und einer kontrollierten Aussage.",
+        "hints": [
+          "Vergleiche Mittelwerte und Spannweiten, nicht nur die höchste Zahl.",
+          "Nenne den Gültigkeitsbereich deiner Folgerung."
+        ],
+        "model": "Bei 37 °C beträgt der Mittelwert 17 ml mit einer Spannweite von 16 bis 18 ml; bei 20 °C beträgt er 6,3 ml mit 6 bis 7 ml. Die zwei Bereiche überschneiden sich nicht und die Streuung ist klein. Unter den eingesetzten Bedingungen erzeugt die Hefe bei 37 °C mehr Gas als bei 20 °C; für alle Temperaturen oder Hefestämme folgt daraus noch nichts.",
+        "criteria": [
+          "Ich berechne oder vergleiche die Mittelwerte korrekt.",
+          "Ich beziehe die Streuung in die Aussage ein.",
+          "Ich nenne Bedingungen, auf die sich das Ergebnis begrenzt."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Schulmessung sinkt der Ruhepuls über acht Wochen bei der Trainingsgruppe um durchschnittlich 6 Schläge, in der Vergleichsgruppe um 1 Schlag. Begründe, welche Daten noch fehlen, bevor du eine Trainingswirkung verkündest.",
+        "hints": [
+          "Welche Angaben verraten Gruppengröße und Streuung?",
+          "Welche Verhaltens- und Auswahlunterschiede könnten mitwirken?"
+        ],
+        "model": "Ich benötige Gruppengrößen, Einzelwerte, Streuung, Ausgangswerte und eine gleichartige Ausgangslage. Auch Schlaf, Krankheit, Messzeitpunkt und freiwillige Gruppenzuordnung könnten den Unterschied prägen. Die beobachtete Abnahme passt zu Training, aber eine kausale Aussage verlangt einen kontrollierten Plan und einen statistisch und biologisch begründeten Vergleich.",
+        "criteria": [
+          "Ich fordere Stichprobengröße und Streuung.",
+          "Ich nenne mindestens zwei Störgrößen.",
+          "Ich trenne beobachtete Änderung von belegter Ursache."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-modell-grenzen",
+    "lb": 1,
+    "title": "Mit Modellen denken und ihre Grenzen prüfen",
+    "period": "B10 LB 1 · Forschen und bewerten",
+    "intro": "Das Schlüssel-Schloss-Modell zeigt Enzymspezifität, aber es ist weder das Enzym selbst noch die einzige Erklärung seiner Form und Bewegung.",
+    "paragraphs": [
+      "Biologische Modelle vereinfachen Wirklichkeit, um Strukturen, Stoffwechsel oder Beziehungen sichtbar zu machen. Materielle Modelle sind greifbare Nachbildungen; ideelle Modelle nutzen Begriffe, Diagramme, Simulationen oder Analogien.",
+      "Ein Modell ist nützlich, wenn es für eine klar begrenzte Frage Vorhersagen ermöglicht. Dieselben Strukturen können verschiedene Modellgrenzen haben: Ein Schaubild kann Teilchen zeigen, aber Temperaturbewegung oder Wasserstoffbrücken auslassen.",
+      "Modelle entwickeln sich, wenn Daten den Vorhersagen widersprechen oder neue Merkmale sichtbar werden. Kritisches Arbeiten heißt deshalb nicht, ein vereinfachtes Modell abzulehnen, sondern seine Aussage, seine Grenze und eine mögliche Alternative genau zu nennen."
+    ],
+    "example": "Das einfache Schlüssel-Schloss-Modell erklärt, warum ein Enzym nur passend geformte Substrate bindet. Es macht aber nicht sichtbar, dass sich Enzym und Substrat beim Bindevorgang leicht verformen können. Das daraus weiterentwickelte Induced-Fit-Modell ergänzt die bewegliche Seite.",
+    "takeaway": "Jedes Modell beantwortet nur einen begrenzten Ausschnitt; prüfe seine Vorhersagen, nenne ausgelassene Eigenschaften und entwickle bei Bedarf ein alternatives Modell.",
+    "sourceIds": [
+      "lehrplan"
+    ],
+    "figures": [
+      "b10-modell-grenzen"
+    ],
+    "quiz": {
+      "question": "Was ist eine sinnvolle Kritik am Schlüssel-Schloss-Modell?",
+      "answer": "Es erklärt räumliche Passung gut, stellt die Beweglichkeit von Enzym und Substrat aber zu starr dar.",
+      "wrong": [
+        "Es enthält nur Formen und deshalb kann es niemals ein biologisches Prinzip erklären.",
+        "Es ist vollständig, sobald es ein Substrat genau in das aktive Zentrum zeichnet."
+      ],
+      "explanation": "Die Stärke des Modells ist die Passung; seine Grenze ist die fehlende Verformung und Dynamik während der Bindung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Modellaussagen richtig zuordnen",
+      "instruction": "Ordne die Aussagen den vier Schritten einer Modellprüfung zu.",
+      "categories": [
+        "Vereinfachung",
+        "Vorhersage",
+        "Datenprüfung",
+        "Weiterentwicklung"
+      ],
+      "entries": [
+        {
+          "text": "Das Kugelmodell zeigt zwei benachbarte Zellen, lässt aber alle Zellorganellen weg.",
+          "target": 0,
+          "feedback": "Ein Modell wählt für seine Frage nur einige Strukturen aus."
+        },
+        {
+          "text": "Erhöht sich die Substratkonzentration, erwartet das Modell zuerst mehr Reaktionen.",
+          "target": 1,
+          "feedback": "Die Vorhersage ist als messbarer Trend formuliert."
+        },
+        {
+          "text": "Ab einer hohen Konzentration steigt die beobachtete Rate trotz mehr Substrat nicht weiter.",
+          "target": 2,
+          "feedback": "Der Befund testet und begrenzt die lineare Vorhersage."
+        },
+        {
+          "text": "Ein Sättigungsmodell berücksichtigt nun die begrenzte Zahl aktiver Zentren.",
+          "target": 3,
+          "feedback": "Neue Daten führen zu einem erweiterten Modell."
+        }
+      ],
+      "conclusion": "Modellarbeit verbindet bewusste Vereinfachung, überprüfbare Vorhersage, Daten und Weiterentwicklung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Prüfe ein flaches Lungenmodell, das Sauerstoff nur als roten Punkt und die Lungenbläschen als Kreis zeigt. Nenne eine Stärke, zwei Grenzen und eine mögliche Erweiterung.",
+        "hints": [
+          "Welche Aussage zum Gasaustausch wird trotzdem sichtbar?",
+          "Welche Strukturen oder Umweltbedingungen fehlen?"
+        ],
+        "model": "Das Modell zeigt anschaulich, dass Sauerstoff aus dem Lungenraum in Richtung Blut gelangt und der Konzentrationsunterschied die Bewegung beeinflussen kann. Es bildet aber weder die große Oberfläche der vielen Lungenbläschen noch die Diffusionsstrecke und den Blutfluss ab. Eine Erweiterung könnte mehrere kleine Lungenbläschen, die Kapillarwand und unterschiedliche Sauerstoffkonzentrationen darstellen.",
+        "criteria": [
+          "Ich benenne eine konkrete Stärke des Modells.",
+          "Ich nenne mindestens zwei relevante fehlende Merkmale.",
+          "Ich formuliere eine Erweiterung mit biologischer Funktion."
+        ]
+      },
+      "2": {
+        "prompt": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur zu langsamere Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
+        "hints": [
+          "Welche Wirkung hat Temperatur unterhalb und oberhalb des Optimums?",
+          "Wie stellst du reversible Bewegungsenergie und irreversible Denaturierung dar?"
+        ],
+        "model": "Das Modell ergänzt eine Optimumskurve. Unterhalb des Optimums bewegen sich Teilchen bei steigender Temperatur schneller; oberhalb verliert das Protein seine räumliche Struktur und das aktive Zentrum passt nicht mehr zum Substrat. Die neue Darstellung trennt deshalb die RGT-Regel von Denaturierung und darf nicht unendlich steigende Aktivität behaupten.",
+        "criteria": [
+          "Ich trenne niedrige Temperatur von Proteinsschädigung.",
+          "Ich erkläre das Leistungsoptimum biologisch.",
+          "Ich beschreibe eine Vorhersage des erweiterten Modells."
+        ]
+      }
+    },
+    "lab": "enzyme"
+  },
+  {
+    "id": "b10-quellen-sprache",
+    "lb": 1,
+    "title": "Quellen prüfen und fachsprachlich kommunizieren",
+    "period": "B10 LB 1 · Forschen und bewerten",
+    "intro": "„Das Immunsystem wird gestoßen“ ist alltäglich verständlich, kann wissenschaftlich aber mehreres bedeuten. Fachsprache und belastbare Quellen machen Aussagen begrenzt und nachprüfbar.",
+    "paragraphs": [
+      "Alltagssprache verdichtet Erfahrungen, Fachsprache benennt dagegen eindeutige Strukturen oder Mechanismen. Beim Wechsel zwischen beiden musst du Bedeutungsverschiebungen vermeiden und Begriffe passend zur Zielgruppe erklären.",
+      "Bei einer digitalen oder gedruckten Quelle prüfst du Urheberschaft, fachliche Zuständigkeit, Veröffentlichungsdatum, Methode und erkennbare Interessen. Ein professionelles Layout oder viele Zugriffe ersetzen keinen Beleg.",
+      "Für eine Antwort wählst du nur Informationen aus, die zur Fragestellung passen, und kennzeichnest Unsicherheit. Für jüngere Lernende, Fachpublikum oder eine öffentliche Entscheidung verändern sich Beispiele und Detailtiefe, nicht aber die Kernaussage."
+    ],
+    "example": "Eine Quelle behauptet: „Impfung stärkt das Immunsystem für alle Krankheiten.“ Fachsprachlich genauer ist: Eine Impfung löst für bestimmte Antigene eine spezifische Immunantwort und Gedächtnisbildung aus. Diese Begrenzung verändert die allgemeine Werbeaussage in eine prüfbare Aussage.",
+    "takeaway": "Prüfe Herkunft, Methode, Datum und Adressat einer Quelle; übersetze Fachsprache adressatengerecht, ohne Wirkung oder Gültigkeit zu übertreiben.",
+    "sourceIds": [
+      "lehrplan",
+      "rki"
+    ],
+    "figures": [
+      "b10-quellen-sprache"
+    ],
+    "quiz": {
+      "question": "Welche Quelle ist für eine Frage nach der empfohlenen Schutzimpfung am belastbarsten?",
+      "answer": "Eine aktuelle Empfehlung der zuständigen deutschen Fachbehörde mit Begründung und Datum.",
+      "wrong": [
+        "Ein unbezeichneter Kommentar mit vielen zustimmenden Reaktionen.",
+        "Eine alte Produktseite, die pauschal alle Impfungen verspricht."
+      ],
+      "explanation": "Zuständigkeit, Aktualität und begründete Datenbasis machen die Aussage fachlich belastbarer als Reichweite oder Werbung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sprachliche Aussagen prüfen",
+      "instruction": "Ordne jede Aussage ihrer passenden Qualitätskategorie zu.",
+      "categories": [
+        "Alltagssprache",
+        "Fachsprache",
+        "werbliche Übertreibung",
+        "Quellenangabe"
+      ],
+      "entries": [
+        {
+          "text": "„Der Körper trainiert seine Abwehr.“",
+          "target": 0,
+          "feedback": "Die bildhafte Alltagssprache kann verständlich sein, bleibt aber mehrdeutig."
+        },
+        {
+          "text": "„Impfstoffantigene lösen eine spezifische Gedächtniszellbildung aus.“",
+          "target": 1,
+          "feedback": "Fachsprache benennt Zielstruktur und Mechanismus genauer."
+        },
+        {
+          "text": "„Dieses Präparat schützt dich garantiert vor jeder Infektion.“",
+          "target": 2,
+          "feedback": "Die absolute und pauschale Wirkung ist unbelegt."
+        },
+        {
+          "text": "„STIKO, Empfehlung vom 2026, abrufbar mit Begründung und Literatur.“",
+          "target": 3,
+          "feedback": "Die Angabe identifiziert Urheber, Datum und nachprüfbare Basis."
+        }
+      ],
+      "conclusion": "Präzise Sprache und transparente Quellenangaben machen biologische Kommunikation überprüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Übersetze die fachsprachliche Aussage „Spezifische Antikörper binden komplementär an ein Oberflächenantigen des Erregers“ adressatengerecht für eine Klasse 5, ohne wissenschaftlich falsche Bilder zu erzeugen.",
+        "hints": [
+          "Welches Bild kannst du für die Passung verwenden?",
+          "Nenne danach den Fachbegriff und die Grenze des Bildes."
+        ],
+        "model": "„Bestimmte Abwehrproteine erkennen eine besondere Oberfläche eines Erregers und können sich passend daran binden, ähnlich wie zwei genau zusammengehörige Formen.“ Das Bild hilft beim Verstehen der Spezifität. Fachsprachlich heißen die passenden Proteine Antikörper, die erkannte Struktur Antigen; Antikörper sind nicht als mechanische Schlösser vorhanden und die Immunantwort umfasst mehr als nur Bindung.",
+        "criteria": [
+          "Ich übersetze die Passung verständlich.",
+          "Ich nenne Antigen und Antikörper fachsprachlich.",
+          "Ich markiere die Grenze des Bildes."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Artikel über Antibiotika hat keinen Namen, kein Datum und nur Testimonials, verweist aber auf „Wissenschaft“. Entscheide, ob du ihn für eine Facharbeit nutzt, und nenne eine bessere Recherchefolge.",
+        "hints": [
+          "Welche Minimalangaben braucht eine nutzbare Quelle?",
+          "Wie gelangst du von einer Suchmaschine zu Primär- oder Fachinformationen?"
+        ],
+        "model": "Die Quelle ist für eine wissenschaftliche Aussage unbrauchbar, weil Urheber, Datum, Daten und Methode fehlen und Einzelerfahrungen keine allgemeine Wirkung belegen. Ich beginne mit einer fachlichen Suchplattform oder Fachbehörde, prüfe dort Autor, Originalstudie und Aktualität, lese die Methoden und suche nach übereinstimmenden Quellen mit möglichen Gegenpositionen. Der verwendete Satz wird mit einer eindeutigen Fundstelle und Datum belegt.",
+        "criteria": [
+          "Ich begründe die Ablehnung anhand fehlender Prüfmerkmale.",
+          "Ich nenne eine nachvollziehbare Recherche- und Prüfungskette.",
+          "Ich dokumentiere die spätere Fundstelle eindeutig."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-gesundheit-entscheiden",
+    "lb": 1,
+    "title": "Gesundheitsentscheidungen systematisch begründen",
+    "period": "B10 LB 1 · Forschen und bewerten",
+    "intro": "Biologisches Wissen wird im Alltag erst dann handlungsleitend, wenn Risiken, Nutzen, individuelle Lage und gesellschaftliche Folgen gemeinsam abgewogen werden.",
+    "paragraphs": [
+      "Eine begründete Handlungsoption beginnt mit der biologischen Situation und einer begrenzten Frage. Danach werden Kriterien gesammelt, priorisiert und mit fachlichen Belegen und Unsicherheiten geprüft.",
+      "Pro- und Kontra-Argumente werden nicht addiert, als wären alle gleich wichtig. Wirksamkeit, schwere Folgen, Betroffenheit, Machbarkeit, Nebenwirkungen, Chancengleichheit und Solidarität können je nach Fall unterschiedlich gewichtet werden.",
+      "Ein Urteil formuliert eine vorläufige Entscheidung und Bedingungen, unter denen sie überprüft oder geändert wird. Maßnahmen wie Impfung, Hygiene oder Bewegungsangebote betreffen sowohl die eigene Gesundheit als auch andere Menschen."
+    ],
+    "example": "Bei einer bevorstehenden schulischen Veranstaltung kann die Handlungsoption „bei Erkältungssymptomen zu Hause bleiben und fachlich beraten lassen“ durch Ansteckungsrisiko, Erholung und Belastung begründet werden. Das Kriterium „Schutz anderer“ wird höher gewichtet als eine kurzfristig verpasste Übung, eine spätere Lageänderung wird aber erneut geprüft.",
+    "takeaway": "Entscheide mit benannten, priorisierten Kriterien, belege die fachlichen Annahmen und formuliere, wann du eine Gesundheitsentscheidung überprüfen würdest.",
+    "sourceIds": [
+      "lehrplan",
+      "rki",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-gesundheit-entscheiden"
+    ],
+    "quiz": {
+      "question": "Welche Aussage gehört in eine begründete Gesundheitsentscheidung?",
+      "answer": "Die gewählte Option wird an priorisierten Kriterien geprüft und später bei veränderter Lage neu bewertet.",
+      "wrong": [
+        "Die Alternative mit den meisten Stimmen ist biologisch immer die richtige.",
+        "Eine Maßnahme ist gut, wenn mindestens ein kurzfristiger Vorteil genannt werden kann."
+      ],
+      "explanation": "Eine systematische Entscheidung benennt Kriterien, Belege, abgewogene Folgen und Bedingungen für eine erneute Prüfung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bausteine eines Urteils ordnen",
+      "instruction": "Ordne Aussagen dem passenden Schritt der systematischen Entscheidungsfindung zu.",
+      "categories": [
+        "Sachlage",
+        "Kriterium",
+        "Abwägung",
+        "Reflexion"
+      ],
+      "entries": [
+        {
+          "text": "Daten zeigen, dass die Atemwegsinfektion über Tröpfchen und Aerosole übertragen werden kann.",
+          "target": 0,
+          "feedback": "Die Aussage beschreibt die biologische Sachlage."
+        },
+        {
+          "text": "Schutz gefährdeter Personen soll höher gewichtet werden als geringe Bequemlichkeit.",
+          "target": 1,
+          "feedback": "Hier wird ein normatives Entscheidungskriterium priorisiert."
+        },
+        {
+          "text": "Ein Abstandskonzept senkt Kontakte, erschwert aber die Gruppenarbeit deutlich.",
+          "target": 2,
+          "feedback": "Nutzen und praktische Folge werden gegeneinander abgewogen."
+        },
+        {
+          "text": "Bei veränderten Empfehlungen wird die Maßnahme in einer Woche erneut geprüft.",
+          "target": 3,
+          "feedback": "Die Entscheidung enthält ausdrücklich einen Überprüfungspunkt."
+        }
+      ],
+      "conclusion": "Ein verantwortliches Urteil trennt biologische Sachlage, Werte, Abwägung und Überprüfung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "In einer Klasse wünscht die Mehrheit einen geschlossenen Raum, obwohl mehrere empfindliche Personen unter Atemwegsinfekten leiden. Formuliere eine Handlungsoption mit mindestens drei priorisierten Kriterien.",
+        "hints": [
+          "Unterscheide biologischen Übertragungsweg, persönliche Belastung und Gemeinschaftsfolgen.",
+          "Formuliere keinen pauschalen Vorwurf gegen Personen."
+        ],
+        "model": "Ich schlage eine Lüftungs- und Abstandslösung plus freiwillige alternative Aufstellung vor und bespreche sie mit allen. Als Kriterien priorisiere ich Schutz stark gefährdeter Personen, Wirksamkeit gegen Aerosole und Teilhabemöglichkeiten. Die Option wird nach der Empfehlungslage und dem tatsächlichen Raumangebot angepasst; bei Fieber oder deutlichen Symptomen wird fachlich beraten, ob eine Heimregelung nötig ist.",
+        "criteria": [
+          "Ich benenne mindestens drei relevante und priorisierte Kriterien.",
+          "Ich verbinde die Option mit einer biologischen Übertragungsannahme.",
+          "Ich plane Anpassung und faire Beteiligung."
+        ]
+      },
+      "2": {
+        "prompt": "Eine influencerbasierte Kampagne fordert „maximal viele Vitamine“ und beschreibt jede Dosis als Schutz. Entwickle aus der öffentlichen Aussage ein geprüftes Urteil.",
+        "hints": [
+          "Welche Dosis, welcher Nährstoff und welcher nachweisbare Mangel sind genannt?",
+          "Wie unterscheiden sich Mangelausgleich, Normalbedarf und mögliche Schädigung?"
+        ],
+        "model": "Die Aussage ist zu pauschal, weil Vitaminart, Bedarf, Ausgangslage und Dosis fehlen. Bei einem nachgewiesenen Mangel kann gezielte Zufuhr sinnvoll sein; oberhalb des Bedarfs entsteht kein proportional größerer Schutz und hohe Dosen können bei einzelnen Vitaminen schaden. Ich orientiere die Entscheidung an einer qualifizierten Ernährungsberatung und belastbaren Empfehlungen statt an pauschaler Werbung und prüfe bei Beschwerden medizinisch.",
+        "criteria": [
+          "Ich begrenze die Wirkung auf konkreten Nährstoff, Bedarf und Situation.",
+          "Ich nenne eine mögliche Grenze oder Nebenwirkung hoher Dosen.",
+          "Ich stütze die Option auf fachliche Beratung und belastbare Daten."
+        ]
+      }
+    }
+  }
+]

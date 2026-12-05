@@ -1,0 +1,14 @@
+import type { Lesson, Source, Stage } from "../model/types";
+import s1 from "./lessons-s1.json";
+import s2 from "./lessons-s2.json";
+import s3 from "./lessons-s3.json";
+import s4 from "./lessons-s4.json";
+import outline from "./outline.json";
+
+/** One file per Lernbereich, in learning-path order. */
+export const LESSONS: Lesson[] = [...s1, ...s2, ...s3, ...s4] as Lesson[];
+export const CORE_LESSONS = LESSONS;
+export const STAGES: Stage[] = outline.stages;
+export const SOURCES: Source[] = outline.sources;
+export const CURRICULUM_URL = SOURCES[0].url;
+export const findLesson = (id: string) => LESSONS.find((lesson) => lesson.id === id);
