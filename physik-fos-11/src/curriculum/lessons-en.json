@@ -1,0 +1,888 @@
+[
+  {
+    "id": "en-energieformen",
+    "stages": {
+      "T": "en",
+      "ABU": "en"
+    },
+    "title": "Mechanische Energieformen und Umwandlungen",
+    "period": "Ph11 LB 3 (T) · Ph11 LB 4 (ABU): Energie und Arbeit",
+    "intro": "Energie wechselt ihre Form, nicht ihre Menge.",
+    "paragraphs": [
+      "Ein Körper kann gleichzeitig mehrere Formen von Energie besitzen: die kinetische Energie (Bewegungsenergie) E_kin = ½ · m · v², die Lageenergie (potenzielle Energie der Erdanziehung) E_pot = m · g · h und die Spannenergie (potenzielle Energie der Elastizität) E_spann = ½ · D · x². Die Summe dieser drei Formen nennt man die mechanische Energie. Welche Form überwiegt, hängt von der Bewegung ab: Ein rollender Ball hat kinetische Energie und Lageenergie, eine gespannte Feder nur Spannenergie.",
+      "Bei jeder Umwandlung bleibt die Energie erhalten, nur ihre Form ändert sich: Eine Kugel, die einen Hang hinunterrollt, wandelt Lageenergie in kinetische Energie, beim Aufprall wird aus kinetischer Energie innere Energie (Wärme). Umgekehrt speichert eine gespannte Feder die ihr zugeführte Arbeit als Spannenergie und gibt sie beim Entspannen wieder ab. Für die grafische Darstellung eignet sich ein Balkendiagramm: Jede Form bekommt einen eigenen Balken, seine Länge steht für den Energieanteil.",
+      "Beispiel: Eine Kugel mit m = 0,5 kg rollt aus 6 m Höhe reibungsarm los und erreicht unten v = 10 m/s. Die Lageenergie oben ist E_pot = 0,5 kg · 9,81 m/s² · 6 m = 29,43 J, die kinetische Energie unten E_kin = ½ · 0,5 kg · (10 m/s)² = 25 J. Die Differenz von 4,43 J ist Reibungsarbeit und wurde in Wärme umgesetzt.",
+      "Achtung Fachsprache: Im Alltag sagt man \"der Ball verbraucht Energie\" oder \"die Maschine hat viel Energie\". Physikalisch korrekt ist: Energie wird nicht verbraucht, sondern umgewandelt und übertragen. Arbeitsvermögen nennt man die Form, die eine Maschine abgeben kann, Energie das, was sie umwandelt. Diese saubere Unterscheidung wird in der Prüfung verlangt."
+    ],
+    "takeaway": "Energie wird nicht verbraucht, sondern umgewandelt: kinetische Energie, Lageenergie und Spannenergie sind die mechanischen Formen.",
+    "formulas": [
+      "E_kin = ½ · m · v²",
+      "E_pot = m · g · h",
+      "E_spann = ½ · D · x²",
+      "E_ges = E_kin + E_pot + E_spann"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-kinetic",
+      "cp-potential"
+    ],
+    "quiz": {
+      "question": "Ein Ball rollt einen Hang hinunter und rollt danach auf ebener Strecke weiter. Wohin geht die Energie, die er oben hatte?",
+      "answer": "Sie wird beim Hinunterrollen in kinetische Energie umgewandelt und geht anschließend durch Reibung als Wärmeenergie in die Umgebung.",
+      "wrong": [
+        "Sie wird beim Rollen verbraucht und ist danach nicht mehr da.",
+        "Sie bleibt als Lageenergie im Ball gespeichert, unabhängig vom Weg."
+      ],
+      "explanation": "Energie bleibt erhalten, sie wechselt nur die Form. Auf der waagerechten Strecke wird die kinetische Energie durch Reibung in Wärmeenergie umgewandelt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Energieform entsteht?",
+      "instruction": "Ordne jedem Vorgang die Energieform zu, in die die Energie dort übergeht.",
+      "categories": [
+        "kinetische Energie",
+        "Lageenergie",
+        "Spannenergie",
+        "Wärmeenergie"
+      ],
+      "entries": [
+        {
+          "text": "Ein liegengebliebener Ball rollt die Rampe hinunter und wird dabei schneller.",
+          "target": 0,
+          "feedback": "Der Ball wird schneller, also wächst seine kinetische Energie."
+        },
+        {
+          "text": "Ein Hantel wird über den Kopf gehoben.",
+          "target": 1,
+          "feedback": "Beim Heben steigt die Höhe, damit wächst die Lageenergie."
+        },
+        {
+          "text": "Ein Gummizug wird zurückgezogen und gehalten.",
+          "target": 2,
+          "feedback": "Der verformte Gummizug speichert die Arbeit als Spannenergie."
+        },
+        {
+          "text": "Ein Rad wird abgebremst, die Reifen werden warm.",
+          "target": 3,
+          "feedback": "Die kinetische Energie wird in Wärmeenergie umgewandelt."
+        },
+        {
+          "text": "Ein Wurfball steigt steil hoch und wird dabei langsamer.",
+          "target": 1,
+          "feedback": "Beim Steigen nimmt die Geschwindigkeit ab, die Höhe und damit die Lageenergie nehmen zu."
+        },
+        {
+          "text": "Ein Block rutscht unter einer Palette weg und fällt zu Boden.",
+          "target": 0,
+          "feedback": "Der fallende Block wird schneller, seine kinetische Energie wächst."
+        }
+      ],
+      "conclusion": "Merke dir die vier Formen. Die Fachsprache verlangt die Formel, die Alltagssprache sagt nur Kraft oder Energie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Kugel mit m = 0,6 kg liegt 4 m über dem Boden und wird losgelassen. Berechne die Lageenergie und die Geschwindigkeit, mit der sie auftrifft (ohne Luftwiderstand).",
+        "hints": [
+          "E_pot = m · g · h",
+          "Aus E_pot = E_kin = ½ · m · v² folgt v = √(2 · g · h)"
+        ],
+        "model": "E_pot = 0,6 kg · 9,81 m/s² · 4 m = 23,5 J. Beim freien Fall wird die Lageenergie vollständig in kinetische Energie umgewandelt: 23,5 J = ½ · 0,6 kg · v², also v = √(2 · 23,5 J / 0,6 kg) = √(78,48 m²/s²) ≈ 8,86 m/s.",
+        "criteria": [
+          "Lageenergie mit m · g · h und der Einheit J berechnet",
+          "Energiegleichsetzung E_pot = E_kin genutzt",
+          "Geschwindigkeit als 8,86 m/s angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Elektroauto mit m = 1000 kg fährt 50 m bergauf auf 6 m Höhe und verliert dabei 25 % der Energie durch Luft- und Rollwiderstand. Berechne die Geschwindigkeit am Ende der Steigung (Start aus Ruhe) und die verlorene Energie.",
+        "hints": [
+          "E_pot = m · g · h",
+          "Die verlorene Energie ist ein Anteil der Lageenergie, der Rest wird kinetische Energie"
+        ],
+        "model": "Die Lageenergie beträgt E_pot = 1000 kg · 9,81 m/s² · 6 m = 58 860 J. Davon gehen 25 % verloren, das sind 14 715 J, übrig bleiben 44 145 J. Aus E_kin = 44 145 J folgt v = √(2 · 44 145 J / 1000 kg) = √(88,29 m²/s²) ≈ 9,40 m/s.",
+        "criteria": [
+          "Lageenergie mit m · g · h berechnet",
+          "Energieverlust als Anteil der Lageenergie abgezogen",
+          "Endgeschwindigkeit über E_kin = ½ · m · v² bestimmt"
+        ]
+      }
+    },
+    "model": "energieformen",
+    "calculation": "energieformen"
+  },
+  {
+    "id": "en-arbeit",
+    "stages": {
+      "T": "en",
+      "ABU": "en"
+    },
+    "title": "Arbeit als Energieübertrag",
+    "period": "Ph11 LB 3 (T) · Ph11 LB 4 (ABU): Energie und Arbeit",
+    "intro": "Arbeit misst, wie viel Energie ein Körper verliert oder gewinnt.",
+    "paragraphs": [
+      "Physikalische Arbeit ist das Skalarprodukt von Kraft- und Wegvektor: W = F · s · cos φ. φ ist der Winkel zwischen der Kraft und der Richtung des Weges. Nur die Kraftkomponente in Wegrichtung zählt: Zieht man einen Wagen schräg, beschleunigt ihn nur der Anteil F · cos φ, der Rest drückt ihn in die Senkrechte. Für die äußeren Kräfte am System gilt der Zusammenhang W = ΔE: Die Arbeit äußerer Kräfte ist gleich der Änderung der Energie des Systems.",
+      "Nach dem Zweck unterscheidet man vier Arten: Die Hubarbeit W_Hub = m · g · h hebt einen Körper und erhöht seine Lageenergie. Die Beschleunigungsarbeit erhöht die kinetische Energie. Die Spannarbeit verformt eine Feder und erhöht die Spannenergie. Die Reibungsarbeit ist negativ, sie bremst den Körper und nimmt Energie als Wärme heraus. Alle vier Arten folgen derselben Beziehung W = ΔE.",
+      "Beispiel: Ein Kran hebt eine Palette mit m = 800 kg um h = 3,5 m. Die Hubarbeit beträgt W = 800 kg · 9,81 m/s² · 3,5 m = 27 468 J, also rund 27,5 kJ. Diese Arbeit muss die Kranwinde aufbringen; die Reibung im Seil kommt zusätzlich dazu.",
+      "Im Alltag wird \"Arbeit\" anders gebraucht: \"Ich habe viel Arbeit\" meint Mühe, physikalisch ist damit die verrichtete Arbeit gemeint. Wichtig für die Prüfung: Die Arbeit ist eine skalare Größe mit der Einheit Joule, sie hat keine Richtung. 1 J ist die Arbeit von 1 Newton über 1 Meter."
+    ],
+    "takeaway": "W = F · s · cos φ ist die von äußeren Kräften übertragene Energie; sie ist gleich der Änderung der Energie des Systems.",
+    "formulas": [
+      "W = F · s · cos φ",
+      "W = ΔE",
+      "W_Hub = m · g · h",
+      "W_Beschl = ½ · m · v²",
+      "W_Spann = ½ · D · x²",
+      "W_Reib = −μ · F_N · s"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-work",
+      "cp-kinetic"
+    ],
+    "quiz": {
+      "question": "Ein Sportler schiebt eine Kiste mit 300 N über 5 m, dabei wirkt die Reibung mit 100 N. Welche Arbeit leistet er für die Kiste?",
+      "answer": "1000 J: Nur die resultierende Kraft von 200 N verändert den Bewegungszustand, also W = 200 N · 5 m = 1000 J.",
+      "wrong": [
+        "1500 J: Die Kraft des Sportlers wird mit dem Weg multipliziert.",
+        "0 J: Die Kraft des Sportlers und die Reibung heben sich auf."
+      ],
+      "explanation": "Für die Beschleunigung zählt die resultierende Kraft. Die Arbeit des Sportlers von 1500 J wird teilweise als Reibungsarbeit von 500 J wieder abgegeben, übrig bleiben 1000 J."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wohin geht die Arbeit?",
+      "instruction": "Ordne jedem Vorgang zu, welche Energieform durch die Arbeit vergrößert wird oder wohin die Arbeit verloren geht.",
+      "categories": [
+        "kinetische Energie",
+        "Lageenergie",
+        "Spannenergie",
+        "Wärmeenergie"
+      ],
+      "entries": [
+        {
+          "text": "Ein Fahrzeug wird auf einer geraden Strecke vom Stand auf 50 km/h beschleunigt.",
+          "target": 0,
+          "feedback": "Beim Beschleunigen wächst die Geschwindigkeit, also die kinetische Energie."
+        },
+        {
+          "text": "Ein Kran hebt eine Palette um 8 m an.",
+          "target": 1,
+          "feedback": "Die Hubarbeit wird als Lageenergie gespeichert."
+        },
+        {
+          "text": "Ein Springseil wird straff gezogen und gehalten.",
+          "target": 2,
+          "feedback": "Die Spannarbeit steckt als Spannenergie im Seil."
+        },
+        {
+          "text": "Ein Reifen wird auf der Straße abgebremst, das Gummi wird warm.",
+          "target": 3,
+          "feedback": "Die Reibungsarbeit ist negativ, die Energie geht als Wärme in den Reifen."
+        },
+        {
+          "text": "Ein Ball wird von der Wand abgestoßen und fliegt schneller zurück.",
+          "target": 0,
+          "feedback": "Während des Stoßes nimmt die kinetische Energie des Balls zu."
+        },
+        {
+          "text": "Eine Kiste wird über eine raue Rampe gezogen; sie bleibt gleich schnell, die Rollen werden warm.",
+          "target": 3,
+          "feedback": "Die Zugarbeit ist genau so groß wie die Reibungsarbeit, die Bilanz endet als Wärme."
+        }
+      ],
+      "conclusion": "Jede Arbeit landet in genau einer Energieform. Was als Wärme verloren geht, ist keine verschwendete Arbeit, sondern eine Umwandlung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kran hebt 600 kg auf 2,5 m Höhe. Berechne die Hubarbeit und sage, welche Energieform dabei zunimmt.",
+        "hints": [
+          "W_Hub = m · g · h",
+          "Die Hubarbeit wird als Lageenergie gespeichert"
+        ],
+        "model": "W_Hub = 600 kg · 9,81 m/s² · 2,5 m = 14 715 J, also 14,7 kJ. Die Lageenergie der Last steigt um diesen Betrag; die Winde muss zusätzlich die Reibung im Seil überwinden.",
+        "criteria": [
+          "Hubarbeit mit m · g · h und der Einheit J berechnet",
+          "Zunahme der Lageenergie benannt",
+          "Ergebnis als 14,7 kJ angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kugel mit m = 2 kg wird horizontal mit 8 m/s abgeschossen und gleitet 4 m über eine raue Oberfläche mit μ = 0,25. Berechne die anfängliche kinetische Energie, die Reibungsarbeit und die Geschwindigkeit am Ende.",
+        "hints": [
+          "F_Reib = μ · m · g",
+          "Aus E_kin,Ende = E_kin,Anfang + W_Reib folgt v = √(2 · E_kin,Ende / m)"
+        ],
+        "model": "Die Reibungskraft ist F_Reib = 0,25 · 2 kg · 9,81 m/s² = 4,905 N, die Reibungsarbeit also W_Reib = −4,905 N · 4 m = −19,62 J. Anfangs ist E_kin = ½ · 2 kg · (8 m/s)² = 64 J, am Ende bleiben 64 J − 19,62 J = 44,38 J. Daraus folgt v = √(2 · 44,38 J / 2 kg) = √(44,38 m²/s²) ≈ 6,66 m/s.",
+        "criteria": [
+          "Reibungskraft und Reibungsarbeit mit Vorzeichen berechnet",
+          "Energiebilanz E_kin,Anfang + W_Reib aufgestellt",
+          "Endgeschwindigkeit als 6,66 m/s angegeben"
+        ]
+      }
+    },
+    "model": "arbeit",
+    "calculation": "arbeit"
+  },
+  {
+    "id": "en-flaeche",
+    "stages": {
+      "T": "en",
+      "ABU": "en"
+    },
+    "title": "Arbeit als Fläche im Weg-Kraft-Diagramm",
+    "period": "Ph11 LB 3 (T) · Ph11 LB 4 (ABU): Energie und Arbeit",
+    "intro": "Im Weg-Kraft-Diagramm ist die Arbeit die Fläche unter dem Graphen.",
+    "paragraphs": [
+      "Trägt man die Kraft F gegen den Weg x auf, so ist die verrichtete Arbeit der Flächeninhalt unter dem Graphen. Bei konstanter Kraft ist das ein Rechteck mit der Höhe F und der Breite s: W = F · s. Der Vorteil dieser Darstellung: Sie funktioniert auch dann, wenn die Kraft nicht konstant ist. Wächst die Kraft linear von null auf F_H, entsteht ein Dreieck mit der Fläche ½ · F_H · s.",
+      "Zwei Fälle aus dem Unterricht: Beim Spannen einer Feder wächst die Federkraft mit der Auslenkung, F(x) = D · x. Die Fläche unter der Geraden ist ein Dreieck mit der Fläche W = ½ · D · x², das zugleich die Spannenergie ist. Beim Beschleunigen eines Fahrzeugs muss die Antriebskraft neben der Trägheitskraft auch den Luftwiderstand überwinden; dieser wächst mit dem Quadrat der Geschwindigkeit, sodass die Antriebskraft auf dem Weg zunimmt. Die Fläche unter diesem Graphen ist ein Trapez.",
+      "Beispiel: Ein Wagen mit m = 1200 kg wird aus dem Stand mit a = 1,5 m/s² über s = 100 m beschleunigt, der Luftwiderstand folgt F_L = k · v² mit k = 1,5 N·s²/m². Am Ende gilt v² = 2 · a · s = 300 m²/s², also F_L = 450 N. Die Antriebskraft steigt linear von 1800 N auf 2250 N; die Fläche unter dem Graphen ist ein Trapez: W = (1800 N + 2250 N) / 2 · 100 m = 202 500 J. Diese Arbeit verteilt sich auf 180 000 J kinetische Energie und 22 500 J Reibungsarbeit.",
+      "Zum Vergleich die Feder: Eine Feder mit D = 200 N/m wird um x = 0,4 m zusammengedrückt. Die Kraft steigt linear auf F = D · x = 80 N, die Fläche ist ein Dreieck: W = ½ · 200 N/m · (0,4 m)² = 16 J. Dieselbe Fläche ist die gespeicherte Spannenergie."
+    ],
+    "takeaway": "Die Arbeit ist der Flächeninhalt unter dem Graphen im Weg-Kraft-Diagramm: Rechteck bei konstanter Kraft, Dreieck bei linear ansteigender Kraft, Trapez bei zunehmender Antriebskraft.",
+    "formulas": [
+      "W = Flächeninhalt unter F(x) im Weg-Kraft-Diagramm",
+      "W = F · s (konstante Kraft)",
+      "W = ½ · D · x² (Feder)",
+      "W = ΔE_kin + W_Reib (Fahrzeug)"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-work",
+      "cp-conservative"
+    ],
+    "quiz": {
+      "question": "Warum ist die Arbeit beim Spannen einer Feder nur halb so groß wie bei einer konstanten Kraft mit demselben Endwert?",
+      "answer": "Weil die Federkraft erst am Ende den Höchstwert erreicht und vorher kleiner ist: Die Fläche unter dem Graphen ist ein Dreieck und damit halb so groß wie das Rechteck.",
+      "wrong": [
+        "Weil die Feder nur auf der halben Strecke wirkt.",
+        "Weil die Spannenergie nach dem Spannen wieder halb so groß ist."
+      ],
+      "explanation": "Entscheidend ist der Verlauf der Kraft, nicht ihr Endwert. Beim Spannen ist die mittlere Kraft D · x / 2, und mit ihr ergibt sich W = ½ · D · x²."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Fläche entsteht?",
+      "instruction": "Ordne die Vorgänge der Form der Fläche zu, die im Weg-Kraft-Diagramm entsteht.",
+      "categories": [
+        "Rechteck (Kraft konstant)",
+        "Dreieck (Kraft steigt linear von null)",
+        "Trapez (Kraft steigt von einem Wert an)",
+        "Fläche unter fallender Kraft"
+      ],
+      "entries": [
+        {
+          "text": "Eine Kiste wird mit konstanter Kraft über eine Rampe gezogen.",
+          "target": 0,
+          "feedback": "Die Kraft ist überall gleich, die Fläche ist ein Rechteck."
+        },
+        {
+          "text": "Eine Feder wird gleichmäßig aufgezogen, die Kraft steigt linear an.",
+          "target": 1,
+          "feedback": "F(x) = D · x startet bei null, die Fläche ist ein Dreieck."
+        },
+        {
+          "text": "Ein Fahrzeug beschleunigt, die Antriebskraft muss den wachsenden Luftwiderstand ausgleichen.",
+          "target": 2,
+          "feedback": "Die Antriebskraft beginnt nicht bei null und steigt linear, es entsteht ein Trapez."
+        },
+        {
+          "text": "Ein Kran hebt eine Last mit gleichbleibender Geschwindigkeit.",
+          "target": 0,
+          "feedback": "Die Hubkraft ist konstant, die Fläche ist ein Rechteck."
+        },
+        {
+          "text": "Ein Körper gleitet eine Rampe hinunter, die Hangkraft nimmt gleichmäßig ab.",
+          "target": 3,
+          "feedback": "Die Kraft sinkt linear, die Fläche liegt unter einer fallenden Geraden."
+        }
+      ],
+      "conclusion": "Die Form der Kraftkurve entscheidet über die Form der Fläche. Rechne immer über die mittlere Kraft, nicht über den Endwert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Feder mit D = 150 N/m wird um 0,3 m zusammengedrückt. Berechne die verrichtete Arbeit am Weg-Kraft-Diagramm und die dabei gespeicherte Spannenergie.",
+        "hints": [
+          "F(x) = D · x",
+          "Die Fläche unter der Geraden ist ein Dreieck: ½ · D · x²"
+        ],
+        "model": "Die Federkraft steigt linear von 0 N auf F = D · x = 45 N. Die Fläche unter dem Graphen ist das Dreieck W = ½ · 150 N/m · (0,3 m)² = 6,75 J. Dieselbe Arbeit steckt anschließend als Spannenergie in der Feder.",
+        "criteria": [
+          "Kraftverlauf F(x) = D · x benannt",
+          "Fläche als Dreieck berechnet",
+          "Ergebnis 6,75 J angegeben und mit der Spannenergie gleichgesetzt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fahrzeug mit m = 1400 kg beschleunigt aus dem Stand über s = 120 m mit der konstanten Nettobeschleunigung a = 1,2 m/s². Der Luftwiderstand ist F_L = k · v² mit k = 1,2 N·s²/m². Bestimme die Arbeit der Antriebskraft als Trapezfläche und gib an, wie viel davon kinetische Energie wird und wie viel Reibungsarbeit ist.",
+        "hints": [
+          "Aus v² = 2 · a · s folgt die Endgeschwindigkeit",
+          "Die Antriebskraft ist linear: F_A(x) = m · a + 2 · k · a · x"
+        ],
+        "model": "Am Ende gilt v² = 2 · 1,2 m/s² · 120 m = 288 m²/s², also F_L = 1,2 N·s²/m² · 288 m²/s² = 345,6 N. Die Antriebskraft steigt linear von m · a = 1680 N auf 1680 N + 345,6 N = 2025,6 N. Die Fläche ist das Trapez: W = (1680 N + 2025,6 N) / 2 · 120 m = 222 336 J. Davon sind 201 600 J kinetische Energie (½ · m · v²) und 20 736 J Reibungsarbeit.",
+        "criteria": [
+          "Endgeschwindigkeit über v² = 2 · a · s bestimmt",
+          "Trapezfläche mit den beiden Randkräften berechnet",
+          "Aufteilung in kinetische Energie und Reibungsarbeit angegeben"
+        ]
+      }
+    },
+    "model": "xf",
+    "calculation": "xf"
+  },
+  {
+    "id": "en-erhaltung",
+    "stages": {
+      "T": "en",
+      "ABU": "en"
+    },
+    "title": "Energieerhaltung und Energiebilanz",
+    "period": "Ph11 LB 3 (T) · Ph11 LB 4 (ABU): Energie und Arbeit",
+    "intro": "Energie bleibt erhalten, nur ihre Verteilung ändert sich.",
+    "paragraphs": [
+      "Im abgeschlossenen System, in dem keine Reibung auftritt, bleibt die mechanische Gesamtenergie konstant: E_kin + E_pot (+ E_spann) = konstant. Beginnt ein Körper mit der kinetischen Energie E_kin,1 und rutscht er h Meter tiefer, so gilt E_kin,2 = E_kin,1 + m · g · h. Fällt er auf gleicher Höhe zurück, hat er wieder dieselbe Geschwindigkeit: Die mechanische Energie ist in beide Richtungen erhalten.",
+      "Sobald Reibung ins Spiel kommt, stimmt die einfache Bilanz nicht mehr. Dann gilt für das System: E_kin,2 = E_kin,1 + W_grav + W_Antrieb + W_Reib, wobei die Reibungsarbeit negativ ist. Die Größe E_auf = E_nutz + E_Verlust beschreibt, wie viel der zugeführten Energie am Ende nutzbar ist; der Verlust ist Wärme, Reibung und Verformung. Wer die Reibungsarbeit weglässt, sagt voraus, dass ein Körper schneller wird, als es tatsächlich möglich ist.",
+      "Beispiel: Ein Skifahrer mit m = 70 kg startet in 1200 m Höhe aus dem Stand und fährt bis auf 800 m Höhe. Ohne Reibung wäre v² = 2 · g · 400 m = 7848 m²/s², also v = 88,6 m/s. Real sind 60 % der Energie durch Reibung verloren gegangen: v² = 3139,2 m²/s² und damit v = 56,0 m/s.",
+      "Der Alltagsfall des Tages: Ein Aufzug hebt dich um 20 m. Deine Lageenergie steigt um m · g · h, und die Antriebsarbeit muss mindestens so groß sein. Die Differenz ist wieder die Reibung im Getriebe und im Seil. Je höher das Gebäude, desto mehr Energie muss jedes Mal hinein, desto größer ist aber auch der Gewinn: Ohne Aufzug müsstest du dieselbe Energie in deinen Beinen einsetzen."
+    ],
+    "takeaway": "Im abgeschlossenen, reibungsfreien System bleibt die mechanische Gesamtenergie konstant; mit Reibung ist die Reibungsarbeit der Abfluss aus der Bilanz.",
+    "formulas": [
+      "E_ges = E_kin + E_pot (+ E_spann) = konstant",
+      "E_kin,2 = E_kin,1 + W_grav + W_Antrieb + W_Reib",
+      "E_auf = E_nutz + E_Verlust",
+      "W_Reib = −μ · F_N · s"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-energy-conservation",
+      "cp-nonconservative"
+    ],
+    "quiz": {
+      "question": "Ein Körper gleitet reibungsfrei von einer Rampe. Was passiert mit der Summe aus kinetischer und Lageenergie?",
+      "answer": "Sie bleibt gleich: Die Lageenergie wird beim Fallen vollständig in kinetische Energie umgewandelt.",
+      "wrong": [
+        "Sie nimmt ab, weil auf dem Weg Energie verloren geht.",
+        "Sie steigt, weil der Körper dabei schneller wird."
+      ],
+      "explanation": "Ohne Reibung gibt es keine Verluste. Der Körper wird schneller, aber insgesamt bleibt die mechanische Energie gleich; nur ihre Verteilung ändert sich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Energiebilanz einer Anlage",
+      "instruction": "Ordne die Energien der Bilanz zu: gespeichert, von außen zugeführt oder als Verlust abgeführt.",
+      "categories": [
+        "im System gespeichert",
+        "von außen zugeführt",
+        "als Verlust abgeführt"
+      ],
+      "entries": [
+        {
+          "text": "Kinetische Energie eines fahrenden Traktors",
+          "target": 0,
+          "feedback": "Die Bewegung des Traktors ist eine gespeicherte Energieform."
+        },
+        {
+          "text": "Arbeit des Motors beim Beschleunigen",
+          "target": 1,
+          "feedback": "Der Motor führt dem System Energie über seine Arbeit zu."
+        },
+        {
+          "text": "Reibungswärme in den Lagern",
+          "target": 2,
+          "feedback": "Die Reibung nimmt Energie aus dem System und führt sie als Wärme ab."
+        },
+        {
+          "text": "Lageenergie des Wagens auf der Rampe",
+          "target": 0,
+          "feedback": "Die Höhe über dem Niveau ist gespeicherte Lageenergie."
+        },
+        {
+          "text": "Arbeit der Bremse beim Verzögern",
+          "target": 2,
+          "feedback": "Die Bremsarbeit ist negativ, die Energie wird als Wärme abgeführt."
+        },
+        {
+          "text": "Spannenergie der Stoßfeder beim Einfedern",
+          "target": 0,
+          "feedback": "Die verformte Feder speichert die eingefederte Arbeit."
+        }
+      ],
+      "conclusion": "Jede Energie bilanziert: Sie ist entweder gespeichert, zugeführt oder verloren. Die verlorene Energie ist nicht verschwunden, sie wurde in Wärme und Verformung umgewandelt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Wagen mit m = 500 kg rollt aus 3 m Höhe los und erreicht am Fuß des Hügels v = 5 m/s. Berechne die Lageenergie oben, die kinetische Energie unten und die Reibungsarbeit.",
+        "hints": [
+          "E_pot = m · g · h und E_kin = ½ · m · v²",
+          "W_Reib = E_kin,unten − E_pot,oben; das Ergebnis ist negativ"
+        ],
+        "model": "Oben: E_pot = 500 kg · 9,81 m/s² · 3 m = 14 715 J. Unten: E_kin = ½ · 500 kg · (5 m/s)² = 6250 J. Die Differenz W_Reib = 6250 J − 14 715 J = −8465 J ging als Reibungsarbeit in die Umgebung.",
+        "criteria": [
+          "Lageenergie und kinetische Energie mit Einheiten berechnet",
+          "Reibungsarbeit als Differenz mit negativem Vorzeichen angegeben",
+          "Ergebnis −8465 J als Verlust in Wärme gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kugel mit m = 0,4 kg fällt aus 12 m Höhe frei auf eine harte Fläche und springt danach 1,8 m hoch. Berechne die kinetische Energie vor dem Aufprall, die Energie unmittelbar nach dem Aufprall und die verlorene Energie.",
+        "hints": [
+          "Vor dem Aufprall gilt E_kin = m · g · h",
+          "Nach dem Aufprall ist die Energie wieder m · g · h, diesmal mit der Sprunghöhe"
+        ],
+        "model": "Vor dem Aufprall: E_kin = 0,4 kg · 9,81 m/s² · 12 m = 47,1 J. Unmittelbar nach dem Aufprall ist die Kugel wieder am Steigen, ihre Energie beträgt E = 0,4 kg · 9,81 m/s² · 1,8 m = 7,06 J. Der Verlust ist 47,1 J − 7,06 J = 40,0 J; er wurde in Verformung, Wärme und Schall umgesetzt.",
+        "criteria": [
+          "Energie vor dem Aufprall aus der Fallhöhe berechnet",
+          "Energie nach dem Aufprall aus der Sprunghöhe berechnet",
+          "Differenz als Verlust in Verformung und Wärme gedeutet"
+        ]
+      }
+    },
+    "model": "energiebilanz",
+    "calculation": "energiebilanz"
+  },
+
+    {
+      "id": "en-kombi",
+      "stages": {
+        "T": "en"
+      },
+      "title": "Energie, Impuls und Kraft zusammen",
+      "period": "Ph11 LB 3 (T): Energie und Arbeit",
+      "intro": "Bei Stoß und Looping brauchst du beide Erhaltungssätze.",
+      "paragraphs": [
+        "In realitätsnahen Situationen reicht ein Erhaltungssatz selten allein. Beim Looping brauchst du die Energieerhaltung, um die Geschwindigkeiten zu finden, und das Kraftkonzept (F = m · a mit dem Kräfteplan), um zu prüfen, ob die Schiene die nötige Normalkraft überhaupt aufbringen kann. Beim Zusammenstoß zweier Fahrzeuge ist es umgekehrt: Der Impulserhaltungssatz liefert die Geschwindigkeit danach, weil die äußeren Kräfte während des kurzen Stoßes vernachlässigbar klein sind.",
+        "Die wichtige Unterscheidung: Der Impuls bleibt beim Stoß immer erhalten, die kinetische Energie nicht. Bei einem zentralen Zusammenstoß, bei dem die Fahrzeuge aneinander hängen bleiben, gilt p_vorher = p_nachher, also m1 · v1 + m2 · v2 = (m1 + m2) · v′. Die kinetische Energien davor und danach sind meistens verschieden; die Differenz verformt die Karosserien und erwärmt sie. Das ist Verformungsarbeit.",
+        "Beispiel: Ein Wagen mit m = 1200 kg fährt mit v = 15 m/s in einen stehenden Wagen mit m = 800 kg, beide verhaken sich. Der Impuls bleibt erhalten: v′ = (1200 kg · 15 m/s + 800 kg · 0 m/s) / 2000 kg = 9 m/s. Die kinetische Energie beträgt vorher ½ · 1200 kg · (15 m/s)² = 135 000 J und nachher ½ · 2000 kg · (9 m/s)² = 81 000 J. 54 000 J, also 40 % der Energie, wurden verformt.",
+        "Beim Looping wirkt dasselbe Prinzip mit umgekehrtem Vorzeichen: Dort bleibt die Energie erhalten, weil keine Reibung auftritt. Am höchsten Punkt eines Loopings mit Radius r muss die Normalkraft F_N = m · v_top² / r mindestens so groß sein wie die Gewichtskraft m · g, sonst fällt der Wagen von der Schiene. Mit v_top² = v_unten² − 4 · g · r folgt die kleinste Einfahrgeschwindigkeit v_min = √(5 · g · r). In der Prüfung wird zusätzlich verlangt, die Ergebnisse in der physikalischen Fachsprache zu formulieren."
+      ],
+      "takeaway": "Beim Stoß bleibt der Impuls, nicht die kinetische Energie; beim Looping bleibt die Energie, aber nur, wenn die Schiene die Normalkraft aufbringen kann.",
+      "formulas": [
+        "p = m · v",
+        "p_vorher = p_nachher",
+        "E_kin = ½ · m · v²",
+        "v_top² = v_unten² − 4 · g · r",
+        "v_min = √(5 · g · r)",
+        "F_N = m · v² / r"
+      ],
+      "sourceIds": [
+        "lp-t",
+        "up-energy-conservation",
+        "up-conservative"
+      ],
+      "quiz": {
+        "question": "Bei einem Zusammenstoß zweier Fahrzeuge: Welcher Satz gilt immer, welcher nur ohne Reibung?",
+        "answer": "Der Impulserhaltungssatz gilt immer, der Energieerhaltungssatz nur ohne Reibung; sonst geht ein Teil der kinetischen Energie in Verformung und Wärme über.",
+        "wrong": [
+          "Beide Sätze gelten immer, denn die Gesetze der Mechanik gelten immer.",
+          "Nur der Energieerhaltungssatz gilt, der Impuls spielt bei einem Stoß keine Rolle."
+        ],
+        "explanation": "Die äußeren Kräfte während des Stoßes sind vernachlässigbar, deshalb bleibt der Impuls erhalten. Die kinetische Energie wird dabei in Verformung und Wärme umgewandelt, sie bleibt also nicht erhalten."
+      },
+      "workshop": {
+        "kind": "classify",
+        "title": "Welches Gesetz hilft?",
+        "instruction": "Ordne die Situationen dem Gesetz zu, mit dem man sie rechnerisch angeht.",
+        "categories": [
+          "Impulserhaltung",
+          "Energieerhaltung (ohne Reibung)",
+          "Kraftkonzept"
+        ],
+        "entries": [
+          {
+            "text": "Zwei Wagen stoßen zentral zusammen und verhaken sich.",
+            "target": 0,
+            "feedback": "Beim Stoß liefert der Impulserhaltungssatz die Geschwindigkeit danach."
+          },
+          {
+            "text": "Ein Körper gleitet reibungsfrei von einer Rampe und wird dabei schneller.",
+            "target": 1,
+            "feedback": "Ohne Reibung bleibt die mechanische Energie erhalten, die Lageenergie wird zur kinetischen."
+          },
+          {
+            "text": "Ein Fahrzeug beschleunigt auf einer geraden Strecke; F = m · a bestimmt die Beschleunigung.",
+            "target": 2,
+            "feedback": "Für die Beschleunigung brauchst du das Kraftkonzept und den Kräfteplan."
+          },
+          {
+            "text": "Ein Ball springt senkrecht nach oben; am höchsten Punkt ist v = 0.",
+            "target": 1,
+            "feedback": "Der Umkehrpunkt folgt aus der Energieerhaltung: Die kinetische Energie ist oben vollständig in Lageenergie umgewandelt."
+          },
+          {
+            "text": "Ein Hockeyschläger trifft den Puck, der Puck fliegt mit größerer Geschwindigkeit weiter.",
+            "target": 0,
+            "feedback": "Der Impuls des Pucks wird auf Schläger und Puck übertragen."
+          },
+          {
+            "text": "Am höchsten Punkt eines Loopings wird geprüft, ob die Normalkraft die Gewichtskraft trägt.",
+            "target": 2,
+            "feedback": "Diese Prüfung ist eine Aufgabe des Kraftkonzepts, nicht des Erhaltungssatzes."
+          }
+        ],
+        "conclusion": "Erst das passende Gesetz wählen, dann rechnen: Impuls beim Stoß, Energie bei der Bewegung ohne Reibung, Kräfte für die Zwischenschritte."
+      },
+      "tasks": {
+        "1": {
+          "prompt": "Ein Looping hat den Radius r = 3 m. Berechne die kleinste Geschwindigkeit, mit der ein Wagen unten einfahren muss, damit er den höchsten Punkt ohne Kontaktverlust erreicht.",
+          "hints": [
+            "Am höchsten Punkt muss v_top² ≥ g · r gelten",
+            "Aus der Energieerhaltung folgt v_unten² = v_top² + 2 · g · 2r"
+          ],
+          "model": "Am höchsten Punkt muss die Normalkraft die Gewichtskraft tragen: m · v_top² / r ≥ m · g, also v_top ≥ √(9,81 m/s² · 3 m) = 5,42 m/s. Der Höhenunterschied beträgt 2 · r = 6 m, also v_unten² = (5,42 m/s)² + 2 · 9,81 m/s² · 6 m = 147,15 m²/s². Daraus folgt v_unten,min = 12,13 m/s, das sind rund 43,7 km/h.",
+          "criteria": [
+            "Bedingung v_top² ≥ g · r für den Kontakt genannt",
+            "Energieerhaltung über den Höhenunterschied 2 · r angewendet",
+            "Mindestgeschwindigkeit als 12,13 m/s angegeben"
+          ]
+        },
+        "2": {
+          "prompt": "Ein Fahrzeug mit m1 = 1200 kg fährt mit v1 = 15 m/s und stößt zentral auf ein stehendes Fahrzeug mit m2 = 800 kg; beide verhaken sich. Berechne die gemeinsame Geschwindigkeit danach, die kinetische Energie vorher und nachher sowie den Anteil, der als Verformungsarbeit verloren geht.",
+          "hints": [
+            "Der Gesamtimpuls bleibt erhalten: m1 · v1 + m2 · v2 = (m1 + m2) · v′",
+            "Die Differenz der kinetischen Energien ist die Verformungsarbeit"
+          ],
+          "model": "Aus dem Impulserhaltungssatz folgt v′ = (1200 kg · 15 m/s + 800 kg · 0 m/s) / 2000 kg = 9 m/s. Vorher ist E_kin = ½ · 1200 kg · (15 m/s)² = 135 000 J, nachher ½ · 2000 kg · (9 m/s)² = 81 000 J. Die Differenz von 54 000 J, also 40 % der kinetischen Energie, wurde in Verformung und Wärme umgesetzt.",
+          "criteria": [
+            "Impulserhaltungssatz zur gemeinsamen Geschwindigkeit genutzt",
+            "Kinetische Energien vor und nach dem Stoß berechnet",
+            "Verformungsarbeit als Differenz mit Anteil angegeben"
+          ]
+        }
+      },
+      "model": "looping",
+      "calculation": "looping"
+    },
+    {
+      "id": "en-leistung",
+      "stages": {
+        "ABU": "en"
+      },
+      "title": "Leistung",
+      "period": "Ph11 LB 4 (ABU): Energie, Arbeit und Leistung",
+      "intro": "Leistung ist Arbeit pro Zeit: Sie sagt, wie schnell ein Gerät Energie umsetzt.",
+      "paragraphs": [
+        "Die Leistung P beschreibt, wie schnell eine Maschine Arbeit verrichtet: P = W / t. Wird dieselbe Arbeit in halber Zeit erledigt, ist die Leistung doppelt so groß. Die Einheit ist Watt (W = J/s); 1 kW sind 1000 W. Für die Energie in der Praxis ist die Kilowattstunde wichtig: 1 kWh sind 1000 W · 3600 s = 3 600 000 J = 3,6 MJ. Maschinen werden deshalb oft mit ihrer Leistung angegeben, ihr Verbrauch dagegen in kWh.",
+        "Ein Beispiel aus der Landwirtschaft: Eine Melkanlage räumt in 60 s 120 000 J Arbeit ab. Ihre Leistung ist P = 120 000 J / 60 s = 2000 W = 2 kW. Läuft sie vier Stunden am Tag, liefert sie 2 kW · 4 h = 8 kWh an die Stelle, an der die Energie gebraucht wird; das ist zugleich die Energie, die der Betrieb bezahlen muss. Viele Geräte arbeiten in der Spitze kurz und mit hoher Leistung, damit die Spitzenlast nicht zu groß wird.",
+        "Beispiel: Ein elektrischer Durchlauferhitzer im Gewächshaus hat 2 kW und läuft 3 Stunden täglich. Es nimmt dann E = 2 kW · 3 h = 6 kWh auf, das sind 6 · 3,6 MJ = 21,6 MJ. Über das Jahr ergäben sich bei gleichem Betrieb 6 kWh · 365 Tage = 2190 kWh.",
+        "In der Fachsprache wird genau unterschieden: Die Leistung ist eine momentane Größe (wie stark gerade gearbeitet wird), die Energie eine bilanzierte (wie viel insgesamt gearbeitet wurde). Die Einheitenumrechnung ist die häufigste Fehlerquelle in der Prüfung: 1 kWh sind nicht 1000 J, sondern 3 600 000 J."
+      ],
+      "takeaway": "P = W / t ist die Arbeit pro Zeit; 1 kWh sind 3,6 · 10⁶ J, und die Leistung sagt, wie schnell gearbeitet wird, nicht wie viel.",
+      "formulas": [
+        "P = W / t",
+        "1 W = 1 J / s",
+        "1 kW = 1000 W",
+        "1 kWh = 1000 W · 3600 s = 3,6 · 10⁶ J",
+        "E = P · t"
+      ],
+      "sourceIds": [
+        "lp-abu",
+        "cp-power",
+        "up-work"
+      ],
+      "quiz": {
+        "question": "Zwei Melkanlagen erledigen dieselbe Arbeit. Die eine braucht 40 s, die andere 80 s. Welche hat die größere Leistung?",
+        "answer": "Die schnellere: Bei gleicher Arbeit ist die Leistung umso größer, je kürzer die Zeit ist; die 40-s-Anlage hat die doppelte Leistung.",
+        "wrong": [
+          "Beide gleich, weil die verrichtete Arbeit gleich ist.",
+          "Die langsamere, weil sie länger läuft und mehr Zeit zur Verfügung hat."
+        ],
+        "explanation": "P = W / t. Bei gleichem W verdoppelt eine halbierte Zeit die Leistung."
+      },
+      "workshop": {
+        "kind": "classify",
+        "title": "Welche Größe nennt die Einheit?",
+        "instruction": "Ordne die angegebenen Werte der physikalischen Größe zu, die sie beschreiben.",
+        "categories": [
+          "Leistung",
+          "Energie",
+          "Zeit"
+        ],
+        "entries": [
+          {
+            "text": "2 kW",
+            "target": 0,
+            "feedback": "Kilowatt ist die Einheit der Leistung."
+          },
+          {
+            "text": "8 kWh",
+            "target": 1,
+            "feedback": "Kilowattstunde ist eine Energieeinheit."
+          },
+          {
+            "text": "60 s",
+            "target": 2,
+            "feedback": "Sekunden sind eine Zeiteinheit."
+          },
+          {
+            "text": "450 W",
+            "target": 0,
+            "feedback": "Watt ist die Einheit der Leistung."
+          },
+          {
+            "text": "3,6 MJ",
+            "target": 1,
+            "feedback": "Megajoule ist eine Energieeinheit."
+          },
+          {
+            "text": "15 min",
+            "target": 2,
+            "feedback": "Minuten sind eine Zeiteinheit."
+          }
+        ],
+        "conclusion": "Prüfe an der Einheit: Watt und Kilowatt sind Leistung, Kilowattstunde und Joule sind Energie, Sekunden und Stunden sind Zeit."
+      },
+      "tasks": {
+        "1": {
+          "prompt": "Eine Güllepumpe verrichtet in 30 s 45 000 J Arbeit. Berechne die Leistung der Pumpe in Watt und in Kilowatt.",
+          "hints": [
+            "P = W / t",
+            "1 kW = 1000 W"
+          ],
+          "model": "P = W / t = 45 000 J / 30 s = 1500 W = 1,5 kW. Die Pumpe verrichtet also in jeder Sekunde 1500 Joule Arbeit; für eine Stunde wären das 5 400 000 J.",
+          "criteria": [
+            "Arbeit und Zeit in SI-Einheiten eingesetzt",
+            "P = W / t angewendet",
+            "Ergebnis in Watt und in Kilowatt angegeben"
+          ]
+        },
+        "2": {
+          "prompt": "Ein elektrischer Durchlauferhitzer mit 2 kW läuft 3 Stunden am Tag. Berechne die Energie, die es an einem Tag aufnimmt, in Kilowattstunden und in Megajoule.",
+          "hints": [
+            "E = P · t mit P in kW und t in h ergibt kWh",
+            "1 kWh sind 3,6 MJ"
+          ],
+          "model": "E = P · t = 2 kW · 3 h = 6 kWh. Für die Umrechnung in Megajoule gilt 1 kWh = 3,6 MJ, also 6 kWh · 3,6 MJ/kWh = 21,6 MJ. Der Durchlauferhitzer nimmt an einem Tag 6 kWh auf, das sind 21,6 MJ.",
+          "criteria": [
+            "Energie über E = P · t berechnet",
+            "Ergebnis in kWh und in MJ angegeben",
+            "Einheitenumrechnung 1 kWh = 3,6 MJ korrekt angewendet"
+          ]
+        }
+      },
+      "model": "leistung",
+      "calculation": "leistung"
+    },
+    {
+      "id": "en-wirkungsgrad",
+      "stages": {
+        "ABU": "en"
+      },
+      "title": "Wirkungsgrad",
+      "period": "Ph11 LB 4 (ABU): Energie, Arbeit und Leistung",
+      "intro": "Nicht die ganze Energie kommt dort an, wo sie gebraucht wird.",
+      "paragraphs": [
+        "Der Wirkungsgrad η vergleicht die nutzbare Energie mit der zugeführten Energie: η = E_nutz / E_auf. Er ist dimensionslos und wird in Prozent angegeben. η = 80 % bedeutet, dass 80 % der zugeführten Energie nutzbar ankommen, die übrigen 20 % gehen als Wärme, Reibung, Schall oder Verformung verloren. Energetisch geht dabei nichts verloren: Die Energie ist weiter da, nur in einer Form, die man nicht nutzen kann.",
+        "Steht eine Anlage aus mehreren Stufen, so multipliziert man die Wirkungsgrade: η_ges = η1 · η2 · .... Ein Traktor mit einem Motor (30 %) und einem Getriebe (90 %) hat einen Gesamtwirkungsgrad von 0,30 · 0,90 = 0,27, also 27 %. Die Kette ist immer schlechter als ihre beste Stufe, deshalb lohnt es sich, an der schwächsten Stelle anzusetzen.",
+        "Beispiel: Ein Traktor liefert 30 kW an der Welle, der Motor hat 30 % und das Getriebe 90 % Wirkungsgrad. Der Gesamtwirkungsgrad ist η = 0,30 · 0,90 = 27 %. Für 30 kW an der Welle muss der Kraftstoff daher 30 kW / 0,27 = 111,1 kW liefern. Von 100 kJ zugeführter Energie kommen 27 kJ an der Welle an, 73 kJ werden als Wärme und Reibung abgegeben.",
+        "Auch die Leistung lässt sich mit dem Wirkungsgrad verknüpfen: Nimmt eine Maschine 500 W auf und gibt 400 W mechanisch ab, ist ihr Wirkungsgrad 400 W / 500 W = 80 %, und 100 W werden als Wärme abgegeben. Bei gleicher Zeit gilt dasselbe für die Energie. In der Prüfung wird außerdem die Einheitenumrechnung verlangt, etwa kW in W oder kWh in kJ."
+      ],
+      "takeaway": "η = E_nutz / E_auf; bei mehreren Stufen multipliziert man die Wirkungsgrade, und der Verlust ist die Differenz E_auf − E_nutz.",
+      "formulas": [
+        "η = E_nutz / E_auf",
+        "η_ges = η1 · η2 · …",
+        "E_nutz = η · E_auf",
+        "E_Verlust = E_auf − E_nutz",
+        "η = P_nutz / P_auf (bei gleicher Zeit)"
+      ],
+      "sourceIds": [
+        "lp-abu",
+        "cp-efficiency",
+        "up-conservative"
+      ],
+      "quiz": {
+        "question": "Ein Wirkungsgrad von 80 % bedeutet: Was?",
+        "answer": "Von der zugeführten Energie werden 80 % nutzbar übertragen, 20 % gehen als Wärme und Reibung verloren.",
+        "wrong": [
+          "80 % der Energie bleiben erhalten, 20 % werden vernichtet.",
+          "Die Maschine arbeitet 80 % schneller als eine Maschine ohne Verluste."
+        ],
+        "explanation": "Der Wirkungsgrad vergleicht nutzbare und zugeführte Energie. Energie wird dabei nicht vernichtet, sondern in eine nicht nutzbare Form umgewandelt."
+      },
+      "workshop": {
+        "kind": "classify",
+        "title": "Bilanz einer Anlage",
+        "instruction": "Ordne die Angaben der Energiebilanz zu.",
+        "categories": [
+          "zugeführte Energie",
+          "nutzbare Energie",
+          "Verlustenergie",
+          "Wirkungsgrad"
+        ],
+        "entries": [
+          {
+            "text": "100 kJ Energie im Treibstoff",
+            "target": 0,
+            "feedback": "Diese Energie kommt von außen in die Anlage hinein."
+          },
+          {
+            "text": "40 kJ nutzbare Energie an der Welle",
+            "target": 1,
+            "feedback": "Diese Energie erreicht den Nutzen und zählt als nutzbar."
+          },
+          {
+            "text": "60 kJ Wärme in Auspuff und Kühlwasser",
+            "target": 2,
+            "feedback": "Die Wärme ist der Teil, der nicht genutzt werden kann."
+          },
+          {
+            "text": "η = 40 % für die gesamte Anlage",
+            "target": 3,
+            "feedback": "Der Wirkungsgrad ist ein Quotient, keine Energie."
+          },
+          {
+            "text": "250 kWh Energie aus dem Stromnetz",
+            "target": 0,
+            "feedback": "Strom aus dem Netz wird der Anlage zugeführt."
+          },
+          {
+            "text": "η_gesamt = 0,4 · 0,9 = 0,36",
+            "target": 3,
+            "feedback": "Auch das ist ein Wirkungsgrad, diesmal als Produkt zweier Stufen."
+          }
+        ],
+        "conclusion": "Die Bilanz einer Anlage lautet immer: zugeführte Energie = nutzbare Energie + Verlustenergie."
+      },
+      "tasks": {
+        "1": {
+          "prompt": "Ein elektrischer Motor nimmt 500 W auf und gibt 400 W mechanisch ab. Berechne den Wirkungsgrad in Prozent und die Verlustleistung in Watt.",
+          "hints": [
+            "Bei gleicher Zeit gilt η = P_nutz / P_auf",
+            "Die Verlustleistung ist die Differenz aus Aufnahme und Abgabe"
+          ],
+          "model": "η = 400 W / 500 W = 0,8 = 80 %. Die Verlustleistung beträgt 500 W − 400 W = 100 W; sie wird als Wärme an die Umgebung abgegeben.",
+          "criteria": [
+            "Wirkungsgrad als Quotient aus Nutz- und Aufnahmeleistung berechnet",
+            "Ergebnis in Prozent angegeben",
+            "Verlustleistung als Differenz berechnet"
+          ]
+        },
+        "2": {
+          "prompt": "Eine Anlage besteht aus drei Stufen mit den Wirkungsgraden 40 %, 92 % und 85 %. Berechne den Gesamtwirkungsgrad und die nutzbare Energie, wenn 50 kJ Energie zugeführt werden.",
+          "hints": [
+            "Die Wirkungsgrade werden multipliziert, nicht addiert",
+            "E_nutz = E_auf · η_gesamt"
+          ],
+          "model": "η_gesamt = 0,40 · 0,92 · 0,85 = 0,3128, also 31,28 %. Von 50 kJ bleiben E_nutz = 50 kJ · 0,3128 = 15,64 kJ; 34,36 kJ gehen als Verlust verloren.",
+          "criteria": [
+            "Wirkungsgrade multipliziert",
+            "Gesamtwirkungsgrad in Prozent angegeben",
+            "Nutzbare Energie mit Einheit kJ berechnet"
+          ]
+        }
+      },
+      "model": "wirkungsgrad",
+      "calculation": "wirkungsgrad"
+    },
+    {
+      "id": "en-effizienz",
+      "stages": {
+        "ABU": "en"
+      },
+      "title": "Effiziente Energienutzung",
+      "period": "Ph11 LB 4 (ABU): Energie, Arbeit und Leistung",
+      "intro": "Jede Stufe von der Quelle bis zur Maschine kostet Energie.",
+      "paragraphs": [
+        "Energie wird selten erzeugt, sondern transportiert: vom Kraftstoff im Tank oder aus dem Stromnetz bis zur Maschine, die sie nutzt. Auf diesem Weg wird sie umgewandelt, und bei jeder Umwandlung geht ein Teil als Wärme, Reibung oder Verformung verloren. Effiziente Energienutzung heißt deshalb, die Verluste klein zu halten: höhere Wirkungsgrade, kürzere Betriebsdauer, weniger Umwege, Wärme nutzen statt sie abzugeben und Energie einsparen, statt sie schneller umzusetzen.",
+        "Für Mensch und Umwelt ist das keine Frage der Technik allein. Jede Kilowattstunde, die nicht gebraucht wird, muss an der Quelle zusätzlich erzeugt werden; das belastet die Erzeugungsanlagen und verursacht Emissionen. Umgekehrt entlastet ein sparsamer Betrieb das Haushaltsbudget und die Umwelt zugleich. Welche Maßnahmen wirken, holst du am besten aus offiziellen Quellen: Das Umweltbundesamt beschreibt auf der Seite Energiesparen, wie sich Wärmeverluste, Betriebszeiten und der Einsatz moderner Technik reduzieren lassen.",
+        "Beispiel: Ein Stall mit drei Ventilatoren (je 400 W) und einer Frostschutzheizung (6 kW) läuft im Winter 8 Stunden am Tag. Die Ventilatoren verbrauchen 3 · 0,4 kW · 8 h = 9,6 kWh, die Heizung 6 kW · 8 h = 48 kWh, zusammen 57,6 kWh am Tag. Rund 83 % des Verbrauchs stecken in der Heizung: An ihr zu drehen lohnt mehr als an den Ventilatoren.",
+        "Recherchiere für die zweite Aufgabe selbst: Öffne die Seite Energiesparen des Umweltbundesamts und suche zwei konkrete Maßnahmen für einen landwirtschaftlichen Betrieb. Nenne zu jeder Maßnahme die physikalische Größe, die wirkt, und begründe, wie sie den Verbrauch senkt. Zahlen zu Anteilen oder Einsparungen holst du dabei aus der verlinkten Quelle, nicht aus dem Gedächtnis."
+      ],
+      "takeaway": "Energie wird transportiert und bei jeder Umwandlung geht ein Teil verloren; effiziente Nutzung senkt Verbrauch, Kosten und Emissionen zugleich.",
+      "formulas": [
+        "η = E_nutz / E_auf",
+        "E = P · t",
+        "η_ges = η1 · η2 · …",
+        "E_Verlust = E_auf − E_nutz"
+      ],
+      "sourceIds": [
+        "lp-abu",
+        "uba-saving",
+        "cp-efficiency"
+      ],
+      "quiz": {
+        "question": "Warum ist eine effiziente Energienutzung auch eine Umweltfrage?",
+        "answer": "Weil die verlorene Energie in der Quelle als zusätzlicher Energiebedarf entsteht: Jede Kilowattstunde, die nicht genutzt wird, muss zusätzlich erzeugt werden.",
+        "wrong": [
+          "Weil Energie sich beim Umwandeln vollständig verbraucht und die Quelle dadurch versiegt.",
+          "Weil effiziente Geräte lauter sind und deshalb mehr Schadstoffe erzeugen."
+        ],
+        "explanation": "Der Wirkungsgrad bestimmt, wie viel Energie für dieselbe nutzbare Leistung verbraucht wird. Jeder Verlust wird an der Quelle durch zusätzliche Erzeugung ausgeglichen."
+      },
+      "workshop": {
+        "kind": "classify",
+        "title": "Der Weg der Energie",
+        "instruction": "Ordne die Vorgänge den Schritten auf dem Weg der Energie zu.",
+        "categories": [
+          "Energietransport",
+          "Energieumwandlung",
+          "Verlust durch Umwandlung",
+          "effiziente Nutzung"
+        ],
+        "entries": [
+          {
+            "text": "Strom aus dem Mittelspannungsnetz kommt in der Steckdose an.",
+            "target": 0,
+            "feedback": "Der Transport bringt die Energie zur Maschine, ohne sie umzuwandeln."
+          },
+          {
+            "text": "Ein E-Motor wandelt elektrische Energie in Drehmoment um.",
+            "target": 1,
+            "feedback": "Hier wird die Energie in eine nutzbare Form umgewandelt."
+          },
+          {
+            "text": "Beim Bremsen wird die Bewegungsenergie in Wärme umgewandelt und geht für den Antrieb verloren.",
+            "target": 2,
+            "feedback": "Diese Umwandlung ist ein Verlust für den Antrieb."
+          },
+          {
+            "text": "Ein Traktor bekommt einen Motor mit 5 % höherem Wirkungsgrad.",
+            "target": 3,
+            "feedback": "Ein besserer Wirkungsgrad senkt die Verluste, das ist effizientere Nutzung."
+          },
+          {
+            "text": "Heizungswärme wird über einen Wärmetauscher an das Wasser abgegeben.",
+            "target": 1,
+            "feedback": "Die Wärme wird in eine nutzbare Form gebracht: in warmes Wasser."
+          },
+          {
+            "text": "Der Stall wird mit der Abwärme des Motors statt mit Öl beheizt.",
+            "target": 3,
+            "feedback": "Die Abwärme wird genutzt statt verworfen, das spart Energie."
+          }
+        ],
+        "conclusion": "Erst der Weg der Energie, dann die Umwandlung, dann der Verlust: In dieser Reihenfolge lässt sich die Nutzung verbessern."
+      },
+      "tasks": {
+        "1": {
+          "prompt": "In einem Stall laufen drei Ventilatoren mit je 400 W und eine Frostschutzheizung mit 6 kW. Beide Geräte laufen 8 Stunden am Tag. Berechne den Energieverbrauch an einem Tag in Kilowattstunden und den Anteil der Heizung am Verbrauch in Prozent.",
+          "hints": [
+            "E = P · t mit P in kW und t in h ergibt kWh",
+            "Den Anteil bekommst du, indem du den Verbrauch der Heizung durch den Gesamtverbrauch teilst"
+          ],
+          "model": "Die Ventilatoren verbrauchen 3 · 0,4 kW · 8 h = 9,6 kWh, die Heizung 6 kW · 8 h = 48 kWh. Am Tag sind das 57,6 kWh. Der Anteil der Heizung ist 48 kWh / 57,6 kWh = 0,833, also rund 83 %. Am stärksten wirkt eine Senkung des Heizenergiebedarfs.",
+          "criteria": [
+            "Energie je Gerät über E = P · t berechnet",
+            "Gesamtverbrauch in kWh angegeben",
+            "Anteil der Heizung in Prozent bestimmt"
+          ]
+        },
+        "2": {
+          "prompt": "Rechercheaufgabe: Öffne die Seite Energiesparen des Umweltbundesamts und finde zwei konkrete Maßnahmen, die den Energieverbrauch eines landwirtschaftlichen Betriebs senken. Nenne zu jeder Maßnahme die physikalische Größe, die wirkt (zum Beispiel Wirkungsgrad, Wärmedämmung, Betriebsdauer), und begründe, wie sie den Verbrauch senkt. Rechne anschließend mit gerundeten Werten aus deiner Recherche, wie viel Energie ein Jahr Einsparung bedeutet.",
+          "hints": [
+            "Welche Größe wirkt: Wirkungsgrad, Isolierung, Betriebsdauer oder Auslastung?",
+            "Ersparnis pro Jahr = Anteil · Verbrauch je Tag · 365 Tage"
+          ],
+          "model": "Mögliche Ansätze: eine bessere Wärmedämmung senkt den Wärmeverbrauch (E = P · t mit kleinerer Leistung), ein Gerät mit höherem Wirkungsgrad senkt die Verluste (E_nutz = η · E_auf). Rechenweg: Sinkt der Heizenergieverbrauch um 20 % (Zahl aus deiner Recherche), sind das bei 48 kWh je Tag 0,2 · 48 kWh = 9,6 kWh pro Tag und über 365 Tage 9,6 kWh · 365 = 3504 kWh im Jahr. Trage deine eigenen Zahlen ein und nenne die Quelle.",
+          "criteria": [
+            "Zwei Maßnahmen mit Verweis auf die Seite des Umweltbundesamts genannt",
+            "Je Maßnahme die wirksame physikalische Größe benannt",
+            "Jahresrechnung mit gerundeten Recherche-Werten und Einheit kWh angegeben"
+          ]
+        }
+      }
+    }
+
+]

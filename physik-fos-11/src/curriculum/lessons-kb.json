@@ -1,0 +1,521 @@
+[
+  {
+    "id": "kb-groessen",
+    "stages": {
+      "ABU": "kb"
+    },
+    "title": "Kreisbewegungen beschreiben",
+    "period": "Ph11 LB 3 (ABU): Kreisbewegung",
+    "intro": "Ein Windrad und ein Karussell: Beides sind Drehbewegungen, und beide lassen sich mit wenigen Größen beschreiben.",
+    "paragraphs": [
+      "Aus der Alltagserfahrung kennst du viele Drehbewegungen: das Windrad einer Biogasanlage, das Karussell auf dem Festplatz, die rotierende Melkstandbox, das Rührwerk in einem Gärtank. Gemeinsam ist ihnen: Ein Punkt des Körpers läuft auf einem Kreis um eine feste Achse, und der überstrichene Winkel ist in gleichen Zeiten gleich groß. Genau das macht eine Kreisbewegung mit konstanter Winkelgeschwindigkeit aus. Wichtig ist dabei: Alle Punkte einer drehenden Scheibe haben dieselbe Winkelgeschwindigkeit, aber weiter außen ist die Bahngeschwindigkeit größer.",
+      "Für die quantitative Beschreibung brauchst du vier Größen. Die Umlaufdauer T ist die Zeit für einen vollständigen Umlauf, die Frequenz f = 1 / T die Zahl der Umläufe pro Sekunde. Der Bahnradius r ist der Abstand des Körpers von der Drehachse, der Drehwinkel φ im Bogenmaß das Maß der Drehung; ein voller Umlauf entspricht 2π rad. Daraus folgen die Winkelgeschwindigkeit ω = Δφ / Δt = 2π / T = 2π · f mit der Einheit 1/s und die Bahngeschwindigkeit v = 2π · r / T = ω · r. Die Richtung der Bahngeschwindigkeit ist immer tangential zur Bahn, also senkrecht zum Radius.",
+      "Beispiel: Ein Karussellsitz läuft auf einer Kreisbahn mit r = 4 m; ein Umlauf dauert 8 s. Damit ist f = 1 / 8 s = 0,125 Hz, ω = 2π / 8 s ≈ 0,785 1/s und v = 0,785 1/s · 4 m ≈ 3,14 m/s. Ein Sitz auf halbem Radius, also bei r = 2 m, hat dieselbe Winkelgeschwindigkeit, aber nur die halbe Bahngeschwindigkeit v = 0,785 1/s · 2 m ≈ 1,57 m/s. Weil sich die Richtung der Bahngeschwindigkeit ständig ändert, ist auch die gleichförmige Kreisbewegung eine beschleunigte Bewegung.",
+      "Für die Messung der Umlaufdauer ist es genauer, mehrere Umläufe zu stoppen und durch die Zahl der Umläufe zu teilen: 20 Umläufe in 60 s ergeben T = 3 s. Die Analogie zur geradlinigen Bewegung hilft dabei: Zum Weg s gehört der Drehwinkel φ, zur Geschwindigkeit v gehört die Winkelgeschwindigkeit ω, zur Umlaufdauer T die Periode. Und noch eine Umrechnung: eine Umdrehung pro Minute entspricht f = 1 / 60 Hz, also ω = 2π / 60 s ≈ 0,105 1/s."
+    ],
+    "takeaway": "ω = 2π / T und v = ω · r: Auf der Scheibe überstreichen alle Punkte denselben Winkel, außen ist die Bahngeschwindigkeit größer.",
+    "formulas": [
+      "f = 1 / T",
+      "ω = Δφ / Δt = 2π / T = 2π · f",
+      "v = 2π · r / T = ω · r",
+      "1 Umlauf entspricht 2π rad"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-rotation",
+      "up-circular"
+    ],
+    "quiz": {
+      "question": "Zwei Kinder sitzen auf demselben Karussell, eines bei r = 2 m, das andere bei r = 4 m. Was ist für beide gleich?",
+      "answer": "Die Winkelgeschwindigkeit ω; das Kind außen hat die größere Bahngeschwindigkeit.",
+      "wrong": [
+        "Die Bahngeschwindigkeit; das Kind außen hat die größere Winkelgeschwindigkeit.",
+        "Weder Winkel- noch Bahngeschwindigkeit sind gleich, nur die Umlaufdauer."
+      ],
+      "explanation": "Beide überstreichen in derselben Zeit denselben Winkel, also ist ω gleich. Wegen v = ω · r ist die Bahngeschwindigkeit außen doppelt so groß."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Größen der Kreisbewegung",
+      "instruction": "Ordne jede Größe der Kreisbewegung der Größe der geradlinigen Bewegung zu, der sie entspricht.",
+      "categories": [
+        "entspricht dem Weg s",
+        "entspricht der Geschwindigkeit v",
+        "entspricht der Zeit t",
+        "zählt die Umläufe pro Sekunde"
+      ],
+      "entries": [
+        {
+          "text": "Drehwinkel φ im Bogenmaß",
+          "target": 0,
+          "feedback": "Der Winkel beschreibt, wie weit die Drehung fortgeschritten ist, wie der Weg die geradlinige Bewegung."
+        },
+        {
+          "text": "Bahngeschwindigkeit v = ω · r",
+          "target": 1,
+          "feedback": "Sie beschreibt, wie schnell der Körper auf der Bahn vorankommt."
+        },
+        {
+          "text": "Winkelgeschwindigkeit ω = Δφ / Δt",
+          "target": 1,
+          "feedback": "Winkeländerung pro Zeit, genau wie die Geschwindigkeit Wegänderung pro Zeit ist."
+        },
+        {
+          "text": "Umlaufdauer T",
+          "target": 2,
+          "feedback": "Die Zeit für einen Umlauf entspricht der Zeit, die ein geradliniger Körper für seinen Weg braucht."
+        },
+        {
+          "text": "Frequenz f = 1 / T",
+          "target": 3,
+          "feedback": "Die Frequenz zählt, wie oft die Bewegung in einer Sekunde wiederholt wird."
+        }
+      ],
+      "conclusion": "Mit φ statt s und ω statt v überträgst du die bekannten Größen der geradlinigen Bewegung auf den Kreis."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Rührwerk in einem Gärtank hat einen Rotor mit r = 0,30 m. Der Rotor braucht für einen Umlauf 1,5 s. Berechne Umlaufdauer, Frequenz, Winkelgeschwindigkeit und die Bahngeschwindigkeit der Rührschaufel am Rand.",
+        "hints": [
+          "Frequenz und Winkelgeschwindigkeit über f = 1 / T und ω = 2π / T",
+          "Für die Schaufel am Rand gilt v = ω · r"
+        ],
+        "model": "T = 1,5 s. Daraus folgen f = 1 / 1,5 s ≈ 0,667 Hz und ω = 2π / 1,5 s ≈ 4,19 1/s. Die Bahngeschwindigkeit der Schaufel am Rand ist v = 4,19 1/s · 0,30 m ≈ 1,26 m/s.",
+        "criteria": [
+          "T, f und ω mit Einheiten angegeben",
+          "v = ω · r angewendet",
+          "Ergebnis auf die Schaufel am Rand bezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Beregnungsrad mit dem Durchmesser d = 0,60 m dreht sich mit 120 Umdrehungen pro Minute und rollt ohne zu schlupfen über den Acker. Berechne die Winkelgeschwindigkeit des Rads und die Geschwindigkeit, mit der das Wasser am Radrand auf den Acker trifft. Begründe anschließend, warum das Wasser am inneren Rand langsamer auftrifft.",
+        "hints": [
+          "Den Radius aus dem Durchmesser halbieren",
+          "Aus der Drehzahl pro Minute über f = 1 / T auf die Winkelgeschwindigkeit kommen"
+        ],
+        "model": "Der Radius beträgt r = d / 2 = 0,30 m. Mit 120 Umdrehungen pro Minute ist f = 120 / 60 s = 2 Hz, damit ω = 2π · 2 Hz ≈ 12,57 1/s. Am Radrand trifft das Wasser mit v = 12,57 1/s · 0,30 m ≈ 3,77 m/s auf. Am inneren Radius ist der Weg pro Umlauf kürzer, die Winkelgeschwindigkeit bleibt aber gleich; deshalb trifft das Wasser dort langsamer auf.",
+        "criteria": [
+          "Radius aus dem Durchmesser richtig halbiert",
+          "ω über f = 1 / T aus der Drehzahl pro Minute bestimmt",
+          "v = ω · r angewendet und der Unterschied innen und außen begründet"
+        ]
+      }
+    },
+    "model": "circular",
+    "calculation": "circular"
+  },
+  {
+    "id": "kb-zentripetal",
+    "stages": {
+      "ABU": "kb"
+    },
+    "title": "Zentripetalbeschleunigung und Zentripetalkraft",
+    "period": "Ph11 LB 3 (ABU): Kreisbewegung",
+    "intro": "Ohne eine Kraft zur Mitte gäbe es keine Kreisbahn.",
+    "paragraphs": [
+      "Ein Körper, auf den keine resultierende Kraft wirkt, bewegt sich geradlinig gleichförmig weiter (Trägheitssatz). Auf einer Kreisbahn ändert sich aber die Richtung der Geschwindigkeit in jedem Moment, während ihr Betrag gleich bleibt. Dafür braucht man eine Kraft, die immer zum Mittelpunkt der Bahn zeigt: die Zentripetalkraft F_Z. Sie steht senkrecht zur Geschwindigkeit, ändert also nur deren Richtung und nicht den Betrag. Weil sich die Richtung der Geschwindigkeit ändert, ist auch die gleichförmige Kreisbewegung eine beschleunigte Bewegung; die zugehörige Beschleunigung heißt Zentripetalbeschleunigung a_Z und zeigt zum Mittelpunkt.",
+      "Den Betrag der Zentripetalbeschleunigung gewinnt man aus der Geometrie der Kreisbahn: In der kurzen Zeit Δt dreht sich der Geschwindigkeitspfeil um denselben kleinen Winkel Δφ wie der Radius, und die Geschwindigkeitsänderung Δv zeigt zur Mitte. Ihr Betrag ist Δv ≈ v · Δφ. Mit Δφ = ω · Δt folgt a_Z = Δv / Δt = v · ω. Setzt man v = ω · r ein, erhältst du die beiden gebräuchlichen Formen a_Z = v² / r = ω² · r. Nach dem zweiten Newtonschen Gesetz ist die Zentripetalkraft dann F_Z = m · a_Z = m · v² / r = m · ω² · r.",
+      "Beispiel: Eine Kugel mit m = 0,20 kg kreist an einer Schnur auf einem Kreis mit r = 0,50 m und v = 3,0 m/s. Die Zentripetalbeschleunigung ist a_Z = (3,0 m/s)² / 0,50 m = 18 m/s², die Zentripetalkraft F_Z = 0,20 kg · 18 m/s² = 3,6 N. Diese 3,6 N bringt die Schnur auf; sie wirkt senkrecht zur Bewegung und zeigt zum Mittelpunkt. Die Kugel beschleunigt also zum Mittelpunkt hin, nicht von ihm weg.",
+      "Wichtig ist die Abgrenzung: Die Zentripetalkraft ist keine eigene Kraftart, sondern der Name für die Kraft, die in einer bestimmten Kreisbewegung die Richtung der Geschwindigkeit ändert. Am Pendel übernimmt das die Gewichtskraft, beim Karussell die Seilkraft, im Auto die Haftkraft der Reifen, bei der Erde die Gravitation. Die Zentrifugalkraft dagegen ist eine Scheinkraft: Sie entsteht nur in einem Bezugssystem, das sich mitdreht. Von außen betrachtet gibt es sie nicht, dort genügt die Zentripetalkraft. Die Aussage, im Auto drücke die Zentrifugalkraft nach außen, ist deshalb physikalisch ungenau: Real ist die Kraft des Sitzes, die dich zur Kurvenmitte zieht."
+    ],
+    "takeaway": "F_Z = m · v² / r zeigt zum Mittelpunkt; die Zentrifugalkraft ist eine Scheinkraft im mitbewegten Bezugssystem.",
+    "formulas": [
+      "a_Z = v² / r = ω² · r",
+      "F_Z = m · v² / r = m · ω² · r",
+      "Zentrifugalkraft: Scheinkraft im mitbewegten Bezugssystem"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-centripetal-acc",
+      "cp-centripetal"
+    ],
+    "quiz": {
+      "question": "Ein Ball kreist an einer Schnur. Die Schnur reißt. In welche Richtung fliegt der Ball weiter?",
+      "answer": "Tangential zur Kreisbahn, geradlinig weiter.",
+      "wrong": [
+        "Radial vom Mittelpunkt weg, also nach außen.",
+        "Auf einer Spirale langsam nach außen."
+      ],
+      "explanation": "Ohne Zentripetalkraft gibt es keine Kraft, die die Richtung der Geschwindigkeit ändert. Der Ball behält die momentane Geschwindigkeit, und die zeigt tangential zur Bahn."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Von der Kreisbahn zur Zentripetalkraft",
+      "instruction": "Bringe die Schritte in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Der Geschwindigkeitspfeil dreht sich in jedem Moment um den Winkel Δφ.",
+          "target": 0,
+          "feedback": "Am Anfang steht nur die Beobachtung: Die Richtung der Geschwindigkeit ändert sich."
+        },
+        {
+          "text": "Die Geschwindigkeitsänderung Δv zeigt zur Mitte des Kreises.",
+          "target": 1,
+          "feedback": "Erst die Richtung der Änderung verrät, dass eine Kraft zur Mitte wirkt."
+        },
+        {
+          "text": "Aus der Geometrie folgt Δv ≈ v · Δφ.",
+          "target": 2,
+          "feedback": "Beide Seiten des kleinen Dreiecks sind gleich lang, deshalb gilt dieser Zusammenhang."
+        },
+        {
+          "text": "Mit Δφ = ω · Δt ergibt sich a_Z = v · ω = v² / r = ω² · r.",
+          "target": 3,
+          "feedback": "Erst hier entsteht der Betrag der Beschleunigung, und er ist in ω² linear."
+        },
+        {
+          "text": "Nach Newton ist die wirksame Kraft F_Z = m · a_Z.",
+          "target": 4,
+          "feedback": "Erst am Ende wird aus der Beschleunigung die Kraft, die man am Faden messen kann."
+        }
+      ],
+      "conclusion": "Erst die Richtung, dann der Betrag, dann die Kraft: so entsteht die Zentripetalkraft aus der Trägheit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "An einer Schnur mit Länge r = 0,80 m kreist eine Kugel mit m = 0,30 kg. Ihre Bahngeschwindigkeit beträgt v = 4,0 m/s. Berechne Zentripetalbeschleunigung und Zentripetalkraft und benenne die Kraft, die hier wirkt.",
+        "hints": [
+          "Zuerst die Zentripetalbeschleunigung aus v und r",
+          "Dann die Kraft mit dem zweiten Newtonschen Gesetz"
+        ],
+        "model": "a_Z = (4,0 m/s)² / 0,80 m = 20 m/s². Die Zentripetalkraft ist F_Z = 0,30 kg · 20 m/s² = 6,0 N. Wirksam ist hier die Zugkraft der Schnur, die nach innen zum Mittelpunkt zeigt.",
+        "criteria": [
+          "a_Z mit Einheit m/s² berechnet",
+          "F_Z = m · a_Z angewendet",
+          "Zugkraft der Schnur als Zentripetalkraft benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Jemand sagt: „In der Kurve wirkt auf die Insassen die Zentrifugalkraft, deshalb muss das Auto sie mit der Haftkraft ausgleichen.“ Nimm aus Sicht einer Person am Straßenrand Stellung und erkläre, was passiert, wenn die Haftkraft kleiner wird als die nötige Zentripetalkraft.",
+        "hints": [
+          "Welche Kräfte gibt es von außen betrachtet?",
+          "Was würde bei einem Kräftegleichgewicht passieren?"
+        ],
+        "model": "Vom Straßenrand aus wirkt auf die Insassen eine reale Kraft zur Kurvenmitte, etwa vom Sitz und von der Tür. Sie ist die Zentripetalkraft und ändert nur die Richtung der Geschwindigkeit. Eine Zentrifugalkraft kommt in dieser Beschreibung nicht vor; sie wäre eine Scheinkraft im mitbewegten System. Wird die Haftkraft kleiner als die nötige Zentripetalkraft, kann die resultierende Kraft die Richtung der Geschwindigkeit nicht mehr ändern: Das Auto verliert den Halt und rutscht nach außen aus der Kurve.",
+        "criteria": [
+          "Bezugssystem benannt",
+          "Zentrifugalkraft als Scheinkraft eingeordnet",
+          "Folge einer zu kleinen Haftkraft beschrieben"
+        ]
+      }
+    },
+    "model": "centripetal",
+    "calculation": "centripetal"
+  },
+  {
+    "id": "kb-messreihe",
+    "stages": {
+      "ABU": "kb"
+    },
+    "title": "Messreihen zur Kreisbewegung auswerten",
+    "period": "Ph11 LB 3 (ABU): Kreisbewegung",
+    "intro": "Aus Messreihen liest man Gesetzmäßigkeiten ab. Die Messung selbst gehört in den Unterricht.",
+    "paragraphs": [
+      "Um den Zusammenhang zwischen Radialkraft, Radialbeschleunigung, Winkelgeschwindigkeit und Radius zu prüfen, misst man die Kraft, die ein kreisender Körper auf seine Aufhängung ausübt, und die zugehörige Winkelgeschwindigkeit. Weil sich dabei mehrere Größen gleichzeitig ändern können, darf immer nur eine Größe variiert werden; die anderen bleiben fest. Der Term F_Z = m · ω² · r sagt voraus: Bei festem m und r muss die Kraft mit dem Quadrat der Winkelgeschwindigkeit wachsen, bei festem m und ω mit dem Radius, bei festem r und ω mit der Masse. Trägst du F gegen ω², gegen r oder gegen m auf, erhältst du jeweils eine Gerade durch den Ursprung.",
+      "Damit die Messung trotz Streuung auswertbar wird, arbeitet man mit einer Ausgleichsgeraden: Man trägt die Messpunkte auf, zeichnet die Gerade, die den Punkten am besten entspricht, und liest Steigung und Abschnitt ab. Der Abschnitt ist Null, wenn die physikalische Beziehung eine direkte Proportionalität ist. Die Steigung ist dann die Proportionalitätskonstante: Aus F = m · ω² · r folgt für F über ω² die Steigung m · r, für F über r die Steigung m · ω² und für F über m die Steigung ω² · r. Jede Messung hat eine Messunsicherheit: Streuung der Messwerte, Ungenauigkeit beim Stoppen der Zeit und beim Messen des Radius. Die Ausgleichsgerade ist deshalb ehrlicher als ein einzelner Messpunkt.",
+      "Beispiel: Die nachgebildete Messreihe im Modell misst die Kraft an einem Körper mit m = 0,20 kg bei r = 0,40 m. Bei ω = 5,0 1/s ergibt sich rechnerisch F = 0,20 kg · (5,0 1/s)² · 0,40 m = 2,0 N. Der Messwert liegt bei 2,05 N; die Abweichung beträgt 2,5 %. Trägst du alle Messwerte gegen ω² auf, liegen die Punkte auf einer Geraden durch den Ursprung mit der Steigung m · r = 0,08 kg · m. Der Punkt bei ω = 5,0 1/s liegt damit bei ω² = 25 1/s² und F = 0,08 kg · m · 25 1/s² = 2,0 N.",
+      "Wichtig für die Auswertung: Die Messung selbst wird im Unterricht durchgeführt; die App zeigt eine nachgebildete Messreihe, mit der du die Auswertung übst. Trage deshalb immer die Unsicherheit mit, eine Angabe ohne Fehlerbereich wirkt genauer, als die Messung es ist. Und prüfe die Einheiten: Für F über ω² muss ω in 1/s stehen, für F über r der Radius in m, sonst wird die Steigung unlesbar."
+    ],
+    "takeaway": "F_Z = m · ω² · r: Trägst du F über ω², über r oder über m auf, ergibt sich eine Gerade durch den Ursprung mit der Steigung m · r, m · ω² oder ω² · r.",
+    "formulas": [
+      "F_Z = m · ω² · r",
+      "Steigung bei F über ω²: m · r",
+      "Steigung bei F über r: m · ω²",
+      "Steigung bei F über m: ω² · r",
+      "Messunsicherheit: Streuung, Zeitmessung und Radiusmessung"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-centripetal",
+      "up-circular"
+    ],
+    "quiz": {
+      "question": "Du willst prüfen, ob F_Z proportional zu ω² ist. Welche Auftragung liefert eine Gerade durch den Ursprung?",
+      "answer": "F_Z gegen ω² auftragen, bei festem m und festem r.",
+      "wrong": [
+        "F_Z gegen ω auftragen, bei festem m und festem r.",
+        "F_Z gegen die Umlaufdauer t auftragen, bei festem m und festem r."
+      ],
+      "explanation": "F_Z = m · ω² · r ist in ω² linear. Trägst du F gegen ω auf, ergibt sich eine Parabel; gegen die Umlaufdauer ergibt sich gar kein linearer Zusammenhang."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was misst du, was rechnest du?",
+      "instruction": "Ordne jede Größe der Messreihe dem Schritt zu, zu dem sie gehört.",
+      "categories": [
+        "direkt am Versuch abgelesen",
+        "aus den Messwerten berechnet",
+        "vor dem Versuch festgelegt"
+      ],
+      "entries": [
+        {
+          "text": "Umlaufdauer T mit der Stoppuhr",
+          "target": 0,
+          "feedback": "Die Zeit für einen Umlauf liest du am Stoppuhr ab."
+        },
+        {
+          "text": "Bahnradius r mit dem Lineal",
+          "target": 0,
+          "feedback": "Den Abstand zur Achse misst du direkt mit dem Lineal."
+        },
+        {
+          "text": "Zugkraft am Faden",
+          "target": 0,
+          "feedback": "Der Kraftsensor zeigt die Kraft an, die auf die Aufhängung wirkt."
+        },
+        {
+          "text": "Winkelgeschwindigkeit ω = 2π / T",
+          "target": 1,
+          "feedback": "Die Winkelgeschwindigkeit entsteht erst aus der gemessenen Umlaufdauer."
+        },
+        {
+          "text": "Radialbeschleunigung a_Z = ω² · r",
+          "target": 1,
+          "feedback": "Auch die Radialbeschleunigung wird erst aus den Messwerten berechnet."
+        },
+        {
+          "text": "Masse m des Versuchskörpers",
+          "target": 2,
+          "feedback": "Die Masse wird vor dem Versuch gewogen und dann festgehalten."
+        }
+      ],
+      "conclusion": "Nur was du selbst misst, trägst du direkt ein; alles Weitere leitest du aus den Messwerten ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Versuchskörper mit m = 0,30 kg hängt an einem Kraftsensor und kreist auf einer Bahn mit r = 0,50 m. Der Sensor zeigt 2,75 N, die Umlaufdauer beträgt 1,5 s. Berechne die Winkelgeschwindigkeit, die erwartete Zentripetalkraft und die prozentuale Abweichung des Messwerts.",
+        "hints": [
+          "Die Winkelgeschwindigkeit folgt aus der Umlaufdauer",
+          "Erwartete Kraft über F_Z = m · ω² · r; die Abweichung ist (F_Mess − F_erwartet) / F_erwartet"
+        ],
+        "model": "ω = 2π / 1,5 s ≈ 4,19 1/s. Erwartet wird F_Z = 0,30 kg · (4,19 1/s)² · 0,50 m ≈ 2,63 N. Der Messwert 2,75 N liegt um 0,12 N darüber, das sind rund 4,5 %. Solche Abweichungen kommen vom ungenauen Stoppen der Umlaufdauer und vom Messen des Radius.",
+        "criteria": [
+          "ω = 2π / T mit Einheit 1/s",
+          "F_Z = m · ω² · r eingesetzt und mit Einheit N angegeben",
+          "Abweichung in Prozent mit Bezugsgröße genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Aus dem Unterricht liegt dir eine Messreihe vor: Bei fester Masse m = 0,25 kg und festem Radius r = 0,30 m beträgt die Radialkraft bei ω = 4,0 1/s den Wert 1,20 N und bei ω = 6,0 1/s den Wert 2,70 N. Berechne für beide Messpunkte den Quotienten F / ω² und erkläre, warum die Messreihe den Term F_Z = m · ω² · r stützt.",
+        "hints": [
+          "Der Quotient F / ω² muss für beide Messpunkte gebildet werden",
+          "Was bedeutet es, wenn dieser Quotient gleich bleibt?"
+        ],
+        "model": "F / ω² ist bei beiden Messpunkten gleich: 1,20 N / (4,0 1/s)² = 0,075 kg · m und 2,70 N / (6,0 1/s)² = 0,075 kg · m. Ein konstanter Quotient F / ω² bei festem m und r ist das Kennzeichen der direkten Proportionalität F ~ ω². Der Wert entspricht m · r = 0,25 kg · 0,30 m = 0,075 kg · m. Damit ist der quadratische Zusammenhang bestätigt.",
+        "criteria": [
+          "Quotient F / ω² für beide Messpunkte berechnet",
+          "Gleichheit der Quotienten als Nachweis der Proportionalität erkannt",
+          "m · r als Wert des Quotienten angegeben"
+        ]
+      }
+    },
+    "model": "centriexp",
+    "calculation": "centriexp"
+  },
+  {
+    "id": "kb-kurve",
+    "stages": {
+      "ABU": "kb"
+    },
+    "title": "Kurvenfahrt und Haftkraft",
+    "period": "Ph11 LB 3 (ABU): Kreisbewegung",
+    "intro": "In jeder Kurve wirkt eine Kraft nach innen. Die Frage ist nur, ob die Reifen sie liefern können.",
+    "paragraphs": [
+      "Fährt ein Auto mit konstanter Winkelgeschwindigkeit durch eine Kurve, ist das eine Kreisbewegung. Auf das Auto wirken die Gewichtskraft F_G = m · g nach unten, die Normalkraft F_N nach oben und die Haftkraft F_R in der Fahrbahnbene. In der Kurve muss die Haftkraft eine Komponente zur Kurvenmitte liefern; diese Komponente ist die Zentripetalkraft. Für eine ebene Kurve gilt F_Z = m · v² / r, und für das Nichtschleifen gilt F_R ≤ μ · F_N = μ · m · g. Damit die Reifen halten, muss also m · v² / r ≤ μ · m · g gelten.",
+      "Die Masse kürzt sich aus dieser Ungleichung heraus: Ob ein Fahrzeug rutscht, hängt nicht von seinem Gewicht ab, sondern nur vom Kurvenradius r, vom Haftbeiwert μ und von der Geschwindigkeit v. Die maximal mögliche Geschwindigkeit ist v_max = √(μ · g · r). Je enger die Kurve und je schlechter die Haftung, desto kleiner ist v_max. Genau das ist der physikalische Grund für Geschwindigkeitsbegrenzungen, vor allem in Kurven: Nicht die Masse des Fahrzeugs entscheidet, sondern die Haftung der Fahrbahn und der Radius.",
+      "Beispiel: Ein Traktor mit m = 3000 kg fährt mit 30 km/h durch eine Kurve mit r = 50 m. Die nötige Zentripetalkraft beträgt F_Z = 3000 kg · (8,33 m/s)² / 50 m ≈ 4163 N. Bei trockener Fahrbahn mit μ = 0,8 ist die größtmögliche Haftkraft F_R,max = 0,8 · 3000 kg · 9,81 m/s² ≈ 23 544 N, also deutlich mehr als nötig; v_max = √(0,8 · 9,81 m/s² · 50 m) ≈ 19,8 m/s ≈ 71 km/h. Auf nasser Fahrbahn mit μ = 0,4 sinkt v_max auf √(0,4 · 9,81 m/s² · 50 m) ≈ 14,0 m/s ≈ 50 km/h. Mit 30 km/h rutscht der Traktor also nicht, auf nasser Fahrbahn bleibt aber nur wenig Reserve.",
+      "In einer geneigten Kurve ändert sich die Rechnung: Die Normalkraft ist kleiner als m · g, weil ein Teil des Gewichts in die Hangrichtung wirkt, und die Haftkraft steht nicht mehr waagerecht zur Fahrbahn. Ihre Komponente zur Kurvenmitte ist dann kleiner. Für die Beurteilung von Geschwindigkeitsbegrenzungen ist außerdem wichtig, dass der Haftbeiwert vom Zustand der Fahrbahn abhängt: trocken, nass, mit Laub oder im Winter."
+    ],
+    "takeaway": "Die Haftkraft liefert die Zentripetalkraft; rutscht das Fahrzeug, ist die nötige Kraft größer als die größtmögliche Haftkraft μ · m · g, und die Masse kürzt sich heraus.",
+    "formulas": [
+      "F_Z = m · v² / r",
+      "F_R,max = μ · m · g",
+      "v_max = √(μ · g · r)",
+      "μ: Haftbeiwert der Fahrbahn"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-friction",
+      "cp-centripetal"
+    ],
+    "quiz": {
+      "question": "Ein Auto und ein Lastwagen fahren mit derselben Geschwindigkeit durch dieselbe Kurve. Welcher rutscht zuerst weg?",
+      "answer": "Keiner ist stärker gefährdet: Aus F_R,max = μ · m · g und F_Z = m · v² / r kürzt sich die Masse heraus.",
+      "wrong": [
+        "Der Lastwagen, weil er die größere Masse hat.",
+        "Das Auto, weil es leichter ist und deshalb weniger Haftkraft zur Verfügung hat."
+      ],
+      "explanation": "Sowohl die nötige Zentripetalkraft als auch die mögliche Haftkraft sind proportional zur Masse. Die Rutschgefahr hängt deshalb nur von v, r und μ ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Kraft hält das Auto in der Kurve?",
+      "instruction": "Ordne jede Kraft der Richtung zu, in der sie beim Kurvenfahren wirkt.",
+      "categories": [
+        "senkrecht zur Fahrbahn nach oben",
+        "senkrecht zur Fahrbahn nach unten",
+        "in der Fahrbahnbene zur Kurvenmitte",
+        "in der Fahrbahnbene entgegen der Fahrtrichtung"
+      ],
+      "entries": [
+        {
+          "text": "Gewichtskraft F_G = m · g",
+          "target": 1,
+          "feedback": "Die Gewichtskraft zieht senkrecht nach unten."
+        },
+        {
+          "text": "Normalkraft F_N",
+          "target": 0,
+          "feedback": "Die Fahrbahn drückt das Fahrzeug senkrecht nach oben."
+        },
+        {
+          "text": "Haftkraft F_R der Reifen",
+          "target": 2,
+          "feedback": "Nur die Haftkraft kann die Richtung der Geschwindigkeit ändern; sie wirkt zur Kurvenmitte."
+        },
+        {
+          "text": "Luftwiderstand",
+          "target": 3,
+          "feedback": "Der Luftwiderstand wirkt entgegen der Fahrtrichtung und bremst."
+        },
+        {
+          "text": "Zugkraft zwischen Zugmaschine und Anhänger",
+          "target": 2,
+          "feedback": "Der Anhänger wird in die Kurve gezogen; die Zugkraft zeigt zur Kurvenmitte."
+        }
+      ],
+      "conclusion": "Nur die Kräfte in der Fahrbahnbene zur Kurvenmitte können die Kreisbahn erzeugen; alle anderen ändern den Betrag der Geschwindigkeit nicht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Sprinter mit m = 80 kg läuft in einer Kurve mit r = 100 m und v = 10 m/s. Berechne die nötige Zentripetalkraft und vergleiche sie mit der größtmöglichen Haftkraft bei einem Haftbeiwert von 0,5.",
+        "hints": [
+          "Die nötige Kraft folgt aus F_Z = m · v² / r",
+          "Die größtmögliche Haftkraft ist μ · m · g"
+        ],
+        "model": "F_Z = 80 kg · (10 m/s)² / 100 m = 80 N. Die größtmögliche Haftkraft beträgt F_R,max = 0,5 · 80 kg · 9,81 m/s² ≈ 392 N. Die nötige Kraft ist damit viel kleiner; v_max = √(0,5 · 9,81 m/s² · 100 m) ≈ 22,1 m/s ≈ 80 km/h.",
+        "criteria": [
+          "F_Z mit Einheit N berechnet",
+          "Haftkraft über μ · m · g berechnet",
+          "Vergleich mit Voraussage begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Landstraßenkurve hat r = 60 m. Berechne die maximal mögliche Geschwindigkeit bei trockener Fahrbahn (μ = 0,8), bei Regen (μ = 0,4) und bei Schnee (μ = 0,2). Beurteile anschließend, ob eine Geschwindigkeitsbegrenzung auf 50 km/h für diese Kurve sinnvoll ist.",
+        "hints": [
+          "v_max = √(μ · g · r) mit g = 9,81 m/s²",
+          "Vergleiche alle drei Werte mit der geplanten Begrenzung"
+        ],
+        "model": "Mit v_max = √(μ · g · r) ergibt sich trocken (μ = 0,8) √(0,8 · 9,81 m/s² · 60 m) ≈ 21,7 m/s ≈ 78 km/h, bei Regen (μ = 0,4) ≈ 15,3 m/s ≈ 55 km/h, bei Schnee (μ = 0,2) ≈ 10,8 m/s ≈ 39 km/h. Eine Begrenzung auf 50 km/h wäre bei trockener und bei nasser Fahrbahn unnötig streng, bei Schnee aber immer noch zu hoch: Sie schützt dann nicht. Nötig wäre eine niedrigere Grenze oder ein Hinweis auf die winterlichen Bedingungen.",
+        "criteria": [
+          "v_max = √(μ · g · r) für die drei Zustände berechnet",
+          "Werte in km/h umgerechnet",
+          "Begrenzung beurteilt und mit den Zahlen begründet"
+        ]
+      }
+    },
+    "model": "curve",
+    "calculation": "curve"
+  },
+  {
+    "id": "kb-schutz",
+    "stages": {
+      "ABU": "kb"
+    },
+    "title": "Schutzeinrichtungen und Höchstdrehzahlen",
+    "period": "Ph11 LB 3 (ABU): Kreisbewegung",
+    "intro": "Zu schnell drehende Teile reißen, fliegen auseinander und gefährden Menschen.",
+    "paragraphs": [
+      "Maschinen mit rotierenden Teilen sind im Alltag überall: Spindeln von Fräsmaschinen, Rührwerke in Tankstellen, Schleifscheiben, Lüfterräder, Mähwerksensen am Traktor. Damit die Bedienung sicher ist, muss man wissen, wie stark ein Teil durch die Drehung belastet wird. Entscheidend ist die Erkenntnis aus dem vorherigen Lernbereich: Der Körper eines rotierenden Teils braucht eine Kraft zur Mitte, F_Z = m · ω² · r. Diese Kraft wird vom Antrieb aufgebracht; sie belastet die Aufhängung des Teils genauso stark, wie sie das Teil nach außen drückt. Deshalb spricht man von der Fliehkraft: Sie ist die nach außen gerichtete Belastung durch die Trägheit des Teils, aber keine zusätzliche Kraft.",
+      "Für die Praxis ist die Abhängigkeit entscheidend: F_Z = m · ω² · r. Wird die Drehzahl verdoppelt, vervierfacht sich die Belastung; das gilt für die Zugspannung im Material genauso wie für die Kraft auf die Lager. Der Radius wirkt nur linear, die Masse ebenfalls. Aus dieser starken Abhängigkeit von ω² folgt die Notwendigkeit einer Höchstdrehzahl: Sie begrenzt die Belastung auf das, was das Bauteil aushält. Eine Höchstdrehzahl ist deshalb keine Willkür, sondern eine Grenze aus der Festigkeit des Materials.",
+      "Beispiel: Eine Schleifscheibe mit m = 1,2 kg hat einen Radius von 0,125 m und soll mit 6000 Umdrehungen pro Minute laufen. Die Winkelgeschwindigkeit ist ω = 2π · 6000 / 60 s ≈ 628,3 1/s, die Bahngeschwindigkeit am Rand v = ω · r ≈ 78,5 m/s. Die Kraft, die das Material aushalten muss, beträgt F_Z = 1,2 kg · (628,3 1/s)² · 0,125 m ≈ 59 200 N. Das entspricht dem Gewicht von etwa 6 t. Bei der halben Drehzahl (3000 Umdrehungen pro Minute) sinkt die Belastung auf ein Viertel, also auf rund 14 800 N.",
+      "Schutzeinrichtungen und Höchstdrehzahlen wirken auf zwei Arten. Die Höchstdrehzahl steht auf dem Typenschild oder in der Betriebsanleitung und begrenzt die Drehzahl, damit das Bauteil nicht überlastet wird. Schutzeinrichtungen wie Schutzhauben, Schutzabdeckungen, Gitter, Spaltschutz an bewegten Teilen und Not-Aus-Schalter schützen Menschen vor dem direkten Kontakt mit der Gefahrenstelle. Ein Verbot des Betriebs mit offenen Schutzeinrichtungen gehört deshalb zur Bedienungsanweisung. Schutzeinrichtung und Höchstdrehzahl ergänzen sich: Keine von beiden ersetzt die andere."
+    ],
+    "takeaway": "F_Z = m · ω² · r: Die Belastung wächst mit dem Quadrat der Drehzahl, deshalb begrenzt eine Höchstdrehzahl das Bauteil, während Schutzeinrichtungen den Menschen schützen.",
+    "formulas": [
+      "F_Z = m · ω² · r",
+      "ω = 2π · n / 60 (n in 1/min)",
+      "v = ω · r",
+      "Höchstdrehzahl: Grenze aus der Festigkeit des Bauteils"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-centripetal",
+      "cp-rotation"
+    ],
+    "quiz": {
+      "question": "Eine Maschine läuft mit halber Drehzahl. Was passiert mit der Belastung des rotierenden Teils?",
+      "answer": "Sie sinkt auf ein Viertel, weil F_Z = m · ω² · r gilt.",
+      "wrong": [
+        "Sie halbiert sich, weil die Belastung linear mit der Drehzahl wächst.",
+        "Sie bleibt gleich, weil die Masse des Teils gleich bleibt."
+      ],
+      "explanation": "Die Belastung hängt vom Quadrat der Winkelgeschwindigkeit ab. Wird ω halbiert, sinkt ω² auf ein Viertel, und damit auch die Kraft."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "So prüfst du eine Maschine vor dem Betrieb",
+      "instruction": "Bringe die Schritte in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Schutzeinrichtungen auf Vollständigkeit und festen Sitz prüfen.",
+          "target": 0,
+          "feedback": "Der Schutz des Menschen steht an erster Stelle, noch bevor die Maschine läuft."
+        },
+        {
+          "text": "Höchstdrehzahl n_max vom Typenschild oder aus der Betriebsanleitung ablesen.",
+          "target": 1,
+          "feedback": "Die Grenze steht in den Unterlagen des Herstellers."
+        },
+        {
+          "text": "Aktuelle Drehzahl n in 1/min ablesen oder mit dem Drehzahlmesser messen.",
+          "target": 2,
+          "feedback": "Erst der Ist-Wert erlaubt den Vergleich mit der Grenze."
+        },
+        {
+          "text": "Winkelgeschwindigkeit ω = 2π · n / 60 berechnen.",
+          "target": 3,
+          "feedback": "Aus der Drehzahl pro Minute wird die Winkelgeschwindigkeit in 1/s."
+        },
+        {
+          "text": "Belastung F_Z = m · ω² · r bestimmen und mit der zulässigen Belastung vergleichen.",
+          "target": 4,
+          "feedback": "Erst der Vergleich mit der zulässigen Belastung sagt, ob die Drehzahl erlaubt ist."
+        }
+      ],
+      "conclusion": "Schutz für den Menschen und Festigkeit des Bauteils sind zwei getrennte Aufgaben; eine Höchstdrehzahl ersetzt keine Schutzeinrichtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Rührspirale in einem Gärtank hat m = 8 kg; die Schaufeln sitzen 0,35 m von der Achse entfernt. Die Spirale dreht mit 90 Umdrehungen pro Minute. Berechne die Winkelgeschwindigkeit, die Bahngeschwindigkeit der Schaufelspitze und die Kraft, die die Aufhängung aufnehmen muss.",
+        "hints": [
+          "ω = 2π · n / 60 mit n in 1/min",
+          "F_Z = m · ω² · r"
+        ],
+        "model": "ω = 2π · 90 / 60 s ≈ 9,42 1/s. Die Schaufelspitze hat v = 9,42 1/s · 0,35 m ≈ 3,30 m/s. Die Aufhängung muss F_Z = 8 kg · (9,42 1/s)² · 0,35 m ≈ 249 N aufnehmen. Bei doppelter Drehzahl wären es rund viermal so viel, also etwa 995 N.",
+        "criteria": [
+          "ω mit Einheit 1/s berechnet",
+          "v = ω · r angewendet",
+          "F_Z = m · ω² · r mit Einheit N angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Drehmaschine ist ein Fräser mit m = 0,8 kg und einem Radius von 0,03 m eingespannt. Die Betriebsanleitung gibt eine Höchstdrehzahl von 20 000 1/min an. Berechne die Winkelgeschwindigkeit bei dieser Höchstdrehzahl, die Bahngeschwindigkeit am Fräserumfang und die Kraft auf die Aufhängung. Beurteile anschließend, ob 24 000 1/min noch vertretbar sind.",
+        "hints": [
+          "ω = 2π · n / 60",
+          "Vergleiche die Kraft bei 24 000 1/min mit der Kraft bei der Höchstdrehzahl"
+        ],
+        "model": "Bei 20 000 1/min ist ω = 2π · 20 000 / 60 s ≈ 2094 1/s; der Fräserumfang läuft mit v = 2094 1/s · 0,03 m ≈ 62,8 m/s. Die Aufhängung muss F_Z = 0,8 kg · (2094 1/s)² · 0,03 m ≈ 105 000 N aufnehmen. Bei 24 000 1/min wäre ω ≈ 2513 1/s und die Belastung läge bei rund 152 000 N, also um den Faktor 1,44 höher. Das ist mehr, als das Bauteil nach der Betriebsanleitung aushalten soll: Die Drehzahl liegt über der Höchstdrehzahl und ist nicht zulässig.",
+        "criteria": [
+          "ω und v aus der Höchstdrehzahl berechnet",
+          "Belastung bei der Höchstdrehzahl mit Einheit N bestimmt",
+          "Belastung bei 24 000 1/min verglichen und das Urteil begründet"
+        ]
+      }
+    },
+    "model": "drehzahl",
+    "calculation": "drehzahl"
+  }
+]
