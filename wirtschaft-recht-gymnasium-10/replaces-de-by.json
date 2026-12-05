@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Proposal by the package author (2026-12-05). Not approved; only Thomas approves a mapping.",
-  "note": "Proposal: 2 A (Grade 8 J01 market price, Grade 8 J03 schwebend unwirksam), 0 B, 10 C keep-active. The cell declares no replaces and no retired_items. Grade 8 J04 and Grade 10 J01 to J03 are already retired by the approved WR 8 and WR 9 mappings. The Grade 11 and Grade 12 cells (macroeconomics, market forms in depth) are left to later packages.",
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #277, 2026-12-05: „Approve mapping“ — his answer to the question whether he approves the proposed card mapping (2 A, 10 C). It settles the three open questions as proposed: the Grade 8 items J01 and J03 move into this cell, the J03 successor lives here and not in wirtschaft-recht-gymnasium-9, and Grade 9 J03 stays active.",
+  "note": "Approved: 2 A, 0 B, 10 C. Grade 8 J01 (market price) and Grade 8 J03 (schwebend unwirksam) move their histories to one successor each (replaces). The ten C items stay active; nothing is retired. Grade 8 J04 and Grade 10 J01 to J03 were already retired by the approved WR 8 and WR 9 mappings. The Grade 11 and Grade 12 cells are left to later packages.",
   "source_repository": "zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
   "sources": [
@@ -36,8 +36,8 @@
       "de_by_question": "Was passiert auf einem vollkommenen Markt mit dem Marktpreis, wenn bei unverändertem Angebot die Nachfrage der Konsumenten plötzlich stark ansteigt (Nachfrageüberhang)?",
       "category": "A",
       "academy_slug": "wrg10-koordination-praemissen-nachfrage-steigt",
-      "action": "propose-replace-after-approval",
-      "reason": "Same atomic retrieval: with unchanged supply, rising demand raises the market price (new card: the equilibrium price rises). The market model is a WR 10 competence in both Fachlehrpläne (WWG LB 3, other Ausbildungsrichtungen LB 1); the approved WR 8 mapping kept J01 active because neither WR 8 nor WR 9 teaches it. Whether this neighbouring Grade 8 item moves here is a question for Thomas."
+      "action": "replace",
+      "reason": "Same atomic retrieval: with unchanged supply, rising demand raises the market price (new card: the equilibrium price rises). The market model is a WR 10 competence in both Fachlehrpläne (WWG LB 3, other Ausbildungsrichtungen LB 1); the approved WR 8 mapping kept J01 active because neither WR 8 nor WR 9 teaches it."
     },
     {
       "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
@@ -54,8 +54,8 @@
       "de_by_question": "Welchen rechtlichen Status haben Kaufverträge, die von beschränkt geschäftsfähigen Minderjährigen (7 bis unter 18 Jahre) ohne vorherige Einwilligung der Eltern und ohne Taschengeldparagraf (§ 110 BGB) geschlossen werden?",
       "category": "A",
       "academy_slug": "wrg10-geschaeftsfaehigkeit-schwebend",
-      "action": "propose-replace-after-approval",
-      "reason": "Same atomic retrieval: a contract of a person with limited capacity without consent and outside § 110 BGB is schwebend unwirksam. Legal capacity is WR 10 LB 2 for HG, SG, NTG, MuG and SWG; WWG pupils learn it in WR 9, whose approved mapping left J03 to the Grade 8 mapping, which kept it active. Open for Thomas: successor here (reaches the five non-WWG Ausbildungsrichtungen) or in wirtschaft-recht-gymnasium-9."
+      "action": "replace",
+      "reason": "Same atomic retrieval: a contract of a person with limited capacity without consent and outside § 110 BGB is schwebend unwirksam. Legal capacity is WR 10 LB 2 for HG, SG, NTG, MuG and SWG; WWG pupils learn it in WR 9, whose approved mapping left J03 to the Grade 8 mapping, which kept it active. The successor lives here, where it reaches the five non-WWG Ausbildungsrichtungen."
     },
     {
       "de_by_cell": "de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz",
@@ -91,7 +91,7 @@
       "category": "C",
       "academy_slug": null,
       "action": "keep-active",
-      "reason": "The item asks the primary objective of the European System of Central Banks (price stability). The lesson ge-geldwert (other Ausbildungsrichtungen, LB 1) has a card on the ECB's 2 % target, which is a different retrieval, and the WWG plan has no monetary policy. It stays active; whether it should become an A row on a new card is a question for Thomas."
+      "reason": "The item asks the primary objective of the European System of Central Banks (price stability). The lesson ge-geldwert (other Ausbildungsrichtungen, LB 1) has a card on the ECB's 2 % target, which is a different retrieval, and the WWG plan has no monetary policy. It stays active as approved."
     },
     {
       "de_by_cell": "de-by:gymnasium-9-wirtschaft-recht-arbeitsrecht-soziale-marktwirtschaft-konjunktur",

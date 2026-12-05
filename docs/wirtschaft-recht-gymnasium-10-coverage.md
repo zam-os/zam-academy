@@ -51,28 +51,26 @@ The WWG lessons, the shared market lessons and the lesson on saving (`geldanlage
 
 ## Legacy cards
 
-[`replaces-de-by.json`](../wirtschaft-recht-gymnasium-10/replaces-de-by.json) is a proposal
-(`"status": "proposal-only"`, `"approved": null`). It maps the twelve items of the three `de-by` Gymnasium cells for
+[`replaces-de-by.json`](../wirtschaft-recht-gymnasium-10/replaces-de-by.json) was approved by Thomas on 2026-12-05
+(Claude Code chat for PR 277: „Approve mapping“). It maps the twelve items of the three `de-by` Gymnasium cells for
 Grades 8 to 10 at zam-os/zam `d1fcaaa1`; the snapshots and their SHA-256 are in `tests/fixtures/`. The Grade 11 and
 12 cells (macroeconomics, market forms in depth) belong to later packages.
 
-| Item | Category | Proposal |
+| Item | Category | Decision |
 | --- | --- | --- |
-| Grade 8 J01: market price when demand rises | A | `wrg10-koordination-praemissen-nachfrage-steigt` |
-| Grade 8 J02: synthesis circular flow, market model | C | keep active |
-| Grade 8 J03: contract of a minor without consent | A | `wrg10-geschaeftsfaehigkeit-schwebend` |
+| Grade 8 J01: market price when demand rises | A | history moves to `wrg10-koordination-praemissen-nachfrage-steigt` |
+| Grade 8 J02: synthesis circular flow, market model | C | stays active |
+| Grade 8 J03: contract of a minor without consent | A | history moves to `wrg10-geschaeftsfaehigkeit-schwebend` |
 | Grade 8 J04 | C | already retired by the approved WR 8 mapping |
-| Grade 9 J01 to J04: collective bargaining, labour law, ECB, business cycle | C | keep active |
+| Grade 9 J01 to J04: collective bargaining, labour law, ECB, business cycle | C | stay active |
 | Grade 10 J01 to J03 | C | already retired by the approved WR 9 mapping |
-| Grade 10 J04: company forms and financing | C | keep active |
+| Grade 10 J04: company forms and financing | C | stays active |
 
-Open questions for Thomas:
+The approval settles the questions put in the PR as proposed: both neighbouring Grade 8 items move here, the J03
+successor lives in this cell (it reaches HG, SG, NTG, MuG and SWG) rather than in `wirtschaft-recht-gymnasium-9`, and
+Grade 9 J03 on the ECB's primary objective stays active.
 
-1. May the two neighbouring Grade 8 items J01 and J03 move into this cell? The approved WR 8 mapping kept J01
-   active because neither WR 8 nor WR 9 teaches the market model, and J03 active for a later package.
-2. For J03, should the successor be here (it reaches HG, SG, NTG, MuG and SWG) or in `wirtschaft-recht-gymnasium-9`
-   (WWG)?
-3. Grade 9 J03 asks the primary objective of the ECB. `ge-geldwert` has a card on the 2 % target, a different
-   retrieval. Keep it active, or add a dedicated successor card?
-
-Until the mapping is approved, the cell declares no `replaces` and no `retired_items`, and nothing moves.
+`wirtschaft-recht-gymnasium-10/scripts/validate-migration.mjs` (a `cellChecks` entry in `scripts/package-ci.json`)
+installs the legacy cells, records reviews and then installs this cell. It checks that the two histories move
+unchanged, the two old ids leave active reviews, the ten C items stay active, repeated installs change nothing, and a
+learner holding cards on both an old id and its successor makes the install refuse and roll back.

@@ -175,7 +175,6 @@ it("pins the cell's ULIDs, prerequisite links, curricula and lesson deep links",
       expect(item.id).toBe((record.items as Record<string, string>)[item.slug]);
       expect(item.source_link).toBe(atom.source_link);
       expect(parseTrainingDeepLink(new URL(item.source_link).hash)).toEqual({ lessonId: lesson.id });
-      expect("replaces" in item).toBe(false);
       if (item.tier === "tier1_fast") {
         expect(item.fast_check?.options).toHaveLength(2);
         expect(item.fast_check?.options[0]).toBe(item.concept);
@@ -189,9 +188,11 @@ it("pins the cell's ULIDs, prerequisite links, curricula and lesson deep links",
   }
 });
 
-it("proposes, but does not approve, the legacy mapping of the Grade 8 to 10 cells", async () => {
-  expect(mapping.status).toBe("proposal-only");
-  expect(mapping.approved).toBeNull();
+it("applies the approved mapping: two histories move, nothing is retired", async () => {
+  expect(mapping.status).toBe("approved");
+  expect(mapping.approved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  expect(mapping.source).toContain(mapping.approved);
+  expect(mapping.source).toContain("Approve mapping");
   expect("retired_items" in cell).toBe(false);
   const fixtures = new Map([
     ["de-by:gymnasium-8-wirtschaft-recht-markt-geld-verbraucherschutz", legacyEight],
@@ -222,12 +223,20 @@ it("proposes, but does not approve, the legacy mapping of the Grade 8 to 10 cell
     expect(row.reason.length).toBeGreaterThan(40);
     if (row.category === "C") {
       expect(row.academy_slug).toBeNull();
-      expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+      expect(row.action).toBe("keep-active");
     } else {
-      expect(row.action).toBe("propose-replace-after-approval");
+      expect(row.action).toBe("replace");
       expect(slugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);
     }
   }
+  const items = cell.atoms.flatMap((atom) => atom.practice_items) as Array<{ slug: string; replaces?: string[] }>;
+  expect(
+    items.filter((item) => item.replaces).map((item) => [item.slug, item.replaces]),
+  ).toEqual(
+    mapping.rows
+      .filter((row) => row.action === "replace")
+      .map((row) => [row.academy_slug, [row.de_by_id]]),
+  );
   expect(mapping.rows.filter((row) => row.category === "A").map((row) => row.academy_slug)).toEqual([
     "wrg10-koordination-praemissen-nachfrage-steigt",
     "wrg10-geschaeftsfaehigkeit-schwebend",

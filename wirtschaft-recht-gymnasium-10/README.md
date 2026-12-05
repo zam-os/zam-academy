@@ -48,8 +48,9 @@ account, use **Fortschritt zurücksetzen** to clear both at the end of a session
   `node scripts/check-curriculum.mjs <wwg.html> <andere.html>` after installing the app dependencies.
 - [ZAM cell](cell.json) declares one atom per lesson. WWG lessons bind the track `WWG`, lessons of the other plan
   the tracks HG, SG, NTG, MuG and SWG. The practice items link to the lesson through its stable `#lesson=` URL.
-- The [legacy card mapping](replaces-de-by.json) is a proposal only (`"approved": null`): two A rows and ten C rows,
-  explained in the [coverage notes](../docs/wirtschaft-recht-gymnasium-10-coverage.md). The cell declares no
-  `replaces` and no `retired_items` until Thomas approves the mapping.
+- The [legacy card mapping](replaces-de-by.json) was approved by Thomas on 2026-12-05: two old cards (Grade 8 J01
+  and J03) move their review histories to one successor each (`replaces`), ten stay active, nothing is retired.
+  `scripts/validate-migration.mjs` checks the move; the [coverage notes](../docs/wirtschaft-recht-gymnasium-10-coverage.md)
+  give the reasons.
 
 Package version 0.0 is ready for first publication. Review by a teacher of this grade is open.
