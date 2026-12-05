@@ -144,6 +144,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geschichte/Politik/Geographie 5 Mittelschule (LehrplanPLUS Bayern) | [`gpg-mittelschule-5/`](gpg-mittelschule-5/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-5` |
 | Geschichte/Politik/Geographie 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-8/`](gpg-mittelschule-8/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-8` |
 | Geschichte/Politik/Geographie 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse und M-Zug) | [`gpg-mittelschule-9/`](gpg-mittelschule-9/) | Built by Pages on merge | `zam-academy:gpg-mittelschule-9` |
+| Geography 10 Mittelschule (GPG learning area 1, M10, Bavaria) | [`geographie-mittelschule-10/`](geographie-mittelschule-10/) | Built by Pages on merge | `zam-academy:geographie-mittelschule-10` |
 | Politics and Society 6 Mittelschule (GPG learning area 3, Bavaria) | [`politik-mittelschule-6/`](politik-mittelschule-6/) | Built by Pages on merge | `zam-academy:politik-mittelschule-6` |
 | Politics and Society 7 Mittelschule (GPG learning area 3, R7 and M7, Bavaria) | [`politik-mittelschule-7/`](politik-mittelschule-7/) | Built by Pages on merge | `zam-academy:politik-mittelschule-7` |
 | Natur und Technik 5 Mittelschule (LehrplanPLUS Bayern) | [`nt-mittelschule-5/`](nt-mittelschule-5/) | Built by Pages on merge | `zam-academy:nt-mittelschule-5` |
@@ -273,6 +274,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte/Politik/Geographie 5 Mittelschule: cd gpg-mittelschule-5 (dev server on :5241)
 # Geschichte/Politik/Geographie 8 Mittelschule: cd gpg-mittelschule-8 (dev server on :5298)
 # Geschichte/Politik/Geographie 9 Mittelschule: cd gpg-mittelschule-9 (dev server on :5328)
+# Geography 10 Mittelschule: cd geographie-mittelschule-10 (dev server on :5347)
 # Politics and Society 6 Mittelschule: cd politik-mittelschule-6 (dev server on :5261)
 # Politics and Society 7 Mittelschule: cd politik-mittelschule-7 (dev server on :5270)
 # Natur und Technik 5 Mittelschule: cd nt-mittelschule-5 (dev server on :5243)
