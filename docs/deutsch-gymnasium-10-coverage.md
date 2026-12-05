@@ -24,16 +24,16 @@ The neighbouring curricula were fetched ([Grade 9](https://www.lehrplanplus.baye
 
 ## Legacy review history
 
-The [mapping](../deutsch-gymnasium-10/replaces-de-by.json) is **proposal-only** (`"status": "proposal-only"`, `"approved": null`). Thomas has not approved it; the cell declares no `replaces` and no `retired_items`. It inventories all four items of the Grade 10 cell against a byte-exact LF snapshot (`de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht`, SHA-256 `f4f452bb…fcf2`, zam-os/zam at `d1fcaaa1`).
+Thomas approved the [mapping](../deutsch-gymnasium-10/replaces-de-by.json) on 2026-12-05 („Approve mapping“, in the Claude Code session that built this package; `"status": "approved"`, `"approved": "2026-12-05"`). The cell (version 2026.12.1) declares the one `replaces` and no `retired_items`. The mapping inventories all four items of the Grade 10 cell against a byte-exact LF snapshot (`de-by-gymnasium-10-deutsch-expressionismus-episches-theater-brecht`, SHA-256 `f4f452bb…fcf2`, zam-os/zam at `d1fcaaa1`).
 
 | Old item | Category | Proposed action | Successor | Reason |
 | --- | --- | --- | --- | --- |
-| `01K8GAA0000000000000000J01` Reihungsstil | A | propose-replace-after-approval | `d10-lyrik-modern-check` | Same single retrieval: the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. |
+| `01K8GAA0000000000000000J01` Reihungsstil | A | replace | `d10-lyrik-modern-check` | Same single retrieval: the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. |
 | `01K8GAA0000000000000000J02` epoch profile of Expressionism | C | keep-active | – | Multi-part epoch synthesis; the Grade 10 LehrplanPLUS names no epoch besides the Enlightenment. |
 | `01K8GAA0000000000000000J03` Brecht's alienation effect | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
 | `01K8GAA0000000000000000J04` epic and Aristotelian theatre | C | keep-active | – | Not in the Grade 10 or Grade 11 Fachlehrplan. |
 
-Once Thomas approves, `d10-lyrik-modern-check` declares `replaces: ["01K8GAA0000000000000000J01"]`, the cell version rises, `approved` gets the date and `source` his words, and a `scripts/validate-migration.mjs` (as in `deutsch-gymnasium-9`) checks the transfer in disposable libraries. ZAM's legacy `de-by` atoms are due to be removed in a few weeks, so the approval is time-critical.
+`d10-lyrik-modern-check` declares `replaces: ["01K8GAA0000000000000000J01"]`. [scripts/validate-migration.mjs](../deutsch-gymnasium-10/scripts/validate-migration.mjs) (as in `deutsch-gymnasium-9`) installs the legacy cell in disposable libraries and checks that the Reihungsstil history moves unchanged to the successor, the old id leaves active reviews, J02 to J04 stay active, a repeated install changes nothing, and a learner holding cards on both ids makes the install refuse an automatic merge.
 
 ### Neighbouring-grade cells
 

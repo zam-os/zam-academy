@@ -1,7 +1,7 @@
 {
 	"$schema": "https://zam.app/schemas/v1/kvt-tile.json",
 	"tile_id": "zam-academy:deutsch-gymnasium-10",
-	"version": "2026.12.0",
+	"version": "2026.12.1",
 	"title": "Deutsch 10 Gymnasium (ZAM Academy)",
 	"description": "55 Lektionen und 110 Wiederholungsfragen für Deutsch in Jahrgangsstufe 10 am Gymnasium in Bayern, einschließlich des Profilbereichs am Musischen Gymnasium.",
 	"publisher": "ZAM Academy",
@@ -1294,6 +1294,9 @@
 				{
 					"id": "01M93RR1T0WZ6N92RFWPZ576VB",
 					"slug": "d10-lyrik-modern-check",
+					"replaces": [
+						"01K8GAA0000000000000000J01"
+					],
 					"tier": "tier1_fast",
 					"bloom_level": 2,
 					"question": "Wie heißt das Stilmittel expressionistischer Lyrik, bei dem unverbundene Eindrücke Zeile für Zeile aneinandergereiht werden?",

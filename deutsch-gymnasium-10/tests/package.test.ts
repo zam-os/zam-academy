@@ -145,13 +145,12 @@ describe("Grade 10 Gymnasium package", () => {
 		expect(coverage.optional_lessons).toEqual([]);
 	});
 
-	it("proposes the Grade 10 card mapping without transferring any history before approval", () => {
-		// Hard rule: only Thomas approves a mapping. Until then the cell
-		// declares no replaces and no retired_items.
+	it("transfers the approved Reihungsstil history and keeps the other three Grade 10 items active", () => {
+		// Thomas approved the mapping on 2026-12-05; the cell declares exactly
+		// its one A replacement and no retired_items.
 		expect(mapping).toMatchObject({
-			status: "proposal-only",
-			approved: null,
-			source: null,
+			status: "approved",
+			approved: "2026-12-05",
 			source_repository: "zam-os/zam",
 			source_commit: "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
 		});
@@ -161,13 +160,14 @@ describe("Grade 10 Gymnasium package", () => {
 		expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual(
 			[...legacyIds].sort(),
 		);
+		expect(mapping.source).toContain("Approve mapping");
 		expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(1);
 		expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(3);
 		for (const row of mapping.rows) {
 			expect(row.reason.length).toBeGreaterThan(80);
 			expect(row.de_by_cell).toBe(legacy.tile_id);
 			if (row.category === "A") {
-				expect(row.action).toBe("propose-replace-after-approval");
+				expect(row.action).toBe("replace");
 				expect(
 					items.filter((item) => item.slug === row.academy_slug),
 				).toHaveLength(1);
@@ -177,7 +177,10 @@ describe("Grade 10 Gymnasium package", () => {
 			}
 		}
 		expect(cell).not.toHaveProperty("retired_items");
-		expect(items.filter((item) => item.replaces)).toEqual([]);
+		const replacing = items.filter((item) => item.replaces);
+		expect(replacing.map((item) => [item.slug, item.replaces])).toEqual([
+			["d10-lyrik-modern-check", ["01K8GAA0000000000000000J01"]],
+		]);
 		for (const item of items) expect(legacyIds).not.toContain(item.id);
 		const successor = items.find(
 			(item) => item.slug === "d10-lyrik-modern-check",

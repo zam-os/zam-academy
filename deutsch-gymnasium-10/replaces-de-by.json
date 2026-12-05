@@ -1,9 +1,9 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
-	"source": null,
-	"note": "Proposal only, pending Thomas's explicit approval. It proposes one A replacement (J01, Reihungsstil, to d10-lyrik-modern-check) and keeps J02 to J04 active (C). The cell declares no replaces and no retired_items until the approval. Open neighbouring-grade question for Thomas: deutsch-gymnasium-8 keeps de-by Grade 8 item 01K8G8H0000000000000000J03 (Goethe's novella definition) active as a Grade 10 topic; d10-novelle-rahmen-check retrieves the same definition and could become its A successor if Thomas assigns that item to this package. The Grade 11 cell (Romantik, Realismus) is not taught in Grade 10 and is not taken over.",
+	"status": "approved",
+	"approved": "2026-12-05",
+	"source": "Thomas, Claude Code session that built the Grade 10 Gymnasium German package (zam-os/zam-academy PR 285), 2026-12-05: „Approve mapping“, his answer to the question „Do you approve the proposed card mapping (1 A, 3 C)?“. The approval covers the four rows of this file; it does not decide the open Grade 8 question in the note.",
+	"note": "The approval covers the one Grade 10 A replacement (J01, Reihungsstil, to d10-lyrik-modern-check); J02 to J04 stay active (C), and the cell declares no retired_items. Open neighbouring-grade question for Thomas: deutsch-gymnasium-8 keeps de-by Grade 8 item 01K8G8H0000000000000000J03 (Goethe's novella definition) active as a Grade 10 topic; d10-novelle-rahmen-check retrieves the same definition and could become its A successor if Thomas assigns that item to this package. The Grade 11 cell (Romantik, Realismus) is not taught in Grade 10 and is not taken over.",
 	"source_repository": "zam-os/zam",
 	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
 	"sources": [
@@ -21,7 +21,7 @@
 			"de_by_question": "Welches formale Stilmittel ist typisch für expressionistische Gedichte (wie Jakob van Hoddis' 'Weltende'), bei dem unzusammenhängende Sinneseindrücke unvermittelt Zeile für Zeile aneinandergereiht werden?",
 			"category": "A",
 			"academy_slug": "d10-lyrik-modern-check",
-			"action": "propose-replace-after-approval",
+			"action": "replace",
 			"reason": "Both prompts retrieve the name of the expressionist device that lines up unconnected impressions line by line; both answers are Reihungsstil. The successor drops the parenthetical gloss on simultaneity, which explains the device rather than naming it, and uses Heym's „Die Stadt“ instead of van Hoddis' „Weltende“ as the lesson text."
 		},
 		{
