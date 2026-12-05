@@ -111,16 +111,21 @@ export function createDatabaseLabs(sqlite: SqlJsStatic) {
         }
         const schema = loanSchema(v.bookTarget === 1 ? "book" : "person", v.personTarget === 1 ? "book" : "person");
         const result = tryLoan(sqlite, v.id ? 106 : 101, v.book === 4 ? 99 : v.book + 1, v.person === 3 ? 99 : v.person + 1, schema);
-        const referenceHint = v.bookTarget !== 1 || v.personTarget !== 2
-          ? '<p class="db-feedback">Prüfe, ob jede ID in der Tabelle nachgeschlagen wird, zu der sie gehört.</p>'
-          : "";
+        const validModel = v.bookTarget === 1 && v.personTarget === 2;
         const feedback = {
           inserted: "Eingetragen. Der neue Datensatz steht unten in der Tabelle.",
           duplicate: "Abgelehnt. Der Primärschlüssel der Ausleihe ist schon vergeben.",
           "missing-reference": "Abgelehnt. Mindestens ein Fremdschlüssel verweist auf keinen vorhandenen Datensatz.",
         };
-        return `<p class="db-feedback" role="status">${feedback[result.outcome]}</p>${referenceHint}
-          ${table("Ausleihen nach dem Versuch", result.result)}
+        const status = validModel
+          ? feedback[result.outcome]
+          : "Das Modell passt noch nicht. Wähle die Zieltabelle nach der Bedeutung der ID.";
+        const explanation = !validModel && result.outcome === "inserted"
+          ? '<p class="db-feedback">Im Testmodell findet SQLite die Nummern in den gewählten Tabellen. Dieselbe Nummer kann dort zu einem anderen Datensatz gehören.</p>'
+          : "";
+        const resultTitle = validModel ? "Ausleihen nach dem Versuch" : "Ausleihen im Testmodell";
+        return `<p class="db-feedback" role="status">${status}</p>${explanation}
+          ${table(resultTitle, result.result)}
           <details class="db-details"><summary>Erzeugtes Tabellenschema ansehen</summary>${code(schema)}</details>`;
       },
     },

@@ -51,6 +51,24 @@ describe("The M10 lesson path", () => {
     });
   }
 
+  it("reports an incorrect model even when SQLite accepts matching numbers", () => {
+    const lab = ALL_LESSONS.find((lesson) => lesson.id === "ms10-relational")!.lab;
+    const values = withChanges(lab, defaultLabValues(lab), {
+      bookTarget: 1, personTarget: 1, id: 1, book: 3, person: 2,
+    });
+    const attempted = applyAction(lab, values, "run");
+    const html = lab.view.render(attempted, {});
+    expect(html).toContain("Das Modell passt noch nicht.");
+    expect(html).toContain("Ausleihen im Testmodell");
+    expect(html).toContain("<td>106</td><td>4</td><td>3</td>");
+    expect(html).not.toContain("Eingetragen.");
+    expect(reachedGoals(lab, attempted)).toEqual([]);
+
+    const corrected = applyAction(lab, withChanges(lab, attempted, { personTarget: 2 }), "run");
+    expect(lab.view.render(corrected, {})).toContain("Eingetragen.");
+    expect(reachedGoals(lab, corrected).map((goal) => goal.id)).toEqual(["korrekt"]);
+  });
+
   it("invalidates the submitted result when a form input changes", () => {
     const lab = ALL_LESSONS.find((lesson) => lesson.id === "ms10-formular")!.lab;
     let values = withChanges(lab, defaultLabValues(lab), { fields: 3, genre: 2, status: 2 });

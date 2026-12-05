@@ -38,7 +38,7 @@ npm run package:zip
 node scripts/verify-release.mjs
 ```
 
-Vite defaults to port 5348. Open `dist/index.html` in a current browser for
+Vite defaults to port 5349. Open `dist/index.html` in a current browser for
 the offline app, or distribute the ZIP in `release/`, which includes
 launchers for Windows, macOS and Linux. A lesson link accepts a practice
 level, for example `#lesson=ms10-abfragen&level=2`.
