@@ -673,6 +673,25 @@
       "desc": "Biologie im Gymnasium Bayern (LehrplanPLUS Klasse 9) in 32 Lektionen mit 32 interaktiven vierteiligen Schaubildern, 22 SVG-Modellen und Aufgaben auf zwei Niveaus: von Mikroorganismen, Gärung und Biotechnologie über Proteine, DNA, Meiose und Evolution bis zu Wirbellosen und dem Ökosystem Boden."
     },
     {
+      "id": "biologie-gymnasium-10",
+      "app": "biologie-gymnasium-10",
+      "version": "0.0",
+      "title": "Biologie 10",
+      "fach": "biologie",
+      "grade": 10,
+      "school": "gymnasium",
+      "lessons": 24,
+      "cards": 73,
+      "lang": ["de"],
+      "gebiete": [
+        "Erkenntnisse gewinnen – kommunizieren – bewerten",
+        "Ökosystem Mensch",
+        "Stoff- und Energieumwandlung im Menschen",
+        "Vergangenheit und Zukunft des Menschen"
+      ],
+      "desc": "Biologie 10 im Gymnasium Bayern nach LehrplanPLUS: 24 Lektionen und 16 eingebettete Ansichten aus zehn interaktiven Modelltypen zu Ökosystem Mensch, Infektionen und Immunität, Nährstoffen, Enzymen, Verdauung, Gasaustausch, Kreislauf, ATP-Bilanzen sowie Humanevolution und kultureller Evolution, mit Aufgaben auf zwei Niveaus und 73 ZAM-Karten."
+    },
+    {
       "id": "geographie-gymnasium-10",
       "app": "geographie-gymnasium-10",
       "version": "0.1",
@@ -3373,6 +3392,29 @@
         "Technikeinsatz und Qualitätskontrolle"
       ],
       "desc": "39 Lektionen (31 Regelklasse R9, 39 M-Zug M9) mit zwölf interaktiven Laboren, 39 dreiteiligen Entdeckerbildern, Fallwerkstätten, Rechenaufgaben auf zwei Niveaus und 78 verknüpften ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "wirtschaft-mittelschule-10",
+      "app": "wirtschaft-mittelschule-10",
+      "version": "0.0",
+      "title": "Wirtschaft und Beruf 10",
+      "fach": "wirtschaft",
+      "grade": 10,
+      "school": "mittelschule",
+      "zweige": "M-Zug (M10)",
+      "lessons": 22,
+      "cards": 44,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Projekt und Schülerfirma",
+        "Berufswahl, Wege nach dem mittleren Schulabschluss und Existenzgründung",
+        "Regionale Wirtschaft, Standort, Strukturwandel, Globalisierung, Innovation, GmbH und AG, Börse und Aktie",
+        "Bürgerliches und öffentliches Recht, Handlungsfreiheit, Gerichte und Vertragsfreiheit",
+        "Technische Innovation und Wirtschaft"
+      ],
+      "desc": "22 Lektionen für den M-Zug M10 mit fünf interaktiven Laboren, 22 dreiteiligen Entdeckerbildern, Fallwerkstätten, Rechenaufgaben auf zwei Niveaus und 44 verknüpften ZAM-Karten nach LehrplanPLUS Bayern. WiB 10 wird an der Mittelschule nur in der Mittlere-Reife-Klasse unterrichtet."
     },
     {
       "id": "latein-gymnasium-5",
