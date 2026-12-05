@@ -47,6 +47,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Englisch 6 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-6/`](englisch-mittelschule-6/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-6` |
 | Grade 8 English, Bavarian Mittelschule (LehrplanPLUS) | [`englisch-mittelschule-8/`](englisch-mittelschule-8/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-8` |
 | Englisch 9 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-9/`](englisch-mittelschule-9/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-9` |
+| Englisch 10 Mittelschule (LehrplanPLUS Bayern, M-Zug) | [`englisch-mittelschule-10/`](englisch-mittelschule-10/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-10` |
 | Englisch 7 Mittelschule (LehrplanPLUS Bayern) | [`englisch-mittelschule-7/`](englisch-mittelschule-7/) | Built by Pages on merge | `zam-academy:englisch-mittelschule-7` |
 | Mathematics 5 Mittelschule (Bavaria) | [`mathematik-mittelschule-5/`](mathematik-mittelschule-5/) | Built by Pages on merge | `zam-academy:mathematik-mittelschule-5` |
 | Mathematics 6 Mittelschule (Bavaria) | [`mathematik-mittelschule-6/`](mathematik-mittelschule-6/) | Built by Pages on merge | `zam-academy:mathematik-mittelschule-6` |
@@ -64,6 +65,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physik 9 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-9/`](physik-gymnasium-9/) | Built by Pages on merge | `zam-academy:physik-gymnasium-9` |
 | Chemie 8 Gymnasium (LehrplanPLUS Bayern, NTG mit Profilbereich) | [`chemie-gymnasium-8/`](chemie-gymnasium-8/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-8` |
 | Chemie 9 Gymnasium (LehrplanPLUS Bayern, NTG LB 1–5 sowie HG–SWG LB 1, 5, 6) | [`chemie-gymnasium-9/`](chemie-gymnasium-9/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-9` |
+| Chemistry 10 Gymnasium (Bavarian LehrplanPLUS, NTG LB 1–4 and HG, SG, MuG, WWG, SWG LB 1–6) | [`chemie-gymnasium-10/`](chemie-gymnasium-10/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-10` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
@@ -245,6 +247,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physik 9 Gymnasium: cd physik-gymnasium-9 (dev server on :5323)
 # Chemie 8 Gymnasium: cd chemie-gymnasium-8 (dev server on :5307)
 # Chemie 9 Gymnasium: cd chemie-gymnasium-9 (dev server on :5331)
+# Chemistry 10 Gymnasium: cd chemie-gymnasium-10 (dev server on :5341)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
@@ -326,6 +329,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Englisch 5 Mittelschule: cd englisch-mittelschule-5 (dev server on :5248)
 # Englisch 6 Mittelschule: cd englisch-mittelschule-6 (dev server on :5262)
 # Englisch 9 Mittelschule: cd englisch-mittelschule-9 (dev server on :5337)
+# Englisch 10 Mittelschule: cd englisch-mittelschule-10 (dev server on :5341)
 # Informatik 6 Gymnasium: cd informatik-gymnasium-6 (dev server on :5251)
 # Informatik 9 Gymnasium: cd informatik-gymnasium-9 (dev server on :5309)
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)

@@ -1,0 +1,57 @@
+{
+	"stages": [
+		{
+			"id": "communication",
+			"title": "Kommunikation",
+			"subtitle": "Beruf, Dienste, Diskussion und Sprachmittlung",
+			"icon": "🎧",
+			"hue": 205
+		},
+		{
+			"id": "language",
+			"title": "Sprachwerkstatt",
+			"subtitle": "M10-Strukturen, Wortschatz und Satzbau",
+			"icon": "🧩",
+			"hue": 268
+		},
+		{
+			"id": "culture",
+			"title": "Welt und Gesellschaft",
+			"subtitle": "Global English, USA, UK, Indien, Australien und Vielfalt",
+			"icon": "🌍",
+			"hue": 151
+		},
+		{
+			"id": "media",
+			"title": "Texte und Medien",
+			"subtitle": "Bewerbung, Kommentar, Werbung und Perspektive",
+			"icon": "📝",
+			"hue": 25
+		},
+		{
+			"id": "methods",
+			"title": "Lernstrategien",
+			"subtitle": "Nachschlagen, vernetzen, inferieren und Zukunft planen",
+			"icon": "🔎",
+			"hue": 326
+		}
+	],
+	"checked": "2026-12-05",
+	"sources": [
+		{
+			"id": "m10",
+			"label": "LehrplanPLUS · Englisch M10",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/englisch"
+		},
+		{
+			"id": "m9",
+			"label": "LehrplanPLUS · Englisch M9",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/englisch/mittlere-reife-klasse"
+		},
+		{
+			"id": "dictionary",
+			"label": "Cambridge Dictionary · record",
+			"url": "https://dictionary.cambridge.org/dictionary/english/record"
+		}
+	]
+}
