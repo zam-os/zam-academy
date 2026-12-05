@@ -91,6 +91,15 @@ describe("M10 learning path", () => {
       );
     }
   });
+
+  it("uses arrows for the portrait sequence and shows heat measures independently", () => {
+    expect(renderFigure("laenderportraet")).toContain('class="arrow"');
+    const heatMeasures = renderFigure("hitzeschutz");
+    expect(heatMeasures).not.toContain('class="arrow"');
+    for (const place of ["Warteplatz", "Wohnung", "Fußweg"]) {
+      expect(heatMeasures).toContain(`>${place}</tspan>`);
+    }
+  });
 });
 
 describe("ZAM cell", () => {

@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/geographie-mittelschule-10/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5346,
+    port: 5347,
     open: false,
   },
   build: {

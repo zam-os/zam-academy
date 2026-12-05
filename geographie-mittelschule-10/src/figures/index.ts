@@ -120,17 +120,22 @@ function comparison(): string {
   );
 }
 
-function stack(title: string, steps: Array<[string, string, string]>): string {
+function stack(
+  title: string,
+  entries: Array<[string, string, string]>,
+  layout: "sequence" | "comparison" = "sequence",
+): string {
+  const sequence = layout === "sequence";
   return svg(
     440,
     265,
     title,
-    steps
+    entries
       .map(([heading, text, info], index) => {
         const y = 12 + index * 89;
         return (
           block(
-            `schritt-${index + 1}`,
+            `${sequence ? "schritt" : "vergleich"}-${index + 1}`,
             heading,
             info,
             54,
@@ -138,7 +143,10 @@ function stack(title: string, steps: Array<[string, string, string]>): string {
             332,
             text,
             index === 1 ? "warm" : "cool",
-          ) + (index < steps.length - 1 ? arrow(220, y + 64, 220, y + 86) : "")
+          ) +
+          (sequence && index < entries.length - 1
+            ? arrow(220, y + 64, 220, y + 86)
+            : "")
         );
       })
       .join(""),
@@ -223,23 +231,27 @@ const FIGURES = {
   hitzeschutz: {
     caption: "Prüfe für jede Maßnahme Ort, Zeit und tatsächlichen Zugang.",
     draw: () =>
-      stack("Drei Wirkungsorte des Hitzeschutzes", [
+      stack(
+        "Drei Wirkungsorte des Hitzeschutzes",
         [
-          "Am Warteplatz",
-          "Schatten im Freien",
-          "Ein Schattendach schützt dort, wo Menschen in der direkten Sonne warten.",
+          [
+            "Am Warteplatz",
+            "Warteplatz\nSchatten im Freien",
+            "Ein Schattendach schützt dort, wo Menschen in der direkten Sonne warten.",
+          ],
+          [
+            "In der Wohnung",
+            "Wohnung\nWeniger aufgeheiztes Dach",
+            "Ein helles Dach kann die Wärmebelastung im Gebäude verringern.",
+          ],
+          [
+            "Auf dem Weg",
+            "Fußweg\nTrinkwasser in Reichweite",
+            "Eine erreichbare, betriebsbereite Trinkstelle erleichtert den Zugang zu Wasser.",
+          ],
         ],
-        [
-          "In der Wohnung",
-          "Weniger aufgeheiztes Dach",
-          "Ein helles Dach kann die Wärmebelastung im Gebäude verringern.",
-        ],
-        [
-          "Auf dem Weg",
-          "Trinkwasser in Reichweite",
-          "Eine erreichbare, betriebsbereite Trinkstelle erleichtert den Zugang zu Wasser.",
-        ],
-      ]),
+        "comparison",
+      ),
   },
   laenderportraet: {
     caption: "Vom Recherchieren zum Urteil.",

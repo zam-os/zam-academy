@@ -274,7 +274,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Geschichte/Politik/Geographie 5 Mittelschule: cd gpg-mittelschule-5 (dev server on :5241)
 # Geschichte/Politik/Geographie 8 Mittelschule: cd gpg-mittelschule-8 (dev server on :5298)
 # Geschichte/Politik/Geographie 9 Mittelschule: cd gpg-mittelschule-9 (dev server on :5328)
-# Geography 10 Mittelschule: cd geographie-mittelschule-10 (dev server on :5346)
+# Geography 10 Mittelschule: cd geographie-mittelschule-10 (dev server on :5347)
 # Politics and Society 6 Mittelschule: cd politik-mittelschule-6 (dev server on :5261)
 # Politics and Society 7 Mittelschule: cd politik-mittelschule-7 (dev server on :5270)
 # Natur und Technik 5 Mittelschule: cd nt-mittelschule-5 (dev server on :5243)

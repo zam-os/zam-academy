@@ -7,9 +7,12 @@ The ISB page does not specify hours for this area. History, Politics and
 Society, and Life and Society are separate learning areas of the combined
 subject.
 
-The M9 curriculum and Academy path introduce globalisation, climate change,
-and demographic change. M10 applies these foundations to a place-based
-investigation. The worked case links a South Asia overview map to Delhi,
+The [GPG M9 curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/gpg/mittlere-reife-klasse)
+covers the effects of climate change in learning area 1 and changes in the
+composition of German society in learning area 2. M10 builds on the former
+in the urban heat risk lesson and introduces the distinction between urban
+population counts and shares in the population lesson. The worked case
+links a South Asia overview map to Delhi,
 distinguishes population counts and shares, and uses an ESA satellite
 observation from 29 April 2022 and public documents on heat response in Delhi.
 The case studies exposure, vulnerability, and feedback using both climate and
@@ -33,6 +36,13 @@ node scripts/check-curriculum.mjs
 
 The ZAM bundled and legacy curriculum fixtures contain no matching
 `de-by` Geography or GPG cell for Mittelschule Grade 10 or the adjacent
-Grade 9. The published GPG 9 Academy package retains its own cards. Its
-climate and demographic lessons are prior learning for the new retrieval
-items. This cell declares zero replacements and zero retirements.
+Grade 9. The related Gymnasium Grade 9 cell tests development indicators,
+demographic transition and metropolitan growth. The Gymnasium Grade 12
+cell tests models of urban structure and development, including the Athens
+Charter and gentrification. The new M10 cards ask for different retrievals,
+including the urban population share, heat exposure and local adaptation.
+This cell declares zero replacements and zero retirements.
+
+The curriculum binding uses `track: "M"` for the Mittlere-Reife-Klasse.
+The optional `exam_relevant` field describes exam relevance independently
+of the school track.
