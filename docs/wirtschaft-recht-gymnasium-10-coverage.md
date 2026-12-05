@@ -33,8 +33,10 @@ andere: 12 competence rows and 31 content rows, 0 not found
 ```
 
 Every lesson of a path is named by at least one competence row of its plan (tested in `tests/contract.test.ts`).
-Three rows are `supported`, not `implemented`: the WWG project (5.5) and the experiments it names, and project
-management in the business model of the other plan. The app gives material and planning aids; the project itself
+Seven rows are `supported`, not `implemented`. Two are competence rows: the WWG project (5.5) and project management
+in the business model of the other plan. Five are 5.5 content rows that name forms of the project: bilingual
+teaching, experiments on behavioural economics, case studies and business games, competitions, and explainer
+videos. The app gives material and planning aids, and the evidence of each row says which; the project itself
 happens in class.
 
 ## Lessons taken over from WR 8 and WR 9

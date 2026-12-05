@@ -7,6 +7,13 @@ const e = (value: number) => euro(money(value));
 const n = (value: number) => fmt(money(value));
 /** "a − b" with the real minus sign, also for a negative b. */
 const minus = (a: number) => (a < 0 ? `− ${n(-a)}` : `+ ${n(a)}`);
+/** The sentence follows the actual change: with −0,8 and +25 % the revenue stays exactly the same. */
+const revenueVerdict = (change: number) =>
+  change > 0
+    ? "Der Umsatz steigt: Der höhere Preis gleicht den Rückgang der Menge mehr als aus."
+    : change < 0
+      ? "Der Umsatz sinkt: Der Rückgang der Menge wiegt schwerer als der höhere Preis."
+      : "Der Umsatz bleibt gleich: Preisanstieg und Mengenrückgang gleichen sich genau aus.";
 /** Growth factors such as 1,005 keep their third decimal. */
 const factor = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 4 });
 
@@ -122,7 +129,7 @@ export function makeNewExercise(kind: PracticeKind, rng: Rng, level: Level): Exe
         task.hint = "Mengenänderung in % = Elastizität · Preisänderung in %. Umsatz = Preis · Menge.";
         field("Neue Absatzmenge", newQuantity, "Stück");
         field("Umsatzänderung", after - before, "€");
-        task.solution = `Die Menge ändert sich um ${n(elasticity)} · ${change} % = ${n(elasticity * change)} % auf ${fmt(newQuantity)} Stück. Umsatz vorher: ${e(before)} €, nachher: ${e(newPrice)} € · ${fmt(newQuantity)} = ${e(after)} €. Änderung: ${e(after - before)} €. ${Math.abs(elasticity) > 1 ? "Bei elastischer Nachfrage lohnt sich die Preiserhöhung nicht." : "Bei unelastischer Nachfrage steigt der Umsatz."}`;
+        task.solution = `Die Menge ändert sich um ${n(elasticity)} · ${change} % = ${n(elasticity * change)} % auf ${fmt(newQuantity)} Stück. Umsatz vorher: ${e(before)} €, nachher: ${e(newPrice)} € · ${fmt(newQuantity)} = ${e(after)} €. Änderung: ${e(after - before)} €. ${revenueVerdict(money(after) - money(before))}`;
       }
       break;
     }

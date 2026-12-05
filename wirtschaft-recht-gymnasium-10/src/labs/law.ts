@@ -67,12 +67,12 @@ export const VERANTWORTUNG: LabDef = {
     const ruler = svg(
       "Altersgrenzen im Zivil- und im Strafrecht",
       `<text class="lab-text lab-text-strong" x="20" y="14">Zivilrecht · Schadensersatz</text>
-       ${zone(5, 7, 20, "lab-zone-no", "unter 7")}${zone(7, 10, 20, "lab-zone-maybe2", "7 bis 9 *")}${zone(10, 18, 20, "lab-zone-maybe", "10 bis 17: Einsicht entscheidet")}${zone(18, 23, 20, "lab-zone-yes", "ab 18")}
+       ${zone(5, 7, 20, "lab-zone-no", "unter 7")}${zone(7, 18, 20, "lab-zone-maybe", "7 bis 17: Einsicht entscheidet *")}${zone(18, 23, 20, "lab-zone-yes", "ab 18")}
        <text class="lab-text lab-text-strong" x="20" y="70">Strafrecht</text>
        ${zone(5, 14, 76, "lab-zone-no", "unter 14: schuldunfähig")}${zone(14, 18, 76, "lab-zone-maybe", "14 bis 17")}${zone(18, 21, 76, "lab-zone-maybe2", "18 bis 20")}${zone(21, 23, 76, "lab-zone-yes", "ab 21")}
        <line class="lab-marker" x1="${x(s.alter + 0.5)}" y1="12" x2="${x(s.alter + 0.5)}" y2="112"/>
        <text class="lab-text lab-text-strong" x="${Math.min(410, x(s.alter + 0.5) + 4)}" y="126">${s.alter} J.</text>
-       <text class="lab-text lab-text-muted" x="20" y="148">* 7 bis 9: bei Unfällen mit Kraftfahrzeugen oder Bahnen nur bei Vorsatz</text>`,
+       <text class="lab-text lab-text-muted" x="20" y="148">* Bei Unfällen mit Kraftfahrzeugen oder Bahnen erst ab 10 Jahren, außer bei Vorsatz</text>`,
       470,
       156,
     );
@@ -176,18 +176,31 @@ export const TATBESTAND: LabDef = {
 
 const AGES = [13, 16, 19, 23];
 
+/** Tat 2 is a typical Jugendverfehlung: a dare out of youthful high spirits. */
+const JUVENILE_LAPSE = 2;
+
+/**
+ * `jgg`: the case is decided under the JGG. `responsible`: the person can be
+ * punished. A 14- to 17-year-old without the maturity of § 3 JGG stays under
+ * the JGG but is not responsible: the juvenile judge may order the same
+ * measures as a family court (§ 3 Satz 2 JGG).
+ */
 export function juvenileLaw(s: LabState) {
   const age = AGES[s.alter];
-  if (age < 14) return { applies: false, law: "Keine Strafe", text: "Kinder unter 14 sind schuldunfähig. Das Jugendamt kann Hilfen zur Erziehung anbieten." };
+  if (age < 14)
+    return { jgg: false, responsible: false, law: "Keine Strafe", text: "Kinder unter 14 sind schuldunfähig. Das Jugendamt kann Hilfen zur Erziehung anbieten." };
   if (age < 18)
     return s.entwicklung === 0
-      ? { applies: true, law: "Jugendgerichtsgesetz", text: "Jugendliche mit ausreichender Reife sind verantwortlich; es gilt das JGG (§ 3 JGG)." }
-      : { applies: false, law: "Nicht verantwortlich", text: "Fehlt die Reife, das Unrecht einzusehen, ist der Jugendliche nicht strafrechtlich verantwortlich; das Gericht kann erzieherische Maßnahmen anordnen (§ 3 JGG)." };
-  if (age < 21)
-    return s.entwicklung === 1
-      ? { applies: true, law: "Jugendgerichtsgesetz", text: "Der Heranwachsende stand in seiner Entwicklung noch einem Jugendlichen gleich; das Gericht wendet Jugendstrafrecht an (§ 105 JGG)." }
-      : { applies: false, law: "Allgemeines Strafrecht", text: "Für einen altersgemäß entwickelten Heranwachsenden gilt in der Regel das allgemeine Strafrecht, außer die Tat ist eine typische Jugendverfehlung (§ 105 JGG)." };
-  return { applies: false, law: "Allgemeines Strafrecht", text: "Ab 21 Jahren gilt das allgemeine Strafrecht mit Geld- oder Freiheitsstrafe." };
+      ? { jgg: true, responsible: true, law: "Jugendgerichtsgesetz", text: "Jugendliche mit ausreichender Reife sind verantwortlich; es gilt das JGG (§ 3 Satz 1 JGG)." }
+      : { jgg: true, responsible: false, law: "Jugendgerichtsgesetz, ohne Strafe", text: "Fehlt die Reife, das Unrecht einzusehen, ist der Jugendliche nicht strafrechtlich verantwortlich. Der Jugendrichter kann aber dieselben Erziehungsmaßnahmen anordnen wie das Familiengericht (§ 3 Satz 2 JGG)." };
+  if (age < 21) {
+    if (s.entwicklung === 1)
+      return { jgg: true, responsible: true, law: "Jugendgerichtsgesetz", text: "Der Heranwachsende stand in seiner Entwicklung noch einem Jugendlichen gleich; das Gericht wendet Jugendstrafrecht an (§ 105 Abs. 1 Nr. 1 JGG)." };
+    return s.tat === JUVENILE_LAPSE
+      ? { jgg: true, responsible: true, law: "Jugendgerichtsgesetz", text: "Der Heranwachsende ist altersgemäß entwickelt, aber die Tat ist eine typische Jugendverfehlung; das Gericht wendet Jugendstrafrecht an (§ 105 Abs. 1 Nr. 2 JGG)." }
+      : { jgg: false, responsible: true, law: "Allgemeines Strafrecht", text: "Für einen altersgemäß entwickelten Heranwachsenden gilt das allgemeine Strafrecht, außer die Tat ist eine typische Jugendverfehlung (§ 105 JGG)." };
+  }
+  return { jgg: false, responsible: true, law: "Allgemeines Strafrecht", text: "Ab 21 Jahren gilt das allgemeine Strafrecht mit Geld- oder Freiheitsstrafe." };
 }
 
 export const JGG: LabDef = {
@@ -199,23 +212,30 @@ export const JGG: LabDef = {
   selects: [
     choose("alter", "Alter zur Zeit der Tat", 3, "13 Jahre", "16 Jahre", "19 Jahre", "23 Jahre"),
     choose("entwicklung", "Entwicklungsstand", 0, "altersgemäß entwickelt", "in der Entwicklung deutlich zurück"),
-    choose("tat", "Tat", 0, "erster Ladendiebstahl, 30 €, Schaden ersetzt", "wiederholte Körperverletzungen an Mitschülern"),
+    choose(
+      "tat",
+      "Tat",
+      0,
+      "erster Ladendiebstahl, 30 €, Schaden ersetzt",
+      "wiederholte Körperverletzungen an Mitschülern",
+      "Mutprobe: nachts mit Freunden ein Ortsschild abgeschraubt",
+    ),
   ],
   goals: [
     {
       id: "jugendlicher",
       text: "Zeige einen Jugendlichen, für den das JGG gilt.",
-      test: (s) => AGES[s.alter] === 16 && juvenileLaw(s).applies,
+      test: (s) => AGES[s.alter] === 16 && juvenileLaw(s).jgg && juvenileLaw(s).responsible,
     },
     {
       id: "heranwachsender",
       text: "Zeige einen Heranwachsenden, auf den das Gericht Jugendstrafrecht anwendet.",
-      test: (s) => AGES[s.alter] === 19 && juvenileLaw(s).applies,
+      test: (s) => AGES[s.alter] === 19 && juvenileLaw(s).jgg,
     },
     {
       id: "jugendstrafe",
       text: "Stelle einen Fall ein, in dem nach dem JGG sogar eine Jugendstrafe in Betracht kommt.",
-      test: (s) => juvenileLaw(s).applies && s.tat === 1,
+      test: (s) => juvenileLaw(s).jgg && juvenileLaw(s).responsible && s.tat === 1,
     },
   ],
   witness: {
@@ -225,11 +245,16 @@ export const JGG: LabDef = {
   },
   view(s) {
     const j = juvenileLaw(s);
-    const reactions = !j.applies
-      ? "–"
-      : s.tat === 0
-        ? "Absehen von der Verfolgung, Weisung oder Auflage"
-        : "Jugendarrest bis zu vier Wochen oder Jugendstrafe, oft zur Bewährung";
+    const punishable = j.jgg && j.responsible;
+    const reactions = !j.jgg
+      ? j.responsible
+        ? "Geld- oder Freiheitsstrafe nach dem StGB"
+        : "keine Strafe"
+      : !j.responsible
+        ? "keine Strafe; Erziehungsmaßnahmen wie beim Familiengericht"
+        : s.tat === 1
+          ? "Jugendarrest bis zu vier Wochen oder Jugendstrafe, oft zur Bewährung"
+          : "Absehen von der Verfolgung, Weisung oder Auflage";
     const ladder = [
       ["Absehen von Verfolgung", 0],
       ["Weisungen", 0],
@@ -238,7 +263,7 @@ export const JGG: LabDef = {
     ] as const;
     const rungs = ladder
       .map(([name, level], i) => {
-        const on = j.applies && (s.tat === 1 ? level === 1 : level === 0);
+        const on = punishable && (s.tat === 1 ? level === 1 : level === 0);
         return `<rect class="${on ? "lab-zone-maybe" : "lab-zone-maybe2"}" x="${20 + i * 110}" y="${110 - i * 24}" width="100" height="${40 + i * 24}" rx="6" opacity="${on ? 1 : 0.45}"/><text class="lab-text${on ? " lab-text-strong" : " lab-text-muted"}" x="${70 + i * 110}" y="${142}" text-anchor="middle" style="font-size:11px">${name}</text>`;
       })
       .join("");
@@ -252,18 +277,22 @@ export const JGG: LabDef = {
       figure:
         ruler +
         flow(
-          step(j.applies ? "ok" : "no", j.law, j.text),
-          step(j.applies ? "ok" : "skip", "Mögliche Reaktion", j.applies ? reactions : "Das JGG gilt hier nicht."),
-          step(j.applies ? "ok" : "skip", "Jugendgerichtshilfe", j.applies ? "Das Jugendamt bringt Persönlichkeit und Umfeld ins Verfahren ein und schlägt Maßnahmen vor." : "Nicht beteiligt."),
+          step(j.jgg ? "ok" : "no", j.law, j.text),
+          step(punishable ? "ok" : "skip", "Mögliche Reaktion", reactions.charAt(0).toUpperCase() + reactions.slice(1) + "."),
+          step(j.jgg ? "ok" : "skip", "Jugendgerichtshilfe", j.jgg ? "Das Jugendamt bringt Persönlichkeit und Umfeld ins Verfahren ein und schlägt Maßnahmen vor." : "Nicht beteiligt, weil kein Jugendstrafverfahren stattfindet."),
         ),
       readouts: [
         ["Alter", `${AGES[s.alter]} Jahre`],
         ["Recht", j.law],
         ["Reaktion", reactions],
       ],
-      note: j.applies
+      note: punishable
         ? "Das JGG soll vor allem erneuten Straftaten entgegenwirken. Je schwerer und häufiger die Taten, desto eingreifender die Reaktion; die Jugendstrafe ist das letzte Mittel."
-        : "Außerhalb des JGG: Kinder werden nicht bestraft, Erwachsene nach dem allgemeinen Strafrecht.",
+        : j.jgg
+          ? "Der Jugendliche wird nicht bestraft. Das Verfahren bleibt beim Jugendgericht, das erzieherisch reagieren kann."
+          : AGES[s.alter] < 14
+            ? "Kinder unter 14 werden nicht bestraft; zuständig ist das Jugendamt."
+            : "Hier gilt das allgemeine Strafrecht wie für Erwachsene.",
     };
   },
 };

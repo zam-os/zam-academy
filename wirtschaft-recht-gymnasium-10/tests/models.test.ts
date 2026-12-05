@@ -91,13 +91,19 @@ describe("interactive models", () => {
   });
 
   it("applies the JGG to young people and, depending on development, to young adults", () => {
-    const law = (alter: number, entwicklung: number) => juvenileLaw({ alter, entwicklung, tat: 0 });
-    expect(law(0, 0).applies).toBe(false); // 13: not criminally responsible
-    expect(law(1, 0)).toMatchObject({ applies: true, law: "Jugendgerichtsgesetz" }); // 16, mature
-    expect(law(1, 1).applies).toBe(false); // 16 without the maturity of § 3 JGG
-    expect(law(2, 1)).toMatchObject({ applies: true, law: "Jugendgerichtsgesetz" }); // 19, § 105 JGG
+    const law = (alter: number, entwicklung: number, tat = 0) => juvenileLaw({ alter, entwicklung, tat });
+    expect(law(0, 0)).toMatchObject({ jgg: false, responsible: false }); // 13: a child
+    expect(law(1, 0)).toMatchObject({ jgg: true, responsible: true }); // 16, mature
+    // 16 without the maturity of § 3 JGG: still under the JGG, but not punished.
+    expect(law(1, 1)).toMatchObject({ jgg: true, responsible: false });
+    expect(law(2, 1)).toMatchObject({ jgg: true, law: "Jugendgerichtsgesetz" }); // 19, § 105 Nr. 1
     expect(law(2, 0).law).toBe("Allgemeines Strafrecht");
-    expect(law(3, 1).law).toBe("Allgemeines Strafrecht"); // 23
+    expect(law(2, 0, 2)).toMatchObject({ jgg: true, law: "Jugendgerichtsgesetz" }); // § 105 Nr. 2
+    expect(law(3, 1, 2).law).toBe("Allgemeines Strafrecht"); // 23
+    const immature = LABS.jgg.view({ alter: 1, entwicklung: 1, tat: 0 });
+    expect(immature.figure).not.toContain("Das JGG gilt hier nicht");
+    expect(immature.figure).toContain("§ 3 Satz 2 JGG");
+    expect(immature.note).not.toContain("Erwachsene");
   });
 
   it("models elastic and inelastic demand with the right revenue effect", () => {
@@ -136,6 +142,18 @@ describe("generated exercises", () => {
       const value = (text: string) => Number(text.replace(/\./g, "").replace(",", "."));
       expect(value(stake)).toBeLessThan(value(prize));
     }
+  });
+
+  it("elastizitaet: the revenue sentence follows the sign of the computed change", () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 400; seed++) {
+      const task = makeExercise("elastizitaet", createRng(seed), 2);
+      const change = task.fields[1].answer;
+      const verdict = change > 0 ? "Der Umsatz steigt" : change < 0 ? "Der Umsatz sinkt" : "Der Umsatz bleibt gleich";
+      expect(task.solution, task.prompt).toContain(verdict);
+      seen.add(verdict);
+    }
+    expect(seen.size).toBe(3);
   });
 
   it("markt: supply lines start above a minimum price and the price cap leaves a positive supply", () => {

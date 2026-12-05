@@ -115,6 +115,35 @@ it("gives every lesson a source, a visual, at least two case decisions and disti
   }
 });
 
+// Lessons whose explanation works a concrete case without the word "Beispiel" (a price
+// calculation, a barter, an experiment, a comparison of countries). Every other lesson has one.
+const EMBEDDED_EXAMPLES: Record<string, RegExp> = {
+  "koordination-praemissen": /24 € und 58 Jacken/,
+  "homo-oeconomicus": /Ultimatumspiel/,
+  verzerrungen: /90 % fettfrei/,
+  heuristiken: /Flugzeugabsturz/,
+  "verhaltensoekonomie-massnahmen": /vorab angehakte Zusatzversicherungen/,
+  "profil-innovation": /Melitta Bentz/,
+  "profil-vertraege": /repariertes Fahrrad/,
+  "profil-verfahren": /Frankreich/,
+  "profil-prospect": /0,5 · 12 €/,
+  "ko-knappheit": /30 Euro Budget/,
+  "ko-verhaltensoekonomie": /19,99 €/,
+  "ge-geldfunktionen": /Äpfel hat und Schuhe will/,
+  geldanlage: /2 % Zinsen/,
+};
+
+it("works a concrete example in every lesson's explanation", () => {
+  for (const lesson of LESSONS) {
+    const text = lesson.paragraphs.join(" ");
+    const embedded = EMBEDDED_EXAMPLES[lesson.id];
+    if (embedded) expect(text, lesson.id).toMatch(embedded);
+    else expect(text, lesson.id).toMatch(/(^|\s)Beispiel:|zum Beispiel|Ein Beispiel/);
+  }
+  // Pinned so that a lesson can't silently fall back on the exception list.
+  expect(Object.keys(EMBEDDED_EXAMPLES).every((id) => LESSONS.some((lesson) => lesson.id === id))).toBe(true);
+});
+
 it("writes learner text with German conventions", () => {
   for (const lesson of LESSONS) {
     const text = [
