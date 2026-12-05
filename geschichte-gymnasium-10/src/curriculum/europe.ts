@@ -5,7 +5,7 @@ export const EUROPE = [
     id: "europaeische-integration", title: "Wie aus Zusammenarbeit die EU wurde", period: "1950–1993",
     intro: "Welche Erfahrungen führten zur europäischen Integration, und was vereinbarten die Staaten Schritt für Schritt?",
     paragraphs: [
-      "Nach zwei Weltkriegen suchten westeuropäische Regierungen nach dauerhaften Formen der Zusammenarbeit. Sechs Staaten gründeten 1951 durch einen Vertrag die Europäische Gemeinschaft für Kohle und Stahl (EGKS). Die gemeinsame Kontrolle zweier Schlüsselindustrien sollte wirtschaftliche Zusammenarbeit sichern und eigenmächtige Aufrüstung erschweren.",
+      "Nach zwei Weltkriegen suchten westeuropäische Regierungen nach dauerhaften Formen der Zusammenarbeit. Sechs Staaten unterzeichneten 1951 den Vertrag über die Europäische Gemeinschaft für Kohle und Stahl (EGKS). Er trat am 23. Juli 1952 in Kraft. Die gemeinsame Kontrolle zweier Schlüsselindustrien sollte wirtschaftliche Zusammenarbeit sichern und eigenmächtige Aufrüstung erschweren.",
       "Die Römischen Verträge von 1957 schufen unter anderem die Europäische Wirtschaftsgemeinschaft (EWG). Der deutsch-französische Élysée-Vertrag von 1963 regelte eigene Treffen und Zusammenarbeit zwischen zwei früheren Kriegsgegnern. Er war ein bilateraler Vertrag, während EWG und spätere EU mehrere Staaten verbanden.",
       "Der Vertrag von Maastricht wurde 1992 unterzeichnet und trat 1993 in Kraft. Er gründete die Europäische Union und legte den Weg zur Wirtschafts- und Währungsunion fest. Beispiel: Ein Binnenmarkt erleichtert grenzüberschreitenden Handel; gemeinsame europäische Regeln können Hindernisse dafür abbauen.",
     ],
@@ -13,7 +13,7 @@ export const EUROPE = [
     sourceIds: ["elysee", "eu-vertraege"],
     check: ["Warum begann die Zusammenarbeit bei Kohle und Stahl?", "Beide waren Grundlagen für Industrie und Rüstung und konnten gemeinsam kontrolliert werden.", ["Die sechs Staaten wollten alle Grenzen sofort aufheben.", "Beide Branchen sollten allein durch nationale Zölle gesteuert werden."], "Gemeinsame Aufsicht machte das Handeln früherer Gegner berechenbarer und unterstützte den Wiederaufbau."],
     workshop: timeline([
-      ["Sechs Staaten unterzeichnen den Vertrag über die Montanunion.", "1951: Kohle und Stahl werden Gegenstand gemeinsamer Aufsicht."],
+      ["Sechs Staaten unterzeichnen den Vertrag über die Montanunion.", "18. April 1951: Der Vertrag wird in Paris unterzeichnet. Mit dem Inkrafttreten am 23. Juli 1952 beginnt die gemeinsame Aufsicht."],
       ["Die Römischen Verträge werden geschlossen.", "1957: Mit der EWG weitet sich die wirtschaftliche Zusammenarbeit aus."],
       ["Deutschland und Frankreich unterzeichnen den Élysée-Vertrag.", "1963: Die beiden Staaten vereinbaren eine bilaterale Zusammenarbeit."],
       ["Der Vertrag von Maastricht wird unterzeichnet.", "1992: Der EU-Gründungsvertrag tritt 1993 in Kraft."],

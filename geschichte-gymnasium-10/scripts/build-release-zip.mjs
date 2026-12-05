@@ -68,7 +68,9 @@ SOFORT-START OHNE INSTALLATION
    - Linux:   "${appFile}" oder "./start-linux.sh"
 
 Keine Installation, kein Server und kein Internet erforderlich.
-Dein Fortschritt bleibt im Browser gespeichert.
+Lernstand und eigene Texte bleiben im aktuellen Browserprofil. Bei einem
+geteilten Benutzerkonto löscht „Lokalen Fortschritt zurücksetzen“ im
+Lernpfad am Ende der Sitzung den Lernstand und die Texte.
 
 Oben in der App wechselst du zwischen
 - 🌱 Level 1 (geführt: Leitfragen helfen) und

@@ -7,7 +7,7 @@ export const WORLD = [
     paragraphs: [
       "Nach dem Kalten Krieg hatten die USA großen militärischen und wirtschaftlichen Einfluss. Russland übernahm nach dem Ende der Sowjetunion 1991 deren Sitz im Sicherheitsrat und blieb eine Großmacht. China gewann durch wirtschaftliche Öffnung und den WTO-Beitritt 2001 zusätzliches Gewicht. Die Staaten nutzten verschiedene Mittel, um ihre Interessen zu verfolgen.",
       "Die Vereinten Nationen (UNO) wurden 1945 gegründet. Der Sicherheitsrat kann unter anderem Sanktionen beschließen und Mitgliedstaaten zu militärischen Maßnahmen ermächtigen. Bei Sachentscheidungen kann ein Nein eines seiner fünf ständigen Mitglieder den Beschluss verhindern. Eine Enthaltung ist kein Veto.",
-      "1990 besetzte der Irak Kuwait. Die USA trieben eine Koalition zur Durchsetzung des Rückzugs voran. Die Sowjetunion stimmte der Resolution 678 zu, China enthielt sich. Die Resolution setzte eine Frist und ermächtigte dann mit Kuwait kooperierende Mitgliedstaaten zum Einsatz der notwendigen Mittel. Der Kartenvergleich verortet den regionalen Konflikt; das Abstimmungsprotokoll zeigt, wie die ständigen Mitglieder in diesem konkreten Fall handelten.",
+      "Beispiel: 1990 besetzte der Irak Kuwait. Die USA trieben eine Koalition zur Durchsetzung des Rückzugs voran. Die Sowjetunion stimmte der Resolution 678 zu, China enthielt sich. Die Resolution setzte eine Frist und ermächtigte dann mit Kuwait kooperierende Mitgliedstaaten zum Einsatz der notwendigen Mittel. Der Kartenvergleich verortet den regionalen Konflikt. Das Abstimmungsprotokoll zeigt, wie die ständigen Mitglieder in diesem Fall handelten.",
     ],
     takeaway: "Unterscheide das Interesse eines Staates, seine Stimme im Sicherheitsrat und das gemeinsame Mandat. Eine Karte erklärt die Lage, eine Abstimmung die Entscheidung.",
     sourceIds: ["uno", "golf", "kuwait", "china"],
@@ -35,7 +35,7 @@ export const WORLD = [
     ],
     takeaway: "Untersuche Globalisierung als Verflechtung. Frage an jeder Station, wer Chancen gewinnt und wer Risiken trägt.",
     sourceIds: ["china"],
-    check: ["Welche Beobachtung zeigt eine Folge wirtschaftlicher Globalisierung?", "Ein Produktionsausfall in einem Land verzögert den Verkauf in einem anderen.", ["Alle Produktionsschritte finden grundsätzlich am selben Ort statt.", "Die WTO entscheidet, welche Stofffarbe ein Unternehmen wählt."], "Getrennte Produktionsschritte werden durch Handel und Transport voneinander abhängig."],
+    check: ["Welche Beobachtung zeigt eine grenzüberschreitende Abhängigkeit?", "Ein Produktionsausfall in einem Land verzögert den Verkauf in einem anderen.", ["Ein Betrieb verteilt seine Produktion auf mehrere Standorte im eigenen Land.", "Eine Näherei stellt mit neuen Maschinen mehr Stücke pro Stunde her."], "Die Standorte in verschiedenen Ländern sind durch Handel und Transport miteinander verbunden. Die anderen Beispiele zeigen Arbeitsteilung innerhalb eines Landes und eine Steigerung der Produktivität."],
     workshop: classify("Chancen und Risiken zuordnen", ["Chance", "Risiko", "Politische Reaktion"], [
       ["Ein Produktionsstandort erhält Zugang zu weiteren Absatzmärkten.", 0, "Ein größerer Absatzmarkt kann neue Aufträge ermöglichen."],
       ["Ein Ausfall an einer Station verzögert die gesamte Lieferung.", 1, "Starke Spezialisierung kann Abhängigkeiten schaffen."],
@@ -55,7 +55,7 @@ export const WORLD = [
     ],
     takeaway: "Unterscheide den Anschlag, die Beschlüsse internationaler Organisationen und die Abwägung zwischen Sicherheit und Grundrechten.",
     sourceIds: ["anschlaege", "uno", "nato"],
-    check: ["Was tat der UN-Sicherheitsrat mit Resolution 1368?", "Er verurteilte die Anschläge und rief zur Zusammenarbeit auf.", ["Er übertrug der NATO die Leitung der UNO.", "Er setzte die UN-Charta für Terrorismusfälle außer Kraft."], "Die Resolution bezog sich ausdrücklich auf die Ziele und Grundsätze der UN-Charta."],
+    check: ["Was tat der UN-Sicherheitsrat mit Resolution 1368?", "Er verurteilte die Anschläge und rief zur Zusammenarbeit auf.", ["Er erteilte einer Staatenkoalition ein Mandat für einen Militäreinsatz.", "Er stellte den NATO-Bündnisfall nach Artikel 5 fest."], "Der Sicherheitsrat bekräftigte das Recht auf Selbstverteidigung nach der UN-Charta. Ein Mandat für einen Militäreinsatz erteilte er damit nicht. Über den Bündnisfall entschied die NATO."],
     workshop: { ...classify("Dokument und politische Folgen unterscheiden", ["Ereignis", "Internationale Reaktion", "Abwägung"], [
       ["Am 11. September 2001 wird das World Trade Center angegriffen.", 0, "Dies ist eine Aussage über das historische Ereignis."],
       ["Der UN-Sicherheitsrat verurteilt die Anschläge in Resolution 1368.", 1, "Das ist die Reaktion eines internationalen Organs."],

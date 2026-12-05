@@ -60,7 +60,7 @@ export const DIVIDED = [
       ["Die DDR sichert die innerdeutsche Grenze außerhalb Berlins stärker.", "1952: Die Flucht über die übrige Grenze wird erschwert."],
       ["Die DDR riegelt die Übergänge zwischen Ost- und West-Berlin ab.", "13. August 1961: Beginn des Mauerbaus."],
       ["Das erste Passierscheinabkommen ermöglicht begrenzte Besuche.", "1963: Einzelne Zugeständnisse erleichtern den Kontakt."],
-      ["Berliner Grenzübergänge werden nach Protesten geöffnet.", "9. November 1989: Die Abriegelung bricht auf."],
+      ["Berliner Grenzübergänge werden nach Protesten geöffnet.", "Am 9. November 1989 öffnen sich Berliner Grenzübergänge. Weitere innerdeutsche Übergänge folgen."],
     ], "Die Grenzpolitik bestimmte, welche Wege Menschen im Alltag nehmen konnten."), materials: ["mauer"] },
     guided: ["Nutze die Kartenskizze und erkläre, warum die SED die Berliner Übergänge schloss.", ["Wo lag West-Berlin?", "Was wollte die SED mit der Sperre verhindern?"], "West-Berlin lag mitten in der DDR, war aber über seine Westverbindungen ein Fluchtweg. Die Sperre erschwerte das Verlassen der DDR und sollte die Herrschaft der SED stabilisieren.", ["Ich verorte West-Berlin.", "Ich benenne den Zusammenhang mit Flucht.", "Ich erkläre ein Ziel der SED."]],
     transfer: ["Ein SED-Plakat bezeichnet die Mauer als Schutz. Prüfe diese Aussage anhand der Folgen für DDR-Bürgerinnen und -Bürger.", ["Wer spricht und verfolgt welches Ziel?", "Wie änderte sich Reisefreiheit?"], "Die SED rechtfertigte ihren Eingriff mit einem äußeren Feindbild. Die Sperre beschränkte vor allem die Reisefreiheit der DDR-Bevölkerung und trennte Angehörige. Das erklärt den Widerspruch zwischen Darstellung und Wirkung.", ["Ich ordne die Aussage einem Urheber zu.", "Ich benenne eine belegbare Folge.", "Ich unterscheide Rechtfertigung und Wirkung."]],
@@ -70,7 +70,7 @@ export const DIVIDED = [
     intro: "Drei Migrationsgeschichten zeigen, wie sich Arbeitswelt und Gesellschaft veränderten.",
     paragraphs: [
       "Flucht und Vertreibung am Ende des Kriegs und danach brachten viele Deutsche aus Mittel- und Osteuropa in die Besatzungszonen. Sie brauchten Wohnraum und Arbeitsplätze, gründeten aber auch Betriebe und brachten Fertigkeiten mit. Menschen aus der DDR kamen aus politischen, familiären und wirtschaftlichen Gründen in die Bundesrepublik. Viele waren im Erwerbsalter.",
-      "Als Arbeitskräfte knapp wurden, schloss die Bundesrepublik Anwerbeabkommen, zuerst 1955 mit Italien und 1961 auch mit der Türkei. Die Angeworbenen arbeiteten häufig in Industrie und Produktion. Der Ausdruck „Gastarbeiter“ spiegelt die Vorstellung eines vorübergehenden Aufenthalts; viele blieben oder holten ihre Familien nach. So entstanden dauerhaft neue Nachbarschaften und Vereine.",
+      "Beispiel: Als Arbeitskräfte knapp wurden, schloss die Bundesrepublik 1955 ein Anwerbeabkommen mit Italien. 1961 folgte ein Abkommen mit der Türkei. Die Angeworbenen arbeiteten häufig in der Industrie. Der Ausdruck „Gastarbeiter“ spiegelt die Vorstellung eines vorübergehenden Aufenthalts. Viele blieben, holten ihre Familien nach oder gründeten Vereine.",
       "In den Adenauerjahren halfen Wiederaufbau, steigende Beschäftigung und soziale Sicherung, Vertrauen in die Demokratie aufzubauen. Zugleich kehrten viele frühere NSDAP-Mitglieder in öffentliche Ämter zurück. Wohlstand und der Umgang mit der NS-Vergangenheit gehören beide in ein Urteil über die Zeit.",
     ],
     takeaway: "Unterscheide Vertreibung, Flucht aus der DDR und Arbeitsanwerbung. Alle drei prägten Wirtschaft und Gesellschaft auf unterschiedliche Weise.",
@@ -111,7 +111,7 @@ export const DIVIDED = [
     paragraphs: [
       "Unter dem Begriff „68er-Bewegung“ werden unterschiedliche Proteste zusammengefasst. Studierende und andere Gruppen kritisierten unter anderem autoritäre Strukturen, die NS-Vergangenheit vieler Amtsträger und den Vietnamkrieg. Die Bewegung wirkte auf Debatten über Beteiligung und gesellschaftliche Normen. Ihre Ziele waren vielfältig.",
       "Die sozial-liberale Koalition aus SPD und FDP trat 1969 an. Sie erweiterte die Ausbildungshilfe durch das BAföG, senkte das aktive Wahlalter bei Bundestagswahlen von 21 auf 18 Jahre und stärkte die Mitbestimmung. Solche Entscheidungen zeigen, wie Parlamente gesellschaftliche Fragen gesetzlich bearbeiten.",
-      "Die Rote Armee Fraktion (RAF) setzte ab 1970 Gewalt ein. Entführungen und Morde im „Deutschen Herbst“ 1977 stellten Regierung und Gesellschaft vor die Frage nach Sicherheit und Rechtsstaat. Ein Vergleich der Mittel hilft: Eine Demonstration sucht öffentliche Zustimmung; eine Entführung will andere mit Gewalt zu Entscheidungen zwingen.",
+      "Die Rote Armee Fraktion (RAF) setzte ab 1970 Gewalt ein. Entführungen und Morde im „Deutschen Herbst“ 1977 stellten Regierung und Gesellschaft vor die Frage nach Sicherheit und Rechtsstaat. Beispiel: Wer gegen ein Gesetz demonstriert, sucht öffentliche Unterstützung. Wer einen Menschen entführt, um eine Entscheidung der Regierung zu erzwingen, nutzt Gewalt als politisches Druckmittel.",
     ],
     takeaway: "Ordne Handlungen nach ihren Mitteln und Zielen ein. Ein zeitlicher Zusammenhang beweist keine gemeinsame Verantwortung.",
     sourceIds: ["teilung", "reformen", "umbruch", "wahlalter"],

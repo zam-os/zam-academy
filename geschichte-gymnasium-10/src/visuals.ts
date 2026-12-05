@@ -40,7 +40,7 @@ const sequences: Record<string, { title: string; steps: Step[] }> = {
     ["International", "Zwei-plus-Vier-Vertrag → Grenzen, Vorbehaltsrechte und Souveränität"],
   ] },
   "europaeische-integration": { title: "Verträge mit unterschiedlicher Reichweite", steps: [
-    ["1951/57", "Mehrere Staaten organisieren gemeinsame Märkte."], ["1963", "Zwei Staaten vertiefen ihre Zusammenarbeit."], ["1992/93", "Der Vertrag von Maastricht gründet die EU."],
+    ["1951/57", "Verträge für gemeinsame Märkte werden unterzeichnet."], ["1963", "Zwei Staaten vertiefen ihre Zusammenarbeit."], ["1992/93", "Der Vertrag von Maastricht gründet die EU."],
   ] },
   "globalisierung": { title: "Vereinfachte Lieferkette eines T-Shirts", steps: [
     ["Anbau", "Baumwolle ernten"], ["Verarbeitung", "Stoff herstellen"], ["Fertigung", "T-Shirt nähen"], ["Verkauf", "Ware im Handel anbieten"],

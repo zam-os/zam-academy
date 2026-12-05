@@ -51,7 +51,7 @@ export const REVOLUTION = [
     ],
     takeaway: "Der Umbruch von 1989 hatte mehrere Ursachen. Sachurteile erklären Wirkungen; Werturteile nennen den Maßstab ihrer Bewertung.",
     sourceIds: ["oktober", "einheit", "gedenken"],
-    check: ["Welche Aussage formuliert ein Werturteil mit offenem Maßstab?", "Gemessen an politischer Freiheit und persönlichem Risiko war die Teilnahme Ausdruck von Zivilcourage.", ["Am 9. Oktober versammelten sich etwa 70 000 Menschen in Leipzig.", "Der Bericht entstand innerhalb des Ministeriums für Staatssicherheit."], "Das Werturteil bewertet das Handeln anhand offengelegter Kriterien."],
+    check: ["Welche Aussage nennt den Maßstab ihres Werturteils?", "Gemessen an politischer Freiheit und persönlichem Risiko war die Teilnahme Ausdruck von Zivilcourage.", ["Am 9. Oktober versammelten sich etwa 70 000 Menschen in Leipzig.", "Der Bericht entstand innerhalb des Ministeriums für Staatssicherheit."], "Das Werturteil bewertet das Handeln anhand offengelegter Kriterien."],
     workshop: { ...classify("Befund, Sachurteil und Werturteil trennen", ["Quellenbefund", "Sachurteil", "Werturteil"], [
       ["Der interne Bericht hält eine Schätzung zur Größe der Demonstration fest.", 0, "Du beschreibst eine Angabe aus dem Dokument."],
       ["Die große Beteiligung verlieh den Reformforderungen öffentliches Gewicht.", 1, "Du beurteilst die politische Wirkung des Protests."],
@@ -70,14 +70,14 @@ export const REVOLUTION = [
     intro: "Welche Rolle spielten Protest, Wahlen, Verträge und die vier Siegermächte?",
     paragraphs: [
       "Auf die Grenzöffnung folgten Verhandlungen am Zentralen Runden Tisch und die erste freie Volkskammerwahl am 18. März 1990. Die neue Mehrheit drängte auf einen raschen Weg zur Einheit. Im Juli trat die Währungs-, Wirtschafts- und Sozialunion in Kraft.",
-      "Der Einigungsvertrag ordnete den Beitritt der DDR zur Bundesrepublik zum 3. Oktober 1990. Der Zwei-plus-Vier-Vertrag vom 12. September regelte die äußeren Fragen mit Frankreich, Großbritannien, der Sowjetunion und den USA. Er bestätigte den endgültigen Charakter der Grenzen des vereinten Deutschlands und sicherte volle Souveränität. Die vier Mächte setzten ihre Vorbehaltsrechte zur Einheit aus; der Vertrag trat im März 1991 in Kraft.",
-      "Die Einheit beendete die staatliche Teilung und wirkte auf die europäische Nachkriegsordnung. Der Umbau der ostdeutschen Wirtschaft brachte zugleich Arbeitsplatzverluste und Unsicherheit. Als Nationalfeiertag erinnert der 3. Oktober an die staatliche Einheit; der 9. November 1989 steht für die Öffnung der Grenze und den Erfolg der Protestbewegung.",
+      "Der Einigungsvertrag ordnete den Beitritt der DDR zur Bundesrepublik zum 3. Oktober 1990. Der Zwei-plus-Vier-Vertrag vom 12. September regelte die äußeren Fragen mit Frankreich, Großbritannien, der Sowjetunion und den USA. Er bestätigte den endgültigen Charakter der Grenzen des vereinten Deutschlands. Ab dem 3. Oktober 1990 setzten die vier Mächte ihre Rechte und Verantwortlichkeiten für Berlin und Deutschland als Ganzes aus. Mit dem Inkrafttreten des Vertrags am 15. März 1991 erloschen diese Rechte endgültig. Der Vertrag sicherte dem vereinten Deutschland die volle Souveränität.",
+      "Die Einheit beendete die staatliche Teilung und veränderte die europäische Nachkriegsordnung. Der Umbau der ostdeutschen Wirtschaft brachte zugleich Arbeitsplatzverluste und Unsicherheit. Beispiel Erinnerungskultur: Der Nationalfeiertag am 3. Oktober erinnert an die staatliche Einheit. Der 9. November 1989 steht für die Öffnung der Berliner Grenzübergänge und den Erfolg der Protestbewegung.",
     ],
     takeaway: "Die friedliche Revolution ermöglichte Veränderungen. Für die staatliche Einheit waren demokratische Entscheidungen, ein innerdeutscher Vertrag und internationale Verhandlungen nötig.",
     sourceIds: ["einheit", "zweiplusvier", "gedenken", "treuhand"],
     check: ["Welcher Vertrag regelte 1990 die äußeren Aspekte der deutschen Einheit?", "Der Zwei-plus-Vier-Vertrag.", ["Der deutsch-deutsche Grundlagenvertrag.", "Der Einigungsvertrag allein."], "Die beiden deutschen Staaten und die vier Siegermächte verhandelten die außenpolitische Regelung gemeinsam."],
     workshop: timeline([
-      ["Die Berliner Grenzübergänge öffnen sich.", "9. November 1989: Die Abriegelung fällt."],
+      ["Die Berliner Grenzübergänge öffnen sich.", "Am 9. November 1989 öffnen sich Berliner Grenzübergänge. Weitere innerdeutsche Übergänge folgen."],
       ["Die DDR wählt erstmals eine freie Volkskammer.", "18. März 1990: Die Wahl schafft eine demokratische Grundlage."],
       ["Die D-Mark wird in der DDR eingeführt.", "1. Juli 1990: Die Währungs-, Wirtschafts- und Sozialunion tritt in Kraft."],
       ["Die sechs Staaten unterzeichnen den Zwei-plus-Vier-Vertrag.", "12. September 1990: Äußere Fragen werden vertraglich geregelt."],
