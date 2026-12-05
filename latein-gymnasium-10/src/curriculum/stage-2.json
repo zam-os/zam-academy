@@ -1460,7 +1460,7 @@
       "1": {
         "language": "de",
         "prompt": "Der Hexameter von ars 1,1 ist geteilt: Sī quis in | hōc ar | tem po pu | lō nōn | nō vit a | man dī. Begründe für quis, in, ar und nō die Länge oder Kürze. Lies den Vers anschließend laut.",
-        "model": "quis ist kurz: kurzes i, und das s steht vor Vokal. in ist von Natur lang, weil die Präposition ein langes ī hat. ar ist durch Position lang, weil r und t folgen. nō in novit ist von Natur lang, weil novit das Perfekt von noscere mit Präsensbedeutung ist. Beim lauten Lesen betone ich die Längen und lasse die Kürzen leicht klingen.",
+        "model": "quis ist kurz: Sein i ist kurz, und das s steht vor Vokal. in ist kurz, weil die Präposition in ein kurzes i hat. ar ist durch Position lang, weil auf den kurzen Vokal r und t folgen. nō in novit ist von Natur lang, weil novit das Perfekt von noscere mit Präsensbedeutung ist. Beim lauten Lesen betone ich die Längen und lasse die Kürzen leicht klingen.",
         "criteria": [
           "quis und in richtig begründet.",
           "Positionslänge ar erkannt.",
@@ -1469,8 +1469,8 @@
       },
       "2": {
         "language": "de",
-        "prompt": "Scandiere den Pentameter ars 1,2 (hoc legat et lecto carmine doctus amet) selbst: Teile die Füße, bestimme die Quantitäten und trage das Distichon 1,1–2 laut vor. Vergleiche mit Catulls Pentameter: Wo liegt der Einschnitt?",
-        "model": "hōc lĕ găt | et lēc | tō ‖ car mĭ nĕ | doc tŭs ă | mĕt. hōc, lēc und tō sind von Natur lang; et, car und doc sind durch folgende Konsonanten lang, lĕ, găt, mĭ, nĕ, tŭs und ă kurz. Der Einschnitt liegt nach tō: Er trennt die Wörtergruppe lecto carmine. In Catulls Vers liegt er nach rī, also zwischen fieri und sentio. Der feste Einschnitt fällt also nicht immer mit einer Satzgrenze zusammen.",
+        "prompt": "Skandiere den Pentameter ars 1,2 (hoc legat et lecto carmine doctus amet) selbst: Teile die Füße, bestimme die Quantitäten und trage das Distichon 1,1–2 laut vor. Vergleiche mit Catulls Pentameter: Wo liegt der Einschnitt?",
+        "model": "hōc lĕ găt | et lēc | tō ‖ car mĭ nĕ | doc tŭs ă | mĕt. Die Makren zeigen metrische Längen. hōc (c + l), et (t + l), lēc (c + t), car (r + m) und doc (c + t) sind durch Position lang; tō ist von Natur lang. lĕ, găt, mĭ, nĕ, tŭs und ă sind kurz. Der Einschnitt liegt nach tō: Er trennt die Wörtergruppe lecto carmine. In Catulls Vers liegt er nach rī, also zwischen fieri und sentio. Der feste Einschnitt fällt also nicht immer mit einer Satzgrenze zusammen.",
         "criteria": [
           "Fünf Füße und Einschnitt richtig geteilt.",
           "Quantitäten begründet.",

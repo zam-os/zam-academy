@@ -165,6 +165,18 @@ it("pins the scansion of the distichon lesson and the hexameter card that is pro
 	expect(feet[5]).toBe("quī rīs");
 	expect(pentameter.latin!.split("‖")).toHaveLength(2);
 	expect(pentameter.latin).toContain("sēn ti (o) et");
+	expect(lesson.tasks[1].model).toContain("in ist kurz");
+	expect(lesson.tasks[1].model).toContain("ar ist durch Position lang");
+	expect(lesson.tasks[1].model).not.toContain("in ist von Natur lang");
+	expect(lesson.tasks[2].model).toContain("Die Makren zeigen metrische Längen.");
+	expect(lesson.tasks[2].model).toContain("hōc (c + l), et (t + l), lēc (c + t), car (r + m) und doc (c + t) sind durch Position lang");
+	expect(lesson.tasks[2].model).toContain("tō ist von Natur lang");
+	expect(sourceChecks.scansion.lines.find(({ author }) => author === "Ovid, Ars amatoria 1,1")?.note).toBe(
+		"Si is long, while quis and in are short; ar and tem are long by position, no in novit is long by nature (perfect with present meaning).",
+	);
+	expect(sourceChecks.scansion.lines.find(({ author }) => author === "Ovid, Ars amatoria 1,2")?.note).toBe(
+		"hoc, et, lec, car and doc are long by position; to is long by nature. The long marks in the scansion show metrical, not always natural, length.",
+	);
 	expect(lesson.quiz.answer).toBe("aus sechs Füßen");
 	const card = cell.atoms.find(({ slug }) => slug === lesson.id)?.practice_items.find(({ slug }) => slug === "l10-distichon-check");
 	expect(card?.concept).toBe("aus sechs Füßen");
