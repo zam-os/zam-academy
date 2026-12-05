@@ -1,0 +1,544 @@
+[
+  {
+    "id": "magnetfelder",
+    "lb": 1,
+    "title": "Magnetfelder lesen und zeichnen",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Zeichne, wohin ein Kompass an verschiedenen Orten zeigt.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Ein Feld ordnet jedem Ort eine physikalische Größe zu. Im Magnetfeld zeigt die Nordspitze eines kleinen Kompasses in Feldrichtung. Zeichne Feldlinien so, dass die Kompassnadel überall tangential zur Linie liegt. Wo das Feld stärker ist, liegen die Linien in einer passenden Zeichnung dichter. Feldlinien kreuzen sich nicht und bilden geschlossene Schleifen.",
+      "Außerhalb eines Stabmagneten verlaufen die Linien von N nach S, im Inneren schließen sie sich. Eine stromdurchflossene Spule hat ebenfalls zwei Pole. Umfasse die Spule in technischer Stromrichtung mit der rechten Faust. Der Daumen zeigt das Feld im Inneren und zum Nordpol. Kehrst du den Strom um, tauschen die Pole. Das Erdmagnetfeld ähnelt in grober Näherung einem geneigten Dipolfeld. Es entsteht hauptsächlich durch Bewegungen elektrisch leitfähiger Flüssigkeit im äußeren Erdkern.",
+      "Beispiel: Schaust du auf das Spulenende und fließt der Strom dort gegen den Uhrzeigersinn, zeigt der Daumen zu dir. Dieses Ende ist der Nordpol. Der Kompass vor diesem Ende zeigt mit seiner Nordspitze von der Spule weg."
+    ],
+    "takeaway": "Die Tangente an die Feldlinie zeigt die Feldrichtung. Die rechte Faust verknüpft Strom und Spulenpol.",
+    "formulas": [
+      "Feldlinie: Tangente gibt die Richtung an",
+      "Rechte Faust: Finger in technische Stromrichtung, Daumen zum Spulennordpol"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Welche Richtung hat das Feld im Inneren einer Spule, wenn du den Strom umkehrst?",
+      "answer": "Die Feldrichtung kehrt sich um.",
+      "wrong": [
+        "Die Feldrichtung bleibt gleich.",
+        "Das Feld steht danach quer zur Spulenachse."
+      ],
+      "explanation": "Die Finger der rechten Faust zeigen in die umgekehrte Richtung. Damit dreht sich auch der Daumen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Feldzeichnungen beurteilen",
+      "instruction": "Ordne jede Beobachtung der passenden Feldquelle zu.",
+      "categories": [
+        "Stabmagnet",
+        "Spule",
+        "Erde"
+      ],
+      "entries": [
+        {
+          "text": "Die Pole einer gleichbleibenden Anordnung tauschen beim Umpolen der Stromquelle.",
+          "target": 1,
+          "feedback": "Bei der Spule hängt die Feldrichtung von der Stromrichtung ab."
+        },
+        {
+          "text": "Die Schleifen reichen weit über die Atmosphäre hinaus.",
+          "target": 2,
+          "feedback": "Das Erdmagnetfeld erstreckt sich in den Weltraum."
+        },
+        {
+          "text": "Am Nordpol treten Linien aus, obwohl kein Stromkreis angeschlossen ist.",
+          "target": 0,
+          "feedback": "Ein Permanentmagnet braucht keine externe Stromquelle."
+        }
+      ],
+      "conclusion": "Für ein Feldbild brauchst du Richtung und räumlichen Verlauf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Spule wird von vorn im Uhrzeigersinn durchflossen. Zeichne zwei geschlossene Feldlinien und beschrifte den vorderen Pol.",
+        "hints": [
+          "Zeige mit den Fingern in Stromrichtung.",
+          "Der Daumen weist von dir weg."
+        ],
+        "model": "Der vordere Pol ist S. Die Linien laufen dort von außen hinein, im Inneren nach hinten und schließen sich außen vom hinteren N nach vorn.",
+        "criteria": [
+          "S am vorderen Ende",
+          "Feldlinien geschlossen",
+          "Pfeile im Inneren nach hinten"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kompassnadel zeigt in Bayern ungefähr geografisch nach Norden. Was sagt ihre Nordspitze über das Erdmagnetfeld aus? Vergleiche Erde und Stabmagnet.",
+        "hints": [
+          "Eine Nordspitze wird von einem magnetischen Südpol angezogen.",
+          "Vergleiche Dipolachsen und Ursachen."
+        ],
+        "model": "Die Nadel zeigt die lokale horizontale Feldrichtung. In der Nähe des geografischen Nordpols tritt das Feld in die Erde ein; dort liegt magnetisch gesehen eine Südpolregion. Das Dipolbild ist eine Näherung mit geneigter Achse. Bei der Erde erzeugt die Strömung im flüssigen äußeren Kern das Feld.",
+        "criteria": [
+          "Lokale horizontale Feldrichtung",
+          "Geografisch und magnetisch unterschieden",
+          "Grenze des Dipolbilds genannt"
+        ]
+      }
+    },
+    "model": "field"
+  },
+  {
+    "id": "elektromotor",
+    "lb": 1,
+    "title": "Vom Strom zur Drehung",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Verfolge die Kräfte auf den beiden Seiten einer Motorspule.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Ein stromdurchflossener Leiter erfährt im Magnetfeld eine Kraft, sofern Strom und Feld nicht parallel sind. Bei der Drei-Finger-Regel der rechten Hand zeigt der Daumen in technische Stromrichtung, der Zeigefinger in Feldrichtung von N nach S und der Mittelfinger in Kraftrichtung. Bei einem Elektron nimmst du für die Daumenrichtung die Gegenrichtung seiner Bewegung.",
+      "In einer rechteckigen Spule fließt der Strom auf gegenüberliegenden Seiten entgegengesetzt. Dort wirken quer zum Feld Kräfte in Gegenrichtung und erzeugen ein Drehmoment. Beim einfachen Gleichstrommotor wechselt der Kommutator nach jeder halben Drehung die Stromrichtung in der Spule. So treibt das Drehmoment die Drehung über mehrere Umdrehungen an. In einer Stellung mit Drehmoment null hilft der Schwung über die Totlage.",
+      "Beispiel: Fließt der technische Strom im oberen Leiter aus der Zeichenebene zu dir und zeigt das Feld nach rechts, wirkt die Kraft nach oben. Im unteren Leiter fließt der Strom von dir weg und die Kraft wirkt nach unten. Liegen beide Leiter dabei genau auf der vertikalen Achse durch den Mittelpunkt, entsteht in dieser Momentaufnahme kein Drehmoment um die Spulenachse."
+    ],
+    "takeaway": "Motor: Magnetische Kräfte an stromführenden Leitern erzeugen ein Drehmoment. Der Kommutator polt die Spule um.",
+    "formulas": [
+      "Drei-Finger-Regel rechts: Strom, Feld, Kraft",
+      "Motor: elektrische → mechanische Energie"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit der Kraftrichtung, wenn nur das Magnetfeld umgekehrt wird?",
+      "answer": "Die Kraftrichtung kehrt sich um.",
+      "wrong": [
+        "Sie bleibt bei unverändertem Strom gleich.",
+        "Sie zeigt dann parallel zum Magnetfeld."
+      ],
+      "explanation": "Mit gleichbleibendem Daumen und umgedrehtem Zeigefinger zeigt der Mittelfinger in die entgegengesetzte Richtung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Die Drehung erklären",
+      "instruction": "Ordne die Beobachtung einer Ursache zu.",
+      "categories": [
+        "Kraft umgekehrt",
+        "Drehmoment null",
+        "Drehung wird weiter angetrieben"
+      ],
+      "entries": [
+        {
+          "text": "Nur die Stromrichtung wird umgekehrt.",
+          "target": 0,
+          "feedback": "Bei gleicher Feldrichtung wechselt die Kraft auf jede Leiterseite."
+        },
+        {
+          "text": "Die Wirkungslinien beider Kräfte treffen die Drehachse.",
+          "target": 1,
+          "feedback": "Ohne Hebelarm entsteht kein Drehmoment um diese Achse."
+        },
+        {
+          "text": "Nach der halben Drehung vertauscht der Kommutator die Kontakte.",
+          "target": 2,
+          "feedback": "Die neue Stromrichtung macht aus dem abbremsenden wieder ein antreibendes Moment."
+        }
+      ],
+      "conclusion": "Zeichne zuerst die Einzelkräfte. Prüfe danach ihre Hebelarme zur Achse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Das Feld zeigt nach rechts. Der technische Strom zeigt auf einer Leiterseite zu dir. Bestimme die Kraft. Was ändert sich, wenn du den Strom umkehrst?",
+        "hints": [
+          "Nutze die rechte Hand.",
+          "Lass das Magnetfeld unverändert."
+        ],
+        "model": "Die Kraft zeigt zuerst auf dem Blatt nach oben. Beim Umpolen des Stroms zeigt sie nach unten.",
+        "criteria": [
+          "Technischen Strom verwendet",
+          "Erste Kraft richtig",
+          "Umpolung begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein im Unterricht gebauter Gleichstrommotor bleibt in einer bestimmten Spulenstellung stehen. Plane zwei Vergleichsversuche zur Ursache und erkläre, welche Beobachtung welche Vermutung stützt.",
+        "hints": [
+          "Vergleiche dieselbe Schaltung aus zwei Startwinkeln.",
+          "Kläre, wie du Reibung und einen Kontaktfehler unterscheiden könntest."
+        ],
+        "model": "Markiere den Startwinkel. Läuft der Motor nach kleinem Anschub aus derselben Stellung weiter, spricht das für geringes Drehmoment dort. Prüfe im zweiten Vergleich bei ausgeschalteter Versorgung die mechanische Leichtgängigkeit und mit dem schulischen Messaufbau den Kontakt an der fraglichen Stellung. Eine mechanische Blockade bleibt stromlos spürbar; ein elektrischer Kontaktfehler zeigt sich in der Messung.",
+        "criteria": [
+          "Zwei kontrollierte Vergleiche",
+          "Beobachtung zu jeder Vermutung",
+          "Auswertung unterscheidet mögliche Ursachen"
+        ]
+      }
+    },
+    "model": "motor"
+  },
+  {
+    "id": "induktion",
+    "lb": 1,
+    "title": "Induktion mit Magnet und Spule",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Ändere die Geschwindigkeit eines Magneten und vergleiche die Spannung.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Durch eine Spule kann sich ein magnetischer Fluss ändern, wenn sich das Feld durch die Spulenfläche, die Fläche selbst oder ihr Winkel zum Feld ändert. Bei einem ruhenden Magneten und einer ruhenden Spule bleibt der Fluss konstant. Dann wird keine Spannung induziert. Eine kurzzeitig induzierte Spannung misst du auch mit offenem Stromkreis; ein merklicher Induktionsstrom benötigt einen geschlossenen Kreis.",
+      "Bei gleicher Anordnung steigt der Betrag der Spannung, wenn sich der Fluss in kürzerer Zeit ändert oder die Spule mehr Windungen hat. Die Lenzsche Regel gilt für die Wirkung des induzierten Stroms: Sein Feld wirkt der Änderung entgegen, die ihn hervorruft.",
+      "Beispiel: Schiebst du einen Nordpol auf eine Spule mit geschlossenem Kreis zu, wird das zugewandte Spulenende ebenfalls zum Nordpol und stößt ab. Beim Herausziehen wird es zum Südpol und zieht an. In beiden Fällen muss die mechanische Bewegung gegen die elektromagnetische Wirkung aufrechterhalten werden."
+    ],
+    "takeaway": "Entscheidend ist die Änderung des magnetischen Flusses. Bewegungsumkehr kehrt bei gleicher Anordnung die Polung um.",
+    "formulas": [
+      "Induktionsspannung: Änderung des magnetischen Flusses",
+      "Lenzsche Regel: Wirkung gegen die verursachende Änderung"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was zeigt ein empfindliches Voltmeter, wenn der Magnet reglos in der Spule liegt?",
+      "answer": "Keine Induktionsspannung.",
+      "wrong": [
+        "Eine dauerhaft hohe Induktionsspannung.",
+        "Eine regelmäßig wechselnde Spannung."
+      ],
+      "explanation": "Ein konstantes Feld durch die unveränderte Spulenfläche erzeugt keine Induktionsspannung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Das Voltmeter vorhersagen",
+      "instruction": "Beim Hineinschieben zeigt das Voltmeter nach rechts. Ordne zu.",
+      "categories": [
+        "Rechtsausschlag",
+        "Linksausschlag",
+        "Kein Ausschlag"
+      ],
+      "entries": [
+        {
+          "text": "Du ziehst denselben Magneten heraus.",
+          "target": 1,
+          "feedback": "Die Flussänderung wechselt ihre Richtung."
+        },
+        {
+          "text": "Du hältst dieselbe Anordnung still.",
+          "target": 2,
+          "feedback": "Der magnetische Fluss bleibt konstant."
+        },
+        {
+          "text": "Du schiebst denselben Magneten erneut hinein, diesmal schneller.",
+          "target": 0,
+          "feedback": "Die Polung bleibt gleich und der Betrag des Ausschlags nimmt zu."
+        }
+      ],
+      "conclusion": "Die Ausschlagsrichtung liefert die Polung; der Betrag vergleicht bei gleicher Messanordnung die Stärke der Änderung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf eine Messreihe, mit der du die Abhängigkeit der Spannung von der Geschwindigkeit prüfst.",
+        "hints": [
+          "Halte Magnet, Spule und Bewegungsweg gleich.",
+          "Lege fest, welcher Messwert verglichen wird."
+        ],
+        "model": "Schiebe denselben Magneten über denselben Weg mit zwei Geschwindigkeiten hinein. Erfasse jeweils den Spitzenwert des Spannungsbetrags und wiederhole beide Einstellungen. Bei schnellerer Bewegung erwartest du einen größeren Betrag.",
+        "criteria": [
+          "Nur Geschwindigkeit variiert",
+          "Spitzenbetrag und Wiederholungen festgelegt",
+          "Je-desto-Aussage formuliert"
+        ]
+      },
+      "2": {
+        "prompt": "Zwei Gruppen vergleichen jeweils zwei Spulen. Bei Gruppe A ändert sich auch der Magnet. Gruppe B hält den Magneten gleich, zieht ihn aber aus unterschiedlich tiefen Startlagen heraus. Entwirf eine fairere Untersuchung zur Windungszahl.",
+        "hints": [
+          "Identifiziere die zusätzlich veränderten Größen.",
+          "Halte Weg, Geschwindigkeit und Geometrie vergleichbar."
+        ],
+        "model": "Beide Vergleiche ändern neben der Windungszahl den Flussverlauf. Verwende möglichst baugleiche Spulen mit anderer Windungszahl, denselben Magneten und eine Führung mit festgelegtem Weg und Zeit. Dokumentiere Spitzenbeträge und Streuung. Bei mehr Windungen erwartest du einen größeren Ausschlag.",
+        "criteria": [
+          "Störgrößen benannt",
+          "Konstanten und Protokoll festgelegt",
+          "Erwartung überprüfbar"
+        ]
+      }
+    },
+    "model": "induction"
+  },
+  {
+    "id": "generator",
+    "lb": 1,
+    "title": "Vom Drehen zur Wechselspannung",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Vergleiche die Lage einer drehenden Spule mit dem Vorzeichen ihrer Spannung.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Ein Generator wandelt mechanische Energie in elektrische Energie um. In einem vereinfachten Aufbau dreht sich eine Spule gleichförmig in einem gleichmäßigen Magnetfeld. Der magnetische Fluss ist am größten, wenn das Feld senkrecht durch die Spulenfläche geht. In dieser Stellung ändert er sich momentan kaum. Liegt das Feld in der Ebene der Spule, ist der Fluss null und seine Änderung besonders schnell.",
+      "Die Induktionsspannung erreicht deshalb die größten Beträge im Nulldurchgang des Flusses. Ihre Richtung wechselt nach jeder halben Umdrehung. Schleifringe übertragen die Wechselspannung nach außen. Bei geschlossenem Stromkreis wirkt nach der Lenzschen Regel ein bremsendes Moment; die Antriebsmaschine muss zusätzlich arbeiten.",
+      "Beispiel: Bei einer Umdrehung pro Sekunde und einer einzigen Polpaar-Anordnung ergibt sich eine vollständige Spannungsperiode pro Sekunde. Verdoppelst du die Drehzahl, wechseln die Vorzeichen doppelt so häufig und der Spannungsbetrag erreicht höhere Spitzen."
+    ],
+    "takeaway": "Am größten ist der Spannungsbetrag dort, wo sich der Fluss am schnellsten ändert.",
+    "formulas": [
+      "Generator: mechanische → elektrische Energie",
+      "Bei einem Polpaar: eine Periode pro Umdrehung"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Wo erreicht die Spannung in der gleichförmig drehenden Modellspule den größten Betrag?",
+      "answer": "Beim Nulldurchgang des Flusses.",
+      "wrong": [
+        "Beim Maximum des Flusses.",
+        "Bei konstantem Fluss."
+      ],
+      "explanation": "Beim Nulldurchgang hat der Flussgraph die größte Steigung im Betrag."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zwei Kurven lesen",
+      "instruction": "Ordne die Phase der passenden Aussage zu.",
+      "categories": [
+        "Spannung betragsmäßig maximal",
+        "Spannung null",
+        "Periodendauer halbiert"
+      ],
+      "entries": [
+        {
+          "text": "Der Fluss geht am steilsten durch null.",
+          "target": 0,
+          "feedback": "Die schnelle Flussänderung erzeugt einen großen Spannungsbetrag."
+        },
+        {
+          "text": "Der Fluss wechselt von steigend zu fallend.",
+          "target": 1,
+          "feedback": "Am Maximum ist die momentane Steigung null."
+        },
+        {
+          "text": "Die Spule läuft mit doppelter Drehzahl.",
+          "target": 2,
+          "feedback": "Für eine vollständige Umdrehung braucht sie halb so lange."
+        }
+      ],
+      "conclusion": "Vergleiche die Steigung des Flusses mit der Spannung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere einen Flussverlauf vom positiven Maximum bis zum nächsten positiven Maximum. Markiere darin die Zeitpunkte mit maximalem Spannungsbetrag.",
+        "hints": [
+          "Vier gleich lange Viertel einer Umdrehung einzeichnen.",
+          "Steile und flache Stellen unterscheiden."
+        ],
+        "model": "Die beiden Nulldurchgänge liegen nach einem und nach drei Vierteln. Dort ist der Spannungsbetrag maximal. Nach einer halben Umdrehung hat der Fluss sein negatives Maximum; auch dort ist die Spannung momentan null.",
+        "criteria": [
+          "Eine volle Periode",
+          "Zwei Nulldurchgänge markiert",
+          "Flussextremum erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einem Handgenerator lässt sich die Kurbel schwerer drehen, sobald die Lampe leuchtet. Entwickle eine Argumentationskette von der Rotation bis zur spürbaren Wirkung.",
+        "hints": [
+          "Benutze Flussänderung, Spannung und Strom.",
+          "Verknüpfe die Lenzsche Regel mit der Energiebilanz."
+        ],
+        "model": "Die Rotation ändert den Fluss und induziert eine Spannung. Mit der Lampe ist der Stromkreis geschlossen, deshalb fließt Strom. Sein Feld bremst die verursachende Drehung. Die Hand muss mehr mechanische Arbeit leisten; die Lampe gibt Energie als Licht und Wärme ab.",
+        "criteria": [
+          "Induktion und geschlossener Stromkreis",
+          "Bremswirkung erklärt",
+          "Energieumwandlung beschrieben"
+        ]
+      }
+    },
+    "model": "generator"
+  },
+  {
+    "id": "transformator",
+    "lb": 1,
+    "title": "Spannung und Stromstärke übersetzen",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Vergleiche Spannung und Stromstärke auf beiden Seiten eines idealen Transformators.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Zwei Spulen sitzen auf einem gemeinsamen, magnetisch gut leitenden Kern. Wechselstrom in der Primärspule erzeugt ein veränderliches Magnetfeld. Der Kern führt den sich ändernden Fluss durch die Sekundärspule und dort entsteht eine Induktionsspannung. Ein stationärer Gleichstrom erzeugt nach dem Einschalten keine dauerhafte Sekundärspannung.",
+      "Beim idealen Transformator ist das Spannungsverhältnis gleich dem Windungszahlverhältnis. Die Leistungsbilanz liefert bei einer ohmschen Last U₁ · I₁ = U₂ · I₂. Daher ist das Stromstärkeverhältnis dazu umgekehrt. Bei echten Transformatoren wird ein Teil der zugeführten Leistung als Wärme abgegeben.",
+      "Beispiel: Bei 600 Primär- und 200 Sekundärwindungen werden aus 12 V ideal 4 V. Fließen sekundär 0,9 A, benötigt die Primärseite 0,3 A. Auf beiden Seiten beträgt die Leistung 3,6 W."
+    ],
+    "takeaway": "Die Windungszahlen ändern die Spannung. Im idealen Modell nimmt der Strom im umgekehrten Verhältnis zu oder ab.",
+    "formulas": [
+      "U₂ / U₁ = N₂ / N₁",
+      "I₂ / I₁ = N₁ / N₂",
+      "U₁ · I₁ = U₂ · I₂ (ideal, ohmsche Last)"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Was geschieht bei einer idealen Spannungs-Halbierung mit der Stromstärke, wenn die Sekundärseite belastet ist?",
+      "answer": "Sie ist sekundär doppelt so groß.",
+      "wrong": [
+        "Sie wird sekundär ebenfalls halbiert.",
+        "Sie ist sekundär immer null."
+      ],
+      "explanation": "Gleiche Leistung bedeutet bei halber Spannung den doppelten Strom."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Betriebsfälle",
+      "instruction": "Ordne die Anordnung ihrer Dauerwirkung zu.",
+      "categories": [
+        "Spannung hoch",
+        "Spannung herunter",
+        "Keine dauerhafte Sekundärspannung"
+      ],
+      "entries": [
+        {
+          "text": "Primär Wechselspannung, sekundär mehr Windungen.",
+          "target": 0,
+          "feedback": "Mehr Windungen liefern mehr induzierte Spannung."
+        },
+        {
+          "text": "Primär Wechselspannung, sekundär weniger Windungen.",
+          "target": 1,
+          "feedback": "Das Windungszahlverhältnis ist kleiner als eins."
+        },
+        {
+          "text": "Primär Gleichstrom, lange nach dem Einschalten.",
+          "target": 2,
+          "feedback": "Der magnetische Fluss ist stationär."
+        }
+      ],
+      "conclusion": "Prüfe zuerst die Flussänderung, dann das Windungszahlverhältnis."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein idealer Transformator hat 400 Primär- und 100 Sekundärwindungen. Primär liegen 16 V an. Sekundär fließen 0,8 A. Berechne U₂ und I₁.",
+        "hints": [
+          "Berechne zuerst das Windungszahlverhältnis.",
+          "Gleiche die Leistungen ab."
+        ],
+        "model": "100 / 400 = 0,25. Daher U₂ = 4 V. Die Sekundärleistung ist 4 V · 0,8 A = 3,2 W und I₁ = 3,2 W / 16 V = 0,2 A.",
+        "criteria": [
+          "Verhältnis richtig",
+          "U₂ und I₁ mit Einheiten",
+          "Gleiche Leistung geprüft"
+        ]
+      },
+      "2": {
+        "prompt": "Bei gleicher übertragener Leistung wird die Spannung einer Leitung vervierfacht. Wie ändern sich Stromstärke und Leitungsverlust? Der Leitungswiderstand bleibe gleich.",
+        "hints": [
+          "Nutze P = U · I für die Übertragung.",
+          "Die Wärmeleistung der Leitung ist P = I² · R."
+        ],
+        "model": "Die Stromstärke sinkt auf ein Viertel. Die Verlustleistung sinkt wegen des Quadrats auf ein Sechzehntel. Zum Verbraucher hin kann die Spannung wieder heruntertransformiert werden.",
+        "criteria": [
+          "Leistung als konstant verwendet",
+          "Stromfaktor ein Viertel",
+          "Verlustfaktor ein Sechzehntel"
+        ]
+      }
+    },
+    "model": "transformer",
+    "calculation": "transformer"
+  },
+  {
+    "id": "elektrifizierung",
+    "lb": 1,
+    "title": "Wie Elektrifizierung den Alltag veränderte",
+    "period": "Ph10 · Lernbereich 1 · alle Ausbildungsrichtungen",
+    "intro": "Verknüpfe technische Möglichkeiten mit gesellschaftlichen Folgen.",
+    "tracks": [
+      "NTG",
+      "ANDERE"
+    ],
+    "paragraphs": [
+      "Am Ende des 19. Jahrhunderts konnten Generatoren mechanische Energie zentral in elektrische Energie umwandeln. Transformatoren machten es praktikabel, Wechselspannung für weite Leitungen zu erhöhen und am Ziel wieder zu verringern. Elektromotoren ermöglichten einzelnen Maschinen einen eigenen Antrieb. Damit änderten sich Einsatzorte und Arbeitsabläufe.",
+      "Ein technischer Vorteil erklärt eine Entwicklung nur teilweise. Der Bau eines Netzes braucht Kapital, Leitungen, Fachleute, Kundschaft und Regeln für den Betrieb. Ein Stadtviertel mit vielen Abnehmern konnte für den Ausbau attraktiver sein als ein dünn besiedeltes Gebiet. Anschlusskosten beeinflussten, wer vom Netz profitierte.",
+      "Beispiel: Elektrische Straßenbahnen machten größere tägliche Wege möglich. Dichtere Fahrpläne lohnten sich eher dort, wo viele Menschen mitfuhren. So beeinflussten sich Technik, Siedlungsentwicklung und Nachfrage gegenseitig. Prüfe heute beim Ausbau von Ladepunkten ebenfalls, wer Zugang hat und wer Investitionen trägt."
+    ],
+    "takeaway": "Begründe eine historische Veränderung mit Technik, Infrastruktur und den Interessen der betroffenen Gruppen.",
+    "formulas": [
+      "Generator: Energie bereitstellen",
+      "Transformator und Leitungen: Energie verteilen",
+      "Motor: Energie vor Ort nutzen"
+    ],
+    "sourceIds": [
+      "lp"
+    ],
+    "quiz": {
+      "question": "Warum erklärt ein guter Generator allein noch keine flächendeckende Elektrifizierung?",
+      "answer": "Auch Netze, Finanzierung und zahlende Kundschaft waren erforderlich.",
+      "wrong": [
+        "Generatoren können nur Lampen versorgen.",
+        "Ein Generator verteilt Strom automatisch zu jedem Haushalt."
+      ],
+      "explanation": "Erzeugung und Zugang hängen von unterschiedlichen technischen und gesellschaftlichen Voraussetzungen ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Eine Veränderung untersuchen",
+      "instruction": "Ordne jede Aussage ihrer Rolle zu.",
+      "categories": [
+        "Technische Möglichkeit",
+        "Gesellschaftliche Voraussetzung",
+        "Gesellschaftliche Folge"
+      ],
+      "entries": [
+        {
+          "text": "Hohe Übertragungsspannung senkt die Leitungsverluste.",
+          "target": 0,
+          "feedback": "Der Transformator ermöglicht den Spannungswechsel."
+        },
+        {
+          "text": "Eine Gemeinde finanziert Leitungen und vereinbart Nutzungsbedingungen.",
+          "target": 1,
+          "feedback": "Entscheidungen und Kosten beeinflussen den Netzausbau."
+        },
+        {
+          "text": "Eine Straßenbahn verändert, welche Wege Menschen täglich zurücklegen können.",
+          "target": 2,
+          "feedback": "Technische Infrastruktur verändert Handlungsmöglichkeiten."
+        }
+      ],
+      "conclusion": "Eine begründete Erklärung verbindet alle drei Rollen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einer elektrischen Straßenbahn, wie Generator, Netz und Motor zusammenwirken und welche Veränderung das für Fahrgäste brachte.",
+        "hints": [
+          "Beginne bei der Erzeugung.",
+          "Nenne für Fahrgäste eine konkrete Folge."
+        ],
+        "model": "Ein Generator stellt elektrische Energie bereit. Leitungen bringen sie zur Bahn. Der Elektromotor treibt die Räder an. Ein regelmäßiges Angebot kann längere tägliche Wege erleichtern, wenn der Fahrpreis erschwinglich ist.",
+        "criteria": [
+          "Energiekette erklärt",
+          "Folge konkret",
+          "Bedingung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche den damaligen Aufbau von Stromnetzen mit dem Ausbau von Ladepunkten für Elektroautos. Benenne eine Parallele, einen Unterschied und eine offene Frage.",
+        "hints": [
+          "Unterscheide Zugang und Nachfrage.",
+          "Halte fest, welche Daten deine offene Frage beantworten könnten."
+        ],
+        "model": "Bei beiden Vorhaben beeinflussen hohe Anfangskosten und erwartete Nachfrage die Standorte. Ladepunkte setzen heute in der Regel ein vorhandenes Stromnetz voraus. Untersuchen ließe sich, wie gut Menschen ohne privaten Stellplatz öffentlichen Zugang haben, etwa mit Karten zu Ladepunkten und Wohnbebauung.",
+        "criteria": [
+          "Parallele mit Begründung",
+          "Unterschied erklärt",
+          "Prüfbare Frage entwickelt"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,4776 @@
+[
+	{
+		"id": "e9-apprenticeship-interview",
+		"stage": "communication",
+		"title": "Your apprenticeship interview",
+		"skill": "Ein Bewerbungsgespräch verstehen, passende Stärken belegen und höflich nachfragen",
+		"paragraphs": [
+			"Höre zuerst auf Anlass und Ziel. Beim zweiten Durchgang sammelst du Belege: eine Aufgabe, die bewältigt wurde, eine Fähigkeit und eine konkrete Lösung. Die Aussage „I organised the material list“ ist stärker als nur „I am organised“, weil sie an einer Handlung erkennbar wird."
+		],
+		"takeaway": "Im Gespräch brauchst du für jede Stärke einen konkreten Beleg, und bei Unklarheiten darfst du höflich nachfragen.",
+		"material": "Interviewer: Good morning, Nora. Why would you like this apprenticeship at the bicycle workshop? Nora: I enjoy finding out why a system does not work. At school I organised the material list for our repair club, and I checked every tool before we started. Interviewer: What did you learn from a mistake? Nora: Once I forgot to label a box. Now I write a label before I close it. Interviewer: The trial day begins at half past eight on Tuesday. Is that possible? Nora: Yes. Could you tell me which entrance I should use? Interviewer: Please use the workshop entrance on the right.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which answer gives the clearest evidence of Nora's strength?",
+			"answer": "She organised and checked the club's material list.",
+			"wrong": [
+				"She says that she is always perfect.",
+				"She chooses the right workshop entrance."
+			],
+			"explanation": "Die Aufgabe und die Kontrolle zeigen genau, wie Nora organisiert arbeitet."
+		},
+		"practice": [
+			{
+				"prompt": "When does the trial day begin? (at …)",
+				"answers": [
+					"at 8:30",
+					"at eight thirty",
+					"at half past eight"
+				],
+				"feedback": "Der Probetag beginnt um half past eight."
+			},
+			{
+				"prompt": "Which entrance should Nora use? (workshop …)",
+				"answers": [
+					"workshop entrance on the right",
+					"the workshop entrance on the right"
+				],
+				"feedback": "Der Eingang rechts gehört zur Werkstatt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Beleg erkennen",
+					"before": "",
+					"after": "",
+					"options": [
+						"She organised and checked the material list",
+						"She is good at everything",
+						"She has never made a mistake"
+					],
+					"answer": "She organised and checked the material list",
+					"explanation": "Eine Aufgabe zeigt hier ihre Arbeitsweise."
+				},
+				{
+					"label": "Mit Fehler offen umgehen",
+					"before": "After forgetting the label, Nora says she now",
+					"after": ".",
+					"options": [
+						"writes it, then closes the box",
+						"hides every mistake",
+						"changes the job"
+					],
+					"answer": "writes it, then closes the box",
+					"explanation": "Sie erklärt, was sie daraus gelernt hat."
+				},
+				{
+					"label": "Höflich nachfragen",
+					"before": "",
+					"after": "",
+					"options": [
+						"Could you tell me which entrance I should use?",
+						"Tell me the entrance.",
+						"I do not ask questions."
+					],
+					"answer": "Could you tell me which entrance I should use?",
+					"explanation": "Could you macht die Bitte höflich und eindeutig."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Notiere auf Englisch eine Stärke, Noras konkreten Beleg und eine höfliche Rückfrage.",
+				"model": "Nora is organised. She made and checked the tool list. She asks, “Could you tell me which entrance I should use?”",
+				"criteria": [
+					"Nenne eine Stärke.",
+					"Belege sie mit Noras Handlung.",
+					"Formuliere eine höfliche Frage."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Antworte auf die fiktive Frage eines Betriebs: Was kannst du zum Team beitragen? Nenne eine Fähigkeit, ein Beispiel und einen Lernpunkt aus einem Fehler.",
+				"model": "I can help a team work carefully. For example, I checked the materials before our school project started. Once I forgot to label a box, so now I label it before I close it.",
+				"criteria": [
+					"Verbinde eine Fähigkeit mit einem Beispiel.",
+					"Erzähle knapp von einem Fehler.",
+					"Zeige, was du daraus gelernt hast."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vom Eindruck zum Beleg",
+			"tiles": [
+				{
+					"label": "Stärke",
+					"detail": "organisiert"
+				},
+				{
+					"label": "Handlung",
+					"detail": "Liste erstellt und geprüft"
+				},
+				{
+					"label": "Lernpunkt",
+					"detail": "nach einem Fehler verändert"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-careers-conversation",
+		"stage": "communication",
+		"title": "A conversation about careers",
+		"skill": "Interessen, Anforderungen und nächste Schritte in einer Berufsberatung verstehen",
+		"paragraphs": [
+			"Bei einer Berufsberatung musst du Interessen von Voraussetzungen trennen. Ein Interesse beschreibt, woran du gern arbeitest. Eine Voraussetzung sagt, was du vor oder während der Ausbildung lernen musst. Notiere beide Bereiche getrennt, damit du daraus keine voreilige Entscheidung ableitest. Beim Zusammenfassen auf Deutsch hältst du die Kernaussagen des englischen Informationsmaterials fest, ohne jede Wendung wörtlich zu übersetzen."
+		],
+		"takeaway": "Interesse, Voraussetzung und nächster Schritt beantworten verschiedene Fragen und gehören daher in getrennte Notizen.",
+		"material": "Fictional careers information read with a class adviser: The garden centre route combines plant care with contact with visitors. Beginners would learn to sort materials, follow safety instructions and explain simple choices to customers. It includes outdoor work and regular weekend cover. The training workshop route introduces repair tasks and the safe use of tools. Learners need to read short instructions, practise with a supervisor and attend the school part of the programme.\n\nCareer adviser: What do you enjoy at the moment? Joel: I like explaining technical things to younger pupils, and I don't mind working outside. Adviser: Both routes use clear explanations, but the workplaces and tasks differ. You do not need to decide today. Visit each place, ask about the weekly timetable, and note what you still want to try. Joel: First I will compare the tasks and the travel time. Then I can ask which route needs another school reference.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is Joel's next step?",
+			"answer": "Visit two places and compare what he learns.",
+			"wrong": [
+				"Choose an apprenticeship immediately.",
+				"Stop asking questions about training routes."
+			],
+			"explanation": "Joel soll zunächst beobachten und Erfahrungen sammeln, bevor er entscheidet."
+		},
+		"practice": [
+			{
+				"prompt": "What does Joel enjoy explaining? (technical …)",
+				"answers": [
+					"technical things",
+					"technical things to younger pupils"
+				],
+				"feedback": "Sein Interesse betrifft technische Dinge und das Erklären."
+			},
+			{
+				"prompt": "Which place could Joel visit? (a training …)",
+				"answers": [
+					"training workshop",
+					"a training workshop",
+					"garden centre",
+					"a garden centre"
+				],
+				"feedback": "Im Text werden Werkstattbesuch und Gartencenter genannt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Interesse",
+					"before": "",
+					"after": "",
+					"options": [
+						"explaining technical things",
+						"deciding today",
+						"ignoring questions"
+					],
+					"answer": "explaining technical things",
+					"explanation": "Das Erklären beschreibt Joels Interesse."
+				},
+				{
+					"label": "Voraussetzung klären",
+					"before": "The routes may be different, so Joel should ask",
+					"after": ".",
+					"options": [
+						"what he must learn",
+						"who must choose for him",
+						"whether he can stop training"
+					],
+					"answer": "what he must learn",
+					"explanation": "Voraussetzungen muss man vor einer Entscheidung prüfen."
+				},
+				{
+					"label": "Nächster Schritt",
+					"before": "Joel will",
+					"after": "before he decides.",
+					"options": [
+						"make two lists and visit places",
+						"sign today",
+						"copy one answer"
+					],
+					"answer": "make two lists and visit places",
+					"explanation": "So sammelt er brauchbare Informationen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Lege auf Englisch zwei Überschriften an: Interests und Questions to check. Fülle unter jede einen Punkt aus Joels Gespräch ein.",
+				"model": "Interests: Joel likes explaining technical things. Questions to check: How are the training routes different?",
+				"criteria": [
+					"Nenne ein Interesse.",
+					"Nenne eine zu klärende Frage.",
+					"Halte die beiden Bereiche auseinander."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Fasse das englische Berufsinformationsmaterial und Joels Gespräch sinngemäß auf Deutsch zusammen. Nenne Joels Interesse, die Kernaufgaben beider Routen, eine offene Frage und seine nächsten Schritte. Übersetze nicht Satz für Satz.",
+				"model": "Joel erklärt gern technische Dinge und hat auch nichts gegen Arbeit im Freien. Beim fiktiven Gartencenter geht es um Pflanzenpflege, Material und Erklärungen für Besuchende; außerdem kommt Wochenendarbeit vor. Der Werkstattweg führt über sichere Reparaturaufgaben, kurze Anleitungen und betreute Übung. Joel muss noch prüfen, welche Route welche Schulunterlage braucht. Zuerst will er Aufgaben und Fahrzeit vergleichen und beide Arbeitsplätze besuchen; eine Entscheidung fällt noch nicht.",
+				"criteria": [
+					"Gib Joels Interesse und die Unterschiede beider Routen sinngemäß wieder.",
+					"Nenne mindestens eine offene Frage oder Voraussetzung.",
+					"Halte seine nächsten Schritte fest, ohne eine Entscheidung zu erfinden."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Gute Beratungsnotiz",
+			"tiles": [
+				{
+					"label": "Interest",
+					"detail": "Was mache ich gern?"
+				},
+				{
+					"label": "Requirement",
+					"detail": "Was muss ich lernen?"
+				},
+				{
+					"label": "Next step",
+					"detail": "Wo kann ich es erkunden?"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-US",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-health-service",
+		"stage": "communication",
+		"title": "Getting help at public services",
+		"skill": "Anliegen, Zeitpunkt und nächste Handlung bei Arztpraxis, Klinik und Polizeistation klar erfassen",
+		"paragraphs": [
+			"Im Dienstleistungsgespräch nennst du Anliegen, Zeitpunkt und notwendige Informationen. Bei Beschwerden beschreibst du Beobachtbares, ohne eine Diagnose zu erfinden. An einer Polizeistation gibst du bei einem verlorenen Gegenstand Ort, Zeit und Beschreibung an und fragst nach dem nächsten Schritt. Die fiktiven Abläufe trainieren Sprache; örtliche Verfahren können abweichen, und die Übung ersetzt keine medizinische oder polizeiliche Beratung."
+		],
+		"takeaway": "Bei Praxen und Kliniken beschreibst du Beschwerden und Beginn; am Polizeischalter beschreibst du Ort, Zeit und Gegenstand. Das weitere Verfahren klärst du mit der Fachperson.",
+		"material": "Clinic front desk: Receptionist: Good afternoon. How can I help? Patient: I have had a bad headache since this morning, and I feel dizzy. I would like to ask a doctor what to do. Receptionist: Please sit down. A nurse will speak to you in a few minutes. If you feel worse, tell me immediately. Patient: Thank you.\n\nPolice station front desk: Visitor: I would like to report my missing school bag. It went missing near the sports hall yesterday at about six. The bag is blue and has a red key ring. Officer: Thank you. Please give us the place, time and a description, and then we will explain the next step. Visitor: What number should I keep for reference? Officer: We will record the report and tell you whether a reference number is available. This is fictional; local reporting procedures can differ.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which details help the police front desk identify the missing bag?",
+			"answer": "Where and when it went missing, and what it looks like",
+			"wrong": [
+				"Only the visitor's favourite colour",
+				"A medical diagnosis from the clinic"
+			],
+			"explanation": "Die Polizeistation braucht Ort, Zeitpunkt und eine konkrete Beschreibung des Gegenstands."
+		},
+		"practice": [
+			{
+				"prompt": "Since when has the patient had a headache? (since …)",
+				"answers": [
+					"since this morning",
+					"this morning"
+				],
+				"feedback": "Der Startpunkt ist this morning."
+			},
+			{
+				"prompt": "Where did the school bag go missing? (near the … hall)",
+				"answers": [
+					"sports hall",
+					"the sports hall",
+					"near the sports hall"
+				],
+				"feedback": "Der Ort ist die Sporthalle."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Anliegen",
+					"before": "The patient wants to",
+					"after": ".",
+					"options": [
+						"ask a doctor what to do",
+						"choose medicine alone",
+						"leave the clinic"
+					],
+					"answer": "ask a doctor what to do",
+					"explanation": "Das Anliegen wird an eine Fachperson gerichtet."
+				},
+				{
+					"label": "Warnhinweis",
+					"before": "The patient should speak immediately if they",
+					"after": ".",
+					"options": [
+						"feel worse",
+						"see a friend",
+						"miss a bus"
+					],
+					"answer": "feel worse",
+					"explanation": "Eine Veränderung soll sofort gemeldet werden."
+				},
+				{
+					"label": "Polizeistation: Kernangaben",
+					"before": "For the missing bag, give",
+					"after": ".",
+					"options": [
+						"place, time and description",
+						"a diagnosis and medicine",
+						"only your first name"
+					],
+					"answer": "place, time and description",
+					"explanation": "Diese Angaben machen den fiktiven Verlustbericht konkret."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe drei englische Sätze: Beschreibe zuerst eine Beschwerde mit Startpunkt, bitte um fachliche Hilfe und nenne danach für einen vermissten Gegenstand Ort und ungefähre Zeit.",
+				"model": "I have had a headache since this morning. I would like to ask a doctor what to do. I lost my blue bag near the sports hall yesterday at about six.",
+				"criteria": [
+					"Nenne Startpunkt und beobachtbares Anliegen.",
+					"Bitte bei der Klinik um fachliche Hilfe.",
+					"Nenne am Polizeischalter Ort und ungefähre Zeit."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse einen kurzen fiktiven Dialog am Schalter einer Polizeistation über einen vermissten Gegenstand. Nenne Ort, ungefähre Zeit und Beschreibung, bitte um den nächsten Schritt und erfinde keine feste Verfahrensregel.",
+				"model": "Visitor: I would like to report a missing blue school bag. I last saw it near the sports hall yesterday at about six, and it has a red key ring. Officer: Thank you. Please tell us the place, time and description; the local desk will explain the next step. Visitor: Could you also say whether a reference number is available?",
+				"criteria": [
+					"Nenne Ort, ungefähre Zeit und konkrete Beschreibung.",
+					"Frage höflich nach dem nächsten Schritt.",
+					"Behandle das Verfahren als örtlich zu klären, nicht als feststehende Regel."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Dienstleistungsgespräch",
+			"tiles": [
+				{
+					"label": "Anliegen",
+					"detail": "Was ist passiert?"
+				},
+				{
+					"label": "Zeit",
+					"detail": "Seit wann?"
+				},
+				{
+					"label": "Nächster Schritt",
+					"detail": "Wer klärt das weitere Verfahren?"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-health-mediation",
+		"stage": "communication",
+		"title": "Mediating at a clinic",
+		"skill": "Deutsche Informationen adressatengerecht ins Englische übertragen und Verstehen sichern",
+		"paragraphs": [
+			"Sprachmittlung ist keine Wort-für-Wort-Übersetzung. Frage zunächst, welche Information die andere Person braucht. Formuliere nur diese Kernaussage, benenne Unklarheiten und bitte bei Bedarf um Wiederholung. Wichtig sind Inhalt, Bezug zur Situation und ein Gespräch, das weitergehen kann."
+		],
+		"takeaway": "Übermittle bei Sprachmittlung den nötigen Sinn adressatengerecht; kürze Unnötiges und sichere Unklarheiten durch eine Frage.",
+		"material": "Fiktiver Aushang auf Deutsch: Die Notaufnahme ist nur für dringende Fälle. Für einen Termin bei einer Hausärztin oder einem Hausarzt wenden Sie sich bitte an die Praxis. Die Apotheke neben der Haltestelle ist heute bis 18 Uhr geöffnet. Bitte bringen Sie eine Versichertenkarte und eine Liste Ihrer Medikamente mit.",
+		"materialLabel": "Fiktiver Aushang",
+		"materialLanguage": "de",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Information braucht eine Person, die fragt, wohin sie für einen Termin gehen soll?",
+			"answer": "Sie soll sich für einen Termin an eine Praxis wenden.",
+			"wrong": [
+				"Sie muss immer zuerst in die Notaufnahme.",
+				"Sie soll ohne Informationen zur Apotheke gehen."
+			],
+			"explanation": "Der Aushang unterscheidet Termin in der Praxis von einer dringenden Notaufnahme."
+		},
+		"practice": [
+			{
+				"prompt": "Bis wann ist die Apotheke geöffnet? (until …)",
+				"answers": [
+					"until 6 pm",
+					"until 6 p.m.",
+					"until six pm",
+					"until six p.m."
+				],
+				"feedback": "Die deutsche Angabe 18 Uhr wird im englischen Gespräch meist als 6 pm vermittelt."
+			},
+			{
+				"prompt": "What should the person bring? (two items, use and)",
+				"answers": [
+					"an insurance card and a list of medicines",
+					"insurance card and list of medicines"
+				],
+				"feedback": "Der Aushang nennt Karte und Medikamentenliste."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Richtigen Anlaufpunkt wählen",
+					"before": "For an ordinary appointment, go to",
+					"after": ".",
+					"options": [
+						"a doctor's surgery",
+						"the emergency department for every case",
+						"the bus stop"
+					],
+					"answer": "a doctor's surgery",
+					"explanation": "Nur dringende Fälle werden an die Notaufnahme gerichtet."
+				},
+				{
+					"label": "Öffnungszeit vermitteln",
+					"before": "The pharmacy is open until",
+					"after": ".",
+					"options": [
+						"6 p.m.",
+						"midnight",
+						"8 a.m."
+					],
+					"answer": "6 p.m.",
+					"explanation": "18 Uhr entspricht im Alltag 6 p.m."
+				},
+				{
+					"label": "Verstehen sichern",
+					"before": "",
+					"after": "",
+					"options": [
+						"Could you repeat the last part, please?",
+						"I know every word.",
+						"No questions are allowed."
+					],
+					"answer": "Could you repeat the last part, please?",
+					"explanation": "Diese Bitte hält das Gespräch bei Unklarheit offen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Übertrage dem Englisch sprechenden Besucher auf Englisch: Für einen Termin zur Praxis gehen; Karte und Medikamentenliste mitbringen.",
+				"model": "For an appointment, please contact a doctor's surgery. Bring your insurance card and a list of your medicines.",
+				"criteria": [
+					"Nenne den richtigen Anlaufpunkt.",
+					"Nenne beide Unterlagen.",
+					"Formuliere verständlich und höflich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Vermittle einer Person mit begrenztem Deutsch den ganzen relevanten Inhalt des Aushangs. Kürze Unnötiges und ergänze am Ende eine eigene Frage zum Verstehen.",
+				"model": "The emergency department is only for urgent cases. For an appointment, contact a doctor's surgery. The pharmacy near the stop is open until 6 p.m. Please bring your insurance card and a list of medicines. Was that clear, or should I repeat the appointment information?",
+				"criteria": [
+					"Vermittle alle vier Kernaussagen.",
+					"Unterscheide Notaufnahme, Praxis und Apotheke.",
+					"Sichere das Verstehen mit einer Frage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Mediation im Gespräch",
+			"tiles": [
+				{
+					"label": "Wert auswählen",
+					"detail": "Was braucht die Person?"
+				},
+				{
+					"label": "Sinn übertragen",
+					"detail": "nicht jedes Wort"
+				},
+				{
+					"label": "Nachfragen",
+					"detail": "Verstehen sichern"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-club-disagreement",
+		"stage": "communication",
+		"title": "A fair way through a club disagreement",
+		"skill": "Im Freundeskreis oder Verein respektvoll sprechen, Interessen erklären und eine Lösung vereinbaren",
+		"paragraphs": [
+			"Bei einem Konflikt hilft dir die Folge Beobachtung, Wirkung, Wunsch. Beschreibe zuerst eine beobachtbare Handlung. Erkläre dann, wie sie sich auswirkt, und nenne eine konkrete Bitte. So greifst du nicht die Person an, sondern sprichst über die Situation."
+		],
+		"takeaway": "Ein konstruktives Gespräch verbindet eine beobachtbare Situation, ihre Wirkung und eine konkrete, respektvolle Bitte.",
+		"material": "Mira: During the last two club meetings, the same two people chose every song for the festival game. I could not join in the decision. Leon: I thought faster choices would help us. I did not mean to leave you out. Mira: I understand. Could we collect three ideas from everyone for our next meeting? Leon: Yes. We can write them on cards and then vote together.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence follows observation, effect and request?",
+			"answer": "You chose the songs twice; I could not take part, so please collect ideas from everyone.",
+			"wrong": [
+				"You are always unfair, and I will never listen.",
+				"Everything is fine because nobody said anything."
+			],
+			"explanation": "Der Satz nennt die Situation, die Wirkung und eine konkrete Bitte."
+		},
+		"practice": [
+			{
+				"prompt": "How many ideas should each person bring? (number word or digit)",
+				"answers": [
+					"three",
+					"3"
+				],
+				"feedback": "Mira schlägt drei Ideen vor."
+			},
+			{
+				"prompt": "How will the group decide? (one verb + together)",
+				"answers": [
+					"vote together",
+					"they will vote together"
+				],
+				"feedback": "Die Karten werden gemeinsam abgestimmt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Beobachtung",
+					"before": "",
+					"after": "",
+					"options": [
+						"The same people chose every song twice",
+						"Leon is a bad person",
+						"Nobody likes music"
+					],
+					"answer": "The same people chose every song twice",
+					"explanation": "Das ist eine überprüfbare Beobachtung."
+				},
+				{
+					"label": "Wirkung",
+					"before": "Mira says she could not",
+					"after": ".",
+					"options": [
+						"join in the decision",
+						"hear a song",
+						"leave the club room"
+					],
+					"answer": "join in the decision",
+					"explanation": "Sie benennt die Auswirkung auf sich."
+				},
+				{
+					"label": "Wunsch",
+					"before": "Leon and Mira agree to",
+					"after": ".",
+					"options": [
+						"collect ideas and vote together",
+						"stop every meeting",
+						"make every decision alone"
+					],
+					"answer": "collect ideas and vote together",
+					"explanation": "Das ist eine konkrete nächste Handlung."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Formuliere auf Englisch eine Beobachtung, ihre Wirkung und eine Bitte für die abgebildete Club-Situation.",
+				"model": "The same two people chose all the songs. I could not join the decision. Could we collect three ideas from everyone next time?",
+				"criteria": [
+					"Nenne die beobachtbare Situation.",
+					"Erkläre die Wirkung.",
+					"Stelle eine konkrete Bitte."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen kurzen Dialog über eine fiktive Gruppenaufgabe. Eine Person fühlt sich ausgeschlossen; beide finden eine faire Vereinbarung.",
+				"model": "Sam: I noticed that I received all the jobs after the plan changed. I felt left out of the choice. Could we divide the new tasks again? Lee: I can see that. Let's list the jobs and choose together.",
+				"criteria": [
+					"Vermeide eine pauschale Beschuldigung.",
+					"Nenne Wirkung und konkreten Wunsch.",
+					"Zeige, wie die andere Person zustimmt."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Konflikt fair ansprechen",
+			"tiles": [
+				{
+					"label": "Observation",
+					"detail": "Was war zu sehen?"
+				},
+				{
+					"label": "Effect",
+					"detail": "Welche Wirkung?"
+				},
+				{
+					"label": "Request",
+					"detail": "Was wäre jetzt fair?"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-US",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-current-interest-presentation",
+		"stage": "communication",
+		"title": "Presenting a current interest",
+		"skill": "Ein aktuelles Interesse mit Gliederung, Beleg und verständlichen Anschlussfragen präsentieren",
+		"paragraphs": [
+			"Eine kurze Präsentation braucht einen klaren Dreischritt: Thema begrenzen, ausgewählte Information erklären und eine eigene Meinung mit Beleg anschließen. Eine Folie oder ein Gegenstand unterstützt den Inhalt, ersetzt aber nicht die freie Erklärung. Bei Nachfragen darfst du einen Punkt wiederholen oder enger fassen."
+		],
+		"takeaway": "Begrenze das Thema, ordne wenige Belege und beziehe eine nachvollziehbare Position; Medien dienen als Hilfe, nicht als ganzer Vortrag.",
+		"material": "Kai: My topic today is how our youth club prepares a neighbourhood festival. First, the club chooses one aim, such as meeting local groups. Second, small teams plan the welcome desk, a repair station and a quiet space. I support the repair station because visitors can bring a small item and learn a useful skill. My question for you is: which area would you choose, and why? After the talk, I can explain one of the three areas again.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Kai support the repair station?",
+			"answer": "Visitors can learn a useful skill there.",
+			"wrong": [
+				"It replaces every other festival area.",
+				"Nobody has to plan it."
+			],
+			"explanation": "Kai begründet seine Auswahl mit einem konkreten Lernnutzen."
+		},
+		"practice": [
+			{
+				"prompt": "What is the club's aim? (meeting …)",
+				"answers": [
+					"meeting local groups",
+					"to meet local groups"
+				],
+				"feedback": "Die Präsentation begrenzt den Zweck des Festivals."
+			},
+			{
+				"prompt": "Name one other area at the festival. (two words)",
+				"answers": [
+					"welcome desk",
+					"quiet space"
+				],
+				"feedback": "Der Text nennt welcome desk, repair station und quiet space."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Thema begrenzen",
+					"before": "Kai presents",
+					"after": ".",
+					"options": [
+						"how one club prepares a festival",
+						"every festival in the world",
+						"all local history"
+					],
+					"answer": "how one club prepares a festival",
+					"explanation": "Ein konkreter Ausschnitt ist in kurzer Zeit bearbeitbar."
+				},
+				{
+					"label": "Meinung belegen",
+					"before": "Kai chooses the repair station because",
+					"after": ".",
+					"options": [
+						"people can learn a useful skill",
+						"it has no purpose",
+						"everyone already knows it"
+					],
+					"answer": "people can learn a useful skill",
+					"explanation": "Der Grund stützt seine Entscheidung."
+				},
+				{
+					"label": "Nachfrage beantworten",
+					"before": "",
+					"after": "",
+					"options": [
+						"Could you explain one area again?",
+						"Do not ask anything.",
+						"Read the whole slide twice."
+					],
+					"answer": "Could you explain one area again?",
+					"explanation": "Die kurze Rückfrage hilft beim Verständnis."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Plane auf Englisch drei Stichpunkte für ein Mini-Vortrag: begrenztes Thema, zwei ausgewählte Informationen und eine begründete Meinung.",
+				"model": "Topic: our club's reading corner. Information: we collect books and label them by interest. Opinion: I support a quiet space because pupils can choose a book without pressure.",
+				"criteria": [
+					"Begrenze das Thema.",
+					"Nenne zwei passende Informationen.",
+					"Begründe deine Position."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen zusammenhängenden Kurzvortrag zu einem aktuellen persönlichen Interesse. Nutze Einleitung, zwei geordnete Punkte, Medienhinweis und begründeten Schluss.",
+				"model": "Today I want to show how our repair club prepares a small event. First, we collect safe items that need no specialist tools. Second, we practise explaining each step. I will show one labelled toolbox on the slide. I think this event is useful because people can inspect an item before they throw it away.",
+				"criteria": [
+					"Ordne den Kurzvortrag in klare Schritte.",
+					"Erkläre den Zweck eines Bilds oder Gegenstands.",
+					"Schließe mit einer begründeten Meinung."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Kurzvortrag",
+			"tiles": [
+				{
+					"label": "Focus",
+					"detail": "ein klar begrenztes Thema"
+				},
+				{
+					"label": "Evidence",
+					"detail": "zwei brauchbare Punkte"
+				},
+				{
+					"label": "View",
+					"detail": "Meinung mit Grund"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 1.2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-speech-fillers",
+		"stage": "communication",
+		"title": "Buying thinking time naturally",
+		"tracks": [
+			"M"
+		],
+		"skill": "Im M9-Gespräch mit Speech Fillers reagieren und Gradadverbien wie completely und absolutely gezielt einsetzen",
+		"paragraphs": [
+			"Speech fillers sind kurze Reaktionen wie „Well“, „I see“ oder „Really?“. Sie zeigen, dass du zuhörst, oder geben dir einen Moment zum Formulieren. Sie ersetzen keine Antwort. Danach muss immer noch eine inhaltliche Aussage oder eine Frage folgen. Im M9 kannst du außerdem die Gradadverbien completely und absolutely verwenden: „completely ready“ verstärkt Vollständigkeit, „absolutely sure“ verstärkt Sicherheit."
+		],
+		"takeaway": "Ein Speech Filler hält den Gesprächsfluss offen; die eigentliche Information folgt. Completely und absolutely verstärken im M9 nur, was wirklich vollständig oder sicher ist.",
+		"material": "Amy: I may apply for a placement at the city archive. Ben: Really? What would you do there? Amy: Well, I would sort digital photos and help visitors find old street plans. Ben: I see. That sounds organised. Amy: I am completely ready with my question list. Actually, I still need to ask whether I can work on Saturdays, but I am absolutely sure that Thursday is free.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which utterance reacts and then adds a real question?",
+			"answer": "Really? What would you do there?",
+			"wrong": [
+				"Well. Well. Well.",
+				"Actually, and maybe, and ..."
+			],
+			"explanation": "Really zeigt eine Reaktion; die Anschlussfrage erhält das Gespräch."
+		},
+		"practice": [
+			{
+				"prompt": "Which filler reacts with interest? (one word + ?)",
+				"answers": [
+					"really",
+					"really?",
+					"i see"
+				],
+				"feedback": "Really? oder I see kennzeichnet Amy und Bens Reaktion."
+			},
+			{
+				"prompt": "Which degree adverb strengthens “sure”? (one word)",
+				"answers": [
+					"absolutely"
+				],
+				"feedback": "Absolutely verstärkt die Sicherheit in absolutely sure."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Interesse zeigen",
+					"before": "",
+					"after": "",
+					"options": [
+						"Really?",
+						"Silence",
+						"No answer ever"
+					],
+					"answer": "Really?",
+					"explanation": "Really? kann eine echte Rückfrage vorbereiten."
+				},
+				{
+					"label": "Denkzeit gewinnen",
+					"before": "Begin a thoughtful answer with",
+					"after": ".",
+					"options": [
+						"Well, I would say …",
+						"A repeated word forever",
+						"Nothing at all"
+					],
+					"answer": "Well, I would say …",
+					"explanation": "Well schafft kurz Raum, danach kommt eine Aussage."
+				},
+				{
+					"label": "Gradadverb passend einsetzen",
+					"before": "I am",
+					"after": "sure that Thursday is free.",
+					"options": [
+						"absolutely",
+						"fortunately",
+						"however"
+					],
+					"answer": "absolutely",
+					"explanation": "Absolutely verstärkt hier die Sicherheit."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ergänze drei kurze Reaktionen mit einem inhaltlichen Folgesatz: Really?, I see. und Well, … Verwende außerdem completely ready.",
+				"model": "Really? What would you enjoy there? I see. That could be useful. Well, I still need to check the timetable, but I am completely ready with my questions.",
+				"criteria": [
+					"Verwende alle drei Reaktionen.",
+					"Füge jeweils Inhalt oder Frage hinzu.",
+					"Nutze completely ready sinnvoll."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen Dialog über eine Bewerbung. Eine Person reagiert mit Filler, bittet um Klärung und erklärt anschließend einen nächsten Schritt. Nutze completely und absolutely bedeutungsgerecht.",
+				"model": "Alex: I may apply to the media workshop. Noor: Really? What would you need for it? Alex: Well, I have to ask whether I need a portfolio. Noor: I see. You could email them today. Alex: I am completely ready with my list, and I am absolutely sure that the address is correct.",
+				"criteria": [
+					"Nutze mindestens zwei unterschiedliche Fillers.",
+					"Lass auf jeden Filler eine echte Aussage folgen.",
+					"Nutze completely für Vollständigkeit und absolutely für Sicherheit."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Gespräch offenhalten",
+			"tiles": [
+				{
+					"label": "React",
+					"detail": "Really? / I see."
+				},
+				{
+					"label": "Think",
+					"detail": "Well, Actually …"
+				},
+				{
+					"label": "Continue",
+					"detail": "Information + passend verstärken"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-US",
+		"speaking": true,
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-mediation-repair",
+		"stage": "communication",
+		"title": "Repairing and reformulating a message",
+		"tracks": [
+			"M"
+		],
+		"skill": "Im M9-Gespräch unklare Begriffe umformulieren, Wiederholung erbitten und ohne Abbruch vermitteln",
+		"paragraphs": [
+			"Wenn dir ein Wort fehlt, bleibst du beim Sinn der Nachricht. Du kannst mit einer einfachen Umschreibung, einem Beispiel oder einer Bitte um Wiederholung reparieren. Eine gute Reparatur ist kurz: „What I mean is …“ leitet zur verständlicheren Formulierung, „Could you say that again more slowly?“ sichert das Verstehen."
+		],
+		"takeaway": "Reparatur bedeutet: Unklarheit benennen, Sinn anders formulieren oder präzise um Wiederholung bitten; das Gespräch geht weiter.",
+		"material": "Visitor: I need a place where I can leave this document for Ms Rao. Reception: Do you mean the admissions desk on the first floor? Visitor: Yes, I think so. The German sign says something like ‘documents for a place at school’. Reception: What I mean is the place that checks application forms. Visitor: That's it. Could you repeat the floor number more slowly? Reception: Yes: first floor.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which repair keeps the meaning but replaces an unclear term?",
+			"answer": "What I mean is the place that checks application forms.",
+			"wrong": [
+				"The document is impossible to find.",
+				"Could you explain every floor in the building?"
+			],
+			"explanation": "Die Umschreibung erklärt admissions desk über seine Funktion."
+		},
+		"practice": [
+			{
+				"prompt": "Where is the admissions desk? (the … floor)",
+				"answers": [
+					"the first floor",
+					"first floor"
+				],
+				"feedback": "Die Etage wird im Dialog ausdrücklich wiederholt."
+			},
+			{
+				"prompt": "Which phrase asks for slower repetition? (could …)",
+				"answers": [
+					"could you repeat the floor number more slowly",
+					"could you repeat the floor number more slowly?"
+				],
+				"feedback": "Die Reparaturfrage nennt genau die fehlende Angabe."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Funktion statt Fachwort",
+					"before": "The admissions desk is",
+					"after": ".",
+					"options": [
+						"the place that checks application forms",
+						"a type of school bag",
+						"the slowest floor"
+					],
+					"answer": "the place that checks application forms",
+					"explanation": "Die Funktion macht das unbekannte Wort verständlich."
+				},
+				{
+					"label": "Verstehen sichern",
+					"before": "",
+					"after": "",
+					"options": [
+						"Could you say that again more slowly?",
+						"I understood every word.",
+						"Do not explain it."
+					],
+					"answer": "Could you say that again more slowly?",
+					"explanation": "Die Bitte fokussiert auf Tempo und Wiederholung."
+				},
+				{
+					"label": "Sinn bestätigen",
+					"before": "After the explanation, the visitor says",
+					"after": ".",
+					"options": [
+						"That's it",
+						"That is impossible",
+						"I need a new topic"
+					],
+					"answer": "That's it",
+					"explanation": "Der bestätigte Sinn schließt die Reparatur ab."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ersetze die unbekannte Formulierung „admissions desk“ durch eine verständliche Umschreibung und bitte danach um langsame Wiederholung der Etage.",
+				"model": "What I mean is the place that checks application forms. Could you repeat the floor number more slowly, please?",
+				"criteria": [
+					"Erkläre die Funktion.",
+					"Bitte gezielt um Wiederholung.",
+					"Halte den Austausch höflich."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Vermittle eine deutsche Information über eine Bewerbungsmappe an eine englischsprachige Person. Umschreibe ein fehlendes Wort, frage bei Bedarf nach und bestätige den gemeinsamen Sinn.",
+				"model": "You need to take the application folder to the person who checks school places. What I mean is the admissions desk. Is it the first floor? Could you say the name of the desk again? Good, that's it.",
+				"criteria": [
+					"Erhalte die wichtige Information.",
+					"Nutze mindestens eine Umformulierung und eine Rückfrage.",
+					"Bestätige, dass beide denselben Sinn haben."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Missverständnis reparieren",
+			"tiles": [
+				{
+					"label": "Name",
+					"detail": "Unklarheit zeigen"
+				},
+				{
+					"label": "Reformulate",
+					"detail": "Funktion oder Beispiel"
+				},
+				{
+					"label": "Confirm",
+					"detail": "That's it / Is that right?"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB",
+		"speaking": true,
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 2"
+		]
+	},
+	{
+		"id": "e9-tense-relationships",
+		"stage": "language",
+		"title": "Which tense fits the viewpoint?",
+		"skill": "Zeitbezüge zwischen Gegenwart, Vergangenheit und Zukunft über Bedeutung statt über Signalwortlisten wählen",
+		"paragraphs": [
+			"Eine Zeitform wählt den Blick auf ein Ereignis. Das simple present steht oft für Gewohnheiten oder Fakten; das present progressive für etwas, das gerade oder vorübergehend läuft. Das simple past setzt eine abgeschlossene Situation in die Vergangenheit, das present perfect verbindet sie mit der Gegenwart. Für Zukunft nutzt du will für spontane oder noch offene Aussagen, going to für erkennbare Pläne."
+		],
+		"takeaway": "Frage zuerst nach dem Bedeutungsbezug: Gewohnheit, laufende Situation, abgeschlossene Vergangenheit, Gegenwartsbezug, Plan oder offene Vorhersage.",
+		"material": "Lea works at a club on Saturdays. This Saturday she is preparing the welcome desk because more visitors are expected. Last Saturday a box disappeared, but the team found it later. She has checked the room now, and the box is back. Her group is going to open at nine tomorrow; if the bus is late, Lea will send a message.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Warum steht „She has checked the room now“ im present perfect?",
+			"answer": "Die Kontrolle ist mit der jetzigen Situation verbunden.",
+			"wrong": [
+				"Sie läuft in diesem Moment ohne Ergebnis.",
+				"Sie beschreibt ausschließlich einen früheren Zeitpunkt."
+			],
+			"explanation": "Das Ergebnis der Kontrolle ist jetzt relevant: Der Raum ist geprüft."
+		},
+		"practice": [
+			{
+				"prompt": "Choose the form: Lea … at the club every Saturday. (work)",
+				"answers": [
+					"works"
+				],
+				"feedback": "Jeden Samstag ist eine Gewohnheit: simple present."
+			},
+			{
+				"prompt": "Choose the form: Today Lea … the desk now. (prepare)",
+				"answers": [
+					"is preparing"
+				],
+				"feedback": "Die laufende Vorbereitung steht im present progressive."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Vergangener Abschluss",
+					"before": "Last Saturday the team",
+					"after": "the box later.",
+					"options": [
+						"found",
+						"finds",
+						"is finding"
+					],
+					"answer": "found",
+					"explanation": "Last Saturday und later schließen die Handlung in der Vergangenheit ab."
+				},
+				{
+					"label": "Gegenwartsbezug",
+					"before": "She",
+					"after": "the room now.",
+					"options": [
+						"has checked",
+						"checked every year",
+						"will check yesterday"
+					],
+					"answer": "has checked",
+					"explanation": "Das Ergebnis der Kontrolle ist jetzt wichtig."
+				},
+				{
+					"label": "Plan",
+					"before": "The group",
+					"after": "open at nine tomorrow.",
+					"options": [
+						"is going to",
+						"worked",
+						"has gone"
+					],
+					"answer": "is going to",
+					"explanation": "Die Gruppe hat die Öffnung bereits geplant."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ordne die drei Aussagen auf Englisch: Lea arbeitet samstags; jetzt bereitet sie den Tisch vor; letztes Mal fand das Team die Kiste.",
+				"model": "Lea works at the club on Saturdays. Today she is preparing the desk. Last Saturday the team found the box.",
+				"criteria": [
+					"Nutze simple present für die Gewohnheit.",
+					"Nutze present progressive für die laufende Handlung.",
+					"Nutze simple past für den abgeschlossenen Zeitpunkt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Beschreibe einen geplanten Schultag in sechs Sätzen: Gewohnheit, laufende Vorbereitung, Abschluss gestern, jetzigen Bezug und zwei Zukunftsangaben.",
+				"model": "I check the room every Friday. I am packing the material now. Yesterday the group finished the signs. I have already checked the names. We are going to meet at eight tomorrow. If a helper is absent, I will send a message.",
+				"criteria": [
+					"Belege mindestens vier unterschiedliche Zeitbezüge.",
+					"Setze will oder going to passend zur Absicht.",
+					"Halte die Reihenfolge der Situationen nachvollziehbar."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Blick auf Zeit",
+			"tiles": [
+				{
+					"label": "abgeschlossen",
+					"detail": "simple past"
+				},
+				{
+					"label": "verbunden mit jetzt",
+					"detail": "present perfect"
+				},
+				{
+					"label": "geplant oder offen",
+					"detail": "going to / will"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-past-progressive",
+		"stage": "language",
+		"title": "A background action was running",
+		"skill": "Past progressive und simple past so verbinden, dass Hintergrundhandlung und Ereignis unterscheidbar werden",
+		"paragraphs": [
+			"Das past progressive beschreibt einen laufenden Hintergrund: „We were checking the forms.“ Das simple past setzt eine kürzere Handlung oder ein Ereignis in denselben Abschnitt: „when the phone rang.“ Nicht jeder Satz mit while braucht past progressive, aber die beiden Sichten müssen zur Bedeutung passen."
+		],
+		"takeaway": "Längerer Verlauf: was/were + ing. Ereignis oder kurze abgeschlossene Handlung: simple past; while und when helfen, die Beziehung sichtbar zu machen.",
+		"material": "While Asha was waiting at the careers desk, a visitor dropped a folder. I was looking at a course list when my phone rang. The adviser was explaining the form, but Asha's friend arrived and asked a question. We were still comparing two training routes when the office closed for lunch.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence separates a running background from an event?",
+			"answer": "I was reading a list when my phone rang.",
+			"wrong": [
+				"I read a list while my phone rings.",
+				"I have read a list every noon yesterday."
+			],
+			"explanation": "Das Lesen lief; das Klingeln trat als Ereignis ein."
+		},
+		"practice": [
+			{
+				"prompt": "While Asha … (wait), a visitor dropped a folder.",
+				"answers": [
+					"was waiting"
+				],
+				"feedback": "Das Warten bildet den laufenden Hintergrund."
+			},
+			{
+				"prompt": "The phone … (ring) while I was looking at a list.",
+				"answers": [
+					"rang"
+				],
+				"feedback": "Das Klingeln ist das kurze vergangene Ereignis."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Hintergrund",
+					"before": "While the adviser",
+					"after": "the form, a friend arrived.",
+					"options": [
+						"was explaining",
+						"explained now",
+						"will explain yesterday"
+					],
+					"answer": "was explaining",
+					"explanation": "Die Erklärung lief bereits."
+				},
+				{
+					"label": "Ereignis",
+					"before": "I was reading when my phone",
+					"after": ".",
+					"options": [
+						"rang",
+						"was ring",
+						"rings yesterday"
+					],
+					"answer": "rang",
+					"explanation": "Das simple past markiert das eintretende Ereignis."
+				},
+				{
+					"label": "Zwei laufende Vorgänge",
+					"before": "Asha and I",
+					"after": "two routes when the office closed.",
+					"options": [
+						"were comparing",
+						"compared every morning",
+						"have compare"
+					],
+					"answer": "were comparing",
+					"explanation": "Das Vergleichen lief zum Zeitpunkt des Schlusses noch."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Verbinde auf Englisch mit while oder when: Asha wartete; ein Besucher ließ eine Mappe fallen; das Telefon klingelte; du lasest eine Liste.",
+				"model": "While Asha was waiting, a visitor dropped a folder. I was reading a list when the phone rang.",
+				"criteria": [
+					"Markiere zwei Hintergründe mit past progressive.",
+					"Nutze simple past für die Ereignisse.",
+					"Wähle while und when passend."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Erzähle einen kurzen fiktiven Zwischenfall beim Bewerbertag. Zwei Handlungen liefen, und zwei Ereignisse unterbrachen sie.",
+				"model": "We were arranging the forms while a visitor was waiting outside. Suddenly a folder fell onto the floor. I was checking the pages when the adviser called my name. We put the folder in order and continued.",
+				"criteria": [
+					"Nutze zwei laufende Hintergrundhandlungen.",
+					"Füge zwei eindeutig vergangene Ereignisse ein.",
+					"Verbinde sie mit while oder when."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zwei Perspektiven",
+			"tiles": [
+				{
+					"label": "running",
+					"detail": "was / were + ing"
+				},
+				{
+					"label": "event",
+					"detail": "simple past"
+				},
+				{
+					"label": "link",
+					"detail": "while / when"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-present-perfect",
+		"stage": "language",
+		"title": "A result that matters now",
+		"skill": "Present perfect für Erfahrungen und Ergebnisse mit Gegenwartsbezug von einem abgeschlossenen Past-zeitpunkt unterscheiden",
+		"paragraphs": [
+			"Mit dem present perfect sprichst du über Erfahrungen oder Ergebnisse, die für jetzt wichtig sind: „I have visited the workshop“ ohne festen abgeschlossenen Zeitpunkt. Mit yesterday, last week oder einer konkreten Uhrzeit nutzt du das simple past. For zeigt eine Dauer, since einen Startpunkt; beide bedeuten nicht automatisch, dass ein Ergebnis abgeschlossen ist."
+		],
+		"takeaway": "Present perfect verbindet mit jetzt; simple past lokalisiert im abgeschlossenen Zeitabschnitt. For nennt Dauer, since Startpunkt.",
+		"material": "Milo has visited three workplaces. He has helped at the school garden since March, and he has learned to organise tools for six months. Yesterday he visited a different training centre at ten. He has not decided yet, but he has already written down three questions.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence needs the simple past because of a finished time?",
+			"answer": "Yesterday Milo visited a training centre.",
+			"wrong": [
+				"Milo has visited three workplaces.",
+				"Milo has helped since March."
+			],
+			"explanation": "Yesterday begrenzt den Zeitpunkt und ist abgeschlossen."
+		},
+		"practice": [
+			{
+				"prompt": "He has helped at the garden since … .",
+				"answers": [
+					"march"
+				],
+				"feedback": "March ist der Startpunkt; deshalb passt since."
+			},
+			{
+				"prompt": "He has learned for … months.",
+				"answers": [
+					"six",
+					"6"
+				],
+				"feedback": "Six months ist eine Dauer; hier passt for."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Erfahrung ohne Zeit",
+					"before": "Milo",
+					"after": "three workplaces.",
+					"options": [
+						"has visited",
+						"visited yesterday only",
+						"visits last year"
+					],
+					"answer": "has visited",
+					"explanation": "Die Erfahrung ist jetzt relevant, aber kein Zeitpunkt ist genannt."
+				},
+				{
+					"label": "Startpunkt",
+					"before": "He has helped there",
+					"after": "March.",
+					"options": [
+						"since",
+						"for",
+						"during yesterday"
+					],
+					"answer": "since",
+					"explanation": "Since führt den Startpunkt ein."
+				},
+				{
+					"label": "Abgeschlossener Zeitpunkt",
+					"before": "He",
+					"after": "a centre yesterday.",
+					"options": [
+						"visited",
+						"has visited",
+						"has visit"
+					],
+					"answer": "visited",
+					"explanation": "Yesterday verlangt den abgeschlossenen Past-Bezug."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe auf Englisch eine Erfahrung, eine Tätigkeit seit einem Startpunkt, eine Dauer und einen abgeschlossenen Besuch mit yesterday.",
+				"model": "I have visited two workplaces. Since March I have helped in a garden, and I have learned to organise tools for six months. Yesterday I asked about a training route.",
+				"criteria": [
+					"Nutze present perfect für Erfahrung und Dauer.",
+					"Setze since vor den Startpunkt und for vor die Dauer.",
+					"Nutze simple past mit yesterday."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse eine kurze fiktive Bewerbungsnotiz, in der du bisherige Erfahrungen, eine laufende Tätigkeit seit einem Startpunkt und einen gestern abgeschlossenen Schritt klar unterscheidest.",
+				"model": "I have helped at two school events and I have volunteered in the library since April. I have organised book labels for three months. Yesterday I visited the training office at four and wrote down the next steps.",
+				"criteria": [
+					"Trenne Gegenwartsbezug und abgeschlossenen Zeitpunkt.",
+					"Nutze since und for bedeutungsgerecht.",
+					"Bleibe bei überprüfbaren fiktiven Angaben."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zeitangaben prüfen",
+			"tiles": [
+				{
+					"label": "ever / yet",
+					"detail": "Bezug zu jetzt"
+				},
+				{
+					"label": "for / since",
+					"detail": "Dauer / Startpunkt"
+				},
+				{
+					"label": "yesterday / last",
+					"detail": "simple past"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-future-forms",
+		"stage": "language",
+		"title": "Plan, timetable or open future",
+		"skill": "Going to, will und simple present je nach Plan, spontaner Aussage oder festem Ablauf einsetzen",
+		"paragraphs": [
+			"Going to passt zu einer Absicht oder einem bereits erkennbaren Plan: „We are going to visit the workshop.“ Will passt zu einer spontanen Entscheidung, Vorhersage oder Bedingung. Ein Fahr- oder Stundenplan kann das simple present nutzen: „The bus leaves at eight.“ Der Kontext entscheidet; ein einzelner Zukunftssatz reicht nicht für die sichere Wahl."
+		],
+		"takeaway": "Prüfe die Zukunftsbedeutung: vorhandener Plan, spontane Entscheidung oder fester Ablauf; forme dann die passende Struktur.",
+		"material": "I am going to visit an apprenticeship fair on Thursday because my class teacher sent me the plan. The first talk starts at ten, and the bus leaves at nine fifteen. I have no final choice yet, but I think I will ask about two training routes. If the bus is late, I will call the organiser.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is “The bus leaves at nine fifteen” in the simple present?",
+			"answer": "It is a fixed timetable.",
+			"wrong": [
+				"It is a spontaneous personal promise.",
+				"It describes an action happening now."
+			],
+			"explanation": "Die Abfahrtszeit gehört zu einem festgelegten Fahrplan."
+		},
+		"practice": [
+			{
+				"prompt": "Fixed plan: The talk … at ten. (start)",
+				"answers": [
+					"starts"
+				],
+				"feedback": "Der Veranstaltungstermin ist ein fester Ablauf."
+			},
+			{
+				"prompt": "Existing intention: I … to visit the fair. (go)",
+				"answers": [
+					"am going to visit"
+				],
+				"feedback": "Der Besuch ist bereits beabsichtigt und vorbereitet."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Erkennbarer Plan",
+					"before": "I have the invitation, so I",
+					"after": "visit the fair.",
+					"options": [
+						"am going to",
+						"start yesterday",
+						"leave every winter"
+					],
+					"answer": "am going to",
+					"explanation": "Die Einladung stützt den vorhandenen Plan."
+				},
+				{
+					"label": "Fester Ablauf",
+					"before": "The bus",
+					"after": "at nine fifteen.",
+					"options": [
+						"leaves",
+						"is leave",
+						"left tomorrow"
+					],
+					"answer": "leaves",
+					"explanation": "Ein Fahrplan steht im simple present."
+				},
+				{
+					"label": "Spontane Entscheidung",
+					"before": "If you need help, I",
+					"after": "call the organiser.",
+					"options": [
+						"will",
+						"am calling last week",
+						"goes yesterday"
+					],
+					"answer": "will",
+					"explanation": "Die Antwort hängt von der neuen Situation ab."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Forme drei Sätze zum Besuch einer Ausbildungsmesse: vorhandene Absicht, feststehende Abfahrt, spontane Hilfe im Problemfall.",
+				"model": "I am going to visit the fair on Thursday. The bus leaves at nine. If my classmate misses the stop, I will call the organiser.",
+				"criteria": [
+					"Nutze going to für die vorhandene Absicht.",
+					"Nutze simple present für den Fahrplan.",
+					"Nutze will für spontane Hilfe."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plane einen fiktiven Bewerbertag. Ergänze zwei feste Termine, eine vorbereitete Absicht und zwei spontane Reaktionen auf mögliche Probleme.",
+				"model": "The first talk starts at ten and the bus leaves at nine fifteen. I am going to prepare three questions. If the talk is full, I will join the second group. If I lose my plan, I will ask at the welcome desk.",
+				"criteria": [
+					"Markiere zwei feste Abläufe korrekt.",
+					"Zeige einen erkennbaren Plan.",
+					"Nutze zwei passende spontane will-Reaktionen."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zukunft richtig wählen",
+			"tiles": [
+				{
+					"label": "going to",
+					"detail": "Plan / erkennbarer Hinweis"
+				},
+				{
+					"label": "will",
+					"detail": "spontan / Bedingung"
+				},
+				{
+					"label": "simple present",
+					"detail": "Fahrplan / Programm"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-word-order-adverbials",
+		"stage": "language",
+		"title": "Time, place and manner in order",
+		"skill": "SVO und Angaben zu Art, Ort und Zeit in verständlichen englischen Sätzen ordnen",
+		"paragraphs": [
+			"Im Aussagesatz steht zuerst das Subjekt, dann das Verb, dann das Objekt. Ergänzungen kannst du so ordnen: wie, wo, wann. Orts- und Zeitangaben dürfen betont am Satzanfang stehen, aber der Kern SVO bleibt erhalten. Adverbien wie carefully oder usually können je nach Bedeutung vor dem Vollverb, nach be oder bei einer Verbgruppe an anderer Stelle stehen."
+		],
+		"takeaway": "SVO schützt die Grundbedeutung; bei mehreren Endangaben steht oft manner vor place vor time, während Betonung nicht mit beliebiger Umstellung verwechselt wird.",
+		"material": "Mara carefully completes the form at the desk every Friday. She usually checks the address before lunch. At the career office, visitors wait quietly. Yesterday Mara explained the problem calmly to the adviser. She did not send the form late because the deadline was clear.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence has a clear SVO core followed by manner, place and time?",
+			"answer": "Mara completed the form carefully at the desk yesterday.",
+			"wrong": [
+				"Yesterday carefully form completed Mara desk at.",
+				"Mara at desk yesterday the form carefully completed."
+			],
+			"explanation": "Subjekt und Prädikat stehen vor Objekt; danach folgen Art, Ort und Zeit."
+		},
+		"practice": [
+			{
+				"prompt": "Order: Mara / at the desk / completes / the form.",
+				"answers": [
+					"mara completes the form at the desk",
+					"mara completes the form at the desk."
+				],
+				"feedback": "Objekt steht vor der Ortsangabe."
+			},
+			{
+				"prompt": "Order: calmly / explained / Mara / the problem.",
+				"answers": [
+					"mara explained the problem calmly",
+					"mara explained the problem calmly."
+				],
+				"feedback": "Der SVO-Kern bleibt, calmly steht nach dem Objekt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Grundfolge",
+					"before": "",
+					"after": "",
+					"options": [
+						"Mara completes the form",
+						"Completes the form Mara",
+						"Mara form the completes"
+					],
+					"answer": "Mara completes the form",
+					"explanation": "Subjekt, Verb und Objekt bilden den Kern."
+				},
+				{
+					"label": "Art, Ort, Zeit",
+					"before": "She completed it",
+					"after": ".",
+					"options": [
+						"carefully at the desk yesterday",
+						"yesterday desk carefully at",
+						"at carefully yesterday desk"
+					],
+					"answer": "carefully at the desk yesterday",
+					"explanation": "Die gewohnte Endfolge ist manner, place, time."
+				},
+				{
+					"label": "Adverb bei Verbgruppe",
+					"before": "She has",
+					"after": "checked the address.",
+					"options": [
+						"carefully",
+						"careful yesterday and",
+						"at the desk is"
+					],
+					"answer": "carefully",
+					"explanation": "Das Adverb steht bei einer Verbgruppe sinnvoll vor dem Vollverb."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ordne zwei Sätze: Subject, Verb, Object, carefully, at the desk, yesterday. Nutze außerdem usually im passenden Positionsbereich.",
+				"model": "Mara completed the form carefully at the desk yesterday. She usually checks the address first.",
+				"criteria": [
+					"Halte SVO ein.",
+					"Ordne Art, Ort und Zeit.",
+					"Setze usually an eine gebräuchliche Position."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen verständlichen englischen Servicebericht mit drei vollständigen Sätzen. Verwende in jedem Satz mindestens eine Angabe und in einem Satz Art, Ort und Zeit.",
+				"model": "The visitor completed the form carefully at the welcome desk yesterday. I usually check the reference number before I file it. This morning the team explained the next step calmly.",
+				"criteria": [
+					"Bewahre in allen Sätzen die SVO-Grundfolge.",
+					"Setze die Adverbien verständlich.",
+					"Nutze Art, Ort und Zeit in der gewohnten Folge."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Satzkern und Angaben",
+			"tiles": [
+				{
+					"label": "S V O",
+					"detail": "Mara completes the form"
+				},
+				{
+					"label": "how where",
+					"detail": "carefully at the desk"
+				},
+				{
+					"label": "when",
+					"detail": "every Friday"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-if-type-one",
+		"stage": "language",
+		"title": "If the condition is possible",
+		"skill": "Reale Bedingungen vom Typ I mit present tense, will, can oder Imperativ bilden",
+		"paragraphs": [
+			"Im if-Satz vom Typ I bleibt das Verb im present tense, obwohl du über eine reale Zukunft sprichst: „If you miss the bus, you will be late.“ Im Hauptsatz kannst du will für ein Ergebnis, can für eine Möglichkeit oder den Imperativ für eine Aufforderung wählen. Die natürliche Situation bestimmt diese Form, nicht eine starre Übersetzung aus dem Deutschen."
+		],
+		"takeaway": "If + present tense; im Hauptsatz passt will, can oder der Imperativ zur real möglichen Folge.",
+		"material": "If you read the email carefully, you will find the appointment time. If you need help, you can ask at the reception. If you arrive early, bring your list of questions. If the office closes, we will send a new date. The condition must be possible in the present or future.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence is a possible Type I condition?",
+			"answer": "If you ask politely, the receptionist can help you.",
+			"wrong": [
+				"If you asked now, I would be a different person.",
+				"If you will ask, you can helped."
+			],
+			"explanation": "If-Satz und Hauptsatz passen zu einer real möglichen Folge."
+		},
+		"practice": [
+			{
+				"prompt": "If you miss the bus, you … be late. (will)",
+				"answers": [
+					"will"
+				],
+				"feedback": "Eine reale Folge steht im Hauptsatz mit will."
+			},
+			{
+				"prompt": "If you need help, you … ask at the desk. (can)",
+				"answers": [
+					"can"
+				],
+				"feedback": "Can drückt die mögliche Hilfe aus."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Mögliche Folge",
+					"before": "If you read the email, you",
+					"after": "find the time.",
+					"options": [
+						"will",
+						"will to",
+						"am finding yesterday"
+					],
+					"answer": "will",
+					"explanation": "Die reale Folge kann mit will ausgedrückt werden."
+				},
+				{
+					"label": "Möglichkeit",
+					"before": "If you need help, you",
+					"after": "ask at reception.",
+					"options": [
+						"can",
+						"must have asked",
+						"would was"
+					],
+					"answer": "can",
+					"explanation": "Can beschreibt hier eine mögliche Handlung."
+				},
+				{
+					"label": "Aufforderung",
+					"before": "If you arrive early,",
+					"after": "your questions.",
+					"options": [
+						"bring",
+						"brought",
+						"will bringed"
+					],
+					"answer": "bring",
+					"explanation": "Der Imperativ gibt eine passende Handlung vor."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Bilde drei If-Sätze: eine Folge mit will, eine Möglichkeit mit can und eine Aufforderung zur Vorbereitung.",
+				"model": "If you read the plan, you will know the room. If you need support, you can ask at reception. If you arrive early, bring your questions.",
+				"criteria": [
+					"Nutze present tense im if-Satz.",
+					"Verwende will, can und Imperativ je einmal.",
+					"Wähle real mögliche Situationen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Kurzmeldung an eine Bewerbergruppe. Nenne drei Bedingungen und jeweils eine konkrete Folge oder Handlung.",
+				"model": "If you arrive after nine, you will enter through the side door. If you cannot find the room, you can call the welcome team. If you have a question, write it down before the talk.",
+				"criteria": [
+					"Nutze drei reale Bedingungen.",
+					"Halte im if-Satz present tense.",
+					"Verbinde jede Bedingung mit einer eindeutigen Folge."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Type I",
+			"tiles": [
+				{
+					"label": "if",
+					"detail": "present tense"
+				},
+				{
+					"label": "result",
+					"detail": "will / can"
+				},
+				{
+					"label": "instruction",
+					"detail": "imperative"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-passive-receptive",
+		"stage": "language",
+		"title": "Focus on what is made or called",
+		"skill": "Rezeptive Passivformen aus dem Kontext erschließen und bekannte lexikalische Passivwendungen sicher verstehen",
+		"paragraphs": [
+			"Im Passiv steht das Ergebnis oder der betroffene Gegenstand im Mittelpunkt: „The form is completed online.“ Wer handelt, bleibt offen oder wird mit by ergänzt. In E9 musst du viele Passivformen vor allem verstehen. Produktiv genügen vertraute Wendungen wie „is called“, „is made“ oder „is included“. Aus dem Kontext klärst du, wer handelt und was mit dem Gegenstand geschieht."
+		],
+		"takeaway": "Beim Passiv steht, was geschieht oder gemacht wird, vor dem Handelnden; E9 fokussiert das rezeptive Verstehen und bekannte Wendungen.",
+		"material": "The international welcome desk is called the Help Point. Application forms are printed in two languages and are checked by a staff member. Tea is included after the tour. Visitors are told where to wait. The group members were born in different countries, but the event is organised for everyone.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Worauf richtet „Application forms are checked by a staff member“ den Fokus?",
+			"answer": "Auf die Formulare und die Prüfung.",
+			"wrong": [
+				"Auf eine Person, die als Formular arbeitet.",
+				"Auf die Zukunft des Empfangs."
+			],
+			"explanation": "Das grammatische Subjekt ist der betroffene Gegenstand; by nennt die handelnde Person."
+		},
+		"practice": [
+			{
+				"prompt": "What is the desk called? (the … Point)",
+				"answers": [
+					"the help point",
+					"help point"
+				],
+				"feedback": "Die geläufige Wendung lautet is called the Help Point."
+			},
+			{
+				"prompt": "Who checks the forms? (a … member)",
+				"answers": [
+					"a staff member",
+					"staff member"
+				],
+				"feedback": "Die by-Angabe nennt die handelnde Person."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Bezug erkennen",
+					"before": "“Application forms are checked” focuses on",
+					"after": ".",
+					"options": [
+						"the forms and their checking",
+						"the checker as an object",
+						"a future promise"
+					],
+					"answer": "the forms and their checking",
+					"explanation": "Im Passiv ist das Resultat der Ausgangspunkt."
+				},
+				{
+					"label": "Gelernte Wendung",
+					"before": "The welcome desk is",
+					"after": "the Help Point.",
+					"options": [
+						"called",
+						"calling",
+						"call"
+					],
+					"answer": "called",
+					"explanation": "is called ist hier die passende lexikalische Wendung."
+				},
+				{
+					"label": "By-Phrase",
+					"before": "The forms are checked",
+					"after": "a staff member.",
+					"options": [
+						"by",
+						"from the time",
+						"while"
+					],
+					"answer": "by",
+					"explanation": "By kann den Handelnden im Passiv nennen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Erkläre auf Deutsch, worauf in den Sätzen zu forms, Help Point und tea der Blick liegt, und ergänze die Bedeutung von by.",
+				"model": "Die Formulare werden geprüft; der Empfang wird Help Point genannt; Tee ist enthalten. By a staff member nennt die Person, die prüft.",
+				"criteria": [
+					"Erkläre alle drei Passivaussagen.",
+					"Bestimme den Fokus statt bloß einzelner Wörter.",
+					"Erkläre die Funktion von by."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Lies den fiktiven Programmhinweis erneut und formuliere auf Deutsch fünf Informationen aus Passivsätzen. Belege, was unklar ist, wenn kein Handelnder genannt wird.",
+				"model": "Der Help Point heißt so, Formulare sind gedruckt und werden geprüft, Tee ist enthalten und Besucher erhalten eine Warteangabe. Bei „are told“ und „is organised“ wissen wir nicht, wer genau handelt; das ist für den Programmüberblick auch nicht nötig.",
+				"criteria": [
+					"Entnimm fünf Passivinformationen korrekt.",
+					"Trenne bekannte Handlung von unbekanntem Handelnden.",
+					"Nutze den Kontext statt einer Wortliste."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Passiv lesen",
+			"tiles": [
+				{
+					"label": "Form",
+					"detail": "am / is / are / was + partizip"
+				},
+				{
+					"label": "Focus",
+					"detail": "Gegenstand oder Ergebnis"
+				},
+				{
+					"label": "Agent",
+					"detail": "optional: by …"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-comment-adverbs",
+		"stage": "language",
+		"title": "Fortunately, however, certainly",
+		"skill": "Kommentierende Adverbien so platzieren, dass Bewertung, Gegensatz und Sicherheit erkennbar bleiben",
+		"paragraphs": [
+			"Kommentierende Adverbien zeigen, wie du eine Information bewertest. Fortunately stellt eine günstige Wendung heraus, unfortunately eine ungünstige. However verbindet eine Einschränkung; certainly drückt Sicherheit aus. Das Adverb verändert nicht die Fakten selbst, sondern deine Haltung dazu. Diese gemeinsame R9/M9-Lektion bleibt bei diesen vier kommentierenden Adverbien."
+		],
+		"takeaway": "Wähle kommentierende Adverbien nach Sprecherhaltung: fortunately und unfortunately bewerten, however lenkt zum Gegensatz, certainly macht die Sicherheit sichtbar.",
+		"material": "The group missed the first bus. Fortunately, the second one left ten minutes later. However, they arrived after the welcome talk. Maya was certainly ready for the next step. Unfortunately, her partner had left a note at the old desk; however, the organiser had kept another copy.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which adverb introduces a contrast to a positive first sentence?",
+			"answer": "However",
+			"wrong": [
+				"Fortunately",
+				"Certainly"
+			],
+			"explanation": "However kennzeichnet die Einschränkung oder Wendung."
+		},
+		"practice": [
+			{
+				"prompt": "They caught another bus. …, they were not late. (fortunately)",
+				"answers": [
+					"fortunately"
+				],
+				"feedback": "Fortunately bewertet die Situation positiv."
+			},
+			{
+				"prompt": "The first bus left. …, another bus came soon. (however)",
+				"answers": [
+					"however"
+				],
+				"feedback": "However verbindet den Gegensatz zwischen Abfahrt und Ersatz."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Positive Bewertung",
+					"before": "",
+					"after": "the second bus was still running.",
+					"options": [
+						"Fortunately,",
+						"However,",
+						"Unfortunately,"
+					],
+					"answer": "Fortunately,",
+					"explanation": "Der zweite Bus ist für die Gruppe günstig."
+				},
+				{
+					"label": "Gegensatz",
+					"before": "The second bus arrived on time.",
+					"after": "they missed the welcome talk.",
+					"options": [
+						"However,",
+						"Certainly,",
+						"Unfortunately,"
+					],
+					"answer": "However,",
+					"explanation": "However leitet die Einschränkung ein."
+				},
+				{
+					"label": "Sicherheit",
+					"before": "Maya was",
+					"after": "ready for the next step.",
+					"options": [
+						"certainly",
+						"unfortunately",
+						"however"
+					],
+					"answer": "certainly",
+					"explanation": "Certainly kennzeichnet die sichere Einschätzung der Sprecherin oder des Sprechers."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe vier Sätze über eine verspätete Fahrt: einmal fortunately, unfortunately, however und certainly.",
+				"model": "The bus was late. Unfortunately, we missed the first talk. However, we joined the second one. I was certainly ready after that, and fortunately the organiser helped us.",
+				"criteria": [
+					"Nutze alle vier Adverbien.",
+					"Passt die Bewertung zu den Fakten?",
+					"Setze however an einen echten Gegensatz."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse eine kurze Nachricht über einen Plan mit unerwartetem Hindernis. Zeige eine positive Wendung, einen Gegensatz und eine ausdrücklich sichere Aussage.",
+				"model": "We missed the first bus, which was unfortunate. Fortunately, a second one arrived. However, our group reached the welcome desk after the first talk. I am certainly ready to join the next group at ten.",
+				"criteria": [
+					"Unterscheide Einschätzung und Fakt.",
+					"Baue einen klaren Gegensatz ein.",
+					"Nutze certainly für eine sinnvolle sichere Aussage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Sprecherhaltung zeigen",
+			"tiles": [
+				{
+					"label": "fortunately",
+					"detail": "günstig"
+				},
+				{
+					"label": "however",
+					"detail": "aber / dennoch"
+				},
+				{
+					"label": "certainly",
+					"detail": "Sicherheit ausdrücken"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-phrasal-verbs",
+		"stage": "language",
+		"title": "Words that work better together",
+		"skill": "Häufige phrasal verbs wie count on, rely on und look after im passenden Kontext verwenden",
+		"paragraphs": [
+			"Bei phrasal verbs bilden Verb und Partikel zusammen eine Bedeutung. „You can count on me“ heißt nicht, dass du eine Zahl berechnest. „Rely on“ macht eine Abhängigkeit oder Vertrauen deutlich, „look after“ bedeutet sich kümmern. Lerne die Wendung mit einem kurzen Beispielsatz, nicht isoliert."
+		],
+		"takeaway": "Merke phrasal verbs als Bedeutungseinheit mit Kontext; die Partikel verändern die Aussage gegenüber dem Grundverb.",
+		"material": "At the open day, Lina looked after the welcome table. The team could count on her to check names. Sam relied on the written plan when the first guide was late. They looked forward to the visitors' questions and looked up one unfamiliar term together.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Bedeutung hat „You can count on me“ im Material?",
+			"answer": "Du kannst dich auf mich verlassen.",
+			"wrong": [
+				"Du kannst meine Zahlen prüfen.",
+				"Du kannst mich schnell zählen."
+			],
+			"explanation": "Count on bildet mit me die Wendung für Verlässlichkeit."
+		},
+		"practice": [
+			{
+				"prompt": "Lina … the welcome table. (look + after)",
+				"answers": [
+					"looked after"
+				],
+				"feedback": "Look after bedeutet sich kümmern."
+			},
+			{
+				"prompt": "The team could … Lina. (count)",
+				"answers": [
+					"count on"
+				],
+				"feedback": "Count on heißt sich verlassen können."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Verlässlichkeit",
+					"before": "The team could",
+					"after": "Lina.",
+					"options": [
+						"count on",
+						"count the table with",
+						"count up around"
+					],
+					"answer": "count on",
+					"explanation": "Count on jemand bedeutet auf die Person vertrauen."
+				},
+				{
+					"label": "Abhängigkeit",
+					"before": "Sam",
+					"after": "the written plan.",
+					"options": [
+						"relied on",
+						"ran on",
+						"counted a plan"
+					],
+					"answer": "relied on",
+					"explanation": "Rely on führt hier die wichtige Grundlage ein."
+				},
+				{
+					"label": "Nachschlagen",
+					"before": "They",
+					"after": "an unfamiliar term.",
+					"options": [
+						"looked up",
+						"looked after on",
+						"relied at"
+					],
+					"answer": "looked up",
+					"explanation": "Look up bedeutet ein Wort nachschlagen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Verwende count on, rely on und look after in je einem Satz über ein fiktives Team.",
+				"model": "You can count on me to prepare the signs. I rely on the written plan. I look after the welcome table while you give the tour.",
+				"criteria": [
+					"Verwende alle drei Verben korrekt.",
+					"Baue je einen sinnvollen Kontext ein.",
+					"Behalte die nötige Partikel."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Teamvereinbarung. Nenne eine Verlässlichkeit, eine Informationsquelle und eine Aufgabe, für die sich eine Person kümmert; nutze zusätzlich look up.",
+				"model": "You can count on me to close the room. We rely on the printed timetable, and I look after the guest list. If a term is unclear, we will look it up together.",
+				"criteria": [
+					"Nutze count on und rely on mit Person oder Quelle.",
+					"Unterscheide look after und look up.",
+					"Beschreibe ein plausibles Teamarrangement."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Phrasal verb lernen",
+			"tiles": [
+				{
+					"label": "Meaning",
+					"detail": "verb + particle"
+				},
+				{
+					"label": "Context",
+					"detail": "Beispielsatz"
+				},
+				{
+					"label": "Use",
+					"detail": "Person / Quelle / Aufgabe"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-collocations",
+		"stage": "language",
+		"title": "Pairs that sound natural",
+		"skill": "Feste Kollokationen wie take place, complete a form und take an exam passend verwenden",
+		"paragraphs": [
+			"Kollokationen sind Wortverbindungen, die häufig zusammen vorkommen. „Complete a form“ ist natürlich, „make a form“ klingt dagegen in diesem Sinn meist ungewohnt. Die Bedeutung einer Kollokation lernst du als ganze Wendung. Nimm im Wörterbuch nicht nur die erste Verbübersetzung, sondern prüfe das Substantiv und den Kontext."
+		],
+		"takeaway": "Lerne Kollokationen als feste Verbindung mit Substantiv und Kontext; ein wörtlich richtiges Verb kann trotzdem unnatürlich passen.",
+		"material": "The careers meeting takes place on Friday. Please complete a form before Thursday. At the end of the term, every pupil takes the same practice exam. The teacher makes an announcement, and the class prepares the room. Do not mix the verbs: events take place, forms are completed and exams are taken.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which collocation is natural?",
+			"answer": "take an exam",
+			"wrong": [
+				"make an exam",
+				"do a form"
+			],
+			"explanation": "Für Prüfungen ist take an exam die gelernte Kollokation."
+		},
+		"practice": [
+			{
+				"prompt": "The meeting … place on Friday.",
+				"answers": [
+					"takes"
+				],
+				"feedback": "Meeting und take place gehören zusammen."
+			},
+			{
+				"prompt": "Please … the form online.",
+				"answers": [
+					"complete",
+					"fill in",
+					"fill out"
+				],
+				"feedback": "Complete a form ist hier die gesuchte Kollokation; fill in/out kann je nach Englischvarietät passen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Veranstaltung",
+					"before": "The meeting will",
+					"after": "on Friday.",
+					"options": [
+						"take place",
+						"take an exam",
+						"complete a place"
+					],
+					"answer": "take place",
+					"explanation": "Ein Ereignis takes place."
+				},
+				{
+					"label": "Formular",
+					"before": "Please",
+					"after": "the form.",
+					"options": [
+						"complete",
+						"take place",
+						"exam"
+					],
+					"answer": "complete",
+					"explanation": "Complete a form ist eine häufige Verbindung."
+				},
+				{
+					"label": "Prüfung",
+					"before": "The pupils will",
+					"after": "at the end of term.",
+					"options": [
+						"take an exam",
+						"make a form",
+						"complete a place"
+					],
+					"answer": "take an exam",
+					"explanation": "Exam verbindet sich hier natürlich mit take."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe je einen Satz mit take place, complete a form und take an exam über einen fiktiven Schul- oder Bewerbungstag.",
+				"model": "The meeting takes place on Friday. I complete the form on Thursday. Our class takes a practice exam on Tuesday.",
+				"criteria": [
+					"Nutze alle drei Kollokationen.",
+					"Setze je ein passendes Substantiv.",
+					"Halte die Sätze konkret."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse eine kurze Ankündigung für einen Bewerbertag. Verwende mindestens vier natürliche Kollokationen und korrigiere keine Wort-für-Wort-Übersetzung.",
+				"model": "The careers event will take place in the school hall. Please complete a form and bring a list of questions. You do not have to take an exam. A guide will make an announcement before each visit.",
+				"criteria": [
+					"Nutze mindestens vier passende Kollokationen.",
+					"Verknüpfe Ort, Vorbereitung und Ablauf.",
+					"Vermeide unnatürliche Verb–Nomen-Paare."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Verbindung statt Einzellwort",
+			"tiles": [
+				{
+					"label": "event",
+					"detail": "take place"
+				},
+				{
+					"label": "form",
+					"detail": "complete / fill in"
+				},
+				{
+					"label": "exam",
+					"detail": "take"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-gerund-patterns",
+		"stage": "language",
+		"title": "I enjoy organising it",
+		"skill": "Gerund nach bestimmten Ausdrücken und Präpositionen verwenden",
+		"paragraphs": [
+			"Nach bestimmten Ausdrücken und Präpositionen folgt häufig die ing-Form: „I enjoy helping“, „I am interested in learning“, „We talked about joining“ oder „I look forward to visiting“. Die ing-Form ist hier kein Progressiv-Verb, sondern Teil eines festen Musters; übersetze sie deshalb nicht jedes Mal mit „gerade dabei“."
+		],
+		"takeaway": "Lerne Gerundmuster als Wortgruppe: Ausdruck oder Präposition plus ing-Form, etwa enjoy doing, interested in learning oder look forward to visiting.",
+		"material": "Tariq enjoys explaining diagrams. He is interested in learning more about training routes. He is looking forward to visiting the workshop because the adviser suggested preparing a short list. His friend talks about joining the visit and thinks about bringing a notebook.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which combination is correct?",
+			"answer": "I am interested in learning.",
+			"wrong": [
+				"I am interested in learn.",
+				"I am interested to learning always."
+			],
+			"explanation": "Nach der Präposition in folgt die Gerundform learning."
+		},
+		"practice": [
+			{
+				"prompt": "Tariq enjoys … diagrams. (explain)",
+				"answers": [
+					"explaining"
+				],
+				"feedback": "Nach enjoy folgt die ing-Form."
+			},
+			{
+				"prompt": "He is looking forward to … the workshop. (visit)",
+				"answers": [
+					"visiting"
+				],
+				"feedback": "Nach look forward to folgt hier die ing-Form."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ausdruck plus Gerund",
+					"before": "I enjoy",
+					"after": "diagrams.",
+					"options": [
+						"explaining",
+						"to explains",
+						"explained yesterday"
+					],
+					"answer": "explaining",
+					"explanation": "Enjoy verlangt in diesem Muster die ing-Form."
+				},
+				{
+					"label": "Präposition",
+					"before": "I am interested in",
+					"after": ".",
+					"options": [
+						"learning",
+						"learn",
+						"learned the future"
+					],
+					"answer": "learning",
+					"explanation": "Nach in folgt das Gerund."
+				},
+				{
+					"label": "Plan nach to",
+					"before": "He looks forward to",
+					"after": "the workshop.",
+					"options": [
+						"visiting",
+						"visit",
+						"visited tomorrow"
+					],
+					"answer": "visiting",
+					"explanation": "In diesem Ausdruck verlangt look forward to die ing-Form."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe je einen Satz mit enjoy, interested in und look forward to; verwende jeweils die passende ing-Form.",
+				"model": "I enjoy explaining my ideas. I am interested in learning about the job. I look forward to visiting the workplace.",
+				"criteria": [
+					"Nutze drei Gerundmuster.",
+					"Bewahre die Ausdrücke und Präpositionen korrekt.",
+					"Beziehe die Sätze auf ein Bewerbungsthema."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Beschreibe deinen fiktiven Bewerbungsvorbereitungsprozess mit enjoy, interested in, talk about und look forward to. Erkläre jeweils, welche Handlung folgt.",
+				"model": "I enjoy organising a list of questions. I am interested in learning about the tasks. My class adviser talks about visiting one workplace first. I look forward to preparing a short summary after the visit.",
+				"criteria": [
+					"Nutze alle vier Muster richtig.",
+					"Verbinde jedes Muster mit einer sinnvollen Handlung.",
+					"Ordne die Handlung als Vorbereitungsprozess."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Gerundmuster",
+			"tiles": [
+				{
+					"label": "verb",
+					"detail": "enjoy + ing"
+				},
+				{
+					"label": "preposition",
+					"detail": "in / about + ing"
+				},
+				{
+					"label": "fixed phrase",
+					"detail": "look forward to + ing"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-contrast-and-modals",
+		"stage": "language",
+		"title": "Although it is possible, I may decide",
+		"skill": "Gegensätze mit although sowie Möglichkeiten mit may und might angemessen ausdrücken",
+		"paragraphs": [
+			"Although setzt einen Gegensatz in denselben Zusammenhang: „Although the form is long, it is clear.“ May und might markieren, dass etwas möglich ist, aber nicht feststeht. Möglicherweise ist eine vorsichtige Aussage stärker als eine Behauptung. Nutze den Kontext, um zwischen offenen Zukunftsmöglichkeiten abzuwägen, nicht um eine sichere Entscheidung vorzugeben."
+		],
+		"takeaway": "Although verbindet einen überraschenden Gegensatz; may und might halten eine reale Möglichkeit offen.",
+		"material": "Although the training place is far from home, I like the workshop. I may visit it next month, and I might meet an apprentice there. The course looks useful. However, I will not decide until I have compared the timetable. My friend might choose a different route, although we both enjoy technical work.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence keeps the decision open?",
+			"answer": "I might visit the workshop next month.",
+			"wrong": [
+				"I definitely signed the contract.",
+				"I visited the workshop yesterday."
+			],
+			"explanation": "Might markiert eine Möglichkeit ohne feste Entscheidung."
+		},
+		"practice": [
+			{
+				"prompt": "… the place is far away, I like the workshop.",
+				"answers": [
+					"although"
+				],
+				"feedback": "Although leitet die Einschränkung mit Gegensatz ein."
+			},
+			{
+				"prompt": "I … meet an apprentice there. (possibility)",
+				"answers": [
+					"might",
+					"may"
+				],
+				"feedback": "May und might halten die Möglichkeit offen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Gegensatz",
+					"before": "",
+					"after": "the place is far away, I like it.",
+					"options": [
+						"Although",
+						"Because that is",
+						"Certainly"
+					],
+					"answer": "Although",
+					"explanation": "Although verbindet Distanz und positives Interesse."
+				},
+				{
+					"label": "Offene Möglichkeit",
+					"before": "I",
+					"after": "visit next month.",
+					"options": [
+						"may",
+						"will definitely",
+						"visited yesterday"
+					],
+					"answer": "may",
+					"explanation": "May lässt die Entscheidung offen."
+				},
+				{
+					"label": "Schwächere Möglichkeit",
+					"before": "My friend",
+					"after": "choose another route.",
+					"options": [
+						"might",
+						"is choosing at once",
+						"has chosen yesterday"
+					],
+					"answer": "might",
+					"explanation": "Might markiert die Möglichkeit vorsichtig."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe einen Satz mit although, einen mit may und einen mit might über zwei Ausbildungswege.",
+				"model": "Although the first route is longer, I like the practical work. I may visit it next month. I might also compare the second route.",
+				"criteria": [
+					"Baue einen echten Gegensatz ein.",
+					"Markiere zwei unentschiedene Möglichkeiten.",
+					"Vermeide eine sichere Aussage mit might oder may."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse eine kurze Abwägung: zwei begründete Gegensätze, zwei Möglichkeiten und ein Kriterium, nach dem du später entscheidest.",
+				"model": "Although the training centre is far away, I like the team. The second place may offer shorter travel, although I know less about the tasks. I might visit both. I will decide after I compare the timetable.",
+				"criteria": [
+					"Verknüpfe jedes although mit einem echten Gegensatz.",
+					"Nutze may und might für offene Optionen.",
+					"Nenne ein nachvollziehbares Entscheidungskriterium."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vorsichtige Abwägung",
+			"tiles": [
+				{
+					"label": "although",
+					"detail": "Gegensatz im gleichen Satz"
+				},
+				{
+					"label": "may",
+					"detail": "Möglichkeit"
+				},
+				{
+					"label": "might",
+					"detail": "offene, oft weniger sichere Möglichkeit"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-subjunctive-expressions",
+		"stage": "language",
+		"title": "If I were, I wish I were",
+		"skill": "Imaginäre oder unerfüllte Wunschformulierungen als gelernte Wendungen verstehen und begrenzt verwenden",
+		"paragraphs": [
+			"„If I were a club organiser …“ und „I wish I were there“ drücken eine vorgestellte oder gegenwärtig nicht erfüllte Situation aus. Im E9-Sprachschatz werden sie als feste Wendungen gelernt. Sie sind etwas anderes als der reale if-Satz Typ I und werden nicht einfach für jede künftige Möglichkeit eingesetzt."
+		],
+		"takeaway": "If I were und I wish I were sind gelernte Wunsch- oder Vorstellungsformeln; reale Bedingungen nutzt du weiterhin mit if + present tense.",
+		"material": "If I were the organiser, I would give every visitor time to ask a question. I wish I were in the workshop right now, but I am still on the bus. If you are at the entrance, call me: that is a real present condition. Lea says, “If I were you, I would take notes” as a friendly suggestion.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Äußerung ist keine reale Type-I-Bedingung?",
+			"answer": "I wish I were in the workshop right now.",
+			"wrong": [
+				"If you are at the entrance, call me.",
+				"If you need help, you can ask."
+			],
+			"explanation": "I wish I were benennt eine gegenwärtig nicht erfüllte Wunschlage."
+		},
+		"practice": [
+			{
+				"prompt": "If I … you, I would take notes.",
+				"answers": [
+					"were"
+				],
+				"feedback": "Die gelernte Vorstellungsformel lautet If I were you."
+			},
+			{
+				"prompt": "I wish I … there right now.",
+				"answers": [
+					"were"
+				],
+				"feedback": "Die unerfüllte Gegenwart wird mit I wish I were ausgedrückt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Ratschlag",
+					"before": "If I",
+					"after": "you, I would take notes.",
+					"options": [
+						"were",
+						"am",
+						"will be yesterday"
+					],
+					"answer": "were",
+					"explanation": "If I were you ist die gelernte Ratschlagsform."
+				},
+				{
+					"label": "Unerfüllter Wunsch",
+					"before": "I wish I",
+					"after": "at the workshop now.",
+					"options": [
+						"were",
+						"am going yesterday",
+						"will is"
+					],
+					"answer": "were",
+					"explanation": "Der Wunsch beschreibt gerade nicht die Wirklichkeit."
+				},
+				{
+					"label": "Reale Bedingung",
+					"before": "If you",
+					"after": "at the entrance, call me.",
+					"options": [
+						"are",
+						"were there yesterday only",
+						"was being tomorrow"
+					],
+					"answer": "are",
+					"explanation": "Diese Situation ist real möglich: Type I mit present tense."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe zwei gelernte Wunsch- oder Vorstellungsformeln und kontrastiere danach einen real möglichen If-Satz.",
+				"model": "If I were the organiser, I would give every visitor a quiet place. I wish I were at the workshop now. If I arrive on time, I will call you.",
+				"criteria": [
+					"Nutze were in beiden Wunschformeln.",
+					"Erkläre eine nicht gegebene bzw. vorgestellte Lage.",
+					"Forme den realen If-Satz mit present tense."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine Mini-Kolumne mit einem Wunsch, einem freundlichen Wenn-ich-du-wäre-Ratschlag und einem realen nächsten Schritt. Achte darauf, die Bedeutungen nicht zu vermischen.",
+				"model": "I wish I were at the training visit today, but my bus is late. If I were you, I would send the organiser a short message now. If I reach the stop on time tomorrow, I will try again.",
+				"criteria": [
+					"Nutze Wunsch und Ratschlag bedeutungsgerecht.",
+					"Formuliere einen real möglichen nächsten Schritt.",
+					"Begründe die Situation knapp und klar."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Zwei Bedeutungen von if",
+			"tiles": [
+				{
+					"label": "real possible",
+					"detail": "if + present, will / can"
+				},
+				{
+					"label": "imagined",
+					"detail": "If I were …, I would …"
+				},
+				{
+					"label": "wish",
+					"detail": "I wish I were …"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.2"
+		]
+	},
+	{
+		"id": "e9-global-english",
+		"stage": "culture",
+		"title": "English as a shared working language",
+		"skill": "Englisch als weltweite Verkehrssprache verstehen, Verständlichkeit aushandeln und Akzente nicht mit Können gleichsetzen",
+		"paragraphs": [
+			"Englisch verbindet Sprecherinnen und Sprecher mit unterschiedlichen Erstsprachen. Als lingua franca liegt das Ziel zunächst in erfolgreicher Kommunikation, nicht in einem einzigen Akzent oder identischem Wortschatz. Gute Verhandlung heißt: wichtige Wörter klar aussprechen, bei Bedarf umformulieren und das Gegenüber einbeziehen. Ein Akzent allein sagt nichts über Kenntnisse oder Person."
+		],
+		"takeaway": "Weltweites Englisch ist kein akzentfreier Einheitssound; bei erfolgreicher Kommunikation zählen Klarheit, Anpassung und gemeinsames Verstehen.",
+		"material": "At an online school project, Amina in South Africa, Riku in India and Elena in Germany plan a short guide. Amina says, “Could we write the place name under the picture?” Riku pauses and answers, “Do you mean the city name or the name of the region?” Elena writes both choices in the shared note. They agree that each person will check the pronunciation they use and ask when one word is unclear.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was zeigt den sachgerechten Umgang mit globalem Englisch?",
+			"answer": "Unklare Begriffe benennen und gemeinsam präzisieren.",
+			"wrong": [
+				"Einen Akzent als Beleg für schwaches Wissen behandeln.",
+				"Jede andere Ausdrucksweise sofort korrigieren."
+			],
+			"explanation": "Die Gruppe verbessert Verständlichkeit durch eine konkrete Rückfrage, nicht durch Abwertung."
+		},
+		"practice": [
+			{
+				"prompt": "What does Riku ask about? (the city name or the name of the …)",
+				"answers": [
+					"region"
+				],
+				"feedback": "Riku klärt, welche Art von Name gemeint ist."
+			},
+			{
+				"prompt": "Which pronunciation will they check? (the one they …)",
+				"answers": [
+					"use"
+				],
+				"feedback": "Jede Person prüft die eigene Aussprache, statt eine einzige Norm vorauszusetzen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Zweck klären",
+					"before": "English is used as",
+					"after": ".",
+					"options": [
+						"a shared working language",
+						"proof of one accent",
+						"one person's culture"
+					],
+					"answer": "a shared working language",
+					"explanation": "Als Verkehrssprache dient Englisch dem gemeinsamen Zweck."
+				},
+				{
+					"label": "Akzent richtig bewerten",
+					"before": "",
+					"after": "",
+					"options": [
+						"An accent does not show a person's knowledge",
+						"Only one accent is correct",
+						"Accent and ability are the same"
+					],
+					"answer": "An accent does not show a person's knowledge",
+					"explanation": "Aussprachevariante und Sachkompetenz sind zu trennen."
+				},
+				{
+					"label": "Verstehen aushandeln",
+					"before": "Ask",
+					"after": "when a term is unclear.",
+					"options": [
+						"which exact meaning is needed",
+						"whether the person is intelligent",
+						"for no explanation"
+					],
+					"answer": "which exact meaning is needed",
+					"explanation": "Die präzise Frage repariert den Begriff."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Schreibe auf Englisch drei Regeln für eine internationale Gruppenbesprechung: klare Rückfrage, kurze Umformulierung und respektvoller Umgang mit Aussprache.",
+				"model": "Ask which meaning is needed. Reword an unclear term with a simple example. Listen for the message, and do not judge a person by an accent.",
+				"criteria": [
+					"Formuliere eine präzise Rückfrage.",
+					"Nenne eine Reparaturstrategie.",
+					"Trenne Aussprache und Kompetenz."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plane einen Mini-Dialog zwischen drei fiktiven Projektteilnehmenden. Ein Begriff ist missverständlich; die Gruppe klärt ihn, ohne jemanden bloßzustellen.",
+				"model": "Amina: I will add the route. Riku: Do you mean the travel route or the story structure? Amina: I mean the story structure. Elena: I see. Let's label it ‘steps’ in our note. Riku: Good. Now everyone knows which part I check.",
+				"criteria": [
+					"Erzeuge und löse eine echte Bedeutungsunklarheit.",
+					"Nutze eine respektvolle Rückfrage oder Umformulierung.",
+					"Gib allen drei Personen eine funktionale Rolle."
+				]
+			}
+		},
+		"diagram": {
+			"title": "English als lingua franca",
+			"tiles": [
+				{
+					"label": "purpose",
+					"detail": "gemeinsam etwas erledigen"
+				},
+				{
+					"label": "clarify",
+					"detail": "Bedeutung aushandeln"
+				},
+				{
+					"label": "respect",
+					"detail": "Akzent ≠ Können"
+				}
+			]
+		},
+		"listening": true,
+		"listeningAccent": "en-GB",
+		"speaking": true,
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-south-africa-perspectives",
+		"stage": "culture",
+		"title": "South Africa beyond one story",
+		"skill": "Südafrika als vielsprachigen, historisch geprägten Lebensraum betrachten und stereotype Einzelbilder hinterfragen",
+		"paragraphs": [
+			"Südafrika lässt sich weder durch ein Tier, eine Landschaft noch ein einzelnes Lebensbild vollständig beschreiben. Im Alltag treffen unterschiedliche Sprachen, Familiengeschichten, Städte und ländliche Räume aufeinander. Die Geschichte der Apartheid prägt Erinnern und gesellschaftliche Gegenwart; Nelson Mandela steht als eine wichtige Persönlichkeit für einen Teil dieses Kampfes, nicht für die Gesamtheit aller Erfahrungen. Freedom Day ist ein südafrikanischer Feiertag am 27. April; erinnert wird an die ersten demokratischen Wahlen am 27. April 1994."
+		],
+		"takeaway": "Betrachte Ort, Sprache, Geschichte und Feiertage getrennt und verbinde sie erst mit Belegen; ein Feiertag oder ein Vorbild beschreibt nie alle Erfahrungen Südafrikas.",
+		"material": "Fictional class exchange notes: Thandi's school club in a South African city studies how shade and water can make a small public garden more useful. The group speaks different home languages and chooses English for some shared labels because visitors may not share a first language. For a fictional Freedom Day notice, the class writes the factual line: “South Africa marks Freedom Day on 27 April to commemorate the first democratic elections in 1994.” Its history wall links a portrait of Nelson Mandela to several local oral histories. Thandi says, “A public holiday and one famous person are starting points, not the whole story of a country.”",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Freedom Day commemorate?",
+			"answer": "The first democratic elections in South Africa in 1994.",
+			"wrong": [
+				"The opening of one school garden in Thandi's city.",
+				"A single family's private celebration."
+			],
+			"explanation": "Der 27. April erinnert an die ersten demokratischen Wahlen 1994."
+		},
+		"practice": [
+			{
+				"prompt": "What does the garden group study? (shade and …)",
+				"answers": [
+					"water",
+					"shade and water"
+				],
+				"feedback": "Das Projekt untersucht Schatten und Wasser für den Garten."
+			},
+			{
+				"prompt": "On which date is Freedom Day marked? (day + month)",
+				"answers": [
+					"27 april",
+					"april 27"
+				],
+				"feedback": "Freedom Day wird am 27. April begangen."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Mehrsprachigkeit",
+					"before": "The group has",
+					"after": "home languages and uses shared labels.",
+					"options": [
+						"different",
+						"one erased",
+						"no"
+					],
+					"answer": "different",
+					"explanation": "Die Gruppenmitglieder bringen verschiedene Sprachen mit."
+				},
+				{
+					"label": "Umweltprojekt",
+					"before": "The garden group studies",
+					"after": ".",
+					"options": [
+						"shade and water",
+						"only famous faces",
+						"the weather in Germany"
+					],
+					"answer": "shade and water",
+					"explanation": "Diese Aspekte beziehen sich auf den praktischen Ort."
+				},
+				{
+					"label": "Feiertag historisch einordnen",
+					"before": "Freedom Day commemorates",
+					"after": ".",
+					"options": [
+						"the first democratic elections in 1994",
+						"one school garden opening",
+						"the life of only one person"
+					],
+					"answer": "the first democratic elections in 1994",
+					"explanation": "Der Feiertag erinnert an den demokratischen Einschnitt vom 27. April 1994."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Beschreibe auf Englisch das fiktive Schulprojekt mit vier Ebenen: Umweltfrage, Sprachen, Freedom Day und Nelson Mandela als eine von mehreren historischen Stimmen.",
+				"model": "The city school project studies shade and water and uses several home languages. Its Freedom Day notice marks 27 April and explains the first democratic elections in 1994. Nelson Mandela appears as one important historical figure beside local oral histories, not as the only South African story.",
+				"criteria": [
+					"Ordne Umweltfrage und Sprachen korrekt ein.",
+					"Nenne Datum und Gedenken von Freedom Day.",
+					"Stelle Mandela als eine von mehreren historischen Stimmen dar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Entwirf auf Englisch eine respektvolle Austauschseite über Südafrika. Nutze zwei Kategorien, den Feiertag Freedom Day, Nelson Mandela als eine historische Figur und eine Frage gegen Klischees.",
+				"model": "Our page explains that Freedom Day on 27 April commemorates the first democratic elections in 1994. It also describes one local garden project and the languages used there. Nelson Mandela appears as an important historical figure beside local oral histories. The page asks: What is specific to this place, and whose experiences are still missing?",
+				"criteria": [
+					"Nenne Freedom Day und seine historische Bedeutung.",
+					"Kontextualisiere Mandela und zwei konkrete Kategorien.",
+					"Formuliere eine kritische Klischeefrage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Ein Land nicht verkürzen",
+			"tiles": [
+				{
+					"label": "place",
+					"detail": "Stadt oder Region konkret nennen"
+				},
+				{
+					"label": "people",
+					"detail": "Sprachen und Erfahrungen"
+				},
+				{
+					"label": "history",
+					"detail": "mehr als eine Person"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9",
+			"sa-freedom-day"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-india-multiple-lives",
+		"stage": "culture",
+		"title": "India: one country, many contexts",
+		"skill": "Indiens regionale, sprachliche und gesellschaftliche Vielfalt ohne Verallgemeinerungen darstellen",
+		"paragraphs": [
+			"Indien ist ein großer, vielsprachiger demokratischer Staat mit stark unterschiedlichen Regionen, Städten, ländlichen Räumen und Lebensweisen. Englisch spielt je nach Bildung, Beruf und Situation eine unterschiedliche Rolle; es ist weder die Sprache aller Menschen noch von niemandem. Regionale Projekte, Familien und Schulen können daher sehr verschiedene Erfahrungen zeigen."
+		],
+		"takeaway": "Beschreibe indische Lebenswelten über konkrete Orte und Situationen; weder Sprache, Essen noch Schulalltag gelten für alle Menschen gleich.",
+		"material": "Fictional project: In Bengaluru, a school robotics team shares one part of its guide in English and another in Kannada. The team builds a simple rain-water sensor for a model roof. They put astronaut Kalpana Chawla on a “people and paths” poster and add: “One person's career is a possible inspiration, not a rule for every girl or boy.” The team also interviews two neighbours, whose daily routines differ.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the project use a second local-language part?",
+			"answer": "Readers may not share the same first language or context.",
+			"wrong": [
+				"Nobody in the city understands Kannada.",
+				"Every reader must have the same daily routine."
+			],
+			"explanation": "Das zweisprachige Format berücksichtigt verschiedene Sprachbedarfe."
+		},
+		"practice": [
+			{
+				"prompt": "What does the team build? (a … sensor)",
+				"answers": [
+					"rain-water sensor",
+					"rainwater sensor",
+					"a rain-water sensor"
+				],
+				"feedback": "Der Sensor ist ein praktisches Projekt für ein Modelldach."
+			},
+			{
+				"prompt": "Which person appears on the careers poster? (two names)",
+				"answers": [
+					"kalpana chawla"
+				],
+				"feedback": "Kalpana Chawla ist die genannte Astronautin."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Sprache im Kontext",
+					"before": "The guide uses English and",
+					"after": ".",
+					"options": [
+						"Kannada",
+						"only one local language for every place",
+						"no language at all"
+					],
+					"answer": "Kannada",
+					"explanation": "Das konkrete Projekt nutzt die Sprachen des örtlichen Kontexts."
+				},
+				{
+					"label": "Projektziel",
+					"before": "The sensor is for",
+					"after": ".",
+					"options": [
+						"a model roof",
+						"every monsoon in history",
+						"a food advertisement"
+					],
+					"answer": "a model roof",
+					"explanation": "Der Sensor gehört zum begrenzten Schulmodell."
+				},
+				{
+					"label": "Vorbild einordnen",
+					"before": "Kalpana Chawla is",
+					"after": ".",
+					"options": [
+						"one possible inspiration, not a rule for everyone",
+						"the model for every career",
+						"a fictional neighbour"
+					],
+					"answer": "one possible inspiration, not a rule for everyone",
+					"explanation": "Ein Vorbild eröffnet Möglichkeiten, es ersetzt keine Lebenswege."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erkläre das fiktive indische Schulprojekt in vier Sätzen: Ort, Sprachen, praktisches Ziel und Einordnung des Vorbilds.",
+				"model": "A school team in Bengaluru makes a guide in English and Kannada. It builds a rain-water sensor for a model roof. Kalpana Chawla appears as one career inspiration. The team says that one biography does not define every person's future.",
+				"criteria": [
+					"Nenne den konkreten Ort und die Sprachen.",
+					"Beschreibe das praktische Ziel.",
+					"Ordne die Persönlichkeit vorsichtig ein."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Entwirf eine englische Reportageseite über eine konkrete indische Stadt oder Region. Plane nur prüfbare Kategorien und setze zwei Fragen gegen Verallgemeinerungen.",
+				"model": "The report would focus on one school project in a named city. It would ask which languages the group uses, what problem its model addresses and which people were actually interviewed. It would avoid asking “How do all Indians live?” and instead ask, “Whose experience does this source show?”",
+				"criteria": [
+					"Begrenze Ort und Quelle.",
+					"Nenne mehrere prüfbare Kategorien.",
+					"Formuliere zwei Anti-Stereotyp-Fragen."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Konkreter Kontext",
+			"tiles": [
+				{
+					"label": "where",
+					"detail": "Bengaluru, not “India = one life”"
+				},
+				{
+					"label": "languages",
+					"detail": "Englisch und Kannada im Projekt"
+				},
+				{
+					"label": "role model",
+					"detail": "eine Möglichkeit, keine Regel"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-australia-place-and-care",
+		"stage": "culture",
+		"title": "Australia: place, people and care for country",
+		"skill": "Australien über konkrete Lebensräume, First Nations Perspectives und nachhaltiges Handeln einordnen",
+		"paragraphs": [
+			"Australien enthält große Städte, regionale Zentren und sehr dünn besiedelte Gebiete. Eine Karte allein erklärt weder Alltag noch Umwelt. First Nations peoples haben ältere fortbestehende Beziehungen zu Land, Sprache und Kultur als europäische Kolonialsiedlungen. Beim Lernen vermeidest du Besitzansprüche wie „Australian nature belongs to everyone“ und hörst auf konkrete Gemeinschaftsperspektiven."
+		],
+		"takeaway": "Stelle Stadt, Region, First Nations Perspectives und Umweltfragen als verbundene, aber verschiedene Bereiche dar; Respekt beginnt bei präzisen Quellen und Formen.",
+		"material": "Fictional excursion plan: A class visits a coastal water project and a city museum. The project guide explains how rainwater is collected for a community garden. At the museum, the pupils meet a First Nations educator who explains the importance of listening to the local Country and using its place names carefully. A display about Cathy Freeman connects sporting history with questions of representation.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes the museum visit respectful?",
+			"answer": "The class listens to a First Nations educator and uses place names carefully.",
+			"wrong": [
+				"The class treats every landscape in the same way.",
+				"The class ignores whose knowledge is being shared."
+			],
+			"explanation": "Präzision, Zuhören und die Quelle der Perspektive sind zentral."
+		},
+		"practice": [
+			{
+				"prompt": "What is the rainwater collected for? (a community …)",
+				"answers": [
+					"garden",
+					"community garden"
+				],
+				"feedback": "Das Wasser unterstützt den Gemeinschaftsgarten."
+			},
+			{
+				"prompt": "Which athlete is named in the museum display? (two names)",
+				"answers": [
+					"cathy freeman"
+				],
+				"feedback": "Cathy Freeman wird als historische Sportpersönlichkeit genannt."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Lebensraum konkretisieren",
+					"before": "",
+					"after": "",
+					"options": [
+						"a coastal water project",
+						"all of Australia in one picture",
+						"only a desert symbol"
+					],
+					"answer": "a coastal water project",
+					"explanation": "Das Projekt steht für einen bestimmten Kontext."
+				},
+				{
+					"label": "Quelle respektieren",
+					"before": "The pupils learn from",
+					"after": ".",
+					"options": [
+						"a First Nations educator",
+						"an anonymous stereotype",
+						"a souvenir slogan"
+					],
+					"answer": "a First Nations educator",
+					"explanation": "Die Perspektive hat eine benannte Lernquelle."
+				},
+				{
+					"label": "Nachhaltiges Handeln",
+					"before": "Rainwater is collected for",
+					"after": ".",
+					"options": [
+						"a community garden",
+						"a sports medal",
+						"a private slogan"
+					],
+					"answer": "a community garden",
+					"explanation": "Die Ressource hat einen praktischen Gemeinschaftszweck."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Beschreibe den fiktiven Australien-Exkursionstag mit drei Bereichen: Wasserprojekt, First Nations-Lernquelle und Sportgeschichte.",
+				"model": "The class visits a coastal project that collects rainwater for a community garden. At the museum, a First Nations educator explains local Country and place names. A display about Cathy Freeman adds a question about sporting representation.",
+				"criteria": [
+					"Beschreibe den Umweltaspekt konkret.",
+					"Nenne die Quelle der kulturellen Perspektive.",
+					"Ordne die Sportpersönlichkeit in eine Frage ein."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Verfasse eine englische Einführung für einen fiktiven Australien-Austausch. Erkläre, wie die Gruppe lokale Quellen, Ortsnamen und nachhaltiges Handeln respektvoll prüft.",
+				"model": "Our group will ask which local place and Country the source describes. We will listen to a First Nations educator and use the place name the group recommends. At a water project we will ask how rainwater is used and who looks after the garden, instead of treating the landscape as an empty adventure scene.",
+				"criteria": [
+					"Begrenze den Ort und die Quelle.",
+					"Beziehe Ortsnamen und Perspektive ein.",
+					"Formuliere ein konkretes nachhaltiges Lernziel."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Australien prüfen",
+			"tiles": [
+				{
+					"label": "place",
+					"detail": "konkreter Lebensraum"
+				},
+				{
+					"label": "people",
+					"detail": "First Nations source"
+				},
+				{
+					"label": "practice",
+					"detail": "Wasser und gemeinsames Land"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-new-zealand-aotearoa",
+		"stage": "culture",
+		"title": "Aotearoa New Zealand in relationships",
+		"skill": "Aotearoa Neuseeland über Sprache, Māori-Perspektiven, Umwelt und öffentliche Geschichte differenziert betrachten",
+		"paragraphs": [
+			"Der Name Aotearoa wird neben New Zealand verwendet und zeigt, dass Māori-Sprache und Geschichte zum öffentlichen Selbstverständnis gehören. Te reo Māori ist eine Amtssprache; ein gesprochenes Wort ist jedoch kein Dekor, sondern Teil einer lebenden Sprache und Kultur. Umweltfragen, Stadtleben und historisches Engagement müssen an konkrete Orte und Quellen gebunden werden."
+		],
+		"takeaway": "Aotearoa New Zealand lernst du über Beziehungen von Sprache, Gemeinschaft und Ort; Māori-Namen und kulturelle Formen verdienen genaue Aussprache und Kontext.",
+		"material": "Fictional school post: Our class in a New Zealand town plans a wetland observation board. A local conservation group shows us how to record birds from a safe distance so that they stay calm. A Māori educator checks the use of the place's te reo Māori name and explains why the class should not copy a ceremonial action from a video. The history group studies Dame Whina Cooper as one figure in Māori public leadership.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the class ask a Māori educator about the place name?",
+			"answer": "The name and cultural context belong in a real, carefully checked source.",
+			"wrong": [
+				"A copied video is always enough to explain a ceremony.",
+				"A name is only decoration for the observation board."
+			],
+			"explanation": "Die sprachliche und kulturelle Einordnung erfolgt über eine fachlich und lokal eingebundene Person."
+		},
+		"practice": [
+			{
+				"prompt": "What is observed from a safe distance? (one noun, plural)",
+				"answers": [
+					"birds",
+					"the birds"
+				],
+				"feedback": "Die Gruppe beobachtet Vögel im Feuchtgebiet."
+			},
+			{
+				"prompt": "Which leader is named in the history group? (three words)",
+				"answers": [
+					"dame whina cooper"
+				],
+				"feedback": "Dame Whina Cooper ist die genannte Führungspersönlichkeit."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Name im Kontext",
+					"before": "The place's te reo Māori name is checked by",
+					"after": ".",
+					"options": [
+						"a Māori educator",
+						"a copied sound effect",
+						"the loudest pupil"
+					],
+					"answer": "a Māori educator",
+					"explanation": "Die lokale Quelle schützt Bedeutung und Aussprache."
+				},
+				{
+					"label": "Umweltbeobachtung",
+					"before": "The class records birds",
+					"after": ".",
+					"options": [
+						"from a safe distance so that they stay calm",
+						"from so close that every nest moves",
+						"with no knowledge of the place at all"
+					],
+					"answer": "from a safe distance so that they stay calm",
+					"explanation": "Schonendes Beobachten ist Teil des Projekts."
+				},
+				{
+					"label": "Kulturelle Praxis",
+					"before": "The class should not copy a ceremony from a video because",
+					"after": ".",
+					"options": [
+						"it lacks source and context",
+						"all ceremonies are the same",
+						"English cannot name it"
+					],
+					"answer": "it lacks source and context",
+					"explanation": "Ein isolierter Clip kann weder Bedeutung noch Berechtigung erklären."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Beschreibe das Feuchtgebietsprojekt mit einem Umweltziel, einer Sprachenkategorie und einer Grenze des nachgeahmten Materials.",
+				"model": "The class observes birds from a safe distance and keeps them calm. A Māori educator checks the place's te reo Māori name. The pupils do not copy a ceremonial action from a video because the clip cannot give the missing context.",
+				"criteria": [
+					"Nenne ein konkretes Umweltziel.",
+					"Erkläre die lokale sprachliche Prüfung.",
+					"Begründe die Grenze gegenüber Kopien."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Entwirf eine englische Projektregel für eine Aotearoa-New-Zealand-Seite. Sie soll Quelle, Ort, Sprache und Umgang mit kulturellen Formen absichern.",
+				"model": "Name the exact place and source. Ask a relevant local Māori source to check the te reo Māori name and its context. Describe cultural actions only when their purpose and setting are explained, and do not copy them for entertainment. Keep the wetland information tied to the local conservation group.",
+				"criteria": [
+					"Nutze genaue Quellenangaben und Ort.",
+					"Fordere eine angemessene Sprachprüfung.",
+					"Vermeide kulturelle Entkontextualisierung."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Sprache, Ort und Quelle",
+			"tiles": [
+				{
+					"label": "name",
+					"detail": "te reo Māori im Kontext"
+				},
+				{
+					"label": "source",
+					"detail": "Māori educator / local group"
+				},
+				{
+					"label": "care",
+					"detail": "Umwelt ohne Störung"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-stereotypes-and-fair-distance",
+		"stage": "culture",
+		"title": "From a stereotype to a question",
+		"skill": "Kulturelle Verallgemeinerungen erkennen, in prüfbare Fragen verwandeln und höfliche Distanz aushandeln",
+		"paragraphs": [
+			"Ein Stereotyp macht aus wenigen Bildern eine Regel für viele Menschen. Korrigiere es nicht mit einem neuen pauschalen Bild, sondern frage nach Quelle, Person, Ort und Situation. Auch Nähe, Höflichkeit oder direkte Rede unterscheiden sich innerhalb eines Landes. Im Gespräch kannst du anstatt „So seid ihr immer“ eine konkrete Frage stellen und Missverständnisse klären."
+		],
+		"takeaway": "Ersetze pauschale Aussagen durch konkrete, personenbezogene und situationsbezogene Fragen; Respekt bedeutet, Unterschiede zu prüfen statt zu erraten.",
+		"material": "Ben: Everyone in Australia spends the day at the beach. Nia: Which people or place did your source describe? Ben: I saw one family's holiday post. Nia: So it shows one family on one holiday. I would rather ask how that family spends time and not speak for a whole country. Ben: You're right. Also, can I ask how close you stand when we talk? I do not want to make you uncomfortable. Nia: Thanks for asking. It depends on the situation.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Antwort ersetzt das Stereotyp sinnvoll?",
+			"answer": "Welche konkrete Person, welcher Ort und welche Situation sind belegt?",
+			"wrong": [
+				"Welche neue Behauptung gilt jetzt für alle?",
+				"Wie kann ich meine erste Vermutung behalten?"
+			],
+			"explanation": "Quelle und Begrenzung verhindern eine Verallgemeinerung."
+		},
+		"practice": [
+			{
+				"prompt": "What did Ben's source show? (one … on one …)",
+				"answers": [
+					"one family on one holiday",
+					"a family on holiday"
+				],
+				"feedback": "Das war eine konkrete Familie in einer einmaligen Situation."
+			},
+			{
+				"prompt": "What does Ben ask about at the end? (how …)",
+				"answers": [
+					"how close to stand",
+					"how close they should stand",
+					"distance"
+				],
+				"feedback": "Ben fragt nach der passenden Distanz im Gespräch."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Pauschale Aussage zerlegen",
+					"before": "Ask",
+					"after": "instead of speaking for everyone.",
+					"options": [
+						"which person, place and situation the source describes",
+						"which slogan is loudest",
+						"how to repeat the claim"
+					],
+					"answer": "which person, place and situation the source describes",
+					"explanation": "Die konkrete Begrenzung ersetzt die Verallgemeinerung."
+				},
+				{
+					"label": "Höfliche Distanz",
+					"before": "",
+					"after": "",
+					"options": [
+						"How close may I stand when we talk?",
+						"Stay where I tell everyone to stand.",
+						"Distance never matters."
+					],
+					"answer": "How close may I stand when we talk?",
+					"explanation": "Die Frage lässt die andere Person entscheiden."
+				},
+				{
+					"label": "Quelle einordnen",
+					"before": "One family on holiday is",
+					"after": ".",
+					"options": [
+						"one example, not a countrywide rule",
+						"proof for every Australian",
+						"no picture at all"
+					],
+					"answer": "one example, not a countrywide rule",
+					"explanation": "Das Beispiel darf nicht pauschalisiert werden."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Ersetze die Aussage „Everyone in one country acts the same“ durch drei prüfende Fragen zu Quelle, Ort und Situation.",
+				"model": "Whose experience does the source show? In which place and situation was it recorded? What different experiences could the source leave out?",
+				"criteria": [
+					"Frage nach Person oder Gruppe.",
+					"Frage nach Ort und Situation.",
+					"Öffne Raum für fehlende Erfahrungen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen kurzen interkulturellen Dialog: Eine pauschale Annahme wird freundlich korrigiert, eine Grenze wird respektiert und beide finden eine konkrete Anschlussfrage.",
+				"model": "Leo: I read that families there always eat together. Sara: Which family and which situation did the article show? Leo: One family at a festival. Sara: Then let's describe that example. Leo: Right. Would you also tell me if my question feels too personal? Sara: I will. Let's ask about this family's routine.",
+				"criteria": [
+					"Begrenze die Annahme auf ihre Quelle.",
+					"Respektiere eine persönliche Grenze.",
+					"Beende mit einer konkreten Anschlussfrage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Stereotyp prüfen",
+			"tiles": [
+				{
+					"label": "source",
+					"detail": "Wer zeigt was?"
+				},
+				{
+					"label": "scope",
+					"detail": "welche Person / welcher Ort?"
+				},
+				{
+					"label": "respect",
+					"detail": "nachfragen, nicht festlegen"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 2",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-application-form-email",
+		"stage": "media",
+		"title": "From a form to a cover email",
+		"skill": "Bewerbungsangaben sachgerecht ordnen, einen formalen englischen Bezug herstellen und die Eignung belegen",
+		"paragraphs": [
+			"Ein Bewerbungsformular verlangt knappe, überprüfbare Angaben. Ein Anschreiben erklärt darüber hinaus, warum genau diese Erfahrung zur Stelle passt. Name, Erreichbarkeit, Bildung und Erfahrung gehören getrennt in passende Felder; die E‑Mail beginnt formal, nennt die Stelle und zeigt einen konkreten Beleg für eine Fähigkeit."
+		],
+		"takeaway": "Das Formular speichert Fakten in Feldern; die Bewerbungs-E‑Mail verbindet wenige Fakten mit Stelle, Beleg und höflichem Abschluss.",
+		"material": "Fictional application: Amina Beck, River School, Year 9. Interest: practical organisation and helping visitors. Experience: welcome team at a school open day; checked table labels and explained the room plan. She applies for a Saturday assistant placement at the local repair café.\n\nDear Ms Carter, I am writing to apply for the Saturday assistant placement. At our open day, I checked labels and explained the room plan to visitors. I can bring that careful preparation to your welcome team. I look forward to hearing from you. Kind regards, Amina Beck.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence connects experience to the job instead of only naming it?",
+			"answer": "I checked labels, so I can help your welcome team carefully.",
+			"wrong": [
+				"I am very good at everything.",
+				"Here is my name."
+			],
+			"explanation": "Die konkrete Erfahrung wird mit der Aufgabe des Betriebs verknüpft."
+		},
+		"practice": [
+			{
+				"prompt": "Which year is Amina in? (Year …)",
+				"answers": [
+					"year 9",
+					"year nine",
+					"9"
+				],
+				"feedback": "Das Feld Education nennt Year 9."
+			},
+			{
+				"prompt": "What does she apply for? (Saturday … placement)",
+				"answers": [
+					"saturday assistant placement",
+					"a saturday assistant placement"
+				],
+				"feedback": "Die E‑Mail und das Formular nennen dieselbe Stelle."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Fakten ins Formular",
+					"before": "Experience:",
+					"after": "",
+					"options": [
+						"welcome team at a school open day",
+						"I am the best person anywhere",
+						"please choose any job"
+					],
+					"answer": "welcome team at a school open day",
+					"explanation": "Die Tätigkeit ist ein überprüfbares Formularfeld."
+				},
+				{
+					"label": "Passenden Beleg wählen",
+					"before": "",
+					"after": "shows her connection to visitors.",
+					"options": [
+						"Explaining the room plan",
+						"Living in a year",
+						"Having a name"
+					],
+					"answer": "Explaining the room plan",
+					"explanation": "Die Erklärung weist auf die gesuchte Willkommensaufgabe."
+				},
+				{
+					"label": "Formal schließen",
+					"before": "",
+					"after": "",
+					"options": [
+						"I look forward to hearing from you. Kind regards",
+						"See ya whenever",
+						"No ending needed"
+					],
+					"answer": "I look forward to hearing from you. Kind regards",
+					"explanation": "Der Abschluss bleibt höflich und formell."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Vervollständige eine fiktive Bewerbung: Education, Experience und Skills; danach ein Satz mit Anliegen und ein Satz mit Beleg.",
+				"model": "Education: River School, Year 9. Experience: checked labels at an open day. Skills: organising and explaining. I am applying for the Saturday assistant placement. I explained the room plan, so I can help visitors carefully.",
+				"criteria": [
+					"Ordne überprüfbare Angaben in Felder.",
+					"Nenne die Stelle genau.",
+					"Verbinde einen Beleg mit der Aufgabe."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine vollständige fiktive englische Bewerbungs-E‑Mail mit Betreff, formaler Anrede, Bezug zur Anzeige, zwei Belegen und höflichem Schluss.",
+				"model": "Subject: Application for Saturday assistant placement. Dear Ms Carter, I am writing to apply for the placement at your repair café. At our school open day I checked table labels and explained the room plan to visitors. I also organised materials for the repair club. These tasks taught me to prepare carefully and speak clearly. I look forward to hearing from you. Kind regards, Amina Beck.",
+				"criteria": [
+					"Nutze formalen Aufbau und Stelle.",
+					"Belege zwei passende Fähigkeiten.",
+					"Schließe mit klarer Kontaktperspektive."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Formular und Schreiben",
+			"tiles": [
+				{
+					"label": "form",
+					"detail": "knappe Fakten"
+				},
+				{
+					"label": "email",
+					"detail": "Bezug zur Stelle"
+				},
+				{
+					"label": "evidence",
+					"detail": "konkrete Erfahrung"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 3",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-service-text-structure",
+		"stage": "media",
+		"title": "Build a clear service report",
+		"skill": "Anfragen, Unfallberichte und Dienstleistungstexte nach Zweck, Fakten und gewünschter Antwort gliedern",
+		"paragraphs": [
+			"Alltagstexte arbeiten mit einem Zweck und einer klaren Reihenfolge. Ein Unfallbericht trennt beobachtete Fakten, Zeitpunkt, Ort und nächste Handlung. Eine Anfrage nennt Adressat, Anliegen und benötigte Auskunft. Vermutungen werden markiert; Namen und unnötige private Daten gehören nicht in eine Lernvorlage."
+		],
+		"takeaway": "Gliedere Alltagstexte nach Zweck, verlässlichen Fakten, Zeit und Ort sowie dem nächsten Schritt oder der gesuchten Antwort.",
+		"material": "Fictional report: At 14:10 on Tuesday, a visitor slipped near the wet welcome mat but got up immediately. A staff member moved the mat, placed a warning sign and asked the visitor to sit down. The report does not state a diagnosis. It records only what was seen and that the duty supervisor was informed.\n\nInquiry: Dear team, could you confirm where the replacement sign should be stored and who checks it before the building opens? Please reply before Friday.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which detail belongs in the factual report?",
+			"answer": "At 14:10 the mat was wet and the visitor slipped.",
+			"wrong": [
+				"The visitor probably broke something.",
+				"The visitor must never return."
+			],
+			"explanation": "Uhrzeit, Ort und beobachtete Handlung sind prüfbare Angaben; eine Diagnose wäre Spekulation."
+		},
+		"practice": [
+			{
+				"prompt": "When did the event happen? (at …)",
+				"answers": [
+					"at 14:10",
+					"at 2:10 pm",
+					"at 2:10 p.m."
+				],
+				"feedback": "Der Bericht nennt 14:10 am Dienstag."
+			},
+			{
+				"prompt": "What was placed near the mat? (a warning …)",
+				"answers": [
+					"a warning sign",
+					"warning sign"
+				],
+				"feedback": "Die Fachkraft stellte ein Warnschild auf."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Fakt statt Vermutung",
+					"before": "",
+					"after": "",
+					"options": [
+						"The visitor slipped and got up",
+						"The visitor certainly had an injury",
+						"The visitor wanted to be late"
+					],
+					"answer": "The visitor slipped and got up",
+					"explanation": "Diese beiden Handlungen wurden beobachtet."
+				},
+				{
+					"label": "Nächste Handlung",
+					"before": "The staff member",
+					"after": "the duty supervisor.",
+					"options": [
+						"informed",
+						"diagnosed",
+						"judged"
+					],
+					"answer": "informed",
+					"explanation": "Informiert wird die zuständige Person, eine Diagnose wird nicht erfunden."
+				},
+				{
+					"label": "Konkrete Anfrage",
+					"before": "The team asks who checks the sign and where it should be",
+					"after": ".",
+					"options": [
+						"stored",
+						"hidden forever",
+						"diagnosed"
+					],
+					"answer": "stored",
+					"explanation": "Die Anfrage sucht eine genaue praktische Information."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Gliedere einen fiktiven Servicebericht mit vier Zeilen: time and place, observed fact, action taken, person informed. Nenne keine Diagnose.",
+				"model": "Time and place: Tuesday, 14:10, welcome area. Observed fact: a visitor slipped near the wet mat and got up. Action: a sign was placed and the mat moved. Person informed: the duty supervisor.",
+				"criteria": [
+					"Gib Zeit und Ort.",
+					"Trenne Beobachtung und Reaktion.",
+					"Nenne keine medizinische Vermutung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe aus Sicht eines fiktiven Teamleiters eine kurze Anfrage zu einem Sicherheitsproblem. Nenne Beobachtung, gewünschte zwei Informationen und Antwortfrist; schütze private Daten.",
+				"model": "Dear facilities team, the warning mat was wet when staff arrived today. The doors were still closed. Could you confirm where replacement signs are stored and who checks the entrance? No visitor details are included. Please reply before Friday so we can update the checklist.",
+				"criteria": [
+					"Formuliere einen klaren Zweck.",
+					"Stelle zwei konkrete Informationsfragen.",
+					"Nenne die Frist und vermeide unnötige Personendaten."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Dienstleistungstext",
+			"tiles": [
+				{
+					"label": "facts",
+					"detail": "Zeit, Ort, Beobachtung"
+				},
+				{
+					"label": "action",
+					"detail": "was wurde getan?"
+				},
+				{
+					"label": "request",
+					"detail": "was braucht der nächste Leser?"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 3"
+		]
+	},
+	{
+		"id": "e9-infographic-evidence",
+		"stage": "media",
+		"title": "Read the story behind a graphic",
+		"skill": "Tabellen und Infografiken nach Kennzahl, Einheit, Quelle und Aussagegrenze auswerten",
+		"paragraphs": [
+			"Eine Grafik zeigt nicht automatisch eine allgemeine Wahrheit. Lies in der Tabelle unten zuerst Titel, Spaltenüberschriften, Einheit, Zeitraum und Stichprobe. Dann vergleichst du die Werte der Zeilen und erklärst, wo eine Aussage endet. Die Darstellung ist fiktiv; zwölf befragte Lernende einer einzelnen Klasse sagen nichts darüber aus, was Lernende überall bevorzugen."
+		],
+		"takeaway": "Lies bei Grafiken Titel, Einheit, Gruppe und Zeitraum gemeinsam; trenne beobachtete Zahl von einer weitergehenden Behauptung.",
+		"material": "Fictional class survey, not a statistic about schools: Class 9b answered during one project week. Each pupil selected one main planning method. Read the local table and its bars in the workshop; they are the evidence for your answers. The project leader says, “This helps our class plan this week; it does not tell us which method works for every class.”",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Aussage bleibt im Geltungsbereich der Grafik?",
+			"answer": "Sechs von zwölf befragten 9b-Lernenden wählten in dieser Woche eine Zeitleiste.",
+			"wrong": [
+				"Zeitleisten sind für alle Lernenden immer am besten.",
+				"Vier Schülerinnen und Schüler aus aller Welt entschieden sich für die Fragewand."
+			],
+			"explanation": "Die Aussage nennt Stichprobe, Zeitraum und Auswahl."
+		},
+		"practice": [
+			{
+				"prompt": "How many pupils chose a question wall? (number word or digit)",
+				"answers": [
+					"four",
+					"4"
+				],
+				"feedback": "In der Tabelle stehen vier Stimmen für die question wall."
+			},
+			{
+				"prompt": "How long did the survey last? (one …)",
+				"answers": [
+					"one week",
+					"a week"
+				],
+				"feedback": "Die Erhebung dauerte eine Woche."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Einheit",
+					"before": "The numbers refer to",
+					"after": ".",
+					"options": [
+						"pupils and one main choice",
+						"all classes worldwide",
+						"hours of work"
+					],
+					"answer": "pupils and one main choice",
+					"explanation": "Die Einheit begrenzt die Bedeutung der Werte."
+				},
+				{
+					"label": "Beobachtbare Aussage",
+					"before": "",
+					"after": "",
+					"options": [
+						"Six chose a timeline in this class",
+						"A timeline helps everyone",
+						"No pupil made a choice"
+					],
+					"answer": "Six chose a timeline in this class",
+					"explanation": "Diese Aussage bleibt bei den dargestellten Daten."
+				},
+				{
+					"label": "Grenze",
+					"before": "The survey cannot show",
+					"after": ".",
+					"options": [
+						"which method works for every class",
+						"which method class 9b chose most often",
+						"how long this survey lasted"
+					],
+					"answer": "which method works for every class",
+					"explanation": "Eine kleine Befragung überträgt sich nicht automatisch."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Formuliere auf Englisch Titel, Gruppe, Zeitraum und alle drei sichtbaren Werte mit ihrer jeweiligen Methode aus der fiktiven Grafik.",
+				"model": "The graphic shows class 9b's main project-planning choice for one week. Twelve pupils answered. Six chose a timeline, four a question wall and two a voice note.",
+				"criteria": [
+					"Nenne Gruppe und Zeitraum.",
+					"Gib die Einheit an.",
+					"Berichte alle drei Werte korrekt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe einen kurzen englischen Bericht. Nenne alle drei Methoden mit ihren Zahlen, mindestens zwei Aussagegrenzen und eine vorsichtige Folgerung für die Klasse.",
+				"model": "In this one-week class survey, six of twelve pupils chose a timeline, four chose a question wall and two chose a voice note. Because the group is one class and each pupil gave one main choice, we cannot say which method works best for every school or for long projects. Our class can try all three once and ask again.",
+				"criteria": [
+					"Berichte alle drei Methoden und Werte sowie Gruppe und Zeitraum.",
+					"Nenne mindestens zwei Aussagegrenzen.",
+					"Formuliere eine vorsichtige eigene Folgerung."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Grafik entschlüsseln",
+			"tiles": [
+				{
+					"label": "what",
+					"detail": "Titel / Einheit"
+				},
+				{
+					"label": "who and when",
+					"detail": "Stichprobe / Zeitraum"
+				},
+				{
+					"label": "limit",
+					"detail": "Was folgt noch nicht?"
+				}
+			]
+		},
+		"dataTable": {
+			"title": "Main project-planning choice in class 9b",
+			"caption": "Fictional one-week survey · 12 pupils · one main choice each",
+			"headers": [
+				"Method",
+				"Main choices",
+				"Share of answers"
+			],
+			"unit": "pupils",
+			"rows": [
+				{
+					"label": "Timeline",
+					"value": 6
+				},
+				{
+					"label": "Question wall",
+					"value": 4
+				},
+				{
+					"label": "Recorded voice note",
+					"value": 2
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 3",
+			"E9 5"
+		]
+	},
+	{
+		"id": "e9-transform-a-story",
+		"stage": "media",
+		"title": "Tell the same event from another view",
+		"skill": "Kurze Geschichten sprachlich und inhaltlich fortführen oder aus der Perspektive einer anderen Figur umgestalten",
+		"paragraphs": [
+			"Beim Perspektivwechsel bleiben Ort und Kerneignis erhalten, aber Wissen, Ziel und Stimmung einer anderen Figur werden neu sichtbar. Verwende nur Informationen, die diese Figur wahrnehmen kann, oder markiere eine Vermutung ausdrücklich. Für das Ende brauchst du eine Ursache, eine Entscheidung und eine Folge."
+		],
+		"takeaway": "Eine Umgestaltung hält den Handlungskern, wechselt aber Wissensstand und Stimme; Vermutungen werden als Vermutungen markiert.",
+		"material": "Original story: At closing time, Imani found a blue folder beside the careers shelf. She opened the first page and saw only a class name, not a full name. Her friend Dario was already outside and kept sending her the same question: “Are you ready?” Imani asked the librarian to keep the folder safe. She then checked the shared project board, where one new note said, “Blue folder missing, Year 9 room, after lunch.”",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which detail can Dario know when he sends his message?",
+			"answer": "He is waiting outside and wants to know if Imani is ready.",
+			"wrong": [
+				"He already knows what the blue note says.",
+				"He can read the first page over Imani's shoulder."
+			],
+			"explanation": "Aus Darios Ort folgen nur sein Warten und die Nachricht, nicht Imanis spätere Entdeckung."
+		},
+		"practice": [
+			{
+				"prompt": "What colour was the folder? (one word)",
+				"answers": [
+					"blue"
+				],
+				"feedback": "Der Fundgegenstand ist blue."
+			},
+			{
+				"prompt": "Where was the missing-folder note? (on the shared … board)",
+				"answers": [
+					"project board",
+					"shared project board"
+				],
+				"feedback": "Die Notiz steht am gemeinsamen Projektboard."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Kern erhalten",
+					"before": "From another view, the event is still about",
+					"after": ".",
+					"options": [
+						"a blue folder found at closing time",
+						"a different lost bus in another country",
+						"a person who sees everything"
+					],
+					"answer": "a blue folder found at closing time",
+					"explanation": "Ort, Gegenstand und Zeitpunkt bilden den gemeinsamen Handlungskern."
+				},
+				{
+					"label": "Wissen begrenzen",
+					"before": "Dario can say only what he sees or believes while",
+					"after": ".",
+					"options": [
+						"he is outside",
+						"he reads every page at the same time",
+						"he controls Imani's memory"
+					],
+					"answer": "he is outside",
+					"explanation": "Seine Position begrenzt sein Wissen."
+				},
+				{
+					"label": "Ende begründen",
+					"before": "A later action should follow from",
+					"after": ".",
+					"options": [
+						"the folder's class-name clue and the separate board note",
+						"an unrelated prize",
+						"a new character with all answers"
+					],
+					"answer": "the folder's class-name clue and the separate board note",
+					"explanation": "Die zwei Quellen dürfen verbunden werden, aber ihre unterschiedlichen Angaben bleiben getrennt."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erzähle die Fundszene aus Darios Sicht in drei Absätzen: Wissen draußen, Vermutung, späterer Anruf von Imani.",
+				"model": "I waited outside the library and sent Imani a message because we wanted to catch the bus. I did not know why she was late. I thought she might be looking for a book. Then Imani called and said that she had found a blue folder and given it to the librarian.",
+				"criteria": [
+					"Begrenze Darios Wissen auf seine Position.",
+					"Markiere die Vermutung mit think/might.",
+					"Übernimm die später mitgeteilte Information klar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schließe die Geschichte selbst: Imani prüft den Klassenhinweis aus der Mappe und die getrennte Notiz am Board. Nenne getrennte Quellen, eine vorsichtige Verbindung, Handlung und Folge.",
+				"model": "The folder gave me only a class name. The separate board note said that a blue folder was missing from the Year 9 room after lunch. Those details may point to the same group, but the folder does not show a full name or a room. I wrote both clues on a note for the librarian and asked her to wait until a pupil could identify the folder. Dario and I caught the later bus, and the folder stayed safe.",
+				"criteria": [
+					"Trenne die Klassenangabe der Mappe von Jahrgang, Raum und Zeit der Board-Notiz.",
+					"Markiere eine mögliche Verbindung vorsichtig mit may oder might.",
+					"Baue aus beiden Quellen Handlung und Folge."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Perspektive wechseln",
+			"tiles": [
+				{
+					"label": "core",
+					"detail": "Fund der blauen Mappe"
+				},
+				{
+					"label": "view",
+					"detail": "Was weiß die Figur?"
+				},
+				{
+					"label": "ending",
+					"detail": "Ursache → Entscheidung → Folge"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 3"
+		]
+	},
+	{
+		"id": "e9-dictionary-and-sound",
+		"stage": "methods",
+		"title": "Use a dictionary, not just its first line",
+		"skill": "Wortart, Bedeutung, Aussprache und IPA-Angaben im Wörterbuch gezielt auswählen",
+		"paragraphs": [
+			"Ein Wörterbucheintrag enthält mehr als eine Übersetzung. Suche zuerst nach Wortart, Beispielsatz und Fachgebiet. Fine kann als adjective „schön“ oder „in Ordnung“, als noun „Geldstrafe“ und als verb „mit einer Geldstrafe belegen“ auftreten. Bei unbekannter Aussprache nutzt du die Lautschrift; sprich die Betonung beim Prüfen bewusst nach."
+		],
+		"takeaway": "Wähle Wörterbuchbedeutungen mit Wortart und Satzkontext; Lautschrift hilft bei Aussprache, ersetzt aber nicht Bedeutung und Betonung.",
+		"material": "Mini entries: fine adj. /faɪn/ good or acceptable — The weather is fine. fine n. /faɪn/ money you pay as a punishment — a parking fine. train v. SPORT to practise; EDUCATION to teach skills — The instructor trains the group. application n. /ˌæplɪˈkeɪʃn/ a request for a job or course.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which entry fits “They charged a fine for the mistake”?",
+			"answer": "fine · noun · money paid as a punishment",
+			"wrong": [
+				"fine · adjective · acceptable weather",
+				"application · noun · a request"
+			],
+			"explanation": "Der Artikel a und die Bedeutung der Strafe zeigen das noun."
+		},
+		"practice": [
+			{
+				"prompt": "Which part of speech is “fine” in “a parking fine”? (noun/adjective/verb)",
+				"answers": [
+					"noun",
+					"n"
+				],
+				"feedback": "Der Artikel a und der Geldbetrag machen fine zum Nomen."
+			},
+			{
+				"prompt": "Which noun means a request for a job? (one word)",
+				"answers": [
+					"application"
+				],
+				"feedback": "Der Eintrag nennt application und die passende Definition."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Wortart nutzen",
+					"before": "“A parking fine” uses fine as a",
+					"after": ".",
+					"options": [
+						"noun",
+						"adjective",
+						"verb"
+					],
+					"answer": "noun",
+					"explanation": "Der Artikel kennzeichnet die nominale Verwendung."
+				},
+				{
+					"label": "Fachkontext",
+					"before": "The sentence “The instructor trains the group” uses train in the field of",
+					"after": ".",
+					"options": [
+						"education",
+						"weather",
+						"money"
+					],
+					"answer": "education",
+					"explanation": "Der Lehrende vermittelt Fähigkeiten."
+				},
+				{
+					"label": "Lautschrift lesen",
+					"before": "The final stressed part of /ˌæplɪˈkeɪʃn/ comes after",
+					"after": ".",
+					"options": [
+						"the primary stress mark ˈ",
+						"the first vowel only",
+						"the final n always"
+					],
+					"answer": "the primary stress mark ˈ",
+					"explanation": "U+02C8 ist das IPA-Hauptbetonungszeichen; es steht vor der betonten Silbe."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Ordne zu drei kurzen Sätzen die Wörterbuchangabe für fine oder train: Wortart, passende deutsche Bedeutung und Beleg aus dem Kontext.",
+				"model": "Parking fine: Nomen, Geldstrafe, der Artikel a kennzeichnet sie. The weather is fine: Adjektiv, in Ordnung. The instructor trains the group: Verb, ausbilden, EDUCATION-Kontext.",
+				"criteria": [
+					"Nenne drei Wortarten oder Bedeutungen.",
+					"Begründe mit dem Satzkontext.",
+					"Nutze keine erste beliebige Bedeutung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Erkläre auf Englisch oder zweisprachig den Auswahlweg für application: Lautschrift, Wortart, Definition, Beispielsatz und eine alternative falsche Bedeutung.",
+				"model": "Application is a noun, pronounced /ˌæplɪˈkeɪʃn/. In this job text it means a request for a job or course. A software meaning would not fit the sentence about writing to an employer.",
+				"criteria": [
+					"Nutze Aussprache und Wortart.",
+					"Wähle die Bedeutung passend zum Bewerbungssatz.",
+					"Begründe eine ausgeschlossene Alternative."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Wörterbucheintrag lesen",
+			"tiles": [
+				{
+					"label": "entry",
+					"detail": "Wortart und Aussprache"
+				},
+				{
+					"label": "meaning",
+					"detail": "Definition im Fachkontext"
+				},
+				{
+					"label": "sentence",
+					"detail": "passt es zum Gebrauch?"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 1.2",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-word-families",
+		"stage": "methods",
+		"title": "Build a useful word family",
+		"skill": "Wörter nach Themen und Wortfamilien vernetzen und falsche Bedeutungsübertragungen gezielt vermeiden",
+		"paragraphs": [
+			"Wortfamilien machen Beziehungen sichtbar: apply, applicant, application und to write an application gehören zusammen, aber nicht jede Form ist gleich. Ein Themenfeld verbindet zusätzlich Funktionswörter wie to require, training route oder qualification. Prüfe immer, ob die neue Form Nomen, Verb oder Adjektiv ist und welche weitere Struktur sie verlangt."
+		],
+		"takeaway": "Vernetze Wörter nach Wurzel und Themenfeld, aber prüfe für jede Form Wortart, Kollokation und typische Satzstruktur neu.",
+		"material": "One word map has the root apply: apply (verb), applicant (person), application (document or request), and applicable (relevant). A second field is training: requirement, course, employer, qualification, to learn, to train. False friends and similar forms need checking: German ‘bekommen’ is not English become; actual means wirklich, not aktuell.",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which word names the person who sends an application?",
+			"answer": "applicant",
+			"wrong": [
+				"application",
+				"applicable"
+			],
+			"explanation": "Applicant bezeichnet die Person; application das Dokument oder den Vorgang."
+		},
+		"practice": [
+			{
+				"prompt": "Person: The … sent a letter. (apply family)",
+				"answers": [
+					"applicant"
+				],
+				"feedback": "Applicant ist die Person, die sich bewirbt."
+			},
+			{
+				"prompt": "Which English word means wirklich? (actual/late)",
+				"answers": [
+					"actual"
+				],
+				"feedback": "Actual ist ein false friend; es bedeutet wirklich bzw. tatsächlich."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Dokument",
+					"before": "She completed an",
+					"after": ".",
+					"options": [
+						"application",
+						"applicant",
+						"applicable"
+					],
+					"answer": "application",
+					"explanation": "Application benennt das Dokument oder die Anfrage."
+				},
+				{
+					"label": "Person",
+					"before": "The",
+					"after": "sent a letter.",
+					"options": [
+						"applicant",
+						"application",
+						"applicable"
+					],
+					"answer": "applicant",
+					"explanation": "Applicant benennt die bewerbende Person."
+				},
+				{
+					"label": "False friend prüfen",
+					"before": "English actual means",
+					"after": ".",
+					"options": [
+						"really / in fact",
+						"at the present time",
+						"eventually always"
+					],
+					"answer": "really / in fact",
+					"explanation": "Actual darf nicht mit aktuell verwechselt werden."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Lege eine Wortfamilie mit apply, applicant, application und applicable an; formuliere zu jeder Form einen kurzen Satz.",
+				"model": "I apply for a placement. The applicant writes a letter. The application contains my details. The question is applicable to every training route.",
+				"criteria": [
+					"Nutze alle vier Formen.",
+					"Wähle je die passende Wortart.",
+					"Bleibe bei prüfbaren, natürlichen Sätzen."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Vernetze ein eigenes Bewerbungsthemenfeld. Ergänze drei Wortfamilienformen, zwei Kollokationen und zwei false friends, die du jeweils mit einer Prüfstrategie absicherst.",
+				"model": "My field links apply, applicant and application with training, requirement and qualification. I complete an application and take a course. I check actual against German ‘aktuell’ and become against ‘bekommen’ by looking at a bilingual example sentence.",
+				"criteria": [
+					"Verbinde drei Formen über Wurzel und Thema.",
+					"Nutze zwei Kollokationen korrekt.",
+					"Belege zwei mögliche false friends mit Prüfschritten."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Wortnetz prüfen",
+			"tiles": [
+				{
+					"label": "root",
+					"detail": "apply → applicant → application"
+				},
+				{
+					"label": "topic",
+					"detail": "course, qualification, employer"
+				},
+				{
+					"label": "risk",
+					"detail": "actual ≠ aktuell"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-learning-strategies",
+		"stage": "methods",
+		"title": "Listen, read, compare, improve",
+		"skill": "Globales, selektives, genaues und inferierendes Hören und Lesen bewusst auswählen und im Lernlog reflektieren",
+		"paragraphs": [
+			"Nicht jeder Durchgang verfolgt dasselbe Ziel. Zuerst erfassst du global das Thema, dann selektiv gesuchte Angaben, genau relevante Formulierungen und inferierend eine begründete Schlussfolgerung. Ein Lernlog hält Ziel, Strategie, Beleg und nächsten Schritt fest. „Heute war schwer“ reicht nicht; „Ich hörte Zahlen, verstand aber das Ergebnis nicht“ zeigt eine bearbeitbare Stelle."
+		],
+		"takeaway": "Wähle eine Technik nach dem Lese- oder Hörziel und dokumentiere Beleg sowie nächsten Schritt statt nur ein Gefühl.",
+		"material": "Practice log: First listening: the talk is about a careers event. Selective listening: the meeting starts at 10 and the room changes. Exact reading: an email says to bring a photo and a course list. Inference: the speaker probably expects preparation because the words “bring” and “before the event opens” appear. Next step: practise numbers once, then compare the note with the transcript.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Notiz gehört zur inferierenden Technik?",
+			"answer": "Vorbereitung wird erwartet, weil bring und before the event opens genannt werden.",
+			"wrong": [
+				"Die Veranstaltung beginnt um 10.",
+				"Das Thema ist eine Berufsmesse."
+			],
+			"explanation": "Die Schlussfolgerung verbindet mehrere sprachliche Hinweise."
+		},
+		"practice": [
+			{
+				"prompt": "What is the meeting time? (at …)",
+				"answers": [
+					"at 10",
+					"at 10:00",
+					"at ten"
+				],
+				"feedback": "Diese Uhrzeit ist selektives Hören."
+			},
+			{
+				"prompt": "What should the learner bring? (a photo and a … list)",
+				"answers": [
+					"course list",
+					"a course list"
+				],
+				"feedback": "Der genaue Lesedurchgang findet Foto und Kursliste."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Global",
+					"before": "First find",
+					"after": ".",
+					"options": [
+						"what the text is about",
+						"every exact number immediately",
+						"a secret hidden opinion"
+					],
+					"answer": "what the text is about",
+					"explanation": "Globales Verstehen startet mit Thema und Anlass."
+				},
+				{
+					"label": "Selektiv",
+					"before": "Then search for",
+					"after": ".",
+					"options": [
+						"the meeting time",
+						"every possible synonym",
+						"the writer's private life"
+					],
+					"answer": "the meeting time",
+					"explanation": "Eine konkrete Angabe entspricht einem Suchziel."
+				},
+				{
+					"label": "Inferierend",
+					"before": "Use “bring” and “before the event opens” to infer",
+					"after": ".",
+					"options": [
+						"that preparation is expected",
+						"that the talk is cancelled",
+						"that every number is wrong"
+					],
+					"answer": "that preparation is expected",
+					"explanation": "Die Schlussfolgerung folgt aus mehreren Formulierungen."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "de",
+				"prompt": "Erstelle einen Lernlog-Eintrag mit Ziel, gewählter Hörtechnik, Beleg und nächstem Schritt für das Beispiel.",
+				"model": "Ziel: Beginn und Raum sichern. Technik: selektives Hören. Beleg: 10 und Room change. Nächster Schritt: Zahlen einmal ohne Transkript wiederholen.",
+				"criteria": [
+					"Formuliere ein konkretes Ziel.",
+					"Nenne eine passende Technik und einen Beleg.",
+					"Plane einen bearbeitbaren nächsten Schritt."
+				]
+			},
+			"2": {
+				"language": "de",
+				"prompt": "Reflektiere ein eigenes fiktives Textziel mit vier Durchgängen: global, selektiv, genau, inferierend. Benenne eine Fehlerquelle und eine Strategie, die sie verringert.",
+				"model": "Global: Die E‑Mail behandelt ein Bewerbungsgespräch. Selektiv: Ich suche Termin und Ort. Genau: Ich prüfe bring, room und reply. Inferierend: Weil eine Antwort vor Freitag erwartet wird, muss ich meine Unterlagen bald ordnen. Fehlerquelle: Ich verwechsle before und by. Nächster Schritt: beide in zwei neuen Beispielsätzen kontrastieren.",
+				"criteria": [
+					"Ordne alle vier Durchgänge sinnvoll.",
+					"Belege die Schlussfolgerung.",
+					"Behebe eine konkrete Fehlerquelle mit Strategie."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Vier Durchgänge",
+			"tiles": [
+				{
+					"label": "global",
+					"detail": "Thema / Zweck"
+				},
+				{
+					"label": "select + detail",
+					"detail": "gesuchte Angaben / Formulierung"
+				},
+				{
+					"label": "infer + log",
+					"detail": "Schluss / nächster Schritt"
+				}
+			]
+		},
+		"tracks": [
+			"R",
+			"M"
+		],
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"r9",
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-complex-inference",
+		"stage": "methods",
+		"title": "What several clues together suggest",
+		"tracks": [
+			"M"
+		],
+		"skill": "Im M9-Text mehrere Hinweise über Abschnitte hinweg verknüpfen und Schlussfolgerungen begründet abgrenzen",
+		"paragraphs": [
+			"Bei anspruchsvollen Inferenzaufgaben reicht ein einzelnes Wort nicht. Sammle mindestens zwei Belege aus verschiedenen Textteilen und trenne Wortlaut von Schluss. Formuliere vorsichtig mit „probably“, „may“ oder „suggests“. Prüfe anschließend Gegenhinweise, damit aus einer plausiblen Deutung keine behauptete Tatsache wird."
+		],
+		"takeaway": "Eine belastbare Inferenz nennt mehrere verstreute Belege, trennt sie vom Schluss und bleibt offen für alternative Deutungen.",
+		"material": "Part one of a fictional article says Mara stops applying after every interview at four. Part two says the careers adviser changed the online form three times and apologised for an incorrect time field. Part three quotes Mara: “I don't know whether the companies ever received my answers. I still want the training, but I won't pay for another form.” A later update says the form error affected only some applicants.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Welche Schlussfolgerung ist aus den Hinweisen am besten abgesichert?",
+			"answer": "Maras Ablehnung könnte mit Unsicherheit über die Übermittlung und einem Kostenrisiko zusammenhängen.",
+			"wrong": [
+				"Jeder Betrieb hat ihre Bewerbung absichtlich gelöscht.",
+				"Mara will grundsätzlich nie mehr arbeiten."
+			],
+			"explanation": "Formularfehler, unbekannter Empfang und Kosten werden verbunden; die Wörter könnten und nur bei einigen begrenzen die Deutung."
+		},
+		"practice": [
+			{
+				"prompt": "How many times was the form changed? (number word or digit)",
+				"answers": [
+					"three",
+					"3"
+				],
+				"feedback": "Die zweite Textstelle nennt drei Änderungen."
+			},
+			{
+				"prompt": "Did the error affect all applicants? (yes/no + qualifier)",
+				"answers": [
+					"no",
+					"only some",
+					"no, only some"
+				],
+				"feedback": "Das Update begrenzt den Fehler ausdrücklich auf einige Bewerbende."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Beleg eins",
+					"before": "The adviser changed the form",
+					"after": "times.",
+					"options": [
+						"three",
+						"every week",
+						"never"
+					],
+					"answer": "three",
+					"explanation": "Die Zahl gehört zur technischen Unsicherheit."
+				},
+				{
+					"label": "Beleg zwei",
+					"before": "Mara does not know whether",
+					"after": ".",
+					"options": [
+						"the companies received her answers",
+						"the article exists",
+						"her name is Mara"
+					],
+					"answer": "the companies received her answers",
+					"explanation": "Der Empfang ist ihr offener Zweifel."
+				},
+				{
+					"label": "Gegenhinweis",
+					"before": "The later update says the error affected",
+					"after": ".",
+					"options": [
+						"only some applicants",
+						"every applicant deliberately",
+						"no application form"
+					],
+					"answer": "only some applicants",
+					"explanation": "Der Gegenhinweis begrenzt die Schlussfolgerung."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Formuliere eine Inferenz mit two evidence + one limitation: Was könnte Maras Verhalten erklären, ohne es als Tatsache zu behaupten?",
+				"model": "The changed form and Mara's question about whether the companies received her answers suggest that she doubts the application process. Her wish not to pay again may add a cost concern. However, the update says that only some applicants were affected, so we cannot be sure that all of Mara's applications failed.",
+				"criteria": [
+					"Verbinde mindestens zwei verstreute Belege.",
+					"Nutze vorsichtige Inferenzsprache.",
+					"Nenne die ausdrückliche Begrenzung."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine kurze Analyse des Falles mit Abschnitten Evidence, Inference und Check. Nenne eine alternative Deutung und erkläre, welche Information sie stützen oder entkräften würde.",
+				"model": "Evidence: the form changed three times and Mara doubts that companies received her answers. Inference: she may pause applications because of technical and financial uncertainty. Alternative: she may only be waiting for a free replacement form. Check: an application receipt or a reply from a company would show whether delivery failed.",
+				"criteria": [
+					"Trenne Beleg, Schluss und Prüfung.",
+					"Biete eine plausible Alternative.",
+					"Nenne eine Information, die zwischen den Deutungen unterscheidet."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Inference sicher bauen",
+			"tiles": [
+				{
+					"label": "evidence A + B",
+					"detail": "aus mehreren Textteilen"
+				},
+				{
+					"label": "careful claim",
+					"detail": "may / probably / suggests"
+				},
+				{
+					"label": "limit / alternative",
+					"detail": "Gegenhinweise prüfen"
+				}
+			]
+		},
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 3",
+			"E9 4"
+		]
+	},
+	{
+		"id": "e9-m-leaving-transition",
+		"stage": "methods",
+		"title": "A plan beyond middle-school leaving",
+		"tracks": [
+			"M"
+		],
+		"skill": "Im M9-Kontext mittleren Schulabschluss, Bewerbungsroute und nächste Lernschritte ohne voreilige Festlegung planen",
+		"paragraphs": [
+			"Mit Blick auf den mittleren Schulabschluss brauchst du für Bewerbungen mehr als den Namen eines Berufs. Plane Route, benötigten Nachweis, offenen Informationspunkt und Vertretungsoption. Ein nächster Schritt ist noch keine lebenslange Festlegung. Im M9-Sprachschatz kannst du die Reihenfolge mit Gerundmustern präzisieren: „Before applying“ nennt die Vorbereitung; „without checking“ benennt eine Handlung, die nicht fehlen darf."
+		],
+		"takeaway": "Plane Bewerbungen als prüfbare Route mit Nachweis und offener Frage; vor dem Bewerben prüfst du die Angaben, und ohne Prüfen bleibt die Entscheidung unsicher.",
+		"material": "Fictional M9 plan: Lina expects her middle-school leaving qualification next year. She is considering a technical route and a social route. For both, she needs an application and one current school reference. She has visited a workshop but has not met the trainer yet. Before applying, she checks the dates and wants to ask whether the course includes a full-time placement and how the application is assessed. Without checking the course description, she would risk missing an important requirement.",
+		"quiz": {
+			"optionLanguage": "de",
+			"question": "Was ist im M9-Plan eine begründete nächste Handlung statt einer endgültigen Entscheidung?",
+			"answer": "Sie fragt nach Praxisteil und Bewerbungsbewertung, bevor sie sich bewirbt.",
+			"wrong": [
+				"Sie entscheidet heute für den Rest ihres Lebens.",
+				"Sie erfindet die Antwort der Ausbildungsstelle."
+			],
+			"explanation": "Die offene Informationsfrage verbessert die spätere Entscheidung."
+		},
+		"practice": [
+			{
+				"prompt": "Which qualification does Lina expect? (middle-school … qualification)",
+				"answers": [
+					"middle-school leaving qualification",
+					"middle school leaving qualification"
+				],
+				"feedback": "Der Plan bezieht sich ausdrücklich auf den mittleren Schulabschluss."
+			},
+			{
+				"prompt": "Complete the M9 expression: Without … the course description, Lina could miss a requirement. (check)",
+				"answers": [
+					"checking"
+				],
+				"feedback": "Nach without folgt die ing-Form checking."
+			}
+		],
+		"workshop": {
+			"goals": [
+				{
+					"label": "Sichere Angabe",
+					"before": "Lina expects",
+					"after": "next year.",
+					"options": [
+						"her middle-school leaving qualification",
+						"a final job contract",
+						"every training place in the country"
+					],
+					"answer": "her middle-school leaving qualification",
+					"explanation": "Der Schulabschluss ist der sichere Rahmen."
+				},
+				{
+					"label": "Offene Frage",
+					"before": "She needs to ask whether the course includes",
+					"after": ".",
+					"options": [
+						"a full-time placement",
+						"a permanent promise",
+						"no practical work at all"
+					],
+					"answer": "a full-time placement",
+					"explanation": "Die Praxiskomponente muss erst geklärt werden."
+				},
+				{
+					"label": "Prüfbarer Schritt",
+					"before": "Before applying, she will",
+					"after": ".",
+					"options": [
+						"meet the trainer or ask the two open questions",
+						"choose without information",
+						"copy a qualification"
+					],
+					"answer": "meet the trainer or ask the two open questions",
+					"explanation": "Die Handlung liefert neue entscheidungsrelevante Information."
+				}
+			]
+		},
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Erstelle auf Englisch einen M9-Plan mit qualification, application, evidence und two open questions. Nutze außerdem Before applying und Without checking in eigenen sinnvollen Sätzen.",
+				"model": "Qualification: middle-school leaving qualification next year. Application: a technical route and a social route. Evidence: one current school reference. Before applying, I will check the dates and the required documents. Without checking the placement details, I could misunderstand the route. Questions: Is there a full-time placement, and how is the application assessed?",
+				"criteria": [
+					"Nenne Abschluss und Bewerbungspapiere.",
+					"Stelle zwei konkrete offene Fragen.",
+					"Nutze before + ing und without + ing passend."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Schreibe eine englische Bewerbungs- oder Beratungs-E‑Mail für eine M9-Situation. Nenne den erwarteten Abschluss, den gewünschten Bereich, zwei Fragen und einen realistischen Nachweis. Verwende Before applying und Without checking; behaupte keine Stelle, die dir noch nicht angeboten wurde.",
+				"model": "Dear careers team, I expect my middle-school leaving qualification next year and I am interested in a technical training route. Before applying, I would like to check two points. Could you explain whether the course includes a full-time placement and how applications are assessed? Without checking these details, I could choose the wrong route. I can provide my current school reference. Kind regards, Lina.",
+				"criteria": [
+					"Nenne Abschluss und Interesse als offene Route.",
+					"Stelle zwei konkrete Fragen.",
+					"Nutze formalen Abschluss und realistische Unterlage."
+				]
+			}
+		},
+		"diagram": {
+			"title": "Bewerbungsroute",
+			"tiles": [
+				{
+					"label": "route",
+					"detail": "zwei mögliche Bereiche"
+				},
+				{
+					"label": "evidence",
+					"detail": "Abschluss / Referenz / Erfahrung"
+				},
+				{
+					"label": "next",
+					"detail": "Fragen + Beratungsentscheid"
+				}
+			]
+		},
+		"materialLabel": "Fiktives Übungsmaterial",
+		"materialLanguage": "en",
+		"sourceIds": [
+			"m9"
+		],
+		"bindings": [
+			"E9 1.1",
+			"E9 1.2",
+			"E9 5"
+		]
+	}
+]

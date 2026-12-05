@@ -1,0 +1,960 @@
+[
+  {
+    "id": "pg10-mitwirkung-volkssouveraenitaet",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Politische Mitwirkung und Volkssouveränität: Chancen und Grenzen",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "„Alle Staatsgewalt geht vom Volke aus“ (Art. 20 Abs. 2 GG). Doch was bedeutet Volkssouveränität zwischen den Wahlterminen – und wie realistisch ist es, eigene Interessen durchzusetzen?",
+    "review": "Wiederholung aus PuG 9 (SWG): Mitwirkungsmöglichkeiten Jugendlicher in Kommune und Freistaat.",
+    "grundwissen": [
+      "Volkssouveränität",
+      "Politische Partizipation",
+      "Bürgerinitiative",
+      "Petition (Art. 17 GG)"
+    ],
+    "paragraphs": [
+      "Volkssouveränität bedeutet nach Art. 20 Abs. 2 GG, dass alle staatliche Macht auf den Willen der Bürgerinnen und Bürger zurückgeht. In der repräsentativen Demokratie Deutschlands geschieht dies in erster Linie durch regelmäßige freie Wahlen zu Parlamenten in Bund, Ländern und Kommunen.",
+      "Politische Mitwirkung endet aber nicht an der Wahlurne. Zwischen den Wahlen stehen verschiedene Beteiligungsformen offen: Petitionen an den Bundestag oder Landtag (Art. 17 GG), öffentliche Demonstrationen (Art. 8 GG), Bürgerinitiativen zu konkreten Vorhaben vor Ort, das Engagement in Parteien, Verbänden oder Jugendräten sowie digitale Debatten und Online-Kampagnen.",
+      "Jede Mitwirkungsform bietet Chancen, stößt aber auch an Grenzen: Eine Bürgerinitiative oder Online-Petition bündelt Aufmerksamkeit schnell, hat jedoch selbst keine Gesetzgebungskompetenz. Eine Demonstration macht ein Thema sichtbar, ersetzt aber nicht den Interessenausgleich im Parlament. Wer eigene Interessen durchsetzen will, braucht Ausdauer, Verbündete und Argumente, die auch für andere Gruppen anschlussfähig sind.",
+      "Zugleich gilt eine wichtige Gerechtigkeitsregel: Laute Gruppen oder finanzstarke Akteure verschaffen sich leichter Gehör als stille Teile der Bevölkerung. Aktive Beteiligung möglichst vieler Bürgerinnen und Bürger stärkt deshalb nicht nur eigene Anliegen, sondern verhindert auch, dass Entscheidungen einseitig ausfallen."
+    ],
+    "takeaway": "Volkssouveränität lebt von Wahlen und vielfältigen Mitwirkungsformen dazwischen; jede Beteiligungsform hat spezifische Chancen auf Gehör und rechtliche Grenzen bei der Durchsetzung.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art17",
+      "gg-art20",
+      "bundestag-petitionen",
+      "wiki-volkssouveraenitaet",
+      "wiki-buergerinitiative"
+    ],
+    "figures": [
+      "mitwirkungsSpektrum"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet eine formelle Petition an den Bundestag (Art. 17 GG) von einer allgemeinen Online-Unterschriftensammlung auf einer privaten Plattform?",
+      "answer": "Eine formelle Petition muss vom Petitionsausschuss geprüft und beantwortet werden, während private Plattformen keine rechtliche Prüfpflicht auslösen.",
+      "wrong": [
+        "Eine formelle Petition führt automatisch dazu, dass ein Gesetz ohne Bundestagsbeschluss in Kraft tritt.",
+        "Private Plattformen dürfen bereits ab 100 Unterschriften Verfassungsartikel unmittelbar ändern."
+      ],
+      "explanation": "Art. 17 GG garantiert das Recht, Bitten und Beschwerden an Parlamente zu richten und eine sachliche Prüfung zu erhalten; Beschlüsse bleiben aber Aufgabe der Parlamente."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formen politischer Beteiligung nach Wirkung und Grenze einordnen",
+      "instruction": "Ordne die vier Beteiligungswege ihrer typischen Wirkungsweise im politischen System zu.",
+      "categories": [
+        "Verbindliche Entscheidung",
+        "Formelle Prüfpflicht des Parlaments",
+        "Öffentlicher Druck & Themensetzung"
+      ],
+      "entries": [
+        {
+          "text": "Teilnahme an einer allgemeinen Wahl zum Bundestag oder Stadtrat",
+          "target": 0,
+          "feedback": "Wahlen vergeben politische Mandate verbindlich auf Zeit und legen Mehrheiten fest."
+        },
+        {
+          "text": "Einreichung einer schriftlichen Eingabe beim Petitionsausschuss nach Art. 17 GG",
+          "target": 1,
+          "feedback": "Der Ausschuss muss das Anliegen beraten und begründet bescheiden."
+        },
+        {
+          "text": "Gründung einer örtlichen Bürgerinitiative gegen den Abriss eines Jugendtreffs",
+          "target": 2,
+          "feedback": "Bürgerinitiativen bündeln Betroffenheit und erzeugen Druck auf Entscheider, ersetzen aber keinen Ratsbeschluss."
+        },
+        {
+          "text": "Friedliche Kundgebung auf einem zentralen Platz nach Art. 8 GG",
+          "target": 2,
+          "feedback": "Demonstrationen bringen Sichtbarkeit und gesellschaftlichen Protest in die öffentliche Debatte."
+        }
+      ],
+      "conclusion": "Wer Beteiligungsformen klug kombiniert – etwa Öffentlichkeit schaffen und formelle Anträge einreichen –, erhöht seine politische Wirksamkeit deutlich."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei Möglichkeiten politischer Mitwirkung außerhalb von Wahlen und beschreibe für jede eine Chance und eine Grenze.",
+        "hints": [
+          "Wähle zum Beispiel Petition, Bürgerinitiative, Demonstration, Partei- oder Jugendratsarbeit.",
+          "Frage dich bei den Grenzen: Kann diese Form selbst ein Gesetz erlassen oder nur anstoßen?"
+        ],
+        "model": "Erstens kann man über eine Petition (Art. 17 GG) selbst als Jugendliche oder Jugendlicher ein Anliegen verbindlich prüfen lassen; Grenze ist, dass der Ausschuss nur empfehlen, aber kein Gesetz beschließen kann. Zweitens bündelt eine Bürgerinitiative schnell Engagement für ein konkretes Lokalprojekt; Grenze ist oft die fehlende Dauerhaftigkeit nach dem Einzelfall. Drittens macht eine Demonstration Probleme öffentlich sichtbar, benötigt aber politische Partner im Parlament oder Gemeinderat, um Änderungen durchzusetzen.",
+        "criteria": [
+          "Drei nicht-wahlbezogene Beteiligungsformen genannt",
+          "Jeweils konkrete Chance beschrieben",
+          "Jeweils rechtliche oder praktische Grenze aufgezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Gruppe von Schülerinnen und Schülern startet eine Umfrage auf einer privaten Social-Media-Plattform und wundert sich, dass der Stadtrat nicht sofort handelt. Erkläre die Ursache und schlage einen wirksameren Weg vor.",
+        "hints": [
+          "Erkläre den Unterschied zwischen privater Meinungsäußerung im Netz und institutionellen Verfahren.",
+          "Nenne konkrete nächste Schritte in Kommune oder Parlament."
+        ],
+        "model": "Eine Abstimmung auf einer privaten Plattform verpflichtet kein demokratisches Organ zum Handeln, weil weder Repräsentativität gesichert noch ein formelles Verfahren eröffnet ist. Um wirksam zu werden, sollte die Gruppe das Anliegen belegen, das Gespräch mit Jugendrat und Fraktionen im Stadtrat suchen, eine formelle Eingabe an die Gemeinde richten oder in Bayern gegebenenfalls gemeinsam mit Wahlberechtigten auf ein Bürgerbegehren hinarbeiten. Die Kombination aus öffentlicher Aufmerksamkeit und institutionellem Weg sichert echtes Gehör.",
+        "criteria": [
+          "Fehlende rechtliche Bindung privater Online-Umfragen erklärt",
+          "Rolle legitimierter Gremien (Stadtrat, Ausschuss) berücksichtigt",
+          "Konkreten, mehrstufigen Handlungsplan vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-pluralismus-medien-interessen",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Pluralistische Demokratie: Meinungs- und Interessenvielfalt",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "In einer freien Gesellschaft streiten viele Gruppen und Medien um den richtigen Weg. Warum ist diese Vielfalt kein Fehler des Systems, sondern das Kennzeichen einer pluralistischen Demokratie?",
+    "grundwissen": [
+      "Pluralismus",
+      "Gemeinwohl a posteriori",
+      "Organisierte Interessen",
+      "Massenmedien"
+    ],
+    "paragraphs": [
+      "In Deutschland leben Menschen mit sehr unterschiedlichen Berufen, Einkommen, Überzeugungen und Lebensentwürfen. Entsprechend gibt es kein von vornherein festgelegtes „Einheitsinteresse“ des Volkes. Eine pluralistische Demokratie erkennt genau diese Vielfalt als legitim an: Gewerkschaften und Arbeitgeberverbände, Umweltorganisationen, Mieterbünde, Sportverbände oder Kirchen dürfen ihre Anliegen offen vertreten.",
+      "Auch die Massenmedien spielen dafür eine Schlüsselrolle. Öffentlich-rechtliche Sender, private Rundfunkanbieter, überregionale Zeitungen, Lokalredaktionen und digitale Informationsangebote informieren Bürgerinnen und Bürger, ordnen politische Vorschläge ein und kontrollieren Regierungen sowie Parlamente als kritische Öffentlichkeit.",
+      "Damit aus widerstreitenden Interessen kein Dauerblockieren wird, braucht der Pluralismus Spielregeln: Alle Gruppen erkennen Verfassung und Grundrechte an, verzichten auf Gewalt und akzeptieren demokratische Mehrheitsentscheidungen sowie Kompromisse. Das Gemeinwohl steht dann nicht von oben fest, sondern entsteht als ausgehandeltes Ergebnis (a posteriori) im fairen Wettbewerb.",
+      "Allerdings gibt es auch Herausforderungen: Nicht jedes Interesse lässt sich gleich gut organisieren. Während große Wirtschafts- oder Berufsverbände oft über professionelle Büros verfügen, haben etwa Kinder, Pflegebedürftige oder künftige Generationen geringere Organisationsmacht – hier müssen Medien, Wissenschaft und Politik besonders genau hinsehen."
+    ],
+    "takeaway": "Pluralismus bedeutet legitimen Wettbewerb vielfältiger Interessen und freier Medien auf dem Boden des Grundgesetzes; Kompromisse formen daraus das Gemeinwohl.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-demokratie",
+      "bpb-medien",
+      "wiki-pluralismus"
+    ],
+    "figures": [
+      "pluralismusArena"
+    ],
+    "quiz": {
+      "question": "Wie entsteht in einer pluralistischen Demokratie das Gemeinwohl?",
+      "answer": "Es wird im offenen Wettbewerb verschiedener Interessen, Argumente und Medien durch Abwägung und Kompromisse immer wieder neu ausgehandelt.",
+      "wrong": [
+        "Es wird einmalig von einer unabhängigen Expertengruppe festgelegt, sodass Debatten überflüssig werden.",
+        "Es entspricht automatisch den Interessen der größten wirtschaftlichen Organisation."
+      ],
+      "explanation": "Im Pluralismus kennt niemand das Gemeinwohl vorab allein (a posteriori); es entsteht aus verfassungskonformem Streit, Kontrolle durch freie Medien und fairen Kompromissen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Akteure und Aufgaben in einer pluralistischen Öffentlichkeit",
+      "instruction": "Ordne vier konkrete Akteure ihren jeweiligen Aufgaben in der pluralistischen Demokratie zu.",
+      "categories": [
+        "Interessenbündelung",
+        "Kritische Information & Kontrolle",
+        "Verbindliche Gesetzgebung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Gewerkschaft verhandelt und wirbt öffentlich für höhere Ausbildungsvergütungen",
+          "target": 0,
+          "feedback": "Verbände bündeln Teilinteressen ihrer Mitglieder und bringen sie in Gesellschaft und Politik ein."
+        },
+        {
+          "text": "Eine Lokalzeitung deckt Missstände bei der Vergabe öffentlicher Bauaufträge auf",
+          "target": 1,
+          "feedback": "Unabhängige Medien erfüllen Informations- und Kontrollfunktionen gegenüber Politik und Verwaltung."
+        },
+        {
+          "text": "Ein Umweltverband legt eine Stellungnahme zum neuen Klimaschutzplan vor",
+          "target": 0,
+          "feedback": "NGOs und Verbände vertreten ideelle oder gesellschaftliche Anliegen gegenüber Politik und Öffentlichkeit."
+        },
+        {
+          "text": "Der Bundestag wägt verschiedene Eingaben ab und verabschiedet ein Gesetz",
+          "target": 2,
+          "feedback": "Nur demokratisch legitimierte Organe treffen verbindliche Entscheidungen für alle."
+        }
+      ],
+      "conclusion": "Vielfalt von Verbänden, Kontrolle durch freie Medien und verbindliche Abwägung im Parlament greifen im Pluralismus ineinander."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum Interessenkonflikte und Meinungsvielfalt in einer Demokratie normal und sogar nützlich sind, und nenne zwei Voraussetzungen dafür.",
+        "hints": [
+          "Gehe auf die verschiedenen Lebenslagen der Menschen ein.",
+          "Denke bei den Voraussetzungen an die Spielregeln des Grundgesetzes und die Bereitschaft zum Kompromiss."
+        ],
+        "model": "Weil Menschen unterschiedliche Bedürfnisse, Berufe und Werte haben, entstehen zwangsläufig Zielkonflikte – zum Beispiel zwischen Naturschutz und Wirtschaftswachstum. In einer pluralistischen Demokratie ist das nützlich, weil so Probleme früh sichtbar werden und bessere Lösungen gefunden werden können. Voraussetzungen dafür sind erstens die Anerkennung von Grundrechten und gewaltfreier Auseinandersetzung sowie zweitens die Bereitschaft zu Kompromiss und Minderheitenschutz.",
+        "criteria": [
+          "Legitimität unterschiedlicher Interessen aus vielfältigen Lebenslagen erklärt",
+          "Nutzen offener Debatten für Problemlösungen beschrieben",
+          "Zwei klare Voraussetzungen (Verfassungsbindung, Gewaltfreiheit/Kompromiss) genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche ein Thema – etwa den Ausbau eines Windparks – aus Sicht zweier Verbände und einer unabhängigen Redaktion. Zeige, warum nicht alle Interessen automatisch gleich laut Gehör finden.",
+        "hints": [
+          "Wähle etwa einen Energiewirtschafts- oder Klimaschutzverband auf der einen und einen Anwohner- oder Naturschutzverein auf der anderen Seite.",
+          "Erkläre Faktoren wie Finanzkraft, Mitgliederzahl und mediale Aufmerksamkeit."
+        ],
+        "model": "Ein Bundesverband für erneuerbare Energien betont Klimaziele und Versorgungssicherheit, während eine lokale Anwohnerinitiative Landschaftsschutz und Lärmgrenzen hervorhebt. Eine unabhängige Redaktion prüft Fakten zu Abstandsregeln und Strombedarf aus beiden Perspektiven. Trotz formaler Gleichheit haben gut finanzierte oder stark vernetzte Großverbände oft leichteren Zugang zu Fachanhörungen und Kampagnen als spontane Bürgerinitiativen oder weniger organisierte Gruppen wie Jugendliche. Deshalb ist journalistische Unabhängigkeit und politische Fairness beim Anhören besonders wichtig.",
+        "criteria": [
+          "Zwei gegenläufige Verbandspositionen und journalistische Rolle skizziert",
+          "Ungleiche Organisations- und Durchsetzungsmacht begründet",
+          "Folgerung für pluralistische Fairness formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-filterblasen-urteilsbildung",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Filterblasen durchschauen und differenziert urteilen",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "Algorithmen und der eigene Bekanntenkreis zeigen oft genau das, was zu bisherigen Ansichten passt. Wie erkennst du Filterblasen und gelangst zu einem eigenen, begründeten politischen Urteil?",
+    "grundwissen": [
+      "Filterblase",
+      "Echokammer",
+      "Sachurteil",
+      "Werturteil"
+    ],
+    "paragraphs": [
+      "Wer sich hauptsächlich über kurze Clips auf einer einzigen Video-Plattform oder innerhalb einer geschlossenen Chatgruppe informiert, landet schnell in einer Filterblase: Empfehlungsalgorithmen merken sich, welche Beiträge man lange ansieht oder teilt, und liefern immer mehr ähnliche Inhalte aus. Auch im analogen Umfeld entstehen sogenannte Echokammern, wenn man fast nur mit Gleichgesinnten spricht.",
+      "Die politische Folge liegt auf der Hand: Einseitige Feeds verstärken Zuspitzungen und Empörung, weil emotionale Beiträge mehr Klicks auslösen als abwägende Analysen. Wer nur eine Sichtweise hört, hält die eigene Position irgendwann für die einzig vernünftige und versteht Gegenargumente kaum noch.",
+      "Um aus Filterblasen auszubrechen, helfen gezielte Recherchestrategien: Erstens Quellen überprüfen (Wer steht hinter einem Beitrag, welche Belege nennt er?). Zweitens bewusst Qualitätsmedien und verschiedene politische Standpunkte gegenüberstellen. Drittens Primärquellen wie Gesetzestexte oder amtliche Statistiken heranziehen.",
+      "Für ein differenziertes eigenes Urteil trennst du anschließend zwei Schritte: Im Sachurteil klärst du überprüfbare Fakten, Ursachen und Folgen („Was ist belegt, was bewirkt Maßnahme X?“). Im Werturteil wägst du ab, welche Maßnahme anhand von Werten wie Gerechtigkeit, Freiheit oder Effizienz am besten überzeugt."
+    ],
+    "takeaway": "Filterblasen verengen den Blick durch algorithmische und soziale Auswahl; differenzierte Urteilsbildung prüft Quellen, sucht Gegenargumente und trennt Sach- von Werturteilen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-medien",
+      "wiki-filterblase"
+    ],
+    "figures": [
+      "filterblaseMechanismus"
+    ],
+    "lab": "filterblasenFeedLab",
+    "kriterien": {
+      "title": "Quellen- und Filterblasen-Check für politische Urteile",
+      "steps": [
+        "Urheber und Absicht prüfen: Wer veröffentlicht den Beitrag (Redaktion, Verband, anonymer Account) und welches Interesse verfolgt er?",
+        "Belege gegenprüfen: Werden Primärquellen, Studien oder Gesetze nachvollziehbar genannt?",
+        "Gegenperspektive aktiv suchen: Wie argumentieren seriöse Vertreter der anderen Position?",
+        "Sach- und Werturteil trennen: Welche Fakten sind gesichert, und welche Werte gewichte ich im eigenen Urteil?"
+      ]
+    },
+    "quiz": {
+      "question": "Wodurch verengt eine digitale Filterblase die politische Urteilsbildung besonders?",
+      "answer": "Algorithmen spielen bevorzugt Inhalte aus, die bisherige Klicks bestätigen, sodass Gegenargumente kaum noch sichtbar werden.",
+      "wrong": [
+        "Plattformen blenden grundsätzlich nur geprüfte Gesetzestexte ohne jede Meinung ein.",
+        "Filterblasen entstehen ausschließlich beim Lesen gedruckter Tageszeitungen mit mehreren Ressorts."
+      ],
+      "explanation": "Personalisierte Feeds optimieren auf Aufmerksamkeit und Verweildauer; dadurch dominieren oft einseitige und stark emotionale Beiträge statt ausgewogener Gegenpositionen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen in Sachurteile, Werturteile und ungeprüfte Behauptungen trennen",
+      "instruction": "Ordne vier typische Aussagen zu einem politischen Streitthema (z. B. Tempolimit oder Wahlalter) richtig zu.",
+      "categories": [
+        "Überprüfbares Sachurteil",
+        "Begründetes Werturteil",
+        "Ungeprüfte Behauptung / Zuspitzung"
+      ],
+      "entries": [
+        {
+          "text": "Laut Art. 38 Abs. 2 GG liegt das aktive Wahlalter bei Bundestagswahlen derzeit bei 18 Jahren.",
+          "target": 0,
+          "feedback": "Rechtslage und messbare Zahlen lassen sich anhand von Primärquellen eindeutig prüfen."
+        },
+        {
+          "text": "Wegen der stärkeren Beteiligung junger Menschen wiegt für mich das Ziel früher Partizipation schwerer als Sorgen vor geringerer Erfahrung.",
+          "target": 1,
+          "feedback": "Ein Werturteil wägt begründet verschiedene Werte und Folgen gegeneinander ab."
+        },
+        {
+          "text": "„Alle Politiker wollen doch ohnehin nur gegen junge Leute entscheiden – stand gerade in einem 20-Sekunden-Clip ohne Quelle!“",
+          "target": 2,
+          "feedback": "Pauschale Verallgemeinerungen ohne Beleg und Gegenperspektive sind typische Filterblasen-Zuspitzungen."
+        },
+        {
+          "text": "In mehreren Bundesländern dürfen Jugendliche ab 16 Jahren bereits an Kommunal- und Landtagswahlen teilnehmen.",
+          "target": 0,
+          "feedback": "Vergleichende Fakten über Wahlgesetze der Länder sind überprüfbare Sachaussagen."
+        }
+      ],
+      "conclusion": "Wer Sachfragen belegt, Zuspitzungen entlarvt und erst dann begründet wertet, schützt sich wirksam vor Manipulation."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, wie eine Filterblase in sozialen Medien entsteht, und nenne drei konkrete Schritte, mit denen du ihr bei der politischen Meinungsbildung entgegenwirken kannst.",
+        "hints": [
+          "Gehe auf Empfehlungsalgorithmen und persönliches Nutzungsverhalten ein.",
+          "Nutze die Punkte aus dem Quellen- und Filterblasen-Check."
+        ],
+        "model": "Eine Filterblase entsteht, weil Algorithmen Nutzungsverhalten auswerten und vorrangig Beiträge anzeigen, die bisherige Vorlieben bestätigen. Um dem entgegenzuwirken, prüfe ich erstens immer Urheber und Belege einer Behauptung, vergleiche zweitens mehrere unabhängige Qualitätsmedien mit unterschiedlichen Schwerpunkten und suche drittens gezielt nach sachlichen Gegenargumenten oder Primärquellen wie Parlamentsseiten.",
+        "criteria": [
+          "Algorithmischen und sozialen Mechanismus der Filterblase erklärt",
+          "Drei konkrete Gegenstrategien benannt",
+          "Zusammenhang zur eigenen Urteilsbildung nachvollziehbar dargestellt"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Debatte über das Wahlalter ab 16 Jahren kursiert ein viraler Beitrag, der nur eine einzige, dramatisch verkürzte Grafik zeigt. Entwickle anhand des Kriterienkatalogs ein eigenes, differenziertes Urteil (Sach- und Werturteil).",
+        "hints": [
+          "Prüfe zunächst kritisch, was an der Grafik zu hinterfragen wäre (Quelle, Maßstab, Kontext).",
+          "Wäge im Werturteil zentrale Argumente für und gegen Wahlalter 16 ab."
+        ],
+        "model": "Zunächst prüfe ich auf der Sachebene die Quelle, den Erhebungszeitraum und die Achsenbeschriftung der viralen Grafik und ziehe Daten zu Landtags- oder Kommunalwahlen ab 16 Jahren heran. Auf der Wertebene stehen sich zwei legitime Überlegungen gegenüber: Für das Wahlalter 16 spricht, dass Jugendliche bereits direkt von Bildungs-, Klima- und Sozialpolitik betroffen sind und politische Verantwortung früh einüben. Dagegen wird eingewandt, dass einige 16-Jährige noch weniger politische Erfahrung haben und Volljährigkeit sonst bei 18 Jahren liegt. Wägt man beides ab, spricht viel für eine Kombination aus politischer Bildung in der Schule und früherem Wahlrecht – entscheidend ist, dass jedes Urteil auf geprüften Daten statt auf viralen Clips beruht.",
+        "criteria": [
+          "Quellenkritische Prüfung der Grafik (Sachurteil) durchgeführt",
+          "Pro- und Contra-Argumente sachlich abgewogen",
+          "Eigenes, kriteriengeleitetes Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-interessengruppen-gemeinwohl",
+    "lb": 2,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 2 (SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Interessengruppen, Verbände und NGOs zwischen Partikularinteresse und Gemeinwohl",
+    "period": "LB 2 · Politische Verantwortung übernehmen (SWG)",
+    "intro": "Ob Gewerkschaften, Wirtschaftsverbände oder Umwelt-NGOs: Organisierte Interessengruppen bringen Fachwissen in die Politik ein – vertreten aber zunächst Teilinteressen.",
+    "grundwissen": [
+      "Interessengruppe / Verband",
+      "NGO (Nichtregierungsorganisation)",
+      "Lobbyismus",
+      "Lobbyregister"
+    ],
+    "paragraphs": [
+      "In einer komplexen Gesellschaft bündeln Verbände und Nichtregierungsorganisationen (NGOs) Anliegen vieler einzelner Bürgerinnen und Bürger oder Unternehmen. Man unterscheidet meist wirtschaftliche und soziale Interessengruppen (etwa Gewerkschaften, Arbeitgeber-, Bauern- oder Verbraucherverbände) von gemeinwohlorientierten oder ideellen Organisationen wie Umwelt-, Menschenrechts- oder Sozial-NGOs.",
+      "Verbände und NGOs nehmen über zwei Hauptwege Einfluss: Über Fachanhörungen im Bundestag und Gespräche mit Ministerien (klassischer Lobbyismus) liefern sie detaillierte Praxiserfahrungen für Gesetzesvorlagen. Über Kampagnen, Studien und Proteste mobilisieren sie öffentliche Aufmerksamkeit.",
+      "Hier entsteht ein typisches Spannungsfeld: Einerseits liefern Interessengruppen unverzichtbares Praxiswissen – niemand kennt Lieferketten, Pflegealltag oder Artenschutz vor Ort so genau wie Betroffene. Andererseits verfolgen Verbände zunächst Partikularinteressen ihrer Mitglieder oder Förderer, die mit dem Gemeinwohl oder den Interessen anderer Gruppen in Konflikt geraten können.",
+      "Deshalb sind Transparenzregeln entscheidend. Seit 2022 gibt es beim Deutschen Bundestag ein gesetzliches Lobbyregister, in dem Interessenvertreter ihre Auftraggeber, Themenfelder und Ausgaben offenlegen müssen. So können Abgeordnete und Öffentlichkeit erkennen, wer hinter einem Vorschlag steht."
+    ],
+    "takeaway": "Verbände und NGOs bündeln Anliegen und liefern Fachwissen, verfolgen aber Teilinteressen; Transparenz wie das Lobbyregister hilft bei der Einordnung im Blick auf das Gemeinwohl.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art9",
+      "lobbyregister",
+      "wiki-interessenverband",
+      "wiki-lobbyismus"
+    ],
+    "figures": [
+      "interessenGruppenFeld"
+    ],
+    "lab": "lobbyEinflussLab",
+    "quiz": {
+      "question": "Worin liegt die wichtigste Aufgabe des gesetzlichen Lobbyregisters beim Deutschen Bundestag?",
+      "answer": "Es macht öffentlich nachvollziehbar, welche Interessenvertreter in wessen Auftrag und zu welchen Themen Einfluss auf Parlament und Regierung suchen.",
+      "wrong": [
+        "Es verbietet Verbänden und NGOs grundsätzlich jede Stellungnahme zu geplanten Bundesgesetzen.",
+        "Es überträgt ausgewählten Verbänden ein eigenes Stimmrecht neben den Abgeordneten im Bundestag."
+      ],
+      "explanation": "Interessenvertretung ist durch Art. 9 und Art. 5 GG legitim; das Lobbyregister schafft Transparenz über Akteure, Themen und finanzielle Ressourcen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Typen und Strategien von Interessengruppen unterscheiden",
+      "instruction": "Ordne vier konkrete Akteure und Aktivitäten der passenden Gruppe zu.",
+      "categories": [
+        "Wirtschafts- & Arbeitnehmerverband",
+        "Ideelle Organisation / NGO",
+        "Transparenz- & Kontrollinstrument"
+      ],
+      "entries": [
+        {
+          "text": "Arbeitgeberverband legt Berechnungen zu Lohnnebenkosten und Wettbewerbsfähigkeit vor",
+          "target": 0,
+          "feedback": "Wirtschafts- und Arbeitgeberverbände vertreten materielle und branchenbezogene Interessen ihrer Mitglieder."
+        },
+        {
+          "text": "Umweltschutz-NGO veröffentlicht Messdaten und fordert strengere Grenzwerte für Gewässer",
+          "target": 1,
+          "feedback": "NGOs organisieren bürgerschaftliches Engagement häufig rund um Umwelt-, Menschenrechts- oder Verbraucherschutzziele."
+        },
+        {
+          "text": "Pflichteintrag eines Verbandsbüros über Auftraggeber und Beratungsfelder auf der Bundestagsseite",
+          "target": 2,
+          "feedback": "Das Lobbyregister beim Bundestag sorgt für öffentliche Kontrolle von Interessenvertretung."
+        },
+        {
+          "text": "Gewerkschaft schlägt Verbesserungen beim Arbeitsschutz für Auszubildende vor",
+          "target": 0,
+          "feedback": "Gewerkschaften bündeln soziale und wirtschaftliche Interessen von Beschäftigten und Auszubildenden."
+        }
+      ],
+      "conclusion": "Interessengruppen sind legitim – entscheidend ist, Partikularinteressen offen sichtbar zu machen und im Parlament abzuwägen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei Vorteile und zwei Risiken des Einflusses von Interessengruppen und NGOs auf politische Entscheidungen.",
+        "hints": [
+          "Denke bei den Vorteilen an Sachverstand aus der Praxis und die Bündelung von Bürgerinteressen.",
+          "Denke bei den Risiken an ungleiche Finanzkraft und verdeckten Druck."
+        ],
+        "model": "Zu den Vorteilen gehört erstens, dass Verbände und NGOs wichtiges Fachwissen aus Wirtschaft, Umwelt oder Sozialarbeit in Gesetzgebungsverfahren einbringen; zweitens ermöglichen sie Bürgerinnen und Bürgern gemeinsame Sichtbarkeit. Zu den Risiken zählt erstens, dass finanzstarke Gruppen über mehr Personal für Anhörungen und Kampagnen verfügen als schwächer organisierte Gruppen. Zweitens kann intransparenter Lobbyismus dazu führen, dass Partikularinteressen auf Kosten des Gemeinwohls übergewichtet werden.",
+        "criteria": [
+          "Zwei sachliche Vorteile benannt",
+          "Zwei Risiken (Ressourcenungleichheit, Intransparenz/Partikularinteresse) erklärt",
+          "Bezug zum Gemeinwohl erkennbar"
+        ]
+      },
+      "2": {
+        "prompt": "Ein großes Chemieunternehmen und eine Umweltschutz-NGO legen dem Bundestag gegensätzliche Gutachten zu einem neuen Gesetz vor. Wie sollten Abgeordnete und Öffentlichkeit damit umgehen?",
+        "hints": [
+          "Beziehe Transparenzpflichten (Lobbyregister) und Gegenprüfung durch unabhängige Wissenschaft ein.",
+          "Erkläre, warum Abgeordnete zwischen beiden Interessen das Gemeinwohl suchen müssen."
+        ],
+        "model": "Weder Abgeordnete noch Öffentlichkeit dürfen eines der beiden Gutachten ungeprüft übernehmen. Im ersten Schritt zeigt das Lobbyregister, wer jeweils hinter Auftrag und Finanzierung steht. Im zweiten Schritt holen Parlamentsausschüsse unabhängige wissenschaftliche Einschätzungen ein und hören neben Industrie und Umwelt-NGO auch Beschäftigte und Verbraucher. Erst auf dieser breiten Basis entscheiden die gewählten Abgeordneten über einen tragfähigen Kompromiss zwischen Umweltschutz, Arbeitsplätzen und Wettbewerbsfähigkeit.",
+        "criteria": [
+          "Umgang mit Interessengebundenheit und Transparenz erklärt",
+          "Rolle unabhängiger Expertise und breiter Anhörung beschrieben",
+          "Parlamentarische Gemeinwohlentscheidung begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-parteien-vs-interessenverbaende",
+    "lb": 2,
+    "tracks": ["swg"],
+    "lehrplan": "PuG10 LB 2 (SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Parteien und Interessengruppen im Vergleich",
+    "period": "LB 2 · Politische Verantwortung übernehmen (SWG)",
+    "intro": "Sowohl Parteien als auch Verbände und Bürgerinitiativen wollen Politik beeinflussen – rechtlich und funktional spielen Parteien im Verfassungssystem aber eine eigene Rolle.",
+    "grundwissen": [
+      "Parteienprivileg (Art. 21 GG)",
+      "Parteiengesetz (§ 2 PartG)",
+      "Programmatik",
+      "Mandatserwerb"
+    ],
+    "paragraphs": [
+      "Auf den ersten Blick arbeiten Parteien und Interessengruppen ähnlich: Beide werben in Medien um Zustimmung, entwickeln politische Forderungen und sprechen mit Abgeordneten. Dennoch trennt das Grundgesetz beide Typen klar. Während Verbände und Initiativen unter die allgemeine Vereinigungsfreiheit des Art. 9 GG fallen, widmet Art. 21 GG politischen Parteien einen eigenen Verfassungsartikel.",
+      "Der entscheidende Unterschied liegt im Ziel und in der Breite des Anspruchs: Interessengruppen konzentrieren sich meist auf einen einzelnen Themenbereich oder eine Berufsgruppe – etwa Mieterschutz, Klima oder Mittelstand. Sie wollen Entscheidungen beeinflussen, aber selbst keine Regierung stellen.",
+      "Politische Parteien hingegen müssen nach § 2 des Parteiengesetzes auf die politische Willensbildung Einfluss nehmen und an der Vertretung des Volkes im Bundestag oder in einem Landtag mitwirken wollen. Sie stellen Kandidatinnen und Kandidaten zu Wahlen auf, entwickeln Gesamtprogramme für alle Politikfelder – von Steuern über Schule bis zur Außenpolitik – und übernehmen nach Wahlerfolgen Regierungsverantwortung.",
+      "Weil Parteien somit als zentrale Scharniere zwischen Bürgerschaft und Staatsorganen dienen, unterliegen sie strengeren Regeln als Vereine: Ihre innere Ordnung muss demokratischen Grundsätzen entsprechen, und über Herkunft und Verwendung ihrer Finanzen müssen sie öffentlich Rechenschaft ablegen (Art. 21 Abs. 1 GG)."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 21 Abs. 1",
+      "quote": "Die Parteien wirken bei der politischen Willensbildung des Volkes mit. Ihre Gründung ist frei. Ihre innere Ordnung muß demokratischen Grundsätzen entsprechen. Sie müssen über die Herkunft und Verwendung ihrer Mittel sowie über ihr Vermögen öffentlich Rechenschaft geben.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Anders als spezialisierte Interessengruppen entwickeln Parteien umfassende Gesamtprogramme, treten mit Kandidaturen bei Wahlen an und unterliegen den demokratischen Pflichten aus Art. 21 GG.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art21",
+      "gg-art9",
+      "partg",
+      "bpb-parteien"
+    ],
+    "figures": [
+      "parteienVsVerbaende"
+    ],
+    "quiz": {
+      "question": "Woran unterscheidet § 2 PartG in Verbindung mit Art. 21 GG eine politische Partei am klarsten von einem Interessenverband?",
+      "answer": "Eine Partei stellt sich mit eigenen Kandidierenden dauerhaft Wahlen zum Bundestag oder einem Landtag, um direkt Mandate und Verantwortung zu übernehmen.",
+      "wrong": [
+        "Ein Interessenverband darf nach Art. 9 GG keine öffentlichen Stellungnahmen zu Gesetzen abgeben.",
+        "Nur Verbände dürfen Spenden entgegennehmen, während Parteien vollständig ohne Mitglieder arbeiten."
+      ],
+      "explanation": "Während Verbände Einfluss von außen auf ausgewählte Themen suchen, zielen Parteien auf parlamentarische Vertretung über Wahlen und ein breites Gesamtprogramm."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale von Parteien und Interessengruppen vergleichen",
+      "instruction": "Ordne die fünf Merkmale entweder politischen Parteien oder organisierten Interessengruppen zu.",
+      "categories": [
+        "Politische Parteien (Art. 21 GG)",
+        "Interessengruppen & NGOs (Art. 9 GG)"
+      ],
+      "entries": [
+        {
+          "text": "Aufstellung von Direktkandidierenden und Landeslisten für den Deutschen Bundestag",
+          "target": 0,
+          "feedback": "Mandatserwerb über Parlamentswahlen ist das wesentliche Merkmal politischer Parteien."
+        },
+        {
+          "text": "Gezielte Bündelung eines Teilinteresses, etwa Fahrgastrechte im Bahnverkehr",
+          "target": 1,
+          "feedback": "Spezialisierte Interessenbündelung ohne eigenes Wahlantreten kennzeichnet Verbände."
+        },
+        {
+          "text": "Verfassungsrechtliche Pflicht zur öffentlichen Rechenschaft über Vermögen und Spendenherkunft",
+          "target": 0,
+          "feedback": "Art. 21 Abs. 1 Satz 4 GG verpflichtet Parteien zu strenger Finanztransparenz."
+        },
+        {
+          "text": "Ausarbeitung eines Wahlprogramms, das von Bildung bis Außenpolitik alle Politikfelder abdeckt",
+          "target": 0,
+          "feedback": "Parteien müssen verschiedene Interessen bereits im Vorfeld zu einem Gesamtprogramm ausgleichen."
+        },
+        {
+          "text": "Beeinflussung von Politik durch Fachanhörungen und Kampagnen ohne eigene Regierungskandidatur",
+          "target": 1,
+          "feedback": "Verbände wirken auf Parlament, Regierung und Öffentlichkeit ein, ohne selbst zu regieren."
+        }
+      ],
+      "conclusion": "Beide Organisationstypen ergänzen sich, erfüllen aber im demokratischen System klar getrennte Aufgaben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche politische Parteien und Interessenverbände anhand von drei Kriterien: Themenspektrum, Rolle bei Wahlen und verfassungsrechtliche Pflichten.",
+        "hints": [
+          "Nutze Art. 21 GG und § 2 PartG für Parteien sowie Art. 9 GG für Verbände.",
+          "Arbeite die Unterschiede klar als Gegenüberstellung heraus."
+        ],
+        "model": "Beim Themenspektrum vertreten Verbände meist ein spezialisiertes Teilinteresse, während Parteien ein Gesamtprogramm über alle Politikbereiche erarbeiten. Bei Wahlen stellen nur Parteien dauerhaft Kandidaturen für Parlamente auf und streben Regierungsverantwortung an; Verbände werben von außen für ihre Ziele. Verfassungsrechtlich gelten für Parteien nach Art. 21 GG besondere Pflichten zu innerparteilicher Demokratie und öffentlicher Rechenschaft über ihre Finanzen.",
+        "criteria": [
+          "Themenspektrum (Teilinteresse vs. Gesamtprogramm) verglichen",
+          "Verhältnis zu Wahlen und Mandaten klar herausgearbeitet",
+          "Unterschiedliche verfassungsrechtliche Vorgaben (Art. 21 vs. Art. 9 GG) benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine starke Umweltbewegung überlegt, ob sie lieber als NGO aktiv bleibt oder eine eigene Partei gründet. Beurteile Chancen und Anforderungen beider Wege.",
+        "hints": [
+          "Prüfe, was eine NGO bei Fachthemen schlagkräftig macht (Unabhängigkeit, Zuspitzung).",
+          "Prüfe, was bei einer Partei zusätzlich nötig wird (Gesamtprogramm, Koalitions- und Kompromisszwang, Hürden bei Wahlen)."
+        ],
+        "model": "Als NGO kann die Bewegung sich ungeteilt auf Umweltfragen konzentrieren, mit allen demokratischen Parteien zusammenarbeiten und klare Maximalforderungen ohne Rücksicht auf andere Ressorts erheben. Gründet sie dagegen eine Partei, gewinnt sie die Chance auf eigene Sitze im Parlament und direkte Gesetzgebungsmacht. Zugleich muss sie dann nach Art. 21 GG demokratische Strukturen aufbauen, zu Wirtschaft, Soziales und Außenpolitik Position beziehen und bei Wahlen Mehrheits- oder Sperrklauselhürden überwinden. Oft bleibt für Ein-Themen-Bewegungen der Weg als schlagkräftige NGO wirksamer, solange bestehende Parteien das Thema aufgreifen.",
+        "criteria": [
+          "Stärken der NGO-Rolle (Fokussierung, Druck auf alle Parteien) benannt",
+          "Chancen und Zusatzanforderungen einer Parteigründung realistisch analysiert",
+          "Begründetes strategisches Abwägungsurteil gefällt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-parteien-funktionen-spektrum",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Funktionen der Parteien und Wandel des Parteienspektrums",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "Kaum ein demokratischer Staat funktioniert ohne Parteien – gleichzeitig verändern sinkende Mitgliederzahlen, digitale Kommunikation und mehr Parteien im Parlament ihre Rolle deutlich.",
+    "grundwissen": [
+      "Parteiensystem",
+      "Artikulationsfunktion",
+      "Rekrutierungsfunktion",
+      "Fragmentierung"
+    ],
+    "paragraphs": [
+      "Politische Parteien erfüllen in einer Demokratie fünf zentrale Aufgaben: Erstens bündeln und formulieren sie Interessen aus der Bevölkerung (Artikulations- und Aggregationsfunktion). Zweitens entwickeln sie zusammenhängende Programme für verschiedene Konfliktfelder (Programmfunktion). Drittens wählen sie geeignete Bewerberinnen und Bewerber für Parlamente und Ämter aus (Rekrutierungsfunktion).",
+      "Viertens organisieren sie nach Wahlen handlungsfähige Regierungen oder eine sichtbare parlamentarische Opposition (Regierungs- und Kontrollfunktion), und fünftens verbinden sie Bürgerinnen und Bürger mit den staatlichen Institutionen (Vermittlungs- und Mobilisierungsfunktion).",
+      "Dieses Parteiensystem hat sich in Deutschland über Jahrzehnte stark gewandelt: Während in den 1960er- und 1970er-Jahren drei Fraktionen den Bundestag prägten und zwei große Volksparteien oft weit über zwei Drittel der Stimmen bündelten, ist das Spektrum heute deutlich vielfältiger und stärker aufgefächert (fragmentiert). Damit wächst für Wählerinnen und Wähler die Auswahl, zugleich wird die Bildung stabiler Regierungskoalitionen – etwa in Dreierbündnissen – oft anspruchsvoller.",
+      "Hinzu kommt der mediale Wandel: Da viele Parteien im Vergleich zu früher weniger feste Mitglieder und Ortsvereine haben und Politik stark über digitale Kanäle und kurze Clips läuft, konkurrieren programmatische Sacharbeit und zugespitzte Personalisierung täglich miteinander."
+    ],
+    "takeaway": "Parteien bündeln Interessen, stellen Personal und bilden Regierungen; ein vielfältigeres Parteienspektrum und digitale Medien verändern heute sowohl die Mobilisierung als auch die Koalitionsbildung.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art21",
+      "partg",
+      "bpb-parteien",
+      "wiki-partei"
+    ],
+    "figures": [
+      "parteienFunktionen"
+    ],
+    "quiz": {
+      "question": "Welche Folge hat eine stärkere Auffächerung (Pluralisierung) des Parteienspektrums für den Bundestag typischerweise?",
+      "answer": "Wähler finden genauere Angebotsprofile, doch die Bildung stabiler Regierungskoalitionen erfordert häufig mehrere Partner und schwierige Kompromisse.",
+      "wrong": [
+        "Jede im Parlament vertretene Partei regiert ab diesem Zeitpunkt ohne Koalitionsvertrag allein.",
+        "Die Parteien verlieren das Recht, Kandidatinnen und Kandidaten für Bundestagswahlen aufzustellen."
+      ],
+      "explanation": "Mehr Fraktionen spiegeln vielfältigere Strömungen wider, verkleinern aber den Stimmenanteil einzelner Parteien, sodass häufiger Bündnisse aus drei Parteien nötig werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kernfunktionen politischer Parteien im Alltag erkennen",
+      "instruction": "Ordne vier konkrete Tätigkeiten einer Partei der jeweils passenden Funktion im politischen System zu.",
+      "categories": [
+        "Interessenbündelung & Programm",
+        "Personalrekrutierung",
+        "Regierungsbildung & Kontrolle",
+        "Vermittlung & Mobilisierung"
+      ],
+      "entries": [
+        {
+          "text": "Auf einem Bundesparteitag wird nach langer Debatte ein gemeinsamer Antrag zu Rente, Klima und Steuern beschlossen.",
+          "target": 0,
+          "feedback": "Parteitage verdichten unterschiedliche Vorstellungen aus den Landesverbänden zu einem Gesamtprogramm."
+        },
+        {
+          "text": "Eine Mitgliederversammlung im Wahlkreis wählt die Direktkandidatin für die nächste Bundestagswahl.",
+          "target": 1,
+          "feedback": "Durch demokratische Aufstellungsversammlungen sichern Parteien die Personalauswahl für Parlamente."
+        },
+        {
+          "text": "Drei Fraktionen verhandeln einen Koalitionsvertrag, während kleinere Fraktionen als Opposition Alternativen einbringen.",
+          "target": 2,
+          "feedback": "Mehrheiten tragen die Regierung, Oppositionsfraktionen übernehmen öffentliche Kontrolle."
+        },
+        {
+          "text": "Eine Partei lädt zur offenen Bürgerdiskussion ein und erklärt ihre Positionen in Erklärvideos.",
+          "target": 3,
+          "feedback": "So vermitteln Parteien politische Konzepte in die Gesellschaft hinein und mobilisieren Unterstützung."
+        }
+      ],
+      "conclusion": "Ohne diese vier ineinandergreifenden Funktionen bliebe ein Parlament aus Hunderten Einzelabgeordneten kaum handlungsfähig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe vier zentrale Funktionen politischer Parteien und erkläre, warum sie gerade in einer modernen Demokratie mit Millionen Wahlberechtigten unverzichtbar sind.",
+        "hints": [
+          "Nutze die Stichworte Interessenbündelung, Programmbildung, Personalauswahl und Regierungsbildung.",
+          "Überlege, was ohne Parteien auf einem Stimmzettel passieren würde."
+        ],
+        "model": "Parteien bündeln erstens vielfältige Einzelwünsche zu handhabbaren politischen Konzepten (Artikulation und Aggregation). Zweitens erarbeiten sie Gesamtprogramme, an denen sich Wählerinnen und Wähler orientieren können. Drittens wählen sie in demokratischen Versammlungen geeignetes Personal für Mandate aus (Rekrutierung), und viertens organisieren sie stabile Parlamentsmehrheiten oder eine schlagkräftige Opposition. In einem Staat mit Millionen Wahlberechtigten gäbe es ohne Parteien keine verlässlichen Mehrheiten und keine klare Verantwortung.",
+        "criteria": [
+          "Vier Funktionen korrekt benannt und erklärt",
+          "Bedeutung für Orientierung und Handlungsfähigkeit begründet",
+          "Fachsprache sicher verwendet"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere die Chancen und Probleme, die durch soziale Medien und eine größere Zahl von Parteien für die Arbeit von Parteien heute entstehen.",
+        "hints": [
+          "Nenne beim medialen Wandel etwa direkte Ansprache junger Zielgruppen gegen die Gefahr von Verkürzung und Personalisierung.",
+          "Beziehe beim Parteienspektrum Abbildungsvielfalt und schwierigere Koalitionsbildung ein."
+        ],
+        "model": "Digitale Kanäle ermöglichen es Parteien, schnell und ohne Umweg junge Wählergruppen zu erreichen und mit wenig Geld Ideen zu verbreiten. Gleichzeitig begünstigen kurze Formate Polarisierung, schnelle Empörung und eine Fixierung auf Spitzenpersonen statt auf mühsame Sacharbeit. Ähnlich zwiespältig wirkt das breitere Parteienspektrum: Wähler finden passgenauere Positionen, doch Zersplitterung erschwert verlässliche Koalitionen und macht Kompromisse schwerer erklärbar. Gute Parteiarbeit verbindet daher moderne Kommunikation mit innerparteilicher Sachdebatte.",
+        "criteria": [
+          "Auswirkungen des medialen Wandels (Chance und Risiko) analysiert",
+          "Folgen des aufgefächerten Parteienspektrums präzise erklärt",
+          "Abgewogenes eigenes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-wahlen-funktionen-bedeutung",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Funktionen demokratischer Wahlen und Bedeutung der Wahlteilnahme",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "Warum zählt eine einzelne Stimme unter Dutzenden Millionen überhaupt? Erst der Blick auf die Funktionen demokratischer Wahlen erklärt, was bei niedriger Wahlbeteiligung auf dem Spiel steht.",
+    "grundwissen": [
+      "Legitimationsfunktion",
+      "Kontrollfunktion",
+      "Repräsentationsfunktion",
+      "Wahlbeteiligung"
+    ],
+    "paragraphs": [
+      "Wahlen sind das zentrale Instrument demokratischer Selbstbestimmung, doch demokratische Wahlen leisten weit mehr als nur eine Personalauswahl. Im Politikunterricht unterscheidet man vier Hauptfunktionen: Erstens verleihen Wahlen dem Parlament und der künftigen Regierung demokratische Legitimation auf Zeit. Zweitens sorgen sie für Repräsentation, indem gesellschaftliche Ansichten im Parlament vertreten sind.",
+      "Drittens sichern Wahlen Kontrolle und friedlichen Machtwechsel: Wer eine Wahlperiode lang schlecht regiert oder Versprechen verfehlt, kann am nächsten Wahltag ohne Gewalt abgewählt werden. Viertens fördern Wahlen Integration, indem Wahlkämpfe konkurrierende Lager zum Wettbewerb um breite Mehrheiten zwingen.",
+      "Gerade für junge Menschen taucht oft die Frage auf, ob die eigene Stimme angesichts von über 60 Millionen Wahlberechtigten überhaupt einen Unterschied macht. Rechtlich zählt jede gültige Stimme im Verhältnis genauso viel wie jede andere. Politisch zeigen Wahlen außerdem auf zweifache Weise Wirkung: Nicht nur knappe Mehrheiten entscheiden, sondern auch der Anteil jeder Gruppe an der Wahlbeteiligung.",
+      "Wenn ganze Alters- oder Einkommensgruppen überdurchschnittlich häufig zu Hause bleiben, verlieren ihre Themen – etwa Bildungsinvestitionen, bezahlbares Wohnen oder Jugendförderung – leicht an Gewicht in den Wahlprogrammen. Wer wählt, zwingt Parteien also, die eigene Lebenslage ernst zu nehmen."
+    ],
+    "takeaway": "Demokratische Wahlen sichern Legitimation, Repräsentation, Kontrolle und friedlichen Machtwechsel; hohe und breite Wahlbeteiligung schützt vor einseitiger politischer Berücksichtigung.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-wahlen",
+      "bpb-demokratie",
+      "gg-art20"
+    ],
+    "figures": [
+      "wahlFunktionenRad"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet eine demokratische Wahl grundlegend von Scheinwahlen in einer Diktatur?",
+      "answer": "Es gibt echten Wettbewerb verschiedener Programme und echte Chancen auf einen friedlichen Machtwechsel ohne Druck oder Manipulation.",
+      "wrong": [
+        "Bei einer demokratischen Wahl liegt die Beteiligung stets bei über neunzig Prozent und das Ergebnis steht vorab fest.",
+        "In einer Demokratie dürfen ausschließlich amtierende Abgeordnete ohne Gegenkandidaten antreten."
+      ],
+      "explanation": "Scheinwahlen bestätigen nur die bestehende Führung; demokratische Wahlen brauchen Auswahl, Chancengleichheit, Kontrolle und offene Ergebnisse."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vier Wahlfunktionen konkreten Wirkungen zuordnen",
+      "instruction": "Ordne vier Aussagen aus dem Wahlalltag den passenden Funktionen demokratischer Wahlen zu.",
+      "categories": [
+        "Legitimation",
+        "Repräsentation",
+        "Kontrolle & Machtwechsel",
+        "Integration"
+      ],
+      "entries": [
+        {
+          "text": "Durch die Stimmabgabe erhalten die gewählten Abgeordneten das Recht, für vier Jahre verbindliche Gesetze zu beschließen.",
+          "target": 0,
+          "feedback": "Demokratische Herrschaft braucht regelmäßige Zustimmung durch die Bürgerschaft auf Zeit."
+        },
+        {
+          "text": "Unterschiedliche soziale Gruppen und politische Richtungen ziehen entsprechend der Stimmenanteile in den Bundestag ein.",
+          "target": 1,
+          "feedback": "Das Parlament bildet die Vielfalt politischer Überzeugungen der Bevölkerung ab."
+        },
+        {
+          "text": "Eine unzufriedene Wählerschaft entzieht den bisherigen Regierungsparteien die Mehrheit und ermöglicht eine neue Koalition.",
+          "target": 2,
+          "feedback": "Abwählbarkeit zwingt Regierende zu Rechenschaft und ermöglicht gewaltfreien Machtwechsel."
+        },
+        {
+          "text": "Im Wahlkampf bündeln Parteien vielfältige Anliegen, um Wählerinnen und Wähler über Milieugrenzen hinweg einzubinden.",
+          "target": 3,
+          "feedback": "Wettbewerb um Mehrheiten wirkt gesellschaftlich integrierend, weil er Kompromisse belohnt."
+        }
+      ],
+      "conclusion": "Jede Stimmabgabe stärkt alle vier Funktionen zugleich und hält die Demokratie rechenschaftspflichtig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Funktionen demokratischer Wahlen (Legitimation, Repräsentation, Kontrolle) und begründe, warum der Verzicht vieler junger Wähler auf den Wahlakt Folgen für politische Entscheidungen haben kann.",
+        "hints": [
+          "Definiere kurz jede der drei Funktionen.",
+          "Überlege, auf welche Altersgruppen Parteien bei knappem Haushaltsgeld besonders achten."
+        ],
+        "model": "Wahlen verleihen dem Parlament erstens demokratische Legitimation auf Zeit, sorgen zweitens für die Repräsentation verschiedener Gruppen und ermöglichen drittens Kontrolle sowie friedlichen Machtwechsel bei Unzufriedenheit. Wenn besonders viele junge Erwachsene nicht wählen gehen, richten Parteien ihre Programme und Haushaltsprioritäten stärker an den verlässlicher wählenden älteren Generationen aus – etwa bei Renten- statt bei Bildungs- oder Jugendthemen.",
+        "criteria": [
+          "Drei Wahlfunktionen zutreffend erklärt",
+          "Folgen sozial oder altersmäßig ungleicher Wahlbeteiligung aufgezeigt",
+          "Bedeutung der Wahlteilnahme schlüssig begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Mitschülerin sagt: „Wenn mir keine Partei komplett gefällt, bleibe ich einfach zu Hause – das ist auch ein Protest.“ Beurteile diese Haltung kritisch.",
+        "hints": [
+          "Erkenne nachvollziehbare Gründe für Unzufriedenheit an.",
+          "Prüfe rechnerisch und politisch, wie Nichtwählen auf die Sitzverteilung im Bundestag wirkt."
+        ],
+        "model": "Dass keine Partei zu allen eigenen Wünschen passt, ist in einer pluralistischen Demokratie normal – Parteiprogramme sind immer Kompromisse. Rechnerisch stärkt Nichtwählen jedoch nicht einen stillen Protest, sondern erhöht den relativen Anteil aller übrigen abgegebenen Stimmen, also auch von Parteien, die man besonders ablehnt. Wer bewusst wählen will, findet über Wahlprogramme, Kandidatenvorstellungen oder kleinere Parteien meist zumindest das Programm mit der größten Schnittmenge – und bleibt zudem durch direktes Engagement zwischen den Wahlen hörbar.",
+        "criteria": [
+          "Anlass für Unzufriedenheit sachlich gewürdigt",
+          "Auswirkung des Nichtwählens auf das Wahlergebnis korrekt erklärt",
+          "Überzeugende Alternative und begründetes Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-bundestagswahl-system",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Wahlrechtsgrundsätze (Art. 38 GG) und System der Bundestagswahl",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "Erststimme, Zweitstimme, Fünf-Prozent-Klausel und 630 Sitze: Das Wahlsystem entscheidet darüber, wie aus Millionen Stimmzetteln ein arbeitsfähiges Parlament entsteht.",
+    "grundwissen": [
+      "Wahlrechtsgrundsätze (Art. 38 GG)",
+      "Personalisierte Verhältniswahl",
+      "Zweitstimmendeckung",
+      "Fünf-Prozent-Sperrklausel"
+    ],
+    "paragraphs": [
+      "Artikel 38 Absatz 1 des Grundgesetzes schreibt fünf unverzichtbare Wahlrechtsgrundsätze vor: Wahlen müssen allgemein (alle Volljährigen grundsätzlich wahlberechtigt), unmittelbar (ohne Wahlmänner), frei (ohne Zwang), gleich (jede Stimme zählt rechtlich gleich) und geheim (unbeobachtet) sein.",
+      "Das Wahlsystem des Deutschen Bundestages ist eine personalisierte Verhältniswahl. Jede wahlberechtigte Person hat zwei Stimmen: Mit der Erststimme wird im Wahlkreis eine Person gewählt (Mehrheitswahl vor Ort), mit der Zweitstimme die Landesliste einer Partei (Verhältniswahl). Die Zweitstimme ist die maßgebliche Stimme, denn sie bestimmt die Gesamtzahl der Sitze jeder Partei im 630 Abgeordnete umfassenden Bundestag.",
+      "Seit der Reform für die Bundestagswahl 2025 gilt die sogenannte Zweitstimmendeckung: Gewinnt eine Partei in einem Bundesland mehr Wahlkreise per Erststimme, als ihr nach Zweitstimmen Sitze zustehen, entstehen keine zusätzlichen Überhang- und Ausgleichsmandate mehr. Vielmehr erhalten nur die stimmenstärksten Wahlkreissiegerinnen und -sieger bis zur jeweiligen Zweitstimmen-Obergrenze ein Mandat. So bleibt die Größe des Bundestages fest auf 630 Sitze begrenzt.",
+      "Um eine Zersplitterung des Parlaments zu vermeiden, berücksichtigt die Sitzverteilung grundsätzlich nur Parteien mit mindestens fünf Prozent der Zweitstimmen (Sperrklausel). Ausnahmen gelten nach Gesetz und Rechtsprechung des Bundesverfassungsgerichts für Parteien nationaler Minderheiten sowie über die Grundmandatsklausel, wenn eine Partei mindestens drei Wahlkreise direkt gewinnt. Zwischen den Zielen gerechter Repräsentation und stabiler Mehrheitsfähigkeit entsteht dabei ein klassischer Zielkonflikt."
+    ],
+    "sourceExcerpt": {
+      "label": "Grundgesetz · Art. 38 Abs. 1 Satz 1",
+      "quote": "Die Abgeordneten des Deutschen Bundestages werden in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland (1949)"
+    },
+    "takeaway": "Art. 38 GG sichert fünf Wahlrechtsgrundsätze; in der personalisierten Verhältniswahl mit Zweitstimmendeckung (630 Sitze) entscheidet die Zweitstimme über die Kräfteverhältnisse.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art38",
+      "bwahlg",
+      "bundeswahlleiterin",
+      "bpb-bundestagswahl",
+      "wiki-wahlrechtsgrundsaetze",
+      "wiki-bundestagswahlrecht"
+    ],
+    "figures": [
+      "bundestagswahlSystem"
+    ],
+    "lab": "bundestagswahlLab",
+    "quiz": {
+      "question": "Welche Bedeutung hat die Zweitstimme bei der Bundestagswahl mit Zweitstimmendeckung?",
+      "answer": "Sie legt die prozentuale Sitzverteilung der Parteien unter den 630 Bundestagssitzen fest; Wahlkreissitze sind an diese Obergrenze gebunden.",
+      "wrong": [
+        "Sie ist eine unverbindliche Ersatzstimme, die nur bei Gleichstand zweier Wahlkreiskandidaten zählt.",
+        "Sie verdoppelt die Zahl der Abgeordneten über 630 hinaus, sobald eine Partei viele Direktmandate gewinnt."
+      ],
+      "explanation": "Die Zweitstimme bestimmt den gesamten Sitzanteil einer Partei im Bundestag; durch die Zweitstimmendeckung fallen Überhang- und Ausgleichsmandate weg."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fälle den fünf Wahlrechtsgrundsätzen zuordnen",
+      "instruction": "Welcher Wahlrechtsgrundsatz nach Art. 38 Abs. 1 GG wäre verletzt oder wird durch diese Regel geschützt?",
+      "categories": [
+        "Allgemein & Gleich",
+        "Unmittelbar",
+        "Frei",
+        "Geheim"
+      ],
+      "entries": [
+        {
+          "text": "Jede gültige Zweitstimme hat bei der Sitzberechnung dasselbe rechnerische Gewicht, unabhängig vom Einkommen.",
+          "target": 0,
+          "feedback": "Allgemeinheit schließt breite Wählergruppen ein; Gleichheit verbietet jedes unterschiedliche Stimmgewicht."
+        },
+        {
+          "text": "Die Wählenden bestimmen die Abgeordneten direkt auf dem Stimmzettel, nicht über zwischengeschaltete Wahlmänner.",
+          "target": 1,
+          "feedback": "Unmittelbarkeit bedeutet, dass keine zweite Wahlstufe zwischen Stimmabgabe und Mandatsvergabe tritt."
+        },
+        {
+          "text": "Niemand darf durch Arbeitgeber, Lehrkräfte oder Bekannte zur Abgabe einer bestimmten Stimme gedrängt werden.",
+          "target": 2,
+          "feedback": "Die Freiheit der Wahl schützt vor wirtschaftlichem, sozialem oder staatlichem Druck."
+        },
+        {
+          "text": "Wahlkabinen verhindern im Wahllokal, dass andere das Kreuz auf dem Stimmzettel beobachten – Fotos vom Stimmzettel sind verboten.",
+          "target": 3,
+          "feedback": "Das Wahlgeheimnis garantiert unbeobachtetes Abstimmen auch gegen möglichen Druck von außen."
+        }
+      ],
+      "conclusion": "Alle fünf Wahlrechtsgrundsätze zusammen garantieren, dass der Wählerwille unverfälscht im Parlament ankommt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Erststimme und Zweitstimme bei der Bundestagswahl sowie die Wirkung der 5-Prozent-Sperrklausel im Wahlsimulator oben.",
+        "hints": [
+          "Nenne für Erst- und Zweitstimme, wer bzw. was gewählt wird und welche Stimme über die Sitzanteile entscheidet.",
+          "Beobachte im Simulator, was bei 4 % statt 5 % Stimmen für Partei D mit den übrigen Sitzen geschieht."
+        ],
+        "model": "Mit der Erststimme wählt man eine Person im eigenen Wahlkreis, mit der Zweitstimme die Landesliste einer Partei. Die Zweitstimme ist entscheidend, weil sie bestimmt, wie viele der 630 Sitze eine Partei insgesamt erhält (bei Zweitstimmendeckung können selbst Wahlkreissieger nur im Rahmen dieser Zweitstimmen-Sitze einziehen). Die 5-Prozent-Sperrklausel verhindert eine extreme Zersplitterung, führt aber auch dazu, dass Stimmen für knappe Kleinparteien (z. B. mit 4 %) bei fehlenden drei Direktmandaten nicht im Bundestag abgebildet werden.",
+        "criteria": [
+          "Erststimme (Person im Wahlkreis) und Zweitstimme (Landesliste / Sitzanteil) korrekt erklärt",
+          "Funktion der Zweitstimmendeckung (feste 630 Sitze) benannt",
+          "Wirkung der Sperrklausel auf Splitterung und unberücksichtigte Stimmen beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere die 5-Prozent-Sperrklausel anhand der Kriterien „gerechte Abbildung des Wählerwillens“, „Minderheitenschutz“ und „Handlungsfähigkeit des Parlaments“.",
+        "hints": [
+          "Nutze den Simulator oben mit 0 %, 3 % und 5 % Sperrklausel als Prüfbeispiel.",
+          "Wäge die Interessen kleiner Wählergruppen gegen die Gefahr instabiler Vielparteienkoalitionen ab."
+        ],
+        "model": "Gemessen am Ziel einer möglichst gerechten Abbildung des Wählerwillens greift die 5-Prozent-Klausel tief in die Erfolgswertgleichheit der Stimmen ein: Erreichen mehrere Parteien jeweils 4 %, bleiben im Extremfall über zehn Prozent aller abgegebenen Stimmen ohne Abgeordnete. Auch neue Minderheiten haben es schwer, erstmals ins Parlament einzuziehen, sofern sie nicht von der Ausnahme für nationale Minderheiten oder der Grundmandatsklausel profitieren. Auf der anderen Seite stärkt die Hürde die Handlungsfähigkeit und Legitimationsstabilität, weil extrem zersplitterte Mehrheiten aus fünf oder sechs Kleinstfraktionen vermieden werden. Wägt man ab, sprechen eine moderate Sperrklausel zusammen mit der Grundmandatsklausel dafür, Arbeitsfähigkeit zu sichern, ohne regionale Schwerpunkte völlig auszuschließen.",
+        "criteria": [
+          "Alle drei Prüfkriterien (Gerechtigkeit, Minderheitenschutz, Handlungsfähigkeit) systematisch angewendet",
+          "Spannungsfeld von Stimmengleichheit und stabiler Regierungsbildung konkret begründet",
+          "Abgewogenes eigenes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg10-verantwortung-einueben",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG10 LB 2 (HG, SG, NTG, MuG, WWG · SWG): Politische Verantwortung übernehmen für sich und andere",
+    "title": "Politische Verantwortung einüben: Jugendportal, Wahlsimulation und Mitgestaltung",
+    "period": "LB 2 · Politische Verantwortung übernehmen",
+    "intro": "Politisches Wissen wird erst lebendig, wenn man selbst Position bezieht: Ob als sachlicher Debattenbeitrag im Jugendportal des Bundestags, in einer schulischen Wahlsimulation oder in der eigenen Gemeinde.",
+    "grundwissen": [
+      "Politische Verantwortung",
+      "Argumentationsqualität",
+      "Schulische Mitgestaltung",
+      "Beutelsbacher Konsens"
+    ],
+    "paragraphs": [
+      "Wer in einer Demokratie Verantwortung übernimmt, prüft zunächst eigene Vorurteile und formuliert Anliegen so, dass andere Menschen Argumente verstehen und darauf antworten können. Deshalb eignet sich ein konkreter Praxisrahmen – etwa ein Beitrag auf dem Jugendportal des Deutschen Bundestages (mitmischen.de), eine schulische Wahlsimulation oder ein eigener Antrag an Schulleitung, SMV oder Gemeinderat.",
+      "Ein wirksamer politischer Beitrag vermeidet bloße Schlagworte. Er benennt ein genau eingegrenztes Problem, stützt sich auf überprüfbare Fakten oder Rechtsgrundlagen, erkennt konkurrierende Interessen an und schlägt eine konkrete, realisierbare Lösung vor.",
+      "Ebenso wichtig ist Fairness in der Debatte: Nach den Grundsätzen politischer Bildung dürfen Beteiligte nicht überwältigt werden, sondern kontroverse Positionen müssen als kontrovers sichtbar bleiben. Wer in einer Wahlsimulation oder Diskussionsrunde auch die Sicht der Gegenseite sauber wiedergeben kann, argumentiert deutlich überzeugender.",
+      "Die App bereitet Struktur und Kriterien für einen solchen Beitrag vor; der reale Einsatz – ob als klasseninterne Juniorwahl-Simulation, als Diskussionsbeitrag auf dem Jugendportal oder als Initiative vor Ort in Schule und Gemeinde – findet im Unterricht und außerhalb statt."
+    ],
+    "takeaway": "Verantwortungsvolle politische Beteiligung verbindet klares Ziel, belegte Argumente, faire Einbeziehung von Gegenpositionen und einen konkreten Handlungsvorschlag.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bundestag-mitmischen",
+      "bpb-politiksystem",
+      "wiki-volkssouveraenitaet"
+    ],
+    "figures": [
+      "verantwortungPraxis"
+    ],
+    "kriterien": {
+      "title": "Checkliste: Einen politischen Beitrag sachlich und wirksam gestalten",
+      "steps": [
+        "Problem und Zielgruppe klar eingrenzen: Worum geht es konkret und wer ist zuständig?",
+        "Sachbasis belegen: Welche Zahlen, Erfahrungen oder Rechtsregeln stützen den Beitrag?",
+        "Gegenargument ernst nehmen: Welchen berechtigten Einwand gibt es, und wie lässt er sich berücksichtigen?",
+        "Konkreten Vorschlag mit Maß und Ziel formulieren und fair zur Diskussion stellen."
+      ]
+    },
+    "quiz": {
+      "question": "Wodurch überzeugt ein jugendpolitischer Beitrag – etwa im Jugendportal oder im Gemeinderat – Entscheider am ehesten?",
+      "answer": "Er verbindet belegte Fakten, die faire Berücksichtigung von Gegenargumenten und einen realisierbaren Lösungsvorschlag.",
+      "wrong": [
+        "Er formuliert möglichst viele überspitzte Vorwürfe ohne konkreten Adressaten oder Kosteneinschätzung.",
+        "Er verschweigt bewusst Gegenargumente, damit das eigene Anliegen wie ohne Alternative aussieht."
+      ],
+      "explanation": "Entscheider nehmen Vorschläge besonders ernst, wenn Zuständigkeiten, Machbarkeit und Gegenargumente erkennbar mitgedacht sind."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Thema zum fertigen Beteiligungsbeitrag",
+      "instruction": "Bringe die vier Schritte zur Vorbereitung eines Beitrags (z. B. für mitmischen.de oder den Gemeinderat) in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Anliegen und Zuständigkeit klären: Betrifft die Frage Schule, Kommune oder Bundestag?",
+          "target": 0,
+          "feedback": "Ohne den richtigen Adressaten verpufft auch das beste Argument."
+        },
+        {
+          "text": "Belege sammeln: Fakten, Rechtslage und mindestens eine Gegenposition seriös recherchieren.",
+          "target": 1,
+          "feedback": "Verlässliche Fakten und Kenntnis von Einwänden bilden das Fundament."
+        },
+        {
+          "text": "Eigenen Text verfassen: Position mit konkretem Lösungsvorschlag verständlich und respektvoll begründen.",
+          "target": 2,
+          "feedback": "Ein konstruktiver Vorschlag lädt zum Gespräch ein statt zur Blockade."
+        },
+        {
+          "text": "Beitrag einbringen und Rückmeldungen auswerten: Im Portal, in der SMV oder bei der Gemeinde nachhaken.",
+          "target": 3,
+          "feedback": "Demokratische Mitwirkung lebt vom Austausch über Rückmeldungen und Kompromisse."
+        }
+      ],
+      "conclusion": "Mit diesen vier Schritten bereitest du Beiträge für Jugendportale, Wahlsimulationen oder kommunale Gespräche sicher vor."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf für eine schulische oder kommunale Frage deiner Wahl (z. B. sichere Fahrradwege, Schulmitbestimmung oder digitale Medien) die Gliederung eines kurzen Beitrags für ein Jugendportal.",
+        "hints": [
+          "Nutze alle vier Punkte der Checkliste: Adressat/Problem, Fakten, Gegenargument, Lösungsvorschlag.",
+          "Halte den Ton sachlich und adressatengerecht."
+        ],
+        "model": "Thema: Sichere Abstellplätze und Beleuchtung an Schulbushaltestellen (Adressat: Stadt- und Gemeinderat). Sachbasis: In den Wintermonaten fahren viele Zehntklässler wegen unbeleuchteter Querungen unsicher mit dem Rad; das zeigt eine Erhebung der SMV. Gegenargument: Angespannte Kommunalkassen verlangen Sparsamkeit. Lösungsvorschlag: Statt sofortigen Komplettumbaus werden schrittweise LED-Laternen und markierte Querungshilfen an den zwei meistgenutzten Schulwegen im kommenden Haushalt eingeplant.",
+        "criteria": [
+          "Klare Zuständigkeit und Problemstellung formuliert",
+          "Sachliche Belege und berechtigtes Gegenargument eingebaut",
+          "Umsetzbaren Lösungsvorschlag entwickelt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer schulischen Wahlsimulation überlegen einige Schülerinnen und Schüler, ob eine Klasse Wahlplakate einer bestimmten Partei einfach abhängen darf, weil sie deren Aussagen scharf ablehnen. Beurteile den Fall.",
+        "hints": [
+          "Prüfe das Gleichbehandlungsgebot für zugelassene Parteien und den Wert der offenen Auseinandersetzung.",
+          "Schlage vor, wie man statt Zensur mit Widerspruch umgeht."
+        ],
+        "model": "Solange eine Partei rechtlich nicht verboten ist und ihre Aussagen im Rahmen der Gesetze bleiben, verletzt das eigenmächtige Abhängen von Plakaten Chancengleichheit und freie Meinungsbildung in der Wahlsimulation. Demokratie wehrt sich gegen unliebsame Positionen nicht durch Verschweigen, sondern durch Widerspruch mit besseren Argumenten, sachlichen Faktencheck und Gegenpositionen auf Augenhöhe. Nur bei eindeutig strafbaren oder die Menschenwürde verletzenden Inhalten greift die Schulleitung bzw. Polizei auf rechtlicher Basis ein.",
+        "criteria": [
+          "Chancengleichheit und Meinungsfreiheit korrekt angewandt",
+          "Unterscheidung zwischen rechtmäßigem Streit und Rechtsverstoß getroffen",
+          "Überzeugende demokratische Alternative begründet"
+        ]
+      }
+    }
+  }
+]

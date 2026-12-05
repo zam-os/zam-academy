@@ -26,7 +26,7 @@ Lehrkraft-Videos sind noch nicht eingebunden; sie werden in einem eigenen Schrit
 
 ```bash
 npm ci
-npm run dev      # http://localhost:5333/wirtschaft-mittelschule-9/
+npm run dev      # http://localhost:5340/wirtschaft-mittelschule-9/
 npm test
 npm run build    # Einzeldatei in dist/index.html
 npm run package:zip
