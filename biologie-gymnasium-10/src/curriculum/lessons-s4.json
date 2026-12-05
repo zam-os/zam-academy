@@ -1,0 +1,286 @@
+[
+  {
+    "id": "b10-geschichte-des-lebens",
+    "lb": 4,
+    "title": "Geschichte des Lebens auf der Erde",
+    "period": "B10 LB 4 · Mensch und Evolution",
+    "intro": "Vom ersten einfachen Leben bis zum modernen Menschen liegt fast die gesamte Erdgeschichte. Der Mensch tritt darin erst am äußersten, jungen Ende auf.",
+    "paragraphs": [
+      "Das natürliche System ordnet Lebewesen in Reich, Stamm und Klasse nach gemeinsamen Merkmalen und Abstammung. Fossilien, Anatomie und Moleküle liefern Hinweise auf Verwandtschaft und erlauben zeitliche Einordnungen.",
+      "Lebensformen entstehen und verändern sich über lange geologische Zeiträume. Einfache prokaryotische Gemeinschaften erscheinen lange vor eukaryotischen Zellen, mehrzelligen Pflanzen und Tieren; Wirbeltiere, Säugetiere und Primaten folgen in späteren Abschnitten.",
+      "Die Gattung Homo ist geologisch jung. Eine Zeitachse mit gleichmäßigen Entfernungen zwischen „4,6 Milliarden Jahre“ und „heute“ würde dennoch die jüngsten Ereignisse verzerren; logarithmische, gestufte oder hervorgehobene Bereiche machen die Relationen verständlicher."
+    ],
+    "example": "Wenn 4,6 Milliarden Jahre Erdgeschichte auf 46 Meter übertragen werden, entspricht ein Meter 100 Millionen Jahre. Die letzten 300 000 Jahre des Homo sapiens nehmen dann nur etwa drei Millimeter ein und machen die Jugend der Art sichtbar.",
+    "takeaway": "Das natürliche System verbindet Merkmale mit Abstammung; geologische Zeitskalen zeigen, dass der moderne Mensch erst sehr spät in der langen Geschichte des Lebens auftritt.",
+    "sourceIds": [
+      "lehrplan",
+      "humanorigins"
+    ],
+    "figures": [
+      "b10-geschichte-des-lebens"
+    ],
+    "quiz": {
+      "question": "Welche Aussage zum Auftreten des Menschen ist mit der Erdgeschichte vereinbar?",
+      "answer": "Homo sapiens tritt erst im geologisch sehr jungen Abschnitt der mehr als vier Milliarden Jahre alten Erdgeschichte auf.",
+      "wrong": [
+        "Der moderne Mensch existierte bereits vor den ersten prokaryotischen Zellen.",
+        "Erdgeschichte und Menschwerdung haben denselben zeitlichen Umfang."
+      ],
+      "explanation": "Das frühe Leben entwickelte sich über Milliarden Jahre; die moderne Menschenart besteht nur seit einigen Hunderttausend Jahren."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Große Stationen der Geschichte des Lebens",
+      "instruction": "Bringe fünf ausgewählte Stationen in eine zeitliche Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Frühe prokaryotische Lebensformen und Stoffwechselgemeinschaften.",
+          "target": 0,
+          "feedback": "Einfache Zellen markieren frühe Abschnitte der Lebensgeschichte."
+        },
+        {
+          "text": "Eukaryotische Zellen mit komplexeren inneren Strukturen.",
+          "target": 1,
+          "feedback": "Die eukaryotische Zelle tritt nach frühen prokaryotischen Ökosystemen auf."
+        },
+        {
+          "text": "Mehrzellige Tiere und Pflanzen entwickeln vielfältige Körperformen.",
+          "target": 2,
+          "feedback": "Mehrzelligkeit eröffnet neue Funktions- und Systemebenen."
+        },
+        {
+          "text": "Wirbeltiere und später Säugetiere diversifizieren sich.",
+          "target": 3,
+          "feedback": "Diese Gruppen gehören in die jüngere Tiergeschichte."
+        },
+        {
+          "text": "Menschenähnliche Primaten und schließlich Homo sapiens treten geologisch sehr spät auf.",
+          "target": 4,
+          "feedback": "Die Art ist im Vergleich zur Erdgeschichte extrem jung."
+        }
+      ],
+      "conclusion": "Relative Abstände, nicht nur Namen, machen die lange Vorgeschichte des Menschen sichtbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Skizziere eine nicht maßstabsgetreue, aber logisch gegliederte Zeitachse mit frühem Leben, Mehrzellern, Wirbeltieren, Primaten und Homo sapiens. Begründe die Darstellung.",
+        "hints": [
+          "Markiere, dass die frühe Lebensgeschichte lange dauert.",
+          "Vermeide den Eindruck, Homo sapiens sei gleichzeitig mit den ersten Tieren entstanden."
+        ],
+        "model": "Ich gliedere die Achse in einen langen ersten Bereich für prokaryotisches und frühes eukaryotisches Leben, einen mittleren Bereich für Mehrzeller und Wirbeltiere und ein stark vergrößertes jüngstes Segment für Säuger, Menschenartige und Homo sapiens. Die Absicht ist Zeitrelation und nicht ein einheitlicher Maßstab; ich beschrifte deshalb die Diskontinuität und die Zeitangaben.",
+        "criteria": [
+          "Ich ordne alle Gruppen zeitlich richtig.",
+          "Ich kennzeichne die Jugend des Homo sapiens.",
+          "Ich begründe und kennzeichne einen nichtlinearen Darstellungsmaßstab."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Darstellung zeigt fünf gleich breite Kästen für Bakterien, Fische, Säugetiere, Hominini und Homo sapiens. Bewerte sie als Modell der Erdgeschichte und entwirf eine Verbesserung.",
+        "hints": [
+          "Was vermitteln gleiche Kästen über Zeiträume, obwohl unterschiedliche Größenordnungen vorliegen?",
+          "Wie kannst du Kontinuität und Ausschnitt gleichzeitig darstellen?"
+        ],
+        "model": "Gleiche Kästen behandeln sehr ungleiche Zeiträume als zeitgleich breit und vermitteln damit eine falsche Quantifizierung; sie können höchstens die Reihenfolge zeigen. Eine Verbesserung verwendet die Reihenfolge mit logarithmischer oder bewusst unterbrochener Zeitachse, gibt reale Zeitdauern an und hebt den kleinen Homo-sapiens-Bereich neben einer Gesamtübersicht gesondert hervor.",
+        "criteria": [
+          "Ich erkenne den Maßstabsfehler.",
+          "Ich trenne Reihenfolge von proportionaler Dauer.",
+          "Ich entwerfe eine klar beschriftete alternative Zeitdarstellung."
+        ]
+      }
+    },
+    "lab": "fossilien"
+  },
+  {
+    "id": "b10-mensch-im-natursystem",
+    "lb": 4,
+    "title": "Homo sapiens im natürlichen System",
+    "period": "B10 LB 4 · Mensch und Evolution",
+    "intro": "Der Mensch ist kein isoliertes Sonderwesen. Anatomische und molekularbiologische Merkmale ordnen ihn in Säugetiere, Primaten und die Gruppe der Hominini ein.",
+    "paragraphs": [
+      "Systematische Gruppen werden über gemeinsame Merkmale und Hinweise auf gemeinsame Vorfahren begründet. Der Mensch gehört zu den Wirbeltieren und Säugetieren und hat als Primat unter anderem Greifhände, nach vorn gerichtete Augen und ein vergrößertes Gehirn.",
+      "Molekulare Vergleiche prüfen DNA-Sequenzen und Proteine, die über Generationen weitergegeben werden. Je länger Verzweigungslinien getrennt sind, desto mehr neutrale Unterschiede können sich anhäufen; einzelne Merkmale ersetzen jedoch nicht das Gesamtmuster.",
+      "Zur Ordnung des modernen Menschen eignen sich zahlreiche anatomische und molekulare Hinweise. Merkmalswahrnehmung darf nicht in gesellschaftliche Wertungen über Menschengruppen übersetzt werden; wissenschaftliche Verwandtschaft ist kein Rangmaßstab."
+    ],
+    "example": "Mensch und Schimpanse teilen viele genetische Sequenzanteile und einen jüngeren gemeinsamen Vorfahren als mit einer Maus. Der Mensch stammt deshalb nicht direkt vom heutigen Schimpansen ab; beide Linien entwickelten sich seit einer Aufspaltung auseinander.",
+    "takeaway": "Reich, Stamm, Klasse und feinere Gruppen ordnen Homo sapiens über gemeinsame anatomische und molekularbiologische Merkmale; Stammbäume zeigen gemeinsame Vorfahren, keine lineare Höherentwicklung.",
+    "sourceIds": [
+      "lehrplan",
+      "humanorigins"
+    ],
+    "figures": [
+      "b10-mensch-im-natursystem"
+    ],
+    "quiz": {
+      "question": "Was bedeutet eine nahe Verwandtschaft zwischen Mensch und Schimpanse in einem Stammbaum?",
+      "answer": "Beide Arten stammen von einem relativ jungen gemeinsamen Vorfahren ab und entwickelten sich seit der Aufspaltung getrennt weiter.",
+      "wrong": [
+        "Der heutige Schimpanse entwickelte sich direkt aus dem heutigen Menschen.",
+        "Nähe im Stammbaum beweist, dass eine Art wertvoller oder höherentwickelt ist."
+      ],
+      "explanation": "Ein Stammbaum zeigt Aufspaltungen und gemeinsame Vorfahren; heutige Arten liegen an getrennten Enden, nicht nacheinander."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale im natürlichen System",
+      "instruction": "Ordne vier Hinweise ihrer Rolle in der systematischen Einordnung zu.",
+      "categories": [
+        "Säugermerkmal",
+        "Primatenmerkmal",
+        "molekularer Hinweis",
+        "Stammbaumregel"
+      ],
+      "entries": [
+        {
+          "text": "Milchdrüsen und Körperbehaarung stützen die Zugehörigkeit zu den Säugetieren.",
+          "target": 0,
+          "feedback": "Das sind anatomisch-funktionelle Merkmale des Säugerstamms."
+        },
+        {
+          "text": "Greifende Hand und nach vorn gerichtete Augen passen zur Primatenordnung.",
+          "target": 1,
+          "feedback": "Diese Merkmale kommen in der Primatengruppe gemeinsam vor."
+        },
+        {
+          "text": "Sequenzähnlichkeiten werden in mehreren Genen mit einer Außengruppe verglichen.",
+          "target": 2,
+          "feedback": "Molekularer Vergleich ergänzt die Anatomie."
+        },
+        {
+          "text": "Eine Verzweigung steht für den gemeinsamen Vorfahren, nicht für den unmittelbaren Übergang heutiger Arten.",
+          "target": 3,
+          "feedback": "Stammbäume zeigen Abspaltung statt Leiter von höher oder niedriger."
+        }
+      ],
+      "conclusion": "Mehrere unabhängige Merkmalsklassen stützen die natürliche Systematik des Menschen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erstelle eine kurze Begründung der Einordnung des Homo sapiens in Wirbeltiere, Säugetiere und Primaten und füge einen molekularen Hinweis hinzu.",
+        "hints": [
+          "Benenne je Gruppe mindestens ein gemeinsames Merkmal.",
+          "Erkläre, warum DNA-Sequenzen die Anatomie ergänzen."
+        ],
+        "model": "Als Wirbeltier besitzt Homo sapiens eine Wirbelsäule und gemeinsame Grundstrukturen des inneren Skeletts. Als Säuger trägt er Haare, besitzt Milchdrüsen und eine gleichwarme Lebensweise; als Primat zeigen Greifhand und Augenstellung spezifische gemeinsame Merkmale. DNA- und Proteinvergleiche stützen diese anatomische Zuordnung durch unabhängige, vererbbare Sequenzmuster.",
+        "criteria": [
+          "Ich ordne je Systemstufe ein passendes Merkmal zu.",
+          "Ich nenne DNA oder Proteine als unabhängigen Hinweis.",
+          "Ich vermeide eine Wert- oder Rangfolge der Arten."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Bild steht „Schimpanse → Urmensch → moderner Mensch“ als gerade Leiter. Korrigiere das evolutionäre Modell in Worten und begründe die Äste.",
+        "hints": [
+          "Wo steht der gemeinsame Vorfahr heutiger Arten?",
+          "Warum können moderne Arten zeitgleich am Ende verschiedener Äste stehen?"
+        ],
+        "model": "Ein Stammbaum verzweigt sich: Ein früherer gemeinsamer Vorfahr hatte Nachkommenlinien, aus denen sich heutige Schimpansen- und Menschenlinien unterschiedlich weiterentwickelten. Schimpansen sind keine Zwischenstufe des Menschen; beide lebenden Arten haben ihre eigene lange Evolution seit dem Aufspaltungszeitpunkt. Der moderne Mensch ist deshalb ein Astende, kein Endpunkt einer linearen Leiter.",
+        "criteria": [
+          "Ich zeichne verbal eine Verzweigung mit gemeinsamen Vorfahren.",
+          "Ich widerspreche der Abstammung heutiger Arten voneinander.",
+          "Ich ordne beide Linien zeitgleich an zwei Astenden ein."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-humanevolution-kulturevolution",
+    "lb": 4,
+    "title": "Fossilien, Humanevolution und kulturelle Evolution",
+    "period": "B10 LB 4 · Mensch und Evolution",
+    "intro": "Fossile Becken, Füße, Schädel und Werkzeuge liefern Hinweise, keine bloße Bilderliste. Aus mehreren Merkmalen werden konkurrierende Hypothesen zur Menschwerdung und zur Rolle der Kultur geprüft.",
+    "paragraphs": [
+      "Anatomische Merkmale von Fossilien werden mit Alter, Fundort und Datierung verknüpft. Aufrechter Gang kann etwa aus Beckenform, Gelenkstellung oder Fußspuren abgeleitet werden, Gehirngröße und Gesichtsform aus Schädel- und Zahnmerkmalen.",
+      "Die Savannenhypothese verbindet einige frühe aufrechte Anpassungen mit einer sich verändernden offenen Landschaft. Sie ist eine prüfbare historische Hypothese und kein abgeschlossener Beweis; mehrere Umwelt- und Lebensraumbedingungen können zusammenwirken.",
+      "Biologische Evolution verändert erbliche Merkmale von Populationen über Generationen. Kulturelle Evolution gibt Erkenntnisse, Werkzeuge, Sprache, Normen oder Techniken zwischen Personen weiter, häufig schneller und unabhängig von Genverwandtschaft. Beide beeinflussen die heutige Umweltbeziehung und Zukunft des Menschen."
+    ],
+    "example": "Ein fossiles Becken mit Verbreiterung und ein Fußabdruck ohne greifenden Großzeh sprechen zusammen stärker für zweibeinige Fortbewegung als ein einzelnes Schädelmerkmal. Ein späterer Werkzeugfund und kontrollierte Feuerspuren liefern zusätzliche Hypothesen zur kognitiven und kulturellen Entwicklung.",
+    "takeaway": "Fossilien werden als kombinierte Merkmalsbefunde datiert und mit Hypothesen verglichen; biologische Vererbung und kulturelle Weitergabe erzeugen unterschiedliche Formen und Geschwindigkeiten des Wandels.",
+    "sourceIds": [
+      "lehrplan",
+      "humanorigins"
+    ],
+    "figures": [
+      "b10-humanevolution-kulturevolution"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt kulturelle Evolution angemessen?",
+      "answer": "Wissen, Werkzeuge oder Normen können zwischen nichtverwandten Personen weitergegeben werden, oft schneller als genetischer Wandel.",
+      "wrong": [
+        "Kulturelle Fähigkeiten verändern unmittelbar die DNA jeder lernenden Person.",
+        "Kultureller Wandel ersetzt die biologische Evolution vollständig."
+      ],
+      "explanation": "Soziales Lernen ermöglicht schnelle nichtgenetische Weitergabe; biologische und kulturelle Evolution wirken nebeneinander."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Befunde und Evolutionsformen unterscheiden",
+      "instruction": "Ordne die Aussagen ihrem Beweistyp oder Evolutionsbereich zu.",
+      "categories": [
+        "anatomischer Fossilbefund",
+        "Hypothese",
+        "biologische Evolution",
+        "kulturelle Evolution"
+      ],
+      "entries": [
+        {
+          "text": "Ein schüsselförmiges Becken und ein belastbarer Fußabdruck passen zu zweibeinigem Gang.",
+          "target": 0,
+          "feedback": "Mehrere anatomische Befunde begründen dieselbe Bewegungsdeutung."
+        },
+        {
+          "text": "Offene Savannenbedingungen könnten den aufrechten Gang bei einzelnen frühen Menschenlinien begünstigt haben.",
+          "target": 1,
+          "feedback": "Die Hypothese verknüpft Umwelt und Selektionsvorteil, ist aber prüfbar."
+        },
+        {
+          "text": "Eine Mutation verändert erblich das Merkmal und die Population über Generationen.",
+          "target": 2,
+          "feedback": "Die Weitergabe geschieht über Vererbung und Fortpflanzung."
+        },
+        {
+          "text": "Werkzeugtechnik wird durch Beobachtung und Unterricht an eine neue Gruppe vermittelt.",
+          "target": 3,
+          "feedback": "Soziales Lernen verbreitet Kultur unabhängig von Genen."
+        }
+      ],
+      "conclusion": "Fossilbefund, Hypothese, biologischer und kultureller Wandel werden nicht miteinander gleichgesetzt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei Fossilfunde zeigen ein altes schaufelförmiges Becken und einen jüngeren Schädel mit größeren Gehirnmerkmalen. Leite daraus eine vorsichtige, datierte Abfolge ab.",
+        "hints": [
+          "Welche zwei Merkmale werden in welche Reihenfolge gesetzt?",
+          "Welche Funde würden die Hypothese ändern oder erweitern?"
+        ],
+        "model": "Wenn Datierungen bestätigt sind, lässt sich für diese beiden Funde feststellen, dass die Beckenform für Zweibeinigkeit vor dem jüngeren Schädel mit größeren Gehirnmerkmalen belegt ist. Das stützt die Hypothese, dass aufrechter Gang in diesem Ausschnitt früher erscheint als einige spätere Gehirnvergrößerungen; es beweist jedoch keine lineare Entwicklung aller Arten. Weitere Funde, Zuordnung oder neue Datierung können die Rekonstruktion ändern.",
+        "criteria": [
+          "Ich ordne die Merkmale nach bestätigter Datierung.",
+          "Ich leite nur eine begrenzte Hypothese aus zwei Funden ab.",
+          "Ich nenne mögliche Funde oder Korrekturen."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche bei einer neuen medizinischen Methode biologische und kulturelle Evolution und beurteile die Bedeutung für die Zukunft des Menschen.",
+        "hints": [
+          "Wie wird ein genetisches Merkmal vererbt?",
+          "Wie wird medizinisches Wissen weitergegeben und wie kann es Folgen für viele Generationen haben?"
+        ],
+        "model": "Das Wissen über eine Operations- oder Präventionsmethode wird kulturell durch Lehre, Publikation und Technik verbreitet; es muss dafür nicht in der DNA stehen. Wenn die Methode jedoch Fortpflanzung oder Überlebenswahrscheinlichkeit verändert, kann sie langfristig auch die Häufigkeit genetischer Varianten beeinflussen. Zukunftsaussagen benötigen deshalb biologische Wirkung, soziale Zugänglichkeit, ethische Kriterien und Unsicherheit statt technischer Machbarkeit allein.",
+        "criteria": [
+          "Ich trenne genetische Vererbung von kultureller Weitergabe.",
+          "Ich beschreibe eine mögliche Rückwirkung auf Populationen.",
+          "Ich bewerte technische, gesundheitliche und gesellschaftliche Folgen gemeinsam."
+        ]
+      }
+    },
+    "lab": "fossilien"
+  }
+]
