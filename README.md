@@ -161,6 +161,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 9 Mittelschule (LehrplanPLUS Bayern, R9 und M9) | [`informatik-mittelschule-9/`](informatik-mittelschule-9/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-9` |
+| Grade 10 Informatics, Mittelschule (LehrplanPLUS Bayern, M10) | [`informatik-mittelschule-10/`](informatik-mittelschule-10/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-10` |
 | Geschichte 6 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-6/`](geschichte-gymnasium-6/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-6` |
 | Geschichte 7 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-7/`](geschichte-gymnasium-7/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-7` |
 | History 8 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-8/`](geschichte-gymnasium-8/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-8` |
@@ -346,6 +347,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Informatik 6 Mittelschule: cd informatik-mittelschule-6 (dev server on :5265)
 # Informatik 7 Mittelschule: cd informatik-mittelschule-7 (dev server on :5291)
 # Informatik 9 Mittelschule: cd informatik-mittelschule-9 (dev server on :5333)
+# Grade 10 Informatics Mittelschule: cd informatik-mittelschule-10 (dev server on :5349)
 # Biologie 6 Gymnasium: cd biologie-gymnasium-6 (dev server on :5253)
 # Grade 8 Biology Gymnasium: cd biologie-gymnasium-8 (dev server on :5313)
 # Geography 7 Gymnasium: cd geographie-gymnasium-7 (dev server on :5274)
