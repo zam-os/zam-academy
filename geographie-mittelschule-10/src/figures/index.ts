@@ -64,7 +64,7 @@ function indiaMap(): string {
       ${label(227, 71, "Himalaya", "lbl strong")}`,
     )}
     ${point(77.209, 28.614, "Delhi", "Delhi liegt in Nordindien im Binnenland. Neu-Delhi liegt innerhalb des Hauptstadtterritoriums Delhi.", -15)}
-    ${point(72.877, 19.076, "Mumbai", "Mumbai liegt deutlich weiter südlich an Indiens Westküste am Arabischen Meer.", 15)}
+    ${point(72.877, 19.076, "Mumbai", "Mumbai liegt deutlich weiter südlich an Indiens Westküste am Arabischen Meer.", -15)}
     ${label(177, 174, "INDIEN", "lbl strong")}
     ${labels(70, 244, "Arabisches\nMeer", "lbl")}
     ${labels(292, 214, "Golf von\nBengalen", "lbl")}

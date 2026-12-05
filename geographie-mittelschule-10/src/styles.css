@@ -1087,6 +1087,8 @@ dialog::backdrop {
 }
 .figure-svg .geo-land {
   fill: var(--geo-land);
+  stroke: var(--geo-land);
+  stroke-width: 0.27;
 }
 .figure-svg .explorer-part.active .geo-ridge {
   stroke: currentColor;
