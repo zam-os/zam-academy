@@ -22,13 +22,14 @@ deshalb `tracks: ["M"]`, und die App hat keinen Klassenzug-Umschalter.
 | LB 3 Schreiben | 14 | Layout und Formular, Zitate, Schreibplan und Verdichtung, kreatives Schreiben, Erörterung, Leitartikel und Glosse, Stilmittel, Textvergleich, Geschäftsbrief und Bewerbung, Feedback und Revision |
 | LB 4 Sprachgebrauch und Sprache | 15 | Fachsprachen, Mehrsprachigkeit und Sprachgeschichte, Sprache in Medien, Wortbildung und Flexion, indirekte Rede, Satzglieder, Nominalisierung, Rechtschreibstrategien, Fehlerschwerpunkte |
 
-`coverage.json` bildet alle 60 Kompetenzerwartungen ab. 18 Zeilen haben den
+`coverage.json` bildet alle 60 Kompetenzerwartungen ab. 22 Zeilen haben den
 Status `supported`: Sie bereiten Leistungen vor, die außerhalb der App
 stattfinden (freies Sprechen, Präsentieren, Debattieren, Moderieren, szenisches
 Spiel, eigene Recherche, Vergleich mit einer echten Aufführung oder
 Verfilmung, Lektüre und Rezension eines selbst gewählten Werks, Produktion
-digitaler Präsentationen, Ausfüllen echter Online-Formulare). 42 Zeilen sind
-`implemented`. Eigene Texte werden nicht automatisch bewertet, sondern mit
+digitaler Präsentationen, Ausfüllen echter Online-Formulare, Schreibkonferenzen
+mit echten Mitschülerinnen und Mitschülern, eigene Übungsprogramme). 38 Zeilen
+sind `implemented`. Eigene Texte werden nicht automatisch bewertet, sondern mit
 einem Muster und drei Kriterien selbst eingeschätzt; das ersetzt kein
 Lehrkraftfeedback.
 
