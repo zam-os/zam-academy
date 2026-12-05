@@ -220,6 +220,8 @@ async function assertCourse(theme, width) {
         figures: document.querySelectorAll("#main .lesson-figure").length,
         expButtons: document.querySelectorAll("#main .exp-btn").length,
         expParts: document.querySelectorAll("#main .exp-part").length,
+        scene: !!document.querySelector("#main .bio-scene"),
+        hotspots: document.querySelectorAll("#main .scene-hotspot").length,
         stageIconOk: (() => {
           const box = document.querySelector("#main .lesson-heading .stage-inline-icon svg")?.getBoundingClientRect();
           return !!box && box.width > 10 && box.width <= 28 && box.height > 10 && box.height <= 28;
@@ -227,6 +229,7 @@ async function assertCourse(theme, width) {
         choices: document.querySelectorAll("#main [data-choice]").length,
         workshop: !!document.querySelector("#main #check-workshop"),
         lab: document.querySelector("#main [data-lab]")?.dataset.lab ?? null,
+        labScene: !!document.querySelector("#main .lab-scene"),
         badText: /\\b(NaN|undefined|Infinity)\\b/.test(document.querySelector("#main").innerText),
         overflows: document.documentElement.scrollWidth > window.innerWidth + 1,
       })`);
@@ -240,10 +243,13 @@ async function assertCourse(theme, width) {
           figures: lesson.figures.length,
           expButtons: lesson.figures.length * 4,
           expParts: lesson.figures.length * 4,
+          scene: true,
+          hotspots: lesson.figures.length * 4,
           stageIconOk: true,
           choices: 3,
           workshop: true,
           lab: lesson.lab ?? null,
+          labScene: Boolean(lesson.lab),
           badText: false,
           overflows: false,
         },

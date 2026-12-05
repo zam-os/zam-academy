@@ -1,18 +1,21 @@
 import { esc } from "../workshop";
 import { choice, fmtDe, range, type LabDef, type LabState } from "./core";
+import { renderLabScene } from "./scenes";
 
 const svg = (title: string, detail: string, bars: Array<[string, number, string]>) =>
-  `<svg class="figure-svg" viewBox="0 0 680 250" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">
-    <rect x="8" y="8" width="664" height="234" rx="18" class="panel-bg"/>
-    <text x="28" y="38" class="lbl strong">${esc(title)}</text>
-    <text x="28" y="60" class="lbl tiny muted">${esc(detail)}</text>
+  `<svg class="figure-svg lab-visual" viewBox="0 0 920 300" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="8" width="904" height="284" rx="18" class="panel-bg"/>
+    <text x="28" y="34" class="lbl strong">${esc(title)}</text>
+    <text x="28" y="56" class="lbl tiny muted">${esc(detail)}</text>
+    <g class="lab-scene" transform="translate(18 72)">${renderLabScene(title, bars)}</g>
+    <line x1="462" y1="70" x2="462" y2="280" class="guide"/>
     ${bars
       .map(([label, value, color], index) => {
-        const y = 88 + index * 45;
-        return `<text x="28" y="${y + 16}" class="lbl tiny">${esc(label)}</text>
-          <rect x="190" y="${y}" width="420" height="24" rx="12" fill="var(--soft)"/>
-          <rect x="190" y="${y}" width="${Math.max(6, Math.min(100, value) * 4.2)}" height="24" rx="12" fill="${color}"/>
-          <text x="622" y="${y + 17}" class="lbl tiny strong">${fmtDe(value)} %</text>`;
+        const y = 92 + index * 58;
+        return `<text x="490" y="${y + 15}" class="lbl tiny">${esc(label)}</text>
+          <rect x="490" y="${y + 23}" width="310" height="20" rx="10" fill="var(--soft)"/>
+          <rect class="lab-value-bar" x="490" y="${y + 23}" width="${Math.max(6, Math.min(100, value) * 3.1)}" height="20" rx="10" fill="${color}"/>
+          <text x="816" y="${y + 38}" class="lbl tiny strong">${fmtDe(value)} %</text>`;
       })
       .join("")}
   </svg>`;

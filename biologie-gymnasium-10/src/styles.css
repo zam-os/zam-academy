@@ -23,7 +23,7 @@
   --danger: #a93232;
   --success: #1f7a3a;
   --success-soft: #dff3e3;
-  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "Avenir Next", Avenir, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   font-synthesis: none;
   line-height: 1.6;
 }
@@ -390,11 +390,11 @@ input[type="checkbox"] {
   color: var(--muted);
 }
 .notice {
-  border-left: 3px solid var(--gold);
+  border: 1px solid color-mix(in srgb, var(--gold) 38%, var(--line));
   background: var(--gold-soft);
   padding: 1.3rem 1.5rem;
   margin: 2rem 0;
-  border-radius: 0 0.75rem 0.75rem 0;
+  border-radius: 0.75rem;
   font-size: 0.9rem;
 }
 .notice p {
@@ -521,7 +521,8 @@ select {
   margin-top: 0.5rem;
 }
 .document {
-  border-left: 3px solid var(--gold);
+  border: 1px solid color-mix(in srgb, var(--gold) 30%, var(--line));
+  border-radius: 0.65rem;
   padding: 0.8rem 1rem;
   background: var(--gold-soft);
   margin: 1.2rem 0;
@@ -985,8 +986,7 @@ dialog::backdrop {
   color: var(--accent);
 }
 article[data-lb] .lesson-heading {
-  border-left: 6px solid var(--accent);
-  padding-left: 1.2rem;
+  padding-left: 0;
 }
 article[data-lb] .lesson-heading .eyebrow {
   display: inline-flex;
@@ -996,9 +996,6 @@ article[data-lb] .lesson-heading .eyebrow {
   color: #fff;
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
-}
-article[data-lb] .panel {
-  border-top: 3px solid var(--accent);
 }
 .review-note {
   display: inline-block;
@@ -1010,10 +1007,10 @@ article[data-lb] .panel {
 }
 .feedback.success {
   background: var(--success-soft);
-  border-left: 4px solid var(--success);
+  border: 1px solid color-mix(in srgb, var(--success) 42%, var(--line));
 }
 .feedback.hint {
-  border-left: 4px solid var(--gold);
+  border: 1px solid color-mix(in srgb, var(--gold) 42%, var(--line));
 }
 
 /* ---------- Classification chips ---------- */
@@ -1126,7 +1123,7 @@ article[data-lb] .panel {
 .lab-readout {
   margin: 0.6rem 0;
   padding: 0.6rem 0.8rem;
-  border-left: 4px solid var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 34%, var(--line));
   background: var(--accent-soft);
   border-radius: 0.4rem;
   font-size: 0.9rem;
@@ -1262,7 +1259,7 @@ article[data-lb] .panel {
 }
 .lab {
   background: var(--accent-soft);
-  border-left: 4px solid var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 36%, var(--line));
 }
 .lab h2 {
   margin: 0.18rem 0;
@@ -1736,6 +1733,130 @@ article[data-lb] .panel {
   fill: var(--f-panel);
   stroke: var(--line);
 }
+.figure-svg .bio-scene {
+  transform-origin: 360px 148px;
+  animation: scene-arrive 460ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.figure-svg .scene-rail {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 3;
+  stroke-dasharray: 5 9;
+}
+.figure-svg .scene-hotspot {
+  cursor: pointer;
+}
+.figure-svg .scene-hotspot-halo {
+  fill: transparent;
+  stroke: var(--accent);
+  stroke-width: 2;
+  opacity: 0;
+}
+.figure-svg .scene-hotspot-dot {
+  transition:
+    fill 140ms ease,
+    stroke 140ms ease,
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .exp-part:hover .scene-hotspot-dot,
+.figure-svg .exp-part:focus-visible .scene-hotspot-dot {
+  transform: scale(1.08);
+}
+.figure-svg .scene-hotspot.is-active .scene-hotspot-halo {
+  animation: hotspot-pulse 1.8s ease-out infinite;
+  opacity: 0.45;
+}
+.figure-svg .scene-flow,
+.figure-svg .lab-flow {
+  stroke-dasharray: 16 10;
+  animation: flow-dash 3.6s linear infinite;
+}
+.figure-svg .scene-flow.scene-delay-2,
+.figure-svg .scene-delay-2,
+.figure-svg .delay-2 {
+  animation-delay: -1.2s;
+}
+.figure-svg .scene-delay-1,
+.figure-svg .delay-1 {
+  animation-delay: -0.4s;
+}
+.figure-svg .scene-delay-3,
+.figure-svg .delay-3 {
+  animation-delay: -2s;
+}
+.figure-svg .scene-bubble,
+.figure-svg .lab-bubble,
+.figure-svg .scene-particle,
+.figure-svg .scene-gas,
+.figure-svg .lab-particle,
+.figure-svg .lab-gas-particle,
+.figure-svg .lab-energy-dot {
+  animation: particle-drift 2.8s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .scene-gas.reverse,
+.figure-svg .lab-gas-particle.reverse {
+  animation-name: particle-drift-reverse;
+}
+.figure-svg .scene-microbe,
+.figure-svg .lab-microbe,
+.figure-svg .lab-antibody,
+.figure-svg .lab-energy {
+  animation: microbe-wander 3.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .scene-microbe.resistant,
+.figure-svg .lab-microbe.resistant {
+  filter: drop-shadow(0 0 5px color-mix(in srgb, var(--f-red) 40%, transparent));
+}
+.figure-svg .scene-pulse,
+.figure-svg .scene-heart,
+.figure-svg .scene-breathe,
+.figure-svg .lab-pulse,
+.figure-svg .lab-heart,
+.figure-svg .lab-breathe {
+  animation: biological-pulse 1.9s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .scene-balance {
+  animation: balance-settle 4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .scene-substrate,
+.figure-svg .lab-substrate {
+  animation: substrate-binding 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.figure-svg .scene-curve,
+.figure-svg .lab-curve {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  animation: draw-curve 2.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.figure-svg .scene-coil {
+  stroke-dasharray: 22 8;
+  animation: flow-dash 4s linear infinite;
+}
+.figure-svg .scene-hominin,
+.figure-svg .scene-runner {
+  animation: figure-step 2.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+}
+.figure-svg .lab-visual {
+  max-height: 27rem;
+}
+.figure-svg .lab-scene {
+  transform-origin: 210px 98px;
+  animation: scene-arrive 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
 .figure-svg .sky {
   fill: var(--f-sky);
 }
@@ -1795,4 +1916,59 @@ article[data-lb] .panel {
 }
 .figure-svg .exp-part:hover {
   opacity: 1;
+}
+
+@keyframes scene-arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes hotspot-pulse {
+  0%, 100% { opacity: 0.1; transform: scale(0.85); transform-origin: center; }
+  45% { opacity: 0.45; transform: scale(1.18); transform-origin: center; }
+}
+@keyframes flow-dash {
+  to { stroke-dashoffset: -52; }
+}
+@keyframes particle-drift {
+  0%, 100% { transform: translate(0, 5px); opacity: 0.35; }
+  50% { transform: translate(7px, -12px); opacity: 0.95; }
+}
+@keyframes particle-drift-reverse {
+  0%, 100% { transform: translate(0, -5px); opacity: 0.3; }
+  50% { transform: translate(-7px, 12px); opacity: 0.9; }
+}
+@keyframes microbe-wander {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  50% { transform: translate(5px, -4px) rotate(4deg); }
+}
+@keyframes biological-pulse {
+  0%, 100% { transform: scale(0.96); }
+  45% { transform: scale(1.06); }
+}
+@keyframes balance-settle {
+  0%, 100% { transform: rotate(-1.5deg); }
+  50% { transform: rotate(1.5deg); }
+}
+@keyframes substrate-binding {
+  0%, 100% { transform: translateX(0); }
+  55% { transform: translateX(-24px) scale(0.95); }
+}
+@keyframes draw-curve {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes figure-step {
+  0%, 100% { transform: translateY(0) rotate(-0.8deg); }
+  50% { transform: translateY(-4px) rotate(0.8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .figure-svg *,
+  .figure-svg::before,
+  .figure-svg::after {
+    animation: none !important;
+    transition-duration: 0s !important;
+  }
+  .figure-svg .scene-curve,
+  .figure-svg .lab-curve {
+    stroke-dashoffset: 0;
+  }
 }

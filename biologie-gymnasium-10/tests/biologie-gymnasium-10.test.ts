@@ -102,8 +102,11 @@ describe("course contract", () => {
         expect(markup).toContain("aria-label=");
         expect(markup).toContain('class="exp-panel"');
         expect(markup).toContain('class="exp-detail"');
+        expect(markup).toContain('class="bio-scene"');
+        expect(markup).toMatch(/class="scene-hotspot\b/);
         expect((markup.match(/class="exp-btn\b/g) ?? []).length).toBe(4);
         expect((markup.match(/class="exp-part\b/g) ?? []).length).toBe(4);
+        expect((markup.match(/class="scene-hotspot(?: |")/g) ?? []).length).toBe(4);
         expect(renderFigure(id, 2)).toContain('data-part="2" role="tab" aria-selected="true"');
         expect(markup).not.toMatch(/\b(NaN|undefined|Infinity)\b/);
         expect(markup).not.toMatch(/<img[^>]+https?:/i);

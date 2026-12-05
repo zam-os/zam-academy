@@ -1,6 +1,6 @@
 # Biologie 10 Gymnasium · ZAM Academy
 
-Ein gemeinsamer Lernpfad für alle Ausbildungsrichtungen am bayerischen Gymnasium. Das Paket umfasst **24 Lektionen**, **24 interaktive vierteilige SVG-Schaubilder**, **16 eingebettete Modellansichten aus zehn Modelltypen**, **48 Schreibaufgaben auf zwei Niveaus** und **73 ZAM-Karten**. Es folgt allen vier Lernbereichen des offiziellen [LehrplanPLUS Biologie 10 Gymnasium](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie).
+Ein gemeinsamer Lernpfad für alle Ausbildungsrichtungen am bayerischen Gymnasium. Das Paket umfasst **24 Lektionen**, **24 thematisch illustrierte, interaktive SVG-Szenen**, **16 eingebettete Modellansichten aus zehn Modelltypen mit animierten biologischen Prozessen**, **48 Schreibaufgaben auf zwei Niveaus** und **73 ZAM-Karten**. Es folgt allen vier Lernbereichen des offiziellen [LehrplanPLUS Biologie 10 Gymnasium](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/biologie).
 
 | Lernbereich | Lektionen | Beispiele interaktiver Arbeit |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ Jede Lektion bietet eine Erklärung mit Beispiel und Merksatz, einen Schnellchec
 
 - **Geteiltes Gerät / Benutzerkonto:** Lernstand und freie Antworttexte bleiben nur im verwendeten Browser. Teile sich ein Benutzerkonto mehrere Lernende, löscht **Lokalen Fortschritt zurücksetzen** Abschlüsse und Texte; der Marker „Wo bleibt mein Text?“ erinnert direkt neben dem Eingabefeld daran.
 - **Praktische Unterrichtsanteile:** Drei Kompetenzerwartungen zu realen Messungen, selbständiger Fachquellenrecherche und Fossilmaterial sind in [coverage.json](coverage.json) als `supported` markiert und werden durch Unterricht im Fachraum ergänzt.
-- **Entwicklungsstand:** Startversion `0.0`. Fachliche Lehrkraftprüfung und kuratierte Erklärvideos sind noch offen.
+- **Entwicklungsstand:** Paketversion `0.1`. Fachliche Lehrkraftprüfung und kuratierte Erklärvideos sind noch offen.
 
 Die [Abdeckungsmatrix](coverage.json) ordnet alle 28 Kompetenzerwartungen wortgetreu den Lektionen zu. Die [Dokumentation](../docs/biologie-gymnasium-10-coverage.md) hält Curriculum- und Quellenprüfung fest. Thomas hat das Mapping in [replaces-de-by.json](replaces-de-by.json) am 5. Dezember 2026 freigegeben: Die vollständige Altkartenfrage `…J04` geht ungeteilt auf `b10-humanevolution-altfrage` über; die drei übrigen Historien bleiben aktiv.
 

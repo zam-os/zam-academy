@@ -31,6 +31,8 @@ it.each(Object.entries(LABS))(
     for (const state of states) {
       const graphic = def.draw(state);
       expect(graphic).toMatch(/^<svg\b/);
+      expect(graphic).toContain('class="lab-scene"');
+      expect(graphic).toContain('class="lab-value-bar"');
       expect(graphic).not.toMatch(/NaN|undefined|Infinity/);
       expect(def.readout(state).length).toBeGreaterThan(20);
       def.goals(state).forEach((goal, index) => {
