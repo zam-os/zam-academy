@@ -10,7 +10,7 @@
       "Makronährstoffe liefern chemische Energie und Baustoffe. Kohlenhydrate, Fette und Proteine werden für Stoffwechsel, Bewegung, Temperaturregulation, Wachstum und Regeneration unterschiedlich abgebaut oder umgebaut.",
       "Das System bleibt nur dann funktionsfähig, wenn Aufnahme, Transport, Umsetzung, Speicher und Abgabe aufeinander abgestimmt sind. Eine einzelne Zahl wie „Kalorien“ beschreibt nicht den Baustoffbedarf, Vitamine, Mineralsalze, Wasser oder individuelle Lebensbedingungen."
     ],
-    "example": "Ein sporttreibender Körper nimmt beim Essen Nährstoffe auf, speichert überschüssige Glucose als Glykogen und Proteine für Reparaturmaterial. Beim Laufen wird chemische Energie in Wärme und muskuläre Arbeit umgesetzt; Kohlenstoffdioxid und Wasser werden abgegeben.",
+    "example": "Ein sporttreibender Körper nimmt beim Essen Nährstoffe auf, speichert überschüssige Glucose als Glykogen und nutzt zugeführte Aminosäuren als Baustoffe für Reparaturmaterial. Beim Laufen wird chemische Energie in Wärme und muskuläre Arbeit umgesetzt; Kohlenstoffdioxid und Wasser werden abgegeben.",
     "takeaway": "Der Mensch ist ein offenes System: Stoff- und Energieaufnahme, Umbau, Nutzung, Speicherung und Abgabe müssen zusammenspielen, damit Körperfunktionen erhalten bleiben.",
     "sourceIds": [
       "lehrplan",
@@ -377,7 +377,7 @@
     "period": "B10 LB 3 · Stoffwechsel im Menschen",
     "intro": "Mund, Magen und Dünndarm arbeiten mit Bewegung, Säften und Enzymen zusammen. Wo erfolgen mechanische Zerkleinerung und welcher Schritt macht Makromoleküle klein genug?",
     "paragraphs": [
-      "Im Mund zerkleinern Zähne, vermischen Speichel und schlucken Peristaltik; Speichelenzyme beginnen beim stärkehaltigen Anteil. Im Magen werden Nahrung und Säure gemischt, Proteine teilweise verändert und der Brei portionsweise weitergegeben.",
+      "Im Mund zerkleinern Zähne den Bissen und Speichel vermischt ihn mit Flüssigkeit; Speichelenzyme beginnen beim stärkehaltigen Anteil. Die Peristaltik der Speiseröhre transportiert den Bissen in den Magen. Dort werden Nahrung und Säure gemischt, Proteine teilweise verändert und der Brei portionsweise weitergegeben.",
       "Der Dünndarm erhält Galle für die Emulgierung von Fetten und Verdauungssäfte mit Enzymen. Schrittweise werden Kohlenhydrate zu Einfachzuckern, Fette zu Fettsäuren und Glycerinbausteinen sowie Proteine zu Aminosäuren und kleine Peptide zerlegt.",
       "Peristaltik transportiert den Nahrungsbrei, während Ballaststoffe das Volumen erhöhen und die Bewegung unterstützen. Die Räume, pH-Werte und Enzyme sind angepasst; resorbierbare Teilchen sind klein genug, um die Dünndarmwand zu überwinden."
     ],
@@ -494,7 +494,7 @@
       "b10-resorption"
     ],
     "quiz": {
-      "question": "Warum verkürzen Kapillaren in einer Darmzotte die Resorption?",
+      "question": "Warum verkürzen Kapillaren in einer Darmzotte den Diffusionsweg bei der Resorption?",
       "answer": "Das Blut nimmt resorbierte wasserlösliche Stoffe nahe an der Epitheloberfläche auf und hält den Abtransport kurz.",
       "wrong": [
         "Kapillaren erzeugen zusätzliche Darmenzyme im Lumen.",
@@ -724,7 +724,7 @@
           "feedback": "Konzentrationsunterschied treibt die Abgabe."
         },
         {
-          "text": "In den Mitochondrien wird Sauerstoff als letzter Elektronenakzeptor der aeroben Zellatmung genutzt.",
+          "text": "In den Mitochondrien wird Sauerstoff bei der aeroben Zellatmung verbraucht.",
           "target": 5,
           "feedback": "Das Gas ermöglicht die vollständige Oxidation zur Energiebereitstellung."
         }

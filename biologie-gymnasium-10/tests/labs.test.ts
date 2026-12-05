@@ -61,9 +61,12 @@ it("models enzyme optimum, diffusion factors, ATP pathways, nutrition balance an
 
   const gas = LABS.gasaustausch.init();
   const thick = LABS.gasaustausch.draw(gas);
+  applyControl(gas, "flaeche", 85);
+  applyControl(gas, "gefaelle", 80);
+  applyControl(gas, "dicke", 1);
+  expect(LABS.gasaustausch.draw(gas)).toContain(">68 %</text>");
   applyControl(gas, "flaeche", 100);
   applyControl(gas, "gefaelle", 100);
-  applyControl(gas, "dicke", 1);
   expect(LABS.gasaustausch.draw(gas)).not.toBe(thick);
   expect(LABS.gasaustausch.goals(gas).every((goal) => goal.met)).toBe(true);
   expect(LABS.gasaustausch.readout(gas)).toContain("sehr günstig");
@@ -72,8 +75,10 @@ it("models enzyme optimum, diffusion factors, ATP pathways, nutrition balance an
   applyControl(sprint, "sauerstoff", "gering");
   applyControl(sprint, "intensitaet", "hoch");
   expect(LABS.atp.goals(sprint)[1].met).toBe(true);
-  expect(LABS.atp.readout(sprint)).toContain("anaerobe Weg stark");
+  expect(LABS.atp.readout(sprint)).toContain("anaerobe Weg relativ stark");
+  const shortSprint = LABS.atp.draw(sprint);
   applyControl(sprint, "dauer", 180);
+  expect(LABS.atp.draw(sprint)).not.toBe(shortSprint);
   expect(LABS.atp.goals(sprint)[2].met).toBe(true);
 
   const meal = LABS.ernaehrung.init();
@@ -81,6 +86,7 @@ it("models enzyme optimum, diffusion factors, ATP pathways, nutrition balance an
   applyControl(meal, "protein", 30);
   applyControl(meal, "fett", 20);
   expect(LABS.ernaehrung.goals(meal).every((goal) => goal.met)).toBe(true);
+  expect(LABS.ernaehrung.draw(meal)).toContain("2.270 kJ");
 
   const fossil = LABS.fossilien.init();
   applyControl(fossil, "befund", "becken");

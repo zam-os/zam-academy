@@ -151,8 +151,8 @@ export const ernaehrung: LabDef = {
     const carbs = result(state, "kohlenhydrate", 30);
     const protein = result(state, "protein", 10);
     const fat = result(state, "fett", 10);
-    const total = carbs * 4 + protein * 4 + fat * 9;
-    return svg("Modellmahlzeit", `${fmtDe(total)} kJ aus den gewählten Makronährstoffen (vereinfachte Energieeinheiten).`, [
+    const total = carbs * 17 + protein * 17 + fat * 37;
+    return svg("Modellmahlzeit", `${fmtDe(total)} kJ nach den vereinfachten Richtwerten 17 / 17 / 37 kJ je Gramm.`, [
       ["Kohlenhydrate", Math.min(100, carbs / 0.8), "var(--f-amber)"],
       ["Protein", Math.min(100, protein / 0.6), "var(--f-blue)"],
       ["Fett", Math.min(100, fat / 0.6), "var(--f-purple)"],
@@ -203,7 +203,12 @@ export const gasaustausch: LabDef = {
     { text: "Verkürze die Diffusionsstrecke auf 1 µm.", met: result(state, "dicke", 3) === 1 },
   ],
   draw: (state) => {
-    const rate = Math.min(100, (result(state, "flaeche", 45) * result(state, "gefaelle", 20)) / (result(state, "dicke", 3) * 700));
+    const rate = Math.min(
+      100,
+      (result(state, "flaeche", 45) *
+        result(state, "gefaelle", 20)) /
+        (result(state, "dicke", 3) * 100),
+    );
     return svg("Alveolare Diffusion", "Nettofluss steigt mit Fläche und Gefälle, sinkt mit Strecke.", [
       ["Fläche", result(state, "flaeche", 45), "var(--f-green)"],
       ["Konzentrationsgefälle", result(state, "gefaelle", 20), "var(--f-blue)"],
@@ -258,18 +263,32 @@ export const atp: LabDef = {
     { text: "Vergleiche eine Belastung von drei Minuten.", met: result(state, "dauer", 10) >= 180 },
   ],
   draw: (state) => {
+    const duration = result(state, "dauer", 10);
+    const ramp = Math.max(0, Math.min(1, (duration - 10) / 110));
     const oxygen = state.sauerstoff === "hoch" ? 90 : state.sauerstoff === "mittel" ? 55 : 20;
-    const aerobic = oxygen - (state.intensitaet === "hoch" ? 20 : 0);
-    const anaerobic = state.intensitaet === "hoch" ? 90 - oxygen * 0.35 : state.intensitaet === "mittel" ? 40 : 15;
-    const direct = Math.max(5, 70 - result(state, "dauer", 10) / 3);
-    return svg("Energiebeiträge der Muskelzelle", `Zeit: ${state.dauer} s; Intensität und Sauerstoff bestimmen den relativen Verlauf.`, [
+    const intensity = state.intensitaet === "hoch" ? 1.15 : state.intensitaet === "mittel" ? 1 : 0.65;
+    const oxygenPenalty = state.sauerstoff === "gering" ? 1.2 : state.sauerstoff === "mittel" ? 1 : 0.75;
+    const aerobicRaw = oxygen * (0.18 + ramp * 0.82) * intensity;
+    const anaerobicBase =
+      state.intensitaet === "hoch" ? 78 : state.intensitaet === "mittel" ? 42 : 18;
+    const anaerobicRaw =
+      anaerobicBase *
+      oxygenPenalty *
+      (1 - ramp * (state.sauerstoff === "gering" ? 0.12 : 0.45));
+    const directRaw = Math.max(5, 72 - duration * 0.37);
+    const total = directRaw + aerobicRaw + anaerobicRaw;
+    const normalize = (value: number) => (100 * value) / total;
+    const direct = normalize(directRaw);
+    const aerobic = normalize(aerobicRaw);
+    const anaerobic = normalize(anaerobicRaw);
+    return svg("Energiebeiträge der Muskelzelle", `Zeit: ${duration} s; die Dauer verschiebt den Mix von direktem Vorrat, Aerobie und Anaerobie.`, [
       ["direkter ATP-Anteil", direct, "var(--f-amber)"],
       ["aerobe Ausbeute", aerobic, "var(--f-blue)"],
       ["anaerober Beitrag", anaerobic, "var(--f-red)"],
     ]);
   },
   readout: (state) =>
-    `Bei ${state.intensitaet} Intensität und ${state.sauerstoff} Sauerstoffversorgung nach ${state.dauer} s ist ${state.sauerstoff === "gering" && state.intensitaet === "hoch" ? "der anaerobe Weg stark, liefert pro Glucose aber wenig ATP" : state.sauerstoff === "hoch" && state.intensitaet !== "hoch" ? "der aerobe Weg dominant und ergiebig" : "die Energieversorgung gemischt"}.`,
+    `Bei ${state.intensitaet} Intensität und ${state.sauerstoff} Sauerstoffversorgung nach ${state.dauer} s ist ${state.sauerstoff === "gering" && state.intensitaet === "hoch" ? "der anaerobe Weg relativ stark, liefert pro Glucose aber wenig ATP" : state.sauerstoff === "hoch" && state.intensitaet !== "hoch" && result(state, "dauer", 10) >= 120 ? "der aerobe Weg dominant und ergiebig" : "die Energieversorgung gemischt"}. Mit steigender Dauer sinkt der Anteil des direkten Vorrats; Aerobie nimmt zu.`,
 };
 
 export const fossilien: LabDef = {

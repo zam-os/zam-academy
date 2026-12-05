@@ -139,7 +139,7 @@
       "title": "Aussagen aus einer Messreihe einordnen",
       "instruction": "Ordne die vier Beobachtungen ihrer Rolle im Erkenntnisweg zu.",
       "categories": [
-        "Rohdatum",
+        "Rohdaten",
         "Muster",
         "Fehlerquelle",
         "begrenzte Deutung"
@@ -274,7 +274,7 @@
         ]
       },
       "2": {
-        "prompt": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur zu langsamere Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
+        "prompt": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur eine zu langsame Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
         "hints": [
           "Welche Wirkung hat Temperatur unterhalb und oberhalb des Optimums?",
           "Wie stellst du reversible Bewegungsenergie und irreversible Denaturierung dar?"

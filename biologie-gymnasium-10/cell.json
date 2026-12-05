@@ -287,7 +287,7 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
-          "question": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur zu langsamere Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
+          "question": "Messdaten zeigen, dass ein Enzymmodell bei niedriger Temperatur eine zu langsame Reaktion vorhersagt, bei 80 °C aber fälschlich immer schneller. Entwickle daraus ein verbessertes Modell.",
           "concept": "Jedes Modell beantwortet nur einen begrenzten Ausschnitt; prüfe seine Vorhersagen, nenne ausgelassene Eigenschaften und entwickle bei Bedarf ein alternatives Modell.",
           "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-modell-grenzen",
           "sample_solution": "Das Modell ergänzt eine Optimumskurve. Unterhalb des Optimums bewegen sich Teilchen bei steigender Temperatur schneller; oberhalb verliert das Protein seine räumliche Struktur und das aktive Zentrum passt nicht mehr zum Substrat. Die neue Darstellung trennt deshalb die RGT-Regel von Denaturierung und darf nicht unendlich steigende Aktivität behaupten."
@@ -1343,7 +1343,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Warum verkürzen Kapillaren in einer Darmzotte die Resorption?",
+          "question": "Warum verkürzen Kapillaren in einer Darmzotte den Diffusionsweg bei der Resorption?",
           "concept": "Das Blut nimmt resorbierte wasserlösliche Stoffe nahe an der Epitheloberfläche auf und hält den Abtransport kurz.",
           "source_link": "https://academy.zam-os.org/biologie-gymnasium-10/#lesson=b10-resorption",
           "fast_check": {

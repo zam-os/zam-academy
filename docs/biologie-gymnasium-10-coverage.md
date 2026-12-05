@@ -50,6 +50,8 @@ Der einzige relevante Legacy-Bestand ist `de-by:gymnasium-10-biologie-evolutions
 
 Der Status ist absichtlich `proposal-only`, `approved` bleibt `null`, und `cell.json` enthält weder `replaces` noch `retired_items`. Damit wird kein Lernverlauf automatisch übertragen. Thomas muss die B-Zuordnung ausdrücklich prüfen und genehmigen; erst danach darf die Mappingdatei und die Zelle geändert werden.
 
+`biologie-gymnasium-9/replaces-de-by.json` führt dieselbe Alt-Zelle für `…J02`–`…J04` bereits als Kategorie C `keep-active`; nur `…J01` wurde dort genehmigt übertragen. Deshalb müssen B9- und B10-Vorschlag bei einer späteren Freigabe von `…J04` gemeinsam betrachtet werden; eine gegenteilige Disposition derselben Alt-ID darf nicht stillschweigend entstehen.
+
 ## Qualitätsprüfung
 
 - `npm test`: 101 Tests in 4 Dateien; Curriculumcheck meldet 28/0 und den bytegenauen Legacy-Snapshot.
