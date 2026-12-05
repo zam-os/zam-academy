@@ -164,7 +164,7 @@ function renderPath(): void {
 	const next = visible.find((lesson) => !isComplete(progress, lesson.id)) ?? visible[0];
 	main.innerHTML = `${routeNotice ? `<p class="notice" role="status">${esc(routeNotice)}</p>` : ""}
     <section class="hero">
-      <div><h1>Englisch 10</h1><p>Übe Bewerbung, Dienstleistungen, Sprachmittlung, Type II/III, Passiv, indirekte Rede, Global English und die Themen von Arbeitswelt bis Jugendkultur im M10-Lernpfad.</p><button type="button" class="button accent" id="continue">${completion(progress).completed ? "Weiterüben" : "Mit Englisch starten"} <span aria-hidden="true">↗</span></button><p class="small">${visible.length} Lektionen · zwei Aufgabenstufen</p></div>
+      <div><h1>Englisch 10</h1><p>Übe Bewerbung, Dienstleistungen, Sprachmittlung, if-clauses Typ II/III, Passiv, indirekte Rede, Global English und die Themen von Arbeitswelt bis Jugendkultur im M10-Lernpfad.</p><button type="button" class="button accent" id="continue">${completion(progress).completed ? "Weiterüben" : "Mit Englisch starten"} <span aria-hidden="true">↗</span></button><p class="small">${visible.length} Lektionen · zwei Aufgabenstufen</p></div>
       <aside class="hero-note"><strong>Deine nächste Lektion</strong><p lang="en">${esc(next.title)}</p><p class="small">${esc(next.skill)}</p></aside>
     </section>
     <div class="path-heading"><h2>Dein Lernpfad · M10</h2><div class="path-filters">${levelSelect()}</div></div>

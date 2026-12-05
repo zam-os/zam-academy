@@ -82,7 +82,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Notiere auf Englisch eine Stärke, Noras konkreten Beleg und eine höfliche Rückfrage.",
-				"model": "Nora is organised. She made and checked the tool list. She asks, “Could you tell me which entrance I should use?”",
+				"model": "Nora is organised. She organised the material list and checked every tool. She asks, “Could you tell me which entrance I should use?”",
 				"criteria": [
 					"Nenne eine Stärke.",
 					"Belege sie mit Noras Handlung.",
@@ -277,7 +277,7 @@
 		"skill": "Bei Bank, Behörde oder Agentur Zweck, Dokument und nächsten Schritt klären",
 		"paragraphs": [
 			"Bei einer Behörde, Bank oder Agentur trennst du Anliegen, benötigte Unterlage und Frist. Frage nicht sofort nach jeder Information, sondern ordne: Warum meldet sich die Person, welches Dokument liegt vor und welcher Schritt folgt? So vermeidest du ein Gespräch, in dem wichtige Bedingungen überhört werden.",
-			"Eine gute Nachfrage wiederholt den entscheidenden Teil: “So I need to bring the signed form and a photo, is that right?” Das zeigt Verständnis, ohne eine neue Zusage zu erfinden. Bei einer fehlenden Unterlage fragst du nach einer Alternative oder einem weiteren Termin; du behauptest nicht, dass eine Ausnahme bereits genehmigt sei."
+			"Eine gute Nachfrage wiederholt den entscheidenden Teil: “So I need to bring the signed form and proof of address, is that right?” Das zeigt Verständnis, ohne eine neue Zusage zu erfinden. Bei einer fehlenden Unterlage fragst du nach einer Alternative oder einem weiteren Termin; du behauptest nicht, dass eine Ausnahme bereits genehmigt sei."
 		],
 		"takeaway": "Ordne jedes Dienstleistungsgespräch in Anliegen, Nachweis und nächsten Schritt; bestätige nur, was wirklich vereinbart wurde.",
 		"material": "Public office exercise. Customer: I need to update my contact details, but I cannot come in this morning. Adviser: Please bring your signed change form and proof of your new address. You can use the late appointment on Thursday. Customer: Is a screenshot of the form enough? Adviser: No. We need the original signature this time. You may send a question by email, but the form must be handed in on Thursday. Customer: So the form and the proof must both be ready then? Adviser: Yes, and please keep the confirmation slip.",
@@ -441,8 +441,7 @@
 			{
 				"prompt": "When should the person call again? Complete: Thursday ___.",
 				"answers": [
-					"morning",
-					"on Thursday morning"
+					"morning"
 				],
 				"feedback": "Am Donnerstagvormittag wird der Bestand erneut geprüft."
 			}
@@ -501,7 +500,7 @@
 			"2": {
 				"language": "en",
 				"prompt": "Formuliere für die englischsprachige anrufende Person eine höfliche Vermittlung und ergänze eine Frage zu einem fehlenden Detail.",
-				"model": "I have been told that the bag may still be at the lost-property office. You could call on Thursday morning and bring the report if collection is possible. To check the owner, the office will ask about the colour and contents. Could you tell me which entrance it was found near?",
+				"model": "I have been told that the bag may still be at the lost-property office. You could call on Thursday morning and bring the report if collection is possible. To check the owner, the office will ask about the colour and contents. Could you confirm whether I need to show identification as well?",
 				"criteria": [
 					"Ich vermittle knapp und höflich.",
 					"Ich formuliere may statt einer Zusage.",
@@ -566,7 +565,7 @@
 		},
 		"practice": [
 			{
-				"prompt": "How many ideas should each person bring? (number word or digit)",
+				"prompt": "How many ideas does Mira propose collecting for the next meeting? (number word or digit)",
 				"answers": [
 					"three",
 					"3"
@@ -842,11 +841,9 @@
 			{
 				"prompt": "Which filler reacts with interest? (one word + ?)",
 				"answers": [
-					"really",
-					"really?",
-					"i see"
+					"really"
 				],
-				"feedback": "Really? oder I see kennzeichnet Amy und Bens Reaktion."
+				"feedback": "Really? ist die interessierte Rückfrage; I see bestätigt später eine Aussage."
 			},
 			{
 				"prompt": "Which degree adverb strengthens “sure”? (one word)",
@@ -1091,7 +1088,7 @@
 		"title": "People and places with whose and whom",
 		"skill": "Defining relative clauses mit whose und whom präzise bilden",
 		"paragraphs": [
-			"Defining relative clauses machen klar, welche Person oder Sache gemeint ist. Nach Menschen kann who das Subjekt ersetzen, whom das Objekt; whose zeigt Besitz. Wenn du whom in einem informelleren Satz vermeiden willst, lässt du es am Ende nicht mit einer unklaren Präposition stehen, sondern wählst bewusst eine vollständige formelle Form.",
+			"Defining relative clauses machen klar, welche Person oder Sache gemeint ist. Nach Menschen kann who das Subjekt ersetzen, whom das Objekt; whose zeigt Besitz. Im formellen Englisch steht whom als Verbobjekt oder nach einer Präposition, zum Beispiel „the person to whom we spoke“. Informell benutzt du who oder lässt das Objektpronomen aus: „the person we spoke to“.",
 			"Beispiel: “The colleague whose report was incomplete checked the file” bestimmt die Kollegin oder den Kollegen über den Bericht. “The adviser whom we thanked explained the route” macht we thanked = Verb + Objekt und whom = Objekt deutlich. Keine Kommata stehen bei einem bestimmenden Relativsatz."
 		],
 		"takeaway": "Defining relative clauses identifizieren; whose zeigt Besitz, whom bezeichnet das formelle Objekt.",
@@ -1238,11 +1235,11 @@
 		},
 		"practice": [
 			{
-				"prompt": "Complete: Priya speaks ___ slowly than Leo. (more)",
+				"prompt": "Complete: Priya speaks ___ slowly than Leo.",
 				"answers": [
-					"more slowly"
+					"more"
 				],
-				"feedback": "Slowly is a longer adverb, so more slowly compares two speakers."
+				"feedback": "Die Lücke ist more: Priya speaks more slowly than Leo."
 			},
 			{
 				"prompt": "Complete: Sam explained the dates ___. (careful)",
@@ -1277,7 +1274,7 @@
 						"careful"
 					],
 					"answer": "more carefully",
-					"explanation": "Mehr carefully ist der Vergleich zweier Handlungen."
+					"explanation": "More carefully ist der Vergleich zweier Handlungen."
 				},
 				{
 					"label": "Mehrere vergleichen",
@@ -1427,7 +1424,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Write three lines: how long, since when and what result Nora now has. Use present perfect progressive and simple.",
-				"model": "Nora has been comparing training routes for two weeks. She has been doing this since Monday, and she has now shortlisted three routes. She has not made the final decision.",
+				"model": "Nora has been checking training offers since Monday. For two hours, she has been comparing transport costs and working times. She has now shortlisted three routes, but she has not made the final decision.",
 				"criteria": [
 					"Ich verwende for und since korrekt.",
 					"Ich unterscheide laufende Tätigkeit und Ergebnis.",
@@ -1558,7 +1555,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Retell the four-step timeline in past order, using the past perfect twice.",
-				"model": "Kenan had saved the first version before a teacher checked the wording. After the teacher had approved the changes, Kenan sent the final form. The office called later and explained that the reference had not arrived.",
+				"model": "Kenan had saved the first version before a teacher checked the wording. After the teacher had checked the wording, Kenan sent the final form. The office called later and explained that the reference had not arrived.",
 				"criteria": [
 					"Ich setze zwei frühe Ereignisse ins past perfect.",
 					"Ich halte die Reihenfolge nachvollziehbar.",
@@ -2034,10 +2031,9 @@
 			{
 				"prompt": "Complete: The appointment is sent ___ email.",
 				"answers": [
-					"by",
-					"in"
+					"by"
 				],
-				"feedback": "By email oder in an email can mark the means; the actor remains unknown."
+				"feedback": "The sentence needs by email; the actor remains unknown."
 			}
 		],
 		"workshop": {
@@ -2270,7 +2266,7 @@
 		"skill": "Weitere phrasal verbs nach ihrer Bedeutung im Kontext wählen",
 		"paragraphs": [
 			"Phrasal verbs bestehen aus Verb und Partikel und sind oft nicht aus ihren Einzelteilen zu erraten. M10 verlangt weitere Wendungen wie look out for, put up with und turn up. Lerne sie als Einheit mit Bedeutung, Rolle und typischem Satz. “She put up with the delay” bedeutet, dass sie die Verzögerung aushält; up selbst trägt hier keine Bewegungsrichtung.",
-			"Der Partikel entscheidet mit: take off kann sich entfernen, take on heißt eine Aufgabe übernehmen. Verwende keine Übersetzung, wenn der Kontext eine andere Bedeutung zeigt. Ergänze ein Kollokationsbeispiel und prüfe bei transitiven Varianten, ob Objektpronomen zwischen Verb und Partikel stehen können."
+			"Der Partikel entscheidet mit: take off kann etwa „abheben“ oder „Kleidung ausziehen“ bedeuten, take on heißt eine Aufgabe übernehmen. Verwende keine Übersetzung, wenn der Kontext eine andere Bedeutung zeigt. Ergänze ein Kollokationsbeispiel und prüfe bei transitiven Varianten, ob Objektpronomen zwischen Verb und Partikel stehen können."
 		],
 		"takeaway": "Lerne phrasal verbs als Bedeutungs- und Satzmuster, nicht als isolierte Wörter.",
 		"material": "At the careers fair, please look out for the red information desk. Tessa had to put up with a noisy queue for twenty minutes. Her adviser turned up at four and handed out a new route map. Later, Tessa took on a short workshop task and wrote the three phrasal verbs in a personal example sentence.",
@@ -2620,7 +2616,7 @@
 				"criteria": [
 					"Ich erkläre die unterschiedliche Funktion.",
 					"Ich wähle passend zu einem Arbeitskontext.",
-					"Ich vermechsele -ing nicht mit einer Zeitform."
+					"Ich verwechsle -ing nicht mit einer Zeitform."
 				]
 			}
 		},
@@ -2748,7 +2744,7 @@
 				"prompt": "Reflect on a changed communication habit and include one spontaneous correction without exaggerating fluency.",
 				"model": "I used to stay silent when a sentence became difficult, but now I would rather paraphrase one word. I still correct details on the fly when I notice a mistake. That does not mean every sentence is perfect; the strategy helps me keep the conversation moving.",
 				"criteria": [
-					"Ich zeigt eine reale Vorher-nachher-Beziehung.",
+					"Ich zeige eine reale Vorher-nachher-Beziehung.",
 					"Ich nutze would rather situationsgerecht.",
 					"Ich begrenze on the fly mit einer ehrlichen Einschränkung."
 				]
@@ -2953,7 +2949,7 @@
 				"answers": [
 					"country"
 				],
-				"feedback": "A single voice has not national reach."
+				"feedback": "A single voice does not represent a whole nation."
 			}
 		],
 		"workshop": {
@@ -3853,11 +3849,11 @@
 			"Eine Grafik zeigt nicht automatisch eine allgemeine Wahrheit. Lies in der Tabelle unten zuerst Titel, Spaltenüberschriften, Einheit, Zeitraum und Stichprobe. Dann vergleichst du die Werte der Zeilen und erklärst, wo eine Aussage endet. Die Darstellung ist fiktiv; zwölf befragte Lernende einer einzelnen Klasse sagen nichts darüber aus, was Lernende überall bevorzugen."
 		],
 		"takeaway": "Lies bei Grafiken Titel, Einheit, Gruppe und Zeitraum gemeinsam; trenne beobachtete Zahl von einer weitergehenden Behauptung.",
-		"material": "Fictional class survey, not a statistic about schools: Class 9b answered during one project week. Each pupil selected one main planning method. Read the local table and its bars in the workshop; they are the evidence for your answers. The project leader says, “This helps our class plan this week; it does not tell us which method works for every class.”",
+		"material": "Fictional class survey, not a statistic about schools: Class 10b answered during one project week. Each pupil selected one main planning method. Read the local table and its bars in the workshop; they are the evidence for your answers. The project leader says, “This helps our class plan this week; it does not tell us which method works for every class.”",
 		"quiz": {
 			"optionLanguage": "de",
 			"question": "Welche Aussage bleibt im Geltungsbereich der Grafik?",
-			"answer": "Sechs von zwölf befragten 9b-Lernenden wählten in dieser Woche eine Zeitleiste.",
+			"answer": "Sechs von zwölf befragten 10b-Lernenden wählten in dieser Woche eine Zeitleiste.",
 			"wrong": [
 				"Zeitleisten sind für alle Lernenden immer am besten.",
 				"Vier Schülerinnen und Schüler aus aller Welt entschieden sich für die Fragewand."
@@ -4007,7 +4003,7 @@
 		"title": "Change a story without losing its logic",
 		"skill": "Eine komplexe Geschichte fortsetzen, umgestalten oder aus anderer Perspektive erzählen",
 		"paragraphs": [
-			"Beim Perspektivwechsel bleiben Ort und Kerneignis erhalten, aber Wissen, Ziel und Stimmung einer anderen Figur werden neu sichtbar. Verwende nur Informationen, die diese Figur wahrnehmen kann, oder markiere eine Vermutung ausdrücklich. Für das Ende brauchst du eine Ursache, eine Entscheidung und eine Folge."
+			"Beim Perspektivwechsel bleiben Ort und Kernereignis erhalten, aber Wissen, Ziel und Stimmung einer anderen Figur werden neu sichtbar. Verwende nur Informationen, die diese Figur wahrnehmen kann, oder markiere eine Vermutung ausdrücklich. Für das Ende brauchst du eine Ursache, eine Entscheidung und eine Folge."
 		],
 		"takeaway": "Eine Umgestaltung hält den Handlungskern, wechselt aber Wissensstand und Stimme; Vermutungen werden als Vermutungen markiert.",
 		"material": "Original story: At closing time, Imani found a blue folder beside the careers shelf. She opened the first page and saw only a class name, not a full name. Her friend Dario was already outside and kept sending her the same question: “Are you ready?” Imani asked the librarian to keep the folder safe. She then checked the shared project board, where one new note said, “Blue folder missing, Year 9 room, after lunch.”",
@@ -4540,7 +4536,7 @@
 			"Bei anspruchsvollen Inferenzaufgaben reicht ein einzelnes Wort nicht. Sammle mindestens zwei Belege aus verschiedenen Textteilen und trenne Wortlaut von Schluss. Formuliere vorsichtig mit „probably“, „may“ oder „suggests“. Prüfe anschließend Gegenhinweise, damit aus einer plausiblen Deutung keine behauptete Tatsache wird."
 		],
 		"takeaway": "Eine belastbare Inferenz nennt mehrere verstreute Belege, trennt sie vom Schluss und bleibt offen für alternative Deutungen.",
-		"material": "Part one of a fictional article says Mara stops applying after every interview at four. Part two says the careers adviser changed the online form three times and apologised for an incorrect time field. Part three quotes Mara: “I don't know whether the companies ever received my answers. I still want the training, but I won't pay for another form.” A later update says the form error affected only some applicants.",
+		"material": "Part one of a fictional article says Mara submitted an application and then received a message asking her to fill in a newly changed form. Part two says the careers adviser changed the online form three times and apologised for an incorrect time field. Part three quotes Mara: “I don't know whether the companies ever received my answers. I still want the training, but I won't pay for another form.” A later update says the form error affected only some applicants.",
 		"quiz": {
 			"optionLanguage": "de",
 			"question": "Welche Schlussfolgerung ist aus den Hinweisen am besten abgesichert?",

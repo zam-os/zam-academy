@@ -161,6 +161,80 @@ describe("English M10 curriculum and content", () => {
 		).toBe(false);
 	});
 
+	it("keeps the reviewed practice and model-answer edge cases internally consistent", () => {
+		const graphic = byId("e10m-advertising-infographic");
+		expect(graphic.material).toContain("Class 10b");
+		expect(graphic.material).not.toContain("Class 9b");
+		expect(graphic.quiz.answer).toContain("10b-Lernenden");
+		expect(graphic.tasks[1].model).toContain("class 10b");
+		expect(graphic.dataTable?.title).toContain("class 10b");
+		const graphicCard = cell.atoms
+			.find((atom) => atom.slug === graphic.id)
+			?.practice_items.find((item) => item.slug.endsWith("-check"));
+		expect(graphicCard?.concept).toBe(graphic.quiz.answer);
+		expect(graphicCard?.fast_check?.options[0]).toBe(graphic.quiz.answer);
+
+		const adverb = byId("e10m-adverb-comparison").practice[0];
+		expect(checkPractice([adverb], ["more"])).toEqual([true]);
+		expect(checkPractice([adverb], ["more slowly"])).toEqual([false]);
+		const passive = byId("e10m-passive-voice").practice[1];
+		expect(checkPractice([passive], ["by"])).toEqual([true]);
+		expect(checkPractice([passive], ["in"])).toEqual([false]);
+		const mediation = byId("e10m-lost-property-mediation");
+		expect(
+			checkPractice([mediation.practice[1]], ["on Thursday morning"]),
+		).toEqual([false]);
+		expect(mediation.tasks[2].model).not.toContain(
+			"which entrance it was found near",
+		);
+
+		const presentPerfect = byId("e10m-present-perfect-progressive");
+		expect(presentPerfect.tasks[1].model).toContain(
+			"since Monday",
+		);
+		expect(presentPerfect.tasks[1].model).toContain("For two hours");
+		expect(presentPerfect.tasks[1].model).not.toContain("for two weeks");
+		expect(
+			byId("e10m-youth-project-discussion").practice[0].prompt,
+		).not.toContain("each person");
+		const filler = byId("e10m-formal-speech-fillers").practice[0];
+		expect(checkPractice([filler], ["Really?"])).toEqual([true]);
+		expect(checkPractice([filler], ["I see"])).toEqual([false]);
+		expect(byId("e10m-defining-relative-clauses").paragraphs[0]).toContain(
+			"to whom we spoke",
+		);
+		expect(byId("e10m-phrasal-verbs").paragraphs[1]).toContain("abheben");
+		expect(byId("e10m-inference-strategies").material).not.toContain(
+			"after every interview at four",
+		);
+
+		const fullText = JSON.stringify(LESSONS);
+		for (const rejected of [
+			"Class 9b",
+			"9b-Lernenden",
+			"She made and checked the tool list",
+			"teacher had approved the changes",
+			"signed form and a photo",
+			"Kerneignis",
+			"Ich vermechsele",
+			"Ich zeigt",
+			"Mehr carefully",
+			"not national reach",
+		]) {
+			expect(fullText).not.toContain(rejected);
+		}
+	});
+
+	it("binds listening expectations only to lessons with a listening script", () => {
+		for (const row of coverage.rows.filter(
+			(entry) => entry.section === "Hör- und Hörsehverstehen",
+		)) {
+			for (const id of row.lessons) {
+				expect(byId(id).listening, `${id} in ${row.competence}`).toBe(true);
+			}
+		}
+	});
+
 	it("pins real ULIDs, lesson links and the 72-card public contract", () => {
 		const atoms = cell.atoms;
 		const items = atoms.flatMap((atom) => atom.practice_items);

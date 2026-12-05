@@ -8,7 +8,7 @@ Produktionsaufgaben.
 | Bereich | Inhalte |
 | --- | --- |
 | Kommunikation | Beruf, Bank und Behörden, Fundbüro-Sprachmittlung, Diskussion und Präsentation |
-| Sprachwerkstatt | `whose/whom`, Adverbvergleich, present perfect progressive, past perfect, SVO, Type II/III, Passiv, indirekte Rede, Phrasal Verbs, Kollokationen, Gerund, `used to`, `would rather` |
+| Sprachwerkstatt | `whose/whom`, Adverbvergleich, present perfect progressive, past perfect, SVO, if-clauses Typ II/III, Passiv, indirekte Rede, Phrasal Verbs, Kollokationen, Gerund, `used to`, `would rather` |
 | Welt und Gesellschaft | Global English, USA, UK und Commonwealth, Indien, Australien, Jugendkultur und Stereotypkritik |
 | Texte und Medien | Bewerbung, Leserbrief/Kommentar, Werbung und Infografik, Perspektivwechsel in einer Geschichte |
 | Lernstrategien | Wörterbuch und IPA, Wortnetze, false friends, Inferenz sowie Quellen- und Zukunftsplanung |
