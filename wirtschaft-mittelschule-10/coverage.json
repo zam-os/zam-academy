@@ -1,0 +1,144 @@
+{
+  "curriculum_m": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/wib/mittlere-reife-klasse",
+  "curriculum_m_sha256": "500f060f00661406ebace8eacfda2c8f1753b787553f732527c12a6237779b62",
+  "checked": "2026-12-05",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "M",
+      "lb": 1,
+      "competence": "wenden im Projekt die Leittextmethode selbständig an (z. B. in einer Schülerfirma, in einem Planspiel). Sie bringen eigene Themenvorschläge ein und formulieren ggf. eigene Leittexte hierzu.",
+      "lessons": ["pr-schuelerfirma-handlung", "pr-leittext-selbstaendig"],
+      "status": "supported",
+      "evidence": "Die App erarbeitet die vollständige Handlung mit einer Schülerfirma (Fünf-Phasen-Zeitleiste, Gewinn- und Soll-Ist-Rechnung) und die selbständige Leittextmethode mit eigenen Leitfragen, Zeitplan mit Puffer und Selbstkontrolle; die Durchführung im Team, die echte Schülerfirma oder das Planspiel und die Kooperation mit den Wahlpflichtfächern bleiben im Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "competence": "dokumentieren, reflektieren und verwalten aktuell, selbständig und abschließend den eigenen Berufswahlprozess, auch im Hinblick auf den eigenen Lebensplanentwurf.",
+      "lessons": ["bo-berufswahlportfolio"],
+      "status": "supported",
+      "evidence": "Die App zeigt die Inhalte des Berufswahlportfolios, eine Aktualisierungs-Rechnung mit Wochenplan und den Abschluss mit Entscheidung und Plan B sowie einen Lebensplanentwurf als Schreibaufgabe; das Führen des eigenen Portfolios und die eigene Lebensplanung bleiben beim Lernenden."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "competence": "verschaffen sich einen Überblick über das erweiterte berufliche Spektrum nach dem mittleren Schulabschluss, den regionalen und überregionalen Arbeitsmarkt sowie über weitere schulische Wege mithilfe selbständig genutzter berufswahlunterstützender Beratungsangebote.",
+      "lessons": ["bo-wege-nach-mittlerem-abschluss", "bo-arbeitsmarkt-beratung"],
+      "status": "supported",
+      "evidence": "Die App stellt FOS, BOS, Fachschule und Ausbildung mit Dauerrechnung gegenüber, erklärt die Angebots-Nachfrage-Relation regional und überregional und ordnet Beratungsangebote (Check-U, BERUFENET, Lehrstellenradar, Berufsberatung) ihren Fragen zu; die eigene Recherche im Agenturbezirk und der Beratungstermin bleiben Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "competence": "vergegenwärtigen sich Existenzgründung und unternehmerische Selbständigkeit als mögliches Langzeitziel.",
+      "lessons": ["bo-existenzgruendung"],
+      "status": "implemented",
+      "evidence": "Die Lektion erarbeitet Geschäftsidee, Businessplan, Rechtsform, Kapital und Risiken, rechnet Deckungsbeitrag, Break-even und Gewinn und lässt die Selbständigkeit im Schreibtask als Langzeitziel begründet abwägen; ein Gründungslabor macht den Break-even erfahrbar."
+    },
+    {
+      "track": "M",
+      "lb": 2,
+      "competence": "überarbeiten ggf. ihre sach- und formgerecht erstellte und inhaltlich vollständige Bewerbungsmappe für einen Ausbildungsplatz und erproben Vorstellungsgespräche. Dabei überprüfen sie ihre inhaltliche und organisatorische Vorbereitung sowie ihre persönliche Wirkung durch Kleidung, Gestik, Mimik und Sprache.",
+      "lessons": ["bo-bewerbungsmappe", "bo-vorstellungsgespraech"],
+      "status": "supported",
+      "evidence": "Die App prüft die Bestandteile der Bewerbungsmappe und Online-Formalia in einer Fallwerkstatt, rechnet einen Bewerbungszeitplan und erarbeitet Vorbereitung und persönliche Wirkung (Kleidung, Gestik, Mimik, Sprache) mit einem Auswertungsraster; die eigene Mappe und das echte Erproben im Rollenspiel bleiben Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "analysieren die regionale Wirtschafts- und Infrastruktur, indem sie die charakteristischen Merkmale von bedeutsamen Unternehmen der Region in einer Zusammenschau darstellen.",
+      "lessons": ["wi-region-unternehmen"],
+      "status": "supported",
+      "evidence": "Die App übt das Schema der Zusammenschau (Branche, Rechtsform, Beschäftigte, Produkte, Ausbildung, Infrastruktur) mit einer Modellregion und einer Anteilrechnung; die Recherche zu echten Unternehmen der eigenen Region und die Betriebserkundung bleiben Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "vergleichen wichtige wirtschaftliche Standortfaktoren miteinander und ermitteln die Gründe für regionalen wirtschaftlichen Strukturwandel.",
+      "lessons": ["wi-standortfaktoren", "wi-strukturwandel"],
+      "status": "implemented",
+      "evidence": "Die Lektionen unterscheiden harte und weiche Standortfaktoren, vergleichen zwei Standorte mit einer gewichteten Nutzwertanalyse (Labor) und ermitteln die Gründe des Strukturwandels (Technik, Globalisierung, Tertiarisierung) in einem Früher-Heute-Vergleich der Sektorenanteile."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "recherchieren und bewerten mögliche und bereits getroffene Maßnahmen zur Standortsicherung und Verbesserung der regionalen Wirtschaftsstruktur (z. B. Förderung der Existenzgründung, Schaffen und Sichern von Arbeitsplätzen, Optimierung weicher Standortfaktoren).",
+      "lessons": ["wi-standortsicherung"],
+      "status": "supported",
+      "evidence": "Die App ordnet Maßnahmen harten und weichen Faktoren zu, rechnet eine Förderwirkung (Gründungen, Arbeitsplätze, Anteil) und bewertet an Kosten, Nutzen, Nachhaltigkeit und Mitnahmeeffekten; die Recherche einer echten Maßnahme der eigenen Region bleibt Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "recherchieren und beurteilen die Verflechtungen des regionalen Wirtschaftsraums mit dem globalen Markt.",
+      "lessons": ["wi-global-verflechtung"],
+      "status": "supported",
+      "evidence": "Die App erklärt Exporte und Importe im erweiterten Wirtschaftskreislauf, rechnet Exportquote und Außenhandelssaldo und ordnet Vorgänge dem Geldfluss zu; die Recherche zu echten Verflechtungen eines regionalen Betriebs bleibt Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "stellen an Beispielen aus der Region Innovation als Voraussetzung für Wettbewerbsfähigkeit dar.",
+      "lessons": ["wi-innovation-wettbewerb"],
+      "status": "supported",
+      "evidence": "Die App unterscheidet Produkt- und Prozessinnovation, rechnet den Netto-Mehrerlös und die Amortisation und zeigt, wie Innovation Wettbewerbsfähigkeit sichert; die Darstellung eines echten regionalen Innovationsbeispiels bleibt Unterricht."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "gewinnen ein Verständnis für die Aktie als Geldanlagemöglichkeit, indem sie sich über Rechtsformen von Unternehmen, insbesondere der Kapitalgesellschaften GmbH und AG sowie über die Börse als marktwirtschaftliche Einrichtung informieren.",
+      "lessons": ["wi-rechtsformen-gmbh-ag", "wi-boerse-aktie"],
+      "status": "implemented",
+      "evidence": "Die Lektionen unterscheiden Personen- und Kapitalgesellschaften mit Haftung und Mindestkapital (GmbHG § 5, AktG §§ 7, 8), erklären die Börse als organisierten Markt mit Primär- und Sekundärmarkt und rechnen Aktienkauf, Dividende und Dividendenrendite; ein Kurslabor zeigt langfristiges Beobachten."
+    },
+    {
+      "track": "M",
+      "lb": 3,
+      "competence": "schätzen Chancen und Risiken von Aktien als eine Möglichkeit der Geldanlage und der Kapitalbeschaffung ein und treffen eine begründete Entscheidung für oder gegen Aktien als Form der Geldanlage.",
+      "lessons": ["wi-aktien-chancen-risiken"],
+      "status": "implemented",
+      "evidence": "Die Lektion stellt Chancen und Risiken gegenüber, rechnet erwartete Rendite und schlechtes Jahr eines gestreuten Mixes (Labor) und lässt im Schreibtask eine begründete Entscheidung für oder gegen Aktien mit dem magischen Dreieck aus WiB 9 treffen."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "verschaffen sich einen Überblick über die Rechtsbereiche des bürgerlichen und des öffentlichen Rechts und unterscheiden diese voneinander.",
+      "lessons": ["re-buergerliches-oeffentliches-recht"],
+      "status": "implemented",
+      "evidence": "Die Lektion ordnet Fälle dem bürgerlichen Recht (BGB: Kauf, Miete, Familie, Erbe) und dem öffentlichen Recht (Verwaltung, Strafrecht, Sozialrecht) zu und begründet die Unterscheidung an der Beziehung gleichgeordnet oder hoheitlich samt Rechtsweg."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "stellen den Grundsatz der allgemeinen Handlungsfreiheit den Einschränkungen gegenüber, die sich aus den Rechten anderer, aus der verfassungsmäßigen Ordnung sowie aus dem Sittengesetz ergeben, und leiten daraus Schlussfolgerungen für das eigene Verhalten ab.",
+      "lessons": ["re-handlungsfreiheit"],
+      "status": "implemented",
+      "evidence": "Die Lektion nennt Art. 2 Abs. 1 GG und die drei Schranken, ordnet Alltagssituationen ihnen zu und leitet im Schreibtask Schlussfolgerungen für das eigene Verhalten ab."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "bewerten die Rolle des Staates bei der Durchsetzung der Rechte und Ansprüche von Bürgerinnen und Bürgern untereinander, denen dazu der Gang zu den Gerichten ermöglicht wird.",
+      "lessons": ["re-gerichte-rechtsdurchsetzung"],
+      "status": "implemented",
+      "evidence": "Die Lektion zeigt den Ablauf eines Zivilstreits (mahnen, Mahnbescheid, Klage, Urteil, Vollstreckung), rechnet Gerichtskosten nach GKG (KV 1100 0,5 mind. 38 €, KV 1210 3,0) und das Kostenrisiko nach § 91 ZPO und bewertet die Rolle des Staates samt Alternativen."
+    },
+    {
+      "track": "M",
+      "lb": 4,
+      "competence": "leiten aus der allgemeinen Handlungsfreiheit ab, dass die Vertragsfreiheit sich auf nahezu alle Gebiete des bürgerlichen Rechts erstreckt.",
+      "lessons": ["re-vertragsfreiheit"],
+      "status": "implemented",
+      "evidence": "Die Lektion leitet die Vertragsfreiheit aus Art. 2 Abs. 1 GG ab, erklärt Antrag und Annahme mit Bindung (§ 145 BGB), nennt Gebiete und Grenzen (§ 134, § 138 BGB) und rechnet eine Kaufvertragssumme."
+    },
+    {
+      "track": "M",
+      "lb": 5,
+      "competence": "stellen den Zusammenhang von technischer Innovation und wirtschaftlicher Entwicklung an ausgewählten aktuellen Beispielen her und reflektieren perspektivisch deren Auswirkungen auf die nationale und internationale Wirtschaft.",
+      "lessons": ["te-innovation-wirtschaft"],
+      "status": "implemented",
+      "evidence": "Die Lektion verbindet technische Innovation mit Produktivität und Stückkosten, zeigt am Automatisierungsmodell (Wiederholung aus WiB 9) wegfallende und neue Stellen samt Weiterbildung und reflektiert im Schreibtask nationale und internationale Auswirkungen an aktuellen Beispielen."
+    }
+  ]
+}
