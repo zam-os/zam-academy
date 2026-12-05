@@ -1,0 +1,474 @@
+[
+  {
+    "id": "b10-oekosystem-mensch",
+    "lb": 2,
+    "title": "Der Körper als Ökosystem",
+    "period": "B10 LB 2 · Ökosystem Mensch",
+    "intro": "Auf Haut, Schleimhäuten und im Darm leben Mikroorganismen mit dem Menschen zusammen. Aus den Beziehungen entstehen Nutzen, Neutralität oder Krankheit.",
+    "paragraphs": [
+      "Biozönosen bestehen aus vielen Organismen, die Ressourcen und Lebensräume teilen. Der menschliche Körper stellt dafür unterschiedliche Bedingungen bereit: saure Haut, sauerstoffarme Darmbereiche, konstante Temperatur und Nährstoffe.",
+      "Symbionten können Nährstoffe aufschließen, schützende Stoffe bilden und Ansiedlungsräume besetzen. Parasiten nutzen den Wirt und schädigen ihn; Krankheitserreger können Gewebe verändern, Giftstoffe freisetzen oder durch starke Vermehrung Symptome erzeugen.",
+      "Die Beziehungen sind dynamisch. Ernährung, Medikamente, Hygiene, Hautverletzung und Immunsituation verschieben Populationen und können ein bislang angepasstes Zusammenleben stören. Gesunde Lebensführung bedeutet nicht, alle Mikroorganismen zu beseitigen."
+    ],
+    "example": "Viele Darmbakterien können Pflanzenfasern abbauen, die menschliche Enzyme nicht spalten. Sie gewinnen daraus Energie und bilden Stoffe, die Darmzellen nutzen können. Nach einem breiten Antibiotikaeinsatz können empfindliche Populationen stark abnehmen; robuste oder resistente Gruppen gewinnen vorübergehend Raum.",
+    "takeaway": "Der Mensch lebt als Ökosystem mit Symbionten, Parasiten und potenziellen Krankheitserregern; wirksame Hygiene und Therapie sollen Übertragung und Krankheit begrenzen, ohne jede nützliche Gemeinschaft zu beseitigen.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-oekosystem-mensch"
+    ],
+    "quiz": {
+      "question": "Welche Aussage beschreibt Symbionten im menschlichen Körper angemessen?",
+      "answer": "Sie können Nährstoffe für sich nutzen und zugleich Schutz oder verwertbare Stoffe für den Menschen liefern.",
+      "wrong": [
+        "Sie verursachen in jeder Zahl und an jeder Körperstelle Krankheit.",
+        "Sie sind ausschließlich im Darm vorhanden und daher auf Haut ohne Bedeutung."
+      ],
+      "explanation": "Symbionten leben in einer für sie günstigen, oft wechselseitig nützlichen Beziehung zum Wirt und besetzen verschiedene Körperbiotope."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beziehungen im Ökosystem Mensch",
+      "instruction": "Ordne vier Mikrobenbeschreibungen der passenden Beziehung zu.",
+      "categories": [
+        "Symbiose",
+        "Kommensalismus",
+        "Parasitismus",
+        "Pathogen unter Bedingungen"
+      ],
+      "entries": [
+        {
+          "text": "Darmbakterien gewinnen Nährstoffe aus Fasern und bilden für Darmzellen nutzbare Stoffe.",
+          "target": 0,
+          "feedback": "Beide Partner profitieren: Symbiose."
+        },
+        {
+          "text": "Hautbakterien nutzen Talg, ohne dort unter normalen Bedingungen Schaden oder Vorteil zu verursachen.",
+          "target": 1,
+          "feedback": "Der Mikroorganismus profitiert, der Wirt bleibt unbeeinflusst."
+        },
+        {
+          "text": "Plasmodien vermehren sich in Wirtszellen und schädigen dabei den Menschen.",
+          "target": 2,
+          "feedback": "Der Parasit profitiert auf Kosten des Wirts."
+        },
+        {
+          "text": "Ein Keim der Hautflora gelangt über eine tiefe Verletzung ins Gewebe und verursacht Entzündung.",
+          "target": 3,
+          "feedback": "Der normale Besiedler wird unter veränderten Bedingungen pathogen."
+        }
+      ],
+      "conclusion": "Die Beziehung hängt vom Organismus, Standort, der Wirtssituation und dem Eingriff in das Körperökosystem ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Werbung verspricht, mit einem täglichen Desinfektionsmittel alle Mikroorganismen vom Körper zu entfernen. Bewerte das Versprechen biologisch und leite eine begrenzte Hygieneregel ab.",
+        "hints": [
+          "Welche Körperbesiedler können nützlich oder neutral sein?",
+          "Bei welchen Situationen ist gezielte Keimreduktion sinnvoll?"
+        ],
+        "model": "Haut und Schleimhäute sind besiedelte Ökosysteme; vollständige Keimfreiheit ist weder dauerhaft noch immer vorteilhaft und kann Schutzgemeinschaften stören. Gezielte Händehygiene vor Essen, nach Toilettenbesuch oder bei Kontakt mit Wunden senkt relevante Übertragungswege. Dauerhafte Desinfektion ohne Infektionslage ist nicht mit einem Gleichgewicht im Ökosystem Mensch gleichzusetzen.",
+        "criteria": [
+          "Ich erkenne Körperbesiedlung als normales Ökosystem.",
+          "Ich nenne eine konkrete Infektionslage für gezielte Hygiene.",
+          "Ich begrenze das Handeln statt alle Mikroben gleich zu behandeln."
+        ]
+      },
+      "2": {
+        "prompt": "Nach einer Woche Antibiotikatherapie berichtet eine Person von veränderten Stuhlbeschwerden. Erkläre mögliche Zusammenhänge als Hypothesen und sage, warum ärztliche Abklärung nötig ist.",
+        "hints": [
+          "Wie kann ein Medikament Populationen im Darm verschieben?",
+          "Warum sind Nebenwirkung, Infektion und bereits vorhandene Darmkrankheit getrennt zu prüfen?"
+        ],
+        "model": "Antibiotika können empfindliche Darmbakterien reduzieren und damit Nährstoffkonkurrenz und Stoffwechselprodukte verändern. Dadurch können sich andere Arten leichter ausbreiten; das passt als mögliche Erklärung zu Beschwerden, beweist die Ursache aber nicht. Auch eine Erregerinfektion, eine Unverträglichkeit oder eine unabhängige Erkrankung sind möglich, deshalb werden Dauer, Fieber, Blut im Stuhl und Medikamenteneinnahme ärztlich beurteilt.",
+        "criteria": [
+          "Ich erkläre die Verschiebung einer mikrobiellen Gemeinschaft als Hypothese.",
+          "Ich nenne mindestens eine Alternativerklärung.",
+          "Ich begründe die medizinische Prüfung statt Eigenmedikation."
+        ]
+      }
+    },
+    "lab": "mikrobiom"
+  },
+  {
+    "id": "b10-bakterien-viren",
+    "lb": 2,
+    "title": "Bakterielle und virale Infektionen",
+    "period": "B10 LB 2 · Ökosystem Mensch",
+    "intro": "Borrelien nach Zeckenstich und Influenzaviren vermehren sich unterschiedlich, reagieren auf Therapie verschieden und benötigen deshalb unterschiedliche Vorsorge.",
+    "paragraphs": [
+      "Bakterien sind eigenständige Zellen mit Stoffwechsel, können sich unter passenden Bedingungen teilen und Giftstoffe bilden. Nicht jedes Bakterium ist pathogen; Antibiotika können bestimmte bakterielle Zielstrukturen oder Stoffwechselwege treffen.",
+      "Viren besitzen keinen eigenen Stoffwechsel und bestehen aus Erbmaterial und einer Proteinhülle, häufig ergänzt durch eine Membran. Im lytischen Zyklus dringen sie in Wirtszellen ein, lassen Virusbestandteile herstellen und werden nach Freisetzung verbreitet, wobei die Wirtszelle geschädigt wird.",
+      "Übertragungswege hängen vom Erreger und seiner Eintrittsstelle ab: Tröpfchen, direkter Kontakt, Blut, Insekten oder Nahrung. Schutzmaßnahmen begrenzen die jeweilige Übertragung; Antibiotika wirken nicht auf Viren, antivirale Mittel sind nur gegen ausgewählte virale Schritte nutzbar."
+    ],
+    "example": "Nach einem Zeckenbiss können bestimmte Bakterien übertragen werden. Gegen den Virus der Grippe reicht ein bakterielles Giftstoffmodell dagegen nicht: Das Virus bindet an Wirtszellen, wird aufgenommen, vervielfältigt und führt bei Freisetzung zu einer geschädigten Schleimhaut.",
+    "takeaway": "Bakterien sind Stoffwechselzellen, Viren benötigen Wirtszellen; Infektionsschutz orientiert sich am Übertragungsweg, Therapie an der tatsächlichen Erregerart.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz",
+      "rki"
+    ],
+    "figures": [
+      "b10-bakterien-viren"
+    ],
+    "quiz": {
+      "question": "Warum wirken Antibiotika nicht gegen ein Influenzavirus?",
+      "answer": "Viren nutzen keine bakteriellen Stoffwechsel- oder Zellwandstrukturen als eigene Zielstruktur.",
+      "wrong": [
+        "Viren sind grundsätzlich zu klein, um von irgendeinem Arzneistoff erreicht zu werden.",
+        "Viren sind resistente Bakterien, die erst durch Antibiotika aktiviert werden."
+      ],
+      "explanation": "Antibiotika zielen auf bakterielle Strukturen oder Prozesse. Ein Virus benötigt die Replikationsmechanismen einer Wirtszelle."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bakterien- und Virusmerkmale vergleichen",
+      "instruction": "Ordne jedes Merkmal dem passenden Erregerprinzip zu.",
+      "categories": [
+        "Bakterium",
+        "Virus",
+        "beide unter Umständen",
+        "Therapiegrenze"
+      ],
+      "entries": [
+        {
+          "text": "Eigenständiger Stoffwechsel und Teilung in zwei Zellen.",
+          "target": 0,
+          "feedback": "Das sind Merkmale einer bakteriellen Zelle."
+        },
+        {
+          "text": "Erbmaterial wird in einer Hülle in eine Wirtszelle eingeschleust.",
+          "target": 1,
+          "feedback": "Das Virus braucht eine Zelle zur Vermehrung."
+        },
+        {
+          "text": "Kann über Schleimhautkontakt oder Blut übertragen werden.",
+          "target": 2,
+          "feedback": "Der konkrete Übertragungsweg kann bei verschiedenen Erregern auftreten."
+        },
+        {
+          "text": "Ein Antibiotikum trifft nur bakterielle Zielstrukturen und beseitigt keine Virusinfektion.",
+          "target": 3,
+          "feedback": "Die Aussage zeigt eine spezifische Therapiegrenze."
+        }
+      ],
+      "conclusion": "Aufbau, Vermehrung, Übertragung und Behandlung beantworten vier verschiedene biologische Fragen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine influencerbasierte Grafik behauptet: „Gegen jede Grippe hilft ein Antibiotikum, weil Bakterien und Viren dasselbe sind.“ Entkräfte die Aussage in drei fachlich korrekten Schritten.",
+        "hints": [
+          "Unterscheide zelluläre Bakterien von Viren ohne eigenen Stoffwechsel.",
+          "Erkläre die Wirkung und Begrenzung von Antibiotika."
+        ],
+        "model": "Bakterien sind selbstständige Zellen, Viren bestehen aus Erbmaterial und Hülle und vermehren sich in Wirtszellen. Die Grippeerkrankung wird durch Influenzaviren verursacht, daher trifft ein Antibiotikum deren Virusvermehrung nicht. Eine zusätzliche bakterielle Sekundärinfektion muss fachlich diagnostiziert werden; sie allein kann in einer begründeten Situation eine Antibiotikatherapie rechtfertigen.",
+        "criteria": [
+          "Ich erkläre den strukturellen Unterschied.",
+          "Ich ordne das Grippevirus einem Wirtszellenzyklus zu.",
+          "Ich nenne eine zulässige Ausnahme für Antibiotika."
+        ]
+      },
+      "2": {
+        "prompt": "Entwickle einen Infektionsschutzplan für dieselbe Schulklasse gegen einen viralen Atemwegserreger und einen über Zeckenbiss übertragenen bakteriellen Erreger.",
+        "hints": [
+          "Welcher Übertragungsweg steht jeweils im Mittelpunkt?",
+          "Welche Maßnahme passt zur Route statt allgemein zu wirken?"
+        ],
+        "model": "Für das Atemwegsvirus konzentriere ich mich auf Luft- und Tröpfchenübertragung: Belüftung, Abstand bei akuten Symptomen, Hustenhygiene und aktuelle Impfempfehlung. Für Borrelien aus Zecken ist Schutz vor Freilandkontakt mit langer heller Kleidung, Kontrolle und frühzeitigem Entfernen einer Zecke wichtiger; Händehygiene allein verhindert keinen Zeckenbiss. Beide Pläne werden fachlich nach Übertragungsweg formuliert.",
+        "criteria": [
+          "Ich trenne Aerosolübertragung von Vektorübertragung.",
+          "Ich nenne je eine spezifische passende Prävention.",
+          "Ich vermeide eine unpassend allgemeine Maßnahme."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-immunsystem-allergien",
+    "lb": 2,
+    "title": "Unspezifische Abwehr, Antikörper und Allergie",
+    "period": "B10 LB 2 · Ökosystem Mensch",
+    "intro": "Unversehrte Haut hält viel ab; bei einem eingedrungenen Antigen arbeiten angeborene und spezifische Abwehr zusammen. Bei Allergien trifft diese Verknüpfung auf einen eigentlich harmlosen Stoff.",
+    "paragraphs": [
+      "Unspezifische Abwehr wirkt rasch und breit: Haut und Schleimhäute, Magensäure, antimikrobielle Proteine, Fresszellen und Entzündung begrenzen viele Erreger. Sie erkennt nicht jedes einzelne Antigen, sondern allgemeine Gefahrmerkmale und Gewebeschäden.",
+      "Spezifische Abwehr wird durch erkannte Antigene aktiviert. B-Lymphozyten bilden passende Antikörper, T-Lymphozyten koordinieren oder beseitigen infizierte Zellen. Einige Lymphozyten bleiben als Gedächtniszellen und ermöglichen bei erneutem Kontakt eine schnellere, stärkere Sekundärantwort.",
+      "Bei einer Allergie wird ein harmloses Allergen wie Pollen fehlgedeutet. Sensibilisierte Abwehrzellen setzen Entzündungsstoffe frei und verursachen Symptome; eine Allergie ist daher eine fehlgerichtete Immunreaktion, keine Schutzreaktion gegen einen gefährlichen Parasiten."
+    ],
+    "example": "Beim ersten Birkenpollenkontakt bildet eine sensibilisierende Person spezifische Immunglobuline. Beim nächsten Kontakt bindet Pollen an diese Antikörper auf Mastzellen. Diese Zellen setzen Botenstoffe frei, wodurch Schleimhaut, Augen und Atemwege reagieren können.",
+    "takeaway": "Unspezifische Abwehr reagiert breit und schnell, spezifische Abwehr erkennt Antigene und bildet Gedächtnis; Allergie ist eine überschießende Fehlreaktion auf ein ungefährliches Allergen.",
+    "sourceIds": [
+      "lehrplan",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-immunsystem-allergien"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet die Sekundärantwort von der ersten spezifischen Immunantwort?",
+      "answer": "Gedächtniszellen ermöglichen eine schnellere und stärkere Reaktion auf dasselbe Antigen.",
+      "wrong": [
+        "Alle unspezifischen Barrieren verschwinden nach der ersten Infektion.",
+        "Antikörper der ersten Antwort erkennen anschließend jedes beliebige Allergen."
+      ],
+      "explanation": "Die Gedächtniszellen wurden spezifisch gegen das frühere Antigen gebildet und beschleunigen die erneute spezifische Antwort."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Pollenkontakt zur Allergiesymptomatik",
+      "instruction": "Ordne die Schritte einer vereinfachten Sensibilisierung und allergischen Reaktion.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "entries": [
+        {
+          "text": "Pollenallergen passiert während des Erstkontakts in die Schleimhaut.",
+          "target": 0,
+          "feedback": "Sensibilisierung beginnt mit dem ersten Kontakt."
+        },
+        {
+          "text": "Spezifische Immunzellen bilden eine ungeeignete Antikörperantwort gegen das Allergen.",
+          "target": 1,
+          "feedback": "Die Reaktion richtet sich auf ein ansonsten harmloses Antigen."
+        },
+        {
+          "text": "Antikörper binden an Mastzellen und machen sie für das Allergen empfindlich.",
+          "target": 2,
+          "feedback": "Die vorbereitete Zelle trägt nun spezifische Bindestellen."
+        },
+        {
+          "text": "Beim erneuten Kontakt bindet das Pollenallergen an diese Antikörper.",
+          "target": 3,
+          "feedback": "Die wiederholte Erkennung aktiviert die Mastzelle."
+        },
+        {
+          "text": "Mastzellen setzen Entzündungsstoffe frei; Schleimhäute schwellen und Sekrete nehmen zu.",
+          "target": 4,
+          "feedback": "Die starken Entzündungssignale verursachen die Symptome."
+        }
+      ],
+      "conclusion": "Eine Allergie entsteht als spezialisierte, aber fehlgerichtete Immunantwort auf ein harmloses Allergen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe an einem Hautschnitt, in den Schmutzbakterien gelangen, zunächst eine unspezifische und danach eine spezifische Abwehrreaktion.",
+        "hints": [
+          "Beginne mit Barriere, Fresszellen und Entzündungszeichen.",
+          "Erkläre anschließend Antigenerkennung, Antikörper und Gedächtnis."
+        ],
+        "model": "Der Hautschnitt durchbricht die Barriere. Fresszellen erkennen allgemeine Erregermerkmale, wandern ins Gewebe und werden von einer Entzündungsreaktion mit Wärme, Rötung und Schwellung unterstützt. Spezifische B- und T-Lymphozyten erkennen bakterielle Antigene; passende B-Zellen bilden Antikörper, andere Zellen koordinieren die Beseitigung. Ein Teil bleibt als Gedächtniszelle für eine spätere, schnellere Reaktion.",
+        "criteria": [
+          "Ich ordne Haut, Fresszelle und Entzündung der unspezifischen Abwehr zu.",
+          "Ich nenne Antigenerkennung und spezifische Antikörperantwort.",
+          "Ich erkläre die spätere Gedächtnisfunktion."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Person verwechselt eine Pollenallergie mit einer wiederholten Virusinfektion, weil die Nase beide Male läuft. Entwickle eine begründete Unterscheidung, ohne eine Diagnose selbst zu stellen.",
+        "hints": [
+          "Welcher Reiz und welche zeitliche Bindung sprechen für ein Allergen?",
+          "Welche Erkältungszeichen passen eher zu einer Infektion?"
+        ],
+        "model": "Eine wiederkehrende Bindung an Blütezeit oder bestimmte Orte kann zu einer allergischen Hypothese passen, besonders bei Juckreiz und ohne Fieber. Eine Virusinfektion kann zeitlich unabhängig von Pollen auftreten und eher mit Krankheitsgefühl, Halsschmerz oder Fieber verbunden sein. Weil beide Mechanismen gleichzeitig vorkommen können, sind die Beobachtungen nur ein Hinweis; eine fachliche Untersuchung und bei Bedarf ein Allergietest sind nötig.",
+        "criteria": [
+          "Ich vergleiche Reiz und zeitliches Muster.",
+          "Ich nenne mehrere Symptome ohne sie als absoluten Beweis zu behandeln.",
+          "Ich begrenze den Schluss und verweise auf fachliche Diagnostik."
+        ]
+      }
+    }
+  },
+  {
+    "id": "b10-immunisierung",
+    "lb": 2,
+    "title": "Aktive und passive Immunisierung",
+    "period": "B10 LB 2 · Ökosystem Mensch",
+    "intro": "Nach einer Impfung baut der Körper eigene, spezifische Abwehr auf; fertige Antikörper helfen dagegen sofort, aber nur vorübergehend. Warum sind beide Prinzipien wichtig?",
+    "paragraphs": [
+      "Bei aktiver Immunisierung gelangen abgeschwächte, inaktivierte oder einzelne Antigenbestandteile eines Erregers in den Körper. Das Immunsystem bildet eine Primärantwort, spezifische Antikörper und Gedächtniszellen; spätere Auffrischungen stärken die Langzeitwirkung.",
+      "Passive Immunisierung führt fertige Antikörper aus Spendern oder biologischer Produktion direkt zu. Sie bietet kurzfristig Schutz, aber der Körper bildet keine eigenen Gedächtniszellen und die zugeführten Proteine werden abgebaut.",
+      "Schutzimpfungen sind präventiv, wenn die individuelle und gesellschaftliche Empfehlung auf Epidemiologie, Krankheitsfolgen und Belastbarkeit der Wirkung beruht. Herdenschutz kann Übertragungswege verkleinern, ersetzt aber keine individuelle Beratung oder jede unerwünschte Wirkung."
+    ],
+    "example": "Nach einer tiefen, potenziell kontaminierten Verletzung kann passiv bereitgestelltes Antitoxin sofort wirken; eine Tetanus-Aktivimpfung aktiviert dagegen die eigene Gedächtnisbildung für längerfristigen Schutz. Die Kombination beantwortet zwei verschiedene Zeitfragen.",
+    "takeaway": "Aktive Immunisierung erzeugt eigenes Immungedächtnis, passive Immunisierung liefert sofort fertige Antikörper; Schutzimpfungen werden für den Erreger und die konkrete Lebenslage begründet.",
+    "sourceIds": [
+      "lehrplan",
+      "rki",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-immunisierung"
+    ],
+    "quiz": {
+      "question": "Welche Aussage gilt für die passive Immunisierung?",
+      "answer": "Fertige Antikörper wirken unmittelbar, werden aber abgebaut und bilden kein eigenes langfristiges Gedächtnis.",
+      "wrong": [
+        "Antigenfragmente lösen sofort dauerhaftes Immungedächtnis aus.",
+        "Sie bedeutet, dass das Immunsystem passiv wird und keine Erreger mehr erkennt."
+      ],
+      "explanation": "Das zeitnahe Schutzprinzip sind zugeführte Antikörper. Weil der Empfänger nicht selbst spezifisch reagiert, fehlt das eigene Langzeitgedächtnis."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Immunisierungsfälle unterscheiden",
+      "instruction": "Ordne die Situation dem biologischen Prinzip oder der Begründung zu.",
+      "categories": [
+        "aktive Immunisierung",
+        "passive Immunisierung",
+        "Gedächtnisantwort",
+        "Impfentscheid"
+      ],
+      "entries": [
+        {
+          "text": "Abgeschwächtes Antigen wird gegeben; Wochen später sind spezifische Gedächtniszellen vorhanden.",
+          "target": 0,
+          "feedback": "Der Körper bildet den Schutz aktiv aus."
+        },
+        {
+          "text": "Gereinigtes Antiserum wird nach einer Exposition verabreicht und wirkt in kurzer Zeit.",
+          "target": 1,
+          "feedback": "Fertige Antikörper liefern den vorübergehenden Schutz."
+        },
+        {
+          "text": "Bei erneutem Antigenkontakt entsteht schneller mehr spezifischer Antikörper.",
+          "target": 2,
+          "feedback": "Gedächtniszellen erlauben die Sekundärantwort."
+        },
+        {
+          "text": "Eine Empfehlung berücksichtigt schwere Krankheitsfolgen, Übertragungswege und mögliche Nebenwirkungen.",
+          "target": 3,
+          "feedback": "Impfentscheidungen werden mit biologischen und gesellschaftlichen Kriterien begründet."
+        }
+      ],
+      "conclusion": "Aktiv, passiv und wiederholter Antigenkontakt beantworten unterschiedliche Fragen nach Zeit, Herkunft und Dauer des Schutzes."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche aktive und passive Immunisierung nach Beginn der Wirkung, Quelle der Antikörper und Dauer. Begründe, wann eine Kombination sinnvoll sein kann.",
+        "hints": [
+          "Wer erzeugt die Antikörper jeweils?",
+          "Was bedeutet Zeit in einer konkreten Expositionssituation?"
+        ],
+        "model": "Aktive Immunisierung liefert Antigen, worauf der Körper erst nach Tagen bis Wochen spezifische Antikörper und Gedächtniszellen bildet; der Schutz kann lange bestehen. Passive Immunisierung liefert fertige Antikörper sofort, die jedoch abgebaut werden und kein Gedächtnis erzeugen. Bei einer hohen, kürzlich erfolgten Exposition kann man daher kurzfristig passive Abdeckung mit parallel aufgebautem langfristigem aktivem Schutz verbinden, sofern eine Fachempfehlung dies vorsieht.",
+        "criteria": [
+          "Ich vergleiche Sofortwirkung und Aufbauzeit.",
+          "Ich trenne Herkunft und Dauer der Antikörper.",
+          "Ich begründe die Kombination über zwei unterschiedliche Ziele."
+        ]
+      },
+      "2": {
+        "prompt": "Eine Familie wägt eine Schutzimpfung ab und hört nur den Satz „Es wird immer sicher empfohlen“. Formuliere eine sachgerechte Entscheidungsvorlage mit offenen Fragen.",
+        "hints": [
+          "Welche Erreger-, Personen- und Nebenwirkungsinformationen fehlen?",
+          "Woher kommt die aktuelle fachliche Empfehlung?"
+        ],
+        "model": "Ich kläre, gegen welchen Erreger die Impfung schützt, wie schwer Erkrankung und Übertragung sind, welche konkreten Empfehlungen für Alter und Vorerkrankungen gelten und welche Nutzen-Risiken bekannt sind. Die aktuelle Empfehlung und Begründung stammen aus fachlich zuständigen Quellen, nicht aus Werbesätzen. Anschließend wird mit einer Fachperson entschieden und die Entscheidung bei neuer gesundheitlicher Lage oder Empfehlungen überprüft.",
+        "criteria": [
+          "Ich nenne Erreger, Zielgruppe und Krankheitsfolgen.",
+          "Ich prüfe Nutzen und mögliche Nebenwirkungen fachlich.",
+          "Ich benutze aktuelle zuständige Empfehlungen statt einer Garantiebotschaft."
+        ]
+      }
+    },
+    "lab": "immunisierung"
+  },
+  {
+    "id": "b10-antibiotika",
+    "lb": 2,
+    "title": "Antibiotika, Resistenz und das Mikrobiom",
+    "period": "B10 LB 2 · Ökosystem Mensch",
+    "intro": "Antibiotika verändern nicht nur den Krankheitserreger, sondern die gesamte Biozönose. Was macht einen sinnvollen Einsatz sicherer, und wie entsteht Resistenz?",
+    "paragraphs": [
+      "Antibiotika wirken auf unterschiedliche bakterielle Strukturen oder Stoffwechselprozesse. Sie sind gegen Bakterien wirksam, nicht gegen Viren; Erregernachweis und klinische Situation beeinflussen die Auswahl.",
+      "In einer Population gibt es zufällige genetische Varianten. Eine resistente Variante überlebt einen passenden Selektionsdruck eher, vermehrt sich und kann Resistenzgene weitergeben. Die Mutation entsteht nicht gezielt durch den Wirkstoff; sie ist vorher vorhanden oder entsteht zufällig.",
+      "Nicht nur Erreger, sondern auch empfindliche Symbionten werden beeinflusst. Deshalb begrenzen richtige Diagnose, passende Substanz, Dauer und Einhaltung der Dosierung unnötigen Selektionsdruck; Medikamente werden nicht eigenständig geteilt oder vorzeitig abgesetzt."
+    ],
+    "example": "Zwanzig Bakterienstämme enthalten einen seltenen resistenten Stamm. Nach einem falsch dosierten Antibiotikum überlebt vor allem dieser und wird in der verbleibenden Nährstoffnische häufig. Nicht das Antibiotikum lernt Widerstand; es verändert die Häufigkeit vorhandener Varianten durch Selektion.",
+    "takeaway": "Antibiotika setzen bei bakteriellen Zielstrukturen an; sachgerechter Einsatz begrenzt Selektion resistenter Varianten und schützt zugleich empfindliche Symbionten.",
+    "sourceIds": [
+      "lehrplan",
+      "bfr",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "b10-antibiotika"
+    ],
+    "quiz": {
+      "question": "Wie entsteht eine antibiotikaresistente Population?",
+      "answer": "Bereits vorhandene oder zufällig entstandene resistente Varianten überleben den Selektionsdruck eher und vermehren sich.",
+      "wrong": [
+        "Einzelne Bakterien erfassen die Wirkstoffform und verbessern absichtlich ihre DNA.",
+        "Jede Virusmutation wird durch das Antibiotikum in ein resistentes Bakterium verwandelt."
+      ],
+      "explanation": "Resistenz ist genetisch begründet und zufällig entstanden; Antibiotika verändern durch Selektion die Häufigkeit dieser Varianten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Auswirkungen eines Antibiotikaeinsatzes",
+      "instruction": "Ordne die Aussage dem unmittelbaren Ziel, der Population, dem Mikrobiom oder der Risikobegrenzung zu.",
+      "categories": [
+        "Wirkung auf Erreger",
+        "Selektion",
+        "Biozönose",
+        "sachgerechter Einsatz"
+      ],
+      "entries": [
+        {
+          "text": "Ein Stoff hemmt die bakterielle Zellwandsynthese.",
+          "target": 0,
+          "feedback": "Die Zellwand ist ein spezifisches bakterielles Ziel."
+        },
+        {
+          "text": "Ein resistenter Klon bleibt übrig und vermehrt sich stärker als empfindliche Klone.",
+          "target": 1,
+          "feedback": "Die Auswahl verändert die Häufigkeit genetischer Varianten."
+        },
+        {
+          "text": "Empfindliche Darmbakterien nehmen gleichzeitig ab.",
+          "target": 2,
+          "feedback": "Auch nützliche Populationen können vom gleichen Wirkprinzip betroffen sein."
+        },
+        {
+          "text": "Der Behandlungsplan folgt Diagnose, getestetem Spektrum, Dosis und Dauer.",
+          "target": 3,
+          "feedback": "Passung und Begrenzung verringern unnötigen Druck."
+        }
+      ],
+      "conclusion": "Antibiotikatherapie wirkt auf Erreger, Populationen und Mikrobiom zugleich und braucht eine fachlich begründete Indikation."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre einer Person in vier Schritten, warum die Restpackung eines früheren Antibiotikums nicht zur Selbstbehandlung einer Erkältung verwendet werden darf.",
+        "hints": [
+          "Ordne die Erkrankung erst als viral oder bakteriell ein.",
+          "Nenne Ziel, Resistenzselektion und Störung des Mikrobioms."
+        ],
+        "model": "Eine typische Erkältung ist meist viral, ein Antibiotikum trifft die Viren daher nicht. Wirkt es trotzdem auf vorhandene empfindliche Bakterien im Körper, kann es nützliche Populationen schädigen. Bei unpassender, zu kurzer oder unsachgemäßer Einnahme begünstigt es resistente Varianten und die restliche Dosis ist weder nach Erreger noch nach Körpergewicht geprüft. Eine Diagnose entscheidet, ob ein passendes Rezept nötig ist.",
+        "criteria": [
+          "Ich ordne Viren und bakterielle Zielstrukturen korrekt zu.",
+          "Ich erkläre Resistenzselektion ohne finale Absicht.",
+          "Ich nenne die Störung des Mikrobioms und die Rolle der Diagnose."
+        ]
+      },
+      "2": {
+        "prompt": "In einem Modell sinkt die sensible Bakterienpopulation von 990 auf 90, die resistente von 10 auf 10. Berechne den neuen Anteil resistenter Zellen und deute die Veränderung.",
+        "hints": [
+          "Teile die resistenten durch alle verbleibenden Bakterien.",
+          "Die absolute Zahl kann gleich bleiben, obwohl der Anteil deutlich steigt."
+        ],
+        "model": "Nach dem Selektionsereignis gibt es 90 empfindliche und 10 resistente Zellen, insgesamt 100. Der resistente Anteil steigt von 10 von 1000 = 1 % auf 10 von 100 = 10 %. Die absoluten 10 resistenten Zellen wurden nicht erst erzeugt; ihre Umweltkonkurrenz sank, sodass sie nun einen größeren Anteil bilden und sich stärker weitervermehren können.",
+        "criteria": [
+          "Ich berechne den neuen Anteil mit 10 % korrekt.",
+          "Ich unterscheide absolute Zahl und relativen Anteil.",
+          "Ich erkläre den Selektions- und Konkurrenzvorgang."
+        ]
+      }
+    },
+    "lab": "mikrobiom"
+  }
+]
