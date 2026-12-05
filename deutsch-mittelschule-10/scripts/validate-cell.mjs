@@ -1,5 +1,5 @@
-// Uses disposable libraries only. New cells with no prior Mittelschule
-// entries must install cleanly without altering unrelated existing histories.
+// Uses disposable libraries only. The approved mapping has no rows: the new
+// cell installs cleanly without altering unrelated existing histories.
 import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -12,8 +12,8 @@ const tile = JSON.parse(readFileSync(join(root, "cell.json"), "utf8"));
 const mapping = JSON.parse(
 	readFileSync(join(root, "replaces-de-by.json"), "utf8"),
 );
-assert.equal(mapping.approved, null);
-assert.equal(mapping.status, "proposal-only");
+assert.equal(mapping.approved, "2026-12-05");
+assert.equal(mapping.status, "approved");
 assert.deepEqual(mapping.sources, []);
 assert.deepEqual(mapping.rows, []);
 assert.ok(!("retired_items" in tile));

@@ -88,10 +88,11 @@ Fixtures, Legacy-Fixtures, Index der gebündelten Zellen). Ergebnis:
   `de-by:gymnasium-10-deutsch-expressionismus-episches-theater-brecht` (Gymnasium).
 
 Die neue Zelle hat deshalb null A-, B- und C-Zeilen, keine `replaces`, keine
-`retired_items` und installiert unabhängig. `replaces-de-by.json` bleibt
-`proposal-only` mit `approved: null`. Ob eine Altzelle einer Nachbarjahrgangsstufe
-in dieses Mapping gehört, ist hier nicht zu entscheiden, weil keine existiert;
-die Frage steht trotzdem im Pull Request.
+`retired_items` und installiert unabhängig. Thomas hat am 5. Dezember 2026 im
+OpenCode-Chat zu Pull Request #282 bestätigt, dass keine Altzelle einer
+Nachbarjahrgangsstufe in dieses Mapping gehört: „Kartenvorschlag angenommen, Du
+darfst als Admin mergen.“ `replaces-de-by.json` steht deshalb auf `approved`
+mit dem Datum `2026-12-05` und nennt seine Worte in `source`.
 
 ## Verlinkte Quellen
 

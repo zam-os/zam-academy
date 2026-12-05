@@ -165,7 +165,7 @@ describe("Curriculum und gepinnte Vertrags-IDs (Deutsch Mittelschule 10)", () =>
 		expect(learnerText).not.toMatch(/[<>]/);
 	});
 
-	it("covers all 60 M10 LehrplanPLUS expectations and keeps proposal-only mapping clean", () => {
+	it("covers all 60 M10 LehrplanPLUS expectations and keeps the approved empty mapping clean", () => {
 		expect(coverage.rows).toHaveLength(60);
 		expect(coverage.curriculum.M).toBe(
 			"https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/deutsch",
@@ -205,8 +205,9 @@ describe("Curriculum und gepinnte Vertrags-IDs (Deutsch Mittelschule 10)", () =>
 		]);
 		expect([...covered].sort()).toEqual(LESSONS.map((l) => l.id).sort());
 
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-12-05");
+		expect(mapping.source).toContain("Kartenvorschlag angenommen");
 		expect(mapping.sources).toEqual([]);
 		expect(mapping.rows).toEqual([]);
 	});
