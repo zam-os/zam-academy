@@ -191,6 +191,7 @@ export function aktienMix(singlePct: number, fundPct: number, dayPct: number) {
  * Klage im ersten Rechtszug: 3,0 (KV 1210). Mahnverfahren: 0,5, mindestens 38 € (KV 1100).
  */
 export const GKG_FEES: Array<[number, number]> = [
+  [500, 40],
   [1000, 61],
   [1500, 82],
   [2000, 103],

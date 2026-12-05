@@ -55,7 +55,7 @@ const gii = (path: string) => `https://www.gesetze-im-internet.de/${path}.html`;
 const bpb = (id: number, slug: string) =>
   `https://www.bpb.de/kurz-knapp/lexika/lexikon-der-wirtschaft/${id}/${slug}/`;
 
-/** Every link was fetched on 5 December 2026 and its real page title read (see docs). */
+/** Every link was fetched on 5 December 2026 and its real page title read (see ../docs/wirtschaft-mittelschule-10-coverage.md). */
 export const SOURCES = [
   { id: "lpm", label: "LehrplanPLUS · Wirtschaft und Beruf M10 (Mittlere-Reife-Klasse)", url: CURRICULUM_URL_M },
   { id: "lpm9", label: "LehrplanPLUS · Wirtschaft und Beruf M9 (Mittlere-Reife-Klasse)", url: "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/9/wib/mittlere-reife-klasse" },
@@ -102,7 +102,7 @@ export const SOURCES = [
   { id: "aktg8", label: "AktG § 8 · Form und Mindestbeträge der Aktien", url: gii("aktg/__8") },
   { id: "hgb105", label: "HGB § 105 · Offene Handelsgesellschaft (OHG)", url: gii("hgb/__105") },
   { id: "hgb161", label: "HGB § 161 · Kommanditgesellschaft (KG)", url: gii("hgb/__161") },
-  { id: "bgb705", label: "BGB § 705 · Gesellschaft bürgerlichen Rechts (GbR)", url: gii("bgb/__705") },
+  { id: "bgb705", label: "BGB § 705 · Rechtsnatur der Gesellschaft (GbR)", url: gii("bgb/__705") },
   { id: "gewo1", label: "GewO § 1 · Grundsatz der Gewerbefreiheit", url: gii("gewo/__1") },
   { id: "gg2", label: "GG Art. 2 · Freie Entfaltung der Persönlichkeit, Handlungsfreiheit", url: gii("gg/art_2") },
   { id: "gg91a", label: "GG Art. 91a · Gemeinschaftsaufgabe regionale Wirtschaftsstruktur", url: gii("gg/art_91a") },
@@ -110,6 +110,8 @@ export const SOURCES = [
   { id: "bgb134", label: "BGB § 134 · Gesetzliches Verbot", url: gii("bgb/__134") },
   { id: "bgb138", label: "BGB § 138 · Sittenwidriges Rechtsgeschäft, Wucher", url: gii("bgb/__138") },
   { id: "zpo91", label: "ZPO § 91 · Grundsatz und Umfang der Kostenpflicht", url: gii("zpo/__91") },
+  { id: "owig67", label: "OWiG § 67 · Einspruch gegen den Bußgeldbescheid (Form und Frist)", url: gii("owig_1968/__67") },
+  { id: "owig68", label: "OWiG § 68 · Zuständiges Gericht (Amtsgericht)", url: gii("owig_1968/__68") },
   { id: "gkgAnl2", label: "GKG Anlage 2 · Gebührentabelle (Streitwert bis … Euro)", url: gii("gkg_2004/anlage_2") },
   { id: "gkgAnl1", label: "GKG Anlage 1 · Gebührenverzeichnis (KV 1100 Mahnverfahren, KV 1210 Verfahren)", url: gii("gkg_2004/anlage_1") },
 ];
@@ -120,7 +122,7 @@ export const FORMULAS: Array<{ lb: number; name: string; rule: string; lesson: s
   { lb: 1, name: "Leittextmethode (6 Schritte)", rule: "Informieren → Planen → Entscheiden → Ausführen → Kontrollieren → Bewerten; eigene Leitfragen und Kontrollkriterien", lesson: "pr-leittext-selbstaendig" },
   { lb: 1, name: "Projektzeit mit Puffer", rule: "Gesamtzeit = Arbeitszeit · (1 + Puffer in % : 100); Wochen = Gesamtzeit : Projektstunden pro Woche (aufrunden)", lesson: "pr-leittext-selbstaendig" },
   { lb: 2, name: "Berufswahlportfolio", rule: "Interessen und Stärken · Praktikumsberichte · Beratungsnotizen · Bewerbungsunterlagen · Termine; Entscheidung und Plan B dokumentieren", lesson: "bo-berufswahlportfolio" },
-  { lb: 2, name: "Wege nach dem mittleren Schulabschluss", rule: "Ausbildung (dual/schulisch) · FOS (11–12 Fachhochschulreife, 13 Abitur) · BOS (nach Ausbildung) · Fachschule (Techniker) · Aufstieg (Meister, Fachwirt)", lesson: "bo-wege-nach-mittlerem-abschluss" },
+  { lb: 2, name: "Wege nach dem mittleren Schulabschluss", rule: "Ausbildung (dual/schulisch) · FOS/BOS: 12. Klasse Fachhochschulreife, 13. Klasse fachgebundene Hochschulreife (+2. Fremdsprache allgemeine) · Fachschule (Techniker) · Aufstieg (Meister, Fachwirt)", lesson: "bo-wege-nach-mittlerem-abschluss" },
   { lb: 2, name: "Angebots-Nachfrage-Relation", rule: "ANR = Ausbildungsangebote : Nachfragende · 100 (unter 100: mehr Bewerbende als Plätze)", lesson: "bo-arbeitsmarkt-beratung" },
   { lb: 2, name: "Break-even der Gründung", rule: "Deckungsbeitrag = Preis − variable Kosten je Stück; Break-even = Fixkosten : Deckungsbeitrag (aufrunden); Gewinn = Menge · Deckungsbeitrag − Fixkosten", lesson: "bo-existenzgruendung" },
   { lb: 2, name: "Bewerbungsmappe", rule: "Anschreiben · Lebenslauf · Zeugnisse · Praktikumsbescheinigungen; online als eine PDF-Datei mit sprechendem Dateinamen", lesson: "bo-bewerbungsmappe" },
@@ -128,8 +130,8 @@ export const FORMULAS: Array<{ lb: number; name: string; rule: string; lesson: s
   { lb: 3, name: "Zusammenschau der Region", rule: "Branche · Rechtsform · Beschäftigte · Produkte · Ausbildungsangebote; Anteil = Beschäftigte einer Gruppe : alle · 100 %", lesson: "wi-region-unternehmen" },
   { lb: 3, name: "Standortfaktoren und Nutzwert", rule: "Hart: Verkehr, Flächen, Fachkräfte, Abgaben · weich: Image, Freizeit, Kultur; Nutzwert = Summe aus Punkte · Gewicht (Gewichte = 100 %)", lesson: "wi-standortfaktoren" },
   { lb: 3, name: "Strukturwandel (Sektoren)", rule: "Anteil = Erwerbstätige im Sektor : alle · 100 %; Wandel durch Technik, Globalisierung und Tertiarisierung", lesson: "wi-strukturwandel" },
-  { lb: 3, name: "Standortsicherung", rule: "Arbeitsplätze = Fördersumme : Kosten je Arbeitsplatz; Maßnahmen bewerten nach Kosten, Nutzen und Nachhaltigkeit", lesson: "wi-standortsicherung" },
-  { lb: 3, name: "Exportquote", rule: "Exportquote = Exporte : Produktion · 100 %; Exporte fließen ins Inland, Importe ins Ausland (erweiterter Wirtschaftskreislauf)", lesson: "wi-global-verflechtung" },
+  { lb: 3, name: "Standortsicherung", rule: "Gründungen = Fördersumme : Kosten je Gründung; Arbeitsplätze = Gründungen · Plätze je Gründung; Maßnahmen bewerten nach Kosten, Nutzen und Nachhaltigkeit", lesson: "wi-standortsicherung" },
+  { lb: 3, name: "Exportquote", rule: "Exportquote = Exporte : Produktion · 100 %; Export-Einnahmen fließen ins Inland, Import-Ausgaben ins Ausland (erweiterter Wirtschaftskreislauf)", lesson: "wi-global-verflechtung" },
   { lb: 3, name: "Amortisation einer Innovation", rule: "Netto-Mehrerlös = Mehrerlös − Mehrkosten je Jahr; Amortisation = Entwicklungskosten : Netto-Mehrerlös (aufrunden)", lesson: "wi-innovation-wettbewerb" },
   { lb: 3, name: "Mindestkapital GmbH und AG", rule: "GmbH: Stammkapital ≥ 25.000 € (§ 5 GmbHG), Summe der Geschäftsanteile = Stammkapital · AG: Grundkapital ≥ 50.000 € (§ 7 AktG), Stückaktie ≥ 1 € (§ 8 AktG)", lesson: "wi-rechtsformen-gmbh-ag" },
   { lb: 3, name: "Aktienkauf und Dividende", rule: "Kaufkosten = Stückzahl · Kurs + Ordergebühr; Dividende = Stückzahl · Dividende je Aktie; Dividendenrendite = Dividende je Aktie : Kurs · 100 %", lesson: "wi-boerse-aktie" },
@@ -139,7 +141,7 @@ export const FORMULAS: Array<{ lb: number; name: string; rule: string; lesson: s
   { lb: 4, name: "Handlungsfreiheit und Schranken", rule: "Art. 2 Abs. 1 GG: freie Entfaltung, soweit nicht Rechte anderer, verfassungsmäßige Ordnung oder Sittengesetz entgegenstehen", lesson: "re-handlungsfreiheit" },
   { lb: 4, name: "Gerichtskosten und Kostenpflicht", rule: "Klage: 3,0 · 1,0-Gebühr (KV 1210) · Mahnverfahren: 0,5, mind. 38 € (KV 1100); die unterliegende Partei trägt die Kosten (§ 91 ZPO)", lesson: "re-gerichte-rechtsdurchsetzung" },
   { lb: 4, name: "Vertragsfreiheit und Grenzen", rule: "Vertrag = Antrag + Annahme (§ 145 BGB: Bindung an den Antrag); Grenzen: § 134 (Verbot), § 138 (Sittenwidrigkeit, Wucher)", lesson: "re-vertragsfreiheit" },
-  { lb: 4, name: "Kaufvertragssumme", rule: "Netto = Menge · Preis; Rabatt = Netto · Rabatt in % : 100; Gesamt = Netto − Rabatt + Versand", lesson: "re-vertragsfreiheit" },
+  { lb: 4, name: "Kaufvertragssumme", rule: "Zwischensumme = Menge · Preis; Rabatt = Zwischensumme · Rabatt in % : 100; Gesamt = Zwischensumme − Rabatt + Versand", lesson: "re-vertragsfreiheit" },
   { lb: 5, name: "Produktivität und Stückkosten", rule: "Produktivität = Stück : Stunden; Stückkosten der Arbeit = Stundenlohn : Stück je Stunde; Zuwachs in % = (neu − alt) : alt · 100", lesson: "te-innovation-wirtschaft" },
   { lb: 5, name: "Automatisierung im Lernmodell", rule: "Wegfallende einfache Stellen werden durch neue Fachkraftstellen ersetzt; Weiterbildung entscheidet, wer sie besetzen kann", lesson: "te-innovation-wirtschaft" },
 ];

@@ -7,11 +7,11 @@
     "title": "Bürgerliches Recht und öffentliches Recht",
     "intro": "Du verschaffst dir einen Überblick über die Rechtsbereiche des bürgerlichen und des öffentlichen Rechts und unterscheidest sie voneinander. Der Unterschied liegt in der Beziehung: gleichgeordnet oder hoheitlich.",
     "paragraphs": [
-      "Das Recht teilt sich in zwei große Bereiche. Das bürgerliche Recht (Privatrecht, vor allem das BGB) regelt die Beziehungen zwischen Gleichgeordneten: Kauf, Miete, Werkvertrag, Familie und Erbe. Hier stehen sich Bürgerinnen und Bürger auf Augenhöhe gegenüber, und der Staat greift nur ein, wenn jemand klagt. Das öffentliche Recht regelt das Verhältnis zwischen Staat und Bürger, in dem der Staat hoheitlich handelt: Verwaltungsrecht (Bußgeld, Baugenehmigung, Steuerbescheid), Strafrecht (Diebstahl, Körperverletzung) und Sozialrecht (Sozialleistungen). Im öffentlichen Recht kann der Staat einseitig anordnen; im bürgerlichen Recht schließen die Beteiligten selbst Verträge. Die Unterscheidung hilft dir, den richtigen Weg zu wählen: Bei einem Kaufvertrag klagst du vor dem Zivilgericht, gegen einen Bußgeldbescheid legst du Widerspruch ein und gehst vor das Verwaltungsgericht.",
-      "Beispiel: Du kaufst ein Fahrrad – das ist ein Kaufvertrag nach dem BGB, also bürgerliches Recht; Käufer und Verkäufer sind gleichgeordnet. Bekommst du einen Bußgeldbescheid der Stadt wegen Falschparkens, ist das öffentliches Recht (Verwaltungsrecht); die Stadt handelt hoheitlich. Ein Diebstahl fällt unter das Strafrecht, ebenfalls öffentliches Recht. Eine Erbschaft nach dem Tod des Großvaters regelt das Erbrecht im BGB, also bürgerliches Recht. Wer den Bereich erkennt, weiß, welche Regeln gelten und welches Gericht zuständig ist."
+      "Das Recht teilt sich in zwei große Bereiche. Das bürgerliche Recht (Privatrecht, vor allem das BGB) regelt die Beziehungen zwischen Gleichgeordneten: Kauf, Miete, Werkvertrag, Familie und Erbe. Hier stehen sich Bürgerinnen und Bürger auf Augenhöhe gegenüber, und der Staat greift nur ein, wenn jemand klagt. Das öffentliche Recht regelt das Verhältnis zwischen Staat und Bürger, in dem der Staat hoheitlich handelt: Verwaltungsrecht (Bußgeld, Baugenehmigung, Steuerbescheid), Strafrecht (Diebstahl, Körperverletzung) und Sozialrecht (Sozialleistungen). Im öffentlichen Recht kann der Staat einseitig anordnen; im bürgerlichen Recht schließen die Beteiligten selbst Verträge. Die Unterscheidung hilft dir, den richtigen Weg zu wählen: Bei einem Kaufvertrag klagst du vor dem Zivilgericht; gegen einen Bußgeldbescheid legst du Einspruch ein (§ 67 OWiG), über den das Amtsgericht entscheidet (§ 68 OWiG); gegen einen Verwaltungsbescheid wie die Baugenehmigung legst du Widerspruch ein und gehst vor das Verwaltungsgericht.",
+      "Beispiel: Du kaufst ein Fahrrad – das ist ein Kaufvertrag nach dem BGB, also bürgerliches Recht; Käufer und Verkäufer sind gleichgeordnet. Bekommst du einen Bußgeldbescheid der Stadt wegen Falschparkens, ist das öffentliches Recht (Ordnungswidrigkeitenrecht); die Stadt handelt hoheitlich, und dein Weg dagegen ist der Einspruch zum Amtsgericht. Ein Diebstahl fällt unter das Strafrecht, ebenfalls öffentliches Recht. Eine Erbschaft nach dem Tod des Großvaters regelt das Erbrecht im BGB, also bürgerliches Recht. Wer den Bereich erkennt, weiß, welche Regeln gelten und welches Gericht zuständig ist."
     ],
     "takeaway": "Bürgerliches Recht regelt Gleichgeordnete (BGB: Kauf, Miete, Familie, Erbe); öffentliches Recht regelt das hoheitliche Verhältnis Staat–Bürger (Verwaltung, Strafrecht, Sozialrecht).",
-    "sourceIds": ["lpm", "profil"],
+    "sourceIds": ["lpm", "profil", "owig67", "owig68"],
     "quiz": {
       "question": "Welcher Fall gehört zum öffentlichen Recht?",
       "answer": "Ein Bußgeldbescheid der Stadt wegen Falschparkens.",
@@ -19,7 +19,7 @@
         "Ein Kaufvertrag über ein Fahrrad.",
         "Ein Mietvertrag für eine Wohnung."
       ],
-      "explanation": "Der Bußgeldbescheid ist eine hoheitliche Maßnahme der Stadt, also öffentliches Recht (Verwaltungsrecht). Kauf- und Mietvertrag sind Beziehungen zwischen Gleichgeordneten und gehören zum bürgerlichen Recht (BGB)."
+      "explanation": "Der Bußgeldbescheid ist eine hoheitliche Maßnahme der Stadt, also öffentliches Recht (Ordnungswidrigkeitenrecht); dagegen legst du Einspruch ein, über den das Amtsgericht entscheidet (§§ 67, 68 OWiG). Kauf- und Mietvertrag sind Beziehungen zwischen Gleichgeordneten und gehören zum bürgerlichen Recht (BGB)."
     },
     "workshop": {
       "kind": "classify",
@@ -28,9 +28,9 @@
       "categories": ["Bürgerliches Recht", "Öffentliches Recht"],
       "entries": [
         { "text": "Ein Kaufvertrag über ein Fahrrad.", "target": 0, "feedback": "Kauf ist eine Beziehung zwischen Gleichgeordneten (BGB)." },
-        { "text": "Ein Bußgeldbescheid wegen Falschparkens.", "target": 1, "feedback": "Die Stadt handelt hoheitlich, das ist Verwaltungsrecht." },
+        { "text": "Ein Bußgeldbescheid wegen Falschparkens.", "target": 1, "feedback": "Öffentliches Recht (OWiG); dagegen hilft Einspruch zum Amtsgericht (§§ 67, 68 OWiG)." },
         { "text": "Ein Mietvertrag für eine Wohnung.", "target": 0, "feedback": "Miete regelt das BGB zwischen Gleichgeordneten." },
-        { "text": "Eine Baugenehmigung der Gemeinde.", "target": 1, "feedback": "Die Genehmigung ist ein hoheitlicher Akt." },
+        { "text": "Eine Baugenehmigung der Gemeinde.", "target": 1, "feedback": "Ein hoheitlicher Verwaltungsakt; dagegen Widerspruch und Verwaltungsgericht." },
         { "text": "Eine Erbschaft nach dem Tod des Großvaters.", "target": 0, "feedback": "Erbrecht steht im BGB, also bürgerliches Recht." },
         { "text": "Ein Strafbefehl wegen Diebstahls.", "target": 1, "feedback": "Strafrecht ist öffentliches Recht." }
       ],
@@ -43,7 +43,7 @@
           "Bürgerlich: Kauf, Miete, Werkvertrag, Familie, Erbe.",
           "Öffentlich: Bußgeld, Genehmigung, Steuer, Strafe, Sozialleistung."
         ],
-        "model": "Kaufvertrag (bürgerlich, gleichgeordnet, Zivilgericht), Mietvertrag (bürgerlich, Zivilgericht), Werkvertrag mit dem Handwerker (bürgerlich, Zivilgericht), Bußgeldbescheid (öffentlich, hoheitlich, Widerspruch und Verwaltungsgericht), Baugenehmigung (öffentlich, Verwaltungsgericht), Strafbefehl (öffentlich, Strafgericht). Die Beziehung entscheidet: Stehen sich Bürger auf Augenhöhe gegenüber, ist es bürgerliches Recht; ordnet der Staat einseitig an, ist es öffentliches Recht.",
+        "model": "Kaufvertrag (bürgerlich, gleichgeordnet, Zivilgericht), Mietvertrag (bürgerlich, Zivilgericht), Werkvertrag mit dem Handwerker (bürgerlich, Zivilgericht), Bußgeldbescheid (öffentlich, hoheitlich, Einspruch zum Amtsgericht nach §§ 67, 68 OWiG), Baugenehmigung (öffentlich, Widerspruch und Verwaltungsgericht), Strafbefehl (öffentlich, Strafgericht). Die Beziehung entscheidet: Stehen sich Bürger auf Augenhöhe gegenüber, ist es bürgerliches Recht; ordnet der Staat einseitig an, ist es öffentliches Recht.",
         "criteria": [
           "Du ordnest sechs Fälle richtig zu.",
           "Du begründest an der Beziehung gleichgeordnet oder hoheitlich.",
@@ -56,7 +56,7 @@
           "Im bürgerlichen Recht klagt der Bürger, im öffentlichen Recht handelt der Staat.",
           "Rechtsfolgen: Schadensersatz oder Rücktritt hier, Bußgeld oder Strafe dort."
         ],
-        "model": "Im bürgerlichen Recht sind die Beteiligten gleichgeordnet; der Staat stellt die Gerichte, greift aber nur ein, wenn jemand klagt. Bei einem Verstoß drohen Schadensersatz, Rücktritt oder Erfüllung, etwa wenn der Verkäufer nicht liefert. Im öffentlichen Recht handelt der Staat hoheitlich und kann einseitig anordnen; bei einem Verstoß drohen Bußgeld, Strafe oder der Entzug einer Genehmigung. Der Unterschied ist wichtig, weil er bestimmt, welche Regeln gelten, welches Gericht zuständig ist und wie ich mich wehre – Widerspruch gegen einen Bescheid oder Klage gegen einen Vertragspartner.",
+        "model": "Im bürgerlichen Recht sind die Beteiligten gleichgeordnet; der Staat stellt die Gerichte, greift aber nur ein, wenn jemand klagt. Bei einem Verstoß drohen Schadensersatz, Rücktritt oder Erfüllung, etwa wenn der Verkäufer nicht liefert. Im öffentlichen Recht handelt der Staat hoheitlich und kann einseitig anordnen; bei einem Verstoß drohen Bußgeld, Strafe oder der Entzug einer Genehmigung. Der Unterschied ist wichtig, weil er bestimmt, welche Regeln gelten, welches Gericht zuständig ist und wie ich mich wehre – Widerspruch gegen einen Verwaltungsbescheid, Einspruch gegen einen Bußgeldbescheid oder Klage gegen einen Vertragspartner.",
         "criteria": [
           "Du erklärst die Rolle des Staates in beiden Bereichen.",
           "Du benennst unterschiedliche Rechtsfolgen mit Beispielen.",
@@ -74,7 +74,7 @@
     "intro": "Du stellst den Grundsatz der allgemeinen Handlungsfreiheit den Einschränkungen gegenüber, die sich aus den Rechten anderer, aus der verfassungsmäßigen Ordnung sowie aus dem Sittengesetz ergeben, und leitest Schlussfolgerungen für dein eigenes Verhalten ab.",
     "paragraphs": [
       "Art. 2 Abs. 1 des Grundgesetzes garantiert die allgemeine Handlungsfreiheit: Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit. Du darfst also grundsätzlich tun und lassen, was du willst – deinen Beruf wählen, deine Meinung sagen, deine Freizeit gestalten, Verträge schließen. Diese Freiheit hat aber drei Schranken: Du darfst nicht die Rechte anderer verletzen, nicht gegen die verfassungsmäßige Ordnung (die Gesetze) verstoßen und nicht gegen das Sittengesetz handeln. Die Rechte anderer schützen etwa die Nachtruhe der Nachbarn; die verfassungsmäßige Ordnung verbietet zum Beispiel Diebstahl; das Sittengesetz verbietet die Ausbeutung einer Zwangslage (Wucher, § 138 BGB). Aus der Handlungsfreiheit folgt also nicht Grenzenlosigkeit, sondern die Pflicht, die Freiheit anderer und die Gesetze zu achten.",
-      "Beispiel: Du hörst gern laut Musik – das ist von der Handlungsfreiheit gedeckt. Spielst du aber nachts um 2 Uhr so laut, dass die Nachbarn nicht schlafen können, verletzt du die Rechte anderer, und die Freiheit endet. Verkaufst du etwas, das dir nicht gehört, verstößt du gegen die verfassungsmäßige Ordnung (Diebstahl ist verboten). Nutzt du die Zwangslage eines anderen aus, um einen Wucherpreis zu verlangen, verstößt du gegen das Sittengesetz (§ 138 BGB). Wer die drei Schranken kennt, kann das eigene Verhalten daran prüfen und Konflikte vermeiden."
+      "Beispiel: Du hörst gern laut Musik – das ist von der Handlungsfreiheit gedeckt. Spielst du aber nachts um 2 Uhr so laut, dass die Nachbarn nicht schlafen können, verletzt du die Rechte anderer, und die Freiheit endet. Nimmst du etwas weg, das dir nicht gehört, verstößt du gegen die verfassungsmäßige Ordnung (Diebstahl ist verboten). Nutzt du die Zwangslage eines anderen aus, um einen Wucherpreis zu verlangen, verstößt du gegen das Sittengesetz (§ 138 BGB). Wer die drei Schranken kennt, kann das eigene Verhalten daran prüfen und Konflikte vermeiden."
     ],
     "takeaway": "Art. 2 Abs. 1 GG garantiert die freie Entfaltung der Persönlichkeit; die drei Schranken sind die Rechte anderer, die verfassungsmäßige Ordnung und das Sittengesetz – daraus folgen Grenzen für das eigene Verhalten.",
     "sourceIds": ["lpm", "gg2", "bgb138"],
@@ -96,7 +96,7 @@
         { "text": "Du wählst deinen Ausbildungsberuf selbst.", "target": 0, "feedback": "Die Berufswahl ist freie Entfaltung der Persönlichkeit." },
         { "text": "Du hörst nachts um 2 Uhr laut Musik, Nachbarn können nicht schlafen.", "target": 1, "feedback": "Das verletzt die Rechte anderer." },
         { "text": "Du schließt einen Kaufvertrag über ein Fahrrad.", "target": 0, "feedback": "Vertragsfreiheit ist Teil der Handlungsfreiheit." },
-        { "text": "Du verkaufst etwas, das dir nicht gehört.", "target": 1, "feedback": "Das verstößt gegen die verfassungsmäßige Ordnung (Gesetze)." },
+        { "text": "Du nimmst etwas weg, das dir nicht gehört.", "target": 1, "feedback": "Das verstößt gegen die verfassungsmäßige Ordnung (Gesetze)." },
         { "text": "Du nutzt die Zwangslage eines anderen für einen Wucherpreis aus.", "target": 1, "feedback": "Das verstößt gegen das Sittengesetz (§ 138 BGB)." },
         { "text": "Du gestaltest deine Freizeit nach deinen Interessen.", "target": 0, "feedback": "Freizeitgestaltung ist freie Entfaltung." }
       ],
@@ -109,7 +109,7 @@
           "Rechte anderer: Lärm, Eigentum, Ehre.",
           "Verfassungsmäßige Ordnung: Gesetze; Sittengesetz: Ausbeutung, Wucher."
         ],
-        "model": "Laute Musik nachts verletzt die Rechte anderer (Nachtruhe). Etwas verkaufen, das mir nicht gehört, verstößt gegen die verfassungsmäßige Ordnung (Diebstahl verboten). Einen Wucherpreis aus einer Zwangslage heraus verlangen verstößt gegen das Sittengesetz (§ 138 BGB). Klar gedeckt ist meine Wahl des Ausbildungsberufs oder die Gestaltung meiner Freizeit. Die Schranken zeigen, wo meine Freiheit endet und die der anderen beginnt.",
+        "model": "Laute Musik nachts verletzt die Rechte anderer (Nachtruhe). Etwas wegnehmen, das mir nicht gehört, verstößt gegen die verfassungsmäßige Ordnung (Diebstahl verboten). Einen Wucherpreis aus einer Zwangslage heraus verlangen verstößt gegen das Sittengesetz (§ 138 BGB). Klar gedeckt ist meine Wahl des Ausbildungsberufs oder die Gestaltung meiner Freizeit. Die Schranken zeigen, wo meine Freiheit endet und die der anderen beginnt.",
         "criteria": [
           "Du ordnest drei Situationen den drei Schranken zu.",
           "Du begründest, welche Schranke greift.",
@@ -189,7 +189,7 @@
           "Der Staat verhindert Faustrecht und stellt einen neutralen Weg bereit.",
           "Kostenrisiko = Gerichtskosten + eigene und gegnerische Anwaltskosten (§ 91 ZPO)."
         ],
-        "model": "Der Staat stellt Gerichte, damit niemand sein Recht mit Gewalt durchsetzt; das sichert Frieden und Gleichheit. Bei einer verlorenen Klage mit Streitwert 2.000 € fallen 309 € Gerichtskosten plus angenommen je 400 € Anwaltskosten beider Seiten an, zusammen 309 + 800 = 1.109 € Kostenrisiko (§ 91 ZPO). Alternativen sind außergerichtliche Einigung, Schlichtung oder Vergleich, die oft günstiger sind. Der Staat ermöglicht Rechtsschutz, verlangt aber, dass ich das Risiko kenne und den Weg sorgfältig wähle.",
+        "model": "Der Staat stellt Gerichte, damit niemand sein Recht mit Gewalt durchsetzt; das sichert Frieden und Gleichheit. Bei einer verlorenen Klage mit Streitwert 2.000 € fallen 309 € Gerichtskosten plus die Anwaltskosten beider Seiten von angenommen je 400 € an: die eigenen trägst du ohnehin, die der Gegenseite musst du nach § 91 ZPO erstatten, zusammen 309 + 800 = 1.109 € Kostenrisiko. Alternativen sind außergerichtliche Einigung, Schlichtung oder Vergleich, die oft günstiger sind. Der Staat ermöglicht Rechtsschutz, verlangt aber, dass ich das Risiko kenne und den Weg sorgfältig wähle.",
         "criteria": [
           "Du bewertest die Rolle des Staates und den Wert des Rechtswegs.",
           "Du berechnest das Kostenrisiko einer verlorenen Klage.",
@@ -207,7 +207,7 @@
     "intro": "Du leitest aus der allgemeinen Handlungsfreiheit ab, dass die Vertragsfreiheit sich auf nahezu alle Gebiete des bürgerlichen Rechts erstreckt. Ein Vertrag kommt durch Antrag und Annahme zustande – mit Grenzen durch zwingendes Recht.",
     "paragraphs": [
       "Aus der allgemeinen Handlungsfreiheit (Art. 2 Abs. 1 GG) folgt die Vertragsfreiheit: Du darfst Verträge schließen und ihren Inhalt weitgehend frei gestalten – auf nahezu allen Gebieten des bürgerlichen Rechts, etwa Kauf, Miete, Werkvertrag, Dienstvertrag oder Gesellschaftsvertrag (GbR, § 705 BGB). Ein Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande: Antrag (Angebot) und Annahme. Wer einen Antrag stellt, ist daran gebunden (§ 145 BGB), es sei denn, er hat die Gebundenheit ausgeschlossen. Die essentialia negotii (wesentliche Bestandteile: Wer, Was, Preis) müssen feststehen. Die Vertragsfreiheit hat Grenzen durch zwingendes Recht: Ein Vertrag über etwas gesetzlich Verbotenes ist nichtig (§ 134 BGB), ein sittenwidriges Geschäft oder Wucher ebenfalls (§ 138 BGB), und Verbraucherschutzvorschriften können nicht zum Nachteil des Verbrauchers abbedungen werden.",
-      "Beispiel: Du kaufst 3 Fahrradlampen à 12,50 €: Netto 3 · 12,50 = 37,50 €. Bei 10 % Rabatt sind das 3,75 €, also 33,75 €; plus 4,90 € Versand ergibt 38,65 €. Dein Angebot und die Annahme des Händlers müssen übereinstimmen; stellst du einen Antrag, bist du daran gebunden (§ 145 BGB). Vereinbarst du dagegen einen Wucherpreis, der die Zwangslage des anderen ausbeutet, ist der Vertrag sittenwidrig und nichtig (§ 138 BGB). Die Vertragsfreiheit schützt deine Gestaltung, endet aber am zwingenden Recht."
+      "Beispiel: Du kaufst 3 Fahrradlampen à 12,50 €: Zwischensumme 3 · 12,50 = 37,50 €. Bei 10 % Rabatt sind das 3,75 €, also 33,75 €; plus 4,90 € Versand ergibt 38,65 €. Dein Angebot und die Annahme des Händlers müssen übereinstimmen; stellst du einen Antrag, bist du daran gebunden (§ 145 BGB). Vereinbarst du dagegen einen Wucherpreis, der die Zwangslage des anderen ausbeutet, ist der Vertrag sittenwidrig und nichtig (§ 138 BGB). Die Vertragsfreiheit schützt deine Gestaltung, endet aber am zwingenden Recht."
     ],
     "takeaway": "Aus der Handlungsfreiheit folgt die Vertragsfreiheit auf nahezu allen Gebieten des bürgerlichen Rechts; ein Vertrag entsteht durch Antrag und Annahme (§ 145 BGB: Bindung), Grenzen setzen § 134 (Verbot) und § 138 (Sittenwidrigkeit, Wucher).",
     "sourceIds": ["lpm", "gg2", "bgb145", "bgb134", "bgb138", "bgb705", "gewo1"],
@@ -238,14 +238,14 @@
     "practice": "contractSum",
     "tasks": {
       "1": {
-        "prompt": "Du kaufst 4 Fahrradlampen à 15 € mit 20 % Rabatt und 5,90 € Versand. Berechne den Nettobetrag, den Rabatt und die gesamte Vertragssumme.",
+        "prompt": "Du kaufst 4 Fahrradlampen à 15 € mit 20 % Rabatt und 5,90 € Versand. Berechne die Zwischensumme vor Rabatt, den Rabatt und die gesamte Vertragssumme.",
         "hints": [
-          "Netto = Menge · Preis; Rabatt = Netto · Rabatt in % : 100.",
-          "Gesamt = Netto − Rabatt + Versand."
+          "Zwischensumme = Menge · Preis; Rabatt = Zwischensumme · Rabatt in % : 100.",
+          "Gesamt = Zwischensumme − Rabatt + Versand."
         ],
-        "model": "Netto = 4 · 15 = 60 €. Rabatt = 60 · 20 : 100 = 12 €. Gesamt = 60 − 12 + 5,90 = 53,90 €. Die Vertragssumme beträgt 53,90 €; Antrag und Annahme müssen sich über diesen Betrag einig sein, dann ist der Kaufvertrag zustande gekommen.",
+        "model": "Zwischensumme = 4 · 15 = 60 €. Rabatt = 60 · 20 : 100 = 12 €. Gesamt = 60 − 12 + 5,90 = 53,90 €. Die Vertragssumme beträgt 53,90 €; Antrag und Annahme müssen sich über diesen Betrag einig sein, dann ist der Kaufvertrag zustande gekommen.",
         "criteria": [
-          "Du berechnest den Nettobetrag.",
+          "Du berechnest die Zwischensumme vor Rabatt.",
           "Du bestimmst den Rabatt und die Gesamtsumme.",
           "Du verbindest die Summe mit Antrag und Annahme."
         ]

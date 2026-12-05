@@ -248,6 +248,15 @@ describe("answer checking and generated exercises", () => {
           expect(task.solution, where).not.toMatch(/NaN|undefined|Infinity/);
           expect(task.prompt, where).not.toMatch(/(^|[\s(„"])-\d/);
           expect(task.prompt, where).not.toMatch(/\d\.\d{1,2}(?!\d)/);
+          if (kind === "contractSum" && level === 2) {
+            // Ein Gleichstand würde ein „günstigeres Angebot“ behaupten, das es nicht gibt.
+            expect(task.fields[0].answer, where).not.toBe(task.fields[1].answer);
+            expect(task.fields[2].answer, where).toBeGreaterThan(0);
+          }
+          if (kind === "stockRisk" && level === 2) {
+            // Niveau 2 muss das schlechte Jahr aus den Modellwerten bilden, nicht abschreiben.
+            expect(task.prompt, where).not.toContain(task.fields[0].answer.toFixed(2).replace(".", ","));
+          }
         }
       }
       expect(differing, kind).toBe(80);

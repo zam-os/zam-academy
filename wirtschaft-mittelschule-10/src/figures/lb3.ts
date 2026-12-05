@@ -91,18 +91,18 @@ export const LB3_FIGURES: Record<string, ConceptFigure> = {
   "wi-global-verflechtung": {
     title: "Die Region im globalen Markt",
     question: "Wie verbinden Exporte und Importe die Region mit der Welt?",
-    alt: "Drei Felder: Export und Import, Exportquote 20 durch 50 gleich 40 %, Wirtschaftskreislauf mit 20 Mio ins Inland und 8 Mio ins Ausland.",
-    caption: "Exportquote 20 : 50 · 100 = 40 %; Exporte 20 Mio € ins Inland, Importe 8 Mio € ins Ausland.",
+    alt: "Drei Felder: Export und Import von Waren und Dienstleistungen, Exportquote 20 durch 50 gleich 40 %, Wirtschaftskreislauf mit 20 Mio € Einnahmen ins Inland und 8 Mio € Ausgaben ins Ausland.",
+    caption: "Exportquote 20 : 50 · 100 = 40 %; Export-Einnahmen 20 Mio € ins Inland, Import-Ausgaben 8 Mio € ins Ausland.",
     parts: [
-      { label: "Export und Import", note: "Exporte verkaufen ins Ausland, Importe kaufen aus dem Ausland – auch Dienstleistungen zählen." },
+      { label: "Export und Import", note: "Exporte verkaufen Waren und Dienstleistungen ins Ausland, Importe kaufen aus dem Ausland – auch Dienstleistungen zählen." },
       { label: "Exportquote", note: "20 Mio € Exporte : 50 Mio € Produktion · 100 = 40 %; der Betrieb ist exportabhängig." },
-      { label: "Kreislauf", note: "Im erweiterten Wirtschaftskreislauf fließen Exporte ins Inland, Importe ins Ausland." },
+      { label: "Kreislauf", note: "Im erweiterten Wirtschaftskreislauf fließen die Einnahmen aus Exporten ins Inland, die Ausgaben für Importe ins Ausland." },
     ],
     draw: () =>
       triptych([
-        ["Handel", (x) => `${P(x, 80, "Export: ins Ausland", "v-blue-fill")}${P(x, 116, "Import: aus dem Ausland", "v-orange-fill")}${N(x, 180, "Ware und\nDienstleistung")}`],
+        ["Handel", (x) => `${P(x, 80, "Export: Ware ins Ausland", "v-blue-fill")}${P(x, 116, "Import: Ware aus dem Ausland", "v-orange-fill")}${N(x, 180, "Waren- und\nDienstleistungsstrom")}`],
         ["Exportquote", (x) => `${P(x, 66, "20 : 50 · 100", "v-blue-fill")}${down(x, 100)}${P(x, 118, "= 40 %", "v-gold-fill")}${N(x, 190, "Anteil der Produktion\nim Ausland")}`],
-        ["Kreislauf", (x) => `${P(x, 80, "20 Mio € ins Inland", "v-green-fill")}${P(x, 116, "8 Mio € ins Ausland", "v-orange-fill")}${N(x, 180, "Chance und\nAbhängigkeit")}`],
+        ["Kreislauf", (x) => `${P(x, 80, "20 Mio € Einnahmen ins Inland", "v-green-fill")}${P(x, 116, "8 Mio € Ausgaben ins Ausland", "v-orange-fill")}${N(x, 180, "Geldstrom, nicht\nWarenstrom")}`],
       ]),
   },
 
@@ -130,7 +130,7 @@ export const LB3_FIGURES: Record<string, ConceptFigure> = {
     alt: "Drei Felder: Personen- und Kapitalgesellschaften, GmbH 25.000 € Stammkapital und AG 50.000 € Grundkapital, Beispiel zwei Gründerinnen mit 60 und 40 %.",
     caption: "GmbH ≥ 25.000 € (§ 5 GmbHG), AG ≥ 50.000 € (§ 7 AktG); 15.000 + 10.000 = 25.000 €.",
     parts: [
-      { label: "Haftung", note: "Personengesellschaften haften unbeschränkt persönlich; Kapitalgesellschaften beschränkt auf das Gesellschaftsvermögen." },
+      { label: "Haftung", note: "Personenunternehmen und Personengesellschaften haften unbeschränkt persönlich; Kapitalgesellschaften beschränkt auf das Gesellschaftsvermögen." },
       { label: "Mindestkapital", note: "GmbH: Stammkapital ≥ 25.000 € (§ 5 GmbHG). AG: Grundkapital ≥ 50.000 € (§ 7 AktG), Stückaktie ≥ 1 €." },
       { label: "Beispiel", note: "Zwei Gründerinnen: A 15.000 € (60 %), B 10.000 € (40 %); die Summe ergibt das Stammkapital." },
     ],

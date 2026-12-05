@@ -26,13 +26,13 @@ export const LB4_5_FIGURES: Record<string, ConceptFigure> = {
     parts: [
       { label: "Bürgerliches Recht", note: "Kauf, Miete, Werkvertrag, Familie und Erbe im BGB – Beziehungen zwischen Gleichgeordneten." },
       { label: "Öffentliches Recht", note: "Verwaltungsrecht (Bußgeld, Genehmigung), Strafrecht und Sozialrecht – der Staat handelt hoheitlich." },
-      { label: "Die Beziehung", note: "Gleichgeordnet → bürgerliches Recht, Zivilgericht. Hoheitlich → öffentliches Recht, Widerspruch/Verwaltungsgericht." },
+      { label: "Die Beziehung", note: "Gleichgeordnet → bürgerliches Recht, Zivilgericht. Hoheitlich → öffentliches Recht: Bußgeld → Einspruch/Amtsgericht (OWiG), Verwaltungsbescheid → Widerspruch/Verwaltungsgericht, Strafsache → Strafgericht." },
     ],
     draw: () =>
       triptych([
         ["Bürgerlich", (x) => `${person(x + 90, 80, "v-blue")}${person(x + 134, 80, "v-teal")}${P(x, 116, "Kauf · Miete · Werk", "v-blue-fill")}${P(x, 152, "Familie · Erbe (BGB)", "v-blue-fill")}${N(x, 210, "Gleichgeordnete")}`],
-        ["Öffentlich", (x) => `${shield(x + 112, 80, 0.85, "v-coral")}${P(x, 116, "Verwaltung · Strafrecht", "v-orange-fill")}${P(x, 152, "Sozialrecht", "v-orange-fill")}${N(x, 210, "Staat hoheitlich")}`],
-        ["Beziehung", (x) => `${P(x, 80, "gleichgeordnet → BGB", "v-blue-fill")}${P(x, 116, "hoheitlich → öffentlich", "v-orange-fill")}${N(x, 180, "entscheidet über\nRegeln und Gericht")}`],
+        ["Öffentlich", (x) => `${shield(x + 112, 80, 0.85, "v-coral")}${P(x, 116, "Verwaltung · Strafrecht", "v-orange-fill")}${P(x, 152, "Sozialrecht · OWiG", "v-orange-fill")}${N(x, 210, "Staat hoheitlich")}`],
+        ["Beziehung", (x) => `${P(x, 66, "Bußgeld: Einspruch/Amtsgericht", "v-orange-fill")}${P(x, 102, "Bescheid: Widerspruch/Verw.-Ger.", "v-orange-fill")}${P(x, 138, "Strafsache: Strafgericht", "v-orange-fill")}${N(x, 200, "gleichgeordnet → BGB,\nZivilgericht")}`],
       ]),
   },
 

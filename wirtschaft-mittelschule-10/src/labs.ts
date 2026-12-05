@@ -222,10 +222,10 @@ export function renderResult(kind: LabKind, v: Values): string {
       const points = STOCK_COURSE.map((p, i) => `${px(i + 1)},${py(p)}`).join(" ");
       const valid = sell > buy;
       const marks = valid
-        ? `<circle cx="${px(buy)}" cy="${py(r.buyPrice)}" r="6" class="v-blue"/><circle cx="${px(sell)}" cy="${py(r.sellPrice)}" r="6" class="v-green"/>${t(px(buy), py(r.buyPrice) - 10, `Kauf ${fmtInt(r.buyPrice)} €`, "middle")}${t(px(sell), py(r.sellPrice) - 10, `Verkauf ${fmtInt(r.sellPrice)} €`, "middle")}`
+        ? `<circle cx="${px(buy)}" cy="${py(r.buyPrice)}" r="6" class="v-blue"/><circle cx="${px(sell)}" cy="${py(r.sellPrice)}" r="6" class="v-green"/>${t(px(buy), py(r.buyPrice) - 10, `Kauf ${fmtInt(r.buyPrice)} €`, "middle")}${t(px(sell), py(r.sellPrice) + 16, `Verkauf ${fmtInt(r.sellPrice)} €`, "middle")}`
         : "";
-      const body = `<polyline points="${points}" class="v-outline-thick" fill="none"/>${STOCK_COURSE.map((p, i) => `<circle cx="${px(i + 1)}" cy="${py(p)}" r="3" class="v-muted-fill"/>${t(px(i + 1), 140, `${i + 1}`, "middle")}`).join("")}${marks}${t(40, 162, valid ? `Haltedauer ${fmtInt(r.years)} Jahre · Kurs ${fmt(r.priceChangePct)} % · Dividenden ${fmt(r.dividends)} € · Gesamtrendite ${fmt(r.totalReturnPct)} %` : "Der Verkaufszeitpunkt muss nach dem Kauf liegen.")}`;
-      return `${svg(172, `Kursverlauf: Gesamtrendite ${fmt(r.totalReturnPct)} %`, body)}${table(
+      const body = `<polyline points="${points}" class="v-outline-thick" fill="none"/>${STOCK_COURSE.map((p, i) => `<circle cx="${px(i + 1)}" cy="${py(p)}" r="3" class="v-muted-fill"/>${t(px(i + 1), 150, `${i + 1}`, "middle")}`).join("")}${marks}${t(40, 168, valid ? `Haltedauer ${fmtInt(r.years)} Jahre · Kurs ${fmt(r.priceChangePct)} % · Dividenden ${fmt(r.dividends)} € · Gesamtrendite ${fmt(r.totalReturnPct)} %` : "Der Verkaufszeitpunkt muss nach dem Kauf liegen.")}`;
+      return `${svg(176, `Kursverlauf: Gesamtrendite ${fmt(r.totalReturnPct)} %`, body)}${table(
         ["Kennzahl", "Wert"],
         [
           ["Kaufkurs", `${fmt(r.buyPrice)} €`],

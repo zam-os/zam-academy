@@ -110,7 +110,7 @@ describe("public learning contract", () => {
           grade: 10,
           subject: "wib",
           topic_code: `lb${lesson.lb}`,
-          exam_relevant: false,
+          exam_relevant: true,
         });
       for (const p of atom.prerequisites) expect(atomIds.has(p.atom_id)).toBe(true);
       expect(atom.practice_items.length).toBeGreaterThanOrEqual(2);

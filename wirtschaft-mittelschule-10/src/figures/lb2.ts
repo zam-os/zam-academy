@@ -40,7 +40,7 @@ export const LB2_FIGURES: Record<string, ConceptFigure> = {
     alt: "Drei Felder: die Wege FOS, BOS, Fachschule und Ausbildung, Janas Vergleich Weg A 8 Jahre und Weg B 6 Jahre, Unterschied 2 Jahre.",
     caption: "Weg A: 3 + 2 + 3 = 8 Jahre; Weg B: 3 + 3 = 6 Jahre; Unterschied 2 Jahre.",
     parts: [
-      { label: "Die Wege", note: "Ausbildung, FOS (11–12 Fachhochschulreife, 13 Abitur), BOS nach Ausbildung, Fachschule zum Techniker." },
+      { label: "Die Wege", note: "Ausbildung, FOS (direkt nach M10), BOS (nach Ausbildung), Fachschule zum Techniker. FOS/BOS: 12. Klasse Fachhochschulreife, 13. Klasse Hochschulreife." },
       { label: "Janas Vergleich", note: "Weg A Ausbildung + BOS + Studium = 8 Jahre; Weg B FOS + Studium = 6 Jahre." },
       { label: "Unterschied", note: "Der FOS-Weg ist 2 Jahre kürzer; der Ausbildungsweg bringt Erfahrung und Vergütung." },
     ],

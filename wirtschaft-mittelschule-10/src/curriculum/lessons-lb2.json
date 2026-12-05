@@ -74,10 +74,10 @@
     "title": "Wege nach dem mittleren Schulabschluss: FOS, BOS, Fachschule, Ausbildung",
     "intro": "Nach dem mittleren Schulabschluss steht dir ein erweitertes berufliches Spektrum offen. Du verschaffst dir einen Überblick über weitere schulische Wege und über den regionalen und überregionalen Arbeitsmarkt.",
     "paragraphs": [
-      "Mit dem mittleren Schulabschluss kannst du eine duale oder schulische Ausbildung beginnen, die Fachoberschule (FOS) besuchen oder über eine abgeschlossene Ausbildung die Berufsoberschule (BOS) ansteuern. Die FOS führt in den Jahrgangsstufen 11 und 12 zur Fachhochschulreife und mit der 13. Klasse zur Hochschulreife. Die BOS richtet sich an alle, die eine Berufsausbildung abgeschlossen haben, und führt in zwei Jahren zur fachgebundenen oder allgemeinen Hochschulreife. An der Fachschule wirst du in etwa zwei Jahren Vollzeit zum staatlich geprüften Techniker oder zu einer vergleichbaren Fachkraft; mit Meister, Techniker oder Fachwirt ist später auch ein Studium ohne Abitur möglich. Welcher Weg passt, hängt von deinem Ziel ab: direkt in den Beruf, über eine Ausbildung zur Hochschule oder über die Fachschule zur Aufstiegsfortbildung.",
-      "Beispiel: Jana vergleicht zwei Wege nach der M10. Weg A: dreijährige Ausbildung zur Industriekauffrau, danach zweijährige BOS und ein dreijähriges Bachelorstudium – zusammen 3 + 2 + 3 = 8 Jahre. Weg B: dreijährige FOS bis zur Hochschulreife und ein dreijähriges Bachelorstudium – zusammen 3 + 3 = 6 Jahre. Weg B ist zwei Jahre kürzer, Weg A bringt aber Berufserfahrung und Ausbildungsvergütung. Beide führen zum Studium; die Entscheidung hängt davon ab, ob Jana erst arbeiten oder direkt weiterlernen will. Die Bildungswege beschreibt das Bayerische Kultusministerium."
+      "Mit dem mittleren Schulabschluss kannst du eine duale oder schulische Ausbildung beginnen, die Fachoberschule (FOS) besuchen oder über eine abgeschlossene Ausbildung die Berufsoberschule (BOS) ansteuern. FOS und BOS sind gestuft: Nach der 12. Jahrgangsstufe (Fachabiturprüfung) erhältst du die Fachhochschulreife, nach der 13. Jahrgangsstufe (Abiturprüfung) die fachgebundene Hochschulreife, mit dem Nachweis einer zweiten Fremdsprache die allgemeine Hochschulreife. Die FOS besuchst du direkt nach der M10 (Jahrgangsstufen 11 bis 13), die BOS erst nach einer abgeschlossenen Berufsausbildung (Jahrgangsstufen 12 und 13). An der Fachschule wirst du in etwa zwei Jahren Vollzeit zum staatlich geprüften Techniker oder zu einer vergleichbaren Fachkraft; mit Meister, Techniker oder Fachwirt ist später auch ein Studium ohne Abitur möglich. Welcher Weg passt, hängt von deinem Ziel ab: direkt in den Beruf, über eine Ausbildung zur Hochschule oder über die Fachschule zur Aufstiegsfortbildung.",
+      "Beispiel: Jana vergleicht zwei Wege nach der M10. Weg A: dreijährige Ausbildung zur Industriekauffrau, danach zweijährige BOS bis zur 13. Klasse (Hochschulreife) und ein dreijähriges Bachelorstudium – zusammen 3 + 2 + 3 = 8 Jahre. Weg B: FOS bis zur 13. Klasse (3 Jahre, Hochschulreife) und ein dreijähriges Bachelorstudium – zusammen 3 + 3 = 6 Jahre. Weg B ist zwei Jahre kürzer, Weg A bringt aber Berufserfahrung und Ausbildungsvergütung. Beide führen zum Studium; die Entscheidung hängt davon ab, ob Jana erst arbeiten oder direkt weiterlernen will. Die Bildungswege beschreibt das Bayerische Kultusministerium."
     ],
-    "takeaway": "Nach dem mittleren Schulabschluss führen Ausbildung, FOS, BOS (nach Ausbildung) und Fachschule zu unterschiedlichen Zielen; FOS und BOS öffnen die Hochschule, die Fachschule den Aufstieg zum Techniker.",
+    "takeaway": "Nach dem mittleren Schulabschluss führen Ausbildung, FOS, BOS (nach Ausbildung) und Fachschule zu unterschiedlichen Zielen; FOS und BOS geben nach der 12. Klasse die Fachhochschulreife und nach der 13. die Hochschulreife, die Fachschule den Aufstieg zum Techniker.",
     "sourceIds": ["lpm", "fos", "bos", "fachschule", "aufstieg", "berufenet"],
     "quiz": {
       "question": "Welcher Weg setzt eine abgeschlossene Berufsausbildung voraus und führt zur Hochschulreife?",
@@ -86,22 +86,23 @@
         "Die Fachoberschule (FOS), die direkt nach der M10 besucht wird.",
         "Die Fachschule, die zum staatlich geprüften Techniker führt."
       ],
-      "explanation": "Die BOS baut auf einer abgeschlossenen Berufsausbildung auf und führt in zwei Jahren zur Hochschulreife. Die FOS wird direkt nach dem mittleren Schulabschluss besucht; die Fachschule führt zum Techniker, nicht zur Hochschulreife."
+      "explanation": "Die BOS baut auf einer abgeschlossenen Berufsausbildung auf und führt mit der 13. Jahrgangsstufe zur fachgebundenen Hochschulreife (mit zweiter Fremdsprache zur allgemeinen); nach der 12. gibt sie die Fachhochschulreife. Die FOS wird direkt nach dem mittleren Schulabschluss besucht; die Fachschule führt zum Techniker, nicht zur Hochschulreife."
     },
     "workshop": {
       "kind": "classify",
       "title": "Welcher Weg zu welchem Ziel?",
-      "instruction": "Ordne die Bildungswege dem Ziel zu: Hochschulreife oder berufliche Ausbildung und Aufstieg.",
-      "categories": ["Weg zur Hochschulreife", "Berufliche Ausbildung / Aufstieg"],
+      "instruction": "Ordne die Bildungswege dem Ziel zu: Hochschulreife (13. Klasse), Fachhochschulreife (12. Klasse) oder berufliche Ausbildung und Aufstieg.",
+      "categories": ["Weg zur Hochschulreife (13. Klasse)", "Weg zur Fachhochschulreife (12. Klasse)", "Berufliche Ausbildung / Aufstieg"],
       "entries": [
-        { "text": "FOS mit der 13. Jahrgangsstufe.", "target": 0, "feedback": "Die 13. Klasse der FOS führt zur Hochschulreife." },
-        { "text": "BOS nach abgeschlossener Ausbildung.", "target": 0, "feedback": "Die BOS führt zur fachgebundenen oder allgemeinen Hochschulreife." },
-        { "text": "Duale Ausbildung im Betrieb und in der Berufsschule.", "target": 1, "feedback": "Die duale Ausbildung ist ein beruflicher Weg." },
-        { "text": "Fachschule zum staatlich geprüften Techniker.", "target": 1, "feedback": "Die Fachschule ist eine Aufstiegsfortbildung." },
-        { "text": "Fortbildung zum Meister im Handwerk.", "target": 1, "feedback": "Der Meister ist eine Aufstiegsfortbildung." },
-        { "text": "FOS mit der 12. Jahrgangsstufe (Fachhochschulreife).", "target": 0, "feedback": "Die Fachhochschulreife öffnet das Fachhochschulstudium." }
+        { "text": "FOS mit der 13. Jahrgangsstufe.", "target": 0, "feedback": "Die 13. Klasse der FOS führt zur fachgebundenen Hochschulreife." },
+        { "text": "BOS nach abgeschlossener Ausbildung, bis zur 13. Klasse.", "target": 0, "feedback": "Die BOS führt mit der 13. Klasse zur fachgebundenen Hochschulreife." },
+        { "text": "FOS mit der 12. Jahrgangsstufe (Fachabitur).", "target": 1, "feedback": "Nach der 12. Klasse gibt es die Fachhochschulreife, sie öffnet das Fachhochschulstudium." },
+        { "text": "BOS nach abgeschlossener Ausbildung, bis zur 12. Klasse.", "target": 1, "feedback": "Nach der 12. Klasse gibt es die Fachhochschulreife, noch keine Hochschulreife." },
+        { "text": "Duale Ausbildung im Betrieb und in der Berufsschule.", "target": 2, "feedback": "Die duale Ausbildung ist ein beruflicher Weg." },
+        { "text": "Fachschule zum staatlich geprüften Techniker.", "target": 2, "feedback": "Die Fachschule ist eine Aufstiegsfortbildung." },
+        { "text": "Fortbildung zum Meister im Handwerk.", "target": 2, "feedback": "Der Meister ist eine Aufstiegsfortbildung." }
       ],
-      "conclusion": "FOS und BOS öffnen die Hochschule, Ausbildung und Fachschule führen in den Beruf und zum Aufstieg. Wer das Ziel kennt, wählt den passenden Weg."
+      "conclusion": "FOS und BOS geben nach der 12. Klasse die Fachhochschulreife und nach der 13. die Hochschulreife; Ausbildung und Fachschule führen in den Beruf und zum Aufstieg. Wer das Ziel kennt, wählt den passenden Weg."
     },
     "practice": "schulwegDauer",
     "tasks": {

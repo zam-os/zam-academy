@@ -536,7 +536,7 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
         };
       const reduction = money(worst - STOCK_ASSETS[0].worst);
       return {
-        prompt: `Ein Mix aus ${single} % Einzelaktie, ${fund} % Aktienfonds und ${day} % Tagesgeld hat im schlechten Jahr ${fmt(worst)} % (Modellwerte: Einzelaktie ${fmt(STOCK_ASSETS[0].worst, 0)} %, Fonds ${fmt(STOCK_ASSETS[1].worst, 0)} %, Tagesgeld ${fmt(STOCK_ASSETS[2].worst, 0)} %). Berechne das schlechte Jahr des Mixes und um wie viele Prozentpunkte es besser ist als eine reine Einzelaktie.`,
+        prompt: `Ein Mix besteht aus ${single} % Einzelaktie, ${fund} % Aktienfonds und ${day} % Tagesgeld. Modellwerte im schlechten Jahr: Einzelaktie ${fmt(STOCK_ASSETS[0].worst, 0)} %, Aktienfonds ${fmt(STOCK_ASSETS[1].worst, 0)} %, Tagesgeld ${fmt(STOCK_ASSETS[2].worst, 0)} %. Berechne das schlechte Jahr des Mixes und um wie viele Prozentpunkte es besser ist als eine reine Einzelaktie.`,
         hint: "Schlechtes Jahr = Summe aus Anteil · schlechtem Wert. Verbesserung = schlechtes Jahr Mix − schlechtes Jahr Einzelaktie.",
         fields: [
           { label: "Schlechtes Jahr Mix", answer: worst, unit: "%" },
@@ -565,7 +565,7 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
       const risk = money(klage + 2 * anwalt);
       const saving = money(risk - mahn);
       return {
-        prompt: `Streitwert ${fmtInt(value)} €, 1,0-Gebühr ${fmt(fee)} €. Du verlierst die Klage (3,0-Gebühr) und trägst nach § 91 ZPO auch die Anwaltskosten beider Seiten von angenommen je ${fmtInt(anwalt)} €. Berechne dein gesamtes Kostenrisiko und wie viel günstiger das Mahnverfahren (0,5-Gebühr, mind. 38 €, ohne Anwalt) gewesen wäre.`,
+        prompt: `Streitwert ${fmtInt(value)} €, 1,0-Gebühr ${fmt(fee)} €. Du verlierst die Klage (3,0-Gebühr). Die eigenen Anwaltskosten von angenommen ${fmtInt(anwalt)} € trägst du ohnehin, die der Gegenseite (ebenfalls ${fmtInt(anwalt)} €) musst du nach § 91 ZPO erstatten. Berechne dein gesamtes Kostenrisiko und wie viel günstiger das Mahnverfahren (0,5-Gebühr, mind. 38 €, ohne Anwalt) gewesen wäre.`,
         hint: "Kostenrisiko = Klagekosten + 2 · Anwaltskosten. Ersparnis = Kostenrisiko − Mahnverfahrenskosten.",
         fields: [
           { label: "Kostenrisiko bei Niederlage", answer: risk, unit: "€" },
@@ -584,21 +584,26 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
       if (level === 1)
         return {
           prompt: `Du kaufst ${quantity} Fahrradlampen à ${fmt(price)} € mit ${discount} % Rabatt und ${fmt(shipping)} € Versand. Berechne den Rabatt in Euro und die gesamte Vertragssumme.`,
-          hint: "Netto = Menge · Preis. Rabatt = Netto · Rabatt in % : 100. Gesamt = Netto − Rabatt + Versand.",
+          hint: "Zwischensumme = Menge · Preis. Rabatt = Zwischensumme · Rabatt in % : 100. Gesamt = Zwischensumme − Rabatt + Versand.",
           fields: [
             { label: "Rabatt", answer: r.discount, unit: "€" },
             { label: "Vertragssumme", answer: r.total, unit: "€" },
           ],
-          solution: `Netto = ${quantity} · ${fmt(price)} = ${fmt(r.net)} € · Rabatt = ${fmt(r.net)} · ${discount} : 100 = ${fmt(r.discount)} € · Gesamt = ${fmt(r.net)} − ${fmt(r.discount)} + ${fmt(shipping)} = ${fmt(r.total)} €.`,
+          solution: `Zwischensumme = ${quantity} · ${fmt(price)} = ${fmt(r.net)} € · Rabatt = ${fmt(r.net)} · ${discount} : 100 = ${fmt(r.discount)} € · Gesamt = ${fmt(r.net)} − ${fmt(r.discount)} + ${fmt(shipping)} = ${fmt(r.total)} €.`,
         };
       const priceB = pick(rng, [11, 14, 18, 22]);
       const discountB = pick(rng, [0, 5, 15]);
-      const shippingB = pick(rng, [0, 3.9, 6.9]);
-      const rb = contractSum(quantity, priceB, discountB, shippingB);
+      let shippingB = pick(rng, [0, 3.9, 6.9]);
+      let rb = contractSum(quantity, priceB, discountB, shippingB);
+      // Ein Gleichstand würde ein „günstigeres Angebot“ behaupten, das es nicht gibt.
+      if (rb.total === r.total) {
+        shippingB = money(shippingB + 1);
+        rb = contractSum(quantity, priceB, discountB, shippingB);
+      }
       const saving = money(Math.abs(r.total - rb.total));
       return {
         prompt: `Für ${quantity} Fahrradlampen gibt es zwei Angebote: A à ${fmt(price)} € mit ${discount} % Rabatt und ${fmt(shipping)} € Versand; B à ${fmt(priceB)} € mit ${discountB} % Rabatt und ${fmt(shippingB)} € Versand. Berechne beide Vertragssummen und die Ersparnis mit dem günstigeren Angebot.`,
-        hint: "Je Angebot: Netto = Menge · Preis, Rabatt = Netto · Prozent : 100, Gesamt = Netto − Rabatt + Versand. Ersparnis = Differenz der Summen.",
+        hint: "Je Angebot: Zwischensumme = Menge · Preis, Rabatt = Zwischensumme · Prozent : 100, Gesamt = Zwischensumme − Rabatt + Versand. Ersparnis = Differenz der Summen.",
         fields: [
           { label: "Vertragssumme A", answer: r.total, unit: "€" },
           { label: "Vertragssumme B", answer: rb.total, unit: "€" },
