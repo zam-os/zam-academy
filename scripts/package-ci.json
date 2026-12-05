@@ -49,6 +49,7 @@
   "englisch-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "englisch-mittelschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "englisch-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "englisch-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "englisch-realschule-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "englisch-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "englisch-realschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
