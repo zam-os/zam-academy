@@ -41,16 +41,16 @@ Der einzige relevante Legacy-Bestand ist `de-by:gymnasium-10-biologie-evolutions
 
 `replaces-de-by.json` erfasst trotzdem alle vier alten IDs:
 
-| Legacy-ID | Kategorie | Vorschlag | Begründung |
+| Legacy-ID | Kategorie | Genehmigte Aktion | Begründung |
 | --- | --- | --- | --- |
-| `01K8GAE0000000000000000J01` | C | `keep-active` im B10-Vorschlag | Bereits durch die genehmigte B9-Zuordnung übernommen; keine Doppelzuordnung. |
+| `01K8GAE0000000000000000J01` | C | `keep-active` in B10 | Bereits durch die genehmigte B9-Zuordnung übernommen; keine Doppelzuordnung. |
 | `01K8GAE0000000000000000J02` | C | `keep-active` | Gesamte Evolutionstheorie/Moderne Synthese gehört nach aktueller G9-Zuordnung zu B9, nicht zu B10. |
 | `01K8GAE0000000000000000J03` | C | `keep-active` | Remanes Homologiekriterium wird im aktuellen B10-Lernbereich nicht verlangt. |
-| `01K8GAE0000000000000000J04` | B | nach Freigabe → `b10-humanevolution-altfrage` | Die gesamte zusammengesetzte Frage mit Homologie, Molekülbelegen und Hominini-Abfolge bleibt ungeteilt auf einer dedizierten Nachfolgerkarte. |
+| `01K8GAE0000000000000000J04` | B | `replace` → `b10-humanevolution-altfrage` | Die gesamte zusammengesetzte Frage mit Homologie, Molekülbelegen und Hominini-Abfolge bleibt ungeteilt auf einer dedizierten Nachfolgerkarte. |
 
-Der Status ist absichtlich `proposal-only`, `approved` bleibt `null`, und `cell.json` enthält weder `replaces` noch `retired_items`. Damit wird kein Lernverlauf automatisch übertragen. Thomas muss die B-Zuordnung ausdrücklich prüfen und genehmigen; erst danach darf die Mappingdatei und die Zelle geändert werden.
+Thomas hat die Zuordnung am 5. Dezember 2026 ausdrücklich freigegeben: „Freigabe für das Mapping erteilt. Du darfst als Admin mergen.“ `replaces-de-by.json` hat deshalb `status: "approved"` und `approved: "2026-12-05"`; `cell.json` überträgt ausschließlich `…J04` auf `b10-humanevolution-altfrage`. Es gibt weiterhin keine `retired_items`; `…J01`–`…J03` bleiben aktiv.
 
-`biologie-gymnasium-9/replaces-de-by.json` führt dieselbe Alt-Zelle für `…J02`–`…J04` bereits als Kategorie C `keep-active`; nur `…J01` wurde dort genehmigt übertragen. Deshalb müssen B9- und B10-Vorschlag bei einer späteren Freigabe von `…J04` gemeinsam betrachtet werden; eine gegenteilige Disposition derselben Alt-ID darf nicht stillschweigend entstehen.
+`biologie-gymnasium-9/replaces-de-by.json` führte dieselbe Alt-Zelle vor der B10-Freigabe für `…J02`–`…J04` als Kategorie C `keep-active`; nur `…J01` wurde dort übertragen. Die neue ausdrückliche B10-Freigabe dispositioniert `…J04` als einzigen B-Nachfolger, ohne die drei aktiven C-Historien anzutasten.
 
 ## Qualitätsprüfung
 
@@ -58,4 +58,5 @@ Der Status ist absichtlich `proposal-only`, `approved` bleibt `null`, und `cell.
 - `npm run build`: Vite-Singlefile-Build erzeugt `dist/index.html`.
 - `npm run package:zip`: ZIP enthält dieselbe HTML-Datei und geprüft lauffähige Startdateien.
 - `node scripts/verify-browser.mjs`: 192 Kombinationen aus 24 Lektionen × 2 Niveaus × 2 Farbschemata × 2 Breiten plus Lernpfad, Referenz, Explorer-Figur, Enzymmodell, Diffusionsmodell, lokaler Fortschritt, ZAM-Dialog und Offline-Netzwerkprüfung.
-- Zellumfang: 24 Atome und 73 Karten, davon 72 reguläre Karten plus eine vollständige Proposal-Karte.
+- `ZAM_CORE=<file-URL> node scripts/validate-migration.mjs`: Erstinstallation, Upgrade, idempotente Wiederholung und Rollback bei Kartenkollision; drei C-Historien bleiben aktiv.
+- Zellumfang: 24 Atome und 73 Karten, davon 72 reguläre Karten plus eine vollständige Migrationskarte.

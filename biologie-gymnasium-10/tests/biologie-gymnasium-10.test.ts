@@ -139,7 +139,7 @@ describe("course contract", () => {
   });
 });
 
-describe("ZAM cell and pending legacy mapping", () => {
+describe("ZAM cell and approved legacy mapping", () => {
   it("pins 24 atoms and 73 linked items with unique ULIDs and local prerequisites", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms.map((atom) => atom.slug)).toEqual(lessonIds);
@@ -178,25 +178,33 @@ describe("ZAM cell and pending legacy mapping", () => {
         }
       }
     }
-    expect(cell).not.toHaveProperty("replaces");
     expect(cell).not.toHaveProperty("retired_items");
-    expect(JSON.stringify(items)).not.toContain('"replaces"');
+    expect(items.flatMap((item) => item.replaces ?? [])).toEqual([
+      "01K8GAE0000000000000000J04",
+    ]);
   });
 
-  it("keeps the old tile complete and proposes only one whole composite successor without transfer", () => {
+  it("approves one whole composite transfer and leaves the other three legacy items active", () => {
     const oldIds = legacy.atoms.flatMap((atom) =>
       atom.practice_items.map((item) => item.id),
     );
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-05");
+    expect(mapping.source).toContain("Freigabe für das Mapping erteilt");
     expect(mapping.rows.map((row) => row.de_by_id).sort()).toEqual([...oldIds].sort());
     expect(mapping.rows.filter((row) => row.category === "B")).toHaveLength(1);
     expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(3);
-    const proposal = mapping.rows.find((row) => row.category === "B")!;
-    expect(proposal.action).toBe("propose-replace-after-approval");
-    expect(proposal.academy_slug).toBe("b10-humanevolution-altfrage");
-    expect(items.filter((item) => item.slug === proposal.academy_slug)).toHaveLength(1);
-    expect(proposal.de_by_id).toBe("01K8GAE0000000000000000J04");
-    expect(proposal.reason).toContain("whole composite");
+    const approved = mapping.rows.find((row) => row.category === "B")!;
+    expect(approved.action).toBe("replace");
+    expect(approved.academy_slug).toBe("b10-humanevolution-altfrage");
+    expect(
+      items.filter(
+        (item) =>
+          item.slug === approved.academy_slug &&
+          item.replaces?.includes(approved.de_by_id),
+      ),
+    ).toHaveLength(1);
+    expect(approved.de_by_id).toBe("01K8GAE0000000000000000J04");
+    expect(approved.reason).toContain("whole composite");
   });
 });

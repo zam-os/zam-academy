@@ -17,7 +17,7 @@ Jede Lektion bietet eine Erklärung mit Beispiel und Merksatz, einen Schnellchec
 - **Praktische Unterrichtsanteile:** Drei Kompetenzerwartungen zu realen Messungen, selbständiger Fachquellenrecherche und Fossilmaterial sind in [coverage.json](coverage.json) als `supported` markiert und werden durch Unterricht im Fachraum ergänzt.
 - **Entwicklungsstand:** Startversion `0.0`. Fachliche Lehrkraftprüfung und kuratierte Erklärvideos sind noch offen.
 
-Die [Abdeckungsmatrix](coverage.json) ordnet alle 28 Kompetenzerwartungen wortgetreu den Lektionen zu. Die [Dokumentation](../docs/biologie-gymnasium-10-coverage.md) hält Curriculum- und Quellenprüfung fest. Das Mapping der vorhandenen Grade-10-Karten ist in [replaces-de-by.json](replaces-de-by.json) `proposal-only`; `approved` bleibt `null`, und `cell.json` überträgt noch keine Historien.
+Die [Abdeckungsmatrix](coverage.json) ordnet alle 28 Kompetenzerwartungen wortgetreu den Lektionen zu. Die [Dokumentation](../docs/biologie-gymnasium-10-coverage.md) hält Curriculum- und Quellenprüfung fest. Thomas hat das Mapping in [replaces-de-by.json](replaces-de-by.json) am 5. Dezember 2026 freigegeben: Die vollständige Altkartenfrage `…J04` geht ungeteilt auf `b10-humanevolution-altfrage` über; die drei übrigen Historien bleiben aktiv.
 
 ## Ausführen und prüfen
 
@@ -29,6 +29,7 @@ npm test
 npm run build
 npm run package:zip
 CHROME_BIN=/path/to/chrome node scripts/verify-browser.mjs
+ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```
 
 Die Browserprüfung öffnet `dist/index.html` vollständig offline und prüft alle 24 Lektionen auf beiden Niveaus in Hell/Dunkel und 1280/390 px. Das Offline-Archiv entsteht als `release/ZAM-Academy-Biologie-10-Gymnasium-offline.zip`. Alle Schaubilder und Modelle sind Inline-SVG; die App selbst stellt keine Drittanfragen.
