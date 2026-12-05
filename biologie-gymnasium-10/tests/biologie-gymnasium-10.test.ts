@@ -102,11 +102,16 @@ describe("course contract", () => {
         expect(markup).toContain("aria-label=");
         expect(markup).toContain('class="exp-panel"');
         expect(markup).toContain('class="exp-detail"');
+        expect(markup).toContain('class="bio-scene"');
+        expect(markup).toContain(`data-scene="${id}"`);
+        expect(markup).toMatch(/class="scene-hotspot\b/);
         expect((markup.match(/class="exp-btn\b/g) ?? []).length).toBe(4);
         expect((markup.match(/class="exp-part\b/g) ?? []).length).toBe(4);
+        expect((markup.match(/class="scene-hotspot(?: |")/g) ?? []).length).toBe(4);
         expect(renderFigure(id, 2)).toContain('data-part="2" role="tab" aria-selected="true"');
         expect(markup).not.toMatch(/\b(NaN|undefined|Infinity)\b/);
         expect(markup).not.toMatch(/<img[^>]+https?:/i);
+        expect(markup).not.toMatch(/class="(?:[^"]*\s)?(?:scene-microbe|scene-pulse|scene-runner|scene-hominin)(?:\s[^"]*)?"[^>]*transform=/);
       }
       expect(
         JSON.stringify({
@@ -120,6 +125,39 @@ describe("course contract", () => {
         }),
       ).not.toMatch(/\d\.\d|\d\s+-\s*\d/u);
     }
+  });
+
+  it("keeps the six reviewed biology scenes semantically aligned with their lessons", () => {
+    const timeline = renderFigure("b10-geschichte-des-lebens");
+    expect(timeline).toContain("Zoom: 300.000 Jahre vergrößert");
+    expect(timeline).toContain("300.000 Jahre");
+
+    const system = renderFigure("b10-mensch-im-natursystem");
+    expect(system).toContain("gemeinsamer Vorfahr");
+    expect(system).toContain("Mensch");
+    expect(system).toContain("Schimpanse");
+    expect(system).toContain("keine Rangordnung");
+
+    const evolution = renderFigure("b10-humanevolution-kulturevolution");
+    expect(evolution).toContain("Fossilbefund");
+    expect(evolution).toContain("verzweigte Hypothese");
+    expect(evolution).toContain("kulturelle Weitergabe");
+    expect(evolution).not.toContain("Australopithecus</text>");
+
+    const enzyme = renderFigure("b10-enzyme");
+    expect(enzyme).toContain("Aktivierungsenergie");
+    expect(enzyme).toContain("Sättigung");
+    expect(enzyme).toContain("Temperaturoptimum");
+
+    const nutrition = renderFigure("b10-ernaehrung");
+    expect(nutrition).toContain("Makronährstoffe");
+    expect(nutrition).toContain("Mikronährstoffe");
+    expect(nutrition).toContain("Praxis &amp; Wasser");
+
+    const circulation = renderFigure("b10-herz-kreislauf");
+    expect(circulation).toContain("zur Lunge");
+    expect(circulation).toContain("in den Körper");
+    expect(circulation).toContain("Klappen &amp; Druck");
   });
 
   it.each(LESSONS)("starts unsolved and accepts the correct workshop for $id", (lesson) => {

@@ -31,6 +31,7 @@
   "deutsch-mittelschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "deutsch-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "deutsch-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "deutsch-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "deutsch-realschule-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "deutsch-realschule-5": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "deutsch-realschule-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
@@ -100,6 +101,7 @@
   "informatik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-7": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "informatik-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "informatik-realschule-10": {
     "cellChecks": ["validate-cell"],
     "cellInputs": ["algorithmen/cell.json", "datennetze/cell.json", "sql/cell.json", "uml/cell.json"]

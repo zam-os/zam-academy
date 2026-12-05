@@ -675,7 +675,7 @@
     {
       "id": "biologie-gymnasium-10",
       "app": "biologie-gymnasium-10",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Biologie 10",
       "fach": "biologie",
       "grade": 10,
@@ -2797,6 +2797,28 @@
       "desc": "35 Lektionen für Regelklasse und M-Zug mit Hörtexten, Schaubildern, Textvergleich, Erörterung und Rechtschreibung. Zwei Aufgabenstufen, Musterlösungen und 70 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "deutsch-mittelschule-10",
+      "app": "deutsch-mittelschule-10",
+      "version": "0.0",
+      "title": "Deutsch 10",
+      "fach": "deutsch",
+      "grade": 10,
+      "school": "mittelschule",
+      "zweige": "Mittlere-Reife-Klasse (M10)",
+      "lessons": 41,
+      "cards": 82,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Sprechen und Zuhören",
+        "Lesen und Medien",
+        "Schreiben",
+        "Sprachgebrauch und Sprache"
+      ],
+      "desc": "41 Lektionen für die Mittlere-Reife-Klasse mit Podcast und Hörspiel, Lyrik vom Sturm und Drang bis zur Gegenwart, Novelle und Dramenszene, Medienprüfung, Erörterung, Leitartikel und Rechtschreibtraining. Zwei Aufgabenstufen, Musterlösungen und 82 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "gpg-mittelschule-5",
       "app": "gpg-mittelschule-5",
       "version": "0.0",
@@ -3231,6 +3253,25 @@
         "Programmieren"
       ],
       "desc": "12 Lektionen für R9 und M9 mit dreiteiligen Entdeckerbildern und Live-SVG-Werkstätten: lokale Netzwerke (Router, Switch, Accesspoint), IP-Adressen ohne Subnetz, vermeintliche Anonymität, DNS/HTTP/HTTPS, Tabellenfunktionen (SUMME, PRODUKT, QUOTIENT, RUNDEN, WURZEL, WENN) und Diagramme sowie Objekte, Variablen, Teilmethoden und Spieltests. Zwei Aufgabenniveaus und 36 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-mittelschule-10",
+      "app": "informatik-mittelschule-10",
+      "version": "0.0",
+      "title": "Informatik 10",
+      "fach": "informatik",
+      "grade": 10,
+      "school": "mittelschule",
+      "zweige": "Mittlere-Reife-Klasse (M10)",
+      "lessons": 7,
+      "cards": 21,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Datenverarbeitung und Programmieren"
+      ],
+      "desc": "Sieben Lektionen für M10 rund um eine Schülerbücherei: ER-Diagramm, verknüpfte Tabellen in SQLite, Abfragen mit UND und ODER, Suchformulare und eine eigene Bücherei-Auskunft. Mit zwei Aufgabenniveaus und 21 ZAM-Karten."
     },
     {
       "id": "deutsch-gymnasium-7",
