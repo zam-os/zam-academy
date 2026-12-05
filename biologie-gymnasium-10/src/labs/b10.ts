@@ -1,18 +1,26 @@
 import { esc } from "../workshop";
 import { choice, fmtDe, range, type LabDef, type LabState } from "./core";
+import { renderLabScene, type LabSceneKind } from "./scenes";
 
-const svg = (title: string, detail: string, bars: Array<[string, number, string]>) =>
-  `<svg class="figure-svg" viewBox="0 0 680 250" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">
-    <rect x="8" y="8" width="664" height="234" rx="18" class="panel-bg"/>
-    <text x="28" y="38" class="lbl strong">${esc(title)}</text>
-    <text x="28" y="60" class="lbl tiny muted">${esc(detail)}</text>
+const svg = (
+  scene: LabSceneKind,
+  title: string,
+  detail: string,
+  bars: Array<[string, number, string]>,
+) =>
+  `<svg class="figure-svg lab-visual" viewBox="0 0 920 300" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="8" width="904" height="284" rx="18" class="panel-bg"/>
+    <text x="28" y="34" class="lbl strong">${esc(title)}</text>
+    <text x="28" y="56" class="lbl tiny muted">${esc(detail)}</text>
+    <g class="lab-scene" data-lab-scene="${scene}" transform="translate(18 72)">${renderLabScene(scene, bars)}</g>
+    <line x1="462" y1="70" x2="462" y2="280" class="guide"/>
     ${bars
       .map(([label, value, color], index) => {
-        const y = 88 + index * 45;
-        return `<text x="28" y="${y + 16}" class="lbl tiny">${esc(label)}</text>
-          <rect x="190" y="${y}" width="420" height="24" rx="12" fill="var(--soft)"/>
-          <rect x="190" y="${y}" width="${Math.max(6, Math.min(100, value) * 4.2)}" height="24" rx="12" fill="${color}"/>
-          <text x="622" y="${y + 17}" class="lbl tiny strong">${fmtDe(value)} %</text>`;
+        const y = 92 + index * 58;
+        return `<text x="490" y="${y + 15}" class="lbl tiny">${esc(label)}</text>
+          <rect x="490" y="${y + 23}" width="310" height="20" rx="10" fill="var(--soft)"/>
+          <rect class="lab-value-bar" x="490" y="${y + 23}" width="${Math.max(6, Math.min(100, value) * 3.1)}" height="20" rx="10" fill="${color}"/>
+          <text x="816" y="${y + 38}" class="lbl tiny strong">${fmtDe(value)} %</text>`;
       })
       .join("")}
   </svg>`;
@@ -36,7 +44,7 @@ export const versuch: LabDef = {
   ],
   draw: (state) => {
     const gas = state.zucker === "nein" ? 1 : state.temperatur === "37" ? 86 : state.temperatur === "20" ? 34 : 2;
-    return svg("Backhefe und Variable", "Nur Zucker, Temperatur und Wiederholung ändern sich; Hefemenge und Zeit bleiben fest.", [
+    return svg("versuch", "Backhefe und Variable", "Nur Zucker, Temperatur und Wiederholung ändern sich; Hefemenge und Zeit bleiben fest.", [
       ["Gasbildung", gas, "var(--f-teal)"],
       ["Planungsqualität", (state.temperatur === "37" ? 25 : 10) + (state.zucker === "ja" ? 30 : 0) + result(state, "wiederholungen", 1) * 10, "var(--f-amber)"],
     ]);
@@ -67,7 +75,7 @@ export const enzyme: LabDef = {
     const temperature = state.temperatur === "37" ? 1 : state.temperatur === "20" ? 0.55 : 0.04;
     const ph = state.ph === "7" ? 1 : state.ph === "5" ? 0.62 : 0.38;
     const rate = Math.min(96, substrate * temperature * ph);
-    return svg("Reaktionsgeschwindigkeit", `Modellrate bei ${state.temperatur} °C, pH ${state.ph} und ${substrate} % Substrat.`, [
+    return svg("enzyme", "Reaktionsgeschwindigkeit", `Modellrate bei ${state.temperatur} °C, pH ${state.ph} und ${substrate} % Substrat.`, [
       ["Substratbindungsrate", rate, "var(--f-green)"],
       ["Intakte aktive Zentren", state.temperatur === "70" ? 8 : ph * 85, "var(--f-blue)"],
     ]);
@@ -94,7 +102,7 @@ export const mikrobiom: LabDef = {
     const helpful = state.antibiotikum === "breit" ? 22 : state.antibiotikum === "gezielt" ? 48 : 72;
     const resistant = state.antibiotikum === "breit" ? 78 : 28;
     const surface = state.hygiene === "dauernd" ? 25 : 75;
-    return svg("Mikrobiom-Modell", "Relative Häufigkeiten zeigen Auswahl, nicht die absolute Krankheitswahrscheinlichkeit.", [
+    return svg("mikrobiom", "Mikrobiom-Modell", "Relative Häufigkeiten zeigen Auswahl, nicht die absolute Krankheitswahrscheinlichkeit.", [
       ["hilfreiche Populationen", Math.min(100, helpful + (state.fasern === "mehr" ? 15 : 0)), "var(--f-green)"],
       ["resistente Varianten", resistant, "var(--f-red)"],
       ["Schutz durch Hautflora", surface + (state.fasern === "mehr" ? 3 : 0), "var(--f-blue)"],
@@ -123,7 +131,7 @@ export const immunisierung: LabDef = {
     const passive = state.form === "passiv" || state.form === "kombiniert";
     const own = active ? Math.min(92, days * 7) : 0;
     const donated = passive ? Math.max(8, 95 - days * 3) : 0;
-    return svg("Spezifischer Antikörperschutz", `Zeitpunkt: Tag ${days}.`, [
+    return svg("immunisierung", "Spezifischer Antikörperschutz", `Zeitpunkt: Tag ${days}.`, [
       ["eigene Antikörper", own, "var(--f-green)"],
       ["zugeführte Antikörper", donated, "var(--f-blue)"],
       ["Gedächtnis", active ? Math.min(100, days * 8) : 0, "var(--f-amber)"],
@@ -152,7 +160,7 @@ export const ernaehrung: LabDef = {
     const protein = result(state, "protein", 10);
     const fat = result(state, "fett", 10);
     const total = carbs * 17 + protein * 17 + fat * 37;
-    return svg("Modellmahlzeit", `${fmtDe(total)} kJ nach den vereinfachten Richtwerten 17 / 17 / 37 kJ je Gramm.`, [
+    return svg("ernaehrung", "Modellmahlzeit", `${fmtDe(total)} kJ nach den vereinfachten Richtwerten 17 / 17 / 37 kJ je Gramm.`, [
       ["Kohlenhydrate", Math.min(100, carbs / 0.8), "var(--f-amber)"],
       ["Protein", Math.min(100, protein / 0.6), "var(--f-blue)"],
       ["Fett", Math.min(100, fat / 0.6), "var(--f-purple)"],
@@ -178,7 +186,7 @@ export const verdauung: LabDef = {
   draw: (state) => {
     const room = state.raum === "mund" ? 25 : state.raum === "magen" ? 55 : 92;
     const match = (state.raum === "mund" && state.stoff === "staerke") || (state.raum === "magen" && state.stoff === "protein") || state.raum === "duenndarm";
-    return svg("Verdauungsschritte", `${state.raum} · ${state.stoff}.`, [
+    return svg("verdauung", "Verdauungsschritte", `${state.raum} · ${state.stoff}.`, [
       ["mechanischer Transport", state.raum === "magen" ? 75 : 58, "var(--f-amber)"],
       ["chemischer Abbau", match ? room : 22, "var(--f-green)"],
       ["Resorptionsbereitschaft", state.raum === "duenndarm" && match ? 92 : 12, "var(--f-blue)"],
@@ -209,7 +217,7 @@ export const gasaustausch: LabDef = {
         result(state, "gefaelle", 20)) /
         (result(state, "dicke", 3) * 100),
     );
-    return svg("Alveolare Diffusion", "Nettofluss steigt mit Fläche und Gefälle, sinkt mit Strecke.", [
+    return svg("gasaustausch", "Alveolare Diffusion", "Nettofluss steigt mit Fläche und Gefälle, sinkt mit Strecke.", [
       ["Fläche", result(state, "flaeche", 45), "var(--f-green)"],
       ["Konzentrationsgefälle", result(state, "gefaelle", 20), "var(--f-blue)"],
       ["modellierter Nettofluss", rate, "var(--f-teal)"],
@@ -238,7 +246,7 @@ export const kreislauf: LabDef = {
     const volume = result(state, "volumen", 60);
     const resistance = result(state, "widerstand", 40);
     const output = Math.min(100, (volume - 40) + workload * 0.45);
-    return svg("Modellierter Körperkreislauf", "Auswurf und Widerstand verändern Versorgung und Belastung des Herzens.", [
+    return svg("kreislauf", "Modellierter Körperkreislauf", "Auswurf und Widerstand verändern Versorgung und Belastung des Herzens.", [
       ["Herzzeitvolumen", output, "var(--f-red)"],
       ["Gewebeversorgung", Math.max(5, output - resistance / 2), "var(--f-blue)"],
       ["Gefäßbelastung", resistance + (workload - 30) * 0.25, "var(--f-amber)"],
@@ -281,7 +289,7 @@ export const atp: LabDef = {
     const direct = normalize(directRaw);
     const aerobic = normalize(aerobicRaw);
     const anaerobic = normalize(anaerobicRaw);
-    return svg("Energiebeiträge der Muskelzelle", `Zeit: ${duration} s; die Dauer verschiebt den Mix von direktem Vorrat, Aerobie und Anaerobie.`, [
+    return svg("atp", "Energiebeiträge der Muskelzelle", `Zeit: ${duration} s; die Dauer verschiebt den Mix von direktem Vorrat, Aerobie und Anaerobie.`, [
       ["direkter ATP-Anteil", direct, "var(--f-amber)"],
       ["aerobe Ausbeute", aerobic, "var(--f-blue)"],
       ["anaerober Beitrag", anaerobic, "var(--f-red)"],
@@ -307,7 +315,7 @@ export const fossilien: LabDef = {
   ],
   draw: (state) => {
     const evidence = 20 + result(state, "funde", 1) * 12 + (state.datierung === "lab" ? 25 : state.datierung === "schicht" ? 12 : 0);
-    return svg("Fossilienmodell", `${state.befund} · ${state.funde} Fund(e) · ${state.datierung}.`, [
+    return svg("fossilien", "Fossilienmodell", `${state.befund} · ${state.funde} Fund(e) · ${state.datierung}.`, [
       ["Anatomischer Hinweis", state.befund === "becken" ? 70 : 48, "var(--f-purple)"],
       ["Datierungssicherheit", state.datierung === "lab" ? 90 : state.datierung === "schicht" ? 56 : 18, "var(--f-blue)"],
       ["Stärke der Hypothese", Math.min(100, evidence), "var(--f-green)"],

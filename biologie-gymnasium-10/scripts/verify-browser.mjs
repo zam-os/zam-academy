@@ -17,7 +17,10 @@ const showcaseFigures = [
   "b10-erkenntnisweg",
   "b10-oekosystem-mensch",
   "b10-enzyme",
+  "b10-ernaehrung",
   "b10-herz-kreislauf",
+  "b10-geschichte-des-lebens",
+  "b10-mensch-im-natursystem",
   "b10-humanevolution-kulturevolution",
 ];
 const profile = mkdtempSync(join(tmpdir(), "zam-bio10-browser-"));
@@ -220,6 +223,8 @@ async function assertCourse(theme, width) {
         figures: document.querySelectorAll("#main .lesson-figure").length,
         expButtons: document.querySelectorAll("#main .exp-btn").length,
         expParts: document.querySelectorAll("#main .exp-part").length,
+        scene: !!document.querySelector("#main .bio-scene"),
+        hotspots: document.querySelectorAll("#main .scene-hotspot").length,
         stageIconOk: (() => {
           const box = document.querySelector("#main .lesson-heading .stage-inline-icon svg")?.getBoundingClientRect();
           return !!box && box.width > 10 && box.width <= 28 && box.height > 10 && box.height <= 28;
@@ -227,6 +232,10 @@ async function assertCourse(theme, width) {
         choices: document.querySelectorAll("#main [data-choice]").length,
         workshop: !!document.querySelector("#main #check-workshop"),
         lab: document.querySelector("#main [data-lab]")?.dataset.lab ?? null,
+        labScene: !!document.querySelector("#main .lab-scene"),
+        positionedAnimations: document.querySelectorAll(
+          ".scene-microbe[transform], .scene-pulse[transform], .scene-runner[transform], .scene-hominin[transform], .lab-antibody[transform]",
+        ).length,
         badText: /\\b(NaN|undefined|Infinity)\\b/.test(document.querySelector("#main").innerText),
         overflows: document.documentElement.scrollWidth > window.innerWidth + 1,
       })`);
@@ -240,10 +249,14 @@ async function assertCourse(theme, width) {
           figures: lesson.figures.length,
           expButtons: lesson.figures.length * 4,
           expParts: lesson.figures.length * 4,
+          scene: true,
+          hotspots: lesson.figures.length * 4,
           stageIconOk: true,
           choices: 3,
           workshop: true,
           lab: lesson.lab ?? null,
+          labScene: Boolean(lesson.lab),
+          positionedAnimations: 0,
           badText: false,
           overflows: false,
         },
@@ -277,6 +290,19 @@ try {
     for (const theme of ["light", "dark"]) await assertCourse(theme, width);
   }
 
+  await page("Emulation.setEmulatedMedia", {
+    features: [{ name: "prefers-reduced-motion", value: "no-preference" }],
+  });
+  if (saveScreenshots) {
+    for (const id of [
+      "b10-oekosystem-mensch",
+      "b10-immunsystem-allergien",
+      "b10-humanevolution-kulturevolution",
+    ]) {
+      await route(`#lesson=${id}&level=1`);
+      await screenshotAt(`motion-normal-${id}`, ".lesson-figure");
+    }
+  }
   await route("#lesson=b10-enzyme&level=1");
   const figClick = await evaluate(`(() => {
     document.querySelector('.exp-btn[data-part="2"]').click();
@@ -284,11 +310,13 @@ try {
       tabSelected: document.querySelector('.exp-btn[data-part="2"]')?.getAttribute("aria-selected"),
       partPressed: document.querySelector('.exp-part[data-part="2"]')?.getAttribute("aria-pressed"),
       detail: document.querySelector(".exp-detail")?.textContent,
+      sceneAnimation: getComputedStyle(document.querySelector(".bio-scene")).animationName,
     };
   })()`);
   assert.equal(figClick.tabSelected, "true");
   assert.equal(figClick.partPressed, "true");
   assert.ok((figClick.detail?.length ?? 0) > 20);
+  assert.equal(figClick.sceneAnimation, "none");
 
   const enzyme = await evaluate(`(() => {
     document.querySelector('[data-lab-set="temperatur"][data-lab-value="37"]').click();
@@ -297,11 +325,19 @@ try {
       goals: document.querySelector("[data-lab-count]").textContent,
       message: document.querySelector("[data-lab-readout]").textContent,
       diagram: document.querySelector("[data-lab-stage] svg").getAttribute("aria-label"),
+      sceneKey: document.querySelector("[data-lab-scene]").dataset.labScene,
+      sceneAnimation: getComputedStyle(document.querySelector(".lab-scene")).animationName,
+      sceneTransform: document.querySelector(".lab-scene").getAttribute("transform"),
+      sceneCssTransform: getComputedStyle(document.querySelector(".lab-scene")).transform,
     };
   })()`);
   assert.match(enzyme.goals, /^1 \/ 3/);
   assert.match(enzyme.message, /Modelloptimum/);
   assert.match(enzyme.diagram, /Reaktionsgeschwindigkeit/);
+  assert.equal(enzyme.sceneKey, "enzyme");
+  assert.equal(enzyme.sceneAnimation, "none");
+  assert.equal(enzyme.sceneTransform, "translate(18 72)");
+  assert.equal(enzyme.sceneCssTransform, "matrix(1, 0, 0, 1, 18, 72)");
   if (saveScreenshots) await screenshotAt("enzyme-lab-active-mobile", ".lab");
 
   await route("#lesson=b10-gasaustausch&level=2");

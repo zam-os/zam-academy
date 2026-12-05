@@ -18,7 +18,7 @@ Drei Bereiche bleiben teilweise unterrichtsgebunden: reale Messungen und Geräte
 
 - **B9 wird vorausgesetzt:** Hypothesenarbeit, Zell- und DNA-Grundlagen, Proteinstruktur sowie die in B9 verschobene Evolutionstheorie werden in B10 wieder verwendet, nicht noch einmal aufgebaut.
 - **B11/Inhaltliche Oberstufe bleibt offen:** mathematische Enzymkinetik, Teilschritte der Zellatmung, Neurobiologie und die detaillierte Molekularbiologie des 11. Jahrgangs werden nicht vorgezogen.
-- **Kein Curriculum-Fremdkörper:** Homologie- und Evolutionsbelege außerhalb der aktuellen B10-Kompetenzen werden nur in einer gekapselten Proposal-Karte zur vollständigen Altkartenfrage aufbewahrt.
+- **Kein Curriculum-Fremdkörper:** Homologie- und Evolutionsbelege außerhalb der aktuellen B10-Kompetenzen bleiben auf einer einzigen, freigegebenen Migrationskarte zur vollständigen Altkartenfrage gekapselt.
 
 ## Geprüfte Quellen und Seitentitel
 
@@ -58,5 +58,6 @@ Thomas hat die Zuordnung am 5. Dezember 2026 ausdrücklich freigegeben: „Freig
 - `npm run build`: Vite-Singlefile-Build erzeugt `dist/index.html`.
 - `npm run package:zip`: ZIP enthält dieselbe HTML-Datei und geprüft lauffähige Startdateien.
 - `node scripts/verify-browser.mjs`: 192 Kombinationen aus 24 Lektionen × 2 Niveaus × 2 Farbschemata × 2 Breiten plus Lernpfad, Referenz, Explorer-Figur, Enzymmodell, Diffusionsmodell, lokaler Fortschritt, ZAM-Dialog und Offline-Netzwerkprüfung.
+- Jede Lektion besitzt eine eigene thematisch illustrierte SVG-Szene mit vier interaktiven Beobachtungspunkten; alle zehn Labortypen koppeln Messwerte mit animierten biologischen Prozessen und respektieren reduzierte Bewegung.
 - `ZAM_CORE=<file-URL> node scripts/validate-migration.mjs`: Erstinstallation, Upgrade, idempotente Wiederholung und Rollback bei Kartenkollision; drei C-Historien bleiben aktiv.
 - Zellumfang: 24 Atome und 73 Karten, davon 72 reguläre Karten plus eine vollständige Migrationskarte.

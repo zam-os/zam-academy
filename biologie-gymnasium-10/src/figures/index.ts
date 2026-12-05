@@ -1,7 +1,7 @@
 import { esc } from "../workshop";
-import { cardBox, expGroup, label, labels, P, svg } from "./draw";
 import topics from "./topics.json";
 import type { ExplorerFigureOutput, ExplorerPart } from "./draw";
+import { renderScene } from "./scenes";
 
 export { gesamtUebersicht, heroPanorama, stageIcon } from "./overview";
 
@@ -17,54 +17,10 @@ export interface FigureDef {
   render: (activeIndex?: number) => ExplorerFigureOutput;
 }
 
-const PALETTE = [P.amber, P.blue, P.green, P.red] as const;
-const positions = [
-  [26, 26],
-  [276, 26],
-  [26, 176],
-  [276, 176],
-] as const;
-
-function lines(text: string, width = 34): string {
-  const words = text.split(/\s+/);
-  const output: string[] = [];
-  let current = "";
-  for (const word of words) {
-    if (`${current} ${word}`.trim().length > width && current) {
-      output.push(current);
-      current = word;
-    } else {
-      current = `${current} ${word}`.trim();
-    }
-  }
-  if (current) output.push(current);
-  return output.slice(0, 3).join("\n");
-}
-
 function renderTopic(topic: Topic, activeIndex = 0): ExplorerFigureOutput {
   return {
     parts: topic.parts,
-    svg: svg(
-      526,
-      326,
-      topic.title,
-      `${topic.parts
-        .map((part, index) => {
-          const [x, y] = positions[index];
-          const active = index === activeIndex;
-          return expGroup(
-            index,
-            activeIndex,
-            part.label,
-            `${cardBox(x, y, 224, 124, PALETTE[index], active)}
-             <rect x="${x + 16}" y="${y + 20}" width="32" height="32" rx="16" fill="${PALETTE[index]}"/>
-             ${label(x + 32, y + 42, String(index + 1), "lbl tiny on-dark strong")}
-             ${label(x + 112, y + 48, part.label, "lbl small strong")}
-             ${labels(x + 112, y + 72, lines(part.detail, 32), "lbl tiny muted", "middle", 15)}`,
-          );
-        })
-        .join("")}`,
-    ),
+    svg: renderScene(topic.id, topic.title, topic.parts, activeIndex),
   };
 }
 
@@ -73,7 +29,7 @@ export const FIGURES: Record<string, FigureDef> = Object.fromEntries(
     topic.id,
     {
       title: topic.title,
-      caption: "Klicke die vier Denkbausteine an und prüfe ihre biologische Verknüpfung.",
+      caption: "Erkunde die biologische Szene über vier Beobachtungspunkte; Bewegung und Auswahl zeigen die Verknüpfung.",
       render: (activeIndex = 0) => renderTopic(topic, activeIndex),
     },
   ]),
@@ -90,11 +46,11 @@ function partPanel(parts: ExplorerPart[], activeIndex: number): string {
     .join("")}</div><p class="exp-detail" role="status">${esc(active.detail)}</p></div>`;
 }
 
-export function renderFigure(id: string, activeIndex = 0): string {
+export function renderFigure(id: string, activeIndex = 0, animate = true): string {
   const figure = FIGURES[id];
   if (!figure) return "";
   const rendered = figure.render(activeIndex);
-  return `<figure class="lesson-figure" data-fig="${esc(id)}">${rendered.svg}${partPanel(rendered.parts, activeIndex)}<figcaption><strong>${esc(figure.title)}</strong>${esc(figure.caption)}</figcaption></figure>`;
+  return `<figure class="lesson-figure${animate ? "" : " is-revising"}" data-fig="${esc(id)}">${rendered.svg}${partPanel(rendered.parts, activeIndex)}<figcaption><strong>${esc(figure.title)}</strong>${esc(figure.caption)}</figcaption></figure>`;
 }
 
 export function bindFigures(container: HTMLElement, selections: Map<string, number>): void {
@@ -103,7 +59,7 @@ export function bindFigures(container: HTMLElement, selections: Map<string, numb
     const select = (index: number) => {
       selections.set(id, index);
       const wrapper = document.createElement("div");
-      wrapper.innerHTML = renderFigure(id, index);
+      wrapper.innerHTML = renderFigure(id, index, false);
       const replacement = wrapper.firstElementChild as HTMLElement;
       figEl.replaceWith(replacement);
       bindFigures(replacement.parentElement ?? container, selections);
