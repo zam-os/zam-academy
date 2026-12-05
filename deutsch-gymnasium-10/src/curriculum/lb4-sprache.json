@@ -102,10 +102,10 @@
 		"skill": "Beschreibe Erscheinungen des Sprachwandels in Schreibung, Wortschatz, Bedeutung und Grammatik an Texten aus dem 17. und 18. Jahrhundert und an der Gegenwartssprache.",
 		"bindings": ["4.1"],
 		"paragraphs": [
-			"Sprache verändert sich ständig, in der Schreibung, im Wortschatz, in den Wortbedeutungen und in der Grammatik. Ältere Texte zeigen das deutlich. Andreas Gryphius schreibt 1658 „Du sihst/ wohin du sihst nur Eitelkeit auff Erden“: Die Schreibung war noch nicht einheitlich geregelt, und „eitel“ bedeutete damals „nichtig, vergänglich“, nicht wie heute „selbstverliebt“. Kant schreibt 1784 noch „Muthes“ und „Theil“; das „th“ in solchen Wörtern wurde erst mit der Rechtschreibregelung von 1901 abgeschafft.",
+			"Sprache verändert sich ständig, in der Schreibung, im Wortschatz, in den Wortbedeutungen und in der Grammatik. Ältere Texte zeigen das deutlich. Andreas Gryphius schreibt 1658 „DV sihst/ wohin du sihst nur Eitelkeit auff Erden“: Die Schreibung war noch nicht einheitlich geregelt, und „eitel“ bedeutete damals „nichtig, vergänglich“, nicht wie heute „selbstverliebt“. Kant schreibt 1784 noch „Muthes“ und „Theil“; das „th“ in solchen Wörtern wurde erst mit der Rechtschreibregelung von 1901 abgeschafft.",
 			"Beim Bedeutungswandel unterscheidet man mehrere Richtungen. Bei der Bedeutungsverengung wird die Bedeutung enger: „Hochzeit“ bezeichnete im Mittelalter allgemein ein hohes Fest. Bei der Bedeutungserweiterung wird sie weiter: „Sache“ meinte ursprünglich einen Rechtsstreit. Bei der Bedeutungsverschlechterung wird ein Wort abwertend, wie „Weib“, bei der Bedeutungsverbesserung aufwertend, wie „Marschall“, ursprünglich ein Pferdeknecht. Auch heute wandelt sich Sprache: Neue Wörter wie „googeln“ entstehen, und umgangssprachlich wird der Genitiv nach „wegen“ oft durch den Dativ ersetzt."
 		],
-		"material": "Zwei Textstellen in originaler Schreibung:\nAndreas Gryphius, „Es ist alles eitel“ (Fassung 1658): „Du sihst/ wohin du sihst nur Eitelkeit auff Erden. / Was dieser heute baut/ reist jener morgen ein: / Wo itzund Städte stehn/ wird eine Wiesen seyn“\nImmanuel Kant, „Beantwortung der Frage: Was ist Aufklärung?“ (1784): „Faulheit und Feigheit sind die Ursachen, warum ein so großer Theil der Menschen […]“",
+		"material": "Zwei Textstellen in originaler Schreibung:\nAndreas Gryphius, „Es ist alles eitel“ (Fassung 1658): „DV sihst/ wohin du sihst nur Eitelkeit auff Erden. / Was dieser heute baut/ reist jener morgen ein: / Wo itzund Städte stehn/ wird eine Wiesen seyn“\nImmanuel Kant, „Beantwortung der Frage: Was ist Aufklärung?“ (1784): „Faulheit und Feigheit sind die Ursachen, warum ein so großer Theil der Menschen […]“",
 		"materialLabel": "Originaltexte",
 		"sourceIds": ["gryphius", "kant", "dwds"],
 		"takeaway": "Sprachwandel betrifft Schreibung, Wortschatz, Bedeutung und Grammatik. Beim Bedeutungswandel unterscheidet man Verengung, Erweiterung, Verschlechterung und Verbesserung.",
@@ -139,7 +139,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Untersuche die beiden Textstellen: Nenne drei Unterschiede zur heutigen Schreibung und erkläre die Bedeutung von „eitel“ im Titel des Sonetts.",
-				"model": "Gryphius schreibt „sihst“ statt „siehst“, „auff“ statt „auf“ und „seyn“ statt „sein“; Kant schreibt „Theil“ statt „Teil“. Die Schreibung war vor den Rechtschreibregelungen um 1900 noch nicht einheitlich. „Eitel“ bedeutet im Titel „nichtig, vergänglich“: Alles, was Menschen auf der Erde bauen, vergeht wieder.",
+				"model": "Gryphius schreibt „DV“ mit V für U (der Druck setzt das erste Wort in Großbuchstaben), „sihst“ statt „siehst“, „auff“ statt „auf“, „reist“ statt „reißt“ und „seyn“ statt „sein“; Kant schreibt „Theil“ statt „Teil“. Die Schreibung war vor den Rechtschreibregelungen um 1900 noch nicht einheitlich. „Eitel“ bedeutet im Titel „nichtig, vergänglich“: Alles, was Menschen auf der Erde bauen, vergeht wieder.",
 				"criteria": ["Drei Schreibunterschiede", "Bedeutung von „eitel“", "Erklärung mit Textbezug"]
 			},
 			"2": {
@@ -761,7 +761,7 @@
 			"Anspruchsvolle Texte enthalten Wörter, die du nicht kennst oder anders kennst. Drei Strategien helfen: Erschließe die Bedeutung aus dem Zusammenhang, zerlege das Wort in seine Bausteine, und schlage nach. Goethe bestimmt die Novelle als „eine sich ereignete, unerhörte Begebenheit“. „Unerhört“ heißt hier nicht „empörend“, sondern „noch nie gehört, neuartig“; das zeigen der Zusammenhang und die Bausteine „un-“ und „erhört“.",
 			"Digitale Nachschlagewerke wie das Digitale Wörterbuch der deutschen Sprache (DWDS) zeigen Bedeutungen, Beispiele und die Herkunft eines Wortes. Prüfe, welche der angegebenen Bedeutungen zu deinem Text passt, und achte auf Hinweise wie „veraltet“ oder „gehoben“. Für den eigenen Ausdruck helfen Synonyme, aber sie haben unterschiedliche Konnotationen: „Begebenheit“, „Ereignis“ und „Vorfall“ meinen Ähnliches, „Vorfall“ klingt aber oft negativ. Notiere neue Wörter mit einem eigenen Beispielsatz, damit sie in deinen aktiven Wortschatz übergehen."
 		],
-		"material": "Drei Stellen aus den Texten dieses Schuljahres:\nGoethe zu Eckermann (1827): „denn was ist eine Novelle anders als eine sich ereignete, unerhörte Begebenheit.“\nKant (1784): „Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen.“\nGryphius (1658): „Du sihst/ wohin du sihst nur Eitelkeit auff Erden.“",
+		"material": "Drei Stellen aus den Texten dieses Schuljahres:\nGoethe zu Eckermann (1827): „denn was ist eine Novelle anders als eine sich ereignete, unerhörte Begebenheit.“\nKant (1784): „Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen.“\nGryphius (1658): „DV sihst/ wohin du sihst nur Eitelkeit auff Erden.“",
 		"materialLabel": "Originaltexte",
 		"sourceIds": ["eckermann", "kant", "gryphius", "dwds"],
 		"takeaway": "Erschließe unbekannte Wörter aus Zusammenhang und Wortbildung und prüfe sie im Nachschlagewerk. Wähle die Bedeutung, die zum Text passt, und achte bei Synonymen auf die Konnotation.",
