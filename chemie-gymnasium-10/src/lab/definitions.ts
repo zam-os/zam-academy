@@ -151,7 +151,7 @@ export const FORMEL_SAMPLES = [
     subOrPart: "Stoff: sauer, siedet bei 118 °C · Teilchen: Carboxygruppe bildet starke H‑Brücken",
   },
   {
-    name: "Kohlenstoffmonooxid",
+    name: "Kohlenstoffmonoxid",
     molecular: "CO",
     semi: "C≡O",
     skeletal: "|C≡O| mit Formalladung",
@@ -413,7 +413,7 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
     [
       goal("g-1", "Untersuche Ethanol in der Skelettformel", (v) => v.mol === 0 && v.repr === 2),
       goal("g-2", "Untersuche Ethansäure in der Halbstrukturformel", (v) => v.mol === 2 && v.repr === 1),
-      goal("g-3", "Zeige Kohlenstoffmonooxid mit seiner räumlichen Angabe (linear, Formalladungen)", (v) => v.mol === 3 && v.repr === 3),
+      goal("g-3", "Zeige Kohlenstoffmonoxid mit seiner räumlichen Angabe (linear, Formalladungen)", (v) => v.mol === 3 && v.repr === 3),
     ],
   ),
 
@@ -510,7 +510,7 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
       }),
     ],
     [
-      goal("g-1", "Untersuche Kohlenstoffmonooxid (CO): formale Ladungen −1 und +1 summieren sich zu 0", (v) => v.species === 0 && v.struct >= 2),
+      goal("g-1", "Untersuche Kohlenstoffmonoxid (CO): formale Ladungen −1 und +1 summieren sich zu 0", (v) => v.species === 0 && v.struct >= 2),
       goal("g-2", "Prüfe das Ammonium-Ion (NH₄⁺): alle 4 N–H-Bindungen geben Stickstoff FL = +1", (v) => v.species === 1),
       goal("g-3", "Vergleiche beim Carbonat-Ion (CO₃²⁻) mindestens bis zur 3. Grenzstruktur", (v) => v.species === 3 && v.struct === 3),
     ],

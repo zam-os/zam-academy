@@ -86,7 +86,7 @@ export interface FormalChargeSpecies {
 export const FORMAL_CHARGE_SPECIES: FormalChargeSpecies[] = [
   {
     formula: "CO",
-    name: "Kohlenstoffmonooxid",
+    name: "Kohlenstoffmonoxid",
     totalCharge: 0,
     atoms: [
       { label: "C", valence: 4, freeE: 2, bonds: 3 },

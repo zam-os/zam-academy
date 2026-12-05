@@ -426,13 +426,16 @@ class ChemieApp {
     const prev = previousLesson(lesson.id, filter);
     const next = nextLesson(lesson.id, filter);
     const shownLessons = relevantLessons(stage, filter);
+    const stageLabel = filter === this.progress.trackFilter
+      ? `Etappe ${stageNumberForTrack(stage.id, filter)}`
+      : "Ergänzung";
     const quizDone = isQuizDone(this.progress, lesson.id);
     const activePart = Math.max(0, Math.min(2, this.activeDiagramPart));
 
     host.innerHTML = `
       <div class="lesson-grid" data-lb="${stage.stageNumber}">
         <section class="guide">
-          <div class="stage-pill">Etappe ${stageNumberForTrack(stage.id, filter) ?? stage.stageNumber} · Lektion ${Math.max(1, shownLessons.findIndex((entry) => entry.id === lesson.id) + 1)} von ${shownLessons.length}</div>
+          <div class="stage-pill">${stageLabel} · Lektion ${shownLessons.indexOf(lesson) + 1} von ${shownLessons.length}</div>
           <h2 class="lesson-title">${esc(lesson.title)}</h2>
           <p class="lesson-subtitle">${esc(lesson.subtitle)}</p>
           <select id="lesson-select" class="lesson-select" aria-label="Lektion wählen">
