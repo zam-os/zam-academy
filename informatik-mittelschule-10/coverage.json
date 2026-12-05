@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "checked": "2026-12-05",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/10/informatik/mittlere-reife-klasse",
+  "curriculum_sha256": "ccf55fd0efc2e2123fffe7a5a4a9542fce92d999ebed191f86fc752825ca0915",
+  "school_type": "mittelschule",
+  "grade": 10,
+  "track": "M",
+  "subject": "informatik",
+  "core_lessons": 7,
+  "optional_lessons": [],
+  "learning_areas": [
+    {
+      "lb": 1,
+      "title": "Datenverarbeitung und Programmieren",
+      "hours": null
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "beschreiben Einsatzgebiete von Datenbanken im Alltag oder dem schulischen Umfeld, um die Notwendigkeit einer strukturierten Speicherung und Auswertungsmöglichkeit von Daten zu erkennen.",
+      "lessons": [
+        "ms10-datenbank"
+      ],
+      "status": "implemented",
+      "evidence": "School library and warehouse examples, with a workbench that switches between a joined circulation list and separate inventories."
+    },
+    {
+      "lb": 1,
+      "competence": "untersuchen die Struktur von Datenbeständen einfacher Beispiele aus dem Alltag (z. B. Schülerbücherei), überführen diese in ein entsprechendes Datenmodell und stellen es grafisch dar.",
+      "lessons": [
+        "ms10-er-modell"
+      ],
+      "status": "implemented",
+      "evidence": "Label the book–loan and person–loan relationships and test their cardinalities against actual records."
+    },
+    {
+      "lb": 1,
+      "competence": "setzen einfache Zusammenhänge von Informationen aus dem Alltag (z. B. Schülerbücherei) mit einem Datenbankmanagementsystem in einer relationalen Datenbank um.",
+      "lessons": [
+        "ms10-relational"
+      ],
+      "status": "implemented",
+      "evidence": "Assemble a table schema with reference targets, execute it in SQLite, and test valid inserts and key violations."
+    },
+    {
+      "lb": 1,
+      "competence": "erstellen einfache Formulare, um Abfragen zu parametrisieren.",
+      "lessons": [
+        "ms10-formular"
+      ],
+      "status": "implemented",
+      "evidence": "Assemble the search form, select its inputs and bind the chosen values when the form is submitted."
+    },
+    {
+      "lb": 1,
+      "competence": "nutzen geeignete Abfragen, um zielgerichtet Informationen aus einer relationalen Datenbank zu gewinnen.",
+      "lessons": [
+        "ms10-abfragen"
+      ],
+      "status": "implemented",
+      "evidence": "Run queries with AND and OR across joined book and loan tables. Inspect the generated SQL and ordered result rows."
+    },
+    {
+      "lb": 1,
+      "competence": "vergleichen Datenbanksysteme mit anderen Abspeicherungsvarianten (z. B. Tabellenkalkulationssystemen) beispielsweise im Hinblick auf Abfragemöglichkeiten, um sich bewusst für oder gegen den Einsatz einer Datenbank zu entscheiden.",
+      "lessons": [
+        "ms10-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "Choose a relational database or spreadsheet for three cases and check the rationale against the calculation and query requirements."
+    },
+    {
+      "lb": 1,
+      "competence": "implementieren angeleitet eine Anwendung, um Daten aus einer Datenbank abzufragen und auszugeben.",
+      "lessons": [
+        "ms10-anwendung"
+      ],
+      "status": "implemented",
+      "evidence": "Assemble the input, joined query, and output of a small application. Test category changes and both result presentations."
+    }
+  ],
+  "content_rows": [
+    {
+      "lb": 1,
+      "content": "Datenbanksysteme: Aufbau, Aufgaben und Einsatzgebiete (z. B. Schülerbücherei, Lagerverwaltung)",
+      "lessons": [
+        "ms10-datenbank",
+        "ms10-vergleich"
+      ]
+    },
+    {
+      "lb": 1,
+      "content": "Entity-Relationship-Diagramme (ER‑Diagramme)",
+      "lessons": [
+        "ms10-er-modell"
+      ]
+    },
+    {
+      "lb": 1,
+      "content": "Datenbankmanagementsystem",
+      "lessons": [
+        "ms10-relational"
+      ]
+    },
+    {
+      "lb": 1,
+      "content": "Formulare (z. B. Formular-Assistent, Serienbrief)",
+      "lessons": [
+        "ms10-formular"
+      ]
+    },
+    {
+      "lb": 1,
+      "content": "Abfragen (z. B. mit Entwicklungsumgebungen generiert, Verknüpfung von Bedingungen, über mehrere Tabellen hinweg, ggf. unter Verwendung von SQL)",
+      "lessons": [
+        "ms10-abfragen",
+        "ms10-anwendung"
+      ]
+    }
+  ]
+}
