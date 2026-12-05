@@ -1,0 +1,86 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Rückmeldung, Vortrag, Präsentation, Sach- und Beziehungsebene, faire Diskussion",
+			"icon": "◉"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Aufklärung, Novelle, Drama, Sonett, digitale Literatur, Sachtexte und Medien",
+			"icon": "▤"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Exzerpt, Mitschrift, Analyse, Interpretation, Erörterung und Essay",
+			"icon": "✎"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Register, Sprachwandel, Nähe und Distanz, Stil, Satzbau und Fehleranalyse",
+			"icon": "Aa"
+		},
+		{
+			"id": "mug",
+			"title": "Profilbereich am MuG",
+			"subtitle": "Für das Musische Gymnasium: inszenieren, Aufklärung in den Künsten, eigene Texte",
+			"icon": "♫"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"label": "LehrplanPLUS · Deutsch 10, Gymnasium",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/deutsch"
+		},
+		{
+			"id": "kant",
+			"label": "Immanuel Kant · Beantwortung der Frage: Was ist Aufklärung? (1784) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F"
+		},
+		{
+			"id": "lessing",
+			"label": "Gotthold Ephraim Lessing · Nathan der Weise (1779), Dritter Aufzug · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/nathan-der-weise/chapter/5"
+		},
+		{
+			"id": "lessing-fabel",
+			"label": "Gotthold Ephraim Lessing · Der Rabe und der Fuchs, aus: Fabeln (1759) · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/gotthold-ephraim-lessing/books/gotthold-ephraim-lessing-fabeln/chapter/47"
+		},
+		{
+			"id": "storm",
+			"label": "Theodor Storm · Der Schimmelreiter (1888) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Der_Schimmelreiter"
+		},
+		{
+			"id": "eckermann",
+			"label": "Johann Peter Eckermann · Gespräche mit Goethe, Gespräch über die „Novelle“ (1827) · Projekt Gutenberg",
+			"url": "https://projekt-gutenberg.org/authors/johann-peter-eckermann/books/johann-peter-eckermann-gespraeche-mit-goethe/chapter/79"
+		},
+		{
+			"id": "gryphius",
+			"label": "Andreas Gryphius · Es ist alles eitel (Fassung 1658) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Es_ist_alles_eitel"
+		},
+		{
+			"id": "heym",
+			"label": "Georg Heym · Die Stadt (1911) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Die_Stadt_(Heym)"
+		},
+		{
+			"id": "sprache-regelwerk",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+		},
+		{
+			"id": "dwds",
+			"label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+			"url": "https://www.dwds.de/"
+		}
+	]
+}
