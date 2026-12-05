@@ -26,4 +26,4 @@ The app and the Academy registry display version 0.0, with teacher review
 pending.
 
 See [curriculum coverage and legacy inventory](../docs/mathematik-gymnasium-10-coverage.md)
-for the competency matrix and the proposed card transfers.
+for the competency matrix and the approved card transfers.

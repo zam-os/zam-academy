@@ -20,7 +20,7 @@ the path of a separately retrieved HTML copy to compare it to the same hash.
 
 The growth-model and solid-geometry rows that call for discussion or
 presentation are marked `supported`. They provide model comparisons, guided
-sketches and prompts for peer discussion in class. The package builds on the
+sketches and material for peer discussion in class. The package builds on the
 [Grade 9 curriculum](https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/mathematik)
 for powers, quadratic equations, similarity, Pythagoras and triangle
 trigonometry. The
@@ -28,16 +28,16 @@ trigonometry. The
 assigns conditional probability, stochastic independence and differentiation
 to the following year.
 
-## Legacy card proposal
+## Approved legacy card transfers
 
-[The proposal](../mathematik-gymnasium-10/replaces-de-by.json) inventories
+[The mapping](../mathematik-gymnasium-10/replaces-de-by.json) inventories
 the four legacy cells named for Grade 10 and the legacy Grade 9 solid-geometry
 cell. Its five fixture snapshots contain 20 items. One already has an approved
-successor in Grade 9. The other 19 have 5 proposed A matches, 0 B matches and
-14 C items proposed to stay active. The Grade 10 cell applies no history
-transfers or retirements.
+successor in Grade 9. On 2026-12-05 Thomas approved the five atomic matches (A)
+below, including the Grade 9 sphere-volume item. The other 14 items stay active
+(C). There are no full-prompt transfers (B) or retirements.
 
-| Proposed atomic match | Legacy item | Grade 10 successor |
+| Approved atomic match | Legacy item | Grade 10 successor |
 | --- | --- | --- |
 | Constant growth factor | `01K8GA10000000000000000J01` | `wachstumsvergleich-konstanter-faktor` |
 | Power rule for logarithms | `01K8GA10000000000000000J03` | `logarithmus-potenzregel` |
@@ -49,5 +49,7 @@ The [approved Grade 9 mapping](../mathematik-gymnasium-9/replaces-de-by.json)
 already transferred the law-of-cosines item `01K8GA00000000000000000J01`.
 It left the full-turn and sphere-volume items for Grade 10. The probability
 items in the Grade 9 solid-geometry cell and the differentiation items in
-the Grade 10 polynomial cell stay active for existing learners. The proposal
+the Grade 10 polynomial cell stay active for existing learners. The mapping
 also preserves later material on scalar products and lines in space.
+The migration check verifies existing review events and FSRS state, repeated
+installs, coexistence with the Grade 9 cell, and collision rollback.

@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "Five proposed atomic matches and 14 keep-active items. One already approved Grade 9 successor is recorded separately. No transfers or retirements are applied by the Grade 10 cell.",
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas, Codex chat for zam-os/zam-academy PR #269, 2026-12-05: „Ich gebe die fünf Kartenübernahmen frei.“ The five Category A rows include the Grade 9 sphere-volume item.",
+  "note": "Five approved atomic matches and 14 keep-active items. One already approved Grade 9 successor is recorded separately.",
   "source_repository": "zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
   "sources": [
@@ -85,7 +86,7 @@
       "de_by_question": "Welche fundamentale Eigenschaft charakterisiert ein exponentielles Wachstum B(t) = B_0 \\cdot a^t im Vergleich zum linearen Wachstum?",
       "category": "A",
       "academy_slug": "wachstumsvergleich-konstanter-faktor",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "The same distinction between a constant factor and a constant absolute change over equal intervals."
     },
     {
@@ -103,7 +104,7 @@
       "de_by_question": "Wie lautet das fundamentale Logarithmengesetz zur Vereinfachung einer Potenz im Logarithmus \\log_a(u^r)?",
       "category": "A",
       "academy_slug": "logarithmus-potenzregel",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "The same logarithm power rule with the exponent placed in front of the logarithm."
     },
     {
@@ -121,7 +122,7 @@
       "de_by_question": "Welche algebraische Symmetriebedingung erfüllt der Graph einer Funktion f(x), wenn er punktsymmetrisch zum Koordinatenursprung (0|0) ist?",
       "category": "A",
       "academy_slug": "symmetrie-punktsymmetrie",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "The same algebraic identity for origin symmetry, required for every argument in the domain."
     },
     {
@@ -166,7 +167,7 @@
       "de_by_question": "Wie viel Radiant (rad) im Bogenmaß entspricht einem vollen Winkel von 360^\\circ am Einheitskreis?",
       "category": "A",
       "academy_slug": "bogenmass-volle-drehung",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "The same single retrieval: a full turn of 360 degrees is two pi radians."
     },
     {
@@ -184,7 +185,7 @@
       "de_by_question": "Wie lautet die exakte mathematische Formel für das Volumen V einer Kugel mit dem Radius r?",
       "category": "A",
       "academy_slug": "kugel-volumen-kugel",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "The same single retrieval: exact sphere volume from its radius. Grade 9 explicitly left this item for Grade 10, LB 5."
     },
     {

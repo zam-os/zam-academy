@@ -142,10 +142,10 @@ describe("Lehrplan and public lesson contract", () => {
   });
 });
 
-describe("Legacy proposal", () => {
-  it("accounts for every source id with exact snapshots and no effective migrations", async () => {
-    expect(legacy.status).toBe("proposal-only");
-    expect(legacy.approved).toBeNull();
+describe("Approved legacy card mapping", () => {
+  it("accounts for every source id and applies the five approved transfers", async () => {
+    expect(legacy.status).toBe("approved");
+    expect(legacy.approved).toBe("2026-12-05");
     expect(cell).not.toHaveProperty("retired_items");
     expect(cell).not.toHaveProperty("replaces");
     const oldIds = new Map<string, string>();
@@ -174,10 +174,9 @@ describe("Legacy proposal", () => {
       }
     }
 
-    const items = cell.atoms.flatMap<{ slug: string }>(
+    const items = cell.atoms.flatMap<{ slug: string; replaces?: string[] }>(
       (atom) => atom.practice_items,
     );
-    for (const item of items) expect(item).not.toHaveProperty("replaces");
     const candidates = legacy.rows.filter((row) => row.category === "A");
     expect(candidates).toHaveLength(5);
     expect(
@@ -186,11 +185,18 @@ describe("Legacy proposal", () => {
     expect(legacy.handled_elsewhere).toHaveLength(1);
     expect(new Set(candidates.map((row) => row.academy_slug)).size).toBe(5);
     for (const row of candidates) {
-      expect(row.action).toBe("propose-replace-after-approval");
+      expect(row.action).toBe("replace");
       expect(
         items.filter((item) => item.slug === row.academy_slug),
       ).toHaveLength(1);
     }
+    expect(
+      items
+        .flatMap((item) =>
+          (item.replaces ?? []).map((oldId) => [oldId, item.slug]),
+        )
+        .sort(),
+    ).toEqual(candidates.map((row) => [row.de_by_id, row.academy_slug]).sort());
     const inventory = [...legacy.rows, ...legacy.handled_elsewhere];
     expect(inventory.map((row) => row.de_by_id).sort()).toEqual(
       [...oldIds.keys()].sort(),
