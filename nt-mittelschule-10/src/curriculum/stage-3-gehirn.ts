@@ -173,7 +173,7 @@ export const STAGE_GEHIRN = makeStage(
 					{ q: "Was bedeutet „Vernetzung“ der Nervenzellen?", right: "Jede Zelle ist über Synapsen mit vielen anderen verbunden.", wrong: ["Alle Zellen sind zu einer einzigen verschmolzen.", "Nervenzellen bilden ein Netz aus Blutgefäßen."], why: "So können Signale verrechnet werden." },
 				]),
 				choicePool("synapse", "Ausschüttung → Bindung an Rezeptor → Abbau", [
-					{ q: "Wie wird ein Signal an der Synapse übertragen?", right: "chemisch durch einen Botenstoff", wrong: ["durch einen Funken", "durch Licht"], why: "Der Botenstoff überbrückt den Spalt." },
+					{ q: "Wie wird ein Signal an der Synapse übertragen?", right: "chemisch durch Botenstoffe", wrong: ["durch einen Funken", "durch Licht"], why: "Der Botenstoff überbrückt den Spalt." },
 					{ q: "Was passiert, wenn der Botenstoff an die Rezeptoren bindet?", right: "In der nächsten Zelle entsteht ein neues Signal.", wrong: ["Der Botenstoff wird zum Zellkern gebracht.", "Die Synapse schließt sich für immer."], why: "Schlüssel im Schloss löst das Signal aus." },
 					{ q: "Warum wird der Botenstoff nach der Übertragung abgebaut?", right: "Damit die Synapse für das nächste Signal frei ist.", wrong: ["Damit der Muskel wächst", "Damit der Spalt größer wird"], why: "Sonst bliebe die Zelle dauernd erregt." },
 				], [

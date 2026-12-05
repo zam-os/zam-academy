@@ -46,7 +46,7 @@ Result on 2026-12-05: "M10: 38 verbatim expectations in 9 sections; zero missing
 
 ### Neighbouring grade
 
-NT 9 (M9) is the grade below. Its page hash in `coverage.json` (`neighbours`) is taken from the check of `nt-mittelschule-9` on 2026-12-03; it was not fetched again.
+NT 9 (M9) is the grade below. Its page hash in `coverage.json` (`neighbours`) comes from the check of `nt-mittelschule-9` on 2026-12-03. The live page fetched again on 2026-12-05 has the same SHA-256.
 
 NT 9 teaches crude oil and its distillation, alkanes, plastics (thermoplastics, thermosets, elastomers), alcohols, cells, mitosis, Mendel's rules, radioactivity, the nervous system with reflexes, and electronic components. This package builds on that:
 
@@ -59,6 +59,11 @@ The NT 9 package leaves the brain in detail, hormones, evolution and bonding the
 ### Sensitive topics
 
 The lessons on brain diseases (3.1) and reproductive medicine (3.4) are factual. The disease lesson describes Parkinson's disease and dementia by cause, symptoms, therapy and prevention, and makes no promise of a cure. The reproductive-medicine lesson states what the Embryonenschutzgesetz allows and forbids and leaves the ethical judgement to the learner.
+
+Two points where school rules have limits are named in the lessons:
+
+- Homo sapiens and Neanderthals had fertile offspring. The human-evolution lesson calls this a limit of the biological species concept, which the evolution lesson teaches.
+- Meiosis yields four cells with a single chromosome set. In men these become four sperm cells; in women one egg cell and three polar bodies.
 
 No lesson links an external page.
 
@@ -85,7 +90,8 @@ The labs use simplified models and say so in their texts.
 **Chemistry**
 
 - the first 36 elements with electron shells; transition elements from scandium (21)
-- Pauling electronegativities rounded to one decimal, and the rule of thumb ΔEN below 0,5 unpolar, 0,5 to 1,7 polar, above 1,7 ionic; sodium hydride is shown as a special case
+- Pauling electronegativities rounded to one decimal, and the rule of thumb ΔEN below 0,5 unpolar, 0,5 to 1,7 polar, above 1,7 ionic. The lesson names two exceptions: HF (ΔEN = 1,8) forms molecules, and sodium hydride (ΔEN = 1,3) is a salt of Na⁺ and H⁻; the lab shows NaH as an ionic bond marked as an exception
+- boron, silicon, germanium and arsenic are shown as semimetals; ions of transition metals such as Fe³⁺ have no noble-gas configuration, as the ion lab says
 - rounded boiling points of the unbranched alkanes (C1 to C16) and alkanols (C1 to C10)
 - a surfactant model in which each drop removes 25 % of the fat
 

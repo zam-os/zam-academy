@@ -83,7 +83,7 @@ export function valueMatrixDrawing(v: LabValues): string {
 	const scores = weightedScores(weights);
 	const best = bestOption(weights);
 	const max = Math.max(1, ...scores);
-	const header = CRITERIA.map((c, i) => text(250 + i * 70, 70, `${c} ×${weights[i]}`, "ch-option active", "middle")).join("");
+	const header = CRITERIA.map((c, i) => text(250 + i * 70, 64, c, "ch-option active", "middle") + small(250 + i * 70, 80, `Gewicht ${weights[i]}`)).join("");
 	const rows = DECISIONS.map((d, i) => {
 		const y = 90 + i * 66;
 		return (
@@ -101,7 +101,7 @@ export function valueMatrixDrawing(v: LabValues): string {
 			small(260, 48, "Punkte 1 (schlecht) bis 5 (gut) · Gewicht 0 bis 3 = wie wichtig dir das ist") +
 			header +
 			rows +
-			small(260, 300, best < 0 ? "Gleichstand: Gewichte anders verteilen" : "Summe = Punkte × Gewicht, für alle Kriterien addiert") +
+			small(260, 300, best < 0 ? "Gleichstand: Gewichte anders verteilen" : "Summe = Punkte · Gewicht, für alle Kriterien addiert") +
 			small(260, 320, "Die Gewichte sind dein Wertesystem; die Punkte sind Sachwissen."),
 	);
 }

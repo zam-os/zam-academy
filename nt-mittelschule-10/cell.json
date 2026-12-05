@@ -1618,7 +1618,7 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
-          "question": "Wie viele Keimzellen entstehen in der Meiose aus einer Zelle?",
+          "question": "Wie viele Zellen mit einfachem Chromosomensatz entstehen in der Meiose aus einer Zelle?",
           "concept": "vier",
           "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=meiose",
           "fast_check": {
@@ -1785,12 +1785,12 @@
           "tier": "tier1_fast",
           "bloom_level": 2,
           "question": "Wo findet die Translation statt?",
-          "concept": "an den Ribosomen",
+          "concept": "an den Ribosomen im Zellplasma",
           "source_link": "https://academy.zam-os.org/nt-mittelschule-10/#lesson=proteinbiosynthese",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "an den Ribosomen",
+              "an den Ribosomen im Zellplasma",
               "im Zellkern"
             ],
             "correct_index": 0

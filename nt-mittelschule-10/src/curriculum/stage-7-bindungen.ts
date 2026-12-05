@@ -10,10 +10,12 @@ import {
 	ROD_CHARGES,
 	WATER_EXPERIMENTS,
 	bondType,
+	isRuleException,
 	chargeText,
 	deltaEN,
 	electronsMoved,
 	element,
+	elementKind,
 	groupLabel,
 	metalTest,
 	period,
@@ -36,7 +38,7 @@ const tableLab: LabDefinition = {
 		{ key: "shells", label: "Elektronen pro Schale", compute: (v) => element(v.z).shells.join(" · ") },
 		{ key: "period", label: "Periode (Zahl der Schalen)", digits: 0, compute: (v) => period(v.z) },
 		{ key: "group", label: "Gruppe", compute: (v) => groupLabel(v.z) },
-		{ key: "kind", label: "Metall oder Nichtmetall", compute: (v) => (element(v.z).metal ? "Metall" : "Nichtmetall") },
+		{ key: "kind", label: "Metall, Halbmetall oder Nichtmetall", compute: (v) => elementKind(element(v.z)) },
 	],
 	goals: [
 		goal("fluorine", "Finde das Element mit zwei Schalen und sieben Außenelektronen.", (v) => v.z === 9),
@@ -48,7 +50,7 @@ const tableLab: LabDefinition = {
 const ionLab: LabDefinition = {
 	kind: "ionic-bond",
 	title: "Ionenbindung: Elektronen wechseln den Besitzer",
-	intro: "Kombiniere ein Metall mit einem Nichtmetall. Das Metall gibt Elektronen ab (Donator), das Nichtmetall nimmt sie auf (Akzeptor), bis alle Ionen eine Edelgaskonfiguration haben.",
+	intro: "Kombiniere ein Metall mit einem Nichtmetall. Das Metall gibt Elektronen ab (Donator), das Nichtmetall nimmt sie auf (Akzeptor), bis die Ionen eine Edelgaskonfiguration haben. Das gilt für Hauptgruppenelemente; Ionen von Nebengruppenmetallen wie Fe³⁺ erreichen keine Edelgaskonfiguration.",
 	params: [select("m", "Metall", METALS.map((m) => m.name)), select("n", "Nichtmetall", NONMETALS.map((n) => n.name))],
 	readouts: [
 		{ key: "ions", label: "Ionen", compute: (v) => `${METALS[v.m].symbol}${chargeText(METALS[v.m].charge)} und ${NONMETALS[v.n].symbol}${chargeText(-NONMETALS[v.n].charge)}` },
@@ -69,7 +71,7 @@ const metalLab: LabDefinition = {
 	intro: "Wähle ein Metall oder zum Vergleich einen Salzkristall und führe einen Test durch. Das Bild zeigt das Teilchenmodell.",
 	params: [select("s", "Stoff", METAL_SAMPLES.map((m) => m.name)), select("t", "Test", METAL_TESTS)],
 	readouts: [
-		{ key: "gas", label: "Elektronen pro Atom im Elektronengas", digits: 0, compute: (v) => METAL_SAMPLES[v.s].electrons },
+		{ key: "gas", label: "Elektronen pro Atom im Elektronengas", digits: 0, compute: (v) => METAL_SAMPLES[v.s].electrons || "kein Elektronengas: Ionen im Kristall" },
 		{ key: "result", label: "Beobachtung", emphasis: true, compute: (v) => metalTest(v.s, v.t).result },
 		{ key: "why", label: "Erklärung", compute: (v) => metalTest(v.s, v.t).why },
 	],
@@ -90,7 +92,7 @@ const enLab: LabDefinition = {
 		{ key: "delta", label: "ΔEN", digits: 1, compute: (v) => deltaEN(BOND_LEFT[v.a], BOND_RIGHT[v.b]) },
 		{ key: "type", label: "Art der Bindung", emphasis: true, compute: (v) => {
 			const type = bondType(BOND_LEFT[v.a], BOND_RIGHT[v.b]);
-			return type === "Sonderfall" ? "Natriumhydrid ist ein Sonderfall, den das Modell nicht betrachtet" : type;
+			return isRuleException(BOND_LEFT[v.a], BOND_RIGHT[v.b]) ? `${type}: Ausnahme von der Faustregel` : type;
 		} },
 	],
 	goals: [
@@ -137,7 +139,7 @@ export const STAGE_BINDUNGEN = makeStage(
 			text: [
 				"Die Elemente sind nach steigender <strong>Ordnungszahl</strong> angeordnet. Sie gibt die Zahl der Protonen im Kern an und damit auch die Zahl der Elektronen im neutralen Atom. Die waagrechten Zeilen heißen <strong>Perioden</strong>: Die Nummer der Periode gibt an, wie viele <strong>Elektronenschalen</strong> besetzt sind. Die senkrechten Spalten heißen <strong>Gruppen</strong>.",
 				"Bei den <strong>Hauptgruppenelementen</strong> (Hauptgruppe I bis VIII) gibt die Nummer der Hauptgruppe die Zahl der <strong>Außenelektronen</strong> (Valenzelektronen) an. Elemente einer Hauptgruppe haben ähnliche Eigenschaften: Die Alkalimetalle (I) reagieren heftig mit Wasser, die Halogene (VII) bilden mit Metallen Salze, die <strong>Edelgase</strong> (VIII) haben eine voll besetzte Außenschale und reagieren kaum.",
-				"Ab der 4. Periode stehen zwischen Hauptgruppe II und III die zehn <strong>Nebengruppenelemente</strong> von Scandium bis Zink, alle Metalle, darunter Eisen, Kupfer und Zink. Bei ihnen wird nicht die äußerste, sondern die zweitäußerste Schale aufgefüllt; außen haben sie meist zwei Elektronen. Deshalb unterscheiden sie sich untereinander weniger stark als die Hauptgruppen. Nach heutiger Zählung gibt es 18 Gruppen: 1 und 2, 3 bis 12 (Nebengruppen) und 13 bis 18.",
+				"Ab der 4. Periode stehen zwischen Hauptgruppe II und III die zehn <strong>Nebengruppenelemente</strong> von Scandium bis Zink, alle Metalle, darunter Eisen, Kupfer und Zink. Links und in der Mitte stehen die Metalle, rechts die Nichtmetalle; an der Grenze liegen Halbmetalle wie Bor, Silicium, Germanium und Arsen. Bei ihnen wird nicht die äußerste, sondern die zweitäußerste Schale aufgefüllt; außen haben sie meist zwei Elektronen. Deshalb unterscheiden sie sich untereinander weniger stark als die Hauptgruppen. Nach heutiger Zählung gibt es 18 Gruppen: 1 und 2, 3 bis 12 (Nebengruppen) und 13 bis 18.",
 			],
 			example: "Chlor hat die Ordnungszahl 17: 17 Protonen und 17 Elektronen, verteilt auf 2 · 8 · 7. Drei Schalen: 3. Periode. Sieben Außenelektronen: Hauptgruppe VII, die Halogene. Es fehlt ein Elektron bis zur Edelgaskonfiguration des Argons.",
 			rule: "Ordnungszahl = Protonen = Elektronen (neutrales Atom). Periode = Zahl der Schalen; Hauptgruppe = Zahl der Außenelektronen; Elemente einer Hauptgruppe ähneln sich. Nebengruppenelemente (Scandium bis Zink in der 4. Periode) füllen die zweitäußerste Schale und sind alle Metalle.",
@@ -356,7 +358,7 @@ export const STAGE_BINDUNGEN = makeStage(
 			text: [
 				"Zwei <strong>Nichtmetallatome</strong> erreichen die Edelgaskonfiguration, indem sie Elektronen <strong>teilen</strong>: Sie bilden ein oder mehrere <strong>gemeinsame Elektronenpaare</strong>. Das ist die <strong>Elektronenpaarbindung</strong>. Im Wasserstoffmolekül H₂ teilen sich zwei H-Atome ein Paar (H–H), im Sauerstoffmolekül O₂ zwei Paare (O=O). So entstehen <strong>Moleküle</strong>.",
 				"Die <strong>Elektronegativität</strong> (EN) gibt an, wie stark ein Atom das gemeinsame Elektronenpaar anzieht. Im Periodensystem nimmt sie nach rechts und nach oben zu; Fluor hat den größten Wert (4,0). Sind beide Atome gleich (H₂, Cl₂, O₂), ziehen sie gleich stark: <strong>unpolare</strong> Elektronenpaarbindung. Sind sie verschieden, wird das Paar zum Atom mit der höheren EN verschoben. Es erhält eine negative Teilladung <strong>δ−</strong>, der Partner eine positive Teilladung <strong>δ+</strong>: <strong>polare</strong> Elektronenpaarbindung, z. B. in HCl, H₂O und NH₃.",
-				"Als <strong>Faustregel</strong> gilt für die Differenz ΔEN: unter 0,5 unpolar, 0,5 bis 1,7 polar, über 1,7 Ionenbindung. Die Übergänge sind fließend. Beispiele: C–H mit ΔEN = 0,4 gilt als unpolar, darum sind Kohlenwasserstoffe unpolar; O–H mit 1,2 ist polar; Na–Cl mit 2,3 ist eine Ionenbindung.",
+				"Als <strong>Faustregel</strong> gilt für die Differenz ΔEN: unter 0,5 unpolar, 0,5 bis 1,7 polar, über 1,7 Ionenbindung. Die Übergänge sind fließend. Beispiele: C–H mit ΔEN = 0,4 gilt als unpolar, darum sind Kohlenwasserstoffe unpolar; O–H mit 1,2 ist polar; Na–Cl mit 2,3 ist eine Ionenbindung. Die Faustregel hat Ausnahmen: Fluorwasserstoff HF bildet trotz ΔEN = 1,8 Moleküle, Natriumhydrid NaH ist trotz ΔEN = 1,3 ein Salz aus Na⁺- und H⁻-Ionen, weil hier ein Metall mit einem Nichtmetall reagiert.",
 			],
 			example: "Chlorwasserstoff HCl: EN(H) = 2,2, EN(Cl) = 3,2; ΔEN = 3,2 − 2,2 = 1,0. Das liegt zwischen 0,5 und 1,7: polare Elektronenpaarbindung. Das Chloratom zieht das Elektronenpaar stärker an und trägt δ−, das Wasserstoffatom δ+.",
 			rule: "Elektronenpaarbindung: Nichtmetallatome teilen Elektronenpaare. Elektronegativität = Anziehung auf das gemeinsame Paar. ΔEN unter 0,5: unpolar; 0,5 bis 1,7: polar (Teilladungen δ+ und δ−); über 1,7: Ionenbindung.",

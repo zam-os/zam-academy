@@ -56,6 +56,13 @@ const ELEMENT_ROWS: Array<[string, string, number[], boolean]> = [
 	["Kr", "Krypton", [2, 8, 18, 8], false],
 ];
 
+/** Semimetals of the first 36 elements; `metal` stays false for them. */
+export const SEMIMETALS = new Set(["B", "Si", "Ge", "As"]);
+
+export function elementKind(e: Element): "Metall" | "Halbmetall" | "Nichtmetall" {
+	return e.metal ? "Metall" : SEMIMETALS.has(e.symbol) ? "Halbmetall" : "Nichtmetall";
+}
+
 export const ELEMENTS: Element[] = ELEMENT_ROWS.map(([symbol, name, shells, metal], i) => ({ z: i + 1, symbol, name, shells, metal }));
 
 export function element(z: number): Element {
@@ -206,10 +213,15 @@ export function deltaEN(a: string, b: string): number {
 	return Math.round(Math.abs(EN[a] - EN[b]) * 10) / 10;
 }
 
-export type BondType = "unpolare Elektronenpaarbindung" | "polare Elektronenpaarbindung" | "Ionenbindung" | "Sonderfall";
+export type BondType = "unpolare Elektronenpaarbindung" | "polare Elektronenpaarbindung" | "Ionenbindung";
+
+/** Sodium hydride: ΔEN = 1,3, yet a salt of Na⁺ and H⁻ (metal with non-metal). */
+export function isRuleException(a: string, b: string): boolean {
+	return (a === "Na" && b === "H") || (a === "H" && b === "Na");
+}
 
 export function bondType(a: string, b: string): BondType {
-	if ((a === "Na" && b === "H") || (a === "H" && b === "Na")) return "Sonderfall";
+	if (isRuleException(a, b)) return "Ionenbindung";
 	const d = deltaEN(a, b);
 	if (d < 0.5) return "unpolare Elektronenpaarbindung";
 	if (d <= 1.7) return "polare Elektronenpaarbindung";

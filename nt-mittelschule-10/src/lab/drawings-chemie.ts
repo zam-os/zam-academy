@@ -19,11 +19,13 @@ import {
 	alkanolFormula,
 	alkeneFormula,
 	bondType,
+	isRuleException,
 	boiling,
 	chargeText,
 	crack,
 	deltaEN,
 	element,
+	elementKind,
 	fatRemoved,
 	groupLabel,
 	groupNumber,
@@ -31,6 +33,7 @@ import {
 	period,
 	ratio,
 	recyclingRating,
+	SEMIMETALS,
 	saltFormula,
 	saltName,
 	waterReleased,
@@ -94,10 +97,11 @@ export function periodicDrawing(v: LabValues): string {
 		const { col, row } = cellOf(el.z);
 		const x = x0 + (col - 1) * size;
 		const y = y0 + (row - 1) * size;
-		const cls = el.z === v.z ? "ch-pse-cell sel" : el.metal ? "ch-pse-cell metal" : "ch-pse-cell";
+		const cls = el.z === v.z ? "ch-pse-cell sel" : el.metal ? "ch-pse-cell metal" : SEMIMETALS.has(el.symbol) ? "ch-pse-cell semi" : "ch-pse-cell";
 		table += rect(x, y, size - 2, size - 2, cls, 'rx="3"') + text(x + (size - 2) / 2, y + 16, el.symbol, el.z === v.z ? "ch-pse-text sel" : "ch-pse-text", "middle");
 	}
-	table += small(x0, y0 + 4 * size + 14, "grau: Metalle · weiß: Nichtmetalle · Spalten 3 bis 12: Nebengruppen", "start");
+	table += small(x0, y0 + 4 * size + 14, "grau: Metalle · gestrichelt: Halbmetalle · weiß: Nichtmetalle", "start");
+	table += small(x0, y0 + 4 * size + 30, "Spalten 3 bis 12: Nebengruppen", "start");
 	const cx = 130;
 	const cy = 250;
 	let shells = circle(cx, cy, 14, "ch-nucleus") + text(cx, cy + 4, `${v.z} p⁺`, "ch-nucleus-small", "middle");
@@ -107,7 +111,7 @@ export function periodicDrawing(v: LabValues): string {
 		shells += circle(cx, cy, r, outer ? "ch-shell outer" : "ch-shell") + electrons(cx, cy, r, count, outer ? "ch-electron outer" : "ch-electron", 90 + i * 11);
 	});
 	return frame(
-		`${e.name} (${e.symbol}), Ordnungszahl ${v.z}: ${e.shells.join(", ")} Elektronen auf ${period(v.z)} Schalen, ${groupLabel(v.z)}, ${e.metal ? "Metall" : "Nichtmetall"}.`,
+		`${e.name} (${e.symbol}), Ordnungszahl ${v.z}: ${e.shells.join(", ")} Elektronen auf ${period(v.z)} Schalen, ${groupLabel(v.z)}, ${elementKind(e)}.`,
 		title(260, 22, "Periodensystem (Ausschnitt) und Schalenmodell") +
 			table +
 			shells +
@@ -235,14 +239,14 @@ export function enDrawing(v: LabValues): string {
 	const shift = type === "Ionenbindung" ? 0 : Math.max(-1, Math.min(1, (eb - ea) / 1.7));
 	const pairX = 260 + shift * 40;
 	let bond = "";
-	if (type === "Ionenbindung" || type === "Sonderfall") {
+	if (type === "Ionenbindung") {
 		const plusLeft = ea < eb;
 		bond =
 			circle(170, 110, 26, plusLeft ? "ch-cation" : "ch-anion") +
 			text(170, 115, a + (plusLeft ? "⁺" : "⁻"), "ch-ion-text", "middle") +
 			circle(350, 110, 30, plusLeft ? "ch-anion" : "ch-cation") +
 			text(350, 115, b + (plusLeft ? "⁻" : "⁺"), "ch-ion-text", "middle") +
-			small(260, 168, type === "Sonderfall" ? "Sonderfall: wird im Modell nicht betrachtet" : "Das Elektron wechselt ganz zum Partner: Ionen");
+			small(260, 168, isRuleException(a, b) ? `Ausnahme: trotz ΔEN = ${fmt(d, 1)} ein Salz aus Na⁺ und H⁻` : "Das Elektron wechselt ganz zum Partner: Ionen");
 	} else {
 		bond =
 			circle(200, 110, 34, "ch-orbital") +
@@ -267,9 +271,10 @@ export function enDrawing(v: LabValues): string {
 			: text(X(ea) + (ea <= eb ? -4 : 4), 200, `${a} ${fmt(ea, 1)}`, "ph-small", ea <= eb ? "end" : "start") +
 				text(X(eb) + (ea <= eb ? 4 : -4), 200, `${b} ${fmt(eb, 1)}`, "ph-small", ea <= eb ? "start" : "end"));
 	const zones: Array<[string, boolean]> = [
-		["unter 0,5: unpolar", type === "unpolare Elektronenpaarbindung"],
-		["0,5 bis 1,7: polar", type === "polare Elektronenpaarbindung"],
-		["über 1,7: Ionen", type === "Ionenbindung"],
+		// The badges show the rule of thumb, so they follow ΔEN, also for the exception NaH.
+		["unter 0,5: unpolar", d < 0.5],
+		["0,5 bis 1,7: polar", d >= 0.5 && d <= 1.7],
+		["über 1,7: Ionen", d > 1.7],
 	];
 	return frame(
 		`${a}–${b}: EN ${fmt(ea, 1)} und ${fmt(eb, 1)}, ΔEN = ${fmt(d, 1)}: ${type}.`,

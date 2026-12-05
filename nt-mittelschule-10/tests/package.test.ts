@@ -28,9 +28,12 @@ import {
 	alkanolFormula,
 	alkeneFormula,
 	bondType,
+	isRuleException,
 	crack,
 	deltaEN,
 	electronsMoved,
+	element,
+	elementKind,
 	fatRemoved,
 	groupLabel,
 	metalTest,
@@ -228,7 +231,9 @@ describe("chemistry models", () => {
 		expect(bondType("H", "H")).toBe("unpolare Elektronenpaarbindung");
 		expect(bondType("C", "H")).toBe("unpolare Elektronenpaarbindung");
 		expect(bondType("Na", "Cl")).toBe("Ionenbindung");
-		expect(bondType("Na", "H")).toBe("Sonderfall");
+		expect(bondType("Na", "H")).toBe("Ionenbindung");
+		expect(isRuleException("Na", "H")).toBe(true);
+		expect(isRuleException("Na", "Cl")).toBe(false);
 	});
 
 	it("cracks alkanes into an alkane and an alkene and links polymers", () => {
@@ -323,5 +328,30 @@ describe("feedback", () => {
 
 	it("writes negative readouts with the real minus sign", () => {
 		expect(fmt(-8, 0)).toBe("−8");
+	});
+});
+
+describe("review fixes", () => {
+	it("gives 6 billion base pairs for a body cell and 3 billion only for one chromosome set", () => {
+		const lesson = ALL_LESSONS.find((l) => l.id === "dna")!;
+		const generator = lesson.exercises.find((e) => e.id === "basen")!;
+		const prompts = new Set<string>();
+		for (let seed = 1; seed <= 60; seed++) prompts.add(generator.make(createRng(seed), 2).prompt);
+		for (const prompt of prompts) {
+			if (prompt.includes("Körperzelle")) expect(prompt).toContain("6 Milliarden");
+			if (prompt.includes("3 Milliarden")) expect(prompt).toContain("einfachen Chromosomensatz");
+		}
+		expect([...prompts].some((p) => p.includes("Körperzelle"))).toBe(true);
+	});
+
+	it("labels B, Si, Ge and As as semimetals", () => {
+		expect(["B", "Si", "Ge", "As"].map((s) => elementKind(ELEMENTS.find((e) => e.symbol === s)!))).toEqual(Array(4).fill("Halbmetall"));
+		expect(elementKind(element(17))).toBe("Nichtmetall");
+		expect(elementKind(element(26))).toBe("Metall");
+	});
+
+	it("names the limit of the species concept where Neanderthals had shared offspring", () => {
+		const lesson = ALL_LESSONS.find((l) => l.id === "stammesgeschichte-mensch")!;
+		expect(lesson.explanationHtml).toContain("Grenze des Artbegriffs");
 	});
 });

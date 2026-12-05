@@ -226,7 +226,7 @@ export const HOMININS: Hominin[] = [
 	{ name: "Homo habilis", from: 2.4, to: 1.4, brain: 600, step: "einfache Steinwerkzeuge" },
 	{ name: "Homo erectus", from: 1.9, to: 0.1, brain: 950, step: "Faustkeil, Feuer; verlässt Afrika vor etwa 1,8 Mio. Jahren" },
 	{ name: "Neandertaler", from: 0.4, to: 0.04, brain: 1500, step: "an Kälte angepasst, Werkzeuge, Bestattungen" },
-	{ name: "Homo sapiens", from: 0.3, to: 0, brain: 1350, step: "Sprache, Kunst; besiedelt ab etwa 70 000 Jahren alle Kontinente" },
+	{ name: "Homo sapiens", from: 0.3, to: 0, brain: 1350, step: "Sprache, Kunst; breitet sich ab etwa 70 000 Jahren über die Erde aus" },
 ];
 
 /** The hominins alive `t` million years ago. */
@@ -244,7 +244,7 @@ export const MEIOSIS_STEPS = [
 	"Verdopplung: jedes Chromosom hat zwei Chromatiden",
 	"1. Reifeteilung: die Partner jedes Paares trennen sich",
 	"2. Reifeteilung: die Chromatiden trennen sich",
-	"vier Keimzellen mit einfachem Chromosomensatz",
+	"vier Zellen mit einfachem Chromosomensatz",
 ] as const;
 
 /** Different germ cells from n chromosome pairs: 2^n. */

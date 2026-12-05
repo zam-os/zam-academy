@@ -32,7 +32,7 @@ const meiosisLab: LabDefinition = {
 		{ key: "combos", label: "verschiedene Keimzellen möglich", digits: 0, compute: (v) => combinations(v.pairs) },
 	],
 	goals: [
-		goal("gametes", "Gehe bis zu den vier Keimzellen mit einfachem Chromosomensatz.", (v) => v.step === 4),
+		goal("gametes", "Gehe bis zu den vier Zellen mit einfachem Chromosomensatz.", (v) => v.step === 4),
 		goal("eight", "Finde die Zahl der Chromosomenpaare, bei der genau 8 verschiedene Keimzellen möglich sind.", (v) => v.pairs === 3),
 		goal("human", "Zeige, wie viele verschiedene Keimzellen ein Mensch mit 23 Chromosomenpaaren bilden kann.", (v) => v.pairs === 23),
 	],
@@ -134,11 +134,11 @@ export const STAGE_ZELLKERN = makeStage(
 			why: "Geschwister haben dieselben Eltern und sehen doch verschieden aus. Der Grund liegt in der Meiose: Sie mischt die Chromosomen von Mutter und Vater bei jeder Keimzelle neu.",
 			text: [
 				"Eine Körperzelle des Menschen hat <strong>46 Chromosomen</strong>, also 23 <strong>Paare</strong>: Von jedem Paar stammt ein Chromosom von der Mutter, eines vom Vater. Das nennt man den <strong>doppelten Chromosomensatz</strong>. Würden Ei- und Samenzelle je 46 Chromosomen mitbringen, hätte das Kind 92. Darum halbiert die <strong>Meiose</strong> (Reifeteilung) die Zahl: Keimzellen haben einen <strong>einfachen Chromosomensatz</strong> mit 23 Chromosomen. Bei der Befruchtung entstehen wieder 46.",
-				"<ul><li>Zuerst wird jedes Chromosom <strong>verdoppelt</strong>: Es besteht dann aus zwei gleichen <strong>Chromatiden</strong>.</li><li><strong>1. Reifeteilung</strong>: Die beiden Partner jedes Paares legen sich nebeneinander und werden auf zwei Zellen verteilt. Welcher Partner in welche Zelle kommt, ist <strong>zufällig</strong>.</li><li><strong>2. Reifeteilung</strong>: Die Chromatiden jedes Chromosoms werden getrennt.</li><li>Ergebnis: <strong>vier Keimzellen</strong> mit je einem einfachen Chromosomensatz.</li></ul>",
+				"<ul><li>Zuerst wird jedes Chromosom <strong>verdoppelt</strong>: Es besteht dann aus zwei gleichen <strong>Chromatiden</strong>.</li><li><strong>1. Reifeteilung</strong>: Die beiden Partner jedes Paares legen sich nebeneinander und werden auf zwei Zellen verteilt. Welcher Partner in welche Zelle kommt, ist <strong>zufällig</strong>.</li><li><strong>2. Reifeteilung</strong>: Die Chromatiden jedes Chromosoms werden getrennt.</li><li>Ergebnis: <strong>vier Zellen</strong> mit je einem einfachen Chromosomensatz. Beim Mann werden daraus vier Spermien. Bei der Frau entsteht nur <strong>eine Eizelle</strong>; die drei anderen Zellen sind kleine Polkörperchen, die zugrunde gehen.</li></ul>",
 				"Weil die Partner jedes Paares zufällig verteilt werden, gibt es bei n Paaren <strong>2ⁿ Kombinationen</strong>. Bei 2 Paaren sind es 4, bei 3 Paaren 8, beim Menschen mit 23 Paaren 2²³ ≈ 8,4 Millionen verschiedene Keimzellen, ohne weitere Mischvorgänge. Zusammen mit der Befruchtung erklärt das die große <strong>Vielfalt</strong> der Nachkommen.",
 			],
 			example: "Ein Tier hat 3 Chromosomenpaare (2n = 6). Nach der Meiose hat jede Keimzelle 3 Chromosomen. Von jedem Paar kommt zufällig das mütterliche oder das väterliche Chromosom hinein: 2 · 2 · 2 = 2³ = 8 verschiedene Keimzellen sind möglich.",
-			rule: "Die Meiose bildet aus einer Zelle mit doppeltem Chromosomensatz (Mensch 46) vier Keimzellen mit einfachem Satz (23). 1. Reifeteilung: Partner der Paare trennen sich zufällig; 2. Reifeteilung: Chromatiden trennen sich. Bei n Paaren gibt es 2ⁿ Kombinationen; beim Menschen 2²³ ≈ 8,4 Millionen.",
+			rule: "Die Meiose bildet aus einer Zelle mit doppeltem Chromosomensatz (Mensch 46) vier Zellen mit einfachem Satz (23): beim Mann vier Spermien, bei der Frau eine Eizelle und drei Polkörperchen. 1. Reifeteilung: Partner der Paare trennen sich zufällig; 2. Reifeteilung: Chromatiden trennen sich. Bei n Paaren gibt es 2ⁿ Kombinationen; beim Menschen 2²³ ≈ 8,4 Millionen.",
 			formulas: [
 				{ name: "Kombinationen", html: "Anzahl = 2<sup>n</sup>", quantities: "n: Zahl der Chromosomenpaare" },
 				{ name: "Chromosomensätze", html: "Körperzelle 2n = 46 · Keimzelle n = 23", quantities: "Mensch" },
@@ -178,10 +178,10 @@ export const STAGE_ZELLKERN = makeStage(
 						});
 					},
 				},
-				choicePool("ablauf", "Verdopplung → 1. Reifeteilung (Paare) → 2. Reifeteilung (Chromatiden) → vier Keimzellen", [
+				choicePool("ablauf", "Verdopplung → 1. Reifeteilung (Paare) → 2. Reifeteilung (Chromatiden) → vier Zellen mit einfachem Satz", [
 					{ q: "Wie viele Chromosomen hat eine Eizelle des Menschen?", right: "23", wrong: ["46", "92"], why: "Keimzellen haben einen einfachen Satz." },
 					{ q: "Was wird in der 1. Reifeteilung getrennt?", right: "die Partner jedes Chromosomenpaares", wrong: ["die Chromatiden jedes Chromosoms", "der Zellkern von der Zellwand"], why: "Mütterliches und väterliches Chromosom gehen in verschiedene Zellen." },
-					{ q: "Wie viele Keimzellen entstehen aus einer Zelle durch die Meiose?", right: "vier", wrong: ["zwei", "eine"], why: "Zwei Teilungen nacheinander." },
+					{ q: "Wie viele Zellen mit einfachem Chromosomensatz entstehen aus einer Zelle durch die Meiose?", right: "vier", wrong: ["zwei", "eine"], why: "Zwei Teilungen nacheinander. Bei der Frau wird nur eine davon zur Eizelle." },
 				], [
 					{ q: "Was unterscheidet die Meiose von der Zellteilung beim Wachstum (Mitose)?", right: "Die Meiose halbiert den Chromosomensatz, die Mitose behält ihn bei.", wrong: ["Die Mitose bildet Keimzellen.", "Bei der Meiose entstehen Zellen mit 92 Chromosomen."], why: "Nur Keimzellen brauchen den einfachen Satz." },
 					{ q: "Warum sehen Geschwister verschieden aus, obwohl sie dieselben Eltern haben?", right: "Jede Keimzelle erhält eine andere, zufällige Mischung der Chromosomen.", wrong: ["Weil sie in verschiedenen Jahren geboren sind", "Weil nur ein Elternteil Erbinformation weitergibt"], why: "Millionen Kombinationen sind möglich." },
@@ -193,7 +193,7 @@ export const STAGE_ZELLKERN = makeStage(
 					{ q: "Was bedeutet „doppelter Chromosomensatz“?", right: "Jedes Chromosom ist zweimal vorhanden.", wrong: ["Die Zelle hat zwei Zellkerne.", "Die Chromosomen sind doppelt so lang."], why: "Körperzellen haben Paare." },
 				], [
 					{ q: "Eine Hundezelle hat 78 Chromosomen. Wie viele hat eine Samenzelle des Hundes?", right: "39", wrong: ["78", "156"], why: "Die Meiose halbiert die Zahl." },
-					{ q: "Warum sind die vier Keimzellen einer Meiose nicht gleich?", right: "Die Partner der Paare werden zufällig verteilt.", wrong: ["Weil jede Keimzelle andere Gene erfindet", "Weil die Zelle Chromosomen verliert"], why: "Zufall in der 1. Reifeteilung." },
+					{ q: "Warum sind die vier Zellen einer Meiose nicht gleich?", right: "Die Partner der Paare werden zufällig verteilt.", wrong: ["Weil jede Keimzelle andere Gene erfindet", "Weil die Zelle Chromosomen verliert"], why: "Zufall in der 1. Reifeteilung." },
 					{ q: "Wie viele Chromosomen hat eine befruchtete Eizelle des Menschen?", right: "46", wrong: ["23", "69"], why: "23 aus der Eizelle plus 23 aus der Samenzelle." },
 				]),
 			],
@@ -256,10 +256,12 @@ export const STAGE_ZELLKERN = makeStage(
 								slips: [{ value: (total * (100 - a)) / 100, hint: "Ziehe auch das Thymin ab und teile den Rest auf G und C auf." }],
 							});
 						}
+						// 3 billion base pairs = one chromosome set (germ cell); 6 billion = body cell with two sets.
 						const pairs = rng.pick([3, 6]);
 						const length = pairs * 1e9 * 0.34e-9;
+						const cell = pairs === 3 ? "Eine Keimzelle des Menschen hat einen einfachen Chromosomensatz mit etwa 3 Milliarden Basenpaaren." : "Eine Körperzelle des Menschen hat zwei Chromosomensätze mit zusammen etwa 6 Milliarden Basenpaaren.";
 						return numberTask(level, {
-							prompt: `Ein Basenpaar ist in der Doppelhelix etwa 0,34 nm lang (1 nm = 0,000 000 001 m). Eine Körperzelle des Menschen hat etwa ${pairs} Milliarden Basenpaare. Wie lang wäre ihre DNA aneinandergereiht in Metern?`,
+							prompt: `Ein Basenpaar ist in der Doppelhelix etwa 0,34 nm lang (1 nm = 0,000 000 001 m). ${cell} Wie lang wäre ihre DNA aneinandergereiht in Metern?`,
 							given: ["0,34 nm pro Basenpaar", `${pairs} Milliarden Basenpaare`],
 							hint: "",
 							answer: length,
