@@ -1,0 +1,599 @@
+[
+  {
+    "id": "l10-kursorisch",
+    "stage": "methode",
+    "title": "Erst überfliegen, dann lesen",
+    "skill": "Einen unbekannten Brief kursorisch erfassen und die Vermutung am Text prüfen",
+    "bindings": [
+      "L10-41",
+      "L10-44",
+      "L10-46"
+    ],
+    "paragraphs": [
+      "Kursorisches Lesen heißt: einen Text zuerst im Lauf überfliegen, um Thema, Personen, Ort und Absicht zu erfassen – ohne eine einzige Form zu bestimmen. Achte auf die W-Fragen: Wer spricht? Wo? Was geschieht? Halte nach dem ersten Durchgang Ausschau nach Eigennamen, nach dem ersten und letzten Satz und nach auffälligen Wiederholungen.",
+      "Der Brief des Plinius beginnt mit einem Rahmen: cenarem apud quendam – ich aß bei jemandem zu Abend, einem ihm nicht vertrauten Mann (homo minime familiaris). Der Gedanke steckt in einem Gegensatz: ut sibi videbatur, lautum et diligentem, ut mihi, sordidum simul et sumptuosum – wie er sich selbst sah (vornehm und sorgfältig), und wie Plinius ihn sah (zugleich schäbig und kostspielig). Das ist das Thema: ein Gastgeber zwischen Selbstbild und Fremdbild.",
+      "Beim genauen Lesen prüfst du die Vermutung: Nam sibi et paucis opima quaedam, ceteris vilia et minuta ponebat – für sich und wenige gab es erlesene, für die übrigen billige und winzige Gerichte. Vinum etiam parvolis lagunculis in tria genera discripserat – auch den Wein teilte er in drei Arten ein. Die Bemerkung nam gradatim amicos habet („denn er hat Freunde nach Rängen“) bestätigt den ersten Eindruck. Die Vermutung wird zur Deutung, die Deutung zum Ausgangspunkt der Übersetzung."
+    ],
+    "material": "Longum est altius repetere nec refert, quemadmodum acciderit, ut homo minime familiaris cenarem apud quendam, ut sibi videbatur, lautum et diligentem, ut mihi, sordidum simul et sumptuosum. Nam sibi et paucis opima quaedam, ceteris vilia et minuta ponebat. Vinum etiam parvolis lagunculis in tria genera discripserat, non ut potestas eligendi, sed ne ius esset recusandi, aliud sibi et nobis, aliud minoribus amicis - nam gradatim amicos habet -, aliud suis nostrisque libertis.",
+    "materialLabel": "Plinius d. J., Epistulae 2,6 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep2",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Drei Durchgänge durch denselben Brief",
+      "caption": "Springe zwischen Orientierung, Vermutung und Prüfen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Überfliegen",
+          "badge": "W-Fragen",
+          "detail": "Wer? Wo? Was? Schon die ersten Wörter nennen Gast und Gastgeber.",
+          "latin": "cenarem apud quendam"
+        },
+        {
+          "id": "part-2",
+          "label": "Vermutung",
+          "badge": "Gegensatz",
+          "detail": "Selbstbild und Fremdbild des Gastgebers: vornehm und sorgfältig – schäbig und kostspielig.",
+          "latin": "ut mihi, sordidum simul et sumptuosum"
+        },
+        {
+          "id": "part-3",
+          "label": "Prüfen",
+          "badge": "Detail",
+          "detail": "Erlesenes für wenige, Billiges für die übrigen, drei Weinsorten: die Vermutung bestätigt sich.",
+          "latin": "in tria genera discripserat"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was gehört zum kursorischen Lesen?",
+      "answer": "Thema, Personen und Ort erfassen, ohne Formen zu bestimmen",
+      "wrong": [
+        "jede Form vollständig bestimmen",
+        "den Text sofort übersetzen"
+      ],
+      "explanation": "Beim ersten Durchgang bildest du eine Inhaltsvermutung; das genaue Lesen prüft sie.",
+      "hint": "Kursorisch heißt „im Lauf“: erst einen Überblick gewinnen."
+    },
+    "takeaway": "Beim ersten Lesen reicht eine Vermutung. Sie wird erst durch das genaue Lesen zur Aussage.",
+    "practice": [
+      {
+        "prompt": "Welches Verb im ersten Satz nennt die Mahlzeit? Gib es an.",
+        "answers": [
+          "cenarem",
+          "cenare"
+        ],
+        "hint": "Es steht nach homo minime familiaris.",
+        "feedback": "cenarem: ich aß zu Abend (Konjunktiv Imperfekt im ut-Satz)."
+      },
+      {
+        "prompt": "In wie viele Arten war der Wein eingeteilt? Gib die Zahl als Wort oder Ziffer an.",
+        "answers": [
+          "drei",
+          "3",
+          "tria"
+        ],
+        "hint": "Das Zahlwort steht vor genera.",
+        "feedback": "in tria genera discripserat: in drei Arten."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Überfliege den Text einmal in 30 Sekunden und beantworte die W-Fragen: Wer spricht? Wo? Was ist das Thema? Prüfe danach jede Antwort an einem lateinischen Wort. Übersetze anschließend die ersten zwei Sätze.",
+        "model": "Wer: Plinius als Gast. Wo: bei einem ihm unvertrauten Mann, beim Abendessen (cenarem apud quendam). Thema: ein Gastgeber zwischen Selbstbild (ut sibi videbatur, lautum) und Fremdbild (ut mihi, sordidum). Übersetzung: Es wäre lang, weiter zurückzugreifen, und es spielt keine Rolle, wie es dazu kam, dass ich bei einem mir ganz unvertrauten Mann zu Abend aß, der – wie er meinte – vornehm und sorgfältig war, wie ich fand, zugleich schäbig und kostspielig. Denn für sich und wenige legte er erlesene Gerichte vor, für die übrigen billige und winzige.",
+        "criteria": [
+          "Drei W-Fragen an lateinischen Wörtern belegt.",
+          "Vermutung und genaues Lesen unterschieden.",
+          "Zwei Sätze übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche dein Ergebnis beim ersten Überfliegen mit der genauen Lektüre: Welche Vermutung hat sich bestätigt, welche korrigiert? Erörtere anschließend, wann kursorisches Lesen ausreicht und wann nicht.",
+        "model": "Bestätigt hat sich, dass es um einen geizigen Gastgeber geht: opima quaedam für wenige, vilia et minuta für die übrigen. Korrigiert wurde, dass er nur geizig sei: Zugleich war er kostspielig (sumptuosum) – er gab viel aus, aber nur für sich und seine Ränge. Kursorisches Lesen reicht, um ein Thema zu finden oder einen Text einzuordnen, etwa bei der Suche nach einer Stelle. Es reicht nicht, wo es auf Einzelheiten ankommt: bei der Übersetzung, bei Stilmitteln und bei jeder Aussage, die ich belegen will.",
+        "criteria": [
+          "Bestätigte und korrigierte Vermutung benannt.",
+          "Gründe für und gegen kursorisches Lesen.",
+          "Belege aus dem Text."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die erste Leseart.",
+          "before": "cenarem apud quendam",
+          "after": "",
+          "options": [
+            "kursorisch: Ort und Anlass erfassen",
+            "metrisch scandieren",
+            "Rückübersetzung"
+          ],
+          "answer": "kursorisch: Ort und Anlass erfassen",
+          "explanation": "Wer aß bei wem? Mehr braucht der erste Durchgang nicht."
+        },
+        {
+          "label": "Prüfe die Vermutung.",
+          "before": "ut sibi videbatur, lautum et diligentem, ut mihi, sordidum simul et sumptuosum",
+          "after": "",
+          "options": [
+            "Selbstbild und Fremdbild des Gastgebers",
+            "zwei verschiedene Gäste",
+            "der Preis des Weines"
+          ],
+          "answer": "Selbstbild und Fremdbild des Gastgebers",
+          "explanation": "ut sibi … ut mihi: wie es ihm schien – wie es mir schien."
+        },
+        {
+          "label": "Sichere das Detail.",
+          "before": "nam gradatim amicos habet",
+          "after": "",
+          "options": [
+            "Der Gastgeber stuft seine Freunde ab",
+            "Der Gastgeber zählt seine Freunde",
+            "Die Freunde kommen stufenweise an"
+          ],
+          "answer": "Der Gastgeber stuft seine Freunde ab",
+          "explanation": "gradatim: nach Stufen – Freunde gibt es in Rängen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-woerterbuch",
+    "stage": "methode",
+    "title": "Wörterbuch und Grammatik als Werkzeuge",
+    "skill": "Ein Schulwörterbuch und eine Grammatik gezielt benutzen und das Wissen sichern",
+    "bindings": [
+      "L10-35",
+      "L10-38",
+      "L10-42",
+      "L10-48"
+    ],
+    "paragraphs": [
+      "Wenn ein Wort mehrere Bedeutungen hat, hilft das Wörterbuch: quaestio, -onis f. heißt „Suche, Untersuchung“ und im Recht „(Gerichts-)Verfahren“; quaestio legitima ist ein regelrechtes Verfahren vor dem Prätor in Rom. lectissimus ist der Superlativ von lectus (auserlesen): „ein sehr auserlesener Mann“. frequentia heißt „Menge, Andrang, Zahl der Anwesenden“; conventus „Zusammenkunft, Versammlung“. abhorrere a mit Ablativ heißt „abweichen von“.",
+      "Die Grammatik ordnet die Formen ein. ne cui vestrum mirum esse videatur: ne mit Konjunktiv leitet einen Absichtssatz ein („damit es nicht … erscheine“). hoc uti genere dicendi: uti regiert den Ablativ, genere; dicendi ist der Genitiv des Gerundiums („die Art des Sprechens“). quod … abhorreat ist ein Relativsatz, der die Art des Sprechens näher bestimmt.",
+      "Wissen sicherst du, indem du es ordnest: Lege für jede Erscheinung eine Karte an mit Stichwort, Konstruktion, deutscher Wiedergabe, Belegstelle und einem eigenen Beispiel. Die Ansicht „Nachschlagen“ dieses Pakets ist ein solcher Anfang: Dort stehen die Bausteine der Lektionen. Wiederhole sie, bevor du einen neuen Text liest, und ergänze deine Karten nach jeder Lektüre."
+    ],
+    "material": "Sed ne cui vestrum mirum esse videatur me in quaestione legitima et in iudicio publico […] hoc uti genere dicendi, quod non modo a consuetudine iudiciorum, verum etiam a forensi sermone abhorreat\n\ncum res agatur apud praetorem populi Romani, lectissimum virum, et apud severissimos iudices, tanto conventu hominum ac frequentia",
+    "materialLabel": "Cicero, Pro Archia 3 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "arch",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Problem zur Karteikarte",
+      "caption": "Folge dem Weg vom Wort über die Grammatik zur gesicherten Karte.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Wörterbuch",
+          "badge": "quaestio",
+          "detail": "quaestio legitima: ein regelrechtes Verfahren – die Fachbedeutung wählen.",
+          "latin": "quaestione legitima"
+        },
+        {
+          "id": "part-2",
+          "label": "Grammatik",
+          "badge": "uti + Ablativ",
+          "detail": "hoc uti genere dicendi: sich einer Art des Sprechens bedienen.",
+          "latin": "hoc uti genere dicendi"
+        },
+        {
+          "id": "part-3",
+          "label": "Karteikarte",
+          "badge": "abhorrere a",
+          "detail": "a consuetudine iudiciorum … abhorreat: abweichen von – Beleg notieren, Beispiel bilden.",
+          "latin": "a consuetudine iudiciorum"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welchen Kasus regiert uti in hoc uti genere dicendi?",
+      "answer": "Ablativ",
+      "wrong": [
+        "Akkusativ",
+        "Genitiv"
+      ],
+      "explanation": "uti + Ablativ: sich bedienen, gebrauchen.",
+      "hint": "genere endet auf -e: Ablativ Singular Neutrum."
+    },
+    "takeaway": "Wörterbuch und Grammatik sind Werkzeuge: Suchbegriff, Rektion, Kategorie – und dann die Karte.",
+    "practice": [
+      {
+        "prompt": "Welcher Positiv steckt in lectissimum? Nenne ihn.",
+        "answers": [
+          "lectus"
+        ],
+        "hint": "Das -issimus hängt an einem Adjektiv der o-Deklination.",
+        "feedback": "lectus, -a, -um: auserlesen; lectissimus: sehr auserlesen."
+      },
+      {
+        "prompt": "Womit leitet ne in ne cui … mirum esse videatur einen Satz ein? Nenne den Satztyp.",
+        "answers": [
+          "Absichtssatz",
+          "damit nicht",
+          "finaler Nebensatz",
+          "Absicht",
+          "ne-Satz der Absicht",
+          "Absichtssatz (damit nicht)"
+        ],
+        "hint": "Es geht darum, dass etwas nicht geschehen soll.",
+        "feedback": "ne + Konjunktiv: damit es nicht … erscheine (Absicht)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die beiden Auszüge. Nutze für quaestio, lectissimus, conventus und frequentia die Bedeutungen aus dem ersten Absatz.",
+        "model": "Damit es niemandem von euch seltsam erscheine, dass ich in einem regelrechten Verfahren und in einem öffentlichen Prozess […] diese Art des Sprechens gebrauche, die nicht nur von der Gewohnheit der Gerichte, sondern auch von der Sprache des Forums abweicht – während die Sache verhandelt wird vor dem Prätor des römischen Volkes, einem sehr auserlesenen Mann, und vor sehr strengen Richtern, bei einer so großen Versammlung von Menschen und einem solchen Andrang.",
+        "criteria": [
+          "Vier Wörter mit der passenden Bedeutung übersetzt.",
+          "ne-Satz als Absichtssatz erkannt.",
+          "Genitiv des Gerundiums dicendi wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Lege eine Karteikarte für uti + Ablativ an: Stichwort, Konstruktion, deutsche Wiedergabe, Beleg aus dem Text und ein eigenes Beispiel. Erkläre anschließend, wie du solche Karten im Lernpfad sammelst (Ansicht „Nachschlagen“) und wann du sie wiederholst.",
+        "model": "Karte: uti + Ablativ – „sich bedienen, gebrauchen“ – Beleg: Pro Archia 3 (hoc uti genere dicendi) – eigenes Beispiel: otio uti (die Muße nutzen). Sammeln: jede neue Konstruktion aus einer Lektion kommt als Karte dazu, geordnet nach Kasusrektion; die Ansicht „Nachschlagen“ zeigt die Sammlung des Pakets. Wiederholen: vor jedem neuen Text und nach jeder Klassenarbeit mit Fehlern.",
+        "criteria": [
+          "Karte vollständig mit fünf Feldern.",
+          "Eigenes Beispiel gebildet.",
+          "Sammel- und Wiederholungsplan erklärt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die Bedeutung.",
+          "before": "quaestione legitima",
+          "after": "",
+          "options": [
+            "einem regelrechten Verfahren",
+            "einer gesetzlichen Frage",
+            "einer langen Rede"
+          ],
+          "answer": "einem regelrechten Verfahren",
+          "explanation": "quaestio: Verfahren; legitima: nach dem Gesetz – eine feste Wendung."
+        },
+        {
+          "label": "Bestimme die Rektion.",
+          "before": "hoc uti genere dicendi",
+          "after": "",
+          "options": [
+            "uti mit Ablativ",
+            "uti mit Akkusativ",
+            "uti mit Genitiv"
+          ],
+          "answer": "uti mit Ablativ",
+          "explanation": "genere ist Ablativ; dicendi Genitiv des Gerundiums."
+        },
+        {
+          "label": "Sichere das Wissen.",
+          "before": "a consuetudine iudiciorum",
+          "after": "",
+          "options": [
+            "abhorrere a + Ablativ: abweichen von",
+            "abhorrere + Akkusativ",
+            "abhorrere + Dativ"
+          ],
+          "answer": "abhorrere a + Ablativ: abweichen von",
+          "explanation": "abhorrere a: von etwas abweichen – eine Karte wert."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-uebersetzungen",
+    "stage": "methode",
+    "title": "Catull lädt zum Essen ein",
+    "skill": "Die eigene Übersetzung mit einer Übersetzung von 1818 vergleichen und kritisch beurteilen",
+    "bindings": [
+      "L10-22",
+      "L10-27",
+      "L10-43",
+      "L10-45"
+    ],
+    "paragraphs": [
+      "Catull lädt seinen Freund Fabullus zum Essen ein – unter Bedingungen: Er soll in wenigen Tagen kommen, wenn die Götter gewogen sind (si tibi di favent), und alles mitbringen: eine gute und große Mahlzeit, ein strahlend schönes Mädchen (candida puella), Wein, Salz und alles Lachen (omnibus cachinnis). Denn Catulls Geldbeutel ist voller Spinnweben: plenus sacculus est aranearum.",
+      "Als Gegenleistung verspricht Catull reine Liebe (meros amores) oder etwas noch Süßeres und Feineres: ein Parfüm, das die Liebesgötter seinem Mädchen geschenkt haben. Wenn Fabullus daran riecht, wird er die Götter anflehen, ihn ganz in eine Nase zu verwandeln (totum ut te faciant … nasum). Die Pointe liegt im letzten Wort.",
+      "Konrad Schwenck übersetzte das Gedicht 1818. Er behält die vierzehn Zeilen und den Gang der Einladung bei, wählt aber ein eigenes Versmaß und Wörter seiner Zeit: „Mahl“ für cena, „Seckel“ für sacculus, „lautre Liebe“ für meros amores, „Mägdlein“ für puella. Vergleiche deine eigene Übersetzung mit seiner: Was ist anders entschieden – in Form, Wortwahl und Satzbau? Eine zweisprachige Ausgabe nutzt du erst nach dem eigenen Versuch, um den größeren Zusammenhang zu prüfen."
+    ],
+    "material": "Cenabis bene, mi Fabulle, apud me\npaucis, si tibi di favent, diebus,\nsi tecum attuleris bonam atque magnam\ncenam, non sine candida puella\net vino et sale et omnibus cachinnis.\nhaec si, inquam, attuleris, venuste noster,\ncenabis bene; nam tui Catulli\nplenus sacculus est aranearum.\nsed contra accipies meros amores\nseu quid suavius elegantiusve est:\nnam unguentum dabo, quod meae puellae\ndonarunt Veneres Cupidinesque,\nquod tu cum olfacies, deos rogabis,\ntotum ut te faciant, Fabulle, nasum.",
+    "materialLabel": "Catull, Carmina 13 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)",
+      "language": "de",
+      "text": "Trefflich speisest bey mir du, mein alter Fabullus\nWenn’s den Göttern gefällt, in wenig Tagen,\nSo du mit dir gebracht ein gut und großes\nMahl, ein schneeiges Mägdlein auch nicht minder,\nSammt dem Wein und dem Salz und aller Lache.\nSo du dieses gebracht mein Holder, sag ich,\nTrefflich speisest du da, denn bey Catullus\nIst der Seckel gefüllt mit Spinngeweben.\nDoch dagegen erhältst du lautre Liebe,\nWohl was süßeres auch und anmuthvollres:\nSalb’ empfähst du, die meinem Mägdlein schenkten\nLiebesgöttinnen traun und Liebesgötter;\nRiechst du die, - zu den Göttern wirst du beten\nGanz zur Nase dich, o Fabull zu machen"
+    },
+    "sourceIds": [
+      "catull",
+      "schwenck13",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Original und Übersetzung von 1818",
+      "caption": "Vergleiche das Original mit Schwencks Fassung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Catull",
+          "badge": "Original",
+          "detail": "Vierzehn hendekasyllabische Verse mit einer Einladung und einer Pointe.",
+          "latin": "plenus sacculus est aranearum"
+        },
+        {
+          "id": "part-2",
+          "label": "Schwenck",
+          "badge": "1818",
+          "detail": "Vierzehn Zeilen wie das Original, aber ein eigenes Versmaß und Wörter wie „Seckel“ und „Mägdlein“."
+        },
+        {
+          "id": "part-3",
+          "label": "Kriterien",
+          "badge": "Prüfung",
+          "detail": "Form: Zeilenzahl bleibt, Versmaß wechselt. Wortwahl: Seckel für sacculus. Satzbau: „sag ich“ wandert ans Zeilenende."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum wird Fabullus bei Catull gut speisen?",
+      "answer": "weil er alles selbst mitbringt",
+      "wrong": [
+        "weil Catull reich ist",
+        "weil die Götter einladen"
+      ],
+      "explanation": "si tecum attuleris: wenn du mitbringst …; Catulls Geldbeutel ist voller Spinnweben.",
+      "hint": "Lies die si-Sätze: Was muss der Gast mitbringen?"
+    },
+    "takeaway": "Erst selbst übersetzen, dann vergleichen: So wird eine fremde Übersetzung zum Lehrer.",
+    "practice": [
+      {
+        "prompt": "Woran erkennt man, dass Catull kein Geld hat? Nenne das lateinische Wort für „Spinnweben“.",
+        "answers": [
+          "aranearum"
+        ],
+        "hint": "Es steht am Ende von Vers 8 (Genitiv Plural).",
+        "feedback": "plenus sacculus est aranearum: sein Säckchen ist voller Spinnweben."
+      },
+      {
+        "prompt": "Bestimme die Form attuleris. Nenne Tempus und Modus.",
+        "answers": [
+          "Futur II",
+          "Futur II (oder Perfekt Konjunktiv)",
+          "Perfekt Konjunktiv",
+          "Konjunktiv Perfekt",
+          "Futur II bzw. Perfekt Konjunktiv"
+        ],
+        "hint": "Es ist eine -eri-Form der 2. Person Singular.",
+        "feedback": "attuleris: Futur II (bzw. Perfekt Konjunktiv) – im si-Satz der Zukunft."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verse 1 bis 5.",
+        "model": "Du wirst gut speisen, mein Fabullus, bei mir – in wenigen Tagen, wenn dir die Götter gewogen sind –, wenn du eine gute und große Mahlzeit mitbringst, nicht ohne ein strahlend schönes Mädchen, dazu Wein und Salz und alles Lachen.",
+        "criteria": [
+          "si-Sätze als Bedingungen erkannt.",
+          "candida puella sinngemäß übersetzt.",
+          "Bedingungsreihe vollständig wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Beurteile Schwencks Übersetzung nach Form, Wortwahl und Satzbau: Nenne je ein Beispiel mit Zeile. Nimm anschließend kritisch Stellung: Was würdest du heute anders übersetzen? Gib eine eigene Zeile an.",
+        "model": "Form: Die Zeilenzahl bleibt (Zeile 1: „Trefflich speisest bey mir du, mein alter Fabullus“), das Versmaß wechselt aber. Wortwahl: „Ist der Seckel gefüllt mit Spinngeweben“ (Zeile 8) gibt das Bild genau, klingt aber heute komisch; „Mägdlein“ (Zeile 4) ist veraltet. Satzbau: „So du dieses gebracht mein Holder, sag ich“ (Zeile 6) verschiebt inquam ans Ende. Heute würde ich „Trefflich speisest du bei mir“ durch „Du wirst bei mir gut essen“ ersetzen und „mein alter Fabullus“ zu „mein Fabullus“ machen. Eigene Zeile: „Du wirst bei mir gut essen, Fabullus – in wenigen Tagen, wenn die Götter dir gewogen sind.“",
+        "criteria": [
+          "Drei Kriterien mit je einem Beispiel und einer Zeile.",
+          "Kritische Stellung begründet.",
+          "Eine eigene Zeile formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Prüfe die Form.",
+          "before": "Cenabis bene, mi Fabulle, apud me",
+          "after": "",
+          "options": [
+            "Schwenck behält die Zeilenzahl bei",
+            "Schwenck übersetzt in Prosa",
+            "Schwenck lässt die Einladung weg"
+          ],
+          "answer": "Schwenck behält die Zeilenzahl bei",
+          "explanation": "Vierzehn Zeilen stehen vierzehn Zeilen gegenüber."
+        },
+        {
+          "label": "Prüfe die Wortwahl.",
+          "before": "plenus sacculus est aranearum",
+          "after": "",
+          "options": [
+            "„Ist der Seckel gefüllt mit Spinngeweben“: sinngetreu, aber altmodisch",
+            "„Ich bin reich“: sinngemäß",
+            "„Der Beutel ist leer“: wörtlich"
+          ],
+          "answer": "„Ist der Seckel gefüllt mit Spinngeweben“: sinngetreu, aber altmodisch",
+          "explanation": "Seckel und Spinngeweben geben sacculus und aranearum wieder."
+        },
+        {
+          "label": "Prüfe den Satzbau.",
+          "before": "haec si, inquam, attuleris",
+          "after": "",
+          "options": [
+            "Schwenck verschiebt das „sag ich“ ans Zeilenende",
+            "Schwenck streicht die Bedingung",
+            "Schwenck beginnt mit dem Hauptsatz"
+          ],
+          "answer": "Schwenck verschiebt das „sag ich“ ans Zeilenende",
+          "explanation": "Aus haec si, inquam, attuleris wird „So du dieses gebracht mein Holder, sag ich“."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-recherche-praesentation",
+    "stage": "methode",
+    "title": "Recherchieren und präsentieren",
+    "skill": "Themenbezogene Informationen auswählen, Quellen prüfen und einen Vortrag mit rhetorischen Mitteln aufbauen",
+    "bindings": [
+      "L10-49",
+      "L10-50",
+      "L10-51",
+      "L10-52"
+    ],
+    "paragraphs": [
+      "Recherchieren heißt, für eine Frage gezielt Informationen auszuwählen. Zur Frage „Wie gingen römische Statthalter mit den Christen um?“ gehört zuerst Plinius eigener Bericht: Multi enim omnis aetatis, omnis ordinis, utriusque sexus etiam vocantur in periculum et vocabuntur – Menschen jeden Alters, jedes Standes und beide Geschlechter werden in Gefahr gebracht. Dann Trajans Antwort, dann Darstellungen von Historikern.",
+      "Quellen prüfen: Wer hat den Text geschrieben, wann und wie nah am Geschehen? Plinius schreibt als Statthalter um 112 n. Chr. – eine Primärquelle. Er nennt das Christentum superstitionis istius contagio, „die Ansteckung dieses Aberglaubens“: eine Wertung, kein neutraler Befund. Eine zweite Quelle (z. B. die Quellenseite einer Universität oder ein Lexikonartikel) zeigt, ob andere ebenso berichten.",
+      "Präsentieren heißt, die Frage mit einem Beleg zu beantworten: (1) Frage nennen (exordium), (2) Sachverhalt berichten (narratio), (3) Beleg und zweite Quelle anführen (argumentatio), (4) Ergebnis und offene Frage nennen (conclusio). Halte den Vortrag bei einer Minute und einer Folie mit dem lateinischen Zitat und seiner Übersetzung. Für einen Antike-Studientag planst du solch eine Präsentation als Station."
+    ],
+    "material": "Multi enim omnis aetatis, omnis ordinis, utriusque sexus etiam vocantur in periculum et vocabuntur. Neque civitates tantum, sed vicos etiam atque agros superstitionis istius contagio pervagata est; quae videtur sisti et corrigi posse.",
+    "materialLabel": "Plinius d. J., Epistulae 10,96 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep10",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Von der Frage zum Vortrag",
+      "caption": "Folge dem Weg von der Quelle über die Prüfung zur Präsentation.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Quelle lesen",
+          "badge": "omnis aetatis",
+          "detail": "Wer ist betroffen? Alle Altersstufen, Stände, beide Geschlechter.",
+          "latin": "omnis aetatis, omnis ordinis"
+        },
+        {
+          "id": "part-2",
+          "label": "Prüfen",
+          "badge": "Wertung",
+          "detail": "superstitionis istius contagio ist Plinius' Urteil – kein neutraler Befund.",
+          "latin": "superstitionis istius contagio"
+        },
+        {
+          "id": "part-3",
+          "label": "Präsentieren",
+          "badge": "Ergebnis",
+          "detail": "videtur sisti et corrigi posse: Plinius hält die Bewegung für aufhaltbar – die offene Frage.",
+          "latin": "videtur sisti et corrigi posse"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worauf prüfst du eine Quelle zuerst?",
+      "answer": "Urheber, Datum und ob sie aus der Zeit selbst berichtet",
+      "wrong": [
+        "ob sie farbig gestaltet ist",
+        "ob sie an erster Stelle der Trefferliste steht"
+      ],
+      "explanation": "Wer schreibt, wann und wie nah am Ereignis? Erst dann vergleichst du mit einer zweiten Quelle.",
+      "hint": "Eine Primärquelle berichtet aus der Zeit selbst."
+    },
+    "takeaway": "Erst die Frage, dann die Quelle, dann die Prüfung, dann der Vortrag: Reihenfolge macht Recherche prüfbar.",
+    "practice": [
+      {
+        "prompt": "Nenne das wertende Wort, mit dem Plinius das Christentum bezeichnet (Form im Text).",
+        "answers": [
+          "superstitionis",
+          "superstitio",
+          "contagio"
+        ],
+        "hint": "Es steht vor istius contagio.",
+        "feedback": "superstitionis istius contagio: die Ansteckung dieses Aberglaubens (auch contagio ist wertend)."
+      },
+      {
+        "prompt": "Welche drei Bereiche nennt Plinius mit civitates, vicos, agros auf Deutsch?",
+        "answers": [
+          "Städte, Dörfer, Fluren",
+          "Städte, Dörfer und Fluren",
+          "Städte, Dörfer, Felder",
+          "Städte, Dörfer und Felder",
+          "Städte, Dörfer, Ländereien"
+        ],
+        "hint": "Es sind drei Akkusative nach sed … etiam atque.",
+        "feedback": "civitates, vicos, agros: Städte, Dörfer, Fluren."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Auszug. Markiere in deiner Fassung die Wörter, mit denen Plinius wertet.",
+        "model": "Denn viele jeden Alters, jedes Standes, auch beiderlei Geschlechts werden in Gefahr gebracht, und sie werden weiterhin in Gefahr gebracht werden. Nicht nur die Städte, sondern auch Dörfer und Fluren sind von der Ansteckung dieses Aberglaubens durchzogen; er scheint aufgehalten und unterbunden werden zu können. Wertend: superstitionis istius contagio.",
+        "criteria": [
+          "vocantur … vocabuntur als zeitliche Abfolge erfasst.",
+          "Neque … tantum sed etiam richtig wiedergegeben.",
+          "Wertung erkannt und markiert."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Bereite eine einminütige Präsentation vor: Frage, ein lateinisches Zitat mit Übersetzung, eine zweite Quelle (z. B. Trajans Antwort in epistula 10,97 oder ein Lexikonartikel), ein Ergebnis und eine offene Frage. Notiere fünf Stichworte und begründe, warum deine zweite Quelle vertrauenswürdig ist.",
+        "model": "Stichworte: 1 Frage: Wie begegnete Rom den Christen? 2 Zitat: vocantur in periculum – „sie werden in Gefahr gebracht“. 3 Zweite Quelle: der Brief Trajans (10,97) im gleichen Buch – er bestätigt die Praxis des Anklagens und Begnadigens. 4 Ergebnis: Verfolgung nach Anklage, nicht auf eigene Initiative; Plinius nennt es Aberglauben. 5 Offene Frage: Wie viele Christen gab es in Bithynia? Vertrauenswürdig ist die Quelle, weil sie als offizieller Briefwechsel unmittelbar aus der Verwaltung stammt und in ihm auch die Gegenstelle, der Kaiser, selbst zu Wort kommt.",
+        "criteria": [
+          "Fünf Stichworte vollständig.",
+          "Zweite Quelle genannt und begründet.",
+          "Ergebnis und offene Frage formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Wähle die erste Prüfung.",
+          "before": "superstitionis istius contagio",
+          "after": "",
+          "options": [
+            "Wessen Wertung steckt in diesem Begriff?",
+            "Wie lang ist der Satz?",
+            "Welche Silben sind lang?"
+          ],
+          "answer": "Wessen Wertung steckt in diesem Begriff?",
+          "explanation": "contagio (Ansteckung) ist ein Bild mit Urteil."
+        },
+        {
+          "label": "Plane den Vortrag.",
+          "before": "Neque civitates tantum",
+          "after": "",
+          "options": [
+            "These: Die Bewegung reicht bis aufs Land",
+            "These: Plinius war Christ",
+            "These: Es gab keine Städte"
+          ],
+          "answer": "These: Die Bewegung reicht bis aufs Land",
+          "explanation": "civitates, vicos, agros nennt drei Stufen der Verbreitung."
+        },
+        {
+          "label": "Ordne die rhetorische Aufgabe ein.",
+          "before": "vocantur in periculum et vocabuntur",
+          "after": "",
+          "options": [
+            "narratio: den Sachverhalt berichten",
+            "exordium: das Publikum gewinnen",
+            "peroratio: Rührung zeigen"
+          ],
+          "answer": "narratio: den Sachverhalt berichten",
+          "explanation": "Der Bericht, was geschieht, gehört in die narratio."
+        }
+      ]
+    }
+  }
+]

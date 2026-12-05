@@ -1,0 +1,2091 @@
+[
+  {
+    "id": "l10-cicero-system",
+    "stage": "rede",
+    "title": "Wie eine Rede gebaut ist",
+    "skill": "Die fünf Aufgaben des Redners und die sechs Teile der Rede an Ciceros Lehrbuch erkennen",
+    "bindings": [
+      "L10-08",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Als junger Mann schrieb Cicero ein Lehrbuch der Redekunst, die später De inventione genannten Bücher. Dort erklärt er, was ein Redner leisten muss, damit eine Rede überzeugt: den Stoff finden (inventio), ihn anordnen (dispositio), sprachlich gestalten (elocutio), behalten (memoria) und vortragen (pronuntiatio). Diese fünf Aufgaben heißen die Aufgaben des Redners (officia oratoris).",
+      "Eine Rede hat danach sechs Teile: exordium (Eingang), narratio (Sachbericht), partitio (Gliederung), confirmatio (Beweisführung), reprehensio (Widerlegung) und conclusio (Schluss). Nicht jede Prozessrede enthält alle Teile in gleicher Länge. Die Reihenfolge hilft dir, die Gedankenführung einer Rede wiederzufinden.",
+      "Der Eingang soll die Hörer wohlgesinnt (benivolum), aufmerksam (attentum) und lernbereit (docilem) machen. idonee heißt „in geeigneter Weise“, reliquam dictionem „die übrige Ausführung“. Lies eine Prozessrede zuerst so, dass du die Stelle findest, an der der Redner vom Eingang zum Sachbericht übergeht."
+    ],
+    "material": "Quare materia quidem nobis rhetoricae videtur artis ea, quam Aristoteli visam esse diximus; partes autem eae, quas plerique dixerunt, inventio, dispositio, elocutio, memoria, pronuntiatio.\n\nEae partes sex esse omnino nobis videntur: exordium, narratio, partitio, confirmatio, reprehensio, conclusio.\n\nExordium est oratio animum auditoris idonee comparans ad reliquam dictionem: quod eveniet, si eum benivolum, attentum, docilem confecerit.",
+    "materialLabel": "Cicero, De inventione 1,9; 1,19 und 1,20 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "inv",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Von der Aufgabe zum Auftritt",
+      "caption": "Folge den fünf Aufgaben des Redners in ihrer Reihenfolge.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Finden und ordnen",
+          "badge": "inventio · dispositio",
+          "detail": "Zuerst sucht der Redner seine Argumente, dann ordnet er sie.",
+          "latin": "inventio, dispositio"
+        },
+        {
+          "id": "part-2",
+          "label": "Gestalten und behalten",
+          "badge": "elocutio · memoria",
+          "detail": "Wortwahl und sicheres Gedächtnis bereiten den Vortrag vor.",
+          "latin": "elocutio, memoria"
+        },
+        {
+          "id": "part-3",
+          "label": "Vortragen",
+          "badge": "pronuntiatio",
+          "detail": "Erst hier hört das Publikum die Rede: mit Stimme und Körper.",
+          "latin": "pronuntiatio"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Aufgabe des Redners gehört zum Vortrag mit Stimme und Körper?",
+      "answer": "pronuntiatio",
+      "wrong": [
+        "dispositio",
+        "inventio"
+      ],
+      "explanation": "pronuntiatio ist die letzte der fünf Aufgaben: die angemessene Führung von Stimme und Körper.",
+      "hint": "Vergleiche die fünf lateinischen Begriffe. Welcher steht für das Sprechen vor Publikum?"
+    },
+    "takeaway": "Fünf Aufgaben machen den Redner, sechs Teile machen die Rede. Suche in jedem Text die Stelle, an der ein neuer Teil beginnt.",
+    "practice": [
+      {
+        "prompt": "Wie heißt der Teil der Rede, der den Sachbericht gibt? Nenne das lateinische Wort.",
+        "answers": [
+          "narratio"
+        ],
+        "hint": "Er ist der zweite der sechs Teile und folgt unmittelbar auf exordium.",
+        "feedback": "narratio erzählt, was geschehen ist."
+      },
+      {
+        "prompt": "Welche drei Eigenschaften soll das exordium bei den Hörern bewirken? Nenne das lateinische Wort für „aufmerksam“.",
+        "answers": [
+          "attentum",
+          "attentus"
+        ],
+        "hint": "Es ist das mittlere der drei Adjektive im dritten Auszug.",
+        "feedback": "benivolum, attentum, docilem: wohlgesinnt, aufmerksam, lernbereit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den dritten Auszug (Exordium est … confecerit). Ordne dann die sechs Redeteile in die Reihenfolge, in der Cicero sie nennt.",
+        "model": "Der Eingang ist der Teil der Rede, der den Geist des Hörers auf geeignete Weise auf die übrige Ausführung einstimmt. Das gelingt, wenn er ihn wohlgesinnt, aufmerksam und lernbereit gemacht hat. Reihenfolge: exordium, narratio, partitio, confirmatio, reprehensio, conclusio.",
+        "criteria": [
+          "exordium als Redeteil erkannt und übersetzt.",
+          "Die drei Adjektive richtig wiedergegeben.",
+          "Sechs Teile in der richtigen Reihenfolge."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Ciceros sechs Redeteile mit dem Aufbau eines Plädoyers, wie du ihn aus einem Film oder einer Gerichtsshow kennst. Welche Teile erkennst du dort wieder? Welche fehlen oft? Begründe mit einem lateinischen Begriff.",
+        "model": "Auch ein modernes Plädoyer beginnt mit einem Eingang, der die Geschworenen günstig stimmt (exordium), berichtet den Sachverhalt (narratio) und führt Beweise (confirmatio). Die Widerlegung der Gegenseite entspricht der reprehensio, der Schlussappell der conclusio. Eine ausdrückliche Gliederung (partitio) fehlt oft, weil die Zuhörer den Fall schon kennen oder die Zeit knapp ist.",
+        "criteria": [
+          "Mindestens vier Teile sinnvoll zugeordnet.",
+          "Lateinische Begriffe verwendet.",
+          "Eine Abweichung begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Aufgabe zu.",
+          "before": "Stoff suchen",
+          "after": "",
+          "options": [
+            "inventio",
+            "pronuntiatio",
+            "conclusio"
+          ],
+          "answer": "inventio",
+          "explanation": "inventio ist das Finden des Stoffs."
+        },
+        {
+          "label": "Zähle die Teile der Rede.",
+          "before": "exordium, narratio, partitio …",
+          "after": "",
+          "options": [
+            "sechs Teile",
+            "fünf Teile",
+            "drei Teile"
+          ],
+          "answer": "sechs Teile",
+          "explanation": "Eae partes sex: Cicero nennt sechs Teile."
+        },
+        {
+          "label": "Bestimme den Zweck des exordium.",
+          "before": "benivolum, attentum, docilem",
+          "after": "",
+          "options": [
+            "Die Hörer günstig stimmen",
+            "Die Gegengründe widerlegen",
+            "Den Fall in Abschnitte teilen"
+          ],
+          "answer": "Die Hörer günstig stimmen",
+          "explanation": "Der Eingang bereitet die Hörer auf den Rest der Rede vor."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-leben",
+    "stage": "rede",
+    "title": "Cicero und seine Zeit",
+    "skill": "Ciceros Lebensstationen einordnen und einen Kulturaufstieg am Text lesen",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-04",
+      "L10-07",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Cicero lebte von 106 bis 43 v. Chr. Er stammte aus Arpinum und gehörte als homo novus zu den ersten seiner Familie, die in Rom politisch aufstiegen. Bekannt wurde er als Redner: 81 v. Chr. hält er die früheste erhaltene Rede, 70 v. Chr. klagt er den Statthalter Verres an, 63 v. Chr. ist er Konsul und deckt die Verschwörung Catilinas auf. Nach dem Exil (58–57 v. Chr.) verteidigt er 52 v. Chr. Milo. Im Bürgerkrieg zwischen Caesar und Pompeius steht er auf Pompeius' Seite. Nach Caesars Ermordung rechnet er in den Philippischen Reden mit Marcus Antonius ab; 43 v. Chr. wird er getötet.",
+      "Der Auszug stammt aus der Verteidigung des Dichters Archias im Jahr 62 v. Chr., ein Jahr nach Ciceros Konsulat. tunc … nunc stellt die Jugend des Archias der Gegenwart gegenüber: Damals war Italien voll griechischer Künste und Lehren (Graecarum artium ac disciplinarum). colebantur ist Passiv: die Studien wurden gepflegt. non neglegebantur verneint ein verneinendes Verb (eine Litotes): die Studien wurden nicht vernachlässigt.",
+      "Das Fresko von Cesare Maccari aus den 1880er Jahren zeigt Cicero als Redner im Senat: Er klagt Catilina an, der rechts allein sitzt. Dargestellt ist eine Senatsrede, keine Prozessrede vor Gericht. Maler des 19. Jahrhunderts machten diese Szene zum Sinnbild des Redners, der die Republik rettet. Prüfe bei solchen Bildern immer, welche Szene wirklich gemeint ist."
+    ],
+    "material": "Erat Italia tunc plena Graecarum artium ac disciplinarum, studiaque haec et in Latio vehementius tum colebantur quam nunc eisdem in oppidis, et hic Romae propter tranquillitatem rei publicae non neglegebantur. Itaque hunc et Tarentini et Regini et Neopolitani civitate ceterisque praemiis donarunt; et omnes, qui aliquid de ingeniis poterant iudicare, cognitione atque hospitio dignum existimarunt.",
+    "materialLabel": "Cicero, Pro Archia 5 · Original",
+    "materialLanguage": "la",
+    "art": "maccari-cicero",
+    "sourceIds": [
+      "arch",
+      "maccari",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Cicero zwischen Studium und Politik",
+      "caption": "Drei Stationen zwischen dem ersten Prozess und dem Tod.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "81 v. Chr.",
+          "badge": "Erste Rede",
+          "detail": "Mit Pro Quinctio beginnt Ciceros Laufbahn als Gerichtsredner."
+        },
+        {
+          "id": "part-2",
+          "label": "70 v. Chr.",
+          "badge": "Ankläger",
+          "detail": "Im Prozess gegen Verres wird er im ganzen Reich bekannt."
+        },
+        {
+          "id": "part-3",
+          "label": "43 v. Chr.",
+          "badge": "Opfer",
+          "detail": "Nach Caesars Ermordung wird er im Streit mit Antonius getötet."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welchen Eindruck schildert Cicero von Italien zu Archias' Zeit?",
+      "answer": "Italien war voll griechischer Künste und Lehren.",
+      "wrong": [
+        "In Rom wurden alle Studien vernachlässigt.",
+        "Nur in Tarent gab es gebildete Menschen."
+      ],
+      "explanation": "plena Graecarum artium ac disciplinarum nennt den Zustand; non neglegebantur sagt, dass die Studien in Rom nicht vernachlässigt wurden.",
+      "hint": "Achte auf plena und auf die Verneinung non neglegebantur."
+    },
+    "takeaway": "Römische Redner und Dichter leben von griechischer Bildung. Ein Datumsgerüst hilft, jede Rede an ihrem Ort zu sehen.",
+    "practice": [
+      {
+        "prompt": "Bestimme das Tempus und die Diathese von colebantur.",
+        "answers": [
+          "Imperfekt Passiv",
+          "Imperfekt, Passiv",
+          "Passiv Imperfekt"
+        ],
+        "hint": "colebantur ist Passiv; die Endung -bantur zeigt die Vergangenheit.",
+        "feedback": "colebantur: sie wurden gepflegt (Passiv Imperfekt)."
+      },
+      {
+        "prompt": "Welche drei Städte verliehen Archias das Bürgerrecht? Nenne eine davon, auf Latein oder Deutsch.",
+        "answers": [
+          "Tarentum",
+          "Tarent",
+          "Tarentini",
+          "Regium",
+          "Reggio",
+          "Regini",
+          "Neapolis",
+          "Neapel",
+          "Neopolitani"
+        ],
+        "hint": "Sie stehen nach et hunc: drei Völkernamen auf -ani.",
+        "feedback": "Tarentini, Regini und Neopolitani: die Bewohner von Tarent, Reggio und Neapel."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den ersten Satz bis non neglegebantur. Gib tunc und nunc im Deutschen deutlich wieder.",
+        "model": "Italien war damals voll griechischer Künste und Lehren, und diese Studien wurden damals in Latium eifriger betrieben als heute in denselben Städten, auch hier in Rom wurden sie wegen der Ruhe des Staates nicht vernachlässigt.",
+        "criteria": [
+          "tunc und tum … nunc als Zeitgegensatz erkannt.",
+          "colebantur als Passiv übersetzt.",
+          "propter mit Akkusativ als Grund wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche das Fresko von Maccari mit Ciceros Text: Was zeigt das Bild, was erzählt der Text über Ciceros Zeit? Schreibe drei Sätze: einen zur Szene des Bildes (Senat, nicht Gericht), einen zur Absicht des Malers im 19. Jahrhundert und einen mit einer offenen Frage.",
+        "model": "Das Bild zeigt Cicero im Senat, wie er Catilina anklagt; es ist keine Prozessrede. Maccari macht daraus im 19. Jahrhundert ein Denkmal des Redners, der die Republik rettet. Offen bleibt, ob die Betrachter wussten, dass Catilina nicht verurteilt wurde, sondern 62 v. Chr. in einer Schlacht fiel.",
+        "criteria": [
+          "Szene des Bildes richtig beschrieben.",
+          "Absicht des Malers erläutert.",
+          "Eine überprüfbare offene Frage formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Zeitgegensatz.",
+          "before": "tunc … quam nunc",
+          "after": "",
+          "options": [
+            "damals … als heute",
+            "heute … als damals",
+            "immer … als nie"
+          ],
+          "answer": "damals … als heute",
+          "explanation": "tunc und nunc stellen die Jugend des Archias und Ciceros Gegenwart gegenüber."
+        },
+        {
+          "label": "Lies die Verneinung.",
+          "before": "non neglegebantur",
+          "after": "",
+          "options": [
+            "sie wurden nicht vernachlässigt",
+            "sie wurden vernachlässigt",
+            "niemand lernte sie kennen"
+          ],
+          "answer": "sie wurden nicht vernachlässigt",
+          "explanation": "non und neglegere verneinen das Vernachlässigen."
+        },
+        {
+          "label": "Ordne den Grund zu.",
+          "before": "propter tranquillitatem rei publicae",
+          "after": "",
+          "options": [
+            "Grund für die Blüte in Rom",
+            "Grund für einen Krieg",
+            "Name einer Schule"
+          ],
+          "answer": "Grund für die Blüte in Rom",
+          "explanation": "propter mit Akkusativ nennt den Grund: die Ruhe des Staates."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-exordium",
+    "stage": "rede",
+    "title": "Angst am Anfang",
+    "skill": "Das Exordium der Pro Milone lesen und die Wirkung der Anfangsworte erklären",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-08",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Am 18. Januar 52 v. Chr. treffen auf der Via Appia die Bewaffneten des Titus Annius Milo und des Publius Clodius Pulcher aufeinander; Clodius wird getötet. Pompeius, seit kurzem alleiniger Konsul, lässt Milo wegen Gewalttätigkeit vor einem Sondergericht anklagen. Soldaten umstellen den Ort. Cicero übernimmt die Verteidigung, obwohl er selbst bedroht ist: Milo hatte sich für seine Rückkehr aus dem Exil eingesetzt.",
+      "Cicero beginnt mit einem Geständnis: etsi vereor, „zwar fürchte ich“. Der Satz mit ne nennt das Befürchtete: Es könne schimpflich (turpe) sein, wenn der Redner, der für einen sehr tapferen Mann zu sprechen beginnt (pro fortissimo viro dicere incipientem), aus Furcht zögert (timere). tamen leitet den Hauptgedanken ein: Die neue Form des neuen Verfahrens (nova forma novi iudicii) erschreckt die Augen (terret oculos). Cicero zeigt seine Furcht und macht sie zum Beleg für die Ausnahmesituation.",
+      "quocumque inciderunt heißt „wo immer sie hingekommen sind“. Die ungewohnte Umgebung lässt alle Beteiligten die gewohnte Praxis des Forums vermissen (consuetudinem fori). corona ist der Kreis der Zuschauer um die Richterbank, stipati sumus heißt „wir sind umdrängt“. Non enim …; non … wiederholt das verneinende non am Satzanfang: eine Anapher. Milo wird verurteilt und geht nach Massilia ins Exil."
+    ],
+    "material": "Etsi vereor, iudices, ne turpe sit pro fortissimo viro dicere incipientem timere, […] tamen haec novi iudici nova forma terret oculos, qui, quocumque inciderunt, consuetudinem fori et pristinum morem iudiciorum requirunt. Non enim corona consessus vester cinctus est, ut solebat; non usitata frequentia stipati sumus.",
+    "materialLabel": "Cicero, Pro Milone 1 · Original (gekürzt)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "milo",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Vom Geständnis zur Anklage der Umstände",
+      "caption": "Folge den drei Schritten des Eingangs.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Eingeständnis",
+          "badge": "etsi",
+          "detail": "Cicero nennt offen seine Angst vor dem Verfahren.",
+          "latin": "etsi vereor, iudices"
+        },
+        {
+          "id": "part-2",
+          "label": "Gegengedanke",
+          "badge": "tamen",
+          "detail": "Die neue Form des Verfahrens erschreckt alle, die das gewohnte Forum erwarten.",
+          "latin": "tamen … terret oculos"
+        },
+        {
+          "id": "part-3",
+          "label": "Befund",
+          "badge": "non … non",
+          "detail": "Zwei verneinte Beobachtungen zeigen, was fehlt: der Zuschauerkreis und die übliche Menge.",
+          "latin": "Non enim corona …; non usitata frequentia …"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum nennt Cicero seine Angst am Anfang?",
+      "answer": "Sie belegt, wie ungewöhnlich das Verfahren ist.",
+      "wrong": [
+        "Er will von Milos Tat ablenken.",
+        "Er bittet die Richter um eine Vertagung."
+      ],
+      "explanation": "Auf etsi vereor folgt tamen: Die Angst erklärt, dass die neue Verfahrensform alle Beteiligten aus der Fassung bringt.",
+      "hint": "Lies, was nach tamen steht. Worauf schiebt Cicero seine Furcht?"
+    },
+    "takeaway": "Ein Redner darf Schwäche zeigen, wenn er sie als Beleg für die Lage benutzt. Suche nach etsi immer das tamen.",
+    "practice": [
+      {
+        "prompt": "Welches Wort leitet nach dem Angstgeständnis den Hauptgedanken ein? Nenne das lateinische Wort.",
+        "answers": [
+          "tamen"
+        ],
+        "hint": "Es steht nach der langen Vorbereitung, direkt vor haec novi iudici nova forma.",
+        "feedback": "tamen heißt „dennoch, trotzdem“."
+      },
+      {
+        "prompt": "qui in „qui … requirunt“ ist maskulin, bezieht sich aber auf oculos. Auf wen verweist es sinngemäß? Antworte in zwei bis drei Worten.",
+        "answers": [
+          "auf die Menschen",
+          "auf die Personen",
+          "auf die Anwesenden",
+          "auf die Richter",
+          "die Menschen"
+        ],
+        "hint": "Augen können nichts vermissen. Wer vermisst die Gewohnheit des Forums?",
+        "feedback": "qui meint die Menschen, deren Augen getroffen werden: Richter und Beteiligte."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze von tamen bis requirunt. Achte darauf, dass „die neue Form“ Subjekt bleibt.",
+        "model": "Dennoch erschreckt die neue Form dieses neuen Verfahrens die Augen aller, die, wohin immer sie gekommen sind, die Gewohnheit des Forums und die frühere Art der Prozesse vermissen.",
+        "criteria": [
+          "tamen als Gegengedanke wiedergegeben.",
+          "qui sinngemäß auf Personen bezogen.",
+          "consuetudinem fori als „Gewohnheit des Forums“ übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ein Redner heute beginnt eine Verteidigung mit den Worten: „Ich zögere, denn dieser Saal ist nicht das, was wir gewohnt sind.“ Vergleiche mit Ciceros etsi … tamen. Welche Wirkung soll das Geständnis der Angst jeweils haben? Formuliere eine Regel für Redner in Ausnahmesituationen.",
+        "model": "Bei Cicero wie im modernen Satz macht der Redner die eigene Befangenheit zum Thema. Das Geständnis wirkt ehrlich und lenkt die Aufmerksamkeit auf die ungewöhnlichen Umstände, unter denen verhandelt wird. Regel: Nenne am Anfang offen, was dich beunruhigt, und erkläre, warum die Umstände es rechtfertigen.",
+        "criteria": [
+          "Gemeinsame Wirkung erkannt (Ehrlichkeit, Lenkung auf die Lage).",
+          "Eine Grenze des Vergleichs benannt.",
+          "Regel allgemein formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Anfangsworte.",
+          "before": "etsi vereor, iudices",
+          "after": "",
+          "options": [
+            "zwar fürchte ich, ihr Richter",
+            "weil ich fürchte, ihr Richter",
+            "obwohl ihr Richter mich fürchtet"
+          ],
+          "answer": "zwar fürchte ich, ihr Richter",
+          "explanation": "etsi leitet den Zusatzgedanken ein; das zugehörige tamen folgt später."
+        },
+        {
+          "label": "Bestimme die Form.",
+          "before": "terret",
+          "after": "",
+          "options": [
+            "3. Person Singular Präsens Aktiv",
+            "3. Person Plural Imperfekt",
+            "2. Person Singular Konjunktiv"
+          ],
+          "answer": "3. Person Singular Präsens Aktiv",
+          "explanation": "terret = er/sie erschreckt; Subjekt ist haec nova forma."
+        },
+        {
+          "label": "Finde die Wiederholung.",
+          "before": "Non enim …; non …",
+          "after": "",
+          "options": [
+            "Anapher",
+            "Rhetorische Frage",
+            "Vergleich"
+          ],
+          "answer": "Anapher",
+          "explanation": "Das gleiche Wort non steht am Anfang beider Aussagen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-verres",
+    "stage": "rede",
+    "title": "Korruption vor Gericht",
+    "skill": "Die Lage des Prozesses gegen Verres verstehen und eine parallele Aufzählung erklären",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-04",
+      "L10-05",
+      "L10-08",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Gaius Verres war von 73 bis 71 v. Chr. Statthalter Siziliens. Die Inselbewohner werfen ihm vor, er habe Kunstwerke geraubt, Geld erpresst und römische Bürger ohne Prozess hinrichten lassen. 70 v. Chr. vertritt Cicero die Anklage vor dem Gerichtshof für Erpressung (quaestio de repetundis). Zur Verteidigung steht mit Hortensius der berühmteste Redner der Zeit. Cicero reist nach Sizilien und sammelt in 50 Tagen Beweise, bevor die Gegner Zeit gewinnen können.",
+      "Die Richter gehören zum Senatorenstand, den Cicero mehrfach direkt anspricht (vestri ordinis, ordo senatorius). Cicero erinnert an ein Vorurteil (opinio), das sich unter den Völkern verbreitet hat (percrebruit): In diesen Gerichten könne kein reicher Mensch verurteilt werden, mag er auch schuldig sein (quamvis sit nocens). Damit macht er den Prozess zu einer Prüfung für die Richter selbst: Sie können das Vorurteil durch ein rechtes Urteil entkräften.",
+      "nihil esse tam sanctum … gibt die Ansicht des Verres in indirekter Rede wieder: Nichts sei so heilig, dass es nicht verletzt werden könne, nichts so fest, dass es nicht mit Geld erobert werden könne. Zwei gleich gebaute Sätze mit nihil bilden einen Parallelismus; der Wechsel von tam sanctum zu tam munitum steigert die Aussage. Infinitivkonstruktionen wie nihil esse und quod non violari erkennst du am fehlenden finiten Verb."
+    ],
+    "material": "Inveteravit enim iam opinio perniciosa rei publicae, vobisque periculosa, quae non modo apud populum Romanum, sed etiam apud exteras nationes, omnium sermone percrebruit: his iudiciis quae nunc sunt, pecuniosum hominem, quamvis sit nocens, neminem posse damnari. […] nihil esse tam sanctum quod non violari, nihil tam munitum quod non expugnari pecunia possit.",
+    "materialLabel": "Cicero, In Verrem, actio prima 1 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ver1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Aussagen, ein Ziel",
+      "caption": "Vergleiche Vorurteil, Unterstellung und Appell.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vorurteil",
+          "badge": "opinio",
+          "detail": "Viele glauben: Ein reicher Mensch wird nie verurteilt.",
+          "latin": "neminem posse damnari"
+        },
+        {
+          "id": "part-2",
+          "label": "Unterstellung",
+          "badge": "Verres",
+          "detail": "Verres soll meinen: Mit Geld sei alles zu haben.",
+          "latin": "nihil esse tam sanctum"
+        },
+        {
+          "id": "part-3",
+          "label": "Appell",
+          "badge": "Richter",
+          "detail": "Cicero will dem gemeinsamen Ruf zu Hilfe kommen; die Richter können das Vorurteil widerlegen.",
+          "latin": "infamiae communi succurrerem"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was will Cicero mit dem Hinweis auf das Vorurteil erreichen?",
+      "answer": "Die Richter sollen es durch ein rechtes Urteil widerlegen.",
+      "wrong": [
+        "Das Urteil soll schon vorher feststehen.",
+        "Er will die Richter beleidigen."
+      ],
+      "explanation": "Er nennt das Vorurteil, damit die Richter es durch ihr Urteil entkräften (infamiae communi succurrere).",
+      "hint": "Frage dich, wer das Vorurteil am einfachsten widerlegen kann: die Richter, die jetzt das Urteil sprechen."
+    },
+    "takeaway": "Ein Vorurteil nennt man, um es zu entkräften. Prüfe bei jedem Satz einer Anklage, wessen Meinung er wiedergibt.",
+    "practice": [
+      {
+        "prompt": "Welches Wort kennzeichnet den gedanklichen Zusatz „mag er auch schuldig sein“? Nenne das lateinische Wort.",
+        "answers": [
+          "quamvis"
+        ],
+        "hint": "Es steht direkt vor sit nocens.",
+        "feedback": "quamvis sit nocens: obwohl er schuldig ist."
+      },
+      {
+        "prompt": "Welches Verb im ersten Satz bedeutet „sich verbreiten“? Nenne die lateinische Form.",
+        "answers": [
+          "percrebruit"
+        ],
+        "hint": "Es steht nach omnium sermone und endet auf -uit.",
+        "feedback": "percrebruit = es hat sich verbreitet (Perfekt)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den zweiten Auszug (nihil esse … possit). Markiere in deiner Fassung die zwei parallelen Glieder.",
+        "model": "Es gebe nichts so Heiliges, das nicht verletzt werden könne, nichts so Festes, das nicht mit Geld erobert werden könne. Parallele Glieder: nihil tam sanctum quod non violari – nihil tam munitum quod non expugnari pecunia possit.",
+        "criteria": [
+          "Indirekte Rede mit Konjunktiv im Deutschen.",
+          "Beide nihil-Glieder vollständig.",
+          "munitum sinngemäß übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche zwei Fassungen des zweiten Auszugs: A „Nichts ist so heilig, dass es nicht verletzt würde, nichts so fest, dass es nicht mit Geld erobert werden könnte.“ B „Alles ist käuflich.“ Beurteile beide nach Wortwahl und Satzbau. Welche eignet sich als Übersetzung, welche als Zusammenfassung?",
+        "model": "A gibt den Satzbau mit den beiden nihil-Sätzen und den Relativsätzen wieder und erhält die eindringliche Wiederholung. B ist eine Zusammenfassung: kurz und klar, aber ohne die Steigerung von sanctum zu munitum und ohne den Eindruck wörtlicher Rede. Für eine Übersetzung passt A, für eine Inhaltsangabe B.",
+        "criteria": [
+          "Wortwahl und Satzbau an beiden Fassungen geprüft.",
+          "Lateinische Formulierungen als Beleg.",
+          "Urteil mit Verwendungszweck begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze den Zusatz.",
+          "before": "quamvis sit nocens",
+          "after": "",
+          "options": [
+            "obwohl er schuldig ist",
+            "weil er unschuldig ist",
+            "damit er schuldig bleibt"
+          ],
+          "answer": "obwohl er schuldig ist",
+          "explanation": "quamvis mit Konjunktiv ordnet den Gedanken unter: Schuld allein führt nicht zur Verurteilung."
+        },
+        {
+          "label": "Erkenne das Stilmittel.",
+          "before": "nihil esse tam sanctum … nihil tam munitum",
+          "after": "",
+          "options": [
+            "Parallelismus",
+            "Rhetorische Frage",
+            "Chiasmus"
+          ],
+          "answer": "Parallelismus",
+          "explanation": "Zwei gleich gebaute Sätze mit nichts so … und nichts so …"
+        },
+        {
+          "label": "Ordne die Rede zu.",
+          "before": "nihil esse tam sanctum …",
+          "after": "",
+          "options": [
+            "Wiedergabe der Ansicht des Verres",
+            "Zitat der sizilischen Gesandten",
+            "Beschluss des Senats"
+          ],
+          "answer": "Wiedergabe der Ansicht des Verres",
+          "explanation": "Die Infinitive stehen in der indirekten Rede nach dictitat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-archia",
+    "stage": "rede",
+    "title": "Dichtung als Erholung",
+    "skill": "Ciceros Lob der Dichtung übersetzen und humanitas als Wertbegriff erklären",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-05",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Der Dichter Aulus Licinius Archias wird 62 v. Chr. angeklagt, zu Unrecht das römische Bürgerrecht zu besitzen. Cicero, den Archias in die Studien eingeführt hat, verteidigt ihn. Im zweiten Absatz begründet er, warum er sich ohne Scheu auch über die Dichtung äußert: Alle Künste, die zur humanitas gehören, sind durch ein gemeinsames Band verbunden (commune vinculum) und hängen wie durch eine Verwandtschaft (cognatio) miteinander zusammen.",
+      "humanitas meint hier die durch Bildung gewonnene menschliche Gesinnung. quae ad humanitatem pertinent heißt „die zur humanitas gehören“; pertinere ad regiert den Akkusativ. quoddam commune vinculum ist „ein gewisses gemeinsames Band“, quasi cognatione quadam „gleichsam durch eine Art Verwandtschaft“: Der Ablativ nennt die begleitende Umstandsart.",
+      "Im zwölften Absatz sagt Cicero, warum er die Dichtung liebt. Auf die Frage, warum er sich so sehr für Archias begeistere, antwortet er: Quia suppeditat nobis ubi …, „Weil er uns einen Ort bietet, an dem …“. Dort kann sich sein Geist (animus) vom Lärm des Forums (forensi strepitu) erholen und können die Ohren, die vom Gezänk (convicio) ermüdet sind, zur Ruhe kommen. reficere heißt „wiederherstellen“, conquiescere „ruhen“."
+    ],
+    "material": "Etenim omnes artes, quae ad humanitatem pertinent, habent quoddam commune vinculum, et quasi cognatione quadam inter se continentur. […] Quia suppeditat nobis ubi et animus ex hoc forensi strepitu reficiatur, et aures convicio defessae conquiescant.",
+    "materialLabel": "Cicero, Pro Archia 2 und 12 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "arch",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zwei Aussagen über die Dichtung",
+      "caption": "Vergleiche das Band der Künste mit der Erholung vom Forum.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Verbindung",
+          "badge": "humanitas",
+          "detail": "Alle Künste hängen mit der humanitas zusammen.",
+          "latin": "commune vinculum"
+        },
+        {
+          "id": "part-2",
+          "label": "Gegenwelt",
+          "badge": "Forum",
+          "detail": "Der Lärm der Gerichte macht müde; die Dichtung bietet einen Ort der Erholung.",
+          "latin": "forensi strepitu"
+        },
+        {
+          "id": "part-3",
+          "label": "Wirkung",
+          "badge": "Erholung",
+          "detail": "Geist und Ohren kommen zur Ruhe: reficere und conquiescere.",
+          "latin": "reficiatur … conquiescant"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was verbindet nach Cicero alle Künste, die zur humanitas gehören?",
+      "answer": "ein gemeinsames Band wie eine Verwandtschaft",
+      "wrong": [
+        "der Wettkampf um die Gunst des Publikums",
+        "das Gesetz der Zwölftafeln"
+      ],
+      "explanation": "quoddam commune vinculum und quasi cognatione quadam beschreiben die enge Verbindung.",
+      "hint": "Suche im ersten Auszug zwei Bilder: vinculum und cognatio."
+    },
+    "takeaway": "humanitas verbindet Bildung und menschliche Haltung. Wer sie erklärt, benennt das Band zwischen den Künsten.",
+    "practice": [
+      {
+        "prompt": "Welches Wort bezeichnet im zweiten Auszug den Lärm des Forums? Gib das lateinische Wort an.",
+        "answers": [
+          "strepitu",
+          "strepitus"
+        ],
+        "hint": "Es folgt auf forensi und bedeutet „Lärm, Getöse“.",
+        "feedback": "forensi strepitu: im Getöse des Forums."
+      },
+      {
+        "prompt": "Welchen Kasus regiert ad in ad humanitatem pertinent? Nenne den deutschen Namen.",
+        "answers": [
+          "Akkusativ"
+        ],
+        "hint": "ad mit Akkusativ nennt die Richtung, auf die sich etwas bezieht.",
+        "feedback": "ad regiert den Akkusativ: ad humanitatem pertinent."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den ersten Auszug. Wähle für humanitas eine deutsche Formulierung und begründe sie.",
+        "model": "Denn alle Künste, die zur humanitas gehören, haben ein gewisses gemeinsames Band und hängen gleichsam durch eine Art Verwandtschaft miteinander zusammen. Ich übersetze humanitas mit „Bildung und menschliche Gesinnung“, weil Cicero die Künste meint, die den Menschen bilden.",
+        "criteria": [
+          "pertinere ad richtig wiedergegeben.",
+          "Zwei Bilder (vinculum, cognatio) übersetzt.",
+          "Wortwahl für humanitas begründet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Cicero vergleicht die Künste mit einer Verwandtschaft. Prüfe den Vergleich: Was leistet er, wo hinkt er? Nimm anschließend Stellung: Brauchen Menschen, die viel arbeiten, eine solche Gegenwelt zur Erholung?",
+        "model": "Der Vergleich zeigt, dass Künste nicht nebeneinanderstehen, sondern einander brauchen: Wer Dichtung versteht, lernt auch für die Rede. Er hinkt, weil Künste auch um Geld und Aufmerksamkeit konkurrieren können. Ja, eine Gegenwelt hilft: Cicero sucht nach der Arbeit am Forum Erholung bei der Dichtung, um danach wieder klar denken zu können.",
+        "criteria": [
+          "Leistung und Grenze des Vergleichs erklärt.",
+          "Eigene Stellung mit Begründung.",
+          "Bezug zum lateinischen Text (forensi strepitu)."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Verbindung.",
+          "before": "commune vinculum",
+          "after": "",
+          "options": [
+            "gemeinsames Band",
+            "gemeinsame Krankheit",
+            "öffentliche Strafe"
+          ],
+          "answer": "gemeinsames Band",
+          "explanation": "vinculum ist das Band, das zusammenhält."
+        },
+        {
+          "label": "Bestimme die Wendung.",
+          "before": "ad humanitatem pertinent",
+          "after": "",
+          "options": [
+            "zur humanitas gehören",
+            "die humanitas meiden",
+            "über humanitas streiten"
+          ],
+          "answer": "zur humanitas gehören",
+          "explanation": "pertinere ad heißt „sich beziehen auf, gehören zu“."
+        },
+        {
+          "label": "Deute die Wirkung.",
+          "before": "reficiatur … conquiescant",
+          "after": "",
+          "options": [
+            "Erholung und Ruhe",
+            "Anklage und Strafe",
+            "Wettkampf und Sieg"
+          ],
+          "answer": "Erholung und Ruhe",
+          "explanation": "reficere und conquiescere beschreiben, wie der Geist wieder Kräfte sammelt."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-ligario",
+    "stage": "rede",
+    "title": "Um Gnade vor dem Diktator",
+    "skill": "Den Aufbau einer Verteidigung vor Caesar erkennen und misericordia als Wert erklären",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-05",
+      "L10-06",
+      "L10-08",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Im Jahr 46 v. Chr. steht Quintus Ligarius vor Caesar. Er hatte in Afrika auf der Seite von Caesars Gegnern gekämpft. Der Ankläger Quintus Tubero ist ein Verwandter Ciceros. Cicero kann die Tat nicht bestreiten; er bittet um Begnadigung. Der Richter ist zugleich der Sieger im Bürgerkrieg: Die Rede wendet sich an einen einzelnen Mann mit unbeschränkter Macht.",
+      "Adhuc … omni culpa vacat heißt „Bis hierhin ist Ligarius frei von jeder Schuld“. vacare regiert den Ablativ. Cicero nimmt den Lebenslauf in Zeitabschnitte: die Abreise aus Rom ohne jeden Verdacht auf Krieg, der Einsatz als Gesandter (legatus) in einer friedlichen Provinz. non modo … sed ne … quidem steigert die Verneinung: nicht einmal der geringste Verdacht.",
+      "Am Ende preist Cicero Caesars Eigenschaften: bonitas (Güte) ist das Volkliebste, misericordia (Barmherzigkeit) unter seinen vielen Tugenden die bewundernswerteste und willkommenste. tam … quam bildet den Vergleich: „so … wie“. Cicero macht aus der Bitte an den Diktator ein Lob, das diesem bleibt, wenn er begnadigt: Die Sprache bietet Caesar die Rolle des milden Herrschers an."
+    ],
+    "material": "Adhuc, C. Caesar, Q. Ligarius omni culpa vacat. Domo est egressus non modo nullum ad bellum, sed ne ad minimam quidem suspicionem belli; legatus in pace profectus in provincia pacatissima ita se gessit ut ei pacem expediret. […] Nihil est tam populare quam bonitas, nulla de virtutibus tuis plurimis nec admirabilior nec gratior misericordia est.",
+    "materialLabel": "Cicero, Pro Ligario 4 und 37 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "lig",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Drei Schritte der Verteidigung",
+      "caption": "Vom Freispruch der Vergangenheit zum Lob des Richters.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Bilanz",
+          "badge": "Adhuc",
+          "detail": "Bis zur entscheidenden Zeit ist nichts vorzuwerfen.",
+          "latin": "omni culpa vacat"
+        },
+        {
+          "id": "part-2",
+          "label": "Lebensabschnitte",
+          "badge": "tempora",
+          "detail": "Abreise und Gesandtenzeit sind ohne Kriegsverdacht.",
+          "latin": "non modo … sed ne … quidem"
+        },
+        {
+          "id": "part-3",
+          "label": "Lob des Richters",
+          "badge": "misericordia",
+          "detail": "Caesars Barmherzigkeit wird als höchste Tugend gerühmt.",
+          "latin": "Nihil est tam populare quam bonitas"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "An wen richtet sich das Lob am Ende der Rede?",
+      "answer": "An Caesar als Richter, der begnadigen soll.",
+      "wrong": [
+        "An den Ankläger Tubero.",
+        "An eine Richterbank des Senats."
+      ],
+      "explanation": "De virtutibus tuis spricht Cicero Caesar direkt an; misericordia ist die Eigenschaft, die den Angeklagten retten soll.",
+      "hint": "tuis zeigt: Cicero spricht jemanden direkt an. Wer entscheidet in diesem Prozess?"
+    },
+    "takeaway": "Wer um Gnade bittet, beweist keine Unschuld, sondern bietet dem Mächtigen eine Rolle an: die des Milden.",
+    "practice": [
+      {
+        "prompt": "Welchen Kasus regiert vacare in omni culpa vacat? Nenne den deutschen Namen.",
+        "answers": [
+          "Ablativ"
+        ],
+        "hint": "omni und culpa enden so, wie der Ablativ Singular der o- und der a-Deklination endet.",
+        "feedback": "vacare mit Ablativ: frei sein von."
+      },
+      {
+        "prompt": "Übersetze non modo … sed ne … quidem mit einem Satz.",
+        "answers": [
+          "nicht nur … sondern nicht einmal",
+          "nicht nur … sondern auch nicht",
+          "nicht nur … sondern selbst nicht"
+        ],
+        "hint": "ne … quidem hebt das Verneinte besonders hervor: nicht einmal.",
+        "feedback": "non modo … sed ne … quidem steigert: nicht einmal der geringste Verdacht."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den letzten Auszug (Nihil est … misericordia est). Achte auf den Vergleich.",
+        "model": "Nichts ist so volksfreundlich wie Güte, und keine deiner vielen Tugenden ist bewundernswerter und willkommener als die Barmherzigkeit.",
+        "criteria": [
+          "tam … quam als Vergleich wiedergegeben.",
+          "nulla de virtutibus tuis richtig bezogen.",
+          "Beide Steigerungsformen (admirabilior, gratior) erfasst."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Cicero redet Caesar nach dem Sieg ins Gewissen, statt ihn anzugreifen. Erörtere, ob das ein ehrenvoller oder ein unterwürfiger Weg ist. Beziehe den Satz über die misericordia ein und nenne eine heutige Situation, in der jemand Ähnliches versucht.",
+        "model": "Der Weg kann beides sein. Ehrenvoll ist er, weil Cicero für einen Besiegten eintritt und den Sieger an dessen eigene Tugend erinnert; unterwürfig wirkt er, weil er Caesar als alleinigen Herrn über Leben und Tod anerkennt. Der Satz über die misericordia macht die Gnade zur Sache Caesars selbst: Wer begnadigt, gewinnt Ansehen. Heute versucht Ähnliches, wer einen Lehrer oder Vorgesetzten bittet, einen Fehler als Ausnahme zu behandeln, statt nur um Strafmilderung zu flehen.",
+        "criteria": [
+          "Beide Seiten abgewogen.",
+          "misericordia als Angebot an Caesar erklärt.",
+          "Heutiges Beispiel mit Parallele."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Bilanz.",
+          "before": "omni culpa vacat",
+          "after": "",
+          "options": [
+            "frei von jeder Schuld",
+            "voller Schuld",
+            "schuldig am Krieg"
+          ],
+          "answer": "frei von jeder Schuld",
+          "explanation": "vacare heißt hier „frei sein“."
+        },
+        {
+          "label": "Erkenne die Steigerung.",
+          "before": "non modo … sed ne … quidem",
+          "after": "",
+          "options": [
+            "nicht nur … sondern nicht einmal",
+            "sowohl … als auch",
+            "weder … noch"
+          ],
+          "answer": "nicht nur … sondern nicht einmal",
+          "explanation": "ne … quidem verneint und hebt zugleich hervor."
+        },
+        {
+          "label": "Bestimme den Vergleich.",
+          "before": "Nihil est tam populare quam bonitas",
+          "after": "",
+          "options": [
+            "Nichts ist so volksfreundlich wie Güte.",
+            "Güte ist das Volkliebste nicht.",
+            "Alles ist volksfreundlicher als Güte."
+          ],
+          "answer": "Nichts ist so volksfreundlich wie Güte.",
+          "explanation": "tam … quam vergleicht: so … wie."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-peroratio",
+    "stage": "rede",
+    "title": "Tränen am Schluss",
+    "skill": "Die Schlusspartie der Pro Milone übersetzen und für den Vortrag vorbereiten",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-08",
+      "L10-09",
+      "L10-10"
+    ],
+    "paragraphs": [
+      "Am Ende der Rede denkt Cicero an Milos Verbannung. Milo wird Rom verlassen und irgendwo im Ausland leben. O terram illam beatam: Der Ausruf (Exclamatio) preist das Land, das diesen Mann aufnimmt (exceperit), als glücklich (beatam). Der Konjunktiv exceperit steht in einem Relativsatz, der das Land kennzeichnet: ein Land, das einen solchen Mann aufnehmen würde.",
+      "Drei Wörter bewerten dasselbe Land: beatam (glücklich), ingratam (undankbar), miseram (elend). hanc … si eiecerit; miseram, si amiserit: Wenn Milo ausgestoßen (eiicere) oder verloren wird (amittere), wird Rom undankbar und elend. Dass ein Land wie eine Person angeredet und bewertet wird, macht die Stelle zur Apostrophe.",
+      "Sed finis sit beendet die Rede: neque enim prae lacrimis iam loqui possum, „denn ich kann vor Tränen schon nicht mehr sprechen“. Cicero zeigt seine Rührung und bricht zugleich ab: et hic se lacrimis defendi vetat, „und dieser hier verbietet, sich durch Tränen zu verteidigen“ – Milo selbst will nicht bemitleidet werden. Für den Vortrag: Sprich die drei Wertungen getrennt, mit Pause nach jedem Doppelpunkt und Ausrufezeichen, und brich den letzten Satz hörbar ab."
+    ],
+    "material": "O terram illam beatam, quae hunc virum exceperit: hanc ingratam, si eiecerit; miseram, si amiserit! Sed finis sit: neque enim prae lacrimis iam loqui possum, et hic se lacrimis defendi vetat.",
+    "materialLabel": "Cicero, Pro Milone 105 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "milo",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Ein Land, drei Wertungen",
+      "caption": "Öffne Ausruf, Bedingung und Abbruch.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ausruf",
+          "badge": "Exclamatio",
+          "detail": "Das Land, das Milo aufnimmt, wird glücklich gepriesen.",
+          "latin": "O terram illam beatam"
+        },
+        {
+          "id": "part-2",
+          "label": "Bedingung",
+          "badge": "si … si",
+          "detail": "Zwei si-Sätze nennen die Folgen der Verbannung.",
+          "latin": "hanc ingratam, si eiecerit"
+        },
+        {
+          "id": "part-3",
+          "label": "Abbruch",
+          "badge": "lacrimae",
+          "detail": "Der Redner kann vor Rührung nicht weiterreden.",
+          "latin": "prae lacrimis iam loqui possum"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welches Stilmittel ist „O terram illam beatam“?",
+      "answer": "Ausruf (Exclamatio) mit Apostrophe",
+      "wrong": [
+        "eine rhetorische Frage",
+        "ein Vergleich mit tamquam"
+      ],
+      "explanation": "O leitet den Ausruf ein; ein Land wird angeredet, als könnte es handeln.",
+      "hint": "Achte auf das O am Anfang und darauf, dass ein Land wie eine Person behandelt wird."
+    },
+    "takeaway": "Ein Schluss wirkt durch Kürze und Rührung. Bereite den letzten Satz langsamer vor als den Rest.",
+    "practice": [
+      {
+        "prompt": "Bestimme den Modus von exceperit.",
+        "answers": [
+          "Konjunktiv",
+          "Konjunktiv Perfekt",
+          "Perfekt Konjunktiv"
+        ],
+        "hint": "Der Relativsatz beschreibt eine Eigenschaft des Landes; im Lateinischen steht dafür der Konjunktiv.",
+        "feedback": "exceperit ist Konjunktiv Perfekt: Ein Relativsatz mit Konjunktiv kennzeichnet das Land als geeignet."
+      },
+      {
+        "prompt": "Welches Verb bedeutet „ausstoßen, vertreiben“? Nenne die Form im Text.",
+        "answers": [
+          "eiecerit",
+          "eiicere",
+          "eicere"
+        ],
+        "hint": "Es folgt auf si und beginnt mit ei.",
+        "feedback": "eiicere: hinauswerfen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Auszug. Teile deine Fassung in Ausruf, die beiden Bedingungen und den Abbruch.",
+        "model": "O glücklich das Land, das diesen Mann aufnimmt: dieses aber undankbar, wenn es ihn ausstößt, elend, wenn es ihn verliert! Es sei Schluss: Ich kann vor Tränen schon nicht mehr sprechen, und er selbst verbietet, sich durch Tränen zu verteidigen.",
+        "criteria": [
+          "Ausruf und Apostrophe wiedergegeben.",
+          "Zwei si-Sätze richtig zugeordnet.",
+          "finis sit und lacrimas sinnvoll übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Trage die Stelle dreimal laut vor: erst sachlich, dann mit steigender Rührung, schließlich mit hörbarem Abbruch. Notiere nach jedem Durchgang eine Beobachtung zu Tempo, Pausen oder Betonung von beatam, ingratam und miseram. Begründe, welche Fassung die Wirkung trifft, die Cicero plant.",
+        "model": "Sachlich klingt der Text wie ein Bericht; die Steigerung bleibt verborgen. Mit Rührung werden die drei Wertungen zu einem Höhepunkt, und die Pause nach miseram macht die Trauer spürbar. Beim Abbruch wirkt es, als versagte dem Redner die Stimme. Cicero plant genau das: Der Abbruch soll die Tränen zeigen und zugleich Milos Haltung respektieren. Am besten gelingt die dritte Fassung.",
+        "criteria": [
+          "Drei Durchgänge mit Notizen.",
+          "Mindestens zwei Beobachtungen zur Vortragstechnik.",
+          "Begründetes Urteil mit Bezug zu lacrimis."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Wertung.",
+          "before": "miseram, si amiserit",
+          "after": "",
+          "options": [
+            "elend, wenn es ihn verliert",
+            "glücklich, wenn es ihn findet",
+            "dankbar, wenn er bleibt"
+          ],
+          "answer": "elend, wenn es ihn verliert",
+          "explanation": "amittere heißt hier „verlieren“; miseram ist das Prädikativ zu terram."
+        },
+        {
+          "label": "Wähle die Vortragstechnik.",
+          "before": "beatam … ingratam … miseram",
+          "after": "",
+          "options": [
+            "drei getrennte, betonte Wertungen",
+            "schnell und gleichgültig",
+            "flüsternd und undeutlich"
+          ],
+          "answer": "drei getrennte, betonte Wertungen",
+          "explanation": "Die Steigerung wird nur hörbar, wenn jede Wertung eigene Zeit bekommt."
+        },
+        {
+          "label": "Erkenne die Funktion.",
+          "before": "Sed finis sit",
+          "after": "",
+          "options": [
+            "Abbruch der Rede",
+            "Beginn des Sachberichts",
+            "Beweisführung"
+          ],
+          "answer": "Abbruch der Rede",
+          "explanation": "sit ist Konjunktiv: „es sei Schluss“."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-cicero-heute",
+    "stage": "rede",
+    "title": "Reden im 20. und 21. Jahrhundert",
+    "skill": "Ciceros Appell an die Richter mit modernen Reden vergleichen und Beeinflussung beurteilen",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-06",
+      "L10-07",
+      "L10-10",
+      "L10-11"
+    ],
+    "paragraphs": [
+      "Mitten in der Rede wendet sich Cicero direkt an die Richter: adeste animis, „seid geistig anwesend“. Er fordert sie auf, ihre Furcht abzulegen, und erinnert sie an ihre Macht zu richten (potestas iudicandi). Die Anapher si umquam … si umquam … und die Steigerung bis hoc profecto tempore machen aus einer Bitte einen Appell: Jetzt könnt ihr entscheiden.",
+      "utrum … an leitet eine Doppelfrage ein: ob wir, Cicero und die Seinen, immer unglücklich trauern wollen (semper miseri lugeamus) oder uns endlich erholen (recreemur). Die Gegenüberstellung lugeamus – recreemur ist eine Antithese; semper steht zweimal und verstärkt den Eindruck. fidem, virtutem, sapientiamque ist ein Trikolon: Drei Eigenschaften der Richter sollen die Entscheidung tragen.",
+      "1963 ruft John F. Kennedy in West-Berlin „Ich bin ein Berliner“ und stellt diesen Satz bewusst neben die antike Formel civis Romanus sum: damals der stolzeste Anspruch, heute der Stolz auf die Freiheit. 2009 rechtfertigt Barack Obama in seiner Antrittsrede die Kraft Amerikas mit einer Anapher: For us, they … („Für uns haben sie …“) nennt dreimal die Taten früherer Generationen. Beide Reden arbeiten mit Wiederholung, direkter Ansprache und einem klaren Wir. Wie Cicero bieten sie dem Publikum eine Entscheidung an – und wie dort kann die Begeisterung von der Prüfung der Argumente ablenken."
+    ],
+    "material": "Quam ob rem adeste animis, iudices, et timorem si quem habetis deponite. Nam si umquam de bonis et fortibus viris, si umquam de bene meritis civibus potestas iudicandi fuit, […] hoc profecto tempore eam potestatem omnem vos habetis, ut statuatis utrum nos, qui semper vestrae auctoritati dediti fuimus, semper miseri lugeamus, an, diu vexati a perditissimis civibus, aliquando per vos ac per vestram fidem, virtutem, sapientiamque recreemur.",
+    "materialLabel": "Cicero, Pro Milone 4 · Original (gekürzt)",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "John F. Kennedy, Berlin, 26. Juni 1963 · Auszug (Wikisource)",
+      "language": "en",
+      "text": "Two thousand years ago, the proudest boast was \"civis Romanus sum.\" Today, in the world of freedom, the proudest boast is \"Ich bin ein Berliner.\""
+    },
+    "sourceIds": [
+      "milo",
+      "jfk",
+      "obama",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Reden, ein Mittel",
+      "caption": "Vergleiche die wiederkehrende Wendung bei Cicero, Kennedy und Obama.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Cicero 52 v. Chr.",
+          "badge": "Anapher",
+          "detail": "Dreimal dieselbe Einleitung steigert den Appell an die Richter.",
+          "latin": "si umquam … si umquam … si denique umquam"
+        },
+        {
+          "id": "part-2",
+          "label": "Kennedy 1963",
+          "badge": "Gegenüberstellung",
+          "detail": "Zwei Sätze mit gleichem Bau stellen römischen und Berliner Stolz nebeneinander."
+        },
+        {
+          "id": "part-3",
+          "label": "Obama 2009",
+          "badge": "Anapher",
+          "detail": "„For us, they …“ und „we will …“ reihen Taten und Versprechen aneinander."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wozu dient die Anapher si umquam in Ciceros Appell?",
+      "answer": "Sie steigert die Bedeutung des Augenblicks: Jetzt können die Richter Tugend belohnen.",
+      "wrong": [
+        "Sie verneint, dass es je gute Bürger gab.",
+        "Sie kündigt einen neuen Beweis an."
+      ],
+      "explanation": "Jedes si umquam fügt eine Bedingung hinzu; hoc profecto tempore sammelt sie zum entscheidenden Zeitpunkt.",
+      "hint": "Lies, was auf das letzte si umquam folgt: hoc profecto tempore."
+    },
+    "takeaway": "Wiederholung und direkte Anrede tragen jede Epoche. Prüfe bei jeder Rede, ob die Begeisterung Argumente ersetzt.",
+    "practice": [
+      {
+        "prompt": "Welches Wort leitet die Doppelfrage utrum … ein? Nenne das zweite Frageglied.",
+        "answers": [
+          "an"
+        ],
+        "hint": "Es steht vor diu vexati.",
+        "feedback": "utrum … an: ob … oder."
+      },
+      {
+        "prompt": "Bestimme Person, Numerus und Tempus von recreemur.",
+        "answers": [
+          "1. Person Plural Präsens Konjunktiv",
+          "1. Person Plural, Präsens, Konjunktiv",
+          "erste Person Plural Präsens Konjunktiv",
+          "1. Person Plural Konjunktiv Präsens"
+        ],
+        "hint": "Die Endung -emur zeigt 1. Person Plural Konjunktiv Präsens.",
+        "feedback": "recreemur: wir mögen uns erholen (Konjunktiv Präsens)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze von utrum bis recreemur. Gib die Antithese lugeamus – recreemur im Deutschen deutlich wieder.",
+        "model": "ob wir, die wir uns immer eurer Autorität verpflichtet wussten, immer unglücklich trauern wollen oder uns, lange von den verdorbensten Bürgern bedrängt, endlich durch euch und durch eure Treue, Tugend und Weisheit erholen wollen.",
+        "criteria": [
+          "Doppelfrage mit utrum … an erkannt.",
+          "semper und diu vexati sinnvoll eingeordnet.",
+          "Trikolon vollständig wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wähle Kennedy 1963 oder Obama 2009 und vergleiche die Rede mit Ciceros Appell nach Inhalt, Aufbau und Zielsetzung. Erörtere danach: Welche sprachlichen Mittel können Zuhörer beeindrucken, und wo wird Beeindrucken zu Manipulation?",
+        "model": "Kennedy stellt 1963 wie Cicero eine Entscheidung dar: früher der Stolz auf das römische Bürgerrecht, jetzt der Stolz, ein Berliner zu sein. Aufbau und Ziel sind anders: Cicero wendet sich an Richter in einem Prozess, Kennedy an eine Menge auf einem Platz; beide aber reden ihre Zuhörer direkt an und stiften ein Wir. Beeindrucken entsteht durch Wiederholung und Gegenüberstellung. Zur Manipulation wird es, wenn die Begeisterung die Prüfung der Gründe ersetzt: Bei Cicero bleibt offen, ob Milos Tat rechtens war.",
+        "criteria": [
+          "Inhalt, Aufbau und Zielsetzung der gewählten Rede erfasst.",
+          "Gemeinsame Mittel mit lateinischem Beleg.",
+          "Grenze zwischen Beeindrucken und Manipulation begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Aufforderung.",
+          "before": "adeste animis",
+          "after": "",
+          "options": [
+            "seid geistig anwesend",
+            "geht nach Hause",
+            "hört nicht zu"
+          ],
+          "answer": "seid geistig anwesend",
+          "explanation": "adesse animis: mit dem Geist da sein."
+        },
+        {
+          "label": "Erkenne das Stilmittel der Wiederholung.",
+          "before": "si umquam … si umquam … si denique umquam",
+          "after": "",
+          "options": [
+            "Anapher",
+            "Chiasmus",
+            "Ellipse"
+          ],
+          "answer": "Anapher",
+          "explanation": "Gleiche Wörter am Satzanfang: Anapher."
+        },
+        {
+          "label": "Ordne das Trikolon zu.",
+          "before": "fidem, virtutem, sapientiamque",
+          "after": "",
+          "options": [
+            "drei Eigenschaften der Richter",
+            "drei Namen von Milos Gegnern",
+            "drei Forderungen an Milo"
+          ],
+          "answer": "drei Eigenschaften der Richter",
+          "explanation": "per vestram fidem, virtutem, sapientiam: durch eure Treue, Tugend und Weisheit."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-sammlung",
+    "stage": "rede",
+    "title": "Ein Buch aus Briefen",
+    "skill": "Plinius' Vorwort lesen und Merkmale des Briefes als literarischer Form finden",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-04",
+      "L10-12",
+      "L10-15",
+      "L10-16"
+    ],
+    "paragraphs": [
+      "Plinius der Jüngere wurde 61 oder 62 n. Chr. in Comum am Comer See geboren. Sein Onkel, der Naturforscher Plinius der Ältere, ist sein Förderer; bei dessen Tod im Vesuvausbruch des Jahres 79 verliert er ihn. In Rom durchläuft Plinius die Ämterlaufbahn, wird 100 n. Chr. Konsul und bricht um 110 als kaiserlicher Statthalter in die Provinz Bithynia am Schwarzen Meer auf.",
+      "Der Brief 1,1 öffnet die Sammlung: Septicius Clarus hat Plinius wiederholt gebeten, die sorgfältiger geschriebenen Briefe zu sammeln und zu veröffentlichen (publicare). Plinius erklärt seine Ordnung: non servato temporis ordine, ohne die zeitliche Reihenfolge zu wahren – denn er schreibe keine Geschichte (neque enim historiam componebam). Der Ablativus absolutus servato ordine beschreibt, auf welche Weise gesammelt wurde.",
+      "Damit sagt Plinius etwas Grundsätzliches: Die Briefe sind keine Geschichtsschreibung, sondern eine Sammlung lesenswerter Einzelstücke, geordnet, wie sie ihm in die Hände kamen (ut quaeque in manus venerat). Viele Briefe tragen literarische Züge: eine Pointe, ein Zitat, eine Anekdote. Vale schließt wie in einem Alltagsbrief. Die Grenze zwischen echtem Brief und Literatur ist fließend: Der veröffentlichte Brief ist für viele Leser geschrieben."
+    ],
+    "material": "C. PLINIUS SEPTICIO SUO S.\n\nFrequenter hortatus es, ut epistulas, si quas paulo curatius scripsissem, colligerem publicaremque. Collegi non servato temporis ordine — neque enim historiam componebam —, sed ut quaeque in manus venerat. Superest ut nec te consilii nec me paeniteat obsequii. Ita enim fiet, ut eas quae adhuc neglectae iacent requiram et si quas addidero non supprimam. Vale.",
+    "materialLabel": "Plinius d. J., Epistulae 1,1 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Vom Schreiben zum Buch",
+      "caption": "Drei Entscheidungen machen aus Briefen eine Sammlung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Anstoß",
+          "badge": "Freund",
+          "detail": "Septicius hat Plinius wiederholt gedrängt.",
+          "latin": "Frequenter hortatus es"
+        },
+        {
+          "id": "part-2",
+          "label": "Ordnung",
+          "badge": "ohne Chronologie",
+          "detail": "Die Briefe folgen nicht der Zeit, sondern dem Zufall der Ablage.",
+          "latin": "non servato temporis ordine"
+        },
+        {
+          "id": "part-3",
+          "label": "Nutzung",
+          "badge": "Literatur",
+          "detail": "Plinius schreibt bewusst keine Geschichte, sondern gibt lesbare Briefe heraus.",
+          "latin": "neque enim historiam componebam"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum ordnet Plinius die Briefe nicht nach der Zeit?",
+      "answer": "Weil er keine Geschichte schreiben will, sondern eine Sammlung vorlegt.",
+      "wrong": [
+        "Weil er die Jahreszahlen vergessen hat.",
+        "Weil alle Briefe am selben Tag entstehen."
+      ],
+      "explanation": "non servato temporis ordine begründet er mit neque enim historiam componebam.",
+      "hint": "Lies den Gedankenstrich: Der Einschub nennt den Grund."
+    },
+    "takeaway": "Ein veröffentlichter Brief ist beides: Dokument und Literatur. Prüfe immer, für wen er geschrieben ist.",
+    "practice": [
+      {
+        "prompt": "Bestimme Tempus und Diathese von hortatus es.",
+        "answers": [
+          "Perfekt Passiv",
+          "Perfekt, Passiv",
+          "Perfekt Indikativ Passiv"
+        ],
+        "hint": "hortor ist ein Deponens: Die Form sieht passiv aus, bedeutet aber aktiv.",
+        "feedback": "hortatus es: du hast gedrängt (Perfekt von hortor, einem Deponens)."
+      },
+      {
+        "prompt": "Wie lautet das Schlusswort des Briefes? Nenne das lateinische Wort.",
+        "answers": [
+          "Vale"
+        ],
+        "hint": "Es steht allein am Ende.",
+        "feedback": "Vale: leb wohl."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Brief von Frequenter bis componebam.",
+        "model": "Du hast mich oft ermahnt, die Briefe, soweit ich einige sorgfältiger geschrieben hatte, zu sammeln und zu veröffentlichen. Ich habe sie gesammelt, ohne die zeitliche Reihenfolge einzuhalten – denn ich schrieb keine Geschichte –, sondern so, wie ein jeder mir in die Hände kam.",
+        "criteria": [
+          "ut mit Konjunktiv als Aufforderung wiedergegeben.",
+          "Ablativus absolutus aufgelöst.",
+          "enim-Begründung erkannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plinius gibt zu, dass er eine Auswahl trifft: Nur was paulo curatius geschrieben ist, kommt in die Sammlung. Vergleiche das mit einem heutigen öffentlichen Profil oder Blog: Was wählen Menschen dort aus, was fehlt? Erörtere, ob das Täuschung oder Gestaltung ist, und nenne ein Kriterium, mit dem Leser beides unterscheiden können.",
+        "model": "Auch heute wählen Menschen für ein Profil oder einen Blog aus, was sie zeigen: gelungene Texte, nicht jede Alltagsnotiz. Bei Plinius ist das offene Gestaltung, weil er die Auswahl im Vorwort benennt. Täuschung wäre es, wenn die Auswahl als vollständige Wahrheit erschiene. Kriterium für Leser: Prüfe, ob der Autor seine Auswahl selbst erklärt, wie Plinius mit non servato temporis ordine.",
+        "criteria": [
+          "Auswahl bei Plinius richtig beschrieben.",
+          "Vergleich mit heutiger Öffentlichkeit.",
+          "Kriterium zur Unterscheidung genannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Aufforderung.",
+          "before": "colligerem publicaremque",
+          "after": "",
+          "options": [
+            "sammeln und veröffentlichen",
+            "verstecken und vergessen",
+            "abschreiben und verbrennen"
+          ],
+          "answer": "sammeln und veröffentlichen",
+          "explanation": "colligere und publicare stehen im Konjunktiv Imperfekt nach ut."
+        },
+        {
+          "label": "Bestimme die Konstruktion.",
+          "before": "non servato temporis ordine",
+          "after": "",
+          "options": [
+            "Ablativus absolutus",
+            "Akkusativ mit Infinitiv",
+            "Gerundivum"
+          ],
+          "answer": "Ablativus absolutus",
+          "explanation": "Partizip und Substantiv stehen im Ablativ: ohne Wahrung der zeitlichen Reihenfolge."
+        },
+        {
+          "label": "Erkenne die Funktion.",
+          "before": "neque enim historiam componebam",
+          "after": "",
+          "options": [
+            "Begründung für die Reihenfolge",
+            "Ankündigung eines Geschichtswerks",
+            "Aufforderung an Septicius"
+          ],
+          "answer": "Begründung für die Reihenfolge",
+          "explanation": "enim begründet den vorangehenden Gedanken."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-comum",
+    "stage": "rede",
+    "title": "Plinius, der Mann aus Comum",
+    "skill": "Plinius' Herkunft und Lebensstationen aus einem Brief erschließen",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-04",
+      "L10-12",
+      "L10-13"
+    ],
+    "paragraphs": [
+      "Plinius schreibt diesen Brief an den Historiker Tacitus, der in Rom von zahlreichen Schülern umgeben ist. Er berichtet von einem Besuch in seiner Vaterstadt: Ein Knabe im Praetextat, also im Alter vor der Männerkleidung, besucht die Schule in Mediolanum, dem heutigen Mailand, weil es in Comum keine Lehrer gibt (nullos hic praeceptores habemus). hic meint Comum.",
+      "Der Brief zeigt Plinius als Förderer seiner Heimatstadt: Er bietet an, ein Drittel der Kosten für gemeinsame Lehrer zu tragen, und bittet Tacitus, geeignete Männer in Rom zu finden. Eine Schule in der Heimatstadt zu stiften, war eine Form der Ehrerbietung gegenüber der Vaterstadt (patria), wie sie reiche Römer ihrer Herkunftstadt erwiesen. In der Kaiserzeit trugen solche Stiftungen das Bürgertum der Städte mit.",
+      "Zu Plinius' Lebensweg: Er wird in Comum geboren, redet als Anwalt in Rom, ist unter Domitian und Trajan Senator, wird 100 Konsul und verwaltet ab etwa 110 als Statthalter die Provinz Bithynia. Das zehnte Briefbuch sammelt seinen amtlichen Schriftwechsel mit Kaiser Trajan. Die Karte zeigt die drei Stationen im Schema."
+    ],
+    "material": "Proxime cum in patria mea fui, venit ad me salutandum municipis mei filius praetextatus. Huic ego «Studes?» inquam. Respondit: «Etiam.» «Ubi?» «Mediolani.» «Cur non hic?» Et pater eius […] «Quia nullos hic praeceptores habemus.» Quare nullos? Nam vehementer intererat vestra, qui patres estis, […] liberos vestros hic potissimum discere.",
+    "materialLabel": "Plinius d. J., Epistulae 4,13 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Drei Stationen des Plinius",
+      "caption": "Das Schema zeigt ungefähre Lagebeziehungen, keine Entfernungen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Comum",
+          "badge": "Geburtsstadt",
+          "detail": "Geboren und fördernd: Plinius setzt sich für die Schule seiner Vaterstadt am Comer See ein.",
+          "latin": "in patria mea"
+        },
+        {
+          "id": "part-2",
+          "label": "Roma",
+          "badge": "Karriere",
+          "detail": "In Rom studiert Plinius, hält Gerichtsreden und steigt bis zum Konsul auf."
+        },
+        {
+          "id": "part-3",
+          "label": "Bithynia",
+          "badge": "Statthalter",
+          "detail": "Als kaiserlicher Statthalter verwaltet er die Provinz am Schwarzen Meer und fragt Trajan um Rat."
+        }
+      ],
+      "geography": {
+        "shape": "italia",
+        "water": "Mare Mediterranum",
+        "region": "Provinz Bithynia"
+      }
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum besucht der Junge die Schule in Mediolanum?",
+      "answer": "Weil es in Comum keine Lehrer gibt.",
+      "wrong": [
+        "Weil die Schule in Comum zu teuer ist.",
+        "Weil sein Vater in Mediolanum arbeitet."
+      ],
+      "explanation": "Der Vater sagt: Quia nullos hic praeceptores habemus.",
+      "hint": "Lies die Antwort des Vaters nach Cur non hic."
+    },
+    "takeaway": "Ein Brief kann vieles verraten: Herkunft, Ansehen und Sorge eines Menschen. Lies hinter jedem Brief den Lebenslauf.",
+    "practice": [
+      {
+        "prompt": "Wie heißt die Heimatstadt im Text? Nenne das lateinische Wort für „Vaterstadt“.",
+        "answers": [
+          "patria"
+        ],
+        "hint": "Es steht im ersten Satz nach in.",
+        "feedback": "in patria mea: in meiner Vaterstadt."
+      },
+      {
+        "prompt": "Bestimme den Kasus von Mediolani.",
+        "answers": [
+          "Lokativ",
+          "Locativ"
+        ],
+        "hint": "Es beantwortet die Frage Ubi? und ist der Name einer Stadt.",
+        "feedback": "Mediolani: in Mailand (Lokativ der o-Deklination)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Brief von Proxime bis habemus.",
+        "model": "Als ich neulich in meiner Vaterstadt war, kam der Sohn eines Mitbürgers, ein Knabe im Praetextat, um mich zu grüßen. Ich fragte ihn: „Lernst du?“ Er antwortete: „Ja.“ „Wo?“ „In Mailand.“ „Warum nicht hier?“ Und sein Vater […] : „Weil wir hier keine Lehrer haben.“",
+        "criteria": [
+          "praetextatus sinngemäß erklärt.",
+          "Dialogzeichen richtig wiedergegeben.",
+          "hic auf Comum bezogen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plinius will, dass die Kinder in der Heimat unter den Augen der Eltern lernen (sub oculis parentum). Erörtere, was für und was gegen eine Schule in der Heimatstadt spricht – damals und heute. Beziehe zwei lateinische Wörter des Briefs ein.",
+        "model": "Dafür spricht, dass Kinder nah bei der Familie lernen und die Heimatstadt davon profitiert; dagegen, dass kleine Städte oft keine Lehrer finden – so wie Comum: nullos hic praeceptores. Heute kommen Fachkräfte und Angebote hinzu, die eine kleine Stadt nicht bieten kann. Plinius' Vorschlag, Geld zusammenzulegen, zeigt, dass man den Nachteil durch gemeinsame Anstrengung ausgleichen kann.",
+        "criteria": [
+          "Pro und Contra benannt.",
+          "Zwei lateinische Wörter aus dem Brief.",
+          "Bezug zwischen antiker und heutiger Situation."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Frage.",
+          "before": "Cur non hic?",
+          "after": "",
+          "options": [
+            "Warum nicht hier?",
+            "Warum dort?",
+            "Wann nach Hause?"
+          ],
+          "answer": "Warum nicht hier?",
+          "explanation": "cur fragt nach dem Grund; hic meint Comum."
+        },
+        {
+          "label": "Bestimme die Aussage des Vaters.",
+          "before": "Quia nullos hic praeceptores habemus",
+          "after": "",
+          "options": [
+            "Es gibt hier keine Lehrer.",
+            "Die Lehrer hier sind zu streng.",
+            "Mein Sohn lernt hier genug."
+          ],
+          "answer": "Es gibt hier keine Lehrer.",
+          "explanation": "nullos praeceptores: keine Lehrer."
+        },
+        {
+          "label": "Ordne die Reaktion des Plinius ein.",
+          "before": "Quare nullos?",
+          "after": "",
+          "options": [
+            "eine Nachfrage, die die Bürger herausfordert",
+            "Zustimmung zur Entscheidung",
+            "eine Absage an die Schule"
+          ],
+          "answer": "eine Nachfrage, die die Bürger herausfordert",
+          "explanation": "Plinius fragt zurück und will die Väter zum Handeln bewegen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-calpurnia",
+    "stage": "rede",
+    "title": "Ein Brief an die ferne Frau",
+    "skill": "Einen Liebesbrief des Plinius lesen und mit heutiger Kommunikation vergleichen",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-05",
+      "L10-06",
+      "L10-12",
+      "L10-15",
+      "L10-47"
+    ],
+    "paragraphs": [
+      "Weil seine Frau Calpurnia kränklich ist, ist sie zur Erholung nach Kampanien gereist; Plinius konnte sie nicht begleiten. Jetzt sorgt er sich täglich um sie. absentiae … tum infirmitatis tuae ratio: „der Umstand deiner Abwesenheit und deiner Schwäche“; incerta et varia sollicitudine heißt „mit ungewisser und wechselnder Sorge“, exterret „schreckt auf“.",
+      "Vereor omnia, imaginor omnia stellt zwei gleich gebaute Sätze nebeneinander: einen Parallelismus. quaeque natura metuentium est heißt „und wie es eben die Natur der Ängstlichen mit sich bringt“; ea maxime mihi … fingo quae maxime abominor heißt „gerade das stelle ich mir am meisten vor, was ich am meisten verabscheue“. Das Correlatum ea … quae verbindet beides; fingere heißt „formen, erdichten“.",
+      "Die Bitte um täglich einen oder sogar zwei Briefe (cottidie singulis vel etiam binis epistulis) klingt vertraut für alle, die auf eine Nachricht warten. Ero enim securior dum lego, statimque timebo cum legero: Solange ich lese, bin ich ruhiger; sobald ich gelesen habe, fürchte ich wieder. In der Kaiserzeit ist ein Brief Tage unterwegs; heute schreiben Menschen in Sekunden. Das Gefühl ist dasselbe, der Rhythmus der Kommunikation ein anderer."
+    ],
+    "material": "Nunc vero me cum absentiae tum infirmitatis tuae ratio incerta et varia sollicitudine exterret. Vereor omnia, imaginor omnia, quaeque natura metuentium est, ea maxime mihi quae maxime abominor fingo. Quo impensius rogo, ut timori meo cottidie singulis vel etiam binis epistulis consulas. Ero enim securior dum lego, statimque timebo cum legero. Vale.",
+    "materialLabel": "Plinius d. J., Epistulae 6,4 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep6",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Zustände beim Lesen",
+      "caption": "Vergleiche das Warten, das Lesen und die Zeit danach.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Vor dem Lesen",
+          "badge": "Angst",
+          "detail": "Plinius fürchtet und stellt sich alles Mögliche vor.",
+          "latin": "Vereor omnia, imaginor omnia"
+        },
+        {
+          "id": "part-2",
+          "label": "Beim Lesen",
+          "badge": "Ruhe",
+          "detail": "Solange er liest, lässt die Sorge nach.",
+          "latin": "securior dum lego"
+        },
+        {
+          "id": "part-3",
+          "label": "Nach dem Lesen",
+          "badge": "neue Angst",
+          "detail": "Sobald der Brief gelesen ist, kehrt die Angst zurück.",
+          "latin": "statimque timebo cum legero"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was geschieht mit Plinius' Sorge nach dem Lesen des Briefes?",
+      "answer": "Sie kommt sofort zurück.",
+      "wrong": [
+        "Sie verschwindet für immer.",
+        "Sie verwandelt sich in Wut."
+      ],
+      "explanation": "statimque timebo cum legero: sobald ich gelesen habe, fürchte ich wieder.",
+      "hint": "Lies den Satz nach Ero enim securior: Was folgt auf dum lego?"
+    },
+    "takeaway": "Ein Brief verändert die Lage nicht, aber das Gefühl. Achte auf dum und cum mit ihren Tempora.",
+    "practice": [
+      {
+        "prompt": "Bestimme das Tempus von timebo.",
+        "answers": [
+          "Futur I",
+          "Futur",
+          "Futur 1"
+        ],
+        "hint": "Die Endung -bo zeigt das Futur.",
+        "feedback": "timebo: ich werde fürchten."
+      },
+      {
+        "prompt": "Wie oft bittet Plinius um einen Brief? Nenne das lateinische Wort für „täglich“.",
+        "answers": [
+          "cottidie"
+        ],
+        "hint": "Es steht vor singulis vel etiam binis epistulis.",
+        "feedback": "cottidie: täglich."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze von Quo impensius rogo bis cum legero.",
+        "model": "Umso dringender bitte ich dich, meiner Furcht täglich mit einem oder sogar zwei Briefen abzuhelfen. Denn ich werde ruhiger sein, solange ich lese, und sobald ich gelesen habe, werde ich wieder fürchten.",
+        "criteria": [
+          "ut-Satz als Bitte wiedergegeben.",
+          "singulis vel etiam binis richtig gedeutet.",
+          "dum (Dauer) und cum legero (Abschluss) unterschieden."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Plinius' Brief mit einer Nachricht, wie man sie heute verschickt: Was ist gleich (Gefühl, Bitte), was anders (Tempo, Weg des Briefes)? Formuliere anschließend Plinius' Kerngedanken als Antwort der Calpurnia in drei bis vier Sätzen.",
+        "model": "Gleich ist das Warten auf ein Lebenszeichen und die Sorge um einen geliebten Menschen; anders ist das Tempo: Ein Brief ist Tage unterwegs, eine Nachricht Sekunden. Antwort der Calpurnia: „Ich schreibe, sobald diese Zeilen fertig sind. Mir geht es besser, die Luft in Kampania tut gut. Fürchte nicht alles zugleich: Sobald dieser Brief ankommt, schreibe ich den nächsten.“",
+        "criteria": [
+          "Gemeinsamkeiten und Unterschiede genannt.",
+          "Antwort der Calpurnia nimmt seine Sorgen auf und beruhigt ihn.",
+          "Kerngedanken (täglich schreiben, Angst nehmen) aufgenommen."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Erkenne das Stilmittel.",
+          "before": "Vereor omnia, imaginor omnia",
+          "after": "",
+          "options": [
+            "Parallelismus",
+            "Chiasmus",
+            "Ellipse"
+          ],
+          "answer": "Parallelismus",
+          "explanation": "Zwei gleich gebaute Sätze mit omnia am Ende."
+        },
+        {
+          "label": "Übersetze die Tempora.",
+          "before": "securior dum lego, statimque timebo cum legero",
+          "after": "",
+          "options": [
+            "ruhiger, solange ich lese; fürchten, sobald ich gelesen habe",
+            "ruhiger, nachdem ich gelesen habe; fürchten, sobald ich lese",
+            "ruhig und ohne Sorge"
+          ],
+          "answer": "ruhiger, solange ich lese; fürchten, sobald ich gelesen habe",
+          "explanation": "dum mit Präsens für die Dauer, cum mit Futur II (legero) für den Abschluss."
+        },
+        {
+          "label": "Deute die Menge.",
+          "before": "binis epistulis",
+          "after": "",
+          "options": [
+            "zwei Briefe am Tag",
+            "zwei Zeilen pro Brief",
+            "zwei Boten"
+          ],
+          "answer": "zwei Briefe am Tag",
+          "explanation": "singulis vel etiam binis: einem oder sogar zwei Briefen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-christen",
+    "stage": "rede",
+    "title": "Plinius fragt den Kaiser",
+    "skill": "Einen amtlichen Briefwechsel lesen und die Haltung Roms zu den Christen erörtern",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-04",
+      "L10-05",
+      "L10-06",
+      "L10-13",
+      "L10-14"
+    ],
+    "paragraphs": [
+      "Um 112 n. Chr. verwaltet Plinius als kaiserlicher Statthalter die Provinz Bithynia. In Prozessen gegen Christen weiß er nicht, wie er verfahren soll: Cognitionibus de Christianis interfui numquam, an Christenprozessen hat er nie teilgenommen. Sollemne est mihi, domine, omnia de quibus dubito ad te referre: Es ist seine Regel, alles, woran er zweifelt, dem Kaiser Trajan vorzulegen.",
+      "Plinius nennt seine zwei Schwierigkeiten: cunctatio, das Zögern, und ignorantia, das Unwissen. Der Kaiser möge sein Zögern lenken (regere) und sein Unwissen unterrichten (instruere). nescio quid et quatenus aut puniri soleat aut quaeri ist eine indirekte Doppelfrage: was und wie weit bestraft oder untersucht zu werden pflegt.",
+      "Trajans Antwort ist knapp: conquirendi non sunt, „sie sind nicht aufzuspüren“. Das Gerundivum mit esse drückt eine Verpflichtung aus, hier verneint. Wer aber angeklagt und überführt wird (si deferantur et arguantur), ist zu bestrafen – es sei denn, er leugnet, Christ zu sein, und beweist es durch die Anrufung der römischen Götter (supplicando dis nostris). Dann erlangt er aus Reue Verzeihung (veniam ex paenitentia impetret). Die Regel schützt vor pauschaler Jagd, bestraft aber, wer bei seinem Glauben bleibt."
+    ],
+    "material": "Sollemne est mihi, domine, omnia de quibus dubito ad te referre. Quis enim potest melius vel cunctationem meam regere vel ignorantiam instruere? Cognitionibus de Christianis interfui numquam: ideo nescio quid et quatenus aut puniri soleat aut quaeri. […] Conquirendi non sunt; si deferantur et arguantur, puniendi sunt, ita tamen ut, qui negaverit se Christianum esse idque re ipsa manifestum fecerit, id est supplicando dis nostris, quamvis suspectus in praeteritum, veniam ex paenitentia impetret.",
+    "materialLabel": "Plinius d. J., Epistulae 10,96 und 10,97 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep10",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Von der Frage zur Regel",
+      "caption": "Folge dem Statthalter bis zur Antwort des Kaisers.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Maxime",
+          "badge": "sollemne est mihi",
+          "detail": "Plinius legt jeden Zweifel dem Kaiser vor.",
+          "latin": "omnia de quibus dubito ad te referre"
+        },
+        {
+          "id": "part-2",
+          "label": "Unwissen",
+          "badge": "cunctatio · ignorantia",
+          "detail": "Zögern und Unwissen sind die Gründe der Anfrage.",
+          "latin": "nescio quid et quatenus"
+        },
+        {
+          "id": "part-3",
+          "label": "Antwort",
+          "badge": "Trajan",
+          "detail": "Nicht aufspüren, aber bestrafen, wer nach Anklage hartnäckig bleibt.",
+          "latin": "Conquirendi non sunt"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was regelt Trajan für die Christen?",
+      "answer": "Sie sollen nicht aufgespürt werden; wer aber angeklagt und überführt wird, wird bestraft.",
+      "wrong": [
+        "Sie sollen alle sofort hingerichtet werden.",
+        "Sie dürfen auch nach Anklage ungestraft bleiben."
+      ],
+      "explanation": "conquirendi non sunt heißt als Gerundivum: sie sind nicht aufzuspüren; si deferantur et arguantur, puniendi sunt.",
+      "hint": "Vergleiche die beiden Aussagen: die mit non und die mit si."
+    },
+    "takeaway": "Amtsbriefe zeigen, wie Macht funktioniert: Frage und Antwort verteilen Verantwortung. Lies beide Seiten.",
+    "practice": [
+      {
+        "prompt": "Welche Konstruktion steht in conquirendi non sunt? Nenne den deutschen Fachbegriff.",
+        "answers": [
+          "Gerundivum",
+          "Gerundiv",
+          "passives Periphrastikum"
+        ],
+        "hint": "conquirendi ist das Verbaladjektiv mit esse.",
+        "feedback": "Gerundivum mit esse drückt eine Verpflichtung aus, hier verneint: sie sind nicht zu suchen."
+      },
+      {
+        "prompt": "Wodurch erlangt ein Beschuldigter nach Trajan Verzeihung? Nenne den lateinischen Ausdruck für „aus Reue“.",
+        "answers": [
+          "ex paenitentia",
+          "durch Reue",
+          "aus Reue",
+          "Reue",
+          "paenitentia"
+        ],
+        "hint": "ex mit Ablativ nennt den Grund; paenitentia ist das dazugehörige Wort.",
+        "feedback": "veniam ex paenitentia impetret: er erlangt Verzeihung aus der Reue."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Trajans Antwort (Conquirendi non sunt … impetret).",
+        "model": "Sie sind nicht aufzuspüren; wenn sie aber angeklagt und überführt werden, sind sie zu bestrafen, jedoch so, dass jeder, der leugnet, Christ zu sein, und dies durch die Tat selbst deutlich macht, das heißt durch die Anrufung unserer Götter, obwohl er für die Vergangenheit verdächtig ist, aufgrund seiner Reue Verzeihung erlangt.",
+        "criteria": [
+          "Gerundiv sinnvoll wiedergegeben.",
+          "si-Satz als Bedingung erkannt.",
+          "veniam ex paenitentia richtig übersetzt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plinius fragt den Kaiser, statt selbst zu entscheiden. Erörtere, warum das in einem großen Reich sinnvoll ist und wo die Regel „nicht aufspüren, aber bestrafen“ an Grenzen stößt. Nimm eine eigene Position ein und belege sie mit einer lateinischen Wendung.",
+        "model": "Sinnvoll ist die Anfrage, weil ein Statthalter, der eigenmächtig anders verfährt als andere, die kaiserliche Rechtsordnung bricht; der Kaiser sorgt für einheitliches Vorgehen. Die Regel schützt vor pauschaler Verfolgung (conquirendi non sunt), bestraft aber den, der hartnäckig bleibt; sie hängt damit am Verhalten der Nachbarschaft, ob jemand angeklagt wird. Ich halte das für inkonsequent: Wer den Glauben als solchen nicht verfolgen will, sollte nicht bestrafen, dass jemand bei seinem Glauben bleibt.",
+        "criteria": [
+          "Sinn der Anfrage erklärt.",
+          "Grenze der Regel erkannt.",
+          "Eigene Position mit lateinischem Beleg."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Maxime.",
+          "before": "omnia de quibus dubito ad te referre",
+          "after": "",
+          "options": [
+            "alles, woran ich zweifle, dir vorlegen",
+            "an allem zweifeln, was du sagst",
+            "alles allein entscheiden"
+          ],
+          "answer": "alles, woran ich zweifle, dir vorlegen",
+          "explanation": "referre ad te: dir vorlegen, dich befragen."
+        },
+        {
+          "label": "Bestimme das Gerundiv.",
+          "before": "conquirendi non sunt",
+          "after": "",
+          "options": [
+            "sie sind nicht aufzuspüren",
+            "sie haben gesucht",
+            "sie werden gefunden"
+          ],
+          "answer": "sie sind nicht aufzuspüren",
+          "explanation": "Das Gerundiv drückt aus, was geschehen soll – hier verneint."
+        },
+        {
+          "label": "Erkenne die Bedingung.",
+          "before": "si deferantur et arguantur",
+          "after": "",
+          "options": [
+            "wenn sie angeklagt und überführt werden",
+            "weil sie immer angeklagt werden",
+            "damit sie nicht angeklagt werden"
+          ],
+          "answer": "wenn sie angeklagt und überführt werden",
+          "explanation": "si mit Konjunktiv nennt hier die Bedingung der Bestrafung."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-menschen",
+    "stage": "rede",
+    "title": "Menschen sind keine Sachen",
+    "skill": "Plinius' Trostbrief über Sklaven und Freigelassene lesen und humanitas erläutern",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-05",
+      "L10-06",
+      "L10-12",
+      "L10-13",
+      "L10-14"
+    ],
+    "paragraphs": [
+      "Plinius schreibt an seinen Freund Paternus über Krankheiten und Todesfälle in seinem Haus: unter seinen Freigelassenen und Sklaven, und zwar jungen Menschen (iuvenum). Zwei Tröstungen nennt er: dass er die Freilassung leicht macht (facilitas manumittendi) und dass er seinen Sklaven erlaubt, quasi ein Testament zu machen. Die Hausgemeinschaft sei für Sklaven eine Art Staat (servis res publica quaedam et quasi civitas domus est).",
+      "Sed quamquam his solaciis acquiescam, debilitor et frangor eadem illa humanitate: Obwohl er bei diesen Tröstungen Ruhe findet, wird er durch ebendieselbe humanitas geschwächt und gebrochen – dieselbe Menschlichkeit, die ihn bewog, dies zu erlauben (quae me ut hoc ipsum permitterem induxit). ut mit Konjunktiv nach einem Verb des Bewirkens nennt die Folge.",
+      "Andere, sagt Plinius, nennen ein solches Schicksal nur damnum, einen Verlust, und halten sich dafür für groß und weise. Qui an magni sapientesque sint, nescio; homines non sunt: Ob sie groß und weise sind, weiß ich nicht; Menschen sind sie nicht. Das Wortspiel homines – hominis trägt die Aussage: Zum Menschen gehört es, vom Schmerz ergriffen zu werden und ihn zu fühlen, dennoch zu widerstehen und Tröstungen zuzulassen."
+    ],
+    "material": "Sed quamquam his solaciis acquiescam, debilitor et frangor eadem illa humanitate, quae me ut hoc ipsum permitterem induxit. Non ideo tamen velim durior fieri. […] Qui an magni sapientesque sint, nescio; homines non sunt. Hominis est enim affici dolore sentire, resistere tamen et solacia admittere, non solaciis non egere.",
+    "materialLabel": "Plinius d. J., Epistulae 8,16 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Was der Mensch dem Schmerz schuldet",
+      "caption": "Vergleiche das Erlauben, das Brechen und die Definition.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ursache",
+          "badge": "humanitas",
+          "detail": "Dieselbe Menschlichkeit ließ ihn die Erleichterung erlauben.",
+          "latin": "ut hoc ipsum permitterem induxit"
+        },
+        {
+          "id": "part-2",
+          "label": "Wirkung",
+          "badge": "Trauer",
+          "detail": "Sie schwächt und bricht ihn jetzt selbst.",
+          "latin": "debilitor et frangor"
+        },
+        {
+          "id": "part-3",
+          "label": "Lehre",
+          "badge": "Definition",
+          "detail": "Menschsein heißt: Schmerz fühlen und dennoch Tröstungen zulassen.",
+          "latin": "Hominis est enim affici dolore sentire"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wen meint Plinius mit „homines non sunt“?",
+      "answer": "Menschen, die den Tod nur als Schaden (damnum) betrachten",
+      "wrong": [
+        "die Sklaven, die gestorben sind",
+        "die Ärzte, die nichts halfen"
+      ],
+      "explanation": "Er antwortet auf alios, die solche Fälle nur damnum nennen.",
+      "hint": "Lies den Satz davor: Andere nennen solche Schicksale nur damnum."
+    },
+    "takeaway": "humanitas zeigt sich am Umgang mit Abhängigen. Lies nach, wen eine Aussage einschließt und wen sie ausschließt.",
+    "practice": [
+      {
+        "prompt": "Bestimme Person, Numerus, Tempus und Diathese von frangor.",
+        "answers": [
+          "1. Person Singular Präsens Passiv",
+          "1. Person Singular, Präsens, Passiv",
+          "erste Person Singular Präsens Passiv"
+        ],
+        "hint": "Die Endung -or zeigt 1. Person Singular Präsens Passiv.",
+        "feedback": "frangor: ich werde gebrochen."
+      },
+      {
+        "prompt": "Nenne den Infinitiv, der „widerstehen“ bedeutet.",
+        "answers": [
+          "resistere"
+        ],
+        "hint": "Er folgt nach dem Komma mit tamen.",
+        "feedback": "resistere tamen: dennoch widerstehen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze von Qui an bis non egere. Achte auf die indirekte Frage und auf die doppelte Verneinung am Schluss.",
+        "model": "Ob sie groß und weise sind, weiß ich nicht; Menschen sind sie nicht. Es gehört nämlich zum Menschen, vom Schmerz ergriffen zu werden und dies zu fühlen, dennoch zu widerstehen und Tröstungen zuzulassen, nicht ihrer nicht zu bedürfen.",
+        "criteria": [
+          "Indirekte Frage mit an und Konjunktiv erkannt.",
+          "Wortspiel homines – hominis bewahrt.",
+          "Doppelte Verneinung non … non egere richtig wiedergegeben."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plinius zeigt seine Trauer vor einem Freund und hält sie für menschlich. Erörtere: Ist es heute ein Zeichen von Stärke oder von Schwäche, Trauer öffentlich zu zeigen? Vergleiche mit dem Satz Hominis est affici dolore sentire, resistere tamen.",
+        "model": "Beides lässt sich vertreten. Als Schwäche gilt Trauer, wer nur still leidet; Plinius aber nennt das Fühlen menschlich und verbindet es mit resistere: nicht am Schmerz zerbrechen und Trost zulassen. Das ist Stärke, weil es das Gefühl nicht verleugnet. Heute hilft eine ähnliche Haltung: Trauer zeigen und trotzdem weiterleben, statt sie zu verbergen.",
+        "criteria": [
+          "Position mit Begründung.",
+          "Bezug auf affici und resistere.",
+          "Vergleich mit heutiger Sicht."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze das Eingeständnis.",
+          "before": "debilitor et frangor",
+          "after": "",
+          "options": [
+            "ich werde geschwächt und gebrochen",
+            "ich werde stärker und weiser",
+            "ich bleibe ungerührt"
+          ],
+          "answer": "ich werde geschwächt und gebrochen",
+          "explanation": "debilitor und frangor sind Passivformen: etwas tut ihm etwas an."
+        },
+        {
+          "label": "Deute humanitas.",
+          "before": "eadem illa humanitate",
+          "after": "",
+          "options": [
+            "dieselbe Menschlichkeit, die ihn zum Erlauben brachte",
+            "dieselbe Grausamkeit",
+            "derselbe Reichtum"
+          ],
+          "answer": "dieselbe Menschlichkeit, die ihn zum Erlauben brachte",
+          "explanation": "Der Relativsatz quae me … induxit erklärt, was humanitas hier tat."
+        },
+        {
+          "label": "Fasse zusammen.",
+          "before": "Hominis est enim affici dolore sentire, resistere tamen",
+          "after": "",
+          "options": [
+            "Menschlich ist es, Schmerz zu fühlen und dennoch zu widerstehen.",
+            "Menschlich ist es, keinen Schmerz zu fühlen.",
+            "Menschlich ist es, nur Trost zu suchen."
+          ],
+          "answer": "Menschlich ist es, Schmerz zu fühlen und dennoch zu widerstehen.",
+          "explanation": "affici und resistere gehören zusammen: ergriffen werden und trotzdem standhalten."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l10-plinius-amicitia",
+    "stage": "rede",
+    "title": "Vergessen am Grab",
+    "skill": "Ein Grabdistichon lesen und fides als Wert der Freundschaft erklären",
+    "bindings": [
+      "L10-01",
+      "L10-02",
+      "L10-03",
+      "L10-05",
+      "L10-12",
+      "L10-13"
+    ],
+    "paragraphs": [
+      "Plinius besucht das Landgut seiner Schwiegermutter am Comer See, das früher dem Verginius Rufus gehörte. Verginius Rufus war ein hochangesehener Feldherr: Im Jahr 68 n. Chr. schlug er als Befehlshaber in Obergermanien den Aufstand des Vindex nieder, lehnte aber danach die Kaiserwürde ab, die ihm seine Soldaten antrugen. Zehn Jahre nach seinem Tod (post decimum mortis annum) ist sein Grabmal noch immer nicht fertig.",
+      "Das Grabgedicht ist ein elegisches Distichon aus Hexameter und Pentameter. pulso qui Vindice quondam ist ein Ablativus absolutus in einem Relativsatz: „der einst, als Vindex geschlagen war …“. imperium asseruit non sibi sed patriae heißt „er erkämpfte die Herrschaft nicht für sich, sondern für das Vaterland“. Die Inschrift preist einen Mann, der die Macht nicht an sich nahm.",
+      "Plinius zieht eine bittere Folgerung: tam rara in amicitiis fides, tam parata oblivio mortuorum – so selten ist Treue in Freundschaften, so schnell bereit ist das Vergessen der Toten, ut ipsi nobis debeamus etiam conditoria exstruere: dass wir selbst unsere Gräber bauen und alle Pflichten der Erben vorwegnehmen müssen (praesumere). ut mit Konjunktiv nach tam nennt die Folge. fides und amicitia sind römische Wertbegriffe: Der Freund schuldet dem Toten das Andenken."
+    ],
+    "material": "At ille mandaverat caveratque, ut divinum illud et immortale factum versibus inscriberetur:\n\nHic situs est Rufus, pulso qui Vindice quondam\nimperium asseruit non sibi sed patriae.\n\nTam rara in amicitiis fides, tam parata oblivio mortuorum, ut ipsi nobis debeamus etiam conditoria exstruere omniaque heredum officia praesumere.",
+    "materialLabel": "Plinius d. J., Epistulae 6,10 · Original (Auszug)",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "ep6",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Vom Auftrag zur Klage",
+      "caption": "Folge dem letzten Willen bis zur Folgerung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Auftrag",
+          "badge": "mandaverat",
+          "detail": "Verginius hatte verlangt, dass seine Tat in Verse gefasst wird.",
+          "latin": "ut … versibus inscriberetur"
+        },
+        {
+          "id": "part-2",
+          "label": "Inschrift",
+          "badge": "Distichon",
+          "detail": "Das Grabgedicht preist die Tat: Herrschaft fürs Vaterland, nicht für sich.",
+          "latin": "imperium asseruit non sibi sed patriae"
+        },
+        {
+          "id": "part-3",
+          "label": "Klage",
+          "badge": "fides",
+          "detail": "Treue ist selten, Vergessen schnell: Wir müssen selbst für unser Andenken sorgen.",
+          "latin": "tam rara in amicitiis fides"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche zwei Erfahrungen hält Plinius für verbreitet?",
+      "answer": "Treue in Freundschaften ist selten, das Vergessen der Toten schnell.",
+      "wrong": [
+        "Reichtum und Berühmtheit sind verachtet.",
+        "Mut im Krieg und Klugheit im Frieden sind selten."
+      ],
+      "explanation": "tam rara … fides und tam parata oblivio mortuorum: selten ist die Treue, schnell das Vergessen.",
+      "hint": "Suche die beiden Satzglieder nach tam rara und tam parata."
+    },
+    "takeaway": "Ein Totengedicht ist zugleich Dokument und Werbung. Prüfe, welche Tat es für die Nachwelt retten will.",
+    "practice": [
+      {
+        "prompt": "Welche Konstruktion ist pulso Vindice? Nenne den deutschen Fachbegriff.",
+        "answers": [
+          "Ablativus absolutus",
+          "Ablativus absolut"
+        ],
+        "hint": "Beide Wörter stehen im Ablativ.",
+        "feedback": "Nomen und Partizip im Ablativ: nachdem Vindex geschlagen war."
+      },
+      {
+        "prompt": "Nenne das Subjekt von asseruit.",
+        "answers": [
+          "Rufus"
+        ],
+        "hint": "Es ist der Mann, dessen Grabinschrift zitiert wird.",
+        "feedback": "Hic situs est Rufus … asseruit: der hier liegende Rufus."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze das Grabdistichon (Hic situs est … patriae).",
+        "model": "Hier liegt Rufus, der einst, nachdem Vindex geschlagen war, die Herrschaft nicht für sich, sondern für das Vaterland behauptete.",
+        "criteria": [
+          "Ablativus absolutus aufgelöst.",
+          "non sibi sed patriae als Gegensatz wiedergegeben.",
+          "situs est als Grabformel verstanden."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Plinius beklagt, dass Freunde und Erben die Gräber vernachlässigen. Vergleiche mit heutigen Formen des Gedenkens (Grabpflege, Gedenkseiten im Netz, Namensgebung). Erörtere, was fides den Überlebenden schuldet, und erkläre den Zweck der Inschrift.",
+        "model": "Heute pflegen Familien Gräber, richten Gedenkseiten ein oder benennen Kinder nach Verstorbenen; auch da hängt das Erinnern an wenigen Engagierten. fides schuldet den Toten, dass ihr Name und ihre Tat nicht vergessen werden: Die Inschrift rettet Rufus' Entscheidung ins Gedächtnis (imperium asseruit non sibi sed patriae). Ihr Zweck ist zugleich, den Ruhm des Hauses zu mehren, wie Plinius an der Berühmtheit des Verginius zeigt.",
+        "criteria": [
+          "Heutige Formen des Gedenkens genannt.",
+          "fides auf den Toten bezogen.",
+          "Funktion der Inschrift erklärt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übersetze die Grabinschrift.",
+          "before": "imperium asseruit non sibi sed patriae",
+          "after": "",
+          "options": [
+            "er erkämpfte die Herrschaft nicht für sich, sondern fürs Vaterland",
+            "er verlor die Herrschaft ans Vaterland",
+            "er erbte die Herrschaft von Vindex"
+          ],
+          "answer": "er erkämpfte die Herrschaft nicht für sich, sondern fürs Vaterland",
+          "explanation": "asseruit: er beanspruchte, erkämpfte; non sibi sed patriae ist der Gegensatz."
+        },
+        {
+          "label": "Bestimme den Satztyp.",
+          "before": "Tam rara … ut … debeamus",
+          "after": "",
+          "options": [
+            "Folgesatz mit ut und Konjunktiv",
+            "Absichtssatz mit ut",
+            "Relativsatz mit Indikativ"
+          ],
+          "answer": "Folgesatz mit ut und Konjunktiv",
+          "explanation": "tam … ut: so sehr, dass – eine Folge."
+        },
+        {
+          "label": "Erkenne die Form.",
+          "before": "Hic situs est Rufus …",
+          "after": "",
+          "options": [
+            "elegisches Distichon",
+            "Hendekasyllaben",
+            "kein Versmaß (Prosa)"
+          ],
+          "answer": "elegisches Distichon",
+          "explanation": "Hexameter und Pentameter bilden ein Distichon."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,1852 @@
+{
+  "checked": "2026-12-05",
+  "method": "HTTP response, real page title and SHA-256 of the fetched bytes recorded with curl and a browser User-Agent. Every Latin passage of the lessons was searched in the fetched pages after normalising whitespace, punctuation, macrons, v/u, edition brackets and paragraph numbers. Translations and analytic prompts are original to this package, except the two translations by Konrad Schwenck (1818), which are quoted from Wikisource.",
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 10 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+      "title": "LehrplanPLUS - Gymnasium - 10 - Latein - Fachlehrpläne",
+      "response": "200 https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/latein",
+      "sha256": "f044ae000702901dae6bd183acedb88837c72629ecd7a8fe2045f3446c6eaee5"
+    },
+    {
+      "id": "inv",
+      "label": "Cicero · De inventione, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/inventione1.shtml",
+      "title": "Cicero: de Inventione I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/inventione1.shtml",
+      "sha256": "969ef2c48ad453cc7795f9109f11114e0ab06b438b80d3ee64e92b86d2b44320"
+    },
+    {
+      "id": "milo",
+      "label": "Cicero · Pro Milone (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/milo.shtml",
+      "title": "Cicero: pro Milone",
+      "response": "200 https://www.thelatinlibrary.com/cicero/milo.shtml",
+      "sha256": "35d2fbf6aa028222b7c09872636a630a017add973049fec168ed455ca374c07c"
+    },
+    {
+      "id": "ver1",
+      "label": "Cicero · In Verrem, actio prima (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/ver1.shtml",
+      "title": "Cicero: In Verrem I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/ver1.shtml",
+      "sha256": "fd88440872fc584a74a9c54de0fc371fcffb096e2313a90276d2b42ce9ac4867"
+    },
+    {
+      "id": "arch",
+      "label": "Cicero · Pro Archia (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/arch.shtml",
+      "title": "Cicero: Pro Archia",
+      "response": "200 https://www.thelatinlibrary.com/cicero/arch.shtml",
+      "sha256": "7093b04c12bb75e528319608f75a5579e4e09ce4058e2a9836f6663c48fac086"
+    },
+    {
+      "id": "lig",
+      "label": "Cicero · Pro Ligario (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/lig.shtml",
+      "title": "Cicero: pro Ligario",
+      "response": "200 https://www.thelatinlibrary.com/cicero/lig.shtml",
+      "sha256": "70914190c16377791b33f91c1335f5a806774ca8fb8a48a6ce3e7ad266bd6599"
+    },
+    {
+      "id": "cael",
+      "label": "Cicero · Pro Caelio (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/cael.shtml",
+      "title": "PRO M. CAELIO ORATIO",
+      "response": "200 https://www.thelatinlibrary.com/cicero/cael.shtml",
+      "sha256": "12238c15158d2259ecee97f4c9e94864d8d7fc911eb8fbd4ebcd95d1dda5b83f"
+    },
+    {
+      "id": "maccari",
+      "label": "Cesare Maccari · Cicero denuncia Catilina, Fresko (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "title": "File:Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png",
+      "sha256": "131d1b744b60428e4784c2205ba129616e028177f03801886ca9c9519f049cbd"
+    },
+    {
+      "id": "jfk",
+      "label": "John F. Kennedy · Ich bin ein Berliner, 1963 (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Ich_bin_ein_Berliner",
+      "title": "Ich bin ein Berliner - Wikisource, the free online library",
+      "response": "200 https://en.wikisource.org/wiki/Ich_bin_ein_Berliner",
+      "sha256": "351fc3f7d14970eaf6fd645cd93f0a0cd1481a57d03a26f182cc1e2dfcf20e88"
+    },
+    {
+      "id": "obama",
+      "label": "Barack Obama · First Inaugural Address, 2009 (whitehouse.gov Archiv)",
+      "url": "https://obamawhitehouse.archives.gov/blog/2009/01/21/president-barack-obamas-inaugural-address",
+      "title": "President Barack Obama's Inaugural Address | whitehouse.gov",
+      "response": "200 https://obamawhitehouse.archives.gov/blog/2009/01/21/president-barack-obamas-inaugural-address",
+      "sha256": "4d04936bba8039466fe80fe24063a2d3b7c3d36de08a19d5d7a7382895adc23f"
+    },
+    {
+      "id": "ep2",
+      "label": "Plinius d. J. · Epistulae, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep2.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep2.html",
+      "sha256": "a876ebff9874a27fcb09b771d3b4130c41b61e071e2da3a0a22ba3441601e681"
+    },
+    {
+      "id": "ep1",
+      "label": "Plinius d. J. · Epistulae, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep1.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep1.html",
+      "sha256": "4036d9e042ce7b08272c8b2372e23b69ae5deccfcd30b0215038254895263203"
+    },
+    {
+      "id": "ep4",
+      "label": "Plinius d. J. · Epistulae, Buch 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep4.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep4.html",
+      "sha256": "77c6cdf2647c8943a92b991ee2d7bdbdb27e1708841e84f054a148e930cae0aa"
+    },
+    {
+      "id": "ep6",
+      "label": "Plinius d. J. · Epistulae, Buch 6 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep6.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep6.html",
+      "sha256": "b59e819a2793d7e8a7ddfeb5ce716619acbb88390615ba2530e28d3aafcfe281"
+    },
+    {
+      "id": "ep8",
+      "label": "Plinius d. J. · Epistulae, Buch 8 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep8.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep8.html",
+      "sha256": "4909fcc207b23b5ccf6ae89b190ecef65bd8a65577490652234336a6e3218754"
+    },
+    {
+      "id": "ep10",
+      "label": "Plinius d. J. · Epistulae, Buch 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/pliny.ep10.html",
+      "title": "Pliny the Younger",
+      "response": "200 https://www.thelatinlibrary.com/pliny.ep10.html",
+      "sha256": "bd269f89386d07068e1e4b97b3067d9b06c342b67ce3477c3225d01bb5200d1f"
+    },
+    {
+      "id": "catull",
+      "label": "Catull · Carmina (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/catullus.shtml",
+      "title": "Catullus",
+      "response": "200 https://www.thelatinlibrary.com/catullus.shtml",
+      "sha256": "1ba25f8e5fdc21a840066c28c7acfc2f2b92a12f47decfcebbae2b2c15e4a292"
+    },
+    {
+      "id": "schwenck7",
+      "label": "Konrad Schwenck · Übersetzungen aus Catull, 1818 (Wikisource)",
+      "url": "https://de.wikisource.org/wiki/Uebersetzungen_aus_Catull",
+      "title": "Uebersetzungen aus Catull – Wikisource",
+      "response": "200 https://de.wikisource.org/wiki/Uebersetzungen_aus_Catull",
+      "sha256": "b57522955eaf51e45327995a748a6eeb00c83f7f7828cdb49adb81b1cc26bb82"
+    },
+    {
+      "id": "schwenck13",
+      "label": "Konrad Schwenck · Zwei Gedichte Catulls, 1818 (Wikisource)",
+      "url": "https://de.wikisource.org/wiki/Zwei_Gedichte_Catulls",
+      "title": "Zwei Gedichte Catulls – Wikisource",
+      "response": "200 https://de.wikisource.org/wiki/Zwei_Gedichte_Catulls",
+      "sha256": "3f9fea146b1ecdd35239b615ec3f436ab1f4001ad5a221bd554534ae87d91f67"
+    },
+    {
+      "id": "ars1",
+      "label": "Ovid · Ars amatoria, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis1.shtml",
+      "title": "Ovid: Ars Amatoria I",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.artis1.shtml",
+      "sha256": "e00e45916f22f9981080b8cd222fdebce16f6c0d09fa8bc3a49b2c819407c73b"
+    },
+    {
+      "id": "ars2",
+      "label": "Ovid · Ars amatoria, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis2.shtml",
+      "title": "Ovid: Ars Amatoria II",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.artis2.shtml",
+      "sha256": "7b179e18ff3653968321c7d7ac85dbfd2a0f80ee8b8bfa0fdc39e868e3d79e32"
+    },
+    {
+      "id": "ars3",
+      "label": "Ovid · Ars amatoria, Buch 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.artis3.shtml",
+      "title": "Ovid: Ars Amatoria III",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.artis3.shtml",
+      "sha256": "99f3d9055f0cb1f96298ef6b799774645cd8e39e291ebd8f81cd56c34ed8c6c8"
+    },
+    {
+      "id": "trist2",
+      "label": "Ovid · Tristia, Buch 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.tristia2.shtml",
+      "title": "Ovid: Tristia II",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.tristia2.shtml",
+      "sha256": "e7e879ab9b4556398cd5940aef2502927bee21fe07063663970757f23b40727a"
+    },
+    {
+      "id": "delacroix",
+      "label": "Eugène Delacroix · Ovide chez les Scythes, 1862 (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Ovide_chez_les_Scythes_(1862).jpg",
+      "title": "File:Eugène Delacroix - Ovide chez les Scythes (1862).jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Ovide_chez_les_Scythes_(1862).jpg",
+      "sha256": "d275355cdbfd7cdf35a20f4644c1bdeb61d4546d0cac265d8fc12ac50b53b559"
+    },
+    {
+      "id": "ein",
+      "label": "Einhard · Vita Karoli Magni (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ein.html",
+      "title": "Einhard: Life of Charlemagne",
+      "response": "200 https://www.thelatinlibrary.com/ein.html",
+      "sha256": "b5937b98dca198036b042b98b41b009f5aeac97ce72480e9e132b1851e19eb0e"
+    },
+    {
+      "id": "georg",
+      "label": "Jacobus de Voragine · Legenda aurea, De sancto Georgio (Wikisource)",
+      "url": "https://la.wikisource.org/wiki/Legenda_aurea/De_sancto_Georgio",
+      "title": "Legenda aurea/De sancto Georgio - Wikisource",
+      "response": "200 https://la.wikisource.org/wiki/Legenda_aurea/De_sancto_Georgio",
+      "sha256": "c64e95277fac5c7f82d1083a6dca52a8004ab434fbcb906e80c05fa94a1fc0ca"
+    },
+    {
+      "id": "cb",
+      "label": "Carmina Burana · In taberna quando sumus (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/carm.bur.html",
+      "title": "Carmina Burana",
+      "response": "200 https://www.thelatinlibrary.com/carm.bur.html",
+      "sha256": "0d186efa1bedb39ac3fc90be135d4624eb515149a9ebb1f2503de7bb631a7e21"
+    },
+    {
+      "id": "picc",
+      "label": "Enea Silvio Piccolomini · Historia de duobus amantibus (Georgetown University)",
+      "url": "https://faculty.georgetown.edu/jod/texts/pius2.html",
+      "title": "Historia de duobus amantibus",
+      "response": "200 https://faculty.georgetown.edu/jod/texts/pius2.html",
+      "sha256": "e8e493fb77959461a995e78963eac7553d8725173c5e8da520f5add29e8e7fd5"
+    },
+    {
+      "id": "insc",
+      "label": "Augsburger Siegesaltar · Inschrift (Universität Heidelberg)",
+      "url": "https://sage.uni-heidelberg.de/de/sog-augsburger-siegesaltar",
+      "title": "Sog. Augsburger Siegesaltar - Seminar für Alte Geschichte und Epigraphik",
+      "response": "200 https://www.sage.uni-heidelberg.de/de/sog-augsburger-siegesaltar",
+      "sha256": "47930e315e41e2525d9e27bdd36e0cee97a2b572aca1f360013cf351880797af"
+    }
+  ],
+  "scansion": {
+    "checked": "2026-12-05",
+    "tools": [
+      "anceps (github.com/Dargones/anceps, Morpheus and Musisque Deoque dictionaries) — pattern: _ long, ^ short, * anceps",
+      "latin-scanner 1.2.1 (npm) — sanity check: Arma virumque cano, Troiae qui primus ab oris scans as a hexameter in both tools"
+    ],
+    "lines": [
+      {
+        "text": "Odi et amo. Quare id faciam, fortasse requiris.",
+        "meter": "hexameter",
+        "author": "Catull 85,1",
+        "feet": "— ◡ ◡ | — — | — ◡ ◡ | — — | — ◡ ◡ | — ×",
+        "anceps_pattern": "_ ^ ^ _ _ _ ^ ^ _ _ _ ^ ^ _ *",
+        "note": "Elision in Od(i) et and Quar(e) id; id, am and for long by position."
+      },
+      {
+        "text": "nescio, sed fieri sentio et excrucior.",
+        "meter": "pentameter",
+        "author": "Catull 85,2",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ‖ — ◡ ◡ | — ◡ ◡ | ×",
+        "anceps_pattern": "_ ^ ^ _ ^ ^ _ _ ^ ^ _ ^ ^ *",
+        "note": "Final -o of nescio shortened (attested in the Musisque Deoque scansions); -o of sentio elided before et."
+      },
+      {
+        "text": "Si quis in hoc artem populo non novit amandi,",
+        "meter": "hexameter",
+        "author": "Ovid, Ars amatoria 1,1",
+        "feet": "— ◡ ◡ | — — | — ◡ ◡ | — — | — ◡ ◡ | — ×",
+        "anceps_pattern": "_ ^ ^ _ _ _ ^ ^ _ _ _ ^ ^ _ *",
+        "note": "in long by nature (preposition), ar and tem long by position, no in novit long by nature (perfect with present meaning)."
+      },
+      {
+        "text": "hoc legat et lecto carmine doctus amet.",
+        "meter": "pentameter",
+        "author": "Ovid, Ars amatoria 1,2",
+        "feet": "— ◡ ◡ | — — | — ‖ — ◡ ◡ | — ◡ ◡ | ×",
+        "anceps_pattern": "_ ^ ^ _ _ _ _ ^ ^ _ ^ ^ *",
+        "note": "et, car and doc long by position; hoc, lec, to long by nature."
+      },
+      {
+        "text": "Ingenium mala saepe movent: quis crederet umquam",
+        "meter": "hexameter",
+        "author": "Ovid, Ars amatoria 2,43",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ◡ ◡ | — — | — ◡ ◡ | — ×",
+        "anceps_pattern": "_ ^ ^ _ ^ ^ _ ^ ^ _ _ _ ^ ^ _ *",
+        "note": "Not displayed in a lesson; recorded because the lesson quotes the line without scanning it."
+      },
+      {
+        "text": "Hic situs est Rufus, pulso qui Vindice quondam",
+        "meter": "hexameter",
+        "author": "epitaph in Pliny, Epistulae 6,10",
+        "feet": "— ◡ ◡ | — — | — — | — — | — ◡ ◡ | — ×",
+        "anceps_pattern": null,
+        "note": "Scans with latin-scanner only; the lesson calls the couplet a distichon and leaves the scansion to the learners."
+      }
+    ]
+  },
+  "passages_verified": 222,
+  "passages": [
+    {
+      "lesson": "l10-cicero-system",
+      "material": "main",
+      "segment": 1,
+      "source": "inv",
+      "citation": "Cicero, De inventione 1,9; 1,19 und 1,20 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-system",
+      "material": "main",
+      "segment": 2,
+      "source": "inv",
+      "citation": "Cicero, De inventione 1,9; 1,19 und 1,20 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-system",
+      "material": "main",
+      "segment": 3,
+      "source": "inv",
+      "citation": "Cicero, De inventione 1,9; 1,19 und 1,20 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-leben",
+      "material": "main",
+      "segment": 1,
+      "source": "arch",
+      "citation": "Cicero, Pro Archia 5 · Original"
+    },
+    {
+      "lesson": "l10-cicero-exordium",
+      "material": "main",
+      "segment": 1,
+      "source": "milo",
+      "citation": "Cicero, Pro Milone 1 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l10-cicero-verres",
+      "material": "main",
+      "segment": 1,
+      "source": "ver1",
+      "citation": "Cicero, In Verrem, actio prima 1 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-archia",
+      "material": "main",
+      "segment": 1,
+      "source": "arch",
+      "citation": "Cicero, Pro Archia 2 und 12 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-ligario",
+      "material": "main",
+      "segment": 1,
+      "source": "lig",
+      "citation": "Cicero, Pro Ligario 4 und 37 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-cicero-peroratio",
+      "material": "main",
+      "segment": 1,
+      "source": "milo",
+      "citation": "Cicero, Pro Milone 105 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-cicero-heute",
+      "material": "main",
+      "segment": 1,
+      "source": "milo",
+      "citation": "Cicero, Pro Milone 4 · Original (gekürzt)"
+    },
+    {
+      "lesson": "l10-cicero-heute",
+      "material": "related",
+      "segment": 1,
+      "source": "jfk",
+      "citation": "John F. Kennedy, Berlin, 26. Juni 1963 · Auszug (Wikisource)"
+    },
+    {
+      "lesson": "l10-plinius-sammlung",
+      "material": "main",
+      "segment": 1,
+      "source": "ep1",
+      "citation": "Plinius d. J., Epistulae 1,1 · Original"
+    },
+    {
+      "lesson": "l10-plinius-sammlung",
+      "material": "main",
+      "segment": 2,
+      "source": "ep1",
+      "citation": "Plinius d. J., Epistulae 1,1 · Original"
+    },
+    {
+      "lesson": "l10-plinius-comum",
+      "material": "main",
+      "segment": 1,
+      "source": "ep4",
+      "citation": "Plinius d. J., Epistulae 4,13 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-calpurnia",
+      "material": "main",
+      "segment": 1,
+      "source": "ep6",
+      "citation": "Plinius d. J., Epistulae 6,4 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-christen",
+      "material": "main",
+      "segment": 1,
+      "source": "ep10",
+      "citation": "Plinius d. J., Epistulae 10,96 und 10,97 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-plinius-menschen",
+      "material": "main",
+      "segment": 1,
+      "source": "ep8",
+      "citation": "Plinius d. J., Epistulae 8,16 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-amicitia",
+      "material": "main",
+      "segment": 1,
+      "source": "ep6",
+      "citation": "Plinius d. J., Epistulae 6,10 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-amicitia",
+      "material": "main",
+      "segment": 2,
+      "source": "ep6",
+      "citation": "Plinius d. J., Epistulae 6,10 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-amicitia",
+      "material": "main",
+      "segment": 3,
+      "source": "ep6",
+      "citation": "Plinius d. J., Epistulae 6,10 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-plinius-amicitia",
+      "material": "main",
+      "segment": 4,
+      "source": "ep6",
+      "citation": "Plinius d. J., Epistulae 6,10 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 7,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 8,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 9,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 10,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 11,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 12,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-basia",
+      "material": "main",
+      "segment": 13,
+      "source": "catull",
+      "citation": "Catull, Carmina 5 · Original"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 7,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 8,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 9,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 10,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 11,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-sappho",
+      "material": "main",
+      "segment": 12,
+      "source": "catull",
+      "citation": "Catull, Carmina 51 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-odi",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 85 · Original"
+    },
+    {
+      "lesson": "l10-catull-odi",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 85 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 7,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 8,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 9,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 10,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 11,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "main",
+      "segment": 12,
+      "source": "catull",
+      "citation": "Catull, Carmina 7 · Original"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 1,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 2,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 3,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 4,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 5,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 6,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 7,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 8,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 9,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 10,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 11,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-schwenck",
+      "material": "related",
+      "segment": 12,
+      "source": "schwenck7",
+      "citation": "Konrad Schwenck · Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 109 · Original"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "related",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 87 · Vergleichsgedicht"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "related",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 87 · Vergleichsgedicht"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "related",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 87 · Vergleichsgedicht"
+    },
+    {
+      "lesson": "l10-catull-foedus",
+      "material": "related",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 87 · Vergleichsgedicht"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 7,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 8,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 9,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 10,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 11,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 12,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 13,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-catull-miser",
+      "material": "main",
+      "segment": 14,
+      "source": "catull",
+      "citation": "Catull, Carmina 8 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 1,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 2,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 3,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 4,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 5,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 6,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 7,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-prooemium",
+      "material": "main",
+      "segment": 8,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–8 · Original"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 1,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 2,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 3,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 4,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 5,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 6,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 7,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 8,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 9,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-daedalus",
+      "material": "main",
+      "segment": 10,
+      "source": "ars2",
+      "citation": "Ovid, Ars amatoria 2,21–24; 2,43–44 und 2,97–98 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 1,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 2,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 3,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 4,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 5,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 6,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 7,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 8,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-ovid-frauen",
+      "material": "main",
+      "segment": 9,
+      "source": "ars3",
+      "citation": "Ovid, Ars amatoria 3,1–6 und 3,27–28 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-distichon",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 85 · Original für den Vortrag"
+    },
+    {
+      "lesson": "l10-distichon",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 85 · Original für den Vortrag"
+    },
+    {
+      "lesson": "l10-distichon",
+      "material": "related",
+      "segment": 1,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–2 · Übungsdistichon"
+    },
+    {
+      "lesson": "l10-distichon",
+      "material": "related",
+      "segment": 2,
+      "source": "ars1",
+      "citation": "Ovid, Ars amatoria 1,1–2 · Übungsdistichon"
+    },
+    {
+      "lesson": "l10-liebe-rezeption",
+      "material": "main",
+      "segment": 1,
+      "source": "trist2",
+      "citation": "Ovid, Tristia 2,207–208 · Original"
+    },
+    {
+      "lesson": "l10-liebe-rezeption",
+      "material": "main",
+      "segment": 2,
+      "source": "trist2",
+      "citation": "Ovid, Tristia 2,207–208 · Original"
+    },
+    {
+      "lesson": "l10-einhard-vorbild",
+      "material": "main",
+      "segment": 1,
+      "source": "ein",
+      "citation": "Einhard, Vita Karoli Magni 22 · Original"
+    },
+    {
+      "lesson": "l10-einhard-rom",
+      "material": "main",
+      "segment": 1,
+      "source": "ein",
+      "citation": "Einhard, Vita Karoli Magni 25 und 26 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-einhard-rom",
+      "material": "main",
+      "segment": 2,
+      "source": "ein",
+      "citation": "Einhard, Vita Karoli Magni 25 und 26 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-einhard-rom",
+      "material": "main",
+      "segment": 3,
+      "source": "ein",
+      "citation": "Einhard, Vita Karoli Magni 25 und 26 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-einhard-rom",
+      "material": "main",
+      "segment": 4,
+      "source": "ein",
+      "citation": "Einhard, Vita Karoli Magni 25 und 26 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-legenda-georg",
+      "material": "main",
+      "segment": 1,
+      "source": "georg",
+      "citation": "Jacobus de Voragine, Legenda aurea · De sancto Georgio · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-legenda-georg",
+      "material": "main",
+      "segment": 2,
+      "source": "georg",
+      "citation": "Jacobus de Voragine, Legenda aurea · De sancto Georgio · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 1,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 2,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 3,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 4,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 5,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 6,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 7,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 8,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 9,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 10,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 11,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 12,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 13,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 14,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 15,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 16,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 17,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 18,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-carmina-taberna",
+      "material": "main",
+      "segment": 19,
+      "source": "cb",
+      "citation": "Carmina Burana · In taberna quando sumus · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-piccolomini-brief",
+      "material": "main",
+      "segment": 1,
+      "source": "picc",
+      "citation": "Enea Silvio Piccolomini, Historia de duobus amantibus · Briefe des Eurialus und der Lucretia · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-piccolomini-brief",
+      "material": "main",
+      "segment": 2,
+      "source": "picc",
+      "citation": "Enea Silvio Piccolomini, Historia de duobus amantibus · Briefe des Eurialus und der Lucretia · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 1,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 2,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 3,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 4,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 5,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 6,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 7,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 8,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-inschrift-augsburg",
+      "material": "main",
+      "segment": 9,
+      "source": "insc",
+      "citation": "Augsburger Siegesaltar (AE 1993, 1231) · Inschrift von 260 n. Chr. (Auszug)"
+    },
+    {
+      "lesson": "l10-woerter-prozess",
+      "material": "main",
+      "segment": 1,
+      "source": "ver1",
+      "citation": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4"
+    },
+    {
+      "lesson": "l10-woerter-prozess",
+      "material": "main",
+      "segment": 2,
+      "source": "ver1",
+      "citation": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4"
+    },
+    {
+      "lesson": "l10-woerter-prozess",
+      "material": "main",
+      "segment": 3,
+      "source": "ver1",
+      "citation": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4"
+    },
+    {
+      "lesson": "l10-woerter-prozess",
+      "material": "main",
+      "segment": 4,
+      "source": "ver1",
+      "citation": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4"
+    },
+    {
+      "lesson": "l10-woerter-prozess",
+      "material": "main",
+      "segment": 5,
+      "source": "milo",
+      "citation": "Wortgruppen aus Cicero, In Verrem 1,1 und Pro Milone 4"
+    },
+    {
+      "lesson": "l10-woerter-kontext",
+      "material": "main",
+      "segment": 1,
+      "source": "ver1",
+      "citation": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid"
+    },
+    {
+      "lesson": "l10-woerter-kontext",
+      "material": "main",
+      "segment": 2,
+      "source": "ep4",
+      "citation": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid"
+    },
+    {
+      "lesson": "l10-woerter-kontext",
+      "material": "main",
+      "segment": 3,
+      "source": "ver1",
+      "citation": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid"
+    },
+    {
+      "lesson": "l10-woerter-kontext",
+      "material": "main",
+      "segment": 4,
+      "source": "ars1",
+      "citation": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid"
+    },
+    {
+      "lesson": "l10-woerter-kontext",
+      "material": "main",
+      "segment": 5,
+      "source": "arch",
+      "citation": "Mehrdeutige Wörter aus Cicero, Plinius und Ovid"
+    },
+    {
+      "lesson": "l10-woerter-wendungen",
+      "material": "main",
+      "segment": 1,
+      "source": "ep1",
+      "citation": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)"
+    },
+    {
+      "lesson": "l10-woerter-wendungen",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)"
+    },
+    {
+      "lesson": "l10-woerter-wendungen",
+      "material": "main",
+      "segment": 3,
+      "source": "ver1",
+      "citation": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)"
+    },
+    {
+      "lesson": "l10-woerter-wendungen",
+      "material": "main",
+      "segment": 4,
+      "source": "ep4",
+      "citation": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)"
+    },
+    {
+      "lesson": "l10-woerter-wendungen",
+      "material": "main",
+      "segment": 5,
+      "source": "ep8",
+      "citation": "Wendungen aus Plinius (epistulae 1,2; 4,13; 8,16), Catull (c. 70) und Cicero (In Verrem 1,1)"
+    },
+    {
+      "lesson": "l10-formen-besonderheiten",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13"
+    },
+    {
+      "lesson": "l10-formen-besonderheiten",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13"
+    },
+    {
+      "lesson": "l10-formen-besonderheiten",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13"
+    },
+    {
+      "lesson": "l10-formen-besonderheiten",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13"
+    },
+    {
+      "lesson": "l10-formen-besonderheiten",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Formen aus Catull, Carmina 8; 5; 109; 51 und 13"
+    },
+    {
+      "lesson": "l10-satz-perioden",
+      "material": "main",
+      "segment": 1,
+      "source": "cael",
+      "citation": "Cicero, Pro Caelio 1 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-satz-sprachvergleich",
+      "material": "main",
+      "segment": 1,
+      "source": "ver1",
+      "citation": "Sätze aus Cicero, In Verrem 1,1 und Pro Ligario 4 sowie Plinius, Epistulae 4,13"
+    },
+    {
+      "lesson": "l10-satz-sprachvergleich",
+      "material": "main",
+      "segment": 2,
+      "source": "lig",
+      "citation": "Sätze aus Cicero, In Verrem 1,1 und Pro Ligario 4 sowie Plinius, Epistulae 4,13"
+    },
+    {
+      "lesson": "l10-satz-sprachvergleich",
+      "material": "main",
+      "segment": 3,
+      "source": "ep4",
+      "citation": "Sätze aus Cicero, In Verrem 1,1 und Pro Ligario 4 sowie Plinius, Epistulae 4,13"
+    },
+    {
+      "lesson": "l10-kursorisch",
+      "material": "main",
+      "segment": 1,
+      "source": "ep2",
+      "citation": "Plinius d. J., Epistulae 2,6 · Original (Auszug)"
+    },
+    {
+      "lesson": "l10-woerterbuch",
+      "material": "main",
+      "segment": 1,
+      "source": "arch",
+      "citation": "Cicero, Pro Archia 3 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-woerterbuch",
+      "material": "main",
+      "segment": 2,
+      "source": "arch",
+      "citation": "Cicero, Pro Archia 3 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 1,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 2,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 3,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 4,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 5,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 6,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 7,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 8,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 9,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 10,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 11,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 12,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 13,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "main",
+      "segment": 14,
+      "source": "catull",
+      "citation": "Catull, Carmina 13 · Original"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 1,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 2,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 3,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 4,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 5,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 6,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 7,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 8,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 9,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 10,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 11,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 12,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 13,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-uebersetzungen",
+      "material": "related",
+      "segment": 14,
+      "source": "schwenck13",
+      "citation": "Konrad Schwenck · An Fabullus, Übersetzung von 1818 (Wikisource)"
+    },
+    {
+      "lesson": "l10-recherche-praesentation",
+      "material": "main",
+      "segment": 1,
+      "source": "ep10",
+      "citation": "Plinius d. J., Epistulae 10,96 · Original (Auszug)"
+    }
+  ]
+}
