@@ -34,20 +34,25 @@ node geschichte-gymnasium-10/scripts/check-curriculum.mjs /path/to/geschichte-10
 
 ## Legacy card inventory
 
-[The proposal](../geschichte-gymnasium-10/replaces-de-by.json) accounts for
+[The approved mapping](../geschichte-gymnasium-10/replaces-de-by.json) accounts for
 the four Grade 10 cards. It records the upstream ZAM commit and the SHA-256 of
 the byte-exact fixture.
 
-| Legacy retrieval | Category | Proposed handling |
+| Legacy retrieval | Category | Handling |
 | --- | --- | --- |
-| Start date of Berlin Wall construction | A | Transfer to the identical date retrieval, subject to approval |
+| Start date of Berlin Wall construction | A | Transfer to the identical date retrieval |
 | Postwar order, Cold War and early division through 1961 | C | Keep active. The prompt spans Grade 9 background and Grade 10 material. |
-| Treaty that secured full sovereignty in 1990 | A | Transfer to the identical treaty retrieval, subject to approval |
+| Treaty that secured full sovereignty in 1990 | A | Transfer to the identical treaty retrieval |
 | Ostpolitik, the peaceful revolution and reunification | C | Keep active. Several lessons cover the topics through separate tasks. |
 
-The cell contains neither transfers nor retirements. The Grade 9 package
-records the four Grade 10 items as keep-active in its own inventory, so it
-claims no successor in Grade 9. The legacy Grade 9 and 11 cells teach earlier
+Thomas approved both transfers on 5 December 2026. Cell version
+`2026.12.2` declares the two replacements and retains both compound cards
+in active review. The CI migration check exercises first installation,
+upgrade from `2026.12.1`, repeat installation, and rollback when a learner
+already holds cards on both sides of a transfer.
+
+The Grade 9 package lists the four Grade 10 items as keep-active in its
+own inventory. The legacy Grade 9 and 11 cells teach earlier
 material. The Grade 12 and 13 cells remain in upper-secondary scope. The Grade
 13 items overlap with reunification but ask for a different date, broader
 explanations or a compound retrieval involving the legal basis of accession.

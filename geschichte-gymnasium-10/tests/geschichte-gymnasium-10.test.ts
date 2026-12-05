@@ -172,7 +172,6 @@ describe("progress and Studio integration", () => {
         expect(item.id).toMatch(ulid);
         expect(seen.has(item.id)).toBe(false);
         expect(item.source_link).toBe(atom.source_link);
-        expect(item).not.toHaveProperty("replaces");
         if (item.tier === "tier1_fast") {
           expect(item.fast_check?.options).toHaveLength(2);
           expect(item.fast_check?.options[0]).toBe(item.concept);
@@ -187,16 +186,19 @@ describe("progress and Studio integration", () => {
     expect(cell).not.toHaveProperty("retired_items");
   });
 
-  it("accounts for all legacy histories and leaves the proposal inactive", () => {
+  it("declares exactly the two approved transfers and keeps the compound cards active", () => {
     const old = legacy.atoms.flatMap((atom) => atom.practice_items);
     const items = cell.atoms.flatMap((atom) => atom.practice_items);
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-05");
     expect(mapping.rows.map((row) => row.de_by_id)).toEqual(old.map((item) => item.id));
     expect(mapping.rows.map((row) => [row.category, row.action])).toEqual([
-      ["A", "propose-replace-after-approval"], ["C", "keep-active"],
-      ["A", "propose-replace-after-approval"], ["C", "keep-active"],
+      ["A", "replace"], ["C", "keep-active"],
+      ["A", "replace"], ["C", "keep-active"],
     ]);
+    expect(items.flatMap((item) => (item.replaces ?? []).map((oldId) => [oldId, item.slug])).sort())
+      .toEqual(mapping.rows.filter((row) => row.action === "replace")
+        .map((row) => [row.de_by_id, row.academy_slug]).sort());
     for (const row of mapping.rows) {
       expect(row.de_by_cell).toBe(legacy.tile_id);
       if (row.academy_slug) expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);

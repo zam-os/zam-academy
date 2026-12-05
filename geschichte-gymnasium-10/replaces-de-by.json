@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "note": "Two atomic successors are proposed. Both compound prompts remain active.",
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas, 2026-12-05, in the Codex chat for zam-os/zam-academy#276: “Genehmigung für die Kartenübernahme erteilt.”",
+  "note": "The approval covers the two Grade 10 A replacements. Both compound prompts remain active.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
   "sources": [
@@ -21,7 +22,7 @@
       "de_by_question": "An welchem historischen Datum begann das SED-Regime der DDR unter Walter Ulbricht mit der Errichtung der Berliner Mauer zur Abriegelung der Sektorengrenze nach West-Berlin?",
       "category": "A",
       "academy_slug": "g10-berliner-mauer-datum",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both cards retrieve the exact start date of the construction and sealing of the Berlin Wall."
     },
     {
@@ -80,7 +81,7 @@
       "de_by_question": "Welcher völkerrechtliche Staatsvertrag zwischen den beiden deutschen Staaten und den vier Siegermächten des Zweiten Weltkriegs (USA, UdSSR, GB, Frankreich) stellte 1990 die volle Souveränität des vereinten Deutschlands wieder her?",
       "category": "A",
       "academy_slug": "g10-deutsche-einheit-zweiplusvier",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both cards retrieve the name of the treaty between the two German states and four powers that secured full sovereignty."
     },
     {

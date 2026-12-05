@@ -1,11 +1,11 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:geschichte-gymnasium-10",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Geschichte 10 Gymnasium (ZAM Academy)",
   "description": "16 Lektionen zur deutschen Teilung und Wiedervereinigung, zur europäischen Integration und zur globalisierten Welt. Mit Quellenwerkstätten und 48 ZAM-Lernkarten. Gymnasium Bayern, 10. Jahrgangsstufe.",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-05T13:15:10Z",
+  "published_at": "2026-12-05T13:54:30Z",
   "sources": [
     {
       "uri": "https://academy.zam-os.org/geschichte-gymnasium-10/",
@@ -418,7 +418,10 @@
               "Am 17. Juni 1953."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GAG0000000000000000J01"
+          ]
         },
         {
           "id": "01M935G8FSCAD82ZW15FGQ9A4D",
@@ -1050,7 +1053,10 @@
               "Der Einigungsvertrag."
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GAG0000000000000000J03"
+          ]
         },
         {
           "id": "01M935G8FYEJVDEHHBHR9MGN3J",
