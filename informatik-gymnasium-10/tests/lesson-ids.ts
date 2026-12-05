@@ -1,0 +1,18 @@
+export const LESSON_IDS = [
+  "inf10-klassendiagramm",
+  "inf10-fremdschluessel",
+  "inf10-sql-join",
+  "inf10-sql-filter",
+  "inf10-anomalien",
+  "inf10-verknuepfte-daten",
+  "inf10-array",
+  "inf10-referenzen",
+  "inf10-methodenaufruf",
+  "inf10-objekte-verwalten",
+  "inf10-objekte-bearbeiten",
+  "inf10-polymorphismus",
+  "inf10-projekt-planen",
+  "inf10-projekt-modell",
+  "inf10-projekt-umsetzen",
+  "inf10-projekt-test",
+] as const;
