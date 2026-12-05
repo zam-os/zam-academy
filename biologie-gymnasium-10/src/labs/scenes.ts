@@ -101,7 +101,7 @@ const immuneScene = (bars: LabBar[]) => {
       [352, 112, P.blue],
       [112, 166, P.blue],
     ].slice(0, antibodyCount).map(([x, y, color], i) =>
-      `<g class="lab-antibody delay-${(i % 3) + 1}" transform="translate(${x} ${y})" stroke="${color}" stroke-width="4" fill="none"><path d="M0 22V0l-16-16M0 0l16-16M-16-16l-8-10M16-16l8-10"/></g>`,
+      `<g transform="translate(${x} ${y})"><g class="lab-antibody delay-${(i % 3) + 1}" stroke="${color}" stroke-width="4" fill="none"><path d="M0 22V0l-16-16M0 0l16-16M-16-16l-8-10M16-16l8-10"/></g></g>`,
     ).join("")}
     <path d="M55 178C116 164 141 124 188 112S268 58 352 65" class="lab-curve" fill="none" stroke="${P.green}" stroke-width="${2.5 + memory / 25}"/>
     ${labTitle("Aktive und passive Abwehr")}

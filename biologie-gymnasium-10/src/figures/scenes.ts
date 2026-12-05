@@ -17,15 +17,15 @@ const cell = (
   </g>`;
 
 const bacterium = (x: number, y: number, color: string, cls = "") =>
-  `<g class="${cls}" transform="translate(${x} ${y}) rotate(-18)">
+  `<g transform="translate(${x} ${y}) rotate(-18)"><g class="${cls}">
     <rect x="-24" y="-10" width="48" height="20" rx="10" fill="${color}" fill-opacity=".28" stroke="${color}" stroke-width="2"/>
     <path d="M-14-2c8-7 18 7 27-2" stroke="${color}" stroke-width="2.2" fill="none"/>
     <line x1="-31" y1="0" x2="-24" y2="0" stroke="${color}" stroke-width="1.8"/>
     <line x1="24" y1="0" x2="32" y2="0" stroke="${color}" stroke-width="1.8"/>
-  </g>`;
+  </g></g>`;
 
 const virus = (x: number, y: number, color: string, cls = "") =>
-  `<g class="${cls}" transform="translate(${x} ${y})">
+  `<g transform="translate(${x} ${y})"><g class="${cls}">
     <circle r="17" fill="${color}" fill-opacity=".28" stroke="${color}" stroke-width="2.2"/>
     <circle r="5" fill="${color}" fill-opacity=".72"/>
     ${Array.from({ length: 8 }, (_, i) => {
@@ -36,18 +36,18 @@ const virus = (x: number, y: number, color: string, cls = "") =>
       const y2 = Math.sin(a) * 27;
       return `<line x1="${escNumber(x1)}" y1="${escNumber(y1)}" x2="${escNumber(x2)}" y2="${escNumber(y2)}" stroke="${color}" stroke-width="2"/><circle cx="${escNumber(x2)}" cy="${escNumber(y2)}" r="3" fill="${color}"/>`;
     }).join("")}
-  </g>`;
+  </g></g>`;
 
 const person = (x: number, y: number, color: string = P.blue, cls = "") =>
-  `<g class="${cls}" transform="translate(${x} ${y})" stroke="${color}" stroke-width="4.5" fill="none" stroke-linecap="round">
+  `<g transform="translate(${x} ${y})"><g class="${cls}" stroke="${color}" stroke-width="4.5" fill="none" stroke-linecap="round">
     <circle cy="-56" r="17" fill="${color}" fill-opacity=".15"/>
     <path d="M0-36v52M0-17l-34 27M0-17l34 27M0 16L-27 62M0 16l27 46"/>
-  </g>`;
+  </g></g>`;
 
 const antibody = (x: number, y: number, color: string = P.blue, cls = "") =>
-  `<g class="${cls}" transform="translate(${x} ${y})" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="round">
+  `<g transform="translate(${x} ${y})"><g class="${cls}" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="round">
     <path d="M0 14V0M0 0l-13-14M0 0l13-14M-13-14l-8-9M13-14l8-9"/>
-  </g>`;
+  </g></g>`;
 
 const flow = (x1: number, y1: number, x2: number, y2: number, color: string, cls = "scene-flow") =>
   `<g class="${cls}" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="round">

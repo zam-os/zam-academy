@@ -233,6 +233,9 @@ async function assertCourse(theme, width) {
         workshop: !!document.querySelector("#main #check-workshop"),
         lab: document.querySelector("#main [data-lab]")?.dataset.lab ?? null,
         labScene: !!document.querySelector("#main .lab-scene"),
+        positionedAnimations: document.querySelectorAll(
+          ".scene-microbe[transform], .scene-pulse[transform], .scene-runner[transform], .scene-hominin[transform], .lab-antibody[transform]",
+        ).length,
         badText: /\\b(NaN|undefined|Infinity)\\b/.test(document.querySelector("#main").innerText),
         overflows: document.documentElement.scrollWidth > window.innerWidth + 1,
       })`);
@@ -253,6 +256,7 @@ async function assertCourse(theme, width) {
           workshop: true,
           lab: lesson.lab ?? null,
           labScene: Boolean(lesson.lab),
+          positionedAnimations: 0,
           badText: false,
           overflows: false,
         },
@@ -289,6 +293,16 @@ try {
   await page("Emulation.setEmulatedMedia", {
     features: [{ name: "prefers-reduced-motion", value: "no-preference" }],
   });
+  if (saveScreenshots) {
+    for (const id of [
+      "b10-oekosystem-mensch",
+      "b10-immunsystem-allergien",
+      "b10-humanevolution-kulturevolution",
+    ]) {
+      await route(`#lesson=${id}&level=1`);
+      await screenshotAt(`motion-normal-${id}`, ".lesson-figure");
+    }
+  }
   await route("#lesson=b10-enzyme&level=1");
   const figClick = await evaluate(`(() => {
     document.querySelector('.exp-btn[data-part="2"]').click();

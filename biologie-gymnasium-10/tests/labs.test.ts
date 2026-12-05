@@ -34,6 +34,7 @@ it.each(Object.entries(LABS))(
       expect(graphic).toContain('class="lab-scene"');
       expect(graphic).toContain(`data-lab-scene="${kind}"`);
       expect(graphic).toContain('class="lab-value-bar"');
+      expect(graphic).not.toMatch(/class="[^"]*lab-antibody[^"]*"[^>]*transform=/);
       expect(graphic).not.toMatch(/NaN|undefined|Infinity/);
       expect(def.readout(state).length).toBeGreaterThan(20);
       def.goals(state).forEach((goal, index) => {

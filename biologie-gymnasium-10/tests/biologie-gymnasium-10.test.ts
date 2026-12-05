@@ -111,6 +111,7 @@ describe("course contract", () => {
         expect(renderFigure(id, 2)).toContain('data-part="2" role="tab" aria-selected="true"');
         expect(markup).not.toMatch(/\b(NaN|undefined|Infinity)\b/);
         expect(markup).not.toMatch(/<img[^>]+https?:/i);
+        expect(markup).not.toMatch(/class="(?:[^"]*\s)?(?:scene-microbe|scene-pulse|scene-runner|scene-hominin)(?:\s[^"]*)?"[^>]*transform=/);
       }
       expect(
         JSON.stringify({
