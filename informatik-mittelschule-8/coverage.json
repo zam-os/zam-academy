@@ -1,0 +1,326 @@
+{
+  "curriculum": {
+    "R": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/informatik/regelklasse",
+    "M": "https://www.lehrplanplus.bayern.de/fachlehrplan/mittelschule/8/informatik/mittlere-reife-klasse"
+  },
+  "checked": "2026-12-05",
+  "curriculum_sha256": {
+    "R": "68dd2acbb9e1ba507801f2a549057d5dddae616fa0817d447ad8a911a739b96b",
+    "M": "37d9c8ed24f3a83655edd4e3dd5f94228bf925873423288ec304000afead42b1"
+  },
+  "rows": [
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 1,
+      "competence": "beschreiben den Aufbau sowie die Nutzung digitaler Informationssysteme.",
+      "lessons": [
+        "ms8-informationssysteme",
+        "ms8-berufsportal"
+      ],
+      "status": "implemented",
+      "evidence": "The request model traces the browser, service, stored data and response. The search workshop shows how filters change a result list."
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 2,
+      "competence": "nutzen digitale Informationssysteme, um auf Basis der gewonnenen Informationen Entscheidungen zu treffen bzw. sich Kenntnisse anzueignen.",
+      "lessons": [
+        "ms8-berufsportal",
+        "ms8-informationssysteme"
+      ],
+      "status": "supported",
+      "evidence": "Students compare fictional placements or learning materials. Applying these criteria to a current offer or researching a topic on a live portal belongs in class."
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 3,
+      "competence": "stellen Möglichkeiten des Datenschutzes in Bezug auf die Verwendung von Internetdiensten und ‑anwendungen dar.",
+      "lessons": [
+        "ms8-datenschutz",
+        "ms8-big-data"
+      ],
+      "status": "implemented",
+      "evidence": "The workshops compare permissions, data use, recipients and the effect of profile-based recommendations. Transfer cases ask pupils to justify their decisions using the information provided."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 1,
+      "competence": "bedienen die Arbeitsoberfläche eines Tabellenkalkulationsprogramms.",
+      "lessons": [
+        "ms8-tabellenblatt"
+      ],
+      "status": "supported",
+      "evidence": "The workbook model offers cell selection, row and column coordinates, and a formula bar. Full operation of a spreadsheet application is practised in class."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 2,
+      "competence": "wenden angeleitet grundlegende Funktionsweisen eines Tabellenkalkulationsprogramms an, um numerische Inhalte von Zellen zu verknüpfen. Dabei beschreiben sie ihr Vorgehen.",
+      "lessons": [
+        "ms8-formeln",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "status": "supported",
+      "evidence": "The models recalculate formulas and show their references. Exercises accept typed formulas and values, with hints in Level 1. Building and explaining a complete workbook in a spreadsheet application remains classroom practice."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 1,
+      "competence": "erstellen – auch selbständig – in einer geeigneten Entwicklungsumgebung Objekte und verändern diese mit einfachen algorithmischen Bausteinen, um die objektorientierte Arbeitsweise anzuwenden.",
+      "lessons": [
+        "ms8-objekte-und-methoden",
+        "ms8-variablen-und-datentypen",
+        "ms8-schleifen-schachteln"
+      ],
+      "status": "supported",
+      "evidence": "Students construct and run a sequence of object commands, assign typed values and build a nested loop in the editor. Creating an object and its methods in a blank project remains classroom practice."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 2,
+      "competence": "verwenden einfache Entwicklungsumgebungen, um angeleitet Anwendungen zur Ein- und Ausgabe von Daten (z. B. Tic-Tac-Toe, Rätselspiel, Größenvergleich) zu implementieren. Dabei testen sie weitgehend selbständig ihre implementierten einfachen Anwendungen, um sie zu optimieren.",
+      "lessons": [
+        "ms8-eingabe-verarbeitung-ausgabe",
+        "ms8-programme-testen"
+      ],
+      "status": "supported",
+      "evidence": "The comparison and debugging workshops let pupils configure program blocks, run input cases and inspect outputs. An independently implemented application in a general development environment remains classroom practice."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 1,
+      "competence": "beschreiben selbständig den Aufbau sowie die Nutzung digitaler Informationssysteme.",
+      "lessons": [
+        "ms8-informationssysteme",
+        "ms8-berufsportal"
+      ],
+      "status": "implemented",
+      "evidence": "The request model traces the browser, service, stored data and response. The search workshop shows how filters change a result list. The transfer practice removes the guided hints to support greater independence."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 2,
+      "competence": "nutzen digitale Informationssysteme, um auf Basis der gewonnenen Informationen Entscheidungen zu treffen bzw. sich Kenntnisse anzueignen.",
+      "lessons": [
+        "ms8-berufsportal",
+        "ms8-informationssysteme"
+      ],
+      "status": "supported",
+      "evidence": "Students compare fictional placements or learning materials. Applying these criteria to a current offer or researching a topic on a live portal belongs in class."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 3,
+      "competence": "bewerten Möglichkeiten des Datenschutzes in Bezug auf die Verwendung von Internetdiensten und ‑anwendungen.",
+      "lessons": [
+        "ms8-datenschutz",
+        "ms8-big-data"
+      ],
+      "status": "implemented",
+      "evidence": "The workshops compare permissions, data use, recipients and the effect of profile-based recommendations. Transfer cases ask pupils to justify their decisions using the information provided. The transfer practice removes the guided hints to support greater independence."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 1,
+      "competence": "bedienen die Arbeitsoberfläche eines Tabellenkalkulationsprogramms.",
+      "lessons": [
+        "ms8-tabellenblatt"
+      ],
+      "status": "supported",
+      "evidence": "The workbook model offers cell selection, row and column coordinates, and a formula bar. Full operation of a spreadsheet application is practised in class."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 2,
+      "competence": "wenden weitgehend selbständig grundlegende Funktionsweisen eines Tabellenkalkulationsprogramms an, um numerische Inhalte von Zellen zu verknüpfen. Dabei beschreiben sie ihr Vorgehen.",
+      "lessons": [
+        "ms8-formeln",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "status": "supported",
+      "evidence": "The models recalculate formulas and show their references. Exercises accept typed formulas and values, with hints in Level 1. Building and explaining a complete workbook in a spreadsheet application remains classroom practice. The transfer practice removes the guided hints to support greater independence."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 1,
+      "competence": "erstellen selbständig in einer geeigneten Entwicklungsumgebung Objekte und verändern diese mit einfachen algorithmischen Bausteinen, um die objektorientierte Arbeitsweise anzuwenden.",
+      "lessons": [
+        "ms8-objekte-und-methoden",
+        "ms8-variablen-und-datentypen",
+        "ms8-schleifen-schachteln"
+      ],
+      "status": "supported",
+      "evidence": "Students construct and run a sequence of object commands, assign typed values and build a nested loop in the editor. Creating an object and its methods in a blank project remains classroom practice. The transfer practice removes the guided hints to support greater independence."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 2,
+      "competence": "verwenden einfache Entwicklungsumgebungen, um weitgehend selbständig Anwendungen zur Ein- und Ausgabe von Daten (z. B. Tic-Tac-Toe, Rätselspiel, Größenvergleich) zu implementieren. Dabei testen sie weitgehend selbständig ihre implementierten einfachen Anwendungen, um sie zu optimieren.",
+      "lessons": [
+        "ms8-eingabe-verarbeitung-ausgabe",
+        "ms8-programme-testen"
+      ],
+      "status": "supported",
+      "evidence": "The comparison and debugging workshops let pupils configure program blocks, run input cases and inspect outputs. An independently implemented application in a general development environment remains classroom practice. The transfer practice removes the guided hints to support greater independence."
+    }
+  ],
+  "contents": [
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 1,
+      "content": "digitale Informationssysteme (z. B. Systeme zur Berufsfindung, E‑Learning-Systeme)",
+      "lessons": [
+        "ms8-informationssysteme",
+        "ms8-berufsportal"
+      ],
+      "evidence": "A model of a learning platform and a placement search portal connect service operations and learner decisions."
+    },
+    {
+      "track": "R",
+      "lb": "1",
+      "position": 2,
+      "content": "Datenschutz (z. B. Sichten von Datenschutzbedingungen, Verwendung der preisgegebenen Daten durch Konzerne, Schutzmaßnahmen, Big Data)",
+      "lessons": [
+        "ms8-datenschutz",
+        "ms8-big-data"
+      ],
+      "evidence": "A model privacy notice and permission controls show data, purposes and recipients. The click-count visual contrasts group totals and individual profiles."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 1,
+      "content": "Tabellenkalkulation: Besonderheiten der Arbeitsoberfläche (Zellen, Zeilen, Spalten), Zellbezüge (relativ, absolut)",
+      "lessons": [
+        "ms8-tabellenblatt",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "evidence": "Selecting coordinates and copying formulas highlights referenced cells, relative changes and a fixed address."
+    },
+    {
+      "track": "R",
+      "lb": "2",
+      "position": 2,
+      "content": "mathematische Verknüpfung von Zellen, Formeln und ihre Bestandteile (z. B. Grundrechenarten)",
+      "lessons": [
+        "ms8-formeln",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "evidence": "Four operators, references and brackets are modelled and used in typed formula exercises."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 1,
+      "content": "algorithmische Strukturen (z. B. Methoden, Anweisung, Sequenz, Bedingung, Alternative, Wiederholung sowie deren Schachtelung)",
+      "lessons": [
+        "ms8-objekte-und-methoden",
+        "ms8-eingabe-verarbeitung-ausgabe",
+        "ms8-schleifen-schachteln",
+        "ms8-programme-testen"
+      ],
+      "evidence": "The figure, comparison and lamp grid model methods, instructions, sequence, alternatives and nested loops. Test cases check outputs at the boundary."
+    },
+    {
+      "track": "R",
+      "lb": "3",
+      "position": 2,
+      "content": "Variablenkonzept (z. B. Bezeichner, Datentypen, Wertzuweisung)",
+      "lessons": [
+        "ms8-variablen-und-datentypen",
+        "ms8-eingabe-verarbeitung-ausgabe"
+      ],
+      "evidence": "Variables store a numerical value, a string or a Boolean, and comparison programs read and process input."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 1,
+      "content": "digitale Informationssysteme (z. B. Systeme zur Berufsfindung, E‑Learning-Systeme)",
+      "lessons": [
+        "ms8-informationssysteme",
+        "ms8-berufsportal"
+      ],
+      "evidence": "A model of a learning platform and a placement search portal connect service operations and learner decisions."
+    },
+    {
+      "track": "M",
+      "lb": "1",
+      "position": 2,
+      "content": "Datenschutz (z. B. Sichten von Datenschutzbedingungen, Verwendung der preisgegebenen Daten durch Konzerne, Schutzmaßnahmen, Big Data)",
+      "lessons": [
+        "ms8-datenschutz",
+        "ms8-big-data"
+      ],
+      "evidence": "A model privacy notice and permission controls show data, purposes and recipients. The click-count visual contrasts group totals and individual profiles."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 1,
+      "content": "Tabellenkalkulation: Besonderheiten der Arbeitsoberfläche (Zellen, Zeilen, Spalten), Zellbezüge (relativ, absolut)",
+      "lessons": [
+        "ms8-tabellenblatt",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "evidence": "Selecting coordinates and copying formulas highlights referenced cells, relative changes and a fixed address."
+    },
+    {
+      "track": "M",
+      "lb": "2",
+      "position": 2,
+      "content": "Mathematische Verknüpfung von Zellen, Formeln und ihre Bestandteile (z. B. Grundrechenarten)",
+      "lessons": [
+        "ms8-formeln",
+        "ms8-relative-bezuege",
+        "ms8-absolute-bezuege"
+      ],
+      "evidence": "Four operators, references and brackets are modelled and used in typed formula exercises."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 1,
+      "content": "algorithmische Strukturen (z. B. Methoden, Anweisung, Sequenz, Bedingung, Alternative, Wiederholung sowie deren Schachtelung)",
+      "lessons": [
+        "ms8-objekte-und-methoden",
+        "ms8-eingabe-verarbeitung-ausgabe",
+        "ms8-schleifen-schachteln",
+        "ms8-programme-testen"
+      ],
+      "evidence": "The figure, comparison and lamp grid model methods, instructions, sequence, alternatives and nested loops. Test cases check outputs at the boundary."
+    },
+    {
+      "track": "M",
+      "lb": "3",
+      "position": 2,
+      "content": "Variablenkonzept (z. B. Bezeichner, Datentypen, Wertzuweisung)",
+      "lessons": [
+        "ms8-variablen-und-datentypen",
+        "ms8-eingabe-verarbeitung-ausgabe"
+      ],
+      "evidence": "Variables store a numerical value, a string or a Boolean, and comparison programs read and process input."
+    }
+  ],
+  "optional_lessons": []
+}
