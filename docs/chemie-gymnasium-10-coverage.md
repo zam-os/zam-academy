@@ -36,14 +36,14 @@ diprotic transfer exercise for the NTG. It has no pH titration curve.
 
 ## Legacy card evidence
 
-The [proposal](../chemie-gymnasium-10/replaces-de-by.json) references five
+The [approved mapping](../chemie-gymnasium-10/replaces-de-by.json) references five
 byte-exact ZAM fixture snapshots from the source commit it records. It
 reviews both named Grade 10 cells, two Grade 9 cells with remaining
 Grade 10 material and the Grade 11 carbohydrate cell. The Grade 11 amino
 acid and polymers cells were considered. Their combined prompts do not
 match the overview of peptide condensation or esters in Grade 10.
 
-| Source | A: proposed single-card transfer | C: keep active |
+| Source | A: single-card transfer | C: handled without a Grade 10 transfer |
 | --- | --- | --- |
 | Grade 10 hydrocarbons | Acyclic alkane formula | 3 |
 | Grade 10 oxygen-containing groups | Secondary alcohol oxidation, ester condensation | 2 |
@@ -51,9 +51,16 @@ match the overview of peptide condensation or esters in Grade 10.
 | Grade 9 stoichiometry and protolysis | Brønsted acid as proton donor | 3 |
 | Grade 11 carbohydrates | Glucose hemiacetal, why sucrose is nonreducing | 2 |
 
-Seven A proposals await Thomas's approval of the mappings, including
-the proposed ownership of neighboring-grade prompts. There are zero B
+Thomas approved the seven A mappings, including the neighboring-grade
+assignments, in the Codex chat for PR #272 on 2026-12-05. Cell version
+`2026.12.2` carries these seven explicit `replaces` links. There are zero B
 and thirteen C rows. The Grade 8 Avogadro and Grade 9 Daniell-electrode
-transfers already have owners. The Grade 10 cell declares zero transfers
-or retirements. Run `node chemie-gymnasium-10/scripts/verify-legacy-snapshots.mjs`
-from the repository root to verify the source hashes and prompt inventory.
+transfers retain their existing owners. No additional items are retired.
+
+Run `node chemie-gymnasium-10/scripts/verify-legacy-snapshots.mjs` from the
+repository root to check the source hashes and prompt inventory. Run
+`ZAM_CORE=<file URL to zam-core dist/index.js> node chemie-gymnasium-10/scripts/validate-migration.mjs`
+to verify that the seven transfers preserve card IDs, scheduler state and
+review events. The migration check also covers previously migrated Grade 8
+and 9 cards, repeat installation, and rejection when the same learner has
+cards on both IDs.

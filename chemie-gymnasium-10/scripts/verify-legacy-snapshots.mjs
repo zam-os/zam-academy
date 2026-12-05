@@ -3,10 +3,10 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 const packageUrl = new URL("../", import.meta.url);
-const mapping = JSON.parse(readFileSync(new URL("replaces-de-by.json", packageUrl)));
+export const mapping = JSON.parse(readFileSync(new URL("replaces-de-by.json", packageUrl)));
 const covered = new Set();
 
-for (const source of mapping.sources) {
+export const legacyTiles = mapping.sources.map((source) => {
   const snapshot = readFileSync(new URL(source.file, packageUrl));
   assert.equal(createHash("sha256").update(snapshot).digest("hex"), source.sha256, source.file);
   const oldTile = JSON.parse(snapshot);
@@ -24,7 +24,8 @@ for (const source of mapping.sources) {
       assert.equal(rows[0].de_by_question, prompt, item.id);
     }
   }
-}
+  return oldTile;
+});
 
 assert.equal(covered.size, mapping.rows.length);
 console.log(`Verified ${mapping.sources.length} byte-exact legacy snapshots and ${covered.size} mapped items.`);

@@ -48,27 +48,32 @@ describe("Published cell contract", () => {
     }
   });
 
-  it("ships proposal-only history mappings with unique existing successors", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("transfers exactly the seven approved history mappings", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-05");
     expect(mapping.rows).toHaveLength(20);
     expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(mapping.rows.length);
     expect(new Set(cards.map((card) => card.slug)).size).toBe(cards.length);
-    const proposed = mapping.rows.filter((row) => row.category === "A");
-    expect(proposed).toHaveLength(7);
-    expect(new Set(proposed.map((row) => row.academy_slug)).size).toBe(7);
+
+    const approved = mapping.rows.filter((row) => row.category === "A");
+    expect(approved).toHaveLength(7);
+    expect(new Set(approved.map((row) => row.academy_slug)).size).toBe(7);
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(30);
       if (row.category === "A") {
+        expect(row.action).toBe("replace");
         expect(cards.some((card) => card.slug === row.academy_slug)).toBe(true);
-        expect(row.action).toBe("propose-replace-after-approval");
       } else {
         expect(row.category).toBe("C");
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
+
     expect(cell).not.toHaveProperty("retired_items");
-    for (const card of cards) expect(card).not.toHaveProperty("replaces");
+    const transfers = cards.flatMap((card: { slug: string; replaces?: string[] }) =>
+      (card.replaces ?? []).map((oldId) => [oldId, card.slug]),
+    );
+    expect(transfers.sort()).toEqual(approved.map((row) => [row.de_by_id, row.academy_slug]).sort());
   });
 });

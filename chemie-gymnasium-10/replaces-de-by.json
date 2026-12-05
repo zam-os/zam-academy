@@ -1,7 +1,8 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-05",
+  "source": "Thomas approved all seven proposed transfers, including the neighboring-grade items, in the Codex chat for PR #272 on 2026-12-05: “Kartenübernahmen sind freigegeben. Du darfst als Admin mergen!”",
   "source_repository": "zam-os/zam",
   "source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
   "sources": [
@@ -43,7 +44,7 @@
       "de_by_question": "Was geschieht mit der Oxidationszahl (OZ) eines Atoms während eines Oxidationsvorgangs (Elektronenabgabe)?",
       "category": "A",
       "academy_slug": "c10g-oxidation-zahl-steigt",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both ask whether oxidation increases or decreases the oxidation number. Grade 9 left this retrieval active for Grade 10 or 11."
     },
     {
@@ -97,7 +98,7 @@
       "de_by_question": "Wie ist eine Säure nach der modernen Säure-Base-Definition von Johannes Brønsted charakterisiert?",
       "category": "A",
       "academy_slug": "c10g-saeure-protonendonator",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same single retrieval: a Brønsted acid donates a proton. Grade 8 explicitly left the card active for Grade 10."
     },
     {
@@ -115,7 +116,7 @@
       "de_by_question": "Wie lautet die allgemeine Summenformel der unverzweigten und verzweigten kettenförmigen Alkane (gesättigte Kohlenwasserstoffe)?",
       "category": "A",
       "academy_slug": "c10g-kettenfoermige-alkane-formel",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both retrieve the same general molecular formula of saturated acyclic hydrocarbons, now in the HG–SWG Grade 10 molecule unit."
     },
     {
@@ -151,7 +152,7 @@
       "de_by_question": "Zu welchem Oxidationsprodukt führt die milde Oxidation eines sekundären Alkohols (z. B. Propan-2-ol)?",
       "category": "A",
       "academy_slug": "c10g-sekundaer-keton",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both retrieve the ketone produced by mild oxidation of a secondary alcohol such as propan-2-ol."
     },
     {
@@ -169,7 +170,7 @@
       "de_by_question": "Zu welchem Reaktionstyp gehört die säurekatalysierte Bildung eines Carbonsäureesters aus einer Carbonsäure und einem Alkohol unter Abspaltung von Wasser?",
       "category": "A",
       "academy_slug": "c10g-ester-kondensationstyp",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both ask learners to identify acid-catalyzed ester formation with loss of water as condensation."
     },
     {
@@ -187,7 +188,7 @@
       "de_by_question": "Welche funktionelle Gruppe entsteht bei der intramolekularen Ringbildung von D-Glucose (Halbacetalbildung zwischen C1-Aldehydgruppe und C5-Hydroxygruppe)?",
       "category": "A",
       "academy_slug": "c10g-glucose-halbacetal",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both retrieve the cyclic hemiacetal formed at the anomeric carbon when open-chain glucose closes to a six-membered ring."
     },
     {
@@ -205,7 +206,7 @@
       "de_by_question": "Warum reagiert der Haushaltszucker Saccharose (Rohrzucker) im Gegensatz zu Maltose (Malzzucker) bei der Fehling-Probe negativ (nicht-reduzierender Zucker)?",
       "category": "A",
       "academy_slug": "c10g-saccharose-fehling",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Both retrieve why sucrose is nonreducing because both anomeric centers are bound. The contrast with maltose in the legacy question is contextual."
     },
     {

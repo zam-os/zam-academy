@@ -10,8 +10,8 @@ formulas. Progress is stored locally in the browser.
 
 The [coverage matrix](coverage.json) links the official competency statements
 to the app. The [coverage and legacy card record](../docs/chemie-gymnasium-10-coverage.md)
-describes the classroom work supported by the models and the proposed legacy
-card mappings. The [ZAM cell](cell.json) contains 115 cards with lesson links.
+describes the classroom work supported by the models and the seven approved
+legacy card transfers. The [ZAM cell](cell.json) contains 115 cards with lesson links.
 Package version 0.0 is open for teacher review.
 
 ```sh
