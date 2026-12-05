@@ -284,8 +284,8 @@ test("the atlas omits untaught subjects instead of promising future packages", (
   );
   assert.equal(geography.total, 2);
   assert.equal(
-    geography.children.find((n) => n.school.id === "mittelschule").label,
-    "Geschichte/Politik/Geographie",
+    geography.children.find((n) => n.school.id === "mittelschule").pkg.app,
+    "geographie-mittelschule-10",
   );
   for (const gap of registry.kein_unterricht) {
     const subject = schoolSubject(trees, gap.grade, gap.fach);
@@ -492,7 +492,11 @@ test("GPG is reachable through all three paths in both lenses, including grades 
 });
 
 function withGpgPackage() {
-  const data = structuredClone(registry);
+  // Model the empty Grade 10 slot independently of the live Academy catalog.
+  const baseline = structuredClone(registry);
+  baseline.pakete = baseline.pakete.filter((p) =>
+    !(p.fach === "gpg" && p.grade === 10 && p.school === "mittelschule"),
+  );
   const p = {
     id: "gpg-mittelschule-10",
     app: "gpg-mittelschule-10",
@@ -506,13 +510,13 @@ function withGpgPackage() {
     gebiete: [],
     lang: ["de"],
   };
-  data.pakete.push(p);
-  return { data, p };
+  const data = { ...baseline, pakete: [...baseline.pakete, p] };
+  return { baseline, data, p };
 }
 
 test("one future GPG package replaces its shared placeholder and is counted once", () => {
-  const { data, p } = withGpgPackage();
-  const before = atlasTrees(),
+  const { baseline, data, p } = withGpgPackage();
+  const before = atlasTrees(baseline),
     after = atlasTrees(data);
   for (const path of ["geschichte", "pug", "geographie"]) {
     const node = schoolSubject(after, 10, path).children.find(
@@ -680,7 +684,7 @@ test("the coverage matrix exposes the same Informatics course in all three grade
 });
 
 test("the coverage matrix links all three paths to one future package and counts the offer once", () => {
-  const { data, p } = withGpgPackage(),
+  const { baseline, data, p } = withGpgPackage(),
     { nodes, visits } = matrix(data);
   const links = descendants(nodes.matrix).filter(
     (n) =>
@@ -700,14 +704,14 @@ test("the coverage matrix links all three paths to one future package and counts
   const caption = descendants(nodes.matrix)
     .find((n) => n.tag === "caption")
     .children.join("");
-  const before = descendants(matrix(registry).nodes.matrix)
+  const before = descendants(matrix(baseline).nodes.matrix)
     .find((n) => n.tag === "caption")
     .children.join("");
   const readyBefore = Number(before.match(/(\d+) von /)?.[1]);
   assert.ok(Number.isFinite(readyBefore));
   assert.ok(caption.includes(`${readyBefore + 1} von `));
   assert.equal(caption.replace(`${readyBefore + 1} von `, `${readyBefore} von `), before);
-  const planned = descendants(matrix(registry).nodes.matrix).filter((n) =>
+  const planned = descendants(matrix(baseline).nodes.matrix).filter((n) =>
     n.attrs["aria-label"]?.startsWith(
       "Geschichte/Politik/Geographie Klasse 10,",
     ),

@@ -90,6 +90,7 @@
   "gpg-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "gpg-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
+  "geographie-mittelschule-10": {"appChecks": ["verify-release", "check-curriculum"]},
   "hsu-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "informatik-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "informatik-gymnasium-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
