@@ -1,0 +1,815 @@
+{
+  "schema": 1,
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/franzoesisch/1-2-fremdsprache",
+  "checked": "2026-12-04",
+  "curriculum_file": "tests/fixtures/lehrplanplus-f10-gymnasium.html",
+  "curriculum_sha256": "1ba49289e12aef837c88cf7462b1f32c235fd535ee83b8296dd171af2ab3343a",
+  "school_type": "gymnasium",
+  "grade": 10,
+  "subject": "franzoesisch",
+  "sequences": [
+    "F1",
+    "F2"
+  ],
+  "core_lessons": 64,
+  "scope_note": "Französisch 10 gilt am bayerischen Gymnasium gemeinsam für die 1. und 2. Fremdsprache. Die 51 Kompetenzerwartungen und sieben ausdrücklich gelisteten Themeninhalte werden in 64 curriculumsgebundenen Kernlektionen abgedeckt; vier kleine optionale landeskundliche Ergänzungen stammen aus dem übernommenen Französisch-10-Shell. Beide Sprachfolgen benötigen deshalb keine getrennten Cellen.",
+  "neighbours": [
+    {
+      "grade": 9,
+      "track": "F1",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/1-fremdsprache",
+      "file": "tests/fixtures/lehrplanplus-f9-1.html",
+      "sha256": "636932fbe44a631f3b627bf1d4be472247b884c437585d55ad59607fbee6eed6"
+    },
+    {
+      "grade": 9,
+      "track": "F2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/franzoesisch/2-fremdsprache",
+      "file": "tests/fixtures/lehrplanplus-f9-2.html",
+      "sha256": "8d89c7bcab532f77294ad1c2e6e835b78a9ce7a689130054ce8779bd68be0a91"
+    },
+    {
+      "grade": 11,
+      "track": "F1/F2",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/franzoesisch/1-2-fremdsprache",
+      "file": "tests/fixtures/lehrplanplus-f11.html",
+      "sha256": "d9be36b0ef7ca917376a2888f4e9e8e2121fa71a0c3172a122121f0ab008fefe"
+    }
+  ],
+  "outside_app": [
+    "Authentische Hör- und Hörsehtexte in natürlicher Geschwindigkeit, natürliche Aussprache und spontane Sprechsituationen werden mit echten Medien und Gesprächspartnern geübt.",
+    "Mündliche Präsentationen, Diskussionen, Rollenspiele, Bewerbungsgespräche und simultane Sprachmittlung bewertet die App nicht.",
+    "Aktuelle Ereignisse und Angaben zu Städten, Kulturangeboten, Wahlen oder Verkehr werden über aktuelle Quellen in Unterricht oder eigener Recherche geprüft; die Lektionen trainieren Methodik an eigenen Beispielen.",
+    "Eigene Schreibtexte werden mit Kriterien und Musterlösung verglichen und von den Lernenden selbst eingeschätzt, nicht automatisch bewertet."
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.1",
+      "kind": "expectation",
+      "competence": "verstehen ggf. leicht didaktisierte, anspruchsvollere, klar gegliederte, auch von Sprecherinnen und Sprechern der Frankophonie in Standardsprache gesprochene Hör- und Hörsehtexte aus authentischen Quellen – auch mit begrenzt unbekanntem Wortschatz – global und im Detail, z. B. einfache Reden, (Internet-)Radio- bzw. Fernsehsendungen und Nachrichten zu bekannten Themen, Film(ausschnitt)e, Werbefilme, Auszüge aus Hörbüchern.",
+      "lessons": [
+        "fr-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.2",
+      "kind": "expectation",
+      "competence": "verstehen und erschließen annotierte bzw. leicht didaktisierte Texte aus authentischen Quellen mit einem klaren Aufbau aus Themenfeldern ihres Interessen- und Erfahrungsbereiches mit teilweise unbekanntem Sprachmaterial, z. B. aus der Jugendliteratur oder der Presse, auch in ihren digitalen Erscheinungsformen.",
+      "lessons": [
+        "fr-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.3",
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen, ggf. aus mehreren Quellen, z. B. auch für kurze (digitale) Präsentationen.",
+      "lessons": [
+        "fr-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.4",
+      "kind": "expectation",
+      "competence": "tragen vorbereitete Präsentationen auch zu weniger vertrauten Themen (z. B. Leben in der Großstadt, deutsch-französische Beziehungen, Maghreb) mithilfe von Stichworten und ggf. unter Verwendung von digitalen Präsentationsformen vor und begründen dabei ihren Standpunkt.",
+      "lessons": [
+        "fr-kurzpraesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.5",
+      "kind": "expectation",
+      "competence": "nehmen an Gesprächen und Diskussionen über weitgehend vertraute Themen teil.",
+      "lessons": [
+        "fr-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.6",
+      "kind": "expectation",
+      "competence": "drücken persönliche Meinungen und Gefühle wie Überraschung, Freude, Trauer, Interesse, Gleichgültigkeit mit einem breiteren Spektrum sprachlicher Mittel aus und reagieren auf entsprechende Äußerungen.",
+      "lessons": [
+        "fr-erfahrungen-plaene",
+        "fr-meinung-gefuehle"
+      ],
+      "status": "implemented",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“; „Meinungen und Gefühle differenziert ausdrücken“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.7",
+      "kind": "expectation",
+      "competence": "bewältigen routinemäßige Gesprächssituationen, die meisten Konflikt- und Dienstleistungsgespräche sowie einfache Bewerbungsgespräche, z. B. für einen Ferienjob, auch virtuell.",
+      "lessons": [
+        "fr-dienstleistung-konflikt"
+      ],
+      "status": "supported",
+      "evidence": "„Konflikt- und Dienstleistungsgespräche führen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.8",
+      "kind": "expectation",
+      "competence": "nehmen in Gesprächen und Diskussionen unter Verwendung mehrerer Argumente zu den Standpunkten anderer Stellung und drücken höflich Überzeugungen, Meinungen, Zustimmung und Ablehnung aus, ggf. auch in virtuellen Konferenzen.",
+      "lessons": [
+        "fr-stellung-nehmen"
+      ],
+      "status": "supported",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.9",
+      "kind": "expectation",
+      "competence": "verfassen etwas längere, auch zusammenfassende, Texte (z. B. Erläuterung von bildlichen und grafischen Darstellungen, Charakterisierungen auch von literarischen Figuren, Rezensionen zu einem Buch oder einem Film) zu einer etwas größeren Bandbreite von vertrauten Themen.",
+      "lessons": [
+        "fr-erfahrungen-plaene",
+        "fr-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“; „Längere Texte für Forum, Schülerzeitung und Reisebericht“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.10",
+      "kind": "expectation",
+      "competence": "argumentieren in einfacher Weise, indem sie Behauptungen und Hypothesen aufstellen und auf nachvollziehbare Weise ihre Meinung äußern und begründen, z. B. auch in Beiträgen zu einem Internet-Forum.",
+      "lessons": [
+        "fr-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.11",
+      "kind": "expectation",
+      "competence": "berücksichtigen bei der Texterstellung ggf. die Konventionen der geforderten Textsorte (z. B. Anfragen/Reklamationen, Bewerbungen für einen Ferienjob, Leserbriefe) sowie den Situations- und Adressatenbezug.",
+      "lessons": [
+        "fr-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.12",
+      "kind": "expectation",
+      "competence": "erstellen ihre Texte strukturiert und kohärent und verwenden bei der sprachlichen Gestaltung Konnektoren.",
+      "lessons": [
+        "fr-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.13",
+      "kind": "expectation",
+      "competence": "behelfen sich bei sprachlichen Schwierigkeiten mit Vermeidungsstrategien sowie geeigneten Hilfsmitteln und überarbeiten ihre Texte sprachlich und stilistisch, z. B. Wortschatz, Gebrauch der Zeiten.",
+      "lessons": [
+        "fr-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.14",
+      "kind": "expectation",
+      "competence": "dolmetschen längere und nicht zu komplexe Gespräche und Äußerungen in Standardsituationen bzw. geben deren Inhalte zusammenfassend wieder, z. B. Begegnungen im Rahmen von Ferienjobs und Städtepartnerschaften.",
+      "lessons": [
+        "fr-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Als Sprachmittler in Problemsituationen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.15",
+      "kind": "expectation",
+      "competence": "übertragen, vom Deutschen ins Französische und vereinzelt auch umgekehrt, mündlich bzw. schriftlich sinngemäß sowie situations- und adressatengerecht die geforderten Informationen auch aus längeren, nicht zu komplexen, ggf. auch digitalen Texten (z. B. Stellenanzeigen für Ferienjobs, Diskussionen in Internetforen, Äußerungen in Videoportalen), deren Inhalt sich weitgehend auf ihre unmittelbare Lebenswelt bezieht.",
+      "lessons": [
+        "fr-mediation-deutsch",
+        "fr-uebersetzen",
+        "fr-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Französische Texte auf Deutsch sinngemäß wiedergeben“; „Übersetzen: Wortgleichungen und ihre Grenzen“; „Als Sprachmittler in Problemsituationen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 1,
+      "unit": "1.1",
+      "code": "1.1.16",
+      "kind": "expectation",
+      "competence": "umschreiben zunehmend flexibel.",
+      "lessons": [
+        "fr-mediation-deutsch",
+        "fr-uebersetzen",
+        "fr-sprachmittler-probleme",
+        "fr-discours-indirect-passe"
+      ],
+      "status": "implemented",
+      "evidence": "„Französische Texte auf Deutsch sinngemäß wiedergeben“; „Übersetzen: Wortgleichungen und ihre Grenzen“; „Als Sprachmittler in Problemsituationen“; „Discours et interrogation indirects au passé“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.1",
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, werten und bringen Gefühle zum Ausdruck: formation du subjonctif présent principaux déclencheurs du subjonctif (aussi conjonctions) verbes irréguliers : « craindre », « se plaindre »",
+      "lessons": [
+        "fr-subjonctif-formes"
+      ],
+      "status": "implemented",
+      "evidence": "„Subjonctif présent: Formen und Auslöser“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.2",
+      "kind": "expectation",
+      "competence": "geben Äußerungen anderer in der Vergangenheit wieder: discours indirect au passé interrogation indirecte (aussi avec « ce qui » / « ce que ») au passé",
+      "lessons": [
+        "fr-discours-indirect-passe"
+      ],
+      "status": "implemented",
+      "evidence": "„Discours et interrogation indirects au passé“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.3",
+      "kind": "expectation",
+      "competence": "verstehen und formulieren selbst Handlungsperspektiven: voix passive d'autres moyens d'exprimer le passif (« on », forme pronominale de sens passif)",
+      "lessons": [
+        "fr-voix-passive"
+      ],
+      "status": "implemented",
+      "evidence": "„La voix passive und ihre Ersatzformen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.4",
+      "kind": "expectation",
+      "competence": "verstehen Handlungsschritte in authentischen literarischen Texten: réceptif : passé simple (3e personne du singulier et du pluriel)",
+      "lessons": [
+        "fr-passe-simple-receptif"
+      ],
+      "status": "implemented",
+      "evidence": "„Passé simple rezeptiv verstehen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 2,
+      "unit": "1.2.2",
+      "code": "1.2.2.5",
+      "kind": "expectation",
+      "competence": "optimieren Texte selbständig sprachlich: accord du participe passé avec avoir révision de chapitres importants, surtout : verbes irréguliers temps et modes phrases complexes",
+      "lessons": [
+        "fr-rechtschreibung",
+        "fr-ne-pas-non-plus-ne-que",
+        "fr-ce-qui-ce-que",
+        "fr-adverbes",
+        "fr-conditionnel-formes",
+        "fr-conditionnel-emploi",
+        "fr-si-irreel",
+        "fr-courir-recevoir",
+        "fr-suivre-vivre",
+        "fr-wdh-zeiten-modi",
+        "fr-wdh-adjektiv",
+        "fr-wdh-objektpronomen",
+        "fr-wdh-verneinung",
+        "fr-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“; „ne … pas non plus und ne … que“; „Die Relativpronomen ce qui und ce que“; „Adverbien auf -ment und unregelmäßige Adverbien“ sowie 10 weitere Wiederholungslektionen: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.1",
+      "kind": "expectation",
+      "competence": "wenden im Rahmen der erarbeiteten Kommunikationssituationen und Themen den Grundwortschatz sicher an.",
+      "lessons": [
+        "fr-wortschatz-bewerbung",
+        "fr-wortschatz-umwelt-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Wortschatz: Umweltschutz und soziales Engagement“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.2",
+      "kind": "expectation",
+      "competence": "verfügen in größerem Umfang über einen an ihren individuellen Interessen orientierten ergänzenden Wortschatz.",
+      "lessons": [
+        "fr-wortschatz-bewerbung",
+        "fr-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Eigener Wortschatz: Berufswünsche und Interessen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.3",
+      "kind": "expectation",
+      "competence": "umschreiben zunehmend flexibel und formulieren recht geschickt um.",
+      "lessons": [
+        "fr-passiv-ersatz",
+        "fr-umschreiben"
+      ],
+      "status": "implemented",
+      "evidence": "„Das deutsche Passiv französisch wiedergeben“; „Umschreiben: Synonyme, Antonyme und Erklärungen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.4",
+      "kind": "expectation",
+      "competence": "beherrschen die wesentlichen grammatikalischen Begriffe der französischen Sprache.",
+      "lessons": [
+        "fr-imperatif-etre-avoir"
+      ],
+      "status": "implemented",
+      "evidence": "„Ratschläge und Befehle: Sois calme! N’aie pas peur!“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.5",
+      "kind": "expectation",
+      "competence": "wenden den erforderlichen Wortschatz zur Realisierung von Schreibabsichten in einfachen argumentativen Texten an, z. B. trouver + adjectif exprimant un jugement + que, être + adjectif exprimant un sentiment + que, regretter que, cela m’étonne que.",
+      "lessons": [
+        "fr-meinung-gefuehle",
+        "fr-subjonctif-formes",
+        "fr-subjonctif-wendungen",
+        "fr-imperatif-etre-avoir"
+      ],
+      "status": "implemented",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“; „Wertungen und Gefühle: Wendungen mit Subjonctif“; „Ratschläge und Befehle: Sois calme! N’aie pas peur!“; „Subjonctif présent: Formen und Auslöser“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.6",
+      "kind": "expectation",
+      "competence": "verneinen Aussagen auch mit « ne ... ni ... ni ... » / « ni … ni … ne … », « ne ... pas encore » und « ne ... aucun ».",
+      "lessons": [
+        "fr-ne-pas-non-plus-ne-que",
+        "fr-wdh-verneinung"
+      ],
+      "status": "implemented",
+      "evidence": "„ne … pas non plus und ne … que“; „Wiederholung: Verneinungen und ihre Stellung“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.7",
+      "kind": "expectation",
+      "competence": "nutzen den für den Lernbereich Text- und Medienkompetenzen erforderlichen Funktionswortschatz.",
+      "lessons": [
+        "fr-passiv-ersatz",
+        "fr-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Das deutsche Passiv französisch wiedergeben“; „Logische Zusammenhänge: même si, pendant que, alors que“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.1",
+      "code": "1.2.1.8",
+      "kind": "expectation",
+      "competence": "erschließen eigenständig Wortschatz aus dem situativen Kontext sowie aufgrund ihres Weltwissens bzw. ihrer Vorkenntnisse aus anderen Sprachen und lernen diesen.",
+      "lessons": [
+        "fr-wortschatz-umwelt-engagement",
+        "fr-umschreiben",
+        "fr-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Umweltschutz und soziales Engagement“; „Umschreiben: Synonyme, Antonyme und Erklärungen“; „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.3",
+      "code": "1.2.3.1",
+      "kind": "expectation",
+      "competence": "beherrschen die Aussprache in einer Weise, dass diese i. d. R. weder auf der Wort- noch auf der Satzebene zu Missverständnissen führt, und können die Zeichen der internationalen Lautschrift sprachlich umsetzen.",
+      "lessons": [
+        "fr-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 3,
+      "unit": "1.2.3",
+      "code": "1.2.3.2",
+      "kind": "expectation",
+      "competence": "sprechen in annähernd natürlichem Tempo, berücksichtigen dabei Satzmelodie und -rhythmus, setzen bewusst Pausen und betonen sinnvoll.",
+      "lessons": [
+        "fr-aussprache"
+      ],
+      "status": "supported",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.1",
+      "kind": "expectation",
+      "competence": "stellen grundlegende Reflexionen an über bedeutende soziale, politische und kulturelle Gegebenheiten, die das Leben Gleichaltriger in Frankreich und im Maghreb prägen, betrachten diese von verschiedenen Seiten und vergleichen sie kritisch mit der eigenen Lebenswirklichkeit.",
+      "lessons": [
+        "fr-zeitgeschehen",
+        "fr-nice-grenoble-maghreb"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“; „Nice, Grenoble und ein Land des Maghreb“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.2",
+      "kind": "expectation",
+      "competence": "vergleichen ihre aufgrund der Beschäftigung mit einfacheren authentischen Texten und Dokumenten gewonnenen Einblicke in aktuelle Ereignisse in Frankreich kritisch mit den Gegebenheiten in Deutschland, vor allem auch vor dem Hintergrund der deutsch-französischen Freundschaft.",
+      "lessons": [
+        "fr-zeitgeschehen",
+        "fr-deutsch-franzoesisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“; „Die deutsch-französische Freundschaft und Europa“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.3",
+      "kind": "expectation",
+      "competence": "zeigen Verständnis, Empathie und Toleranz in der Auseinandersetzung mit verschiedenen Kulturen in frankophonen Ländern.",
+      "lessons": [
+        "fr-persoenlichkeiten",
+        "fr-meinungen-respektieren",
+        "fr-nice-grenoble-maghreb"
+      ],
+      "status": "implemented",
+      "evidence": "„Herausragende französische Persönlichkeiten“; „Andere Meinungen respektieren und die eigene prüfen“; „Nice, Grenoble und ein Land des Maghreb“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 4,
+      "unit": "2",
+      "code": "2.4",
+      "kind": "expectation",
+      "competence": "betrachten kulturelle Unterschiede bei Einstellungen, Werten und Überzeugungen der jeweils anderen Gesellschaft auch aus der Perspektive der anderen.",
+      "lessons": [
+        "fr-persoenlichkeiten",
+        "fr-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Herausragende französische Persönlichkeiten“; „Andere Meinungen respektieren und die eigene prüfen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.1",
+      "kind": "expectation",
+      "competence": "benutzen wörterbuchabhängige und -unabhängige Techniken zur weitgehend selbständigen Erschließung von Texten und deren Gliederungsstruktur.",
+      "lessons": [
+        "fr-wortbildung",
+        "fr-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Wörter erschließen: Präfixe, Suffixe und Wortfamilien“; „Längere Texte erschließen und Fragen beantworten“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.2",
+      "kind": "expectation",
+      "competence": "beantworten zunehmend differenziert auch umfassendere Fragen zu Texten und geben wesentliche Aspekte zusammenfassend wieder.",
+      "lessons": [
+        "fr-textfragen",
+        "fr-zusammenfassen",
+        "fr-roman-jeunesse"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“; „Textpassagen auf Französisch zusammenfassen“; „Un roman jeunesse en extraits“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.3",
+      "kind": "expectation",
+      "competence": "beschreiben Abbildungen und einfache Karikaturen genau und kommentieren sie auf einfache Weise, besprechen einfache argumentative Texte sowie kurze, einfache Auszüge aus narrativen und dramatischen Texten, einfache lyrische Texte sowie Filme.",
+      "lessons": [
+        "fr-passe-simple-receptif",
+        "fr-argumentation",
+        "fr-figures-oeuvres",
+        "fr-bande-dessinee"
+      ],
+      "status": "implemented",
+      "evidence": "„Argumentieren: Pro und Contra abwägen“; „Passé simple rezeptiv verstehen“; „Figuren, Karikatur und filmische Wirkung lesen“; „La bande dessinée francophone“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.4",
+      "kind": "expectation",
+      "competence": "analysieren Texte und ihre Wirkung mithilfe ihres Wissens über frequente Textsorten und benennen dabei gängige Textgestaltungsmittel sowie deren Wirkung, unterscheiden zwischen Information und Meinungsäußerung und belegen gewonnene Erkenntnisse an klar zuzuordnenden Textstellen.",
+      "lessons": [
+        "fr-formelle-briefe",
+        "fr-argumentation",
+        "fr-bande-dessinee"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“; „Argumentieren: Pro und Contra abwägen“; „La bande dessinée francophone“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.5",
+      "kind": "expectation",
+      "competence": "erschließen in fiktionalen Texten Charaktere und vergleichen sie.",
+      "lessons": [
+        "fr-figures-oeuvres",
+        "fr-roman-jeunesse"
+      ],
+      "status": "implemented",
+      "evidence": "„Figuren, Karikatur und filmische Wirkung lesen“; „Un roman jeunesse en extraits“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.6",
+      "kind": "expectation",
+      "competence": "nehmen bewusst die emotionale und ästhetische Wirkung von Hör-, Hörsehtexten und ggf. untertitelten Film(sequenz)en wahr und analysieren diese unter Berücksichtigung typischer Gestaltungsmittel.",
+      "lessons": [
+        "fr-figures-oeuvres",
+        "fr-cinema-francais"
+      ],
+      "status": "supported",
+      "evidence": "„Figuren, Karikatur und filmische Wirkung lesen“; „Un film français du XXIe siècle“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.7",
+      "kind": "expectation",
+      "competence": "gestalten Texte kreativ und originell (z. B. Fortsetzen, Ausgestalten und Umschreiben von Geschichten, Erstellen von kurzen Drehbüchern auch zu Sketchen oder kleinen Filmen sowie von einfachen Podcasts oder kurzen Filmsequenzen) und setzen dabei bewusst einfache gestalterische Mittel ein.",
+      "lessons": [
+        "fr-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 5,
+      "unit": "3",
+      "code": "3.8",
+      "kind": "expectation",
+      "competence": "setzen sich mit verschiedenen Perspektiven und Standpunkten auseinander und gestalten z. B. bei Diskussionen zugeteilte Rollen adäquat aus.",
+      "lessons": [
+        "fr-rollenspiel"
+      ],
+      "status": "supported",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.1",
+      "kind": "expectation",
+      "competence": "wenden in Eigeninitiative eine große Bandbreite von verschiedenen Strategien und Methoden an und wählen die jeweils passende Strategie des Sprachenlernens reflektiert aus, z. B. vernetzte Verfahren der individuellen Wortschatzarbeit, selbständiges Notieren von Wörtern und Wendungen im Unterricht.",
+      "lessons": [
+        "fr-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.2",
+      "kind": "expectation",
+      "competence": "wählen zielorientiert Strategien aus, die ihnen helfen, ihren Lernfortschritt im Französischen eigenständig einzuschätzen und ihre Schwächen zu kompensieren.",
+      "lessons": [
+        "fr-strategien",
+        "fr-pruefungsvorbereitung",
+        "fr-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“; „Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.3",
+      "kind": "expectation",
+      "competence": "nutzen Hilfsmittel zum Nachschlagen, Wiederholen und Lernen (z. B. Wörterbücher, zusammenfassende Grammatiken, Internet-Enzyklopädien, Online-Tutorials) eigeninitiativ und selbständig.",
+      "lessons": [
+        "fr-pruefungsvorbereitung",
+        "fr-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“; „Quellen zur Informationsbeschaffung nutzen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.4",
+      "kind": "expectation",
+      "competence": "gehen problembewusst und kritisch mit verschiedenen Medien um, z. B. (Online-)Wörterbücher, Inhalte des partizipativen Webs.",
+      "lessons": [
+        "fr-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.5",
+      "kind": "expectation",
+      "competence": "nutzen aufgrund ihrer Kenntnisse der Erstsprache, des Englischen und ggf. weiterer Fremdsprachen ein breites Verständnis für den Systemcharakter von Sprache (z. B. Passiv / la voix passive / passive voice), um ihre Französischkenntnisse zu erweitern.",
+      "lessons": [
+        "fr-voix-passive",
+        "fr-sprachvergleich",
+        "fr-langues-arabe"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“; „La voix passive und ihre Ersatzformen“; „Mehrsprachigkeit und arabische Einflüsse“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 6,
+      "unit": "4",
+      "code": "4.6",
+      "kind": "expectation",
+      "competence": "setzen Strategien zum Hör-/Hörseh- und Leseverstehen (z. B. kursorisch, selektiv, kombinierend) sowie zur mündlichen und schriftlichen Sprachproduktion routiniert ein.",
+      "lessons": [
+        "fr-strategien",
+        "fr-fehlerprotokoll"
+      ],
+      "status": "supported",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“ und „Fehler erkennen: Fehlerprotokoll und fiches d’écriture“ üben Planung, Auswahl und Reflexion in Skripten und schriftlichen Aufgaben; echte Hör-/Hörsehtexte und flüssige mündliche Produktion werden mit authentischen Medien und Partnern im Unterricht umgesetzt."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.1",
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen innerhalb der angegebenen Themengebiete mithilfe der in den Lernbereichen 1 – 4 ausgewiesenen Kompetenzen.",
+      "lessons": [
+        "fr-berufswelt",
+        "fr-aktuelle-themen",
+        "fr-14-juillet",
+        "fr-nice-grenoble-maghreb",
+        "fr-cinema-francais",
+        "fr-roman-jeunesse",
+        "fr-bande-dessinee",
+        "fr-langues-arabe"
+      ],
+      "status": "supported",
+      "evidence": "Die Kernlektionen zu 14. Juli, Berufsleben, Nice/Grenoble und Maghreb, Film, Jugendroman, Comics, Sprache und Aktualität verbinden die Kompetenzen aus Lernbereichen 1–4 mit schriftlich planbaren und analysierbaren Kommunikationssituationen; echte Gespräche, Präsentationen und aktuelle Live-Recherche bleiben im Unterricht."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.2",
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und Kultur auseinander.",
+      "lessons": [
+        "fr-14-juillet",
+        "fr-nice-grenoble-maghreb",
+        "fr-cinema-francais",
+        "fr-roman-jeunesse",
+        "fr-langues-arabe"
+      ],
+      "status": "implemented",
+      "evidence": "Die Kernlektionen zu 14. Juli, Nice/Grenoble und Maghreb, französischem Film, Jugendroman und Mehrsprachigkeit lassen Lernende kulturelle Darstellungen belegen, Perspektiven vergleichen und mit eigener Lebenswirklichkeit abwägen."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.3",
+      "kind": "content",
+      "competence": "Feste und Traditionen: la fête nationale du 14 juillet in politischer und gesellschaftlicher Dimension, auch im Vergleich zum Tag der Deutschen Einheit",
+      "lessons": [
+        "fr-14-juillet"
+      ],
+      "status": "implemented",
+      "evidence": "„Le 14 juillet: Geschichte, Fest und Demokratie“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.4",
+      "kind": "content",
+      "competence": "Aspekte des Berufslebens, u. a. Bewerbung um einen Ferienjob",
+      "lessons": [
+        "fr-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Berufs- und Arbeitswelt in Frankreich“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.5",
+      "kind": "content",
+      "competence": "Geographie: Leben in einer größeren französischen Stadt – Chancen und Probleme (Verkehr, Wohnraum, ethnische und soziale Vielfalt, Arbeit, Kultur), u. a. anhand der Städte Nice und Grenoble ein Land des Maghreb",
+      "lessons": [
+        "fr-nice-grenoble-maghreb"
+      ],
+      "status": "implemented",
+      "evidence": "„Die Frankophonie: Französisch in Afrika und in Übersee“; „Nice, Grenoble und ein Land des Maghreb“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.6",
+      "kind": "content",
+      "competence": "Politik und Geschichte: konkrete Ausgestaltung der deutsch-französischen Freundschaft und Beziehungen in Folge des Elysée-Vertrags und des Vertrags von Aachen (OFAJ, Städtepartnerschaften, Austausch, Wirtschaft und Politik)",
+      "lessons": [
+        "fr-deutsch-franzoesisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.7",
+      "kind": "content",
+      "competence": "Aufgreifen von aktuellen Anlässen, z. B. kulturelle Veranstaltungen, Sportereignisse, Wahlen",
+      "lessons": [
+        "fr-zeitgeschehen",
+        "fr-aktuelle-themen"
+      ],
+      "status": "supported",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“: Echte Audio-, Sprech-, Film- oder Live-Interaktion bleibt mit Mitschülerinnen, Lehrkraft oder authentischen Medien außerhalb der App."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.8",
+      "kind": "content",
+      "competence": "Kunst, Kultur und Literatur: le cinéma français: ein Film (ggf. in Ausschnitten) des 21. Jahrhunderts ein Jugendroman in Auszügen kurzer Einblick in die Vielfalt französischsprachiger Comics",
+      "lessons": [
+        "fr-cinema-francais",
+        "fr-roman-jeunesse",
+        "fr-bande-dessinee"
+      ],
+      "status": "implemented",
+      "evidence": "„Un film français du XXIe siècle“, „Un roman jeunesse en extraits“ und „La bande dessinée francophone“ decken die ausdrücklich genannten Bereiche Film, Jugendroman und Comics mit eigenen Analyse- und Kreativaufgaben ab."
+    },
+    {
+      "lb": 7,
+      "unit": "5",
+      "code": "5.9",
+      "kind": "content",
+      "competence": "Sprachreflexion: Nutzen der eigenen Französischkenntnisse als Basis für die fächerübergreifende Spracharbeit, auch im Sinne der Mehrsprachigkeit Begegnung mit arabischen Einflüssen auf das Französische Besonderheiten des französischen Tempus- und Modussystems",
+      "lessons": [
+        "fr-langues-arabe"
+      ],
+      "status": "implemented",
+      "evidence": "„Mehrsprachigkeit und arabische Einflüsse“: Erklärung, Schnellcheck, Werkstatt, Textfall und Aufgaben auf zwei Niveaus stützen die Kompetenz innerhalb der App."
+    }
+  ],
+  "optional_lessons": [
+    "fr-soziales-engagement",
+    "fr-stars",
+    "fr-errungenschaften",
+    "fr-frankophonie"
+  ],
+  "optional_note": "Vier kleine landeskundliche Ergänzungen aus dem früher übernommenen Französisch-10-Realschule-Shell. Der Gymnasial-F10-Fachlehrplan nennt diese Themen nicht ausdrücklich; die Lektionen bleiben sichtbar, werden aber nicht als Abdeckung einer Gymnasialkompetenz gezählt."
+}
