@@ -50,7 +50,7 @@ wurde. Es sind Übungsaufnahmen, keine echten Sendungen.
 Zwei Texte sind gemeinfrei und gegen [Wikisource](https://de.wikisource.org)
 geprüft: die ersten vier Zeilen von Goethes „Willkommen und Abschied“ in der
 Schreibweise des Erstdrucks von 1775 und die erste Strophe von Heines „Die
-Lorelei“ (1824). Alle übrigen Texte, Dialoge, Sachtexte, Schaubilder und
+Lorelei“ in der Fassung des „Buchs der Lieder“ (1827). Alle übrigen Texte, Dialoge, Sachtexte, Schaubilder und
 Datensätze sind eigens erstellte Übungsbeispiele und als solche gekennzeichnet.
 Für das Gegenwartsgedicht in `lyrik-epochen`, die Novelle „Der Brief im
 Spind“, die Szene „Die Schichtübergabe“ und das rezensierte Jugendbuch gilt
@@ -112,7 +112,7 @@ Seitentitel gelesen.
 | `klicksafe` | https://www.klicksafe.de/ | klicksafe.de: Die EU-Initiative für mehr Sicherheit im Netz |
 | `jugendschutz` | https://www.jugendschutz.net/ | Startseite \| jugendschutz.net |
 | `goethe` | https://de.wikisource.org/wiki/Willkommen_und_Abschied_(1775) | Willkommen und Abschied (1775) – Wikisource |
-| `heine` | https://de.wikisource.org/wiki/Die_Lorelei | Die Lorelei – Wikisource |
+| `heine` | https://de.wikisource.org/wiki/Ich_weiß_nicht,_was_soll_es_bedeuten | Ich weiß nicht, was soll es bedeuten – Wikisource |
 
 Aktuelle Zahlen, etwa zur Mediennutzung, nennt die App nicht. Die Lektion
 `medienkonsum-netzwerke` verweist auf die Studien des mpfs und macht die

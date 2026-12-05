@@ -26,7 +26,7 @@ sources on request.
 
 The only quotations from published works are the first four lines of Goethe's
 "Willkommen und Abschied" (first print 1775) and the first stanza of Heine's
-"Die Lorelei" (1824). Both are public domain and were checked against
+"Die Lorelei" in the 1827 "Buch der Lieder" version. Both are public domain and were checked against
 Wikisource.
 
 The [coverage and inventory review](../docs/deutsch-mittelschule-10-coverage.md)
@@ -44,6 +44,6 @@ node scripts/check-curriculum.mjs
 npm run package:zip
 ```
 
-Open `dist/index.html` directly or run `npm run dev` on port 5348.
+Open `dist/index.html` directly or run `npm run dev` on port 5349.
 The ZIP contains the single HTML file and launchers for Windows, macOS and Linux.
 The ZAM cell holds 82 practice cards and links each card to its lesson.

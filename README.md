@@ -270,7 +270,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Deutsch 7 Mittelschule: cd deutsch-mittelschule-7 (dev server on :5234)
 # Deutsch 8 Mittelschule: cd deutsch-mittelschule-8 (dev server on :5235)
 # German 9 Mittelschule: cd deutsch-mittelschule-9 (dev server on :5334)
-# Deutsch 10 Mittelschule: cd deutsch-mittelschule-10 (dev server on :5348)
+# Deutsch 10 Mittelschule: cd deutsch-mittelschule-10 (dev server on :5349)
 # Mathematics 9 Mittelschule: cd mathematik-mittelschule-9 (dev server on :5236)
 # Mathematics 10 Mittelschule: cd mathematik-mittelschule-10 (dev server on :5237)
 # Biologie 5 Realschule: cd biologie-realschule-5 (dev server on :5238)
