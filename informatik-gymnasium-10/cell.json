@@ -254,7 +254,7 @@
           "question": "Mitglied 1 hat zwei passende Ausleihen; Mitglied 2 hat keine. Welche Paare erscheinen im INNER JOIN über die Mitgliedsnummer?",
           "concept": "Je ein Paar für beide Ausleihen von Mitglied 1.",
           "source_link": "https://academy.zam-os.org/informatik-gymnasium-10/#lesson=inf10-sql-join",
-          "sample_solution": "Für jede Ausleihe, dessen Fremdschlüssel auf Mitglied 1 zeigt, wird ein Paar gebildet. Für Mitglied 2 wird keine Zeile gebildet, weil keine Ausleihe darauf verweist."
+          "sample_solution": "Für jede Ausleihe, deren Fremdschlüssel auf Mitglied 1 zeigt, wird ein Paar gebildet. Für Mitglied 2 wird keine Zeile gebildet, weil keine Ausleihe darauf verweist."
         }
       ]
     },

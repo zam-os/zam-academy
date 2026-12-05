@@ -699,7 +699,7 @@ export const STAGE_DATENBANKEN: Stage = {
           "Automatische Auswertung kann viele verknüpfte Datensätze schnell nach Mustern durchsuchen, etwa Raumbelegung und Auslastung. Derselbe Prozess kann Gewohnheiten einzelner Personen sichtbar machen. Auch ohne Namensspalte lassen sich Personen unter Umständen über seltene Kombinationen wiedererkennen.",
           "Prüfe zuerst den Zweck. Frage dann, welche Angaben dafür nötig sind, wer das Ergebnis sieht und wer von einem Fehler betroffen ist. Aus einem statistischen Zusammenhang folgt keine Ursache. Bei Entscheidungen über Personen kann menschliche Prüfung helfen; für allgemeine Planung genügen häufig zusammengefasste Daten.",
         ],
-        "<p>Die Schule will wissen, wann Lernräume voll sind. Aus Raum und Zeit kann sie die Belegung pro Stunde zählen. Verknüpft sie stattdessen namentliche Buchungen mit Noten, entsteht ein aufschlussreiches Profil ohne Nutzen für diese Kapazitätsfrage. Die Auslastungszahlen können gleich bleiben, obwohl das Risiko stark sinkt.</p>",
+        "<p>Die Schule will wissen, wann Lernräume voll sind. Aus Raum und Zeit kann sie die Belegung pro Stunde zählen. Verknüpft sie stattdessen namentliche Buchungen mit Noten, entsteht ein aufschlussreiches Profil ohne Nutzen für diese Kapazitätsfrage. Die zusammengefasste Belegung pro Raum und Stunde liefert dieselben Auslastungszahlen und gibt weniger über einzelne Personen preis.</p>",
         linkedRule,
       ),
       quiz: [

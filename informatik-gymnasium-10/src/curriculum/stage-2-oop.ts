@@ -452,7 +452,7 @@ public boolean verleihen() {
           "Mitglied[] register = new Mitglied[3] reserviert drei Plätze für Referenzen. Anfangs steht in jedem Platz null. Beim Einfügen merkst du den ersten freien Platz und prüfst das ganze Feld auf eine bereits vorhandene Nummer. Ein bereits gefundenes Loch beendet die Suche nach Duplikaten nicht.",
           "Beim Entfernen suchst du ein Objekt über seine eindeutige Mitgliedsnummer. Setze seine Referenz im Register auf null. Die Arraylänge bleibt erhalten; ein späterer Scan muss die Lücken überspringen. Andere Referenzen auf das Objekt werden durch das Entfernen aus dem Register nicht verändert.",
         ],
-        `<p>Aus [Ada (#1), null, Can (#2)] wird nach Einfügen von Minh (#3) [Ada, Minh, Can]. Danach setzt ${code("entfernen(2)")} nur Platz 2 auf null. Bei ${code("einfuegen(Ada)")} muss die Nummer 1 erkannt und abgewiesen werden.</p><pre><code>boolean einfuegen(Mitglied neu) {
+        `<p>Aus [Ada (#1), null, Can (#2)] wird nach Einfügen von Minh (#3) [Ada, Minh, Can]. Danach setzt ${code("entfernen(3)")} die Referenz auf Minh (#3) an Index 1 auf null. Die Methode sucht dabei nach der Mitgliedsnummer 3. Bei ${code("einfuegen(Ada)")} muss die Nummer 1 erkannt und abgewiesen werden.</p><pre><code>boolean einfuegen(Mitglied neu) {
     if (neu == null) return false;
     int frei = -1;
     for (int i = 0; i &lt; register.length; i++) {
