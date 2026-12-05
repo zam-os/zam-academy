@@ -54,6 +54,9 @@ describe("LehrplanPLUS Informatik R8 and M8", () => {
       expect(new Set(lesson.exercises.map((generator) => generator.id)).size).toBe(2);
       expect(lesson.requiredCorrect).toBe(3);
       expect(new Set(lesson.quiz.options).size).toBe(3);
+      for (const text of [lesson.quiz.question, ...lesson.quiz.options, lesson.quiz.explanation]) {
+        expect(text, lesson.id).not.toMatch(/<\/?[a-z][^>]*>|&(?:lt|gt|amp);/i);
+      }
       expect(lesson.quiz.explanation.length).toBeGreaterThan(40);
       expect([...quizOrder(lesson)].sort((a, b) => a - b)).toEqual([0, 1, 2]);
       // Strip inline <code> blocks and dotted IPv4 literals before checking German decimal comma & minus conventions.

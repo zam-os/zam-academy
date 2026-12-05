@@ -37,7 +37,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
         ["Methode", "Benannte Aktion für ein Objekt", "Beispiel: figur.gehe(2)."],
       ],
       quiz: [
-        "Wozu dient die 2 in <code>figur.gehe(2)</code>?",
+        "Wozu dient die 2 in „figur.gehe(2)“?",
         "Sie gibt der Methode die Schrittzahl.",
         "Sie benennt die Figur.",
         "Sie bestimmt die Farbe.",

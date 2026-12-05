@@ -241,7 +241,7 @@ export const STAGE_DATENVERARBEITUNG: Stage = {
         ["Zellbezug", "<code>B2</code>", "Die Formel verwendet den Wert aus B2."],
       ],
       quiz: [
-        "B2 = 4 und C2 = 2. Was liefert <code>=(B2+2)*C2</code>?",
+        "B2 = 4 und C2 = 2. Was liefert die Formel „=(B2+2)*C2“?",
         "12",
         "10",
         "8",
@@ -271,7 +271,7 @@ export const STAGE_DATENVERARBEITUNG: Stage = {
         ["Kopierabstand", "Verschiebung von Quelle zu Ziel", "D2 → D4 bedeutet zwei Zeilen tiefer."],
       ],
       quiz: [
-        "Was steht nach Kopieren von D2 nach D3 in D3, wenn D2 <code>=B2*C2</code> enthält?",
+        "Was steht nach Kopieren von D2 nach D3 in D3, wenn D2 die Formel „=B2*C2“ enthält?",
         "=B3*C3",
         "=B2*C2",
         "=C2*D2",
@@ -305,7 +305,7 @@ export const STAGE_DATENVERARBEITUNG: Stage = {
         ],
       ],
       quiz: [
-        "Welche Formel steht nach Kopieren von D2 nach D4 dort, wenn D2 <code>=B2*$C$2</code> enthält?",
+        "Welche Formel steht nach Kopieren von D2 nach D4 dort, wenn D2 die Formel „=B2*$C$2“ enthält?",
         "=B4*$C$2",
         "=B4*$C$4",
         "=B2*$C$2",

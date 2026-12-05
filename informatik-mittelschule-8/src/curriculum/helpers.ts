@@ -92,7 +92,7 @@ interface LessonInput {
   rule: string;
   /** Key terms for the Fachbegriffe view: name, HTML, what the parts mean. */
   terms: Array<[string, string, string]>;
-  /** Question, right answer, two plausible wrong answers, explanation of the right one. */
+  /** Plain text: question, right answer, two plausible wrong answers, and explanation. */
   quiz: [string, string, string, string, string];
   lab: LabDefinition;
   exercises: ExerciseGenerator[];
