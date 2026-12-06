@@ -1,0 +1,128 @@
+{
+	"checked": "2026-12-06",
+	"stages": [
+		{
+			"id": "talk",
+			"title": "Listen, analyse and exchange",
+			"subtitle": "Hören, Lesen, Schreiben, Diskussion, Präsentation und Sprachmittlung",
+			"icon": "⋯",
+			"hue": 208
+		},
+		{
+			"id": "structures",
+			"title": "Shape advanced sentences",
+			"subtitle": "Gerund, Partizip, Aspekt, Relativsätze und Hervorhebung",
+			"icon": "⋯",
+			"hue": 268
+		},
+		{
+			"id": "postcolonial",
+			"title": "Empire and postcolonial worlds",
+			"subtitle": "Koloniales Erbe, Commonwealth, Kanada, Indien, Südafrika und Black Lives Matter",
+			"icon": "⋯",
+			"hue": 18
+		},
+		{
+			"id": "world-cities",
+			"title": "Life in a world city",
+			"subtitle": "London oder New York: Raum, Wirtschaft, Kultur, Mobilität und Gegensätze",
+			"icon": "⋯",
+			"hue": 168
+		},
+		{
+			"id": "global",
+			"title": "Industry, globe and digital age",
+			"subtitle": "Industrialisierung, Globalisierung, Digitalisierung und World Englishes",
+			"icon": "⋯",
+			"hue": 300
+		},
+		{
+			"id": "texts-media",
+			"title": "Read, watch and fact-check",
+			"subtitle": "Sachtexte, Literatur, Film, Nachrichten und digitale Medien",
+			"icon": "⋯",
+			"hue": 335
+		},
+		{
+			"id": "future",
+			"title": "Visions of the future",
+			"subtitle": "Technik, Kultur, Politik und Perspektivwechsel in Literatur und Film",
+			"icon": "⋯",
+			"hue": 46
+		},
+		{
+			"id": "methods",
+			"title": "Make learning work",
+			"subtitle": "Selbstevaluation, Notizen, Quellenarbeit und Fachwortschatz",
+			"icon": "⋯",
+			"hue": 186
+		}
+	],
+	"sources": [
+		{
+			"id": "lp",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch",
+			"label": "LehrplanPLUS - Gymnasium - 11 - Englisch - Fachlehrpläne"
+		},
+		{
+			"id": "canada",
+			"url": "https://www.rcaanc-cirnac.gc.ca/eng/1100100013778/1609891618123",
+			"label": "Indigenous history in Canada"
+		},
+		{
+			"id": "india",
+			"url": "https://www.india.gov.in/india-glance/profile",
+			"label": "Home | National Portal of India"
+		},
+		{
+			"id": "south-africa",
+			"url": "https://www.sahistory.org.za/",
+			"label": "Home Page | South African History Online"
+		},
+		{
+			"id": "commonwealth",
+			"url": "https://thecommonwealth.org/about-us",
+			"label": "About us | Commonwealth"
+		},
+		{
+			"id": "govuk",
+			"url": "https://www.gov.uk/government/history",
+			"label": "History of the UK government - GOV.UK"
+		},
+		{
+			"id": "london",
+			"url": "https://www.london.gov.uk/",
+			"label": "Home page - London City Hall"
+		},
+		{
+			"id": "nyc",
+			"url": "https://www.nyc.gov/",
+			"label": "Official Website of New York City Government - nyc.gov"
+		},
+		{
+			"id": "worldbank",
+			"url": "https://www.worldbank.org/en/home",
+			"label": "World Bank Group - International Development, Poverty and Sustainability"
+		},
+		{
+			"id": "fullfact",
+			"url": "https://fullfact.org/",
+			"label": "Full Fact"
+		},
+		{
+			"id": "cambridge",
+			"url": "https://dictionary.cambridge.org/",
+			"label": "Cambridge Dictionary | English Dictionary, Translations & Thesaurus"
+		},
+		{
+			"id": "british-library",
+			"url": "https://www.bl.uk/",
+			"label": "The British Library - the national Library of the UK"
+		},
+		{
+			"id": "bbc-blm",
+			"url": "https://www.bbc.com/news/explainers-53337780",
+			"label": "What is Black Lives Matter and what are the aims?"
+		}
+	]
+}

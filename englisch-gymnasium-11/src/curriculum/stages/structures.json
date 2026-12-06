@@ -1,0 +1,546 @@
+[
+	{
+		"id": "e11-gerund-participle",
+		"stage": "structures",
+		"title": "Gerunds and participles in clauses",
+		"skill": "Gerund- und Partizipialkonstruktionen in komplexen Sätzen verstehen, verkürzen und eindeutig auf ein Sinnsubjekt beziehen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Gerundien können nominal auftreten: Reading several sources improves a claim. Partizipialkonstruktionen verkürzen einen Nebensatz, wenn beide Teile derselben Person oder Sache eindeutig zugeordnet sind. Present participle markiert oft Gleichzeitigkeit oder Aktivität; past participle oft Passiv oder Abschluss.",
+			"Having checked a source steht zeitlich vor dem Hauptsatz. Ein dangling participle entsteht, wenn das Sinnsubjekt nicht zum finiten Subjekt passt. Formale Verkürzung ist nur besser, wenn sie klarer oder kompakter bleibt."
+		],
+		"material": "Having checked the source, Maya wrote the summary. Checking the source while taking notes, she separated fact and opinion. A source checked by two teams appears more reliable. The three structures show before, at the same time and passive relation.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence clearly names an earlier action?",
+			"answer": "Having checked the source, Maya wrote the summary.",
+			"wrong": [
+				"Checked the source, the summary was difficult.",
+				"Maya check source before writing."
+			],
+			"explanation": "Having + past participle ordnet die Prüfung vor dem Hauptsatz ein."
+		},
+		"takeaway": "-ing: gleichzeitig/aktiv; -ed/past participle: passiv oder abgeschlossen; having + past participle: vorher. Das Sinnsubjekt muss zum Hauptsatz passen.",
+		"practice": [
+			{
+				"prompt": "___ several sources, the team revised its claim.",
+				"answers": [
+					"Having checked"
+				],
+				"feedback": "Having checked steht vor dem späteren Hauptsatzvorgang."
+			},
+			{
+				"prompt": "The ___ article contained a verified map.",
+				"answers": [
+					"published"
+				],
+				"feedback": "Published bezeichnet einen abgeschlossenen, passivischen Zustand."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Combine: Maya read both reports. Then she compared the claims.",
+				"model": "Having read both reports, Maya compared the claims.",
+				"criteria": [
+					"Die Antwort nennt Having checked.",
+					"Die Beziehung zu Checking the source ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Correct and explain: While walking through the archive, the document disappeared from Alex’s folder.",
+				"model": "Walking through the archive, Alex noticed that the document had disappeared. The original seems to make the document walk, because participle and main-clause subjects differ.",
+				"criteria": [
+					"Die Aufgabe überträgt Having checked in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Checked by experts wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "vorher, gleichzeitig oder passiv?",
+				"pieces": [
+					{
+						"id": "prior",
+						"label": "Having checked",
+						"note": "Having + past participle markiert eine frühere Handlung."
+					},
+					{
+						"id": "same",
+						"label": "Checking the source",
+						"note": "-ing markiert Gleichzeitigkeit oder aktive Beziehung."
+					},
+					{
+						"id": "passive",
+						"label": "Checked by experts",
+						"note": "Past participle markiert häufig eine passive Beziehung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "same",
+					"label": "Reading and taking notes …",
+					"explanation": "-ing markiert Gleichzeitigkeit oder aktive Beziehung."
+				},
+				{
+					"answer": "passive",
+					"label": "Checked by two teams …",
+					"explanation": "Past participle markiert häufig eine passive Beziehung."
+				},
+				{
+					"answer": "prior",
+					"label": "Having checked the source …",
+					"explanation": "Having + past participle markiert eine frühere Handlung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-own-subject",
+		"stage": "structures",
+		"title": "Give a participle its own subject",
+		"skill": "Partizipialkonstruktionen mit eigenem Sinnsubjekt erkennen und korrekt bei zwei handelnden Personen bilden.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Wenn Hauptsatz und Partizip verschiedene Subjekte haben, steht das Sinnsubjekt vor der Partizipform: The rain having stopped, the class continued outside. Diese absolute construction wirkt formell und drückt oft Zeit, Ursache oder Begleitumstand aus.",
+			"Bei zwei Personen verhindert das eigene Subjekt ein dangling participle. Ein vollständiger when-, after- oder because-Satz ist in Alltagssprache oft leichter. Die Verkürzung lohnt sich nur, wenn die Beziehung eindeutig bleibt."
+		],
+		"material": "The data having been checked, the editor published the article. With the rain still falling, the group moved indoors. In both examples the named subject of the participle differs from the main-clause subject.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses an independent participle subject clearly?",
+			"answer": "The report having arrived, we began the review.",
+			"wrong": [
+				"Having arrived, the report began the review.",
+				"The report, we having arrived."
+			],
+			"explanation": "The report ist Sinnsubjekt des Partizips; we gehört zum Hauptsatz."
+		},
+		"takeaway": "Eigenes Sinnsubjekt vor dem Partizip nennen, wenn die handelnden Personen wechseln. Bei Unsicherheit vollständigen Nebensatz wählen.",
+		"practice": [
+			{
+				"prompt": "The meeting ___ over, the students left.",
+				"answers": [
+					"being"
+				],
+				"feedback": "The meeting ist das Sinnsubjekt von being over."
+			},
+			{
+				"prompt": "With the bus ___, we walked.",
+				"answers": [
+					"delayed"
+				],
+				"feedback": "Delayed bezieht sich passiv auf den Bus."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Combine: The committee finished. The students published the response.",
+				"model": "The committee having finished its work, the students published the response.",
+				"criteria": [
+					"Die Antwort nennt Maya, checking.",
+					"Die Beziehung zu Own subject ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite formal language in everyday English: The vote having failed, the chair called another meeting.",
+				"model": "After the vote failed, the chair called another meeting. The clause version states the time relation explicitly and is easier in ordinary speech.",
+				"criteria": [
+					"Die Aufgabe überträgt Maya, checking in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Full clause wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "gleiches oder eigenes Sinnsubjekt?",
+				"pieces": [
+					{
+						"id": "same",
+						"label": "Maya, checking",
+						"note": "Gleiche Person im Partizip und Hauptsatz."
+					},
+					{
+						"id": "own",
+						"label": "Own subject",
+						"note": "Das Sinnsubjekt unterscheidet sich vom Hauptsatzsubjekt."
+					},
+					{
+						"id": "clause",
+						"label": "Full clause",
+						"note": "Ein vollständiger Nebensatz erklärt die Beziehung ausdrücklich."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "clause",
+					"label": "After the report arrived, we started.",
+					"explanation": "Ein vollständiger Nebensatz erklärt die Beziehung ausdrücklich."
+				},
+				{
+					"answer": "same",
+					"label": "Maya, checking the source, wrote.",
+					"explanation": "Gleiche Person im Partizip und Hauptsatz."
+				},
+				{
+					"answer": "own",
+					"label": "The report having arrived, we started.",
+					"explanation": "Das Sinnsubjekt unterscheidet sich vom Hauptsatzsubjekt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-aspect",
+		"stage": "structures",
+		"title": "See the aspect behind the tense",
+		"skill": "Zeit, Dauer und Blickwinkel unterscheiden und mit simple, progressive und perfect bewusst gestalten.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Zeit verortet ein Ereignis, Aspekt zeigt den Blickwinkel: abgeschlossen, andauernd, wiederholt oder mit Bezug auf einen späteren Zeitpunkt. The city changed und The city is changing haben dieselbe Grundzeit, aber einen anderen Vollzugsblick.",
+			"Perfect-Formen verbinden einen Ereignisstand mit einem späteren Bezugspunkt. Progressive-Formen setzen Verlauf oder Vorläufigkeit in den Vordergrund. Die Wahl folgt dem kommunikativen Zweck, nicht nur einem Signalwort."
+		],
+		"material": "In 1990 the council built a ring road. By 2010 the city had removed several local streets. Today planners are testing a different model. Each form presents the development from a different temporal viewpoint.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which choice foregrounds an ongoing process?",
+			"answer": "Planners are testing a different model.",
+			"wrong": [
+				"Planners tested a different model yesterday.",
+				"Planners had tested a different model by 2010."
+			],
+			"explanation": "Present progressive stellt den laufenden Vorgang in den Vordergrund."
+		},
+		"takeaway": "Simple = Fakt oder Abschluss; progressive = Verlauf/Vorläufigkeit; perfect = Bezug zu einem späteren Stand.",
+		"practice": [
+			{
+				"prompt": "By 2010 the city ___ several streets.",
+				"answers": [
+					"had removed"
+				],
+				"feedback": "Past perfect markiert Abschluss vor dem Bezugspunkt 2010."
+			},
+			{
+				"prompt": "Planners ___ a new model right now.",
+				"answers": [
+					"are testing"
+				],
+				"feedback": "Present progressive zeigt den laufenden Vorgang."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain the viewpoint of built, had removed and is testing.",
+				"model": "Built reports a completed event. Had removed connects completion to an earlier past reference. Is testing presents a temporary ongoing process.",
+				"criteria": [
+					"Die Antwort nennt Simple fact.",
+					"Die Beziehung zu Perfect link ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Describe a city change using simple, perfect and progressive.",
+				"model": "The council built the bridge in 2015. Since then traffic has grown. Engineers are testing repairs. By next year they will have published the results.",
+				"criteria": [
+					"Die Aufgabe überträgt Simple fact in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Progressive process wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Fakt, Bezug oder Verlauf?",
+				"pieces": [
+					{
+						"id": "simple",
+						"label": "Simple fact",
+						"note": "Simple form präsentiert ein Ereignis als abgeschlossen."
+					},
+					{
+						"id": "perfect",
+						"label": "Perfect link",
+						"note": "Perfect verbindet Vorgang und späteren Bezugspunkt."
+					},
+					{
+						"id": "progressive",
+						"label": "Progressive process",
+						"note": "Progressive stellt einen laufenden, vorläufigen Prozess dar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "simple",
+					"label": "The council built the road.",
+					"explanation": "Simple form präsentiert ein Ereignis als abgeschlossen."
+				},
+				{
+					"answer": "perfect",
+					"label": "Traffic has changed since 2015.",
+					"explanation": "Perfect verbindet Vorgang und späteren Bezugspunkt."
+				},
+				{
+					"answer": "progressive",
+					"label": "Engineers are testing the plan.",
+					"explanation": "Progressive stellt einen laufenden, vorläufigen Prozess dar."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-relative-clauses",
+		"stage": "structures",
+		"title": "Make relative clauses precise",
+		"skill": "Bestimmende, nicht bestimmende und verkürzte Relativsätze unterscheiden, Kommas setzen und Kommentarstufe erkennen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Defining relative clauses bestimmen, welche Person oder Sache gemeint ist, und stehen ohne Komma. Non-defining clauses ergänzen Zusatzinformation, stehen mit Kommas und setzen eine bereits eindeutige Person oder Sache voraus.",
+			"Who, which, whose, where und when richten sich nach Bezug und Funktion. Verkürzte Partizipialkonstruktionen sparen Wörter, müssen aber eindeutig beim Nomen bleiben. That gehört in defining clauses, nicht als kommaumrahmte Zusatzinformation."
+		],
+		"material": "The politician who promised the review withdrew the plan. The politician, who promised the review, withdrew the plan. Only the first sentence says that several politicians exist and identifies one; the second adds a comment about an already identified person.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses a non-defining relative clause?",
+			"answer": "The bridge, which opened in 2012, needs repair.",
+			"wrong": [
+				"The bridge that opened in 2012 needs repair.",
+				"The bridge opened 2012 needs repair."
+			],
+			"explanation": "Kommas markieren eine Zusatzinformation."
+		},
+		"takeaway": "Ohne Komma = definierend; mit Kommas = Zusatzkommentar. Vor dem Verkürzen Bezug und Interpunktion prüfen.",
+		"practice": [
+			{
+				"prompt": "The report, ___ was published yesterday, is disputed.",
+				"answers": [
+					"which"
+				],
+				"feedback": "Which mit Kommas markiert einen non-defining clause."
+			},
+			{
+				"prompt": "The expert ___ argument convinced the panel lives in London.",
+				"answers": [
+					"whose"
+				],
+				"feedback": "Whose bezeichnet das Besitzverhältnis zum Nomen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain the meaning difference between the two politician sentences.",
+				"model": "The first selects one politician among several. The second adds information to a person already known; the comma is therefore semantic.",
+				"criteria": [
+					"Die Antwort nennt Defining clause.",
+					"Die Beziehung zu Non-defining clause ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Combine facts once as defining and once as non-defining.",
+				"model": "Defining: the project that involves housing received a grant. Non-defining: this project, which involves housing, received a grant. The first selects, the second comments.",
+				"criteria": [
+					"Die Aufgabe überträgt Defining clause in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Reduced clause wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "definieren, ergänzen oder verkürzen?",
+				"pieces": [
+					{
+						"id": "defining",
+						"label": "Defining clause",
+						"note": "Ohne Komma identifiziert der Satz eine Person oder Sache."
+					},
+					{
+						"id": "comment",
+						"label": "Non-defining clause",
+						"note": "Mit Kommas wird Zusatzinformation gegeben."
+					},
+					{
+						"id": "short",
+						"label": "Reduced clause",
+						"note": "Ein Partizip verkürzt eindeutig, wenn der Bezug klar bleibt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "comment",
+					"label": "the bridge, which opened in 2012",
+					"explanation": "Mit Kommas wird Zusatzinformation gegeben."
+				},
+				{
+					"answer": "short",
+					"label": "the report published yesterday",
+					"explanation": "Ein Partizip verkürzt eindeutig, wenn der Bezug klar bleibt."
+				},
+				{
+					"answer": "defining",
+					"label": "the politician who promised the review",
+					"explanation": "Ohne Komma identifiziert der Satz eine Person oder Sache."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-emphasis-intonation",
+		"stage": "structures",
+		"title": "Put the focus where it belongs",
+		"skill": "Cleft sentences, emphatic pronouns und Prosodie zur Hervorhebung in längeren Äußerungen einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Cleft sentences zerlegen eine Aussage, damit ein Schwerpunkt sichtbar wird: It was the public meeting that changed the decision. What residents needed was clear information. Emphatic pronouns wie the mayor herself oder I myself heben Verantwortung oder Person hervor.",
+			"In längerer Rede kannst du denselben Fokus mit Betonung und Pause erzeugen. Markiere Inhaltswörter, gliedere Sinneinheiten und beende eine Aussage mit fallender Tonbewegung. Hervorhebung dient der Logik, nicht bloßer Lautstärke."
+		],
+		"material": "The city changed the plan after the meeting. Time focus: It was after the meeting that the city changed the plan. Object focus: What the city changed was the plan. The residents themselves checked the proposal.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence makes the public meeting the focus?",
+			"answer": "It was the public meeting that changed the decision.",
+			"wrong": [
+				"There was public meeting and decision.",
+				"The decision changed, meeting public."
+			],
+			"explanation": "Die It-cleft stellt das hervorgehobene Element vor that."
+		},
+		"takeaway": "It was X that … / What … was Y. Emphatic pronouns: the mayor herself. Beim Sprechen Inhaltswörter betonen, Pausen gliedern, Aussagen fallend abschließen.",
+		"practice": [
+			{
+				"prompt": "It was the meeting ___ changed the decision.",
+				"answers": [
+					"that"
+				],
+				"feedback": "It was X that … fokussiert X."
+			},
+			{
+				"prompt": "The residents ___ checked the proposal.",
+				"answers": [
+					"themselves"
+				],
+				"feedback": "Themselves hebt die Eigenhandlung hervor."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Rewrite one sentence to focus on agent, time and object.",
+				"model": "Agent: It was the residents that changed the plan. Time: It was after the meeting that the plan changed. Object: What the residents changed was the transport plan.",
+				"criteria": [
+					"Die Antwort nennt Cleft sentence.",
+					"Die Beziehung zu Emphatic pronoun ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Mark a 30-second argument with stress and pauses.",
+				"model": "What the project NEEDS is / clear ACCESS and FAIR review. It was not the design itself / but the rent increase that caused the dispute.",
+				"criteria": [
+					"Die Aufgabe überträgt Cleft sentence in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Stress and pause wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Cleft, emphatisch oder prosodisch?",
+				"pieces": [
+					{
+						"id": "cleft",
+						"label": "Cleft sentence",
+						"note": "Der Cleft-Satz rückt X an den Fokusplatz."
+					},
+					{
+						"id": "pronoun",
+						"label": "Emphatic pronoun",
+						"note": "Ein pronoun hebt die handelnde Person hervor."
+					},
+					{
+						"id": "prosody",
+						"label": "Stress and pause",
+						"note": "Betonung und Pause lenken gesprochene Aufmerksamkeit."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "prosody",
+					"label": "What the project NEEDS / is ACCESS.",
+					"explanation": "Betonung und Pause lenken gesprochene Aufmerksamkeit."
+				},
+				{
+					"answer": "cleft",
+					"label": "It was the meeting that changed the plan.",
+					"explanation": "Der Cleft-Satz rückt X an den Fokusplatz."
+				},
+				{
+					"answer": "pronoun",
+					"label": "The residents themselves checked it.",
+					"explanation": "Ein pronoun hebt die handelnde Person hervor."
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,435 @@
+[
+	{
+		"id": "e11-learning-plan",
+		"stage": "methods",
+		"title": "Evaluate and improve your English",
+		"skill": "Sprachniveau einschätzen, Fehler analysieren, Strategien wählen und einen Lernzyklus planen.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Selbstevaluation braucht Kriterium, Probe und Beleg. Die Aussage „kann ich“ wird nur präzise, wenn sie etwa an einer Zusammenfassung, einem Vortrag oder neuer Grammatik geprüft wird.",
+			"Ein Fehlerlog hält Fehler, Korrektur, Ursache, Regel und Wiederholungstermin fest. Retrieval hilft gegen Vergessen, Context practice gegen falschen Gebrauch, Vergleich gegen Registerfehler."
+		],
+		"material": "Error log: I wrote the city has two culture. Correction: two cultural traditions. Rule: culture is uncountable here. Cause: direct translation. Retest: three paraphrases in a paragraph three days later.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What belongs in an error log?",
+			"answer": "Error, correction, reason, rule and new test.",
+			"wrong": [
+				"Only the grade.",
+				"Words without context."
+			],
+			"explanation": "Ein Fehlerlog verbindet Ursache, Korrektur und erneute Anwendung."
+		},
+		"takeaway": "Selbstevaluation = Kriterium + Probe + Beleg. Fehlerlog = Fehler + Korrektur + Ursache + Regel + Wiederholung.",
+		"practice": [
+			{
+				"prompt": "A self-evaluation needs a specific ___.",
+				"answers": [
+					"criterion"
+				],
+				"feedback": "Das Kriterium macht den Lernstand prüfbar."
+			},
+			{
+				"prompt": "Use context ___ for repeated misuse.",
+				"answers": [
+					"practice"
+				],
+				"feedback": "Kontext übt Bedeutung und Form gemeinsam."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Create a relative-clause error-log entry.",
+				"model": "Error: which was omitted with a non-defining comma. Correction: the report, which was published. Cause: confusing clause types. Retest after three days.",
+				"criteria": [
+					"Die Antwort nennt Comparable task.",
+					"Die Beziehung zu Reason for error ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a four-week presentation cycle with evidence.",
+				"model": "Week 1 keyword talk, week 2 signposts and focus, week 3 partner questions, week 4 repeat and compare structure, evidence and repair.",
+				"criteria": [
+					"Die Aufgabe überträgt Comparable task in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Retrieval and context wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Probe, Ursache oder Strategie?",
+				"pieces": [
+					{
+						"id": "probe",
+						"label": "Comparable task",
+						"note": "Die Probe liefert einen überprüfbaren Beleg."
+					},
+					{
+						"id": "cause",
+						"label": "Reason for error",
+						"note": "Fehlerart bestimmt die notwendige Hilfe."
+					},
+					{
+						"id": "strategy",
+						"label": "Retrieval and context",
+						"note": "Strategie wird an die Ursache angepasst."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "strategy",
+					"label": "Retrieve, then apply in context.",
+					"explanation": "Strategie wird an die Ursache angepasst."
+				},
+				{
+					"answer": "probe",
+					"label": "Repeat the same task in week four.",
+					"explanation": "Die Probe liefert einen überprüfbaren Beleg."
+				},
+				{
+					"answer": "cause",
+					"label": "False-friend transfer from German",
+					"explanation": "Fehlerart bestimmt die notwendige Hilfe."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-note-making",
+		"stage": "methods",
+		"title": "Make notes that fit the task",
+		"skill": "Note making und note taking für Lesen, Hören und Präsentation mit Zeichen, Hierarchie und Quellenbezug einsetzen.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Note taking hält Inhalte im Moment fest; note making ordnet sie danach für eine eigene Aufgabe. Symbole und Abkürzungen sparen Zeit, müssen aber lesbar und mit Quelle oder Position verbunden bleiben.",
+			"Zielgerichtete Notizen trennen Behauptung, Beleg und offene Frage. Unbekannte Wörter, die nicht zum Ziel gehören, dürfen zunächst übergangen werden; wichtige Lücken werden markiert und nachgeprüft."
+		],
+		"material": "Q? who gains? Speaker: access + rent. Example: fast subway / high rent → unequal access. Source: city report, 02:14. My Q: housing data? The symbols compress relation, claim and gap without pretending to be a quote.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What should later-use notes preserve?",
+			"answer": "Structure, evidence, source position and open questions.",
+			"wrong": [
+				"Every sentence in order.",
+				"Only unknown words."
+			],
+			"explanation": "Gezielte Notizen verbinden Aussage, Beleg, Herkunft und Aufgabe."
+		},
+		"takeaway": "Behauptung + Beleg + Quelle/Position + eigene Frage. Note taking im Ereignis, note making danach; Symbole eindeutig halten.",
+		"practice": [
+			{
+				"prompt": "Use ___ to mark a result.",
+				"answers": [
+					"→"
+				],
+				"feedback": "Der Pfeil verdichtet Folge oder Beziehung."
+			},
+			{
+				"prompt": "Q? marks an open ___.",
+				"answers": [
+					"question"
+				],
+				"feedback": "Die Forschungsfrage bleibt sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn the card into a summary.",
+				"model": "The speaker argues that fast transport alone does not create equal access, because high rent can exclude residents. A housing measure remains an open question.",
+				"criteria": [
+					"Die Antwort nennt Claim.",
+					"Die Beziehung zu Example + position ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a note layout for two city sources.",
+				"model": "Columns: source and position, claim, evidence, limitation and comparison. Omit material that cannot answer the criteria.",
+				"criteria": [
+					"Die Aufgabe überträgt Claim in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Q? and lookup wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Behauptung, Beleg oder Lücke?",
+				"pieces": [
+					{
+						"id": "claim",
+						"label": "Claim",
+						"note": "Die Hauptthese beantwortet die Leitfrage."
+					},
+					{
+						"id": "evidence",
+						"label": "Example + position",
+						"note": "Beleg und Herkunft sichern spätere Prüfung."
+					},
+					{
+						"id": "gap",
+						"label": "Q? and lookup",
+						"note": "Lücke bleibt sichtbar, statt erfunden zu werden."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "claim",
+					"label": "Access ≠ speed alone",
+					"explanation": "Die Hauptthese beantwortet die Leitfrage."
+				},
+				{
+					"answer": "evidence",
+					"label": "subway / rent at 02:14",
+					"explanation": "Beleg und Herkunft sichern spätere Prüfung."
+				},
+				{
+					"answer": "gap",
+					"label": "Q? housing measure / lookup",
+					"explanation": "Lücke bleibt sichtbar, statt erfunden zu werden."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-authentic-sources",
+		"stage": "methods",
+		"title": "Use authentic encounters and sources",
+		"skill": "Sprachbegegnungen und Informationsquellen selbständig auswählen, reflektieren und für Rezeption und Produktion nutzen.",
+		"bindings": [
+			"4"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Begegnungen können Film, Theater, Online-Gespräch oder reale Kommunikation sein. Vorher bestimmen Zweck und Anspruch; währenddessen Gist, Detail und Kontext; danach Nachschlagen, Vergleich und Reflexion.",
+			"Quelle und Aufgabe müssen zusammenpassen: Institutionelle Seite für Politik, Bewohnerquelle für Erfahrung, Wörterbuch für Sprache, Faktencheck für eine virale Behauptung. Jede Quelle erhält Zweck und Grenze."
+		],
+		"material": "For a city project use an official planning page for policy, an interview for experience, a dictionary for vocabulary and a fact-check site for a viral claim. Record date, purpose and limit for each rather than rank all sources as universally good or bad.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How should project sources be selected?",
+			"answer": "Match each question to a source type and record purpose and limitation.",
+			"wrong": [
+				"Use the first result for every part.",
+				"Rank all books above websites."
+			],
+			"explanation": "Quellen passen zu Informationsbedürfnissen und werden im Kontext geprüft."
+		},
+		"takeaway": "Begegnung: Zweck + Material + Nachbereitung + Reflexion. Quelle: Frage + Quellenart + Zweck + Grenze + Beleg.",
+		"practice": [
+			{
+				"prompt": "A dictionary explains word ___.",
+				"answers": [
+					"usage"
+				],
+				"feedback": "Das Wörterbuch löst sprachliche Fragen."
+			},
+			{
+				"prompt": "A primary document shows an official ___, not every response.",
+				"answers": [
+					"position"
+				],
+				"feedback": "Urheberstimme und Wirkung unterscheiden sich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Assign source types to policy, experience, vocabulary and viral claim.",
+				"model": "Policy: official page. Experience: resident interview. Vocabulary: monolingual dictionary. Viral claim: independent fact check. Each has a limitation.",
+				"criteria": [
+					"Die Antwort nennt Question first.",
+					"Die Beziehung zu Purpose and limit ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a 90-minute authentic encounter.",
+				"model": "Before: purpose and key terms. During: gist, detail and variety. After: verify one claim and reflect on adaptation to register or accent.",
+				"criteria": [
+					"Die Aufgabe überträgt Question first in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von After the encounter wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Frage, Quelle oder Begegnung?",
+				"pieces": [
+					{
+						"id": "question",
+						"label": "Question first",
+						"note": "Die Forschungsfrage wählt die Quellenart."
+					},
+					{
+						"id": "source",
+						"label": "Purpose and limit",
+						"note": "Jede Quelle löst eine andere Aufgabe."
+					},
+					{
+						"id": "reflect",
+						"label": "After the encounter",
+						"note": "Notiz und Varietätenreflexion sichern Lerngewinn."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "source",
+					"label": "Official page plus resident account",
+					"explanation": "Jede Quelle löst eine andere Aufgabe."
+				},
+				{
+					"answer": "reflect",
+					"label": "How did I adapt to the speaker?",
+					"explanation": "Notiz und Varietätenreflexion sichern Lerngewinn."
+				},
+				{
+					"answer": "question",
+					"label": "Do I need policy, meaning or experience?",
+					"explanation": "Die Forschungsfrage wählt die Quellenart."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-topic-vocabulary",
+		"stage": "methods",
+		"title": "Build networks of topic words",
+		"skill": "Fach- und Funktionswortschatz zu Politik, Stadt, Ökologie, Literatur und digitaler Welt strukturieren und variabel einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Ein Wortnetz verbindet Kernwort, Wortfamilie, Kollokation, Gegensatz und Beispielsatz. Governance, displacement, data rights und narrative perspective sind Werkzeuge einer Untersuchung, keine isolierte Liste.",
+			"Digitale Angebote unterstützen Struktur und Aussprache, müssen aber Quelle und eigene Formulierung erhalten. Funktionsausdrücke wie suggests, in contrast und arguably markieren, wie stark eine Aussage ist."
+		],
+		"material": "Govern → government → governance. Urban → regeneration → gentrification. Analysis phrases: the source suggests, the contrast reveals, the evidence supports with caution. Topic nouns and discourse functions work together.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which phrase marks cautious interpretation?",
+			"answer": "The contrast suggests a gap between policy and access.",
+			"wrong": [
+				"The contrast absolutely proves everything.",
+				"The contrast is nice."
+			],
+			"explanation": "Suggests trennt Interpretation von sicherer Beweisaussage."
+		},
+		"takeaway": "Wortfamilie + Kollokation + Gegensatz + Beispielsatz. Funktionswortschatz markiert Aussagekraft; digitale Sammlung durch Quellen und Anwendung prüfen.",
+		"practice": [
+			{
+				"prompt": "The source ___ a cautious reading.",
+				"answers": [
+					"suggests"
+				],
+				"feedback": "Suggests formuliert eine begrenzte Deutung."
+			},
+			{
+				"prompt": "The noun for governing structures is ___.",
+				"answers": [
+					"governance"
+				],
+				"feedback": "Governance bezeichnet Praxis und Struktur des Regierens."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build two word families with analysis phrases.",
+				"model": "Govern → government → governance: the source reveals a change in governance. Urban → regeneration → gentrification: the map suggests displacement.",
+				"criteria": [
+					"Die Antwort nennt Governance / displacement.",
+					"Die Beziehung zu Suggests / in contrast ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a digital vocabulary card.",
+				"model": "Term: gentrification. Context: rising value and rent can create displacement pressure. Add pronunciation, checked source and a warning not to label every renovation as gentrification.",
+				"criteria": [
+					"Die Aufgabe überträgt Governance / displacement in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Data protection / access wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Themenwort, Funktionswort oder Kollokation?",
+				"pieces": [
+					{
+						"id": "topic",
+						"label": "Governance / displacement",
+						"note": "Fachbegriffe benennen Prozesse."
+					},
+					{
+						"id": "function",
+						"label": "Suggests / in contrast",
+						"note": "Funktionswörter markieren Interpretation."
+					},
+					{
+						"id": "collocation",
+						"label": "Data protection / access",
+						"note": "Feste Verbindungen machen Wortschatz produktiv."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "collocation",
+					"label": "public access and data protection",
+					"explanation": "Feste Verbindungen machen Wortschatz produktiv."
+				},
+				{
+					"answer": "topic",
+					"label": "urban displacement and governance",
+					"explanation": "Fachbegriffe benennen Prozesse."
+				},
+				{
+					"answer": "function",
+					"label": "The source suggests a limited conclusion.",
+					"explanation": "Funktionswörter markieren Interpretation."
+				}
+			]
+		}
+	}
+]

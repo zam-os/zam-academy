@@ -1,0 +1,662 @@
+[
+	{
+		"id": "e11-news-fact-check",
+		"stage": "texts-media",
+		"title": "Verify an interactive news story",
+		"skill": "Seriöse Nachrichten, Kommentar, Misinformation und Disinformation anhand von Quelle, Datum, Evidenz und Bias unterscheiden.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Seriöse Nachrichten trennen Bericht, Kommentar und Werbung; sie nennen Quelle, Zeitpunkt, Unsicherheit und Korrektur. Mis- und Disinformation unterscheiden sich in der Absicht, brauchen aber dieselbe Prüfung von Herkunft und Wirkung.",
+			"Interaktive Gestaltung kann Kontext oder Methode zeigen, aber auch Auswahl und Bildfolge steuern. Emotional bias entsteht durch Wortwahl, Crop, Auslassung oder Reihenfolge. Lateral reading öffnet weitere Quellen, bevor geteilt oder zitiert wird."
+		],
+		"material": "An interactive headline claims a city is collapsing. A chart shows one week and no baseline. The source is an advocacy group; a dramatic cropped image appears before the evidence. A full check asks for the original dataset, full time series and a comparable measure.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the strongest first check?",
+			"answer": "Verify original source, date, baseline and an independent report.",
+			"wrong": [
+				"Share it because the design is professional.",
+				"Trust the emotional image."
+			],
+			"explanation": "Lateral reading und Vergleichbarkeit prüfen Tatsachen unabhängig vom Eindruck."
+		},
+		"takeaway": "Quelle, Datum, Baseline, Evidenz und Korrektur prüfen. Bericht, Kommentar und Werbung trennen; Design und emotional bias untersuchen.",
+		"practice": [
+			{
+				"prompt": "A chart without a comparable ___ can mislead.",
+				"answers": [
+					"baseline"
+				],
+				"feedback": "Eine Bezugsgröße macht Veränderung interpretierbar."
+			},
+			{
+				"prompt": "Reading across another source is lateral ___.",
+				"answers": [
+					"reading"
+				],
+				"feedback": "Lateral reading prüft Herkunft außerhalb des Einzeltexts."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "List four checks and identify the cropped time window problem.",
+				"model": "Check author and funding, date, dataset and baseline, then compare an independent report. The complete series shows whether one week misrepresents the trend.",
+				"criteria": [
+					"Die Antwort nennt Origin and date.",
+					"Die Beziehung zu Comparison and method ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite the sensational headline without invented data.",
+				"model": "A one-week measure changed; the trend is uncertain until the full dataset and baseline are available. The advocacy source needs independent comparison.",
+				"criteria": [
+					"Die Aufgabe überträgt Origin and date in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Headline and crop wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Quelle, Baseline oder Emotion?",
+				"pieces": [
+					{
+						"id": "source",
+						"label": "Origin and date",
+						"note": "Autor, Finanzierung und Zeitpunkt begrenzen die Aussage."
+					},
+					{
+						"id": "baseline",
+						"label": "Comparison and method",
+						"note": "Zeitfenster und Maßstab bestimmen den Sinn einer Zahl."
+					},
+					{
+						"id": "emotion",
+						"label": "Headline and crop",
+						"note": "Bild und Sprache können vor dem Beleg Aufmerksamkeit erzeugen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "baseline",
+					"label": "One week without a comparison",
+					"explanation": "Zeitfenster und Maßstab bestimmen den Sinn einer Zahl."
+				},
+				{
+					"answer": "emotion",
+					"label": "A dramatic crop before evidence",
+					"explanation": "Bild und Sprache können vor dem Beleg Aufmerksamkeit erzeugen."
+				},
+				{
+					"answer": "source",
+					"label": "Advocacy group and original dataset",
+					"explanation": "Autor, Finanzierung und Zeitpunkt begrenzen die Aussage."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-implicit-analysis",
+		"stage": "texts-media",
+		"title": "Read between the lines precisely",
+		"skill": "Implizite Aussagen, Sprecherhaltung und offene Bedeutung mit Textbelegen erschließen.",
+		"bindings": [
+			"1.2",
+			"2",
+			"3"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Implizite Aussagen sind nicht freie Vermutung. Wortwahl, Auswahl, Ton, Widerspruch oder Auslassung tragen sie. Hedges wie suggests oder may imply markieren die Sicherheit der Deutung.",
+			"Eine starke Analyse folgt Textstelle, Beobachtung, Deutung und Grenze. Offene Stellen erhalten mindestens zwei plausible Lesarten, bevor die besser belegte gewählt wird; Wiederholung der Behauptung ersetzt keinen Beleg."
+		],
+		"material": "One account ends: At least the new station is finally open. Another ends: The station is open, but the last bus left before the final shift ended. At least and the contrast produce celebration in one text and incomplete access in the other.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which wording marks a cautious inference?",
+			"answer": "The phrase may imply that access remains incomplete.",
+			"wrong": [
+				"The phrase proves every travel problem.",
+				"The phrase means whatever I expect."
+			],
+			"explanation": "May imply trennt plausible Deutung und Evidenzgrenze."
+		},
+		"takeaway": "Beobachtung → Deutung → Grenze. May imply oder suggests statt beweisen; offene Stellen mit Alternativen prüfen.",
+		"practice": [
+			{
+				"prompt": "The contrast ___ that access remains incomplete.",
+				"answers": [
+					"suggests"
+				],
+				"feedback": "Suggests formuliert eine vorsichtige Deutung."
+			},
+			{
+				"prompt": "An interpretation needs a textual ___.",
+				"answers": [
+					"reference"
+				],
+				"feedback": "Ein Textbeleg macht die Deutung prüfbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain how adverb and contrast reveal two attitudes.",
+				"model": "At least celebrates delayed progress. But the final bus left questions it, suggesting that a station can open while access remains incomplete.",
+				"criteria": [
+					"Die Antwort nennt Textual detail.",
+					"Die Beziehung zu Plausible meaning ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Give two readings of an open ending and choose one.",
+				"model": "The line may mean acceptance or postponed choice. Earlier closed exits support hesitation, but the text does not confirm a final decision.",
+				"criteria": [
+					"Die Aufgabe überträgt Textual detail in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von May / suggests wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Beleg, Deutung oder Grenze?",
+				"pieces": [
+					{
+						"id": "evidence",
+						"label": "Textual detail",
+						"note": "Wort, Kontrast oder Detail trägt die Analyse."
+					},
+					{
+						"id": "inference",
+						"label": "Plausible meaning",
+						"note": "Die Deutung erklärt Wirkung und Haltung."
+					},
+					{
+						"id": "limit",
+						"label": "May / suggests",
+						"note": "Hedges und Alternativen markieren Grenzen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "limit",
+					"label": "may imply rather than proves",
+					"explanation": "Hedges und Alternativen markieren Grenzen."
+				},
+				{
+					"answer": "evidence",
+					"label": "at least / but the bus left",
+					"explanation": "Wort, Kontrast oder Detail trägt die Analyse."
+				},
+				{
+					"answer": "inference",
+					"label": "Official optimism, local criticism",
+					"explanation": "Die Deutung erklärt Wirkung und Haltung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-lit-film-music",
+		"stage": "texts-media",
+		"title": "Compare story, film and song",
+		"skill": "Themen in Literatur, Film und Musik vergleichen und ästhetische Wirkung sowie eigene Wertvorstellungen reflektieren.",
+		"bindings": [
+			"2",
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"british-library"
+		],
+		"paragraphs": [
+			"Literatur, Film und Song gestalten dasselbe Thema unterschiedlich: innere Stimme, Kamera, Montage oder musikalische Wiederholung schaffen verschiedene Zugänge. Ein Vergleich benennt Thema, Medium und Wirkung.",
+			"Ästhetische Reaktion wird analytisch, wenn ein Formmittel erklärt wird. Danach prüfst du, ob eigene kulturelle Erfahrung eine Figur, Lösung oder Emotion bevorzugt; Betroffenheit ersetzt keinen Beleg."
+		],
+		"material": "A story presents a displaced family through memory. A film follows a route with a wide shot and off-screen voice. A song repeats an image of an empty room. All address loss, but memory, space and repetition create different access.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What makes a cross-media comparison precise?",
+			"answer": "Compare theme, medium-specific device and audience effect.",
+			"wrong": [
+				"Only list the common topic.",
+				"Treat emotion as proof."
+			],
+			"explanation": "Thema, Formmittel und Wirkung werden mediengerecht verbunden."
+		},
+		"takeaway": "Vergleich = Thema + spezifisches Mittel + Wirkung. Emotion erklären und eigene kulturelle Position reflektieren.",
+		"practice": [
+			{
+				"prompt": "A documentary may use off-screen ___.",
+				"answers": [
+					"voice"
+				],
+				"feedback": "Off-screen voice verbindet Bild und Kommentar."
+			},
+			{
+				"prompt": "A song may create emotion through ___.",
+				"answers": [
+					"repetition"
+				],
+				"feedback": "Wiederholung intensiviert Motiv und Stimmung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare loss in story, film and song.",
+				"model": "Story: memory creates intimacy. Film: wide shot and voice combine witness and distance. Song: repeated image condenses absence.",
+				"criteria": [
+					"Die Antwort nennt Narrator and memory.",
+					"Die Beziehung zu Shot and voice ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Reflect on which representation moved you and why context matters.",
+				"model": "The film moved me through travel imagery. My stable-housing experience shapes that reaction; another experience could make the repeated empty room more powerful.",
+				"criteria": [
+					"Die Aufgabe überträgt Narrator and memory in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Repetition and image wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Erzählung, Bild oder Wiederholung?",
+				"pieces": [
+					{
+						"id": "story",
+						"label": "Narrator and memory",
+						"note": "Innere Perspektive schafft Nähe."
+					},
+					{
+						"id": "film",
+						"label": "Shot and voice",
+						"note": "Raum und Ton kombinieren Distanz und Zeugenschaft."
+					},
+					{
+						"id": "song",
+						"label": "Repetition and image",
+						"note": "Wiederholung verdichtet Stimmung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "story",
+					"label": "A first-person memory changes the present.",
+					"explanation": "Innere Perspektive schafft Nähe."
+				},
+				{
+					"answer": "film",
+					"label": "A wide shot with an off-screen voice",
+					"explanation": "Raum und Ton kombinieren Distanz und Zeugenschaft."
+				},
+				{
+					"answer": "song",
+					"label": "One image returns after every verse",
+					"explanation": "Wiederholung verdichtet Stimmung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-comment-register",
+		"stage": "texts-media",
+		"title": "Comment with logic and cohesion",
+		"skill": "Einen Kommentar mit Register, Verknüpfungen, Kohäsion und begrenzter These verfassen.",
+		"bindings": [
+			"1.1",
+			"1.2",
+			"3"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Kommentare bewerten und überzeugen durch Kriterien. Kohäsion entsteht durch nachvollziehbare Übergänge: whereas kontrastiert, therefore folgert, provided that begrenzt und for instance belegt.",
+			"Register folgt Medium und Adressat. Ein formeller Kommentar vermeidet Overclaim und bleibt an Quelle und These gebunden; ein Blog darf persönlicher sein, braucht aber dieselbe Argumentlogik."
+		],
+		"material": "Weak: Cities are bad because money controls everything. Revised: Although investment can improve transport, its effect depends on who can remain. For example, a public park adds value only if local access and housing are not lost.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence uses a bounded conclusion?",
+			"answer": "The park adds value, provided that residents retain access.",
+			"wrong": [
+				"The park solves every city problem.",
+				"Everyone knows parks are nice."
+			],
+			"explanation": "Provided that begrenzt die Behauptung."
+		},
+		"takeaway": "These + Kriterium + Beleg + Einwand + begrenztes Fazit. Linking words zeigen Logik; Hedges verhindern Overclaim.",
+		"practice": [
+			{
+				"prompt": "The plan has a benefit; ___, its cost is unequal.",
+				"answers": [
+					"however"
+				],
+				"feedback": "However markiert Kontrast."
+			},
+			{
+				"prompt": "The policy is fair ___ everyone keeps access.",
+				"answers": [
+					"provided that"
+				],
+				"feedback": "Provided that begrenzt die Bedingung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Revise a vague comment with contrast, condition and example.",
+				"model": "Although the project creates jobs, it may raise rent. Provided that homes are protected, the wider area could benefit. For example, residents can identify a missed access rule.",
+				"criteria": [
+					"Die Antwort nennt Although / however.",
+					"Die Beziehung zu Provided that / if ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a formal comment on AI in schools.",
+				"model": "Thesis: use should be transparent and limited. Criteria: privacy and verifiability. Counterargument: speed helps feedback. Response: speed counts only if output and data remain controlled.",
+				"criteria": [
+					"Die Aufgabe überträgt Although / however in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Therefore / as a result wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kontrast, Bedingung oder Folge?",
+				"pieces": [
+					{
+						"id": "contrast",
+						"label": "Although / however",
+						"note": "Kontrastverknüpfer stellen zwei Seiten dar."
+					},
+					{
+						"id": "condition",
+						"label": "Provided that / if",
+						"note": "Bedingungen begrenzen die Behauptung."
+					},
+					{
+						"id": "result",
+						"label": "Therefore / as a result",
+						"note": "Folgeverknüpfer verbinden Evidenz und Urteil."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "condition",
+					"label": "The policy works provided that access remains.",
+					"explanation": "Bedingungen begrenzen die Behauptung."
+				},
+				{
+					"answer": "result",
+					"label": "Access fell; therefore review is needed.",
+					"explanation": "Folgeverknüpfer verbinden Evidenz und Urteil."
+				},
+				{
+					"answer": "contrast",
+					"label": "Although it creates jobs, rent may rise.",
+					"explanation": "Kontrastverknüpfer stellen zwei Seiten dar."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-creative-vlog",
+		"stage": "texts-media",
+		"title": "Create a responsible vlog or explainer",
+		"skill": "Eigene kreative Texte oder Nachrichtenbeiträge passend gestalten, Perspektiven zuweisen und Risiko reflektieren.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein explainer video erklärt einen Begriff oder Vorgang; ein vlog verbindet persönliche Perspektive mit recherchiertem Fakt. Zweck, Publikum, Medium, sichtbare Rolle und Quellen müssen vor der Gestaltung klar sein.",
+			"Schnitt, Bild, Ton, Text und Sprecherrolle erfüllen eine Funktion. Bei sensiblen Themen darf Simulation nicht wie Zeugenschaft wirken; Quote, Unsicherheit, Zustimmung und Quelle werden gekennzeichnet."
+		],
+		"material": "Storyboard: 0–10 seconds introduce one verified city problem. 10–25 an animated route explains access. 25–45 two resident claims are quoted or marked as constructed. Final frame shows source, date and open question.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What belongs in a creative explainer?",
+			"answer": "Purpose, verified claim, perspective and source transparency.",
+			"wrong": [
+				"Only emotional music.",
+				"An invented eyewitness."
+			],
+			"explanation": "Kreative Form bleibt an Nachprüfbarkeit und Adressat gebunden."
+		},
+		"takeaway": "Medium nach Aussage wählen. Zweck + Beleg + Perspektive + Ablauf + Quelle. Simulation markieren, Statistik nicht erfinden.",
+		"practice": [
+			{
+				"prompt": "An explainer uses one limited ___.",
+				"answers": [
+					"claim"
+				],
+				"feedback": "Ein enger Anspruch hilft Auswahl und Prüfung."
+			},
+			{
+				"prompt": "A constructed quote must be clearly ___.",
+				"answers": [
+					"labelled"
+				],
+				"feedback": "Kennzeichnung schützt vor falscher Zeugenschaft."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Storyboard a World Englishes explainer.",
+				"model": "Frame 1: map corrects one-standard myth. Frame 2: speech examples show pattern. Frame 3: repair strategy shows intelligibility. Frame 4: sources and open question.",
+				"criteria": [
+					"Die Antwort nennt One claim.",
+					"Die Beziehung zu Map, cut or sound ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an ethical check for a protest vlog.",
+				"model": "Verify location and date, distinguish reporter and participant, ask permission, avoid decontextualised shock footage and never imply one clip is the whole movement.",
+				"criteria": [
+					"Die Aufgabe überträgt One claim in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Label and provenance wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Zweck, Medium oder Transparenz?",
+				"pieces": [
+					{
+						"id": "purpose",
+						"label": "One claim",
+						"note": "Zweck und Adressat begrenzen den Inhalt."
+					},
+					{
+						"id": "medium",
+						"label": "Map, cut or sound",
+						"note": "Gestaltung unterstützt Aussage oder Emotion."
+					},
+					{
+						"id": "source",
+						"label": "Label and provenance",
+						"note": "Simulation, Quote, Datum und Quelle bleiben sichtbar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "source",
+					"label": "Constructed quote — clearly labelled.",
+					"explanation": "Simulation, Quote, Datum und Quelle bleiben sichtbar."
+				},
+				{
+					"answer": "purpose",
+					"label": "Explain one repair strategy.",
+					"explanation": "Zweck und Adressat begrenzen den Inhalt."
+				},
+				{
+					"answer": "medium",
+					"label": "Map changes, sound reveals perspective.",
+					"explanation": "Gestaltung unterstützt Aussage oder Emotion."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-film-analysis",
+		"stage": "texts-media",
+		"title": "Analyse a film sequence",
+		"skill": "Filmsequenzen erschließen und Kamera, Perspektive, Übergang, Ton und Schnitt mit Wirkungsabsicht verbinden.",
+		"bindings": [
+			"3",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"british-library"
+		],
+		"paragraphs": [
+			"Filmanalyse trennt beobachtbares Mittel und Wirkung. Ein close-up zeigt Details, low angle kann Macht markieren, ein Match cut verbindet Räume und Stille erzeugt Erwartung. Wirkung bleibt kontextabhängig.",
+			"Shot, Handlung, Sprecherhaltung und gesellschaftliche Aussage werden verbunden. Eine Sequenz gibt filmische Belege, ersetzt aber weder Filmkontext noch historische Quelle."
+		],
+		"material": "A worker enters a glass tower. A low angle makes the building dominate. A hard cut replaces it with a small rented room while a commuter-train sound continues. Scale contrast and the sound bridge connect work and home.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a careful film analysis?",
+			"answer": "Name the observable device, scene context and a bounded effect.",
+			"wrong": [
+				"Every low angle proves power.",
+				"Ignore sound."
+			],
+			"explanation": "Beobachtung, Kontext und vorsichtige Wirkung gehören zusammen."
+		},
+		"takeaway": "Kamera + Übergang + Schnitt + Ton → Wirkung. Mittel beobachten, Deutung begründen und nicht aus einem Bild absolut ableiten.",
+		"practice": [
+			{
+				"prompt": "A ___ carries sound across different shots.",
+				"answers": [
+					"sound bridge"
+				],
+				"feedback": "Der Ton verbindet visuell getrennte Räume."
+			},
+			{
+				"prompt": "A low ___ can make a building dominant.",
+				"answers": [
+					"angle"
+				],
+				"feedback": "Low angle verändert die räumliche Wirkung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the sequence in three sentences.",
+				"model": "The low angle enlarges the tower. The hard cut creates social scale contrast. The train sound bridge may connect work and home into one unequal day.",
+				"criteria": [
+					"Die Antwort nennt Low angle.",
+					"Die Beziehung zu Hard cut ist erklärt.",
+					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan an alternative that gives the worker agency.",
+				"model": "Cut to a union meeting chosen on a phone, end with a decision note rather than success, and keep some city sound to preserve uncertainty.",
+				"criteria": [
+					"Die Aufgabe überträgt Low angle in einen neuen Kontext.",
+					"Die Perspektive oder Wirkung von Sound bridge wird beurteilt.",
+					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kamera, Schnitt oder Ton?",
+				"pieces": [
+					{
+						"id": "camera",
+						"label": "Low angle",
+						"note": "Perspektive kann Größe oder Macht prägen."
+					},
+					{
+						"id": "cut",
+						"label": "Hard cut",
+						"note": "Ein Übergang erzeugt Kontrast."
+					},
+					{
+						"id": "sound",
+						"label": "Sound bridge",
+						"note": "Ton verbindet zwei Räume."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "camera",
+					"label": "The tower fills the upward frame.",
+					"explanation": "Perspektive kann Größe oder Macht prägen."
+				},
+				{
+					"answer": "cut",
+					"label": "Tower jumps to a small room.",
+					"explanation": "Ein Übergang erzeugt Kontrast."
+				},
+				{
+					"answer": "sound",
+					"label": "The train continues across the cut.",
+					"explanation": "Ton verbindet zwei Räume."
+				}
+			]
+		}
+	}
+]
