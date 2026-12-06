@@ -1,0 +1,848 @@
+[
+  {
+    "id": "pg11-bevoelkerungsstruktur-altersaufbau",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 1 (2-std. · SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Bevölkerungsstruktur und Altersaufbau in Deutschland",
+    "period": "LB 1 · Demografie & gesellschaftlicher Zusammenhalt",
+    "intro": "Wie sich eine Gesellschaft verändert, zeigen nicht einzelne Schlagzeilen, sondern Strukturmerkmale der Bevölkerung wie Alter, Geschlecht, Haushaltsgröße, Einkommen und räumliche Verteilung.",
+    "review": "Querverweis zu Geschichte 11 (Migration in Bayern) und Geographie: Bevölkerungsdiagramme zeigen langfristige Trends über Jahrzehnte.",
+    "grundwissen": [
+      "Bevölkerungsstruktur",
+      "Altersaufbau",
+      "Altenquotient",
+      "Bevölkerungsentwicklung"
+    ],
+    "paragraphs": [
+      "Wer gesellschaftlichen Zusammenhalt beurteilen will, betrachtet zunächst die Zusammensetzung einer Bevölkerung. Zu den zentralen Faktoren der Bevölkerungsstruktur gehören Alter, Geschlecht, Einkommen, Haushaltsgröße, Bildungsstand, Konfession sowie die Verteilung zwischen Großstädten, Ballungsräumen und ländlichen Regionen.",
+      "Ein Schlüsselwerkzeug ist der Altersaufbau: In einer wachsenden Gesellschaft mit hohen Geburtenzahlen und geringerer Lebenserwartung entsteht eine klassische Alterspyramide mit breiter Basis. Durch dauerhaft niedrige Geburtenraten unterhalb des Bestandserhaltungsniveaus (etwa 2,1 Kinder je Frau) und deutlich gestiegene Lebenserwartung verengt sich die Basis in Deutschland hin zu einer Urnen- oder Pilzform.",
+      "Für die politische Planung entscheidend ist der Altenquotient – also das Verhältnis der Menschen im Rentenalter zur Bevölkerung im erwerbsfähigen Alter. Je kleiner die mittleren Jahrgänge im Vergleich zu den älteren Jahrgängen werden, desto höher steigt die Belastung pro Beitragszahler im Umlageverfahren von Renten-, Kranken- und Pflegeversicherung.",
+      "Zugleich verläuft diese Entwicklung räumlich ungleich: Während wachsende Universitäts- und Wirtschaftsregionen Zuzug verzeichnen und Wohnraum knapp wird, altern viele ländliche Regionen schneller und stehen vor Fragen der Grundversorgung. Im Labor kannst du an einem Modell untersuchen, wie Geburtenrate, Lebenserwartung und Zuwanderung die Altersgruppen verschieben."
+    ],
+    "takeaway": "Der Wandel von der Alterspyramide zur Urnenform sowie regionale Wanderungsgewinne und -verluste verändern das Verhältnis von Erwerbstätigen und Älteren grundlegend.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "fachprofil",
+      "destatis-bevoelkerung",
+      "bpb-demografie",
+      "wiki-demografischer-wandel"
+    ],
+    "figures": [
+      "altersaufbauPyramide"
+    ],
+    "lab": "demografiePyramideLab",
+    "quiz": {
+      "question": "Was beschreibt im demografischen Altersaufbau den Begriff des Altenquotienten?",
+      "answer": "Das Verhältnis der Bevölkerung im Ruhestandsalter zur Bevölkerung im erwerbsfähigen Alter.",
+      "wrong": [
+        "Den Anteil ausländischer Staatsangehöriger an allen Einpersonenhaushalten einer Gemeinde.",
+        "Die durchschnittliche Zahl geborener Kinder pro Familie innerhalb eines einzigen Kalenderjahres."
+      ],
+      "explanation": "Der Altenquotient setzt ältere Jahrgänge ins Verhältnis zu den Menschen im Erwerbsalter und zeigt den Finanzierungsdruck auf umlagefinanzierte Sicherungssysteme."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Faktoren der Bevölkerungsstruktur und räumliche Effekte zuordnen",
+      "instruction": "Ordne vier demografische Befunde der passenden Analysekategorie zu.",
+      "categories": [
+        "Altersaufbau",
+        "Haushalts- & Sozialstruktur",
+        "Räumliche Verteilung"
+      ],
+      "entries": [
+        {
+          "text": "Starke Besetzung der geburtenstarken Jahrgänge um 1960 gegenüber kleineren Nachwuchsjahrgängen",
+          "target": 0,
+          "feedback": "Starke und schwache Geburtskohorten prägen die Form des Altersaufbaus über Jahrzehnte."
+        },
+        {
+          "text": "Zunahme von Einpersonenhaushalten in Großstädten und wachsende Einkommensunterschiede",
+          "target": 1,
+          "feedback": "Haushaltsgröße, Einkommen und Konfession gehören zur sozialen Bevölkerungsstruktur."
+        },
+        {
+          "text": "Abwanderung junger Erwachsener aus peripheren Landkreisen in Metropolräume",
+          "target": 2,
+          "feedback": "Binnenwanderung verstärkt die Unterschiede zwischen wachsenden und schrumpfenden Regionen."
+        },
+        {
+          "text": "Deutlich höhere Lebenserwartung und damit wachsende Zahl hochbetagter Menschen ab 80 Jahren",
+          "target": 0,
+          "feedback": "Steigende Lebenserwartung verbreitert den oberen Teil der Altersgrafik."
+        }
+      ],
+      "conclusion": "Erst die gemeinsame Auswertung von Altersaufbau, Haushaltsstruktur und regionaler Verteilung zeigt den politischen Handlungsbedarf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand des Wandels von der Alterspyramide zur Urnenform zwei konkrete Herausforderungen, die aus steigender Lebenserwartung und niedriger Geburtenrate folgen.",
+        "hints": [
+          "Denke an die Zahl der Erwerbstätigen im Verhältnis zu Ruheständlern.",
+          "Beziehe auch räumliche Unterschiede zwischen Ballungsraum und ländlichem Raum ein."
+        ],
+        "model": "Erstens verschiebt sich in der Urnenform das Verhältnis zwischen Erwerbstätigen und Menschen im Rentenalter: Weniger Beitragszahler müssen umlagefinanzierte Renten-, Kranken- und Pflegeleistungen mittragen, während gleichzeitig Fachkräfte auf dem Arbeitsmarkt fehlen. Zweitens wächst der Bedarf an altersgerechter Infrastruktur und Pflege, der besonders in abwanderungsgeprägten ländlichen Regionen nur schwer durch kommunale Haushalte finanziert werden kann.",
+        "criteria": [
+          "Formwandel von Pyramide zu Urne zutreffend erklärt",
+          "Folgen für soziale Sicherung und Arbeitsmarkt benannt",
+          "Regionale Auswirkung auf Infrastruktur berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die These: „Allein der Blick auf die Gesamtbevölkerungszahl Deutschlands reicht aus, um politischen Handlungsbedarf im Schul- und Wohnungsbau abzuleiten.“",
+        "hints": [
+          "Prüfe, welche Informationen in einer bloßen Gesamtzahl verloren gehen.",
+          "Nutze mindestens zwei Strukturmerkmale der Bevölkerung als Gegenargument."
+        ],
+        "model": "Die These greift zu kurz, weil eine konstante Gesamtbevölkerung sehr unterschiedliche Entwicklungen verdecken kann. Für den Schulbau zählt die Altersstruktur der unter Achtzehnjährigen vor Ort, nicht die Gesamtzahl der Einwohnerinnen und Einwohner. Für den Wohnungsbau wiederum bestimmen Haushaltsgröße – etwa mehr Einpersonenhaushalte – und räumliche Wanderung zwischen Zuzugs- und Abwanderungskreisen den tatsächlichen Bedarf. Erst Strukturdaten nach Alter, Haushaltstyp und Region erlauben passgenaue Entscheidungen.",
+        "criteria": [
+          "These begründet zurückgewiesen",
+          "Altersaufbau und Haushaltsgröße bzw. räumliche Verteilung einbezogen",
+          "Zusammenhang zu konkreter politischer Planung hergestellt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-demografie-diagramme-pruefen",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 1 (2-std. · SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Demografische Datenreihen und Diagramme kritisch prüfen",
+    "period": "LB 1 · Demografie & gesellschaftlicher Zusammenhalt",
+    "intro": "Dieselben Zahlen zur Geburtenrate oder zum Bevölkerungssaldo können im Säulendiagramm dramatisch oder unauffällig wirken – je nach Achsenschnitt, Zeitfenster und Bezugsgröße.",
+    "grundwissen": [
+      "Geburtenrate",
+      "Achsenschnitt",
+      "Absolute vs. relative Zahlen",
+      "Darstellungsintention"
+    ],
+    "paragraphs": [
+      "Statistische Datenreihen sprechen niemals für sich allein: Jede Grafik trifft gestalterische Entscheidungen über Maßstab, Ausschnitt, Zeitraum und Bezugsgröße. Wer etwa die Entwicklung der Geburtenrate (zusammengefasste Geburtenziffer in Kindern je Frau) in einem Liniendiagramm verfolgt, erhält einen ganz anderen Eindruck, wenn die vertikale Achse bei null beginnt als wenn sie erst knapp unter dem niedrigsten Messwert startet.",
+      "Ein abgeschnittener Achsenbeginn vergrößert kleine Schwankungen optisch zu scheinbaren Abstürzen oder Sprüngen. Umgekehrt kann ein sehr breiter Achsenmaßstab reale Umbrüche verharmlosen. Auch das gewählte Zeitfenster steuert die Botschaft: Wer nur fünf Jahre nach einem kurzfristigen Tiefpunkt zeigt, beschreibt einen scheinbar stetigen Anstieg, obwohl im Dreißig-Jahre-Vergleich das Ausgangsniveau noch nicht erreicht ist.",
+      "Schließlich unterscheidet sich der Aussagewert absoluter und relativer Größen erheblich. Steigende absolute Geburtenzahlen können allein darauf beruhen, dass eine besonders starke Frauenkohorte ins Familiengründungsalter gekommen ist, obwohl die Geburtenziffer je Frau unverändert bleibt. Umgekehrt verliert ein Landkreis prozentual stark an Bevölkerung, auch wenn die absolute Zahl kleiner wirkt als in einer Großstadt.",
+      "In politischen Debatten werden Diagramme gezielt zur Unterstützung eigener Forderungen eingesetzt. Im Labor prüfst du an denselben Datenreihen, wie Achsenstart, Zeitraum und Bezugsgröße die visuelle Aussage verschieben."
+    ],
+    "takeaway": "Aussagewert und Intention demografischer Grafiken lassen sich nur prüfen, wenn Achsenstart, Maßstab, Zeitraum, Bezugsgröße und Quelle gemeinsam kontrolliert werden.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "destatis-demografie",
+      "bpb-demografie"
+    ],
+    "figures": [
+      "diagrammManipulation"
+    ],
+    "lab": "diagrammVerzerrungLab",
+    "kriterien": {
+      "title": "Kriterienkatalog: Demografische Diagramme & Datenreihen prüfen",
+      "steps": [
+        "Titel, Quelle, Erhebungszeitpunkt und geografischen Bezugsraum der Datenreihe ablesen.",
+        "Achsenskalierung kontrollieren: Beginnt die Größenachse bei null oder vergrößert ein Schnitt den Ausschlag?",
+        "Zeitfenster und Vergleichsmaßstab prüfen: Wurde ein günstiger Start- oder Endpunkt gewählt?",
+        "Absolute Zahlen (z. B. Geburten gesamt) von relativen Kennziffern (z. B. Kinder je Frau oder Anteil in %) trennen.",
+        "Mögliche politische oder mediale Darstellungsintention hinter der gewählten Grafikform benennen."
+      ]
+    },
+    "quiz": {
+      "question": "Welche gestalterische Wahl lässt einen leichten Rückgang der Geburtenrate im Liniendiagramm optisch wie einen dramatischen Einbruch wirken?",
+      "answer": "Die vertikale Achse beginnt nicht bei null, sondern wird knapp unter dem kleinsten Messwert abgeschnitten.",
+      "wrong": [
+        "Alle Jahreswerte werden durchgehend mit einheitlicher Bezugsgröße pro Frau dargestellt.",
+        "Unter der Grafik wird die amtliche Quelle samt vollständigem Erhebungszeitraum abgedruckt."
+      ],
+      "explanation": "Ein abgeschnittener Achsenbeginn streckt kleine Differenzen über die gesamte Zeichenhöhe und dramatisiert dadurch geringfügige Veränderungen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Diagrammtricks und ihren Effekt richtig erkennen",
+      "instruction": "Ordne vier typische Darstellungsentscheidungen bei demografischen Daten der passenden Wirkung zu.",
+      "dataTable": {
+        "title": "Modellwerte: Geburtenziffer und Geburtenzahl (fiktives Beispiel)",
+        "unit": "Kinder je Frau",
+        "rows": [
+          { "label": "Jahr 1 (Basis)", "value": 1.48 },
+          { "label": "Jahr 2", "value": 1.46 },
+          { "label": "Jahr 3", "value": 1.43 },
+          { "label": "Jahr 4", "value": 1.45 }
+        ],
+        "note": "Kleine Schwankungen zwischen 1,43 und 1,48 Kindern je Frau wirken je nach Achsenstart völlig verschieden."
+      },
+      "categories": [
+        "Optische Übertreibung",
+        "Verzerrter Zeitvergleich",
+        "Fehlende Bezugsgröße"
+      ],
+      "entries": [
+        {
+          "text": "Die Y-Achse läuft nur von 1,40 bis 1,50 Kindern je Frau statt ab 0,00",
+          "target": 0,
+          "feedback": "Ein Rückgang um 0,05 wirkt bei 1,40 als Nullpunkt wie ein Absturz über zwei Drittel der Diagrammhöhe."
+        },
+        {
+          "text": "Nur die letzten zwei Jahre ab dem Tiefpunkt werden gezeigt, um ein „starkes Wachstum“ zu belegen",
+          "target": 1,
+          "feedback": "Ein selektiv gewähltes Startjahr täuscht über den eigentlichen langfristigen Trend hinweg."
+        },
+        {
+          "text": "Statt Kindern je Frau werden nur Gesamtgeburten genannt, obwohl die Elterngeneration größer wurde",
+          "target": 2,
+          "feedback": "Ohne Bezugsgröße bleibt unklar, ob Familien mehr Kinder bekommen oder nur mehr junge Erwachsene leben."
+        },
+        {
+          "text": "Zwei Länder werden im selben Balkenbild mit unterschiedlichen Achsenmaßstäben verglichen",
+          "target": 0,
+          "feedback": "Uneinheitliche Maßstäbe machen visuelle Vergleiche unbrauchbar und verzerren Verhältnisse."
+        }
+      ],
+      "conclusion": "Sobald Skala, Zeitfenster und Bezugsgröße offengelegt sind, verliert manipulative Grafikgestaltung ihre irreführende Wirkung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe anhand der Modellwerte (1,48 bis 1,43 Kinder je Frau), wie zwei gegensätzliche Schlagzeilen aus derselben Zahlenreihe zwei verschiedene Diagrammdarstellungen nutzen könnten.",
+        "hints": [
+          "Überlege, wie ein abgeschnittener Achsenbeginn versus eine Null-bis-Drei-Skala wirkt.",
+          "Beziehe auch die Wahl des Zeitfensters (Jahr 1–3 gegenüber Jahr 3–4) ein."
+        ],
+        "model": "Eine alarmierende Schlagzeile wählt die Jahre 1 bis 3 und lässt die vertikale Achse bei 1,40 beginnen, sodass der Rückgang von 1,48 auf 1,43 fast bis zum Boden der Grafik fällt. Eine beschwichtigende Schlagzeile zeigt dagegen die Jahre 1 bis 4 auf einer Achse von 0 bis 3,0 oder betont nur den leichten Anstieg von 1,43 auf 1,45 ab Jahr 3, wodurch die Entwicklung stabil oder aufwärtsgerichtet aussieht.",
+        "criteria": [
+          "Effekt der Achsenskalierung konkret auf die Zahlen angewandt",
+          "Effekt des gewählten Zeitfensters beschrieben",
+          "Zusammenhang zur beabsichtigten Aussage benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Kommune wirbt mit „50 zusätzlichen Geburten pro Jahr“ für den Neubau eines großen Gymnasiums. Begründe, welche Zusatzdaten du vor einer Zustimmung im Gemeinderat prüfen würdest.",
+        "hints": [
+          "Unterscheide absolute Zahlen von relativen Raten und langfristigen Reihen.",
+          "Frage nach Zu- und Wegzügen sowie Jahrgangsstärken."
+        ],
+        "model": "Allein die absolute Zahl von 50 zusätzlichen Geburten rechtfertigt noch keinen Gymnasiums-Neubau. Erstens müsste geprüft werden, ob es sich um einen einmaligen Ausreißer oder eine mehrjährige Datenreihe handelt und wie hoch der Anteil im Verhältnis zur bisherigen Jahrgangsgröße ist. Zweitens beeinflussen Wanderungsgewinne oder -verluste von Familien bis zum Einschulungs- und Übertrittsalter sowie bestehende Raumreserven den tatsächlichen Schulplatzbedarf entscheidend.",
+        "criteria": [
+          "Absolute Zahl relativiert und Mehrjahresreihe eingefordert",
+          "Wanderungssaldo bzw. Altersstruktur bis zum Schulalter benannt",
+          "Sachlich abgewogenes Prüf- und Entscheidungsurteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-ursachen-demografischer-wandel",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 1 (2-std. · SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Ursachen des demografischen Wandels und staatliche Steuerung",
+    "period": "LB 1 · Demografie & gesellschaftlicher Zusammenhalt",
+    "intro": "Drei Entwicklungen treiben den demografischen Wandel: niedrigere Geburtenraten, steigende Lebenserwartung und Wanderungsbewegungen. Wie weit kann – und darf – der Staat hier steuern?",
+    "grundwissen": [
+      "Fertilität",
+      "Lebenserwartung",
+      "Migration",
+      "Staatliche Lenkungsgrenzen"
+    ],
+    "paragraphs": [
+      "Der demografische Wandel in Deutschland beruht auf dem Zusammenspiel dreier Faktoren. Erstens liegt die Geburtenrate seit Jahrzehnten deutlich unter dem Niveau, das eine Generation zahlenmäßig ersetzt; Gründe sind unter anderem längere Ausbildungszeiten, Wunsch nach beruflicher Eigenständigkeit, unsichere Wohnungs- oder Arbeitsmärkte und die Frage der Vereinbarkeit von Familie und Beruf. Zweitens steigt durch medizinischen Fortschritt, Hygiene, bessere Ernährung und Arbeitsbedingungen die Lebenserwartung kontinuierlich an.",
+      "Drittens prägt Migration – sowohl Zuwanderung als auch Abwanderung – Größe und Altersdurchschnitt der Bevölkerung. Da Zuwandernde im Durchschnitt jünger sind als die ansässige Bevölkerung, kann Zuwanderung die Alterung abmildern, ersetzt aber bei hoher Nettoabwanderung oder begrenzter Integration nicht automatisch alle demografischen Lücken.",
+      "Für die Politik stellt sich die Frage nach Möglichkeiten und Grenzen staatlicher Lenkung. Im Bereich des generativen Verhaltens verbietet der Schutz von Ehe, Familie und freier Persönlichkeitsentfaltung (Art. 6 und Art. 2 Abs. 1 GG) jeden staatlichen Zwang zu mehr oder weniger Kindern. Der Staat kann nur indirekt über verlässliche Kinderbetreuung, Elterngeld, familienfreundliche Arbeitszeitregeln oder bezahlbaren Wohnraum Anreize und Entlastung schaffen.",
+      "Im Bereich der Migration besitzt der Staat dagegen direktere rechtliche Steuerungsinstrumente – etwa bei Visa, Fachkräftezuwanderung, Anerkennung von Abschlüssen und Integrationskursen – bleibt jedoch an Grundrechte, Völkerrecht und Europarecht sowie an wirtschaftliche Attraktivität und gesellschaftliche Aufnahmebereitschaft gebunden."
+    ],
+    "takeaway": "Geburtenrate, Lebenserwartung und Migration bestimmen den demografischen Wandel; während Familienentscheidungen nur mittelbar durch Anreize gefördert werden dürfen, steuert Migrationspolitik im Rahmen von Recht und Grundrechten.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "destatis-demografie",
+      "gg-art6",
+      "wiki-demografischer-wandel"
+    ],
+    "figures": [
+      "demografieUrsachenNetz"
+    ],
+    "quiz": {
+      "question": "Warum sind staatlichen Eingriffen in die Geburtenentwicklung im demokratischen Rechtsstaat enge Grenzen gesetzt?",
+      "answer": "Die Entscheidung über Kinder gehört zum grundrechtlich geschützten Bereich von Ehe, Familie und Persönlichkeitsentfaltung (Art. 6 und Art. 2 Abs. 1 GG).",
+      "wrong": [
+        "Das Grundgesetz überträgt alle Familienfragen ausschließlich der Europäischen Union ohne nationale Zuständigkeit.",
+        "Geldleistungen wie Elterngeld oder Kinderbetreuung sind rechtlich mit dem Gleichheitsgrundsatz unvereinbar."
+      ],
+      "explanation": "Der Staat darf Familien durch Infrastruktur und Geldleistungen unterstützen, darf jedoch keine Geburtenzahlen vorschreiben oder erzwingen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ursachen und staatliche Steuerungsansätze einordnen",
+      "instruction": "Ordne vier politische Ansätze dem passenden Handlungsfeld und seiner rechtlichen Grenze zu.",
+      "categories": [
+        "Anreiz für Familien (indirekt)",
+        "Migrations- & Fachkräftepolitik",
+        "Anpassung an Langlebigkeit"
+      ],
+      "entries": [
+        {
+          "text": "Ausbau verlässlicher Ganztagsbetreuung und Ausweitung von Partnermonaten beim Elterngeld",
+          "target": 0,
+          "feedback": "Rahmenbedingungen zur Vereinbarkeit von Familie und Beruf sind typische indirekte Anreize ohne Eingriff in freie Entscheidungen."
+        },
+        {
+          "text": "Schnellere Anerkennung ausländischer Berufsabschlüsse und Sprachförderung für Arbeitskräfte",
+          "target": 1,
+          "feedback": "Gezielte Fachkräftezuwanderung und Integration können Arbeitsmarktlücken teilweise abfedern."
+        },
+        {
+          "text": "Altersgerechte Arbeitsplätze, Weiterbildung ab 55 Jahren und Ausbau der Prävention",
+          "target": 2,
+          "feedback": "Steigende Lebenserwartung lässt sich politisch nicht zurückdrehen, sondern erfordert kluge Anpassung von Arbeit und Gesundheit."
+        },
+        {
+          "text": "Verbindliche staatliche Kinderzahl-Vorgabe je Ehepaar zur Stabilisierung der Rentenkasse",
+          "target": 0,
+          "feedback": "Genau solche Vorgaben wären verfassungswidrig – zulässig sind allein unterstützende Rahmenbedingungen."
+        }
+      ],
+      "conclusion": "Wirksame Demografiepolitik kombiniert Anpassung an längere Lebenszeiten mit fairen Rahmenbedingungen für Familien und geordneter Zuwanderung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die drei zentralen demografischen Ursachen der Alterung in Deutschland und erkläre an einem Beispiel, weshalb staatliche Lenkung beim generativen Verhalten an Grenzen stößt.",
+        "hints": [
+          "Benenne Geburtenrate, Lebenserwartung und Wanderungssaldo.",
+          "Unterscheide zwischen direkter Vorschrift und indirekter Entlastung für Familien."
+        ],
+        "model": "Die Alterung entsteht durch dauerhaft niedrige Geburtenraten, eine deutlich gestiegene Lebenserwartung sowie Wanderungsbewegungen, die den Trend höchstens dämpfen. Beim generativen Verhalten stößt der Staat an klare Grenzen: Nach Art. 6 und Art. 2 Abs. 1 GG entscheiden Paare und Einzelne frei über Familiengründung. Selbst großzügige Geld- oder Betreuungsangebote führen nicht automatisch zu höheren Kinderzahlen, weil auch persönliche Lebenspläne, Sicherheit am Arbeitsmarkt und Wohnkosten mitentscheiden.",
+        "criteria": [
+          "Alle drei demografischen Faktoren zutreffend benannt",
+          "Grundrechtliche Schutzgrenze (Art. 6 / Art. 2 GG) erklärt",
+          "Begrenzte Wirksamkeit bloßer Anreize begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte als politische Maßnahme entweder das Fachkräfteeinwanderungsrecht oder den Rechtsanspruch auf Kinderbetreuung hinsichtlich Chancen, Nebeneffekten und Grenzen.",
+        "hints": [
+          "Wäge wirtschaftlichen/demografischen Nutzen gegen praktische Hürden ab.",
+          "Ziehe ein klares, abgewogenes Gesamturteil."
+        ],
+        "model": "Beim Fachkräfteeinwanderungsrecht liegt die Chance darin, akute Engpässe in Pflege, Handwerk und IT schneller zu schließen und zusätzliche Beitragszahler für die Sozialkassen zu gewinnen. Grenzen entstehen jedoch durch bürokratische Hürden bei Visavergabe und Anerkennung von Abschlüssen, durch den internationalen Wettbewerb um qualifizierte Kräfte sowie durch angespannte Wohnungsmärkte und Integrationsbedarf vor Ort. Insgesamt ist gezielte Zuwanderung ein sinnvoller Baustein, ersetzt aber weder eigene Aus- und Weiterbildung noch Verbesserungen der Arbeitsbedingungen.",
+        "criteria": [
+          "Konkrete politische Maßnahme eindeutig gewählt und erklärt",
+          "Mindestens zwei Chancen und zwei Grenzen bzw. Hürden abgewogen",
+          "Eigenständiges Gesamturteil begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-lebensbereiche-generationenvertrag",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 1 (2-std. · SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Generationenvertrag und Alltag im demografischen Wandel",
+    "period": "LB 1 · Demografie & gesellschaftlicher Zusammenhalt",
+    "intro": "Wenn weniger junge Menschen nachwachsen und Regionen unterschiedlich altern, spüren wir das im Alltag: bei Rentenbeiträgen, Mieten in Ballungsräumen, Busverbindungen auf dem Land und der Schulplanung.",
+    "grundwissen": [
+      "Generationenvertrag",
+      "Umlageverfahren",
+      "Generationenkonflikt",
+      "Regionenkonflikt"
+    ],
+    "paragraphs": [
+      "Unter dem Generationenvertrag versteht man die solidarische Übereinkunft, dass die jeweils mittlere Generation im Erwerbsalter mit ihren Beiträgen die Altersversorgung der älteren Generation finanziert und zugleich die jüngere Generation durch Erziehung, Steuern und Bildung fördert – in der Erwartung, im eigenen Alter selbst abgesichert zu werden. In Deutschland arbeitet die gesetzliche Rentenversicherung nach diesem Umlageverfahren.",
+      "Verändert sich die Alterszusammensetzung, entsteht Druck auf mehrere Lebensbereiche gleichzeitig. Auf dem Wohnungsmarkt steigen in wachsenden Groß- und Universitätsstädten Mieten und Flächenkonkurrenz, während in älteren Einfamilienhaussiedlungen auf dem Land oft einzelne Seniorinnen und Senioren in großen Häusern wohnen bleiben (Remanenzeffekt). Beim ÖPNV drohen in dünner besiedelten Räumen leere Busse und ausgedünnte Taktungen, obwohl gerade Jugendliche und Ältere ohne Auto auf Mobilität angewiesen sind.",
+      "Auch im Bildungs- und Pflegebereich zeigt sich die Spannung: Während Kindertagesstätten, Grundschulen oder weiterführende Schulen mancherorts schließen oder zusammengelegt werden, wachsen anderswo Schülerzahlen sprunghaft an und Personal fehlt. Zugleich steigt die Zahl pflegebedürftiger Menschen, während familiäre Pflegenetze räumlich weiter auseinanderliegen.",
+      "Daraus können Verteilungsfragen entstehen: ein Generationenkonflikt über Beitragssätze, Rentenniveau, Renteneintrittsalter und Staatsverschuldung sowie ein Regionenkonflikt über Fördermittel zwischen wachsenden Metropolen und ländlichen Gemeinden. Im Labor untersuchst du an Modellwerten, wie Beitragssatz, Renteneintritt und Zuwanderung den Generationenvertrag beeinflussen."
+    ],
+    "takeaway": "Der demografische Wandel belastet den Generationenvertrag und verändert Wohnungsmarkt, ÖPNV, Bildung und Pflege regional sehr unterschiedlich – so können Generationen- und Regionenkonflikte entstehen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-demografie",
+      "wiki-generationenvertrag",
+      "destatis-demografie"
+    ],
+    "figures": [
+      "lebensbereicheWandel"
+    ],
+    "lab": "generationenSolidaritaetLab",
+    "quiz": {
+      "question": "Wie funktioniert das Umlageverfahren der gesetzlichen Rentenversicherung im Kern?",
+      "answer": "Die laufenden Beiträge der aktuell Erwerbstätigen finanzieren direkt die aktuellen Rentenzahlungen an die Ruheständler.",
+      "wrong": [
+        "Jede Beitragszahlerin spart ihre Einzahlungen getrennt auf einem persönlichen Konto bis zum Tod an.",
+        "Ausschließlich Kommunen legen über Gewerbesteuern jährliche Rentenrücklagen für ihre Einwohner fest."
+      ],
+      "explanation": "Im Umlageverfahren werden eingezahlte Beiträge sofort an die gegenwärtige Rentnergeneration ausgezahlt; die nächste Generation übernimmt diese Rolle später."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Folgen für Lebensbereiche und Konfliktlinien erkennen",
+      "instruction": "Ordne vier konkrete Alltagsbeobachtungen dem betroffenen Konflikt- bzw. Lebensbereich zu.",
+      "categories": [
+        "Wohnungsmarkt",
+        "ÖPNV & Infrastruktur",
+        "Bildung & Pflege",
+        "Generationenkonflikt"
+      ],
+      "entries": [
+        {
+          "text": "Junge Familien finden in der Großstadt kaum noch bezahlbare Wohnungen, während auf dem Land Gebäude leer stehen",
+          "target": 0,
+          "feedback": "Räumliche Ungleichheit zeigt sich besonders deutlich an Mietpreisen und Leerständen am Wohnungsmarkt."
+        },
+        {
+          "text": "Abendliche Buslinien im Landkreis werden gekürzt, sodass Berufsschüler ohne Auto abgeschnitten sind",
+          "target": 1,
+          "feedback": "Sinkende Fahrgastzahlen erschweren einen dichten Takt im öffentlichen Personennahverkehr."
+        },
+        {
+          "text": "Nach dem Ausscheiden geburtenstarker Jahrgänge fehlen Erzieherinnen, Lehrkräfte und Pflegepersonal zugleich",
+          "target": 2,
+          "feedback": "Wenn viele ältere Fachkräfte in Rente gehen, fehlen sie genau in personalintensiven Bereichen wie Bildung und Pflege."
+        },
+        {
+          "text": "Streit zwischen Jugendverbänden und Seniorenorganisationen über höhere Rentenbeiträge versus Investitionen in Klimaschutz",
+          "target": 3,
+          "feedback": "Verteilungskonflikte zwischen Ausgaben für Ältere und Zukunftslasten für Jüngere markieren den Generationenkonflikt."
+        }
+      ],
+      "conclusion": "Demografischer Wandel ist kein abstraktes Statistikproblem, sondern verändert konkrete Lebensbedingungen vor Ort und zwischen den Generationen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Begriff Generationenvertrag und schildere je eine konkrete Auswirkung des demografischen Wandels auf die Lebensbereiche Wohnungsmarkt und ÖPNV.",
+        "hints": [
+          "Beschreibe kurz das Prinzip des Umlageverfahrens zwischen den Generationen.",
+          "Unterscheide beim Wohnungsmarkt und ÖPNV zwischen wachsenden und schrumpfenden Regionen."
+        ],
+        "model": "Der Generationenvertrag bezeichnet die solidarische wechselseitige Absicherung: Erwerbstätige zahlen Beiträge für heutige Rentnerinnen und Rentner und sorgen für Bildung der Jugend, damit sie im Alter selbst versorgt werden. Auf dem Wohnungsmarkt steigen durch Zuzug in Ballungsräume die Mieten stark, während andernorts Wohnungen von Alleinstehenden bewohnt werden oder leer stehen. Beim ÖPNV drohen in dünner besiedelten Räumen gekürzte Taktungen und höhere Kosten pro Fahrgast, was vor allem Jugendliche und Ältere einschränkt.",
+        "criteria": [
+          "Generationenvertrag und Umlageprinzip richtig erklärt",
+          "Konkrete Folge für Wohnungsmarkt dargestellt",
+          "Konkrete Folge für ÖPNV dargestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung, zur Entlastung junger Beitragszahler das gesetzliche Rentenalter schrittweise anzuheben, im Hinblick auf Generationengerechtigkeit.",
+        "hints": [
+          "Prüfe das Argument der längeren Rentenbezugsdauer durch steigende Lebenserwartung.",
+          "Berücksichtige Unterschiede zwischen körperlich belastenden Berufen und Büroberufen."
+        ],
+        "model": "Eine schrittweise Anhebung des Rentenalters greift das Prinzip der Generationengerechtigkeit auf: Wenn Menschen im Durchschnitt deutlich länger leben und Rente beziehen, verteilt längere Erwerbsarbeit die Lasten zwischen weniger Beitragszahlern und längerem Ruhestand fairer. Gleichzeitig wirkt eine pauschale Regel ungerecht für Beschäftigte in körperlich schweren Berufen, die häufig früher gesundheitlich ausscheiden und faktisch Rentenabschläge hinnehmen müssten. Eine faire Lösung verbindet deshalb flexible Übergänge und Erwerbsminderungsschutz mit besseren Arbeitsbedingungen im Alter.",
+        "criteria": [
+          "Bezug zur Lebenserwartung und Beitragsbelastung hergestellt",
+          "Differenzierung nach Berufsgruppen und Belastungen vorgenommen",
+          "Abgewogenes politisches Urteil mit Bedingung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-solidaritaet-zusammenhalt",
+    "lb": 1,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 1 (2-std. · SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Solidarität, Sozialstaat und gesellschaftlicher Zusammenhalt",
+    "period": "LB 1 · Demografie & gesellschaftlicher Zusammenhalt",
+    "intro": "Verlieren dünn besiedelte Räume Bus, Arztpraxis und Jugendtreff, wächst Verdrossenheit. Wie kann staatliches Gestalten Solidarität stärken und Zusammenhalt zwischen Regionen und Generationen sichern?",
+    "grundwissen": [
+      "Solidarität",
+      "Sozialstaatsprinzip",
+      "Gleichwertige Lebensverhältnisse",
+      "Daseinsvorsorge"
+    ],
+    "paragraphs": [
+      "Solidarität beschreibt in der Demokratie das wechselseitige Einstehen füreinander: Starke schultern mit den Schwächeren Risiken wie Krankheit, Arbeitslosigkeit und Alter; Jüngere tragen mit Älteren gemeinsame Lasten; finanzstärkere Regionen unterstützen strukturschwache Räume. Ohne dieses solidarische Fundament zerfällt das Vertrauen, dass alle Bürgerinnen und Bürger als gleichberechtigte Mitglieder einer Gemeinschaft zählen.",
+      "Verfassungsrechtlich verpflichtet Art. 20 Abs. 1 GG die Bundesrepublik auf das Sozialstaatsprinzip, während Art. 72 Abs. 2 GG dem Bund Handlungsmöglichkeiten einräumt, um gleichwertige Lebensverhältnisse im Bundesgebiet herzustellen. Gleichwertig bedeutet dabei nicht identisch – eine Dorfstraße braucht keine U-Bahn –, wohl aber verlässlichen Zugang zu Bildung, medizinischer Versorgung, digitaler Infrastruktur und Mobilität.",
+      "Politische Lösungsansätze zur Unterstützung gesellschaftlicher Stabilität greifen daher auf mehreren Ebenen an: Im Verkehr entstehen Rufbusse und On-Demand-Shuttles statt leerer Linienbusse; in der Gesundheit sichern Medizinische Versorgungszentren, Gemeindeschwestern und Telemedizin die Versorgung auf dem Land; in Wohnvierteln fördern Mehrgenerationenhäuser und Begegnungszentren den Austausch zwischen Alt und Jung.",
+      "Zugleich stößt staatliche Gestaltung dort an ihre Grenzen, wo sie bürgerschaftliches Engagement ersetzen soll: Freiwillige Feuerwehren, Nachbarschaftshilfen, Sportvereine und Jugendinitiativen leben davon, dass Menschen selbst Verantwortung übernehmen – der Staat kann und muss jedoch verlässliche Räume, Fördermittel und faire Lastenverteilung dafür bereitstellen."
+    ],
+    "takeaway": "Solidarität als gesellschaftlicher Wert und staatliche Daseinsvorsorge nach dem Sozialstaatsprinzip verhindern, dass Regionen oder Generationen abgehängt werden.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art20",
+      "gg-art72",
+      "bpb-demografie"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 20 Abs. 1 Grundgesetz",
+      "quote": "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland"
+    },
+    "figures": [
+      "solidaritaetStabilitaet"
+    ],
+    "quiz": {
+      "question": "Was bedeutet das Leitbild „gleichwertige Lebensverhältnisse“ (Art. 72 Abs. 2 GG) in der Raum- und Demografiepolitik?",
+      "answer": "Menschen sollen in Stadt und Land verlässlichen Zugang zu Grundversorgung, Bildung, Mobilität und Teilhabe haben, ohne dass alle Orte identisch ausgestattet sind.",
+      "wrong": [
+        "Jede ländliche Gemeinde muss dieselbe Bevölkerungsdichte und ein eigenes U-Bahn-Netz erhalten.",
+        "Der Bund übernimmt die vollständige Verwaltung aller Sportvereine und kommunalen Nachbarschaftshilfen."
+      ],
+      "explanation": "Gleichwertigkeit meint vergleichbare Lebenschancen durch angepasste Daseinsvorsorge, etwa Rufbusse und Telemedizin statt großstädtischer Infrastruktur."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Lösungsansätze für gesellschaftliche Stabilität zuordnen",
+      "instruction": "Ordne vier Maßnahmen zur Sicherung des Zusammenhalts dem passenden Politik- und Handlungsfeld zu.",
+      "categories": [
+        "Mobilität & Digitalisierung",
+        "Wohnen & Begegnung",
+        "Soziale Sicherung & Arbeit",
+        "Gesundheit & Pflege"
+      ],
+      "entries": [
+        {
+          "text": "Glasfaserausbau im ländlichen Raum kombiniert mit bedarfsgesteuerten Rufbussen",
+          "target": 0,
+          "feedback": "Digitale Infrastruktur und flexible Nahverkehrskonzepte halten ländliche Räume angebunden."
+        },
+        {
+          "text": "Förderung von Mehrgenerationenhäusern mit gemeinsamer Kita- und Seniorenbetreuung",
+          "target": 1,
+          "feedback": "Begegnungsorte im Viertel stärken alltägliche Solidarität zwischen Jung und Alt."
+        },
+        {
+          "text": "Weiterbildungszuschüsse für Ältere sowie verlässliche Vereinbarkeit von Familie und Beruf",
+          "target": 2,
+          "feedback": "Höhere Erwerbsbeteiligung stabilisiert sowohl Einkommen als auch Sozialkassen."
+        },
+        {
+          "text": "Kommunale Gesundheitszentren mit angestellten Ärztinnen, Ärzten und mobilen Pflegeteams",
+          "target": 3,
+          "feedback": "Kooperative Versorgungsmodelle schließen Lücken durch Ruhestand von Einzelpraxen."
+        }
+      ],
+      "conclusion": "Gelingendes staatliches Gestalten verbindet Infrastruktur vor Ort mit sozialer Absicherung und Raum für Ehrenamt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an zwei Beispielen, wie staatliche Gestaltung vor Ort den Zusammenhalt zwischen Generationen oder zwischen Stadt und Land konkret stärken kann.",
+        "hints": [
+          "Wähle ein Beispiel zur räumlichen Daseinsvorsorge (z. B. ÖPNV, Gesundheit, Glasfaser) und eines zum Miteinander der Generationen.",
+          "Stelle den Bezug zum Wert der Solidarität her."
+        ],
+        "model": "Erstens verhindert der Ausbau flexibler Rufbus-Systeme zusammen mit schnellem Internet auf dem Land, dass Jugendliche und Ältere ohne eigenes Auto isoliert werden; damit werden Chancen zwischen Stadt und Land solidarisch ausgeglichen. Zweitens schaffen kommunal geförderte Mehrgenerationenhäuser Begegnungen zwischen Kindern, Eltern und Seniorinnen und Senioren, wodurch gegenseitige Unterstützung im Alltag entsteht und Einsamkeit im Alter abnimmt.",
+        "criteria": [
+          "Zwei konkrete staatliche Maßnahmen nachvollziehbar beschrieben",
+          "Bezug zu Generationen- bzw. Regionenausgleich geklärt",
+          "Bedeutung für Solidarität als Wert herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, wo staatliche Hilfen für strukturschwache Regionen an finanzielle oder gesellschaftliche Grenzen stoßen und welche Rolle Eigeninitiative spielt.",
+        "hints": [
+          "Bedenke begrenzte öffentliche Haushalte und sinkende Einwohnerzahlen.",
+          "Zeige das Zusammenspiel zwischen verlässlicher Grundversorgung und bürgerschaftlichem Engagement."
+        ],
+        "model": "Nicht jede Einrichtung lässt sich bei stark sinkender Nutzerzahl unverändert aufrechterhalten, weil öffentliche Haushalte begrenzt sind und Personal fehlt. Wenn etwa ein klassischer Halbstundentakt im leeren Bus unverhältnismäßig hohe Kosten verursacht, sind passgenaue Konzepte wie Rufbusse oder mobile Bürgerbüros sinnvoller als starre Vorgaben. Dennoch bleibt staatliche Grundversorgung unverzichtbar: Sie schafft erst die Verlässlichkeit, auf der ehrenamtliche Initiativen – etwa Dorfläden in Genossenschaftsform oder Nachbarschaftshilfen – dauerhaft gedeihen können.",
+        "criteria": [
+          "Haushalts- und Personalgrenzen realistisch benannt",
+          "Angepasste staatliche Lösungen von Überforderung abgegrenzt",
+          "Zusammenspiel von Staat und Zivilgesellschaft begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-familienpolitik-privatleben",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 1 (SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Familienpolitik und Grenzen staatlicher Einflussnahme (SWG)",
+    "period": "LB 1 · SWG-Vertiefung · Familie & Privatleben",
+    "intro": "Mit Elterngeld und Kita-Rechtsanspruch unterstützt Deutschland junge Familien finanziell und zeitlich. Doch verändern solche Maßnahmen die Geburtenzahl – und wie weit darf der Staat in das Privatleben eingreifen?",
+    "grundwissen": [
+      "Familienpolitik",
+      "Elterngeld (BEEG)",
+      "Vereinbarkeit Familie und Beruf",
+      "Privatsphäre (Art. 6 GG)"
+    ],
+    "paragraphs": [
+      "Familienpolitische Maßnahmen der jüngsten Vergangenheit in Deutschland zielten stark auf eine bessere Vereinbarkeit von Familie und Beruf sowie auf wirtschaftliche Entlastung nach der Geburt. Ein zentrales Beispiel ist das Elterngeld nach dem Bundeselterngeld- und Elternzeitgesetz (BEEG, eingeführt 2007 und später um ElterngeldPlus erweitert): Es ersetzt einen Teil des wegfallenden Nettoeinkommens zeitlich befristet und setzt über Partnermonate Anreize für eine geteilte Sorgearbeit von Müttern und Vätern.",
+      "Ein zweiter Baustein ist der Rechtsanspruch auf frühkindliche Förderung in Kindertagesbetreuung für Kinder ab dem vollendeten ersten Lebensjahr (seit August 2013) sowie die schrittweise Ausweitung der Ganztagsbetreuung im Grundschulalter. Ziel solcher Reformen ist es, Familiengründungen nicht am Risiko dauerhafter beruflicher Unterbrechung oder fehlender Betreuungsplätze scheitern zu lassen.",
+      "In der demografischen Bewertung zeigen sich jedoch differenzierte Befunde: Zwar erleichtern Elterngeld und Betreuungsausbau vielen Paaren das erste oder zweite Kind und stärken Erwerbsbeteiligung sowie partnerschaftliche Aufteilung. Die Gesamtgeburtenrate bleibt dennoch weitgehend unter dem Bestandserhaltungsniveau, weil auch hohe Wohnkosten, unsichere Beschäftigung, fehlendes Kita-Personal vor Ort und veränderte Lebensentwürfe stark wirken.",
+      "Zugleich berührt Familienpolitik verfassungsrechtliche Grenzen: Nach Art. 6 Abs. 1 und 2 GG stehen Ehe, Familie und Erziehungsrecht unter besonderem staatlichem Schutz, während Art. 2 Abs. 1 GG die freie Lebensgestaltung wahrt. Der Staat darf unterstützen und Gleichberechtigung fördern, darf aber weder eine bestimmte Kinderzahl noch eine einzige Familienform vorschreiben oder Bürgerinnen und Bürger für Kinderlosigkeit bestrafen."
+    ],
+    "takeaway": "Jüngere familienpolitische Maßnahmen wie Elterngeld und Kita-Rechtsanspruch verbessern Vereinbarkeit und Einkommensschutz, stoßen aber demografisch an Grenzen – und enden rechtlich am Schutz des Privatlebens.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "beeg",
+      "bmfsfj-elterngeld",
+      "gg-art6",
+      "gg-art2"
+    ],
+    "figures": [
+      "familienpolitikGrenzen"
+    ],
+    "quiz": {
+      "question": "Welches politische Ziel verfolgen insbesondere die Partnermonate beim Elterngeld neben der Einkommenssicherung?",
+      "answer": "Sie setzen einen Anreiz, damit beide Elternteile Betreuungszeit und Erwerbsarbeit partnerschaftlich teilen.",
+      "wrong": [
+        "Sie knüpfen jede staatliche Familienleistung verpflichtend an mindestens drei geborene Kinder.",
+        "Sie ersetzen die kommunale Pflicht zum Ausbau wohnortnaher Kindertagesstätten vollständig."
+      ],
+      "explanation": "Partnermonate verlängern den Bezugszeitraum nur, wenn auch der zweite Elternteil Elternzeit nimmt, und fördern so geteilte Sorge- und Erwerbsarbeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Familienpolitische Instrumente nach Wirkung und Grundrechtsgrenze prüfen",
+      "instruction": "Ordne vier denkbare Maßnahmen zur Familien- und Demografiepolitik rechtlich und wirkungsmäßig ein.",
+      "categories": [
+        "Zulässige Unterstützung",
+        "Wirkung in der Praxis begrenzt",
+        "Unzulässiger Eingriff ins Privatleben"
+      ],
+      "entries": [
+        {
+          "text": "Ausbau wohnortnaher Kita-Plätze mit verlässlichen Öffnungszeiten",
+          "target": 0,
+          "feedback": "Verlässliche Infrastruktur eröffnet Wahlfreiheit ohne Zwang und gehört zur legitimen Familienförderung."
+        },
+        {
+          "text": "Einmalige Geldprämie bei Geburt ohne sicheren Wohnraum und Betreuungsplatz danach",
+          "target": 1,
+          "feedback": "Kurzfristige Einmalprämien lösen weder fehlende Betreuung noch hohe Mietkosten und zeigen meist kaum nachhaltige Wirkung."
+        },
+        {
+          "text": "Rechtliche Pflicht für alle Paare, spätestens bis zum 30. Lebensjahr Kinder zu bekommen",
+          "target": 2,
+          "feedback": "Ein Geburtenzwang würde Art. 6 und Art. 2 Abs. 1 GG frontal verletzen."
+        },
+        {
+          "text": "ElterngeldPlus für Teilzeit während der Familienphase beider Eltern",
+          "target": 0,
+          "feedback": "Flexiblere Einkommensersatzleistungen erleichtern partnerschaftliche Arbeitsteilung und Erwerbskontinuität."
+        }
+      ],
+      "conclusion": "Gute Familienpolitik erweitert reale Handlungsspielräume, respektiert aber stets verschiedene private Lebensentscheidungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle eine familienpolitische Maßnahme aus der jüngeren Zeit in Deutschland vor und prüfe, welche Wirkung auf Vereinbarkeit und Geburtenentwicklung zu erwarten ist.",
+        "hints": [
+          "Wähle etwa das Elterngeld (inkl. Partnermonate/ElterngeldPlus) oder den Kita-Rechtsanspruch.",
+          "Unterscheide zwischen direkter Entlastung für Familien und dem Gesamteffekt auf die Geburtenziffer."
+        ],
+        "model": "Beim Elterngeld nach dem BEEG erhalten Eltern nach der Geburt einen prozentualen Einkommensersatz; durch Partnermonate und ElterngeldPlus wird geteilte Sorgearbeit erleichtert. Dies verhindert akute Einkommenseinbrüche und verbessert die Rückkehr in den Beruf. Demografisch steigert die Maßnahme jedoch die Geburtenrate nur begrenzt, weil auch Wohnraum, unbefristete Jobs und tatsächlich verfügbare Kita-Plätze vor Ort für Familienentscheidungen ausschlaggebend bleiben.",
+        "criteria": [
+          "Konkrete jüngere Maßnahme sachlich richtig beschrieben",
+          "Wirkung auf Vereinbarkeit von Familie und Beruf erklärt",
+          "Grenzen der demografischen Wirkung nachvollziehbar begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, wo die Grenze zwischen legitimer familienpolitischer Förderung und unzulässiger staatlicher Einflussnahme auf das Privatleben liegt.",
+        "hints": [
+          "Stütze dich auf Art. 6 und Art. 2 Abs. 1 GG sowie den Unterschied zwischen Angebot und Zwang.",
+          "Prüfe auch das Beispiel gestaffelter sozialer Nachteile für Kinderlose."
+        ],
+        "model": "Legitime Familienpolitik gleicht wirtschaftliche Nachteile der Kindererziehung aus und schafft Infrastrukturangebote wie Kitas oder Schulen, aus denen Menschen frei wählen können. Unzulässig wird staatliche Einflussnahme dort, wo Lebensentwürfe vorgeschrieben, kinderlose Menschen diskriminiert oder finanzielle Druckmittel so hoch angesetzt werden, dass sie faktisch in die freie Partnerschafts- und Familienplanung eingreifen. Der Grundsatz von Art. 6 GG schützt zwar die Familie besonders, verlangt vom Staat aber weltanschauliche Zurückhaltung gegenüber unterschiedlichen privaten Lebensformen.",
+        "criteria": [
+          "Abgrenzung zwischen Förderung/Angebot und Zwang klar gezogen",
+          "Verfassungsbezug (Art. 6 und Art. 2 Abs. 1 GG) eingebunden",
+          "Eigenes Urteil zu Grauzonen wie Abgaben oder Prämien formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-wertewandel-theorien",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 1 (SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Theorien zum Wertewandel: Bewahrung und Veränderung (SWG)",
+    "period": "LB 1 · SWG-Vertiefung · Wertewandeltheorien",
+    "intro": "Streben Menschen vor allem nach Sicherheit und Ordnung oder nach Selbstverwirklichung und Mitsprache? Sozialwissenschaftliche Theorien nach Ronald Inglehart und Helmut Klages erklären das Spannungsverhältnis von Bewahrung und Veränderung.",
+    "grundwissen": [
+      "Wertewandel",
+      "Postmaterialismus (Inglehart)",
+      "Mangel- & Sozialisationshypothese",
+      "Wertesynthese (Klages)"
+    ],
+    "paragraphs": [
+      "Als Werte bezeichnet man dauerhafte Grundvorstellungen davon, was erstrebenswert, gerecht und wichtig ist. Wertewandel bedeutet, dass sich die Rangordnung solcher Leitvorstellungen in einer Gesellschaft über Generationen hinweg verschiebt. Damit verbunden ist stets ein Spannungsverhältnis zwischen dem Wunsch nach Bewahrung bewährter Traditionen und dem Anspruch auf Veränderung und neue Freiheitsräume.",
+      "Der Politikwissenschaftler Ronald Inglehart (1970er-Jahre) unterscheidet zwischen materialistischen Werten (wirtschaftliche Sicherheit, Preisstabilität, innere Sicherheit) und postmaterialistischen Werten (politische Mitsprache, Meinungsfreiheit, Umweltschutz, Selbstverwirklichung). Er erklärt den Wandel mit zwei Annahmen: Nach der Mangelhypothese schätzt der Mensch besonders jene Güter hoch, die knapp sind; nach der Sozialisationshypothese bleiben jene Werte lebenslang prägend, die man in der Jugend unter bestimmten Wohlstands- und Sicherheitsbedingungen erworben hat.",
+      "Der deutsche Soziologe Helmut Klages beschreibt für die Nachkriegszeit dagegen eine Verschiebung von Pflicht- und Akzeptanzwerten (Disziplin, Gehorsam, Bescheidenheit, Treue) hin zu Selbstentfaltungswerten (Autonomie, Kreativität, Gleichberechtigung, Partizipation). Zugleich warnt Klages vor einem bloßen Entweder-oder: In seiner Vorstellung der Wertesynthese können Menschen durchaus Zuverlässigkeit und Leistungsbereitschaft mit dem Wunsch nach Selbstbestimmung und Mitsprache verbinden.",
+      "Für die politische Analyse zeigen beide Theorien, weshalb Generationen unterschiedlich auf Krisen reagieren: Kehren existenzielle Unsicherheiten durch Inflation, Kriege oder Wohnungsmangel zurück, gewinnen Sicherheits- und Bewahrungswerte oft wieder an Gewicht, ohne dass Ansprüche auf Gleichberechtigung und Mitbestimmung einfach verschwinden."
+    ],
+    "takeaway": "Theorien wie Ingleharts Postmaterialismus-These und Klages’ Wertesynthese erklären Wertewandel als Generationen- und Krisenprozess im Spannungsfeld von Bewahrung und Veränderung.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-lexikon",
+      "wiki-wertewandel"
+    ],
+    "figures": [
+      "wertewandelTheorienBild"
+    ],
+    "quiz": {
+      "question": "Was besagt die Sozialisationshypothese in Ronald Ingleharts Wertewandeltheorie?",
+      "answer": "Grundlegende Wertprioritäten bilden sich vor allem in Kindheit und Jugend heraus und bleiben im weiteren Lebenslauf weitgehend stabil.",
+      "wrong": [
+        "Alle Bürgerinnen und Bürger wechseln ihre Grundwerte im Monatsrhythmus je nach aktueller Medienberichterstattung.",
+        "Allein das Einkommen im höheren Ruhestandsalter bestimmt ohne Einfluss der Jugendphase alle politischen Einstellungen."
+      ],
+      "explanation": "Inglehart verbindet Mangel- und Sozialisationshypothese: Wer unter Sicherheit und Wohlstand aufwächst, behält postmaterialistische Prioritäten oft dauerhaft bei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wertetypen nach Inglehart und Klages unterscheiden",
+      "instruction": "Ordne vier Wertvorstellungen den Begriffen aus den Theorien von Inglehart und Klages zu.",
+      "categories": [
+        "Materialismus (Inglehart)",
+        "Postmaterialismus (Inglehart)",
+        "Pflicht- & Akzeptanzwert (Klages)",
+        "Wertesynthese (Klages)"
+      ],
+      "entries": [
+        {
+          "text": "Sicherung eines stabilen Preisniveaus und Schutz der inneren Sicherheit haben obersten Vorrang",
+          "target": 0,
+          "feedback": "Materielle Existenz- und Sicherheitsbedürfnisse stehen bei Inglehart im Zentrum materialistischer Werte."
+        },
+        {
+          "text": "Mehr bürgerschaftliche Mitsprache in Politik und Gesellschaft sowie konsequenter Umweltschutz",
+          "target": 1,
+          "feedback": "Mitsprache, Lebensqualität und Ökologie zählen zu Ingleharts postmaterialistischen Werten."
+        },
+        {
+          "text": "Pünktlichkeit, Einordnung in bestehende Autoritäten und Pflichterfüllung ohne Widerspruch",
+          "target": 2,
+          "feedback": "Klages fasst traditionelle Tugenden der Einordnung als Pflicht- und Akzeptanzwerte."
+        },
+        {
+          "text": "Hohe Verlässlichkeit im Team verbinden mit eigenständiger, kreativer Mitgestaltung von Regeln",
+          "target": 3,
+          "feedback": "Wertesynthese verbindet Leistungs- und Zuverlässigkeitsbereitschaft mit Selbstentfaltung."
+        }
+      ],
+      "conclusion": "Wertewandel bedeutet in modernen Gesellschaften meist keinen bloßen Werteverfall, sondern neue Mischungen und Schwerpunktverschiebungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre das Zusammenspiel von Mangel- und Sozialisationshypothese bei Ronald Inglehart und vergleiche seinen Ansatz kurz mit Helmut Klages’ Begriff der Wertesynthese.",
+        "hints": [
+          "Beschreibe, wie Wohlstand bzw. Knappheit in der Jugendphase laut Inglehart wirken.",
+          "Zeige bei Klages, warum Pflicht- und Selbstentfaltungswerte sich nicht völlig ausschließen müssen."
+        ],
+        "model": "Nach Ingleharts Mangelhypothese gewinnt das an Wert, was knapp ist; nach der Sozialisationshypothese prägen die Erfahrungen der Jugendzeit die Wertordnung dauerhaft. Wachsen junge Menschen in Wohlstand und Frieden auf, verschieben sich ihre Ziele häufig von materieller Sicherheit hin zu Mitsprache und Lebensqualität (Postmaterialismus). Helmut Klages beschreibt parallel den Wandel von Pflicht- und Akzeptanzwerten zu Selbstentfaltungswerten, betont mit dem Begriff der Wertesynthese aber stärker, dass sich Pflichtbewusstsein und Selbstbestimmung im Alltag auch produktiv verbinden können.",
+        "criteria": [
+          "Mangel- und Sozialisationshypothese korrekt verknüpft",
+          "Materialismus und Postmaterialismus richtig erläutert",
+          "Unterschied bzw. Ergänzung durch Klages’ Wertesynthese gezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe mithilfe von Ingleharts Mangelhypothese, warum in Zeiten starker Inflation oder geopolitischer Krisen Sicherheits- und Bewahrungswerte auch bei Jüngeren wieder wichtiger werden können.",
+        "hints": [
+          "Wende den Grundgedanken „Wertschätzung knapper Güter“ direkt auf die Krisenerfahrung an.",
+          "Unterscheide zwischen kurzfristiger Reaktion (Periodeneffekt) und langfristiger Prägung."
+        ],
+        "model": "Wenn steigende Mieten, Energiepreise oder internationale Kriege den gewohnten Wohlstand und Frieden infrage stellen, werden materielle Existenzsicherheit und Schutz wieder zu knappen Gütern. Nach der Mangelhypothese steigt genau dann das Bedürfnis nach wirtschaftlicher Stabilität, Berechenbarkeit und Bewahrung – auch bei jungen Menschen, die diese Krisen unmittelbar erleben. Ob daraus eine dauerhafte Abkehr von postmaterialistischen Werten oder nur ein zeitweiliger Ausschlag wird, hängt nach der Sozialisationshypothese davon ab, wie lange diese Unsicherheit in der Prägungsphase anhält.",
+        "criteria": [
+          "Mangelhypothese präzise auf aktuelle Krisen angewandt",
+          "Zwischen kurzfristigem Ausschlag und Generationenprägung unterschieden",
+          "Spannungsverhältnis zwischen Bewahrung und Veränderung erfasst"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-wertewandel-individualisierung",
+    "lb": 1,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 1 (SWG 3-std.): Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen",
+    "title": "Wertewandel, Individualisierung und eigene Lebensgestaltung (SWG)",
+    "period": "LB 1 · SWG-Vertiefung · Soziokultureller Wandel",
+    "intro": "Traditionelle Lebensläufe – ein Beruf, ein Wohnort, eine klassische Familienform – verlieren an Selbstverständlichkeit. Wie hängen Enttraditionalisierung und Individualisierung mit unserer Lebensgestaltung und dem Zusammenhalt zusammen?",
+    "grundwissen": [
+      "Individualisierung",
+      "Enttraditionalisierung",
+      "Soziokultureller Wandel",
+      "Pluralisierung der Lebensformen"
+    ],
+    "paragraphs": [
+      "Wertewandel ist zugleich Ursache und Folge des soziokulturellen Wandels: Wenn wirtschaftlicher Wandel, höhere Bildungsbeteiligung, räumliche Mobilität und Gleichberechtigung neue Chancen eröffnen, verändern sich gesellschaftliche Leitbilder. Umgekehrt treiben gewandelte Werte zu Selbstbestimmung, Toleranz und Work-Life-Balance neue Formen von Arbeit, Partnerschaft und Engagement voran.",
+      "Ein zentraler Begriff ist die Enttraditionalisierung: Vorgezeichnete Lebenswege durch Herkunftsmilieu, Konfession oder traditionelle Geschlechterrollen verlieren ihre frühere Verbindlichkeit. Daraus folgt nach Ulrich Beck ein Prozess der Individualisierung – jede und jeder Einzelne gewinnt mehr Wahlfreiheit bei Ausbildung, Partnerschaft, Wohnort und Lebensentwurf, trägt aber zugleich stärker das eigene Entscheidungs- und Scheiternsrisiko.",
+      "Sichtbar wird diese Entwicklung in der Pluralisierung von Lebensformen: Neben der traditionellen Kernfamilie stehen gleichberechtigt Alleinerziehende, Patchworkfamilien, unverheiratete Paare, Wohngemeinschaften und Einpersonenhaushalte. Zugleich verschieben sich Erwartungen an Arbeitszeiten, ehrenamtliche Bindung – weg von lebenslanger Vereinsmitgliedschaft hin zu projektbezogenem Engagement – sowie Vorstellungen von Geschlechtergerechtigkeit.",
+      "Für die eigene Lebensgestaltung bietet das enorme Freiheit, stellt junge Menschen aber auch vor hohe Anforderungen an Orientierung, Selbstorganisation und Solidarität: Wer frei wählen darf, muss gleichzeitig aushandeln, welche verbindlichen Rücksichtnahmen und gemeinsamen Werte im Freundeskreis, in der Familie und in der Demokratie unverzichtbar bleiben."
+    ],
+    "takeaway": "Enttraditionalisierung und Individualisierung vergrößern Wahlfreiheit und Vielfalt der Lebensformen, erfordern aber auch eigenverantwortliche Orientierung und freiwillig getragene Solidarität.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-demografie",
+      "wiki-wertewandel",
+      "wiki-individualisierung"
+    ],
+    "figures": [
+      "individualisierungLebenswege"
+    ],
+    "quiz": {
+      "question": "Welche doppelte Seite beschreibt der soziologische Begriff „Individualisierung“ für junge Menschen?",
+      "answer": "Mehr Wahlfreiheit bei Beruf und Lebensform, zugleich aber auch mehr Selbstverantwortung und Druck bei eigenen Entscheidungen.",
+      "wrong": [
+        "Das gesetzliche Verbot, Vereinen, Parteien oder familiären Gemeinschaften beizutreten.",
+        "Die Rückkehr zu starren, durch Stand und Konfession festgelegten Berufs- und Lebenswegen."
+      ],
+      "explanation": "Enttraditionalisierung löst alte Festlegungen auf: Man gewinnt Gestaltungsfreiheit, muss Brüche und Entscheidungen aber stärker individuell bewältigen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Facetten des soziokulturellen Wandels im Alltag einordnen",
+      "instruction": "Ordne vier gesellschaftliche Beobachtungen dem passenden Begriff des Werte- und Lebensformwandels zu.",
+      "categories": [
+        "Enttraditionalisierung",
+        "Pluralisierung der Lebensformen",
+        "Wandel von Arbeit & Engagement"
+      ],
+      "entries": [
+        {
+          "text": "Jugendliche wählen Ausbildung, Konfessionszugehörigkeit und Lebensort weitgehend unabhängig von Elterntraditionen",
+          "target": 0,
+          "feedback": "Der Rückgang vorgegebener Milieu- und Rollenbindungen kennzeichnet die Enttraditionalisierung."
+        },
+        {
+          "text": "Patchworkfamilien, Wohngemeinschaften und Einpersonenhaushalte stehen gleichberechtigt neben der Ehe",
+          "target": 1,
+          "feedback": "Verschiedene private Haushalts- und Beziehungsmodelle bilden die Pluralisierung der Lebensformen."
+        },
+        {
+          "text": "Viele junge Menschen engagieren sich intensiv in befristeten Klimaprojekten statt lebenslang in einem einzigen Verein",
+          "target": 2,
+          "feedback": "Ehrenamt verlagert sich vielfach von festen Langzeitbindungen zu projektorientiertem Engagement."
+        },
+        {
+          "text": "Väter nehmen selbstverständlich Elternzeit und Mütter und Väter verhandeln Teilzeitmodelle gleichberechtigt",
+          "target": 2,
+          "feedback": "Veränderte Erwerbs- und Rollenwünsche wirken direkt auf Arbeitswelt und Betriebe zurück."
+        }
+      ],
+      "conclusion": "Soziokultureller Wandel und Wertewandel verstärken einander gegenseitig und prägen Alltag, Arbeit und Politik."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an zwei Beispielen aus Arbeit, Partnerschaft oder Ehrenamt, warum Wertewandel zugleich Ursache und Folge soziokulturellen Wandels ist.",
+        "hints": [
+          "Zeige einerseits, wie neue Rahmenbedingungen (z. B. Bildung, Mobilität) Werte verändern.",
+          "Zeige andererseits, wie veränderte Werte (z. B. Selbstbestimmung, Gleichberechtigung) Institutionen umformen."
+        ],
+        "model": "Einerseits veränderten breitere Bildungschancen für Frauen und höhere berufliche Mobilität die Alltagsrealität, was traditionelle Rollenbilder aufbrach und den Wert von Selbstständigkeit stärkte (soziokultureller Wandel als Ursache von Wertewandel). Andererseits führen gewachsene Werte wie Gleichberechtigung und Wunsch nach planbarer Freizeit heute dazu, dass Betriebe flexible Arbeitszeiten anbieten und Vereine projektbezogene Mitmachformate entwickeln (Wertewandel als Ursache neuen sozialen Wandels).",
+        "criteria": [
+          "Beide Wirkungsrichtungen (Ursache und Folge) ausdrücklich gezeigt",
+          "Zwei konkrete Alltagsbeispiele eingebunden",
+          "Fachbegriffe wie Enttraditionalisierung oder Individualisierung sinnvoll genutzt"
+        ]
+      },
+      "2": {
+        "prompt": "Reflektiere anhand deiner eigenen Lebensgestaltung nach dem Abitur, welche Chancen dir Individualisierung bietet – und wie sich individuelle Freiheit mit gesellschaftlicher Solidarität vereinbaren lässt.",
+        "hints": [
+          "Benenne konkrete Wahlmöglichkeiten bei Studium, Beruf, Wohnort oder Lebensform sowie mögliche Überforderung.",
+          "Zeige, wie verbindliche Absprachen oder Engagement Freiheit und Zusammenhalt verbinden."
+        ],
+        "model": "Individualisierung eröffnet nach dem Abitur große Freiheit: Ich kann zwischen Ausbildung, Studium, Auslandsjahr oder wechselnden Berufsfeldern wählen, ohne auf einen bestimmten Lebensweg festgelegt zu sein. Gleichzeitig entsteht Druck, jede Weichenstellung selbst zu verantworten und Rückschläge abzufedern. Freiheit und Solidarität schließen sich jedoch nicht aus, wenn man Selbstbestimmung mit Verlässlichkeit verbindet – etwa durch Engagement im Verein, gegenseitige Unterstützung in Freundes- und Familiennetzen oder das Eintreten für faire soziale Sicherung.",
+        "criteria": [
+          "Konkrete Chancen und Risiken für eigene Lebensgestaltung reflektiert",
+          "Spannungsfeld zwischen Individualisierung und Solidarität erfasst",
+          "Konstruktiver Lösungsansatz für das eigene Handeln formuliert"
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,953 @@
+[
+  {
+    "id": "pg11-rechtsstaat-kennzeichen-herausforderungen",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 3 (2-std. · SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Kennzeichen des Rechtsstaats und neue Herausforderungen",
+    "period": "LB 3 · Demokratischer Rechtsstaat",
+    "intro": "Gesetzesbindung, unabhängige Gerichte und Unschuldsvermutung schützen vor staatlicher Willkür. Doch wie bestehen diese Grundsätze bei Terrorgefahr, Pre-Crime-Analysen und KI-Algorithmen?",
+    "review": "Wiederholung aus PuG 10 (LB 1 & 3): Grundrechte binden alle Staatsgewalt (Art. 1 Abs. 3 GG), und das Bundesverfassungsgericht prüft die Verfassungsmäßigkeit von Gesetzen.",
+    "grundwissen": [
+      "Rechtsstaatlichkeit",
+      "Rechtsweggarantie (Art. 19 Abs. 4 GG)",
+      "Unschuldsvermutung",
+      "Pre-Crime-Instrumente"
+    ],
+    "paragraphs": [
+      "Im demokratischen Rechtsstaat übt nicht Willkür, sondern das Recht die Herrschaft aus. Zu den zentralen Kennzeichen der Rechtsstaatlichkeit zählen die Bindung aller staatlichen Gewalt an Verfassung und Gesetz (Art. 20 Abs. 3 GG), unabhängige Gerichte, die Rechtsweggarantie bei Eingriffen der öffentlichen Gewalt (Art. 19 Abs. 4 GG), das Prinzip der Verhältnismäßigkeit, die Unschuldsvermutung bis zum rechtskräftigen Urteil sowie der Schutz von Minderheiten vor Mehrheitsübergriffen.",
+      "Gerade im Sicherheitsrecht entsteht jedoch ein ständiges Spannungsfeld zwischen Freiheit und Sicherheit: Der Staat muss Bürgerinnen und Bürger vor schweren Straftaten und Terrorismus schützen, darf dafür aber Grundrechte wie Brief- und Telekommunikationsgeheimnis, Datenschutz oder Bewegungsfreiheit nicht grenzenlos aushebeln.",
+      "Neue technische Möglichkeiten verschärfen diese Debatte. Bei sogenannten Pre-Crime-Instrumenten – etwa vorausschauender Polizeianalyse (Predictive Policing), automatisierter Gesichtserkennung oder weitreichender Vorfelderfassung ohne konkreten Tatverdacht – droht die Unschuldsvermutung unter Druck zu geraten, wenn Bürgerinnen und Bürger pauschal als potenzielle Störer behandelt werden.",
+      "Zudem stellt der Einsatz von Algorithmen und KI bei Gefahrenprognosen oder Strafzumessung Fragen der juristischen Verantwortung: Wie lassen sich verzerrte Trainingsdaten erkennen, und wer haftet rechtlich für fehlerhafte automatisierte Entscheidungen? Im Labor prüfst du verschiedene Rechtsstaats-Szenarien zwischen Sicherheitsgewinn, Verhältnismäßigkeit und Kontrollbarkeit."
+    ],
+    "takeaway": "Rechtsstaatlichkeit schützt durch Gesetzesbindung, Rechtsweggarantie und Unschuldsvermutung; technische Sicherheitsinstrumente und Algorithmen müssen stets verhältnismäßig, nachvollziehbar und gerichtlich kontrollierbar bleiben.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art19",
+      "gg-art20",
+      "bpb-recht",
+      "wiki-rechtsstaat",
+      "wiki-unschuldsvermutung"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 19 Abs. 4 Satz 1 Grundgesetz",
+      "quote": "Wird jemand durch die öffentliche Gewalt in seinen Rechten verletzt, so steht ihm der Rechtsweg offen.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland"
+    },
+    "figures": [
+      "rechtsstaatSaeulen"
+    ],
+    "lab": "freiheitSicherheitLab",
+    "quiz": {
+      "question": "Warum sind sogenannte Pre-Crime-Maßnahmen ohne konkreten Tatverdacht rechtsstaatlich besonders sensibel?",
+      "answer": "Sie greifen in Grundrechte von Menschen ein, die noch keine Straftat begangen haben, und berühren damit Unschuldsvermutung und Verhältnismäßigkeit.",
+      "wrong": [
+        "Sie verlagern automatisch sämtliche Polizeiaufgaben aus den Bundesländern in den Deutschen Bundestag.",
+        "Sie schließen für Angeklagte grundsätzlich jede Verteidigung durch Rechtsanwälte in Zivilprozessen aus."
+      ],
+      "explanation": "Rechtsstaatliches Handeln knüpft Eingriffe im Regelfall an konkrete Gefahren oder Tatverdacht; Vorfeldüberwachung ohne Anlass muss besonders eng begrenzt und kontrolliert sein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rechtsstaatsprinzipien und aktuelle Prüfsteine zuordnen",
+      "instruction": "Ordne vier Elemente aus Verfassung und Sicherheitspolitik der passenden Rechtsstaatsdimension zu.",
+      "categories": [
+        "Klassisches Rechtsstaatsmerkmal",
+        "Spannungsfeld Freiheit vs. Sicherheit",
+        "Szenario Weiterentwicklung"
+      ],
+      "entries": [
+        {
+          "text": "Jeder belastende Behördenbescheid kann vor unabhängigen Verwaltungsgerichten überprüft werden (Art. 19 Abs. 4 GG)",
+          "target": 0,
+          "feedback": "Die Rechtsweggarantie sichert effektiven Schutz gegen staatliche Fehler und Willkür."
+        },
+        {
+          "text": "Einsatz automatischer Gesichtserkennung an Bahnhöfen zur schnellen Fahndung versus massenhafte Erfassung Unbeteiligter",
+          "target": 1,
+          "feedback": "Anlasslose biometrische Erfassung berührt zentrale Freiheitsrechte und erfordert strenge Verhältnismäßigkeitsprüfung."
+        },
+        {
+          "text": "Verpflichtende menschliche Letztentscheidung, Transparenzpflicht und Prüfsiegel für polizeiliche Prognosesoftware",
+          "target": 2,
+          "feedback": "Klare Haftungsregeln und Offenlegung von Kriterien entwickeln rechtsstaatliche Kontrolle ins Digitalzeitalter weiter."
+        },
+        {
+          "text": "Niemand darf ohne gesetzliche Grundlage und Nachweis der Schuld im ordentlichen Verfahren bestraft werden",
+          "target": 0,
+          "feedback": "Gesetzlichkeitsprinzip und Unschuldsvermutung gehören zum unverzichtbaren Kern des Rechtsstaats."
+        }
+      ],
+      "conclusion": "Moderne Sicherheitstechnik stärkt den Rechtsstaat nur dort, wo Grundrechte, Transparenz und gerichtliche Kontrolle mitwachsen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne vier Kennzeichen des Rechtsstaats und erkläre anhand des Einsatzes von Algorithmen oder Pre-Crime-Instrumenten ein aktuelles Spannungsfeld zwischen Freiheit und Sicherheit.",
+        "hints": [
+          "Nutze Rechtsweggarantie, Gesetzesbindung, Unschuldsvermutung und Minderheitenschutz.",
+          "Zeige am Beispiel, was Sicherheitsbehörden erreichen wollen und welche Grundrechte betroffen sind."
+        ],
+        "model": "Zentrale Kennzeichen des Rechtsstaats sind die Bindung der Staatsgewalt an Gesetz und Recht (Art. 20 Abs. 3 GG), die Rechtsweggarantie (Art. 19 Abs. 4 GG), unabhängige Gerichte sowie Unschuldsvermutung und Minderheitenschutz. Beim Einsatz von Pre-Crime-Analysen oder Prognose-Algorithmen prallen Freiheit und Sicherheit aufeinander: Zwar sollen Gefährder früher erkannt und Straftaten verhindert werden; gleichzeitig drohen undurchsichtige Software-Urteile, Diskriminierung durch verzerrte Daten und Eingriffe gegen unbescholtene Menschen vor jeder konkreten Tat.",
+        "criteria": [
+          "Vier Rechtsstaatsmerkmale korrekt benannt",
+          "Technisches Beispiel (Algorithmus oder Pre-Crime) konkret beschrieben",
+          "Spannungsfeld von Schutzpflicht und Freiheitsgrenze erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf begründete Anforderungen an ein Szenario zur Weiterentwicklung des Rechtsstaats: Unter welchen Bedingungen dürfte Polizei oder Justiz KI-gestützte Analysesoftware einsetzen?",
+        "hints": [
+          "Frage nach Erklärbarkeit, Verbot vollautomatisierter Urteile und unabhängiger Kontrolle.",
+          "Prüfe, wie Betroffene ihren Rechtsweg nach Art. 19 Abs. 4 GG wahren können."
+        ],
+        "model": "KI-gestützte Analysesoftware darf Polizei und Justiz höchstens als transparentes Hilfsmittel unterstützen, niemals als geheimen Entscheider ersetzen. Erstens muss jede belastende Maßnahme von einer verantwortlichen Person nachvollziehbar begründet werden (juristische Verantwortung). Zweitens müssen Trainingsdaten regelmäßig auf Diskriminierung geprüft werden, und drittens benötigen Betroffene Einsichts- und Beschwerderechte, damit die Rechtsweggarantie aus Art. 19 Abs. 4 GG auch gegenüber Algorithmen wirksam bleibt.",
+        "criteria": [
+          "Menschliche Verantwortung und Nachvollziehbarkeit eingefordert",
+          "Schutz vor Diskriminierung und Transparenz benannt",
+          "Wahrung von Rechtsweggarantie und Verhältnismäßigkeit begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-extremismus-fundamentalismus-terrorismus",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 3 (2-std. · SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Extremismus, Fundamentalismus und Terrorismus begegnen",
+    "period": "LB 3 · Demokratischer Rechtsstaat",
+    "intro": "Nicht jede radikale Kritik ist verfassungsfeindlich – wer jedoch die freiheitliche demokratische Grundordnung abschaffen oder mit Gewalt und Terror erzwingen will, greift den Kern des Rechtsstaats an.",
+    "grundwissen": [
+      "Extremismus",
+      "Fundamentalismus",
+      "Terrorismus",
+      "Freiheitliche demokratische Grundordnung"
+    ],
+    "paragraphs": [
+      "Im demokratischen Diskurs sind auch scharfe, unbequeme Reformforderungen zulässig, solange sie Menschenwürde, Gewaltverzicht und freie Wahlen achten. Davon klar abzugrenzen sind politischer Extremismus, religiös oder weltanschaulich begründeter Fundamentalismus sowie Terrorismus, die – besonders über vernetzte Kampagnen in sozialen Medien – gezielt Jugendliche und verunsicherte Gruppen ansprechen.",
+      "Politischer Extremismus (ob Rechts-, Linksextremismus oder verfassungsfeindlicher Islamismus) lehnt Grundprinzipien der freiheitlichen demokratischen Grundordnung ab: Er bekämpft etwa die Gleichwertigkeit aller Menschen, freie Mehrparteienwahlen oder das staatliche Gewaltmonopol. Fundamentalismus beansprucht für eine einzige religiöse oder ideologische Auslegung absolute, unverhandelbare Geltung über weltliches Recht und Pluralismus.",
+      "Terrorismus geht noch einen Schritt weiter: Er setzt planmäßig schwere Gewalt gegen Unbeteiligte ein, um Angst und Schrecken zu verbreiten und politische oder religiöse Ziele zu erzwingen. In sozialen Netzwerken nutzen extremistische Akteure niedrigschwellige Memes, scheinbar harmlose Lifestyle-Kanäle oder Chatgruppen, um schrittweise zu radikalisieren.",
+      "Staat und Gesellschaft reagieren zweigleisig: Rechtlich mit verhältnismäßigen Sicherheits- und Antiterrorgesetzen, Strafverfolgung gegen Hasskriminalität und Beauftragten etwa gegen Antisemitismus; zivilgesellschaftlich durch starke Politische Bildung, Präventionsprojekte, Aussteigerprogramme, Fördermittel für lokale Initiativen und eine wachsame Bürgergesellschaft."
+    ],
+    "takeaway": "Extremismus, Fundamentalismus und Terrorismus greifen die Grundwerte der Demokratie an; wirksame Gegenwehr verbindet rechtsstaatliche Strafverfolgung mit politischer Bildung und zivilgesellschaftlichem Engagement.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-rechtsextremismus",
+      "bpb-islamismus",
+      "bpb-linksextremismus",
+      "wiki-extremismus"
+    ],
+    "figures": [
+      "extremismusAbgrenzung"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet verfassungsfeindlichen Extremismus von bloß radikalen demokratischen Reformforderungen?",
+      "answer": "Extremismus lehnt Kernprinzipien der freiheitlichen demokratischen Grundordnung wie Menschenwürde, Pluralismus und Gewaltmonopol ab.",
+      "wrong": [
+        "Radikale demokratische Forderungen sind grundsätzlich erst ab dem vierzigsten Lebensjahr zulässig.",
+        "Extremismus äußert sich ausschließlich durch gedruckte Flugblätter ohne Nutzung sozialer Medien."
+      ],
+      "explanation": "„Radikal“ bedeutet „an die Wurzel gehend“ und bleibt im Rahmen der Verfassung möglich; Extremismus bekämpft die demokratische Verfassungsordnung selbst."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Herausforderungen und Gegenstrategien richtig einordnen",
+      "instruction": "Ordne vier Erscheinungen bzw. Reaktionen der passenden Kategorie zu.",
+      "categories": [
+        "Extremismus / Fundamentalismus",
+        "Terrorismus",
+        "Staatliche & gesellschaftliche Antwort"
+      ],
+      "entries": [
+        {
+          "text": "Online-Gruppen fordern die Abschaffung freier Wahlen und stellen eigene religiöse Gebote über das Grundgesetz",
+          "target": 0,
+          "feedback": "Wer Gewaltenteilung, freie Wahlen und die Geltung der Verfassung abschaffen will, handelt extremistisch bzw. fundamentalistisch."
+        },
+        {
+          "text": "Geplanter Anschlag auf eine Synagoge oder ein Fest, um Furcht zu verbreiten und Staat sowie Bevölkerung einzuschüchtern",
+          "target": 1,
+          "feedback": "Kalkulierte Gewalt zur Verbreitung von Schrecken und politischen Erpressung kennzeichnet Terrorismus."
+        },
+        {
+          "text": "Antisemitismusbeauftragte, Präventionsnetzwerke und Stärkung von politischer Bildung an Schulen",
+          "target": 2,
+          "feedback": "Prävention, Aufklärung und Schutzbeauftragte stärken demokratische Resilienz dauerhaft."
+        },
+        {
+          "text": "Verfolgung von Hasskommentaren im Netz kombiniert mit Förderung lokaler Demokratiebündnisse",
+          "target": 2,
+          "feedback": "Rechtsdurchsetzung und lebendige Zivilgesellschaft greifen beim Schutz der Demokratie ineinander."
+        }
+      ],
+      "conclusion": "Sicherheit und Repression allein verhindern keine Radikalisierung – erst die Verbindung mit Aufklärung und Zivilcourage sichert Demokratie langfristig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Grenze die Begriffe Extremismus, Fundamentalismus und Terrorismus voneinander ab und erkläre am Beispiel sozialer Medien, wie Radikalisierung im Netz ansetzen kann.",
+        "hints": [
+          "Kläre für jeden der drei Begriffe das jeweilige Hauptmerkmal (FDGO-Ablehnung, Absolutheitsanspruch, Gewaltstrategie).",
+          "Zeige den Einstieg über alltägliche Posts, Memes oder geschlossene Chats."
+        ],
+        "model": "Politischer Extremismus lehnt Grundprinzipien der freiheitlichen demokratischen Grundordnung wie Menschenwürde, Gewaltenteilung oder Mehrparteienwahlen ab. Fundamentalismus erhebt religiöse oder weltanschauliche Dogmen zum absoluten Gesetz über demokratische Regeln. Terrorismus nutzt gezielte Gewalt gegen Menschen, um Angst zu erzeugen und politische Ziele zu erzwingen. In sozialen Medien knüpfen solche Gruppen häufig unverfänglich an Humor, Musik oder Frustgefühle an, locken über Empfehlungen in geschlossene Chatkanäle und verstärken dort Feindbilder.",
+        "criteria": [
+          "Alle drei Begriffe trennscharf definiert",
+          "Strategie in sozialen Medien konkret beschrieben",
+          "Zusammenhang zur Gefährdung der FDGO hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte das Verhältnis von Antiterrorgesetzgebung (staatlicher Repression) und politischer Bildung bzw. Zivilgesellschaft beim Schutz der Demokratie.",
+        "hints": [
+          "Prüfe, was Straf- und Sicherheitsgesetze leisten können – und was sie nicht erreichen.",
+          "Zeige Risiken überzogener Sicherheitsgesetze für den Rechtsstaat."
+        ],
+        "model": "Antiterrorgesetze, Ermittlungsbefugnisse und Strafverfolgung sind unverzichtbar, um konkrete Anschlagspläne und Hassstraftaten zu verhindern und konsequent zu ahnden. Sie bekämpfen jedoch meist erst Symptome und müssen selbst strikt verhältnismäßig bleiben, damit der Rechtsstaat nicht durch Überwachungsausweitung seine eigenen Freiheitswerte beschädigt. Politische Bildung, Ausstiegsberatung und eine engagierte Zivilgesellschaft setzen früher an: Sie stärken Urteilskraft, Widerspruchsfähigkeit und Zugehörigkeit, bevor Menschen in geschlossene extremistische Welten abgleiten.",
+        "criteria": [
+          "Notwendigkeit und Rechtsstaatsgrenzen von Antiterrorgesetzen erklärt",
+          "Präventive Rolle von Bildung und Zivilgesellschaft herausgearbeitet",
+          "Beide Säulen begründet aufeinander bezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-wehrhafte-demokratie-grundgesetz",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 3 (2-std. · SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Wehrhafte Demokratie: Schutzinstrumente des Grundgesetzes",
+    "period": "LB 3 · Demokratischer Rechtsstaat",
+    "intro": "Die Weimarer Republik scheiterte auch daran, dass Verfassungsfeinde demokratische Freiheiten zur Abschaffung der Demokratie missbrauchten. Welche Schutzschilde verankerte der Parlamentarische Rat 1949 im Grundgesetz?",
+    "review": "Wiederholung aus Geschichte 9/10 und PuG 10 (LB 1): Art. 1 und Art. 20 GG stehen unter dem Schutz der Ewigkeitsklausel (Art. 79 Abs. 3 GG).",
+    "grundwissen": [
+      "Wehrhafte Demokratie",
+      "Parteiverbot (Art. 21 Abs. 2 GG)",
+      "Vereinigungsverbot (Art. 9 Abs. 2 GG)",
+      "Grundrechtsverwirkung & Widerstandsrecht"
+    ],
+    "paragraphs": [
+      "Aus dem Scheitern der Weimarer Republik und dem Zivilisationsbruch des Nationalsozialismus zogen die Mütter und Väter des Grundgesetzes 1949 eine klare Lehre: Eine Demokratie darf sich nicht wertneutral selbst ausliefern lassen. Deshalb schuf das Grundgesetz eine wehrhafte (streitbare) Demokratie, die auf Wertgebundenheit, der Vorrangstellung von Menschenwürde und Grundrechten sowie rechtlichen Abwehrmechanismen beruht.",
+      "Den unveränderlichen Kern sichert Art. 79 Abs. 3 GG (Ewigkeitsklausel): Menschenwürde, Grundrechtsbindung und Demokratie-, Rechtsstaats-, Sozialstaats- und Bundesstaatsprinzip dürfen durch keine Mehrheit abgeschafft werden. Hinzu treten fünf konkrete Schutzinstrumente gegen verfassungsfeindliche Akteure.",
+      "Gegen Vereine, deren Zwecke oder Tätigkeit Strafgesetzen, der verfassungsmäßigen Ordnung oder dem Gedanken der Völkerverständigung zuwiderlaufen, greift das Vereinigungsverbot durch Innenminister nach Art. 9 Abs. 2 GG. Politische Parteien genießen das Parteienprivileg – nur das Bundesverfassungsgericht darf sie verbieten (Art. 21 Abs. 2 GG) oder bei fehlender aktiver Durchsetzungskraft von der staatlichen Parteienfinanzierung ausschließen (Art. 21 Abs. 3 GG).",
+      "Schließlich erlaubt Art. 18 GG dem Bundesverfassungsgericht, Einzelpersonen bestimmte Grundrechte abzuerkennen, wenn sie diese zum Kampf gegen die freiheitliche demokratische Grundordnung missbrauchen (in der Praxis extrem hohe Hürde), und Art. 20 Abs. 4 GG verankert als letztes Notrecht das Widerstandsrecht aller Deutschen, wenn andere Abhilfe nicht mehr möglich ist. Im Labor prüfst du Wirksamkeit und Grenzen jedes Instruments."
+    ],
+    "takeaway": "Die wehrhafte Demokratie schützt die freiheitliche demokratische Grundordnung durch Wertgebundenheit (Art. 1, 20, 79 Abs. 3 GG) sowie abgestufte Abwehrmittel bis zu Vereinigungs-, Parteiverbot und Finanzierungsausschluss.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg",
+      "gg-art9",
+      "gg-art18",
+      "gg-art20",
+      "gg-art21",
+      "gg-art79",
+      "bverfg",
+      "wiki-wehrhafte-demokratie"
+    ],
+    "figures": [
+      "wehrhafteDemokratieSchild"
+    ],
+    "lab": "wehrhafteDemokratieLab",
+    "kriterien": {
+      "title": "Kriterienkatalog: Instrumente der wehrhaften Demokratie bewerten",
+      "steps": [
+        "Verfassungsartikel und zuständiges Organ benennen (z. B. Innenministerium bei Art. 9 Abs. 2 GG, BVerfG bei Art. 21 GG).",
+        "Eingriffshürde prüfen: Reicht bloße Gesinnung oder braucht es aktiv kämpferisches, planvolles Handeln gegen die FDGO?",
+        "Wirksamkeit einschätzen: Entzieht die Maßnahme Strukturen, Finanzmitteln oder nur Symbolwirkung?",
+        "Nebenwirkungen abwägen: Droht Märtyrerbildung, Ausweichen in den Untergrund oder Beschädigung politischer Freiheit?"
+      ]
+    },
+    "quiz": {
+      "question": "Wer darf in Deutschland eine politische Partei wegen Verfassungsfeindlichkeit verbieten oder von staatlicher Finanzierung ausschließen?",
+      "answer": "Ausschließlich das Bundesverfassungsgericht auf Antrag von Bundestag, Bundesrat oder Bundesregierung (Art. 21 Abs. 2–4 GG).",
+      "wrong": [
+        "Jeder Landesinnenminister per sofortiger Verwaltungsverfügung ohne gerichtliche Vorprüfung.",
+        "Der Deutsche Bundestag mit einfacher Mehrheit am Tag nach der Wahl."
+      ],
+      "explanation": "Das Parteienprivileg schützt Opposition und Wettbewerb vor Willkür der Regierung: Über Verbot oder Finanzierungsausschluss entscheidet allein das Bundesverfassungsgericht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Instrumente der wehrhaften Demokratie exakt zuordnen",
+      "instruction": "Ordne vier Schutzvorschriften des Grundgesetzes dem jeweiligen Artikel und Anwendungsfall zu.",
+      "categories": [
+        "Art. 9 Abs. 2 GG (Vereinigungsverbot)",
+        "Art. 21 Abs. 2–3 GG (Partei / Finanzierung)",
+        "Art. 18 GG (Grundrechtsverwirkung)",
+        "Art. 20 Abs. 4 GG (Widerstandsrecht)"
+      ],
+      "entries": [
+        {
+          "text": "Verbot einer gewaltbereiten extremistischen Kameradschaft oder kriminellen Vereinigung durch den Innenminister",
+          "target": 0,
+          "feedback": "Vereine unterliegen dem Verbot durch die Exekutive nach Art. 9 Abs. 2 GG – gerichtlich überprüfbar vor Verwaltungsgerichten."
+        },
+        {
+          "text": "Ausschluss einer verfassungsfeindlichen Partei von staatlichen Geldern und Steuervorteilen durch das BVerfG",
+          "target": 1,
+          "feedback": "Art. 21 Abs. 3 GG ermöglicht seit 2017 den Finanzierungsausschluss auch unterhalb der Verbots-Durchsetzungsschwelle."
+        },
+        {
+          "text": "Aberkennung etwa der Meinungs- oder Versammlungsfreiheit bei Einzelpersonen wegen Kampf gegen die FDGO durch das BVerfG",
+          "target": 2,
+          "feedback": "Art. 18 GG richtet sich gezielt gegen Einzelne, wurde vom BVerfG bislang aber noch nie ausgesprochen."
+        },
+        {
+          "text": "Letztes Notrecht gegen jeden, der es unternimmt, die Verfassungsordnung zu beseitigen, wenn andere Abhilfe ausfällt",
+          "target": 3,
+          "feedback": "Art. 20 Abs. 4 GG greift nur im äußersten Ausnahmefall nach Versagen aller Gerichte und Staatsorgane."
+        }
+      ],
+      "conclusion": "Das Grundgesetz stuft Eingriffe fein ab: je zentraler die politische Mitwirkungsrolle, desto höher sind Schutz und Hürde."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den historischen Hintergrund der wehrhaften Demokratie (1949) und stelle drei Schutzinstrumente des Grundgesetzes samt ihren zuständigen Organen dar.",
+        "hints": [
+          "Beziehe dich auf die Lehren aus der Weimarer Republik und den Schutz vor „legaler“ Machtübernahme.",
+          "Nenne etwa Art. 79 Abs. 3, Art. 9 Abs. 2, Art. 21 Abs. 2–3 oder Art. 20 Abs. 4 GG."
+        ],
+        "model": "Nach der Selbstzerstörung der Weimarer Republik wollte der Parlamentarische Rat 1949 verhindern, dass Verfassungsfeinde die Demokratie erneut mit scheinbar legalen Mitteln abschaffen. Darauf antwortet die wehrhafte Demokratie: Erstens entzieht die Ewigkeitsklausel (Art. 79 Abs. 3 GG) Menschenwürde und Demokratieprinzip jeder Mehrheitsänderung. Zweitens können Innenminister verfassungsfeindliche Vereine nach Art. 9 Abs. 2 GG verbieten. Drittens entscheidet allein das Bundesverfassungsgericht nach Art. 21 Abs. 2–3 GG über ein Parteiverbot oder den Ausschluss von der staatlichen Parteienfinanzierung.",
+        "criteria": [
+          "Historische Lehre aus Weimar zutreffend erklärt",
+          "Drei Schutzinstrumente mit genauen Artikeln benannt",
+          "Zuständige Entscheidungsorgane richtig zugeordnet"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere anhand der Kriterien Wirksamkeit und Risiken, weshalb ein Parteiverbot nach Art. 21 Abs. 2 GG zwar möglich, politisch und rechtlich aber umstritten bleibt.",
+        "hints": [
+          "Wäge den Schutz der Verfassung (Zerschlagung von Strukturen, Signal) gegen Risiken ab (hohe Beweishürden, Märtyrerrolle, politische statt juristische Auseinandersetzung).",
+          "Prüfe auch den Finanzierungsausschluss (Art. 21 Abs. 3 GG) als milderes Mittel."
+        ],
+        "model": "Ein Parteiverbot kann extremistischen Kräften Rechtsstatus, Mandate und Finanzkraft entziehen und ein klares verfassungsrechtliches Signal setzen. Gleichzeitig setzt das Bundesverfassungsgericht aus gutem Grund sehr hohe Hürden, damit Regierungskoalitionen keine unliebsame Opposition ausschalten können: Ein gescheiterter Verbotsantrag stärkt die Betroffenen, und selbst ein Erfolg verschafft Anhängern oft eine Opferrolle im Untergrund, ohne deren Wählerinnen und Wähler politisch zu überzeugen. Deshalb bleibt das Verbot letztes Mittel – ergänzt durch den Ausschluss von staatlicher Parteienfinanzierung nach Art. 21 Abs. 3 GG und entschiedene politische Auseinandersetzung.",
+        "criteria": [
+          "Stärken eines Parteiverbots sachlich benannt",
+          "Rechtliche Hürden und politische Risiken begründet",
+          "Differenziertes Urteil inkl. milderer Mittel gefällt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-ausgrenzung-engagement",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 3 (2-std. · SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Alltägliche Ausgrenzung bekämpfen: Staat und Zivilcourage",
+    "period": "LB 3 · Demokratischer Rechtsstaat",
+    "intro": "Rassismus, Antisemitismus und Sexismus beginnen oft im Kleinen: in abwertenden Witzen, Hasskommentaren im Chat oder Benachteiligung bei Bewerbungen. Was tun Staat, Recht und engagierte Bürgerinnen und Bürger dagegen?",
+    "grundwissen": [
+      "Minderheitenschutz",
+      "Gleichberechtigung (Art. 3 GG)",
+      "Allgemeines Gleichbehandlungsgesetz",
+      "Zivilcourage"
+    ],
+    "paragraphs": [
+      "Demokratie misst sich nicht allein an Wahlergebnissen, sondern auch daran, ob alle Menschen im Alltag angstfrei und gleichberechtigt leben können. Alltägliche Ausgrenzungen wie Rassismus, Antisemitismus, Sexismus oder Queerfeindlichkeit verletzen die Menschenwürde (Art. 1 GG) und das Gleichheitsgebot aus Art. 3 Abs. 2 und 3 GG.",
+      "Auf staatlicher Ebene greifen mehrere Schutzmechanismen ineinander: Das Allgemeine Gleichbehandlungsgesetz (AGG) verbietet Benachteiligungen etwa bei Arbeitsplatz, Ausbildung und Mietverträgen. Strafrechtliche Vorschriften ahnden Volksverhetzung und Beleidigung im analogen wie digitalen Raum; Antisemitismusbeauftragte und Fachstellen dokumentieren Vorfälle und beraten Betroffene.",
+      "Staatliches Recht allein verändert allerdings keinen Ton im Schulbus, im Sportverein oder in der Kommentarspalte. Dort braucht es gesellschaftliche Strategien und Zivilcourage: Förderprogramme für zivilgesellschaftliche Initiativen, Beschwerde- und Schutzkonzepte in Schulen und Vereinen sowie solidarisches Eingreifen von Zeuginnen und Zeugen.",
+      "Für das persönliche Engagement bedeutet Zivilcourage keineswegs Leichtsinn, sondern überlegtes Handeln: Betroffene ansprechen und unterstützen, Grenzüberschreitungen sachlich widersprechen, in Gefahrensituationen Hilfe holen und Beweise sichern – online durch Melden und Gegenrede, offline im eigenen Umfeld."
+    ],
+    "takeaway": "Gegen Rassismus, Antisemitismus und Sexismus wirken verfassungsrechtlicher Schutz (Art. 3 GG, AGG), strafrechtliche Konsequenzen und zivilgesellschaftliche Zivilcourage Hand in Hand.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art3",
+      "agg",
+      "antidiskriminierung",
+      "wiki-zivilcourage"
+    ],
+    "figures": [
+      "gegenAusgrenzungEbenen"
+    ],
+    "quiz": {
+      "question": "Welche zentrale Schutzlücke schließt das Allgemeine Gleichbehandlungsgesetz (AGG) über den reinen Schutz vor staatlichen Eingriffen hinaus?",
+      "answer": "Es verbietet Benachteiligungen wegen Herkunft, Geschlecht, Religion, Behinderung, Alter oder sexueller Identität auch im Arbeitsleben und Zivilrechtsverkehr.",
+      "wrong": [
+        "Es erlaubt Behörden, alle privaten Vereinsmitgliedschaften ohne Zustimmung gerichtlich aufzuheben.",
+        "Es verpflichtet Gerichte, bei jedem Alltagsstreit automatisch auf Freiheitsstrafen zu erkennen."
+      ],
+      "explanation": "Während Grundrechte zunächst den Staat binden, wirkt das AGG direkt gegen Diskriminierung bei Bewerbungen, Beförderungen oder Alltagsgeschäften."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Staatliche, zivilgesellschaftliche und persönliche Strategien einordnen",
+      "instruction": "Ordne vier Handlungen gegen Ausgrenzung und Diskriminierung der passenden Ebene zu.",
+      "categories": [
+        "Staat & Recht",
+        "Schule & Zivilgesellschaft",
+        "Persönliche Zivilcourage"
+      ],
+      "entries": [
+        {
+          "text": "Klage vor dem Arbeitsgericht nach dem AGG wegen diskriminierender Ablehnung einer Bewerberin",
+          "target": 0,
+          "feedback": "Gesetzliche Diskriminierungsverbote ermöglichen Betroffenen rechtsstaatliche Durchsetzung vor Gericht."
+        },
+        {
+          "text": "Einrichtung eines „Schule ohne Rassismus“-Projekttags mit Ansprechstelle und Antidiskriminierungsleitfaden",
+          "target": 1,
+          "feedback": "Dauerhafte Schul- und Vereinsinitiativen verankern Respekt und klare Abläufe im Alltag."
+        },
+        {
+          "text": "Bei einer abwertenden Bemerkung im Klassenchat deutlich widersprechen und die betroffene Person solidarisch stärken",
+          "target": 2,
+          "feedback": "Sichtbarer Widerspruch im sozialen Umfeld durchbricht den Eindruck schweigender Zustimmung."
+        },
+        {
+          "text": "Einsatz von Antisemitismusbeauftragten und Meldestellen für strafbare Hasskriminalität im Netz",
+          "target": 0,
+          "feedback": "Staatliche Ansprechstellen und Strafverfolgung sichern Schutz und Sichtbarkeit von Übergriffen."
+        }
+      ],
+      "conclusion": "Gleichberechtigung wird dort Alltag, wo rechtliche Grenzen und mutige Alltagsreaktionen zusammenwirken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei staatliche und zwei gesellschaftliche bzw. persönliche Strategien im Umgang mit alltäglichem Rassismus, Antisemitismus oder Sexismus.",
+        "hints": [
+          "Denke staatlich an Art. 3 GG, AGG, Strafrecht gegen Hassrede und Beauftragte.",
+          "Denke gesellschaftlich/persönlich an Initiativen vor Ort, Gegenrede im Netz und Zivilcourage."
+        ],
+        "model": "Staatlich schützen erstens das Gleichheitsgebot aus Art. 3 GG sowie das Allgemeine Gleichbehandlungsgesetz (AGG) vor Benachteiligung in Beruf und Alltag; zweitens verfolgen Polizei, Justiz und Antisemitismusbeauftragte Volksverhetzung und Hasskommentare konsequent. Gesellschaftlich und persönlich wirken drittens Bündnisse, Vereine und Schulprojekte durch Aufklärung und Beratungsangebote sowie viertens Zivilcourage von Einzelnen – etwa durch klares Widersprechen im Freundeskreis, Melden von Hassrede und Schutz für Betroffene.",
+        "criteria": [
+          "Zwei staatliche Instrumente richtig benannt",
+          "Zwei gesellschaftliche bzw. persönliche Strategien beschrieben",
+          "Bezug zu Minderheitenschutz und Gleichberechtigung gezeigt"
+        ]
+      },
+      "2": {
+        "prompt": "In einem Sportverein fallen wiederholt antisemitische Sprüche in der Umkleide; mehrere Jugendliche fühlen sich unwohl, schweigen aber aus Angst vor Ausgrenzung. Entwickle einen klugen, sicheren Handlungsplan.",
+        "hints": [
+          "Verbinde sichere direkte Schritte (Verbündete suchen, Betroffene schützen) mit strukturellen Wegen (Trainer, Vorstand, klare Regeln).",
+          "Achte darauf, Selbstgefährdung zu vermeiden."
+        ],
+        "model": "Ein kluger Handlungsplan vermeidet isoliertes Alleinhandeln unter Druck: Erstens sollte man sich direkt mit Gleichgesinnten im Team absprechen und den Betroffenen signalisieren, dass die Sprüche nicht akzeptiert werden, um das Schweigen zu brechen. Zweitens sollte der Vorfall konkret dokumentiert und zeitnah bei Trainerin, Jugendleitung oder Vereinsvorstand gemeldet werden, damit verbindliche Verhaltensregeln durchgesetzt werden. Drittens können Workshops oder klare Leitlinien des Verbands langfristig dafür sorgen, dass Respekt und Gleichberechtigung fest im Vereinsleben verankert bleiben.",
+        "criteria": [
+          "Sicherheit und Verbündete als ersten Schritt berücksichtigt",
+          "Verantwortliche Strukturen (Trainer, Vorstand) einbezogen",
+          "Nachhaltige Vorbeugung für die Gruppe vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-populismus-funktionsweisen",
+    "lb": 3,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 3 (2-std. · SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Funktionsweisen von Populismus und Folgen für die Demokratie",
+    "period": "LB 3 · Demokratischer Rechtsstaat",
+    "intro": "„Wir, das ehrliche Volk, gegen die da oben!“ – Populistische Politik tritt mit einfachen Antworten und starker Zuspitzung auf. Wie funktioniert Populismus im Kern, und welche Folgen hat er in Deutschland und Europa?",
+    "grundwissen": [
+      "Populismus",
+      "Anti-Pluralismus",
+      "Moralische Polarisierung",
+      "Institutionenskepsis"
+    ],
+    "paragraphs": [
+      "Populismus lässt sich in verschiedenen politischen Lagern – rechts wie links – beobachten und bezeichnet zunächst eine politische Strategie und Weltsicht mit zwei zentralen Behauptungen: Erstens teilt Populismus die Gesellschaft moralisch in zwei Lager, das angeblich reine, einheitliche „einfache Volk“ und eine angeblich korrupte, abgehobene „Elite“. Zweitens erhebt der Populismus den Anspruch, allein den wahren Volkswillen zu vertreten.",
+      "Genau darin liegt nach dem Politikwissenschaftler Jan-Werner Müller der Anti-Pluralismus als Kernproblem: In einer pluralistischen Demokratie gibt es viele legitime Interessen, Minderheiten und wechselnde Mehrheiten; wer Widerspruch anmeldet, gilt als politischer Gegner mit gleichen Rechten. Populismus hingegen erklärt abweichende Gruppen, unabhängige Gerichte, freie Medien oder Sachverständige zu „Feinden des Volkes“.",
+      "Zur Mobilisierung nutzen populistische Akteure in Deutschland und anderen europäischen Staaten gezielt soziale Medien: Kurze emotionale Videos, zugespitzte Slogans, Tabubrüche und permanente Empörung übergehen langwierige parlamentarische Debatten und versprechen scheinbar mühelose Lösungen für komplexe Fragen wie Migration, Inflation oder Klimawandel.",
+      "Die Auswirkungen auf die Demokratie zeigen sich deutlich dort, wo populistische Regierungen oder starke Bewegungen Einfluss gewinnen: Öffentliche Debatten verrohen, Kompromisse werden als „Verrat“ abgewertet, und unabhängige Kontrollinstanzen – wie Verfassungsgerichte, Wahlkommissionen oder freie Medien – geraten unter systematischen Druck."
+    ],
+    "takeaway": "Populismus spaltet Gesellschaften in „reines Volk“ gegen „korrupte Elite“, lehnt demokratischen Pluralismus ab und schwächt – verstärkt durch soziale Medien – Kompromisskultur und Kontrollinstitutionen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-demokratie",
+      "wiki-populismus"
+    ],
+    "figures": [
+      "populismusLogik"
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Populistische Muster in Reden und Posts erkennen",
+      "steps": [
+        "Gegensatz-Konstruktion prüfen: Wird die vielfältige Bevölkerung in ein angeblich einheitliches „Volk“ gegen „die Elite“ gespalten?",
+        "Alleinvertretungsanspruch testen: Beansprucht ein Sprecher, den einzigen „wahren“ Volkswillen zu kennen, statt andere Meinungen zu achten?",
+        "Umgang mit Institutionen prüfen: Werden Gerichte, Medien oder Parlamente pauschal delegitimiert?",
+        "Komplexitätsreduktion prüfen: Werden einfache Patentlösungen ohne Kosten, Zielkonflikte und Rechtsrahmen versprochen?"
+      ]
+    },
+    "quiz": {
+      "question": "Was kennzeichnet den sogenannten Anti-Pluralismus als zentrales Merkmal von Populismus?",
+      "answer": "Die Behauptung, nur man selbst vertrete das einzig wahre Volk, während alle anderen Gruppen und Institutionen illegitim seien.",
+      "wrong": [
+        "Die gesetzliche Forderung nach möglichst vielen kleinen Koalitionsparteien in jedem Landesparlament.",
+        "Der bewusste Verzicht auf Wahlkämpfe, soziale Medien und öffentliche Kundgebungen."
+      ],
+      "explanation": "Pluralismus erkennt berechtigte Meinungsvielfalt an; Populismus hingegen erklärt ein homogenes „Volk“ zum Maßstab und spricht Gegnern die Legitimität ab."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Populistische Argumentationsmuster von demokratischem Streit abgrenzen",
+      "instruction": "Ordne vier politische Aussagen zwischen zulässiger demokratischer Kritik und populistischem Muster ein.",
+      "categories": [
+        "Demokratisch-pluralistische Kritik",
+        "Populistischer Anti-Pluralismus",
+        "Populistische Kommunikationsstrategie"
+      ],
+      "entries": [
+        {
+          "text": "„Der Gesetzentwurf belastet Pendler zu stark; wir schlagen stattdessen ein höheres Ausgleichsgeld und eine Steueranpassung vor.“",
+          "target": 0,
+          "feedback": "Konkrete Sachkritik mit Gegenfinanzierung und Achtung anderer Positionen gehört zum gesunden demokratischen Streit."
+        },
+        {
+          "text": "„Nur unsere Bewegung spricht für das echte Volk – Gerichte und Kritiker gehören gar nicht zu uns.“",
+          "target": 1,
+          "feedback": "Alleinvertretungsanspruch und Ausgrenzung Andersdenkender bilden den Kern des Anti-Pluralismus."
+        },
+        {
+          "text": "Gezielter Tabubruch im Kurzvideo am Freitagabend, gefolgt von Empörungswelle und Inszenierung als „Opfer der Eliten“",
+          "target": 2,
+          "feedback": "Kalkulierte Provokation nutzt Plattform-Algorithmen gezielt zur maximalen Aufmerksamkeit."
+        },
+        {
+          "text": "„Das Verfassungsgericht darf ein Gesetz nicht stoppen, weil Richtersprüche niemals gegen den Willen unserer Anhänger stehen dürfen.“",
+          "target": 1,
+          "feedback": "Angriffe auf unabhängige Kontrollinstitutionen gefährden Gewaltenteilung und Rechtsstaat."
+        }
+      ],
+      "conclusion": "Scharfe Kritik an Politikern ist demokratisch; die Ablehnung von Pluralismus und Kontrollinstitutionen untergräbt dagegen die Demokratie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die drei typischen Kernelemente des Populismus (Volk-gegen-Elite, Anti-Pluralismus, Kommunikationsstil in sozialen Medien) und unterscheide Populismus von legitimer Oppositionskritik.",
+        "hints": [
+          "Zeige, worin der Unterschied im Umgang mit Minderheiten, Gerichten und Gegenmeinungen liegt.",
+          "Erkläre, warum soziale Medien populistischen Stil begünstigen."
+        ],
+        "model": "Populismus stellt erstens ein angeblich moralisch reines „Volk“ pauschal gegen eine „korrupte Elite“. Zweitens vertritt er einen Anti-Pluralismus, indem er allein den wahren Volkswillen zu kennen beansprucht und Kritiker oder Kontrollinstanzen als unrechtmäßig abwertet. Drittens nutzt er in sozialen Medien besonders Emotionen, Tabubrüche und einfache Rezepte für hohe algorithmische Reichweite. Legitime Oppositionskritik dagegen greift konkrete Entscheidungen oder Fehler der Regierung hart an, erkennt aber die gleiche Berechtigung anderer Meinungen und unabhängiger Gerichte stets an.",
+        "criteria": [
+          "Alle drei Kernelemente des Populismus präzise beschrieben",
+          "Saubere Abgrenzung zu legitimer Oppositionskritik gezogen",
+          "Rolle sozialer Medien erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die längerfristigen Folgen für ein europäisches Land, wenn populistische Parteien dort Regierungsverantwortung übernehmen und Gerichte sowie öffentlich-rechtliche Medien umbauen.",
+        "hints": [
+          "Denke an Gewaltenteilung, Minderheitenschutz und faire Wahlbedingungen für die nächste Wahl.",
+          "Beurteile die Grenze zwischen demokratischem Regierungswechsel und schleichendem Verfassungsabbau."
+        ],
+        "model": "Ein normaler Regierungswechsel ändert Politikziele im Rahmen der Verfassung. Werden jedoch unabhängige Verfassungsgerichte mit regierungstreuen Richtern besetzt und kritische Medien unter Druck gesetzt, bricht die gegenseitige Machtkontrolle weg. Minderheiten verlieren wirksamen Rechtsschutz, und die Opposition tritt bei kommenden Wahlen unter unfairen Informationsbedingungen an. Langfristig droht aus einer zunächst frei gewählten Mehrheit ein System zu entstehen, das Wahlen zwar formal beibehält, echte Machtwechsel aber erheblich erschwert.",
+        "criteria": [
+          "Folgen für Gewaltenteilung und Gerichte benannt",
+          "Folgen für freie Medien und faire Wahlchancen analysiert",
+          "Verständnis schleichender Aushöhlung von Demokratie gezeigt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-recht-freiheit-schutzfunktion",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 3 (SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Doppelrolle des Rechts: Schranke und Schutz der Freiheit (SWG)",
+    "period": "LB 3 · SWG-Vertiefung · Funktion des Rechts",
+    "intro": "Tempolimit, Schulpflicht oder Nachtruhe schränken Einzelne ein – und schaffen zugleich die Sicherheit, in der sich alle frei bewegen können. Warum macht Recht Freiheit erst möglich?",
+    "grundwissen": [
+      "Schutzfunktion des Rechts",
+      "Ordnungsfunktion",
+      "Freiheit durch Recht",
+      "Schranken-Trias (Art. 2 Abs. 1 GG)"
+    ],
+    "paragraphs": [
+      "Im Alltag erleben wir Gesetze oft zuerst als Einschränkung: Sie verbieten zu schnelles Fahren, untersagen Lärm nach 22 Uhr oder schreiben Bau- und Sicherheitsregeln vor. Auf den ersten Blick erscheint Freiheit als reine Abwesenheit von Regeln. Doch ein Blick in das eigene Lebensumfeld zeigt schnell das Gegenteil: Wo jeder ohne Regelgrenze handelt, verdrängt die Macht des Stärkeren die Freiheit der Schwächeren.",
+      "Deshalb erfüllt Recht in einem demokratischen Staat eine doppelte Aufgabe. Seine Ordnungsfunktion sorgt für verlässliche Verfahren im Zusammenleben – etwa im Straßenverkehr, bei Verträgen oder in der Umweltpolitik –, sodass Menschen ihre Pläne sicher kalkulieren können. Seine Schutzfunktion bewahrt körperliche Unversehrtheit, Eigentum, Persönlichkeitsrechte und faire Chancen jedes Einzelnen vor Übergriffen sowohl durch andere Private als auch durch den Staat selbst.",
+      "Diesen Zusammenhang formuliert das Grundgesetz bereits in Art. 2 Abs. 1 GG: Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit, soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt. Meine Freiheit reicht also genau so weit, wie sie die gleiche Freiheit der anderen Menschen achtet.",
+      "Auf den Punkt brachte es schon Immanuel Kant: Recht ermöglicht erst, dass die Willkür des einen mit der Freiheit aller anderen nach einem allgemeinen Gesetz zusammenbestehen kann. Demokratische Rechtsgesetze sind somit kein Gegenpol zur Freiheit, sondern ihre verlässliche Grundlage."
+    ],
+    "takeaway": "Recht schränkt unbegrenzte Willkür Einzelner ein, um durch Schutz- und Ordnungsfunktion die gleiche Freiheit aller dauerhaft zu sichern (Art. 2 Abs. 1 GG).",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art2",
+      "bpb-recht",
+      "wiki-rechtsstaat"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 2 Abs. 1 Grundgesetz",
+      "quote": "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit, soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland"
+    },
+    "figures": [
+      "rechtFreiheitBalance"
+    ],
+    "quiz": {
+      "question": "Warum sichert Art. 2 Abs. 1 GG die freie Entfaltung der Persönlichkeit nur unter dem Vorbehalt der „Rechte anderer“?",
+      "answer": "Weil unbegrenzte Handlungsfreiheit eines Einzelnen sonst die körperliche, wirtschaftliche oder persönliche Freiheit anderer Menschen zerstören würde.",
+      "wrong": [
+        "Weil Grundrechte im Grundgesetz erst nach Erreichen der Volljährigkeit beantragt werden müssen.",
+        "Weil Verträge zwischen Privatpersonen im Grundgesetz grundsätzlich verboten sind."
+      ],
+      "explanation": "Recht zieht jedem Einzelnen eine faire Grenze, damit im Gegenzug alle denselben geschützten Freiheitsraum genießen können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einschränkung durch Regeln und gesicherte Freiheit verbinden",
+      "instruction": "Ordne vier Alltagsregeln ihrer primären Schutz- und Ordnungsaufgabe zu.",
+      "categories": [
+        "Schutz von Leben & Gesundheit",
+        "Schutz von Vertrauen & Verträgen",
+        "Schutz vor Überforderung & Willkür"
+      ],
+      "entries": [
+        {
+          "text": "Promillegrenze und Tempolimit vor einer Grundschule schränken Autofahrende ein",
+          "target": 0,
+          "feedback": "Verkehrsregeln begrenzen Fahrgeschwindigkeit, damit Kinder und Passanten sich sicher bewegen können."
+        },
+        {
+          "text": "Verbindliche Gewährleistungsrechte beim Onlinekauf verhindern Betrug mit mangelhafter Ware",
+          "target": 1,
+          "feedback": "Zivilrecht schafft Verlässlichkeit im Austausch, sodass Verträge ohne Misstrauen geschlossen werden."
+        },
+        {
+          "text": "Arbeitszeitschutz und Kündigungsfristen begrenzen Vorgaben von Arbeitgebern",
+          "target": 2,
+          "feedback": "Schutzgesetze sichern Gesundheit und Planbarkeit dort, wo ein Machtgefälle besteht."
+        },
+        {
+          "text": "Verbot von heimlichen Ton- oder Fotoaufnahmen im Privatbereich ohne Einwilligung",
+          "target": 2,
+          "feedback": "Persönlichkeitsrechte schützen Entfaltung vor Beobachtung und Bloßstellung durch andere."
+        }
+      ],
+      "conclusion": "Hinter jeder sinnvollen Rechtsregel steht ein Freiheitsgewinn für andere – und für uns selbst, sobald wir in der schwächeren Position sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand von zwei Beispielen aus Schule, Straßenverkehr oder Internet den Zusammenhang zwischen individueller Freiheitsbegrenzung und Schutz- sowie Ordnungsfunktion des Rechts.",
+        "hints": [
+          "Benenne genau, wessen Freiheit eingeschränkt wird und wessen Freiheit dadurch entsteht.",
+          "Beziehe dich auf Art. 2 Abs. 1 GG."
+        ],
+        "model": "Im Straßenverkehr schränken Ampeln und Tempolimits zunächst jeden Fahrer darin ein, jederzeit beliebig schnell zu fahren. Gerade dadurch erfüllen sie ihre Schutz- und Ordnungsfunktion: Radfahrende, Kinder und andere Autofahrende können sicher teilnehmen. Ähnlich begrenzt im Internet das Verbot von Beleidigung oder unbefugter Bildveröffentlichung die Willkür einzelner Nutzer, schützt aber alle vor Rufschädigung und sorgt so gemäß Art. 2 Abs. 1 GG für die gleiche Freiheit aller.",
+        "criteria": [
+          "Zwei konkrete Alltagsbeispiele ausgeführt",
+          "Begrenzung und gleichzeitigen Freiheitsgewinn exakt gezeigt",
+          "Bezug zu Art. 2 Abs. 1 GG hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Jedes neue Gesetz bedeutet automatisch weniger Freiheit für die Bürgerinnen und Bürger.“",
+        "hints": [
+          "Prüfe einerseits überflüssige Bürokratie (wo Gesetze unnötig einengen).",
+          "Prüfe andererseits Schutzgesetze (z. B. Verbraucherschutz, Umwelt- oder Datenschutz), die reale Handlungsspielräume erst ermöglichen."
+        ],
+        "model": "Die Aussage ist pauschal falsch, trifft aber einen wahren Kern bei überzogener Regulierung. Unnötig komplizierte Vorschriften ohne erkennbaren Schutzzweck engen tatsächlich Freiheit und Eigeninitiative ein. Zugleich schaffen jedoch zahlreiche Gesetze – etwa zum Schutz vor Luftverschmutzung, vor Monopolen oder vor Datenmissbrauch – reale Freiheit für viele Menschen erst dadurch, dass sie Rücksichtslosigkeit begrenzen. Entscheidend ist nicht die Zahl von Gesetzen, sondern ihre Verhältnismäßigkeit und ihr Beitrag zu gleicher Freiheit.",
+        "criteria": [
+          "Aussage differenziert und pauschal zurückgewiesen",
+          "Sowohl Risiko übermäßiger Regulierung als auch Freiheitsgewinn durch Schutzgesetze benannt",
+          "Verhältnismäßigkeit als Bewertungsmaßstab genutzt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-steuerung-verbot-anreiz",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 3 (SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Staatliche Steuerung zwischen Verbot und Anreiz (SWG)",
+    "period": "LB 3 · SWG-Vertiefung · Rechtsetzung & Anreize",
+    "intro": "Soll der Staat umweltschädliches Verhalten direkt verbieten oder lieber über Steuern, Förderprämien und Information Anreize schaffen? Im Spannungsfeld von Lenkung und Eigenverantwortung zählen Wirksamkeit, Freiheit und Fairness.",
+    "grundwissen": [
+      "Ordnungsrecht (Gebot/Verbot)",
+      "Anreizsteuerung",
+      "Verhältnismäßigkeit",
+      "Eigenverantwortung"
+    ],
+    "paragraphs": [
+      "Wenn der Staat gesellschaftliche Ziele – etwa im Klimaschutz, beim Gesundheitsschutz oder in der Verkehrssicherheit – durchsetzen will, stehen ihm sehr unterschiedliche Instrumente zur Verfügung. Auf der einen Seite steht das Ordnungsrecht mit klaren Verboten, Grenzwerten und Straf- oder Bußgelddrohungen; auf der anderen Seite stehen finanzielle, steuerliche oder informative Anreize, die freiwillige Verhaltensänderungen belohnen.",
+      "Verbote und Grenzwerte wirken schnell, verlässlich und gelten für alle gleichermaßen – unverzichtbar etwa dort, wo akute Gesundheits- oder Umweltgefahren drohen (beispielsweise beim Verbot giftiger Chemikalien oder bei Sicherheitsgurten). Sie greifen jedoch stark in die Handlungsfreiheit ein, erfordern aufwendige Kontrollen und passen nicht für jede unterschiedliche Alltagssituation.",
+      "Anreizsysteme – wie ein CO₂-Preis beim Klimaschutz, Zuschüsse für Wärmepumpen und ÖPNV-Tickets oder Steuernachlässe – lassen Bürgerinnen, Bürgern und Unternehmen dagegen Spielraum, selbst den günstigsten oder passenden Weg zu wählen, und fördern Innovation sowie eigenverantwortliches Handeln. Ihre Grenzen liegen in der Treffsicherheit: Geringere Preise wirken oft langsam, und wohlhabende Haushalte können hohe Abgaben leichter bezahlen als einkommensschwache Haushalte (soziale Verteilungsfrage).",
+      "Im demokratischen Rechtsstaat prüft der Gesetzgeber deshalb nach dem Prinzip der Verhältnismäßigkeit, welche Mischung aus eindeutigen Mindestgrenzen, klugen Anreizen und eigenverantwortlichen Spielräumen die gerechteste und wirksamste Lösung ergibt. Im Labor testest du verschiedene Instrumenten-Mixe am Beispiel Klimaschutz."
+    ],
+    "takeaway": "Verbote setzen klare, für alle verbindliche Schutzgrenzen; Anreize bewahren Wahlfreiheit und belohnen Eigenverantwortung – nachhaltige Politik wägt soziale Fairness und Verhältnismäßigkeit ab.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art2",
+      "gg-art20",
+      "bpb-recht"
+    ],
+    "figures": [
+      "verbotAnreizSpektrum"
+    ],
+    "lab": "verbotAnreizLab",
+    "quiz": {
+      "question": "Welchen besonderen Vorteil bietet eine Anreizsteuerung (z. B. Förderprämien oder CO₂-Bepreisung) gegenüber einem starren Verbot?",
+      "answer": "Sie lässt Einzelnen und Unternehmen Freiheit, selbst wirtschaftlich passende und innovative Wege zum Ziel zu wählen.",
+      "wrong": [
+        "Sie schaltet jede Mitwirkung von Bundestag und Bundesrat bei der Haushaltsplanung aus.",
+        "Sie wirkt ausschließlich gegenüber Menschen ohne eigenen Wohnsitz in Deutschland."
+      ],
+      "explanation": "Anreize geben kein einheitliches Detailverhalten vor, sondern verteuern unerwünschtes bzw. vergünstigen gewünschtes Handeln – so bleiben Flexibilität und Eigenverantwortung erhalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Steuerungsinstrumente im Klimaschutz vergleichen",
+      "instruction": "Ordne vier politische Maßnahmen im Bereich Klima und Mobilität dem passenden Steuerungstyp zu.",
+      "categories": [
+        "Verbot / Ordnungsrecht",
+        "Finanzieller Anreiz / Preis",
+        "Information & Eigenverantwortung"
+      ],
+      "entries": [
+        {
+          "text": "Gesetzlicher Grenzwert, ab dem stark gesundheitsgefährdende Heizkessel nicht mehr neu eingebaut werden dürfen",
+          "target": 0,
+          "feedback": "Ein verbindlicher Grenzwert oder ein Verkaufsverbot gehört zum klassischen Ordnungsrecht."
+        },
+        {
+          "text": "Vergünstigtes deutschlandweites Nahverkehrsticket kombiniert mit einer höheren Abgabe auf Treibhausgase",
+          "target": 1,
+          "feedback": "Preisliche Vergünstigungen (Pull) und Abgaben (Push) steuern über Kostenanreize statt starrer Verbote."
+        },
+        {
+          "text": "Verpflichtendes Energielabel für Elektrogeräte, damit Käufer Stromkosten über zehn Jahre direkt vergleichen",
+          "target": 2,
+          "feedback": "Transparente Kennzeichnungen stärken informierte, eigenverantwortliche Kaufentscheidungen."
+        },
+        {
+          "text": "Staatlicher Zuschuss für den freiwilligen Umstieg eines Betriebs auf elektrische Lieferfahrzeuge",
+          "target": 1,
+          "feedback": "Investitionsförderungen erleichtern wirtschaftliche Umstellung über positive finanzielle Anreize."
+        }
+      ],
+      "conclusion": "Gute Gesetzgebung kombiniert klare rote Linien gegen schwere Schäden mit fairen Anreizen für Eigenverantwortung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Verbote (Ordnungsrecht) und finanzielle Anreize anhand zweier Kriterien (z. B. Wirksamkeit, Freiheitsraum oder soziale Gerechtigkeit) am Beispiel Klimaschutz.",
+        "hints": [
+          "Wähle je ein konkretes Instrument (z. B. Einbauverbot vs. CO₂-Preis mit Klimageld).",
+          "Zeige Stärken und Schwächen beider Wege auf."
+        ],
+        "model": "Ein gesetzliches Verbot oder strenger Grenzwert im Klimaschutz – etwa für bestimmte Schadstoffe – wirkt unmittelbar und sicher für alle, schränkt jedoch die Wahlfreiheit ein und kann in Einzelfällen unflexibel oder teuer werden. Ein finanzieller Anreiz wie ein CO₂-Preis lässt Haushalten und Firmen freie Entscheidung, wann und wie sie Energie sparen, und belohnt neue Technik; sozial gerecht bleibt er aber erst dann, wenn Einnahmen etwa über ein soziales Ausgleichsgeld an Haushalte mit geringem Einkommen zurückfließen.",
+        "criteria": [
+          "Konkrete Instrumente aus dem Klimaschutz gewählt",
+          "Mindestens zwei Vergleichskriterien angewandt",
+          "Vor- und Nachteile beider Ansätze sauber gegenüberstellt"
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, warum der Demokratie viel an eigenverantwortlichem Handeln innerhalb staatlicher Rahmenregeln gelegen ist, statt alles lückenlos vorzuschreiben.",
+        "hints": [
+          "Denke an Freiheit, Akzeptanz von Gesetzen und praktische Kontrollmöglichkeiten.",
+          "Zeige auch, wo Eigenverantwortung Grenzen hat."
+        ],
+        "model": "Wenn der Staat jedes Detail des Alltags vorschriebe, entstünden nicht nur enorme Bürokratie und Kontrollkosten, sondern Bürgerinnen und Bürger würden entmündigt und verlören die Motivation zur eigenen Verantwortung. Eigenverantwortliches Handeln im Rahmen fairer Gesetze stärkt dagegen Freiheit, Kreativität und die Einsicht in gemeinsame Spielregeln. Grenzen erreicht bloße Eigenverantwortung allerdings dort, wo Einzelne auf Kosten künftiger Generationen oder Schwächerer handeln können – hier braucht es klare, für alle gleiche gesetzliche Leitplanken.",
+        "criteria": [
+          "Wert von Eigenverantwortung für Freiheit und Akzeptanz begründet",
+          "Grenzen reiner Freiwilligkeit ohne Rahmenrecht erkannt",
+          "Balance zwischen Rahmenrecht und Freiheit formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-gesellschaftliche-spaltung-kompromiss",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 3 (SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Polarisierung überwinden: Lösungsorientierung und Kompromiss (SWG)",
+    "period": "LB 3 · SWG-Vertiefung · Polarisierung & Kompromiss",
+    "intro": "Ob Migrationspolitik oder Umgang mit Pandemien: Wenn Lager einander moralisch abwerten, droht Verhärtung. Warum braucht eine funktionierende Demokratie Streitkultur, Kompromissfähigkeit und Lösungsorientierung?",
+    "grundwissen": [
+      "Polarisierung",
+      "Kompromissfähigkeit",
+      "Lösungsorientierung",
+      "Streitkultur"
+    ],
+    "paragraphs": [
+      "Meinungsverschiedenheiten gehören zum Wesen der Demokratie – problematisch wird es erst, wenn aus sachlichem Streit eine verhärtete Polarisierung und Spaltung der Gesellschaft entsteht. Sichtbar wurde das in den vergangenen Jahren etwa in Debatten über den Umgang mit Pandemien oder über Asyl- und Migrationspolitik: Statt Positionen abzuwägen, schrieben sich manche Gruppen gegenseitig böse Absichten zu und brachen Gespräche ab.",
+      "Eine tief gespaltene Gesellschaft verliert ihre demokratische Handlungsfähigkeit: Wenn jede Seite nur noch auf Maximalforderungen beharrt und jeden Nachbarn mit anderer Sicht als Gegner des eigenen Überlebens betrachtet, blockieren sich Parlamente, Verbände und Familien gegenseitig.",
+      "Deshalb sind Lösungsorientierung und Kompromissfähigkeit keine Schwäche, sondern tragende Pfeiler der Stabilität: Ein demokratischer Kompromiss sucht unter Wahrung der Grundrechte und des Verfassungsrahmens einen tragfähigen Ausgleich, mit dem verschiedene Gruppen weiter zusammenleben können – selbst wenn niemand alles zu hundert Prozent durchsetzt.",
+      "Lösungsorientierte Politik trennt dabei Menschenwürde (nicht verhandelbar) von Sachfragen (aushandelbar), erkennt legitime Sorgen unterschiedlicher Gruppen – etwa sowohl Schutzsuchender als auch überlasteter Kommunen – an und misst Vorschläge daran, ob sie im Alltag praktisch umsetzbar sind."
+    ],
+    "takeaway": "Konstruktive Lösungsorientierung und Kompromissfähigkeit verhindern, dass harte Konflikte (wie über Migration oder Pandemien) die Gesellschaft spalten und demokratische Handlungsfähigkeit lähmen.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-demokratie",
+      "gg-art1",
+      "gg-art20"
+    ],
+    "figures": [
+      "spaltungVsKompromiss"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet einen tragfähigen demokratischen Kompromiss von fauler Gleichgültigkeit oder Grundrechtsaufgabe?",
+      "answer": "Er sucht bei Wahrung von Grundrechten und Verfassung eine praktisch wirksame Lösung, die berechtigte Interessen verschiedener Seiten einbezieht.",
+      "wrong": [
+        "Er verpflichtet immer nur die kleinere Bevölkerungsgruppe zu vollständigem Verzicht ohne Gegenleistung.",
+        "Er verschiebt sämtliche strittigen Fragen dauerhaft auf das Bundesverfassungsgericht."
+      ],
+      "explanation": "Menschenwürde und Verfassungsrechte bleiben unverhandelbar; über Maßnahmen, Finanzierung und Verfahren aber ermöglicht Kompromissbereitschaft gemeinsames Handeln."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Polarisierende Eskalation vs. lösungsorientierte Politik erkennen",
+      "instruction": "Ordne vier Reaktionen in einem gesellschaftlichen Konflikt der passenden Wirkungsrichtung zu.",
+      "categories": [
+        "Verschärfung & Spaltung",
+        "Lösungsorientierung & Kompromiss"
+      ],
+      "entries": [
+        {
+          "text": "Anderen Gruppen pauschal moralische Bösartigkeit unterstellen und jedes gemeinsame Gespräch verweigern",
+          "target": 0,
+          "feedback": "Moralische Abwertung der Gegenseite verhindert jede Bewegung und vertieft Gräben."
+        },
+        {
+          "text": "Zahlen, rechtliche Vorgaben und kommunale Belastungsgrenzen gemeinsam erfassen und schrittweise entlasten",
+          "target": 1,
+          "feedback": "Geteilte Faktenprüfung und konkrete Entlastungsschritte schaffen Vertrauen in staatliche Handlungsfähigkeit."
+        },
+        {
+          "text": "Zwischen akuten Schutzpflichten und schrittweisen Freiheitsöffnungen durch überprüfbare Kriterien vermitteln",
+          "target": 1,
+          "feedback": "Kriteriengeleitete Abwägung macht Entscheidungen verlässlich und erlaubt Kurskorrekturen."
+        },
+        {
+          "text": "Jedes Zugeständnis der eigenen Seite in Verhandlungen sofort als „Verrat“ öffentlich brandmarken",
+          "target": 0,
+          "feedback": "Wer Kompromisse verächtlich macht, zerstört die Arbeitsgrundlage einer vielfältigen Demokratie."
+        }
+      ],
+      "conclusion": "Demokratie bleibt stabil, wenn harte Sachauseinandersetzungen mit Respekt vor den Gesprächspartnern und Blick auf machbare Lösungen geführt werden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeige an einem der beiden Themenfelder (Migration oder Umgang mit Pandemien), wie Spaltungstendenzen entstehen und warum Kompromissfähigkeit die Stabilität der Demokratie sichert.",
+        "hints": [
+          "Benenne mindestens zwei legitime, aber gegenläufige Sorgen bzw. Grundwerte im gewählten Konflikt.",
+          "Erkläre, was geschieht, wenn Kompromisse dauerhaft blockiert bleiben."
+        ],
+        "model": "Beim Thema Migration treffen Schutzpflichten gegenüber Verfolgten und Bedarf an Arbeitskräften auf berechtigte Fragen nach begrenzten Aufnahme-, Wohn- und Schulkapazitäten in Kommunen. Spaltung entsteht, wenn eine Seite nur noch offene Grenzen ohne Ordnungsregeln und die andere pauschale Abschottung ohne Menschenrechtsschutz fordert. Kompromissfähigkeit sichert Stabilität, weil geordnete, rechtsstaatliche Verfahren mit verlässlicher Entlastung der Kommunen und gezielter Integration beide Anliegen praktisch zusammenführen und Vertrauen erhalten.",
+        "criteria": [
+          "Konkretes Themenfeld mit gegenläufigen Perspektiven dargestellt",
+          "Entstehung von Spaltung/Polarisierung erklärt",
+          "Beitrag von Kompromiss und Lösungsorientierung begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Haltung: „Wer bei seinen politischen Überzeugungen zu Kompromissen bereit ist, hat gar keine festen Grundwerte.“",
+        "hints": [
+          "Unterscheide zwischen unverhandelbaren Verfassungswerten (Menschenwürde, Rechtsstaat) und verhandelbaren Politikinstrumenten.",
+          "Bedenke das Mehrheits- und Minderheitenverhältnis in vielfältigen Gesellschaften."
+        ],
+        "model": "Diese Haltung verwechselt Grundprinzipien mit politischen Einzelwegen. Unverhandelbare Grundwerte wie Menschenwürde, Gleichberechtigung oder freie Wahlen stehen nicht zur Disposition – hier ist Standhaftigkeit Pflicht. In Fragen wie Steuersätzen, Förderprogrammen oder Verkehrsplanung dagegen verfolgen Menschen mit guten Gründen verschiedene Ziele; in einer vielfältigen Gesellschaft ohne Alleinherrschaft einer Meinung kann kaum eine Person allein entscheiden. Wer hier Kompromisse schließt, gibt seine Werte nicht auf, sondern erkennt die gleichen Rechte der anderen an und ermöglicht gemeinsame Lösungen.",
+        "criteria": [
+          "Unverhandelbare Grundwerte von verhandelbaren Maßnahmen getrennt",
+          "Notwendigkeit von Ausgleich in pluraler Demokratie erklärt",
+          "Eigenes Urteil klar formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-argumentationstraining-demokratie",
+    "lb": 3,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 3 (SWG 3-std.): Für den demokratischen Rechtsstaat eintreten",
+    "title": "Politisches Argumentationstraining gegen „Stammtischparolen“ (SWG)",
+    "period": "LB 3 · SWG-Vertiefung · Argumentationstraining",
+    "intro": "Wie reagiert man ruhig und überzeugend, wenn in einer Runde pauschale Abwertungen oder „Stammtischparolen“ fallen? Gute Strategien schützen demokratische Grundwerte, ohne sich in endlose Wortgefechte zu verstricken.",
+    "grundwissen": [
+      "„Stammtischparole“",
+      "Argumentationsstrategie",
+      "Gegenrede",
+      "Adressatenorientierung"
+    ],
+    "paragraphs": [
+      "Demokratische Überzeugungskraft entscheidet sich oft in alltäglichen Gesprächen – im Klassenzimmer, in der Bahn, am Familientisch oder in Vereinen. Dort begegnen einem mitunter sogenannte „Stammtischparolen“: verkürzte, stark verallgemeinernde Behauptungen, die komplexe Probleme auf Sündenböcke schieben und Gruppen abwerten („Die nehmen uns doch alles weg!“, „Politiker sind doch alle gleich korrupt!“).",
+      "Im ersten Moment reagieren viele Menschen entweder sprachlos oder verärgert – beides überlässt dem Spruch oft die Wirkung vor stillen Zuhörerinnen und Zuhörern. Ein politisches Argumentationstraining übt deshalb klare Gesprächstechniken ein, mit denen du eigene Interessen sachlich artikulierst und für Menschenwürde sowie Rechtsstaatlichkeit eintrittst.",
+      "Bewährt haben sich vier ineinandergreifende Schritte: Erstens sofort ruhig Haltung zeigen und eine Grenze ziehen („Dem widerspreche ich deutlich“), damit Schweigen nicht als Zustimmung gilt. Zweitens gezielt nachfragen, um Verallgemeinerungen aufzulösen („Wen genau meinst du mit ‚alle‘? Woher stammt diese Zahl?“). Drittens ein konkretes Gegenbeispiel oder einen Grundwert einbringen, und viertens das Gespräch für Lösungsideen oder Kompromisse öffnen.",
+      "Dabei zählt ein kluger Blick auf das Publikum: Einen völlig verfestigten Provokateur überzeugt man selten sofort – wohl aber gewinnt man die unsicheren Zuhörerinnen und Zuhörer im Raum, die sehen, dass demokratische Grundwerte ruhig, sachkundig und selbstbewusst verteidigt werden."
+    ],
+    "takeaway": "Im Argumentationstraining verbinden sich klare Grenzziehung gegen pauschale Abwertungen, gezieltes Nachfragen, belegte Sachargumente und der Blick auf stille Zuhörerinnen und Zuhörer.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-demokratie",
+      "gg-art1",
+      "wiki-zivilcourage"
+    ],
+    "figures": [
+      "argumentationsSchritte"
+    ],
+    "quiz": {
+      "question": "Wozu dient im Argumentationstraining gegen pauschale „Stammtischparolen“ vor allem die Technik des gezielten Nachfragens („Wen genau meinst du? Auf welcher Tatsache beruht das?“)?",
+      "answer": "Sie zwingt dazu, pauschale Verallgemeinerungen zu konkretisieren, und legt fehlende Belege vor der Gruppe offen.",
+      "wrong": [
+        "Sie soll das Gegenüber durch lautes Überschreien möglichst schnell zum Verlassen des Raums bewegen.",
+        "Sie verpflichtet die Gruppe, sofort eine schriftliche Anzeige beim Bundesverfassungsgericht zu stellen."
+      ],
+      "explanation": "Präzise Rückfragen nehmen pauschalen Sprüchen ihre scheinbare Selbstverständlichkeit, ohne dass man sich selbst in lange Vorwürfe verstricken muss."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Gesprächsschritte gegen pauschale Parolen sinnvoll aufbauen",
+      "instruction": "Ordne vier strategische Reaktionsschritte eines politischen Argumentationstrainings in eine wirksame Gesprächsfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ruhig und eindeutig Haltung zeigen: „Das teile ich nicht – diese Pauschalisierung stimmt so nicht.“",
+          "target": 0,
+          "feedback": "Ein klarer erster Widerspruch verhindert, dass die Gruppe Schweigen als Zustimmung deutet."
+        },
+        {
+          "text": "Verallgemeinerung aufbrechen durch Rückfrage: „Auf welchen konkreten Fall oder welche Zahl beziehst du dich?“",
+          "target": 1,
+          "feedback": "Rückfragen decken auf, ob hinter dem Spruch überhaupt konkrete Belege stecken."
+        },
+        {
+          "text": "Eigenes Argument und Grundwert sachlich einbringen (z. B. Gleichbehandlung, Einzelfallprüfung, konkrete Fakten)",
+          "target": 2,
+          "feedback": "Mit einem klaren Wertbezug und Beispiel setzt du dem Schlagwort eigene Substanz entgegen."
+        },
+        {
+          "text": "Zu einer realistischen Lösung oder fairem Kompromiss überleiten und die übrigen Anwesenden einbinden",
+          "target": 3,
+          "feedback": "Lösungsorientierung holt vor allem die unentschlossenen Zuhörerinnen und Zuhörer ins konstruktive Gespräch zurück."
+        }
+      ],
+      "conclusion": "Wer ruhig widerspricht, nachfragt und lösungsorientiert antwortet, verteidigt demokratische Werte auch unter Zeit- und Gruppendruck."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Reagiere schriftlich auf folgende Parole in einer Gesprächsrunde: „Wahlen und Gesetze bringen doch sowieso nichts, die Politiker machen doch eh alle, was sie wollen!“ Wende drei Schritte des Argumentationstrainings an.",
+        "hints": [
+          "1. Klarer Widerspruch ohne Beschimpfung, 2. Nachfragen zur Verallgemeinerung („alle“), 3. Konkretes Gegenbeispiel (z. B. Kommunalpolitik, Verfassungsgericht, Wahlwechsel oder Kompromisse).",
+          "Achte auf respektvollen, aber bestimmten Ton."
+        ],
+        "model": "Ich widerspreche diesem Satz klar, weil er alle Engagierten in Politik und Gemeinden pauschal abwertet. Auf welche konkrete Entscheidung beziehst du dich eigentlich mit „alle“? In unserer Demokratie bestimmen Wahlen sehr wohl über Mehrheiten, und Gesetze lassen sich vor Gerichten wie dem Bundesverfassungsgericht stoppen, wenn sie Grundrechte verletzen; außerdem arbeiten tausende Ehrenamtliche in Gemeinderäten vor Ort für ganz konkrete Verbesserungen. Wenn dir ein bestimmtes Gesetz missfällt, lass uns genau dort über Alternativen und Beteiligungswege sprechen.",
+        "criteria": [
+          "Klarer, sachlicher Widerspruch formuliert",
+          "Rückfrage zur Auflösung der Pauschalisierung eingesetzt",
+          "Konkretes Argument für demokratische Kontrolle und Wirksamkeit geliefert"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum es im politischen Argumentationstraining oft wichtiger ist, die stillen Zuhörerinnen und Zuhörer im Raum zu überzeugen als den lautesten Sprecher umzustimmen.",
+        "hints": [
+          "Überlege, wie Gruppendruck und „gefühlte Mehrheit“ wirken, wenn niemand widerspricht.",
+          "Erkläre, welche Signalwirkung ein besonnener Auftritt für andere hat."
+        ],
+        "model": "Wer stark verfestigte Vorurteile äußert, ändert seine Meinung in einer öffentlichen Runde aus Stolz selten sofort. Bleibt eine menschenabwertende oder demokratiefeindliche Parole jedoch unwidersprochen stehen, entsteht bei stillen Zuhörerinnen und Zuhörern schnell der Eindruck, die Mehrheit stimme ihr zu – damit verschiebt sich das Sagbare im Raum. Ein ruhiger, sachkundiger Widerspruch stärkt dagegen genau diese Mehrheit der Zuschauenden, zeigt Alternativen auf und ermutigt andere, künftig selbst für demokratische Werte einzutreten.",
+        "criteria": [
+          "Grenze der sofortigen Überzeugung verhärteter Sprecher realistisch erklärt",
+          "Wirkung von unwidersprochenen Parolen auf die Gruppe erläutert",
+          "Stärkung stiller Zuhörerinnen und Zuhörer als Ziel begründet"
+        ]
+      }
+    }
+  }
+]

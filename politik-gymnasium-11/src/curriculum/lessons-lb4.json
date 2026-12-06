@@ -1,0 +1,648 @@
+[
+  {
+    "id": "pg11-kommune-bayern-mitwirken",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 4 (2-std. · SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Mitwirkung in Kommune und Freistaat Bayern",
+    "period": "LB 4 · Föderale Demokratie",
+    "intro": "Ob Radweg vor dem Gymnasium, Ausbau des ÖPNV im Landkreis oder Naturschutz und Integration in Bayern: Im föderalen Staat fallen zentrale Alltagsentscheidungen vor Ort und auf Landesebene.",
+    "review": "Wiederholung aus PuG 9 (SWG) und PuG 10 (LB 3): Bundestag und Bundesrat handeln auf Bundesebene, während Länder und Kommunen eigene verfassungsrechtliche Zuständigkeiten tragen.",
+    "grundwissen": [
+      "Föderalismus",
+      "Kommunale Selbstverwaltung",
+      "Subsidiaritätsprinzip",
+      "Gemeinwohlorientierung"
+    ],
+    "paragraphs": [
+      "Deutschland ist ein demokratischer Bundesstaat mit drei politischen Ebenen: Bund, Länder und Kommunen (Gemeinden, Städte, Landkreise und in Bayern zusätzlich Bezirke). Nach dem Subsidiaritätsprinzip soll eine politische Aufgabe möglichst auf der bürgernächsten Ebene gelöst werden – die größere Einheit springt erst dort ein, wo die kleinere Ebene überfordert ist.",
+      "Die Grundlage kommunaler Gestaltung sichert Art. 28 Abs. 2 GG in Verbindung mit Art. 11 der Bayerischen Verfassung (BV): Gemeinden haben das Recht, alle Angelegenheiten der örtlichen Gemeinschaft im Rahmen der Gesetze in eigener Verantwortung zu regeln. Dazu gehören in einem Politikfeld wie der Umwelt- oder Integrationspolitik etwa kommunale Energiekonzepte, Radwegenetze, Flächenplanung, Jugendtreffs, kommunale Wohnraumförderung und Integrationsbeiräte vor Ort.",
+      "Auf Ebene des Freistaats Bayern entscheiden Bayerischer Landtag und Staatsregierung in zentralen Landesbereichen (Art. 30 und Art. 70 GG): Schul- und Hochschulpolitik, Landespolizei, Landesnaturschutz, Förderprogramme für öffentlichen Nahverkehr oder landesweite Integrationskonzepte. Über den Bundesrat wirkt Bayern zudem an Bundesgesetzen mit.",
+      "Für persönliche Einflussnahme stehen Bürgerinnen und Bürgern in Gemeinde und Freistaat vielfältige Wege offen: Kommunal- und Landtagswahlen, Bürgerversammlungen (Art. 18 BayGO), Bürgeranträge (Art. 18b BayGO), Petitionen an den Bayerischen Landtag, Engagement in Parteien, Verbänden oder Jugendräten. Dabei verlangt repräsentative Demokratie stets eine Abwägung zwischen eigener Interessendurchsetzung und Gemeinwohlorientierung: Wer etwa eine Buslinie oder ein Windrad vor Ort ablehnt oder fordert, muss Kosten, Anwohnerinteressen und Klimaschutz für die ganze Gemeinschaft mitdenken."
+    ],
+    "takeaway": "Föderalismus teilt Macht horizontal und vertikal; über kommunale Selbstverwaltung (Art. 28 Abs. 2 GG, Art. 11 BV) und Landespolitik entstehen bürgernahe Mitwirkungswege zwischen Einzelinteresse und Gemeinwohl.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art28",
+      "gg-art30",
+      "bv-art11",
+      "bayern-landtag",
+      "wiki-subsidiaritaet"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 28 Abs. 2 Satz 1 Grundgesetz",
+      "quote": "Den Gemeinden muss das Recht gewährleistet sein, alle Angelegenheiten der örtlichen Gemeinschaft im Rahmen der gesetzlichen Vorschriften in eigener Verantwortung zu regeln.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland"
+    },
+    "figures": [
+      "foederaleEbenenBayern"
+    ],
+    "quiz": {
+      "question": "Welcher Grundsatz steckt hinter dem Subsidiaritätsprinzip im föderalen Aufbau?",
+      "answer": "Aufgaben sollen zunächst auf der bürgernächsten Ebene gelöst werden; übergeordnete Ebenen übernehmen nur, was vor Ort nicht wirksam zu leisten ist.",
+      "wrong": [
+        "Alle kommunalen Bauentscheidungen müssen zwingend von einem Bundesministerium in Berlin genehmigt werden.",
+        "Städte und Landkreise dürfen erst dann tätig werden, wenn zuvor das Bundesverfassungsgericht zugestimmt hat."
+      ],
+      "explanation": "Subsidiarität stärkt Bürgernähe und Eigenverantwortung vor Ort – Bund oder Land greifen nur ein, wenn einheitliche Rahmenregeln oder größere Leistungsfähigkeit nötig sind."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zuständigkeiten zwischen Kommune, Freistaat Bayern und Bund abgrenzen",
+      "instruction": "Ordne vier konkrete Maßnahmen aus Umwelt- und Integrationspolitik der zuständigen politischen Ebene zu.",
+      "categories": [
+        "Kommune (Gemeinde / Landkreis)",
+        "Freistaat Bayern (Landesebene)",
+        "Bund (Bundesebene)"
+      ],
+      "entries": [
+        {
+          "text": "Ausweisung sicherer Fahrradstraßen, kommunale Wärmeplanung und Einrichtung eines lokalen Integrationsbeirats",
+          "target": 0,
+          "feedback": "Örtliche Verkehrsplanung, kommunale Wärmeversorgung vor Ort und lokale Beiräte zählen zur kommunalen Selbstverwaltung."
+        },
+        {
+          "text": "Lehrpläne für Politik und Gesellschaft, Landesnaturschutzförderung und Ausbildungsregeln der Landespolizei",
+          "target": 1,
+          "feedback": "Bildungshoheit, Landespolizei und landesweite Förderprogramme verantwortet der Freistaat Bayern."
+        },
+        {
+          "text": "Bundesweites Aufenthaltsrecht, Asylverfahrensregeln und Staatsangehörigkeitsrecht",
+          "target": 2,
+          "feedback": "Einreise-, Asyl- und Staatsangehörigkeitsrecht fallen in die einheitliche Gesetzgebung des Bundes."
+        },
+        {
+          "text": "Bereitstellung von Sporthallen und Schulgebäuden als Sachaufwandsträger sowie Jugendtreffs im Ort",
+          "target": 0,
+          "feedback": "Schulbauten und örtliche Jugendarbeit gestalten Städte, Gemeinden und Landkreise vor Ort."
+        }
+      ],
+      "conclusion": "Wer weiß, welche Ebene für ein Problem zuständig ist, richtet Eingaben, Anträge und Engagement genau an die richtige Stelle."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Politikfeld Umweltpolitik oder Integration, welche Aufgaben in Bayern bei der Kommune und welche beim Freistaat liegen, und nenne zwei Wege persönlicher Einflussnahme.",
+        "hints": [
+          "Nutze Art. 28 Abs. 2 GG / Art. 11 BV für die kommunale Ebene und die Landeskompetenzen Bayerns.",
+          "Unterscheide Wahlen von konkreten Beteiligungswegen zwischen den Wahlen (z. B. Bürgerantrag, Petition, Verband)."
+        ],
+        "model": "In der Umweltpolitik entscheidet die Kommune etwa über sichere Radwege, Grünflächen, kommunale Solardächer oder Taktung von Ortsbussen (Art. 28 Abs. 2 GG, Art. 11 BV). Der Freistaat Bayern setzt darüber hinaus landesweite Naturschutzprogramme, Hochwasserschutzkonzepte an großen Flüssen und Umweltbildung in den Lehrplänen fest. Persönlich Einfluss nehmen können Bürgerinnen und Bürger neben Kommunal- und Landtagswahlen über einen Bürgerantrag im Gemeinderat, eine Wortmeldung in der Bürgerversammlung, Petitionen an den Bayerischen Landtag oder Mitarbeit in lokalen Umweltinitiativen.",
+        "criteria": [
+          "Konkrete Aufgaben von Kommune und Freistaat am Politikfeld getrennt",
+          "Verfassungsbezug (Art. 28 Abs. 2 GG / Art. 11 BV) genutzt",
+          "Zwei konkrete Wege persönlicher Mitwirkung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Stadt plant ein neues Wohngebiet samt Unterbringung für Geflüchtete und Ausbau von Nahverkehr auf einer bisher unbebauten Wiese. Reflektiere das Spannungsfeld zwischen Einzelinteresse und Gemeinwohl in der repräsentativen Demokratie.",
+        "hints": [
+          "Stelle konkrete Nachbarschafts- oder Umweltinteressen dem stadtweiten Wohnraum- und Integrationsbedarf gegenüber.",
+          "Erkläre, warum gewählte Stadträte nicht jedem Wunsch gleichzeitig folgen können."
+        ],
+        "model": "An diesem Konflikt prallen berechtigte Teilinteressen aufeinander: Anwohnende sorgen sich um Grünflächen, Lärm oder Verkehr vor der Haustür, Naturschützer um Bodenversiegelung, während Wohnungssuchende, Betriebe und der Integrationsauftrag der Stadt dringend bezahlbare Wohnungen und ÖPNV brauchen. In einer repräsentativen Demokratie dürfen Einzelne ihre Interessen laut einbringen; der gewählte Gemeinderat ist jedoch nicht an einen einzigen Wunsch gebunden, sondern dem Gemeinwohl der gesamten Stadt verpflichtet. Ein tragfähiger Ausgleich prüft etwa verdichtetes Bauen auf schon erschlossenen Flächen, verbindlichen Busanschluss und begrünte Treffpunkte für alte wie neue Nachbarschaft.",
+        "criteria": [
+          "Verschiedene legitime Interessen konkret gegenübergestellt",
+          "Rolle gewählter Vertreter zwischen Interessen und Gemeinwohl geklärt",
+          "Konstruktiven Ausgleichsvorschlag formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-direkte-demokratie-bayern",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 4 (2-std. · SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Direkte Demokratie in Bayern: Bürger- und Volksentscheid",
+    "period": "LB 4 · Föderale Demokratie",
+    "intro": "Bayern besitzt eines der ausgebautesten Systeme direkter Demokratie in Deutschland: In der Gemeinde greifen Bürgerbegehren und Bürgerentscheid, landesweit Volksbegehren und Volksentscheid.",
+    "review": "Wiederholung aus PuG 9 (SWG): Neben Landtags- und Kommunalwahlen kennt Bayern gesetzlich geregelte direktdemokratische Abstimmungen.",
+    "grundwissen": [
+      "Bürgerbegehren & Bürgerentscheid",
+      "Volksbegehren & Volksentscheid",
+      "Quorum (Art. 18a BayGO)",
+      "Art. 74 & 75 Bayerische Verfassung"
+    ],
+    "paragraphs": [
+      "Auf kommunaler Ebene regelt Art. 18a der Bayerischen Gemeindeordnung (BayGO) Bürgerbegehren und Bürgerentscheid über Angelegenheiten des eigenen Wirkungskreises einer Gemeinde (ausgenommen etwa die Haushaltssatzung oder Personalfragen). Für ein Bürgerbegehren braucht es je nach Gemeindegröße gestaffelte Unterschriften von 10 % (bis 10 000 Einwohner) bis hinunter zu 3 % (über 500 000 Einwohner).",
+      "Ist ein Bürgerbegehren zulässig, darf der Gemeinderat bis zur Abstimmung keine entgegenstehenden Beschlüsse vollziehen (Sperrwirkung) und muss den Bürgerentscheid durchführen – alternativ kann der Rat das Begehren direkt übernehmen. Beim Bürgerentscheid entscheidet die Mehrheit der gültigen Stimmen, sofern dieses Ja mindestens ein Zustimmungsquorum von 20 % (bis 50 000 Einwohner), 15 % (bis 100 000) oder 10 % (über 100 000 Einwohner) aller Stimmberechtigten erreicht; das Ergebnis wirkt wie ein Gemeinderatsbeschluss und ist ein Jahr lang geschützt.",
+      "Auf Landesebene eröffnen Art. 74 und Art. 75 BV in Verbindung mit Art. 63, 65 und 79 des Bayerischen Landeswahlgesetzes (BayLWG) ein dreistufiges Verfahren: Zunächst benötigt der Zulassungsantrag einen ausgearbeiteten Gesetzentwurf und 25 000 Unterschriften Stimmberechtigter. Nach rechtlicher Zulassung müssen sich innerhalb von 14 Tagen mindestens 10 % der Stimmberechtigten eintragen (Volksbegehren).",
+      "Lehnt der Landtag das gültige Volksbegehren ab (er kann einen eigenen Entwurf beifügen), kommt es zum Volksentscheid. Bei einfachen Gesetzen entscheidet die einfache Mehrheit der gültigen Stimmen; bei Verfassungsänderungen ist zusätzlich ein Zustimmungsquorum von mindestens 25 % aller Stimmberechtigten erforderlich (Art. 79 Abs. 1 BayLWG). Beim bekannten Volksbegehren „Rettet die Bienen!“ zur Artenvielfalt (2019) trugen sich rund 18,4 % ein, woraufhin der Landtag den Gesetzentwurf unverändert übernahm. Im Labor testest du die Hürden beider bayerischen Verfahren selbst."
+    ],
+    "takeaway": "In Bayern ergänzen Bürgerbegehren/Bürgerentscheid (Art. 18a BayGO) auf Gemeindeebene und Volksbegehren/Volksentscheid (Art. 74/75 BV) auf Landesebene die repräsentative Demokratie mit gestuften Quoren.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "baygo-art18a",
+      "bv-art74",
+      "bv-art75",
+      "baylwg-art63",
+      "baylwg-art65",
+      "baylwg-art79",
+      "stmi-wahlen",
+      "wiki-volksbegehren-by",
+      "wiki-buergerentscheid"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 74 Abs. 1 Bayerische Verfassung",
+      "quote": "Ein Volksentscheid ist herbeizuführen, wenn ein Zehntel der stimmberechtigten Staatsbürger das Begehren nach Schaffung eines Gesetzes stellt.",
+      "attribution": "Verfassung des Freistaates Bayern"
+    },
+    "figures": [
+      "direkteDemokratieBayern"
+    ],
+    "lab": "plebiszitBayernLab",
+    "quiz": {
+      "question": "Welche Hürde gilt in Bayern nach Art. 74 BV und Art. 65 BayLWG für den Erfolg eines Volksbegehrens auf Landesebene?",
+      "answer": "Mindestens 10 % der stimmberechtigten Staatsbürgerinnen und Staatsbürger müssen sich binnen 14 Tagen in die Eintragungslisten eintragen.",
+      "wrong": [
+        "Bereits 25 000 Unterschriften beim Innenministerium reichen aus, um ein Gesetz direkt ohne Abstimmung in Kraft zu setzen.",
+        "Über die Hälfte aller Einwohner einschließlich Minderjähriger muss im Landtag mündlich vorsprechen."
+      ],
+      "explanation": "25 000 Unterschriften eröffnen erst das Zulassungsverfahren; für das erfolgreiche Volksbegehren selbst verlangt Art. 74 Abs. 1 BV ein Zehntel (10 %) der Stimmberechtigten."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf eines bayerischen Volksbegehrens und Volksentscheids ordnen",
+      "instruction": "Bringe die vier gesetzlichen Verfahrensschritte nach Art. 74 BV und BayLWG in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Ausarbeitung eines begründeten Gesetzentwurfs und Sammlung von 25 000 Unterschriften für den Zulassungsantrag",
+          "target": 0,
+          "feedback": "Ohne ausgearbeiteten Gesetzentwurf und 25 000 gültige Unterschriften wird kein Volksbegehren zugelassen (Art. 63 BayLWG)."
+        },
+        {
+          "text": "14-tägige Eintragungsfrist in den Gemeinden: mindestens 10 % der Stimmberechtigten müssen unterzeichnen",
+          "target": 1,
+          "feedback": "Erst mit dem 10-%-Eintragungsquorum kommt das Volksbegehren zustande (Art. 74 Abs. 1 BV, Art. 65 BayLWG)."
+        },
+        {
+          "text": "Behandlung im Bayerischen Landtag: Annahme des Entwurfs oder Ablehnung (optional mit eigenem Gegenentwurf)",
+          "target": 2,
+          "feedback": "Der Landtag kann das Volksbegehren unverändert annehmen – dann erübrigt sich der Volksentscheid – oder ablehnen."
+        },
+        {
+          "text": "Volksentscheid durch die Stimmberechtigten (bei einfachen Gesetzen einfache Mehrheit; bei Verfassungsänderung 25-%-Quorum)",
+          "target": 3,
+          "feedback": "Im abschließenden Volksentscheid entscheidet das Volk verbindlich über das Gesetz (Art. 79 BayLWG)."
+        }
+      ],
+      "conclusion": "Das gestufte Verfahren verbindet hohe Beteiligungshürden gegen vorschnelle Anträge mit echter Entscheidungsmacht der Bürgerinnen und Bürger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Bürgerentscheid (Art. 18a BayGO) und Volksentscheid (Art. 74 BV / Art. 79 BayLWG) in Bayern anhand von politischer Ebene, Hürden und Themenbeispielen.",
+        "hints": [
+          "Nenne die Einwohnerstaffelung beim Bürgerbegehren/Bürgerentscheid und die Stufen 25 000 / 10 % beim Volksbegehren.",
+          "Unterscheide beim Volksentscheid zwischen einfachem Gesetz und Verfassungsänderung."
+        ],
+        "model": "Bürgerbegehren und Bürgerentscheid gelten auf kommunaler Ebene für Aufgaben des eigenen Wirkungskreises der Gemeinde, etwa den Erhalt eines Schwimmbads oder den Ausbau von Radwegen. Nach Art. 18a BayGO sinken sowohl die nötigen Unterschriften (10 % bis 3 %) als auch das Zustimmungsquorum (20 % bis 10 %) mit der Einwohnerzahl. Volksbegehren und Volksentscheid betreffen hingegen Landesgesetze in Bayern – etwa zum Naturschutz („Artenvielfalt“) oder Nichtraucherschutz. Sie erfordern 25 000 Unterschriften im Antrag, 10 % Eintragungen in 14 Tagen und beim Volksentscheid für einfache Gesetze die einfache Mehrheit, für Verfassungsänderungen jedoch mindestens 25 % aller Stimmberechtigten.",
+        "criteria": [
+          "Kommunale und Landesebene mit Themenbeispielen korrekt unterschieden",
+          "Quoren nach BayGO Art. 18a korrekt wiedergegeben",
+          "Stufen und Mehrheitsregeln nach BV Art. 74 / BayLWG exakt genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte am bayerischen Beispiel des Zustimmungsquorums (z. B. 20 % bei kleineren Bürgerentscheiden oder 25 % bei Verfassungsänderungen), ob hohe Quoren direkte Demokratie sinnvoll schützen oder eher blockieren.",
+        "hints": [
+          "Prüfe das Argument der demokratischen Legitimation gegenüber kleinen Minderheiten.",
+          "Prüfe das Problem des „Strategischen Boykotts“ (Gegner bleiben einfach zu Hause, um das Quorum scheitern zu lassen)."
+        ],
+        "model": "Zustimmungsquoren verhindern, dass bei sehr geringer Wahlbeteiligung eine kleine organisierte Minderheit weitreichende Entscheidungen für die ganze Stadt oder sogar die Landesverfassung durchsetzt – sie sichern also breite Legitimität. Andererseits laden hohe Quoren Gegnerinnen und Gegner zum Boykott ein: Wer zu Hause bleibt, zählt faktisch als Nein-Stimme und schwächt den offenen Argumentationswettbewerb vor der Abstimmung. Gestufte, maßvolle Quoren bei wichtigen Grundsatzfragen erscheinen daher sinnvoll, während maßlos hohe Hürden direkte Mitbestimmung lähmen würden.",
+        "criteria": [
+          "Legitimationsfunktion von Quoren nachvollziehbar erklärt",
+          "Problem des strategischen Abstimmungsboykotts erkannt",
+          "Abgewogenes Gesamturteil gezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-plebiszite-bundesebene",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 4 (2-std. · SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Volksentscheide auf Bundesebene? Szenarien und Bewertung",
+    "period": "LB 4 · Föderale Demokratie",
+    "intro": "Obwohl Art. 20 Abs. 2 GG „Wahlen und Abstimmungen“ nennt, kennt das Grundgesetz bundesweite Volksentscheide bislang nur für Länder-Neugliederungen und eine neue Verfassung. Sollten plebiszitäre Elemente auf Bundesebene eingeführt werden?",
+    "grundwissen": [
+      "Plebiszitäre Elemente",
+      "Bundesebene (Art. 20 Abs. 2 GG)",
+      "Themenbeschränkung",
+      "Beteiligungs- & Zustimmungsquorum"
+    ],
+    "paragraphs": [
+      "Nach Art. 20 Abs. 2 Satz 2 GG wird die Staatsgewalt vom Volke in Wahlen und Abstimmungen ausgeübt. Anders als in allen sechzehn Bundesländern gibt es im Grundgesetz auf Bundesebene jedoch bislang kein allgemeines Volksbegehren und keinen bundesweiten Volksentscheid über Bundesgesetze: Konkret geregelt sind Abstimmungen nur bei der Neugliederung des Bundesgebiets (Art. 29 GG) und für eine neue Gesamtverfassung (Art. 146 GG).",
+      "Die Zurückhaltung des Parlamentarischen Rates 1949 erklärt sich aus historischen Erfahrungen mit plebiszitärer Propaganda in der Weimarer Republik sowie aus der Größe und föderalen Vielfalt der Bundesrepublik: Ein 84-Millionen-Staat mit komplexer Gesetzgebung funktioniert parlamentarisch über gewählte Abgeordnete, Koalitionskompromisse und Bundesrat.",
+      "Befürworter bundesweiter Volksentscheide fordern heute dennoch neue Beteiligungsmöglichkeiten, um Politikverdrossenheit abzubauen, Reformblockaden zu überwinden und den Souverän bei Richtungsfragen direkt einzubinden. Skeptiker warnen hingegen vor teuren Kampagnen finanzstarker Lobbygruppen, emotionalen Zuspitzungen statt Kompromissen und einer Schwächung von Bundestag und Bundesrat.",
+      "Deshalb diskutieren Politik und Verfassungsrecht konkrete Ausgestaltungsszenarien: Wie hoch müssten Unterschriftenhürden und Quoren liegen? Welche Themenfelder müssten ausgeschlossen bleiben (etwa Menschenwürde, Grundrechte, Haushaltsgesetze oder Völkerrechtsverträge)? Und bräuchte es neben der Mehrheit aller Wählenden auch Mehrheiten in einer Mehrheit der Bundesländer (Ständemehr)? Im Labor entwirfst du eigene Szenarien für die Bundesebene."
+    ],
+    "takeaway": "Ob plebiszitäre Elemente auf Bundesebene Chancen erweitern oder repräsentative Kompromisse stören, hängt entscheidend von klaren Themenausschlüssen, fairen Quoren und föderalen Schutzregeln ab.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art20",
+      "gg-art29",
+      "gg-art146",
+      "gg-art79",
+      "bpb-demokratie"
+    ],
+    "figures": [
+      "bundesPlebiszitSzenarien"
+    ],
+    "lab": "bundesPlebiszitLab",
+    "quiz": {
+      "question": "Für welchen konkreten Fall sieht das geltende Grundgesetz bislang bundes- bzw. regionalbezogene Volksabstimmungen auf Bundesebene bereits vor?",
+      "answer": "Für die Neugliederung des Bundesgebiets (Art. 29 GG) sowie bei Ablösung des Grundgesetzes durch eine neue Verfassung (Art. 146 GG).",
+      "wrong": [
+        "Für jedes jährliche Bundeshaushaltsgesetz sowie sämtliche Entscheidungen über die Einkommensteuer.",
+        "Für die direkte jährliche Abwahl einzelner Bundesminister durch Online-Abstimmungen."
+      ],
+      "explanation": "Für normale Bundesgesetze ist das Grundgesetz bislang streng repräsentativ; Abstimmungen stehen bisher nur in Art. 29 und Art. 146 GG."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ausgestaltungsszenarien für Bundesplebiszite prüfen",
+      "instruction": "Ordne vier Regelungsideen für mögliche bundesweite Volksentscheide ihrem demokratischen Schutzzweck bzw. Risiko zu.",
+      "categories": [
+        "Schutz von Grundrechten & Finanzen",
+        "Sicherung breiter Legitimation",
+        "Risiko für Kompromiss & Föderalismus"
+      ],
+      "entries": [
+        {
+          "text": "Ausdrücklicher Ausschluss von Haushalts-, Steuer-, Straf- und Grundrechtsfragen aus Volksentscheiden",
+          "target": 0,
+          "feedback": "Themenbeschränkungen schützen Minderheitenrechte und verhindern populäre Steuersenkungsbeschlüsse ohne Gegenfinanzierung."
+        },
+        {
+          "text": "Dreistufiges Verfahren mit langer Beratungsfrist im Bundestag, Gegenvorschlag und moderatem Zustimmungsquorum",
+          "target": 1,
+          "feedback": "Zeit für sachliche Debatte und die Möglichkeit eines parlamentarischen Gegenentwurfs verbessern die Entscheidungsqualität."
+        },
+        {
+          "text": "Aufhebung jedes Quorums und Zulassung von Abstimmungen über den Bundeshaushalt innerhalb von vier Wochen",
+          "target": 2,
+          "feedback": "Ohne Zeit, Beratung und Finanzschranke könnten gut organisierte Gruppen Haushaltsplanung und Parlament aushebeln."
+        },
+        {
+          "text": "Erfordernis einer einfachen Bundesmehrheit plus Zustimmung in der Mehrheit der Bundesländer bei föderalen Themen",
+          "target": 1,
+          "feedback": "Eine doppelte Mehrheit verhindert, dass bevölkerungsreiche Länder kleine Bundesländer einfach überstimmen."
+        }
+      ],
+      "conclusion": "Sinnvolle Bundesplebiszit-Szenarien verbinden direkte Mitsprache mit verfassungsrechtlichen und föderalen Leitplanken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle zwei zentrale Argumente für und zwei zentrale Argumente gegen die Einführung von Volksentscheiden auf Bundesebene gegenüber.",
+        "hints": [
+          "Beziehe dich auf Themen wie Legitimation/Teilhabe, politische Aufklärung einerseits sowie Komplexität, Kampagnenmacht und Föderalismus andererseits.",
+          "Nenne die aktuelle Rechtslage nach Art. 20 Abs. 2 und Art. 29 GG."
+        ],
+        "model": "Befürworter bundesweiter Volksentscheide betonen, dass direkte Abstimmungen Bürgerinnen und Bürger zwischen Wahlen stärker beteiligen, Politikverdrossenheit verringern und klare Entscheidungen jenseits von Koalitionsblockaden ermöglichen können. Kritiker wenden ein, dass viele Bundesgesetze hochkomplexe Detailkompromisse erfordern, finanzstarke Gruppen und populistische Kampagnen Abstimmungskämpfe dominieren könnten und knappe Ja/Nein-Entscheidungen die Einbindung der Länder im Bundesrat gefährden. Bislang sieht das Grundgesetz nach Art. 20 Abs. 2 GG bundesweite Volksabstimmungen nur in Sonderfällen wie Art. 29 und Art. 146 GG vor.",
+        "criteria": [
+          "Rechtslage im Grundgesetz kurz korrekt benannt",
+          "Zwei Argumente für Bundesplebiszite ausgeführt",
+          "Zwei Argumente gegen Bundesplebiszite ausgeführt"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf ein konkretes Szenario, unter welchen Regelungen (Stufen, Quoren, Themenbeschränkungen, Föderalismus-Schutz) ein Bundesvolksentscheid in Deutschland verantwortbar wäre – und bewerte deinen Entwurf.",
+        "hints": [
+          "Lege fest: Welche Themen sind tabu? Wie viele Unterschriften braucht es? Welche Mehrheit/welches Quorum gilt?",
+          "Begründe jede Regel aus den Erfahrungen Bayerns oder den Gefahren von Missbrauch."
+        ],
+        "model": "In einem verantwortbaren Szenario wären Themen ausgeschlossen, die Art. 79 Abs. 3 GG, Grundrechte, Haushalts-, Steuer- und Abgabengesetze oder völkerrechtliche Verträge betreffen. Das Verfahren liefe dreistufig: Zunächst ein ausgearbeiteter Gesetzentwurf mit einer Million Unterschriften für die Volksinitiative; dann ein Volksbegehren von etwa fünf Prozent der Wahlberechtigten binnen drei Monaten; anschließend verpflichtende Beratung im Bundestag (mit Option auf einen Gegenentwurf). Beim Volksentscheid wäre bei Verfassungsfragen mindestens ein 25-%-Zustimmungsquorum sowie eine Mehrheit in über der Hälfte der Bundesländer nötig. Ein solches Modell erweitert Teilhabe maßvoll, schützt aber Minderheiten, Haushaltsverantwortung und Föderalismus.",
+        "criteria": [
+          "Konkrete Themenbeschränkungen definiert",
+          "Mehrstufige Hürden bzw. Quoren festgelegt",
+          "Föderale bzw. verfassungsrechtliche Schutzbegründung geliefert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-foederalismus-vs-zentralismus",
+    "lb": 4,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 4 (2-std. · SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Föderalismus und Zentralismus im Kriterienvergleich",
+    "period": "LB 4 · Föderale Demokratie",
+    "intro": "Soll Berlin künftig alle Schulen, Polizeigesetze und Kulturförderung einheitlich regeln, oder ist gerade die Eigenständigkeit von sechzehn Bundesländern ein demokratisches Plus?",
+    "grundwissen": [
+      "Föderalistische Ordnung",
+      "Zentralistische Ordnung",
+      "Vertikale Gewaltenteilung",
+      "Ideenwettbewerb"
+    ],
+    "paragraphs": [
+      "In einem föderalistischen Staat (wie Deutschland, Österreich, der Schweiz oder den USA) teilen sich Gesamtstaat und Gliedstaaten – bei uns Bund und sechzehn Bundesländer – die staatliche Souveränität und Gesetzgebung. Nach Art. 20 Abs. 1 und Art. 79 Abs. 3 GG gehört die Bundesstaatlichkeit in Deutschland sogar zum unantastbaren Verfassungskern. In einem zentralistischen Einheitsstaat (etwa klassisch Frankreich, trotz gewisser Dezentralisierung) liegen Gesetzgebung und letzte Steuerungsgewalt dagegen gebündelt bei der Zentralregierung.",
+      "Ein kriteriengeleiteter Vergleich zeigt klare Stärken und Schwächen beider Staatsordnungen. Beim Kriterium vertikale Gewaltenteilung und Machtkontrolle schützt der Föderalismus vor Machtkonzentration in einer Hand: Landesregierungen verschiedener Parteifarben bilden über den Bundesrat ein Gegengewicht zur Bundesregierung und sichern den Schutz regionaler Minderheiten.",
+      "Bei Bürgernähe, Partizipationsmöglichkeiten und kultureller Vielfalt punkten föderale Ordnungen durch kürzere Entscheidungswege in den Ländern sowie Raum für unterschiedliche Traditionen, Dialekte, Schulformen und regionale Prioritäten. Zudem fördert der Föderalismus einen Ideenwettbewerb (Laboratorien der Demokratie): Bewährt sich ein neues Konzept in einem Land, können andere Länder es übernehmen.",
+      "Umgekehrt liegen die Stärken eines zentralistischen Systems vor allem bei Effizienz, Einheitlichkeit und klaren Verantwortlichkeiten: Keine langwierigen Ministerpräsidentenkonferenzen, keine abweichenden Standards bei Schulabschlüssen oder Katastrophenschutz und einheitliche Rechtsregeln im gesamten Land. Im Labor vergleichst du beide Staatsordnungen anhand aller sechs Kriterien."
+    ],
+    "takeaway": "Föderalismus stärkt vertikale Gewaltenteilung, Bürgernähe, Vielfalt und Ideenwettbewerb auf Kosten längerer Abstimmungen; Zentralismus erleichtert einheitliche, schnelle Entscheidungen bei höherer Machtkonzentration.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art20",
+      "gg-art30",
+      "gg-art70",
+      "gg-art79",
+      "bpb-foederalismus",
+      "wiki-foederalismus-de",
+      "wiki-zentralismus"
+    ],
+    "figures": [
+      "foederalVsZentral"
+    ],
+    "lab": "foederalismusVergleichLab",
+    "kriterien": {
+      "title": "Kriterienkatalog: Föderalismus und Zentralismus vergleichen",
+      "steps": [
+        "Bürgernähe: Wie nah sitzen Entscheidungsträger an den regionalen Problemen vor Ort?",
+        "Gewaltenteilung & Machtkontrolle: Begrenzen eigenständige Länder die Macht der Zentralregierung?",
+        "Partizipationsmöglichkeiten: Wie viele Ebenen für Wahlen, Regierungsbeteiligung und direkte Abstimmung gibt es?",
+        "Effizienz & Einheitlichkeit: Wie schnell fallen einheitliche Lösungen bei Krisen oder Umzügen?",
+        "Ideenwettbewerb & kulturelle Vielfalt: Ermöglicht die Ordnung Lernen aus verschiedenen Modellen und Schutz regionaler Eigenart?"
+      ]
+    },
+    "quiz": {
+      "question": "Worin liegt beim Kriterium Gewaltenteilung der besondere demokratische Schutz des Föderalismus gegenüber einem reinen Zentralstaat?",
+      "answer": "Staatliche Macht wird vertikal zwischen Bund und Ländern verteilt, sodass verschiedene Mehrheiten einander kontrollieren und Machtkonzentration erschwert wird.",
+      "wrong": [
+        "Im Föderalismus dürfen Gerichte keine Gesetze der Zentralregierung auf ihre Verfassungsmäßigkeit prüfen.",
+        "Im Föderalismus entscheidet ein einziger Bundeskanzler verbindlich über alle Landeshaushalte und Schulen."
+      ],
+      "explanation": "Neben der horizontalen Teilung in Parlament, Regierung und Gerichte schafft der Föderalismus eine vertikale Gewaltenteilung mit eigenständigen Machtzentren in den Ländern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Stärken und Schwächen von Föderalismus und Zentralismus kriteriengeleitet ordnen",
+      "instruction": "Ordne vier politische Beobachtungen der Staatsordnung zu, für die sie jeweils als typischer Vor- oder Nachteil gelten.",
+      "categories": [
+        "Vorteil Föderalismus",
+        "Nachteil Föderalismus",
+        "Vorteil Zentralismus",
+        "Nachteil Zentralismus"
+      ],
+      "entries": [
+        {
+          "text": "Mehrere Bundesländer testen unterschiedliche Ganztags- und Digitalkonzepte, sodass erfolgreiche Modelle übernommen werden",
+          "target": 0,
+          "feedback": "Der Ideenwettbewerb zwischen Ländern erlaubt Experimente und gegenseitiges Lernen im Kleinen."
+        },
+        {
+          "text": "Bei einem Umzug über eine Landesgrenze weichen Schuljahrgang, Feiertage oder Bauvorschriften spürbar ab",
+          "target": 1,
+          "feedback": "Unterschiedliche Landesregelungen kosten Familien und Unternehmen im Alltag mitunter Umstellungsaufwand."
+        },
+        {
+          "text": "Eine einheitliche digitale Schulplattform oder ein nationales Seuchengesetz gilt ohne Abstimmungsrunden sofort landesweit",
+          "target": 2,
+          "feedback": "Zentralstaaten können landesweit einheitliche Regeln schnell und ohne Länderblockaden durchsetzen."
+        },
+        {
+          "text": "Eine knappe Mehrheit auf nationaler Ebene kann regionale Besonderheiten und Oppositionshochburgen vollständig übergehen",
+          "target": 3,
+          "feedback": "Fehlende Eigenständigkeit der Regionen erhöht das Risiko einseitiger Machtkonzentration in der Hauptstadt."
+        }
+      ],
+      "conclusion": "Keine Staatsform ist in jedem Punkt perfekt – entscheidend ist, welches Gewicht man Freiheitssicherung und Vielfalt gegenüber Einheitlichkeit beimisst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche politische Entscheidungsprozesse in einem föderalistischen und einem zentralistischen Staat anhand von drei Kriterien (z. B. Gewaltenteilung, Effizienz, kulturelle Vielfalt).",
+        "hints": [
+          "Arbeite bei jedem Kriterium beide Staatsordnungen sauber im direkten Vergleich heraus.",
+          "Verknüpfe den Föderalismus mit Art. 20 Abs. 1 und Art. 79 Abs. 3 GG."
+        ],
+        "model": "Beim Kriterium Gewaltenteilung verteilt der Föderalismus Macht vertikal zwischen Bund und Ländern (Art. 20 Abs. 1, Art. 79 Abs. 3 GG) und bremst zentrale Durchgriffe durch den Bundesrat, während im Zentralstaat eine Regierungsmehrheit wesentlich ungebremster durchregieren kann. Bei der Effizienz punkten zentralistische Ordnungen durch einheitliche, schnelle Regeln ohne langwierige Länderkonferenzen, während im Föderalismus Koordinationsaufwand und uneinheitliche Standards entstehen können. Bei kultureller Vielfalt und Bürgernähe wiederum schützt der Föderalismus regionale Eigenarten und ermöglicht passgenauere Lösungen vor Ort.",
+        "criteria": [
+          "Drei klare Kriterien gewählt und durchgehend verglichen",
+          "Stärken und Schwächen beider Ordnungen fair abgewogen",
+          "Verfassungsrang des deutschen Föderalismus berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung: „Deutschland sollte die Bildungshoheit der Bundesländer abschaffen und Schulen künftig komplett zentral vom Bund steuern lassen.“",
+        "hints": [
+          "Prüfe erstens die verfassungsrechtliche Grenze (Art. 79 Abs. 3 GG schützt die Eigenstaatlichkeit der Länder und einen Kern eigener Zuständigkeiten).",
+          "Wäge zweitens Mobilität von Familien und einheitliche Standards gegen Ideenwettbewerb und regionale Nähe ab."
+        ],
+        "model": "Für eine zentrale Schulpolitik sprechen zwar einheitliche Abiturstandards, leichtere Umzüge für Familien zwischen Bundesländern und gebündelte IT-Infrastruktur. Eine vollständige Abschaffung der Länderzuständigkeit stößt jedoch an doppelte Grenzen: Verfassungsrechtlich schützt Art. 79 Abs. 3 GG den Bundesstaat, zu dessen Kern substantielle eigene Kompetenzen der Länder – traditionell gerade Kultur und Schule – gehören. Politisch ginge zudem der wertvolle Ideenwettbewerb zwischen den Ländern verloren, während vor Ort abgestimmte Schullandschaften aus Berlin kaum passgenau verwaltet werden könnten. Sinnvoller ist ein kooperativer Weg mit gemeinsamen Mindeststandards bei Beibehaltung der Länderverantwortung.",
+        "criteria": [
+          "Argumente für Einheitlichkeit (Mobilität, Standards) benannt",
+          "Verfassungsrechtliche Schranke (Art. 79 Abs. 3 GG) und Wert von Vielfalt erklärt",
+          "Differenzierten Lösungsweg (z. B. gemeinsame Standards statt Vollzentralisierung) formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-jugendbeteiligung-kommune",
+    "lb": 4,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 4 (SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Ideen für kommunale Jugendbeteiligung erproben (SWG)",
+    "period": "LB 4 · SWG-Vertiefung · Jugendbeteiligung",
+    "intro": "Jugendliche unter 18 Jahren dürfen bei vielen Wahlen noch nicht abstimmen – und sind doch von Buslinien, Schulausstattung und Freizeiträumen direkt betroffen. Wie gelingt wirksame Jugendbeteiligung in der Kommune?",
+    "grundwissen": [
+      "Jugendbeirat / Jugendparlament",
+      "Projektbezogene Beteiligung",
+      "Jugendbudget",
+      "Verbindlichkeit"
+    ],
+    "paragraphs": [
+      "In vielen bayerischen Gemeinden und Städten suchen Kommunen und junge Menschen nach Wegen, Jugendliche auch unterhalb der Wahlaltersgrenze wirksam an Entscheidungen zu beteiligen. Da kommunale Beschlüsse – von Skaterparks und Jugendzentren über sichere Radwege bis hin zu kostenlosem WLAN in Bussen – Jugendliche unmittelbar betreffen, reicht eine gelegentliche Befragung ohne Folgen oft nicht aus.",
+      "In der Praxis haben sich verschiedene Beteiligungsformate entwickelt: Formelle Gremien wie gewählte Jugendräte oder Jugendparlamente mit eigenem Antrags- und Rederecht im Stadtrat schaffen Kontinuität. Offene Jugendforen, Zukunftswerkstätten oder digitale Mitmach-Plattformen senken die Einstiegshürde für Jugendliche, die kein mehrjähriges Mandat übernehmen möchten. Besonders motivierend wirken eigene Jugendbudgets, bei denen Jugendliche über konkrete Summen für Projekte vor Ort selbst bestimmen.",
+      "In einem Planspiel oder Beteiligungs-Workshop zeigt sich schnell, woran Jugendbeteiligung in Kommunen oft scheitert – oder gelingt: Entscheidend sind ein klares Mandat, ein eigenes Budget, ernsthafte Rückmeldung des Gemeinderats und eine Sprache ohne unverständliches Verwaltungsdeutsch.",
+      "Wo Jugendliche nur als bloßes Alibi eingeladen werden, ohne dass Vorschläge verbindlich geprüft werden, entsteht Frust statt Demokratieerfahrung. Wo hingegen klare Zuständigkeiten, Fristen zur Begründung von Ablehnungen und echte Umsetzungsspielräume vereinbart sind, wird die eigene Kommune zur greifbaren Demokratie-Werkstatt."
+    ],
+    "takeaway": "Wirksame kommunale Jugendbeteiligung braucht niedrigschwellige Formate wie Jugendforen, Jugendräte und eigene Jugendbudgets – entscheidend für Glaubwürdigkeit sind verbindliche Rückmeldung und echte Gestaltungsspielräume.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art28",
+      "bv-art11",
+      "bpb-demokratie"
+    ],
+    "figures": [
+      "jugendbeteiligungWege"
+    ],
+    "quiz": {
+      "question": "Wodurch wird kommunale Jugendbeteiligung für junge Menschen häufig unglaubwürdig („Alibi-Beteiligung“)?",
+      "answer": "Wenn Vorschläge aus Workshops lediglich unverbindlich gesammelt werden, ohne dass Gemeinderat oder Verwaltung eine Rückmeldung und Begründung geben.",
+      "wrong": [
+        "Wenn Jugendliche bereits vor dem Abitur eigene Projektideen für einen Jugendtreff einreichen dürfen.",
+        "Wenn der Stadtrat für ein Jugendbudget einen konkreten jährlichen Finanzrahmen bereitstellt."
+      ],
+      "explanation": "Ohne transparente Prüfung, Begründung von Entscheidungen und reale Umsetzungschancen verliert Beteiligung ihre motivierende Kraft."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Formate kommunaler Jugendbeteiligung passend auswählen",
+      "instruction": "Ordne vier konkrete Ideen aus einem kommunalen Beteiligungsworkshop dem geeigneten Format zu.",
+      "categories": [
+        "Jugendrat / Jugendbeirat",
+        "Offenes Jugendforum / Workshop",
+        "Jugendbudget (Projektfonds)"
+      ],
+      "entries": [
+        {
+          "text": "Gewählte Vertreterinnen aller Schularten erhalten ein regelmäßiges Rederecht im Bau- und Sozialausschuss",
+          "target": 0,
+          "feedback": "Ein dauerhafter Jugendrat vertritt Interessen kontinuierlich gegenüber den Gremien."
+        },
+        {
+          "text": "Alle interessierten Jugendlichen ab 14 Jahren erarbeiten an einem Samstag Ideen für einen sicheren Schulradweg",
+          "target": 1,
+          "feedback": "Themenbezogene Workshops und Foren ermöglichen spontane Mitwirkung ohne langfristiges Amt."
+        },
+        {
+          "text": "Jugendgruppen beantragen bis zu 3 000 € aus einem festen Jahrestopf und stimmen per Jugendvoting über die Förderung ab",
+          "target": 2,
+          "feedback": "Ein eigenes Jugendbudget macht Gestaltungsfreiheit und Verantwortung für öffentliche Mittel unmittelbar erlebbar."
+        },
+        {
+          "text": "Regelmäßige Überprüfung kommunaler Beschlüsse auf Jugendfreundlichkeit durch ein festes Gremium vor Ort",
+          "target": 0,
+          "feedback": "Institutionelle Verankerung sorgt dafür, dass Jugendinteressen nicht nach einem einzelnen Projekt in Vergessenheit geraten."
+        }
+      ],
+      "conclusion": "Am wirksamsten ist ein Mix aus festem Gremium, offenen Themenworkshops und eigenem Projektbudget."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf ein Konzept für eine kommunale Jugendbeteiligung in deiner Stadt oder Gemeinde (Format, Zielgruppe, Anbindung an den Gemeinderat und Qualitätssicherung).",
+        "hints": [
+          "Kombiniere etwa ein offenes halbjährliches Jugendforum mit einem Antragsrecht oder einem festen Jugendbudget.",
+          "Lege fest, wie der Gemeinderat auf Vorschläge reagieren muss (Frist und Begründung)."
+        ],
+        "model": "Ein tragfähiges Konzept verbindet ein halbjährliches offenes Jugendforum für alle Jugendlichen zwischen 13 und 19 Jahren mit einem gewählten neunköpfigen Jugendbeirat und einem jährlichen Jugendbudget von beispielsweise 10 000 €. Im Forum werden konkrete Vorschläge etwa zu Freizeitflächen oder Busverbindungen gesammelt. Der Jugendbeirat arbeitet diese aus und besitzt ein verbindliches Antrags- und Rederecht im zuständigen Stadtratsausschuss; der Stadtrat verpflichtet sich per Geschäftsordnung, innerhalb von acht Wochen öffentlich zuzustimmen oder eine Ablehnung sachlich zu begründen.",
+        "criteria": [
+          "Niedrigschwelliges Format und Kontinuität verknüpft",
+          "Anbindung an Gemeinderat oder Ausschüsse konkret geregelt",
+          "Verbindliche Rückmeldung zur Vermeidung von Alibi-Beteiligung gesichert"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere Chancen und Grenzen von kommunalen Jugendräten im Vergleich zur Forderung, das kommunale Wahlalter generell abzusenken.",
+        "hints": [
+          "Prüfe, welchen Wert eigenständige Jugendgremien trotz bzw. neben dem Wahlrecht haben.",
+          "Vergleiche das Gewicht einer Wahlstimme alle sechs Jahre mit direkter Sachmitsprache."
+        ],
+        "model": "Ein gewählter Jugendrat schult demokratische Debattenkultur, bringt gezielte Alltagsexpertise von Schülerinnen, Schülern und Auszubildenden in Ausschüsse ein und erreicht auch Jüngere unter sechzehn Jahren. Seine Grenze liegt jedoch darin, dass ein Jugendrat meist nur beratende Rechte besitzt und auf das Wohlwollen der Erwachsenenmehrheit im Gemeinderat angewiesen bleibt. Eine Absenkung des Wahlalters gibt jungen Menschen dagegen unmittelbare Sanktionsmacht an der Wahlurne, ersetzt jedoch nicht den laufenden Dialog zwischen den Wahlen – beides ergänzt einander sinnvoll.",
+        "criteria": [
+          "Stärken und rechtliche Grenzen von Jugendräten benannt",
+          "Wirkung des aktiven Wahlrechts dagegengehalten",
+          "Verhältnis beider Wege begründet bewertet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-kommunalpolitik-vor-ort",
+    "lb": 4,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 4 (SWG 3-std.): Die föderale Demokratie Deutschlands mitgestalten",
+    "title": "Kommunalpolitik vor Ort: Gemeinderat und Bürgernähe (SWG)",
+    "period": "LB 4 · SWG-Vertiefung · Praxis vor Ort",
+    "intro": "Wer zum ersten Mal eine öffentliche Gemeinde- oder Stadtratssitzung besucht oder mit Ehrenamtlichen spricht, erlebt Demokratie aus nächster Nähe: knappe Kassen, konkrete Konflikte und Ringen um tragbare Lösungen.",
+    "grundwissen": [
+      "Gemeinderat / Stadtrat",
+      "Öffentlichkeitsgrundsatz",
+      "Eigener vs. übertragener Wirkungskreis",
+      "Bürgernähe"
+    ],
+    "paragraphs": [
+      "Die kommunale Ebene ist jener Ort, an dem Bürgerinnen und Bürger demokratische Entscheidungsprozesse am unmittelbarsten erleben. Während der Bundestag oft weit entfernt wirkt, sitzen im Gemeinde-, Markt- oder Stadtrat meist ehrenamtlich engagierte Nachbarinnen, Handwerker, Lehrkräfte und Angestellte aus dem eigenen Ort.",
+      "In öffentlichen Sitzungen berät und beschließt der Rat unter Vorsitz der ersten Bürgermeisterin bzw. des ersten Bürgermeisters über den Haushalt, Bebauungspläne, Schulen, Feuerwehr, Vereinszuschüsse oder Radwege. Dabei unterscheiden Juristen zwischen dem eigenen Wirkungskreis (freiwillige und pflichtige Selbstverwaltungsaufgaben der Gemeinde) und dem übertragenen Wirkungskreis (staatliche Aufgaben wie Meldewesen oder Wahlen, die die Gemeinde im Auftrag des Landes ausführt).",
+      "Der Besuch einer Gemeinderats- oder Stadtratssitzung oder ein Expertengespräch mit Bürgermeisterin, Landrat oder Abgeordneten macht deutlich, wie stark Sachzwänge den politischen Alltag prägen: Höhere Ausgaben für eine Sanierung fehlen an anderer Stelle; rechtliche Vorgaben von Land, Bund und EU begrenzen örtliche Spielräume; und jede Entscheidung löst direkt Reaktionen bei Nachbarn auf der Straße aus.",
+      "Gerade diese direkte Erfahrbarkeit demokratischer Prozesse ist ein Wert an sich: Sie zeigt, wie viel Verhandlungsarbeit, Kompromissbereitschaft und Ehrenamt hinter funktionierender Infrastruktur stecken – und ermutigt dazu, selbst Verantwortung in Gemeinde oder Land zu übernehmen."
+    ],
+    "takeaway": "Im Gemeinde- und Stadtrat sowie in der Landespolitik vor Ort werden demokratische Abwägungen, Haushaltsgrenzen und Bürgernähe unmittelbar erfahrbar.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bv-art11",
+      "bayern-landtag",
+      "gg-art28"
+    ],
+    "figures": [
+      "gemeinderatPraxis"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet eine Pflicht- bzw. Selbstverwaltungsaufgabe im „eigenen Wirkungskreis“ vom „übertragenen Wirkungskreis“ einer bayerischen Gemeinde?",
+      "answer": "Im eigenen Wirkungskreis gestaltet der Gemeinderat örtliche Angelegenheiten in eigener Verantwortung, während er im übertragenen Wirkungskreis staatliche Vorgaben ausführt.",
+      "wrong": [
+        "Im übertragenen Wirkungskreis darf jede Gemeinde beliebige neue Strafgesetze für ganz Bayern erlassen.",
+        "Über Aufgaben des eigenen Wirkungskreises entscheidet ausschließlich die Europäische Kommission."
+      ],
+      "explanation": "Während Bauleitplanung oder Vereinsförderung kommunaler Gestaltung unterliegen, führt die Gemeinde etwa das Einwohnermeldewesen nach klaren staatlichen Vorschriften durch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beobachtungen einer Gemeinderats- oder Stadtratssitzung auswerten",
+      "instruction": "Ordne vier typische Tagesordnungspunkte einer öffentlichen Ratssitzung dem passenden kommunalen Aufgabenbereich zu.",
+      "categories": [
+        "Freiwillige Selbstverwaltungsaufgabe",
+        "Pflichtige Selbstverwaltungsaufgabe",
+        "Übertragener Wirkungskreis (staatlicher Auftrag)"
+      ],
+      "entries": [
+        {
+          "text": "Zuschuss für einen neuen öffentlichen Bücherschrank, ein Jugendkulturfestival und die Gemeindebücherei",
+          "target": 0,
+          "feedback": "Kultur-, Sport- und Freizeitangebote entscheidet die Gemeinde frei im Rahmen ihrer Finanzkraft."
+        },
+        {
+          "text": "Bereitstellung von Grundschulgebäuden, Trinkwasserversorgung und örtlichem Brandschutz (Feuerwehr)",
+          "target": 1,
+          "feedback": "Pflichtaufgaben muss jede Kommune erfüllen; wie sie dies konkret umsetzt, gestaltet der Rat vor Ort."
+        },
+        {
+          "text": "Organisation der Wahllokale für die Bundestagswahl sowie Ausstellung von Personalausweisen im Rathaus",
+          "target": 2,
+          "feedback": "Meldewesen, Ausweise und Wahlvorbereitung sind staatlich übertragene Aufgaben."
+        },
+        {
+          "text": "Sanierung und Erweiterung der kommunalen Kindertagesstätte zur Erfüllung des Betreuungsanspruchs",
+          "target": 1,
+          "feedback": "Die Sicherung notwendiger Kita-Plätze ist verpflichtend, lässt aber großen Spielraum bei Standort und Ausgestaltung."
+        }
+      ],
+      "conclusion": "Wer kommunale Aufgabenbereiche unterscheidet, erkennt bei einem Sitzungsbesuch sofort, wo der Rat frei gestaltet und wo gesetzliche Vorgaben binden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bereite den Besuch einer öffentlichen Gemeinde- oder Stadtratssitzung (oder ein Expertengespräch mit kommunalen Mandatsträgern) vor: Formuliere vier gezielte Beobachtungs- bzw. Interviewfragen zu Handlungsspielräumen und Bürgernähe.",
+        "hints": [
+          "Frage nach Haushaltsgrenzen, Beteiligung von Bürgerinnen und Bürgern sowie dem Verhältnis zwischen Ehrenamt und Verwaltung.",
+          "Beziehe auch den Unterschied zwischen eigenen Spielräumen und staatlichen Pflichtaufgaben ein."
+        ],
+        "model": "Erstens: Welche Projekte in der heutigen Tagesordnung sind freiwillige Vorhaben der Gemeinde und wo setzen Bundes- oder Landesgesetze enge Vorgaben? Zweitens: Welche Konflikte zwischen verschiedenen Ortsteilen oder Nutzergruppen mussten im Vorfeld im Ausschuss ausgeglichen werden? Drittens: Wie groß ist der tatsächliche finanzielle Spielraum nach Abzug aller Pflichtausgaben im kommunalen Haushalt? Viertens: Auf welchem Weg erreichen Anregungen von Jugendlichen und Bürgerversammlungen die Beratungen des Rates am wirksamsten?",
+        "criteria": [
+          "Vier präzise, offene Beobachtungs- oder Gesprächsfragen formuliert",
+          "Handlungsspielräume bzw. Haushaltsgrenzen adressiert",
+          "Bürgernähe und Beteiligungswege einbezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum gerade die direkte Erfahrbarkeit von Kommunal- und Landespolitik vor Ort für eine lebendige Demokratie unverzichtbar ist.",
+        "hints": [
+          "Denke an Überschaubarkeit von Problemen, Sichtbarkeit von Kompromissen und Motivation zum eigenen Engagement.",
+          "Vergleiche das unmittelbare Erleben vor Ort mit abstrakten Fernsehdebatten auf Bundesebene."
+        ],
+        "model": "Auf kommunaler und regionaler Ebene wird Demokratie greifbar statt abstrakt: Wer miterlebt, wie ehrenamtliche Gemeinderäte stundenlang über eine sichere Kreuzung, den Erhalt einer Buslinie oder die Finanzierung einer Sporthalle ringen, begreift, dass politische Entscheidungen nicht von einer fernen „Elite“ stammen, sondern aus alltäglichen Zielkonflikten und harter Arbeit entstehen. Diese Nähe baut Politikverdrossenheit ab, macht eigene Beiträge sichtbar wirksam und bildet das Übungsfeld, aus dem demokratisches Engagement in Bayern und Deutschland nachwächst.",
+        "criteria": [
+          "Bedeutung von Bürgernähe und Sichtbarkeit von Konflikten erklärt",
+          "Unterschied zu ferner Bundespolitik nachvollzogen",
+          "Bezug zur Demokratie als erlernbarer Praxis formuliert"
+        ]
+      }
+    }
+  }
+]

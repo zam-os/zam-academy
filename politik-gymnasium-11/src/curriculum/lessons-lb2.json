@@ -1,0 +1,941 @@
+[
+  {
+    "id": "pg11-medienlandschaft-wandel",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Wandel der Medienlandschaft und Mediennutzung",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Großeltern greifen oft zu Tageszeitung oder linearem Fernsehen, Eltern nutzen Nachrichtenseiten im Netz, Jugendliche informieren sich vorwiegend über Kurzvideos und Feeds – wie verändert dieser Medienwandel die politische Öffentlichkeit?",
+    "review": "Wiederholung aus PuG 10 (LB 2): Massenmedien und Filterblasen beeinflussen, welche Themen und Meinungen wir im Alltag wahrnehmen.",
+    "grundwissen": [
+      "Duales Rundfunksystem",
+      "Medienkonvergenz",
+      "Bürgerjournalismus",
+      "Alterskohorten"
+    ],
+    "paragraphs": [
+      "Über Jahrzehnte hinweg prägten gedruckte Tageszeitungen sowie öffentlich-rechtliche Radio- und Fernsehsender die politische Information in Deutschland. Mit dem dualen Rundfunksystem seit den 1980er-Jahren kamen private Fernseh- und Hörfunkanbieter hinzu, die stärker auf Reichweite, Unterhaltung und Werbeeinnahmen angewiesen sind.",
+      "Seit der Verbreitung von Smartphones, Streaming-Diensten und sozialen Netzwerken vollzieht sich ein tiefgreifender Strukturwandel: Viele Verlage erleben eine Krise des klassischen Printjournalismus durch sinkende Auflagen und abwandernde Werbebudgets. Zugleich entstehen digitale Nachrichtenportale, Podcasts, algorithmische Feeds und Formen des Bürgerjournalismus, bei denen Augenzeugen, Bloggerinnen oder lokale Initiativen selbst über Ereignisse berichten.",
+      "Diese Veränderungen wirken direkt auf das Mediennutzungsverhalten verschiedener Alterskohorten: Während ältere Generationen häufiger feste Nachrichtensendungen und Abonnements nutzen, erreichen Informationen jüngere Menschen oft beiläufig über Plattformen, Kurzvideos oder Empfehlungen im Freundeskreis. Ein gemeinsamer medialer Takt – abends dieselben Hauptnachrichten für alle – verliert an Selbstverständlichkeit.",
+      "Eine kleine Befragung von Gleichaltrigen, Eltern und Großeltern im Unterricht macht diesen Wandel unmittelbar sichtbar: Die Nutzung verschiebt sich von redaktionell kuratierten Gesamtpaketen hin zu fragmentierten, stark personalisierten Informationsströmen – was sowohl neue Meinungsvielfalt eröffnet als auch das gemeinsame Streben nach gesicherten Informationen anspruchsvoller macht."
+    ],
+    "takeaway": "Der Übergang von Print und linearem Rundfunk zu digitalen Plattformen, Streaming und Bürgerjournalismus spaltet das Mediennutzungsverhalten zwischen Alterskohorten und erhöht den Anspruch an eigene Quellenprüfung.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-medien",
+      "wiki-pressefreiheit"
+    ],
+    "figures": [
+      "medienWandelKohorten"
+    ],
+    "quiz": {
+      "question": "Was beschreibt der Begriff „Krise des Printjournalismus“ im Zuge der Digitalisierung?",
+      "answer": "Sinkende Auflagen gedruckter Zeitungen und abwandernde Werbeeinnahmen erschweren die Finanzierung professioneller Lokal- und Redaktionsarbeit.",
+      "wrong": [
+        "Ein staatliches Gesetz untersagt Tageszeitungen die Veröffentlichung eigener Online-Portale.",
+        "Gedruckte Zeitungen werden rechtlich aus der Pressefreiheit nach Art. 5 Abs. 1 GG ausgeschlossen."
+      ],
+      "explanation": "Während Leser und Werbekunden ins Netz abwandern, erzielen viele digitale Angebote geringere Erlöse – das gefährdet vor allem kostenintensive Lokal- und Investigativredaktionen."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Entwicklungsschritte der Medienlandschaft ordnen",
+      "instruction": "Bringe vier Stationen des medialen Strukturwandels von der Nachkriegszeit bis heute in eine sachlich stimmige zeitliche Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Dominanz gedruckter Tageszeitungen und des öffentlich-rechtlichen Rundfunks",
+          "target": 0,
+          "feedback": "In den ersten Jahrzehnten der Bundesrepublik prägten Printpresse und öffentlich-rechtlicher Rundfunk die Öffentlichkeit."
+        },
+        {
+          "text": "Einführung des dualen Rundfunksystems mit privaten Fernseh- und Radiosendern",
+          "target": 1,
+          "feedback": "Ab Mitte der 1980er-Jahre traten private Programme neben die öffentlich-rechtlichen Anstalten."
+        },
+        {
+          "text": "Aufstieg digitaler Nachrichtenportale bei gleichzeitigem Auflagenrückgang im Printbereich",
+          "target": 2,
+          "feedback": "Mit dem Breitband-Internet verlagerten sich Nutzung und Anzeigenmärkte zunehmend ins Netz."
+        },
+        {
+          "text": "Mobile Feeds, Streaming-Dienste, Kurzvideo-Plattformen und Bürgerjournalismus per Smartphone",
+          "target": 3,
+          "feedback": "Heute bestimmen algorithmische Plattformen, On-Demand-Formate und schnelle Direktberichte vieler Akteure die Nutzung."
+        }
+      ],
+      "conclusion": "Jede Mediengeneration hat das politische Informationsverhalten verändert – heute stehen mehr Quellen denn je bereit, erfordern aber auch mehr Prüfarbeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche anhand zweier Alterskohorten (z. B. Großeltern und Jugendliche), wie sich Informationsquellen und das Streben nach gesicherten Informationen verändert haben.",
+        "hints": [
+          "Benenne typische Medienformate beider Generationen (z. B. Print/Tagesschau vs. Feeds/Streaming).",
+          "Prüfe jeweils Vor- und Nachteile für Verlässlichkeit und Themenbreite."
+        ],
+        "model": "Ältere Generationen informieren sich häufiger über abonnierte Tageszeitungen und feste Sendetermine im linearen Fernsehen; dabei erhalten sie redaktionell geprüfte Themenpakete, nehmen aber weniger internationale oder sehr junge Perspektiven wahr. Jugendliche nutzen stark digitale Feeds, Podcasts und Kurzvideos auf dem Smartphone, wodurch sie schneller und vielfältiger auf Stimmen weltweit zugreifen, zugleich aber deutlich bewusster prüfen müssen, welche Beiträge von professionellen Redaktionen überprüft wurden und welche bloß Behauptungen verbreiten.",
+        "criteria": [
+          "Zwei Alterskohorten konkret miteinander verglichen",
+          "Veränderung von Medienformaten korrekt beschrieben",
+          "Vor- und Nachteile für gesicherte Information abgewogen"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte Chancen und Risiken des Bürgerjournalismus auf sozialen Plattformen im Vergleich zur klassischen Lokalzeitung.",
+        "hints": [
+          "Überlege, was Augenzeugen schnell sichtbar machen können, wo andere Medien fehlen.",
+          "Prüfe Sorgfaltspflichten wie Gegencheck, Einordnung und dauerhafte Finanzierung."
+        ],
+        "model": "Bürgerjournalismus bietet die Chance, Missstände oder Ereignisse vor Ort – etwa Demonstrationen, Umweltprobleme oder Gemeinderatsthemen – rasch, niedrigschwellig und aus Betroffenenperspektive zu dokumentieren, besonders wo Lokalredaktionen ausdünnen. Risiko bleibt jedoch das Fehlen journalistischer Standards wie des Zwei-Quellen-Prinzips, rechtlicher Prüfung und kontinuierlicher Recherche über lange Verfahren hinweg. Bürgerjournalismus ergänzt professionelle Redaktionen sinnvoll, kann deren systematische Kontrollarbeit aber nicht vollständig ersetzen.",
+        "criteria": [
+          "Mindestens zwei Chancen von Bürgerjournalismus benannt",
+          "Qualitäts- und Kontrollrisiken gegenüber Redaktionen abgegrenzt",
+          "Differenziertes Urteil zur Ergänzungsrolle gefällt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-medien-vierte-gewalt",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Medien als „Vierte Gewalt“ – Kontrolle und Spannungsfelder",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Freie Medien decken Skandale auf und stellen Machtfragen – deshalb heißen sie oft „Vierte Gewalt“. Doch wer kontrolliert eigentlich die Medien, und welche Grenzen zeigt diese Metapher?",
+    "grundwissen": [
+      "Vierte Gewalt",
+      "Pressefreiheit (Art. 5 Abs. 1 GG)",
+      "Investigativer Journalismus",
+      "Deutscher Presserat"
+    ],
+    "paragraphs": [
+      "Neben den drei staatlichen Gewalten – Legislative, Exekutive und Judikative – werden freie Medien häufig als „Vierte Gewalt im Staat“ bezeichnet. Rechtlich geschützt durch die Meinungs-, Informations- und Pressefreiheit nach Art. 5 Abs. 1 GG („Eine Zensur findet nicht statt“), erfüllen sie drei zentrale Aufgaben: umfassende Information, Artikulation verschiedener gesellschaftlicher Meinungen sowie Kritik und Kontrolle gegenüber Politik, Verwaltung und Wirtschaft.",
+      "Besonders deutlich wird die Kontrollfunktion im investigativen Journalismus, etwa wenn Redaktionen geheime Verträge, Umweltskandale oder unzulässige Einflussnahmen durch aufwendige Recherchen ans Licht bringen. Damit Journalismus nicht von Willkür geprägt wird, formuliert der Deutsche Presserat – ein Organ freiwilliger Selbstkontrolle von Verleger- und Journalistenverbänden – im Pressekodex ethische Regeln wie Wahrheitspflicht, Trennung von Redaktion und Werbung sowie Schutz der Persönlichkeitsrechte; bei Verstößen kann er Rügen aussprechen.",
+      "Die Bezeichnung „Vierte Gewalt“ ist jedoch auch kritisch zu hinterfragen: Anders als Abgeordnete oder Regierungen besitzen Journalistinnen, Chefredaktionen und Verlagsleitungen keine demokratische Legitimation durch Wahlen und keine hoheitliche Entscheidungsmacht. Zudem können Medien nicht nur kontrollieren, sondern auch Themen überhitzen oder Personen durch Vorverurteilungen beschädigen.",
+      "Hinzu kommen wirtschaftliche Interessen und Abhängigkeiten: Private Medienunternehmen müssen Gewinne erzielen und hängen oft von Verlegerinteressen, Werbekunden oder Klickzahlen ab, während öffentlich-rechtliche Sender zwar beitragsfinanziert sind, aber in ihren Gremien ebenfalls um Unabhängigkeit von parteipolitischer Einflussnahme ringen müssen."
+    ],
+    "takeaway": "Freie Medien sichern als kritische Kontrollinstanz demokratische Öffentlichkeit, sind aber keine demokratisch gewählte Staatsgewalt und müssen eigene wirtschaftliche Abhängigkeiten und ethische Regeln (Pressekodex) im Blick behalten.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art5",
+      "presserat",
+      "wiki-vierte-gewalt",
+      "wiki-presserat"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 5 Abs. 1 Satz 2–3 Grundgesetz",
+      "quote": "Die Pressefreiheit und die Freiheit der Berichterstattung durch Rundfunk und Film werden gewährleistet. Eine Zensur findet nicht statt.",
+      "attribution": "Grundgesetz für die Bundesrepublik Deutschland"
+    },
+    "figures": [
+      "vierteGewaltSpannung"
+    ],
+    "quiz": {
+      "question": "Worin liegt der wichtigste Kritikpunkt am Begriff „Vierte Gewalt“ für die Medien im Vergleich zu Bundestag und Gerichten?",
+      "answer": "Mediale Entscheidungsträger besitzen weder eine demokratische Wahllegitimation noch hoheitliche Gesetzgebungs- oder Urteilsgewalt.",
+      "wrong": [
+        "Das Grundgesetz unterstellt jede Tageszeitung direkt dem Bundesverfassungsgericht.",
+        "Redaktionen dürfen über parlamentarische Beschlüsse rechtlich mit eigenem Veto abstimmen."
+      ],
+      "explanation": "Medien üben öffentliche Kontrolle durch Information und Kritik aus, handeln aber ohne staatliche Gewalt und ohne Wahlmandat – deshalb braucht es Pluralismus und Presseethik."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kontrollfunktion und Grenzen freier Medien unterscheiden",
+      "instruction": "Ordne vier Situationen rund um Journalismus und Demokratie der passenden Beurteilungskategorie zu.",
+      "categories": [
+        "Demokratische Kontrolle (Vierte Gewalt)",
+        "Berufsethische Selbstkontrolle",
+        "Wirtschaftliches / strukturelles Risiko"
+      ],
+      "entries": [
+        {
+          "text": "Ein Rechercheteam deckt durch Akteneinsicht überhöhte Beraterverträge in einem Ministerium auf",
+          "target": 0,
+          "feedback": "Investigativer Journalismus schafft Transparenz und ermöglicht politische sowie parlamentarische Konsequenzen."
+        },
+        {
+          "text": "Der Deutsche Presserat spricht eine öffentliche Rüge wegen ungeprüfter Verdachtsberichterstattung aus",
+          "target": 1,
+          "feedback": "Freiwillige Selbstkontrolle nach dem Pressekodex schützt Sorgfaltspflicht und Persönlichkeitsrechte ohne staatliche Zensur."
+        },
+        {
+          "text": "Eine Redaktion meidet kritische Berichte über ein großes Unternehmen aus Sorge vor dem Wegfall von Anzeigen",
+          "target": 2,
+          "feedback": "Abhängigkeit von Werbekunden oder Eigentümerinteressen kann unabhängige Kontrolle beeinträchtigen."
+        },
+        {
+          "text": "Überspitzte Klick-Schlagzeilen verdrängen in einer Redaktion komplexe, zeitaufwendige Hintergrundanalysen",
+          "target": 2,
+          "feedback": "Ökonomischer Aufmerksamkeitsdruck begünstigt Zuspitzung statt sorgfältiger Einordnung."
+        }
+      ],
+      "conclusion": "Eine freie Presse funktioniert am besten, wenn viele voneinander unabhängige Redaktionen konkurrieren und journalistische Sorgfalt einhalten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum freie Medien als „Vierte Gewalt“ bezeichnet werden, und nenne zwei strukturelle Herausforderungen für ihre Unabhängigkeit.",
+        "hints": [
+          "Beziehe dich auf Information, Meinungsbildung und Kontrolle gegenüber den drei Staatsgewalten.",
+          "Denke an Finanzierungsdruck, Klickökonomie, Werbekunden oder fehlende Wahllegitimation."
+        ],
+        "model": "Freie Medien heißen „Vierte Gewalt“, weil sie durch Recherche, Information und Kritik Machtmissbrauch in Legislative und Exekutive sichtbar machen und damit eine demokratische Kontrollfunktion erfüllen. Ihre Unabhängigkeit steht jedoch unter Druck: Erstens können private Medien auf Werbekunden, Eigentümer oder hohe Klickzahlen Rücksicht nehmen müssen; zweitens fehlt medialen Entscheidungsträgern eine demokratische Legitimation durch Wahlen, weshalb Pluralismus und eigene Fehlerkontrolle durch den Presserat unverzichtbar sind.",
+        "criteria": [
+          "Kontrollfunktion gegenüber den Staatsgewalten erklärt",
+          "Zwei konkrete Herausforderungen benannt (z. B. Wirtschaftlichkeit, fehlende Legitimation)",
+          "Bezug zu Pressefreiheit bzw. Presserat hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, weshalb in Deutschland der Deutsche Presserat als freiwillige Selbstkontrolle statt einer staatlichen Medienaufsicht für Printinhalte zuständig ist.",
+        "hints": [
+          "Prüfe das Verfassungsgebot aus Art. 5 Abs. 1 GG („Eine Zensur findet nicht statt“).",
+          "Bewerte aber auch, wie stark eine bloße Rüge ohne Geldbuße in der Praxis wirkt."
+        ],
+        "model": "Eine staatliche Behörde, die Zeitungsinhalte laufend genehmigt oder wegen unliebsamer Berichte bestraft, stünde in Gefahr, zur politischen Zensur zu werden und Art. 5 Abs. 1 GG zu verletzen. Die freiwillige Selbstkontrolle durch den Deutschen Presserat schützt die Staatsferne der Presse und verpflichtet Redaktionen dennoch auf gemeinsame Regeln wie Wahrhaftigkeit und Opferschutz. Eine Grenze liegt zwar darin, dass Rügen keine harten Geldstrafen auslösen und manche Boulevard- oder Onlineangebote sich dem Pressekodex entziehen; für die Pressefreiheit überwiegt jedoch der Schutz vor staatlichem Zugriff.",
+        "criteria": [
+          "Schutz vor staatlicher Zensur (Art. 5 GG) nachvollziehbar begründet",
+          "Grenzen und Schwächen freiwilliger Selbstkontrolle benannt",
+          "Abwägendes Werturteil zugunsten der Staatsferne oder Reformideen gezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-politik-inszenierung-medien",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Politikvermittlung, Inszenierung und Infotainment",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Talkshows, kurze Reels, Homestorys und zugespitzte Zitate prägen unseren Blick auf Politikerinnen und Politiker. Wann hilft Zuspitzung der Verständlichkeit – und wann verdrängt Inszenierung die Sache?",
+    "grundwissen": [
+      "Personalisierung",
+      "Infotainment",
+      "Inszenierung",
+      "Pointierung"
+    ],
+    "paragraphs": [
+      "Politische Entscheidungen sind meist komplex, technisch und voller Kompromisse. Medien vermitteln sie an ein breites Publikum – und zugleich inszenieren sich Politikerinnen und Politiker heute aktiv über professionelle Kommunikationsteams und eigene Social-Media-Kanäle. Diese Wechselwirkung bringt Chancen und Gefahren mit sich.",
+      "Zu den Chancen gehört, dass anschauliche Bilder, klare Zuspitzungen und persönliche Einblicke Themen überhaupt erst zugänglich machen: Wer sonst nie eine Bundestagsdrucksache läse, versteht durch eine gut aufbereitete Debatte oder ein kurzes Erklärvideo, wofür eine Person steht, und gewinnt Identifikation und Meinungspluralität.",
+      "Die Kehrseite zeigt sich in Personalisierung, Vereinfachung und Infotainment: Politische Richtungsentscheidungen schrumpfen auf scheinbare Zweikämpfe zwischen Spitzenpersonen; Sachargumente verschwinden hinter Schlagfertigkeit, Skandalen oder inszenierten Einblicken ins Privatleben. Im Labor prüfst du, wie Sendezeit, Konfliktgrad und Personalisierung das Gleichgewicht zwischen Sachgehalt und Show verschieben.",
+      "Um die Darstellung politischer Vorgänge begründet zu beurteilen, hilft ein systematischer Prüfblick: Welche konkrete politische Forderung wird erhoben? Welche Folgen, Kosten oder Gegenpositionen werden im Beitrag ausgeblendet? Und welches Bild soll durch Kameraeinstellung, Schnitt oder Privatkulisse bewusst erzeugt werden?"
+    ],
+    "takeaway": "Mediale Zuspitzung und Selbstdarstellung erhöhen Reichweite und Verständlichkeit, können aber durch Personalisierung und Infotainment komplexe Sachfragen und Kompromisse verdecken.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-medien",
+      "wiki-infotainment"
+    ],
+    "figures": [
+      "politikInszenierungBuehne"
+    ],
+    "lab": "medienInszenierungLab",
+    "kriterien": {
+      "title": "Kriterienkatalog: Mediale Politikdarstellung & Selbstdarstellung prüfen",
+      "steps": [
+        "Sachaussage herausschälen: Welches konkrete Problem, Ziel und Gesetz steht im Kern?",
+        "Gestaltungsmittel benennen: Wie wirken Kameraperspektive, Schnitt, Musik, Kulisse oder Privatbezug?",
+        "Grad der Personalisierung und Pointierung prüfen: Stehen Argumente oder bloße Gegenspieler im Mittelpunkt?",
+        "Auslassungen feststellen: Fehlen Kosten, Zielkonflikte oder Gegenpositionen im kurzen Format?",
+        "Gesamtwirkung abwägen: Fördert das Format demokratische Orientierung oder reines Infotainment?"
+      ]
+    },
+    "quiz": {
+      "question": "Was kennzeichnet „Infotainment“ in der politischen Berichterstattung?",
+      "answer": "Die bewusste Mischung aus politischer Information und Unterhaltungselementen wie Emotionalisierung, Zuspitzung oder Privatisierung.",
+      "wrong": [
+        "Die vollständige und unkommentierte Veröffentlichung jedes Gesetzentwurfs im Bundesgesetzblatt.",
+        "Die gesetzliche Pflicht für alle Parteien, in Wahlkämpfen ausschließlich auf Daten ohne Bilder zu setzen."
+      ],
+      "explanation": "Infotainment verbindet Information und Entertainment: Das kann Neugier wecken, verdrängt aber leicht differenzierte Argumente zugunsten von Unterhaltungswert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chancen und Gefahren medialer Politikvermittlung abgrenzen",
+      "instruction": "Ordne vier typische Elemente politischer Medienauftritte ihrer demokratischen Wirkung zu.",
+      "categories": [
+        "Chance für Orientierung & Teilhabe",
+        "Risiko von Verkürzung & Inszenierung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Abgeordnete erklärt anhand eines Alltagsbeispiels verständlich die Folgen einer Mietrechtsreform",
+          "target": 0,
+          "feedback": "Anschauliche Sprache senkt Einstiegshürden, solange die Sachaussage und Gegenargumente erhalten bleiben."
+        },
+        {
+          "text": "Ein 20-Sekunden-Clip zeigt nur einen wütenden Schlagabtausch ohne Nennung des Gesetzesinhalts",
+          "target": 1,
+          "feedback": "Reine Konfliktzuspitzung erzeugt Aufmerksamkeit, lässt Zuschauer über die Sachfrage aber im Unklaren."
+        },
+        {
+          "text": "Eine Homestory beim Kochen dominiert vor der Wahl die Berichterstattung statt des Wahlprogramms",
+          "target": 1,
+          "feedback": "Inszeniertes Privatleben erzeugt Sympathie oder Ablehnung abseits politischer Kompetenz und Sachprogramme."
+        },
+        {
+          "text": "Verschiedene Formate zeigen kontroverse Standpunkte zu einem Streitfall aus mehreren Perspektiven",
+          "target": 0,
+          "feedback": "Sichtbare Meinungsvielfalt unterstützt eine eigenständige Urteilsbildung."
+        }
+      ],
+      "conclusion": "Wer Inszenierungstechniken kennt, trennt leichter zwischen unterhaltsamer Verpackung und politischer Substanz."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei typische Techniken der politischen Selbstdarstellung im Netz oder Fernsehen und zeige jeweils eine Chance sowie ein Risiko für die Öffentlichkeit.",
+        "hints": [
+          "Denke an Personalisierung / Homestory sowie Pointierung / Kurzclip.",
+          "Beziehe dich auf Verständlichkeit und Identifikation einerseits, Sachverlust andererseits."
+        ],
+        "model": "Erstens schafft Personalisierung – etwa ein direkter Einblick in den Arbeitsalltag oder das Privatleben – Nähe und Vertrauen, sodass Politik nahbarer wirkt; gleichzeitig lenkt sie von Programmen, Fraktionsarbeit und Sachkompetenz ab. Zweitens erleichtert starke Pointierung in kurzen Clips einen schnellen Einstieg in komplexe Debatten, birgt aber die Gefahr, Zielkonflikte auszublenden und Kompromisse als bloße Schwäche darzustellen.",
+        "criteria": [
+          "Zwei konkrete Darstellungs- bzw. Inszenierungstechniken benannt",
+          "Jeweils Chance und Risiko nachvollziehbar abgeleitet",
+          "Bezug zur politischen Willensbildung hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Spitzenkandidat veröffentlicht vor der Landtagswahl fast ausschließlich emotionale Kurzvideos aus dem Alltag statt inhaltlicher Positionen. Bewerte diese Strategie für eine demokratische Wahlentscheidung.",
+        "hints": [
+          "Wäge Reichweite bei politikfernen Wählerinnen und Wählern gegen den Informationsauftrag im Wahlkampf ab.",
+          "Nutze mindestens drei Prüfkriterien für politische Mediendarstellung."
+        ],
+        "model": "Die Strategie kann kurzfristig Reichweite erhöhen und Sympathie bei Menschen wecken, die klassische Wahlprogramme meiden – damit senkt sie zunächst die Schwelle zur Wahrnehmung von Politik. Für eine tragfähige demokratische Wahlentscheidung bleibt sie jedoch problematisch: Ohne überprüfbare Sachaussagen zu Kosten, Gesetzgebungsvorhaben und Gegenpositionen fehlt Wählerinnen und Wählern die Grundlage, Wahlversprechen nach der Wahl zu kontrollieren. Demokratische Willensbildung braucht deshalb über sympathische Bilder hinaus nachprüfbare Inhalte und offenen Vergleich von Programmen.",
+        "criteria": [
+          "Reichweiten- bzw. Sympathievorteil sachlich anerkannt",
+          "Defizit für informierte Wahlentscheidung und Kontrolle begründet",
+          "Klares eigenes Werturteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-digitaler-diskurs-einflussnahme",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Digitaler Diskurs zwischen Wahl-O-Mat, Bots und Manipulation",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Onlinebefragungen und der Wahl-O-Mat erleichtern Orientierung – gleichzeitig verzerren gezielte Falschmeldungen, Social Bots und Hackerangriffe digitale Debatten. Wie wirkt das auf repräsentative Demokratie?",
+    "grundwissen": [
+      "Social Bots",
+      "Desinformation",
+      "Microtargeting",
+      "Repräsentative Demokratie"
+    ],
+    "paragraphs": [
+      "Digitalisierte Öffentlichkeiten eröffnen wertvolle Instrumente für demokratische Orientierung und Rückkopplung: Der Wahl-O-Mat der Bundeszentrale für politische Bildung ermöglicht den schnellen Abgleich eigener Standpunkte mit geprüften Wahlprogrammen; transparente Onlinebefragungen und Konsultationen binden breitere Gruppen in politische Vorhaben ein.",
+      "Gleichzeitig entstehen neue Angriffsflächen für verdeckte Einflussnahme auf den gesellschaftlichen Diskurs. Dazu zählen gezielte Falschmeldungen (Desinformation, die bewusst täuscht – im Unterschied zu unabsichtlicher Fehlinformation), automatisierte Konten (Social Bots), die künstlich große Zustimmung oder Empörung vortäuschen, sowie Hacker-Angriffe und Leaks auf Parteien, Parlamente oder Redaktionen.",
+      "Besonders heikel ist die Wechselwirkung mit Empfehlungsalgorithmen und Microtargeting: Werden politisch zugespitzte Botschaften genau auf Ängste einzelner Nutzergruppen zugeschnitten und von Bot-Netzwerken verstärkt, entsteht ein verzerrtes Bild angeblicher Mehrheitsmeinungen. Im Labor beobachtest du, wie Bot-Verstärkung und fehlende Gegenchecks Polarisierung und Vertrauensverlust antreiben.",
+      "Für die repräsentative Demokratie hat dies ernste Folgen: Wenn Bürgerinnen und Bürger kaum noch unterscheiden können, welche Debatten authentisch sind und welche gesteuert werden, sinkt das Vertrauen in Wahlen, Abgeordnete und in die freiheitliche demokratische Grundordnung insgesamt."
+    ],
+    "takeaway": "Während Instrumente wie der Wahl-O-Mat Orientierung fördern, untergraben gezielte Desinformation, Social Bots und Hackerangriffe das Vertrauen in den öffentlichen Diskurs und die repräsentative Demokratie.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-medien",
+      "wiki-social-bot",
+      "wiki-desinformation"
+    ],
+    "figures": [
+      "diskursEinflussMatrix"
+    ],
+    "lab": "diskursDynamikLab",
+    "quiz": {
+      "question": "Wodurch unterscheidet sich „Desinformation“ politisch und begrifflich von bloßer „Fehlinformation“?",
+      "answer": "Desinformation wird absichtlich erfunden oder verdreht, um Publikum und politische Willensbildung gezielt zu täuschen.",
+      "wrong": [
+        "Desinformation stammt immer aus amtlichen Statistiken und enthält nur veraltete Jahreszahlen.",
+        "Fehlinformation bezeichnet ausschließlich bezahlte Wahlwerbung von zugelassenen Parteien."
+      ],
+      "explanation": "Während Fehlinformation aus Versehen oder mangelnder Sorgfalt entsteht, verfolgt Desinformation ein bewusstes Täuschungs- oder Manipulationsziel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Instrumente der Einflussnahme auf den digitalen Diskurs einordnen",
+      "instruction": "Ordne vier digitale Phänomene zwischen hilfreicher Orientierung und manipulativer Störung ein.",
+      "categories": [
+        "Transparente Orientierung & Teilhabe",
+        "Automatisierte / verdeckte Manipulation",
+        "Sicherheitsangriff auf Infrastruktur"
+      ],
+      "entries": [
+        {
+          "text": "Abgleich der eigenen Position zu 38 Thesen mit autorisierten Parteiaussagen im Wahl-O-Mat",
+          "target": 0,
+          "feedback": "Der Wahl-O-Mat legt Thesen, Parteibegründungen und Methodik transparent offen und unterstützt sachliche Orientierung."
+        },
+        {
+          "text": "Hunderte koordinierte Social-Bot-Konten kommentieren innerhalb von Minuten unter Beiträgen eines Wahlkreises",
+          "target": 1,
+          "feedback": "Automatisierte Fake-Konten täuschen nicht vorhandene Mehrheitsstimmungen vor und verzerren Algorithmen."
+        },
+        {
+          "text": "Ausspähen vertraulicher E-Mails einer Fraktion vor der Wahl durch einen Cyberangriff (Hack-and-Leak)",
+          "target": 2,
+          "feedback": "Hackerangriffe auf politische Akteure verletzen IT-Sicherheit und versuchen Debatten strategisch zu kapern."
+        },
+        {
+          "text": "Offene Onlinebefragung einer Stadtverwaltung zum Ausbau von Radwegen mit dokumentiertem Ergebnis",
+          "target": 0,
+          "feedback": "Transparente Onlinebefragungen stärken Beteiligung, sofern Regeln und Grenzen klar kommuniziert werden."
+        }
+      ],
+      "conclusion": "Digitalisierung an sich ist weder gut noch schlecht: Entscheidend sind Transparenz, Quellensicherheit und Resilienz gegen Manipulation."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle dem Wahl-O-Mat als positivem Digitalwerkzeug zwei Formen schädlicher digitaler Einflussnahme gegenüber und erkläre deren Wirkung auf die Demokratie.",
+        "hints": [
+          "Wähle etwa Social Bots, gezielte Desinformation oder Hackerangriffe.",
+          "Erkläre die Folgen für Vertrauen in Institutionen und das Erkennen echter Mehrheiten."
+        ],
+        "model": "Der Wahl-O-Mat stärkt die Willensbildung, weil er Positionen verschiedener Parteien nachvollziehbar vergleicht und eigene Begründungen sichtbar macht. Demgegenüber täuschen Social Bots in Kommentarspalten eine künstliche Mehrheitsmeinung vor, und gezielte Desinformation verbreitet frei erfundene Skandale gegen politische Gegner oder Institutionen. Beide Mittel gefährden die repräsentative Demokratie, weil Misstrauen gegen Wahlen und Parlamente geschürt wird und eine gemeinsame Faktenbasis für demokratische Kompromisse verloren geht.",
+        "criteria": [
+          "Wirkungsweise des Wahl-O-Mat korrekt erklärt",
+          "Zwei Formen manipulativer Einflussnahme benannt und erklärt",
+          "Auswirkung auf Vertrauen und repräsentative Demokratie nachvollzogen"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, warum Social Bots in politischen Debatten die Meinungsbildung selbst dann verzerren können, wenn einzelne Nutzerinnen und Nutzer keinen einzelnen Beitrag für voll nehmen.",
+        "hints": [
+          "Denke an Empfehlungsalgorithmen (Trending-Listen) und die Illusion einer öffentlichen Mehrheit.",
+          "Berücksichtige auch die Einschüchterung von echten Gesprächsteilnehmenden."
+        ],
+        "model": "Auch wer einen Bot-Kommentar im Einzelfall anzweifelt, unterliegt indirekten Effekten: Erstens bewerten Plattform-Algorithmen schiere Interaktionsmengen als Relevanzsignal und spülen manipulierte Themen häufiger in echte Feeds. Zweitens entsteht ein falscher Eindruck der öffentlichen Stimmung, sodass Menschen mit ruhiger oder gegenteiliger Meinung sich aus Angst vor Shitstorms zurückziehen (Schweigespirale). Dadurch verschiebt sich das sichtbare Meinungsspektrum zulasten echter demokratischer Diskussion.",
+        "criteria": [
+          "Algorithmische Verstärkungseffekte benannt",
+          "Psychologischen Druck bzw. Rückzug echter Stimmen erklärt",
+          "Folgen für die wahrgenommene Mehrheitsmeinung beurteilt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-verschwoerungsmythen-durchschauen",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Verschwörungsmythen durchschauen und einordnen",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Komplexe Krisen wie Pandemien oder wirtschaftliche Umbrüche wecken das Bedürfnis nach einfachen Erklärungen. Woran erkennt man Verschwörungsmythen – und warum bergen sie erhebliche demokratische und menschenrechtliche Gefahren?",
+    "grundwissen": [
+      "Verschwörungsmythos",
+      "Immunisierungsstrategie",
+      "Antisemitismus",
+      "Reichsbürger"
+    ],
+    "paragraphs": [
+      "Ein Verschwörungsmythos behauptet, dass nicht zufällige Entwicklungen, Interessenkonflikte oder politische Fehler für ein Übel verantwortlich sind, sondern eine geheim im Verborgenen agierende Gruppe alles planvoll steuert. Dabei folgt das Denken typischen Grundmustern: Nichts geschieht durch Zufall, alles hängt irgendwie zusammen, und der äußere Schein trügt grundsätzlich.",
+      "Entscheidend ist der Unterschied zu realen, nachweisbaren Absprachen oder Korruptionsfällen: Echte Verschwörungen in Geschichte und Gegenwart lassen sich durch überprüfbare Belege, Widersprüche und öffentliche Beweise nachweisen oder widerlegen. Ein Verschwörungsmythos dagegen immunisiert sich gegen jede Widerlegung – fehlende Beweise gelten als Beleg für die Allmacht der Verschwörer, und wer widerspricht, wird selbst als Teil des Komplotts erklärt.",
+      "Die Gefahrenpotenziale gehen weit über harmlose Spinnerei hinaus: Rassistische, antisemitische und antielitäre Verschwörungsmythen – etwa die strafbare Holocaustleugnung (§ 130 StGB), das rassistische Narrativ eines angeblichen „Bevölkerungsaustauschs“, Verschwörungserzählungen zur Entstehung von Pandemien oder die Verfassungs- und Staatsleugnung durch sogenannte „Reichsbürger“ – liefern Feindbilder, delegitimieren demokratische Institutionen und senken die Hemmschwelle bis hin zu Hassgewalt und Terrorismus.",
+      "Deshalb hilft bei der Prüfung verdächtiger Behauptungen ein klares Frageschema: Wer profitiert vom Feindbild? Lässt die Erzählung überhaupt Gegenbeweise zu? Und welche konkreten, überprüfbaren Primärquellen werden genannt oder gezielt umgangen?"
+    ],
+    "takeaway": "Verschwörungsmythen immunisieren sich gegen Gegenbeweise, liefern Sündenböcke für komplexe Krisen und bedrohen mit rassistischen, antisemitischen oder staatsfeindlichen Feindbildern Demokratie und Menschenwürde.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "stgb-130",
+      "bpb-medien",
+      "wiki-verschwoerungstheorie"
+    ],
+    "figures": [
+      "verschwoerungsMerkmale"
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Behauptungen auf Verschwörungsmerkmale prüfen",
+      "steps": [
+        "Falsifizierbarkeit testen: Könnte die Behauptung durch überprüfbare Fakten überhaupt widerlegt werden, oder wird jeder Gegenbeweis als Teil der „Vertuschung“ abgetan?",
+        "Erklärungslogik prüfen: Werden komplexe Ursachen und Zufälle auf einen einzigen geheimen Plan reduziert?",
+        "Feindbilder und Sündenböcke erkennen: Werden Minderheiten, Religionsgruppen oder „die Eliten“ pauschal als bösartig markiert?",
+        "Belegqualität kontrollieren: Fehlen unabhängige Primärquellen, Gutachten oder seriöse Gegenchecks?"
+      ]
+    },
+    "quiz": {
+      "question": "Woran unterscheidet sich ein Verschwörungsmythos grundsätzlich von einem begründeten Verdacht über reale Machenschaften?",
+      "answer": "Ein Verschwörungsmythos schottet sich gegen jede Widerlegung ab, weil fehlende Beweise selbst als Beweis der Geheimhaltung umgedeutet werden.",
+      "wrong": [
+        "Ein Verschwörungsmythos stützt sich grundsätzlich ausschließlich auf gerichtliche Urteile und Protokolle.",
+        "Echte Aufklärungsrecherchen verzichten bewusst auf überprüfbare Dokumente und Namen."
+      ],
+      "explanation": "Reale Skandale (wie Kartelle oder Korruption) sind belegbar und falsifizierbar; Verschwörungsmythen machen jede Widerlegung unmöglich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wirkmechanismen und Erscheinungsformen von Verschwörungsmythen erkennen",
+      "instruction": "Ordne vier Aussagen aus digitalen Debatten der passenden Analyse-Kategorie zu.",
+      "categories": [
+        "Immunisierung gegen Kritik",
+        "Antidemokratischer / extremistischer Mythos",
+        "Überprüfbare Faktenrecherche"
+      ],
+      "entries": [
+        {
+          "text": "„Dass alle unabhängigen Gerichte das Gegenteil feststellen, beweist nur, dass auch die Justiz gesteuert ist.“",
+          "target": 0,
+          "feedback": "Wer Gegenbeweise automatisch in Beweise der Verschwörung umdeutet, macht seine These unangreifbar und unwissenschaftlich."
+        },
+        {
+          "text": "Sogenannte „Reichsbürger“ behaupten, die Bundesrepublik sei rechtlich nur eine private Firma ohne Gültigkeit",
+          "target": 1,
+          "feedback": "Die Leugnung der Existenz der Bundesrepublik greift das staatliche Gewaltmonopol und die Verfassungsordnung frontal an."
+        },
+        {
+          "text": "Erzählungen über einen angeblichen „Bevölkerungsaustausch“ oder antisemitische Weltkomplotte bei Pandemien",
+          "target": 1,
+          "feedback": "Rassistische und antisemitische Verschwörungsmythen schüren Menschenfeindlichkeit und können Gewalt motivieren."
+        },
+        {
+          "text": "Belegte Offenlegung von Lobbytreffen über ein amtliches Transparenzregister mit konkreten Dokumenten",
+          "target": 2,
+          "feedback": "Überprüfbare Akten und benannte Quellen ermöglichen demokratische Kontrolle – ganz ohne geheimen Weltplan."
+        }
+      ],
+      "conclusion": "Entscheidend für die Abwehr von Verschwörungsmythen ist es, Mechanismen der Immunisierung und gefährliche Feindbilder frühzeitig zu durchschauen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei Strukturmerkmale von Verschwörungsmythen und erkläre anhand des Beispiels „Reichsbürger“ oder Pandemiemythen, wie sie auf die politische Willensbildung einwirken.",
+        "hints": [
+          "Denke an die Annahmen: kein Zufall, alles hängt zusammen, Immunisierung gegen Belege sowie Gut-gegen-Böse-Denken.",
+          "Zeige die Folgen für Kompromissfähigkeit und Vertrauen in den demokratischen Staat."
+        ],
+        "model": "Verschwörungsmythen folgen typischerweise den Mustern „Nichts geschieht zufällig“, „Hinter allem steckt eine geheime Gruppe“ und „Jeder Gegenbeweis bestätigt die Vertuschung“. Im Fall sogenannter „Reichsbürger“ führt die Leugnung der Bundesrepublik dazu, dass Gesetze, Gerichte und demokratische Wahlen grundsätzlich als unrechtmäßig abgelehnt werden. Dadurch verlässt die Willensbildung den Boden überprüfbarer Argumente, und Kompromisse mit Andersdenkenden erscheinen als Verrat.",
+        "criteria": [
+          "Drei Strukturmerkmale präzise benannt",
+          "Wirkung auf ein konkretes Beispiel (Reichsbürger oder Pandemie) angewandt",
+          "Schaden für demokratische Willensbildung erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Verschwörungsmythen im Netz sind bloß harmlose Spinnereien und fallen uneingeschränkt unter die Meinungsfreiheit.“",
+        "hints": [
+          "Prüfe einerseits den Schutz von Meinungsäußerungen auch bei Irrtümern (Art. 5 Abs. 1 GG).",
+          "Benenne andererseits strafbare Grenzen (z. B. Holocaustleugnung und Volksverhetzung nach § 130 StGB) sowie Gefahren von Radikalisierung."
+        ],
+        "model": "Zwar schützt Art. 5 Abs. 1 GG auch unbequeme, überspitzte oder irrtümliche Meinungen, weshalb nicht jede abwegige Behauptung sofort strafbar ist. Dennoch sind Verschwörungsmythen keineswegs harmlos: Sobald sie in rassistische oder antisemitische Hetze, Verleumdung oder Holocaustleugnung umschlagen, greifen die Schranken von Art. 5 Abs. 2 GG und das Strafrecht (§ 130 StGB). Zudem belegen reale Anschläge, wie schnell aus Verschwörungserzählungen etwa zum „Bevölkerungsaustausch“ Gewalt gegen Minderheiten und Amtsträger erwachsen kann.",
+        "criteria": [
+          "Abgrenzung zur geschützten Meinungsfreiheit (Art. 5 Abs. 1 GG) berücksichtigt",
+          "Rechtliche Grenze (§ 130 StGB / Art. 5 Abs. 2 GG) korrekt benannt",
+          "Reales Gefahrenpotenzial begründet beurteilt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-regulierung-desinformation-netz",
+    "lb": 2,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 2 (2-std. · SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Schutz gegen Desinformation und Regulierung im Netz",
+    "period": "LB 2 · Willensbildung im Medienzeitalter",
+    "intro": "Wie lassen sich Hassrede, Volksverhetzung und Desinformationskampagnen auf Plattformen eindämmen, ohne dass private Konzerne oder Behörden aus Vorsicht legitime Meinungen löschen (Overblocking)?",
+    "grundwissen": [
+      "Meinungsfreiheit (Art. 5 Abs. 2 GG)",
+      "Digital Services Act (DSA)",
+      "Overblocking",
+      "Faktencheck"
+    ],
+    "paragraphs": [
+      "Die Meinungsfreiheit nach Art. 5 Abs. 1 GG gehört zu den Fundamenten jeder Demokratie, gilt aber nach Art. 5 Abs. 2 GG nicht grenzenlos: Sie findet ihre Schranken in den allgemeinen Gesetzen, den Vorschriften zum Schutz der Jugend und dem Recht der persönlichen Ehre. Beleidigungen, Bedrohungen, üble Nachrede oder Volksverhetzung (§ 130 StGB) sind daher auch im Internet strafbar.",
+      "Bloße Irrtümer oder falsche politische Wertungen stehen dagegen grundsätzlich nicht unter Strafe – der demokratische Diskurs soll Falschaussagen vor allem durch Widerspruch, Aufklärung und unabhängige Faktenchecks entkräften. Bei systematischer Desinformation großer Plattformen setzt die Europäische Union seit 2023/2024 mit dem Gesetz über digitale Dienste (Digital Services Act, DSA) auf Verfahrens- und Transparenzregeln: Sehr große Plattformen müssen Meldewege für rechtswidrige Inhalte einrichten, algorithmische Empfehlungssysteme erklären, Werbeanzeigen kennzeichnen und systemische Risiken etwa vor Wahlen mindern.",
+      "Regulierung im Netz bewegt sich jedoch in einem sensiblen Zielkonflikt: Wer Plattformen sehr harte Bußgelder androht, wenn strafbare Inhalte nicht binnen kurzer Frist gelöscht werden, riskiert das sogenannte Overblocking – private Konzerne löschen im Zweifel lieber zu viel als zu wenig, wodurch auch scharfe, aber zulässige Satire oder Kritik verschwindet.",
+      "Gleichzeitig bleiben grenzüberschreitende Server, verschlüsselte Messengerdienste und schnelle Reaktionszeiten Herausforderungen für die Rechtsdurchsetzung. Im Labor wägst du zwischen Löschpflicht, Transparenzregeln und Meinungsfreiheit ab."
+    ],
+    "takeaway": "Regulierung gegen Desinformation und Hass im Netz schützt Persönlichkeitsrechte und Demokratie über Strafrecht und Plattformregeln (DSA), muss aber Overblocking verhindern und Raum für freie Kritik bewahren.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "gg-art5",
+      "stgb-130",
+      "eu-dsa",
+      "wiki-dsa"
+    ],
+    "figures": [
+      "netzRegulierungWaage"
+    ],
+    "lab": "netzRegulierungLab",
+    "quiz": {
+      "question": "Was beschreibt das Risiko des „Overblocking“ bei der Plattformregulierung im Internet?",
+      "answer": "Plattformbetreiber löschen aus Angst vor hohen Strafen vorsorglich auch rechtmäßige, aber scharfe Meinungsäußerungen oder Satire.",
+      "wrong": [
+        "Gerichte sperren sämtliche Internetanschlüsse eines Bundeslandes für jeweils zwölf Monate.",
+        "Nutzerinnen und Nutzer erhalten zu viele unterschiedliche Faktenchecks unter einem einzigen Beitrag."
+      ],
+      "explanation": "Wenn private Konzerne unter Haftungsdruck über Rechtmäßigkeit entscheiden müssen, wählen sie aus Vorsicht oft die Löschung auch legaler Beiträge."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Maßnahmen gegen Desinformation und Hassrede einordnen",
+      "instruction": "Ordne vier Instrumente im digitalen Netz dem passenden Regulierungsansatz und seinem Zweck zu.",
+      "categories": [
+        "Strafrechtliche Grenze (Art. 5 Abs. 2 GG)",
+        "Plattformpflicht & Transparenz (DSA)",
+        "Gesellschaftliche Medienkompetenz"
+      ],
+      "entries": [
+        {
+          "text": "Verfolgung von Volksverhetzung (§ 130 StGB) und Morddrohungen durch Staatsanwaltschaften und Gerichte",
+          "target": 0,
+          "feedback": "Strafbare Hasskriminalität verletzt Grundrechte anderer und wird durch rechtsstaatliche Gerichte geahndet."
+        },
+        {
+          "text": "Pflicht für sehr große Plattformen, politische Werbung und Bots zu kennzeichnen sowie Beschwerdewege anzubieten",
+          "target": 1,
+          "feedback": "Der Digital Services Act regelt Sorgfalts- und Transparenzpflichten der Plattformen, statt Wahrheitsbehörden einzusetzen."
+        },
+        {
+          "text": "Unabhängige Faktenchecks und schulische Quellenkritik zu nicht strafbaren Falschbehauptungen",
+          "target": 2,
+          "feedback": "Wo bloße Irrtümer oder einseitige Behauptungen vorliegen, sind Aufklärung und Bildung wirksamer als Löschbefehle."
+        },
+        {
+          "text": "Unabhängige Überprüfung von Löschbeschwerden gegen zu Unrecht gesperrte Beiträge",
+          "target": 1,
+          "feedback": "Einspruchs- und Streitbeilegungsverfahren sollen Overblocking durch private Konzerne korrigieren."
+        }
+      ],
+      "conclusion": "Gute Netzregulierung kombiniert klare Strafgesetze gegen Hass, transparente Plattformregeln und eine kritische Öffentlichkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand von Art. 5 Abs. 2 GG und dem Digital Services Act (DSA), warum der Staat im Netz gegen Hassrede und Desinformation vorgehen darf, aber nicht jede falsche Aussage verbieten kann.",
+        "hints": [
+          "Nenne die drei Schranken aus Art. 5 Abs. 2 GG.",
+          "Unterscheide strafbare Rechtsverletzungen (z. B. Beleidigung, Volksverhetzung) von bloßen politischen Irrtümern und erkläre den Transparenzansatz des DSA."
+        ],
+        "model": "Art. 5 Abs. 2 GG erlaubt Schranken der Meinungsfreiheit durch allgemeine Gesetze, Jugendschutz und persönliche Ehre – deshalb dürfen etwa Volksverhetzung (§ 130 StGB) oder Bedrohungen verfolgt werden. Eine bloße falsche politische Meinung oder Behauptung bleibt jedoch oft rechtlich erlaubt, weil sonst ein staatliches Wahrheitsmonopol drohte. Der EU-Digital-Services-Act verpflichtet große Plattformen daher vor allem zu klaren Meldewegen, algorithmischer Transparenz und Einspruchsmöglichkeiten statt zu staatlicher Vorzensur.",
+        "criteria": [
+          "Schranken aus Art. 5 Abs. 2 GG richtig benannt",
+          "Unterschied zwischen strafbaren Inhalten und erlaubter falscher Meinung geklärt",
+          "Ansatz des DSA zutreffend beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Nimm begründet Stellung zum Vorschlag: „Eine staatliche Behörde sollte künftig alle Falschmeldungen in sozialen Netzwerken vor der Veröffentlichung prüfen und freigeben.“",
+        "hints": [
+          "Prüfe das Verbot der Vorzensur in Art. 5 Abs. 1 Satz 3 GG.",
+          "Bewerte praktische Umsetzbarkeit und das Risiko politischen Missbrauchs."
+        ],
+        "model": "Der Vorschlag ist aus verfassungsrechtlicher und demokratischer Sicht abzulehnen. Erstens untersagt Art. 5 Abs. 1 Satz 3 GG ausdrücklich jede staatliche Vorzensur; eine Prüfbehörde vor Veröffentlichung würde die freie öffentliche Debatte ersticken. Zweitens müsste eine solche Behörde in umstrittenen Fragen festlegen, was als wahr gilt – bei einem Machtwechsel könnte dieses Instrument zur Unterdrückung von Opposition genutzt werden. Sinnvoller sind Gerichtsentscheidungen bei konkreten Rechtsverstößen, Transparenzpflichten nach dem DSA und starke freie Medien samt Faktenchecks.",
+        "criteria": [
+          "Verbot der Vorzensur nach Art. 5 Abs. 1 GG klar angewandt",
+          "Missbrauchsrisiko einer staatlichen Wahrheitsinstanz begründet",
+          "Alternativen zur Bekämpfung von Desinformation benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-medien-staatsformen-vergleich",
+    "lb": 2,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 2 (SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Rolle der Medien in Demokratie und Diktatur im Vergleich (SWG)",
+    "period": "LB 2 · SWG-Vertiefung · Staatsformenvergleich",
+    "intro": "Wie unverzichtbar freie Medien für Demokratie sind, zeigt sich im Vergleich mit autoritären und totalitären Systemen: Wo kritischer Journalismus verschwindet, verliert auch Machtkontrolle ihre Stimme.",
+    "grundwissen": [
+      "Pressefreiheit",
+      "Staatszensur",
+      "Gleichschaltung",
+      "Staatsformenvergleich"
+    ],
+    "paragraphs": [
+      "Im demokratischen Verfassungsstaat garantieren Verfassungsrecht und Pluralismus die Unabhängigkeit der Medien. Bürgerinnen und Bürger können sich aus in- und ausländischen Quellen frei informieren (Informationsfreiheit), Regierungen kritisieren lassen und Missstände öffentlich machen, ohne staatliche Verfolgung zu fürchten. Medien sind dort eigenständige Beobachter der Macht – gerade deshalb dürfen auch unbequeme Stimmen senden und drucken.",
+      "In autoritären Systemen dagegen werden formell oft noch verschiedene Medien geduldet, kritischer Journalismus aber systematisch eingeengt: Lizenzen werden entzogen, kritische Portale im Netz blockiert, Redaktionen durch vage Strafgesetze gegen „Fake News“ oder „Extremismus“ eingeschüchtert und staatsnahe Eigentümer übernehmen Verlage und Sender.",
+      "In totalitären Diktaturen folgt die vollständige Gleichschaltung: Medien werden zum Propagandainstrument der Staatspartei oder des Herrschers umgebaut; eine unabhängige Öffentlichkeit existiert nicht mehr. Staatliche Zensur steuert nicht nur, was gesagt werden darf, sondern gibt Themen, Feindbilder und Erfolgsmeldungen direkt vor.",
+      "Dieser Vergleich verdeutlicht, weshalb Einschränkungen der Pressefreiheit stets ein Frühwarnsignal für demokratischen Rückbau sind: Ohne geschützte Redaktionen fehlen Opposition und Bevölkerung die verlässlichen Informationen für freie Wahlen und wirksame Kontrolle."
+    ],
+    "takeaway": "Freie und vielfältige Medien trennen Demokratie von Zensur und Gleichschaltung in autoritären und totalitären Staaten – Angriffe auf die Pressefreiheit gefährden jede demokratische Kontrolle.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art5",
+      "bpb-medien",
+      "wiki-pressefreiheit"
+    ],
+    "figures": [
+      "medienStaatsformenVergleich"
+    ],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich die Medienkontrolle in einem autoritären System typischerweise von offenen demokratischen Gesellschaften?",
+      "answer": "Kritische Medien werden durch Lizenzentzug, Netzsperren, Einschüchterung und wirtschaftliche Kontrolle verdrängt, während staatsnahe Angebote dominieren.",
+      "wrong": [
+        "Jede Redaktion erhält vom Verfassungsgericht automatisch Anspruch auf Schutz vor wirtschaftlichem Wettbewerb.",
+        "Bürgerinnen und Bürger dürfen über den Presserat selbst die Chefredaktion des Staatsfunks wählen."
+      ],
+      "explanation": "Während Demokratien unabhängige Kritik schützen, nutzen autoritäre Staaten rechtliche, finanzielle und digitale Hebel, um unabhängige Berichterstattung auszuhungern."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale von Medienordnung nach Staatsform unterscheiden",
+      "instruction": "Ordne vier reale Erscheinungsformen der Medienpraxis der passenden Staatsform zu.",
+      "categories": [
+        "Demokratischer Verfassungsstaat",
+        "Autoritäres System",
+        "Totalitäre Diktatur"
+      ],
+      "entries": [
+        {
+          "text": "Unabhängige Redaktionen decken Korruption in der Regierung auf, ohne um ihre Zulassung zu fürchten",
+          "target": 0,
+          "feedback": "Staatsferne und Zensurverbot nach Art. 5 GG schützen regierungskritische Berichterstattung."
+        },
+        {
+          "text": "Einzelne Nischenblogs existieren noch, aber unabhängige Fernsehsender und Portale werden per Gesetz wegen „Verleumdung des Staates“ gesperrt",
+          "target": 1,
+          "feedback": "Autoritäre Regime lassen oft Resträume, schalten aber reichweitenstarke Kritik systematisch aus."
+        },
+        {
+          "text": "Ein zentrales Propagandaministerium gibt allen Zeitungen, Sendern und Schulen einheitliche Sprachregelungen vor",
+          "target": 2,
+          "feedback": "Vollständige Gleichschaltung und weltanschauliche Durchdringung prägen totalitäre Diktaturen."
+        },
+        {
+          "text": "Öffentlich-rechtliche und private Medien konkurrieren unter Aufsicht unabhängiger Gerichte miteinander",
+          "target": 0,
+          "feedback": "Außen- und Binnenpluralismus sichern in Demokratien breite Perspektiven."
+        }
+      ],
+      "conclusion": "Der Zustand freier Medien zeigt wie ein Seismograf, wie stabil Freiheit und Gewaltenteilung in einem Staat sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche anhand der Kriterien Eigentumsstruktur, Kritikrecht und Informationszugang die Rolle der Medien in einer Demokratie und einem autoritären System.",
+        "hints": [
+          "Stelle staatsferne Vielfalt (Demokratie) der Konzentration durch staatsnahe Eigentümer (autoritär) gegenüber.",
+          "Erkläre die Folgen für Wahlen und öffentliche Kontrolle."
+        ],
+        "model": "In einer Demokratie besteht ein vielfältiger Markt aus privaten Verlagen, öffentlich-rechtlichen Anstalten und digitalen Angeboten; Redaktionen dürfen Regierung und Parteien scharf kritisieren, und Bürgerinnen und Bürger greifen frei auf unterschiedliche Quellen zu. In autoritären Staaten werden zentrale Sender und Verlage oft in regierungsnahe Hände gebracht, kritische Reporter mit Klagen oder Haft bedroht und unliebsame Webseiten blockiert. Dadurch verlieren Wählerinnen und Wähler die Möglichkeit, informierte Alternativen kennenzulernen.",
+        "criteria": [
+          "Alle drei vorgegebenen Vergleichskriterien bearbeitet",
+          "Demokratische und autoritäre Medienpraxis sauber getrennt",
+          "Folgen für politische Willensbildung benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, warum selbst in formal demokratischen Staaten schon schleichende Einschränkungen für Journalistinnen und Journalisten (etwa Auskunftsverweigerung oder politischer Druck auf Sender) als Gefährdung der Gewaltenteilung gelten.",
+        "hints": [
+          "Stelle die Verbindung zwischen Pressefreiheit und demokratischer Kontrolle her.",
+          "Erkläre, was Gerichten und Parlament ohne kritische Öffentlichkeit fehlt."
+        ],
+        "model": "Gewaltenteilung wirkt nur dann lebendig, wenn Machtausübung öffentlich sichtbar bleibt und Bürgerinnen und Bürger Fehler zwischen Wahlen bewerten können. Werden Auskunftsrechte von Redaktionen beschnitten, Reporter bedroht oder Gremien von Sendern einseitig parteipolitisch besetzt, entsteht Selbstzensur schon vor offenen Verboten. Damit schwächt jeder Druck auf freie Medien zugleich die Kontrolle von Regierung und Verwaltung durch Wähler und Parlament.",
+        "criteria": [
+          "Zusammenhang zwischen Öffentlichkeit, Presse und Gewaltenteilung erklärt",
+          "Wirkung schleichender Einschränkungen (Selbstzensur) beschrieben",
+          "Klare Bewertung für demokratische Stabilität gezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-digitale-teilhabe-inklusion",
+    "lb": 2,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 2 (SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Chancen digitaler Teilhabe und barrierefreier Diskurs (SWG)",
+    "period": "LB 2 · SWG-Vertiefung · Digitale Teilhabe",
+    "intro": "Digitale Medien bergen nicht nur Risiken: Parteien binden ihre Mitglieder per Online-Abstimmung ein, und barrierefreie Formate erschließen politische Debatten für Menschen mit Lese-, Hör- oder Sehbeeinträchtigung.",
+    "grundwissen": [
+      "Digitale Teilhabe",
+      "Innerparteiliche Demokratie",
+      "Barrierefreiheit",
+      "Inklusion"
+    ],
+    "paragraphs": [
+      "Digitale Kommunikation eröffnet neue Wege der positiven politischen Teilhabe. Während klassische Parteitage, Verbändeversammlungen oder Bürgerforen oft hohe zeitliche und räumliche Hürden setzen – etwa durch weite Anfahrtswege, späte Sitzungen oder fehlende Kinderbetreuung –, ermöglichen digitale Plattformen, Videokonferenzen und geschützte Online-Abstimmungen eine breitere Mitwirkung.",
+      "So können politische Parteien, Gewerkschaften oder Jugendverbände alle Mitglieder direkt an Programmdiskussionen, Antragsberatungen oder Basisbefragungen beteiligen, statt Entscheidungen allein einem engen Kreis von Delegierten zu überlassen. Auch für berufstätige Eltern, Schülerinnen und Schüler sowie Menschen auf dem Land sinken die Teilnahmehürden spürbar.",
+      "Ein oft unterschätzter demokratischer Gewinn liegt in der Inklusion von Menschen mit Beeinträchtigungen: Durch Screenreader-taugliche Websites, Alt-Texte für Grafiken, Untertitel, Audiodeskription, Übersetzungen in Deutsche Gebärdensprache sowie Angebote in Leichter Sprache erhalten Menschen mit Seh-, Hör- oder Lesebeeinträchtigung eigenständigen Zugang zu Gesetzesentwürfen, Wahlprogrammen und Debatten.",
+      "Damit digitale Teilhabe ihr Versprechen einlöst, braucht sie allerdings faire Rahmenbedingungen: verlässlichen Datenschutz, überprüfbare Abstimmungsverfahren, respektvolle Moderation gegen Ausgrenzung und analoge Alternativen für alle, die über keinen digitalen Zugang verfügen."
+    ],
+    "takeaway": "Digitale Werkzeuge und konsequente Barrierefreiheit erweitern demokratische Teilhabe für alle Mitglieder von Organisationen sowie für Menschen mit Lese-, Hör- oder Sehbeeinträchtigung.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-medien",
+      "gg-art3",
+      "antidiskriminierung"
+    ],
+    "figures": [
+      "digitaleTeilhabeChancen"
+    ],
+    "quiz": {
+      "question": "Welchen besonderen demokratischen Vorteil bieten barrierefreie digitale Angebote wie Leichte Sprache, Untertitel und Screenreader-Unterstützung?",
+      "answer": "Sie ermöglichen Menschen mit Lese-, Hör- oder Sehbeeinträchtigung eine eigenständige Information und Mitwirkung am politischen Diskurs.",
+      "wrong": [
+        "Sie ersparen Parteien und Behörden künftig jede Pflicht zur Veröffentlichung von Wahlprogrammen.",
+        "Sie ersetzen alle persönlichen Wahlkabinen automatisch durch verpflichtende Abstimmungen über Social Media."
+      ],
+      "explanation": "Barrierefreie Zugänge bauen kommunikative Hürden ab und stärken die gleichberechtigte politische Teilhabe nach Art. 3 Abs. 3 GG."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Instrumente positiver digitaler Teilhabe gezielt zuordnen",
+      "instruction": "Ordne vier digitale Praxisbeispiele dem jeweiligen Teilhabegewinn zu.",
+      "categories": [
+        "Mitgliedereinbindung in Parteien/Verbänden",
+        "Barrierefreiheit & Inklusion",
+        "Räumliche & zeitliche Entlastung"
+      ],
+      "entries": [
+        {
+          "text": "Alle Mitglieder einer Jugendorganisation stimmen digital über Änderungsanträge zum Leitantrag ab",
+          "target": 0,
+          "feedback": "Online-Mitgliederentscheide stärken basisnahe Mitwirkung über einzelne Delegierte hinaus."
+        },
+        {
+          "text": "Wahlprogramme und Haushaltsbeschlüsse stehen zusätzlich als Audiodatei, in Gebärdensprache und in Leichter Sprache bereit",
+          "target": 1,
+          "feedback": "Verschiedene Zugangsformate beziehen Menschen mit Seh-, Hör- und Lesebeeinträchtigung gleichberechtigt ein."
+        },
+        {
+          "text": "Hybride Gemeinderats-Livestreams mit Untertitelung erlauben Schichtarbeitenden und Hörgeschädigten das Mitverfolgen",
+          "target": 2,
+          "feedback": "Digitale Übertragung überbrückt Zeit- und Wegehürden und verbindet räumliche Flexibilität mit Barriereabbau."
+        },
+        {
+          "text": "Eine Online-Plattform mit kontrastreichen Grafiken und Alternativtexten macht Bürgerumfragen per Sprachausgabe bedienbar",
+          "target": 1,
+          "feedback": "Technisch saubere Barrierefreiheit (Screenreader-Tauglichkeit) verhindert digitalen Ausschluss blinder oder sehbehinderter Menschen."
+        }
+      ],
+      "conclusion": "Digitale Teilhabe gewinnt demokratische Qualität dort, wo sie Zugangsbarrieren abbaut und Mitsprache fairer verteilt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei konkrete Beispiele dafür, wie digitale Formate erstens Mitglieder von Parteien oder Vereinen besser einbinden und zweitens Menschen mit Beeinträchtigungen den Zugang zum politischen Diskurs erleichtern.",
+        "hints": [
+          "Wähle je ein Beispiel für organisatorische Mitwirkung (z. B. Mitgliederbefragung) und eines für Barrierefreiheit (z. B. Gebärdensprache, Untertitel, Leichte Sprache, Screenreader).",
+          "Benenne jeweils die vorher bestehende Hürde."
+        ],
+        "model": "Erstens ermöglichen geschützte Online-Mitgliederforen und digitale Basisabstimmungen es allen Mitgliedern einer Partei oder Gewerkschaft, trotz Berufstätigkeit oder langer Anfahrt unmittelbar über Programmtexte mitzuentscheiden. Zweitens eröffnen Wahlprogramme in Leichter Sprache, Livestreams mit Untertiteln und Gebärdensprache sowie screenreader-fähige Abstimmungsseiten Menschen mit Lese-, Hör- oder Sehbeeinträchtigung einen selbstständigen Zugang zur politischen Meinungsbildung.",
+        "criteria": [
+          "Konkretes Beispiel für Mitgliederpartizipation genannt",
+          "Konkretes Beispiel für Barrierefreiheit benannt",
+          "Vorherige Hürde und demokratischen Gewinn erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Prüfe, warum rein digitale Parteitage oder Bürgerbeteiligungen trotz vieler Vorteile niemals das einzige Verfahren sein sollten, sondern hybride oder ergänzende analoge Wege brauchen.",
+        "hints": [
+          "Denke an digitale Kluft (Ältere, geringere Ausstattung), Datenschutz/Wahlgeheimnis und Gesprächskultur.",
+          "Entwickle einen ausgewogenen Vorschlag für gute Beteiligung."
+        ],
+        "model": "Rein digitale Verfahren können Menschen ohne schnelles Internet, ohne aktuelle Endgeräte oder ohne digitale Übung ausschließen und so eine neue Ungleichheit schaffen. Zudem ist für verbindliche Personal- und Programmwahlen das Wahlgeheimnis sowie der direkte persönliche Austausch vor Ort – in dem Zwischentöne und Kompromisse leichter entstehen – digital nur schwer vollständig abzubilden. Deshalb sind hybride Formate ideal, die digitale und barrierefreie Mitwirkung mit analogen Treffen und Brief- oder Präsenzabstimmungen kombinieren.",
+        "criteria": [
+          "Risiko der digitalen Kluft und des Ausschlusses berücksichtigt",
+          "Bedeutung von persönlichem Austausch bzw. Geheimhaltungsregeln erkannt",
+          "Ausgewogenes Plädoyer für hybride Beteiligung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-medienskepsis-pressefreiheit",
+    "lb": 2,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 2 (SWG 3-std.): Politische Willensbildung im Medienzeitalter reflektieren",
+    "title": "Medienskepsis, „Lügenpresse“-Vorwürfe und Pressefreiheit (SWG)",
+    "period": "LB 2 · SWG-Vertiefung · Medienskepsis",
+    "intro": "Kritik an Medien gehört zur Demokratie – pauschale Kampfbegriffe wie „Lügenpresse“ oder „System-Medien“ greifen jedoch die Pressefreiheit selbst an. Woher kommt Medienskepsis, und wie stärkt man Vertrauen?",
+    "grundwissen": [
+      "Medienskepsis",
+      "„Lügenpresse“ / „System-Medien“",
+      "Pressefreiheit (Art. 5 GG)",
+      "Medienkritik"
+    ],
+    "paragraphs": [
+      "Zwischen sachlicher Medienkritik und pauschaler Medienfeindlichkeit verläuft eine entscheidende Grenze. Demokratische Medienkritik benennt konkrete Fehler, einseitige Kommentare, mangelnde Themenvielfalt oder wirtschaftliche Verflechtungen und fordert Korrekturen nach journalistischen Standards. Begriffe wie „Lügenpresse“ oder „System-Medien“ dagegen unterstellen allen etablierten Redaktionen pauschal, sie würden im Auftrag von Regierung oder Eliten absichtlich täuschen.",
+      "Die Ursachen für wachsenden Glaubwürdigkeitsverlust und Medienskepsis sind vielfältig: Einerseits tragen eigene Defizite mancher Medien dazu bei – etwa vorschnelle Meldungen im Eilmeldungswettbewerb, mangelnde Korrekturkultur, spürbare Lebensweltferne mancher Redaktionen oder zu wenig Transparenz zwischen Nachricht und Kommentar.",
+      "Andererseits wird Skepsis gezielt geschürt: Extremistische und populistische Akteure sowie autoritäre Auslandspropaganda greifen freie Redaktionen systematisch an, um eigene Gegenmedien oder Telegram-Kanäle ohne redaktionelle Kontrolle als einzig verlässliche Quelle aufzubauen. Hinzu kommt das Phänomen der Bestätigungsverzerrung: Berichte, die der eigenen Haltung widersprechen, werden leichter als „manipuliert“ abgetan.",
+      "Wird pauschales Misstrauen zur Massenbewegung, bedroht es das Grundrecht auf Meinungs- und Pressefreiheit nach Art. 5 GG ganz konkret: Journalistinnen und Journalisten werden auf Demonstrationen bedroht, ziehen sich aus gefährlicher Lokalberichterstattung zurück, und die Gesellschaft verliert eine gemeinsame Faktenbasis."
+    ],
+    "takeaway": "Während sachliche Medienkritik Journalismus verbessert, greifen pauschale Schlagworte wie „Lügenpresse“ und „System-Medien“ die Glaubwürdigkeit freier Information an und gefährden damit Art. 5 GG.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "gg-art5",
+      "presserat",
+      "bpb-medien",
+      "wiki-pressefreiheit"
+    ],
+    "figures": [
+      "medienskepsisBedrohung"
+    ],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich konstruktive Medienkritik von pauschalen Kampfbegriffen wie „Lügenpresse“?",
+      "answer": "Medienkritik belegt konkrete Fehler oder Einseitigkeiten und verlangt Sorgfalt, während „Lügenpresse“ alle freien Redaktionen pauschal absichtlicher Täuschung bezichtigt.",
+      "wrong": [
+        "Medienkritik fordert stets das Verbot privater Zeitungen zugunsten einer einzigen Regierungszeitung.",
+        "Der Begriff „Lügenpresse“ bezeichnet ausschließlich freiwillige Rügen des Deutschen Presserats."
+      ],
+      "explanation": "Konstruktive Kritik verbessert journalistische Standards; pauschale Delegitimierung zerstört Vertrauen in jede unabhängige Prüfung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Konstruktive Kritik, Ursachen von Skepsis und Bedrohung trennen",
+      "instruction": "Ordne vier Aussagen oder Befunde der passenden Kategorie zu.",
+      "categories": [
+        "Sachliche Medienkritik",
+        "Ursache für Vertrauensverlust",
+        "Bedrohung der Pressefreiheit"
+      ],
+      "entries": [
+        {
+          "text": "Leserinnen rügen, dass in einem Talkshow-Bericht Kommentar und Faktenmeldung unzureichend getrennt wurden",
+          "target": 0,
+          "feedback": "Konkrete Hinweise auf journalistische Sorgfaltsregeln helfen Redaktionen, besser zu werden."
+        },
+        {
+          "text": "Unkorrigierte Eilmeldungen unter Zeitdruck ohne offene Fehlertransparenz im Anschluss",
+          "target": 1,
+          "feedback": "Fehlende Sorgfalt und fehlende sichtbare Korrekturen untergraben Glaubwürdigkeit von innen."
+        },
+        {
+          "text": "Kamerateams werden auf Versammlungen tätlich angegriffen und als „System-Medien“ beschimpft",
+          "target": 2,
+          "feedback": "Einschüchterung und Gewalt verletzen die praktische Pressefreiheit vor Ort."
+        },
+        {
+          "text": "Menschen erleben ihren ländlichen Alltag oder Berufszweig in Großstadtredaktionen zu selten abgebildet",
+          "target": 1,
+          "feedback": "Regionale und soziale Blindstellen führen dazu, dass sich Teile des Publikums entfremdet fühlen."
+        }
+      ],
+      "conclusion": "Glaubwürdigkeit wächst durch transparente Redaktionen, Schutz vor Einschüchterung und faire, belegte Kritik."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre mögliche interne und externe Ursachen für Medienskepsis in Teilen der Gesellschaft und grenze sachliche Medienkritik von pauschalen Begriffen wie „Lügenpresse“ ab.",
+        "hints": [
+          "Nenne interne Faktoren (z. B. Zeitdruck, geringe Vielfalt in Redaktionen, fehlende Fehlerkultur) und externe Faktoren (z. B. gezielte Kampagnen, Filterblasen).",
+          "Zeige den Unterschied in Begründung und Zielsetzung beider Kritikformen."
+        ],
+        "model": "Medienskepsis entsteht sowohl durch eigene Schwächen im Medienbetrieb – etwa ungenaue Eilmeldungen, verdeckte Kommentierung oder fehlende Alltagsperspektiven aus bestimmten Regionen – als auch durch äußere Kampagnen von Gruppen, die gezielt Misstrauen säen, um eigene ungeprüfte Kanäle durchzusetzen. Während sachliche Medienkritik einzelne Fehler anhand überprüfbarer Fakten benennt und Korrekturen einfordert, unterstellt der Kampfbegriff „Lügenpresse“ pauschal eine gesteuerte Verschwörung aller Redaktionen und lehnt jede Richtigstellung ab.",
+        "criteria": [
+          "Interne und externe Ursachen von Medienskepsis benannt",
+          "Sachliche Medienkritik von pauschaler Delegitimierung abgegrenzt",
+          "Wirkungsweise von Begriffen wie „Lügenpresse“ erfasst"
+        ]
+      },
+      "2": {
+        "prompt": "Begründe, weshalb der Glaubwürdigkeitsverlust freier Medien das Grundrecht auf Meinungs- und Pressefreiheit nach Art. 5 GG insgesamt bedroht – und nenne zwei Gegenmaßnahmen.",
+        "hints": [
+          "Zeige die Folgen für Reporter vor Ort, Finanzierung von Qualitätsjournalismus und demokratischen Konsens.",
+          "Überlege konkrete Schritte sowohl bei Redaktionen (Transparenz) als auch bei Politik/Gesellschaft (Schutz, Medienbildung)."
+        ],
+        "model": "Wenn immer größere Gruppen freie Medien pauschal für unglaubwürdig halten, verliert die Pressefreiheit ihre gesellschaftliche Schutzdecke: Journalistinnen und Journalisten werden bei Demonstrationen angefeindet und verzichten aus Angst auf Berichte vor Ort, Redaktionen verlieren Abonnements und eine gemeinsame Faktenbasis für demokratische Streitgespräche bricht weg. Dagegen helfen erstens konsequente Quellentransparenz und sichtbare Korrekturspalten in den Redaktionen selbst sowie zweitens konsequenter staatlicher Schutz vor Übergriffen auf Medienschaffende und systematische Medienbildung in der Schule.",
+        "criteria": [
+          "Bedrohungspotenzial für Art. 5 GG und demokratischen Diskurs erklärt",
+          "Praxisfolgen (z. B. Einschüchterung, Selbstzensur, Verlust gemeinsamer Fakten) genannt",
+          "Zwei konkrete Gegenmaßnahmen begründet"
+        ]
+      }
+    }
+  }
+]
