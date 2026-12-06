@@ -127,6 +127,13 @@ describe("Lernpfad", () => {
     expect(nextLesson("v1-schraegbild", "NT")?.id).toBe("w1-zufallsexperiment");
     expect(previousLesson("w1-zufallsexperiment", "T")?.id).toBe("p5-spatprodukt");
     expect(nextLesson("d8-kurvendiskussion", "NT")?.id).toBe("w1-zufallsexperiment");
+    // The last lesson of a Ausbildungsrichtung has no arrow, and the next one skips the other's lessons.
+    expect(nextLesson("d9-parameter", "T")?.id).toBe("v1-schraegbild");
+    expect(previousLesson("v1-schraegbild", "NT")?.id).toBe("d8-kurvendiskussion");
+    expect(nextLesson("v8-loesungsmenge", "T")?.id).toBe("p1-skalarprodukt");
+    expect(nextLesson("p5-spatprodukt", "NT")?.id).toBe("w1-zufallsexperiment");
+    expect(nextLesson("p5-spatprodukt", "T")).toBeUndefined();
+    expect(nextLesson("k3-kombinatorik-wahrscheinlichkeit", "T")).toBeUndefined();
   });
 
   it("maps every Kompetenzerwartung of both Ausbildungsrichtungen to lessons, and every lesson to a competence of each of its Ausbildungsrichtungen", () => {

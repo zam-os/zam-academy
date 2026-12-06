@@ -29,10 +29,26 @@ const PLAIN_SET =
  * HTML fields (explanationHtml, formula.html, prompt, given, formulaHint, steps
  * and the labels of answer fields) may carry entities.
  */
-export const ESCAPED_ENTITY = /&(?:gt|lt|amp|quot|nbsp|#\d+|#x[0-9a-f]+);/i;
+export const ESCAPED_ENTITY = /&(?:[a-zA-Z][a-zA-Z0-9]*|#\d+|#x[0-9a-f]+);/i;
 
-/** A factor in brackets twice, as in "(x (x + 2))": shifted() already returns its brackets. */
-const DOUBLE_FACTOR = /\(\s*[a-zA-Z]\s+\(\s*x\s*[+\-−]/;
+/** The tags the package writes into the HTML fields of a lesson or a task. */
+const HTML_TAGS =
+  "strong|em|span|sub|sup|br|p|li|ul|ol|div|small|code|table|thead|tbody|tr|th|td|dl|dt|dd|h[1-6]|a|img|hr|blockquote|section|article|nav|header|footer|figure|figcaption|mark|kbd|abbr|time";
+/**
+ * A "<" that opens no known tag. A lone "<" shows as text, but "<y" or
+ * "x<y" is swallowed as a tag: the learner reads "x" and loses the rest.
+ */
+const RAW_LT = new RegExp(
+  `<(?![a-zA-Z/!?])|<(?!(?:${HTML_TAGS})\\b)[a-zA-Z]|</(?!(?:${HTML_TAGS})\\b)[a-zA-Z]`,
+  "u",
+);
+
+/**
+ * A factor in brackets twice, as in "(x (x + 2))": shifted() already returns
+ * its brackets. Any variable and no space at all count as well, as in
+ * "(t(t − 3))".
+ */
+const DOUBLE_FACTOR = /\(\s*[a-zA-Z]\s*\(\s*[a-zA-Z]\s*[+\-−]/;
 
 export const plain = (html: string) => html.replace(/<[^>]+>/g, " ");
 
@@ -193,7 +209,7 @@ export function checkTasks(lesson: Lesson): void {
       for (const part of escaped) expect(part, `${where}: HTML entity in an escaped field`).not.toMatch(ESCAPED_ENTITY);
       // prompt, given, formulaHint, steps and the field labels are raw HTML: a "<" that opens no tag is a slip.
       const rawHtml = [task.prompt, ...task.given, ...task.steps, task.formulaHint ?? "", ...task.fields.map((field) => field.label)];
-      for (const part of rawHtml) expect(part, `${where}: a raw "<" in an HTML field`).not.toMatch(/<(?![a-zA-Z/!])/);
+      for (const part of rawHtml) expect(part, `${where}: a raw "<" in an HTML field`).not.toMatch(RAW_LT);
       // Negative numbers carry a real minus sign (−), as fmt() writes them.
       expect(html.replace(/<[^>]+>/g, " "), `${where}: hyphen as minus`).not.toMatch(/(^|[\s(=:|,{±])-\d/);
       for (const field of task.fields) {
