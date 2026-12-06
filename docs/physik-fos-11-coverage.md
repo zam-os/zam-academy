@@ -45,6 +45,8 @@ In Lernbereich 4 der Technik ist die erste Erwartung `implemented` (Messreihen r
 
 **Über den Wortlaut hinaus, klein gehalten.** Die Ausgleichsgerade und die Regressionskurve in Lernbereich 4 der Technik werden an nachgebildeten Messreihen geübt; Tracker ist als Werkzeug verlinkt, nicht eingebettet. Das Versuchsnotizbuch mit sechs Einträgen ist eine Hilfe der App, keine Forderung des Lehrplans.
 
+**Nur Fachoberschule, keine Berufsoberschule.** LehrplanPLUS führt für die Berufsoberschule keine Fachlehrpläne der Jahrgangsstufe 11: In der Gesamtauswahl ist die Jahrgangsstufe 11 den Schularten Gymnasium, Fachoberschule und zwei weiteren zugeordnet, nicht der Berufsoberschule; `bos/11/physik` und `bos/11/physik/t` liefern nur die Startseite. Physik beginnt an der BOS in Jahrgangsstufe 12, und BOS 12 (T) hat sieben Lernbereiche statt vier (gültig ab Schuljahr 2018/19); auch das Wahlpflichtfach „Aspekte der Physik" gibt es nur für 12 und 13. Die Schularten sind deshalb getrennt (eigener PR), das Paket ist auf `school: "fos"` registriert, und die Zelle bindet `school_type: "fos"`.
+
 **Ausbildungsrichtungen.** Die App unterscheidet T und ABU (Auswahl im Lernpfad, Voreinstellung T). In der Zelle trägt jedes Atom je Ausbildungsrichtung eine `lehrplanplus-bayern`-Bindung mit `school_type: "fos"`, `grade: 11`, `track` und `topic_code: "lb<N>"`; `exam_relevant` ist `false`, weil die Jahrgangsstufe 11 nicht Gegenstand der Abschlussprüfung ist.
 
 **Zahlenwerte.** Reibungsbeiwerte, Widerstandsbeiwerte, Messreihen und Preise in den Modellen sind frei gewählte Beispielwerte; die Messreihen sind als nachgebildete Daten gekennzeichnet. Aktuelle Anteile oder Preise nennt das Paket nicht, es verlinkt das Umweltbundesamt.
