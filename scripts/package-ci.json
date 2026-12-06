@@ -16,7 +16,7 @@
   "chemie-gymnasium-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-gymnasium-9": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-gymnasium-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"], "cellInputs": ["chemie-gymnasium-8/cell.json", "chemie-gymnasium-9/cell.json"]},
-  "chemie-gymnasium-11": {"appChecks": ["verify-release"], "cellChecks": ["verify-legacy-snapshots"]},
+  "chemie-gymnasium-11": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-10": {"cellChecks": ["validate-migration"]},
   "chemie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-9": {"cellChecks": ["validate-migration"]},

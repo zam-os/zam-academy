@@ -58,28 +58,29 @@ describe("Published cell contract", () => {
     }
   });
 
-  it("keeps the legacy mapping a proposal until Thomas approves it", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("transfers exactly the one approved history and keeps the other seven active", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-06");
+    expect(mapping.source).toContain("Ja, freigeben");
     expect(mapping.rows).toHaveLength(8);
     expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(mapping.rows.length);
 
     for (const row of mapping.rows) {
       expect(row.reason.length).toBeGreaterThan(30);
-      if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+      if (row.category === "A") {
+        expect(row.action).toBe("replace");
         expect(cards.filter((card) => card.slug === row.academy_slug)).toHaveLength(1);
       } else {
         expect(row.category).toBe("C");
-        expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+        expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
-    expect(mapping.rows.filter((row) => row.category === "A").map((row) => row.academy_slug)).toEqual(["c11g-disulfidbruecke"]);
     // Rows of the carbohydrate cell belong to chemie-gymnasium-10.
     expect(mapping.rows.some((row) => row.de_by_cell.includes("kohlenhydrate"))).toBe(false);
 
     expect(cell).not.toHaveProperty("retired_items");
-    expect(cards.some((card) => card.replaces)).toBe(false);
+    const transfers = cards.flatMap((card) => (card.replaces ?? []).map((oldId) => [oldId, card.slug]));
+    expect(transfers).toEqual([["01K8GB80000000000000000J03", "c11g-disulfidbruecke"]]);
   });
 });

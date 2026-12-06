@@ -11,9 +11,9 @@ locally in the browser.
 
 The [coverage matrix](coverage.json) links the 38 official competency
 statements to the app. The [coverage and legacy card record](../docs/chemie-gymnasium-11-coverage.md)
-describes the classroom work the models support and the card mapping
-proposal, which is not yet approved. The [ZAM cell](cell.json) contains
-94 cards with lesson links. Package version 0.0 is open for teacher review.
+describes the classroom work the models support and the approved card
+mapping. The [ZAM cell](cell.json) contains 94 cards with lesson links; one
+of them takes over the review history of a legacy Grade 11 card. Package version 0.0 is open for teacher review.
 
 ```sh
 npm ci
@@ -24,6 +24,7 @@ npm run build
 npm run package:zip
 node scripts/verify-release.mjs
 node scripts/verify-legacy-snapshots.mjs
+ZAM_CORE=<file URL to zam-core dist/index.js> node scripts/validate-migration.mjs
 ```
 
 Open `dist/index.html` directly or extract the single-file app and its platform
