@@ -172,6 +172,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | History 8 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-8/`](geschichte-gymnasium-8/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-8` |
 | History 9 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-9/`](geschichte-gymnasium-9/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-9` |
 | History 10 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-10/`](geschichte-gymnasium-10/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-10` |
+| Geschichte 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-11/`](geschichte-gymnasium-11/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-11` |
 | Wirtschaft und Beruf 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse R7 und M-Zug M7) | [`wirtschaft-mittelschule-7/`](wirtschaft-mittelschule-7/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-7` |
 | Wirtschaft und Beruf 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse R8 und M-Zug M8) | [`wirtschaft-mittelschule-8/`](wirtschaft-mittelschule-8/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-8` |
 | Wirtschaft und Beruf 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse R9 und M-Zug M9) | [`wirtschaft-mittelschule-9/`](wirtschaft-mittelschule-9/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-9` |
@@ -368,6 +369,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # History 8 Gymnasium: cd geschichte-gymnasium-8 (dev server on :5301)
 # History 9 Gymnasium: cd geschichte-gymnasium-9 (dev server on :5332)
 # History 10 Gymnasium: cd geschichte-gymnasium-10 (dev server on :5345)
+# Geschichte 11 Gymnasium: cd geschichte-gymnasium-11 (dev server on :5356)
 # Politik und Gesellschaft 8 Gymnasium: cd politik-gymnasium-8 (dev server on :5293)
 # Politik und Gesellschaft 9 Gymnasium: cd politik-gymnasium-9 (dev server on :5324)
 # Politik und Gesellschaft 10 Gymnasium: cd politik-gymnasium-10 (dev server on :5339)
@@ -579,3 +581,20 @@ all eight relevant legacy items as A 1, B 1 and C 6. It publishes exactly two
 [curriculum and legacy record](docs/franzoesisch-gymnasium-10-coverage.md).
 
 The [Politik und Gesellschaft 11 Gymnasium package](politik-gymnasium-11/) covers all five mandatory Lernbereiche (`LB 1`–`LB 5`) of both official Bavarian LehrplanPLUS Gymnasium curricula—the two-hour track for HG, SG, NTG, MuG and WWG (`zweistuendig`, ca. 54 hours) and the three-hour track for SWG (`dreistuendig`, ca. 81 hours)—across 42 lessons (26 shared core lessons plus 16 SWG extensions with an Ausbildungsrichtung switch and track-conditional progress counter in `politik_gy11_academy_progress_v1`): age structure and demographic projections, evaluating demographic charts cleanly, demographic drivers and constitutional limits (`Art. 2 Abs. 1, Art. 6 GG`), pay-as-you-go pension solidarity and regional disparities (`Art. 72 Abs. 2 GG`), *Daseinsvorsorge* and solidarity, family policy (`BEEG`), Inglehart's and Klages's value-change theories and individualisation, media change and generational cohorts, mass media as "Fourth Estate" and the *Deutscher Presserat*, political staging and infotainment, social bots and `Wahl-O-Mat`, conspiracy narratives, online platform regulation (`Art. 5 Abs. 2 GG`, EU `DSA`), press freedom across political systems, digital accessibility and inclusion, wholesale media scepticism vs. factual criticism, the rule of law (`Art. 19 Abs. 4 GG`), pre-crime and AI challenges, extremism/fundamentalism/terrorism, militant democracy (`Art. 9 Abs. 2, Art. 18, Art. 21 Abs. 2–4 GG`), anti-discrimination (`Art. 3 GG`, `AGG`) and civil courage, populism's anti-pluralism, freedom-securing law, bans vs. incentives (`CO₂` pricing + *Klimageld*), depolarisation and compromises, argument training against slogans, municipal self-government in Bavaria (`Art. 28 Abs. 2 GG`, `Art. 11 BV`), Bavarian *Bürger-* and *Volksentscheide* (`Art. 18a BayGO`, `Art. 74 BV`, `Art. 63/65/79 BayLWG`), federal plebiscite rules (`Art. 29, 146 GG`) and safeguards, federalism vs. centralism (`Art. 20, 79 Abs. 3 GG`), youth participation and municipal practice, dimensions of globalisation, governance levels and free-rider dilemmas, the United Nations organs, Security Council voting rules (`Art. 27 Abs. 3 UN-Charta`) and Chapter VI/VII mandates, renationalisation vs. *Glokalisierung* and layered identity, pro/contra globalisation debates, the 17 UN SDGs and UN relief agencies, Security Council reform barriers (`Art. 108 UN-Charta`), Global Governance and international regimes (Montreal Protocol vs. Paris Agreement). It provides 42 interactive SVG ExplorerFigures plus overview SVGs, 15 live SVG labs (3 per Lernbereich), 7 Kriterienkataloge, 84 two-level writing tasks, and 84 linked ZAM cards (26 trackless atoms plus 16 `SWG`-tracked atoms). Its [coverage matrix](politik-gymnasium-11/coverage.json) checks all 75 verbatim LehrplanPLUS rows (`30 basis` + `45 swg`; `64 implemented`, `11 supported`, `0 not found`); [`replaces-de-by.json`](politik-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records zero existing Gymnasium PuG `de-by` cells (`zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df`). Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/politik-gymnasium-11-coverage.md).
+
+The [Geschichte 11 Gymnasium package](geschichte-gymnasium-11/) covers both
+Lernbereiche for all Ausbildungsrichtungen across 15 source workshops and 45
+linked ZAM cards: narrative and manipulative history, digital narratives,
+medieval reception, German colonial memory and responsibility, public and
+digital Holocaust remembrance, Holocaust denial, DDR oral testimony,
+individual and collective memory, migration in Bavaria from Huguenots and
+Salzburger exiles through industrial emigration, NS forced migration and
+postwar integration. The [coverage matrix](geschichte-gymnasium-11/coverage.json)
+checks all 15 verbatim LehrplanPLUS expectations (`12 implemented`, `3
+supported`, `0 not found`) against the saved HTML SHA-256
+`59a585ca066505ed655e9946ffe60bb7f6113cdd439ced49c40cc5afc058b4ce`.
+[`replaces-de-by.json`](geschichte-gymnasium-11/replaces-de-by.json) remains
+proposal-only: the only old Grade 11 history tile is already assigned to
+Grade 8 and stays active there, so this cell declares no replacements.
+Teacher review remains open (`version: "0.0"`). See
+[curriculum and legacy inventory](docs/geschichte-gymnasium-11-coverage.md).
