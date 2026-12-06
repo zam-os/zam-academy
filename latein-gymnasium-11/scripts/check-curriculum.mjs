@@ -59,8 +59,8 @@ assert.deepEqual(
 	coverage.rows.filter(({ status }) => status === "supported").map(({ id }) => id),
 	["L11-08", "L11-19", "L11-53", "L11-54"],
 );
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-06");
 console.log(
 	`ok: ${coverage.rows.length} curriculum rows, ${missing.length} not found; all ${1 + coverage.neighbours.length + mapping.sources.length} source SHA-256 values match (curriculum, Grades 10 and 12 eA/gA, both legacy cells).`,
 );

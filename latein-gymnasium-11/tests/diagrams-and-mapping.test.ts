@@ -46,14 +46,15 @@ it("renders Italy, Greece and the eastern Mediterranean on schematic SVG maps", 
 	expect(philStart.diagram.geography?.shape).toBe("griechenland");
 });
 
-it("keeps the mapping a proposal: three successors named across two legacy cells, nothing moves, nothing is retired", () => {
+it("records the approved mapping: three histories move to their successors across two legacy cells, nothing is retired", () => {
 	const oldIds = [
 		...legacy11.atoms.flatMap(({ practice_items }) => practice_items.map(({ id }) => id)),
 		...legacy13.atoms.flatMap(({ practice_items }) => practice_items.map(({ id }) => id)),
 	];
 	const newItems = cell.atoms.flatMap((atom) => atom.practice_items);
-	expect(mapping.status).toBe("proposal-only");
-	expect(mapping.approved).toBeNull();
+	expect(mapping.status).toBe("approved");
+	expect(mapping.approved).toBe("2026-12-06");
+	expect(mapping.source).toContain("Mapping-Freigabe erteilt");
 	expect(mapping.rows.map(({ de_by_id }) => de_by_id)).toEqual(oldIds);
 	expect(new Set(mapping.rows.map(({ de_by_cell }) => de_by_cell))).toEqual(
 		new Set([legacy11.tile_id, legacy13.tile_id]),
@@ -63,22 +64,30 @@ it("keeps the mapping a proposal: three successors named across two legacy cells
 	expect(proposals).toEqual([
 		expect.objectContaining({
 			de_by_id: "01K8GBE0000000000000000J01",
-			action: "propose-replace-after-approval",
+			action: "replace",
 			academy_slug: "l11-sallust-stil-check",
 		}),
 		expect.objectContaining({
 			de_by_id: "01K8GDB0000000000000000J01",
-			action: "propose-replace-after-approval",
+			action: "replace",
 			academy_slug: "l11-ovid-pythagoras-check",
 		}),
 		expect.objectContaining({
 			de_by_id: "01K8GDB0000000000000000J03",
-			action: "propose-replace-after-approval",
+			action: "replace",
 			academy_slug: "l11-ovid-hexameter-check",
 		}),
 	]);
 
-	expect(newItems.filter((item) => "replaces" in item)).toEqual([]);
+	expect(
+		newItems
+			.filter((item) => "replaces" in item)
+			.map((item) => [item.slug, (item as { replaces?: string[] }).replaces]),
+	).toEqual([
+		["l11-sallust-stil-check", ["01K8GBE0000000000000000J01"]],
+		["l11-ovid-pythagoras-check", ["01K8GDB0000000000000000J01"]],
+		["l11-ovid-hexameter-check", ["01K8GDB0000000000000000J03"]],
+	]);
 	expect("retired_items" in cell).toBe(false);
 	expect(mapping.rows.filter(({ category }) => category === "C")).toHaveLength(5);
 	expect(

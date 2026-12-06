@@ -75,40 +75,44 @@ Die Zelle `zam-academy:latein-gymnasium-11` verwendet Version `2026.12.1`: 41
 Atome (mit 35 stufeninternen `soft`-Voraussetzungen), 123 Karten und stabile
 Deep-Links auf `https://academy.zam-os.org/latein-gymnasium-11/#lesson=<id>`.
 Jedes Atom trägt `typical_age_min: 16` und `lehrplanplus-bayern`-Bindungen für
-`grade: 11` (ohne `track`). Die Zelle enthält weder `replaces` noch
-`retired_items`.
+`grade: 11` (ohne `track`). Gemäß Thomas’ Freigabe vom 6. Dezember 2026
+überträgt die Zelle die drei freigegebenen Kategorie-A-Karten
+(`01K8GBE…J01`, `01K8GDB…J01`, `01K8GDB…J03`) über `replaces` und enthält
+keine `retired_items`.
 
-`latein-gymnasium-11/scripts/validate-cell.mjs` prüft mit `zam-core` 0.54.0 die
-Installation in eine Wegwerf-Bibliothek, das Einschreiben aller 123 Karten,
-Bewertung und idempotente Wiederinstallation sowie die Koexistenz mit den
-beiden inventarisierten Altzellen (`deprecated_at === null` für alle acht
-Altkarten).
+`latein-gymnasium-11/scripts/validate-cell.mjs` und
+`latein-gymnasium-11/scripts/validate-migration.mjs` prüfen mit `zam-core` 0.54.0
+die Installation in eine Wegwerf-Bibliothek, das Einschreiben aller 123 Karten,
+Bewertung und idempotente Wiederinstallation sowie bei Erstinstallation und
+Upgrade den verlustfreien Übertrag der drei Lernstände, den Verbleib der fünf
+Kategorie-C-Altkarten (`deprecated_at === null`) und das Rollback bei
+Kollisionen.
 
-## Vorschlag für bestehende Karten (`replaces-de-by.json`)
+## Zuordnung bestehender Karten (`replaces-de-by.json`)
 
-[`replaces-de-by.json`](../latein-gymnasium-11/replaces-de-by.json) ist
-`proposal-only` und bleibt auf `approved: null`. Nur Thomas darf die Zuordnung
-freigeben. Da der G9-LehrplanPLUS Ovids *Metamorphosen* in Stufe 11 (statt
-früher G8 Stufe 13) behandelt und Sallust in Stufe 11 liest, inventarisiert die
-Datei beide Altzellen (gesichert aus `zam-os/zam` Commit
-`215ee0dc470436bc38286b52fad5e5f8630db8d4`):
+[`replaces-de-by.json`](../latein-gymnasium-11/replaces-de-by.json) ist auf
+`status: "approved"` und `approved: "2026-12-06"` freigegeben (Thomas im
+Antigravity-Chat zu PR #302 am 2026-12-06). Da der G9-LehrplanPLUS Ovids
+*Metamorphosen* in Stufe 11 (statt früher G8 Stufe 13) behandelt und Sallust in
+Stufe 11 liest, inventarisiert die Datei beide Altzellen (gesichert aus
+`zam-os/zam` Commit `215ee0dc470436bc38286b52fad5e5f8630db8d4`):
 
 1. **Stufe 11 Geschichtsschreibung** (`de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas`, SHA-256 `8373624254b8515b82367ea2bc10f7a3b0df7e9aa1da383ccefabf58507f166f`):
 
-| Alt-ID | Thema | Kategorie | Vorschlag | Begründung |
+| Alt-ID | Thema | Kategorie | Aktion | Begründung |
 | --- | --- | :---: | --- | --- |
-| `01K8GBE0000000000000000J01` | Sallust: *Brevitas* & *Inconcinnitas* vs. *Concinnitas* | A | `propose-replace-after-approval` → `l11-sallust-stil-check` | Atomar derselbe Abruf zum Hauptmerkmal von Sallusts Stil. |
+| `01K8GBE0000000000000000J01` | Sallust: *Brevitas* & *Inconcinnitas* vs. *Concinnitas* | A | `replace` → `l11-sallust-stil-check` | Atomar derselbe Abruf zum Hauptmerkmal von Sallusts Stil. |
 | `01K8GBE0000000000000000J02` | Zusammengesetzter Prompt Sallust *Cat.* 11 | C | `keep-active` | Mehrteilige Synthesekarte (Dekadenzmodell + Charakteristik + Stil); nicht über mehrere Karten verteilbar. |
 | `01K8GBE0000000000000000J03` | Tacitus *Annales*: *Sine ira et studio* | C | `keep-active` | Tacitus gehört nicht zum LehrplanPLUS der Stufe 11 (erst Q12/13). |
 | `01K8GBE0000000000000000J04` | Zusammengesetzter Prompt Tacitus (*Annales* & *Germania*) | C | `keep-active` | Nicht Teil von Latein 11. |
 
 2. **Nachbarstufe 13 Ovid** (`de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo`, SHA-256 `ef98d6577d327f863ded9ffdb1b0e1b60134bd95e916a2b17fed131caaa4307f`):
 
-| Alt-ID | Thema | Kategorie | Vorschlag | Begründung |
+| Alt-ID | Thema | Kategorie | Aktion | Begründung |
 | --- | --- | :---: | --- | --- |
-| `01K8GDB0000000000000000J01` | Pythagoras-Leitmotiv *Omnia mutantur, nihil interit* | A | `propose-replace-after-approval` → `l11-ovid-pythagoras-check` | Atomar derselbe Abruf zu Buch 15 der *Metamorphosen*. |
+| `01K8GDB0000000000000000J01` | Pythagoras-Leitmotiv *Omnia mutantur, nihil interit* | A | `replace` → `l11-ovid-pythagoras-check` | Atomar derselbe Abruf zu Buch 15 der *Metamorphosen*. |
 | `01K8GDB0000000000000000J02` | Zusammengesetzter Prompt Proömium + Daedalus | C | `keep-active` | Verbindet mehrere Themen und schreibt *Met.* 2,137 (*medio tutissimus ibis* aus Phaethon) fälschlich Daedalus zu. |
-| `01K8GDB0000000000000000J03` | 5. Fuß des Hexameters (Daktylus) | A | `propose-replace-after-approval` → `l11-ovid-hexameter-check` | Atomar derselbe Abruf zur Metrik des Hexameters. |
+| `01K8GDB0000000000000000J03` | 5. Fuß des Hexameters (Daktylus) | A | `replace` → `l11-ovid-hexameter-check` | Atomar derselbe Abruf zur Metrik des Hexameters. |
 | `01K8GDB0000000000000000J04` | Zusammengesetzter Prompt Apollo/Daphne + Hexameter-Schema | C | `keep-active` | Kombiniert unvereinbare Einzelthemen in einer Karte. |
 
-**Ausdrückliche Frage an Thomas im PR:** Sollen in einer späteren Übertragungs-PR nach deiner Freigabe sowohl `01K8GBE…J01` (aus der alten Stufe 11) als auch die beiden Kategorie-A-Karten aus der G8-Stufe-13-Ovid-Zelle (`01K8GDB…J01` und `01K8GDB…J03`) in Stufe 11 übernommen und ersetzt werden, oder soll die Stufe-13-Zelle vollständig eigenständig aktiv bleiben? Die beiden von Stufe 10 am 2026-12-06 offen gelassenen Seneca-Karten (`01K8GAC…J01` und `…J02`) haben auch in Stufe 11 keinen Nachfolger, da L11 1.3 Cicero und Erasmus (nicht Seneca) liest; sie bleiben ohne zweite Zeile aktiv.
+**Entscheidung vom 2026-12-06:** Thomas hat alle drei dokumentierten Kategorie-A-Übergänge (`01K8GBE…J01`, `01K8GDB…J01` und `01K8GDB…J03`) freigegeben; alle fünf Kategorie-C-Altkarten bleiben unverändert aktiv. Die beiden von Stufe 10 am 2026-12-06 offen gelassenen Seneca-Karten (`01K8GAC…J01` und `…J02`) haben auch in Stufe 11 keinen Nachfolger, da L11 1.3 Cicero und Erasmus (nicht Seneca) liest; sie bleiben ohne zweite Zeile aktiv.

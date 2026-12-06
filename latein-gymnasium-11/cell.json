@@ -401,6 +401,9 @@
         {
           "id": "01M96H9MWVGW6HV046WKGTS4R3",
           "slug": "l11-sallust-stil-check",
+          "replaces": [
+            "01K8GBE0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1645,6 +1648,9 @@
         {
           "id": "01M96H9MWVGW6HV046WKGTS4T3",
           "slug": "l11-ovid-pythagoras-check",
+          "replaces": [
+            "01K8GDB0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1722,6 +1728,9 @@
         {
           "id": "01M96H9MWVGW6HV046WKGTS4T7",
           "slug": "l11-ovid-hexameter-check",
+          "replaces": [
+            "01K8GDB0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

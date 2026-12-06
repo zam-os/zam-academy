@@ -63,6 +63,9 @@ Kartenvorschlag dokumentiert
 [docs/latein-gymnasium-11-coverage.md](../docs/latein-gymnasium-11-coverage.md).
 
 Version 0.0 steht zur Lehrkraftprüfung bereit. Es gibt noch keine
-Lehrkräfte-Videos. Das erste Bündeln enthält weder `replaces` noch
-`retired_items`; die Zuordnung alter Karten ist ausdrücklich nur ein Vorschlag
-und bleibt bis zu Thomas’ Freigabe gesperrt.
+Lehrkräfte-Videos. Thomas hat die Zuordnung alter Karten am 6. Dezember 2026
+freigegeben: Zelle `2026.12.1` überträgt die drei Kategorie-A-Karten
+`01K8GBE…J01` → `l11-sallust-stil-check`, `01K8GDB…J01` →
+`l11-ovid-pythagoras-check` und `01K8GDB…J03` → `l11-ovid-hexameter-check`
+per `replaces`. Die fünf übrigen Altkarten bleiben aktiv, und es gibt keine
+`retired_items`.

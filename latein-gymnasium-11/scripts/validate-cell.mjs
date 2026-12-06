@@ -8,25 +8,12 @@ const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 const tile = JSON.parse(
 	readFileSync(new URL("../cell.json", import.meta.url), "utf8"),
 );
-const mapping = JSON.parse(
-	readFileSync(new URL("../replaces-de-by.json", import.meta.url), "utf8"),
-);
-const legacies = mapping.sources.map((src) =>
-	JSON.parse(readFileSync(new URL(`../${src.fixture}`, import.meta.url), "utf8")),
-);
-
 assert.deepEqual(tile.retired_items ?? [], []);
-for (const atom of tile.atoms)
-	for (const item of atom.practice_items)
-		assert.equal(
-			item.replaces,
-			undefined,
-			`${item.slug} must not replace before approval`,
-		);
+// The approved history transfers from the legacy Grade 11 and Grade 13 cells
+// are checked by scripts/validate-migration.mjs.
 
 const dir = mkdtempSync(join(tmpdir(), "zam-latein11-"));
 const items = tile.atoms.flatMap((a) => a.practice_items);
-const legacyItems = legacies.flatMap((l) => l.atoms.flatMap((a) => a.practice_items));
 let db;
 try {
 	db = await zam.openDatabase({
@@ -78,32 +65,4 @@ try {
 } finally {
 	if (db) await db.close();
 	rmSync(dir, { recursive: true, force: true });
-}
-
-// The proposal moves no history: installed beside the Grade 11 and Grade 13 de-by cells, all 8 old cards stay active.
-const beside = mkdtempSync(join(tmpdir(), "zam-latein11-legacy-"));
-let db2;
-try {
-	db2 = await zam.openDatabase({
-		dbPath: join(beside, "library.db"),
-		initialize: true,
-		useConfiguredCloud: false,
-	});
-	for (const legacy of legacies) await zam.installKvtTile(db2, legacy);
-	await zam.installKvtTile(db2, tile);
-	for (const item of legacyItems) {
-		const token = await zam.getTokenById(db2, item.id);
-		assert.ok(token, item.id);
-		assert.equal(
-			token.deprecated_at,
-			null,
-			`${item.id} stays active while the mapping is a proposal`,
-		);
-	}
-	console.log(
-		`ok: beside both legacy cells all ${legacyItems.length} old Grade 11 and Grade 13 cards stay active; the cell declares no replaces and no retired_items.`,
-	);
-} finally {
-	if (db2) await db2.close();
-	rmSync(beside, { recursive: true, force: true });
 }

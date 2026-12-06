@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-06",
+  "source": "Thomas im Antigravity-Chat zu zam-os/zam-academy#302 am 2026-12-06: „Mapping-Freigabe erteilt. Du darfst als Admin mergen“. Die Freigabe umfasst alle drei dokumentierten Kategorie-A-Übergänge (01K8GBE…J01 → l11-sallust-stil-check, 01K8GDB…J01 → l11-ovid-pythagoras-check, 01K8GDB…J03 → l11-ovid-hexameter-check); alle fünf Kategorie-C-Zeilen bleiben aktiv.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
-  "note": "Proposal only. Until Thomas approves it, cell.json declares neither replaces nor retired_items; all eight legacy cards remain active.",
-  "neighbouring_grade_review": "LehrplanPLUS (G9) reads Ovid's Metamorphoses in Grade 11 (L11 1.2) and Sallust's Bellum Catilinae in Grade 11 (L11 1.1). Therefore both the Grade 11 legacy cell (de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas) and the neighbouring G8 Grade 13 Ovid cell (de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo) are inventoried below. Explicit question for Thomas: should Grade 11 adopt the two Category A items from the Grade 13 Ovid cell (01K8GDB0000000000000000J01 Omnia mutantur, nihil interit and 01K8GDB0000000000000000J03 5th foot Daktylus), or should that Grade 13 cell remain unreplaced? Meanwhile Tacitus (J03, J04 of Grade 11 legacy) moves to Grade 12/13 (keep-active). For the Grade 10 Seneca/Stoa cards (01K8GAC0000000000000000J01 and 01K8GAC0000000000000000J02, left open in the approved latein-gymnasium-10 mapping of 2026-12-06), there is no successor here either because L11 1.3 reads Cicero and Erasmus rather than Seneca (Seneca belongs to Grade 12); those cards stay active and their IDs are not listed a second time in this file. Grade 7–9 cells are handled by their respective packages.",
+  "note": "Approved on 2026-12-06: the three Category A rows (01K8GBE…J01, 01K8GDB…J01, 01K8GDB…J03) move their histories through replaces to l11-sallust-stil-check, l11-ovid-pythagoras-check and l11-ovid-hexameter-check; the five Category C cards stay active. cell.json declares no retired_items.",
+  "neighbouring_grade_review": "LehrplanPLUS (G9) reads Ovid's Metamorphoses in Grade 11 (L11 1.2) and Sallust's Bellum Catilinae in Grade 11 (L11 1.1). Therefore both the Grade 11 legacy cell (de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas) and the neighbouring G8 Grade 13 Ovid cell (de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo) are inventoried below. On 2026-12-06 Thomas approved adopting the two Category A items from the Grade 13 Ovid cell (01K8GDB0000000000000000J01 Omnia mutantur, nihil interit and 01K8GDB0000000000000000J03 5th foot Daktylus) alongside 01K8GBE0000000000000000J01. Meanwhile Tacitus (J03, J04 of Grade 11 legacy) moves to Grade 12/13 (keep-active). For the Grade 10 Seneca/Stoa cards (01K8GAC0000000000000000J01 and 01K8GAC0000000000000000J02, left open in the approved latein-gymnasium-10 mapping of 2026-12-06), there is no successor here either because L11 1.3 reads Cicero and Erasmus rather than Seneca (Seneca belongs to Grade 12); those cards stay active and their IDs are not listed a second time in this file. Grade 7–9 cells are handled by their respective packages.",
   "sources": [
     {
       "id": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
@@ -24,7 +25,7 @@
       "de_by_cell": "de-by:gymnasium-11-latein-geschichtsschreibung-sallust-tacitus-brevitas",
       "de_by_question": "Welches stilistische Hauptmerkmal kennzeichnet die lateinische Geschichtsschreibung Sallusts im scharfen Gegensatz zu Ciceros wohlgerundeten Satzperioden (Concinnitas)?",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "l11-sallust-stil-check",
       "reason": "Same atomic retrieval: Sallust's defining prose style features are Brevitas and Inconcinnitas in direct contrast to Cicero's Concinnitas."
     },
@@ -60,9 +61,9 @@
       "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
       "de_by_question": "Welche philosophische Grundüberzeugung aus der Lehre des Pythagoras (Buch XV) fasst das Leitmotiv der gesamten Metamorphosen Ovids zusammen?",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "l11-ovid-pythagoras-check",
-      "reason": "Same atomic retrieval: Pythagoras's Book 15 motto 'Omnia mutantur, nihil interit'. Ovid's Metamorphoses moved from G8 Grade 13 to G9 Grade 11 (L11 1.2); proposed successor matches once Thomas confirms cross-grade adoption."
+      "reason": "Same atomic retrieval: Pythagoras's Book 15 motto 'Omnia mutantur, nihil interit'. Ovid's Metamorphoses moved from G8 Grade 13 to G9 Grade 11 (L11 1.2); cross-grade adoption approved by Thomas on 2026-12-06."
     },
     {
       "de_by_id": "01K8GDB0000000000000000J02",
@@ -78,9 +79,9 @@
       "de_by_cell": "de-by:gymnasium-13-latein-dichtung-ovid-metamorphosen-daedalus-apollo",
       "de_by_question": "Aus welchem Grundversmaß besteht der 5. Fuß eines regulären daktylischen Hexameters in der antiken römischen Epik fast ausnahmslos?",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "l11-ovid-hexameter-check",
-      "reason": "Same atomic retrieval: the 5th foot of a regular dactylic hexameter is almost always a dactyl (Daktylus); proposed successor matches L11 1.2 hexameter analysis once Thomas confirms adopting the Grade 13 cell."
+      "reason": "Same atomic retrieval: the 5th foot of a regular dactylic hexameter is almost always a dactyl (Daktylus); cross-grade adoption approved by Thomas on 2026-12-06."
     },
     {
       "de_by_id": "01K8GDB0000000000000000J04",
