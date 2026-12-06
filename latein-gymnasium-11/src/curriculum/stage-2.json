@@ -1,0 +1,1600 @@
+[
+  {
+    "id": "l11-ovid-prooemium",
+    "stage": "mythos",
+    "title": "Programm eines Verwandlungsepos",
+    "skill": "Das Proömium der Metamorphosen in Gattungstradition und Versbau erschließen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-18",
+      "L11-21",
+      "L11-22",
+      "L11-23"
+    ],
+    "paragraphs": [
+      "Mit vier Versen eröffnet Publius Ovidius Naso (43 v. Chr. – um 17 n. Chr.) sein Großwerk von 15 Büchern und rund 250 Mythen: das Proömium (Met. 1,1–4). Ein antikes Epos beginnt traditionell mit der Themenangabe, der Anrufung höherer Mächte (Götteranruf) und dem Versmaß des daktylischen Hexameters.",
+      "Ovid greift diese Tradition auf, bricht sie aber zugleich spielerisch-ironisch: Statt eines einzigen Helden (wie Achilles bei Homer oder Aeneas bei Vergil) verspricht er ein fortlaufendes Weltgedicht (perpetuum carmen) vom Ursprung der Welt (ab origine mundi) bis zu seiner eigenen Zeit (ad mea tempora). Zudem bittet er alle Götter um Beistand, weil sie die Verwandlungen selbst bewirkt haben (nam vos mutastis et illas).",
+      "Im zweiten Abschnitt (Met. 1,5–9) tritt das Ur-Chaos auf: Meer, Erde und Himmel sind ungetrennt, eine rohe, ungeordnete Masse (rudis indigestaque moles). Die Wortstellung des ersten Satzes bildet die Verflechtung von Geist (animus) und verwandelten Gestalten (mutatas formas) kunstvoll im Hyperbaton ab: In nova fert animus mutatas dicere formas / corpora."
+    ],
+    "material": "In nova fert animus mutatas dicere formas\ncorpora; di, coeptis (nam vos mutastis et illas)\nadspirate meis primaque ab origine mundi\nad mea perpetuum deducite tempora carmen!\n\nAnte mare et terras et quod tegit omnia caelum\nunus erat toto naturae vultus in orbe,\nquem dixere chaos: rudis indigestaque moles\nnec quicquam nisi pondus iners congestaque eodem\nnon bene iunctarum discordia semina rerum.",
+    "materialLabel": "Ovid, Metamorphosen 1,1–9 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Die vier Bausteine des Proömiums",
+      "caption": "Wie Ovid in vier Hexametern sein ganzes 15-Bücher-Epos vorstellt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Thema im Hyperbaton",
+          "badge": "in nova … corpora",
+          "detail": "Der Satz spannt die Wörter in nova … corpora über das Versende (Enjambement) hinaus – Inhalt wird Form."
+        },
+        {
+          "id": "part-2",
+          "label": "Anruf an die Götter",
+          "badge": "di, coeptis adspirate",
+          "detail": "Keine einzelne Muse, sondern alle Götter werden angerufen, weil sie Urheber der Verwandlungen sind."
+        },
+        {
+          "id": "part-3",
+          "label": "Weltgeschichte als Gedicht",
+          "badge": "perpetuum carmen",
+          "detail": "Vom Chaos am Weltanfang bis in Ovids Gegenwart spannt sich ein durchgehendes Epos."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Worin zeigt sich Ovids spielerischer Umgang mit der Tradition des Heldenepos im Proömium (Met. 1,1–4)?",
+      "answer": "Statt eines einzelnen Kriegshelden wählt er Verwandlungen von der Urzeit bis zur Gegenwart als durchgehendes Thema.",
+      "wrong": [
+        "Er verzichtet vollständig auf das Versmaß des daktylischen Hexameters.",
+        "Er beschreibt ausschließlich einen einzigen Tag im Trojanischen Krieg."
+      ],
+      "explanation": "perpetuum carmen … primaque ab origine mundi ad mea tempora verbindet episches Maß mit unzähligen Einzelmythen statt einer einzigen Heldentat.",
+      "hint": "Vergleiche Ovids Zeitspanne und Themenwahl mit Werken wie Homers Ilias oder Vergils Aeneis."
+    },
+    "takeaway": "Das Proömium der Metamorphosen (1,1–4) verbindet epische Großform (Hexameter, Götteranruf) mit einem völlig neuen Weltprogramm: Verwandlungen ohne Einzelheld.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Substantiv im ersten Satz greift über das Versende (Enjambement) als Bezugswort zu mutatas hinüber?",
+        "answers": [
+          "corpora"
+        ],
+        "hint": "Es ist das allererste Wort von Vers 2.",
+        "feedback": "in nova … corpora: Der Leser wird durch die Sperrung selbst von „neu“ zu „Körper“ geführt."
+      },
+      {
+        "prompt": "Wie nennt Ovid die gesamte Dichtung in Vers 4 (zwei lateinische Wörter: „fortlaufendes Lied“)?",
+        "answers": [
+          "perpetuum carmen",
+          "carmen perpetuum"
+        ],
+        "hint": "Suche das Adjektiv im Neutrum neben carmen.",
+        "feedback": "perpetuum carmen bezeichnet den ununterbrochenen Erzählfaden durch alle 15 Bücher."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 1,1–4 in angemessenes Deutsch und benenne drei Merkmale der Gattung Epos, die Ovid hier aufgreift.",
+        "model": "Mein Geist treibt mich an, von Gestalten zu sprechen, die in neue Körper verwandelt wurden; ihr Götter, seid meinem Vorhaben gewogen (denn ihr habt auch jene verwandelt) und führt mein Lied ununterbrochen vom ersten Ursprung der Welt bis zu meiner eigenen Zeit herab! Gattungsmerkmale: 1. Daktylischer Hexameter, 2. Themenangabe zu Beginn (mutatas formas), 3. Götteranruf (di, adspirate) mit Beistandsbitte.",
+        "criteria": [
+          "Hyperbaton in nova … corpora und mutatas formas sinnvoll aufgelöst.",
+          "Imperative adspirate und deducite treffend wiedergegeben.",
+          "Drei konkrete Merkmale der Gattung Epos am Text benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Ovid benutzt zwei gegensätzliche Stilbegriffe der Antike nebeneinander: perpetuum carmen (großes Weltgedicht) und deducite („fein ausspinnen“, ein Leitwort kleiner, feiner Dichtung). Erkläre, wie er damit Erwartungen seiner Leser unterläuft.",
+        "model": "Römische Dichter wie Kallimachos-Anhänger lehnten lange Epen ab und verlangten „fein gesponnene“ (deductum) Kleinkunst; traditionelle Epiker schrieben dagegen große Heldengedichte (perpetuum carmen). Indem Ovid beide Wörter in Vers 4 zusammenzwingt, kündigt er witzig und selbstbewusst etwas Neues an: ein gewaltiges Weltgedicht aus lauter fein geschliffenen Einzelepisoden.",
+        "criteria": [
+          "Bedeutung beider Begriffe (perpetuum carmen und deducere) geklärt.",
+          "Spannung zur antiken Gattungserwartung erklärt.",
+          "Ovids programmatische Absicht zusammengefasst."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Stilmittel des Versübergangs zu.",
+          "before": "in nova … mutatas formas / corpora",
+          "after": "",
+          "options": [
+            "Enjambement mit Hyperbaton",
+            "historischer Infinitiv",
+            "indirekte Rede"
+          ],
+          "answer": "Enjambement mit Hyperbaton",
+          "explanation": "Satzsperrung über das Versende betont die körperliche Verwandlung."
+        },
+        {
+          "label": "Bestimme den Götteranruf.",
+          "before": "di, coeptis adspirate meis",
+          "after": "",
+          "options": [
+            "Bitte um Inspiration an alle Götter",
+            "Fluch über den König Minos",
+            "Bericht über das Ende Karthagos"
+          ],
+          "answer": "Bitte um Inspiration an alle Götter",
+          "explanation": "Alle Götter haben Verwandlungen vollbracht und sollen das Werk begünstigen."
+        },
+        {
+          "label": "Erkenne den Zustand des Chaos.",
+          "before": "rudis indigestaque moles",
+          "after": "",
+          "options": [
+            "rohe, ungeordnete Urmasse",
+            "wohlgeordneter Friede der Goldzeit",
+            "Steintafel mit Gesetzen"
+          ],
+          "answer": "rohe, ungeordnete Urmasse",
+          "explanation": "Vor der Schöpfung kämpfen die Elemente ungetrennt miteinander."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-zeitalter",
+    "stage": "mythos",
+    "title": "Weltalter im Übergang der Zeiten",
+    "skill": "Den Mythos der Weltalter als Deutung des Übergangs von Republik zur Kaiserzeit verstehen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-24"
+    ],
+    "paragraphs": [
+      "Publius Ovidius Naso (43 v. Chr. – um 17 n. Chr.) wurde ein Jahr nach Caesars Ermordung geboren und erlebte als junger Mann den Untergang der Republik sowie die Machtübernahme durch Augustus. Anders als Vergil, der im Auftrag Roms schrieb, blieb Ovid Ritter ohne Staatsamt und fiel 8 n. Chr. beim Kaiser in Ungnade – er wurde nach Tomi am Schwarzen Meer verbannt.",
+      "Gleich am Anfang der Metamorphosen (Met. 1,89–100 und 127–136) erzählt Ovid den Mythos von den vier Weltaltern: Gold, Silber, Bronze und Eisen. Das Goldene Zeitalter kommt ganz ohne Richter, eherne Gesetzestafeln und Krieg aus (sine lege fidem rectumque colebat). Sicherheit herrscht ohne Furcht.",
+      "Im Eisernen Zeitalter bricht jedes Unrecht ein (omne nefas): Scham, Wahrheit und Treue fliehen (fugere pudor verumque fidesque); Betrug, Gewalt und die verbrecherische Gier nach Besitz (amor sceleratus habendi) übernehmen die Herrschaft, man grenzt Land ab und sticht erstmals mit Schiffen in See. Für Zeitgenossen des späten Augustus klang darin eine deutliche Ambivalenz gegenüber Machtgier und Bürgerkriegen an."
+    ],
+    "material": "Aurea prima sata est aetas, quae vindice nullo,\nsponte sua, sine lege fidem rectumque colebat.\npoena metusque aberant, nec verba minantia fixo\naere legebantur, nec supplex turba timebat\niudicis ora sui, sed erant sine vindice tuti.\n\nprotinus inrupit venae peioris in aevum\nomne nefas: fugere pudor verumque fidesque;\nin quorum subiere locum fraudesque dolusque\ninsidiaeque et vis et amor sceleratus habendi.\nvela dabant ventis nec adhuc bene noverat illos\nnavita, quaeque prius steterant in montibus altis,\nfluctibus ignotis insultavere carinae,\ncommunemque prius ceu lumina solis et auras\ncautus humum longo signavit limite mensor.",
+    "materialLabel": "Ovid, Metamorphosen 1,89–93 und 128–136 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Vom Goldenen Zeitalter bis in Ovids Zeit",
+      "caption": "Abstieg der Weltalter im Vergleich mit Ovids Lebensweg zwischen Republik und Prinzipat.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Goldenes Zeitalter",
+          "badge": "sine lege fides",
+          "detail": "Treue und Recht gelten freiwillig; weder Strafen noch eherne Gesetze noch Krieg sind nötig."
+        },
+        {
+          "id": "part-2",
+          "label": "Eisernes Zeitalter",
+          "badge": "amor habendi",
+          "detail": "Besitzgier, Betrug, Grenzziehung und Seefahrt verdrängen fides, pudor und verum."
+        },
+        {
+          "id": "part-3",
+          "label": "Ovids Lebenszeit",
+          "badge": "43 v. – 17 n. Chr.",
+          "detail": "Erlebt Augustus’ Prinzipat und dessen Schattenseite: 8 n. Chr. Verbannung nach Tomi."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie beschreibt Ovid das Verhältnis von Recht und Gesetz im Goldenen Zeitalter (Met. 1,89–93)?",
+      "answer": "Die Menschen pflegten Treue und Recht freiwillig, ganz ohne Strafandrohung und eherne Gesetzestafeln.",
+      "wrong": [
+        "Strenge Richter erließen täglich neue Gesetze auf öffentlichen Bronzetafeln.",
+        "Nur Soldaten bewahrten durch Kriege die Sicherheit der Städte."
+      ],
+      "explanation": "sponte sua, sine lege fidem rectumque colebat; poena metusque aberant betont die Abwesenheit von Zwang.",
+      "hint": "Achte auf die verneinten Wörter nullo, sine lege, nec … legebantur.",
+      "language": "de"
+    },
+    "takeaway": "Ovids Weltaltermythos zeichnet den Verlust spontaner Treue (fides) durch Besitzgier – ein deutlicher Kommentar auf die Krisen zwischen Republik und Prinzipat.",
+    "practice": [
+      {
+        "prompt": "Welcher kurze Hauptsatz nennt in Met. 1,129 den Rückzug von Scham, Wahrheit und Treue (… pudor verumque fidesque)?",
+        "answers": [
+          "fugere",
+          "fugere pudor verumque fidesque"
+        ],
+        "hint": "Es ist die dichterische Perfekt-Kurzform zu fugerunt.",
+        "feedback": "fugere steht dichterisch für fugerunt: „Es flohen Scham, Wahrheit und Treue.“"
+      },
+      {
+        "prompt": "Welche Leidenschaft krönt als „verbrecherische Gier zu besitzen“ die Lasterreihe in Vers 131 (drei Wörter)?",
+        "answers": [
+          "amor sceleratus habendi"
+        ],
+        "hint": "Sie steht am Ende von insidiaeque et vis et …",
+        "feedback": "amor sceleratus habendi entspricht genau Sallusts Diagnose der avaritia."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 1,128–136 (protinus inrupit … limite mensor) und benenne zwei Dinge, die im Eisernen Zeitalter neu eingeführt werden.",
+        "model": "Sofort brach in das Zeitalter von schlechterem Gehalt jeder Frevel ein: Es flohen Scham, Wahrheit und Treue; an deren Stelle traten Trug und List, Hinterhalt, Gewalt und die verbrecherische Gier nach Besitz. Segel bot man den Winden, obwohl der Seefahrer diese noch nicht gut kannte, und Schiffskiele, die zuvor hoch auf den Bergen gestanden hatten, tanzten auf unbekannten Wogen, und den Boden, der zuvor wie das Licht der Sonne und die Lüfte allen gemeinsam war, zeichnete der vorsichtige Landvermesser mit einer langen Grenze ab. Neue Errungenschaften sind u. a. die Seefahrt aus Gewinnstreben und die private Abgrenzung des Grundbesitzes.",
+        "criteria": [
+          "Kurzformen fugere, subiere, insultavere als Perfekt erkannt.",
+          "Polyptoton und Reihung der Laster genau übersetzt.",
+          "Zwei Neuerungen des Eisernen Zeitalters am Text benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Augustus feierte seine Herrschaft offiziell als Rückkehr des Goldenen Zeitalters (Pax Augusta). Welche Spannungen zeigt der Vergleich mit Ovids düsterem Schluss des Eisernen Zeitalters und seinem eigenen Exil?",
+        "model": "Während Augustus den Frieden als neues Goldenes Zeitalter verkünden ließ, beschreibt Ovid unmittelbar nach der Goldzeit ein unaufhaltsames Abgleiten in Gier, Misstrauen und Krieg – Frieden erscheint als vergangenes Ideal, nicht als bequeme Gegenwart. Auch Ovids eigene Verbannung nach Tomi (8 n. Chr.) zeigt, wie streng der Prinzipat über Kunst, Moral und politische Deutung wachte, sodass Mythos und Zeitkritik eng zusammenliegen.",
+        "criteria": [
+          "Propagandabild des Augustus (Pax Augusta) benannt.",
+          "Kontrast zum Weltalter-Verfall bei Ovid aufgezeigt.",
+          "Bezug zu Ovids Biografie im Prinzipat hergestellt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute den Verzicht auf Gesetze in der Goldzeit.",
+          "before": "sponte sua, sine lege fidem colebat",
+          "after": "",
+          "options": [
+            "freiwilliges Rechtsempfinden ohne Zwang",
+            "völlige Rechtlosigkeit und Gewalt",
+            "Herrschaft eines strengen Richters"
+          ],
+          "answer": "freiwilliges Rechtsempfinden ohne Zwang",
+          "explanation": "Rechtschaffenheit entsteht aus innerer Haltung statt aus Angst vor Strafe."
+        },
+        {
+          "label": "Erkenne die dichterische Perfektform.",
+          "before": "fugere, subiere, insultavere",
+          "after": "",
+          "options": [
+            "3. Person Plural Perfekt auf -ere",
+            "Infinitiv Präsens Passiv",
+            "2. Person Singular Imperativ"
+          ],
+          "answer": "3. Person Plural Perfekt auf -ere",
+          "explanation": "Die Kurzform auf -ēre (für -ērunt) passt bequem in den Hexameter."
+        },
+        {
+          "label": "Verstehe die Kulturkritik der Grenzziehung.",
+          "before": "communem humum signavit limite mensor",
+          "after": "",
+          "options": [
+            "Besitzdenken zerschneidet die gemeinsame Natur",
+            "Götter schenken den Menschen fruchtbare Äcker",
+            "Schiffe erforschen friedlich den Ozean"
+          ],
+          "answer": "Besitzdenken zerschneidet die gemeinsame Natur",
+          "explanation": "Aus Gemeingut wird eingezäuntes Eigentum."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-daphne",
+    "stage": "mythos",
+    "title": "Apollon und Daphne",
+    "skill": "Die Parodie eines Götterhelden und die schrittweise Verwandlung in Met. 1 deuten",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-23",
+      "L11-25"
+    ],
+    "paragraphs": [
+      "Kaum hat die Erde neue Menschen hervorgebracht, beginnt die erste große Liebesgeschichte der Metamorphosen (Met. 1,452–567): Primus amor Phoebi Daphne Peneia. Ausgerechnet der erhabene Gott Apollo (Phoebus), Bezwinger des riesigen Drachens Python, verspottet den kleinen Liebesgott Amor als unpassend für große Waffen – und wird sofort mit dem goldenen Liebespfeil bestraft, während ein stumpfer Bleipfeil die Nymphe Daphne zur Flucht treibt.",
+      "Darin zeigt sich Ovids spielerische Ironie (L11): Der göttliche Held wird zum hilflos Hinterherlaufenden. Er versucht sogar noch im Laufen, die Gejagte durch Aufzählung seiner göttlichen Vorzüge zu beeindrucken, während sie vor Angst flieht.",
+      "Als Daphnes Kräfte schwinden, fleht sie ihren Flussvater Peneus um Verwandlung an. Ovid schildert den Übergang vom Menschen zum Lorbeerbaum in genauen, fast filmischen Einzelschritten (Met. 1,548–555): Starrheit ergreift die Glieder, Rinde umschließt die Brust, Haare wachsen zu Laub, Arme zu Zweigen, der schnelle Fuß verwurzelt – nur ein Schimmer (nitor unus) bleibt."
+    ],
+    "material": "Primus amor Phoebi Daphne Peneia, quem non\nfors ignara dedit, sed saeva Cupidinis ira,\nDelius hunc nuper, victa serpente superbus,\nviderat adducto flectentem cornua nervo\n\neque sagittifera prompsit duo tela pharetra\ndiversorum operum: fugat hoc, facit illud amorem;\nquod facit, auratum est et cuspide fulget acuta,\nquod fugat, obtusum est et habet sub harundine plumbum.\nhoc deus in nympha Peneide fixit, at illo\nlaesit Apollineas traiecta per ossa medullas;\n\nvix prece finita torpor gravis occupat artus,\nmollia cinguntur tenui praecordia libro,\nin frondem crines, in ramos bracchia crescunt,\npes modo tam velox pigris radicibus haeret,\nora cacumen habet: remanet nitor unus in illa.",
+    "materialLabel": "Ovid, Metamorphosen 1,452–455; 468–473 und 548–552 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Von der Überheblichkeit zur Verwandlung",
+      "caption": "Wie Amors Pfeile eine Machtumkehr bewirken und Daphne als Lorbeerbaum überlebt.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Stolz auf den Sieg",
+          "badge": "victa serpente",
+          "detail": "Apollo prahlt mit seinem Sieg über den Drachen Python und verspottet Cupidos Bogen."
+        },
+        {
+          "id": "part-2",
+          "label": "Zwei gegensätzliche Pfeile",
+          "badge": "auratum · plumbum",
+          "detail": "Gold entfacht Leidenschaft bei Apollo, Blei erzeugt Abwehr bei Daphne: fugat hoc, facit illud."
+        },
+        {
+          "id": "part-3",
+          "label": "Körper wird Baum",
+          "badge": "torpor · radix · nitor",
+          "detail": "Im Parallelismus wachsen Haare zu Laub, Arme zu Zweigen; Daphnes Selbstbestimmung bleibt gewahrt."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bewirken die beiden Pfeile aus Amors Köcher (Met. 1,469–473)?",
+      "answer": "Der spitze goldene Pfeil weckt Liebe bei Apollo, der stumpfe bleierne löst Flucht bei Daphne aus.",
+      "wrong": [
+        "Beide Pfeile verletzen Daphne, sodass sie den Kampf gegen Python verliert.",
+        "Der bleierne Pfeil verwandelt Apollo sofort in einen Lorbeerbaum."
+      ],
+      "explanation": "fugat hoc, facit illud amorem: Der Kontrast zwischen Gold und Blei treibt unvereinbare Gefühle gegeneinander.",
+      "hint": "Ordne hoc und illud mithilfe von quod facit, auratum est und quod fugat … plumbum zu.",
+      "language": "de"
+    },
+    "takeaway": "Ovid unterläuft epische Würde durch Amors Rache an Apollo und gestaltet die Verwandlung zum Lorbeer als präzise geordneten Parallelismus der Körperteile.",
+    "practice": [
+      {
+        "prompt": "Welches Stilmittel zeigt die Gegenüberstellung fugat hoc, facit illud (kurze geordnete Entsprechung) und in frondem crines, in ramos bracchia?",
+        "answers": [
+          "Parallelismus"
+        ],
+        "hint": "Zwei Glieder sind im gleichen Satzbau nebeneinander gestellt.",
+        "feedback": "Der Parallelismus macht zuerst den Gegensatz der Pfeile, dann die geordnete Metamorphose sichtbar."
+      },
+      {
+        "prompt": "Welches lateinische Substantiv in Vers 552 benennt das einzige, was von Daphne nach der Verwandlung erhalten bleibt?",
+        "answers": [
+          "nitor",
+          "nitor unus",
+          "Glanz"
+        ],
+        "hint": "Suche in remanet … unus in illa.",
+        "feedback": "nitor (der Glanz / Schimmer) bleibt als Verbindung zwischen Nymphe und Lorbeerblatt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze die Verwandlungsverse (Met. 1,548–552: vix prece finita … in illa) und zeige an einem Stilmittel, wie Ovid das Geschehen von außen sichtbar macht.",
+        "model": "Kaum war das Gebet beendet, ergreift schwere Erstarrung ihre Glieder, die weiche Brust wird von zartem Bast umschlossen, in Laub wachsen die Haare, in Zweige die Arme, der eben noch so schnelle Fuß haftet mit trägen Wurzeln fest, das Gesicht hat der Wipfel inne: Allein der Glanz bleibt in ihr. Das Asyndeton und der Parallelismus (in frondem crines, in ramos bracchia) sowie der Gegensatz modo tam velox gegen pigris radicibus lassen die Verwandlung Schritt für Schritt vor dem inneren Auge ablaufen.",
+        "criteria": [
+          "Ablativus absolutus vix prece finita korrekt aufgelöst.",
+          "Jeden Verwandlungsschritt vom Rumpf bis zum Wipfel genau übersetzt.",
+          "Stilmittel (Parallelismus, Antithese oder Asyndeton) mit Wirkung erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wie beurteilst du das Verhalten Apollos gegenüber Daphne? Setze dich vor dem Hintergrund eigener Überzeugungen mit dem Thema Freiheit und bedrängender Liebe in diesem Mythos auseinander.",
+        "model": "Apollo nutzt seine göttliche Macht, um Daphne gegen ihren ausdrücklichen Willen zu verfolgen, und akzeptiert ihre Selbstbestimmung erst, als ihr menschlicher Körper verloren ist – selbst den Baum umarmt und küsst er noch gegen dessen Zurückweichen (refugit tamen oscula lignum). Der Mythos zeigt deutlich die Grenze zwischen Liebe und übergriffigem Besitzanspruch: Daphne wählt den radikalen Verlust ihrer Gestalt, um ihre Freiheit nicht aufzugeben.",
+        "criteria": [
+          "Apollos Machtausübung und Missachtung von Daphnes Nein benannt.",
+          "Daphnes Verwandlung als Ausweg/Bewahrung der Eigenständigkeit gedeutet.",
+          "Eigene begründete Stellungnahme zu Grenzen in Beziehungen formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Trenne die Wirkungen der Pfeile.",
+          "before": "telum auratum vs. telum plumbum",
+          "after": "",
+          "options": [
+            "Gold weckt Liebe, Blei erzeugt Abwehr",
+            "Gold tötet den Drachen, Blei heilt",
+            "Gold schmückt den Baum, Blei baut Schiffe"
+          ],
+          "answer": "Gold weckt Liebe, Blei erzeugt Abwehr",
+          "explanation": "Die Gegensätzlichkeit des Materials entspricht der gegensätzlichen Wirkung."
+        },
+        {
+          "label": "Ordne die Metamorphose zu.",
+          "before": "pes modo tam velox",
+          "after": "verwandelt sich",
+          "options": [
+            "pigris radicibus haeret",
+            "ad sidera tollit",
+            "in mare cadit"
+          ],
+          "answer": "pigris radicibus haeret",
+          "explanation": "Der Kontrast zwischen Schnelligkeit und träger Wurzel fasst das Ende der Flucht zusammen."
+        },
+        {
+          "label": "Deute den ironischen Ton.",
+          "before": "Drachenbezwinger Apollo gegen den kleinen Amor",
+          "after": "",
+          "options": [
+            "Liebe macht den stolzen Gott hilflos",
+            "Apollo siegt sofort durch ein kluges Gesetz",
+            "Amor flieht vor dem großen Bogen"
+          ],
+          "answer": "Liebe macht den stolzen Gott hilflos",
+          "explanation": "Ovid setzt das kleine Kind Cupido über den großen olympischen Bogenschützen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-narziss",
+    "stage": "mythos",
+    "title": "Narziss im Spiegel des Wassers",
+    "skill": "Selbsttäuschung, Paradoxon und Erkenntnis bei Narziss am Originaltext untersuchen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-23",
+      "L11-25"
+    ],
+    "paragraphs": [
+      "Im dritten Buch der Metamorphosen (Met. 3,413–466) weist der schöne Jüngling Narziss alle Bewunderer – darunter die Nymphe Echo – hochmütig ab und wird dafür bestraft: Als er sich nach der Jagd zu einer spiegelklaren Quelle hinabbeugt, verliebt er sich in sein eigenes Spiegelbild, ohne zu wissen, dass es nur ein Schattenbild ohne Körper ist (corpus putat esse, quod umbra est).",
+      "Ovid spielt geistreich mit rhetorischer Zuspitzung und Widersprüchen (Paradoxon, Polyptoton): dumque sitim sedare cupit, sitis altera crevit – beim Löschen des Durstes wächst ein anderer Durst. In Vers 425–426 verdichtet er aktiv und passiv im selben Subjekt: se cupit inprudens et, qui probat, ipse probatur, dumque petit, petitur.",
+      "Als Narziss endlich begreift (iste ego sum: sensi, nec me mea fallit imago), wendet sich die Ironie in tiefe Einsicht über Selbstbezogenheit: „Was ich begehre, ist bei mir – Überfluss hat mich arm gemacht“ (inopem me copia fecit). Gerade das Oxymoron von Fülle und Armut macht Narziss zur zeitlosen Figur."
+    ],
+    "material": "hic puer et studio venandi lassus et aestu\nprocubuit faciemque loci fontemque secutus,\ndumque sitim sedare cupit, sitis altera crevit,\ndumque bibit, visae correptus imagine formae\nspem sine corpore amat, corpus putat esse, quod umbra est.\nadstupet ipse sibi vultuque inmotus eodem\nhaeret, ut e Pario formatum marmore signum;\n\nse cupit inprudens et, qui probat, ipse probatur,\ndumque petit, petitur, pariterque accendit et ardet.\n\niste ego sum: sensi, nec me mea fallit imago;\nuror amore mei: flammas moveoque feroque.\nquid faciam? roger anne rogem? quid deinde rogabo?\nquod cupio mecum est: inopem me copia fecit.",
+    "materialLabel": "Ovid, Metamorphosen 3,413–419; 425–426 und 463–466 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met3",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Doppelrolle des Narziss: Subjekt und Objekt",
+      "caption": "Wie Ovids Sprache zeigt, dass Begehrender und Begehrtes zusammenfallen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Täuschung an der Quelle",
+          "badge": "corpus vs. umbra",
+          "detail": "Narziss verwechselt ein wesenloses Spiegelbild (umbra) mit einem echten Menschen (corpus)."
+        },
+        {
+          "id": "part-2",
+          "label": "Spiegelung in der Grammatik",
+          "badge": "petit · petitur",
+          "detail": "Polyptoton und Wechsel von Aktiv zu Passiv bilden das Sich-selbst-Spiegeln sprachlich nach."
+        },
+        {
+          "id": "part-3",
+          "label": "Tragische Selbsterkenntnis",
+          "badge": "inopem copia",
+          "detail": "Ein Oxymoron fasst die Falle der Selbstliebe zusammen: Zu viel von sich selbst lässt arm zurück."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was drückt das Oxymoron inopem me copia fecit (Met. 3,466) aus?",
+      "answer": "Gerade weil Narziss alles begehrte Schönheitsmaß in sich selbst hat, bleibt er unerfüllt und arm.",
+      "wrong": [
+        "Sein reiches Jagdgefolge lässt ihn aus Versehen allein am Fluss zurück.",
+        "Das viele Quellwasser ertränkt ihn, bevor er sein Spiegelbild erblickt."
+      ],
+      "explanation": "inopem („mittellos / arm“) prallt hart auf copia („Fülle / Überfluss“), weil Selbstgenügsamkeit echte Begegnung ausschließt.",
+      "hint": "Übersetze inops und copia wörtlich nebeneinander und verknüpfe es mit quod cupio mecum est."
+    },
+    "takeaway": "Ovid verwandelt den Narziss-Mythos in ein Sprachspiel über Selbsttäuschung und Selbstbespiegelung bis hin zum Paradox inopem me copia fecit.",
+    "practice": [
+      {
+        "prompt": "Welches Stilmittel verbindet in dumque petit, petitur und accendit et ardet verschiedene Formen desselben Wortstamms oder Gegensätze von Aktiv und Passiv?",
+        "answers": [
+          "Polyptoton",
+          "Diathesenwechsel"
+        ],
+        "hint": "Dasselbe Verb erscheint unmittelbar nacheinander im Aktiv und Passiv.",
+        "feedback": "Das Polyptoton (petit / petitur; probat / probatur) ahmt grammatisch den Blick in den Spiegel nach."
+      },
+      {
+        "prompt": "Mit welchen drei kurzen lateinischen Wörtern erkennt Narziss in Vers 463 die Wahrheit über das Spiegelbild?",
+        "answers": [
+          "iste ego sum"
+        ],
+        "hint": "Sie stehen zu Beginn der letzten Strophe.",
+        "feedback": "iste ego sum („Der dort bin ich!“) markiert den plötzlichen Moment der Ernüchterung."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 3,413–419 (hic puer … marmore signum) und 463–466 (iste ego sum … fecit) und erkläre zwei sprachliche Bilder der Selbstliebe.",
+        "model": "Hier legte sich der Knabe, erschöpft vom Eifer der Jagd und der Hitze, nieder, angezogen von der Schönheit des Ortes und der Quelle, und während er den Durst zu stillen begehrt, wuchs ein anderer Durst, und während er trinkt, ergriffen vom Bild der geschauten Gestalt, liebt er eine Hoffnung ohne Körper und hält für einen Körper, was doch nur ein Schatten ist. Er staunt sich selbst an und verharrt unbeweglich mit demselben Gesichtsausdruck wie ein aus parischem Marmor geformtes Standbild. – Der dort bin ich! Ich habe es gespürt, und mein eigenes Bild täuscht mich nicht mehr; ich brenne vor Liebe zu mir selbst: Ich errege die Flammen und ertrage sie zugleich. Was soll ich tun? Soll ich gebeten werden oder bitten? Was soll ich dann erbitten? Was ich begehre, ist bei mir: Der Überfluss hat mich arm gemacht. Sprachbilder: Das Standbild aus Marmor versteinert den Blickenden im Voraus; der Vergleich mit „einem anderen Durst“ (sitis altera) und das Oxymoron inopem me copia fecit zeigen die Ausweglosigkeit.",
+        "criteria": [
+          "Wortspiel sitim / sitis altera und corpus / umbra präzise wiedergegeben.",
+          "Deliberative Fragen roger anne rogem korrekt als Konjunktive übersetzt.",
+          "Zwei Bilder oder Stilmittel der Selbstliebe am Text erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Narziss starrt gebannt auf ein makelloses Abbild und vergisst darüber Essen, Ruhe und lebendige Begegnung. Übertrage die Aussage des Mythos kritisch auf den heutigen Umgang mit Selbstdarstellung und Bildern in sozialen Netzwerken.",
+        "model": "Wie Narziss sich in ein körperloses Spiegelbild (spem sine corpore) verliebt und daran erstarrt, können kuratierte Selfies und Filter in sozialen Medien echte Beziehungen durch die Suche nach Selbstbestätigung ersetzen. Solange man nur das perfekte Abbild pflegt und alles Unvollkommene ausblendet, macht scheinbarer Überfluss an Aufmerksamkeit (copia) menschlich einsam (inops) – erst der Blick vom eigenen Bild weg auf das Gegenüber ermöglicht reale Begegnung.",
+        "criteria": [
+          "Kernmotiv (Spiegelbild vs. reale Begegnung) auf Narziss bezogen.",
+          "Tragfähiger Vergleich zur digitalen Selbstinszenierung.",
+          "Eigene begründete Stellungnahme formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Verstehe die Doppeldeutigkeit von sitis.",
+          "before": "dum sitim sedare cupit, sitis altera crevit",
+          "after": "",
+          "options": [
+            "Körperlicher Durst weicht dem Verlangen nach dem Bild",
+            "Das Wasser der Quelle versiegt sofort",
+            "Narziss findet im Wald eine zweite Jagdquelle"
+          ],
+          "answer": "Körperlicher Durst weicht dem Verlangen nach dem Bild",
+          "explanation": "sitis wechselt vom wörtlichen Durst zur übertragenen Leidenschaft."
+        },
+        {
+          "label": "Erkenne das Stilmittel der Versteinerung.",
+          "before": "ut e Pario formatum marmore signum",
+          "after": "",
+          "options": [
+            "Vergleich zeigt Reglosigkeit und Kälte der Selbstschau",
+            "Lob eines griechischen Tempels in Athen",
+            "Erinnerung an eine gewonnene Schlacht"
+          ],
+          "answer": "Vergleich zeigt Reglosigkeit und Kälte der Selbstschau",
+          "explanation": "Narziss erstarrt schon vor seinem Tod zu einer Statue."
+        },
+        {
+          "label": "Deute das Schluss-Oxymoron.",
+          "before": "inopem me copia fecit",
+          "after": "",
+          "options": [
+            "Selbstgenügsamkeit verhindert echte Erfüllung",
+            "Armut entsteht durch lange Seefahrten",
+            "Viele Freunde schaden dem Ansehen"
+          ],
+          "answer": "Selbstgenügsamkeit verhindert echte Erfüllung",
+          "explanation": "Wo Begehrender und Begehrtes identisch sind, bleibt der Mensch allein."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-pyramus",
+    "stage": "mythos",
+    "title": "Binnenerzählung: Pyramus und Thisbe",
+    "skill": "Kompositionstechnik der Rahmung und tragisches Missverständnis in Met. 4 analysieren",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-21",
+      "L11-25",
+      "L11-48"
+    ],
+    "paragraphs": [
+      "Wie verknüpft Ovid 250 verschiedene Sagen zu einem einzigen fortlaufenden Gedicht? Durch geschickte Kompositionstechnik – besonders durch Rahmenerzählungen: Im vierten Buch weigern sich die Töchter des Minyas, das Fest des Bacchus mitzufeiern, und erzählen sich beim Spinnen (lana sua fila sequente) Geschichten. Eine davon ist die orientalische Sage von Pyramus und Thisbe (Met. 4,55–166), die gar nicht aus Griechenland stammt.",
+      "Die beiden schönsten jungen Leute Babylons wohnen Wand an Wand. Ihre Väter verbieten die Ehe (sed vetuere patres), doch dadurch brennt ihre Liebe nur noch heißer – eine allgemeingültige Erfahrung, die Ovid mit einer Sentenz hervorhebt: quoque magis tegitur, tectus magis aestuat ignis.",
+      "Ein schmaler Riss in der gemeinsamen Hauswand wird zum Kommunikationskanal (vocis iter). Beide reden die Mauer sogar direkt an (Apostrophe: „Invide paries, quid amantibus obstas?“). Später verabreden sie eine nächtliche Flucht – und ein Missverständnis am Maulbeerbaum führt zu beider Tod und färbt die weißen Früchte rot."
+    ],
+    "material": "'Pyramus et Thisbe, iuvenum pulcherrimus alter,\naltera, quas Oriens habuit, praelata puellis,\ncontiguas tenuere domos, ubi dicitur altam\ncoctilibus muris cinxisse Semiramis urbem.\nnotitiam primosque gradus vicinia fecit,\ntempore crevit amor; taedae quoque iure coissent,\nsed vetuere patres: quod non potuere vetare,\nex aequo captis ardebant mentibus ambo.\nconscius omnis abest; nutu signisque loquuntur,\nquoque magis tegitur, tectus magis aestuat ignis.\nfissus erat tenui rima, quam duxerat olim,\ncum fieret, paries domui communis utrique.\nid vitium nulli per saecula longa notatum -\nquid non sentit amor? - primi vidistis amantes\net vocis fecistis iter, tutaeque per illud\nmurmure blanditiae minimo transire solebant.\nsaepe, ubi constiterant hinc Thisbe, Pyramus illinc,\ninque vices fuerat captatus anhelitus oris,\n\"invide\" dicebant \"paries, quid amantibus obstas?\nquantum erat, ut sineres toto nos corpore iungi\naut, hoc si nimium est, vel ad oscula danda pateres?",
+    "materialLabel": "Ovid, Metamorphosen 4,55–75 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met4",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Erzählaufbau von Pyramus und Thisbe",
+      "caption": "Vom Verbot über den Wandriss in die Tragödie – eingebettet in die Erzählrunde der Minyastöchter.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Rahmen: Erzählrunde",
+          "badge": "Binnenerzählung",
+          "detail": "Eine Minyastochter erzählt die fremde Sage aus Babylon beim Wollespinnen, bis Bacchus die Schwestern verwandelt."
+        },
+        {
+          "id": "part-2",
+          "label": "Verbot & Wandriss",
+          "badge": "vetuere patres",
+          "detail": "Das elterliche Verbot verstärkt die Liebe; der heimliche Wandriss lässt Blicke und Flüstern zu."
+        },
+        {
+          "id": "part-3",
+          "label": "Anrede der Mauer",
+          "badge": "invide paries",
+          "detail": "Die Apostrophe an die „neidische Wand“ bereitet das verhängnisvolle Treffen in der Nacht vor."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet die bildliche Wendung quoque magis tegitur, tectus magis aestuat ignis (Met. 4,64)?",
+      "answer": "Je stärker ein Feuer verdeckt wird, desto heftiger glüht es – ebenso wächst verbotene Liebe im Verborgenen.",
+      "wrong": [
+        "Wenn man die Fackeln der Hochzeit auslöscht, verlischt auch die Zuneigung.",
+        "Das Feuer zerstört bereits in Babylon die Stadtmauer der Semiramis."
+      ],
+      "explanation": "quo … magis … magis („je mehr … desto mehr“) verknüpft die Feuermetapher (ignis) mit heimlicher Leidenschaft.",
+      "hint": "Übersetze quo … magis … magis und beachte die Bedeutung von ignis in der Liebesdichtung.",
+      "language": "de"
+    },
+    "takeaway": "Ovid nutzt die Binnenerzählung der Minyastöchter, um auch eine orientalische Liebestragödie ins Epos einzuflechten und über den Maulbeerbaum als Metamorphose zu verankern.",
+    "practice": [
+      {
+        "prompt": "Welches zweigliedrige Stilmittel verwendet Ovid in invide … paries (direkte Anrede an einen unbelebten Gegenstand)?",
+        "answers": [
+          "Apostrophe",
+          "Personifikation"
+        ],
+        "hint": "Die Liebenden sprechen die Mauer an, als könnte sie hören und neiden.",
+        "feedback": "Mit der Apostrophe „neidische Wand“ behandeln die Liebenden das Hindernis wie einen lebendigen Gegner."
+      },
+      {
+        "prompt": "Welches Wort in Vers 60 steht metonymisch für eine rechtmäßige Hochzeit (… quoque iure coissent)?",
+        "answers": [
+          "taedae",
+          "Fackeln"
+        ],
+        "hint": "Gemeint sind die Hochzeitsfackeln im Plural.",
+        "feedback": "taedae (Hochzeitsfackeln) steht als Metonymie für die Eheschließung."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 4,59–68 (notitiam … vidistis amantes) und erkläre, warum der Dichter in Vers 68 direkt von der 3. in die 2. Person Plural wechselt.",
+        "model": "Bekanntschaft und erste Schritte schuf die Nachbarschaft, mit der Zeit wuchs die Liebe; sie wären auch durch das Recht der Hochzeitsfackeln zusammengekommen, doch die Väter verboten es: Was sie aber nicht verbieten konnten, beide brannten gleichermaßen mit gefesselten Herzen. Kein Mitwisser ist da; durch Nicken und Zeichen sprechen sie, und je mehr es verdeckt wird, desto heftiger glüht das verdeckte Feuer. Gespalten war durch einen schmalen Riss, den sie einst gezogen hatte, als sie errichtet wurde, die beiden Häusern gemeinsame Wand. Diesen Fehler, der niemandem durch lange Jahrhunderte aufgefallen war – was bemerkt die Liebe nicht? –, habt ihr Liebenden als Erste gesehen. Der Wechsel zur Anrede (vidistis amantes) zieht das Publikum unmittelbar in die Intimität der Entdeckung hinein.",
+        "criteria": [
+          "Irrealis coissent („wären zusammengekommen“) korrekt übersetzt.",
+          "Metapher aestuat ignis und Relativverschränkung (quam / quod) treffend gelöst.",
+          "Wirkung des Personenwechsels (Apostrophe an die Liebenden) benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Pyramus und Thisbe werden zum Vorbild für Shakespeares Romeo und Julia. Erkläre, welche menschliche Grunderfahrung hinter beiden Geschichten steht und wie Ovid mit dem Motiv des verbotenen Kontakts durch die Wand zugleich Mitgefühl und leise Komik erzeugt.",
+        "model": "Beide Werke erzählen vom Konflikt zwischen elterlichen Vorgaben oder verfeindeten Familien und der freien Entscheidung junger Menschen, sowie von tragischer Übereilung ohne sichere Information. Bei Ovid mischt sich rührende Treue mit sanfter Komik, wenn beide auf verschiedenen Seiten stehen, in den Mauerriss küssen und die „neidische Wand“ höflich anflehen – typisch für Ovids Spiel zwischen Pathos und Witz.",
+        "criteria": [
+          "Menschliche Grunderfahrung (Liebe gegen Verbot, Kommunikation) herausgearbeitet.",
+          "Mischung aus Tragik und leichter Ironie bei der Wandszene erkannt.",
+          "Vergleich zur späteren Tradition (z. B. Romeo und Julia) geleistet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Erzähltechnik zu.",
+          "before": "Minyastöchter erzählen beim Spinnen",
+          "after": "",
+          "options": [
+            "Binnenerzählung in einer Rahmenerzählung",
+            "historische Rede vor dem Senat",
+            "Briefwechsel mit dem Kaiser"
+          ],
+          "answer": "Binnenerzählung in einer Rahmenerzählung",
+          "explanation": "So verwebt Ovid sehr verschiedene Sagenkreise kunstvoll."
+        },
+        {
+          "label": "Deute die Metonymie der Ehe.",
+          "before": "taedae quoque iure coissent",
+          "after": "",
+          "options": [
+            "sie hätten rechtmäßig geheiratet",
+            "sie hätten die Mauer angezündet",
+            "sie wären nachts geflohen"
+          ],
+          "answer": "sie hätten rechtmäßig geheiratet",
+          "explanation": "taedae (Hochzeitsfackeln) stehen bildlich für die Ehe."
+        },
+        {
+          "label": "Verbinde die Sentenz mit der Handlung.",
+          "before": "tectus magis aestuat ignis",
+          "after": "",
+          "options": [
+            "das Verbot steigert die Heimlichkeit und Leidenschaft",
+            "die Eltern versöhnen sich rasch",
+            "das Wasser löscht den Brand"
+          ],
+          "answer": "das Verbot steigert die Heimlichkeit und Leidenschaft",
+          "explanation": "Widerstand facht die Liebe nur weiter an."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-daedalus",
+    "stage": "mythos",
+    "title": "Daedalus und Icarus: Die Kunst des Fliegens",
+    "skill": "Technisches Erfinden, Maßhalten (medio limite) und Bruegels Ikarus-Bild im Zusammenhang erfassen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-20",
+      "L11-25",
+      "L11-26"
+    ],
+    "paragraphs": [
+      "Während die Ars amatoria (Klasse 10) denselben Mythos noch als heiter-spielerisches Beispiel dafür nutzt, wie man sich mit Kunstgriff befreit, entfaltet Ovid im achten Buch der Metamorphosen (Met. 8,183–235) das volle Drama von Erfindergeist, Vaterangst und jugendlichem Übermut.",
+      "König Minos hält den Baumeister Daedalus auf Kreta fest. Da Land und Meer versperrt sind, bleibt nur der Himmel (caelum certe patet): Daedalus richtet seinen Geist auf unbekannte Künste und „ändert die Natur“ (ignotas animum dimittit in artes naturamque novat). Er ordnet Federn wie eine Hirtenflöte (Panflöte), bindet sie mit Leinen und Wachs, während der kleine Icarus ahnungslos mit seiner eigenen Gefahr spielt (ignarus sua se tractare pericla).",
+      "Vor dem Start mahnt der Vater zur Mitte: medio ut limite curras – nicht zu tief am Wasser und nicht zu nah an der Sonne. Doch Icarus vergisst den Führer, steigt höher, das Wachs schmilzt und er stürzt ins nach ihm benannte Ikarische Meer. Pieter Bruegels berühmtes Gemälde (um 1558) rückt den Sturz des Icarus winzig an den Bildrand rechts, während Bauer, Hirte und Angler unbeirrt ihrer Arbeit nachgehen."
+    ],
+    "material": "Daedalus interea Creten longumque perosus\nexilium tactusque loci natalis amore\nclausus erat pelago. 'terras licet' inquit 'et undas\nobstruat: et caelum certe patet; ibimus illac:\nomnia possideat, non possidet aera Minos.'\ndixit et ignotas animum dimittit in artes\nnaturamque novat.\n\ninstruit et natum 'medio' que 'ut limite curras,\nIcare,' ait 'moneo, ne, si demissior ibis,\nunda gravet pennas, si celsior, ignis adurat:\ninter utrumque vola.'\n\ndeseruitque ducem caelique cupidine tractus\naltius egit iter. rapidi vicinia solis\nmollit odoratas, pennarum vincula, ceras;\ntabuerant cerae: nudos quatit ille lacertos,\nremigioque carens non ullas percipit auras,\noraque caerulea patrium clamantia nomen\nexcipiuntur aqua, quae nomen traxit ab illo.",
+    "materialLabel": "Ovid, Metamorphosen 8,183–189; 203–206 und 224–230 · Original (Auszüge)",
+    "materialLanguage": "la",
+    "art": "bruegel-icarus",
+    "sourceIds": [
+      "met8",
+      "bruegel",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "map",
+      "title": "Flugroute und Stationen von Kreta",
+      "caption": "Von der Gefangenschaft auf Kreta über das Ägäische Meer bis zum Sturz bei der Insel Icaria.",
+      "geography": {
+        "shape": "mittelmeer",
+        "water": "Mare Aegaeum",
+        "region": "Kreta · Ikaria · Cumae"
+      },
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Kreta · Werkstatt",
+          "badge": "Creta · Werk",
+          "detail": "Hier baut Daedalus die Flügel aus Federn, Leinen und Wachs und mahnt Icarus zur Mittelbahn."
+        },
+        {
+          "id": "part-2",
+          "label": "Ägäis · Sturz des Icarus",
+          "badge": "Icaria · Sturz",
+          "detail": "Von Begeisterung für den Himmel getrieben, steigt Icarus zu hoch, bis das Wachs schmilzt."
+        },
+        {
+          "id": "part-3",
+          "label": "Cumae · Ankunft",
+          "badge": "Cumae · Tempel",
+          "detail": "Nach dem Begräbnis auf Icaria flieht Daedalus weiter nach Westen und weiht Apollon seine Flügel."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet die Aussage naturamque novat (Met. 8,189) über Daedalus’ Erfindung?",
+      "answer": "Er verändert und überschreitet die von der Natur gesetzten Grenzen des menschlichen Körpers.",
+      "wrong": [
+        "Er legt einen neuen Garten mit seltenen Bäumen auf Kreta an.",
+        "Er bittet die Götter um Verzeihung, weil er das Handwerk aufgeben will."
+      ],
+      "explanation": "Indem der Mensch künstliche Flügel wie ein Vogel benutzt, erneuert er gleichsam die Naturordnung.",
+      "hint": "Verbinde ignotas artes („unbekannte Künste“) mit novare („neu machen / umgestalten“)."
+    },
+    "takeaway": "Daedalus zeigt die Verheißung und Gefahr menschlicher Technik (naturam novat): Erst wer die Grenze missachtet, stürzt ab – und wird doch nur ein kleiner Teil einer größeren Welt (Bruegel).",
+    "practice": [
+      {
+        "prompt": "Welches Substantiv-Adjektiv-Paar formuliert in Met. 8,203 Daedalus’ Rat zur „mittleren Bahn“ (im Ablativ)?",
+        "answers": [
+          "medio limite"
+        ],
+        "hint": "Suche zwischen instruit et natum und curras.",
+        "feedback": "medio limite (auf dem mittleren Weg) steht später zusammengefasst als inter utrumque vola."
+      },
+      {
+        "prompt": "Mit welcher Metapher aus der Seefahrt beschreibt Vers 228 den Verlust der Flügel (… carens)?",
+        "answers": [
+          "remigio",
+          "remigium",
+          "Ruderwerk"
+        ],
+        "hint": "Das Wort bedeutet wörtlich „Ruderwerk / Ruder“.",
+        "feedback": "remigio carens („ohne sein Ruderwerk“) vergleicht den Flügelschlag in der Luft mit dem Rudern im Meer."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 8,183–189 (Daedalus … novat) und 203–206 (medio … vola) und arbeite das Motiv des Maßhaltens heraus.",
+        "model": "Daedalus aber, der Kreta und die lange Verbannung zutiefst hasste und von der Liebe zu seinem Geburtsort berührt war, war vom Meer umschlossen. „Mag er Land und Wellen versperren“, sprach er, „der Himmel steht gewiss offen; auf jenem Weg werden wir gehen: Alles mag Minos besitzen, die Luft besitzt er nicht.“ Sprach’s und lenkt seinen Geist auf unbekannte Künste und erneuert die Natur. – Und er weist seinen Sohn an: „Dass du auf der mittleren Bahn fliegst, Icarus“, sagt er, „mahne ich, damit nicht, wenn du zu tief gehst, die Welle die Federn beschwert, wenn zu hoch, das Feuer sie versengt: Fliege zwischen beiden!“ Das Motiv des Maßhaltens (medio limite / inter utrumque) zeigt, dass technische Erfindung nur gelingt, wenn man Naturgesetze und eigene Grenzen respektiert.",
+        "criteria": [
+          "Konzessivsatz mit licet (terras licet obstruat) und omnia possideat genau übersetzt.",
+          "Komparative demissior/celsior und Finalsatz mit ne treffend wiedergegeben.",
+          "Gedanken des Maßhaltens (medio limite) am Text erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Ovids Schlussszene (Met. 8,224–230) mit Bruegels Gemälde: Wie verschiebt das Bild den Blick auf Icarus’ Schicksal, und welche Frage stellt der Mythos an modernen technischen Fortschritt?",
+        "model": "Bei Ovid steht die Tragik des abgestürzten Jungen und des verzweifelten Vaters groß im Mittelpunkt; Meer und Insel erhalten sogar seinen Namen. Bruegel hingegen kehrt die Gewichtung um: Der Pflüger schaut auf seine Furche, der Hirte in den Himmel, das Schiff fährt vorbei – Icarus’ Beine versinken beinahe unbemerkt am Rand, das alltägliche Leben der Welt geht gleichgültig weiter. Für heutige Technik (Fliegen, Raumfahrt, KI) fragt der Mythos danach, wo berechtigter Forscherdrang in Hybris und Verlust der Kontrolle umschlägt.",
+        "criteria": [
+          "Kontrast zwischen Ovids Pathos und Bruegels Bildkomposition herausgearbeitet.",
+          "Bedeutung der arbeitenden Figuren bei Bruegel gedeutet.",
+          "Transfer auf Chancen und Risiken moderner Technik begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Deute den Ausgangspunkt des Erfinders.",
+          "before": "omnia possideat, non possidet aera Minos",
+          "after": "",
+          "options": [
+            "Freiheit durch geistige Erfindung trotz Macht",
+            "Unterwerfung unter die Flotte des Minos",
+            "Bau eines Labyrinths auf dem Festland"
+          ],
+          "answer": "Freiheit durch geistige Erfindung trotz Macht",
+          "explanation": "Auch ein Alleinherrscher kann nicht den Luftraum beherrschen."
+        },
+        {
+          "label": "Ordne die beiden Gefahren zu.",
+          "before": "unda gravet vs. ignis adurat",
+          "after": "",
+          "options": [
+            "zu tief: schweres Wasser; zu hoch: Sonnenhitze",
+            "zu tief: Felsen; zu hoch: Schnee",
+            "zu tief: Sturm; zu hoch: Kälte"
+          ],
+          "answer": "zu tief: schweres Wasser; zu hoch: Sonnenhitze",
+          "explanation": "Nur der Mittelweg hält Federn und Wachs stabil."
+        },
+        {
+          "label": "Verstehe Bruegels Bildaussage.",
+          "before": "winzige Beine des Icarus neben pflügendem Bauern",
+          "after": "",
+          "options": [
+            "der Alltag der Welt geht trotz individueller Tragik weiter",
+            "alle Dorfbewohner retten den Jungen gemeinsam",
+            "Daedalus landet triumphierend auf dem Schiff"
+          ],
+          "answer": "der Alltag der Welt geht trotz individueller Tragik weiter",
+          "explanation": "Bruegel entheroisiert den Sturz durch den Blick auf die arbeitenden Menschen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-orpheus",
+    "stage": "mythos",
+    "title": "Orpheus und Eurydice",
+    "skill": "Macht und Zerbrechlichkeit des Gesangs sowie die Wirkungsgeschichte in der Musik erfassen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-17",
+      "L11-25",
+      "L11-26"
+    ],
+    "paragraphs": [
+      "Im zehnten Buch (Met. 10,40–63) steigt der Sänger Orpheus in die Unterwelt hinab, um seine am Hochzeitstag an einem Schlangenbiss gestorbene Frau Eurydice zurückzubitten. Sein Gesang zur Leier (nervosque ad verba moventem) rührt sogar die Unterwelt so tief, dass die Büßer einhalten: Tantalus vergisst seinen Durst, Ixions Rad steht still, Sisyphus sitzt auf seinem Stein, und selbst den Rachegöttinnen werden die Wangen feucht.",
+      "Pluto und Proserpina gewähren Eurydices Rückkehr unter einer einzigen Bedingung (lex): Orpheus darf sich auf dem steilen, dunklen Aufstieg nicht nach ihr umsehen (ne flectat retro sua lumina). Kurz vor dem Rand des Tageslichts siegen Sorge und Sehnsucht (metuens avidusque videndi): Orpheus dreht sich um – und Eurydice gleitet sofort zurück in den Schatten.",
+      "Ohne Vorwurf haucht sie ein letztes „Lebe wohl!“ (supremumque vale), und Orpheus erstarrt doppelt getroffen. Gerade dieser Konflikt zwischen Allmacht der Kunst und menschlicher Schwäche machte den Stoff zur Geburtsstunde der Oper: Claudio Monteverdi (L’Orfeo, 1607) und Christoph Willibald Gluck (Orfeo ed Euridice, 1762) vertonten den Mythos epochal."
+    ],
+    "material": "Talia dicentem nervosque ad verba moventem\nexsangues flebant animae; nec Tantalus undam\ncaptavit refugam, stupuitque Ixionis orbis,\nnec carpsere iecur volucres, urnisque vacarunt\nBelides, inque tuo sedisti, Sisyphe, saxo.\n\nhanc simul et legem Rhodopeius accipit heros,\nne flectat retro sua lumina, donec Avernas\nexierit valles; aut inrita dona futura.\ncarpitur adclivis per muta silentia trames,\narduus, obscurus, caligine densus opaca,\nnec procul afuerunt telluris margine summae:\nhic, ne deficeret, metuens avidusque videndi\nflexit amans oculos, et protinus illa relapsa est,\nbracchiaque intendens prendique et prendere certans\nnil nisi cedentes infelix arripit auras.\niamque iterum moriens non est de coniuge quicquam\nquesta suo (quid enim nisi se quereretur amatam?)\nsupremumque 'vale,' quod iam vix auribus ille\nacciperet, dixit revolutaque rursus eodem est.",
+    "materialLabel": "Ovid, Metamorphosen 10,40–44 und 50–63 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met10",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "flow",
+      "title": "Zwischen Kunsttriumph und Verlust",
+      "caption": "Warum Orpheus die Hölle besiegt und dennoch an einem einzigen Blick scheitert.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Macht der Musik",
+          "badge": "stupuit orbis",
+          "detail": "Tantalus, Ixion, die Danaiden und Sisyphus ruhen aus; die Eumeniden weinen zum ersten Mal."
+        },
+        {
+          "id": "part-2",
+          "label": "Bedingung des Schweigens",
+          "badge": "lex: ne flectat",
+          "detail": "Der Aufstieg durch schweigende Finsternis stellt Vertrauen und Geduld auf eine harte Probe."
+        },
+        {
+          "id": "part-3",
+          "label": "Blick & zweiter Tod",
+          "badge": "avidus videndi",
+          "detail": "Aus Sorge und Sehnsucht wendet sich Orpheus um und greift nur noch in weichende Luft."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Aus welchem Beweggrund dreht sich Orpheus laut Met. 10,56–57 nach Eurydice um?",
+      "answer": "Aus Sorge, sie könne zurückbleiben, und aus brennender Sehnsucht, sie zu sehen (metuens avidusque videndi).",
+      "wrong": [
+        "Weil Sisyphus ihn durch einen Steinwurf auf dem Pfad erschreckt.",
+        "Weil er vergessen hat, wem die Bedingungen der Unterwelt galten."
+      ],
+      "explanation": "Ovid nennt liebevolle Sorge (ne deficeret, metuens) und Sehnsucht (avidus videndi) zugleich – eine zutiefst menschliche Motivation.",
+      "hint": "Lies genau Vers 56: hic, ne deficeret, metuens …"
+    },
+    "takeaway": "Ovids Orpheus besiegt mit der Kunst sogar die Unterwelt, scheitert aber an menschlicher Sorge und Ungeduld – ein Schlüsselmythos europäischer Opern- und Musikgeschichte.",
+    "practice": [
+      {
+        "prompt": "Welches bekannte mythologische Wesen wird in Vers 44 direkt angeredet (Apostrophe: inque tuo sedisti, …, saxo)?",
+        "answers": [
+          "Sisyphus",
+          "Sisyphe"
+        ],
+        "hint": "Suche den Vokativ nach sedisti.",
+        "feedback": "Mit der Anrede Sisyphe! macht Ovid den sonst endlosen Stein-Fluch durch das Lied kurz pausieren."
+      },
+      {
+        "prompt": "Welches letzte Wort spricht Eurydice, bevor sie endgültig zurücksinkt (supremumque …)?",
+        "answers": [
+          "vale",
+          "Leb wohl"
+        ],
+        "hint": "Es steht in Anführungszeichen in Vers 62.",
+        "feedback": "Das kaum noch hörbare vale schließt die Szene im schmerzlichen Schweigen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 10,55–63 (nec procul afuerunt … eodem est) und erläutere die stilistische Wirkung des Parenthese-Satzes in Vers 61.",
+        "model": "Und nicht weit waren sie vom obersten Rand der Erde entfernt: Hier wandte der Liebende, aus Angst, sie könne zurückbleiben, und begierig, sie zu sehen, die Augen um, und augenblicklich glitt jene zurück, und während sie die Arme ausstreckte und darum rang, ergriffen zu werden und zu ergreifen, greift der Unglückliche nichts als weichende Lüfte. Und schon zum zweiten Mal sterbend beklagte sie sich über ihren Gatten überhaupt nicht – denn worüber außer darüber, dass sie geliebt wurde, hätte sie klagen sollen? –, sagte ein letztes „Leb wohl“, das jener kaum noch mit den Ohren aufnahm, und wurde wieder dorthin zurückgerissen. Die rhetorische Frage in Klammern (quid enim … amatam?) weckt unmittelbares Mitgefühl: Orpheus’ Fehler erwächst gerade aus seiner Liebe.",
+        "criteria": [
+          "Polyptoton prendique et prendere und Passiv/Deponens (relapsa est, questa) exakt übersetzt.",
+          "Potentialis/Irrealis der Frage (quereretur, acciperet) getroffen.",
+          "Funktion des Einschubs für das Verständnis von Schuld und Liebe erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Warum eignete sich gerade der Orpheus-Mythos besonders für die Opern von Monteverdi (1607) und Gluck (1762), und wie bewertest du Glucks Entscheidung, am Schluss einen versöhnlichen Ausgang (Eurydices erneute Rettung) zu wählen?",
+        "model": "Orpheus selbst ist Sänger und Musiker: In der Oper wird das Singen nicht nur über ein Thema gelegt, sondern ist das entscheidende Ereignis der Handlung, das Höllenkräfte besiegt. Während Ovid (wie Monteverdis tragische Fassung) kompromisslos zeigt, dass Kunst selbst den Tod nicht dauerhaft aufhebt und menschliche Endlichkeit bleibt, spiegelt Glucks versöhnlicher Schluss das höfisch-aufgeklärte Ideal einer gütigen Ordnung wider – nimmt der Geschichte aber die bittere Schärfe von Ovids „zweitem Tod“.",
+        "criteria": [
+          "Begründung der Musik-Thematik für die Gattung Oper geleistet.",
+          "Unterschied zwischen tragischem Original und versöhnlicher Bearbeitung bewertet.",
+          "Bezug auf Ovids Textaussage hergestellt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Unterwelt-Wirkung zu.",
+          "before": "stupuit Ixionis orbis · sedisti, Sisyphe",
+          "after": "",
+          "options": [
+            "der Gesang setzt ewige Strafen außer Kraft",
+            "die Verdammten kämpfen gegen Orpheus",
+            "Pluto verschließt alle Tore sofort"
+          ],
+          "answer": "der Gesang setzt ewige Strafen außer Kraft",
+          "explanation": "Ovid zeigt die Macht der Kunst an vier berühmten Büßern."
+        },
+        {
+          "label": "Deute den Wendepunkt.",
+          "before": "flexit amans oculos",
+          "after": "",
+          "options": [
+            "ein einziger Blick bricht die Bedingung",
+            "Orpheus erreicht sicher das Tageslicht",
+            "Eurydice weigert sich weiterzugehen"
+          ],
+          "answer": "ein einziger Blick bricht die Bedingung",
+          "explanation": "Mit dem Umwenden verliert er sie zum zweiten Mal."
+        },
+        {
+          "label": "Verstehe die rhetorische Frage.",
+          "before": "quid enim nisi se quereretur amatam?",
+          "after": "",
+          "options": [
+            "Verzeihen statt Vorwurf an den Liebenden",
+            "bittere Anklage gegen Orpheus’ Kälte",
+            "Zorn auf die Musen des Gesangs"
+          ],
+          "answer": "Verzeihen statt Vorwurf an den Liebenden",
+          "explanation": "Eurydice erkennt in dem Fehler keinen Verrat, sondern übergroße Liebe."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-pythagoras",
+    "stage": "mythos",
+    "title": "Alles wandelt sich – nichts vergeht",
+    "skill": "Die Rede des Pythagoras und den Epilog als geistigen Schlussstein der 15 Bücher erfassen",
+    "bindings": [
+      "L11-15",
+      "L11-16",
+      "L11-21",
+      "L11-22",
+      "L11-24"
+    ],
+    "paragraphs": [
+      "Im fünfzehnten und letzten Buch der Metamorphosen (Met. 15,165–180 und 871–879) bündelt Ovid die Gesamtanlage seines Epos: Alle vorherigen Mythen – von Chaos und Weltaltern über Daphne, Narziss und Icarus bis zum römischen Königtum – erhalten in der großen Rede des Philosophen Pythagoras ein philosophisches Prinzip.",
+      "Dessen Leitmotiv lautet: omnia mutantur, nihil interit – alles wandelt sich, nichts geht zugrunde. Wie Wachs, das in immer neue Formen gepresst wird und doch dasselbe Wachs bleibt (utque novis facilis signatur cera figuris), wie ein Fluss, in dem Welle auf Welle treibt (cuncta fluunt), durchzieht stetiger Wandel Natur, Zeit und Weltgeschichte.",
+      "Unmittelbar auf die Verherrlichung Roms und des Augustus setzt Ovid schließlich einen stolzen Epilog (Met. 15,871–879): Iamque opus exegi – kein Blitz Jupiters, kein Feuer, kein Schwert und keine nagende Zeit (edax vetustas) kann sein Werk vernichten. Mit seinem besseren Teil (parte meliore mei), der Dichtung, erhebt er sich unsterblich über die Sterne – ein selbstbewusstes Gegenstück zur politischen Macht."
+    ],
+    "material": "omnia mutantur, nihil interit: errat et illinc\nhuc venit, hinc illuc, et quoslibet occupat artus\nspiritus eque feris humana in corpora transit\ninque feras noster, nec tempore deperit ullo,\nutque novis facilis signatur cera figuris\nnec manet ut fuerat nec formam servat eandem,\nsed tamen ipsa eadem est, animam sic semper eandem\nesse, sed in varias doceo migrare figuras.\n\nIamque opus exegi, quod nec Iovis ira nec ignis\nnec poterit ferrum nec edax abolere vetustas.\ncum volet, illa dies, quae nil nisi corporis huius\nius habet, incerti spatium mihi finiat aevi:\nparte tamen meliore mei super alta perennis\nastra ferar, nomenque erit indelebile nostrum,\nquaque patet domitis Romana potentia terris,\nore legar populi, perque omnia saecula fama,\nsiquid habent veri vatum praesagia, vivam.",
+    "materialLabel": "Ovid, Metamorphosen 15,165–172 und 871–879 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met15",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Klammer zwischen Buch 1 und Buch 15",
+      "caption": "Wie Pythagoras’ Lehre und der Epilog das Weltgedicht abrunden.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Leitmotiv der Verwandlung",
+          "badge": "omnia mutantur",
+          "detail": "Alles wandelt sich, nichts geht völlig zugrunde – auch Staaten und Epochen unterliegen dem Wandel."
+        },
+        {
+          "id": "part-2",
+          "label": "Gleichnis vom Wachs",
+          "badge": "cera · figurae",
+          "detail": "Wie formbares Wachs dieselbe Substanz behält, bleiben die Seelen und das Leben im Fluss."
+        },
+        {
+          "id": "part-3",
+          "label": "Unsterblichkeit des Werks",
+          "badge": "vivam (Epilog)",
+          "detail": "Solange man Latein liest, überdauert Ovids Dichtung Politik, Gewalt und Zeit (edax vetustas)."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welcher berühmte Leitgedanke des Pythagoras (Met. 15,165) fasst das Prinzip der gesamten Metamorphosen zusammen?",
+      "answer": "Omnia mutantur, nihil interit (Alles wandelt sich, nichts geht zugrunde).",
+      "wrong": [
+        "Nihil mutatur, omnia semel intereunt (Nichts wandelt sich, alles vergeht auf einmal).",
+        "Solus Augustus sine ulla mutatione regnabit (Allein Augustus herrscht ohne jeden Wandel)."
+      ],
+      "explanation": "Pythagoras erklärt damit den unaufhörlichen Formenwechsel von Natur, Seele und Geschichte als Grundgesetz des Epos.",
+      "hint": "Lies die allerersten vier Wörter des Textauszugs."
+    },
+    "takeaway": "Buch 15 schließt den Kreis zum Proömium: Alles ist im Wandel (omnia mutantur, nihil interit), doch gerade die Dichtung verleiht dem Werk dauerhafte Unsterblichkeit (vivam).",
+    "practice": [
+      {
+        "prompt": "Mit welchem Bild aus dem Alltag veranschaulicht Pythagoras in Vers 169–171 das Gleichbleiben im Gestaltwandel?",
+        "answers": [
+          "cera",
+          "Wachs"
+        ],
+        "hint": "Suche in utque novis facilis signatur … figuris.",
+        "feedback": "Das knetbare Wachs (cera) nimmt ständig neue Siegelbilder (figurae) an, bleibt aber derselbe Stoff."
+      },
+      {
+        "prompt": "Welches lateinische Wort bildet das allerletzte, stolz gesetzte Wort der gesamten Metamorphosen (Buch 15, Vers 879)?",
+        "answers": [
+          "vivam"
+        ],
+        "hint": "Es ist die 1. Person Singular Futur von vivere („ich werde leben“).",
+        "feedback": "Mit dem einen Wort vivam beschließt Ovid sein 15-Bücher-Epos im bewussten Wettstreit mit der Zeit."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze den Epilog (Met. 15,871–879: Iamque opus exegi … vivam) und zeige, wie die Wortstellung das Schlusswort vorbereitet.",
+        "model": "Und schon habe ich ein Werk vollendet, das weder der Zorn Jupiters noch Feuer noch Schwert noch die gefräßige Zeit vernichten kann. Wann jener Tag will, der über nichts außer über diesen Körper Recht hat, mag er mir die Spanne der ungewissen Lebenszeit beenden: Mit meinem besseren Teil werde ich dennoch unvergänglich über die hohen Sterne getragen werden, und mein Name wird unauslöschlich sein, und soweit sich die römische Macht über bezwungene Länder erstreckt, werde ich vom Mund des Volkes gelesen werden und durch alle Jahrhunderte im Ruhm, wenn die Ahnungen der Dichter etwas Wahres enthalten, leben. Durch die weite Sperrung (Hyperbaton) zwischen „perque omnia saecula“ und dem allerletzten Verb „vivam“ hallt das Überleben über alle Zeit hinweg am Schluss nach.",
+        "criteria": [
+          "Aufzählung der vier Bedrohungen (Iovis ira, ignis, ferrum, edax vetustas) genau übersetzt.",
+          "Gegensatz zwischen Sterblichkeit des Körpers und Dauer der Dichtung herausgearbeitet.",
+          "Wirkung des Schlussworts vivam mit Sperrung erklärt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Während das Proömium (Met. 1,4) bis „zu meiner Zeit“ führt und Buch 15 Augustus preist, ruft Ovid kurz vor Schluss die Lehre vom ständigen Wandel (omnia mutantur) auf und stellt sein Werk über „Jupiters Zorn“ (Iovis ira). Welche verdeckte Spannung gegenüber dem Prinzipat lässt sich darin erkennen?",
+        "model": "Wenn nach Pythagoras alles im Fluss bleibt und Weltreiche wie Troja oder Athen aufsteigen und vergehen, gilt dieses Gesetz unausgesprochen auch für Roms Gegenwart unter Augustus. Indem Ovid sein eigenes Werk ausdrücklich vor „Jupiters Zorn“ – einer gängigen Umschreibung für den Zorn des Herrschers – für unzerstörbar erklärt, behauptet der verbannte oder gefährdete Dichter die Freiheit des Wortes gegen politische Allmacht.",
+        "criteria": [
+          "Konsequenz des Wandelsatzes auf Reiche und Herrschaft bezogen.",
+          "Doppeldeutigkeit von Iovis ira im historischen Kontext (Prinzipat / Exil) gedeutet.",
+          "Eigenständige Begründung zum Verhältnis von Kunst und Macht."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Wachsgleichnis zu.",
+          "before": "novis signatur cera figuris",
+          "after": "",
+          "options": [
+            "Substanz bleibt bei wechselnder äußerer Form",
+            "die Natur zerbricht endgültig ins Chaos",
+            "Gesetze werden auf Wachs statt Bronze geschrieben"
+          ],
+          "answer": "Substanz bleibt bei wechselnder äußerer Form",
+          "explanation": "Das Wachs-Bild veranschaulicht Kontinuität mitten im Wandel."
+        },
+        {
+          "label": "Bestimme die vier Mächte im Epilog.",
+          "before": "Iovis ira, ignis, ferrum, edax vetustas",
+          "after": "",
+          "options": [
+            "Gewalten, die dem Gedicht nichts anhaben können",
+            "Gaben des Goldenen Zeitalters",
+            "Werkzeuge des Bildhauers Pygmalion"
+          ],
+          "answer": "Gewalten, die dem Gedicht nichts anhaben können",
+          "explanation": "Weder Herrscherzorn noch Krieg noch Zeit zerstören das Werk."
+        },
+        {
+          "label": "Verstehe die Gesamtanlage des Epos.",
+          "before": "Buch 1 (Chaos) → Buch 15 (Pythagoras & Epilog)",
+          "after": "",
+          "options": [
+            "philosophische Klammer um 250 Verwandlungen",
+            "reine Chronik der Konsuln Roms",
+            "unverbundene Briefsammlung"
+          ],
+          "answer": "philosophische Klammer um 250 Verwandlungen",
+          "explanation": "Das Schlussbuch deutet die Mythenreihe als universales Gesetz des Wandels."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-hexameter",
+    "stage": "mythos",
+    "title": "Daktylischer Hexameter im Detail",
+    "skill": "Daktylische Hexameter selbständig skandieren, Zäsuren und metrische Wirkung deuten sowie Verse vortragen",
+    "bindings": [
+      "L11-17",
+      "L11-18",
+      "L11-19"
+    ],
+    "paragraphs": [
+      "Jeder Vers von Ovids Metamorphosen ist ein daktylischer Hexameter aus sechs Versfüßen. Die ersten vier Füße bestehen aus einem Daktylus (— ◡ ◡) oder einem Spondeus (— —). Der fünfte Fuß ist fast immer ein Daktylus (— ◡ ◡) und sichert den typischen Schlussfall; der sechste Fuß hat zwei Silben (— ×, wobei die letzte Silbe kurz oder lang sein darf).",
+      "Prüfe jede Silbe auf ihre Länge (Quantität): Naturlang ist eine Silbe mit langem Vokal oder Diphthong (wie ae in Daedalus oder oe in coeptis); positionslang wird eine Silbe mit kurzem Vokal, wenn mindestens zwei Konsonanten folgen (auch x = ks oder z, etwa in mundi). Bei einer Elision fällt ein auslautender Vokal oder -m vor vokalischem Anlaut weg: primāqu(e) ăb ŏrīgĭnĕ.",
+      "Die Hauptzäsur liegt meist nach zweieinhalb Füßen (Penthemimeres ‖) – so in Met. 1,1 nach animus oder in Met. 1,3 nach meis. Für den verständnisgeleiteten Vortrag betone die sechs Hebungen ruhig, halte an der Penthemimeres eine knappe Atempause ein und spüre den Unterschied zwischen vielen raschen Daktylen (Bewegung) und schweren Spondeen (Spannung, Mühe)."
+    ],
+    "material": "In nova fert animus mutatas dicere formas\ncorpora; di, coeptis (nam vos mutastis et illas)\nadspirate meis primaque ab origine mundi\nad mea perpetuum deducite tempora carmen!\n\nDaedalus interea Creten longumque perosus\nexilium tactusque loci natalis amore",
+    "materialLabel": "Ovid, Metamorphosen 1,1–4 und 8,183–184 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met1",
+      "met8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "meter",
+      "title": "Sechs Füße, Zäsur und Elision am Originalvers",
+      "caption": "Klicke auf einen Vers, um Hebungen, Längen und die Zäsur im Einzelnen zu prüfen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Met. 1,1 · Penthemimeres nach animus",
+          "badge": "Met. 1,1 (3. + 4. Spondeus)",
+          "detail": "In (pos.) no-va | fert (pos.) a-ni- | mus ‖ mu- (nat.) | ta-tas (nat.) | di-ce-re | for-mas. Zwei rasche Daktylen gehen in schwere Spondeen über.",
+          "latin": "Īn nŏvă | fērt ănĭ | mūs ‖ mū | tātās | dīcĕrĕ | fōrmās | — ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×"
+        },
+        {
+          "id": "part-2",
+          "label": "Met. 1,3 · Elision primaqu(e) ab",
+          "badge": "Met. 1,3 (Elision)",
+          "detail": "ad-spi- (pos.+nat.) | ra-te me- | is ‖ pri- | maqu(e) ab o- | ri-gi-ne | mun-di. Das -e von primaque wird vor ab nicht gesprochen.",
+          "latin": "ādspī | rātĕ mĕ | īs ‖ prī | māqu(e) ăb ŏ | rīgĭnĕ | mūndī | — — | — ◡ ◡ | — ‖ — | — ◡ ◡ | — ◡ ◡ | — ×"
+        },
+        {
+          "id": "part-3",
+          "label": "Met. 1,4 · Leichtes Ausspinnen",
+          "badge": "Met. 1,4 (4 Daktylen)",
+          "detail": "Vier Daktylen (Füße 1, 2, 4, 5) geben dem „feinen Ausspinnen“ (deducite) eine flüssige Bewegung bis zum Schlusswort carmen.",
+          "latin": "ād mĕă | pērpĕtŭ | ūm ‖ dē | dūcĭtĕ | tēmpŏră | cārmĕn | — ◡ ◡ | — ◡ ◡ | — ‖ — | — ◡ ◡ | — ◡ ◡ | — ×"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welcher Versfuß steht im fünften Fuß eines regelmäßigen daktylischen Hexameters fast ausnahmslos?",
+      "answer": "ein Daktylus (— ◡ ◡, eine lange und zwei kurze Silben)",
+      "wrong": [
+        "ein Spondeus (— —, zwei lange Silben)",
+        "ein einsilbiger Schluss (×)"
+      ],
+      "explanation": "Im daktylischen Hexameter fällt der fünfte Fuß fast immer als Daktylus (— ◡ ◡) in den zweisilbigen Schlussfuß (— ×).",
+      "hint": "Schau im Schaubild besonders auf den golden markierten 5. Fuß."
+    },
+    "takeaway": "Der Hexameter zählt sechs Füße: Daktylen und Spondeen wechseln frei in Fuß 1 bis 4, Fuß 5 ist fast immer ein Daktylus, Fuß 6 zweisilbig (— ×). Tempo und Zäsur unterstützen den Sinn.",
+    "practice": [
+      {
+        "prompt": "Welcher Fachbegriff bezeichnet das Wegfallen des auslautenden -e in primaque ab beim Skandieren von Met. 1,3?",
+        "answers": [
+          "Elision",
+          "eine Elision"
+        ],
+        "hint": "Zwei Vokale an der Wortgrenze treffen aufeinander.",
+        "feedback": "Durch Elision wird primaque ab als drei Silben (pri-maqu-ab) gemessen."
+      },
+      {
+        "prompt": "Wie heißt die Hauptzäsur nach 2½ Versfüßen (etwa nach animus in Met. 1,1)?",
+        "answers": [
+          "Penthemimeres"
+        ],
+        "hint": "Griechisch für „Fünfhalber“ (5 Halbfüße).",
+        "feedback": "Die Penthemimeres teilt den Vers nach dem fünften Halbfuß in zwei spannungsvolle Hälften."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Skandiere Met. 8,183 (Daedalus interea Creten longumque perosus) vollständig in seine sechs Füße, bestimme die Zäsur und erkläre für drei Silben den Grund ihrer Länge.",
+        "model": "Dāe-dă-lŭs | īn-tĕ-rĕ- | ā ‖ Crē- | tēn lōn- | gūm-quĕ pĕ- | rō-sūs (— ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×). Hauptzäsur ist die Penthemimeres nach interea (2½ Füße). Längengründe: Dae- ist naturlang durch den Diphthong ae; in- ist positionslang durch n + t; ten- ist positionslang durch n + l (ebenso lon- durch n + g, gum- durch m + q; Cre- und ro- sind naturlang).",
+        "criteria": [
+          "Sechs Versfüße mit 5. Fuß als Daktylus exakt abgeteilt.",
+          "Penthemimeres nach interea richtig bestimmt.",
+          "Naturlänge und Positionslänge an drei Beispielen belegt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche den Rhythmus von Met. 1,1 (zwei Daktylen, dann Spondeen im 3. und 4. Fuß) mit Met. 1,4 (vier Daktylen) und notiere dazu konkrete Vortragshinweise für das laute Sprechen beider Verse.",
+        "model": "In Met. 1,1 stürmt der Anfang mit zwei Daktylen voran (In nova fert animus), bevor die beiden schweren Spondeen (mu-ta-tas) das Gewicht des Verwandelns verlangsamen und auf dicere formas zulaufen. In Met. 1,4 dagegen fließt der Vers durch vier Daktylen leicht und gleichmäßig – passend zum „fein ausgesponnenen Lied“ (deducite carmen). Vortragshinweis: Met. 1,1 nach der Zäsur bei animus breit und gedehnt auf mutatas sprechen; Met. 1,4 nach perpetuum zügig und schwebend weiterführen.",
+        "criteria": [
+          "Verteilung von Daktylen und Spondeen in beiden Versen korrekt benannt.",
+          "Rhythmische Wirkung mit der Bedeutung der Wörter verknüpft.",
+          "Konkrete Vortragsregeln (Tempo, Pause nach Zäsur) angegeben."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den 5. Fuß des Hexameters.",
+          "before": "Fuß 5 von Met. 1,1 (dicere)",
+          "after": "",
+          "options": [
+            "Daktylus (— ◡ ◡)",
+            "Spondeus (— —)",
+            "Katalexe (×)"
+          ],
+          "answer": "Daktylus (— ◡ ◡)",
+          "explanation": "Im 5. Fuß steht fast immer ein Daktylus vor dem Schluss."
+        },
+        {
+          "label": "Erkenne die Silbenregel in mundi.",
+          "before": "mun-di",
+          "after": "erste Silbe",
+          "options": [
+            "lang durch Position (n + d)",
+            "kurz vor einem Vokal",
+            "Elision am Versende"
+          ],
+          "answer": "lang durch Position (n + d)",
+          "explanation": "Zwei Konsonanten (n + d) längen die erste Silbe durch Position."
+        },
+        {
+          "label": "Zähle die Halbfüße der Penthemimeres.",
+          "before": "Zäsur nach animus / meis",
+          "after": "",
+          "options": [
+            "nach 2½ Füßen (5 Halbfüße)",
+            "nach 1 Fuß",
+            "erst am Ende des 6. Fußes"
+          ],
+          "answer": "nach 2½ Füßen (5 Halbfüße)",
+          "explanation": "Penthemimeres teilt den Vers nach der dritten Hebung."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-uebersetzungen",
+    "stage": "mythos",
+    "title": "Übersetzungsvergleich: Ovid auf Deutsch",
+    "skill": "Verschiedene Übersetzungen von Met. 8 mit dem lateinischen Original vergleichen und kritisch beurteilen",
+    "bindings": [
+      "L11-15",
+      "L11-20",
+      "L11-45",
+      "L11-47"
+    ],
+    "paragraphs": [
+      "Eine zweisprachige Ausgabe hilft beim Erschließen großer Werkezusammenhänge – doch keine Übersetzung gibt ein lateinisches Gedicht ohne Verlust wieder. Wer nur Prosa wählt, rettet oft genauen Sinn und Satzbau, verliert aber Klang und Rhythmus. Wer deutsche Hexameter nachbildet, wahrt den Versfluss, muss aber Wortstellung und Bilder oft umbauen.",
+      "Ein klassisches Beispiel ist Johann Heinrich Voß’ berühmte Hexameter-Übertragung von 1798 zu Daedalus (Met. 8,183–189). Vergleiche etwa Vers 183–184: Aus dem knappen Partizip perosus („zutiefst hassend“) macht Voß das finite Verb „haßt indessen“, aus Creten wird „die kerkernde Kreta“ – ein Zusatz, der den Vers auffüllt und zugleich das Gefühl der Gefangenschaft verstärkt.",
+      "Für die nächste Passage (Met. 8,188–189: dixit et ignotas animum dimittit in artes naturamque novat) schreibt Voß eindrucksvoll: „Sprach’s: und wendet den Geist auf unerspähete Künste, Und schafft neue Natur.“ Prüfe beim Vergleich stets Wortwahl, Satzbau und äußere Form!"
+    ],
+    "material": "Daedalus interea Creten longumque perosus\nexilium tactusque loci natalis amore\nclausus erat pelago. 'terras licet' inquit 'et undas\nobstruat: et caelum certe patet; ibimus illac:\nomnia possideat, non possidet aera Minos.'\ndixit et ignotas animum dimittit in artes\nnaturamque novat.",
+    "materialLabel": "Ovid, Metamorphosen 8,183–189 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Johann Heinrich Voß, Übersetzung (1798, Projekt Gutenberg-DE) · Vergleichstext",
+      "language": "de",
+      "text": "Dädalus haßt indessen die kerkernde Kreta, wohin ihn\nLange verbannt das Geschick, und, gelockt von der Liebe der Heimat,\nWar er umschlossen vom Meer. So werde denn Land und Gewässer,\nRief er, gesperrt; doch öffnet der Himmel sich: dort sei die Laufbahn!\nAlles beherrsch' auch Minos, die Luft beherrschet er doch nicht!\nSprach's: und wendet den Geist auf unerspähete Künste,\nUnd schafft neue Natur."
+    },
+    "sourceIds": [
+      "met8",
+      "ovid_de",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Wörtliche Prosa gegen Hexameter-Übertragung",
+      "caption": "Kriterien für den kritischen Vergleich zwischen Ausgangstext und Übersetzung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Äußere Form",
+          "badge": "Hexameter vs. Prosa",
+          "detail": "Voß erhält sechsfüßige Hexameter; eine Prosaübersetzung verzichtet auf das Versmaß."
+        },
+        {
+          "id": "part-2",
+          "label": "Wortwahl & Zusätze",
+          "badge": "kerkernde · Geschick",
+          "detail": "Um deutsche Verse zu füllen, ergänzt Voß Wörter wie „kerkernd“ oder „das Geschick“, die Ovid so nicht hat."
+        },
+        {
+          "id": "part-3",
+          "label": "Satzbau & Aussage",
+          "badge": "Syntaktische Treue",
+          "detail": "Genaue Prosa bewahrt Partizipien und logische Bezüge enger als die freie Versdichtung."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche bewusste Abweichung vom lateinischen Wortlaut zeigt Voß’ Vers „Dädalus haßt indessen die kerkernde Kreta, wohin ihn Lange verbannt das Geschick“?",
+      "answer": "Er ergänzt „kerkernd“ und „das Geschick“, um Metrum und Bildkraft im deutschen Hexameter auszufüllen.",
+      "wrong": [
+        "Er übersetzt Kreta fälschlich als Ägypten.",
+        "Er lässt die Liebe zur Heimat (loci natalis amore) völlig weg."
+      ],
+      "explanation": "Im Lateinischen steht nur Creten longumque perosus exilium; „kerkernde“ und „das Geschick“ sind metrische und stilistische Zusätze von Voß.",
+      "hint": "Vergleiche Wort für Wort Met. 8,183–184 mit den ersten zwei Zeilen von Voß.",
+      "language": "de"
+    },
+    "takeaway": "Jede Übersetzung trifft Entscheidungen zwischen Formtreue (Versmaß, Klang) und Worttreue (genaue Konstruktion, keine Zusätze) – eine zweisprachige Ausgabe ersetzt niemals den Blick ins Original.",
+    "practice": [
+      {
+        "prompt": "Welches deutsche Partizip setzt Voß zusätzlich vor „Kreta“, das so nicht im lateinischen Text steht?",
+        "answers": [
+          "kerkernde",
+          "die kerkernde"
+        ],
+        "hint": "Es steht in der ersten Zeile von Voß’ Übersetzung.",
+        "feedback": "„kerkernde“ macht das eingesperrte Gefühl deutlich, stammt aber vom Übersetzer."
+      },
+      {
+        "prompt": "Welchen lateinischen Satz gibt Voß am Ende knapp mit „Und schafft neue Natur“ wieder?",
+        "answers": [
+          "naturamque novat",
+          "naturam novat"
+        ],
+        "hint": "Es sind die letzten zwei Wörter des lateinischen Auszugs.",
+        "feedback": "Hier gelingt es Voß, Ovids Kürze im deutschen Hexameter exakt einzufangen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Formuliere eine eigene präzise Prosaübersetzung von Met. 8,183–189 und vergleiche sie an zwei Stellen nach Form, Wortwahl und Satzbau mit der Übertragung von Johann Heinrich Voß.",
+        "model": "Eigene Prosa: Unterdessen war Daedalus, der Kreta und die lange Verbannung zutiefst hasste und von der Liebe zu seinem Geburtsort berührt war, vom Meer eingeschlossen. „Mag er Land und Wellen versperren“, sprach er, „aber der Himmel steht gewiss offen; auf jenem Weg werden wir gehen: Alles mag er besitzen, die Luft besitzt Minos nicht.“ So sprach er, lenkt seinen Geist auf unbekannte Künste und erneuert die Natur. Vergleich: 1. Satzbau/Wortwahl: Ovid nennt kein „Geschick“ (bei Voß ergänzt), und „erneuert die Natur“ (novat) betont die Umgestaltung stärker als „schafft neue Natur“. 2. Äußere Form: Meine Prosa erhält die Partizipien (perosus, tactus) und Tempora (dimittit, novat) genau; Voß ordnet sie dem deutschen Hexameter unter.",
+        "criteria": [
+          "Eigene Prosaübersetzung nah am lateinischen Text verfasst.",
+          "Zwei konkrete Abweichungen bei Voß belegt.",
+          "Kriterien Form, Wortwahl und Satzbau angewendet."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Wann ist eine zweisprachige Ausgabe beim Lesen ganzer Bücher der Metamorphosen hilfreich, und wann führt sie in die Irre? Begründe am Beispiel von Voß’ Text.",
+        "model": "Beim kursorischen Überblick über mehrere hundert Verse einer mythologischen Episode hilft eine Übersetzung, Handlungsfäden, Namen und Sinnzusammenhänge rasch zu erfassen. Sobald es aber auf Stilmittel, Wortspiele (wie omnia possideat, non possidet) oder genaue Syntax ankommt, verleitet eine freie Versübertragung wie die von Voß leicht zu Irrtümern (z. B. durch hinzugedichtete Wörter wie „kerkernd“ oder geänderte Zeitstufen), sodass immer das lateinische Original geprüft werden muss.",
+        "criteria": [
+          "Nutzen für den größeren inhaltlichen Zusammenhang benannt.",
+          "Grenzen und Risiken bei Analyse/Stilmitteln begründet.",
+          "Konkretes Beispiel aus Met. 8 / Voß angeführt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Prüfe das Kriterium Form.",
+          "before": "Johann Heinrich Voß (1798)",
+          "after": "",
+          "options": [
+            "bildet antike Hexameter im Deutschen nach",
+            "schreibt reine Stichpunkte ohne Satzbau",
+            "übersetzt in gereimte Knittelverse"
+          ],
+          "answer": "bildet antike Hexameter im Deutschen nach",
+          "explanation": "Voß überträgt das metrische Prinzip in betonte und unbetonte deutsche Silben."
+        },
+        {
+          "label": "Finde die freie Ergänzung.",
+          "before": "die kerkernde Kreta · das Geschick",
+          "after": "",
+          "options": [
+            "metrische und bildhafte Zusätze des Übersetzers",
+            "wörtliche Entsprechungen für Creten perosus",
+            "Anmerkungen aus Ciceros Briefen"
+          ],
+          "answer": "metrische und bildhafte Zusätze des Übersetzers",
+          "explanation": "Sie stammen aus dem Ausdruckswillen von Voß, nicht wörtlich aus Ovid."
+        },
+        {
+          "label": "Bewerte den Einsatz zweisprachiger Ausgaben.",
+          "before": "Übersetzung neben dem Original",
+          "after": "",
+          "options": [
+            "Orientierung im Ganzen, Prüfung immer am Lateinischen",
+            "ersetzt jedes eigene Wörterbuch völlig",
+            "beweist automatisch die richtige Metrik"
+          ],
+          "answer": "Orientierung im Ganzen, Prüfung immer am Lateinischen",
+          "explanation": "Große Zusammenhänge erschließen sich schnell, Feinheiten zeigt nur der Urtext."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-ovid-rezeption",
+    "stage": "mythos",
+    "title": "Verwandlungen bis in die Gegenwart",
+    "skill": "Den nachhaltigen Einfluss von Ovids Metamorphosen auf Literatur, bildende Kunst und Musik nachweisen",
+    "bindings": [
+      "L11-15",
+      "L11-26",
+      "L11-49"
+    ],
+    "paragraphs": [
+      "Kaum ein antikes Werk hat die europäische Kultur so tief geprägt wie Ovids Metamorphosen. Im Mittelalter deutete man die Mythen oft christlich-allegorisch um (Ovide moralisé); in der Renaissance und im Barock wurden sie zum Bildhandbuch für Maler, Bildhauer und Dichter – von Tizian und Bernini (Apollo und Daphne in Marmor, genau im Moment der Verwandlung!) bis zu Shakespeares Sommernachtstraum.",
+      "In der Musik bildeten Ovids Mythen den Stoff für frühe Opern (Monteverdis L’Orfeo 1607, Glucks Orfeo 1762) bis ins 20. Jahrhundert (etwa Benjamin Brittens Six Metamorphoses after Ovid für Oboe solo, 1951). Selbst moderne Fantasy-Romane, Comics und Filme greifen Namen, Verwandlungsmotive und moralische Fragen aus Buch 1 bis 15 auf.",
+      "Ein berühmtes Leitmotiv ist das lateinische Zitat aus dem Proömium und dem Epilog: Ob als Bildzitat zu Icarus (Bruegel, Marc Chagall, W. H. Auden im Gedicht Musée des Beaux Arts) oder als Reflexion über Identität und Körperwandel – das Original bleibt der Maßstab, an dem sich jede spätere Deutung messen lässt."
+    ],
+    "material": "Iamque opus exegi, quod nec Iovis ira nec ignis\nnec poterit ferrum nec edax abolere vetustas.\n\nquaque patet domitis Romana potentia terris,\nore legar populi, perque omnia saecula fama,\nsiquid habent veri vatum praesagia, vivam.",
+    "materialLabel": "Ovid, Metamorphosen 15,871–872 und 877–879 · Original",
+    "materialLanguage": "la",
+    "sourceIds": [
+      "met15",
+      "met8",
+      "met10",
+      "bruegel",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "timeline",
+      "title": "Drei Wege der Ovid-Rezeption in Europa",
+      "caption": "Von der antiken Vorlage über Bildhauerei und Oper bis in Literatur und Musik der Gegenwart.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Bildende Kunst",
+          "badge": "Bruegel · Bernini",
+          "detail": "Maler und Bildhauer halten den kritischen Augenblick der Verwandlung oder des Sturzes sichtbar fest."
+        },
+        {
+          "id": "part-2",
+          "label": "Musik & Oper",
+          "badge": "Monteverdi · Britten",
+          "detail": "Von der Geburtsstunde der Barockoper (Orpheus) bis zur modernen Kammermusik für Oboe."
+        },
+        {
+          "id": "part-3",
+          "label": "Literatur & Film",
+          "badge": "Shakespeare · Auden",
+          "detail": "Pyramus und Thisbe werden Komödie und Tragödie zugleich; Icarus wird zum Sinnbild moderner Gleichgültigkeit."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche Aussage Ovids im Epilog (Met. 15,877–879) hat sich über Europa und die Antike hinaus bewahrheitet?",
+      "answer": "Sein Werk wird bis heute über Sprach- und Kulturgrenzen hinweg gelesen und neu gedeutet (ore legar populi).",
+      "wrong": [
+        "Nur römische Soldaten in den Provinzen kannten den Text der Metamorphosen.",
+        "Nach dem Ende des Römischen Reiches gingen alle fünfzehn Bücher verloren."
+      ],
+      "explanation": "Ovids Dichtung überlebte das Römische Reich und inspirierte Kunst, Musik und Literatur über zwei Jahrtausende.",
+      "hint": "Deute die Verbindung von ore legar populi und perque omnia saecula … vivam."
+    },
+    "takeaway": "Ovids Prophezeiung vivam hat sich erfüllt: Seine Verwandlungsmythen wandern durch Kunst, Oper, Literatur und moderne Medien bis heute weiter.",
+    "practice": [
+      {
+        "prompt": "Welches zweigliedrige lateinische Substantiv-Adjektiv-Paar bezeichnet im Epilog die „nagende / alles verzehrende Zeit“?",
+        "answers": [
+          "edax vetustas"
+        ],
+        "hint": "Suche am Ende von Vers 872.",
+        "feedback": "edax vetustas (die gefräßige Zeit) personifiziert den unaufhaltsamen Verfall."
+      },
+      {
+        "prompt": "Welches Substantiv bedeutet im letzten Satz „Vorahnungen / Prophezeiungen“ der Dichter (vatum …)?",
+        "answers": [
+          "praesagia"
+        ],
+        "hint": "Es steht zwischen veri vatum und vivam.",
+        "feedback": "vatum praesagia: Die Prophezeiung des Dichters ist zugleich selbstbewusstes Kunstbekenntnis."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Met. 15,877–879 (quaque patet … vivam) und nenne je ein konkretes Rezeptionsbeispiel der Metamorphosen aus Literatur, bildender Kunst und Musik.",
+        "model": "Und soweit sich die römische Macht über bezwungene Länder erstreckt, werde ich vom Mund des Volkes gelesen werden und durch alle Jahrhunderte im Ruhm, wenn die Ahnungen der Dichter etwas Wahres enthalten, leben. Rezeptionsbeispiele: Literatur – William Shakespeare (Pyramus und Thisbe im Sommernachtstraum / W. H. Auden über Bruegels Icarus); bildende Kunst – Pieter Bruegel (Landschaft mit dem Sturz des Ikarus) oder Gian Lorenzo Bernini (Apollo und Daphne); Musik – Claudio Monteverdi (L’Orfeo) oder Benjamin Britten (Six Metamorphoses after Ovid).",
+        "criteria": [
+          "quaque („soweit wie“) und ore legar populi genau übersetzt.",
+          "Rezeptionsbeispiel aus Literatur, Kunst und Musik korrekt zugeordnet.",
+          "Zusammenhang zum Anspruch vivam aufgezeigt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Entwirf als kreative Rezeption das Konzept für eine kurze moderne Inszenierung (Video, Podcast oder Ausstellung) eines Verwandlungsmythos aus diesem Lernbereich: Welche Szene wählst du, und was macht sie heute aktuell?",
+        "model": "Konzept für einen dreiminütigen Podcast/Kurzclip „Daphne oder der Preis des Neins“: 1. Eingangs-Zitat von Met. 1,548–552 im Original mit ruhigem Klanghintergrund. 2. Aktualisierung als Dialog über persönliche Grenzen, Besitzansprüche und Selbstbestimmung. 3. Ausblick auf Berninis Skulptur (Wachstum mitten in der Bewegung). So wird sichtbar, dass Ovids Mythos nicht museal ist, sondern heutige Fragen zu Respekt und Unabhängigkeit berührt.",
+        "criteria": [
+          "Konkreten Ovid-Mythos aus dem Lernbereich Mythos gewählt und textnah eingebunden.",
+          "Mediales/kreatives Format (z. B. Audio, Kurzfilm, Ausstellung) klar skizziert.",
+          "Aktualitätsbezug überzeugend begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne die Kunstrichtung zu.",
+          "before": "Monteverdi (1607) · Gluck (1762)",
+          "after": "",
+          "options": [
+            "Musikgeschichte (Oper zu Orpheus)",
+            "römische Rechtssammlung",
+            "Architektur von Brücken"
+          ],
+          "answer": "Musikgeschichte (Oper zu Orpheus)",
+          "explanation": "Der Mythos vom Sänger Orpheus steht am Beginn der Oper."
+        },
+        {
+          "label": "Erkenne das Bildmotiv der Renaissance.",
+          "before": "Pieter Bruegel · Sturz des Ikarus",
+          "after": "",
+          "options": [
+            "bildende Kunst reflektiert Ovids Mythos kritisch",
+            "Illustration eines Lehrbuchs der Seefahrt",
+            "Porträt des Kaisers Augustus"
+          ],
+          "answer": "bildende Kunst reflektiert Ovids Mythos kritisch",
+          "explanation": "Bruegel stellt das Mythos-Geschehen an den Rand einer Alltagsszene."
+        },
+        {
+          "label": "Deute Ovids Selbstbewusstsein.",
+          "before": "nec edax abolere vetustas",
+          "after": "",
+          "options": [
+            "Literatur überdauert politische Macht",
+            "Bücher halten höchstens zehn Jahre",
+            "nur Steininschriften bleiben erhalten"
+          ],
+          "answer": "Literatur überdauert politische Macht",
+          "explanation": "Während Reiche sich wandeln, bleibt der Text lebendig."
+        }
+      ]
+    }
+  }
+]

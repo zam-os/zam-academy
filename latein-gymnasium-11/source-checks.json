@@ -1,0 +1,855 @@
+{
+  "checked": "2026-12-06",
+  "method": "HTTP response, real page title and SHA-256 of the fetched bytes recorded with curl and a browser User-Agent. Every Latin primary passage and literary quote in the lessons was searched verbatim in the fetched pages after normalizing whitespace, punctuation, macrons, v/u, ligatures (æ/ae in Wikisource Julius Caesar Act III), line/section numbers, and two known Latin Library print/OCR contractions (0 vitae -> O vitae in Tusc. 5,5; viris -> vir is in Erasmus, Moriae encomium 24). Translations and analytic tasks are original to this package, except the Daedalus verse translation by Johann Heinrich Voß (Projekt Gutenberg-DE) and Antony's forum speech from William Shakespeare's Julius Caesar (Wikisource Yale edition).",
+  "sources": [
+    {
+      "id": "lp",
+      "label": "LehrplanPLUS · Latein 11 Gymnasium",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein",
+      "title": "LehrplanPLUS - Gymnasium - 11 - Latein - Fachlehrpläne",
+      "response": "200 https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/latein",
+      "sha256": "acc7d9a7fb45aee632af7a159ff1d300c1ee6ed426c6ef1af3f897fa84dd3e6b"
+    },
+    {
+      "id": "sall",
+      "label": "Sallust · Bellum Catilinae (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/sall.1.html",
+      "title": "Bellum Catilinae",
+      "response": "200 https://www.thelatinlibrary.com/sall.1.html",
+      "sha256": "5b6b01282b1cf0d7abbcedcf60f924130329fe64259877e19e67b3ff2018609e"
+    },
+    {
+      "id": "cat1",
+      "label": "Cicero · In Catilinam 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/cat1.shtml",
+      "title": "Cicero: In Catilinam I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/cat1.shtml",
+      "sha256": "c7235145f4a992d2c548149d91a7bab30072c870970cd16f2217d64fb400a468"
+    },
+    {
+      "id": "phil1",
+      "label": "Cicero · Philippica 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil1.shtml",
+      "title": "Cicero: Philippic I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/phil1.shtml",
+      "sha256": "a26742163ba8ca8e2af847ab44b528e945968da13f9ec7875943f7eccc16ff25"
+    },
+    {
+      "id": "phil2",
+      "label": "Cicero · Philippica 2 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil2.shtml",
+      "title": "Cicero: Philippic II",
+      "response": "200 https://www.thelatinlibrary.com/cicero/phil2.shtml",
+      "sha256": "269b5120c77803fc16cb87a15dcdf4855aabecb739505dcd3359b10146a359b0"
+    },
+    {
+      "id": "phil3",
+      "label": "Cicero · Philippica 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil3.shtml",
+      "title": "Cicero: Philippic III",
+      "response": "200 https://www.thelatinlibrary.com/cicero/phil3.shtml",
+      "sha256": "d3f078ab1a90fd2c4ef57bfef2b1a188cae58b8dc891b40cde35e638c1cc997c"
+    },
+    {
+      "id": "phil4",
+      "label": "Cicero · Philippica 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/phil4.shtml",
+      "title": "Cicero: Philippic IV",
+      "response": "200 https://www.thelatinlibrary.com/cicero/phil4.shtml",
+      "sha256": "c08da325f850cc1fb6aca08225fb8767a96c78a5d4e114c04389df5866a85cba"
+    },
+    {
+      "id": "fam10",
+      "label": "Cicero · Epistulae ad familiares 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fam10.shtml",
+      "title": "Cicero: ad Familiares X",
+      "response": "200 https://www.thelatinlibrary.com/cicero/fam10.shtml",
+      "sha256": "3167eae105a7069e0711101ac6d0e4f4f8c14e83718a89d8acd043932338ab70"
+    },
+    {
+      "id": "fam12",
+      "label": "Cicero · Epistulae ad familiares 12 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fam12.shtml",
+      "title": "Cicero: ad Familiares XII",
+      "response": "200 https://www.thelatinlibrary.com/cicero/fam12.shtml",
+      "sha256": "3bf0935fd98db03eb5b4a5f6b94885f7f5e0c5efbb979a94943cc63efa4d3e4d"
+    },
+    {
+      "id": "shakespeare",
+      "label": "William Shakespeare · Julius Caesar, Act III (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/Julius_Caesar_(1919)_Yale/Text/Act_III",
+      "title": "Julius Caesar (1919) Yale/Text/Act III - Wikisource, the free online library",
+      "response": "200 https://en.wikisource.org/wiki/Julius_Caesar_(1919)_Yale/Text/Act_III",
+      "sha256": "e5f40567555f22df84e40561a95dcd3384d36154ce4a6f25e434bf2b437fd2e4"
+    },
+    {
+      "id": "gerome",
+      "label": "Jean-Léon Gérôme · The Death of Caesar (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar_-_Walters_37884.jpg",
+      "title": "File:Jean-Léon Gérôme - The Death of Caesar - Walters 37884.jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Death_of_Caesar_-_Walters_37884.jpg",
+      "sha256": "bac4791cc073e890c47eda65052ff6cbb8e5fcad7f0aa9d31ce59f3ca76a83bc"
+    },
+    {
+      "id": "met1",
+      "label": "Ovid · Metamorphoses, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met1.shtml",
+      "title": "Ovid: Metamorphoses I",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met1.shtml",
+      "sha256": "a9aba0de5adf9c23ea5f9cdde41484ce9984cb3c02527b73c51d463c0a6078df"
+    },
+    {
+      "id": "met3",
+      "label": "Ovid · Metamorphoses, Buch 3 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+      "title": "Ovid: Metamorphoses III",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met3.shtml",
+      "sha256": "7fad5d5d563fb0de241c87c1f54be3d9fbf5ff6a8a963f7531e6669b15b4e46c"
+    },
+    {
+      "id": "met4",
+      "label": "Ovid · Metamorphoses, Buch 4 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met4.shtml",
+      "title": "Ovid: Metamorphoses IV",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met4.shtml",
+      "sha256": "07cadf9f6819982f8ba12db31864814fb61f00999cf8a4c3ee06a989fab8a912"
+    },
+    {
+      "id": "met8",
+      "label": "Ovid · Metamorphoses, Buch 8 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met8.shtml",
+      "title": "Ovid: Metamorphoses VIII",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met8.shtml",
+      "sha256": "d48becaa55d331a02819ad231a3f81a01acec1f6dd66f5c15f0d5a8222cb2e47"
+    },
+    {
+      "id": "met10",
+      "label": "Ovid · Metamorphoses, Buch 10 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+      "title": "Ovid: Metamorphoses X",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met10.shtml",
+      "sha256": "7ae469dd07d2d64caa8f38bafa9a3369d0c11cb6ca991e0394a3bd335e3bda37"
+    },
+    {
+      "id": "met15",
+      "label": "Ovid · Metamorphoses, Buch 15 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/ovid/ovid.met15.shtml",
+      "title": "Ovid: Metamorphoses XV",
+      "response": "200 https://www.thelatinlibrary.com/ovid/ovid.met15.shtml",
+      "sha256": "077fa1f5e56bb3b5ab7c5985e093e9601239d34f358d28e024534a6322f5b886"
+    },
+    {
+      "id": "ovid_de",
+      "label": "Ovid · Metamorphosen, Dädalus in der Übertragung von Voß (Projekt Gutenberg-DE)",
+      "url": "https://projekt-gutenberg.org/authors/ovid/books/metamorphosen/chapter/37",
+      "title": "Metamorphosen – Ovid",
+      "response": "200 https://projekt-gutenberg.org/authors/ovid/books/metamorphosen/chapter/37/",
+      "sha256": "521606f64e2967f6862c4c1a01facb413f8f31e0a3bc539d808e5a3d749e18c1"
+    },
+    {
+      "id": "bruegel",
+      "label": "Pieter Bruegel d. Ä. · Landschaft mit dem Sturz des Ikarus (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_de_Oude_-_De_val_van_Icarus.jpg",
+      "title": "File:Pieter Bruegel de Oude - De val van Icarus.jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_de_Oude_-_De_val_van_Icarus.jpg",
+      "sha256": "4124f867e27422d84b351ef2dc1707b1a01ff068bc1244695729eed62d7f0e60"
+    },
+    {
+      "id": "tusc1",
+      "label": "Cicero · Tusculanae disputationes, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc1.shtml",
+      "title": "Cicero: Tusculan Disputations I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/tusc1.shtml",
+      "sha256": "d8a01534b917b6fafb14003eb61b17f153a2a636d7adf04c30ebb91512722e53"
+    },
+    {
+      "id": "tusc5",
+      "label": "Cicero · Tusculanae disputationes, Buch 5 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+      "title": "Cicero: Tusculan Disputations V",
+      "response": "200 https://www.thelatinlibrary.com/cicero/tusc5.shtml",
+      "sha256": "b89a7df90bd9736c0a6c495eae73e999425fcc726930c890dda9019e35495e55"
+    },
+    {
+      "id": "nd1",
+      "label": "Cicero · De natura deorum, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/nd1.shtml",
+      "title": "Cicero: De Natura Deorum I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/nd1.shtml",
+      "sha256": "a406329796cfa33acb7f821c8ce69dba5cb1ac6986d76d1367a1552b283b1b20"
+    },
+    {
+      "id": "fin1",
+      "label": "Cicero · De finibus, Buch 1 (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/cicero/fin1.shtml",
+      "title": "Cicero: de Finibus I",
+      "response": "200 https://www.thelatinlibrary.com/cicero/fin1.shtml",
+      "sha256": "9e3eed19ac488f7ca4807f059da8b2eb07f4caa3e16915bc4b8da4b4a9aa6d5d"
+    },
+    {
+      "id": "erasmus",
+      "label": "Erasmus von Rotterdam · Moriae encomium (The Latin Library)",
+      "url": "https://www.thelatinlibrary.com/erasmus/moriae.shtml",
+      "title": "Eramus: The Praise of Folly",
+      "response": "200 https://www.thelatinlibrary.com/erasmus/moriae.shtml",
+      "sha256": "8ca09b6a1efcc51f16dcea7d3ae69075bb4bda499db1fbae83262658666724b5"
+    },
+    {
+      "id": "david",
+      "label": "Jacques-Louis David · Der Tod des Sokrates (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+      "title": "File:David - The Death of Socrates.jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+      "sha256": "d22b50d5d4124041ce9963e7fbab50b7b02073b4003eb582ca2ceee81d4da6ad"
+    },
+    {
+      "id": "raffael",
+      "label": "Raffael · Die Schule von Athen (Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "title": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg - Wikimedia Commons",
+      "response": "200 https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "sha256": "0c74362d2ad5acb99263f01fb06691473f9be016d962f426a8258012e315a6f7"
+    }
+  ],
+  "scansion": {
+    "checked": "2026-12-06",
+    "tools": [
+      "Manual prosodic quantity & caesura audit checked against Latin vowel lengths, position rules, elision, and standard critical scansion of Ovid's Metamorphoses (Book 1,1-4; Book 8,183; Book 8,187)."
+    ],
+    "lines": [
+      {
+        "text": "In nova fert animus mutatas dicere formas",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 1,1",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×",
+        "note": "In and fert are long by position; -mus is lengthened before initial m- (Penthemimeres after animus); mu-ta-tas are all long (feet 3-4 spondees)."
+      },
+      {
+        "text": "corpora; di, coeptis (nam vos mutastis et illas)",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 1,2",
+        "feet": "— ◡ ◡ | — — | — ‖ — | — — | — ◡ ◡ | — ×",
+        "note": "Diphthongs in coeptis and long endings (-tis, vos, -tas-) create stately spondees; mutastis uses poetic syncope (-vi- omitted)."
+      },
+      {
+        "text": "adspirate meis primaque ab origine mundi",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 1,3",
+        "feet": "— — | — ◡ ◡ | — ‖ — | — ◡ ◡ | — ◡ ◡ | — ×",
+        "note": "ad- is long by position, -spi- and -meis have natural length (Penthemimeres after meis); elision in primaqu(e) ab before short o- of origine."
+      },
+      {
+        "text": "ad mea perpetuum deducite tempora carmen!",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 1,4",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ‖ — | — ◡ ◡ | — ◡ ◡ | — ×",
+        "note": "ad before m- is long by position, me-a are short; four dactyls (feet 1, 2, 4, 5) underscore the lightness of spinning out (deducite) the song."
+      },
+      {
+        "text": "Daedalus interea Creten longumque perosus",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 8,183",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×",
+        "note": "Diphthong Dae- is long, -da-lus short; final -a of interea is naturally long; Creten keeps Greek accusative -en; feet 3 and 4 are heavy spondees."
+      },
+      {
+        "text": "omnia possideat, non possidet aera Minos.",
+        "meter": "hexameter",
+        "author": "Ovid, Metamorphoses 8,187",
+        "feet": "— ◡ ◡ | — ◡ ◡ | — ‖ — | — ◡ ◡ | — ◡ ◡ | — ×",
+        "note": "pos- long by position; aera scans trisyllabically (- u u) with Greek accusative ending -a before Minos."
+      }
+    ]
+  },
+  "passages_verified": 84,
+  "passages": [
+    {
+      "lesson": "l11-sallust-prooemium",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 1,1–4 und 4,1–2 · Original"
+    },
+    {
+      "lesson": "l11-sallust-prooemium",
+      "material": "main",
+      "segment": 2,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 1,1–4 und 4,1–2 · Original"
+    },
+    {
+      "lesson": "l11-sallust-catilina",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 5,1–6 · Original"
+    },
+    {
+      "lesson": "l11-sallust-verfall",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 10,1–5 · Original"
+    },
+    {
+      "lesson": "l11-sallust-stil",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 11,4–6 · Original"
+    },
+    {
+      "lesson": "l11-sallust-caesar-cato",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 54,1–6 · Original"
+    },
+    {
+      "lesson": "l11-sallust-caesar-cato",
+      "material": "related",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Kernstelle aus Caesars Senatsrede (Sallust, Cat. 51,1–2) · Original"
+    },
+    {
+      "lesson": "l11-catilina-vergleich",
+      "material": "main",
+      "segment": 1,
+      "source": "cat1",
+      "citation": "Cicero, In Catilinam 1,1–2 · Original"
+    },
+    {
+      "lesson": "l11-catilina-vergleich",
+      "material": "related",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallusts Echo in Catilinas Rede (Sallust, Cat. 20,7–9) · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-krise",
+      "material": "main",
+      "segment": 1,
+      "source": "phil1",
+      "citation": "Cicero, Philippica 1,1–2 · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-krise",
+      "material": "main",
+      "segment": 2,
+      "source": "phil1",
+      "citation": "Cicero, Philippica 1,1–2 · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-tyrann",
+      "material": "main",
+      "segment": 1,
+      "source": "phil2",
+      "citation": "Cicero, Philippica 2,118–119 · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-libertas",
+      "material": "main",
+      "segment": 1,
+      "source": "phil3",
+      "citation": "Cicero, Philippica 3,35–36 und 4,1 · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-libertas",
+      "material": "main",
+      "segment": 2,
+      "source": "phil4",
+      "citation": "Cicero, Philippica 3,35–36 und 4,1 · Original"
+    },
+    {
+      "lesson": "l11-cicero-phil-briefe",
+      "material": "main",
+      "segment": 1,
+      "source": "fam10",
+      "citation": "Cicero, Ad familiares 10,28 (an Trebonius, Febr. 43 v. Chr.) · Original (Auszüge)"
+    },
+    {
+      "lesson": "l11-cicero-phil-briefe",
+      "material": "main",
+      "segment": 2,
+      "source": "fam10",
+      "citation": "Cicero, Ad familiares 10,28 (an Trebonius, Febr. 43 v. Chr.) · Original (Auszüge)"
+    },
+    {
+      "lesson": "l11-cicero-phil-briefe",
+      "material": "related",
+      "segment": 1,
+      "source": "phil4",
+      "citation": "Cicero vor dem Volk (Philippica 4,2) · Original"
+    },
+    {
+      "lesson": "l11-politik-manipulation",
+      "material": "main",
+      "segment": 1,
+      "source": "phil3",
+      "citation": "Cicero, Philippica 3,4 · Original"
+    },
+    {
+      "lesson": "l11-politik-manipulation",
+      "material": "related",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallusts Analyse politischer Schlagworte (Cat. 38,3–4) · Original"
+    },
+    {
+      "lesson": "l11-politik-rezeption",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, De coniuratione Catilinae 61,4–7 · Original"
+    },
+    {
+      "lesson": "l11-politik-rezeption",
+      "material": "related",
+      "segment": 1,
+      "source": "shakespeare",
+      "citation": "William Shakespeare, Julius Caesar, Akt 3, Szene 2 · Antonius’ Leichenrede (Original)"
+    },
+    {
+      "lesson": "l11-ovid-prooemium",
+      "material": "main",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,1–9 · Original"
+    },
+    {
+      "lesson": "l11-ovid-prooemium",
+      "material": "main",
+      "segment": 2,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,1–9 · Original"
+    },
+    {
+      "lesson": "l11-ovid-zeitalter",
+      "material": "main",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,89–93 und 128–136 · Original"
+    },
+    {
+      "lesson": "l11-ovid-zeitalter",
+      "material": "main",
+      "segment": 2,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,89–93 und 128–136 · Original"
+    },
+    {
+      "lesson": "l11-ovid-daphne",
+      "material": "main",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,452–455; 468–473 und 548–552 · Original"
+    },
+    {
+      "lesson": "l11-ovid-daphne",
+      "material": "main",
+      "segment": 2,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,452–455; 468–473 und 548–552 · Original"
+    },
+    {
+      "lesson": "l11-ovid-daphne",
+      "material": "main",
+      "segment": 3,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,452–455; 468–473 und 548–552 · Original"
+    },
+    {
+      "lesson": "l11-ovid-narziss",
+      "material": "main",
+      "segment": 1,
+      "source": "met3",
+      "citation": "Ovid, Metamorphosen 3,413–419; 425–426 und 463–466 · Original"
+    },
+    {
+      "lesson": "l11-ovid-narziss",
+      "material": "main",
+      "segment": 2,
+      "source": "met3",
+      "citation": "Ovid, Metamorphosen 3,413–419; 425–426 und 463–466 · Original"
+    },
+    {
+      "lesson": "l11-ovid-narziss",
+      "material": "main",
+      "segment": 3,
+      "source": "met3",
+      "citation": "Ovid, Metamorphosen 3,413–419; 425–426 und 463–466 · Original"
+    },
+    {
+      "lesson": "l11-ovid-pyramus",
+      "material": "main",
+      "segment": 1,
+      "source": "met4",
+      "citation": "Ovid, Metamorphosen 4,55–75 · Original"
+    },
+    {
+      "lesson": "l11-ovid-daedalus",
+      "material": "main",
+      "segment": 1,
+      "source": "met8",
+      "citation": "Ovid, Metamorphosen 8,183–189; 203–206 und 224–230 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l11-ovid-daedalus",
+      "material": "main",
+      "segment": 2,
+      "source": "met8",
+      "citation": "Ovid, Metamorphosen 8,183–189; 203–206 und 224–230 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l11-ovid-daedalus",
+      "material": "main",
+      "segment": 3,
+      "source": "met8",
+      "citation": "Ovid, Metamorphosen 8,183–189; 203–206 und 224–230 · Original (Auszüge)"
+    },
+    {
+      "lesson": "l11-ovid-orpheus",
+      "material": "main",
+      "segment": 1,
+      "source": "met10",
+      "citation": "Ovid, Metamorphosen 10,40–44 und 50–63 · Original"
+    },
+    {
+      "lesson": "l11-ovid-orpheus",
+      "material": "main",
+      "segment": 2,
+      "source": "met10",
+      "citation": "Ovid, Metamorphosen 10,40–44 und 50–63 · Original"
+    },
+    {
+      "lesson": "l11-ovid-pythagoras",
+      "material": "main",
+      "segment": 1,
+      "source": "met15",
+      "citation": "Ovid, Metamorphosen 15,165–172 und 871–879 · Original"
+    },
+    {
+      "lesson": "l11-ovid-pythagoras",
+      "material": "main",
+      "segment": 2,
+      "source": "met15",
+      "citation": "Ovid, Metamorphosen 15,165–172 und 871–879 · Original"
+    },
+    {
+      "lesson": "l11-ovid-hexameter",
+      "material": "main",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Ovid, Metamorphosen 1,1–4 und 8,183–184 · Original"
+    },
+    {
+      "lesson": "l11-ovid-hexameter",
+      "material": "main",
+      "segment": 2,
+      "source": "met8",
+      "citation": "Ovid, Metamorphosen 1,1–4 und 8,183–184 · Original"
+    },
+    {
+      "lesson": "l11-ovid-uebersetzungen",
+      "material": "main",
+      "segment": 1,
+      "source": "met8",
+      "citation": "Ovid, Metamorphosen 8,183–189 · Original"
+    },
+    {
+      "lesson": "l11-ovid-uebersetzungen",
+      "material": "related",
+      "segment": 1,
+      "source": "ovid_de",
+      "citation": "Johann Heinrich Voß, Übersetzung (1798, Projekt Gutenberg-DE) · Vergleichstext"
+    },
+    {
+      "lesson": "l11-ovid-rezeption",
+      "material": "main",
+      "segment": 1,
+      "source": "met15",
+      "citation": "Ovid, Metamorphosen 15,871–872 und 877–879 · Original"
+    },
+    {
+      "lesson": "l11-ovid-rezeption",
+      "material": "main",
+      "segment": 2,
+      "source": "met15",
+      "citation": "Ovid, Metamorphosen 15,871–872 und 877–879 · Original"
+    },
+    {
+      "lesson": "l11-phil-anfang",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,9 · Original"
+    },
+    {
+      "lesson": "l11-phil-anfang",
+      "material": "related",
+      "segment": 1,
+      "source": "nd1",
+      "citation": "Über Thales von Milet (Cicero, De natura deorum 1,25) · Original"
+    },
+    {
+      "lesson": "l11-phil-sokrates",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,10 und 5,35 · Original"
+    },
+    {
+      "lesson": "l11-phil-sokrates",
+      "material": "main",
+      "segment": 2,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,10 und 5,35 · Original"
+    },
+    {
+      "lesson": "l11-phil-sokrates-tod",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc1",
+      "citation": "Cicero, Tusculanae disputationes 1,97 und 1,99 (nach Platon, Apologie) · Original"
+    },
+    {
+      "lesson": "l11-phil-sokrates-tod",
+      "material": "main",
+      "segment": 2,
+      "source": "tusc1",
+      "citation": "Cicero, Tusculanae disputationes 1,97 und 1,99 (nach Platon, Apologie) · Original"
+    },
+    {
+      "lesson": "l11-phil-diogenes",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,91–92 · Original"
+    },
+    {
+      "lesson": "l11-phil-diogenes",
+      "material": "main",
+      "segment": 2,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,91–92 · Original"
+    },
+    {
+      "lesson": "l11-phil-schulen",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,5 · Original"
+    },
+    {
+      "lesson": "l11-phil-schulen",
+      "material": "related",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Ciceros Prüfung Epikurs (Tusc. 5,26) · Original"
+    },
+    {
+      "lesson": "l11-phil-cicero-vermittler",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc1",
+      "citation": "Cicero, Tusculanae disputationes 1,5–6 und De finibus 1,10 · Original"
+    },
+    {
+      "lesson": "l11-phil-cicero-vermittler",
+      "material": "main",
+      "segment": 2,
+      "source": "fin1",
+      "citation": "Cicero, Tusculanae disputationes 1,5–6 und De finibus 1,10 · Original"
+    },
+    {
+      "lesson": "l11-phil-erasmus",
+      "material": "main",
+      "segment": 1,
+      "source": "erasmus",
+      "citation": "Erasmus von Rotterdam, Moriae encomium 24 · Original"
+    },
+    {
+      "lesson": "l11-phil-rezeption",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,10 und 5,92 · Original"
+    },
+    {
+      "lesson": "l11-phil-rezeption",
+      "material": "main",
+      "segment": 2,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,10 und 5,92 · Original"
+    },
+    {
+      "lesson": "l11-woerter-politik-mythos",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, Bellum Catilinae 10,3–4 · Original"
+    },
+    {
+      "lesson": "l11-woerter-politik-mythos",
+      "material": "related",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Wortfamilien im Übergang zu Ovid (Metamorphoses 1,1–4) · Original"
+    },
+    {
+      "lesson": "l11-woerter-kontext",
+      "material": "main",
+      "segment": 1,
+      "source": "phil4",
+      "citation": "Cicero, Philippica 4,14 · Original"
+    },
+    {
+      "lesson": "l11-woerter-kontext",
+      "material": "related",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Kontextvarianten bei Sallust (Cat. 10,5) und Ovid (Met. 8,188) · Original"
+    },
+    {
+      "lesson": "l11-woerter-kontext",
+      "material": "related",
+      "segment": 2,
+      "source": "met8",
+      "citation": "Kontextvarianten bei Sallust (Cat. 10,5) und Ovid (Met. 8,188) · Original"
+    },
+    {
+      "lesson": "l11-woerter-wendungen",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, Bellum Catilinae 53,1 · Original"
+    },
+    {
+      "lesson": "l11-woerter-wendungen",
+      "material": "related",
+      "segment": 1,
+      "source": "fam12",
+      "citation": "Weitere Originalwendungen aus Cicero (Fam. 12,10; Phil. 4,2) und Ovid (Met. 8,200 f.) · Original"
+    },
+    {
+      "lesson": "l11-woerter-wendungen",
+      "material": "related",
+      "segment": 2,
+      "source": "phil4",
+      "citation": "Weitere Originalwendungen aus Cicero (Fam. 12,10; Phil. 4,2) und Ovid (Met. 8,200 f.) · Original"
+    },
+    {
+      "lesson": "l11-woerter-wendungen",
+      "material": "related",
+      "segment": 3,
+      "source": "met8",
+      "citation": "Weitere Originalwendungen aus Cicero (Fam. 12,10; Phil. 4,2) und Ovid (Met. 8,200 f.) · Original"
+    },
+    {
+      "lesson": "l11-formen-besonderheiten",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, Bellum Catilinae 6,5 · Original"
+    },
+    {
+      "lesson": "l11-formen-besonderheiten",
+      "material": "related",
+      "segment": 1,
+      "source": "met1",
+      "citation": "Poetische Besonderheiten bei Ovid (Met. 1,2 f.; 1,7; 8,183 f.) · Original"
+    },
+    {
+      "lesson": "l11-formen-besonderheiten",
+      "material": "related",
+      "segment": 2,
+      "source": "met1",
+      "citation": "Poetische Besonderheiten bei Ovid (Met. 1,2 f.; 1,7; 8,183 f.) · Original"
+    },
+    {
+      "lesson": "l11-formen-besonderheiten",
+      "material": "related",
+      "segment": 3,
+      "source": "met8",
+      "citation": "Poetische Besonderheiten bei Ovid (Met. 1,2 f.; 1,7; 8,183 f.) · Original"
+    },
+    {
+      "lesson": "l11-satz-perioden",
+      "material": "main",
+      "segment": 1,
+      "source": "phil3",
+      "citation": "Cicero, Philippica 3,1 · Original"
+    },
+    {
+      "lesson": "l11-satz-perioden",
+      "material": "related",
+      "segment": 1,
+      "source": "phil1",
+      "citation": "Vorangestellter Nebensatz + Einschub (Cicero, Philippica 1,1) · Original"
+    },
+    {
+      "lesson": "l11-satz-sprachvergleich",
+      "material": "main",
+      "segment": 1,
+      "source": "phil3",
+      "citation": "Cicero, Philippica 3,5 · Original"
+    },
+    {
+      "lesson": "l11-satz-sprachvergleich",
+      "material": "related",
+      "segment": 1,
+      "source": "phil3",
+      "citation": "Kontrast-Beispiele: Nominale Reihung (Phil. 3,8) und Partizip (Met. 8,217–219) · Original"
+    },
+    {
+      "lesson": "l11-satz-sprachvergleich",
+      "material": "related",
+      "segment": 2,
+      "source": "met8",
+      "citation": "Kontrast-Beispiele: Nominale Reihung (Phil. 3,8) und Partizip (Met. 8,217–219) · Original"
+    },
+    {
+      "lesson": "l11-methode-kursorisch",
+      "material": "main",
+      "segment": 1,
+      "source": "phil4",
+      "citation": "Cicero, Philippica 4,4 · Original"
+    },
+    {
+      "lesson": "l11-methode-kursorisch",
+      "material": "related",
+      "segment": 1,
+      "source": "phil4",
+      "citation": "Kontextsignal im Folgeabschnitt (Cicero, Philippica 4,5) · Original"
+    },
+    {
+      "lesson": "l11-methode-woerterbuch",
+      "material": "main",
+      "segment": 1,
+      "source": "sall",
+      "citation": "Sallust, Bellum Catilinae 11,1–3 · Original"
+    },
+    {
+      "lesson": "l11-methode-uebersetzung-kreativ",
+      "material": "main",
+      "segment": 1,
+      "source": "met8",
+      "citation": "Ovid, Metamorphoses 8,203–216 · Original"
+    },
+    {
+      "lesson": "l11-methode-uebersetzung-kreativ",
+      "material": "related",
+      "segment": 1,
+      "source": "ovid_de",
+      "citation": "Johann Heinrich Voß (Metamorphosen, Dädalus) · Literarische Hexameter-Übertragung"
+    },
+    {
+      "lesson": "l11-methode-wissenschaftswoche",
+      "material": "main",
+      "segment": 1,
+      "source": "tusc5",
+      "citation": "Cicero, Tusculanae disputationes 5,10 · Original"
+    }
+  ]
+}
