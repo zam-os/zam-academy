@@ -42,7 +42,8 @@ half-equivalence point belong to Grade 12 and are not taught here.
 Rows marked `supported` describe competences whose core is practical work:
 researching a hazardous-substance database, carrying out titrations and
 thin-layer chromatography, planning the ASS extraction, building
-spreadsheets and researching food compositions or painkiller consumption.
+spreadsheets and researching food compositions, antacids, digestive aids or
+painkiller consumption.
 The app models and evaluates these activities; it gives no current
 consumption statistics. The disulfide bridge between cysteine residues is
 mentioned as a small extension of the protein lesson.

@@ -16,7 +16,7 @@ interface ReactionLesson {
   terms: Array<[name: string, formula: string, description: string]>;
   scenes: [Comparison, Comparison, Comparison];
   check: Question;
-  transfer: [Question, Question];
+  transfer: [Question, Question, ...Question[]];
   lab?: LabDefinition;
   draw?: (example: number) => string;
   practice?: Lesson["exercises"][number];

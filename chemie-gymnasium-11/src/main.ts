@@ -975,7 +975,7 @@ class ChemieApp {
         <section class="hero hero-compact">
           <div class="hero-copy">
             <h2>Merksätze und Modelle · Chemie 11</h2>
-            <p>Die Merksätze, Modelle und Gleichungen aller ${lessonsForTrack(filter).length} Lektionen für ${esc(filter === "alle" ? "alle Ausbildungsrichtungen" : TRACK_LONG_LABELS[filter])}. Jede Zeile führt direkt zur Lektion mit Labor und Aufgaben.</p>
+            <p>Die Merksätze, Modelle und Gleichungen aller ${lessonsForTrack(filter).length} Lektionen für ${esc(TRACK_LONG_LABELS.NTG)}. Jede Zeile führt direkt zur Lektion mit Labor und Aufgaben.</p>
           </div>
         </section>
         ${STAGES.filter((stage) => relevantLessons(stage, filter).length > 0)

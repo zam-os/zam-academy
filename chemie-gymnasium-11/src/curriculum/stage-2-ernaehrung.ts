@@ -136,7 +136,7 @@ reactionLesson(LEBENSMITTEL, {
   explanation: [
     "Enzyme sind Proteine, die als Biokatalysatoren wirken: Sie senken die Aktivierungsenergie einer Reaktion und gehen unverändert aus ihr hervor. Das Substrat bindet im aktiven Zentrum, einer Tasche mit passender Form und passenden Wechselwirkungen. Nach dem Schlüssel-Schloss-Prinzip passt nur ein bestimmtes Substrat (Substratspezifität), und das Enzym katalysiert nur eine bestimmte Reaktion (Wirkungsspezifität).",
     "Mit steigender Substratkonzentration steigt die Reaktionsgeschwindigkeit, bis alle aktiven Zentren besetzt sind; dann ist die Höchstgeschwindigkeit erreicht. Hitze und extreme pH-Werte denaturieren das Enzym und zerstören das aktive Zentrum.",
-    "Bei der reversiblen Hemmung bindet ein Hemmstoff nur vorübergehend. Ein kompetitiver Hemmstoff ähnelt dem Substrat und besetzt das aktive Zentrum; viel Substrat verdrängt ihn wieder. Ein nicht-kompetitiver (allosterischer) Hemmstoff bindet an einer anderen Stelle und verformt das aktive Zentrum; mehr Substrat hilft dann nicht, die Höchstgeschwindigkeit sinkt.",
+    "Bei der reversiblen Hemmung bindet ein Hemmstoff nur vorübergehend. Ein kompetitiver Hemmstoff ähnelt dem Substrat und besetzt das aktive Zentrum; viel Substrat verdrängt ihn wieder. Ein nicht-kompetitiver Hemmstoff bindet an einer anderen Stelle des Enzyms (allosterisch) und verformt das aktive Zentrum; mehr Substrat hilft dann nicht, die Höchstgeschwindigkeit sinkt.",
   ],
   figure: figure(lockKeyDrawing(0)),
   example: "Lactase spaltet nur Lactose, nicht Saccharose (Substratspezifität), und zwar nur durch Hydrolyse der β-1,4-glykosidischen Bindung (Wirkungsspezifität). Galactose, ein Produkt der Spaltung, ähnelt dem Substrat und kann die Lactase kompetitiv hemmen.",
@@ -155,6 +155,7 @@ reactionLesson(LEBENSMITTEL, {
   transfer: [
     q("Ein Arzneistoff ähnelt dem Substrat eines Enzyms. Welche Hemmung ist zu erwarten?", "Eine kompetitive Hemmung im aktiven Zentrum.", "Eine Denaturierung.", "Keine Wirkung, weil Ähnlichkeit keine Rolle spielt.", "Substratähnliche Moleküle passen ins aktive Zentrum.", "Wo bindet ein substratähnlicher Stoff?"),
     q("Warum verdaut Pepsin im Magen Proteine, aber nicht im Dünndarm?", "Pepsin arbeitet im stark sauren Bereich; im neutralen Dünndarm ist es kaum aktiv.", "Im Dünndarm gibt es keine Proteine.", "Pepsin wird im Dünndarm zu Stärke.", "Enzyme haben ein pH-Optimum; außerhalb sinkt ihre Aktivität.", "Bei welchem pH arbeitet Pepsin?"),
+    q("Du erhöhst die Substratkonzentration stark. Was erwartest du bei kompetitiver, was bei nicht-kompetitiver Hemmung?", "Kompetitiv: Die Geschwindigkeit nähert sich wieder der Höchstgeschwindigkeit. Nicht-kompetitiv: Sie bleibt darunter.", "In beiden Fällen wird die Höchstgeschwindigkeit wieder erreicht.", "In beiden Fällen sinkt die Geschwindigkeit auf null.", "Viel Substrat verdrängt nur einen Hemmstoff, der im aktiven Zentrum bindet.", "Wo bindet der Hemmstoff jeweils?"),
   ],
   lab: makeLab("enzymhemmung"),
 });

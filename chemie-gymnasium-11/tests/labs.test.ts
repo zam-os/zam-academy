@@ -46,4 +46,16 @@ describe("All interactive models", () => {
     expect(changed.observed).toBe(0);
     expect(reachedGoals(lab, changed)).toEqual([]);
   });
+
+  it("reports a bound inhibitor in the COX model only above dose 0", () => {
+    const { lab } = ALL_LESSONS.find((l) => l.id === "cox-hemmung")!;
+    const start = defaultLabValues(lab);
+    for (const drug of [1, 2]) {
+      const empty = computeReadouts(lab, withChanges(lab, start, { drug, dose: 0 }));
+      expect(empty.activity).toBe(100);
+      expect(String(empty.binding)).toMatch(/^frei/);
+      const dosed = computeReadouts(lab, withChanges(lab, start, { drug, dose: 50 }));
+      expect(String(dosed.binding)).not.toMatch(/^frei/);
+    }
+  });
 });

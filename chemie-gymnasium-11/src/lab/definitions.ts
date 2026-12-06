@@ -363,7 +363,7 @@ function peptideMasses(v: LabValues): number[] {
 }
 
 const ENZYME_PLOT = new Plot(0, 10, 0, 100, { x: 60, y: 24, w: 300, h: 250 });
-const INHIBITORS = ["ohne Hemmstoff", "kompetitiver Hemmstoff", "nicht-kompetitiver (allosterischer) Hemmstoff"];
+const INHIBITORS = ["ohne Hemmstoff", "kompetitiver Hemmstoff", "nicht-kompetitiver Hemmstoff (bindet allosterisch)"];
 
 function gastricOxonium(v: LabValues): number {
   const activity = v.activity / 100;
@@ -663,7 +663,7 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
     goals: [
       goal("g-alpha", "Von α-Glucose aus: Warte, bis der Drehwinkel weniger als 1 vom Gleichgewichtswert +52,7 abweicht", (v) => v.anomer === 0 && Math.abs(mutarotationAngle(v) - SPECIFIC_ROTATION.glucoseEquilibrium) < 1),
       goal("g-beta", "Von β-Glucose aus: Erreiche dasselbe Gleichgewicht von unten", (v) => v.anomer === 1 && Math.abs(mutarotationAngle(v) - SPECIFIC_ROTATION.glucoseEquilibrium) < 1),
-      goal("g-half", "Finde den Zeitpunkt, an dem der α-Anteil von 100 % auf unter 70 % gefallen ist", (v) => v.anomer === 0 && alphaAnomerShare(mutarotationAngle(v)) < 0.7 && v.minutes <= 20),
+      goal("g-half", "Finde den Zeitpunkt, an dem der α-Anteil von 100 % auf unter 70 % gefallen ist", (v) => v.anomer === 0 && alphaAnomerShare(mutarotationAngle(v)) < 0.7 && v.minutes <= 25),
     ],
     view: {
       render: (v) => {
@@ -1039,7 +1039,9 @@ export const LAB_DEFINITIONS: Record<LabKind, LabDefinition> = {
       read("binding", "Bindung", (v) =>
         v.drug === 0
           ? "frei"
-          : v.drug === 1
+          : v.dose === 0
+            ? "frei: Dosis 0 %, kein Wirkstoff gebunden"
+            : v.drug === 1
             ? v.washed === 1 ? "Ibuprofen ausgewaschen: Enzym wieder frei" : "Ibuprofen blockiert das aktive Zentrum, lösbar"
             : "Acetylgruppe kovalent an Serin im aktiven Zentrum gebunden",
       ),

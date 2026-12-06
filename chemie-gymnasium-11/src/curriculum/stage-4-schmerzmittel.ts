@@ -24,7 +24,7 @@ reactionLesson(SCHMERZMITTEL, {
     "Eine Tablette enthält neben dem Wirkstoff Hilfsstoffe wie Stärke, Cellulose oder Überzugsmittel. Die Zusammensetzung steht in der Packungsbeilage; die qualitative Analyse zeigt, welche Stoffe enthalten sind, die quantitative, wie viel davon.",
     "Jeder Wirkstoff hat Nebenwirkungen: ASS und Ibuprofen können die Magenschleimhaut schädigen, ASS hemmt die Blutgerinnung. Paracetamol schädigt bei Überdosierung die Leber. Wer sehr häufig Schmerzmittel nimmt, riskiert Kopfschmerzen durch den Übergebrauch. Angaben zum Schmerzmittelkonsum recherchierst du bei amtlichen Stellen und bewertest die Anwendung mit dem Wissen über die Moleküle.",
   ],
-  example: "Auf einer Packung steht: „500 mg Acetylsalicylsäure; sonstige Bestandteile: Maisstärke, Cellulosepulver“. Der Wirkstoff macht nur einen Teil der Tablettenmasse aus. Die Carboxygruppe der ASS erklärt, warum sie als Säure den Magen reizen kann.",
+  example: "Auf einer Packung steht: „500 mg Acetylsalicylsäure; sonstige Bestandteile: Maisstärke, Cellulosepulver“. Der Wirkstoff macht nur einen Teil der Tablettenmasse aus. Die Carboxygruppe macht ASS zu einer schwachen Säure; deshalb lässt sich ihr Gehalt mit Natronlauge titrieren.",
   rule: "ASS: Carboxy- und Estergruppe. Ibuprofen: Carboxygruppe, Stereozentrum. Paracetamol: Hydroxy- und Amidgruppe. Jeder Wirkstoff hat Nebenwirkungen; dosieren nach Packungsbeilage.",
   terms: [
     ["Acetylsalicylsäure", "Carboxygruppe + Estergruppe", "schmerzstillend, entzündungshemmend, gerinnungshemmend"],
@@ -34,9 +34,9 @@ reactionLesson(SCHMERZMITTEL, {
   scenes: [
     ["ASS", "Benzolring", "–COOH und –O–CO–CH₃", "Säure und Ester", q("Welche funktionellen Gruppen trägt Acetylsalicylsäure?", "Eine Carboxygruppe und eine Estergruppe.", "Eine Amidgruppe und eine Hydroxygruppe.", "Zwei Aminogruppen.", "ASS ist der Ester aus Salicylsäure und Ethansäure.", "Woran erkennst du –COO–?")],
     ["Ibuprofen", "Benzolring", "C* mit –COOH", "Enantiomere", q("Warum gibt es Ibuprofen in zwei spiegelbildlichen Formen?", "Es besitzt ein Stereozentrum mit vier verschiedenen Substituenten.", "Es enthält eine Doppelbindung mit cis und trans.", "Es ist ein Disaccharid.", "Ein asymmetrisches C-Atom führt zu Enantiomeren.", "Suche das C-Atom mit vier verschiedenen Gruppen.")],
-    ["Paracetamol", "Benzolring", "–OH und –NH–CO–CH₃", "Phenol und Amid", q("Welche funktionelle Gruppe unterscheidet Paracetamol von ASS?", "Eine Amidgruppe statt der Estergruppe.", "Eine Carboxygruppe.", "Eine Aldehydgruppe.", "Paracetamol ist ein acetyliertes Amin, ASS ein acetyliertes Phenol.", "Welches Atom bindet die Acetylgruppe?")],
+    ["Paracetamol", "Benzolring", "–OH und –NH–CO–CH₃", "Phenol und Amid", q("Über welche Gruppe ist die Acetylgruppe bei Paracetamol gebunden, über welche bei ASS?", "Bei Paracetamol über eine Amidgruppe (–NH–CO–), bei ASS über eine Estergruppe (–O–CO–).", "Bei beiden über eine Estergruppe.", "Bei Paracetamol über eine Carboxygruppe, bei ASS über eine Amidgruppe.", "Paracetamol ist ein acetyliertes Amin, ASS ein acetyliertes Phenol.", "Welches Atom bindet die Acetylgruppe?")],
   ],
-  check: q("Welches Schmerzmittel wirkt kaum entzündungshemmend?", "Paracetamol.", "Ibuprofen.", "Acetylsalicylsäure.", "Paracetamol hemmt die Cyclooxygenasen im entzündeten Gewebe nur schwach.", "Welches der drei hat keine Carboxygruppe?"),
+  check: q("Welches Schmerzmittel wirkt kaum entzündungshemmend?", "Paracetamol.", "Ibuprofen.", "Acetylsalicylsäure.", "Paracetamol hemmt die Cyclooxygenasen im entzündeten Gewebe nur schwach.", "Vergleiche die Wirkungen der drei Wirkstoffe in der Tabelle."),
   transfer: [
     q("Warum soll man vor einer Zahnoperation kein ASS nehmen, ohne den Arzt zu fragen?", "ASS hemmt die Blutgerinnung; es kann stärker bluten.", "ASS betäubt den Zahn nicht.", "ASS ist ein Antazidum.", "Die gerinnungshemmende Wirkung hält mehrere Tage an.", "Welche Nebenwirkung betrifft das Blut?"),
     q("Warum ist es riskant, zwei verschiedene Grippemittel gleichzeitig zu nehmen?", "Beide können denselben Wirkstoff wie Paracetamol enthalten; die Gesamtdosis kann zu hoch werden.", "Verschiedene Packungen enthalten immer verschiedene Stoffe.", "Grippemittel enthalten keine Wirkstoffe.", "Die Zusammensetzung steht in der Packungsbeilage; Wirkstoffe addieren sich.", "Lies die Wirkstoffe auf beiden Packungen."),
@@ -157,6 +157,7 @@ reactionLesson(SCHMERZMITTEL, {
   transfer: [
     q("Warum können ASS und Ibuprofen den Magen schädigen?", "Sie hemmen auch die Bildung schützender Prostaglandine der Magenschleimhaut.", "Sie enthalten Salzsäure.", "Sie neutralisieren die Magensäure.", "Die COX bildet auch Schutzstoffe.", "Welche Prostaglandine braucht der Magen?"),
     q("Warum eignet sich Paracetamol weniger bei einer entzündeten Sehne?", "Es hemmt die COX im entzündeten Gewebe kaum und wirkt daher kaum entzündungshemmend.", "Es wirkt nur gegen Sodbrennen.", "Es ist zu stark entzündungshemmend.", "Paracetamol wirkt vor allem zentral.", "Wo wirkt Paracetamol vor allem?"),
+    q("Vor manchen Operationen wird ASS mehrere Tage vorher abgesetzt, bei Ibuprofen genügt oft ein Tag. Erkläre den Unterschied.", "ASS hemmt die COX der Blutplättchen irreversibel; erst neu gebildete Blutplättchen fördern die Gerinnung wieder. Ibuprofen hemmt reversibel und ist schnell abgebaut.", "Ibuprofen hemmt die Blutgerinnung stärker als ASS.", "ASS wird langsamer resorbiert als Ibuprofen.", "Eine irreversible Hemmung endet erst, wenn neues Enzym oder neue Zellen gebildet werden.", "Welche der beiden Hemmungen ist irreversibel?"),
   ],
   lab: makeLab("cox-hemmung"),
 });
