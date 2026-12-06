@@ -1,0 +1,165 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/geschichte",
+  "checked": "2026-12-06",
+  "curriculum_sha256": "59a585ca066505ed655e9946ffe60bb7f6113cdd439ced49c40cc5afc058b4ce",
+  "areas": [
+    {
+      "lb": 1,
+      "hours": 15
+    },
+    {
+      "lb": 2,
+      "hours": 12
+    }
+  ],
+  "rows": [
+    {
+      "lb": 1,
+      "competence": "wenden bereits erworbene Kompetenzen an, um unter besonderer Berücksichtigung filmischer bzw. digitaler Darstellungen aktuelle Formen der Erinnerung an Vergangenes und ihre Bedeutung für die Orientierung in Geschichte und Gegenwart zu erfassen sowie Geschichte als narratives Konstrukt zu begreifen. Dabei setzen sie sich auch mit manipulativer Geschichtsvermittlung und deren Gefahren auseinander.",
+      "lessons": [
+        "erinnern-und-orientieren",
+        "digitale-geschichtsnarrationen"
+      ],
+      "status": "implemented",
+      "evidence": "Die beiden Lektionen zerlegen Darstellung in Quelle, Auswahl, Narration und Manipulation; die Werkstätten prüfen digitale Herkunft, Ausschnitte, Belege und Ziele."
+    },
+    {
+      "lb": 1,
+      "competence": "beurteilen digital aufbereitete Geschichtsnarrationen z. B. hinsichtlich ihrer Perspektivität oder des Umgangs mit Quellen.",
+      "lessons": [
+        "digitale-geschichtsnarrationen"
+      ],
+      "status": "implemented",
+      "evidence": "Digitale Chronik und Kurzvideo werden mit Herkunft, Ursprungsquelle, Zeitkontext, Ausschnitt und Reichweite überprüft; Level 2 fordert ein begründetes Nutzungskriterium."
+    },
+    {
+      "lb": 1,
+      "competence": "analysieren beispielhaft populäre, u. a. digitale Formen der Mittelalterrezeption im Vergleich zu wissenschaftlichen Darstellungen, um einen Einblick in die gesellschaftliche Funktion von Geschichtsbildern zu erhalten, und präsentieren ihre Ergebnisse.",
+      "lessons": [
+        "mittelalter-im-heute"
+      ],
+      "status": "supported",
+      "evidence": "Spiel, Film, Fest und Reenactment werden mit Fund, Region, Zeitraum und Wissenschaft verglichen. Analyse, Auswahl und Urteil entstehen in der App; das gemeinsame Präsentieren findet im Unterricht statt."
+    },
+    {
+      "lb": 1,
+      "competence": "diskutieren am Beispiel des Umgangs mit der deutschen Kolonialgeschichte den Zusammenhang von Erinnerung und Verantwortung.",
+      "lessons": [
+        "koloniale-erinnerung"
+      ],
+      "status": "supported",
+      "evidence": "Provenienz, Betroffenenperspektive und der Völkermord an den Herero und Nama 1904–1908 bilden den Fall; Verantwortung, Restitution und öffentliche Orte werden vorbereitet. Der plurale Austausch über eine konkrete lokale Entscheidung findet in der Klasse statt."
+    },
+    {
+      "lb": 1,
+      "competence": "vergleichen und bewerten traditionelle und neue, insbesondere digitale Formen des Erinnerns an Holocaust bzw. Shoa, auch im öffentlichen Raum.",
+      "lessons": [
+        "holocaust-erinnern"
+      ],
+      "status": "implemented",
+      "evidence": "Zentrales Mahnmal, Stolperstein, Film und digital rekonstruiertes Material werden nach biografischer Reichweite, öffentlicher Form, Quellenbindung und verantwortlicher Kennzeichnung verglichen."
+    },
+    {
+      "lb": 1,
+      "competence": "setzen sich kritisch mit dem u. a. antisemitisch motivierten Phänomen der Leugnung bzw. Relativierung des Holocaust insbesondere im Internet auseinander.",
+      "lessons": [
+        "holocaustleugnung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Lektion benennt Manipulationsformen, nutzt mehrere belastbare Quellenarten und übt eine knappe, sachliche Reaktion, ohne falsche Behauptungen als gleichrangige Meinung zu verbreiten."
+    },
+    {
+      "lb": 1,
+      "competence": "untersuchen Narrationen von Zeitzeugen der DDR, um exemplarisch das vorhandene Potenzial dieser Quellen für die Darstellung von Geschichte zu beurteilen.",
+      "lessons": [
+        "ddr-zeitzeugnisse"
+      ],
+      "status": "implemented",
+      "evidence": "Zeitzeugenperspektive, späteres Erinnern und institutioneller DDR-Bericht werden getrennt; Quelle, Biografie, Zeitabstand, Erlebnisnähe und Gegenbeleg bestimmen die Reichweite."
+    },
+    {
+      "lb": 1,
+      "competence": "unterscheiden zwischen individuellem und kollektivem Gedächtnis, um Motivationen für Erinnern zu erfassen.",
+      "lessons": [
+        "individuelles-kollektives-gedaechtnis"
+      ],
+      "status": "implemented",
+      "evidence": "Familienerinnerung, öffentlicher Gedenkweg und Archivprüfung zeigen persönliche Erfahrung, gruppenbezogene Auswahl, institutionellen Einfluss und veränderliche Motivation."
+    },
+    {
+      "lb": 1,
+      "competence": "verwenden bei der Beschreibung historischer Zusammenhänge folgende bereits bekannte Grundlegende Daten und Begriffe reflektiert: um 1200 kulturelle Blüte zur Zeit der Staufer, 1871 Deutsche Reichsgründung, 1914 – 1918 Erster Weltkrieg, 30. Januar 1933 Hitler Reichskanzler, 9. November 1938 Novemberpogrome, 1939 – 1945 Zweiter Weltkrieg, 20. Juli 1944 Attentat auf Hitler, 8./9. Mai 1945 bedingungslose Kapitulation Deutschlands, 1949 Gründung der beiden deutschen Staaten, 17. Juni 1953 Aufstand gegen das SED-Regime, 1972 Grundlagenvertrag, 9. November 1989 Öffnung der innerdeutschen Grenze, 3. Oktober 1990 „Tag der Deutschen Einheit“, Adel, Antisemitismus, Bürger, Deutsches Kaiserreich, Entkolonialisierung, Ghetto, Holocaust bzw. Shoa, Kaiser, König, Konzentrations- und Vernichtungslager, Mauerbau, Mittelalter, Nationalsozialismus, „Nürnberger Gesetze“, Planwirtschaft, Quellen, „Staatssicherheit“, Stände, Vertrag von Versailles, „Volksgemeinschaft“.",
+      "lessons": [
+        "mittelalter-im-heute",
+        "holocaust-erinnern",
+        "holocaustleugnung",
+        "ddr-zeitzeugnisse",
+        "grunddaten-erinnern"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstatt verbindet Daten mit Akteuren und Folgen. Glossar, Lektionen und ZAM-Karten üben Reichsgründung, Kriegs- und NS-Daten, deutsche Teilung sowie die vorgegebenen Begriffe nicht isoliert."
+    },
+    {
+      "lb": 2,
+      "competence": "erkennen Migration als konstitutives Merkmal der Menschheitsgeschichte. Am Beispiel Bayerns setzen sie sich mit ihren Ursachen und Formen auseinander. Sie nutzen ihre Erkenntnisse in Geschichte und Gegenwart, um Migration als Potenzial und komplexe Herausforderung zugleich zu verstehen.",
+      "lessons": [
+        "migration-grundlagen"
+      ],
+      "status": "implemented",
+      "evidence": "Die Einführungslektion vergleicht Glaubensflucht, Binnenwanderung, Auswanderung, NS-Verfolgung und Anwerbung nach Motiven, Wegen, Handlungsspielraum und Folgen."
+    },
+    {
+      "lb": 2,
+      "competence": "untersuchen am Beispiel Bayerns seit dem 17. Jahrhundert unterschiedliche Motive für Migrationsbewegungen, wobei sie auch wissenschaftliche Fachliteratur berücksichtigen.",
+      "lessons": [
+        "migration-glaubensflucht",
+        "bayern-19-jahrhundert",
+        "biografien-gewaltmigration"
+      ],
+      "status": "implemented",
+      "evidence": "Religiöse Verfolgung, herrscherliche Aufnahmeinteressen, industrielle Arbeit, politische Emigration und NS-Zwang werden mit Fachseiten, Archiv- und Museumsangeboten getrennt analysiert."
+    },
+    {
+      "lb": 2,
+      "competence": "beurteilen die Folgen von Migration für die Entwicklung von Land und Region und verfassen differenzierte, schlüssige Argumentationen hierzu.",
+      "lessons": [
+        "bayern-19-jahrhundert",
+        "integration-nach-1945"
+      ],
+      "status": "implemented",
+      "evidence": "Die Werkstätten setzen Herkunftsort, Aufnahmeort, Arbeit, Infrastruktur, Beteiligung und Gegenargumente zueinander; beide Schreiblevels enthalten Kriterien für differenzierte Argumentation."
+    },
+    {
+      "lb": 2,
+      "competence": "werten anspruchsvolle, auch digital verfügbare Quellen und Darstellungen aus, um am biografischen Beispiel die individuelle Bedeutung von Wanderungsbewegungen zu erfassen.",
+      "lessons": [
+        "biografien-gewaltmigration"
+      ],
+      "status": "implemented",
+      "evidence": "Ein belegter Ausschnitt aus der Anne-Frank-Biografie des Anne Frank Hauses, eine Verwaltungsquelle, eine persönliche Quelle und eine heutige Kartenzusammenstellung werden nach Urheber, Perspektive, Datum, Zwang und Lücke verglichen."
+    },
+    {
+      "lb": 2,
+      "competence": "diskutieren ausgehend von den untersuchten historischen Migrationsbewegungen, unter welchen Bedingungen Integration gelingen kann.",
+      "lessons": [
+        "integration-nach-1945"
+      ],
+      "status": "supported",
+      "evidence": "Recht, Arbeit, Bildung, Wohnung, Sprache, politische Beteiligung und Selbstorganisation werden im Fallvergleich vorbereitet; die gemeinsame Diskussion und die Anwendung auf heutige Fälle bleiben im Unterricht."
+    },
+    {
+      "lb": 2,
+      "competence": "verwenden bei der Beschreibung historischer Zusammenhänge folgende bereits bekannte Grundlegende Daten und Begriffe reflektiert: 1517 Beginn der Reformation, 17./18. Jh. Absolutismus in Europa, 1848/49 Revolution in Deutschland, 30. Januar 1933 Hitler Reichskanzler, 9. November 1938 Novemberpogrome, 1939 – 1945 Zweiter Weltkrieg, 1946 Verfassung des Freistaats Bayern, 1949 Gründung der beiden deutschen Staaten, 3. Oktober 1990 „Tag der deutschen Einheit“, Absolutismus, Antisemitismus, Flucht und Vertreibung, „Gastarbeiter“, Holocaust bzw. Shoa, Industrialisierung, Konzentrations- und Vernichtungslager, Menschenrechte, Migration, Nationalsozialismus, Neuzeit, „Nürnberger Gesetze“, Reformation, Soziale Frage.",
+      "lessons": [
+        "migration-glaubensflucht",
+        "bayern-19-jahrhundert",
+        "biografien-gewaltmigration",
+        "integration-nach-1945",
+        "migrationsdaten-begriffe"
+      ],
+      "status": "implemented",
+      "evidence": "Die Abschlusszeitleiste verbindet vorgegebene Daten mit unterschiedlichen Bewegungsformen. Der Glossar- und Schreibabgleich trennt religiöse Verfolgung, politische Emigration, NS-Zwang und geregelte Arbeitsmigration."
+    }
+  ],
+  "optional_lessons": []
+}
