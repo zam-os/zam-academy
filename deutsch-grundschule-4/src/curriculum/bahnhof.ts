@@ -946,22 +946,26 @@ const CONNECT: [string, string, string[], string][] = [
 	["Ich ziehe eine Jacke an, ___ es kalt ist.", "weil", ["denn", "aber"], "„weil“ nennt den Grund, das Verb steht am Ende."],
 	["Lea wollte ins Kino, ___ der Film war ausverkauft.", "aber", ["weil", "dass"], "Ins Kino wollen und ausverkauft sein ist ein Gegensatz."],
 	["Möchtest du Tee ___ lieber Kakao?", "oder", ["weil", "dass"], "Bei einer Auswahl nimmst du „oder“."],
-	["Tim weiß, ___ morgen Ferien sind.", "dass", ["weil", "denn"], "Nach „wissen“ folgt hier „dass“, das Verb steht am Ende."],
+	["Tim weiß sicher, ___ morgen Ferien sind.", "dass", ["weil", "denn"], "Nach „wissen“ folgt hier „dass“, das Verb steht am Ende."],
 	["Wir bleiben drinnen, ___ es stark regnet.", "weil", ["denn", "aber"], "„weil“ nennt den Grund, das Verb „regnet“ steht am Ende."],
-	["Oma liest vor ___ wir hören zu.", "und", ["weil", "dass"], "Zwei Dinge passieren nebeneinander. Nach „und“ bleibt das Verb an zweiter Stelle."],
+	["Oma liest ein Märchen vor ___ wir hören ruhig zu.", "und", ["weil", "dass"], "Zwei Dinge passieren nebeneinander. Nach „und“ bleibt das Verb an zweiter Stelle."],
 	["Ben ist müde, ___ er spielt weiter.", "aber", ["weil", "dass"], "Müde sein und weiterspielen ist ein Gegensatz."],
 ];
-/** [first, second, Bindewort, joined, the weil/dass sentence put in front]. */
+/**
+ * [first, second, Bindewort, joined, the weil/dass sentence put in front].
+ * Every clause keeps a word after the verb in its Verbzweit order. Otherwise
+ * the verb sits in second position and at the end at once ("Es klingelt.").
+ */
 const JOIN: [string, string, string, string, string?][] = [
-	["Tim lacht.", "Der Film ist lustig.", "weil", "Tim lacht, weil der Film lustig ist.", "Weil der Film lustig ist, lacht Tim."],
-	["Wir bleiben zu Hause.", "Es regnet.", "weil", "Wir bleiben zu Hause, weil es regnet.", "Weil es regnet, bleiben wir zu Hause."],
+	["Tim lacht laut.", "Der Film ist lustig.", "weil", "Tim lacht laut, weil der Film lustig ist.", "Weil der Film lustig ist, lacht Tim laut."],
+	["Wir bleiben zu Hause.", "Es regnet stark.", "weil", "Wir bleiben zu Hause, weil es stark regnet.", "Weil es stark regnet, bleiben wir zu Hause."],
 	["Lea ist froh.", "Sie hat Geburtstag.", "weil", "Lea ist froh, weil sie Geburtstag hat.", "Weil sie Geburtstag hat, ist Lea froh."],
-	["Ich weiß.", "Tinto mag Brezen.", "dass", "Ich weiß, dass Tinto Brezen mag.", "Dass Tinto Brezen mag, weiß ich."],
-	["Ben hofft.", "Die Sonne scheint morgen.", "dass", "Ben hofft, dass die Sonne morgen scheint.", "Dass die Sonne morgen scheint, hofft Ben."],
-	["Der Hund bellt.", "Es klingelt.", "weil", "Der Hund bellt, weil es klingelt.", "Weil es klingelt, bellt der Hund."],
+	["Ich weiß genau.", "Tinto mag Brezen.", "dass", "Ich weiß genau, dass Tinto Brezen mag.", "Dass Tinto Brezen mag, weiß ich genau."],
+	["Ben hofft sehr.", "Die Sonne scheint morgen.", "dass", "Ben hofft sehr, dass die Sonne morgen scheint.", "Dass die Sonne morgen scheint, hofft Ben sehr."],
+	["Der Hund bellt laut.", "Es klingelt an der Tür.", "weil", "Der Hund bellt laut, weil es an der Tür klingelt.", "Weil es an der Tür klingelt, bellt der Hund laut."],
 	// "aber" and "denn" keep their order: swapped, the sentence means something else.
 	["Mia ist müde.", "Sie spielt weiter.", "aber", "Mia ist müde, aber sie spielt weiter."],
-	["Ich nehme einen Schirm mit.", "Es regnet.", "denn", "Ich nehme einen Schirm mit, denn es regnet."],
+	["Ich nehme einen Schirm mit.", "Es regnet stark.", "denn", "Ich nehme einen Schirm mit, denn es regnet stark."],
 ];
 
 const verbinden: Lesson = {
@@ -974,18 +978,18 @@ const verbinden: Lesson = {
 	sticker: { emoji: "🪝", name: "Kupplung" },
 	paragraphs: [
 		"Bindewörter verbinden Sätze wie eine Kupplung zwei Waggons: und, oder, aber, denn, weil, dass. Jedes Bindewort gibt dem Satz einen anderen Sinn.",
-		"„und“ reiht aneinander, „oder“ zeigt eine Wahl, „aber“ einen Gegensatz. „denn“ und „weil“ nennen einen Grund. Nach „weil“ und „dass“ wandert das Verb ans Ende: …, weil es regnet.",
-		"Ein „weil“- oder „dass“-Satz darf auch vorne stehen: Weil es regnet, bleiben wir drinnen. Dann kommt das Verb des anderen Satzes gleich nach dem Komma.",
+		"„und“ reiht aneinander, „oder“ zeigt eine Wahl, „aber“ einen Gegensatz. „denn“ und „weil“ nennen einen Grund. Nach „weil“ und „dass“ wandert das Verb ans Ende: …, weil es stark regnet.",
+		"Ein „weil“- oder „dass“-Satz darf auch vorne stehen: Weil es stark regnet, bleiben wir drinnen. Dann kommt das Verb des anderen Satzes gleich nach dem Komma.",
 		"Vor aber, denn, weil und dass steht ein Komma, vor „und“ und „oder“ hier keins. Diese Kommaregel lernst du genau erst in der 5. Klasse. Tinto übt sie hier schon mit dir.",
 	],
 	example: {
 		title: "Tinto kuppelt",
 		lines: [
-			"Es regnet. Wir bleiben drinnen.",
-			"Wir bleiben drinnen, denn es regnet.  (Verb an 2. Stelle)",
-			"Wir bleiben drinnen, weil es regnet.  (Verb am Ende)",
-			"Weil es regnet, bleiben wir drinnen.  (weil-Satz vorne)",
-			"Es regnet, aber wir gehen trotzdem raus.  (Gegensatz)",
+			"Es regnet stark. Wir bleiben drinnen.",
+			"Wir bleiben drinnen, denn es regnet stark.  (Verb an 2. Stelle)",
+			"Wir bleiben drinnen, weil es stark regnet.  (Verb am Ende)",
+			"Weil es stark regnet, bleiben wir drinnen.  (weil-Satz vorne)",
+			"Es regnet stark, aber wir gehen trotzdem raus.  (Gegensatz)",
 		],
 	},
 	takeaway:
@@ -995,8 +999,8 @@ const verbinden: Lesson = {
 		{ term: "Komma", meaning: "vor aber, denn, weil, dass" },
 	],
 	check: {
-		wrong: "Ich bleibe drinnen, weil es regnet sehr.",
-		explanation: "Nach „weil“ wandert das Verb ans Ende: …, weil es sehr regnet.",
+		wrong: "Ich bleibe drinnen, weil es regnet stark.",
+		explanation: "Nach „weil“ wandert das Verb ans Ende: …, weil es stark regnet.",
 	},
 	workshop: {
 		kind: "machine",
