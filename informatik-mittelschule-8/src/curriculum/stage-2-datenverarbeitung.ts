@@ -81,6 +81,10 @@ function copyPractice(fixed: boolean, store: boolean): ExerciseGenerator {
       const label = store ? "Material für den Pausenverkauf" : "Material für die Werkstatt";
       const output = translatedFormula(row, fixed);
       const source = translatedFormula(2, fixed);
+      const accepted = [output];
+      if (level === 2 && fixed) {
+        accepted.push(`=$C$2*B${row}`, `=B${row}*C$2`, `=C$2*B${row}`);
+      }
       const priceAddress = fixed ? "C2" : `C${row}`;
       const hint = fixed
         ? "B bleibt relativ. Setze vor C und die 2 je ein Dollarzeichen."
@@ -89,33 +93,32 @@ function copyPractice(fixed: boolean, store: boolean): ExerciseGenerator {
         level === 1
           ? `${label}: Kopiere <code>${source}</code> von D2 nach D3. Bestimme Formel und Kosten.`
           : fixed
-            ? `${label}: In B steht der Bedarf pro Gruppe. Der Preis für alle Gruppen steht in C2. Schreibe für D${row} eine Formel, die sich für weitere Zeilen nach unten kopieren lässt. Berechne die Kosten.`
+            ? `${label}: In B steht der Bedarf pro Gruppe. Der Preis für alle Gruppen steht in C2. Schreibe für D${row} eine Multiplikation mit zwei Zellbezügen, die du nach unten kopieren kannst. Lass den Mengenbezug vollständig relativ. Berechne die Kosten.`
             : `${label}: Jede Zeile hat eine eigene Menge und einen eigenen Preis. D2 enthält <code>${source}</code>. Gib für D${row} die beim Kopieren entstehende Formel und die Kosten an.`;
+      const referenceTip =
+        level === 2 && fixed
+          ? "Halte Zeile 2 fest. Beim Kopieren nur nach unten genügt auch C$2."
+          : hint;
       return {
         prompt,
         given: [`B${row}: ${amount} Stück`, `${priceAddress}: ${price} € je Stück`],
         formulaHint: level === 1 ? hint : undefined,
         fields: [
-          textField(
-            `Formel in D${row}`,
-            level === 2 && fixed ? [output, `=$C$2*B${row}`] : [output],
-            "Beginnt mit =",
-            {
-              slips: [
-                {
-                  value: translatedFormula(row, !fixed),
-                  hint: fixed
-                    ? "Der gemeinsame Preis soll beim Kopieren in C2 bleiben."
-                    : "Die Preiszelle wandert in diesem Beispiel mit der Mengenadresse mit.",
-                },
-              ],
-            },
-          ),
+          textField(`Formel in D${row}`, accepted, "Beginnt mit =", {
+            slips: [
+              {
+                value: translatedFormula(row, !fixed),
+                hint: fixed
+                  ? "Der gemeinsame Preis soll beim Kopieren in C2 bleiben."
+                  : "Die Preiszelle wandert in diesem Beispiel mit der Mengenadresse mit.",
+              },
+            ],
+          }),
           numberField("Kosten", amount * price, "€"),
         ],
         steps: [
-          hint,
-          `Die Formel lautet <code>${output}</code>. Multipliziere ${amount} mit ${price}.`,
+          referenceTip,
+          `Eine passende Formel ist <code>${output}</code>. Multipliziere ${amount} mit ${price}.`,
           `<strong>${amount * price} €</strong>`,
         ],
       };

@@ -102,6 +102,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       lab: variableLab,
       html: explain(
         [
+          "Aus Klasse 7 kennst du Variablen und die Zuweisung mit ←. Hier unterscheidest du Datentypen und speicherst Werte passend zu ihrem Zweck.",
           "Eine <strong>Variable</strong> hält einen Wert fest. Ihr <strong>Bezeichner</strong> ist der Name, den du im Programm verwendest, zum Beispiel <code>punkte</code>. Wähle einen Namen, der den Zweck erkennen lässt.",
           "Ein <strong>Datentyp</strong> legt fest, welche Werte gemeint sind und was man damit tun kann. Mit der Zahl 7 kannst du rechnen. Der Text „7“ besteht aus einem Zeichen. Ein Wahrheitswert ist <code>wahr</code> oder <code>falsch</code>.",
           "Die <strong>Zuweisung</strong> <code>punkte ← 7</code> speichert 7 in punkte. Bei <code>punkte ← punkte + 2</code> liest das Programm zuerst den alten Wert und speichert danach das Ergebnis.",
@@ -184,6 +185,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       html: explain(
         [
           "Das <strong>EVA-Prinzip</strong> beschreibt Eingabe, Verarbeitung und Ausgabe. Die Eingabe liefert Werte, die Verarbeitung berechnet oder prüft sie und die Ausgabe zeigt das Ergebnis.",
+          "Die Wenn-dann-sonst-Alternative kennst du aus Klasse 7. Hier entscheidest du damit anhand von zwei Eingaben, welche Meldung das Programm ausgibt.",
           "Bei einer <strong>Bedingung</strong> prüft das Programm eine Aussage. In einer <strong>Alternative</strong> führt es bei wahr den Dann-Zweig aus, sonst den Sonst-Zweig.",
           "Wähle Vergleichszeichen passend zum Auftrag. „Mehr als“ bedeutet <code>&gt;</code>. „Mindestens“ bedeutet <code>≥</code> und schließt die Gleichheit ein.",
         ],
@@ -236,7 +238,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
             "Probiere gedanklich 9, 10 und 11.",
           ),
           cc(
-            "Ein Programm meldet auch bei Gleichstand „A ist größer“. Welche Bedingung passt zur Meldung?",
+            "Ein Programm meldet auch bei Gleichstand „A ist größer“. Welche Bedingung gehört ins Programm, damit die Meldung stimmt?",
             "A > B",
             ["A ≥ B", "B > A"],
             "Gleichstand gehört hier in den anderen Zweig.",
@@ -265,6 +267,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       html: explain(
         [
           "Eine <strong>Wiederholung</strong> führt denselben Block mehrfach aus. Bei einer festen Anzahl ist vorab klar, wie viele Durchläufe nötig sind. Bei einer bedingten Wiederholung entscheidet eine Bedingung über weitere Durchläufe.",
+          "Schon in Klasse 7 hast du Blöcke geschachtelt. Hier legst du eine Schleife für die Spalten in eine Schleife für die Zeilen.",
           "Bei einer <strong>Schachtelung</strong> liegt ein Block in einem anderen. In einem Lampengitter wählt die äußere Schleife die Zeile. Für jede Zeile beginnt die innere Schleife mit Spalte 1 und besucht alle Spalten.",
           "Eine Bedingung im inneren Block kann wählen, welche Lampen leuchten. Bei geraden Spaltennummern werden die Spalten 2, 4 und so weiter eingeschaltet.",
         ],
@@ -347,6 +350,7 @@ export const STAGE_PROGRAMMIERUNG: Stage = {
       html: explain(
         [
           "Ein <strong>Testfall</strong> nennt eine Eingabe und die erwartete Ausgabe (<strong>Soll</strong>). Starte das Programm und vergleiche die beobachtete Ausgabe (<strong>Ist</strong>) damit.",
+          "Aus Klasse 7 kennst du den Grenztest. Hier hältst du für mehrere Testfälle fest, welche Ausgabe du erwartest und welche tatsächlich erscheint.",
           "Prüfe Normalfälle, <strong>Grenzfälle</strong> und ungültige Eingaben. Bei „ab 10 Punkten“ sind 9, 10 und 11 ein guter Vergleich. Ein Buchstabenwort hilft zu prüfen, ob das Programm falsche Eingaben verständlich behandelt.",
           "Wenn Ist und Soll abweichen, suche die zuständige Anweisung und ändere sie. Führe danach alte und neue Testfälle erneut aus. So merkst du, wenn eine Änderung einen anderen Fall verschlechtert.",
         ],

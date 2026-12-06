@@ -55,12 +55,15 @@ describe("All exercise generators across varied seeds and both levels", () => {
             );
             expect(checkTask(task, pointed).status, `${label}: decimal point`).toBe("correct");
             const withUnits = task.fields.map((field, index) =>
-              field.kind === "number" && field.unit
-                ? `${answers[index]} ${field.unit}`
-                : answers[index],
+              field.kind === "number" && field.unit ? `${answers[index]} ${field.unit}` : answers[index],
             );
             expect(checkTask(task, withUnits).status, `${label}: with unit`).toBe("correct");
-            expect(checkTask(task, answers.map(() => "")).status).toBe("invalid");
+            expect(
+              checkTask(
+                task,
+                answers.map(() => ""),
+              ).status,
+            ).toBe("invalid");
             for (const [index, field] of task.fields.entries()) {
               if (field.kind === "choice") {
                 expect(field.options.length, label).toBeGreaterThanOrEqual(2);
@@ -108,6 +111,20 @@ describe("All exercise generators across varied seeds and both levels", () => {
       }
     });
   }
+
+  it("accepts a fixed price row in either operand order when copying down", () => {
+    const lesson = ALL_LESSONS.find((entry) => entry.id === "ms8-absolute-bezuege")!;
+    for (const generator of lesson.exercises) {
+      const task = generator.make(createRng(42), 2);
+      const [formula, cost] = task.fields;
+      if (formula.kind !== "text" || cost.kind !== "number")
+        throw new Error("Expected formula and cost");
+      const row = formula.label.replace("Formel in D", "");
+      expect(checkTask(task, [`=B${row}*C$2`, String(cost.answer)]).status).toBe("correct");
+      expect(checkTask(task, [`=C$2*B${row}`, String(cost.answer)]).status).toBe("correct");
+      expect(checkTask(task, [`=B${row}*$C2`, String(cost.answer)]).status).toBe("wrong");
+    }
+  });
 
   it("reads German numbers and normalises typed spreadsheet formulas", () => {
     expect(parseNumber("2,5")).toBe(2.5);
@@ -218,5 +235,22 @@ describe("Exact answers of any size", () => {
     const rounded = numberTask(Math.sqrt(52), 1);
     expect(statusOf(rounded, "7,2")).toBe("correct");
     expect(statusOf(rounded, "7,3")).toBe("wrong");
+  });
+
+  it("rejects a neighbouring last digit but accepts floating-point noise", () => {
+    expect(statusOf(numberTask(9000000, 6), "9000000,000001")).toBe("wrong");
+    expect(statusOf(numberTask(16, 8), "16,00000001")).toBe("wrong");
+    const noisy = (0.1 + 0.2) * 1e7;
+    expect(noisy).not.toBe(3000000);
+    expect(statusOf(numberTask(noisy, 0), "3000000")).toBe("correct");
+    expect(statusOf(numberTask(noisy, 0), "3000001")).toBe("wrong");
+  });
+
+  it("accepts one third rounded to nine decimal places", () => {
+    const task = numberTask(1 / 3, 9);
+    expect(statusOf(task, "0,333333333")).toBe("correct");
+    expect(statusOf(task, "0.333333333")).toBe("correct");
+    expect(statusOf(task, "1/3")).toBe("correct");
+    expect(statusOf(task, "0,34")).toBe("wrong");
   });
 });

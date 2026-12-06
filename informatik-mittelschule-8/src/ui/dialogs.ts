@@ -48,7 +48,7 @@ export function showZamDialog(): void {
       <div class="phase-row">
         <div class="phase-box">
           <strong>1. Hier üben</strong>
-          <p>Probiere in den Werkstätten lokale Netzwerke, IP-Adressen, DNS/HTTP/HTTPS, Tabellenkalkulations-Funktionen und Diagramme sowie Objekte, Variablen, Teilmethoden und Spieltests aus und löse Aufgaben, bis die Zusammenhänge sitzen.</p>
+          <p>Erkunde, wie Online-Portale arbeiten und wie du deine Daten schützt. Rechne in der Tabelle mit relativen und absoluten Zellbezügen. Baue Programme mit Objekten, Variablen, Ein- und Ausgabe sowie Schleifen und prüfe sie mit Testfällen.</p>
         </div>
         <div class="phase-arrow" aria-hidden="true">➔</div>
         <div class="phase-box is-zam">

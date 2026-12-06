@@ -175,14 +175,14 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Wer kann den aktuellen Termin eines Praktikums am zuverlässigsten bestätigen?",
+          "question": "Im Berufsportal steht ein älterer Eintrag. Wer kann den aktuellen Praktikumstermin am zuverlässigsten bestätigen?",
           "concept": "Der anbietende Betrieb",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-berufsportal",
           "fast_check": {
             "type": "binary_choice",
             "options": [
               "Der anbietende Betrieb",
-              "Die Sortierung des Berufs-Portals"
+              "Die Redaktion des Berufs-Portals"
             ],
             "correct_index": 0
           }
@@ -250,14 +250,14 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Welcher Teil eines Datenschutzhinweises erklärt, wofür Daten verarbeitet werden?",
+          "question": "Eine App speichert deinen Standort. Welche Angabe im Datenschutzhinweis erklärt, warum sie ihn speichert?",
           "concept": "Angaben zum Verarbeitungszweck",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
           "fast_check": {
             "type": "binary_choice",
             "options": [
               "Angaben zum Verarbeitungszweck",
-              "Angaben zu den Empfängern"
+              "Angaben zur Speicherdauer"
             ],
             "correct_index": 0
           }
@@ -268,14 +268,14 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Was beantwortet der Abschnitt über Datenempfänger?",
-          "concept": "Wer die Daten erhält",
+          "question": "Ein Portal protokolliert deine Klicks. Wo siehst du nach, ob es sie an eine Werbefirma weitergibt?",
+          "concept": "In den Angaben zu den Datenempfängern",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-datenschutz",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Wer die Daten erhält",
-              "Wie lange Daten gespeichert bleiben"
+              "In den Angaben zu den Datenempfängern",
+              "In den Angaben zur Speicherdauer"
             ],
             "correct_index": 0
           }
@@ -654,8 +654,8 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
-          "question": "In D2 steht =B2*C2. Du kopierst die Formel zwei Zeilen nach unten. Welche Formel steht in D4 und warum?",
-          "concept": "=B4*C4",
+          "question": "D2 multipliziert die Werte aus B2 und C2. Welche Zelladressen nutzt die Formel nach dem Kopieren nach D4 und warum?",
+          "concept": "B4 und C4. Beide Bezüge wandern zwei Zeilen nach unten.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-relative-bezuege",
           "sample_solution": "Das Ziel liegt zwei Zeilen tiefer und in derselben Spalte. Beide Bezüge sind relativ, also wird die 2 in beiden Adressen um zwei erhöht und der Buchstabe bleibt gleich."
         }
@@ -747,8 +747,8 @@
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
-          "question": "In D2 steht =B2*$C$2. Was steht nach Kopieren nach D4 dort und weshalb?",
-          "concept": "=B4*$C$2",
+          "question": "D2 multipliziert die Menge in B2 mit dem gemeinsamen Preis in der absolut referenzierten Zelle C2. Welche Zelladressen nutzt die Formel nach dem Kopieren nach D4 und warum?",
+          "concept": "B4 bleibt relativ, C2 bleibt absolut.",
           "source_link": "https://academy.zam-os.org/informatik-mittelschule-8/#lesson=ms8-absolute-bezuege",
           "sample_solution": "B2 wandert als relativer Bezug um zwei Zeilen nach unten. Bei C2 halten die beiden Dollarzeichen Spalte und Zeile fest. Die Formel nutzt weiter den gemeinsamen Preis."
         }

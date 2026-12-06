@@ -140,7 +140,7 @@ export const searchLab: LabDefinition = {
           return (
             panel(10, y, 586, 35, found.includes(offer) ? "fig-box-green" : "fig-panel") +
             label(22, y + 22, offer.title, "fig-lbl fig-strong", "start") +
-            label(334, y + 22, `${offer.distance} km · ${offer.checked ? "bestätigt" : "angekündigt"}`) +
+            label(334, y + 22, `${offer.distance} km · ${offer.checked ? "bestätigt" : "unbestätigt"}`) +
             label(581, y + 22, found.includes(offer) ? "Treffer" : "Ausgefiltert", "fig-lbl", "end")
           );
         }).join(""),
@@ -152,7 +152,7 @@ export const searchLab: LabDefinition = {
 const privacyData = (v: LabValues) => [
   "Kurskennung",
   ...(v.location ? ["Standort"] : []),
-  ...(v.ads ? ["Nutzungsprofil"] : []),
+  ...(v.ads ? ["Werbeprofil"] : []),
 ];
 
 export const privacyLab: LabDefinition = {
@@ -169,7 +169,7 @@ export const privacyLab: LabDefinition = {
     readout("data", "Geteilte Daten", (v) => privacyData(v).join(", ")),
     readout("notice", "Hinweis", (v) =>
       v.page
-        ? "Kurskennung: Plattform, Kurszugang. Standort: Plattform, Suche in der Nähe. Nutzungsprofil: Werbepartner, personalisierte Werbung."
+        ? "Kurskennung: Plattform, Kurszugang. Standort: Plattform, Suche in der Nähe. Werbeprofil: Werbepartner, personalisierte Werbung."
         : "Öffne „Zweck und Empfänger“ für die Details.",
     ),
   ],
@@ -198,7 +198,7 @@ export const privacyLab: LabDefinition = {
             "blue",
           ],
           [
-            "Nutzungsprofil",
+            "Werbeprofil",
             v.ads ? "An Werbepartner\nAnzeigen auswählen" : "Aus\nKeine Freigabe",
             "amber",
           ],

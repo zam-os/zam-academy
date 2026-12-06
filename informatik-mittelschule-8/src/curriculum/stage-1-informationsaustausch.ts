@@ -155,7 +155,7 @@ export const STAGE_INFORMATIONSAUSTAUSCH: Stage = {
         ],
         [
           cc(
-            "Du willst binnen 5 km in einer bestätigten Werkstatt arbeiten. Fahrradwerkstatt: 4 km, bestätigt. Bibliothek: 2 km, bestätigt. Reparaturtreff: 3 km, offen. Was passt?",
+            "Du willst im Umkreis von 5 km in einer bestätigten Werkstatt arbeiten. Fahrradwerkstatt: 4 km, bestätigt. Bibliothek: 2 km, bestätigt. Reparaturtreff: 3 km, unbestätigt. Was passt?",
             "Die Fahrradwerkstatt erfüllt alle Kriterien.",
             [
               "Die Bibliothek zählt wegen der kurzen Entfernung.",

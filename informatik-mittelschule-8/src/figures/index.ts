@@ -94,7 +94,7 @@ export const FIGURES: Record<string, FigureDef> = {
         "Ein genauer Standort ist in der Modell-Plattform optional.",
       ],
       [
-        "Klickprofil",
+        "Werbeprofil",
         "Zum Werbepartner\nAnzeigen auswählen",
         "Die optionale Auswertung der Klicks dient einem anderen Zweck als der Kurszugang.",
       ],

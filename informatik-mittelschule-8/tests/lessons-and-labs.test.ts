@@ -98,9 +98,7 @@ describe("LehrplanPLUS Informatik R8 and M8", () => {
       const contents = coverage.contents.filter((row) => row.track === track);
       expect(rows).toHaveLength(7);
       expect(contents).toHaveLength(6);
-      expect(rows.filter((row) => row.status === "implemented")).toHaveLength(2);
-      expect(rows.filter((row) => row.status === "supported")).toHaveLength(5);
-      for (const row of rows) expect(["implemented", "supported"]).toContain(row.status);
+      expect(rows.every((row) => row.status === "supported")).toBe(true);
       for (const [index, lb] of MODULES.entries()) {
         expect(rows.filter((row) => row.lb === lb)).toHaveLength([3, 2, 2][index]);
         expect(contents.filter((row) => row.lb === lb)).toHaveLength(2);
@@ -230,7 +228,7 @@ describe("Live inline-SVG workshops", () => {
     expect(operate("ms8-berufsportal", [{ distance: 1, checked: 1, workshop: 1 }]).readouts.offers).toBe(
       "Fahrradwerkstatt",
     );
-    expect(operate("ms8-datenschutz", [{ ads: 1 }]).readouts.data).toBe("Kurskennung, Nutzungsprofil");
+    expect(operate("ms8-datenschutz", [{ ads: 1 }]).readouts.data).toBe("Kurskennung, Werbeprofil");
     expect(operate("ms8-big-data", [{ days: 2 }]).readouts.total).toBe(37);
 
     expect(operate("ms8-tabellenblatt", [{ col: 3, row: 1 }]).drawing).toContain("=B2*C2");
