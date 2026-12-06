@@ -1,0 +1,913 @@
+[
+  {
+    "id": "dy-traegheit",
+    "stages": {
+      "T": "dy",
+      "ABU": "dy"
+    },
+    "title": "Trägheit und Beharrungsprinzip",
+    "period": "Ph11 LB 2 (T) · Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Ein Bus bremst, ein Buch bleibt liegen: Ob sich ein Körper bewegt, entscheidet die resultierende Kraft.",
+    "paragraphs": [
+      "Ein Körper, auf den keine resultierende Kraft wirkt, behält seinen Bewegungszustand bei: Er bleibt in Ruhe oder bewegt sich geradlinig mit gleichbleibender Geschwindigkeit. Diese Aussage ist das erste Newtonsche Gesetz, das Beharrungsprinzip. Es gilt für jeden Körper, unabhängig von seiner Masse und unabhängig davon, wie groß die Gewichtskraft ist.",
+      "Trägheit nennt man die Eigenschaft eines Körpers, seinen Bewegungszustand beizubehalten. Je größer die Masse eines Körpers, desto stärker ist diese Trägheit: Ein leerer Einkaufswagen lässt sich leicht anlaufen und bremsen, ein beladener nur schwer. Nicht die Geschwindigkeit ist das Trägheitsmaß, sondern die Masse.",
+      "Im Alltag zeigt sich das Beharrungsprinzip überall. Steht ein Bus still und setzt sich plötzlich in Bewegung, wird ein stehender Fahrgast nach hinten gedrückt. Bremst der Bus, kippt der Fahrgast nach vorn. In beiden Fällen wirkt eine Kraft des Sitzes oder des Fußbodens auf den Fahrgast, während der Bus seine Geschwindigkeit schon geändert hat.",
+      "Beispiel: Ein Bus fährt mit 50 km/h auf einer geraden Straße, der Fahrer bremst plötzlich kräftig. Ein Fahrgast, der im Gang steht und sich nicht festhält, kippt nach vorn. Der Fahrgast behält bis zum Bremsen seine Geschwindigkeit bei; die Kraft des Busbodens auf seine Füße beschleunigt ihn deshalb auf die kleinere Geschwindigkeit des Busses. Dass er 70 kg oder 45 kg wiegt, ändert diese Aussage nicht, sondern nur, wie fest er sich festhalten muss.",
+      "Beharrung und Kräfte gehören zusammen: Ein Körper bleibt nur dann in Ruhe, wenn sich die auf ihn wirkenden Kräfte ausgleichen. Sobald eine resultierende Kraft wirkt, ändert sich sein Bewegungszustand. Diese Brücke zwischen dem ersten und dem zweiten Newtonschen Gesetz ist der Grund, warum man Kräfte und Bewegungszustand immer gemeinsam betrachtet."
+    ],
+    "takeaway": "Ohne resultierende Kraft bleibt der Bewegungszustand eines Körpers gleich: Er ruht oder fährt geradlinig mit konstanter Geschwindigkeit.",
+    "formulas": [
+      "Beharrungsprinzip (1. Newton'sches Gesetz)",
+      "Trägheitsmaß: Masse m",
+      "Gleichgewicht: F_res = 0",
+      "Bewegungszustand: Ruhe oder geradlinig gleichförmige Bewegung"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-inertia",
+      "up-newton1"
+    ],
+    "quiz": {
+      "question": "Ein Bus bremst stark, ein stehender Fahrgast kippt nach vorn. Was ist die physikalische Begründung?",
+      "answer": "Der Fahrgast behält bis zum Bremsen seine Geschwindigkeit bei, weil ohne resultierende Kraft der Bewegungszustand gleich bleibt; die Kraft des Busbodens auf seine Füße beschleunigt ihn auf die kleinere Geschwindigkeit des Busses.",
+      "wrong": [
+        "Der Fahrgast wird vom Bremsweg nach vorn gezogen, weil die Trägheit mit der Geschwindigkeit wächst.",
+        "Der Fahrgast kippt, weil sein Gewicht bei Bremsbelastung größer wird und ihn nach vorn zieht."
+      ],
+      "explanation": "Die Trägheit hängt an der Masse, nicht an der Geschwindigkeit, und sie zieht den Fahrgast nicht nach vorn. Die Kraft des Busbodens beschleunigt ihn beim Bremsen auf die kleinere Geschwindigkeit des Busses; dadurch kippt er nach vorn."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Beharrung oder Änderung des Bewegungszustands",
+      "instruction": "Ordne jede Situation zu: Bleibt der Bewegungszustand des Körpers gleich, oder ändert er sich? Begründe deine Zuordnung mit dem Beharrungsprinzip.",
+      "material": "In allen sechs Situationen wirken auf den betrachteten Körper Kräfte. Es geht darum, ob sich der Bewegungszustand ändert oder ob er gleich bleibt.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Der Bewegungszustand bleibt gleich",
+        "Der Bewegungszustand ändert sich"
+      ],
+      "entries": [
+        {
+          "text": "Ein Buch liegt auf einem Tisch.",
+          "target": 0,
+          "feedback": "Auf das Buch wirken Gewichtskraft und Kraft des Tisches, die sich ausgleichen. Ohne resultierende Kraft bleibt es in Ruhe."
+        },
+        {
+          "text": "Ein Bus fährt mit gleichbleibender Geschwindigkeit auf einer geraden Straße.",
+          "target": 0,
+          "feedback": "Der Motor hält die Kräfte im Gleichgewicht, die resultierende Kraft ist null. Der Bus fährt deshalb gleichförmig weiter."
+        },
+        {
+          "text": "Ein Fußball wird mit dem Fuß getreten.",
+          "target": 1,
+          "feedback": "Der Fuß drückt gegen den Ball, der Ball wird beschleunigt. Die resultierende Kraft ist nicht null, der Bewegungszustand ändert sich."
+        },
+        {
+          "text": "Ein Fahrgast wird nach vorn gedrückt, weil der Bus bremst.",
+          "target": 1,
+          "feedback": "Der Bus verlangsamt sich, der Fahrgast behält zunächst seine Geschwindigkeit. Die Kraft des Busbodens ändert seinen Bewegungszustand."
+        },
+        {
+          "text": "Ein Einkaufswagen rollt auf einer glatten, waagerechten Bahn weiter.",
+          "target": 0,
+          "feedback": "Ohne Reibung wirkt keine bremsende Kraft, die resultierende Kraft bleibt null. Der Wagen rollt gleichförmig weiter; in der Praxis bremst die Reibung ihn."
+        },
+        {
+          "text": "Ein Radfahrer strampelt an.",
+          "target": 1,
+          "feedback": "Die Kraft der Beine am Pedal treibt das Rad an, sie ist nicht ausgeglichen. Der Bewegungszustand des Rades ändert sich."
+        }
+      ],
+      "conclusion": "Nur wenn sich die Kräfte auf einem Körper ausgleichen, bleibt sein Bewegungszustand gleich. Sobald eine resultierende Kraft wirkt, wird er verändert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Bus fährt mit 50 km/h auf einer geraden Straße. Der Fahrer bremst plötzlich kräftig. Ein Fahrgast steht im Gang und hält sich nicht fest. Beschreibe, was mit dem Fahrgast geschieht, und begründe deine Aussage mit dem Beharrungsprinzip.",
+        "hints": [
+          "Welche Kräfte wirken auf den Fahrgast, während er im Bus steht?",
+          "Was ändert sich am Bewegungszustand des Busses, nicht aber sofort am Bewegungszustand des Fahrgasts?"
+        ],
+        "model": "Der Fahrgast behält während des Bremsens zunächst seine Geschwindigkeit bei, weil ohne resultierende Kraft der Bewegungszustand gleich bleibt. Der Bus wird langsamer. Die Kraft des Busbodens auf die Füße des Fahrgasts beschleunigt ihn deshalb auf die kleinere Geschwindigkeit, sodass er nach vorn kippt. Je größer seine Masse, desto mehr Kraft muss sein Körper aufnehmen, um die gleiche Geschwindigkeitsänderung zu erfahren.",
+        "criteria": [
+          "Der Fahrgast behält zunächst seine Geschwindigkeit bei.",
+          "Die Kraft des Busbodens auf seine Füße beschleunigt ihn nach vorn.",
+          "Das Beharrungsprinzip wird ausdrücklich als Begründung genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Landwirt schiebt einen beladenen Handkarren über einen Hof. Der Karren rollt bereits, und der Landwirt hört auf zu schieben. Beschreibe, was mit dem Karren geschieht und wann er stehen bleibt. Wende das Beharrungsprinzip auf den Karren und seine Ladung an.",
+        "hints": [
+          "Welche Kräfte wirken nach dem Nachlassen des Schiebens auf den Karren?",
+          "Was ändert sich an der Bewegung, wenn das Rollwiderstandsrad kleiner oder größer wird?"
+        ],
+        "model": "Solange der Landwirt schiebt, ist die Kraft des Schiebens größer als der Rollwiderstand, der Karren beschleunigt. Nach dem Nachlassen wirkt nur noch der Rollwiderstand, der der Bewegung entgegensteht. Der Karren behält deshalb zunächst seine Geschwindigkeit bei und rollt gleichförmig weiter, bis der Widerstand die Geschwindigkeit auf null bringt. Je größer die Masse des beladenen Karrens, desto kleiner ist der Rollwiderstand im Vergleich zur Fahrkraft, desto länger rollt er weiter.",
+        "criteria": [
+          "Nach dem Nachlassen rollt der Karren zunächst gleichförmig weiter.",
+          "Der Rollwiderstand ist die einzige verbleibende Kraft und bremst den Karren.",
+          "Der Zusammenhang zwischen Masse, Widerstand und Rollweite wird begründet."
+        ]
+      }
+    }
+  },
+  {
+    "id": "dy-newton2",
+    "stages": {
+      "T": "dy",
+      "ABU": "dy"
+    },
+    "title": "Kraft, Masse und Beschleunigung",
+    "period": "Ph11 LB 2 (T) · Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Welche Kraft einen Körper beschleunigt und wie stark, verrät das zweite Newtonsche Gesetz.",
+    "paragraphs": [
+      "Nicht jede Kraft ändert den Bewegungszustand, sondern nur die resultierende Kraft, also die Summe aller Kräfte, die auf einen Körper wirken. Das zweite Newtonsche Gesetz verbindet diese resultierende Kraft mit der Masse und der Beschleunigung: F = m · a. Die Kraft wird in Newton (N) angegeben, die Masse in Kilogramm (kg) und die Beschleunigung in Meter pro Quadratsekunde (m/s²). Der Newton ist damit die Einheit kg · m/s².",
+      "Je größer die Masse eines Körpers, desto kleiner ist seine Beschleunigung bei gleicher Kraft. Ein voller Einkaufswagen lässt sich schwerer anlaufen als ein leerer. Umgekehrt braucht ein Körper für dieselbe Beschleunigung eine umso größere Kraft, je größer seine Masse ist. Die Masse ist damit das Trägheitsmaß und zugleich der Grund, warum schwere Fahrzeuge beim Anfahren so lange Zeit brauchen.",
+      "Der Personenaufzug macht beide Punkte sichtbar. Auf die Person im Aufzug wirken die Gewichtskraft F_G = m · g nach unten und die Bodenkraft F_N des Kabinenbodens nach oben. Ihre Summe ist die resultierende Kraft, damit gilt F_N − F_G = m · a. Beschleunigt der Aufzug nach oben, muss F_N größer sein als F_G; beschleunigt er nach unten, muss F_N kleiner sein. Die Waage im Aufzug misst genau diese Bodenkraft und nicht die Gewichtskraft.",
+      "Beispiel: Eine Person mit 70 kg steht in einem Aufzug, der mit 0,8 m/s² nach oben beschleunigt. Dann gilt F_N = m · (g + a) = 70 kg · (9,81 m/s² + 0,8 m/s²) = 742,7 N. Die Waage zeigt damit 742,7 N / 9,81 m/s² = 75,7 kg, also mehr als die wirkliche Masse. Fährt der Aufzug mit 1,2 m/s² nach unten beschleunigt, sinkt die Bodenkraft auf 70 kg · (9,81 m/s² − 1,2 m/s²) = 602,7 N; die Waage zeigt dann 61,4 kg.",
+      "Die Einheiten helfen beim Prüfen: 1 N ist die Kraft, die einer Masse von 1 kg in einer Sekunde eine Geschwindigkeitsänderung von 1 m/s erteilt. Kräfte im Alltag liegen bei einigen hundert Newton, ein beladener Pferdewagen wird mit wenigen hundert Newton gezogen, ein Auto beim Anfahren mit mehreren tausend Newton."
+    ],
+    "takeaway": "F = m · a: Nur die resultierende Kraft ändert den Bewegungszustand, und eine große Masse lässt sich schwerer beschleunigen.",
+    "formulas": [
+      "F_res = m · a",
+      "F_G = m · g",
+      "F_N = m · (g + a)",
+      "1 N = 1 kg · m/s²",
+      "Beschleunigung a = Δv / Δt"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-newton2",
+      "up-newton2",
+      "up-mass-weight"
+    ],
+    "quiz": {
+      "question": "Eine Person mit 80 kg steht in einem Aufzug, der mit 1,2 m/s² nach oben beschleunigt. Welche Aussage zur Bodenkraft stimmt?",
+      "answer": "Die Bodenkraft ist größer als die Gewichtskraft, denn F_N = m · (g + a) = 80 kg · 11,01 m/s² = 880,8 N; die Waage zeigt mehr als 80 kg.",
+      "wrong": [
+        "Die Bodenkraft ist kleiner als die Gewichtskraft, weil die aufwärts gerichtete Beschleunigung die Gewichtskraft verringert.",
+        "Die Bodenkraft ist genau die Gewichtskraft, weil die Bodenkraft vom Aufzug unabhängig ist."
+      ],
+      "explanation": "Nach oben zu beschleunigen heißt, dass die resultierende Kraft nach oben wirken muss. Also muss die Bodenkraft größer sein als die Gewichtskraft. Die Waage misst die Bodenkraft und zeigt deshalb mehr als die ruhende Masse an."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was zeigt die Waage im Aufzug?",
+      "instruction": "Ordne jede Situation zu. Überlege dabei, in welche Richtung der Aufzug gerade beschleunigt wird, nicht in welche Richtung er sich bewegt.",
+      "material": "Die Waage im Aufzug misst die Kraft, mit der der Kabinenboden auf die Person wirkt. Die ruhende Anzeige entspricht der Gewichtskraft der Person.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Anzeige steigt über die Ruheanzeige",
+        "Anzeige bleibt gleich",
+        "Anzeige sinkt unter die Ruheanzeige"
+      ],
+      "entries": [
+        {
+          "text": "Der Aufzug steht still, die Türen sind offen.",
+          "target": 1,
+          "feedback": "Ohne Beschleunigung ist F_N = F_G. Die Waage zeigt die Gewichtskraft der Person."
+        },
+        {
+          "text": "Der Aufzug startet nach oben.",
+          "target": 0,
+          "feedback": "Die Beschleunigung wirkt nach oben, also muss F_N größer sein als F_G. Die Waage zeigt mehr."
+        },
+        {
+          "text": "Der Aufzug fährt mit gleichmäßiger Geschwindigkeit nach unten.",
+          "target": 1,
+          "feedback": "Gleichmäßige Bewegung heißt a = 0, damit gilt F_N = F_G. Die Anzeige bleibt gleich."
+        },
+        {
+          "text": "Der Aufzug sinkt beim Start beschleunigt nach unten.",
+          "target": 2,
+          "feedback": "Die Beschleunigung wirkt nach unten, damit ist F_N kleiner als F_G. Die Waage zeigt weniger."
+        },
+        {
+          "text": "Der Aufzug fährt nach unten und bremst vor der Etage.",
+          "target": 0,
+          "feedback": "Beim Bremsen nach unten beschleunigt der Aufzug nach oben. Die Bodenkraft wird größer, die Waage zeigt mehr."
+        },
+        {
+          "text": "Der Aufzug fährt mit gleichmäßiger Geschwindigkeit nach oben.",
+          "target": 1,
+          "feedback": "Auch hier gilt a = 0 und damit F_N = F_G. Die Anzeige bleibt unverändert."
+        }
+      ],
+      "conclusion": "Die Waage reagiert auf die Beschleunigung, nicht auf die Fahrtrichtung: nach oben beschleunigt zeigt sie mehr, nach unten beschleunigt weniger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Aufzug mit einer Kabinenmasse von 600 kg und vier Personen zu je 70 kg beschleunigt mit 0,6 m/s² nach oben. Berechne die Kraft, die das Seil auf die Kabine ausüben muss (g = 9,81 m/s²). Beschreibe vorher, welche Kräfte an der Kabine wirken.",
+        "hints": [
+          "Welche Kräfte wirken auf die Kabine und was macht die Personen mit der Kabine?",
+          "Für die ganze Kabine gilt derselbe Zusammenhang F = m · a wie für eine einzelne Person."
+        ],
+        "model": "Auf die Kabine wirken die Seilkraft F_S nach oben und die Gewichtskraft der Kabine mit den Personen nach unten. Die Personen drücken mit ihrer Bodenkraft auf die Kabine, diese Kraft wirkt als zusätzliche Last nach unten. Die Gesamtmasse beträgt 600 kg + 4 · 70 kg = 880 kg. Für die gesamte Kabine gilt F_S − F_G, gesamt = m · a, also F_S = m · (g + a) = 880 kg · (9,81 m/s² + 0,6 m/s²) = 9160,8 N.",
+        "criteria": [
+          "Die Gesamtmasse von 880 kg wird korrekt gebildet.",
+          "Die Seilkraft wird aus m · (g + a) berechnet.",
+          "Das Ergebnis 9160,8 N wird mit Einheit angegeben."
+        ]
+      },
+      "2": {
+        "prompt": "Der Aufzug zeigt beim Start nach oben für eine Person mit 75 kg eine Bodenkraft von 825,8 N an. Berechne die Beschleunigung des Aufzugs (g = 9,81 m/s²) und erkläre, warum die Waage in diesem Moment mehr anzeigt als die Masse der Person.",
+        "hints": [
+          "Stelle die Bodenkraft F_N = m · (g + a) nach der Beschleunigung um.",
+          "Überlege, in welche Richtung die resultierende Kraft wirken muss, damit der Aufzug schneller wird."
+        ],
+        "model": "Aus F_N = m · (g + a) folgt a = F_N / m − g = 825,8 N / 75 kg − 9,81 m/s² = 11,01 m/s² − 9,81 m/s² = 1,2 m/s². Der Aufzug beschleunigt also mit 1,2 m/s² nach oben. Die Waage zeigt mehr als 75 kg, weil die Bodenkraft beim Beschleunigen nach oben größer werden muss als die Gewichtskraft, damit eine resultierende Kraft nach oben entsteht. Die Waage misst diese Bodenkraft und rechnet sie in eine Masse um.",
+        "criteria": [
+          "Die Beschleunigung wird aus F_N = m · (g + a) umgestellt.",
+          "Es ergibt sich a = 1,2 m/s² nach oben.",
+          "Der Grund für die größere Anzeige wird mit der Bodenkraft erklärt."
+        ]
+      }
+    },
+    "model": "aufzug",
+    "calculation": "aufzug"
+  },
+  {
+    "id": "dy-kraefteplan",
+    "stages": {
+      "T": "dy",
+      "ABU": "dy"
+    },
+    "title": "Kräftepläne zeichnen und rechnen",
+    "period": "Ph11 LB 2 (T) · Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Ein Kräfteplan zeigt alle Kräfte, die auf einen Körper wirken, und keine anderen.",
+    "paragraphs": [
+      "Ein Kräfteplan (freier Körper) zeigt einen Körper als Punkt und alle Kräfte, die auf diesen Körper wirken, als Pfeile, die vom Punkt ausgehen. Zwei Regeln sind wichtig: Man zeichnet nur die Kräfte, die am gewählten Körper angreifen, und man zeichnet die Kräfte, die auf andere Körper wirken, nicht in denselben Plan.",
+      "Nach dem Wechselwirkungsprinzip wirken Kräfte immer paarweise auf verschiedene Körper: Die Kiste drückt mit F_G auf den Boden, der Boden drückt mit F_N auf die Kiste. Beide Kräfte sind gleich groß, aber entgegengesetzt gerichtet. Ebenso zieht das Seil die Kiste mit F_Z, und die Kiste zieht das Seil mit derselben Kraft zurück.",
+      "Aus den Pfeillängen liest man die Verhältnisse der Kräfte ab; addiert man die Kraftvektoren, erhält man die resultierende Kraft F_res. Sie ist für den Bewegungszustand verantwortlich, denn F_res = m · a. Die Normalkraft F_N ist die senkrechte Kraft der Unterlage, die Zugkraft F_Z die Kraft des Seils, und die Gewichtskraft F_G = m · g wirkt immer senkrecht nach unten.",
+      "Beispiel: Eine Kiste mit 50 kg wird mit 200 N unter 30° zur Waagerechten gezogen. Die Gewichtskraft beträgt F_G = 50 kg · 9,81 m/s² = 490,5 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 100 N, deshalb wird die Normalkraft F_N = 490,5 N − 100 N = 390,5 N. Der waagerechte Anteil ist F_Z · cos(30°) = 173,2 N; er ist die resultierende Kraft, also gilt a = 173,2 N / 50 kg = 3,46 m/s².",
+      "Eine schräge Zugkraft in ihre beiden Anteile zu zerlegen nennt man Zerlegung in Komponenten. Als Faustformel gilt: Der waagerechte Anteil ist F_Z · cos(α), der senkrechte Anteil ist F_Z · sin(α). Die beiden Anteile wirken wie zwei getrennte Kräfte, ergeben zusammen aber wieder die ursprüngliche Zugkraft."
+    ],
+    "takeaway": "In den Kräfteplan gehören nur die Kräfte, die auf den betrachteten Körper wirken; ihre Summe ist die resultierende Kraft F_res = m · a.",
+    "formulas": [
+      "F_res = m · a",
+      "F_G = m · g",
+      "F_N = F_G − F_Z · sin(α)",
+      "F_Z, waagerecht = F_Z · cos(α)",
+      "Wechselwirkungsprinzip: Kräfte wirken paarweise auf verschiedene Körper"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "up-fbd",
+      "cp-normal",
+      "cp-newton3"
+    ],
+    "quiz": {
+      "question": "Eine Kiste wird mit einem Seil schräg nach oben gezogen. Welche Kräfte gehören in den Kräfteplan der Kiste?",
+      "answer": "Gewichtskraft F_G, Normalkraft F_N und Zugkraft F_Z. Die Kraft, mit der die Kiste auf den Boden drückt, gehört in den Kräfteplan des Bodens.",
+      "wrong": [
+        "Gewichtskraft, Zugkraft und die Kraft, mit der die Kiste das Seil nach unten zieht.",
+        "Nur Gewichtskraft und Zugkraft, weil die Normalkraft keine Kraft auf die Kiste ist."
+      ],
+      "explanation": "Der Kräfteplan zeigt die Kräfte, die auf den betrachteten Körper wirken. Die Normalkraft des Bodens wirkt sehr wohl auf die Kiste und gehört hinein. Die Gegenkraft, mit der die Kiste auf den Boden und auf das Seil wirkt, gehört in die Pläne dieser anderen Körper."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "So entsteht ein Kräfteplan",
+      "instruction": "Bringe die Schritte in die richtige Reihenfolge. Jeder Schritt baut auf dem vorherigen auf.",
+      "material": "Der Kräfteplan ist das Werkzeug, mit dem aus einer Situation eine Zahl wird: aus der Zeichnung die resultierende Kraft, daraus die Beschleunigung.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Körper auswählen und alle Kräfte bestimmen, die auf ihn wirken.",
+          "target": 0,
+          "feedback": "Ohne den betrachteten Körper ist der Plan nicht eindeutig. Erst dann entscheidet sich, welche Kräfte hineingehören."
+        },
+        {
+          "text": "Körper als Punkt in die Mitte des Kräfteplans setzen.",
+          "target": 1,
+          "feedback": "Der Punkt ersetzt den Körper. Alle Pfeile gehen von diesem Punkt aus, damit man Kräfte vergleichen und addieren kann."
+        },
+        {
+          "text": "Jede Kraft als Pfeil vom Punkt in ihrer Richtung zeichnen.",
+          "target": 2,
+          "feedback": "Die Richtung des Pfeils ist die Richtung der Kraft. Die Gewichtskraft zeigt immer senkrecht nach unten."
+        },
+        {
+          "text": "Pfeillängen proportional zur Größe der Kraft wählen.",
+          "target": 3,
+          "feedback": "Nur so lässt sich am Plan ablesen, welche Kraft größer ist und welche Kraft sich aufhebt."
+        },
+        {
+          "text": "Resultierende Kraft als Summe der Pfeile bestimmen.",
+          "target": 4,
+          "feedback": "Die Resultierende ist die einzige Kraft, die den Bewegungszustand verändert. Sie ergibt sich aus der vektoriellen Addition."
+        },
+        {
+          "text": "Aus der resultierenden Kraft die Beschleunigung berechnen.",
+          "target": 5,
+          "feedback": "Erst nach der Resultierenden ist die Rechnung möglich: F_res = m · a liefert die Beschleunigung des Körpers."
+        }
+      ],
+      "conclusion": "Erst der Körper, dann die Kräfte, dann die Längen, dann die Resultierende: In dieser Reihenfolge wird aus der Zeichnung eine belastbare Aussage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kasten mit 80 kg steht auf einer waagerechten Unterlage. Er wird mit 300 N waagerecht gezogen, die Reibung wird vernachlässigt. Beschreibe den Kräfteplan des Kastens und berechne seine Beschleunigung (g = 9,81 m/s²).",
+        "hints": [
+          "Welche drei Kräfte wirken auf den Kasten?",
+          "Welche Kraft hebt sich beim waagerechten Zug auf, und welche bleibt übrig?"
+        ],
+        "model": "Auf den Kasten wirken die Gewichtskraft F_G = 80 kg · 9,81 m/s² = 784,8 N nach unten, die Normalkraft F_N = 784,8 N nach oben und die Zugkraft F_Z = 300 N waagerecht. Der Kräfteplan zeigt also zwei gleich lange senkrechte Pfeile nach unten und nach oben und einen waagerechten Pfeil nach rechts. Gewichtskraft und Normalkraft heben sich auf, die resultierende Kraft ist F_res = 300 N. Damit gilt a = F_res / m = 300 N / 80 kg = 3,75 m/s².",
+        "criteria": [
+          "Die drei Kräfte F_G, F_N und F_Z werden genannt.",
+          "F_G und F_N werden als gleich groß und entgegengesetzt erkannt.",
+          "Es ergibt sich a = 3,75 m/s²."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Kistenwagen mit 60 kg wird auf einer waagerechten Straße mit 250 N in 30° nach oben gezogen. Die Reibung wird vernachlässigt. Berechne die Normalkraft auf den Wagen und seine Beschleunigung (g = 9,81 m/s²).",
+        "hints": [
+          "Der schräge Zug hat einen senkrechten und einen waagerechten Anteil. Welcher davon verkleinert die Normalkraft?",
+          "Welcher Anteil des Seils beschleunigt den Wagen?"
+        ],
+        "model": "Die Gewichtskraft beträgt F_G = 60 kg · 9,81 m/s² = 588,6 N. Der senkrechte Anteil der Zugkraft ist F_Z · sin(30°) = 250 N · 0,5 = 125 N und wirkt nach oben, deshalb sinkt die Normalkraft auf F_N = 588,6 N − 125 N = 463,6 N. Der waagerechte Anteil ist F_Z · cos(30°) = 216,5 N und ist die resultierende Kraft, damit gilt a = 216,5 N / 60 kg = 3,61 m/s².",
+        "criteria": [
+          "Der senkrechte Anteil der Zugkraft wird mit sin(30°) bestimmt.",
+          "Es ergibt sich F_N = 463,6 N.",
+          "Es ergibt sich a = 3,61 m/s²."
+        ]
+      }
+    },
+    "model": "kraefteplan",
+    "calculation": "kraefteplan"
+  },
+  {
+    "id": "dy-reibung",
+    "stages": {
+      "T": "dy",
+      "ABU": "dy"
+    },
+    "title": "Reibungskräfte",
+    "period": "Ph11 LB 2 (T) · Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Reibung bremst jede Bewegung, und sie hängt nicht von der Größe der Berührungsfläche ab.",
+    "paragraphs": [
+      "Reibung entsteht, wenn zwei Körper aneinander gleiten oder zur Ruhe neigen. Solange ein Körper auf einer Unterlage liegt und nicht gezogen wird, hält die Haftreibung ihn fest: Die Reibungskraft gleicht die zieherische Kraft aus, und der Körper bleibt in Ruhe. Beim Gleiten wirkt die Gleitreibungskraft F_R = μ · F_N. Sie ist proportional zur Normalkraft F_N und damit auf einer waagerechten Unterlage auch zur Masse des Körpers.",
+      "Der Reibungsbeiwert μ hängt von den beiden beteiligten Oberflächen ab, nicht vom Körper. Drei Ergebnisse sind wichtig: Die Reibungskraft ist proportional zur Normalkraft, sie ist unabhängig von der Größe der Berührungsfläche, und sie wirkt immer gegen die Relativbewegung. Einen schweren Körper zu ziehen kostet mehr Kraft als einen leichten, weil die Normalkraft größer ist. Die Auflagefläche zu verdoppeln spart dagegen keine Kraft.",
+      "Der Luftwiderstand ist ebenfalls eine Reibung, folgt aber einem anderen Gesetz: Er wächst mit dem Quadrat der Geschwindigkeit. Bei schnellen Fahrzeugen wird er wichtig und ist zusätzlich zu berücksichtigen. Im Alltag spielen beide Reibungsarten zusammen, etwa beim Fahrradfahren: Reibung in den Lagern und in den Reifen, plus Luftwiderstand.",
+      "Beispiel: Ein Kasten mit 500 kg steht auf einer waagerechten Unterlage mit dem Reibungsbeiwert 0,2. Die Normalkraft beträgt F_N = 500 kg · 9,81 m/s² = 4905 N, die Gleitreibungskraft F_R = 0,2 · 4905 N = 981 N. Mit einer Zugkraft von 1200 N bleibt eine resultierende Kraft von 1200 N − 981 N = 219 N übrig, also a = 219 N / 500 kg = 0,44 m/s².",
+      "Haftreibung und Gleitreibung lassen sich am Alltag unterscheiden: Ein stehen gebliebener Sack rutscht erst, wenn die Zugkraft groß genug ist. In diesem Moment sinkt die Reibungskraft vom Wert der Haftreibung auf den meist kleineren Wert der Gleitreibung. Deshalb setzt sich ein Körper ruckartig in Bewegung, wenn die Haftreibung überwunden ist."
+    ],
+    "takeaway": "F_R = μ · F_N: Die Reibungskraft ist proportional zur Normalkraft, unabhängig von der Berührungsfläche und immer gegen die Bewegung gerichtet.",
+    "formulas": [
+      "F_R = μ · F_N",
+      "F_N = m · g (waagerechte Unterlage)",
+      "Haftreibung: F_R gleicht die Zugkraft aus",
+      "Gleitreibung: F_R = μ · F_N",
+      "Reibungsbeiwert μ hängt nur von den Oberflächen ab"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-friction",
+      "up-friction",
+      "cp-normal"
+    ],
+    "quiz": {
+      "question": "Zwei gleiche Kisten liegen auf einer Unterlage. Eine liegt auf der Fläche, die andere auf der Kante. Welche Kiste lässt sich schwerer ziehen?",
+      "answer": "Beide Kisten gleich schwer: Die Reibungskraft hängt von der Normalkraft und vom Reibungsbeiwert ab, nicht von der Größe der Berührungsfläche.",
+      "wrong": [
+        "Die flach liegende Kiste, weil sie eine größere Berührungsfläche hat und deshalb stärker reibt.",
+        "Die auf der Kante liegende Kiste, weil die kleinere Berührungsfläche die Normalkraft stärker konzentriert."
+      ],
+      "explanation": "Der Reibungsbeiwert und die Normalkraft sind in beiden Fällen gleich, also ist auch die Reibungskraft gleich. Die Größe der Berührungsfläche geht nicht in das Gesetz F_R = μ · F_N ein."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Art von Reibung wirkt?",
+      "instruction": "Ordne jede Situation der vorherrschenden Reibungsart zu. Überlege, ob der Körper ruht, gleitet oder rollt.",
+      "material": "Haftreibung hält einen ruhenden Körper fest, Gleitreibung wirkt zwischen zwei gleitenden Flächen, Rollreibung entsteht beim Rollen und ist deutlich kleiner.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Haftreibung",
+        "Gleitreibung",
+        "Rollreibung"
+      ],
+      "entries": [
+        {
+          "text": "Ein Buch liegt auf einem Tisch.",
+          "target": 0,
+          "feedback": "Das Buch rutscht nicht, die Haftreibung hält es fest. Sie wirkt, solange keine größere Kraft überwunden wird."
+        },
+        {
+          "text": "Ein Keks rutscht über die Tischplatte.",
+          "target": 1,
+          "feedback": "Der Keks gleitet auf der Platte, deshalb wirkt Gleitreibung mit F_R = μ · F_N."
+        },
+        {
+          "text": "Ein Einkaufswagen rollt über den Supermarktboden.",
+          "target": 2,
+          "feedback": "Die Räder rollen, die Reibung in den Lagern wirkt als Rollreibung und ist kleiner als die Gleitreibung."
+        },
+        {
+          "text": "Ein Werkzeugkasten steht auf dem Boden und rutscht nicht.",
+          "target": 0,
+          "feedback": "Der Kasten ruht, die Haftreibung gleicht die Gewichtskraft und jede kleine Zugkraft aus."
+        },
+        {
+          "text": "Ein Schlitten gleitet über eine vereiste Fläche.",
+          "target": 1,
+          "feedback": "Der Schlitten gleitet, also wirkt Gleitreibung. Auf Eis ist μ klein, entsprechend klein ist die Reibungskraft."
+        },
+        {
+          "text": "Ein Fahrrad fährt auf der asphaltierten Straße.",
+          "target": 2,
+          "feedback": "Das Fahrrad rollt, die Reibung in den Lagern und in den Reifen wirkt als Rollreibung."
+        }
+      ],
+      "conclusion": "Haftreibung entsteht im Ruhezustand, Gleitreibung beim Gleiten, Rollreibung beim Rollen. Je nach Art ist die Reibungskraft sehr unterschiedlich groß."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kasten mit 300 kg steht auf einer waagerechten Betonfläche. Der Reibungsbeiwert beträgt 0,25. Berechne die Reibungskraft, die beim Verschieben des Kastens wirkt (g = 9,81 m/s²), und gib an, welche Kraft mindestens nötig ist, um den Kasten in Bewegung zu setzen.",
+        "hints": [
+          "Welche Kraft drückt den Kasten auf die Unterlage?",
+          "Wie hängt die Reibungskraft von dieser Kraft und vom Reibungsbeiwert ab?"
+        ],
+        "model": "Die Normalkraft ist gleich der Gewichtskraft: F_N = 300 kg · 9,81 m/s² = 2943 N. Die Gleitreibungskraft beträgt F_R = 0,25 · 2943 N = 735,75 N, gerundet 735,8 N. Zum Verschieben muss die Zugkraft größer sein als die Haftreibungskraft, im Modell also größer als 735,8 N. Der Kasten setzt sich erst ruckartig in Bewegung, weil die Haftreibung beim Gleiten auf die kleinere Gleitreibung zurückfällt.",
+        "criteria": [
+          "Die Normalkraft wird mit m · g bestimmt.",
+          "Es ergibt sich F_R = 735,8 N.",
+          "Die Bedingung für das Ansetzen der Bewegung wird genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Wagen mit 400 kg wird auf einer waagerechten Straße mit 800 N gezogen. Der Reibungsbeiwert der Räder beträgt 0,15. Berechne die Beschleunigung des Wagens (g = 9,81 m/s²) und begründe, warum die Reibungskraft hier unabhängig von der Größe der Radfläche ist.",
+        "hints": [
+          "Berechne zuerst die Reibungskraft aus Normalkraft und Reibungsbeiwert.",
+          "Welche Größen gehen in das Gesetz F_R = μ · F_N ein?"
+        ],
+        "model": "Die Normalkraft beträgt F_N = 400 kg · 9,81 m/s² = 3924 N, die Reibungskraft F_R = 0,15 · 3924 N = 588,6 N. Die resultierende Kraft ist 800 N − 588,6 N = 211,4 N, damit gilt a = 211,4 N / 400 kg = 0,53 m/s². In das Gesetz F_R = μ · F_N gehen nur der Reibungsbeiwert und die Normalkraft ein. Die Größe der Radfläche kommt nicht vor, eine größere Radfläche ändert die Reibungskraft also nicht.",
+        "criteria": [
+          "Es ergibt sich F_R = 588,6 N.",
+          "Es ergibt sich a = 0,53 m/s².",
+          "Die Unabhängigkeit von der Berührungsfläche wird mit dem Gesetz begründet."
+        ]
+      }
+    },
+    "model": "reibung",
+    "calculation": "reibung"
+  },
+  {
+    "id": "dy-ebene",
+    "stages": {
+      "T": "dy",
+      "ABU": "dy"
+    },
+    "title": "Bewegung auf der geneigten Ebene",
+    "period": "Ph11 LB 2 (T) · Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Am Hang zieht die Gewichtskraft bergab, Reibung und Motor halten den Wagen zurück.",
+    "paragraphs": [
+      "Zerlegt man die Gewichtskraft eines Körpers auf einer geneigten Ebene in zwei Anteile, erhält man die Hangabtriebskraft F_par = m · g · sin(α), die parallel zum Hang nach unten wirkt, und die Normalkraft F_N = m · g · cos(α), die senkrecht auf der Ebene steht. Die Reibungskraft F_R = μ · F_N wirkt der Hangabtriebskraft entgegen, solange der Körper bergab fährt.",
+      "Ohne eigenen Antrieb rollt ein Wagen bergab, solange die Hangabtriebskraft größer ist als die Reibungskraft, dann gilt a = g · (sin(α) − μ · cos(α)). Ist die Reibung größer, bleibt der Wagen stehen. Je flacher die Straße, desto kleiner ist die Hangabtriebskraft. Fährt der Wagen ohne Motor bergauf, bremst die Hangabtriebskraft ihn ab, bis er stehen bleibt oder zurückrollt.",
+      "Mit eigenem Antrieb kommt die Motorkraft hinzu. Für die Bergauffahrt muss sie mindestens so groß sein wie Hangabtriebskraft plus Reibungskraft: F_Ant,min = m · g · (sin(α) + μ · cos(α)). Mit größerer Motorkraft wird der Wagen bergauf beschleunigt, mit kleinerer rollt er zurück. Beim Bergabfahren mit Motor dient die Motorkraft als Bremse, sie kann den Wagen sogar anhalten.",
+      "Beispiel: Ein Wagen mit 1200 kg fährt eine 15°-Steigung hinunter, der Reibungsbeiwert der Reifen beträgt 0,1. Die Gewichtskraft beträgt 11,772 kN. Davon wirken F_par = 11,772 kN · sin(15°) = 3,047 kN hangabwärts und F_N = 11,772 kN · cos(15°) = 11,371 kN senkrecht auf die Straße. Die Reibungskraft ist F_R = 0,1 · 11,371 kN = 1,137 kN und wirkt bergauf. Ohne Motor beschleunigt sich der Wagen mit a = 9,81 m/s² · (sin(15°) − 0,1 · cos(15°)) = 1,59 m/s². Für die Bergauffahrt braucht er mindestens F_Ant,min = 3,047 kN + 1,137 kN = 4,184 kN.",
+      "Der Reibungswinkel hilft beim Überblick: Der Wagen bleibt genau dann stehen, wenn die Hangabtriebskraft kleiner ist als die Reibungsgrenze μ · F_N. Die Haftreibung hält ihn dann mit genau der Kraft, die nötig ist, um die Hangabtriebskraft auszugleichen. Der Winkel, bei dem beide gleich groß sind, heißt Reibungswinkel; bei tan(α) = μ beginnt das Rutschen."
+    ],
+    "takeaway": "Die Hangabtriebskraft m · g · sin(α) treibt den Wagen bergab, die Reibung μ · m · g · cos(α) hält ihn zurück; bergauf kommt die Motorkraft hinzu.",
+    "formulas": [
+      "F_par = m · g · sin(α)",
+      "F_N = m · g · cos(α)",
+      "F_R = μ · F_N",
+      "a = g · (sin(α) − μ · cos(α))",
+      "F_Ant,min = m · g · (sin(α) + μ · cos(α))"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-applications",
+      "cp-problem-solving",
+      "up-common-forces"
+    ],
+    "quiz": {
+      "question": "Ein Wagen steht auf einer 20°-Steigung, die Hangabtriebskraft ist größer als die Reibungskraft. Was geschieht ohne eigenen Antrieb?",
+      "answer": "Der Wagen rollt von selbst bergab und beschleunigt sich, weil die resultierende Kraft hangabwärts größer als null ist.",
+      "wrong": [
+        "Der Wagen bleibt stehen, weil die Reibungskraft immer genau so groß ist wie die Hangabtriebskraft.",
+        "Der Wagen rollt bergab, ohne sich zu beschleunigen, weil die Geschwindigkeit am Hang konstant bleibt."
+      ],
+      "explanation": "Am Hang wirkt die Hangabtriebskraft dauerhaft nach unten. Solange die Reibungskraft kleiner ist, bleibt eine resultierende Kraft übrig, die den Wagen nach unten beschleunigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Die vier Fälle am Hang",
+      "instruction": "Ordne jede Situation einem der vier Fälle zu. Danach kannst du für jeden Fall die Richtung der resultierenden Kraft angeben.",
+      "material": "Am Hang wirken die Gewichtskraft, die Normalkraft, die Reibungskraft und gegebenenfalls die Motorkraft. F_Ant,min = m · g · (sin(α) + μ · cos(α)) ist die Motorkraft, die für die Bergauffahrt mindestens nötig ist.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Mit Antrieb bergauf",
+        "Ohne Antrieb bergauf",
+        "Mit Antrieb bergab",
+        "Ohne Antrieb bergab"
+      ],
+      "entries": [
+        {
+          "text": "Ein Traktor zieht einen Anhänger eine Rampe hinauf.",
+          "target": 0,
+          "feedback": "Der Motor treibt den Wagen bergauf. Solange seine Kraft größer ist als F_Ant,min, beschleunigt der Wagen bergauf."
+        },
+        {
+          "text": "Ein Radfahrer fährt den Berg hinauf und wird dabei langsamer.",
+          "target": 1,
+          "feedback": "Ohne eigenen Antrieb auf dem Berg gewinnt die Hangabtriebskraft, sie bremst die Bewegung bergauf und der Wagen bleibt schließlich stehen."
+        },
+        {
+          "text": "Ein Kind fährt mit dem Fahrrad bergab und bremst mit der Handbremse.",
+          "target": 2,
+          "feedback": "Beim Bergabfahren wird die Motorkraft zur Bremse: Sie wirkt der Hangabtriebskraft entgegen und kann den Wagen anhalten."
+        },
+        {
+          "text": "Ein leerer Handkarren kippt auf einer glatten Rampe von selbst nach unten.",
+          "target": 3,
+          "feedback": "Ohne Antrieb und ohne Motor wirkt nur die Hangabtriebskraft, die den Karren hinunterzieht und beschleunigt."
+        },
+        {
+          "text": "Ein Sportrad rollt mit eingelegter Kraft bergauf und wird langsamer.",
+          "target": 1,
+          "feedback": "Die eingelegte Kraft treibt das Rad an, sie wirkt aber gegen die Hangabtriebskraft. Die Bewegung bleibt bergauf, das Rad wird langsamer."
+        },
+        {
+          "text": "Ein Sack Mehl rutscht von einem schiefen Ackerwagen nach unten.",
+          "target": 3,
+          "feedback": "Der Sack gleitet ohne Antrieb am Hang hinab, getrieben von der Hangabtriebskraft."
+        }
+      ],
+      "conclusion": "Ohne Antrieb entscheidet allein der Vergleich von Hangabtriebskraft und Reibungskraft über die Richtung der Bewegung, mit Antrieb kommt die Motorkraft als dritte Kraft hinzu."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Wagen mit 800 kg steht auf einer Straße, die 10° ansteigt. Der Reibungsbeiwert beträgt 0,05. Berechne die Hangabtriebskraft und die Reibungskraft und entscheide, ob der Wagen ohne eigenen Antrieb stehen bleibt (g = 9,81 m/s²).",
+        "hints": [
+          "Welcher Anteil der Gewichtskraft liegt parallel zum Hang?",
+          "Wie groß ist die Reibungskraft aus Normalkraft und Reibungsbeiwert, und welche Kraft ist größer?"
+        ],
+        "model": "Die Gewichtskraft beträgt F_G = 800 kg · 9,81 m/s² = 7848 N. Die Hangabtriebskraft ist F_par = 7848 N · sin(10°) = 1362,8 N. Die Normalkraft beträgt F_N = 7848 N · cos(10°) = 7727,8 N, damit ist die Reibungskraft F_R = 0,05 · 7727,8 N = 386,4 N. Da die Hangabtriebskraft mit 1362,8 N größer ist als die Reibungskraft mit 386,4 N, rollt der Wagen ohne eigenen Antrieb von selbst bergab.",
+        "criteria": [
+          "Es ergibt sich F_par = 1362,8 N.",
+          "Es ergibt sich F_R = 386,4 N.",
+          "Der Vergleich der beiden Kräfte wird als Begründung für die Bewegung genannt."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Lieferwagen mit 1500 kg soll eine Straße hinauffahren, die 12° ansteigt. Der Reibungsbeiwert der Reifen beträgt 0,08. Berechne die Motorkraft, die für die Bergauffahrt mindestens nötig ist (g = 9,81 m/s²), und vergleiche sie mit der Gewichtskraft des Wagens.",
+        "hints": [
+          "Die Motorkraft muss die Hangabtriebskraft und die Reibungskraft gemeinsam überwinden.",
+          "Vergleiche das Ergebnis mit F_G = m · g, um die Größenordnung zu beurteilen."
+        ],
+        "model": "Die Gewichtskraft beträgt F_G = 1500 kg · 9,81 m/s² = 14,715 kN. Die Hangabtriebskraft ist F_par = 14,715 kN · sin(12°) = 3,06 kN, die Normalkraft F_N = 14,715 kN · cos(12°) = 14,39 kN. Damit ist die Reibungskraft F_R = 0,08 · 14,39 kN = 1,15 kN. Für die Bergauffahrt braucht der Wagen mindestens F_Ant,min = 3,06 kN + 1,15 kN = 4,21 kN. Das ist rund 29 % der Gewichtskraft, also weit weniger als die Schwerkraft, weil die Hangabtriebskraft nur der Anteil F_par der Gewichtskraft ist, der den Hang hinunter zieht.",
+        "criteria": [
+          "Es ergibt sich F_Ant,min = 4,21 kN.",
+          "Der Vergleich mit der Gewichtskraft von 14,715 kN wird gezogen.",
+          "Beide Anteile, Hangabtrieb und Reibung, werden getrennt ausgewiesen."
+        ]
+      }
+    },
+    "model": "ebene",
+    "calculation": "ebene"
+  },
+  {
+    "id": "dy-impuls",
+    "stages": {
+      "T": "dy"
+    },
+    "title": "Impuls und Stoß in einer Dimension",
+    "period": "Ph11 LB 2 (T): Dynamik, Newton'sche Gesetze",
+    "intro": "Der Impuls beschreibt, wie viel Bewegung ein Körper trägt, und wie stark er beim Zusammenstoß gebremst wird.",
+    "paragraphs": [
+      "Der Impuls p = m · v ist das Produkt aus Masse und Geschwindigkeit. Da die Geschwindigkeit eine Richtung hat, ist der Impuls eine Vektorgröße: Er zeigt in die Richtung der Bewegung. Ein Lastwagen mit 20 t und 60 km/h trägt einen viel größeren Impuls als ein Rad mit 20 kg und derselben Geschwindigkeit. Die Impulsänderung eines Körpers nennt man den Kraftimpuls; sie ist gleich der Kraft, mal der Zeit, in der sie wirkt: Δp = F · Δt.",
+      "Beim Zusammenstoß wirken zwischen den Stoßpartnern nach dem Wechselwirkungsprinzip stets gleich große, entgegengesetzt gerichtete Kräfte. Über die kurze Stoßzeit wirken sie kräftig, deshalb sind ihre Impulsänderungen gleich groß und entgegengesetzt. Werden beide Stoßpartner gemeinsam betrachtet, wirkt von außen keine Kraft: Der Gesamtimpuls bleibt erhalten. Das ist das Gesetz der Impulserhaltung.",
+      "Für den Menschen ist beim Zusammenstoß die Geschwindigkeitsänderung entscheidend: Je größer die Impulsänderung und je kleiner die Masse, desto stärker wird der Körper abgebremst. Eine sehr große Beschleunigung während des Stoßes bedeutet eine sehr große Kraft auf den Körper, denn F = m · a = Δp / Δt. Deshalb schützen Sicherheitsgurte, Kopfstützen und Airbags, indem sie die Zeit des Zusammenstoßes verlängern und so die Kraft verringern.",
+      "Beispiel: Ein Ball mit 0,2 kg trifft mit 5 m/s einen ruhenden Ball mit 0,3 kg. Der erste Ball bleibt nach dem Stoß liegen. Aus dem Impulserhaltungssatz folgt m₁ · v₁ = m₂ · v₂, also v₂ = 0,2 kg · 5 m/s / 0,3 kg = 3,33 m/s. Die Impulsänderung des ersten Balls ist Δp₁ = −1 kg·m/s, die des zweiten Δp₂ = +1 kg·m/s. Die Stoßkraft hängt von der Stoßzeit ab: Bei 0,01 s wäre sie F = Δp / Δt = 1 kg·m/s / 0,01 s = 100 N.",
+      "Der Kraftimpuls erklärt auch, warum ein Zusammenstoß gefährlich ist. Der Impuls, den ein Auto abgeben muss, um von 10 m/s auf 0 m/s zu kommen, beträgt bei 1500 kg Masse Δp = 15000 kg·m/s. Dauert der Zusammenstoß 0,05 s, wirkt im Mittel eine Kraft von F = Δp / Δt = 300000 N. Das entspricht einer mittleren Beschleunigung von a = F / m = 200 m/s², also dem etwa zwanzigfachen der Fallbeschleunigung."
+    ],
+    "takeaway": "Beim Stoß bleibt der Gesamtimpuls erhalten; die Impulsänderungen der Stoßpartner sind gleich groß und entgegengesetzt, und eine lange Stoßzeit schützt den Körper.",
+    "formulas": [
+      "p = m · v (Vektor)",
+      "Δp = F · Δt",
+      "Impulserhaltung: p_gesamt vorher = p_gesamt nachher",
+      "a = F / m = Δp / (m · Δt)",
+      "Δp₂ = −Δp₁"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-momentum",
+      "up-impulse",
+      "up-momentum-conservation"
+    ],
+    "quiz": {
+      "question": "Zwei Kugeln stoßen zusammen. Welche Aussage zum Impuls ist richtig?",
+      "answer": "Die Impulsänderungen der beiden Stoßpartner sind gleich groß und entgegengesetzt, weil zwischen ihnen stets gleich große, entgegengesetzt gerichtete Kräfte wirken.",
+      "wrong": [
+        "Der Gesamtimpuls bleibt nur erhalten, wenn kein Impuls an die Umgebung abgegeben wird; bei jeder Reibung geht Impuls verloren.",
+        "Nach dem Stoß hat jeder Stoßpartner den gesamten Gesamtimpuls erhalten."
+      ],
+      "explanation": "Zwischen den Stoßpartnern wirken nach dem Wechselwirkungsprinzip gleich große, entgegengesetzt gerichtete Kräfte, also sind ihre Impulsänderungen gleich groß und entgegengesetzt. Für beide zusammen bleibt der Impuls erhalten, solange keine äußere Kraft wirkt."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Einen eindimensionalen Stoß auswerten",
+      "instruction": "Bringe die Schritte der Auswertung in die richtige Reihenfolge.",
+      "material": "Die zeichnerische Auswertung besteht aus zwei Impulsdiagrammen: einem vor und einem nach dem Stoß. Die Spitzen der Vektoren liegen jeweils auf dem Gesamtimpuls.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Vor dem Stoß die Impulse p₁ = m₁ · v₁ und p₂ = m₂ · v₂ bestimmen.",
+          "target": 0,
+          "feedback": "Ohne die Ausgangswerte ist keine Impulsbilanz möglich. Der Impuls ist eine Vektorgröße, die Richtung ergibt sich aus der Bewegungsrichtung."
+        },
+        {
+          "text": "Den Gesamtimpuls p₁ + p₂ als Resultierende aufzeichnen.",
+          "target": 1,
+          "feedback": "Der Gesamtimpuls ist die vektorielle Summe. Er ist vor und nach dem Stoß gleich, solange keine äußere Kraft wirkt."
+        },
+        {
+          "text": "Aus dem Wechselwirkungsprinzip die Impulsänderungen bestimmen: Δp₂ = −Δp₁.",
+          "target": 2,
+          "feedback": "Die Stoßkräfte sind gleich groß und entgegengesetzt. Damit ist der Betrag der Impulsänderung für beide Körper festgelegt."
+        },
+        {
+          "text": "Aus Δp = m · Δv die Geschwindigkeiten nach dem Stoß berechnen.",
+          "target": 3,
+          "feedback": "Aus der Impulsänderung lässt sich die Geschwindigkeitsänderung berechnen, aus dem neuen Impuls die neue Geschwindigkeit."
+        },
+        {
+          "text": "Die Impulse vor und nach dem Stoß als Vektorpfeile zeichnen.",
+          "target": 4,
+          "feedback": "Die Zeichnung macht sichtbar, dass die beiden Diagramme denselben Gesamtimpuls haben und dass sich die Pfeilspitzen auf ihn legen."
+        },
+        {
+          "text": "Prüfen, ob die Impulsdreiecke geschlossen bleiben.",
+          "target": 5,
+          "feedback": "Ein geschlossenes Impulsdreieck ist der zeichnerische Nachweis, dass der Gesamtimpuls erhalten geblieben ist."
+        }
+      ],
+      "conclusion": "Erst die Impulse bestimmen, dann die Bilanz aufstellen, dann die Änderungen nutzen und zum Schluss zeichnerisch prüfen: So wird aus einem Stoß eine belastbare Aussage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Ball mit 0,3 kg prallt mit 4 m/s gegen eine Wand und prallt mit 1 m/s in die Gegenrichtung zurück. Berechne die Impulsänderung des Balls und die mittlere Kraft, wenn der Zusammenstoß 0,02 s dauert.",
+        "hints": [
+          "Wie groß ist die Änderung der Geschwindigkeit, wenn die Richtung wechselt?",
+          "Wie hängen Kraft, Impulsänderung und Stoßzeit zusammen?"
+        ],
+        "model": "Die Geschwindigkeit wechselt die Richtung, die Geschwindigkeitsänderung ist daher Δv = −1 m/s − 4 m/s = −5 m/s. Die Impulsänderung beträgt Δp = m · Δv = 0,3 kg · (−5 m/s) = −1,5 N·s; das negative Vorzeichen zeigt die Richtung der Impulsänderung, sie ist der ursprünglichen Bewegung entgegengesetzt. Die mittlere Kraft folgt aus Δp = F · Δt: F = Δp / Δt = 1,5 N·s / 0,02 s = 75 N.",
+        "criteria": [
+          "Die Geschwindigkeitsänderung wird als −5 m/s bestimmt.",
+          "Es ergibt sich Δp = −1,5 N·s.",
+          "Es ergibt sich F = 75 N."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Ball mit 0,6 kg prallt mit 8 m/s auf einen ruhenden Ball mit 0,3 kg. Der erste Ball bleibt liegen. Berechne die Geschwindigkeit des zweiten Balls nach dem Stoß und die Impulsänderung beider Bälle.",
+        "hints": [
+          "Der Impuls des ersten Balls wird vollständig auf den zweiten übertragen.",
+          "Der Kraftimpuls ist gleich der Kraft mal der Zeit; für die Impulsänderung genügt die Masse mal der Geschwindigkeitsänderung."
+        ],
+        "model": "Der Impuls vor dem Stoß beträgt p₁ = 0,6 kg · 8 m/s = 4,8 kg·m/s, der des ruhenden Balls ist null. Da der erste Ball liegen bleibt, geht der gesamte Impuls auf den zweiten über: 0,6 kg · 8 m/s = 0,3 kg · v₂, also v₂ = 4,8 kg·m/s / 0,3 kg = 16 m/s. Die Impulsänderung des ersten Balls ist Δp₁ = 0,6 kg · (0 m/s − 8 m/s) = −4,8 kg·m/s, die des zweiten Δp₂ = 0,3 kg · (16 m/s − 0 m/s) = +4,8 kg·m/s. Beide sind gleich groß und entgegengesetzt.",
+        "criteria": [
+          "Es ergibt sich v₂ = 16 m/s.",
+          "Die Impulsänderung des ersten Balls beträgt −4,8 kg·m/s.",
+          "Die Impulsänderungen werden als gleich groß und entgegengesetzt erkannt."
+        ]
+      }
+    },
+    "model": "stoss",
+    "calculation": "stoss"
+  },
+  {
+    "id": "dy-stoss2d",
+    "stages": {
+      "T": "dy"
+    },
+    "title": "Zweidimensionale Stöße",
+    "period": "Ph11 LB 2 (T): Dynamik, Newton'sche Gesetze",
+    "intro": "Trifft ein Ball schräg auf einen zweiten, ändern beide ihre Richtung, und das Impulsdreieck zeigt wie.",
+    "paragraphs": [
+      "Beim zweidimensionalen Stoß liegen die Impulsvektoren nicht mehr auf einer Geraden. Der Impuls bleibt eine Vektorgröße, und die Impulse werden wie Kräfte vektoriell addiert. Zeichnet man p₁ und p₂ vor dem Stoß als Pfeile von einem gemeinsamen Punkt aus, ergibt sich der Gesamtimpuls als Resultierende. Nach dem Stoß gilt für beide Körper zusammen derselbe Gesamtimpuls.",
+      "Die Stoßkraft wirkt entlang der Verbindungslinie der beiden Stoßpartner. Deshalb nimmt der zweite Körper den Impuls genau in dieser Richtung auf, und der erste Körper behält seine Bewegungskomponente senkrecht zur Verbindungslinie. Aus dem Impulsdreieck liest man die neue Richtung des ersten Körpers ab: Sein neuer Impulsvektor ist die Differenz aus altem Impuls und Impulsänderung.",
+      "Im Modell wird zusätzlich angenommen, dass der Stoß elastisch ist, also dass die kinetische Energie erhalten bleibt, und dass ohne Reibung gearbeitet wird. Für zwei gleiche Massen folgt daraus, dass der treffende Körper senkrecht zur ursprünglichen Richtung abgelenkt wird und der getroffene Körper sich auf der Verbindungslinie bewegt. Je größer die Masse des treffenden Körpers im Verhältnis zum getroffenen, desto weniger wird er abgelenkt.",
+      "Beispiel: Ein Ball mit 0,2 kg trifft mit 8 m/s unter 30° einen gleich schweren ruhenden Ball. Weil beide Massen gleich sind, wird der treffende Ball senkrecht zur ursprünglichen Richtung abgelenkt, er fliegt mit 8 m/s · sin(30°) = 4 m/s unter 90°. Der getroffene Ball bewegt sich mit 8 m/s · cos(30°) = 6,93 m/s entlang der Verbindungslinie. Der übertragene Impuls beträgt p = 0,2 kg · 6,93 m/s = 1,39 kg·m/s.",
+      "Die Beschleunigung beim Zusammenstoß bleibt Thema: Während des Stoßes wirkt die große Stoßkraft auf beide Körper. Je größer die Impulsänderung und je kleiner die Masse, desto größer ist die Beschleunigung. Der getroffene leichte Körper wird also viel stärker abgebremst als der schwere. Für die Sicherheit im Straßenverkehr folgt daraus, dass die Stoßdauer möglichst lang sein sollte."
+    ],
+    "takeaway": "Beim zweidimensionalen Stoß bleibt der Gesamtimpuls vektoriell erhalten; das Impulsdreieck aus altem Impuls und Impulsänderung zeigt die neue Richtung.",
+    "formulas": [
+      "p = m · v (Vektor)",
+      "Impulsdreieck: p₁' = p₁ − Δp₁",
+      "Stoßkraft wirkt auf der Verbindungslinie",
+      "Impulserhaltung vektoriell",
+      "a = Δp / (m · Δt)"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-collisions-2d",
+      "up-linear-momentum",
+      "up-collision-types"
+    ],
+    "quiz": {
+      "question": "Ein Ball trifft schräg auf einen zweiten Ball. Was gilt für die Richtung der Bewegung nach dem Stoß?",
+      "answer": "Der getroffene Körper bewegt sich auf der Verbindungslinie der beiden Stoßpartner, weil die Stoßkraft auf dieser Linie wirkt; der treffende Körper behält seine Komponente senkrecht dazu.",
+      "wrong": [
+        "Beide Körper bewegen sich danach in der Richtung, in der der treffende Ball vorher lief.",
+        "Die Richtungen ändern sich nicht, nur die Beträge der Geschwindigkeiten werden kleiner."
+      ],
+      "explanation": "Die Stoßkraft wirkt nur entlang der Verbindungslinie. Sie ändert deshalb nur diese Komponente der Geschwindigkeit, während die senkrechte Komponente erhalten bleibt. Das ist genau, was das Impulsdreieck zeigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Größen beim Stoß zuordnen",
+      "instruction": "Ordne jeder Aussage die passende physikalische Größe zu.",
+      "material": "Beim zweidimensionalen Stoß wirken Impuls, Kraft, Beschleunigung und Richtungen zusammen. Die Zuordnung hilft, die Zeichnung richtig zu lesen.",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Impuls",
+        "Kraft",
+        "Beschleunigung",
+        "Richtung der Flugbahn"
+      ],
+      "entries": [
+        {
+          "text": "m · v, gerichtet wie die Geschwindigkeit",
+          "target": 0,
+          "feedback": "Das ist die Definition des Impulses. Als Vektorgröße zeigt er in die Richtung der Bewegung."
+        },
+        {
+          "text": "m · Δv, die Änderung des Impulses",
+          "target": 0,
+          "feedback": "Die Impulsänderung ist die Differenz aus neuem und altem Impuls und damit wieder eine Impulsgröße."
+        },
+        {
+          "text": "Folgt aus dem Wechselwirkungsprinzip für beide Stoßpartner gleich groß",
+          "target": 1,
+          "feedback": "Die Stoßkraft ist für beide Stoßpartner gleich groß und entgegengesetzt gerichtet, weil sie nach dem Wechselwirkungsprinzip wirkt."
+        },
+        {
+          "text": "Wirkt während des Stoßes entlang der Verbindungslinie der Stoßpartner",
+          "target": 1,
+          "feedback": "Die Richtung der Kraft ist die Richtung, in der der Impuls übertragen wird, also die Verbindungslinie."
+        },
+        {
+          "text": "Ändert sich beim Stoß stark, weil die Stoßzeit kurz ist",
+          "target": 2,
+          "feedback": "Bei gleicher Impulsänderung ist die Beschleunigung Δp / (m · Δt) umso größer, je kürzer die Stoßzeit ist."
+        },
+        {
+          "text": "Wird beim zweidimensionalen Stoß durch die Richtung der Stoßkraft mitbestimmt",
+          "target": 3,
+          "feedback": "Die neue Richtung des treffenden Körpers ergibt sich aus dem Impulsdreieck und damit aus der Richtung der Stoßkraft."
+        }
+      ],
+      "conclusion": "Impuls und Kraft wirken senkrecht aufeinander, die Beschleunigung ist das Verhältnis aus beiden, und die neue Flugbahn liest man aus dem Impulsdreieck."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zeichne das Impulsdreieck für einen zweidimensionalen Stoß: Ein Körper mit 0,4 kg trifft mit 6 m/s unter 45° einen ruhenden Körper mit 0,6 kg. Beschreibe Schritt für Schritt, welche Vektoren du zeichnest und wie du daraus die neue Richtung des treffenden Körpers abliest.",
+        "hints": [
+          "Beginne mit dem Impuls des treffenden Körpers und dem Gesamtimpuls vor dem Stoß.",
+          "Der Impuls, den der getroffene Körper aufnimmt, liegt auf der Verbindungslinie."
+        ],
+        "model": "Zuerst wird der Impuls des treffenden Körpers gezeichnet: p₁ = 0,4 kg · 6 m/s = 2,4 kg·m/s, unter 45° zur Verbindungslinie. Der getroffene Körper ruht, sein Impuls ist null, der Gesamtimpuls vor dem Stoß hat also die Länge 2,4 kg·m/s und dieselbe Richtung wie p₁. Nach dem Stoß liegt der Impuls des getroffenen Körpers auf der Verbindungslinie, also waagerecht. Die Impulsänderung des treffenden Körpers ist deshalb der waagerechte Pfeil vom alten Impulsvektor zum neuen. Der neue Impulsvektor des treffenden Körpers verläuft vom gemeinsamen Anfangspunkt zum Endpunkt dieses waagerechten Pfeils; seine Richtung ist die neue Flugbahn. In der Zeichnung entsteht so ein Dreieck aus p₁, Δp₁ und p₁'.",
+        "criteria": [
+          "Der Impuls vor dem Stoß und der Gesamtimpuls werden benannt.",
+          "Der Impuls des getroffenen Körpers wird auf der Verbindungslinie gezeigt.",
+          "Das Impulsdreieck aus p₁, Δp₁ und p₁' wird beschrieben."
+        ]
+      },
+      "2": {
+        "prompt": "Ein PKW mit 1200 kg prallt mit 30 km/h schräg gegen eine feste Leitplanke. Der Wagen wird dabei in 0,1 s auf 0 m/s abgebremst. Berechne die mittlere Bremskraft und die mittlere Beschleunigung des Wagens.",
+        "hints": [
+          "Rechne zuerst die Geschwindigkeit in Meter pro Sekunde um.",
+          "Der Impuls, den der Wagen abgibt, ist m · Δv, daraus folgt die Kraft über die Bremszeit."
+        ],
+        "model": "Die Geschwindigkeit beträgt 30 km/h = 8,33 m/s. Der Impuls, den der Wagen abgeben muss, beträgt Δp = 1200 kg · 8,33 m/s ≈ 10000 kg·m/s. Aus Δp = F · Δt folgt die mittlere Bremskraft F = Δp / Δt = 10000 kg·m/s / 0,1 s = 100000 N = 100 kN. Die mittlere Beschleunigung ist a = F / m = 100000 N / 1200 kg = 83,3 m/s². Das entspricht dem etwa achtfachen der Fallbeschleunigung, obwohl das Auto langsam fuhr, weil die Bremszeit sehr kurz war.",
+        "criteria": [
+          "Die Geschwindigkeit wird in 8,33 m/s umgerechnet.",
+          "Es ergibt sich eine Bremskraft von rund 100 kN.",
+          "Es ergibt sich eine mittlere Beschleunigung von 83,3 m/s²."
+        ]
+      }
+    },
+    "model": "stoss2d"
+  },
+  {
+    "id": "dy-knautschzone",
+    "stages": {
+      "ABU": "dy"
+    },
+    "title": "Knautschzone, Aufpralldämpfer und Helm",
+    "period": "Ph11 LB 2 (ABU): Dynamik, Newton'sche Gesetze",
+    "intro": "Je länger ein Zusammenstoß dauert, desto kleiner ist die Kraft, die auf den Körper wirkt.",
+    "paragraphs": [
+      "Bei einem Zusammenstoß ändert ein Körper seine Geschwindigkeit in sehr kurzer Zeit. Die Kraft, die dabei wirkt, ist nach dem zweiten Newtonschen Gesetz F = m · a groß, weil die Beschleunigung groß ist. Die Geschwindigkeitsänderung allein sagt aber wenig über die Gefahr aus: Entscheidend ist, wie lange die Kraft wirkt. Ein längerer Weg, über den die Geschwindigkeit abgebaut wird, verlängert diese Zeit und senkt damit die Kraft.",
+      "Eine Knautschzone ist der vordere Teil eines Fahrzeugs, der bei einem Zusammenstoß verformt wird. Sie nimmt Bewegungsweg und Energie des Fahrzeugs auf, verlängert die Stoßzeit und senkt dadurch die Kraft auf die Insassen. Ein Aufpralldämpfer wirkt schon vor dem Zusammenstoß: Er bremst das Fahrzeug ab und verringert die Aufprallgeschwindigkeit. Die Polsterung im Sturzhelm wirkt wie eine kleine Knautschzone: Sie verlängert die Einwirkzeit und senkt die Kraft auf den Kopf.",
+      "Für die Rechnung nutzt man die gleichmäßig verzögerte Bewegung: a = v² / (2 · s). Daraus folgen die Bremskraft F = m · a und die Einwirkzeit t = 2 · s / v. Beide hängen vom Weg s ab, über den die Geschwindigkeit abgebaut wird: Je größer dieser Weg, desto kleiner die Kraft und desto länger die Zeit.",
+      "Beispiel: Ein Auto mit 1500 kg fährt mit 50 km/h = 13,89 m/s gegen eine starre Wand. Ohne Knautschzone wird es auf 0,05 m abgebremst: a = (13,89 m/s)² / (2 · 0,05 m) = 1929 m/s², also F = 1500 kg · 1929 m/s² = 2894 kN. Mit einer Knautschzone von 0,5 m ist a = 192,9 m/s² und F = 289,4 kN. Die Kraft ist damit zehnmal kleiner, die Einwirkzeit entsprechend länger.",
+      "Die Zeit ist der eigentliche Schutz: Eine kleinere Geschwindigkeit wirkt doppelt, weil sie eine kleinere Geschwindigkeitsänderung und eine kürzere Zeit bedeutet. Deshalb sind Bremsweg und Bremszeit so wichtig, und deshalb helfen Bremsanlagen, Airbags und Kopfstützen vor allem dann, wenn sie den Zusammenstoß zeitlich strecken."
+    ],
+    "takeaway": "Eine Knautschzone und ein Aufpralldämpfer verlängern die Einwirkzeit und senken dadurch die Kraft auf den Körper: F = m · v² / (2 · s).",
+    "formulas": [
+      "F = m · a",
+      "a = v² / (2 · s)",
+      "F = m · v² / (2 · s)",
+      "t = 2 · s / v",
+      "Δp = F · Δt"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-newton2",
+      "cp-impulse",
+      "up-mass-weight"
+    ],
+    "quiz": {
+      "question": "Ein Fahrzeug prallt mit gleicher Geschwindigkeit gegen eine starre Wand. Welche Maßnahme senkt die Kraft auf die Insassen am stärksten?",
+      "answer": "Eine Knautschzone, weil sie den Weg vergrößert, über den die Geschwindigkeit abgebaut wird: Der Weg wird länger, die Einwirkzeit größer und die Kraft kleiner.",
+      "wrong": [
+        "Eine stärkere Bremse, weil sie die Reibungskraft erhöht und damit den Zusammenstoß verkürzt.",
+        "Ein schwereres Fahrzeug, weil die größere Masse die auftretende Beschleunigung verkleinert."
+      ],
+      "explanation": "Die Kraft hängt vom Weg ab, über den die Geschwindigkeit abgebaut wird. Je länger dieser Weg, desto kleiner ist die Kraft, weil die gleiche Geschwindigkeitsänderung über mehr Zeit abläuft. Die Masse beeinflusst die Kraft nicht in dieser Weise."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bauteil und Schutzwirkung",
+      "instruction": "Ordne jedem Bauteil die Schutzwirkung zu, mit der es den Menschen schützt.",
+      "material": "Alle vier Bauteile schützen auf dieselbe Weise: Sie verlängern die Zeit, in der die Geschwindigkeit abgebaut wird, oder sie verringern die Geschwindigkeit selbst. Dadurch sinkt die Kraft F = m · v² / (2 · s).",
+      "materialLabel": "Darstellungstext für diese Übung",
+      "categories": [
+        "Knautschzone am Fahrzeug",
+        "Aufpralldämpfer am Fahrzeug",
+        "Polsterung im Sturzhelm",
+        "Sicherheitsgurt"
+      ],
+      "entries": [
+        {
+          "text": "Der verformbare Bereich zwischen Motor und Fahrgastraum.",
+          "target": 0,
+          "feedback": "Das ist die Knautschzone. Sie verformt sich und verlängert damit die Stoßzeit, sodass die Kraft auf den Insassen kleiner wird."
+        },
+        {
+          "text": "Das Bauteil im Bug, das die Geschwindigkeit vor dem Aufprall verringert.",
+          "target": 1,
+          "feedback": "Der Aufpralldämpfer bremst das Fahrzeug vor dem Zusammenstoß ab. Eine kleinere Geschwindigkeit bedeutet weniger Energie und eine kleinere Kraft."
+        },
+        {
+          "text": "Die weiche Schicht zwischen Kopf und Helmschale.",
+          "target": 2,
+          "feedback": "Die Polsterung verlängert die Einwirkzeit auf den Kopf, genau wie eine kleine Knautschzone."
+        },
+        {
+          "text": "Das Bauteil, das den Fahrgast bei einem Unfall am Sitz hält.",
+          "target": 3,
+          "feedback": "Der Sicherheitsgurt verhindert, dass der Fahrgast im Fahrgastraum weiterfliegt und verkürzt die Zeit, in der sein Körper abgebremst wird."
+        },
+        {
+          "text": "Der Teil des Autos, der beim Zusammenstoß zusammengedrückt wird.",
+          "target": 0,
+          "feedback": "Auch dieser Teil gehört zur Knautschzone: Er nimmt den Zusammenstoß auf und verlängert die Zeit, in der die Kraft wirkt."
+        },
+        {
+          "text": "Der Schaumstoff, der den Stoß im Helm abfedert.",
+          "target": 2,
+          "feedback": "Der Schaumstoff ist die Polsterung im Sturzhelm. Je weicher und dicker sie ist, desto länger wirkt die Kraft auf den Kopf."
+        }
+      ],
+      "conclusion": "Ganz unterschiedliche Bauteile wirken nach demselben Prinzip: Sie strecken den Zusammenstoß in der Zeit und senken damit die Kraft auf den Menschen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Radfahrer mit 75 kg prallt mit 18 km/h gegen einen festen Poller. Beim Zusammenstoß werden Körper und Rad auf 0,25 m zusammengedrückt. Berechne die mittlere Beschleunigung und die Bremskraft (g = 9,81 m/s²).",
+        "hints": [
+          "Rechne 18 km/h in Meter pro Sekunde um.",
+          "Aus der Geschwindigkeit und dem Weg ergibt sich die Beschleunigung, daraus mit der Masse die Kraft."
+        ],
+        "model": "Die Geschwindigkeit beträgt 18 km/h = 5 m/s. Die mittlere Beschleunigung folgt aus a = v² / (2 · s) = (5 m/s)² / (2 · 0,25 m) = 25 / 0,5 = 50 m/s². Daraus folgt die Bremskraft F = m · a = 75 kg · 50 m/s² = 3750 N. Würde der Zusammenstoß über einen längeren Weg ablaufen, wäre die Kraft bei gleicher Geschwindigkeit kleiner.",
+        "criteria": [
+          "Die Geschwindigkeit wird als 5 m/s umgerechnet.",
+          "Es ergibt sich a = 50 m/s².",
+          "Es ergibt sich F = 3750 N."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Auto mit 1400 kg fährt mit 50 km/h gegen eine deformierbare Wand. Die Bremskraft beträgt 250 kN. Berechne den Weg, auf dem das Auto abgebremst wird, und die Dauer des Bremsvorgangs.",
+        "hints": [
+          "Aus der Bremskraft und der Masse ergibt sich die Beschleunigung.",
+          "Der Weg folgt aus v² = 2 · a · s, die Dauer aus t = 2 · s / v."
+        ],
+        "model": "Die Geschwindigkeit beträgt 50 km/h = 13,89 m/s. Die Beschleunigung ist a = F / m = 250000 N / 1400 kg = 178,6 m/s². Der Bremsweg folgt aus v² = 2 · a · s: s = v² / (2 · a) = (13,89 m/s)² / (2 · 178,6 m/s²) = 192,9 m²/s² / 357,2 m/s² = 0,54 m. Die Dauer ist t = 2 · s / v = 2 · 0,54 m / 13,89 m/s = 0,078 s. Wegen der kurzen Zeit wirkt trotz der moderaten Bremskraft eine hohe Beschleunigung auf die Insassen.",
+        "criteria": [
+          "Es ergibt sich a = 178,6 m/s².",
+          "Es ergibt sich ein Bremsweg von 0,54 m.",
+          "Es ergibt sich eine Bremsdauer von 0,078 s."
+        ]
+      }
+    },
+    "model": "knautsch",
+    "calculation": "knautsch"
+  }
+]

@@ -1,0 +1,998 @@
+[
+  {
+    "id": "bw-stroboskop",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Stroboskopbilder auswerten",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Ein Stroboskop friert eine Bewegung in Einzelbilder ein. Aus diesen Bildern liest du Orte ab — Geschwindigkeit entsteht erst aus dem Vergleich mit der Zeit.",
+    "paragraphs": [
+      "Ein Stroboskop beleuchtet eine Bewegung in kurzen, gleich langen Lichtblitzen. Jeder Blitz friert den Ort des Körpers für den Bruchteil einer Sekunde ein. Weil die Blitze in gleichen Zeitabständen kommen, ist der Abstand zweier Punkte im Bild ein Maß für die Geschwindigkeit: ein großer Abstand bedeutet schnelle Bewegung. Aus dem Bild liest du die Orte ab, nicht die Geschwindigkeit — die entsteht erst durch den Vergleich mit der Zeit.",
+      "Bevor du abliest, legst du ein Bezugssystem fest: einen Ursprung, eine x-Achse und eine y-Achse, eine Einheit und die Richtung der positiven Achse. Erst dann sind die abgelesenen Werte vergleichbar. Der Ortsunterschied zwischen zwei aufeinanderfolgenden Bildern Δx ist die Ortsänderung, die mittlere Geschwindigkeit ist v̄ = Δx / Δt. Je feiner die Zeitauflösung, also je kleiner das Δt, desto genauer wird dieser Wert: bei einer gleichförmigen Bewegung bleibt er gleich, bei einer beschleunigten Bewegung wächst er.",
+      "Beispiel: Ein Stroboskopbild zeigt einen Körper mit einem Blitzabstand von Δt = 0,05 s. Zwischen dem ersten und dem vierten Bild misst du 1,20 m. Die mittlere Geschwindigkeit über diesen Abschnitt ist v̄ = 1,20 m / (3 · 0,05 s) = 1,20 m / 0,15 s = 8,00 m/s. Auf dem Weg vom ersten zum zweiten Bild ist der Körper nur 0,40 m weit gekommen, also 0,40 m / 0,05 s = 8,00 m/s: Die Bewegung ist gleichförmig.",
+      "Bei einer krummlinigen Bewegung bleibt der Betrag der Geschwindigkeit gleich, ihre Richtung ändert sich aber. Der Betrag der mittleren Geschwindigkeit über einen gekrümmten Weg ist dann kleiner als der Betrag der momentanen Geschwindigkeit, weil sich die Richtungen der einzelnen Wegabschnitte nicht addieren. Die Momentangeschwindigkeit erhält man, indem man zwei sehr nahe beieinander liegende Bilder betrachtet und den Abstand auf die sehr kleine Zeitdifferenz bezieht."
+    ],
+    "takeaway": "Erst Bezugssystem festlegen, dann Orte ablesen: v̄ = Δx / Δt; auf gekrümmter Bahn ist der Betrag von v̄ kleiner als der Betrag der momentanen Geschwindigkeit.",
+    "formulas": [
+      "v̄ = Δx / Δt",
+      "Δx = x₂ − x₁",
+      "v = Δx / Δt für Δt gegen 0",
+      "Δt = t₂ − t₁"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-displacement",
+      "cp-time-velocity"
+    ],
+    "quiz": {
+      "question": "Warum muss man vor dem Ablesen eines Stroboskopbildes ein Bezugssystem festlegen?",
+      "answer": "Weil erst dadurch feststeht, welcher Wert zu welchem Ort gehört und in welche Richtung die Ortsänderung positiv zählt.",
+      "wrong": [
+        "Weil das Bild ohne Bezugssystem unscharf würde.",
+        "Weil sich ohne Bezugssystem gar keine Geschwindigkeit berechnen ließe."
+      ],
+      "explanation": "Ohne Ursprung, Achsen und Einheit sind die abgelesenen Werte nur relative Zahlen. Erst das Bezugssystem macht daraus Orte und macht die Ortsänderung eindeutig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was liefert das Stroboskopbild?",
+      "instruction": "Ordne jeder Größe zu, woher du sie bekommst, wenn du ein Stroboskopbild auswertest.",
+      "material": "Ein Stroboskopbild mit sechs Punkten, Blitzabstand 0,04 s, Körper in gleichmäßiger Bewegung.",
+      "materialLabel": "Ausgangssituation",
+      "categories": [
+        "am Bild ablesbar",
+        "aus Ort und Zeit berechenbar",
+        "muss man zusätzlich voraussetzen"
+      ],
+      "entries": [
+        {
+          "text": "Ort des Körpers beim Blitz",
+          "target": 0,
+          "feedback": "Den Ort liest du am Bild ab, nachdem du das Bezugssystem festgelegt hast."
+        },
+        {
+          "text": "Abstand zwischen zwei aufeinanderfolgenden Punkten",
+          "target": 0,
+          "feedback": "Die Ortsänderung zwischen zwei Blitzen steht als Strecke im Bild."
+        },
+        {
+          "text": "Mittlere Geschwindigkeit",
+          "target": 1,
+          "feedback": "Sie entsteht aus der abgelesenen Ortsänderung und der bekannten Zeitdifferenz."
+        },
+        {
+          "text": "Blitzabstand",
+          "target": 1,
+          "feedback": "Der Blitzabstand steht nicht im Bild, du kennst ihn aus der Einstellung des Stroboskops."
+        },
+        {
+          "text": "Momentangeschwindigkeit als Grenzfall für Δt gegen 0",
+          "target": 2,
+          "feedback": "Man erhält sie, indem man den Abstand zweier Punkte auf eine sehr kleine Zeitdifferenz bezieht."
+        },
+        {
+          "text": "Beschleunigung aus drei aufeinanderfolgenden Bildern",
+          "target": 1,
+          "feedback": "Sie folgt aus der Änderung der Geschwindigkeit zwischen zwei Zeitpunkten."
+        }
+      ],
+      "conclusion": "Das Bild liefert Orte und Ortsänderungen; Geschwindigkeiten und Beschleunigungen entstehen erst durch den Vergleich mit der Zeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Stroboskopbild zeigt einen Körper mit einem Blitzabstand von 0,04 s. Zwischen zwei benachbarten Punkten misst du 0,60 m. Berechne die mittlere Geschwindigkeit und prüfe an einem zweiten Abschnitt desselben Bildes, ob die Bewegung gleichförmig ist.",
+        "hints": [
+          "Bestimme zuerst die Zeitdifferenz zwischen den beiden Punkten.",
+          "Die Geschwindigkeit ist die Ortsänderung geteilt durch die Zeitdifferenz."
+        ],
+        "model": "Δt = 0,04 s und Δx = 0,60 m. v̄ = Δx / Δt = 0,60 m / 0,04 s = 15,00 m/s. An einem zweiten Abschnitt mit gleichem Abstand ergibt sich derselbe Wert, die Bewegung ist also gleichförmig und die mittlere Geschwindigkeit stimmt mit der momentanen überein.",
+        "criteria": [
+          "Zeitdifferenz zwischen den Blitzen korrekt verwendet",
+          "v̄ = Δx / Δt mit Einheiten gerechnet",
+          "Gleichförmigkeit über den zweiten Abschnitt begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Landstraße wird ein Auto mit dem Stroboskop fotografiert. Der Blitzabstand beträgt 60 ms. Der Abstand zwischen dem ersten und dem sechsten Blitz beträgt 4,50 m. Bestimme die Geschwindigkeit in km/h und sag, wie weit das Auto zwischen dem ersten und dem zweiten Blitz gefahren ist.",
+        "hints": [
+          "Zwischen dem ersten und dem sechsten Blitz liegen fünf Zeitabstände.",
+          "Rechne am Ende von m/s auf km/h um."
+        ],
+        "model": "Zwischen erstem und sechstem Blitz liegen 5 · 60 ms = 300 ms = 0,30 s. v̄ = 4,50 m / 0,30 s = 15,00 m/s = 54,0 km/h. Zwischen dem ersten und zweiten Blitz liegt ein einziger Zeitabstand, also fährt das Auto dort 15,00 m/s · 0,06 s = 0,90 m.",
+        "criteria": [
+          "Fünf Zeitabstände zwischen den Blitzen berücksichtigt",
+          "Geschwindigkeit in km/h umgerechnet",
+          "Weg im ersten Zeitabstand mit Einheit angegeben"
+        ]
+      }
+    },
+    "model": "strobo",
+    "calculation": "strobo"
+  },
+  {
+    "id": "bw-gleichfoermig",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Gleichförmige Bewegung",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Bleibt die Geschwindigkeit konstant, ist der Weg linear von der Zeit abhängig. Diese einfachste Bewegung ist das Gerüst für alle anderen.",
+    "paragraphs": [
+      "Bei einer gleichförmigen Bewegung bleibt die Geschwindigkeit konstant: In gleichen Zeiten werden gleich lange Wege zurückgelegt. Ihre Koordinatengleichung lautet x(t) = x₀ + v · t. Der Startort x₀, die Geschwindigkeit v und die Zeit t bestimmen den Ort; die Gleichung beschreibt die Bewegung für alle Zeiten.",
+      "Im t-x-Diagramm ist eine gleichförmige Bewegung eine Gerade. Ihre Steigung ist die Geschwindigkeit: Je steiler die Gerade, desto größer v. Die mittlere Geschwindigkeit über einen Abschnitt ist genau so groß wie die momentane Geschwindigkeit, denn Δx ist proportional zu Δt. Die Geschwindigkeit ist eine Vektorgröße, zu ihr gehört die Richtung; im Diagramm zeigt sie die Richtung der Geraden. Bei negativem v läuft die Gerade nach unten, der Körper bewegt sich in negativer x-Richtung.",
+      "Beispiel: Ein Lieferwagen fährt ab einer Kaserne bei x₀ = 200 m gleichförmig mit 12 m/s in positiver x-Richtung. Nach 25 s steht er bei x = 200 m + 12 m/s · 25 s = 200 m + 300 m = 500 m. Die mittlere Geschwindigkeit über die ersten 10 s ist (320 m − 200 m) / 10 s = 120 m / 10 s = 12 m/s, also genauso groß wie die momentane.",
+      "Weil Ort und Zeit linear miteinander zusammenhängen, kann man eine gleichförmige Bewegung auch umkehren: Aus der Koordinatengleichung liest man ohne weiteres Rechnen ab, wann ein bestimmter Ort erreicht wird. Die Formel eignet sich damit für jede Gerade im t-x-Diagramm."
+    ],
+    "takeaway": "Bei der gleichförmigen Bewegung ist x(t) = x₀ + v · t eine Gerade, und ihre Steigung ist die Geschwindigkeit.",
+    "formulas": [
+      "x(t) = x₀ + v · t",
+      "v̄ = Δx / Δt",
+      "v = Δx / Δt für Δt gegen 0",
+      "t = (x − x₀) / v"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-vectors",
+      "up-position"
+    ],
+    "quiz": {
+      "question": "Ein Körper bewegt sich gleichförmig, seine Bahn im t-x-Diagramm ist eine Gerade. Was gibt ihre Steigung an?",
+      "answer": "Die Geschwindigkeit: die Steigung der Geraden ist v.",
+      "wrong": [
+        "Den zurückgelegten Weg.",
+        "Die Beschleunigung des Körpers."
+      ],
+      "explanation": "Im Zeit-Ort-Diagramm ist die Steigung Δx / Δt, also die Geschwindigkeit. Der Weg wäre die Fläche unter dem Diagramm, die Beschleunigung zeigt das t-v-Diagramm."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Form hat die Linie?",
+      "instruction": "Ordne jedem Diagramm die Form seiner Kurve zu.",
+      "material": "t-x-, t-v- und t-a-Diagramm einer gleichförmigen und einer konstant beschleunigten Bewegung.",
+      "materialLabel": "Diagrammpaar",
+      "categories": [
+        "Gerade",
+        "Parabel",
+        "waagerechte Gerade"
+      ],
+      "entries": [
+        {
+          "text": "Ortslinie einer gleichförmigen Bewegung",
+          "target": 0,
+          "feedback": "Bei gleichförmiger Bewegung ist x(t) linear, die Ortslinie ist eine Gerade."
+        },
+        {
+          "text": "Ortslinie einer konstant beschleunigten Bewegung",
+          "target": 1,
+          "feedback": "Die konstante Beschleunigung macht aus x(t) eine Parabel."
+        },
+        {
+          "text": "Geschwindigkeitslinie einer gleichförmigen Bewegung",
+          "target": 2,
+          "feedback": "Die Geschwindigkeit ist konstant, also liegt das t-v-Diagramm waagerecht."
+        },
+        {
+          "text": "Geschwindigkeitslinie einer konstant beschleunigten Bewegung",
+          "target": 0,
+          "feedback": "v(t) = v₀ + a · t ist linear, die Steigung der Geraden ist die Beschleunigung."
+        },
+        {
+          "text": "Beschleunigungslinie einer konstant beschleunigten Bewegung",
+          "target": 2,
+          "feedback": "a ist konstant, das t-a-Diagramm ist eine waagerechte Gerade."
+        },
+        {
+          "text": "Beschleunigungslinie einer gleichförmigen Bewegung",
+          "target": 2,
+          "feedback": "Ohne Beschleunigung liegt das t-a-Diagramm auf der Nulllinie, also waagerecht."
+        }
+      ],
+      "conclusion": "Gerade, Parabel oder waagerechte Gerade: Die Form der Linie verrät sofort, welche Bewegung dahintersteckt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Bus startet an der Haltestelle bei x₀ = 40 m und fährt gleichförmig mit 15 m/s. Stelle die Koordinatengleichung auf, berechne den Ort nach 30 s und die mittlere Geschwindigkeit über die ersten 10 s.",
+        "hints": [
+          "Setze die Koordinatengleichung x(t) = x₀ + v · t ein.",
+          "Für die mittlere Geschwindigkeit brauchst du zwei Orte und die Zeitdifferenz."
+        ],
+        "model": "x(t) = 40 m + 15 m/s · t. Nach 30 s ist der Bus bei x = 40 m + 15 m/s · 30 s = 490 m. Nach 10 s steht er bei x = 40 m + 150 m = 190 m. Die mittlere Geschwindigkeit über die ersten 10 s ist (190 m − 40 m) / 10 s = 150 m / 10 s = 15 m/s.",
+        "criteria": [
+          "Koordinatengleichung mit x₀ und v aufgestellt",
+          "Ort nach 30 s mit Einheit berechnet",
+          "mittlere Geschwindigkeit aus zwei Orten bestimmt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Pkw fährt auf der Autobahn gleichförmig. Um 7:00 Uhr passiert er die Ausfahrt bei x = 1200 m, um 7:03 Uhr die nächste Ausfahrt bei x = 3900 m. Berechne die Geschwindigkeit in m/s und in km/h und gib an, welchen Ort das Auto um 7:05 Uhr hat.",
+        "hints": [
+          "Die Zeitdifferenz zwischen den beiden Ausfahrten beträgt 3 min.",
+          "Rechne die Strecke in Metern und die Zeit in Sekunden, danach in km/h."
+        ],
+        "model": "Die Strecke zwischen den Ausfahrten beträgt 3900 m − 1200 m = 2700 m, die Zeit 3 min = 180 s. v = 2700 m / 180 s = 15,00 m/s = 54,0 km/h. In den nächsten 2 min = 120 s fährt das Auto 15,00 m/s · 120 s = 1800 m weiter und steht damit um 7:05 Uhr bei x = 3900 m + 1800 m = 5700 m.",
+        "criteria": [
+          "Strecke und Zeitdifferenz korrekt gebildet",
+          "Einheit m/s und km/h angegeben",
+          "Ort für 7:05 Uhr mit der Koordinatengleichung bestimmt"
+        ]
+      }
+    },
+    "model": "gleichfoermig",
+    "calculation": "gleichfoermig"
+  },
+  {
+    "id": "bw-beschleunigt",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Konstant beschleunigte Bewegung",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Wenn die Geschwindigkeit gleichmäßig wächst, spricht man von konstanter Beschleunigung. Für sie gibt es Koordinatengleichungen, die in beide Richtungen funktionieren.",
+    "paragraphs": [
+      "Bei einer konstant beschleunigten Bewegung wächst die Geschwindigkeit gleichmäßig: In gleichen Zeiten kommt der gleiche Geschwindigkeitszuwachs zustande. Die Beschleunigung a ist die Änderung der Geschwindigkeit je Zeit, a = Δv / Δt. Die Koordinatengleichungen lauten x(t) = x₀ + v₀ · t + ½ · a · t² und v(t) = v₀ + a · t.",
+      "Im t-v-Diagramm ist die konstante Beschleunigung eine Gerade, und ihre Steigung ist genau a. Das t-x-Diagramm ist eine Parabel, deren Krümmung von a abhängt: Bei positivem a steigt die Parabel steiler, bei negativem a fällt sie. Aus einem gegebenen Diagramm gewinnst du die Bewegungsgleichung zurück, indem du im t-v-Diagramm die Steigung abliest und damit a bestimmst; der Anfangswert folgt aus dem t-v-Diagramm bei t = 0.",
+      "Beispiel: Ein Pkw startet aus der Ruhe mit v₀ = 0 und beschleunigt gleichmäßig mit a = 2,5 m/s². Nach 8 s gilt v = 0 + 2,5 m/s² · 8 s = 20,0 m/s und x = 0 + ½ · 2,5 m/s² · 64 s² = 80,0 m. Die mittlere Geschwindigkeit über diese 8 s beträgt 80,0 m / 8 s = 10,0 m/s, also genau die Hälfte der Endgeschwindigkeit.",
+      "Bei konstanter Beschleunigung gilt eine einfache Regel: Die mittlere Geschwindigkeit über den betrachteten Abschnitt ist (v₁ + v₂) / 2, und der Weg ist die Fläche unter dem t-v-Diagramm. Beides hilft beim Rechnen und beim Prüfen, ob das Ergebnis einer Aufgabe plausibel ist."
+    ],
+    "takeaway": "Bei konstanter Beschleunigung gilt x(t) = x₀ + v₀ · t + ½ · a · t² und v(t) = v₀ + a · t; im t-v-Diagramm ist a die Steigung.",
+    "formulas": [
+      "a = Δv / Δt",
+      "v(t) = v₀ + a · t",
+      "x(t) = x₀ + v₀ · t + ½ · a · t²",
+      "v̄ = (v₁ + v₂) / 2"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-equations",
+      "up-acceleration"
+    ],
+    "quiz": {
+      "question": "Welche Angaben brauchst du für die Endgeschwindigkeit einer konstant beschleunigten Bewegung?",
+      "answer": "Die Anfangsgeschwindigkeit v₀, die Beschleunigung a und die Zeit t; dann gilt v = v₀ + a · t.",
+      "wrong": [
+        "Nur die Zeit t.",
+        "Den zurückgelegten Weg s."
+      ],
+      "explanation": "Bei konstanter Beschleunigung wächst die Geschwindigkeit linear an, deshalb braucht man den Startwert v₀ und die Steigung a. Der Weg allein genügt nicht, weil sich daraus ohne Zeitangabe die Geschwindigkeit nicht eindeutig bestimmen lässt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Steigung, Fläche oder Punkt?",
+      "instruction": "Ordne jeder Angabe zu, wie man sie aus einem Diagramm gewinnt.",
+      "material": "Die drei Diagramme t-x, t-v und t-a einer konstant beschleunigten Bewegung.",
+      "materialLabel": "Diagrammtripel",
+      "categories": [
+        "Steigung",
+        "Fläche",
+        "Punkt auf der Kurve"
+      ],
+      "entries": [
+        {
+          "text": "Die Beschleunigung a aus dem t-v-Diagramm",
+          "target": 0,
+          "feedback": "Im t-v-Diagramm ist die Steigung der Geraden genau a."
+        },
+        {
+          "text": "Die Geschwindigkeit zu einem Zeitpunkt t aus dem t-v-Diagramm",
+          "target": 2,
+          "feedback": "Du liest den Wert auf der senkrechten Achse zum Zeitpunkt t ab."
+        },
+        {
+          "text": "Den Weg aus dem t-v-Diagramm",
+          "target": 1,
+          "feedback": "Der Weg ist die Fläche unter dem Graphen des t-v-Diagramms."
+        },
+        {
+          "text": "Die momentane Geschwindigkeit aus der Steigung des t-x-Diagramm",
+          "target": 0,
+          "feedback": "Die Steigung der Tangente an die Ortslinie ist die momentane Geschwindigkeit."
+        },
+        {
+          "text": "Die Geschwindigkeitsänderung aus dem t-a-Diagramm",
+          "target": 1,
+          "feedback": "Die Fläche unter dem t-a-Diagramm ist die Änderung der Geschwindigkeit."
+        },
+        {
+          "text": "Den Startort x₀ aus dem t-x-Diagramm bei t = 0",
+          "target": 2,
+          "feedback": "Am Anfang der Ortslinie steht der Startort, den liest du direkt ab."
+        }
+      ],
+      "conclusion": "Die Steigung ist Geschwindigkeit oder Beschleunigung, die Fläche ist Weg oder Geschwindigkeitsänderung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Aufzug fährt aus der Ruhe an und beschleunigt gleichmäßig mit 1,2 m/s². Berechne seine Geschwindigkeit nach 5 s und den zurückgelegten Weg.",
+        "hints": [
+          "v(t) = v₀ + a · t mit v₀ = 0.",
+          "x(t) = ½ · a · t²."
+        ],
+        "model": "v = 0 + 1,2 m/s² · 5 s = 6,0 m/s. x = ½ · 1,2 m/s² · 25 s² = 15,0 m. Die mittlere Geschwindigkeit beträgt 15,0 m / 5 s = 3,0 m/s, also die Hälfte der Endgeschwindigkeit.",
+        "criteria": [
+          "Bewegungsgleichungen mit v₀ = 0 korrekt angesetzt",
+          "Endgeschwindigkeit und Weg mit Einheiten berechnet",
+          "mittlere Geschwindigkeit als Kontrolle angegeben"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fahrzeug fährt auf einer Landstraße mit 20 m/s und bremst gleichmäßig mit 4 m/s², bis es steht. Wie lange dauert der Bremsweg, und welche Strecke legt das Fahrzeug in den ersten beiden Sekunden zurück?",
+        "hints": [
+          "Stelle die Geschwindigkeit auf null und löse die Gleichung nach t auf.",
+          "Für den Weg in den ersten zwei Sekunden setzt du t = 2 s in die Bewegungsgleichung ein."
+        ],
+        "model": "Aus v = v₀ + a · t mit v = 0 folgt 0 = 20 m/s + (−4 m/s²) · t, also t = 5 s. Der Bremsweg ist x = 20 m/s · 5 s + ½ · (−4 m/s²) · 25 s² = 100 m − 50 m = 50 m. In den ersten 2 s ist x = 20 m/s · 2 s + ½ · (−4 m/s²) · 4 s² = 40 m − 8 m = 32 m.",
+        "criteria": [
+          "Bremszeit aus v = v₀ + a · t bestimmt",
+          "Bremsweg mit der Bewegungsgleichung berechnet",
+          "Weg in den ersten zwei Sekunden korrekt"
+        ]
+      }
+    },
+    "model": "beschleunigt",
+    "calculation": "beschleunigt"
+  },
+  {
+    "id": "bw-diagramme",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Zeit-Diagramme lesen und verknüpfen",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Drei Diagramme beschreiben dieselbe Bewegung. Wer Steigung und Fläche richtig deutet, kommt ohne die Formeln zum Ziel.",
+    "paragraphs": [
+      "Die drei Diagramme einer geradlinigen Bewegung beschreiben dieselbe Bewegung aus verschiedenen Blickwinkeln. Das t-x-Diagramm zeigt den Ort, das t-v-Diagramm die Geschwindigkeit, das t-a-Diagramm die Beschleunigung. Zwischen ihnen gelten zwei Regeln: Die Steigung eines Diagramms ist die nächstkleinere Größe (Steigung im t-x-Diagramm gleich Geschwindigkeit, Steigung im t-v-Diagramm gleich Beschleunigung), und die Fläche unter einem Diagramm ist die darunterliegende Größe (Fläche unter dem t-v-Diagramm gleich Weg, Fläche unter dem t-a-Diagramm gleich Geschwindigkeitsänderung).",
+      "Mit diesen beiden Regeln verknüpfst du die Diagramme, ohne die Bewegungsgleichung zu benutzen: Aus dem t-v-Diagramm liest du die Endgeschwindigkeit und berechnest den Weg als Fläche; aus dem t-a-Diagramm berechnest du die Geschwindigkeitsänderung und damit die Endgeschwindigkeit. Für eine Bewegung mit nicht konstanter Beschleunigung sind die Diagramme gekrümmt, dann muss die Fläche abgeschätzt werden, etwa durch Zerlegung in Rechtecke und Dreiecke.",
+      "Beispiel: Ein t-v-Diagramm zeigt eine Gerade, die von 0 m/s auf 20 m/s in 8 s ansteigt. Die Fläche unter dem Graphen ist ein Dreieck: s = ½ · 8 s · 20 m/s = 80 m. Die Steigung der Geraden ist a = 20 m/s / 8 s = 2,5 m/s². Aus dem t-a-Diagramm wäre die Geschwindigkeitsänderung die Fläche unter der waagerechten Geraden: Δv = 2,5 m/s² · 8 s = 20 m/s, also wieder die Endgeschwindigkeit.",
+      "Eine wichtige Grenze: Aus einem t-x-Diagramm allein lässt sich die Beschleunigung nur mit zusätzlichem Wissen ablesen, weil dort nur die Steigung der Tangente sichtbar ist. Umgekehrt liefern t-v- und t-a-Diagramm zusammen stets die vollständige Bewegung."
+    ],
+    "takeaway": "Die Steigung im t-x-Diagramm ist v, die Steigung im t-v-Diagramm ist a; die Fläche unter t-v ist der Weg, die Fläche unter t-a ist Δv.",
+    "formulas": [
+      "v = Steigung im t-x-Diagramm",
+      "a = Steigung im t-v-Diagramm",
+      "s = Fläche unter dem t-v-Diagramm",
+      "Δv = Fläche unter dem t-a-Diagramm"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-graphical",
+      "up-instantaneous"
+    ],
+    "quiz": {
+      "question": "Wie erhältst du den Weg eines Körpers nur aus seinem t-v-Diagramm?",
+      "answer": "Als Fläche unter dem Graphen: bei einer Geraden ein Dreieck oder Trapez, bei einer gekrümmten Kurve eine abzuschätzende Fläche.",
+      "wrong": [
+        "Als Steigung des Graphen.",
+        "Aus dem Wert am Ende der Kurve, den man auf der senkrechten Achse abliest."
+      ],
+      "explanation": "Im t-v-Diagramm steht die Geschwindigkeit auf der senkrechten Achse. Der Weg ist die Fläche zwischen der Zeitachse und dem Graphen, nicht ein am Ende abgelesener Wert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Größe steckt in der Aussage?",
+      "instruction": "Ordne jeder Diagrammaussage der Größe zu, die sie liefert.",
+      "material": "t-x-, t-v- und t-a-Diagramm desselben Vorgangs.",
+      "materialLabel": "Diagrammtripel",
+      "categories": [
+        "Ort x",
+        "Geschwindigkeit v",
+        "Beschleunigung a"
+      ],
+      "entries": [
+        {
+          "text": "Senkrechte Koordinate im t-x-Diagramm",
+          "target": 0,
+          "feedback": "Auf der senkrechten Achse steht beim Zeit-Ort-Diagramm der Ort."
+        },
+        {
+          "text": "Senkrechte Koordinate im t-v-Diagramm",
+          "target": 1,
+          "feedback": "Beim Zeit-Geschwindigkeits-Diagramm steht dort die Geschwindigkeit."
+        },
+        {
+          "text": "Senkrechte Koordinate im t-a-Diagramm",
+          "target": 2,
+          "feedback": "Beim Zeit-Beschleunigungs-Diagramm steht dort die Beschleunigung."
+        },
+        {
+          "text": "Steigung des t-v-Diagramms",
+          "target": 2,
+          "feedback": "Die Steigung der Geschwindigkeitslinie ist die Beschleunigung."
+        },
+        {
+          "text": "Steigung des t-x-Diagramms",
+          "target": 1,
+          "feedback": "Die Steigung der Ortslinie ist die momentane Geschwindigkeit."
+        },
+        {
+          "text": "Fläche unter dem t-a-Diagramm",
+          "target": 1,
+          "feedback": "Die Fläche unter der Beschleunigung ist eine Geschwindigkeitsänderung."
+        }
+      ],
+      "conclusion": "Jedes Diagramm trägt seine Größe auf der senkrechten Achse; Steigung und Fläche liefern die nächstkleinere beziehungsweise die darunterliegende Größe."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein t-v-Diagramm zeigt eine Gerade, die von 10 m/s auf 30 m/s in 10 s ansteigt. Bestimme über die Fläche den zurückgelegten Weg und über die Steigung die Beschleunigung.",
+        "hints": [
+          "Die Fläche unter der Geraden ist ein Trapez: mittlere Höhe mal Breite.",
+          "Die Steigung ist der Geschwindigkeitszuwachs geteilt durch die Zeit."
+        ],
+        "model": "Die mittlere Geschwindigkeit beträgt (10 m/s + 30 m/s) / 2 = 20 m/s. Der Weg ist die Fläche: s = 20 m/s · 10 s = 200 m. Die Beschleunigung ist die Steigung: a = (30 m/s − 10 m/s) / 10 s = 2,0 m/s².",
+        "criteria": [
+          "Fläche als Trapez über die mittlere Geschwindigkeit bestimmt",
+          "Weg mit Einheit angegeben",
+          "Steigung als Beschleunigung gedeutet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein t-a-Diagramm zeigt für 6 s eine konstante Beschleunigung von 1,5 m/s² und danach 0 m/s². Das Auto startet aus der Ruhe. Bestimme die Endgeschwindigkeit über die Fläche unter dem t-a-Diagramm, den Weg in den ersten 6 s ebenfalls über eine Fläche und die Geschwindigkeit nach 10 s.",
+        "hints": [
+          "Die Fläche unter dem t-a-Diagramm ist die Geschwindigkeitsänderung.",
+          "Die Fläche unter dem t-v-Diagramm ist der Weg; im zweiten Abschnitt wächst die Geschwindigkeit nicht mehr."
+        ],
+        "model": "Die Endgeschwindigkeit ist die Fläche unter dem t-a-Diagramm: Δv = 1,5 m/s² · 6 s = 9,0 m/s. Der Weg in den ersten 6 s: Das t-v-Diagramm steigt in dieser Zeit von 0 m/s auf 9,0 m/s, die Fläche ist das Dreieck ½ · 6 s · 9,0 m/s = 27,0 m. Nach 10 s ist die Geschwindigkeit weiterhin 9,0 m/s, weil die Beschleunigung null ist.",
+        "criteria": [
+          "Geschwindigkeitsänderung als Fläche unter dem t-a-Diagramm gedeutet",
+          "Weg als Fläche unter dem t-v-Diagramm berechnet",
+          "Konstante Geschwindigkeit nach 6 s begründet"
+        ]
+      }
+    },
+    "model": "diagramm",
+    "calculation": "diagramm"
+  },
+  {
+    "id": "bw-nicht-konstant",
+    "stages": {
+      "T": "bw"
+    },
+    "title": "Bewegung mit nicht konstanter Beschleunigung",
+    "period": "Ph11 LB 1 (T): Beschreibung von Bewegungen",
+    "intro": "Beim Sprinten, beim Anfahren und beim Bremsen ist die Beschleunigung nie lange dieselbe. Der Fahrtenschreiber zeigt, was das für die Diagramme bedeutet.",
+    "paragraphs": [
+      "Nicht jede Beschleunigung ist konstant. Beim Anfahren eines Autos, beim Sprint auf der Rennbahn und beim Bremsen ändert sich die Beschleunigung ständig. Im t-a-Diagramm ist das kein gerader Verlauf, sondern ein Wechsel: zuerst ein hoher Ausschlag, dann null, beim Bremsen ein negativer Ausschlag. Solche Bewegungen stellt man am besten mit einem Fahrtenschreiber dar, der Ort und Zeit aufzeichnet und daraus Diagramme zeichnet.",
+      "Ein 100-m-Sprint zerfällt in drei Abschnitte: den Anlauf, in dem die Geschwindigkeit wächst, das gleichförmige Laufen und das Abbremsen nach dem Zieleinlauf. Modellierst du den Anlauf mit konstanter Beschleunigung, so gilt in dieser Phase v = a · t und x = ½ · a · t², danach ist a = 0. Die mittlere Geschwindigkeit über die 100 m ist v̄ = 100 m / t₁₀₀ und entspricht im t-v-Diagramm der Höhe eines Rechtecks, das dieselbe Fläche hat wie die Messkurve.",
+      "Beispiel: Ein Sprinter läuft die 100 m in 10,0 s. Seine mittlere Geschwindigkeit beträgt v̄ = 100 m / 10,0 s = 10,0 m/s = 36,0 km/h. Angenommen, er erreicht nach 3,0 s seine Höchstgeschwindigkeit von 9,0 m/s, dann hat er in der Anlaufphase ½ · 9,0 m/s · 3,0 s = 13,5 m zurückgelegt. Für die restlichen 86,5 m bräuchte er 86,5 m / 9,0 m/s = 9,61 s, also insgesamt 3,0 s + 9,61 s = 12,61 s. Das ist mehr als die 10,0 s aus dem Rennprotokoll, seine Höchstgeschwindigkeit muss also höher gewesen sein.",
+      "Der Ausgleichsgeraden im t-v-Diagramm dient demselben Zweck: Sie ersetzt die gekrümmte Messkurve durch eine Gerade, und ihre Steigung ist ein geeignetes Maß für die mittlere Geschwindigkeit über den betrachteten Abschnitt. Für eine Bewegung mit nicht konstanter Beschleunigung gilt die Formel x = v₀ · t + ½ · a · t² nicht mehr; man rechnet mit der Fläche unter der Kurve."
+    ],
+    "takeaway": "Bei nicht konstanter Beschleunigung rechnet man mit den Flächen unter den Diagrammen; die Ausgleichsgerade ersetzt die Messkurve.",
+    "formulas": [
+      "v̄ = s / t",
+      "s = Fläche unter dem t-v-Diagramm",
+      "a(t) = Steigung im t-v-Diagramm",
+      "Ausgleichsgerade: Steigung = mittlere Geschwindigkeit"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-graphical",
+      "up-from-acceleration"
+    ],
+    "quiz": {
+      "question": "Warum rechnet man beim 100-m-Sprint mit der Fläche unter dem t-v-Diagramm statt mit der Formel x = v₀ · t + ½ · a · t²?",
+      "answer": "Weil die Beschleunigung beim Sprinten nicht konstant ist und die Formel nur für konstante Beschleunigung gilt.",
+      "wrong": [
+        "Weil die Formel für beschleunigte Bewegungen grundsätzlich zu ungenau ist.",
+        "Weil der Weg beim Sprinten überhaupt nicht vom Quadrat der Zeit abhängt."
+      ],
+      "explanation": "Die Formel ½ · a · t² setzt eine über die ganze Zeit gleiche Beschleunigung voraus. Beim Sprinten ist sie im Anlauf positiv, beim Lauf null und beim Bremsen negativ. Die Fläche unter dem t-v-Diagramm gilt in jedem Fall."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Die Abschnitte eines Sprints",
+      "instruction": "Bringe die Abschnitte in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Anlauf: die Geschwindigkeit wächst, die Beschleunigung ist positiv",
+          "target": 0,
+          "feedback": "Zuerst beschleunigt der Sprinter, bis er seine Höchstgeschwindigkeit erreicht."
+        },
+        {
+          "text": "Lauf: die Geschwindigkeit ist konstant, die Beschleunigung ist null",
+          "target": 1,
+          "feedback": "Auf der geraden Strecke läuft er gleichförmig weiter, das t-a-Diagramm ist hier null."
+        },
+        {
+          "text": "Zieleinlauf bei 100 m",
+          "target": 2,
+          "feedback": "Am Ende der Laufphase sind die 100 m erreicht und die mittlere Geschwindigkeit ablesbar."
+        },
+        {
+          "text": "Abbremsen: die Beschleunigung ist negativ",
+          "target": 3,
+          "feedback": "Nach dem Zieleinlauf bremst der Sprinter ab, die Geschwindigkeit sinkt wieder."
+        }
+      ],
+      "conclusion": "Erst kommt der Anlauf, dann das gleichförmige Laufen, dann der Zieleinlauf und erst danach das Abbremsen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Sprinter läuft die 100 m in 10,4 s. Berechne seine mittlere Geschwindigkeit in m/s und in km/h und bewerte das Ergebnis: Welche Strecke legt er im Mittel pro Sekunde zurück?",
+        "hints": [
+          "Die mittlere Geschwindigkeit ist der Weg geteilt durch die Zeit.",
+          "Für km/h multiplizierst du das Ergebnis in m/s mit 3,6."
+        ],
+        "model": "v̄ = 100 m / 10,4 s = 9,62 m/s = 34,6 km/h. Pro Sekunde legt er im Mittel 9,62 m zurück, in den letzten Sekunden des Laufs mehr, am Anfang weniger. Der Wert 9,62 m/s ist eine mittlere Größe für die ganze Strecke.",
+        "criteria": [
+          "Mittlere Geschwindigkeit mit Einheit berechnet",
+          "Wert in km/h korrekt umgerechnet",
+          "Einordnung als Mittelwert über die ganze Strecke"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fahrtenschreiber zeigt für ein Auto über 20 s: In den ersten 4 s wächst die Geschwindigkeit gleichmäßig von 0 m/s auf 12 m/s, danach bleibt sie konstant, ab 16 s bremst das Auto mit 3 m/s² bis zum Stillstand. Bestimme den Weg bis zum Stillstand über die Fläche unter dem t-v-Diagramm und die gesamte Bremszeit.",
+        "hints": [
+          "Teile das t-v-Diagramm in Anlauf, Konstantfahrt und Bremsphase.",
+          "Die Bremszeit folgt aus v = 0 = 12 m/s + (−3 m/s²) · t."
+        ],
+        "model": "Anlauf: Die Fläche ist das Dreieck ½ · 4 s · 12 m/s = 24 m. Konstantfahrt von 4 s bis 16 s: s = 12 m/s · 12 s = 144 m. Bremsphase: 0 = 12 m/s + (−3 m/s²) · t ergibt t = 4 s, die Strecke ist ½ · 12 m/s · 4 s = 24 m. Insgesamt sind das 24 m + 144 m + 24 m = 192 m, der Stillstand tritt um 16 s + 4 s = 20 s ein, also genau am Ende der Aufzeichnung.",
+        "criteria": [
+          "Drei Phasen getrennt betrachtet",
+          "Weg jeder Phase über die Fläche bestimmt",
+          "Bremszeit und Gesamtzeit korrekt"
+        ]
+      }
+    },
+    "model": "sprint",
+    "calculation": "sprint"
+  },
+  {
+    "id": "bw-verkehr",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Mehrere Bewegungen im Straßenverkehr",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Im Straßenverkehr bewegen sich mehrere Körper gleichzeitig. Ein gemeinsames Diagramm macht sichtbar, was zwischen ihnen passiert.",
+    "paragraphs": [
+      "Im Straßenverkehr bewegen sich mehrere Körper gleichzeitig. Ein gemeinsames t-x-Diagramm oder t-v-Diagramm macht sichtbar, was sich zwischen ihnen abspielt: Zwei Fahrzeuge, die aufeinander zukommen, verraten ihren Begegnungspunkt im t-x-Diagramm, und die Zeit bis zur Begegnung hängt nur vom Abstand und der Summe der beiden Geschwindigkeiten ab. Fahren sie in dieselbe Richtung, verkleinert nur die Relativgeschwindigkeit den Abstand.",
+      "Wichtiger als die Rechnung ist die Beurteilung: Ein Überholvorgang gelingt nur, wenn die Relativgeschwindigkeit groß genug ist und der Abstand zum Gegenverkehr ausreicht. Beurteile deshalb immer die Situation im Diagramm und nicht nur die einzelnen Zahlen. Typische kritische Situationen sind das Überholen bei Gegenverkehr, das Bremsen auf nasser Fahrbahn und das Missachten des Sicherheitsabstands.",
+      "Beispiel: Ein Pkw fährt mit 20 m/s, ein Lkw mit 10 m/s in dieselbe Richtung, der Abstand beträgt 50 m. Die Relativgeschwindigkeit ist 10 m/s, für 50 m Vorsprung braucht der Pkw 5 s. Fährt der Lkw dagegen mit 10 m/s entgegen, gilt die Summe der Geschwindigkeiten 30 m/s und die Begegnung tritt nach 50 m / 30 m/s = 1,67 s ein.",
+      "Der Weg ist im t-v-Diagramm die Fläche unter der Kurve, die Geschwindigkeitsänderung die Fläche unter dem t-a-Diagramm. Mit diesen beiden Größen kannst du abschätzen, wie viel Weg ein Fahrzeug in einer kritischen Situation zurücklegt oder wie stark es bremst, und damit das Verhalten bewerten."
+    ],
+    "takeaway": "Für Begegnung und Überholvorgang zählt die Relativgeschwindigkeit: bei Gegenverkehr die Summe, bei gleicher Fahrtrichtung die Differenz.",
+    "formulas": [
+      "t = Abstand / (v₁ + v₂) (Begegnung)",
+      "t = Δs / (v₂ − v₁) (Überholvorgang)",
+      "v_rel = v₂ − v₁",
+      "s = Fläche unter dem t-v-Diagramm"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-graphical",
+      "cp-time-velocity"
+    ],
+    "quiz": {
+      "question": "Zwei Fahrzeuge fahren mit 80 km/h und mit 100 km/h in dieselbe Richtung. Wie groß ist die Relativgeschwindigkeit?",
+      "answer": "20 km/h, also rund 5,56 m/s.",
+      "wrong": [
+        "180 km/h.",
+        "100 km/h."
+      ],
+      "explanation": "Bei gleicher Fahrtrichtung wirkt auf den Abstand nur die Differenz der Geschwindigkeiten: 100 km/h − 80 km/h = 20 km/h. Die Summe würde gelten, wenn die Fahrzeuge aufeinander zukämen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Fahrtrichtung liegt vor?",
+      "instruction": "Ordne die Situationen danach, ob sich der Abstand verkleinert oder nicht.",
+      "material": "Sechs Situationen aus dem Straßenverkehr mit unterschiedlichen Fahrtrichtungen.",
+      "materialLabel": "Situationen",
+      "categories": [
+        "gegenläufig",
+        "gleichläufig",
+        "kein Abstandsproblem"
+      ],
+      "entries": [
+        {
+          "text": "Zwei Autos fahren mit je 100 km/h aufeinander zu.",
+          "target": 0,
+          "feedback": "Sie fahren aufeinander zu, der Abstand schrumpft mit der Summe der Geschwindigkeiten."
+        },
+        {
+          "text": "Ein Pkw mit 120 km/h holt einen Lkw mit 80 km/h auf.",
+          "target": 1,
+          "feedback": "Sie fahren gleichläufig, nur die Differenz der Geschwindigkeiten wirkt auf den Abstand."
+        },
+        {
+          "text": "Ein Pkw nähert sich einem Kind auf einer Landstraße.",
+          "target": 0,
+          "feedback": "Das Auto fährt auf das Kind zu, die Summe der Geschwindigkeiten zählt."
+        },
+        {
+          "text": "Ein Rettungswagen fährt mit 120 km/h einem Einsatzwagen mit 80 km/h hinterher.",
+          "target": 1,
+          "feedback": "Gleiche Fahrtrichtung, also wirkt die Differenz von 40 km/h auf den Abstand."
+        },
+        {
+          "text": "Zwei Lastwagen stehen nebeneinander an einer Ampel.",
+          "target": 2,
+          "feedback": "Beide stehen, es ändert sich kein Abstand, solange niemand losfährt."
+        },
+        {
+          "text": "Züge fahren auf parallelen Gleisen in entgegengesetzter Richtung.",
+          "target": 0,
+          "feedback": "Gegenläufige Bewegung, sie begegnen sich mit der Summe der Geschwindigkeiten."
+        }
+      ],
+      "conclusion": "Ob sich der Abstand verkleinert, hängt an den Fahrtrichtungen; für die Beurteilung zählt die Relativgeschwindigkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Pkw fährt mit 90 km/h, ein Lkw mit 72 km/h in dieselbe Richtung. Der Abstand beträgt 60 m. Wie lange braucht der Pkw, um 40 m Vorsprung zu haben?",
+        "hints": [
+          "Rechne beide Geschwindigkeiten in m/s um.",
+          "Der Abstand muss um 60 m und die gewünschten 40 m wachsen."
+        ],
+        "model": "v₁ = 72 km/h = 20 m/s und v₂ = 90 km/h = 25 m/s. Die Relativgeschwindigkeit ist 25 m/s − 20 m/s = 5 m/s. Der Abstand muss um 60 m + 40 m = 100 m wachsen, dafür braucht der Pkw t = 100 m / 5 m/s = 20 s.",
+        "criteria": [
+          "Geschwindigkeiten in m/s umgerechnet",
+          "Relativgeschwindigkeit gebildet",
+          "Benötigter Abstandszuwachs von 100 m berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Landstraße fährt ein Pkw mit 100 km/h auf einen Lkw mit 80 km/h auf. Der Lkw ist 80 m voraus. Der Pkw soll auf der Gegenfahrbahn überholen. Beurteile anhand der Zeit, ob der Überholvorgang gefährlich wird, wenn die Gegenfahrbahn in 400 m beginnt.",
+        "hints": [
+          "Wie lange braucht der Pkw, um 80 m plus 30 m Abstand zu gewinnen?",
+          "Wie weit fährt der Pkw in dieser Zeit, und wo beginnt die Gegenfahrbahn?"
+        ],
+        "model": "Der Pkw muss 80 m + 30 m = 110 m Abstand gewinnen. Die Relativgeschwindigkeit ist 100 km/h − 80 km/h = 20 km/h = 5,56 m/s, dafür braucht er 110 m / 5,56 m/s = 19,8 s. In dieser Zeit fährt er 27,78 m/s · 19,8 s = 550 m. Die Gegenfahrbahn beginnt aber schon nach 400 m, das Auto wäre beim Beginn des Überholvorgangs also noch nicht fertig. Der Überholvorgang ist in dieser Situation gefährlich.",
+        "criteria": [
+          "Benötigter Abstandszuwachs berechnet",
+          "Dauer des Überholvorgangs mit der Relativgeschwindigkeit bestimmt",
+          "Gefährdung anhand der Strecke bis zur Gegenfahrbahn begründet"
+        ]
+      }
+    },
+    "model": "begegnung",
+    "calculation": "begegnung"
+  },
+  {
+    "id": "bw-freier-fall",
+    "stages": {
+      "T": "bw",
+      "ABU": "bw"
+    },
+    "title": "Freier Fall und Fallbeschleunigung",
+    "period": "Ph11 LB 1 (T) · Ph11 LB 1 (ABU): Bewegung",
+    "intro": "Der freie Fall ist die einfachste beschleunigte Bewegung überhaupt: Er ist auf der ganzen Erde gleich schnell.",
+    "paragraphs": [
+      "Der freie Fall ist die Bewegung eines Körpers, auf den nur die Gewichtskraft wirkt. Die Fallbeschleunigung ist dadurch überall auf der Erdoberfläche gleich groß: g = 9,81 m/s². Sie ist eine Konstante, also ist der freie Fall eine konstant beschleunigte Bewegung mit a = g.",
+      "Ausgehend von der Ruhe gilt v(t) = g · t und x(t) = ½ · g · t². Die Fallzeit aus der Höhe h ist damit t = sqrt(2 · h / g), die Aufprallgeschwindigkeit v = sqrt(2 · g · h). Der Körper fällt in der ersten Sekunde 4,91 m, in der zweiten weiteren 14,72 m: Der Weg wächst quadratisch, nicht linear.",
+      "Beispiel: Ein Ball fällt von einer 20 m hohen Mauer. Ohne Luftwiderstand dauert der Fall t = sqrt(2 · 20 m / 9,81 m/s²) = 2,02 s, und der Ball trifft mit v = sqrt(2 · 9,81 m/s² · 20 m) = 19,81 m/s auf. Mit Luftwiderstand fällt er langsamer: Die Beschleunigung nimmt ab, und die Geschwindigkeit nähert sich einer Grenzgeschwindigkeit.",
+      "Auch der senkrechte Wurf nach oben ist eine Bewegung mit konstanter Beschleunigung: Der Körper steigt, seine Geschwindigkeit wird dabei kleiner, bis sie null ist, danach fällt er zurück. Wegen der Symmetrie dauert der Aufstieg genauso lange wie der Abstieg, und die Höhe über dem Startpunkt ist beim Aufwurf genauso groß wie die Fallhöhe ohne Luftwiderstand. Die Bewegung nach unten ist wieder ein freier Fall."
+    ],
+    "takeaway": "Der freie Fall ist eine konstant beschleunigte Bewegung mit a = g = 9,81 m/s²; ohne Luftwiderstand gilt x = ½ · g · t².",
+    "formulas": [
+      "g = 9,81 m/s²",
+      "v(t) = g · t (aus der Ruhe)",
+      "x(t) = ½ · g · t²",
+      "t = sqrt(2 · h / g)",
+      "v = sqrt(2 · g · h)"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "lp-abu",
+      "cp-falling",
+      "up-free-fall"
+    ],
+    "quiz": {
+      "question": "Wie weit fällt ein Körper aus der Ruhe in den ersten zwei Sekunden?",
+      "answer": "19,62 m, denn der Weg ist s = ½ · g · t² = ½ · 9,81 m/s² · 4 s².",
+      "wrong": [
+        "9,81 m.",
+        "39,24 m."
+      ],
+      "explanation": "Der Weg wächst quadratisch mit der Zeit, nicht linear. ½ · 9,81 · 2² = 19,62 m; der lineare Wert 9,81 m wäre der Fallweg nach einer Sekunde."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mit oder ohne Luftwiderstand?",
+      "instruction": "Ordne die Aussagen dem Fall mit und dem Fall ohne Luftwiderstand zu.",
+      "material": "Zwei Fallbewegungen aus 20 m Höhe, einmal in Luft und einmal im Vakuum.",
+      "materialLabel": "Vergleich",
+      "categories": [
+        "ohne Luftwiderstand",
+        "mit Luftwiderstand"
+      ],
+      "entries": [
+        {
+          "text": "Die Beschleunigung ist konstant 9,81 m/s².",
+          "target": 0,
+          "feedback": "Nur ohne Luftwiderstand bleibt die Beschleunigung über die ganze Fallhöhe gleich."
+        },
+        {
+          "text": "Die Geschwindigkeit nähert sich einer Grenzgeschwindigkeit.",
+          "target": 1,
+          "feedback": "Der Luftwiderstand wächst mit der Geschwindigkeit und begrenzt sie."
+        },
+        {
+          "text": "Der Weg nach der Zeit t ist ½ · g · t².",
+          "target": 0,
+          "feedback": "Diese Formel setzt eine konstante Beschleunigung voraus."
+        },
+        {
+          "text": "Die Fallzeit ist länger als ohne Luftwiderstand.",
+          "target": 1,
+          "feedback": "Der Luftwiderstand bremst den Körper, er fällt also langsamer."
+        },
+        {
+          "text": "Der Körper wird immer schneller, ohne eine Grenze.",
+          "target": 0,
+          "feedback": "Ohne Luftwiderstand gibt es keine Grenze, die Geschwindigkeit wächst linear."
+        },
+        {
+          "text": "Die Aufprallgeschwindigkeit ist kleiner als ohne Luftwiderstand.",
+          "target": 1,
+          "feedback": "Der Luftwiderstand nimmt dem Körper während des Falls Energie."
+        }
+      ],
+      "conclusion": "Ohne Luftwiderstand ist die Beschleunigung konstant, mit Luftwiderstand wird sie kleiner und der Fall dauert länger."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Körper fällt aus 45 m Höhe aus der Ruhe. Berechne die Fallzeit und die Geschwindigkeit beim Aufprall. Gib die Geschwindigkeit auch in km/h an.",
+        "hints": [
+          "Nutze t = sqrt(2 · h / g).",
+          "Aus der Fallzeit folgt die Geschwindigkeit mit v = g · t."
+        ],
+        "model": "t = sqrt(2 · 45 m / 9,81 m/s²) = 3,03 s. v = sqrt(2 · 9,81 m/s² · 45 m) = 29,71 m/s = 107,0 km/h. Der Körper ist also nach gut drei Sekunden am Boden, mit über 100 km/h ist das ein sehr harter Aufprall.",
+        "criteria": [
+          "Fallzeit mit der Formel für den freien Fall berechnet",
+          "Aufprallgeschwindigkeit mit Einheit angegeben",
+          "Wert in km/h korrekt umgerechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Versuch mit einer Kugel zeigt: Aus 6,0 m Höhe trifft die Kugel nach 1,1 s auf dem Boden. Berechne daraus die Fallbeschleunigung dieses Versuchs und vergleiche sie mit dem Tabellenwert 9,81 m/s². Um wie viel Prozent weicht sie ab?",
+        "hints": [
+          "Stelle die Formel h = ½ · a · t² nach a um.",
+          "Die prozentuale Abweichung bezieht sich auf den Tabellenwert 9,81 m/s²."
+        ],
+        "model": "a = 2 · h / t² = 2 · 6,0 m / 1,21 s² = 9,92 m/s². Die Abweichung beträgt (9,92 m/s² − 9,81 m/s²) / 9,81 m/s² = 0,011, also 1,1 %. Der gemessene Wert liegt damit nur wenig über dem Tabellenwert.",
+        "criteria": [
+          "Fallbeschleunigung aus h und t berechnet",
+          "Vergleich mit 9,81 m/s² angestellt",
+          "Prozentabweichung auf den Tabellenwert bezogen"
+        ]
+      }
+    },
+    "model": "fall",
+    "calculation": "fall"
+  },
+  {
+    "id": "bw-wurf",
+    "stages": {
+      "T": "bw"
+    },
+    "title": "Würfe: Superposition zweier Bewegungen",
+    "period": "Ph11 LB 1 (T): Beschreibung von Bewegungen",
+    "intro": "Ein waagrechter Wurf ist keine neue Bewegung: Er ist die Überlagerung einer gleichförmigen und einer fallenden Bewegung.",
+    "paragraphs": [
+      "Beim waagrechten Wurf wirken zwei Bewegungen gleichzeitig: Der Körper bewegt sich waagrecht gleichförmig weiter, weil in dieser Richtung keine beschleunigende Kraft wirkt, und gleichzeitig fällt er senkrecht, weil die Gewichtskraft nach unten zieht. Beide Bewegungen überlagern sich unabhängig voneinander, das ist das Prinzip der Superposition.",
+      "Für das Koordinatensystem mit Ursprung beim Absprungpunkt ergibt sich damit x(t) = v₀ · t und y(t) = h − ½ · g · t². Die Bahnkurve ist eine Parabel. Der Geschwindigkeitsvektor setzt sich aus der waagrechten Komponente v₀ und der senkrechten Komponente g · t nach unten zusammen; der Beschleunigungsvektor zeigt während des ganzen Fluges senkrecht nach unten und ist konstant.",
+      "Beispiel: Ein Ball wird mit 12 m/s waagrecht aus 4,905 m Höhe geworfen. Diese Höhe entspricht genau der Fallzeit von 1,00 s, denn t = sqrt(2 · 4,905 m / 9,81 m/s²) = 1,00 s. Die Reichweite beträgt x = 12 m/s · 1,00 s = 12,00 m. Beim Aufprall ist die waagrechte Komponente noch 12 m/s, die senkrechte beträgt 9,81 m/s nach unten. Der Geschwindigkeitsvektor hat damit den Betrag sqrt(12² + 9,81²) m/s = sqrt(240,24) m/s = 15,50 m/s und einen Winkel von 39,3° unter der Horizontalen.",
+      "Der Luftwiderstand stört die Superposition: Dann ist die senkrechte Bewegung keine konstante Beschleunigung mehr und die Bahnkurve keine Parabel, sie wird flacher. In der Praxis rechnet man den waagrechten Wurf deshalb nur näherungsweise so. Der senkrechte Wurf nach oben dagegen bleibt genau ein freier Fall mit umgekehrtem Anfang."
+    ],
+    "takeaway": "Beim waagrechten Wurf überlagern sich eine gleichförmige Bewegung in x und ein freier Fall in y; die Bahnkurve ist eine Parabel.",
+    "formulas": [
+      "x(t) = v₀ · t",
+      "y(t) = h − ½ · g · t²",
+      "t = sqrt(2 · h / g)",
+      "vx = v₀, vy = −g · t",
+      "ax = 0, ay = −g"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-two-dim",
+      "cp-projectile",
+      "up-projectile"
+    ],
+    "quiz": {
+      "question": "Warum ist die Bahnkurve eines waagrechten Wurfes eine Parabel?",
+      "answer": "Weil die waagrechte Bewegung gleichförmig und die senkrechte Bewegung eine Bewegung mit konstanter Beschleunigung ist und beide sich nach dem Superpositionsprinzip überlagern.",
+      "wrong": [
+        "Weil die Geschwindigkeit während des Fluges gleichmäßig zunimmt.",
+        "Weil der Luftwiderstand den Körper in eine parabolische Bahn zwingt."
+      ],
+      "explanation": "In x-Richtung ist die Geschwindigkeit konstant, in y-Richtung wächst sie gleichmäßig. Die Kombination x = v₀ · t und y = h − ½ · g · t² ergibt eine Parabel. Der Luftwiderstand würde die Bahn abrunden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Komponente ist das?",
+      "instruction": "Ordne die Größen der waagrechten und der senkrechten Bewegung zu.",
+      "material": "Ein waagrechter Wurf mit 12 m/s aus 4,905 m Höhe.",
+      "materialLabel": "Wurf",
+      "categories": [
+        "waagrechte Komponente",
+        "senkrechte Komponente",
+        "gilt für beide Richtungen"
+      ],
+      "entries": [
+        {
+          "text": "Geschwindigkeit beim Absprung: v₀",
+          "target": 0,
+          "feedback": "Die waagrechte Komponente bleibt während des ganzen Fluges gleich."
+        },
+        {
+          "text": "Beschleunigung in x-Richtung: 0",
+          "target": 2,
+          "feedback": "In waagrechter Richtung wirkt keine beschleunigende Kraft, dort gilt für beide Bewegungen a = 0."
+        },
+        {
+          "text": "Beschleunigung in y-Richtung: −g",
+          "target": 1,
+          "feedback": "Nach unten wirkt die Fallbeschleunigung, sie ist während des Fluges konstant."
+        },
+        {
+          "text": "Fallzeit bis zum Aufprall",
+          "target": 2,
+          "feedback": "Die Fallzeit hängt nur von der senkrechten Bewegung ab, gilt also für beide Richtungen."
+        },
+        {
+          "text": "Geschwindigkeit beim Aufprall in y-Richtung: g · t",
+          "target": 1,
+          "feedback": "Nach unten wächst die Geschwindigkeit bis zum Aufprall auf g · t an."
+        },
+        {
+          "text": "Reichweite: x = v₀ · t",
+          "target": 0,
+          "feedback": "Die Reichweite entsteht allein aus der waagrechten Bewegung."
+        }
+      ],
+      "conclusion": "Waagrecht bleibt die Bewegung gleichförmig, senkrecht wirkt die Fallbeschleunigung; der Betrag des Geschwindigkeitsvektors ist größer als seine waagrechte Komponente."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Ball wird waagrecht mit 10 m/s aus 4,905 m Höhe abgesprungen. Berechne die Fallzeit, die Reichweite und den Betrag des Geschwindigkeitsvektors beim Aufprall.",
+        "hints": [
+          "Die Fallzeit hängt nur von der Höhe ab: t = sqrt(2 · h / g).",
+          "Der Geschwindigkeitsvektor setzt sich aus v₀ und g · t zusammen; der Betrag ist die Wurzel aus der Summe der Quadrate."
+        ],
+        "model": "t = sqrt(2 · 4,905 m / 9,81 m/s²) = 1,00 s. Die Reichweite beträgt x = 10 m/s · 1,00 s = 10,00 m. Beim Aufprall ist vx = 10 m/s und vy = 9,81 m/s² · 1,00 s = 9,81 m/s, also v = sqrt(10² + 9,81²) m/s = sqrt(196,24) m/s = 14,01 m/s.",
+        "criteria": [
+          "Fallzeit aus der Höhe berechnet",
+          "Reichweite aus der Superposition bestimmt",
+          "Geschwindigkeitsvektor aus zwei Komponenten zusammengesetzt"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Spieler wirft einen Ball waagrecht mit 20 m/s. Er trifft 25 m entfernt wieder auf dem Boden. Berechne die Absprunghöhe über dem Boden und den Winkel des Geschwindigkeitsvektors beim Aufprall.",
+        "hints": [
+          "Aus der Reichweite folgt die Flugzeit: t = x / v₀.",
+          "Die Höhe ergibt sich aus h = ½ · g · t², der Winkel aus dem Geschwindigkeitsvektor."
+        ],
+        "model": "Die Flugzeit beträgt t = 25 m / 20 m/s = 1,25 s. Daraus folgt die Höhe h = ½ · 9,81 m/s² · 1,25² s² = 7,66 m. Beim Aufprall ist vy = 9,81 m/s² · 1,25 s = 12,26 m/s und vx = 20 m/s. Der Betrag ist v = sqrt(20² + 12,26²) m/s = sqrt(550,31) m/s = 23,46 m/s, der Winkel unter der Horizontalen 31,5°.",
+        "criteria": [
+          "Flugzeit aus Reichweite und Anfangsgeschwindigkeit bestimmt",
+          "Absprunghöhe aus der Fallbewegung berechnet",
+          "Winkel des Geschwindigkeitsvektors korrekt angegeben"
+        ]
+      }
+    },
+    "model": "wurf",
+    "calculation": "wurf"
+  },
+  {
+    "id": "bw-versuch",
+    "stages": {
+      "ABU": "bw"
+    },
+    "title": "Bewegungen experimentell untersuchen",
+    "period": "Ph11 LB 1 (ABU): Geradlinige Bewegung",
+    "intro": "Eine Gesetzmäßigkeit findet man nicht durch Raten, sondern durch Messen. Hier geht es um die Auswertung: Wie findet man aus einer Messreihe eine Proportionalität?",
+    "paragraphs": [
+      "Eine Gesetzmäßigkeit findet man nicht durch Raten, sondern durch Messen. Für ein Experiment zur gleichförmigen oder gleichmäßig beschleunigten Bewegung brauchst du eine klare Frage, eine Versuchsanordnung und eine Auswertung, die mehreres erlaubt: Vergleiche immer nur eine Größe, halte alle anderen fest und wiederhole die Messung. Messgerät, Aufbau und Durchführung gehören in den Unterricht; hier geht es darum, wie man vorbereitete Messwerte auswertet und daraus Schlussfolgerungen begründet.",
+      "Liegen die Messpunkte in einem Diagramm auf einer Geraden, ist die Abhängigkeit linear. Bei gleichmäßig beschleunigter Bewegung aus der Ruhe gilt v ∝ t, also ist die Steigung der Ausgleichsgeraden im t-v-Diagramm die Beschleunigung. Für den Weg gilt s ∝ t²; diese Proportionalität sieht man erst, wenn man die Zeitachse quadriert, also s gegen t² aufträgt: Die Messpunkte liegen dann auf einer Geraden durch den Ursprung. Der Proportionalitätsfaktor dieser Geraden ist a / 2.",
+      "Beispiel: Die im Modell erzeugte Messreihe mit a = 2,0 m/s² liefert die Idealuwerte 0, 4, 8, 12, 16 und 20 m/s für die Zeiten 0, 2, 4, 6, 8 und 10 s. Eine Ausgleichsgerade durch die Messpunkte hat dann näherungsweise die Steigung 2,0 m/s², also die Beschleunigung der Anordnung. Trägst du den Weg gegen t² auf, erhältst du eine Gerade durch den Ursprung mit der Steigung 1,00 m/s², und 2 · 1,00 m/s² = 2,00 m/s² ergibt wieder dieselbe Beschleunigung.",
+      "Der Vergleich der Proportionalitätsfaktoren ist der eigentliche Test: Stimmen sie innerhalb der Messgenauigkeit überein, stützt das die angenommene Gesetzmäßigkeit. Weichen sie stark ab, muss die Versuchsanordnung überprüft werden: Reaktionszeit beim Start, ungenaues Ablesen, eine zu kurze Messdauer oder ein Körper, der nicht genau aus der Ruhe startet."
+    ],
+    "takeaway": "Erst eine Größe variieren, dann die Messwerte auswerten; eine Gerade im Diagramm bedeutet Proportionalität, auch wenn man die Achsen transformieren muss.",
+    "formulas": [
+      "v = k · t (direkte Proportionalität)",
+      "s = ½ · a · t²",
+      "a = Steigung der Ausgleichsgeraden im t-v-Diagramm",
+      "s = (a / 2) · t² (Steigung im Diagramm s über t²)"
+    ],
+    "sourceIds": [
+      "lp-abu",
+      "cp-accuracy",
+      "up-unit-conversion"
+    ],
+    "quiz": {
+      "question": "Warum trägt man bei einer Messreihe zur Beschleunigung den Weg gegen t² und nicht gegen t auf?",
+      "answer": "Weil der Weg quadratisch mit der Zeit wächst; erst mit quadrierter Zeitachse liegen die Messpunkte auf einer Geraden.",
+      "wrong": [
+        "Weil man t² leichter messen kann als t.",
+        "Weil die Beschleunigung nur bei quadrierter Zeit sichtbar wird."
+      ],
+      "explanation": "Bei gleichmäßiger Beschleunigung aus der Ruhe gilt s = ½ · a · t². Trägst du s gegen t auf, liegen die Punkte auf einer Parabel; trägst du s gegen t² auf, liegen sie auf einer Geraden durch den Ursprung mit der Steigung a / 2."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Versuchsplan oder Auswertung?",
+      "instruction": "Ordne die Arbeitsschritte dem Versuchsplan und der Auswertung zu.",
+      "material": "Messreihe einer gleichmäßig beschleunigten Bewegung mit sechs Messpunkten.",
+      "materialLabel": "Messreihe",
+      "categories": [
+        "gehört in den Versuchsplan",
+        "gehört in die Auswertung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Größe variieren, alle anderen konstant halten",
+          "target": 0,
+          "feedback": "Nur wenn eine Größe verändert wird, kann man eine Abhängigkeit erkennen."
+        },
+        {
+          "text": "Die Messwerte in eine Tabelle eintragen",
+          "target": 1,
+          "feedback": "Die Tabelle ist das Ergebnis der Messung und die Grundlage der Auswertung."
+        },
+        {
+          "text": "Ein Diagramm mit passend gewählten Achsen zeichnen",
+          "target": 1,
+          "feedback": "Die Achsenwahl entscheidet, ob eine Proportionalität sichtbar wird."
+        },
+        {
+          "text": "Festlegen, welche Größe gemessen wird und mit welchem Gerät",
+          "target": 0,
+          "feedback": "Das gehört zur Vorbereitung des Versuchs, nicht zur Auswertung."
+        },
+        {
+          "text": "Aus der Ausgleichsgeraden die Proportionalitätskonstante bestimmen",
+          "target": 1,
+          "feedback": "Die Proportionalitätskonstante ist das Ergebnis der Auswertung."
+        },
+        {
+          "text": "Die Messung mehrfach wiederholen",
+          "target": 0,
+          "feedback": "Wiederholungen gehören zur Durchführung und verringern den Messfehler."
+        }
+      ],
+      "conclusion": "Im Plan legst du fest, was variiert und was gemessen wird; in der Auswertung prüfst du, ob die Messpunkte auf einer Geraden liegen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Körper wird gleichmäßig beschleunigt. Die Messreihe ergibt, dass die Geschwindigkeit proportional zur Zeit ist: Bei t = 1,5 s misst man v = 3,0 m/s. Berechne die Geschwindigkeit bei t = 4,5 s, den Weg bis dahin und die Beschleunigung.",
+        "hints": [
+          "Die Proportionalität zwischen v und t erlaubt das Hochrechnen: v₂ = v₁ · t₂ / t₁.",
+          "Der Weg bei gleichmäßiger Beschleunigung aus der Ruhe ist ½ · a · t²."
+        ],
+        "model": "v₂ = 3,0 m/s · 4,5 s / 1,5 s = 9,0 m/s. Der Proportionalitätsfaktor ist die Beschleunigung a = 3,0 m/s / 1,5 s = 2,0 m/s². Der Weg ist ½ · 2,0 m/s² · 4,5² s² = 20,25 m.",
+        "criteria": [
+          "Proportionalität zum Hochrechnen genutzt",
+          "Beschleunigung als Proportionalitätsfaktor bestimmt",
+          "Weg mit ½ · a · t² berechnet"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Versuch mit einer Kugel auf einer Rampe liefert die Zeiten 1,0 s, 2,0 s, 3,0 s und 4,0 s sowie die zugehörigen Wege 1,2 m, 4,8 m, 10,8 m und 19,2 m. Stelle fest, welche Abhängigkeit zwischen Weg und Zeit besteht, und gib den Proportionalitätsfaktor an. Prüfe deine Aussage mit einer transformierten Achse.",
+        "hints": [
+          "Berechne für jeden Messpunkt t² und vergleiche s mit t².",
+          "Die Steigung einer Geraden durch den Ursprung ist der Proportionalitätsfaktor."
+        ],
+        "model": "Die Werte t² sind 1, 4, 9 und 16 s². Trägt man s gegen t² auf, liegen die Punkte auf einer Geraden durch den Ursprung: 1,2 m / 1 s² = 1,2 m/s², 4,8 m / 4 s² = 1,2 m/s², 10,8 m / 9 s² = 1,2 m/s² und 19,2 m / 16 s² = 1,2 m/s². Der Proportionalitätsfaktor ist also 1,2 m/s², das heißt s = 1,2 m/s² · t² und damit a = 2 · 1,2 m/s² = 2,4 m/s². Gegen t aufgetragen läge der Weg dagegen nicht auf einer Geraden.",
+        "criteria": [
+          "Quadrierte Zeitachse gewählt",
+          "Proportionalitätsfaktor aus den Messwerten bestimmt",
+          "Aussage mit dem Vergleich zur nicht transformierten Achse begründet"
+        ]
+      }
+    },
+    "model": "proportional",
+    "calculation": "proportional"
+  }
+]
