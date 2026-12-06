@@ -3028,21 +3028,21 @@
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/mathematik-fos-11/#lesson=d7-kruemmung-wendepunkte",
           "question": "Was bedeutet f″(x) > 0?",
-          "concept": "Der Graph ist an dieser Stelle rechtsgekrümmt.",
+          "concept": "Der Graph ist an dieser Stelle linksgekrümmt.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Der Graph ist an dieser Stelle rechtsgekrümmt.",
-              "Der Graph ist an dieser Stelle linksgekrümmt."
+              "Der Graph ist an dieser Stelle linksgekrümmt.",
+              "Der Graph ist an dieser Stelle rechtsgekrümmt."
             ],
             "correct_index": 0
           },
-          "sample_solution": "f″ beschreibt, wie die Steigung wächst oder sinkt: bei f″ > 0 wächst sie, der Graph ist rechtsgekrümmt.",
+          "sample_solution": "f″ beschreibt, wie die Steigung wächst oder sinkt: bei f″ > 0 wächst sie, der Graph ist linksgekrümmt.",
           "choice_distractors": [
             {
-              "text": "Der Graph ist an dieser Stelle linksgekrümmt.",
-              "reason": "Linkskrümmung gilt für f″ < 0; bei f″ > 0 wächst die Steigung."
+              "text": "Der Graph ist an dieser Stelle rechtsgekrümmt.",
+              "reason": "Rechtskrümmung gilt für f″ < 0; bei f″ > 0 wächst die Steigung."
             },
             {
               "text": "Der Graph hat dort einen Wendepunkt.",
@@ -3090,15 +3090,15 @@
           "question": "Das Querprofil einer Straße ist y(x) = x³ − 3x (x in m, y in m über dem Talgrund). Bestimme die zweite Ableitung, den Wendepunkt und das Intervall der Linkskrümmung.",
           "concept": "Die zweite Ableitung zeigt Krümmung und Wendepunkt",
           "materiality": "material",
-          "sample_solution": "Ableiten: y′(x) = 3x² − 3 und y″(x) = 6x. y″ ist null bei x = 0 und wechselt dort das Vorzeichen von − zu +, also liegt dort der Wendepunkt W(0 | 0). Für x < 0 ist y″ < 0, dort ist die Straße linksgekrümmt; für x > 0 ist sie rechtsgekrümmt.",
+          "sample_solution": "Ableiten: y′(x) = 3x² − 3 und y″(x) = 6x. y″ ist null bei x = 0 und wechselt dort das Vorzeichen von − zu +, also liegt dort der Wendepunkt W(0 | 0). Für x < 0 ist y″ < 0, dort ist die Straße rechtsgekrümmt; für x > 0 ist y″ > 0, dort ist sie linksgekrümmt.",
           "choice_distractors": [
             {
-              "text": "y″(x) = 3x, Wendepunkt bei W(0 | 0), linksgekrümmt für x > 0",
-              "reason": "Die zweite Ableitung von x³ − 3x ist 6x; außerdem gilt f″ < 0 genau für x < 0."
+              "text": "y″(x) = 3x, Wendepunkt bei W(0 | 0), linksgekrümmt für x < 0",
+              "reason": "Die zweite Ableitung von x³ − 3x ist 6x; und für x < 0 ist y″ < 0, dort ist die Straße rechtsgekrümmt."
             },
             {
-              "text": "y″(x) = 6x, kein Wendepunkt, linksgekrümmt für x < 0",
-              "reason": "6x wechselt bei x = 0 das Vorzeichen, dort liegt also ein Wendepunkt."
+              "text": "y″(x) = 6x, kein Wendepunkt, rechtsgekrümmt für x > 0",
+              "reason": "6x wechselt bei x = 0 das Vorzeichen, dort liegt also ein Wendepunkt; und für x > 0 ist y″ > 0, die Straße ist dort linksgekrümmt."
             }
           ]
         }
@@ -5001,7 +5001,7 @@
               "reason": "Die Reihenfolge zählt: zu (2; 5) gehören auch (5; 2), zu (3; 4) auch (4; 3)."
             },
             {
-              "text": "21 Ergebnisse, weil die Reihenfolge der beiden Würfe nicht gezählt wird, und 6 mit der Summe 7.",
+              "text": "21 Ergebnisse, weil die Reihenfolge der beiden Würfe nicht gezählt wird, und 3 mit der Summe 7.",
               "reason": "Die Reihenfolge der Würfe gehört zum Ergebnis, sonst fehlen die 15 vertauschten Paare."
             }
           ]
@@ -5355,8 +5355,8 @@
               "reason": "Ohne Zurücklegen ist die zweite Ziehung aus nur noch 9 Kugeln möglich."
             },
             {
-              "text": "P(A) = 24 : 90 ≈ 0,267 (eine rote genügt).",
-              "reason": "Gesucht sind zwei rote Kugeln, nicht Paare mit mindestens einer roten Kugel."
+              "text": "P(A) = 24 : 90 ≈ 0,267 (erst rot, dann blau).",
+              "reason": "Das zählt die Paare rot–blau; gesucht sind zwei rote Kugeln, also 4 · 3 = 12."
             }
           ]
         }

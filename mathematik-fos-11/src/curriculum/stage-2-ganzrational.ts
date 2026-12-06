@@ -44,6 +44,12 @@ function zeroText(x: number, mult: number): string {
   return `${fmt(x)} (${multiplicityText(mult)})`;
 }
 
+/** A factor (x − r) with the value put in: `factorAt(-3, 4)` → "(4 + 3)". */
+function factorAt(r: number, x: number): string {
+  if (r === 0) return `(${fmt(x)})`;
+  return `(${fmt(x)} ${r < 0 ? "+" : "−"} ${fmt(Math.abs(r))})`;
+}
+
 /** The sign chart of a term with the given zeros as one line. */
 function signChart(zeros: Array<{ x: number; mult: number }>, a: number): string {
   const signs = signIntervals(zeros, a);
@@ -462,7 +468,7 @@ const g2: Lesson = {
             ],
             steps: [
               `Ausklammern: ${term} = x · (${polyTerm([coeff[1], coeff[2]])}) = 0`,
-              `Also x = 0 oder ${polyTerm([coeff[1], coeff[2]])}) = 0, das ergibt x = ${fmt(r)}.`,
+              `Also x = 0 oder ${polyTerm([coeff[1], coeff[2]])} = 0, das ergibt x = ${fmt(r)}.`,
               `<strong>x₁ = 0, x₂ = ${fmt(r)}</strong>`,
             ],
             meta: { a, r },
@@ -471,9 +477,15 @@ const g2: Lesson = {
         const r1 = rng.int(-3, 2);
         const r2 = r1 + rng.int(1, 4);
         const mult = rng.pick([2, 3]);
-        const term = `(x ${shifted(r1)})${mult === 2 ? "²" : "³"}(x ${shifted(r2)})`;
-        const beruehrt = mult === 2 ? r1 : r2;
-        const geschnitten = mult === 2 ? r2 : r1;
+        // Der Faktor zu x₁ wird potenziert: x₁ hat die Vielfachheit mult, x₂ ist einfach.
+        const term = `${shifted(r1)}${mult === 2 ? "²" : "³"}${shifted(r2)}`;
+        // Bei gerader Vielfachheit berührt der Graph die x-Achse, bei ungerader schneidet er sie.
+        const beruehrtOptionen = rng.shuffle(["x = " + fmt(r1), "x = " + fmt(r2), "nirgends"]);
+        const beruehrtIndex = beruehrtOptionen.indexOf(mult === 2 ? "x = " + fmt(r1) : "nirgends");
+        const schnittOptionen = rng.shuffle(["x = " + fmt(r1), "x = " + fmt(r2), "bei beiden Nullstellen"]);
+        const schnittIndex = schnittOptionen.indexOf(
+          mult === 2 ? "x = " + fmt(r2) : "bei beiden Nullstellen",
+        );
         return {
           prompt:
             "Ein Messgerät liefert die ganzrationale Funktion f mit dem Term f(x) = " +
@@ -481,16 +493,22 @@ const g2: Lesson = {
             ". Bestimme die Nullstellen mit ihrer Vielfachheit und gib an, wo der Graph die x-Achse berührt und wo er sie schneidet.",
           given: [`f(x) = ${term}`],
           fields: [
-            numberField("Nullstelle mit Vielfachheit =", beruehrt, "", 2),
-            numberField("einfache Nullstelle =", geschnitten, "", 2),
-            choiceField("Der Graph berührt die x-Achse bei", ["x = " + fmt(r1), "x = " + fmt(r2)], mult === 2 ? 0 : 1),
-            choiceField("Der Graph schneidet die x-Achse bei", ["x = " + fmt(r1), "x = " + fmt(r2)], mult === 2 ? 1 : 0),
+            numberField(`Nullstelle mit Vielfachheit ${mult} =`, r1, "", 2),
+            numberField("einfache Nullstelle =", r2, "", 2),
+            choiceField("Der Graph berührt die x-Achse bei", beruehrtOptionen, beruehrtIndex),
+            choiceField("Der Graph schneidet die x-Achse bei", schnittOptionen, schnittIndex),
           ],
           steps: [
             `Der Faktor ${shifted(r1)} steht ${mult === 2 ? "zweimal" : "dreimal"}, der Faktor ${shifted(r2)} nur einmal.`,
-            `Also ist x = ${fmt(beruehrt)} eine ${mult === 2 ? "doppelte" : "dreifache"} Nullstelle, x = ${fmt(geschnitten)} eine einfache.`,
-            `Bei gerader Vielfachheit berührt der Graph die x-Achse, bei ungerader schneidet er sie.`,
-            `<strong>Berührung bei x = ${fmt(beruehrt)}, Schnitt bei x = ${fmt(geschnitten)}</strong>`,
+            `Also ist x = ${fmt(r1)} eine ${mult === 2 ? "doppelte" : "dreifache"} Nullstelle, x = ${fmt(r2)} eine einfache.`,
+            mult === 2
+              ? "Bei gerader Vielfachheit berührt der Graph die x-Achse, bei ungerader schneidet er sie."
+              : "Die Vielfachheit 3 ist ungerade: Der Graph schneidet die x-Achse in beiden Nullstellen und berührt sie nirgends.",
+            `<strong>${
+              mult === 2
+                ? `Berührung bei x = ${fmt(r1)}, Schnitt bei x = ${fmt(r2)}`
+                : `Schnitt bei x = ${fmt(r1)} und x = ${fmt(r2)}, keine Berührung`
+            }</strong>`,
           ],
           meta: { r1, r2, mult },
         };
@@ -502,12 +520,12 @@ const g2: Lesson = {
         if (level === 1) {
           const loch = rng.int(1, 4);
           const other = -(loch + rng.int(1, 3));
-          const term = `(x − ${fmt(loch)})(x ${shifted(other)})`;
+          const term = `(x − ${fmt(loch)})${shifted(other)}`;
           return {
             prompt:
               "Die Funktion f mit dem Term f(x) = " +
               term +
-              " ist nur auf 𝔻 = ℝ \ {" +
+              " ist nur auf 𝔻 = ℝ \\ {" +
               fmt(loch) +
               "} erklärt. Bestimme die Nullstellen von f und gib an, wie viele es sind.",
             given: [`f(x) = ${term}`, `𝔻 = ℝ \\ {${fmt(loch)}}`],
@@ -531,7 +549,7 @@ const g2: Lesson = {
         const t = rng.int(1, 4);
         const s = -(t + rng.int(1, 4));
         const end = t + rng.int(2, 6);
-        const term = `(t − ${fmt(t)})²(t ${shifted(s)})`;
+        const term = `(t − ${fmt(t)})²${shifted(s, 2, "t")}`;
         return {
           prompt:
             "Bei einer Anlage wird die Menge m(t) = " +
@@ -723,7 +741,7 @@ const g3: Lesson = {
               numberField("c =", coeffs[0], "", 2),
             ],
             steps: [
-              `(x ${shifted(x1)})(x ${shifted(x2)}) = x² ${x1 + x2 > 0 ? "− " + fmt(x1 + x2) : "+ " + fmt(-(x1 + x2))}x ${x1 * x2 >= 0 ? "+ " + fmt(x1 * x2) : "− " + fmt(-(x1 * x2))}`,
+              `${shifted(x1)}${shifted(x2)} = x² ${x1 + x2 > 0 ? "− " + fmt(x1 + x2) : "+ " + fmt(-(x1 + x2))}x ${x1 * x2 >= 0 ? "+ " + fmt(x1 * x2) : "− " + fmt(-(x1 * x2))}`,
               `Mit dem Vorfaktor ${fmt(a)} wird jedes Glied multipliziert.`,
               `<strong>a = ${fmt(coeffs[2])}, b = ${fmt(coeffs[1])}, c = ${fmt(coeffs[0])}</strong>`,
             ],
@@ -793,7 +811,7 @@ const g3: Lesson = {
         const yp = a * (xp - x1) * (xp - x2);
         const b = -a * (x1 + x2);
         const c = a * x1 * x2;
-        const factored = `a(x ${shifted(x1)})(x ${shifted(x2)})`;
+        const factored = `a${shifted(x1)}${shifted(x2)}`;
         if (level === 1) {
           return {
             prompt:
@@ -814,7 +832,7 @@ const g3: Lesson = {
               }),
             ],
             steps: [
-              `Einsetzen: ${fmt(yp)} = a · (${fmt(xp)} ${shifted(x1)}) · (${fmt(xp)} ${shifted(x2)}) = a · ${fmt((xp - x1) * (xp - x2))}.`,
+              `Einsetzen: ${fmt(yp)} = a · ${factorAt(x1, xp)} · ${factorAt(x2, xp)} = a · ${fmt((xp - x1) * (xp - x2))}.`,
               `Also a = ${fmt(yp)} : ${fmt((xp - x1) * (xp - x2))} = ${fmt(a)}.`,
               `<strong>a = ${fmt(a)}, also f(x) = ${factoredTerm(a, [{ r: x1, mult: 1 }, { r: x2, mult: 1 }])}</strong>`,
             ],
@@ -837,7 +855,7 @@ const g3: Lesson = {
           ],
           steps: [
             `Einsetzen: ${fmt(yp)} = a · ${fmt((xp - x1) * (xp - x2))}, also a = ${fmt(a)}.`,
-            `Ausmultiplizieren: a(x ${shifted(x1)})(x ${shifted(x2)}) = ${fmt(a)}x² ${b >= 0 ? "+ " + fmt(b) : "− " + fmt(-b)}x ${c >= 0 ? "+ " + fmt(c) : "− " + fmt(-c)}.`,
+            `Ausmultiplizieren: a${shifted(x1)}${shifted(x2)} = ${fmt(a)}x² ${b >= 0 ? "+ " + fmt(b) : "− " + fmt(-b)}x ${c >= 0 ? "+ " + fmt(c) : "− " + fmt(-c)}.`,
             `<strong>a = ${fmt(a)}, Absolutglied = ${fmt(c)}</strong>`,
           ],
           meta: { x1, x2, xp, yp, a, b, c },
@@ -1511,7 +1529,7 @@ const g6: Lesson = {
               ". Gib an, wie der Graph für x → +∞ läuft, und wähle das Vorzeichen des Leitkoeffizienten.",
             given: [`Grad ${fmt(degree)}`, `Leitkoeffizient ${fmt(leading)}`],
             formulaHint:
-              "Bei ungeradem Grad läuft der Graph rechts nach oben (aₙ > 0) oder nach unten (aₙ < 0). Bei geradem Grad gehen beide Enden gleich.",
+              "Bei ungeradem Grad läuft der Graph rechts nach oben (aₙ &gt; 0) oder nach unten (aₙ &lt; 0). Bei geradem Grad gehen beide Enden gleich.",
             fields: [
               choiceField("Vorzeichen des Leitkoeffizienten", options, leading > 0 ? 0 : 1),
               choiceField(
@@ -1752,7 +1770,7 @@ const g7: Lesson = {
         if (level === 1) {
           const r1 = rng.int(-4, 0);
           const r2 = r1 + rng.int(2, 5);
-          const term = `(x ${shifted(r1)})(x ${shifted(r2)})`;
+          const term = `${shifted(r1)}${shifted(r2)}`;
           return {
             prompt:
               "Der Term f(x) = " +
@@ -1774,28 +1792,28 @@ const g7: Lesson = {
             meta: { r1, r2 },
           };
         }
+        // Die Nullstelle r₁ liegt vor x = 0 und damit außerhalb von 𝔻 = [0; +∞).
         const r1 = rng.int(-4, -1);
-        const r2 = rng.int(1, 2);
+        const r2 = rng.int(1, 3);
         const r3 = r2 + rng.int(2, 4);
-        const term = `(x ${shifted(r1)})(x ${shifted(r2)})(x ${shifted(r3)})`;
+        const term = `${shifted(r1)}${shifted(r2)}${shifted(r3)}`;
         return {
           prompt:
             "Ein Bauteil wird überwacht; die Ausschussquote q(x) = " +
             term +
-            " gilt für x ≥ 0. Für welche x ist die Quote höchstens 0? Gib die Randwerte der Lösungsmenge an.",
-          given: [`q(x) = ${term}`, "x ≥ 0"],
-          anyOrder: [0, 1, 2],
+            " gilt nur für x ≥ 0. Für welche x ist die Quote höchstens 0? Gib die Randwerte der Lösungsmenge an und sage, wie viele Intervalle dazugehören.",
+          given: [`q(x) = ${term}`, "𝔻 = [0; +∞)"],
+          anyOrder: [0, 1],
           fields: [
-            numberField("Randwert =", r1, "", 2),
             numberField("Randwert =", r2, "", 2),
             numberField("Randwert =", r3, "", 2),
-            choiceField("Anzahl der Intervalle", ["eines", "zwei", "drei"], 1),
+            choiceField("Anzahl der Intervalle", ["eines", "zwei", "drei"], 0),
           ],
           steps: [
             `Die Nullstellen sind x = ${fmt(r1)}, x = ${fmt(r2)} und x = ${fmt(r3)}; alle drei sind einfach.`,
-            `An jeder Nullstelle wechselt das Vorzeichen, also ist q(x) abwechselnd negativ und positiv.`,
-            `q(x) ≤ 0 gilt für x ≤ ${fmt(r1)} und für ${fmt(r2)} ≤ x ≤ ${fmt(r3)}; ab x = ${fmt(r3)} ist der Wert wieder positiv.`,
-            `<strong>L = (−∞; ${fmt(r1)}] ∪ [${fmt(r2)}; ${fmt(r3)}]: zwei Intervalle</strong>`,
+            "An jeder Nullstelle wechselt das Vorzeichen, also ist q(x) abwechselnd negativ und positiv.",
+            `Für x ≥ 0 zählt nur der Teil der Lösungsmenge, der in 𝔻 liegt: q(x) ≤ 0 gilt für ${fmt(r2)} ≤ x ≤ ${fmt(r3)}; der Teil x ≤ ${fmt(r1)} liegt vor x = 0.`,
+            `<strong>L = [${fmt(r2)}; ${fmt(r3)}], also ein Intervall</strong>`,
           ],
           meta: { r1, r2, r3 },
         };

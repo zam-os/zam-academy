@@ -448,7 +448,7 @@ function signChartRender(values: LabValues): string {
   const intervals: string[] = [];
   const signs: string[] = [];
   if (roots.length === 2) {
-    intervals.push("x &lt; x₁", "x₁", "x₁ &lt; x &lt; x₂", "x₂", "x &gt; x₂");
+    intervals.push("x < x₁", "x₁", "x₁ < x < x₂", "x₂", "x > x₂");
     signs.push(
       signOf(-Math.sign(a)),
       "0",
@@ -457,7 +457,7 @@ function signChartRender(values: LabValues): string {
       signOf(-Math.sign(a)),
     );
   } else if (roots.length === 1) {
-    intervals.push("x &lt; x₀", "x₀", "x &gt; x₀");
+    intervals.push("x < x₀", "x₀", "x > x₀");
     signs.push(signOf(-Math.sign(a)), "0", signOf(Math.sign(a)));
   } else {
     intervals.push("ganzes 𝔻");
@@ -472,7 +472,7 @@ function signChartRender(values: LabValues): string {
     out += text(left + colW / 2, top + 37, signs[index], `lab-text lab-text-${signs[index] === "+" ? "ok" : signs[index] === "0" ? "muted" : "bad"}`, "middle");
   });
   const lines: Line[] = [
-    [`Ungleichung: ${["f(x) &gt; 0", "f(x) ≥ 0", "f(x) &lt; 0", "f(x) ≤ 0"][ungleichung] ?? "f(x) > 0"}`, "lab-text lab-text-big"],
+    [`Ungleichung: ${["f(x) > 0", "f(x) ≥ 0", "f(x) < 0", "f(x) ≤ 0"][ungleichung] ?? "f(x) > 0"}`, "lab-text lab-text-big"],
     [roots.length ? roots.map((x) => `x = ${fmt(x, 2)}`).join(", ") : "keine Nullstelle", "lab-text lab-text-muted"],
     [loesungsmenge(a, xs, ys, ungleichung), "lab-text lab-text-ok"],
   ];

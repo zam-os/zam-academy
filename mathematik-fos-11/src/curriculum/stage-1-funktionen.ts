@@ -50,6 +50,14 @@ function linearAt(m: number, t: number, x: number): string {
   return parts.join(" ");
 }
 
+/**
+ * Die spitzen Klammern eines Textes als HTML-Entities: main.ts escapt die
+ * Auswahloptionen der Aufgaben, die Lösungsschritte sind rohes HTML.
+ */
+function alsEntities(text: string): string {
+  return text.replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
 // ─── f1: Der Funktionsbegriff ───────────────────────────────────────────────
 
 const f1: Lesson = {
@@ -546,7 +554,7 @@ const f2: Lesson = {
           ],
           steps: [
             `Senkrecht: m₂ = −1 : ${fmt(m1, 2)} = ${fmt(m2, 2)}.`,
-            `Nullstelle von g₂: x₀ = −${fmt(Math.abs(t2), 0)} : ${fmt(m2, 2)} = ${fmt(nullstelle, 2)}.`,
+            `Nullstelle von g₂: x₀ = −t₂ : m₂ = ${fmt(-t2, 0)} : ${fmt(m2, 2)} = ${fmt(nullstelle, 2)}.`,
             `<strong>m₂ = ${fmt(m2, 2)}, t₂ = ${fmt(t2, 0)}, x₀ = ${fmt(nullstelle, 2)}</strong>`,
           ],
           meta: { m1, m2, t2 },
@@ -584,7 +592,7 @@ const f3: Lesson = {
     <p>In der <strong>Scheitelpunktsform y = a(x − x<sub>S</sub>)² + y<sub>S</sub></strong> liest du die Parameter direkt ab:</p>
     <ul>
       <li><strong>x<sub>S</sub> und y<sub>S</sub>:</strong> Der Scheitelpunkt ist S(x<sub>S</sub> | y<sub>S</sub>), die Symmetrieachse die Gerade x = x<sub>S</sub>. Die Parabel ist um x<sub>S</sub> nach rechts und um y<sub>S</sub> nach oben verschoben. Achtung: (x + 2)² = (x − (−2))², also ist x<sub>S</sub> = −2.</li>
-      <li><strong>a:</strong> a &gt; 0 heißt nach oben geöffnet, a &lt; 0 nach unten (an der x-Achse gespiegelt). |a| &gt; 1 heißt gestreckt (schnaler als die Normalparabel), |a| &lt; 1 gestaucht (breiter), |a| = 1 so weit wie die Normalparabel. Vom Scheitel aus geht es 1 nach rechts und a nach oben.</li>
+      <li><strong>a:</strong> a &gt; 0 heißt nach oben geöffnet, a &lt; 0 nach unten (an der x-Achse gespiegelt). |a| &gt; 1 heißt gestreckt (schmaler als die Normalparabel), |a| &lt; 1 gestaucht (breiter), |a| = 1 so weit wie die Normalparabel. Vom Scheitel aus geht es 1 nach rechts und a nach oben.</li>
     </ul>
     <p>In der <strong>allgemeinen Form y = ax² + bx + c</strong> bedeutet a dasselbe. <strong>c</strong> ist der y-Achsenabschnitt: Für x = 0 bleibt y = c, die Parabel schneidet die y-Achse in (0 | c). b allein hat keine einfache Bedeutung, zusammen mit a legt b aber den Scheitelpunkt fest: x<sub>S</sub> = −b : (2a).</p>
     <p>Die <strong>quadratische Ergänzung</strong> führt von der allgemeinen Form zur Scheitelpunktsform: klammere a aus, ergänze das Quadrat der halben Zahl vor x, wende die binomische Formel an und löse die Klammer auf.</p>
@@ -842,7 +850,7 @@ const f4: Lesson = {
     {
       name: "Diskriminante",
       html: "D = b² − 4ac",
-      quantities: "D &gt; 0: zwei Nullstellen, D = 0: eine, D &lt; 0: keine",
+      quantities: "D > 0: zwei Nullstellen, D = 0: eine, D < 0: keine",
     },
     {
       name: "Nullstelle einer linearen Funktion",
@@ -1042,7 +1050,7 @@ const f4: Lesson = {
 // ─── f5: Vorzeichenverhalten ────────────────────────────────────────────────
 
 /** Die Ungleichungen des Lernbereichs in der Reihenfolge der Auswahlfelder. */
-const UNGLEICHUNGEN = ["f(x) &gt; 0", "f(x) ≥ 0", "f(x) &lt; 0", "f(x) ≤ 0"];
+const UNGLEICHUNGEN = ["f(x) > 0", "f(x) ≥ 0", "f(x) < 0", "f(x) ≤ 0"];
 
 const f5: Lesson = {
   id: "f5-vorzeichen",
@@ -1070,7 +1078,7 @@ const f5: Lesson = {
     {
       name: "Vorzeichenregel",
       html: "a &gt; 0: außerhalb der Nullstellen positiv, zwischen ihnen negativ",
-      quantities: "bei a &lt; 0 ist es umgekehrt",
+      quantities: "bei a < 0 ist es umgekehrt",
     },
     {
       name: "Vorzeichenwechsel",
@@ -1168,7 +1176,7 @@ const f5: Lesson = {
       {
         id: "unten",
         text:
-          "Die Parabel ist nach unten geöffnet und schneidet die x-Achse zweimal: f(x) &gt; 0 gilt dann nur zwischen den Nullstellen.",
+          "Die Parabel ist nach unten geöffnet und schneidet die x-Achse zweimal: f(x) > 0 gilt dann nur zwischen den Nullstellen.",
         check: (v) => v.a < 0 && v.ys > 0,
       },
     ],
@@ -1180,11 +1188,11 @@ const f5: Lesson = {
         const r1 = rng.int(-5, 1);
         const r2 = r1 + rng.int(2, 5);
         if (level === 1) {
-          const richtig = `x &lt; ${fmt(r1, 0)} oder x &gt; ${fmt(r2, 0)}`;
+          const richtig = `x < ${fmt(r1, 0)} oder x > ${fmt(r2, 0)}`;
           const falsch = [
             `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
             `x ≤ ${fmt(r1, 0)} oder x ≥ ${fmt(r2, 0)}`,
-            `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}`,
+            `${fmt(r1, 0)} < x < ${fmt(r2, 0)}`,
           ];
           const alle = rng.shuffle([richtig, ...falsch]);
           const index = alle.indexOf(richtig);
@@ -1210,12 +1218,21 @@ const f5: Lesson = {
         const a = rng.pick([-1, 1, 2, -2]);
         const b = -a * (r1 + r2);
         const c = a * r1 * r2;
-        const richtig = a > 0 ? `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}` : `x &lt; ${fmt(r1, 0)} oder x &gt; ${fmt(r2, 0)}`;
-        const falsch = [
-          `x &lt; ${fmt(r1, 0)} oder x &gt; ${fmt(r2, 0)}`,
-          `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}`,
-          `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
-        ];
+        const richtig = a > 0 ? `${fmt(r1, 0)} < x < ${fmt(r2, 0)}` : `x < ${fmt(r1, 0)} oder x > ${fmt(r2, 0)}`;
+        // Die falschen Antworten nennen das andere Vorzeichen, sonst stünde die
+        // richtige Antwort zweimal unter den Auswahlfeldern.
+        const falsch =
+          a > 0
+            ? [
+                `x < ${fmt(r1, 0)} oder x > ${fmt(r2, 0)}`,
+                `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
+                `x ≤ ${fmt(r1, 0)} oder x ≥ ${fmt(r2, 0)}`,
+              ]
+            : [
+                `${fmt(r1, 0)} < x < ${fmt(r2, 0)}`,
+                `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
+                `x ≤ ${fmt(r1, 0)} oder x ≥ ${fmt(r2, 0)}`,
+              ];
         const alle = rng.shuffle([richtig, ...falsch]);
         const index = alle.indexOf(richtig);
         return {
@@ -1232,7 +1249,7 @@ const f5: Lesson = {
           steps: [
             `Ausgeklammert: f(x) = ${factorForm(a, r1, r2)}.`,
             `a = ${fmt(a)} ist ${a > 0 ? "positiv" : "negativ"}, also ist der Graph ${a > 0 ? "zwischen" : "außerhalb"} der Nullstellen negativ.`,
-            `<strong>L = {x | ${richtig.replace(/&lt;/g, "<").replace(/&gt;/g, ">")}}; x₁ = ${fmt(r1, 0)}, x₂ = ${fmt(r2, 0)}</strong>`,
+            `<strong>L = {x | ${alsEntities(richtig)}}; x₁ = ${fmt(r1, 0)}, x₂ = ${fmt(r2, 0)}</strong>`,
           ],
           meta: { a, b, c, r1, r2 },
         };
@@ -1249,9 +1266,9 @@ const f5: Lesson = {
           const ys = -a * ((r2 - r1) / 2) ** 2;
           const b = -2 * a * xs;
           const c = a * xs * xs + ys;
-          const zwischen = `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}`;
+          const zwischen = `${fmt(r1, 0)} < x < ${fmt(r2, 0)}`;
           const falsch = [
-            `x &lt; ${fmt(r1, 0)} oder x &gt; ${fmt(r2, 0)}`,
+            `x < ${fmt(r1, 0)} oder x > ${fmt(r2, 0)}`,
             `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
             `x ≤ ${fmt(r1, 0)} oder x ≥ ${fmt(r2, 0)}`,
           ];
@@ -1271,7 +1288,7 @@ const f5: Lesson = {
             steps: [
               `Ausgeklammert: f(x) = ${factorForm(a, r1, r2)}.`,
               `a = ${fmt(a)}: ${a > 0 ? "zwischen den Nullstellen ist f negativ" : "außerhalb der Nullstellen ist f negativ"}.`,
-              `<strong>x₁ = ${fmt(r1, 0)}, x₂ = ${fmt(r2, 0)}; f(x) &lt; 0 gilt für ${zwischen.replace(/&lt;/g, "<")}</strong>`,
+              `<strong>x₁ = ${fmt(r1, 0)}, x₂ = ${fmt(r2, 0)}; f(x) &lt; 0 gilt für ${alsEntities(zwischen)}</strong>`,
             ],
             meta: { a, b, c, r1, r2 },
           };
@@ -1284,9 +1301,9 @@ const f5: Lesson = {
         const r2 = xs + k;
         const b = -2 * a * xs;
         const c = a * xs * xs + ys;
-        const zwischen = `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}`;
+        const zwischen = `${fmt(r1, 0)} < x < ${fmt(r2, 0)}`;
         const falsch = [
-          `x &lt; ${fmt(r1, 0)} oder x &gt; ${fmt(r2, 0)}`,
+          `x < ${fmt(r1, 0)} oder x > ${fmt(r2, 0)}`,
           `${fmt(r1, 0)} ≤ x ≤ ${fmt(r2, 0)}`,
           `x ≤ ${fmt(r1, 0)} oder x ≥ ${fmt(r2, 0)}`,
         ];
@@ -1305,7 +1322,7 @@ const f5: Lesson = {
           steps: [
             `Ausgeklammert: f(x) = ${factorForm(a, r1, r2)}.`,
             `Zwei einfache Nullstellen: der Graph wechselt zweimal das Vorzeichen. Der Scheitelpunkt ist der höchste Punkt, seine Höhe ist ${fmt(ys)}.`,
-            `<strong>Zweimal Wechsel, Scheitelhöhe ${fmt(ys)}, f(x) &gt; 0 gilt für ${zwischen.replace(/&lt;/g, "<")}</strong>`,
+            `<strong>Zweimal Wechsel, Scheitelhöhe ${fmt(ys)}, f(x) &gt; 0 gilt für ${alsEntities(zwischen)}</strong>`,
           ],
           meta: { a, b, c, r1, r2, ys },
         };
@@ -2008,9 +2025,9 @@ const f8: Lesson = {
         const p = r1 + r2 + k;
         const q = r1 * r2;
         const intervalle = [
-          `x &lt; ${fmt(r1, 0)}`,
-          `${fmt(r1, 0)} &lt; x &lt; ${fmt(r2, 0)}`,
-          `x &gt; ${fmt(r2, 0)}`,
+          `x < ${fmt(r1, 0)}`,
+          `${fmt(r1, 0)} < x < ${fmt(r2, 0)}`,
+          `x > ${fmt(r2, 0)}`,
         ];
         return {
           prompt: `Der Erlös einer Ware folgt E(x) = −x² + ${fmt(p, 0)}x − ${fmt(q, 0)} Euro, die Kosten sind K(x) = ${fmt(k, 0)}x Euro. Für wie viele Stück ist der Erlös größer als die Kosten, und für welche x gilt das?`,

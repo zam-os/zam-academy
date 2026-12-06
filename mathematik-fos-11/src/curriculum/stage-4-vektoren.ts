@@ -1529,7 +1529,8 @@ const gleichungssysteme: Lesson = {
             ],
             [v.c1, v.c2],
           ).stufenform;
-          return `${rowText(rows[0][0], rows[0][1], rows[0][2])} &nbsp; | &nbsp; ${rowText(rows[1][0], rows[1][1], rows[1][2])}`;
+          // main.ts escapes a readout, so the gap needs a real no-break space.
+          return `${rowText(rows[0][0], rows[0][1], rows[0][2])} \u00a0|\u00a0 ${rowText(rows[1][0], rows[1][1], rows[1][2])}`;
         },
       },
       {
@@ -1701,7 +1702,9 @@ const gleichungssysteme: Lesson = {
           const b1 = rng.int(1, 3);
           const c1 = rng.int(1, 6);
           const a2 = fall === 0 ? rng.int(1, 3) : 2 * a1;
-          const b2 = fall === 0 ? rng.int(1, 3) : 2 * b1;
+          let b2 = fall === 0 ? rng.int(1, 3) : 2 * b1;
+          // "Genau eine Lösung" gibt es nur bei linear unabhängigen Zeilen: a₁b₂ − a₂b₁ ≠ 0.
+          if (fall === 0 && a1 * b2 - a2 * b1 === 0) b2 = b2 + 1;
           const c2 = fall === 0 ? rng.int(1, 8) : fall === 1 ? 2 * c1 : 2 * c1 + 1;
           const optionen = ["genau eine Lösung", "unendlich viele Lösungen", "keine Lösung"];
           return {

@@ -683,7 +683,7 @@ function curvatureView(v: LabValues): string {
     [model.text, "lab-text lab-text-big"],
     [`f′(${fmt(v.x0)}) = ${fmt(slope)}`, "lab-text"],
     [`f″(${fmt(v.x0)}) = ${fmt(second)}`, "lab-text lab-text-ok"],
-    [second < 0 ? "Linkskrümmung" : second > 0 ? "Rechtskrümmung" : "f″ = 0: Krümmung wechselt", "lab-text"],
+    [second < 0 ? "Rechtskrümmung" : second > 0 ? "Linkskrümmung" : "f″ = 0: Krümmung wechselt", "lab-text"],
     [`Wendepunkte: ${inflectionText(inflection)}`, "lab-text-small"],
   ];
   out += placeInfo(plot, lines, [p], [model.f]);

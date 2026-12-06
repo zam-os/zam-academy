@@ -23,6 +23,17 @@ import { GOAL_WITNESSES } from "./witnesses";
 const PLAIN_SET =
   /(?<![\w$.])[DW] = (?:ℝ|\\?\{)|(?:\bin|∉|\bzu) [DW](?![\w(₁₂ₙ'′])|menge [DW]\b|(?<![\w$.])[DW] und [DW]\b|(?<![\w$.])[DW]\(f|(?<![\w$.])D: 0 </;
 
+/**
+ * main.ts escapes some fields (`esc()`) and writes others with `textContent`:
+ * an HTML entity in them reaches the learner as literal "&gt;". Only the raw
+ * HTML fields (explanationHtml, formula.html, prompt, given, formulaHint, steps
+ * and the labels of answer fields) may carry entities.
+ */
+export const ESCAPED_ENTITY = /&(?:gt|lt|amp|quot|nbsp|#\d+|#x[0-9a-f]+);/i;
+
+/** A factor in brackets twice, as in "(x (x + 2))": shifted() already returns its brackets. */
+const DOUBLE_FACTOR = /\(\s*[a-zA-Z]\s+\(\s*x\s*[+\-−]/;
+
 export const plain = (html: string) => html.replace(/<[^>]+>/g, " ");
 
 /**
@@ -84,6 +95,8 @@ export function checkLab(
       } else {
         expect(value.length, `${lesson.id}.${readout.key} at ${JSON.stringify(setting)}`).toBeGreaterThan(0);
         expect(value, `${lesson.id}.${readout.key} writes a set as D or W`).not.toMatch(PLAIN_SET);
+        // main.ts escapes a readout value as well: an entity would show as "&gt;".
+        expect(value, `${lesson.id}.${readout.key} at ${JSON.stringify(setting)} carries an entity that main.ts escapes again`).not.toMatch(ESCAPED_ENTITY);
       }
     }
     const svg = view.render(setting, readouts);
@@ -92,6 +105,10 @@ export function checkLab(
     expect(svg, `${lesson.id} draws NaN at ${JSON.stringify(setting)}`).not.toContain("NaN");
     expect(svg, `${lesson.id} draws undefined`).not.toContain("undefined");
     expect(svg, `${lesson.id} draws Infinity`).not.toContain("Infinity");
+    // svg.ts escapes every text it draws: an entity in a view's string shows as "&lt;".
+    expect(svg, `${lesson.id} escapes an entity twice at ${JSON.stringify(setting)}`).not.toMatch(
+      /&amp;(?:gt|lt|amp|quot|nbsp|#\d+|#x[0-9a-f]+);/i,
+    );
     expect(plain(svg), `${lesson.id} writes a set as D or W`).not.toMatch(PLAIN_SET);
   }
 
@@ -167,6 +184,16 @@ export function checkTasks(lesson: Lesson): void {
       expect(html, where).not.toMatch(/NaN|undefined|Infinity|\+ −|− −|\+ -/);
       const shown = [html, ...task.fields.flatMap((field) => [field.label, ...(field.kind === "choice" ? field.options : (field.slips ?? []).map((slip) => slip.hint))])];
       for (const part of shown) expect(plain(part), `${where}: a set written as D or W`).not.toMatch(PLAIN_SET);
+      for (const part of shown) expect(part, `${where}: a factor in brackets twice`).not.toMatch(DOUBLE_FACTOR);
+      // Options, units and slip hints are escaped; an entity in them would show as "&gt;".
+      const escaped = task.fields.flatMap((field) => [
+        field.kind === "number" ? field.unit : "",
+        ...(field.kind === "choice" ? field.options : (field.slips ?? []).map((slip) => slip.hint)),
+      ]);
+      for (const part of escaped) expect(part, `${where}: HTML entity in an escaped field`).not.toMatch(ESCAPED_ENTITY);
+      // prompt, given, formulaHint, steps and the field labels are raw HTML: a "<" that opens no tag is a slip.
+      const rawHtml = [task.prompt, ...task.given, ...task.steps, task.formulaHint ?? "", ...task.fields.map((field) => field.label)];
+      for (const part of rawHtml) expect(part, `${where}: a raw "<" in an HTML field`).not.toMatch(/<(?![a-zA-Z/!])/);
       // Negative numbers carry a real minus sign (−), as fmt() writes them.
       expect(html.replace(/<[^>]+>/g, " "), `${where}: hyphen as minus`).not.toMatch(/(^|[\s(=:|,{±])-\d/);
       for (const field of task.fields) {
@@ -232,5 +259,41 @@ export function checkWriting(lesson: Lesson): void {
     // Decimal comma: a decimal point between digits is a slip (labels such as
     // "3.1" are the lesson's step number and never appear in these texts).
     expect(plain(text), `${lesson.id}: decimal point`).not.toMatch(/\d\.\d/);
+  }
+
+  // The fields main.ts escapes or writes with textContent.
+  const escaped: Array<[string, string]> = [
+    ["title", lesson.title],
+    ["subtitle", lesson.subtitle],
+    ["lehrplan", lesson.lehrplan],
+    ["whyItMatters", lesson.whyItMatters],
+    ["celebrationMessage", lesson.celebrationMessage],
+    ["quiz.question", lesson.quiz.question],
+    ...lesson.quiz.options.map((option, i) => [`quiz.options[${i}]`, option] as [string, string]),
+    ["quiz.explanation", lesson.quiz.explanation],
+    ...lesson.formulas.flatMap(
+      (formula, i) =>
+        [
+          [`formulas[${i}].name`, formula.name],
+          [`formulas[${i}].quantities`, formula.quantities ?? ""],
+        ] as Array<[string, string]>,
+    ),
+    ["lab.title", lesson.lab.title],
+    ["lab.intro", lesson.lab.intro],
+    ...lesson.lab.params.flatMap(
+      (param, i) =>
+        [
+          [`lab.params[${i}].label`, (param as { label?: string }).label ?? ""],
+          ...(param.type === "choice"
+            ? param.options.map((option, k) => [`lab.params[${i}].options[${k}].label`, option.label] as [string, string])
+            : []),
+        ] as Array<[string, string]>,
+    ),
+    ...lesson.lab.readouts.map((readout, i) => [`lab.readouts[${i}].label`, readout.label] as [string, string]),
+    ...lesson.lab.goals.map((goal, i) => [`lab.goals[${i}].text`, goal.text] as [string, string]),
+    ...(lesson.lab.actions ?? []).map((action, i) => [`lab.actions[${i}].label`, action.label] as [string, string]),
+  ];
+  for (const [where, text] of escaped) {
+    expect(text, `${lesson.id}: ${where} carries an entity that main.ts escapes again`).not.toMatch(ESCAPED_ENTITY);
   }
 }

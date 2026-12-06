@@ -38,7 +38,7 @@ export const GOAL_WITNESSES_STAGE_3: Record<string, Record<string, LabValues>> =
   },
   "d7-kruemmung-wendepunkte": {
     wendepunkt: { fkt: 0, x0: 0 },
-    linkskurve: { fkt: 0, x0: -1 },
+    linkskurve: { fkt: 0, x0: 2 },
     "kein-wendepunkt": { fkt: 1, x0: 1 },
   },
   "d8-kurvendiskussion": {

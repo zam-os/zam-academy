@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { LabView } from "../src/lab/svg";
 import type { LabValues, Stage, Track } from "../src/model/types";
-import { checkLab, checkTasks, checkWriting } from "./contract";
+import { ESCAPED_ENTITY, checkLab, checkTasks, checkWriting } from "./contract";
 
 /** One lesson of a stage, as the package contract fixes it. */
 export interface ContractLesson {
@@ -32,6 +32,10 @@ export function checkStage({ stage, views, witnesses, lessons, lb }: StageContra
   describe(`Etappe ${stage.stageNumber}: ${stage.title}`, () => {
     it("folgt dem Lektionsvertrag des Pakets", () => {
       expect(stage.lessons.map((lesson) => lesson.id)).toEqual(lessons.map((lesson) => lesson.id));
+      // main.ts escapes these four texts of a stage as well.
+      for (const text of [stage.title, stage.subtitle, stage.lehrplanLabel, stage.badgeTitle]) {
+        expect(text, `${stage.id}: HTML entity in an escaped field`).not.toMatch(ESCAPED_ENTITY);
+      }
       expect(Object.keys(views).sort()).toEqual(lessons.map((lesson) => lesson.kind).sort());
       stage.lessons.forEach((lesson, index) => {
         const contract = lessons[index];

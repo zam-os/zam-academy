@@ -230,7 +230,17 @@ const skalarprodukt: Lesson = {
           fields: [
             numberField("W =", w, "J", 0, {
               slips: [
-                { value: -w, hint: "Das Vorzeichen: Die Kraft wirkt der Bewegung entgegen, die Arbeit ist negativ." },
+                ...(w === 0
+                  ? []
+                  : [
+                      {
+                        value: -w,
+                        hint:
+                          w > 0
+                            ? "Das Vorzeichen: Die Arbeit ist positiv, weil die Kraft in Bewegungsrichtung wirkt. Bei −W würde die Kraft bremsen."
+                            : "Das Vorzeichen: Die Arbeit ist negativ, weil die Kraft der Bewegung entgegenwirkt. Bei −W würde die Kraft antreiben.",
+                      },
+                    ]),
                 {
                   value: maximal,
                   hint: "Du hast |F→| · |s→| multipliziert. Das wäre die Arbeit, wenn die Kraft genau in Bewegungsrichtung zeigen würde.",
@@ -243,7 +253,9 @@ const skalarprodukt: Lesson = {
             `Addieren: ${dotSum(f, s, 0)} = ${fmt(w)}`,
             w < 0
               ? "Das Ergebnis ist negativ: Die Kraft wirkt der Bewegung entgegen, sie bremst den Haken."
-              : "Das Ergebnis ist positiv: Die Kraft treibt die Bewegung an.",
+              : w > 0
+                ? "Das Ergebnis ist positiv: Die Kraft treibt die Bewegung an."
+                : "Das Ergebnis ist 0: Die Kraft steht senkrecht zur Bewegung, sie verrichtet keine Arbeit.",
             `<strong>W = ${fmt(w)} J</strong>`,
           ],
           meta: { fx: f.x, fy: f.y, sx: s.x, sy: s.y },
@@ -268,7 +280,7 @@ const skalarprodukt: Lesson = {
             fields: [
               numberField("α =", alpha, "°", 1, {
                 slips: [
-                  { value: 180 - alpha, hint: "Der Winkel ist nicht das Komplement: cos α gehört zu α selbst, nicht zu 180° − α." },
+                  { value: 180 - alpha, hint: "Der Winkel ist nicht das Supplement zu α: 180° − α wäre der Winkel zwischen a→ und −b→. cos α gehört zu α selbst." },
                   { value: round(d / (na * nb), 2), hint: "Du hast den Kosinus berechnet. Der Winkel α ist die zugehörige Gradzahl." },
                 ],
               }),
@@ -388,7 +400,7 @@ const orthogonalParameter: Lesson = {
     {
       name: "Bedingung für Orthogonalität",
       html: "a→_t · b→ = 0",
-      quantities: "liefert die linearen Gleichung 5t + (p + 2r) = 0 für b→ = (1 | 2)",
+      quantities: "liefert die lineare Gleichung 5t + (p + 2r) = 0 für b→ = (1 | 2)",
     },
   ],
   quiz: {
@@ -469,7 +481,7 @@ const orthogonalParameter: Lesson = {
       make: (rng: Rng, level): ExerciseTask => {
         const f = rng.pick(FAMILIES);
         const t = f.tOrth;
-        const b = 2 * (f.p + 2 * f.r);
+        const b = f.p + 2 * f.r;
         if (level === 1) {
           return {
             prompt:
@@ -927,7 +939,7 @@ const flaechen: Lesson = {
     kind: "cross-area",
     title: "Labor: Flächen mit dem Kreuzprodukt",
     intro:
-      "Im SchräBillboard liegen das Dreieck ABC und das Parallelogramm. Verschiebe die Spitze B, den Parameter t (Höhe von C) und den Parameter s (Seite des Parallelogramms) und lies die Flächeninhalte ab.",
+      "Im Schräbild liegen das Dreieck ABC und das Parallelogramm. Verschiebe die Spitze B, den Parameter t (Höhe von C) und den Parameter s (Seite des Parallelogramms) und lies die Flächeninhalte ab.",
     params: [
       { type: "range", key: "b1", label: "B: x-Koordinate", unit: "", min: -6, max: 6, step: 0.5, value: 0, digits: 1 },
       { type: "range", key: "b2", label: "B: y-Koordinate", unit: "", min: -6, max: 6, step: 0.5, value: 3, digits: 1 },
@@ -1061,7 +1073,7 @@ const flaechen: Lesson = {
         const hoehe = (2 * ziel) / grundseite;
         return {
           prompt:
-            `Ein Fräsbrett ist ein Dreieck über einer waagerechten Grundseite. Die Grundseite ist lang und die Spitze liegt höher, sodass der Flächeninhalt des Dreiecks ${fmt(ziel)} m² beträgt. Bestimme den Abstand h der Spitze von der Grundseite.`,
+            `Ein Fräsbrett ist ein Dreieck über einer waagerechten Grundseite. Die Grundseite ist ${fmt(grundseite)} m lang und die Spitze liegt höher, sodass der Flächeninhalt des Dreiecks ${fmt(ziel)} m² beträgt. Bestimme den Abstand h der Spitze von der Grundseite.`,
           given: [`Grundseite: ${fmt(grundseite)} m`, `Flächeninhalt: ${fmt(ziel)} m²`, "Die Spitze liegt über der Grundseite, also h &gt; 0."],
           fields: [numberField("h =", hoehe, "m", 0)],
           steps: [
@@ -1196,7 +1208,7 @@ const spatprodukt: Lesson = {
     kind: "scalar-triple",
     title: "Labor: Spatprodukt",
     intro:
-      "Ziehe die drei Vektoren a→, b→ und c→ im SchräBillboard. Der aufgespannte Spat und das Tetraeder werden mitgezeichnet; Spatprodukt und Volumen stehen links.",
+      "Ziehe die drei Vektoren a→, b→ und c→ im Schräbild. Der aufgespannte Spat und das Tetraeder werden mitgezeichnet; Spatprodukt und Volumen stehen links.",
     params: [
       { type: "range", key: "a1", label: "a→: x-Koordinate", unit: "", min: -6, max: 6, step: 0.5, value: 3, digits: 1 },
       { type: "range", key: "a2", label: "a→: y-Koordinate", unit: "", min: -6, max: 6, step: 0.5, value: 0, digits: 1 },

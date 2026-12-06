@@ -341,7 +341,7 @@ const ereignisse: Lesson = {
     <p>Zwei Ereignisse kannst du <strong>verknüpfen</strong>: Der <strong>Schnitt A ∩ B</strong> besteht aus den Ergebnissen, bei denen A und B beide eintreten, die <strong>Vereinigung A ∪ B</strong> aus denen, bei denen mindestens eines der beiden Ereignisse eintritt. Im Venn-Diagramm ist der Schnitt die Überschneidungsfläche, die Vereinigung die gemeinsame Fläche beider Kreise.</p>
     <p>Für die Wahrscheinlichkeiten gilt die <strong>Additivität</strong>: <strong>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</strong>. Das P(A ∩ B) wird abgezogen, weil die Überschneidungsfläche sonst zweimal gezählt würde. Sind A und B <strong>disjunkt</strong>, haben sie also kein gemeinsames Ergebnis, entfällt die Korrektur: P(A ∪ B) = P(A) + P(B).</p>
     <p>Daneben gibt es besondere Ereignisse: Das <strong>sichere Ereignis</strong> ist Ω selbst mit P(Ω) = 1, das <strong>unmögliche Ereignis</strong> ist die leere Menge mit P(∅) = 0. Ein <strong>elementares Ereignis</strong> besteht aus genau einem Ergebnis, seine Wahrscheinlichkeit ist also 1 : |Ω|.</p>
-    <div class="example">In einer Klasse mit 30 Schülerinnen und Schülern sind 18 Mädchen (A) und 12 Mitglieder des Schülerausschusses (B); 9 Mädchen sind im Ausschuss. Dann gilt P(A) = 18 : 30 = 0,6, P(B) = 12 : 30 = 0,4 und P(A ∩ B) = 9 : 30 = 0,3. Die Vereinigung umfasst 18 + 12 − 9 = 21 Schülerinnen und Schüler, also P(A ∪ B) = 21 : 30 = 0,7. Der Rest (9) bildet das Gegenereignis Ā mit P(Ā) = 1 − 0,6 = 0,4.</div>
+    <div class="example">In einer Klasse mit 30 Schülerinnen und Schülern sind 18 Mädchen (A) und 12 Mitglieder des Schülerausschusses (B); 9 Mädchen sind im Ausschuss. Dann gilt P(A) = 18 : 30 = 0,6, P(B) = 12 : 30 = 0,4 und P(A ∩ B) = 9 : 30 = 0,3. Die Vereinigung umfasst 18 + 12 − 9 = 21 Schülerinnen und Schüler, also P(A ∪ B) = 21 : 30 = 0,7. Der Rest (9) liegt weder in A noch in B, also im Feld Ā ∩ B̄. Das Gegenereignis Ā hat 30 − 18 = 12 Elemente, also P(Ā) = 12 : 30 = 0,4.</div>
     <div class="merke"><strong>Merke:</strong> P(A ∪ B) = P(A) + P(B) − P(A ∩ B) und P(Ā) = 1 − P(A). Je größer die Überschneidung von A und B, desto kleiner ist ihre Vereinigung. Disjunkte Ereignisse überschneiden sich gar nicht, dann darf nichts abgezogen werden.</div>
   `,
   formulas: [
@@ -564,8 +564,8 @@ const haeufigkeiten: Lesson = {
   explanationHtml: `
     <p>Führst du ein Zufallsexperiment <strong>n-mal</strong> durch und tritt das Ereignis A <strong>a<sub>n</sub>-mal</strong> ein, so ist a<sub>n</sub> die <strong>absolute Häufigkeit</strong>. Die <strong>relative Häufigkeit</strong> ist der Anteil: <strong>h<sub>n</sub> = a<sub>n</sub> : n</strong>. Sie ist eine Dezimalzahl zwischen 0 und 1.</p>
     <p>Für die relativen Häufigkeiten gelten zwei Eigenschaften: Sie liegen immer <strong>zwischen 0 und 1</strong>, und die relativen Häufigkeiten aller möglichen Ergebnisse eines Experiments ergeben <strong>zusammen 1</strong>. Weil die relative Häufigkeit ein Anteil ist, kann sie genauso gelesen werden wie eine Wahrscheinlichkeit.</p>
-    <p>Das <strong>empirisches Gesetz der großen Zahlen</strong> sagt: Führt man das Experiment sehr oft durch, dann nähert sich die relative Häufigkeit der Wahrscheinlichkeit des Ereignisses an. Mit 20 Versuchen kann die relative Häufigkeit zufällig weit von der Wahrscheinlichkeit abweichen, mit 2000 Versuchen liegt sie dicht daneben. Deshalb ist die relative Häufigkeit ein <strong>Schätzwert</strong> für die Wahrscheinlichkeit, und die Genauigkeit wächst mit der Anzahl der Versuche.</p>
-    <p>Im Unterricht führt ihr das Experiment selbst durch und helft im Tabellenkalkulationsprogramm die Spalten auszählen; das Labor hier simuliert denselben Vorgang und zeigt, wie sich die relative Häufigkeit der Wahrscheinlichkeit nähert.</p>
+    <p>Das <strong>empirische Gesetz der großen Zahlen</strong> sagt: Führt man das Experiment sehr oft durch, dann nähert sich die relative Häufigkeit der Wahrscheinlichkeit des Ereignisses an. Mit 20 Versuchen kann die relative Häufigkeit zufällig weit von der Wahrscheinlichkeit abweichen, mit 2000 Versuchen liegt sie dicht daneben. Deshalb ist die relative Häufigkeit ein <strong>Schätzwert</strong> für die Wahrscheinlichkeit, und die Genauigkeit wächst mit der Anzahl der Versuche.</p>
+    <p>Im Unterricht führt ihr das Experiment selbst durch und zählt im Tabellenkalkulationsprogramm die Spalten aus; das Labor hier simuliert denselben Vorgang und zeigt, wie sich die relative Häufigkeit der Wahrscheinlichkeit nähert.</p>
     <div class="example">Ein Würfel wird 200-mal gewürfelt, die Sechs erscheint 47-mal. Die absolute Häufigkeit ist a<sub>200</sub> = 47, die relative Häufigkeit h<sub>200</sub> = 47 : 200 = 0,235. Die Wahrscheinlichkeit einer Sechs liegt bei 1 : 6 = 0,167. Der Schätzwert 0,235 liegt daneben: Bei 200 Versuchen ist eine Abweichung dieser Größe normal. Bei 2000 Versuchen mit 334 Sechsen wäre h = 0,167 und läge fast genau auf der Wahrscheinlichkeit.</div>
     <div class="merke"><strong>Merke:</strong> 0 ≤ h<sub>n</sub> ≤ 1 und die relativen Häufigkeiten aller Ergebnisse ergeben zusammen 1. Je mehr Versuche, desto näher liegt h<sub>n</sub> an der Wahrscheinlichkeit: Das ist das empirische Gesetz der großen Zahlen. Der Schätzwert h<sub>n</sub> ersetzt die Wahrscheinlichkeit, er ist aber nicht gleich ihr.</div>
   `,
@@ -1009,7 +1009,7 @@ const laplace: Lesson = {
             numberField("P(zwei rote Kugeln) =", p2, "", 3, {
               slips: [
                 { value: round(p1 / 2, 3), hint: "Das ist die Hälfte. Beim Zurücklegen ist die zweite Ziehung genauso wahrscheinlich wie die erste: Multipliziere die beiden Wahrscheinlichkeiten." },
-                { value: round(rot / (n * (n - 1)), 3), hint: "Das wäre das Ziehen ohne Zurücklegen. Hier wird die Kugel zurückgelegt, also sind es n · n mögliche Paare." },
+                { value: round(rot / (n * (n - 1)), 3), hint: "Das wäre das Ziehen ohne Zurücklegen: Dort gibt es n · (n − 1) geordnete Paare. Hier wird die Kugel zurückgelegt, es gibt n · n Paare und die zweite Ziehung ist so wahrscheinlich wie die erste: Multipliziere die beiden Wahrscheinlichkeiten." },
               ],
             }),
           ],
@@ -1078,7 +1078,7 @@ const laplace: Lesson = {
             numberField("P(A) =", p, "", 3, {
               slips: [
                 { value: round(rot / n, 3), hint: "Das ist die Wahrscheinlichkeit für nur eine rote Kugel. Hier werden beide Ziehungen gezählt." },
-                { value: round(n * n, 3), hint: "Das wäre das Ziehen mit Zurücklegen. Ohne Zurücklegen ist die zweite Ziehung aus n − 1 Kugeln." },
+                { value: round((rot / n) ** 2, 3), hint: "Das wäre das Ziehen mit Zurücklegen: Dann gibt es n · n geordnete Paare. Ohne Zurücklegen ist die zweite Ziehung aus n − 1 Kugeln." },
               ],
             }),
           ],
@@ -1373,21 +1373,21 @@ const vierfeldertafel: Lesson = {
   whyItMatters:
     "Eine Vierfeldertafel fasst zwei Fragen in einer Tabelle zusammen: Wer ist in welcher Gruppe, und wer in beiden? Aus ihr liest du jede Verknüpfung ab, und aus den Randsummen ergänzt du fehlende Angaben, ohne eine einzige Tabelle zu bauen.",
   explanationHtml: `
-    <p>Die <strong>Vierfeldertafel</strong> stellt zwei Ereignisse A und B und ihre Gegenereignisse gegenüber. Sie hat vier Felder: <strong>A und B</strong>, <strong>A und Ā</strong>, <strong>Ā und B</strong> und <strong>Ā und Ā</strong>. Trägt man die <strong>absoluten Häufigkeiten</strong> ein, zeigen die <strong>Ränder</strong> die Summen: Die Randzeile zu A nennt, wie viele Ergebnisse zu A gehören, die Randspalte zu B, wie viele zu B gehören.</p>
-    <p>Aus den Rändern lassen sich die fehlenden Felder ergänzen: Das Feld A und Ā ist die Randzeile zu A minus dem Feld A und B, das Feld Ā und Ā der Gesamtzahl minus den drei anderen Feldern. Jede Zelle wird also <strong>subtrahiert</strong>, nicht geschätzt.</p>
+    <p>Die <strong>Vierfeldertafel</strong> stellt zwei Ereignisse A und B und ihre Gegenereignisse gegenüber. Sie hat vier Felder: <strong>A und B</strong>, <strong>A und B̄</strong>, <strong>Ā und B</strong> und <strong>Ā und B̄</strong>. Trägt man die <strong>absoluten Häufigkeiten</strong> ein, zeigen die <strong>Ränder</strong> die Summen: Die Randzeile zu A nennt, wie viele Ergebnisse zu A gehören, die Randspalte zu B, wie viele zu B gehören.</p>
+    <p>Aus den Rändern lassen sich die fehlenden Felder ergänzen: Das Feld A und B̄ ist die Randzeile zu A minus dem Feld A und B, das Feld Ā und B̄ der Gesamtzahl minus den drei anderen Feldern. Jede Zelle wird also <strong>subtrahiert</strong>, nicht geschätzt.</p>
     <p>Die <strong>relative Häufigkeit</strong> einer Zelle ist ihre Anzahl geteilt durch die Gesamtzahl der Versuche: h = Anzahl : n. Da alle Versuche gleich wahrscheinlich sind, ist die relative Häufigkeit zugleich die <strong>Wahrscheinlichkeit</strong> des Ereignisses. Aus der Tabelle liest du deshalb P(A ∩ B), P(A), P(B), P(Ā) und P(A ∪ B) direkt ab: Für die Vereinigung werden die drei Felder mit A oder B addiert, oder du rechnest P(A) + P(B) − P(A ∩ B).</p>
-    <div class="example">Eine Werkhalle prüft 200 Geräte. 120 Geräte kommen aus Maschine M (Ereignis B), die übrigen 80 aus Maschine N. Fehlerhaft (Ereignis A) sind 30 Geräte, davon 20 aus M und 10 aus N. Die Tabelle: A und B = 20, A und Ā = 30 − 20 = 10, Ā und B = 120 − 20 = 100, Ā und Ā = 200 − 20 − 10 − 100 = 70. Daraus folgen P(A) = 30 : 200 = 0,15, P(A ∩ B) = 20 : 200 = 0,1 und P(A ∪ B) = 130 : 200 = 0,65.</div>
+    <div class="example">Eine Werkhalle prüft 200 Geräte. 120 Geräte kommen aus Maschine M (Ereignis B), die übrigen 80 aus Maschine N. Fehlerhaft (Ereignis A) sind 30 Geräte, davon 20 aus M und 10 aus N. Die Tabelle: A und B = 20, A und B̄ = 30 − 20 = 10, Ā und B = 120 − 20 = 100, Ā und B̄ = 200 − 20 − 10 − 100 = 70. Daraus folgen P(A) = 30 : 200 = 0,15, P(A ∩ B) = 20 : 200 = 0,1 und P(A ∪ B) = 130 : 200 = 0,65.</div>
     <div class="merke"><strong>Merke:</strong> In der Vierfeldertafel ergänzt man ein Feld durch <strong>Subtraktion</strong> aus den Rändern. Die relative Häufigkeit ist Anzahl : n und damit die Wahrscheinlichkeit des Ereignisses. Für die Vereinigung gilt P(A ∪ B) = P(A) + P(B) − P(A ∩ B).</div>
   `,
   formulas: [
     {
       name: "Vierfeldertafel",
-      html: "A und B, A und Ā, Ā und B, Ā und Ā",
+      html: "A und B, A und B̄, Ā und B, Ā und B̄",
       quantities: "die vier Felder einer Tabelle mit zwei Ereignissen",
     },
     {
       name: "Randsummen",
-      html: "P(A) = P(A ∩ B) + P(A ∩ Ā),  P(B) = P(A ∩ B) + P(Ā ∩ B)",
+      html: "P(A) = P(A ∩ B) + P(A ∩ B̄),  P(B) = P(A ∩ B) + P(Ā ∩ B)",
       quantities: "die Randzeile und die Randspalte",
     },
     { name: "Relative Häufigkeit", html: "h = Anzahl : n", quantities: "die Wahrscheinlichkeit des Ereignisses" },
@@ -1406,7 +1406,7 @@ const vierfeldertafel: Lesson = {
     ],
     correctIndex: 0,
     explanation:
-      "Die Ränder sind Summen: Die Randzeile zu A enthält die Felder A und B sowie A und Ā. Fehlt eines, zieht man das bekannte Feld von der Randsumme ab.",
+      "Die Ränder sind Summen: Die Randzeile zu A enthält die Felder A und B sowie A und B̄. Fehlt eines, zieht man das bekannte Feld von der Randsumme ab.",
   },
   lab: {
     kind: "four-field",
@@ -1416,9 +1416,9 @@ const vierfeldertafel: Lesson = {
     params: [
       { type: "range", key: "n", label: "Anzahl der Versuche", unit: "", min: 20, max: 500, step: 10, value: 100, digits: 0 },
       { type: "range", key: "ab", label: "A und B: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 15, digits: 0 },
-      { type: "range", key: "an", label: "A und Ā: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 25, digits: 0 },
+      { type: "range", key: "an", label: "A und B̄: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 25, digits: 0 },
       { type: "range", key: "nb", label: "Ā und B: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 20, digits: 0 },
-      { type: "range", key: "nn", label: "Ā und Ā: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 40, digits: 0 },
+      { type: "range", key: "nn", label: "Ā und B̄: Anteil", unit: "%", min: 0, max: 100, step: 1, value: 40, digits: 0 },
     ],
     readouts: [
       { key: "summe", label: "Summe der vier Anteile", digits: 0, compute: (v) => vierfelderModel(v).summe },
@@ -1480,21 +1480,21 @@ const vierfeldertafel: Lesson = {
               `P(A ∩ B) = ${fmt(pAB)} (das Feld A und B).`,
             ],
             formulaHint:
-              "Ein Feld ist die Randsumme minus das andere Feld derselben Zeile oder Spalte: P(A ∩ Ā) = P(A) − P(A ∩ B).",
+              "Ein Feld ist die Randsumme minus das andere Feld derselben Zeile oder Spalte: P(A ∩ B̄) = P(A) − P(A ∩ B).",
             fields: [
-              numberField("P(A ∩ Ā) =", nurA, "", probDigits(nurA), {
+              numberField("P(A ∩ B̄) =", nurA, "", probDigits(nurA), {
                 slips: [
                   { value: round(pA + pAB, 3), hint: "Du hast addiert. Ein Feld wird aus der Randsumme abgezogen, nicht dazu addiert." },
-                  { value: round(1 - pA, 3), hint: "Das ist P(Ā) insgesamt, nicht das Feld A und Ā. Im Feld A und Ā steckt nur der Teil ohne B." },
+                  { value: round(1 - pA, 3), hint: "Das ist P(Ā) insgesamt, nicht das Feld A und B̄. Im Feld A und B̄ steckt nur der Teil ohne B." },
                 ],
               }),
               numberField("P(Ā ∩ B) =", nurB, "", probDigits(nurB)),
             ],
             steps: [
-              "Tipp: In der Randzeile zu A stehen die beiden Felder A und B sowie A und Ā.",
-              `P(A ∩ Ā) = ${fmt(pA)} − ${fmt(pAB)} = ${fmt(nurA)}.`,
+              "Tipp: In der Randzeile zu A stehen die beiden Felder A und B sowie A und B̄.",
+              `P(A ∩ B̄) = ${fmt(pA)} − ${fmt(pAB)} = ${fmt(nurA)}.`,
               `P(Ā ∩ B) = ${fmt(pB)} − ${fmt(pAB)} = ${fmt(nurB)}.`,
-              `<strong>P(A ∩ Ā) = ${fmt(nurA)}, P(Ā ∩ B) = ${fmt(nurB)}</strong>`,
+              `<strong>P(A ∩ B̄) = ${fmt(nurA)}, P(Ā ∩ B) = ${fmt(nurB)}</strong>`,
             ],
             meta: { pA, pB, pAB },
           };

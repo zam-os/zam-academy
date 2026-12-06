@@ -639,7 +639,7 @@ const d3: Lesson = {
             ],
             steps: [
               `f′(${fmt(x0)}) = 3·${fmt(x0)}² − 3 = ${fmt(3 * x0 * x0)} − 3 = ${fmt(fp)}.`,
-              `Das Vorzeichen von f′ entscheidet über den Verlauf: ${fp > 0 ? "f′ > 0, also steigt f" : "f′ < 0, also fällt f"}.`,
+              `Das Vorzeichen von f′ entscheidet über den Verlauf: ${fp > 0 ? "f′ &gt; 0, also steigt f" : "f′ &lt; 0, also fällt f"}.`,
               `<strong>f′(${fmt(x0)}) = ${fmt(fp)}, f ${rises ? "steigt" : "fällt"} dort</strong>`,
             ],
             meta: { x0, fp },
@@ -657,7 +657,7 @@ const d3: Lesson = {
           ],
           steps: [
             `P′(t) = 0 liefert ${fmt(k)}t − ${fmt(k * c)} = 0 und damit t = ${fmt(c)}: Nur hier kann das Wachstum wechseln.`,
-            `Für t > ${fmt(c)} ist P′(t) > 0, die Population wächst; für t < ${fmt(c)} ist P′(t) < 0, sie sinkt.`,
+            `Für t &gt; ${fmt(c)} ist P′(t) &gt; 0, die Population wächst; für t &lt; ${fmt(c)} ist P′(t) &lt; 0, sie sinkt.`,
             `<strong>Im Jahr ${fmt(c + 1)} wächst die Population zum ersten Mal, im Jahr ${fmt(c)} sinkt sie zum letzten Mal und ist dort am größten</strong>`,
           ],
           meta: { c },
@@ -924,7 +924,7 @@ const d4: Lesson = {
             `Ableiten: K′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3).`,
             `Die Grenzkosten sind null bei x = ${fmt(1)} und bei x = ${fmt(3)}: In beiden Fällen wechselt K′ das Vorzeichen.`,
             `K′(${fmt(t)}) = 3·${fmt(t * t)} − 12·${fmt(t)} + 9 = ${fmt(grenzkosten)} Euro.`,
-            `<strong>Grenzkosten null bei ${fmt(1)} und ${fmt(3)} Stück, bei 5 Stück ${fmt(grenzkosten)} Euro</strong>`,
+            `<strong>Grenzkosten null bei ${fmt(1)} und ${fmt(3)} Stück, bei ${fmt(t)} Stück ${fmt(grenzkosten)} Euro</strong>`,
           ],
           meta: { t, grenzkosten },
         };
@@ -1038,7 +1038,7 @@ const d5: Lesson = {
             ],
             steps: [
               `Steigung: f′(${fmt(x0)}) = 2·${fmt(x0)} = ${fmt(m)}.`,
-              `Tangentengleichung: t(x) = ${fmt(m)}·${shifted(-x0)} ${x0 * x0 < 0 ? "− " + fmt(-x0 * x0) : "+ " + fmt(x0 * x0)} = ${fmt(m)}x ${b < 0 ? "− " + fmt(-b) : "+ " + fmt(b)}.`,
+              `Tangentengleichung: t(x) = ${fmt(m)}·${shifted(x0)} ${x0 * x0 < 0 ? "− " + fmt(-x0 * x0) : "+ " + fmt(x0 * x0)} = ${fmt(m)}x ${b < 0 ? "− " + fmt(-b) : "+ " + fmt(b)}.`,
               `<strong>Steigung ${fmt(m)}, y-Achsenabschnitt ${fmt(b)}</strong>`,
             ],
             meta: { x0, m, b },
@@ -1048,20 +1048,19 @@ const d5: Lesson = {
         const hoehe = -x * x + 6 * x;
         const steigung = -2 * x + 6;
         return {
-          prompt:
-            "Ein Ball wird mit einer Bahn beschrieben, die durch y(x) = −x² + 6x verläuft (x in m, y in m über dem Startpunkt). Wie hoch ist der Ball nach einem Meter, wie steil ist die Bahn dort, und wo liegt der höchste Punkt mit welcher Höhe?",
-          given: ["y(x) = −x² + 6x", "x in m, y in m"],
+          prompt: `Ein Ball wird mit einer Bahn beschrieben, die durch y(x) = −x² + 6x verläuft (x in m, y in m über dem Startpunkt). Wie hoch ist der Ball an der Stelle x = ${fmt(x)} m, wie steil ist die Bahn dort, und wo liegt der höchste Punkt mit welcher Höhe?`,
+          given: ["y(x) = −x² + 6x", `Stelle: x = ${fmt(x)} m`, "y in m über dem Startpunkt"],
           fields: [
-            numberField("Höhe nach einem Meter:", hoehe, "m", 0),
+            numberField(`Höhe bei x = ${fmt(x)}:`, hoehe, "m", 0),
             numberField("Steigung dort:", steigung, "", 0),
             numberField("Höhe des höchsten Punkts:", 9, "m", 0),
             numberField("x-Wert des höchsten Punkts:", 3, "m", 0),
           ],
           steps: [
-            `Höhe: y(1) = −1 + 6 = ${fmt(hoehe)} m.`,
-            `Ableiten: y′(x) = −2x + 6, also y′(1) = ${fmt(steigung)}: Die Bahn steigt dort an.`,
+            `Höhe: y(${fmt(x)}) = ${fmt(-x * x)} ${addend(6 * x)} = ${fmt(hoehe)} m.`,
+            `Ableiten: y′(x) = −2x + 6, also y′(${fmt(x)}) = ${fmt(steigung)}: Die Bahn steigt dort an.`,
             `Der höchste Punkt liegt, wo y′(x) = 0 ist: −2x + 6 = 0 liefert x = 3, und y(3) = −9 + 18 = 9 m.`,
-            `<strong>${fmt(hoehe)} m Höhe und Steigung ${fmt(steigung)} nach einem Meter, höchster Punkt bei x = 3 mit ${fmt(9)} m</strong>`,
+            `<strong>${fmt(hoehe)} m Höhe und Steigung ${fmt(steigung)} an der Stelle x = ${fmt(x)} m, höchster Punkt bei x = 3 mit ${fmt(9)} m</strong>`,
           ],
           meta: { x, hoehe, steigung },
         };
@@ -1248,7 +1247,7 @@ const d6: Lesson = {
             ],
             steps: [
               "f′(x) = 3x² − 3 ist null bei x = −1 und bei x = 1.",
-              "Links von −1 ist f′ > 0, dazwischen ist f′ < 0: Bei x = −1 wechselt f′ von + auf −, also liegt dort der Hochpunkt H(−1 | 2).",
+              "Links von −1 ist f′ &gt; 0, dazwischen ist f′ &lt; 0: Bei x = −1 wechselt f′ von + auf −, also liegt dort der Hochpunkt H(−1 | 2).",
               "Bei x = 1 wechselt f′ von − auf +, also liegt dort der Tiefpunkt T(1 | −2).",
               "<strong>Hochpunkt bei x = −1, Tiefpunkt bei x = 1 mit dem Funktionswert −2</strong>",
             ],
@@ -1294,7 +1293,7 @@ const d6: Lesson = {
             anyOrder: [0, 1],
             steps: [
               "Die Nullstellen von f′ sind x = 1 und x = 3.",
-              "Zwischen 1 und 3 ist f′ < 0, dort fällt f also: Bei x = 3 wechselt f′ von − auf +, das ist der Tiefpunkt mit f(3) = 0.",
+              "Zwischen 1 und 3 ist f′ &lt; 0, dort fällt f also: Bei x = 3 wechselt f′ von − auf +, das ist der Tiefpunkt mit f(3) = 0.",
               "Außerhalb des Intervalls ist f′ > 0: Bei x = 1 wechselt f′ von + auf −, das ist der Hochpunkt mit f(1) = 4.",
               "<strong>Hochpunkt bei x = 1 mit dem Funktionswert 4, Tiefpunkt bei x = 3 mit dem Funktionswert 0</strong>",
             ],
@@ -1343,23 +1342,23 @@ const d7: Lesson = {
   explanationHtml: `
     <p>Die <strong>zweite Ableitung</strong> f″ beschreibt, wie sich die <strong>Steigung</strong> von f ändert. Ihr Vorzeichen sagt, wie der Graph gekrümmt ist:</p>
     <ul>
-      <li><strong>f″(x) &gt; 0:</strong> Die Steigung wächst, der Graph ist <strong>rechtsgekrümmt</strong>.</li>
-      <li><strong>f″(x) &lt; 0:</strong> Die Steigung sinkt, der Graph ist <strong>linksgekrümmt</strong>.</li>
+      <li><strong>f″(x) &gt; 0:</strong> Die Steigung wächst, der Graph ist <strong>linksgekrümmt</strong>.</li>
+      <li><strong>f″(x) &lt; 0:</strong> Die Steigung sinkt, der Graph ist <strong>rechtsgekrümmt</strong>.</li>
       <li><strong>f″(x) = 0:</strong> An dieser Stelle kann ein <strong>Wendepunkt</strong> liegen.</li>
     </ul>
     <p>Wie bei den Extrempunkten gilt das <strong>Vorzeichenwechselkriterium</strong>: Ein <strong>Wendepunkt</strong> liegt genau dort, wo f″ = 0 ist <strong>und</strong> f″ dabei das Vorzeichen wechselt. Dort ändert der Graph seine Krümmungsrichtung.</p>
     <ul>
-      <li>Bei <strong>f(x) = x³ − 3x</strong> ist f″(x) = 6x: Für x &lt; 0 ist f″ &lt; 0 (Linkskrümmung), für x &gt; 0 ist f″ &gt; 0 (Rechtskrümmung). Der Wendepunkt liegt bei x = 0.</li>
+      <li>Bei <strong>f(x) = x³ − 3x</strong> ist f″(x) = 6x: Für x &lt; 0 ist f″ &lt; 0 (Rechtskrümmung), für x &gt; 0 ist f″ &gt; 0 (Linkskrümmung). Der Wendepunkt liegt bei x = 0.</li>
       <li>Bei <strong>f(x) = x² − 2x</strong> ist f″(x) = 2 überall: Die Krümmung wechselt nie, es gibt <strong>keinen Wendepunkt</strong>.</li>
       <li>Eine quadratische Funktion hat deshalb nie einen Wendepunkt, eine kubische genau dann, wenn ihre Krümmung wechselt.</li>
     </ul>
-    <div class="example">f(x) = x³ − 3x: f′(x) = 3x² − 3 und f″(x) = 6x. An der Stelle x = 2 ist f″(2) = 12 &gt; 0, dort ist der Graph rechtsgekrümmt. Bei x = 0 ist f″ = 0 und das Vorzeichen wechselt von − zu +, also liegt dort der Wendepunkt W(0 | 0).</div>
-    <div class="merke"><strong>Merke:</strong> f″ &gt; 0 heißt Rechtskrümmung, f″ &lt; 0 Linkskrümmung. Ein Wendepunkt liegt nur dort, wo f″ = 0 ist und f″ das Vorzeichen wechselt.</div>
+    <div class="example">f(x) = x³ − 3x: f′(x) = 3x² − 3 und f″(x) = 6x. An der Stelle x = 2 ist f″(2) = 12 &gt; 0, dort ist der Graph linksgekrümmt. Bei x = 0 ist f″ = 0 und das Vorzeichen wechselt von − zu +, also liegt dort der Wendepunkt W(0 | 0).</div>
+    <div class="merke"><strong>Merke:</strong> f″ &gt; 0 heißt Linkskrümmung, f″ &lt; 0 Rechtskrümmung. Ein Wendepunkt liegt nur dort, wo f″ = 0 ist und f″ das Vorzeichen wechselt.</div>
   `,
   formulas: [
     {
       name: "Krümmung",
-      html: "f″(x) &gt; 0: Rechtskrümmung; f″(x) &lt; 0: Linkskrümmung",
+      html: "f″(x) &gt; 0: Linkskrümmung; f″(x) &lt; 0: Rechtskrümmung",
       quantities: "f″: zweite Ableitung, beschreibt die Änderung der Steigung",
     },
     {
@@ -1369,8 +1368,8 @@ const d7: Lesson = {
     },
     {
       name: "Wendepunkt ohne Vorzeichenwechsel",
-      html: "f″(x₀) = 0 ohne Vorzeichenwechsel: waagerechte Tangente, aber kein Wendepunkt",
-      quantities: "z. B. bei f(x) = x³ an der Stelle x = 0",
+      html: "f″(x₀) = 0 ohne Vorzeichenwechsel: waagerechte Tangente, aber kein Wendepunkt, z. B. bei f(x) = x⁴ mit f″(x) = 12x² ≥ 0",
+      quantities: "z. B. bei f(x) = x⁴ an der Stelle x = 0",
     },
   ],
   quiz: {
@@ -1400,7 +1399,7 @@ const d7: Lesson = {
         ],
         value: 0,
       },
-      { type: "range", key: "x0", label: "Punkt P: x-Koordinate", unit: "", min: -3, max: 3, step: 0.25, value: 1, digits: 2 },
+      { type: "range", key: "x0", label: "Punkt P: x-Koordinate", unit: "", min: -3, max: 3, step: 0.25, value: -1, digits: 2 },
     ],
     readouts: [
       {
@@ -1424,7 +1423,7 @@ const d7: Lesson = {
         label: "Krümmung an dieser Stelle",
         compute: (v) => {
           const second = CURVATURE_FUNCTIONS[v.fkt === 1 ? 1 : 0].f2(v.x0);
-          return second < 0 ? "Linkskrümmung" : second > 0 ? "Rechtskrümmung" : "f″ = 0: Krümmung wechselt";
+          return second < 0 ? "Rechtskrümmung" : second > 0 ? "Linkskrümmung" : "f″ = 0: Krümmung wechselt";
         },
       },
       {
@@ -1441,8 +1440,8 @@ const d7: Lesson = {
       },
       {
         id: "linkskurve",
-        text: "Wähle bei der kubischen Funktion eine Stelle mit Linkskrümmung.",
-        check: (v) => v.fkt === 0 && CURVATURE_FUNCTIONS[0].f2(v.x0) < 0,
+        text: "Wähle bei der kubischen Funktion eine Stelle mit Linkskrümmung (f″ > 0).",
+        check: (v) => v.fkt === 0 && CURVATURE_FUNCTIONS[0].f2(v.x0) > 0,
       },
       {
         id: "kein-wendepunkt",
@@ -1460,17 +1459,17 @@ const d7: Lesson = {
             prompt:
               "Für f(x) = x³ − 3x gilt f″(x) = 6x. Bestimme den Wendepunkt und gib an, für welche x die Funktion linksgekrümmt ist.",
             given: ["f(x) = x³ − 3x", "f′(x) = 3x² − 3", "f″(x) = 6x"],
-            formulaHint: "Wendepunkt: f″ = 0 mit Vorzeichenwechsel; f″ &lt; 0 bedeutet Linkskrümmung",
+            formulaHint: "Wendepunkt: f″ = 0 mit Vorzeichenwechsel; f″ &gt; 0 bedeutet Linkskrümmung",
             fields: [
               numberField("x-Wert des Wendepunkts:", 0, "", 0),
               numberField("y-Wert des Wendepunkts:", 0, "", 0),
-              numberField("Linkskrümmung für x &lt;", 0, "", 0),
+              numberField("Linkskrümmung für x &gt;", 0, "", 0),
             ],
             steps: [
               "f″(x) = 6x ist null bei x = 0.",
-              "Für x &lt; 0 ist f″ &lt; 0 (Linkskrümmung), für x &gt; 0 ist f″ &gt; 0 (Rechtskrümmung): Das Vorzeichen wechselt, also liegt bei x = 0 der Wendepunkt.",
+              "Für x &lt; 0 ist f″ &lt; 0 (Rechtskrümmung), für x &gt; 0 ist f″ &gt; 0 (Linkskrümmung): Das Vorzeichen wechselt, also liegt bei x = 0 der Wendepunkt.",
               "Der Wendepunkt liegt auf dem Graphen: f(0) = 0, also W(0 | 0).",
-              "<strong>Wendepunkt W(0 | 0), Linkskrümmung für alle x kleiner als 0</strong>",
+              "<strong>Wendepunkt W(0 | 0), Linkskrümmung für alle x größer als 0</strong>",
             ],
             meta: {},
           };
@@ -1481,14 +1480,14 @@ const d7: Lesson = {
           given: [`y(x) = x³ − ${fmt(k)}x`, "x in m, y in m"],
           fields: [
             numberField("x-Wert des Wendepunkts:", 0, "", 0),
-            numberField("Linkskrümmung für x &lt;", 0, "", 0),
+            numberField("Linkskrümmung für x &gt;", 0, "", 0),
             numberField("y-Wert des Wendepunkts:", 0, "m", 0),
           ],
           steps: [
             `Ableiten: y′(x) = 3x² − ${fmt(k)}, y″(x) = 6x.`,
             "y″ ist null bei x = 0 und wechselt dort das Vorzeichen von − zu +, also liegt dort der Wendepunkt.",
-            "Der Wendepunkt liegt auf dem Graphen: y(0) = 0, also W(0 | 0). Für x &lt; 0 ist y″ &lt; 0, dort ist die Straße linksgekrümmt.",
-            "<strong>Wendepunkt bei x = 0 mit der Höhe 0 m, Linkskrümmung für alle x kleiner als 0</strong>",
+            "Der Wendepunkt liegt auf dem Graphen: y(0) = 0, also W(0 | 0). Für x &lt; 0 ist y″ &lt; 0, dort ist die Straße rechtsgekrümmt.",
+            "<strong>Wendepunkt bei x = 0 mit der Höhe 0 m, Linkskrümmung für alle x größer als 0</strong>",
           ],
           meta: { k },
         };

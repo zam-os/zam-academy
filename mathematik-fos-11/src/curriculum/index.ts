@@ -47,12 +47,21 @@ export function lessonsForTrack(track: Track | "alle"): Lesson[] {
   return ALL_LESSONS.filter((lesson) => lesson.tracks.includes(track));
 }
 
-export function nextLesson(id: string): Lesson | undefined {
-  const index = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
-  return index >= 0 ? ALL_LESSONS[index + 1] : undefined;
+/**
+ * The lesson after `id` in the given Ausbildungsrichtung; "alle" walks every
+ * lesson. A lesson of the other Ausbildungsrichtung (a card link may open
+ * one) continues with the next lesson that belongs to the chosen one.
+ */
+export function nextLesson(id: string, track: Track | "alle" = "alle"): Lesson | undefined {
+  const at = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
+  if (at < 0) return undefined;
+  return lessonsForTrack(track).find((lesson) => ALL_LESSONS.indexOf(lesson) > at);
 }
 
-export function previousLesson(id: string): Lesson | undefined {
-  const index = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
-  return index > 0 ? ALL_LESSONS[index - 1] : undefined;
+/** The lesson before `id` in the given Ausbildungsrichtung; "alle" walks every lesson. */
+export function previousLesson(id: string, track: Track | "alle" = "alle"): Lesson | undefined {
+  const at = ALL_LESSONS.findIndex((lesson) => lesson.id === id);
+  if (at < 0) return undefined;
+  const before = lessonsForTrack(track).filter((lesson) => ALL_LESSONS.indexOf(lesson) < at);
+  return before[before.length - 1];
 }

@@ -1001,7 +1001,7 @@ const unabhaengigkeit: Lesson = {
               slips: [{ value: pA, hint: "Das ist P(A). Bei unabhängigen Ereignissen ist P(A ∩ B) = P(A) · P(B)." }]
             }),
             numberField("P(nicht A ∩ nicht B) =", pNichtANichtB, "", 3, {
-              slips: [{ value: 1 - pAB, hint: "Das ist P(A ∪ B). Gesucht ist der Rest, also (1 − P(A)) · (1 − P(B))." }]
+              slips: [{ value: 1 - pAB, hint: "1 − P(A ∩ B) ist das Gegenereignis von A ∩ B, also alles außer „A und B“. Gesucht ist nur der Rest, in dem weder A noch B eintritt: (1 − P(A)) · (1 − P(B))." }]
             }),
           ],
           steps: [
@@ -1074,7 +1074,7 @@ const BEHAUPTUNGEN: Behauptung[] = [
     richtig: false,
     wert: 10 / 109,
     wertLabel: "Die richtige Wahrscheinlichkeit =",
-    slip: { value: 0.99, hint: "99 % ist P_A(B): der Test erkennt alle Kranken. Gesucht ist P_B(A), die Quote unter den positiv Getesteten." },
+    slip: { value: 0.99, hint: "Die Werbezahl 99 % ist nicht die gesuchte Wahrscheinlichkeit: Unter den 109 positiv Getesteten sind nur 10 krank, also P_B(A) = 10 : 109 ≈ 0,092." },
     rechnung: [
       "Positiv sind 10 + 99 = 109 Personen, davon 10 krank: P<sub>B</sub>(A) = 10 : 109 = 0,092.",
       "Die Werbung rechnet durch 10 statt durch 109: sie verwechselt P<sub>A</sub>(B) = 10 : 10 = 1 mit P<sub>B</sub>(A).",
@@ -1110,20 +1110,20 @@ const BEHAUPTUNGEN: Behauptung[] = [
     zusatz: "Wie groß ist der Unterschied der beiden Anteile?",
     richtig: false,
     wert: 0.1,
-    wertLabel: "Der Unterschied der beiden Anteile =",
+    wertLabel: "Der Unterschied der beiden Anteile (als Dezimalzahl) =",
     slip: { value: 0.4, hint: "Das ist der Anteil der Kaffeetrinker mit langer Lebensdauer, nicht der Unterschied der beiden Anteile." },
     rechnung: [
-      "Die Anteile unterscheiden sich um 40 % − 30 % = 10 Prozentpunkte.",
+      "Die Anteile unterscheiden sich um 40 % − 30 % = 10 Prozentpunkte, in Dezimalschreibweise also um 0,1.",
       "Ein gemeinsames Auftreten belegt keine Wirkung: Es können andere Merkmale (Alter, Beruf, Gesundheit) die Zahlen erklären.",
     ],
-    schluss: "Nein: Aus der Erhebung folgt kein Beweis für eine Wirkung des Kaffees.",
+    schluss: "Nein: Aus der Erhebung folgt kein Beweis für eine Wirkung des Kaffees; der Unterschied der Anteile beträgt 0,1.",
   },
   {
     text:
       "Eine fiktive Zeitung schreibt über eine Studie mit zwei Behandlungen: „Behandlung A ist die bessere, denn bei leichten und bei schweren Fällen hat sie die höhere Erfolgsquote.“ Behandlung A wirkt bei leichten Fällen mit 90 % und bei schweren Fällen mit 60 %, Behandlung B mit 80 % bzw. 40 %. Bei A sind 90 % der Fälle schwer, bei B nur 10 %.",
     given: [
       "Erfolgsquote A: 90 % bei leichten Fällen, 60 % bei schweren Fällen",
-      "Erfolgsquote B: 80 % bei leichen Fällen, 40 % bei schweren Fällen",
+      "Erfolgsquote B: 80 % bei leichten Fällen, 40 % bei schweren Fällen",
       "90 % der Fälle bei A sind schwer, bei B nur 10 %",
     ],
     frage: "Trifft die Aussage der Zeitung zu?",

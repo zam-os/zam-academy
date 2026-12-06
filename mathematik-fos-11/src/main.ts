@@ -346,8 +346,9 @@ class MatheApp {
     const found = findLessonById(this.progress.activeLessonId) ?? findLessonById(DEFAULT_LESSON_ID)!;
     const { stage, lesson } = found;
     const level = this.progress.difficultyLevel;
-    const prev = previousLesson(lesson.id);
-    const next = nextLesson(lesson.id);
+    const filter = this.progress.trackFilter;
+    const prev = previousLesson(lesson.id, filter);
+    const next = nextLesson(lesson.id, filter);
     const quizDone = isQuizDone(this.progress, lesson.id);
 
     host.innerHTML = `
@@ -357,11 +358,16 @@ class MatheApp {
           <h2 class="lesson-title">${esc(lesson.title)}</h2>
           <p class="lesson-subtitle">${esc(lesson.subtitle)}</p>
           <select id="lesson-select" class="lesson-select" aria-label="Lektion wählen">
-            ${STAGES.map(
-              (st) => `<optgroup label="Etappe ${st.stageNumber}: ${esc(st.title)}">${st.lessons
+            ${STAGES.map((st) => {
+              // Only the lessons of the chosen Ausbildungsrichtung; the open one stays listed.
+              const offered = st.lessons.filter(
+                (l) => filter === "alle" || l.tracks.includes(filter) || l.id === lesson.id,
+              );
+              if (offered.length === 0) return "";
+              return `<optgroup label="Etappe ${st.stageNumber}: ${esc(st.title)}">${offered
                 .map((l) => `<option value="${l.id}" ${l.id === lesson.id ? "selected" : ""}>${isLessonComplete(this.progress, l) ? "✓ " : ""}${esc(l.title)}</option>`)
-                .join("")}</optgroup>`,
-            ).join("")}
+                .join("")}</optgroup>`;
+            }).join("")}
           </select>
           <p class="lehrplan-tag">${lesson.tracks.map((track) => `<span class="chip chip-track">${TRACK_LABELS[track]}</span>`).join("")} <span class="muted">${esc(lesson.lehrplan)}</span></p>
 

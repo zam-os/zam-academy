@@ -120,11 +120,17 @@ export function quadratic(a: number, b: number, c: number, digits = 2): string {
   return sum([[a, "x²"], [b, "x"], [c, ""]], digits);
 }
 
-/** `shifted(3)` → "(x − 3)", `shifted(-2)` → "(x + 2)", `shifted(0)` → "x". */
-export function shifted(d: number, digits = 2): string {
+/**
+ * `shifted(3)` → "(x − 3)", `shifted(-2)` → "(x + 2)", `shifted(0)` → "x";
+ * `shifted(-2, 2, "t")` → "(t + 2)" for a function in t. The brackets belong to
+ * the factor: never wrap the result in another pair.
+ */
+export function shifted(d: number, digits = 2, variable = "x"): string {
   const rounded = round(d, digits);
-  if (rounded === 0) return "x";
-  return rounded > 0 ? `(x ${MINUS} ${fmt(rounded, digits)})` : `(x + ${fmt(-rounded, digits)})`;
+  if (rounded === 0) return variable;
+  return rounded > 0
+    ? `(${variable} ${MINUS} ${fmt(rounded, digits)})`
+    : `(${variable} + ${fmt(-rounded, digits)})`;
 }
 
 /** `vertexForm(2, 3, 1)` → "2(x − 3)² + 1". */

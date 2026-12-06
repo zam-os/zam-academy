@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import cellJson from "../cell.json";
 import coverage from "../coverage.json";
-import { ALL_LESSONS, findLessonById, lessonsForTrack, STAGES } from "../src/curriculum";
+import { ALL_LESSONS, findLessonById, lessonsForTrack, nextLesson, previousLesson, STAGES } from "../src/curriculum";
 import {
   checkTask,
   parseNumber,
@@ -107,6 +107,26 @@ describe("Lernpfad", () => {
         stage.id,
       ).toBeGreaterThan(0);
     }
+  });
+
+  it("keeps the arrows of a lesson inside the chosen Ausbildungsrichtung", () => {
+    const order = ALL_LESSONS.map((lesson) => lesson.id);
+    for (const track of ["alle", "T", "NT"] as const) {
+      const ids = lessonsForTrack(track).map((lesson) => lesson.id);
+      for (const lesson of ALL_LESSONS) {
+        const at = order.indexOf(lesson.id);
+        const expectedNext = ids.find((id) => order.indexOf(id) > at);
+        const expectedPrevious = [...ids].reverse().find((id) => order.indexOf(id) < at);
+        expect(nextLesson(lesson.id, track)?.id, `${lesson.id}: next in ${track}`).toBe(expectedNext);
+        expect(previousLesson(lesson.id, track)?.id, `${lesson.id}: previous in ${track}`).toBe(expectedPrevious);
+      }
+    }
+    // A card link may open a lesson of the other Ausbildungsrichtung; the arrows then skip it.
+    expect(nextLesson("g9-parameter", "NT")?.id).toBe("d1-differenzenquotient");
+    expect(previousLesson("g9-parameter", "NT")?.id).toBe("g8-sachkontext");
+    expect(nextLesson("v1-schraegbild", "NT")?.id).toBe("w1-zufallsexperiment");
+    expect(previousLesson("w1-zufallsexperiment", "T")?.id).toBe("p5-spatprodukt");
+    expect(nextLesson("d8-kurvendiskussion", "NT")?.id).toBe("w1-zufallsexperiment");
   });
 
   it("maps every Kompetenzerwartung of both Ausbildungsrichtungen to lessons, and every lesson to a competence of each of its Ausbildungsrichtungen", () => {
