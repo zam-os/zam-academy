@@ -1,0 +1,832 @@
+{
+  "curriculum": {
+    "NTG": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/informatik/ntg",
+      "snapshot": "tests/fixtures/curriculum-ntg.html.gz",
+      "curriculum_sha256": "85bcf1e8622e31ba8338e06f92b69b8cde9048e4943fb86a3b690b195574733d"
+    },
+    "late": {
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/informatik/mug_swg_sg",
+      "snapshot": "tests/fixtures/curriculum-late.html.gz",
+      "curriculum_sha256": "7a24019595027b4530b7f4151a1037cb5eda20fc708f0539f5309ec5a81485a6"
+    }
+  },
+  "checked": "2026-12-06",
+  "areas": [
+    {
+      "track": "NTG",
+      "lb": "1",
+      "title": "Graphen",
+      "hours": 10
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "title": "Codierung und Verschlüsselung",
+      "hours": 11
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "title": "Kommunikation in Netzwerken, Internet",
+      "hours": 10
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "title": "Künstliche Intelligenz",
+      "hours": 16
+    },
+    {
+      "track": "NTG",
+      "lb": "5",
+      "title": "Vertiefung",
+      "hours": 7
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "title": "Algorithmik",
+      "hours": 22
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "title": "Codierung und Verschlüsselung",
+      "hours": 11
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "title": "Kommunikation in Netzwerken, Internet",
+      "hours": 9
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "title": "Künstliche Intelligenz",
+      "hours": 12
+    }
+  ],
+  "rows": [
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 1,
+      "competence": "modellieren im Rahmen praktischer Fragestellungen vernetzte Strukturen als Graphen und klassifizieren diese anhand ihrer Eigenschaften.",
+      "lessons": [
+        "inf11-graphen"
+      ],
+      "evidence": "Model directed and weighted paths and distinguish weak connectivity, strong connectivity and cycles.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 2,
+      "competence": "implementieren mithilfe einer objektorientierten Programmiersprache und unter Verwendung einer Adjazenzmatrix die Datenstruktur Graph.",
+      "lessons": [
+        "inf11-graphen"
+      ],
+      "evidence": "Use the Java matrix class as a starting point for implementing a new graph in class.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 3,
+      "competence": "erläutern allgemein die Idee der Breitensuche, formulieren den zugehörigen Algorithmus und wenden diesen an konkreten Beispielen an.",
+      "lessons": [
+        "inf11-breitensuche"
+      ],
+      "evidence": "Follow the queue, mark visited vertices and trace edge-count layers.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 4,
+      "competence": "implementieren den Breitensuche-Algorithmus und modifizieren diesen in geeigneter, vom Anwendungskontext abhängiger Weise, z. B. bei der Auswahl oder Bearbeitung aller erreichbaren Knoten mit bestimmten Eigenschaften.",
+      "lessons": [
+        "inf11-breitensuche"
+      ],
+      "evidence": "Compare the effect of filtering returned vertices and removing traversable vertices. The JavaScript example supports a learner implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 5,
+      "competence": "analysieren und erläutern die Funktionsweise des Dijkstra-Algorithmus und wenden diesen an konkreten Beispielen an; dabei erkennen sie, dass Algorithmen ihren Alltag mitbestimmen.",
+      "lessons": [
+        "inf11-dijkstra"
+      ],
+      "evidence": "Compare route weights, apply relaxation and reconstruct a path from predecessor links.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 1,
+      "competence": "erläutern das Prinzip und die Bedeutung der Codierung von Information anhand geeigneter Beispiele aus der Informationstechnologie (z. B. Strichcode, RGB-Farbcode, QR-Code) sowie die Möglichkeit der Validierung codierter Information durch die Verwendung von Prüfsummen, z. B. GTIN, IBAN.",
+      "lessons": [
+        "inf11-codierung"
+      ],
+      "evidence": "Use RGB, a barcode and GTIN validation, with explicit examples of errors the check misses.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 2,
+      "competence": "codieren natürliche Zahlen binär und hexadezimal und führen entsprechende Decodierungen durch.",
+      "lessons": [
+        "inf11-zahlensysteme"
+      ],
+      "evidence": "Convert natural numbers between binary, decimal and hexadecimal and compare representations of bytes.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 3,
+      "competence": "erklären die Grundprinzipien symmetrischer und asymmetrischer Verschlüsselung.",
+      "lessons": [
+        "inf11-signaturen"
+      ],
+      "evidence": "Compare a shared secret with public/private key roles.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 4,
+      "competence": "wenden einfache symmetrische Verfahren zur Ver- und Entschlüsselung an (z. B. Caesar, Vigenère) und implementieren einen zugehörigen Algorithmus.",
+      "lessons": [
+        "inf11-caesar"
+      ],
+      "evidence": "Run shift and inverse shift in the workshop. The worked JavaScript function is a basis for a learner's own implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 5,
+      "competence": "bewerten Sicherheitsaspekte eines ausgewählten Verfahrens im Hinblick auf mögliche Angriffe, insbesondere durch die Brute-Force-Methode.",
+      "lessons": [
+        "inf11-caesar"
+      ],
+      "evidence": "Explain the limits of Caesar from its 26 shifts and preserved letter frequencies.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 6,
+      "competence": "erklären den Zweck und die prinzipielle Funktionsweise einer digitalen Signatur und beschreiben in diesem Zusammenhang die Bedeutung von Zertifikaten.",
+      "lessons": [
+        "inf11-signaturen"
+      ],
+      "evidence": "Explain the signature and certificate checks and observe what a document modification changes.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 1,
+      "competence": "erläutern die Struktur und Funktionsweise des Internets sowie die damit verbundene Adressierung von Geräten.",
+      "lessons": [
+        "inf11-adressen"
+      ],
+      "evidence": "Trace DNS resolution and distinguish MAC, IP and ports across local and routed links.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 2,
+      "competence": "strukturieren Kommunikationsvorgänge im Internet in aufeinander aufbauende Schichten und beschreiben so die Übermittlung elektronischer Daten; dabei erlangen sie ein grundlegendes Verständnis für die Bedeutung von Protokollen.",
+      "lessons": [
+        "inf11-schichten"
+      ],
+      "evidence": "Trace HTTP data through TCP, IP and Ethernet and diagnose errors by layer.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 3,
+      "competence": "implementieren einen einfachen Client, z. B. Anfordern einer Webseite.",
+      "lessons": [
+        "inf11-http-client"
+      ],
+      "evidence": "Use an injectable local JavaScript client with response status and connection error handling as the basis for independent implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 4,
+      "competence": "beschreiben das Zusammenspiel von Client und Server bei Webanwendungen, z. B. bei einer Fahrplanauskunft.",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ],
+      "evidence": "Trace a timetable request from browser to server and back as HTML.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 5,
+      "competence": "erläutern Chancen und Risiken des Internets, beurteilen ihren eigenen Umgang mit dessen Diensten und reflektieren dabei, wodurch der Schutz persönlicher Daten erhöht und die Gefahr des Missbrauchs minimiert werden kann.",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ],
+      "evidence": "Evaluate permissions, cookies, data minimisation and what HTTPS protects.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 1,
+      "competence": "diskutieren Ansätze zur Definition des Begriffs Künstliche Intelligenz (KI), beschreiben verschiedene Grundideen von Verfahren der KI (u. a. maschinelles Lernen) sowie ihre Anwendungsbereiche.",
+      "lessons": [
+        "inf11-ki-verfahren"
+      ],
+      "evidence": "Compare definitions of AI and distinguish rules, supervised, unsupervised and generative methods. Use the examples as prompts for a classroom discussion.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 2,
+      "competence": "erläutern die Funktionsweise eines ausgewählten Algorithmus maschinellen Lernens (k-nächste-Nachbarn-Algorithmus oder Entscheidungsbaum-Algorithmus) allgemein und an konkreten Beispielen.",
+      "lessons": [
+        "inf11-knn"
+      ],
+      "evidence": "Compute nearest neighbours, test the effect of k and explain majority voting.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 3,
+      "competence": "analysieren den Einfluss von Trainingsdaten und Parametern auf die Zuverlässigkeit der Ergebnisse eines Verfahrens maschinellen Lernens, ggf. unter Verwendung eines geeigneten Werkzeugs.",
+      "lessons": [
+        "inf11-knn",
+        "inf11-trainingsdaten"
+      ],
+      "evidence": "Change k in the point cloud and identify data, scaling and test choices that affect generalisation.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 4,
+      "competence": "erläutern die Funktionsweise eines künstlichen Neurons (Perzeptron) und beschreiben den grundsätzlichen Aufbau eines künstlichen neuronalen Netzes.",
+      "lessons": [
+        "inf11-perzeptron"
+      ],
+      "evidence": "Compute the weighted sum and threshold and trace outputs between layers.",
+      "status": "implemented"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 5,
+      "competence": "implementieren ein künstliches Neuron.",
+      "lessons": [
+        "inf11-perzeptron"
+      ],
+      "evidence": "The JavaScript neuron and simulated training step support an independent learner implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 6,
+      "competence": "nehmen zu ausgewählten aktuellen Einsatzmöglichkeiten der Künstlichen Intelligenz Stellung und bewerten Chancen und Risiken für Individuum und Gesellschaft.",
+      "lessons": [
+        "inf11-ki-entscheidung"
+      ],
+      "evidence": "Evaluate school use cases with concrete benefits, affected groups, safeguards and a route to challenge a decision. A class discussion remains open.",
+      "status": "supported"
+    },
+    {
+      "track": "NTG",
+      "lb": "5",
+      "position": 1,
+      "competence": "lösen eine weiterführende Problemstellung mit Bezug zu einem der Lernbereiche 1 bis 4, ggf. mit Methoden der Projektarbeit.",
+      "lessons": [
+        "inf11-projekt-modell",
+        "inf11-projekt-test"
+      ],
+      "evidence": "Use a guided extension of graph routing to plan, test and document accessible campus routes. Completing a team project requires classroom work.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 1,
+      "competence": "entwerfen und implementieren einfache Algorithmen unter Verwendung von Variablen und Wertzuweisungen, Kontrollstrukturen sowie Funktionsaufrufen. Hierbei verwenden sie eine geeignete visuelle oder textuelle Programmiersprache.",
+      "lessons": [
+        "inf11-variablen",
+        "inf11-schleifen"
+      ],
+      "evidence": "Trace sequences, assignments, conditionals and loops in JavaScript examples. Learners can apply the examples in their own program.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 2,
+      "competence": "strukturieren ihre Programme, indem sie eigene Funktionen definieren, ggf. mit Parametern und Rückgabewert.",
+      "lessons": [
+        "inf11-funktionen"
+      ],
+      "evidence": "Use arguments, return values and independent boundary tests. The worked function provides a starting point for an implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 3,
+      "competence": "nutzen eine vorhandene lineare Datenstruktur (Liste oder Feld), um Algorithmen zur Lösung angemessener Problemstellungen (z. B. Suche des Maximums) zu entwickeln und zu implementieren.",
+      "lessons": [
+        "inf11-listen"
+      ],
+      "evidence": "Trace a maximum scan over an array, with implementation and empty/all-negative test cases.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 4,
+      "competence": "testen ihre Implementierungen systematisch.",
+      "lessons": [
+        "inf11-funktionen",
+        "inf11-listen"
+      ],
+      "evidence": "Choose independent expectations and run boundary cases in short workshop scenarios.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 5,
+      "competence": "analysieren und erläutern die Funktionsweise eines Algorithmus mit Alltagsrelevanz (z. B. Sortieren, Kompression, kürzeste Wege) und wenden diesen an konkreten Beispielen an; dabei erkennen sie, dass Algorithmen ihren Alltag mitbestimmen.",
+      "lessons": [
+        "inf11-listen"
+      ],
+      "evidence": "Trace a bubble-sort pass and explain the part of the list it guarantees.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 1,
+      "competence": "erläutern das Prinzip und die Bedeutung der Codierung von Information anhand geeigneter Beispiele aus der Informationstechnologie (z. B. Strichcode, RGB-Farbcode, QR-Code) sowie die Möglichkeit der Validierung codierter Information durch die Verwendung von Prüfsummen, z. B. GTIN, IBAN.",
+      "lessons": [
+        "inf11-codierung"
+      ],
+      "evidence": "Use RGB, a barcode and GTIN validation, with explicit examples of errors the check misses.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 2,
+      "competence": "codieren natürliche Zahlen binär und hexadezimal und führen entsprechende Decodierungen durch.",
+      "lessons": [
+        "inf11-zahlensysteme"
+      ],
+      "evidence": "Convert natural numbers between binary, decimal and hexadecimal and compare representations of bytes.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 3,
+      "competence": "erklären die Grundprinzipien symmetrischer und asymmetrischer Verschlüsselung.",
+      "lessons": [
+        "inf11-signaturen"
+      ],
+      "evidence": "Compare a shared secret with public/private key roles.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 4,
+      "competence": "wenden einfache symmetrische Verfahren zur Ver- und Entschlüsselung an (z. B. Caesar, Vigenère) und implementieren einen zugehörigen Algorithmus.",
+      "lessons": [
+        "inf11-caesar"
+      ],
+      "evidence": "Run shift and inverse shift in the workshop. The worked JavaScript function is a basis for a learner's own implementation.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 5,
+      "competence": "bewerten Sicherheitsaspekte eines ausgewählten Verfahrens im Hinblick auf mögliche Angriffe, insbesondere durch die Brute-Force-Methode.",
+      "lessons": [
+        "inf11-caesar"
+      ],
+      "evidence": "Explain the limits of Caesar from its 26 shifts and preserved letter frequencies.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 6,
+      "competence": "erklären den Zweck und die prinzipielle Funktionsweise einer digitalen Signatur und beschreiben in diesem Zusammenhang die Bedeutung von Zertifikaten.",
+      "lessons": [
+        "inf11-signaturen"
+      ],
+      "evidence": "Explain the signature and certificate checks and observe what a document modification changes.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 1,
+      "competence": "erläutern die Struktur und Funktionsweise des Internets sowie die damit verbundene Adressierung von Geräten.",
+      "lessons": [
+        "inf11-adressen"
+      ],
+      "evidence": "Trace DNS resolution and distinguish MAC, IP and ports across local and routed links.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 2,
+      "competence": "strukturieren Kommunikationsvorgänge im Internet in aufeinander aufbauende Schichten und beschreiben so die Übermittlung elektronischer Daten; dabei erlangen sie ein grundlegendes Verständnis für die Bedeutung von Protokollen.",
+      "lessons": [
+        "inf11-schichten"
+      ],
+      "evidence": "Trace HTTP data through TCP, IP and Ethernet and diagnose errors by layer.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 3,
+      "competence": "beschreiben das Zusammenspiel von Client und Server bei Webanwendungen, z. B. bei einer Fahrplanauskunft.",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ],
+      "evidence": "Trace a timetable request from browser to server and back as HTML.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 4,
+      "competence": "erläutern Chancen und Risiken des Internets, beurteilen ihren eigenen Umgang mit dessen Diensten und reflektieren dabei, wodurch der Schutz persönlicher Daten erhöht und die Gefahr des Missbrauchs minimiert werden kann.",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ],
+      "evidence": "Evaluate permissions, cookies, data minimisation and what HTTPS protects.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 1,
+      "competence": "diskutieren Ansätze zur Definition des Begriffs Künstliche Intelligenz (KI), beschreiben verschiedene Grundideen von Verfahren der KI (u. a. maschinelles Lernen) sowie ihre Anwendungsbereiche.",
+      "lessons": [
+        "inf11-ki-verfahren"
+      ],
+      "evidence": "Compare definitions of AI and distinguish rules, supervised, unsupervised and generative methods. Use the examples as prompts for a classroom discussion.",
+      "status": "supported"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 2,
+      "competence": "erläutern die Idee eines ausgewählten Algorithmus maschinellen Lernens (k-nächste-Nachbarn-Algorithmus oder Entscheidungsbaum-Algorithmus) an konkreten Beispielen.",
+      "lessons": [
+        "inf11-knn"
+      ],
+      "evidence": "Compute nearest neighbours, test the effect of k and explain majority voting.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 3,
+      "competence": "analysieren den Einfluss von Trainingsdaten und Parametern auf die Zuverlässigkeit der Ergebnisse eines Verfahrens maschinellen Lernens, ggf. unter Verwendung eines geeigneten Werkzeugs.",
+      "lessons": [
+        "inf11-knn",
+        "inf11-trainingsdaten"
+      ],
+      "evidence": "Change k in the point cloud and identify data, scaling and test choices that affect generalisation.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 4,
+      "competence": "erläutern die Funktionsweise eines künstlichen Neurons (Perzeptron) und beschreiben den grundsätzlichen Aufbau eines künstlichen neuronalen Netzes.",
+      "lessons": [
+        "inf11-perzeptron"
+      ],
+      "evidence": "Compute the weighted sum and threshold and trace outputs between layers.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 5,
+      "competence": "simulieren ein künstliches Neuron.",
+      "lessons": [
+        "inf11-perzeptron"
+      ],
+      "evidence": "Simulate a weighted sum, threshold and training update locally.",
+      "status": "implemented"
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 6,
+      "competence": "nehmen zu ausgewählten aktuellen Einsatzmöglichkeiten der Künstlichen Intelligenz Stellung und bewerten Chancen und Risiken für Individuum und Gesellschaft.",
+      "lessons": [
+        "inf11-ki-entscheidung"
+      ],
+      "evidence": "Evaluate school use cases with concrete benefits, affected groups, safeguards and a route to challenge a decision. A class discussion remains open.",
+      "status": "supported"
+    }
+  ],
+  "contents": [
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 1,
+      "content": "Graph: Knoten, Kanten, Pfad, Erreichbarkeit von Knoten, Zyklus",
+      "lessons": [
+        "inf11-graphen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 2,
+      "content": "Eigenschaften von Graphen: gerichtet, (stark/schwach) zusammenhängend, bewertet/gewichtet, zyklenfrei",
+      "lessons": [
+        "inf11-graphen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 3,
+      "content": "Adjazenzmatrix",
+      "lessons": [
+        "inf11-graphen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "1",
+      "position": 4,
+      "content": "Breitensuche, Dijkstra-Algorithmus",
+      "lessons": [
+        "inf11-breitensuche",
+        "inf11-dijkstra"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 1,
+      "content": "binäre und hexadezimale Codierung von Zahlen (Binärsystem, Hexadezimalsystem), Bit, Byte",
+      "lessons": [
+        "inf11-zahlensysteme"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 2,
+      "content": "symmetrische und asymmetrische Verschlüsselung: Klartext, Geheimtext, Schlüssel",
+      "lessons": [
+        "inf11-caesar",
+        "inf11-signaturen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 3,
+      "content": "Brute-Force-Verfahren",
+      "lessons": [
+        "inf11-caesar"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "2",
+      "position": 4,
+      "content": "Authentifizierung, Integrität, digitale Signatur, kryptografische Hashfunktion, Zertifikat",
+      "lessons": [
+        "inf11-signaturen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 1,
+      "content": "Struktur und Funktionsweise des Internets: Client, Server, Router; Adressierung im Internet (MAC-Adresse, IP-Adresse, DNS, Port)",
+      "lessons": [
+        "inf11-adressen"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 2,
+      "content": "Schichtenmodell: Anwendungsschicht, Transportschicht, Vermittlungsschicht, Netzzugangsschicht",
+      "lessons": [
+        "inf11-schichten"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 3,
+      "content": "Protokolle zur Beschreibung der Kommunikation im Internet",
+      "lessons": [
+        "inf11-schichten",
+        "inf11-http-client"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "3",
+      "position": 4,
+      "content": "WWW als Beispiel eines Dienstes, Browser, HTML, Cookies",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 1,
+      "content": "Trainingsdaten, Testdaten",
+      "lessons": [
+        "inf11-trainingsdaten"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "4",
+      "position": 2,
+      "content": "Perzeptron, Delta-Lernregel",
+      "lessons": [
+        "inf11-perzeptron"
+      ]
+    },
+    {
+      "track": "NTG",
+      "lb": "5",
+      "position": 1,
+      "content": "Die Inhalte zu den weiterführenden Problemstellungen sind so zu wählen, dass kein Vorgriff auf Lernbereiche in den Jgst. 12 und 13 stattfindet.",
+      "lessons": [
+        "inf11-projekt-modell",
+        "inf11-projekt-test"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 1,
+      "content": "Variablenkonzept: Variable, Datentyp (Zahlen, Wahrheitswerte, Zeichenketten), Zuweisung",
+      "lessons": [
+        "inf11-variablen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 2,
+      "content": "Kontrollstrukturen: Sequenz, bedingte Anweisung, Wiederholung mit Bedingung, Wiederholung mit fester Anzahl",
+      "lessons": [
+        "inf11-variablen",
+        "inf11-schleifen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "1",
+      "position": 3,
+      "content": "Funktion: Parameter, Rückgabewert, Aufruf",
+      "lessons": [
+        "inf11-funktionen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 1,
+      "content": "binäre und hexadezimale Codierung von Zahlen (Binärsystem, Hexadezimalsystem), Bit, Byte",
+      "lessons": [
+        "inf11-zahlensysteme"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 2,
+      "content": "symmetrische und asymmetrische Verschlüsselung: Klartext, Geheimtext, Schlüssel",
+      "lessons": [
+        "inf11-caesar",
+        "inf11-signaturen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 3,
+      "content": "Brute-Force-Verfahren",
+      "lessons": [
+        "inf11-caesar"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "2",
+      "position": 4,
+      "content": "Authentifizierung, Integrität, digitale Signatur, kryptografische Hashfunktion, Zertifikat",
+      "lessons": [
+        "inf11-signaturen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 1,
+      "content": "Struktur und Funktionsweise des Internets: Client, Server, Router; Adressierung im Internet (MAC-Adresse, IP-Adresse, DNS, Port)",
+      "lessons": [
+        "inf11-adressen"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 2,
+      "content": "Schichtenmodell: Anwendungsschicht, Transportschicht, Vermittlungsschicht, Netzzugangsschicht",
+      "lessons": [
+        "inf11-schichten"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 3,
+      "content": "Protokolle zur Beschreibung der Kommunikation im Internet",
+      "lessons": [
+        "inf11-schichten"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 4,
+      "content": "WWW als Beispiel eines Dienstes, Browser, HTML, Cookies",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "3",
+      "position": 5,
+      "content": "Datenschutz",
+      "lessons": [
+        "inf11-web-datenschutz"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 1,
+      "content": "Trainingsdaten, Testdaten",
+      "lessons": [
+        "inf11-trainingsdaten"
+      ]
+    },
+    {
+      "track": "late",
+      "lb": "4",
+      "position": 2,
+      "content": "Perzeptron, Delta-Lernregel",
+      "lessons": [
+        "inf11-perzeptron"
+      ]
+    }
+  ],
+  "optional_lessons": []
+}
