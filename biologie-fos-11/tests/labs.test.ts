@@ -58,6 +58,9 @@ it("keeps earlier exploration goals checked while controls change", () => {
 
 it("models osmosis, nutrition, Meselson-Stahl, blood groups, photosynthesis and absorption accurately", () => {
   const osm = LABS.osmose.init();
+  expect(LABS.osmose.prompt).toContain("Saccharose");
+  expect(LABS.osmose.prompt).not.toContain("Salzkonzentration");
+  expect(LABS.osmose.readout(osm)).toContain("Saccharose");
   applyControl(osm, "aussen", "20");
   applyControl(osm, "zeit", 30);
   expect(LABS.osmose.goals(osm)).toSatisfy((goals: Array<{ met: boolean }>) =>
@@ -105,7 +108,15 @@ it("models osmosis, nutrition, Meselson-Stahl, blood groups, photosynthesis and 
   expect(LABS.fotosynthese.goals(elodea)[0].met).toBe(true);
 
   const spec = LABS.absorption.init();
+  applyControl(spec, "wellenlange", "450");
+  expect(LABS.absorption.readout(spec)).toContain("Chlorophylle");
+  expect(LABS.absorption.readout(spec)).toContain("Carotinoide");
+  applyControl(spec, "farbstoff", "carotin");
+  expect(LABS.absorption.readout(spec)).toContain("reines Carotin");
+  expect(LABS.absorption.readout(spec)).not.toContain("sowohl Chlorophylle als auch Carotinoide");
   applyControl(spec, "wellenlange", "540");
+  expect(LABS.absorption.readout(spec)).toContain("reines Carotin");
+  applyControl(spec, "farbstoff", "rohextrakt");
   expect(LABS.absorption.goals(spec)[1].met).toBe(true);
   expect(LABS.absorption.readout(spec)).toContain("Grünlücke");
 

@@ -330,7 +330,7 @@
       "Im Fotometer misst man anschließend, wie stark die gelösten Blattfarbstoffe Licht verschiedener Wellenlängen zwischen 400 nm (violettblau) und 700 nm (tiefrot) absorbieren. Chlorophyll a und b zeigen zwei ausgeprägte Absorptionsmaxima im blauen (ca. 430–460 nm) und im roten Bereich (ca. 640–665 nm), während sie grünes Licht (ca. 500–580 nm) überwiegend reflektieren und durchlassen („Grünlücke“) – genau deshalb erscheinen Blätter unserem Auge grün. Carotinoide absorbieren zusätzlich im blaugrünen Bereich und schützen den Fotosyntheseapparat vor Lichtschäden."
     ],
     "lab": "absorption",
-    "example": "Wandert die Laufmittelfront auf einer DC-Platte genau 80 mm weit und liegt der gelbe Xanthophyll-Fleck bei 36 mm sowie das blaugrüne Chlorophyll a bei 44 mm und orangefarbenes Carotin bei 72 mm, betragen die Rf-Werte: 36 : 80 = 0,45 (Xanthophyll), 44 : 80 = 0,55 (Chlorophyll a) und 72 : 80 = 0,90 (Carotin).",
+    "example": "Wandert die Laufmittelfront auf einer DC-Platte genau 80 mm weit und liegt das blaugrüne Chlorophyll a bei 36 mm, der gelbe Xanthophyll-Fleck bei 48 mm und orangefarbenes Carotin bei 72 mm, betragen die Rf-Werte: 36 : 80 = 0,45 (Chlorophyll a), 48 : 80 = 0,60 (Xanthophyll) und 72 : 80 = 0,90 (Carotin).",
     "takeaway": "Chromatografie trennt Blattfarbstoffe nach unterschiedlicher Löslichkeit und Adsorption (Rf-Wert); das Fotometer zeigt, dass Chlorophylle blaues und rotes Licht stark absorbieren und grünes Licht durch die Grünlücke weitgehend zurückwerfen.",
     "sourceIds": [
       "lehrplan",
@@ -439,7 +439,7 @@
       "Zur Prüfung abiotischer Belastungen plant man kontrollierte Schadstoffversuche an Pflanzen (z. B. Kresse- oder Weizenkeimung unter steigenden Konzentrationen gelöster Schwermetallionen, Tenside oder saurer/schwefeldioxidhaltiger Lösungen gegenüber einer Wasser-Kontrolle). Keimraten oder Pflanzengrößen vieler Einzelsamen werden statistisch über Mittelwert und Standardabweichung ausgewertet, um zufällige Ausreißer sicher von echten Schadwirkungen auf Membranen, Enzyme oder Wurzelwachstum zu trennen."
     ],
     "lab": "saprobien",
-    "example": "Findet ein Team im Bach zahlreiche Steinfliegen- und Köcherfliegenlarven sowie Flussflohkrebse bei 10 mg/l gelöstem O₂ und kaum Nitrit, ergibt die Berechnung des gewichteten Saprobienindex einen Wert von rund 1,45 – das Fließgewässer liegt im unbelasteten bis gering belasteten Bereich.",
+    "example": "Findet ein Team im Bach bei 10 mg/l gelöstem O₂ und kaum Nitrit Steinfliegenlarven (s = 1,0; Häufigkeit h = 4), Eintagsfliegenlarven (s = 1,5; h = 3) und Bachflohkrebse (s = 2,0; h = 3), ergibt der gewichtete Saprobienindex SI = (1,0 · 4 + 1,5 · 3 + 2,0 · 3) : (4 + 3 + 3) = 14,5 : 10 = 1,45 – das Fließgewässer liegt im unbelasteten bis gering belasteten Bereich (Güteklasse I–II).",
     "takeaway": "Saprobiensystem und Bodenanalyse nutzen Bioindikatoren unter Einhaltung des Tierschutzes als Langzeitzeugnis eines Lebensraums; statistisch geprüfte Keim- und Vitalitätstests zeigen die Dosiswirkung von Schadstoffen auf Lebewesen.",
     "sourceIds": [
       "lehrplan",

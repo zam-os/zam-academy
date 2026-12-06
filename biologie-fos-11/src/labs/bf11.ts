@@ -114,15 +114,15 @@ export const membrantransport: LabDef = {
 
 export const osmose: LabDef = {
   title: "Osmose, Turgor und Plasmolyse",
-  prompt: "Stelle die äußere Salzkonzentration und die Einwirkzeit ein. Beobachte Turgor und Ablösung der Zellmembran.",
+  prompt: "Stelle die äußere Saccharosekonzentration (Zuckerlösung) und die Einwirkzeit ein. Beobachte Turgor und Ablösung der Zellmembran.",
   init: () => ({ aussen: "8", zeit: 5 }),
   controls: () => [
-    choice("aussen", "Außenlösung", [["0", "0 % (hypotonisch)"], ["8", "8 % (isotonisch)"], ["20", "20 % (hypertonisch)"]]),
+    choice("aussen", "Außenlösung (Saccharose)", [["0", "0 % (hypotonisch)"], ["8", "8 % (isotonisch)"], ["20", "20 % (hypertonisch)"]]),
     range("zeit", "Einwirkzeit", 5, 30, 5, (v) => `${fmtDe(v)} min`),
   ],
   goals: (state) => [
-    { text: "Erzeuge im hypotonischen Bad (0 %) vollen Turgor.", met: state.aussen === "0" },
-    { text: "Löse in 20 %-Lösung (hypertonisch) eine Plasmolyse aus.", met: state.aussen === "20" },
+    { text: "Erzeuge im hypotonischen Bad (0 % Saccharose) vollen Turgor.", met: state.aussen === "0" },
+    { text: "Löse in 20 %-Saccharoselösung (hypertonisch) eine Plasmolyse aus.", met: state.aussen === "20" },
     { text: "Verfolge die Einstellung über mindestens 20 min.", met: result(state, "zeit", 5) >= 20 },
   ],
   draw: (state) => {
@@ -130,14 +130,14 @@ export const osmose: LabDef = {
     const turgor = state.aussen === "0" ? Math.round(62 + 34 * t) : state.aussen === "8" ? 55 : Math.max(4, Math.round(52 - 48 * t));
     const plasmo = state.aussen === "20" ? Math.round(25 + 70 * t) : 0;
     const water = state.aussen === "0" ? Math.round(80 + 16 * t) : state.aussen === "8" ? 72 : Math.round(70 - 38 * t);
-    return svg("osmose", "Zwiebelhautzelle im Osmosebad", `Außenlösung ${state.aussen} % nach ${state.zeit} min.`, [
+    return svg("osmose", "Zwiebelhautzelle im Osmosebad", `Saccharoselösung ${state.aussen} % nach ${state.zeit} min.`, [
       ["Zellsaft-Wasseranteil", water, "var(--f-blue)"],
       ["Turgor-Innendruck", turgor, "var(--f-green)"],
       ["Plasmolysegrad", plasmo, "var(--f-red)"],
     ]);
   },
   readout: (state) =>
-    `Bei ${state.aussen} % Außenkonzentration nach ${state.zeit} min ${state.aussen === "0" ? "strömt Wasser ein und hält den Turgor hoch" : state.aussen === "8" ? "stehen Einstrom und Ausstrom im isotonischen Gleichgewicht" : "verlässt Wasser die Vakuole osmotisch und löst eine deutliche Plasmolyse aus"}.`,
+    `Bei ${state.aussen} % Saccharose nach ${state.zeit} min ${state.aussen === "0" ? "strömt Wasser ein und hält den Turgor hoch" : state.aussen === "8" ? "stehen Einstrom und Ausstrom im isotonischen Gleichgewicht" : "verlässt Wasser die Vakuole osmotisch und löst eine deutliche Plasmolyse aus"}.`,
 };
 
 export const bakterienwachstum: LabDef = {
@@ -456,15 +456,32 @@ export const absorption: LabDef = {
     const abs =
       wl === "450" ? (isExtract ? 92 : 84) : wl === "540" ? 14 : wl === "660" ? (isExtract ? 86 : 6) : 3;
     const refl = 100 - abs;
-    const rotWeight = wl === "660" && isExtract ? 86 : wl === "450" ? 90 : 12;
+    const rotWeight = wl === "660" && isExtract ? 86 : wl === "450" ? (isExtract ? 90 : 52) : 12;
     return svg("absorption", "Lichtabsorption im Fotometer", `${state.farbstoff === "rohextrakt" ? "Chlorophyll a/b + Carotinoide" : "nur Carotin"} bei ${wl} nm.`, [
       ["Lichtabsorption", abs, "var(--f-green)"],
       ["Reflexion / Durchlass", refl, "var(--f-blue)"],
       ["Antrieb Fotosynthese", rotWeight, "var(--f-amber)"],
     ]);
   },
-  readout: (state) =>
-    `Bei ${state.wellenlange} nm ${state.wellenlange === "540" ? "liegt die Grünlücke: grünes Licht wird überwiegend zurückgeworfen, deshalb erscheinen Blätter grün" : state.wellenlange === "450" ? "absorbieren sowohl Chlorophylle als auch Carotinoide stark blaues Licht" : state.wellenlange === "660" ? (state.farbstoff === "rohextrakt" ? "absorbiert Chlorophyll stark im Roten, während reines Carotin hier kaum aufnimmt" : "nimmt reines Carotin rotes Licht kaum auf") : "fällt die Absorption am langwelligen Rand fast auf null ab"}.`,
+  readout: (state) => {
+    const isExtract = state.farbstoff === "rohextrakt";
+    if (state.wellenlange === "540") {
+      return isExtract
+        ? "Bei 540 nm liegt die Grünlücke des Blattextrakts: grünes Licht wird überwiegend zurückgeworfen, deshalb erscheinen Blätter grün."
+        : "Bei 540 nm nimmt reines Carotin kaum grünes Licht auf; zusammen mit dem durchgelassenen roten Bereich entsteht seine gelb-orange Farbe.";
+    }
+    if (state.wellenlange === "450") {
+      return isExtract
+        ? "Bei 450 nm absorbieren im Blattextrakt sowohl Chlorophylle als auch Carotinoide stark blaues Licht."
+        : "Bei 450 nm zeigt reines Carotin sein starkes Absorptionsmaximum im blauen Lichtbereich (Chlorophyll ist in dieser Probe nicht enthalten).";
+    }
+    if (state.wellenlange === "660") {
+      return isExtract
+        ? "Bei 660 nm absorbiert Chlorophyll stark im Roten, während reines Carotin hier kaum aufnimmt."
+        : "Bei 660 nm nimmt reines Carotin rotes Licht kaum auf.";
+    }
+    return "Bei 720 nm fällt die Absorption am langwelligen Rand fast auf null ab.";
+  },
 };
 
 export const saprobien: LabDef = {

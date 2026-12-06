@@ -339,7 +339,7 @@ const osmoseScene = () =>
   </g>
   ${labelBand(68, 244, 152, "Wassereinstrom", P.blue)}
   ${labelBand(282, 244, 152, "Netto = 0", P.teal)}
-  ${labelBand(496, 244, 166, "Wasserverlust (Salz)", P.red)}`;
+  ${labelBand(492, 244, 174, "Wasserverlust (hyperton.)", P.red)}`;
 
 /* ---------- LB 4: Mikrobiologie ---------- */
 
