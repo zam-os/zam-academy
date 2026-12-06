@@ -588,10 +588,10 @@
 			"4.2"
 		],
 		"paragraphs": [
-			"Im Deutschen stützt eine klare Satzarchitektur das Denken: Während gleichgeordnete Hauptsätze (Parataxe) tempo- und bildreich aufreihen, ordnet ein überlegtes Satzgefüge (Hypotaxe) Ursachen, Bedingungen und Einräumungen in Haupt- und Nebensätze. Typisch für das Deutsche ist die Satzklammer (z. B. Hilfsverb im linken Feld und Partizip oder Infinitiv ganz rechts), während das Nachfeld — die Ausklammerung hinter das Verbende — besonders lange Vergleiche oder Nebensätze entlastet.",
+			"Im Deutschen stützt eine klare Satzarchitektur das Denken: Während gleichgeordnete Hauptsätze (Parataxe) tempo- und bildreich aufreihen, ordnet ein überlegtes Satzgefüge (Hypotaxe) Ursachen, Bedingungen und Einräumungen in Haupt- und Nebensätze. Typisch für das Deutsche ist die Satzklammer aus linker Satzklammer (finites Verb; davor liegt das Vorfeld) und rechter Satzklammer (z. B. Partizip, Infinitiv oder Verbzusatz), die das Mittelfeld umschließt. Im Nachfeld hinter der rechten Satzklammer stehen Nebensätze an ihrer gewöhnlichen Stelle; rückt dagegen ein sonst im Mittelfeld erwartetes Satzglied — etwa ein langer Vergleich oder eine schwere Präpositionalgruppe — hinter die rechte Satzklammer, spricht man von Ausklammerung.",
 			"Über die Satzgrenze hinaus knüpfen Kohäsionsmittel das Textnetz zusammen: Pro-Formen (Pronomen wie „sie“, „dessen“, „daraus“ oder Adverbien wie „deshalb“) verweisen auf bereits genannte Textgrößen zurück (anaphorisch) oder voraus (kataphorisch). Deiktika (Zeigwörter wie „hier“, „damals“, „heute“, „dieser“) verankern Raum, Zeit und Sprecherblickwinkel im Text. Beispiel: In „Hier durch die Schantz vnd Stadt / rinnt allzeit frisches Blutt“ zieht das Lokal-Deiktikon „Hier“ den Betrachter mitten auf das Schlachtfeld von 1636."
 		],
-		"material": "Textauszug zur syntaktischen und textgrammatischen Analyse:\n„Andreas Gryphius schrieb sein berühmtestes Sonett mitten im Dreißigjährigen Krieg. Hier zeigt er keine abstrakte Theorie, sondern konkrete Zerstörung vor Ort. Obwohl diese Verse fast vierhundert Jahre alt sind, wirken sie bis heute eindringlich, weil sie die Angst hinter den Zahlen spürbar machen – deutlicher als jeder nüchterne Chronikbericht.“",
+		"material": "Textauszug zur syntaktischen und textgrammatischen Analyse:\n„Andreas Gryphius schrieb sein berühmtestes Sonett mitten im Dreißigjährigen Krieg. Hier zeigt er keine abstrakte Theorie, sondern konkrete Zerstörung vor Ort. Obwohl diese Verse fast vierhundert Jahre alt sind, haben sie die Angst hinter den Zahlen bis heute eindringlicher bewahrt als jeder nüchterne Chronikbericht.“",
 		"materialLabel": "Analysetext mit Verweisnetz",
 		"sourceIds": [
 			"gryphius-thraenen",
@@ -605,14 +605,14 @@
 		},
 		"cases": [
 			{
-				"prompt": "Welcher Fachbegriff beschreibt die Konstruktion „– deutlicher als jeder nüchterne Chronikbericht“ am Ende des letzten Satzes?",
+				"prompt": "Welcher Fachbegriff beschreibt die Stellung von „als jeder nüchterne Chronikbericht“ hinter der rechten Satzklammer „bewahrt“?",
 				"options": [
-					"Ausklammerung ins Nachfeld nach der Verbklammer („spürbar machen“), um den Vergleichssatz lesbar abzuheben",
+					"Ausklammerung des Vergleichsglieds ins Nachfeld hinter die rechte Satzklammer („bewahrt“), um das Mittelfeld zu entlasten",
 					"Reine Reihung zweier unverbundener Hauptsätze",
 					"Ein Satzabbruch ohne Verb"
 				],
-				"answer": "Ausklammerung ins Nachfeld nach der Verbklammer („spürbar machen“), um den Vergleichssatz lesbar abzuheben",
-				"feedback": "Der Vergleich tritt hinter das schließende Verb („spürbar machen“) und erhält dadurch besonderen Nachdruck."
+				"answer": "Ausklammerung des Vergleichsglieds ins Nachfeld hinter die rechte Satzklammer („bewahrt“), um das Mittelfeld zu entlasten",
+				"feedback": "Das Vergleichsglied („als jeder nüchterne Chronikbericht“) gehört zu „eindringlicher“ im Mittelfeld, tritt aber hinter die rechte Satzklammer „bewahrt“ ins Nachfeld und erhält dadurch Gewicht."
 			},
 			{
 				"prompt": "Welche Funktion übernehmen „Hier“ (Satz 2) und „diese Verse“ / „sie“ (Satz 3) im Text?",
@@ -628,7 +628,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Analysiere alle drei Sätze des Materials im Hinblick auf Satzbauplan (Hauptsatz vs. Hypotaxe/Klammer) sowie auf mindestens zwei Kohäsionsmittel (Deiktika oder Pro-Formen) und erkläre deren Funktion.",
-				"model": "Satz 1 eröffnet einfach und sachlich als Hauptsatz. Satz 2 schließt mit dem Deiktikon „Hier“ unmittelbar an das genannte Sonett an und spitzt durch die Antithese „keine abstrakte Theorie, sondern konkrete Zerstörung“ zu. Satz 3 entfaltet eine klare Hypotaxe: Er beginnt mit einem Konzessivsatz („Obwohl …“), verankert sich über die Pro-Formen „diese Verse“ und „sie“ sowie das Zeit-Deiktikon „bis heute“, begründet im Kausalsatz („weil …“) und entlastet die Satzklammer am Schluss durch die Ausklammerung „deutlicher als jeder nüchterne Chronikbericht“.",
+				"model": "Satz 1 eröffnet einfach und sachlich als Hauptsatz. Satz 2 schließt mit dem Deiktikon „Hier“ unmittelbar an das genannte Sonett an und spitzt durch die Antithese „keine abstrakte Theorie, sondern konkrete Zerstörung“ zu. Satz 3 entfaltet eine klare Hypotaxe mit Satzklammer: Im Vorfeld steht ein Konzessivsatz („Obwohl …“), die linke Satzklammer bildet „haben“, im Mittelfeld verknüpfen die Pro-Form „sie“ und das Zeit-Deiktikon „bis heute“ den Rückbezug bis zu „eindringlicher“, die rechte Satzklammer schließt mit „bewahrt“, und das Vergleichsglied „als jeder nüchterne Chronikbericht“ wird ins Nachfeld ausgeklammert.",
 				"criteria": [
 					"Hypotaxe und Ausklammerung genau bestimmt",
 					"Zwei Pro-Formen oder Deiktika benannt",
@@ -637,7 +637,7 @@
 			},
 			"2": {
 				"prompt": "Verwandle folgende holprige Hauptsatzreihe in ein gut gebautes Satzgefüge mit Konzessiv- und Kausalbeziehung, eindeutiger Pro-Form und bewusster Ausklammerung: „Lessing schrieb ein Bürgerdrama. Der Prinz hat große Macht. Der Prinz missbraucht seine Macht. Das erschüttert bis heute. Das wirkt schärfer als viele Zeitungsartikel.“",
-				"model": "Obwohl der Prinz in Lessings bürgerlichem Trauerspiel über unbegrenzte politische Macht verfügt, missbraucht er sie für rein private Wünsche — ein Verhalten, das bis heute tief erschüttert, weil es jede Verlässlichkeit zerstört, schärfer als mancher zeitgenössische Zeitungsartikel. (Alternativ als zwei klar gebaute Sätze: In seinem bürgerlichen Trauerspiel zeigt Lessing einen Prinzen, der seine unumschränkte Macht privat missbraucht. Obwohl dieses Stück aus dem Jahr 1772 stammt, erschüttert es bis heute — wirksamer als mancher aktuelle Leitartikel.)",
+				"model": "Obwohl Lessings bürgerliches Trauerspiel aus dem Jahr 1772 stammt, hat es den fürstlichen Machtmissbrauch bis heute schärfer bloßgestellt als viele aktuelle Zeitungsartikel, weil der Prinz sein Amt ungehemmt für private Wünsche benutzt. (Alternativ als zwei klar gebaute Sätze: In seinem bürgerlichen Trauerspiel zeigt Lessing einen Prinzen, der seine Macht privat missbraucht, weil ihm jedes Rechtsgefühl fehlt. Obwohl dieses Stück aus dem Jahr 1772 stammt, hat es diesen Missbrauch bis heute wirksamer entlarvt als mancher aktuelle Leitartikel.)",
 				"criteria": [
 					"Konzessiv- und Begründungsgefüge sauber gebildet",
 					"Eindeutiges Verweisnetz genutzt",
@@ -651,8 +651,8 @@
 			"steps": [
 				{
 					"label": "Satzklammer",
-					"text": "Vorfeld · Verb 1 · Mittelfeld · Verb 2",
-					"detail": "Der Rahmen zwischen finitem Verb und Prädikatsende hält komplexe Angaben zusammen.",
+					"text": "Vorfeld · Linke Klammer · Mittelfeld · Rechte Klammer",
+					"detail": "Die Satzklammer aus finitem Verb („haben“) und Partizip („bewahrt“) rahmt das Mittelfeld ein; das Vorfeld liegt davor.",
 					"blocks": [
 						{
 							"text": "Obwohl diese Verse alt sind,",
@@ -660,14 +660,19 @@
 							"tone": "detail"
 						},
 						{
-							"text": "wirken sie",
+							"text": "haben",
 							"label": "Linke Klammer",
 							"tone": "predicate"
 						},
 						{
-							"text": "bis heute eindringlich",
+							"text": "sie die Angst … eindringlicher",
 							"label": "Mittelfeld",
 							"tone": "subject"
+						},
+						{
+							"text": "bewahrt",
+							"label": "Rechte Klammer",
+							"tone": "predicate"
 						}
 					]
 				},
@@ -691,15 +696,20 @@
 				{
 					"label": "Ausklammerung",
 					"text": "Entlastung ins Nachfeld",
-					"detail": "Der Vergleich hinter „spürbar machen“ verhindert Schachtelung und setzt den Schlussakzent.",
+					"detail": "Das Vergleichsglied hinter der rechten Satzklammer „bewahrt“ schließt an „eindringlicher“ an und entlastet das Mittelfeld.",
 					"blocks": [
 						{
-							"text": "weil sie die Angst spürbar machen",
-							"label": "Klammerende",
+							"text": "… bis heute eindringlicher",
+							"label": "Mittelfeld",
+							"tone": "detail"
+						},
+						{
+							"text": "bewahrt",
+							"label": "Rechte Klammer",
 							"tone": "predicate"
 						},
 						{
-							"text": "– deutlicher als jeder Chronikbericht",
+							"text": "als jeder Chronikbericht",
 							"label": "Nachfeld",
 							"tone": "subject"
 						}

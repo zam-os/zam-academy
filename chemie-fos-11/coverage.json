@@ -1,0 +1,1622 @@
+{
+  "schema": 1,
+  "checked": "2026-12-06",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/t",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/abu",
+    "S": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/chemie/s"
+  },
+  "curriculum_sha256": {
+    "T": "3ab28382d5aa4f8e42eb1f5c624fa4e7818147dc64fd6205491329661817d910",
+    "ABU": "c4ba17a307d815e96959c53183e61d9fb9a27391e54d71d155898f975af293de",
+    "S": "2d89d286dd6bac734dbe8296c28adf936d4dfb608983ef62e5dae2f34d55606d"
+  },
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "chemie",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2017/18)",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie (Fachlehrplan gültig ab Schuljahr 2017/18)",
+    "S": "Sozialwesen (Fachlehrplan gültig ab Schuljahr 2017/18)"
+  },
+  "learning_areas": {
+    "T": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 14
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 14
+      },
+      {
+        "lb": 5,
+        "title": "Stöchiometrie",
+        "hours": 6
+      },
+      {
+        "lb": 6,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 16
+      },
+      {
+        "lb": 7,
+        "title": "Chemisches Praktikum",
+        "hours": null
+      }
+    ],
+    "ABU": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 14
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 14
+      },
+      {
+        "lb": 5,
+        "title": "Stöchiometrie",
+        "hours": 6
+      },
+      {
+        "lb": 6,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 16
+      },
+      {
+        "lb": 7,
+        "title": "Chemisches Praktikum",
+        "hours": null
+      }
+    ],
+    "S": [
+      {
+        "lb": 1,
+        "title": "Wie Chemiker denken und arbeiten",
+        "hours": null
+      },
+      {
+        "lb": 2,
+        "title": "Aufbau des Periodensystems",
+        "hours": 6
+      },
+      {
+        "lb": 3,
+        "title": "Salze und Ionenbindung",
+        "hours": 12
+      },
+      {
+        "lb": 4,
+        "title": "Molekulare Stoffe und Elektronenpaarbindung",
+        "hours": 14
+      },
+      {
+        "lb": 5,
+        "title": "Säure-Base-Reaktionen",
+        "hours": 12
+      },
+      {
+        "lb": 6,
+        "title": "Biomoleküle",
+        "hours": 12
+      }
+    ]
+  },
+  "optional_lessons": [],
+  "scope_note": "LehrplanPLUS führt für Chemie 11 an der Fachoberschule drei Fachlehrpläne: Technik (T), Agrarwirtschaft, Bio- und Umwelttechnologie (ABU) und Sozialwesen (S). T und ABU haben dieselben sieben Lernbereiche mit kleinen Unterschieden (Schmiermittel bzw. Lösungsmittel, Kontexte der Stöchiometrie, Pflanzenfarbstoffe und Acidität nur in T). S hat sechs Lernbereiche: ohne Stöchiometrie und Chemisches Praktikum, dafür mit Biomolekülen. Lernbereich 1 begleitet das Schuljahr; die Stunden des Chemischen Praktikums (LB 7) sind in LB 1 bis 6 eingerechnet, deshalb dürfen Zeilen der LB 7 auf Lektionen anderer Lernbereiche verweisen. Die Kompetenzerwartungen stehen wortgleich wie auf den abgerufenen Seiten. Echte Schülerexperimente, Recherche im Sicherheitsdatenblatt, Molekülbaukästen und Programme zur Moleküldarstellung finden im Unterricht statt; solche Zeilen tragen den Status „supported“.",
+  "outside_app": [
+    "Schülerexperimente im Fachraum (Salzbildung, Elektrolyse, Nachweise, Destillation, Chromatografie, Titration, Seife, Denaturierung)",
+    "Recherche in Sicherheitsdatenblättern und Gefahrstoffdatenbanken",
+    "Molekülbaukästen und Programme zur Moleküldarstellung",
+    "Protokolle und Präsentationen"
+  ],
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "recherchieren die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Haushalts- und ausgewählten Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "gefahrstoffe-laborregeln: GHS-Piktogramme, Signalwörter, H- und P-Sätze, Laborregeln und getrennte Entsorgung an Haushalts- und Laborchemikalien; Modellversuch ordnet Maßnahmen zu. Die Recherche im Sicherheitsdatenblatt und die Umsetzung im Fachraum geschehen im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "setzen grundlegende naturwissenschaftliche Arbeitstechniken bei der Durchführung einfacher selbst geplanter oder angeleiteter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen zunächst angeleitet und im Jahresverlauf zunehmend selbständig die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung",
+        "laborgeraete"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Versuchsplan mit einer Variablen, Messreihe mit Mittelwert (Modell messreihe); formelsprache-darstellung: Tabellen, Diagramme, Größe, Symbol und Einheit. Die Experimente selbst führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "leiten aus einfach strukturierten Phänomenen des Alltags und der Technik chemische Fragestellungen ab, planen hypothesengeleitet qualitative und quantitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Fragestellung und Hypothese (Wenn …, dann …, weil …), Versuchsplanung mit Variablenkontrolle an Alltagsbeispielen. Durchführung im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, setzen die Daten zu den Eingangshypothesen in Beziehung und leiten anschließend Trends und Beziehungen ab.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "zwischenmolekulare-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: zufällige und systematische Fehler, Mittelwert, Bezug zur Hypothese (Modell messreihe, Aufgaben messreihe-auswerten); zwischenmolekulare-wechselwirkungen: Trends in Siedetemperaturen ableiten."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: Erkenntnisweg von der Frage zur Auswertung, Falsifikation, Grenzen der Verallgemeinerung."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung und Erklärung von Aufbau, Eigenschaften und Reaktionen von Stoffen sowie der Wechselwirkungen der Teilchen untereinander. Dabei beurteilen sie die Eignung verschiedener Modelle und erkennen deren Eigenschaften, Aussagekraft und Grenzen von Modellen.",
+      "lessons": [
+        "stoff-teilchen-modelle",
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: materielle und ideelle Modelle, Aussagekraft und Grenzen, Elektronendichteverteilung; energiestufen-pse und orbitale-kaestchen: zwei Atommodelle im Vergleich."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "unterscheiden bei der exakten Beschreibung chemischer Zusammenhänge sicher zwischen der Stoff- und Teilchenebene und verwenden die Fach- und Alltagssprache korrekt, wobei sie auch Ungenauigkeiten in der Alltagssprache identifizieren.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: Stoff- und Teilchenebene, Ungenauigkeiten der Alltagssprache („Zucker schmilzt im Tee“, „Salzmoleküle“)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen, zur Beschreibung der Veränderungen bei chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Summen-, Valenzstrich-, Keilstrich- und Skelettformel, Ionen-, Partial- und Formalladung (Modell darstellung); valenzstrichformeln: Valenzstrichformeln und Formalladung."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Reaktionsschema, Reaktionsgleichung und Teilgleichungen; salzbildung-redox: Teil- und Gesamtgleichungen der Salzbildung (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Werbung und Fachtext unterscheiden, Quellen nach Autor, Interesse und Daten prüfen, ungenaue Begriffe („chemiefrei“) mit Fachwissen klären."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "bewerten selbständig chemische Sachverhalte, indem sie Pro- und Kontra- Argumente finden und vergleichen.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Pro- und Kontra-Argumente zu Streusalz und Splitt, gewichtete Bewertungsmatrix (Modell bewertungsmatrix, Aufgaben matrix-rechnen)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "atombau-isotope: Protonen, Neutronen, Elektronen, Kernladungs- und Nukleonenzahl, Isotope, mittlere Atommasse (Modell atomkern, Aufgaben nukleonen)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "energiestufen-pse: Besetzung der Energiestufen, Periode und Hauptgruppe (Modell schalenmodell); orbitale-kaestchen: Energieprinzip, Pauli-Prinzip, Hund'sche Regel in der Kästchenschreibweise (Modell kaestchen, Aufgaben ungepaart)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "edelgas-ionenladung: Valenzelektronen, Edelgaskonfiguration und Ladung der Atom-Ionen (Modell ionenladung, Aufgaben ionenladung)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "reaktionsgleichungen: Wortgleichung in Formeln übertragen und ausgleichen (Modell ausgleichen, Aufgaben koeffizienten)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "kennzeichen-energie: Stoffumwandlung und Energieumsatz, exotherm und endotherm, Aktivierungsenergie, Abgrenzung physikalischer Vorgänge (Modellversuch energie-reaktion)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "salzbildung-redox: Oxidation, Reduktion, Donator-Akzeptor-Prinzip, Teil- und Gesamtgleichungen (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "verhaeltnisformeln",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Zusammensetzung von Salzen aus Ionenladungen; salzbildung-redox: Bilden und Entladen von Ionen nach dem Donator-Akzeptor-Konzept."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "vergleichen freiwillig ablaufende Redoxreaktionen und erzwungene Redoxreaktionen (Elektrolyse), um die Reversibilität dieser Reaktionen abzuleiten.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "implemented",
+      "evidence": "elektrolyse-akku: freiwillige Reaktion von Zink mit Iod und erzwungene Elektrolyse von Zinkiodid, Reversibilität, Akku (Modell elektrolyse-zinkiodid)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Verhältnisformeln mit Hauptgruppen-, Nebengruppen- und Molekül-Ionen (Modell salzformel, Aufgaben ionen-pro-formeleinheit)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "ionengitter-eigenschaften: Ionengitter und Ionenbindung, Schmelztemperatur, Sprödigkeit, Leitfähigkeit (Modell ionengitter)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "elektronenpaarbindung: gemeinsame Elektronenpaare, Edelgasregel, Einfach- und Mehrfachbindungen (Modell bindungsbaukasten)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "valenzstrichformeln: Verfahren über die Gesamtvalenzelektronen, Formalladung, Mesomerie am SO₃ (Modell valenzstrich, Aufgaben gesamtvalenzelektronen)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "molekuele-benennen: Zahlwörter bei anorganischen Molekülen (Modell nomenklatur-anorganisch); kohlenwasserstoffe-iupac: Alkane, Alkene, Alkine (Modell kw-baukasten, Aufgaben kw-formeln); alkohole: Alkanole, funktionelle Gruppe (Modell alkohol-baukasten)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "epa-raeumlicher-bau: linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal mit Bindungswinkeln (Modell epa)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "polaritaet-dipol: Elektronegativität, ΔEN, Partialladungen, Molekülpolarität, Ablenkung eines Flüssigkeitsstrahls (Modell dipol-wasserstrahl, Aufgaben delta-en)."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe, erklären Unterschiede mithilfe ihrer Teilchenstruktur und den auftretenden zwischenmolekularen Wechselwirkungen und beurteilen dadurch die Eignung ausgewählter Stoffe (z. B. Grafit, langkettige Alkane) als Schmiermittel.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "schmier-loesemittel"
+      ],
+      "status": "implemented",
+      "evidence": "zwischenmolekulare-wechselwirkungen: Siedetemperatur und Viskosität (Modell siedetemperatur); loeslichkeit: Löslichkeit nach der Polarität (Modell loeslichkeit); schmier-loesemittel: Eignung von Grafit und langkettigen Alkanen als Schmiermittel (Modellversuch schmier-loesemittel)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "stellen mathematische Zusammenhänge zwischen ausgewählten chemischen Größen her und lösen damit Aufgabenstellungen alltäglicher und großtechnischer Phänomene rechnerisch anhand einfacher stöchiometrischer Formeln.",
+      "lessons": [
+        "stoffmenge-molare-masse",
+        "molares-volumen"
+      ],
+      "status": "implemented",
+      "evidence": "stoffmenge-molare-masse: n = m/M, N = n · Nₐ (Modell stoffmenge, Aufgaben stoffmenge); molares-volumen: V = n · Vₘ und Satz von Avogadro (Modell gasvolumen, Aufgaben molares-volumen)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "leiten Stoffmengenverhältnisse aus Reaktionsgleichungen ab und nutzen diese, um mithilfe einheitlich strukturierter stöchiometrischer Berechnungen quantitative Zusammenhänge bei chemischen Reaktionen darzustellen.",
+      "lessons": [
+        "stoffmengenverhaeltnis"
+      ],
+      "status": "implemented",
+      "evidence": "stoffmengenverhaeltnis: vierstufiges Rechenschema m(A) → n(A) → n(B) → m(B) (Modell stoechiometrie, Aufgaben stoechiometrie)."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beurteilen quantitative Aspekte alltäglicher oder großtechnischer Prozesse in Bezug auf nachhaltiges, ressourcen- und umweltschonendes Handeln.",
+      "lessons": [
+        "stoechiometrie-nachhaltig"
+      ],
+      "status": "implemented",
+      "evidence": "stoechiometrie-nachhaltig: Kraftstoffverbrauch und Kohlenstoffdioxid, Rohstoffbedarf der Aluminiumgewinnung, Bewertung im Hinblick auf Nachhaltigkeit (Aufgaben nachhaltig-rechnen mit Kontext Technik)."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften und erörtern die Bedeutung von sauren und basischen Lösungen in Alltag, Natur und Technik.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "saure-basische-loesungen: Beispiele und Bedeutung saurer und basischer Lösungen, Stoffeigenschaften (Modellversuch eigenschaften-loesungen)."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "implemented",
+      "evidence": "indikatoren-ph: pH-Skala als einfaches Hilfsmittel zum Einordnen von stark sauer bis stark basisch; laut Fachlehrplan „keine quantitativen Zusammenhänge“, also keine pH-Rechnung (Modell indikator)."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen",
+        "korrespondierende-paare"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: Säuren als Protonendonatoren, Basen als Protonenakzeptoren (Modellversuch saeure-base-teilchen)."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: acide H-Atome, freie Elektronenpaare und Ladung in Valenzstrichformeln."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "beschreiben saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "implemented",
+      "evidence": "saeure-saure-loesung: Säure und saure Lösung, Base und basische Lösung, Oxonium- und Hydroxid-Ionen, Wasser als Ampholyt (Modell springbrunnen)."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "leiten die Reversibilität von Protonenübergängen aus experimentellen Beobachtungen ab und kennzeichnen korrespondierende Säure-Base-Paare in Reaktionsgleichungen.",
+      "lessons": [
+        "korrespondierende-paare"
+      ],
+      "status": "implemented",
+      "evidence": "korrespondierende-paare: Synthese und Thermolyse von Ammoniumchlorid, korrespondierende Säure-Base-Paare."
+    },
+    {
+      "track": "T",
+      "lb": 6,
+      "competence": "charakterisieren Reaktionen zwischen sauren und basischen Lösungen als Neutralisationsreaktionen und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "implemented",
+      "evidence": "neutralisation: Neutralisation als Protonenübergang von Oxonium- auf Hydroxid-Ionen (Modell neutralisation)."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beachten die Sicherheitsbestimmungen in den Fachräumen gemäß § 14 GefStoffV, um beim Umgang mit Chemikalien und Laborgeräten sicher zu arbeiten.",
+      "lessons": [
+        "laborgeraete",
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "laborgeraete und gefahrstoffe-laborregeln: Sicherheitsbestimmungen im Fachraum, Unterweisung nach § 14 GefStoffV, Schutzmaßnahmen. Das sichere Arbeiten selbst geschieht im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bauen selbständig vorgegebene Versuchsapparaturen auf und nutzen dabei Informationen über die Bezeichnung und den Umgang mit Laborgeräten.",
+      "lessons": [
+        "laborgeraete"
+      ],
+      "status": "supported",
+      "evidence": "laborgeraete: Bezeichnung und Verwendung der Laborgeräte, Aufbau einer Destillationsapparatur (Modellversuch laborgeraete). Der Aufbau geschieht im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bestimmen mithilfe des Ölfleckversuchs experimentell die Avogadrokonstante, um den Begriff der Stoffmenge zu veranschaulichen.",
+      "lessons": [
+        "oelfleckversuch"
+      ],
+      "status": "supported",
+      "evidence": "oelfleckversuch: Schichtdicke d = V/A und Abschätzung der Avogadro-Konstante im Würfelmodell (Modell oelfleck, Aufgaben oelfleck). Der Versuch selbst findet im Praktikum statt."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "dokumentieren die bei der Salzbildung aus den Elementen beobachteten stofflichen und energetischen Veränderungen und erklären diese auf der Teilchenebene durch die Entstehung von Atom-Ionen.",
+      "lessons": [
+        "salzbildung-redox",
+        "kennzeichen-energie"
+      ],
+      "status": "supported",
+      "evidence": "salzbildung-redox und kennzeichen-energie: stoffliche und energetische Veränderungen bei der Salzbildung und ihre Deutung über Atom-Ionen. Durchführung und Protokoll im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "weisen experimentell, u. a. durch Fällungsreaktionen und Flammenfärbung, einzelne Ionen nach, um die Ionen z. B. in Wasser oder im Boden zu bestimmen.",
+      "lessons": [
+        "ionennachweise"
+      ],
+      "status": "supported",
+      "evidence": "ionennachweise: Fällungsreaktionen für Chlorid und Sulfat, Carbonat- und Ammoniumnachweis, Flammenfärbung, Blindprobe (Modellversuch ionennachweis). Die Nachweise führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "führen die Elektrolyse wässriger Salzlösungen durch, beschreiben die dabei auftretenden Elektronenübergänge und übertragen das vorliegende Prinzip auf elektrochemische Vorgänge im Alltag, z. B. Laden und Entladen eines Akkus .",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "supported",
+      "evidence": "elektrolyse-akku: Elektrolyse von Zinkiodid-Lösung, Elektronenübergänge an den Polen, Laden und Entladen eines Akkus (Modell elektrolyse-zinkiodid). Die Elektrolyse führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "ermitteln experimentell Eigenschaften von Ionenverbindungen, um den Einsatz verschiedener Salze als Werkstoffe im Alltag zu beurteilen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "supported",
+      "evidence": "ionengitter-eigenschaften: Sprödigkeit, Löslichkeit, Leitfähigkeit, Schmelztemperatur und Salze als Werkstoffe (Modell ionengitter). Die Untersuchungen geschehen im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "führen selbständig Experimente zur Extraktion und Auftrennung von Pflanzenfarbstoffen, sowie zur Destillation von Ethanol-Wasser-Gemischen durch und interpretieren die Ergebnisse unter Zuhilfenahme ihres Wissens über zwischenmolekulare Wechselwirkungen.",
+      "lessons": [
+        "blattfarbstoffe",
+        "destillation"
+      ],
+      "status": "supported",
+      "evidence": "blattfarbstoffe: Extraktion und Dünnschichtchromatografie von Blattfarbstoffen (Modell blattfarbstoffe); destillation: Destillation eines Ethanol-Wasser-Gemischs mit Wasserstoffbrücken gedeutet (Modell destillation). Die Experimente führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "untersuchen experimentell die wechselseitige Löslichkeit von Stoffen, die aus Teilchen mit unterschiedlicher Polarität aufgebaut sind, und erklären damit Löslichkeitseffekte im Alltag.",
+      "lessons": [
+        "loeslichkeit"
+      ],
+      "status": "supported",
+      "evidence": "loeslichkeit: wechselseitige Löslichkeit von Alkoholen verschiedener Kettenlänge mit Wasser und Heptan, Alltagsbeispiele (Modell loeslichkeit). Die Versuche finden im Praktikum statt."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "bauen Modelle zur dreidimensionalen Darstellung von Molekülen und nutzen Computerprogramme, um den räumlichen Bau von Molekülen zu simulieren.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "supported",
+      "evidence": "epa-raeumlicher-bau: räumlicher Bau als Zeichnung mit Keil und gestricheltem Keil (Modell epa). Molekülbaukasten und Programme zur Moleküldarstellung nutzen die Lernenden im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "supported",
+      "evidence": "indikatoren-ph: natürliche Indikatoren und Universalindikator an Alltagslösungen (Modell indikator). Die Prüfung realer Lösungen geschieht im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen dabei die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "saeure-saure-loesung: Springbrunnenversuch als Modell (Modell springbrunnen), Abgrenzung Säure und saure Lösung. Die Experimente führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "stellen saure und basische Lösungen mit zuvor berechneten Stoffmengenkonzentrationen experimentell her.",
+      "lessons": [
+        "massloesungen"
+      ],
+      "status": "supported",
+      "evidence": "massloesungen: Stoffmengenkonzentration, Einwaage berechnen, Maßlösung im Messkolben (Modell massloesung, Aufgaben massloesung). Das Ansetzen geschieht im Praktikum."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "führen Experimente zur Acidität von Alkoholen und Carbonsäuren durch.",
+      "lessons": [
+        "aciditaet-alkohole-carbonsaeuren"
+      ],
+      "status": "supported",
+      "evidence": "aciditaet-alkohole-carbonsaeuren: Ethanol und Ethansäure mit Indikator, Leitfähigkeit und Magnesium, Deutung über die Carboxygruppe (Modellversuch aciditaet). Die Experimente finden im Praktikum statt."
+    },
+    {
+      "track": "T",
+      "lb": 7,
+      "competence": "wenden die Neutralisationstitration zur umweltgerechten Entsorgung von sauren und basischen Lösungen an.",
+      "lessons": [
+        "titration-entsorgung",
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "titration-entsorgung: Neutralisationstitration, Äquivalenzpunkt, Konzentration und Laugenbedarf zur Entsorgung (Modell titration-fos, Aufgaben titration). Die Titration führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "recherchieren die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Haushalts- und ausgewählten Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "gefahrstoffe-laborregeln: GHS-Piktogramme, Signalwörter, H- und P-Sätze, Laborregeln und getrennte Entsorgung an Haushalts- und Laborchemikalien; Modellversuch ordnet Maßnahmen zu. Die Recherche im Sicherheitsdatenblatt und die Umsetzung im Fachraum geschehen im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "setzen grundlegende naturwissenschaftliche Arbeitstechniken bei der Durchführung einfacher selbst geplanter oder angeleiteter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen zunächst angeleitet und im Jahresverlauf zunehmend selbständig die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung",
+        "laborgeraete"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Versuchsplan mit einer Variablen, Messreihe mit Mittelwert (Modell messreihe); formelsprache-darstellung: Tabellen, Diagramme, Größe, Symbol und Einheit. Die Experimente selbst führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "leiten aus einfach strukturierten Phänomenen des Alltags und der Agrar-, Bio- und Umwelttechnik chemische Fragestellungen ab, planen hypothesengeleitet qualitative und quantitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Fragestellung und Hypothese (Wenn …, dann …, weil …), Versuchsplanung mit Variablenkontrolle an Alltagsbeispielen. Durchführung im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, setzen die Daten zu den Eingangshypothesen in Beziehung und leiten anschließend Trends und Beziehungen ab.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "zwischenmolekulare-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: zufällige und systematische Fehler, Mittelwert, Bezug zur Hypothese (Modell messreihe, Aufgaben messreihe-auswerten); zwischenmolekulare-wechselwirkungen: Trends in Siedetemperaturen ableiten."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: Erkenntnisweg von der Frage zur Auswertung, Falsifikation, Grenzen der Verallgemeinerung."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung und Erklärung von Aufbau, Eigenschaften und Reaktionen von Stoffen sowie der Wechselwirkungen der Teilchen untereinander. Dabei beurteilen sie die Eignung verschiedener Modelle und erkennen deren Eigenschaften sowie Aussagekraft und Grenzen.",
+      "lessons": [
+        "stoff-teilchen-modelle",
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: materielle und ideelle Modelle, Aussagekraft und Grenzen, Elektronendichteverteilung; energiestufen-pse und orbitale-kaestchen: zwei Atommodelle im Vergleich."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "unterscheiden bei der exakten Beschreibung chemischer Zusammenhänge sicher zwischen der Stoff- und Teilchenebene und verwenden die Fach- und Alltagssprache korrekt, wobei sie auch Ungenauigkeiten in der Alltagssprache identifizieren.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: Stoff- und Teilchenebene, Ungenauigkeiten der Alltagssprache („Zucker schmilzt im Tee“, „Salzmoleküle“)."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen, zur Beschreibung der Veränderungen bei chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Summen-, Valenzstrich-, Keilstrich- und Skelettformel, Ionen-, Partial- und Formalladung (Modell darstellung); valenzstrichformeln: Valenzstrichformeln und Formalladung."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Reaktionsschema, Reaktionsgleichung und Teilgleichungen; salzbildung-redox: Teil- und Gesamtgleichungen der Salzbildung (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Werbung und Fachtext unterscheiden, Quellen nach Autor, Interesse und Daten prüfen, ungenaue Begriffe („chemiefrei“) mit Fachwissen klären."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "bewerten selbständig chemische Sachverhalte, indem sie Pro- und Contra- Argumente finden und vergleichen.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Pro- und Kontra-Argumente zu Streusalz und Splitt, gewichtete Bewertungsmatrix (Modell bewertungsmatrix, Aufgaben matrix-rechnen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "atombau-isotope: Protonen, Neutronen, Elektronen, Kernladungs- und Nukleonenzahl, Isotope, mittlere Atommasse (Modell atomkern, Aufgaben nukleonen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "energiestufen-pse: Besetzung der Energiestufen, Periode und Hauptgruppe (Modell schalenmodell); orbitale-kaestchen: Energieprinzip, Pauli-Prinzip, Hund'sche Regel in der Kästchenschreibweise (Modell kaestchen, Aufgaben ungepaart)."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "edelgas-ionenladung: Valenzelektronen, Edelgaskonfiguration und Ladung der Atom-Ionen (Modell ionenladung, Aufgaben ionenladung)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "reaktionsgleichungen: Wortgleichung in Formeln übertragen und ausgleichen (Modell ausgleichen, Aufgaben koeffizienten)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "kennzeichen-energie: Stoffumwandlung und Energieumsatz, exotherm und endotherm, Aktivierungsenergie, Abgrenzung physikalischer Vorgänge (Modellversuch energie-reaktion)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "salzbildung-redox: Oxidation, Reduktion, Donator-Akzeptor-Prinzip, Teil- und Gesamtgleichungen (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "verhaeltnisformeln",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Zusammensetzung von Salzen aus Ionenladungen; salzbildung-redox: Bilden und Entladen von Ionen nach dem Donator-Akzeptor-Konzept."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "vergleichen freiwillig ablaufende Redoxreaktionen und erzwungene Redoxreaktionen (Elektrolyse), um die Reversibilität dieser Reaktionen abzuleiten.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "implemented",
+      "evidence": "elektrolyse-akku: freiwillige Reaktion von Zink mit Iod und erzwungene Elektrolyse von Zinkiodid, Reversibilität, Akku (Modell elektrolyse-zinkiodid)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Verhältnisformeln mit Hauptgruppen-, Nebengruppen- und Molekül-Ionen (Modell salzformel, Aufgaben ionen-pro-formeleinheit)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "ionengitter-eigenschaften: Ionengitter und Ionenbindung, Schmelztemperatur, Sprödigkeit, Leitfähigkeit (Modell ionengitter)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "elektronenpaarbindung: gemeinsame Elektronenpaare, Edelgasregel, Einfach- und Mehrfachbindungen (Modell bindungsbaukasten)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "valenzstrichformeln: Verfahren über die Gesamtvalenzelektronen, Formalladung, Mesomerie am SO₃ (Modell valenzstrich, Aufgaben gesamtvalenzelektronen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "molekuele-benennen: Zahlwörter bei anorganischen Molekülen (Modell nomenklatur-anorganisch); kohlenwasserstoffe-iupac: Alkane, Alkene, Alkine (Modell kw-baukasten, Aufgaben kw-formeln); alkohole: Alkanole, funktionelle Gruppe (Modell alkohol-baukasten)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "epa-raeumlicher-bau: linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal mit Bindungswinkeln (Modell epa)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "polaritaet-dipol: Elektronegativität, ΔEN, Partialladungen, Molekülpolarität, Ablenkung eines Flüssigkeitsstrahls (Modell dipol-wasserstrahl, Aufgaben delta-en)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe, erklären Unterschiede mithilfe ihrer Teilchenstruktur und den auftretenden zwischenmolekularen Wechselwirkungen und beurteilen dadurch die Eignung ausgewählter Stoffe (z. B. Wasser, langkettige Alkane) als Lösungsmittel.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "schmier-loesemittel"
+      ],
+      "status": "implemented",
+      "evidence": "zwischenmolekulare-wechselwirkungen: Siedetemperatur und Viskosität (Modell siedetemperatur); loeslichkeit: Löslichkeit nach der Polarität (Modell loeslichkeit); schmier-loesemittel: Eignung von Wasser und langkettigen Alkanen als Lösungsmittel (Modellversuch schmier-loesemittel)."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "stellen mathematische Zusammenhänge zwischen ausgewählten chemischen Größen her und lösen damit Aufgabenstellungen alltäglicher und agrar-, bio- und umwelttechnischer Phänomene rechnerisch anhand einfacher stöchiometrischer Formeln.",
+      "lessons": [
+        "stoffmenge-molare-masse",
+        "molares-volumen"
+      ],
+      "status": "implemented",
+      "evidence": "stoffmenge-molare-masse: n = m/M, N = n · Nₐ (Modell stoffmenge, Aufgaben stoffmenge); molares-volumen: V = n · Vₘ und Satz von Avogadro (Modell gasvolumen, Aufgaben molares-volumen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "leiten Stoffmengenverhältnisse aus Reaktionsgleichungen ab und nutzen diese, um mithilfe einheitlich strukturierter stöchiometrischer Berechnungen quantitative Zusammenhänge bei chemischen Reaktionen darzustellen.",
+      "lessons": [
+        "stoffmengenverhaeltnis"
+      ],
+      "status": "implemented",
+      "evidence": "stoffmengenverhaeltnis: vierstufiges Rechenschema m(A) → n(A) → n(B) → m(B) (Modell stoechiometrie, Aufgaben stoechiometrie)."
+    },
+    {
+      "track": "ABU",
+      "lb": 5,
+      "competence": "beurteilen quantitative Aspekte alltäglicher oder agrar-, bio- und umwelttechnischer Prozesse in Bezug auf nachhaltiges, ressourcen- und umweltschonendes Handeln.",
+      "lessons": [
+        "stoechiometrie-nachhaltig"
+      ],
+      "status": "implemented",
+      "evidence": "stoechiometrie-nachhaltig: Stickstoffanteil von Düngern, Phosphatfällung in der Kläranlage, Kraftstoffverbrauch, Bewertung im Hinblick auf Nachhaltigkeit (Aufgaben nachhaltig-rechnen mit Kontext ABU)."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften und erörtern die Bedeutung von sauren und basischen Lösungen in Alltag, Natur und Technik.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "saure-basische-loesungen: Beispiele und Bedeutung saurer und basischer Lösungen, Stoffeigenschaften (Modellversuch eigenschaften-loesungen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "implemented",
+      "evidence": "indikatoren-ph: pH-Skala als einfaches Hilfsmittel zum Einordnen von stark sauer bis stark basisch; laut Fachlehrplan „keine quantitativen Zusammenhänge“, also keine pH-Rechnung (Modell indikator)."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen",
+        "korrespondierende-paare"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: Säuren als Protonendonatoren, Basen als Protonenakzeptoren (Modellversuch saeure-base-teilchen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: acide H-Atome, freie Elektronenpaare und Ladung in Valenzstrichformeln."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "beschreiben saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "implemented",
+      "evidence": "saeure-saure-loesung: Säure und saure Lösung, Base und basische Lösung, Oxonium- und Hydroxid-Ionen, Wasser als Ampholyt (Modell springbrunnen)."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "leiten die Reversibilität von Protonenübergängen aus experimentellen Beobachtungen ab und kennzeichnen korrespondierende Säure-Base-Paare in Reaktionsgleichungen.",
+      "lessons": [
+        "korrespondierende-paare"
+      ],
+      "status": "implemented",
+      "evidence": "korrespondierende-paare: Synthese und Thermolyse von Ammoniumchlorid, korrespondierende Säure-Base-Paare."
+    },
+    {
+      "track": "ABU",
+      "lb": 6,
+      "competence": "charakterisieren Reaktionen zwischen sauren und basischen Lösungen als Neutralisationsreaktionen und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "implemented",
+      "evidence": "neutralisation: Neutralisation als Protonenübergang von Oxonium- auf Hydroxid-Ionen (Modell neutralisation)."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "beachten die Sicherheitsbestimmungen in den Fachräumen gemäß § 14 GefStoffV, um beim Umgang mit Chemikalien und Laborgeräten sicher zu arbeiten.",
+      "lessons": [
+        "laborgeraete",
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "laborgeraete und gefahrstoffe-laborregeln: Sicherheitsbestimmungen im Fachraum, Unterweisung nach § 14 GefStoffV, Schutzmaßnahmen. Das sichere Arbeiten selbst geschieht im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "bauen selbständig vorgegebene Versuchsapparaturen auf und nutzen dabei Informationen über die Bezeichnung und den Umgang mit Laborgeräten.",
+      "lessons": [
+        "laborgeraete"
+      ],
+      "status": "supported",
+      "evidence": "laborgeraete: Bezeichnung und Verwendung der Laborgeräte, Aufbau einer Destillationsapparatur (Modellversuch laborgeraete). Der Aufbau geschieht im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "bestimmen mithilfe des Ölfleckversuchs experimentell die Avogadrokonstante, um den Begriff der Stoffmenge zu veranschaulichen.",
+      "lessons": [
+        "oelfleckversuch"
+      ],
+      "status": "supported",
+      "evidence": "oelfleckversuch: Schichtdicke d = V/A und Abschätzung der Avogadro-Konstante im Würfelmodell (Modell oelfleck, Aufgaben oelfleck). Der Versuch selbst findet im Praktikum statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "dokumentieren die bei der Salzbildung aus den Elementen beobachteten stofflichen und energetischen Veränderungen und erklären diese auf der Teilchenebene durch die Entstehung von Atom-Ionen.",
+      "lessons": [
+        "salzbildung-redox",
+        "kennzeichen-energie"
+      ],
+      "status": "supported",
+      "evidence": "salzbildung-redox und kennzeichen-energie: stoffliche und energetische Veränderungen bei der Salzbildung und ihre Deutung über Atom-Ionen. Durchführung und Protokoll im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "weisen experimentell u. a. durch Fällungsreaktionen und Flammenfärbung einzelne Ionen nach, um die Ionen in Wasser oder im Boden zu bestimmen.",
+      "lessons": [
+        "ionennachweise"
+      ],
+      "status": "supported",
+      "evidence": "ionennachweise: Fällungsreaktionen für Chlorid und Sulfat, Carbonat- und Ammoniumnachweis, Flammenfärbung, Blindprobe (Modellversuch ionennachweis). Die Nachweise führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "führen die Elektrolyse wässriger Salzlösungen durch, beschreiben die dabei auftretenden Elektronenübergänge und übertragen das vorliegende Prinzip auf elektrochemische Vorgänge im Alltag, z. B. Laden und Entladen eines Akkus .",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "supported",
+      "evidence": "elektrolyse-akku: Elektrolyse von Zinkiodid-Lösung, Elektronenübergänge an den Polen, Laden und Entladen eines Akkus (Modell elektrolyse-zinkiodid). Die Elektrolyse führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "ermitteln experimentell Eigenschaften von Ionenverbindungen, um den Einsatz verschiedener Salze als Werkstoffe im Alltag zu beurteilen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "supported",
+      "evidence": "ionengitter-eigenschaften: Sprödigkeit, Löslichkeit, Leitfähigkeit, Schmelztemperatur und Salze als Werkstoffe (Modell ionengitter). Die Untersuchungen geschehen im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "führen selbständig Experimente zur Destillation von Ethanol-Wasser-Gemischen durch und interpretieren die Ergebnisse unter Zuhilfenahme ihres Wissens über zwischenmolekulare Wechselwirkungen.",
+      "lessons": [
+        "destillation"
+      ],
+      "status": "supported",
+      "evidence": "destillation: Destillation eines Ethanol-Wasser-Gemischs mit Wasserstoffbrücken gedeutet (Modell destillation). Das Experiment führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "untersuchen experimentell die wechselseitige Löslichkeit von Stoffen, die aus Teilchen mit unterschiedlicher Polarität aufgebaut sind, und erklären damit Löslichkeitseffekte im Alltag.",
+      "lessons": [
+        "loeslichkeit"
+      ],
+      "status": "supported",
+      "evidence": "loeslichkeit: wechselseitige Löslichkeit von Alkoholen verschiedener Kettenlänge mit Wasser und Heptan, Alltagsbeispiele (Modell loeslichkeit). Die Versuche finden im Praktikum statt."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "bauen Modelle zur dreidimensionalen Darstellung von Molekülen und nutzen Computerprogramme, um den räumlichen Bau von Molekülen zu simulieren.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "supported",
+      "evidence": "epa-raeumlicher-bau: räumlicher Bau als Zeichnung mit Keil und gestricheltem Keil (Modell epa). Molekülbaukasten und Programme zur Moleküldarstellung nutzen die Lernenden im Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "supported",
+      "evidence": "indikatoren-ph: natürliche Indikatoren und Universalindikator an Alltagslösungen (Modell indikator). Die Prüfung realer Lösungen geschieht im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen dabei die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "saeure-saure-loesung: Springbrunnenversuch als Modell (Modell springbrunnen), Abgrenzung Säure und saure Lösung. Die Experimente führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "stellen saure und basische Lösungen mit zuvor berechneten Stoffmengenkonzentrationen experimentell her.",
+      "lessons": [
+        "massloesungen"
+      ],
+      "status": "supported",
+      "evidence": "massloesungen: Stoffmengenkonzentration, Einwaage berechnen, Maßlösung im Messkolben (Modell massloesung, Aufgaben massloesung). Das Ansetzen geschieht im Praktikum."
+    },
+    {
+      "track": "ABU",
+      "lb": 7,
+      "competence": "wenden die Neutralisationstitration zur umweltgerechten Entsorgung von sauren und basischen Lösungen an.",
+      "lessons": [
+        "titration-entsorgung",
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "titration-entsorgung: Neutralisationstitration, Äquivalenzpunkt, Konzentration und Laugenbedarf zur Entsorgung (Modell titration-fos, Aufgaben titration). Die Titration führen die Lernenden im Praktikum durch."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "recherchieren die Bedeutung der Gefahrstoffkennzeichnung und leiten daraus Maßnahmen zum sicherheitsgerechten Umgang mit Haushalts- und ausgewählten Laborchemikalien und deren umweltgerechter Entsorgung ab und setzen diese um.",
+      "lessons": [
+        "gefahrstoffe-laborregeln"
+      ],
+      "status": "supported",
+      "evidence": "gefahrstoffe-laborregeln: GHS-Piktogramme, Signalwörter, H- und P-Sätze, Laborregeln und getrennte Entsorgung an Haushalts- und Laborchemikalien; Modellversuch ordnet Maßnahmen zu. Die Recherche im Sicherheitsdatenblatt und die Umsetzung im Fachraum geschehen im Unterricht."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "setzen grundlegende naturwissenschaftliche Arbeitstechniken bei der Durchführung einfacher selbst geplanter oder angeleiteter Experimente ein. Dabei nehmen sie mithilfe verschiedener Darstellungsformen zunächst angeleitet und im Jahresverlauf zunehmend selbständig die Dokumentation, Auswertung und Veranschaulichung der erhobenen Daten vor.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "formelsprache-darstellung"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Versuchsplan mit einer Variablen, Messreihe mit Mittelwert (Modell messreihe); formelsprache-darstellung: Tabellen, Diagramme, Größe, Symbol und Einheit. Die Experimente selbst führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "leiten aus einfach strukturierten Phänomenen des Alltags chemische Fragestellungen ab, planen hypothesengeleitet qualitative Experimente zu deren Beantwortung und führen diese z. T. durch.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "supported",
+      "evidence": "erkenntnisweg-fehler: Fragestellung und Hypothese (Wenn …, dann …, weil …), Versuchsplanung mit Variablenkontrolle an Alltagsbeispielen. Durchführung im Unterricht."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "interpretieren erhobene oder recherchierte Daten unter Einbezug möglicher Fehlerquellen, setzen die Daten zu den Eingangshypothesen in Beziehung und leiten anschließend Trends und Beziehungen ab.",
+      "lessons": [
+        "erkenntnisweg-fehler",
+        "zwischenmolekulare-wechselwirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: zufällige und systematische Fehler, Mittelwert, Bezug zur Hypothese (Modell messreihe, Aufgaben messreihe-auswerten); zwischenmolekulare-wechselwirkungen: Trends in Siedetemperaturen ableiten."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "beschreiben beispielhaft den naturwissenschaftlichen Erkenntnisweg und erkennen dabei Grenzen des auf diese Weise generierten Wissens.",
+      "lessons": [
+        "erkenntnisweg-fehler"
+      ],
+      "status": "implemented",
+      "evidence": "erkenntnisweg-fehler: Erkenntnisweg von der Frage zur Auswertung, Falsifikation, Grenzen der Verallgemeinerung."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "verwenden Modelle zur Veranschaulichung und Erklärung von Aufbau, Eigenschaften und Reaktionen von Stoffen sowie der Wechselwirkungen der Teilchen untereinander. Dabei beurteilen sie die Eignung verschiedener Modelle und erkennen deren Eigenschaften, Aussagekraft und Grenzen von Modellen.",
+      "lessons": [
+        "stoff-teilchen-modelle",
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: materielle und ideelle Modelle, Aussagekraft und Grenzen, Elektronendichteverteilung; energiestufen-pse und orbitale-kaestchen: zwei Atommodelle im Vergleich."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "unterscheiden bei der exakten Beschreibung chemischer Zusammenhänge sicher zwischen Stoff- und Teilchenebene und verwenden die Fach- und Alltagssprache korrekt, wobei sie auch Ungenauigkeiten in der Alltagssprache identifizieren.",
+      "lessons": [
+        "stoff-teilchen-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "stoff-teilchen-modelle: Stoff- und Teilchenebene, Ungenauigkeiten der Alltagssprache („Zucker schmilzt im Tee“, „Salzmoleküle“)."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "nutzen die Symbol- und Formelsprache zur Beschreibung des submikroskopischen Aufbaus von Stoffen aus Atomen, Molekülen und Ionen, zur Beschreibung der Veränderungen bei chemischen Reaktionen sowie zur Beschreibung der Wechselwirkungen zwischen Teilchen und den daraus resultierenden physikalischen Eigenschaften.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Summen-, Valenzstrich-, Keilstrich- und Skelettformel, Ionen-, Partial- und Formalladung (Modell darstellung); valenzstrichformeln: Valenzstrichformeln und Formalladung."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "stellen Teil- und Gesamtgleichungen auf, um einfache chemische Reaktionen (z. B. Salzbildungsreaktionen) zu beschreiben.",
+      "lessons": [
+        "formelsprache-darstellung",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "formelsprache-darstellung: Reaktionsschema, Reaktionsgleichung und Teilgleichungen; salzbildung-redox: Teil- und Gesamtgleichungen der Salzbildung (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "unterscheiden zwischen alltags- sowie fachsprachlichen Texten und Bildern und verarbeiten unterschiedliche Quellen zur Beantwortung chemischer Fragestellungen adressaten- und situationsgerecht.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Werbung und Fachtext unterscheiden, Quellen nach Autor, Interesse und Daten prüfen, ungenaue Begriffe („chemiefrei“) mit Fachwissen klären."
+    },
+    {
+      "track": "S",
+      "lb": 1,
+      "competence": "bewerten selbständig chemische Sachverhalte, indem sie Pro- und Kontra-Argumente finden und vergleichen.",
+      "lessons": [
+        "quellen-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "quellen-bewerten: Pro- und Kontra-Argumente zu Streusalz und Splitt, gewichtete Bewertungsmatrix (Modell bewertungsmatrix, Aufgaben matrix-rechnen)."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "competence": "entnehmen dem Periodensystem Daten von Atomen und verwenden Informationen aus dem Periodensystem, um den Feinbau des Atomkerns und der Atomhülle zu erklären.",
+      "lessons": [
+        "atombau-isotope"
+      ],
+      "status": "implemented",
+      "evidence": "atombau-isotope: Protonen, Neutronen, Elektronen, Kernladungs- und Nukleonenzahl, Isotope, mittlere Atommasse (Modell atomkern, Aufgaben nukleonen)."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "competence": "nutzen das Energiestufenmodell und das Orbitalmodell, um die Verteilung der Elektronen in der Atomhülle sowie den Aufbau des Periodensystems zu beschreiben.",
+      "lessons": [
+        "energiestufen-pse",
+        "orbitale-kaestchen"
+      ],
+      "status": "implemented",
+      "evidence": "energiestufen-pse: Besetzung der Energiestufen, Periode und Hauptgruppe (Modell schalenmodell); orbitale-kaestchen: Energieprinzip, Pauli-Prinzip, Hund'sche Regel in der Kästchenschreibweise (Modell kaestchen, Aufgaben ungepaart)."
+    },
+    {
+      "track": "S",
+      "lb": 2,
+      "competence": "entnehmen aus dem Periodensystem die Valenzelektronenzahl von Hauptgruppen-Atomen und ermitteln durch Vergleich der Valenzelektronenzahl mit der Edelgaskonfiguration die Ladung von Atom-Ionen.",
+      "lessons": [
+        "edelgas-ionenladung"
+      ],
+      "status": "implemented",
+      "evidence": "edelgas-ionenladung: Valenzelektronen, Edelgaskonfiguration und Ladung der Atom-Ionen (Modell ionenladung, Aufgaben ionenladung)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "stellen einfache Reaktionsgleichungen auf, indem sie Wortgleichungen in die chemische Schreibweise übertragen und die Reaktionsgleichungen stöchiometrisch richtigstellen.",
+      "lessons": [
+        "reaktionsgleichungen"
+      ],
+      "status": "implemented",
+      "evidence": "reaktionsgleichungen: Wortgleichung in Formeln übertragen und ausgleichen (Modell ausgleichen, Aufgaben koeffizienten)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "beschreiben die Umwandlung von Stoffen sowie den zugehörigen Energieumsatz als Kennzeichen chemischer Reaktionen und grenzen chemische Reaktionen dadurch von physikalischen Vorgängen ab.",
+      "lessons": [
+        "kennzeichen-energie"
+      ],
+      "status": "implemented",
+      "evidence": "kennzeichen-energie: Stoffumwandlung und Energieumsatz, exotherm und endotherm, Aktivierungsenergie, Abgrenzung physikalischer Vorgänge (Modellversuch energie-reaktion)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "führen eine Salzbildungsreaktion durch und erläutern die bei der Salzbildung aus den Elementen beobachteten Veränderungen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "supported",
+      "evidence": "salzbildung-redox: Beobachtungen bei der Salzbildung aus den Elementen und ihre Deutung als Elektronenübergang (Modell elektronenuebergang). Die Salzbildung selbst führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "leiten aus dem gekürzten Periodensystem Informationen ab, um die Zusammensetzung von Salzen zu beschreiben. Sie erklären das Bilden und Entladen von Ionen mithilfe des Donator-Akzeptor-Konzepts.",
+      "lessons": [
+        "verhaeltnisformeln",
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Zusammensetzung von Salzen aus Ionenladungen; salzbildung-redox: Bilden und Entladen von Ionen nach dem Donator-Akzeptor-Konzept."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "formulieren einfache Redoxreaktionen mit Teilgleichungen und Gesamtgleichung für verschiedene Salzbildungsreaktionen aus den Elementen, um die Elektronenabgabe und Elektronenaufnahme zu verdeutlichen.",
+      "lessons": [
+        "salzbildung-redox"
+      ],
+      "status": "implemented",
+      "evidence": "salzbildung-redox: Oxidation, Reduktion, Donator-Akzeptor-Prinzip, Teil- und Gesamtgleichungen (Modell elektronenuebergang, Aufgaben elektronenuebergang)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "vergleichen freiwillig ablaufende Redoxreaktionen und erzwungene Redoxreaktionen (Elektrolyse), um die Reversibilität dieser Reaktionen abzuleiten.",
+      "lessons": [
+        "elektrolyse-akku"
+      ],
+      "status": "implemented",
+      "evidence": "elektrolyse-akku: freiwillige Reaktion von Zink mit Iod und erzwungene Elektrolyse von Zinkiodid, Reversibilität, Akku (Modell elektrolyse-zinkiodid)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "bilden die Verhältnisformel von Salzen mithilfe der Ionenladung von Atom-Ionen und vorgegebenen Molekül-Ionen und leiten aus der Verhältnisformel das Zahlenverhältnis und die Ladung der enthaltenen Ionen ab.",
+      "lessons": [
+        "verhaeltnisformeln"
+      ],
+      "status": "implemented",
+      "evidence": "verhaeltnisformeln: Verhältnisformeln mit Hauptgruppen-, Nebengruppen- und Molekül-Ionen (Modell salzformel, Aufgaben ionen-pro-formeleinheit)."
+    },
+    {
+      "track": "S",
+      "lb": 3,
+      "competence": "begründen die Bildung von Ionengittern bei festen Salzen mit Anziehungskräften zwischen unterschiedlich geladenen Ionen.",
+      "lessons": [
+        "ionengitter-eigenschaften"
+      ],
+      "status": "implemented",
+      "evidence": "ionengitter-eigenschaften: Ionengitter und Ionenbindung, Schmelztemperatur, Sprödigkeit, Leitfähigkeit (Modell ionengitter)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "erklären die Bildung von Molekülen aus Nichtmetallatomen mit dem Erreichen der Edelgaskonfiguration durch gemeinsam genutzte Valenzelektronen.",
+      "lessons": [
+        "elektronenpaarbindung"
+      ],
+      "status": "implemented",
+      "evidence": "elektronenpaarbindung: gemeinsame Elektronenpaare, Edelgasregel, Einfach- und Mehrfachbindungen (Modell bindungsbaukasten)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "erstellen auf Basis der Gesamtvalenzelektronenzahl unter Einhaltung der Edelgasregel Valenzstrichformeln von anorganischen und organischen Molekülen bzw. Molekül-Ionen.",
+      "lessons": [
+        "valenzstrichformeln"
+      ],
+      "status": "implemented",
+      "evidence": "valenzstrichformeln: Verfahren über die Gesamtvalenzelektronen, Formalladung, Mesomerie am SO₃ (Modell valenzstrich, Aufgaben gesamtvalenzelektronen)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "benennen anorganische Moleküle, Kohlenwasserstoffe und Alkohole, indem sie die Nomenklaturregeln anwenden.",
+      "lessons": [
+        "molekuele-benennen",
+        "kohlenwasserstoffe-iupac",
+        "alkohole"
+      ],
+      "status": "implemented",
+      "evidence": "molekuele-benennen: Zahlwörter bei anorganischen Molekülen (Modell nomenklatur-anorganisch); kohlenwasserstoffe-iupac: Alkane, Alkene, Alkine (Modell kw-baukasten, Aufgaben kw-formeln); alkohole: Alkanole, funktionelle Gruppe (Modell alkohol-baukasten)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "leiten aus der Valenzstrichformel unter Anwendung des Elekronenpaarabstoßungsmodells den räumlichen Bau ausgewählter Moleküle und Molekül-Ionen ab und visualisieren diesen in Form von Strukturformeln.",
+      "lessons": [
+        "epa-raeumlicher-bau"
+      ],
+      "status": "implemented",
+      "evidence": "epa-raeumlicher-bau: linear, gewinkelt, trigonal-planar, tetraedrisch, trigonal-pyramidal mit Bindungswinkeln (Modell epa)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "verwenden die Modellvorstellung der Elektronegativität zur Erklärung der Bindungspolaritäten, leiten aus den Bindungspolaritäten und der Molekülgeometrie die Molekülpolarität ab und visualisieren diese in Form von Partialladungen an der Strukturformel.",
+      "lessons": [
+        "polaritaet-dipol"
+      ],
+      "status": "implemented",
+      "evidence": "polaritaet-dipol: Elektronegativität, ΔEN, Partialladungen, Molekülpolarität, Ablenkung eines Flüssigkeitsstrahls (Modell dipol-wasserstrahl, Aufgaben delta-en)."
+    },
+    {
+      "track": "S",
+      "lb": 4,
+      "competence": "vergleichen physikalische Eigenschaften molekularer Stoffe und erklären Unterschiede mithilfe ihrer Teilchenstruktur und den zwischenmolekularen Wechselwirkungen.",
+      "lessons": [
+        "zwischenmolekulare-wechselwirkungen",
+        "loeslichkeit",
+        "destillation"
+      ],
+      "status": "implemented",
+      "evidence": "zwischenmolekulare-wechselwirkungen: Siedetemperatur und Viskosität (Modell siedetemperatur); loeslichkeit: Löslichkeit nach der Polarität (Modell loeslichkeit); destillation: Siedeverhalten eines Ethanol-Wasser-Gemischs (Modell destillation)."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "charakterisieren verschiedene saure und basische Lösungen anhand ihrer Stoffeigenschaften und erörtern die Bedeutung von sauren und basischen Lösungen in Alltag, Natur und Technik.",
+      "lessons": [
+        "saure-basische-loesungen"
+      ],
+      "status": "implemented",
+      "evidence": "saure-basische-loesungen: Beispiele und Bedeutung saurer und basischer Lösungen, Stoffeigenschaften (Modellversuch eigenschaften-loesungen)."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "beurteilen die Säure-Base-Eigenschaften verschiedener Lösungen mithilfe von Indikatoren und verwenden die pH-Skala als einfaches Hilfsmittel zur quantitativen Angabe des sauren, neutralen oder basischen Charakters von Lösungen.",
+      "lessons": [
+        "indikatoren-ph"
+      ],
+      "status": "implemented",
+      "evidence": "indikatoren-ph: Rotkohlsaft, Schwarztee und Universalindikator; pH-Skala als einfaches Hilfsmittel zum Einordnen, laut Fachlehrplan „keine quantitativen Zusammenhänge“ (Modell indikator)."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "nutzen das Brönsted-Konzept zur Einteilung und Beschreibung der Eigenschaften von Säuren und Basen auf der Teilchenebene.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: Säuren als Protonendonatoren, Basen als Protonenakzeptoren (Modellversuch saeure-base-teilchen)."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "identifizieren die strukturellen Voraussetzungen für die Eignung eines Teilchens als Säure bzw. Base, indem sie Valenzstrichformeln analysieren.",
+      "lessons": [
+        "broensted-saeuren-basen"
+      ],
+      "status": "implemented",
+      "evidence": "broensted-saeuren-basen: acide H-Atome, freie Elektronenpaare und Ladung in Valenzstrichformeln."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "stellen experimentell saure und basische Lösungen als Produkte der Reaktion von Säuren und Basen mit Wasser dar und grenzen die Begriffe Säure und Base gezielt von den Begriffen saure Lösung und basische Lösung ab.",
+      "lessons": [
+        "saeure-saure-loesung"
+      ],
+      "status": "supported",
+      "evidence": "saeure-saure-loesung: Springbrunnenversuch als Modell (Modell springbrunnen), Abgrenzung Säure und saure Lösung. Die Experimente führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "S",
+      "lb": 5,
+      "competence": "führen einfache Neutralisationsreaktionen durch, um saure und basische Lösungen fachgerecht zu entsorgen und beschreiben diese auf der Teilchenebene.",
+      "lessons": [
+        "neutralisation"
+      ],
+      "status": "supported",
+      "evidence": "neutralisation: Teilchenebene, Schwefelsäure mit Natronlauge, Entsorgung (Modell neutralisation). Die Neutralisation selbst führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "beschreiben das Prinzip der Kondensationsreaktion und übertragen es auf die Synthese von Biomolekülen, um Fette, Proteine und Di- oder Polysaccharide anhand des jeweiligen Strukturmerkmals zu identifizieren.",
+      "lessons": [
+        "kondensation-biomolekuele",
+        "fette-oele",
+        "proteine-denaturierung",
+        "kohlenhydrate"
+      ],
+      "status": "implemented",
+      "evidence": "kondensation-biomolekuele: Kondensation und Strukturmerkmale Estergruppe, Peptidbindung, glykosidische Bindung; fette-oele, proteine-denaturierung, kohlenhydrate: Bau der Stoffklassen."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "erklären die physikalischen Eigenschaften von Fetten und fetten Ölen mit der unterschiedlichen Struktur von gesättigten und ungesättigten Fettsäureresten.",
+      "lessons": [
+        "fette-oele"
+      ],
+      "status": "implemented",
+      "evidence": "fette-oele: gesättigte und ungesättigte Fettsäuren, Z-Konfiguration, Schmelzbereich, Löslichkeit (Modell fettsaeuren)."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "stellen durch geeignete Wahl der Ausgangsstoffe selbständig Kern- oder Schmierseife her und verwenden Reaktionsgleichungen, um die Bildung und die Eigenschaften von Seifen auf der Teilchenebene zu erklären.",
+      "lessons": [
+        "seifen"
+      ],
+      "status": "supported",
+      "evidence": "seifen: Verseifung mit Natron- und Kalilauge, Reaktionsgleichung, amphiphiler Bau, Grenzflächenaktivität, Micellen (Modellversuch seife). Die Seife stellen die Lernenden im Unterricht her."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "planen Experimente zur Denaturierung von Proteinen und führen diese durch. Dabei beurteilen sie die Bedeutung und die Risiken der Denaturierung von Proteinen für Lebewesen.",
+      "lessons": [
+        "proteine-denaturierung"
+      ],
+      "status": "supported",
+      "evidence": "proteine-denaturierung: Peptidbindung, Auslöser der Denaturierung, Bedeutung und Risiken, Versuchsplan mit Vergleichsprobe (Modellversuch denaturierung). Die Experimente führen die Lernenden im Unterricht durch."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "teilen Zucker in Mono-, Di- und Polysaccharide ein, um diese wichtigen kohlenhydratreichen Lebensmitteln zuzuordnen.",
+      "lessons": [
+        "kohlenhydrate"
+      ],
+      "status": "implemented",
+      "evidence": "kohlenhydrate: Mono-, Di- und Polysaccharide, Ringform der Glucose, glykosidische Bindung, Vorkommen in Lebensmitteln (Modellversuch kohlenhydrate)."
+    },
+    {
+      "track": "S",
+      "lb": 6,
+      "competence": "beurteilen Fette, Kohlenhydrate und Proteine hinsichtlich ihrer ernährungsphysiologischen Bedeutung.",
+      "lessons": [
+        "naehrstoffe-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "naehrstoffe-bewerten: Energiegehalt (37 und 17 kJ/g), Funktionen als Energielieferanten und Baustoffe (Modell energiebilanz, Aufgaben naehrwert)."
+    }
+  ]
+}

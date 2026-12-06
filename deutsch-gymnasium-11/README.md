@@ -18,7 +18,7 @@ npm run package:zip
 npm run test:browser
 ```
 
-Vite uses port 5360. Open `dist/index.html` directly after the build, or extract `release/ZAM-Academy-Deutsch-Gymnasium-11-offline.zip` and open the included HTML file. The archive also has launchers for Windows, macOS and Linux.
+Vite uses port 5361. Open `dist/index.html` directly after the build, or extract `release/ZAM-Academy-Deutsch-Gymnasium-11-offline.zip` and open the included HTML file. The archive also has launchers for Windows, macOS and Linux.
 
 The browser check opens the built single-file app with a temporary Chrome profile. `CHROME_BIN` selects the Chrome executable and `BROWSER_QA_DIR` the report and screenshot directory. It verifies both levels, light and dark themes, the learning path, references, inline SVGs across all 50 lessons, keyboard activation, chart and constellation interaction, the folded read-aloud texts, mobile layouts without overflow and local progress.
 

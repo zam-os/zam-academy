@@ -1184,7 +1184,7 @@
 			},
 			"2": {
 				"prompt": "Vergleiche die Raum- und Figurenkonzeption im Brief vom 10. Mai mit einer modernen Ich-Erzählung oder einem Social-Media-Tagebuch: Welche Gefahren bringt eine ungefilterte Subjektivität ohne Gegenstimme mit sich?",
-				"model": "Wie ein kuratierter Online-Tagebuch-Feed präsentiert Werthers Brief nur eine einzige Perspektive ohne Korrektiv durch andere Figuren. Werthers Gegend ist „für solche Seelen geschaffen ist wie die meine“ — damit vereinnahmt er die Außenwelt ganz für sein Gefühl. Genau darin liegt die Gefährdung des Romanhelden: Solange die Umgebung zu seiner Begeisterung passt, wirkt die Überhöhung beglückend; sobald Enttäuschung oder Zurückweisung einsetzt, schlägt derselbe subjektive Blick ohne Korrektur in Ausweglosigkeit um.",
+				"model": "Wie ein kuratierter Online-Tagebuch-Feed präsentiert Werthers Brief nur eine einzige Perspektive ohne Korrektiv durch andere Figuren. Werther erlebt eine Gegend, „die für solche Seelen geschaffen ist wie die meine“ — damit vereinnahmt er die Außenwelt ganz für sein Gefühl. Genau darin liegt die Gefährdung des Romanhelden: Solange die Umgebung zu seiner Begeisterung passt, wirkt die Überhöhung beglückend; sobald Enttäuschung oder Zurückweisung einsetzt, schlägt derselbe subjektive Blick ohne Korrektur in Ausweglosigkeit um.",
 				"criteria": [
 					"Fehlen einer Gegeninstanz präzise erklärt",
 					"Vereinnahmung des Raums („wie die meine“) gedeutet",
@@ -1721,9 +1721,9 @@
 		],
 		"paragraphs": [
 			"Gestaltendes Arbeiten ist kein beliebiges Weiterfantasieren, sondern eine aktive Form der Textinterpretation. Wenn du aus der Perspektive einer Nebenfigur schreibst (Rollenbrief, Tagebucheintrag) oder einen ungesagten Gedanken zwischen zwei Repliken entfaltest, musst du die Figur, ihren Sprachstand und ihre Konfliktlage genau aus dem Original belegen können.",
-			"Beispiel zu Lessings „Emilia Galotti“ (1. Aufzug, 1. Auftritt): Der Prinz hat soeben von der „Gräfinn Orsina“ einen Brief erhalten, den er ungelesen beiseiteschiebt („Ich bin gar nicht neugierig darauf“). Wenn du eine kurze digitale Sprachnachricht oder einen Briefentwurf Orsinas nach ihrer vergeblichen Vorsprache am Hof gestaltest, schließt du exakt an ihren Schmerz und ihren scharfen Verstand im Stück an — statt sie wie eine platte Soap-Figur klingen zu lassen."
+			"Beispiel zu Lessings „Emilia Galotti“ (1. Aufzug, 1. Auftritt): Der Prinz hat soeben einen Brief von der „Gräfinn Orsina“ erhalten, lässt ihn erst ablegen („Der Orsina? Legt ihn hin.“) und wirft ihn schließlich bitter und ungelesen weg („So gut, als gelesen!“). Wenn du diesen unausgesprochenen Brief oder eine kurze digitale Sprachnachricht Orsinas nach ihrer Rückkehr in die Stadt gestaltest, schließt du exakt an ihren Schmerz und ihren scharfen Verstand im Stück an — statt sie wie eine platte Soap-Figur klingen zu lassen."
 		],
-		"material": "Ausgangsstelle — Gotthold Ephraim Lessing, Emilia Galotti (1772), 1. Aufzug, 1. Auftritt:\n„Der Kammerd. (welcher wieder herein tritt.) Nach dem Marchese ist geschickt. Und hier, ein Brief von der Gräfinn Orsina.\nDer Prinz. Der Orsina? Legt ihn hin. …\nDer Prinz. Was geht mich der Brief der Orsina an? Ich will ihn nicht lesen. – Aber Marinelli säumt!“",
+		"material": "Ausgangsstelle — Gotthold Ephraim Lessing, Emilia Galotti (1772), 1. Aufzug, 1. Auftritt:\n„Der Kammerd. (welcher wieder herein tritt.) Nach dem Marchese ist geschickt. Und hier, ein Brief von der Gräfinn Orsina.\nDer Prinz. Der Orsina? Legt ihn hin.\nDer Kammerd. Ihr Läufer wartet.\nDer Prinz. Ich will die Antwort senden; wenn es einer bedarf. – Wo ist sie? In der Stadt? oder auf ihrer Villa?\nDer Kammerd. Sie ist gestern in die Stadt gekommen.\nDer Prinz. Desto schlimmer – besser, wollt’ ich sagen. So braucht der Läufer um so weniger zu warten. (der Kammerdiener geht ab) Meine theure Gräfinn! (bitter, indem er den Brief in die Hand nimmt) So gut, als gelesen! (und ihn wieder wegwirft.)“",
 		"materialLabel": "Ausgangsstelle · Wikisource",
 		"sourceIds": [
 			"lessing-emilia",
@@ -1769,10 +1769,10 @@
 			},
 			"2": {
 				"prompt": "Entwirf für einen digitalen Medienwechsel (z. B. kurzes Audio-Tagebuch oder dreiteiliges Bühnen-Storyboard) eine Umsetzung dieser Brief-Szene und begründe in einem Begleitkommentar, wie deine Gestaltung die Figur des Prinzen entlarvt.",
-				"model": "Mediale Umsetzung (Audio-Einspielung mit Gegenbild): Während auf der Bühne nur ein weißer Umschlag auf dem großen Schreibtisch liegt, ertönt als kurze Tonspur Orsinas ruhige, schneidende Stimme; zugleich sieht man den Prinzen in Großaufnahme auf dem Bildschirm nervös nach seinem Handy oder neuen Akten greifen und die Tonspur vor dem letzten Satz abbrechen. Begleitkommentar: Das Abwürgen der Tonspur überträgt den Textbefund „Ich will ihn nicht lesen“ in unmittelbares Handeln. Es zeigt die Feigheit des Prinzen, der Verantwortung wegschiebt, sobald sie seinem eigenen Begehren im Weg steht.",
+				"model": "Mediale Umsetzung (Audio-Einspielung mit Gegenbild): Während auf der Bühne nur ein weißer Umschlag auf dem großen Schreibtisch liegt, ertönt als kurze Tonspur Orsinas ruhige, schneidende Stimme; zugleich sieht man den Prinzen in Großaufnahme nervös nach neuen Akten greifen und die Tonspur mit einer wegwerfenden Handbewegung abbrechen. Begleitkommentar: Das Abwürgen der Tonspur überträgt den Textbefund „So gut, als gelesen!“ samt der Regieanweisung „(und ihn wieder wegwirft.)“ in unmittelbares Handeln. Es zeigt die Gefühlskälte und Feigheit des Prinzen, der jede Verantwortung beiseiteschiebt, sobald sie seinem eigenen Begehren im Weg steht.",
 				"criteria": [
 					"Mediales Gestaltungskonzept konkret beschrieben",
-					"Textbezug („nicht lesen“, Eile) gewahrt",
+					"Textbezug („So gut, als gelesen!“, Wegwerfen) gewahrt",
 					"Deutungsabsicht im Kommentar begründet"
 				]
 			}
@@ -1787,7 +1787,7 @@
 					"detail": "Der Text nennt den Brief, spart seinen Wortlaut aber im 1. Aufzug aus.",
 					"blocks": [
 						{
-							"text": "„Legt ihn hin“ / „nicht lesen“",
+							"text": "„Legt ihn hin.“ / „So gut, als gelesen!“",
 							"label": "Signal im Text",
 							"tone": "predicate"
 						},

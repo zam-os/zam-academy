@@ -37,8 +37,10 @@ const keyLessonScreenshots = new Set([
 	"d11-barock-vanitas",
 	"d11-medien-meinungsbildung",
 	"d11-film-graphic-novel",
+	"d11-gestaltend-produktiv",
 	"d11-informieren-definieren",
 	"d11-eroertern-material-essay",
+	"d11-syntax-kohaesion-deixis",
 	"d11-rechtschreibung-normen",
 ]);
 
