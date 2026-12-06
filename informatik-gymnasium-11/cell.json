@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:informatik-gymnasium-11",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Informatik 11 Gymnasium (ZAM Academy)",
   "description": "Informatik und spät beginnende Informatik nach LehrplanPLUS Bayern. Interaktive Werkstätten und Aufgaben auf zwei Niveaus.",
   "publisher": "ZAM Academy",
@@ -197,7 +197,10 @@
               "Durchgehend nichtpositive Kantengewichte"
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GBA0000000000000000J03"
+          ]
         },
         {
           "id": "01M95N4CQ6941EZKWY9ZDK4RKW",
@@ -988,7 +991,10 @@
               "Vertraulichkeit und Datenkompression"
             ],
             "correct_index": 0
-          }
+          },
+          "replaces": [
+            "01K8GC90000000000000000J03"
+          ]
         },
         {
           "id": "01M95N4CQ62G339F3NCSN5MVWB",

@@ -30,19 +30,20 @@ neighbour-swap pass. [Grade 10 curriculum](https://www.lehrplanplus.bayern.de/fa
 
 ## Legacy cards
 
-The [proposal](../informatik-gymnasium-11/replaces-de-by.json) inventories
-the two Grade 11 tiles and examines two neighbouring Grade 12 tiles because
-they contain topics taught in Grade 11. The package proposes the existing
-nonnegative-weights retrieval for Dijkstra and, subject to a scope decision,
-the Grade 12 retrieval for signature authenticity and integrity. The
-other legacy prompts stay active. The Grade 10 package already inventories
-its recursion and dynamic data structures tile.
+The [approved mapping](../informatik-gymnasium-11/replaces-de-by.json)
+inventories the two Grade 11 tiles and examines two neighbouring Grade 12
+tiles because they contain topics taught in Grade 11. Thomas approved
+two single-question transfers on 6 December 2026 in the Codex chat for
+[PR #289](https://github.com/zam-os/zam-academy/pull/289). One carries
+review history for Dijkstra's nonnegative edge weights. The other carries
+history for digital signature authenticity and integrity from the legacy
+Grade 12 cryptography tile. Cell version 2026.12.2 declares these two
+transfers.
 
-The Grade 11 database tile retrieves normal forms, SQL forms beyond the
-Grade 11 curriculum and ACID. The algorithms tile includes asymptotic
-analysis and a broad graph synthesis with depth-first search. The
-neighbouring tiles include RSA, OSI layer numbering, TCP handshake flags
-and compound prompts. Keep the route-layer retrieval active because it
-names the OSI model explicitly. Review the adjacent Grade 12 ownership
-before activating a mapping. The initial cell ships with no history
-transfer or retirement.
+The 14 other prompts stay active. The Grade 10 package already inventories
+its recursion and dynamic data structures tile. The Grade 11 database
+tile retrieves normal forms, SQL forms beyond the Grade 11 curriculum and
+ACID. The algorithms tile includes asymptotic analysis and a broad graph
+synthesis with depth-first search. The neighbouring tiles include RSA, OSI
+layer numbering, TCP handshake flags and compound prompts. The router
+retrieval stays active because it names the OSI model explicitly.

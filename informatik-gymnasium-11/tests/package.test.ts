@@ -132,19 +132,26 @@ describe("ZAM review cell", () => {
     }
   });
 
-  it("accounts for every inventoried legacy item without transferring reviews", () => {
+  it("accounts for every legacy item and declares only the approved transfers", () => {
     const old = [databases, algorithms, cryptography, networks].flatMap((tile) =>
       tile.atoms.flatMap((atom) => atom.practice_items.map((item) => [tile.tile_id, item.id].join("/"))));
-    expect(legacy.status).toBe("proposal-only");
-    expect(legacy.approved).toBeNull();
+    expect(legacy.status).toBe("approved");
+    expect(legacy.approved).toBe("2026-12-06");
     expect(legacy.rows.map((row) => [row.de_by_cell, row.de_by_id].join("/")).sort()).toEqual(old.sort());
     expect(legacy.summary).toEqual({ A: 2, B: 0, C: 14 });
     expect("retired_items" in cell).toBe(false);
     const newCards = cell.atoms.flatMap((atom) => atom.practice_items);
     for (const row of legacy.rows) {
       expect(row.reason).toBeTruthy();
-      if (row.academy_slug) expect(newCards.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
+      if (row.category === "C") {
+        expect(row.action).toBe("keep-active");
+        expect(row.academy_slug).toBeNull();
+      } else {
+        expect(row.action).toBe("replace");
+      }
     }
-    expect(newCards.every((item) => !("replaces" in item))).toBe(true);
+    expect(newCards.flatMap((item) => "replaces" in item ? [[item.slug, item.replaces]] : []).sort()).toEqual(
+      legacy.rows.filter((row) => row.category === "A").map((row) => [row.academy_slug, [row.de_by_id]]).sort(),
+    );
   });
 });
