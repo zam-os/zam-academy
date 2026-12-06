@@ -31,6 +31,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | German 8 Gymnasium (Bavarian LehrplanPLUS, including MuG) | [`deutsch-gymnasium-8/`](deutsch-gymnasium-8/) | Built by Pages on merge | `zam-academy:deutsch-gymnasium-8` |
 | German 9 Gymnasium (Bavarian LehrplanPLUS, including MuG; [coverage](docs/deutsch-gymnasium-9-coverage.md)) | [`deutsch-gymnasium-9/`](deutsch-gymnasium-9/) | Built by Pages on merge | `zam-academy:deutsch-gymnasium-9` |
 | German 10 Gymnasium (Bavarian LehrplanPLUS, including MuG; [coverage](docs/deutsch-gymnasium-10-coverage.md)) | [`deutsch-gymnasium-10/`](deutsch-gymnasium-10/) | Built by Pages on merge | `zam-academy:deutsch-gymnasium-10` |
+| German 11 Gymnasium (Bavarian LehrplanPLUS; [coverage](docs/deutsch-gymnasium-11-coverage.md)) | [`deutsch-gymnasium-11/`](deutsch-gymnasium-11/) | Built by Pages on merge | `zam-academy:deutsch-gymnasium-11` |
 | German 6 Realschule (Bavaria) | [`deutsch-realschule-6/`](deutsch-realschule-6/) | Built by Pages on merge | `zam-academy:deutsch-realschule-6` |
 | German 7 Realschule (Bavaria) | [`deutsch-realschule-7/`](deutsch-realschule-7/) | Built by Pages on merge | `zam-academy:deutsch-realschule-7` |
 | Grade 4 mathematics: 40 Discovery Island lessons with Milo (Bavaria) | [`mathematik-grundschule-4/`](mathematik-grundschule-4/) | https://academy.zam-os.org/mathematik-grundschule-4/ | `zam-academy:mathematik-grundschule-4` |
@@ -277,6 +278,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
+# Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
 # Geographie 7 Realschule: cd geographie-realschule-7 (dev server on :5287)
