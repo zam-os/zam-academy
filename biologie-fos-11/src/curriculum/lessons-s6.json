@@ -1,0 +1,315 @@
+[
+  {
+    "id": "bf11-dna-chromatin-chromosomen",
+    "lb": 6,
+    "title": "DNA-Aufbau, Chromatin und Chromosomenorganisation",
+    "period": "B11 LB 6 · Cytogenetik",
+    "intro": "Wie passen rund zwei Meter menschliche DNA geordnet in einen Zellkern von nur wenigen Mikrometern Durchmesser, ohne bei jeder Zellteilung zu verheddern?",
+    "paragraphs": [
+      "Die Desoxyribonukleinsäure (DNA) speichert die Erbinformation aller zellulären Lebewesen im Zellkern der Eucyte (sowie kleine Ringe in Mitochondrien und Chloroplasten) bzw. im Kernäquivalent der Procyte. Ihr Grundbaustein ist das Nukleotid, das aus drei Teilen besteht: einem Phosphatrest, dem Fünffachzucker Desoxyribose und einer der vier organischen DNA-Basen Adenin (A), Thymin (T), Cytosin (C) oder Guanin (G).",
+      "In Symbolschreibweise wird ein Nukleotid aus Kreis (Phosphat), Fünfeck (Desoxyribose) und beschriftetem Baustein (Base) gezeichnet: Zucker und Phosphat bilden zwei antiparallele Rückgrat-Holme (5'→3' und 3'→5'), während sich die Basen im Inneren streng komplementär über Wasserstoffbrücken paaren (A mit T über zwei Brücken, C mit G über drei Brücken). Dadurch winden sich beide Einzelstränge zur schraubigen Doppelhelix.",
+      "Im Zellkern während der Arbeitsphase liegt die DNA locker aufgewickelt um kugelige Histonproteine als Chromatin vor, sodass Gene abgelesen werden können. Vor der Zellteilung spiralisiert sich das Chromatin stark zu sichtbaren Chromosomen: Man unterscheidet vor der Replikation Ein-Chromatid-Chromosomen und nach der Replikation Zwei-Chromatid-Chromosomen mit zwei am Centromer verbundenen identischen Schwesterchromatiden. In menschlichen Körperzellen (diploid, 2n = 46) liegen 22 homologe Autosomenpaare (von Mutter und Vater mit gleichen Genorten) sowie 1 Paar Gonosomen (XX oder XY)."
+    ],
+    "example": "Besteht ein kurzer DNA-Einzelstrang aus der Basenfolge 5'-A-T-G-C-C-A-3', lautet der genau komplementäre Gegenstrang 3'-T-A-C-G-G-T-5'. Enthält ein Chromosom 24 % Adenin, besitzt es nach der Basenpaarungsregel ebenfalls 24 % Thymin sowie jeweils (100 % − 48 %) : 2 = 26 % Guanin und 26 % Cytosin.",
+    "takeaway": "Nukleotide aus Phosphat, Desoxyribose und komplementär gepaarten Basen (A=T, G≡C) formen die DNA-Doppelhelix; Histonproteine organisieren sie je nach Zellphase von lockerem Chromatin bis zu kompakten Ein- oder Zwei-Chromatid-Chromosomen mit Autosomen und Gonosomen.",
+    "sourceIds": [
+      "lehrplan",
+      "fos12"
+    ],
+    "figures": [
+      "bf11-dna-chromatin-chromosomen"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet ein Zwei-Chromatid-Chromosom von einem Ein-Chromatid-Chromosom und einem homologen Chromosomenpaar?",
+      "answer": "Ein Zwei-Chromatid-Chromosom besteht nach der DNA-Replikation aus zwei genetisch identischen Schwesterchromatiden am Centromer; homologe Chromosomen stammen dagegen je einzeln von Mutter und Vater.",
+      "wrong": [
+        "Ein Ein-Chromatid-Chromosom trägt überhaupt keine DNA, sondern nur reine Histonproteine.",
+        "Homologe Chromosomen sind nur in Bakterien vorhanden, während Gonosomen nur aus RNA bestehen."
+      ],
+      "explanation": "Schwesterchromatiden sind exakte Kopien desselben Chromosoms nach der S-Phase; homologe Chromosomen sind väterliche und mütterliche Partner mit gleichen Genloci, aber möglicherweise verschiedenen Allelen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "DNA-Bausteine und Chromosomenbegriffe zuordnen",
+      "instruction": "Ordne die sechs Begriffe oder Beschreibungen jeweils der passenden Organisationsebene zu.",
+      "categories": [
+        "Nukleotid & Doppelhelix",
+        "Chromatin & Histone",
+        "Chromatiden & Homologe",
+        "Autosomen & Gonosomen"
+      ],
+      "entries": [
+        {
+          "text": "Desoxyribose, Phosphatrest und komplementäre Paarung von Adenin mit Thymin sowie Cytosin mit Guanin.",
+          "target": 0,
+          "feedback": "Grundbausteine und Paarungsregel innerhalb der DNA-Doppelhelix."
+        },
+        {
+          "text": "Während der Interphase ist die DNA locker um Histon-Kugeln gewickelt, damit Enzyme sie erreichen können.",
+          "target": 1,
+          "feedback": "Aufgelockerter DNA-Protein-Komplex in der Arbeitsphase: Chromatin."
+        },
+        {
+          "text": "Nach der Replikation hängen zwei identische Kopien eines Chromosoms am Centromer zusammen.",
+          "target": 2,
+          "feedback": "Die zwei Schwesterchromatiden bilden zusammen ein Zwei-Chromatid-Chromosom."
+        },
+        {
+          "text": "Die Chromosomenpaare 1 bis 22 treten bei Frauen und Männern gleichermaßen auf.",
+          "target": 3,
+          "feedback": "Körperchromosomen ohne direkte Geschlechtsbestimmung: Autosomen."
+        },
+        {
+          "text": "Chromosom 7 von der Mutter und Chromosom 7 vom Vater tragen dieselben Genorte in gleicher Anordnung.",
+          "target": 2,
+          "feedback": "Ein Paar aus mütterlichem und väterlichem Partner heißt homolog."
+        },
+        {
+          "text": "Das 23. Paar liegt als XX oder XY vor und bestimmt beim Menschen das genetische Geschlecht.",
+          "target": 3,
+          "feedback": "Geschlechtschromosomen heißen Gonosomen."
+        }
+      ],
+      "conclusion": "Vom Nukleotid über Histon-Chromatin bis zu Autosomen und Gonosomen bleibt jede Informationsebene exakt organisiert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe den Aufbau eines DNA-Ausschnitts aus vier Basenpaaren in Symbolschreibweise und berechne für ein Doppelstrang-Molekül mit 18 % Guanin die Anteile von Cytosin, Adenin und Thymin.",
+        "hints": [
+          "Benenne für jedes Nukleotid Zucker (Desoxyribose), Phosphat und Base sowie den Unterschied zwischen Strang-Rückgrat und Mittel sprossen.",
+          "Nutze C = G und A + T + C + G = 100 %."
+        ],
+        "model": "In der Symbolschreibweise bildet die abwechselnde Kette aus Kreis (Phosphat) und Fünfeck (Desoxyribose) zwei außen laufende, zueinander antiparallele Rückgrate. Nach innen zeigen die Basen-Symbole (z. B. A spitz zu T passend, G rund zu C passend), die über zwei bzw. drei gestrichelte Wasserstoffbrücken verknüpft sind. Bei 18 % Guanin beträgt auch der Cytosin-Anteil 18 % (zusammen 36 %). Die restlichen 100 % − 36 % = 64 % teilen sich gleichmäßig auf Adenin (32 %) und Thymin (32 %).",
+        "criteria": [
+          "Ich benenne alle drei Nukleotidbestandteile und den antiparallelen Doppelstrang.",
+          "Ich stelle die passende Basenpaarung symbolisch klar dar.",
+          "Ich berechne exakt C = 18 %, A = 32 % und T = 32 %."
+        ]
+      },
+      "2": {
+        "prompt": "Warum muss die DNA im Zellkern zwischen zwei Organisationszuständen wechseln – lockeres Chromatin während der G₁-Phase und extrem dicht gepackte Zwei-Chromatid-Chromosomen vor der Mitose? Begründe beide Zustände anhand der Funktion.",
+        "hints": [
+          "Überlege, was bei zu dichter Packung während der normalen Zellaktivität unmöglich wäre.",
+          "Überlege, was bei völlig entpackten Fäden während der Aufteilung in der Mitose passieren würde."
+        ],
+        "model": "Während der normalen Zellaktivität (Interphase) müssen Enzyme direkt an die Basensequenz der DNA gelangen, um Erbinformation abzulesen und die DNA zu verdoppeln; deshalb liegt die DNA als lockeres Chromatin auf Histonproteinen vor. Während der eigentlichen Kernteilung würden zwei Meter extrem dünner Fäden unweigerlich verknoten und zerreißen. Die starke Spiralisation zu kompakten Zwei-Chromatid-Chromosomen schützt die DNA mechanisch und macht eine fehlerfreie Verteilung je einer vollständigen Kopie auf beide Tochterzellen möglich.",
+        "criteria": [
+          "Ich begründe das lockere Chromatin mit Zugänglichkeit für Enzyme und Zellfunktion.",
+          "Ich begründe die dichte Chromosomenpackung mit Transportschutz gegen Zerreißen und Verknoten.",
+          "Ich verknüpfe beide Zustände mit dem Basiskonzept Struktur und Funktion."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-zellzyklus-mitose-karyogramm",
+    "lb": 6,
+    "title": "Zellzyklus, Mitosephasen und Karyogramm",
+    "period": "B11 LB 6 · Cytogenetik",
+    "intro": "Wenn eine Hautwunde heilt oder aus einer Zwiebelwurzel innerhalb von Tagen lange Triebe wachsen: Wie stellt eine Zelle sicher, dass jede Tochterzelle exakt denselben Chromosomensatz erhält?",
+    "paragraphs": [
+      "Der Zellzyklus gliedert sich in die lange Interphase (Arbeits- und Vorbereitungsphase) und die vergleichsweise kurze Mitose (Kernteilung) mit anschließender Zellteilung (Cytokinese). In der G₁-Phase wächst die Tochterzelle, besitzt Ein-Chromatid-Chromosomen und arbeitet normal; in der S-Phase (Synthesephase) wird die gesamte DNA verdoppelt, sodass jedes Chromosom danach aus zwei Schwesterchromatiden besteht; in der G₂-Phase bereitet die Zelle Eiweiße und Organellen auf die Teilung vor.",
+      "Die Mitose verteilt die verdoppelten Chromatiden in vier aufeinanderfolgenden Phasen sauber auf zwei identische Zellkerne – im Mikroskop beispielsweise an gefärbten Zellen der Zwiebelwurzelspitze direkt sichtbar: In der Prophase verdichtet sich das Chromatin zu sichtbaren Zwei-Chromatid-Chromosomen und die Kernhülle löst sich auf; in der Metaphase ordnen sich alle Chromosomen in der Äquatorialebene (Mittelebene) an; in der Anaphase trennen Spindelfasern die Schwesterchromatiden zu entgegengesetzten Zellpolen; in der Telophase entstehen zwei neue Kernhüllen, die Chromosomen entwinden sich wieder zu Chromatin und eine neue Zellmembran bzw. Zellplatte trennt beide Tochterzellen.",
+      "Für den Körper gewährleistet der Zellzyklus Wachstum, Zellerneuerung (etwa in Haut und Darm), Wundheilung und bei vielen Pflanzen oder Einzellern die ungeschlechtliche Vermehrung mit erbgleichen Nachkommen. Ein menschliches Karyogramm ordnet aus der Metaphase fotografierte Zwei-Chromatid-Chromosomen nach Größe, Centromerlage und Bandenmuster zu 22 homologen Autosomenpaaren und einem Gonosomenpaar (46,XX bzw. 46,XY), sodass Zahlenabweichungen wie Trisomie 21 sofort auffallen."
+    ],
+    "lab": "zellzyklus",
+    "example": "Eine menschliche Körperzelle in der G₁-Phase besitzt 46 Ein-Chromatid-Chromosomen (46 DNA-Moleküle). Nach der S-Phase liegen 46 Zwei-Chromatid-Chromosomen vor (92 Chromatiden). In der Anaphase werden 46 Chromatiden zu jedem Pol gezogen, sodass jede Tochterzelle wieder 46 Ein-Chromatid-Chromosomen erhält.",
+    "takeaway": "Auf die Interphase (G₁, S-Replikation, G₂) folgen Pro-, Meta-, Ana- und Telophase der Mitose und liefern zwei erbgleiche Tochterzellen; das Karyogramm sortiert Metaphase-Chromosomen paarweise zur Diagnose.",
+    "sourceIds": [
+      "lehrplan",
+      "fos12"
+    ],
+    "figures": [
+      "bf11-zellzyklus-mitose-karyogramm"
+    ],
+    "quiz": {
+      "question": "In welcher Phase des Zellzyklus wird ein Ein-Chromatid-Chromosom durch DNA-Verdopplung zum Zwei-Chromatid-Chromosom, und wann werden die Schwesterchromatiden wieder getrennt?",
+      "answer": "Die Verdopplung erfolgt in der S-Phase der Interphase; die Trennung zu entgegengesetzten Zellpolen erfolgt in der Anaphase der Mitose.",
+      "wrong": [
+        "Die Verdopplung geschieht erst in der Metaphase, die Trennung bereits in der G₁-Phase.",
+        "Beide Vorgänge laufen gleichzeitig in der Telophase ab."
+      ],
+      "explanation": "Ohne vorherige Verdopplung in der S-Phase hätten die Tochterzellen nach der Anaphase nur noch den halben Chromosomensatz."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Zellzyklus und Mitose anhand mikroskopischer Bilder ordnen",
+      "instruction": "Bringe die sechs Phasen von der Zellvorbereitung bis zu zwei fertigen Tochterzellen in die richtige Reihenfolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Interphase (G₁ → S → G₂): Im Zellkern ist gleichmäßiges Chromatin mit Kernkörperchen sichtbar; die DNA wird verdoppelt.",
+          "target": 0,
+          "feedback": "Erst die Interphase liefert mit der S-Phase Zwei-Chromatid-Chromosomen."
+        },
+        {
+          "text": "Prophase: Die Chromosomen werden im Lichtmikroskop als X-förmige Fäden sichtbar; die Kernhülle zerfällt.",
+          "target": 1,
+          "feedback": "Kondensation der Zwei-Chromatid-Chromosomen leitet die Mitose ein."
+        },
+        {
+          "text": "Metaphase: Alle Zwei-Chromatid-Chromosomen liegen geordnet in der Äquatorialebene (Zellmitte).",
+          "target": 2,
+          "feedback": "Höchste Verdichtung in der Zellmitte – ideal zur Aufnahme eines Karyogramms."
+        },
+        {
+          "text": "Anaphase: Spindelfasern verkürzen sich und ziehen die Schwesterchromatiden zu zwei gegenüberliegenden Polen.",
+          "target": 3,
+          "feedback": "Hier entstehen die beiden getrennten erbgleichen Sätze aus Ein-Chromatid-Chromosomen."
+        },
+        {
+          "text": "Telophase: Um beide Gruppen bildet sich eine neue Kernhülle und die Chromosomen lockern wieder zu Chromatin auf.",
+          "target": 4,
+          "feedback": "Wiederherstellung zweier funktionsfähiger Zellkerne."
+        },
+        {
+          "text": "Cytokinese: Eine neue Trennwand bzw. Einschnürung teilt das Cytoplasma in zwei erbgleiche Tochterzellen.",
+          "target": 5,
+          "feedback": "Die Teilung ist abgeschlossen; jede Tochterzelle startet in eine neue G₁-Phase."
+        }
+      ],
+      "conclusion": "Interphase, vier Mitosephasen und Cytokinese erhalten die Chromosomenzahl exakt konstant."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Verfolge anhand der Chromosomen- und Chromatidenzahl einer menschlichen Hautzelle (2n = 46), was in G₁-Phase, nach der S-Phase, in der Metaphase, in der Anaphase und in jeder neuen Tochterzelle vorliegt.",
+        "hints": [
+          "Unterscheide genau zwischen der Zahl ganzer Chromosomen und der Zahl einzelner Chromatiden.",
+          "Prüfe am Ende, ob jede Tochterzelle wieder mit G₁ übereinstimmt."
+        ],
+        "model": "In der G₁-Phase besitzt die Hautzelle 46 Ein-Chromatid-Chromosomen (46 Chromatiden). In der S-Phase wird jedes verdoppelt: Es liegen 46 Zwei-Chromatid-Chromosomen vor (92 Chromatiden). Diese 46 Zwei-Chromatid-Chromosomen bleiben in Pro- und Metaphase erhalten. In der Anaphase trennen sich die 92 Chromatiden in zwei Sätze zu je 46 Ein-Chromatid-Chromosomen an den Polen, sodass jede fertige Tochterzelle wieder exakt 46 Ein-Chromatid-Chromosomen wie am Anfang der G₁-Phase besitzt.",
+        "criteria": [
+          "Ich nenne für G₁ exakt 46 Ein-Chromatid-Chromosomen.",
+          "Ich nenne für S/Metaphase 46 Zwei-Chromatid-Chromosomen (92 Chromatiden).",
+          "Ich erkläre die Rückkehr zu 46 Ein-Chromatid-Chromosomen in jeder Tochterzelle."
+        ]
+      },
+      "2": {
+        "prompt": "Für ein Karyogramm einer menschlichen Blutprobe wird ein Mitosehemmer (Colchicin) zugegeben, der den Spindelapparat blockiert. Erkläre, welche konkrete Phase sich dadurch unter dem Mikroskop anreichert und worauf du ein fertiges Karyogramm anhand der Autosomen und Gonosomen prüfst.",
+        "hints": [
+          "Überlege, ab welcher Phase die Spindelfasern den Weitertransport erzwingen würden.",
+          "Nenne typische Sortiermerkmale und mögliche Abweichungen im Karyogramm."
+        ],
+        "model": "Colchicin hemmt die Ausbildung des Spindelapparats, sodass die Chromosomen zwar noch in der Prophase kondensieren und in der Metaphase maximal verkürzt vorliegen, aber nicht mehr in der Anaphase auseinandergezogen werden können. Dadurch reichern sich Zellen in der Metaphase an – genau dem Stadium, in dem Zwei-Chromatid-Chromosomen am deutlichsten unterscheidbar sind. Beim Sortieren nach Größe, Centromerlage und Bandenmuster prüft man, ob alle 22 Autosomenpaare paarig vorliegen (z. B. Ausschluss einer Trisomie wie bei Chromosom 21) und welches Gonosomenpaar (XX oder XY) vorhanden ist.",
+        "criteria": [
+          "Ich begründe den Stopp in der Metaphase über den blockierten Spindelapparat.",
+          "Ich erkläre die Vorteile der Metaphase für Sichtbarkeit und Sortierung.",
+          "Ich nenne Autosomen- und Gonosomenprüfung einschließlich Zahlenabweichungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-replikation-meselson-stahl",
+    "lb": 6,
+    "title": "Semikonservative Replikation und Meselson-Stahl-Versuch",
+    "period": "B11 LB 6 · Cytogenetik",
+    "intro": "Woher weiß man sicher, dass bei der DNA-Verdopplung jeder Tochterstrang genau einen alten Elternstrang und einen neu aufgebauten Strang enthält – und warum baut die Polymerase einen Strang stückweise rückwärts?",
+    "paragraphs": [
+      "Vor jeder Zellteilung wird die DNA in der S-Phase exakt kopiert. Matthew Meselson und Franklin Stahl prüften 1958 an Escherichia coli drei denkbare Modelle (konservativ, semikonservativ, dispersiv): Sie züchteten Bakterien über viele Generationen in schwerem Stickstoff (¹⁵N) und übertrugen sie anschließend synchron in leichtes Nährmedium (¹⁴N). In der Dichtegradienten-Zentrifugation zeigte Generation 0 nur eine schwere Bande; Generation 1 enthielt ausschließlich eine mittelschwere Hybridbande (ein ¹⁵N- und ein ¹⁴N-Strang), was das konservative Modell widerlegte; in Generation 2 erschienen genau 50 % Hybrid-DNA und 50 % rein leichte DNA – der Beweis für den semikonservativen Mechanismus.",
+      "Beim semikonservativen Mechanismus dient jeder der beiden ursprünglichen Einzelstränge als Matrize (Vorlage): Das Enzym Helicase trennt die Wasserstoffbrücken zwischen den Basen an der Replikationsgabel auf. Anschließend verknüpft die DNA-Polymerase passende freie Nukleotide nach der Basenpaarungsregel (A mit T, C mit G) zu zwei identischen Tochter-Doppelhelices.",
+      "Da die DNA-Polymerase neue Nukleotide aus chemischen Gründen nur in 5'→3'-Richtung an das freie 3'-Ende anfügen kann und beide Vorlagestränge antiparallel verlaufen, arbeitet sie an beiden Strängen verschieden: Am Leitstrang (3'→5'-Matrize) läuft sie kontinuierlich in Richtung der Öffnungs-Gabel durch. Am Folgestrang (5'→3'-Matrize) muss sie jeweils entgegen der Gabelrichtung kurze Stücke (Okazaki-Fragmente) nach Start durch RNA-Primer rückwärts synthetisieren, die schließlich vom Enzym Ligase lückenlos verknüpft werden."
+    ],
+    "lab": "replikation",
+    "example": "Startet man im Meselson-Stahl-Versuch mit rein schwerer DNA (100 % schwer) und wechselt in ¹⁴N-Medium, entstehen in Generation 1: 100 % Hybrid-DNA; in Generation 2: 50 % Hybrid und 50 % leicht; in Generation 3: 25 % Hybrid und 75 % leicht – die Zahl der ursprünglichen ¹⁵N-Einzelstränge bleibt konstant bei zwei.",
+    "takeaway": "Meselson und Stahl bewiesen die semikonservative Replikation (jedes Tochtermolekül behält einen alten Strang); wegen der Antiparellelität und 5'→3'-Arbeitsrichtung der DNA-Polymerase wird der Leitstrang fortlaufend und der Folgestrang über Okazaki-Fragmente aufgebaut.",
+    "sourceIds": [
+      "lehrplan",
+      "meselson",
+      "fos12"
+    ],
+    "figures": [
+      "bf11-replikation-meselson-stahl"
+    ],
+    "quiz": {
+      "question": "Welche Bandenverteilung in Generation 1 und Generation 2 des Meselson-Stahl-Experiments schließt sowohl das konservative als auch das dispersive Modell aus?",
+      "answer": "In Generation 1 ausschließlich eine Hybridbande, in Generation 2 genau zwei gleich starke Banden (50 % Hybrid, 50 % leicht).",
+      "wrong": [
+        "Bereits in Generation 1 liegen 50 % rein schwere und 50 % rein leichte Moleküle vor.",
+        "In Generation 2 entsteht nur noch eine einzige noch leichtere Zwischenbande ohne reine ¹⁴N-Bande."
+      ],
+      "explanation": "Konservativ hätte schon in Gen 1 eine rein schwere + eine rein leichte Bande ergeben; dispersiv gäbe in Gen 2 nur eine einzige Zwischenbande."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schritte der semikonservativen DNA-Replikation ordnen",
+      "instruction": "Bringe die sechs molekularen Vorgänge an einer Replikationsgabel in die richtige Ablauffolge.",
+      "categories": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "entries": [
+        {
+          "text": "Helicase entwindet die Doppelhelix und trennt die Wasserstoffbrücken zwischen den Basenpaaren.",
+          "target": 0,
+          "feedback": "Ohne Öffnen der Y-förmigen Replikationsgabel bleiben die Matrizenstränge unzugänglich."
+        },
+        {
+          "text": "Primase setzt kurze RNA-Startstücke (Primer) mit freiem 3'-OH-Ende an beide Matrizen.",
+          "target": 1,
+          "feedback": "DNA-Polymerase kann nicht aus dem Nichts starten, sondern braucht ein Primer-Ende."
+        },
+        {
+          "text": "Am Leitstrang synthetisiert die DNA-Polymerase fortlaufend in 5'→3'-Richtung der Gabel folgend.",
+          "target": 2,
+          "feedback": "Die 3'→5'-Orientierung dieser Matrize erlaubt ununterbrochene 5'→3'-Synthese."
+        },
+        {
+          "text": "Am Folgestrang entstehen entgegen der Gabelöffnung schrittweise einzelne Okazaki-Fragmente (5'→3').",
+          "target": 3,
+          "feedback": "Wegen des antiparallelen Gegenstrangs sind kurze Rückwärtsabschnitte nötig."
+        },
+        {
+          "text": "Die RNA-Primer werden entfernt und durch passende DNA-Nukleotide ersetzt.",
+          "target": 4,
+          "feedback": "Fertige Doppelstränge bestehen überall aus reiner DNA."
+        },
+        {
+          "text": "DNA-Ligase schließt die verbleibenden Lücken zwischen den Okazaki-Fragmenten zu zwei fertigen Helices.",
+          "target": 5,
+          "feedback": "Zwei identische Doppelstränge mit je einem alten und einem neuen Strang sind komplett."
+        }
+      ],
+      "conclusion": "Helicase, Primase, DNA-Polymerase und Ligase kopieren beide Stränge trotz gegensätzlicher Laufrichtung exakt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die Replikation eines kurzen Doppelstrang-Stücks (oben 3'-T-A-C-G-5', unten 5'-A-T-G-C-3') in Symbolschreibweise bzw. mit Basen und Strichrichtung dar und begründe, warum der Folgestrang diskontinuierlich über Okazaki-Fragmente gebaut wird.",
+        "hints": [
+          "Trenn die beiden Ausgangsstränge und bilde zu jedem den komplementären neuen Partnerstrang.",
+          "Begründe den Folgestrang mit der festen Arbeitsrichtung der DNA-Polymerase (5'→3')."
+        ],
+        "model": "Beim Entwinden durch die Helicase liegen zwei Einzelstränge vor: An 3'-T-A-C-G-5' baut die DNA-Polymerase fortlaufend den neuen Partnerstrang 5'-A-T-G-C-3'. An 5'-A-T-G-C-3' wird der neue Partnerstrang 3'-T-A-C-G-5' stückweise in Gegenrichtung (vom jüngeren Gabelteil weg in 5'→3'-Richtung) als Okazaki-Fragment gebildet und durch Ligase verbunden. Der Grund ist, dass die DNA-Polymerase neue Nukleotide chemisch ausschließlich an ein freies 3'-Ende anfügen kann.",
+        "criteria": [
+          "Ich bilde zwei identische Tochter-Doppelhelices mit komplementären Basen.",
+          "Ich unterscheide Alt- und Neustrang in beiden Produkten (semikonservativ).",
+          "Ich begründe Okazaki-Fragmente eindeutig mit der 5'→3'-Richtung der Polymerase."
+        ]
+      },
+      "2": {
+        "prompt": "Im Meselson-Stahl-Experiment wird die Bakterienkultur noch weiter bis in die 4. Generation in leichtem ¹⁴N-Nährmedium beobachtet. Berechne die prozentualen Anteile von reiner schwerer, Hybrid- und reiner leichter DNA in Generation 3 und Generation 4 und erkläre, warum auch ein hypothetischer Zusatz von 16 Generationen die Hybridbande niemals ganz auf 0 Moleküle bringt.",
+        "hints": [
+          "Stelle eine Verdopplungsreihe für Gesamtzahl (2ⁿ Moleküle) gegen die unveränderte Zahl an Hybrid-Molekülen (2 Stück je Ausgangs-Doppelhelix) auf.",
+          "Berechne die Prozentanteile sauber mit Dezimalkomma."
+        ],
+        "model": "Aus 1 Ausgangsmolekül (2 alte ¹⁵N-Einzelstränge) entstehen nach n Generationen 2ⁿ Doppelstränge, von denen stets genau 2 Moleküle Hybrid-DNA sind (sofern keine Zerstörung auftritt) und (2ⁿ − 2) rein leicht sind; rein schwere DNA beträgt ab Generation 1 immer 0 %. In Generation 3 (8 Moleküle): 2/8 = 25 % Hybrid und 75 % leicht. In Generation 4 (16 Moleküle): 2/16 = 12,5 % Hybrid und 87,5 % leicht. Auch nach 16 Generationen bleiben diese beiden ursprünglichen ¹⁵N-Einzelstränge erhalten und bilden je mit einem ¹⁴N-Strang zwei Hybridmoleküle – der prozentuale Anteil sinkt zwar rechnerisch gegen null, die absolute Zahl bleibt aber bei zwei Molekülen.",
+        "criteria": [
+          "Ich berechne für Generation 3 exakt 25 % Hybrid / 75 % leicht und für Generation 4 exakt 12,5 % Hybrid / 87,5 % leicht.",
+          "Ich erkenne 0 % reine schwere DNA in Generation 3 und 4.",
+          "Ich begründe das Erhaltenbleiben der Hybridmoleküle über die unveränderte Anzahl ursprünglicher Einzelstränge."
+        ]
+      }
+    }
+  }
+]

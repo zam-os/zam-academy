@@ -1,0 +1,600 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/biologie/abu",
+  "checked": "2026-12-06",
+  "curriculum_sha256": "89039553cbd7e957295e2a8a3c0863fb7e51e313220465ebec4dafac1b23471a",
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "biologie",
+  "track": "ABU",
+  "scope": "Biologie wird in Jahrgangsstufe 11 der Fachoberschule ausschließlich in der Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie (ABU) unterrichtet; die Seiten /fachlehrplan/fos/11/biologie und /fachlehrplan/fos/11/biologie/abu sind inhaltsgleich. Lernbereich 1 begleitet das gesamte Schuljahr ohne eigenen Stundenrichtwert; Lernbereich 8 (Biologisches Praktikum, ca. 28 Std.) umfasst die verpflichtenden Teilbereiche 8.1, 8.3 und 8.5 sowie die optionalen Wahlbereiche 8.2 und 8.4 (von denen im Unterricht einer gewählt wird; die App deckt alle fünf Teilbereiche ab).",
+  "areas": [
+    {
+      "lb": 1,
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "hours": null
+    },
+    {
+      "lb": 2,
+      "title": "Grundlagen der Evolution",
+      "hours": 6
+    },
+    {
+      "lb": 3,
+      "title": "Cytologie",
+      "hours": 12
+    },
+    {
+      "lb": 4,
+      "title": "Mikrobiologie",
+      "hours": 10
+    },
+    {
+      "lb": 5,
+      "title": "Biomoleküle als Energieträger und Strukturelemente",
+      "hours": 6
+    },
+    {
+      "lb": 6,
+      "title": "Grundlagen der Cytogenetik",
+      "hours": 10
+    },
+    {
+      "lb": 7,
+      "title": "Immunologie",
+      "hours": 12
+    },
+    {
+      "lb": 8,
+      "title": "Biologisches Praktikum",
+      "hours": 28
+    }
+  ],
+  "optional_lessons": [],
+  "rows": [
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 1,
+      "competence": "verwenden die Basiskonzepte der Biologie, um biologische Phänomene auf gleiche Erklärungsmuster zurückzuführen.",
+      "lessons": [
+        "bf11-basiskonzepte-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Die Basiskonzepte System, Struktur und Funktion sowie Entwicklung werden am Beispiel biologischer Phänomene durchgehend als Erklärungsraster angewandt."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 2,
+      "competence": "verwenden zur Beschreibung biologischer Phänomene Modellvorstellungen und nennen Möglichkeiten und Grenzen dieser Modelle.",
+      "lessons": [
+        "bf11-basiskonzepte-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "Struktur- und Funktionsmodelle der Zelle sowie Transportmodelle werden mit realen Befunden verglichen und in ihrer Reichweite begrenzt."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 3,
+      "competence": "beschreiben an ausgewählten Beispielen die Grenzen des im Rahmen eines naturwissenschaftlichen Erkenntniswegs gewonnenen Wissens und leiten daraus Aussagen zur Gültigkeit dieses Wissens ab.",
+      "lessons": [
+        "bf11-erkenntnisweg-grenzen"
+      ],
+      "status": "implemented",
+      "evidence": "Historische und aktuelle Beispiele zeigen Vorläufigkeit, Verifizierbarkeit und Gültigkeitsgrenzen naturwissenschaftlicher Aussagen."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 4,
+      "competence": "führen in regelmäßigen Abständen vorgegebene und auch selbst geplante, grundlegende und umfangreiche Experimente gemäß dem naturwissenschaftlichen Erkenntnisweg durch, welche sie selbständig und situationsgerecht dokumentieren, auswerten und veranschaulichen.",
+      "lessons": [
+        "bf11-erkenntnisweg-grenzen",
+        "bf11-experiment-validitaet"
+      ],
+      "status": "supported",
+      "evidence": "Fragestellung, Hypothese, Variablenkontrolle und Protokollaufbau werden systematisch geübt und ausgewertet.",
+      "in_class": "Die reale Durchführung eigener und vorgegebener Experimente mit Laborgeräten erfolgt im biologischen Praktikum und Fachunterricht."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 5,
+      "competence": "setzen fachgemäße Arbeitsmethoden und Techniken bei sicherheitsgerechter Durchführung der Experimente und Beobachtungen ein; sie beurteilen die Validität der erhobenen Daten, lokalisieren Fehlerquellen und optimieren davon ausgehend das Untersuchungsdesign.",
+      "lessons": [
+        "bf11-experiment-validitaet"
+      ],
+      "status": "supported",
+      "evidence": "Labor- und Sicherheitsregeln, Fehlerlokalisierung und Datenvalidität werden im Versuchsplan-Labor und in Fallaufgaben trainiert.",
+      "in_class": "Sicheres Arbeiten mit realen Chemikalien, Brennern, Pipetten und Messgeräten bleibt an den Fachraum gebunden."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 6,
+      "competence": "nutzen Bestimmungsliteratur, um unbekannte Organismen systematisch einzuordnen.",
+      "lessons": [
+        "bf11-quellen-fpa-bewerten",
+        "bf11-prak-pflanzensystematik"
+      ],
+      "status": "supported",
+      "evidence": "Bestimmungslogik, dichotome Schlüssel und Familienmerkmale bereiten die systematische Einordnung im Praktikum vor.",
+      "in_class": "Das Bestimmen realer Organismen mit gedruckter Bestimmungsliteratur und Lupe findet im Unterricht und im Freiland statt."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 7,
+      "competence": "stellen Erfahrungen aus der fachpraktischen Ausbildung in den naturwissenschaftlichen Kontext und setzen ihre bereits erworbenen Fachkenntnisse zur Erklärung ein.",
+      "lessons": [
+        "bf11-quellen-fpa-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "Typische Arbeitsfelder der fachpraktischen Ausbildung in Labor, Agrar- oder Umweltbetrieb werden mit biologischen Konzepten verknüpft.",
+      "in_class": "Die Reflexion konkreter eigener Praxiserfahrungen aus dem fpA-Betrieb geschieht gemeinsam mit der Lehrkraft."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 8,
+      "competence": "nutzen bereitgestellte fachwissenschaftliche Quellen zur Gewinnung und Klärung naturwissenschaftlicher Fragestellungen.",
+      "lessons": [
+        "bf11-quellen-fpa-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Bereitgestellte fachwissenschaftliche Quellen werden anhand von Kriterien wie Autor, Datum, Methodik und Beleg geprüft."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 9,
+      "competence": "bewerten Alltags- und Naturphänomene auf Basis biologischer Gesetzmäßigkeiten, erklären daraus resultierende Zusammenhänge und leiten mithilfe ihrer Kenntnis biologischer Sachverhalte die Lösung lebensweltlicher Problemstellungen ab.",
+      "lessons": [
+        "bf11-quellen-fpa-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Alltags- und Naturphänomene werden auf biologische Gesetzmäßigkeiten zurückgeführt, um sachgerechte Problemlösungen zu begründen."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 10,
+      "competence": "ordnen biologischen Phänomenen evolutionäre Zusammenhänge selbständig zu, um Erklärungsansätze für Artentstehung und Merkmalsausprägungen zu finden.",
+      "lessons": [
+        "bf11-basiskonzepte-modelle",
+        "bf11-evolution-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Merkmale und Artentstehung werden auf genetische Variabilität, Selektion und Angepasstheit bezogen."
+    },
+    {
+      "lb": 1,
+      "section": "B11 Lernbereich 1: Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "position": 11,
+      "competence": "beurteilen die Folgen von Maßnahmen und Verhaltensweisen für die eigene Gesundheit und die Gesundheit anderer, um auch unter Einbezug gesellschaftlicher Perspektiven bewusste Entscheidungen für die Gesunderhaltung (z. B. Impfungen, ausgewogene Ernährung) zu treffen.",
+      "lessons": [
+        "bf11-quellen-fpa-bewerten",
+        "bf11-naehrwert-ernaehrung",
+        "bf11-immunisierung-impfschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Gesundheitsentscheidungen wie Impfschutz und ausgewogene Ernährung werden fachlich und gesellschaftlich begründet beurteilt."
+    },
+    {
+      "lb": 2,
+      "section": "B11 Lernbereich 2: Grundlagen der Evolution",
+      "position": 1,
+      "competence": "identifizieren unterschiedliche Lebewesen anhand der Kennzeichen des Lebens, welche sie im Detail erläutern.",
+      "lessons": [
+        "bf11-kennzeichen-leben"
+      ],
+      "status": "implemented",
+      "evidence": "Alle Kennzeichen des Lebens werden an konkreten Beispielen geprüft und gegen Viren als Grenzfall des Lebendigen abgegrenzt."
+    },
+    {
+      "lb": 2,
+      "section": "B11 Lernbereich 2: Grundlagen der Evolution",
+      "position": 2,
+      "competence": "ordnen Lebewesen aus dem Tier- und Pflanzenreich mithilfe grundlegender Systematikkenntnisse taxonomisch ein, um daraus Rückschlüsse bezüglich der Stellung einer Spezies im Stammbaum des Lebens zu ziehen. Sie stellen außerdem wissenschaftlich anerkannte evolutionäre Zusammenhänge her.",
+      "lessons": [
+        "bf11-taxonomie-stammbaum"
+      ],
+      "status": "implemented",
+      "evidence": "Die taxonomischen Rangstufen von Domäne bis Art sowie Tier- und Pflanzenreiche und Wirbeltierklassen werden am Stammbaum eingeordnet."
+    },
+    {
+      "lb": 2,
+      "section": "B11 Lernbereich 2: Grundlagen der Evolution",
+      "position": 3,
+      "competence": "nutzen ihr Verständnis evolutionärer Vorgänge, um das Phänomen der Artenentstehung zu erklären.",
+      "lessons": [
+        "bf11-evolution-artbildung"
+      ],
+      "status": "implemented",
+      "evidence": "Vererbung, Variabilität, Selektion und Isolation erklären im Selektionsmodell und an zoologischen Beispielen die Artbildung."
+    },
+    {
+      "lb": 3,
+      "section": "B11 Lernbereich 3: Cytologie",
+      "position": 1,
+      "competence": "beschreiben ausgehend von mikroskopischen Aufnahmen den Aufbau der Procyte und der Eucyte. Sie wenden die Kriterien des Lebens auf die Zelle als der kleinsten Einheit des Lebens an.",
+      "lessons": [
+        "bf11-procyte-eucyte"
+      ],
+      "status": "implemented",
+      "evidence": "Procyte und Eucyte werden verglichen, Bakterienformen unterschieden und die Kennzeichen des Lebens auf die Zelle angewandt."
+    },
+    {
+      "lb": 3,
+      "section": "B11 Lernbereich 3: Cytologie",
+      "position": 2,
+      "competence": "unterscheiden zwischen licht- und elektronenmikroskopischen Aufnahmen und weisen den Strukturen, z. B. den Organellen, ihre biologischen Funktionen zu. Dabei vergleichen sie die Größenverhältnisse mikroskopischer Strukturen und wenden die Unterscheidungskriterien zwischen tierischen und pflanzlichen Zellen an.",
+      "lessons": [
+        "bf11-mikroskopie-organellen"
+      ],
+      "status": "implemented",
+      "evidence": "Licht- und Elektronenmikroskopie, Größenordnungen, Organellenfunktionen sowie Tier- und Pflanzenzellen werden systematisch zugeordnet."
+    },
+    {
+      "lb": 3,
+      "section": "B11 Lernbereich 3: Cytologie",
+      "position": 3,
+      "competence": "erklären ausgehend von Moleküleigenschaften die Struktur von Biomembranen, erläutern mithilfe einfacher Modellvorstellungen die unterschiedlichen Transportmöglichkeiten durch Membranen und beschreiben das Prinzip der Kompartimentierung als Voraussetzung für biochemische Prozesse.",
+      "lessons": [
+        "bf11-biomembran-kompartiment",
+        "bf11-membrantransport-osmose"
+      ],
+      "status": "implemented",
+      "evidence": "Das Flüssig-Mosaik-Modell, passiver und aktiver Transport, Kompartimentierung sowie Osmose, Turgor und Plasmolyse werden in Modellen gesteuert."
+    },
+    {
+      "lb": 4,
+      "section": "B11 Lernbereich 4: Mikrobiologie",
+      "position": 1,
+      "competence": "beschreiben die Lebensweise und Vermehrung von Mikroorganismen und leiten daraus ihre genetische Variabilität und Anpassungsfähigkeit ab.",
+      "lessons": [
+        "bf11-bakterien-vermehrung"
+      ],
+      "status": "implemented",
+      "evidence": "Zweiteilung, exponentielles Wachstum und Konjugation werden im Wachstumsmodell mit genetischer Variabilität und Anpassung verknüpft."
+    },
+    {
+      "lb": 4,
+      "section": "B11 Lernbereich 4: Mikrobiologie",
+      "position": 2,
+      "competence": "unterscheiden autotrophe und heterotrophe Ernährungsformen und begründen die gegenseitige stoffliche und energetische Abhängigkeit der Organismen.",
+      "lessons": [
+        "bf11-autotroph-heterotroph"
+      ],
+      "status": "implemented",
+      "evidence": "Autotrophe und heterotrophe Stoff- und Energieumwandlungen zeigen die gegenseitige stoffliche und energetische Abhängigkeit im Ökosystem."
+    },
+    {
+      "lb": 4,
+      "section": "B11 Lernbereich 4: Mikrobiologie",
+      "position": 3,
+      "competence": "charakterisieren die wachstumsbestimmenden Faktoren von Mikroorganismen und wenden diese Zusammenhänge auf die Steuerung biotechnologischer Prozesse des Alltags an.",
+      "lessons": [
+        "bf11-mikroben-wachstum-biotech"
+      ],
+      "status": "implemented",
+      "evidence": "Temperaturbereiche, pH-Wert, Wasserverfügbarkeit und Sauerstoffbedarf steuern biotechnologische Verfahren von Gärung bis Biogas."
+    },
+    {
+      "lb": 4,
+      "section": "B11 Lernbereich 4: Mikrobiologie",
+      "position": 4,
+      "competence": "unterscheiden exemplarisch sexuelle und asexuelle Fortpflanzung bei Pilzen und beschreiben die Bedeutung der Pilze bei der Lebensmittelproduktion und als Schadorganismen in der Landwirtschaft.",
+      "lessons": [
+        "bf11-pilze-fortpflanzung-nutzen"
+      ],
+      "status": "implemented",
+      "evidence": "Sexuelle und asexuelle Fortpflanzung bei Pilzen sowie ihr Einsatz in Lebensmitteln und als Erreger von Pflanzenkrankheiten werden analysiert."
+    },
+    {
+      "lb": 5,
+      "section": "B11 Lernbereich 5: Biomoleküle als Energieträger und Strukturelemente",
+      "position": 1,
+      "competence": "unterscheiden die Nährstoffgruppen anhand ihres Vorkommens in biologischen Systemen und ordnen den Nährstoffgruppen physiologische Funktionen in Organismen zu, wobei sie Bezug auf beteiligte Zellorganellen nehmen.",
+      "lessons": [
+        "bf11-kohlenhydrate",
+        "bf11-lipide-phospholipide",
+        "bf11-proteine-strukturebenen"
+      ],
+      "status": "implemented",
+      "evidence": "Kohlenhydrate, Lipide und Proteine werden nach Vorkommen, physiologischer Aufgabe und beteiligten Zellorganellen unterschieden."
+    },
+    {
+      "lb": 5,
+      "section": "B11 Lernbereich 5: Biomoleküle als Energieträger und Strukturelemente",
+      "position": 2,
+      "competence": "stellen den Aufbau ausgewählter Biomoleküle in Symbolschreibweise dar, wobei sie geeignete Darstellungsformen selbständig situationsgerecht auswählen.",
+      "lessons": [
+        "bf11-kohlenhydrate",
+        "bf11-lipide-phospholipide",
+        "bf11-proteine-strukturebenen"
+      ],
+      "status": "implemented",
+      "evidence": "Mono-/Di-/Polysaccharide, Triglyceride/Phospholipide und Aminosäure-/Proteinstrukturen werden situationsgerecht in Symbolschreibweise dargestellt."
+    },
+    {
+      "lb": 5,
+      "section": "B11 Lernbereich 5: Biomoleküle als Energieträger und Strukturelemente",
+      "position": 3,
+      "competence": "unterscheiden Lebensmittel nach dem energetischen und stofflichen Nährwertes und den enthaltenen Nährstoffgruppen auch experimentell. Diese Kenntnisse nutzen sie für eine gesunde und ausgewogene Ernährung im Alltag.",
+      "lessons": [
+        "bf11-naehrwert-ernaehrung"
+      ],
+      "status": "supported",
+      "evidence": "Brennwerte, Nachweisreaktionen, Ernährungspyramide und Kalorienbedarf werden rechnerisch und im Bilanzmodell für die Alltagsernährung geübt.",
+      "in_class": "Die experimentellen Nährstoffnachweise an realen Lebensmitteln (z. B. Fehling-, Biuret-, Lugol- und Fettfleckprobe) erfolgen im Fachraum."
+    },
+    {
+      "lb": 6,
+      "section": "B11 Lernbereich 6: Grundlagen der Cytogenetik",
+      "position": 1,
+      "competence": "erklären den Aufbau, das Vorkommen, die Organisation und die Aufgabe der DNA und stellen diese in Symbolschreibweise dar.",
+      "lessons": [
+        "bf11-dna-chromatin-chromosomen"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau der DNA aus Nukleotiden in Symbolschreibweise, Chromatin mit Histonen sowie Ein- und Zwei-Chromatid-Chromosomen werden erklärt."
+    },
+    {
+      "lb": 6,
+      "section": "B11 Lernbereich 6: Grundlagen der Cytogenetik",
+      "position": 2,
+      "competence": "beschreiben die Phasen des Zellzyklus auch auf Basis von mikroskopischen Aufnahmen und erklären die biologische Bedeutung des Zellzyklus für Wachstum, Zellregeneration und ungeschlechtliche Reproduktion.",
+      "lessons": [
+        "bf11-zellzyklus-mitose-karyogramm"
+      ],
+      "status": "implemented",
+      "evidence": "Zellzyklus, Mitosephasen anhand schematischer Mikroskopbilder und das menschliche Karyogramm werden im Modell durchlaufen."
+    },
+    {
+      "lb": 6,
+      "section": "B11 Lernbereich 6: Grundlagen der Cytogenetik",
+      "position": 3,
+      "competence": "erklären den Ablauf und die Bedeutung der Replikation bei der Zellteilung nach dem semikonservativen Replikationsmechanismus in Symbolschreibweise.",
+      "lessons": [
+        "bf11-replikation-meselson-stahl"
+      ],
+      "status": "implemented",
+      "evidence": "Das Meselson-Stahl-Experiment und die semikonservative Replikation mit Leit- und Folgestrang werden symbolisch und quantitativ modelliert."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 1,
+      "competence": "erklären mithilfe fachtypischer Skizzen den Aufbau und die Vermehrungsstrategien von Viren und stellen einen Bezug zur Wirksamkeit unterschiedlicher medizinischer Maßnahmen gegen virale Erkrankungen her.",
+      "lessons": [
+        "bf11-viren-bakteriophage"
+      ],
+      "status": "implemented",
+      "evidence": "Virusbau, lytische und lysogene Bakteriophagen-Vermehrung sowie die Abgrenzung antiviraler Wirkstoffe gegen Antibiotika werden verglichen."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 2,
+      "competence": "beschreiben typische Krankheitssymptome ausgewählter bakterieller und viraler Infektionskrankheiten bei Pflanze, Tier und Mensch und stellen einen Bezug zu den wirtschaftlichen Auswirkungen dieser Krankheiten her.",
+      "lessons": [
+        "bf11-infektionen-wirtschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Bakterielle und virale Infektionen bei Pflanze (z. B. Tabakmosaikvirus), Tier und Mensch sowie ihre wirtschaftlichen Schäden werden ausgewertet."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 3,
+      "competence": "erläutern körpereigene spezifische Abwehrmechanismen zum Schutz des Organismus vor körperfremden Stoffen.",
+      "lessons": [
+        "bf11-spezifische-immunabwehr"
+      ],
+      "status": "implemented",
+      "evidence": "Antigenerkennung, Antikörperbau sowie humorale und zellvermittelte Abwehr durch Leukocyten werden schrittweise verknüpft."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 4,
+      "competence": "erläutern auf Basis ihrer Kenntnisse über die spezifische Immunabwehr das Prinzip der aktiven und passiven Immunisierung, leiten daraus typische Anwendungsfälle für den jeweiligen Immunisierungstyp ab und beurteilen die Notwendigkeit von vorbeugenden Schutzimpfungen.",
+      "lessons": [
+        "bf11-immunisierung-impfschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Primär- und Sekundärantwort sowie aktive und passive Immunisierung werden im Titer-Modell gesteuert und Impfentscheidungen abgewogen."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 5,
+      "competence": "stellen die Übertragungswege und das Wirkprinzip des HI-Virus dar und leiten daraus Vorbeugemaßnahmen sowie denkbare Ansatzstellen für Pharmazeutika ab. Auf Basis dieser Erkenntnisse pflegen sie einen verantwortungsvollen Umgang mit Sexualpartnern.",
+      "lessons": [
+        "bf11-hiv-retrovirus"
+      ],
+      "status": "implemented",
+      "evidence": "Retrovirus-Vermehrung, T-Helferzell-Verlust, medikamentöse Ansatzpunkte und Schutzmaßnahmen gegen HIV werden fachlich begründet."
+    },
+    {
+      "lb": 7,
+      "section": "B11 Lernbereich 7: Immunologie",
+      "position": 6,
+      "competence": "beschreiben die immunologischen Ursachen für medizinisch relevante Aspekte wie Organabstoßung, Allergien, Autoimmunerkrankungen und Blutgruppenunverträglichkeiten und leiten daraus Therapieansätze bzw. Regeln ab zur Vermeidung der negativen Auswirkungen für den Körper.",
+      "lessons": [
+        "bf11-fehlreaktionen-blutgruppen"
+      ],
+      "status": "implemented",
+      "evidence": "Organabstoßung, Allergien, Autoimmunerkrankungen und AB0-/Rhesus-Transfusionsregeln werden im Blutgruppen-Labor analysiert."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.1 Mikroskopieren",
+      "position": 1,
+      "competence": "bedienen fachgerecht das Lichtmikroskop und fertigen entsprechend der biologischen Fragestellung mikroskopische Präparate in unterschiedlicher Arbeitsweise an. Sie erschließen sich dadurch wichtige Grundlagen des zellulären Aufbaus der untersuchten Objekte.",
+      "lessons": [
+        "bf11-prak-mikroskopieren"
+      ],
+      "status": "supported",
+      "evidence": "Aufbau, Bedienung, Strahlengang, Färbemethoden und Präparatetypen des Lichtmikroskops werden systematisch vorbereitet.",
+      "in_class": "Das Bedienen eines realen Lichtmikroskops und die Herstellung frischer Nass- und Färbepräparate finden im Praktikum statt."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.1 Mikroskopieren",
+      "position": 2,
+      "competence": "erstellen detailgetreue Zeichnungen und übertragen das zweidimensionale mikroskopische Bild in dreidimensionale Vorstellungen. Dadurch gewinnen sie Sicherheit in der Interpretation mikroskopischer Abbildungen.",
+      "lessons": [
+        "bf11-prak-mikroskopieren"
+      ],
+      "status": "supported",
+      "evidence": "Zeichenregeln für biologische Präparate und die räumliche Übersetzung von Querschnitten (Blatt, Spross) in 3D werden geübt.",
+      "in_class": "Das Anfertigen eigener detailgetreuer Handzeichnungen direkt am Okular erfolgt im Präsenzpraktikum."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.1 Mikroskopieren",
+      "position": 3,
+      "competence": "führen selbständig Experimente zu Diffusion und Osmose durch und erklären grundlegende physikalische Zusammenhänge der Zellstabilität und des Stofftransports unter Verwendung geeigneter Modelle.",
+      "lessons": [
+        "bf11-prak-mikroskopieren",
+        "bf11-membrantransport-osmose"
+      ],
+      "status": "supported",
+      "evidence": "Diffusions- und Osmoseversuche an Pflanzenzellen werden über Plasmolyse- und Turgor-Modelle physikalisch ausgewertet.",
+      "in_class": "Die reale Durchführung von Osmose- und Plasmolyseversuchen (z. B. Zwiebelhaut) geschieht im Labor."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.2 Mikrobiologische Arbeitsweisen (optional)",
+      "position": 4,
+      "competence": "handhaben Material und Laborgerät fachgerecht und wenden die Grundregeln der guten mikrobiologischen Technik unter Einhaltung entsprechender Sicherheitsrichtlinien situationsbedingt korrekt an.",
+      "lessons": [
+        "bf11-prak-mikrobiologie"
+      ],
+      "status": "supported",
+      "evidence": "Grundregeln der guten mikrobiologischen Technik, Sterilisation und Labor-Sicherheit werden anhand konkreter Arbeitsabläufe eingeordnet.",
+      "in_class": "Die sachgerechte Handhabung steriler Materialien, Bunsenbrenner und Impfösen wird unter Aufsicht im Labor geübt."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.2 Mikrobiologische Arbeitsweisen (optional)",
+      "position": 5,
+      "competence": "untersuchen selbständig unter Anwendung steriler Arbeitsmethoden Eigenschaften und Wachstum von Mikroorganismen. Dabei setzen sie fachspezifische Experimentiervorschriften zur Handhabung und Kultivierung von Mikroorganismen um und dokumentieren ihre Tätigkeit in Form eines naturwissenschaftlichen Protokolls.",
+      "lessons": [
+        "bf11-prak-mikrobiologie"
+      ],
+      "status": "supported",
+      "evidence": "Kultivierungsschritte (Nährboden, Abklatsch, Verdünnungsreihe, Ausplattieren) und Protokollaufbau werden digital nachvollzogen.",
+      "in_class": "Das reale sterile Gießen von Agarplatten, Pipettieren, Ausplattieren und Auszählen von Kolonien erfolgt im Praktikumsraum."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.2 Mikrobiologische Arbeitsweisen (optional)",
+      "position": 6,
+      "competence": "überprüfen Ergebnisse, wie z. B. ermittelte Zellzahlen oder Pipettiermengen, mit statistischen Methoden und beurteilen die Aussagekraft der Untersuchung.",
+      "lessons": [
+        "bf11-prak-mikrobiologie"
+      ],
+      "status": "implemented",
+      "evidence": "Ermittelte Zellzahlen und Pipettierreihen werden im Biostatistik-Labor mit Mittelwert, Häufigkeitsverteilung und Standardabweichung geprüft."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.3 Fotosyntheseversuche",
+      "position": 7,
+      "competence": "untersuchen systematisch und quantitativ den Einfluss verschiedener Außenfaktoren auf die Fotosyntheseaktivität. Dazu führen sie ausgehend von Basisinformationen selbständig Versuche mit Wasserpest (Elodea) durch. Durch die Visualisierung der Ergebnisse stellen sie die elementare Bedeutung der Fotosynthese für das Leben auf der Erde heraus.",
+      "lessons": [
+        "bf11-prak-fotosynthese-elodea"
+      ],
+      "status": "supported",
+      "evidence": "Einflüsse von Lichtintensität, Lichtqualität, Temperatur und CO₂ auf die Elodea-Rate werden im Fotosynthese-Modell quantitativ variiert.",
+      "in_class": "Der reale Wasserpest-Versuch mit Bläschenzählung und Lichtquellenaufbau wird im Unterricht durchgeführt."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.3 Fotosyntheseversuche",
+      "position": 8,
+      "competence": "extrahieren und trennen nach Vorschrift Blattfarbstoffe und untersuchen deren Lichtabsorption mit einem Fotometer. Aus den Ergebnissen leiten sie grundlegende Zusammenhänge der Lichtabsorption durch Chlorophyll ab.",
+      "lessons": [
+        "bf11-prak-blattfarbstoffe"
+      ],
+      "status": "supported",
+      "evidence": "Blattfarbstoff-Chromatografie (Rf-Werte) und fotometrische Absorptionsspektren von Chlorophyll a/b und Carotinoiden werden ausgewertet.",
+      "in_class": "Die reale Extraktion von Blattfarbstoffen, das Ansetzen der Chromatografie und die Fotometermessung finden im Fachraum statt."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.4 Biotische und abiotische Umweltfaktoren (optional)",
+      "position": 9,
+      "competence": "charakterisieren Lebensräume, indem sie fachgerecht Gewässer- und Bodenproben entnehmen. Dabei erfassen sie die Organismen unter Verwendung von Bestimmungstabellen quantitativ und berücksichtigen auch weitere selbst erhobene Messdaten und Informationen aus der Literatur.",
+      "lessons": [
+        "bf11-prak-umweltfaktoren"
+      ],
+      "status": "supported",
+      "evidence": "Gewässergüte nach dem Saprobiensystem und bodenkundliche Kenngrößen werden im Modell und mit Bestimmungstabellen verknüpft.",
+      "in_class": "Die reale Probenahme an Gewässern und Bodenstandorten sowie das quantitative Sortieren lebender Indikatortiere geschehen im Freiland."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.4 Biotische und abiotische Umweltfaktoren (optional)",
+      "position": 10,
+      "competence": "planen und führen systematisch Versuche durch, um den Einfluss von Schadstoffen auf die Vitalität von Pflanzen zu untersuchen. Davon ausgehend diskutieren sie allgemein die Wirkung schädlicher Stoffe auf Lebewesen.",
+      "lessons": [
+        "bf11-prak-umweltfaktoren"
+      ],
+      "status": "supported",
+      "evidence": "Versuchsplanung zu Schadstoffen wie Schwefeldioxid, Schwermetallionen oder Tensiden auf die Pflanzenvitalität wird verglichen.",
+      "in_class": "Das reale Ansetzen von Keim- und Pflanzenversuchen mit Schadstoffkonzentrationen bleibt an das Schullabor gebunden."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.4 Biotische und abiotische Umweltfaktoren (optional)",
+      "position": 11,
+      "competence": "überprüfen Ergebnisse, wie z. B. Organismenzahlen oder Pflanzengrößen, mit statistischen Methoden und beurteilen die Aussagekraft der Untersuchung.",
+      "lessons": [
+        "bf11-prak-umweltfaktoren",
+        "bf11-prak-mikrobiologie"
+      ],
+      "status": "implemented",
+      "evidence": "Organismenzahlen und Pflanzengrößen werden statistisch über Mittelwert, Streuung und Aussagekraft ausgewertet."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.5 Pflanzensystematik und Bestimmungsübungen",
+      "position": 12,
+      "competence": "wenden die Regeln der binären Nomenklatur bei Pflanzen an.",
+      "lessons": [
+        "bf11-prak-pflanzensystematik"
+      ],
+      "status": "implemented",
+      "evidence": "Aufbau, Groß- und Kleinschreibung sowie Autorenkürzel der binären Nomenklatur werden an botanischen Beispielen angewandt."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.5 Pflanzensystematik und Bestimmungsübungen",
+      "position": 13,
+      "competence": "verwenden Bestimmungsliteratur, um unbekannte Pflanzen systematisch einzuordnen. Dabei identifizieren sie allgemeine familien- und gattungsspezifische Merkmale und beschreiben die beobachtete Vielfalt unter dem Blickwinkel der Evolution.",
+      "lessons": [
+        "bf11-prak-pflanzensystematik"
+      ],
+      "status": "supported",
+      "evidence": "Merkmale wirtschaftlich wichtiger Pflanzenfamilien (Poaceae, Fabaceae, Brassicaceae, Asteraceae, Lamiaceae) und Schlüsselweg werden trainiert.",
+      "in_class": "Das Einordnen frischer Wildpflanzen mithilfe gedruckter Bestimmungsliteratur erfolgt im Praktikum und im Freiland."
+    },
+    {
+      "lb": 8,
+      "section": "B11 8.5 Pflanzensystematik und Bestimmungsübungen",
+      "position": 14,
+      "competence": "erkennen im Freiland Zeigerpflanzen und einfache pflanzensoziologische Einheiten und leiten daraus Bodenqualität und Klimaverhältnisse ab.",
+      "lessons": [
+        "bf11-prak-pflanzensystematik"
+      ],
+      "status": "supported",
+      "evidence": "Zeigerwerte für Bodenqualität, Feuchte, Stickstoff und Klima werden an charakteristischen Pflanzenarten eingeordnet.",
+      "in_class": "Das Erkennen von Zeigerpflanzen und pflanzensoziologischen Einheiten am natürlichen Standort findet auf Exkursionen statt."
+    }
+  ]
+}

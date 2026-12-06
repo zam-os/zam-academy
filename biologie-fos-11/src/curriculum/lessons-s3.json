@@ -1,0 +1,417 @@
+[
+  {
+    "id": "bf11-procyte-eucyte",
+    "lb": 3,
+    "title": "Procyte und Eucyte als kleinste Einheit des Lebens",
+    "period": "B11 LB 3 · Cytologie",
+    "intro": "Unter dem Mikroskop sieht ein Milchsäurebakterium winzig und schmucklos aus, ein Pantoffeltierchen oder eine Mundschleimhautzelle dagegen groß und deutlich gegliedert. Was unterscheidet Procyte und Eucyte grundsätzlich?",
+    "paragraphs": [
+      "Die Zelle ist die kleinste strukturelle und funktionelle Einheit des Lebens: Schon ein einzelner Einzeller zeigt alle Kennzeichen des Lebens – Stoffwechsel, Reizbarkeit, Wachstum, eigenständige Bewegung und Vermehrung. Nach ihrem inneren Bauplan gliedert man alle zellulären Lebewesen in Procyten (Prokaryoten wie Bakterien) und Eucyten (Eukaryoten wie Tiere, Pflanzen und Pilze).",
+      "Eine Procyte besitzt keinen echten Zellkern: Ihr ringförmiges DNA-Molekül liegt frei als Kernäquivalent (Nucleoid) im Cytoplasma, oft ergänzt durch kleine DNA-Ringe (Plasmide). Es fehlen membranumhüllte Organellen; stattdessen enthält sie 70S-Ribosomen, eine Zellmembran, eine meist vorhandene Murein-Zellwand sowie je nach Art Geißeln oder Schleimkapseln. Typische Bakterienformen sind kugelförmige Kokken, stäbchenförmige Bazillen und schraubige Spirillen.",
+      "Eine Eucyte ist meist etwa 10-mal bis 100-mal größer als eine Procyte und in getrennte Membranräume (Kompartimente) unterteilt. Sie besitzt einen von einer Doppelmembran umgebenen Zellkern mit linearer DNA, 80S-Ribosomen sowie spezialisierte Zellorganellen wie Mitochondrien, Endoplasmatisches Reticulum und Golgi-Apparat."
+    ],
+    "example": "Ein Stäbchenbakterium wie Escherichia coli misst etwa 2 µm Länge und besitzt weder Zellkern noch Mitochondrien. Eine menschliche Epithelzelle erreicht rund 30 µm Durchmesser – gut 15-mal so viel – und schützt ihre Chromosomen im abgegrenzten Zellkern.",
+    "takeaway": "Jede Zelle vereint die Kennzeichen des Lebens; Procyten arbeiten ohne Zellkern und membranumhüllte Organellen, während Eucyten ihre Erbinformation im Zellkern bergen und über Membranorganellen kompartimentiert sind.",
+    "review": "Wiederholung aus der Mittelstufe: Aufbau einfacher Zellen und Einzeller.",
+    "sourceIds": [
+      "lehrplan",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-procyte-eucyte"
+    ],
+    "quiz": {
+      "question": "Welches Merkmal unterscheidet eine bakterielle Procyte eindeutig von einer eukaryotischen Eucyte?",
+      "answer": "Die Procyte besitzt keinen von einer Kernhülle umschlossenen Zellkern und keine membranumgrenzten Zellorganellen.",
+      "wrong": [
+        "Die Procyte enthält weder Zellmembran noch Ribosomen und hat keinen eigenen Stoffwechsel.",
+        "Nur Procyten können eine Zellwand bilden, während pflanzliche und Pilz-Eucyten immer nackt sind."
+      ],
+      "explanation": "Procyten haben zwar Zellmembran, 70S-Ribosomen und meist eine Zellwand, aber weder Zellkern noch Membranorganellen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zellmerkmale und Bakterienformen einordnen",
+      "instruction": "Ordne die sechs Befunde aus mikroskopischen Präparaten der Procyte, der Eucyte oder beiden Zelltypen zu.",
+      "categories": [
+        "Nur Procyte",
+        "Nur Eucyte",
+        "Beide Zelltypen"
+      ],
+      "entries": [
+        {
+          "text": "Frei im Cytoplasma liegendes ringförmiges DNA-Molekül (Kernäquivalent) und kleine Plasmide.",
+          "target": 0,
+          "feedback": "Ohne Kernhülle als Kernäquivalent mit Plasmiden ist dies typisch für Procyten."
+        },
+        {
+          "text": "Zellkern mit Kernhülle, Endoplasmatisches Reticulum und Mitochondrien.",
+          "target": 1,
+          "feedback": "Echter Zellkern und membranumhüllte Organellen sind Kennzeichen der Eucyte."
+        },
+        {
+          "text": "Abgrenzende Phospholipid-Zellmembran, Cytoplasma und Ribosomen zur Proteinbildung.",
+          "target": 2,
+          "feedback": "Membran, Plasma und Ribosomen braucht jede lebende Zelle."
+        },
+        {
+          "text": "Murein-Zellwand und kugelige (Kokken) oder schraubige (Spirillen) Zellform.",
+          "target": 0,
+          "feedback": "Murein-Zellwände sowie Kokken-, Stäbchen- und Spirillenformen gehören zu Bakterien (Procyten)."
+        },
+        {
+          "text": "Kompartimentierung biochemischer Wege in Chloroplasten und Lysosomen.",
+          "target": 1,
+          "feedback": "Diese membranumhüllten Organellen existieren nur in Eucyten."
+        },
+        {
+          "text": "Erfüllt sämtliche Kennzeichen des Lebens als eigenständiger Einzeller.",
+          "target": 2,
+          "feedback": "Sowohl einzellige Bakterien als auch einzellige Eukaryoten leben selbständig."
+        }
+      ],
+      "conclusion": "Zellmembran, Cytoplasma, Ribosomen und Erbmaterial sind allen Zellen gemein; Kernhülle und Membranorganellen trennen Eucyten von Procyten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche eine typische Procyte mit einer tierischen Eucyte in vier Vergleichspunkten (Größe, Erbgut-Lagerung, Organellen, Zellwand) und erläutere ein Kennzeichen des Lebens an einer einzelnen Zelle.",
+        "hints": [
+          "Nenne ungefähre Größenbereiche in Mikrometern (µm).",
+          "Zeige am Stoffwechsel oder an der Teilung, warum eine einzelne Zelle als lebendig gilt."
+        ],
+        "model": "Procyten sind meist nur 1 µm bis 5 µm groß, lagern ihre ringförmige DNA frei im Cytoplasma als Kernäquivalent, besitzen keine membranumhüllten Organellen (nur 70S-Ribosomen) und tragen überwiegend eine Murein-Zellwand. Tierische Eucyten messen etwa 10 µm bis 100 µm, schützen lineare DNA in einem echten Zellkern, enthalten Membranorganellen wie Mitochondrien oder Golgi-Apparat und besitzen keine Zellwand. An einer einzelnen Zelle lässt sich z. B. der Stoffwechsel nachweisen: Sie nimmt Nährstoffe über die Membran auf, setzt Energie um und wächst bis zur Teilung.",
+        "criteria": [
+          "Ich vergleiche Größe, DNA-Lagerung, Organellen und Zellwand fachlich richtig.",
+          "Ich verwende die Fachbegriffe Kernäquivalent/Nucleoid und Zellkern.",
+          "Ich belege mindestens ein Kennzeichen des Lebens direkt an der Einzelzelle."
+        ]
+      },
+      "2": {
+        "prompt": "In einer betrieblichen Probe aus dem fpA-Labor findest du unter dem Lichtmikroskop bei 1.000-facher Ölimmersions-Vergrößerung rund 1,5 µm kleine, kettenförmig angeordnete Kügelchen ohne sichtbaren Zellkern, und daneben rund 35 µm große Zellen mit deutlichem dunklem Kern. Bestimme die beiden Gruppen und leite eine Konsequenz für eine Färbung oder Wirkstoffwahl ab.",
+        "hints": [
+          "Beziehe die Kügelchen auf Bakterienformen (Streptokokken).",
+          "Prüfe, ob ein Antibiotikum gegen Murein auf beide Gruppen gleich wirkt."
+        ],
+        "model": "Die 1,5 µm großen Kügelchen in Ketten sind Procyten – genauer kettenförmige Bakterien (Kokken/Streptokokken), die im Lichtmikroskop wegen fehlendem Zellkern und geringer Größe kaum innere Struktur erkennen lassen. Die 35 µm großen Zellen mit Kern sind dagegen Eucyten (z. B. Körper- oder Pilzzellen). Ein Antibiotikum, das gezielt die Murein-Zellwandbildung hemmt, wirkt daher nur auf wachsende Bakterien, nicht aber auf die eukaryotischen Zellen ohne Murein.",
+        "criteria": [
+          "Ich identifiziere die 1,5 µm-Ketten als Procyten (Kokken) und die 35 µm-Zellen als Eucyten.",
+          "Ich nutze Größe und Sichtbarkeit des Zellkerns als Unterscheidung.",
+          "Ich ziehe eine fachlich korrekte Folgerung zu Zellwandaufbau oder Mikroskopie."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-mikroskopie-organellen",
+    "lb": 3,
+    "title": "Licht- vs. Elektronenmikroskop, Organellen und Zellvergleich",
+    "period": "B11 LB 3 · Cytologie",
+    "intro": "Warum erkennt man mit dem Schulmikroskop Chloroplasten und Zellkern einer Wasserpestzelle mühelos, während Ribosomen und Membran-Doppelschichten erst im Elektronenmikroskop sichtbar werden?",
+    "paragraphs": [
+      "Das Lichtmikroskop nutzt sichtbares Licht und erreicht durch die Wellenlänge des Lichts ein maximales Auflösungsvermögen von etwa 200 nm (0,2 µm) bei rund 1.000-facher bis 1.500-facher Vergrößerung: Es zeigt lebende Zellen in Farbe, etwa Zellwand, Zellkern, Vakuole, Chloroplasten und große Bakterien. Das Elektronenmikroskop nutzt Elektronenstrahlen im Vakuum, löst Details unter 1 nm auf und macht nur abgetötete, kontrastierte Präparate in Graustufen sichtbar – dafür werden innere Membranfalten von Mitochondrien, Endoplasmatischem Reticulum, Golgi-Apparat und Ribosomen scharf erkennbar.",
+      "Die Organellen einer Eucyte bilden eine funktionelle Arbeitsteilung: Der Zellkern steuert als Informationszentrale Prozesse über die DNA, während Ribosomen Proteine aufbauen. Das raue Endoplasmatische Reticulum (ER) transportiert und faltet Proteine (glattes ER baut Lipide auf), der Golgi-Apparat (Dictyosomen) verpackt und sortiert Stoffe in Vesikel, Mitochondrien liefern durch Zellatmung ATP und Lysosomen bzw. Peroxisomen bauen Abfall- und Giftstoffe ab.",
+      "Pflanzenzellen unterscheiden sich von tierischen Zellen durch drei charakteristische Strukturen: Sie besitzen eine feste Cellulose-Zellwand (stabilisiert die Zellform), Chloroplasten zur Fotosynthese sowie eine große zentrale Vakuole als Wasser-, Stoff- und Druckspeicher. Tierzellen besitzen dagegen bewegliche Zellformen ohne Zellwand und häufig Zentriolen für den Spindelapparat."
+    ],
+    "example": "Ein Chloroplast misst rund 5 µm (5.000 nm) und liegt damit weit über der 200-nm-Auflösungsgrenze des Lichtmikroskops – du siehst ihn grün strömen. Ein Ribosom ist nur rund 25 nm groß und damit achtmal kleiner als das Lichtmikroskop auflösen kann.",
+    "takeaway": "Lichtmikroskope zeigen lebende Zellen bis etwa 200 nm Auflösung, Elektronenmikroskope Organellenfeinbau unter 1 nm; Zellwand, Chloroplasten und Zentralvakuole kennzeichnen die Pflanzenzelle gegenüber der Tierzelle.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-mikroskopie-organellen"
+    ],
+    "quiz": {
+      "question": "Welche Aussage trifft den Vergleich von Lichtmikroskop (LM) und Elektronenmikroskop (EM) und den Zellorganellen genau?",
+      "answer": "Das LM erreicht ca. 200 nm Auflösung und erlaubt das Beobachten lebender Zellen; für den Feinbau von Ribosomen oder Mitochondrien-Cristae ist das EM nötig.",
+      "wrong": [
+        "Das EM zeigt lebende Pflanzenzellen in Originalfarbe, löst dafür aber nur ganze Gewebe auf.",
+        "Pflanzenzellen besitzen im Gegensatz zu Tierzellen keine Mitochondrien, weil Chloroplasten allein ATP für die ganze Zelle liefern."
+      ],
+      "explanation": "Auch Pflanzenzellen benötigen Mitochondrien; lebende Zellen und Echtfarben liefert nur das LM, Sub-Nanometer-Details nur das EM."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mikroskop-Eignung und Zelltypen zuordnen",
+      "instruction": "Ordne jede Struktur oder Beobachtung der passenden Kategorie zu.",
+      "categories": [
+        "Pflanzliche Besonderheit",
+        "Gemeinsames Eucyten-Organell",
+        "Nur im EM sichtbar (< 200 nm)"
+      ],
+      "entries": [
+        {
+          "text": "Cellulose-Zellwand und große zentrale Vakuole mit Zellsaft.",
+          "target": 0,
+          "feedback": "Zellwand aus Cellulose und Zentralvakuole zeichnen Pflanzenzellen gegenüber Tierzellen aus."
+        },
+        {
+          "text": "Mitochondrium als Ort der ATP-Bereitstellung durch Zellatmung.",
+          "target": 1,
+          "feedback": "Sowohl Tier- als auch Pflanzenzellen besitzen Mitochondrien."
+        },
+        {
+          "text": "Einzelne Ribosomen (ca. 25 nm) an den Membranen des rauen ER.",
+          "target": 2,
+          "feedback": "Mit rund 25 nm liegen Ribosomen weit unter der 200-nm-Auflösungsgrenze des Lichtmikroskops."
+        },
+        {
+          "text": "Chloroplasten mit grünen Thylakoidmembranen zur Fotosynthese.",
+          "target": 0,
+          "feedback": "Chloroplasten kommen bei Pflanzen (und Algen) vor, nicht bei Tierzellen."
+        },
+        {
+          "text": "Golgi-Apparat zum Verpacken und Sortieren von Proteinen in Vesikel.",
+          "target": 1,
+          "feedback": "Dictyosomen bzw. der Golgi-Apparat gehören zur Grundausstattung beider Eucytentypen."
+        },
+        {
+          "text": "Die rund 8 nm dünne Doppelschicht der Biomembran und innere Cristae-Faltung.",
+          "target": 2,
+          "feedback": "8 nm dicke Membranen sind nur im Elektronenmikroskop auflösbar."
+        }
+      ],
+      "conclusion": "Größenordnungen (nm vs. µm), Organellenfunktionen und pflanzliche Merkmale erklären sowohl mikroskopische Bilder als auch die Spezialisierung von Zellen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ordne die fünf Strukturen Zellkern (8 µm), Ribosom (25 nm), Bakterium (2 µm), Membran-Doppelschicht (8 nm) und Pflanzenzelle (50 µm) nach zunehmender Größe und gib an, welche davon im Lichtmikroskop erkennbar sind.",
+        "hints": [
+          "Rechne zur Kontrolle alle Angaben in Nanometer oder Mikrometer um (1 µm = 1.000 nm).",
+          "Prüfe gegen die typische Lichtmikroskop-Grenze von ca. 200 nm (0,2 µm)."
+        ],
+        "model": "Reihenfolge von klein nach groß: Membran-Doppelschicht (8 nm) < Ribosom (25 nm) < Bakterium (2 µm = 2.000 nm) < Zellkern (8 µm = 8.000 nm) < Pflanzenzelle (50 µm = 50.000 nm). Im Lichtmikroskop (Auflösungsgrenze ca. 200 nm) sind nur Bakterium, Zellkern und Pflanzenzelle erkennbar; die 8 nm dicke Membran und die 25 nm großen Ribosomen erfordern ein Elektronenmikroskop.",
+        "criteria": [
+          "Ich ordne alle fünf Größen von 8 nm bis 50 µm lückenlos richtig.",
+          "Ich rechne sicher zwischen nm und µm um (Faktor 1.000).",
+          "Ich grenze bei der 200-nm-Auflösungsgrenze sauber zwischen LM und EM ab."
+        ]
+      },
+      "2": {
+        "prompt": "In elektronenmikroskopischen Aufnahmen zweier menschlicher Zelltypen hat Zelltyp X außergewöhnlich viel raues ER und zahlreiche Golgi-Stapel, während Zelltyp Y sehr viele Mitochondrien mit dicht gefalteten Cristae enthält. Leite die unterschiedlichen Funktionen beider Zelltypen begründet ab.",
+        "hints": [
+          "Verknüpfe raues ER und Golgi-Apparat mit Herstellung und Export von Proteinen.",
+          "Verknüpfe dichte Mitochondrien mit hohem, dauerhaftem ATP-Bedarf (z. B. Muskel- oder Leberzelle)."
+        ],
+        "model": "Zelltyp X produziert und exportiert große Mengen an Proteinen – etwa als Drüsenzelle für Verdauungsenzyme oder Hormone: Am rauen ER sitzen die Ribosomen für die Proteinsynthese, und der Golgi-Apparat verpackt die Proteine in Sekretvesikel zur Abgabe. Zelltyp Y benötigt fortlaufend sehr viel Energie in Form von ATP, wie etwa eine Herzmuskelzelle oder stark aktive Stoffwechselzelle; die große Oberfläche der vielen Mitochondrien ermöglicht einen entsprechend hohen Energieumsatz.",
+        "criteria": [
+          "Ich ordne raues ER + Golgi der Proteinbildung und Sekretion zu.",
+          "Ich ordne hohe Mitochondriendichte hohem ATP-Energiebedarf zu.",
+          "Ich nenne jeweils ein plausibles Beispiel eines Gewebetyps (z. B. Drüsenzelle vs. Muskelzelle)."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-biomembran-kompartiment",
+    "lb": 3,
+    "title": "Biomembran, Kompartimentierung und aktiver/passiver Transport",
+    "period": "B11 LB 3 · Cytologie",
+    "intro": "Wie schafft es eine Zelle, im Inneren ganz andere Stoffkonzentrationen zu halten als außen – und gleichzeitig gleichzeitig ablaufende, widersprüchliche Reaktionen in getrennten Räumen zu ermöglichen?",
+    "paragraphs": [
+      "Biomembranen bestehen im Kern aus einer Phospholipid-Doppelschicht: Jedes Phospholipid besitzt einen wasserliebenden (hydrophilen) polaren Phosphatkopf und zwei wasserabweisende (hydrophobe) unpolare Fettsäureschwänze. Im wässrigen Zellmilieu lagern sich die Schwänze zueinander nach innen und die Köpfe nach außen zum Wasser; eingelagerte Membranproteine und Cholesterin machen das Flüssig-Mosaik-Modell beweglich und funktionell.",
+      "Die hydrophobe Innenschicht wirkt als Barriere für Ionen und große polare Moleküle, lässt aber kleine unpolare Stoffe direkt passieren (selektive Permeabilität). Für geladene Teilchen und Zucker braucht die Membran Transportproteine: Passiver Transport (einfache Diffusion oder erleichterte Diffusion durch Tunnelproteine bzw. Kanalproteine und Carrierproteine) folgt dem Konzentrationsgefälle ohne ATP. Aktiver Transport pumpt Teilchen gegen ihr Konzentrationsgefälle – entweder direkt unter ATP-Verbrauch (primär aktiv) oder gekoppelt über Symport (gleiche Richtung) bzw. Antiport (gegenläufige Richtung) an ein bereits vorhandenes Gefälle.",
+      "Durch innere Biomembranen entstehen in der Eucyte abgegrenzte Reaktionsräume – das Prinzip der Kompartimentierung. Nur so können in einer einzigen Zelle gleichzeitig saure Abbaureaktionen im Lysosom, Proteinsynthese am ER und ATP-Bildung im Mitochondrium ohne gegenseitige Störung oder Selbstverdauung ablaufen."
+    ],
+    "lab": "membrantransport",
+    "example": "Im Darmepithel nutzt ein Natrium-Glucose-Symporter das starke Natrium-Gefälle von außen nach innen, um Glucose entgegen ihrem eigenen Gefälle in die Zelle aufzunehmen (sekundär aktiver Symport), während die Natrium-Kalium-Pumpe unter ATP-Spaltung im Antiport 3 Na⁺ hinaus und 2 K⁺ hinein befördert.",
+    "takeaway": "Die amphiphile Phospholipid-Doppelschicht begründet selektive Permeabilität und Kompartimentierung; Tunnel- und Carrierproteine steuern passiven Transport mit dem Gefälle sowie aktiven Symport oder Antiport gegen das Gefälle.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-biomembran-kompartiment"
+    ],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich aktiver Membrantransport grundsätzlich vom passiven Transport durch Tunnel- oder Carrierproteine?",
+      "answer": "Aktiver Transport befördert Teilchen gegen ein Konzentrationsgefälle und erfordert direkt (ATP) oder gekoppelt (Sym-/Antiport) Energiezufuhr.",
+      "wrong": [
+        "Aktiver Transport verläuft ausschließlich frei durch die Lipiddoppelschicht ohne Beteiligung von Membranproteinen.",
+        "Passiver Transport benötigt grundsätzlich ATP, während aktiver Transport nur durch Konzentrationsausgleich angetrieben wird."
+      ],
+      "explanation": "Passiver Transport läuft stets entlang des Gefälles freiwillig ab; gegen das Gefälle arbeitet nur aktiver Transport."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Transportwege durch die Biomembran bestimmen",
+      "instruction": "Ordne die sechs Beispiele den passenden Transportmechanismen durch eine Biomembran zu.",
+      "categories": [
+        "Einfache Diffusion",
+        "Erleichterte Diffusion (Tunnel/Carrier)",
+        "Primär aktiver Transport",
+        "Gekoppelter Transport (Symport/Antiport)"
+      ],
+      "entries": [
+        {
+          "text": "Kleine unpolare O₂-Moleküle wandern mit dem Konzentrationsgefälle direkt durch die Lipiddoppelschicht.",
+          "target": 0,
+          "feedback": "Unpolare Gase überwinden die hydrophobe Kernzone entlang des Gefälles ohne Protein."
+        },
+        {
+          "text": "Kaliumionen strömen durch ein spezifisches Tunnelprotein vom höheren zum niedrigeren Gehalt.",
+          "target": 1,
+          "feedback": "Geladene Ionen brauchen ein Tunnelprotein, folgen aber passiv dem Gefälle."
+        },
+        {
+          "text": "Eine Protonenpumpe transportiert H⁺-Ionen unter direkter ATP-Spaltung in die Pflanzen-Vakuole.",
+          "target": 2,
+          "feedback": "Direkter ATP-Einsatz zum Aufbau eines Gefälles: primär aktiver Transport."
+        },
+        {
+          "text": "Ein Carrier nimmt gleichzeitig Na⁺ entlang und Glucose entgegen dem Gefälle in dieselbe Richtung auf.",
+          "target": 3,
+          "feedback": "Zwei Stoffe wandern gekoppelt in dieselbe Richtung: Symport."
+        },
+        {
+          "text": "Ein Transporter gibt ein Ca²⁺-Ion nach außen ab, während drei Na⁺-Ionen gegenläufig einströmen.",
+          "target": 3,
+          "feedback": "Zwei Stoffe wandern gekoppelt in entgegengesetzte Richtungen: Antiport."
+        },
+        {
+          "text": "Glucose gelangt bei hohem Blutspiegel mithilfe eines spezifischen Carriers passiv in die Muskelzelle.",
+          "target": 1,
+          "feedback": "Carriervermittelter Transport entlang des Konzentrationsgefälles ohne ATP."
+        }
+      ],
+      "conclusion": "Polare Eigenschaften, Konzentrationsgefälle und Kopplung entscheiden darüber, ob Diffusion ausreicht oder aktive Carrier nötig sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre aus dem Bau der Phospholipide, warum Wasser und Ionen die reine Lipiddoppelschicht nur schlecht durchqueren, und unterscheide dabei Tunnelproteine, Symport und Antiport.",
+        "hints": [
+          "Gehe auf hydrophile Köpfe und den unpolaren, hydrophoben Membrankern ein.",
+          "Benenne für Tunnelprotein, Symport und Antiport Transportrichtung und Energiebedarf."
+        ],
+        "model": "Phospholipide haben einen hydrophilen Kopf und zwei hydrophobe Fettsäureschwänze, die im Inneren der Doppelschicht eine wasserabweisende, unpolare Zone bilden. Hydrophile Ionen und größere polare Teilchen werden dort abgestoßen. Tunnelproteine bilden hydrophile Poren für den passiven Durchtritt mit dem Gefälle. Symport und Antiport sind gekoppelte Carriertransporte gegen das Gefälle eines Zielstoffs: Beim Symport wandern Triebstoff und Zielstoff in dieselbe Richtung, beim Antiport in entgegengesetzte Richtungen.",
+        "criteria": [
+          "Ich erkläre die Barrierewirkung aus den hydrophoben Fettsäureschwänzen.",
+          "Ich grenze Tunnelproteine (passiv mit Gefälle) sauber von gekoppelten Carriern ab.",
+          "Ich unterscheide Symport und Antiport über die Bewegungsrichtung."
+        ]
+      },
+      "2": {
+        "prompt": "Ein Zellgift blockiert gezielt die ATP-Bereitstellung in den Mitochondrien einer Wurzelzelle. Analysiere die Folgen zuerst für eine passive Wasser- und Ionenaufnahme entlang des Gefälles und anschließend für einen Natrium-Nitrat-Symporter sowie für die Kompartimentierung im Lysosom.",
+        "hints": [
+          "Unterscheide direkt energieunabhängige Vorgänge von solchen, deren Gefälle durch ATP-Pumpen aufrechterhalten wird.",
+          "Überlege, was passiert, wenn die Protonenpumpe eines Lysosoms ohne ATP ausfällt."
+        ],
+        "model": "Ohne ATP läuft kurzfristig nur noch ein bereits bestehender passiver Transport entlang vorhandener Gefälle weiter. Da aber primär aktive Pumpen (z. B. Protonen- oder Ionenpumpen) kein ATP mehr erhalten, bricht das künstlich aufrechterhaltene Ionengefälle bald zusammen, wodurch auch ein darauf angewiesener sekundär aktiver Symporter zum Stillstand kommt. Zudem sinkt im Lysosom ohne aktive Protonenpumpe die Säurekonzentration, sodass Enzyme nicht mehr optimal arbeiten und die gezielte Abbau-Kompartimentierung gestört wird.",
+        "criteria": [
+          "Ich trenne kurzfristige passive Diffusion vom Zusammenbruch aktiver Pumpen.",
+          "Ich erkläre die indirekte Blockade des Symporters durch das fehlende Triebgefälle.",
+          "Ich übertrage den ATP-Mangel nachvollziehbar auf die Kompartimentierung im Lysosom."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-membrantransport-osmose",
+    "lb": 3,
+    "title": "Selektive Permeabilität, Osmose, Turgor und Plasmolyse",
+    "period": "B11 LB 3 · Cytologie",
+    "intro": "Warum platzen rote Blutkörperchen in reinem destilliertem Wasser, während welker Salat in kaltem Leitungswasser wieder knackig fest wird?",
+    "paragraphs": [
+      "Osmose ist die gerichtete Diffusion von Lösungsmittelmolekülen – in der Biologie meist Wasser – durch eine selektiv permeable Membran. Wasser wandert netto stets von der Seite mit der geringeren Konzentration gelöster Teilchen (höheres Wasserpotenzial, hypotonisch) zur Seite mit der höheren Konzentration gelöster Teilchen (niedrigeres Wasserpotenzial, hypertonisch).",
+      "Bei Pflanzenzellen drückt der wassergesättigte Protoplast von innen gegen die zugfeste Cellulose-Zellwand: Dieser Zellinnendruck heißt Turgor und verleiht krautigen Pflanzen und Blättern ihre Festigkeit. In isotonischer Umgebung stehen Einstrom und Ausstrom von Wasser im dynamischen Gleichgewicht.",
+      "Liegt eine Pflanzenzelle dagegen in einer hypertonischen Salzlösung oder Zuckerlösung, strömt netto Wasser aus Zentralvakuole und Cytoplasma nach außen: Das Zellvolumen schrumpft und die Zellmembran löst sich von der Zellwand (Plasmolyse). Wird anschließend wieder Wasser oder eine hypotonische Lösung zugegeben, kehrt der Wassereinstrom das Ereignis um – die Zelle schwillt bis zum vollen Turgor wieder an (Deplasmolyse)."
+    ],
+    "lab": "osmose",
+    "example": "Legt man einen frisch geschnittenen Streifen einer roten Küchenzwiebelhaut in eine 10-prozentige Kochsalzlösung, schrumpfen die lila Vakuolen sichtbar und ziehen das Cytoplasma von den Ecken der Zellwand weg (Grenzplasmolyse bis Konkavplasmolyse). Nach dem Spülen mit reinem Wasser strömt Wasser zurück und stellt binnen Minuten den Turgor wieder her.",
+    "takeaway": "Bei der Osmose wandert Wasser durch selektiv permeable Membranen zur höheren Konzentration gelöster Teilchen; dadurch bestimmt die Umgebungslösung Turgor, Plasmolyse und Deplasmolyse.",
+    "sourceIds": [
+      "lehrplan",
+      "fachprofil"
+    ],
+    "figures": [
+      "bf11-membrantransport-osmose"
+    ],
+    "quiz": {
+      "question": "Was geschieht mit einer Pflanzenzelle, die aus Leitungswasser in stark konzentrierte Zuckerlösung (hypertonisch) gelegt wird?",
+      "answer": "Netto strömt Wasser aus der Vakuole nach außen, der Turgor sinkt und die Zellmembran löst sich von der Zellwand (Plasmolyse).",
+      "wrong": [
+        "Die Zuckermoleküle diffundieren ungehindert in die Vakuole ein, bis die Zellwand durch zu hohen Turgor reißt.",
+        "Wasser strömt netto in die Zelle hinein und drückt den Protoplasten noch fester gegen die Zellwand."
+      ],
+      "explanation": "Im hypertonischen Außenmedium ist außen mehr gelöster Stoff vorhanden; Wasser verlässt die Zelle osmotisch und löst die Plasmolyse aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messwerte eines Kartoffelzylinder-Versuchs auswerten",
+      "instruction": "Fünf gleich lange Kartoffelzylinder (Ausgangslänge 50 mm) lagen 45 min in Saccharoselösungen verschiedener Konzentration. Ordne jedes Messergebnis ein.",
+      "dataTable": {
+        "title": "Länge der Kartoffelzylinder nach 45 min (Startwert jeweils 50 mm)",
+        "unit": "Länge in mm",
+        "rows": [
+          { "label": "0 % Saccharose (destilliertes Wasser)", "value": 54 },
+          { "label": "4 % Saccharose", "value": 52 },
+          { "label": "8 % Saccharose", "value": 50 },
+          { "label": "14 % Saccharose", "value": 46 },
+          { "label": "22 % Saccharose", "value": 43 }
+        ],
+        "note": "Beispielhafte Praktikumsreihe bei Raumtemperatur (20 °C)."
+      },
+      "categories": [
+        "Hypotonisch (Turgor steigt)",
+        "Isotonisch (Gleichgewicht)",
+        "Hypertonisch (Plasmolyse)"
+      ],
+      "entries": [
+        {
+          "text": "0 % Saccharose: Länge steigt auf 54 mm, der Zylinder fühlt sich prall hart an.",
+          "target": 0,
+          "feedback": "Starker Wassereinstrom in die Zellen erhöht den Turgor und dehnt den Gewebestreifen."
+        },
+        {
+          "text": "4 % Saccharose: Länge steigt leicht auf 52 mm.",
+          "target": 0,
+          "feedback": "Die Außenlösung ist noch verdünnter als der Zellsaft (hypotonisch)."
+        },
+        {
+          "text": "8 % Saccharose: Länge bleibt bei genau 50 mm unverändert.",
+          "target": 1,
+          "feedback": "Kein Nettowasserfluss: Außenkonzentration entspricht etwa dem Zellsaft (isotonisch)."
+        },
+        {
+          "text": "14 % Saccharose: Länge schrumpft auf 46 mm und der Streifen wird biegsam schlaff.",
+          "target": 2,
+          "feedback": "Wasserverlust nach außen senkt den Turgor und leitet Plasmolyse ein."
+        },
+        {
+          "text": "22 % Saccharose: Länge sinkt auf 43 mm bei starkem Wasserentzug.",
+          "target": 2,
+          "feedback": "Deutliches hypertonisches Milieu mit ausgeprägter Plasmolyse."
+        }
+      ],
+      "conclusion": "Aus den Längenänderungen lässt sich bei 8 % Saccharose näherungsweise die isotonische Zellsaftkonzentration ablesen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre schrittweise den Ablauf von Plasmolyse und anschließender Deplasmolyse an einer pflanzlichen Zelle und benenne dabei die Rolle der selektiven Permeabilität.",
+        "hints": [
+          "Beschreibe, ob die Membran für Wasser und gelöste Salze gleichermaßen durchlässig ist.",
+          "Vergleiche das Verhalten von Vakuole, Zellmembran und Zellwand bei hyper- und hypotonischem Bad."
+        ],
+        "model": "Die Zellmembran und der Tonoplast der Vakuole sind selektiv permeabel: Wassermoleküle können rasch hindurchtreten, gelöste Salze oder Zucker dagegen kaum. In einer hypertonischen Außenlösung diffundiert Wasser netto aus Vakuole und Plasma nach außen; das Volumen schrumpft, der Turgor fällt auf null und die Zellmembran löst sich von der starren Zellwand (Plasmolyse). Wird die Lösung gegen reines Wasser ausgetauscht (hypotonisch), kehrt sich das Gefälle um: Wasser strömt ein, und die Membran legt sich mit wieder ansteigendem Turgor an die Zellwand an (Deplasmolyse).",
+        "criteria": [
+          "Ich erkläre die selektive Permeabilität für Wasser gegenüber gelösten Teilchen.",
+          "Ich unterscheide das Verhalten der Membran von der starren Cellulose-Zellwand.",
+          "Ich stelle Wasserrichtung und Turgoränderung bei Plasmolyse und Deplasmolyse korrekt dar."
+        ]
+      },
+      "2": {
+        "prompt": "Nach strengem Winterfrost wird am Straßenrand intensiv Streusalz ausgebracht; im Mai treiben nahe stehende Jungbäume kaum aus und zeigen welke Blätter, obwohl genügend Bodenfeuchtigkeit vorhanden ist. Erkläre diese Beobachtung und prüfe auch, warum tierische Zellen im Gegensatz zu Pflanzenzellen keine Plasmolyse zeigen, aber platzen können.",
+        "hints": [
+          "Übertrage das Salz im Bodenwasser auf das osmotische Potenzial an den Wurzelhaarzellen.",
+          "Vergleiche das Vorhandensein einer Zellwand bei Pflanzenzellen und roten Blutkörperchen."
+        ],
+        "model": "Hohes Streusalz im Bodenwasser macht die Bodenlösung gegenüber den Wurzelzellen hypertonisch. Statt Wasser aufzunehmen, können die Wurzeln kaum Wasser gewinnen oder verlieren sogar Wasser durch Osmose – der Turgor in den Blättern fällt (physiologische Trockenheit trotz nassem Boden). Tierische Zellen wie Erythrocyten besitzen keine Zellwand: In hypertonischer Lösung schrumpfen sie zwar (Stechapfelform), in stark hypotonischem reinem Wasser nimmt ihr Volumen jedoch ungebremst zu, bis die Membran reißt (Hämolyse), da keine Zellwand Gegendruck aufbaut.",
+        "criteria": [
+          "Ich erkläre den Trockenstress trotz Feuchtigkeit mit hypertonischem Bodenwasser.",
+          "Ich vergleiche Pflanzenzellen mit Tierzellen anhand der fehlenden Zellwand.",
+          "Ich unterscheide Schrumpfen im Hypertonischen vom Platzen im Hypotonischen bei Tierzellen."
+        ]
+      }
+    }
+  }
+]
