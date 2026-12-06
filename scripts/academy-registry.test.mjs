@@ -373,7 +373,7 @@ test("second foreign languages are their own Gymnasium paths and leave the first
     const mark = row.children[grade - 3].children[0];
     assert.equal(mark.attrs.class, grade >= 6 && grade <= 9 ? "cell" : "na", `grade ${grade}`);
   }
-  for (const school of ["grundschule", "realschule", "mittelschule", "fosbos"]) {
+  for (const school of ["grundschule", "realschule", "mittelschule", "fos", "bos"]) {
     const { nodes } = matrix(registry, school);
     for (const fach of Object.keys(paths)) assert.equal(matrixRow(nodes, fach), undefined, `${fach} ${school}`);
     assert.ok(matrixRow(nodes, "englisch"), `englisch ${school}`);
