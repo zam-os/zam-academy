@@ -68,6 +68,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemie 8 Gymnasium (LehrplanPLUS Bayern, NTG mit Profilbereich) | [`chemie-gymnasium-8/`](chemie-gymnasium-8/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-8` |
 | Chemie 9 Gymnasium (LehrplanPLUS Bayern, NTG LB 1–5 sowie HG–SWG LB 1, 5, 6) | [`chemie-gymnasium-9/`](chemie-gymnasium-9/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-9` |
 | Chemistry 10 Gymnasium (Bavarian LehrplanPLUS, NTG LB 1–4 and HG, SG, MuG, WWG, SWG LB 1–6) | [`chemie-gymnasium-10/`](chemie-gymnasium-10/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-10` |
+| Chemistry 11 Gymnasium (Bavarian LehrplanPLUS, NTG only, LB 1–3) | [`chemie-gymnasium-11/`](chemie-gymnasium-11/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-11` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
@@ -260,6 +261,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemie 8 Gymnasium: cd chemie-gymnasium-8 (dev server on :5307)
 # Chemie 9 Gymnasium: cd chemie-gymnasium-9 (dev server on :5331)
 # Chemistry 10 Gymnasium: cd chemie-gymnasium-10 (dev server on :5341)
+# Chemistry 11 Gymnasium: cd chemie-gymnasium-11 (dev server on :5354)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
