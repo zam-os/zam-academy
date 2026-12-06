@@ -53,21 +53,24 @@ The byte-exact legacy fixture is
 from zam-os/zam commit
 `0dd65c8f58b7ece3edcf6aff1d5eced099b74e6c`. Its SHA-256 is
 `625d1c6d7306d8e6972b8488e130ad90fe9e2cefbe73507e4c2c9c83948ba5c9`.
-The mapping is **proposal-only** and `approved: null`; no migration code runs
-and `cell.json` declares no `replaces` and no `retired_items`.
+Thomas explicitly approved the A/B transfer on 2026-12-06 in the Copilot chat
+for PR #301 with „Mapping-Freigabe erteilt! Du darfst als Admin mergen.“
+The [mapping](../englisch-gymnasium-11/replaces-de-by.json) is therefore
+`approved`; `cell.json` declares exactly two `replaces` and no `retired_items`.
+`scripts/validate-migration.mjs` checks moved histories, idempotence and
+collision rollback with disposable zam-core libraries.
 
-| Item | Category | Proposal |
+| Item | Category | Approved decision |
 | --- | :---: | --- |
 | J01 | C | `keep-active`: soliloquy and Shakespearean conventions are not a complete topic in the current E11 plan. |
 | J02 | C | `keep-active`: the Shakespeare/Globe/blank-verse/tragic-hero composite has no single curricular successor and must not be split. |
-| J03 | A | `propose-replace-after-approval`: the successor `e11-postcolonial-hybridity-check` keeps the same Cultural Hybridity/Third Space retrieval, answer and binary contrast. |
-| J04 | B | `propose-replace-after-approval`: the whole Empire, decolonisation, Commonwealth, writing back, Adichie, Windrush, diaspora and hybridity prompt, concept and sample solution remain on one card, `e11-postcolonial-hybridity-composite`. |
+| J03 | A | `replace`: the successor `e11-postcolonial-hybridity-check` keeps the same Cultural Hybridity/Third Space retrieval, answer and binary contrast. |
+| J04 | B | `replace`: the whole Empire, decolonisation, Commonwealth, writing back, Adichie, Windrush, diaspora and hybridity prompt, concept and sample solution remain on one card, `e11-postcolonial-hybridity-composite`. |
 
 No neighbouring-grade item is adopted. The Grade 10 package already holds a
 separate approved B composite that mentions Black Lives Matter; claiming that
-history again would be ambiguous. Only Thomas can approve the E11 mapping.
-Until then the two C cards remain active and the A/B successors are ordinary
-fresh cards.
+history again would be ambiguous. J01 and J02 remain active, while J03 and J04
+move intact to their two approved successors.
 
 [e10]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/10/englisch
 [e11]: https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/englisch

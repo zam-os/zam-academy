@@ -114,7 +114,6 @@ describe("curriculum and lesson contracts", () => {
 			for (const item of atom.practice_items) {
 				expect(item.source_link).toBe(atom.source_link);
 				expect(["de", "en"]).toContain(item.language);
-				expect(item).not.toHaveProperty("replaces");
 			}
 		}
 	});
@@ -195,24 +194,24 @@ describe("curriculum and lesson contracts", () => {
 	});
 });
 
-describe("proposal-only legacy mapping", () => {
-	it("documents every legacy item without approving transfers", () => {
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+describe("approved legacy mapping", () => {
+	it("documents every legacy item and records Thomas's approval", () => {
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-12-06");
+		expect(mapping.source).toContain("Mapping-Freigabe erteilt");
 		expect(mapping.rows.map(({ de_by_id }) => de_by_id).sort()).toEqual(
 			legacyItems.map(({ id }) => id).sort(),
 		);
 		for (const row of mapping.rows) {
 			expect(row.reason.length).toBeGreaterThan(40);
 			expect(row.category === "C" ? row.action : row.action).toBe(
-				row.category === "C" ? "keep-active" : "propose-replace-after-approval",
+				row.category === "C" ? "keep-active" : "replace",
 			);
 		}
-		expect(cell).not.toHaveProperty("replaces");
 		expect(cell).not.toHaveProperty("retired_items");
 	});
 
-	it("keeps the A retrieval and B composite whole in proposed successors", () => {
+	it("declares exactly the A and B replacements and keeps them whole", () => {
 		const oldA = legacyItems.find(({ id }) => id.endsWith("J03"));
 		const nextA = items.find(({ slug }) => slug === "e11-postcolonial-hybridity-check");
 		expect(nextA?.question).toBe(oldA?.question);
@@ -225,7 +224,15 @@ describe("proposal-only legacy mapping", () => {
 		expect(nextB?.question).toBe(oldB?.question);
 		expect(nextB?.concept).toBe(oldB?.concept);
 		expect(nextB?.sample_solution).toBe(oldB?.sample_solution);
-		expect(nextA).not.toHaveProperty("replaces");
-		expect(nextB).not.toHaveProperty("replaces");
+		expect(nextA?.replaces).toEqual([oldA?.id]);
+		expect(nextB?.replaces).toEqual([oldB?.id]);
+		expect(
+			items
+				.flatMap((item) => (item.replaces ?? []).map((id) => [id, item.slug]))
+				.sort(),
+		).toEqual([
+			[oldA?.id, "e11-postcolonial-hybridity-check"],
+			[oldB?.id, "e11-postcolonial-hybridity-composite"],
+		].sort());
 	});
 });

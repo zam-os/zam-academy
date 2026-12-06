@@ -33,10 +33,12 @@ npm run build
 node scripts/verify-browser.mjs
 npm run package:zip
 ZAM_CORE=<file URL of zam-core's dist/index.js> node ../scripts/validate-cells.mjs englisch-gymnasium-11
+ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-migration.mjs
 ```
 
 See the [curriculum matrix](coverage.json), [source-title checks](source-checks.json),
-[proposal-only legacy mapping](replaces-de-by.json) and
+[approved legacy mapping](replaces-de-by.json) and
 [curriculum and legacy note](../docs/englisch-gymnasium-11-coverage.md).
-The first publication declares neither `replaces` nor `retired_items`; any later
-history transfer requires Thomas’s explicit approval.
+Thomas approved the transfer of J03 (category A) and J04 (category B) on
+2026-12-06. The first publication declares exactly those two `replaces` and no
+`retired_items`; J01 and J02 remain active.
