@@ -62,7 +62,7 @@ gegen die gespeicherten Seiten abgeglichen (84 Treffer, 0 Abweichungen). Sechs
 Hexameter aus *Met.* 1,1–4 und 8,183.187 wurden auf Längen, Position, Elision und
 Penthemimeres geprüft.
 
-Alle vier gemeinfreien Kunstwerke (Gérôme *The Death of Caesar*, Bruegel d. Ä.
+Alle vier gemeinfreien Kunstwerke (Gérôme *The Death of Caesar*, Bruegel d. Ä. (Umkreis)
 *Landschaft mit dem Sturz des Ikarus*, David *Der Tod des Sokrates*, Raffael
 *Die Schule von Athen*) sind lokal eingebettet. Die App stellt zur Laufzeit
 keine Netzwerkrequests; Fortschritt und frei formulierte Texte verbleiben lokal
@@ -111,4 +111,4 @@ Datei beide Altzellen (gesichert aus `zam-os/zam` Commit
 | `01K8GDB0000000000000000J03` | 5. Fuß des Hexameters (Daktylus) | A | `propose-replace-after-approval` → `l11-ovid-hexameter-check` | Atomar derselbe Abruf zur Metrik des Hexameters. |
 | `01K8GDB0000000000000000J04` | Zusammengesetzter Prompt Apollo/Daphne + Hexameter-Schema | C | `keep-active` | Kombiniert unvereinbare Einzelthemen in einer Karte. |
 
-**Ausdrückliche Frage an Thomas im PR:** Sollen in einer späteren Übertragungs-PR nach deiner Freigabe sowohl `01K8GBE…J01` (aus der alten Stufe 11) als auch die beiden Kategorie-A-Karten aus der G8-Stufe-13-Ovid-Zelle (`01K8GDB…J01` und `01K8GDB…J03`) in Stufe 11 übernommen und ersetzt werden, oder soll die Stufe-13-Zelle vollständig eigenständig aktiv bleiben?
+**Ausdrückliche Frage an Thomas im PR:** Sollen in einer späteren Übertragungs-PR nach deiner Freigabe sowohl `01K8GBE…J01` (aus der alten Stufe 11) als auch die beiden Kategorie-A-Karten aus der G8-Stufe-13-Ovid-Zelle (`01K8GDB…J01` und `01K8GDB…J03`) in Stufe 11 übernommen und ersetzt werden, oder soll die Stufe-13-Zelle vollständig eigenständig aktiv bleiben? Die beiden von Stufe 10 am 2026-12-06 offen gelassenen Seneca-Karten (`01K8GAC…J01` und `…J02`) haben auch in Stufe 11 keinen Nachfolger, da L11 1.3 Cicero und Erasmus (nicht Seneca) liest; sie bleiben ohne zweite Zeile aktiv.

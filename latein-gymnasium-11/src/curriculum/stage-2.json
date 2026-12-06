@@ -736,7 +736,7 @@
     "paragraphs": [
       "Während die Ars amatoria (Klasse 10) denselben Mythos noch als heiter-spielerisches Beispiel dafür nutzt, wie man sich mit Kunstgriff befreit, entfaltet Ovid im achten Buch der Metamorphosen (Met. 8,183–235) das volle Drama von Erfindergeist, Vaterangst und jugendlichem Übermut.",
       "König Minos hält den Baumeister Daedalus auf Kreta fest. Da Land und Meer versperrt sind, bleibt nur der Himmel (caelum certe patet): Daedalus richtet seinen Geist auf unbekannte Künste und „ändert die Natur“ (ignotas animum dimittit in artes naturamque novat). Er ordnet Federn wie eine Hirtenflöte (Panflöte), bindet sie mit Leinen und Wachs, während der kleine Icarus ahnungslos mit seiner eigenen Gefahr spielt (ignarus sua se tractare pericla).",
-      "Vor dem Start mahnt der Vater zur Mitte: medio ut limite curras – nicht zu tief am Wasser und nicht zu nah an der Sonne. Doch Icarus vergisst den Führer, steigt höher, das Wachs schmilzt und er stürzt ins nach ihm benannte Ikarische Meer. Pieter Bruegels berühmtes Gemälde (um 1558) rückt den Sturz des Icarus winzig an den Bildrand rechts, während Bauer, Hirte und Angler unbeirrt ihrer Arbeit nachgehen."
+      "Vor dem Start mahnt der Vater zur Mitte: medio ut limite curras – nicht zu tief am Wasser und nicht zu nah an der Sonne. Doch Icarus vergisst den Führer, steigt höher, das Wachs schmilzt und er stürzt ins nach ihm benannte Ikarische Meer. Das berühmte Brüsseler Gemälde aus dem Umkreis Pieter Bruegels d. Ä. (um 1558) rückt den Sturz des Icarus winzig an den Bildrand rechts, während Bauer, Hirte und Angler unbeirrt ihrer Arbeit nachgehen."
     ],
     "material": "Daedalus interea Creten longumque perosus\nexilium tactusque loci natalis amore\nclausus erat pelago. 'terras licet' inquit 'et undas\nobstruat: et caelum certe patet; ibimus illac:\nomnia possideat, non possidet aera Minos.'\ndixit et ignotas animum dimittit in artes\nnaturamque novat.\n\ninstruit et natum 'medio' que 'ut limite curras,\nIcare,' ait 'moneo, ne, si demissior ibis,\nunda gravet pennas, si celsior, ignis adurat:\ninter utrumque vola.'\n\ndeseruitque ducem caelique cupidine tractus\naltius egit iter. rapidi vicinia solis\nmollit odoratas, pennarum vincula, ceras;\ntabuerant cerae: nudos quatit ille lacertos,\nremigioque carens non ullas percipit auras,\noraque caerulea patrium clamantia nomen\nexcipiuntur aqua, quae nomen traxit ab illo.",
     "materialLabel": "Ovid, Metamorphosen 8,183–189; 203–206 und 224–230 · Original (Auszüge)",
@@ -754,7 +754,7 @@
       "geography": {
         "shape": "mittelmeer",
         "water": "Mare Aegaeum",
-        "region": "Kreta · Ikaria · Cumae"
+        "region": "Kreta · Ikaria · Sizilien"
       },
       "parts": [
         {
@@ -771,9 +771,9 @@
         },
         {
           "id": "part-3",
-          "label": "Cumae · Ankunft",
-          "badge": "Cumae · Tempel",
-          "detail": "Nach dem Begräbnis auf Icaria flieht Daedalus weiter nach Westen und weiht Apollon seine Flügel."
+          "label": "Sizilien · Zuflucht",
+          "badge": "Sizilien (Met. 8)",
+          "detail": "Nach dem Begräbnis auf Ikaria und der Perdix-Szene flieht der erschöpfte Daedalus in Met. 8,260 weiter nach Sizilien zu König Kokalos."
         }
       ]
     },
@@ -788,7 +788,7 @@
       "explanation": "Indem der Mensch künstliche Flügel wie ein Vogel benutzt, erneuert er gleichsam die Naturordnung.",
       "hint": "Verbinde ignotas artes („unbekannte Künste“) mit novare („neu machen / umgestalten“)."
     },
-    "takeaway": "Daedalus zeigt die Verheißung und Gefahr menschlicher Technik (naturam novat): Erst wer die Grenze missachtet, stürzt ab – und wird doch nur ein kleiner Teil einer größeren Welt (Bruegel).",
+    "takeaway": "Daedalus zeigt die Verheißung und Gefahr menschlicher Technik (naturam novat): Erst wer die Grenze missachtet, stürzt ab – und wird doch nur ein kleiner Teil einer größeren Welt (Umkreis Bruegels).",
     "practice": [
       {
         "prompt": "Welches Substantiv-Adjektiv-Paar formuliert in Met. 8,203 Daedalus’ Rat zur „mittleren Bahn“ (im Ablativ)?",
@@ -822,11 +822,11 @@
       },
       "2": {
         "language": "de",
-        "prompt": "Vergleiche Ovids Schlussszene (Met. 8,224–230) mit Bruegels Gemälde: Wie verschiebt das Bild den Blick auf Icarus’ Schicksal, und welche Frage stellt der Mythos an modernen technischen Fortschritt?",
-        "model": "Bei Ovid steht die Tragik des abgestürzten Jungen und des verzweifelten Vaters groß im Mittelpunkt; Meer und Insel erhalten sogar seinen Namen. Bruegel hingegen kehrt die Gewichtung um: Der Pflüger schaut auf seine Furche, der Hirte in den Himmel, das Schiff fährt vorbei – Icarus’ Beine versinken beinahe unbemerkt am Rand, das alltägliche Leben der Welt geht gleichgültig weiter. Für heutige Technik (Fliegen, Raumfahrt, KI) fragt der Mythos danach, wo berechtigter Forscherdrang in Hybris und Verlust der Kontrolle umschlägt.",
+        "prompt": "Vergleiche Ovids Schlussszene (Met. 8,224–230) mit dem Gemälde aus dem Umkreis Pieter Bruegels d. Ä. (um 1558): Wie verschiebt das Bild den Blick auf Icarus’ Schicksal, und welche Frage stellt der Mythos an modernen technischen Fortschritt?",
+        "model": "Bei Ovid steht die Tragik des abgestürzten Jungen und des verzweifelten Vaters groß im Mittelpunkt; Meer und Insel erhalten sogar seinen Namen. Das Gemälde aus dem Umkreis Bruegels hingegen kehrt die Gewichtung um: Der Pflüger schaut auf seine Furche, der Hirte in den Himmel, das Schiff fährt vorbei – Icarus’ Beine versinken beinahe unbemerkt am Rand, das alltägliche Leben der Welt geht gleichgültig weiter. Für heutige Technik (Fliegen, Raumfahrt, KI) fragt der Mythos danach, wo berechtigter Forscherdrang in Hybris und Verlust der Kontrolle umschlägt.",
         "criteria": [
-          "Kontrast zwischen Ovids Pathos und Bruegels Bildkomposition herausgearbeitet.",
-          "Bedeutung der arbeitenden Figuren bei Bruegel gedeutet.",
+          "Kontrast zwischen Ovids Pathos und der Bildkomposition herausgearbeitet.",
+          "Bedeutung der arbeitenden Figuren im Gemälde gedeutet.",
           "Transfer auf Chancen und Risiken moderner Technik begründet."
         ]
       }
@@ -858,7 +858,7 @@
           "explanation": "Nur der Mittelweg hält Federn und Wachs stabil."
         },
         {
-          "label": "Verstehe Bruegels Bildaussage.",
+          "label": "Verstehe die Bildaussage des Gemäldes.",
           "before": "winzige Beine des Icarus neben pflügendem Bauern",
           "after": "",
           "options": [
@@ -867,7 +867,7 @@
             "Daedalus landet triumphierend auf dem Schiff"
           ],
           "answer": "der Alltag der Welt geht trotz individueller Tragik weiter",
-          "explanation": "Bruegel entheroisiert den Sturz durch den Blick auf die arbeitenden Menschen."
+          "explanation": "Das Gemälde aus dem Umkreis Bruegels entheroisiert den Sturz durch den Blick auf die arbeitenden Menschen."
         }
       ]
     }
@@ -1171,7 +1171,7 @@
     ],
     "paragraphs": [
       "Jeder Vers von Ovids Metamorphosen ist ein daktylischer Hexameter aus sechs Versfüßen. Die ersten vier Füße bestehen aus einem Daktylus (— ◡ ◡) oder einem Spondeus (— —). Der fünfte Fuß ist fast immer ein Daktylus (— ◡ ◡) und sichert den typischen Schlussfall; der sechste Fuß hat zwei Silben (— ×, wobei die letzte Silbe kurz oder lang sein darf).",
-      "Prüfe jede Silbe auf ihre Länge (Quantität): Naturlang ist eine Silbe mit langem Vokal oder Diphthong (wie ae in Daedalus oder oe in coeptis); positionslang wird eine Silbe mit kurzem Vokal, wenn mindestens zwei Konsonanten folgen (auch x = ks oder z, etwa in mundi). Bei einer Elision fällt ein auslautender Vokal oder -m vor vokalischem Anlaut weg: primāqu(e) ăb ŏrīgĭnĕ.",
+      "Prüfe jede Silbe auf ihre Länge (Quantität): Naturlang ist eine Silbe mit langem Vokal oder Diphthong (wie ae in Daedalus oder oe in coeptis); positionslang wird eine Silbe mit kurzem Vokal, wenn mindestens zwei Konsonanten folgen (wie n + d in mundi; auch die Doppelkonsonanten x = ks und z zählen als zwei Konsonanten). Bei einer Elision fällt ein auslautender Vokal oder -m vor vokalischem Anlaut weg: primāqu(e) ăb ŏrīgĭnĕ.",
       "Die Hauptzäsur liegt meist nach zweieinhalb Füßen (Penthemimeres ‖) – so in Met. 1,1 nach animus oder in Met. 1,3 nach meis. Für den verständnisgeleiteten Vortrag betone die sechs Hebungen ruhig, halte an der Penthemimeres eine knappe Atempause ein und spüre den Unterschied zwischen vielen raschen Daktylen (Bewegung) und schweren Spondeen (Spannung, Mühe)."
     ],
     "material": "In nova fert animus mutatas dicere formas\ncorpora; di, coeptis (nam vos mutastis et illas)\nadspirate meis primaque ab origine mundi\nad mea perpetuum deducite tempora carmen!\n\nDaedalus interea Creten longumque perosus\nexilium tactusque loci natalis amore",
@@ -1245,7 +1245,7 @@
       "1": {
         "language": "de",
         "prompt": "Skandiere Met. 8,183 (Daedalus interea Creten longumque perosus) vollständig in seine sechs Füße, bestimme die Zäsur und erkläre für drei Silben den Grund ihrer Länge.",
-        "model": "Dāe-dă-lŭs | īn-tĕ-rĕ- | ā ‖ Crē- | tēn lōn- | gūm-quĕ pĕ- | rō-sūs (— ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×). Hauptzäsur ist die Penthemimeres nach interea (2½ Füße). Längengründe: Dae- ist naturlang durch den Diphthong ae; in- ist positionslang durch n + t; ten- ist positionslang durch n + l (ebenso lon- durch n + g, gum- durch m + q; Cre- und ro- sind naturlang).",
+        "model": "Dāe-dă-lŭs | īn-tĕ-rĕ- | ā ‖ Crē- | tēn lōn- | gūm-quĕ pĕ- | rō-sūs (— ◡ ◡ | — ◡ ◡ | — ‖ — | — — | — ◡ ◡ | — ×). Hauptzäsur ist die Penthemimeres nach interea (2½ Füße). Längengründe: Dae- ist naturlang durch den Diphthong ae; Crē-tēn (griechisch Κρήτην), lōn- (zu lōngus) und rō- sind naturlang; īn- (i vor n + t) und gūm- (kurzes u vor m + qu) sind positionslang.",
         "criteria": [
           "Sechs Versfüße mit 5. Fuß als Daktylus exakt abgeteilt.",
           "Penthemimeres nach interea richtig bestimmt.",
@@ -1467,7 +1467,7 @@
     "paragraphs": [
       "Kaum ein antikes Werk hat die europäische Kultur so tief geprägt wie Ovids Metamorphosen. Im Mittelalter deutete man die Mythen oft christlich-allegorisch um (Ovide moralisé); in der Renaissance und im Barock wurden sie zum Bildhandbuch für Maler, Bildhauer und Dichter – von Tizian und Bernini (Apollo und Daphne in Marmor, genau im Moment der Verwandlung!) bis zu Shakespeares Sommernachtstraum.",
       "In der Musik bildeten Ovids Mythen den Stoff für frühe Opern (Monteverdis L’Orfeo 1607, Glucks Orfeo 1762) bis ins 20. Jahrhundert (etwa Benjamin Brittens Six Metamorphoses after Ovid für Oboe solo, 1951). Selbst moderne Fantasy-Romane, Comics und Filme greifen Namen, Verwandlungsmotive und moralische Fragen aus Buch 1 bis 15 auf.",
-      "Ein berühmtes Leitmotiv ist das lateinische Zitat aus dem Proömium und dem Epilog: Ob als Bildzitat zu Icarus (Bruegel, Marc Chagall, W. H. Auden im Gedicht Musée des Beaux Arts) oder als Reflexion über Identität und Körperwandel – das Original bleibt der Maßstab, an dem sich jede spätere Deutung messen lässt."
+      "Ein berühmtes Leitmotiv ist das lateinische Zitat aus dem Proömium und dem Epilog: Ob als Bildzitat zu Icarus (Umkreis Pieter Bruegels d. Ä., Marc Chagall, W. H. Auden im Gedicht Musée des Beaux Arts) oder als Reflexion über Identität und Körperwandel – das Original bleibt der Maßstab, an dem sich jede spätere Deutung messen lässt."
     ],
     "material": "Iamque opus exegi, quod nec Iovis ira nec ignis\nnec poterit ferrum nec edax abolere vetustas.\n\nquaque patet domitis Romana potentia terris,\nore legar populi, perque omnia saecula fama,\nsiquid habent veri vatum praesagia, vivam.",
     "materialLabel": "Ovid, Metamorphosen 15,871–872 und 877–879 · Original",
@@ -1538,7 +1538,7 @@
       "1": {
         "language": "de",
         "prompt": "Übersetze Met. 15,877–879 (quaque patet … vivam) und nenne je ein konkretes Rezeptionsbeispiel der Metamorphosen aus Literatur, bildender Kunst und Musik.",
-        "model": "Und soweit sich die römische Macht über bezwungene Länder erstreckt, werde ich vom Mund des Volkes gelesen werden und durch alle Jahrhunderte im Ruhm, wenn die Ahnungen der Dichter etwas Wahres enthalten, leben. Rezeptionsbeispiele: Literatur – William Shakespeare (Pyramus und Thisbe im Sommernachtstraum / W. H. Auden über Bruegels Icarus); bildende Kunst – Pieter Bruegel (Landschaft mit dem Sturz des Ikarus) oder Gian Lorenzo Bernini (Apollo und Daphne); Musik – Claudio Monteverdi (L’Orfeo) oder Benjamin Britten (Six Metamorphoses after Ovid).",
+        "model": "Und soweit sich die römische Macht über bezwungene Länder erstreckt, werde ich vom Mund des Volkes gelesen werden und durch alle Jahrhunderte im Ruhm, wenn die Ahnungen der Dichter etwas Wahres enthalten, leben. Rezeptionsbeispiele: Literatur – William Shakespeare (Pyramus und Thisbe im Sommernachtstraum / W. H. Auden über das Ikarus-Bild aus dem Umkreis Bruegels); bildende Kunst – Umkreis Pieter Bruegels d. Ä. (Landschaft mit dem Sturz des Ikarus, um 1558) oder Gian Lorenzo Bernini (Apollo und Daphne); Musik – Claudio Monteverdi (L’Orfeo) oder Benjamin Britten (Six Metamorphoses after Ovid).",
         "criteria": [
           "quaque („soweit wie“) und ore legar populi genau übersetzt.",
           "Rezeptionsbeispiel aus Literatur, Kunst und Musik korrekt zugeordnet.",
@@ -1572,7 +1572,7 @@
         },
         {
           "label": "Erkenne das Bildmotiv der Renaissance.",
-          "before": "Pieter Bruegel · Sturz des Ikarus",
+          "before": "Umkreis Bruegels · Sturz des Ikarus",
           "after": "",
           "options": [
             "bildende Kunst reflektiert Ovids Mythos kritisch",
@@ -1580,7 +1580,7 @@
             "Porträt des Kaisers Augustus"
           ],
           "answer": "bildende Kunst reflektiert Ovids Mythos kritisch",
-          "explanation": "Bruegel stellt das Mythos-Geschehen an den Rand einer Alltagsszene."
+          "explanation": "Das Gemälde aus dem Umkreis Bruegels stellt das Mythos-Geschehen an den Rand einer Alltagsszene."
         },
         {
           "label": "Deute Ovids Selbstbewusstsein.",

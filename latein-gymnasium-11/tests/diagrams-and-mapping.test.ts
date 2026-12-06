@@ -26,14 +26,14 @@ it("renders interactive inline SVGs for all seven diagram kinds and all stage ic
 it("renders Italy, Greece and the eastern Mediterranean on schematic SVG maps", () => {
 	const phil = findLesson("l11-cicero-phil-krise")!;
 	const philHtml = renderDiagram(phil);
-	for (const label of ["↑ N", "Mare Tyrrhenum · Mare Hadriaticum", "Italia 44–43 v. Chr.", "Roma (März 44)", "Syracusae (44)", "Nord &amp; Süd (44–43)"]) {
+	for (const label of ["↑ N", "Mare Tyrrhenum · Mare Hadriaticum", "Italia 44–43 v. Chr.", "Roma (März 44)", "Leucopetra (44)", "Nord &amp; Süd (44–43)"]) {
 		expect(philHtml).toContain(label);
 	}
 	expect(phil.diagram.geography?.shape).toBe("italia");
 
 	const icarus = findLesson("l11-ovid-daedalus")!;
 	const icarusHtml = renderDiagram(icarus);
-	for (const label of ["↑ N", "Mare Aegaeum", "Kreta · Ikaria · Cumae", "Creta · Werk", "Icaria · Sturz", "Cumae · Tempel"]) {
+	for (const label of ["↑ N", "Mare Aegaeum", "Kreta · Ikaria · Sizilien", "Creta · Werk", "Icaria · Sturz", "Sizilien (Met. 8)"]) {
 		expect(icarusHtml).toContain(label);
 	}
 	expect(icarus.diagram.geography?.shape).toBe("mittelmeer");
