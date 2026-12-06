@@ -52,9 +52,9 @@
 				"prompt": "Build a four-layer profile and assign one source to each layer.",
 				"model": "Space: map; economy: employment or rent source; culture: arts and migration source; access: transport and housing source. The guiding question is who can use the city.",
 				"criteria": [
-					"Die Antwort nennt Network map.",
-					"Die Beziehung zu Property value ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Vier Ebenen wie Raum, Wirtschaft, Kultur und Zugang sind sinnvoll ausgewählt.",
+					"Jede Ebene erhält eine passende Karten- oder Quellenart.",
+					"Eine übergreifende Frage verbindet die Ebenen zum Stadtprofil."
 				]
 			},
 			"2": {
@@ -62,9 +62,9 @@
 				"prompt": "Plan a comparison without current statistics.",
 				"model": "Compare official planning aims, a transport-access map and a resident account. Avoid invented percentages or rankings.",
 				"criteria": [
-					"Die Aufgabe überträgt Network map in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Language and culture wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Erfolg und strukturelles Problem einer Stadt werden ausgewogen verglichen.",
+					"Die geplanten Quellen ersetzen erfundene aktuelle Zahlen oder Rankings.",
+					"Die gewählte Stadt und die verbindende Leitfrage bleiben klar."
 				]
 			}
 		},
@@ -119,8 +119,7 @@
 		],
 		"sourceIds": [
 			"lp",
-			"nyc",
-			"london"
+			"nyc"
 		],
 		"paragraphs": [
 			"Regeneration kann eine verlassene Fläche erneuern. Gentrification bezeichnet eine Dynamik, in der Aufwertung und steigende Kosten Verdrängungsdruck erzeugen können. Entwicklung verändert Zugang zu Wohnen, Arbeit, Bildung und öffentlichem Raum.",
@@ -162,9 +161,9 @@
 				"prompt": "Evaluate the design school by benefit, risk and participation.",
 				"model": "Benefit: education and activity. Risk: rent increase. Participation: residents should shape protections before growth continues.",
 				"criteria": [
-					"Die Antwort nennt New use.",
-					"Die Beziehung zu Rising rent ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Der Bildungs- und Nutzwert des Projekts wird konkret benannt.",
+					"Steigende Miete oder Verdrängungsdruck wird als Risiko bewertet.",
+					"Beteiligung und ein Kriterium machen die Abwägung nachvollziehbar."
 				]
 			},
 			"2": {
@@ -172,9 +171,9 @@
 				"prompt": "Choose a planning compromise for affected groups.",
 				"model": "Preserve affordable units, restore the school and reserve public space. Add resident participation and a funding plan.",
 				"criteria": [
-					"Die Aufgabe überträgt New use in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Participation wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Mindestens zwei betroffene Gruppen oder Interessen werden berücksichtigt.",
+					"Der Kompromiss enthält konkrete Schutz-, Zugangs- oder Finanzierungsbedingungen.",
+					"Der Interessenkonflikt wird transparent abgewogen statt aufgelöst behauptet."
 				]
 			}
 		},
@@ -229,7 +228,6 @@
 		],
 		"sourceIds": [
 			"lp",
-			"london",
 			"nyc"
 		],
 		"paragraphs": [
@@ -272,9 +270,9 @@
 				"prompt": "Draw a cultural production chain for a premiere.",
 				"model": "Funding and preparation lead to stage and service work, performance, attention and audience access; visible stars and less visible labour are connected.",
 				"criteria": [
-					"Die Antwort nennt Major venue.",
-					"Die Beziehung zu Backstage work ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Mindestens vier Glieder verbinden Finanzierung, Produktion, Ereignis und Publikum.",
+					"Unsichtbare technische oder dienstleistende Arbeit gehört zur Kette.",
+					"Der öffentliche Zugang wird als Teil kultureller Wertschöpfung berücksichtigt."
 				]
 			},
 			"2": {
@@ -282,9 +280,9 @@
 				"prompt": "Compare a major venue with a neighbourhood workshop.",
 				"model": "The venue attracts investment and visitors; the workshop builds local skill and trust. Use scale and inclusion as criteria, not money alone.",
 				"criteria": [
-					"Die Aufgabe überträgt Major venue in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Neighbourhood workshop wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Wirtschaftliche Reichweite der Institution und lokale soziale Wirkung des Workshops sind getrennt.",
+					"Ein Vergleichskriterium macht unterschiedliche Maßstäbe benennbar.",
+					"Die beiden Kulturorte werden nicht als gegenseitiger Ersatz behandelt."
 				]
 			}
 		},
@@ -339,8 +337,7 @@
 		],
 		"sourceIds": [
 			"lp",
-			"nyc",
-			"london"
+			"nyc"
 		],
 		"paragraphs": [
 			"Mobilität ist nicht nur Tempo. Ein Netz ist brauchbar, wenn Menschen Ziele erreichen, sich orientieren, bezahlen und sich barrierefrei bewegen können. Sicherheitsmaßnahmen können Schutz erhöhen, aber auch Ausschluss oder Überwachung erzeugen.",
@@ -382,9 +379,9 @@
 				"prompt": "Evaluate the closure by safety goal, access and missing evidence.",
 				"model": "Goal: protect a low-use entrance. Effect: longer route. Evidence needed: incident pattern, barrier-free route and passenger groups.",
 				"criteria": [
-					"Die Antwort nennt Access.",
-					"Die Beziehung zu Safety aim ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Das konkrete Sicherheitsziel der Schließung ist benannt.",
+					"Die neue Zugangsbarriere wird für unterschiedliche Nutzende erklärt.",
+					"Fehlende Evidenz zu Vorfällen, barrierefreier Route oder Beschwerden ist konkret benannt."
 				]
 			},
 			"2": {
@@ -392,9 +389,9 @@
 				"prompt": "Design a safer late station without losing access.",
 				"model": "Keep a barrier-free route open, use staff visibility and clear signs, limit camera retention and test whether incidents fall without more exclusion.",
 				"criteria": [
-					"Die Aufgabe überträgt Access in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Side effect wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Sicherheitsmaßnahme und offener barrierefreier Zugang sind gleichzeitig geplant.",
+					"Datenschutz erhält eine erkennbare Begrenzung.",
+					"Zwei überprüfbare Wirkungskriterien prüfen Ausschluss und Sicherheitsverbesserung."
 				]
 			}
 		},
@@ -451,7 +448,6 @@
 		],
 		"sourceIds": [
 			"lp",
-			"london",
 			"nyc"
 		],
 		"paragraphs": [
@@ -494,9 +490,9 @@
 				"prompt": "Plan four sources for a renewed district.",
 				"model": "Official plan for aim, household budget for affordability, access map for services and resident account for experience. Compare the named beneficiary.",
 				"criteria": [
-					"Die Antwort nennt Household cost.",
-					"Die Beziehung zu Access map ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Offizielle Planung, Budget, Zugangskarte und Bewohnerperspektive erhalten getrennte Rollen.",
+					"Die in jeder Quelle benannten Begünstigten werden verglichen.",
+					"Jede Aussageart erhält eine Begrenzung gegenüber den anderen Quellen."
 				]
 			},
 			"2": {
@@ -504,9 +500,9 @@
 				"prompt": "Comment on a district described as improved but expensive.",
 				"model": "Investment may add buildings and space, but it is incomplete if residents cannot remain. Judge with affordable homes, transport and participation.",
 				"criteria": [
-					"Die Aufgabe überträgt Household cost in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Resident perspective wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Sichtbare Aufwertung und die Gefahr von Ausschluss werden zusammen beurteilt.",
+					"Mindestens zwei Zugangskriterien wie Wohnen, Verkehr oder Beteiligung sind benannt.",
+					"Der Kommentar unterscheidet Struktur und individuelle Erfahrung."
 				]
 			}
 		},

@@ -40,7 +40,7 @@ storage and reset deletes both progress and text. It never records, rates or
 sends free text.
 
 No current statistics are built from memory. Historical or factual links point
-to source pages whose titles were read with `curl`; the 13 entries in
+to source pages whose titles were read with `curl`; the 12 entries in
 [`source-checks.json`](../englisch-gymnasium-11/source-checks.json) include the
 curriculum, government and institution pages, Full Fact, Cambridge Dictionary,
 the British Library and the BBC BLM explainer. A page-title challenge or

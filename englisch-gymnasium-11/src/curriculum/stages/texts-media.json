@@ -52,9 +52,9 @@
 				"prompt": "List four checks and identify the cropped time window problem.",
 				"model": "Check author and funding, date, dataset and baseline, then compare an independent report. The complete series shows whether one week misrepresents the trend.",
 				"criteria": [
-					"Die Antwort nennt Origin and date.",
-					"Die Beziehung zu Comparison and method ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Vier Checks adressieren Quelle, Datum, Datensatz und unabhängigen Vergleich.",
+					"Das kurze Zeitfenster wird als möglicher Baseline-Fehler erkannt.",
+					"Der Vorschlag verlangt Original- oder Primärevidenz statt nur weiterer Schlagzeilen."
 				]
 			},
 			"2": {
@@ -62,9 +62,9 @@
 				"prompt": "Rewrite the sensational headline without invented data.",
 				"model": "A one-week measure changed; the trend is uncertain until the full dataset and baseline are available. The advocacy source needs independent comparison.",
 				"criteria": [
-					"Die Aufgabe überträgt Origin and date in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Headline and crop wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die Überschrift bleibt eng, sachlich und datierbar.",
+					"Es werden keine aktuellen Zahlen oder Fakten erfunden.",
+					"Interesse und Begrenzung der ersten Quelle werden transparent mitgeteilt."
 				]
 			}
 		},
@@ -162,9 +162,9 @@
 				"prompt": "Explain how adverb and contrast reveal two attitudes.",
 				"model": "At least celebrates delayed progress. But the final bus left questions it, suggesting that a station can open while access remains incomplete.",
 				"criteria": [
-					"Die Antwort nennt Textual detail.",
-					"Die Beziehung zu Plausible meaning ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Zwei kurze Textdetails stützen die gegensätzlichen Haltungen.",
+					"Adverb und Kontrast werden in Beobachtung und Deutung getrennt.",
+					"Suggests oder may hält die Schlussfolgerung angemessen vorsichtig."
 				]
 			},
 			"2": {
@@ -172,9 +172,9 @@
 				"prompt": "Give two readings of an open ending and choose one.",
 				"model": "The line may mean acceptance or postponed choice. Earlier closed exits support hesitation, but the text does not confirm a final decision.",
 				"criteria": [
-					"Die Aufgabe überträgt Textual detail in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von May / suggests wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Zwei plausible Lesarten des offenen Endes werden ausgearbeitet.",
+					"Die bevorzugte Lesart wird durch ein früheres Textmuster begründet.",
+					"Die Antwort markiert, was der Text endgültig offenlässt."
 				]
 			}
 		},
@@ -273,9 +273,9 @@
 				"prompt": "Compare loss in story, film and song.",
 				"model": "Story: memory creates intimacy. Film: wide shot and voice combine witness and distance. Song: repeated image condenses absence.",
 				"criteria": [
-					"Die Antwort nennt Narrator and memory.",
-					"Die Beziehung zu Shot and voice ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Jedes Medium erhält ein mediengerechtes Gestaltungsmittel.",
+					"Die Wirkung jedes Mittels wird mit dem gemeinsamen Thema Verlust verbunden.",
+					"Erzählung, Film und Song bleiben trotz des gemeinsamen Themas unterscheidbar."
 				]
 			},
 			"2": {
@@ -283,9 +283,9 @@
 				"prompt": "Reflect on which representation moved you and why context matters.",
 				"model": "The film moved me through travel imagery. My stable-housing experience shapes that reaction; another experience could make the repeated empty room more powerful.",
 				"criteria": [
-					"Die Aufgabe überträgt Narrator and memory in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Repetition and image wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die emotionale Reaktion wird auf ein konkretes Formmittel bezogen.",
+					"Die eigene Lebens- oder Kulturerfahrung wird als Deutungshintergrund reflektiert.",
+					"Eine andere Erfahrung und mögliche Wirkung bleiben ausdrücklich möglich."
 				]
 			}
 		},
@@ -383,9 +383,9 @@
 				"prompt": "Revise a vague comment with contrast, condition and example.",
 				"model": "Although the project creates jobs, it may raise rent. Provided that homes are protected, the wider area could benefit. For example, residents can identify a missed access rule.",
 				"criteria": [
-					"Die Antwort nennt Although / however.",
-					"Die Beziehung zu Provided that / if ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Although oder however erzeugt einen sachlichen Kontrast.",
+					"Provided that begrenzt die Bewertung durch eine Bedingung.",
+					"Ein Beispiel oder Beleg macht die revidierte These prüfbar."
 				]
 			},
 			"2": {
@@ -393,9 +393,9 @@
 				"prompt": "Plan a formal comment on AI in schools.",
 				"model": "Thesis: use should be transparent and limited. Criteria: privacy and verifiability. Counterargument: speed helps feedback. Response: speed counts only if output and data remain controlled.",
 				"criteria": [
-					"Die Aufgabe überträgt Although / however in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Therefore / as a result wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Der Plan nennt eine klare These und zwei Beurteilungskriterien.",
+					"Notwendige Evidenz und ein Gegenargument sind konkret vorbereitet.",
+					"Das Fazit integriert das Gegenargument mit einer begrenzten Schlussfolgerung."
 				]
 			}
 		},
@@ -492,9 +492,9 @@
 				"prompt": "Storyboard a World Englishes explainer.",
 				"model": "Frame 1: map corrects one-standard myth. Frame 2: speech examples show pattern. Frame 3: repair strategy shows intelligibility. Frame 4: sources and open question.",
 				"criteria": [
-					"Die Antwort nennt One claim.",
-					"Die Beziehung zu Map, cut or sound ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Vier Frames bauen eine nachvollziehbare Abfolge für einen zentralen claim auf.",
+					"Karte, Beispiel, Strategie oder Frage haben je eine klare Medienfunktion.",
+					"Der letzte Frame macht Quellen oder offene Belege sichtbar."
 				]
 			},
 			"2": {
@@ -502,9 +502,9 @@
 				"prompt": "Write an ethical check for a protest vlog.",
 				"model": "Verify location and date, distinguish reporter and participant, ask permission, avoid decontextualised shock footage and never imply one clip is the whole movement.",
 				"criteria": [
-					"Die Aufgabe überträgt One claim in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Label and provenance wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Datum, Ort und Sprecherrollen werden vor Nutzung des Materials geprüft.",
+					"Zustimmung und sensibler Umgang mit erkennbaren Personen sind vorgesehen.",
+					"Decontextualisierte oder schockierende Clips werden nicht zur Verallgemeinerung verwendet."
 				]
 			}
 		},
@@ -602,9 +602,9 @@
 				"prompt": "Analyse the sequence in three sentences.",
 				"model": "The low angle enlarges the tower. The hard cut creates social scale contrast. The train sound bridge may connect work and home into one unequal day.",
 				"criteria": [
-					"Die Antwort nennt Low angle.",
-					"Die Beziehung zu Hard cut ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Kamera, harter Schnitt und Sound Bridge werden einzeln benannt.",
+					"Ihre Wirkungen werden aus dem sicht- und hörbaren Kontext abgeleitet.",
+					"Die gesellschaftliche Deutung bleibt mit may oder suggests begrenzt."
 				]
 			},
 			"2": {
@@ -612,9 +612,9 @@
 				"prompt": "Plan an alternative that gives the worker agency.",
 				"model": "Cut to a union meeting chosen on a phone, end with a decision note rather than success, and keep some city sound to preserve uncertainty.",
 				"criteria": [
-					"Die Aufgabe überträgt Low angle in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Sound bridge wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die Figur erhält eine konkrete Handlung statt bloß ein besseres Schicksal.",
+					"Kamera und Ton begründen die zusätzliche Agency.",
+					"Der Schluss behauptet keine unrealistische vollständige Lösung der Ungleichheit."
 				]
 			}
 		},

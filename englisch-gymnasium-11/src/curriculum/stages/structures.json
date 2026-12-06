@@ -51,9 +51,9 @@
 				"prompt": "Combine: Maya read both reports. Then she compared the claims.",
 				"model": "Having read both reports, Maya compared the claims.",
 				"criteria": [
-					"Die Antwort nennt Having checked.",
-					"Die Beziehung zu Checking the source ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Die having-Konstruktion ordnet das Lesen zeitlich vor dem Vergleich ein.",
+					"Das Subjekt des Partizips und des Hauptsatzes ist eindeutig Maya.",
+					"Die Zeitfolge ist grammatisch geschlossen und nicht mehrdeutig."
 				]
 			},
 			"2": {
@@ -61,9 +61,9 @@
 				"prompt": "Correct and explain: While walking through the archive, the document disappeared from Alex’s folder.",
 				"model": "Walking through the archive, Alex noticed that the document had disappeared. The original seems to make the document walk, because participle and main-clause subjects differ.",
 				"criteria": [
-					"Die Aufgabe überträgt Having checked in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Checked by experts wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Das dangling participle ist durch ein passendes Subjekt korrigiert.",
+					"Die beiden Satzteile beziehen sich auf dieselbe handelnde Person.",
+					"Die Mehrdeutigkeit des Ausgangssatzes ist verständlich erklärt."
 				]
 			}
 		},
@@ -159,9 +159,9 @@
 				"prompt": "Combine: The committee finished. The students published the response.",
 				"model": "The committee having finished its work, the students published the response.",
 				"criteria": [
-					"Die Antwort nennt Maya, checking.",
-					"Die Beziehung zu Own subject ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"The committee ist das eigene Sinnsubjekt des Partizips.",
+					"Having finished steht zeitlich vor der Veröffentlichung durch die students.",
+					"Die Konstruktion bleibt formal, eindeutig und grammatisch geschlossen."
 				]
 			},
 			"2": {
@@ -169,9 +169,9 @@
 				"prompt": "Rewrite formal language in everyday English: The vote having failed, the chair called another meeting.",
 				"model": "After the vote failed, the chair called another meeting. The clause version states the time relation explicitly and is easier in ordinary speech.",
 				"criteria": [
-					"Die Aufgabe überträgt Maya, checking in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Full clause wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Der vollständige after-Satz bewahrt dieselbe Zeitbeziehung.",
+					"Der Wechsel vom formellen Partizipialsatz zum Alltagssatz ist sichtbar.",
+					"Die Nützlichkeit beider Versionen im jeweiligen Register ist begründet."
 				]
 			}
 		},
@@ -228,7 +228,7 @@
 			"lp"
 		],
 		"paragraphs": [
-			"Zeit verortet ein Ereignis, Aspekt zeigt den Blickwinkel: abgeschlossen, andauernd, wiederholt oder mit Bezug auf einen späteren Zeitpunkt. The city changed und The city is changing haben dieselbe Grundzeit, aber einen anderen Vollzugsblick.",
+			"Zeit verortet ein Ereignis, Aspekt zeigt den Blickwinkel: abgeschlossen, andauernd, wiederholt oder mit Bezug auf einen späteren Zeitpunkt. The city changes und The city is changing haben dieselbe Grundzeit, aber einen anderen Vollzugsblick.",
 			"Perfect-Formen verbinden einen Ereignisstand mit einem späteren Bezugspunkt. Progressive-Formen setzen Verlauf oder Vorläufigkeit in den Vordergrund. Die Wahl folgt dem kommunikativen Zweck, nicht nur einem Signalwort."
 		],
 		"material": "In 1990 the council built a ring road. By 2010 the city had removed several local streets. Today planners are testing a different model. Each form presents the development from a different temporal viewpoint.",
@@ -267,9 +267,9 @@
 				"prompt": "Explain the viewpoint of built, had removed and is testing.",
 				"model": "Built reports a completed event. Had removed connects completion to an earlier past reference. Is testing presents a temporary ongoing process.",
 				"criteria": [
-					"Die Antwort nennt Simple fact.",
-					"Die Beziehung zu Perfect link ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Für built wird der abgeschlossene historische Fakt erklärt.",
+					"Für had removed wird der vergangene Bezugspunkt und die Vorzeitigkeit benannt.",
+					"Für is testing wird der laufende, vorläufige Prozess als Blickwinkel erklärt."
 				]
 			},
 			"2": {
@@ -277,9 +277,9 @@
 				"prompt": "Describe a city change using simple, perfect and progressive.",
 				"model": "The council built the bridge in 2015. Since then traffic has grown. Engineers are testing repairs. By next year they will have published the results.",
 				"criteria": [
-					"Die Aufgabe überträgt Simple fact in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Progressive process wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Simple, perfect und progressive beziehen sich auf passende Zeitpunkte.",
+					"Die Entwicklung ist chronologisch von Bau über Bezugspunkt bis Gegenwart nachvollziehbar.",
+					"Mindestens eine Form wird durch ihre kommunikative Wirkung begründet."
 				]
 			}
 		},
@@ -376,9 +376,9 @@
 				"prompt": "Explain the meaning difference between the two politician sentences.",
 				"model": "The first selects one politician among several. The second adds information to a person already known; the comma is therefore semantic.",
 				"criteria": [
-					"Die Antwort nennt Defining clause.",
-					"Die Beziehung zu Non-defining clause ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Der defining relative clause wählt eine Person unter mehreren aus.",
+					"Der non-defining relative clause ergänzt Information zu einer bereits bestimmten Person.",
+					"Die Wirkung der Kommas auf die Bedeutung ist ausdrücklich erklärt."
 				]
 			},
 			"2": {
@@ -386,9 +386,9 @@
 				"prompt": "Combine facts once as defining and once as non-defining.",
 				"model": "Defining: the project that involves housing received a grant. Non-defining: this project, which involves housing, received a grant. The first selects, the second comments.",
 				"criteria": [
-					"Die Aufgabe überträgt Defining clause in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Reduced clause wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Eine bestimmende und eine nicht bestimmende Fassung sind korrekt gebildet.",
+					"Die Kommas erscheinen nur in der nicht bestimmenden Fassung.",
+					"Die unterschiedliche pragmatische Funktion beider Sätze ist erläutert."
 				]
 			}
 		},
@@ -486,9 +486,9 @@
 				"prompt": "Rewrite one sentence to focus on agent, time and object.",
 				"model": "Agent: It was the residents that changed the plan. Time: It was after the meeting that the plan changed. Object: What the residents changed was the transport plan.",
 				"criteria": [
-					"Die Antwort nennt Cleft sentence.",
-					"Die Beziehung zu Emphatic pronoun ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Drei Fokuspunkte – handelnde Person, Zeit und Objekt – sind erkennbar unterschieden.",
+					"Die Cleft-Konstruktionen verwenden it was … that und what … was korrekt.",
+					"Die Bedeutungsverschiebung jeder Fokussierung ist kurz erklärt."
 				]
 			},
 			"2": {
@@ -496,9 +496,9 @@
 				"prompt": "Mark a 30-second argument with stress and pauses.",
 				"model": "What the project NEEDS is / clear ACCESS and FAIR review. It was not the design itself / but the rent increase that caused the dispute.",
 				"criteria": [
-					"Die Aufgabe überträgt Cleft sentence in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Stress and pause wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Drei zentrale Inhaltswörter sind als Betonung markiert.",
+					"Mindestens zwei sinnvolle Pausen gliedern die Argumentation.",
+					"Betonung und fallende Satzmelodie unterstützen den Argumentabschluss."
 				]
 			}
 		},

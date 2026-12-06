@@ -50,9 +50,9 @@
 				"prompt": "Create a relative-clause error-log entry.",
 				"model": "Error: which was omitted with a non-defining comma. Correction: the report, which was published. Cause: confusing clause types. Retest after three days.",
 				"criteria": [
-					"Die Antwort nennt Comparable task.",
-					"Die Beziehung zu Reason for error ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Fehler und Korrektur werden in ihrer tatsächlichen sprachlichen Form festgehalten.",
+					"Die Regel und eine plausible Ursache erklären den Fehler.",
+					"Ein neuer Anwendungstest ist mit Wiederholungstermin geplant."
 				]
 			},
 			"2": {
@@ -60,9 +60,9 @@
 				"prompt": "Plan a four-week presentation cycle with evidence.",
 				"model": "Week 1 keyword talk, week 2 signposts and focus, week 3 partner questions, week 4 repeat and compare structure, evidence and repair.",
 				"criteria": [
-					"Die Aufgabe überträgt Comparable task in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Retrieval and context wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Das Präsentationsziel ist in vier konkrete Wochenabschnitte zerlegt.",
+					"Mindestens zwei beobachtbare Proben liefern Belege zur Entwicklung.",
+					"Der Abschlussvergleich nutzt Struktur, Beleg und Repair statt eines bloßen Bauchgefühls."
 				]
 			}
 		},
@@ -158,9 +158,9 @@
 				"prompt": "Turn the card into a summary.",
 				"model": "The speaker argues that fast transport alone does not create equal access, because high rent can exclude residents. A housing measure remains an open question.",
 				"criteria": [
-					"Die Antwort nennt Claim.",
-					"Die Beziehung zu Example + position ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Die Zusammenfassung erhält die Hauptbehauptung zum Verhältnis von Tempo und Zugang.",
+					"Beleg und Quellenposition werden von der offenen Frage getrennt.",
+					"Die Notiz wird nicht fälschlich als wörtliches Zitat dargestellt."
 				]
 			},
 			"2": {
@@ -168,9 +168,9 @@
 				"prompt": "Design a note layout for two city sources.",
 				"model": "Columns: source and position, claim, evidence, limitation and comparison. Omit material that cannot answer the criteria.",
 				"criteria": [
-					"Die Aufgabe überträgt Claim in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Q? and lookup wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Das Layout enthält Quelle, claim, evidence, limitation und comparison.",
+					"Eine klare Auslassungsregel folgt der Lese- oder Hörabsicht.",
+					"Die Anordnung unterstützt Synthese statt bloßer Transkription."
 				]
 			}
 		},
@@ -266,9 +266,9 @@
 				"prompt": "Assign source types to policy, experience, vocabulary and viral claim.",
 				"model": "Policy: official page. Experience: resident interview. Vocabulary: monolingual dictionary. Viral claim: independent fact check. Each has a limitation.",
 				"criteria": [
-					"Die Antwort nennt Question first.",
-					"Die Beziehung zu Purpose and limit ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Politik, Erfahrung, Wortschatz und virale Behauptung erhalten jeweils passende Quellenarten.",
+					"Jede Quelle hat einen Zweck und eine konkrete Grenze.",
+					"Die Auswahl folgt der Forschungsfrage statt einer pauschalen Quellenrangliste."
 				]
 			},
 			"2": {
@@ -276,9 +276,9 @@
 				"prompt": "Plan a 90-minute authentic encounter.",
 				"model": "Before: purpose and key terms. During: gist, detail and variety. After: verify one claim and reflect on adaptation to register or accent.",
 				"criteria": [
-					"Die Aufgabe überträgt Question first in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von After the encounter wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Vor, während und nach der Begegnung sind mit konkreten Handlungen geplant.",
+					"Gist, Detail, Quelle und Sprachvariante werden in derselben 90-Minuten-Aufgabe verbunden.",
+					"Die Reflexion benennt eigene Anpassung an Register oder Aussprache."
 				]
 			}
 		},
@@ -375,9 +375,9 @@
 				"prompt": "Build two word families with analysis phrases.",
 				"model": "Govern → government → governance: the source reveals a change in governance. Urban → regeneration → gentrification: the map suggests displacement.",
 				"criteria": [
-					"Die Antwort nennt Governance / displacement.",
-					"Die Beziehung zu Suggests / in contrast ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Zwei Wortfamilien sind formal und semantisch korrekt gebildet.",
+					"Jede Familie erscheint in einem brauchbaren Analysesatz.",
+					"Das Funktionswort markiert die Aussagekraft statt bloß ein Thema zu benennen."
 				]
 			},
 			"2": {
@@ -385,9 +385,9 @@
 				"prompt": "Design a digital vocabulary card.",
 				"model": "Term: gentrification. Context: rising value and rent can create displacement pressure. Add pronunciation, checked source and a warning not to label every renovation as gentrification.",
 				"criteria": [
-					"Die Aufgabe überträgt Governance / displacement in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Data protection / access wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die Karte enthält Begriff, Bedeutung und einen kontextreichen Beispielsatz.",
+					"Aussprache und geprüfte Quelle sind vorgesehen.",
+					"Eine typische Fehlverwendung wird präzise begrenzt."
 				]
 			}
 		},

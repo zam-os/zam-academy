@@ -52,9 +52,9 @@
 				"prompt": "Build a cause-and-consequence chain with trade, military control and land loss.",
 				"model": "Trade creates a coastal base. Military control protects the route. Settlement expands, and indigenous communities lose land and political authority.",
 				"criteria": [
-					"Die Antwort nennt Trade and profit.",
-					"Die Beziehung zu Fort and rule ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Handelsinteresse wird als Ausgangspunkt der kolonialen Kette benannt.",
+					"Militärische Kontrolle verbindet den Stützpunkt mit imperaler Herrschaft.",
+					"Land- und Machtverlust indigener Gemeinschaften erscheint als Folge, nicht als Fußnote."
 				]
 			},
 			"2": {
@@ -62,9 +62,9 @@
 				"prompt": "Write one caption each from a merchant, official and indigenous leader.",
 				"model": "Merchant: the port protects profit. Official: it secures royal power. Indigenous leader: it turns our land into another power’s possession. The same place carries incompatible experiences.",
 				"criteria": [
-					"Die Aufgabe überträgt Trade and profit in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Indigenous loss wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Kaufmann, Beamter und indigene Führungsperson erhalten getrennte Perspektiven.",
+					"Gewinn, Macht und Enteignung werden am selben Ort sichtbar.",
+					"Die Captions zeigen einen echten Perspektivkonflikt statt drei neutrale Etiketten."
 				]
 			}
 		},
@@ -162,9 +162,9 @@
 				"prompt": "Explain a railway as achievement and colonial tool.",
 				"model": "The railway made transport faster, but it could prioritize imperial ports, raw materials and military movement over local needs.",
 				"criteria": [
-					"Die Antwort nennt Steam and telegraph.",
-					"Die Beziehung zu Civilising mission ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Der technische Nutzen der Eisenbahn ist sachlich beschrieben.",
+					"Die Auswahl imperialer Routen, Rohstoffe oder Militärziele zeigt die politische Zweckbindung.",
+					"Die Antwort erklärt, warum dieselbe Infrastruktur ungleich wirken kann."
 				]
 			},
 			"2": {
@@ -172,9 +172,9 @@
 				"prompt": "Compare an imperial announcement and a local response to a new port.",
 				"model": "The announcement may emphasize trade and order while omitting taxes and lost land; the local response foregrounds displacement but may also note transport benefits.",
 				"criteria": [
-					"Die Aufgabe überträgt Steam and telegraph in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Extraction and resistance wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Imperiale Ankündigung und lokale Antwort werden mit ihren jeweiligen Interessen verglichen.",
+					"Mindestens eine typische Auslassung jedes Textes wird benannt.",
+					"Die Gegenüberstellung zeigt, dass kein Einzeltext die Kolonialgeschichte vollständig erzählt."
 				]
 			}
 		},
@@ -271,9 +271,9 @@
 				"prompt": "Compare the official document and indigenous map.",
 				"model": "Purpose: legal possession versus lived use. Knowledge: imperial survey versus routes and councils. Claim: empty availability versus continuing governance.",
 				"criteria": [
-					"Die Antwort nennt Discovery / empty land.",
-					"Die Beziehung zu Purpose and origin ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Auftrag, Wissen und Rechtsanspruch der beiden Quellen sind getrennt.",
+					"Bestehende Nutzung, Routen und Governance werden als indigene Handlung sichtbar.",
+					"Der Begriff empty land wird als koloniale Perspektive statt als neutraler Zustand erklärt."
 				]
 			},
 			"2": {
@@ -281,9 +281,9 @@
 				"prompt": "Rewrite a museum label saying an explorer discovered a place.",
 				"model": "The expedition recorded the coast in its maps, but indigenous communities already knew, used and governed these lands. Discovery reflects the expedition’s perspective, not an empty territory.",
 				"criteria": [
-					"Die Aufgabe überträgt Discovery / empty land in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Indigenous governance wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die neue Beschriftung stellt vorhandene indigene Nutzung und Herrschaft ausdrücklich dar.",
+					"Das Wort discovery wird als Perspektive der Expedition markiert.",
+					"Die Quellenbegrenzung der imperialen Überlieferung bleibt sichtbar."
 				]
 			}
 		},
@@ -381,9 +381,9 @@
 				"prompt": "Correct: The Commonwealth is the British Empire with a new name.",
 				"model": "The empire imposed colonial rule. The Commonwealth is a voluntary association of sovereign members. Yet its origins and many memory conflicts remain linked to empire.",
 				"criteria": [
-					"Die Antwort nennt Voluntary association.",
-					"Die Beziehung zu Sovereign states ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Das Commonwealth wird als freiwilliger Verband beschrieben.",
+					"Die Mitgliedstaaten werden als souverän statt als direkt regierte Kolonien eingeordnet.",
+					"Die Verbindung zum kolonialen Erbe bleibt trotz Freiwilligkeit kritisch sichtbar."
 				]
 			},
 			"2": {
@@ -391,9 +391,9 @@
 				"prompt": "Plan a debate criterion for cooperation today.",
 				"model": "Ask whether policies include consent, equal representation and historical harm as well as economic cooperation.",
 				"criteria": [
-					"Die Aufgabe überträgt Voluntary association in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Colonial legacy wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die Debattenfrage ist offen und nicht bloß mit Ja oder Nein zu beantworten.",
+					"Das Kriterium umfasst Zustimmung und gleiche Repräsentation.",
+					"Historische Schäden werden neben wirtschaftlicher Zusammenarbeit geprüft."
 				]
 			}
 		},
@@ -491,9 +491,9 @@
 				"prompt": "Use testimony, treaty and report in one explanation.",
 				"model": "Testimony records lived harm. The treaty carries a continuing legal claim. The policy report asks what changes now; all three address different dimensions.",
 				"criteria": [
-					"Die Antwort nennt Truth and testimony.",
-					"Die Beziehung zu Treaty rights ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Zeitzeugnis, Vertrag und Politikbericht erhalten drei unterschiedliche Quellenfunktionen.",
+					"Truth, treaty rights und politische Beteiligung werden miteinander verbunden.",
+					"Keine einzelne Quelle wird als Ersatz für alle Erfahrungen indigener Gruppen behandelt."
 				]
 			},
 			"2": {
@@ -501,9 +501,9 @@
 				"prompt": "Define a criterion for meaningful reconciliation policy.",
 				"model": "It should include affected groups in decisions, name harms and treaty rights, publish responsibility and next steps, and allow independent criticism.",
 				"criteria": [
-					"Die Aufgabe überträgt Truth and testimony in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Participation wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Betroffene Gruppen haben im vorgeschlagenen Prozess reale Entscheidungsbeteiligung.",
+					"Das Kriterium prüft Vertragsrechte, benannte Schäden und Verantwortung.",
+					"Der Fortschritt enthält veröffentlichte, überprüfbare nächste Schritte statt bloßer Symbolik."
 				]
 			}
 		},
@@ -602,9 +602,9 @@
 				"prompt": "Place sovereignty, partition and displacement on a causal timeline.",
 				"model": "Sovereignty arrives as British rule ends. Partition redraws borders. Displacement follows as people cross or are excluded by new states.",
 				"criteria": [
-					"Die Antwort nennt Sovereignty.",
-					"Die Beziehung zu Partition ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Souveränität, Partition und displacement stehen in plausibler historischer Reihenfolge.",
+					"Politischer Wandel und die Gewalt-/Fluchterfahrung werden voneinander unterschieden.",
+					"Der Text zeigt ihre Verbindung, ohne sie als dasselbe Ereignis zu behandeln."
 				]
 			},
 			"2": {
@@ -612,9 +612,9 @@
 				"prompt": "Compare speech, map and oral history.",
 				"model": "The speech states official aims, the map visualises borders and the oral history conveys fear and movement. None alone represents the whole event.",
 				"criteria": [
-					"Die Aufgabe überträgt Sovereignty in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Displacement wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Regierungsrede, Karte und Oral History werden jeweils nach Aussagekraft und Grenze eingeordnet.",
+					"Die Synthese verbindet staatliche, räumliche und biografische Perspektive.",
+					"Die Deutung vermeidet eine einzige offizielle Erfolgs- oder Opfererzählung."
 				]
 			}
 		},
@@ -648,7 +648,7 @@
 				},
 				{
 					"answer": "state",
-					"label": "What ended in 1947?",
+					"label": "What began in 1947?",
 					"explanation": "Unabhängigkeit bezeichnet politische Selbstherrschaft."
 				},
 				{
@@ -712,9 +712,9 @@
 				"prompt": "Build a chain from mining to democratic transition.",
 				"model": "Mining produced divided labour. Apartheid extended segregation. Organised resistance and negotiation led to 1994, while economic patterns did not vanish.",
 				"criteria": [
-					"Die Antwort nennt Settler and racial rule.",
-					"Die Beziehung zu Resistance and election ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Bergbau und segregierte Arbeit werden als Ausgangspunkt kolonialer Herrschaft eingeordnet.",
+					"Widerstand und Verhandlung erscheinen als handelnde Kräfte bis 1994.",
+					"Wirtschaftliche oder räumliche Nachwirkungen werden vom politischen Bruch unterschieden."
 				]
 			},
 			"2": {
@@ -722,9 +722,9 @@
 				"prompt": "Interpret a housing map without turning it into a statistic.",
 				"model": "Ask who controls land and services and how older planning shapes access. The map reveals patterns, but it cannot prove every household experience.",
 				"criteria": [
-					"Die Aufgabe überträgt Settler and racial rule in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Spatial afterlife wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Zwei konkrete Fragen verbinden Land, Dienste oder Planung mit heutiger Ungleichheit.",
+					"Die Karte wird als Beleg eines Musters, nicht als Statistik aller Haushalte behandelt.",
+					"Die Aussagegrenze zwischen Struktur und individueller Erfahrung ist benannt."
 				]
 			}
 		},
@@ -822,9 +822,9 @@
 				"prompt": "Make an event-demand-media source plan.",
 				"model": "Event: dated local report. Demand: verified organisational statement. Media: clip or hashtag with wide reach but reduced context. Each source needs a limit.",
 				"criteria": [
-					"Die Antwort nennt Local event.",
-					"Die Beziehung zu Political demand ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Ereignisquelle, Forderungsquelle und Verbreitungsmedium sind klar getrennt.",
+					"Jede Quellenart erhält eine konkrete Begrenzung.",
+					"Ein Cross-Check verhindert, dass ein Clip oder Hashtag für die ganze Bewegung steht."
 				]
 			},
 			"2": {
@@ -832,9 +832,9 @@
 				"prompt": "Explain how a global hashtag can show solidarity and erase difference.",
 				"model": "A hashtag lowers access barriers and makes transnational support visible. It can also compress different laws, histories and demands into one slogan.",
 				"criteria": [
-					"Die Aufgabe überträgt Local event in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Hashtag and clip wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Der Hashtag wird als Medium transnationaler Solidarität erklärt.",
+					"Unterschiedliche Gesetze, Forderungen oder lokale Geschichten bleiben sichtbar.",
+					"Die Antwort zeigt, wie kurze virale Form Komplexität komprimieren und auslöschen kann."
 				]
 			}
 		},
@@ -933,9 +933,9 @@
 				"prompt": "Explain how a single colonial image is challenged by writing back.",
 				"model": "A colonial image may reduce a city to poverty. Writing back gives local speakers motives and history; the aim is complexity, not a perfect replacement stereotype.",
 				"criteria": [
-					"Die Antwort nennt Single story.",
-					"Die Beziehung zu Writing back ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Die koloniale Single Story wird als stereotype Reduktion erkennbar.",
+					"Writing back gibt lokalen Sprecherinnen und Sprechern Agency, Motive und Geschichte.",
+					"Die neue Darstellung beansprucht Komplexität statt eines zweiten idealisierenden Stereotyps."
 				]
 			},
 			"2": {
@@ -943,9 +943,9 @@
 				"prompt": "Apply hybridity to a migration character without fixing identity.",
 				"model": "The character speaks a family language at home and English publicly, while mixing food and music in a café. The Third Space is this changing interaction, not a permanent label.",
 				"criteria": [
-					"Die Aufgabe überträgt Single story in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Third Space / hybridity wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Hybridity wird als dynamischer Prozess und nicht als fixe Identität erklärt.",
+					"Mehrere Sprachen, Praktiken oder Zugehörigkeiten bleiben gleichzeitig möglich.",
+					"Die Figur wird nicht auf eine stabile us/them-Zweiteilung festgelegt."
 				]
 			}
 		},

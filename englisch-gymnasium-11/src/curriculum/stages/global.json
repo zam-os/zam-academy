@@ -51,9 +51,9 @@
 				"prompt": "Chain coal and iron to growth and pollution.",
 				"model": "Resources support production. Canal and rail connect market. Jobs grow towns. Dense housing and emissions create health and environment costs.",
 				"criteria": [
-					"Die Antwort nennt Machine and transport.",
-					"Die Beziehung zu Working conditions ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Ressourcen und Technik werden mit Produktion und Verkehr verbunden.",
+					"Arbeitskräfte und Stadtwachstum erklären die räumliche Entwicklung.",
+					"Soziale und Umweltkosten werden nicht als Nebeneffekt weggelassen."
 				]
 			},
 			"2": {
@@ -61,9 +61,9 @@
 				"prompt": "Plan an industrial exhibition.",
 				"model": "Show a tool, a shift record and a canal map. Ask who received the wealth and who carried bodily and environmental costs.",
 				"criteria": [
-					"Die Aufgabe überträgt Machine and transport in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Coal and pollution wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Werkzeug, Arbeitsquelle und Transportkarte bilden drei verschiedene Objektarten.",
+					"Arbeit sowie Umweltbelastung stehen neben Erfindung und Produktivität.",
+					"Die Ausstellung enthält eine kritische Leitfrage zu Nutzen und Kosten."
 				]
 			}
 		},
@@ -160,9 +160,9 @@
 				"prompt": "Map a jacket chain with benefit, dependency and cost.",
 				"model": "Benefit: specialisation. Dependency: a port delay. Environmental cost: materials and international transport.",
 				"criteria": [
-					"Die Antwort nennt Specialisation.",
-					"Die Beziehung zu One delayed port ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Mindestens drei Stationen der Lieferkette sind räumlich oder funktional verbunden.",
+					"Ein möglicher Nutzen und eine konkrete Abhängigkeit werden unterschieden.",
+					"Material- oder Transportkosten werden als Umweltfolge benannt."
 				]
 			},
 			"2": {
@@ -170,9 +170,9 @@
 				"prompt": "Judge the claim that online shopping makes the world equal.",
 				"model": "Ask who gains access, whose labour is visible, which rules protect work and who carries transport costs. Availability alone does not prove equality.",
 				"criteria": [
-					"Die Aufgabe überträgt Specialisation in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Material and transport wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Mindestens drei Kriterien zu Arbeit, Regeln, Zugang oder Umwelt prüfen Gleichheit.",
+					"Produktverfügbarkeit wird von gerechter Verteilung unterschieden.",
+					"Die Antwort benennt, welche Evidenz für die Behauptung fehlen würde."
 				]
 			}
 		},
@@ -269,9 +269,9 @@
 				"prompt": "Draw the hidden delivery system.",
 				"model": "Order and platform data connect restaurant, worker, device, road and energy. Payment and risk rules shape every link.",
 				"criteria": [
-					"Die Antwort nennt App convenience.",
-					"Die Beziehung zu Worker and seller ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Mindestens vier Akteure, Systeme oder Ressourcen stehen hinter der App.",
+					"Daten und technische Infrastruktur sind sichtbar.",
+					"Zahlungs-, Arbeits- oder Risikoregeln verbinden die Kettenglieder."
 				]
 			},
 			"2": {
@@ -279,9 +279,9 @@
 				"prompt": "Compare a promo with a worker interview.",
 				"model": "The promo shows speed; the interview shows unstable time and risk. A missing question is independent evidence on long-term pay and data practice.",
 				"criteria": [
-					"Die Aufgabe überträgt App convenience in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Data and infrastructure wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Werbeversprechen und Arbeitsinterview werden als zwei Quellenperspektiven verglichen.",
+					"Eine echte Informationslücke wird als Prüfauftrag formuliert.",
+					"Die Antwort vermeidet, eine der Quellen für das ganze System sprechen zu lassen."
 				]
 			}
 		},
@@ -380,9 +380,9 @@
 				"prompt": "List risk, test and safeguard for comment ranking.",
 				"model": "Risk: misreading sarcasm. Test: compare false flags across registers. Safeguard: human appeal and documented changes.",
 				"criteria": [
-					"Die Antwort nennt Clear purpose.",
-					"Die Beziehung zu Bias and sampling ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Ein konkretes Risiko wie Fehlklassifikation oder Bias ist benannt.",
+					"Ein Test vergleicht eine Stichprobe über relevante Gruppen oder Registers.",
+					"Menschlicher Einspruch und dokumentierte Änderung begrenzen die Automatisierung."
 				]
 			},
 			"2": {
@@ -390,9 +390,9 @@
 				"prompt": "Write a policy for a school research project.",
 				"model": "Name the task, enter no private learner text, verify claims, record corrections and keep the student responsible for the final analysis.",
 				"criteria": [
-					"Die Aufgabe überträgt Clear purpose in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Review and appeal wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Der Zweck des KI-Einsatzes und der Datenschutz sind eng begrenzt.",
+					"Faktische Ausgaben werden extern verifiziert statt übernommen.",
+					"Verantwortung und finale Urheberschaft bleiben bei Menschen und Lernenden."
 				]
 			}
 		},
@@ -491,9 +491,9 @@
 				"prompt": "Explain variety and contact function in two pairs.",
 				"model": "World Englishes focuses on regional variety and identity; Globish focuses on shared contact use. Neither makes all speakers identical.",
 				"criteria": [
-					"Die Antwort nennt World Englishes.",
-					"Die Beziehung zu Globish / lingua franca ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"World Englishes wird mit regionaler Varietät und Identität erklärt.",
+					"Globish oder lingua franca wird mit einer funktionalen Kontaktrolle erklärt.",
+					"Keine der beiden Perspektiven fordert identische Aussprache aller Sprechenden."
 				]
 			},
 			"2": {
@@ -501,9 +501,9 @@
 				"prompt": "Create three repair strategies for an international meeting.",
 				"model": "Paraphrase the term, ask the speaker to confirm it and write one shared definition in the minutes. This clarifies without erasing identity.",
 				"criteria": [
-					"Die Aufgabe überträgt World Englishes in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Clarify and adapt wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Drei konkrete repair strategies für Mehrdeutigkeit sind vorhanden.",
+					"Die Strategien sichern Verständlichkeit durch Umschreibung, Nachfrage oder Notiz.",
+					"Die sprachliche Identität des Gegenübers wird dabei nicht abgewertet."
 				]
 			}
 		},

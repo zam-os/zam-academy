@@ -441,7 +441,7 @@ document
 	?.addEventListener("click", () =>
 		showDialog(
 			"Mit ZAM behalten",
-			`<p>Für dieses Paket sind 92 Wiederholungsfragen vorbereitet. Jede führt zurück zu ihrer Lektion.</p><p>Die Karten liegen in der Zelle <strong>${esc(ZAM_CELL_ID)}</strong>. Sie erscheinen im ZAM-Import „Aus der ZAM Academy“, sobald die Zelle im Katalog steht. Üben in dieser App schreibt die Karten nicht in deine persönliche Bibliothek.</p><p>Du kannst hier ohne Konto weiterüben.</p>`,
+			`<p>Für dieses Paket sind 93 Wiederholungsfragen vorbereitet. Jede führt zurück zu ihrer Lektion.</p><p>Die Karten liegen in der Zelle <strong>${esc(ZAM_CELL_ID)}</strong>. Sie erscheinen im ZAM-Import „Aus der ZAM Academy“, sobald die Zelle im Katalog steht. Üben in dieser App schreibt die Karten nicht in deine persönliche Bibliothek.</p><p>Du kannst hier ohne Konto weiterüben.</p>`,
 		),
 	);
 document.querySelector("#reset")?.addEventListener("click", () => {

@@ -159,6 +159,12 @@ describe("curriculum and lesson contracts", () => {
 			),
 		).toEqual([true, true]);
 		expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
+		for (const task of Object.values(lesson.tasks)) {
+			expect(task.criteria).toHaveLength(3);
+			expect(task.criteria.join(" ")).not.toMatch(
+				/Die Antwort nennt |Die Beziehung zu |Die Aufgabe überträgt |Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben/,
+			);
+		}
 		const pieces = workshopPieces(lesson.workshop.visual);
 		expect(pieces).toHaveLength(3);
 		expect(new Set(pieces.map(({ id }) => id)).size).toBe(3);

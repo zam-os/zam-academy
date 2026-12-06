@@ -334,7 +334,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # English 9 Gymnasium (second foreign language): cd englisch-2fs-gymnasium-9 (dev server on :5327)
 # English 9 Gymnasium (first foreign language): cd englisch-gymnasium-9 (dev server on :5322)
 # English 10 Gymnasium (both language sequences): cd englisch-gymnasium-10 (dev server on :5336)
-# English 11 Gymnasium (both language sequences): cd englisch-gymnasium-11 (dev server on :5360)
+# English 11 Gymnasium (both language sequences): cd englisch-gymnasium-11 (dev server on :5361)
 # French 6 Gymnasium (2. FS): cd franzoesisch-2fs-gymnasium-6 (dev server on :5282)
 # German 5 Gymnasium: cd deutsch-gymnasium-5 (dev server on :5249)
 # German 6 Gymnasium: cd deutsch-gymnasium-6 (dev server on :5260)

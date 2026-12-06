@@ -52,9 +52,9 @@
 				"prompt": "Identify trend, system rule and doubt.",
 				"model": "Trend: constant data. Rule: score controls access. Doubt: a missing record becomes lost trust, and appeal is open.",
 				"criteria": [
-					"Die Antwort nennt Data score.",
-					"Die Beziehung zu Access follows score ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Der gegenwärtige Trend, den die Geschichte extrapoliert, ist benannt.",
+					"Die Systemregel verbindet Datenscore und Zugang als Ursache/Folge.",
+					"Der offene Appeal dient als Beleg für Zweifel, Verantwortung und Warnfrage."
 				]
 			},
 			"2": {
@@ -62,9 +62,9 @@
 				"prompt": "Write an ending with an ethical question.",
 				"model": "A panel sees hundreds of missing-record cases and calls for a public vote on whether data absence may remove rights. Technology does not settle the issue.",
 				"criteria": [
-					"Die Aufgabe überträgt Data score in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Open appeal wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Das Ende führt zu einer gesellschaftlichen oder ethischen Entscheidung.",
+					"Technik beendet den Konflikt nicht automatisch.",
+					"Die Warnfrage bleibt konkret mit Rechteverlust und Verantwortung verbunden."
 				]
 			}
 		},
@@ -160,9 +160,9 @@
 				"prompt": "Write a best case and failure case for transport AI.",
 				"model": "Best: consented data reduces waits. Failure: missing records and power loss create blind spots. Fallback: staff and fixed public timetable continue.",
 				"criteria": [
-					"Die Antwort nennt Complete and consented data.",
-					"Die Beziehung zu Routes respond faster ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Die optimistische Annahme ist ausdrücklich sichtbar.",
+					"Best Case und glaubwürdiger Ausfall unterscheiden Nutzung, Daten und Risiko.",
+					"Ein funktionaler Fallback erhält den Kernservice ohne das System."
 				]
 			},
 			"2": {
@@ -170,9 +170,9 @@
 				"prompt": "Compare past, present and proposed transport.",
 				"model": "Past fixed timetables reduced uncertainty. Present live data improves updates. Future responsive routes help only if equality and offline service remain.",
 				"criteria": [
-					"Die Aufgabe überträgt Complete and consented data in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Offline timetable wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Vergangenheit, Gegenwart und Zukunft beantworten dieselbe Leitfrage.",
+					"Technik wird an dauerhaften Bedürfnissen statt bloßer Neuheit gemessen.",
+					"Zugang, Offline-Alternative oder Verantwortung begrenzen die Projektion."
 				]
 			}
 		},
@@ -268,9 +268,9 @@
 				"prompt": "Write two perspectives and one shared need.",
 				"model": "Older resident: familiar conversation. Younger resident: flexible booking. New family: low-threshold welcome. Shared need: an event that keeps choice and contact.",
 				"criteria": [
-					"Die Antwort nennt Shared table.",
-					"Die Beziehung zu Digital booking ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Zwei Bewohnerperspektiven verfolgen unterschiedliche Bedürfnisse.",
+					"Ein gemeinsames Bedürfnis verbindet persönliche Begegnung und flexible Nutzung.",
+					"Die vorgeschlagene Lösung erhält sozialen und digitalen Zugang."
 				]
 			},
 			"2": {
@@ -278,9 +278,9 @@
 				"prompt": "Add a 20-year change with one continuity.",
 				"model": "In 2046 booking uses several languages and remains available offline. Continuity: a shared weekly table. Conflict: anonymity versus long-term community bonds.",
 				"criteria": [
-					"Die Aufgabe überträgt Shared table in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Unbooked option wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Die 20-Jahres-Veränderung ist konkret und folgt aus heutiger Organisation.",
+					"Mindestens eine soziale Kontinuität bleibt erhalten.",
+					"Der Wertekonflikt wird ohne feste Generationenstereotype dargestellt."
 				]
 			}
 		},
@@ -376,9 +376,9 @@
 				"prompt": "Compare A and B by speed, oversight and historical concern.",
 				"model": "A is fast but concentrates power. B is slow but adds oversight. A review clause can answer fear of both delay and permanent power.",
 				"criteria": [
-					"Die Antwort nennt Quick decision.",
-					"Die Beziehung zu Review and vote ist erklärt.",
-					"Ein prüfbarer Beleg oder ein begründetes Urteil ist angegeben."
+					"Tempo, Kontrolle und historische Erfahrung bilden die gemeinsamen Kriterien.",
+					"Charter A und B werden nach denselben Maßstäben verglichen.",
+					"Eine Review- oder Sunset-Klausel antwortet auf beide Risiken."
 				]
 			},
 			"2": {
@@ -386,9 +386,9 @@
 				"prompt": "Write a role discussion and neutral synthesis.",
 				"model": "Refugee: emergency action can protect now. Activist: review prevents permanence. Shared rule: action should be immediate, time-limited and appealable.",
 				"criteria": [
-					"Die Aufgabe überträgt Quick decision in einen neuen Kontext.",
-					"Die Perspektive oder Wirkung von Past emergency wird beurteilt.",
-					"Die Schlussfolgerung bleibt durch Beleg, Kriterium oder Einschränkung begründet."
+					"Beide Rollen begründen ihren Wert aus einer unterschiedlichen Erfahrung.",
+					"Die Synthese respektiert schnellen Schutz und begrenzte Macht.",
+					"Die gemeinsame Regel enthält Tempo, Befristung und überprüfbare Einspruchsmöglichkeit."
 				]
 			}
 		},
