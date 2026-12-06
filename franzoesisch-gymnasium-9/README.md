@@ -19,7 +19,7 @@ Extract the [offline bundle](release/ZAM-Academy-Franzoesisch-Gymnasium-9-offlin
 
 Progress and drafts stay in this browser under the key `franzoesisch_gym9_academy_progress_v1`. The reset button deletes progress and texts across tabs.
 
-The cell `zam-academy:franzoesisch-gymnasium-9` holds 108 cards linked to their lessons. It ships without `replaces` and `retired_items`; the mapping of the legacy Grade 9 and neighbouring Grade 8 cells in [`replaces-de-by.json`](replaces-de-by.json) is a proposal awaiting Thomas's decision. Package version `0.0` is awaiting teacher review.
+The cell `zam-academy:franzoesisch-gymnasium-9` holds 108 cards linked to their lessons. Thomas approved the mapping of the legacy Grade 9 and neighbouring Grade 8 cells in [`replaces-de-by.json`](replaces-de-by.json) on 2026-12-06: version `2026.12.2` moves the Grade 8 `y` card `…J03` to `f9-1-pronom-y-check` with `replaces`; the seven other legacy cards stay active and nothing is retired. Package version `0.1` is awaiting teacher review.
 
 ## Verify
 

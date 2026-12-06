@@ -29,20 +29,20 @@ All dialogues, survey figures (a 40-pupil survey in Stage 3), career/brokerage t
 
 ## ZAM cell
 
-`zam-academy:franzoesisch-gymnasium-9` (`version: "2026.12.1"`) contains **36 atoms** (one per lesson across six stages) and **108 cards** (one `tier1_fast` binary choice and two `tier2_synthesis` items per atom). All 144 ULIDs are freshly generated and pinned in [`public-contract.json`](../franzoesisch-gymnasium-9/tests/fixtures/public-contract.json). Every atom cites its lesson anchor (`https://academy.zam-os.org/franzoesisch-gymnasium-9/#lesson=<id>`), its stage, and its Grade 9 Fachlehrplan codes (`f1-lb…`) without a Realschule track.
+`zam-academy:franzoesisch-gymnasium-9` (`version: "2026.12.2"`) contains **36 atoms** (one per lesson across six stages) and **108 cards** (one `tier1_fast` binary choice and two `tier2_synthesis` items per atom). All 144 ULIDs are freshly generated and pinned in [`public-contract.json`](../franzoesisch-gymnasium-9/tests/fixtures/public-contract.json). Every atom cites its lesson anchor (`https://academy.zam-os.org/franzoesisch-gymnasium-9/#lesson=<id>`), its stage, and its Grade 9 Fachlehrplan codes (`f1-lb…`) without a Realschule track.
 
-`franzoesisch-gymnasium-9/scripts/validate-cell.mjs` validates the cell against `zam-core` 0.54.0 in disposable libraries: installation creates zero cards before enrolment, all 108 cards enrol cleanly, repeated installation and enrolment preserve existing recall records, and alongside both legacy cells all 116 cards remain active in both install orders.
+`franzoesisch-gymnasium-9/scripts/validate-cell.mjs` validates the cell against `zam-core` 0.54.0 in disposable libraries: installation creates zero cards before enrolment, all 108 cards enrol cleanly, and repeated installation and enrolment preserve existing recall records. `franzoesisch-gymnasium-9/scripts/validate-migration.mjs` checks the approved transfer: first install and upgrade from `2026.12.1` move the `…J03` history unchanged, the seven other legacy cards stay active, repeat installs change nothing, and a learner holding cards on both ids makes the install refuse and roll back.
 
-## Legacy cards: proposal only
+## Legacy cards: approved mapping
 
 `zam-os/zam` at commit [`d1fcaaa1`](https://github.com/zam-os/zam/commit/d1fcaaa1a391c7945f55c7808a6e68bd382706df) holds two relevant legacy `de-by` French cells whose byte-exact snapshots are stored in `franzoesisch-gymnasium-9/tests/fixtures/`:
 
 1. `de-by:gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze` (SHA-256 `05c52885b0486b2d87e6ceb679591bffe3d96511a5d65ef14375cf15a9f19fd2`, 4 items)
 2. Neighbouring `de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen` (SHA-256 `3869a6487c2714f7839d46536eea39115c58779ff8607e063fd4f5eb3972c84c`, 4 items)
 
-[`replaces-de-by.json`](../franzoesisch-gymnasium-9/replaces-de-by.json) is `proposal-only` with `"approved": null`, and `cell.json` ships with no `replaces` and no `retired_items`:
+Thomas approved [`replaces-de-by.json`](../franzoesisch-gymnasium-9/replaces-de-by.json) on 2026-12-06 (`"approved": "2026-12-06"`). `cell.json` declares one `replaces` and no `retired_items`:
 
-| Old item | Category | Proposal | Reason |
+| Old item | Category | Approved action | Reason |
 | --- | --- | --- | --- |
 | Grade 9 `…J01` (`subjonctif présent` formation) | C | keep active | Grade 10 content in the current LehrplanPLUS (`F10 1.2 Grammatik`). No Grade 9 successor exists. |
 | Grade 9 `…J02` (`subjonctif présent` triggers/stems) | C | keep active | Grade 10 content in LehrplanPLUS. No Grade 9 successor exists. |
@@ -50,15 +50,12 @@ All dialogues, survey figures (a 40-pupil survey in Stage 3), career/brokerage t
 | Grade 9 `…J04` (`conditionnel` & `si`-clauses I–III composite) | C | keep active | Multi-part composite card spanning several lessons (kept active in `franzoesisch-2fs-gymnasium-9`); no single card preserves the full prompt. |
 | Grade 8 `…J01` (`imparfait` formation) | C | keep active | Already replaced by the approved mapping of `franzoesisch-gymnasium-7` (2026-11-23) to `f7-1-imparfait-check`. One history never moves twice. |
 | Grade 8 `…J02` (`imparfait` vs. `passé composé`) | C | keep active | Grade 7/8 content (kept active in Grade 8); not a Grade 9 target. |
-| Grade 8 `…J03` (adverbial pronoun `y`) | A | propose replace → `f9-1-pronom-y-check` | Same atomic retrieval (`y` for places / `à` + thing); adverbial `y` moves to Grade 9 in LehrplanPLUS (`1. FS`), and neither Grade 8 package claimed `…J03`. |
+| Grade 8 `…J03` (adverbial pronoun `y`) | A | replace → `f9-1-pronom-y-check` | Same atomic retrieval (`y` for places / `à` + thing); adverbial `y` moves to Grade 9 in LehrplanPLUS (`1. FS`), and neither Grade 8 package claimed `…J03`. |
 | Grade 8 `…J04` (object pronouns, `y`/`en`, `futur simple` composite) | C | keep active | Multi-part composite spanning Grade 7/8 object pronouns alongside Grade 9 `y`/`en` and `futur simple`; no single card preserves the whole prompt. |
 
-Summary: **A 1 (proposed), B 0, C 7 (`keep-active`)**.
+Summary: **A 1 (approved), B 0, C 7 (`keep-active`)**.
 
-Open questions for Thomas:
-
-1. Should neighbouring Grade 8 card `01K8G8M0000000000000000J03` (`Pronom adverbial « y »`) transfer as Category A to `f9-1-pronom-y-check` in an approved follow-up commit?
-2. Should Grade 9 multi-part composite card `01K8G9M0000000000000000J04` (`Conditionnel` & `si`-Sätze I–III) stay active (`C`, `keep-active`) or receive a dedicated Category B successor?
+Decided on 2026-12-06: the neighbouring Grade 8 card `01K8G8M0000000000000000J03` (`Pronom adverbial « y »`) transfers as Category A to `f9-1-pronom-y-check`. The Grade 9 composite card `01K8G9M0000000000000000J04` stays active as Category C; it receives no Category B successor.
 
 ## Checks
 

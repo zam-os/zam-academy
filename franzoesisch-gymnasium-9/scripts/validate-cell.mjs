@@ -4,10 +4,8 @@
 //
 // 1. A fresh install creates no cards, every card enrols, and repeating install
 //    and enrolment changes neither cards nor the review record.
-// 2. The first publication declares no `replaces` and no `retired_items`
-//    (replaces-de-by.json is proposal-only): installed next to both legacy
-//    de-by cells (Grade 9 and Grade 8), all three cells keep their cards
-//    active and a learner's legacy reviews stay untouched.
+// The approved history transfer from the legacy cells is checked by
+// scripts/validate-migration.mjs.
 import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -17,16 +15,8 @@ const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 const read = (file) =>
 	JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url)));
 const tile = read("cell.json");
-const mapping = read("replaces-de-by.json");
-const legacies = mapping.sources.map((source) => read(source.file));
 const items = tile.atoms.flatMap((atom) => atom.practice_items);
-const legacyItems = legacies.flatMap((legacy) =>
-	legacy.atoms.flatMap((atom) => atom.practice_items),
-);
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
 assert.ok(!("retired_items" in tile));
-assert.ok(items.every((item) => !("replaces" in item)));
 
 const dir = mkdtempSync(join(tmpdir(), "zam-french9-1fs-"));
 const open = (name) =>
@@ -80,53 +70,8 @@ try {
 		for (const item of items) await zam.ensureCard(db, item.id, user);
 		assert.deepEqual(await snapshot(db), before);
 	}
-	await db.close();
-	db = undefined;
-
-	for (const order of [
-		["legacy", "new"],
-		["new", "legacy"],
-	]) {
-		db = await open(`beside-${order.join("-")}.db`);
-		const learner = "learner-with-legacy-history";
-		for (const which of order) {
-			if (which === "legacy") {
-				for (const legacy of legacies) {
-					await zam.installKvtTile(db, legacy);
-					for (const item of legacy.atoms.flatMap(
-						(atom) => atom.practice_items,
-					))
-						await review(
-							db,
-							await zam.ensureCard(db, item.id, learner),
-							item.id,
-							learner,
-						);
-				}
-			} else {
-				await zam.installKvtTile(db, tile);
-			}
-		}
-		const legacyBefore = await snapshot(db);
-		await zam.installKvtTile(db, tile);
-		for (const legacy of legacies) await zam.installKvtTile(db, legacy);
-		assert.deepEqual(
-			await snapshot(db),
-			legacyBefore,
-			"reinstalling any cell changes nothing",
-		);
-		for (const item of [...legacyItems, ...items])
-			assert.equal(
-				(await zam.getTokenById(db, item.id)).deprecated_at ?? null,
-				null,
-				item.id,
-			);
-		assert.equal(legacyBefore.reviews.length, legacyItems.length);
-		await db.close();
-		db = undefined;
-	}
 	console.log(
-		"ok: install creates no cards; 108 cards enrol; repeat install and enrolment keep the review record; beside both legacy cells (Grade 9 and Grade 8) in both orders, all 116 cards stay active and the 8 legacy reviews stay unchanged.",
+		"ok: install creates no cards; 108 cards enrol; repeat install and enrolment keep the review record.",
 	);
 } finally {
 	await db?.close();
