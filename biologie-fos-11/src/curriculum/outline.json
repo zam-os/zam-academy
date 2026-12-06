@@ -1,0 +1,142 @@
+{
+  "stages": [
+    {
+      "lb": 1,
+      "code": "B11 LB 1",
+      "title": "Naturwissenschaftliche Denk- und Arbeitsweisen",
+      "shortTitle": "Denk- und Arbeitsweisen",
+      "icon": "lb1"
+    },
+    {
+      "lb": 2,
+      "code": "B11 LB 2",
+      "title": "Grundlagen der Evolution",
+      "shortTitle": "Grundlagen der Evolution",
+      "icon": "lb2"
+    },
+    {
+      "lb": 3,
+      "code": "B11 LB 3",
+      "title": "Cytologie",
+      "shortTitle": "Cytologie",
+      "icon": "lb3"
+    },
+    {
+      "lb": 4,
+      "code": "B11 LB 4",
+      "title": "Mikrobiologie",
+      "shortTitle": "Mikrobiologie",
+      "icon": "lb4"
+    },
+    {
+      "lb": 5,
+      "code": "B11 LB 5",
+      "title": "Biomoleküle als Energieträger und Strukturelemente",
+      "shortTitle": "Biomoleküle",
+      "icon": "lb5"
+    },
+    {
+      "lb": 6,
+      "code": "B11 LB 6",
+      "title": "Grundlagen der Cytogenetik",
+      "shortTitle": "Cytogenetik",
+      "icon": "lb6"
+    },
+    {
+      "lb": 7,
+      "code": "B11 LB 7",
+      "title": "Immunologie",
+      "shortTitle": "Immunologie",
+      "icon": "lb7"
+    },
+    {
+      "lb": 8,
+      "code": "B11 LB 8",
+      "title": "Biologisches Praktikum",
+      "shortTitle": "Biologisches Praktikum",
+      "icon": "lb8"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lehrplan",
+      "label": "ISB · LehrplanPLUS Biologie 11 FOS (ABU)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/biologie/abu"
+    },
+    {
+      "id": "fachprofil",
+      "label": "ISB · Fachprofil Biologie FOS",
+      "url": "https://www.lehrplanplus.bayern.de/fachprofil/fos/biologie"
+    },
+    {
+      "id": "fos12",
+      "label": "ISB · LehrplanPLUS Biologie 12 FOS (ABU)",
+      "url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/biologie/abu"
+    },
+    {
+      "id": "infektionsschutz",
+      "label": "BZgA / BIÖG · infektionsschutz.de",
+      "url": "https://www.infektionsschutz.de/"
+    },
+    {
+      "id": "pei",
+      "label": "Paul-Ehrlich-Institut · Impfstoffe",
+      "url": "https://www.pei.de/DE/arzneimittel/impfstoffe/impfstoffe-node.html"
+    },
+    {
+      "id": "liebesleben",
+      "label": "BIÖG · HIV und AIDS (liebesleben.de)",
+      "url": "https://www.liebesleben.de/fuer-alle/sexuell-uebertragbare-infektionen/hiv-aids/"
+    },
+    {
+      "id": "blutspenden",
+      "label": "BIÖG · Alles über die Blutgruppen",
+      "url": "https://www.blutspenden.de/rund-ums-blut/blutgruppen/"
+    },
+    {
+      "id": "allergieinfo",
+      "label": "Helmholtz Munich · Allergieinformationsdienst",
+      "url": "https://www.allergieinformationsdienst.de/"
+    },
+    {
+      "id": "dge",
+      "label": "DGE · Gesunde Ernährung",
+      "url": "https://www.dge.de/gesunde-ernaehrung/"
+    },
+    {
+      "id": "bfr",
+      "label": "BfR · Mikrobielle Risiken von Lebensmitteln",
+      "url": "https://www.bfr.bund.de/lebensmittel-und-futtermittelsicherheit/bewertung-mikrobieller-risiken-von-lebensmitteln/"
+    },
+    {
+      "id": "fnr",
+      "label": "FNR · Themenportal Biogas",
+      "url": "https://biogas.fnr.de/"
+    },
+    {
+      "id": "lfl",
+      "label": "LfL Bayern · Institut für Pflanzenschutz",
+      "url": "https://www.lfl.bayern.de/ips/"
+    },
+    {
+      "id": "floraweb",
+      "label": "BfN · FloraWeb",
+      "url": "https://www.floraweb.de/"
+    },
+    {
+      "id": "uba-wasser",
+      "label": "Umweltbundesamt · Flüsse",
+      "url": "https://www.umweltbundesamt.de/themen/wasser/fluesse"
+    },
+    {
+      "id": "uba-boden",
+      "label": "Umweltbundesamt · Boden und Fläche",
+      "url": "https://www.umweltbundesamt.de/themen/boden-flaeche"
+    },
+    {
+      "id": "meselson",
+      "label": "Wikipedia · Meselson-Stahl-Versuch",
+      "url": "https://de.wikipedia.org/wiki/Meselson-Stahl-Versuch"
+    }
+  ]
+}
