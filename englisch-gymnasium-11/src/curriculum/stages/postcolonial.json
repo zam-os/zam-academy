@@ -1,0 +1,993 @@
+[
+	{
+		"id": "e11-first-empire",
+		"stage": "postcolonial",
+		"title": "How the First Empire grew",
+		"skill": "Die frühe Expansion des Britischen Reichs als Prozess von Handel, Siedlung, Konkurrenz und kolonialer Herrschaft einordnen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"govuk"
+		],
+		"paragraphs": [
+			"Das First Empire verband Handelswege, Besitzungen in Nordamerika und der Karibik, Indien und die Atlantiksklaverei. Expansion war keine neutrale Entdeckungsreise, sondern beruhte auf Macht, Ausbeutung und dem Ausschluss betroffener Gesellschaften.",
+			"Eine historische Erklärung trennt Motive, Akteure und Folgen: Unternehmen suchten Gewinn, Staaten suchten Macht und Verwaltungen sicherten Zugang. Für indigenous populations bedeuteten Siedlung und Herrschaft oft Enteignung, Zwang und Verlust politischer Selbstbestimmung."
+		],
+		"material": "A trading company gains a coastal base. Its forts protect trade and shipping. As soldiers and settlers arrive, local rulers lose land and choice. One place therefore carries a company view of profit, an imperial view of power and an indigenous experience of dispossession.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What best describes the early British empire?",
+			"answer": "A linked system of trade, settlement, power and exploitation.",
+			"wrong": [
+				"A harmless series of private journeys.",
+				"One local kingdom limited to England."
+			],
+			"explanation": "Die Expansion verband wirtschaftliche und politische Motive mit kolonialen Folgen."
+		},
+		"takeaway": "Empire = Netzwerk aus Handel, Siedlung und Herrschaft. Motive, Akteure und Folgen unterscheiden; indigene Perspektiven nicht als Fußnote behandeln.",
+		"practice": [
+			{
+				"prompt": "A coastal base protects a shipping ___.",
+				"answers": [
+					"route"
+				],
+				"feedback": "Routen verbanden Märkte und Kolonialbesitz."
+			},
+			{
+				"prompt": "Colonial settlement often caused indigenous ___.",
+				"answers": [
+					"dispossession"
+				],
+				"feedback": "Dispossession bezeichnet Enteignung und Landverlust."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build a cause-and-consequence chain with trade, military control and land loss.",
+				"model": "Trade creates a coastal base. Military control protects the route. Settlement expands, and indigenous communities lose land and political authority.",
+				"criteria": [
+					"Handelsinteresse wird als Ausgangspunkt der kolonialen Kette benannt.",
+					"Militärische Kontrolle verbindet den Stützpunkt mit imperaler Herrschaft.",
+					"Land- und Machtverlust indigener Gemeinschaften erscheint als Folge, nicht als Fußnote."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write one caption each from a merchant, official and indigenous leader.",
+				"model": "Merchant: the port protects profit. Official: it secures royal power. Indigenous leader: it turns our land into another power’s possession. The same place carries incompatible experiences.",
+				"criteria": [
+					"Kaufmann, Beamter und indigene Führungsperson erhalten getrennte Perspektiven.",
+					"Gewinn, Macht und Enteignung werden am selben Ort sichtbar.",
+					"Die Captions zeigen einen echten Perspektivkonflikt statt drei neutrale Etiketten."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Motive, Macht oder Folgen?",
+				"pieces": [
+					{
+						"id": "trade",
+						"label": "Trade and profit",
+						"note": "Handel und Gewinn waren zentrale Triebkräfte."
+					},
+					{
+						"id": "power",
+						"label": "Fort and rule",
+						"note": "Militär und Verwaltung sicherten imperiale Macht."
+					},
+					{
+						"id": "loss",
+						"label": "Indigenous loss",
+						"note": "Siedlung und Herrschaft verursachten Enteignung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "trade",
+					"label": "Why build a coastal base?",
+					"explanation": "Handel und Gewinn waren zentrale Triebkräfte."
+				},
+				{
+					"answer": "power",
+					"label": "Why send soldiers and officials?",
+					"explanation": "Militär und Verwaltung sicherten imperiale Macht."
+				},
+				{
+					"answer": "loss",
+					"label": "Which effect matters for local communities?",
+					"explanation": "Siedlung und Herrschaft verursachten Enteignung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-second-empire",
+		"stage": "postcolonial",
+		"title": "The Second Empire after 1783",
+		"skill": "Die Expansion des 19. Jahrhunderts mit Industrialisierung, Herrschaftsideologie, Widerstand und kolonialer Ausbeutung verknüpfen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"govuk",
+			"commonwealth"
+		],
+		"paragraphs": [
+			"Nach dem Verlust großer nordamerikanischer Kolonien verlagerte sich britische Herrschaft stärker nach Asien, Afrika und in den Pazifik. Dampfschiff, Telegraph, Industrie und Militär erhöhten Reichweite und Kontrollgeschwindigkeit.",
+			"Die civilising mission stellte Herrschaft als Fortschritt dar und verdeckte Rohstoffentnahme, Gewalt und Rassismus. Widerstand entstand aus lokalen politischen, religiösen und sozialen Bewegungen. Dieselbe Infrastruktur kann technisch innovativ und politisch unterdrückend sein."
+		],
+		"material": "A UK factory needs cotton. Railways and ships connect a colony to the imperial market. Officials call the project progress; a local farmer sees forced production and taxes. The infrastructure has both an engineering function and an unequal political use.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which factor tightened the Second Empire?",
+			"answer": "Industrial technology, steam transport and telegraph communication.",
+			"wrong": [
+				"Only isolated private travel.",
+				"The absence of administration."
+			],
+			"explanation": "Technik erhöhte Reichweite und Kontrolle."
+		},
+		"takeaway": "Second Empire = Technik und Industrie, civilising mission, Rohstoffausbeutung und Widerstand. Infrastruktur nach Nutzen, Macht und Perspektive lesen.",
+		"practice": [
+			{
+				"prompt": "Steamships increased imperial ___.",
+				"answers": [
+					"control"
+				],
+				"feedback": "Dampfschifffahrt erhöhte politische und wirtschaftliche Reichweite."
+			},
+			{
+				"prompt": "The civilising ___ hid extraction and racism.",
+				"answers": [
+					"mission"
+				],
+				"feedback": "Die civilising mission war eine Herrschaftsideologie."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain a railway as achievement and colonial tool.",
+				"model": "The railway made transport faster, but it could prioritize imperial ports, raw materials and military movement over local needs.",
+				"criteria": [
+					"Der technische Nutzen der Eisenbahn ist sachlich beschrieben.",
+					"Die Auswahl imperialer Routen, Rohstoffe oder Militärziele zeigt die politische Zweckbindung.",
+					"Die Antwort erklärt, warum dieselbe Infrastruktur ungleich wirken kann."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare an imperial announcement and a local response to a new port.",
+				"model": "The announcement may emphasize trade and order while omitting taxes and lost land; the local response foregrounds displacement but may also note transport benefits.",
+				"criteria": [
+					"Imperiale Ankündigung und lokale Antwort werden mit ihren jeweiligen Interessen verglichen.",
+					"Mindestens eine typische Auslassung jedes Textes wird benannt.",
+					"Die Gegenüberstellung zeigt, dass kein Einzeltext die Kolonialgeschichte vollständig erzählt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Technik, Ideologie oder Folge?",
+				"pieces": [
+					{
+						"id": "technology",
+						"label": "Steam and telegraph",
+						"note": "Technik beschleunigte Kommunikation und Kontrolle."
+					},
+					{
+						"id": "ideology",
+						"label": "Civilising mission",
+						"note": "Herrschaft wurde als Fortschritt legitimiert."
+					},
+					{
+						"id": "effect",
+						"label": "Extraction and resistance",
+						"note": "Kolonialherrschaft entzog Ressourcen und löste Widerstand aus."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "ideology",
+					"label": "Officials call rule progress.",
+					"explanation": "Herrschaft wurde als Fortschritt legitimiert."
+				},
+				{
+					"answer": "effect",
+					"label": "A farmer sees taxes and lost land.",
+					"explanation": "Kolonialherrschaft entzog Ressourcen und löste Widerstand aus."
+				},
+				{
+					"answer": "technology",
+					"label": "Railway and steamship connect the market.",
+					"explanation": "Technik beschleunigte Kommunikation und Kontrolle."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-indigenous-populations",
+		"stage": "postcolonial",
+		"title": "Colonised people are not a backdrop",
+		"skill": "Indigene und lokale Perspektiven als handelnde politische, kulturelle und rechtliche Akteure untersuchen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"canada"
+		],
+		"paragraphs": [
+			"Kolonialgeschichten werden unvollständig, wenn indigenous populations nur als passive Betroffene erscheinen. Gemeinschaften entwickelten eigene Formen von Diplomatie, Handel, Widerstand und Recht; ihre Sprachen, Territorien und Erinnerungen blieben wirksam.",
+			"Eine perspektivische Quellenanalyse fragt, wer spricht, für wen ein Dokument gemacht wurde und welche Stimme fehlt. Begriffe wie discovery oder empty land können koloniale Rechtsansprüche ausdrücken, nicht reale Abwesenheit."
+		],
+		"material": "An official calls a region empty and available. An indigenous map records fishing places, seasonal routes and councils. Both refer to the same landscape. One represents imperial possession; the other shows existing knowledge, use and governance.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is the phrase empty land misleading?",
+			"answer": "It hides existing indigenous use, knowledge and governance.",
+			"wrong": [
+				"It proves there were no maps.",
+				"It only describes weather."
+			],
+			"explanation": "Leeres Land ist ein kolonialer Rechtsbegriff, keine neutrale Zustandsbeschreibung."
+		},
+		"takeaway": "Sprecher, Auftrag, Rechtsbegriff und fehlende Stimme prüfen. Indigene Gesellschaften handelten; discovery verdeckt bestehende Territorien und Systeme.",
+		"practice": [
+			{
+				"prompt": "Empty land hides existing indigenous ___.",
+				"answers": [
+					"governance"
+				],
+				"feedback": "Governance bezeichnet politische und rechtliche Selbstorganisation."
+			},
+			{
+				"prompt": "Ask whose ___ is missing from an imperial map.",
+				"answers": [
+					"voice"
+				],
+				"feedback": "Fehlende Stimmen begrenzen die Quelle."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare the official document and indigenous map.",
+				"model": "Purpose: legal possession versus lived use. Knowledge: imperial survey versus routes and councils. Claim: empty availability versus continuing governance.",
+				"criteria": [
+					"Auftrag, Wissen und Rechtsanspruch der beiden Quellen sind getrennt.",
+					"Bestehende Nutzung, Routen und Governance werden als indigene Handlung sichtbar.",
+					"Der Begriff empty land wird als koloniale Perspektive statt als neutraler Zustand erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Rewrite a museum label saying an explorer discovered a place.",
+				"model": "The expedition recorded the coast in its maps, but indigenous communities already knew, used and governed these lands. Discovery reflects the expedition’s perspective, not an empty territory.",
+				"criteria": [
+					"Die neue Beschriftung stellt vorhandene indigene Nutzung und Herrschaft ausdrücklich dar.",
+					"Das Wort discovery wird als Perspektive der Expedition markiert.",
+					"Die Quellenbegrenzung der imperialen Überlieferung bleibt sichtbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Begriff, Quelle oder Stimme?",
+				"pieces": [
+					{
+						"id": "term",
+						"label": "Discovery / empty land",
+						"note": "Koloniale Begriffe tarnen Rechtsansprüche als Beschreibung."
+					},
+					{
+						"id": "source",
+						"label": "Purpose and origin",
+						"note": "Auftrag und Zeichenkontext begrenzen eine Karte."
+					},
+					{
+						"id": "voice",
+						"label": "Indigenous governance",
+						"note": "Lokale Aufzeichnungen zeigen Nutzung und Handlung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "voice",
+					"label": "Which fishing routes and councils appear?",
+					"explanation": "Lokale Aufzeichnungen zeigen Nutzung und Handlung."
+				},
+				{
+					"answer": "term",
+					"label": "Why is empty land dangerous?",
+					"explanation": "Koloniale Begriffe tarnen Rechtsansprüche als Beschreibung."
+				},
+				{
+					"answer": "source",
+					"label": "Who ordered the map?",
+					"explanation": "Auftrag und Zeichenkontext begrenzen eine Karte."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-commonwealth",
+		"stage": "postcolonial",
+		"title": "From empire to Commonwealth",
+		"skill": "Das Commonwealth als freiwilligen Verband souveräner Staaten historisch und kritisch einordnen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"commonwealth",
+			"govuk"
+		],
+		"paragraphs": [
+			"Das heutige Commonwealth ist eine freiwillige Zusammenarbeit souveräner Staaten mit Institutionen und gemeinsamen Erklärungen. Die meisten Mitglieder haben koloniale Beziehungen zu Großbritannien, einige jedoch nicht; gleiche Norm ist daher nicht gleich imperiale Identität.",
+			"Eine Bewertung fragt zugleich nach Möglichkeiten politischer und kultureller Zusammenarbeit und nach Erbschaft, Ungleichheit, Erinnerung und Souveränität. Freiwillige Mitgliedschaft beweist weder vollständige Gleichheit noch eine direkte Fortsetzung des Empire."
+		],
+		"material": "A student says the Commonwealth is a renamed empire. A diplomat answers that membership is voluntary and decisions involve sovereign governments. A historian adds that voluntariness does not erase colonial extraction or unequal memory. The three statements address different levels.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a defensible description of the modern Commonwealth?",
+			"answer": "A voluntary association of sovereign states shaped by imperial history.",
+			"wrong": [
+				"The official name of direct British rule today.",
+				"A uniform state with one government."
+			],
+			"explanation": "Es ist ein freiwilliger Verband unabhängiger Staaten mit kollektiver Geschichte."
+		},
+		"takeaway": "Organisation, Souveränität und koloniales Erbe trennen. Freiwilligkeit ist real; sie löscht historische Machtansprüche und Erinnerungskonflikte nicht.",
+		"practice": [
+			{
+				"prompt": "Commonwealth members are ___ states.",
+				"answers": [
+					"sovereign"
+				],
+				"feedback": "Mitgliedstaaten behalten ihre Souveränität."
+			},
+			{
+				"prompt": "Membership is ___ but its history is contested.",
+				"answers": [
+					"voluntary"
+				],
+				"feedback": "Freiwilligkeit endet den Streit um Erinnerung nicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Correct: The Commonwealth is the British Empire with a new name.",
+				"model": "The empire imposed colonial rule. The Commonwealth is a voluntary association of sovereign members. Yet its origins and many memory conflicts remain linked to empire.",
+				"criteria": [
+					"Das Commonwealth wird als freiwilliger Verband beschrieben.",
+					"Die Mitgliedstaaten werden als souverän statt als direkt regierte Kolonien eingeordnet.",
+					"Die Verbindung zum kolonialen Erbe bleibt trotz Freiwilligkeit kritisch sichtbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Plan a debate criterion for cooperation today.",
+				"model": "Ask whether policies include consent, equal representation and historical harm as well as economic cooperation.",
+				"criteria": [
+					"Die Debattenfrage ist offen und nicht bloß mit Ja oder Nein zu beantworten.",
+					"Das Kriterium umfasst Zustimmung und gleiche Repräsentation.",
+					"Historische Schäden werden neben wirtschaftlicher Zusammenarbeit geprüft."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Organisation, Souveränität oder Erbe?",
+				"pieces": [
+					{
+						"id": "organisation",
+						"label": "Voluntary association",
+						"note": "Der Verband beruht auf freiwilliger Mitgliedschaft."
+					},
+					{
+						"id": "sovereignty",
+						"label": "Sovereign states",
+						"note": "Mitglieder handeln als unabhängige Staaten."
+					},
+					{
+						"id": "legacy",
+						"label": "Colonial legacy",
+						"note": "Ursprung, Ungleichheit und Erinnerung bleiben bewertbar."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "organisation",
+					"label": "Shared programmes, not one government",
+					"explanation": "Der Verband beruht auf freiwilliger Mitgliedschaft."
+				},
+				{
+					"answer": "sovereignty",
+					"label": "Members decide independently.",
+					"explanation": "Mitglieder handeln als unabhängige Staaten."
+				},
+				{
+					"answer": "legacy",
+					"label": "Why can a voluntary association still be contested?",
+					"explanation": "Ursprung, Ungleichheit und Erinnerung bleiben bewertbar."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-canada-postcolonial",
+		"stage": "postcolonial",
+		"title": "Canada: reconciliation and voice",
+		"skill": "Kanadas postkoloniale Entwicklung mit Verträgen, indigenen Rechten, Erinnerung und Reconciliation darstellen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"canada"
+		],
+		"paragraphs": [
+			"Kanadas föderale Geschichte umfasst koloniale Siedlung und dauerhafte Beziehungen zu First Nations, Inuit und Métis. Gewalt und Zwang in Residential Schools prägen Gegenwartsdebatten und die politische Bedeutung von Wahrheit, Vertrag, Sprache und Land.",
+			"Reconciliation bedeutet mehr als Entschuldigung. Beteiligung, Rechte und überprüfbare Politikveränderung müssen gemeinsam betrachtet werden. Erfahrungen indigener Gemeinschaften sind nicht homogen und dürfen nicht auf eine einzige offizielle Zusammenfassung reduziert werden."
+		],
+		"material": "A survivor account records harm in a residential school. A treaty map shows claims that continue today. A council report asks how policy is changing. Together they cover memory, rights and action without presenting apology as completion.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which policy supports reconciliation concretely?",
+			"answer": "Connect historical truth with rights, participation and policy change.",
+			"wrong": [
+				"Use only one official summary.",
+				"Treat apology as the completed result."
+			],
+			"explanation": "Reconciliation verbindet Anerkennung, Rechte und Veränderung."
+		},
+		"takeaway": "Kanada postkolonial: First Nations, Inuit und Métis; Verträge und Residential Schools; truth + rights + participation; keine homogene Erfahrung behaupten.",
+		"practice": [
+			{
+				"prompt": "An apology is the beginning of ___.",
+				"answers": [
+					"reconciliation"
+				],
+				"feedback": "Reconciliation umfasst Wahrheit, Rechte, Beteiligung und Veränderung."
+			},
+			{
+				"prompt": "A treaty can protect indigenous ___.",
+				"answers": [
+					"rights"
+				],
+				"feedback": "Vertragsrechte verbinden Vergangenheit und heutige Politik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Use testimony, treaty and report in one explanation.",
+				"model": "Testimony records lived harm. The treaty carries a continuing legal claim. The policy report asks what changes now; all three address different dimensions.",
+				"criteria": [
+					"Zeitzeugnis, Vertrag und Politikbericht erhalten drei unterschiedliche Quellenfunktionen.",
+					"Truth, treaty rights und politische Beteiligung werden miteinander verbunden.",
+					"Keine einzelne Quelle wird als Ersatz für alle Erfahrungen indigener Gruppen behandelt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Define a criterion for meaningful reconciliation policy.",
+				"model": "It should include affected groups in decisions, name harms and treaty rights, publish responsibility and next steps, and allow independent criticism.",
+				"criteria": [
+					"Betroffene Gruppen haben im vorgeschlagenen Prozess reale Entscheidungsbeteiligung.",
+					"Das Kriterium prüft Vertragsrechte, benannte Schäden und Verantwortung.",
+					"Der Fortschritt enthält veröffentlichte, überprüfbare nächste Schritte statt bloßer Symbolik."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Erinnerung, Recht oder Beteiligung?",
+				"pieces": [
+					{
+						"id": "truth",
+						"label": "Truth and testimony",
+						"note": "Erinnerung macht historischen Schaden sichtbar."
+					},
+					{
+						"id": "rights",
+						"label": "Treaty rights",
+						"note": "Verträge verbinden Vergangenheit mit heutigen Rechtsfragen."
+					},
+					{
+						"id": "voice",
+						"label": "Participation",
+						"note": "Beteiligung prüft, ob Veränderung über Worte hinausgeht."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rights",
+					"label": "Which treaty claims continue?",
+					"explanation": "Verträge verbinden Vergangenheit mit heutigen Rechtsfragen."
+				},
+				{
+					"answer": "voice",
+					"label": "Who helps change the policy?",
+					"explanation": "Beteiligung prüft, ob Veränderung über Worte hinausgeht."
+				},
+				{
+					"answer": "truth",
+					"label": "What does survivor testimony record?",
+					"explanation": "Erinnerung macht historischen Schaden sichtbar."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-india-postcolonial",
+		"stage": "postcolonial",
+		"title": "India: independence and partition",
+		"skill": "Unabhängigkeit, Teilung, Gewalt, Flucht und widersprüchliche Freiheitsnarrative im postkolonialen Indien einordnen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"india",
+			"commonwealth"
+		],
+		"paragraphs": [
+			"Die Unabhängigkeit Indiens 1947 beendete britische Kolonialherrschaft, war aber mit Partition, massiver Gewalt, Flucht und territorialen Brüchen verbunden. Gewaltfreie Protestbewegungen existierten neben unterschiedlichen Vorstellungen von Staat und Zugehörigkeit.",
+			"Ein postkolonialer Blick trennt Anerkennung von Freiheitsbewegungen von einer vereinfachten Erfolgserzählung. Familiengeschichte, Grenze, Religion, Geschlecht und soziale Stellung prägen unterschiedliche Erfahrungen und dürfen nicht in einer Staatsrede verschwinden."
+		],
+		"material": "A timeline labels 1947 independence and partition. A map shows borders. An oral-history extract remembers a family journey. A speech celebrates sovereignty. Each source answers a different historical question.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why is 1947 more than independence?",
+			"answer": "Because partition, displacement and violence shaped freedom for millions.",
+			"wrong": [
+				"Because no political change happened.",
+				"Because only an economic date changed."
+			],
+			"explanation": "Unabhängigkeit und Teilung waren miteinander verbunden."
+		},
+		"takeaway": "1947 = Unabhängigkeit und Partition; Souveränität, Grenze, Flucht und Gewalt gemeinsam untersuchen. Staatsrede, Karte und Erinnerung ergänzen sich.",
+		"practice": [
+			{
+				"prompt": "Partition means a territory is ___.",
+				"answers": [
+					"divided"
+				],
+				"feedback": "Teilung schuf neue Grenzen."
+			},
+			{
+				"prompt": "Many families were forced to ___ during partition.",
+				"answers": [
+					"migrate"
+				],
+				"feedback": "Partition führte zu Flucht und Mass migration."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Place sovereignty, partition and displacement on a causal timeline.",
+				"model": "Sovereignty arrives as British rule ends. Partition redraws borders. Displacement follows as people cross or are excluded by new states.",
+				"criteria": [
+					"Souveränität, Partition und displacement stehen in plausibler historischer Reihenfolge.",
+					"Politischer Wandel und die Gewalt-/Fluchterfahrung werden voneinander unterschieden.",
+					"Der Text zeigt ihre Verbindung, ohne sie als dasselbe Ereignis zu behandeln."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare speech, map and oral history.",
+				"model": "The speech states official aims, the map visualises borders and the oral history conveys fear and movement. None alone represents the whole event.",
+				"criteria": [
+					"Regierungsrede, Karte und Oral History werden jeweils nach Aussagekraft und Grenze eingeordnet.",
+					"Die Synthese verbindet staatliche, räumliche und biografische Perspektive.",
+					"Die Deutung vermeidet eine einzige offizielle Erfolgs- oder Opfererzählung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Souveränität, Grenze oder Erfahrung?",
+				"pieces": [
+					{
+						"id": "state",
+						"label": "Sovereignty",
+						"note": "Unabhängigkeit bezeichnet politische Selbstherrschaft."
+					},
+					{
+						"id": "border",
+						"label": "Partition",
+						"note": "Die Teilung schuf neue Grenzen."
+					},
+					{
+						"id": "people",
+						"label": "Displacement",
+						"note": "Flucht und Gewalt prägten Familienerfahrungen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "people",
+					"label": "Why did families cross new borders?",
+					"explanation": "Flucht und Gewalt prägten Familienerfahrungen."
+				},
+				{
+					"answer": "state",
+					"label": "What began in 1947?",
+					"explanation": "Unabhängigkeit bezeichnet politische Selbstherrschaft."
+				},
+				{
+					"answer": "border",
+					"label": "What created two political spaces?",
+					"explanation": "Die Teilung schuf neue Grenzen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-south-africa",
+		"stage": "postcolonial",
+		"title": "South Africa: settler rule and resistance",
+		"skill": "Koloniale und apartheidbezogene Herrschaft, Widerstand, Demokratie und Erinnerung in Südafrika historisch verbinden.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"south-africa"
+		],
+		"paragraphs": [
+			"Südafrikas postkoloniale Geschichte lässt sich nicht auf 1994 reduzieren. Britische und niederländische Siedlung, Landnahme, Bergbau, rassistische Gesetze, Widerstand und institutionalisierte Apartheid bildeten eine lange Herrschaftsgeschichte.",
+			"Der demokratische Übergang war politischer Wandel, rechtliche Neuordnung und Erinnerung zugleich. Fortbestehende wirtschaftliche oder räumliche Ungleichheit schmälert den Bruch von 1994 nicht, zeigt aber, warum die Geschichte über den Wahlabend hinausweist."
+		],
+		"material": "A mine diagram links low wages, segregated labour and extracted wealth. A protest poster demands equal citizenship. A 1994 ballot marks rupture. A later housing map shows continuing spatial inequality; no event closes history.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is a balanced reading after 1994?",
+			"answer": "Political transformation was decisive while spatial and economic inequality still require analysis.",
+			"wrong": [
+				"All inequality ended on election day.",
+				"Colonial history became irrelevant."
+			],
+			"explanation": "Wandel und Nachwirkung werden zugleich beurteilt."
+		},
+		"takeaway": "Siedlung und Rassengesetze → Widerstand → Demokratie 1994 → wirtschaftliche und räumliche Nachwirkung. Wandel nicht als plötzliches Ende darstellen.",
+		"practice": [
+			{
+				"prompt": "Apartheid organized public life through racial ___.",
+				"answers": [
+					"segregation"
+				],
+				"feedback": "Apartheid institutionalisierte rassistische Trennung."
+			},
+			{
+				"prompt": "The 1994 election was a political ___.",
+				"answers": [
+					"rupture"
+				],
+				"feedback": "Die Wahl markierte einen Bruch mit politischer Exklusion."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Build a chain from mining to democratic transition.",
+				"model": "Mining produced divided labour. Apartheid extended segregation. Organised resistance and negotiation led to 1994, while economic patterns did not vanish.",
+				"criteria": [
+					"Bergbau und segregierte Arbeit werden als Ausgangspunkt kolonialer Herrschaft eingeordnet.",
+					"Widerstand und Verhandlung erscheinen als handelnde Kräfte bis 1994.",
+					"Wirtschaftliche oder räumliche Nachwirkungen werden vom politischen Bruch unterschieden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Interpret a housing map without turning it into a statistic.",
+				"model": "Ask who controls land and services and how older planning shapes access. The map reveals patterns, but it cannot prove every household experience.",
+				"criteria": [
+					"Zwei konkrete Fragen verbinden Land, Dienste oder Planung mit heutiger Ungleichheit.",
+					"Die Karte wird als Beleg eines Musters, nicht als Statistik aller Haushalte behandelt.",
+					"Die Aussagegrenze zwischen Struktur und individueller Erfahrung ist benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Herrschaft, Widerstand oder Nachwirkung?",
+				"pieces": [
+					{
+						"id": "rule",
+						"label": "Settler and racial rule",
+						"note": "Siedlung, Bergbau und Gesetze strukturierten Macht."
+					},
+					{
+						"id": "resistance",
+						"label": "Resistance and election",
+						"note": "Protest und Organisation schufen Wandel."
+					},
+					{
+						"id": "after",
+						"label": "Spatial afterlife",
+						"note": "Wohn- und Wirtschaftsstrukturen bleiben wirksam."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rule",
+					"label": "Mine, pass law and segregated city",
+					"explanation": "Siedlung, Bergbau und Gesetze strukturierten Macht."
+				},
+				{
+					"answer": "resistance",
+					"label": "Protest, negotiation, vote",
+					"explanation": "Protest und Organisation schufen Wandel."
+				},
+				{
+					"answer": "after",
+					"label": "Why is 1994 not the full story?",
+					"explanation": "Wohn- und Wirtschaftsstrukturen bleiben wirksam."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-black-lives-matter",
+		"stage": "postcolonial",
+		"title": "Black Lives Matter in 2020",
+		"skill": "Die Massenproteste des Jahres 2020 als soziale, historische und mediale Folge von Polizeigewalt, rassistischer Ungleichheit und transnationaler Solidarität einordnen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"bbc-blm"
+		],
+		"paragraphs": [
+			"Die Proteste 2020 verdichteten ältere Erfahrungen rassistischer Gewalt und Ungleichheit. Ein weltweit sichtbares Ereignis löste unterschiedliche lokale Mobilisierungen aus. Historische Analyse fragt nach Akteuren, Forderungen, Medien und nationalem Kontext.",
+			"Eine Bewegung ist nicht identisch mit einem Video, Hashtag oder Demonstrationstag. Lokale Forderungen, digitale Vernetzung und Gegenpositionen müssen belegt und unterschieden werden. Reichweite ist noch keine historische Vollständigkeit."
+		],
+		"material": "A report follows one route, a short video shows a speech, and a fact sheet names a group’s demands. A viral clip gives reach but no full context. Analysis starts by separating event, distribution and political claim.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is required for a responsible analysis of the protests?",
+			"answer": "Connect local context, evidence, demands and media distribution.",
+			"wrong": [
+				"Treat one viral clip as the whole movement.",
+				"Assume every protest had identical aims."
+			],
+			"explanation": "Lokale Kontexte, Forderungen und Medienformen müssen unterschieden werden."
+		},
+		"takeaway": "BLM 2020: Ereignis → lokale Geschichte → Forderungen → Vernetzung → mediale Darstellung. Clip oder Hashtag nicht mit Bewegung oder Gesamtargument gleichsetzen.",
+		"practice": [
+			{
+				"prompt": "A viral ___ increases visibility but not context.",
+				"answers": [
+					"clip"
+				],
+				"feedback": "Ein Clip verbreitet Sichtbarkeit, ersetzt aber keinen Beleg."
+			},
+			{
+				"prompt": "Local ___ may translate shared demands differently.",
+				"answers": [
+					"groups"
+				],
+				"feedback": "Lokale Gruppen setzen gemeinsame Themen unterschiedlich um."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make an event-demand-media source plan.",
+				"model": "Event: dated local report. Demand: verified organisational statement. Media: clip or hashtag with wide reach but reduced context. Each source needs a limit.",
+				"criteria": [
+					"Ereignisquelle, Forderungsquelle und Verbreitungsmedium sind klar getrennt.",
+					"Jede Quellenart erhält eine konkrete Begrenzung.",
+					"Ein Cross-Check verhindert, dass ein Clip oder Hashtag für die ganze Bewegung steht."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain how a global hashtag can show solidarity and erase difference.",
+				"model": "A hashtag lowers access barriers and makes transnational support visible. It can also compress different laws, histories and demands into one slogan.",
+				"criteria": [
+					"Der Hashtag wird als Medium transnationaler Solidarität erklärt.",
+					"Unterschiedliche Gesetze, Forderungen oder lokale Geschichten bleiben sichtbar.",
+					"Die Antwort zeigt, wie kurze virale Form Komplexität komprimieren und auslöschen kann."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Ereignis, Forderung oder Verbreitung?",
+				"pieces": [
+					{
+						"id": "event",
+						"label": "Local event",
+						"note": "Datum und lokaler Kontext bilden den Ausgang."
+					},
+					{
+						"id": "demand",
+						"label": "Political demand",
+						"note": "Organisationen formulieren konkrete politische Ziele."
+					},
+					{
+						"id": "media",
+						"label": "Hashtag and clip",
+						"note": "Digitale Medien erhöhen Reichweite und reduzieren Kontext."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "demand",
+					"label": "What does a verified statement ask for?",
+					"explanation": "Organisationen formulieren konkrete politische Ziele."
+				},
+				{
+					"answer": "media",
+					"label": "Why is the viral clip not the whole movement?",
+					"explanation": "Digitale Medien erhöhen Reichweite und reduzieren Kontext."
+				},
+				{
+					"answer": "event",
+					"label": "Which date and history frame the protest?",
+					"explanation": "Datum und lokaler Kontext bilden den Ausgang."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-postcolonial-hybridity",
+		"stage": "postcolonial",
+		"title": "Postcolonial perspectives and hybridity",
+		"skill": "Single Story, writing back, Diaspora und Cultural Hybridity als literarische und kulturelle Perspektivkonzepte vergleichen.",
+		"bindings": [
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"british-library",
+			"commonwealth"
+		],
+		"paragraphs": [
+			"Postkoloniale Literatur beantwortet koloniale Stereotype mit eigenen Sprachen, Erinnerungen und historischer Komplexität. Writing back beansprucht das Recht, dominante Texte und Bilder aus betroffenen Gesellschaften neu zu erzählen.",
+			"A single story reduziert eine Kultur auf Armut, Konflikt oder Exotik. Cultural hybridity und the Third Space beschreiben neue Identitäten im Austausch verschiedener Traditionen und Orte; Dynamik ersetzt starre us/them-Grenzen, ist aber weder Verlust noch perfekte Harmonie."
+		],
+		"material": "A colonial report shows a city only as poor and timeless. A later story adds school, work, family and humour. The Third Space names a changing interaction of inherited cultural patterns. A single repeated stereotype removes agency.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does Cultural Hybridity in the Third Space describe?",
+			"answer": "The emergence of mixed identities that challenge rigid us versus them divisions.",
+			"wrong": [
+				"Complete assimilation to one unchanged culture.",
+				"Refusal to use any tradition."
+			],
+			"explanation": "Hybridity bezeichnet dynamische Identitätsformen in kulturellen Zwischenräumen."
+		},
+		"takeaway": "Single story = stereotype Reduktion; writing back = Gegenperspektive und Agency; hybridity/Third Space = dynamische Vermischung jenseits starrer Binaritäten.",
+		"practice": [
+			{
+				"prompt": "A stereotype repeated as the only truth creates a single ___.",
+				"answers": [
+					"story"
+				],
+				"feedback": "Die Single Story nimmt Komplexität und Agency."
+			},
+			{
+				"prompt": "Cultural ___ creates new identities in the Third Space.",
+				"answers": [
+					"hybridity"
+				],
+				"feedback": "Hybridity bezeichnet dynamische Vermischung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Explain how a single colonial image is challenged by writing back.",
+				"model": "A colonial image may reduce a city to poverty. Writing back gives local speakers motives and history; the aim is complexity, not a perfect replacement stereotype.",
+				"criteria": [
+					"Die koloniale Single Story wird als stereotype Reduktion erkennbar.",
+					"Writing back gibt lokalen Sprecherinnen und Sprechern Agency, Motive und Geschichte.",
+					"Die neue Darstellung beansprucht Komplexität statt eines zweiten idealisierenden Stereotyps."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Apply hybridity to a migration character without fixing identity.",
+				"model": "The character speaks a family language at home and English publicly, while mixing food and music in a café. The Third Space is this changing interaction, not a permanent label.",
+				"criteria": [
+					"Hybridity wird als dynamischer Prozess und nicht als fixe Identität erklärt.",
+					"Mehrere Sprachen, Praktiken oder Zugehörigkeiten bleiben gleichzeitig möglich.",
+					"Die Figur wird nicht auf eine stabile us/them-Zweiteilung festgelegt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Single Story, writing back oder Third Space?",
+				"pieces": [
+					{
+						"id": "single",
+						"label": "Single story",
+						"note": "Eine stereotype Erzählung reduziert Komplexität."
+					},
+					{
+						"id": "back",
+						"label": "Writing back",
+						"note": "Postkoloniale Stimmen beanspruchen Perspektive und Geschichte neu."
+					},
+					{
+						"id": "space",
+						"label": "Third Space / hybridity",
+						"note": "Neue Identitäten entstehen in dynamischen Zwischenräumen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "space",
+					"label": "A mixed identity is not us or them.",
+					"explanation": "Neue Identitäten entstehen in dynamischen Zwischenräumen."
+				},
+				{
+					"answer": "single",
+					"label": "One image stands for a whole continent.",
+					"explanation": "Eine stereotype Erzählung reduziert Komplexität."
+				},
+				{
+					"answer": "back",
+					"label": "A local author retells a colonial history.",
+					"explanation": "Postkoloniale Stimmen beanspruchen Perspektive und Geschichte neu."
+				}
+			]
+		}
+	}
+]

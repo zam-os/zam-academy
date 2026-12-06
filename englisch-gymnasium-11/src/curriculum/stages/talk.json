@@ -1,0 +1,883 @@
+[
+	{
+		"id": "e11-world-city-listening",
+		"stage": "talk",
+		"title": "Listen in two layers",
+		"skill": "Einen anspruchsvollen Podcast über eine Weltstadt zuerst global, dann detailliert verstehen und die Hörabsicht des Sprechers erfassen.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"nyc"
+		],
+		"paragraphs": [
+			"Beim ersten Hören genügt eine Karte mit Thema, Sprecherhaltung und Wendepunkt. Beim zweiten Hören ergänzt du Namen, Zahlen und konkrete Beispiele. So konkurrieren Global- und Detailverstehen nicht miteinander.",
+			"Signalwörter wie the real issue is, however oder what matters most ordnen einen Podcast. Intonation und Pausen verraten, ob eine Sprecherin informiert, warnt oder überzeugen will, auch wenn die Haltung nicht ausdrücklich benannt wird."
+		],
+		"material": "In today’s city report we ask who can actually use a global city. New York is dense, connected and culturally mixed, but density alone does not create equal access. A fast subway can shorten a journey for one resident while a high rent makes the same neighbourhood impossible to enter for another. The real issue is not just how quickly a city moves, but who benefits from that movement. The speaker therefore calls for housing, transport and public space to be planned together.",
+		"materialLabel": "Originaler Podcast-Text zu Mobilität und sozialer Teilhabe in New York",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-US",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which information should be added in the second pass?",
+			"answer": "Names, numbers and specific examples.",
+			"wrong": [
+				"A complete transcript of every sentence.",
+				"Only the title of the report."
+			],
+			"explanation": "Der zweite Durchgang ergänzt nach dem Globalverständnis gezielt Details."
+		},
+		"takeaway": "Erster Durchgang: Thema, Haltung, Wendepunkt. Zweiter Durchgang: Namen, Zahlen, Beispiele. Markierungssignale und Intonation erschließen die Wirkungsabsicht.",
+		"practice": [
+			{
+				"prompt": "I note the ___ first: topic, stance and turning point.",
+				"answers": [
+					"gist"
+				],
+				"feedback": "Gist bezeichnet den globalen Kern eines Textes."
+			},
+			{
+				"prompt": "In the second pass I add names and ___.",
+				"answers": [
+					"examples"
+				],
+				"feedback": "Im zweiten Durchgang ergänzt du konkrete Beispiele und Detailinformationen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen or read twice without writing a full transcript. Write the gist, the speaker’s purpose and two details.",
+				"model": "Gist: New York’s speed and density do not guarantee equal access. Purpose: to argue that housing, transport and public space must be planned together. Details: subway speed and high rents affect residents differently.",
+				"criteria": [
+					"Der globale Kern ist in einem Satz erfasst.",
+					"Die Sprecherabsicht ist benannt.",
+					"Zwei konkrete Details sind ergänzt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Give a one-minute spoken mediation for a German partner. Select the gist, one contrast and the speaker’s warning; then note your keywords.",
+				"model": "The report says a global city is successful only when people can use it fairly. Fast transport may help one group, but high rent can exclude another. The warning is that planning transport without housing or public space increases inequality.",
+				"criteria": [
+					"Eine adressatengerechte Auswahl ist getroffen.",
+					"Ein Gegensatz wird hervorgehoben.",
+					"Die warnende Wirkungsabsicht wird vermittelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Globalverstehen, Detail oder Absicht?",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Topic and turn",
+						"note": "Thema, Haltung und Wendepunkt gehören zum ersten Hören."
+					},
+					{
+						"id": "detail",
+						"label": "Names and facts",
+						"note": "Namen, Zahlen und Beispiele ergänzt du im zweiten Durchgang."
+					},
+					{
+						"id": "purpose",
+						"label": "Speaker’s aim",
+						"note": "Signalwörter und Intonation zeigen, ob informiert, gewarnt oder überzeugt wird."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "purpose",
+					"label": "The real issue is not just …",
+					"explanation": "Das Signalisieren eines Kernproblems verweist auf eine warnende und argumentierende Absicht."
+				},
+				{
+					"answer": "gist",
+					"label": "Topic, stance, turning point",
+					"explanation": "Das sind die drei Bestandteile des Globalverstehens im ersten Durchgang."
+				},
+				{
+					"answer": "detail",
+					"label": "Subway, rent, public space",
+					"explanation": "Diese konkreten Beispiele werden im zweiten Durchgang ergänzt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-reading-facts",
+		"stage": "talk",
+		"title": "Read complex facts",
+		"skill": "Authentische Sachtexte strukturiert erschließen, Leseintention und Tempo wählen und explizite wie implizite Informationen erfassen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp",
+			"worldbank"
+		],
+		"paragraphs": [
+			"Bei einem langen Sachtext legst du vor dem Lesen die Frage fest. Für den schnellen Gesamtblick nutzt du skimming, für das gezielte Finden von Angaben scanning und für die genaue Argumentation close reading. Die Technik folgt der Leseintention, nicht der Länge allein.",
+			"Explizite Aussagen stehen im Text. Implizite Aussagen erschließt du aus Auswahl, Gegensatz oder Ton. Wörterbücher und Infografiken helfen nur, wenn du zuvor entschieden hast, welche Information du wirklich brauchst."
+		],
+		"material": "A development report describes a project that built new housing beside a rail line. The first paragraph lists construction costs and travel times. The final paragraph notes that local rent rose after the line opened. A reader who stops at the headline sees success; a close reader notices that faster travel came with a new risk of displacement. Both statements matter because development has more than one measure.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "When does close reading make sense?",
+			"answer": "When the argument and implicit consequences have to be examined.",
+			"wrong": [
+				"Only to find one isolated date.",
+				"Whenever the text is shorter than one page."
+			],
+			"explanation": "Close reading dient der genauen Erfassung von Argumentation, Ton und impliziten Informationen."
+		},
+		"takeaway": "Leseintention zuerst: skimming für das Große, scanning für Angaben, close reading für Argumentation und implizite Folgen. Wörterbuch und Infografik gezielt einsetzen.",
+		"practice": [
+			{
+				"prompt": "For the overall idea, use ___.",
+				"answers": [
+					"skimming"
+				],
+				"feedback": "Skimming erfasst rasch die Hauptgedanken."
+			},
+			{
+				"prompt": "For exact figures, use ___.",
+				"answers": [
+					"scanning"
+				],
+				"feedback": "Scanning sucht gezielt nach Zahlen, Namen und Einzelangaben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a three-step reading plan for the development report: reading aim, technique and evidence to collect.",
+				"model": "Aim: decide who benefits from the rail project. Techniques: skim the headline and topic sentences, scan for cost and travel-time figures, then closely read the final paragraph for rent effects. Evidence: cost, time and displacement.",
+				"criteria": [
+					"Die Leseintention ist formuliert.",
+					"Drei Lesetechniken sind passend ausgewählt.",
+					"Die benötigten Belege sind benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Explain why the report headline alone could mislead, and how an implicit information gap is filled with textual evidence.",
+				"model": "The headline celebrates faster travel, but it says nothing about rent. The final paragraph contrasts speed with displacement, so the likely effect is that some residents may lose access. A careful reader combines both passages instead of treating the headline as the whole argument.",
+				"criteria": [
+					"Headline und Gesamtargument werden unterschieden.",
+					"Eine implizite Folge ist textgestützt erschlossen.",
+					"Der Beleg wird präzise zugeordnet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Skimming, scanning oder close reading?",
+				"pieces": [
+					{
+						"id": "skim",
+						"label": "Skimming",
+						"note": "Skimming erfasst Struktur und Hauptidee."
+					},
+					{
+						"id": "scan",
+						"label": "Scanning",
+						"note": "Scanning sucht eine Zahl oder eine konkrete Angabe."
+					},
+					{
+						"id": "close",
+						"label": "Close reading",
+						"note": "Close reading untersucht Ton, Argumentation und implizite Folgen."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "scan",
+					"label": "Welche Reisezeit wird genannt?",
+					"explanation": "Eine konkrete Angabe wird durch scanning gefunden."
+				},
+				{
+					"answer": "skim",
+					"label": "Worum geht es insgesamt?",
+					"explanation": "Skimming erfasst die globale Aussage und Struktur."
+				},
+				{
+					"answer": "close",
+					"label": "Warum ist cheaper travel nicht automatisch fair?",
+					"explanation": "Für eine implizite Folge brauchst du close reading und Belege aus mehreren Absätzen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-multimodal-text",
+		"stage": "talk",
+		"title": "Read words, images and layout",
+		"skill": "Mehrfach kodierte Texte wie Cartoon, Graphic Novel und Infografik in Einzel- und Gesamtaussage erschließen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein multimodaler Text trägt Bedeutung gleichzeitig durch Sprache, Bild, Reihenfolge, Farbe und Layout. Du untersuchst deshalb erst die Teile und dann ihr Zusammenspiel. Eine Überschrift kann beruhigen, während ein Bild Gefahr zeigt: Der Widerspruch gehört zur Aussage.",
+			"Bei einem Cartoon prüfst du Sprechblasen, Mimik, Blickrichtung und Symbol. Bei einer Infografik fragst du nach Quelle, Maßstab und Auswahl. Die Gestaltung lenkt die Aufmerksamkeit und ist daher selbst ein Gegenstand der Analyse."
+		],
+		"material": "A fictional infographic is headed A city for everyone. Bright icons show parks, trains and new flats. A small grey panel at the bottom states that affordable homes make up only a limited part of the new buildings. The large optimistic images and the quiet qualification create two different impressions. The layout invites a first positive reading but asks for a second, critical one.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What belongs to the overall interpretation of an infographic?",
+			"answer": "The interaction of headline, data, image selection and layout.",
+			"wrong": [
+				"Only the largest number.",
+				"The decorative colours without the source."
+			],
+			"explanation": "Die Gesamtaussage entsteht aus der Verbindung aller Kodes, nicht aus einer isolierten Zahl."
+		},
+		"takeaway": "Einzelteile lesen, dann Gesamtaussage bilden: Wort, Bild, Layout, Reihenfolge, Quelle und Maßstab gehören zusammen. Widersprüche können die zentrale Botschaft tragen.",
+		"practice": [
+			{
+				"prompt": "A short bubble that reveals a thought is a ___.",
+				"answers": [
+					"speech bubble"
+				],
+				"feedback": "Sprech- und Gedankenblasen verbinden Figur und Aussage im Bild."
+			},
+			{
+				"prompt": "A chart must state its ___ to be credible.",
+				"answers": [
+					"source"
+				],
+				"feedback": "Die Quellenangabe ist Teil der Prüfung einer Infografik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Analyse the fictional infographic with three steps: first impression, hidden qualification, overall message.",
+				"model": "First impression: the bright icons and headline celebrate an inclusive city. Qualification: a small panel limits the claim about affordable homes. Overall message: success is real but incomplete, and design can hide a gap between promise and evidence.",
+				"criteria": [
+					"Erst- und Zweiteindruck sind getrennt.",
+					"Die kleine Einschränkung wird berücksichtigt.",
+					"Die Gesamtaussage erklärt das Zusammenspiel von Bild und Text."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Design a two-line plan for a balanced infographic on urban transport. Name two visual codes and explain how to prevent a misleading impression.",
+				"model": "Use a bar chart for journey times and a second panel for accessibility costs. Add a source line and comparable units. Give the two measures similar visual weight so speed cannot hide unequal access.",
+				"criteria": [
+					"Zwei Aussagekodes sind geplant.",
+					"Quelle und Vergleichbarkeit sichern die Aussage.",
+					"Die visuelle Gewichtung verhindert Übertreibung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Wort, Bild oder Layout?",
+				"pieces": [
+					{
+						"id": "word",
+						"label": "Words",
+						"note": "Überschrift und Zahlen formulieren die behauptete Aussage."
+					},
+					{
+						"id": "image",
+						"label": "Images",
+						"note": "Bilder lenken Aufmerksamkeit und erzeugen Stimmung."
+					},
+					{
+						"id": "layout",
+						"label": "Layout",
+						"note": "Größe, Position und Farbgewicht zeigen, was zuerst gesehen werden soll."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "word",
+					"label": "Was begrenzt die positive Aussage?",
+					"explanation": "Die Formulierung im kleinen Textfenster schränkt den Anspruch ein."
+				},
+				{
+					"answer": "layout",
+					"label": "Warum wirkt die Einschränkung unsichtbar?",
+					"explanation": "Eine kleine, graue Position unten im Layout erhält bewusst weniger Aufmerksamkeit."
+				},
+				{
+					"answer": "image",
+					"label": "Warum erscheint die Stadt positiv?",
+					"explanation": "Helle Icons und freundliche Motive erzeugen eine optimistische Stimmung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-debate-perspectives",
+		"stage": "talk",
+		"title": "Build a reasoned discussion",
+		"skill": "Gedanken, Hypothesen und Gefühle differenziert ausdrücken, andere Haltungen aufnehmen und Vor- und Nachteile im historischen oder sozialen Kontext erörtern.",
+		"bindings": [
+			"1.1",
+			"2"
+		],
+		"sourceIds": [
+			"lp",
+			"commonwealth"
+		],
+		"paragraphs": [
+			"Eine anspruchsvolle Diskussion trennt Behauptung, Begründung und Beleg. Du nennst zunächst das Kriterium, nach dem du urteilst, etwa fairness, long-term cost oder participation. Danach formulierst du eine abgewogene Hypothese und nimmst einen Einwand vorweg.",
+			"Antworten auf andere Positionen beginnen mit Zuhören: I understand your point about …, however …. Ein Perspektivwechsel prüft, ob dieselbe Wirkung von jemand anderem anders erlebt wird. So bleibt der Austausch argumentativ, ohne komplexe Probleme zu vereinfachen."
+		],
+		"material": "A says a monument to an imperial figure should remain because it is part of the city’s history. B says the history stays visible only if the display also explains who was harmed and whose voice was missing. C asks whether moving the statue to a museum improves or narrows the public debate. The strongest turn names a criterion and a foreseeable counterargument rather than declaring one side guilty.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which turn best deepens an argument?",
+			"answer": "It states a criterion, acknowledges the other view and supports the judgement with evidence.",
+			"wrong": [
+				"It repeats the same opinion louder.",
+				"It dismisses every historical context."
+			],
+			"explanation": "Begründete Erörterung verbindet Kriterium, Gegensicht, Evidenz und Urteil."
+		},
+		"takeaway": "Argument = Behauptung + Kriterium + Beleg. Gegensicht fair aufnehmen, Gegenargument vorwegnehmen, historisch-soziokulturell einordnen und erst dann entscheiden.",
+		"practice": [
+			{
+				"prompt": "___ I understand your point, the evidence has another consequence.",
+				"answers": [
+					"Although"
+				],
+				"feedback": "Although verbindet die Anerkennung einer Gegensicht mit einem Widerspruch."
+			},
+			{
+				"prompt": "A strong claim names a ___, evidence and a balanced judgement.",
+				"answers": [
+					"criterion"
+				],
+				"feedback": "Das Kriterium macht deutlich, nach welchem Maßstab beurteilt wird."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a four-turn discussion on whether a disputed monument should remain. Each turn must add one criterion or a counterargument.",
+				"model": "A: Under a historical criterion it should remain as evidence. B: Under a participation criterion it must gain a clear explanation of harm. C: A museum preserves the object but may reduce public debate. A: Therefore I support a labelled, contextual presentation in place, subject to regular public review.",
+				"criteria": [
+					"Ein Kriterium ist benannt.",
+					"Eine Gegensicht wird fair dargestellt.",
+					"Das Urteil verbindet die Gegenargumente."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Lead a short panel on volunteering. Prepare an opening question, one challenge to a speaker and a closing synthesis; note exact phrases.",
+				"model": "Opening: who benefits and who carries the work? Challenge: if access depends on unpaid time, is volunteering equally open to all? Synthesis: the panel values social contribution but wants fair access, support and clear limits to unpaid labour.",
+				"criteria": [
+					"Die Leitfrage benennt Beteiligung und Nutzen.",
+					"Die Nachfrage prüft eine Annahme.",
+					"Die Synthese führt statt bloß aufzuzählen."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kriterium, Gegensicht oder Urteil?",
+				"pieces": [
+					{
+						"id": "criterion",
+						"label": "Criterion",
+						"note": "Ein Kriterium erklärt den Maßstab der Bewertung."
+					},
+					{
+						"id": "counter",
+						"label": "Counterview",
+						"note": "Die Gegensicht wird fair und prüfbar aufgenommen."
+					},
+					{
+						"id": "judgement",
+						"label": "Judgement",
+						"note": "Das Urteil verbindet Kriterium und Belege."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "counter",
+					"label": "What if the object belongs in a museum?",
+					"explanation": "Die Frage formuliert eine konkrete Gegensicht, statt nur zu widersprechen."
+				},
+				{
+					"answer": "criterion",
+					"label": "Which standard are we using: history or participation?",
+					"explanation": "Das Kriterium macht die Bewertung transparent."
+				},
+				{
+					"answer": "judgement",
+					"label": "Keep it in place, but add context and review.",
+					"explanation": "Das Urteil setzt Kriterium, Beleg und Gegenargument zusammen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-ted-presentation",
+		"stage": "talk",
+		"title": "Present an argument clearly",
+		"skill": "Ein adressatengerechtes Kurzreferat oder eine TED-ähnliche Präsentation mit Leitfrage, Belegen, Medien und flexiblen Antworten auf Nachfragen gestalten.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Eine wirkungsvolle Präsentation beginnt mit einem klar begrenzten Problem und einer Leitfrage. Der Mittelteil enthält höchstens drei Begründungen, jede mit einem Beleg und einem passenden Medium. Der Schluss beantwortet die Leitfrage statt nur den Inhalt zu wiederholen.",
+			"Signposts geben Orientierung, aber eine Präsentation wird nicht vom Skript gelesen. Plane Schlüsselwörter, Betonung und zwei mögliche Nachfragen. Bei Unsicherheit sagst du, was du belegt weißt, was offene Forschung ist und wie du es nachrecherchierst."
+		],
+		"material": "My question is: can a global city grow without pushing people out? First, fast transport can widen access. Second, rent can erase that benefit. My final point is that public space and affordable housing work together. The map on the screen shows distance, not belonging. So the answer depends less on building more and more on who can remain. I will now take your questions.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What should follow each main point in a strong presentation?",
+			"answer": "A piece of evidence and a medium that makes it visible.",
+			"wrong": [
+				"A full paragraph read from the slide.",
+				"An unrelated anecdote."
+			],
+			"explanation": "Beleg und Medium unterstützen den Punkt, statt den Sprecher zu ersetzen."
+		},
+		"takeaway": "Leitfrage → drei begrenzte Punkte mit Belegen → Schlussantwort. Medien zeigen genau einen Sachverhalt. Frei sprechen, Signposts nutzen, Nachfragen vorbereiten.",
+		"practice": [
+			{
+				"prompt": "Use ___ to move to the next main point.",
+				"answers": [
+					"Moving on"
+				],
+				"feedback": "Moving on ist ein verständliches sprachliches Signal für den Übergang."
+			},
+			{
+				"prompt": "A closing answer should respond to the guiding ___.",
+				"answers": [
+					"question"
+				],
+				"feedback": "Der Schluss beantwortet die Leitfrage der Präsentation."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Plan a three-minute presentation on World Englishes. Include a guiding question, two points with evidence and a closing answer.",
+				"model": "Question: is one global standard English enough? Point one: international communication values intelligibility. Point two: World Englishes carries local history and identity. Closing answer: a clear common core matters, but variation is not failure.",
+				"criteria": [
+					"Die Leitfrage ist klar und begrenzbar.",
+					"Zwei Punkte haben Belege.",
+					"Der Schluss beantwortet die Frage."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Prepare two follow-up questions and answer notes. Explain how you would answer without inventing a fact.",
+				"model": "Question: should one accent be taught? Answer: teaching can prioritise intelligibility, not erase identity; evidence varies by classroom goal. Question: what if I do not know a statistic? Answer: I would name the source I need and avoid a number until I verify it.",
+				"criteria": [
+					"Zwei plausible Nachfragen sind vorbereitet.",
+					"Die Antworten bleiben belegbar.",
+					"Eine Wissenslücke wird transparent behandelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Leitfrage, Beleg oder Schluss?",
+				"pieces": [
+					{
+						"id": "question",
+						"label": "Guiding question",
+						"note": "Die Leitfrage begrenzt das Problem und steuert alle Punkte."
+					},
+					{
+						"id": "evidence",
+						"label": "Evidence and medium",
+						"note": "Ein Beleg und ein passendes Medium machen einen Punkt prüfbar."
+					},
+					{
+						"id": "close",
+						"label": "Closing answer",
+						"note": "Der Schluss beantwortet die Leitfrage ausdrücklich."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "close",
+					"label": "So the answer depends on who can remain.",
+					"explanation": "Der Schluss beantwortet die Leitfrage mit einem Werturteil."
+				},
+				{
+					"answer": "question",
+					"label": "Can a global city grow without pushing people out?",
+					"explanation": "Diese Frage begrenzt das Referat und verbindet Raum, Wirtschaft und Fairness."
+				},
+				{
+					"answer": "evidence",
+					"label": "A map, source and two data points",
+					"explanation": "Ein Medium trägt nur dann zur Argumentation bei, wenn es einen belegten Sachverhalt zeigt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-writing-digital",
+		"stage": "talk",
+		"title": "Revise a digital argument",
+		"skill": "Einen längeren argumentativen Text für Blog, Wiki oder Projektseite digital planen, kohärent verfassen, überarbeiten und adressatengerecht gestalten.",
+		"bindings": [
+			"1.1",
+			"5"
+		],
+		"sourceIds": [
+			"lp"
+		],
+		"paragraphs": [
+			"Ein guter argumentativer Text löst ein Problem nicht mit vielen Behauptungen, sondern mit einer These, einer begründeten Argumentfolge und möglichen Gegenargumenten. Jeder Absatz erfüllt eine Funktion: Kontext, These, Beleg, Einwand, Folgerung.",
+			"Digitale Überarbeitung funktioniert in Schleifen: zuerst Inhalt und Struktur, dann Absätze und Kohäsion, zuletzt Grammatik und Stil. Synchrone Zusammenarbeit klärt Entscheidungen; asynchrone Kommentare brauchen eindeutige Verweise auf Textstelle und Änderungsziel."
+		],
+		"material": "Draft: Cities need technology. Revised: Smart traffic systems may shorten some journeys, but a technology claim needs a test: whose journey gets faster, at what cost, and with which data? The revision adds a criterion, a counter-question and a paragraph purpose. It turns an opinion into an arguable thesis.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What should be revised first in a digital argument?",
+			"answer": "The logic, structure and evidence.",
+			"wrong": [
+				"A comma in the final sentence.",
+				"The colour of the page."
+			],
+			"explanation": "Inhalt und Struktur werden vor sprachlichen Details überarbeitet."
+		},
+		"takeaway": "Planen → These und Absatzfunktionen → schreiben → Struktur/Kohäsion prüfen → Stil und Sprache korrigieren. Digitale Kommentare müssen Textstelle, Problem und Änderungsziel nennen.",
+		"practice": [
+			{
+				"prompt": "A thesis states a debatable ___.",
+				"answers": [
+					"claim"
+				],
+				"feedback": "Eine These formuliert eine bestreitbare, begründete Behauptung."
+			},
+			{
+				"prompt": "Words such as moreover and however create ___.",
+				"answers": [
+					"cohesion"
+				],
+				"feedback": "Verknüpfungen machen logische Beziehungen und Kohäsion sichtbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Revise the sentence ‘Cities need technology’ into a thesis with a criterion and a counter-question.",
+				"model": "Smart traffic systems can improve access, but they should be judged by shorter journeys for different groups, transparent data use and affordable costs. The central question is who benefits and who is excluded.",
+				"criteria": [
+					"Die These ist differenziert statt pauschal.",
+					"Mindestens ein Kriterium ist genannt.",
+					"Eine prüfbare Gegenfrage erscheint."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a paragraph plan for a blog post on digital surveillance: purpose, claim, evidence needed, counterargument and revision priority.",
+				"model": "Purpose: explain a public policy choice. Claim: surveillance tools should have a clear purpose and independent oversight. Evidence needed: who processes data and for how long. Counterargument: public safety benefits. First revision: clarify the balance between safety and rights before polishing style.",
+				"criteria": [
+					"Absatzfunktionen sind verknüpft.",
+					"Ein Gegenargument ist vorbereitet.",
+					"Die Überarbeitungsreihenfolge beginnt mit Inhalt und Logik."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "These, Beleg oder Überarbeitung?",
+				"pieces": [
+					{
+						"id": "claim",
+						"label": "Claim",
+						"note": "Die These formuliert den bestreitbaren Kern."
+					},
+					{
+						"id": "evidence",
+						"label": "Evidence",
+						"note": "Belege machen die Behauptung prüfbar."
+					},
+					{
+						"id": "revision",
+						"label": "Revision loop",
+						"note": "Erst Struktur, dann Kohäsion, zuletzt Stil und Form."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "evidence",
+					"label": "Journey times and data retention periods",
+					"explanation": "Konkrete Evidenz prüft die Vorteile und Risiken."
+				},
+				{
+					"answer": "revision",
+					"label": "Who, why, which paragraph?",
+					"explanation": "Ein nützlicher digitaler Kommentar nennt Textstelle, Problem und Ziel."
+				},
+				{
+					"answer": "claim",
+					"label": "Can be judged by access, data and cost.",
+					"explanation": "Das sind Kriterien, die eine These beurteilbar machen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-formal-inquiry",
+		"stage": "talk",
+		"title": "Write a formal enquiry",
+		"skill": "Eine offizielle Anfrage für Studium oder Beruf mit Zweck, Hintergrund, höflicher Bitte und anschlussfähigem Abschluss verfassen.",
+		"bindings": [
+			"1.1"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Formelle Anfragen folgen einer klaren Konvention: Betreff, kurze Einordnung der eigenen Situation, präzise Frage, Hintergrund bei Bedarf und höflicher Abschluss mit Rückmeldung. Die Bitte darf direkt sein, soll aber nicht fordernd wirken.",
+			"Register zeigt sich in Satzbau und Wortwahl. I would be grateful if …, please could you confirm … und I look forward to your reply sind formell; abgekürzte Grüße und Gesprächssprache gehören nicht hinein. Name, Datum und Kontaktweg bleiben überprüfbar."
+		],
+		"material": "Subject: question about the online volunteering application. Dear Ms Patel, I am applying for the autumn programme and would be grateful if you could clarify whether the certificate is issued digitally. The advertised page lists weekly mentoring but does not state the final meeting requirement. Please could you confirm the number of sessions and the contact person? I look forward to your reply. Yours sincerely, Mara Klein.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence fits a formal enquiry?",
+			"answer": "I would be grateful if you could clarify the deadline.",
+			"wrong": [
+				"Hey, what is the deal with the deadline?",
+				"Tell me the deadline right now."
+			],
+			"explanation": "Die Bitte ist höflich, präzise und formell formuliert."
+		},
+		"takeaway": "Formell: Sachbezug → Kontext → präzise Frage → höfliche Bitte → Kontakt/Rückmeldung. Register mit would be grateful if, could you confirm und sincerely sichern.",
+		"practice": [
+			{
+				"prompt": "Please could you ___ the deadline?",
+				"answers": [
+					"confirm"
+				],
+				"feedback": "Confirm fragt höflich nach einer überprüfbaren Angabe."
+			},
+			{
+				"prompt": "I look ___ to your reply.",
+				"answers": [
+					"forward"
+				],
+				"feedback": "I look forward to your reply ist ein formeller Abschluss."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write a six-line formal enquiry to a course provider asking about dates, admission and costs.",
+				"model": "Subject: course dates and admission. Dear Admissions Team, I am interested in the spring course and would like to know whether I qualify with B2 English. Please could you confirm the dates, fees and required documents? I would be grateful for a reply by email. Yours faithfully, Alex Reed.",
+				"criteria": [
+					"Zweck und eigener Kontext stehen im ersten Abschnitt.",
+					"Zwei präzise Fragen werden gestellt.",
+					"Register und Abschluss sind formell."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "The provider gave incomplete information. Write a follow-up that refers to the earlier reply, identifies one missing point and requests a deadline without sounding demanding.",
+				"model": "Thank you for your reply. You confirmed the start date, but the email does not state the final application deadline. I would be grateful if you could confirm that date and any late-application rule. Kind regards, Alex Reed.",
+				"criteria": [
+					"Die frühere Antwort wird korrekt aufgegriffen.",
+					"Die fehlende Angabe ist genau benannt.",
+					"Die Nachfrage bleibt höflich und anschlussfähig."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Kontext, Anfrage oder Abschluss?",
+				"pieces": [
+					{
+						"id": "context",
+						"label": "Context",
+						"note": "Der Kontext erklärt knapp, wer fragt und warum."
+					},
+					{
+						"id": "request",
+						"label": "Precise request",
+						"note": "Die Bitte nennt genau die fehlende Information."
+					},
+					{
+						"id": "close",
+						"label": "Formal closing",
+						"note": "Abschluss und Grußformel passen zum Adressaten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "request",
+					"label": "Please could you confirm the number of sessions?",
+					"explanation": "Die Frage ist konkret, prüfbar und höflich formuliert."
+				},
+				{
+					"answer": "context",
+					"label": "I am applying for the autumn programme.",
+					"explanation": "Der Satz liefert den relevanten Sachbezug."
+				},
+				{
+					"answer": "close",
+					"label": "I look forward to your reply.",
+					"explanation": "Der Abschluss lädt eine Antwort ein und wahrt das Register."
+				}
+			]
+		}
+	},
+	{
+		"id": "e11-mediation",
+		"stage": "talk",
+		"title": "Mediate for a situation",
+		"skill": "Komplexere authentische Inhalte mündlich oder schriftlich zwischen Deutsch und Englisch auswählen, sinngemäß übertragen und kulturspezifische Begriffe transparent erklären.",
+		"bindings": [
+			"1.1",
+			"2",
+			"5"
+		],
+		"sourceIds": [
+			"lp",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Sprachmittlung beginnt mit Adressat, Zweck und Zeitbudget. Du übernimmst nicht alle Wörter, sondern die Informationen, die die Situation verlangt. Eine schriftliche Zusammenfassung darf reorganisiert werden, wenn dadurch Ursache und Folge klarer werden.",
+			"Kulturspezifische Begriffe erklärst du funktional. Eine Schultüte wird etwa zu a cone-shaped gift given to a child on the first school day. Kompensationsstrategien – Umschreibung, Beispiel, Oberbegriff – sind stärker als ein falsches einzelnes Wort."
+		],
+		"material": "Ein deutscher Onlinebeitrag beschreibt ein Vorhaben in New York: Ein verlassener Bahndamm wird als öffentlich zugänglicher Park genutzt, zugleich steigen in angrenzenden Vierteln die Mieten. Für einen englischen Freund sollen die Idee und ihr Interessenkonflikt verständlich werden. Für eine Kommunalbehörde wären dagegen Flächenzahl, Finanzierung und Beteiligungsrechte wichtiger.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "de",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is the correct mediation principle?",
+			"answer": "Select information for the addressee and reproduce the meaning.",
+			"wrong": [
+				"Translate every German sentence word for word.",
+				"Leave out every culture-specific detail."
+			],
+			"explanation": "Sprachmittlung ist adressaten- und situationsgebundene Sinnübertragung."
+		},
+		"takeaway": "Adressat + Zweck + Auswahl + sinngetreue Struktur. Kulturspezifisches umschreiben und Kompensationsstrategien nutzen. Eine andere Sprache, aber dieselbe sachliche Aussage.",
+		"practice": [
+			{
+				"prompt": "An explanation should match the ___ and purpose.",
+				"answers": [
+					"addressee"
+				],
+				"feedback": "Der Adressat bestimmt Auswahl und Register."
+			},
+			{
+				"prompt": "Use a short ___ when you do not know one exact word.",
+				"answers": [
+					"paraphrase"
+				],
+				"feedback": "Eine Umschreibung hält die Sinnübertragung verständlich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Mediate the German city article in four English sentences for a friend. Include the benefit and the conflict.",
+				"model": "New York reused an old railway line as a public park. This created a new green space and a popular attraction. But rents in nearby neighbourhoods rose, so the project also created tension. A friend would mainly need to know that an urban improvement can benefit visitors while making life harder for residents.",
+				"criteria": [
+					"Adressat und Ton sind passend.",
+					"Nutzen und Konflikt sind ausgewählt.",
+					"Der Sinn ist, ohne Wort-für-Wort-Übertragung, klar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Produce a German summary for a council: select land use, financing questions and participation as decision-relevant points. Explain one English term in German.",
+				"model": "Für die kommunale Entscheidung sind Flächennutzung, Finanzierung und Beteiligungsrechte wichtiger als touristische Eindrücke. Der Park schafft öffentlichen Raum, beeinflusst aber angrenzende Mietpreise. Gentrification bedeutet hier, dass Investitionen steigende Mieten und den Verdrängungsdruck erhöhen können. Als nächstes wären belastbare Kosten, Zugang und Mitbestimmung zu prüfen.",
+				"criteria": [
+					"Entscheidungsrelevante Punkte sind anders ausgewählt.",
+					"Ein Fachbegriff wird transparent erklärt.",
+					"Die Zusammenfassung bleibt sachlich und anschlussfähig."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Adressat, Auswahl oder Umschreibung?",
+				"pieces": [
+					{
+						"id": "addressee",
+						"label": "Addressee",
+						"note": "Adressat und Zweck entscheiden, was relevant ist."
+					},
+					{
+						"id": "selection",
+						"label": "Selection",
+						"note": "Informationen werden gewählt, nicht lückenlos übersetzt."
+					},
+					{
+						"id": "strategy",
+						"label": "Compensation",
+						"note": "Oberbegriffe, Beispiele und Umschreibungen halten den Sinn."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "addressee",
+					"label": "friend: benefit and conflict",
+					"explanation": "Für einen Freund genügen Sinn und persönlicher Zusammenhang."
+				},
+				{
+					"answer": "selection",
+					"label": "council: land, money and participation",
+					"explanation": "Für eine Behörde zählen andere, entscheidungsrelevante Informationen."
+				},
+				{
+					"answer": "strategy",
+					"label": "a gift cone for the first school day",
+					"explanation": "Die Umschreibung erklärt die kulturspezifische Funktion statt nur das deutsche Wort zu übernehmen."
+				}
+			]
+		}
+	}
+]
