@@ -57,4 +57,4 @@ npm run build
 npm run package:zip
 ```
 
-Der Entwicklungsserver läuft auf Port 5350 (`npm run dev`). Näheres: [docs/physik-fos-11-coverage.md](../docs/physik-fos-11-coverage.md).
+Der Entwicklungsserver läuft auf Port 5353 (`npm run dev`). Näheres: [docs/physik-fos-11-coverage.md](../docs/physik-fos-11-coverage.md).

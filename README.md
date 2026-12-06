@@ -264,7 +264,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
-# Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5350)
+# Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
 # Geographie 7 Realschule: cd geographie-realschule-7 (dev server on :5287)

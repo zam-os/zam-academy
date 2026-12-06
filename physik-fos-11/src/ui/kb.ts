@@ -182,7 +182,7 @@ export const figures: Partial<Record<ModelKind, (v: Values) => Figure>> = {
     ];
     const points: Point[] = rows.map((row) => [row.plotX, row.f]);
     return {
-      label: `Nachgebildete Messreihe zu F_Z = m · ω² · r: ${xLabel} auf der waagerechten Achse, Radialkraft in Newton auf der senkrechten Achse. Die Messpunkte liegen auf einer Geraden durch den Ursprung mit der Steigung ${fmt(slope, 3)}.`,
+      label: `Nachgebildete Messreihe zu F_Z = m · ω² · r: ${xLabel} auf der waagerechten Achse, Radialkraft in Newton auf der senkrechten Achse. Die Messpunkte liegen nahe an einer Geraden durch den Ursprung mit der Steigung ${fmt(slope, 3)}.`,
       height: 260,
       body:
         fr.axes +
@@ -367,7 +367,7 @@ export const bodies: Partial<Record<ModelKind, (v: Values) => string>> = {
         "Nachgebildete Messreihe: die Messung selbst gehört in den Unterricht",
       ) +
       note(
-        "Die Messwerte sind nachgebildet; gemessen wird im Unterricht. Variiert wird immer nur eine Größe, die anderen bleiben fest. Der Quotient in der letzten Spalte bleibt trotz der Streuung gleich: Das ist das Kennzeichen der direkten Proportionalität. Trage F über ω², F über r oder F über m auf, dann liegt jede Messreihe auf einer Geraden durch den Ursprung.",
+        "Die Messwerte sind nachgebildet; gemessen wird im Unterricht. Variiert wird immer nur eine Größe, die anderen bleiben fest. Der Quotient in der letzten Spalte bleibt trotz der Streuung nahezu gleich: Das ist das Kennzeichen der direkten Proportionalität. Trage F über ω², F über r oder F über m auf, dann liegt jede Messreihe nahe an einer Geraden durch den Ursprung.",
       )
     );
   },

@@ -57,7 +57,7 @@ Alle Links in `src/curriculum/sources.ts` wurden am 5.12.2026 mit `curl` abgeruf
 
 ## Bestandsabgleich der alten Karten
 
-Zu dieser Zelle gibt es keine Altkarten: In den 203 `de-by`-Schnappschüssen dieses Repositorys liegt keine Zelle der Fachoberschule. Das Paket hat deshalb kein `replaces-de-by.json`, kein `retired_items` und kein `scripts/validate-migration.mjs`; die Zelle deklariert keine `replaces`. Ob eine Nachbarzelle später zugeordnet werden soll, ist eine Frage für Thomas und steht in der Beschreibung des Pull Requests.
+Zu dieser Zelle gibt es keine Altkarten: In den 206 `de-by`-Schnappschussdateien dieses Repositorys (`*/tests/fixtures/de-by-*.json`) liegen 171 verschiedene Zellen; keine davon gehört zur Fachoberschule oder zur Berufsoberschule. Das Paket hat deshalb kein `replaces-de-by.json`, kein `retired_items` und kein `scripts/validate-migration.mjs`; die Zelle deklariert keine `replaces`. Ob eine Nachbarzelle später zugeordnet werden soll, ist eine Frage für Thomas und steht in der Beschreibung des Pull Requests.
 
 ## Nachweise
 
@@ -80,7 +80,8 @@ Die gebaute `dist/index.html` wurde mit Chrome im Headless-Modus geöffnet: Lern
 ## Offen
 
 - Kein Lehrer und keine Lehrerin hat die Inhalte geprüft.
-- Der Fachlehrplan ABU der Jahrgangsstufe 13 war nicht abrufbar (LehrplanPLUS zeigt dort nur die Startseite); geprüft ist deshalb nur ABU 12.
+- Die Schulart `fos` gibt es erst mit dem Trennungs-PR (Fachoberschule und Berufsoberschule als eigene Schularten). Bis er gemerged ist, sind am Repository-Stamm drei Tests rot (82 von 85), und das Paket erscheint nicht im Atlas.
+- Für den Vergleich mit den Nachbarjahrgängen fehlt der Fachlehrplan ABU 13: LehrplanPLUS zeigt dort nur die Startseite, verglichen ist deshalb ABU 12. Das Paket selbst folgt den beiden Plänen der Jahrgangsstufe 11 (T ab Schuljahr 2026/27, ABU 2017/18).
 - Das Paket folgt dem Fachlehrplan T, der ab Schuljahr 2026/27 gilt. Für einen Einsatz in einem Schuljahr davor wäre der Plan von 2017/18 zu prüfen.
 - Videos enthält das Paket nicht.
 - Die OpenStax-Quellen sind englisch; LEIFIphysik ist nicht verlinkbar (403 bei automatischen Abrufen).

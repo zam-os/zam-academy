@@ -560,7 +560,7 @@
           "Die Motorkraft muss die Hangabtriebskraft und die Reibungskraft gemeinsam überwinden.",
           "Vergleiche das Ergebnis mit F_G = m · g, um die Größenordnung zu beurteilen."
         ],
-        "model": "Die Gewichtskraft beträgt F_G = 1500 kg · 9,81 m/s² = 14,715 kN. Die Hangabtriebskraft ist F_par = 14,715 kN · sin(12°) = 3,06 kN, die Normalkraft F_N = 14,715 kN · cos(12°) = 14,39 kN. Damit ist die Reibungskraft F_R = 0,08 · 14,39 kN = 1,15 kN. Für die Bergauffahrt braucht der Wagen mindestens F_Ant,min = 3,06 kN + 1,15 kN = 4,21 kN. Das ist gut ein Drittel der Gewichtskraft, also weit weniger als die Schwerkraft, weil die Hangabtriebskraft nur der Anteil F_par der Gewichtskraft ist, der den Hang hinunter zieht.",
+        "model": "Die Gewichtskraft beträgt F_G = 1500 kg · 9,81 m/s² = 14,715 kN. Die Hangabtriebskraft ist F_par = 14,715 kN · sin(12°) = 3,06 kN, die Normalkraft F_N = 14,715 kN · cos(12°) = 14,39 kN. Damit ist die Reibungskraft F_R = 0,08 · 14,39 kN = 1,15 kN. Für die Bergauffahrt braucht der Wagen mindestens F_Ant,min = 3,06 kN + 1,15 kN = 4,21 kN. Das ist rund 29 % der Gewichtskraft, also weit weniger als die Schwerkraft, weil die Hangabtriebskraft nur der Anteil F_par der Gewichtskraft ist, der den Hang hinunter zieht.",
         "criteria": [
           "Es ergibt sich F_Ant,min = 4,21 kN.",
           "Der Vergleich mit der Gewichtskraft von 14,715 kN wird gezogen.",

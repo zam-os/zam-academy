@@ -531,7 +531,7 @@
             "Am höchsten Punkt muss v_top² ≥ g · r gelten",
             "Aus der Energieerhaltung folgt v_unten² = v_top² + 2 · g · 2r"
           ],
-          "model": "Am höchsten Punkt muss die Normalkraft die Gewichtskraft tragen: m · v_top² / r ≥ m · g, also v_top ≥ √(9,81 m/s² · 3 m) = 5,42 m/s. Der Höhenunterschied beträgt 2 · r = 6 m, also v_unten² = (5,42 m/s)² + 2 · 9,81 m/s² · 6 m = 147,15 m²/s². Daraus folgt v_unten,min = 12,13 m/s, das sind rund 43,7 km/h.",
+          "model": "Am höchsten Punkt muss die Normalkraft die Gewichtskraft tragen: m · v_top² / r ≥ m · g, also v_top ≥ √(9,81 m/s² · 3 m) = 5,42 m/s, und v_top² = 9,81 m/s² · 3 m = 29,43 m²/s². Der Höhenunterschied beträgt 2 · r = 6 m, also v_unten² = 29,43 m²/s² + 2 · 9,81 m/s² · 6 m = 147,15 m²/s². Daraus folgt v_unten,min = √(147,15 m²/s²) = 12,13 m/s, das sind rund 43,7 km/h.",
           "criteria": [
             "Bedingung v_top² ≥ g · r für den Kontakt genannt",
             "Energieerhaltung über den Höhenunterschied 2 · r angewendet",

@@ -23,9 +23,9 @@ export const params: Params = {
   ],
   curve: [
     p("v", "Geschwindigkeit", 20, 130, 10, "km/h"),
-    p("r", "Kurvenradius", 20, 200, 20, "m"),
+    p("r", "Kurvenradius", 20, 200, 10, "m"),
     p("mu", "Haftbeiwert", 0.1, 1, 0.1, ""),
-    p("m", "Fahrzeugmasse", 800, 2400, 200, "kg"),
+    p("m", "Fahrzeugmasse", 800, 3000, 200, "kg"),
   ],
   drehzahl: [
     p("n", "Drehzahl", 60, 1200, 60, "1/min"),

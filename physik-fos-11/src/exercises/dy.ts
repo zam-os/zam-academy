@@ -29,7 +29,7 @@ const aufzug = (rng: Rng, level: Level): ExerciseTask => {
       answer: fN,
       unit: "N",
       digits: 1,
-      solutionHtml: `F_N = m · (g + a) = ${m} kg · (9,81 m/s² ${a >= 0 ? "+" : "−"} ${fmt(Math.abs(a), 1)} m/s²) = ${m} · ${fmt(G_EARTH + a, 2)} = ${fmt(fN, 1)} N.<br>Die Waage zeigt damit ${fmt(fN, 1)} N / 9,81 m/s² = ${fmt(fN / G_EARTH, 1)} kg.`,
+      solutionHtml: `F_N = m · (g + a) = ${m} kg · (9,81 m/s² ${a >= 0 ? "+" : "−"} ${fmt(Math.abs(a), 1)} m/s²) = ${m} · ${fmt(G_EARTH + a, 2)} = ${fmt(fN, 1)} N.\nDie Waage zeigt damit ${fmt(fN, 1)} N / 9,81 m/s² = ${fmt(fN / G_EARTH, 1)} kg.`,
     };
   }
   const a = [-1.5, -1, -0.5, 0.5, 1, 1.5][rng.int(0, 5)];
@@ -40,7 +40,7 @@ const aufzug = (rng: Rng, level: Level): ExerciseTask => {
     answer: a,
     unit: "m/s²",
     digits: 1,
-    solutionHtml: `F_N / m = ${fmt(fN, 1)} N / ${m} kg = ${fmt(fN / m, 2)} m/s².<br>a = ${fmt(fN / m, 2)} m/s² − 9,81 m/s² = ${fmt(a, 1)} m/s².`,
+    solutionHtml: `F_N / m = ${fmt(fN, 1)} N / ${m} kg = ${fmt(fN / m, 2)} m/s².\na = ${fmt(fN / m, 2)} m/s² − 9,81 m/s² = ${fmt(a, 1)} m/s².`,
   };
 };
 
@@ -61,7 +61,7 @@ const kraefteplan = (rng: Rng, level: Level): ExerciseTask => {
       answer: fN,
       unit: "N",
       digits: 1,
-      solutionHtml: `F_G = m · g = ${m} kg · 9,81 m/s² = ${fmt(m * G_EARTH, 1)} N.<br>Der senkrechte Anteil der Zugkraft ist F_Z · sin(${alpha}°) = ${fZ} N · ${fmt(Math.sin(rad(alpha)), 3)} = ${fmt(fZ * Math.sin(rad(alpha)), 1)} N.<br>F_N = ${fmt(m * G_EARTH, 1)} N − ${fmt(fZ * Math.sin(rad(alpha)), 1)} N = ${fmt(fN, 1)} N.`,
+      solutionHtml: `F_G = m · g = ${m} kg · 9,81 m/s² = ${fmt(m * G_EARTH, 1)} N.\nDer senkrechte Anteil der Zugkraft ist F_Z · sin(${alpha}°) = ${fZ} N · ${fmt(Math.sin(rad(alpha)), 3)} = ${fmt(fZ * Math.sin(rad(alpha)), 1)} N.\nF_N = ${fmt(m * G_EARTH, 1)} N − ${fmt(fZ * Math.sin(rad(alpha)), 1)} N = ${fmt(fN, 1)} N.`,
     };
   }
   const a = rng.int(5, 35) / 10;
@@ -72,7 +72,7 @@ const kraefteplan = (rng: Rng, level: Level): ExerciseTask => {
     answer: fZ,
     unit: "N",
     digits: 1,
-    solutionHtml: `Der waagerechte Anteil der Zugkraft muss die resultierende Kraft ergeben: F_Z · cos(${alpha}°) = m · a = ${m} kg · ${fmt(a, 1)} m/s² = ${fmt(m * a, 1)} N.<br>F_Z = ${fmt(m * a, 1)} N / ${fmt(Math.cos(rad(alpha)), 3)} = ${fmt(fZ, 1)} N.`,
+    solutionHtml: `Der waagerechte Anteil der Zugkraft muss die resultierende Kraft ergeben: F_Z · cos(${alpha}°) = m · a = ${m} kg · ${fmt(a, 1)} m/s² = ${fmt(m * a, 1)} N.\nF_Z = ${fmt(m * a, 1)} N / ${fmt(Math.cos(rad(alpha)), 3)} = ${fmt(fZ, 1)} N.`,
   };
 };
 
@@ -88,7 +88,7 @@ const reibung = (rng: Rng, level: Level): ExerciseTask => {
       answer: fR,
       unit: "N",
       digits: 1,
-      solutionHtml: `F_N = m · g = ${m} kg · 9,81 m/s² = ${fmt(fN, 1)} N.<br>F_R = ${fmt(mu, 2)} · ${fmt(fN, 1)} N = ${fmt(fR, 1)} N.`,
+      solutionHtml: `F_N = m · g = ${m} kg · 9,81 m/s² = ${fmt(fN, 1)} N.\nF_R = ${fmt(mu, 2)} · ${fmt(fN, 1)} N = ${fmt(fR, 1)} N.`,
     };
   }
   const a = rng.int(5, 30) / 10;
@@ -101,7 +101,7 @@ const reibung = (rng: Rng, level: Level): ExerciseTask => {
     answer: aGerechnet,
     unit: "m/s²",
     digits: 2,
-    solutionHtml: `F_R = μ · m · g = ${fmt(mu, 2)} · ${m} kg · 9,81 m/s² = ${fmt(fR, 1)} N.<br>F_res = ${fmt(fZ, 1)} N − ${fmt(fR, 1)} N = ${fmt(fZ - fR, 1)} N.<br>a = ${fmt(fZ - fR, 1)} N / ${m} kg = ${fmt(aGerechnet, 2)} m/s².`,
+    solutionHtml: `F_R = μ · m · g = ${fmt(mu, 2)} · ${m} kg · 9,81 m/s² = ${fmt(fR, 1)} N.\nF_res = ${fmt(fZ, 1)} N − ${fmt(fR, 1)} N = ${fmt(fZ - fR, 1)} N.\na = ${fmt(fZ - fR, 1)} N / ${m} kg = ${fmt(aGerechnet, 2)} m/s².`,
   };
 };
 
@@ -116,7 +116,7 @@ const ebene = (rng: Rng, level: Level): ExerciseTask => {
       answer: fPar,
       unit: "kN",
       digits: 2,
-      solutionHtml: `F_par = m · g · sin(${alpha}°) = ${m} kg · 9,81 m/s² · ${fmt(Math.sin(rad(alpha)), 3)} = ${fmt(fPar, 3)} kN.<br>Der senkrechte Anteil der Gewichtskraft ist die Normalkraft: F_N = m · g · cos(${alpha}°) = ${fmt((m * G_EARTH * Math.cos(rad(alpha))) / 1000, 3)} kN.`,
+      solutionHtml: `F_par = m · g · sin(${alpha}°) = ${m} kg · 9,81 m/s² · ${fmt(Math.sin(rad(alpha)), 3)} = ${fmt(fPar, 3)} kN.\nDer senkrechte Anteil der Gewichtskraft ist die Normalkraft: F_N = m · g · cos(${alpha}°) = ${fmt((m * G_EARTH * Math.cos(rad(alpha))) / 1000, 3)} kN.`,
     };
   }
   const mu = rng.int(1, 8) / 20;
@@ -130,7 +130,7 @@ const ebene = (rng: Rng, level: Level): ExerciseTask => {
     answer: fMin,
     unit: "kN",
     digits: 2,
-    solutionHtml: `F_par = m · g · sin(${alpha}°) = ${fmt(fPar, 3)} kN.<br>F_N = m · g · cos(${alpha}°) = ${fmt(fN, 3)} kN, damit F_R = μ · F_N = ${fmt(mu, 2)} · ${fmt(fN, 3)} kN = ${fmt(fR, 3)} kN.<br>F_Ant,min = ${fmt(fPar, 3)} kN + ${fmt(fR, 3)} kN = ${fmt(fMin, 3)} kN.`,
+    solutionHtml: `F_par = m · g · sin(${alpha}°) = ${fmt(fPar, 3)} kN.\nF_N = m · g · cos(${alpha}°) = ${fmt(fN, 3)} kN, damit F_R = μ · F_N = ${fmt(mu, 2)} · ${fmt(fN, 3)} kN = ${fmt(fR, 3)} kN.\nF_Ant,min = ${fmt(fPar, 3)} kN + ${fmt(fR, 3)} kN = ${fmt(fMin, 3)} kN.`,
   };
 };
 
@@ -147,7 +147,7 @@ const stoss = (rng: Rng, level: Level): ExerciseTask => {
       answer: dp,
       unit: "N·s",
       digits: 2,
-      solutionHtml: `Δv = ${fmt(v2)} m/s − (${fmt(v1)} m/s) = ${dv} m/s.<br>Δp = m · Δv = ${fmt(m, 1)} kg · ${dv} m/s = ${fmt(dp, 2)} N·s.`,
+      solutionHtml: `Δv = ${fmt(v2)} m/s − (${fmt(v1)} m/s) = ${dv} m/s.\nΔp = m · Δv = ${fmt(m, 1)} kg · ${dv} m/s = ${fmt(dp, 2)} N·s.`,
     };
   }
   const m1 = rng.int(2, 15) / 10;
@@ -160,7 +160,7 @@ const stoss = (rng: Rng, level: Level): ExerciseTask => {
     answer: v2,
     unit: "m/s",
     digits: 2,
-    solutionHtml: `Der Impuls bleibt erhalten: m₁ · v₁ = m₂ · v₂.<br>v₂ = ${fmt(m1, 1)} kg · ${v1} m/s / ${fmt(m2, 1)} kg = ${fmt(v2, 2)} m/s.`,
+    solutionHtml: `Der Impuls bleibt erhalten: m₁ · v₁ = m₂ · v₂.\nv₂ = ${fmt(m1, 1)} kg · ${v1} m/s / ${fmt(m2, 1)} kg = ${fmt(v2, 2)} m/s.`,
   };
 };
 
@@ -177,7 +177,7 @@ const knautsch = (rng: Rng, level: Level): ExerciseTask => {
       answer: f / 1000,
       unit: "kN",
       digits: 1,
-      solutionHtml: `a = v² / (2 · s) = (${v} m/s)² / (2 · ${fmt(s, 2)} m) = ${fmt(v * v, 0)} / ${fmt(2 * s, 2)} = ${fmt(a, 1)} m/s².<br>F = m · a = ${m} kg · ${fmt(a, 1)} m/s² = ${fmt(f / 1000, 1)} kN.`,
+      solutionHtml: `a = v² / (2 · s) = (${v} m/s)² / (2 · ${fmt(s, 2)} m) = ${fmt(v * v, 0)} / ${fmt(2 * s, 2)} = ${fmt(a, 1)} m/s².\nF = m · a = ${m} kg · ${fmt(a, 1)} m/s² = ${fmt(f / 1000, 1)} kN.`,
     };
   }
   const m = rng.int(20, 80) * 10;
@@ -194,7 +194,7 @@ const knautsch = (rng: Rng, level: Level): ExerciseTask => {
     answer: vGerechnet * 3.6,
     unit: "km/h",
     digits: 1,
-    solutionHtml: `a = F / m = ${fmt(fK, 1)} kN / ${m} kg = ${fmt(fK, 1)} · 1000 N / ${m} kg = ${fmt((fK * 1000) / m, 1)} m/s².<br>v = √(2 · a · s) = √(2 · ${fmt((fK * 1000) / m, 1)} m/s² · ${fmt(s, 2)} m) = ${fmt(vGerechnet, 2)} m/s.<br>Mit 3,6 sind das ${fmt(vGerechnet * 3.6, 1)} km/h.`,
+    solutionHtml: `a = F / m = ${fmt(fK, 1)} kN / ${m} kg = ${fmt(fK, 1)} · 1000 N / ${m} kg = ${fmt((fK * 1000) / m, 1)} m/s².\nv = √(2 · a · s) = √(2 · ${fmt((fK * 1000) / m, 1)} m/s² · ${fmt(s, 2)} m) = ${fmt(vGerechnet, 2)} m/s.\nMit 3,6 sind das ${fmt(vGerechnet * 3.6, 1)} km/h.`,
   };
 };
 
