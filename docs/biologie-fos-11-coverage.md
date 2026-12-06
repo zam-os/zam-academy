@@ -57,7 +57,7 @@
 - Geprüft wurden sämtliche vorhandenen `de-by`-Fixtures im Repository (`git ls-files '*/tests/fixtures/de-by-*.json'`, 209 Dateien) sowie der Upstream-Bestand in `zam-os/zam` (`tests/fixtures/curriculum/` und `src/kernel/library/bundled-cells.ts`).
 - **Befund:** In ZAM existieren **keine `de-by`-Zellen für Fachoberschule / Biologie**. Sämtliche Biologie-`de-by`-Zellen gehören zur Realschule oder zum Gymnasium (`biologie-realschule-*` und `biologie-gymnasium-5`..`11` decken die Zellen für Realschule und Gymnasium 5–11 ab; die Gymnasium-12/13-Biologiezellen zu Molekulargenetik, Gentechnik, Evolutionsbiologie und Verhaltensbiologie sind im Upstream noch offen und nicht Bestandteil dieses Mappings).
 - Daher enthält `biologie-fos-11` weder eine `replaces-de-by.json` noch ein `validate-migration.mjs`; `cell.json` deklariert weder `replaces` noch `retired_items` (analog zu `physik-fos-11`).
-- **Offene Frage an Thomas im PR:** Bestätigung, dass `biologie-fos-11` eigenständig bleibt und auch keine thematisch angrenzende `de-by`-Gymnasiums-Zelle (insbesondere `B11 LB 2` vs. Gymnasium 13 Evolutionsbiologie, `B11 LB 6` vs. Gymnasium 12 Molekulargenetik sowie Cytologie/Immunologie) beanspruchen soll.
+- **Entscheidung von Thomas (2026-12-06):** „Genehmigung für die Eigenständigkeit erteilt.“ (erteilt im Chat zur PR-Freigabe) — `biologie-fos-11` bleibt eigenständig ohne Anspruch auf angrenzende `de-by`-Gymnasiums-Zellen (insbesondere `B11 LB 2` vs. Gymnasium 13 Evolutionsbiologie, `B11 LB 6` vs. Gymnasium 12 Molekulargenetik sowie Cytologie/Immunologie).
 
 ## Open items before version `1.0`
 
