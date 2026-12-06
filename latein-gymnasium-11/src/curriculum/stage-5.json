@@ -1,0 +1,445 @@
+[
+  {
+    "id": "l11-formen-besonderheiten",
+    "stage": "satz",
+    "title": "Lektüretypische Formen und Besonderheiten",
+    "skill": "Sprachliche Besonderheiten bei Sallust und Ovid (Archaismen, historischer Infinitiv, poetische Kurzformen) erkennen und grammatisch einordnen",
+    "bindings": [
+      "L11-39",
+      "L11-40",
+      "L11-43"
+    ],
+    "paragraphs": [
+      "Schulgrammatiken zeigen meist den einheitlichen Standard der klassischen Prosa Ciceros und Caesars. Sobald du jedoch echte Lektüretexte von Sallust oder Ovid aufschlägst, begegnen dir bewusste Abweichungen in Lautung, Formenbau und Satzstil.",
+      "Sallust verleiht seinem Geschichtswerk Altertümlichkeit durch ältere Vokale (-u- statt -i- in maxumus, optumus, accipiundis), Akkusative Plural auf -is statt -es (parentis) und rasche historische Infinitive im Hauptsatz (festinare, parare). Ovid wiederum nutzt im Hexameter aus metrischen und stilistischen Gründen Kurzformen auf -ere (dixere statt dixerunt), Synkopen (mutastis statt mutavistis) und griechische Deklinationsendungen (Creten, Orphea)."
+    ],
+    "material": "At Romani domi militiaeque intenti festinare, parare, alius alium hortari, hostibus obviam ire, libertatem, patriam parentisque armis tegere. Post, ubi pericula virtute propulerant, sociis atque amicis auxilia portabant magisque dandis quam accipiundis beneficiis amicitias parabant.",
+    "materialLabel": "Sallust, Bellum Catilinae 6,5 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Poetische Besonderheiten bei Ovid (Met. 1,2 f.; 1,7; 8,183 f.) · Original",
+      "language": "la",
+      "text": "di, coeptis (nam vos mutastis et illas)\nadspirate meis primaque ab origine mundi\n— Ovid, Met. 1,2–3\n\nquem dixere chaos: rudis indigestaque moles\n— Ovid, Met. 1,7\n\nDaedalus interea Creten longumque perosus\nexilium\n— Ovid, Met. 8,183–184"
+    },
+    "sourceIds": [
+      "sall",
+      "met1",
+      "met8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Ebenen der Lektüre-Besonderheiten",
+      "caption": "Abweichungen vom klassischen Schulstandard sicher ins Grammatiksystem einordnen.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Laut- & Schreibebene",
+          "badge": "-u- · -o- · -is",
+          "detail": "Sallusts Archaismen: accipiundis statt accipiendis, maxumus statt maximus, subvortit statt subvertit sowie Akk. Pl. -is bei i-Stämmen (parentis)."
+        },
+        {
+          "id": "part-2",
+          "label": "Formenlehre",
+          "badge": "-ere · Synkope · Griech.",
+          "detail": "Poetische und archaische Varianten: 3. Pl. Perfekt auf -ere (dixere), Silbenausfall im Perfekt (mutastis = mutavistis) und griechische Kasus (Creten)."
+        },
+        {
+          "id": "part-3",
+          "label": "Satzlehre",
+          "badge": "Historischer Infinitiv",
+          "detail": "Infinitive stehen bei Sallust als vollgültige Prädikate im Hauptsatz neben einem Nominativ (Romani … festinare, parare) und erzeugen Tempo."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche grammatische Funktion haben die Infinitive festinare, parare, hortari, ire und tegere in Sallust, Cat. 6,5?",
+      "answer": "Es sind historische Infinitive, die im Hauptsatz mit Nominativsubjekt (Romani) stehen und wie ein Tempus der Vergangenheit übersetzt werden.",
+      "wrong": [
+        "Sie hängen von einem stillschweigend ergänzten Verbum des Befehlens ab (AcI).",
+        "Es handelt sich um substantivierte Infinitive im Nominativ ohne zeitliche Handlung."
+      ],
+      "explanation": "Beim historischen Infinitiv reiht Sallust Prädikate ohne Personalendung aneinander, um atemlose Aktivität in der Erzählung abzubilden.",
+      "hint": "Suche im ersten Satz nach einem finiten Verb – und überprüfe, in welchem Kasus Romani steht."
+    },
+    "takeaway": "Ordne unbekannte Schreibungen (accipiundis, parentis), poetische Verbformen (dixere, mutastis) und historische Infinitive sauber in Laut-, Formen- und Satzlehre ein, statt sie für Druckfehler zu halten.",
+    "practice": [
+      {
+        "prompt": "Wie lautet das Gerundiv accipiundis aus Cat. 6,5 in der klassischen Schulschreibung (Dativ Plural maskulin/neutrum von accipere)?",
+        "answers": [
+          "accipiendis"
+        ],
+        "hint": "Sallust schreibt älteres -und- statt -end-.",
+        "feedback": "accipiundis ist die archaische Schreibweise für accipiendis."
+      },
+      {
+        "prompt": "Welche vollständige Verbform (2. Person Plural Perfekt Aktiv) steckt hinter Ovids verkürztem mutastis in Met. 1,2?",
+        "answers": [
+          "mutavistis"
+        ],
+        "hint": "Zwischen dem Stamm muta- und -stis ist die Silbe -vi- ausgefallen (Synkope).",
+        "feedback": "mutastis ist die synkopierte Form von mutavistis („ihr habt verwandelt“) – metrisch bequem für den Hexameter."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 6,5 und benenne mindestens drei sprachliche Besonderheiten nach Laut-, Formen- oder Satzlehre.",
+        "model": "Die Römer hingegen, daheim und im Feld aufmerksam, eilten herbei, trafen Vorbereitungen, ermunterten einander, traten den Feinden entgegen und schützten Freiheit, Vaterland und Eltern mit den Waffen. Danach, sobald sie die Gefahren durch Tapferkeit abgewehrt hatten, brachten sie Bundesgenossen und Freunden Hilfe und gewannen Freundschaften mehr durch Erweisen als durch Empfangen von Wohltaten. Befunde: 1. Satzlehre: Historische Infinitive (festinare, parare, hortari, ire, tegere) als Erzählprädikate; 2. Formenlehre: parentis als Akkusativ Plural eines i-Stamms statt parentes; 3. Laut-/Schreibebene: accipiundis als Archaismus für accipiendis.",
+        "criteria": [
+          "Historische Infinitive im ersten Satz als Vergangenheitstempus (Präteritum) übersetzt.",
+          "Gerundiv-Dativ/Ablativ magisque dandis quam accipiundis beneficiis präzise wiedergegeben.",
+          "Alle drei sprachlichen Ebenen korrekt klassifiziert."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erkläre an Met. 1,2 (mutastis), Met. 1,7 (dixere) und Met. 8,183 (Creten), warum ein Dichter wie Ovid solche Sonderformen gezielt einsetzt, und schlage in einer Systemgrammatik nach, unter welchem Oberbegriff sie jeweils stehen.",
+        "model": "Dichter müssen ihre Wörter in das strenge Quantitätenmuster des daktylischen Hexameters einpassen. mutastis (Synkope statt mutavistis) spart eine kurze/lange Silbenfolge, damit drei Längen mit einer Kürze sauber in den Versfuß passen; dixere (archaisch-poetische 3. Pl. Perfekt statt dixerunt) endet auf eine kurze, verschlussfähige oder elidierbare Silbe statt auf eine feste Länge; Creten (griechische a-Deklination statt Cretam) verleiht dem Mythos griechische Klangfarbe und bewahrt die griechische Endung. In der Grammatik stehen sie unter verkürzte Perfektstämme (Synkope), Nebenformen der Personalendung im Perfekt sowie griechische Deklination.",
+        "criteria": [
+          "Zusammenhang zwischen Versmaß (Hexameter) und Formenwahl begründet.",
+          "Alle drei Formen grammatisch exakt aufgeschlüsselt.",
+          "Passende Systemkategorien der Schulgrammatik benannt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Klassifiziere accipiundis (Cat. 6,5).",
+          "before": "dandis quam accipiundis beneficiis",
+          "after": "Grammatik-Kategorie",
+          "options": [
+            "Archaische Schreibweise für accipiendis",
+            "Griechischer Akkusativ Singular",
+            "Passiver Infinitiv Perfekt"
+          ],
+          "answer": "Archaische Schreibweise für accipiendis",
+          "explanation": "-und- statt -end- bei Verben auf -io/konsonantisch ist typisch für Sallust."
+        },
+        {
+          "label": "Ordne mutastis (Met. 1,2) im Verbsystem ein.",
+          "before": "nam vos mutastis et illas",
+          "after": "Statt mutavistis",
+          "options": [
+            "Historischer Infinitiv",
+            "Synkopierte Perfektform (-vi- ausgefallen)",
+            "Konjunktiv Plusquamperfekt"
+          ],
+          "answer": "Synkopierte Perfektform (-vi- ausgefallen)",
+          "explanation": "Bei v-Perfekten kann die Silbe -vi- oder -ve- ausfallen."
+        },
+        {
+          "label": "Bestimme Creten (Met. 8,183) nach Kasus und Herkunft.",
+          "before": "Daedalus interea Creten … perosus",
+          "after": "Kasus & Deklination",
+          "options": [
+            "Ablativ Singular auf -en",
+            "Griechischer Akkusativ Singular (wie Cretam)",
+            "Nominativ Plural Neutrum"
+          ],
+          "answer": "Griechischer Akkusativ Singular (wie Cretam)",
+          "explanation": "Griechische Eigennamen der a-Deklination bilden bei Dichtern oft den Akkusativ auf -en."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-satz-perioden",
+    "stage": "satz",
+    "title": "Satzperioden hierarchisch zerlegen",
+    "skill": "Komplexe lateinische Satzperioden durch Einrücktechnik, Satzartenbestimmung und Vorerschließung des Prädikatsgerüsts durchschauen",
+    "bindings": [
+      "L11-41",
+      "L11-43"
+    ],
+    "paragraphs": [
+      "Ciceros Senatsreden bauen oft weit gespannte Satzperioden, die über vier oder fünf Zeilen reichen und mehrere Nebensätze ineinander schachteln. Wer hier Wort für Wort von links nach rechts übersetzt, verliert schon nach der zweiten Konjunktion den roten Faden.",
+      "Sicheren Halt gibt die hierarchische Satzanalyse (Klammer- oder Einrückmodell): Markiere zuerst Konnektoren und Relativpronomina, bestimme jeweils das zugehörige finite Verb und trenne den übergeordneten Hauptsatz (Ebene 0) konsequent von abhängigen Nebensätzen (Ebene 1 und 2) sowie satzwertigen Infinitiv- oder Partizipgruppen."
+    ],
+    "material": "Serius omnino, patres conscripti, quam tempus rei publicae postulabat, aliquando tamen convocati sumus, quod flagitabam equidem cotidie, quippe cum bellum nefarium contra aras et focos, contra vitam fortunasque nostras ab homine profligato ac perdito non comparari, sed geri iam viderem.",
+    "materialLabel": "Cicero, Philippica 3,1 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Vorangestellter Nebensatz + Einschub (Cicero, Philippica 1,1) · Original",
+      "language": "la",
+      "text": "Antequam de republica, patres conscripti, dicam ea, quae dicenda hoc tempore arbitror, exponam vobis breviter consilium et profectionis et reversionis meae."
+    },
+    "sourceIds": [
+      "phil3",
+      "phil1",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Einrückanalyse von Cicero, Philippica 3,1",
+      "caption": "Hierarchie aus Hauptsatz, eingeschobenem Vergleich, angeschlossenem Relativsatz und Kausalsatz mit AcI.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Ebene 0 · Hauptsatz",
+          "badge": "convocati sumus",
+          "detail": "Der Rahmen umschließt den Anfang (Serius omnino, patres conscripti …) und die Fortsetzung nach dem Vergleich (… aliquando tamen convocati sumus).",
+          "latin": "Serius omnino … aliquando tamen convocati sumus"
+        },
+        {
+          "id": "part-2",
+          "label": "Ebene 1 · Nebensätze",
+          "badge": "quam … · quod …",
+          "detail": "In den Hauptsatz greift quam postulabat (Vergleich) ein; dahinter folgt quod flagitabam (weiterführender Relativsatz) und quippe cum viderem (Kausalsatz).",
+          "latin": "quam tempus … postulabat · quod flagitabam · quippe cum … viderem"
+        },
+        {
+          "id": "part-3",
+          "label": "Ebene 2 · AcI im Cum-Satz",
+          "badge": "bellum … geri",
+          "detail": "Von viderem hängt ein zweigliedriger AcI Passiv ab: Subjekt bellum nefarium, Prädikatsinfinitive non comparari, sed geri iam.",
+          "latin": "bellum nefarium … ab homine profligato non comparari, sed geri iam"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Zu welcher Satzebene gehört die Wortgruppe bellum nefarium … non comparari, sed geri iam in Phil. 3,1?",
+      "answer": "Es ist ein AcI Passiv auf Ebene 2, abhängig vom finiten Verb viderem des quippe-cum-Kausalsatzes.",
+      "wrong": [
+        "Sie bildet das Hauptprädikat des gesamten Satzes auf Ebene 0.",
+        "Sie hängt direkt als Objekt von postulabat ab."
+      ],
+      "explanation": "Die Infinitive comparari und geri brauchen ein finites Wahrnehmungsverb über sich: viderem am Ende des quippe-cum-Satzes.",
+      "hint": "Schau auf das letzte Wort der Periode (viderem) und prüfe den Kasus von bellum nefarium."
+    },
+    "takeaway": "Zerlege lange Perioden von den Konnektoren und Verben her in Ebenen (Hauptsatz → Nebensatz 1 → Nebensatz 2/AcI), bevor du übersetzt.",
+    "practice": [
+      {
+        "prompt": "Welches zweigliedrige finite Prädikat beendet den Hauptsatz von Phil. 3,1 (2 Wörter)?",
+        "answers": [
+          "convocati sumus"
+        ],
+        "hint": "Es steht unmittelbar nach aliquando tamen.",
+        "feedback": "convocati sumus („wir sind zusammengerufen worden“) schließt den unterbrochenen Hauptsatz nach Serius omnino ab."
+      },
+      {
+        "prompt": "Welches Verb im verwandten Satz Phil. 1,1 bildet den Hauptsatzkern zu Antequam … dicam?",
+        "answers": [
+          "exponam",
+          "exponam vobis"
+        ],
+        "hint": "Suche hinter dem Relativsatz quae dicenda hoc tempore arbitror.",
+        "feedback": "exponam („ich will darlegen“) ist das Hauptsatzprädikat nach dem vorangestellten Temporalsatz und dem eingeschobenen Relativsatz."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Erstelle eine Einrückskizze (Ebene 0 bis 2) für Cicero, Phil. 3,1 und formuliere eine flüssige deutsche Übersetzung.",
+        "model": "Ebene 0 (HS): Serius omnino, patres conscripti, … aliquando tamen convocati sumus.\n→ Ebene 1a (Komparativsatz zu serius): quam tempus rei publicae postulabat,\n→ Ebene 1b (Relativsatz): quod flagitabam equidem cotidie,\n→ Ebene 1c (Kausalsatz): quippe cum … viderem,\n→→ Ebene 2 (AcI): bellum nefarium contra aras et focos … ab homine profligato ac perdito non comparari, sed geri iam.\nÜbersetzung: Zwar sind wir, ihr Senatoren, durchaus später, als es die Lage des Staates erforderte, aber nun endlich doch zusammengerufen worden, was ich freilich täglich gefordert habe, da ich ja sah, dass ein frevelhafter Krieg gegen Haus und Herd, gegen unser Leben und Vermögen von einem völlig verkommenen und verdorbenen Menschen nicht erst vorbereitet, sondern bereits geführt wird.",
+        "criteria": [
+          "Satzebenen (HS, Vergleich, Relativsatz, Kausalsatz, AcI) logisch voneinander abgesetzt.",
+          "Unterbrochener Hauptsatz (Serius … convocati sumus) richtig zusammengefügt.",
+          "AcI Passiv (non comparari, sed geri iam) mit Agens (ab homine) korrekt übertragen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Analysiere die Satzperiode des verwandten Textes Phil. 1,1 (Antequam … reversionis meae): Wie verändert sich die deutsche Wortstellung gegenüber dem Lateinischen, wenn ein Relativsatz in einen vorangestellten Nebensatz eingeschoben ist?",
+        "model": "Im Lateinischen beginnt die Periode mit antequam, wartet mit dicam hinter dem Vokativ und schiebt direkt an ea einen Relativsatz (quae … arbitror) an; erst danach folgt der Hauptsatz exponam. Im Deutschen wird dicam im antequam-Satz an das Ende der Konjunktionalklammer gezogen („Bevor ich …, versammelte Väter, über den Staat das sage, was …“) – oder man zieht den Relativsatz hinter das endgestellte Verb („das sage, was nach meiner Einschätzung in dieser Zeit gesagt werden muss“). Im Hauptsatz steht exponam dann an zweiter Satzgliedposition direkt nach dem ganzen antequam-Gefüge („will ich euch kurz darlegen …“).",
+        "criteria": [
+          "Struktur der drei Ebenen in Phil. 1,1 (exponam – dicam – arbitror) exakt beschrieben.",
+          "Unterschied zwischen lateinischer Endstellung/Einschub und deutscher Verbzweit-/Nebensatzklammer erklärt.",
+          "Stimmige deutsche Übersetzung geliefert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme den Bezug von quam … postulabat.",
+          "before": "Serius omnino, patres conscripti, quam …",
+          "after": "Bezugswort",
+          "options": [
+            "Komparativ serius („später, als …“)",
+            "Relativsatz zu patres conscripti",
+            "Hauptsatzprädikat"
+          ],
+          "answer": "Komparativ serius („später, als …“)",
+          "explanation": "Der Komparativ des Adverbs serius („später“) fordert das vergleichende quam."
+        },
+        {
+          "label": "Ordne quippe cum … viderem nach dem Sinn.",
+          "before": "Phil. 3,1 · Schluss der Periode",
+          "after": "Sinnrichtung",
+          "options": [
+            "zeitlich („sobald ich sah“)",
+            "begründend („da ich ja sah“)",
+            "einräumend („obwohl ich sah“)"
+          ],
+          "answer": "begründend („da ich ja sah“)",
+          "explanation": "quippe cum + Konjunktiv leitet immer eine nachdrückliche Begründung ein („weil ja“)."
+        },
+        {
+          "label": "Verknüpfe den AcI mit dem rechten Verb.",
+          "before": "bellum … non comparari, sed geri iam",
+          "after": "Regierendes Verb",
+          "options": [
+            "flagitabam",
+            "postulabat",
+            "viderem"
+          ],
+          "answer": "viderem",
+          "explanation": "Als Verb der Wahrnehmung (Kopfverb) regiert viderem den passiven AcI."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-satz-sprachvergleich",
+    "stage": "satz",
+    "title": "Sprachvergleich: Latein und Deutsch",
+    "skill": "Kontrastive Unterschiede zwischen Latein und Deutsch (relativer Satzanschluss, Kompaktpartizipien, Verschränkung, AcI-Tempus) erkennen und begründen",
+    "bindings": [
+      "L11-42"
+    ],
+    "paragraphs": [
+      "Gutes Übersetzen bedeutet nicht, Wortarten eins zu eins zu kopieren. Das Lateinische verdichtet Gedanken in Satzanfängen mit relativem Anschluss (Qui nisi …), in Partizipialkonstruktionen (innixus, scelere liberata) und in kühnen Sperrungen (rem publicam … nullam), wo das Deutsche eine eigene syntaktische Ordnung verlangt.",
+      "Typische Sollbruchstellen im Sprachvergleich sind: 1. Der relative Satzanschluss wird im Deutschen meist zu einem Demonstrativ- oder Personalpronomen („Wenn dieser nicht …“); 2. lateinische Infinitive der Nachzeitigkeit im Irrealis (interituram fuisse) werden zu einem deutschen Konjunktiv Plusquamperfekt; 3. Partizipia coniuncta und Ablativi absoluti löst du in klare deutsche Nebensätze oder Präpositionalausdrücke auf."
+    ],
+    "material": "Qui nisi in hac re publica natus esset, rem publicam scelere Antoni nullam haberemus. Sic enim perspicio, sic iudico, nisi unus adulescens illius furentis impetus crudelissimosque conatus cohibuisset, rem publicam funditus interituram fuisse.",
+    "materialLabel": "Cicero, Philippica 3,5 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Kontrast-Beispiele: Nominale Reihung (Phil. 3,8) und Partizip (Met. 8,217–219) · Original",
+      "language": "la",
+      "text": "Virtute enim admirabili Caesaris constantiaque militum veteranorum legionumque earum, quae optimo iudicio auctoritatem vestram, libertatem populi Romani, virtutem Caesaris secutae sunt, a cervicibus nostris est depulsus Antonius.\n— Cicero, Phil. 3,8\n\nhos aliquis tremula dum captat harundine pisces,\naut pastor baculo stivave innixus arator\nvidit et obstipuit\n— Ovid, Met. 8,217–219"
+    },
+    "sourceIds": [
+      "phil3",
+      "met8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "syntax",
+      "title": "Drei Kontrastfelder in Philippica 3,5 und 3,8",
+      "caption": "Typische lateinische Strukturen und ihre deutsche Umformung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Relativer Anschluss + Verschränkung",
+          "badge": "Qui nisi …",
+          "detail": "Qui nisi wird im Deutschen aufgelöst („Und wenn dieser nicht …“), weil kein deutscher Relativsatz einen selbstständigen Hauptsatz einleitet.",
+          "latin": "Qui nisi in hac re publica natus esset"
+        },
+        {
+          "id": "part-2",
+          "label": "AcI im Irrealis",
+          "badge": "interituram fuisse",
+          "detail": "Die Nachzeitigkeit (-turam) + Perfektinfinitiv (fuisse) im irrealen AcI entspricht im Deutschen dem Konjunktiv II Vergangenheit („wäre zugrunde gegangen“).",
+          "latin": "rem publicam funditus interituram fuisse"
+        },
+        {
+          "id": "part-3",
+          "label": "Partizip & Satzklammer",
+          "badge": "innixus · nullam",
+          "detail": "Latein trennt zusammengehörige Wörter weit (rem publicam … nullam) und ballt Informationen im Partizip (baculo … innixus → „auf den Stab gestützt / der sich stützte“).",
+          "latin": "pastor baculo stivave innixus arator"
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Warum darf Qui nisi … in Phil. 3,5 im Deutschen nicht wörtlich mit „Welcher wenn nicht …“ begonnen werden?",
+      "answer": "Das Lateinische verbindet Hauptsätze häufig durch einen relativen Satzanschluss, während das Deutsche dafür ein Demonstrativpronomen („Und wenn dieser / er nicht …“) verlangt.",
+      "wrong": [
+        "Weil nisi im Lateinischen immer einen Fragesatz einleitet.",
+        "Weil natus esset als passiver Imperativ übersetzt werden muss."
+      ],
+      "explanation": "Ein relativer Satzanschluss steht nach starkem Satzzeichen und ersetzt Pronomen + Konjunktion (et is / is enim).",
+      "hint": "Prüfe, welches Zeichen vor Qui steht (Punkt) und wo das übergeordnete Verb haberemus liegt."
+    },
+    "takeaway": "Gutes Deutsch entsteht erst, wenn du lateinische Konstruktionen (relativer Anschluss, Kompaktpartizip, Sperrung, irrealer AcI) bewusst nach den Regeln der Zielsprache umformst.",
+    "practice": [
+      {
+        "prompt": "Welcher deutsche Ausdruck gibt die gesperrte Prädikatsaussage rem publicam … nullam haberemus idiomatisch wieder? (Schlagwort oder kurzer Satzteil)",
+        "answers": [
+          "keinen Staat mehr",
+          "wir hätten keinen Staat",
+          "hätten wir keinen Staat mehr",
+          "keinen Staat"
+        ],
+        "hint": "nullam gehört zu rem publicam als prädikative Verneinung („wir hätten ihn als keinen“).",
+        "feedback": "Im Lateinischen verstärkt die End-/Voranstellung nullam die Aussage: „so hätten wir überhaupt keinen Staat mehr“."
+      },
+      {
+        "prompt": "Welches Partizip in der Ovid-Stelle Met. 8,218 gehört gleichzeitig zu pastor und arator und beschreibt ihr Stehen auf Stab oder Pflugsterz?",
+        "answers": [
+          "innixus"
+        ],
+        "hint": "Es steht zwischen baculo stivave und arator.",
+        "feedback": "innixus (zu inniti, „sich stützen auf“ + Dat./Abl.) lässt sich im Deutschen schön mit einem Relativsatz („der sich … stützt“) auflösen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cicero, Phil. 3,5 (Qui nisi … interituram fuisse) und erkläre zwei sprachliche Unterschiede zwischen Latein und Deutsch an konkreten Stellen dieses Textes.",
+        "model": "Wenn dieser (C. Caesar) nämlich nicht in unserem Gemeinwesen geboren worden wäre, hätten wir durch das Verbrechen des Antonius überhaupt keinen Staat mehr. So nämlich erkenne ich deutlich, so urteile ich: Wenn nicht ein einziger junger Mann die Angriffe jenes Rasenden und seine äußerst grausamen Pläne eingedämmt hätte, wäre der Staat von Grund auf zugrunde gegangen. Unterschiede: 1. Der relative Satzanschluss Qui nisi wird deutsch mit „Wenn dieser nicht“ statt „Welcher wenn nicht“ wiedergegeben. 2. Der irreale AcI auf -turam fuisse entspricht im Deutschen dem Konjunktiv Plusquamperfekt („wäre zugrunde gegangen“), weil das Deutsche keinen Infinitiv Futur II für Irreales besitzt.",
+        "criteria": [
+          "Relativer Satzanschluss und gemischter Irrealis (natus esset → haberemus) sauber übertragen.",
+          "Irrealer AcI (interituram fuisse) korrekt im Konjunktiv II Vergangenheit wiedergegeben.",
+          "Zwei echte Kontrastphänomene präzise am Lateintext belegt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche Ciceros nominale Reihung in Phil. 3,8 (Virtute enim admirabili …) mit deutscher Syntax: Warum muss man die abstrakten Ablative im Deutschen oft aktivisch oder präpositional entfalten, und wie übersetzt du den ganzen Satz?",
+        "model": "Im Lateinischen zieht Cicero in einem einzigen Ablativ-Block sechs abstrakte oder personenbezogene Nomen zusammen (virtute Caesaris constantiaque militum … legionumque). Im Deutschen wirkt eine ebenso lange „Durch-die-bewundernswerte-Tapferkeit“-Kette schnell schwerfällig; idiomatisch baut man sie übersichtlich oder mit aktivem Verbakzent um. Übersetzungsvorschlag: „Denn durch die bewundernswerte Entschlossenheit Caesars, die Standhaftigkeit der Veteranen und die Treue jener Legionen, die nach bester Einsicht eurer Autorität, der Freiheit des römischen Volkes und Caesars Tatkraft folgten, wurde Antonius von unseren Nacken vertrieben.“",
+        "criteria": [
+          "Unterschied zwischen lateinischer Nominalkompaktheit und deutscher Übersichtlichkeit analysiert.",
+          "Verschachtelter Relativsatz (quae … secutae sunt) und Bild a cervicibus depulsus est sauber bewältigt.",
+          "Begründung der Übersetzungsentscheidung sprachlich präzise dargelegt."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Löse den relativen Satzanschluss Qui nisi … auf.",
+          "before": "Phil. 3,5 (nach einem Punkt)",
+          "after": "Deutsche Entsprechung",
+          "options": [
+            "Und wenn dieser nicht …",
+            "Welcher falls … (als Nebensatz)",
+            "Wer auch immer …"
+          ],
+          "answer": "Und wenn dieser nicht …",
+          "explanation": "Im Deutschen tritt statt des Relativpronomens ein Demonstrativpronomen (oder Personalpronomen) ein."
+        },
+        {
+          "label": "Bestimme den Irrealis in interituram fuisse.",
+          "before": "nisi … cohibuisset, … interituram fuisse",
+          "after": "Zeitverhältnis im AcI",
+          "options": [
+            "Gleichzeitig in der Gegenwart",
+            "Irrealis der Vergangenheit („wäre zugrunde gegangen“)",
+            "Aufforderung für die Zukunft"
+          ],
+          "answer": "Irrealis der Vergangenheit („wäre zugrunde gegangen“)",
+          "explanation": "Partizip Futur Aktiv + fuisse drückt im AcI den Irrealis der Vergangenheit aus."
+        },
+        {
+          "label": "Binde das Partizip innixus stilistisch ein.",
+          "before": "pastor baculo … innixus arator",
+          "after": "Ovid, Met. 8,218",
+          "options": [
+            "auf seinen Stab gestützt / der sich … stützte",
+            "weil er den Stab verloren hatte",
+            "nachdem er geschlagen worden war"
+          ],
+          "answer": "auf seinen Stab gestützt / der sich … stützte",
+          "explanation": "Deponentia wie inniti bilden mit dem Partizip Perfekt aktive Bedeutung („sich stützend“)."
+        }
+      ]
+    }
+  }
+]

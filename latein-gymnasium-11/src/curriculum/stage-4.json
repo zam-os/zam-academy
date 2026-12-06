@@ -1,0 +1,444 @@
+[
+  {
+    "id": "l11-woerter-politik-mythos",
+    "stage": "woerter",
+    "title": "Lektürewortschatz: Politik, Mythos, Denken",
+    "skill": "Den Lern- und Lektürewortschatz aus den Sachfeldern Politik, Epos und Philosophie über Wortfamilien vernetzen",
+    "bindings": [
+      "L11-36"
+    ],
+    "paragraphs": [
+      "In der 11. Jahrgangsstufe begegnen dir drei große Textwelten: die Krisenrhetorik und Geschichtsschreibung der späten Republik (Sallust, Cicero), die Verwandlungsepen Ovids und die römische Philosophie (Cicero, Erasmus). Jede Textwelt aktiviert ein eigenes Kernvokabular, doch viele Wörter wandern als Grundbegriffe durch alle drei Themenbereiche.",
+      "Entscheidend für flüssiges Lesen ist das Denken in Wortfamilien und Antonyme-Paaren: Wer zu avaritia („Habgier“) sofort avidus („gierig“), zu fides („Vertrauen, Treue“) den Gegenpol perfidia („Wortbruch“) und zu mutare („verwandeln“) den Stamm mūt- (mutatio) abrufen kann, erschließt unbekannte Sätze oft schon vor dem Griff zum Wörterbuch."
+    ],
+    "material": "Igitur primo imperi, deinde pecuniae cupido crevit: ea quasi materies omnium malorum fuere. Namque avaritia fidem, probitatem ceterasque artis bonas subvortit; pro his superbiam, crudelitatem, deos neglegere, omnia venalia habere edocuit.",
+    "materialLabel": "Sallust, Bellum Catilinae 10,3–4 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Wortfamilien im Übergang zu Ovid (Metamorphoses 1,1–4) · Original",
+      "language": "la",
+      "text": "In nova fert animus mutatas dicere formas\ncorpora; di, coeptis (nam vos mutastis et illas)\nadspirate meis primaque ab origine mundi\nad mea perpetuum deducite tempora carmen!"
+    },
+    "sourceIds": [
+      "sall",
+      "met1",
+      "tusc5",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Drei Sachfelder des Lektürewortschatzes",
+      "caption": "Zentrale Begriffe der Lektüre in Politik, Mythos und Philosophie.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "Politik & Gesellschaft",
+          "badge": "res publica · virtus",
+          "detail": "Kernwörter bei Sallust und Cicero: res publica (Staat), imperium (Befehlsgewalt), avaritia (Habgier), fides (Verlässlichkeit), libertas (Freiheit)."
+        },
+        {
+          "id": "part-2",
+          "label": "Mythos & Dichtung",
+          "badge": "forma · mutare",
+          "detail": "Leitwörter in Ovids Metamorphosen: forma (Gestalt), mutare (verwandeln), corpus (Körper), carmen (Lied/Gedicht), ars (Kunstfertigkeit)."
+        },
+        {
+          "id": "part-3",
+          "label": "Philosophie & Geist",
+          "badge": "animus · ratio",
+          "detail": "Denkwörter der Tusculanen: animus (Geist/Seele), ratio (Vernunft), sapientia (Weisheit), beata vita (glückliches Leben), contemplatio (Betrachtung)."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Welche beiden Begriffe stehen in Sallusts Moralkritik (Cat. 10,4) in direktem Gegensatz zueinander?",
+      "answer": "fides und probitas (Verlässlichkeit und Rechtschaffenheit) stehen gegen superbia und crudelitas (Hochmut und Grausamkeit).",
+      "wrong": [
+        "imperium und pecunia sind bei Sallust reine Naturgewalten ohne moralische Wertung.",
+        "carmen und forma bilden den politischen Kern des Senatsbeschlusses gegen Catilina."
+      ],
+      "explanation": "Sallust stellt alte Wertbegriffe (fides, probitas, bonae artes) den Verfallserscheinungen (avaritia, superbia, crudelitas) schroff gegenüber.",
+      "hint": "Achte in Cat. 10,4 auf die Präposition pro his („anstelle dieser Werte“)."
+    },
+    "takeaway": "Sachfeldnetze und Wortfamilien verbinden Politik (fides, avaritia), Mythos (forma, mutare) und Philosophie (ratio, sapientia) zu einem belastbaren Lektürewortschatz.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wort aus Cat. 10,3 bezeichnet das Verlangen nach Reichtum (Genitiv-Verbindung vor cupido)?",
+        "answers": [
+          "pecuniae",
+          "pecuniae cupido"
+        ],
+        "hint": "Es steht unmittelbar nach deinde.",
+        "feedback": "pecuniae cupido heißt „Gier nach Geld“ und folgt nach Sallust auf die Gier nach Macht (imperi cupido)."
+      },
+      {
+        "prompt": "Wie lautet der Infinitiv im verwandten Text (Met. 1,1), der das Grundthema von Ovids Epos („verwandeln“) ausdrückt? Nenne das Partizip oder den Infinitiv.",
+        "answers": [
+          "mutatas",
+          "mutare",
+          "mutatas formas"
+        ],
+        "hint": "Schau auf den zweiten Teil von Vers 1 vor dicere formas.",
+        "feedback": "mutatas (zu mutare, „verwandeln“) fasst zusammen mit formas das Programm der Metamorphosen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 10,3–4 (Igitur primo imperi … edocuit) und ordne mindestens vier Substantive dem passenden Wert- oder Lasterfeld zu.",
+        "model": "Zuerst also wuchs die Gier nach Macht, dann die nach Geld; diese waren gleichsam der Nährboden aller Übel. Denn die Habgier stürzte Verlässlichkeit, Rechtschaffenheit und die übrigen guten Eigenschaften um; an ihrer Stelle lehrte sie Hochmut, Grausamkeit, die Götter geringzuschätzen und alles für käuflich zu halten. Wertfeld: fides (Verlässlichkeit), probitas (Rechtschaffenheit); Lasterfeld: avaritia (Habgier), superbia (Hochmut), crudelitas (Grausamkeit).",
+        "criteria": [
+          "Subjektwechsel (cupido / avaritia) und edocuit mit Infinitivkonstruktionen (neglegere, habere) sauber übersetzt.",
+          "pro his im Kontext als „anstelle dieser (Tugenden)“ erkannt.",
+          "Wortfelder (Wert- vs. Verfallsbegriffe) präzise benannt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Erkläre, wie sich das Wort virtus zwischen Sallust (Cat. 10), Ovid (Erzählwelt) und Cicero (Tusc. 5) bedeutungsmäßig verschiebt, und nenne zu jedem Autor ein deutsches Übersetzungswort.",
+        "model": "Bei Sallust meint virtus oft die althergebrachte Tatkraft und moralisch-militärische Tüchtigkeit des Bürgers („Mannhaftigkeit / Tüchtigkeit“). In mythologischer Dichtung zeigt sich diese Kraft etwa in heroischer Leistung oder Kunstfertigkeit. In Ciceros philosophischen Schriften wird virtus dagegen zur sittlichen Charakterstärke und inneren Vollkommenheit („Tugend / moralische Standhaftigkeit“), die nach stoischer Sicht sogar allein zum glücklichen Leben genügt.",
+        "criteria": [
+          "Politischer Bedeutungsakzent bei Sallust und philosophische Verinnerlichung bei Cicero unterschieden.",
+          "Passende deutsche Äquivalente je nach Kontext angegeben.",
+          "Wortfamilie (vir → virtus) sprachgeschichtlich nachvollziehbar eingebunden."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Ordne das Wort dem richtigen Sachfeld zu.",
+          "before": "avaritia · superbia · crudelitas",
+          "after": "Moralischer Verfall bei Sallust",
+          "options": [
+            "Proömium der Epik",
+            "Gegenbegriffe zu fides und probitas",
+            "Rechtsformel eines Bündnisses"
+          ],
+          "answer": "Gegenbegriffe zu fides und probitas",
+          "explanation": "Sallust kontrastiert Verfallslaster (avaritia, superbia, crudelitas) direkt mit republikanischen Grundwerten."
+        },
+        {
+          "label": "Wähle die passende Wortfamilie zu mutatas formas.",
+          "before": "Met. 1,1",
+          "after": "Thema Verwandlung",
+          "options": [
+            "mutatio (Veränderung, Verwandlung)",
+            "mutuus (gegenseitig, geliehen)",
+            "mutus (stumm, sprachlos)"
+          ],
+          "answer": "mutatio (Veränderung, Verwandlung)",
+          "explanation": "mutare (verwandeln) bildet mit mutatio eine Familie; mutus und mutuus sind andere Wortstämme."
+        },
+        {
+          "label": "Bestimme den Sinn von omnia venalia habere.",
+          "before": "Cat. 10,4",
+          "after": "Folge der avaritia",
+          "options": [
+            "alles für käuflich halten (Korruption)",
+            "jeden Bürger öffentlich loben",
+            "Tempel für die Götter errichten"
+          ],
+          "answer": "alles für käuflich halten (Korruption)",
+          "explanation": "venalis bedeutet „käuflich, feil“ – selbst Ämter und Prinzipien werden zur Ware."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-woerter-kontext",
+    "stage": "woerter",
+    "title": "Mehrdeutige Wörter im Kontext klären",
+    "skill": "Polyseme Schlüsselwörter (res, ratio, consilium, ars, fides) mithilfe von Syntax und Wörterbuch präzise bestimmen",
+    "bindings": [
+      "L11-37"
+    ],
+    "paragraphs": [
+      "Viele hochfrequente lateinische Wörter haben ein breites Bedeutungsspektrum: res kann Sache, Ereignis, Lage, Vermögen oder Staat bedeuten; ratio reicht von Berechnung über Vernunft und Begründung bis zu Möglichkeit oder Verfahren; ars meint Geschick, Beruf, Handwerk, Kunstwerk oder Charakterzug (bonae artes).",
+      "Wer im Wörterbuch blind die erste Übersetzung wählt, produziert sinnlose Sätze. Entscheidend ist zuerst die syntaktische Umgebung im Satz: Welches Genitivattribut steht dabei (ratio pacis vs. ratio naturae), welches Verb regiert das Wort (consilium delere vs. consilio uti), und welche Opposition baut der Redner oder Dichter auf?"
+    ],
+    "material": "hic vester hostis vestram rem publicam oppugnat, ipse habet nullam; senatum, id est orbis terrae consilium, delere gestit, ipse consilium publicum nullum habet; aerarium vestrum exhausit, suum non habet; nam concordiam civium qui habere potest, nullam cum habet civitatem? pacis vero quae potest esse cum eo ratio, in quo est incredibilis crudelitas, fides nulla?",
+    "materialLabel": "Cicero, Philippica 4,14 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Kontextvarianten bei Sallust (Cat. 10,5) und Ovid (Met. 8,188) · Original",
+      "language": "la",
+      "text": "amicitias inimicitiasque non ex re, sed ex commodo aestumare\n— Sallust, Cat. 10,5\n\ndixit et ignotas animum dimittit in artes\n— Ovid, Met. 8,188"
+    },
+    "sourceIds": [
+      "phil4",
+      "sall",
+      "met8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "sequence",
+      "title": "Dreischritt zur kontextgenauen Wortbedeutung",
+      "caption": "Vom grammatischen Umfeld zur treffenden deutschen Übersetzung.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "1. Konstruktion prüfen",
+          "badge": "Syntax & Partner",
+          "detail": "Attribute (res publica), Genitive (ratio pacis), Adjektive (ignotae artes) und Appositionen grenzen die Wortbedeutung stark ein."
+        },
+        {
+          "id": "part-2",
+          "label": "2. Textsorte beachten",
+          "badge": "Politik · Mythos · Phil.",
+          "detail": "consilium im Senatskontext heißt „Staatsrat / politischer Rat“, im Erzähltext eher „Plan / Entschluss“."
+        },
+        {
+          "id": "part-3",
+          "label": "3. Wörterbuch prüfen",
+          "badge": "Teilbedeutung wählen",
+          "detail": "Im Wörterbuchartikel unter der passenden Konstruktion oder Textebene (Staat, Recht, Technik) die idiomatische Bedeutungsnuance suchen."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Wie unterscheidet Cicero in Phil. 4,14 die Bedeutung von consilium gegenüber der alltäglichen Bedeutung „Plan“?",
+      "answer": "Als Apposition zu senatum („orbis terrae consilium“) bedeutet consilium dort „Staatsrat / beratendes Gremium“.",
+      "wrong": [
+        "Mit consilium meint Cicero eine heimliche Verschwörung gegen den Senat.",
+        "consilium bezeichnet in Phil. 4,14 eine Geldsumme aus dem aerarium."
+      ],
+      "explanation": "Die Gleichsetzung senatum, id est orbis terrae consilium erzwingt die institutionelle Bedeutung „Staatsrat / oberstes Beratungsgremium“.",
+      "hint": "Schau auf den Einschub id est unmittelbar nach senatum."
+    },
+    "takeaway": "Polyseme lateinische Schlüsselwörter erschließt du nicht isoliert, sondern über ihre syntaktischen Partner, Gegensätze im Text und die Textgattung.",
+    "practice": [
+      {
+        "prompt": "Welches lateinische Wort aus Phil. 4,14 steht im Satzschluss neben incredibilis crudelitas und bedeutet „Verlässlichkeit / Worttreue“?",
+        "answers": [
+          "fides",
+          "fides nulla"
+        ],
+        "hint": "Es bildet das letzte Wort der rhetorischen Frage.",
+        "feedback": "fides bedeutet im Kontext eines Friedensvertrags „Vertrauenswürdigkeit, Verlässlichkeit, Worttreue“ – ohne sie gibt es keinen Frieden."
+      },
+      {
+        "prompt": "Wie übersetzt man res im Ausdruck ex re im verwandten Satz Sallust, Cat. 10,5 („non ex re, sed ex commodo“)?",
+        "answers": [
+          "nach der Sache",
+          "aus sachlichem Grund",
+          "sachgemäß",
+          "nach dem Sachwert"
+        ],
+        "hint": "Es steht im Gegensatz zu ex commodo („nach eigenem Vorteil“).",
+        "feedback": "ex re steht im Kontrast zu ex commodo und meint „nach sachlichen Kriterien / nach dem inneren Wert der Sache“."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Cicero, Phil. 4,14 (hic vester hostis … fides nulla?) und begründe kurz deine Übersetzung für consilium und ratio pacis.",
+        "model": "Dieser euer Feind greift euer Gemeinwesen an, selbst besitzt er keines; den Senat, das heißt den Staatsrat der Welt, brennt er darauf zu vernichten, selbst hat er keinen öffentlichen Rat; eure Staatskasse hat er geplündert, eine eigene hat er nicht; denn wie kann der Eintracht der Bürger bewahren, wenn er gar keine Bürgerschaft besitzt? Welche Grundlage für einen Frieden aber kann es mit einem Mann geben, in dem unglaubliche Grausamkeit und keinerlei Verlässlichkeit steckt? Begründung: consilium ist durch senatum als politisches Gremium („Staatsrat“) festgelegt; ratio mit pacis meint hier die „Möglichkeit / vernünftige Grundlage“ eines Friedens.",
+        "criteria": [
+          "Parallelismus der Anklage gegen Antonius klar herausgearbeitet.",
+          "consilium im ersten Teil („Staatsrat“) kontextgerecht bestimmt.",
+          "ratio pacis und fides nulla im rhetorischen Schluss stimmig übertragen."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Vergleiche drei verschiedene Bedeutungen des Wortes ars anhand von Sallust, Cat. 10,4 (artis bonas), Ovid, Met. 8,188 (ignotas … artes) und einer eigenen Beispielwendung (z. B. artes liberales): Wie entscheidest du im Wörterbuch zwischen den Bedeutungen?",
+        "model": "Bei Sallust steht artis bonas neben probitas und fides und bedeutet moralische „Eigenschaften / Tugenden“ oder Verhaltensweisen. Bei Ovid plant Dädalus die Flügel – ignotas artes meint dort „unbekannte technische Fertigkeiten / Erfindungen“. In artes liberales bezeichnet es „freie Wissenschaften / Künste“. Im Wörterbuch prüfe ich zuerst, ob das Adjektiv auf Moral (bona, mala), Technik/Handwerk oder Wissenschaft verweist, bevor ich eine Entsprechung wähle.",
+        "criteria": [
+          "Sallusts moralischer Gebrauch von bonae/malae artes klar abgegrenzt.",
+          "Ovids technischer Kunstbegriff (Dädalus) korrekt erläutert.",
+          "Nachvollziehbare Suchstrategie fürs Wörterbuch formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Bestimme die Bedeutung von ratio in pacis ratio.",
+          "before": "Phil. 4,14",
+          "after": "Verbindung mit einem Genitiv",
+          "options": [
+            "Berechnungstabelle / Buchhaltung",
+            "Möglichkeit / Grundlage (für einen Frieden)",
+            "Verhältnis von zwei Zahlen"
+          ],
+          "answer": "Möglichkeit / Grundlage (für einen Frieden)",
+          "explanation": "Neben pacis und in Verneinung (quae potest esse) heißt ratio „Basis, Möglichkeit, Aussicht“."
+        },
+        {
+          "label": "Deute den Kontrast non ex re, sed ex commodo.",
+          "before": "Sall. Cat. 10,5",
+          "after": "Bewertung von Freundschaften",
+          "options": [
+            "nicht aus sachlichen Gründen, sondern nach Eigennutz",
+            "nicht durch Bargeld, sondern durch Bequemlichkeit",
+            "nicht am Tag, sondern in der Nacht"
+          ],
+          "answer": "nicht aus sachlichen Gründen, sondern nach Eigennutz",
+          "explanation": "res steht hier für die objektive Sache oder den wahren Wert, commodum für den egoistischen Nutzen."
+        },
+        {
+          "label": "Ordne artes bei Dädalus (Met. 8,188) ein.",
+          "before": "ignotas animum dimittit in artes",
+          "after": "Erfindung der Flügel",
+          "options": [
+            "technische Erfindungen / Kunstfertigkeiten",
+            "charakterliche Laster",
+            "militärische Dienstgrade"
+          ],
+          "answer": "technische Erfindungen / Kunstfertigkeiten",
+          "explanation": "Im Kontext des Flügelbaus beschreibt ars das technische Können des Erfinders."
+        }
+      ]
+    }
+  },
+  {
+    "id": "l11-woerter-wendungen",
+    "stage": "woerter",
+    "title": "Wendungen wörtlich und idiomatisch",
+    "skill": "Feste lateinische Wendungen in ihrer wörtlichen Grundbedeutung analysieren und in idiomatisches Deutsch übertragen",
+    "bindings": [
+      "L11-38"
+    ],
+    "paragraphs": [
+      "Lateinische Prosa und Dichtung arbeiten mit bildhaften Wendungen, deren Gesamtsinn über die Summe der Einzelwörter hinausgeht: Wenn der Senat nach Catos Rede seine Tatkraft ad caelum ferre lässt, „trägt“ niemand etwas körperlich in die Wolken – man „hebt sie in den Himmel / preist sie überschwänglich“.",
+      "Ein bewährter Arbeitsschritt trennt deshalb die Rohanalyse von der Zielsatz-Fassung: Zuerst zerlegst du das Bild wörtlich (z. B. ad sanitatem redire = „zur Gesundheit zurückkehren“), danach überträgst du es in eine im Deutschen natürliche, dem Kontext angemessene Wendung („zur Vernunft kommen / einlenken“)."
+    ],
+    "material": "Postquam Cato adsedit, consulares omnes itemque senatus magna pars sententiam eius laudant, virtutem animi ad caelum ferunt, alii alios increpantes timidos vocant.",
+    "materialLabel": "Sallust, Bellum Catilinae 53,1 · Original",
+    "materialLanguage": "la",
+    "relatedText": {
+      "label": "Weitere Originalwendungen aus Cicero (Fam. 12,10; Phil. 4,2) und Ovid (Met. 8,200 f.) · Original",
+      "language": "la",
+      "text": "quibus tamen ad sanitatem redeundi ante K. Sept. potestas facta est.\n— Cicero, Fam. 12,10,1\n\naut ille hostis, contra quem iure arma sumpta sunt.\n— Cicero, Phil. 4,2\n\npostquam manus ultima coepto inposita est\n— Ovid, Met. 8,200 f."
+    },
+    "sourceIds": [
+      "sall",
+      "fam12",
+      "phil4",
+      "met8",
+      "lp"
+    ],
+    "diagram": {
+      "kind": "comparison",
+      "title": "Vom wörtlichen Bild zur idiomatischen Übertragung",
+      "caption": "Jede Wendung trägt ein Bild, das im Deutschen oft neu gefasst werden muss.",
+      "parts": [
+        {
+          "id": "part-1",
+          "label": "ad caelum ferre",
+          "badge": "in den Himmel heben",
+          "detail": "Wörtlich: zum Himmel tragen (Sall. Cat. 53,1). Idiomatisch: überschwänglich preisen, in den höchsten Tönen loben."
+        },
+        {
+          "id": "part-2",
+          "label": "ad sanitatem redire",
+          "badge": "zur Vernunft kommen",
+          "detail": "Wörtlich: zur Gesundheit zurückkehren (Cic. Fam. 12,10). Politisch übertragen: wieder zur Besinnung kommen, einlenken."
+        },
+        {
+          "id": "part-3",
+          "label": "manum ultimam inponere",
+          "badge": "letzte Hand anlegen",
+          "detail": "Wörtlich: die letzte Hand an das Begonnene legen (Ov. Met. 8,200). Im Deutschen hält sich hier genau das gleiche Handwerksbild."
+        }
+      ]
+    },
+    "quiz": {
+      "optionLanguage": "de",
+      "question": "Was bedeutet Ciceros Formulierung potestas ad sanitatem redeundi (Fam. 12,10) in ihrem politischen Zusammenhang?",
+      "answer": "Die abgefallenen Soldaten des Lepidus erhalten die Gelegenheit, bis zum 1. September zur Vernunft zu kommen und auf die Seite des Senats einzulenken.",
+      "wrong": [
+        "Den Soldaten wird ein Kuraufenthalt in einem Heilbad verordnet.",
+        "Der Senat verbietet jede ärztliche Behandlung im Feldlager."
+      ],
+      "explanation": "sanitas meint in politischen Briefen Ciceros die politische Besonnenheit und Verfassungstreue.",
+      "hint": "Wer im Bürgerkrieg von der res publica abfällt (defecerunt), braucht keine Medizin, sondern politische Umkehr."
+    },
+    "takeaway": "Verstehe zuerst das wörtliche Bild einer lateinischen Wendung und entscheide dann, ob das Deutsche dasselbe Bild kennt (letzte Hand anlegen) oder ein neues verlangt (zur Vernunft kommen).",
+    "practice": [
+      {
+        "prompt": "Welches Bild in Cat. 53,1 bedeutet „etwas überschwänglich loben / in den Himmel heben“ (4 Wörter)?",
+        "answers": [
+          "ad caelum ferunt",
+          "ad caelum ferre"
+        ],
+        "hint": "Es steht hinter virtutem animi.",
+        "feedback": "ad caelum ferre hat genau die gleiche Bildlichkeit wie das deutsche „in den Himmel heben“."
+      },
+      {
+        "prompt": "Welcher lateinische Ausdruck im verwandten Text von Cicero (Phil. 4,2) entspricht der Wendung „zu den Waffen greifen“?",
+        "answers": [
+          "arma sumpta sunt",
+          "arma sumere"
+        ],
+        "hint": "Schau hinter contra quem iure.",
+        "feedback": "arma sumere bedeutet wörtlich „Waffen aufnehmen“ und idiomatisch „zu den Waffen greifen / einen bewaffneten Kampf beginnen“."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Übersetze Sallust, Cat. 53,1 sowie die drei verwandten Wendungen wörtlich und in gutem Deutsch.",
+        "model": "Nachdem Cato sich gesetzt hatte, lobten alle ehemaligen Konsuln und ebenso ein großer Teil des Senats seinen Antrag, hoben seinen Seelenmut in den Himmel und beschimpften sich gegenseitig, indem sie einander feige nannten. Wendungen: ad caelum ferre (wörtlich: zum Himmel tragen → in den höchsten Tönen preisen); ad sanitatem redire (wörtlich: zur Gesundheit zurückkehren → zur Besinnung kommen / einlenken); arma sumere (wörtlich: Waffen aufnehmen → zu den Waffen greifen); manum ultimam coepto inponere (wörtlich und übertragen: letzte Hand an ein Werk legen).",
+        "criteria": [
+          "Sallusts Satz (historisches Präsens laudant, ferunt, vocant und reziprokes alii alios) treffend übersetzt.",
+          "Wörtliche und übertragene Ebene bei allen Wendungen sauber geschieden.",
+          "Idiomatisches Deutsch ohne Holzübersetzungen gewählt."
+        ]
+      },
+      "2": {
+        "language": "de",
+        "prompt": "Untersuche im Wörterbuch oder an den Originalstellen Sallusts Wendung in animum inducere (Cat. 54,4) und Ovids remigio carere (Met. 8,228). Zeige jeweils, welches Bild dahintersteht und wie eine passende deutsche Übersetzung in der 11. Klasse klingen sollte.",
+        "model": "Sallust schreibt Caesar in animum induxerat laborare: wörtlich „hatte in seinen Geist hineingeführt“, idiomatisch „hatte sich fest vorgenommen“. Bei Ovid bedeutet remigioque carens („des Ruderwerks entbehrend“) in der Ikarus-Szene metaphorisch „ohne den gewohnten Flügelschlag / Halt in der Luft“, weil Ovid den Flug oft wie ein Rudern durch die Luft beschreibt. Im Deutschen überträgt man bei Sallust nüchtern-zielstrebig („hatte sich vorgenommen“), bei Ovid hingegen sollte man das Schiffs- oder Ruderbild nach Möglichkeit hörbar bewahren („ohne seine Ruder“ / „des Flügelschlags beraubt“).",
+        "criteria": [
+          "Beide Metaphern (geistiger Entschluss vs. Schiffs-/Ruderbild im Flug) exakt aufgeschlüsselt.",
+          "Stilunterschied zwischen Prosa-Idiom und poetischer Metapher beachtet.",
+          "Überzeugende deutsche Übersetzungsvorschläge formuliert."
+        ]
+      }
+    },
+    "workshop": {
+      "goals": [
+        {
+          "label": "Übertrage ad sanitatem redire politisch.",
+          "before": "Cic. Fam. 12,10",
+          "after": "Bürgerkriegskontext",
+          "options": [
+            "wieder zur Vernunft kommen / einlenken",
+            "die Feldlazarette räumen",
+            "eine medizinische Prüfung ablegen"
+          ],
+          "answer": "wieder zur Vernunft kommen / einlenken",
+          "explanation": "Im Staatsbrief heißt sanitas geistige und politische Klarheit."
+        },
+        {
+          "label": "Ordne die Metapher manum ultimam inponere ein.",
+          "before": "Met. 8,200 f.",
+          "after": "Dädalus vollendet die Flügel",
+          "options": [
+            "den Bau abbrechen",
+            "letzte Hand an das Werk legen (es vollenden)",
+            "eine Handverletzung verbergen"
+          ],
+          "answer": "letzte Hand an das Werk legen (es vollenden)",
+          "explanation": "Der Ausdruck stammt aus der Bildhauerei und Kunstwerkstatt."
+        },
+        {
+          "label": "Erkläre alii alios increpantes (Cat. 53,1).",
+          "before": "Senatssitzung nach Catos Rede",
+          "after": "Reaktion der Senatoren",
+          "options": [
+            "einander gegenseitig Vorwürfe machend",
+            "fremde Völker verfluchend",
+            "die Rednerbühne verlassend"
+          ],
+          "answer": "einander gegenseitig Vorwürfe machend",
+          "explanation": "alii alios drückt die Wechselseitigkeit („die einen die anderen“) aus."
+        }
+      ]
+    }
+  }
+]
