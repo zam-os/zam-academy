@@ -65,31 +65,33 @@ nicht Teil dieses ersten Pakets.
 ## ZAM-Zelle
 
 Die Zelle `zam-academy:latein-gymnasium-10` verwendet Version
-`2026.12.1`: 41 Atome, 123 Karten und pro Lektion stabile Deep-Links auf
+`2026.12.2`: 41 Atome, 123 Karten und pro Lektion stabile Deep-Links auf
 `https://academy.zam-os.org/latein-gymnasium-10/#lesson=<id>`. Atom-, Item- und
-Lesson-IDs sind gezogen und fest. Die Zelle enthält weder `replaces` noch
-`retired_items`.
+Lesson-IDs sind gezogen und fest. Die Zelle enthält einen freigegebenen
+`replaces`-Eintrag und keine `retired_items`.
 
 `latein-gymnasium-10/scripts/validate-cell.mjs` prüft mit dem veröffentlichten
 `zam-core` die Installation in eine leere Wegwerf-Bibliothek, alle 123 Karten,
 Speicherung eines Recall-Datensatzes, idempotente Wiederinstallation und die
-Koexistenz mit der alten Stufe-10-Zelle ohne Übertragung oder Deaktivierung.
+`latein-gymnasium-10/scripts/validate-migration.mjs` prüft die freigegebene
+Übertragung: Erstinstallation und Upgrade von `2026.12.1` verschieben die
+Historie von `…J03` unverändert, die drei übrigen alten Karten bleiben aktiv,
+wiederholte Installationen ändern nichts, und wer Karten auf beiden IDs hält,
+bekommt eine abgelehnte, zurückgerollte Installation.
 
-## Vorschlag für bestehende Karten
+## Freigegebene Zuordnung bestehender Karten
 
-[`replaces-de-by.json`](../latein-gymnasium-10/replaces-de-by.json) ist
-`proposal-only` und bleibt mit `approved: null`. Nur Thomas darf die Zuordnung
-freigeben. Die alte Zelle wurde am Commit
+Thomas hat [`replaces-de-by.json`](../latein-gymnasium-10/replaces-de-by.json)
+am 6. Dezember 2026 freigegeben (`approved: "2026-12-06"`). Die alte Zelle wurde am Commit
 `d1fcaaa1a391c7945f55c7808a6e68bd382706df` von `zam-os/zam` bytegenau
 gesichert.
 
-| Alt-ID | Kategorie | Vorschlag | Begründung |
+| Alt-ID | Kategorie | Freigegebene Aktion | Begründung |
 | --- | :---: | --- | --- |
 | `…J01` | C | `keep-active` | Seneca und Stoa gehören in den aktuellen LehrplanPLUS erst zur Jahrgangsstufe 11. |
 | `…J02` | C | `keep-active` | Der mehrteilige stoische Prompt bleibt ohne vollständigen Nachfolger in Latein 10. |
-| `…J03` | A | `propose-replace-after-approval` zu `l10-distichon-check` | Atomar derselbe Abruf: Ein daktylischer Hexameter hat sechs Füße; der Nachfolger entfernt den Bezug zu Ovids *Metamorphosen*, die in Stufe 11 gelesen werden. |
+| `…J03` | A | `replace` zu `l10-distichon-check` | Atomar derselbe Abruf: Ein daktylischer Hexameter hat sechs Füße; der Nachfolger entfernt den Bezug zu Ovids *Metamorphosen*, die in Stufe 11 gelesen werden. |
 | `…J04` | C | `keep-active` | Der zusammengesetzte Prompt behandelt Ovids *Metamorphosen* der Stufe 11, nicht die hier gelesenen Passagen der *Ars amatoria*. |
 
-Im PR ist ausdrücklich zu entscheiden: **Thomas, gibst du die Kategorie-A-Zuordnung
-`…J03` → `l10-distichon-check` frei und bestätigst du gleichzeitig, dass
-`…J01`, `…J02` und `…J04` als Kategorie C aktiv bleiben?**
+Entschieden am 6. Dezember 2026: `…J03` geht auf `l10-distichon-check` über;
+`…J01`, `…J02` und `…J04` bleiben als Kategorie C aktiv.

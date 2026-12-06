@@ -26,7 +26,7 @@ npm run build
 npm run package:zip
 ```
 
-- Lokaler Entwicklungsserver: `npm run dev` (Port `5354`, Base-Pfad `/biologie-fos-11/`)
+- Lokaler Entwicklungsserver: `npm run dev` (Port `5356`, Base-Pfad `/biologie-fos-11/`)
 - Offline-Paket: `release/ZAM-Academy-Biologie-11-FOS-offline.zip` mit den Starter-Skripten für macOS, Linux und Windows
 - Headless-Browser- und Screenshot-Prüfung: `node scripts/verify-browser.mjs` (optional `BROWSER_QA_DIR=<pfad>`)
 - Lehrplan-Abgleich gegen gespeicherten HTML-Snapshot (`tests/fixtures/curriculum.html.gz`): `node scripts/check-curriculum.mjs`

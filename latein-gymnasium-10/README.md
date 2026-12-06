@@ -52,7 +52,8 @@ dokumentiert die 29 Quellen mit realen Seitentiteln und den Vergleich der
 Jahrgangsstufen 9 und 11 sowie den Kartenvorschlag dokumentiert
 [docs/latein-gymnasium-10-coverage.md](../docs/latein-gymnasium-10-coverage.md).
 
-Version 0.0 steht zur Lehrkraftprüfung bereit. Es gibt noch keine
-Lehrkräfte-Videos. Das erste Bündeln enthält weder `replaces` noch
-`retired_items`; die Zuordnung alter Karten ist ausdrücklich nur ein Vorschlag
-und bleibt bis zu Thomas’ Freigabe gesperrt.
+Version 0.1 steht zur Lehrkraftprüfung bereit. Es gibt noch keine
+Lehrkräfte-Videos. Thomas hat die Zuordnung alter Karten am 6. Dezember 2026 freigegeben:
+Version `2026.12.2` überträgt die alte Hexameter-Karte `…J03` mit `replaces`
+auf `l10-distichon-check`. Die drei übrigen alten Karten bleiben aktiv, und es
+gibt keine `retired_items`.

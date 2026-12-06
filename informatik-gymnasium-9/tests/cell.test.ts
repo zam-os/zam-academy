@@ -36,7 +36,7 @@ const items: CellItem[] = atoms.flatMap((atom) => atom.practice_items as unknown
 describe("ZAM cell zam-academy:informatik-gymnasium-9", () => {
   it("has 19 atoms (one per lesson) and 57 cards with frozen ULIDs from the public contract", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
-    expect(cell.version).toBe("2026.11.1");
+    expect(cell.version).toBe("2026.12.1");
     expect(atoms).toHaveLength(19);
     expect(items).toHaveLength(57);
     const ids = [...atoms.map((a) => a.id), ...items.map((i) => i.id)];

@@ -1,0 +1,941 @@
+{
+  "curriculum_basis": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/zweistuendig",
+  "curriculum_basis_sha256": "7ecb75c7e75ce32b4b26b6672e5dbcf603423ff6b8eeef4cd889ca3bc59f21da",
+  "curriculum_swg": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/pug/dreistuendig",
+  "curriculum_swg_sha256": "a9e81e95d905cfa56ce6f565e89d8da0cc7674806da93aee4eb12e976aade497",
+  "checked": "2026-12-06",
+  "school_type": "gymnasium",
+  "grade": 11,
+  "subject": "pug",
+  "tracks": [
+    "basis",
+    "swg"
+  ],
+  "scope": "Politik und Gesellschaft 11 Gymnasium (LehrplanPLUS Bayern): Alle fünf verpflichtenden Lernbereiche beider Fachlehrpläne in 42 Lektionen (26 gemeinsame Lektionen für HG/SG/NTG/MuG/WWG zweistündig ca. 54 Std. sowie alle 42 Lektionen inklusive 16 Vertiefungen für SWG dreistündig ca. 81 Std.).",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "basis",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (zweistündig)",
+      "position": 1,
+      "competence": "erfassen Auswirkungen des demografischen Wandels auf den gesellschaftlichen Zusammenhalt, vollziehen die Bedeutung staatlichen Gestaltens nach und erkennen Solidarität als zentralen gesellschaftlichen Wert.",
+      "lessons": [
+        "pg11-bevoelkerungsstruktur-altersaufbau",
+        "pg11-lebensbereiche-generationenvertrag",
+        "pg11-solidaritaet-zusammenhalt"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete Kompetenzerwartung zu Auswirkungen des demografischen Wandels, staatlichem Gestalten und Solidarität wird durch Altersaufbau, Generationenvertrag und Daseinsvorsorge durchgehend eingelöst."
+    },
+    {
+      "track": "basis",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (zweistündig)",
+      "position": 2,
+      "competence": "erschließen durch Auswerten grafischer Darstellungen wesentliche Faktoren der Bevölkerungsstruktur und Grundzüge der Bevölkerungsentwicklung in Deutschland, um zu erwartende Auswirkungen auf den Altersaufbau und die geographische Verteilung der Bevölkerung zu erkennen sowie die damit verbundenen Herausforderungen zu beurteilen.",
+      "lessons": [
+        "pg11-bevoelkerungsstruktur-altersaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-bevoelkerungsstruktur-altersaufbau erschließt Altersaufbau, Haushaltsgröße, Einkommen und räumliche Verteilung im Entdeckerbild und Altersaufbau-Modell."
+    },
+    {
+      "track": "basis",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (zweistündig)",
+      "position": 3,
+      "competence": "untersuchen die Aufbereitung demografischer Datenreihen (u. a. Entwicklung der Geburtenrate) in verschiedenen Diagrammen oder Schaubildern, um den Aussagewert und die Intention unterschiedlicher Darstellungsweisen zu beurteilen.",
+      "lessons": [
+        "pg11-demografie-diagramme-pruefen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-demografie-diagramme-pruefen untersucht Achsenstart, Zeitfenster und Bezugsgrößen demografischer Datenreihen im Diagramm-Prüflabor und Kriterienkatalog."
+    },
+    {
+      "track": "basis",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (zweistündig)",
+      "position": 4,
+      "competence": "reflektieren zentrale Ursachen des demografischen Wandels, um Möglichkeiten und Grenzen staatlicher Lenkung zu erkennen und eine aktuelle politische Maßnahme (z. B. im Bereich des generativen Verhaltens oder der Migration) zu bewerten.",
+      "lessons": [
+        "pg11-ursachen-demografischer-wandel"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-ursachen-demografischer-wandel analysiert Fertilität, Lebenserwartung und Migration samt grundrechtlichen Grenzen staatlicher Lenkung (Art. 6 GG)."
+    },
+    {
+      "track": "basis",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (zweistündig)",
+      "position": 5,
+      "competence": "analysieren mögliche Auswirkungen demografischer Entwicklungen auf unterschiedliche Lebensbereiche (z. B. Wohnungsmarkt, ÖPNV, Bildung), um die Bedeutung staatlichen Gestaltens für den Zusammenhalt der Gesellschaft zu erkennen.",
+      "lessons": [
+        "pg11-lebensbereiche-generationenvertrag",
+        "pg11-solidaritaet-zusammenhalt"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-lebensbereiche-generationenvertrag und pg11-solidaritaet-zusammenhalt erarbeiten Auswirkungen auf Wohnungsmarkt, ÖPNV, Bildung, Pflege und Daseinsvorsorge."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 1,
+      "competence": "untersuchen den Einfluss vor allem digitaler Medien auf die politische Willensbildung der Bevölkerung, um Medien verantwortungsvoll und reflektiert zu nutzen.",
+      "lessons": [
+        "pg11-medienlandschaft-wandel",
+        "pg11-digitaler-diskurs-einflussnahme",
+        "pg11-regulierung-desinformation-netz"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete Leitkompetenz zur reflektierten Nutzung digitaler Medien spannt den Bogen über Medienwandel, digitale Manipulation und Netzregulierung."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 2,
+      "competence": "recherchieren (z. B. durch Befragung verschiedener Alterskohorten wie Gleichaltrige, Eltern, Großeltern) wesentliche Entwicklungen in der Medienlandschaft und untersuchen deren Auswirkungen auf das Mediennutzungsverhalten.",
+      "lessons": [
+        "pg11-medienlandschaft-wandel"
+      ],
+      "status": "supported",
+      "evidence": "pg11-medienlandschaft-wandel erschließt Printkrise, duales System, Streaming und Bürgerjournalismus; die eigene Befragung verschiedener Alterskohorten findet außerhalb der App im Unterrichtsumfeld statt."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 3,
+      "competence": "setzen sich vor dem Hintergrund der Gewaltenteilung kritisch mit der wichtigen Rolle der Medien als „Vierte Gewalt im Staat“ auseinander.",
+      "lessons": [
+        "pg11-medien-vierte-gewalt"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-medien-vierte-gewalt prüft Pressefreiheit (Art. 5 GG), Pressekodex, fehlende Wahllegitimation und wirtschaftliche Abhängigkeiten der „Vierten Gewalt“."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 4,
+      "competence": "beschreiben die durch mediale Vermittlung bzw. durch die Selbstdarstellung von Politikerinnen und Politikern beeinflusste Wahrnehmung von Politik in der Öffentlichkeit, um die Darstellung politischer Vorgänge zu beurteilen.",
+      "lessons": [
+        "pg11-politik-inszenierung-medien"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-politik-inszenierung-medien analysiert Personalisierung, Pointierung und Infotainment im Politikvermittlungs-Labor samt Kriterienkatalog."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 5,
+      "competence": "analysieren Möglichkeiten und Gefahren der Einflussnahme auf den politischen Diskurs in digitalisierten Gesellschaften und erkennen wesentliche Auswirkungen auf die repräsentative Demokratie.",
+      "lessons": [
+        "pg11-digitaler-diskurs-einflussnahme"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-digitaler-diskurs-einflussnahme untersucht Wahl-O-Mat, Onlinebefragungen, Social Bots, Desinformation und Cyberangriffe im Diskurs-Labor."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 6,
+      "competence": "setzen sich kritisch mit der zunehmenden Bedeutung von Verschwörungsmythen auseinander, um deren Wirkmechanismen zu durchschauen und deren Einwirken auf die politische Willensbildung zu erkennen.",
+      "lessons": [
+        "pg11-verschwoerungsmythen-durchschauen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-verschwoerungsmythen-durchschauen deckt Immunisierungsstrategien sowie Gefahren von Holocaustleugnung (§ 130 StGB) und Reichsbürger-Mythen auf."
+    },
+    {
+      "track": "basis",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (zweistündig)",
+      "position": 7,
+      "competence": "diskutieren Regularien zum Schutz gegen Desinformation und den Missbrauch der Meinungsfreiheit im Netz, um deren Notwendigkeit und Grenzen zu begreifen.",
+      "lessons": [
+        "pg11-regulierung-desinformation-netz"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-regulierung-desinformation-netz wägt Strafrecht, Art. 5 Abs. 2 GG, EU Digital Services Act und Overblocking-Risiken in der Netzregulierungs-Waage ab."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 1,
+      "competence": "erfassen vor dem Hintergrund aktueller Herausforderungen für den demokratischen Rechtsstaat Maßnahmen und Strategien, diesen zu schützen, und reflektieren dabei auch Möglichkeiten persönlichen Engagements für die Demokratie.",
+      "lessons": [
+        "pg11-rechtsstaat-kennzeichen-herausforderungen",
+        "pg11-wehrhafte-demokratie-grundgesetz",
+        "pg11-ausgrenzung-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete Zielkompetenz zum Schutz des demokratischen Rechtsstaats verbindet Rechtsstaatsprinzipien, wehrhafte Demokratie und persönliches Eintreten gegen Ausgrenzung."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 2,
+      "competence": "erschließen (z. B. mithilfe eines Erklärvideos) Kennzeichen der Rechtsstaatlichkeit und erfassen aktuelle Herausforderungen für den Rechtsstaat (z. B. Spannungsfeld zwischen Freiheit und Sicherheit, juristische Verantwortung beim Einsatz von Algorithmen, Unschuldsvermutung und Pre-Crime-Instrumente), um die Notwendigkeit und die Grenzen staatlichen Handelns zu reflektieren.",
+      "lessons": [
+        "pg11-rechtsstaat-kennzeichen-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-rechtsstaat-kennzeichen-herausforderungen erschließt Rechtsweggarantie, Unschuldsvermutung, Pre-Crime und Algorithmen-Haftung im Rechtsstaat-Labor."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 3,
+      "competence": "diskutieren auf Grundlage aktueller Medienberichte Herausforderungen durch Extremismus, Fundamentalismus oder Terrorismus für die freiheitliche demokratische Grundordnung u. a. in Sozialen Medien, um das Erfordernis des Eintretens für demokratische Grundwerte zu erkennen.",
+      "lessons": [
+        "pg11-extremismus-fundamentalismus-terrorismus"
+      ],
+      "status": "supported",
+      "evidence": "pg11-extremismus-fundamentalismus-terrorismus grenzt Extremismus, Fundamentalismus und Terrorismus samt Social-Media-Strategien ab; das Auswerten tagesaktueller Medienberichte im Gespräch erfolgt im Unterricht."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 4,
+      "competence": "erarbeiten vor dem Hintergrund der Entstehungsbedingungen des Grundgesetzes wesentliche Kennzeichen und Möglichkeiten der wehrhaften Demokratie und diskutieren deren Wirksamkeit zum Schutz der freiheitlichen demokratischen Grundordnung.",
+      "lessons": [
+        "pg11-wehrhafte-demokratie-grundgesetz"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-wehrhafte-demokratie-grundgesetz erarbeitet Weimarer Lehren und prüft Art. 9 Abs. 2, Art. 18, Art. 20 Abs. 4, Art. 21 Abs. 2–4 sowie Art. 79 Abs. 3 GG im Prüfstand."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 5,
+      "competence": "analysieren staatliche und gesellschaftliche Strategien im Umgang mit alltäglichen Ausgrenzungen (z. B. Rassismus, Antisemitismus oder Sexismus) und erfassen Möglichkeiten des persönlichen Engagements für Minderheitenschutz und Gleichberechtigung im demokratischen Rechtsstaat.",
+      "lessons": [
+        "pg11-ausgrenzung-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-ausgrenzung-engagement untersucht Art. 3 GG, AGG, Antisemitismusbeauftragte und Zivilcourage gegen Rassismus, Antisemitismus und Sexismus."
+    },
+    {
+      "track": "basis",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (zweistündig)",
+      "position": 6,
+      "competence": "setzen sich mit Funktionsweisen (z. B. der gezielten Nutzung Sozialer Medien) und Zielen von Populismus in Deutschland und ggf. in Europa auseinander und diskutieren dessen mögliche Auswirkungen auf die Demokratie.",
+      "lessons": [
+        "pg11-populismus-funktionsweisen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-populismus-funktionsweisen erschließt Volk-gegen-Elite-Spaltung, Anti-Pluralismus, Social-Media-Strategien und Folgen für Gerichte und Medien in Europa."
+    },
+    {
+      "track": "basis",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (zweistündig)",
+      "position": 1,
+      "competence": "erfassen Möglichkeiten, auf kommunaler und auf Landesebene mitzuwirken, und verstehen den föderalen Aufbau unserer Demokratie als wichtiges Mittel der Gewaltenteilung und der demokratischen Mitbestimmung sowie als Ausdruck von Vielfalt.",
+      "lessons": [
+        "pg11-kommune-bayern-mitwirken",
+        "pg11-direkte-demokratie-bayern",
+        "pg11-foederalismus-vs-zentralismus"
+      ],
+      "status": "implemented",
+      "evidence": "Die Leitkompetenz zu Mitwirkung auf kommunaler und Landesebene sowie zum Föderalismus wird über Bayern-Beispiele, Direkte Demokratie und den Staatsformenvergleich eingelöst."
+    },
+    {
+      "track": "basis",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (zweistündig)",
+      "position": 2,
+      "competence": "diskutieren an einem Politikfeld (z. B. Umweltpolitik oder Integration) Chancen politischen Handelns auf kommunaler Ebene sowie im Freistaat Bayern, leiten daraus Möglichkeiten persönlicher Einflussnahme ab und reflektieren davon ausgehend das Verhältnis zwischen Interessendurchsetzung und Gemeinwohlorientierung in der repräsentativen Demokratie.",
+      "lessons": [
+        "pg11-kommune-bayern-mitwirken"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-kommune-bayern-mitwirken prüft Umwelt- und Integrationspolitik in Kommune und Freistaat Bayern sowie das Spannungsfeld von Einzelinteresse und Gemeinwohl."
+    },
+    {
+      "track": "basis",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (zweistündig)",
+      "position": 3,
+      "competence": "setzen sich mit Regelungen und einem konkreten Beispiel zu Bürgerbegehren und Bürgerentscheid oder zu Volksbegehren und Volksentscheid in Bayern auseinander, um Möglichkeiten direktdemokratischer Mitbestimmung kennenzulernen.",
+      "lessons": [
+        "pg11-direkte-demokratie-bayern"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-direkte-demokratie-bayern modelliert Bürgerbegehren/Bürgerentscheid (Art. 18a BayGO) und Volksbegehren/Volksentscheid (Art. 74 BV / BayLWG) im Prüfstand."
+    },
+    {
+      "track": "basis",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (zweistündig)",
+      "position": 4,
+      "competence": "entwickeln Szenarien zur Übertragbarkeit plebiszitärer Elemente auf Bundesebene (z. B. Einführung von Quoren, Beschränkung auf bestimmte Themenfelder), um deren Möglichkeiten und Grenzen auf gesamtdeutscher Ebene zu diskutieren.",
+      "lessons": [
+        "pg11-plebiszite-bundesebene"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-plebiszite-bundesebene entwickelt im Szenario-Labor Regeln zu Quoren, Themenausschlüssen und dreistufiger Beratung auf Bundesebene."
+    },
+    {
+      "track": "basis",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (zweistündig)",
+      "position": 5,
+      "competence": "vergleichen kriteriengeleitet (z. B. Bürgernähe, Gewaltenteilung, Partizipationsmöglichkeiten, Effizienz, Ideenwettbewerb und kulturelle Vielfalt) politisches Handeln in einem zentralistischen und einem föderalistischen Staat (z. B. in Form einer digitalen Pinnwand) und beurteilen so die Chancen der beiden ordnungspolitischen Positionen.",
+      "lessons": [
+        "pg11-foederalismus-vs-zentralismus"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-foederalismus-vs-zentralismus vergleicht Föderalismus und Zentralismus anhand aller sechs Kriterien im interaktiven Vergleichslabor."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 1,
+      "competence": "erkennen die politischen und gesellschaftlichen Auswirkungen von Globalisierungsprozessen und entwickeln ausgehend von der Auseinandersetzung mit den Vereinten Nationen eine Vorstellung von der Bedeutung multilateraler Kooperation.",
+      "lessons": [
+        "pg11-globalisierung-dimensionen",
+        "pg11-vereinte-nationen-aufbau",
+        "pg11-un-legitimation-durchsetzung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Zielkompetenz zu Globalisierungsfolgen und multilateraler Kooperation der UN wird über globale Dimensionen, Charta-Aufbau und Sicherheitsrats-Praxis eingelöst."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 2,
+      "competence": "diskutieren auf der Basis ihrer Kenntnisse globaler wirtschaftlicher Zusammenhänge deren soziale, kulturelle bzw. ökologische Auswirkungen in verschiedenen Regionen der Welt (z. B. Wandel von Rollenbildern, digitale Kommunikationsmedien, Transfer von Technologien, Klimawandel), um ein differenziertes Bild von Globalisierungsprozessen zu gewinnen.",
+      "lessons": [
+        "pg11-globalisierung-dimensionen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-globalisierung-dimensionen arbeitet soziale, kulturelle (Rollenbilder, digitale Medien) und ökologische Auswirkungen (Technologietransfer, Klimawandel) heraus."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 3,
+      "competence": "erkennen angesichts einer globalen Herausforderung wie Klimawandel oder Migration Möglichkeiten und Grenzen politischer Einflussnahme auf die Folgen der Globalisierung, um das Spannungsfeld zwischen nationalstaatlichen, bilateralen und multilateralen Regelungen zu reflektieren.",
+      "lessons": [
+        "pg11-globalisierung-steuerungsebenen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-globalisierung-steuerungsebenen analysiert Klimawandel und Migration im Steuerungs-Labor zwischen nationalen, bilateralen und multilateralen Regeln."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 4,
+      "competence": "ermitteln (z. B. ausgehend von UN-Charta und einem Struktogramm) Ziele, Aufbau und zentrale Handlungsmöglichkeiten der Vereinten Nationen, um deren Rolle als Forum multilateraler Kooperation zu erkennen.",
+      "lessons": [
+        "pg11-vereinte-nationen-aufbau"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-vereinte-nationen-aufbau ermittelt anhand der UN-Charta und des Organigramms Ziele, Hauptorgane und Handlungsmöglichkeiten der Vereinten Nationen."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 5,
+      "competence": "untersuchen an aktuellen Beispielen Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit von Entscheidungen der Vereinten Nationen, um deren Potenzial für eine positive Gestaltung der Globalisierung zu diskutieren.",
+      "lessons": [
+        "pg11-un-legitimation-durchsetzung"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-un-legitimation-durchsetzung prüft Legitimation, Veto nach Art. 27 Abs. 3 UN-Charta und Durchsetzbarkeit (Kapitel VI vs. VII) im Sicherheitsrats-Simulator."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 6,
+      "competence": "erfassen Tendenzen zur Renationalisierung und Regionalisierung unter anderem als Reaktion auf Auswirkungen der Globalisierung und reflektieren den Identitätsbegriff vor dem Hintergrund regionaler, nationaler und globaler Einflüsse.",
+      "lessons": [
+        "pg11-renationalisierung-identitaet"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-renationalisierung-identitaet grenzt Renationalisierung von Regionalisierung/Glokalisierung ab und reflektiert regionale, nationale und globale Identität."
+    },
+    {
+      "track": "basis",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (zweistündig)",
+      "position": 7,
+      "competence": "ermitteln (z. B. auf Grundlage geeigneter Interviews oder Onlinediskussionen) die Argumente von Globalisierungsbefürwortern sowie -kritikern und führen davon ausgehend eine Diskussion, ggf. eine Talkshow, durch, um den Einfluss der Globalisierung für Frieden und Demokratie in der Welt zu bewerten.",
+      "lessons": [
+        "pg11-globalisierung-kontroverse"
+      ],
+      "status": "supported",
+      "evidence": "pg11-globalisierung-kontroverse stellt Argumente von Befürwortern und Kritikern zu Frieden und Demokratie bereit; eine Talkshow oder Debatte wird in der Lerngruppe geführt."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 1,
+      "competence": "untersuchen Auswirkungen des demografischen Wandels auf den gesellschaftlichen Zusammenhalt, vollziehen die Bedeutung staatlichen Gestaltens nach und erkennen Solidarität als zentralen gesellschaftlichen Wert.",
+      "lessons": [
+        "pg11-bevoelkerungsstruktur-altersaufbau",
+        "pg11-lebensbereiche-generationenvertrag",
+        "pg11-solidaritaet-zusammenhalt"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete SWG-Leitkompetenz wird über Bevölkerungsstruktur, Generationenvertrag und staatliche Solidaritätssicherung vollständig abgedeckt."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 2,
+      "competence": "erschließen durch Auswerten grafischer Darstellungen wesentliche Faktoren der Bevölkerungsstruktur und Grundzüge der Bevölkerungsentwicklung in Deutschland, um zu erwartende Auswirkungen auf den Altersaufbau und die geographische Verteilung der Bevölkerung zu erkennen sowie die damit verbundenen Herausforderungen zu beurteilen.",
+      "lessons": [
+        "pg11-bevoelkerungsstruktur-altersaufbau"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-bevoelkerungsstruktur-altersaufbau erschließt Altersaufbau, Haushaltsgröße und räumliche Verteilung im Altersaufbau-Modell."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 3,
+      "competence": "untersuchen die Aufbereitung demografischer Datenreihen (u. a. Entwicklung der Geburtenrate) in verschiedenen Diagrammen oder Schaubildern, um den Aussagewert und die Intention unterschiedlicher Darstellungsweisen zu beurteilen.",
+      "lessons": [
+        "pg11-demografie-diagramme-pruefen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-demografie-diagramme-pruefen untersucht Datenreihen (u. a. Geburtenrate), Achsenschnitt und Darstellungsintention im Diagramm-Prüflabor."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 4,
+      "competence": "reflektieren zentrale Ursachen des demografischen Wandels, um grundsätzliche Möglichkeiten und Grenzen staatlicher Lenkung zu diskutieren und eine aktuelle politische Maßnahme (z. B. im Bereich des generativen Verhaltens oder der Migration) zu bewerten.",
+      "lessons": [
+        "pg11-ursachen-demografischer-wandel"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-ursachen-demografischer-wandel reflektiert Ursachen des Wandels sowie Möglichkeiten und Grenzen bei Familien- und Migrationspolitik."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 5,
+      "competence": "informieren sich über eine familienpolitische Maßnahme aus der jüngsten Vergangenheit in Deutschland, um deren Auswirkungen auf die demografische Situation zu beurteilen und Grenzen staatlicher Einflussnahme auf das Privatleben zu reflektieren.",
+      "lessons": [
+        "pg11-familienpolitik-privatleben"
+      ],
+      "status": "supported",
+      "evidence": "pg11-familienpolitik-privatleben analysiert Elterngeld (BEEG) und Kita-Rechtsanspruch samt Schutzgrenze des Privatlebens (Art. 6 GG); tagesaktuelle Evaluationen werden im Unterricht recherchiert."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 6,
+      "competence": "setzen sich mit einer Theorie zum Wertewandel auseinander, um das Spannungsverhältnis von Bewahrung und Veränderung in der Gesellschaft nachzuvollziehen.",
+      "lessons": [
+        "pg11-wertewandel-theorien"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-wertewandel-theorien erschließt Ingleharts Postmaterialismus-Theorie (Mangel-/Sozialisationshypothese) und Klages’ Wertesynthese."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 7,
+      "competence": "ermitteln mithilfe aktueller Materialien Facetten des Wertewandels in der Gesellschaft, erkennen, dass dieser zugleich Ursache und Folge soziokulturellen Wandels ist und reflektieren dabei Optionen für die eigene Lebensgestaltung.",
+      "lessons": [
+        "pg11-wertewandel-individualisierung"
+      ],
+      "status": "supported",
+      "evidence": "pg11-wertewandel-individualisierung analysiert Enttraditionalisierung und Individualisierung für eigene Lebensentwürfe; aktuelle Studien und Alltagsmaterialien ergänzt der Unterricht."
+    },
+    {
+      "track": "swg",
+      "lb": "1",
+      "section": "PuG11 Lernbereich 1: Die Bedeutung der demografischen Entwicklung für den gesellschaftlichen Zusammenhalt verstehen (SWG)",
+      "position": 8,
+      "competence": "analysieren mögliche Auswirkungen demografischer Entwicklungen auf unterschiedliche Lebensbereiche (z. B. Wohnungsmarkt, ÖPNV, Bildung), um die Bedeutung staatlichen Gestaltens für den Zusammenhalt der Gesellschaft zu erkennen.",
+      "lessons": [
+        "pg11-lebensbereiche-generationenvertrag",
+        "pg11-solidaritaet-zusammenhalt"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-lebensbereiche-generationenvertrag und pg11-solidaritaet-zusammenhalt untersuchen Wohnungsmarkt, ÖPNV, Bildung, Generationenvertrag und Daseinsvorsorge."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 1,
+      "competence": "untersuchen den Einfluss vor allem digitaler Medien auf die politische Willensbildung der Bevölkerung, um Medien verantwortungsvoll und reflektiert zu nutzen.",
+      "lessons": [
+        "pg11-medienlandschaft-wandel",
+        "pg11-digitaler-diskurs-einflussnahme",
+        "pg11-regulierung-desinformation-netz"
+      ],
+      "status": "implemented",
+      "evidence": "Die Leitkompetenz zum Einfluss digitaler Medien auf die Willensbildung verbindet Medienwandel, digitale Teilhabe/Manipulation und Netzregulierung."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 2,
+      "competence": "recherchieren (z. B. durch Befragung verschiedener Alterskohorten wie Gleichaltrige, Eltern, Großeltern), wesentliche Entwicklungen in der Medienlandschaft und untersuchen deren Auswirkungen auf das Mediennutzungsverhalten.",
+      "lessons": [
+        "pg11-medienlandschaft-wandel"
+      ],
+      "status": "supported",
+      "evidence": "pg11-medienlandschaft-wandel bereitet Medienwandel und Kohortenvergleich auf; die eigene Befragung von Gleichaltrigen, Eltern und Großeltern findet im Umfeld und Unterricht statt."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 3,
+      "competence": "setzen sich vor dem Hintergrund der Gewaltenteilung kritisch mit der wichtigen Rolle der Medien als „Vierte Gewalt im Staat“ auseinander und vergleichen die Rolle der Medien in unterschiedlichen Staatsformen, um die Bedeutung freier Medien in demokratischen Staaten wertzuschätzen.",
+      "lessons": [
+        "pg11-medien-vierte-gewalt",
+        "pg11-medien-staatsformen-vergleich"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-medien-vierte-gewalt prüft die Rolle als „Vierte Gewalt“ und pg11-medien-staatsformen-vergleich vergleicht Medien in Demokratien, autoritären und totalitären Staaten."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 4,
+      "competence": "beschreiben die durch mediale Vermittlung bzw. durch die Selbstdarstellung von Politikerinnen und Politikern beeinflusste Wahrnehmung von Politik in der Öffentlichkeit, um die Darstellung politischer Vorgänge zu beurteilen.",
+      "lessons": [
+        "pg11-politik-inszenierung-medien"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-politik-inszenierung-medien analysiert mediale Politikvermittlung, Personalisierung und Infotainment im Labor samt Kriterienkatalog."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 5,
+      "competence": "analysieren Möglichkeiten und Gefahren der Einflussnahme auf den politischen Diskurs in digitalisierten Gesellschaften und erkennen wesentliche Auswirkungen auf die repräsentative Demokratie und auf das Vertrauen der Bürgerinnen und Bürger in die freiheitliche demokratische Grundordnung.",
+      "lessons": [
+        "pg11-digitaler-diskurs-einflussnahme"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-digitaler-diskurs-einflussnahme untersucht Chancen (Wahl-O-Mat) und Gefahren (Bots, Desinformation, Hacks) für Demokratie und Vertrauen in die FDGO."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 6,
+      "competence": "erkennen Chancen für politischen Meinungsaustausch und persönliche Meinungsbildung durch digitale Möglichkeiten der Teilhabe am politischen Diskurs, um Medien verantwortungsbewusst und reflektiert zu nutzen.",
+      "lessons": [
+        "pg11-digitale-teilhabe-inklusion"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-digitale-teilhabe-inklusion erarbeitet positive digitale Mitwirkung in Parteien/Verbänden sowie Barrierefreiheit (Leichte Sprache, Untertitel, Screenreader, Gebärdensprache)."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 7,
+      "competence": "setzen sich kritisch mit der zunehmenden Bedeutung von Verschwörungsmythen auseinander, um deren Wirkmechanismen zu durchschauen und deren Einwirken auf die politische Willensbildung zu erkennen.",
+      "lessons": [
+        "pg11-verschwoerungsmythen-durchschauen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-verschwoerungsmythen-durchschauen entlarvt Wirkmechanismen und Gefahrenpotenzial rassistischer, antisemitischer und staatsfeindlicher Verschwörungsmythen."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 8,
+      "competence": "bewerten Erscheinungsformen (z. B. die Bezeichnungen „Lügenpresse“, „System-Medien“) und mögliche Ursachen für den Glaubwürdigkeitsverlust und die Skepsis gegenüber Medien in Teilen der Gesellschaft, um das Bedrohungspotenzial dieser Entwicklung für das Grundrecht auf Meinungs- und Pressefreiheit zu erkennen.",
+      "lessons": [
+        "pg11-medienskepsis-pressefreiheit"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-medienskepsis-pressefreiheit bewertet Kampfbegriffe wie „Lügenpresse“ oder „System-Medien“, Ursachen des Vertrauensverlusts und die Bedrohung für Art. 5 GG."
+    },
+    {
+      "track": "swg",
+      "lb": "2",
+      "section": "PuG11 Lernbereich 2: Politische Willensbildung im Medienzeitalter reflektieren (SWG)",
+      "position": 9,
+      "competence": "diskutieren Regularien zum Schutz gegen Desinformation und den Missbrauch der Meinungsfreiheit im Netz, um deren Notwendigkeit und Grenzen zu begreifen.",
+      "lessons": [
+        "pg11-regulierung-desinformation-netz"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-regulierung-desinformation-netz diskutiert Strafrecht, Art. 5 Abs. 2 GG und DSA zwischen Schutzpflicht und Overblocking."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 1,
+      "competence": "erfassen vor dem Hintergrund aktueller Herausforderungen für den demokratischen Rechtsstaat Maßnahmen und Strategien, diesen zu schützen, und reflektieren dabei auch Möglichkeiten persönlichen Engagements für die Demokratie.",
+      "lessons": [
+        "pg11-rechtsstaat-kennzeichen-herausforderungen",
+        "pg11-wehrhafte-demokratie-grundgesetz",
+        "pg11-ausgrenzung-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete SWG-Kompetenz bündelt Rechtsstaatsmerkmale, wehrhafte Demokratie und persönliches Eintreten gegen Ausgrenzung und Spaltung."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 2,
+      "competence": "erschließen (z. B. mithilfe eines Erklärvideos) Kennzeichen der Rechtsstaatlichkeit und erfassen aktuelle Herausforderungen für den Rechtsstaat (z. B. Spannungsfeld zwischen Freiheit und Sicherheit, juristische Verantwortung beim Einsatz von Algorithmen, Unschuldsvermutung und Pre-Crime-Instrumente), um die Notwendigkeit und die Grenzen staatlichen Handelns zu reflektieren und Szenarien zur Weiterentwicklung des Rechtsstaats nachzuvollziehen.",
+      "lessons": [
+        "pg11-rechtsstaat-kennzeichen-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-rechtsstaat-kennzeichen-herausforderungen prüft Kennzeichen, Pre-Crime, Algorithmen-Haftung und Weiterentwicklungsszenarien im Rechtsstaats-Labor."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 3,
+      "competence": "erkennen, dass Recht in einem demokratischen Staat einerseits individuelle Freiheit einschränkt und andererseits eine Schutz- und Ordnungsfunktion übernimmt und die Freiheit aller sichert, um so das Leben in einem Rechtsstaat wertzuschätzen.",
+      "lessons": [
+        "pg11-recht-freiheit-schutzfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-recht-freiheit-schutzfunktion erarbeitet an Art. 2 Abs. 1 GG und Alltagsbeispielen die Doppelrolle von Recht als Freiheitsgrenze und Schutz-/Ordnungsfunktion."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 4,
+      "competence": "diskutieren auf Grundlage aktueller Medienberichte Herausforderungen durch Extremismus, Fundamentalismus und Terrorismus für die freiheitliche demokratische Grundordnung u. a. in Sozialen Medien, um das Erfordernis des Eintretens für demokratische Grundwerte zu erkennen.",
+      "lessons": [
+        "pg11-extremismus-fundamentalismus-terrorismus"
+      ],
+      "status": "supported",
+      "evidence": "pg11-extremismus-fundamentalismus-terrorismus klärt Begriffe und Gegenstrategien; das Auswerten tagesaktueller Medienberichte wird im Unterricht durchgeführt."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 5,
+      "competence": "erarbeiten vor dem Hintergrund der Entstehungsbedingungen des Grundgesetzes wesentliche Kennzeichen und Möglichkeiten der wehrhaften Demokratie und diskutieren deren Wirksamkeit zum Schutz der freiheitlichen demokratischen Grundordnung.",
+      "lessons": [
+        "pg11-wehrhafte-demokratie-grundgesetz"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-wehrhafte-demokratie-grundgesetz prüft Entstehungsbedingungen des Grundgesetzes sowie Art. 9 Abs. 2, 18, 20 Abs. 4, 21 Abs. 2–4 und 79 Abs. 3 GG im Prüfstand."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 6,
+      "competence": "analysieren staatliche und gesellschaftliche Strategien im Umgang mit alltäglichen Ausgrenzungen (z. B. Rassismus, Antisemitismus oder Sexismus) und erfassen Möglichkeiten des persönlichen Engagements für Minderheitenschutz und Gleichberechtigung im demokratischen Rechtsstaat.",
+      "lessons": [
+        "pg11-ausgrenzung-engagement"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-ausgrenzung-engagement untersucht staatliche (Art. 3 GG, AGG) und zivilgesellschaftliche Strategien gegen Rassismus, Antisemitismus und Sexismus."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 7,
+      "competence": "vergleichen Möglichkeiten der staatlichen Einwirkung auf das menschliche Verhalten im Spannungsfeld zwischen Verboten und Strafandrohung einerseits und der Schaffung von Anreizen andererseits, um den Wert eigenverantwortlichen Handelns im Rahmen staatlicher Regelungen zu erkennen.",
+      "lessons": [
+        "pg11-steuerung-verbot-anreiz"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-steuerung-verbot-anreiz vergleicht Ordnungsrecht, Anreizsteuerung und Eigenverantwortung am Beispiel Klimaschutz im Steuerungslabor."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 8,
+      "competence": "setzen sich mit Funktionsweisen (z. B. der gezielten Nutzung Sozialer Medien) und Zielen von Populismus in Deutschland und in Europa auseinander und diskutieren dessen mögliche Auswirkungen auf die Demokratie.",
+      "lessons": [
+        "pg11-populismus-funktionsweisen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-populismus-funktionsweisen analysiert Wirkmechanismen und europäische Beispiele von Populismus samt Kriterienkatalog."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 9,
+      "competence": "analysieren aktuelle Tendenzen zur Spaltung der Gesellschaft (z. B. im Bereich der Migration oder des Umgangs mit Pandemien), um die Notwendigkeit von konstruktiver Lösungsorientierung und Kompromissfähigkeit für die Funktionsfähigkeit einer Demokratie zu erfassen.",
+      "lessons": [
+        "pg11-gesellschaftliche-spaltung-kompromiss"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-gesellschaftliche-spaltung-kompromiss untersucht Polarisierung etwa bei Migration und Pandemien sowie Kompromissfähigkeit als Stabilitätsbedingung."
+    },
+    {
+      "track": "swg",
+      "lb": "3",
+      "section": "PuG11 Lernbereich 3: Für den demokratischen Rechtsstaat eintreten (SWG)",
+      "position": 10,
+      "competence": "erproben in einem politischen Argumentationstraining Strategien, um eigene Interessen zu artikulieren, um für demokratische und rechtsstaatliche Grundwerte einzustehen.",
+      "lessons": [
+        "pg11-argumentationstraining-demokratie"
+      ],
+      "status": "supported",
+      "evidence": "pg11-argumentationstraining-demokratie trainiert die vier Gesprächsschritte gegen „Stammtischparolen“ schriftlich und in der Reihenfolgewerkstatt; das mündliche Training erfolgt im Unterricht."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 1,
+      "competence": "erfassen Möglichkeiten, auf kommunaler und auf Landesebene mitzuwirken, und verstehen den föderalen Aufbau unserer Demokratie als wichtiges Mittel der Gewaltenteilung und der demokratischen Mitbestimmung als Ausdruck von Vielfalt.",
+      "lessons": [
+        "pg11-kommune-bayern-mitwirken",
+        "pg11-direkte-demokratie-bayern",
+        "pg11-foederalismus-vs-zentralismus"
+      ],
+      "status": "implemented",
+      "evidence": "Die übergeordnete Leitkompetenz zu Mitwirkung in Kommune/Land und Föderalismus als Gewaltenteilung ist in allen Teilmodulen abgebildet."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 2,
+      "competence": "diskutieren an einem Politikfeld (z. B. Umweltpolitik oder Integration) Chancen politischen Handelns auf kommunaler Ebene sowie im Freistaat Bayern, leiten daraus Möglichkeiten persönlicher Einflussnahme ab und reflektieren davon ausgehend das Verhältnis zwischen Interessendurchsetzung und Gemeinwohlorientierung in der repräsentativen Demokratie.",
+      "lessons": [
+        "pg11-kommune-bayern-mitwirken"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-kommune-bayern-mitwirken analysiert Umwelt- und Integrationspolitik in Kommune und Freistaat Bayern im Verhältnis von Interesse und Gemeinwohl."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 3,
+      "competence": "erproben (z. B. im Rahmen eines Planspiels oder eines Workshops) Ideen für eine Beteiligung von Jugendlichen im kommunalen Bereich, um Möglichkeiten der Mitgestaltung zu reflektieren.",
+      "lessons": [
+        "pg11-jugendbeteiligung-kommune"
+      ],
+      "status": "supported",
+      "evidence": "pg11-jugendbeteiligung-kommune stellt Konzepte zu Jugendrat, Jugendforum und Jugendbudget bereit; das kooperative Planspiel bzw. der Workshop vor Ort bleibt im Unterricht."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 4,
+      "competence": "reflektieren (z. B. ausgehend von einem Expertengespräch oder dem Besuch einer Gemeinde- oder Stadtratssitzung) die Handlungsmöglichkeiten der Kommunal- oder Landespolitik vor Ort, um die direkte Erfahrbarkeit demokratischer Entscheidungsprozesse als Wert an sich und als Ausdruck von Bürgernähe wertzuschätzen.",
+      "lessons": [
+        "pg11-kommunalpolitik-vor-ort"
+      ],
+      "status": "supported",
+      "evidence": "pg11-kommunalpolitik-vor-ort bereitet Aufgabenbereiche, Beobachtungs- und Interviewfragen vor; der reale Besuch einer Ratssitzung bzw. das Expertengespräch erfolgt vor Ort."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 5,
+      "competence": "setzen sich mit Regelungen und einem konkreten Beispiel zu Bürgerbegehren und Bürgerentscheid und zu Volksbegehren und Volksentscheid in Bayern auseinander, um Möglichkeiten direktdemokratischer Mitbestimmung kennenzulernen.",
+      "lessons": [
+        "pg11-direkte-demokratie-bayern"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-direkte-demokratie-bayern behandelt sowohl Bürgerbegehren/Bürgerentscheid (Art. 18a BayGO) als auch Volksbegehren/Volksentscheid (Art. 74 f. BV) interaktiv."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 6,
+      "competence": "entwickeln Szenarien zur Übertragbarkeit plebiszitärer Elemente auf Bundesebene (z. B. Einführung von Quoren, Beschränkung auf bestimmte Themenfelder), um deren Möglichkeiten und Grenzen auf gesamtdeutscher Ebene zu diskutieren.",
+      "lessons": [
+        "pg11-plebiszite-bundesebene"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-plebiszite-bundesebene entwirft Szenarien mit Quoren, Themenausschlüssen und dreistufiger Beratung für die Bundesebene."
+    },
+    {
+      "track": "swg",
+      "lb": "4",
+      "section": "PuG11 Lernbereich 4: Die föderale Demokratie Deutschlands mitgestalten (SWG)",
+      "position": 7,
+      "competence": "vergleichen kriteriengeleitet (z. B. Bürgernähe, Gewaltenteilung, Partizipationsmöglichkeiten, Effizienz, Ideenwettbewerb und kulturelle Vielfalt) politisches Handeln in einem zentralistischen und einem föderalistischen Staat (z. B. in Form einer digitalen Pinnwand) und beurteilen so die Chancen der beiden ordnungspolitischen Positionen.",
+      "lessons": [
+        "pg11-foederalismus-vs-zentralismus"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-foederalismus-vs-zentralismus vergleicht föderalistische und zentralistische Ordnungen kriteriengeleitet im Labor."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 1,
+      "competence": "erkennen die politischen und gesellschaftlichen Auswirkungen von Globalisierungsprozessen und entwickeln ausgehend von einer Auseinandersetzung mit den Vereinten Nationen eine Vorstellung von der Bedeutung multilateraler Kooperation.",
+      "lessons": [
+        "pg11-globalisierung-dimensionen",
+        "pg11-vereinte-nationen-aufbau",
+        "pg11-un-legitimation-durchsetzung"
+      ],
+      "status": "implemented",
+      "evidence": "Die Leitkompetenz zu Globalisierung und multilateraler Kooperation der UN wird in den Kern- und Vertiefungslektionen zu LB 5 eingelöst."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 2,
+      "competence": "diskutieren auf der Basis ihrer Kenntnisse globaler wirtschaftlicher Zusammenhänge deren soziale, kulturelle bzw. ökologische Auswirkungen in verschiedenen Regionen der Welt (z. B. Wandel von Rollenbildern, digitale Kommunikationsmedien, Transfer von Technologien, Klimawandel), um ein differenziertes Bild von Globalisierungsprozessen zu gewinnen.",
+      "lessons": [
+        "pg11-globalisierung-dimensionen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-globalisierung-dimensionen diskutiert soziale, kulturelle und ökologische Folgen globaler Wirtschaft in verschiedenen Weltregionen."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 3,
+      "competence": "erkennen angesichts einer globalen Herausforderung wie Klimawandel oder Migration Möglichkeiten und Grenzen politischer Einflussnahme auf die Folgen der Globalisierung, um das Spannungsfeld zwischen nationalstaatlichen, bilateralen und multilateralen Regelungen zu reflektieren.",
+      "lessons": [
+        "pg11-globalisierung-steuerungsebenen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-globalisierung-steuerungsebenen untersucht Klimawandel und Migration im Spannungsfeld nationaler, bilateraler und multilateraler Regelungen."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 4,
+      "competence": "ermitteln (z. B. ausgehend von UN-Charta und einem Struktogramm) Ziele, Aufbau und zentrale Handlungsmöglichkeiten der Vereinten Nationen, um deren Rolle als Forum multilateraler Kooperation zu erkennen.",
+      "lessons": [
+        "pg11-vereinte-nationen-aufbau"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-vereinte-nationen-aufbau ermittelt anhand der UN-Charta und des Organigramms Ziele, Hauptorgane und Handlungsmöglichkeiten der UN."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 5,
+      "competence": "untersuchen an aktuellen Beispielen Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit von Entscheidungen der Vereinten Nationen, um deren Potenzial für eine positive Gestaltung der Globalisierung zu diskutieren.",
+      "lessons": [
+        "pg11-un-legitimation-durchsetzung"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-un-legitimation-durchsetzung prüft Legitimation, Abstimmungsregeln (Art. 27 Abs. 3 UN-Charta) und Durchsetzbarkeit im Sicherheitsrats-Simulator."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 6,
+      "competence": "erfassen die Bedeutung der Ziele für nachhaltige Entwicklung der Vereinten Nationen (SDG) und untersuchen die Arbeit einer UN-Hilfsorganisation, um zu einem umfassenden Bild der Bedeutung der Vereinten Nationen zu kommen.",
+      "lessons": [
+        "pg11-un-sdg-hilfsorganisationen"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-un-sdg-hilfsorganisationen erarbeitet die 17 Ziele für nachhaltige Entwicklung (Agenda 2030) sowie Arbeitsweise und Finanzierung von UNICEF."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 7,
+      "competence": "diskutieren vor dem Hintergrund ihrer Kenntnisse über Aufbau und Handlungsmöglichkeiten der Vereinten Nationen einen aktuellen Reformvorschlag für die UN, um die Komplexität des Systems nachzuvollziehen.",
+      "lessons": [
+        "pg11-un-reformvorschlaege"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-un-reformvorschlaege diskutiert G4-Vorschlag, Uniting for Consensus, Vetobegrenzung und die Änderungshürde nach Art. 108 UN-Charta."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 8,
+      "competence": "erfassen Tendenzen zur Renationalisierung und Regionalisierung unter anderem als Reaktion auf Auswirkungen der Globalisierung und reflektieren den Identitätsbegriff vor dem Hintergrund regionaler, nationaler und globaler Einflüsse.",
+      "lessons": [
+        "pg11-renationalisierung-identitaet"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-renationalisierung-identitaet analysiert Renationalisierung, Regionalisierung und mehrdimensionale Identität."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 9,
+      "competence": "ermitteln (z. B. auf Grundlage geeigneter Interviews oder Onlinediskussionen) die Argumente von Globalisierungsbefürwortern sowie -kritikern und führen davon ausgehend eine Diskussion, ggf. eine Talkshow, durch, um den Einfluss der Globalisierung für Frieden und Demokratie in der Welt zu bewerten.",
+      "lessons": [
+        "pg11-globalisierung-kontroverse"
+      ],
+      "status": "supported",
+      "evidence": "pg11-globalisierung-kontroverse liefert Argumente beider Seiten zu Frieden und Demokratie; eine kontroverse Talkshow findet in der Lerngruppe statt."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 10,
+      "competence": "setzen sich mit der Idee von Global Governance auseinander, um Anknüpfungspunkte, Möglichkeiten und Hemmnisse dieses Konzeptes nachzuvollziehen.",
+      "lessons": [
+        "pg11-global-governance-idee"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-global-governance-idee untersucht Mehrebenen-Steuerung und nichtstaatliche Akteure („Regieren ohne Weltregierung“) samt Hemmnissen."
+    },
+    {
+      "track": "swg",
+      "lb": "5",
+      "section": "PuG11 Lernbereich 5: Die politische Gestaltung globalen Zusammenlebens reflektieren (SWG)",
+      "position": 11,
+      "competence": "analysieren Formen von internationalen Regimen und Global Governance, um deren Beitrag zur Verminderung von globalen Gefährdungen zu beurteilen.",
+      "lessons": [
+        "pg11-internationale-regime-praxis"
+      ],
+      "status": "implemented",
+      "evidence": "pg11-internationale-regime-praxis analysiert Montreal-Protokoll und Pariser Klimaabkommen im Regime-Wirksamkeitslabor."
+    }
+  ]
+}
