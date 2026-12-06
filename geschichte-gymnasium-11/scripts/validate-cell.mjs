@@ -12,6 +12,7 @@ assert.equal(mapping.approved, null);
 assert.equal(mapping.status, "proposal-only");
 assert.deepEqual(mapping.sources, []);
 assert.deepEqual(mapping.rows, []);
+assert.ok(!("replaces" in tile));
 assert.ok(!("retired_items" in tile));
 assert.ok(
   tile.atoms.every((atom) =>

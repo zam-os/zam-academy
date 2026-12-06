@@ -29,7 +29,7 @@ npm run build
 npm run package:zip
 ```
 
-Der Entwicklungsserver nutzt Port `5356`. Der Single-File-Build in
+Der Entwicklungsserver nutzt Port `5357`. Der Single-File-Build in
 `dist/index.html` läuft offline. Das ZIP enthält App, Starter und `cell.json`
 unter `release/ZAM-Academy-Geschichte-11-Gymnasium-offline.zip`.
 Verlinkte Archiv- und Fachseiten öffnen erst nach einem Klick und benötigen
@@ -43,9 +43,9 @@ mit Verweis auf die zugehörige Lektion.
 ## Quellen und Migrationsbestand
 
 Alle Sach- und Quellenlinks werden in der App als externe Belege angezeigt;
-die App selbst sendet keine Anfragen. Verfasste Fall- und Beispielbiografien
-sind ausdrücklich als Lernmaterial gekennzeichnet und werden nicht als
-Originalquellen ausgegeben.
+die App selbst sendet keine Anfragen. Verfasste Fälle sind ausdrücklich als
+Lernmaterial gekennzeichnet. Belegte Ausschnitte tragen Urheber, Datum,
+Fundstelle und die Kennzeichnung ihres Quellenkontexts.
 
 Der vorhandene alte Grade-11-Geschichtsbestand in `zam-os/zam` behandelt
 Reichsgründung, Bismarck, Imperialismus und den Ersten Weltkrieg. Er ist

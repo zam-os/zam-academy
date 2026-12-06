@@ -50,6 +50,7 @@ gegen die Verlinkung geprüft:
 | Geschichtskultur | `Geschichte und Erinnerung | bpb.de` |
 | Anne Frank | `Wer ist Anne Frank? | Anne Frank Haus` |
 | Kolonialpolitik | `LeMO Zeitstrahl - Kaiserreich - Außenpolitik - Kolonialpolitik` |
+| Völkermord an Herero und Nama | `LeMO Zeitstrahl - Kaiserreich - Außenpolitik - Herero-Krieg 1904` |
 | Holocaust | `Einführung in den Holocaust | Holocaust-Enzyklopädie` |
 | Stolpersteine | `Startseite | Stolpersteine` |
 | Holocaustleugnung | `Holocaust denial / History / Auschwitz-Birkenau` |
@@ -58,20 +59,23 @@ gegen die Verlinkung geprüft:
 | Neuanfänge | `Portal Neuanfänge: Neuanfänge` |
 | Fachliteratur Gastarbeiter | `Gastarbeiter – Historisches Lexikon Bayerns` |
 | Fachliteratur Vertriebene | `Flüchtlinge und Vertriebene – Historisches Lexikon Bayerns` |
-| Hugenotten | `Deutsche Hugenotten-Gesellschaft e.V. - Geschäftsstelle - Öffnungszeiten - Präsident` |
+| Hugenotten | `Deutsche Hugenotten-Gesellschaft e.V. - Geschichte der Hugenotten - Überblick` |
+| Erlangen 1686 | `Erlangen – Wikipedia` |
+| Salzburger Exulanten | `Salzburger Exulanten – Wikipedia` |
 | Auswandererhaus | `Durch Raum und Zeit – Deutsches Auswandererhaus Bremerhaven` |
 | Flucht und Vertreibung | `LeMO Kapitel: Flucht und Vertreibung` |
 | Arbeitsmigration | `LeMO Jahreschronik 1955` |
 | Migration und Integration | `Migration und Integration | Themen | bpb.de` |
 
-Verfasste Übungsfälle und die Beispielbiografie sind in der App ausdrücklich
-als solche bezeichnet. Originalquellen werden nicht als lokal eingebettete
-Inhalte ausgegeben; externe Links öffnen erst auf Klick.
+Verfasste Übungsfälle sind in der App ausdrücklich als solche bezeichnet. Der
+kurze, belegte Ausschnitt zur Online-Biografie trägt Urheber, Abrufdatum,
+Fundstelle und Quellenkontext. Externe Links öffnen erst auf Klick.
 
 ## Altbestand
 
 `zam-os/zam` wurde auf Commit
-`215ee0dc470436bc38286b52fad5e5f8630db8d4` geprüft. Vorhanden ist nur
+`215ee0dc470436bc38286b52fad5e5f8630db8d4` geprüft. Unter den nach Jahrgang 11
+benannten Geschichte-Zellen ist nur
 `de-by:gymnasium-11-geschichte-reichsgruendung-bismarck-imperialismus-erster-weltkrieg`.
 Die vier Items behandeln Reichsgründung, Bismarcks Bündnissystem,
 Imperialismus, Ersten Weltkrieg und 1917. Das aktuelle
@@ -79,6 +83,17 @@ Geschichte-11-Curriculum behandelt sie nicht; sie sind bereits als vier
 Kategorie-C-Fälle in
 [`geschichte-gymnasium-8/replaces-de-by.json`](../geschichte-gymnasium-8/replaces-de-by.json)
 erfasst und bleiben dort aktiv.
+
+Die beiden Nachbarjahrgangszellen wurden ebenfalls betrachtet:
+
+| Zelle | Berührende alte Items | Vorläufige Einordnung und noch offene Frage |
+| --- | --- | --- |
+| Grade 11 · Reichsgründung, Bismarck, Imperialismus, Erster Weltkrieg | 4 Items, bereits im Grade-8-Mapping als C/`keep-active` erfasst | Eine erneute Bestandszeile würde dieselben Historien zwei Paketen zuordnen. **Thomas zu entscheiden: Soll die vorhandene Zuordnung ausschließlich im Grade-8-Mapping bleiben, wie hier umgesetzt?** |
+| Grade 12 · Weimar, Nationalsozialismus und Shoah | 4 Items zu WRV/Präsidialregime, Machterhalt 1933, NS-Ideologie und Shoah | Sie lehren politische Ereignis- und Ideologiegeschichte; G11 fragt nach Erinnerung, Leugnung und Quellenkritik. Kein neues Item bewahrt die vollständige Altfrage. **Thomas zu entscheiden: Soll die Zelle trotzdem mit vier C/`keep-active`-Zeilen in dieses Mapping aufgenommen werden?** |
+| Grade 13 · Nachkriegszeit, Kalter Krieg und deutsche Einheit | 4 Items zu doppelter Staatsgründung/Mauerbau, Grundlagenvertrag, Art. 23 GG und Zwei-plus-vier-Vertrag | G11 verwendet 1949, 1953, 1972, 1989 und 1990 als erinnerungskulturelle Grunddaten. Die alten atomaren bzw. zusammengesetzten Rechts- und Ereigniskarten fragen sachlich weiter und bleiben ohne gleichwertigen vollständigen Nachfolger. **Thomas zu entscheiden: Soll die Zelle trotzdem mit vier C/`keep-active`-Zeilen in dieses Mapping aufgenommen werden?** |
+
+Bis zu dieser ausdrücklichen Entscheidung wird keine Nachbarjahrgangskarte
+eingereiht, übertragen oder stillgelegt.
 
 Die neue Datei
 [`replaces-de-by.json`](../geschichte-gymnasium-11/replaces-de-by.json) hat

@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/geschichte-gymnasium-11/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5356,
+    port: 5357,
     open: false,
   },
   build: {

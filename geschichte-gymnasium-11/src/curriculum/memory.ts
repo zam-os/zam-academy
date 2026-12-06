@@ -139,15 +139,15 @@ export const MEMORY = [
   lesson(1, {
     id: "koloniale-erinnerung",
     title: "Kolonialgeschichte: Erinnerung und Verantwortung",
-    period: "19. Jahrhundert bis zur Gegenwart",
+    period: "1884–1919 und Gegenwart",
     intro: "Wie verändern koloniale Spuren in Städten aktuelle Gespräche über Erinnerung, Restitution und Verantwortung?",
     paragraphs: [
-      "Deutsche Kolonialherrschaft beruhte im 19. Jahrhundert auf militärischer Gewalt, wirtschaftlicher Ausbeutung und rassistischen Hierarchien. Objekte, Straßennamen und Denkmäler können Spuren dieser Geschichte tragen. Ein Gegenstand im Museum zeigt nicht nur Handwerk oder Herkunft, sondern auch die historischen Bedingungen seines Erwerbs.",
+      "Deutsche Schutzgebiete bestanden von 1884 bis 1919. Deutsche Kolonialherrschaft beruhte auf militärischer Gewalt, wirtschaftlicher Ausbeutung und rassistischen Hierarchien. Im sogenannten Deutsch-Südwestafrika ermordeten deutsche Truppen 1904 bis 1908 einen großen Teil der Herero und Nama. Der Völkermord und spätere Erinnerungspolitik in Namibia und Deutschland verbinden historische Anerkennung, Entschädigung und Verantwortung.",
       "Erinnerung bedeutet deshalb, Perspektiven der betroffenen Gesellschaften sichtbar zu machen und Besitzansprüche, Gewalt und wirtschaftlichen Nutzen zu untersuchen. Restitution ist eine mögliche Antwort: Eigentum wird an die Herkunftsgesellschaft zurückgegeben, wenn sein kolonialer Entzug und heutige rechtliche sowie gesellschaftliche Fragen geklärt sind. Entschädigungen berühren ebenfalls Verantwortung, Anerkennung und politische Verhandlungen.",
       "Ein Denkmal kann kollektive Werte seiner Aufstellungszeit vermitteln. Heute kann eine Tafel den historischen Kontext erklären, eine Umbenennung oder ein Ortswechsel kann Diskussionen ermöglichen. Ein verantwortliches Urteil trennt historische Information, gegenwärtige Wirkung und die Beteiligung der Betroffenen; es behandelt keine Maßnahme als automatisch ausreichend.",
     ],
     takeaway: "Erinnern an Kolonialgeschichte verbindet historisches Wissen mit Verantwortung gegenüber Betroffenen. Umgänge mit Objekten und Straßen brauchen belegte Herkunft und transparente Gründe.",
-    sourceIds: ["kolonialismus", "geschichtskultur"],
+    sourceIds: ["kolonialismus", "herero-nama", "geschichtskultur"],
     check: [
       "Welche Frage ist für die Debatte um ein koloniales Objekt besonders wichtig?",
       "Unter welchen Bedingungen wurde das Objekt erworben und welche Ansprüche stellen Herkunftsgesellschaften?",
@@ -163,8 +163,8 @@ export const MEMORY = [
       [
         ["Ein Inventar dokumentiert, wie ein koloniales Museumsgut erworben wurde.", 0, "Das Inventar ist Ausgangspunkt der Provenienzforschung."],
         ["Eine Straße heißt weiterhin nach einem Kolonialoffizier.", 1, "Die Benennung prägt heutiges öffentliches Gedächtnis."],
-        ["Vereine, Nachfahrinnen und Herkunftsgesellschaften diskutieren eine Rückgabe.", 2, "Beteiligung verbindet Forschung und Verantwortung."],
-        ["Ein Denkmal nennt den Geehrten, aber nicht seine kolonialen Taten.", 1, "Die öffentliche Auswahl blendet einen entscheidenden Kontext aus."],
+        ["Herero- und Nama-Vertretungen verhandeln Erinnerung, Rückgabe oder Anerkennung mit deutschen Stellen.", 2, "Beteiligung verbindet die Folgen des Völkermords von 1904 bis 1908 mit heutiger Verantwortung."],
+        ["Ein Denkmal nennt den Geehrten, aber nicht seine Rolle im Kolonialkrieg.", 1, "Die öffentliche Auswahl blendet einen entscheidenden Kontext aus."],
       ],
       "Eine Maßnahme ist kein Ersatz für Forschung. Erst mit Belegen lässt sich prüfen, ob Kontextualisierung, Rückgabe, Umbenennung oder ein anderer Weg angemessen ist.",
     ),
@@ -206,7 +206,7 @@ export const MEMORY = [
       "Was leistet eine Erinnerungsform?",
       ["Individualisierte Biografie", "Gemeinsamer Gedenkort", "Filmische oder digitale Rekonstruktion"],
       [
-        ["Ein Stein nennt Lea Meyer, Deportationsdatum und letzten selbst gewählten Wohnort.", 0, "Name und Ort binden Erinnerung an eine Lebensgeschichte."],
+        ["Ein verfasstes Übungsbeispiel nennt Lea Meyer, ein Deportationsdatum und einen letzten selbst gewählten Wohnort.", 0, "Der erfundene Name ist ausdrücklich als Beispiel markiert; reale Stolpersteine binden Name und Ort an belegte Lebensgeschichten."],
         ["Ein zentrales Denkmal schafft Raum für öffentliches, gemeinsames Gedenken.", 1, "Der Ort trägt kollektive Erinnerung ohne eine einzelne Biografie."],
         ["Ein Interview-Ausschnitt wird mit Daten und Fragen zur Entstehung begleitet.", 2, "Das Medium verbindet Zeugnis und heutige Vermittlung."],
         ["Eine nachgestellte Szene wird ohne Hinweis als Originalaufnahme veröffentlicht.", 2, "Gerade die fehlende Kennzeichnung zeigt die Gefahr der Rekonstruktion."],
@@ -267,7 +267,7 @@ export const MEMORY = [
     transfer: [
       "In einer Kommentarspalte wird ein komplexer Gedenkort mit dem Schlagwort „Lügenpresse“ bestritten. Wie reagierst du, ohne den Inhalt zu verstärken?",
       ["Welche Plattformregeln und Begleitheinstellungen gelten?", "Wie kann eine sachliche Korrektur knapp sein?"],
-      "Ich markiere die Falschbehauptung als antidemokratische Leugnung, verweise auf eine verifizierte Fachseite und ergänze höchstens einen konkreten Belegtyp. Wo Wiederholung der Aussage Schaden oder Reichweite erhöht, nutze ich Meldefunktionen und informiere die verantwortliche Stelle.",
+      "Ich markiere die Falschbehauptung als antisemitische Holocaustleugnung, verweise auf eine verifizierte Fachseite und ergänze höchstens einen konkreten Belegtyp. Wo Wiederholung der Aussage Schaden oder Reichweite erhöht, nutze ich Meldefunktionen und informiere die verantwortliche Stelle.",
       ["Ich benenne die manipulative Kategorie.", "Ich verweise auf belastbare Information.", "Ich berücksichtige Betroffene und Reichweite."],
     ],
   }),
@@ -367,8 +367,8 @@ export const MEMORY = [
     period: "von Stauferzeit und Kaiserreich bis zur deutschen Einheit",
     intro: "Wie verhindern wir, dass historische Daten bloße Listen bleiben?",
     paragraphs: [
-      "Daten markieren Stationen, nicht ganze Erklärungen. Um 1200 stand die Stauferherrschaft in einer kulturell produktiven Phase; 1871 entstand das Deutsche Kaiserreich. 1914 bis 1918 bezeichnet die Zeit des Ersten Weltkriegs. Die Ernennung Hitlers zum Reichskanzler am 30. Januar 1933 eröffnete die NS-Diktatur, die Novemberpogrome vom 9. November 1938 markierten eine Radikalisierung der antisemitischen Verfolgung.",
-      "Der Zweite Weltkrieg dauerte von 1939 bis 1945. Das Attentat vom 20. Juli 1944 und die bedingungslose Kapitulation am 8. und 9. Mai 1945 gehören zu Kriegs- und Widerstandsgeschichte, aber zeigen unterschiedliche Akteure und Folgen. Danach entstanden 1949 zwei deutsche Staaten. Der 17. Juni 1953 markiert den Aufstand gegen das SED-Regime, 1972 den Grundlagenvertrag, der 9. November 1989 die Öffnung der Berliner Grenze und der 3. Oktober 1990 die deutsche Einheit.",
+      "Daten markieren Stationen, nicht ganze Erklärungen. Um 1200 stand die Stauferherrschaft in einer kulturell produktiven Phase; 1871 entstand das Deutsche Kaiserreich. 1914 bis 1918 bezeichnet die Zeit des Ersten Weltkriegs. Reichspräsident Hindenburg ernannte Hitler am 30. Januar 1933 zum Reichskanzler; in den folgenden Monaten bauten die Nationalsozialisten die Diktatur aus. Die Novemberpogrome vom 9. November 1938 markierten eine Radikalisierung der antisemitischen Verfolgung.",
+      "Der Zweite Weltkrieg dauerte von 1939 bis 1945. Das Attentat vom 20. Juli 1944 und die bedingungslose Kapitulation am 8. und 9. Mai 1945 gehören zu Kriegs- und Widerstandsgeschichte, aber zeigen unterschiedliche Akteure und Folgen. Danach entstanden 1949 zwei deutsche Staaten. Der 17. Juni 1953 markiert den Aufstand gegen das SED-Regime, 1972 den Grundlagenvertrag. Am 9. November 1989 begann mit der Öffnung der Berliner Grenzübergänge die Öffnung der innerdeutschen Grenze; weitere Übergänge folgten. Der 3. Oktober 1990 wurde zum Tag der Deutschen Einheit.",
       "Reflektiertes Nutzen bedeutet, zu jedem Datum eine Ursache, ein Ereignis und eine Folge zu verbinden und Begriffe wie Adel, Antisemitismus, Entkolonialisierung, Holocaust oder Shoa, Quellen und Staatssicherheit genau einzuordnen. Bei Gedenkdaten gehört außerdem die Geschichtskulturfrage dazu: Warum wird ein Ereignis öffentlich erinnert, und aus wessen Perspektive?",
     ],
     takeaway: "Binde jedes Datum an Akteure, Ursache und Wirkung. Begriffe schärfen Kategorien; Geschichtskultur untersucht zusätzlich, warum und wie ein Datum heute erinnert wird.",
@@ -385,10 +385,10 @@ export const MEMORY = [
     workshop: timeline(
       [
         ["Erster Weltkrieg, 1914 bis 1918.", "Der Krieg prägte Gesellschaften und politische Ordnungen in Europa grundlegend."],
-        ["Hitler wird am 30. Januar 1933 Reichskanzler.", "Das Datum bezeichnet den Beginn der nationalsozialistischen Machtergreifung im institutionellen Sinn."],
+        ["Hindenburg ernennt Hitler am 30. Januar 1933 zum Reichskanzler.", "Das Datum ist der Beginn der Errichtung der NS-Diktatur; die Verfassungsordnung wurde in den folgenden Monaten ausgehöhlt."],
         ["Novemberpogrome am 9. November 1938.", "Antisemitische Verfolgung wird in organisierter Gewalt massiv verschärft."],
         ["Aufstand gegen das SED-Regime am 17. Juni 1953.", "Der Protest wird von sowjetischen Truppen und DDR-Organen niedergeschlagen."],
-        ["Öffnung der Berliner Grenze am 9. November 1989.", "Der Grenzübertritt folgt der Protestdynamik und führt noch nicht allein zur staatlichen Einheit."],
+        ["Öffnung der innerdeutschen Grenze am 9. November 1989.", "In Berlin öffneten sich die Grenzübergänge und wurden in dieser Nacht zum sichtbaren Zeichen; weitere innerdeutsche Übergänge folgten."],
         ["Der Beitritt wird am 3. Oktober 1990 wirksam.", "Deutschland ist staatlich vereint; das Datum wird offiziell als Tag der Deutschen Einheit erinnert."],
       ],
       "Eine Zeitleiste wird historisch erst dann nützlich, wenn jedes Ereignis mit Bedeutung, Akteuren und Folgen erläutert ist.",
@@ -400,10 +400,10 @@ export const MEMORY = [
       ["Ich nenne alle drei Daten im richtigen Zusammenhang.", "Ich verbinde sie mit Akteuren oder Folgen.", "Ich vermeide die Gleichsetzung unterschiedlicher Ereignisse."],
     ],
     transfer: [
-      "Ein Museum nennt am 9. November den Mauerfall, die Novemberpogrome und die Reichsgründung nicht weiter. Erkläre, warum diese Ereignisse trotz desselben Kalendertags getrennt erläutert werden müssen.",
-      ["Welche Ereignisse gehören zu welchen Jahren und Akteuren?", "Welche Gefahr hat eine gemeinsame Andeutung?"],
-      "Der 9. November trägt sehr unterschiedliche Bedeutungen: 1918 politische Umbrüche am Kriegsende, 1923 einen gescheiterten NS-Putsch, 1938 antisemitische Gewalt und 1989 die Öffnung der Berliner Grenzübergänge. Eine Ausstellung muss Jahr, Akteure und Folgen trennen, statt feierliche und verbrecherische Erinnerungen zu vermischen.",
-      ["Ich ordne gleiche Kalendertage verschiedenen Jahren zu.", "Ich nenne die unterschiedliche politische Bedeutung.", "Ich begründe getrennte Erinnerungsweisen."],
+      "Ein Museum verwechselt in einer Zeittafel 18. Januar 1871 und 9. November: Es stellt Reichsgründung, Novemberpogrome und Grenzöffnung unter denselben Kalendertag. Berichtige die Tafel und begründe, warum die Trennung nötig ist.",
+      ["An welchem Datum wurde das Deutsche Kaiserreich proklamiert?", "Welche Ereignisse liegen tatsächlich am 9. November?"],
+      "Die Reichsgründung wurde am 18. Januar 1871 in Versailles proklamiert. Am 9. November liegen unter anderem 1918 die Ausrufung der Republik, 1923 der gescheiterte Hitlerputsch, 1938 die Novemberpogrome und 1989 die Öffnung der Berliner Grenzübergänge. Die Ausstellung muss Jahr, Akteure und Folgen trennen, statt unterschiedliche Erinnerungen oder Taten zu vermischen.",
+      ["Ich ordne die Reichsgründung dem 18. Januar 1871 zu.", "Ich ordne mindestens zwei 9.-November-Ereignisse richtig ein.", "Ich begründe die getrennte Erinnerung."],
     ],
   }),
 ];

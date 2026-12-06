@@ -28,6 +28,14 @@ const expectedIds = [
   "migrationsdaten-begriffe",
 ];
 
+const ULID_CHARS = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+function decodeUlidTime(id: string): number {
+  return [...id.slice(0, 10)].reduce(
+    (value, char) => value * 32 + ULID_CHARS.indexOf(char),
+    0,
+  );
+}
+
 describe("curriculum and source integrity", () => {
   it("pins all lesson anchors and the two official learning areas", () => {
     expect(LESSONS.map((lesson) => lesson.id)).toEqual(expectedIds);
@@ -74,6 +82,16 @@ describe("curriculum and source integrity", () => {
       expect(label).toBeTruthy();
       expect(definition).toBeTruthy();
       expect(findLesson(id)).toBeDefined();
+    }
+    for (const term of [
+      "König und Kaiser",
+      "Adel, Bürger und Stände",
+      "Ghetto",
+      "Vertrag von Versailles",
+      "Mauerbau",
+      "„Volksgemeinschaft“",
+    ]) {
+      expect(GLOSSARY.some(([label]) => label === term)).toBe(true);
     }
   });
 });
@@ -189,10 +207,18 @@ describe("progress and publication contract", () => {
     for (const [index, atom] of cell.atoms.entries()) {
       const lesson = LESSONS[index];
       expect(atom.id).toMatch(ulid);
+      expect(decodeUlidTime(atom.id)).toBeGreaterThanOrEqual(Date.UTC(2020, 0, 1));
+      expect(decodeUlidTime(atom.id)).toBeLessThanOrEqual(Date.now() + 86_400_000);
       expect(seen.has(atom.id)).toBe(false);
       expect(atom.title).toBe(lesson.title);
       expect(atom.source_link).toBe(lessonLink(lesson.id));
-      for (const edge of atom.prerequisites) expect(preceding.has(edge.atom_id)).toBe(true);
+      for (const edge of atom.prerequisites) {
+        expect(preceding.has(edge.atom_id)).toBe(true);
+        expect(edge.rationale).not.toBe(
+          "Die frühere Lektion erklärt einen Begriff oder einen historischen Zusammenhang für diese Lektion.",
+        );
+        expect(edge.rationale.length).toBeGreaterThan(35);
+      }
       expect(atom.curricula).toContainEqual(expect.objectContaining({
         provider: "lehrplanplus-bayern",
         grade: 11,
@@ -207,6 +233,8 @@ describe("progress and publication contract", () => {
       ]);
       for (const item of atom.practice_items) {
         expect(item.id).toMatch(ulid);
+        expect(decodeUlidTime(item.id)).toBeGreaterThanOrEqual(Date.UTC(2020, 0, 1));
+        expect(decodeUlidTime(item.id)).toBeLessThanOrEqual(Date.now() + 86_400_000);
         expect(seen.has(item.id)).toBe(false);
         expect(item.source_link).toBe(atom.source_link);
         if (item.tier === "tier1_fast") {
@@ -220,6 +248,7 @@ describe("progress and publication contract", () => {
       }
     }
     expect(seen.size).toBe(60);
+    expect(cell).not.toHaveProperty("replaces");
     expect(cell).not.toHaveProperty("retired_items");
   });
 

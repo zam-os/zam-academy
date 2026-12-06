@@ -31,6 +31,11 @@
       "checked": "2026-12-06"
     },
     {
+      "uri": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/herero-krieg-1904",
+      "label": "DHM · Herero-Krieg 1904",
+      "checked": "2026-12-06"
+    },
+    {
       "uri": "https://encyclopedia.ushmm.org/content/de/article/introduction-to-the-holocaust",
       "label": "USHMM · Einführung in den Holocaust",
       "checked": "2026-12-06"
@@ -71,8 +76,18 @@
       "checked": "2026-12-06"
     },
     {
-      "uri": "https://www.hugenotten.de/",
-      "label": "Deutsche Hugenotten-Gesellschaft",
+      "uri": "https://www.hugenotten.de/hugenotten/geschichte.php",
+      "label": "Deutsche Hugenotten-Gesellschaft · Überblick",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Erlangen",
+      "label": "Erlangen · Wikipedia",
+      "checked": "2026-12-06"
+    },
+    {
+      "uri": "https://de.wikipedia.org/wiki/Salzburger_Exulanten",
+      "label": "Salzburger Exulanten · Wikipedia",
       "checked": "2026-12-06"
     },
     {
@@ -98,8 +113,8 @@
   ],
   "atoms": [
     {
-      "id": "06H4QRGRJP3B93DAG6YZ19X94M",
-      "atom_uri": "urn:zam:atom:06H4QRGRJP3B93DAG6YZ19X94M",
+      "id": "01M963P2NDBNM13JVYBS9P87V5",
+      "atom_uri": "urn:zam:atom:01M963P2NDBNM13JVYBS9P87V5",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-erinnern-und-orientieren",
       "title": "Wie wird aus Vergangenheit Geschichte?",
@@ -127,7 +142,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRJR585NSA7YXPE7FDRC",
+          "id": "01M963P2NDV17E56PAB08F8WQA",
           "slug": "g11-erinnern-und-orientieren-narratives-konstrukt",
           "language": "de",
           "tier": "tier1_fast",
@@ -146,7 +161,7 @@
           }
         },
         {
-          "id": "06H4QRGRJXDRT1X3SYBK6DT90G",
+          "id": "01M963P2ND37ZXHFY525FJH0FR",
           "slug": "g11-erinnern-und-orientieren-quelle-erzaehlung",
           "language": "de",
           "tier": "tier1_fast",
@@ -165,7 +180,7 @@
           }
         },
         {
-          "id": "06H4QRGRK0JQQC8A5A94263ZQ4",
+          "id": "01M963P2NDBZ761356RVQ3C84W",
           "slug": "g11-erinnern-und-orientieren-fiktion-pruefen",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -179,8 +194,8 @@
       ]
     },
     {
-      "id": "06H4QRGRK47PXKVBP0TGRWRBQ4",
-      "atom_uri": "urn:zam:atom:06H4QRGRK47PXKVBP0TGRWRBQ4",
+      "id": "01M963P2NEJNG6ESWWZMA0FVSM",
+      "atom_uri": "urn:zam:atom:01M963P2NEJNG6ESWWZMA0FVSM",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-digitale-geschichtsnarrationen",
       "title": "Digitale Geschichte kritisch lesen",
@@ -190,9 +205,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=digitale-geschichtsnarrationen",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRJP3B93DAG6YZ19X94M",
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Das Grundmodell von Quelle, Auswahl und Narration wird beim Prüfen digitaler Darstellung wiederverwendet."
         }
       ],
       "curricula": [
@@ -214,7 +229,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRK8VPBPB6YPFR0CC9PW",
+          "id": "01M963P2NEAB9TYYTBGNQ6C72M",
           "slug": "g11-digitale-geschichtsnarrationen-provenienz",
           "language": "de",
           "tier": "tier1_fast",
@@ -233,7 +248,7 @@
           }
         },
         {
-          "id": "06H4QRGRKDTC7F025QB7XKTT8R",
+          "id": "01M963P2NEX9R26XB8AVD0YSAJ",
           "slug": "g11-digitale-geschichtsnarrationen-reichweite",
           "language": "de",
           "tier": "tier1_fast",
@@ -252,7 +267,7 @@
           }
         },
         {
-          "id": "06H4QRGRKJ19JY8B7GN4MVGB9R",
+          "id": "01M963P2NE5QAZWNW30FRXS759",
           "slug": "g11-digitale-geschichtsnarrationen-kurzvideo",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -266,8 +281,8 @@
       ]
     },
     {
-      "id": "06H4QRGRKNGJH9BG0ANMKVQHFC",
-      "atom_uri": "urn:zam:atom:06H4QRGRKNGJH9BG0ANMKVQHFC",
+      "id": "01M963P2NEFS49H4QPD71TF4FG",
+      "atom_uri": "urn:zam:atom:01M963P2NEFS49H4QPD71TF4FG",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-mittelalter-im-heute",
       "title": "Das Mittelalter in Spiel, Fest und Film",
@@ -277,9 +292,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=mittelalter-im-heute",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRK47PXKVBP0TGRWRBQ4",
+          "atom_id": "01M963P2NEJNG6ESWWZMA0FVSM",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Populäre Mittelalterbilder in Spielen und Filmen werden mit denselben Kriterien für Ausschnitt, Perspektive und Belege geprüft."
         }
       ],
       "curricula": [
@@ -301,7 +316,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRKT6DSY3TXQ1AB9EGCC",
+          "id": "01M963P2NE1QCJ5XGK34T21PQN",
           "slug": "g11-mittelalter-im-heute-popular",
           "language": "de",
           "tier": "tier1_fast",
@@ -320,7 +335,7 @@
           }
         },
         {
-          "id": "06H4QRGRKZ9F3ZQVHNY293H4P0",
+          "id": "01M963P2NEKJCRV4EFBZDZVW7X",
           "slug": "g11-mittelalter-im-heute-wissenschaft",
           "language": "de",
           "tier": "tier1_fast",
@@ -339,7 +354,7 @@
           }
         },
         {
-          "id": "06H4QRGRM2XE0W4RRTJ1PNAT00",
+          "id": "01M963P2NESND79CY8JKS3NQ2D",
           "slug": "g11-mittelalter-im-heute-mittelalter-bild",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -353,8 +368,8 @@
       ]
     },
     {
-      "id": "06H4QRGRM4SJVPGTKAM4RYW074",
-      "atom_uri": "urn:zam:atom:06H4QRGRM4SJVPGTKAM4RYW074",
+      "id": "01M963P2NEM1EKWBKVXHPX41JE",
+      "atom_uri": "urn:zam:atom:01M963P2NEM1EKWBKVXHPX41JE",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-koloniale-erinnerung",
       "title": "Kolonialgeschichte: Erinnerung und Verantwortung",
@@ -364,9 +379,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRKNGJH9BG0ANMKVQHFC",
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die Unterscheidung von Quelle, Narration und Erinnerung trägt die Verantwortungsdebatte über koloniale Objekte."
         }
       ],
       "curricula": [
@@ -388,7 +403,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRMBYF2831TDRDBKE87R",
+          "id": "01M963P2NEQT3GQC7RS9MV1NDR",
           "slug": "g11-koloniale-erinnerung-provenienz",
           "language": "de",
           "tier": "tier1_fast",
@@ -407,7 +422,7 @@
           }
         },
         {
-          "id": "06H4QRGRMC8TRN4MWE3MTYCPYW",
+          "id": "01M963P2NEWNA3AFRB1J4CHF01",
           "slug": "g11-koloniale-erinnerung-restitution",
           "language": "de",
           "tier": "tier1_fast",
@@ -426,22 +441,22 @@
           }
         },
         {
-          "id": "06H4QRGRMGZYFMJ0TJXT4XWF3M",
+          "id": "01M963P2NE8C7ZBS5GRV97BB8F",
           "slug": "g11-koloniale-erinnerung-denkmal",
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=koloniale-erinnerung",
-          "question": "Welche Maßstäbe helfen bei der Entscheidung über ein Kolonialdenkmal?",
-          "concept": "Historischer Befund, heutige Wirkung, Perspektiven Betroffener und konkrete Teilnahme am Verfahren.",
+          "question": "Welche Maßstäbe helfen bei der Entscheidung über ein Kolonialdenkmal zum Völkermord an den Herero und Nama?",
+          "concept": "Historischer Befund 1904–1908, heutige Wirkung, Perspektiven Betroffener und konkrete Teilnahme am Verfahren.",
           "materiality": "material",
-          "sample_solution": "Ich prüfe die belegten Taten und Herkunft, höre betroffene Gesellschaften und Nachfahrengruppen und begründe dann Kontextualisierung, Ortswechsel oder Rücknahme fallbezogen."
+          "sample_solution": "Ich ordne die Kolonialgewalt 1904 bis 1908 und die Provenienz des Denkmals ein, höre Herero, Nama und Nachfahrengruppen und begründe dann Kontextualisierung, Ortswechsel oder Rücknahme fallbezogen."
         }
       ]
     },
     {
-      "id": "06H4QRGRMN4VHPT88WMWF5B6N0",
-      "atom_uri": "urn:zam:atom:06H4QRGRMN4VHPT88WMWF5B6N0",
+      "id": "01M963P2NE0EJ3KJH5J0RE7YNG",
+      "atom_uri": "urn:zam:atom:01M963P2NE0EJ3KJH5J0RE7YNG",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-holocaust-erinnern",
       "title": "Holocaust und Shoa erinnern",
@@ -451,9 +466,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaust-erinnern",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRM4SJVPGTKAM4RYW074",
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Vergleiche von Mahnmal, Biografie und digitalen Formen setzen die Grundbegriffe der Geschichtskultur voraus."
         }
       ],
       "curricula": [
@@ -475,7 +490,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRMTQ4G5A0RG8TT8Y71G",
+          "id": "01M963P2NECH7F684275P24KHR",
           "slug": "g11-holocaust-erinnern-stolperstein",
           "language": "de",
           "tier": "tier1_fast",
@@ -494,7 +509,7 @@
           }
         },
         {
-          "id": "06H4QRGRMWB8HJQ794FDK9C24W",
+          "id": "01M963P2NE8RGQY4TC6BH194W8",
           "slug": "g11-holocaust-erinnern-gedenkformen",
           "language": "de",
           "tier": "tier1_fast",
@@ -513,7 +528,7 @@
           }
         },
         {
-          "id": "06H4QRGRN31EY7GH5WT8PNR3FR",
+          "id": "01M963P2NEW6K436MS7KKSB5NT",
           "slug": "g11-holocaust-erinnern-filmquelle",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -527,8 +542,8 @@
       ]
     },
     {
-      "id": "06H4QRGRN5CB0CTBNE88MQ3CD8",
-      "atom_uri": "urn:zam:atom:06H4QRGRN5CB0CTBNE88MQ3CD8",
+      "id": "01M963P2NEQ1B43DN5SXRTJX0B",
+      "atom_uri": "urn:zam:atom:01M963P2NEQ1B43DN5SXRTJX0B",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-holocaustleugnung",
       "title": "Leugnung und Relativierung erkennen",
@@ -538,9 +553,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRMN4VHPT88WMWF5B6N0",
+          "atom_id": "01M963P2NE0EJ3KJH5J0RE7YNG",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die Kenntnis verantwortlicher Erinnerungsformen bildet den Hintergrund für die Prüfung von Leugnung und Relativierung."
         }
       ],
       "curricula": [
@@ -562,7 +577,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRNAJ769S3VCY9XR4C40",
+          "id": "01M963P2NEQNEBCWZDK1EV481B",
           "slug": "g11-holocaustleugnung-belege",
           "language": "de",
           "tier": "tier1_fast",
@@ -581,7 +596,7 @@
           }
         },
         {
-          "id": "06H4QRGRNC19ASMDXH5NRNRD3M",
+          "id": "01M963P2NENPWYB81R69RVGDHZ",
           "slug": "g11-holocaustleugnung-manipulation",
           "language": "de",
           "tier": "tier1_fast",
@@ -600,22 +615,22 @@
           }
         },
         {
-          "id": "06H4QRGRNGV3YNHVYBDS28YW70",
+          "id": "01M963P2NEEC9J4FAGVTTVCD9K",
           "slug": "g11-holocaustleugnung-reaktion",
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=holocaustleugnung",
           "question": "Wie reagierst du auf eine leugnende Online-Behauptung, ohne sie zu verstärken?",
-          "concept": "Methode und Falschbehauptung knapp benennen, seriöse Gegenbelege verlinken und Betroffene schützen.",
+          "concept": "Antisemitische Leugnung knapp benennen, seriöse Gegenbelege verlinken und Betroffene schützen.",
           "materiality": "material",
-          "sample_solution": "Ich wiederhole den Wortlaut nur soweit nötig, kennzeichne die Verzerrung, verweise auf Fachquellen und nutze gegebenenfalls Meldewege statt öffentlicher Verstärkung."
+          "sample_solution": "Ich wiederhole den Wortlaut nur soweit nötig, kennzeichne ihn als antisemitische Holocaustleugnung, verweise auf Fachquellen und nutze gegebenenfalls Meldewege statt öffentlicher Verstärkung."
         }
       ]
     },
     {
-      "id": "06H4QRGRNM9WFEQV00ZXD3WBJ0",
-      "atom_uri": "urn:zam:atom:06H4QRGRNM9WFEQV00ZXD3WBJ0",
+      "id": "01M963P2NETY0P82G57ZEDYWT8",
+      "atom_uri": "urn:zam:atom:01M963P2NETY0P82G57ZEDYWT8",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-ddr-zeitzeugnisse",
       "title": "Erinnerungen an die DDR untersuchen",
@@ -625,9 +640,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=ddr-zeitzeugnisse",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRN5CB0CTBNE88MQ3CD8",
+          "atom_id": "01M963P2NEJNG6ESWWZMA0FVSM",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Für Zeitzeugeninterviews gelten dieselben Fragen nach Herkunft, Auswahl, Medium und späterer Deutung."
         }
       ],
       "curricula": [
@@ -649,7 +664,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRNR8NN4G33SG10EA0QC",
+          "id": "01M963P2NEFP6VBVPYW9RXZQ80",
           "slug": "g11-ddr-zeitzeugnisse-staerke",
           "language": "de",
           "tier": "tier1_fast",
@@ -668,7 +683,7 @@
           }
         },
         {
-          "id": "06H4QRGRNZ3ZB0GDYK97N9VE78",
+          "id": "01M963P2NETD7JWCAATH1Y5870",
           "slug": "g11-ddr-zeitzeugnisse-vergleich",
           "language": "de",
           "tier": "tier1_fast",
@@ -687,7 +702,7 @@
           }
         },
         {
-          "id": "06H4QRGRP22FEXJ37B46DJAS3M",
+          "id": "01M963P2NEQ5Q0XMJ4EWE8X7QR",
           "slug": "g11-ddr-zeitzeugnisse-narration",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -701,8 +716,8 @@
       ]
     },
     {
-      "id": "06H4QRGRP5H7VQ7BFD23P6NSS4",
-      "atom_uri": "urn:zam:atom:06H4QRGRP5H7VQ7BFD23P6NSS4",
+      "id": "01M963P2NEDBQDM9WK0V1EPZKQ",
+      "atom_uri": "urn:zam:atom:01M963P2NEDBQDM9WK0V1EPZKQ",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-individuelles-kollektives-gedaechtnis",
       "title": "Individuelles und kollektives Gedächtnis",
@@ -712,9 +727,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=individuelles-kollektives-gedaechtnis",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRNM9WFEQV00ZXD3WBJ0",
+          "atom_id": "01M963P2NDBNM13JVYBS9P87V5",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die Begriffe Narration und Erinnerung werden hier in individuelle und kollektive Gedächtnisformen ausdifferenziert."
         }
       ],
       "curricula": [
@@ -736,7 +751,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRPA32V4R8V1R5F5QQV0",
+          "id": "01M963P2NEA53PQ4GMMR72JQ2Y",
           "slug": "g11-individuelles-kollektives-gedaechtnis-individuell",
           "language": "de",
           "tier": "tier1_fast",
@@ -755,7 +770,7 @@
           }
         },
         {
-          "id": "06H4QRGRPE50QHZ7RG8M3HDAQC",
+          "id": "01M963P2NE1BQGR9A0YC7CQMAG",
           "slug": "g11-individuelles-kollektives-gedaechtnis-kollektiv",
           "language": "de",
           "tier": "tier1_fast",
@@ -774,7 +789,7 @@
           }
         },
         {
-          "id": "06H4QRGRPJ5WCNKAGBK1KPT5P0",
+          "id": "01M963P2NEWXSRDK9YVC4XFBHQ",
           "slug": "g11-individuelles-kollektives-gedaechtnis-gedenktag",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -788,8 +803,8 @@
       ]
     },
     {
-      "id": "06H4QRGRPQJFZ5GY8N1EB72RZW",
-      "atom_uri": "urn:zam:atom:06H4QRGRPQJFZ5GY8N1EB72RZW",
+      "id": "01M963P2NEXMV55CYK2J7R1NVE",
+      "atom_uri": "urn:zam:atom:01M963P2NEXMV55CYK2J7R1NVE",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-grunddaten-erinnern",
       "title": "Daten verbinden, Begriffe erklären",
@@ -797,13 +812,7 @@
       "reduction": "narrative",
       "typical_age_min": 16,
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
-      "prerequisites": [
-        {
-          "atom_id": "06H4QRGRP5H7VQ7BFD23P6NSS4",
-          "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
-        }
-      ],
+      "prerequisites": [],
       "curricula": [
         {
           "provider": "zam-academy",
@@ -823,26 +832,26 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRPTTX2RXYA02RD288MG",
+          "id": "01M963P2NENY4M7RSPZPJXJSPA",
           "slug": "g11-grunddaten-erinnern-1933",
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
           "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
           "question": "Welches Ereignis kennzeichnet den 30. Januar 1933?",
-          "concept": "Adolf Hitler wurde zum Reichskanzler ernannt.",
+          "concept": "Reichspräsident Hindenburg ernannte Adolf Hitler zum Reichskanzler.",
           "materiality": "material",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Adolf Hitler wurde zum Reichskanzler ernannt.",
+              "Reichspräsident Hindenburg ernannte Adolf Hitler zum Reichskanzler.",
               "Die bedingungslose Kapitulation Deutschlands trat in Kraft."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "06H4QRGRPWDEGWFJ9ZM2JCD0TW",
+          "id": "01M963P2NEMMXNHM48HRT65TY3",
           "slug": "g11-grunddaten-erinnern-1990",
           "language": "de",
           "tier": "tier1_fast",
@@ -861,22 +870,22 @@
           }
         },
         {
-          "id": "06H4QRGRQ1Q407X71G9VTXS39W",
+          "id": "01M963P2NEFD3M1SVT6FQHR7JZ",
           "slug": "g11-grunddaten-erinnern-datum-kontext",
           "language": "de",
           "tier": "tier2_synthesis",
           "bloom_level": 3,
           "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=grunddaten-erinnern",
-          "question": "Warum genügt ein historisches Datum allein nicht für eine Erklärung?",
-          "concept": "Ein Datum markiert nur einen Punkt; Akteure, Ursachen, Folgen und heutige Erinnerung müssen ergänzt werden.",
+          "question": "Warum bezeichnen 9. November 1989 und 3. Oktober 1990 unterschiedliche Stationen?",
+          "concept": "1989 begann die Öffnung der innerdeutschen Grenze, 1990 trat die staatliche Einheit in Kraft.",
           "materiality": "material",
-          "sample_solution": "Erst Kontext, Beteiligte und Wirkung erklären, wie das Ereignis in eine Entwicklung gehört und warum es heute unterschiedlich erinnert wird."
+          "sample_solution": "Am 9. November 1989 öffneten sich die Berliner Grenzübergänge als sichtbares Zeichen der Öffnung der innerdeutschen Grenze; weitere Übergänge folgten. Am 3. Oktober 1990 wurde durch den Beitritt der DDR die staatliche Einheit wirksam."
         }
       ]
     },
     {
-      "id": "06H4QRGRQ60CDVGY1519B38AWG",
-      "atom_uri": "urn:zam:atom:06H4QRGRQ60CDVGY1519B38AWG",
+      "id": "01M963P2NEHG00HDQ0VESNHV2V",
+      "atom_uri": "urn:zam:atom:01M963P2NEHG00HDQ0VESNHV2V",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-migration-grundlagen",
       "title": "Migration gehört zur Menschheitsgeschichte",
@@ -904,7 +913,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRQ8K3NR13XDH0ZDXAVW",
+          "id": "01M963P2NENGQ3SWCX8HTPH7FQ",
           "slug": "g11-migration-grundlagen-begriff",
           "language": "de",
           "tier": "tier1_fast",
@@ -923,7 +932,7 @@
           }
         },
         {
-          "id": "06H4QRGRQDVERX9JV77F9AF2MC",
+          "id": "01M963P2NEAQ2DN7ZCTXRZK4AM",
           "slug": "g11-migration-grundlagen-analyse",
           "language": "de",
           "tier": "tier1_fast",
@@ -942,7 +951,7 @@
           }
         },
         {
-          "id": "06H4QRGRQHRXZ6YWJRCQZVVF14",
+          "id": "01M963P2NEPV58C0DN93FTW1FT",
           "slug": "g11-migration-grundlagen-potenzial-herausforderung",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -956,8 +965,8 @@
       ]
     },
     {
-      "id": "06H4QRGRQNAC96B9BA310M46SC",
-      "atom_uri": "urn:zam:atom:06H4QRGRQNAC96B9BA310M46SC",
+      "id": "01M963P2NEESNY01EBZRHW2VR2",
+      "atom_uri": "urn:zam:atom:01M963P2NEESNY01EBZRHW2VR2",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-migration-glaubensflucht",
       "title": "Glaubensflucht in der Frühen Neuzeit",
@@ -967,9 +976,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migration-glaubensflucht",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRQ60CDVGY1519B38AWG",
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die übergreifenden Kategorien Ursache, Form, Weg und Aufnahme werden erstmals an Glaubensflucht konkret angewandt."
         }
       ],
       "curricula": [
@@ -991,7 +1000,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRQSN357NQ2DZ05BK29G",
+          "id": "01M963P2NE11PYVXZBQFRPD9RR",
           "slug": "g11-migration-glaubensflucht-hugenotten",
           "language": "de",
           "tier": "tier1_fast",
@@ -1004,13 +1013,13 @@
             "type": "binary_choice",
             "options": [
               "Glaubensflüchtlinge und Markgraf verbanden religiöse Sicherheit mit wirtschaftlichem und siedlungspolitischem Aufbau.",
-              "Die Hugenotten waren ausschließlich als Soldaten für eine kurzfristige Schlacht vorgesehen."
+              "Die Hugenotten zogen 1731 aus dem Erzstift Salzburg nach Preußen."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "06H4QRGRQZST0599A0PX0BPHP8",
+          "id": "01M963P2NEEB87CTAXGS4ZZTXR",
           "slug": "g11-migration-glaubensflucht-salzburger",
           "language": "de",
           "tier": "tier1_fast",
@@ -1023,13 +1032,13 @@
             "type": "binary_choice",
             "options": [
               "Protestantische Menschen verließen wegen religiöser und politischer Vertreibung ihr Gebiet.",
-              "Sie wanderten als Sportgruppen freiwillig zu einem Turnier nach Salzburg."
+              "Sie wanderten 1685 nach der Aufhebung des Edikts von Nantes aus Frankreich aus."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "06H4QRGRR3T4NVCPRFXBV639SC",
+          "id": "01M963P2NECFP0XJ5V3M1GACMW",
           "slug": "g11-migration-glaubensflucht-aufnahme",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -1043,8 +1052,8 @@
       ]
     },
     {
-      "id": "06H4QRGRR4C4JH9C7X96RSQJDW",
-      "atom_uri": "urn:zam:atom:06H4QRGRR4C4JH9C7X96RSQJDW",
+      "id": "01M963P2NECQWD2KK0JN2WPJSB",
+      "atom_uri": "urn:zam:atom:01M963P2NECQWD2KK0JN2WPJSB",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-bayern-19-jahrhundert",
       "title": "Arbeit, Auswanderung und Region",
@@ -1054,9 +1063,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=bayern-19-jahrhundert",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRQNAC96B9BA310M46SC",
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Binnenwanderung und Auswanderung werden mit den Grundkategorien von Migrationsanalyse verglichen."
         }
       ],
       "curricula": [
@@ -1078,7 +1087,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRR8AVVQT111X22TWCF0",
+          "id": "01M963P2NE1GZDACBD4APEDWGA",
           "slug": "g11-bayern-19-jahrhundert-binnenwanderung",
           "language": "de",
           "tier": "tier1_fast",
@@ -1097,7 +1106,7 @@
           }
         },
         {
-          "id": "06H4QRGRRD9Y1K395W477F1RRC",
+          "id": "01M963P2NEVN8B8QM6T1YBNXZ6",
           "slug": "g11-bayern-19-jahrhundert-folgen-orte",
           "language": "de",
           "tier": "tier1_fast",
@@ -1116,7 +1125,7 @@
           }
         },
         {
-          "id": "06H4QRGRRGQB9QTF906ETDKEAW",
+          "id": "01M963P2NEEDEQP7SGA9TSBM53",
           "slug": "g11-bayern-19-jahrhundert-auswanderung",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -1130,8 +1139,8 @@
       ]
     },
     {
-      "id": "06H4QRGRRQQ0EJTT9ZBDYV32P4",
-      "atom_uri": "urn:zam:atom:06H4QRGRRQQ0EJTT9ZBDYV32P4",
+      "id": "01M963P2NERVY3GKJGXKQT2ME1",
+      "atom_uri": "urn:zam:atom:01M963P2NERVY3GKJGXKQT2ME1",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-biografien-gewaltmigration",
       "title": "Biografien der Gewaltmigration im Nationalsozialismus",
@@ -1141,9 +1150,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=biografien-gewaltmigration",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRR4C4JH9C7X96RSQJDW",
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Erzwungene Bewegung wird erst mit dem zuvor erarbeiteten Begriff des unterschiedlichen Handlungsspielraums eingeordnet."
         }
       ],
       "curricula": [
@@ -1165,7 +1174,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRRSX9Z4DRAQPME6Z21G",
+          "id": "01M963P2NETX4VQ2DTVHAN1WN0",
           "slug": "g11-biografien-gewaltmigration-zwang",
           "language": "de",
           "tier": "tier1_fast",
@@ -1184,7 +1193,7 @@
           }
         },
         {
-          "id": "06H4QRGRRXYE4P0GND5Q65DH88",
+          "id": "01M963P2NEBRDMQF2TEF1SBN2F",
           "slug": "g11-biografien-gewaltmigration-quellenarten",
           "language": "de",
           "tier": "tier1_fast",
@@ -1203,7 +1212,7 @@
           }
         },
         {
-          "id": "06H4QRGRS30VQK9BWKJGA500J0",
+          "id": "01M963P2NEJKEM6SK5JFNT6MKH",
           "slug": "g11-biografien-gewaltmigration-biografie",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -1217,8 +1226,8 @@
       ]
     },
     {
-      "id": "06H4QRGRS74JJ82R6ETPEDYJG4",
-      "atom_uri": "urn:zam:atom:06H4QRGRS74JJ82R6ETPEDYJG4",
+      "id": "01M963P2NEPQD1JA00VD853VVA",
+      "atom_uri": "urn:zam:atom:01M963P2NEPQD1JA00VD853VVA",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-integration-nach-1945",
       "title": "Ankommen und Integration nach 1945",
@@ -1228,9 +1237,9 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=integration-nach-1945",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRRQQ0EJTT9ZBDYV32P4",
+          "atom_id": "01M963P2NEHG00HDQ0VESNHV2V",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die Ankunftsanalyse fragt nach Aufnahmebedingungen und Folgen, die in der Einführungslektion systematisch getrennt wurden."
         }
       ],
       "curricula": [
@@ -1252,7 +1261,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRS8PNYKK3SKBFJYDJJW",
+          "id": "01M963P2NE2C50E6ZCTT6B8J0V",
           "slug": "g11-integration-nach-1945-bedingungen",
           "language": "de",
           "tier": "tier1_fast",
@@ -1271,7 +1280,7 @@
           }
         },
         {
-          "id": "06H4QRGRSD06F1WBZX65ZNNRDR",
+          "id": "01M963P2NESMC713RQK8M3HZ9B",
           "slug": "g11-integration-nach-1945-gastarbeiter",
           "language": "de",
           "tier": "tier1_fast",
@@ -1284,13 +1293,13 @@
             "type": "binary_choice",
             "options": [
               "Er drückte die damalige Erwartung eines vorübergehenden Aufenthalts aus, die bei vielen längerfristigen Biografien nicht zutraf.",
-              "Er war die amtliche Bezeichnung für bayerische Adelstitel."
+              "Er bezeichnete ausschließlich Beschäftigte, die tatsächlich nach wenigen Wochen ins Anwerbeland zurückkehrten."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "06H4QRGRSH5X2XY0BCKV3MV88M",
+          "id": "01M963P2NEXZZ7N4ZANCYTE4VY",
           "slug": "g11-integration-nach-1945-integration",
           "language": "de",
           "tier": "tier2_synthesis",
@@ -1304,8 +1313,8 @@
       ]
     },
     {
-      "id": "06H4QRGRSN25KKNBH3GV2R005M",
-      "atom_uri": "urn:zam:atom:06H4QRGRSN25KKNBH3GV2R005M",
+      "id": "01M963P2NFYPCMSZJC03M0683M",
+      "atom_uri": "urn:zam:atom:01M963P2NFYPCMSZJC03M0683M",
       "namespace": "zam-academy-geschichte-gymnasium-11",
       "slug": "g11-migrationsdaten-begriffe",
       "title": "Migrationsgeschichte ordnen",
@@ -1315,9 +1324,24 @@
       "source_link": "https://academy.zam-os.org/geschichte-gymnasium-11/#lesson=migrationsdaten-begriffe",
       "prerequisites": [
         {
-          "atom_id": "06H4QRGRS74JJ82R6ETPEDYJG4",
+          "atom_id": "01M963P2NEESNY01EBZRHW2VR2",
           "type": "soft",
-          "rationale": "Die frühere Lektion erklärt einen Begriff oder historischen Zusammenhang für diese Lektion."
+          "rationale": "Die Abschlusschronologie greift Hugenotten und Salzburger Exulanten als frühneuzeitliche Fälle auf."
+        },
+        {
+          "atom_id": "01M963P2NECQWD2KK0JN2WPJSB",
+          "type": "soft",
+          "rationale": "Politische Emigration und wirtschaftliche Wanderung des 19. Jahrhunderts müssen in der Chronologie unterschieden werden."
+        },
+        {
+          "atom_id": "01M963P2NERVY3GKJGXKQT2ME1",
+          "type": "soft",
+          "rationale": "Die Chronologie ordnet NS-Flucht und Zwangsmigration nach den zuvor erarbeiteten biografischen Maßstäben ein."
+        },
+        {
+          "atom_id": "01M963P2NEPQD1JA00VD853VVA",
+          "type": "soft",
+          "rationale": "Aufnahme, Arbeitsanwerbung und deutsche Einheit werden mit den Bedingungen langfristiger Teilhabe verbunden."
         }
       ],
       "curricula": [
@@ -1339,7 +1363,7 @@
       ],
       "practice_items": [
         {
-          "id": "06H4QRGRST7R1KXZP5HPR279D0",
+          "id": "01M963P2NFRK6C15HSH768RRK8",
           "slug": "g11-migrationsdaten-begriffe-1955",
           "language": "de",
           "tier": "tier1_fast",
@@ -1352,13 +1376,13 @@
             "type": "binary_choice",
             "options": [
               "Die Bundesrepublik schloss ein Anwerbeabkommen mit Italien.",
-              "Der Vertrag von Versailles trat in Kraft."
+              "Die Bundesrepublik schloss ihr Anwerbeabkommen mit der Türkei."
             ],
             "correct_index": 0
           }
         },
         {
-          "id": "06H4QRGRSWF12Y7T9CYP1810SG",
+          "id": "01M963P2NF0YB47G4G9VCH7T96",
           "slug": "g11-migrationsdaten-begriffe-freiwilligkeit",
           "language": "de",
           "tier": "tier1_fast",
@@ -1377,7 +1401,7 @@
           }
         },
         {
-          "id": "06H4QRGRT2CMW7DRA0S8T0EK6R",
+          "id": "01M963P2NF1MPQA5D8QQG4XSC9",
           "slug": "g11-migrationsdaten-begriffe-zeitstrahl",
           "language": "de",
           "tier": "tier2_synthesis",
