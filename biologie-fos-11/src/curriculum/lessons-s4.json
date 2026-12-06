@@ -1,0 +1,421 @@
+[
+  {
+    "id": "bf11-bakterien-vermehrung",
+    "lb": 4,
+    "title": "Vermehrung und Variabilität bei Bakterien",
+    "period": "B11 LB 4 · Mikrobiologie",
+    "intro": "Wenn sich ein Bakterium alle 20 min teilt, entstehen aus einer einzigen Zelle rechnerisch nach 5 h bereits über 32.000 Zellen – warum bleiben Populationen genetisch dennoch nicht völlig gleich?",
+    "paragraphs": [
+      "Bakterien vermehren sich ungeschlechtlich durch Zweiteilung (Spaltung): Zuerst wird das ringförmige Hauptchromosom repliziert, danach wächst die Zelle und schnürt zwei genetisch zunächst identische Tochterzellen ab. Unter günstigen Bedingungen führt diese Verdopplung je Generationszeit zu exponentiellem Wachstum, bevor Nährstoffmangel und Abfallstoffe eine stationäre Phase und schließlich die Absterbephase erzwingen.",
+      "Trotz ungeschlechtlicher Vermehrung entwickeln Bakterienpopulationen rasch eine hohe genetische Variabilität und Anpassungsfähigkeit. Zum einen treten bei Millionen von Teilungen regelmäßig Kopierfehler (Mutationen) im Erbgut auf, zum anderen tauschen Bakterien gezielt DNA-Abschnitte horizontal untereinander aus.",
+      "Der wichtigste Mechanismus dieses horizontalen Gentransfers ist die Konjugation: Zwei Bakterienzellen verbinden sich über eine Proteinbrücke (Sexpilus), und eine Spenderzelle überträgt die Kopie eines Plasmids – häufig mit vorteilhaften Genen etwa für Antibiotikaresistenz oder den Abbau ungewöhnlicher Nährstoffe – direkt an eine Empfängerzelle."
+    ],
+    "lab": "bakterienwachstum",
+    "example": "Startet eine Kultur mit 1.000 Bakterienzellen bei einer Generationszeit von 30 min, verdoppelt sich die Zahl in 3 h (6 Teilungszyklen) auf 1.000 · 2⁶ = 64.000 Zellen. Gelangt in dieser Population durch Konjugation ein Resistenzplasmid in mehrere Zellen, überleben genau diese bei Antibiotikagabe und vermehren sich weiter.",
+    "takeaway": "Bakterien wachsen bei günstigen Bedingungen durch Spaltung exponentiell; Mutationen und Konjugation (Plasmidtransfer) erzeugen hohe genetische Variabilität und Anpassungsfähigkeit.",
+    "sourceIds": [
+      "lehrplan",
+      "bfr",
+      "infektionsschutz"
+    ],
+    "figures": [
+      "bf11-bakterien-vermehrung"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet die bakterielle Konjugation grundsätzlich von der einfachen Zweiteilung?",
+      "answer": "Bei der Konjugation übertragen Bakterien über einen Pilus ein Plasmid zwischen zwei Zellen und erzeugen neue genetische Kombinationen ohne Zellvermehrung.",
+      "wrong": [
+        "Bei der Konjugation verschmelzen zwei vollständige Bakterienzellen zu einem mehrzelligen Pilzgeflecht.",
+        "Die Konjugation verdoppelt bei jeder Teilung automatisch die Größe des Zellkerns der Procyte."
+      ],
+      "explanation": "Spaltung erhöht die Zellzahl mit identischen Kopien (bis auf Mutationen); Konjugation sorgt für horizontalen Genaustausch per Plasmid."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Wachstumsphasen und Anpassungsvorgänge deuten",
+      "instruction": "Ordne die fünf Beobachtungen aus einer geschlossenen Flüssigkultur den Phasen oder Mechanismen der Bakterienvermehrung zu.",
+      "dataTable": {
+        "title": "Zellzahl in einer geschlossenen Nährbouillon (Start: 500 Zellen/ml)",
+        "unit": "Zellen/ml",
+        "rows": [
+          { "label": "0 h (Animpfen)", "value": 500 },
+          { "label": "1 h (Anlaufphase)", "value": 600 },
+          { "label": "4 h (exponentiell)", "value": 38400 },
+          { "label": "8 h (Maximum)", "value": 1200000 },
+          { "label": "14 h (stationär)", "value": 1180000 }
+        ],
+        "note": "Modellreihe einer mesophilen Kultur bei 37 °C ohne Nährstoffnachschub."
+      },
+      "categories": [
+        "Anlaufphase (Lag)",
+        "Exponentielle Phase (Log)",
+        "Stationäre Phase",
+        "Genetische Variabilität"
+      ],
+      "entries": [
+        {
+          "text": "In der ersten Stunde bilden die Zellen zunächst neue Enzyme für das frische Medium, bevor die Teilungsrate steigt.",
+          "target": 0,
+          "feedback": "Typische Stoffwechsel-Umstellung in der Anlaufphase (0 h bis 1 h)."
+        },
+        {
+          "text": "Zwischen 1 h und 4 h vervielfacht sich die Zellzahl durch ungebremste Zweiteilung alle 30 min.",
+          "target": 1,
+          "feedback": "Konstant kurze Generationszeit ergibt die steile exponentielle Zunahme."
+        },
+        {
+          "text": "Zwischen 8 h und 14 h stehen Zellteilung und Absterben wegen Erschöpfung im Gleichgewicht.",
+          "target": 2,
+          "feedback": "Im geschlossenen Ansatz stoppen Nährstoffmangel und Stoffwechselprodukte weiteres Wachstum."
+        },
+        {
+          "text": "Zwei Stäbchenbakterien tauschen über einen Pilus ein Plasmid mit einem neuen Enzymgen aus.",
+          "target": 3,
+          "feedback": "Konjugation verteilt neue genetische Eigenschaften innerhalb derselben Generation."
+        },
+        {
+          "text": "Durch eine seltene Kopieränderung beim Teilen überlebt eine Variante plötzlich im leicht sauren Milieu.",
+          "target": 3,
+          "feedback": "Spontane Mutation schafft Ausgangsmaterial für Anpassung durch Selektion."
+        }
+      ],
+      "conclusion": "Schnelle Teilungsfolgen und genetischer Austausch erklären, warum sich Bakterien rasch an neue Umweltbedingungen anpassen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Bakterienkultur startet mit 200 Zellen und hat unter Idealbedingungen eine Generationszeit von 20 min. Berechne die Zellzahl nach 2 h und erkläre, warum sich diese Kurve im Labor nicht endlos fortsetzt.",
+        "hints": [
+          "Bestimme die Anzahl der 20-min-Intervalle in 2 h (= 120 min).",
+          "Nenne zwei begrenzende Faktoren einer geschlossenen Kultur."
+        ],
+        "model": "In 2 h (120 min) finden 120 : 20 = 6 Teilungen statt. Die Zellzahl beträgt nach 2 h: 200 · 2⁶ = 200 · 64 = 12.800 Zellen. Im geschlossenen Gefäß setzt sich das exponentielle Wachstum nicht dauerhaft fort, weil Nährstoffe verbraucht werden, Sauerstoff oder Platz knapp werden und sich giftige Stoffwechselendprodukte (wie organische Säuren) anreichern.",
+        "criteria": [
+          "Ich berechne die korrekten 6 Generationen in 2 h.",
+          "Ich erhalte exakt 12.800 Zellen als Ergebnis.",
+          "Ich nenne zwei begrenzende Faktoren (Nährstoffmangel, Abfallstoffe/Sauerstoffmangel)."
+        ]
+      },
+      "2": {
+        "prompt": "In einer Tierklinik tritt plötzlich ein Bakterienstamm auf, der gegen zwei bisher getrennte Antibiotika gleichzeitig unempfindlich ist, obwohl nur eine Bakterienart eingetragen wurde. Entwickle eine begründete biologische Erklärung mithilfe der Konjugation und der natürlichen Selektion.",
+        "hints": [
+          "Beschreibe, wie Plasmide verschiedener Stämme über Konjugation zusammenfinden können.",
+          "Zeige, wie Antibiotikaeinsatz anschließend diese kombinierten Varianten auswählt."
+        ],
+        "model": "Bakterien derselben oder nahe verwandter Arten können über einen Sexpilus per Konjugation Plasmide austauschen. Gelangt ein Plasmid mit dem zweiten Resistenzgen aus einem harmlosen Begleitbakterium in die eingetragene Art, trägt der Empfänger plötzlich beide Resistenzen. Werden die Tiere mit einem oder beiden Antibiotika behandelt, sterben alle empfindlichen Zellen ab, während die doppelt resistenten Zellen einen starken Selektionsvorteil haben und sich exponentiell ausbreiten.",
+        "criteria": [
+          "Ich erkläre die Kombination zweier Resistenzen durch Plasmidtransfer (Konjugation).",
+          "Ich zeige den anschließenden Selektionsvorteil unter Antibiotika-Einfluss.",
+          "Ich unterscheide die Entstehung der Variabilität klar vom Ausleseprozess."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-autotroph-heterotroph",
+    "lb": 4,
+    "title": "Autotrophe und heterotrophe Ernährungsformen",
+    "period": "B11 LB 4 · Mikrobiologie",
+    "intro": "Algen und bestimmte Bakterien bauen Zucker aus Kohlenstoffdioxid auf, während Pilze und Tiere fertige organische Stoffe benötigen. Wie greifen beide Lebensweisen ineinander?",
+    "paragraphs": [
+      "Lebewesen unterscheiden sich grundlegend in ihrer Kohlenstoff- und Energiequelle: Autotrophe Organismen (grün-pflanzliche Zellen, Algen, Cyanobakterien sowie chemosynthetische Bakterien) bauen aus energiearmen anorganischen Stoffen wie Kohlenstoffdioxid und Wasser selbst energiereiche organische Moleküle auf – meist mithilfe von Lichtenergie in der Fotosynthese (fotoautotroph) oder durch chemische Oxidation anorganischer Verbindungen wie Schwefelwasserstoff oder Ammonium (chemoautotroph).",
+      "Heterotrophe Organismen (Tiere, Pilze und viele Bakterien) können aus reinem CO₂ keine organischen Körperbausteine herstellen. Sie nehmen energiereiche organische Verbindungen wie Kohlenhydrate, Fette oder Proteine auf und zerlegen diese zur eigenen Energiegewinnung sowie zum Aufbau körpereigener Stoffe.",
+      "Beide Gruppen stehen in enger stofflicher und energetischer Abhängigkeit: Produzenten wandeln externe Strahlungs- oder chemische Energie in organische Substanz um und setzen bei der Fotosynthese Sauerstoff frei. Heterotrophe Konsumenten und Destruenten (Pilze, Fäulnisbakterien) mineralisieren abgestorbene Biomasse schließlich wieder zu CO₂, Wasser und Mineralstoffen (z. B. Nitrat, Phosphat), die Produzenten erneut als Rohstoffe aufnehmen."
+    ],
+    "example": "Im Boden zerlegen heterotrophe Destruenten (Schimmelpilze und Bakterien) abgefallenes Laub zu Mineralstoffen und CO₂. Chemoautotrophe Nitrifikanten oxidieren freigesetztes Ammonium zu Nitrat, das Pflanzenwurzeln wieder für den Proteinaufbau nutzen.",
+    "takeaway": "Autotrophe Organismen bauen aus anorganischen Rohstoffen organische Biomasse auf, während heterotrophe Organismen diese nutzen und über Abbauprozesse wieder in den Stoffkreislauf zurückführen.",
+    "sourceIds": [
+      "lehrplan",
+      "uba-boden"
+    ],
+    "figures": [
+      "bf11-autotroph-heterotroph"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet eine autotrophe gegenüber einer heterotrophen Ernährungsform?",
+      "answer": "Autotrophe Organismen nutzen anorganisches CO₂ als Kohlenstoffquelle und bauen daraus mithilfe von Licht oder chemischer Energie organische Stoffe auf.",
+      "wrong": [
+        "Autotrophe Organismen leben ausschließlich ohne jedes Wasser und ohne Mineralsalze aus dem Boden.",
+        "Heterotrophe Organismen benötigen weder Sauerstoff noch organische Nahrung, weil sie Zucker aus Licht herstellen."
+      ],
+      "explanation": "Autotrophie bedeutet Selbsternährung aus anorganischen Stoffen; Heterotrophie erfordert die Aufnahme organischer Nahrungsstoffe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ernährungsform und Rolle im Kreislauf zuordnen",
+      "instruction": "Ordne jede Beschreibung den passenden Organismengruppen zu.",
+      "categories": [
+        "Fotoautotroph",
+        "Chemoautotroph",
+        "Heterotroph (Konsument/Destruent)"
+      ],
+      "entries": [
+        {
+          "text": "Cyanobakterien in einem Waldsee bilden mit Sonnenlicht aus CO₂ und Wasser Glucose und setzen O₂ frei.",
+          "target": 0,
+          "feedback": "Licht als Energiequelle + CO₂ als Kohlenstoffquelle: fotoautotroph."
+        },
+        {
+          "text": "Nitrosomonas-Bakterien im Ackerboden gewinnen Energie durch Oxidation von Ammonium (NH₄⁺) und fixieren CO₂.",
+          "target": 1,
+          "feedback": "Chemische Energie aus anorganischen Stoffen + CO₂-Aufbau: chemoautotroph."
+        },
+        {
+          "text": "Milchsäurebakterien bauen Milchzucker (Lactose) unter ATP-Gewinn zu Milchsäure ab.",
+          "target": 2,
+          "feedback": "Abbau fertiger organischer Moleküle (Lactose): heterotroph."
+        },
+        {
+          "text": "Schimmelpilze zersetzen auf der Kompostmiete Cellulose aus Holzresten zu CO₂ und Mineralstoffen.",
+          "target": 2,
+          "feedback": "Destruenten leben heterotroph von toter organischer Biomasse."
+        },
+        {
+          "text": "Schwefelbakterien an Tiefsee-Quellen gewinnen ohne Licht Energie durch Oxidation von Schwefelwasserstoff.",
+          "target": 1,
+          "feedback": "Unabhängig vom Licht durch anorganische Oxidation: chemoautotroph."
+        },
+        {
+          "text": "Ein Buchenblatt baut in seinen Chloroplasten Stärke als Speicherkohlenhydrat auf.",
+          "target": 0,
+          "feedback": "Typische fotoautotrophe Fotosyntheseleistung der Pflanzen."
+        }
+      ],
+      "conclusion": "Während Energie das Ökosystem als Einbahnstraße durchläuft, schließt sich der Stoffkreislauf zwischen Autotrophen und Heterotrophen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Begründe an einem geschlossenen Glaskolben-Ökosystem (Wasserpest, kleine Wasserschnecken, Bodenbakterien und Licht), warum keine der beiden Gruppen dauerhaft ohne die andere überlebt.",
+        "hints": [
+          "Verfolge die Wege von O₂, CO₂, organischen Stoffen und Mineralstoffen.",
+          "Prüfe, was bei Ausfall der Destruenten im Boden geschehen würde."
+        ],
+        "model": "Die fotoautotrophe Wasserpest benötigt Licht, CO₂ und gelöste Mineralstoffe, um organische Biomasse und Sauerstoff zu bilden. Die heterotrophen Schnecken atmen diesen Sauerstoff und fressen Pflanzenteile; dabei geben sie wieder CO₂ ab. Ohne heterotrophe Bodenbakterien als Destruenten würden abgestorbene Blätter und Ausscheidungen nicht mehr zu Mineralstoffen abgebaut – langfristig gingen der Wasserpest sowohl Mineralstoffe als auch CO₂ aus, während ohne Pflanzen Sauerstoff und Nahrung versiegen.",
+        "criteria": [
+          "Ich erkläre die Rolle der Autotrophen als Biomasse- und O₂-Lieferant.",
+          "Ich benenne Atmung (CO₂) und Remineralisierung durch Heterotrophe.",
+          "Ich begründe das Aussterben bei Wegfall einer Seite nachvollziehbar."
+        ]
+      },
+      "2": {
+        "prompt": "Warum bleiben bei der Kompostierung oder in einem Klärbecken mit hohem Eintrag organischer Abwässer plötzlich Fische und andere sauerstoffbedürftige Tiere aus, obwohl die Wasserpflanzen zunächst weiter Licht erhalten?",
+        "hints": [
+          "Überlege, wie heterotrophe Bakterien auf einen Überschuss organischer Stoffe reagieren.",
+          "Verfolge die Folgen für den im Wasser gelösten Sauerstoff."
+        ],
+        "model": "Ein starker Eintrag organischer Stoffe liefert heterotrophen Abbaubakterien enorme Nahrungsmengen, sodass sie sich explosionsartig vermehren. Bei der Zersetzung verbrauchen diese Bakterien große Mengen des im Wasser gelösten Sauerstoffs durch Zellatmung (Sauerstoffzehrung). Dadurch sinkt der Sauerstoffgehalt im Gewässer so stark ab, dass sauerstoffabhängige Tiere ersticken und schließlich nur noch anaerobe Mikroorganismen überleben.",
+        "criteria": [
+          "Ich verknüpfe organisches Abwasser mit Massenvermehrung heterotropher Destruenten.",
+          "Ich erkläre den akuten Sauerstoffschwund durch verstärkte Atmung der Bakterien.",
+          "Ich leite den Ausfall höherer Tiere und den Wechsel zu Anaerobiern logisch ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-mikroben-wachstum-biotech",
+    "lb": 4,
+    "title": "Wachstumsfaktoren und biotechnologische Verfahren",
+    "period": "B11 LB 4 · Mikrobiologie",
+    "intro": "Im Joghurtbecher, beim Sauerkraut und im Biogasfermenter steuern Praktiker Temperatur, pH-Wert, Wasserverfügbarkeit und Sauerstoff präzise – wie nutzt die Biotechnologie diese Wachstumsfaktoren?",
+    "paragraphs": [
+      "Jeder Mikroorganismus bevorzugt bestimmte Umweltbedingungen: Nach der optimalen Wachstumstemperatur unterscheidet man kälteliebende Psychrophile (etwa 0 °C bis 20 °C, wichtig bei Kühlschrank-Verderb), gemäßigte Mesophile (etwa 20 °C bis 45 °C, viele Boden-, Darm- und Gärkeime) und hitzeliebende Thermophile (über 45 °C, z. B. in heißen Kompost- oder Thermophilen-Biogasanlagen). Zudem begrenzen der pH-Wert (Säuren hemmen viele Fäulniskeime) sowie die Verfügbarkeit von freiem Wasser über osmotische Effekte (Trocknen, Salzen, Zuckern) das Wachstum.",
+      "Ein entscheidender Steuerhebel ist der Sauerstoffbedarf: Obligate Aerobier brauchen zwingend O₂, obligate Anaerobier werden durch O₂ gehemmt oder abgetötet (z. B. Methanbildner im Biogasfermenter), und fakultative Anaerobier (etwa Backhefe) atmen bei O₂-Angebot aerob und schalten ohne O₂ auf Gärung um.",
+      "Darauf bauen alltägliche biotechnologische Verfahren auf: Bei der Milchsäuregärung (Joghurt, Sauerkraut, Silage) vergären Milchsäurebakterien anaerob Zucker zu Milchsäure, deren sinkender pH-Wert das Gut konserviert. Bei der alkoholischen Gärung setzt Hefe unter Luftabschluss Glucose zu Ethanol und CO₂ um. In der Biogasgewinnung bauen verschiedene Bakteriengruppen unter strengem Sauerstoffausschluss bei mesophilen oder thermophilen Temperaturen organische Substrate stufenweise zu Methan und CO₂ ab – Verfahren, die sich direkt auf Exkursionen in Molkerei, Brauerei, Biogas- oder Kläranlage beobachten lassen."
+    ],
+    "lab": "mikrobenwachstum",
+    "example": "Beim Einmachen von Sauerkraut wird Weißkohl zerkleinert, mit etwa 2 % Kochsalz versetzt und fest gestampft: Salz entzieht durch Osmose Zellsaft und drängt fremde Keime zurück, das Verdichten schließt Sauerstoff aus. Milchsäurebakterien senken dann den pH-Wert unter 4,0 und schützen das Kraut über Monate.",
+    "takeaway": "Temperatur, pH-Wert, Wasserverfügbarkeit (Osmose) und Sauerstoff steuern gezielt, ob Mikroorganismen erwünschte Produkte wie Joghurt, Alkohol oder Biogas bilden oder Lebensmittel verderben.",
+    "sourceIds": [
+      "lehrplan",
+      "fnr",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-mikroben-wachstum-biotech"
+    ],
+    "quiz": {
+      "question": "Warum darf in den Hauptfermenter einer Biogasanlage kein Luftsauerstoff eindringen?",
+      "answer": "Die methanbildenden Mikroorganismen sind obligate Anaerobier und stellen bei Sauerstoffkontakt die Methanbildung ein oder sterben ab.",
+      "wrong": [
+        "Sauerstoff wandelt Methan bei 38 °C sofort wieder in reine Glucose zurück.",
+        "Sauerstoff senkt die Temperatur im Fermenter automatisch auf unter 0 °C."
+      ],
+      "explanation": "Methanogene sind strikte Anaerobier; nur unter Luftabschluss entsteht brennbares Biogas."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Biotechnologische Verfahren und ihre Steuerung",
+      "instruction": "Ordne die sechs Beschreibungen den passenden mikrobiologischen Verfahren oder Konservierungsprinzipien zu.",
+      "categories": [
+        "Milchsäuregärung",
+        "Alkoholische Gärung",
+        "Biogasgewinnung",
+        "Konservierung (Osmose/Temperatur/pH)"
+      ],
+      "entries": [
+        {
+          "text": "Glucose wird von Hefen unter Luftabschluss zu Ethanol und CO₂-Gas umgesetzt (Teiglockerung, Bier).",
+          "target": 1,
+          "feedback": "Hefen sind fakultative Anaerobier: ohne O₂ entsteht Alkohol + CO₂."
+        },
+        {
+          "text": "Lactobacillus-Arten wandeln Milchzucker bei 42 °C in Milchsäure um; das Casein gerinnt bei pH 4,5.",
+          "target": 0,
+          "feedback": "Klassische Joghurt-Herstellung durch Milchsäuregärung."
+        },
+        {
+          "text": "Gülle und Maispflanzenmasse werden streng anaerob bei ca. 38 °C zu Methan und CO₂ vergoren.",
+          "target": 2,
+          "feedback": "Mesophile anaerobe Biogasproduktion."
+        },
+        {
+          "text": "Konfitüre mit über 60 % Zucker entzieht Schimmel- und Bakterienzellen osmotisch das benötigte freie Wasser.",
+          "target": 3,
+          "feedback": "Hohe Zuckerkonzentration senkt die Wasserverfügbarkeit zur Konservierung."
+        },
+        {
+          "text": "Grünfutter wird im Fahrsilo verdichtet und luftdicht mit Folie abgedeckt, sodass Säuren Fremdkeime hemmen.",
+          "target": 0,
+          "feedback": "Silagegewinnung in der Landwirtschaft nutzt anaerobe Milchsäuregärung."
+        },
+        {
+          "text": "Kühlung unter 4 °C bremst das Wachstum mesophiler Verderbniskeime stark ab.",
+          "target": 3,
+          "feedback": "Temperaturabsenkung unter das Minimum bremst Mesophile."
+        }
+      ],
+      "conclusion": "Jedes Verfahren steuert gezielt Edukte, Temperatur, pH-Wert, Wasserverfügbarkeit und Sauerstoffzugang."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Edukte, Produkte und erforderliche Sauerstoffbedingungen bei Milchsäuregärung (z. B. Joghurt), alkoholischer Gärung (z. B. Hefeteig) und Biogasgewinnung.",
+        "hints": [
+          "Nenne jeweils den eingesetzten Rohstoff (Edukt) und das Hauptprodukt.",
+          "Gib an, ob Sauerstoff ausgeschlossen sein muss."
+        ],
+        "model": "Bei der Milchsäuregärung setzen Milchsäurebakterien anaerob Kohlenhydrate wie Lactose oder Glucose zu Milchsäure um, wodurch der pH-Wert sinkt. Bei der alkoholischen Gärung bauen Back- oder Bierhefen Glucose unter Luftabschluss zu Ethanol und Kohlenstoffdioxid ab. Bei der Biogasgewinnung zerlegen mehrere anaerobe Bakteriengruppen komplexe organische Stoffe (z. B. Gülle, Pflanzenreste) stufenweise unter striktem Sauerstoffausschluss zu Methan und CO₂.",
+        "criteria": [
+          "Ich benenne Edukte und Produkte aller drei Verfahren korrekt.",
+          "Ich erläutere den nötigen Sauerstoffausschluss für alle drei Prozesse.",
+          "Ich nenne den pH-Abfall bzw. die Gasbildung als praktischen Effekt."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einer Exkursion in einer großen Molkerei und einer Biogasanlage beobachtest du drei Störungen: (a) Eine Biogasanlage verliert stark an Methanausbeute, nachdem die Substrat-Heizung kurzzeitig auf 58 °C hochschießt. (b) In einem Silo wurde das Futter nicht genügend verdichtet, sodass Lufttaschen bleiben. (c) Eingesalzene Gurken bleiben im Vorrat ohne Essig weich, fangen aber an zu faulen, wenn zu wenig Salz verwendet wurde. Erkläre alle drei Fälle mikrobiologisch.",
+        "hints": [
+          "Prüfe im Fall (a) mesophile gegen thermophile Mikroben.",
+          "Prüfe in (b) die Wirkung von Luftsauerstoff und in (c) Osmose sowie Konkurrenzwachstum."
+        ],
+        "model": "(a) Eine mesophile Biogasflora (Optimum ca. 35–42 °C) wird bei 58 °C stark geschädigt oder stirbt durch Proteindenaturierung ab, sodass die Methanbildung einbricht. (b) Durch Lufttaschen verdrängen aerobe Schimmelpilze und Fäulnisbakterien die anaeroben Milchsäurebakterien; es bildet sich zu wenig konservierende Milchsäure und das Futter verdirbt. (c) Bei zu geringer Salzkonzentration bleibt der osmotische Schutz aus; Fremd- und Fäulniskeime wachsen schneller, bevor Milchsäurebakterien das Milieu ausreichend ansäuern können.",
+        "criteria": [
+          "Ich erkläre Fall (a) mit Überschreiten des mesophilen Temperaturmaximums.",
+          "Ich begründe Fall (b) mit O₂-Zutritt und Konkurrenz durch Aerobier.",
+          "Ich erkläre Fall (c) über zu geringe osmotische Hemmung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "bf11-pilze-fortpflanzung-nutzen",
+    "lb": 4,
+    "title": "Pilze: Fortpflanzung, Lebensmittel und Pflanzenschutz",
+    "period": "B11 LB 4 · Mikrobiologie",
+    "intro": "Ein Champignon auf dem Teller, Bäckerhefe im Teig und Mehltau auf dem Weizenblatt: Wie vermehren sich Pilze und warum sind sie zugleich unentbehrlich und gefürchtet?",
+    "paragraphs": [
+      "Pilze sind eigenständige Eukaryoten mit Chitin-Zellwand ohne Chloroplasten; sie leben heterotroph als Saprophyten (Zersetzer), Symbionten (z. B. Mykorrhiza an Baumwurzeln) oder Parasiten. Vielzellige Pilze bilden aus mikroskopisch feinen Zellfäden (Hyphen) ein verzweigtes Geflecht (Mycel), während Hefen einzellig wachsen.",
+      "Pilze nutzen sowohl asexuelle als auch sexuelle Fortpflanzung: Asexuell vermehren sich Hefen durch Sprossung, und Schimmel- sowie viele Schlauchpilze bilden massenhaft klonale Sporen (Konidien) durch Mitose – ideal für schnelle Besiedlung bei günstigen Bedingungen. Sexuell verschmelzen zwei genetisch unterschiedliche Hyphen oder Zellen zu einem Fruchtkörper (etwa dem bekannten Hutpilz), in dem nach Neukombination und Meiose genetisch vielfältige Sporen für veränderte Umweltbedingungen entstehen.",
+      "In der Lebensmittelproduktion helfen Pilze unverzichtbar beim Backen und Brauen (Saccharomyces), in der Käseherstellung (z. B. Penicillium camemberti) und als Speisepilze. Umgekehrt verderben Schimmelpilze falsch gelagerte Vorräte oft unbemerkt bis tief ins Mycel und bilden giftige Mykotoxine; in der Landwirtschaft richten pilzliche Infektionen (Mykosen) wie Getreiderost, Echter Mehltau oder Mutterkorn erhebliche Ernte- und Qualitätsverluste an."
+    ],
+    "example": "Schneidet man nur die sichtbare grüne Schimmelstelle von einem weichen Brot oder einer Konfitüre ab, bleibt das farblose Mycel oft zentimetertief im Inneren zurück – samt gesundheitsschädlichen Mykotoxinen.",
+    "takeaway": "Pilze wechseln zwischen rascher asexueller Vermehrung (Sprossung, Mitosporen) und neukombinierender sexueller Sporenbildung; sie prägen Lebensmittelherstellung, Vorratsverderb und agrarische Mykosen.",
+    "sourceIds": [
+      "lehrplan",
+      "lfl",
+      "bfr"
+    ],
+    "figures": [
+      "bf11-pilze-fortpflanzung-nutzen"
+    ],
+    "quiz": {
+      "question": "Worin liegt der biologische Vorteil der sexuellen Fortpflanzung von Pilzen im Vergleich zur asexuellen Sporenbildung?",
+      "answer": "Sexuelle Sporen sind genetisch neu kombiniert und erhöhen die Anpassungschance, wenn sich Umweltbedingungen etwa im Winter ändern.",
+      "wrong": [
+        "Sexuelle Fortpflanzung macht Pilze zu autotrophen Pflanzen mit eigenen Chloroplasten.",
+        "Nur bei sexueller Vermehrung bilden Pilze eine Zellwand aus Murein."
+      ],
+      "explanation": "Asexuelle Sprossung oder Mitosporen vermehren erfolgreiche Typen schnell; sexuelle Neukombination erhöht die genetische Vielfalt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Pilz-Biologie, Nutzen und Schäden zuordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils in asexuelle Vermehrung, sexuelle Vermehrung, Lebensmittel-Nutzen oder Schadwirkung/Mykose ein.",
+      "categories": [
+        "Asexuelle Vermehrung",
+        "Sexuelle Vermehrung",
+        "Lebensmittelherstellung",
+        "Schadpilz / Verderb"
+      ],
+      "entries": [
+        {
+          "text": "An einer Bäckerhefe schnürt sich eine kleinere Tochterzelle ab (Sprossung).",
+          "target": 0,
+          "feedback": "Sprossung erzeugt genetisch identische Tochterzellen ohne Befruchtung."
+        },
+        {
+          "text": "Zwei verschiedene Pilzmycelien verschmelzen unter dem Waldboden und bilden einen Sporen-Fruchtkörper.",
+          "target": 1,
+          "feedback": "Verschmelzung unterschiedlicher Paarungstypen führt zu neukombinierten sexuellen Sporen."
+        },
+        {
+          "text": "Edelschimmel reift einen Camembert und verleiht Rinde und Aroma ihre typischen Eigenschaften.",
+          "target": 2,
+          "feedback": "Gezielter Einsatz von Kultur-Schimmelpilzen in der Molkerei."
+        },
+        {
+          "text": "Getreiderost bildet braune Sporenlager auf Weizenblättern und mindert die Kornernte stark.",
+          "target": 3,
+          "feedback": "Parasitische Pilzerkrankung (Mykose) im Ackerbau."
+        },
+        {
+          "text": "Feucht gelagerter Mais schimmelt und reichert giftige Mykotoxine (z. B. Aflatoxine oder DON) an.",
+          "target": 3,
+          "feedback": "Gesundheitsgefährdender Vorrats- und Futtermittelverderb durch Pilzgifte."
+        },
+        {
+          "text": "Hefe vergärt Traubenmost im Gärtank zu Wein und setzt dabei CO₂ frei.",
+          "target": 2,
+          "feedback": "Klassischer Nutzen einzelliger Pilze bei der Getränkeherstellung."
+        }
+      ],
+      "conclusion": "Dieselbe Organismengruppe vereint wertvolle Kulturstämme und gefährliche Mykose- und Toxinbildner."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche die asexuelle mit der sexuellen Fortpflanzung bei Pilzen und nenne je zwei Beispiele für den Nutzen und den Schaden von Pilzen in Ernährung und Landwirtschaft.",
+        "hints": [
+          "Benenne Sprossung/Konidien versus Fruchtkörper/Meiose.",
+          "Denke an Hefe/Edelschimmel beim Nutzen sowie an Mykosen und Mykotoxine beim Schaden."
+        ],
+        "model": "Bei asexueller Fortpflanzung entstehen durch Sprossung (Hefen) oder mitotische Sporen in kurzer Zeit zahlreiche genetisch gleiche Nachkommen. Bei sexueller Fortpflanzung verschmelzen zwei verschiedene Hyphen, sodass nach Neukombination und Meiose genetisch vielfältige Sporen gebildet werden. Nützlich sind Pilze z. B. als Backhefe im Teig und als Edelschimmel beim Camembert. Schädlich wirken sie etwa als Verursacher von Pflanzen-Mykosen wie Mehltau und Getreiderost im Ackerbau sowie durch Schimmelverderb und giftige Mykotoxine in Lebensmitteln.",
+        "criteria": [
+          "Ich erkläre den Unterschied zwischen klonaler asexueller und neukombinierender sexueller Vermehrung.",
+          "Ich nenne zwei zutreffende Nutzenbeispiele in der Lebensmittelherstellung.",
+          "Ich nenne zwei Schadbeispiele inklusive Mykosen oder Mykotoxinen."
+        ]
+      },
+      "2": {
+        "prompt": "Auf einem feuchten Getreidefeld im Nachbarbetrieb zeigt Weizen Ende Mai weiße mehlige Beläge auf den Blättern (Echter Mehltau). Ein Bekannter rät, erst einmal zu warten und nach der Ernte die Spreu auf demselben Acker einzupflügen, und schlägt für ein angeschimmeltes Weißbrot im Pausenraum vor, die sichtbare Kruste einfach wegzuschneiden. Bewerte beide Ratschläge biologisch.",
+        "hints": [
+          "Prüfe beim Mehltau die rasante asexuelle Ausbreitung über Sommer-Konidien und das Überdauern auf Ernteresten.",
+          "Prüfe beim Brot die Ausbreitung des unsichtbaren Mycels und möglicher Mykotoxine."
+        ],
+        "model": "Beide Ratschläge sind biologisch ungünstig. Beim Echten Mehltau bilden die Pilzhyphen auf der Blattoberfläche massenhaft asexuelle Konidiensporen, die mit dem Wind rasch den ganzen Bestand befallen; zudem überdauern sexuelle Dauerkörper auf Ernteresten im Boden und infizieren die Folgesaat im nächsten Jahr erneut, wenn kein Fruchtwechsel oder gezielter Pflanzenschutz erfolgt. Beim angeschimmelten Brot durchzieht ein unsichtbares Mycel aus feinen Hyphen bereits das weiche Innere und gibt dort hitzebeständige Mykotoxine ab – Abschneiden entfernt daher nicht das Gift, sodass das Brot entsorgt werden muss.",
+        "criteria": [
+          "Ich erkläre die schnelle Befallsausbreitung beim Mehltau über asexuelle Sporen und das Überdauern auf Ernteresten.",
+          "Ich erkläre das unsichtbare Durchwachsen des Mycels im Brotinneren.",
+          "Ich benenne die Gefährdung durch Mykotoxine und gebe für beide Fälle eine sachgerechte Empfehlung."
+        ]
+      }
+    }
+  }
+]
