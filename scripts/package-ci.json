@@ -1,4 +1,5 @@
 {
+  "biologie-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "biologie-gymnasium-11": {"cellChecks": ["validate-migration"]},
   "biologie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "biologie-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
@@ -16,6 +17,7 @@
   "chemie-gymnasium-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-gymnasium-9": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-gymnasium-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"], "cellInputs": ["chemie-gymnasium-8/cell.json", "chemie-gymnasium-9/cell.json"]},
+  "chemie-gymnasium-11": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-10": {"cellChecks": ["validate-migration"]},
   "chemie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-9": {"cellChecks": ["validate-migration"]},
@@ -85,6 +87,7 @@
   "geschichte-gymnasium-8": {"cellChecks": ["validate-migration"]},
   "geschichte-gymnasium-9": {"cellChecks": ["validate-migration"]},
   "geschichte-gymnasium-10": {"cellChecks": ["validate-migration"]},
+  "geschichte-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "geschichte-realschule-10": {"cellChecks": ["validate-migration"]},
   "geschichte-realschule-6": {"appChecks": ["check-curriculum"], "cellChecks": ["validate-migration"]},
   "geschichte-realschule-7": {"appChecks": ["check-curriculum"]},

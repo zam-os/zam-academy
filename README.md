@@ -68,9 +68,11 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemie 8 Gymnasium (LehrplanPLUS Bayern, NTG mit Profilbereich) | [`chemie-gymnasium-8/`](chemie-gymnasium-8/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-8` |
 | Chemie 9 Gymnasium (LehrplanPLUS Bayern, NTG LB 1–5 sowie HG–SWG LB 1, 5, 6) | [`chemie-gymnasium-9/`](chemie-gymnasium-9/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-9` |
 | Chemistry 10 Gymnasium (Bavarian LehrplanPLUS, NTG LB 1–4 and HG, SG, MuG, WWG, SWG LB 1–6) | [`chemie-gymnasium-10/`](chemie-gymnasium-10/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-10` |
+| Chemistry 11 Gymnasium (Bavarian LehrplanPLUS, NTG only, LB 1–3) | [`chemie-gymnasium-11/`](chemie-gymnasium-11/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-11` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
 | Physik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU) | [`physik-fos-11/`](physik-fos-11/) | Built by Pages on merge | `zam-academy:physik-fos-11` |
+| Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
@@ -173,6 +175,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | History 8 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-8/`](geschichte-gymnasium-8/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-8` |
 | History 9 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-9/`](geschichte-gymnasium-9/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-9` |
 | History 10 Gymnasium (Bavaria, all tracks) | [`geschichte-gymnasium-10/`](geschichte-gymnasium-10/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-10` |
+| Geschichte 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-gymnasium-11/`](geschichte-gymnasium-11/) | Built by Pages on merge | `zam-academy:geschichte-gymnasium-11` |
 | Wirtschaft und Beruf 7 Mittelschule (LehrplanPLUS Bayern, Regelklasse R7 und M-Zug M7) | [`wirtschaft-mittelschule-7/`](wirtschaft-mittelschule-7/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-7` |
 | Wirtschaft und Beruf 8 Mittelschule (LehrplanPLUS Bayern, Regelklasse R8 und M-Zug M8) | [`wirtschaft-mittelschule-8/`](wirtschaft-mittelschule-8/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-8` |
 | Wirtschaft und Beruf 9 Mittelschule (LehrplanPLUS Bayern, Regelklasse R9 und M-Zug M9) | [`wirtschaft-mittelschule-9/`](wirtschaft-mittelschule-9/) | Built by Pages on merge | `zam-academy:wirtschaft-mittelschule-9` |
@@ -264,12 +267,14 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Chemie 8 Gymnasium: cd chemie-gymnasium-8 (dev server on :5307)
 # Chemie 9 Gymnasium: cd chemie-gymnasium-9 (dev server on :5331)
 # Chemistry 10 Gymnasium: cd chemie-gymnasium-10 (dev server on :5341)
+# Chemistry 11 Gymnasium: cd chemie-gymnasium-11 (dev server on :5358)
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
 # Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
-# Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5356)
+# Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
+# Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
 # Geographie 7 Realschule: cd geographie-realschule-7 (dev server on :5287)
@@ -370,6 +375,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # History 8 Gymnasium: cd geschichte-gymnasium-8 (dev server on :5301)
 # History 9 Gymnasium: cd geschichte-gymnasium-9 (dev server on :5332)
 # History 10 Gymnasium: cd geschichte-gymnasium-10 (dev server on :5345)
+# Geschichte 11 Gymnasium: cd geschichte-gymnasium-11 (dev server on :5357)
 # Politik und Gesellschaft 8 Gymnasium: cd politik-gymnasium-8 (dev server on :5293)
 # Politik und Gesellschaft 9 Gymnasium: cd politik-gymnasium-9 (dev server on :5324)
 # Politik und Gesellschaft 10 Gymnasium: cd politik-gymnasium-10 (dev server on :5339)
@@ -581,3 +587,22 @@ all eight relevant legacy items as A 1, B 1 and C 6. It publishes exactly two
 [curriculum and legacy record](docs/franzoesisch-gymnasium-10-coverage.md).
 
 The [Politik und Gesellschaft 11 Gymnasium package](politik-gymnasium-11/) covers all five mandatory Lernbereiche (`LB 1`–`LB 5`) of both official Bavarian LehrplanPLUS Gymnasium curricula—the two-hour track for HG, SG, NTG, MuG and WWG (`zweistuendig`, ca. 54 hours) and the three-hour track for SWG (`dreistuendig`, ca. 81 hours)—across 42 lessons (26 shared core lessons plus 16 SWG extensions with an Ausbildungsrichtung switch and track-conditional progress counter in `politik_gy11_academy_progress_v1`): age structure and demographic projections, evaluating demographic charts cleanly, demographic drivers and constitutional limits (`Art. 2 Abs. 1, Art. 6 GG`), pay-as-you-go pension solidarity and regional disparities (`Art. 72 Abs. 2 GG`), *Daseinsvorsorge* and solidarity, family policy (`BEEG`), Inglehart's and Klages's value-change theories and individualisation, media change and generational cohorts, mass media as "Fourth Estate" and the *Deutscher Presserat*, political staging and infotainment, social bots and `Wahl-O-Mat`, conspiracy narratives, online platform regulation (`Art. 5 Abs. 2 GG`, EU `DSA`), press freedom across political systems, digital accessibility and inclusion, wholesale media scepticism vs. factual criticism, the rule of law (`Art. 19 Abs. 4 GG`), pre-crime and AI challenges, extremism/fundamentalism/terrorism, militant democracy (`Art. 9 Abs. 2, Art. 18, Art. 21 Abs. 2–4 GG`), anti-discrimination (`Art. 3 GG`, `AGG`) and civil courage, populism's anti-pluralism, freedom-securing law, bans vs. incentives (`CO₂` pricing + *Klimageld*), depolarisation and compromises, argument training against slogans, municipal self-government in Bavaria (`Art. 28 Abs. 2 GG`, `Art. 11 BV`), Bavarian *Bürger-* and *Volksentscheide* (`Art. 18a BayGO`, `Art. 74 BV`, `Art. 63/65/79 BayLWG`), federal plebiscite rules (`Art. 29, 146 GG`) and safeguards, federalism vs. centralism (`Art. 20, 79 Abs. 3 GG`), youth participation and municipal practice, dimensions of globalisation, governance levels and free-rider dilemmas, the United Nations organs, Security Council voting rules (`Art. 27 Abs. 3 UN-Charta`) and Chapter VI/VII mandates, renationalisation vs. *Glokalisierung* and layered identity, pro/contra globalisation debates, the 17 UN SDGs and UN relief agencies, Security Council reform barriers (`Art. 108 UN-Charta`), Global Governance and international regimes (Montreal Protocol vs. Paris Agreement). It provides 42 interactive SVG ExplorerFigures plus overview SVGs, 15 live SVG labs (3 per Lernbereich), 7 Kriterienkataloge, 84 two-level writing tasks, and 84 linked ZAM cards (26 trackless atoms plus 16 `SWG`-tracked atoms). Its [coverage matrix](politik-gymnasium-11/coverage.json) checks all 75 verbatim LehrplanPLUS rows (`30 basis` + `45 swg`; `64 implemented`, `11 supported`, `0 not found`); [`replaces-de-by.json`](politik-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records zero existing Gymnasium PuG `de-by` cells (`zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df`). Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/politik-gymnasium-11-coverage.md).
+
+The [Geschichte 11 Gymnasium package](geschichte-gymnasium-11/) covers both
+Lernbereiche for all Ausbildungsrichtungen across 15 source workshops and 45
+linked ZAM cards: narrative and manipulative history, digital narratives,
+medieval reception, German colonial memory and responsibility, public and
+digital Holocaust remembrance, Holocaust denial, DDR oral testimony,
+individual and collective memory, migration in Bavaria from Huguenots and
+Salzburger exiles through industrial emigration, NS forced migration and
+postwar integration. The [coverage matrix](geschichte-gymnasium-11/coverage.json)
+checks all 15 verbatim LehrplanPLUS expectations (`12 implemented`, `3
+supported`, `0 not found`) against the saved HTML SHA-256
+`59a585ca066505ed655e9946ffe60bb7f6113cdd439ced49c40cc5afc058b4ce`.
+[`replaces-de-by.json`](geschichte-gymnasium-11/replaces-de-by.json) remains
+proposal-only: the only old Grade 11 history tile is already assigned to
+Grade 8 and stays active there, so this cell declares no replacements.
+Teacher review remains open (`version: "0.0"`). See
+[curriculum and legacy inventory](docs/geschichte-gymnasium-11-coverage.md).
+
+The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lernbereiche (`B11 LB 1`–`8`, Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie — ABU) of the Bavarian LehrplanPLUS FOS 11 across 34 lessons, 34 interactive four-part SVG scenes, 16 live-updating SVG labs (three goals each), 68 two-level writing tasks (`biologie_fos11_academy_progress_v1`), and 102 linked ZAM cards (`136` unique ULIDs): scientific inquiry, validity and fpA reflection, characteristics of life, taxonomy and evolution, prokaryotic vs. eukaryotic cells, membranes and osmosis, microbiology, fermentation and hygiene, carbohydrates, lipids, proteins and balanced nutrition, cell cycle, mitosis and semiconservative replication, innate and adaptive immunity, vaccination, HIV, blood groups and allergies, plus biological lab practice (microscopy, sterile technique, photosynthesis, leaf pigments, statistics, water/soil ecology and plant systematics). Its [coverage matrix](biologie-fos-11/coverage.json) checks all 47 verbatim LehrplanPLUS rows (`31` `implemented`, `16` `supported`, `0` not found); no legacy `de-by` FOS Biology cells exist in ZAM, so the cell ships without `replaces-de-by.json` or `replaces`/`retired_items`. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/biologie-fos-11-coverage.md).

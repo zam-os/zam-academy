@@ -8,7 +8,7 @@ export default defineConfig({
   base: "/mathematik-fos-11/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5356,
+    port: 5359,
     open: false,
   },
   build: {

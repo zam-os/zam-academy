@@ -46,4 +46,4 @@ npm run build
 npm run package:zip
 ```
 
-Der Entwicklungsserver läuft auf Port 5356 (`npm run dev`). Lektionsinhalte liegen in `src/curriculum/stage-*.ts`, die Laborzeichnungen und Modellfunktionen in `src/lab/views-*.ts`, die Zeugen der Laboraufträge in `tests/witnesses-stage-*.ts`, die Etappentests in `tests/stage-*.test.ts`. `node scripts/check-curriculum.mjs` prüft die wortgleichen Kompetenzerwartungen gegen die beiden Snapshots in `tests/fixtures`. Näheres: [docs/mathematik-fos-11-coverage.md](../docs/mathematik-fos-11-coverage.md).
+Der Entwicklungsserver läuft auf Port 5359 (`npm run dev`). Lektionsinhalte liegen in `src/curriculum/stage-*.ts`, die Laborzeichnungen und Modellfunktionen in `src/lab/views-*.ts`, die Zeugen der Laboraufträge in `tests/witnesses-stage-*.ts`, die Etappentests in `tests/stage-*.test.ts`. `node scripts/check-curriculum.mjs` prüft die wortgleichen Kompetenzerwartungen gegen die beiden Snapshots in `tests/fixtures`. Näheres: [docs/mathematik-fos-11-coverage.md](../docs/mathematik-fos-11-coverage.md).
