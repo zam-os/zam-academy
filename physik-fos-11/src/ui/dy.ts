@@ -208,12 +208,11 @@ const ebeneFigure = (v: Values): Figure => {
   b += hinweis(c.x + (lN + 14) * nrm.x, c.y + (lN + 14) * nrm.y, "F_N", "f");
   b += arrow(c.x, c.y, c.x, c.y + lG, "f");
   b += hinweis(c.x + 10, c.y + lG - 4, "F_G", "f", "start");
-  if (z.aAb !== 0) {
-    const s = z.aAb > 0 ? -1 : 1;
-    b += arrow(c.x, c.y + 16, c.x + s * 62 * dir.x, c.y + 16 + s * 62 * dir.y, "v");
+  if (z.aAb > 0) {
+    b += arrow(c.x, c.y + 16, c.x - 62 * dir.x, c.y + 16 - 62 * dir.y, "v");
   }
   return {
-    label: `Wagen mit ${fmt(v.m, 0)} kg auf einer ${fmt(v.theta, 0)}°-Neigung, Reibungsbeiwert ${fmt(v.mu, 2)}, Motorkraft ${fmt(v.fAnt, 0)} N: Hangabtriebskraft ${fmt(z.fPar, 1)} N, Normalkraft ${fmt(z.fN, 1)} N, Reibung ${fmt(z.fR, 1)} N, Beschleunigung bergab ${fmt(z.aAb, 2)} m/s².`,
+    label: `Wagen mit ${fmt(v.m, 0)} kg auf einer ${fmt(v.theta, 0)}°-Neigung, Reibungsbeiwert ${fmt(v.mu, 2)}, Motorkraft ${fmt(v.fAnt, 0)} N: Hangabtriebskraft ${fmt(z.fPar, 1)} N, Normalkraft ${fmt(z.fN, 1)} N, Reibung ${fmt(z.fR, 1)} N von höchstens ${fmt(z.fRmax, 1)} N, ${z.aAb > 0 ? `Beschleunigung bergab ${fmt(z.aAb, 2)} m/s²` : "der Wagen bleibt stehen"}.`,
     height: 300,
     body: b,
     legend: [
@@ -246,12 +245,16 @@ const stossFigure = (v: Values): Figure => {
   b += hinweis(168, spur + 46, "Δp2", "f");
   b += körper(276, "ink");
   b += körper(376, "ink");
-  b += arrow(294, spur - 48, 294 + Math.sign(z.v1 || 1) * l(z.v1), spur - 48, "v");
-  b += arrow(394, spur - 48, 394 + Math.sign(z.v2 || 1) * l(z.v2), spur - 48, "v");
-  b += arrow(294, spur + 28, 294 + Math.sign(z.dp1 || 1) * 44, spur + 28, "f");
-  b += arrow(394, spur + 28, 394 + Math.sign(z.dp2 || 1) * 44, spur + 28, "f");
-  b += hinweis(294, spur + 46, "Δp1", "f");
-  b += hinweis(394, spur + 46, "Δp2", "f");
+  if (z.moeglich) {
+    b += arrow(294, spur - 48, 294 + Math.sign(z.v1 || 1) * l(z.v1), spur - 48, "v");
+    b += arrow(394, spur - 48, 394 + Math.sign(z.v2 || 1) * l(z.v2), spur - 48, "v");
+    b += arrow(294, spur + 28, 294 + Math.sign(z.dp1 || 1) * 44, spur + 28, "f");
+    b += arrow(394, spur + 28, 394 + Math.sign(z.dp2 || 1) * 44, spur + 28, "f");
+    b += hinweis(294, spur + 46, "Δp1", "f");
+    b += hinweis(394, spur + 46, "Δp2", "f");
+  } else {
+    b += hinweis(348, spur - 48, "nicht möglich", "ink");
+  }
   b += hinweis(
     240,
     286,
@@ -259,7 +262,7 @@ const stossFigure = (v: Values): Figure => {
     "ink",
   );
   return {
-    label: `Zwei Körper mit ${fmt(v.m1, 1)} kg und ${fmt(v.m2, 1)} kg stoßen mit ${fmt(v.v1, 0)} m/s und ${fmt(v.v2, 0)} m/s. Fall: ${STOSS_ARTEN[Math.round(v.art)] ?? "Gemeinsame Bewegung"}. Danach ${fmt(z.v1, 2)} m/s und ${fmt(z.v2, 2)} m/s, Impulsänderungen ${fmt(z.dp1, 2)} und ${fmt(z.dp2, 2)} kg·m/s.`,
+    label: `Zwei Körper mit ${fmt(v.m1, 1)} kg und ${fmt(v.m2, 1)} kg stoßen mit ${fmt(v.v1, 0)} m/s und ${fmt(v.v2, 0)} m/s. Fall: ${STOSS_ARTEN[Math.round(v.art)] ?? "Gemeinsame Bewegung"}. ${z.moeglich ? `Danach ${fmt(z.v1, 2)} m/s und ${fmt(z.v2, 2)} m/s, Impulsänderungen ${fmt(z.dp1, 2)} und ${fmt(z.dp2, 2)} kg·m/s.` : `Mit diesen Werten nicht möglich: Die kinetische Energie würde von ${fmt(z.eVor, 2)} J auf ${fmt(z.eNach, 2)} J zunehmen.`}`,
     height: 300,
     body: b,
     legend: [
@@ -453,7 +456,8 @@ export const bodies: Partial<Record<string, (v: Values) => string>> = {
           ["Gewichtskraft F_G", z.fG],
           ["Normalkraft F_N", z.fN],
           ["Hangabtriebskraft F_par", z.fPar],
-          ["Reibungskraft F_R", z.fR],
+          ["Reibungsgrenze μ · F_N", z.fRmax],
+          ["Reibungskraft F_R ohne Antrieb", z.fR],
           ["Beschleunigung bergab ohne Antrieb", z.aAb],
           ["Motorkraft für Bergauffahrt mindestens", z.fAntMin],
           ["Beschleunigung bergauf mit eingestellter Motorkraft", z.aAuf],
@@ -461,7 +465,7 @@ export const bodies: Partial<Record<string, (v: Values) => string>> = {
         "Geneigte Ebene",
       ) +
       note(
-        "Die Hangabtriebskraft wirkt parallel zum Hang, die Normalkraft senkrecht dazu. Bergab beschleunigt der Wagen nur, wenn die Hangabtriebskraft größer ist als die Reibungskraft.",
+        "Die Hangabtriebskraft wirkt parallel zum Hang, die Normalkraft senkrecht dazu. Bergab beschleunigt der Wagen nur, wenn die Hangabtriebskraft größer ist als die Reibungsgrenze μ · F_N; sonst bleibt er stehen, und die Haftreibung hält ihn mit genau der Kraft, die nötig ist.",
       )
     );
   },
@@ -478,11 +482,16 @@ export const bodies: Partial<Record<string, (v: Values) => string>> = {
           ["Impulsänderung Körper 1", z.dp1],
           ["Impulsänderung Körper 2", z.dp2],
           ["Mittlere Stoßkraft", z.fMittel],
+          ["Kinetische Energie vorher", z.eVor],
+          ["Kinetische Energie nachher", z.eNach],
+          ["Fall physikalisch möglich", z.moeglich ? "ja" : "nein"],
         ],
         "Eindimensionaler Stoß",
       ) +
       note(
-        `Für die Rechnung gilt der Fall "${STOSS_ARTEN[Math.round(v.art)] ?? "Gemeinsame Bewegung"}". Die beiden Impulsänderungen sind stets gleich groß und entgegengesetzt; die Stoßdauer beträgt im Modell 0,05 s.`,
+        z.moeglich
+          ? `Für die Rechnung gilt der Fall "${STOSS_ARTEN[Math.round(v.art)] ?? "Gemeinsame Bewegung"}". Die beiden Impulsänderungen sind stets gleich groß und entgegengesetzt; die Stoßdauer beträgt im Modell 0,05 s. Die kinetische Energie nimmt ab oder bleibt gleich.`
+          : `Der Fall "${STOSS_ARTEN[Math.round(v.art)] ?? "Gemeinsame Bewegung"}" ist mit diesen Werten nicht möglich: Die kinetische Energie würde von ${fmt(z.eVor, 2)} J auf ${fmt(z.eNach, 2)} J zunehmen, und das kann ein Stoß nicht. Die Impulserhaltung allein legt die Geschwindigkeiten nicht fest. Wähle andere Werte oder die gemeinsame Bewegung.`,
       )
     );
   },

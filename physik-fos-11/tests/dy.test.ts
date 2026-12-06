@@ -99,17 +99,27 @@ describe("physikalische Invarianten und Grenzfälle", () => {
   it("rechnet auf der geneigten Ebene und kennt den Reibungswinkel", () => {
     const flach = dy.ebeneZustand(1200, 0, 0.1, 0);
     expect(flach.fPar).toBeCloseTo(0, 9);
-    // Ohne Hang bleibt nur die Reibung: Der Wagen wird abgebremst.
-    expect(flach.aAb).toBeCloseTo(-0.1 * 9.81, 9);
+    // Ohne Hang und ohne Antrieb ruht der Wagen: keine Reibung, keine
+    // Beschleunigung. Die Reibungsgrenze wäre μ · F_N.
+    expect(flach.fRmax).toBeCloseTo(0.1 * 1200 * 9.81, 9);
+    expect(flach.fR).toBe(0);
+    expect(flach.aAb).toBe(0);
+    expect(flach.aAuf).toBe(0);
     const hang = dy.ebeneZustand(1200, 15, 0.1, 0);
     expect(hang.fPar).toBeCloseTo(1200 * 9.81 * Math.sin(Math.PI / 12), 9);
     expect(hang.fN).toBeCloseTo(1200 * 9.81 * Math.cos(Math.PI / 12), 9);
-    expect(hang.fR).toBeCloseTo(0.1 * hang.fN, 9);
+    expect(hang.fRmax).toBeCloseTo(0.1 * hang.fN, 9);
+    expect(hang.fR).toBeCloseTo(hang.fRmax, 9);
     expect(hang.aAb).toBeCloseTo(
       9.81 * (Math.sin(Math.PI / 12) - 0.1 * Math.cos(Math.PI / 12)),
       9,
     );
-    expect(hang.fAntMin).toBeCloseTo(hang.fPar + hang.fR, 9);
+    expect(hang.fAntMin).toBeCloseTo(hang.fPar + hang.fRmax, 9);
+    // Unter dem Reibungswinkel bleibt der Wagen stehen; die Haftreibung gleicht
+    // die Hangabtriebskraft aus.
+    const flacherHang = dy.ebeneZustand(1000, 5, 0.2, 0);
+    expect(flacherHang.aAb).toBe(0);
+    expect(flacherHang.fR).toBeCloseTo(flacherHang.fPar, 9);
     // Am Reibungswinkel bleibt der Wagen stehen.
     const winkel = (Math.atan(0.2) * 180) / Math.PI;
     expect(dy.ebeneZustand(1000, winkel, 0.2, 0).aAb).toBeCloseTo(0, 9);
@@ -126,6 +136,9 @@ describe("physikalische Invarianten und Grenzfälle", () => {
     expect(
       dy.ebeneZustand(1200, 15, 0.1, 8000).aAuf,
     ).toBeGreaterThan(dy.ebeneZustand(1200, 15, 0.1, 5000).aAuf);
+    // Eine kleine Motorkraft setzt den Wagen nicht in Bewegung, solange die
+    // Reibungsgrenze die Antriebstendenz überwiegt.
+    expect(dy.ebeneZustand(1200, 0, 0.1, 500).aAuf).toBe(0);
   });
   it("erhält beim Stoß den Gesamtimpuls und kehrt die Impulsänderungen um", () => {
     const gemeinsam = dy.stossZustand(0.5, 6, 1.5, 0, 0);
@@ -135,16 +148,27 @@ describe("physikalische Invarianten und Grenzfälle", () => {
     expect(gemeinsam.dp1).toBeCloseTo(-gemeinsam.dp2, 9);
     expect(gemeinsam.dp1).toBeCloseTo(0.5 * (1.5 - 6), 9);
     expect(gemeinsam.fMittel).toBeCloseTo(Math.abs(gemeinsam.dp1) / 0.05, 9);
+    expect(gemeinsam.moeglich).toBe(true);
     const steht = dy.stossZustand(0.5, 6, 1.5, 0, 1);
     expect(steht.v1).toBe(0);
     expect(steht.v2).toBeCloseTo(2, 9);
     expect(steht.dp1).toBeCloseTo(-3, 9);
     expect(steht.dp2).toBeCloseTo(3, 9);
+    expect(steht.moeglich).toBe(true);
     const zweiter = dy.stossZustand(0.5, 6, 1.5, 2, 2);
     expect(zweiter.v2).toBe(0);
     expect(zweiter.v1).toBeCloseTo(12, 9);
     expect(zweiter.dp1).toBeCloseTo(3, 9);
     expect(zweiter.dp2).toBeCloseTo(-3, 9);
+    // Der zweite Körper kann hier nicht stehen bleiben: Die kinetische Energie
+    // wäre nachher dreimal so groß wie vorher.
+    expect(zweiter.moeglich).toBe(false);
+    expect(zweiter.eNach).toBeCloseTo(3 * zweiter.eVor, 9);
+    // Gleiche Massen und gleiche Geschwindigkeiten: Der erste Körper kann nicht
+    // stehen bleiben, die Energie würde sich verdoppeln.
+    const gleich = dy.stossZustand(1, 4, 1, 4, 1);
+    expect(gleich.moeglich).toBe(false);
+    expect(gleich.eNach).toBeCloseTo(2 * gleich.eVor, 9);
     // Gegenläufige Körper: der Gesamtimpuls kann auch klein sein.
     expect(dy.stossZustand(0.5, -4, 1.5, 2, 0).pGes).toBeCloseTo(1, 9);
   });
@@ -453,6 +477,8 @@ describe("Lektionen, Werkstätten und Aufgaben", () => {
     expect(dy.ebeneZustand(1200, 15, 0.1, 0).aAb).toBeCloseTo(1.59, 2);
     expect(dy.ebeneZustand(1200, 15, 0.1, 0).fAntMin).toBeCloseTo(4183.9, 1);
     expect(dy.stossZustand(0.2, 5, 0.3, 0, 1).v2).toBeCloseTo(3.3333, 4);
+    // Der leichtere Ball bleibt liegen, die Energie nimmt dabei ab.
+    expect(dy.stossZustand(0.2, 5, 0.3, 0, 1).moeglich).toBe(true);
     expect(dy.stoss2dZustand(0.2, 8, 30, 0.2).v1n).toBeCloseTo(4, 9);
     expect(dy.stoss2dZustand(0.2, 8, 30, 0.2).v2n).toBeCloseTo(6.9282, 4);
     expect(dy.knautschZustand(1500, 50, 0.05).f).toBeCloseTo(2894000, -3);

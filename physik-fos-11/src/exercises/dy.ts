@@ -151,7 +151,9 @@ const stoss = (rng: Rng, level: Level): ExerciseTask => {
     };
   }
   const m1 = rng.int(2, 15) / 10;
-  const m2 = rng.int(5, 50) / 10;
+  // Der zweite Ball muss schwerer sein: Nur dann nimmt die kinetische Energie
+  // ab, wenn der erste Ball liegen bleibt.
+  const m2 = m1 + rng.int(1, 30) / 10;
   const v1 = rng.int(2, 12);
   const v2 = (m1 * v1) / m2;
   return {
@@ -160,7 +162,7 @@ const stoss = (rng: Rng, level: Level): ExerciseTask => {
     answer: v2,
     unit: "m/s",
     digits: 2,
-    solutionHtml: `Der Impuls bleibt erhalten: m₁ · v₁ = m₂ · v₂.\nv₂ = ${fmt(m1, 1)} kg · ${v1} m/s / ${fmt(m2, 1)} kg = ${fmt(v2, 2)} m/s.`,
+    solutionHtml: `Der Impuls bleibt erhalten: m₁ · v₁ = m₂ · v₂.\nv₂ = ${fmt(m1, 1)} kg · ${v1} m/s / ${fmt(m2, 1)} kg = ${fmt(v2, 2)} m/s.\nDabei nimmt die kinetische Energie ab, der Stoß ist also unelastisch.`,
   };
 };
 

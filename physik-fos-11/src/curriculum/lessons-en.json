@@ -565,8 +565,8 @@
       "intro": "Leistung ist Arbeit pro Zeit: Sie sagt, wie schnell ein Gerät Energie umsetzt.",
       "paragraphs": [
         "Die Leistung P beschreibt, wie schnell eine Maschine Arbeit verrichtet: P = W / t. Wird dieselbe Arbeit in halber Zeit erledigt, ist die Leistung doppelt so groß. Die Einheit ist Watt (W = J/s); 1 kW sind 1000 W. Für die Energie in der Praxis ist die Kilowattstunde wichtig: 1 kWh sind 1000 W · 3600 s = 3 600 000 J = 3,6 MJ. Maschinen werden deshalb oft mit ihrer Leistung angegeben, ihr Verbrauch dagegen in kWh.",
-        "Ein Beispiel aus der Landwirtschaft: Eine Melkanlage räumt in 60 s 120 000 J Arbeit ab. Ihre Leistung ist P = 120 000 J / 60 s = 2000 W = 2 kW. Läuft sie vier Stunden am Tag, liefert sie 2 kW · 4 h = 8 kWh an die Stelle, an der die Energie gebraucht wird; das ist zugleich die Energie, die der Betrieb bezahlen muss. Viele Geräte arbeiten in der Spitze kurz und mit hoher Leistung, damit die Spitzenlast nicht zu groß wird.",
-        "Beispiel: Ein elektrischer Durchlauferhitzer im Gewächshaus hat 2 kW und läuft 3 Stunden täglich. Es nimmt dann E = 2 kW · 3 h = 6 kWh auf, das sind 6 · 3,6 MJ = 21,6 MJ. Über das Jahr ergäben sich bei gleichem Betrieb 6 kWh · 365 Tage = 2190 kWh.",
+        "Ein Beispiel aus der Landwirtschaft: Eine Melkanlage räumt in 60 s 120 000 J Arbeit ab. Ihre Leistung ist P = 120 000 J / 60 s = 2000 W = 2 kW. Läuft sie vier Stunden am Tag, liefert sie 2 kW · 4 h = 8 kWh an die Stelle, an der die Energie gebraucht wird; das ist zugleich die Energie, die der Betrieb bezahlen muss. Viele Geräte arbeiten nur kurz mit hoher Leistung. Die Spitzenlast eines Betriebs bleibt klein, wenn nicht mehrere Geräte gleichzeitig mit hoher Leistung laufen.",
+        "Beispiel: Ein elektrischer Durchlauferhitzer im Gewächshaus hat 2 kW und läuft 3 Stunden täglich. Er nimmt dann E = 2 kW · 3 h = 6 kWh auf, das sind 6 · 3,6 MJ = 21,6 MJ. Über das Jahr ergäben sich bei gleichem Betrieb 6 kWh · 365 Tage = 2190 kWh.",
         "In der Fachsprache wird genau unterschieden: Die Leistung ist eine momentane Größe (wie stark gerade gearbeitet wird), die Energie eine bilanzierte (wie viel insgesamt gearbeitet wurde). Die Einheitenumrechnung ist die häufigste Fehlerquelle in der Prüfung: 1 kWh sind nicht 1000 J, sondern 3 600 000 J."
       ],
       "takeaway": "P = W / t ist die Arbeit pro Zeit; 1 kWh sind 3,6 · 10⁶ J, und die Leistung sagt, wie schnell gearbeitet wird, nicht wie viel.",
@@ -649,7 +649,7 @@
           ]
         },
         "2": {
-          "prompt": "Ein elektrischer Durchlauferhitzer mit 2 kW läuft 3 Stunden am Tag. Berechne die Energie, die es an einem Tag aufnimmt, in Kilowattstunden und in Megajoule.",
+          "prompt": "Ein elektrischer Durchlauferhitzer mit 2 kW läuft 3 Stunden am Tag. Berechne die Energie, die er an einem Tag aufnimmt, in Kilowattstunden und in Megajoule.",
           "hints": [
             "E = P · t mit P in kW und t in h ergibt kWh",
             "1 kWh sind 3,6 MJ"
@@ -689,8 +689,7 @@
       ],
       "sourceIds": [
         "lp-abu",
-        "cp-efficiency",
-        "up-conservative"
+        "wiki-wirkungsgrad"
       ],
       "quiz": {
         "question": "Ein Wirkungsgrad von 80 % bedeutet: Was?",
@@ -800,7 +799,7 @@
       "sourceIds": [
         "lp-abu",
         "uba-saving",
-        "cp-efficiency"
+        "wiki-energieeffizienz"
       ],
       "quiz": {
         "question": "Warum ist eine effiziente Energienutzung auch eine Umweltfrage?",

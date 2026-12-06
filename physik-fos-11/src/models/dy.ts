@@ -133,13 +133,18 @@ export interface EbeneZustand {
   fN: number;
   /** Hangabtriebskraft (N). */
   fPar: number;
-  /** Reibungskraft (N). */
+  /** Reibungsgrenze μ · F_N (N). */
+  fRmax: number;
+  /**
+   * Reibungskraft ohne Antrieb (N): beim Rollen ist sie μ · F_N, im Ruhefall
+   * nur so groß wie die Hangabtriebskraft, die sie ausgleicht.
+   */
   fR: number;
-  /** Beschleunigung bergab ohne eigenen Antrieb (m/s²). */
+  /** Beschleunigung bergab ohne eigenen Antrieb (m/s²); null, wenn der Wagen ruht. */
   aAb: number;
   /** Motorkraft, die für die Bergauffahrt mindestens nötig ist (N). */
   fAntMin: number;
-  /** Beschleunigung bergauf mit der eingestellten Motorkraft (m/s²). */
+  /** Beschleunigung bergauf mit der eingestellten Motorkraft (m/s²); null, wenn der Wagen ruht. */
   aAuf: number;
 }
 
@@ -158,15 +163,24 @@ export function ebeneZustand(
   const fG = m * G_EARTH;
   const fN = fG * Math.cos(winkel);
   const fPar = fG * Math.sin(winkel);
-  const fR = mu * fN;
+  const fRmax = mu * fN;
+  // Ohne Antrieb rollt der Wagen nur bergab, wenn die Hangabtriebskraft die
+  // Reibungsgrenze übersteigt; sonst hält ihn die Haftreibung, und er ruht.
+  const rollt = fPar > fRmax;
+  const aAb = rollt ? (fPar - fRmax) / m : 0;
+  // Mit Antrieb ist die Antriebstendenz bergauf fAnt − fPar. Liegt sie
+  // innerhalb der Reibungsgrenze, bleibt der Wagen stehen.
+  const t = fAnt - fPar;
+  const aAuf = Math.abs(t) > fRmax ? (t - Math.sign(t) * fRmax) / m : 0;
   return {
     fG,
     fN,
     fPar,
-    fR,
-    aAb: G_EARTH * (Math.sin(winkel) - mu * Math.cos(winkel)),
-    fAntMin: fPar + fR,
-    aAuf: (fAnt - fPar - fR) / m,
+    fRmax,
+    fR: rollt ? fRmax : fPar,
+    aAb,
+    fAntMin: fPar + fRmax,
+    aAuf,
   };
 }
 
@@ -191,13 +205,25 @@ export interface StossZustand {
   a1: number;
   /** Mittlere Beschleunigung von Körper 2 (m/s²). */
   a2: number;
+  /** Kinetische Energie vor dem Stoß (J). */
+  eVor: number;
+  /** Kinetische Energie nach dem Stoß (J). */
+  eNach: number;
+  /**
+   * Der Fall ist mit diesen Werten möglich: Die kinetische Energie nimmt bei
+   * einem Stoß nie zu. Die Impulserhaltung allein legt die Geschwindigkeiten
+   * nicht fest, wenn ein Körper stehen bleiben soll.
+   */
+  moeglich: boolean;
 }
 
 /**
  * Eindimensionaler Stoß. Aus dem Impulserhaltungssatz folgt, was nach dem
  * Stoß gilt: art 0 beide Körper bewegen sich gemeinsam, art 1 der erste
  * Körper bleibt stehen, art 2 der zweite Körper bleibt stehen. Die
- * Impulsänderungen sind dabei stets gleich groß und entgegengesetzt.
+ * Impulsänderungen sind dabei stets gleich groß und entgegengesetzt. Die
+ * Fälle 1 und 2 sind nur möglich, wenn die kinetische Energie dabei nicht
+ * zunimmt; sonst meldet das Modell moeglich: false.
  */
 export function stossZustand(
   m1: number,
@@ -224,6 +250,8 @@ export function stossZustand(
   const dp1 = m1 * (v1n - v1);
   const dp2 = m2 * (v2n - v2);
   const fMittel = Math.abs(dp1) / STOSS_DAUER;
+  const eVor = 0.5 * m1 * v1 * v1 + 0.5 * m2 * v2 * v2;
+  const eNach = 0.5 * m1 * v1n * v1n + 0.5 * m2 * v2n * v2n;
   return {
     p1,
     p2,
@@ -235,6 +263,9 @@ export function stossZustand(
     fMittel,
     a1: fMittel / m1,
     a2: fMittel / m2,
+    eVor,
+    eNach,
+    moeglich: eNach <= eVor + 1e-9 * Math.max(1, eVor),
   };
 }
 
