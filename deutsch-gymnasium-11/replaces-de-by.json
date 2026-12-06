@@ -1,9 +1,9 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
-	"source": null,
-	"note": "Proposal-only inventory of the legacy de-by Grade 11 cell (Romanticism, Dark Romanticism, Poetic Realism). Under the current Bavarian G9 LehrplanPLUS, Grade 11 covers the 17th and 18th centuries (Baroque, Enlightenment, Sturm und Drang), whereas Romanticism and 19th-century Realism belong to Grade 12/13. Therefore all four legacy items stay active (category C, keep-active), and this cell declares no replaces or retired_items.",
+	"status": "approved",
+	"approved": "2026-12-06",
+	"source": "Thomas, Antigravity-Chat zu zam-os/zam-academy PR #300 am 2026-12-06: „Freigabe erteilt. Du darfst als Admin mergen“ (Antwort auf die Rückfrage zu den vier C/keep-active-Zeilen von de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus und der Nichtübernahme der Nachbarzellen D10/D12).",
+	"note": "Approved inventory (2026-12-06) of the legacy de-by Grade 11 cell (Romanticism, Dark Romanticism, Poetic Realism). Under the current Bavarian G9 LehrplanPLUS, Grade 11 covers the 17th and 18th centuries (Baroque, Enlightenment, Sturm und Drang), whereas Romanticism and 19th-century Realism belong to Grade 12/13. Therefore all four legacy items stay active (category C, keep-active), and this cell declares no replaces or retired_items.",
 	"source_repository": "zam-os/zam",
 	"source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
 	"sources": [

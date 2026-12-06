@@ -143,14 +143,15 @@ describe("Grade 11 Gymnasium package", () => {
 		expect(coverage.optional_lessons).toEqual([]);
 	});
 
-	it("keeps the legacy Grade 11 Romanticism/Realism cell proposal-only and inactive", () => {
+	it("records Thomas's approved keep-active inventory for the legacy Grade 11 Romanticism/Realism cell", () => {
 		expect(mapping).toMatchObject({
 			schema: 1,
-			status: "proposal-only",
-			approved: null,
+			status: "approved",
+			approved: "2026-12-06",
 			source_repository: "zam-os/zam",
 			source_commit: "215ee0dc470436bc38286b52fad5e5f8630db8d4",
 		});
+		expect(mapping.source).toContain("Freigabe erteilt");
 		expect(mapping.sources).toEqual([
 			expect.objectContaining({ tile_id: legacy.tile_id }),
 		]);

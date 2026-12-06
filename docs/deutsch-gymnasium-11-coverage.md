@@ -21,9 +21,9 @@ Both neighbouring curricula were fetched and stored with their hashes: [Grade 10
 - **New in Grade 11.** Systematic historical framing across Baroque (Gryphius), Enlightenment (Lessing) and Sturm und Drang (Goethe, Schiller); reflecting on epoch labels as scholarly constructs and on literary canonisation (2.2.2); alterity in 17th/18th-century drama and poetry (2.2.1); genre-specific drama stage analysis and subjective epistolary perspective (2.2.3); narrative/framing analysis in pragmatic texts (2.3.3); Karl Bühler's Organon model and sign conventions (4.2.1); and systematic error-profile analysis using the Amtliches Regelwerk (4.3.1).
 - **Left to Grade 12/13.** Weimar Classicism, Romanticism (Novalis, Schlegel, Eichendorff), Dark Romanticism (E.T.A. Hoffmann), 19th-century Poetic Realism (Fontane), Modernism (Kafka, Thomas Mann) and contemporary literature belong to Q12/13 and are excluded here.
 
-## Legacy review history (`proposal-only`)
+## Legacy review history (`approved`)
 
-The [mapping inventory](../deutsch-gymnasium-11/replaces-de-by.json) stays `proposal-only` (`"approved": null`) and `cell.json` declares no `replaces` and no `retired_items`. It inventories all 4 items of `de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus` (LF snapshot SHA-256 `a4dcb351…20c0`, `zam-os/zam` commit `215ee0dc`):
+The [mapping inventory](../deutsch-gymnasium-11/replaces-de-by.json) is approved (`"approved": "2026-12-06"`, Thomas's confirmation on 2026-12-06) and `cell.json` declares no `replaces` and no `retired_items`. It inventories all 4 items of `de-by:gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus` (LF snapshot SHA-256 `a4dcb351…20c0`, `zam-os/zam` commit `215ee0dc`):
 
 | Old item | Category | Action | Reason |
 | --- | --- | --- | --- |

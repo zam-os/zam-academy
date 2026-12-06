@@ -11,8 +11,8 @@ const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 const tile = JSON.parse(read("cell.json").toString("utf8"));
 const mapping = JSON.parse(read("replaces-de-by.json").toString("utf8"));
 
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-06");
 assert.deepEqual(tile.retired_items ?? [], []);
 
 const legacyBytes = read(mapping.sources[0].file);
