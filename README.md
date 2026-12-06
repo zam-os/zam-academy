@@ -71,6 +71,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemistry 11 Gymnasium (Bavarian LehrplanPLUS, NTG only, LB 1–3) | [`chemie-gymnasium-11/`](chemie-gymnasium-11/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-11` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
+| Physik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU) | [`physik-fos-11/`](physik-fos-11/) | Built by Pages on merge | `zam-academy:physik-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -265,6 +266,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
+# Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
 # Geographie 7 Realschule: cd geographie-realschule-7 (dev server on :5287)
@@ -398,7 +400,7 @@ Selecting a live package shows its details and an opening link directly below th
 
 `fachverbunde` defines combined subjects with one canonical id, school, grades and access `paths`. Mittelschule GPG (`gpg`, grades 5–10) is reachable through Geschichte, Politik und Gesellschaft and Geographie, and Mittelschule NT (`nt`, grades 5–10) through Biologie, Chemie and Physik in both lenses, the list and the coverage matrix. Each entry is explicitly named after its combined subject. The three routes point to one offer: common ancestors and matrix totals count it once, and search returns one package result. Until a package exists, the shared offer remains planned. A combined package is registered once with `fach: "gpg"` or `"nt"`, its grade and `school: "mittelschule"`; all routes then open the same app and do not create copies of cards or progress.
 
-A subject in `faecher` may name `schools`: then it has cells only at those Schularten (from `from` to `to`) and no row in the coverage matrix of any other Schulart. This keeps second foreign languages as their own paths: Englisch (2. Fremdsprache) and Französisch (2. Fremdsprache) at the Gymnasium in grades 6–9, Latein in 5–13 and Latein (2. Fremdsprache) in 6–8. From grade 10 (Latein: 9) LehrplanPLUS has one plan for the first and second foreign language, so those grades stay with the main subject. Sources and open questions (Spanisch at the Realschule, FOS/BOS, third and late-starting languages): [docs/zweite-fremdsprache-atlas.md](docs/zweite-fremdsprache-atlas.md).
+A subject in `faecher` may name `schools`: then it has cells only at those Schularten (from `from` to `to`) and no row in the coverage matrix of any other Schulart. This keeps second foreign languages as their own paths: Englisch (2. Fremdsprache) and Französisch (2. Fremdsprache) at the Gymnasium in grades 6–9, Latein in 5–13 and Latein (2. Fremdsprache) in 6–8. From grade 10 (Latein: 9) LehrplanPLUS has one plan for the first and second foreign language, so those grades stay with the main subject. Sources and open questions (Spanisch at the Realschule, Fachoberschule und Berufsoberschule, third and late-starting languages): [docs/zweite-fremdsprache-atlas.md](docs/zweite-fremdsprache-atlas.md).
 
 To register a new package, add an entry to `pakete` in `academy.json` (app folder, Fach, grade, school, lesson and card counts); `node --test scripts/academy-registry.test.mjs` keeps it in sync with the app cells. A shared course adds `grades` (for example `[6, 7, 8]`) to its single registry entry; `grade` remains one of those grades. All grade routes open the same app, and package, lesson and card totals count it once. UML groups several lessons per atom, so its curriculum test checks the registry's lesson count against the app's actual lessons. School types and subject start grades in the registry are a planning scaffold and can be edited freely.
 

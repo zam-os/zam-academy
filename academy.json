@@ -6,7 +6,8 @@
     { "id": "realschule", "name": "Realschule", "wo": "an der Realschule", "short": "Real", "from": 5, "to": 10 },
     { "id": "gymnasium", "name": "Gymnasium", "wo": "am Gymnasium", "short": "Gym", "from": 5, "to": 13 },
     { "id": "mittelschule", "name": "Mittelschule", "wo": "an der Mittelschule", "short": "MS", "from": 5, "to": 10 },
-    { "id": "fosbos", "name": "FOS / BOS", "wo": "an der FOS / BOS", "short": "FOS/BOS", "from": 11, "to": 13 }
+    { "id": "fos", "name": "Fachoberschule", "wo": "an der Fachoberschule", "short": "FOS", "from": 11, "to": 13 },
+    { "id": "bos", "name": "Berufsoberschule", "wo": "an der Berufsoberschule", "short": "BOS", "from": 12, "to": 13 }
   ],
   "bereiche": [
     { "id": "sprachen", "name": "Sprachen", "glyph": "Aa" },
@@ -1755,6 +1756,21 @@
         "Profilbereich am NTG"
       ],
       "desc": "Kreisbewegung und Gravitation, Schwingungen, Wellen und Licht, astronomische Weltbilder, spezielle Relativitätstheorie und Energieversorgung in 26 Lektionen für alle; dazu 8 Lektionen für den Profilbereich des NTG. Mit 30 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen und einem Versuchsnotizbuch. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "physik-fos-11",
+      "app": "physik-fos-11",
+      "version": "0.0",
+      "title": "Physik 11",
+      "fach": "physik",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 37,
+      "cards": 111,
+      "lang": ["de"],
+      "gebiete": ["Bewegung", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Experimentelles Arbeiten"],
+      "desc": "Physik der 11. Klasse an der Fachoberschule: Bewegung, Dynamik, Energie und Arbeit, dazu Kreisbewegung für ABU und experimentelles Arbeiten für Technik. 27 Lektionen für T, 25 für ABU, 15 gemeinsame. Mit 33 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen, Versuchsnotizbuch und 111 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
       "id": "physik-realschule-8",
