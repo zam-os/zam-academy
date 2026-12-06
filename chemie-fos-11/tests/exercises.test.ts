@@ -94,4 +94,13 @@ describe("All exercise generators across varied seeds and both levels", () => {
       }
     }
   });
+
+  it("asks for bonds from unpaired electrons only where the ground state gives the bond count", () => {
+    const unpaired = ALL_LESSONS.find((l) => l.id === "orbitale-kaestchen")!.exercises.find((g) => g.id === "ungepaart")!;
+    for (let seed = 0; seed < 200; seed++) {
+      const task = unpaired.make(createRng(seedFrom(`${seed}:2:orbitale-kaestchen`)), 2);
+      // C, Si (s² p²) bond four times after promotion; B, Al (s² p¹) three times.
+      expect(task.prompt).not.toMatch(/s² \dp[¹²]\./);
+    }
+  });
 });

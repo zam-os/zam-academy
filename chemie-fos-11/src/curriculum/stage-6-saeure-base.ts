@@ -47,7 +47,7 @@ reactionLesson(SAEURE_BASE, {
   explanation: [
     "Indikatoren sind Farbstoffe, die ihre Farbe mit dem Charakter einer Lösung ändern. Natürliche Indikatoren sind Rotkohlsaft (sauer rot bis violett, neutral blau, basisch grün bis gelb) und Schwarztee (mit Zitronensaft heller, mit Natron dunkler). Der Universalindikator ist eine Mischung mehrerer Farbstoffe; er zeigt die Lage auf der pH-Skala über eine Farbskala an.",
     "Die pH-Skala reicht in wässrigen Lösungen meist von 0 bis 14. Lösungen unter 7 sind sauer, bei 7 neutral, über 7 basisch. Je weiter der Wert von 7 entfernt ist, desto stärker sauer oder basisch ist die Lösung: stark sauer (etwa 0 bis 3), schwach sauer (4 bis 6), neutral (7), schwach basisch (8 bis 11), stark basisch (12 bis 14). In dieser Jahrgangsstufe nutzt du den pH-Wert als einfaches Maß zum Einordnen, nicht als Rechengröße.",
-    "Beispiele: Magensaft und Salzsäure stark sauer, Zitronensaft und Essig sauer, Mineralwasser mit Kohlensäure schwach sauer, Leitungswasser etwa neutral, Seifenlauge schwach basisch, Natronlauge stark basisch.",
+    "Beispiele: Magensaft, Salzsäure, Zitronensaft und Haushaltsessig stark sauer, Mineralwasser mit Kohlensäure schwach sauer, Leitungswasser etwa neutral, Seifenlauge schwach basisch, Natronlauge stark basisch.",
   ],
   example: "Drei farblose Proben werden mit Universalindikator geprüft: Probe A färbt sich rot (stark sauer, etwa pH 1 bis 2, zum Beispiel verdünnte Salzsäure), Probe B grün (neutral, Leitungswasser), Probe C violett (stark basisch, Natronlauge). Mit Rotkohlsaft wären es rot, blau und gelb.",
   rule: "pH < 7 sauer, pH = 7 neutral, pH > 7 basisch. Je weiter von 7 entfernt, desto stärker sauer bzw. basisch. Indikatoren zeigen den Bereich durch ihre Farbe.",
@@ -136,7 +136,7 @@ reactionLesson(SAEURE_BASE, {
     "Betrachtet man die Rückreaktion, gibt das Ammonium-Ion ein Proton ab (Säure) und das Chlorid-Ion nimmt es auf (Base). Eine Säure und die Base, die nach Abgabe des Protons übrig bleibt, bilden ein korrespondierendes Säure-Base-Paar: HCl/Cl⁻ und NH₄⁺/NH₃. Die Partner eines Paares unterscheiden sich um genau ein H⁺.",
     "Jede Säure-Base-Reaktion enthält zwei korrespondierende Paare. In Gleichungen kennzeichnest du sie, zum Beispiel mit Bögen oder Farben: Säure 1/Base 1 und Säure 2/Base 2. Auch die Reaktion von Ammoniak mit Wasser ist umkehrbar; deshalb liegen in Ammoniakwasser NH₃-Moleküle neben NH₄⁺- und OH⁻-Ionen vor.",
   ],
-  example: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Paar 1: NH₄⁺/NH₃ (Säure 2 und Base 1). Paar 2: H₂O/OH⁻ (Säure 1 und Base 2). In der Hinreaktion gibt Wasser das Proton ab, in der Rückreaktion das Ammonium-Ion.",
+  example: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Paar 1: H₂O/OH⁻ (Säure 1 und Base 1). Paar 2: NH₄⁺/NH₃ (Säure 2 und Base 2). In der Hinreaktion gibt Wasser das Proton ab, in der Rückreaktion das Ammonium-Ion.",
   rule: "Protonenübergänge sind umkehrbar (⇌). Ein korrespondierendes Säure-Base-Paar unterscheidet sich um genau ein Proton; jede Säure-Base-Reaktion enthält zwei solche Paare.",
   terms: [
     ["Korrespondierendes Paar", "HA/A⁻ · NH₄⁺/NH₃ · H₃O⁺/H₂O · H₂O/OH⁻", "unterscheiden sich um ein H⁺"],

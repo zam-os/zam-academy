@@ -162,7 +162,9 @@ export const valence = generator("valenzelektronen", (rng, level) => {
 
 /** Unpaired electrons in the box notation (Hund's rule). */
 export const unpaired = generator("ungepaart", (rng, level) => {
-  const z = rng.pick([5, 6, 7, 8, 9, 13, 14, 15, 16, 17]);
+  // Level 2 asks for bonds, so it keeps to groups 15–17, where the ground state
+  // gives the number of bonds; C and Si bond four times only after promotion.
+  const z = level === 1 ? rng.pick([5, 6, 7, 8, 9, 13, 14, 15, 16, 17]) : rng.pick([7, 8, 9, 15, 16, 17]);
   const e = element(z);
   const u = unpairedElectrons(z);
   const p = shellConfig(z)[shellConfig(z).length - 1] - 2;
