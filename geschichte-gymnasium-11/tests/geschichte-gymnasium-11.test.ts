@@ -6,7 +6,7 @@ import publication from "../publication.json";
 import { CURRICULUM_URL, LESSONS, SOURCES, STAGES, findLesson } from "../src/curriculum";
 import { GLOSSARY } from "../src/curriculum/glossary";
 import { completion, freshProgress, parseProgress, STORAGE_KEY, writingKey } from "../src/storage/progress";
-import { hasVisual, renderVisual } from "../src/visuals";
+import { hasVisual, renderHeroAtlas, renderVisual, visualKind } from "../src/visuals";
 import { canAcceptSelfAssessment, canReviewDraft, checkWorkshop, esc, initialOrder, moveEntry, shuffle } from "../src/workshop";
 import { lessonLink, parseTrainingDeepLink, ZAM_CELL_ID } from "../src/zam/zam-link";
 
@@ -117,8 +117,31 @@ describe("workshops, lesson depth and writing", () => {
       expect(checkWorkshop(work, work.entries.map((entry) => entry.target)).every(Boolean)).toBe(true);
     }
     expect(hasVisual(lesson.id)).toBe(true);
-    expect(renderVisual(lesson.id)).toContain("history-visual");
-    expect(renderVisual(lesson.id)).not.toMatch(/NaN|undefined/);
+    const visual = renderVisual(lesson.id);
+    expect(visual).toContain("history-visual");
+    expect(visual).toContain(`visual-${visualKind(lesson.id)}`);
+    expect(visual).toContain("aria-labelledby=");
+    expect(visual).toContain("role=\"group\"");
+    expect(visual).not.toMatch(/NaN|undefined/);
+  });
+
+  it("uses several visual grammars for genuinely different historical questions", () => {
+    expect(new Set(LESSONS.map((lesson) => visualKind(lesson.id))).size).toBeGreaterThanOrEqual(7);
+    expect(visualKind("erinnern-und-orientieren")).toBe("flow");
+    expect(visualKind("digitale-geschichtsnarrationen")).toBe("lens");
+    expect(visualKind("grunddaten-erinnern")).toBe("chronicle");
+    expect(visualKind("migration-glaubensflucht")).toBe("route");
+  });
+
+  it("renders the hero as an accessible, progress-aware overview of both learning areas", () => {
+    const empty = renderHeroAtlas(0, 0);
+    const progressing = renderHeroAtlas(9, 2);
+    expect(empty.match(/class="atlas-dot /g)).toHaveLength(15);
+    expect(empty.match(/atlas-dot complete/g)).toBeNull();
+    expect(progressing.match(/atlas-dot complete/g)).toHaveLength(11);
+    expect(progressing).toContain("11 / 15");
+    expect(progressing).toContain("9 von 9 abgeschlossenen Lektionen");
+    expect(progressing).toContain("2 von 6 abgeschlossenen Lektionen");
   });
 
   it.each(LESSONS)("$id meets learner-text and exercise standards", (lesson) => {
@@ -256,7 +279,7 @@ describe("progress and publication contract", () => {
     expect(mapping.status).toBe("proposal-only");
     expect(mapping.approved).toBeNull();
     expect(mapping.rows).toEqual([]);
-    expect(publication).toEqual({ schema: 1, status: "ready", version: "0.0" });
+    expect(publication).toEqual({ schema: 1, status: "ready", version: "0.1" });
     expect(cell.atoms.flatMap((atom) => atom.practice_items).every((item) => !("replaces" in item))).toBe(true);
   });
 });
