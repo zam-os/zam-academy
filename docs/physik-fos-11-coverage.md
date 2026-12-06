@@ -53,7 +53,7 @@ In Lernbereich 4 der Technik ist die erste Erwartung `implemented` (Messreihen r
 
 ## Quellen
 
-Alle Links in `src/curriculum/sources.ts` wurden am 5.12.2026 mit `curl` abgerufen und ihre Seitentitel geprüft (OpenStax College Physics 2e und University Physics Volume 1, Umweltbundesamt, Wikipedia, Tracker). LEIFIphysik beantwortet automatische Abrufe mit 403 und ist deshalb nicht verlinkt. Die OpenStax-Quellen sind englisch.
+Alle Links in `src/curriculum/sources.ts` wurden am 5.12.2026 mit `curl` abgerufen und ihre Seitentitel geprüft (OpenStax College Physics 2e und University Physics Volume 1, Umweltbundesamt, Wikipedia, Tracker); die beiden Wikipedia-Seiten „Wirkungsgrad“ und „Energieeffizienz“ kamen am 6.12.2026 dazu und wurden ebenfalls über ihre Seitentitel geprüft. LEIFIphysik beantwortet automatische Abrufe mit 403 und ist deshalb nicht verlinkt. Die OpenStax-Quellen sind englisch.
 
 ## Bestandsabgleich der alten Karten
 

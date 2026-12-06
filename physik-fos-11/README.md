@@ -46,7 +46,7 @@ Zu dieser Zelle gibt es keine Altkarten. Deshalb hat das Paket kein `replaces-de
 
 ## Datenschutz und Quellen
 
-Es gibt keine Konten, keine Telemetrie und keine externen Laufzeitanfragen. Fortschritt, Texte und Notizen bleiben in `localStorage`. Fachquellen sind einfache Links (`src/curriculum/sources.ts`); alle URLs wurden am 5. Dezember 2026 abgerufen und ihre Seitentitel geprüft. LEIFIphysik beantwortet automatische Abrufe mit 403 und ist deshalb nicht verlinkt. Die OpenStax-Quellen sind englisch. Videos enthält das Paket nicht.
+Es gibt keine Konten, keine Telemetrie und keine externen Laufzeitanfragen. Fortschritt, Texte und Notizen bleiben in `localStorage`. Fachquellen sind einfache Links (`src/curriculum/sources.ts`); alle URLs wurden am 5. Dezember 2026 abgerufen und ihre Seitentitel geprüft, die beiden Wikipedia-Seiten „Wirkungsgrad“ und „Energieeffizienz“ am 6. Dezember 2026. LEIFIphysik beantwortet automatische Abrufe mit 403 und ist deshalb nicht verlinkt. Die OpenStax-Quellen sind englisch. Videos enthält das Paket nicht.
 
 ## Entwicklung
 
