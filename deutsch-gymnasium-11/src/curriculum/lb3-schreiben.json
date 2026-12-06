@@ -1,0 +1,1881 @@
+[
+	{
+		"id": "d11-grundformen-kombinieren",
+		"stage": "schreiben",
+		"title": "Erzählen, Informieren und Argumentieren kombinieren",
+		"skill": "Wende die drei Grundformen schriftlicher Darstellung sicher an und verknüpfe sie zweckmäßig je nach Schreibsituation.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Reine Einheitsformen kommen in anspruchsvollen Texten kaum vor. Selbst eine Rede oder ein Essay nutzt oft einen knappen erzählerischen Einstieg (Anschauung), wechselt dann ins Informieren (gesicherte Daten, Begriffsdefinition) und mündet ins Argumentieren (Begründung, Abwägung, Urteil). Jede Grundform hat eine klare Aufgabe: Erzählen macht Erfahrungen greifbar, Informieren schafft eine gemeinsame Wissensbasis, Argumentieren begründet und prüft Geltungsansprüche.",
+			"Beispiel aus einem Essay-Entwurf zur Leseförderung: Zunächst erzählt die Verfasserin kurz von einer morgendlichen Busfahrt, auf der fünf Fahrgäste parallel in kurze Clips vertieft sind (Erzählen weckt Aufmerksamkeit). Dann informiert sie nüchtern über die Dauer konzentrierten Lesens in der letzten Jahrgangsstufen-Erhebung (gemeinsame Sachebene). Schließlich argumentiert sie mit zwei Gründen dafür, ruhige Lesezeit im Schulalltag gezielt freizuhalten."
+		],
+		"material": "Schreibauftrag für die Schülerzeitung: „Warum eine offene Bibliothek am Nachmittag unserer Schule guttut.“\nRohnotizen einer Schülerin:\n– Beobachtung: Gestern standen um 14 Uhr acht Leute mit Taschen vor dem verschlossenen Lesesaal auf dem nassen Flur.\n– Fakt: Der Raum ist nach 13:30 Uhr wegen fehlender Aufsicht geschlossen, obwohl 45 Arbeitsplätze und Fachlexika bereitstehen.\n– Argument: Eine durch ältere Jahrgänge geteilte Aufsicht kostet fast nichts und schafft einen ruhigen Ort für Hausaufgaben und Wissenschaftswoche.",
+		"materialLabel": "Drei Bausteine für einen Artikel",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Kombiniere Erzählen, Informieren und Argumentieren bewusst: Veranschauliche durch kurze Szenen, schaffe mit Fakten Klarheit und führe alles zu begründeten Argumenten zusammen.",
+		"lehrplan": "D11 · 3.1",
+		"check": {
+			"wrong": "Im ganzen Artikel ausschließlich persönliche Anekdoten erzählen, ohne Fakten und Gründe zu nennen",
+			"explanation": "Erst die gezielte Verbindung von konkreter Szene, sachlicher Information und schlüssiger Argumentation überzeugt adressatengerecht."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion erfüllt die erste Rohnotiz („acht Leute vor dem verschlossenen Lesesaal“) im Gesamttext?",
+				"options": [
+					"Sie eröffnet erzählerisch-anschaulich, damit Lesende das Problem unmittelbar vor Augen haben, bevor Zahlen und Vorschläge folgen.",
+					"Sie beweist statistisch die Öffnungszeiten aller Bibliotheken in Bayern.",
+					"Sie ersetzt die gesamte Begründung für ein neues Aufsichtsmodell."
+				],
+				"answer": "Sie eröffnet erzählerisch-anschaulich, damit Lesende das Problem unmittelbar vor Augen haben, bevor Zahlen und Vorschläge folgen.",
+				"feedback": "Die kurze Szene zieht ins Thema hinein, muss aber durch Sachinformation und Argumentation ergänzt werden."
+			},
+			{
+				"prompt": "Welcher Übergang verknüpft Informieren und Argumentieren sprachlich sauber?",
+				"options": [
+					"„Während die 45 Arbeitsplätze nachmittags ungenutzt bleiben, ließe sich eine Aufsicht über ältere Oberstufenkurse unkompliziert organisieren, weil …“",
+					"„Außerdem mag ich warme Räume, und damit Punkt.“",
+					"„Das weiß sowieso jeder, weshalb weitere Zahlen überflüssig sind.“"
+				],
+				"answer": "„Während die 45 Arbeitsplätze nachmittags ungenutzt bleiben, ließe sich eine Aufsicht über ältere Oberstufenkurse unkompliziert organisieren, weil …“",
+				"feedback": "Der Konzessiv- und Begründungssatz macht aus einem reinen Zustand ein prüfbares Argument."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbinde alle drei Rohnotizen zu einem geschlossenen Artikelabsatz (ca. 6 bis 8 Sätze), in dem Erzählen, Informieren und Argumentieren fließend ineinander übergehen.",
+				"model": "Gestern um 14 Uhr drängten sich acht Schülerinnen und Schüler mit ihren Taschen vor der abgeschlossenen Glastür des Lesesaals, obwohl drinnen ruhige Tische lockten. Tatsächlich schließt unsere Bibliothek montags bis donnerstags bereits um 13:30 Uhr, weil reguläres Personal fehlt — und damit bleiben 45 Arbeitsplätze sowie die Fachlexika für die Wissenschaftswoche ungenutzt. Gerade in der Oberstufe wäre diese Lücke jedoch leicht zu schließen: Wenn Kurse der elften und zwölften Klasse im wöchentlichen Wechsel eine einfache Präsenzaufsicht übernehmen, gewinnt die gesamte Schule einen kostenfreien ruhigen Arbeitsort für den Nachmittag.",
+				"criteria": [
+					"Kurze Szene erzählerisch genutzt",
+					"Sachfakten präzise eingebunden",
+					"Schlüssige Argumentation abgeleitet"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe für einen eigenen gesellschaftlichen oder schulischen Schreibanlass eine dreistufige Textsequenz (1. kurze erzählende Miniatur, 2. sachlicher Informationsblock, 3. abwägendes Argument mit Gegenblick) und markiere am Rand oder in Klammern die jeweils dominierende Grundform.",
+				"model": "[Erzählen] Noch um zwanzig Uhr leuchtet auf dem Schreibtisch das Handy neben dem halb aufgeschlagenen Geschichtsheft, und jede Benachrichtigung zerreißt einen begonnenen Gedanken. [Informieren] Kognitionspsychologische Untersuchungen zeigen, dass bereits kurze Unterbrechungen mehrere Minuten kosten, bis die volle Aufmerksamkeit auf einen längeren Text zurückkehrt. [Argumentieren] Deshalb empfiehlt sich bei anspruchsvollen Leseaufträgen eine feste Funkstille von dreißig Minuten: Zwar erleichtert das Gerät schnelles Nachschlagen, doch ohne ungestörte Lesephase bleibt tiefes Textverstehen auf der Strecke.",
+				"criteria": [
+					"Alle drei Grundformen sauber realisiert",
+					"Thematischer Zusammenhang gewahrt",
+					"Übergänge flüssig gestaltet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Drei Grundformen im Textverlauf verknüpfen",
+			"timeline": {
+				"points": [
+					"1. Erzählen",
+					"2. Informieren",
+					"3. Argumentieren"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Erzählen",
+					"text": "Konkrete Szene als Einstieg",
+					"detail": "Anschauliche Beobachtungen holen Lesende ins Problem hinein.",
+					"blocks": [
+						{
+							"text": "Acht Personen vor verschlossener Tür",
+							"label": "Szene",
+							"tone": "subject"
+						},
+						{
+							"text": "Weckt Interesse und Bildlichkeit",
+							"label": "Leistung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Informieren",
+					"text": "Daten und Rahmen klären",
+					"detail": "Verlässliche Fakten legen die gemeinsame Sachgrundlage fest.",
+					"blocks": [
+						{
+							"text": "45 Plätze ab 13:30 Uhr geschlossen",
+							"label": "Befund",
+							"tone": "predicate"
+						},
+						{
+							"text": "Schafft gemeinsame Sachbasis",
+							"label": "Leistung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Argumentieren",
+					"text": "Vorschlag begründen und abwägen",
+					"detail": "Begründete Schlüsse und Einwände tragen das Urteil.",
+					"blocks": [
+						{
+							"text": "Oberstufen-Aufsicht im Wechsel",
+							"label": "Lösung",
+							"tone": "subject"
+						},
+						{
+							"text": "Überzeugt durch Plausibilität",
+							"label": "Leistung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Lose Stichwortsammlung ohne Rolle",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-kohaerenz-register",
+		"stage": "schreiben",
+		"title": "Kohärenz, Präzision und angemessenes Register",
+		"skill": "Stelle klare gedanklich-logische Zusammenhänge her, nutze gezielte Kohäsionsmittel, Fachwortschatz, variable Syntax und passendes Register.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Ein Text überzeugt erst, wenn Leserinnen und Leser jedem Gedankenschritt mühelos folgen können. Dabei wirken zwei Ebenen zusammen: Kohärenz meint den logisch-inhaltlichen Zusammenhang zwischen deinen Aussagen (keine Brüche oder widersprüchlichen Behauptungen), Kohäsion meint die sprachliche Verknüpfung an der Oberfläche durch Konnektoren („demgegenüber“, „infolgedessen“), Pro-Formen und Wortwiederaufnahmen.",
+			"Hinzu kommen Register und Syntax: In einer Oberstufen-Analyse schreibst du weder umgangssprachlich („irgendwie voll krass“) noch unnötig gestelzt, sondern präzise, fachsprachlich und abwechslungsreich. Beispiel: Statt dreier gleichförmiger Hauptsätze („Lessing kritisiert den Adel. Der Prinz handelt egoistisch. Das schadet den Bürgern.“) schreibst du kohäsiv und präziser: „Indem der Prinz öffentliche Entscheidungen seinen privaten Neigungen unterordnet, entlarvt Lessing den Machtmissbrauch des absolutistischen Hofes.“"
+		],
+		"material": "Unstimmiger Schülerentwurf zu einem Vortrag über Goethes „Werther“:\n„Werther ist voll begeistert von der Natur am 10. Mai. Er kann gar nicht zeichnen. Dann sagt er aber, dass er der größte Maler ist. Die Leute auf dem Land mögen ihn vielleicht. Außerdem ist der Briefroman damals sehr beliebt gewesen, was man auch heute noch cool finden kann.“",
+		"materialLabel": "Unverbundener Textentwurf",
+		"sourceIds": [
+			"goethe-werther",
+			"lehrplan"
+		],
+		"takeaway": "Verknüpfe Aussagen logisch (Kohärenz) und sprachlich durch gezielte Konnektoren und Rückverweise (Kohäsion), wähle ein sachliches Register und variiere deinen Satzbau.",
+		"lehrplan": "D11 · 3.1",
+		"check": {
+			"wrong": "Möglichst viele unverbundene kurze Hauptsätze aneinanderreihen und umgangssprachliche Füllwörter nutzen",
+			"explanation": "Anspruchsvolle Texte verbinden präzisen Fachwortschatz und logische Konnektoren zu klarer Kohärenz und variabler Syntax."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Bruch der gedanklich-logischen Kohärenz steckt im Satz „Die Leute auf dem Land mögen ihn vielleicht. Außerdem ist der Briefroman damals sehr beliebt gewesen…“?",
+				"options": [
+					"Der Sprung von Figurenbeziehungen in der Handlung direkt auf die historische Rezeption ohne Überleitung",
+					"Die korrekte Schreibung des Datums „10. Mai“",
+					"Die Nennung der Gattung „Briefroman“"
+				],
+				"answer": "Der Sprung von Figurenbeziehungen in der Handlung direkt auf die historische Rezeption ohne Überleitung",
+				"feedback": "Zwischen innerfiktionaler Handlung („Die Leute auf dem Land“) und historischer Wirkung fehlt jeder gedankliche Zusammenhang."
+			},
+			{
+				"prompt": "Welcher Konnektor ersetzt „Dann sagt er aber…“ zwischen Zeichenunfähigkeit und Malergefühl am genauesten?",
+				"options": [
+					"„Dennoch betont er paradoxerweise, nie ein größerer Maler gewesen zu sein.“",
+					"„Deswegen vergaß er leider seinen Stift.“",
+					"„Also verkaufte er sofort seine Farben.“"
+				],
+				"answer": "„Dennoch betont er paradoxerweise, nie ein größerer Maler gewesen zu sein.“",
+				"feedback": "Der konzessive Konnektor „dennoch“ und das Fachwort „paradoxerweise“ zeigen präzise den Widerspruch als ästhetisches Prinzip."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Überarbeite den gesamten Entwurf zu einem zusammenhängenden, fachsprachlich präzisen Absatz mit mindestens zwei gezielten Kohäsionsmitteln (z. B. Konzessiv- oder Kausalkonnektor, Verweiswort).",
+				"model": "Im Brief vom 10. Mai erfährt Werther die Frühlingsnatur als überwältigenden Spiegel seines Inneren. Zwar lähmt diese Empfindungsfülle seine praktische Zeichenkunst, sodass er keinen Strich mehr aufs Papier bringt; dennoch bezeichnet er sich paradoxerweise als nie größeren Maler. Gerade diese unmittelbare Subjektivität der Gefühlssprache erklärt, warum der Briefroman das zeitgenössische Publikum derart tief bewegte.",
+				"criteria": [
+					"Gedankensprung sauber überbrückt",
+					"Zwei präzise Kohäsionsmittel eingesetzt",
+					"Umgangssprache ins Fachregister übertragen"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere aus drei vorgegebenen Einzelnotizen einen kohärenten, syntaktisch variablen Absatz über das bürgerliche Trauerspiel: „1. Lessing bricht mit der Ständeklausel. 2. Bürgerliche Figuren handeln moralisch eigenständig. 3. Höfische Intrigen treffen auf tugendhafte Familien.“",
+				"model": "Indem Lessing die überlieferte Ständeklausel durchbricht, rücken im bürgerlichen Trauerspiel nicht mehr Fürsten allein, sondern bürgerliche Figuren mit eigenem Gewissensanspruch in das Zentrum des Konflikts. Gerade weil Personen wie Odoardo und Emilia moralische Eigenständigkeit beanspruchen, prallen ihre Vorstellungen unversöhnlich auf höfische Intrigen. Aus diesem unaufgelösten Spannungsfeld zwischen Tugendideal und Machtwillkür bezieht das Drama bis heute seine kritische Schärfe.",
+				"criteria": [
+					"Alle drei Notizen logisch verklammert",
+					"Satzanfänge und Satzgefüge variiert",
+					"Fachsprachliche Präzision durchgängig gehalten"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Von Einzelteilen zur kohäsiven Periode",
+			"steps": [
+				{
+					"label": "Kohärenz",
+					"text": "Themenebenen trennen & ordnen",
+					"detail": "Handlungsebene (Brief) und historische Wirkung nicht sprunghaft mit „Außerdem“ mischen.",
+					"blocks": [
+						{
+							"text": "Naturerlebnis im Brief",
+							"label": "Ebene 1",
+							"tone": "subject"
+						},
+						{
+							"text": "Paradoxe Kunstauffassung",
+							"label": "Brücke",
+							"tone": "predicate"
+						},
+						{
+							"text": "Wirkung des Briefromans",
+							"label": "Ebene 2",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kohäsion",
+					"text": "Konnektoren & Rückverweise",
+					"detail": "„Zwar … dennoch“ und „diese Subjektivität“ verknüpfen Sätze sichtbar.",
+					"blocks": [
+						{
+							"text": "Zwar … keinen Strich",
+							"label": "Einräumung",
+							"tone": "subject"
+						},
+						{
+							"text": "dennoch größerer Maler",
+							"label": "Gegensatz",
+							"tone": "predicate"
+						},
+						{
+							"text": "Gerade diese Subjektivität",
+							"label": "Rückverweis",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Register",
+					"text": "Umgangssprache präzisieren",
+					"detail": "Statt „voll begeistert“ und „cool“ benennen genaue Begriffe das ästhetische Verfahren.",
+					"blocks": [
+						{
+							"text": "Spiegel seines Inneren",
+							"label": "Präzision",
+							"tone": "subject"
+						},
+						{
+							"text": "Subjektive Gefühlssprache",
+							"label": "Fachbegriff",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sprunghaftes „Außerdem“",
+						"label": "Lücke",
+						"tone": "predicate"
+					},
+					{
+						"text": "„voll begeistert“ / „cool“",
+						"label": "Registerbruch",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-mitschrift-struktur",
+		"stage": "schreiben",
+		"title": "Präsentationen und Diskussionen strukturiert mitschreiben",
+		"skill": "Verfasse eigenständig geordnete Mitschriften von Vorträgen und Diskussionen, die Kernaussagen, Belege und offene Fragen klar festhalten.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"Wer versucht, bei einem Referat oder einer Kursdebatte jedes gesprochene Wort mitzutippen, verliert den Überblick und versteht am Ende weniger. Eine gute Mitschrift hält nicht Sätze fest, sondern Sinn: Hauptthese, stützende Argumente oder Belege, Gegenpositionen und offene Fragen am Rand.",
+			"Bewährt hat sich eine zweigeteilte Seitenstruktur (z. B. nach der Cornell-Methode): Links notierst du während des Zuhörens knapp mit Abkürzungen, Pfeilen und Einrückungen die Kernpunkte in eigenen Worten; in einer schmalen Randspalte markierst du Leitbegriffe, Widersprüche oder Nachfragen für die spätere Diskussion. Direkt nach der Stunde bündelst du das Wichtigste in zwei Sätzen ganz unten als Ertrag."
+		],
+		"material": "Gesprochenes Referat zum Mitschreiben (Ausschnitt):\n„Für die Epoche der Aufklärung ist der Kampf gegen Vorurteile zentral. Aber Vorsicht: Nicht alle Autorinnen und Autoren des 18. Jahrhunderts meinten dasselbe mit Vernunft. Während frühe Regelpoetiken feste Regeln für die Tragödie festschrieben, zeigt Lessings „Emilia Galotti“ von 1772 bereits heftige Leidenschaft und einen Konflikt zwischen bürgerlicher Tugend und fürstlicher Macht. Deshalb fragen manche Forschende, ob man dort schon Übergänge zum Sturm und Drang sieht. Wichtig als Beleg bleibt gleich der erste Aufzug mit dem Namen Emilia Bruneschi.“",
+		"materialLabel": "Vortragsausschnitt zum Exzerpieren/Mitschreiben",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Schreibe während Vorträgen und Debatten selektiv in eigener Kurzform mit: Trenne Kernaussage, Beleg und eigene Nachfrage räumlich auf der Seite.",
+		"lehrplan": "D11 · 3.1",
+		"check": {
+			"wrong": "Den Vortrag möglichst wortwörtlich im Fließtext abtippen",
+			"explanation": "Strukturierte Mitschriften verdichten auf Thesen, Belege und offene Fragen mit Abkürzungen und Gliederungszeichen statt wortgetreuem Protokollieren."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Mitschrift-Eintrag fasst den Mittelteil des Vortragsauszugs am prägnantesten?",
+				"options": [
+					"– Aufklärung ≠ einheitlich: frühe Regelpoetik vs. Lessing („Emilia Galotti“, 1772)\n  → Leidenschaft + Konflikt Bürger/Fürst; Beleg: 1. Aufzug (E. Bruneschi)",
+					"– Die Sprecherin sagte, man müsse vorsichtig sein bei der Aufklärung im Jahr 1772 mit Emilia.",
+					"– Vorurteile bekämpfen. Leidenschaft. Name Emilia Bruneschi."
+				],
+				"answer": "– Aufklärung ≠ einheitlich: frühe Regelpoetik vs. Lessing („Emilia Galotti“, 1772)\n  → Leidenschaft + Konflikt Bürger/Fürst; Beleg: 1. Aufzug (E. Bruneschi)",
+				"feedback": "Zeichen wie „≠“, „vs.“ und „→“ sowie klare Einrückung sichern den Zusammenhang mit wenigen Wörtern."
+			},
+			{
+				"prompt": "Was gehört bei einer Kursdiskussion in die Randspalte der Mitschrift?",
+				"options": [
+					"Leitbegriffe, Widersprüche zwischen Wortmeldungen und eigene Anschlussfragen für die Wortmeldung",
+					"Jeder Name der sitzenden Mitschülerinnen mit Uhrzeit",
+					"Ungeprüfte Abschriften der Folientitel ohne Notiz"
+				],
+				"answer": "Leitbegriffe, Widersprüche zwischen Wortmeldungen und eigene Anschlussfragen für die Wortmeldung",
+				"feedback": "Die Randspalte macht Diskussionen steuerbar: Du erkennst sofort, wo noch eine Nachfrage oder ein Beleg fehlt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle aus dem Vortragsausschnitt eine gegliederte Mitschrift mit drei Ebenen (Kernaussage, Beleg/Differenzierung, Nachfrage für das Kursgespräch) sowie einem Zweisatz-Fazit.",
+				"model": "Leitbegriff: Aufklärung & Epochenübergang\n1. Kernaussage: Aufklärung kennt kein einheitliches Vernunftbild.\n– Frühe Aufklärung: feste Regelpoetik.\n– Lessing („Emilia Galotti“, 1772): starke Leidenschaft + Machtkonflikt Bürger vs. Fürst.\n– Beleg: 1. Aufzug (Bittschrift Emilia Bruneschi).\n2. Nachfrage für Diskussion: Welche Merkmale in „Emilia Galotti“ sind noch rein aufklärerisch, welche schon Sturm und Drang?\nKurzertrag: Lessings Drama von 1772 bricht mit starrer Regelstrenge und eröffnet über Leidenschaftskonflikte die Debatte über fließende Epochengrenzen.",
+				"criteria": [
+					"Stichwortform mit Einrückung genutzt",
+					"Textbeleg sauber festgehalten",
+					"Eigene Nachfrage und Zweisatz-Ertrag ergänzt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf eine Mitschrift-Vorlage für eine zwanzigminütige Kursdiskussion mit drei Positionen und erkläre, wie du Zustimmung, Einwand und ungelöste Frage grafisch unterscheidest.",
+				"model": "Vorlage (drei Spalten bzw. Blöcke): Oben Thema und Streitfrage mit Datum. Im Hauptfeld für jede Wortmeldung Kürzel, Positionsthese (Pfeil → für Folge), Beleg ([B]) und Reaktion auf Vorredner (↔ für Einwand, + für Ergänzung). In der rechten Randspalte Markierung ? für offene Behauptungen ohne Beleg. Unten ein Kasten „Ertrag“ für zwei verbliebene Streitpunkte. Durch die festen Kürzel erkennt man beim Nachlesen sofort, welche These widerlegt wurde und welche Frage noch offensteht.",
+				"criteria": [
+					"Klare räumliche Trennung von Hauptfeld und Randspalte",
+					"Feste Symbole für Zustimmung, Einwand und Frage definiert",
+					"Zusammenfassender Ertragskasten vorgesehen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Aufbau einer strukturierten Mitschrift",
+			"steps": [
+				{
+					"label": "Kopf",
+					"text": "Thema, Datum und Leitfrage",
+					"detail": "Ein schmaler Kopf legt sofort fest, worauf sich alle Notizen beziehen.",
+					"blocks": [
+						{
+							"text": "Referat: Aufklärung und Lessing",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Leitfrage: Einheitliche Epoche?",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptfeld",
+					"text": "Thesen, Gegensätze, Belege",
+					"detail": "Symbole (≠, →) und Einrückungen zeigen logische Abhängigkeiten.",
+					"blocks": [
+						{
+							"text": "Spannung im 18. Jahrhundert",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Regelpoetik ≠ Lessing (1772)",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Beleg: 1. Aufzug, Bruneschi-Bittschrift",
+							"label": "2.2",
+							"tone": "depth-2"
+						}
+					]
+				},
+				{
+					"label": "Rand & Fazit",
+					"text": "Offene Frage und Zweisatz-Ertrag",
+					"detail": "Eigene Nachfragen und das kurze Schlussfazit sichern das Verständnis nachhaltig.",
+					"blocks": [
+						{
+							"text": "Sicherung nach dem Hören",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Rückfrage: Übergang zum Sturm und Drang?",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Ertrag in zwei eigenen Sätzen",
+							"label": "3.2",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungeordnete Mitschrift im Fließtext",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"extension": "Erprobe die Zweispaltentechnik beim nächsten Fachvortrag oder in einer Diskussion und vergleiche danach deine Kernpunkte mit einer Mitschülerin."
+	},
+	{
+		"id": "d11-exzerpt-zitate-quellen",
+		"stage": "schreiben",
+		"title": "Exzerpieren, Belege zitieren und Quellen nachweisen",
+		"skill": "Fertige gezielte Exzerpte aus Materialien an, binde wörtliche und indirekte Zitate formal sowie sprachlich korrekt ein und weise Quellen sauber nach.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"In der Wissenschaftspropädeutik der 11. Jahrgangsstufe lernst du, fremde Gedanken sauber von deinen eigenen abzugrenzen. Ein Exzerpt schreibt keine ganze Seite ab, sondern hält unter einer genauen Fragestellung Kernaussagen knapp in eigenen Worten fest und notiert nur schlagkräftige Schlüsselbegriffe oder Verse wörtlich mit exakter Fundstelle (Autor, Werk/Titel, Erscheinungsjahr, Akt/Auftritt oder Seitenzahl).",
+			"Beim Einbinden in deinen Text achtest du auf drei Formregeln: Erstens müssen wörtliche Zitate exakt im Originalwortlaut stehen — auch in historischer Schreibung, sofern du aus einer alten Ausgabe zitierst („Viel gefodert; sehr viel.“); Auslassungen markierst du mit […], eigene grammatische Anpassungen in [eckigen Klammern]. Zweitens stehen sinngemäße (indirekte) Wiedergaben im Konjunktiv I und erhalten einen Beleg (vgl. …). Drittens muss jedes Zitat in deinen Satzbau passen und von einem vollständigen Quellenverzeichnis am Textende gedeckt sein."
+		],
+		"material": "Quellenausschnitt — Gotthold Ephraim Lessing, Emilia Galotti (Berlin 1772, 1. Aufzug, 1. Auftritt, Ausgabe Wikisource):\n„Der Prinz. … Was will sie, diese Emilia Bruneschi? (er lieset) Viel gefodert; sehr viel. – Doch sie heist Emilia. Gewährt!“\n\nFehlerhafter Schülerentwurf:\nDer Prinz denkt, sie will „viel gefodert, sehr viel“ und unterschreibt einfach (Quelle: Internet).",
+		"materialLabel": "Zitat-Korrektur und Quellennachweis",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Exzerpiere fragestellungsgeleitet in eigenen Worten, zitiere wörtliche Belege exakt in den Satzbau integriert mit korrekten Klammerzeichen und gib die genaue Fundstelle samt Quelle an.",
+		"lehrplan": "D11 · 3.1",
+		"check": {
+			"wrong": "Den Namen der Webseite als Quellenangabe („Quelle: Internet“) notieren und die Originalschreibung stillschweigend ändern",
+			"explanation": "Ein seriöser Quellennachweis nennt Verfasser, Titel, Ausgabe/Fundstelle und beim Online-Beleg die genaue URL mit Abrufdatum; wörtliche Zitate bleiben buchstabengetreu."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Fehler steckt im Schülerentwurf „Der Prinz denkt, sie will ‚viel gefodert, sehr viel‘“?",
+				"options": [
+					"Grammatische Unverträglichkeit, stillschweigend geänderte Großschreibung und Punkt statt Semikolon, plus fehlende exakte Fundstelle",
+					"Das Anführen des Wortes „Prinz“ statt „König“",
+					"Die Nutzung von Anführungszeichen vor und nach dem Zitat"
+				],
+				"answer": "Grammatische Unverträglichkeit, stillschweigend geänderte Großschreibung und Punkt statt Semikolon, plus fehlende exakte Fundstelle",
+				"feedback": "„sie will viel gefodert“ passt grammatisch nicht zusammen; zudem muss entweder wörtlich („Viel gefodert; sehr viel.“) oder syntaktisch angepasst zitiert werden."
+			},
+			{
+				"prompt": "Welche Form wählt ein korrektes indirektes Zitat zu demselben Sachverhalt?",
+				"options": [
+					"Obwohl der Prinz selbst bemerkt, dass Emilia Bruneschi eine sehr hohe Summe fordere, gewähre er die Bitte allein wegen des Vornamens (vgl. Lessing 1772, 1. Aufzug, 1. Auftritt).",
+					"Der Prinz hat also gar nicht gelesen und unterschrieben.",
+					"„Emilia Bruneschi will zu viel Geld, aber er hilft trotzdem“ (Lessing)."
+				],
+				"answer": "Obwohl der Prinz selbst bemerkt, dass Emilia Bruneschi eine sehr hohe Summe fordere, gewähre er die Bitte allein wegen des Vornamens (vgl. Lessing 1772, 1. Aufzug, 1. Auftritt).",
+				"feedback": "Konjunktiv I („fordere“, „gewähre“), fehlende Anführungszeichen und der Beleg mit „vgl.“ kennzeichnen das indirekte Zitat korrekt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verbessere den Schülerentwurf in zwei Varianten: einmal mit sauber integriertem wörtlichem Zitat (inkl. Fundstelle) und einmal als indirektes Zitat im Konjunktiv I. Ergänze einen korrekten Literatur-/Quellenhinweis.",
+				"model": "Variante 1 (wörtlich): Obwohl der Prinz erkennt, dass in der Bittschrift „[v]iel gefodert; sehr viel“ verlangt wird, unterzeichnet er sogleich: „Doch sie heist Emilia. Gewährt!“ (Lessing 1772, 1. Aufzug, 1. Auftritt). Variante 2 (indirekt): Der Prinz erkenne zwar die außergewöhnlich hohe Forderung der Bittstellerin, bewillige das Gesuch jedoch umgehend allein wegen des Vornamens Emilia (vgl. ebd.). Quelle: Lessing, Gotthold Ephraim: Emilia Galotti. Ein Trauerspiel in fünf Aufzügen. Berlin 1772, Wikisource, https://de.wikisource.org/wiki/Emilia_Galotti (Abruf: 6. Dezember 2026).",
+				"criteria": [
+					"Wörtliches Zitat syntaktisch und buchstabengetreu korrekt",
+					"Indirektes Zitat im Konjunktiv I formuliert",
+					"Vollständige Quellenangabe nachgewiesen"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe ein knappes Exzerpt zu Goethes „Werther“ (Brief vom 10. Mai) unter der Leitfrage „Wie verbindet Werther Naturerlebnis und Kunstauffassung?“ — trenne eigene Zusammenfassung klar von zwei wörtlichen Kernbelegen mit Fundstelle.",
+				"model": "Exzerpt — Leitfrage: Naturerlebnis und Kunstauffassung bei Werther\nQuelle: Goethe, Johann Wolfgang von: Die Leiden des jungen Werther (1774), Erstes Buch, Brief vom 10. Mai (Projekt Gutenberg).\nKernaussage: Das Glücksgefühl in der Frühlingslandschaft überfordert Werthers gestalterische Fähigkeit. Während er seine Umgebung vom Tal bis zu den Gräschen religiös als „inneres Heiligtum“ erfährt, verweigert sich die praktische Kunst: Er könne „nicht einen Strich“ zeichnen und halte sich gerade darin für einen „größere[n] Maler“ als je zuvor. Deutlich wird ein Geniebegriff, der inneres Erleben über handwerkliche Ausführung stellt.",
+				"criteria": [
+					"Leitfrage und Quellenkopf vorangestellt",
+					"Eigene Paraphrase im Konjunktiv/Präsens klar markiert",
+					"Zwei wörtliche Kurzbelege sauber integriert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Wörtliches Zitat sauber einbauen",
+			"steps": [
+				{
+					"label": "Original",
+					"text": "Buchstabengetreuer Wortlaut",
+					"detail": "Historische Schreibung wie „gefodert“ oder „heist“ bleibt im wörtlichen Zitat unverändert.",
+					"blocks": [
+						{
+							"text": "„Viel gefodert; sehr viel.“",
+							"label": "Wortlaut 1772",
+							"tone": "subject"
+						},
+						{
+							"text": "„Doch sie heist Emilia.“",
+							"label": "Originaltreue",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Einbau",
+					"text": "Satzbau und Klammern anpassen",
+					"detail": "Wird der Satzanfang in den Satz eingebaut, zeigt [v]iel die Kleinschreibung als Eingriff an.",
+					"blocks": [
+						{
+							"text": "dass in der Schrift",
+							"label": "Trägersatz",
+							"tone": "detail"
+						},
+						{
+							"text": "„[v]iel gefodert; sehr viel“",
+							"label": "Anpassung",
+							"tone": "predicate"
+						},
+						{
+							"text": "verlangt wird",
+							"label": "Verbklammer",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Nachweis",
+					"text": "Beleg und Quellenliste sichern",
+					"detail": "Kurzbeleg im Text und voller Nachweis (Autor, Titel, Jahr, Fundstelle) schließen Plagiate aus.",
+					"blocks": [
+						{
+							"text": "(Lessing 1772, 1. Aufzug, 1. Auftr.)",
+							"label": "Kurzbeleg",
+							"tone": "subject"
+						},
+						{
+							"text": "Volle Ausgabe im Verzeichnis",
+							"label": "Quelle",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„sie will viel gefodert“",
+						"label": "Satzbruch",
+						"tone": "predicate"
+					},
+					{
+						"text": "(Quelle: Internet)",
+						"label": "Unbrauchbar",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-digital-kollaborativ",
+		"stage": "schreiben",
+		"title": "Textverarbeitungs- und Präsentationsprogramme nutzen",
+		"skill": "Setze digitale Schreib-, Formatierungs- und Überarbeitungswerkzeuge sowie Präsentationsprogramme gezielt für Einzel- und Teamarbeit ein.",
+		"bindings": [
+			"3.1"
+		],
+		"paragraphs": [
+			"In der Wissenschaftswoche und im W-Seminar entstehen größere Dossiers, Ausarbeitungen und Gruppenpräsentationen. Wer in Textprogrammen jede Überschrift manuell fett und größer klickt oder Änderungen mit Ausrufezeichen mitten in den Text tippt, verliert bei gemeinsamen Dateien rasch die Übersicht. Professionelles digitales Schreiben nutzt Formatvorlagen (für Überschriften, Zitate, Literaturverzeichnisse), Kommentarspalten für inhaltliche Rückfragen und den Überarbeitungsmodus („Änderungen nachverfolgen“).",
+			"Auch im Team entscheidet die Arbeitsorganisation über die Qualität: Eine feste Dateibenennung mit Versionsstand oder ein gemeinsamer Entwurf mit klaren Kommentaren verhindert, dass zwei Personen unbemerkt denselben Absatz überschreiben. Bei Präsentationsprogrammen wiederum gelten andere Regeln als im Fließtext: Folien tragen kurze Stichworte, beschriftete Grafiken und saubere Quellenangaben — der gesprochene Vortragstext gehört ins Notizfeld, nicht auf die Projektionsfläche."
+		],
+		"material": "Digitaler Team-Entwurf einer Arbeitsgruppe in einer gemeinsamen Textdatei:\n– Überschriften per Leertaste eingerückt und einzeln auf Schriftgröße 15 hochgezogen; kein Inhaltsverzeichnis.\n– Mitten im Absatz steht fett in Rot: „HIER MUSS LUKAS NOCH QUELLE EINFÜGEN!!!“\n– Zwei Gruppenmitglieder haben alte Absätze stillschweigend gelöscht, sodass der Ursprungstext verloren ging.",
+		"materialLabel": "Typische Fehler im digitalen Teamdokument",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze Formatvorlagen statt Handformatierung, trenne Rückfragen per Kommentarfunktion vom Fließtext und aktiviere bei Teamarbeiten die Änderungsverfolgung.",
+		"lehrplan": "D11 · 3.1",
+		"check": {
+			"wrong": "Feedbackhinweise in roter Fettschrift direkt in den fertigen Textabsatz schreiben",
+			"explanation": "Kommentarfunktion und Änderungsverfolgung trennen Rückmeldungen und Textänderungen sauber vom eigentlichen Dokumenttext."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Nutzen entsteht durch konsequente Formatvorlagen („Überschrift 1“, „Überschrift 2“, „Blockzitat“) in einer längeren Arbeit?",
+				"options": [
+					"Einheitliches Layout, automatisches Inhaltsverzeichnis und sekundenschnelle Anpassung des gesamten Dokuments",
+					"Die Rechtschreibfehler korrigieren sich automatisch ohne eigenes Nachdenken",
+					"Fremde Zitate benötigen keine Quellenangabe mehr"
+				],
+				"answer": "Einheitliches Layout, automatisches Inhaltsverzeichnis und sekundenschnelle Anpassung des gesamten Dokuments",
+				"feedback": "Formatvorlagen trennen Struktur und Aussehen: Das Inhaltsverzeichnis lässt sich automatisch aktualisieren, und alle Ebenen bleiben einheitlich."
+			},
+			{
+				"prompt": "Wie verhindert das Team beim kollaborativen Überarbeiten den unbemerkten Verlust guter Sätze?",
+				"options": [
+					"Änderungsverfolgung einschalten und Rückfragen als Kommentar am Rand setzen, bevor gemeinsam angenommen oder verworfen wird",
+					"Jede Person speichert still eine eigene unbenannte Kopie auf dem USB-Stick",
+					"Niemand darf mehr Sätze anderer korrigieren"
+				],
+				"answer": "Änderungsverfolgung einschalten und Rückfragen als Kommentar am Rand setzen, bevor gemeinsam angenommen oder verworfen wird",
+				"feedback": "So bleibt nachvollziehbar, wer was verändert und warum vorgeschlagen hat — niemand verliert Vorarbeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schlage für jedes der drei Probleme im Materialtext eine konkrete Funktion eines Textverarbeitungsprogramms vor und erkläre, warum sie den Teamprozess verbessert.",
+				"model": "1. Gegen Handformatierung und fehlendes Inhaltsverzeichnis: Ich weise allen Abschnitten konsequent die Formatvorlagen „Überschrift 1“ und „Überschrift 2“ zu; so entsteht auf Knopfdruck ein aktuelles Inhaltsverzeichnis. 2. Gegen rote Hinweise im Text: Den Arbeitsauftrag an Lukas verlagere ich in die Kommentarfunktion am rechten Rand, damit der Fließtext sauber und druckfertig bleibt. 3. Gegen versehentliches Löschen: Das Team aktiviert „Änderungen nachverfolgen“ — Streichungen bleiben sichtbar und werden erst nach gemeinsamer Prüfung endgültig angenommen.",
+				"criteria": [
+					"Drei konkrete Softwarefunktionen benannt",
+					"Verbesserung für Teamarbeit erklärt",
+					"Saubere Trennung von Text und Metakommentar"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere eine vier Punkte umfassende digitale Team-Vereinbarung für eine gemeinsame Seminarpräsentation (Textdatei plus Folien) — vom Benennen der Arbeitsstände bis zur Trennung von Folienfläche und Vortragsnotizen.",
+				"model": "1. Struktur vor Design: Alle Gliederungspunkte werden zuerst in einer gemeinsamen Textdatei mit Formatvorlagen festgelegt. 2. Nachvollziehbare Revision: Korrekturen erfolgen ausschließlich über Kommentare und Änderungsverfolgung; abgeschlossene Stände erhalten ein eindeutiges Datum im Dateinamen. 3. Reduzierte Folien: Jede Folie enthält höchstens eine zentrale Grafik oder drei kurze Stichpunkte plus Quellenzeile. 4. Getrennte Sprechernotizen: Ausformulierte Übergänge und Beispiele bleiben im Notizfeld des Präsentationsprogramms, nicht auf der Projektionsfläche.",
+				"criteria": [
+					"Workflow von Struktur zu Folien geordnet",
+					"Kollaborative Sicherheitsregeln verankert",
+					"Folien- und Sprechtext sauber getrennt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Werkzeuge im digitalen Schreibprozess",
+			"steps": [
+				{
+					"label": "Formatvorlage",
+					"text": "Struktur statt Klickerei",
+					"detail": "Feste Ebenen ermöglichen ein automatisches Inhaltsverzeichnis und ruhige Typografie.",
+					"blocks": [
+						{
+							"text": "Überschrift 1 / 2 + Blockzitat",
+							"label": "Technik",
+							"tone": "subject"
+						},
+						{
+							"text": "Automatisches Inhaltsverzeichnis",
+							"label": "Nutzen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kommentare",
+					"text": "Hinweise am Rand klären",
+					"detail": "Offene Quellenfragen oder Kürzungstipps verschmutzen den Fließtext nicht mehr.",
+					"blocks": [
+						{
+							"text": "Randkommentar mit @Name",
+							"label": "Technik",
+							"tone": "predicate"
+						},
+						{
+							"text": "Textkörper bleibt lesbar",
+							"label": "Nutzen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Änderungsmodus",
+					"text": "Revisionen sicher abgleichen",
+					"detail": "Streichungen und Ergänzungen bleiben sichtbar, bis die Gruppe sie gemeinsam freigibt.",
+					"blocks": [
+						{
+							"text": "Änderungen nachverfolgen",
+							"label": "Technik",
+							"tone": "subject"
+						},
+						{
+							"text": "Kein stiller Textverlust",
+							"label": "Nutzen",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Handformatierter Gruppenentwurf",
+						"label": "Problem",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Wende in deinem nächsten Gruppenprodukt für Deutsch oder die Wissenschaftswoche Formatvorlagen, Kommentarfunktion und Änderungsverfolgung konsequent an."
+	},
+	{
+		"id": "d11-planen-gliederung",
+		"stage": "schreiben",
+		"title": "Texte adressatengerecht planen und formal gliedern",
+		"skill": "Konzipiere Texte mit passenden Ordnungsrastern und bilde ihre Logik sauber in numerischen oder alphanumerischen Gliederungen ab.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Als Wiederholung aus Deutsch 10 kennst du bereits den Unterschied zwischen alphanumerischer Gliederung (A, I, 1, a) und numerischer Gliederung, bei der jeder Unterpunkt die Nummer seines Oberpunkts mit einer eigenen Ziffer fortführt. In der Oberstufe konzipierst du komplexere Aufsätze vorab bewusst nach Adressatenkreis (Fachlehrkraft, Schulöffentlichkeit, Jurorinnen) und schneidest zuerst ein Ordnungssystem — etwa Mindmap, Spaltentabelle oder Kartencluster — bevor die strenge Gliederung entsteht.",
+			"Wichtig für jede formale Gliederung sind drei logische Regeln: Erstens gibt es keinen einsamen Unterpunkt — wer einen Punkt weiter unterteilt, braucht mindestens zwei Unterpunkte (etwa a und b statt nur a). Zweitens bleiben die Punkte derselben Ebene sprachlich parallel (z. B. durchgehend präzise Nominalgruppen ohne ganze Verben-Sätze dazwischen). Drittens bildet jede Gliederung einen geschlossenen Gedankengang von der Hinführung bis zum eigenen Urteil ab."
+		],
+		"material": "Fehlerhafte alphanumerische Gliederung zur Analyse eines Kommentars:\nA Einleitung\nB Hauptteil\nI Erstens sagt der Autor viel über Medien und dann auch was über Schüler.\nII Sprachliche Wirkung\n1 Metaphern\nC Schluss",
+		"materialLabel": "Fehlerhafte Gliederung zum Prüfen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Plane zuerst Adressatenbezug und Stoffsammlung und überführe die Argumentation dann in eine parallele, vollständige Gliederung ohne Einzel-Unterpunkte.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "Den Gliederungspunkt II weiter in einen einzigen Unterpunkt 1 unterteilen",
+			"explanation": "Eine logische Untergliederung teilt ein Ganzes mindestens in zwei Teile: Auf Unterpunkt 1 oder a muss zwingend mindestens ein zweiter Unterpunkt folgen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche drei handwerklichen Fehler stecken in der abgedruckten Gliederung?",
+				"options": [
+					"Leere Sammelbegriffe („Hauptteil“), Mischstil aus ganzem Satz und Nominalgruppe sowie ein einzelner Unterpunkt (1 unter II ohne 2)",
+					"Dass der Schluss nach dem Hauptteil steht",
+					"Dass Buchstaben und römische Ziffern kombiniert wurden"
+				],
+				"answer": "Leere Sammelbegriffe („Hauptteil“), Mischstil aus ganzem Satz und Nominalgruppe sowie ein einzelner Unterpunkt (1 unter II ohne 2)",
+				"feedback": "Gute Gliederungspunkte tragen Aussagekraft, bleiben in der Wortform parallel und teilen jeden Zweig in mindestens zwei Unterpunkte."
+			},
+			{
+				"prompt": "Welcher Planungsweg bereitet eine komplexe Sachtextanalyse oder Erörterung am besten vor?",
+				"options": [
+					"Zuerst Adressaten und Textsorte klären, Stoff im Cluster ordnen und erst dann eine parallele Gliederung festschreiben",
+					"Sofort das erste Wort der Reinschrift aufschreiben und während des Schreibens spontan entscheiden, was kommt",
+					"Die Gliederung erst nach der Abgabe nachträglich erfinden"
+				],
+				"answer": "Zuerst Adressaten und Textsorte klären, Stoff im Cluster ordnen und erst dann eine parallele Gliederung festschreiben",
+				"feedback": "Das Trennen von Stoffordnung und formaler Gliederung erspart beim Schreiben gedankliche Sprünge."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle eine bereinigte, inhaltsstarke Gliederung aus dem fehlerhaften Beispiel für die Analyse eines Medienkommentars (durchgängige Nominalform, mindestens zwei Unterpunkte pro Ebene).",
+				"model": "A Anlass und Problemstellung des Medienkommentars\nB Inhaltlicher Aufbau und Argumentationsgang\nI Kernthese zur veränderten Lesefähigkeit\nII Stützende Beobachtungen und fehlende Gegenargumente\nC Sprachlich-stilistische Gestaltung und Wirkungsabsicht\nI Wertende Bildlichkeit und Kontrastmetaphern\nII Zuspitzende Syntax und Adressatenlenkung\nD Kritische Einordnung und Gesamtbewertung",
+				"criteria": [
+					"Kein alleinstehender Unterpunkt",
+					"Aussagekräftige Nominalgruppen durchgehend eingehalten",
+					"Inhalt, Argumentation, Sprache und Urteil logisch gestuft"
+				]
+			},
+			"2": {
+				"prompt": "Übertrage dasselbe Thema oder eine eigene Debattenfrage („Soll die Wissenschaftswoche ein digitales Forschungstagebuch nutzen?“) in eine vollständige alphanumerische Gliederung (A, I, 1, a / b, II, B, C) und benenne den gedachten Adressatenkreis.",
+				"model": "Adressaten: Schulleitung und Oberstufenkoordination.\nA Anlass: Übergang von analogen Notizen zum digitalen Forschungstagebuch\nB Abwägung möglicher Vorzüge und Risiken\nI Vorteile für Struktur und Teamarbeit\n1 Lückenlose Dokumentation von Suchwegen\na Sicherung von Quellen und Abrufdaten\nb Transparente Rückmeldungen durch Lehrkräfte\n2 Verknüpfung von Exzerpten und Gliederung\nII Mögliche Risiken im Arbeitsalltag\n1 Ablenkung durch parallele Plattformen\n2 Technische Hürden bei unklaren Zugriffsrechten\nC Begründete Empfehlung für eine gemischte Pilotphase",
+				"criteria": [
+					"Alphanumerische Hierarchie fehlerfrei eingehalten",
+					"Adressatenkreis konkret benannt",
+					"Paralleler Nominalstil konsequent durchgehalten"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Numerische Gliederung schrittweise aufbauen",
+			"steps": [
+				{
+					"label": "Fehlerdiagnose",
+					"text": "Sackgassen und Stilbrüche finden",
+					"detail": "Leere Titel („Hauptteil“) und ein einziger Unterpunkt brechen die Gliederungslogik.",
+					"blocks": [
+						{
+							"text": "Einleitung (unbestimmt)",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Ganzer Satz statt Stichwort",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Einsamer Unterpunkt ohne Gegenstück",
+							"label": "2.2.1",
+							"tone": "depth-2"
+						}
+					]
+				},
+				{
+					"label": "Umbau",
+					"text": "Parallele Nominalgruppen wählen",
+					"detail": "Jede Ebene erhält aussagekräftige Substantiv-Köpfe und saubere Paare.",
+					"blocks": [
+						{
+							"text": "Inhaltlicher Aufbau und Argumentation",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Kernthese zur Lesefähigkeit",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Beleglage und fehlende Gegenstimmen",
+							"label": "2.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Tiefe",
+					"text": "Unterpunkte paarweise auffächern",
+					"detail": "Erst wenn mindestens zwei Teilaspekte vorliegen, eröffnet man eine neue Unterebene.",
+					"blocks": [
+						{
+							"text": "Sprachliche Gestaltung und Absicht",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Wertende Kontrastmetaphern",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Zuspitzende Syntax",
+							"label": "3.2",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Kritische Bewertung",
+							"label": "4",
+							"tone": "depth-0"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Unsortiertes Themencluster",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-thematische-entfaltung",
+		"stage": "schreiben",
+		"title": "Thematische Entfaltung textsortengerecht wählen",
+		"skill": "Verknüpfe beschreibende, erklärende, erzählende und argumentierende Entfaltung je nach Schreibsituation — etwa im Essay oder in der Interpretation.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Unter thematischer Entfaltung versteht man die Art, wie ein Text sein Thema von Absatz zu Absatz entwickelt: deskriptiv (beschreibend), explikativ (erklärend und einordnend), narrativ (erzählend) oder argumentativ (begründend und abwägend). Der Schreibauftrag bestimmt die Gewichtung: Ein Essay darf eine persönliche Beobachtung erzählend einflechten und gedanklich weiterspinnen; eine Textinterpretation dagegen hält sich strenger an beschreibend-erklärendes Informieren über den Textbefund, verknüpft mit dem argumentativen Begründen der Deutungshypothese.",
+			"Beispiel zum selben Motiv (der Prinz am Arbeitstisch in „Emilia Galotti“): Im Kommentar oder Essay startest du vielleicht erzählend mit dem Bild eines Schreibtisches voller unbeantworteter Gesuche heute und fragst essayistisch nach den Reizen der Macht. In einer literarischen Interpretation dagegen beschreibst du knapp die Arbeitssituation (deskriptiv), erklärst den Begriff des Absolutismus (explikativ) und begründest am Zitat „Doch sie heist Emilia. Gewährt!“ (argumentativ), warum Lessing hier persönliche Verblendung als Gefahr fürs Amt entlarvt."
+		],
+		"material": "Schreibaufträge A und B zu demselben Sachverhalt („Jugendliche zwischen Informationsflut und Deep Reading“):\nAuftrag A (Literarische Interpretation eines Kurztexts über Lesen): Kläre Aufbau, sprachliche Mittel und Aussage.\nAuftrag B (Essay für die Schulzeitschrift): „Vom Scrollen zum Verweilen — warum langes Lesen heute ein Wagnis ist.“",
+		"materialLabel": "Zwei gegensätzliche Textsortenanforderungen",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Wähle deine thematische Entfaltung nach der Textsorte: Interpretationen verknüpfen Informieren und Argumentieren beleggebunden; Essays verbinden Reflexion, Erzählen und Argumentieren freier.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "In einer literarischen Interpretation eigene Alltagserlebnisse frei erzählen statt den Text zu belegen",
+			"explanation": "Während ein Essay eigene Beobachtungen erzählend einflechten darf, stützt sich die Interpretation auf Textbeschreibung, Kontextklärung und argumentativen Textbeleg."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Mischung thematischer Entfaltungen verlangt Auftrag A (Interpretation)?",
+				"options": [
+					"Informierendes Beschreiben von Form und Aufbau plus erklärendes Einordnen und argumentatives Begründen der Deutung am Text",
+					"Reines Erzählen einer eigenen Urlaubsgeschichte mit Lesebezug",
+					"Aufzählen von fünf unverbundenen Meinungssprüchen ohne Textzitat"
+				],
+				"answer": "Informierendes Beschreiben von Form und Aufbau plus erklärendes Einordnen und argumentatives Begründen der Deutung am Text",
+				"feedback": "Beim Interpretieren greifen Informieren (Textbefund, Stilmittel) und Argumentieren (Deutungsbegründung) ständig ineinander."
+			},
+			{
+				"prompt": "Wodurch unterscheidet sich die thematische Entfaltung in Auftrag B (Essay) vom strengen Erörterungsaufsatz?",
+				"options": [
+					"Der Essay darf erzählende Eindrücke, gedankliche Fragen und unerwartete Vergleiche subjektiver verbinden, bleibt dabei aber gedanklich schlüssig.",
+					"Der Essay verzichtet völlig auf jede Begründung und Gedankentiefe.",
+					"Der Essay muss zwingend numerisch von 1 bis 4 durchnummeriert sein."
+				],
+				"answer": "Der Essay darf erzählende Eindrücke, gedankliche Fragen und unerwartete Vergleiche subjektiver verbinden, bleibt dabei aber gedanklich schlüssig.",
+				"feedback": "Der Essay erkundet ein Problem suchend und persönlich gefärbt, ohne den logischen Faden aufzugeben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe zu dem Thema „Scrollen und tiefes Lesen“ zwei unterschiedliche Einstiege von je drei bis vier Sätzen: einmal für einen Essay (Auftrag B, erzählend-reflektierend) und einmal für eine Sachtextanalyse bzw. informierende Einordnung.",
+				"model": "Einstieg Essay: Der Daumen wischt weiter, noch bevor der letzte Gedanke zu Ende gelesen ist — zehn Meldungen in einer Minute, und keine davon bleibt bis zum Abend hängen. Vielleicht verlernen wir gar nicht das Lesen an sich, sondern das geduldige Aushalten eines Satzes, der erst nach vier Zeilen seine Pointe preisgibt. Einstieg Analyse: Im aktuellen Kommentar über digitale Lesegewohnheiten untersucht die Autorin die Folgen schneller Plattformnutzung für das Textverständnis Jugendlicher. Sie vertritt die These, dass fehlende Lesepausen das Erfassen längerer Zusammenhänge erschweren.",
+				"criteria": [
+					"Essay-Einstieg anschaulich und fragend-reflektierend",
+					"Analyse-Einstieg sachlich-informierend",
+					"Unterschied im Stil und Aufbau deutlich erkennbar"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre an einem Absatz deiner Wahl über Lessings „Emilia Galotti“ (1. Aufzug, 1. Auftritt), wie darin genau zwei Entfaltungsschritte — Informieren über den Textbefund und argumentatives Deuten — ineinandergreifen.",
+				"model": "Beispielabsatz: Zu Beginn der Szene sitzt der Prinz allein am Arbeitstisch voller Bittschriften und beklagt zunächst pflichtbewusst die Last seines Amtes (Informieren: Handlung und Wortlaut knapp wiedergegeben). Sobald er jedoch den Vornamen Emilia erblickt, wechselt er abrupt den Ton: Obwohl die Bittstellerin „sehr viel“ fordert, bewilligt er die Summe ungeprüft („Doch sie heist Emilia. Gewährt!“). Damit zeigt Lessing bereits im ersten Auftritt, dass hinter der scheinbaren Fürsorglichkeit des Herrschers eine gefährliche Willkür herrscht: Öffentliche Mittel dienen nicht mehr der Gerechtigkeit, sondern der privaten Leidenschaft (Argumentieren: Deutungsthese direkt aus dem Befund begründet).",
+				"criteria": [
+					"Informierender Textbefund sauber abgegrenzt",
+					"Argumentative Deutung daraus entwickelt",
+					"Bezug zur Textsorte Interpretation hergestellt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Entfaltung passend zur Textsorte mischen",
+			"steps": [
+				{
+					"label": "Interpretation",
+					"text": "Informieren + Argumentieren",
+					"detail": "Textbefund, Strukturbeschreibung und Kontext stützen die begründete Deutungshypothese.",
+					"blocks": [
+						{
+							"text": "Aufbau & Stilmittel beschreiben",
+							"label": "Informieren",
+							"tone": "subject"
+						},
+						{
+							"text": "Deutung am Zitat begründen",
+							"label": "Argumentieren",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Kommentar",
+					"text": "Informieren + Argumentieren + Appell",
+					"detail": "Anlass klären, klar Position beziehen und Pointen für eine Öffentlichkeit setzen.",
+					"blocks": [
+						{
+							"text": "Aktuellen Streitpunkt einführen",
+							"label": "Anlass",
+							"tone": "detail"
+						},
+						{
+							"text": "Zugespitztes, begründetes Urteil",
+							"label": "Stellungnahme",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Essay",
+					"text": "Erzählen + Informieren + Erwägen",
+					"detail": "Subjektive Szene, Wissensbezug und suchende Reflexion kreisen ein Problem ein.",
+					"blocks": [
+						{
+							"text": "Alltagsmoment als Ausgangspunkt",
+							"label": "Erzählen",
+							"tone": "subject"
+						},
+						{
+							"text": "Gedankliche Erkundung ohne Starrheit",
+							"label": "Reflexion",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gleicher Themenkern, verschiedene Ziele",
+						"label": "Wahl",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-informieren-definieren",
+		"stage": "schreiben",
+		"title": "Informierende Texte schreiben und Begriffe definieren",
+		"skill": "Verfasse adressatengerechte informierende Texte aus mehreren Materialien, definiere Fachbegriffe sauber und erkläre Zusammenhänge klar.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Wer andere fundiert informieren will — etwa in einem Lexikonartikel, einem Informationspapier für die Wissenschaftswoche oder einer sachlichen Einordnung eines aktuellen Themas —, darf Begriffe nicht vage umschreiben. Eine logisch vollständige Realdefinition nennt immer zwei Bestandteile: den Oberbegriff (Genus proximum) und das unterscheidende Merkmal (Differentia specifica). Beispiel: „Ein Briefroman ist eine epische Großform (Oberbegriff), deren Handlung ausschließlich oder überwiegend durch die Briefe einer oder mehrerer Figuren vermittelt wird (unterscheidendes Merkmal).“",
+			"Ebenso klar trennst du beim Erklären aus mehreren Materialien Ursache, Ablauf und Folge. Beispiel aus einer fiktiven Auswertung von 160 erfassten Arbeitseinheiten während der Wissenschaftswoche in vier Phasen: 56 Einheiten entfielen auf Recherche und Quellenkritik, 48 auf Analyse und Exzerpte, 36 auf Schreiben und Überarbeiten sowie 20 auf die Präsentation — ein gutes Informationstext-Gerüst zeigt genau diese Gewichtung, ohne selbst zu polemisieren."
+		],
+		"material": "Materialbasis zum Definieren und Informieren („Algorithmische Empfehlungssysteme“):\n– Oberbegriff: Computerprogramme zur Vorauswahl digitaler Inhalte\n– Merkmale: Werten bisheriges Nutzungsverhalten (Klicks, Verweildauer) aus und sortieren Treffer nach erwarteter Aufmerksamkeit\n– Risiko: Verstärkung einseitiger Sichtweisen, wenn gezielte Gegenperspektiven fehlen\n– Gegenmaßnahme: Redaktionell kuratierte Übersichten und eigene gezielte Quellensuche",
+		"materialLabel": "Stichwortmaterial zum Erklären",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Definiere Begriffe über Oberbegriff und unterscheidendes Merkmal, verdichte recherchierte Materialien sachlich und stelle Zusammenhänge ohne Wertungsballast klar dar.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "Einen Begriff mit sich selbst oder einem bloßen Einzelbeispiel erklären („Ein Algorithmus ist, wenn ein Programm etwas macht“)",
+			"explanation": "Eine klare Definition meidet „ist, wenn“-Konstruktionen und nennt stattdessen präzise Oberbegriff und unterscheidende Merkmale."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Definition des Begriffs „Empfehlungssystem“ erfüllt Oberbegriff und unterscheidendes Merkmal?",
+				"options": [
+					"Ein Empfehlungssystem ist ein automatisiertes Softwareverfahren (Oberbegriff), das digitale Inhalte anhand bisheriger Nutzungsdaten wie Klicks oder Verweildauer für einzelne Personen vorauswählt (unterscheidendes Merkmal).",
+					"Ein Empfehlungssystem ist, wenn mir eine App Videos zeigt.",
+					"Ein Empfehlungssystem ist ein Internet."
+				],
+				"answer": "Ein Empfehlungssystem ist ein automatisiertes Softwareverfahren (Oberbegriff), das digitale Inhalte anhand bisheriger Nutzungsdaten wie Klicks oder Verweildauer für einzelne Personen vorauswählt (unterscheidendes Merkmal).",
+				"feedback": "Der Oberbegriff („automatisiertes Softwareverfahren“) und die spezifische Auswahlmethode grenzen den Gegenstand sauber von Suchmaschinen oder Redaktionen ab."
+			},
+			{
+				"prompt": "Welcher Fehler widerspricht der Textsorte eines rein informierenden Artikels?",
+				"options": [
+					"Empörte Ausrufezeichen und pauschale Verbotsforderungen mitten im Sachtextteil",
+					"Die sachliche Benennung sowohl von Funktionsweise als auch von belegtem Risiko",
+					"Ein Beispiel zur Veranschaulichung eines Fachbegriffs"
+				],
+				"answer": "Empörte Ausrufezeichen und pauschale Verbotsforderungen mitten im Sachtextteil",
+				"feedback": "Ein informierender Text bleibt neutral-erklärend und lässt den Lesenden Raum für eigene Bewertung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere aus dem Material einen sachlichen Informationstext (ca. 7 Sätze): Beginne mit einer sauberen Definition, erkläre die Funktionsweise am Beispiel und benenne Risiko sowie Gegenmaßnahme neutral.",
+				"model": "Ein algorithmisches Empfehlungssystem ist ein automatisiertes Softwareverfahren, das digitale Inhalte anhand vorheriger Nutzungsdaten wie Klicks, Likes und Verweildauer für einzelne Nutzende gezielt vorauswählt. Im Unterschied zu klassischen Nachrichtenredaktionen entscheidet hier nicht eine menschliche Qualitätsprüfung über die Reihenfolge, sondern die prognostizierte Aufmerksamkeit. Dadurch passen sich angezeigte Beiträge schnell an bestehende Interessen an. Diese Auswahl kann jedoch einseitige Blickwinkel verstärken, wenn abweichende Positionen seltener auftauchen. Um dem entgegenzuwirken, helfen neben der algorithmischen Vorauswahl unabhängige, redaktionell kuratierte Übersichten sowie eine aktive Suche nach gegensätzlichen Quellen.",
+				"criteria": [
+					"Definition mit Oberbegriff und Merkmal gebaut",
+					"Funktionsweise sachlich erklärt",
+					"Risiko und Gegenmaßnahme neutral eingebunden"
+				]
+			},
+			"2": {
+				"prompt": "Definiere zwei zentrale Fachbegriffe aus Deutsch 11 nach dem gleichen Prinzip (z. B. „Bürgerliches Trauerspiel“ und „Framing“) und erläutere an je einem Satz, wodurch sie sich von verwandten Begriffen abgrenzen.",
+				"model": "1. Ein bürgerliches Trauerspiel ist eine im 18. Jahrhundert entwickelte Dramentragödie (Oberbegriff), die im Gegensatz zur barocken Ständeklausel nicht Fürsten allein, sondern Konflikte bürgerlicher Familien mit tragischem Ausgang auf die Bühne bringt (unterscheidendes Merkmal). Damit grenzt es sich sowohl von der heiteren Komödie als auch von der traditionellen heroischen Staatsaktion ab. 2. Framing bezeichnet ein sprachliches oder bildliches Deutungsmuster (Oberbegriff), das denselben Sachverhalt durch ausgewählte Begriffe und Kontexte in einen bestimmten Bewertungsrahmen rückt (unterscheidendes Merkmal). Anders als eine bewusste Lüge verändert Framing nicht zwingend die Tatsachen, wohl aber deren Bewertung.",
+				"criteria": [
+					"Beide Begriffe über Oberbegriff und Merkmal definiert",
+					"Ohne „ist, wenn“-Fehler formuliert",
+					"Saubere Abgrenzung zu Nachbarbegriffen geleistet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Zeitverteilung in der Wissenschaftswoche (Beispiel, 160 Einheiten)",
+			"chart": {
+				"unit": "Arbeitseinheiten (Beispielprojekt, N = 160)",
+				"max": 80,
+				"ticks": [
+					0,
+					20,
+					40,
+					60,
+					80
+				],
+				"bars": [
+					{
+						"label": "Recherche & Kritik",
+						"value": 56
+					},
+					{
+						"label": "Analyse & Exzerpt",
+						"value": 48
+					},
+					{
+						"label": "Text & Revision",
+						"value": 36
+					},
+					{
+						"label": "Vortragsprobe",
+						"value": 20
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Basis",
+					"text": "Recherche braucht die größte Zeit",
+					"detail": "56 von 160 Arbeitseinheiten fließen in Suche, Auswahl und Quellenkritik.",
+					"blocks": [
+						{
+							"text": "56 von 160 Einheiten",
+							"label": "Schwerpunkt",
+							"tone": "subject"
+						},
+						{
+							"text": "Tragfähige Sachgrundlage schaffen",
+							"label": "Ziel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Verarbeitung",
+					"text": "Exzerpieren und Schreiben verknüpfen",
+					"detail": "Zusammen 84 Einheiten (48 + 36) sichern das Durchdringen und Formulieren.",
+					"blocks": [
+						{
+							"text": "48 Einheiten Analyse + 36 Schreiben",
+							"label": "Kernarbeit",
+							"tone": "predicate"
+						},
+						{
+							"text": "Definition und Erklärung aufbauen",
+							"label": "Ertrag",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Vortrag",
+					"text": "Präsentation gezielt proben",
+					"detail": "20 Einheiten übersetzen den Informationstext am Schluss in klare Folien und freien Vortrag.",
+					"blocks": [
+						{
+							"text": "20 Einheiten für Vortragsprobe",
+							"label": "Abschluss",
+							"tone": "detail"
+						},
+						{
+							"text": "Reduktion aufs Wesentliche",
+							"label": "Fokus",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Projektphasen im Überblick",
+						"label": "Projektplan",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-sachtextanalyse-schreiben",
+		"stage": "schreiben",
+		"title": "Anspruchsvolle pragmatische Texte schriftlich analysieren",
+		"skill": "Verfasse eine fundierte Sachtextanalyse, die Inhalt, Aufbau, Argumentation, Stilmittel, Adressatenbezug und Intention miteinander verknüpft.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"In der schriftlichen Sachtextanalyse genügt es nicht, einen Inhalt erst nachzuerzählen und dahinter ein paar Stilmittelnamen zu kleben. Du zeigst vielmehr schlüssig, wie Aufbau, Argumentationsstrategie und Sprachgestaltung zusammenwirken, um bei einem bestimmten Adressatenkreis eine Wirkung zu erzielen. Jeder analytische Absatz folgt dem Dreischritt: Befund (was tut der Text?), Textbeleg (kurzes Zitat) und Funktionsdeutung (warum lenkt das die Lesenden genau in diese Richtung?).",
+			"Beispiel anhand eines Kommentarauszugs über ehrenamtliches Engagement: Wenn ein Leitartikel im ersten Abschnitt die Belastung von Vereinen durch Bürokratie beschreibt, im zweiten das Wort „Ehrenamt als Kitt der Nachbarschaft“ prägt und im dritten an Kommunen appelliert, dann greifen Problemaufriss, gemeinschaftsstiftende Metapher („Kitt“) und schlussfolgernder Appell direkt ineinander."
+		],
+		"material": "Leitartikel-Auszug „Warum das Ehrenamt neue Spielräume braucht“:\n„In vielen Städten halten Freiwillige Sportplätze, Vorlesestunden und Jugendtreffs am Laufen — oft leise und ohne Schlagzeilen. Doch ausgerechnet diese Menschen kämpfen zunehmend mit Formularen, Haftungsfragen und engen Förderfristen. Wer Engagement ernst nimmt, darf Engagierte nicht durch Aktenberge ausbremsen. Wenn Kommunen eine einzige zentrale Anlaufstelle schaffen, schrumpft der Papierkrieg und der Zusammenhalt vor Ort wächst.“",
+		"materialLabel": "Kommentarauszug zur Analyse",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Verbinde in der Sachtextanalyse jeden sprachlichen und argumentativen Befund über einen kurzen Textbeleg direkt mit seiner Funktion für Adressatenbezug und Autorenintention.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "Im Hauptteil den gesamten Sachtext noch einmal in indirekter Rede Satz für Satz wiedergeben und am Ende zwei rhetorische Begriffe anhängen",
+			"explanation": "Eine Oberstufen-Sachtextanalyse verknüpft Inhaltsstruktur, Argumentationsweise, Sprache, Adressatenbezug und Intention analytisch und argumentativ miteinander."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Satz analysiert die Metaphern „Aktenberge“ und „Papierkrieg“ im Auszug funktional statt bloß benennend?",
+				"options": [
+					"Mit den abwertenden Metaphern „Aktenberge“ und „Papierkrieg“ stellt die Autorin Verwaltungsvorgänge als übermächtigen Gegner dar, um bei kommunalen Entscheidern Handlungsdruck für eine Vereinfachung zu erzeugen.",
+					"Im Text kommen zwei Substantive mit Bergen und Krieg vor.",
+					"Das Wort „Aktenberge“ beweist, dass im Rathaus nur Papiere herumliegen."
+				],
+				"answer": "Mit den abwertenden Metaphern „Aktenberge“ und „Papierkrieg“ stellt die Autorin Verwaltungsvorgänge als übermächtigen Gegner dar, um bei kommunalen Entscheidern Handlungsdruck für eine Vereinfachung zu erzeugen.",
+				"feedback": "Die Analyse verknüpft Befund, konkretes Zitat, Adressatenbezug und Wirkungsabsicht."
+			},
+			{
+				"prompt": "Welche Struktur prägt den vier Sätze kurzen Auszug argumentativ?",
+				"options": [
+					"Anerkennung der stillen Leistung → Problembenennung (Bürokratie) → normatives Gebot („Wer … darf nicht“) → konkreter Lösungsvorschlag mit Folge („Wenn Kommunen …“)",
+					"Persönliche Erzählung aus der Kindheit → Statistik → Gedichtzitat",
+					"Zehn Gegenargumente ohne eigenen Vorschlag"
+				],
+				"answer": "Anerkennung der stillen Leistung → Problembenennung (Bürokratie) → normatives Gebot („Wer … darf nicht“) → konkreter Lösungsvorschlag mit Folge („Wenn Kommunen …“)",
+				"feedback": "Der klare Vierschritt führt Lesende von der Zustimmung zur praktischen Forderung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den abgedruckten Leitartikel-Auszug in einem zusammenhängenden Abschnitt (Inhalt und Argumentationsgang, zwei sprachliche Mittel mit Zitat, Adressatenbezug und Intention).",
+				"model": "Der Leitartikel plädiert dafür, ehrenamtlich Engagierte von übermäßiger Verwaltungsarbeit zu entlasten, indem Kommunen zentrale Anlaufstellen einrichten. Argumentativ schreitet der Text von der Wertschätzung freiwilliger Arbeit („ohne Schlagzeilen“) über das benannte Hindernis („Formulare“) zu einem normativen Anspruch („Wer Engagement ernst nimmt“) und mündet in eine konkrete Ursache-Folge-Lösung („Wenn Kommunen …“). Sprachlich unterstreichen einerseits die positiv aufgeladene Formel „Zusammenhalt vor Ort“ und andererseits die abwertenden Kampf- und Lastmetaphern „Aktenberge“ und „Papierkrieg“ den Gegensatz zwischen lebendiger Hilfe und hemmender Bürokratie. Damit richtet sich der Text sowohl an kommunale Entscheidungsträger als auch an Bürgerinnen und Bürger, um politischen Handlungsdruck aufzubauen.",
+				"criteria": [
+					"Argumentationsgang Schritt für Schritt nachgezeichnet",
+					"Zwei sprachliche Mittel belegt und funktional gedeutet",
+					"Adressatenbezug und Intention explizit verknüpft"
+				]
+			},
+			"2": {
+				"prompt": "Prüfe in einem anschließenden Beurteilungsabsatz (ca. 5 Sätze), welche argumentative Grenze der Auszug trotz seiner stilistischen Klarheit aufweist, und zeige, wie die Autorin ihre Argumentation durch ein weiteres Kriterium absichern könnte.",
+				"model": "So eingängig die Forderung nach einer einzigen zentralen Anlaufstelle klingt, verkürzt der Auszug doch mögliche Zielkonflikte: Haftungsfragen und Förderprüfungen dienen häufig dem Schutz von Kindern oder der fairen Mittelvergabe, lassen sich also nicht beliebig streichen. Zudem bleibt offen, ob kleinere Gemeinden Personal für eine zentrale Koordinationsstelle finanzieren können. Würde die Autorin auf diesen Einwand eingehen — etwa durch den Vorschlag digitaler Standardformulare auf Kreisebene —, gewänne der Kommentar an argumentativer Stichhaltigkeit und bliebe über den Appell hinaus überzeugend.",
+				"criteria": [
+					"Konkrete argumentative Lücke benannt",
+					"Sinn hinter Haftung/Prüfung anerkannt",
+					"Verbesserungsvorschlag begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Dreischritt jedes Analyse-Satzes",
+			"steps": [
+				{
+					"label": "Befund",
+					"text": "Aufbau oder Stilmittel benennen",
+					"detail": "Benenne das Verfahren genau, bevor du ein Zitat heranziehst.",
+					"blocks": [
+						{
+							"text": "Mit abwertenden Metaphern",
+							"label": "Fachbegriff",
+							"tone": "subject"
+						},
+						{
+							"text": "wertet der Text Bürokratie ab",
+							"label": "Beobachtung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Beleg",
+					"text": "Knappes Zitat einweben",
+					"detail": "Kurze Ausdrücke („Aktenberge“, „Papierkrieg“) stützen präziser als halbe kopierte Absätze.",
+					"blocks": [
+						{
+							"text": "wie „Aktenberge“ und „Papierkrieg“",
+							"label": "Textbeleg",
+							"tone": "predicate"
+						},
+						{
+							"text": "Z. 3–4 des Auszugs",
+							"label": "Stelle",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Funktion",
+					"text": "Wirkung auf Adressat & Ziel zeigen",
+					"detail": "Erst der Bezug zur Intention macht den Satz zur echten Analyse.",
+					"blocks": [
+						{
+							"text": "um Handlungsdruck zu erzeugen",
+							"label": "Intention",
+							"tone": "subject"
+						},
+						{
+							"text": "bei kommunalen Entscheidern",
+							"label": "Adressat",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Bloße Stilmittel-Liste ohne Wirkung",
+						"label": "Häufiger Fehler",
+						"tone": "predicate"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-literatur-interpretieren",
+		"stage": "schreiben",
+		"title": "Literarische Texte schriftlich interpretieren",
+		"skill": "Verfasse eine Interpretationsarbeit mit klarer Deutungshypothese, die Inhalt, Aufbau, gattungsspezifische Form und Kontext argumentativ verzahnt.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Eine literarische Interpretation antwortet auf eine selbst formulierte Deutungsfrage. In der Einleitung führst du Basisinformationen (Autor, Titel, Jahr, Gattung, Thema) knapp ein und stellst deine Deutungshypothese an den Schluss der Einleitung. Der Hauptteil verknüpft dann das Was (Inhalt und Aufbau), das Wie (gattungsspezifische und sprachlich-stilistische Gestaltungsmittel) und das Warum (Wirkung und Deutung im Zusammenhang, bei Bedarf erweitert um Epochen- oder Geschichtswissen).",
+			"Beispiel anhand von Andreas Gryphius' Sonett „Thränen deß Vaterlandes Anno 1636“: Du zeigst nicht bloß isoliert „Das Gedicht hat einen Alexandriner“ und getrennt davon „Es geht um Krieg“, sondern erklärst das Zusammenwirken: Gerade die starre Sonett-Architektur (zwei Quartette äußere Gewalt, zwei Terzette innere Verheerung) hält das Chaos des Dreißigjährigen Krieges sprachlich zusammen, während die scharfen Zäsuren das Auseinanderbrechen aller Ordnungen spürbar machen."
+		],
+		"material": "Auszug zum Interpretieren — Andreas Gryphius, Thränen deß Vaterlandes Anno 1636, Verse 1 bis 8:\n„WIr sind doch nunmehr gantz / ja mehr denn gantz verheeret!\nDer frechen Völcker Schaar / die rasende Posaun\nDas vom Blutt fette Schwerdt / die donnernde Carthaun.\nHat aller Schweiß / vnd Fleiß / vnd Vorrath auff gezehret.\nDie Türme stehn in Glutt / die Kirch ist vmbgekehret.\nDas Rahthaus ligt im Graus / die Starcken sind zerhaun.\nDie Jungfraun sind geschänd’t / vnd wo wir hin nur schaun\nIst Feuer / Pest / vnd Tod / der Hertz vnd Geist durchfähret.“",
+		"materialLabel": "Quartette · Wikisource",
+		"sourceIds": [
+			"gryphius-thraenen",
+			"lehrplan"
+		],
+		"takeaway": "Baue jede Interpretation um eine überprüfbare Deutungshypothese auf und zeige am Text, wie Aufbau, Gattung, Sprache und historischer Kontext ineinandergreifen.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "Die Handlung des Gedichts dreimal hintereinander nacherzählen und auf eine Deutungshypothese verzichten",
+			"explanation": "Interpretieren informiert nur knapp über den Inhalt und begründet vor allem eine Deutungshypothese aus dem Zusammenwirken von Aufbau, Gattung und Sprache."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Deutungshypothese trägt für die Quartette von „Thränen deß Vaterlandes Anno 1636“ am weitesten?",
+				"options": [
+					"Die strenge, zäsurgeteilte Alexandrinerform und die gehäuften Kriegsbilder zeigen eine totale Zerstörung aller äußeren Schutzwelten, gegen die erst die gebundene Sprache Halt sucht.",
+					"Das Gedicht feiert die militärische Stärke der schweren Kanonen.",
+					"Es beschreibt eine harmlose Naturkatastrophe durch Sommerhitze."
+				],
+				"answer": "Die strenge, zäsurgeteilte Alexandrinerform und die gehäuften Kriegsbilder zeigen eine totale Zerstörung aller äußeren Schutzwelten, gegen die erst die gebundene Sprache Halt sucht.",
+				"feedback": "Diese Hypothese verbindet Inhalt, historische Erfahrung (Dreißigjähriger Krieg) und Sonettform zu einer prüfbaren These."
+			},
+			{
+				"prompt": "Wie deutest du den Stabreim/Parallelbau „aller Schweiß / vnd Fleiß / vnd Vorrath“ im Kontext des 4. Verses?",
+				"options": [
+					"Das Polysyndeton mit zweimaligem „vnd“ und Binnenreim („Schweiß / vnd Fleiß“) betont, wie mühsam über Jahre erarbeitete Lebensgrundlagen restlos aufgezehrt werden.",
+					"Es zeigt, dass die Bevölkerung immer noch große Reserven hat.",
+					"Es soll das Gedicht besonders heiter klingen lassen."
+				],
+				"answer": "Das Polysyndeton mit zweimaligem „vnd“ und Binnenreim („Schweiß / vnd Fleiß“) betont, wie mühsam über Jahre erarbeitete Lebensgrundlagen restlos aufgezehrt werden.",
+				"feedback": "Klangbindung und Reihung durch „vnd“ steigern das Gewicht des Verlustes vor dem abschließenden „auff gezehret“."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe eine vollständige Einleitung für die Interpretation dieses Gedichts (Autor, Titel, Jahr, Textart/Thema, historische Verortung im Jahr 1636, präzise Deutungshypothese).",
+				"model": "In seinem während des Dreißigjährigen Krieges entstandenen Sonett „Thränen deß Vaterlandes Anno 1636“ gibt Andreas Gryphius der umfassenden Zerstörung des Landes und seiner Bevölkerung Ausdruck. Das in Alexandrinern verfasste Gedicht zeigt in den beiden Quartetten den materiellen und menschlichen Ruin durch Krieg, Gewalt und Seuchen. Meine Deutungshypothese lautet, dass gerade das Zusammenwirken aus strenger, mittelzäsurierter Sonettform und drastischer Bildhäufung das Ausmaß einer totalen Ordnungslosigkeit fassbar macht, die letztlich bis in die seelische Substanz greift.",
+				"criteria": [
+					"Alle Basisdaten vollständig eingeführt",
+					"Historischer Kontext 1636 eingebunden",
+					"Überprüfbare Deutungshypothese formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse einen zentralen Interpretationsabsatz zum Zusammenwirken von gattungsspezifischer Form (Alexandriner-Sonett), Aufbau und zwei sprachlichen Mitteln in den Versen 1 bis 8.",
+				"model": "Bereits der Eingangsvers steigert die Bestandsaufnahme im unmittelbaren Kollektiv („WIr sind doch nunmehr gantz / ja mehr denn gantz verheeret!“) und markiert durch das Ausrufezeichen eine kaum noch steigerbare Klage. In den Versen zwei und drei bricht der sechshebige Alexandriner an der Mittelzäsur jeweils hart auseinander, sodass akustische Schockbilder („die rasende Posaun“) unmittelbar neben tödlichen Waffen („Das vom Blutt fette Schwerdt“) stehen — eine Personifikation und Metapher, die Gewalt als gefräßige Macht zeichnet. Im zweiten Quartett schreitet der Aufbau systematisch durch alle Pfeiler der Gemeinschaft („Türme“, „Kirch“, „Rahthaus“), bevor die dreigliedrige Klimax „Feuer / Pest / vnd Tod“ den gesamten Lebensraum abschließt. So erzeugt die geregelte Bauform des Sonetts keinen falschen Trost, sondern macht die Vollständigkeit der Verwüstung gerade in ihrer unentrinnbaren Ordnung spürbar.",
+				"criteria": [
+					"Form (Alexandriner, Zäsur) funktional gedeutet",
+					"Zwei sprachliche Mittel genau belegt",
+					"Rückbindung an Deutungshypothese geleistet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Architektur einer literarischen Interpretation",
+			"steps": [
+				{
+					"label": "Einleitung",
+					"text": "Basisdaten und Deutungshypothese",
+					"detail": "Alle Eckdaten einführen und mit einer klaren, prüfbaren Deutungsthese abschließen.",
+					"blocks": [
+						{
+							"text": "Einleitung mit Deutungshypothese",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Basisdaten (Gryphius, 1636, Sonett)",
+							"label": "1.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "These: Strenge Form fasst totale Krise",
+							"label": "1.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Inhalt, Form und Kontext verzahnen",
+					"detail": "Befund, Zitat, Wirkung und Barockkontext arbeiten gemeinsam an der Hypothese.",
+					"blocks": [
+						{
+							"text": "Analytische Deutung am Text",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Bauform: Quartette vs. Terzette",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Zäsuren und Kriegsbilder im Alexandriner",
+							"label": "2.2",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Dreißigjähriger Krieg & Vanitas als Kontext",
+							"label": "2.3",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Deutung bündeln und ausblicken",
+					"detail": "Antwort auf die Hypothese geben und Werk in Tradition oder Gegenwart einordnen.",
+					"blocks": [
+						{
+							"text": "Bilanz und Einordnung",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Bestätigung & Zuspitzung der These",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Ausblick: Ästhetik unter Extremdruck",
+							"label": "3.2",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Unstrukturiertes Gedankensammeln",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-eroertern-material-essay",
+		"stage": "schreiben",
+		"title": "Textbezogen und materialgestützt argumentieren",
+		"skill": "Verfasse differenzierte Erörterungen, Kommentare und Essays mit variierten Argumenttypen, Gegenargumenten, Einräumungen und abwägendem Fazit.",
+		"bindings": [
+			"3.2"
+		],
+		"paragraphs": [
+			"Ob textbezogene Erörterung, materialgestützter Kommentar oder Essay: Starkes Argumentieren in der Oberstufe prüft jede Behauptung auf Stichhaltigkeit und Plausibilität. Dazu variierst du gezielt die Argumentationstypen — Faktenargument (nachprüfbare Zahlen und Studien), Autoritätsargument (begründetes Fachurteil), normatives Argument (Werte, Grundrechte, Fairness) und analogisierendes Argument (überzeugender Vergleichsfall) — und meidest Pauschalurteile („alle“, „immer“, „niemand“).",
+			"Ebenso wichtig sind Gegenargumente und Einräumungen: Mit Konzessivformeln wie „Zwar trifft zu, dass …, doch überwiegt auf lange Sicht …“ nimmst du berechtigte Einwände der Gegenseite ernst, prüfst deren Tragweite und wägst am Schluss eigenständig ab. Linear strukturierst du bei eindeutiger Entwicklungs- oder Ursachenfrage, antithetisch bei Pro und Contra, aspektorientiert bei mehreren Themenfeldern (z. B. Bildung, Aufwand, Fairness)."
+		],
+		"material": "Debattenfrage: „Soll ab der 11. Jahrgangsstufe eine verpflichtende Woche Medien- und Quellenkritik außerhalb des Fachunterrichts eingeführt werden?“\nArgument-Bausteine:\n– Fakt: In Jugendstudien verlässt sich rund ein Drittel der Befragten bei politischen Fragen zuerst auf Kurzvideos.\n– Einwand: Fünf zusätzliche Projekttage verkürzen die reguläre Unterrichtszeit in Prüfungsfächern kurz vor der Oberstufe.\n– Norm/Wert: Demokratische Urteilsfähigkeit verlangt, Manipulationen und Framing selbständig erkennen zu können.",
+		"materialLabel": "Argumentationsmaterial zur Erörterung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Variiere Fakten-, Norm- und Autoritätsargumente, baue echte Gegenargumente über faire Einräumungen ein, meide Pauschalurteile und schließe mit einem abwägenden Fazit.",
+		"lehrplan": "D11 · 3.2",
+		"check": {
+			"wrong": "Jedes Gegenargument als völlig unsinnig abtun und das eigene Ergebnis mit „alle vernünftigen Menschen sehen das so“ begründen",
+			"explanation": "Differenziertes Argumentieren prüft Stichhaltigkeit, räumt berechtigte Einwände ein und verzichtet auf Verallgemeinerungen."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Bau entspricht einem aspektorientierten Vorgehen für diese Streitfrage?",
+				"options": [
+					"Nach Kriterien gliedern (1. Demokratische Notwendigkeit, 2. Zeitbudget in der Oberstufe, 3. Praxistauglichkeit im Schuljahr) und je Kriterium Pro und Contra abwägen",
+					"Alle Pro-Punkte ohne Übergang vor alle Contra-Punkte stellen, egal worum es geht",
+					"Nur über eigene Lieblingsfächer berichten"
+				],
+				"answer": "Nach Kriterien gliedern (1. Demokratische Notwendigkeit, 2. Zeitbudget in der Oberstufe, 3. Praxistauglichkeit im Schuljahr) und je Kriterium Pro und Contra abwägen",
+				"feedback": "Aspektorientiertes Erörtern prüft unter jedem Themenaspekt das Für und Wider direkt gegeneinander."
+			},
+			{
+				"prompt": "Welcher Satz nutzt eine präzise Einräumung statt eines Pauschalurteils?",
+				"options": [
+					"Zwar bindet eine eigene Projektwoche Unterrichtszeit in den Kernfächern, doch lassen sich zentrale Module auch in die bestehende Wissenschaftswoche integrieren.",
+					"Alle Lehrkräfte wissen ohnehin, dass normale Stunden völlig nutzlos sind.",
+					"Niemand hat je durch ein Projekt etwas gelernt."
+				],
+				"answer": "Zwar bindet eine eigene Projektwoche Unterrichtszeit in den Kernfächern, doch lassen sich zentrale Module auch in die bestehende Wissenschaftswoche integrieren.",
+				"feedback": "Das Gegenargument wird in seinem wahren Kern gewürdigt („bindet Unterrichtszeit“), bevor ein vermittelnder Weg aufgezeigt wird."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf einen geschlossenen Erörterungsabsatz zum Aspekt „Zeitaufwand vs. demokratischer Nutzen“, der mindestens zwei unterschiedliche Argumenttypen sowie eine saubere Einräumung verbindet.",
+				"model": "Befürworter einer vertieften Medienprüfung verweisen zunächst auf ein klares Faktenargument: Wenn rund ein Drittel junger Nutzender politische Themen zuerst über kurze Plattform-Clips erschließt, wächst die Gefahr einseitiger Steuerung durch Framing. Dem steht der berechtigte Einwand gegenüber, dass eine zusätzliche Projektwoche wertvolle Fachstunden in der Einführungsphase verkürzt. Zwar wiegt dieses Zeitproblem im Blick auf den baldigen Übergang in die Qualifikationsphase schwer, doch setzt das normative Leitbild demokratischer Mündigkeit ein sicheres Prüfen von Quellen voraus — zumal sich ein entsprechender Baustein ohne Zeitverlust direkt in die Wissenschaftswoche integrieren lässt.",
+				"criteria": [
+					"Fakten- und normatives Argument gezielt variiert",
+					"Gegenargument fair eingeräumt",
+					"Ohne Pauschalurteile schlüssig abgeschlossen"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse ein vollständiges abwägendes Schlussfazit für diese Streitfrage (ca. 6 Sätze), das die Hauptlinien bündelt, Bedingungen für eine erfolgreiche Umsetzung nennt und ein begründetes Eigenurteil abgibt.",
+				"model": "Wägt man den Nutzen für demokratische Urteilskraft gegen die knappe Unterrichtszeit in Klasse 11 ab, überzeugt eine komplett zusätzliche Pflichtwoche außerhalb des Fachunterrichts nur bedingt. Zwar belegt die alltägliche Mediennutzung den dringenden Bedarf an systematischer Quellenkritik, doch würde eine weitere Auslagerung bestehende Fachlehrpläne spürbar unter Druck setzen. Zielführender ist deshalb ein verbindlicher zweitägiger Schwerpunkt zu Quellenkritik und Framing zu Beginn der ohnehin verankerten Wissenschaftswoche, ergänzt durch fachspezifische Übungen in Deutsch, Geschichte sowie Politik und Gesellschaft. So bleibt die Fachzeit geschützt, während jede Schülerin und jeder Schüler überprüfbare Werkzeuge gegen Manipulation gewinnt.",
+				"criteria": [
+					"Wesentliche Argumentlinien abwägend gebündelt",
+					"Vermittelndes Urteil mit Bedingungen formuliert",
+					"Stilistisch ausgewogen und ohne Verallgemeinerungen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Drei Strukturmodelle des Argumentierens",
+			"timeline": {
+				"points": [
+					"Linear (Steigerung)",
+					"Antithetisch (Sanduhr)",
+					"Aspektorientiert",
+					"Abwägendes Fazit"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Linear",
+					"text": "Ursachen oder Schritte steigern",
+					"detail": "Geeignet bei offenen Wie- oder Warum-Fragen: Argumente vom schwächeren zum stärksten ordnen.",
+					"blocks": [
+						{
+							"text": "Wie stärkt Schule Quellenkritik?",
+							"label": "Fragetyp",
+							"tone": "subject"
+						},
+						{
+							"text": "Steigende Reihung der Lösungen",
+							"label": "Bau",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Antithetisch",
+					"text": "Pro- und Contra-Blöcke trennen",
+					"detail": "Beim Sanduhr-Modell folgt auf die geschwächte Gegenseite die eigene Stärkungslinie.",
+					"blocks": [
+						{
+							"text": "Gegenposition → Wendepunkt → Eigene Position",
+							"label": "Sanduhr",
+							"tone": "predicate"
+						},
+						{
+							"text": "Klare Fronten bei Ja/Nein-Frage",
+							"label": "Vorteil",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Aspektorientiert",
+					"text": "Nach Themenkriterien abwägen",
+					"detail": "Pro und Contra stehen je Gesichtspunkt (Nutzen, Kosten, Praxis) direkt im Dialog.",
+					"blocks": [
+						{
+							"text": "Kriterium 1 (Pro/Contra) · Kriterium 2 …",
+							"label": "Kriterien",
+							"tone": "subject"
+						},
+						{
+							"text": "Hohe gedankliche Differenzierung",
+							"label": "Ertrag",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungeordnete Pro- und Contra-Ideen",
+						"label": "Vorbereitung",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-ueberarbeiten-kohaerenz",
+		"stage": "schreiben",
+		"title": "Texte selbständig auf Kohärenz und Präzision prüfen",
+		"skill": "Beurteile und überarbeite eigene und fremde Entwürfe gezielt im Hinblick auf inhaltlich-logischen Zusammenhang, Kohäsion und sprachliche Korrektheit.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Der erste Entwurf gehört dem Gedankenfinden, die Überarbeitung erst sichert Qualität. Wer bloß Kommas zählt, übersieht die größeren Brüche: Stimmt die Reihenfolge der Absätze? Fehlt zwischen Behauptung und Beleg ein Zwischenglied? Bleibt das Tempus in der Textanalyse durchgängig im Präsens? Und benennen alle Pro-Formen („dieser“, „sie“, „dabei“) eindeutig ihr Bezugswort?",
+			"Beispiel aus einer Schülerinterpretation zu Gryphius' „Abend“: Im Rohentwurf steht: „Gryphius beschreibt den Abend. Sie ist dunkel und macht den Menschen Angst. Dann bittet er Gott um Hilfe.“ Hier stimmt gleich Dreierlei nicht: „Sie“ hat kein weibliches Bezugswort („Abend“ ist maskulin, vielleicht meinte das Ich „die Nacht“); „Dann“ wirkt kindlich erzählend statt analytisch; und zwischen der Dunkelheit und dem Gebet fehlt der Gedankenschritt zur Vergänglichkeit („Kahn“, „Renne-Bahn“). Nach der Revision steht ein präziser, logisch lückenloser Übergang."
+		],
+		"material": "Zu überarbeitender Entwurf zu Schillers „Kabale und Liebe“:\n„In der ersten Szene steht Familie Miller in ihrem Zimmer. Miller will den Baron loswerden, weil er schlecht redet über ihn. Seine Frau trinkt Kaffee und findet das alles gut. Es gibt also Streit. Dies zeigt sich auch an den Sachen, die dort stehen, zum Beispiel die Geige, die für Kunst steht und sehr wertvoll ist.“",
+		"materialLabel": "Fremdentwurf zur Textrevision",
+		"sourceIds": [
+			"schiller-kabale",
+			"lehrplan"
+		],
+		"takeaway": "Prüfe Texte bei der Überarbeitung in zwei Durchgängen: zuerst gedankliche Logik, Belege und Pro-Formen (Kohärenz und Kohäsion), danach Wortwahl, Register und Korrektheit.",
+		"lehrplan": "D11 · 3.3",
+		"check": {
+			"wrong": "Bei der Überarbeitung nur einzelne Tippfehler suchen und unklare Rückverweise stehen lassen",
+			"explanation": "Gründliche Revision klärt zuallererst gedankliche Lücken, fehlende Textbelege, unklare Pronomen („sie“, „dies“) und ungenaue Wortwahl."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher konkrete Sach- und Kohärenzfehler steckt im Satz „… zum Beispiel die Geige, die für Kunst steht und sehr wertvoll ist“?",
+				"options": [
+					"Im Text steht ein Violoncello, kein Hinweis auf materiellen Reichtum — das Instrument symbolisiert eher bürgerliche Berufsarbeit statt hohen Geldwert.",
+					"Das Wort „Zimmer“ gehört eigentlich ans Satzende.",
+					"Kaffee darf in einer Dramenanalyse nicht erwähnt werden."
+				],
+				"answer": "Im Text steht ein Violoncello, kein Hinweis auf materiellen Reichtum — das Instrument symbolisiert eher bürgerliche Berufsarbeit statt hohen Geldwert.",
+				"feedback": "Beim Überarbeiten prüfst du auch die Texttreue am Original: Aus „Violoncell“ darf nicht ungenau eine „sehr wertvolle Geige“ werden."
+			},
+			{
+				"prompt": "Welches Problem macht den Verweis „weil er schlecht redet über ihn“ unklar?",
+				"options": [
+					"Das unklare Pronomen „er“ und „ihn“: Es bleibt offen, ob Miller den Baron schlechtmacht oder ob Gerüchte in der Stadt das Haus gefährden.",
+					"Dass der Satz ein Nebensatz mit „weil“ ist",
+					"Dass Miller bereits am Anfang erwähnt wird"
+				],
+				"answer": "Das unklare Pronomen „er“ und „ihn“: Es bleibt offen, ob Miller den Baron schlechtmacht oder ob Gerüchte in der Stadt das Haus gefährden.",
+				"feedback": "Tatsächlich fürchtet Miller Gerede („kommt … ins Geschrei“, „Mein Haus wird verrufen“) und den Zorn des Präsidenten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Diagnostiziere drei Fehlerarten im Materialentwurf (Sach-/Textfehler, unklares Pronomen/Kohäsion, ungenaues Register) und schreibe den Absatz korrigiert und präzise neu.",
+				"model": "Diagnose: 1. Textfehler: Miller spielt ein Violoncello (kein Hinweis auf hohen Geldwert), und seine Tochter kommt „ins Geschrei“, statt dass er schlecht über den Baron redet. 2. Kohäsionsfehler: „er“/„ihn“ und das flache „Es gibt also Streit“ / „Sachen“. 3. Register: „findet das alles gut“ wirkt zu umgangssprachlich. Überarbeitete Fassung: Zu Beginn der ersten Szene offenbart das schlichte Musikantenzimmer mit Violoncello und Kaffeetisch die bürgerliche Lebenswelt der Familie Miller. Während Frau Miller unbefangen den Kontakt zum adligen Major begrüßt, will ihr Mann die Verbindung beenden, weil er gesellschaftliches Gerede über seine Tochter und das Eingreifen des Präsidenten fürchtet. Dieser Konflikt zwischen naiver Eitelkeit und bürgerlicher Sorge treibt das Gespräch sofort zu Beginn voran.",
+				"criteria": [
+					"Textfehler zu Violoncello und Konfliktursache korrigiert",
+					"Unklare Pro-Formen beseitigt",
+					"Stil in ein klares Analyseregister überführt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf für eine eigene Kursarbeit eine zweistufige Checkliste zur Selbstüberarbeitung (Durchgang A: Kohärenz und Textbeleg; Durchgang B: Kohäsion, Syntax und Sprachnorm) mit insgesamt sechs prüfbaren Ja/Nein-Fragen.",
+				"model": "Durchgang A — Logik & Beleg: 1. Antwortet jeder Absatz klar auf die Leitfrage ohne Gedankensprünge? 2. Ist jede zentrale Aussage direkt durch ein genaues, syntaktisch passendes Zitat oder Material belegt? 3. Stimmen Fachbegriffe und Fakten exakt mit der Textvorlage überein? Durchgang B — Sprache & Präzision: 4. Zeigen alle Pronomen („dieser“, „sie“, „dabei“) eindeutig auf ihr Bezugswort? 5. Verknüpfen präzise Konnektoren statt bloßem „und dann“ / „also“ die Gedanken? 6. Sind Tempus (Präsens in Analysen), Kommasetzung und Groß-/Kleinschreibung durchgehend geprüft?",
+				"criteria": [
+					"Zwei Prüfphasen sauber getrennt",
+					"Sechs konkrete, direkt prüfbare Fragen formuliert",
+					"Kohärenz, Kohäsion und Korrektheit abgedeckt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Schritte der Textrevision",
+			"steps": [
+				{
+					"label": "Logik",
+					"text": "Inhalt und Texttreue prüfen",
+					"detail": "Falscher Sachbefund („Geige“ statt „Violoncell“) und fehlende Zwischengedanken werden korrigiert.",
+					"blocks": [
+						{
+							"text": "„Violoncell“ + Angst vor Gerede",
+							"label": "Befund",
+							"tone": "subject"
+						},
+						{
+							"text": "Textfehler ausgeräumt",
+							"label": "Gewinn",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kohäsion",
+					"text": "Verweise eindeutig machen",
+					"detail": "Unklares „er/ihn“ und „Es gibt also“ weichen präzisen Nomen und Kausalverknüpfungen.",
+					"blocks": [
+						{
+							"text": "„weil er gesellschaftliches Gerede fürchtet“",
+							"label": "Klarheit",
+							"tone": "predicate"
+						},
+						{
+							"text": "Eindeutige Bezugswörter",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Präzision",
+					"text": "Register und Ausdruck schärfen",
+					"detail": "Statt „Sachen“ und „gut finden“ präzisieren Fach- und Handlungsverben den Konflikt.",
+					"blocks": [
+						{
+							"text": "„naive Eitelkeit vs. Sorge“",
+							"label": "Register",
+							"tone": "subject"
+						},
+						{
+							"text": "Überzeugende Oberstufensprache",
+							"label": "Ziel",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungenauer Rohentwurf mit Brüchen",
+						"label": "Stand 1",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-ueberarbeiten-team",
+		"stage": "schreiben",
+		"title": "Überarbeitungsprozesse im Team gestalten und reflektieren",
+		"skill": "Nutze digitale und analoge Methoden der Teamrevision wie Schreibkonferenz und Textlupe und reflektiere, was das Schreibprodukt verbessert.",
+		"bindings": [
+			"3.3"
+		],
+		"paragraphs": [
+			"Beim eigenen Text ist man oft betriebsblind: Man liest das mit, was man eigentlich meinen wollte, nicht das, was tatsächlich auf dem Blatt steht. Teamrevision durch Methoden wie die Textlupe (kommentierende Randfragen zu klar benannten Kriterien) oder eine geordnete Schreibkonferenz legt genau diese Lücken offen — ob handschriftlich mit andersfarbigen Stiften auf Papier oder digital über gezielte Randkommentare.",
+			"Damit Feedback im Team wirklich weiterhilft, befolgt die gebende Person zwei Regeln: Erstens trennt sie konkrete Beobachtungen („Im dritten Absatz fehlt mir der Übergang vom Argument zum Beispiel“) von pauschaler Abwertung („klingt komisch“). Zweitens prüft die verfassende Person jeden Vorschlag selbstverantwortlich und hält am Schluss in einer knappen Reflexion fest, welche Änderung den Text messbar geschärft hat."
+		],
+		"material": "Zwei Rückmeldungen in einer digitalen Schreibkonferenz zu einem Essay-Entwurf:\nRückmeldung 1 (Ben): „Irgendwie ist dein zweiter Teil total langweilig und du schreibst da zu kompliziert. Mach das mal besser.“\nRückmeldung 2 (Nora): „Deine Szene am Anfang zieht sofort hinein. Im dritten Absatz bricht der Gedanke nach dem Satz über Filterblasen ab — hier würde ein kurzes Beispiel aus deiner eigenen Suche die These sofort verständlicher machen. Außerdem taucht im selben Absatz zweimal ,Problem‘ auf.“",
+		"materialLabel": "Zwei Team-Rückmeldungen im Vergleich",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Gib bei der Teamüberarbeitung konkrete, kriteriengeleitete Beobachtungen mit Belegstelle und reflektiere nach deiner Revision, warum welche Änderungen den Text verbessert haben.",
+		"lehrplan": "D11 · 3.3",
+		"check": {
+			"wrong": "In einer Schreibkonferenz bloß schreiben „Gefällt mir nicht, mach es komplett neu“",
+			"explanation": "Konstruktives Peer-Feedback nennt Stärken, konkrete Textstellen mit Lücken sowie umsetzbare Überarbeitungsimpulse und respektiert die Autorschaft."
+		},
+		"cases": [
+			{
+				"prompt": "Warum hilft Rückmeldung 2 (Nora) dem Schreibprozess deutlich mehr als Rückmeldung 1 (Ben)?",
+				"options": [
+					"Sie würdigt eine Stärke, benennt die exakte Stelle des gedanklichen Bruchs plus eine konkrete Lösungsidee und bleibt wertschätzend.",
+					"Sie ist viel kürzer als Rückmeldung 1.",
+					"Sie ändert den Text heimlich ohne Nachfrage."
+				],
+				"answer": "Sie würdigt eine Stärke, benennt die exakte Stelle des gedanklichen Bruchs plus eine konkrete Lösungsidee und bleibt wertschätzend.",
+				"feedback": "Konkrete Ortsangaben („im dritten Absatz“) und konkrete Vorschläge ermöglichen direktes Weiterarbeiten."
+			},
+			{
+				"prompt": "Was gehört am Schluss zur Reflexion eines Überarbeitungsprozesses?",
+				"options": [
+					"Zu benennen, welche Rückmeldungen übernommen oder begründet abgelehnt wurden und wie sich Klarheit oder Logik dadurch verändert haben",
+					"Jeden Änderungsvorschlag blind anzuklicken, ohne ihn selbst zu lesen",
+					"Die Dateien der ersten Fassung spurlos wegzuwerfen und den Aufwand zu vergessen"
+				],
+				"answer": "Zu benennen, welche Rückmeldungen übernommen oder begründet abgelehnt wurden und wie sich Klarheit oder Logik dadurch verändert haben",
+				"feedback": "Durch diese Reflexion überträgst du gewonnene Einsichten bewusst auf deine nächste Schreibaufgabe."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere Bens unbrauchbare Rückmeldung 1 in eine hilfreiche, dreiteilige Textlupe um (1. erkennbare Stärke, 2. genaue Problemstelle im zweiten Teil, 3. konkreter Verbesserungsvorschlag).",
+				"model": "1. Stärke: Dein Thema ist aktuell und im ersten Absatz klar eingeführt. 2. Konkrete Hürde: Im zweiten Absatz stehen drei lange Schachtelsätze nacheinander, wodurch man den Kern des Einwands aus dem Blick verliert. 3. Vorschlag: Teile den mittleren Satz nach dem Konzessivgedanken in zwei kürzere Sätze auf und stelle einen knappen Satz an den Absatzbeginn, der sofort sagt, worum es im Abschnitt geht.",
+				"criteria": [
+					"Stärke konkret gewürdigt",
+					"Unklare Kritik präzisiert",
+					"Umsetzbarer Vorschlag formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine kurze Prozessreflexion (ca. 6 Sätze) nach einer gedachten Überarbeitung im Team: Welche zwei Vorschläge hast du aufgegriffen, welchen hast du begründet abgewiesen und was nimmst du für den nächsten eigenen Text mit?",
+				"model": "In unserer Schreibkonferenz hat mir zunächst Noras Hinweis geholfen, im dritten Absatz ein eigenes Suchbeispiel nachzuschieben — dadurch wirkt die Erklärung von Filterblasen nun anschaulich statt abstrakt. Außerdem habe ich mit der digitalen Kommentarfunktion zwei Wortwiederholungen („Problem“) durch „Engpass“ und „Einseitigkeit“ ersetzt. Den Wunsch eines dritten Partners, die kritische Gegenposition ganz zu streichen, habe ich dagegen begründet abgelehnt, weil mein Essay sonst einseitig geworden wäre. Für meinen nächsten Text nehme ich vor allem mit, schon vor dem ersten Feedback an Absatzanfängen auf deutliche Orientierungssätze zu achten.",
+				"criteria": [
+					"Übernommene Vorschläge mit Wirkung benannt",
+					"Abgelehnten Vorschlag begründet",
+					"Konkrete Lernfolgerung formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Phasen einer gelingenden Teamüberarbeitung",
+			"timeline": {
+				"points": [
+					"1. Kriterien wählen",
+					"2. Textlupe nutzen",
+					"3. Revision umsetzen",
+					"4. Prozess reflektieren"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Fokus",
+					"text": "Schwerpunkt vorher festlegen",
+					"detail": "Klare Leitfragen (Logik, Belege oder Satzbau) verhindern vages Bauchfeedback.",
+					"blocks": [
+						{
+							"text": "Kriterienraster vereinbaren",
+							"label": "Vorbereitung",
+							"tone": "subject"
+						},
+						{
+							"text": "Gezielter Blick auf Schwachstellen",
+							"label": "Nutzen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Feedback",
+					"text": "Textlupe am Beleg formulieren",
+					"detail": "Randkommentar oder andersfarbige Markierung verknüpft Stärke, Stelle und Vorschlag.",
+					"blocks": [
+						{
+							"text": "Stärke + Fundstelle + Vorschlag",
+							"label": "Dreischritt",
+							"tone": "predicate"
+						},
+						{
+							"text": "Respekt vor dem eigenen Entwurf",
+							"label": "Regel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "Wirkung der Eingriffe bilanzieren",
+					"detail": "Eigenständig entscheiden, was übernommen wird, und Lehren für den nächsten Text sichern.",
+					"blocks": [
+						{
+							"text": "Fassung 1 mit Fassung 2 vergleichen",
+							"label": "Prüfung",
+							"tone": "subject"
+						},
+						{
+							"text": "Eigene Schreibstrategie schärfen",
+							"label": "Ertrag",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungeprüfter Einzelentwurf",
+						"label": "Start",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Führt bei eurer nächsten Schreibaufgabe eine digitale oder analoge Textlupe zu zweit durch und haltet am Ende schriftlich in drei Sätzen fest, welcher Hinweis den Text am meisten vorangebracht hat."
+	}
+]

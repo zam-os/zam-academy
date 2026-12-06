@@ -1,0 +1,2716 @@
+[
+	{
+		"id": "d11-lektuere-medienverbund",
+		"stage": "lesen",
+		"title": "Lektüre im Medienverbund gezielt erweitern",
+		"skill": "Erweitere dein Lektürerepertoire über ein einzelnes Genre hinaus durch Klassiker, Gegenwartsliteratur und Werke im Medienverbund.",
+		"bindings": [
+			"2.1"
+		],
+		"paragraphs": [
+			"Wer immer nur im vertrauten Genre bleibt, verpasst literarische Perspektiven, an denen sich das eigene Deuten schärfen lässt. In der 11. Jahrgangsstufe verbindest du schulische Ganzschriften aus Aufklärung oder Sturm und Drang mit selbst gewählter Gegenwartsliteratur, Sachtexten und anderen Erscheinungsformen desselben Stoffs im Medienverbund.",
+			"Medienverbund bedeutet, dass ein Werk in mehreren medialen Formen vorliegt und zwischen ihnen Bezüge entstehen: etwa Schillers „Kabale und Liebe“ als gedruckter Dramentext, als Hörspiel, als aufgezeichnete Theaterinszenierung oder als moderne Filmadaption. Beispiel für ein Lesejahr: Im ersten Halbjahr liest du Lessings „Emilia Galotti“ und vergleichst eine Szene mit einer Inszenierung; im zweiten Halbjahr erschließt du einen Gegenwartsroman parallel als Buch und Hörbuch sowie eine Graphic Novel."
+		],
+		"material": "Jahresleseplan von Sofia (11. Klasse):\n1. Jugend-Krimi, Band 3 einer Buchreihe\n2. Verfilmung von Band 1 derselben Krimi-Reihe\n3. Hörbuch von Band 2 derselben Krimi-Reihe\nSofias Begründung: „Ich nutze doch schon den Medienverbund, weil ich lese, höre und schaue!“\nSchulvorgabe: Eine Ganzschrift aus Aufklärung oder Sturm und Drang plus eine Graphic Novel oder ein Film.",
+		"materialLabel": "Leseplan zum Prüfen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Ein starkes Lektürerepertoire verbindet verschiedene Epochen, Gattungen und Themen und nutzt den Medienverbund zum vergleichenden Verstehen.",
+		"lehrplan": "D11 · 2.1",
+		"check": {
+			"wrong": "Denselben Band nacheinander als gedrucktes Buch und als E-Book kaufen",
+			"explanation": "Der Medienverbund erweitert das Verstehen dort, wo ein Stoff in unterschiedlichen Ausdrucksformen (Drama, Inszenierung, Film, Hörbuch, Graphic Novel) verglichen wird."
+		},
+		"cases": [
+			{
+				"prompt": "Warum reicht Sofias bisheriger Leseplan trotz drei verschiedener Medien noch nicht für ein breites Repertoire?",
+				"options": [
+					"Er bleibt bei einer einzigen Reihe und Gattung ohne literaturhistorische, thematische und formale Abwechslung.",
+					"Weil Hörbücher und Filme grundsätzlich nicht zum Medienverbund zählen.",
+					"Weil man zuerst Band 4 der Krimi-Reihe lesen müsste."
+				],
+				"answer": "Er bleibt bei einer einzigen Reihe und Gattung ohne literaturhistorische, thematische und formale Abwechslung.",
+				"feedback": "Abwechslung entsteht erst durch andere Epochen, Stoffe und Darstellungsweisen, nicht allein durch den Wechsel des Trägermediums innerhalb einer Serie."
+			},
+			{
+				"prompt": "Welcher Zusatz macht den Medienverbund für den Deutschunterricht in Jahrgangsstufe 11 fruchtbar?",
+				"options": [
+					"Nach der Lektüre von „Emilia Galotti“ eine Theaterinszenierung oder Graphic-Novel-Adaption mit dem Dramentext vergleichen",
+					"Statt der Ganzschrift nur eine fünfminütige Inhaltszusammenfassung im Netz ansehen",
+					"Nur noch Sachbücher über historische Buchdruckereien lesen"
+				],
+				"answer": "Nach der Lektüre von „Emilia Galotti“ eine Theaterinszenierung oder Graphic-Novel-Adaption mit dem Dramentext vergleichen",
+				"feedback": "Der Vergleich zeigt, wie Bühne, Bildfolge oder Kamera Konflikte und Figuren anders gewichten als der gedruckte Text."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf für Sofia einen ergänzten Halbjahres-Leseplan mit drei Titeln oder Gattungen (Epochentext, Gegenwart, visuelles Medium) und begründe jede Wahl in einem Satz.",
+				"model": "Erstens Goethes „Die Leiden des jungen Werther“, weil der Briefroman einen subjektiven Zugriff des Sturm und Drang zeigt. Zweitens ein Gegenwartsroman über das Erwachsenwerden im Medienzeitalter, weil sich damit Themen von Einsamkeit und Selbstdarstellung vergleichen lassen. Drittens eine Graphic Novel, weil die Bild-Text-Verknüpfung neue Erzählmittel jenseits des gewohnten Krimi-Musters eröffnet.",
+				"criteria": [
+					"Werk aus 17. oder 18. Jh. ergänzt",
+					"Gegenwarts- oder Sachlektüre ergänzt",
+					"Jede Auswahl nachvollziehbar begründet"
+				]
+			},
+			"2": {
+				"prompt": "Antworte Sofia auf ihre Aussage zum Medienverbund. Würdige ihren Ansatz, zeige aber die Lücke ihres Plans auf und erkläre anhand eines konkreten Beispiels, wie ein Medienvergleich das Textverständnis vertieft.",
+				"model": "Du nutzt verschiedene Medienkanäle schon geschickt, bleibst aber thematisch und stilistisch immer in derselben Krimi-Reihe. Ein echtes Lektürerepertoire wächst erst, wenn du verschiedene Zeiten und Formen gegenüberstellst. Wenn du etwa erst Lessings „Emilia Galotti“ liest und danach eine moderne Bühneninszenierung ansiehst, merkst du an Licht, Kostüm und Sprechtempo sofort, welche Figurenkonflikte heute besonders hervorgehoben werden — der Medienwechsel wird dann zum Deutungswerkzeug.",
+				"criteria": [
+					"Sofias Ansatz fair gewürdigt",
+					"Enge der Buchreihe präzise benannt",
+					"Deutungsgewinn des Medienvergleichs belegt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Repertoire in drei Achsen erweitern",
+			"steps": [
+				{
+					"label": "Epoche",
+					"text": "Aufklärung & Sturm und Drang",
+					"detail": "Eine Ganzschrift des 18. Jahrhunderts öffnet den Blick für fremde Normen und Konflikte.",
+					"blocks": [
+						{
+							"text": "„Emilia Galotti“ oder „Werther“",
+							"label": "Ganzschrift",
+							"tone": "subject"
+						},
+						{
+							"text": "Historische Alterität erfahren",
+							"label": "Gewinn",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gegenwart",
+					"text": "Aktueller Roman oder Sachbuch",
+					"detail": "Moderne Erzählweisen oder Sachbücher verbinden Schulstoff mit eigenen Fragen.",
+					"blocks": [
+						{
+							"text": "Gegenwartsroman oder Essayband",
+							"label": "Lektüre",
+							"tone": "subject"
+						},
+						{
+							"text": "Motive im Vergleich prüfen",
+							"label": "Gewinn",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Medienverbund",
+					"text": "Graphic Novel, Bühne, Film",
+					"detail": "Verschiedene mediale Fassungen desselben Stoffs schärfen den Blick für Gestaltung.",
+					"blocks": [
+						{
+							"text": "Inszenierung oder Graphic Novel",
+							"label": "Medium",
+							"tone": "predicate"
+						},
+						{
+							"text": "Deutungsspielräume sichtbar",
+							"label": "Gewinn",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Nur eine Buch- und Filmreihe",
+						"label": "Enges Repertoire",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Lies in diesem Schuljahr eine vollständige Ganzschrift aus der Aufklärung oder dem Sturm und Drang sowie zusätzlich eine Graphic Novel oder analysiere eine Verfilmung im Kurs."
+	},
+	{
+		"id": "d11-deutungshypothese-kontext",
+		"stage": "lesen",
+		"title": "Deutungshypothesen entwickeln und mit Kontext prüfen",
+		"skill": "Entwickle beim Lesen begründete Verstehensentwürfe, reflektiere Mehrdeutigkeit und löse Hürden durch historisches, biografisches und poetologisches Wissen.",
+		"bindings": [
+			"2.1"
+		],
+		"paragraphs": [
+			"Anspruchsvolle Texte des 17. oder 18. Jahrhunderts erschließen sich nicht beim ersten Überfliegen. Du beginnst mit einem vorläufigen Verstehensentwurf — einer überprüfbaren Deutungshypothese — und prüfst sie Zeile für Zeile gegen Widersprüche und Leerstellen. Weil literarische Texte mehrdeutig sein können, lohnt es sich, konkurrierende Lesarten zuzulassen und mit Belegen abzuwägen.",
+			"Verständnisprobleme durch fremde Wörter, Bilder oder Anspielungen löst du gezielt durch Kontextwissen. Beispiel an Andreas Gryphius' Sonett „Abend“ (1650): Wer den Satz „Der Port naht mehr vnd mehr sich zu der Glieder Kahn“ ohne Kontext liest, rätselt über Seefahrt. Historisches, biografisches und poetologisches Wissen klärt ihn auf: Im Barock stehen „Port“ (Hafen) und „Kahn“ als Vanitas-Metaphern für Lebensende und sterblichen Leib — während Gryphius nach Dreißigjährigem Krieg und persönlichen Schicksalsschlägen zugleich Trost im jenseitigen „ewig hellen Glanz“ sucht."
+		],
+		"material": "Andreas Gryphius, Abend (1650), Verse 1 bis 8 und 11 bis 14:\n„DEr schnelle Tag ist hin / die Nacht schwingt ihre Fahn /\nVnd führt die Sternen auff. Der Menschen müde Schaaren\nVerlassen Feld vnd Werck / wo Thier vnd Vögel waren\nTraurt ietzt die Einsamkeit. Wie ist die Zeit verthan!\nDer Port naht mehr vnd mehr sich zu der Glieder Kahn.\nGleich wie diß Licht verfiel / so wird in wenig Jahren\nIch / du / vnd was man hat / vnd was man siht / hinfahren.\nDiß Leben kömmt mir vor als eine Renne-Bahn.\n…\nDein ewig heller glantz sey vor vnd neben mir /\nLaß / wenn der müde Leib entschläfft / die Seele wachen\nVnd wenn der letzte Tag wird mit mir Abend machen /\nSo reiß mich auß dem Thal der Finsternüß zu dir.“",
+		"materialLabel": "Barocksonett · Wikisource",
+		"sourceIds": [
+			"gryphius-abend",
+			"lehrplan"
+		],
+		"takeaway": "Prüfe deine erste Deutungshypothese am Text, nutze geschichtliches, biografisches und poetologisches Kontextwissen bei Verstehenshürden und halte begründete Mehrdeutigkeit aus.",
+		"lehrplan": "D11 · 2.1",
+		"check": {
+			"wrong": "Den ersten spontanen Eindruck als endgültige Lösung festschreiben und unklare Verse überspringen",
+			"explanation": "Verstehensentwürfe werden im Leseprozess am Text getestet, durch Kontextwissen geschärft und bei neuen Befunden gezielt angepasst."
+		},
+		"cases": [
+			{
+				"prompt": "Wie korrigierst du die erste Hypothese „Das Gedicht beschreibt schlicht einen gemütlichen Feierabend auf dem Dorf“ am besten?",
+				"options": [
+					"Sie erfasst nur das Naturbild der ersten Verse; die Wendung zum „Kahn“, der „Renne-Bahn“ und dem „letzten Tag“ zeigt eine Todes- und Erlösungsmeditation.",
+					"Die Hypothese stimmt vollständig, denn „Einsamkeit“ und „Nacht“ sind nur beruhigend gemeint.",
+					"Das Gedicht handelt eigentlich von einem Sportwettkampf auf einer Laufbahn."
+				],
+				"answer": "Sie erfasst nur das Naturbild der ersten Verse; die Wendung zum „Kahn“, der „Renne-Bahn“ und dem „letzten Tag“ zeigt eine Todes- und Erlösungsmeditation.",
+				"feedback": "Der Text schlägt vom Abend der Natur über die Vergänglichkeit zum Gebet an Gott um; die zweite Hypothese bindet alle vier Strophen ein."
+			},
+			{
+				"prompt": "Welcher Befund zeigt eine echte Mehrdeutigkeit des Begriffs „Abend“ im Gedicht?",
+				"options": [
+					"„Abend“ bezeichnet zugleich die konkrete Tageszeit und metaphorisch das Lebensende im Altern und Sterben.",
+					"„Abend“ bedeutet in Vers 13 dasselbe wie „Mittagspause“.",
+					"„Abend“ ist nur ein zufälliger Schreibfehler für „Anfang“."
+				],
+				"answer": "„Abend“ bezeichnet zugleich die konkrete Tageszeit und metaphorisch das Lebensende im Altern und Sterben.",
+				"feedback": "Genau diese Doppelbedeutung verklammert Naturbeobachtung in den Quartetten und Sterbensbitte in den Terzetten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere nach dem ersten Lesen eine knappe erste Deutungshypothese zu Gryphius' „Abend“, nenne eine konkrete Verstehenshürde (z. B. ein Bild aus Vers 5 oder Vers 8) und kläre sie mithilfe barocken Kontextwissens.",
+				"model": "Erste Hypothese: Das Gedicht nutzt das Hereinbrechen der Nacht, um über das Ende des menschlichen Lebens nachzudenken. Eine Verstehenshürde liegt in „Der Port naht mehr vnd mehr sich zu der Glieder Kahn“ (Vers 5): Ohne Kontext wirkt der Satz wie eine reine Bootsfahrt. Barockes Kontextwissen klärt auf, dass Schifffahrt und Hafen traditionelle Sinnbilder für das Lebensende und die Ankunft im Tod sind; damit verknüpft das Bild die tägliche Dämmerung unmittelbar mit dem Verfall des Körpers.",
+				"criteria": [
+					"Überprüfbare Deutungshypothese formuliert",
+					"Konkrete Textstelle als Hürde gewählt",
+					"Kontextwissen zur Lösung herangezogen"
+				]
+			},
+			"2": {
+				"prompt": "Entwickle zwei unterschiedliche, beide am Text belegbare Lesarten zum Schlussvers („So reiß mich auß dem Thal der Finsternüß zu dir“) und beurteile, inwieweit die Drastik von „reiß mich“ zum Gesamtton des Sonetts passt.",
+				"model": "Lesart 1 (Glaubenszuversicht): Das Gebet richtet sich vertrauensvoll auf Gottes „ewig hellen Glanz“ als Rettung aus irdischer Vergänglichkeit. Lesart 2 (Existenzangst): Die gewaltsame Imperativ-Form „reiß mich“ zeigt, wie tief das Ich die Welt als dunkles „Thal der Finsternüß“ und permanente Bedrohung (Dreißigjähriger Krieg) erfährt, aus der man nicht sanft hinübergleitet, sondern gerissen werden muss. Beide Lesarten schließen sich nicht aus, sondern belegen die typische barocke Spannung zwischen Weltangst und Jenseitshoffnung.",
+				"criteria": [
+					"Zwei begründete Lesarten entfaltet",
+					"Wortwahl „reiß mich“ genau gedeutet",
+					"Mehrdeutigkeit mithilfe des Epochenkontexts reflektiert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Deutungshypothese in drei Schritten prüfen",
+			"timeline": {
+				"points": [
+					"1. Erster Entwurf",
+					"2. Kontext prüfen",
+					"3. Geschärfte Deutung"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Hypothese",
+					"text": "Naturbild trifft Endlichkeit",
+					"detail": "Erster Verstehensentwurf: Vom schnellen Tag spannt sich ein Bild zur knappen Lebenszeit.",
+					"blocks": [
+						{
+							"text": "„Der schnelle Tag ist hin“",
+							"label": "Beobachtung",
+							"tone": "subject"
+						},
+						{
+							"text": "Bild für das Ende des Lebens",
+							"label": "Erste Hypothese",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Kontext",
+					"text": "Vanitas und Dreißigjähriger Krieg",
+					"detail": "Schiffahrtsmetapher („Port“, „Kahn“) und biografisch-historischer Hintergrund lösen dunkle Stellen.",
+					"blocks": [
+						{
+							"text": "Port/Kahn = barockes Todessinnbild",
+							"label": "Poetologie",
+							"tone": "predicate"
+						},
+						{
+							"text": "Kriegs- und Krisenerfahrung um 1650",
+							"label": "Zeitbezug",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Mehrdeutigkeit",
+					"text": "Angst und Trost zugleich",
+					"detail": "Die geschärfte Deutung vereint Todesfurcht („Thal der Finsternüß“) und Gebet („ewig heller glantz“).",
+					"blocks": [
+						{
+							"text": "Dramatische Rettung („reiß mich“)",
+							"label": "Spannung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zwei belegbare Akzente integriert",
+							"label": "Ergebnis",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Unklarer Barockvers im Erstkontakt",
+						"label": "Start",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-analytisches-lesen-quellenkritik",
+		"stage": "lesen",
+		"title": "Analytisch lesen, Quellen prüfen und exzerpieren",
+		"skill": "Wähle die passende Lesestrategie, prüfe Relevanz und Glaubwürdigkeit analoger und digitaler Quellen und sichere Ergebnisse in Strukturskizzen.",
+		"bindings": [
+			"2.1"
+		],
+		"paragraphs": [
+			"In der Wissenschaftswoche begegnest du längeren Fachtexten, Online-Artikeln und widersprüchlichen Studien. Nicht jeden Text liest du gleich: Orientierendes Lesen prüft anhand von Titel, Zwischenüberschriften und Einleitung, ob ein Text für deine Fragestellung überhaupt relevant ist; analytisches (untersuchend-kritisches) Lesen zerlegt anschließend zentrale Thesen, Argumente und Daten Schritt für Schritt.",
+			"Vor jeder Übernahme greift die Quellenkritik: Wer spricht hier (Urheberschaft und Fachkompetenz)? Wann wurde der Text veröffentlicht (Aktualität)? Welche Belege nennt er (Nachprüfbarkeit) und welche Interessen oder Verzerrungen könnten mitspielen (Objektivität)? Das Ergebnis sicherst du nicht durch blindes Kopieren, sondern in einer knappen Strukturskizze oder einem eigenen Exzerpt."
+		],
+		"material": "Drei Suchergebnisse für ein Referat der Wissenschaftswoche („Einfluss digitaler Medien auf das Leseverhalten Jugendlicher“):\nQuelle A: Blogbeitrag ohne Impressum und ohne Datum („Warum Jugendliche heute gar nichts mehr begreifen“), keine Studienangaben, Werbung für teure Nachhilfe-App.\nQuelle B: Forschungsbericht eines universitären Medieninstituts (2025) mit offengelegter Stichprobe (1800 Befragte), Methodenteil und Diskussion von Einschränkungen.\nQuelle C: Artikel einer Bildungszeitschrift von 2004 über den Kauf von gedruckten Jugendlexika.",
+		"materialLabel": "Quellenauswahl zur Recherche",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe zuerst Relevanz und Quellenkritik (Urheber, Datum, Belege, Interesse), lies dann analytisch und halte das Gerüst in Exzerpt oder Strukturskizze fest.",
+		"lehrplan": "D11 · 2.1",
+		"check": {
+			"wrong": "Den ersten Treffer mit der schärfsten Überschrift sofort als Hauptbeleg zitieren",
+			"explanation": "Analytisches Lesen verbindet Relevanzprüfung für die Leitfrage mit systematischer Quellenkritik nach Urheber, Aktualität, Beleglage und Interesse."
+		},
+		"cases": [
+			{
+				"prompt": "Warum fällt Quelle A in der Quellenkritik durch?",
+				"options": [
+					"Fehlende Urheberangabe, fehlendes Datum, fehlende Belege und erkennbares wirtschaftliches Eigeninteresse",
+					"Weil Blogbeiträge grundsätzlich nie verständlich geschrieben sind",
+					"Weil der Titel eine Frage oder These formuliert"
+				],
+				"answer": "Fehlende Urheberangabe, fehlendes Datum, fehlende Belege und erkennbares wirtschaftliches Eigeninteresse",
+				"feedback": "Ohne nachprüfbare Urheberschaft, Daten und Belege lässt sich der Geltungsanspruch nicht prüfen; zudem spricht die App-Werbung für ein Eigeninteresse."
+			},
+			{
+				"prompt": "Wie bewertest du Quelle C (Artikel von 2004 über gedruckte Lexika) bei der Relevanzprüfung?",
+				"options": [
+					"Für die heutige Nutzung digitaler Medien veraltet und am Schwerpunkt vorbei — allenfalls für einen historischen Vergleich brauchbar",
+					"Unbedingt als Hauptbeleg für Smartphone-Nutzung im Jahr 2026 zitieren",
+					"Als Fälschung einstufen, nur weil sie älter als zehn Jahre ist"
+				],
+				"answer": "Für die heutige Nutzung digitaler Medien veraltet und am Schwerpunkt vorbei — allenfalls für einen historischen Vergleich brauchbar",
+				"feedback": "Relevanz hängt von der Fragestellung ab: Ein seriöser alter Text kann historisch wertvoll sein, trägt aber nicht als aktueller Beleg."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Begründe für alle drei Quellen (A, B und C) anhand von je zwei Kriterien der Quellenkritik, wie du mit ihnen in deiner Recherche umgehst, und benenne die passende Lesestrategie für Quelle B.",
+				"model": "Quelle A scheidet aus: Es fehlen Impressum, Datum und Belege, während die Werbung für eine App auf ein Verkaufsinteresse hinweist. Quelle C von 2004 betrifft gedruckte Lexika und ist für die aktuelle Frage zu digitalen Medien veraltet, taugt also höchstens für eine knappe Rückschau. Quelle B übernehme ich als Hauptquelle, weil ein universitäres Institut mit offener Methodik, großer Stichprobe und aktuellem Stand von 2025 arbeitet; ich erschließe sie im analytischen Lesen mit Randnotizen und Strukturskizze.",
+				"criteria": [
+					"Alle drei Quellen an Kriterien geprüft",
+					"Relevanz von Quelle C differenziert bestimmt",
+					"Analytisches Lesen für Quelle B benannt"
+				]
+			},
+			"2": {
+				"prompt": "Erstelle eine vierzeilige digitale Strukturskizze für einen Fachtext deiner Wissenschaftswoche (Fragestellung, Hauptthese, tragender Beleg, offene Grenze der Studie) und erkläre, warum diese Dokumentation Plagiate verhindert.",
+				"model": "Strukturskizze: 1. Fragestellung: Verändert kurzes Bildschirmlesen das tiefe Textverstehen? 2. Hauptthese: Bei längeren Sachtexten sinkt ohne gezielte Lesestrategie die Erinnerungsleistung an Zusammenhänge. 3. Beleg: Experimentelle Studie (2025, N = 1800) vergleicht Papier und Bildschirm mit und ohne Notizauftrag. 4. Grenze: Mit verpflichtendem Exzerptauftrag verschwindet der Unterschied weitgehend. Vorteil: Da die Struktur sofort in eigenen Stichpunkten und Begriffen notiert wird, übernimmt man keine fremden Sätze ungeprüft und trennt eigene Zusammenfassung sauber vom Original.",
+				"criteria": [
+					"Vier klare Strukturpunkte formuliert",
+					"Methodengrenze mitdokumentiert",
+					"Plagiatschutz durch eigene Verschriftlichung erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Drei Filter vor der Textübernahme",
+			"steps": [
+				{
+					"label": "Sichten",
+					"text": "Orientierendes Lesen & Relevanz",
+					"detail": "Titel, Abstract und Jahr zeigen sofort, ob der Text überhaupt zur Fragestellung passt.",
+					"blocks": [
+						{
+							"text": "Fragestellung prüfen",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Themenbezug und Aktualität (2025 vs. 2004)",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Analoge & digitale Quellenkritik",
+					"detail": "Urheberschaft, Nachweise, Methodik und Eigeninteresse entscheiden über die Verlässlichkeit.",
+					"blocks": [
+						{
+							"text": "Quellenkritik durchführen",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Urheber & Fachkompetenz klären",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Datenbasis und Interessen prüfen",
+							"label": "2.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Sichern",
+					"text": "Analytisch lesen & skizzieren",
+					"detail": "Nur geprüfte Texte werden analytisch zerlegt und in Exzerpt oder Strukturskizze festgehalten.",
+					"blocks": [
+						{
+							"text": "Verständnis dokumentieren",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "These, Beleg, Grenze in Strukturskizze",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Fundstelle mit Seite oder URL sichern",
+							"label": "3.2",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungeprüfte Trefferliste aus Suche",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-literatur-alteritaet",
+		"stage": "lesen",
+		"title": "Fremdheit und Gegenwartsbezug in Literatur erfahren",
+		"skill": "Erschließe über historische, soziale und kulturelle Alterität, wie Literatur vergangene Ordnungen und heutige Fragen ins Gespräch bringt.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Wenn du einen Text des 17. oder 18. Jahrhunderts aufschlägst, stößt du auf Vorstellungen, die zunächst befremdlich wirken: Ständegrenzen, unumschränkte Fürstenmacht, ein strenger Ehrbegriff oder religiöse Jenseitsorientierung. Diese Erfahrung des Fremden — in der Literaturwissenschaft Alterität genannt — ist kein Hindernis, sondern ein Erkenntnisgewinn: Im Abstand zu deiner Gegenwart erkennst du, dass auch unsere heutigen Selbstverständlichkeiten historisch gewachsen sind.",
+			"Beispiel aus Gotthold Ephraim Lessings bürgerlichem Trauerspiel „Emilia Galotti“ (1772, 1. Aufzug, 1. Auftritt): Der Prinz von Guastalla unterzeichnet aus Verliebtheit eine hohe Bittschrift schlicht deshalb, weil die Bittstellerin ebenfalls Emilia heißt („Doch sie heist Emilia. Gewährt!“). Einerseits befremdet diese absolutistische Willkürherrschaft über Staatsgelder sofort; andererseits stellt das Stück eine bis heute brisante Frage: Was geschieht, wenn persönliche Begierde und private Gefühle politische Entscheidungen steuern?"
+		],
+		"material": "Gotthold Ephraim Lessing, Emilia Galotti (1772), 1. Aufzug, 1. Auftritt:\n„Der Prinz, an einem Arbeitstische, voller Briefschaften und Papiere, deren einige er durchläuft.\nKlagen, nichts als Klagen! Bittschriften, nichts als Bittschriften! – Die traurigen Geschäffte; und man beneidet uns noch! – Das glaub’ ich; wenn wir allen helfen könnten: dann wären wir zu beneiden. – Emilia? (indem er noch eine von den Bittschriften aufschlägt, und nach dem unterschriebenen Namen sieht.) Eine Emilia? – Aber eine Emilia Bruneschi – nicht Gallotti. Nicht Emilia Galotti! – Was will sie, diese Emilia Bruneschi? (er lieset) Viel gefodert; sehr viel. – Doch sie heist Emilia. Gewährt! (er unterschreibt und klingelt…)“",
+		"materialLabel": "Dramenbeginn · Wikisource",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Nutze die Fremdheit (Alterität) historischer Literatur nicht zur vorschnellen Abwehr, sondern als Vergleichsspiegel für menschliche Erfahrungen und Machtfragen damals wie heute.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Historische Texte nur nach heutigen Alltagsmaßstäben abtun, ohne ihre eigene Welt zu verstehen",
+			"explanation": "Alteritätserfahrung nimmt die historische Fremdheit ernst und fragt zugleich, welche menschlichen und gesellschaftlichen Konflikte über die Zeit hinweg weiterdiskutiert werden."
+		},
+		"cases": [
+			{
+				"prompt": "Worin zeigt sich im Auszug die historische Alterität des 18. Jahrhunderts?",
+				"options": [
+					"Ein einzelner absolutistischer Herrscher verfügt ohne Kontrolle über eine „viel gefoderte“ Bittschrift nach bloßer Laune.",
+					"Ein demokratisches Parlament stimmt geheim über den Haushalt des Fürstentums ab.",
+					"Die Bürgerin Bruneschi verklagt den Prinzen vor einem unabhängigen Verfassungsgericht."
+				],
+				"answer": "Ein einzelner absolutistischer Herrscher verfügt ohne Kontrolle über eine „viel gefoderte“ Bittschrift nach bloßer Laune.",
+				"feedback": "Im absolutistischen System hängt eine hohe Bewilligung allein vom persönlichen Wink des Prinzen ab — keine Gewaltenteilung bremst ihn."
+			},
+			{
+				"prompt": "Welche Gegenwartsfrage öffnet Lessings Szene als literarischer Diskussionsraum?",
+				"options": [
+					"Wo beginnt Machtmissbrauch, wenn Amtsträger öffentliche Entscheidungen nach persönlichen Interessen oder Gefühlen treffen?",
+					"Wie hoch sollte das Porto für Bittschriften in Italien sein?",
+					"Warum gibt es den Vornamen Emilia heute nicht mehr?"
+				],
+				"answer": "Wo beginnt Machtmissbrauch, wenn Amtsträger öffentliche Entscheidungen nach persönlichen Interessen oder Gefühlen treffen?",
+				"feedback": "Hinter dem historischen Gewand verhandelt das Stück den Konflikt zwischen privatem Begehren und öffentlicher Verantwortung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Arbeite am Auszug heraus, was am Verhalten des Prinzen zunächst mitfühlend oder klug wirkt („wenn wir allen helfen könnten“) und an welchem Punkt diese Fassade in Willkür umschlägt.",
+				"model": "Zu Beginn klagt der Prinz über die Last seines Amtes und zeigt scheinbar Mitgefühl („wenn wir allen helfen könnten“), sodass er wie ein überforderter, wohlwollender Regent wirkt. Doch sobald der Vorname „Emilia“ auftaucht, verliert die sachliche Prüfung sofort jede Rolle: Obwohl er selbst erkennt, dass „sehr viel“ gefordert wird, bewilligt er die Bitte allein wegen des Namens („Doch sie heist Emilia. Gewährt!“). Damit entlarvt Lessing den Selbstbetrug eines Machthabers, der Pflichtgefühl vorschiebt und tatsächlich nach persönlicher Laune handelt.",
+				"criteria": [
+					"Scheinbares Pflichtbewusstsein anfangs erkannt",
+					"Umschlagpunkt exakt belegt",
+					"Spannung zwischen Amt und Willkür gedeutet"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre an diesem Einstieg von „Emilia Galotti“, wie Alteritätserfahrung (Abstand zur Stände- und Fürstenwelt von 1772) und Gegenwartsbezug zusammenwirken, wenn wir Literatur als Diskussionsraum verstehen.",
+				"model": "Die Welt von Guastalla wirkt zunächst fremd: Ein Prinz regiert per Unterschrift vom Schreibtisch aus, Bürger sind Bittsteller ohne einklagbare Rechte. Gerade dieser historische Abstand schärft jedoch unseren Blick für Strukturen, die wir heute für selbstverständlich halten — etwa Gewaltenteilung und Rechtssicherheit. Gleichzeitig bleibt die dahinterliegende Frage aktuell: Wie schützt sich eine Gesellschaft davor, dass persönliche Begünstigung oder Günstlingswirtschaft das Gemeinwohl verdrängen? So verbindet Alterität historische Erkenntnis mit aktueller Urteilsbildung.",
+				"criteria": [
+					"Historische Fremdheit konkret bestimmt",
+					"Erkenntnisgewinn durch Abstand gezeigt",
+					"Aktuelle Diskussionsfrage schlüssig abgeleitet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Alterität und Aktualität in einer Szene",
+			"steps": [
+				{
+					"label": "Fremdheit",
+					"text": "Absolutistischer Hof 1772",
+					"detail": "Der Herrscher entscheidet allein am Schreibtisch über Bittschriften ohne parlamentarische Kontrolle.",
+					"blocks": [
+						{
+							"text": "Willkür statt Rechtsanspruch",
+							"label": "Historische Welt",
+							"tone": "predicate"
+						},
+						{
+							"text": "„Doch sie heist Emilia. Gewährt!“",
+							"label": "Beleg",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "Abstand macht Regeln sichtbar",
+					"detail": "Im Kontrast wird spürbar, warum Unabhängigkeit der Verwaltung und Gewaltenteilung schützenswert sind.",
+					"blocks": [
+						{
+							"text": "Öffentliches Geld ≠ Privatbesitz",
+							"label": "Einsicht",
+							"tone": "subject"
+						},
+						{
+							"text": "Prüfung von Machtgrenzen",
+							"label": "Maßstab",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Diskursraum",
+					"text": "Gegenwartsfrage ableiten",
+					"detail": "Das Drama fragt bis heute, wie Amt und persönliche Leidenschaft getrennt bleiben.",
+					"blocks": [
+						{
+							"text": "Verantwortung vs. Eigeninteresse",
+							"label": "Konflikt",
+							"tone": "subject"
+						},
+						{
+							"text": "Zeitübergreifende Aktualität",
+							"label": "Bedeutung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Historisches Drama im Erstkontakt",
+						"label": "Distanz",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-barock-vanitas",
+		"stage": "lesen",
+		"title": "Barock: Vanitas, Antithetik und Krisenbewusstsein",
+		"skill": "Erschließe das kulturhistorische Denken des Barock (Vanitas, Memento mori, Carpe diem) an Gryphius und setze es zu Gegenwartsdiskursen in Beziehung.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Die Literatur des Barock (17. Jahrhundert) entsteht unter dem Eindruck des Dreißigjährigen Krieges (1618 bis 1648), von Seuchen, Hunger und konfessioneller Zerrissenheit. Aus dieser Erfahrung prägen drei Leitvorstellungen das Lebensgefühl: Vanitas (alles Irdische ist vergänglich und nichtig), Memento mori (bedenke die eigene Sterblichkeit) und — als weltliche Gegenantwort — Carpe diem (nutze den gegenwärtigen Tag). Stilistisch spiegelt die Antithetik diese Spannung zwischen irdischem Verfall und jenseitiger Hoffnung oder Lebenslust.",
+			"Beispiel aus Andreas Gryphius' berühmtem Sonett „Thränen deß Vaterlandes Anno 1636“: Nach der Aufzählung von zerstörten Kirchen, geplünderten Rathäusern, Pest und Leichen im Fluss nennt das abschließende Terzett ein noch tieferes Grauen: „Doch schweig ich noch von dem / was ärger als der Tod / … Das auch der Seelen Schatz / so vielen abgezwungen.“ Nicht erst die äußere Ruine, sondern der Verlust von Glauben und innerer Haltkraft im endlosen Krieg markiert die tiefste Krise — ein Gedanke, der sich direkt mit heutigen Berichten über seelische Kriegs- und Krisenfolgen ins Gespräch bringen lässt."
+		],
+		"material": "Andreas Gryphius, Thränen deß Vaterlandes Anno 1636, Verse 5 bis 14:\n„Die Türme stehn in Glutt / die Kirch ist vmbgekehret.\nDas Rahthaus ligt im Graus / die Starcken sind zerhaun.\nDie Jungfraun sind geschänd’t / vnd wo wir hin nur schaun\nIst Feuer / Pest / vnd Tod / der Hertz vnd Geist durchfähret.\nHier durch die Schantz vnd Stadt / rinnt allzeit frisches Blutt.\nDreymal sind schon sechs Jahr / als vnser Ströme Flutt /\nVon so viel Leichen schwer / sich langsam fortgedrungen\nDoch schweig ich noch von dem / was ärger als der Tod /\nWas grimmer denn die Pest / vnd Glutt vnd Hungersnoth\nDas auch der Seelen Schatz / so vielen abgezwungen.“",
+		"materialLabel": "Barocksonett · Wikisource",
+		"sourceIds": [
+			"gryphius-thraenen",
+			"lehrplan"
+		],
+		"takeaway": "Deute Barocktexte aus der Spannung zwischen Vanitas-Erfahrung, strenger Form und Antithetik und verknüpfe ihre Krisendiagnose behutsam mit heutigen Diskursen.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Barockgedichte als reine Naturidyllen ohne geschichtlichen Bezug verstehen",
+			"explanation": "Barocke Dichtung verarbeitet Krieg, Seuchen und Vergänglichkeit (Vanitas, Memento mori) oft in strenger Sonettform und scharfen Antithesen."
+		},
+		"cases": [
+			{
+				"prompt": "Warum steigert das zweite Terzett „was ärger als der Tod … Das auch der Seelen Schatz / so vielen abgezwungen“ die vorherige Kriegsbeschreibung?",
+				"options": [
+					"Nach materiellem Ruin und leiblichem Tod benennt es den inneren Verlust von Hoffnung, Moral und Glaubensfestigkeit als tiefstes Unheil.",
+					"Es wechselt überraschend zu einem fröhlichen Siegeslied auf den Krieg.",
+					"Es zählt lediglich einen noch teureren Goldschatz im Rathaus auf."
+				],
+				"answer": "Nach materiellem Ruin und leiblichem Tod benennt es den inneren Verlust von Hoffnung, Moral und Glaubensfestigkeit als tiefstes Unheil.",
+				"feedback": "Der Schluss setzt der äußeren Zerstörung (Türme, Kirche, Rathaus) das innere Zerbrechen der Menschen entgegen — eine gezielte Klimax."
+			},
+			{
+				"prompt": "Welcher heutige Diskurs lässt sich sachlich mit Gryphius' Krisenerfahrung in Beziehung setzen, ohne die historischen Unterschiede zu verwischen?",
+				"options": [
+					"Die Frage, wie lang anhaltende Kriege oder globale Krisen neben Infrastruktur auch psychischen und moralischen Halt erschüttern",
+					"Die Frage, wie man im 17. Jahrhundert schnellste Internetverbindungen baute",
+					"Die Behauptung, alle modernen Krisen seien wortgleich identisch mit dem Jahr 1636"
+				],
+				"answer": "Die Frage, wie lang anhaltende Kriege oder globale Krisen neben Infrastruktur auch psychischen und moralischen Halt erschüttern",
+				"feedback": "Ein tragfähiger Vergleich benennt sowohl den gemeinsamen Kern (innere Krisenfolgen) als auch den historischen Abstand zur Barockzeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Zeige am Textauszug drei Ebenen der Zerstörung auf (Bauwerke und Ordnung, Körper und Leben, Seele) und erkläre an einem Verspaar die barocke Antithetik oder Steigerung.",
+				"model": "Auf der ersten Ebene fallen Schutz- und Ordnungsorte („Türme“, „Kirch“, „Rahthaus“). Auf der zweiten Ebene werden Menschen vernichtet („Starcken sind zerhaun“, „Feuer / Pest / vnd Tod“, Leichen in den Strömen). Auf der dritten Ebene übertrifft der innere Verlust („der Seelen Schatz“) sogar Tod und Pest. Dabei bildet „der Seelen Schatz“ einen scharfen Gegensatz zu den geraubten weltlichen Gütern: Äußerer Verlust lässt sich benennen, doch das Abzwingen des inneren Halts bildet die letzte Steigerung des Schreckens.",
+				"criteria": [
+					"Drei Ebenen mit Textbelegen nachgewiesen",
+					"Schlusssteigerung präzise erklärt",
+					"Barocken Grundbegriff sinnvoll verwendet"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche Gryphius' Umgang mit Krieg und Vergänglichkeit (1636) mit einem heutigen Bericht oder Dokumentarfilm über Kriegsfolgen: Was bleibt vergleichbar, was ist spezifisch barock (z. B. Religiosität, gebundene Form)?",
+				"model": "Vergleichbar bleibt die Einsicht, dass Kriege über Zerstörung hinaus Trauma und moralische Erschöpfung hinterlassen, auch nachdem „dreymal schon sechs Jahr“ vergangen sind. Spezifisch barock ist jedoch erstens das religiöse Bezugssystem, in dem „der Seelen Schatz“ den ewigen Glauben und die Angst um das Seelenheil meint, und zweitens der Schutz in der extrem strengen Sonettform mit Alexandrinern. Während moderne Reportagen meist auf individuelle Schicksale und psychologische Sprache setzen, bändigt Gryphius das Chaos durch rhetorische Ordnung.",
+				"criteria": [
+					"Gemeinsamer Krisenkern benannt",
+					"Historisch-barocke Besonderheiten herausgearbeitet",
+					"Form und Weltbild sauber verglichen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Barocke Leitideen im Spannungsfeld",
+			"steps": [
+				{
+					"label": "Vanitas",
+					"text": "Alles Irdische verfällt",
+					"detail": "Türme, Kirche und Rathaus liegen in Schutt — weltliche Sicherheit zerbricht.",
+					"blocks": [
+						{
+							"text": "„Das Rahthaus ligt im Graus“",
+							"label": "Weltzerfall",
+							"tone": "predicate"
+						},
+						{
+							"text": "Vergänglichkeit irdischer Macht",
+							"label": "Vanitas",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Antithetik",
+					"text": "Außen gegen Innen",
+					"detail": "Gegen Pest und Feuer stellt das Terzett den tieferen Raub an der Seele.",
+					"blocks": [
+						{
+							"text": "Äußere Trümmer und Leichen",
+							"label": "Pol 1",
+							"tone": "detail"
+						},
+						{
+							"text": "Verlust des „Seelen Schatz“",
+							"label": "Pol 2",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Gegenwart",
+					"text": "Dialog mit heutigen Krisen",
+					"detail": "Heutige Krisendiskurse fragen ebenfalls nach unsichtbaren seelischen Folgen, jedoch säkular.",
+					"blocks": [
+						{
+							"text": "Langzeitfolgen von Krieg und Gewalt",
+							"label": "Brücke",
+							"tone": "subject"
+						},
+						{
+							"text": "Historische Differenz wahren",
+							"label": "Grenze",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "1636: Achtzehn Jahre Kriegserfahrung",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-aufklaerung-emilia",
+		"stage": "lesen",
+		"title": "Aufklärung: Vernunft und Kritik am Absolutismus",
+		"skill": "Vertiefe dein Wissen zur Aufklärung (Wiederholung aus Deutsch 10) am bürgerlichen Trauerspiel Lessings und prüfe Standeskonflikte bei „Emilia Galotti“.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Als Wiederholung aus Deutsch 10 erinnerst du dich an Kants Leitspruch „Sapere aude!“ und Lessings Aufruf zu Toleranz und eigenem Denken in der Ringparabel. In der 11. Jahrgangsstufe tritt die gesellschaftskritische Schärfe der Aufklärung in den Vordergrund: Im bürgerlichen Trauerspiel rücken nicht mehr nur Könige und Feldherren auf die Bühne (Bruch mit der alten Ständeklausel), sondern bürgerliche Figuren mit eigenem Moralanspruch.",
+			"Beispiel aus Lessings „Emilia Galotti“ (1772, 1. Aufzug, 6. Auftritt): Kammerherr Marinelli redet verächtlich über die „Empfindsamen“, weil Graf Appiani aus Liebe „ein Mädchen ohne Vermögen und ohne Rang“ — die bürgerliche Emilia — heiraten möchte, und warnt, die ersten Häuser würden sich verschließen. Der Prinz dagegen nennt genau dieses Standesgesetz „Ceremoniel, Zwang, Langeweile“, plant im selben Atemzug aber selbst den Zugriff auf Emilia — so entlarvt Lessing den Hof als moralisch widersprüchlich."
+		],
+		"material": "Gotthold Ephraim Lessing, Emilia Galotti (1772), 1. Aufzug, 6. Auftritt:\n„Marinelli. … Sie werden lachen, Prinz. – Aber so geht es den Empfindsamen! Die Liebe spielet ihnen immer die schlimmsten Streiche. Ein Mädchen ohne Vermögen und ohne Rang, hat ihn in ihre Schlinge zu ziehen gewußt, – mit ein wenig Larve: aber mit vielem Prunke von Tugend und Gefühl und Witz, – und was weiß ich?\nDer Prinz. Wer sich den Eindrücken, die Unschuld und Schönheit auf ihn machen, ohne weitere Rücksicht, so ganz überlassen darf; – ich dächte, der wäre eher zu beneiden, als zu belachen. …\nMarinelli. … Hier ist es durch das Mißbündniß, welches er trifft, mit ihm doch aus. Der Zirkel der ersten Häuser ist ihm von nun an verschlossen – –\nDer Prinz. Mit euren ersten Häußern! – in welchen das Ceremoniel, der Zwang, die Langeweile, und nicht selten die Dürftigkeit herrschet.“",
+		"materialLabel": "Dialogauszug · Wikisource",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Im bürgerlichen Trauerspiel der Aufklärung kollidieren bürgerliche Moralvorstellungen mit höfischer Intrige und Standesdünkel.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Im bürgerlichen Trauerspiel dürfen nach strenger Ständeklausel nur Könige tragisch scheitern",
+			"explanation": "Gerade Lessing bricht mit der alten Ständeklausel: Auch bürgerliche Figuren wie Emilia und Odoardo Galotti stehen im Mittelpunkt einer ernsten Tragödie."
+		},
+		"cases": [
+			{
+				"prompt": "Mit welcher Haltung der Aufklärung richtet sich Appiani gegen das Urteil des „Zirkels der ersten Häuser“?",
+				"options": [
+					"Er wählt die bürgerliche Emilia nach persönlicher Neigung und Tugend statt nach Adelsrang und Geld („Mißbündniß“).",
+					"Er heiratet nur, um schneller in die höfische Verwaltung aufzusteigen.",
+					"Er verlangt, dass Marinelli über seine Ehe entscheidet."
+				],
+				"answer": "Er wählt die bürgerliche Emilia nach persönlicher Neigung und Tugend statt nach Adelsrang und Geld („Mißbündniß“).",
+				"feedback": "Appianis Wahl widerspricht höfischem Standeskalkül und verkörpert den aufklärerischen Anspruch auf individuelle Moral."
+			},
+			{
+				"prompt": "Warum ist die Kritik des Prinzen am höfischen Zwang trotzdem doppelbödig?",
+				"options": [
+					"Er lobt Appianis Freiheit nur äußerlich, beneidet ihn insgeheim um Emilia und will die Verbindung sogleich verhindern.",
+					"Weil der Prinz selbst aus einer bäuerlichen Familie stammt.",
+					"Weil er Marinelli sofort aus dem Hofdienst entlässt."
+				],
+				"answer": "Er lobt Appianis Freiheit nur äußerlich, beneidet ihn insgeheim um Emilia und will die Verbindung sogleich verhindern.",
+				"feedback": "Der Prinz nutzt aufklärerische Worte über Freiheit, handelt aber als selbstbezogener Despot."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Stelle in zwei Abschnitten gegenüber, welche Werte Marinelli einerseits und Appiani beziehungsweise der Prinz in seiner Entgegnung andererseits vertreten.",
+				"model": "Marinelli vertritt das zynische Kalkül des Hofes: Für ihn zählt nur gesellschaftlicher „Rang“ und „Vermögen“; bürgerliche „Tugend“ verspottet er als bloße Berechnung („Prunke“) und nennt die geplante Heirat abwertend ein „Mißbündniß“. Dem stellt der Prinz scheinbar das Ideal der Empfindsamkeit und persönlichen Freiheit gegenüber, wenn er den starren „Zwang“ der „ersten Häuser“ abwertet. Gerade diese Rede bereitet jedoch die tragische Ironie vor, weil der Prinz kurz darauf selbst die Freiheit Emilias durch höfische Macht zerstört.",
+				"criteria": [
+					"Marinellis höfisches Wertesystem klar belegt",
+					"Gegenposition Appiani/Prinz herausgearbeitet",
+					"Widerspruch im Verhalten des Prinzen benannt"
+				]
+			},
+			"2": {
+				"prompt": "Erkläre am Beispiel von „Emilia Galotti“, was das bürgerliche Trauerspiel zu einem politischen und aufklärerischen Programm des 18. Jahrhunderts macht.",
+				"model": "Indem Lessing eine bürgerliche Familie in den Mittelpunkt einer Tragödie stellt, erhebt er bürgerliche Werte wie Selbstachtung, Gewissen und vernünftige Eigenverantwortung zu gleichrangigen Maßstäben gegenüber dem Adel. Zugleich zeigt er am Hof von Guastalla ohne Verharmlosung, wie unkontrollierte Fürstenmacht und Intrigen („Marinelli“) Rechtsstaatlichkeit zerstören. Das Theater wird damit — ganz im Sinn der Aufklärung — zur moralischen Prüfinstanz gegenüber höfischer Willkür.",
+				"criteria": [
+					"Bruch mit der Ständeklausel erklärt",
+					"Bürgerliche Moral vs. höfische Willkür dargelegt",
+					"Bezug zur Aufklärung präzise hergestellt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Macht- und Werteachsen in Emilia Galotti",
+			"constellation": {
+				"figures": [
+					"Prinz",
+					"Marinelli",
+					"Emilia",
+					"Appiani"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Macht und Intrige"
+					},
+					{
+						"from": 2,
+						"to": 3,
+						"label": "Bürgerliche Verbindung"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Willkürliches Begehren"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Hof",
+					"text": "Prinz und Marinelli",
+					"detail": "Der Prinz gibt sich empfindsam, stützt sich aber praktisch auf Marinellis Intrige.",
+					"blocks": [
+						{
+							"text": "Machtmittel ohne Kontrolle",
+							"label": "Prinz",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zynisches Standesdenken",
+							"label": "Marinelli",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Bündnis",
+					"text": "Emilia und Appiani",
+					"detail": "Die geplante Heirat verweigert höfisches Karrieredenken und sucht Rückzug ins Private.",
+					"blocks": [
+						{
+							"text": "„Mädchen ohne Vermögen und Rang“",
+							"label": "Standesbruch",
+							"tone": "subject"
+						},
+						{
+							"text": "Tugend statt Hofzeremoniell",
+							"label": "Wert",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Konflikt",
+					"text": "Zugriff auf Emilia",
+					"detail": "Das Begehren des Prinzen trifft direkt auf die bürgerliche Lebensplanung und sprengt das Bündnis.",
+					"blocks": [
+						{
+							"text": "Abwehr des höfischen Zugriffs",
+							"label": "Spannung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Aufklärerische Kritik an Despotie",
+							"label": "Kern",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Hauptkräfte des 1. Aufzugs",
+						"label": "Konstellation",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Lies „Emilia Galotti“ im Schuljahr als Ganzschrift und diskutiere im Kurs, warum das Ende im 5. Aufzug bis heute kontrovers beurteilt wird."
+	},
+	{
+		"id": "d11-sturm-und-drang-genie",
+		"stage": "lesen",
+		"title": "Sturm und Drang: Genie, Gefühl und Aufbegehren",
+		"skill": "Untersuche das Freiheits-, Natur- und Schöpferpathos des Sturm und Drang an Goethes Lyrik im Gegensatz zur Regelpoetik.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Zwischen etwa 1765 und 1785 meldet sich eine junge Autorengeneration zu Wort, die der vernunftbetonten Aufklärung nicht ihre Ziele, wohl aber ihre Kühle vorwirft: der Sturm und Drang. Statt strenger Regelpoetik, starrem Versmaß und höfischer Anpassung setzt er auf unmittelbares Gefühl, Leidenschaft, Erleben einer beseelten Natur und den Geniegedanken: Der Künstler schafft aus eigener innerer Kraft, nicht nach erlernten Lehrbuchregeln.",
+			"Beispiel aus Johann Wolfgang von Goethes „Prometheus“ (späte Fassung): Das lyrische Ich verweigert Zeus den Gehorsam („Ich dich ehren? Wofür?“), beruft sich nicht auf göttliche Hilfe, sondern auf „die allmächtige Zeit / Und das ewige Schicksal“, und beansprucht am Schluss Schöpferkraft für sich selbst: „Hier sitz’ ich, forme Menschen / Nach meinem Bilde“. In „Willkommen und Abschied“ (1775) bricht die Leidenschaft ähnlich stürmisch in Reime und Naturbilder ein („Mir schlug das Herz; geschwind zu Pferde!“)."
+		],
+		"material": "Johann Wolfgang von Goethe, Prometheus (späte Fassung, Verse 37 bis 57):\n„Ich dich ehren? Wofür?\nHast du die Schmerzen gelindert\nJe des Beladenen?\nHast du die Thränen gestillet\nJe des Geängsteten?\nHat nicht mich zum Manne geschmiedet\nDie allmächtige Zeit\nUnd das ewige Schicksal,\nMeine Herrn und deine?\nWähntest du etwa,\nIch sollte das Leben hassen,\nIn Wüsten fliehen,\nWeil nicht alle\nBlüthenträume reiften?\nHier sitz’ ich, forme Menschen\nNach meinem Bilde,\nEin Geschlecht, das mir gleich sey,\nZu leiden, zu weinen,\nZu genießen und zu freuen sich,\nUnd dein nicht zu achten,\nWie ich!“",
+		"materialLabel": "Hymnenauszug · Wikisource",
+		"sourceIds": [
+			"goethe-prometheus",
+			"goethe-willkommen",
+			"lehrplan"
+		],
+		"takeaway": "Der Sturm und Drang ersetzt Regelzwang durch Gefühl, Originalgenie, subjektives Naturerleben und rebellische Selbstbehauptung gegen Autoritäten.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Götter und Fürsten demütig um Erlaubnis bitten, bevor man dichtet",
+			"explanation": "Im Sturm und Drang beansprucht das selbstbewusste Subjekt („Originalgenie“) schöpferische Eigenständigkeit und lehnt blinde Autoritätsgläubigkeit ab."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Selbstbild formuliert die Schlussstrophe von Goethes „Prometheus“?",
+				"options": [
+					"Das autonome Schöpfer-Ich, das eigenständig „Menschen nach meinem Bilde“ formt — zu Leid wie zu Freude — unabhängig von Zeus.",
+					"Ein reuiges Kind, das zu den Göttern zurückkehren möchte.",
+					"Ein höfischer Gelehrter, der antike Regelbücher abschreibt."
+				],
+				"answer": "Das autonome Schöpfer-Ich, das eigenständig „Menschen nach meinem Bilde“ formt — zu Leid wie zu Freude — unabhängig von Zeus.",
+				"feedback": "Die Schlussverse bündeln das Genie- und Freiheitsideal des Sturm und Drang: volle Bejahung des irdischen Lebens ohne göttliche Vormundschaft."
+			},
+			{
+				"prompt": "Wie wirkt die formale Gestalt der freien Rhythmen in diesem Gedicht?",
+				"options": [
+					"Unregelmäßige Zeilenlängen und der Verzicht auf Reim spiegeln das unbändige, regelfreie Aufbegehren des Sprechers.",
+					"Sie folgen streng dem barocken Alexandriner mit sechshebigem Gleichmaß.",
+					"Sie machen den Text zu einer neutralen Gebrauchsanleitung."
+				],
+				"answer": "Unregelmäßige Zeilenlängen und der Verzicht auf Reim spiegeln das unbändige, regelfreie Aufbegehren des Sprechers.",
+				"feedback": "Form und Inhalt verschmelzen: Wer die Autorität des Himmels abweist, zerschlägt zugleich das starre Schema von Reim und festem Takt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche im Auszug aus „Prometheus“ die Haltung gegenüber der Autorität Zeus (Verse 37 bis 45) und die Haltung zum Leben trotz Enttäuschungen (Verse 46 bis 57).",
+				"model": "Mit den schneidenden Fragen „Ich dich ehren? Wofür?“ weist Prometheus Zeus ab, weil der Gott weder Leid gelindert noch geholfen habe; statt göttlicher Gnade hätten nur „Zeit“ und „Schicksal“ ihn geformt. Zugleich verfällt er nach unerfüllten „Blüthenträumen“ nicht in Verzweiflung oder Weltflucht („In Wüsten fliehen“), sondern bejaht das ganze menschliche Dasein mit „leiden“, „weinen“, „genießen“ und „freuen“ in voller Unabhängigkeit.",
+				"criteria": [
+					"Ablehnung göttlicher Autorität am Text belegt",
+					"Lebensbejahung trotz „Blüthenträume“ gedeutet",
+					"Schlusszeilen als Selbstermächtigung erfasst"
+				]
+			},
+			"2": {
+				"prompt": "Grenze den Sturm und Drang sowohl vom Barock (etwa Gryphius' „Abend“) als auch von einer rein verstandesmäßigen Regelpoetik der frühen Aufklärung ab. Nutze dabei mindestens zwei Textmerkmale aus „Prometheus“.",
+				"model": "Anders als im Barock, wo Gryphius aus der irdischen Vergänglichkeit Trost und Rettung allein bei Gott sucht („So reiß mich … zu dir“), verweigert Goethes Prometheus jedes Gebet und verweist den Menschen selbstbewusst auf die eigene schöpferische Erde („Und dein nicht zu achten, wie ich!“). Gegenüber der frühen Regelpoetik der Aufklärung bricht der Text bewusst mit Gleichmaß und Endreim: Die freien Rhythmen mit harten Umbrüchen („Hast du die Schmerzen gelindert / Je des Beladenen?“) stellen unmittelbare Empfindung über vorgegebene Normen.",
+				"criteria": [
+					"Unterschied zum Jenseitsbezug des Barock benannt",
+					"Bruch mit aufklärerischer Regelpoetik erklärt",
+					"Form- und Sprachbelege aus „Prometheus“ genutzt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Merkmale des Sturm und Drang in Prometheus",
+			"steps": [
+				{
+					"label": "Rebellion",
+					"text": "Absage an Autorität",
+					"detail": "Mit rhetorischen Fragen stellt sich das Individuum gegen unverdiente Ehrfurcht.",
+					"blocks": [
+						{
+							"text": "„Ich dich ehren? Wofür?“",
+							"label": "Protest",
+							"tone": "predicate"
+						},
+						{
+							"text": "Selbstverantwortung statt Gehorsam",
+							"label": "Haltung",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Genie",
+					"text": "Schöpferkraft aus sich selbst",
+					"detail": "Der Künstler oder Tatmensch bildet eine eigene Welt statt Regeln nachzuahmen.",
+					"blocks": [
+						{
+							"text": "„Hier sitz’ ich, forme Menschen“",
+							"label": "Selbstbild",
+							"tone": "subject"
+						},
+						{
+							"text": "Leid und Freude bejaht",
+							"label": "Ganzheit",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Formbruch",
+					"text": "Freie Rhythmen statt Taktzwang",
+					"detail": "Wechselnde Verslängen und fehlender Reim lassen das Pathos ungebremst wirken.",
+					"blocks": [
+						{
+							"text": "Kein Reim, kein festes Versmaß",
+							"label": "Versbau",
+							"tone": "predicate"
+						},
+						{
+							"text": "Ausdruck folgt innerem Gefühl",
+							"label": "Poetik",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Strenges Regelideal vor 1765",
+						"label": "Gegenpol",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-epochen-konstrukt-kanon",
+		"stage": "lesen",
+		"title": "Epochen als Konstrukt und Literaturkanon hinterfragen",
+		"skill": "Diskutiere am Beispiel von Barock, Aufklärung und Sturm und Drang, warum Epochengrenzen Konstrukte sind, und reflektiere Kanonisierung.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"In der Schule erscheinen Epochen oft wie sauber getrennte Schubladen: erst Barock, dann Aufklärung, danach Sturm und Drang. In Wahrheit sind Epocheneinteilungen nachträgliche Ordnungskonstrukte der Literaturwissenschaft. Sie helfen bei der ersten Orientierung, verdecken aber Überlappungen und Widersprüche: Während Goethes Sturm-und-Drang-Briefroman „Die Leiden des jungen Werther“ schon 1774 erscheint, veröffentlicht Lessing 1779 noch sein aufklärerisches Ideendrama „Nathan der Weise“, und Schiller schreibt 1784 „Kabale und Liebe“ — Aufklärung und Sturm und Drang laufen also jahrelang nebeneinander her.",
+			"Ähnliches gilt für den literarischen Kanon, also die Auswahl jener Werke, die als „bedeutend“ überliefert und gelesen werden. Kanonisierung entsteht nicht von selbst: Verlage, Theater, Kritiken und Lehrpläne treffen Entscheidungen — lange Zeit fast ausschließlich zugunsten männlicher, deutschsprachiger oder europäischer Autoren, während etwa Autorinnen des 17. und 18. Jahrhunderts (wie Sibylla Schwarz oder Sophie von La Roche) oft übersehen wurden. Wer das erkennt, liest Epochenbegriffe als nützliche Werkzeuge statt als starre Gesetze."
+		],
+		"material": "Erscheinungsjahre im 18. Jahrhundert im Überblick:\n– 1772: Lessing, Emilia Galotti (Aufklärung / bürgerliches Trauerspiel)\n– 1774: Goethe, Die Leiden des jungen Werther (Sturm und Drang)\n– 1775: Goethe, Willkommen und Abschied (Erstdruck; Sturm und Drang)\n– 1779: Lessing, Nathan der Weise (Spätaufklärung)\n– 1784: Kant, Was ist Aufklärung? (philosophische Programmschrift) & Schiller, Kabale und Liebe (später Sturm und Drang)",
+		"materialLabel": "Werkdaten im Vergleich",
+		"sourceIds": [
+			"lessing-emilia",
+			"goethe-werther",
+			"schiller-kabale",
+			"lehrplan"
+		],
+		"takeaway": "Epochen sind nachträgliche Ordnungsmodelle mit fließenden Übergängen und Gleichzeitigkeiten; auch jeder Literaturkanon beruht auf historischen Auswahlentscheidungen.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Am 1. Januar 1770 schrieben alle Autorinnen und Autoren in Deutschland plötzlich nur noch Sturm und Drang",
+			"explanation": "Epochen lösen einander nicht an Stichtagen ab; etwa erscheinen Hauptwerke der Spätaufklärung und des Sturm und Drang in denselben Jahrzehnten."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Befund aus den Werkdaten beweist den konstrukthaften Charakter von Epochengrenzen?",
+				"options": [
+					"Im selben Jahr 1784 erscheinen sowohl Kants Aufklärungs-Essay als auch Schillers Sturm-und-Drang-Drama „Kabale und Liebe“.",
+					"Alle Dramen des 18. Jahrhunderts wurden im selben Jahr uraufgeführt.",
+					"Goethe hat vor 1780 überhaupt keine Gedichte geschrieben."
+				],
+				"answer": "Im selben Jahr 1784 erscheinen sowohl Kants Aufklärungs-Essay als auch Schillers Sturm-und-Drang-Drama „Kabale und Liebe“.",
+				"feedback": "Die Gleichzeitigkeit zeigt, dass Strömungen parallel wirken und oft in einzelnen Werken Mischformen bilden — „Emilia Galotti“ trägt bereits Züge der Empfindsamkeit, „Kabale und Liebe“ greift aufklärerische Gesellschaftskritik auf."
+			},
+			{
+				"prompt": "Welche Frage gehört zu einer kritischen Auseinandersetzung mit dem Literaturkanon?",
+				"options": [
+					"Nach welchen Kriterien (ästhetischer Rang, Schulkultur, Geschlecht oder Sichtbarkeit) wurden Texte überliefert und wer blieb ausgeschlossen?",
+					"Welcher Schriftsteller besaß die schönste Handschrift auf dem Papier?",
+					"Wie teuer ist heute eine gebundene Taschenbuchausgabe?"
+				],
+				"answer": "Nach welchen Kriterien (ästhetischer Rang, Schulkultur, Geschlecht oder Sichtbarkeit) wurden Texte überliefert und wer blieb ausgeschlossen?",
+				"feedback": "Kanonkritik fragt nach Maßstäben, Machtverhältnissen bei der Auswahl und nach vergessenen Stimmen neben den bekannten Klassikern."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Begründe anhand der Jahreszahlen von 1772 bis 1784 in vier Sätzen, warum eine reine Nacheinander-Darstellung („erst Aufklärung, dann Sturm und Drang“) der Literaturgeschichte widerspricht.",
+				"model": "Eine strenge Abfolge passt nicht zu den Werkdaten, weil Lessings aufklärerisches Drama „Nathan der Weise“ 1779 erst fünf Jahre nach Goethes „Werther“ (1774) erscheint. Noch deutlicher zeigt das Jahr 1784 diese Gleichzeitigkeit: Kant veröffentlicht seinen grundlegenden Essay zur Aufklärung, während Schiller mit „Kabale und Liebe“ ein Hauptwerk des Sturm und Drang vorlegt. Außerdem trägt schon Lessings „Emilia Galotti“ (1772) emotionale Züge, die auf den Sturm und Drang vorausweisen. Epochen sind daher Ordnungsbegriffe für Schwerpunkte, keine getrennten Zeitkammern.",
+				"criteria": [
+					"Gleichzeitigkeit an zwei konkreten Jahren belegt",
+					"Mischform oder Übergang benannt",
+					"Epochenbegriff als Orientierungsmodell gedeutet"
+				]
+			},
+			"2": {
+				"prompt": "Nimm Stellung zur Frage nach der Kanonisierung von Literatur: Sollte der Deutschunterricht einen festen Kanon (wie Gryphius, Lessing, Goethe, Schiller) bewahren oder stärker öffnen? Entwickle ein abwägendes Urteil.",
+				"model": "Ein gemeinsamer Kernkanon schafft ein wichtiges kulturelles Bezugssystem: Wer Gryphius oder Lessing kennt, versteht unzählige Anspielungen in späteren Texten, Debatten und Filmen. Gleichzeitig darf ein Kanon nicht als unantastbar gelten, weil er oft die Perspektiven einer schmalen sozialen Gruppe festschreibt und etwa Autorinnen wie Sophie von La Roche oder interkulturelle Texte lange an den Rand drängte. Sinnvoll ist daher ein beweglicher Kanon, der bewährte Referenztexte behält, ihren historischen Blickwinkel aber offen mit neu erschlossenen Stimmen kontrastiert.",
+				"criteria": [
+					"Argument für einen Kernkanon benannt",
+					"Ausschlussmechanismen kritisch reflektiert",
+					"Begründeten Vermittlungsvorschlag formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Gleichzeitigkeit von Aufklärung und Sturm und Drang",
+			"timeline": {
+				"points": [
+					"1772 Emilia Galotti",
+					"1774 Werther",
+					"1779 Nathan",
+					"1784 Kant & Schiller"
+				],
+				"active": [
+					1,
+					2,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Überlappung",
+					"text": "1774 folgt auf 1772 — mitten in der Aufklärung",
+					"detail": "Nur zwei Jahre nach „Emilia Galotti“ löst der „Werther“ das Sturm-und-Drang-Fieber aus.",
+					"blocks": [
+						{
+							"text": "1772 Aufklärungsdrama · 1774 Briefroman",
+							"label": "Nebeneinander",
+							"tone": "subject"
+						},
+						{
+							"text": "Kein harter Epochenschnitt",
+							"label": "Folge",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Fortwirken",
+					"text": "1779 erscheint „Nathan der Weise“",
+					"detail": "Trotz Sturm und Drang formuliert Lessing 1779 ein Hauptwerk der Spätaufklärung.",
+					"blocks": [
+						{
+							"text": "Aufklärung endet nicht 1770",
+							"label": "Befund",
+							"tone": "predicate"
+						},
+						{
+							"text": "Epochen überlappen sich über Jahre",
+							"label": "Konsequenz",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gleichzeitigkeit",
+					"text": "1784: Kant und Kabale und Liebe",
+					"detail": "Aufklärungsprogrammatik und Gesellschaftsdrama des Sturm und Drang erscheinen im selben Jahr.",
+					"blocks": [
+						{
+							"text": "Vernunftessay & Leidenschaftsdrama",
+							"label": "1784",
+							"tone": "subject"
+						},
+						{
+							"text": "Epochenbegriffe sind Konstrukte",
+							"label": "Einsicht",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Starres Nacheinander im Schaubild",
+						"label": "Fehlvorstellung",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-epik-werther",
+		"stage": "lesen",
+		"title": "Epik: Erzählte Welt, Raum und subjektiver Blick im Werther",
+		"skill": "Untersuche Handlung, erzählte Welt, Figuren- und Raumkonzeption sowie subjektive Darstellungsweise in epischen Texten am Beispiel von Goethes „Werther“.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Bei epischen Texten — vom Roman über die Erzählung bis zum Briefroman — prüfst du, wie Handlung, Figuren, Raum und Erzählweise zusammenspielen. Besonders die Perspektive entscheidet darüber, was wir über die erzählte Welt erfahren: Im Briefroman gibt es keinen allwissenden Erzähler, der ausgleicht oder korrigiert; wir blicken durch einen extrem subjektiven Ich-Filter auf das Geschehen.",
+			"Beispiel aus Goethes „Die Leiden des jungen Werther“ (1774, Brief vom 10. Mai): Werther schildert kein nüchternes Landschaftsbild, sondern seinen inneren Ausnahmezustand. Das „liebe Tal“, die „hohe Sonne“, das „innere Heiligtum“ des Waldes und die „tausend mannigfaltige Gräschen“ formen eine Natur, die zum Spiegel seiner eigenen Seele wird. Gleichzeitig warnt der Satz „daß meine Kunst darunter leidet“ schon leise vor einem Übermaß an Empfindung, das ihm später jeden Halt raubt."
+		],
+		"material": "Johann Wolfgang von Goethe, Die Leiden des jungen Werther (1774), Erstes Buch, Brief vom 10. Mai:\n„Eine wunderbare Heiterkeit hat meine ganze Seele eingenommen, gleich den süßen Frühlingsmorgen, die ich mit ganzem Herzen genieße. Ich bin allein und freue mich meines Lebens in dieser Gegend, die für solche Seelen geschaffen ist wie die meine. Ich bin so glücklich, mein Bester, so ganz in dem Gefühle von ruhigem Dasein versunken, daß meine Kunst darunter leidet. Ich könnte jetzt nicht zeichnen, nicht einen Strich, und bin nie ein größerer Maler gewesen als in diesen Augenblicken. Wenn das liebe Tal um mich dampft, und die hohe Sonne an der Oberfläche der undurchdringlichen Finsternis meines Waldes ruht, und nur einzelne Strahlen sich in das innere Heiligtum stehlen, ich dann im hohen Grase am fallenden Bache liege, und näher an der Erde tausend mannigfaltige Gräschen mir merkwürdig werden; wenn ich das Wimmeln der kleinen Welt zwischen Halmen, die unzähligen, unergründlichen Gestalten der Würmchen, der Mückchen näher an meinem Herzen fühle, und fühle die Gegenwart des Allmächtigen…“",
+		"materialLabel": "Briefroman · Projekt Gutenberg",
+		"sourceIds": [
+			"goethe-werther",
+			"lehrplan"
+		],
+		"takeaway": "Untersuche bei epischen Texten, wie Erzählperspektive, Figurenzeichnung und Raumgestaltung ein bestimmtes Bild der Welt hervorbringen.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Den Ich-Erzähler eines Briefromans automatisch als objektiven Berichterstatter betrachten",
+			"explanation": "Im Briefroman filtert das schreibende Ich alle Eindrücke durch die eigene Stimmung; gerade diese Subjektivität prägt Raum, Handlung und Figuren."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion hat die Raumkonzeption („liebe Tal“, „inneres Heiligtum“, „tausend mannigfaltige Gräschen“) im Brief vom 10. Mai?",
+				"options": [
+					"Die Natur wird zum religiös überhöhten Stimmungsraum („Heiligtum“, „Allmächtigen“), der Werthers subjektives Glücksgefühl spiegelt.",
+					"Sie liefert nur eine nüchterne geografische Vermessung für eine Wanderkarte.",
+					"Sie beweist, dass Werther die Natur eigentlich verabscheut."
+				],
+				"answer": "Die Natur wird zum religiös überhöhten Stimmungsraum („Heiligtum“, „Allmächtigen“), der Werthers subjektives Glücksgefühl spiegelt.",
+				"feedback": "Der Blick wandert von der Höhe des Tals bis zu den kleinsten Grashalmen und lädt den Außenraum als inneren Erlebnisraum auf."
+			},
+			{
+				"prompt": "Worin zeigt sich das Paradoxon der Darstellungsweise in Werthers Bemerkung zur Kunst?",
+				"options": [
+					"Er kann „nicht einen Strich“ zeichnen und fühlt sich doch „nie ein größerer Maler“ — das überwältigende Gefühl sprengt jede geregelte Gestaltung.",
+					"Er will seine Zeichnungen teurer verkaufen und wechselt deshalb zu Ölfarben.",
+					"Er hat überhaupt keine Augen für Licht und Formen."
+				],
+				"answer": "Er kann „nicht einen Strich“ zeichnen und fühlt sich doch „nie ein größerer Maler“ — das überwältigende Gefühl sprengt jede geregelte Gestaltung.",
+				"feedback": "Dieses Paradoxon kennzeichnet die Genieästhetik des Sturm und Drang und deutet zugleich auf Werthers spätere Handlungsunfähigkeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere die Darstellungsweise des Briefauszugs im Hinblick auf Erzählhaltung (Anrede, Satzbau, „Wenn …“-Gefüge) und Raumgestaltung.",
+				"model": "Der Brief richtet sich vertraut an einen abwesenden Freund („mein Bester“) und hält eine unmittelbare Innenperspektive fest. In der Raumgestaltung lenkt Werther den Blick vom weiten Tal und dem dichten Wald nach unten ins Gras bis zu kleinsten Insekten — alles erscheint ihm wie ein „inneres Heiligtum“. Sprachlich spiegelt eine lange „Wenn …“-Satzperiode (Hypotaxe) das Sich-Verlieren im Naturerleben, weil der Gedanke immer weiter anschwillt, bis er in der „Gegenwart des Allmächtigen“ mündet.",
+				"criteria": [
+					"Subjektive Ich-Perspektive des Briefs beschrieben",
+					"Raumbewegung (Weite bis Detail) belegt",
+					"Satzbau mit innerer Stimmung verknüpft"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche die Raum- und Figurenkonzeption im Brief vom 10. Mai mit einer modernen Ich-Erzählung oder einem Social-Media-Tagebuch: Welche Gefahren bringt eine ungefilterte Subjektivität ohne Gegenstimme mit sich?",
+				"model": "Wie ein kuratierter Online-Tagebuch-Feed präsentiert Werthers Brief nur eine einzige Perspektive ohne Korrektiv durch andere Figuren. Werthers Gegend ist „für solche Seelen geschaffen ist wie die meine“ — damit vereinnahmt er die Außenwelt ganz für sein Gefühl. Genau darin liegt die Gefährdung des Romanhelden: Solange die Umgebung zu seiner Begeisterung passt, wirkt die Überhöhung beglückend; sobald Enttäuschung oder Zurückweisung einsetzt, schlägt derselbe subjektive Blick ohne Korrektur in Ausweglosigkeit um.",
+				"criteria": [
+					"Fehlen einer Gegeninstanz präzise erklärt",
+					"Vereinnahmung des Raums („wie die meine“) gedeutet",
+					"Gefährdung für späteres Handeln nachvollzogen"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Blickbewegung im Brief vom 10. Mai",
+			"timeline": {
+				"points": [
+					"1. Tal und Sonne",
+					"2. Wald-Heiligtum",
+					"3. Kleine Welt im Gras"
+				],
+				"active": [
+					0,
+					1,
+					2
+				]
+			},
+			"steps": [
+				{
+					"label": "Weite",
+					"text": "Tal, Frühling und hohe Sonne",
+					"detail": "Der Eingang entwirft eine lichte, weitläufige Gegend als Glücksraum des einsamen Ichs.",
+					"blocks": [
+						{
+							"text": "„Heiterkeit … ganze Seele“",
+							"label": "Gefühl",
+							"tone": "subject"
+						},
+						{
+							"text": "Tal und Licht als Rahmen",
+							"label": "Raum",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Tiefe",
+					"text": "Innere Heiligkeit des Waldes",
+					"detail": "Einzelne Sonnenstrahlen verwandeln den Wald in einen sakralen Schutzraum.",
+					"blocks": [
+						{
+							"text": "„undurchdringliche Finsternis“",
+							"label": "Kontrast",
+							"tone": "predicate"
+						},
+						{
+							"text": "„inneres Heiligtum“",
+							"label": "Deutung",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Nahblick",
+					"text": "Gräschen, Würmchen, Überwältigung",
+					"detail": "Im Detail fühlt das Ich Nähe zum „Allmächtigen“, kann aber nicht mehr zeichnen.",
+					"blocks": [
+						{
+							"text": "„näher an meinem Herzen“",
+							"label": "Subjektivität",
+							"tone": "subject"
+						},
+						{
+							"text": "Kunst schwindet im Übermaß",
+							"label": "Spannung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Subjektiver Briefeingang",
+						"label": "Perspektive",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Wenn ihr in Klasse 11 „Die Leiden des jungen Werther“ als Ganzschrift lest, verfolge denselben Natur-Raum bis zum Brief vom 18. August, wo das Glück in Vernichtung umschlägt."
+	},
+	{
+		"id": "d11-drama-buehne-raum-zeit",
+		"stage": "lesen",
+		"title": "Drama: Sprechsituation, Raum und Zeit auf der Bühne",
+		"skill": "Untersuche dramatische Texte gezielt auf ihre Bühnenrealisierung hin — insbesondere Sprechsituation, Nebentext sowie Strukturierung von Raum und Zeit.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Ein Drama entsteht nicht als Lesetext fürs stille Zimmer, sondern für eine Bühne mit Körpern, Stimmen, Kulissen und Publikum. Darum gehören Haupttext (Dialoge und Monologe) und Nebentext (Personenverzeichnis, Bühnenbild, Zeitangaben und Regieanweisungen) untrennbar zusammen. Besonders aufmerksam prüfst du die Sprechsituation: Wer redet eigentlich mit wem — spricht eine Figur offen, verstellt sie sich, oder richtet sie halblaute Bemerkungen gegen den Willen des Gesprächspartners?",
+			"Beispiel aus Schillers „Kabale und Liebe“ (1. Akt, 1. Szene): Schon der erste Satz des Nebentexts markiert bürgerliche Enge und Alltag: „Zimmer beim Musikus. MILLER steht eben vom Sessel auf und stellt seine Violoncell auf die Seite. An einem Tisch sitzt FRAU MILLERIN noch im Nachtgewand und trinkt ihren Kaffee.“ Zeitlich spielt die Szene am frühen Morgen (bevor Tochter Luise aus der Messe zurückkehrt); räumlich grenzt sich das einfache Musikantenzimmer schroff von den späteren Prunksälen des Präsidenten ab — der Raum selbst erzählt bereits den Standeskonflikt."
+		],
+		"material": "Friedrich Schiller, Kabale und Liebe (1784), 1. Akt, 1. Szene:\n„Zimmer beim Musikus.\nMILLER steht eben vom Sessel auf und stellt seine Violoncell auf die Seite. An einem Tisch sitzt FRAU MILLERIN noch im Nachtgewand und trinkt ihren Kaffee.\nMILLER (schnell auf- und abgehend): Einmal für alle Mal. Der Handel wird ernsthaft. Meine Tochter kommt mit dem Baron ins Geschrei. Mein Haus wird verrufen. Der Präsident bekommt Wind, und – kurz und gut, ich biete dem Junker aus.\nFRAU: Du hast ihn nicht in dein Haus geschwatzt – hast ihm deine Tochter nicht nachgeworfen.\nMILLER: Hab ihn nicht in mein Haus geschwatzt – hab ihm’s Mädel nicht nachgeworfen; wer nimmt Notiz davon? – Ich war Herr im Haus.“",
+		"materialLabel": "Exposition · Wikisource",
+		"sourceIds": [
+			"schiller-kabale",
+			"lehrplan"
+		],
+		"takeaway": "Lies dramatische Texte immer mit Blick auf ihre Bühnenwirkung: Analysiere Nebentext, Raumgestaltung, Zeitstruktur und die konkrete Sprechsituation zwischen den Figuren.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Kursiv gedruckte Bühnenanweisungen beim Lesen auslassen, weil nur die Dialoge wichtig sind",
+			"explanation": "Gerade der Nebentext steuert Bewegung, Tempo, Requisiten und Raumwirkung — auf der Bühne ist das für die Zuschauer oft genauso sprechend wie der Dialog."
+		},
+		"cases": [
+			{
+				"prompt": "Was leisten die Requisiten und Haltungen im Nebentext („Violoncell“, „Nachtgewand“, „Kaffee“, „schnell auf- und abgehend“) für die Bühnenrealisierung?",
+				"options": [
+					"Sie zeigen auf einen Blick bürgerliche Berufswelt, häusliche Unbefangenheit der Mutter und nervöse Alarmbereitschaft des Vaters.",
+					"Sie beweisen, dass Familie Miller zu den reichsten Adligen des Landes gehört.",
+					"Sie verlagern die Handlung auf einen öffentlichen Marktplatz am späten Abend."
+				],
+				"answer": "Sie zeigen auf einen Blick bürgerliche Berufswelt, häusliche Unbefangenheit der Mutter und nervöse Alarmbereitschaft des Vaters.",
+				"feedback": "Auf der Bühne wird der Kontrast zwischen der gelassen sitzenden Mutter („Kaffee“) und dem unruhig laufenden Musiker sofort sichtbar."
+			},
+			{
+				"prompt": "Wie wirkt die Zeitstruktur direkt am Szenenbeginn („Einmal für alle Mal“, bevor Luise oder Wurm auftreten)?",
+				"options": [
+					"Sie zeigt Zeitdruck und Bedrängung: Die Beziehung droht bereits stadtkundig zu werden, noch bevor der Konflikt eskaliert.",
+					"Es vergehen zwischen dem ersten und zweiten Satz genau zehn Jahre.",
+					"Die Szene spielt als Traumrückblick nach dem Tod aller Figuren."
+				],
+				"answer": "Sie zeigt Zeitdruck und Bedrängung: Die Beziehung droht bereits stadtkundig zu werden, noch bevor der Konflikt eskaliert.",
+				"feedback": "Die Exposition setzt mitten im schwelenden Konflikt am Morgen ein und erzeugt sofort Handlungsdruck."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere die Bühnenrealisierung dieses Dramenbeginns in drei Punkten: 1. Raum und Requisiten, 2. Bewegung und Sprechsituation zwischen Miller und Frau Miller, 3. Zeitliche Dringlichkeit.",
+				"model": "1. Raum und Requisiten: Das schlichte „Zimmer beim Musikus“ mit Violoncello und Kaffeetisch zeigt bürgerliche Enge und Arbeitsalltag. 2. Bewegung und Sprechsituation: Während Frau Miller sitzend beschwichtigt, läuft Miller „schnell auf und ab“, wiederholt ihre Einwände spöttisch-gereizt („Hab ihn nicht …“) und macht dadurch deutlich, dass beide aneinander vorbeireden. 3. Zeitliche Dringlichkeit: Der Morgenbeginn und das „Einmal für alle Mal“ markieren akute Gefahr vor dem Eingreifen des Präsidenten.",
+				"criteria": [
+					"Raum und Requisiten bühnenbezogen gedeutet",
+					"Bewegung mit Sprechsituation verbunden",
+					"Zeitstruktur der Szene erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf für eine zeitgenössische Inszenierung von „Kabale und Liebe“ eine Bühnenraum- und Zeitidee für diesen ersten Auftritt (Beleuchtung, Platzierung des Tischs und des Cellos, Tempovorgabe) und begründe sie aus dem Text.",
+				"model": "Auf einer weitgehend leeren Bühne rückt ein hell beleuchteter, kleiner Küchentisch eng in die Mitte, umrahmt von bedrückend hohen, dunklen Wänden, die den übermächtigen Hof schon im Hintergrund andeuten. Das Cello lehnt griffbereit an einem Stuhl als Symbol für Millers ehrliche bürgerliche Arbeit. Frau Miller bleibt ruhig am Tisch sitzen, während Miller im engen Kreis um diesen Tisch hetzt, sodass sich sein Satz „Ich war Herr im Haus“ sichtbar an der engen Grenze bricht.",
+				"criteria": [
+					"Konkrete Bühnenraum-Idee entwickelt",
+					"Licht und Bewegung aufeinander bezogen",
+					"Jede Entscheidung am Dramentext begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Bühnenkräfte in Kabale und Liebe (1. Akt, 1. Szene)",
+			"constellation": {
+				"figures": [
+					"Miller (unruhig)",
+					"Frau (am Tisch)",
+					"Hof/Präsident"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Streit im engen Raum"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Drohender Machtdruck"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Naiver Stolz auf Gunst"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Raum",
+					"text": "Enge Stube und Requisiten",
+					"detail": "Violoncello und Kaffeetisch ordnen die Figuren sozial und kontrastieren mit dem Hof.",
+					"blocks": [
+						{
+							"text": "Zimmer beim Musikus, Violoncello",
+							"label": "Bühnenbild",
+							"tone": "subject"
+						},
+						{
+							"text": "Schutzraum unter Druck",
+							"label": "Bedeutung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Sprechen",
+					"text": "Hektik gegen Beschwichtigung",
+					"detail": "Millers Auf- und Abgehen prallt auf das ruhige Kaffeeschlürfen seiner Frau.",
+					"blocks": [
+						{
+							"text": "Echo-Wiederholung im Ärger",
+							"label": "Dialog",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zwei gegensätzliche Gefahrenblicke",
+							"label": "Sprechsituation",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Zeit",
+					"text": "Morgen unter akutem Druck",
+					"detail": "Noch vor Luises Rückkehr droht der Zugriff des Präsidenten — die Uhr tickt ab Satz eins.",
+					"blocks": [
+						{
+							"text": "„Der Präsident bekommt Wind“",
+							"label": "Zeitdruck",
+							"tone": "predicate"
+						},
+						{
+							"text": "Rasche Eskalation vorbereitet",
+							"label": "Dramaturgie",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Eröffnungsbild der 1. Szene",
+						"label": "Bühne",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-lyrik-form-bildlichkeit",
+		"stage": "lesen",
+		"title": "Lyrik: Zusammenwirken von Form, Vers und Bildlichkeit",
+		"skill": "Untersuche in lyrischen Texten, wie Gedicht- und Versformen, Metrum, Kadenz und sprachliche Bilder die Bedeutung gemeinsam prägen.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Eine gelungene Gedichtanalyse trennt Inhalt und Form niemals wie zwei fremde Listen. Du fragst nicht bloß: „Welche Metapher steht da und welches Reimschema gilt?“, sondern: „Warum drückt genau diese Versform, dieses Bildfeld und dieser Rhythmus die Erfahrung des Gedichts aus?“",
+			"Beispiel im Vergleich zweier Gedichte aus dem 17. und 18. Jahrhundert: In Andreas Gryphius' Alexandriner-Sonett „Abend“ (1650) gliedern sechs Hebungen mit Mittelzäsur, männlicher und weiblicher Kadenz sowie umfassendem Reim (abba) den Ablauf vom Vergehen des Tages bis zum Gebet. Dagegen treiben in Goethes „Willkommen und Abschied“ (1775) vierhebige Jamben mit Kreuzreim voran; Naturbilder wie die Eiche als „aufgethürmter Riese“ und die Nacht mit „hundert schwarzen Augen“ personifizieren die Landschaft zu einer geheimnisvollen, leidenschaftlichen Gegenwelt."
+		],
+		"material": "Johann Wolfgang von Goethe, Willkommen und Abschied (1775), Strophe 1:\n„Mir schlug das Herz; geschwind zu Pferde,\nUnd fort, wild, wie ein Held zur Schlacht!\nDer Abend wiegte schon die Erde,\nUnd an den Bergen hieng die Nacht;\nSchon stund im Nebelkleid die Eiche,\nEin aufgethürmter Riese, da,\nWo Finsterniß aus dem Gesträuche\nMit hundert schwarzen Augen sah.“",
+		"materialLabel": "Strophe des Sturm und Drang · Wikisource",
+		"sourceIds": [
+			"goethe-willkommen",
+			"gryphius-abend",
+			"lehrplan"
+		],
+		"takeaway": "Deute Gedichtform, Metrum, Reim, Bildlichkeit und Syntax immer in ihrem Zusammenwirken für Aussage und Stimmung.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Versmaß und Stilmittel am Schluss des Aufsatzes bloß unkommentiert aufzählen",
+			"explanation": "Erst die Verbindung aus Formbefund (z. B. dynamischer Jambus, Enjambement, Personifikation) und inhaltlicher Deutung erschließt ein Gedicht."
+		},
+		"cases": [
+			{
+				"prompt": "Wie wirkt das Zusammenspiel von Rhythmus und Versumstellung im ersten Vers „Mir schlug das Herz; geschwind zu Pferde,“?",
+				"options": [
+					"Der Auftakt vor dem Semikolon und der abgebrochene Ausruf „geschwind zu Pferde“ erzeugen sofortige Atemlosigkeit und Drang.",
+					"Die Langsamkeit zeigt, dass das Ich am liebsten zu Hause geblieben wäre.",
+					"Es handelt sich um ein reimlosen Hexameter nach antikem Vorbild."
+				],
+				"answer": "Der Auftakt vor dem Semikolon und der abgebrochene Ausruf „geschwind zu Pferde“ erzeugen sofortige Atemlosigkeit und Drang.",
+				"feedback": "Der vierhebige Jambus nimmt Fahrt auf; Ellipse und Ausrufezeichen setzen körperliche Aufregung unmittelbar in Bewegung um."
+			},
+			{
+				"prompt": "Welche Funktion erfüllen die Personifikationen „Der Abend wiegte schon die Erde“ und „Finsterniß … mit hundert schwarzen Augen“?",
+				"options": [
+					"Sie beseelen die Natur zugleich als geborgenen wie unheimlichen Erlebnisraum, gegen den sich der Mut des Reiters bewährt.",
+					"Sie erklären nüchtern die Wettervorhersage der Jahreszeit.",
+					"Sie zeigen, dass die Figur vor Angst sofort umkehrt."
+				],
+				"answer": "Sie beseelen die Natur zugleich als geborgenen wie unheimlichen Erlebnisraum, gegen den sich der Mut des Reiters bewährt.",
+				"feedback": "Die wechselnden Bilder — erst mütterliches Wiegen, dann der drohende Riese und hundert Augen — steigern die emotionale Spannung vor der Begegnung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Untersuche die erste Strophe von „Willkommen und Abschied“ im Hinblick auf Reimschema, Metrum und zwei Bilder der Naturgestaltung und zeige, wie beide Ebenen zusammenwirken.",
+				"model": "Die Strophe besteht aus acht Versen im Kreuzreim (ababcdcd) mit regelmäßigem vierhebigem Jambus und wechselnd weiblicher und männlicher Kadenz. Dadurch entsteht ein drängender, vorwärtsstrebender Ritt-Rhythmus, der genau zum stürmischen Aufbruch passt. Inhaltlich schlägt die Bildlichkeit in zwei Schritte um: Während der „Abend“ die Erde noch sanft „wiegte“, verwandelt die Personifikation der Eiche als „aufgethürmter Riese“ und die Finsternis „mit hundert schwarzen Augen“ die Landschaft in einen bedrohlichen Raum. Form und Bildlichkeit zusammen machen die innere Erregung der Figur greifbar.",
+				"criteria": [
+					"Reim, Metrum und Kadenzen richtig bestimmt",
+					"Zwei Naturbilder präzise gedeutet",
+					"Zusammenwirken von Form und Inhalt erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche die Verwendung des Abend- und Nachtmotivs in dieser Strophe Goethes mit Andreas Gryphius' „Abend“ (1650) in Bezug auf Bildlichkeit und Gedichtform.",
+				"model": "Beide Gedichte beschreiben das Hereinbrechen der Nacht. Bei Gryphius steht das Motiv im strengen Alexandriner-Sonett: Der Wechsel von Tag zu Nacht verweist zeichenhaft auf die Vergänglichkeit des Lebens und führt über die Zäsur ins christliche Gebet. Goethe dagegen wählt eine dynamische Liedstrophe mit schnellerem vierhebigem Jambus: Die Nacht bedroht den Reiter durch unheimliche Riesen und hundert Augen, reizt dadurch aber gerade die subjektive Leidenschaft und den Tatendrang des Sturm-und-Drang-Ichs.",
+				"criteria": [
+					"Unterschied zwischen Sonett und Liedstrophe benannt",
+					"Funktion der Nachtbilder gegeneinandergestellt",
+					"Epochenbezug treffend hergestellt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Form und Bildlichkeit im Zusammenwirken",
+			"steps": [
+				{
+					"label": "Takt & Tempo",
+					"text": "Vierhebiger Jambus + Semikolon-Zäsur",
+					"detail": "Der kurze Auftakt „Mir schlug das Herz; geschwind zu Pferde“ startet mitten in der Bewegung.",
+					"blocks": [
+						{
+							"text": "Mir schlug das Herz",
+							"label": "Impuls",
+							"tone": "subject"
+						},
+						{
+							"text": "geschwind zu Pferde!",
+							"label": "Ausbruch",
+							"tone": "predicate"
+						},
+						{
+							"text": "4-hebiger Jambus",
+							"label": "Takt",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Beseelte Natur",
+					"text": "Vom Wiegen zum Riesen",
+					"detail": "Personifikationen wandeln die Abendlandschaft von Ruhe in geheimnisvolle Drohung.",
+					"blocks": [
+						{
+							"text": "Abend wiegte die Erde",
+							"label": "Ruhebild",
+							"tone": "subject"
+						},
+						{
+							"text": "Eiche als aufgethürmter Riese",
+							"label": "Steigerung",
+							"tone": "predicate"
+						},
+						{
+							"text": "100 schwarze Augen",
+							"label": "Spannung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Deutung",
+					"text": "Innerer Sturm spiegelt sich außen",
+					"detail": "Kreuzreim, wechselnde Kadenz und Schauerbild machen Leidenschaft erlebbar.",
+					"blocks": [
+						{
+							"text": "Kreuzreim ababcdcd",
+							"label": "Bau",
+							"tone": "detail"
+						},
+						{
+							"text": "Gefühl überwindet Schrecken",
+							"label": "Kern",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Acht Verse einer Abendstrophe",
+						"label": "Text",
+						"tone": "detail"
+					},
+					{
+						"text": "Form und Bild getrennt",
+						"label": "Vorher",
+						"tone": "subject"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-motivvergleich-zeiten",
+		"stage": "lesen",
+		"title": "Themen und Motive über Zeiten hinweg vergleichen",
+		"skill": "Untersuche und vergleiche die Gestaltung zentraler Themen und Motive wie Vergänglichkeit oder Selbstbestimmung in verschiedenen Zeiten.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Literarische Motive — wie die Abendstunde, der Sturm, das Vater-Kind-Verhältnis oder das Vergehen von Zeit — wandern durch Jahrhunderte und Kulturen, verändern aber jeweils ihre Bedeutung. Ein fruchtbarer Motivvergleich begnügt sich nicht mit dem Befund „In beiden Texten geht es um Zeit“, sondern fragt nach dem Wie und Warum: Welches Menschenbild, welche Ängste oder Hoffnungen stecken hinter der unterschiedlichen Gestaltung?",
+			"Beispiel am Motiv des Tagesendes und der flüchtigen Zeit: Im 17. Jahrhundert mahnt Andreas Gryphius („Abend“): „Gleich wie diß Licht verfiel / so wird in wenig Jahren / Ich / du / vnd was man hat / vnd was man siht / hinfahren“ — Vergänglichkeit wird zum Aufruf, die Seele auf die Ewigkeit zu richten. Ein zeitgenössischer Song- oder Gedichttext beschreibt den abendlichen Ablauf derselben Stunden vielleicht als Überforderung durch ständige Erreichbarkeit — aus religiöser Todesmahnung wird säkulare Suche nach Innehalten."
+		],
+		"material": "Text A — Andreas Gryphius, Abend (1650), Verse 6 bis 10:\n„Gleich wie diß Licht verfiel / so wird in wenig Jahren\nIch / du / vnd was man hat / vnd was man siht / hinfahren.\nDiß Leben kömmt mir vor als eine Renne-Bahn.\nLaß höchster Gott / mich doch nicht auff dem Laufplatz gleiten /\nLaß mich nicht Ach / nicht Pracht / nicht Lust / nicht Angst verleiten!“\n\nText B — Zeitgenössischer Vergleichstext (2026):\n„Um zweiundzwanzig Uhr schaltet das Display noch nicht ab.\nZwischen zwölf offenen Fenstern verliert der Tag sein Gewicht,\nund erst wenn der Akku bei drei Prozent blinkt,\nmerke ich, dass wieder ein Abend ohne Abend verging.“",
+		"materialLabel": "Zwei Texte zum Motiv der flüchtigen Zeit",
+		"sourceIds": [
+			"gryphius-abend",
+			"lehrplan"
+		],
+		"takeaway": "Vergleiche Motive über Zeiten hinweg nach dem gemeinsamen Grundproblem, der unterschiedlichen Bildlichkeit und der veränderten Deutungsantwort.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Gleichsetzen, dass jeder Text aus früheren Jahrhunderten dasselbe meint wie ein heutiger Post",
+			"explanation": "Ein genauer Motivvergleich arbeitet sowohl die wiederkehrende menschliche Erfahrung als auch den kulturellen und historischen Wandel der Antworten heraus."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Unterschied zeigt sich im Leitbild der vergänglichen Zeit zwischen Text A und Text B?",
+				"options": [
+					"Text A deutet das Leben religiös als „Renne-Bahn“ vor Gott; Text B zeigt Zeitverlust säkular im endlosen digitalen Strom ohne Feierabend.",
+					"Text A beschreibt ein Computerdisplay, Text B beschreibt einen mittelalterlichen Reiter.",
+					"Beide Texte rufen zum Verzicht auf alle Kunst auf."
+				],
+				"answer": "Text A deutet das Leben religiös als „Renne-Bahn“ vor Gott; Text B zeigt Zeitverlust säkular im endlosen digitalen Strom ohne Feierabend.",
+				"feedback": "Der Motivkern (der Abend zwingt zum Innehalten über verlorene Zeit) bleibt verwandt, aber das Weltbild wandelt sich von Jenseitsorientierung zu digitaler Gegenwartskritik."
+			},
+			{
+				"prompt": "Welche Struktur passt für einen schriftlichen Motivvergleich beider Texte?",
+				"options": [
+					"Nach Vergleichsaspekten gliedern (Bildfeld, Ich-Haltung, Schlussbewegung) statt beide Texte getrennt nacheinander nachzuerzählen",
+					"Zuerst drei Seiten Biografie zu Gryphius schreiben und Text B am Ende in einem Satz anfügen",
+					"Nur die unterschiedlichen Buchstaben von 1650 zählen"
+				],
+				"answer": "Nach Vergleichsaspekten gliedern (Bildfeld, Ich-Haltung, Schlussbewegung) statt beide Texte getrennt nacheinander nachzuerzählen",
+				"feedback": "Aspektorientiertes Vergleichen legt Gemeinsamkeiten und Unterschiede Schritt für Schritt nebeneinander."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche Text A und Text B anhand von zwei Aspekten (Zeitbild und Konsequenz für das sprechende Ich) in sechs bis acht Sätzen.",
+				"model": "Beide Texte greifen das Motiv der flüchtigen Abendzeit auf, gestalten es jedoch mit völlig unterschiedlichen Bildfeldern. Bei Gryphius verweist das Verlöschen des Lichts auf die gesamte Lebensspanne, die als „Renne-Bahn“ unaufhaltsam auf Tod und Ewigkeit zuläuft. In Text B dagegen vergeht die Zeit unbemerkt zwischen „zwölf offenen Fenstern“, bis ein blinkendes Akkusymbol den Verlust sichtbar macht. Entsprechend verschieden reagiert das Ich: Während Gryphius sich betend an Gott wendet, um in Pracht und Angst nicht zu „gleiten“, bleibt das gegenwärtige Ich allein mit dem Paradoxon eines „Abends ohne Abend“ zurück.",
+				"criteria": [
+					"Beide Texte im direkten Wechsel verglichen",
+					"Zeitbilder aus beiden Texten belegt",
+					"Unterschiedliche Konsequenz für das Ich erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf ein Vergleichsraster mit drei Aspekten für das Motiv „Aufbegehren gegen Autorität“ zwischen Goethes „Prometheus“ (18. Jh.) und einem selbst gewählten Gegenwarts- oder Weltliteraturtext (z. B. Jugendroman oder Songtext) und formuliere eine erste Vergleichsthese.",
+				"model": "Vergleichsthese: Während Goethes „Prometheus“ sein Aufbegehren gegen göttliche Vorsehung als schöpferische Selbstgründung im Natur- und Kunstmythos feiert, richtet sich moderner Protest meist konkret gegen soziale oder algorithmische Kontrolle im Alltag. Vergleichsaspekt 1: Art der Autorität (transzendenter Gott Zeus vs. institutionelle oder gesellschaftliche Normen). Vergleichsaspekt 2: Begründung des Widerstands (fehlende Hilfe für Leidende vs. Anspruch auf eigene Lebensentwürfe). Vergleichsaspekt 3: Sprachliche Form (freie Hymnenrhythmik vs. fragmentarische oder alltagsnahe Sprache).",
+				"criteria": [
+					"Präzise Vergleichsthese formuliert",
+					"Drei klar getrennte Vergleichsaspekte genannt",
+					"Historische Differenz zum Sturm und Drang gewahrt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Motivvergleich 1650 gegen 2026",
+			"steps": [
+				{
+					"label": "Gemeinsam",
+					"text": "Abend als Moment der Bilanz",
+					"detail": "In beiden Texten bricht der Tagesabschluss das gewohnte Treiben auf und fragt nach verlorener Zeit.",
+					"blocks": [
+						{
+							"text": "Tagesende weckt Besinnung",
+							"label": "Motivkern",
+							"tone": "subject"
+						},
+						{
+							"text": "Spannung zwischen Tempo und Halt",
+							"label": "Frage",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "1650",
+					"text": "Licht, Renne-Bahn, Gebet",
+					"detail": "Gryphius deutet irdische Zeit als kurzen Lauf vor der Ewigkeit und bittet Gott um Standhaftigkeit.",
+					"blocks": [
+						{
+							"text": "„Renne-Bahn“ und „ewig“",
+							"label": "Bildfeld",
+							"tone": "predicate"
+						},
+						{
+							"text": "Christliche Heilsordnung",
+							"label": "Deutung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "2026",
+					"text": "Display, Akku, säkulare Leere",
+					"detail": "Der zeitgenössische Text zeigt Entfremdung durch Dauerreiz ohne religiöse Antwort.",
+					"blocks": [
+						{
+							"text": "„zwölf offene Fenster“ / 3 Prozent Akku",
+							"label": "Bildfeld",
+							"tone": "predicate"
+						},
+						{
+							"text": "Offene Frage nach Entschleunigung",
+							"label": "Deutung",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Motiv: Vergehen der Zeit am Abend",
+						"label": "Fokus",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-gestaltend-produktiv",
+		"stage": "lesen",
+		"title": "Gestaltend und produktiv mit Literatur umgehen",
+		"skill": "Vertiefe dein Textverständnis durch gestaltende Verfahren wie Rollenbrief, inneren Monolog oder mediale Transformation auf solider Textgrundlage.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"Gestaltendes Arbeiten ist kein beliebiges Weiterfantasieren, sondern eine aktive Form der Textinterpretation. Wenn du aus der Perspektive einer Nebenfigur schreibst (Rollenbrief, Tagebucheintrag) oder einen ungesagten Gedanken zwischen zwei Repliken entfaltest, musst du die Figur, ihren Sprachstand und ihre Konfliktlage genau aus dem Original belegen können.",
+			"Beispiel zu Lessings „Emilia Galotti“ (1. Aufzug, 1. Auftritt): Der Prinz hat soeben von der „Gräfinn Orsina“ einen Brief erhalten, den er ungelesen beiseiteschiebt („Ich bin gar nicht neugierig darauf“). Wenn du eine kurze digitale Sprachnachricht oder einen Briefentwurf Orsinas nach ihrer vergeblichen Vorsprache am Hof gestaltest, schließt du exakt an ihren Schmerz und ihren scharfen Verstand im Stück an — statt sie wie eine platte Soap-Figur klingen zu lassen."
+		],
+		"material": "Ausgangsstelle — Gotthold Ephraim Lessing, Emilia Galotti (1772), 1. Aufzug, 1. Auftritt:\n„Der Kammerd. (welcher wieder herein tritt.) Nach dem Marchese ist geschickt. Und hier, ein Brief von der Gräfinn Orsina.\nDer Prinz. Der Orsina? Legt ihn hin. …\nDer Prinz. Was geht mich der Brief der Orsina an? Ich will ihn nicht lesen. – Aber Marinelli säumt!“",
+		"materialLabel": "Ausgangsstelle · Wikisource",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Produktive Textgestaltung gelingt, wenn sie eine Leerstelle im Werk füllt und Stil, Haltung und Motive genau an das Original zurückbindet.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Eine Figur plötzlich im völligen Widerspruch zu ihrer Charakteristik handeln lassen, damit es lustig klingt",
+			"explanation": "Produktives Schreiben erschließt das Werk von innen: Es nutzt Leerstellen, bleibt aber der Figurenlogik und dem Konflikt des Originals verpflichtet."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Leerstelle dieser kurzen Szene öffnet ein produktives Schreibverfahren sinnvoll?",
+				"options": [
+					"Den Inhalt des ungelesenen Briefes von Gräfin Orsina oder den inneren Monolog des Prinzen vor dem Ablegen des Briefes",
+					"Einen völlig erfundenen Schiffbruch des Prinzen vor Amerika",
+					"Eine Liste der Mittagsspeisen in der Schlossküche ohne Figurenbezug"
+				],
+				"answer": "Den Inhalt des ungelesenen Briefes von Gräfin Orsina oder den inneren Monolog des Prinzen vor dem Ablegen des Briefes",
+				"feedback": "Der ungelesene Brief bildet eine echte textliche Leerstelle, über die man die verdrängte Verantwortung des Prinzen ausleuchten kann."
+			},
+			{
+				"prompt": "Welcher Zusatz macht aus einem gestalteten Text eine reflektierte Interpretation?",
+				"options": [
+					"Ein knapper Kommentar, der drei eigene Formulierungsentscheidungen durch Verweise auf das Drama begründet",
+					"Keine Begründung, weil kreative Texte angeblich für sich allein stehen",
+					"Das Abschreiben von zwei Seiten Literaturlexikon"
+				],
+				"answer": "Ein knapper Kommentar, der drei eigene Formulierungsentscheidungen durch Verweise auf das Drama begründet",
+				"feedback": "Der Begleitkommentar zeigt, welche Textbeobachtungen dich in der Gestaltung geleitet haben."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Verfasse den kurzen Brief, den der Kammerdiener in dieser Szene bringt (6 bis 8 Sätze aus Sicht von Gräfin Orsina) — würdevoll, verletzt und hellsichtig gegenüber dem wankelmütigen Prinzen.",
+				"model": "Mein Prinz, Sie lassen mir durch Schweigen melden, was Ihr Mund gestern nicht auszusprechen wagte. Nicht meine Rückkehr in die Stadt stört Ihre Ruhe, sondern mein Wissen darum, wie schnell Ihre Neigung wechselt, sobald Ihnen ein neuer Name über den Weg läuft. Wer eine Frau zuerst durch Schwüre auszeichnet und sie dann wie eine lästige Bittschrift beiseitelegt, täuscht nicht nur sie, sondern entehrt auch sein eigenes Wort. Ich verlange keine geheuchelte Gunst, sondern eine offene Begegnung noch heute. Bis dahin bleibt Ihnen, auch gegen Ihren Willen, die Erinnerung an meine Wahrheit. Orsina.",
+				"criteria": [
+					"Haltung Orsinas treffend gestaltet",
+					"Bezug auf „Bittschrift“ und Beiseitelegen eingebaut",
+					"Sprachlich angemessener Ton des 18. Jh."
+				]
+			},
+			"2": {
+				"prompt": "Entwirf für einen digitalen Medienwechsel (z. B. kurzes Audio-Tagebuch oder dreiteiliges Bühnen-Storyboard) eine Umsetzung dieser Brief-Szene und begründe in einem Begleitkommentar, wie deine Gestaltung die Figur des Prinzen entlarvt.",
+				"model": "Mediale Umsetzung (Audio-Einspielung mit Gegenbild): Während auf der Bühne nur ein weißer Umschlag auf dem großen Schreibtisch liegt, ertönt als kurze Tonspur Orsinas ruhige, schneidende Stimme; zugleich sieht man den Prinzen in Großaufnahme auf dem Bildschirm nervös nach seinem Handy oder neuen Akten greifen und die Tonspur vor dem letzten Satz abbrechen. Begleitkommentar: Das Abwürgen der Tonspur überträgt den Textbefund „Ich will ihn nicht lesen“ in unmittelbares Handeln. Es zeigt die Feigheit des Prinzen, der Verantwortung wegschiebt, sobald sie seinem eigenen Begehren im Weg steht.",
+				"criteria": [
+					"Mediales Gestaltungskonzept konkret beschrieben",
+					"Textbezug („nicht lesen“, Eile) gewahrt",
+					"Deutungsabsicht im Kommentar begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Wege produktiver Textarbeit",
+			"steps": [
+				{
+					"label": "Leerstelle",
+					"text": "Ungelesener Brief Orsinas",
+					"detail": "Der Text nennt den Brief, spart seinen Wortlaut aber im 1. Aufzug aus.",
+					"blocks": [
+						{
+							"text": "„Legt ihn hin“ / „nicht lesen“",
+							"label": "Signal im Text",
+							"tone": "predicate"
+						},
+						{
+							"text": "Raum für Figurenstimme",
+							"label": "Chance",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Gestaltung",
+					"text": "Rollenbrief oder Medienwechsel",
+					"detail": "Stil, Status und Verstand der Figur leiten Wortwahl und mediale Form.",
+					"blocks": [
+						{
+							"text": "Würdevolle, scharfe Anklage",
+							"label": "Ton Orsinas",
+							"tone": "subject"
+						},
+						{
+							"text": "Audio- oder Kamerakontrast",
+							"label": "Medium",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Reflexion",
+					"text": "Entscheidung am Text belegen",
+					"detail": "Ein kurzer Kommentar verbindet das gestaltete Produkt mit der Deutungshypothese.",
+					"blocks": [
+						{
+							"text": "Weggucken = Flucht vor Pflicht",
+							"label": "Deutung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Beleg aus 1. Aufzug, 1. Auftritt",
+							"label": "Nachweis",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gedruckte Szene mit Aussparung",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Stelle deinen Rollenbrief oder deine mediale Skizze im Kurs vor und lasst andere anhand von Textbelegen prüfen, ob die Figurenhaltung überzeugt."
+	},
+	{
+		"id": "d11-ganzschrift-medien",
+		"stage": "lesen",
+		"title": "Ganzschrift der Epoche und filmische/grafische Adaption",
+		"skill": "Erschließe eine Ganzschrift aus Aufklärung oder Sturm und Drang im Überblick und vergleiche sie mit einer Graphic Novel oder Verfilmung.",
+		"bindings": [
+			"2.2"
+		],
+		"paragraphs": [
+			"In Jahrgangsstufe 11 liest du mindestens eine Ganzschrift aus Aufklärung oder Sturm und Drang vollständig — zum Beispiel „Emilia Galotti“, „Kabale und Liebe“ oder „Die Leiden des jungen Werther“ — und setzt dich außerdem mit einer Graphic Novel oder einem Film auseinander. Ein häufiger Fehler beim Lesen langer Werke ist, bis zum Ende zu warten, bevor man Beziehungen, Wendepunkte und Leitmotive festhält.",
+			"Noch aufschlussreicher wird die Ganzschrift, wenn du zentrale Schlüsselszenen einer Adaption als Graphic Novel oder Film gegenüberstellst. Beispiel: Eine Verfilmung des „Werther“ kann lange Gefühlsbriefe nicht einfach ablesen lassen, sondern übersetzt innere Unruhe in hektische Kamerafahrten, harte Schnitte oder plötzliche Stille. So zeigt der Vergleich zwischen Text, Graphic Novel und Film, wie jedes Medium seine eigene Poetik mitbringt."
+		],
+		"material": "Projektplan für die Begleitung einer Ganzschrift und einer Adaption:\nWerkwahl: Friedrich Schiller, Kabale und Liebe (1784) oder Johann Wolfgang von Goethe, Die Leiden des jungen Werther (1774)\nMedienbegleiter: Eine Szene als Verfilmung oder eine zeitgenössische Graphic Novel zum Thema gesellschaftliche Grenzen.\nAufgabe im Lesetagebuch: Spannungskurve festhalten, Figurenkonflikt dokumentieren, eine Schlüsselszene medial vergleichen.",
+		"materialLabel": "Arbeitsplan Ganzschrift & Medien",
+		"sourceIds": [
+			"schiller-kabale",
+			"goethe-werther",
+			"lehrplan"
+		],
+		"takeaway": "Begleite die Lektüre einer Ganzschrift von Anfang an durch Handlungs-, Figuren- und Motivnotizen und vergleiche Schlüsselszenen gezielt mit filmischen oder grafischen Adaptionen.",
+		"lehrplan": "D11 · 2.2",
+		"check": {
+			"wrong": "Den Film zur Ganzschrift ansehen und auf das Lesen des Originaltexts verzichten",
+			"explanation": "Eine Verfilmung oder Graphic Novel deutet den Stoff bereits um und setzt eigene Akzente; sie ergänzt die Ganzschrift, ersetzt sie aber niemals."
+		},
+		"cases": [
+			{
+				"prompt": "Warum ist ein begleitendes Lesetagebuch mit Akten- bzw. Briefübersicht bei der Ganzschrift hilfreich?",
+				"options": [
+					"Es sichert Figurenveränderungen, Wendepunkte und wiederkehrende Motive direkt beim Lesen als Fundgrube für die Interpretation.",
+					"Es erspart das Nachdenken über Themen und sprachliche Gestaltung.",
+					"Man muss später im Unterricht nie wieder Textstellen aufschlagen."
+				],
+				"answer": "Es sichert Figurenveränderungen, Wendepunkte und wiederkehrende Motive direkt beim Lesen als Fundgrube für die Interpretation.",
+				"feedback": "Wer beim Lesen knapp Entwicklungslinien und Schlüsselszenen notiert, findet später jede Argumentationsstelle schnell wieder."
+			},
+			{
+				"prompt": "Worin liegt der Kern eines Vergleichs zwischen Buch/Drama und einer Graphic Novel?",
+				"options": [
+					"Prüfen, wie Panel-Aufteilung, Farben, Blickwinkel und verkürzte Sprechblasen seelische Zustände und Machtverhältnisse ausdrücken",
+					"Messen, ob die Graphic Novel schwerer wiegt als die Reclam-Ausgabe",
+					"Feststellen, dass Zeichnungen keine Interpretationsentscheidungen enthalten"
+				],
+				"answer": "Prüfen, wie Panel-Aufteilung, Farben, Blickwinkel und verkürzte Sprechblasen seelische Zustände und Machtverhältnisse ausdrücken",
+				"feedback": "Auch jede grafische Gestaltung (z. B. kleine Figur in großem Bildraum) trifft eine bewusste Deutungsaussage."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Gliedere ein übersichtliches Lesetagebuch-Raster mit vier festen Rubriken für eine Ganzschrift aus Aufklärung oder Sturm und Drang und begründe den Nutzen jeder Rubrik.",
+				"model": "1. Handlungsgerüst (Ort, Zeitpunkt, Wendepunkt): hält die genaue Abfolge der Intrigen oder Briefdaten fest. 2. Figuren und Machtachsen: dokumentiert veränderte Bündnisse und Loyalitäten. 3. Wiederkehrende Motive und Zitate (mit Akt-/Briefnummer): sammelt schlagkräftige Belege zu Themen wie Ehre, Tugend oder Natur. 4. Offene Fragen und Widersprüche: markiert Stellen, an denen Figuren mehrdeutig handeln und die Diskussion lohnen.",
+				"criteria": [
+					"Vier sinnvolle Rubriken angelegt",
+					"Jede Rubrik für Textarbeit begründet",
+					"Fundstellenvermerk mitbedacht"
+				]
+			},
+			"2": {
+				"prompt": "Beschreibe für eine dir bekannte Schlüsselszene aus „Emilia Galotti“, „Kabale und Liebe“ oder „Werther“, wie sie als Graphic Novel (Panelgröße, Perspektive, Textreduktion) umgesetzt werden könnte und was sich dabei gegenüber dem Original verschiebt.",
+				"model": "Szene: Millers Wohnzimmer bei Wurms Besuch („Kabale und Liebe“, 1. Akt, 2. Szene). In einer Graphic Novel zeigt das erste weite Panel in warmen Brauntönen die enge Stube; ab Wurms Auftritt werden alle Panels schmaler, kalte Grautöne dringen ein, und die Kamera wechselt in leichte Untersicht auf Wurm. Statt der vollen Dialoglänge bleiben nur Frau Millers stolzes Prahlen und in kleinen Randpanels Millers verkrampfte Hand am Ellenbogen. Gegenüber dem Original tritt die Schnelligkeit des Wortgefechts zurück, dafür wird die räumliche Bedrängung durch den höfischen Spitzel sofort bildlich spürbar.",
+				"criteria": [
+					"Schlüsselszene präzise ausgewählt",
+					"Spezifische Mittel der Graphic Novel genutzt",
+					"Verschiebung zwischen Text und Bild erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Vom Leseweg zum Medienvergleich",
+			"steps": [
+				{
+					"label": "Überblick",
+					"text": "Aufbau der Ganzschrift sichern",
+					"detail": "Aktfolge bzw. Briefchronologie machen die Architektur des Gesamtwerks sichtbar.",
+					"blocks": [
+						{
+							"text": "Ganzschrift strukturieren",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Schlüsselszenen und Wendepunkte notieren",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Vertiefung",
+					"text": "Leitmotive und Zitate bündeln",
+					"detail": "Wiederkehrende Begriffe wie Ehre, Tugend, Natur oder Macht sammeln und deuten.",
+					"blocks": [
+						{
+							"text": "Textspuren bündeln",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Figurenkonflikte nachzeichnen",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Kernzitate mit Fundstelle sichern",
+							"label": "2.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Adaption",
+					"text": "Film oder Graphic Novel gegenlesen",
+					"detail": "Wie übersetzt ein anderes Medium Innensicht, Zeitraffung und Konfliktspannung?",
+					"blocks": [
+						{
+							"text": "Medienvergleich an Schlüsselszene",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Kamera / Panel vs. Textgestaltung",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Akzentverschiebungen begründen",
+							"label": "3.2",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Einzelkapitel ohne Gesamtüberblick",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"extension": "Lies eine Ganzschrift der Epoche vollständig und vergleiche im Kurs mindestens eine Schlüsselszene mit einer Theateraufzeichnung, Verfilmung oder Graphic Novel."
+	},
+	{
+		"id": "d11-sachtext-auswerten",
+		"stage": "lesen",
+		"title": "Pragmatische Texte kritisch und gezielt auswerten",
+		"skill": "Werte Sachtexte verschiedener medialer Formen differenziert aus, prüfe ihren Erkenntniswert und nutze sie gezielt für eigene Texte.",
+		"bindings": [
+			"2.3"
+		],
+		"paragraphs": [
+			"In Oberstufendebatten und während der Wissenschaftswoche begegnen dir pragmatische Texte in sehr unterschiedlichen Formen: gedruckte Zeitungsberichte, Online-Dossiers, Behördenstudien, Podcasts oder Infografiken. Zielgerichtete Auswertung bedeutet, nicht alles wahllos zusammenzufassen, sondern gezielt das herauszufiltern, was deine Leitfrage trägt — und zugleich Unsicherheiten oder Lücken offenzulegen.",
+			"Beispiel zu einem Dossier über den Ausbau des öffentlichen Nahverkehrs auf dem Land: Ein verkehrswissenschaftliches Gutachten liefert belastbare Takt- und Pendlerzahlen, ein kommunaler Haushaltsbericht zeigt Finanzierungsgrenzen auf, und ein Interview mit Schülerinnen und Schülern belegt Alltagsfolgen bei Wartezeiten. Wer alle drei Quellen sauber trennt (empirischer Befund, Haushaltsrahmen, Erfahrungsbericht), gewinnt ein fundiertes Fundament für eigene informierende oder erörternde Texte."
+		],
+		"material": "Materialauszug für eine materialgestützte Aufgabe zum Thema „Kostenloser Nahverkehr für alle Schülerinnen und Schüler?“:\nM1 (Verkehrsstatistik 2025): In vier untersuchten Landkreisen stieg die Schülerzahl im Busverkehr nach Einführung eines 19-Euro-Tickets um 28 Prozent; zugleich wuchs die Überfüllung auf zwei Frühlinien.\nM2 (Kommentar im Regionalportal): „Wer Gratis-Tickets fordert, vergisst die Fahrer! Ohne zusätzliche Busse sorgt jedes Preisschild von null Euro nur für noch mehr Frust an der Haltestelle.“\nM3 (Landesrechnungshof-Kurzbericht): Eine Vollfinanzierung durch die Kreise würde pro Jahr rund 14 Millionen Euro binden, sofern nicht das Land einspringt.",
+		"materialLabel": "Materialdossier (3 Auszüge)",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Trenne in pragmatischen Dossiers Fakten, Wertungen und Rahmenbedingungen, prüfe ihren Beitrag zu deiner Fragestellung und binde sie funktional in eigene Texte ein.",
+		"lehrplan": "D11 · 2.3",
+		"check": {
+			"wrong": "Meinungsbeiträge und statistische Berichte ununterscheidbar als gleichartige Fakten behandeln",
+			"explanation": "Kritische Sachtextauswertung berücksichtigt Textsorte und Belegkraft: Statistische Daten, Haushaltsgrenzen und meinungsbetonte Kommentare erfüllen unterschiedliche Funktionen."
+		},
+		"cases": [
+			{
+				"prompt": "Welchen Erkenntniswert liefert M2 im Vergleich zu M1 und M3?",
+				"options": [
+					"M2 formuliert eine zugespitzte Warnung vor Kapazitätsengpässen, ist aber ein Meinungskommentar ohne eigene Zahlenbasis.",
+					"M2 widerlegt die 28 Prozent aus M1 durch eine repräsentative Vollerhebung.",
+					"M2 beweist, dass Schülerinnen und Schüler gar nicht mehr Bus fahren wollen."
+				],
+				"answer": "M2 formuliert eine zugespitzte Warnung vor Kapazitätsengpässen, ist aber ein Meinungskommentar ohne eigene Zahlenbasis.",
+				"feedback": "M2 bringt ein wichtiges Praxisproblem auf den Punkt (Fahrer und Buskapazität), muss aber wegen seiner Textsorte an den Zahlen in M1 geprüft werden."
+			},
+			{
+				"prompt": "Welcher Fehler entsteht beim oberflächlichen Auswerten von M1?",
+				"options": [
+					"Nur den Nutzungsanstieg um 28 Prozent zu zitieren und die gleichzeitige Überfüllung der Frühlinien zu verschweigen",
+					"M1 als Statistik von 2025 zu kennzeichnen",
+					"Die vier Landkreise im Text zu erwähnen"
+				],
+				"answer": "Nur den Nutzungsanstieg um 28 Prozent zu zitieren und die gleichzeitige Überfüllung der Frühlinien zu verschweigen",
+				"feedback": "Differenziertes Auswerten zeigt Chancen und Nebenwirkungen desselben Datensatzes vollständig."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne M1, M2 und M3 in einer knappen Auswertung nach Textsorte, Kernaussage und Nutzungsmöglichkeit für eine Erörterung.",
+				"model": "M1 ist eine Verkehrsstatistik (2025), die sowohl einen Anstieg der Nutzung (+28 Prozent) als auch erste Überfüllungen auf Frühlinien belegt; sie stützt sowohl ein Nachfrage-Argument als auch einen Hinweis auf nötigen Taktausbau. M2 ist ein meinungsbetonter Online-Kommentar, der auf fehlende Fahrer und Busse zuspitzt; er eignet sich als zugespitztes Gegenargument zur reinen Preissenkung. M3 liefert als Kurzbericht des Landesrechnungshofs den Finanzrahmen (14 Millionen Euro jährliche Bindung bei Kreisfinanzierung) und stützt das Argument der Haushaltsverantwortung.",
+				"criteria": [
+					"Textsorten aller drei Materialien sauber getrennt",
+					"Kernaussagen vollständig (inkl. Nebenwirkung in M1) erfasst",
+					"Einsatz für eigene Argumentation bestimmt"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere aus dem Dossier eine differenzierte eigene Stellungnahme in zwei Absätzen, die Befund (M1), Einwand (M2) und Finanzierungsbedingung (M3) schlüssig verknüpft.",
+				"model": "Ein stark vergünstigtes oder kostenloses Schülerticket steigert nachweislich die Nutzung des Nahverkehrs, wie der Anstieg um 28 Prozent in vier untersuchten Landkreisen zeigt (M1). Gerade auf dem Weg zu klimafreundlicher Mobilität entlastet ein einfacher Tarif zudem Familien mit mehreren Kindern. Dennoch greift eine bloße Null-Euro-Debatte zu kurz: Schon beim Testlauf führten steigende Zahlen zu überfüllten Frühlinien (M1), weshalb der Kommentar zu Recht mahnt, dass fehlende Busse und Fahrer nicht durch sinkende Ticketpreise ersetzt werden (M2). Zudem müsste eine jährliche Belastung von rund 14 Millionen Euro verlässlich zwischen Land und Kreisen aufgeteilt sein (M3), damit nicht am Ende Linien gekürzt werden. Sinnvoll ist daher ein stark ermäßigtes Ticket nur im Paket mit zusätzlichem Takt auf den Hauptschulwegen.",
+				"criteria": [
+					"Alle drei Materialien funktional verwertet",
+					"Daten und Kommentarwertungen sauber auseinandergehalten",
+					"Differenzierter Lösungsvorschlag formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Dossier-Auswertung für eigene Texte",
+			"steps": [
+				{
+					"label": "Sichten",
+					"text": "Textsorte und Geltung trennen",
+					"detail": "Statistik (M1), Meinungskommentar (M2) und Prüfbericht (M3) leisten Unterschiedliches.",
+					"blocks": [
+						{
+							"text": "Materialien klassifizieren",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Empirie, Kommentar und Finanzbericht unterscheiden",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Vollständigkeit und Grenzen sichern",
+					"detail": "Sowohl die +28 Prozent als auch die Überfüllung und 14 Millionen Euro Kosten einbeziehen.",
+					"blocks": [
+						{
+							"text": "Befunde kritisch wägen",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Chancen (+28 Prozent) + Engpass prüfen",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Kostenrahmen (14 Mio. Euro) einordnen",
+							"label": "2.2",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Synthese",
+					"text": "Eigenen Standpunkt begründen",
+					"detail": "Aus den geprüften Einzelbausteinen erwächst ein bedingtes, tragfähiges Urteil.",
+					"blocks": [
+						{
+							"text": "Für eigene Textproduktion nutzen",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Tarifsenkung + Ausbau verknüpfen",
+							"label": "3.1",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Drei unverbundene Materialauszüge",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-sachtext-qualitaet",
+		"stage": "lesen",
+		"title": "Qualität pragmatischer Texte fundiert analysieren",
+		"skill": "Untersuche Inhalt, Argumentationskraft, Sprachstil, Textsorte, Medium und Intention eines pragmatischen Textes in ihrem Zusammenhang.",
+		"bindings": [
+			"2.3"
+		],
+		"paragraphs": [
+			"Nicht jeder flüssig geschriebene Kommentar ist auch argumentativ stark. In der Sachtextanalyse der Oberstufe bewertest du die Qualität eines Textes auf drei gekoppelten Ebenen: erstens die gedankliche Klarheit und Belegtiefe des Inhalts, zweitens die Schlüssigkeit der Argumentation (werden Gegenargumente geprüft oder nur abgewertet?) und drittens die Angemessenheit der sprachlich-stilistischen Mittel für Textsorte, Medium und Adressaten.",
+			"Beispiel: Ein Kommentar in einer überregionalen Wochenzeitung zum Thema Klarnamenpflicht im Netz kann stilistisch brillant klingen („Wer unter einer Maske schreibt, sät Gift“), aber argumentativ schwach bleiben, wenn er Minderheitenschutz oder Hinweisgeber einfach verschweigt und jede Anonymität pauschal als Versteck für Hass abtut. Gute Qualität verbindet pointierte Sprache mit fairer Prüfung relevanter Einwände."
+		],
+		"material": "Online-Kommentar „Schluss mit der digitalen Bequemlichkeit“:\n„Seit Jahren versprechen digitale Schulplattformen Zeitersparnis, aber in Wahrheit rauben uns Klick-Portale nur die Konzentration. Während frühere Generationen ganze Bibliotheken durchkämmten, klicken Elftklässler heute lustlos drei fertige Zusammenfassungen an. Wer ernsthaft lernt, verbannt das Tablet sofort aus dem Klassenzimmer. Nur ein papiergestützter Unterricht garantiert endlich wieder tiefes Verstehen!“",
+		"materialLabel": "Kommentarauszug zum Bewerten",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe bei pragmatischen Texten stets, ob stilistische Zuspitzung durch tragfähige Argumente und Belege gedeckt ist oder Einwände verschleiert.",
+		"lehrplan": "D11 · 2.3",
+		"check": {
+			"wrong": "Einen Kommentar schon dann als qualitativ hochwertig bewerten, wenn er viele kraftvolle Metaphern enthält",
+			"explanation": "Zur Textqualität gehört neben dem Stil vor allem die argumentative Stichhaltigkeit: fehlende Belege und Pauschalurteile mindern die Überzeugungskraft."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher argumentative Mangel schwächt den abgedruckten Online-Kommentar am stärksten?",
+				"options": [
+					"Er setzt auf pauschale Übertreibung („nur“, „sofort“, „garantiert“) und nennt weder empirische Belege noch einen möglichen Nutzen digitaler Werkzeuge.",
+					"Er verwendet das Wort „Bibliotheken“ statt „Büchereien“.",
+					"Er besteht aus vier vollständigen Sätzen."
+				],
+				"answer": "Er setzt auf pauschale Übertreibung („nur“, „sofort“, „garantiert“) und nennt weder empirische Belege noch einen möglichen Nutzen digitaler Werkzeuge.",
+				"feedback": "Die Behauptung stützt sich nur auf einen verklärten Blick zurück („frühere Generationen“) und ignoriert differenzierte Einsatzformen."
+			},
+			{
+				"prompt": "Welche stilistische Strategie nutzt der Kommentar, um Leserinnen und Leser emotional festzulegen?",
+				"options": [
+					"Wertende Kontraste („ganze Bibliotheken durchkämmten“ vs. „klicken … lustlos“) und Absolutheitswörter („sofort“, „garantiert“)",
+					"Sachliche Definitionen und Quellenverweise auf Studien",
+					"Neutrale Beschreibung zweier Unterrichtsmodelle im Konjunktiv"
+				],
+				"answer": "Wertende Kontraste („ganze Bibliotheken durchkämmten“ vs. „klicken … lustlos“) und Absolutheitswörter („sofort“, „garantiert“)",
+				"feedback": "Der scharfe Gegensatz zwischen Verklärung und Abwertung erzeugt gefühlte Eindeutigkeit, ersetzt aber kein sachliches Argument."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bewerte den abgedruckten Kommentar anhand von Inhalt/Beleglage, sprachlich-stilistischer Gestaltung und Absicht des Verfassers.",
+				"model": "Inhaltlich vertritt der Kommentar die radikale These, Tablets aus dem Unterricht zu verbannen, stützt sie jedoch ausschließlich auf eine Behauptung ohne empirische Studie und ohne Prüfung von Gegenargumenten (etwa digitale Nachschlagewerke oder Schreibüberarbeitung). Sprachlich arbeitet er gezielt mit scharfen Kontrasten („durchkämmten“ gegen „lustlos klicken“) und Verstärkern („in Wahrheit“, „sofort“, „garantiert“), um Zweifel gar nicht erst zuzulassen. Die Intention besteht darin, in einer kurzen Online-Kolumne starke Zustimmung oder Empörung auszulösen, nicht aber das komplexe Problem ausgewogen zu klären.",
+				"criteria": [
+					"Argumentative Schwächen konkret benannt",
+					"Stilistische Zuspitzungen am Text belegt",
+					"Verhältnis von Textsorte und Intention erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Verbessere den abgedruckten Absatz so, dass er als qualitätsvoller, zuspitzender Kommentar erhalten bleibt, aber ein tragfähiges Argument, ein faires Zugeständnis und eine abwägende Folgerung einbaut.",
+				"model": "Digitale Schulplattformen erleichtern zwar Recherche und Textüberarbeitung erheblich, doch im Unterrichtsalltag wächst die Gefahr oberflächlichen Überfliegens. Wer zwischen fünf geöffneten Tabs springt, verliert beim Lesen anspruchsvoller Texte leichter den gedanklichen Faden als am gedruckten Blatt — ein Effekt, auf den Leseforscherinnen bei fehlender Schreibstrategie wiederholt hinweisen. Deshalb sollte das Tablet nicht pauschal verbannt, aber gezielt phasenweise pausieren: Erst wenn längere Primärtexte auf Papier durchdrungen und skizziert sind, spielen digitale Werkzeuge für Vergleich und Revision ihre volle Stärke aus.",
+				"criteria": [
+					"Gutes Zugeständnis an digitale Werkzeuge eingebaut",
+					"Argument nachvollziehbar begründet",
+					"Pointierte, aber faire Schlussfolgerung formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Prüfsteine der Sachtextqualität",
+			"steps": [
+				{
+					"label": "Inhalt",
+					"text": "Belege und Einwände geprüft?",
+					"detail": "Fehlen empirische Nachweise und Gegenpositionen, steht die Kernthese auf tönernen Füßen.",
+					"blocks": [
+						{
+							"text": "Behauptung ohne Studie",
+							"label": "Befund",
+							"tone": "predicate"
+						},
+						{
+							"text": "Gegenposition ausgeblendet",
+							"label": "Lücke",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Stil",
+					"text": "Sprache als Verstärker",
+					"detail": "Wertende Verben („durchkämmten“ vs. „lustlos“) steuern Zustimmung, bevor geprüft wird.",
+					"blocks": [
+						{
+							"text": "Polarisierender Kontrast",
+							"label": "Mittel",
+							"tone": "predicate"
+						},
+						{
+							"text": "Absolutheitswörter („sofort“, „nur“)",
+							"label": "Signal",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Wirkung",
+					"text": "Textsorte und Absicht klären",
+					"detail": "Ein kurzer Online-Kommentar darf zuspitzen, verliert aber an Glaubwürdigkeit ohne Differenzierung.",
+					"blocks": [
+						{
+							"text": "Kurzer Meinungsbeitrag online",
+							"label": "Kontext",
+							"tone": "subject"
+						},
+						{
+							"text": "Hohe Emotion, geringe Belegtiefe",
+							"label": "Qualitätsurteil",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Flüssig klingender Kommentar",
+						"label": "Oberfläche",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-narrative-framing-vergleich",
+		"stage": "lesen",
+		"title": "Narrative, Framing und Textvergleich prüfen",
+		"skill": "Analysiere Geltungsansprüche, Deutungsmuster (Narrative, Framing) sowie mediale Einbettung themengleicher Texte und beziehe begründet Stellung.",
+		"bindings": [
+			"2.3"
+		],
+		"paragraphs": [
+			"Wie wir ein Problem wahrnehmen, hängt oft nicht nur von den genannten Fakten ab, sondern vom Deutungsrahmen — dem Framing — und der dahinterstehenden Erzählstruktur (Narrativ). Ein Wort wie „Steuerlast“ lenkt den Blick auf Bedrückung und Verzicht, während „Gemeinschaftsbeitrag“ Investition und Zusammenhalt betont. Ein Narrativ verknüpft Ereignisse zu einer sinnhaften Geschichte aus Ursache, Krise und Rettung — und blickt dabei oft aus einer bestimmten kulturellen oder politischen Perspektive auf dieselbe Sache.",
+			"Beispiel aus einem interkulturellen Vergleich zum Thema Städtebegrünung: Ein deutschsprachiger Wirtschaftskommentar rahmt autofreie Zonen als „Verlust für Erreichbarkeit und Handel“ (Wachstums-Narrativ), während ein städtischer Bericht aus Barcelona Superblocks als „Rückeroberung öffentlicher Lebensräume gegen Hitzewellen“ rahmt (Lebensqualitäts-Narrativ). Erst wer beide Geltungsansprüche prüft, den medialen Kontext (Wirtschaftszeitung vs. Kommunalmagazin) einrechnet und Zahlen gegencheckt, gewinnt einen eigenen begründeten Standpunkt."
+		],
+		"material": "Zwei themengleiche Kurzmeldungen über denselben Stadtratsbeschluss (30 km/h in Wohnvierteln):\nText 1 (Auto-Blog, mit roter Stoppschild-Grafik):\n„Tempolimit-Schock für Pendler: Stadtrat verordnet Wohngebieten eine neue Schnecken-Bremse — wer täglich zur Arbeit muss, zahlt die Zeche für grüne Symbolpolitik.“\n\nText 2 (Nachbarschafts-Initiative, mit spielenden Kindern auf der Straße):\n„Endlich Aufatmen vor der Haustür: Tempo 30 schenkt Schulwegen Sicherheit, halbiert den Lärm und holt Lebensraum in überfüllte Wohnstraßen zurück.“",
+		"materialLabel": "Themengleiche Meldungen mit unterschiedlichem Framing",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Decke hinter themengleichen Texten Wortwahl-Frames, Narrative und Bild-Umgebungen auf, prüfe ihre Geltungsansprüche am Sachverhalt und formuliere einen wertebasierten eigenen Standpunkt.",
+		"lehrplan": "D11 · 2.3",
+		"check": {
+			"wrong": "Denjenigen Text für wahr halten, dessen Wortwahl am stärksten zur eigenen ersten Bauchmeinung passt",
+			"explanation": "Framing und Narrative lenken gezielt Emotionen; erst die Prüfung der Geltungsansprüche und der Vergleich zweier Perspektiven führen zu einem fundierten eigenen Urteil."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Framing trennt Text 1 und Text 2 im Kern?",
+				"options": [
+					"Text 1 rahmt Tempo 30 als Gängelung von Pendlern („Schock“, „Schnecken-Bremse“), Text 2 als Befreiung der Anwohner („Aufatmen“, „schenkt Sicherheit“).",
+					"Text 1 beschreibt ausschließlich Lärmmessungen, Text 2 nur Benzinpreise.",
+					"Beide Texte verwenden vollkommen neutrale juristische Fachbegriffe ohne Bildsteuerung."
+				],
+				"answer": "Text 1 rahmt Tempo 30 als Gängelung von Pendlern („Schock“, „Schnecken-Bremse“), Text 2 als Befreiung der Anwohner („Aufatmen“, „schenkt Sicherheit“).",
+				"feedback": "Beide Texte berichten denselben Beschluss, wählen aber gegensätzliche Metaphern, Adressaten und Begleitbilder."
+			},
+			{
+				"prompt": "Welcher Sachpunkt fehlt in beiden Texten und müsste zur Prüfung des Geltungsanspruchs ergänzt werden?",
+				"options": [
+					"Messdaten zu tatsächlicher Fahrzeitveränderung auf den betroffenen Nebenstraßen sowie Unfall- und Lärmzahlen",
+					"Die Lieblingsfarbe der Mitglieder des Stadtrats",
+					"Wie viele Wörter die Überschrift von Text 1 besitzt"
+				],
+				"answer": "Messdaten zu tatsächlicher Fahrzeitveränderung auf den betroffenen Nebenstraßen sowie Unfall- und Lärmzahlen",
+				"feedback": "Weder „zahlt die Zeche“ noch „halbiert den Lärm“ ist in den Kurzmeldungen belegt; beide Geltungsansprüche müssen sachlich nachgemessen werden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vergleiche Text 1 und Text 2 systematisch nach drei Kriterien: 1. Wortwahl und Metaphern (Framing), 2. zugrunde liegendes Narrativ, 3. mediale Umgebung (Plattform und Bild).",
+				"model": "1. Framing: Text 1 nutzt Kampf- und Verlustwörter („Schock“, „Schnecken-Bremse“, „zahlt die Zeche“), während Text 2 mit Entlastungsmetaphern arbeitet („Aufatmen“, „schenkt“, „holt zurück“). 2. Narrativ: Text 1 erzählt von fleißigen Pendlern als Opfern ideologischer Gängelung; Text 2 erzählt von belasteten Anwohnern und Kindern, die geschützt werden. 3. Mediale Umgebung: Das Auto-Blog rahmt den Beitrag mit einem Warnsignal (rotes Stoppschild), während die Nachbarschafts-Initiative über das Bild spielender Kinder sofort Schutzbedürftigkeit und Mitgefühl weckt.",
+				"criteria": [
+					"Framing beider Texte mit Wortbelegen kontrastiert",
+					"Narrative von Opfer bzw. Schutz benannt",
+					"Mediale und bildliche Einbettung berücksichtigt"
+				]
+			},
+			"2": {
+				"prompt": "Beziehe nach diesem Vergleich einen eigenen, wertorientierten Standpunkt zu Tempo 30 in Wohnvierteln (unter Abwägung von körperlicher Sicherheit, Lärmschutz und Verlässlichkeit von Arbeitswegen).",
+				"model": "Stellt man die beiden Narrative nebeneinander, wiegt in engen Wohnstraßen das Schutzgut Gesundheit und Schulwegsicherheit schwerer als die geringe Beschleunigung auf kurzen Nebenstrecken — vorausgesetzt, Hauptverkehrsachsen behalten einen flüssigen Takt für Pendler und Busse. Den Anspruch von Text 2 („halbiert den Lärm“) nehme ich allerdings nur als begründete Hypothese ernst, die durch Lärmmessungen nach einem Jahr überprüft werden muss. So entkomme ich sowohl dem Abwehrreflex gegen „Symbolpolitik“ als auch ungeprüftem Wunschdenken.",
+				"criteria": [
+					"Wertebasis (Sicherheit vs. Mobilität) klar abgewogen",
+					"Geltungsanspruch kritisch an Prüfkriterien gebunden",
+					"Eigenen Standpunkt sachlich formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Beschluss in zwei Frames",
+			"steps": [
+				{
+					"label": "Frame 1",
+					"text": "Belastungs- und Opfer-Frame",
+					"detail": "Auto-Blog + Stoppschild: „Schock“, „Schnecken-Bremse“, „zahlt die Zeche“.",
+					"blocks": [
+						{
+							"text": "Pendler gegen „Symbolpolitik“",
+							"label": "Narrativ",
+							"tone": "predicate"
+						},
+						{
+							"text": "Warnbild verstärkt Abwehr",
+							"label": "Medium",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Frame 2",
+					"text": "Schutz- und Gewinn-Frame",
+					"detail": "Nachbarschaftsseite + Kinderbild: „Aufatmen“, „schenkt Sicherheit“.",
+					"blocks": [
+						{
+							"text": "Lebensraum für Familien zurückgewinnen",
+							"label": "Narrativ",
+							"tone": "subject"
+						},
+						{
+							"text": "Kinderbild weckt Fürsorge",
+							"label": "Medium",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prüfung",
+					"text": "Geltung sachlich messen",
+					"detail": "Unfallzahlen, reale Fahrzeit und Lärmwerte trennen Framing von überprüfbaren Folgen.",
+					"blocks": [
+						{
+							"text": "Was belegen Verkehrs- und Unfalldaten?",
+							"label": "Sachprüfung",
+							"tone": "subject"
+						},
+						{
+							"text": "Begründetes eigenes Werturteil",
+							"label": "Standpunkt",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Stadtratsbeschluss: Tempo 30 in Wohnvierteln",
+						"label": "Sachkern",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-medien-meinungsbildung",
+		"stage": "lesen",
+		"title": "Medien reflektiert zur Meinungsbildung nutzen",
+		"skill": "Nutze unterschiedliche Medienformate kritisch zur Information, erkenne redaktionelle Qualitätsmerkmale und bilde dir eine überprüfte Meinung.",
+		"bindings": [
+			"2.4"
+		],
+		"paragraphs": [
+			"Ob Tageszeitung, öffentlich-rechtlicher Rundfunk, Wissenspodcast, Faktencheck-Portal oder Kurzvideo auf einer Plattform: Jedes Medium arbeitet unter eigenen Produktionsbedingungen und Zeitgrenzen. Wer sich hauptsächlich aus einem einzelnen Feed informiert, verwechselt leicht Reichweite mit Verlässlichkeit. Kritische Mediennutzung prüft deshalb immer: Wird zwischen Nachricht und Meinung getrennt? Werden Quellen offengelegt? Und wurden Gegenpositionen eingeholt?",
+			"Beispiel aus einer fiktiven Oberstufen-Befragung mit 200 Teilnehmenden zu ihrem Hauptzugang bei aktuellen politischen Themen: 84 nutzten vor allem kurze Social-Media-Clips, 52 Nachrichten-Apps mit Meldungsticker, 40 vertiefende Podcasts oder Hintergrundartikel und 24 gedruckte Wochenzeitungen. Gerade weil Kurzclips meist Emotionen binnen dreißig Sekunden zuspitzen, braucht eine verlässliche Meinungsbildung den bewussten Medienwechsel zu tiefer prüfenden Formaten."
+		],
+		"material": "Medienauswahl zu einem umstrittenen Gesetzesentwurf:\n1. Dreißigsekündiger Clip eines unbekannten Accounts mit dramatischer Musik und dem Text „Das verschweigen euch alle!“\n2. Nachrichtenticker-Meldung einer Presseagentur (vier Zeilen zu Eckdaten des Beschlusses)\n3. Dossier einer überregionalen Redaktion mit Pro- und Contra-Stimmen sowie Link auf den Originalentwurf\n4. Gesprächs-Podcast mit zwei Fachleuten aus Wissenschaft und Verwaltung (35 Minuten)",
+		"materialLabel": "Vier Medienangebote zum Vergleich",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Prüfe Informationen über mehrere Medientypen hinweg auf Quellentransparenz, Trennung von Bericht und Meinung sowie Gegenstimmen, bevor du dir eine Meinung bildest.",
+		"lehrplan": "D11 · 2.4",
+		"check": {
+			"wrong": "Den viralen Clip mit den meisten Aufrufen automatisch als beste Informationsquelle betrachten",
+			"explanation": "Reichweite zeigt Sichtbarkeit und Erregungspotenzial, nicht redaktionelle Prüfung; fundierte Meinungsbildung stützt sich auf überprüfbare Originalquellen und mehrere Perspektiven."
+		},
+		"cases": [
+			{
+				"prompt": "Warum reicht Quelle 2 (vierzeiliger Nachrichtenticker) zwar als erster Einstieg, aber nicht allein zur Meinungsbildung?",
+				"options": [
+					"Sie liefert geprüfte Eckdaten, erklärt aber noch keine Hintergründe, Folgewirkungen und Gegenargumente.",
+					"Weil Presseagenturen keine Fakten nennen dürfen.",
+					"Weil sie vier Zeilen lang ist und deshalb gefälscht sein muss."
+				],
+				"answer": "Sie liefert geprüfte Eckdaten, erklärt aber noch keine Hintergründe, Folgewirkungen und Gegenargumente.",
+				"feedback": "Die Meldung sichert den Anlass; für ein eigenes Urteil braucht man anschließend Kontext und verschiedene Argumente (wie in 3 und 4)."
+			},
+			{
+				"prompt": "Welches Warnsignal trägt Angebot 1 sofort in sich?",
+				"options": [
+					"Anonyme Herkunft, dramatische Aufmachung und Verschwörungs-Rhetorik („Das verschweigen euch alle!“) statt nachprüfbarer Quelle",
+					"Die Verwendung eines bewegten Bildformats",
+					"Die Kürze von dreißig Sekunden"
+				],
+				"answer": "Anonyme Herkunft, dramatische Aufmachung und Verschwörungs-Rhetorik („Das verschweigen euch alle!“) statt nachprüfbarer Quelle",
+				"feedback": "Wer fehlende Belege durch Verdächtigung aller anderen Medien ersetzt, betreibt Aufmerksamkeitsfang statt Information."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Erstelle aus den vier Angeboten eine sinnvolle Informations-Routine in drei Schritten und begründe, welches Angebot du aussortierst.",
+				"model": "Schritt 1 (Überblick): Mit der Agenturmeldung (2) sichere ich die harten Grunddaten und den genauen Namen des Gesetzesentwurfs. Schritt 2 (Gegenüberstellung): Im Redaktionsdossier (3) vergleiche ich Argumente beider Seiten und klicke den Link zum Originaltext an. Schritt 3 (Vertiefung): Im Podcast (4) höre ich die Einordnung zu konkreten Umsetzungsproblemen. Angebot 1 sortiere ich aus, weil Urheber und Belege fehlen und der Satz „Das verschweigen euch alle!“ nur misstrauische Aufregung wecken soll.",
+				"criteria": [
+					"Dreischrittige Informationskette geordnet",
+					"Originalquelle und Mehrperspektivität integriert",
+					"Ausschluss von Angebot 1 begründet"
+				]
+			},
+			"2": {
+				"prompt": "Reflektiere dein eigenes Informationsverhalten oder das Ergebnis der Beispielumfrage: Warum greifen viele Jugendliche zunächst zu Kurzclips, und mit welchen zwei alltagstauglichen Gewohnheiten lässt sich die eigene Meinungsbildung absichern?",
+				"model": "Kurzclips kosten kaum Lesezeit, kommen automatisch im Feed vorbei und liefern fertige Urteile in emotionaler Verpackung — das erklärt die hohe Nutzung in der Beispielumfrage. Wer sich darauf allein verlässt, übernimmt jedoch fremdes Framing ohne Gegenprüfung. Zwei alltagstaugliche Schutzgewohnheiten: Erstens bei jeder brisanten Meldung mindestens ein redaktionell verantwortetes Medium mit offenem Impressum und Gegenstimme nachschlagen; zweitens eine kurze Pause zwischen erstem Eindruck und Weiterleiten legen, um Primärquellen oder Zahlen kurz selbst gegenzuprüfen.",
+				"criteria": [
+					"Anreiz von Kurzclips nachvollziehbar erklärt",
+					"Gefahr für Urteilsbildung benannt",
+					"Zwei praktikable Kontrollgewohnheiten formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Erstzugang zu aktuellen Themen (Beispielbefragung, N = 200)",
+			"chart": {
+				"unit": "Schülerstimmen von 200 Befragten (Beispiel)",
+				"max": 100,
+				"ticks": [
+					0,
+					25,
+					50,
+					75,
+					100
+				],
+				"bars": [
+					{
+						"label": "Kurzclips",
+						"value": 84
+					},
+					{
+						"label": "Meldungsticker",
+						"value": 52
+					},
+					{
+						"label": "Podcast/Dossier",
+						"value": 40
+					},
+					{
+						"label": "Wochenzeitung",
+						"value": 24
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						2,
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Risiko",
+					"text": "Kurzclips dominieren den Erstkontakt",
+					"detail": "84 von 200 Stimmen informieren sich zuerst über kurze Clips mit hoher Zuspitzung.",
+					"blocks": [
+						{
+							"text": "84 von 200 über Kurzclips",
+							"label": "Befund",
+							"tone": "predicate"
+						},
+						{
+							"text": "Oft fehlt Quellen- und Gegenprüfung",
+							"label": "Risiko",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Einstieg",
+					"text": "Ticker sichern Eckdaten",
+					"detail": "52 Befragte nutzen Meldungsticker für den schnellen Überblick ohne eigene Vertiefung.",
+					"blocks": [
+						{
+							"text": "52 Stimmen für Ticker",
+							"label": "Basis",
+							"tone": "subject"
+						},
+						{
+							"text": "Erster Anlass, noch kein Urteil",
+							"label": "Einordnung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Vertiefung",
+					"text": "Dossier, Podcast und Print",
+					"detail": "40 und 24 Stimmen prüfen Hintergründe — genau diese Stufe stärkt eigene Urteilskraft.",
+					"blocks": [
+						{
+							"text": "64 Stimmen kombinieren tiefere Formate",
+							"label": "Tiefe",
+							"tone": "subject"
+						},
+						{
+							"text": "Mehrperspektivität und Belege",
+							"label": "Ziel",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Medienwege in der Übersicht",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-film-graphic-novel",
+		"stage": "lesen",
+		"title": "Filme und grafische Literatur als Kunstwerke deuten",
+		"skill": "Analysiere Filmsequenzen und grafische Literatur anhand ihrer spezifischen Gestaltungsmittel, prüfe Deutungshypothesen und verorte sie im Diskurs.",
+		"bindings": [
+			"2.4"
+		],
+		"paragraphs": [
+			"Filme, Hörtexte und Graphic Novels sind keine bloßen Bebilderungen von Büchern, sondern eigenständige Kunstwerke mit eigener Zeichensprache. Im Film steuern Einstellungsgrößen (Totale für Raum und Einsamkeit, Halbnah für Gespräch und Körpersprache, Großaufnahme für innere Regung), Kameraperspektive (Untersicht lässt überlegen wirken, Aufsicht klein), Montage und Ton-Bild-Verhältnis die Deutung der Zuschauenden.",
+			"Beispiel einer dreiteiligen Sequenz aus einem gesellschaftskritischen Jugendfilm: Einstellung 1 zeigt in einer weiten Totale zwei Gestalten am leeren Bahnsteig eines Vororts (Abstand und Isolation). Einstellung 2 schneidet in eine halbnah geführte Bewegung — eine Figur dreht der anderen den Rücken zu. Einstellung 3 springt in eine Großaufnahme auf das schweigende Gesicht, während nur das laute Rattern eines vorbeifahrenden Zuges zu hören ist (Off-Ton verstärkt die sprachlose Entfremdung). Genau aus solchen Details prüfst du deine Deutungshypothese und ordnest den Film in Debatten etwa über soziale Teilhabe oder familiäre Erwartungen ein."
+		],
+		"material": "Sequenzprotokoll (3 Einstellungen, 28 Sekunden):\n1. Totale (10 Sek.): Zwei Jugendliche stehen am Rand eines weitläufigen grauen Schulhofs; im Hintergrund dominiert ein hohes Backsteingebäude.\n2. Detail (6 Sek.): Eine Hand zerknüllt langsam ein bedrucktes Zeugnisblatt in der Jackentasche; dumpfes Papierknistern überlagert alle Hofgeräusche.\n3. Großaufnahme (12 Sek.): Blick von leicht schräg oben auf das Gesicht der Schülerin, starrer Blick zur Seite, plötzlich hart abgeblendet auf Schwarzbild.",
+		"materialLabel": "Filmsequenzprotokoll",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Deute Filmsequenzen und grafische Literatur über das Zusammenspiel von Bildausschnitt, Perspektive, Montage und Ton und verorte ihre Aussage im gesellschaftlichen Diskurs.",
+		"lehrplan": "D11 · 2.4",
+		"check": {
+			"wrong": "Bei einer Filmanalyse nur die Handlung nacherzählen, ohne Kamera, Schnitt und Ton zu deuten",
+			"explanation": "Filmanalyse untersucht die filmischen Mittel (Einstellungsgröße, Perspektive, Montage, Ton) und belegt an ihnen ihre Deutungshypothese."
+		},
+		"cases": [
+			{
+				"prompt": "Welches Zusammenspiel zeigt der Schnitt von der Detailaufnahme (Einstellung 2) zur Aufsicht-Großaufnahme (Einstellung 3)?",
+				"options": [
+					"Das verdeckte Zerknüllen des Zeugnisses und der herabblickende Kamerawinkel machen Leistungsdruck und Scham ohne ein einziges gesprochenes Wort sichtbar.",
+					"Es zeigt reine Freude über eine bestandene Prüfung.",
+					"Die Aufsicht lässt die Schülerin übermächtig und triumphierend erscheinen."
+				],
+				"answer": "Das verdeckte Zerknüllen des Zeugnisses und der herabblickende Kamerawinkel machen Leistungsdruck und Scham ohne ein einziges gesprochenes Wort sichtbar.",
+				"feedback": "Subjektive Tonhervorhebung beim Papierknistern, Blickvermeidung und leichte Aufsicht verdichten inneren Druck und Ausweglosigkeit."
+			},
+			{
+				"prompt": "Wie verortest du eine solche Sequenz im gesellschaftlichen Diskurs?",
+				"options": [
+					"Sie diskutiert, wie schulische Leistungsbewertung und Angst vor Versagen das Selbstbild junger Menschen unter Druck setzen.",
+					"Sie beweist, dass Backsteinbauten architektonisch stabil sind.",
+					"Sie hat außer der Papierfarbe keinerlei Bezug zu gesellschaftlichen Fragen."
+				],
+				"answer": "Sie diskutiert, wie schulische Leistungsbewertung und Angst vor Versagen das Selbstbild junger Menschen unter Druck setzen.",
+				"feedback": "So rückt der Film aus dem Einzelfall in die gesellschaftliche Debatte über Leistungsdruck und Erwartungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere eine Deutungshypothese zu dem Sequenzprotokoll und belege sie an drei konkreten filmischen Mitteln (Raum/Totale, Detail/Ton, Perspektive/Montage).",
+				"model": "Deutungshypothese: Die Sequenz zeigt die innere Überforderung durch schulischen Leistungsdruck, die sich hinter äußerer Schweigsamkeit verbirgt. Beleg 1: Die einleitende Totale lässt die Jugendlichen vor dem mächtigen Backsteingebäude klein wirken und markiert den Druck der Institution. Beleg 2: Die Detailaufnahme mit verstärktem Papierknistern macht das Verbergen des zerknüllten Zeugnisses körperlich spürbar. Beleg 3: Die abschließende leichte Aufsicht auf das wegschauende Gesicht und der harte Schwarzschnitt brechen jede leichte Lösung ab.",
+				"criteria": [
+					"Klare Deutungshypothese aufgestellt",
+					"Alle drei Einstellungen präzise gedeutet",
+					"Ton und Schnitt in die Deutung einbezogen"
+				]
+			},
+			"2": {
+				"prompt": "Übertrage die Aussage dieser drei Einstellungen in die Planung einer Graphic-Novel-Seite (drei Panels) oder erläutere, was eine Graphic Novel an derselben Stelle anders löst als der Film.",
+				"model": "In einer Graphic Novel ersetzt die Größe und Anordnung der Panels auf derselben Seite die zeitliche Dauer des Films: Oben füllt ein breites Quer-Panel den grauen Schulhof mit dem großen Gebäude und winzigen Figuren am unteren Rand. Darunter schneidet ein schmales, hochformatiges Panel nah auf die Hand in der Tasche; das Geräusch wird durch gezackte Lettering-Schrift („KNISTER“) zwischen den Fingern visualisiert. Unten rechts folgt ein eng gerahmtes, fast schwarzes Panel auf das abgewandte Gesicht. Anders als der Film lässt die Seite alle drei Ebenen zugleich sichtbar stehen, sodass die Lesenden das Zerknüllen und die Einsamkeit gleichzeitig im Blick behalten.",
+				"criteria": [
+					"Panel-Größen und Seitenaufbau konkret entworfen",
+					"Ersatz für Ton und Montage schlüssig gelöst",
+					"Eigenart der Graphic Novel gegenüber dem Film benannt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Drei Einstellungen einer Filmsequenz",
+			"frames": [
+				{
+					"label": "Hof und Dominanz",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Zerknülltes Zeugnis",
+					"shot": "detail",
+					"motif": "blatt"
+				},
+				{
+					"label": "Schweigende Scham",
+					"shot": "gross"
+				}
+			],
+			"steps": [
+				{
+					"label": "Totale",
+					"text": "Kleine Figuren im grauen Raum",
+					"detail": "Der weite Blick legt das Gewicht auf das übermächtige Schulgebäude und die Distanz.",
+					"blocks": [
+						{
+							"text": "Hohe Mauer, schmale Figuren am Rand",
+							"label": "Einstellung 1",
+							"tone": "detail"
+						},
+						{
+							"text": "Ohnmacht vor Institution",
+							"label": "Wirkung",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Detail & Ton",
+					"text": "Verborgenes Blatt im Fokus",
+					"detail": "Die Detailaufnahme der Hand und das laute Knistern legen den inneren Konflikt bloß.",
+					"blocks": [
+						{
+							"text": "Hand zerknüllt Zeugnis verdeckt",
+							"label": "Einstellung 2",
+							"tone": "predicate"
+						},
+						{
+							"text": "Subjektiv verstärktes Geräusch",
+							"label": "Ton",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Groß & Schnitt",
+					"text": "Aufsicht und hartes Schwarzbild",
+					"detail": "Blick von schräg oben und abrupter Abbruch verorten das Problem als tiefen Druck.",
+					"blocks": [
+						{
+							"text": "Leichte Aufsicht, starrer Seitenblick",
+							"label": "Einstellung 3",
+							"tone": "predicate"
+						},
+						{
+							"text": "Diskurs: Versagensangst und Erwartung",
+							"label": "Kontext",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "28 Sekunden Sequenz ohne Tonspur",
+						"label": "Rohmaterial",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Analysiert im Kurs eine vollständige Kurzfilmsequenz oder Graphic Novel und diskutiert im Anschluss eure Deutungshypothesen."
+	}
+]

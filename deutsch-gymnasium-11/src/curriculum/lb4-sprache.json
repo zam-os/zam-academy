@@ -1,0 +1,1183 @@
+[
+	{
+		"id": "d11-gegenwartssprache-varietaeten",
+		"stage": "sprache",
+		"title": "Entwicklungstendenzen der deutschen Gegenwartssprache",
+		"skill": "Untersuche Sprachvarietäten und Muster des Sprachwandels auch unter digitalem Einfluss deskriptiv statt vorschnell abzuwerten.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Als Wiederholung aus Deutsch 10 kennst du bereits grundlegende Sprachregister und äußere Einflüsse wie Lehnwörter und Anglizismen. In der 11. Klasse reflektierst du ausgewählte Entwicklungstendenzen der deutschen Gegenwartssprache wissenschaftlich-deskriptiv: Sprache ist kein starres Denkmal, das „verfällt“, sondern ein sich anpassendes System aus Varietäten — neben der Standardsprache stehen Dialekte, Fachsprachen, Jugendsprache und digitale Schreibweisen.",
+			"Beispiel aus einer Untersuchung zu Chat- und Kurznachrichten: Ausdrücke wie „cringe“, „lost sein“ oder Verkürzungen wie „können wir kurz telen?“ zeigen kein Verarmen der Grammatik, sondern Ökonomie und Gruppenmarkierung im Nähebereich. Die Verben und Sätze beugen sich weiter regulär nach deutschen Mustern („ich habe gestreamt“, „sie hat ihn geghostet“). Entscheidend ist nicht ein Pauschalverbot, sondern Registerkompetenz: Im Chat mit Freunden zählt Schnelligkeit; in einer Seminararbeit verlangt die Kommunikationssituation Standardsprache."
+		],
+		"material": "Drei Belege aus der deutschen Gegenwartssprache (2026):\n1. Jugend- und Netzsprache: „Das Interview war maximal unangenehm, richtig cringe, aber der Stream danach hat geglänzt.“\n2. Digitale Wortbildung: „Ich habe das Dokument hochgeladen, geteilt und zweimal gedownloadet.“\n3. Fach- und Bildungssprache: „Die Korpusanalyse belegt eine Produktivität englischstämmiger Verbstämme im deutschen Flexionssystem.“",
+		"materialLabel": "Drei Sprachbelege im Vergleich",
+		"sourceIds": [
+			"dwds",
+			"lehrplan"
+		],
+		"takeaway": "Untersuche Sprachwandel und Varietäten beschreibend (Integration in die deutsche Grammatik, Ökonomie, Gruppenbezug) und entscheide situativ nach Register statt pauschal über „Sprachverfall“ zu klagen.",
+		"lehrplan": "D11 · 4.1",
+		"check": {
+			"wrong": "Jedes aus dem Englischen übernommene oder im Netz entstandene Wort grundsätzlich als Zerstörung der deutschen Sprache verurteilen",
+			"explanation": "Die Sprachwissenschaft beschreibt solche Entwicklungen deskriptiv: Entlehnungen werden in die deutsche Grammatik eingebaut und erfüllen im richtigen Register klare Funktionen."
+		},
+		"cases": [
+			{
+				"prompt": "Was beweist die Form „gedownloadet“ in Beleg 2 über das grammatische System des Deutschen?",
+				"options": [
+					"Das englische Lehnwort wird vollständig in die deutsche Partizip-II-Bildung („ge- … -t“) integriert, statt die Grammatik aufzulösen.",
+					"Die deutsche Sprache kennt keine Vorsilbe „ge-“ mehr.",
+					"Der Sprecher kann keine Verben konjugieren."
+				],
+				"answer": "Das englische Lehnwort wird vollständig in die deutsche Partizip-II-Bildung („ge- … -t“) integriert, statt die Grammatik aufzulösen.",
+				"feedback": "Fremde Stämme werden regelmäßig nach deutschen Flexionsregeln gebeugt — ein klassisches Muster produktiven Sprachwandels."
+			},
+			{
+				"prompt": "Wie beurteilst du den Satz in Beleg 1 für eine schriftliche Sachtextanalyse im Unterricht?",
+				"options": [
+					"Im privaten Chat funktional als Ausdruck von Nähe und Wertung, in einer schulischen Analyse jedoch ein Registerbruch gegenüber der Bildungssprache.",
+					"Als einzig zulässigen Stil für wissenschaftliche Seminararbeiten.",
+					"Als unverständliche Geheimschrift ohne jede syntaktische Regel."
+				],
+				"answer": "Im privaten Chat funktional als Ausdruck von Nähe und Wertung, in einer schulischen Analyse jedoch ein Registerbruch gegenüber der Bildungssprache.",
+				"feedback": "Sprachbewusstsein prüft Angemessenheit: Was im schnellen Austausch passt, verfehlt den Anspruch einer formalen Analyse."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Beschreibe an den drei Materialbelegen jeweils zwei konkrete sprachliche Merkmale (Varietät, Wortbildung/Flexion, situative Angemessenheit) ohne Pauschalwertung.",
+				"model": "Beleg 1 gehört zur Jugend- und Netzsprache: Auffällig sind der entlehnte Wertungsausdruck „cringe“ und das steigernde „maximal unangenehm“; die Kommunikation zielt auf schnelle emotionale Einordnung im Freundeskreis. Beleg 2 zeigt digitale Wortbildung und Integration: Das Verb „downloaden“ bildet regulär das deutsche Partizip „gedownloadet“ und kombiniert es mit heimischen Partikelverben („hochgeladen“). Beleg 3 nutzt Fach- und Bildungssprache („Korpusanalyse“, „Flexionssystem“), um Sachverhalte exakt, knapp und allgemeingültig in Schule oder Wissenschaft zu fassen.",
+				"criteria": [
+					"Alle drei Varietäten treffend eingeordnet",
+					"Konkrete sprachliche Merkmale benannt",
+					"Situative Angemessenheit deskriptiv bestimmt"
+				]
+			},
+			"2": {
+				"prompt": "Nimm Stellung zu der verbreiteten These „Jugendliche und soziale Medien ruinieren die deutsche Sprache“ — unterscheide dabei zwischen Wandelmustern im Wortschatz (Anglizismen, Kurzwörter) und gleichbleibender grammatischer Systematik sowie Registerwechsel.",
+				"model": "Die These vom Sprachverfall verwechselt Wandel im Wortschatz und in der Nähekommunikation mit dem Verlust sprachlicher Fähigkeiten. Zwar beschleunigen digitale Medien den Umlauf englischer Ausdrücke, Emojis und knapper Abkürzungen; zugleich zeigt sich gerade in Formen wie „geghostet“ oder „likte“, dass Sprecherinnen und Sprecher die deutsche Verb- und Satzgrammatik sicher auf neues Wortmaterial anwenden. Auch früher nahm das Deutsche viele Wörter aus dem Französischen oder Lateinischen auf, ohne daran zugrunde zu gehen. Entscheidend ist nicht, ob Jugend- und Netzvarietäten gesprochen werden, sondern ob junge Menschen den Wechsel zwischen Chat-Sprache und präziser Standardsprache in Bildung und Beruf bewusst beherrschen.",
+				"criteria": [
+					"Wortschatzwandel von Grammatiksystem getrennt",
+					"Historischen Vergleich oder Integrationsbeleg genutzt",
+					"Registerkompetenz als Maßstab begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Varietäten der Gegenwartssprache",
+			"steps": [
+				{
+					"label": "Nähe & Netz",
+					"text": "Schnelle Bewertung im Chat",
+					"detail": "Jugend- und Netzsprache markiert Gruppenzugehörigkeit und spart Zeichen, bleibt aber situativ begrenzt.",
+					"blocks": [
+						{
+							"text": "„maximal unangenehm, richtig cringe“",
+							"label": "Ausdruck",
+							"tone": "predicate"
+						},
+						{
+							"text": "Nähekommunikation, Gruppenbezug",
+							"label": "Funktion",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Integration",
+					"text": "Deutsche Grammatik steuert Lehnwörter",
+					"detail": "Fremdstämme werden nach deutschen Regeln flektiert („gedownloadet“, „gepostet“).",
+					"blocks": [
+						{
+							"text": "ge- + download + -et",
+							"label": "Flexion",
+							"tone": "subject"
+						},
+						{
+							"text": "Systemstabilität statt Chaos",
+							"label": "Einsicht",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Distanz & Fach",
+					"text": "Präzision in Wissenschaft & Beruf",
+					"detail": "Fachtexte und Analysen verlangen eindeutige Terminologie und komplexe Sätze.",
+					"blocks": [
+						{
+							"text": "„Korpusanalyse“ / „Flexionssystem“",
+							"label": "Register",
+							"tone": "subject"
+						},
+						{
+							"text": "Registerwechsel beherrschen",
+							"label": "Kompetenz",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Pauschale Klage über „Sprachverfall“",
+						"label": "Vorurteil",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-manipulation-filterblasen",
+		"stage": "sprache",
+		"title": "Manipulation, Filterblasen und Fake News analysieren",
+		"skill": "Analysiere und bewerte unfaire, persuasive und manipulative Sprachmechanismen wie Filterblasen und Fake News kommunikationstheoretisch.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Persuasion versucht durch gute Gründe zu überzeugen — Manipulation dagegen will die freie Prüfung umgehen. Im digitalen Raum wirken mehrere Mechanismen zusammen: Emotionale Trigger-Wörter („Verrat“, „Skandal“) lösen sofortige Erregung aus; algorithmische Filterblasen zeigen überwiegend bestätigende Positionen; und gezielt gestreute Falschmeldungen (Fake News) mischen ein echtes Detail (etwa einen echten Ortsnamen oder ein altes Foto) mit einer erfundenen Schlussfolgerung.",
+			"Kommunikationstheoretisch zeigt sich diese Strategie über den Appell- und Beziehungsaspekt (Schulz von Thun) sowie über Illokutionsverschiebungen: Eine Meldung tarnt sich an der Oberfläche als sachliche Information (Darstellungsfunktion), zielt in Wahrheit aber auf Empörung, Spaltung („wir gegen die da oben“) und schnelles Weiterleiten, bevor der Wahrheitsanspruch überprüft wird."
+		],
+		"material": "Social-Media-Meldung (Text + geteiltes Symbolfoto):\n„EILMELDUNG: Jetzt ist es raus! Ab nächstem Herbst werden Schulbibliotheken heimlich durch leere Tablet-Räume ersetzt — alle gedruckten Klassiker sollen verschwinden! Teile das sofort, solange man den Beitrag noch nicht gelöscht hat!“\nZusatzprüfung: Das verlinkte Dokument nennt lediglich eine neue WLAN-Verkabelung im Altbau; kein einziges Buch wird ausgesondert.",
+		"materialLabel": "Manipulativer Netzbeitrag mit Prüfvermerk",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Durchschaue manipulative Beiträge, indem du versteckte Appelle von Faktenbehauptungen trennst, Wut-Trigger sowie Verschwörungsrahmen markierst und Primärquellen gegenprüfst.",
+		"lehrplan": "D11 · 4.1",
+		"check": {
+			"wrong": "Den Zusatz „Teile das sofort, solange er noch nicht gelöscht ist“ als Beweis dafür lesen, dass die Behauptung geheim und deshalb wahr sein muss",
+			"explanation": "Dringlichkeitsdruck und angedeutete Zensur sind typische Manipulationssignale, die kritische Gegenprüfung blockieren sollen."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher kommunikative Trick steckt hinter der Verbindung von „EILMELDUNG“, „heimlich“ und „solange man … nicht gelöscht hat“?",
+				"options": [
+					"Künstlicher Zeitdruck, Erregung und Verschwörungsverdacht sollen das ruhige Nachprüfen der Quelle verhindern.",
+					"Es handelt sich um die nüchterne Zusammenfassung einer technischen Bauausschreibung.",
+					"Die Formulierung fordert explizit zu einer ausführlichen Quellenprüfung auf."
+				],
+				"answer": "Künstlicher Zeitdruck, Erregung und Verschwörungsverdacht sollen das ruhige Nachprüfen der Quelle verhindern.",
+				"feedback": "Wer Angst vor angeblicher Löschung schürt, lenkt die Appellebene auf reflexhaftes Weiterleiten statt Prüfen."
+			},
+			{
+				"prompt": "Wie greift die Filterblasen-Dynamik in solche Falschmeldungen ein?",
+				"options": [
+					"Wenn Nutzende wütende Meldungen liken oder kommentieren, spielt der Algorithmus ihnen immer mehr ähnlich empörende Zuspitzungen aus derselben Richtung aus.",
+					"Filterblasen prüfen automatisch jeden Buchstaben einer Meldung auf ihren Wahrheitsgehalt.",
+					"Filterblasen zwingen Plattformen dazu, ausschließlich nüchterne Primärquellen anzuzeigen."
+				],
+				"answer": "Wenn Nutzende wütende Meldungen liken oder kommentieren, spielt der Algorithmus ihnen immer mehr ähnlich empörende Zuspitzungen aus derselben Richtung aus.",
+				"feedback": "Hohe Erregung erzeugt Interaktion, und algorithmische Auswahl verstärkt einseitige Bestätigungsschleifen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere den abgedruckten Netzbeitrag anhand von drei manipulativen Mechanismen (Wortwahl/Emotionalisierung, Verhältnis zu den vier Kommunikationsseiten und Fake-News-Technik gegenüber dem Zusatzbefund) und bewerte seine Wirkung.",
+				"model": "1. Wortwahl und Trigger: „EILMELDUNG“, „heimlich“ und „alle … verschwinden“ übertreiben maßlos und erzeugen Empörung. 2. Kommunikationstheoretische Ebene: Während der Post auf der Sachebene einen angeblichen Skandal vorgibt, dominiert tatsächlich der Appell („Teile das sofort!“) und auf der Beziehungsseite die Spaltung gegen ein unbestimmtes „man“. 3. Fake-News-Mechanik: Aus einer realen Baumaßnahme (WLAN-Verkabelung im Altbau) wird eine völlig erfundene Büchervernichtung konstruiert. Die Bewertung fällt eindeutig negativ aus: Der Beitrag will keine Aufklärung, sondern Reichweite durch Angst und Misstrauen.",
+				"criteria": [
+					"Sprachliche Trigger genau belegt",
+					"Kommunikationsmodell zur Analyse genutzt",
+					"Verhältnis von wahrem Kern und Erfindung bewertet"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe eine sachliche Richtigstellung für die Schulöffentlichkeit (ca. 5 Sätze), die ohne Überheblichkeit zeigt, was wirklich in dem Dokument steht und woran man künftig solche Falschmeldungen erkennt.",
+				"model": "Der derzeit kursierende Beitrag behauptet, unsere Schule schaffe alle gedruckten Bücher ab; diese Darstellung trifft nicht zu. Im öffentlichen Bauprotokoll steht lediglich, dass während der Ferien neue WLAN-Leitungen in der Bibliothek verlegt werden — sämtliche Buchbestände bleiben vollständig erhalten. Bitte achtet beim Lesen ähnlicher Meldungen auf drei Warnsignale: fehlende genaue Quellenangabe, drastische Pauschalwörter wie „alle“ oder „heimlich“ sowie die Aufforderung zum sofortigen Teilen vor einer Überprüfung. Im Zweifel hilft ein direkter Blick in das verlinkte Originaldokument.",
+				"criteria": [
+					"Sachverhalt klar und ohne Spottrhetorik korrigiert",
+					"Warenkern und Erfindung sauber getrennt",
+					"Drei konkrete Prüfmerkmale mitgegeben"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Wirkungskreis manipulativer Kommunikation",
+			"constellation": {
+				"figures": [
+					"Verzerrung",
+					"Emotion/Wut",
+					"Algorithmus",
+					"Lesende"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Trigger schüren Empörung"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Klicks stärken Filterblase"
+					},
+					{
+						"from": 3,
+						"to": 0,
+						"label": "Quellenprüfung stoppt Kette"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Trigger",
+					"text": "Verzerrung weckt Empörung",
+					"detail": "Halbwahrheit („WLAN-Bau“) + Reizwörter („heimlich“, „EILMELDUNG“) lösen Wut aus.",
+					"blocks": [
+						{
+							"text": "Realer Kern + erfundene Gefahr",
+							"label": "Fake News",
+							"tone": "predicate"
+						},
+						{
+							"text": "Empörung schlägt Prüfung",
+							"label": "Effekt",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Schleife",
+					"text": "Filterblase verstärkt Reichweite",
+					"detail": "Jedes schnelle Teilen und Kommentieren belohnt weitere einseitige Beiträge im Feed.",
+					"blocks": [
+						{
+							"text": "„Teile sofort, sonst gelöscht!“",
+							"label": "Druck",
+							"tone": "predicate"
+						},
+						{
+							"text": "Algorithmus verengt Sichtfeld",
+							"label": "Filterblase",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Gegenmittel",
+					"text": "Quellenkritik bricht Dynamik",
+					"detail": "Wer vor dem Weiterleiten das verlinkte Original prüft, durchbricht die Manipulation.",
+					"blocks": [
+						{
+							"text": "Originaldokument kurz gegenchecken",
+							"label": "Schutz",
+							"tone": "subject"
+						},
+						{
+							"text": "Bewertung auf Sachebene gründen",
+							"label": "Haltung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ungeprüfte Eilmeldung im Feed",
+						"label": "Start",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-texte-in-medien",
+		"stage": "sprache",
+		"title": "Textbeschaffenheit in verschiedenen Medien nutzen",
+		"skill": "Untersuche, wie Print, Hypertext und soziale Medien Texte unterschiedlich strukturieren, und wende diese Erkenntnis auf eigene Produktionen an.",
+		"bindings": [
+			"4.1"
+		],
+		"paragraphs": [
+			"Derselbe Inhalt funktioniert auf einer gedruckten Zeitungsseite anders als in einem Online-Artikel oder einer Folienreihe. Ein Print-Essay erwartet lineare Ausdauer: Die Gedankenkette entfaltet sich über längere Absätze von oben nach unten. Ein digitaler Hypertext dagegen baut auf schnelle Orientierung — mit aussagekräftigem Einstieg (Lead), Zwischenüberschriften, kurzen Absätzen, sichtbaren Links auf Originaldokumente und eingebetteten Grafiken.",
+			"Noch stärker verdichten soziale Medien oder Präsentationsfolien: Hier muss oft schon der erste Satz fesseln, bevor Lesende abspringen. Wer diese mediale Beschaffenheit kennt, überträgt sie gezielt auf die eigene Textproduktion — schreibt also in einer Online-Handreichung keine unstrukturierten Textblöcke von 35 Zeilen, sondern gliedert visuell mit klaren Abschnittsüberschriften und sprechenden Links, ohne dabei gedankliche Tiefe preiszugeben."
+		],
+		"material": "Ein ungeeigneter Entwurf für die Schul-Webseite (als durchgehender Block ohne Absätze und Links):\n„Am 14. November findet unsere diesjährige Wissenschaftswoche für alle Kurse der elften Jahrgangsstufe statt und dabei erforschen alle Schülerinnen und Schüler fünf Tage lang selbständige Fragen zum Thema Wasser und Klimawandel und außerdem gibt es am Freitag um 16 Uhr im großen Saal eine öffentliche Abschlusspräsentation zu der Eltern herzlich willkommen sind und wer noch die Anmeldeliste für die Arbeitsräume sucht findet diese irgendwo im internen Schulportal oder fragt vorher im Sekretariat.“",
+		"materialLabel": "Unstrukturierter Online-Entwurf",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Passe Textbau, Absatzlänge, Zwischenüberschriften und Verweise gezielt an das jeweilige Medium an — linear im Aufsatz, modular mit klaren Einstiegen und Links im digitalen Raum.",
+		"lehrplan": "D11 · 4.1",
+		"check": {
+			"wrong": "Einen 25-zeiligen Schachtelsatz unverändert auf eine Webseite, ein Plakat und einen Aufsatz kopieren",
+			"explanation": "Jedes Medium hat eigene Lesegewohnheiten: Print fordert kohärente Linien, Online-Texte nutzen Scannbarkeit, klare Strukturblöcke und direkte Links."
+		},
+		"cases": [
+			{
+				"prompt": "Warum scheitert der abgedruckte Entwurf an der Beschaffenheit einer Webseite?",
+				"options": [
+					"Er versteckt drei unterschiedliche Infos (Termin, Eltern-Einladung, Raumanmeldung) in einem einzigen Bandwurmsatz ohne Überschriften, Absätze oder direkten Link.",
+					"Weil der 14. November ein unpassender Termin ist.",
+					"Weil Webseiten grundsätzlich überhaupt keine ganzen Sätze enthalten dürfen."
+				],
+				"answer": "Er versteckt drei unterschiedliche Infos (Termin, Eltern-Einladung, Raumanmeldung) in einem einzigen Bandwurmsatz ohne Überschriften, Absätze oder direkten Link.",
+				"feedback": "Auf Bildschirmen überfliegen Nutzende zuerst die Kernaussagen; ohne Scannbarkeit gehen Einladung und Raumanmeldung unter."
+			},
+			{
+				"prompt": "Was bedeutet der Begriff „Hypertext“ für die Textstrukturierung online?",
+				"options": [
+					"Nichtlineare Verknüpfung von klaren Textmodulen über gezielte Verweise (Links) auf weiterführende Dokumente",
+					"Ein Text, der besonders laut und übertrieben geschrieben wird",
+					"Eine Datei, die gar keine Überschriften hat"
+				],
+				"answer": "Nichtlineare Verknüpfung von klaren Textmodulen über gezielte Verweise (Links) auf weiterführende Dokumente",
+				"feedback": "Hypertext strukturiert Inhalte modular und verknüpft Haupttext direkt mit weiterführenden Quellen oder Formularen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Baue den Entwurf für die Schul-Webseite medienangemessen um: mit knackiger Überschrift, knappem Lead-Satz, drei übersichtlichen Strukturpunkten (Was, Abschlussabend, Anmeldung) und sprechendem Link-Hinweis.",
+				"model": "Wissenschaftswoche Jahrgangsstufe 11: Wasser und Klimawandel\nVom 14. bis 18. November forschen alle elften Klassen fünf Tage lang eigenständig zu fachübergreifenden Fragen rund um Wasser und Klima.\n– Projektauftakt und Arbeitsphase: Montag bis Donnerstag in den Kursräumen.\n– Öffentliche Abschlusspräsentation: Freitag, 18. November, 16:00 Uhr in der Aula — Eltern und Gäste sind herzlich eingeladen.\n– Raumbuchung: Die Kurse tragen ihre Arbeitsräume ab sofort in der Anmeldeliste im Schulportal (Bereich Wissenschaftswoche) ein.",
+				"criteria": [
+					"Überschrift und kurzer Lead gesetzt",
+					"Infos übersichtlich gegliedert und verkürzt",
+					"Verweis statt vagem „irgendwo“ präzisiert"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche an einem eigenen Beispiel (z. B. einer Literaturvorstellung zu Goethes „Werther“), wie du denselben Inhalt einmal für eine gedruckte Schülerzeitung und einmal als dreiteiligen digitalen Kurzpost oder Online-Beitrag gestaltest.",
+				"model": "Gedruckte Schülerzeitung: Ein linear aufgebauter Text von etwa einer Seite beginnt mit einem Zitat aus dem Brief vom 10. Mai, entfaltet im Mittelteil den Konflikt zwischen Naturbegeisterung und Gefühlsüberforderung in ausformulierten Absätzen und schließt mit einer Leseempfehlung. Digitaler Online-Beitrag: Er startet mit einer Frage-Schlagzeile („Kann ein 250 Jahre alter Briefroman heute noch berühren?“), setzt darunter drei kompakte Karten („1. Der Rausch am 10. Mai“, „2. Warum Werther nicht mehr zeichnet“, „3. Parallele zu heutigen Tagebuch-Feeds“) und verlinkt direkt auf den gemeinfreien Volltext bei Projekt Gutenberg.",
+				"criteria": [
+					"Linearen Printaufbau sauber skizziert",
+					"Modulare Online-Struktur konkret entworfen",
+					"Mediale Unterschiede schlüssig begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Inhalt in drei medialen Textformen",
+			"steps": [
+				{
+					"label": "Print / Aufsatz",
+					"text": "Linearer Gedankengang",
+					"detail": "Längere zusammenhängende Absätze mit fließenden Übergängen tragen tiefes Ausführen.",
+					"blocks": [
+						{
+							"text": "Entfaltete Argumentationskette",
+							"label": "Struktur",
+							"tone": "subject"
+						},
+						{
+							"text": "Konzentriertes Lesen von oben nach unten",
+							"label": "Rezeption",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Online / Web",
+					"text": "Modularer Hypertext",
+					"detail": "Lead, Zwischenüberschriften, kurze Blöcke und sprechende Links ermöglichen schnelles Finden.",
+					"blocks": [
+						{
+							"text": "Lead + Blöcke + Direktlink",
+							"label": "Struktur",
+							"tone": "predicate"
+						},
+						{
+							"text": "Scannbar und verzweigbar",
+							"label": "Rezeption",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Präsentation / Feed",
+					"text": "Verdichteter Kernimpuls",
+					"detail": "Minimaler Text auf der Fläche lenkt den Blick auf die Kernfrage oder das Bild.",
+					"blocks": [
+						{
+							"text": "Kernaussage in maximal 12 Wörtern",
+							"label": "Struktur",
+							"tone": "subject"
+						},
+						{
+							"text": "Mündliche oder verlinkte Vertiefung",
+							"label": "Ergänzung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Ein langer Bandwurmsatz für alles",
+						"label": "Medienblind",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-sprache-verstaendigung",
+		"stage": "sprache",
+		"title": "Sprache als Verständigungsmittel und Zeichensystem",
+		"skill": "Reflektiere Sprache als konventionelles Zeichensystem und erkläre Verständigung mithilfe von Bühlers Organonmodell.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Sprache ist kein einfaches Transportrohr, das fertige Gedanken verlustfrei von einem Kopf in den anderen schiebt. Nach dem Sprachpsychologen Karl Bühler erfüllt jedes sprachliche Zeichen (Organon = Werkzeug) im Gespräch gleichzeitig drei Funktionen zwischen Sender, Empfänger und Gegenstand: Darstellung (es bezeichnet Sachverhalte der Welt), Ausdruck (es verrät Gefühle oder Haltungen des Senders) und Appell (es will beim Empfänger eine Reaktion auslösen).",
+			"Hinzu kommt der Zeichencharakter der Sprache: Zwischen Laut- oder Schriftbild (Ausdrucksseite, z. B. „Baum“) und Vorstellung (Inhaltsseite) besteht meist keine natürliche Ähnlichkeit, sondern eine gesellschaftliche Vereinbarung (Konvention). Beispiel in einem Satz wie „Das Fenster steht schon wieder offen!“: Als Darstellung beschreibt er einen Zustand; als Ausdruck zeigt er Ärger („schon wieder“); als Appell fordert er das Gegenüber auf, das Fenster zu schließen — und genau deshalb verstehen sich Menschen nur dann, wenn sie neben Wörtern auch Kontext und Konventionen teilen."
+		],
+		"material": "Drei Äußerungen in einem Kursgespräch:\n1. „Goethes Briefroman ‚Die Leiden des jungen Werther‘ erschien 1774.“\n2. „Endlich beginnen wir mit einem Text, bei dem man spürt, wie wütend und verletzlich die Figur ist!“\n3. „Schlagt bitte für den genauen Wortlaut den Brief vom 10. Mai auf.“",
+		"materialLabel": "Drei Sprechhandlungen im Organonmodell",
+		"sourceIds": [
+			"goethe-werther",
+			"lehrplan"
+		],
+		"takeaway": "Verstehe Sprache als konventionelles Zeichensystem: Nach Bühlers Organonmodell wirken Darstellung, Ausdruck und Appell in jeder Äußerung verschieden stark zusammen.",
+		"lehrplan": "D11 · 4.2",
+		"check": {
+			"wrong": "Jedes Wort hat eine von Natur aus festgelegte Ähnlichkeit zu dem Ding, das es bezeichnet",
+			"explanation": "Sprachliche Zeichen sind weitgehend konventionell (vereinbart); zudem tragen Äußerungen nach Bühler stets Darstellung, Ausdruck und Appell zugleich."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Funktion aus Bühlers Organonmodell tritt in Äußerung 2 („Endlich beginnen wir … spürt, wie wütend …!“) am stärksten hervor?",
+				"options": [
+					"Die Ausdrucksfunktion (Symptom), weil die sprechende Person vor allem ihre eigene Begeisterung und Erleichterung mitteilt",
+					"Die reine Darstellungsfunktion eines neutralen Lexikoneintrags",
+					"Ausschließlich die Bitte um Stille im Kursraum"
+				],
+				"answer": "Die Ausdrucksfunktion (Symptom), weil die sprechende Person vor allem ihre eigene Begeisterung und Erleichterung mitteilt",
+				"feedback": "Wörter wie „Endlich“ und das Ausrufezeichen machen die innere Haltung der sprechenden Person deutlich."
+			},
+			{
+				"prompt": "Warum bleibt das Verstehen bei mehrdeutigen Zeichen wie „Endlich beginnen wir“ trotzdem fragil?",
+				"options": [
+					"Weil der Empfänger aus Kontext und Tonfall schließen muss, ob daneben auch ein indirekter Appell (z. B. Kritik an den Texten vorher) mitschwingt.",
+					"Weil das Wort „endlich“ in der deutschen Grammatik kein Buchstabe ist.",
+					"Weil Darstellung niemals mit Fakten zu tun hat."
+				],
+				"answer": "Weil der Empfänger aus Kontext und Tonfall schließen muss, ob daneben auch ein indirekter Appell (z. B. Kritik an den Texten vorher) mitschwingt.",
+				"feedback": "Verständigung gelingt erst, wenn Sender und Empfänger Zeichenbedeutung und Situationskontext gemeinsam abgleichen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Ordne alle drei Äußerungen aus dem Material jeweils ihrer dominanten Funktion im Organonmodell zu (Darstellung, Ausdruck, Appell) und erkläre an einem Satz, dass auch die beiden anderen Funktionen still mitwirken.",
+				"model": "Äußerung 1 wird von der Darstellungsfunktion geprägt, weil sie sachlich Werk, Autor und Erscheinungsjahr (1774) nennt. Äußerung 2 hebt die Ausdrucksfunktion hervor, indem „Endlich“ und „spürt“ persönliche Begeisterung zeigen. Äußerung 3 setzt auf die Appellfunktion, weil der Imperativ „Schlagt … auf“ direkt zum Handeln auffordert. Dennoch wirken in Satz 3 alle drei Ebenen mit: dargestellt wird der genaue Brief vom 10. Mai, ausgedrückt wird der Wunsch nach Texttreue, und dominiert wird der Satz vom Handlungsappell.",
+				"criteria": [
+					"Alle drei Funktionen sicher unterschieden",
+					"Zuordnung durch Textmerkmale belegt",
+					"Gleichzeitigkeit aller drei Ebenen an einem Beispiel erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Erläutere an einem eigenen Missverständnis (z. B. „Hier zieht es“ oder einer Ironie-Bemerkung im Chat), warum Sprache als konventionelles Zeichensystem nur dann reibungslos verständigt, wenn neben dem Wortlaut auch gemeinsamer Kontext und Zeichenfunktion geteilt werden.",
+				"model": "Schreibt jemand im Klassen-Chat auf den Entwurf eines Partners bloß „Sehr interessant.“, meint die Ausdrucksseite aus Sicht des Senders vielleicht skeptische Zurückhaltung. Auf der reinen Wortebene verweist das konventionelle Zeichen „interessant“ jedoch auf Zustimmung (Darstellung). Da Mimik und gemeinsamer Tonfall im Chat fehlen, deutet die Empfängerin den Satz als Lob und überarbeitet ihren Text nicht weiter. Erst wenn Zeichenkonvention, gemeinsame Situation und das Verhältnis von Ausdruck und Appell zusammenpassen, gelingt Verständigung.",
+				"criteria": [
+					"Zeichenkonvention und Kontext sauber verbunden",
+					"Doppeldeutigkeit an konkretem Beispiel erklärt",
+					"Bezug zu Bühlers Funktionen oder Verstehensbedingungen hergestellt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Bühlers Organonmodell am Zeichen",
+			"constellation": {
+				"figures": [
+					"Zeichen",
+					"Sender",
+					"Empfänger",
+					"Gegenstand"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 3,
+						"label": "Darstellung (Symbol)"
+					},
+					{
+						"from": 1,
+						"to": 0,
+						"label": "Ausdruck (Symptom)"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Appell (Signal)"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Darstellung",
+					"text": "Bezug auf Welt und Sachverhalt",
+					"detail": "Als Symbol benennt das Zeichen Gegenstände und Ereignisse („Briefroman erschien 1774“).",
+					"blocks": [
+						{
+							"text": "Verweis auf Gegenstände & Sachverhalte",
+							"label": "Funktion 1",
+							"tone": "subject"
+						},
+						{
+							"text": "Sachliche Information im Fokus",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ausdruck",
+					"text": "Haltung und Gefühl des Senders",
+					"detail": "Als Symptom zeigt die Wortwahl („Endlich!“, „leider“) den inneren Zustand der sprechenden Person.",
+					"blocks": [
+						{
+							"text": "Innerlichkeit des Senders sichtbar",
+							"label": "Funktion 2",
+							"tone": "predicate"
+						},
+						{
+							"text": "Wertung und Stimmung im Fokus",
+							"label": "Wirkung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Appell",
+					"text": "Steuerung des Empfängers",
+					"detail": "Als Signal ruft das Zeichen eine Handlung oder Haltung beim Gegenüber hervor („Schlagt auf!“).",
+					"blocks": [
+						{
+							"text": "Reaktion beim Empfänger auslösen",
+							"label": "Funktion 3",
+							"tone": "subject"
+						},
+						{
+							"text": "Offene oder verdeckte Aufforderung",
+							"label": "Wirkung",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sprachliches Zeichen zwischen drei Polen",
+						"label": "Organon",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-syntax-kohaesion-deixis",
+		"stage": "sprache",
+		"title": "Syntaktische Strukturen, Pro-Formen und Deiktika",
+		"skill": "Analysiere und nutze komplexe Satzbaupläne sowie textgrammatische Verweismittel (Pro-Formen, Deiktika) für die Textgestaltung.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Im Deutschen stützt eine klare Satzarchitektur das Denken: Während gleichgeordnete Hauptsätze (Parataxe) tempo- und bildreich aufreihen, ordnet ein überlegtes Satzgefüge (Hypotaxe) Ursachen, Bedingungen und Einräumungen in Haupt- und Nebensätze. Typisch für das Deutsche ist die Satzklammer (z. B. Hilfsverb im linken Feld und Partizip oder Infinitiv ganz rechts), während das Nachfeld — die Ausklammerung hinter das Verbende — besonders lange Vergleiche oder Nebensätze entlastet.",
+			"Über die Satzgrenze hinaus knüpfen Kohäsionsmittel das Textnetz zusammen: Pro-Formen (Pronomen wie „sie“, „dessen“, „daraus“ oder Adverbien wie „deshalb“) verweisen auf bereits genannte Textgrößen zurück (anaphorisch) oder voraus (kataphorisch). Deiktika (Zeigwörter wie „hier“, „damals“, „heute“, „dieser“) verankern Raum, Zeit und Sprecherblickwinkel im Text. Beispiel: In „Hier durch die Schantz vnd Stadt / rinnt allzeit frisches Blutt“ zieht das Lokal-Deiktikon „Hier“ den Betrachter mitten auf das Schlachtfeld von 1636."
+		],
+		"material": "Textauszug zur syntaktischen und textgrammatischen Analyse:\n„Andreas Gryphius schrieb sein berühmtestes Sonett mitten im Dreißigjährigen Krieg. Hier zeigt er keine abstrakte Theorie, sondern konkrete Zerstörung vor Ort. Obwohl diese Verse fast vierhundert Jahre alt sind, wirken sie bis heute eindringlich, weil sie die Angst hinter den Zahlen spürbar machen – deutlicher als jeder nüchterne Chronikbericht.“",
+		"materialLabel": "Analysetext mit Verweisnetz",
+		"sourceIds": [
+			"gryphius-thraenen",
+			"lehrplan"
+		],
+		"takeaway": "Nutze Satzgefüge (Hypotaxe), Klammerstellung, Pro-Formen und Deiktika bewusst, um logische Beziehungen und Blickrichtungen im Text sauber zu steuern.",
+		"lehrplan": "D11 · 4.2",
+		"check": {
+			"wrong": "Jedes „sie“, „dort“ und „deshalb“ durch zwanzigfache Wiederholung desselben Substantivs ersetzen",
+			"explanation": "Pro-Formen und Deiktika verknüpfen Sätze flüssig und eindeutig; Fehler entstehen erst, wenn ein Pronomen zwei verschiedene Bezugswörter zulässt."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Fachbegriff beschreibt die Konstruktion „– deutlicher als jeder nüchterne Chronikbericht“ am Ende des letzten Satzes?",
+				"options": [
+					"Ausklammerung ins Nachfeld nach der Verbklammer („spürbar machen“), um den Vergleichssatz lesbar abzuheben",
+					"Reine Reihung zweier unverbundener Hauptsätze",
+					"Ein Satzabbruch ohne Verb"
+				],
+				"answer": "Ausklammerung ins Nachfeld nach der Verbklammer („spürbar machen“), um den Vergleichssatz lesbar abzuheben",
+				"feedback": "Der Vergleich tritt hinter das schließende Verb („spürbar machen“) und erhält dadurch besonderen Nachdruck."
+			},
+			{
+				"prompt": "Welche Funktion übernehmen „Hier“ (Satz 2) und „diese Verse“ / „sie“ (Satz 3) im Text?",
+				"options": [
+					"„Hier“ wirkt als räumlich-textuelles Deiktikon (Verweis auf das gerade genannte Sonett); „diese Verse“ und „sie“ sichern als Pro-Formen die Wiederaufnahme.",
+					"Beide Ausdrücke leiten eine zeitliche Zukunftsprognose ein.",
+					"Sie verhindern jeden inhaltlichen Bezug zwischen Satz 1 und Satz 3."
+				],
+				"answer": "„Hier“ wirkt als räumlich-textuelles Deiktikon (Verweis auf das gerade genannte Sonett); „diese Verse“ und „sie“ sichern als Pro-Formen die Wiederaufnahme.",
+				"feedback": "Deixis und Pro-Formen weben ein durchgehendes Bezugsnetz vom Sonett bis zur Schlussbewertung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere alle drei Sätze des Materials im Hinblick auf Satzbauplan (Hauptsatz vs. Hypotaxe/Klammer) sowie auf mindestens zwei Kohäsionsmittel (Deiktika oder Pro-Formen) und erkläre deren Funktion.",
+				"model": "Satz 1 eröffnet einfach und sachlich als Hauptsatz. Satz 2 schließt mit dem Deiktikon „Hier“ unmittelbar an das genannte Sonett an und spitzt durch die Antithese „keine abstrakte Theorie, sondern konkrete Zerstörung“ zu. Satz 3 entfaltet eine klare Hypotaxe: Er beginnt mit einem Konzessivsatz („Obwohl …“), verankert sich über die Pro-Formen „diese Verse“ und „sie“ sowie das Zeit-Deiktikon „bis heute“, begründet im Kausalsatz („weil …“) und entlastet die Satzklammer am Schluss durch die Ausklammerung „deutlicher als jeder nüchterne Chronikbericht“.",
+				"criteria": [
+					"Hypotaxe und Ausklammerung genau bestimmt",
+					"Zwei Pro-Formen oder Deiktika benannt",
+					"Textfunktion der Verknüpfung erklärt"
+				]
+			},
+			"2": {
+				"prompt": "Verwandle folgende holprige Hauptsatzreihe in ein gut gebautes Satzgefüge mit Konzessiv- und Kausalbeziehung, eindeutiger Pro-Form und bewusster Ausklammerung: „Lessing schrieb ein Bürgerdrama. Der Prinz hat große Macht. Der Prinz missbraucht seine Macht. Das erschüttert bis heute. Das wirkt schärfer als viele Zeitungsartikel.“",
+				"model": "Obwohl der Prinz in Lessings bürgerlichem Trauerspiel über unbegrenzte politische Macht verfügt, missbraucht er sie für rein private Wünsche — ein Verhalten, das bis heute tief erschüttert, weil es jede Verlässlichkeit zerstört, schärfer als mancher zeitgenössische Zeitungsartikel. (Alternativ als zwei klar gebaute Sätze: In seinem bürgerlichen Trauerspiel zeigt Lessing einen Prinzen, der seine unumschränkte Macht privat missbraucht. Obwohl dieses Stück aus dem Jahr 1772 stammt, erschüttert es bis heute — wirksamer als mancher aktuelle Leitartikel.)",
+				"criteria": [
+					"Konzessiv- und Begründungsgefüge sauber gebildet",
+					"Eindeutiges Verweisnetz genutzt",
+					"Vergleich gezielt ausgeklammert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Satzklammer, Pro-Form und Nachfeld",
+			"steps": [
+				{
+					"label": "Satzklammer",
+					"text": "Vorfeld · Verb 1 · Mittelfeld · Verb 2",
+					"detail": "Der Rahmen zwischen finitem Verb und Prädikatsende hält komplexe Angaben zusammen.",
+					"blocks": [
+						{
+							"text": "Obwohl diese Verse alt sind,",
+							"label": "Vorfeld",
+							"tone": "detail"
+						},
+						{
+							"text": "wirken sie",
+							"label": "Linke Klammer",
+							"tone": "predicate"
+						},
+						{
+							"text": "bis heute eindringlich",
+							"label": "Mittelfeld",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Verweisnetz",
+					"text": "Deiktika & Pro-Formen",
+					"detail": "„Hier“, „diese Verse“ und „sie“ knüpfen an das Sonett an und spannen die Zeitachse „bis heute“.",
+					"blocks": [
+						{
+							"text": "Sonett → Hier → diese Verse → sie",
+							"label": "Anaphorik",
+							"tone": "subject"
+						},
+						{
+							"text": "mitten im Krieg → bis heute",
+							"label": "Zeit-Deixis",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Ausklammerung",
+					"text": "Entlastung ins Nachfeld",
+					"detail": "Der Vergleich hinter „spürbar machen“ verhindert Schachtelung und setzt den Schlussakzent.",
+					"blocks": [
+						{
+							"text": "weil sie die Angst spürbar machen",
+							"label": "Klammerende",
+							"tone": "predicate"
+						},
+						{
+							"text": "– deutlicher als jeder Chronikbericht",
+							"label": "Nachfeld",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Satz 1–3 als Rohfolge",
+						"label": "Gefüge",
+						"tone": "detail"
+					},
+					{
+						"text": "Verknüpfungsnetz offen",
+						"label": "Prüfung",
+						"tone": "subject"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-verdichtung-abstrahierung",
+		"stage": "sprache",
+		"title": "Verdichtung und Abstrahierung gezielt einsetzen",
+		"skill": "Reflektiere Oberbegriffe, Kategorien und Nominalisierungen in ihrer Funktion und nutze sie gezielt für lineare und nichtlineare Texte.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Als Wiederholung aus Deutsch 10 hast du bereits erlebt, wie Nominalisierungen Gliederungspunkte bündeln. In der Oberstufe setzt du alle Formen der Verdichtung und Abstrahierung noch bewusster ein: Du fasst Einzelbeispiele unter einem gemeinsamen Oberbegriff zusammen („Schule, Verein, Nachhilfe“ wird zu „außerfamiliäre Lernorte“), entwickelst Kategorien für einen Vergleich oder überführst umständliche Nebensätze durch Nominalisierung in knappe Überschriften.",
+			"Zugleich kennst du die stilistische Kehrseite im linearen Fließtext: Überladene Substantivierungen („die Durchführung der Überprüfung der Beachtung der Regeln“) machen Sätze schwerfällig und verdecken, wer eigentlich handelt. Deshalb nutzt du Verdichtung hochdosiert in nichtlinearen Texten (Inhaltsverzeichnisse, Tabellen, Gliederungen, Präsentationsfolien) — und im Aufsatz gezielt dort, wo ein gedanklicher Schritt auf einen Begriff gebracht wird."
+		],
+		"material": "Schwerfälliger Satz aus einem Seminar-Entwurf vs. Präsentationsfolie:\n1. Schwerfälliger Fließtext: „Aufgrund der Nichtberücksichtigung der Überprüfung der Verlässlichkeit der Onlinequellen kommt es zur Verschlechterung der Überzeugungskraft der Darstellung.“\n2. Breite Einzelaufzählung für eine Folie: „Man sollte erst schauen, wer die Seite betreibt, und dann prüfen, ob es Studien gibt und wann sie geschrieben wurde.“",
+		"materialLabel": "Zwei Gegenpole zu Verdichtung",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze Oberbegriffe, Kategorien und Nominalisierungen konzentriert in nichtlinearen Texten (Gliederung, Folie, Tabelle), löse aber überladene Substantivketten im Fließtext wieder in klare Verben auf.",
+		"lehrplan": "D11 · 4.2",
+		"check": {
+			"wrong": "In einem Aufsatz jeden Satz mit vier aneinandergereihten Genitiv-Substantivierungen füllen, um klüger zu klingen",
+			"explanation": "Übermäßiger Nominalstil im Fließtext hemmt das Verstehen und verschleiert Handelnde; seine Stärke liegt in Gliederungen, Kategorien und Folien."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Oberbegriff bündelt die konkreten Begriffe „Blickkontakt, Körperhaltung, Stimmsenkung, Redepause“ in einer Gliederungskategorie am genauesten?",
+				"options": [
+					"Stimmliche und nonverbale Vortragsmittel",
+					"Sachen beim Reden",
+					"Gedruckte Stilmittel im Buch"
+				],
+				"answer": "Stimmliche und nonverbale Vortragsmittel",
+				"feedback": "Der Oberbegriff benennt exakt das gemeinsame Merkmal der Einzelbeobachtungen und bildet eine saubere Kategorie."
+			},
+			{
+				"prompt": "Wie verbesserst du den ersten Materialsatz für einen lesbaren Fließtext am sinnvollsten?",
+				"options": [
+					"„Wer Onlinequellen nicht auf ihre Verlässlichkeit überprüft, schwächt die Überzeugungskraft seiner gesamten Darstellung.“",
+					"„Aufgrund der Durchführung der Nichtberücksichtigung der Überprüfung entsteht eine Schwächung.“",
+					"„Es gibt Fehler beim Internet.“"
+				],
+				"answer": "„Wer Onlinequellen nicht auf ihre Verlässlichkeit überprüft, schwächt die Überzeugungskraft seiner gesamten Darstellung.“",
+				"feedback": "Aktive Verben („nicht überprüft“, „schwächt“) lösen die vierfache Genitivkette auf und bewahren dennoch den exakten Sinn."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bearbeite beide Teile des Materials gegensätzlich: Löse erstens die Nominalkette in Beispiel 1 in klares Verben-Deutsch für einen Aufsatz auf; verdichte zweitens Beispiel 2 zu einer knappen, kategorialen Folienzeile samt zwei Unterpunkten.",
+				"model": "1. Fließtext (aufgelöst): Wenn Verfasserinnen und Verfasser die Verlässlichkeit ihrer Onlinequellen nicht prüfen, schwächen sie damit die Überzeugungskraft ihrer gesamten Darstellung. 2. Nichtlineare Folie (verdichtet): Quellenprüfung vor Übernahme — a) Urheberschaft & Datum klären, b) Studienbasis & Belege verifizieren.",
+				"criteria": [
+					"Substantivkette in aktive Verben aufgelöst",
+					"Folieneintrag durch Nominalisierung gestrafft",
+					"Unterschied zwischen linearem und nichtlinearem Einsatz sichtbar"
+				]
+			},
+			"2": {
+				"prompt": "Entwickle aus sechs ungeordneten Einzelbeobachtungen zu einem Drama drei abstrahierende Oberkategorien für ein Inhaltsverzeichnis und begründe an einem Satz deiner Wahl, wann Nominalisierung auch im Fließtext hilft.",
+				"model": "Einzelbeobachtungen: schmales Wohnzimmer, unterbrochene Sätze, Cello an der Wand, Nachtgewand, Ellbogenstoß, Verweis auf die Uhrzeit. Drei Oberkategorien: 1. Raum- und Requisitenkonzeption (Wohnzimmer, Cello, Nachtgewand), 2. Dialogführung und Körpersprache (unterbrochene Sätze, Ellbogenstoß), 3. Zeitliche Zuspitzung (Uhrzeit-Verweis). Im Fließtext hilft eine maßvolle Nominalisierung genau dort, wo sie eine zuvor beschriebene Handlung bündelt: „Dieses ständige Ausweichen vor einer klaren Aussprache entlarvt den Familienkonflikt.“",
+				"criteria": [
+					"Einzelbeobachtungen schlüssig unter Kategorien gebündelt",
+					"Parallele Überschriften für nichtlinearen Text gebildet",
+					"Sinnvolle Bündelungsfunktion im Fließtext erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Dosierte Verdichtung: Fließtext vs. Folie",
+			"steps": [
+				{
+					"label": "Überladung",
+					"text": "Vier Genitive bremsen das Lesen",
+					"detail": "Substantivketten wie „Nichtberücksichtigung der Überprüfung der …“ verbergen das Subjekt.",
+					"blocks": [
+						{
+							"text": "Nichtberücksichtigung",
+							"label": "Abstraktum 1",
+							"tone": "predicate"
+						},
+						{
+							"text": "der Überprüfung",
+							"label": "Abstraktum 2",
+							"tone": "predicate"
+						},
+						{
+							"text": "der Verlässlichkeit",
+							"label": "Abstraktum 3",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Fließtext",
+					"text": "Aktive Verben schaffen Klarheit",
+					"detail": "Handelnde („wer“) und Verben („prüft“, „schwächt“) machen Kausalität unmittelbar sichtbar.",
+					"blocks": [
+						{
+							"text": "Wer Quellen nicht prüft,",
+							"label": "Bedingung",
+							"tone": "subject"
+						},
+						{
+							"text": "schwächt",
+							"label": "Klares Verb",
+							"tone": "predicate"
+						},
+						{
+							"text": "seine Überzeugungskraft.",
+							"label": "Folge",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Folie/Plan",
+					"text": "Kategorie & Oberbegriff verdichten",
+					"detail": "Auf Folien und in Gliederungen sparen Nomen und Kategorien Raum und zeigen Systematik.",
+					"blocks": [
+						{
+							"text": "Quellenkritik (Kategorie)",
+							"label": "Oberbegriff",
+							"tone": "subject"
+						},
+						{
+							"text": "Urheber · Datum · Belege",
+							"label": "Stichpunkte",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Rohgedanke zur Quellenprüfung",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					},
+					{
+						"text": "Medium bestimmt Dichte",
+						"label": "Prinzip",
+						"tone": "subject"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-wortschatz-nachschlagewerke",
+		"stage": "sprache",
+		"title": "Wortschatz und Ausdruck mit Nachschlagewerken ausbauen",
+		"skill": "Erweitere deinen aktiven und passiven Wortschatz durch anspruchsvolle Texte sowie analoge und digitale Nachschlagewerke wie das DWDS.",
+		"bindings": [
+			"4.2"
+		],
+		"paragraphs": [
+			"Zwischen passivem Wortschatz (Wörter, die du beim Lesen verstehst) und aktivem Wortschatz (Wörter, die du selbst treffsicher einsetzt) klafft oft eine Lücke — und gerade bei Texten des 17. und 18. Jahrhunderts ändern vertraute Wörter ihre historische Bedeutung. Im „DWDS“ (Digitales Wörterbuch der deutschen Sprache) oder in etymologischen und Stil-Wörterbüchern siehst du nicht nur die heutige Bedeutung, sondern auch Wortgeschichte, Kollokationen (typische Wortverbindungen) und zeitliche Gebrauchsverläufe.",
+			"Beispiel aus unseren Primärtexten: Wenn Lessing im ersten Auftritt der „Emilia Galotti“ schreibt „Viel gefodert“ oder im „Abend“ bei Gryphius „Wie ist die Zeit verthan!“, ersetzt kein oberflächliches Raten das Nachschlagen. Und beim eigenen Formulieren hebt der Blick ins Synonyme- und Kollokationsfeld das Ausdrucksvermögen: Statt fünfmal „sagen“ oder „zeigen“ präzisierst du je nach Kontext durch „einräumen“, „unterstellen“, „entlarven“ oder „zurückweisen“."
+		],
+		"material": "Textstellen mit alten oder unscharfen Ausdrücken:\n1. Barock/Aufklärung: „Wie ist die Zeit verthan!“ (Gryphius, 1650) — „ein solches Mißbündniß“ (Lessing, 1772) — „in der Mess“ / „Billeter“ (Schiller, 1784).\n2. Schwammige Verben in einem Schüleraufsatz: „In seinem Kommentar sagt der Autor, dass Studien falsch sind, und er macht deutlich, dass man ihm glauben soll, obwohl er keine Belege gibt.“",
+		"materialLabel": "Wortschatzarbeit an Primär- und Schülertexten",
+		"sourceIds": [
+			"dwds",
+			"gryphius-abend",
+			"lessing-emilia",
+			"schiller-kabale",
+			"lehrplan"
+		],
+		"takeaway": "Nutze digitale und gedruckte Nachschlagewerke (wie DWDS) regelmäßig für historische Bedeutungen, Synonyme und Kollokationen — und überführe passive Treffer aktiv in eigene Sätze.",
+		"lehrplan": "D11 · 4.2",
+		"check": {
+			"wrong": "Historische Begriffe wie „verthan“ oder „Billeter“ einfach weglassen und in eigenen Aufsätzen immer dieselben fünf Allerweltsverben verwenden",
+			"explanation": "Gezieltes Nachschlagen erschließt sowohl historische Bedeutungsnuancen als auch präzisere Verben für die eigene Textproduktion."
+		},
+		"cases": [
+			{
+				"prompt": "Welchen besonderen Vorteil bietet ein digitales Nachschlagewerk wie das DWDS gegenüber einer kurzen Schnellsuche im Chat?",
+				"options": [
+					"Es dokumentiert Bedeutungsentwicklung, historische Belege, Stilschichten und typische Wortverbindungen (Kollokationen) überprüfbar.",
+					"Es schreibt fertige Aufsätze anstelle der Schülerin.",
+					"Es löscht alle veralteten Wörter aus alten Dramen."
+				],
+				"answer": "Es dokumentiert Bedeutungsentwicklung, historische Belege, Stilschichten und typische Wortverbindungen (Kollokationen) überprüfbar.",
+				"feedback": "Korpusbelege und Bedeutungsgeschichte schützen vor schiefen Bedeutungsübertragungen."
+			},
+			{
+				"prompt": "Welche Verb-Auswahl ersetzt „sagt“ und „macht deutlich“ im Material 2 am treffendsten?",
+				"options": [
+					"„unterstellt / behauptet“ und „beansprucht“, weil sie den fehlenden Beleg sprachlich exakt markieren",
+					"„flüstert“ und „malt“",
+					"„verrät“ und „feiert“"
+				],
+				"answer": "„unterstellt / behauptet“ und „beansprucht“, weil sie den fehlenden Beleg sprachlich exakt markieren",
+				"feedback": "Präzise Redewiedergabeverben („behauptet“, „unterstellt“, „beansprucht“) werten Argumente treffend durch ihre Bedeutungsnuance ein."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Formuliere den zweiten Materialsatz mit treffenderen Verben und präziser Wortwahl zweimal unterschiedlich um und erkläre jeweils kurz, welche Nuance deine Wortwahl setzt.",
+				"model": "Fassung 1 (kritisch-analytisch): In seinem Kommentar unterstellt der Autor pauschal methodische Fehler und beansprucht Glaubwürdigkeit, ohne seine Kritik durch eigene Belege zu stützen. Nuance: „unterstellt“ macht den fehlenden Nachweis bereits hörbar. Fassung 2 (neutraler): Der Verfasser bezweifelt zwar die Belastbarkeit der Studien, bleibt jedoch für seine Gegenbehauptung den empirischen Beleg schuldig. Nuance: „bezweifelt“ lässt die Frage offener und betont sachlich die Belegpflicht.",
+				"criteria": [
+					"Allerweltsverben treffsicher ersetzt",
+					"Zwei erkennbare Nuancen geschaffen",
+					"Bedeutungsunterschied selbst reflektiert"
+				]
+			},
+			"2": {
+				"prompt": "Beschreibe ein dreistufiges Vorgehen, wie du beim Lesen eines anspruchsvollen Textes aus dem 18. Jahrhundert mit dem DWDS oder einem gedruckten Bedeutungswörterbuch drei neue Ausdrücke (z. B. „Mißbündniß“, „verthan“, „Prunk“) nachhaltig vom passiven in deinen aktiven Wortschatz überführst.",
+				"model": "Schritt 1 (Erschließen im Kontext): Ich notiere das unbekannte Wort („Mißbündniß“) samt Satzumgebung, bevor ich nachschlage, um selbst eine erste Bedeutungsvermutung zu testen. Schritt 2 (Prüfen im Wörterbuch): Im DWDS oder Bedeutungswörterbuch prüfe ich Wortgeschichte, Stilschicht und Gegenbegriff (standesungleiche Verbindung aus adliger Sicht vs. gleichberechtigte Partnerschaft) sowie typische Begleitwörter. Schritt 3 (Aktiver Gebrauch): Ich bilde unmittelbar zwei eigene Analysesätze mit treffenden heutigen Nachfolge- oder Kontrastwörtern (etwa „Mesalliance“, „Standesschranke“, „unterstellen“), damit der Ausdruck beim nächsten Aufsatz abrufbar bleibt.",
+				"criteria": [
+					"Kontextvermutung vor Nachschlagen eingebaut",
+					"Wörterbuchfunktionen (Bedeutung, Kollokation, Stil) genutzt",
+					"Aktiver Transfer in eigene Sätze gesichert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom unklaren Verb zur treffsicheren Nuance",
+			"steps": [
+				{
+					"label": "Historisch",
+					"text": "Bedeutung im Kontext klären",
+					"detail": "Wörter wie „verthan“ (verbraucht/verloren) oder „Billeter“ (Briefchen) erschließen sich im Wörterbuch.",
+					"blocks": [
+						{
+							"text": "„verthan“ / „Mißbündniß“",
+							"label": "Fundstelle",
+							"tone": "detail"
+						},
+						{
+							"text": "Wortgeschichte im DWDS prüfen",
+							"label": "Werkzeug",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Auswahl",
+					"text": "Allerweltsverben ausdifferenzieren",
+					"detail": "Statt „sagt“ und „zeigt“ wählen wir zwischen „behauptet“, „räumt ein“ und „unterstellt“.",
+					"blocks": [
+						{
+							"text": "„sagt“ → behauptet / unterstellt",
+							"label": "Schärfung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zeigt Belegtiefe schon im Verb",
+							"label": "Gewinn",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Aktivierung",
+					"text": "Kollokationen selbst anwenden",
+					"detail": "Typische Wortpartner („einen Anspruch einlösen“, „einen Vorwurf entkräften“) festigen das Ausdrucksvermögen.",
+					"blocks": [
+						{
+							"text": "Treffende Verb-Nomen-Paare",
+							"label": "Kollokation",
+							"tone": "subject"
+						},
+						{
+							"text": "Passiv → aktiv verankert",
+							"label": "Ziel",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "„sagt“, „macht deutlich“, „gut“",
+						"label": "Enger Wortschatz",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-rechtschreibung-normen",
+		"stage": "sprache",
+		"title": "Rechtschreibnormen systematisch anwenden und Fehler beheben",
+		"skill": "Wende grammatikalisches und orthografisches Wissen sicher an, analysiere individuelle Fehlerschwerpunkte und reflektiere die Bedeutung sprachlicher Normen.",
+		"bindings": [
+			"4.3"
+		],
+		"paragraphs": [
+			"Sprachliche Normen sind keine Schikane, sondern eine gemeinsame Verabredung, die Missverständnisse im Beruf, in Studium und Öffentlichkeit verhindert. Wer zum Beispiel das Komma vor einem erweiterten Infinitiv oder zwischen Hauptsatz und nachgestelltem Nebensatz weglässt, oder „das/dass“ sowie Groß- und Kleinschreibung verwechselt, zwingt Lesende zum Zurückspringen im Satz. Gleichzeitig zählt gerade bei fremden historischen Schreibungen (wie „Blutt“ bei Gryphius) ein waches Bewusstsein dafür, dass sich Orthografie historisch normiert hat.",
+			"In der 11. Jahrgangsstufe trainierst du Rechtschreibung nicht mehr blind an Einzellisten, sondern über gezielte Fehleranalyse nach dem Amtlichen Regelwerk. Beispiel eines Fehlerprofils über 20 Markierungen aus zwei Oberstufenaufsätzen: 7 Fehler betrafen die Zeichensetzung (besonders Infinitivgruppen und Relativsätze), 6 die Groß- und Kleinschreibung nach Artikel- oder Signalwörtern („im Folgenden“, „nichts Gutes“), 4 die Getrennt- und Zusammenschreibung („ernst nehmen“ vs. „teilnehmen“) und 3 die Laut-Buchstaben-Ebene bei Fremdwörtern. Wer genau seine zwei häufigsten Felder kennt, prüft gezielt beim Korrekturlesen."
+		],
+		"material": "Korrekturtext mit fünf versteckten Normfehlern:\n„Wer sorgfältig recherchiert vermeidet nicht nur Fehler im großen und ganzen sondern überzeugt auch durch präzise Belege. Viele vergessen die von ihnen zitierten Studien sauber zu belegen, weil es ihnen am wichtigsten erscheint möglichst schnell fertig zu werden. Dabei hilft oft schon das konsequente gegenlesen am Ende.“",
+		"materialLabel": "Übungstext zur Fehleranalyse",
+		"sourceIds": [
+			"sprache-regelwerk",
+			"lehrplan"
+		],
+		"takeaway": "Analysiere eigene Fehler nach Regelbereichen (Zeichensetzung, Groß/Klein, Getrennt/Zusammen, Fremdwörter), prüfe sie systematisch nach dem Amtlichen Regelwerk und sichere damit verlässliches Verstehen.",
+		"lehrplan": "D11 · 4.3",
+		"check": {
+			"wrong": "Kommasetzung einfach nach eigenem Gefühl und Atempause setzen und Großschreibung raten",
+			"explanation": "Rechtschreibung und Zeichensetzung folgen überprüfbaren grammatischen Kriterien des Amtlichen Regelwerks (z. B. Satzgrenzen, Substantivierungssignale)."
+		},
+		"cases": [
+			{
+				"prompt": "Warum stehen im ersten Satz des Korrekturtexts zwingend drei Kommas („… recherchiert, vermeidet … Ganzen, sondern …“)?",
+				"options": [
+					"Der vorangestellte Nebensatz verlangt ein schließendes Komma vor dem finiten Verb „vermeidet“, und die Konjunktion „sondern“ trennt entgegengesetzte Teilsätze.",
+					"Nach jedem dritten Wort muss im Deutschen ein Komma stehen.",
+					"Nur weil „sondern“ immer großgeschrieben werden könnte."
+				],
+				"answer": "Der vorangestellte Nebensatz verlangt ein schließendes Komma vor dem finiten Verb „vermeidet“, und die Konjunktion „sondern“ trennt entgegengesetzte Teilsätze.",
+				"feedback": "Satzgrenzen werden grammatisch nach Verben und Konjunktionen bestimmt — nicht nach Sprechpausen."
+			},
+			{
+				"prompt": "Wie korrigierst du „im großen und ganzen“ und „das konsequente gegenlesen“ nach dem Amtlichen Regelwerk?",
+				"options": [
+					"„im Großen und Ganzen“ sowie „das konsequente Gegenlesen“ — beides substantivierte Formen nach Präposition/Artikel bzw. Artikel + Adjektiv",
+					"Beides bleibt klein, weil beide Wörter früher Adjektive oder Verben waren.",
+					"Nur „Gegenlesen“ wird großgeschrieben, „großen“ bleibt immer klein."
+				],
+				"answer": "„im Großen und Ganzen“ sowie „das konsequente Gegenlesen“ — beides substantivierte Formen nach Präposition/Artikel bzw. Artikel + Adjektiv",
+				"feedback": "Signale wie „im“ („in dem“) und „das konsequente“ machen sowohl die Adjektive als auch den Infinitiv zu Substantiven."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Finde alle Normfehler im Übungstext (Zeichensetzung bei Nebensatz und Infinitivgruppen sowie Groß- und Kleinschreibung), schreibe den Text fehlerfrei ab und benenne zu drei Korrekturen genau die zugrunde liegende Regel.",
+				"model": "Korrigierter Text: „Wer sorgfältig recherchiert, vermeidet nicht nur Fehler im Großen und Ganzen, sondern überzeugt auch durch präzise Belege. Viele vergessen, die von ihnen zitierten Studien sauber zu belegen, weil es ihnen am wichtigsten erscheint, möglichst schnell fertig zu werden. Dabei hilft oft schon das konsequente Gegenlesen am Ende.“ Begründung: 1. Nach „recherchiert“ schließt ein Komma den Nebensatz; vor „sondern“ trennt das Komma den entgegensetzenden Teil. 2. Sowohl „die … zu belegen“ als auch „möglichst schnell fertig zu werden“ hängen vom Verb/Prädikatsausdruck („vergessen“, „erscheint“) ab und sind durch Erweiterungen abzutrennen. 3. „im Großen und Ganzen“ und „das konsequente Gegenlesen“ sind Substantivierungen mit Artikel- bzw. Präpositionalsignal (bei „am wichtigsten“ bleibt der Superlativ mit „am“ korrekt klein).",
+				"criteria": [
+					"Alle Kommafehler bei Nebensatz und Infinitiv korrigiert",
+					"Substantivierungen und „am wichtigsten“ richtig unterschieden",
+					"Drei Regeln präzise benannt"
+				]
+			},
+			"2": {
+				"prompt": "Reflektiere anhand zweier typischer Situationen (z. B. Bewerbung/Wissenschaftspropädeutik vs. spontane Gruppennotiz), warum gemeinsame orthografische Normen gelingendes Sprachhandeln unterstützen — und wo Abweichungen bewusst zulässig oder unangebracht sind.",
+				"model": "Verbindliche Normen der Rechtschreibung und Zeichensetzung sorgen dafür, dass Texte über Alters-, Dialekt- und Ortsgrenzen hinweg sofort eindeutig gelesen werden können. Gerade bei Sachtexten oder Bewerbungen verhindert ein sauber gesetztes Komma bei Infinitivgruppen oder Partizipien falsche Satzbezüge und zeigt Respekt vor der Zeit der Lesenden. In schnellen digitalen Notizen oder in poetischen Texten (etwa historische Schreibungen bei Gryphius oder bewusste Kleinschreibung in moderner Lyrik) darf diese Norm kreativ oder ökonomisch gelockert werden — vorausgesetzt, die Schreibenden beherrschen die Standardnorm sicher und wechseln nicht aus Unsicherheit das Register.",
+				"criteria": [
+					"Verstehensfunktion gemeinsamer Normen erklärt",
+					"Konkretes Beispiel für Missverständnisgefahr genannt",
+					"Kontexte für strikte Norm vs. bewusste Abweichung unterschieden"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Typisches Fehlerprofil einer Oberstufen-Gruppe (20 Fehler)",
+			"chart": {
+				"unit": "Markierte Fehler (Beispielanalyse, N = 20)",
+				"max": 10,
+				"ticks": [
+					0,
+					2,
+					4,
+					6,
+					8,
+					10
+				],
+				"bars": [
+					{
+						"label": "Zeichensetzung",
+						"value": 7
+					},
+					{
+						"label": "Groß & Klein",
+						"value": 6
+					},
+					{
+						"label": "Getrennt/Zusammen",
+						"value": 4
+					},
+					{
+						"label": "Fremdwörter",
+						"value": 3
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						2,
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Komma",
+					"text": "Spitzenreiter Zeichensetzung",
+					"detail": "7 von 20 Fehlern betreffen fehlende Kommas nach Nebensätzen und vor erweiterten Infinitivgruppen.",
+					"blocks": [
+						{
+							"text": "7 von 20 Fehlern",
+							"label": "Schwerpunkt 1",
+							"tone": "predicate"
+						},
+						{
+							"text": "Nebensatzende + Infinitivgruppe",
+							"label": "Prüfstrategie",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Groß/Klein",
+					"text": "Signale bei Substantivierungen",
+					"detail": "6 Fehler zeigen Unsicherheit bei „im Großen und Ganzen“ gegenüber „am wichtigsten“.",
+					"blocks": [
+						{
+							"text": "6 von 20 Fehlern",
+							"label": "Schwerpunkt 2",
+							"tone": "predicate"
+						},
+						{
+							"text": "Artikel „das“ / „im“ vs. „am + -sten“",
+							"label": "Regelcheck",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Wortform",
+					"text": "Getrenntschreibung & Fremdwort",
+					"detail": "Die übrigen 7 Fehler (4 + 3) lassen sich gezielt durch Probe und Regelwerk beheben.",
+					"blocks": [
+						{
+							"text": "4 Getrennt/Zusammen + 3 Fremdwörter",
+							"label": "Restprofil",
+							"tone": "subject"
+						},
+						{
+							"text": "Gezielte Korrekturlese-Runde",
+							"label": "Routine",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Fehlerfelder nach Regelwerk",
+						"label": "Diagnose",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	}
+]

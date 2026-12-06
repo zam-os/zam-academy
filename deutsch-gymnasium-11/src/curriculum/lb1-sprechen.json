@@ -1,0 +1,1491 @@
+[
+	{
+		"id": "d11-zuhoeren-diskurs",
+		"stage": "sprechen",
+		"title": "Komplexen Beiträgen verstehend zuhören",
+		"skill": "Trenne in anspruchsvollen Gesprächen Aussage, Intention und Argumentation, melde wertschätzend zurück und prüfe dein Gesprächsverhalten demokratisch.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"In der Oberstufe begegnen dir in Diskussionen und Seminaren Beiträge, die mehrere Behauptungen, Beispiele und versteckte Wertungen verknüpfen. Wer verstehend zuhört, trennt beim Hören drei Ebenen: Was ist die Kernaussage (These)? Welche Intention verfolgt die sprechende Person? Und mit welcher Argumentation (Fakten, Normen oder Erfahrungen) stützt sie ihre Aussage? Erst wenn du diese drei Schichten auseinanderhältst, antwortest du genau auf den Kern statt auf eine Nebensache.",
+			"Beispiel aus einem Oberstufenkurs zum Thema verpflichtende Ganzschriften: Lea sagt, dass historische Dramen wie Lessings „Emilia Galotti“ heute sperrig wirkten, aber Machtmissbrauch und moralische Zwangslagen scharf sichtbar machten; deshalb plädiere sie für gekürzte Gegenwartsvergleiche statt reiner Inhaltswiedergabe. Wer wertschätzend und demokratisch rückmeldet, benennt zuerst diese Kernaussage, prüft die eigene Offenheit für das Gegenargument und schlägt dann eine konkrete Unterrichtsform vor."
+		],
+		"material": "Gesprächsbeitrag von Jonas (zum Vorlesen):\n„Ich finde die Wissenschaftswoche in der elften Klasse zwar anstrengend, weil wir in fünf Tagen ein eigenes Forschungsthema erschließen müssen, aber genau das bereitet auf das W-Seminar vor. Viele klagen nur über den Zeitdruck und übersehen, dass wir dort zum ersten Mal selbst Quellen prüfen und Ergebnisse vor anderen vertreten. Deshalb sollten wir die Einführung der Quellenkritik nicht abschaffen, sondern schon zwei Wochen vorher im Deutschunterricht an Sachtexten üben.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Trenne beim Zuhören Aussage, Intention und Argumentation, gib zuerst eine wertschätzende Wiedergabe und prüfe dein eigenes Gesprächsverhalten an demokratischen Diskursregeln.",
+		"lehrplan": "D11 · 1.1",
+		"check": {
+			"wrong": "Die Person durch gezielte Zwischenfragen während ihres ersten Satzes unterbrechen",
+			"explanation": "Verstehendes Zuhören sichert zuerst Aussage, Intention und Argumentation des Beitrags und zeigt Wertschätzung, bevor du differenziert Stellung nimmst."
+		},
+		"cases": [
+			{
+				"prompt": "Wie prüfst du dein eigenes Gesprächsverhalten nach Leas Beitrag im Sinne eines demokratischen Diskurses?",
+				"options": [
+					"Ich frage mich, ob ich Leas Hauptargument ausreden ließ und ohne Abwertung darauf eingegangen bin.",
+					"Ich prüfe, ob ich den längsten Redeanteil der gesamten Stunde hatte.",
+					"Ich überlege, mit welcher witzigen Spitze ich den größten Beifall im Kurs bekomme."
+				],
+				"answer": "Ich frage mich, ob ich Leas Hauptargument ausreden ließ und ohne Abwertung darauf eingegangen bin.",
+				"feedback": "Ein demokratischer Diskurs verlangt Respekt vor dem Gegenüber, faires Ausredenlassen und die Bereitschaft, eigene Vorannahmen am fremden Argument zu überprüfen."
+			},
+			{
+				"prompt": "Welche Rückmeldung trifft Aussage, Intention und Begründung von Jonas' Beitrag genau?",
+				"options": [
+					"Du verteidigst die Wissenschaftswoche als Vorbereitung aufs W-Seminar und schlägst vor, Quellenkritik früher zu üben, damit der Zeitdruck sinkt.",
+					"Du hältst die Wissenschaftswoche für sinnlos, weil fünf Tage viel zu kurz sind.",
+					"Du willst die Quellenkritik streichen, damit alle im Kurs weniger lesen müssen."
+				],
+				"answer": "Du verteidigst die Wissenschaftswoche als Vorbereitung aufs W-Seminar und schlägst vor, Quellenkritik früher zu üben, damit der Zeitdruck sinkt.",
+				"feedback": "Jonas kritisiert nicht die Wissenschaftswoche selbst, sondern wirbt für eine frühere Vorbereitung auf die Quellenkritik."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte jemanden, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören Aussage, Intention und Argumentation in drei Stichpunkten und formuliere eine wertschätzende Rückmeldung in vier Sätzen.",
+				"model": "Aussage: Die Wissenschaftswoche ist trotz Zeitdrucks sinnvoll, wenn Quellenkritik vorab geübt wird. Intention: Jonas möchte Mitschülerinnen und Mitschüler für den Nutzen gewinnen und den Ablauf verbessern. Argumentation: Er nennt die selbständige Quellenprüfung als Vorbereitung auf das W-Seminar. Rückmeldung: Ich greife deinen Punkt auf, dass der Zeitdruck am Anfang bremst. Es überzeugt mich, die Wissenschaftswoche beizubehalten und Quellenkritik zwei Wochen vorher an einem kurzen Sachtext zu erproben.",
+				"criteria": [
+					"Aussage, Intention und Argumentation getrennt",
+					"Wertschätzende Anknüpfung formuliert",
+					"Vorschlag aus dem Beitrag aufgegriffen"
+				]
+			},
+			"2": {
+				"prompt": "Nimm kritisch zu Jonas' Vorschlag Stellung, indem du zuerst sein stärkstes Argument anerkennst, ein mögliches organisatorisches Gegenargument einbringst und zuletzt dein eigenes Gesprächsverhalten anhand zweier Kriterien eines demokratischen Diskurses reflektierst.",
+				"model": "Jonas benennt zu Recht, dass eigenständige Quellenprüfung direkt auf das W-Seminar vorbereitet. Allerdings stehen zwei Wochen vor der Projektwoche oft noch Klassenarbeiten an, sodass kaum zusätzliche Unterrichtszeit bleibt. Ein Kompromiss wäre eine kompakte Doppelstunde zur Quellenkritik innerhalb der regulären Sachtextanalyse. Für mein eigenes Gesprächsverhalten achte ich darauf, zunächst die Gegenseite präzise wiederzugeben und meinen Einwand sachlich statt pauschal zu begründen.",
+				"criteria": [
+					"Stärkstes Argument fair wiedergegeben",
+					"Einwand sachlich und konkret begründet",
+					"Eigenes Diskursverhalten an zwei Kriterien geprüft"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Drei Ebenen einer Rückmeldung",
+			"constellation": {
+				"figures": [
+					"Sprecher",
+					"Zuhörerin",
+					"Kursgruppe"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Aussage und Intention"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Wertschätzendes Feedback"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Demokratischer Diskurs"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Erfassen",
+					"text": "Aussage, Absicht, Begründung",
+					"detail": "Beim Zuhören trennst du, was gesagt wird, welches Ziel verfolgt wird und wie es gestützt wird.",
+					"blocks": [
+						{
+							"text": "Quellenkritik vorziehen",
+							"label": "Aussage",
+							"tone": "subject"
+						},
+						{
+							"text": "W-Seminar vorbereiten",
+							"label": "Intention",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zeitdruck in 5 Tagen",
+							"label": "Argumentation",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rückmelden",
+					"text": "erst bestätigen, dann ergänzen",
+					"detail": "Eine differenzierte Rückmeldung würdigt den Kernpunkt und schlägt auf dieser Basis eine Verbesserung vor.",
+					"blocks": [
+						{
+							"text": "Guter Übergang zum W-Seminar",
+							"label": "Wertschätzung",
+							"tone": "subject"
+						},
+						{
+							"text": "Doppelstunde statt zwei Wochen",
+							"label": "Differenzierung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Selbstcheck",
+					"text": "Diskursregeln einhalten",
+					"detail": "Demokratisches Zuhören prüft, ob andere Meinungen ausgehalten, fair geprüft und sachlich beantwortet werden.",
+					"blocks": [
+						{
+							"text": "Ausreden lassen",
+							"label": "Respekt",
+							"tone": "subject"
+						},
+						{
+							"text": "Am Argument bleiben",
+							"label": "Sachlichkeit",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Beitrag gehört",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Erprobe die dreischrittige Rückmeldung im nächsten Unterrichtsgespräch oder Seminar und hole dir von einer Gesprächspartnerin ein kurzes Feedback zu deiner Zuhörqualität ein."
+	},
+	{
+		"id": "d11-hoertext-vertiefen",
+		"stage": "sprechen",
+		"title": "Gesprochene Texte erläutern und erörtern",
+		"skill": "Erfasse Themen, sprachliche Gestaltung und Aussageabsicht gesprochener literarischer oder pragmatischer Texte und erörtere vertiefende Fragen.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Gesprochene Texte — etwa ein Radiokommentar, ein Podcast-Essay oder der Vortrag eines Barockgedichts — wirken zuerst über Tempo, Klang und Zuspitzung. Anders als beim leisen Lesen kannst du nicht beliebig zurückblättern. Deshalb notierst du beim ersten Hören Leitbegriffe zum Thema, auffällige sprachliche Bilder oder rhetorische Figuren und die erkennbare Aussageabsicht.",
+			"Im zweiten Schritt erläutern und erörtern Oberstufenschülerinnen und -schüler Aspekte, die über die bloße Inhaltswiedergabe hinausführen. Beispiel: In einem Hörkommentar über soziale Netzwerke kontrastiert die Sprecherin „Marktplatz der Ideen“ mit „Flüstertüte im Echoraum“. Du erläuterst die Wirkung dieser Metapher (Verengung statt Austausch) und erörterst anschließend, ob digitale Debatten tatsächlich nur Polarisierung verstärken oder auch sachliche Nischen öffnen."
+		],
+		"material": "Pragmatischer Hörkommentar (zum Vorlesen):\n„Wer heute über Jugend und Literatur spricht, zeichnet gern ein Verfallsbild: angeblich lese niemand mehr längere Texte. Doch ein Blick in digitale Lesecommunities zeigt etwas anderes. Dort tauschen Tausende junge Menschen Lesetipps aus, diskutieren über Figuren und schreiben eigene Kommentare. Freilich ersetzt ein kurzes Video über ein Buch noch keine genaue Textarbeit. Entscheidend ist deshalb nicht, ob gedruckte Seiten verschwinden, sondern ob wir vom schnellen Eindruck zur begründeten Deutung gelangen.“",
+		"materialLabel": "Hörkommentar zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Erfasse bei gesprochenen Texten neben dem Thema die sprachliche Gestaltung und Aussageabsicht und führe einen vertiefenden Aspekt erörternd weiter.",
+		"lehrplan": "D11 · 1.1",
+		"check": {
+			"wrong": "Den Hörtext Wort für Wort mitschreiben, ohne die Gestaltung zu deuten",
+			"explanation": "Zum tiefen Verständnis gesprochener Texte gehören Thematik, sprachliche Gestaltung (z. B. Kontraste, Bilder) und Aussageabsicht sowie deren eigenständige Erörterung."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Kontrast strukturiert die sprachliche Gestaltung und Aussageabsicht des vorgelesenen Kommentars?",
+				"options": [
+					"Kulturpessimistisches Verfallsbild gegen lebendige digitale Lesecommunities, zugespitzt auf den Schritt vom Eindruck zur Deutung",
+					"Verbot von Smartphones gegen Pflichtlektüre in der Bibliothek",
+					"Reine Statistik über Buchpreise im Vergleich zu Kinokarten"
+				],
+				"answer": "Kulturpessimistisches Verfallsbild gegen lebendige digitale Lesecommunities, zugespitzt auf den Schritt vom Eindruck zur Deutung",
+				"feedback": "Der Kommentar baut erst den Gegensatz zwischen Klage und Community auf und formuliert mit „entscheidend ist …“ seine eigentliche These."
+			},
+			{
+				"prompt": "Welche Leitfrage führt über die bloße Zusammenfassung hinaus in eine vertiefende Erörterung?",
+				"options": [
+					"Unter welchen Bedingungen führen digitale Buchempfehlungen tatsächlich zu genauerem literarischem Verstehen?",
+					"Wie viele Sekunden dauerte das Vorlesen des Textes?",
+					"Welches Substantiv steht genau am Anfang des zweiten Satzes?"
+				],
+				"answer": "Unter welchen Bedingungen führen digitale Buchempfehlungen tatsächlich zu genauerem literarischem Verstehen?",
+				"feedback": "Eine erörternde Leitfrage prüft einen tragenden Zusammenhang hinter dem Text und verlangt abwägende Begründungen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lass dir den Text zweimal vorlesen. Erläutere in einem kurzen Absatz Thema, sprachliche Gestaltung (mindestens zwei Mittel) und Aussageabsicht.",
+				"model": "Der Kommentar behandelt die Frage, wie digitale Plattformen das Leseverhalten junger Menschen verändern. Sprachlich arbeitet der Text mit dem Gegensatz von „Verfallsbild“ und „tauschen Tausende … aus“ sowie mit dem Signalwort „Freilich“, das einen Einwand einleitet. Die Aussageabsicht besteht darin, pauschale Klagen abzuwehren und zugleich klarzustellen, dass Leseinteresse allein eine genaue Textarbeit nicht ersetzt.",
+				"criteria": [
+					"Thema treffend erfasst",
+					"Zwei Gestaltungsmittel mit Wirkung erläutert",
+					"Aussageabsicht präzise benannt"
+				]
+			},
+			"2": {
+				"prompt": "Erörtere einen vertiefenden Aspekt des Hörtexts: Können digitale Leseplattformen auf das literarische Interpretieren in der Oberstufe vorbereiten? Wägt dabei Chancen und Grenzen in einem zusammenhängenden Text ab.",
+				"model": "Digitale Lesecommunities erleichtern den Einstieg ins literarische Gespräch, weil Jugendliche eigene Leseerfahrungen niedrigschwellig teilen und erste Deutungsfragen entdecken. Gleichzeitig bleiben viele Kurzbeiträge bei der spontanen Bewertung hängen und verkürzen komplexe Figurenkonflikte. Für die Oberstufe entsteht ein Gewinn erst dort, wo die Aufmerksamkeit aus solchen Foren mit Textbelegen und historischen Kontexten verbunden wird. So schlagen digitale Zugänge eine Brücke zur genauen Interpretation, ersetzen sie aber nicht.",
+				"criteria": [
+					"Chancen und Grenzen nachvollziehbar abgewogen",
+					"Bezug auf Kernaussage des Hörtexts hergestellt",
+					"Abwägende Schlussfolgerung formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Vom Hörerlebnis zur vertiefenden Erörterung",
+			"steps": [
+				{
+					"label": "Thema",
+					"text": "Kernaussage und Spannung",
+					"detail": "Du erfasst das Thema und den zentralen Gegensatz des gesprochenen Beitrags.",
+					"blocks": [
+						{
+							"text": "Lesekrise versus digitale Communities",
+							"label": "Thematischer Kern",
+							"tone": "subject"
+						},
+						{
+							"text": "Vom Eindruck zur Deutung",
+							"label": "Zielthese",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Gestaltung",
+					"text": "Sprache und Wendepunkt",
+					"detail": "Du benennst Kontraste, Signalwörter wie „Freilich“ und die Absicht der Sprecherin.",
+					"blocks": [
+						{
+							"text": "Antithese und Konzessivsignal",
+							"label": "Sprachliche Mittel",
+							"tone": "predicate"
+						},
+						{
+							"text": "Differenzierte statt pauschale Sicht",
+							"label": "Aussageabsicht",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Erörtern",
+					"text": "Einen Aspekt weiterdenken",
+					"detail": "Du prüfst am Textanspruch entlang, wo Chancen und Grenzen liegen.",
+					"blocks": [
+						{
+							"text": "Niedrigschwellige Lesemotivation",
+							"label": "Chance",
+							"tone": "subject"
+						},
+						{
+							"text": "Textbelege und Kontext nötig",
+							"label": "Grenze",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gehörter Beitrag ohne Textvorlage",
+						"label": "Erster Eindruck",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Höre eine zehnminütige Literatursendung oder einen Kultur-Podcast, notiere drei sprachliche Auffälligkeiten und diskutiere die Kernthese im Kurs."
+	},
+	{
+		"id": "d11-vortragen-interpretierend",
+		"stage": "sprechen",
+		"title": "Texte sinn- und formgerecht vortragen",
+		"skill": "Nutze Pausen, Betonung, Zäsuren und Sprechtempo, um die Bauform und Aussageabsicht literarischer Texte im Vortrag hörbar zu machen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Ein sinn- und formgerechter Vortrag liest Wörter nicht gleichförmig herunter, sondern deutet einen Text mit der Stimme. Gerade bei Gedichten des 17. und 18. Jahrhunderts zeigt sich die Form unmittelbar im Sprechen: Der barocke Alexandriner besitzt nach der dritten Hebung eine deutliche Zäsur (Pause), die den Gegensatz zweier Vershälften hörbar spannt. Ein freirhythmisches Gedicht des Sturm und Drang bricht dagegen bewusst mit jedem festen Takt und wechselt zwischen wuchtigem Angriff und verhaltener Frage.",
+			"Beispiel anhand von Andreas Gryphius' Sonett „Thränen deß Vaterlandes Anno 1636“: „Der frechen Völcker Schaar / die rasende Posaun“. Zwischen „Schaar“ und „die“ öffnest du eine kurze Zäsur; die doppelte Zerstörung prallt als zwei gewichtige Blöcke aufeinander. Dagegen verlangt Goethes „Prometheus“ („Ich dich ehren? Wofür?“) eine kurze, schneidende Pause vor dem Fragewort, um den Trotzausbruch der Figur spürbar zu machen."
+		],
+		"material": "Auszug 1 — Andreas Gryphius, Thränen deß Vaterlandes Anno 1636 (Verse 1 bis 4):\n„WIr sind doch nunmehr gantz / ja mehr denn gantz verheeret!\nDer frechen Völcker Schaar / die rasende Posaun\nDas vom Blutt fette Schwerdt / die donnernde Carthaun.\nHat aller Schweiß / vnd Fleiß / vnd Vorrath auff gezehret.“\n\nAuszug 2 — Johann Wolfgang von Goethe, Prometheus (späte Fassung, Verse 37 bis 41):\n„Ich dich ehren? Wofür?\nHast du die Schmerzen gelindert\nJe des Beladenen?\nHast du die Thränen gestillet\nJe des Geängsteten?“",
+		"materialLabel": "Zwei Versauszüge · Wikisource",
+		"sourceIds": [
+			"gryphius-thraenen",
+			"goethe-prometheus",
+			"lehrplan"
+		],
+		"takeaway": "Markiere vor dem Vortrag Zäsuren, Enjambements, Sinnkerne und Tempowechsel, damit deine Stimme die Form und Deutung des Textes trägt.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Jeden Vers am Zeilenende streng mit derselben Singstimme abbrechen",
+			"explanation": "Ein interpretierender Vortrag folgt nicht blind dem Zeilenumbruch oder einem Leiern, sondern setzt Zäsur, Stimmführung und Enjambement gezielt für den Sinn ein."
+		},
+		"cases": [
+			{
+				"prompt": "Wie gehst du beim Vortrag von Goethes Versen „Hast du die Schmerzen gelindert / Je des Beladenen?“ mit dem Zeilenwechsel um?",
+				"options": [
+					"Den Bogen über das Versende hinwegführen und „Je“ scharf betonen",
+					"Nach „gelindert“ drei Sekunden abbrechen und tief einatmen",
+					"Beide Zeilen möglichst flüsternd und ohne Frageintonation lesen"
+				],
+				"answer": "Den Bogen über das Versende hinwegführen und „Je“ scharf betonen",
+				"feedback": "Das vorgezogene „Je“ am Beginn des Folgeverses verschärft die Anklage. Wer die Stimme im Fluss hält und „Je“ betont, macht diese Emphase hörbar."
+			},
+			{
+				"prompt": "Warum verstärkt eine Pause am Schrägstrich im Vers „Der frechen Völcker Schaar / die rasende Posaun“ die Aussageabsicht des Barockgedichts?",
+				"options": [
+					"Sie lässt die Zäsur des Alexandriners hörbar werden und steigert die Reihung der Kriegsschrecken.",
+					"Sie verwandelt das Sonett in einen lockeren Alltagswitz.",
+					"Sie verhindert, dass die Zuhörenden das Reimwort verstehen."
+				],
+				"answer": "Sie lässt die Zäsur des Alexandriners hörbar werden und steigert die Reihung der Kriegsschrecken.",
+				"feedback": "Die Mittelzäsur gliedert den sechsfüßigen Jambus in zwei wuchtige Hälften und macht das Ausmaß der Verwüstung eindringlich."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe die vier Verse von Gryphius ab, markiere mit „|“ die Zäsuren und mit Großbuchstaben die Hauptbetonungen und begründe zwei deiner Entscheidungen in drei Sätzen.",
+				"model": "WIr sind doch nunmehr GANTZ | ja MEHR denn gantz verHEEret! / Der frechen Völcker SCHAAR | die rasende PoSAUN / Das vom Blutt fette SCHWERDT | die donnernde CarTHAUN / Hat aller SCHWEISS und FLEISS | und VORrath auffgezehret. Die Pause nach „GANTZ“ bereitet die Steigerung „ja MEHR denn gantz“ vor. Im dritten Vers trennt die Mittelzäsur zwei Kriegswaffen voneinander, damit jede für sich wirkt.",
+				"criteria": [
+					"Zäsuren in der Versmitte markiert",
+					"Hauptbetonungen sinnvoll gesetzt",
+					"Zwei Sprechentscheidungen aus dem Text begründet"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche deine Vortragsstrategie für Gryphius' Barocksonett mit der für Goethes „Prometheus“ (Ausgangsmaterial) in Bezug auf Tempo, Stimmfarbe und Pausenführung.",
+				"model": "Bei Gryphius fordert der Alexandriner ein getragenes, gleichmäßiges Tempo mit klaren Mittelzäsuren, sodass Klage und Formstrenge zugleich hörbar bleiben. Die Stimmfarbe bleibt ernst und voll, besonders auf den dunklen Vokalen in „Posaun“ und „Carthaun“. In Goethes „Prometheus“ bricht der freie Rhythmus dieses Gleichmaß: Die kurze Frage „Ich dich ehren? Wofür?“ verlangt einen harten Schnitt und steigendes Tempo, gefolgt von druckvoller Betonung auf „Je“, um das stolze Aufbegehren zu gestalten.",
+				"criteria": [
+					"Gebundene Form und freie Rhythmen kontrastiert",
+					"Tempo, Stimmfarbe und Pausen konkret benannt",
+					"Unterschied an Textstellen belegt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "sentence",
+			"title": "Sprechpartitur im Vergleich",
+			"steps": [
+				{
+					"label": "Zäsur",
+					"text": "Der frechen Völcker Schaar | die rasende Posaun",
+					"detail": "Die Mittelzäsur nach der dritten Hebung teilt den Alexandriner in zwei scharfe Bildblöcke.",
+					"blocks": [
+						{
+							"text": "Der frechen Völcker Schaar",
+							"label": "Anvers",
+							"tone": "subject"
+						},
+						{
+							"text": "Pause | Zäsur",
+							"label": "Atembogen",
+							"tone": "predicate"
+						},
+						{
+							"text": "die rasende Posaun",
+							"label": "Abvers",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Enjambement",
+					"text": "… gelindert / Je des Beladenen?",
+					"detail": "Über das Versende hinweg tragen und das herausgestellte „Je“ mit Nachdruck betonen.",
+					"blocks": [
+						{
+							"text": "Hast du die Schmerzen gelindert",
+							"label": "Vorbogen",
+							"tone": "subject"
+						},
+						{
+							"text": "weiterführen",
+							"label": "Übergang",
+							"tone": "predicate"
+						},
+						{
+							"text": "JE des Beladenen?",
+							"label": "Akzent",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Steigerung",
+					"text": "Ich dich ehren? Wofür?",
+					"detail": "Knappe rhetorische Frage mit fallend-schneidendem Schnitt vor dem Ausbruch.",
+					"blocks": [
+						{
+							"text": "Ich dich ehren?",
+							"label": "Provokation",
+							"tone": "subject"
+						},
+						{
+							"text": "Schnitt",
+							"label": "Pause",
+							"tone": "predicate"
+						},
+						{
+							"text": "Wofür?",
+							"label": "Trotz",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gedruckter Verstext",
+						"label": "Vorlage",
+						"tone": "detail"
+					},
+					{
+						"text": "Noch ohne Sprechzeichen",
+						"label": "Zustand",
+						"tone": "subject"
+					}
+				]
+			}
+		},
+		"extension": "Trage eines der beiden Gedichte einer Partnerin oder im Kurs vor und lasst euch anhand eurer Sprechpartitur zurückmelden, wo Zäsuren und Betonungen schon tragen."
+	},
+	{
+		"id": "d11-referieren-struktur",
+		"stage": "sprechen",
+		"title": "Referate adressaten- und fachgerecht aufbauen",
+		"skill": "Strukturiere komplexe Referate eigenständig, informiere prägnant und setze einen präzisen Fachwortschatz adressatengerecht ein.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Spätestens in der Wissenschaftswoche stehst du vor der Aufgabe, ein komplexes Thema so zu präsentieren, dass Mitschülerinnen und Mitschüler ohne Vorwissen der Argumentationslinie folgen können. Ein starkes Referat reiht keine Lexikoneinträge aneinander, sondern formuliert eine klare Leitfrage, kündigt drei überschaubare Abschnitte an und bindet jeden Teil durch kurze Überleitungen an die Frage zurück.",
+			"Adressatengerecht sprechen heißt zugleich fachlich präzise und verständlich bleiben: Führe zentrale Fachbegriffe ein, erkläre sie knapp an einem Beispiel und nutze sie dann konsequent. Beispiel: Statt vage zu sagen „In Barockgedichten geht es oft um komische Sachen, die vorbeigehen“, sagst du: „Das Barockmotiv der Vanitas bezeichnet die Vergänglichkeit alles Irdischen — bei Gryphius sichtbar an Türmen in Glut und verfallenden Städten.“"
+		],
+		"material": "Vortragsentwurf von Tim zur Wissenschaftswoche („Wie verändern Algorithmen die öffentliche Meinungsbildung?“):\nEinstieg: „Hallo, ich erzähle heute etwas über Algorithmen und Filterblasen.“\nMittelteil: Fünf Folien voller Fachwörter ohne Erklärung (Collaborative Filtering, Engagement-Optimierung, Confirmation Bias, Framing-Kaskade) und zwölf Jahreszahlen.\nSchluss: „Das war’s. Danke.“",
+		"materialLabel": "Zu überarbeitender Vortragsentwurf",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Lege eine präzise Leitfrage fest, gliedere in höchstens drei logische Abschnitte mit Übergängen und erkläre jeden Fachbegriff knapp beim ersten Gebrauch.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Möglichst viele unkommentierte Fachbegriffe und Daten auf jede Folie packen",
+			"explanation": "Prägnantes und adressatengerechtes Informieren verbindet einen differenzierten Fachwortschatz mit verständlichen Erklärungen und schlüssiger Struktur."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher Einstieg ersetzt Tims unscharfen Beginn „Ich erzähle heute etwas über …“ überzeugend?",
+				"options": [
+					"Alltagsbeispiel für einen personalisierten Feed, gefolgt von der Leitfrage und einem knappen Drei-Schritte-Fahrplan",
+					"Vorlesen der vollständigen Literaturliste auf der ersten Folie",
+					"Definition des Wortes Algorithmus aus einem Informatiklexikon ohne Themenbezug"
+				],
+				"answer": "Alltagsbeispiel für einen personalisierten Feed, gefolgt von der Leitfrage und einem knappen Drei-Schritte-Fahrplan",
+				"feedback": "Ein Problemaufriss holt die Zuhörenden ab, und der knappe Fahrplan macht den roten Faden sofort sichtbar."
+			},
+			{
+				"prompt": "Wie geht Tim am besten mit Fachbegriffen wie „Confirmation Bias“ oder „Engagement-Optimierung“ im Vortrag um?",
+				"options": [
+					"Die zwei wichtigsten Begriffe auswählen, beim ersten Nennen kurz erklären und an einem konkreten Beispiel verankern",
+					"Alle Fachbegriffe komplett weglassen und nur umgangssprachlich sprechen",
+					"Die englischen Ausdrücke ohne Erklärung ablesen, um wissenschaftlich zu klingen"
+				],
+				"answer": "Die zwei wichtigsten Begriffe auswählen, beim ersten Nennen kurz erklären und an einem konkreten Beispiel verankern",
+				"feedback": "Differenzierter Fachwortschatz wirkt erst, wenn das Publikum den Begriff genau versteht und die Auswahl zum Fokus passt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf für Tims Vortrag eine schlüssige dreiteilige Vortragsgliederung mit Leitfrage und je einem Satz für den Einstieg und den Schluss.",
+				"model": "Leitfrage: Verstärken Empfehlungsalgorithmen die Polarisierung öffentlicher Debatten? Einstieg: Wenn zwei Personen nach demselben Thema suchen und völlig verschiedene Nachrichten sehen, steuern Auswahlregeln ihre Aufmerksamkeit. Gliederung: 1. Wie Empfehlungsalgorithmen Inhalte nach Interaktion sortieren; 2. Welche psychologischen Effekte (wie der Bestätigungsfehler) dabei greifen; 3. Wo empirische Studien Risiken und Gegenbeispiele zeigen. Schluss: Algorithmen erzeugen Filterblasen nicht allein, verstärken aber bereits vorhandene Auswahlgewohnheiten — entscheidend bleibt daher die bewusste Quellenprüfung.",
+				"criteria": [
+					"Klare Leitfrage vorangestellt",
+					"Drei logisch aufbauende Abschnitte formuliert",
+					"Pointierter Einstieg und Schlussfazit verfasst"
+				]
+			},
+			"2": {
+				"prompt": "Formuliere Tims unverständlichen Mittelteil für den freien Vortrag um: Wähle zwei Fachbegriffe (z. B. Engagement-Optimierung und Bestätigungsfehler), erkläre sie adressatengerecht und verknüpfe sie mit einer Überleitung zum Fazit.",
+				"model": "Damit ein soziales Netzwerk möglichst lange genutzt wird, arbeiten viele Plattformen mit Engagement-Optimierung: Das System rückt Beiträge nach oben, die besonders viele Reaktionen wie Kommentare oder Wut-Emojis auslösen. Dabei trifft diese Technik auf unseren Bestätigungsfehler — wir klicken eher auf Meldungen, die unsere eigene Sicht stützen. Zusammengenommen entsteht so ein Sog, der Zuspitzungen belohnt. Doch genau an diesem Punkt zeigen neuere Untersuchungen auch Grenzen dieses Effekts, zu denen ich im dritten Schritt komme.",
+				"criteria": [
+					"Zwei Fachbegriffe präzise erklärt",
+					"Zusammenhang für Zuhörende anschaulich gemacht",
+					"Schlüssige Überleitung zum nächsten Teil eingebaut"
+				]
+			}
+		},
+		"visual": {
+			"kind": "outline",
+			"title": "Vom Stichwortsalat zur Vortragsstruktur",
+			"steps": [
+				{
+					"label": "Einstieg",
+					"text": "Leitfrage und Fahrplan",
+					"detail": "Ein konkreter Anlass führt in wenigen Sekunden zur Leitfrage und zum Aufbau.",
+					"blocks": [
+						{
+							"text": "Anlass: Zwei Feeds, ein Thema",
+							"label": "1",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Leitfrage zur Meinungsbildung",
+							"label": "1.1",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Hauptteil",
+					"text": "Technik, Wirkung, Einwand",
+					"detail": "Drei geordnete Unterpunkte ersetzen die ungefilterte Begriffssammlung.",
+					"blocks": [
+						{
+							"text": "Technik und psychologische Wirkung",
+							"label": "2",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Engagement-Optimierung erklärt",
+							"label": "2.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Bestätigungsfehler am Beispiel",
+							"label": "2.2",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Grenzen des Filterblasen-Modells",
+							"label": "2.3",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Antwort auf die Leitfrage",
+					"detail": "Der Schluss bündelt die Belege zu einem eigenen, begründeten Ergebnis.",
+					"blocks": [
+						{
+							"text": "Beantwortung der Leitfrage",
+							"label": "3",
+							"tone": "depth-0"
+						},
+						{
+							"text": "Fazit: Technik trifft Auswahlgewohnheit",
+							"label": "3.1",
+							"tone": "depth-1"
+						},
+						{
+							"text": "Konsequenz für eigene Quellenkritik",
+							"label": "3.2",
+							"tone": "depth-1"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "5 Folien · unverbundene Stichwörter",
+						"label": "0",
+						"tone": "depth-0"
+					}
+				]
+			}
+		},
+		"extension": "Halte im Kurs oder in der Wissenschaftswoche ein fünfminütiges Kurzreferat nach dieser Struktur und lasse die Verständlichkeit der Übergänge und Fachbegriffe rückmelden."
+	},
+	{
+		"id": "d11-medien-visualisieren",
+		"stage": "sprechen",
+		"title": "Beiträge mit Medien und Visualisierungen stützen",
+		"skill": "Wähle analoge und digitale Materialien sowie Visualisierungen funktional aus, sodass sie deinen Vortrag klären statt überladen.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Visualisierungen im Vortrag sind kein Dekor, sondern Denkhilfen für das Publikum. Eine Grafik, ein knappes Zitat oder eine Zeitleiste gehört nur dann auf die Folie oder ans Whiteboard, wenn sie einen Zusammenhang schneller zeigt als ein langer Satz. Steht derselbe Text als Fließsatz auf der Folie und im Vortrag, liest das Publikum langsamer mit und hört nicht mehr zu.",
+			"Beispiel aus einer fiktiven Rückmeldebefragung unter 240 Schülerinnen und Schülern der 11. Jahrgangsstufe: 96 Personen nannten ein klares Ablaufschema als größte Verstehenshilfe, 72 ein knappes Quellenzitat mit Markierung, 48 eine einfache Vergleichsgrafik und nur 24 vollgeschriebene Textfolien. Wähle deshalb gezielt die passende Form: Prozessdiagramme für Abläufe, Vergleichstabellen für Gegensätze, kurze Zitatfenster für Textarbeit."
+		],
+		"material": "Planung für ein Zehn-Minuten-Referat über bürgerliches Trauerspiel (Lessings „Emilia Galotti“) im 18. Jahrhundert:\nVorhandene Materialien:\nA: Folie mit 180 Wörtern Biografie Lessings in Schriftgröße 12\nB: Übersichtliche Figurenkonstellation mit drei Machtlinien (Prinz, Marinelli, Haus Galotti)\nC: Kurzer gedruckter Handout-Auszug (10 Zeilen aus dem 1. Aufzug) zum Mitlesen\nD: Drei dekorative Barockschloss-Fotos ohne Bildunterschrift",
+		"materialLabel": "Materialauswahl fürs Referat",
+		"sourceIds": [
+			"lessing-emilia",
+			"lehrplan"
+		],
+		"takeaway": "Setze analoge und digitale Medien sparsam und funktional ein: Jede Visualisierung muss eine Aussage sichtbar machen, die dein gesprochenes Wort ergänzt.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Den kompletten Vortragstext als Stichwortliste auf jede Folie schreiben",
+			"explanation": "Funktionale Visualisierungen entlasten das Arbeitsgedächtnis des Publikums durch Strukturen, Kernzitate oder Grafiken statt Textwände."
+		},
+		"cases": [
+			{
+				"prompt": "Welche beiden Materialien aus dem Planungssatz unterstützen eine Analyse von „Emilia Galotti“ funktional?",
+				"options": [
+					"B (Figurenkonstellation) auf der Projektion und C (gedruckter Auszug) für die Textarbeit",
+					"A (180 Wörter Biografie) und D (dekorative Schlossfotos ohne Bildunterschrift)",
+					"Nur D als durchgehenden Hintergrund hinter allen Folien"
+				],
+				"answer": "B (Figurenkonstellation) auf der Projektion und C (gedruckter Auszug) für die Textarbeit",
+				"feedback": "Die Konstellation klärt Machtbeziehungen auf einen Blick, während das kurze Handout ein genaues Textgespräch ermöglicht."
+			},
+			{
+				"prompt": "Warum ist das Verknüpfen von digitaler Konstellation und gedrucktem Textauszug oft wirksamer als zehn dichte Folien?",
+				"options": [
+					"Das Publikum sieht Beziehungen dauerhaft vor sich und kann zugleich Textstellen am Blatt markieren.",
+					"Weil niemand mehr eine Folie lesen kann, sobald ein Beamer eingeschaltet ist.",
+					"Weil gedruckte Texte automatisch länger sind als digitale Folien."
+				],
+				"answer": "Das Publikum sieht Beziehungen dauerhaft vor sich und kann zugleich Textstellen am Blatt markieren.",
+				"feedback": "Die funktionale Kombination aus analogem Arbeitsblatt und digitaler Strukturfolie nutzt die Stärken beider Medien."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entscheide dich für drei der vier Materialien (behalten, kürzen oder streichen) und begründe jede Entscheidung im Blick auf die Funktion für das Publikum.",
+				"model": "Material A streiche ich bis auf drei Eckdaten (Lebensdaten, Uraufführung 1772, Ort), weil 180 Wörter Fließtext beim Zuhören ablenken. Material B behalte ich als Hauptfolie, da es die Abhängigkeit zwischen Prinz, Marinelli und der bürgerlichen Familie sofort zeigt. Material C teile ich als kurzes Handout aus, damit alle Zeilen während meines Vortrags mitlesen können. Material D lasse ich weg, weil bloße Schmuckbilder nichts zur Szene erklären.",
+				"criteria": [
+					"Alle vier Materialien nach Funktion bewertet",
+					"Textwand begründet gekürzt oder gestrichen",
+					"Analoge und digitale Medien sinnvoll kombiniert"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf ein konkretes Medienscript für drei Minuten deines Referats (digitales Medium plus analoger Impuls oder Tafelbild) und erkläre, warum deine Visualisierung genau dort eingesetzt wird.",
+				"model": "Minute 1: Ich blende nur die Figurenkonstellation mit zwei leeren Pfeilen zwischen Prinz und Emilia ein, damit die Frage nach der Machtspannung offensteht. Minute 2: Die Zuhörenden lesen auf dem Handout fünf Zeilen des Prinzen, danach klicke ich die Bezeichnung „willkürliche Machtausübung“ zwischen die Figuren ein. Minute 3: Ich verweise an der Tafel auf das Stichwort „Ständegrenze“ neben dem Handout-Zitat. Die schrittweise Einblendung lenkt den Blick genau auf den Gedanken, den ich gerade belege.",
+				"criteria": [
+					"Zeitlicher Ablauf klar mit Medieneinsatz verknüpft",
+					"Analoge und digitale Ebene funktional verzahnt",
+					"Didaktische Wirkung fürs Publikum erklärt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "chart",
+			"title": "Was Zuhörende im Vortrag am klarsten finden (Beispielumfrage, N = 240)",
+			"chart": {
+				"unit": "Stimmen von 240 Befragten (Beispiel)",
+				"max": 120,
+				"ticks": [
+					0,
+					40,
+					80,
+					120
+				],
+				"bars": [
+					{
+						"label": "Ablaufschema",
+						"value": 96
+					},
+					{
+						"label": "Kurzes Zitat",
+						"value": 72
+					},
+					{
+						"label": "Vergleichsgrafik",
+						"value": 48
+					},
+					{
+						"label": "Textwand-Folie",
+						"value": 24
+					}
+				],
+				"emphasis": [
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[
+						3
+					]
+				]
+			},
+			"steps": [
+				{
+					"label": "Struktur",
+					"text": "Ablaufschema auf Platz 1",
+					"detail": "96 von 240 Befragten bevorzugen knappe Ablauf- oder Beziehungsschemata zur Orientierung.",
+					"blocks": [
+						{
+							"text": "96 von 240 Stimmen",
+							"label": "Spitzenwert",
+							"tone": "subject"
+						},
+						{
+							"text": "Zeigt Zusammenhänge auf einen Blick",
+							"label": "Nutzen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Auswahl",
+					"text": "Zitat und Vergleich",
+					"detail": "72 und 48 Stimmen zeigen: kurze Belege und direkte Gegenüberstellungen stützen das Verstehen.",
+					"blocks": [
+						{
+							"text": "72 Stimmen: markiertes Zitat",
+							"label": "Textarbeit",
+							"tone": "subject"
+						},
+						{
+							"text": "48 Stimmen: Vergleichsgrafik",
+							"label": "Kontrast",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Warnung",
+					"text": "Textwände fallen durch",
+					"detail": "Nur 24 von 240 Befragten profitieren von vollgeschriebenen Folien.",
+					"blocks": [
+						{
+							"text": "24 von 240 Stimmen",
+							"label": "Schlusslicht",
+							"tone": "predicate"
+						},
+						{
+							"text": "Lesen und Zuhören blockieren sich",
+							"label": "Folge",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Vier Folientypen im Vergleich",
+						"label": "Umfrage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Überarbeite eine eigene Präsentation für das nächste Referat, reduziere jede Folie auf höchstens zwölf Wörter oder eine Grafik und prüfe sie vor dem Kurs."
+	},
+	{
+		"id": "d11-rhetorik-wirkung",
+		"stage": "sprechen",
+		"title": "Rhetorische, stimmliche und nonverbale Mittel einsetzen",
+		"skill": "Stimme rhetorische Figuren, Betonung, Sprechpausen, Blickkontakt und Körperhaltung gezielt auf deine Redeabsicht ab.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Eine Rede überzeugt nicht durch laute Gestik, sondern durch Passung zwischen Wortwahl, Stimme und Körperhaltung. Sprachliche Figuren wie die Anapher (gleicher Satzanfang zur Eindringlichkeit), die Antithese (scharfer Gegensatz) oder die Klimax (dreistufige Steigerung) lenken die Aufmerksamkeit auf Kernpunkte — vorausgesetzt, die Stimme unterstützt diese Bauform mit sauberer Pause und Blickkontakt.",
+			"Beispiel aus einer Schülerrede zum Thema Ehrenamt: „Wir haben Zeit für lange Feeds, aber keine für unsere Nachbarn. Wer hilft, lernt Verantwortung; wer mitgestaltet, verändert Stadtviertel; wer drannbleibt, stärkt Demokratie.“ Die erste Satzreihe arbeitet antithetisch, die zweite baut eine Klimax auf. Sprich die Klimax mit ruhigem Blick ins Publikum, leicht ansteigendem Druck von Stufe eins zu Stufe drei und einer klaren Pause vor dem letzten Satzteil."
+		],
+		"material": "Ungeformter Redeausschnitt zum Thema Wissenschaftswoche:\n„Es ist nicht leicht, ein Thema zu finden. Man muss viel lesen. Man muss Quellen sortieren. Man muss am Ende alles frei vortragen. Aber es lohnt sich trotzdem, weil man sich nicht mehr auf fertige Zusammenfassungen verlässt, sondern selbst denkt.“",
+		"materialLabel": "Zu gestaltender Redeausschnitt",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Verbinde rhetorische Figuren (Anapher, Antithese, Klimax) bewusst mit Sprechpausen, Stimmführung, offenem Stand und Blickkontakt zum Publikum.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Alle Sätze im Schnelltempo ablesen und den Blick dauerhaft auf die Karteikarte richten",
+			"explanation": "Rhetorische Figuren verlieren ihre Kraft, wenn Tempo, Blickkontakt und Pausenführung fehlen; Blick zum Publikum und Atempausen tragen die Wirkung."
+		},
+		"cases": [
+			{
+				"prompt": "Welches rhetorische Mittel entsteht, wenn du „Man muss viel lesen. Man muss Quellen sortieren. Man muss frei vortragen.“ umformst?",
+				"options": [
+					"Eine Anapher durch die Wiederholung am Satzanfang, verbunden mit einer Steigerung (Klimax)",
+					"Ein reines Oxymoron aus zwei gegensätzlichen Wörtern",
+					"Eine indirekte Wiedergabe im Konjunktiv eins"
+				],
+				"answer": "Eine Anapher durch die Wiederholung am Satzanfang, verbunden mit einer Steigerung (Klimax)",
+				"feedback": "Der gleiche Satzbeginn bildet eine Anapher; vom stillen Lesen über das Ordnen bis zum freien Vortrag steigt die Anforderung schrittweise an."
+			},
+			{
+				"prompt": "Welche stimmliche und nonverbale Gestaltung unterstreicht die letzte Satzspitze „… nicht mehr auf fertige Zusammenfassungen verlässt, sondern selbst denkt“?",
+				"options": [
+					"Kurze Pause vor „sondern“, klarer Blick ins Publikum und ruhig-entschiedener Tonfall",
+					"Schnelles Herunternuscheln mit Blick auf den Boden",
+					"Hektisches Hin- und Herlaufen vor der Tafel während des ganzen Satzes"
+				],
+				"answer": "Kurze Pause vor „sondern“, klarer Blick ins Publikum und ruhig-entschiedener Tonfall",
+				"feedback": "Die Pause markiert den Gegensatz, und ruhiger Blickkontakt verleiht der Schlussthese Gewicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Forme den Materialtext mit mindestens zwei rhetorischen Mitteln (z. B. Anapher und Antithese) wirkungsvoll um und ergänze in Klammern zwei Hinweise für Stimme oder Haltung.",
+				"model": "Ja, der Weg in der Wissenschaftswoche fordert uns: Wir suchen ein Thema, wir prüfen widersprüchliche Quellen, wir tragen unser Ergebnis frei vor. [Bei jedem Schritt den Blick in eine andere Ecke des Raums richten.] Auf den ersten Blick kostet das viel Zeit — doch genau dort beginnt echte Freiheit: nicht fertige Meinungen nachsprechen, sondern selbst begründet urteilen. [Kurze Pause vor „sondern“, beide Hände ruhig geöffnet.]",
+				"criteria": [
+					"Mindestens zwei rhetorische Mittel eingesetzt",
+					"Konkrete Stimm- oder Körperhinweise ergänzt",
+					"Aussage des Ausgangstexts erhalten"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe den Schlussabschnitt einer dreiminütigen Kursrede zu einem gesellschaftlichen Thema deiner Wahl mit Klimax, rhetorischer Frage und Antithese und erläutere dazu ein stimmliches sowie ein nonverbales Gestaltungsmittel.",
+				"model": "Wollen wir wirklich warten, bis andere über unsere Zukunft entscheiden? Schauen wir hin, diskutieren wir mit Fakten und übernehmen wir Verantwortung im Kleinen. Nicht Gleichgültigkeit schützt die Demokratie, sondern unser täglicher Einsatz. Für den Vortrag setze ich vor der rhetorischen Frage eine zwei Sekunden lange Pause und suche Blickkontakt in die Mitte des Raums; beim letzten Gegensatz senke ich die Stimme ruhig ab und stehe fest auf beiden Füßen.",
+				"criteria": [
+					"Klimax, rhetorische Frage und Antithese kombiniert",
+					"Stimmliches Mittel konkret begründet",
+					"Nonverbales Mittel auf die Textstelle abgestimmt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei rhetorische Wirkungshebel",
+			"steps": [
+				{
+					"label": "Anapher",
+					"text": "Gleichklang am Beginn",
+					"detail": "Wiederholte Satzanfänge rhythmisieren den Gedanken und machen ihn einprägsam.",
+					"blocks": [
+						{
+							"text": "Wir prüfen … / Wir wägen … / Wir urteilen …",
+							"label": "Sprache",
+							"tone": "subject"
+						},
+						{
+							"text": "Gleichmäßiger Takt, Blickwechsel",
+							"label": "Vortrag",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Antithese",
+					"text": "Gegensatz zuspitzen",
+					"detail": "Die Zäsur zwischen beiden Hälften schärft das eigene Urteil.",
+					"blocks": [
+						{
+							"text": "Nicht nachsprechen, sondern selbst urteilen",
+							"label": "Sprache",
+							"tone": "predicate"
+						},
+						{
+							"text": "Atempause vor „sondern“",
+							"label": "Stimme",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Klimax",
+					"text": "Dreischrittige Steigerung",
+					"detail": "Vom Einfachen zum Anspruchsvollen wachsen auch Körperspannung und Stimmkraft.",
+					"blocks": [
+						{
+							"text": "Lesen, prüfen, frei vertreten",
+							"label": "Steigerung",
+							"tone": "subject"
+						},
+						{
+							"text": "Fester Stand, offene Geste am Zielwort",
+							"label": "Nonverbal",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Reihung kurzer Behauptungen",
+						"label": "Rohentwurf",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Übe einen kurzen Redeabschnitt zweimal laut (einmal mit Fokus auf Tempo und Pausen, einmal vor dem Spiegel auf Stand und Blick) und hole dir ein konkretes Feedback."
+	},
+	{
+		"id": "d11-kommunikationsmodell-digital",
+		"stage": "sprechen",
+		"title": "Gespräche im analogen und digitalen Raum analysieren",
+		"skill": "Untersuche gelingende und misslingende Gespräche sowie digitale Diskurse mithilfe eines Kommunikationsmodells und löse Störungen konstruktiv.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Als Wiederholung aus Deutsch 10 kennst du bereits die Trennung von Sach- und Beziehungsebene nach Paul Watzlawick sowie das Vier-Seiten-Modell von Friedemann Schulz von Thun (Sachinhalt, Selbstkundgabe, Beziehung, Appell). In der elften Klasse überträgst du dieses Modell gezielt auf digitale Räume wie Klassen-Chats, Kommentarsektionen und öffentliche Debatten, in denen Mimik, Tonfall und unmittelbare Rückfragen fehlen.",
+			"Beispiel aus einem Kurs-Chat: Schülerin A schreibt: „Hast du die Sekundärquellen für unser Referat überhaupt schon hochgeladen??“ B liest auf der Beziehungsebene einen Misstrauensvorwurf („Du hältst mich für unzuverlässig“) und antwortet gereizt: „Mach doch einfach selbst!“ Durch ein Kommunikationsmodell wird sichtbar: Die doppelten Fragezeichen verschärfen den Beziehungs- und Appellanteil digital, obwohl auf der Sachebene nur ein Dateilink fehlt. Eine bewusste Klärung benennt den Sachbedarf ruhig ohne Vorwurf."
+		],
+		"material": "Öffentlicher Kommentarwechsel unter einem Schülerzeitungs-Artikel über Handyregeln am Gymnasium:\nKommentar 1 (Klara): „Mein Beitrag zur Studie von 2025 bezog sich ausdrücklich auf Arbeitsphasen im Unterricht, nicht auf die Pause.“\nKommentar 2 (Nutzer „Realist99“): „Typisch Oberstufe, immer weltfremd theoretisieren und den Lehrerinnen nach dem Mund reden! Wer so schreibt, hat keine Ahnung vom Schulalltag.“",
+		"materialLabel": "Digitaler Diskursauszug",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Nutze das Vier-Seiten-Modell auch im digitalen Raum, trenne Sachinhalt von Beziehungsbotschaften und entschärfe fehlende Mimik durch präzise, faire Formulierungen.",
+		"lehrplan": "D11 · 1.3",
+		"check": {
+			"wrong": "Digitale Kommentare sind rein sachlich, weil Gestik und Tonfall fehlen",
+			"explanation": "Gerade weil Tonfall und Mimik fehlen, werden Beziehungs- und Appellsignale wie Satzzeichen, Schlagwörter oder Etikettierungen digital oft stärker und missverständlicher gedeutet."
+		},
+		"cases": [
+			{
+				"prompt": "Auf welcher Seite des Vier-Seiten-Modells eskaliert Kommentar 2 von „Realist99“?",
+				"options": [
+					"Auf der Beziehungsseite (Abwertung als „weltfremd“ und „nach dem Mund reden“ statt Sachprüfung)",
+					"Auf der reinen Sachebene (sachliche Korrektur einer Studienzahl)",
+					"Auf der Selbstkundgabe einer konkreten Unterrichtserfahrung"
+				],
+				"answer": "Auf der Beziehungsseite (Abwertung als „weltfremd“ und „nach dem Mund reden“ statt Sachprüfung)",
+				"feedback": "Der Kommentar prüft weder Klaras Unterscheidung zwischen Unterricht und Pause noch die Studie, sondern greift die Person pauschal an."
+			},
+			{
+				"prompt": "Wie kann Klara die Kommunikationsstörung im digitalen Diskurs konstruktiv bewältigen?",
+				"options": [
+					"Den pauschalen Vorwurf kurz zurückweisen und die Diskussion auf den eigentlichen Sachunterschied zwischen Arbeitsphase und Pause zurückführen",
+					"Genauso spöttisch antworten, um im Kommentarbereich überlegen zu wirken",
+					"Alle eigenen Sachargumente löschen und sich pauschal entschuldigen"
+				],
+				"answer": "Den pauschalen Vorwurf kurz zurückweisen und die Diskussion auf den eigentlichen Sachunterschied zwischen Arbeitsphase und Pause zurückführen",
+				"feedback": "Wer das Modell anwendet, steigt nicht auf die abwertende Beziehungsebene ein, sondern setzt ein Fairnesssignal und kehrt zur Sachfrage zurück."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere Kommentar 2 anhand aller vier Seiten des Modells von Schulz von Thun (Sachinhalt, Selbstkundgabe, Beziehung, Appell) und schlage eine deeskalierende Antwort vor.",
+				"model": "Sachinhalt: Der Nutzer widerspricht einer aus seiner Sicht praxisfernen Position zu Handyregeln. Selbstkundgabe: Er fühlt sich im Schulalltag ungehört und verärgert. Beziehung: Er wertet Klara als weltfremde Schülerin ab, die bloß Autoritäten nachspreche. Appell: Nimm Abstand von deiner Haltung! Deeskalierende Antwort: „Mir geht es nicht darum, Pausen zu reglementieren, sondern Störungen in Arbeitsphasen zu begrenzen. Welcher Unterschied zwischen Unterricht und Pause wäre aus Ihrer Sicht alltagstauglich?“",
+				"criteria": [
+					"Alle vier Seiten des Modells genau zugeordnet",
+					"Ursache der Störung im digitalen Raum erklärt",
+					"Sachliche, faire Antwort formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Vergleiche an diesem Fall oder einem eigenen Beispiel, warum Konflikte in digitalen Diskursen schneller eskalieren als im direkten Gespräch, und leite drei Regeln fairer Online-Kommunikation ab.",
+				"model": "Im direkten Gespräch bremsen Blickkontakt, Mimik und sofortiges Nachfragen Missverständnisse früh ab; im Kommentarbereich fehlen diese Signale, während Schlagwörter wie „weltfremd“ durch ein öffentliches Publikum zusätzlichen Anreiz zur Zuspitzung schaffen. Drei Regeln für faire digitale Kommunikation: Erstens auf Verallgemeinerungen und persönliche Etiketten verzichten; zweitens die Aussage des Gegenübers genau benennen, bevor man widerspricht; drittens bei unklaren Motiven nachfragen statt böse Absicht zu unterstellen.",
+				"criteria": [
+					"Unterschied zwischen direktem und digitalem Raum erklärt",
+					"Öffentlichkeitswirkung mitgedacht",
+					"Drei konkrete Regeln kommunikativer Fairness formuliert"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Vier Seiten einer digitalen Nachricht",
+			"constellation": {
+				"figures": [
+					"Sachinhalt",
+					"Beziehung",
+					"Selbstkundgabe",
+					"Appell"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Sachfrage vs. Abwertung"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Ton schürt Verdacht"
+					},
+					{
+						"from": 3,
+						"to": 0,
+						"label": "Auf Sachebene rücklenken"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Diagnose",
+					"text": "Beziehungsseite dominiert",
+					"detail": "Etiketten wie „weltfremd“ überlagern die ursprüngliche Sachfrage nach Arbeitsphasen.",
+					"blocks": [
+						{
+							"text": "Unterscheidung Unterricht vs. Pause",
+							"label": "Sachinhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Abwertung als „weltfremd“",
+							"label": "Beziehungsseite",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Digital-Effekt",
+					"text": "Fehlende Mimik verschärft",
+					"detail": "Ohne Stimme und Rückfrage erscheinen kurze Spitzen endgültig und persönlich gemeint.",
+					"blocks": [
+						{
+							"text": "Keine Stimme, keine Mimik",
+							"label": "Medium",
+							"tone": "detail"
+						},
+						{
+							"text": "Öffentliches Publikum verstärkt Polemik",
+							"label": "Rahmen",
+							"tone": "predicate"
+						}
+					]
+				},
+				{
+					"label": "Reparatur",
+					"text": "Appell klären, Sache betonen",
+					"detail": "Eine klare Nachfrage trennt das Thema von persönlichen Angriffen.",
+					"blocks": [
+						{
+							"text": "Vorwurf knapp zurückweisen",
+							"label": "Grenze",
+							"tone": "predicate"
+						},
+						{
+							"text": "Konkrete Sachfrage stellen",
+							"label": "Klärung",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Gereizter Kommentarwechsel",
+						"label": "Befund",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-unfaire-diskursstrategien",
+		"stage": "sprechen",
+		"title": "Strategien unfairer Kommunikation entkräften",
+		"skill": "Erkenne und benenne unfaire Diskursstrategien wie Ad-hominem, Strohmann, Whataboutism und Torpfosten-Verschieben und reagiere souverän.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Demokratische Debatten setzen voraus, dass man die Position des Gegenübers ernst nimmt, bevor man sie prüft. Unfaire Kommunikation umgeht genau diese Prüfung: Beim Strohmann-Argument wird die Aussage des anderen bis zur Karikatur verzerrt und dann bequem bekämpft; beim Whataboutism lenkt jemand mit einem Gegenvorwurf („Aber was ist mit …?“) vom eigentlichen Problem ab; beim Verschieben der Torpfosten erhöht der Angreifer nach jedem Beleg willkürlich seine Beweisanforderungen.",
+			"Beispiel aus einer Podiumsdiskussion zu Schulwegen: Schülerin N. schlägt vor, vor dem Schulhaus eine dreißig Minuten kurze Lieferzone einzurichten. Ihr Kontrahent ruft: „Sie wollen also allen Eltern verbieten, ihre Kinder bei Regen zur Schule zu fahren! Und was ist überhaupt mit den großen Bussen auf der Hauptstraße?“ Hier verbindet der Redner einen Strohmann („allen verbieten“) mit Whataboutism („was ist mit den Bussen?“). Wer die Strategie benennt („Das habe ich nicht vorgeschlagen — es geht um dreißig Minuten vor dem Tor“) und zur Ausgangsfrage zurückkehrt, entzieht dem Manöver die Wirkung."
+		],
+		"material": "Debattenauszug über ein kommunales Jugendparlament:\nPerson A: „Wenn wir einen festen Haushaltsposten von fünftausend Euro für Jugendprojekte einrichten, können Schülerinnen und Schüler selbst über lokale Ideen entscheiden.“\nPerson B: „Typisch, dass Sie das fordern — in Ihrer eigenen Klasse klappt doch nicht einmal die Klassensprecherwahl pünktlich. Außerdem sind fünftausend Euro völlig egal, solange das Schwimmbad noch geschlossen ist!“",
+		"materialLabel": "Debattenausschnitt",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Benenne unfaire Strategien (Ad-hominem, Strohmann, Whataboutism) knapp beim Namen, lass dich nicht ablenken und führe das Gespräch auf deine tatsächliche These zurück.",
+		"lehrplan": "D11 · 1.3",
+		"check": {
+			"wrong": "Den Themenwechsel des Gegners sofort mitmachen und über das Schwimmbad streiten",
+			"explanation": "Wer ein Ablenkungsmanöver wie Whataboutism sofort mitmacht, verliert die Ausgangsfrage; souveräne Diskursteilnahme legt die Strategie offen und kehrt zur Sache zurück."
+		},
+		"cases": [
+			{
+				"prompt": "Welche zwei unfairen Strategien verknüpft Person B in ihrer Antwort?",
+				"options": [
+					"Ad-hominem-Angriff (Hinweis auf die eigene Klasse) und Whataboutism (Ablenkung auf das geschlossene Schwimmbad)",
+					"Autoritätsargument und konstruktive Nachfrage",
+					"Analogieargument und wertschätzende Paraphrase"
+				],
+				"answer": "Ad-hominem-Angriff (Hinweis auf die eigene Klasse) und Whataboutism (Ablenkung auf das geschlossene Schwimmbad)",
+				"feedback": "Person B greift zunächst die Glaubwürdigkeit der Person an und wechselt dann auf ein ganz anderes kommunales Problem."
+			},
+			{
+				"prompt": "Wie entkräftet Person A die Aussage im Sinne fairer Kommunikation am besten?",
+				"options": [
+					"Die Ablenkung knapp benennen, das eigene Argument sachlich wiederholen und zur Entscheidung über den Haushaltsposten zurückführen",
+					"Zurückwerfen, wie unordentlich das Büro von Person B sei",
+					"Auf den Haushaltsposten verzichten, um Streit zu vermeiden"
+				],
+				"answer": "Die Ablenkung knapp benennen, das eigene Argument sachlich wiederholen und zur Entscheidung über den Haushaltsposten zurückführen",
+				"feedback": "So bleibt Person A ruhig, wahrhaftig und zwingt das Gespräch zurück in die Sachprüfung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere beide Manöver in Person Bs Beitrag mit ihrem Fachnamen, erkläre ihre Wirkung auf das Publikum und schreibe eine sachliche Erwiderung für Person A.",
+				"model": "Erstens nutzt Person B ein Argumentum ad hominem („in Ihrer eigenen Klasse klappt …“), um vom Vorschlag abzulenken und die Person herabzusetzen. Zweitens folgt Whataboutism mit dem Verweis auf das Schwimmbad, wodurch die ursprüngliche Budgetfrage unwichtig erscheinen soll. Erwiderung: „Wie unsere Klassenwahl lief, ändert nichts an der Struktur eines Jugendhaushalts. Auch das Schwimmbad ist ein eigenes Thema. Entscheiden wir hier zunächst, ob Jugendliche mit einem festen Budget Verantwortung vor Ort üben sollen.“",
+				"criteria": [
+					"Beide Strategien korrekt benannt",
+					"Ablenkungswirkung präzise beschrieben",
+					"Ruhige Rückführung zum Thema formuliert"
+				]
+			},
+			"2": {
+				"prompt": "Verfasse ein kurzes Beispiel für ein Strohmann-Manöver oder ein Torpfosten-Verschieben in einer aktuellen öffentlichen Debatte und entwirf dafür eine klare Entkräftung in drei Sätzen.",
+				"model": "Beispiel (Torpfosten-Verschieben): Wer sagt, erst wenn keine einzige Person mehr das Auto nutzt, bringe ein besserer Takt der Regionalbahn etwas, setzt die Messlatte nach jedem Zwischenerfolg unrealistisch hoch. Entkräftung: „Mein Ziel ist keine hundertprozentige Abschaffung des Autos, sondern eine spürbare Entlastung für Pendlerinnen und Pendler. Schon eine Verlagerung von einem Fünftel der Fahrten senkt den Stau deutlich. Lassen Sie uns daher die konkreten Fahrgastzahlen der neuen Taktung prüfen.“",
+				"criteria": [
+					"Strategie im Beispiel präzise getroffen",
+					"Verzerrung klar offengelegt",
+					"Eigene Position realistisch zurückgeholt"
+				]
+			}
+		},
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei unfaire Manöver durchschauen",
+			"steps": [
+				{
+					"label": "Ad-hominem",
+					"text": "Person statt Argument",
+					"detail": "Statt die These zu prüfen, wird die Kompetenz oder Moral der sprechenden Person herabgesetzt.",
+					"blocks": [
+						{
+							"text": "„In Ihrer Klasse klappt es nicht!“",
+							"label": "Angriff",
+							"tone": "predicate"
+						},
+						{
+							"text": "Zurück zur Sachfrage führen",
+							"label": "Antwort",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Strohmann",
+					"text": "Verzerrte Gegenposition",
+					"detail": "Eine übertriebene Version der These wird untergeschoben, weil sie leichter anzugreifen ist.",
+					"blocks": [
+						{
+							"text": "„Sie wollen also alles verbieten!“",
+							"label": "Verzerrung",
+							"tone": "predicate"
+						},
+						{
+							"text": "Originalvorschlag genau wiederholen",
+							"label": "Korrektur",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Whataboutism",
+					"text": "Ablenkung durch Gegenproblem",
+					"detail": "Ein anderes Thema wird eingeworfen, um die aktuelle Entscheidung zu blockieren.",
+					"blocks": [
+						{
+							"text": "„Was ist mit dem Schwimmbad?“",
+							"label": "Themenwechsel",
+							"tone": "detail"
+						},
+						{
+							"text": "Beide Fragen sauber trennen",
+							"label": "Antwort",
+							"tone": "subject"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Sachliche Ausgangsthese",
+						"label": "Diskursziel",
+						"tone": "subject"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "d11-diskussion-debatte-moderieren",
+		"stage": "sprechen",
+		"title": "Diskussionen und Debatten selbständig moderieren",
+		"skill": "Identifiziere Kernkonflikte, reagiere gewandt auf Gegenargumente, gib kriterienorientiertes Feedback und leite Debatten demokratisch.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"In einer selbständig geführten Diskussion oder Debatte der 11. Jahrgangsstufe reicht es nicht, nur ein eigenes Statement abzulesen. Du greifst die Argumente anderer unmittelbar auf, prüfst ihre Belege, gehst präzise auf Gegenargumente ein und wahrt als Moderation das Gleichgewicht zwischen allen Positionen. Gute Moderation fasst Zwischenstände zusammen, benennt den strittigen Kernpunkt und schützt ruhigere Stimmen vor Unterbrechungen.",
+			"Beispiel aus einer Debatte zur Frage, ob das Gymnasium ein verpflichtendes Sozialpraktikum in Klasse 11 einführen soll: Nachdem Befürworter den Perspektivwechsel über das Schulumfeld hinaus betont haben und Kritiker überlastete Nachmittage fürchten, bündelt die Moderation: „Im Kern stehen Persönlichkeitsbildung und zeitliche Machbarkeit gegeneinander. Prüfen wir zuerst, ob sich das Praktikum in bestehende Projektwochen einbinden lässt.“ Danach wird kriterienorientiert rückgemeldet: Wurde aufeinander eingegangen? Blieben die Einwände belegt?"
+		],
+		"material": "Debattenprotokoll (Minute 8 von 15) zum Thema „Soll KI-Nutzung bei Seminararbeiten erlaubt und offengelegt werden?“:\n– Paul (Pro): „Verbot funktioniert technisch kaum; Offenlegung schult ehrliche Quellenarbeit.“\n– Mira (Contra): „Wenn ein System Entwürfe vorformuliert, üben wir eigenes Denken nicht mehr.“\n– Leo (Pro): „Aber ein Verbot bestraft nur die Ehrlichen!“\n– Aktueller Stand: Drei Wortmeldungen gleichzeitig, Paul und Mira reden durcheinander.",
+		"materialLabel": "Situationsausschnitt aus einer Debatte",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Eine starke Debatte verknüpft direktes Aufgreifen von Gegenargumenten mit einer ruhigen Moderation, die Kernfragen bündelt und demokratische Regeln sichert.",
+		"lehrplan": "D11 · 1.3",
+		"check": {
+			"wrong": "Als Moderation eigene Lieblingspositionen laut durchsetzen und Kritikern das Wort entziehen",
+			"explanation": "Moderation strukturiert fair, bündelt den zentralen Konflikt und sorgt dafür, dass beide Seiten belegt zu Wort kommen."
+		},
+		"cases": [
+			{
+				"prompt": "Welcher nächste Moderationsschritt bringt die festgefahrene Debatte in Minute 8 wieder auf Kurs?",
+				"options": [
+					"Wortmeldungen kurz ordnen, Gegensatz zwischen Prüfbarkeit und eigenem Denken zusammenfassen und Miras Einwand zuerst beantworten lassen",
+					"Das Thema wechseln, weil es drei Wortmeldungen gleichzeitig gab",
+					"Sofort ohne weitere Begründung abstimmen lassen"
+				],
+				"answer": "Wortmeldungen kurz ordnen, Gegensatz zwischen Prüfbarkeit und eigenem Denken zusammenfassen und Miras Einwand zuerst beantworten lassen",
+				"feedback": "Durch Bündeln des Kernkonflikts und geordnete Redeliste kehrt die Runde zur sachlichen Klärung zurück."
+			},
+			{
+				"prompt": "Welche Formulierung geht direkt und gewandt auf Miras Gegenargument ein?",
+				"options": [
+					"Dein Hinweis aufs eigene Denken ist zentral; genau deshalb sollte Offenlegung nur für Gliederung oder Korrekturlesen gelten, während die Argumentation selbst verfasst bleibt.",
+					"Das stimmt überhaupt nicht, denk doch mal modern.",
+					"Außerdem geht es jetzt um die neue Pausenhalle."
+				],
+				"answer": "Dein Hinweis aufs eigene Denken ist zentral; genau deshalb sollte Offenlegung nur für Gliederung oder Korrekturlesen gelten, während die Argumentation selbst verfasst bleibt.",
+				"feedback": "Das Aufgreifen bestätigt den berechtigten Kern des Einwands und grenzt den eigenen Vorschlag präzise ab."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Schreibe die genaue Moderationsansage für Minute 8 (Zwischenzusammenfassung, neue Leitfrage, Redereihenfolge) und formuliere anschließend zwei konkrete Kriterien für euer Schlussfeedback.",
+				"model": "Moderation: „Ich unterbreche kurz, damit niemand überhört wird. Paul und Leo betonen, dass Verbote kaum durchsetzbar sind; Mira warnt, dass fertige Entwürfe eigenes Schreiben ersetzen. Klären wir jetzt den entscheidenden Punkt: Welche Arbeitsschritte müssen zwingend eigenständig bleiben, wenn Offenlegung erlaubt wird? Als Nächstes spricht erst Paul auf Miras Einwand, danach ist eine Gegenstimme dran.“ Kriterien fürs Feedback: 1. Wurde sichtbar auf das Gegenargument geantwortet? 2. Blieben Tonfall und Redeanteile partner- und sachgerecht?",
+				"criteria": [
+					"Kernkonflikt präzise zusammengefasst",
+					"Klare Redeordnung hergestellt",
+					"Zwei klare Feedbackkriterien genannt"
+				]
+			},
+			"2": {
+				"prompt": "Plane eine vollständige fünfzehnminütige Debatte zu einem gesellschaftspolitischen Thema deiner Wahl in vier Phasen (Eröffnung, Pro/Contra-Wechsel, Vertiefung, Auswertung) und notiere zwei Formulierungen für den souveränen Umgang mit einem starken Gegenargument.",
+				"model": "Thema: „Soll ab Klasse 11 ein verbindlicher Demokratietag im Schuljahr verankert werden?“ Ablauf: 1. Eröffnung (2 Min.): Leitfrage, Begriffsdefinition und Regeln; 2. Eingangsstatements (4 Min.): je ein Hauptargument pro Seite; 3. Offener Schlagabtausch mit Moderation (6 Min.): direkte Repliken, Zwischenbilanz nach Minute 9; 4. Schlussworte und kriterienorientiertes Feedback (3 Min.). Formulierungen für Gegenargumente: „Dieses Kosten- und Zeitproblem sehe ich ebenfalls, allerdings wiegt der Gewinn politischer Handlungsfähigkeit schwerer, wenn …“ und „Ihr Beispiel überzeugt für Großstädte; für ländliche Schulen schlage ich deshalb vor …“.",
+				"criteria": [
+					"Vier Phasen realistisch getaktet",
+					"Moderationseingriff eingeplant",
+					"Zwei schlüssige Repliken auf Gegenargumente"
+				]
+			}
+		},
+		"visual": {
+			"kind": "timeline",
+			"title": "Ablauf einer moderierten Debatte",
+			"timeline": {
+				"points": [
+					"1. Eröffnung",
+					"2. Positionen",
+					"3. Zwischenbilanz",
+					"4. Feedback"
+				],
+				"active": [
+					0,
+					2,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Eröffnen",
+					"text": "Streitfrage präzise setzen",
+					"detail": "Zu Beginn stehen klare Begriffe und demokratische Gesprächsregeln fest.",
+					"blocks": [
+						{
+							"text": "Streitfrage + Geltungsbereich klären",
+							"label": "Start",
+							"tone": "subject"
+						},
+						{
+							"text": "Redezeit und Ausreden sichern",
+							"label": "Regel",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Bündeln",
+					"text": "Kernkonflikt sichtbar halten",
+					"detail": "In der Debattenmitte verhindert eine Zwischenbilanz Aneinander-vorbei-Reden.",
+					"blocks": [
+						{
+							"text": "Beide Haupteinwände gegenüberstellen",
+							"label": "Moderation",
+							"tone": "predicate"
+						},
+						{
+							"text": "Nächste Frage fokussieren",
+							"label": "Steuerung",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Auswerten",
+					"text": "Kriterienorientierte Rückmeldung",
+					"detail": "Zum Schluss prüfen alle gemeinsam Argumentqualität, Gegenbezug und Fairness.",
+					"blocks": [
+						{
+							"text": "Wurden Gegenargumente aufgegriffen?",
+							"label": "Inhalt",
+							"tone": "subject"
+						},
+						{
+							"text": "Waren Sprache und Körpersprache fair?",
+							"label": "Verhalten",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Kontroverses Thema ohne Ablaufplan",
+						"label": "Ausgangslage",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Moderiert im Kurs eine zehnminütige Debatte zu zweit und prüft direkt danach anhand zweier Feedbackkriterien, welche Zwischenbilanz das Gespräch am besten geordnet hat."
+	},
+	{
+		"id": "d11-szenisch-interpretieren",
+		"stage": "sprechen",
+		"title": "Literarische Texte szenisch interpretieren",
+		"skill": "Erschließe verborgene Figurenspannungen durch Standbild, inneren Monolog und bewussten Medieneinsatz im szenischen Spiel.",
+		"bindings": [
+			"1.4"
+		],
+		"paragraphs": [
+			"Dramentexte enthalten mehr als die gesprochenen Sätze: Machtgefälle, Ängste und verheimlichte Motive zeigen sich erst im Raum, im Blickkontakt und im Schweigen zwischen den Zeilen. Szenische Interpretation macht genau diese Spannungen sichtbar — etwa indem ihr ein Standbild stellt, das körperliche Nähe oder Distanz einfriert, oder indem eine Figur hinter der Szene ihren unausgesprochenen inneren Monolog spricht.",
+			"Beispiel aus Friedrich Schillers „Kabale und Liebe“ (1. Akt, 2. Szene): In der bürgerlichen Stube stehen Stadtmusikant Miller, seine Frau und der höfische Sekretär Wurm. Frau Miller prahlt verblendet mit der Gunst des Majors; Wurm schaut lauernd und spöttisch zu; Miller versucht verzweifelt, seine Frau durch Stoßen und Kneifen zum Schweigen zu bringen. Ein Standbild mit unterschiedlichen Körperhöhen, Blickrichtungen und einem gedruckten Standbildfoto oder Lichtspot entlarvt das Misstrauen sofort schärfer als ein reines Inhaltsprotokoll."
+		],
+		"material": "Auszug aus Friedrich Schiller, Kabale und Liebe (1784), 1. Akt, 2. Szene:\nWURM: „Nun! Nun! und wie befindet sich denn meine Zukünftige – oder Gewesene? – Ich will doch nicht hoffen – kriegt man sie nicht zu sehen – Mamsell Luisen?“\nFRAU: „Danken der Nachfrage, Herr Sekertare. Aber meine Tochter ist doch gar nicht hochmütig.“\nMILLER (ärgerlich, stößt sie mit dem Ellenbogen): „Weib!“\nFRAU: „Bedauern’s nur, dass sie die Ehre nicht haben kann vom Herrn Sekertare. Sie ist eben in der Mess, meine Tochter.“\nWURM: „Das freut mich, freut mich. Ich werd einmal eine fromme, christliche Frau an ihr haben.“",
+		"materialLabel": "Dramenauszug · Wikisource",
+		"sourceIds": [
+			"schiller-kabale",
+			"lehrplan"
+		],
+		"takeaway": "Begründe jede szenische Entscheidung (Raumposition, Blick, Geste, Medieneinsatz) am Text, damit das Spiel zu einer überprüfbaren Interpretation wird.",
+		"lehrplan": "D11 · 1.4",
+		"check": {
+			"wrong": "Den Text mit beliebigen modernen Gags verändern, ohne auf die Regieanweisungen zu achten",
+			"explanation": "Szenische Interpretation bleibt stets auf den Dramentext bezogen: Haltung, Distanz und mediale Mittel müssen die Figurenmotive belegbar ausleuchten."
+		},
+		"cases": [
+			{
+				"prompt": "Was verrät Millers Regieanweisung „(ärgerlich, stößt sie mit dem Ellenbogen): ‚Weib!‘“ für das Standbild im Raum?",
+				"options": [
+					"Er fürchtet Wurms Spitzeldienst, steht dicht neben seiner Frau und versucht vergeblich, ihre Unvorsichtigkeit zu bremsen.",
+					"Er stimmt seiner Frau begeistert zu und lädt Wurm als Ehrenmitglied ein.",
+					"Miller befindet sich während der ganzen Szene allein im Nebenzimmer."
+				],
+				"answer": "Er fürchtet Wurms Spitzeldienst, steht dicht neben seiner Frau und versucht vergeblich, ihre Unvorsichtigkeit zu bremsen.",
+				"feedback": "Der heimliche Stoß zeigt Spannung unter Zwang: Miller durchschaut Wurms Gefährlichkeit und will keinen Angriffspunkt liefern."
+			},
+			{
+				"prompt": "Welcher Medieneinsatz vertieft die szenische Deutung dieser Szene funktional?",
+				"options": [
+					"Ein knapper Lichtwechsel oder eingeblendeter Schatteneffekt hinter Wurm, während er scheinheilig „Das freut mich“ spricht",
+					"Laute Popmusik während des gesamten Dialogs, damit niemand den Wortlaut hört",
+					"Ein Foto von Schillers Geburtshaus an der Rückwand ohne Bezug zum Konflikt"
+				],
+				"answer": "Ein knapper Lichtwechsel oder eingeblendeter Schatteneffekt hinter Wurm, während er scheinheilig „Das freut mich“ spricht",
+				"feedback": "Ein gezielter Licht- oder Toneffekt macht Wurms Doppelbödigkeit zwischen Höflichkeit und Intrige sinnlich erfahrbar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Entwirf ein Standbild für diese Szene (Positionen, Blickrichtungen und Gesten aller drei Figuren) und erkläre jede Entscheidung mit einem Beleg aus dem Auszug.",
+				"model": "Wurm sitzt leicht vorgebeugt links am Tisch und mustert Miller mit schmalem Lächeln, passend zu seiner spitzfindigen Frage nach „Zukünftige – oder Gewesene“. Frau Miller steht rechts aufrecht mit angehobenem Kinn und blickt offen zu Wurm, was ihren stolzen, unbedarften Ton („Danken der Nachfrage“) spiegelt. Miller steht dicht hinter ihr, beugt sich ärgerlich vor und stößt ihren Arm leicht an, den Blick warnend auf sie geheftet — so wird die Spannung zwischen bürgerlicher Angst und falscher Eitelkeit sofort sichtbar.",
+				"criteria": [
+					"Alle drei Figuren klar im Raum platziert",
+					"Blicke und Körperhaltung beschrieben",
+					"Entscheidungen am Szenentext belegt"
+				]
+			},
+			"2": {
+				"prompt": "Schreibe Wurms inneren Monolog hinter dem Satz „Das freut mich, freut mich. Ich werd einmal eine fromme, christliche Frau an ihr haben.“ und plane dazu ein digitales Begleitelement (Standbildfoto, Tonspur oder Projektion) zur Auswertung der Szene.",
+				"model": "Innerer Monolog Wurms: „Fromm in der Messe — oder heimlich beim Major! Rede nur weiter, närrische Mutter, jedes deiner unbedachten Worte legt mir eine neue Schlinge für den Vater in die Hand. Wenn mir dieses bürgerliche Haus nicht freiwillig zufällt, dann treibe ich über den Präsidenten den Keil hinein.“ Medieneinsatz: Wir fotografieren das Standbild vor und nach dem inneren Monolog mit dem Tablet und projizieren beide Bilder nebeneinander, um in der Auswertung zu prüfen, wie erst durch den Blickwinkel der Gegensatz zwischen höflicher Maske und Berechnung sichtbar wird.",
+				"criteria": [
+					"Innerer Monolog trifft Wurms Berechnung genau",
+					"Stil und Motive der Szene aufgenommen",
+					"Medieneinsatz für die Textdeutung begründet"
+				]
+			}
+		},
+		"visual": {
+			"kind": "storyboard",
+			"title": "Drei szenische Zugriffe auf Kabale und Liebe",
+			"frames": [
+				{
+					"label": "Raumspannung im Standbild",
+					"shot": "totale",
+					"figures": 2
+				},
+				{
+					"label": "Millers warnender Stoß",
+					"shot": "halbnah"
+				},
+				{
+					"label": "Wurms berechnende Maske",
+					"shot": "gross"
+				}
+			],
+			"steps": [
+				{
+					"label": "Standbild",
+					"text": "Distanz und Fronten klären",
+					"detail": "Die Totale zeigt, wie nah Miller an seiner Frau steht und wie kühl Wurm Abstand wahrt.",
+					"blocks": [
+						{
+							"text": "Miller hinter Frau Miller, Wurm am Tisch",
+							"label": "Raum",
+							"tone": "subject"
+						},
+						{
+							"text": "Misstrauen gegen Standesdünkel",
+							"label": "Deutung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Körpersprache",
+					"text": "Nebentext als Signal",
+					"detail": "Die Halbnah-Einstellung fokussiert Millers verdeckten Ellbogenstoß als Warnung.",
+					"blocks": [
+						{
+							"text": "Heimliches Anstoßen + Zischlaut „Weib!“",
+							"label": "Geste",
+							"tone": "predicate"
+						},
+						{
+							"text": "Angst vor dem höfischen Spitzel",
+							"label": "Motiv",
+							"tone": "subject"
+						}
+					]
+				},
+				{
+					"label": "Innerer Monolog",
+					"text": "Hinter die Maske leuchten",
+					"detail": "Die Großaufnahme isoliert Wurms glatte Höflichkeit vor seinem eiskalten Kalkül.",
+					"blocks": [
+						{
+							"text": "„Das freut mich, freut mich.“",
+							"label": "Maske",
+							"tone": "detail"
+						},
+						{
+							"text": "Kalkül auf Abhängigkeit und Intrige",
+							"label": "Subtext",
+							"tone": "predicate"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Dialogtext ohne Raumvorstellung",
+						"label": "Ausgangspunkt",
+						"tone": "detail"
+					}
+				]
+			}
+		},
+		"extension": "Spielt den kurzen Wortwechsel aus „Kabale und Liebe“ in Dreiergruppen durch, haltet eine Szene im Standbildfoto fest und prüft anschließend im Gespräch, welche Haltung den Subtext am klarsten trägt."
+	}
+]
