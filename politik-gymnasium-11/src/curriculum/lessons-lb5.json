@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "pg11-globalisierung-dimensionen",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Globale Verflechtung: soziale, kulturelle und ökologische Folgen",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Smartphone-Lieferketten, weltweiter Medienaustausch, Technologietransfer und Erderwärmung verbinden Regionen über Kontinente hinweg – doch die Chancen und Lasten der Globalisierung verteilen sich höchst ungleich.",
+    "review": "Querverweis zu Geographie 11 (LB 2: Einblick in die Globalisierung) und Wirtschaft und Recht 11 (LB 3: Internationale wirtschaftliche Verflechtung).",
+    "grundwissen": [
+      "Globalisierung",
+      "Soziale Dimension",
+      "Kulturelle Dimension",
+      "Ökologische Dimension"
+    ],
+    "paragraphs": [
+      "Globalisierung bezeichnet die zunehmende grenzüberschreitende Vernetzung von Wirtschaft, Politik, Kultur, Kommunikation und Umwelt. Auf der Basis weltweiter Arbeitsteilung, internationaler Lieferketten und digitaler Netze wirken wirtschaftliche Entscheidungen in einem Land unmittelbar auf Lebensbedingungen in ganz anderen Weltregionen.",
+      "In der sozialen Dimension bringt diese Verflechtung Chancen und Brüche zugleich: Exportorientierte Produktion und Technologietransfer können in Schwellen- und Entwicklungsländern Arbeitsplätze schaffen, extreme Armut senken und Bildungszugänge erweitern. Gleichzeitig entstehen bei unreguliertem Kostendruck prekäre Arbeitsbedingungen, Sicherheitsmängel in Textilfabriken oder wachsende Einkommensunterschiede zwischen hochvernetzten Metropolen und abgehängten Regionen.",
+      "Auch kulturell und gesellschaftlich verändert Globalisierung den Alltag tiefgreifend: Digitale Kommunikationsmedien ermöglichen weltweiten Wissenszugang, Bürgerproteste über Grenzen hinweg und ein Aufbrechen starrer traditioneller Rollenbilder – etwa durch sichtbare Forderungen nach Bildung und Gleichberechtigung von Frauen. Zugleich wächst mancherorts die Sorge vor kultureller Vereinheitlichung durch globale Medienkonzerne.",
+      "In der ökologischen Dimension schließlich führt das weltweite Wachstum von Transport, Rohstoffabbau und Energieverbrauch zu globalen Folgen wie Klimawandel, schwindender Biodiversität und Plastikmüll in den Ozeanen. Häufig treffen Hitze, Dürren und Meeresspiegelanstieg jene Regionen des Globalen Südens am härtesten, die historisch am wenigsten Treibhausgase verursacht haben."
+    ],
+    "takeaway": "Wirtschaftliche Globalisierung verändert weltweit Arbeit, Rollenbilder, digitale Kommunikation und Umwelt – ein differenziertes Urteil wägt Wohlstands- und Vernetzungschancen gegen soziale und ökologische Ungleichheiten ab.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-globalisierung",
+      "bmz",
+      "wiki-globalisierung"
+    ],
+    "figures": [
+      "globalisierungDimensionen"
+    ],
+    "quiz": {
+      "question": "Was zeigt die Betrachtung von Lieferketten und Klimawandel über die Verteilung der ökologischen und sozialen Folgen der Globalisierung?",
+      "answer": "Wohlstandsgewinne und Konsumvorteile konzentrieren sich häufig in Industrienationen, während Umweltbelastungen und Arbeitsrisiken oft stark Regionen des Globalen Südens treffen.",
+      "wrong": [
+        "Alle Länder weltweit erhalten pro Einwohner automatisch exakt denselben Anteil an Technologie und Klimaschutzmitteln.",
+        "Globale Erwärmung wirkt sich ausschließlich innerhalb der Landesgrenzen jener Staaten aus, die die meisten Fabriken betreiben."
+      ],
+      "explanation": "Globalisierung erzeugt nicht nur wirtschaftlichen Austausch, sondern verlagert auch soziale und ökologische Kosten grenzüberschreitend – genau deshalb braucht es globale politische Regeln."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Folgen globaler Verflechtung nach Dimensionen und Regionen einordnen",
+      "instruction": "Ordne vier konkrete Fallbeispiele aus verschiedenen Weltregionen der passenden Globalisierungsdimension zu.",
+      "categories": [
+        "Soziale Auswirkung",
+        "Kulturelle / mediale Auswirkung",
+        "Ökologische Auswirkung"
+      ],
+      "entries": [
+        {
+          "text": "Aufbau von Software- und Textilarbeitsplätzen in Südasien bei teils niedrigem Arbeitsschutz und langen Arbeitszeiten",
+          "target": 0,
+          "feedback": "Einkommenschancen und Arbeitsbedingungen entlang globaler Lieferketten prägen die soziale Dimension."
+        },
+        {
+          "text": "Vernetzung junger Frauen über soziale Medien stärkt Debatten über Bildungschancen und Wandel von Rollenbildern",
+          "target": 1,
+          "feedback": "Weltweiter Ideen- und Medienaustausch verändert Vorstellungen von Lebensführung, Gleichberechtigung und Kultur."
+        },
+        {
+          "text": "Gletscherschmelze und veränderte Monsunzeiten bedrohen Ernten in Regionen mit sehr geringem eigenen CO₂-Ausstoß",
+          "target": 2,
+          "feedback": "Klimawandel ist ein klassisches Beispiel ökologischer Folgen ohne Rücksicht auf Staatsgrenzen."
+        },
+        {
+          "text": "Transfer moderner Medizintechnik und Fernunterrichtsplattformen in abgelegene Regionen durch internationale Kooperation",
+          "target": 0,
+          "feedback": "Technologietransfer kann Gesundheitsversorgung und Bildungschancen deutlich verbessern."
+        }
+      ],
+      "conclusion": "Globalisierung lässt sich weder pauschal verdammen noch blind feiern – jede Dimension zeigt konkrete Gewinner, Risiken und Gestaltungsaufgaben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre anhand von zwei verschiedenen Weltregionen sowohl eine Chance als auch eine Schattenseite der sozialen, kulturellen oder ökologischen Globalisierung.",
+        "hints": [
+          "Wähle konkrete Beispiele (etwa Technologietransfer/Wandel von Rollenbildern oder Textillieferketten/Klimawandel).",
+          "Benenne klar, wer profitiert und wer Kosten trägt."
+        ],
+        "model": "In Süd- und Südostasien eröffnet die Einbindung in globale Lieferketten für Millionen Menschen bezahlte Industrie- oder Dienstleistungsarbeit sowie Technologietransfer, was absolute Armut spürbar senken kann; zugleich leiden Beschäftigte mancherorts unter unsicheren Verträgen, Niedriglöhnen und Flussverschmutzung. In Inselstaaten oder Teilen Afrikas wiederum ermöglichen digitale Kommunikationsmedien und erneuerbare Energietechnik neue Bildung und Teilhabe, während der globale Klimawandel Ernten und Küsten überproportional bedroht, obwohl der eigene Ausstoß gering ist.",
+        "criteria": [
+          "Zwei Weltregionen konkret einbezogen",
+          "Chance und Schattenseite sachlich gegenübergestellt",
+          "Mindestens zwei Dimensionen (sozial, kulturell, ökologisch) verknüpft"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die These: „Die Globalisierung führt zwangsläufig zu einer einheitlichen Weltkultur nach westlichem Muster und zerstört traditionelle Gesellschaften.“",
+        "hints": [
+          "Prüfe kulturelle Angleichung durch globale Konzerne und Plattformen einerseits.",
+          "Prüfe lokale Aneignung, kreative Mischung und positive Impulse etwa für Menschenrechte und Rollenbilder andererseits."
+        ],
+        "model": "Die These beschreibt einseitig Risiken kultureller Dominanz, übersieht aber aktive lokale Gegen- und Mischprozesse. Tatsächlich verbreiten globale Konzerne, Streaming-Plattformen und Marken weltweit ähnliche Konsum- und Sprachmuster, was lokale Traditionen unter Druck setzen kann. Zugleich übernehmen Gesellschaften globale Impulse nicht passiv, sondern verbinden sie eigenständig mit eigener Musik, Sprache und Alltagskultur – und digitale Kommunikation stärkt gerade auch lokale Stimmen im Ringen um Gleichberechtigung und sich wandelnde Rollenbilder.",
+        "criteria": [
+          "Druck kultureller Vereinheitlichung anerkannt",
+          "Eigenständige lokale Aneignung und Chancen (z. B. Rollenbilder) gezeigt",
+          "Differenziertes Gesamturteil gefällt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-globalisierung-steuerungsebenen",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Klimawandel und Migration: national, bilateral oder multilateral?",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Treibhausgase machen an keinem Schlagbaum halt, und Flucht- sowie Arbeitsmigration verbinden Herkunfts-, Transit- und Zielländer. Welche Chancen und Grenzen haben nationalstaatliche, bilaterale und multilaterale Lösungen?",
+    "grundwissen": [
+      "Nationalstaatliche Regelung",
+      "Bilaterale Regelung",
+      "Multilaterale Regelung",
+      "Trittbrettfahrerproblem"
+    ],
+    "paragraphs": [
+      "Bei grenzüberschreitenden Herausforderungen wie Klimawandel oder Migration stößt klassische Politik an ein Grundproblem: Ein Nationalstaat kann verbindliche Gesetze nur für sein eigenes Staatsgebiet beschließen, die Ursachen und Wirkungen der Probleme reichen jedoch weit über seine Grenzen hinaus.",
+      "Daher stehen der Politik drei Regelungsebenen zur Verfügung: Nationalstaatliche Maßnahmen – etwa ein nationales Klimaschutzgesetz oder nationale Einwanderungsregeln – sind schnell zu beschließen und demokratisch direkt durch Wahlen legitimiert. Beim Klimaschutz reicht ein Alleingang eines einzelnen Landes allerdings nicht aus, wenn andere Großemittenten nichts mindern – zudem droht das Trittbrettfahrerproblem, wenn Staaten Kosten scheuen und auf Vorleistungen anderer hoffen.",
+      "Bilaterale Regelungen (Abkommen zwischen genau zwei Staaten, etwa ein Rückübernahme- und Fachkräfteabkommen oder eine Energiepartnerschaft) lassen sich gezielt auf konkrete Interessen zuschneiden und schneller verhandeln als Verträge mit fast zweihundert Staaten. Ihr Risiko besteht in Machtungleichgewichten zwischen großen und kleinen Partnern sowie darin, dass Fluchtrouten oder Emissionen einfach in Drittstaaten ausweichen.",
+      "Multilaterale Regelungen (Verträge vieler Staaten im Rahmen internationaler Organisationen, etwa das Pariser Klimaabkommen oder die Genfer Flüchtlingskonvention) schaffen gemeinsame Standards und verhindern einen Unterbietungswettbewerb. Ihre Schwäche liegt in langwierigen Kompromissen auf den kleinsten gemeinsamen Nenner und oft fehlenden Zwangsmechanismen bei Vertragsbruch. Im Labor testest du die Wirkung dieser drei Steuerungsebenen im Bereich Klimaschutz."
+    ],
+    "takeaway": "Globale Herausforderungen wie Klimawandel und Migration erfordern das Zusammenspiel von nationaler Umsetzung, passgenauen bilateralen Abkommen und verlässlichen multilateralen Regeln.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "auswaertiges-amt",
+      "bpb-globalisierung",
+      "wiki-paris-klima"
+    ],
+    "figures": [
+      "steuerungsebenenGlobal"
+    ],
+    "lab": "klimaKooperationLab",
+    "quiz": {
+      "question": "Worin liegt das typische Dilemma rein nationalstaatlicher Klimapolitik bei einer weltweiten Erderwärmung?",
+      "answer": "Die Kosten nationaler Klimaschutzmaßnahmen trägt ein Land sofort allein, während die globale Wirkung ohne Mitziehen der anderen Großemittenten gering bleibt (Trittbrettfahrerproblem).",
+      "wrong": [
+        "Das Grundgesetz verbietet dem Bundestag ausdrücklich jede Investition in erneuerbare Energien vor Ort.",
+        "Internationale Verträge dürfen erst verhandelt werden, nachdem das letzte fossile Kraftwerk der Welt abgeschaltet wurde."
+      ],
+      "explanation": "Klima ist ein globales Gemeinschaftsgut: Nationale Vorreiter können Technologien entwickeln, lösen die globale Erwärmung aber nur durch breite internationale Kooperation."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Regelungsebenen für globale Herausforderungen vergleichen",
+      "instruction": "Ordne vier politische Maßnahmen zur Steuerung von Klima und Migration der passenden Ebene zu.",
+      "categories": [
+        "Nationalstaatlich",
+        "Bilateral (2 Staaten)",
+        "Multilateral (viele Staaten)"
+      ],
+      "entries": [
+        {
+          "text": "Gesetzliche Ausbauziele für Windenergie und ein nationales Einwanderungsgesetz eines einzelnen Landes",
+          "target": 0,
+          "feedback": "Einzelstaaten setzen auf ihrem Gebiet verbindliche Gesetze und Vorbildprojekte rasch um."
+        },
+        {
+          "text": "Partnerschaftsabkommen zwischen Deutschland und einem Herkunftsland zu Ausbildungsplätzen, Visa und geordneter Rückkehr",
+          "target": 1,
+          "feedback": "Zweiseitige Verträge verknüpfen passgenaue Interessen zweier Staaten ohne globale Blockaden."
+        },
+        {
+          "text": "Weltweites Klimaabkommen von über 190 Staaten mit gemeinsamen Temperaturzielen und regelmäßiger Fortschrittsprüfung",
+          "target": 2,
+          "feedback": "Nur multilaterale Verträge binden nahezu alle Verursacher gemeinsam in verbindliche Zielpfade ein."
+        },
+        {
+          "text": "Gemeinsames Seenotrettungs-, Schutz- und Verteilungsabkommen innerhalb einer Staatengemeinschaft",
+          "target": 2,
+          "feedback": "Regionale und multilaterale Kooperation verhindert unkoordinierte Lastenverschiebung zwischen Nachbarländern."
+        }
+      ],
+      "conclusion": "Multilaterale Regeln geben den gemeinsamen Rahmen, bilaterale Partnerverträge regeln Details, und nationale Gesetze sorgen für konkrete Umsetzung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre am Beispiel Klimawandel oder Migration je eine Stärke und eine Grenze von nationalstaatlichen, bilateralen und multilateralen Regelungen.",
+        "hints": [
+          "Stelle alle drei Ebenen nacheinander knapp mit Stärke und Grenze dar.",
+          "Nutze Begriffe wie demokratische Durchsetzbarkeit, Machtgefälle oder kleinster gemeinsamer Nenner."
+        ],
+        "model": "Beim Klimawandel lassen sich nationalstaatliche Regeln wie Fördergesetze schnell demokratisch beschließen und durchsetzen, lösen allein aber kein globales Problem und riskieren Wettbewerbsnachteile ohne andere Staaten. Bilaterale Energie- oder Klimapartnerschaften zwischen zwei Ländern passen genau zu konkreten Projekten und Vermeiden lange Weltkonferenzen, greifen aber geographisch zu kurz. Multilaterale Abkommen wie das Pariser Klimaabkommen erfassen fast alle Emittenten gemeinsam, scheitern bei verbindlichen Sanktionen jedoch oft am Widerstand einzelner Großstaaten und müssen sich häufig mit weichen Zusagen begnügen.",
+        "criteria": [
+          "Konkretes Themenfeld (Klimawandel oder Migration) durchgehalten",
+          "Stärke und Grenze für alle drei Ebenen benannt",
+          "Spannungsfeld der politischen Einflussnahme herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Nimm Stellung: „Solange nicht alle Großstaaten weltweit beim Klimaschutz mitmachen, sollte Deutschland nationale Klimaschutzgesetze ganz aussetzen.“",
+        "hints": [
+          "Prüfe das Trittbrettfahrerargument einerseits (Anteil an weltweiten Emissionen, Kosten).",
+          "Prüfe andererseits Innovationsanreize, Vorbildwirkung in Allianzen (z. B. EU) und historische Verantwortung."
+        ],
+        "model": "Ein völliges Aussetzen nationaler Klimapolitik bis zum Einklang aller Staaten würde in eine globale Blockadespirale führen: Wenn jeder auf den ersten Schritt der anderen wartet, handelt niemand. Zwar kann Deutschland die Erderwärmung nicht im Alleingang stoppen; dennoch senken eigene Ausbauziele im Verbund mit der Europäischen Union nicht nur direkte Emissionen, sondern schaffen marktreife grüne Technologien, die andere Länder übernehmen können, und stärken Glaubwürdigkeit in multilateralen Verhandlungen. Entscheidend bleibt deshalb eine kluge Kombination aus nationaler Umsetzung, industrieller Innovation und internationalen Klimaclubs statt Lähmung.",
+        "criteria": [
+          "Trittbrettfahrerlogik kritisch geprüft",
+          "Technologische, europäische und verhandlungspolitische Gegenargumente eingebracht",
+          "Eigenständiges Urteil begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-vereinte-nationen-aufbau",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Ziele und Aufbau der Vereinten Nationen (UN)",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Gegründet 1945 auf den Trümmern des Zweiten Weltkriegs, verbinden die Vereinten Nationen nahezu alle Staaten der Welt. Welche Ziele setzt die UN-Charta, und wie arbeiten ihre Hauptorgane zusammen?",
+    "review": "Wiederholung aus PuG 10 (LB 4): Deutschland ist seit 1973 Mitglied der UN und bindet seine Außenpolitik an Frieden, Menschenrechte und Völkerrecht (Art. 24–26 GG).",
+    "grundwissen": [
+      "UN-Charta",
+      "Generalversammlung",
+      "UN-Sicherheitsrat",
+      "Internationaler Gerichtshof"
+    ],
+    "paragraphs": [
+      "Mit der Unterzeichnung der Charta der Vereinten Nationen am 26. Juni 1945 verpflichteten sich heute 193 Mitgliedstaaten auf vier Kernziele (Art. 1 UN-Charta): Weltfrieden und internationale Sicherheit wahren, freundschaftliche Beziehungen auf Basis der Gleichberechtigung und Selbstbestimmung entwickeln, internationale wirtschaftliche, soziale, kulturelle und humanitäre Probleme kooperativ lösen sowie Menschenrechte und Grundfreiheiten ohne Diskriminierung fördern.",
+      "Im Art. 2 UN-Charta verankert die Gemeinschaft tragende Grundprinzipien: souveräne Gleichheit aller Mitglieder, Verzicht auf Androhung oder Anwendung von Gewalt gegen die territoriale Unversehrtheit anderer Staaten (Gewaltverbot) sowie friedliche Streitbeilegung. Erlaubt bleibt Gewalt nach der Charta grundsätzlich nur zur individuellen oder kollektiven Selbstverteidigung (Art. 51) oder aufgrund eines Beschlusses des Sicherheitsrats.",
+      "Die Struktur der UN stützt sich auf sechs vertragliche Hauptorgane: Die Generalversammlung vereint alle 193 Mitgliedstaaten mit je einer Stimme und verabschiedet völkerrechtlich meist unverbindliche Resolutionen sowie den UN-Haushalt. Der Sicherheitsrat trägt die Hauptverantwortung für Weltfrieden und Sicherheit und kann allein völkerrechtlich verbindliche Resolutionen einschließlich Sanktionen oder militärischer Mandate beschließen; ihm gehören 15 Mitglieder an (fünf ständige mit Vetorecht: USA, China, Russland, Frankreich, Großbritannien sowie zehn rotierende auf zwei Jahre).",
+      "Hinzu kommen der Wirtschafts- und Sozialrat (ECOSOC) für Entwicklung, Menschenrechte und Fachorganisationen, der Internationale Gerichtshof (IGH) in Den Haag für Rechtsstreitigkeiten zwischen Staaten, das Sekretariat unter Leitung der Generalsekretärin bzw. des Generalsekretärs sowie der seit 1994 ruhende Treuhandrat."
+    ],
+    "takeaway": "Die UN-Charta verbindet Gewaltverbot, Menschenrechte und Kooperation; in ihrem Institutionengefüge vereint die Generalversammlung alle 193 Staaten, während allein der Sicherheitsrat verbindliche Zwangsmaßnahmen beschließen darf.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "unric-charta",
+      "unric-home",
+      "bpb-un",
+      "wiki-un"
+    ],
+    "sourceExcerpt": {
+      "label": "Art. 1 Nr. 1 Charta der Vereinten Nationen (1945)",
+      "quote": "Die Vereinten Nationen setzen sich folgende Ziele: den Weltfrieden und die internationale Sicherheit zu wahren und zu diesem Zweck wirksame Kollektivmaßnahmen zu treffen...",
+      "attribution": "Charta der Vereinten Nationen"
+    },
+    "figures": [
+      "unOrganigramm"
+    ],
+    "quiz": {
+      "question": "Welches UN-Hauptorgan trägt die Hauptverantwortung für den Weltfrieden und kann allein völkerrechtlich verbindliche Sanktionen oder Militärmandate beschließen?",
+      "answer": "Der UN-Sicherheitsrat mit seinen fünf ständigen und zehn nichtständigen Mitgliedern.",
+      "wrong": [
+        "Die Generalversammlung aller 193 Staaten mit einfacher Mehrheit ohne weiteres Organ.",
+        "Der Wirtschafts- und Sozialrat (ECOSOC) durch ein Votum seines Vorsitzenden."
+      ],
+      "explanation": "Während Resolutionen der Generalversammlung politische Empfehlungen sind, binden Beschlüsse des Sicherheitsrats nach Kapitel VII der UN-Charta alle Mitgliedstaaten rechtlich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aufgaben den Hauptorganen der Vereinten Nationen zuordnen",
+      "instruction": "Ordne vier konkrete Aufgaben im UN-System dem zuständigen Hauptorgan zu.",
+      "categories": [
+        "Generalversammlung",
+        "UN-Sicherheitsrat",
+        "ECOSOC & Sekretariat",
+        "Internationaler Gerichtshof (IGH)"
+      ],
+      "entries": [
+        {
+          "text": "Alle 193 Mitgliedstaaten debattieren den UN-Haushalt und verabschieden politische Resolutionen mit je einer Stimme",
+          "target": 0,
+          "feedback": "Die Generalversammlung ist das Weltparlament gleicher Souveränität aller 193 Mitgliedstaaten."
+        },
+        {
+          "text": "Verhängung verbindlicher Wirtschaftssanktionen oder Entsendung einer Friedensmission bei Bedrohung des Weltfriedens",
+          "target": 1,
+          "feedback": "Nur der 15-köpfige Sicherheitsrat besitzt die Kompetenz für verbindliche Zwangsmaßnahmen."
+        },
+        {
+          "text": "Vermittlungsdiplomatie durch den Generalsekretär sowie Koordination von Hilfsorganisationen für Soziales und Umwelt",
+          "target": 2,
+          "feedback": "Sekretariat und ECOSOC steuern laufende Verwaltung, Vermittlung und Entwicklungsarbeit."
+        },
+        {
+          "text": "Völkerrechtliches Urteil im Grenz- oder Vertragsstreit zweier Staaten in Den Haag (sofern beide Zuständigkeit anerkennen)",
+          "target": 3,
+          "feedback": "Der IGH spricht Recht in zwischenstaatlichen Völkerrechtsstreitigkeiten und erstellt Gutachten."
+        }
+      ],
+      "conclusion": "Das Zusammenspiel aus universellem Forum (Generalversammlung), handlungsfähigem Rat (Sicherheitsrat) und Fachorganen bildet den Kern des UN-Systems."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei Hauptziele der UN-Charta und beschreibe Rolle sowie Zusammensetzung von Generalversammlung und Sicherheitsrat.",
+        "hints": [
+          "Denke an Art. 1 UN-Charta (Weltfrieden, gleichberechtigte Beziehungen, globale Zusammenarbeit, Menschenrechte).",
+          "Unterscheide Mitgliederzahl, Stimmgewicht und Rechtsverbindlichkeit beider Organe."
+        ],
+        "model": "Die UN-Charta zielt nach Art. 1 vor allem auf die Wahrung von Weltfrieden und internationaler Sicherheit, freundschaftliche Beziehungen gleichberechtigter Staaten sowie wirtschaftliche, soziale und menschenrechtliche Zusammenarbeit. In der Generalversammlung sind alle 193 Mitgliedstaaten mit je einer Stimme vertreten; ihre Beschlüsse drücken weltweite Mehrheiten aus, sind völkerrechtlich aber grundsätzlich nur Empfehlungen. Der Sicherheitsrat zählt 15 Mitglieder – fünf ständige mit Vetorecht (USA, China, Russland, Frankreich, Großbritannien) und zehn für zwei Jahre gewählte – und darf allein völkerrechtlich verbindliche Beschlüsse fassen.",
+        "criteria": [
+          "Drei Ziele der UN-Charta zutreffend genannt",
+          "Generalversammlung (193 Staaten, Stimmgleichheit, Empfehlungscharakter) richtig beschrieben",
+          "Sicherheitsrat (15 Mitglieder, P5-Veto, Verbindlichkeit) korrekt erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile das Spannungsfeld zwischen dem Prinzip „souveräne Gleichheit aller Staaten“ in der Generalversammlung und den Sonderrechten der fünf ständigen Mitglieder im Sicherheitsrat.",
+        "hints": [
+          "Erkläre einerseits den historischen Zweck des Vetorechts 1945 (Einbindung der Großmächte, damit sie die UN nicht verlassen).",
+          "Zeige andererseits das heutige Gerechtigkeits- und Blockadeproblem."
+        ],
+        "model": "Auf den ersten Blick widerspricht das Vetorecht der fünf ständigen Sicherheitsratsmitglieder der souveränen Gleichheit aus Art. 2 Nr. 1 UN-Charta deutlich: Fünf Siegermächte von 1945 können jeden Beschluss blockieren. Historisch war dieser Kompromiss allerdings nötig, weil der Völkerbund auch daran zerbrach, dass Großmächte austraten, sobald Beschlüsse ihnen missfielen; das Veto hielt die Großmächte am gemeinsamen Verhandlungstisch. Heute jedoch erscheint diese Machtverteilung zunehmend ungerecht gegenüber Weltregionen wie Afrika, Lateinamerika oder Indien und schwächt die Handlungsfähigkeit bei Konflikten mit Großmachtbeteiligung.",
+        "criteria": [
+          "Spannung zur souveränen Gleichheit klar benannt",
+          "Historische Logik des Veto-Kompromisses von 1945 erklärt",
+          "Aktuelles Legitimitäts- und Blockadeproblem abgewogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-un-legitimation-durchsetzung",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "UN zwischen Legitimation, Veto und Durchsetzbarkeit",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Wann darf der UN-Sicherheitsrat Sanktionen oder Blauhelme entsenden, wann blockiert ein Veto die Entscheidung – und warum scheitert oft selbst eine beschlossene Resolution an der Umsetzung?",
+    "grundwissen": [
+      "Vetorecht (Art. 27 Abs. 3 UN-Charta)",
+      "Legitimation",
+      "Kapitel VI vs. Kapitel VII",
+      "Durchsetzbarkeit"
+    ],
+    "paragraphs": [
+      "Um das Potenzial der Vereinten Nationen für eine gerechte Gestaltung globaler Krisen realistisch zu beurteilen, prüft man drei Kriterien: Legitimation (Wie breit und fair sind Beschlüsse abgestützt?), Entscheidungsfähigkeit (Kann das Gremium rechtzeitig handeln?) und Durchsetzbarkeit (Stehen Mittel bereit, Beschlüsse gegen Widerstände umzusetzen?).",
+      "Für Abstimmungen im UN-Sicherheitsrat über inhaltliche Fragen legt Art. 27 Abs. 3 UN-Charta eine klare Regel fest: Ein Beschluss braucht mindestens neun Ja-Stimmen der 15 Mitglieder, und keines der fünf ständigen Mitglieder (USA, Russland, China, Frankreich, Großbritannien) darf mit Nein stimmen (Veto). In ständiger Praxis seit den Anfangsjahren blockiert eine Stimmenthaltung eines ständigen Mitglieds eine Resolution dagegen nicht.",
+      "In aktuellen Krisen zeigt sich die Ambivalenz dieser Architektur: Ist ein ständiges Mitglied selbst Konfliktpartei oder Schutzmacht einer Kriegspartei – wie im Fall von Veto-Blockaden zum Krieg gegen die Ukraine oder zu Konflikten im Nahen Osten –, bleibt der Sicherheitsrat gelähmt. Dann weichen Staaten oft auf unverbindliche Resolutionen der Generalversammlung (wie „Uniting for Peace“) aus, die moralisches Gewicht, aber keine rechtliche Zwangskraft haben.",
+      "Selbst wenn ein Mandat zustande kommt, hängt die Durchsetzbarkeit vom guten Willen der Mitgliedstaaten ab: Die UN besitzen keine eigene stehende Armee. Kapitel VI der UN-Charta (Art. 33–38) regelt zunächst Verfahren friedlicher Streitbeilegung wie Verhandlung, Vermittlung oder Empfehlungen; Blauhelm-Friedensmissionen beruhen darüber hinaus stets auf Mandaten des Sicherheitsrats (mit Zustimmung der Konfliktparteien in klassischem Peacekeeping bis hin zu heutigen robusten Einsätzen unter Kapitel VII) – für Personal, Geld und verbindliche Zwangsmaßnahmen (Kapitel VII) bleibt die UN immer auf Beiträge ihrer Mitglieder angewiesen. Im Labor simulierst du Abstimmungen im Sicherheitsrat nach Art. 27 Abs. 3 UN-Charta."
+    ],
+    "takeaway": "Die UN besitzen hohe universelle Legitimation, stoßen aber beim Vetorecht im Sicherheitsrat an Grenzen der Entscheidungsfähigkeit und sind bei der Durchsetzung auf Truppen und Vertragstreue ihrer Mitglieder angewiesen.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "unric-charta",
+      "bpb-un",
+      "wiki-un-sicherheitsrat"
+    ],
+    "figures": [
+      "unDreieckPruefung"
+    ],
+    "lab": "unSicherheitsratLab",
+    "kriterien": {
+      "title": "Kriterienkatalog: UN-Handeln an aktuellen Beispielen bewerten",
+      "steps": [
+        "Legitimation prüfen: Beruht der Beschluss auf breiter Mehrheit (Sicherheitsrat / Generalversammlung) und der UN-Charta?",
+        "Entscheidungsfähigkeit testen: Sind alle Abstimmungsregeln nach Art. 27 Abs. 3 UN-Charta (mind. 9/15 Stimmen, kein P5-Veto) erfüllt oder blockiert ein Veto?",
+        "Rechtsgrundlage klären: Handelt es sich um friedliche Streitbeilegung (Kapitel VI), ein Blauhelm-Mandat des Sicherheitsrats oder verbindliche Zwangsmaßnahmen (Kapitel VII)?",
+        "Durchsetzbarkeit beurteilen: Stellen Mitgliedstaaten ausreichend Personal, Finanzmittel und politische Konsequenz zur Umsetzung bereit?"
+      ]
+    },
+    "quiz": {
+      "question": "Was geschieht im UN-Sicherheitsrat nach ständiger Praxis zu Art. 27 Abs. 3 UN-Charta, wenn zehn Mitglieder für eine Resolution stimmen und ein ständiges Mitglied sich enthält?",
+      "answer": "Die Resolution ist angenommen, weil sie mindestens neun Ja-Stimmen erreicht hat und Enthaltung kein Veto darstellt.",
+      "wrong": [
+        "Die Resolution ist gescheitert, weil jedes einzelne ständige Mitglied zwingend mit Ja stimmen muss.",
+        "Der Generalsekretär entscheidet in diesem Fall allein per Stichwahl über die Gültigkeit."
+      ],
+      "explanation": "Ein Veto liegt nur vor, wenn ein ständiges Mitglied ausdrücklich mit Nein stimmt; Stimmenthaltung ermöglicht Beschlüsse trotz Vorbehalten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "UN-Maßnahmen nach Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit prüfen",
+      "instruction": "Ordne vier typische Situationen aus der UN-Praxis der passenden Bewertungskategorie zu.",
+      "categories": [
+        "Hohe Legitimation",
+        "Blockierte Entscheidungsfähigkeit",
+        "Begrenzte Durchsetzbarkeit"
+      ],
+      "entries": [
+        {
+          "text": "Mehr als 140 Staaten verurteilen in der Generalversammlung eine völkerrechtswidrige Annexion mit großer Mehrheit",
+          "target": 0,
+          "feedback": "Breite Mehrheiten in der Generalversammlung verleihen völkerrechtlichen Normen starkes globales Gewicht."
+        },
+        {
+          "text": "Ein ständiges Sicherheitsratsmitglied legt gegen die Verlängerung humanitärer Hilfskorridore oder Sanktionen sein Veto ein",
+          "target": 1,
+          "feedback": "Das Veto eines einzigen P5-Staates stoppt verbindliche Ratsbeschlüsse sofort."
+        },
+        {
+          "text": "Ein beschlossenes Waffenembargo wird durch heimliche Drittstaat-Lieferungen ohne gemeinsame Kontrollen unterlaufen",
+          "target": 2,
+          "feedback": "Ohne eigene Exekutive können die UN Sanktionsbrüche nur schwer eigenständig ahnden."
+        },
+        {
+          "text": "Mitgliedstaaten stellen für eine mandatierte Friedensmission zu wenige Hubschrauber, Truppen oder Finanzmittel bereit",
+          "target": 2,
+          "feedback": "Die Einsatzfähigkeit von Blauhelmen steht und fällt mit den Beiträgen der Mitgliedstaaten."
+        }
+      ],
+      "conclusion": "Das Bewertungsdreieck aus Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit verhindert sowohl naive Idealisierung als auch pauschale Abwertung der UN."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die drei Prüfkriterien Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit der Vereinten Nationen anhand einer konkreten Konflikt- oder Menschenrechtssituation.",
+        "hints": [
+          "Erkläre die Abstimmungsregel nach Art. 27 Abs. 3 UN-Charta sowie den Unterschied zwischen Generalversammlung und Sicherheitsrat.",
+          "Unterscheide das Fassen eines Beschlusses von seiner realen Umsetzung durch Mitgliedstaaten."
+        ],
+        "model": "Die Vereinten Nationen besitzen eine sehr hohe universelle Legitimation, weil fast alle Staaten über die Charta und die Generalversammlung eingebunden sind. Bei der Entscheidungsfähigkeit entsteht jedoch in akuten Kriegen mit Beteiligung ständiger Ratsmitglieder eine Blockade, sobald ein Staat von seinem Vetorecht nach Art. 27 Abs. 3 UN-Charta Gebrauch macht; die Generalversammlung kann dann zwar moralisch verurteilen, aber nichts erzwingen. Selbst bei gültigen Beschlüssen des Sicherheitsrats hängt die Durchsetzbarkeit davon ab, ob Mitgliedstaaten verhängte Sanktionen konsequent kontrollieren sowie Blauhelm-Truppen und Mittel bereitstellen.",
+        "criteria": [
+          "Alle drei Prüfkriterien sauber angewandt",
+          "Abstimmungsregel im Sicherheitsrat korrekt erklärt",
+          "Umsetzungsabhängigkeit von Mitgliedstaaten benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob die Vereinten Nationen trotz Veto-Blockaden bei Großmachtkonflikten unverzichtbar für die positive Gestaltung der Globalisierung bleiben.",
+        "hints": [
+          "Blicke nicht nur auf den Sicherheitsrat bei Großmachtkriegen, sondern auch auf Klimarahmen, Gesundheits-, Hilfs- und Friedenseinsätze weltweit.",
+          "Wäge sichtbares Scheitern gegen alltägliche Kooperation ab."
+        ],
+        "model": "Obwohl Veto-Blockaden im Sicherheitsrat bei Kriegen mit Großmachtbeteiligung schwere Schwächen offenlegen und Reformbedarf belegen, bleiben die Vereinten Nationen unverzichtbar. Erstens existieren neben Sicherheitsfragen hunderte laufende Kooperationsfelder: Klimaverhandlungen, Blauhelm-Missionen in vielen regionalen Konflikten, Entwicklungsziele sowie Hilfsorganisationen wie UNICEF, UNHCR und WFP retten täglich Millionen Menschenleben. Zweitens verhindert das gemeinsame Forum Gesprächsfäden selbst zwischen verfeindeten Staaten, sodass ein Wegfall der UN Krisen nicht entschärfen, sondern rechtlose Machtpolitik weiter verschärfen würde.",
+        "criteria": [
+          "Schwere Schwäche durch Veto-Blockaden realistisch benannt",
+          "Breite Arbeitsfelder abseits Großmachtkriegen einbezogen",
+          "Tragfähiges Gesamturteil zum Wert des UN-Forums gefällt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-renationalisierung-identitaet",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Renationalisierung, Regionalisierung und Identität im Wandel",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Als Gegenbewegung zur schnellen Globalisierung gewinnen nationale Abschottung einerseits und regionale Verwurzelung andererseits an Gewicht. Wie vertragen sich regionale, nationale und globale Identität?",
+    "grundwissen": [
+      "Renationalisierung",
+      "Regionalisierung",
+      "Glokalisierung",
+      "Mehrdimensionale Identität"
+    ],
+    "paragraphs": [
+      "Globalisierung erzeugt nicht überall Zustimmung, sondern ruft spürbare Gegenbewegungen hervor. Wo Lieferketten krisenanfällig werden, Industriestandorte abwandern oder Bürgerinnen und Bürger das Gefühl haben, ferne Märkte und internationale Abkommen entzögen sich ihrer demokratischen Kontrolle, wachsen Wünsche nach Überschaubarkeit, Heimat und Eigenständigkeit.",
+      "Politisch äußert sich dies auf zwei sehr verschiedene Weisen: Renationalisierung sucht Sicherheit in nationaler Abschottung – etwa durch hohe Zölle, Rückzug aus internationalen Verträgen („Eigenes Land zuerst“), Grenzschließungen und Betonung rein nationaler Souveränität. Regionalisierung hingegen stärkt grenznahe Wirtschaftskreisläufe, regionale Produkte, kommunale Kulturpflege und Mitbestimmung im eigenen Lebensraum (etwa auf Ebene Bayerns oder europäischer Regionen), ohne internationale Kooperation abzulehnen.",
+      "Zugleich entsteht mit der Glokalisierung (aus global und lokal) eine produktive Verbindung beider Pole: Globale Ideen, Technologien und Märkte werden bewusst an regionale Traditionen und Standards angepasst.",
+      "Für das eigene Selbstverständnis eröffnet dies einen offenen, mehrdimensionalen Identitätsbegriff: Ein Mensch muss sich nicht zwischen Heimat und Welt entscheiden – man kann zugleich tief in der bayerischen Gemeinde verwurzelt sein, sich als deutsche Staatsbürgerin oder deutscher Staatsbürger verstehen, europäische Freiheiten schätzen und Verantwortung als Weltbürger für Klima und Menschenrechte tragen."
+    ],
+    "takeaway": "Renationalisierung antwortet auf Globalisierungsängste mit Abschottung; Regionalisierung und ein mehrdimensionaler Identitätsbegriff verbinden dagegen lokale Heimatverbundenheit mit offener weltweiter Kooperation.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-globalisierung",
+      "wiki-glokalisierung"
+    ],
+    "figures": [
+      "identitaetSchichten"
+    ],
+    "quiz": {
+      "question": "Wodurch unterscheidet sich konstruktive Regionalisierung grundsätzlich von politischer Renationalisierung?",
+      "answer": "Regionalisierung stärkt kurze Lieferketten, lokale Kultur und Bürgernähe im eigenen Raum, ohne internationale Zusammenarbeit und Verträge aufzukündigen.",
+      "wrong": [
+        "Regionalisierung verbietet jeden Handel über die Grenzen eines bayerischen Regierungsbezirks hinaus.",
+        "Renationalisierung überträgt alle nationalen Gesetzgebungskompetenzen freiwillig auf die Vereinten Nationen."
+      ],
+      "explanation": "Während Renationalisierung auf Abschottung und Aufkündigung multilateraler Bindungen setzt, ergänzt Regionalisierung globale Verflechtung durch überschaubare Nähe."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Reaktionen auf Globalisierung und Identitätsbilder einordnen",
+      "instruction": "Ordne vier Beispiele aus Wirtschaft, Politik und Alltag der passenden Entwicklungsrichtung zu.",
+      "categories": [
+        "Renationalisierung / Abschottung",
+        "Regionalisierung / Glokalisierung",
+        "Mehrdimensionale Identität"
+      ],
+      "entries": [
+        {
+          "text": "Ein Staat kündigt internationale Klimaverträge und errichtet pauschale Schutzzölle gegen alle Nachbarn",
+          "target": 0,
+          "feedback": "Einseitiger Rückzug aus kooperativen Regeln und Abschottung sind Kennzeichen der Renationalisierung."
+        },
+        {
+          "text": "Kommunale Einkaufsgemeinschaften setzen auf regionale Landwirtschaft statt endloser Kühltransporte und teilen Wissen über globale Open-Source-Netze",
+          "target": 1,
+          "feedback": "Kurze regionale Wirtschaftskreisläufe gepaart mit globalem Austausch zeigen Glokalisierung und Regionalisierung."
+        },
+        {
+          "text": "Eine Jugendliche engagiert sich im örtlichen Trachten- oder Sportverein und zugleich in einer internationalen Partnerschaft für Klimaschutz",
+          "target": 2,
+          "feedback": "Regionale Heimatverbundenheit und globales Verantwortungsbewusstsein ergänzen sich im mehrdimensionalen Identitätsbild."
+        },
+        {
+          "text": "Bauern- und Handwerksbetriebe liefern regionale Lebensmittel über kurze Wege direkt an Kantinen und Schulen vor Ort",
+          "target": 1,
+          "feedback": "Stärkung regionaler Kreisläufe erhöht Krisenfestigkeit und senkt Transportemissionen."
+        }
+      ],
+      "conclusion": "Verwurzelung vor Ort und Offenheit für globale Verantwortung stehen in keinem unlösbaren Widerspruch."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Unterschied zwischen Renationalisierung und Regionalisierung als Reaktionen auf Globalisierung und zeige anhand eines Beispiels, was der Begriff „Glokalisierung“ bedeutet.",
+        "hints": [
+          "Grenze Abschottung/Vertragsaustritt von kurzen regionalen Kreisläufen ab.",
+          "Zeige bei Glokalisierung die Verknüpfung eines globalen Phänomens mit lokaler Prägung."
+        ],
+        "model": "Sowohl Renationalisierung als auch Regionalisierung reagieren auf Kontrollverlust und Krisen globaler Lieferketten. Renationalisierung zieht sich durch Zölle, Grenzschließungen und den Ausstieg aus internationalen Abkommen in ein reines „Wir zuerst“ zurück. Regionalisierung dagegen fördert kurze Wege vor Ort – etwa regionale Energieerzeugung oder Lebensmittel – und bleibt dabei offen für faire internationale Zusammenarbeit. Glokalisierung beschreibt genau diese Verschränkung: etwa wenn ein weltweit vernetztes Forschungsnetzwerk erneuerbare Energietechnik entwickelt, die vor Ort an das bayerische Klima und kommunale Genossenschaften angepasst wird.",
+        "criteria": [
+          "Renationalisierung und Regionalisierung präzise voneinander abgegrenzt",
+          "Ursachen der Gegenbewegungen zur Globalisierung erklärt",
+          "Glokalisierung an einem verständlichen Beispiel verdeutlicht"
+        ]
+      },
+      "2": {
+        "prompt": "Reflektiere dein eigenes Verständnis von Identität im Spannungsfeld regionaler, nationaler und globaler Einflüsse: Muss globale Vernetzung Heimatgefühl verdrängen?",
+        "hints": [
+          "Nutze das Schalenmodell mehrdimensionaler Identität (Ort/Region – Land – Europa – Welt).",
+          "Prüfe anhand eigener Alltagserfahrungen (Sprache, Musik, Reisen, digitale Medien, Tradition), wie sich Ebenen verbinden."
+        ],
+        "model": "Globale Vernetzung verdrängt Heimatgefühl nicht zwingend, wenn Identität nicht als enges Entweder-oder verstanden wird. Im Alltag schöpft man Sicherheit aus vertrauter Umgebung – etwa Familie, Dialekt, Landschaft und Vereinen in der bayerischen Region –, bewegt sich rechtlich als deutsche und europäische Bürgerin oder Bürger und teilt gleichzeitig über Musik, digitale Medien oder Klimaschutz globale Werte und Freundschaften. Probleme entstehen erst dann, wenn schnelle Veränderungen das Gefühl sozialer Heimatlosigkeit auslösen; umso wichtiger sind lebendige Regionen, die Zugehörigkeit bieten und gleichzeitig offen bleiben.",
+        "criteria": [
+          "Mehrdimensionalen Identitätsbegriff (regional, national, global) entfaltet",
+          "Eigene lebensweltliche Bezüge reflektiert",
+          "Voraussetzungen gegen Entfremdung benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-globalisierung-kontroverse",
+    "lb": 5,
+    "tracks": ["basis", "swg"],
+    "lehrplan": "PuG11 LB 5 (2-std. · SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Globalisierungskontroverse: Frieden und Demokratie auf dem Prüfstand",
+    "period": "LB 5 · Globales Zusammenleben",
+    "intro": "Sichert weltweite wirtschaftliche Verflechtung Frieden und Demokratie, oder verlagert sie Macht zu unkontrollierten Konzernen und verschärft Verteilungskonflikte? Positionen aus der Kontroverse für Debatte und Talkshow.",
+    "grundwissen": [
+      "Globalisierungsbefürworter",
+      "Globalisierungskritiker",
+      "Interdependenz",
+      "Demokratische Kontrolle"
+    ],
+    "paragraphs": [
+      "In politischen Interviews, Talkshows und Onlinediskussionen prallen zu den Wirkungen der Globalisierung für Frieden und Demokratie zwei große Denkschulen aufeinander – wobei beide Lager selbst vielfältig sind.",
+      "Globalisierungsbefürworter verweisen auf Handel, wechselseitige Verflechtung (Interdependenz) und Austausch: Wo Staaten wirtschaftlich aufeinander angewiesen sind, werden Kriege extrem teuer, sodass Frieden im eigenen Interesse liegt. Zudem schaffen Wachstum, digitale Information und globale Kontakte oft gebildete Mittelschichten, die mehr Transparenz, Rechtsstaatlichkeit und demokratische Mitbestimmung einfordern.",
+      "Globalisierungskritiker – von Zivilgesellschaftsnetzwerken bis hin zu Ökonomen, die faire Globalisierungsregeln verlangen – wenden ein, dass bloßer Handel weder Kriege noch Diktaturen automatisch verhindert: Autoritäre Staaten nutzen Lieferketten-Abhängigkeiten sogar als Druckmittel gegen Demokratien (etwa bei Energie oder Rohstoffen). Zudem wandere Macht von gewählten Parlamenten zu multinationalen Konzernen und internationalen Schiedsgerichten ab, wenn es keine globalen Sozial-, Steuer- und Umweltstandards gibt.",
+      "Für eine sachliche Debatte oder eine Talkshow im Unterricht hilft es, beide Perspektiven präzise auseinanderzuhalten: Weder führt globale Abschottung zu mehr Frieden noch unregulierter Freihandel automatisch zu mehr Demokratie – entscheidend ist, welche politischen Spielregeln die Weltgemeinschaft der Verflechtung gibt."
+    ],
+    "takeaway": "Globalisierungsbefürworter betonen friedensstiftende Verflechtung und Wohlstandschancen; Kritiker mahnen demokratische Kontrolle von Konzernmacht sowie Schutz vor erpressbaren Abhängigkeiten an.",
+    "sourceIds": [
+      "lehrplan-basis",
+      "lehrplan-swg",
+      "bpb-globalisierung",
+      "wiki-globalisierung"
+    ],
+    "figures": [
+      "globalisierungProKontra"
+    ],
+    "quiz": {
+      "question": "Welches Hauptargument führen Globalisierungskritiker gegen die Annahme „Handel schafft automatisch Demokratie“ ins Feld?",
+      "answer": "Autoritäre Regime können vom Welthandel profitieren, Lieferkettenabhängigkeiten als Druckmittel nutzen und Macht an unkontrollierte Akteure verschieben.",
+      "wrong": [
+        "Demokratien besitzen verfassungsrechtlich kein Recht, Zoll- oder Lieferkettengesetze zu verabschieden.",
+        "Digitaler Wissensaustausch verhindert grundsätzlich jede Form von wirtschaftlichem Wachstum in Schwellenländern."
+      ],
+      "explanation": "Die Erfahrung der letzten Jahrzehnte zeigt, dass enge Handelsbeziehungen autoritäre Herrschaft allein nicht beenden und strategische Abhängigkeiten erzeugen können."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Argumente von Globalisierungsbefürwortern und -kritikern sortieren",
+      "instruction": "Ordne vier Kernaussagen aus Debatten zur Globalisierung dem passenden Argumentationslager zu.",
+      "categories": [
+        "Argument der Globalisierungsbefürworter",
+        "Argument der Globalisierungskritiker"
+      ],
+      "entries": [
+        {
+          "text": "Hohe wirtschaftliche Verflechtung macht kriegerische Konflikte für beteiligte Staaten extrem kostspielig und stärkt friedliche Konfliktlösung",
+          "target": 0,
+          "feedback": "Der Gedanke friedensfördernder Interdependenz gehört zu den klassischen Argumenten für offene Verflechtung."
+        },
+        {
+          "text": "Multinationale Konzerne können nationale Sozial- und Umweltstandards durch Standortverlagerung gegeneinander ausspielen",
+          "target": 1,
+          "feedback": "Kritiker verweisen auf das Gefälle zwischen mobilen globalen Konzernen und national begrenzter demokratischer Politik."
+        },
+        {
+          "text": "Freier Austausch von Technologie, Forschung und Informationen stärkt globale Armutsbekämpfung und gesellschaftliche Offenheit",
+          "target": 0,
+          "feedback": "Wachstums-, Innovations- und Bildungsimpulse sprechen für faire globale Öffnung."
+        },
+        {
+          "text": "Einseitige Abhängigkeit von Energie oder kritischen Rohstoffen autoritärer Staaten macht Demokratien politisch erpressbar",
+          "target": 1,
+          "feedback": "Strategische Abhängigkeiten zeigen, dass offene Märkte kluge Diversifizierung und Sicherheitsprüfung brauchen."
+        }
+      ],
+      "conclusion": "In der Debatte begegnen sich berechtigte Erkenntnisse: Chancen der Verflechtung verlangen wirksame demokratische Regeln und Diversifizierung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle für eine Podiumsdiskussion je zwei zentrale Argumente von Globalisierungsbefürwortern und Globalisierungskritikern im Blick auf Frieden und Demokratie zusammen.",
+        "hints": [
+          "Achte darauf, echte Argumente und nicht bloße Schlagworte beider Seiten wiederzugeben.",
+          "Decke sowohl den Friedensaspekt als auch den Demokratieaspekt ab."
+        ],
+        "model": "Befürworter argumentieren erstens, dass enge Handels- und Lieferkettenverflechtung (Interdependenz) den Preis von Kriegen stark erhöht und so Frieden fördert; zweitens tragen Technologietransfer, Bildung und digitale Öffentlichkeit häufig zur Entstehung offener, rechtsstaatlicher Bewegungen bei. Kritiker halten erstens dagegen, dass strategische Rohstoff- und Energieabhängigkeiten von Diktaturen Demokratien politisch erpressbar machen und Kriege nicht verhindert haben; zweitens entziehen Steuerflucht, globale Konzernmacht und intransparente Abkommen gewählten Parlamenten wichtige Gestaltungsspielräume.",
+        "criteria": [
+          "Zwei fundierte Argumente pro Globalisierung (Frieden & Demokratie)",
+          "Zwei fundierte Argumente kritischer Perspektive (Abhängigkeit & demokratische Kontrolle)",
+          "Ausgewogene und faire Darstellung beider Positionen"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte als Fazit einer Talkshow die Aussage: „Frieden und Demokratie brauchen keine Abkehr von Globalisierung, sondern eine sozial, ökologisch und sicherheitspolitisch regulierte Globalisierung.“",
+        "hints": [
+          "Verbinde Wohlstands- und Kooperationschancen mit den berechtigten Einwänden gegen einseitige Abhängigkeiten und Unterbietungswettbewerb.",
+          "Nenne mindestens ein konkretes politisches Instrument (z. B. globale Mindeststeuer, Lieferkettenregeln, Diversifizierung)."
+        ],
+        "model": "Das Fazit trifft den Kern der Debatte sehr präzise: Ein Rückfall in allgemeine Abschottung würde Wohlstand zerstören und globale Probleme wie Klimawandel oder Armut erst recht verschärfen, weil Kooperation verloren ginge. Umgekehrt hat ein bloßes Vertrauen auf ungesteuerte Märkte sowohl ökologische Kosten ausgelagert als auch kritische Abhängigkeiten gegenüber autoritären Staaten geschaffen. Erst verlässliche Regeln – etwa internationale Mindeststeuern für Großkonzerne, faire Lieferkettenstandards, Diversifizierung bei Schlüsselrohstoffen und Klimaschutzverträge – sichern Frieden und demokratische Gestaltungsmacht in einer verflochtenen Welt.",
+        "criteria": [
+          "Risiken bloßer Abschottung benannt",
+          "Grenzen unregulierter Globalisierung aufgegriffen",
+          "Konkrete Gestaltungsregeln als begründetes Urteil vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-un-sdg-hilfsorganisationen",
+    "lb": 5,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 5 (SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Nachhaltigkeitsziele (SDGs) und UN-Hilfsorganisationen (SWG)",
+    "period": "LB 5 · SWG-Vertiefung · Agenda 2030 & UN-Hilfe",
+    "intro": "Die Vereinten Nationen sind weit mehr als Debatten im Sicherheitsrat: Mit den 17 Zielen für nachhaltige Entwicklung (SDGs) und Hilfswerken wie UNICEF leisten sie praktische Arbeit gegen Armut, Hunger und Bildungsverlust.",
+    "grundwissen": [
+      "Agenda 2030",
+      "17 SDGs",
+      "UNICEF",
+      "Nachhaltige Entwicklung"
+    ],
+    "paragraphs": [
+      "Im Jahr 2015 verabschiedeten alle UN-Mitgliedstaaten einstimmig die Agenda 2030 mit ihren 17 Zielen für nachhaltige Entwicklung (Sustainable Development Goals, kurz SDGs). Anders als frühere Entwicklungsprogramme richten sich die SDGs nicht nur an ärmere Staaten, sondern verpflichten Industrie-, Schwellen- und Entwicklungsländer gleichermaßen bis 2030.",
+      "Die 17 Ziele verbinden drei Dimensionen untrennbar miteinander: soziale Gerechtigkeit (etwa Ziel 1 Keine Armut, Ziel 4 Hochwertige Bildung, Ziel 5 Geschlechtergleichheit), wirtschaftliche Entwicklung mit menschenwürdiger Arbeit (Ziel 8) sowie ökologische Tragfähigkeit (Ziel 13 Klimaschutz, Ziel 14/15 Schutz von Wasser und Landökosystemen), gerahmt durch Frieden und starke Institutionen (Ziel 16) sowie globale Partnerschaften (Ziel 17).",
+      "Die praktische Umsetzung unterstützen spezialisierte UN-Programme und Hilfsorganisationen. Das Kinderhilfswerk der Vereinten Nationen (UNICEF) etwa arbeitet weltweit – finanziert vor allem aus freiwilligen Beiträgen von Regierungen und privaten Spenden – für Kinderrechte nach der UN-Kinderrechtskonvention: Es organisiert Impfkampagnen, sauberes Trinkwasser, Schulmaterialien in Krisengebieten sowie Schutz vor Kinderarbeit und Gewalt.",
+      "Gerade diese praktische Seite prägt das Gesamtbild der Vereinten Nationen entscheidend: Während politische Blockaden im Sicherheitsrat Schlagzeilen bestimmen, retten die UN-Hilfswerke (neben UNICEF etwa auch das Flüchtlingshilfswerk UNHCR oder das Welternährungsprogramm WFP) täglich Leben – auch wenn die SDGs völkerrechtlich nicht einklagbar sind und bei vielen Zielen deutlicher Rückstand herrscht."
+    ],
+    "takeaway": "Die 17 SDGs der Agenda 2030 verknüpfen Armutsbekämpfung, Bildung, Frieden und Klimaschutz weltweit; UN-Hilfsorganisationen wie UNICEF setzen sie vor Ort praktisch um, bleiben aber von freiwilligen Finanzmitteln abhängig.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "unric-sdg",
+      "unicef",
+      "bmz",
+      "wiki-sdg"
+    ],
+    "figures": [
+      "sdgHilfsorganisationen"
+    ],
+    "quiz": {
+      "question": "Worin unterscheidet sich die Agenda 2030 (17 SDGs) wesentlich von früheren Hilfskonzepten für den Globalen Süden?",
+      "answer": "Sie gilt universell für alle Staaten weltweit – auch Industrienationen müssen etwa beim Klimaschutz, Konsum und Ungleichheit handeln.",
+      "wrong": [
+        "Sie richtet sich ausschließlich an fünf ständige Sicherheitsratsmitglieder ohne Teilnahme anderer Länder.",
+        "Verstöße gegen einzelne SDGs führen automatisch zu direkten Geldstrafen durch den Internationalen Gerichtshof."
+      ],
+      "explanation": "Die SDGs begreifen nachhaltige Entwicklung als gemeinsame globale Aufgabe von Industrie-, Schwellen- und Entwicklungsländern, sind aber politisch-programmatische Ziele ohne Strafmechanismus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "SDGs und konkrete Aufgaben von UN-Hilfswerken verbinden",
+      "instruction": "Ordne vier konkrete Maßnahmen von UNICEF bzw. der Agenda 2030 der passenden Nachhaltigkeitsdimension zu.",
+      "categories": [
+        "Soziale Teilhabe & Kinderrechte",
+        "Gesundheit & Grundversorgung",
+        "Ökologie & Klima",
+        "Frieden, Institutionen & Partnerschaft"
+      ],
+      "entries": [
+        {
+          "text": "UNICEF richtet mobile Lernzelte in Flüchtlingslagern ein und liefert Schulbücher für Mädchen und Jungen (SDG 4)",
+          "target": 0,
+          "feedback": "Hochwertige Bildung für alle Kinder ohne Ausschluss gehört zur sozialen Dimension und Kinderrechtsarbeit."
+        },
+        {
+          "text": "Aufbau solarbetriebener Trinkwasserbrunnen und Impfprogramme gegen Kinderkrankheiten in Dürregebieten (SDG 3 & 6)",
+          "target": 1,
+          "feedback": "Sauberes Wasser und Gesundheitsvorsorge sichern das unmittelbare Überleben."
+        },
+        {
+          "text": "Schutz von Regenwäldern, Ausbau erneuerbarer Energie und klimaresiliente Landwirtschaft (SDG 13 & 15)",
+          "target": 2,
+          "feedback": "Ökologische Ziele bewahren Lebensgrundlagen über die nächsten Generationen hinaus."
+        },
+        {
+          "text": "Aufbau transparenter Geburtenregister zum Schutz vor Kinderarbeit und globale Finanzierungspartnerschaften (SDG 16 & 17)",
+          "target": 3,
+          "feedback": "Starke Institutionen, Rechtsstatus und globale Kooperation bilden das Gerüst für alle übrigen SDGs."
+        }
+      ],
+      "conclusion": "Erst die Arbeit von Hilfswerken wie UNICEF verwandelt die 17 Zielbeschlüsse auf dem Papier in konkrete Hilfe vor Ort."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Grundgedanken der 17 Nachhaltigkeitsziele (SDGs) und stelle am Beispiel von UNICEF Arbeitsweise, Finanzierung und konkrete Handlungsfelder einer UN-Hilfsorganisation dar.",
+        "hints": [
+          "Erwähne die Verknüpfung sozialer, wirtschaftlicher und ökologischer Ziele für alle Länder bis 2030.",
+          "Benenne bei UNICEF die UN-Kinderrechtskonvention, freiwillige Finanzierung sowie Beispiele (Wasser, Impfen, Bildung)."
+        ],
+        "model": "Die 17 SDGs der Agenda 2030 verbinden weltweite Armutsbekämpfung, Bildung, Gesundheit und Menschenrechte untrennbar mit Klimaschutz und wirtschaftlicher Fairness und gelten für alle Staaten gemeinsam. UNICEF setzt diese Ziele konkret für Kinder auf Basis der UN-Kinderrechtskonvention um: Die Organisation finanziert sich überwiegend aus freiwilligen Regierungsbeiträgen und privaten Spenden und leistet Nothilfe sowie langfristige Programme für sauberes Trinkwasser, Impfungen, Notschulen in Krisengebieten und Schutz vor Kinderarbeit.",
+        "criteria": [
+          "Universalität und Zieldimensionen der SDGs erklärt",
+          "Arbeitsfelder von UNICEF korrekt dargestellt",
+          "Finanzierungsbasis über freiwillige Beiträge benannt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte das Potenzial und die Grenzen der SDGs: Wie sinnvoll sind rechtlich unverbindliche globale Zielkataloge, wenn viele Ziele bis 2030 verfehlt zu werden drohen?",
+        "hints": [
+          "Wäge den fehlenden rechtlichen Zwang gegen politische Vergleichbarkeit, öffentlichen Druck und Messbarkeit durch Berichte ab.",
+          "Ziehe das Gesamtbild der UN über den Sicherheitsrat hinaus."
+        ],
+        "model": "Da die SDGs nicht einklagbar sind und Kriege, Schuldenkrisen sowie Pandemien viele Fortschritte zurückgeworfen haben, ist ihre rechtliche Durchsetzungskraft begrenzt. Dennoch sind sie weit mehr als Symbolpolitik: Erstens legen einheitliche Indikatoren weltweit schonungslos offen, wo Staaten zurückbleiben, und liefern Zivilgesellschaft und Parlamenten konkrete Prüfmaßstäbe. Zweitens bündeln die SDGs Hilfsprogramme und staatliche Entwicklungsbudgets auf gemeinsame Prioritäten. Ihr Nutzen hängt deshalb davon ab, ob Regierungen ihre nationalen Haushalte und Gesetze konsequent an ihnen ausrichten.",
+        "criteria": [
+          "Unverbindlichkeit und Zielrückstand realistisch benannt",
+          "Nutzen durch Messbarkeit, Transparenz und Bündelung gezeigt",
+          "Begründetes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-un-reformvorschlaege",
+    "lb": 5,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 5 (SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Reformvorschläge für die Vereinten Nationen diskutieren (SWG)",
+    "period": "LB 5 · SWG-Vertiefung · UN-Reform",
+    "intro": "Der UN-Sicherheitsrat spiegelt noch immer die Machtverteilung von 1945 wider: Afrika und Lateinamerika besitzen keinen ständigen Sitz, und jedes Veto legt das Gremium lahm. Warum scheiterten Reformen bislang?",
+    "grundwissen": [
+      "Sicherheitsratsreform",
+      "Art. 108 UN-Charta",
+      "G4-Staaten vs. Uniting for Consensus",
+      "Vetobegrenzung"
+    ],
+    "paragraphs": [
+      "Seit Jahrzehnten wird über eine grundlegende Reform der Vereinten Nationen – insbesondere des UN-Sicherheitsrats – debattiert. Kritiker verweisen auf ein doppeltes Defizit: Erstens spiegelt die Besetzung der fünf ständigen Sitze die Welt von 1945 wider und schließt über eine Milliarde Menschen in Afrika sowie ganze Weltregionen wie Lateinamerika oder bevölkerungsreiche Staaten wie Indien dauerhaft von ständiger Mitsprache aus. Zweitens blockiert der häufige Einsatz des Vetos Handlungsfähigkeit bei schweren Krisen und Völkerrechtsbrüchen.",
+      "Auf dem Tisch liegen konkurrierende Reformvorschläge: Die sogenannten G4-Staaten (Deutschland, Japan, Indien, Brasilien) fordern zusätzliche ständige Sitze für sich sowie für Afrika, um Repräsentation und Finanzverantwortung abzubilden. Das Bündnis „Uniting for Consensus“ (u. a. Italien, Spanien, Pakistan, Mexiko, Argentinien, Südkorea) lehnt dagegen neue ständige Sitze ab und schlägt stattdessen eine größere Zahl länger gewählter, wiederwählbarer nichtständiger Sitze vor, damit keine neuen Vorrechte entstehen.",
+      "Ein dritter Weg zielt auf die Nutzung des Vetorechts selbst: Mit der Veto-Initiative (Resolution 76/262 der Generalversammlung vom 26. April 2022) wird der Präsident der Generalversammlung verpflichtet, binnen zehn Arbeitstagen nach jedem Veto eine Debatte einzuberufen; eine eigene Rechtspflicht des Veto-Staates zur Begründung enthält die Resolution zwar nicht, sie erhöht aber politischen Rechtfertigungsdruck. Daneben werben Staaten wie Frankreich und Mexiko für einen freiwilligen Verzicht der P5 auf das Veto bei Völkermord, Kriegsverbrechen und Verbrechen gegen die Menschlichkeit.",
+      "Dass tiefgreifende Reformen dennoch kaum vorankommen, erklärt Art. 108 UN-Charta: Jede Charta-Änderung erfordert einen Beschluss mit Zweidrittelmehrheit in der Generalversammlung UND die Ratifikation durch zwei Drittel aller Mitgliedstaaten einschließlich aller fünf ständigen Sicherheitsratsmitglieder. Keines dieser fünf Länder möchte ohne Gegenleistung eigene Vorrechte aufgeben, und regionale Rivalen blockieren einander häufig gegenseitig."
+    ],
+    "takeaway": "Reformvorschläge für den UN-Sicherheitsrat prallen zwischen konkurrierenden Regionalinteressen und der strengen Änderungshürde des Art. 108 UN-Charta aufeinander – kurzfristig wirken vor allem Transparenz- und Verfahrensreformen.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "unric-charta",
+      "bpb-un",
+      "wiki-un-sicherheitsrat"
+    ],
+    "figures": [
+      "unReformHuerden"
+    ],
+    "quiz": {
+      "question": "Welche rechtliche Hürde in Art. 108 UN-Charta macht eine Reform der ständigen Sitze im Sicherheitsrat besonders schwierig?",
+      "answer": "Eine Charta-Änderung erfordert einen Beschluss mit Zweidrittelmehrheit der Generalversammlung und die Ratifikation durch zwei Drittel aller UN-Mitglieder einschließlich aller fünf ständigen Sicherheitsratsmitglieder.",
+      "wrong": [
+        "Jeder einzelne Reformvorschlag muss vorab durch Volksentscheide in allen 193 Mitgliedstaaten beschlossen werden.",
+        "Nur der Internationale Gerichtshof darf Vorschläge zur Änderung der UN-Charta einbringen."
+      ],
+      "explanation": "Weil jedes einzelne der fünf P5-Mitglieder selbst über eine Änderung seiner Sonderrechte mitentscheidet, hat jedes P5-Land faktisch ein Veto gegen Charta-Reformen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "UN-Reformmodelle und ihre zentralen Hürden zuordnen",
+      "instruction": "Ordne vier Positionen bzw. Regelungen aus der Reformdebatte um den UN-Sicherheitsrat richtig zu.",
+      "categories": [
+        "G4-Vorschlag (neue ständige Sitze)",
+        "Uniting for Consensus (gewählte Sitze)",
+        "Vetoreform & Verfahren",
+        "Blockadehürde (Art. 108 & Rivalitäten)"
+      ],
+      "entries": [
+        {
+          "text": "Aufnahme neuer ständiger Mitglieder wie Indien, Brasilien, Deutschland, Japan sowie ständige Vertretung für Afrika",
+          "target": 0,
+          "feedback": "Die G4 wollen das heutige weltpolitische und finanzielle Gewicht durch neue ständige Sitze abbilden."
+        },
+        {
+          "text": "Keine neuen Privilegien auf Dauer, stattdessen mehr länger gewählte nichtständige Sitze mit Rechenschaftspflicht gegenüber Regionen",
+          "target": 1,
+          "feedback": "Dieses Modell betont demokratische Rotation statt Ausweitung fester Sonderrechte."
+        },
+        {
+          "text": "Automatische Debatte der Generalversammlung binnen zehn Arbeitstagen nach jedem Veto (Res. 76/262) sowie Vorschlag zum freiwilligen Vetoverzicht bei Massengräueltaten",
+          "target": 2,
+          "feedback": "Solche Verfahrensreformen und Selbstverpflichtungen ändern die Charta zwar nicht, erhöhen aber politischen Erklärungsdruck nach einem Veto."
+        },
+        {
+          "text": "Widerstand regionaler Nachbarn (etwa gegen Konkurrenten der eigenen Region) plus Ratifikationserfordernis von zwei Dritteln aller Mitglieder inkl. aller P5",
+          "target": 3,
+          "feedback": "Eigeninteressen der P5, hohe Ratifikationshürden unter allen Mitgliedstaaten und regionale Konkurrenzen verhindern bisher eine Charta-Änderung nach Art. 108."
+        }
+      ],
+      "conclusion": "Die UN-Reform zeigt anschaulich das Grunddilemma internationaler Politik: Je mehr Akteure mitreden, desto schwerer lassen sich Machtregeln einstimmig verändern."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle einen konkreten Reformvorschlag für den UN-Sicherheitsrat vor (z. B. G4-Erweiterung, Uniting for Consensus oder Vetobegrenzung bei Massengräueltaten) und erkläre an Art. 108 UN-Charta, warum Reformen so schwer durchsetzbar sind.",
+        "hints": [
+          "Benenne genau, welches Problem der gewählte Reformvorschlag lösen soll (Repräsentativität oder Handlungsfähigkeit).",
+          "Erläutere sowohl die doppelte Zwei-Drittel-Hürde (2/3 Generalversammlung + Ratifikation durch 2/3 aller Mitglieder inkl. aller fünf P5) als auch regionale Rivalitäten."
+        ],
+        "model": "Der Vorschlag einer Erweiterung durch die G4 (Deutschland, Japan, Indien, Brasilien) samt ständigen Sitzen für Afrika zielt auf gerechtere globale Repräsentation, weil ganze Kontinente bislang dauerhaft von ständiger Mitsprache ausgeschlossen sind. Dagegen stehen zwei Hürden: Rechtlich verlangt Art. 108 UN-Charta für jede Charta-Änderung eine Zweidrittelmehrheit in der Generalversammlung sowie die Ratifikation durch zwei Drittel aller UN-Mitgliedstaaten einschließlich aller fünf bisherigen ständigen Sicherheitsratsmitglieder, die ihre exklusive Stellung nicht schmälern wollen. Politisch blockieren zudem regionale Rivalen oft die Aufwertung einzelner Nachbarstaaten.",
+        "criteria": [
+          "Konkreter Reformvorschlag sachlich richtig erklärt",
+          "Zielsetzung (Legitimation oder Entscheidungsfähigkeit) benannt",
+          "Rechtliche Hürde (Art. 108 UN-Charta) und politische Interessenkonflikte erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere das Dilemma zwischen Repräsentativität und Handlungsfähigkeit bei einer Erweiterung des UN-Sicherheitsrats (z. B. auf 25 oder 26 Mitglieder mit neuen Vetorechten).",
+        "hints": [
+          "Prüfe, was mehr Mitglieder für die weltweite Akzeptanz von Beschlüssen bedeuten.",
+          "Prüfe gleichzeitig, wie sich zusätzliche Vetomächte auf die Entscheidungsfähigkeit auswirken würden."
+        ],
+        "model": "Ein vergrößerter Sicherheitsrat mit ständigen Sitzen für Afrika, Lateinamerika und Asien würde die Akzeptanz und Legitimität seiner Resolutionen im Globalen Süden enorm steigern, weil Beschlüsse nicht länger als westlich oder historisch veraltet abgetan werden könnten. Gleichzeitig droht bei noch mehr Mitgliedern – erst recht bei einer Ausweitung des Vetorechts – eine noch langsamere Konsensfindung und noch häufigere Blockade. Sinnvoller als neue Vetorechte erscheinen daher entweder regionale Rotationssitze mit längerer Laufzeit oder zumindest ein verbindlicher Vetoverzicht bei schweren Völkerrechtsverbrechen.",
+        "criteria": [
+          "Gewinn an Legitimität und globaler Akzeptanz begründet",
+          "Risiko sinkender Handlungsfähigkeit bei mehr Vetos erkannt",
+          "Abgewogener Kompromissvorschlag formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-global-governance-idee",
+    "lb": 5,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 5 (SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Global Governance: Weltordnungspolitik ohne Weltregierung (SWG)",
+    "period": "LB 5 · SWG-Vertiefung · Global Governance",
+    "intro": "Es gibt keine Weltregierung mit Weltpolizei – und doch entstehen weltweite Standards zu Gesundheit, Klima, Luftverkehr und Menschenrechten. Wie funktioniert die Idee von Global Governance?",
+    "grundwissen": [
+      "Global Governance",
+      "Mehrebenenpolitik",
+      "Nichtregierungsorganisationen (NGOs)",
+      "Souveränitätsdilemma"
+    ],
+    "paragraphs": [
+      "Weil es keinen Weltstaat mit zentralem Gewaltmonopol gibt und ein solcher angesichts kultureller Vielfalt sowie Gefahr einer globalen Machtkonzentration weder realistisch noch demokratisch erstrebenswert erscheint, entwickelte die Politikwissenschaft das Leitbild Global Governance – oft übersetzt als „Regieren ohne Weltregierung“.",
+      "Global Governance meint ein dichtes Netz aus kooperativen Regeln, internationalen Verträgen, Verhandlungsforen und Problemlösungsmechanismen über mehrere Ebenen hinweg: von Städten und Regionen über Nationalstaaten und regionale Zusammenschlüsse (wie die Europäische Union) bis hin zu weltweiten Organisationen (wie den Vereinten Nationen).",
+      "Charakteristisch ist zudem die Einbindung nichtstaatlicher Akteure: Neben Regierungen wirken Nichtregierungsorganisationen (NGOs wie Amnesty International oder Umweltverbände), wissenschaftliche Gremien (wie der Weltklimarat IPCC), Gewerkschaften und weltweit tätige Unternehmen durch Fachwissen, öffentliche Kontrolle und freiwillige Standards an politischen Lösungen mit.",
+      "So bietet Global Governance realistische Anknüpfungspunkte für gemeinsame Regeln in einer vernetzten Welt. Seine Hemmnisse bleiben jedoch groß: Nationale Machtpolitik und Vetorechte, unklare demokratische Kontrolle nicht gewählter Gremien sowie ungleicher Einfluss zwischen ressourcenstarken Konzernen bzw. Großmächten und ärmeren Staaten."
+    ],
+    "takeaway": "Global Governance beschreibt regelbasierte Kooperation über mehrere Ebenen und unter Einbindung von Staaten, internationalen Organisationen und Zivilgesellschaft – stößt aber an Grenzen durch nationale Machtinteressen und Demokratiedefizite.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-globalisierung",
+      "bpb-un",
+      "wiki-global-governance"
+    ],
+    "figures": [
+      "globalGovernanceNetz"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet das Konzept „Global Governance“ von der Vorstellung einer „Weltregierung“?",
+      "answer": "Global Governance setzt auf ein kooperatives Mehrebenen-Netz aus Verträgen, internationalen Organisationen und nichtstaatlichen Akteuren statt auf einen zentralen Weltstaat.",
+      "wrong": [
+        "Global Governance schafft alle Nationalstaaten und regionalen Parlamente ab zugunsten eines einzigen Weltkanzlers.",
+        "Global Governance schließt Umweltverbände, Wissenschaft und Unternehmen ausdrücklich aus jeder Beratung aus."
+      ],
+      "explanation": "Ohne zentrales Gewaltmonopol entstehen verbindliche oder freiwillige Spielregeln durch abgestimmte Kooperation vieler Akteure auf mehreren politischen Ebenen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Akteure, Möglichkeiten und Hemmnisse von Global Governance zuordnen",
+      "instruction": "Ordne vier Aussagen zur Global Governance dem passenden Merkmal zu.",
+      "categories": [
+        "Staatliche & supranationale Ebene",
+        "Zivilgesellschaft, Wissenschaft & Wirtschaft",
+        "Hemmnis von Global Governance"
+      ],
+      "entries": [
+        {
+          "text": "Städtenetze für Klimaschutz, Nationalstaaten und die Vereinten Nationen stimmen gemeinsame Ziele über Ebenen hinweg ab",
+          "target": 0,
+          "feedback": "Mehrebenenpolitik verbindet lokale Umsetzung mit nationaler Gesetzgebung und globalen Verträgen."
+        },
+        {
+          "text": "Unabhängige Klimaforschende im IPCC liefern Datenbasis, während NGOs Vertragsbrüche öffentlich anprangern",
+          "target": 1,
+          "feedback": "Wissenschaftliche Expertise und zivilgesellschaftliches Monitoring treiben internationale Regeln voran."
+        },
+        {
+          "text": "Großmächte verweigern den Beitritt zu Abkommen oder umgehen gemeinsame Regeln aus kurzfristigem Eigeninteresse",
+          "target": 2,
+          "feedback": "Ohne Kooperationsbereitschaft mächtiger Staaten fehlt oft die Durchsetzungsmacht."
+        },
+        {
+          "text": "Bürgerinnen und Bürger können weit entfernte internationale Expertengremien kaum direkt wählen oder abwählen",
+          "target": 2,
+          "feedback": "Demokratische Legitimation und Transparenz über mehrere Verhandlungsebenen bleiben eine ständige Herausforderung."
+        }
+      ],
+      "conclusion": "Global Governance ist keine Zauberformel, aber der bislang einzige realistische Weg zu globaler Ordnung jenseits von Machtrecht des Stärkeren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre die Grundidee von Global Governance („Regieren ohne Weltregierung“) und benenne drei verschiedene Akteursgruppen samt ihren jeweiligen Beiträgen.",
+        "hints": [
+          "Erkläre zunächst, warum eine Weltregierung nicht existiert (und problematisch wäre).",
+          "Nenne etwa Nationalstaaten/IOs, Städte/Regionen, NGOs und Wissenschaft/Wirtschaft."
+        ],
+        "model": "Global Governance meint die kooperative Gestaltung globaler Probleme ohne zentralen Weltstaat durch ein Mehrebenen-Netz aus Verträgen, Institutionen und Standards. Nationalstaaten und internationale Organisationen (wie die UN) verhandeln und verabschieden rechtliche Rahmenabkommen; Städte und Regionen setzen Maßnahmen wie Nahverkehr oder Klimaschutz vor Ort um; Nichtregierungsorganisationen und Wissenschaftsgremien (z. B. IPCC) liefern Fachwissen, decken Missstände auf und erzeugen öffentlichen Druck für die Einhaltung von Regeln.",
+        "criteria": [
+          "Konzept „Regieren ohne Weltregierung“ korrekt erklärt",
+          "Drei Akteursgruppen mit konkreter Rolle benannt",
+          "Mehrebenencharakter verdeutlicht"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere ein zentrales Hemmnis von Global Governance – entweder das Machtungleichgewicht zwischen Staaten und Konzernen oder die Frage der demokratischen Legitimation.",
+        "hints": [
+          "Erkläre konkret, wer in globalen Verhandlungen benachteiligt ist oder wie Kontrolle durch Parlamente verloren gehen kann.",
+          "Prüfe einen Weg, das Hemmnis abzumildern."
+        ],
+        "model": "Ein schwerwiegendes Hemmnis liegt bei der demokratischen Legitimation: Internationale Standards entstehen häufig in langen Verhandlungsrunden zwischen Regierungsvertretern, Fachgremien und großen Konzernen oder Verbänden. Bürgerinnen und Bürger können diese Gremien nicht direkt wählen, und nationale Parlamente stehen oft vor fertigen Vertragspaketen, die sie kaum noch ändern können. Abmildern lässt sich dieses Defizit, indem Verhandlungsdokumente frühzeitig öffentlich gemacht werden, gewählte Parlamente vorab klare Mandate beschließen und zivilgesellschaftliche Gruppen aus dem Globalen Süden gleichen Zugang erhalten.",
+        "criteria": [
+          "Konkretes Hemmnis tiefgehend analysiert",
+          "Folgen für Gerechtigkeit oder Demokratie benannt",
+          "Realistischen Reform- bzw. Ausgleichsansatz vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg11-internationale-regime-praxis",
+    "lb": 5,
+    "tracks": ["swg"],
+    "lehrplan": "PuG11 LB 5 (SWG 3-std.): Die politische Gestaltung globalen Zusammenlebens reflektieren",
+    "title": "Internationale Regime in der Praxis: Erfolge und Grenzen (SWG)",
+    "period": "LB 5 · SWG-Vertiefung · Internationale Regime",
+    "intro": "Warum gelang beim Schutz der Ozonschicht mit dem Montreal-Protokoll ein weltweiter Durchbruch, während beim Klimaschutz trotz Pariser Abkommen die Emissionen lange weiter stiegen? Internationale Regime im Praxistest.",
+    "grundwissen": [
+      "Internationales Regime",
+      "Montrealer Protokoll",
+      "Pariser Klimaabkommen",
+      "Compliance-Kontrolle"
+    ],
+    "paragraphs": [
+      "Ein Baustein von Global Governance sind sogenannte internationale Regime: Auf Dauer angelegte Regelwerke aus gemeinsamen Prinzipien, Normen, vertraglichen Regeln und Entscheidungsverfahren für ein abgegrenztes globales Problemfeld – etwa zum Schutz der Ozonschicht, zum Weltklima, gegen Atomwaffenverbreitung oder im Seerecht.",
+      "Ein klassischer Erfolg ist das Montrealer Protokoll (1987) zum Schutz der Ozonschicht: Alle UN-Staaten einigten sich verbindlich auf den schrittweisen Ausstieg aus ozonschädigenden FCKW-Stoffen. Dies gelang vor allem, weil verlässliche technische Ersatzstoffe rasch verfügbar waren, ein gemeinsamer Finanzierungsfonds ärmeren Staaten bei der Umstellung half und klare Handelsbeschränkungen Trittbrettfahrer unattraktiv machten – die Ozonschicht erholt sich seither nachweislich.",
+      "Komplexer zeigt sich das Pariser Klimaabkommen (2015): Zwar einigten sich fast alle Staaten auf das Ziel, die Erderwärmung deutlich unter 2 Grad (möglichst 1,5 Grad) zu begrenzen. Da fossile Energien jedoch tief in Verkehr, Industrie und Wohlstand jedes Landes verwoben sind, setzt Paris nicht auf harte Strafen, sondern auf selbst gesetzte nationale Klimapläne (NDCs), regelmäßige Offenlegung und schrittweise Nachschärfung durch Peer-Druck.",
+      "Beide Beispiele zeigen, wovon der Beitrag internationaler Regime zur Verminderung globaler Gefährdungen abhängt: von klarer Überprüfbarkeit (Monitoring), finanzieller Solidarität mit ärmeren Ländern und verbindlichen Anreizen zur Regeltreue. Im Labor steuerst du Regime-Instrumente und vergleichst Wirksamkeit und Hürden."
+    ],
+    "takeaway": "Internationale Regime vermindern globale Risiken am wirksamsten, wenn klare Prüfverfahren, Technologiefonds für ärmere Länder und spürbare Anreize gegen Trittbrettfahrer zusammenkommen.",
+    "sourceIds": [
+      "lehrplan-swg",
+      "bpb-globalisierung",
+      "wiki-int-regime",
+      "wiki-paris-klima",
+      "wiki-montreal-protokoll"
+    ],
+    "figures": [
+      "regimePraxisVergleich"
+    ],
+    "lab": "globalGovernanceLab",
+    "quiz": {
+      "question": "Was bezeichnet man in der internationalen Politik als ein „internationales Regime“?",
+      "answer": "Ein auf ein bestimmtes Problemfeld (z. B. Ozonschutz, Klima, Seerecht) bezogenes Netzwerk aus gemeinsamen Prinzipien, Normen, Regeln und Überprüfungsverfahren.",
+      "wrong": [
+        "Eine einzelne autoritäre Diktatur, die ihre Nachbarstaaten militärisch besetzt hält.",
+        "Ein unverbindliches Treffen ohne gemeinsame Verträge, Berichtspflichten oder Zielnormen."
+      ],
+      "explanation": "Der Begriff „Regime“ meint in den Internationalen Beziehungen kein Herrschaftssystem, sondern eine kooperative, regelgeleitete Ordnung für ein konkretes globales Sachgebiet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erfolgsfaktoren und Grenzen internationaler Regime analysieren",
+      "instruction": "Ordne vier Merkmale realer Abkommen wie Montreal-Protokoll und Pariser Abkommen dem passenden Faktor zu.",
+      "categories": [
+        "Erfolgsfaktor (Montreal-Protokoll)",
+        "Steuerungsmechanismus (Pariser Abkommen)",
+        "Strukturelle Grenze"
+      ],
+      "entries": [
+        {
+          "text": "Technisch machbare Ersatzstoffe, ein Multilateraler Fonds für Entwicklungsländer und Importverbote für FCKW-Produkte",
+          "target": 0,
+          "feedback": "Klare Alternativen, gezielte Finanzhilfe und Handelsregeln sicherten dem Montreal-Protokoll weltweite Regeltreue."
+        },
+        {
+          "text": "Freiwillige nationale Klimabeiträge (NDCs) mit weltweiter Berichtspflicht und fünfjähriger Nachschärfung",
+          "target": 1,
+          "feedback": "Das Pariser Abkommen nutzt Transparenz und schrittweise Ambitionssteigerung statt starrer Strafquoten."
+        },
+        {
+          "text": "Staaten verfehlen selbst gesetzte Reduktionsziele ohne direkte finanzielle oder gerichtliche Zwangssanktion",
+          "target": 2,
+          "feedback": "Wo wirtschaftliche Kerninteressen berührt sind, bleiben freiwillige Zusagen hinter den Zielen zurück."
+        },
+        {
+          "text": "Wissenschaftlicher Konsens über Ursache und Messbarkeit des Ozonlochs führte zu einmütiger Ratifikation durch alle UN-Staaten",
+          "target": 0,
+          "feedback": "Eindeutige Belege und begrenzter Umstellungsaufwand machten das Ozonschutzregime zum Vorbild."
+        }
+      ],
+      "conclusion": "Internationale Regime beweisen, dass globale Probleme lösbar sind – verlangen aber bei tiefen Wirtschaftsfragen dauerhaften politischen und gesellschaftlichen Druck."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre den Begriff „internationales Regime“ und vergleiche anhand der Beispiele Montrealer Protokoll und Pariser Klimaabkommen zwei Faktoren für ihren unterschiedlichen Erfolg.",
+        "hints": [
+          "Definiere zunächst Prinzipien, Normen, Regeln und Verfahren für ein Problemfeld.",
+          "Vergleiche Eingriffstiefe (einzelne Chemiegruppe vs. gesamte Energiewirtschaft), Verbindlichkeit und Finanzierung."
+        ],
+        "model": "Ein internationales Regime ist ein gemeinsames Regelwerk aus Normen, Verträgen und Kontrollverfahren für ein einzelnes globales Problemfeld. Das Montrealer Protokoll zum Ozonschutz war außerordentlich erfolgreich, weil es nur eine begrenzte Stoffgruppe (FCKW) betraf, kostengünstige Ersatzstoffe bereitstanden, ärmere Staaten über einen Hilfsfonds unterstützt wurden und Handelsbeschränkungen wirkten. Das Pariser Klimaabkommen umfasst dagegen die gesamte Energie-, Industrie- und Verkehrsbasis aller Staaten; um fast alle Länder einzubinden, setzt es auf freiwillige nationale Beiträge und Transparenzberichte statt harter Sanktionen, weshalb die Umsetzung deutlich zäher verläuft.",
+        "criteria": [
+          "Begriff „internationales Regime“ präzise erklärt",
+          "Montrealer Protokoll und Pariser Abkommen sachlich richtig verglichen",
+          "Mindestens zwei Erfolgs- bzw. Hürdenfaktoren herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile insgesamt, inwieweit internationale Regime trotz fehlender Weltpolizei einen wesentlichen Beitrag zur Verminderung globaler Gefährdungen leisten können.",
+        "hints": [
+          "Wäge erfolgreiche Bereiche (Ozonschicht, Luftfahrt, Seerecht, nukleare Nichtverbreitung) gegen ungelöste Durchsetzungsprobleme (Klima, Rüstung) ab.",
+          "Erkläre, welche Rolle öffentliche Überprüfung, Finanzhilfe und Technologietransfer spielen."
+        ],
+        "model": "Internationale Regime beweisen, dass verbindliche Ordnung zwischen souveränen Staaten auch ohne Weltpolizei möglich ist: Ohne das Montreal-Protokoll hätte sich die Ozonschicht katastrophal abgebaut; ähnlich verhindern Seerechts-, Luftfahrt- oder Nichtverbreitungsverträge tagtäglich Chaos und Eskalation. Bei hochkomplexen Verteilungsfragen wie dem Klimawandel reichen bloße Zielerklärungen allein jedoch nicht aus – hier wird der Beitrag internationaler Regime erst dann wirklich wirksam, wenn klare Berichtspflichten mit gezielter Klimafinanzierung, grünem Technologietransfer und verbindlichen Handels- oder Klimaallianzen verknüpft werden.",
+        "criteria": [
+          "Nachgewiesene Schutzbeiträge von Regimen benannt",
+          "Grenzen bei fehlendem Zwang und tiefen Interessenkonflikten erkannt",
+          "Bedingungen für höhere Wirksamkeit (Monitoring, Finanzierung, Anreize) begründet"
+        ]
+      }
+    }
+  }
+]

@@ -26,22 +26,27 @@ it("renders the way of the spolia from Rome and Ravenna to Aachen", () => {
 	expect(html).toContain('data-map="europa"');
 });
 
-it("keeps the mapping a proposal: one successor is named, nothing moves, nothing is retired", () => {
+it("records the approved mapping: one history moves to its successor, nothing is retired", () => {
 	const oldItems = legacy.atoms.flatMap((atom) => atom.practice_items);
 	const newItems = cell.atoms.flatMap((atom) => atom.practice_items);
-	expect(mapping.status).toBe("proposal-only");
-	expect(mapping.approved).toBeNull();
+	expect(mapping.status).toBe("approved");
+	expect(mapping.approved).toBe("2026-12-06");
+	expect(mapping.source).toContain("Beide freigeben");
 	expect(mapping.rows.map(({ de_by_id }) => de_by_id)).toEqual(oldItems.map(({ id }) => id));
 	expect(mapping.rows.every(({ de_by_cell }) => de_by_cell === legacy.tile_id)).toBe(true);
 	const proposals = mapping.rows.filter(({ category }) => category === "A");
 	expect(proposals).toEqual([
 		expect.objectContaining({
 			de_by_id: "01K8GAC0000000000000000J03",
-			action: "propose-replace-after-approval",
+			action: "replace",
 			academy_slug: "l10-distichon-check",
 		}),
 	]);
-	expect(newItems.filter((item) => "replaces" in item)).toEqual([]);
+	expect(
+		newItems
+			.filter((item) => "replaces" in item)
+			.map((item) => [item.slug, (item as { replaces?: string[] }).replaces]),
+	).toEqual([["l10-distichon-check", ["01K8GAC0000000000000000J03"]]]);
 	expect("retired_items" in cell).toBe(false);
 	expect(mapping.rows.filter(({ category }) => category === "C")).toHaveLength(3);
 	expect(mapping.rows.filter(({ category }) => category === "C").every(({ action, academy_slug }) => action === "keep-active" && academy_slug === null)).toBe(true);

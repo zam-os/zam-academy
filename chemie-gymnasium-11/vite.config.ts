@@ -7,7 +7,7 @@ export default defineConfig({
   base: "/chemie-gymnasium-11/",
   plugins: [viteSingleFile()],
   server: {
-    port: 5354,
+    port: 5358,
     open: false,
   },
   build: {

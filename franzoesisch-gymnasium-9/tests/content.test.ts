@@ -437,10 +437,17 @@ describe("answer handling, progress and routes", () => {
 });
 
 describe("ZAM content and identifier contracts", () => {
-	it("pins identifiers and keeps the first cell free of replacements and retirements", () => {
+	it("pins identifiers and declares only the approved replacement and no retirements", () => {
 		expect(cell.tile_id).toBe(ZAM_CELL_ID);
 		expect(cell).not.toHaveProperty("retired_items");
-		for (const item of items) expect(item).not.toHaveProperty("replaces");
+		expect(
+			items.flatMap((item) =>
+				((item as { replaces?: string[] }).replaces ?? []).map((old) => [
+					item.slug,
+					old,
+				]),
+			),
+		).toEqual([["f9-1-pronom-y-check", "01K8G8M0000000000000000J03"]]);
 		expect(
 			cell.atoms.map((a) => ({
 				id: a.id,
@@ -511,9 +518,10 @@ describe("ZAM content and identifier contracts", () => {
 			]);
 		},
 	);
-	it("proposes, but does not approve, the legacy Grade 9 and Grade 8 mappings", () => {
-		expect(mapping.status).toBe("proposal-only");
-		expect(mapping.approved).toBeNull();
+	it("records Thomas's approval of the legacy Grade 9 and Grade 8 mappings", () => {
+		expect(mapping.status).toBe("approved");
+		expect(mapping.approved).toBe("2026-12-06");
+		expect(mapping.source).toContain("Beide freigeben");
 		expect(mapping.sources.map((s) => s.tile_id)).toEqual([
 			legacy9.tile_id,
 			legacy8.tile_id,
@@ -528,12 +536,9 @@ describe("ZAM content and identifier contracts", () => {
 		for (const row of mapping.rows) {
 			expect(["A", "B", "C"]).toContain(row.category);
 			expect(row.reason.length).toBeGreaterThan(40);
-			if (row.category === "C")
-				expect(["keep-active", "propose-retire-after-approval"]).toContain(
-					row.action,
-				);
+			if (row.category === "C") expect(row.action).toBe("keep-active");
 			else {
-				expect(row.action).toBe("propose-replace-after-approval");
+				expect(row.action).toBe("replace");
 				expect(
 					slugs.has((row as { academy_slug?: string }).academy_slug ?? ""),
 				).toBe(true);

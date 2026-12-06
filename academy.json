@@ -1199,7 +1199,7 @@
     {
       "id": "franzoesisch-gymnasium-9",
       "app": "franzoesisch-gymnasium-9",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Français 9 (1. Fremdsprache)",
       "fach": "franzoesisch",
       "grade": 9,
@@ -3081,7 +3081,7 @@
     {
       "id": "informatik-gymnasium-9",
       "app": "informatik-gymnasium-9",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Informatik 9",
       "fach": "informatik",
       "grade": 9,
@@ -3113,6 +3113,30 @@
         "Projekt Raumbuchung"
       ],
       "desc": "Fachlehrplan Informatik 10 am NTG: Klassendiagramme, relationale Schemata, Verknüpfungen und SQL, Arrays, Referenzen, Datenkapselung und Polymorphismus in Java sowie ein SQLite-Projekt zur Raumbuchung. 16 Lektionen mit Werkstätten, zwei Aufgabenstufen und 48 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
+      "id": "informatik-gymnasium-11",
+      "app": "informatik-gymnasium-11",
+      "version": "0.0",
+      "title": "Informatik 11",
+      "fach": "informatik",
+      "grade": 11,
+      "school": "gymnasium",
+      "zweige": "NTG · spät beginnende Informatik (HG, SG, MuG, SWG)",
+      "lessons": 22,
+      "cards": 44,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Graphen",
+        "Algorithmik",
+        "Codierung und Verschlüsselung",
+        "Kommunikation in Netzwerken, Internet",
+        "Künstliche Intelligenz",
+        "Vertiefung"
+      ],
+      "desc": "Bayerischer LehrplanPLUS für Informatik (NTG) und spät beginnende Informatik (HG, SG, MuG, SWG). Graphen, Algorithmik, Codierung, Internet, KI und ein NTG-Vertiefungsprojekt mit Werkstätten, zwei Aufgabenstufen und ZAM-Karten."
     },
     {
       "id": "geschichte-gymnasium-6",
@@ -3230,6 +3254,26 @@
         "Europäische Integration und globalisierte Welt bis zum Beginn des 21. Jahrhunderts"
       ],
       "desc": "16 Lektionen mit Quellenwerkstätten, Zeitleisten, Kartenvergleichen und 48 ZAM-Lernkarten. Nach LehrplanPLUS Bayern für alle Ausbildungsrichtungen."
+    },
+    {
+      "id": "geschichte-gymnasium-11",
+      "app": "geschichte-gymnasium-11",
+      "version": "0.0",
+      "title": "Geschichte 11",
+      "fach": "geschichte",
+      "grade": 11,
+      "school": "gymnasium",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 15,
+      "cards": 45,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Geschichte erinnern",
+        "Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert"
+      ],
+      "desc": "15 Lektionen zu Erinnerungskultur, digitalen Geschichtsnarrationen, Holocaustgedenken und Migration in Bayern mit Quellenwerkstätten, Biografievergleichen und 45 ZAM-Lernkarten."
     },
     {
       "id": "informatik-mittelschule-6",
@@ -3733,7 +3777,7 @@
     {
       "id": "latein-gymnasium-10",
       "app": "latein-gymnasium-10",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Latein 10",
       "fach": "latein",
       "grade": 10,
@@ -3819,6 +3863,27 @@
         "Außenpolitik & internationale Ordnung"
       ],
       "desc": "Alle vier Lernbereiche der 10. Klasse Gymnasium Bayern nach LehrplanPLUS – im ein- und zweistündigen (SWG) Lernpfad: 30 Lektionen (21 gemeinsame Kernlektionen + 9 SWG-Vertiefungen) mit 30 interaktiven Schaubildern, 12 SVG-Laboren, 6 Kriterienkatalogen, Fallwerkstätten, zwei Schreibstufen und 60 ZAM-Karten."
+    },
+    {
+      "id": "politik-gymnasium-11",
+      "app": "politik-gymnasium-11",
+      "version": "0.0",
+      "title": "Politik und Gesellschaft 11",
+      "fach": "pug",
+      "grade": 11,
+      "school": "gymnasium",
+      "zweige": "Alle Ausbildungsrichtungen (zweistündig) und SWG (dreistündig)",
+      "lessons": 42,
+      "cards": 84,
+      "lang": ["de"],
+      "gebiete": [
+        "Demografie & Werte",
+        "Medien & Diskurs",
+        "Rechtsstaat & Schutz",
+        "Föderalismus & Land",
+        "Global & UN"
+      ],
+      "desc": "Alle fünf Lernbereiche der 11. Klasse Gymnasium Bayern nach LehrplanPLUS – im zweistündigen Lernpfad (HG, SG, NTG, MuG, WWG: 26 Kernlektionen) und dreistündigen SWG-Pfad (42 Lektionen inkl. 16 Vertiefungen): demografischer Wandel und Wertewandel, politische Willensbildung im Medienzeitalter, demokratischer Rechtsstaat und wehrhafte Demokratie, föderale und direkte Demokratie in Bayern und Deutschland sowie Globalisierung und Vereinte Nationen, mit 42 interaktiven Schaubildern, 15 SVG-Laboren, 7 Kriterienkatalogen, Fallwerkstätten, zwei Schreibstufen und 84 ZAM-Karten."
     },
     {
       "id": "wirtschaft-recht-gymnasium-8",
@@ -3956,6 +4021,32 @@
         "Materie, Stoffe und Technik"
       ],
       "desc": "Das ganze Fach Natur und Technik 10 der Mittlere-Reife-Klasse in 38 Lektionen. Untersuche Analog-Digital-Wandlung, Binärzahlen und Logikgatter, Gehirn und Synapsen, den Regelkreis des Blutzuckers, Stress, Fossilien und Selektion, Meiose, DNA und Proteinbiosynthese, das Periodensystem, Ionen-, Metall- und Elektronenpaarbindung, Cracken, Kunststoffe und Tenside, Bewegungsdiagramme und den Bremsweg. 38 einstellbare Modelle und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "biologie-fos-11",
+      "app": "biologie-fos-11",
+      "version": "0.0",
+      "title": "Biologie 11",
+      "fach": "biologie",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 34,
+      "cards": 102,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Naturwissenschaftliche Denk- und Arbeitsweisen",
+        "Grundlagen der Evolution",
+        "Cytologie",
+        "Mikrobiologie",
+        "Biomoleküle als Energieträger und Strukturelemente",
+        "Grundlagen der Cytogenetik",
+        "Immunologie",
+        "Biologisches Praktikum"
+      ],
+      "desc": "Alle acht Lernbereiche der 11. Klasse Fachoberschule (ABU) in 34 Lektionen: Erkenntnisweg und Versuchsplan, Selektion und Artbildung, Biomembran und Osmose, Bakterien, Viren und Hygiene, Kohlenhydrate, Lipide, Proteine und Vollwertkost, Zellzyklus, Mitose und semikonservative Replikation, angeborene und erworbene Immunabwehr, Impfung, Blutgruppen und Allergien sowie Biostatistik, Boden, Fotosynthese und Gewässergüte im Praktikum. 16 Live-Modelle, 34 Entdeckerbilder, Aufgaben in zwei Stufen und 102 ZAM-Karten. LehrplanPLUS Bayern."
     }
   ]
 }

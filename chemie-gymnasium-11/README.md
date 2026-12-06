@@ -17,7 +17,7 @@ of them takes over the review history of a legacy Grade 11 card. Package version
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5354/chemie-gymnasium-11/
+npm run dev         # http://localhost:5358/chemie-gymnasium-11/
 npm run typecheck
 npm test
 npm run build
