@@ -8,6 +8,8 @@ interface VisualSpec {
   title: string;
   caption: string;
   center?: string;
+  questions?: Step[];
+  lanes?: Array<{ label: string; steps: Step[] }>;
   steps: Step[];
 }
 
@@ -51,7 +53,8 @@ const visuals: Record<string, VisualSpec> = {
     title: "Vom kolonialen Objekt zur verantwortlichen Entscheidung",
     caption: "Historische Herkunft und heutige Verantwortung werden nicht gegeneinander ausgespielt, sondern miteinander belegt.",
     steps: [
-      ["Gewalt", "Herero- und Nama-Betroffene und Kolonialherrschaft 1904–1908"],
+      ["Kolonialherrschaft", "Deutsche Schutzgebiete und rassistische Herrschaft 1884–1919"],
+      ["Völkermord", "Herero- und Nama-Betroffene, Vernichtungskrieg und Folgen 1904–1908"],
       ["Provenienz", "Entstehung, Besitzwechsel und Erwerb des Objekts"],
       ["Perspektiven", "Betroffene und Anspruchsberechtigte beteiligen"],
       ["Entscheidung", "Kontext, Rückgabe, Umbenennung oder Ortswechsel begründen"],
@@ -82,7 +85,7 @@ const visuals: Record<string, VisualSpec> = {
   },
   "ddr-zeitzeugnisse": {
     kind: "lens",
-    title: "Drei Perspektiven auf Leipzig 1989",
+    title: "Vier Perspektiven auf Leipzig 1989",
     caption: "Erleben, institutionelle Sicht und historische Kontextualisierung beantworten unterschiedliche Fragen.",
     center: "Ablauf",
     steps: [
@@ -108,11 +111,21 @@ const visuals: Record<string, VisualSpec> = {
     kind: "chronicle",
     title: "Daten werden durch vier Fragen zu Orientierung",
     caption: "Datum, Akteure, Folge und heutige Erinnerung gehören zusammen. Reihenfolge allein erklärt noch nichts.",
+    questions: [
+      ["Datum", "Was geschah wann und in welchem Zusammenhang?"],
+      ["Akteure", "Wer handelte, wer war betroffen?"],
+      ["Folge", "Was änderte sich kurz- und langfristig?"],
+      ["Erinnerung", "Wie wird das Ereignis heute ausgewählt und gedeutet?"],
+    ],
     steps: [
       ["1871", "Reichsgründung in Versailles"],
+      ["1914–1918", "Erster Weltkrieg und seine Folgen"],
       ["1933", "Hindenburg ernennt Hitler zum Reichskanzler"],
       ["1938", "Novemberpogrome als Radikalisierung antisemitischer Gewalt"],
+      ["1945", "Bedingungslose Kapitulation am 8./9. Mai"],
+      ["1949", "Gründung der beiden deutschen Staaten"],
       ["1953", "Aufstand gegen das SED-Regime"],
+      ["1972", "Grundlagenvertrag"],
       ["1989", "Öffnung der innerdeutschen Grenze"],
       ["1990", "Beitritt und staatliche Einheit"],
     ],
@@ -133,11 +146,23 @@ const visuals: Record<string, VisualSpec> = {
     kind: "route",
     title: "Zwei frühneuzeitliche Fluchtwege im Vergleich",
     caption: "Beide Bewegungen beginnen unter religiösem und politischem Druck, führen aber zu unterschiedlichen Aufnahmebedingungen.",
+    lanes: [
+      {
+        label: "Hugenotten",
+        steps: [
+          ["Frankreich · 1685", "Aufhebung des Edikts von Nantes"],
+          ["Erlangen · ab 1686", "Aufnahme und Aufbau der Hugenotten-Neustadt"],
+        ],
+      },
+      {
+        label: "Salzburger Exulanten",
+        steps: [
+          ["Salzburg · 1731/32", "Protestantische Bevölkerung wird ausgewiesen"],
+          ["Bayern · Durchzug", "Weiterweg zu Aufnahmeorten, häufig nach Preußen"],
+        ],
+      },
+    ],
     steps: [
-      ["Frankreich · 1685", "Aufhebung des Edikts von Nantes"],
-      ["Erlangen · ab 1686", "Aufnahme und Aufbau der Hugenotten-Neustadt"],
-      ["Salzburg · 1731/32", "Protestantische Bevölkerung wird ausgewiesen"],
-      ["Bayern · Durchzug", "Weiterweg zu Aufnahmeorten, häufig nach Preußen"],
     ],
   },
   "bayern-19-jahrhundert": {
@@ -185,7 +210,9 @@ const visuals: Record<string, VisualSpec> = {
       ["1731/32", "Salzburger Exulanten auf dem Weg nach Norden"],
       ["1848/49", "Politische Emigration nach der Revolution"],
       ["1933–45", "NS-Verfolgung, Flucht, Deportation und Völkermord"],
-      ["1945–55", "Flucht, Vertreibung, Verfassung und Arbeitsanwerbung"],
+      ["ab 1945", "Heimatvertriebene und erzwungene Neuanfänge"],
+      ["1946", "Verfassung des Freistaats Bayern"],
+      ["1955", "Anwerbeabkommen mit Italien"],
       ["1990", "Staatliche Einheit verändert die Rechtsordnung"],
     ],
   },
@@ -237,6 +264,21 @@ function orbit(spec: VisualSpec): string {
 }
 
 function route(spec: VisualSpec): string {
+  if (spec.lanes) {
+    return `<div class="visual-route-groups">${spec.lanes
+      .map(
+        (lane) => `<section class="visual-route-lane" aria-label="${esc(lane.label)}">
+          <h3>${esc(lane.label)}</h3>
+          <ol class="visual-route-board" role="list">${lane.steps
+            .map(
+              ([label, detail]) =>
+                `<li><span class="visual-route-stop" aria-hidden="true"></span><strong>${esc(label)}</strong><span>${esc(detail)}</span></li>`,
+            )
+            .join("")}</ol>
+        </section>`,
+      )
+      .join("")}</div>`;
+  }
   return `<ol class="visual-route-board" role="list">${spec.steps
     .map(
       ([label, detail]) =>
@@ -246,7 +288,12 @@ function route(spec: VisualSpec): string {
 }
 
 function chronicle(spec: VisualSpec): string {
-  return `<ol class="visual-chronicle-board" role="list">${spec.steps
+  const questions = spec.questions
+    ? `<ol class="visual-question-grid" role="list">${spec.questions
+        .map(([label, detail]) => `<li><strong>${esc(label)}</strong><span>${esc(detail)}</span></li>`)
+        .join("")}</ol>`
+    : "";
+  return `${questions}<ol class="visual-chronicle-board" role="list">${spec.steps
     .map(
       ([label, detail]) =>
         `<li><time>${esc(label)}</time><span>${esc(detail)}</span></li>`,
@@ -278,22 +325,28 @@ export function renderVisual(id: string, _selected = 0): string {
   </figure>`;
 }
 
-export function renderHeroAtlas(memoryComplete = 0, migrationComplete = 0): string {
+export function renderHeroAtlas(
+  memoryComplete = 0,
+  migrationComplete = 0,
+  memoryTotal = 9,
+  migrationTotal = 6,
+): string {
   const dots = (count: number, complete: number, area: string) =>
     Array.from({ length: count }, (_, index) =>
       `<span class="atlas-dot ${index < complete ? "complete" : ""}" aria-hidden="true" data-area="${area}"></span>`,
     ).join("");
-  return `<figure class="hero-atlas" aria-label="Lernpfad aus 9 Lektionen zu Erinnerung und 6 Lektionen zu Migration in Bayern">
+  const total = memoryTotal + migrationTotal;
+  return `<figure class="hero-atlas" role="group" aria-label="Lernpfad aus ${memoryTotal} Lektionen zu Erinnerung und ${migrationTotal} Lektionen zu Migration in Bayern">
     <div class="atlas-orbit" aria-hidden="true"></div>
     <div class="atlas-lane atlas-lane-memory">
       <div class="atlas-lane-label"><span>Lernbereich 1</span><strong>Geschichte erinnern</strong><small>Quelle · Narration · Urteil</small></div>
-      <div class="atlas-dots" role="img" aria-label="${memoryComplete} von 9 abgeschlossenen Lektionen">${dots(9, memoryComplete, "memory")}</div>
+      <div class="atlas-dots" role="img" aria-label="${memoryComplete} von ${memoryTotal} abgeschlossenen Lektionen">${dots(memoryTotal, memoryComplete, "memory")}</div>
     </div>
     <div class="atlas-crossing"><span>Gegenwart</span><small>beide Lernbereiche lesen</small></div>
     <div class="atlas-lane atlas-lane-migration">
       <div class="atlas-lane-label"><span>Lernbereich 2</span><strong>Migration in Bayern</strong><small>Herkunft · Weg · Aufnahme</small></div>
-      <div class="atlas-dots" role="img" aria-label="${migrationComplete} von 6 abgeschlossenen Lektionen">${dots(6, migrationComplete, "migration")}</div>
+      <div class="atlas-dots" role="img" aria-label="${migrationComplete} von ${migrationTotal} abgeschlossenen Lektionen">${dots(migrationTotal, migrationComplete, "migration")}</div>
     </div>
-    <figcaption><strong>${memoryComplete + migrationComplete} / 15</strong><span>Lernschritte abgeschlossen</span></figcaption>
+    <figcaption><strong>${memoryComplete + migrationComplete} / ${total}</strong><span>Lernschritte abgeschlossen</span></figcaption>
   </figure>`;
 }

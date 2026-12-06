@@ -271,22 +271,6 @@ main:focus {
   color: var(--accent);
   text-transform: uppercase;
 }
-.hero-note {
-  padding: 1.6rem;
-  background: var(--accent-soft);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  transform: rotate(1deg);
-}
-.hero-note strong {
-  display: block;
-  font-family: ui-serif, Georgia, serif;
-  font-size: 1.35rem;
-  margin: 0.5rem 0;
-}
-.hero-note p {
-  color: var(--muted);
-}
 .small {
   font-size: 0.8rem;
   color: var(--muted);
@@ -887,10 +871,6 @@ dialog::backdrop {
     padding-top: 0.5rem;
     gap: 1.5rem;
   }
-  .hero-note {
-    transform: none;
-    padding: 1.2rem;
-  }
   .hero h1 br {
     display: none;
   }
@@ -1381,7 +1361,7 @@ dialog::backdrop {
 .visual-bridge-board {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.65rem;
   padding: 0.85rem 0 0;
   margin: 0;
@@ -1472,6 +1452,29 @@ dialog::backdrop {
   padding: 1rem 0 0;
   list-style: none;
 }
+.visual-route-groups {
+  display: grid;
+  gap: 1.1rem;
+}
+.visual-route-lane .visual-route-board {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 34rem;
+}
+.visual-route-lane {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+.visual-route-lane:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.visual-route-lane h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
 .visual-route-board::before {
   content: "";
   position: absolute;
@@ -1505,6 +1508,32 @@ dialog::backdrop {
   margin: 0;
   padding: 0.5rem 0 0;
   list-style: none;
+}
+.visual-question-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.visual-question-grid li {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--surface);
+}
+.visual-question-grid strong {
+  color: var(--accent);
+  font-family: ui-serif, Georgia, serif;
+  font-size: 1rem;
+}
+.visual-question-grid span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.4;
 }
 .visual-chronicle-board li {
   position: relative;
@@ -1567,6 +1596,9 @@ dialog::backdrop {
   .visual-route-board::before {
     display: none;
   }
+  .visual-question-grid {
+    grid-template-columns: 1fr 1fr;
+  }
   .visual-flow-board li {
     min-height: 8rem;
   }
@@ -1624,6 +1656,9 @@ dialog::backdrop {
   .visual-orbit-items,
   .visual-bridge-board,
   .visual-route-board {
+    grid-template-columns: 1fr;
+  }
+  .visual-question-grid {
     grid-template-columns: 1fr;
   }
   .visual-lens-items,

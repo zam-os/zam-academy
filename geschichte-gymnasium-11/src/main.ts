@@ -100,7 +100,10 @@ function renderPath(): string {
   const completedByArea = STAGES.map((stage) =>
     LESSONS.filter((lesson) => lesson.lb === stage.lb && isComplete(progress, lesson.id)).length,
   );
-  return `<section class="hero"><div class="hero-copy"><h1>Wie wir Geschichte <br>erinnern und bewegen</h1><p>Untersuche Geschichtsbilder, digitale Narrationen, Holocaustgedenken und Zeitzeugenberichte. Folge Migrationswegen nach Bayern und beurteile ihre Folgen.</p><div class="hero-actions"><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><button type="button" class="button secondary" data-view="reference">Begriffe nachschlagen</button></div></div><div class="hero-visual">${renderHeroAtlas(completedByArea[0], completedByArea[1])}</div></section>
+  const totalsByArea = STAGES.map((stage) =>
+    LESSONS.filter((lesson) => lesson.lb === stage.lb).length,
+  );
+  return `<section class="hero"><div class="hero-copy"><h1>Wie wir Geschichte <br>erinnern und bewegen</h1><p>Untersuche Geschichtsbilder, digitale Narrationen, Holocaustgedenken und Zeitzeugenberichte. Folge Migrationswegen nach Bayern und beurteile ihre Folgen.</p><div class="hero-actions"><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><button type="button" class="button secondary" data-view="reference">Begriffe nachschlagen</button></div></div><div class="hero-visual">${renderHeroAtlas(completedByArea[0], completedByArea[1], totalsByArea[0], totalsByArea[1])}</div></section>
   <div class="path-heading"><h2>Dein Lernpfad</h2><p>${LESSONS.length} Lektionen · ${STAGES.length} Lernbereiche</p></div>
   <div class="stages">${STAGES
     .map((stage) => {

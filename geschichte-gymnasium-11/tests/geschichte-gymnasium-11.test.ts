@@ -133,6 +133,34 @@ describe("workshops, lesson depth and writing", () => {
     expect(visualKind("migration-glaubensflucht")).toBe("route");
   });
 
+  it("keeps route, chronology, and perspective visuals faithful to the lesson", () => {
+    const migration = renderVisual("migration-glaubensflucht");
+    expect(migration.match(/class="visual-route-lane"/g)).toHaveLength(2);
+    expect(migration.match(/class="visual-route-board" role="list"/g)).toHaveLength(2);
+    expect(migration).toContain("Hugenotten");
+    expect(migration).toContain("Salzburger Exulanten");
+
+    const chronology = renderVisual("migrationsdaten-begriffe");
+    for (const date of ["ab 1945", "1946", "1955", "1990"]) {
+      expect(chronology).toContain(`<time>${date}</time>`);
+    }
+
+    const dates = renderVisual("grunddaten-erinnern");
+    for (const question of ["Datum", "Akteure", "Folge", "Erinnerung"]) {
+      expect(dates).toContain(`<strong>${question}</strong>`);
+    }
+    for (const date of ["1914–1918", "1933", "1945", "1972", "1989", "1990"]) {
+      expect(dates).toContain(`<time>${date}</time>`);
+    }
+
+    const colonial = renderVisual("koloniale-erinnerung");
+    expect(colonial).toContain("Kolonialherrschaft");
+    expect(colonial).toContain("1884–1919");
+    expect(colonial).toContain("Völkermord");
+    expect(colonial).toContain("1904–1908");
+    expect(renderVisual("ddr-zeitzeugnisse")).toContain("Vier Perspektiven auf Leipzig 1989");
+  });
+
   it("renders the hero as an accessible, progress-aware overview of both learning areas", () => {
     const empty = renderHeroAtlas(0, 0);
     const progressing = renderHeroAtlas(9, 2);
@@ -142,6 +170,12 @@ describe("workshops, lesson depth and writing", () => {
     expect(progressing).toContain("11 / 15");
     expect(progressing).toContain("9 von 9 abgeschlossenen Lektionen");
     expect(progressing).toContain("2 von 6 abgeschlossenen Lektionen");
+
+    const derived = renderHeroAtlas(1, 1, 3, 2);
+    expect(derived.match(/class="atlas-dot /g)).toHaveLength(5);
+    expect(derived).toContain("2 / 5");
+    expect(derived).toContain("1 von 3 abgeschlossenen Lektionen");
+    expect(derived).toContain("1 von 2 abgeschlossenen Lektionen");
   });
 
   it.each(LESSONS)("$id meets learner-text and exercise standards", (lesson) => {
