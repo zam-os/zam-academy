@@ -7,6 +7,7 @@ import type {
   ModuleCode,
   Track,
 } from "../model/types";
+import { esc } from "../exercises/format";
 import type { Rng } from "../exercises/rng";
 
 export function choiceField(
@@ -45,14 +46,19 @@ export function cc(
 export function cases(id: string, guided: ChoiceCase[], transfer: ChoiceCase[]): ExerciseGenerator {
   return {
     id,
-    make(rng, level): ExerciseTask {
-      const item = rng.pick(level === 1 ? guided : transfer);
+    make(rng, level, previousPrompt): ExerciseTask {
+      const pool = level === 1 ? guided : transfer;
+      const prompt = (item: ChoiceCase) => esc(
+        level === 1 ? `${item.prompt} Wähle die passende Antwort.` : item.prompt,
+      );
+      const alternatives = pool.filter((item) => prompt(item) !== previousPrompt);
+      const item = rng.pick(alternatives.length ? alternatives : pool);
       return {
-        prompt: level === 1 ? `${item.prompt} Wähle die passende Antwort.` : item.prompt,
+        prompt: prompt(item),
         given: [],
-        formulaHint: item.hint,
+        formulaHint: esc(item.hint),
         fields: [choiceField(rng, "Deine Entscheidung", item.answer, item.others)],
-        steps: [item.hint, item.why, `<strong>${item.answer}</strong>`],
+        steps: [esc(item.hint), esc(item.why), `<strong>${esc(item.answer)}</strong>`],
       };
     },
   };

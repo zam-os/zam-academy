@@ -28,6 +28,17 @@ describe("curriculum and navigation", () => {
     expect(nextLesson("inf11-web-datenschutz", "NTG")?.id).toBe("inf11-http-client");
   });
 
+  it("varies the position of correct workshop choices, including within a lesson", () => {
+    const positions = ALL_LESSONS.map(({ lab }) => lab.goals.map(({ id }) => {
+      const control = lab.params.find((param) => param.key === id);
+      if (control?.type !== "choice") throw new Error(`Missing choice for ${id}`);
+      return control.options.findIndex((option) => option.value === lab.witnesses?.[id]?.[id]);
+    }));
+    expect(positions.flat()).not.toContain(-1);
+    expect(new Set(positions.flat())).toEqual(new Set([0, 1]));
+    expect(positions.some((lesson) => new Set(lesson).size > 1)).toBe(true);
+  });
+
   it("covers every cited row with a lesson on its track and in its learning area", () => {
     for (const row of [...coverage.rows, ...coverage.contents]) {
       for (const id of row.lessons) {
@@ -79,21 +90,38 @@ describe.each(ALL_LESSONS)("$id", (lesson) => {
     }
   });
 
-  it("requires distinct guided and transfer prompts and checks both levels", () => {
+  it("varies guided and transfer prompts without mixing cases between exercises", () => {
+    const prompts = new Set<string>();
     for (const generator of lesson.exercises) {
-      const guided = generator.make(createRng(7), 1);
-      const transfer = generator.make(createRng(7), 2);
-      expect(guided.prompt).not.toContain(transfer.prompt);
-      for (const task of [guided, transfer]) {
-        const field = task.fields[0];
-        expect(field.kind).toBe("choice");
-        if (field.kind !== "choice") throw new Error("Missing choice");
-        expect(new Set(field.options).size).toBe(3);
-        expect(checkTask(task, [String(field.correctIndex)]).status).toBe("correct");
-        expect(checkTask(task, [String((field.correctIndex + 1) % 3)]).status).toBe("wrong");
-        expect(task.steps).toHaveLength(3);
+      for (const level of [1, 2] as const) {
+        const variants = new Set<string>();
+        for (let seed = 1; seed <= 40; seed++) {
+          const task = generator.make(createRng(seed), level);
+          variants.add(task.prompt);
+          expect(generator.make(createRng(seed), level, task.prompt).prompt).not.toBe(task.prompt);
+          const field = task.fields[0];
+          if (field.kind !== "choice") throw new Error("Missing choice");
+          expect(new Set(field.options).size).toBe(3);
+          expect(checkTask(task, [String(field.correctIndex)]).status).toBe("correct");
+          expect(checkTask(task, [String((field.correctIndex + 1) % 3)]).status).toBe("wrong");
+          expect(task.steps).toHaveLength(3);
+          expect([task.prompt, task.formulaHint, ...task.steps, ...field.options].join(" "))
+            .not.toMatch(/\d\.\d|(?:^|\s)-\s?\d|\d\s+-\s+\d/u);
+        }
+        expect(variants.size).toBe(2);
+        for (const prompt of variants) {
+          expect(prompts.has(prompt)).toBe(false);
+          prompts.add(prompt);
+        }
       }
     }
+  });
+
+  it("uses decimal commas in learner explanations, with the documentation IPv4 address allowed", () => {
+    const prose = [lesson.title, lesson.subtitle, lesson.whyItMatters, lesson.explanationHtml,
+      ...lesson.formulas.flatMap((entry) => [entry.name, entry.html, entry.quantities]),
+      lesson.quiz.question, ...lesson.quiz.options, lesson.quiz.explanation].join(" ");
+    expect(prose.replaceAll("192.0.2.10", "")).not.toMatch(/\d\.\d/u);
   });
 });
 
@@ -135,6 +163,15 @@ describe("ZAM review cell", () => {
   it("accounts for every legacy item and declares only the approved transfers", () => {
     const old = [databases, algorithms, cryptography, networks].flatMap((tile) =>
       tile.atoms.flatMap((atom) => atom.practice_items.map((item) => [tile.tile_id, item.id].join("/"))));
+    expect(legacy.sources.map(({ tile_id }) => tile_id)).toEqual(
+      [databases, algorithms, cryptography, networks].map(({ tile_id }) => tile_id),
+    );
+    for (const { file, sha256, source_path, version } of legacy.sources) {
+      expect(file).toMatch(/^tests\/fixtures\/de-by-/);
+      expect(sha256).toMatch(/^[a-f0-9]{64}$/);
+      expect(source_path).toBe(file.replace("/fixtures/", "/fixtures/curriculum/"));
+      expect(version).toMatch(/^\d+\.\d+\.\d+$/);
+    }
     expect(legacy.status).toBe("approved");
     expect(legacy.approved).toBe("2026-12-06");
     expect(legacy.rows.map((row) => [row.de_by_cell, row.de_by_id].join("/")).sort()).toEqual(old.sort());
@@ -147,7 +184,9 @@ describe("ZAM review cell", () => {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       } else {
+        expect(["A", "B"]).toContain(row.category);
         expect(row.action).toBe("replace");
+        expect(typeof row.academy_slug).toBe("string");
       }
     }
     expect(newCards.flatMap((item) => "replaces" in item ? [[item.slug, item.replaces]] : []).sort()).toEqual(

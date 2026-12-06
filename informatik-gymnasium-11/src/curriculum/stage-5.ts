@@ -19,6 +19,16 @@ export const projects = [
       trial("Plane für eine Einbahnpassage", ["E ↔ H", "E → H"], "Passage nur vom Eingang zum Hof", "Kantenrichtung eintragen", ["Der Rückweg wäre erlaubt.", "Der Graph enthält nur die zugelassene Richtung."], 1),
       trial("Wähle eine passende Kostenangabe", ["Kantenzahl", "Minuten"], "Gesucht ist der schnellste erlaubte Weg.", "Gewicht pro Verbindung", ["Jede Kante würde gleich zählen.", "Alle Teilzeiten können addiert werden."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Stufenfrei E–H = 3 min und H–A = 5 min. Wie lange dauert der Weg?", "8 min", ["5 min", "15 min"], "Beide Teilzeiten werden addiert.", "Berücksichtige jede Kante der Route."),
+        cc("Ein Tor erlaubt den Weg von A zum Ausgang E, aber keine Rückkehr. Welche Kante passt?", "A → E", ["E → A", "A ↔ E"], "Der Pfeil folgt der erlaubten Richtung.", "Beginne beim Ort vor dem Tor."),
+      ],
+      transfer: [
+        cc("Weg 1 dauert 4 min mit Treppe, Weg 2 dauert 9 min ohne Treppe. Was zeigt der stufenfreie Modus?", "Weg 2 mit 9 min", ["Weg 1 mit 4 min", "Keinen Weg"], "Die Treppe schließt Weg 1 aus.", "Prüfe zuerst die Zulässigkeit der Kanten."),
+        cc("Eine neue Rampe schafft einen weiteren zulässigen Weg in derselben Zeit. Was muss die App ohne Zusatzregel garantieren?", "Eine zulässige Route mit minimaler Zeit.", ["Immer die Route mit der neuen Rampe.", "Immer die alphabetisch erste Route."], "Das Ziel verlangt eine minimale Zeit und erlaubt bei Gleichstand mehrere Wege.", "Lies nur die festgelegten Anforderungen."),
+      ],
+    },
     guided: [
       cc("E–H dauert 4 min, H–A 3 min. Wie lange dauert der Gesamtweg?", "7 min", ["4 min", "12 min"], "Du addierst beide Teilzeiten.", "Folge dem Weg vom Start zum Ziel."),
       cc("Eine Passage ist nur von H nach A erlaubt. Welche Kante passt?", "H → A", ["A → H", "A ↔ H"], "Der Pfeil folgt der erlaubten Richtung.", "Notiere zuerst den Start."),
@@ -44,6 +54,16 @@ export const projects = [
       trial("Teste Start gleich Ziel", ["E → A", "E → E"], "Start E", "Distanz vergleichen", ["Der Weg kostet wie modelliert Zeit.", "Der Weg ist leer, Distanz 0."], 1),
       trial("Melde die Ursache verständlich", ["Systemfehler 0", "Kein stufenfreier Weg zur Aula"], "Aula unerreichbar im gewählten Modus", "Rückmeldung", ["Die Meldung erklärt das Problem nicht.", "Die Meldung benennt Ziel und Bedingung."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Start A und Ziel A sind identisch. Welche Wegzeit erwartest du?", "0 min", ["1 min", "Immer einen Fehler"], "Es ist keine Kante nötig.", "Betrachte den kürzesten zulässigen Weg."),
+        cc("Vor dem Test erwartest du 8 min. Die App meldet 7 min. Was vergleichst du zuerst?", "Gewichte und zulässige Kanten im benutzten Modell.", ["Nur die Bildschirmhelligkeit.", "Nur die Reihenfolge der Dateien."], "Die Zeit folgt aus den Kanten des Testfalls.", "Nutze dieselbe Eingabekarte wie in der Erwartung."),
+      ],
+      transfer: [
+        cc("Der einzige stufenfreie Übergang wird gesperrt. Welche Meldung eignet sich?", "Kein stufenfreier Weg zum gewählten Ziel.", ["Der Weg kostet 0 min.", "Immer nur Fehlercode 0."], "Die Meldung erklärt den konkreten Grund für die fehlende Route.", "Unterscheide Unerreichbarkeit von Start gleich Ziel."),
+        cc("Eine Kollegin möchte den Test morgen wiederholen. Was braucht sie?", "Den Graphen, die Sperrungen, Start und Ziel sowie die erwartete Ausgabe.", ["Nur den Namen der App.", "Nur die heute benötigte Laufzeit."], "Mit denselben Eingaben und Sollwerten ist der Vergleich reproduzierbar.", "Schreibe die vollständige Testeingabe und Erwartung auf."),
+      ],
+    },
     guided: [
       cc("Wenn die einzige zulässige Verbindung gesperrt ist, was erwartest du?", "Keinen zulässigen Weg", ["Die gesperrte Route", "Immer einen Weg mit 0 min"], "Die Suche findet keine Kantenfolge zum Ziel.", "Prüfe die Erreichbarkeit."),
       cc("Wann legst du den Sollwert eines Tests fest?", "Vor dem Lauf", ["Erst nach dem Ablesen der Ausgabe", "Gar nicht"], "Ein vorher festgelegter Wert erlaubt einen unabhängigen Vergleich.", "Trenne Erwartung und Beobachtung."),

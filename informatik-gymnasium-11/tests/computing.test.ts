@@ -1,3 +1,4 @@
+import { knnWorkshop } from "../src/curriculum/stage-4";
 import { describe, expect, it } from "vitest";
 import { bubblePass, caesar, classify, Graph, gtinCheck, maximum, nearest, neuron, train, type Point } from "../src/lab/computing";
 
@@ -44,6 +45,14 @@ describe("workshop algorithms", () => {
     expect(classify(nearest(points, 2, 2, 1))).toBe("A");
     expect(classify(nearest(points, 2, 2, 3))).toBe("B");
     expect(points.map(({ x }) => x)).toEqual([2, 0, 5]);
+  });
+
+  it("uses a unique nearest point in the workshop and changes majority with k", () => {
+    const { query, samples } = knnWorkshop;
+    const squaredDistances = samples.map((point) => (point.x - query.x) ** 2 + (point.y - query.y) ** 2);
+    expect(squaredDistances.sort((a, b) => a - b)).toEqual([1, 2, 5, 26, 36]);
+    expect(classify(nearest(samples, query.x, query.y, 1))).toBe("A");
+    expect(classify(nearest(samples, query.x, query.y, 3))).toBe("B");
   });
 
   it("handles the perceptron threshold, positive and negative corrections and zero delta", () => {

@@ -1,3 +1,4 @@
+import { createRng, seedFrom } from "../exercises/rng";
 import type { LabDefinition, LabValues } from "../model/types";
 import { arrow, open, rect, text } from "./svg";
 
@@ -14,6 +15,7 @@ export type Trial = {
   options: string[];
   start: number;
   success: number;
+  shuffleOptions?: boolean;
   scene: (value: number) => Scene;
 };
 
@@ -21,6 +23,12 @@ export function explorer(
   kind: string, title: string, control: string, trials: [Trial, Trial, Trial],
 ): LabDefinition {
   const keys = ["first", "second", "third"];
+  const options = trials.map((entry, index) => {
+    const choices = entry.options.map((label, value) => ({ label, value }));
+    return entry.shuffleOptions
+      ? createRng(seedFrom(`${kind}:${keys[index]}`)).shuffle(choices)
+      : choices;
+  });
   const view = (values: LabValues) => trials[values.trial].scene(values[keys[values.trial]]);
   return {
     kind, title,
@@ -29,7 +37,7 @@ export function explorer(
       { type: "choice", key: "trial", label: "Auftrag", value: 0, options: trials.map((trial, value) => ({ value, label: trial.goal })) },
       ...trials.map((trial, index) => ({
         type: "choice" as const, key: keys[index], label: control, value: trial.start,
-        options: trial.options.map((label, value) => ({ label, value })),
+        options: options[index],
         showIf: (values: LabValues) => values.trial === index,
       })),
     ],
@@ -68,7 +76,7 @@ export function trial(
   goal: string, options: string[], input: string, process: string, outcomes: string[], success: number,
 ): Trial {
   return {
-    goal, options, start: 0, success,
+    goal, options, start: 0, success, shuffleOptions: true,
     scene: (value) => ({
       input: ["Eingabe", input],
       process: ["Modell", process, options[value]],

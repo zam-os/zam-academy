@@ -36,6 +36,16 @@ export const networks = [
       trial("Wähle das nächste lokale Ziel", ["MAC des entfernten Servers", "MAC des lokalen Routers"], "Server liegt in einem anderen Netz.", "Erstes lokales Teilstück", ["Die entfernte Schnittstelle liegt außerhalb des Teilstücks.", "Der Rahmen erreicht das lokale Gateway."], 1),
       trial("Wähle den üblichen HTTPS-Dienst", ["Port 80", "Port 443"], "Ziel-IP steht fest.", "Dienst am Ziel", ["80 ist der übliche HTTP-Port.", "443 ist der übliche HTTPS-Port."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Welches Feld unterscheidet zwei Dienste an derselben Ziel-IP?", "Der Zielport", ["Der DNS-Anbieter", "Der WLAN-Kanal"], "Dienste können an verschiedenen Transportendpunkten lauschen.", "Suche die Angabe nach dem Doppelpunkt."),
+        cc("Was ist die Rolle eines Routers zwischen zwei Netzen?", "IP-Pakete weiterleiten", ["HTML-Quelltext darstellen", "Statische Farben in RGB wandeln"], "Der Router vermittelt zwischen Netzen.", "Er stellt keine Webseite dar."),
+      ],
+      transfer: [
+        cc("Ein Name bleibt gleich, seine Server-IP ändert sich. Welche Zuordnung muss aktualisiert werden?", "Der DNS-Eintrag", ["Jede MAC-Adresse im Internet", "Der Port aller Computer"], "DNS verknüpft den Namen mit aktuellen Zieladressen.", "Trenne Ressourcennamen und momentane Adresse."),
+        cc("Ein WLAN-Gerät sendet an einen entfernten Webserver. Wo ist die MAC des ersten Empfängers wichtig?", "Auf dem aktuellen Funkabschnitt.", ["Auf jeder Strecke bis zum Webserver.", "Nur innerhalb des HTML-Dokuments."], "Sie dient der Zustellung innerhalb des lokalen Teilstücks.", "Prüfe, ob die Adresse lokal oder netzübergreifend wirkt."),
+      ],
+    },
     guided: [
       cc("Was liefert eine DNS-Abfrage für einen Webnamen typischerweise?", "Eine IP-Adresse", ["Ein Cookie", "Den Inhalt der Webseite"], "Der Name dient als Ausgangspunkt für die Verbindung.", "Denke an die Namensauflösung."),
       cc("Auf welchem Teilstück wirkt eine Ethernet-MAC-Adresse?", "Im lokalen Netzabschnitt", ["Zwischen allen Internet-Routern gleichzeitig", "Nur innerhalb des Webbrowsers"], "Der lokale Rahmen gilt pro Teilstück.", "Trenne IP-Paket und Rahmen."),
@@ -61,6 +71,16 @@ export const networks = [
       trial("Finde die geordnete Zustellung", ["Vermittlung", "Transport"], "Ein Abschnitt fehlt.", "TCP in diesem Modell", ["IP verspricht keine geordnete Zustellung.", "TCP erkennt Lücken und sendet fehlende Daten erneut."], 1),
       trial("Übergib Daten an das lokale Kabel", ["Anwendung", "Netzzugang"], "Das IP-Paket ist fertig.", "Lokale Übertragung", ["HTTP erzeugt keine Ethernet-Rahmen.", "Ethernet verpackt es als Rahmen."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Auf welcher Schicht legt HTTP die Bedeutung von GET fest?", "Auf der Anwendungsschicht", ["Auf der Vermittlungsschicht", "Auf der Netzzugangsschicht"], "GET ist Bestandteil der Anwendungsnachricht.", "Frage, welche Schicht den Auftrag versteht."),
+        cc("Welche Schicht trägt den Ethernet-Rahmen über ein lokales Kabel?", "Netzzugang", ["Transport", "Anwendung"], "Der Rahmen gehört zur Übertragung auf dem Teilstück.", "Ordne das physische Medium der untersten Schicht zu."),
+      ],
+      transfer: [
+        cc("Ein Browser zeigt eine vom Server gelieferte Fehlerseite. Wo entsteht diese Meldung im Modell?", "Auf der Anwendungsschicht", ["Auf der reinen Netzzugangsschicht", "Durch die MAC-Adresse"], "Der Server hat eine Anwendungsnachricht zurückgegeben.", "Unterscheide übertragene Meldung und Übertragungsverfahren."),
+        cc("Beim Wechsel zur nächsten Routerverbindung ändern sich die lokalen Rahmen. Was wird weitervermittelt?", "Das IP-Paket zur Zieladresse.", ["Der Ethernet-Rahmen unverändert.", "Nur der Text der HTML-Seite."], "Der Netzzugang passt den Rahmen pro Teilstück an.", "Trenne den Inhalt des Rahmens vom Rahmen selbst."),
+      ],
+    },
     guided: [
       cc("Was ist im Schichtenmodell höher: TCP oder IP?", "TCP", ["IP", "Beide sind dieselbe Schicht."], "TCP nutzt IP zur Übertragung.", "Ordne Transport und Vermittlung."),
       cc("Was verpackt ein Ethernet-Rahmen in diesem Modell?", "Ein IP-Paket", ["Den DNS-Namen allein", "Eine gerenderte Browseransicht"], "Der Netzzugang befördert das Paket für den nächsten Abschnitt.", "Lies die Schichten von unten."),
@@ -86,6 +106,16 @@ export const networks = [
       trial("Setze eine bestehende Sitzung fort", ["Kein passender Cookie", "Passenden Sitzungs-Cookie senden"], "Eine frühere Anfrage hat eine Sitzung begonnen.", "Folgeanfrage", ["Der Server kann sie darüber nicht zuordnen.", "Der Server erkennt die Sitzung wieder."], 1),
       trial("Zeige das Antwortformat", ["DNS-Liste", "HTML"], "Server liefert die Fahrplanseite.", "Browser verarbeitet die Antwort.", ["Eine DNS-Liste zeigt keine Seite.", "HTML strukturiert die Anzeige."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Welche Rolle hat der Browser bei einer typischen Anfrage?", "Client", ["Router", "Zertifikat"], "Der Browser fordert Daten beim Server an.", "Bestimme, wer anfragt."),
+        cc("Für welche Funktion kann ein Server einen Cookie nutzen?", "Eine Sitzung wiedererkennen.", ["Das IP-Paket im Router weiterleiten.", "Eine Hexziffer in vier Bits verwandeln."], "Ein gesteuerter Wert kann Folgeanfragen zuordnen.", "Denke an mehrere Anfragen desselben Browsers."),
+      ],
+      transfer: [
+        cc("Ein Kursportal braucht eine Kursnummer. Muss es dafür dauerhaften GPS-Zugriff haben?", "Die Kursnummer reicht für diese Abfrage.", ["Ja, sonst kann es die Nummer nicht lesen.", "Ja, jeder HTTPS-Dienst benötigt Standortdaten."], "Die Standortfreigabe trägt für diesen Zweck nichts bei.", "Ermittle die kleinste nötige Eingabe."),
+        cc("Was leistet HTTPS in einem Fahrplanportal?", "Es schützt die übermittelten Daten auf dem Transport.", ["Es verhindert generell Cookies.", "Es verheimlicht die Daten vor dem empfangenden Dienst."], "Der Dienst kann die Angaben für die Auskunft auswerten.", "Suche die Stelle, an der der Schutz endet."),
+      ],
+    },
     guided: [
       cc("Wozu dient HTML in einer Webantwort?", "Es beschreibt die Struktur einer Seite.", ["Es leitet IP-Pakete weiter.", "Es vergibt MAC-Adressen."], "Der Browser interpretiert die Struktur.", "Denke an Überschriften, Absätze und Tabellen."),
       cc("Was sendet ein Browser bei einer passenden späteren Anfrage mit?", "Den zugehörigen Cookie", ["Alle Cookies aller Websites", "Das private Kennwort des Servers"], "Cookies werden passend zur Anfrage ausgewählt.", "Beachte, welcher Dienst die Anfrage erhält."),
@@ -111,6 +141,16 @@ export const networks = [
       trial("Unterscheide einen Verbindungsfehler", ["HTTP 404", "Keine Verbindung"], "GET ./fahrplan.html", "Abgewiesenes Versprechen", ["Der Server hat geantwortet.", "Die Fehlerbehandlung übernimmt."], 1),
       trial("Prüfe einen serverseitigen Fehler", ["200", "500"], "GET ./fahrplan.html", "antwort.ok", ["Der Erfolgszweig wird ausgeführt.", "Der Client zeigt die Statusmeldung."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Ein Server gibt Status 201 zurück. Was meldet response.ok?", "true", ["false", "404"], "201 liegt im Erfolgsbereich 200 bis 299.", "Prüfe den Statusbereich."),
+        cc("Eine Antwort hat Status 500. Was macht der Beispielclient?", "Er gibt die Statusmeldung zurück.", ["Er liest zuerst die Seite als Erfolg.", "Er meldet, dass DNS eine Seite geparst hat."], "antwort.ok ist bei 500 falsch.", "Lies die Verzweigung vor antwort.text()."),
+      ],
+      transfer: [
+        cc("Wie prüfst du den Erfolgspfad ohne einen laufenden Schulserver?", "Übergebe eine simulierte Antwort mit Status 200 und Text.", ["Entferne die Prüfung des Status.", "Setze den Zielport auf 0."], "Der Client kann die Anfragefunktion als Parameter erhalten.", "Ersetze nur die Abhängigkeit vom Server."),
+        cc("Ein Verbindungsfehler meldet keine Antwort. Wo landet er bei fetch?", "Im Fehlerpfad für das abgewiesene Versprechen.", ["Bei antwort.ok mit Status 404.", "Im gelesenen HTML-Feld."], "Der Client erhält bei einem Verbindungsfehler kein Antwortobjekt.", "Unterscheide Fehlerantwort und fehlende Antwort."),
+      ],
+    },
     guided: [
       cc("Bei welchem Status liest der Beispielclient den Inhalt?", "200", ["404", "500"], "Nur beim Erfolgsbereich 200 bis 299 ist antwort.ok wahr.", "Prüfe den Status vor dem Leseschritt."),
       cc("Was liest antwort.text()?", "Den Antwortkörper als Text", ["Die IP-Adresse", "Den Quellcode des Servers"], "Für eine HTML-Datei liefert es den dargestellten Inhalt als Text zur weiteren Verarbeitung.", "Unterscheide Kopf und Körper."),

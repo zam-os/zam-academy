@@ -144,7 +144,7 @@
       "category": "C",
       "academy_slug": null,
       "action": "keep-active",
-      "reason": "The old prompt asks for the OSI layer by number and name. The Grade 11 card uses the four-layer model. The design decision between treating these as equivalent and leaving them distinct stays open."
+      "reason": "The legacy prompt explicitly names the seven-layer OSI model and expects layer number 3. Grade 11 retrieves the named forwarding layer in its four-layer curriculum model. The shared layer name is insufficient to transfer the model-specific history without approval."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-informatik-rechnernetze-osi-modell-tcp-ip-routing-dns",

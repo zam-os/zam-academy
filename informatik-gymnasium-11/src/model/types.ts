@@ -194,7 +194,7 @@ export interface ExerciseTask {
 
 export interface ExerciseGenerator {
   id: string;
-  make: (rng: Rng, level: DifficultyLevel) => ExerciseTask;
+  make: (rng: Rng, level: DifficultyLevel, previousPrompt?: string) => ExerciseTask;
 }
 
 export interface Lesson {

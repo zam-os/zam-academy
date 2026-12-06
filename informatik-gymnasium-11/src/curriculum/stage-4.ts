@@ -4,13 +4,16 @@ import { circle, line, text } from "../lab/svg";
 import { cc } from "./helpers";
 import { topic } from "./topic";
 
-const samples: Point[] = [
-  { x: 2, y: 1, label: "A" },
-  { x: 3, y: 2, label: "B" },
-  { x: 4, y: 1, label: "B" },
-  { x: 7, y: 3, label: "A" },
-  { x: 8, y: 2, label: "A" },
-];
+export const knnWorkshop = {
+  query: { x: 2, y: 2 },
+  samples: [
+    { x: 2, y: 1, label: "A" },
+    { x: 3, y: 3, label: "B" },
+    { x: 4, y: 1, label: "B" },
+    { x: 7, y: 3, label: "A" },
+    { x: 8, y: 2, label: "A" },
+  ] satisfies Point[],
+};
 
 export const intelligence = [
   topic({
@@ -29,6 +32,16 @@ export const intelligence = [
       trial("Suche Gruppen ohne vorgegebene Namen", ["Überwachtes Lernen", "Unüberwachtes Lernen"], "Messpunkte ohne Klassennamen", "Finde ähnliche Messpunkte.", ["Zielklassen sind nicht vorhanden.", "Das Verfahren kann Gruppen in den Daten suchen."], 1),
       trial("Erzeuge einen neuen Bildentwurf", ["Feste Klassifikationsregel", "Generatives Modell"], "Beschreibung eines Bildes", "Erstelle eine Ausgabe.", ["Eine Klasse erzeugt keinen Bildentwurf.", "Das Modell kann einen Bildvorschlag ausgeben."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Fotos sind bereits mit Baumarten versehen. Welche Angabe dient als Zielwert?", "Die bekannte Baumart", ["Die Anzahl der Dateinamen", "Der Browsertyp"], "Die Beschriftung gibt die zu lernende Klasse an.", "Prüfe, was die Vorhersage später liefern soll."),
+        cc("Welches Verfahren besitzt explizit festgelegte Bedingungen?", "Ein Wenn-dann-Regelwerk", ["Ein unbeschrifteter Punkthaufen", "Ein statisches Foto"], "Wenn und dann werden hier direkt formuliert.", "Achte auf geschriebene Auswahlregeln."),
+      ],
+      transfer: [
+        cc("Ein Lernsystem gruppiert Klangaufnahmen ohne Klassennamen. Welcher Ansatz passt?", "Unüberwachtes Lernen", ["Überwachtes Lernen aus vorgegebenen Klassen", "Symmetrische Verschlüsselung"], "Es sind keine Beschriftungen als Zielwerte vorhanden.", "Frage, ob Beispiele schon eingeteilt wurden."),
+        cc("Ein Modell schreibt eine überzeugende Buchzusammenfassung. Welche Kontrolle bleibt nötig?", "Prüfe konkrete Behauptungen am Buch.", ["Zähle nur die Absätze.", "Akzeptiere jede flüssig formulierte Aussage."], "Erzeugter Text kann plausibel und sachlich falsch sein.", "Unterscheide Stil und Inhalt."),
+      ],
+    },
     guided: [
       cc("Eine Regel lautet: Wenn Temperatur > 30, zeige Warnung. Woher kommt die Grenze?", "Aus der geschriebenen Regel", ["Aus beschrifteten Trainingsbeispielen", "Aus einem generierten Bild"], "In diesem Beispiel ist die Grenze fest vorgegeben.", "Lies die Bedingung."),
       cc("Welches Lernziel passt zu beschrifteten Tierbildern?", "Eine Tierart zuordnen", ["Ohne Klassen freie Gruppen suchen", "Einen Router konfigurieren"], "Die Arten sind Zielklassen.", "Nutze die vorhandenen Namen."),
@@ -54,7 +67,8 @@ export const intelligence = [
         goal: "Ändere die Prognose von A nach B", options: ["k = 1", "k = 3", "k = 5"], start: 0, success: 1,
         scene: (value) => {
           const k = [1, 3, 5][value];
-          const chosen = nearest(samples, 2, 2, k);
+          const { samples, query } = knnWorkshop;
+          const chosen = nearest(samples, query.x, query.y, k);
           const predicted = classify(chosen);
           const px = (x: number) => 83 + x * 42;
           const py = (y: number) => 178 - y * 42;
@@ -62,14 +76,24 @@ export const intelligence = [
             text(455, 199, "Merkmal 1", "lab-text-small", "end") + text(16, 23, "Merkmal 2", "lab-text-small") +
             samples.map((point) => circle(px(point.x), py(point.y), chosen.includes(point) ? 18 : 12, point.label === "A" ? "lab-fill-a" : "lab-fill-c") +
               text(px(point.x), py(point.y) + 5, point.label, "lab-text-small", "middle")).join("") +
-            circle(px(2), py(2), 14, "lab-fill-b") + text(px(2), py(2) + 5, "?", "lab-text-small", "middle");
-          return { input: ["Testpunkt", "(2, 2)"], process: ["Stimmen", chosen.map((point) => point.label).join(", ")],
+            circle(px(query.x), py(query.y), 14, "lab-fill-b") + text(px(query.x), py(query.y) + 5, "?", "lab-text-small", "middle");
+          return { input: ["Testpunkt", `(${query.x}, ${query.y})`], process: ["Stimmen", chosen.map((point) => point.label).join(", ")],
             output: ["Prognose", predicted], summary: `Bei k = ${k} gewinnt ${predicted}.`, drawing };
         },
       },
       trial("Vergleiche gleich skalierte Merkmale", ["Meter und Zentimeter unverändert", "Beide Längen in Meter"], "Beide Merkmale sollen gleich zählen.", "Abstand vergleichen", ["Die Zentimeterwerte können den Abstand dominieren.", "Die Werte haben dieselbe Einheit."], 1),
       trial("Mache die Entscheidung weniger abhängig von einem Punkt", ["k = 1", "k = 3"], "A, B, B sind die nächsten Beispiele.", "Stimmen sammeln", ["Das einzelne A entscheidet.", "Drei Stimmen ergeben eine Mehrheit für B."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Für k = 3 erscheinen die Stimmen B, A, B. Wer gewinnt?", "B", ["A", "Es gibt einen Gleichstand."], "B erhält zwei der drei Stimmen.", "Zähle pro Klasse."),
+        cc("Welche quadrierte Distanz trennt (1, 1) und (4, 1)?", "9", ["3", "10"], "Die Differenz in x ist 3, in y ist sie 0.", "Addiere die quadrierten Koordinatendifferenzen."),
+      ],
+      transfer: [
+        cc("Eine Messgröße wechselt von Metern zu Zentimetern und dominiert danach den Abstand. Was kannst du prüfen?", "Ob eine gemeinsame Skalierung den Vergleich verbessert.", ["Ob die Klassen umbenannt werden sollten.", "Ob die Reihenfolge der Dateinamen genügt."], "Der Zahlenbereich beeinflusst den Beitrag zum Abstand.", "Trenne Einheitenwahl von Klassenbezeichnung."),
+        cc("Der nächste Punkt ist B; die nächsten vier weiteren Punkte sind A. Welche Wahl führt zu A?", "k = 5", ["k = 1", "Beide liefern B."], "Bei fünf Stimmen hat A vier, B eine.", "Begrenze die Abstimmung auf die gewählten Nachbarn."),
+      ],
+    },
     guided: [
       cc("Welche Klasse gewinnt bei A, A, B, A, B?", "A", ["B", "Keine Klasse"], "A erhält drei von fünf Stimmen.", "Zähle beide Klassen."),
       cc("Welche quadrierte Distanz trennt (0, 0) und (3, 4)?", "25", ["7", "12"], "3² + 4² = 25.", "Quadriere beide Differenzen."),
@@ -95,6 +119,16 @@ export const intelligence = [
       trial("Halte den Abschlusstest unabhängig", ["Testbilder zum Einstellen verwenden", "Separate Validierungsbilder verwenden"], "Mehrere Werte für k", "Wähle anhand unabhängiger Rollen.", ["Das Ergebnis wird auf den Test zugeschnitten.", "Der Testsatz bleibt für die Endmessung frei."], 1),
       trial("Prüfe den Einsatzort", ["Nur helle Fotos", "Auch schwierige Nachtfotos"], "Modell soll nachts eingesetzt werden.", "Testdaten auswählen", ["Wichtige Einsatzbedingungen fehlen.", "Der Test enthält die spätere Umgebung."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Ein Modell trifft bei 18 von 24 Fällen. Wie hoch ist die Trefferquote?", "75 %", ["24 %", "18 %"], "18 ÷ 24 entspricht drei Vierteln.", "Teile die korrekten Fälle durch alle Fälle."),
+        cc("Welche Daten verwendest du zum Abstimmen des Parameters k?", "Validierungsdaten", ["Den unangetasteten Testsatz", "Nur vorhergesagte Klassen ohne Prüfung"], "Validierungsdaten erlauben Modellwahl vor dem Abschlusstest.", "Trenne Modellwahl und Endbewertung."),
+      ],
+      transfer: [
+        cc("In zehn seltenen Testfällen sind nur zwei Vorhersagen richtig. Welche Angabe sollte im Bericht stehen?", "2 von 10 und die Fehlerart in dieser Gruppe.", ["Nur die Gesamtzahl aller Trainingsdaten.", "Nur die Genauigkeit der häufigsten Gruppe."], "Die Zahl zeigt die schwache Qualität und die kleine Stichprobe.", "Benenne Grundgesamtheit und Ergebnis."),
+        cc("Eine Webkamera wechselt vom Labor ins Freie. Welche Testdaten brauchst du zusätzlich?", "Beispiele aus realistischen Außenbedingungen.", ["Nur Wiederholungen derselben Laborbilder.", "Nur die besten bisherigen Ergebnisse."], "Der neue Einsatzbereich kann sich stark vom Training unterscheiden.", "Prüfe die spätere Umgebung."),
+      ],
+    },
     guided: [
       cc("Ein Modell trifft bei 15 von 20 Testfällen. Wie hoch ist die Quote?", "75 %", ["20 %", "5 %"], "15 ÷ 20 = 0,75.", "Teile richtige durch alle Antworten."),
       cc("Welche Daten werden für die abschließende Überprüfung genutzt?", "Testdaten", ["Trainingsdaten", "Nur die größte Gruppe"], "Der Testsatz soll neue Fälle enthalten.", "Welcher Satz ist bis dahin unbenutzt?"),
@@ -117,7 +151,7 @@ export const intelligence = [
     quiz: ["Was ändert die Perzeptron-Lernregel bei einer richtigen Ausgabe?", "Nichts", "Jedes Gewicht steigt um 1.", "Nur der Bias wird 0.", "Soll und Ist sind gleich, damit ist δ = 0."],
     lab: explorer("perzeptron", "Ein Neuron rechnet sichtbar", "Einstellung", [
       {
-        goal: "Löse am Schwellenwert die Ausgabe 1 aus", options: ["b = −2", "b = −1", "b = 0"], start: 0, success: 1,
+        goal: "Erreiche die Summe 0 und die Ausgabe 1", options: ["b = −2", "b = −1", "b = 0"], start: 0, success: 1,
         scene: (step) => {
           const bias = step - 2;
           const result = neuron([1, 0], [1, 1], bias);
@@ -126,7 +160,7 @@ export const intelligence = [
             text(90, 55, "x₁ = 1", "lab-text-small", "middle") + text(90, 155, "x₂ = 0", "lab-text-small", "middle") +
             text(260, 105, "Σ + b", "lab-text", "middle") + text(430, 105, String(result.output), "lab-text", "middle");
           const fmt = (n: number) => String(n).replace("-", "−");
-          return { input: ["Eingaben", "(1, 0)"], process: ["Summe", `1 + 0 + (${fmt(bias)}) = ${fmt(result.sum)}`], output: ["Schwelle ≥ 0", String(result.output)], summary: `Summe ${fmt(result.sum)}, Ausgabe ${result.output}.`, drawing };
+          return { input: ["Eingaben", "(1, 0)"], process: ["Summe", `1 + 0 + (${fmt(bias)}) = ${fmt(result.sum)}`], output: ["Schwelle ≥ 0", String(result.output)], summary: `Summe ${fmt(result.sum)} ${["unter", "genau an", "über"][step]} der Schwelle, Ausgabe ${result.output}.`, drawing };
         },
       },
       {
@@ -140,6 +174,16 @@ export const intelligence = [
       },
       trial("Leite eine Ausgabe in die nächste Schicht", ["Keine Verbindung", "Mit Gewicht 2 verbinden"], "Erstes Neuron gibt 1 aus.", "Signalübergabe", ["Die nächste Einheit erhält kein Signal daraus.", "1 · 2 ergibt dort einen Beitrag von 2."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("x = (1, 0), w = (2, 1), b = −2. Welche Ausgabe entsteht?", "1", ["0", "2"], "2 + 0 − 2 ergibt 0; die Schwelle schließt 0 ein.", "Prüfe die Gleichheit an der Schwelle."),
+        cc("Soll ist 1, Ist ist 0 und x₁ = 1. Was passiert mit w₁?", "Es steigt um 1.", ["Es sinkt um 1.", "Es ändert sich nicht."], "δ = 1 und δ · x₁ = 1.", "Berechne zuerst Soll minus Ist."),
+      ],
+      transfer: [
+        cc("Beide Eingaben sind 0. Welcher Wert entscheidet über die Ausgabe?", "Der Bias", ["Nur das erste Gewicht", "Die Zahl der Trainingsbeispiele"], "Beide Produkte mit Eingabe 0 tragen nichts bei.", "Setze die Eingaben in die Summe ein."),
+        cc("Die Ausgabe ist falsch. Eine Gewichtskomponente soll sich wegen xᵢ = 0 nicht ändern. Was kann sich trotzdem ändern?", "Der Bias", ["Gar nichts", "Nur das Gewicht an einem weiteren Eingang mit Wert 0"], "Die Bias-Änderung ist δ, unabhängig von diesem Eingang.", "Vergleiche die Formeln für Gewicht und Bias."),
+      ],
+    },
     guided: [
       cc("x = (1, 1), w = (1, 2), b = −2. Was gibt das Perzeptron aus?", "1", ["0", "2"], "Die Summe ist 1 + 2 − 2 = 1 und damit nichtnegativ.", "Rechne erst die Summe, prüfe dann die Schwelle."),
       cc("Soll = 0, Ist = 1, x₁ = 1. Was passiert mit w₁ bei Lernrate 1?", "Es sinkt um 1.", ["Es steigt um 1.", "Es bleibt gleich."], "δ = 0 − 1 = −1. Addiere δ · 1.", "Bestimme die Richtung des Fehlers."),
@@ -165,6 +209,16 @@ export const intelligence = [
       trial("Ermögliche Einspruch", ["Automatische Ablehnung ohne Kontakt", "Entscheidung durch zuständige Person prüfen"], "Falsche Einstufung", "Gib einen Korrekturweg an.", ["Betroffene können nichts ändern.", "Die Person kann die Entscheidung revidieren."], 1),
       trial("Prüfe eine erzeugte Behauptung", ["Den überzeugenden Ton bewerten", "Mit einer Primärquelle abgleichen"], "Ein Text nennt eine Regel.", "Beleg suchen", ["Sprachstil sagt wenig über die Richtigkeit.", "Die Quelle macht die Aussage überprüfbar."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Was wird durch einen falschen Begriff in automatisch erzeugten Untertiteln gefährdet?", "Das inhaltliche Verständnis", ["Die Auflösung der Kamera", "Das Laden der Datei über den Router"], "Der sichtbare Text kann etwas anderes vermitteln als der Ton.", "Betrachte die Menschen, die auf die Untertitel angewiesen sind."),
+        cc("Welche Stelle sollte eine Lehrkraft bei Untertiteln zuerst prüfen?", "Schlüsselbegriffe des Unterrichts", ["Nur Satzzeichen am Ende", "Nur die Farbe der Schrift"], "Fehler dort verändern das fachliche Verständnis besonders stark.", "Setze die Wichtigkeit der Information vor die Oberfläche."),
+      ],
+      transfer: [
+        cc("Ein automatisches System verweigert fälschlich Zugang zu einem Kurs. Welche Maßnahme hilft Betroffenen?", "Ein überprüfbarer Weg zum Einspruch bei einer zuständigen Person.", ["Eine Erklärung ohne Möglichkeit zur Korrektur.", "Eine zweite automatische Ablehnung."], "Eine zuständige Person kann den konkreten Fehler prüfen und korrigieren.", "Suche eine wirksame Änderung des Ergebnisses."),
+        cc("Aus einer KI-Zusammenfassung stammt eine wichtige Zahl. Was untersuchst du zuerst?", "Quelle, Bezugsgröße und Zeitpunkt.", ["Satzlänge und Schriftart.", "Nur die Anzahl an Wiederholungen der Zahl."], "So kannst du prüfen, ob die Zahl richtig eingeordnet ist.", "Vergleiche die Behauptung mit der ursprünglichen Quelle."),
+      ],
+    },
     guided: [
       cc("Welcher Schaden ist bei falschen Untertiteln naheliegend?", "Fachbegriffe werden missverstanden.", ["Der Bildschirm löst sich auf.", "Alle vorhandenen Videos werden schneller."], "Die Zielgruppe erhält falsche Informationen.", "Betrachte, wer sich auf den Text verlässt."),
       cc("Welche Aussage gehört zu einer begründeten Bewertung?", "Wer profitiert und wer Fehler korrigiert", ["Nur die Länge des Produktnamens", "Nur ein Werbespruch"], "Nutzen und Risiken wirken auf verschiedene Beteiligte.", "Nenne mindestens eine betroffene Gruppe."),

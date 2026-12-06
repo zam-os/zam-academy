@@ -84,7 +84,12 @@
   }
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
 :root[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #0b1120;
   --surface: #111a2e;
   --elevated: #182238;
@@ -2101,7 +2106,7 @@ code {
   font-size: 0.88rem;
 }
 
-/* One accent per Lernbereich: blue for databases, green for objects, violet for the project. */
+/* Stage accents for Graphen, Algorithmik, Codierung, Netzwerke, KI and Vertiefung. */
 [data-lb="1"] {
   --accent: #2563eb;
 }
@@ -2110,6 +2115,15 @@ code {
 }
 [data-lb="3"] {
   --accent: #7c3aed;
+}
+[data-lb="4"] {
+  --accent: #087783;
+}
+[data-lb="5"] {
+  --accent: #883366;
+}
+[data-lb="6"] {
+  --accent: #865600;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -2122,6 +2136,15 @@ code {
   :root:not([data-theme="light"]) [data-lb="3"] {
     --accent: #c4b5fd;
   }
+  :root:not([data-theme="light"]) [data-lb="4"] {
+    --accent: #69d7e1;
+  }
+  :root:not([data-theme="light"]) [data-lb="5"] {
+    --accent: #ffa1d8;
+  }
+  :root:not([data-theme="light"]) [data-lb="6"] {
+    --accent: #ffd074;
+  }
 }
 
 :root[data-theme="dark"] [data-lb="1"] {
@@ -2132,6 +2155,15 @@ code {
 }
 :root[data-theme="dark"] [data-lb="3"] {
   --accent: #c4b5fd;
+}
+:root[data-theme="dark"] [data-lb="4"] {
+  --accent: #69d7e1;
+}
+:root[data-theme="dark"] [data-lb="5"] {
+  --accent: #ffa1d8;
+}
+:root[data-theme="dark"] [data-lb="6"] {
+  --accent: #ffd074;
 }
 
 /* Code, tables and states in the Informatik 11 workshops. */
@@ -2198,15 +2230,6 @@ code {
   .test-record dd + dt {
     margin-top: 0.45rem;
   }
-}
-
-[data-lb="4"] { --accent: light-dark(#087783, #69d7e1); }
-[data-lb="5"] { --accent: light-dark(#883366, #ffa1d8); }
-[data-lb="6"] { --accent: light-dark(#865600, #ffd074); }
-
-.track-pill {
-  flex-wrap: wrap;
-  max-width: 100%;
 }
 
 .track-pill select {

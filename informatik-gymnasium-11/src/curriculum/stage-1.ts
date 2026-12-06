@@ -28,7 +28,7 @@ export const graphs = [
     id: "graphen", title: "Graph und Adjazenzmatrix", subtitle: "Knoten, Pfeile, Gewichte und eine Java-Klasse",
     why: "Mit einer Adjazenzmatrix kann ein Programm nachsehen, welche Orte direkt verbunden sind.",
     paragraphs: [
-      "Ein Graph beschreibt Beziehungen. Orte sind Knoten, Verbindungen Kanten. Ein Pfad folgt Kanten in zulässiger Richtung. Ein Zyklus ist ein geschlossener Weg; bei einem ungerichteten einfachen Graphen zählt Hin- und Rückfahrt über dieselbe Kante allein nicht.",
+      "Ein Graph beschreibt Beziehungen. Orte sind Knoten, Verbindungen Kanten. Ein Pfad folgt Kanten in zulässiger Richtung. Ein Zyklus ist ein geschlossener Weg; bei einem ungerichteten einfachen Graphen zählt Hin- und Rückfahrt über dieselbe Kante allein nicht. Einen Graphen ohne Zyklen nennst du zyklenfrei.",
       "Ein gerichteter Graph ist stark zusammenhängend, wenn jeder Knoten jeden anderen erreichen kann. Für schwachen Zusammenhang ignorierst du die Richtungen. Gewichte können Wegzeit oder Entfernung darstellen.",
       "Nach der objektorientierten Modellierung aus Klasse 10 speichert eine Java-Klasse Graph die Matrix als privates Attribut. Zeile i ist der Start, Spalte j das Ziel. In unserem Modell steht 0 für keine Kante, positive Zahlen sind Gewichte. Eine echte Kante mit Gewicht 0 bräuchte eine andere Darstellung.",
     ],
@@ -52,6 +52,16 @@ export const graphs = [
       trial("Schließe einen gerichteten Zyklus", ["C → D", "C → A"], "A → B → C", "Neue Kante an C", ["A → B → C → D bleibt offen.", "A → B → C → A ist geschlossen."], 1),
       trial("Mache die Matrix symmetrisch", ["A→B = 3, B→A = 5", "A→B = 3, B→A = 3"], "Zwei Ortsknoten", "Vergleiche Zeile und Spalte", ["Die gespiegelten Einträge unterscheiden sich.", "Gleiche Gewichte in beiden Richtungen."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("C → A kostet 6. An welcher Stelle steht die 6?", "Zeile C, Spalte A", ["Zeile A, Spalte C", "Zeile C, Spalte C"], "Die Zeile gehört zum Start C.", "Beginne beim Ausgangspunkt."),
+        cc("A → B → C, ohne weitere Kanten. Gibt es einen Zyklus?", "Nein, kein Pfeil führt zu einem vorherigen Knoten zurück.", ["Ja, weil C erreichbar ist.", "Ja, weil der Pfad zwei Kanten hat."], "Kein Weg kann sich hier schließen.", "Versuche, vom letzten Knoten zurückzukommen."),
+      ],
+      transfer: [
+        cc("Im Park gilt A → B → C → A. Können alle drei Plätze einander erreichen?", "Ja, der Graph ist stark zusammenhängend.", ["Er ist nur schwach zusammenhängend.", "A und C sind in getrennten Komponenten."], "Der Umlauf erreicht von jedem Start die anderen Knoten.", "Prüfe die Erreichbarkeit in Richtung der Pfeile."),
+        cc("Die Matrix zeigt w(A,B) = 2 und w(B,A) = 5. Was kann das für einen Radweg bedeuten?", "Bergauf dauert der Rückweg länger.", ["Die beiden Orte haben dieselbe Wegzeit.", "Die Orte sind gar nicht verbunden."], "Der Betrag kann je Fahrtrichtung eine eigene Zeit angeben.", "Lies die Werte in der jeweiligen Richtung."),
+      ],
+    },
     guided: [
       cc("A → C hat Gewicht 8. Welche Zelle erhält 8?", "Zeile A, Spalte C", ["Zeile C, Spalte A", "Zeile A, Spalte A"], "Nur die angegebene Richtung wird eingetragen.", "Lies erst den Start, dann das Ziel."),
       cc("Du hast A → B → C → A. Was siehst du?", "Einen Zyklus", ["Einen isolierten Knoten", "Zwei Komponenten"], "Du kommst zum Start zurück.", "Folge den drei Pfeilen."),
@@ -85,6 +95,16 @@ export const graphs = [
       trial("Halte alle Wege offen und gib nur D aus", ["Knoten B sperren", "Ergebnis filtern"], "A—B—D", "Suche ab A", ["D wird nicht erreicht.", "D ist erreichbar und erscheint im Ergebnis."], 1),
       trial("Verhindere das zweite Einreihen", ["Bei der Entnahme markieren", "Beim Einreihen markieren"], "B und C sehen beide D.", "Markierzeitpunkt", ["D kann schon zweimal in der Schlange stehen.", "Nach B erkennt C, dass D bereits eingereiht ist."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("Schlange [C,D], C entdeckt E und F. Welche Schlange bleibt?", "[D,E,F]", ["[E,F,D]", "[C,D,E,F]"], "C geht vorn heraus, E und F kommen hinten hinzu.", "Ordne die Liste nach FIFO."),
+        cc("Schlange [A,B]. Bei der Bearbeitung von A werden keine neuen Knoten entdeckt. Was folgt?", "[B]", ["[A]", "[]"], "Nur A wird herausgenommen.", "Der nächste Eintrag bleibt in der Schlange."),
+      ],
+      transfer: [
+        cc("Ein Spiel sucht einen Weg mit möglichst wenigen Zügen. Jeder Zug zählt gleich. Was gewinnt durch die Breitensuche?", "Der Zielzustand in der frühesten erreichbaren Schicht.", ["Der zuletzt eingereihte Zustand.", "Der Zustand mit dem längsten Namen."], "Schichten zählen die minimale Zahl von Zügen.", "Jede Kante entspricht einem Spielzug."),
+        cc("In einer Bibliothek soll die Suche nicht durch gesperrte Türen gehen. Wo setzt du die Sperre um?", "Beim Ermitteln zulässiger Nachbarn.", ["Erst beim Filtern der Ergebnisliste.", "Nach Abschluss durch Entfernen der Startbibliothek."], "Ein gesperrter Übergang darf im Suchlauf nicht benutzt werden.", "Trenne Sperren von der Darstellung des Ergebnisses."),
+      ],
+    },
     guided: [
       cc("Schlange [B,C], B hat den neuen Nachbarn D. Was folgt?", "[C,D]", ["[D,C]", "[B,C,D]"], "Entnimm B vorn und füge D hinten an.", "Nutze FIFO."),
       cc("A hat keine Nachbarn. Welche Knoten erreichst du ab A?", "Nur A", ["Keinen Knoten", "Jeden Knoten"], "Der Start gehört zur besuchten Menge.", "Die Schlange beginnt mit A."),
@@ -116,6 +136,16 @@ export const graphs = [
       trial("Entscheide nach der kleinsten Summe", ["B mit 7", "C mit 2"], "Offen: B (7), C (2)", "Wähle die nächste Bearbeitung", ["B bleibt zunächst vorläufig.", "C wird mit Distanz 2 endgültig."], 1),
       trial("Lies den verbesserten Weg zurück", ["B ← A", "B ← D ← C ← A"], "Distanz von B sinkt von 7 auf 5.", "Vorgänger lesen", ["Der direkte Weg kostet 7.", "Die gespeicherten Kanten ergeben zusammen 5."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("C steht bei 3. C → F kostet 4; F steht bei 8. Welche Distanz bleibt für F?", "7", ["8", "4"], "3 + 4 ergibt 7 und verbessert 8.", "Vergleiche den neuen Gesamtweg mit dem alten."),
+        cc("F steht bei 7 mit Vorgänger C, C hat Vorgänger A. Wie lautet die Route?", "A → C → F", ["F → C → A", "A → F → C"], "Die Vorgänger liefern zunächst die umgekehrte Reihenfolge.", "Lies zurück und drehe die Liste um."),
+      ],
+      transfer: [
+        cc("Ein Radweg soll so wenig steile Abschnitte wie möglich enthalten. Was müssen die Gewichte ausdrücken?", "Den bewerteten Aufwand durch Steigung.", ["Ausschließlich die Zahl der Knoten.", "Die alphabetische Reihenfolge der Ziele."], "Dijkstra minimiert die Summe der gewählten Kosten.", "Formuliere, was ein idealer Weg klein machen soll."),
+        cc("Eine spätere Rechnung ergibt für den bereits endgültigen Knoten plötzlich einen kleineren Wert. Welche Annahme prüfst du zuerst?", "Ob alle Kantengewichte nichtnegativ sind.", ["Ob der Startknoten einen kurzen Namen hat.", "Ob der Zielknoten seinen Vorgänger kennt."], "Die Dijkstra-Garantie beruht auf nichtnegativen Gewichten.", "Beachte, wodurch spätere Umwege Kosten senken könnten."),
+      ],
+    },
     guided: [
       cc("D hat Distanz 4. D→B kostet 1; B steht bei 7. Wie lautet der neue Wert?", "5", ["1", "8"], "4 + 1 = 5 ist kleiner als 7.", "Addiere Distanz und Gewicht."),
       cc("B steht endgültig bei 5. Der Vorgänger ist D. Welche Kante liegt zuletzt auf dem Weg?", "D → B", ["B → D", "A → B"], "Der Vorgänger liegt unmittelbar vor B.", "Lies vom Ziel aus rückwärts."),
@@ -144,6 +174,16 @@ export const algorithms = [
       trial("Vergleiche zwei Werte desselben Typs", ["4 und '4'", "4 und 4"], "Strikter Vergleich ===", "Typ und Wert prüfen", ["false: Zahl und Zeichenkette", "true: zweimal dieselbe Zahl"], 1),
       trial("Stoppe bei leerem Vorrat", ["frei = 1", "frei = 0"], "Eine weitere Buchung", "Prüfung vor Abzug", ["Eine Buchung ist möglich.", "Die Bedingung ist falsch."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("bestand beginnt bei 9. Danach läuft bestand = bestand − 4. Welcher Wert bleibt?", "5", ["9", "4"], "Die rechte Seite berechnet 9 − 4.", "Lies den bisherigen Wert."),
+        cc("Bei x = 7 lautet die Bedingung x === 7. Welcher Zweig läuft?", "if", ["else", "Beide gleichzeitig"], "Zahl und Wert stimmen überein.", "Vergleiche die beiden Seiten."),
+      ],
+      transfer: [
+        cc("Ein Sensor soll bei 30 Grad ebenfalls Alarm auslösen. Welche Bedingung passt?", "temperatur ≥ 30", ["temperatur > 30", "temperatur = 30"], "Der Wert 30 gehört zum Alarmbereich.", "Teste die Grenze und einen höheren Wert."),
+        cc("Welche Folge hat = statt === in einer Bedingung in JavaScript?", "Der linke Wert kann überschrieben werden.", ["Der Vergleich wird strenger.", "Die Variablen werden automatisch zu Zeichenketten."], "Die Zuweisung speichert die rechte Seite.", "Unterscheide Speicheroperation und Test."),
+      ],
+    },
     guided: [
       cc("n beginnt bei 5. Danach läuft n = n + 2. Wie lautet n?", "7", ["5", "2"], "Lies rechts zuerst 5 + 2.", "Nimm den alten Wert."),
       cc("Bei x = 4 steht die Bedingung x > 4. Welcher Zweig?", "else", ["if", "beide"], "Die strenge Ungleichung gilt bei 4 nicht.", "Prüfe den Grenzwert."),
@@ -169,6 +209,16 @@ export const algorithms = [
       trial("Sorge für einen Abbruch", ["n = n + 1", "n = n − 1"], "n startet bei 3.", "while (n > 0)", ["n wächst und bleibt positiv.", "n erreicht 0 nach drei Durchläufen."], 1),
       trial("Erzeuge null Durchläufe", ["n = 8", "n = 2"], "while (n > 2)", "Vor dem Rumpf prüfen", ["8 → 4 → 2: zwei Durchläufe", "2 > 2 ist sofort falsch."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("i beginnt bei 0, Bedingung i < 2, Schritt i++. Welche Werte erreicht der Rumpf?", "0 und 1", ["0, 1 und 2", "Nur 2"], "Bei 2 ist die Bedingung falsch.", "Zähle ab 0 bis vor die Grenze."),
+        cc("n startet bei 5. while (n > 1) zieht jeweils 2 ab. Welches Ergebnis?", "1", ["3", "−1"], "5 → 3 → 1; danach endet die Schleife.", "Prüfe nach jedem Abzug erneut."),
+      ],
+      transfer: [
+        cc("Eine Maschine wiederholt eine Prüfung höchstens für sechs Gegenstände. Was hilft bei bekannter Anzahl?", "Ein Zähler, der bis zur Zahl der Gegenstände läuft.", ["Eine Wiederholung ohne Abbruch.", "Ein Zufallstest nach jedem Gegenstand."], "Aus der Eingabezahl folgt die nötige Durchlaufzahl.", "Ordne pro Gegenstand genau einen Durchlauf zu."),
+        cc("Eine while-Schleife soll enden, sobald kein Paket vorliegt. Was muss der Rumpf aktualisieren?", "Ob noch ein Paket bereitliegt.", ["Nur die Beschriftung der Schaltfläche.", "Nur die Farbe des letzten Pakets."], "Die Abbruchbedingung muss den neuen Zustand sehen.", "Finde die Größe, die beim nächsten Test gelesen wird."),
+      ],
+    },
     guided: [
       cc("i beginnt bei 1. Bedingung i ≤ 3; Schritt i++. Wie oft läuft der Rumpf?", "3", ["2", "4"], "i ist 1, 2 und 3.", "Notiere alle zulässigen Zählerwerte."),
       cc("Start n = 4, while (n > 1) halbiert n. Welches Ergebnis?", "1", ["2", "0"], "4 → 2 → 1, dann ist die Bedingung falsch.", "Prüfe n nach jedem Schritt."),
@@ -194,6 +244,16 @@ export const algorithms = [
       trial("Gib das Ergebnis an die aufrufende Zeile", ["console.log(wert)", "return wert"], "const ergebnis = f(3)", "Ausgabe oder Rückgabe", ["Die Konsole zeigt den Wert; ergebnis bleibt undefined.", "ergebnis nimmt den Rückgabewert an."], 1),
       trial("Prüfe einen abgelehnten Fall", ["Alter 17", "Alter 15"], "Einlass ab 16", "Grenztest", ["Erwartung: true.", "Erwartung: false."], 1),
     ]),
+    variants: {
+      guided: [
+        cc("fläche(breite, länge) multipliziert beide Werte. Was liefert fläche(3, 5)?", "15", ["8", "35"], "3 · 5 ergibt 15.", "Setze beide Argumente ein."),
+        cc("Freier Eintritt gilt bis 12 einschließlich. Welches Alter trennt < von ≤?", "12", ["11", "13"], "Nur für 12 unterscheiden sich die Vergleiche.", "Untersuche die genaue Grenze."),
+      ],
+      transfer: [
+        cc("Zwei Funktionen sollen denselben Temperaturwert verwenden. Wie gibst du den berechneten Wert weiter?", "Mit return und einem Argument beim nächsten Aufruf.", ["Nur mit einem Konsolenausdruck.", "Durch Löschen des Parameters."], "Return gibt den Wert an die aufrufende Stelle zurück.", "Trenne Berechnung und Ausgabe für Menschen."),
+        cc("Ein Formular akzeptiert 1 bis 5 Karten. Welche Werte treffen die Grenzen und ihre äußeren Nachbarn?", "0, 1, 5, 6", ["1, 2, 3, 4", "0, 3, 6"], "Die Fälle prüfen beide eingeschlossenen und benachbarten ausgeschlossenen Werte.", "Prüfe jede Grenze im gültigen und ungültigen Bereich."),
+      ],
+    },
     guided: [
       cc("verdoppeln(x) liefert x + x. Was liefert verdoppeln(7)?", "14", ["7", "x"], "x ist beim Aufruf an 7 gebunden.", "Setze das Argument für x ein."),
       cc("Ein Rabatt gilt ab 10 Stück. Welcher Test prüft die Grenze?", "10 Stück erwarten Rabatt", ["50 Stück erwarten Rabatt", "0 Stück erwarten Rabatt"], "Genau an der Schwelle unterscheiden sich ≥ und >.", "Setze den Grenzwert ein."),
@@ -250,6 +310,16 @@ export const algorithms = [
         },
       },
     ]),
+    variants: {
+      guided: [
+        cc("Was ist das Maximum von [−7, −1, −4]?", "−1", ["−7", "0"], "−1 ist der größte gespeicherte Wert.", "Vergleiche die Werte auf dem Zahlenstrahl."),
+        cc("Welchen Index hat bei fünf Einträgen das letzte Element?", "4", ["5", "3"], "Die fünf Indizes laufen von 0 bis 4.", "Zähle ab 0."),
+      ],
+      transfer: [
+        cc("Welche Testeingabe prüft, ob die Maximumfunktion den leeren Fall ausdrücklich behandelt?", "[]", ["[0]", "[−1, 1]"], "Nur diese Liste enthält kein Element.", "Unterscheide eine leere Liste von der Zahl 0."),
+        cc("Ein Bubblesort-Durchgang bearbeitet [5, 4, 1, 3]. Welche Liste entsteht?", "[4, 1, 3, 5]", ["[1, 3, 4, 5]", "[4, 5, 1, 3]"], "Die 5 wird nacheinander mit 4, 1 und 3 getauscht.", "Vergleiche die Nachbarpaare von links nach rechts."),
+      ],
+    },
     guided: [
       cc("Was ist das Maximum von [−2, −5, −1]?", "−1", ["−5", "0"], "−1 ist der größte vorhandene Wert.", "Laufe alle Messwerte ab."),
       cc("Welchen Index hat der dritte Eintrag?", "2", ["3", "1"], "Die Indizes wachsen ab 0.", "Zähle 0, 1, …"),

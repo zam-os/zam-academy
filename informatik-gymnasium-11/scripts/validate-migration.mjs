@@ -20,6 +20,7 @@ const legacy = mapping.sources.map((source) => {
   assert.equal(createHash("sha256").update(bytes).digest("hex"), source.sha256, source.file);
   const tile = JSON.parse(bytes);
   assert.equal(tile.tile_id, source.tile_id);
+  assert.equal(tile.version, source.version);
   return tile;
 });
 const items = cell.atoms.flatMap((atom) => atom.practice_items);

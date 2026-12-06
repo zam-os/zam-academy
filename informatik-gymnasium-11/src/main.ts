@@ -677,7 +677,10 @@ class InformatikApp {
     const generator = available[(counter - 1) % available.length];
     this.taskGeneratorId = generator.id;
     const rng = createRng(seedFrom(`${lesson.id}:${level}:${counter}`));
-    this.task = generator.make(rng, level);
+    const previousPrompt = this.taskLessonId === lesson.id && this.taskLevel === level
+      ? this.task?.prompt
+      : undefined;
+    this.task = generator.make(rng, level, previousPrompt);
     this.taskLessonId = lesson.id;
     this.taskLevel = level;
     this.taskInputs = this.task.fields.map(() => "");
