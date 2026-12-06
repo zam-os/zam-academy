@@ -1336,14 +1336,14 @@
 					"tier": "tier1_fast",
 					"bloom_level": 2,
 					"question": "Welcher Satz ist richtig?",
-					"concept": "Ich bleibe drinnen, weil es regnet.",
+					"concept": "Ich bleibe drinnen, weil es stark regnet.",
 					"source_link": "https://academy.zam-os.org/deutsch-grundschule-4/#lesson=saetze-verbinden",
 					"materiality": "material",
 					"fast_check": {
 						"type": "binary_choice",
 						"options": [
-							"Ich bleibe drinnen, weil es regnet.",
-							"Ich bleibe drinnen weil es regnet."
+							"Ich bleibe drinnen, weil es stark regnet.",
+							"Ich bleibe drinnen weil es stark regnet."
 						],
 						"correct_index": 0
 					}
@@ -1373,9 +1373,9 @@
 					"language": "de",
 					"tier": "tier2_synthesis",
 					"bloom_level": 3,
-					"question": "Verbinde mit „weil“: „Tim lacht. Der Film ist lustig.“",
-					"concept": "Tim lacht, weil der Film lustig ist.",
-					"sample_solution": "Vor „weil“ setze ich ein Komma. Nach „weil“ wandert das Verb „ist“ ans Ende: Tim lacht, weil der Film lustig ist.",
+					"question": "Verbinde mit „weil“: „Tim lacht laut. Der Film ist lustig.“",
+					"concept": "Tim lacht laut, weil der Film lustig ist.",
+					"sample_solution": "Vor „weil“ setze ich ein Komma. Nach „weil“ wandert das Verb „ist“ ans Ende: Tim lacht laut, weil der Film lustig ist.",
 					"source_link": "https://academy.zam-os.org/deutsch-grundschule-4/#lesson=saetze-verbinden",
 					"materiality": "material"
 				}
