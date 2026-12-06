@@ -161,6 +161,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Informatik 6 Gymnasium (LehrplanPLUS Bayern, Natur und Technik 6 Schwerpunkt Informatik) | [`informatik-gymnasium-6/`](informatik-gymnasium-6/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-6` |
 | Informatik 9 Gymnasium (LehrplanPLUS Bayern, Fachlehrplan Informatik 9, NTG) | [`informatik-gymnasium-9/`](informatik-gymnasium-9/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-9` |
 | Grade 10 Computer Science (Bavarian Gymnasium, NTG) | [`informatik-gymnasium-10/`](informatik-gymnasium-10/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-10` |
+| Grade 11 Computer Science (Bavarian Gymnasium, NTG and late-starting tracks) | [`informatik-gymnasium-11/`](informatik-gymnasium-11/) | Built by Pages on merge | `zam-academy:informatik-gymnasium-11` |
 | Informatik 6 Mittelschule (LehrplanPLUS Bayern) | [`informatik-mittelschule-6/`](informatik-mittelschule-6/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-6` |
 | Informatik 7 Mittelschule (LehrplanPLUS Bayern, R7 and M7) | [`informatik-mittelschule-7/`](informatik-mittelschule-7/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-7` |
 | Informatik 8 Mittelschule (LehrplanPLUS Bayern, R8 and M8) | [`informatik-mittelschule-8/`](informatik-mittelschule-8/) | Built by Pages on merge | `zam-academy:informatik-mittelschule-8` |
@@ -264,6 +265,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
+# Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)

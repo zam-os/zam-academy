@@ -3093,6 +3093,30 @@
       "desc": "Fachlehrplan Informatik 10 am NTG: Klassendiagramme, relationale Schemata, Verknüpfungen und SQL, Arrays, Referenzen, Datenkapselung und Polymorphismus in Java sowie ein SQLite-Projekt zur Raumbuchung. 16 Lektionen mit Werkstätten, zwei Aufgabenstufen und 48 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "informatik-gymnasium-11",
+      "app": "informatik-gymnasium-11",
+      "version": "0.0",
+      "title": "Informatik 11",
+      "fach": "informatik",
+      "grade": 11,
+      "school": "gymnasium",
+      "zweige": "NTG · spät beginnende Informatik (HG, SG, MuG, SWG)",
+      "lessons": 22,
+      "cards": 44,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Graphen",
+        "Algorithmik",
+        "Codierung und Verschlüsselung",
+        "Kommunikation in Netzwerken, Internet",
+        "Künstliche Intelligenz",
+        "Vertiefung"
+      ],
+      "desc": "Bayerischer LehrplanPLUS für Informatik (NTG) und spät beginnende Informatik (HG, SG, MuG, SWG). Graphen, Algorithmik, Codierung, Internet, KI und ein NTG-Vertiefungsprojekt mit Werkstätten, zwei Aufgabenstufen und ZAM-Karten."
+    },
+    {
       "id": "geschichte-gymnasium-6",
       "app": "geschichte-gymnasium-6",
       "version": "0.0",
