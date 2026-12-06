@@ -101,7 +101,7 @@ export const demografiePyramideLab: LabDef = {
       `${panel(10, 10, 600, 184)}
        ${label(28, 36, `Modellform: ${out.form}`, "lbl small strong", "start")}
        ${label(592, 36, `Altenquotient: ${fmtDe(out.altenquotient, 1)} je 100 Erwerbst.`, "lbl tiny strong", "end")}
-       ${barRow(28, 66, 560, out.anteilAlt / 50, P.amber, "Ältere (ab 65 Jahre)", `${fmtDe(out.anteilAlt)} %`)}
+       ${barRow(28, 66, 560, out.anteilAlt / 50, P.amber, "Ältere (ab 65 Jahren)", `${fmtDe(out.anteilAlt)} %`)}
        ${barRow(28, 110, 560, out.anteilErwerb / 75, P.teal, "Erwerbsalter (20–64 Jahre)", `${fmtDe(out.anteilErwerb)} %`)}
        ${barRow(28, 154, 560, out.anteilJung / 50, P.green, "Jüngere (unter 20 Jahren)", `${fmtDe(out.anteilJung)} %`)}`,
     );

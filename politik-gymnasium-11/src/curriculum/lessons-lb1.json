@@ -178,7 +178,7 @@
         {
           "text": "Die Y-Achse läuft nur von 1,40 bis 1,50 Kindern je Frau statt ab 0,00",
           "target": 0,
-          "feedback": "Ein Rückgang um 0,05 wirkt bei 1,40 als Nullpunkt wie ein Absturz über zwei Drittel der Diagrammhöhe."
+          "feedback": "Ein Rückgang um 0,05 (real rund 3,4 %) macht im Fenster 1,40 bis 1,50 genau die Hälfte der gesamten Achsenhöhe aus (die Säule schrumpft optisch um über die Hälfte)."
         },
         {
           "text": "Nur die letzten zwei Jahre ab dem Tiefpunkt werden gezeigt, um ein „starkes Wachstum“ zu belegen",
@@ -205,7 +205,7 @@
           "Überlege, wie ein abgeschnittener Achsenbeginn versus eine Null-bis-Drei-Skala wirkt.",
           "Beziehe auch die Wahl des Zeitfensters (Jahr 1–3 gegenüber Jahr 3–4) ein."
         ],
-        "model": "Eine alarmierende Schlagzeile wählt die Jahre 1 bis 3 und lässt die vertikale Achse bei 1,40 beginnen, sodass der Rückgang von 1,48 auf 1,43 fast bis zum Boden der Grafik fällt. Eine beschwichtigende Schlagzeile zeigt dagegen die Jahre 1 bis 4 auf einer Achse von 0 bis 3,0 oder betont nur den leichten Anstieg von 1,43 auf 1,45 ab Jahr 3, wodurch die Entwicklung stabil oder aufwärtsgerichtet aussieht.",
+        "model": "Eine alarmierende Schlagzeile wählt die Jahre 1 bis 3 und lässt die vertikale Achse bei 1,40 bis 1,50 beginnen, sodass der reale Rückgang von 1,48 auf 1,43 (rund 3,4 %) optisch die halbe Achsenhöhe einnimmt und die Säule um über 60 % schrumpft. Eine beschwichtigende Schlagzeile zeigt dagegen die Jahre 1 bis 4 auf einer Achse von 0 bis 3,0 oder betont nur den leichten Anstieg von 1,43 auf 1,45 ab Jahr 3, wodurch die Entwicklung stabil oder aufwärtsgerichtet aussieht.",
         "criteria": [
           "Effekt der Achsenskalierung konkret auf die Zahlen angewandt",
           "Effekt des gewählten Zeitfensters beschrieben",
@@ -274,7 +274,8 @@
       "categories": [
         "Anreiz für Familien (indirekt)",
         "Migrations- & Fachkräftepolitik",
-        "Anpassung an Langlebigkeit"
+        "Anpassung an Langlebigkeit",
+        "Unzulässiger Eingriff (Grundrechtsgrenze)"
       ],
       "entries": [
         {
@@ -294,8 +295,8 @@
         },
         {
           "text": "Verbindliche staatliche Kinderzahl-Vorgabe je Ehepaar zur Stabilisierung der Rentenkasse",
-          "target": 0,
-          "feedback": "Genau solche Vorgaben wären verfassungswidrig – zulässig sind allein unterstützende Rahmenbedingungen."
+          "target": 3,
+          "feedback": "Genau solche Vorgaben wären nach Art. 6 und Art. 2 Abs. 1 GG verfassungswidrig – zulässig sind allein unterstützende Rahmenbedingungen."
         }
       ],
       "conclusion": "Wirksame Demografiepolitik kombiniert Anpassung an längere Lebenszeiten mit fairen Rahmenbedingungen für Familien und geordneter Zuwanderung."
@@ -449,7 +450,7 @@
     ],
     "paragraphs": [
       "Solidarität beschreibt in der Demokratie das wechselseitige Einstehen füreinander: Starke schultern mit den Schwächeren Risiken wie Krankheit, Arbeitslosigkeit und Alter; Jüngere tragen mit Älteren gemeinsame Lasten; finanzstärkere Regionen unterstützen strukturschwache Räume. Ohne dieses solidarische Fundament zerfällt das Vertrauen, dass alle Bürgerinnen und Bürger als gleichberechtigte Mitglieder einer Gemeinschaft zählen.",
-      "Verfassungsrechtlich verpflichtet Art. 20 Abs. 1 GG die Bundesrepublik auf das Sozialstaatsprinzip, während Art. 72 Abs. 2 GG dem Bund Handlungsmöglichkeiten einräumt, um gleichwertige Lebensverhältnisse im Bundesgebiet herzustellen. Gleichwertig bedeutet dabei nicht identisch – eine Dorfstraße braucht keine U-Bahn –, wohl aber verlässlichen Zugang zu Bildung, medizinischer Versorgung, digitaler Infrastruktur und Mobilität.",
+      "Verfassungsrechtlich verpflichtet Art. 20 Abs. 1 GG die Bundesrepublik auf das Sozialstaatsprinzip – hieraus folgen soziale Sicherungssysteme und Daseinsvorsorge für Stadt und Land. Im Bereich der konkurrierenden Gesetzgebung bindet Art. 72 Abs. 2 GG den Bund für abschließend aufgezählte Sachgebiete des Art. 74 Abs. 1 GG zusätzlich an eine Erforderlichkeitsklausel: Bundesgesetze greifen dort nur, wenn und soweit dies zur Herstellung gleichwertiger Lebensverhältnisse oder zur Wahrung der Rechts- oder Wirtschaftseinheit im gesamtstaatlichen Interesse erforderlich ist. Gleichwertig bedeutet dabei nicht identisch – eine Dorfstraße braucht keine U-Bahn –, wohl aber verlässlichen Zugang zu Bildung, medizinischer Versorgung, digitaler Infrastruktur und Mobilität.",
       "Politische Lösungsansätze zur Unterstützung gesellschaftlicher Stabilität greifen daher auf mehreren Ebenen an: Im Verkehr entstehen Rufbusse und On-Demand-Shuttles statt leerer Linienbusse; in der Gesundheit sichern Medizinische Versorgungszentren, Gemeindeschwestern und Telemedizin die Versorgung auf dem Land; in Wohnvierteln fördern Mehrgenerationenhäuser und Begegnungszentren den Austausch zwischen Alt und Jung.",
       "Zugleich stößt staatliche Gestaltung dort an ihre Grenzen, wo sie bürgerschaftliches Engagement ersetzen soll: Freiwillige Feuerwehren, Nachbarschaftshilfen, Sportvereine und Jugendinitiativen leben davon, dass Menschen selbst Verantwortung übernehmen – der Staat kann und muss jedoch verlässliche Räume, Fördermittel und faire Lastenverteilung dafür bereitstellen."
     ],
@@ -470,13 +471,13 @@
       "solidaritaetStabilitaet"
     ],
     "quiz": {
-      "question": "Was bedeutet das Leitbild „gleichwertige Lebensverhältnisse“ (Art. 72 Abs. 2 GG) in der Raum- und Demografiepolitik?",
-      "answer": "Menschen sollen in Stadt und Land verlässlichen Zugang zu Grundversorgung, Bildung, Mobilität und Teilhabe haben, ohne dass alle Orte identisch ausgestattet sind.",
+      "question": "Wie unterscheiden sich Art. 20 Abs. 1 GG und Art. 72 Abs. 2 GG beim Ziel „gleichwertige Lebensverhältnisse“?",
+      "answer": "Art. 20 Abs. 1 GG verpflichtet auf das Sozialstaatsprinzip und Daseinsvorsorge; Art. 72 Abs. 2 GG begrenzt die konkurrierende Bundesgesetzgebung in bestimmten Gebieten des Art. 74 Abs. 1 GG über die Erforderlichkeitsklausel.",
       "wrong": [
-        "Jede ländliche Gemeinde muss dieselbe Bevölkerungsdichte und ein eigenes U-Bahn-Netz erhalten.",
-        "Der Bund übernimmt die vollständige Verwaltung aller Sportvereine und kommunalen Nachbarschaftshilfen."
+        "Art. 72 Abs. 2 GG verpflichtet jede ländliche Gemeinde verfassungsrechtlich auf identische Verkehrsnetze wie in Großstädten.",
+        "Der Bund darf über Art. 72 Abs. 2 GG jederzeit beliebig und außerhalb von Art. 74 Abs. 1 GG kommunale Sportvereine übernehmen."
       ],
-      "explanation": "Gleichwertigkeit meint vergleichbare Lebenschancen durch angepasste Daseinsvorsorge, etwa Rufbusse und Telemedizin statt großstädtischer Infrastruktur."
+      "explanation": "Daseinsvorsorge wurzelt im Sozialstaatsprinzip (Art. 20 Abs. 1 GG). Art. 72 Abs. 2 GG ist keine allgemeine Ermächtigungsnorm, sondern eine Kompetenzschranke für abschließend genannte Bundesmaterien."
     },
     "workshop": {
       "kind": "classify",
@@ -809,9 +810,9 @@
           "feedback": "Ehrenamt verlagert sich vielfach von festen Langzeitbindungen zu projektorientiertem Engagement."
         },
         {
-          "text": "Väter nehmen selbstverständlich Elternzeit und Mütter und Väter verhandeln Teilzeitmodelle gleichberechtigt",
+          "text": "Unternehmen führen flexible Gleitzeit, mobiles Arbeiten und Sabbaticals ein, weil Beschäftigte mehr Zeitautonomie fordern",
           "target": 2,
-          "feedback": "Veränderte Erwerbs- und Rollenwünsche wirken direkt auf Arbeitswelt und Betriebe zurück."
+          "feedback": "Gewachsene Selbstentfaltungs- und Zeitsouveränitätswünsche verändern unmittelbar betriebliche Arbeitsmodelle."
         }
       ],
       "conclusion": "Soziokultureller Wandel und Wertewandel verstärken einander gegenseitig und prägen Alltag, Arbeit und Politik."

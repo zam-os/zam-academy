@@ -6,7 +6,8 @@
     { "id": "realschule", "name": "Realschule", "wo": "an der Realschule", "short": "Real", "from": 5, "to": 10 },
     { "id": "gymnasium", "name": "Gymnasium", "wo": "am Gymnasium", "short": "Gym", "from": 5, "to": 13 },
     { "id": "mittelschule", "name": "Mittelschule", "wo": "an der Mittelschule", "short": "MS", "from": 5, "to": 10 },
-    { "id": "fosbos", "name": "FOS / BOS", "wo": "an der FOS / BOS", "short": "FOS/BOS", "from": 11, "to": 13 }
+    { "id": "fos", "name": "Fachoberschule", "wo": "an der Fachoberschule", "short": "FOS", "from": 11, "to": 13 },
+    { "id": "bos", "name": "Berufsoberschule", "wo": "an der Berufsoberschule", "short": "BOS", "from": 12, "to": 13 }
   ],
   "bereiche": [
     { "id": "sprachen", "name": "Sprachen", "glyph": "Aa" },
@@ -1198,7 +1199,7 @@
     {
       "id": "franzoesisch-gymnasium-9",
       "app": "franzoesisch-gymnasium-9",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Français 9 (1. Fremdsprache)",
       "fach": "franzoesisch",
       "grade": 9,
@@ -1733,6 +1734,21 @@
         "Profilbereich am NTG"
       ],
       "desc": "Kreisbewegung und Gravitation, Schwingungen, Wellen und Licht, astronomische Weltbilder, spezielle Relativitätstheorie und Energieversorgung in 26 Lektionen für alle; dazu 8 Lektionen für den Profilbereich des NTG. Mit 30 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen und einem Versuchsnotizbuch. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "physik-fos-11",
+      "app": "physik-fos-11",
+      "version": "0.0",
+      "title": "Physik 11",
+      "fach": "physik",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU)",
+      "lessons": 37,
+      "cards": 111,
+      "lang": ["de"],
+      "gebiete": ["Bewegung", "Dynamik", "Energie und Arbeit", "Kreisbewegung", "Experimentelles Arbeiten"],
+      "desc": "Physik der 11. Klasse an der Fachoberschule: Bewegung, Dynamik, Energie und Arbeit, dazu Kreisbewegung für ABU und experimentelles Arbeiten für Technik. 27 Lektionen für T, 25 für ABU, 15 gemeinsame. Mit 33 veränderbaren Modellen, Rechenaufgaben auf zwei Stufen, Versuchsnotizbuch und 111 ZAM-Karten. LehrplanPLUS Bayern."
     },
     {
       "id": "physik-realschule-8",
@@ -3077,6 +3093,30 @@
       "desc": "Fachlehrplan Informatik 10 am NTG: Klassendiagramme, relationale Schemata, Verknüpfungen und SQL, Arrays, Referenzen, Datenkapselung und Polymorphismus in Java sowie ein SQLite-Projekt zur Raumbuchung. 16 Lektionen mit Werkstätten, zwei Aufgabenstufen und 48 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "informatik-gymnasium-11",
+      "app": "informatik-gymnasium-11",
+      "version": "0.0",
+      "title": "Informatik 11",
+      "fach": "informatik",
+      "grade": 11,
+      "school": "gymnasium",
+      "zweige": "NTG · spät beginnende Informatik (HG, SG, MuG, SWG)",
+      "lessons": 22,
+      "cards": 44,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Graphen",
+        "Algorithmik",
+        "Codierung und Verschlüsselung",
+        "Kommunikation in Netzwerken, Internet",
+        "Künstliche Intelligenz",
+        "Vertiefung"
+      ],
+      "desc": "Bayerischer LehrplanPLUS für Informatik (NTG) und spät beginnende Informatik (HG, SG, MuG, SWG). Graphen, Algorithmik, Codierung, Internet, KI und ein NTG-Vertiefungsprojekt mit Werkstätten, zwei Aufgabenstufen und ZAM-Karten."
+    },
+    {
       "id": "geschichte-gymnasium-6",
       "app": "geschichte-gymnasium-6",
       "version": "0.0",
@@ -3695,7 +3735,7 @@
     {
       "id": "latein-gymnasium-10",
       "app": "latein-gymnasium-10",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Latein 10",
       "fach": "latein",
       "grade": 10,

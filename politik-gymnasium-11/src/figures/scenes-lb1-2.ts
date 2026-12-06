@@ -202,7 +202,7 @@ export function solidaritaetStabilitaet(active = 0): ExplorerFigureOutput {
         head: "Staatliche & solidarische Antworten",
         colour: P.green,
         points: [
-          "Art. 20 Abs. 1 & Art. 72 Abs. 2 GG",
+          "Sozialstaat (Art. 20 I GG) & Daseinsvorsorge",
           "Rufbusse, Telemedizin & Glasfaser",
           "Mehrgenerationenhäuser im Viertel",
           "Förderung von Ehrenamt & Vereinen",
@@ -380,7 +380,7 @@ export function vierteGewaltSpannung(active = 0): ExplorerFigureOutput {
       "Presserat",
       `${panel(228, 22, 186, 152)}
        ${label(321, 48, "2. Pressekodex", "lbl small strong")}
-       ${labels(321, 80, "Deutscher Presserat\nQuellenprüfung\nSchutz vor Rügen", "lbl tiny", "middle", 18)}
+       ${labels(321, 80, "Deutscher Presserat\nPressekodex-Prüfung\nÖffentliche Rügen", "lbl tiny", "middle", 18)}
        ${label(321, 154, "Staatsferne Ethik", "lbl tiny muted")}`,
     )}
     ${arrow(418, 98, 434, 98)}
@@ -516,8 +516,8 @@ export function netzRegulierungWaage(active = 0): ExplorerFigureOutput {
         points: [
           "Schutz vor Volksverhetzung (§ 130 StGB)",
           "Persönlichkeitsrecht & Ehre (Art. 5 Abs. 2)",
-          "DSA: Meldewege & Bot-Transparenz",
-          "Schutz vor koordinierten Wahlkampflügen",
+          "DSA: Meldewege & Werbetransparenz",
+          "Schutz vor koordinierter Wahldesinformation",
         ],
         detail:
           "Hasskriminalität, Morddrohungen und verdeckte Manipulation verletzen Rechte anderer und erfordern rechtsstaatliche Regeln.",

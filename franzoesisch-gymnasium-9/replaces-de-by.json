@@ -1,10 +1,10 @@
 {
 	"schema": 1,
-	"status": "proposal-only",
-	"approved": null,
+	"status": "approved",
+	"approved": "2026-12-06",
 	"source_repository": "https://github.com/zam-os/zam",
 	"source_commit": "d1fcaaa1a391c7945f55c7808a6e68bd382706df",
-	"source": "Proposal by the package author (2026-12-04). Not approved; only Thomas approves a mapping.",
+	"source": "Thomas approved this mapping in the Claude Code chat for the ZAM 0.71.0 release on 2026-12-06. Asked whether to approve French 9 Gymnasium „Welches Adverbialpronomen ersetzt Orte/Ergänzungen mit à? (y)“ → f9-1-pronom-y-check and Latin 10 Gymnasium „Aus wie vielen Versfüßen besteht ein daktylischer Hexameter?“ → l10-distichon-check, he chose „Beide freigeben“. The Category C rows stay active unchanged.",
 	"sources": [
 		{
 			"file": "tests/fixtures/de-by-gymnasium-9-franzoesisch-subjonctif-conditionnel-hypothesensaetze-kvt.json",
@@ -65,8 +65,8 @@
 			"de_by_id": "01K8G8M0000000000000000J03",
 			"category": "A",
 			"academy_slug": "f9-1-pronom-y-check",
-			"action": "propose-replace-after-approval",
-			"reason": "Same atomic retrieval asking which adverbial pronoun replaces places or complements with 'à' (answer: y). Adverbial y is Grade 9 content in LehrplanPLUS (1. FS), and neither Grade 8 package mapped J03. Whether this neighbouring Grade 8 item should transfer into franzoesisch-gymnasium-9 is an open question for Thomas."
+			"action": "replace",
+			"reason": "Same atomic retrieval asking which adverbial pronoun replaces places or complements with 'à' (answer: y). Adverbial y is Grade 9 content in LehrplanPLUS (1. FS), and neither Grade 8 package mapped J03. Thomas approved transferring this neighbouring Grade 8 item into franzoesisch-gymnasium-9 on 2026-12-06."
 		},
 		{
 			"de_by_cell": "de-by:gymnasium-8-franzoesisch-imparfait-passe-compose-objektpronomen",

@@ -44,5 +44,11 @@ Alle **89** in `politik-gymnasium-11/src/curriculum/outline.json` und `politik-g
 ## 5. Altbestandsabgleich (`replaces-de-by.json`)
 
 - **Geprüftes Repository:** `zam-os/zam`, Commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df` (`tests/fixtures/curriculum/`, `src/kernel/library/bundled-cells.ts`).
-- **Befund:** In `zam-os/zam` existiert **keine** `de-by`-Zelle für Politik und Gesellschaft bzw. Sozialkunde am Gymnasium (weder für Jahrgangsstufe 8, 9, 10 noch 11). Bestehende Grade-11-Zellen anderer Fächer (z. B. Geschichte 11, Geographie 11 oder Wirtschaft und Recht 11) bleiben unberührt.
+- **Befund:** In `zam-os/zam` existiert **keine** `de-by`-Zelle für Politik und Gesellschaft bzw. Sozialkunde am Gymnasium (weder für Jahrgangsstufe 8, 9, 10 noch 11).
+- **Thematisch angrenzende `de-by`-Zellen anderer Fächer (bewusst ausgeschlossen, um Doppel-Mappings zwischen Fächern auszuschließen):**
+  - `de-by:gymnasium-9-geographie-disparitaeten-hdi-demographie-megastaedte` (fachfremde Geographie-Zelle mit Berührungspunkt zu LB 1 Demografie),
+  - `de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten` (fachfremde Geographie-Zelle mit Berührungspunkt zu LB 5 Globalisierung),
+  - `de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente` und `de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen` (fachfremde Geographie-Zellen mit Berührungspunkt zu LB 5 Klimafolgen),
+  - sowie bestehende Grade-11-Zellen in Geschichte (`de-by:gymnasium-11-geschichte-reichsgruendung-bismarck-imperialismus-erster-weltkrieg`) und Wirtschaft/Recht (`de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik`).
+  - Alle genannten `de-by`-Zellen gehören fachlich zu Geographie, Geschichte bzw. Wirtschaft und Recht und bleiben unberührt; eine ausdrückliche Bestätigung dieser Abgrenzung nach § 6 steht als Frage im Pull Request.
 - **Ergebnis:** [`politik-gymnasium-11/replaces-de-by.json`](../politik-gymnasium-11/replaces-de-by.json) trägt `"status": "proposal-only"`, `"approved": null`, `"sources": []`, `"rows": []`; `cell.json` deklariert weder `replaces` noch `retired_items`.

@@ -1,0 +1,731 @@
+[
+  {
+    "id": "ex-messreihen",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Messreihen auswerten und Gesetzmäßigkeiten finden",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Aus einzelnen Messwerten wird erst durch die Auswertung eine Gesetzmäßigkeit.",
+    "paragraphs": [
+      "Ein einzelner Messwert ist ein Zufallsergebnis: Wer denselben Versuch wiederholt, misst leicht andere Werte. Deshalb wertet man eine ganze Messreihe aus. Man trägt die Messwerte in ein Diagramm ein und zeichnet die Gerade, die den Punkten am besten entspricht, die Ausgleichsgerade. Sie beschreibt den Zusammenhang, ohne jeden Messwert für genau zu halten. An ihr liest man zwei Größen ab: die Steigung, also Δy / Δx, und den Abschnitt auf der senkrechten Achse. Der Abschnitt ist null, wenn die beiden Größen direkt proportional sind; dann ist die Steigung zugleich die Proportionalitätskonstante.",
+      "Nicht jede Auftragung liefert eine Gerade. Bei einer gleichmäßig beschleunigten Bewegung aus der Ruhe gilt s = ½ · a · t²: Der Weg wächst quadratisch mit der Zeit, die Auftragung des Weges über der Zeit ergibt eine Parabel. Trägt man dagegen den Weg über dem Quadrat der Zeit auf, sind die Quotienten s / t² überall gleich, die Messpunkte liegen auf einer Geraden durch den Ursprung, und ihre Steigung k ist die halbe Beschleunigung. Die veränderte Achse macht aus einer gekrümmten Beziehung eine Gerade: Das ist die Transformation der Koordinatenachsen. Das gleiche Spiel gelingt bei der Geschwindigkeit über der Zeit, dort ist die Steigung die Beschleunigung selbst.",
+      "Beispiel: Ein Körper startet aus der Ruhe und wird gleichmäßig beschleunigt. Gemessen wurden die Wege s = 0,15 m nach 0,50 s, s = 0,60 m nach 1,00 s und s = 1,36 m nach 1,50 s. Die Quadrate der Zeiten sind 0,25 s², 1,00 s² und 2,25 s². Trägt man den Weg über t² auf, ergibt sich die Steigung k = 0,15 m / 0,25 s² = 0,60 m/s², ebenso 0,60 m / 1,00 s² = 0,60 m/s² und 1,36 m / 2,25 s² ≈ 0,60 m/s². Die Ausgleichsgerade geht also durch den Ursprung, und aus s = ½ · a · t² folgt a = 2 · k = 1,20 m/s².",
+      "Bei der Auswertung gibst du die Messwerte mit Einheit an, nennst die Unsicherheit und schreibst die physikalische Bedeutung der Steigung dazu. Eine Angabe wie 0,60 ohne Einheit und ohne Deutung ist keine Auswertung. Wichtig ist auch der Vergleich: Stimmt die Steigung der Ausgleichsgeraden mit dem erwarteten Wert der Theorie überein, ist die Messung gelungen; weicht sie deutlich ab, suchst du die Fehlerquelle."
+    ],
+    "takeaway": "Steigung und Abschnitt der Ausgleichsgeraden sind die Kenngrößen der Messreihe; nur eine Gerade durch den Ursprung zeigt eine direkte Proportionalität.",
+    "formulas": [
+      "Steigung der Ausgleichsgeraden: k = Δy / Δx",
+      "Abschnitt auf der senkrechten Achse: b = y − k · x",
+      "Direkte Proportionalität: y = k · x, also b = 0",
+      "Konstant beschleunigte Bewegung aus der Ruhe: s = ½ · a · t²",
+      "Beschleunigung aus der Steigung über t²: a = 2 · k"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "wiki-ausgleichsgerade",
+      "up-significant"
+    ],
+    "quiz": {
+      "question": "Eine Ausgleichsgerade durch Messwerte schneidet die senkrechte Achse nicht im Ursprung. Was bedeutet das?",
+      "answer": "Zwischen den beiden Größen besteht keine direkte Proportionalität; die Steigung beschreibt nur die Änderung.",
+      "wrong": [
+        "Die Messung war fehlerhaft, denn eine Ausgleichsgerade muss immer durch den Ursprung gehen.",
+        "Es gibt eine direkte Proportionalität, der Abschnitt ist nur ein Rundungsfehler."
+      ],
+      "explanation": "Nur bei einer direkten Proportionalität geht die Ausgleichsgerade durch den Ursprung. Ein Abschnitt ungleich null bedeutet, dass die abhängige Größe einen Startwert besitzt, zum Beispiel eine Anfangsgeschwindigkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was gehört in die Auswertung?",
+      "instruction": "Ordne jeden Schritt der Auswertung zu, ob er zur Messreihe, zur Ausgleichsgeraden oder zur Deutung gehört.",
+      "categories": [
+        "gehört zur Messreihe",
+        "gehört zur Ausgleichsgeraden",
+        "gehört zur Deutung"
+      ],
+      "entries": [
+        {
+          "text": "Messwerte mit Einheit in einer Tabelle",
+          "target": 0,
+          "feedback": "Die Rohdaten stehen am Anfang der Auswertung; ohne sie ist die Gerade nicht nachvollziehbar."
+        },
+        {
+          "text": "Streuung der Messwerte um die Gerade",
+          "target": 0,
+          "feedback": "Die Streuung gehört zu den Messwerten und zeigt, wie genau die Messreihe überhaupt ist."
+        },
+        {
+          "text": "Steigung k und Abschnitt b ablesen",
+          "target": 1,
+          "feedback": "Steigung und Abschnitt sind genau die beiden Größen, die man an der Geraden abliest."
+        },
+        {
+          "text": "Gerade durch den Ursprung für direkte Proportionalität",
+          "target": 1,
+          "feedback": "Ob die Gerade den Ursprung trifft, liest man an der Geraden selbst ab."
+        },
+        {
+          "text": "Physikalische Bedeutung der Steigung benennen",
+          "target": 2,
+          "feedback": "Erst die Deutung macht die Auswertung vollständig, denn die Steigung ist eine physikalische Größe."
+        }
+      ],
+      "conclusion": "Erst Messwerte, dann Gerade, dann Deutung: In dieser Reihenfolge ist eine Auswertung überprüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Körper startet aus der Ruhe und wird gleichmäßig beschleunigt. Gemessen wurden die Wege s = 0,15 m nach 0,50 s, s = 0,60 m nach 1,00 s und s = 1,36 m nach 1,50 s. Bestimme die Proportionalitätskonstante aus der Auftragung des Weges über dem Quadrat der Zeit und daraus die Beschleunigung.",
+        "hints": [
+          "Die Achsenwerte sind die Quadrate der Zeiten: 0,25 s², 1,00 s² und 2,25 s².",
+          "Bei einer Geraden durch den Ursprung gilt k = Δs / Δ(t²); die Beschleunigung ist a = 2 · k."
+        ],
+        "model": "t² = 0,25 s², 1,00 s² und 2,25 s². Die Quotienten s / t² sind 0,60 m/s², 0,60 m/s² und rund 0,60 m/s²; die Ausgleichsgerade hat also die Steigung k = 0,60 m/s² und geht durch den Ursprung. Aus s = ½ · a · t² folgt a = 2 · k = 1,20 m/s².",
+        "criteria": [
+          "t² als Achsenwert verwendet",
+          "k = 0,60 m/s² als Steigung angegeben",
+          "a = 1,20 m/s² mit Begründung a = 2 · k"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Fahrzeug rollt aus dem Stand gleichmäßig beschleunigt an: Nach 3,0 s ist es 10,8 m weit, nach 5,0 s sind es 30,0 m. Zeichne die Messwerte im Diagramm Weg über t² auf, bestimme die Steigung der Ausgleichsgeraden und berechne die Beschleunigung. Begründe, warum gerade diese Auftragung die richtige ist.",
+        "hints": [
+          "Die Achsenwerte sind t² = 9,0 s² und 25,0 s².",
+          "Bei gleichmäßiger Beschleunigung aus der Ruhe wächst der Weg quadratisch mit der Zeit, deshalb ist der Quotient s / t² konstant."
+        ],
+        "model": "t² = 9,0 s² und 25,0 s². Die Steigung ist k = 10,8 m / 9,0 s² = 1,20 m/s² und ebenso 30,0 m / 25,0 s² = 1,20 m/s²; beide Messpunkte liegen auf derselben Geraden durch den Ursprung. Aus s = ½ · a · t² folgt a = 2 · 1,20 m/s² = 2,40 m/s². Die Auftragung über t² ist richtig, weil der Weg bei gleichmäßiger Beschleunigung aus der Ruhe quadratisch mit der Zeit wächst.",
+        "criteria": [
+          "t² = 9,0 s² und 25,0 s² als Achsenwerte",
+          "k = 1,20 m/s² als Steigung",
+          "a = 2,40 m/s² aus s = ½ · a · t² begründet"
+        ]
+      }
+    },
+    "model": "ausgleich",
+    "calculation": "ausgleich"
+  },
+  {
+    "id": "ex-versuche",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Experimente durchführen und mit Messgeräten auswerten",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Ein Messgerät liefert nicht die Wahrheit, sondern einen Wert mit einer Genauigkeit.",
+    "paragraphs": [
+      "Ein vorgegebenes Experiment durchzuführen heißt: Aufbau überlegen, Größen festlegen, messen, auswerten. Je nachdem, was untersucht werden soll, arbeitet man in einem geschlossenen, einem halboffenen oder einem offenen Versuch. Geschlossen heißt, dass eine Größe festgehalten wird, während eine andere variiert wird; halboffen, wenn ein Teil der Größen feststeht; offen, wenn mehrere Größen gleichzeitig verändert werden. Für eine klare Aussage ist der geschlossene Versuch am besten: Wenn nur eine Größe verändert wird, kann die Wirkung genau dieser Größe zugeschrieben werden.",
+      "Die Messwerte selbst liefern analoge oder digitale Messgeräte. Ein analoges Gerät, etwa ein Kraftmesser, trägt eine Skala mit Teilstrichen. Sein Messbereich sagt, welche Werte das Gerät überhaupt anzeigen kann; die Teilung ist der Abstand zweier benachbarter Teilstriche. Abgelesen wird mittig zwischen zwei Teilstrichen, die Ableseunsicherheit ist die halbe Teilung: Liegt der Zeiger bei 6,4 N auf einer Skala mit 1 N Teilung, ist der Ablesewert 6,5 N mit einer Unsicherheit von plus oder minus 0,5 N. Ein digitales Gerät wie ein Multimeter zeigt den Zahlenwert mit einer festen letzten Stelle; dort ist die Unsicherheit die Hälfte dieser letzten Stelle.",
+      "Beispiel: Ein Kraftmesser reicht von 0 N bis 10 N und hat eine Teilung von 1 N. Der Zeiger steht zwischen 7 N und 8 N, ungefähr in der Mitte. Abgelesen wird 7,5 N, die Ableseunsicherheit beträgt die halbe Teilung, also plus oder minus 0,5 N. Die relative Unsicherheit ist damit 0,5 N / 7,5 N ≈ 0,067, also rund 6,7 %. Ein Multimeter misst denselben Vorgang digital und zeigt 7,48 N; dort ist die Unsicherheit die Hälfte der letzten Stelle, also plus oder minus 0,005 N, und die relative Unsicherheit liegt bei rund 0,07 %.",
+      "Für die Auswertung eines Experiments heißt das: Es genügt nicht, einen Messwert aufzuschreiben, man muss immer angeben, wie genau er ist. Sonst wirkt das Ergebnis genauer, als die Messung es hergibt. Und noch etwas: Ein Gerät, das nur bis 10 N messen kann, liefert für 12 N keine brauchbare Anzeige; der Messwert liegt dann außerhalb des Messbereichs und muss durch ein geeigneteres Gerät oder einen anderen Messbereich ersetzt werden."
+    ],
+    "takeaway": "Beim analogen Gerät beträgt die Ableseunsicherheit die halbe Teilung, beim digitalen die Hälfte der letzten Stelle; ohne diese Angabe ist ein Messwert nicht vollständig.",
+    "formulas": [
+      "Ablesewert am analogen Gerät: mittig zwischen zwei Teilstrichen",
+      "Ableseunsicherheit analog: ± halbe Teilung",
+      "Unsicherheit digital: ± halber letzter Stellenwert",
+      "Relative Unsicherheit: Δx / x",
+      "Messbereich: Bereich der Werte, die das Gerät anzeigen kann"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-accuracy",
+      "cp-units"
+    ],
+    "quiz": {
+      "question": "Ein analoger Kraftmesser reicht von 0 N bis 10 N und hat eine Teilung von 1 N. Der Zeiger steht zwischen 6 N und 7 N. Welchen Wert gibst du an und wie groß ist die Ableseunsicherheit?",
+      "answer": "6,5 N mit einer Ableseunsicherheit von plus oder minus 0,5 N.",
+      "wrong": [
+        "6 N mit plus oder minus 1 N, man rundet auf den unteren Teilstrich.",
+        "7 N ohne Unsicherheit, denn der Zeiger steht näher am Teilstrich 7 N."
+      ],
+      "explanation": "Man liest in der Mitte zwischen den benachbarten Teilstrichen ab und gibt die halbe Teilung als Unsicherheit an. Genau diese Genauigkeit kann das Gerät überhaupt hergeben, alles Genauere wäre geraten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Analoges Gerät, digitales Gerät oder Angabe",
+      "instruction": "Ordne die genannten Dinge und Angaben einem analogen Messgerät, einem digitalen Messgerät oder einer Angabe zum Messgerät zu.",
+      "categories": [
+        "analoges Messgerät",
+        "digitales Messgerät",
+        "Angabe zum Messgerät"
+      ],
+      "entries": [
+        {
+          "text": "Kraftmesser mit Zeiger und Skala",
+          "target": 0,
+          "feedback": "Zeiger und Skala sind das Kennzeichen eines analogen Geräts, man liest die Stellung des Zeigers ab."
+        },
+        {
+          "text": "Multimeter mit Digitalanzeige",
+          "target": 1,
+          "feedback": "Die Ziffernanzeige zeigt den Zahlenwert direkt an, das ist ein digitales Gerät."
+        },
+        {
+          "text": "Oszilloskop, das die Spannung als Kurve aufzeichnet",
+          "target": 1,
+          "feedback": "Das Oszilloskop zeichnet die Messwerte digital auf und gibt sie als Kurve wieder."
+        },
+        {
+          "text": "Teilung von 0,1 N auf der Skala",
+          "target": 2,
+          "feedback": "Die Teilung ist eine Angabe am Gerät und bestimmt die Genauigkeit des analogen Ablesewerts."
+        },
+        {
+          "text": "Letzter Stellenwert der Anzeige: 0,01 A",
+          "target": 2,
+          "feedback": "Der letzte Stellenwert ist eine Angabe am Gerät; bei ihm endet die Genauigkeit der digitalen Anzeige."
+        }
+      ],
+      "conclusion": "Gerät und Anzeige gehören getrennt betrachtet: Das Gerät liefert den Messwert, die Angabe am Gerät liefert seine Genauigkeit."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Kraftmesser mit dem Messbereich von 0 N bis 20 N trägt eine Skala mit einer Teilung von 2 N. Der Zeiger steht mittig zwischen den Teilstrichen bei 12 N und 14 N. Gib den Ablesewert mit seiner Ableseunsicherheit an und berechne die relative Unsicherheit in Prozent.",
+        "hints": [
+          "Der Ablesewert liegt in der Mitte zwischen den beiden benachbarten Teilstrichen.",
+          "Die Ableseunsicherheit ist die halbe Teilung, die relative Unsicherheit ist Δx / x."
+        ],
+        "model": "Der Zeiger steht mittig zwischen 12 N und 14 N, der Ablesewert ist also 13 N. Die Ableseunsicherheit beträgt die halbe Teilung, also plus oder minus 1 N. Die relative Unsicherheit ist 1 N / 13 N ≈ 0,077, also rund 7,7 %. Angegeben wird der Messwert damit als 13 N plus oder minus 1 N.",
+        "criteria": [
+          "Ablesewert 13 N angegeben",
+          "Ableseunsicherheit plus oder minus 1 N",
+          "relative Unsicherheit rund 7,7 %"
+        ]
+      },
+      "2": {
+        "prompt": "Ein Multimeter zeigt 4,27 A, die Anzeige hat den letzten Stellenwert 0,01 A. Ein analoger Strommesser mit einer Teilung von 0,5 A wird parallel angeschlossen und zeigt 4,3 A. Berechne für beide Geräte die relative Unsicherheit und entscheide, welches Gerät für diese Messung geeigneter ist.",
+        "hints": [
+          "Beim digitalen Gerät ist die halbe letzte Stelle unsicher, beim analogen die halbe Teilung.",
+          "Die relative Unsicherheit ist die Unsicherheit geteilt durch den Messwert."
+        ],
+        "model": "Digital: Der letzte Stellenwert 0,01 A ergibt die Unsicherheit plus oder minus 0,005 A, die relative Unsicherheit ist 0,005 A / 4,27 A ≈ 0,0012, also 0,12 %. Analog: Die Teilung 0,5 A ergibt die Unsicherheit plus oder minus 0,25 A, die relative Unsicherheit ist 0,25 A / 4,3 A ≈ 0,058, also 5,8 %. Das digitale Gerät ist rund fünfzigmal genauer und damit für diese Messung geeigneter; das analoge Gerät liefert nur den groben Wert 4,3 A.",
+        "criteria": [
+          "Unsicherheit digital plus oder minus 0,005 A und analog plus oder minus 0,25 A",
+          "relative Unsicherheiten 0,12 % und 5,8 %",
+          "das digitale Gerät als genauer benannt und begründet"
+        ]
+      }
+    },
+    "model": "messgeraet",
+    "calculation": "messgeraet"
+  },
+  {
+    "id": "ex-aufbau",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Versuchsaufbauten entwickeln und bewerten",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Ein guter Aufbau entscheidet, ob aus einer Messung eine Aussage wird.",
+    "paragraphs": [
+      "Einen eigenen Versuchsaufbau zu entwickeln heißt, drei Fragen zu beantworten: Welche Größe soll untersucht werden, welche Größe wird gemessen, und welche Größen bleiben fest? Erst wenn das geklärt ist, wählt man die Geräte. Ein Aufbau ist dann gelungen, wenn die Versuchsbedingungen gut sind, die Messergebnisse genau genug sind und die Messung eine Verallgemeinerung trägt: Aus zwei Messpunkten darf man keine Gesetzmäßigkeit ableiten, aus einer Reihe über einen großen Bereich dagegen schon. Bei der Planung hilft die Frage, welche Größe variiert wird: Variiert man mehrere gleichzeitig, lässt sich die Wirkung später nicht mehr trennen.",
+      "Jede Messung hat Fehler, und man unterscheidet zwei Arten. Der systematische Fehler wirkt immer in dieselbe Richtung: Ein nicht null eingestelltes Messgerät, ein ungeeigneter Nullpunkt oder eine falsch abgelesene Skala verschieben das Ergebnis. Wiederholen verkleinert ihn nicht. Der zufällige Fehler streut von Messung zu Messung um den wahren Wert; er wird durch Wiederholen und Mitteln kleiner. Beide sortiert man zuerst qualitativ: Woher kann der Fehler kommen, und ist er durch den Aufbau zu beeinflussen? Ein Beispiel: Wer die Zeit mit der Hand stoppt, misst immer etwas zu lang, weil das Auge auf das Ereignis reagiert.",
+      "Beispiel: Aus einer gemessenen Länge a = 4,00 m mit der Unsicherheit Δa = 0,10 m und einer gemessenen Zeit b = 3,00 s mit der Unsicherheit Δb = 0,30 s soll das Produkt x = a · b gebildet werden. Der ungünstigste Fall liegt vor, wenn beide Unsicherheiten in dieselbe Richtung wirken: Δx_max = |b| · Δa + |a| · Δb = 3,00 s · 0,10 m + 4,00 m · 0,30 s = 0,30 m·s + 1,20 m·s = 1,50 m·s. Das Ergebnis lautet also x = 12,00 m·s plus oder minus 1,50 m·s, die relative Abweichung beträgt 12,5 %. Für den Quotienten gilt derselbe Gedanke anders: Δx_max = |x| · (Δa / a + Δb / b).",
+      "Diese Abschätzung ist bewusst grob und kommt ohne intensive Rechnung aus. Sie beantwortet die Frage, ob der geplante Versuch die geforderte Genauigkeit überhaupt hergeben kann: Wer die Zeit nur auf 0,3 s genau bestimmen kann, misst auch die Geschwindigkeit nur auf etwa 12 % genau. Ein Aufbau, der diesen Unsicherheitsbereich zu groß macht, wird schlechter aufgebaut, nicht besser gerechnet."
+    ],
+    "takeaway": "Für Produkte und Quotienten gilt Δx_max = |x| · (Δa / a + Δb / b); die Abschätzung zeigt, ob der Aufbau die geforderte Genauigkeit hergibt.",
+    "formulas": [
+      "Produkt: Δx_max = |b| · Δa + |a| · Δb",
+      "Quotient: Δx_max = |x| · (Δa / a + Δb / b)",
+      "Relative Unsicherheit: Δx / x",
+      "Messwert mit Unsicherheit: x = 12,0 m·s ± 1,5 m·s",
+      "Systematischer Fehler wirkt in eine Richtung, zufälliger Fehler streut"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-accuracy",
+      "up-estimates"
+    ],
+    "quiz": {
+      "question": "Du misst eine Länge und eine Zeit und bildest daraus die Geschwindigkeit v = s / t. Welche Aussage zur maximalen Abweichung ist richtig?",
+      "answer": "Die relative Abweichung von v ist höchstens so groß wie die Summe der beiden relativen Unsicherheiten.",
+      "wrong": [
+        "Die relative Abweichung von v ist höchstens so groß wie die größere der beiden relativen Unsicherheiten.",
+        "Die maximale Abweichung ist das Produkt aus den beiden absoluten Unsicherheiten."
+      ],
+      "explanation": "Für den Quotienten gilt Δv / v = Δs / s + Δt / t: Im ungünstigsten Fall wirken beide Unsicherheiten in dieselbe Richtung, dann addieren sie sich. Das Produkt aus absoluten Unsicherheiten hätte keine Einheit und ist damit keine Unsicherheit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Woran hängt die Qualität eines Versuchs?",
+      "instruction": "Ordne die Maßnahme der Qualität der Versuchsbedingungen, der Genauigkeit der Messung oder der Tauglichkeit für die Verallgemeinerung zu.",
+      "categories": [
+        "Qualität der Versuchsbedingungen",
+        "Genauigkeit der Messung",
+        "Tauglichkeit für die Verallgemeinerung"
+      ],
+      "entries": [
+        {
+          "text": "Nur eine Größe wird variiert, alle anderen bleiben fest",
+          "target": 0,
+          "feedback": "Das ist die Bedingung dafür, dass die Wirkung überhaupt einer Größe zugeordnet werden kann."
+        },
+        {
+          "text": "Vor jeder Messung wird der Nullpunkt des Messgeräts geprüft",
+          "target": 0,
+          "feedback": "Ein verschobener Nullpunkt ist ein systematischer Fehler; die Prüfung gehört zu den Versuchsbedingungen."
+        },
+        {
+          "text": "Jeder Messwert wird dreimal wiederholt und gemittelt",
+          "target": 1,
+          "feedback": "Wiederholen und Mitteln verkleinert den zufälligen Fehler, nicht den systematischen."
+        },
+        {
+          "text": "Die Messung wird mit demselben Aufbau an einem zweiten Tag wiederholt",
+          "target": 1,
+          "feedback": "Eine Wiederholung an einem anderen Tag prüft, ob die Genauigkeit stabil bleibt."
+        },
+        {
+          "text": "Der Versuch wird mit einem anderen Körper und größerem Bereich wiederholt",
+          "target": 2,
+          "feedback": "Erst wenn die Aussage auch für andere Körper und andere Werte gilt, darf man sie verallgemeinern."
+        }
+      ],
+      "conclusion": "Gute Bedingungen, genaue Messung und ein weiter Messbereich: Erst diese drei zusammen erlauben eine tragfähige Aussage."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Aus zwei gemessenen Größen a = 6,00 m mit der Unsicherheit Δa = 0,15 m und b = 2,50 s mit der Unsicherheit Δb = 0,10 s wird das Produkt x = a · b gebildet. Schätze die maximale Abweichung ab, gib den Messwert mit Unsicherheit an und nenne die relative Abweichung.",
+        "hints": [
+          "Beim Produkt gilt Δx_max = |b| · Δa + |a| · Δb.",
+          "Runde erst am Ende auf eine sinnvolle Stelle und teile die Unsicherheit durch den Messwert."
+        ],
+        "model": "x = 6,00 m · 2,50 s = 15,00 m·s. Δx_max = 2,50 s · 0,15 m + 6,00 m · 0,10 s = 0,375 m·s + 0,60 m·s = 0,975 m·s, gerundet 0,98 m·s. Angegeben wird x = 15,0 m·s plus oder minus 0,98 m·s; die relative Abweichung beträgt 0,98 / 15,00 ≈ 0,065, also 6,5 %.",
+        "criteria": [
+          "Δx_max = 0,975 m·s (gerundet 0,98 m·s) berechnet",
+          "Messwert mit Unsicherheit angegeben",
+          "relative Abweichung 6,5 % genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Bei einer Zeitmessung mit der Stoppuhr erhältst du nach fünf Läufen die Zeiten 4,9 s, 5,1 s, 4,8 s, 5,2 s und 5,0 s. Schätze die mittlere Messunsicherheit ab und gib die mittlere Zeit mit Unsicherheit an. Welche Fehlerquelle überwiegt beim Stoppen mit der Hand, und wie wirkt sie sich auf das Ergebnis aus?",
+        "hints": [
+          "Bilde den Mittelwert der fünf Zeiten und bestimme die Streuung als halbe Spanne.",
+          "Das Reaktionsverzögerung wirkt immer in dieselbe Richtung, es lässt sich also nicht durch Mitteln herausrechnen."
+        ],
+        "model": "Der Mittelwert ist (4,9 s + 5,1 s + 4,8 s + 5,2 s + 5,0 s) geteilt durch 5, also 5,00 s. Die Werte streuen von 4,8 s bis 5,2 s, damit beträgt die Unsicherheit rund 0,2 s und die Angabe lautet 5,0 s plus oder minus 0,2 s, das sind 4 %. Das Reaktionsverzögerung beim Starten und Stoppen ist die wichtigste Fehlerquelle. Es wirkt in dieselbe Richtung und verschiebt das Ergebnis deshalb zu langen Zeiten; Wiederholen verkleinert nur die Streuung, nicht diese Verschiebung.",
+        "criteria": [
+          "Mittelwert 5,0 s und Streuung plus oder minus 0,2 s",
+          "Angabe 5,0 s plus oder minus 0,2 s mit 4 % relativer Unsicherheit",
+          "Reaktionsverzögerung als systematischer Fehler eingeordnet"
+        ]
+      }
+    },
+    "model": "unsicherheit",
+    "calculation": "unsicherheit"
+  },
+  {
+    "id": "ex-digital",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Messwerte digital erfassen und Kurven anpassen",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Die Software rechnet die Kurve, die Theorie entscheidet, welche.",
+    "paragraphs": [
+      "Ein computergestütztes Messwerterfassungssystem besteht aus drei Teilen: einem Sensor, der die physikalische Größe erfasst, einer Schnittstelle, die das Signal digitalisiert, und der Software, die die Werte anzeigt, speichert und auswertet. Zwei Angaben beschreiben die Messung: die Messrate, also die Zahl der Messwerte je Sekunde, und die Messdauer. Beide bestimmen, wie viele Punkte entstehen und wie fein der Verlauf aufgelöst wird. Eine hohe Messrate liefert viele Punkte, aber keinen besseren Messwert, denn die Genauigkeit eines einzelnen Punktes bleibt durch den Sensor begrenzt.",
+      "Die Software stellt die Messwerte grafisch dar und passt Kurven an, zum Beispiel eine Gerade, eine Parabel oder eine kubische Funktion. Sie liefert die Koeffizienten dieser Funktion und ein Maß für die Güte der Anpassung, das Bestimmtheitsmaß. Der entscheidende Punkt: Nicht das Programm wählt die passende Kurve aus, sondern die physikalische Theorie. Für einen Körper, der aus der Ruhe gleichmäßig beschleunigt wird, gilt s = ½ · a · t², der Weg wächst also quadratisch mit der Zeit. Eine Gerade passt dann schlecht, eine Parabel gut. Der Koeffizient vor t² ist in diesem Fall die halbe Beschleunigung, und die Beschleunigung ist das Doppelte dieses Koeffizienten.",
+      "Beispiel: Ein Messwerterfassungssystem zeichnet einen Körper auf, der aus der Ruhe gleichmäßig beschleunigt wird. Die angepasste Parabel lautet s(t) = 0,50 m/s² · t². Der Koeffizient von t² ist 0,50 m/s², also die halbe Beschleunigung: a = 2 · 0,50 m/s² = 1,00 m/s². Zum Vergleich: Nach 3,0 s ist der Weg s = 0,50 m/s² · (3,0 s)² = 4,50 m. Würde man stattdessen eine Gerade anpassen, wäre deren Bestimmtheitsmaß deutlich kleiner, weil die Messpunkte auf einer Parabel liegen.",
+      "Für die Dokumentation bedeutet das: Du gibst die angepasste Gleichung mit Einheiten an, nennst die Koeffizienten mit ihrer physikalischen Bedeutung, gibst das Bestimmtheitsmaß an und erklärst, warum gerade diese Kurve zur Theorie passt. Ohne diese Deutung ist die Auswertung nur eine Rechnung."
+    ],
+    "takeaway": "Die angepasste Kurve muss zur physikalischen Theorie passen: Für s = ½ · a · t² ist der Koeffizient von t² gleich ½a, und das Bestimmtheitsmaß allein entscheidet die Auswahl nicht.",
+    "formulas": [
+      "Regressionsgerade: y = a0 + a1 · t",
+      "Regressionsparabel: y = a0 + a1 · t + a2 · t²",
+      "Beschleunigung aus dem Koeffizienten: a = 2 · a2",
+      "Bestimmtheitsmaß R²: Anteil der durch die Kurve erklärten Streuung",
+      "Zahl der Messpunkte: Messrate · Messdauer"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "wiki-regression",
+      "tracker"
+    ],
+    "quiz": {
+      "question": "Ein Programm passt eine Regressionskurve an die Messreihe eines Körpers an, der aus der Ruhe frei fällt. Welche Kurve passt zur physikalischen Theorie?",
+      "answer": "Eine Parabel s(t) = a2 · t², denn der Weg wächst quadratisch mit der Zeit.",
+      "wrong": [
+        "Eine Gerade, weil der Weg mit der Zeit gleichmäßig zunimmt.",
+        "Eine kubische Kurve, weil der Körper immer schneller fällt."
+      ],
+      "explanation": "Bei gleichmäßiger Beschleunigung aus der Ruhe gilt s = ½ · a · t². Trägt man den Weg über der Zeit auf, entsteht eine Parabel; der Koeffizient von t² ist die halbe Beschleunigung und damit a = 2 · a2."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was gehört in welchen Teil der Auswertung?",
+      "instruction": "Ordne jede Angabe der Vorbereitung und Messung, der Auswertung der Messreihe oder der Deutung im Rahmen der Theorie zu.",
+      "categories": [
+        "Vorbereitung und Messung",
+        "Auswertung der Messreihe",
+        "Deutung im Rahmen der Theorie"
+      ],
+      "entries": [
+        {
+          "text": "Sensor, Schnittstelle und Messrate des Messsystems",
+          "target": 0,
+          "feedback": "Gerät und Messrate beschreiben, wie und wie fein gemessen wurde; sie stehen am Anfang."
+        },
+        {
+          "text": "Tabelle der Messwerte mit Einheiten",
+          "target": 0,
+          "feedback": "Die Rohwerte mit Einheit gehören zur Messung und machen die Auswertung nachvollziehbar."
+        },
+        {
+          "text": "Eingepasste Kurve mit ihren Koeffizienten",
+          "target": 1,
+          "feedback": "Die angepasste Funktion und ihre Koeffizienten sind das Ergebnis der Auswertung."
+        },
+        {
+          "text": "Bestimmtheitsmaß der Anpassung",
+          "target": 1,
+          "feedback": "Das Bestimmtheitsmaß gehört zur Auswertung, weil es die Güte der Anpassung beziffert."
+        },
+        {
+          "text": "Physikalische Bedeutung des Koeffizienten von t²",
+          "target": 2,
+          "feedback": "Erst die Deutung verbindet die Rechnung mit der Theorie und macht die Aussage prüfbar."
+        }
+      ],
+      "conclusion": "Erst die Messung, dann die Anpassung, dann die Deutung: Die Rechnung ist nur der mittlere Teil der Auswertung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Messwerterfassungssystem zeichnet einen Körper auf, der aus der Ruhe gleichmäßig beschleunigt wird. Die eingepasste Kurve lautet s(t) = 0,12 m + 0,75 m/s² · t². Berechne die Beschleunigung und den Weg nach 3,0 s.",
+        "hints": [
+          "Der Koeffizient vor t² ist die halbe Beschleunigung.",
+          "Setze t = 3,0 s in die angepasste Gleichung ein."
+        ],
+        "model": "Der Koeffizient vor t² beträgt 0,75 m/s² und ist die halbe Beschleunigung, also a = 2 · 0,75 m/s² = 1,50 m/s². Nach 3,0 s gilt s = 0,12 m + 0,75 m/s² · (3,0 s)² = 0,12 m + 6,75 m = 6,87 m.",
+        "criteria": [
+          "a = 1,50 m/s²",
+          "s nach 3,0 s gleich 6,87 m",
+          "Zusammenhang zwischen Koeffizient und Beschleunigung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Eine Messreihe mit 200 Messpunkten in 10 s ergibt nach der Anpassung eine Gerade für die Geschwindigkeit: v(t) = 2,5 m/s + 0,80 m/s² · t. Bestimme die Beschleunigung und die Strecke, die in den ersten 5,0 s zurückgelegt wird.",
+        "hints": [
+          "Im Diagramm der Geschwindigkeit über der Zeit ist die Steigung die Beschleunigung.",
+          "Der Weg ist die Fläche unter der Geraden: ein Rechteck und ein Dreieck."
+        ],
+        "model": "Die Steigung der Geraden ist die Beschleunigung, also a = 0,80 m/s². Der Weg ist der Flächeninhalt unter der v-t-Geraden: s = 2,5 m/s · 5,0 s + ½ · 0,80 m/s² · (5,0 s)² = 12,5 m + 10,0 m = 22,5 m.",
+        "criteria": [
+          "a = 0,80 m/s²",
+          "Flächenansatz aus Rechteck und Dreieck",
+          "s = 22,5 m"
+        ]
+      }
+    },
+    "model": "regression",
+    "calculation": "regression"
+  },
+  {
+    "id": "ex-protokoll",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Versuche als Protokoll dokumentieren",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Ein Protokoll ist die nachprüfbare Spur eines Versuchs.",
+    "paragraphs": [
+      "Ein Versuchsprotokoll hält einen Versuch so fest, dass andere ihn nachvollziehen können. Es besteht aus festen Teilen: Ziel des Versuchs, Aufbau mit den verwendeten Geräten, Durchführung mit den Bedingungen, die Messwerttabelle, die Auswertung und die Schlussfolgerung. In der fachsprachlichen Fassung steht nicht, das Ding wurde schneller, sondern die Geschwindigkeit nahm gleichmäßig zu. Die formalen Regeln sind einfach und werden streng geprüft: Zahlenwert mit Einheit, Dezimalkomma, keine Zahl ohne Einheit, bei mehreren Messwerten eine Tabelle mit Spaltenüberschrift.",
+      "Die Messwerttabelle ist das Herzstück, weil alle späteren Angaben aus ihr folgen. Sie enthält die Messwerte mit Einheit, die Messbedingungen und, wenn abgeschätzt, die Unsicherheit. Aus mehreren Werten bildet man den Mittelwert, die Streuung daneben zeigt, wie genau die Messung war. Eine Messwerttabelle ohne Einheit in der Spaltenüberschrift ist unvollständig, weil nicht erkennbar ist, was gemessen wurde. Angaben, die man nicht gemessen hat, sondern angenommen oder aus der Literatur übernommen hat, kennzeichnet man als solche.",
+      "Beispiel: Beim Fallen eines Balls wird die Zeit fünfmal gestoppt: 0,42 s, 0,44 s, 0,43 s, 0,45 s und 0,41 s. Der Mittelwert ist (0,42 s + 0,44 s + 0,43 s + 0,45 s + 0,41 s) geteilt durch 5, also 0,43 s; die Streuung von 0,41 s bis 0,45 s ergibt eine Unsicherheit von 0,02 s. In der Auswertung steht deshalb: Die gemessene Fallzeit beträgt 0,43 s plus oder minus 0,02 s. Die Schlussfolgerung nennt zusätzlich die Fehlerquelle: Die Streuung von 0,04 s zwischen den Einzelwerten zeigt, dass das Stoppen mit der Hand die Hauptfehlerquelle ist.",
+      "In der Schlussfolgerung wird das Ergebnis im Rahmen der Aufgabenstellung gedeutet: Was wurde gemessen, was ergibt sich daraus, und wo liegt die Grenze der Aussage? Wichtig ist die Ehrlichkeit: Ein Versuch, der die Erwartung nicht bestätigt, wird nicht schöngeschrieben. Stattdessen steht im Protokoll, welche Größe außerhalb der Erwartung liegt und welche Ursache dafür in Betracht kommt. Gerade solche Protokolle sind für den Unterricht wertvoll."
+    ],
+    "takeaway": "Ein Versuchsprotokoll nennt Ziel, Aufbau, Durchführung, Messwerte mit Einheiten, Auswertung und Schlussfolgerung, in der Fachsprache und mit nachgerechneten Zahlen.",
+    "formulas": [
+      "Protokollgliederung: Ziel, Aufbau, Durchführung, Messwerte, Auswertung, Schlussfolgerung",
+      "Mittelwert: x̄ = (x₁ + x₂ + … + xₙ) / n",
+      "Messwert mit Unsicherheit: x = 0,43 s ± 0,02 s",
+      "Streuung als halbe Spanne der Messwerte",
+      "Formale Regeln: Zahl mit Einheit, Dezimalkomma, keine Zahl ohne Einheit"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "cp-accuracy",
+      "up-significant"
+    ],
+    "quiz": {
+      "question": "Welcher Satz gehört in die Schlussfolgerung eines Versuchsprotokolls?",
+      "answer": "Ein Satz, der die Messergebnisse im Rahmen der Aufgabenstellung deutet und die Fehlerquellen nennt.",
+      "wrong": [
+        "Eine Überschrift wie Messung der Fallzeit, damit man das Thema sofort findet.",
+        "Die vollständige Messwerttabelle mit allen Einzelwerten."
+      ],
+      "explanation": "Die Schlussfolgerung fasst das Ergebnis in der Fachsprache zusammen und ordnet es ein. Aufbau, Messwerte und Auswertung stehen in ihren eigenen Abschnitten und dürfen dort nicht wiederholt werden."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Die richtige Reihenfolge im Protokoll",
+      "instruction": "Bringe die Abschnitte eines Versuchsprotokolls in die Reihenfolge, in der sie stehen sollten.",
+      "categories": [
+        "Protokoll"
+      ],
+      "entries": [
+        {
+          "text": "Ziel des Versuchs und Aufbau mit den Geräten",
+          "target": 0,
+          "feedback": "Zuerst steht, was untersucht werden soll und womit; ohne Aufbau ist kein Messwert einzuordnen."
+        },
+        {
+          "text": "Durchführung mit den Versuchsbedingungen",
+          "target": 1,
+          "feedback": "Die Durchführung beschreibt den Ablauf und die Randbedingungen, unter denen gemessen wurde."
+        },
+        {
+          "text": "Messwerttabelle mit den Einzelwerten",
+          "target": 2,
+          "feedback": "Die Messwerte stehen vor der Auswertung, weil alle weiteren Angaben aus dieser Tabelle folgen."
+        },
+        {
+          "text": "Auswertung mit Rechnung, Diagramm und Unsicherheit",
+          "target": 3,
+          "feedback": "Die Auswertung verarbeitet die Messwerte und nennt Steigung, Mittelwert oder Fehlerbereich."
+        },
+        {
+          "text": "Schlussfolgerung mit Deutung und Fehlerquellen",
+          "target": 4,
+          "feedback": "Zum Schluss wird das Ergebnis gedeutet; sie steht am Ende, weil sie alles Vorherige zusammenfasst."
+        }
+      ],
+      "conclusion": "Die Reihenfolge folgt dem Weg der Information: erst Ziel und Aufbau, dann Messen, dann Rechnen, zuletzt die Deutung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beim Fallen eines Balls wird die Zeit fünfmal gestoppt: 0,42 s, 0,44 s, 0,43 s, 0,45 s und 0,41 s. Bestimme den Mittelwert und die Streuung und formuliere zwei Sätze für die Schlussfolgerung, die das Ergebnis mit Unsicherheit angeben und eine Fehlerquelle nennen.",
+        "hints": [
+          "Bilde den Mittelwert aus allen fünf Werten und die halbe Spanne als Unsicherheit.",
+          "Eine Fehlerquelle beim Stoppen mit der Hand wirkt immer in dieselbe Richtung."
+        ],
+        "model": "Der Mittelwert ist (0,42 s + 0,44 s + 0,43 s + 0,45 s + 0,41 s) geteilt durch 5, also 0,43 s; die Werte streuen von 0,41 s bis 0,45 s, damit beträgt die Unsicherheit 0,02 s. Die gemessene Fallzeit beträgt 0,43 s plus oder minus 0,02 s. Die Streuung von 0,04 s zwischen den Einzelwerten zeigt, dass das Stoppen mit der Hand die Hauptfehlerquelle ist; da das Reaktionsverzögerung immer in dieselbe Richtung wirkt, sind die Zeiten im Mittel eher zu groß.",
+        "criteria": [
+          "Mittelwert 0,43 s und Unsicherheit 0,02 s",
+          "Ergebnis mit Einheit und Unsicherheit formuliert",
+          "Fehlerquelle benannt und begründet"
+        ]
+      },
+      "2": {
+        "prompt": "Du erhältst den Auftrag, ein Versuchsprotokoll zum Fallen eines Balls zu erstellen. Gliedere den Text in die Abschnitte, die das Protokoll braucht, und formuliere den Abschnitt Auswertung als vollständigen Satz mit Zahlen und Einheiten. Nenne außerdem, welche Angaben in einer Messtabelle fehlen, wenn dort nur die Werte 0,42 s, 0,44 s und 0,43 s stehen.",
+        "hints": [
+          "Ein Protokoll braucht Ziel, Aufbau, Durchführung, Messwerte, Auswertung und Schlussfolgerung.",
+          "Zur Tabelle gehören die Einheit, die Messbedingungen und die Zahl der Messungen."
+        ],
+        "model": "Gliederung: Ziel des Versuchs, Aufbau, Durchführung, Messwerttabelle, Auswertung, Schlussfolgerung. Auswertung: Die Fallzeit beträgt im Mittel (0,42 s + 0,44 s + 0,43 s) geteilt durch 3, also 0,43 s, mit einer Streuung von 0,01 s nach oben und unten. Fehlende Angaben in der Messtabelle: die Einheit der Werte, die Messbedingungen wie Fallhöhe und Messpunkt, das verwendete Gerät sowie die Angabe, dass dreimal gemessen wurde.",
+        "criteria": [
+          "Gliederung mit Ziel, Aufbau, Durchführung, Messwerten, Auswertung und Schlussfolgerung",
+          "Auswertungssatz mit Zahlen, Einheiten und dem Mittelwert 0,43 s",
+          "fehlende Angaben wie Einheit, Messbedingungen und Gerät benannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ex-hypothesen",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Hypothesen entwickeln und im Experiment prüfen",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Erst die Erwartung mit einer Zahl, dann das Experiment.",
+    "paragraphs": [
+      "Eine Hypothese ist mehr als eine Vermutung: Sie nennt eine physikalische Aussage und eine Vorhersage, die man messen kann. Aus dem Alltag kennt du viele ungeprüfte Annahmen, etwa dass ein schwerer Körper schneller fällt oder dass die Reibung auf einer nassen Straße immer gleich ist. Wissenschaftlich prüfbar wird eine Aussage, wenn aus ihr folgt, welcher Messwert bei welcher Bedingung zu erwarten ist. Je genauer die Vorhersage, desto leichter entscheidet das Experiment: Eine Aussage über die Größenordnung des Messwerts trennt deutliche Fehlannahmen von bloßem Streuungsrauschen.",
+      "Aus der Hypothese wird ein Prüfplan. Man benennt die unabhängige Größe, die variiert wird, die abhängige Größe, die gemessen wird, und alle Größen, die festgehalten werden. Dazu kommt die Messtechnik mit ihren Unsicherheiten und die Regel, wie oft gemessen wird. Der Plan muss so ausgelegt sein, dass sein Ergebnis die Hypothese entscheidet: Zeigt der Messwert die erwartete Größenordnung, ist die Hypothese gestützt; liegt er weit daneben, ist sie widerlegt. Beides ist ein brauchbares Ergebnis, und ein widerlegter Erwartungswert ist kein Misserfolg, sondern ein Erkenntnisgewinn.",
+      "Beispiel: Die Hypothese lautet: Bei gleichmäßiger Beschleunigung aus der Ruhe ist der Weg nach 2,0 s viermal so groß wie nach 1,0 s. Der Prüfplan sieht eine Messung der Wege nach 1,0 s und nach 2,0 s vor, jeweils mehrmals, mit festgehaltenem Aufbau und gleicher Masse. Erwartet wird: Ist s(1,0 s) = 0,50 m, so muss s(2,0 s) = 2,00 m sein. Gemessen wird s(2,0 s) = 1,95 m. Die Abweichung beträgt 2,5 % und liegt damit innerhalb der Streuung der Messreihe: Die Hypothese ist gestützt. Wäre stattdessen 1,50 m gemessen worden, läge der Wert weit unter der Erwartung, und die Beziehung wäre widerlegt.",
+      "Für die Präsentation der Ergebnisse gilt dasselbe wie im Protokoll: Zeige die Messwerte, zeige das Diagramm oder die Tabelle, und stelle die Vorhersage der Messung gegenüber. Am Ende steht eine klare Aussage: Die Hypothese ist gestützt, sie ist widerlegt, oder die Messung war nicht genau genug, um zu entscheiden. Diese drei Möglichkeiten muss man unterscheiden können, sonst wird ein ungenaues Messergebnis vorschnell als Widerlegung gedeutet."
+    ],
+    "takeaway": "Eine Hypothese ist erst dann brauchbar, wenn sie eine überprüfbare Vorhersage über messbare Größen enthält; entscheiden muss das Experiment, nicht das Gefühl.",
+    "formulas": [
+      "Hypothese: messbare Vorhersage über zwei Größen",
+      "Unabhängige Größe x: wird variiert, abhängige Größe y: wird gemessen",
+      "Gestützt: Messwert im erwarteten Bereich",
+      "Widerlegt: Messwert weit außerhalb der erwarteten Größenordnung",
+      "Urteil: gestützt, widerlegt oder Messung zu ungenau"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "up-estimates",
+      "cp-approximation"
+    ],
+    "quiz": {
+      "question": "Welche Formulierung ist eine überprüfbare Hypothese?",
+      "answer": "Bei gleichmäßiger Beschleunigung aus der Ruhe ist der Weg nach 2,0 s viermal so groß wie nach 1,0 s.",
+      "wrong": [
+        "Der Wagen fährt schneller, wenn man stärker in die Pedale tritt.",
+        "Die Feder ist für Experimente besser geeignet als eine Schnur."
+      ],
+      "explanation": "Nur eine Aussage mit einer messbaren Vorhersage kann ein Experiment entscheiden. Die erste nennt zwei konkrete Zeitpunkte und ein Zahlenverhältnis, an dem sich die Messung prüfen lässt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Was gehört in den Prüfplan?",
+      "instruction": "Ordne jede Angabe der Hypothese, den festgehaltenen Randbedingungen oder der Messgröße mit Auswertung zu.",
+      "categories": [
+        "Hypothese mit Vorhersage",
+        "festgehaltene Randbedingung",
+        "Messgröße und Auswertung"
+      ],
+      "entries": [
+        {
+          "text": "Bei doppelter Zeit ist der vierfache Weg zu erwarten",
+          "target": 0,
+          "feedback": "Die Aussage nennt ein Zahlenverhältnis und ist damit im Experiment überprüfbar."
+        },
+        {
+          "text": "Die Geschwindigkeit steigt mit dem Anstellwinkel",
+          "target": 0,
+          "feedback": "Auch diese Aussage ist testbar, sie braucht nur noch eine messbare Größe dazu."
+        },
+        {
+          "text": "Die Neigung der Rampe bleibt bei 20° unverändert",
+          "target": 1,
+          "feedback": "Wer nur eine Größe variiert, hält alle anderen fest; die Neigung ist hier die festgehaltene Randbedingung."
+        },
+        {
+          "text": "Aus drei Läufen wird der Mittelwert gebildet",
+          "target": 2,
+          "feedback": "Die Wiederholung und das Mitteln gehören zur Auswertung und verkleinern den zufälligen Fehler."
+        },
+        {
+          "text": "Die Geschwindigkeit wird mit 50 Messwerten pro Sekunde erfasst",
+          "target": 2,
+          "feedback": "Die Messrate legt fest, wie fein der Verlauf aufgelöst wird, und gehört zur Messtechnik."
+        }
+      ],
+      "conclusion": "Die Hypothese sagt, was zu erwarten ist, die Randbedingungen schützen den Vergleich, die Messgröße macht das Ergebnis überprüfbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere zu der Beobachtung, dass ein abgestellter Wagen auf einer Rampe weiterrollt, wenn die Reibung kleiner wird, eine überprüfbare Hypothese und einen Prüfplan. Nenne die variierte Größe, die festgehaltenen Größen, die Messgröße und das Kriterium, das die Hypothese stützen oder widerlegen würde.",
+        "hints": [
+          "Eine überprüfbare Hypothese nennt eine messbare Vorhersage über zwei Größen.",
+          "Das Kriterium lautet: Der Messwert muss in der erwarteten Größenordnung liegen, sonst ist die Annahme widerlegt."
+        ],
+        "model": "Hypothese: Der Weg, den der Wagen auf der Rampe zurücklegt, sinkt mit abnehmender Reibung; bei halbierter Reibung muss der Weg kleiner werden, bei gleicher Neigung. Prüfplan: Rampe mit fester Neigung von 20°, derselbe Wagen mit gleicher Masse, Reibung in zwei Stufen, etwa nasses und trockenes Gleitmaterial, je fünf Läufe; variiert wird nur die Reibung, die Neigung bleibt fest. Gemessen wird der Weg bis zum Stillstand, ausgewertet wird der Mittelwert mit der Streuung. Stützend wäre, wenn der Weg bei kleinerer Reibung deutlich größer ausfällt; widerlegend wäre, wenn beide Wege innerhalb der Streuung gleich sind.",
+        "criteria": [
+          "Hypothese mit messbarer Vorhersage formuliert",
+          "variierte und festgehaltene Größen benannt",
+          "Kriterium für Stützung und Widerlegung genannt"
+        ]
+      },
+      "2": {
+        "prompt": "Du prüfst die Hypothese, dass sich die Fallzeit eines Balls vervierfacht, wenn man die Fallhöhe vervierfacht. Beschreibe Aufbau, Messgrößen, Auswertung und den Vergleich mit der Vorhersage. Rechne die erwartete Fallzeit für die Höhen 1,00 m und 4,00 m aus und gib an, welches Ergebnis die Hypothese widerlegen würde.",
+        "hints": [
+          "Der Weg wächst quadratisch mit der Zeit, die Zeit also nur mit der Wurzel aus der Höhe.",
+          "Für 1,00 m Fallhöhe sind etwa 0,45 s zu erwarten, für 4,00 m also etwa 0,90 s."
+        ],
+        "model": "Hypothese: Bei vierfacher Fallhöhe ist die Fallzeit doppelt so lang, nicht viermal so lang. Aufbau: Fallrohr oder Treppe mit den markierten Höhen 1,00 m und 4,00 m, Stoppuhr oder Video, fünf Messungen je Höhe, gleicher Ball, gleiche Fallbedingungen. Erwartung: Aus s = ½ · g · t² folgt t = √(2 · s / g); für 1,00 m sind das 0,45 s, für 4,00 m entsprechend 0,90 s. Auswertung: Mittelwerte der Fallzeiten je Höhe und Vergleich des Verhältnisses t(4,00 m) / t(1,00 m) mit dem erwarteten Wert 2. Widerlegt wäre die Hypothese, wenn das Verhältnis deutlich von 2 abweicht, etwa bei 1,5, denn dann wächst der Weg nicht quadratisch mit der Zeit.",
+        "criteria": [
+          "erwartete Zeiten 0,45 s und rund 0,90 s berechnet",
+          "Aufbau, Messgrößen und Auswertung beschrieben",
+          "Kriterium für die Widerlegung genannt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ex-video",
+    "stages": {
+      "T": "ex"
+    },
+    "title": "Videofilme von Bewegungsabläufen auswerten",
+    "period": "Ph11 LB 4 (T): Experimentelles Arbeiten",
+    "intro": "Aus Bildern eines Films lassen sich Zeit, Ort, Geschwindigkeit und Beschleunigung gewinnen.",
+    "paragraphs": [
+      "Ein Videoanalyseprogramm macht aus einer Filmaufnahme eine Messreihe. Zwei Angaben sind dafür nötig: die Bildrate, also die Anzahl der Bilder je Sekunde, und der Längenmaßstab, der festlegt, wie viele Meter ein Bildpunkt darstellt. Meist legt man dafür eine Strecke mit bekannter Länge neben das Geschehen. Der Zeitpunkt des Bildes mit der Nummer n ist dann t = n / f, und die Positionen des markierten Punktes liest das Programm Bild für Bild ab. Die Genauigkeit hängt am Längenmaßstab: Je feiner die Skala, desto kleiner ist der Fehler, den das Bildraster in die Werte bringt.",
+      "Aus den Positionen folgen Geschwindigkeit und Beschleunigung. Der einfachste Weg nutzt zwei aufeinanderfolgende Bilder: v = Δx / Δt. Genauer ist es, an die ganze Bahn eine Kurve anzupassen und diese abzuleiten, weil sich die Ungenauigkeiten der einzelnen Bildpunkte dann herausmitteln. Für die Beschleunigung gilt a = Δv / Δt. Aus dem Video lassen sich also alle vier Größen des Lehrplans gewinnen: Zeit, Ort, Geschwindigkeit und Beschleunigung.",
+      "Beispiel: Ein Film wurde mit 50 Bildern pro Sekunde aufgenommen, zwischen zwei Bildern liegen also 0,020 s. In dieser Zeit verschiebt sich der markierte Punkt um 0,212 m in horizontaler Richtung: v = 0,212 m / 0,020 s = 10,6 m/s. In der Nähe des Scheitels ist die vertikale Geschwindigkeit null und ändert sich pro Bild um 0,196 m/s, also beträgt die vertikale Beschleunigung 0,196 m/s / 0,020 s = 9,8 m/s² nach unten. Das ist die Erdbeschleunigung. Die horizontale Geschwindigkeit bleibt dagegen gleich, die horizontale Beschleunigung ist null.",
+      "Aus den Ergebnissen schließt man auf die wirkenden Kräfte: F = m · a. Im Beispiel bedeutet eine Beschleunigung von 9,8 m/s² nach unten, dass auf den Ball nur sein Gewicht wirkt, F_G = 0,45 kg · 9,81 m/s² = 4,41 N. In horizontaler Richtung ist die Beschleunigung null, dort wirkt also keine Kraft; wäre die horizontale Geschwindigkeit größer geworden, müsste eine Kraft in dieser Richtung gewirkt haben, etwa der Luftwiderstand. Die Wirkung des Films liegt genau darin, dass er Kräfte sichtbar macht, die man am fliegenden Ball sonst nicht sieht."
+    ],
+    "takeaway": "Aus dem Video bestimmt man Zeit, Ort, Geschwindigkeit und Beschleunigung; eine Beschleunigung von g nach unten zeigt, dass nur das Gewicht wirkt.",
+    "formulas": [
+      "Zeitpunkt eines Bildes: t = n / f",
+      "Geschwindigkeit aus zwei Bildern: v = Δx / Δt",
+      "Beschleunigung: a = Δv / Δt",
+      "Längenmaßstab: Weg = Bildpunkte · Meter je Bildpunkt",
+      "Kraft aus der Beschleunigung: F = m · a"
+    ],
+    "sourceIds": [
+      "lp-t",
+      "tracker",
+      "cp-accuracy"
+    ],
+    "quiz": {
+      "question": "Die Videoanalyse eines schiefen Wurfes zeigt eine konstante horizontale Geschwindigkeit und eine Beschleunigung von etwa 9,8 m/s² nach unten. Welche Kraft wirkt in horizontaler Richtung auf den Ball?",
+      "answer": "Keine; die horizontale Beschleunigung ist null, auf den Ball wirkt nur sein Gewicht.",
+      "wrong": [
+        "Eine konstante Kraft in horizontaler Richtung, die die Geschwindigkeit hält.",
+        "Eine Kraft nach oben, die den Ball gegen die Erde drückt."
+      ],
+      "explanation": "Eine konstante Geschwindigkeit bedeutet a = 0, also wirkt in horizontaler Richtung keine resultierende Kraft. Senkrecht wirkt allein die Gewichtskraft F_G = m · g, und sie erzeugt die Beschleunigung g."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Woher kommt die Größe?",
+      "instruction": "Ordne jeder Angabe zu, ob sie den Ort, die Geschwindigkeit oder die Beschleunigung und die daraus folgende Kraft beschreibt.",
+      "categories": [
+        "beschreibt den Ort",
+        "beschreibt die Geschwindigkeit",
+        "beschreibt die Beschleunigung und die Kraft"
+      ],
+      "entries": [
+        {
+          "text": "x(t) und y(t) eines einzelnen Bildes",
+          "target": 0,
+          "feedback": "Das sind die Orte, die das Programm Bild für Bild abliest."
+        },
+        {
+          "text": "Länge des Weges zwischen zwei Bildern",
+          "target": 0,
+          "feedback": "Die Weglänge zwischen zwei Bildern ist eine Ortsangabe, ausgewiesen in Metern."
+        },
+        {
+          "text": "Steigung der Ortskurve",
+          "target": 1,
+          "feedback": "Die Steigung der Ortskurve über der Zeit ist genau die Geschwindigkeit."
+        },
+        {
+          "text": "Zunahme der Geschwindigkeit zwischen zwei Bildern",
+          "target": 1,
+          "feedback": "Die Zunahme der Geschwindigkeit ist eine Angabe zur Geschwindigkeit; erst auf die Zeit bezogen wird sie zur Beschleunigung."
+        },
+        {
+          "text": "Krümmung der Geschwindigkeitskurve",
+          "target": 2,
+          "feedback": "Aus der Krümmung folgt die Beschleunigung, und mit F = m · a die wirkende Kraft."
+        }
+      ],
+      "conclusion": "Der Ort kommt aus den Bildpunkten, die Geschwindigkeit aus der Steigung der Ortskurve, die Kraft aus der Krümmung der Geschwindigkeitskurve."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Film wurde mit 50 Bildern pro Sekunde aufgenommen. Zwischen zwei aufeinanderfolgenden Bildern verschiebt sich der markierte Punkt des Balls um 0,212 m. Bestimme die Geschwindigkeit, die der Film zeigt, und gib an, mit welcher Zeitdifferenz die Geschwindigkeit aus den Bildern bestimmt wird.",
+        "hints": [
+          "Zwischen zwei Bildern der Bildrate f liegen 1 / f Sekunden.",
+          "Die Geschwindigkeit ist die Ortsänderung geteilt durch die Zeitdifferenz."
+        ],
+        "model": "Die Zeitdifferenz zwischen zwei Bildern beträgt Δt = 1 / 50 s = 0,020 s. Die Geschwindigkeit ist v = 0,212 m / 0,020 s = 10,6 m/s. Je größer die Bildrate, desto kleiner ist der Zeitabstand zwischen zwei Bildern; die Genauigkeit der so bestimmten Geschwindigkeit hängt zusätzlich vom Längenmaßstab des Bildes ab.",
+        "criteria": [
+          "Δt = 0,020 s aus der Bildrate berechnet",
+          "v = 10,6 m/s",
+          "Zusammenhang zwischen Bildrate und Genauigkeit genannt"
+        ]
+      },
+      "2": {
+        "prompt": "In einer Videoanalyse eines schiefen Wurfes beträgt die vertikale Geschwindigkeit im Bild 10 den Wert 4,9 m/s, im Bild 35 dagegen −4,9 m/s. Die Bildrate beträgt 25 Bilder pro Sekunde, die Masse des Balls beträgt 0,45 kg. Bestimme die vertikale Beschleunigung und die Kraft auf den Ball und vergleiche sie mit seinem Gewicht.",
+        "hints": [
+          "Die Zeitdifferenz zwischen zwei Bildern ist die Differenz der Bildnummern geteilt durch die Bildrate.",
+          "Aus der Beschleunigung folgt die Kraft mit F = m · a; zum Vergleich gilt F_G = m · g."
+        ],
+        "model": "Die Zeitdifferenz beträgt Δt = (35 − 10) / 25 s = 1,0 s. Die vertikale Beschleunigung ist a = (−4,9 m/s − 4,9 m/s) / 1,0 s = −9,8 m/s²; sie zeigt nach unten und ist so groß wie die Erdbeschleunigung g = 9,81 m/s². Die Kraft auf den Ball ist F = m · a = 0,45 kg · 9,8 m/s² = 4,41 N. Sie entspricht dem Gewicht F_G = m · g = 0,45 kg · 9,81 m/s² = 4,41 N, das heißt auf den Ball wirkt nur sein Gewicht.",
+        "criteria": [
+          "Δt = 1,0 s aus Bildnummern und Bildrate",
+          "a = −9,8 m/s² mit der Richtung nach unten",
+          "F = 4,41 N gleich dem Gewicht des Balls"
+        ]
+      }
+    },
+    "model": "videoanalyse",
+    "calculation": "videoanalyse"
+  }
+]

@@ -1,0 +1,388 @@
+{
+  "schema": 1,
+  "checked": "2026-12-05",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/physik/t_gueltig_ab_26_27",
+    "ABU": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/physik/abu"
+  },
+  "curriculum_sha256": {
+    "T": "d0491d23168ef94b925626a3610b31f5b429f135fe006985cd98d862a018c2c2",
+    "ABU": "5bacf2be5e9a006793edcb3d338789a803d5cd34d3b05713a0250bfeb29818c2"
+  },
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "physik",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2026/27)",
+    "ABU": "Agrarwirtschaft, Bio- und Umwelttechnologie (Fachlehrplan gültig ab Schuljahr 2017/18)"
+  },
+  "core_lessons": 37,
+  "optional_lessons": [],
+  "scope_note": "Zwei Ausbildungsrichtungen mit zwei Fachlehrplänen: Die Lernbereiche 1 und 2 (Bewegung, Dynamik) sind inhaltlich verwandt, die Lernbereiche 3 und 4 unterscheiden sich. Technik lernt Energie und Arbeit (LB 3) sowie das experimentelle Arbeiten (LB 4), ABU die Kreisbewegung (LB 3) und Energie, Arbeit und Leistung (LB 4). Die Kompetenzerwartungen stehen wortgleich wie auf den direkt abgerufenen Seiten. Echte Schülerexperimente, Messwerterfassung mit realen Geräten, Videofilme, Präsentationen und Recherche finden im Unterricht statt; solche Zeilen tragen den Status „supported“. Videos folgen als separater Schritt.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "analysieren Stroboskopbilder krummlinig bewegter Körper nach Festlegung eines Koordinatensystems, um Rückschlüsse auf Orte, Ortsänderungen sowie mittlere und momentane Geschwindigkeiten der Körper zu ziehen.",
+      "lessons": [
+        "bw-stroboskop",
+        "bw-gleichfoermig"
+      ],
+      "status": "implemented",
+      "evidence": "bw-stroboskop: Stroboskopbild mit festgelegtem Koordinatensystem, Orte und Ortsänderungen messen, mittlere Geschwindigkeit aus dem Bild (Modell strobo). bw-gleichfoermig: mittlere und momentane Geschwindigkeit am t-x-Diagramm."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "erstellen und interpretieren Zeit‑Ort‑, Zeit‑Geschwindigkeit‑ und Zeit‑Beschleunigung-Diagramme linearer Bewegungen eines einzelnen Körpers, auch mit nicht konstanter Beschleunigung, in alltagsrelevanten Kontexten. Sie stellen Zusammenhänge zwischen diesen Diagrammen her, um Aussagen über Orts‑, Geschwindigkeits‑ und Beschleunigungsänderungen sowie über mittlere und momentane Geschwindigkeits‑ und Beschleunigungswerte zu treffen. Dabei setzen sie elementare geometrische und analytische Verfahren zur Berechnung von Maßzahlen von Flächeninhalten und Steigungen ein.",
+      "lessons": [
+        "bw-diagramme",
+        "bw-nicht-konstant",
+        "bw-freier-fall"
+      ],
+      "status": "implemented",
+      "evidence": "bw-diagramme: t-x-, t-v- und t-a-Diagramm, Steigung als Geschwindigkeit, Fläche als Weg (Modell diagramm). bw-nicht-konstant: 100-m-Sprint mit nicht konstanter Beschleunigung. bw-freier-fall: Fallbewegung mit und ohne Luftwiderstand."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen für einen einzelnen gleichförmig bewegten sowie einen konstant beschleunigten Körper die Bewegungsgleichungen auf und erstellen daraus die entsprechenden Diagramme. Umgekehrt ermitteln sie aus gegebenen Diagrammen die zugehörigen Bewegungsgleichungen für diesen Körper. Sie analysieren mithilfe dieser Gleichungen rechnerisch die Bewegung des Körpers.",
+      "lessons": [
+        "bw-gleichfoermig",
+        "bw-beschleunigt",
+        "bw-freier-fall"
+      ],
+      "status": "implemented",
+      "evidence": "Bewegungsgleichungen für gleichförmige und konstant beschleunigte Bewegung, aus Diagrammen zurückgewonnen und rechnerisch ausgewertet; freier Fall als Sonderfall mit a = g."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "analysieren Diagramme, welche zugleich mehrere geradlinige Bewegungen von Körpern aus ihrer Lebenswelt beschreiben, deuten die daraus entnommenen Informationen im jeweiligen Sachzusammenhang und beurteilen und bewerten damit u. a. kritische Situationen im Straßenverkehr.",
+      "lessons": [
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Gemeinsame t-x- und t-v-Diagramme mehrerer Fahrzeuge, Begegnung und Überholvorgang (Modell begegnung); beide Schreibaufgaben bewerten kritische Situationen im Straßenverkehr."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "modellieren und analysieren waagrechte Würfe unter Anwendung des Prinzips der Superposition von Bewegungen.",
+      "lessons": [
+        "bw-wurf"
+      ],
+      "status": "implemented",
+      "evidence": "Waagrechter Wurf als Superposition, Bahnkurve, Koordinatengleichungen sowie Geschwindigkeits- und Beschleunigungsvektor (Modell wurf)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "setzen bei der Betrachtung von alltagsnahen Situationen (z. B. Fahrt mit einem Personenaufzug) gezielt die Newton 'schen Gesetze ein, um die Auswirkungen von Kräften auf den Bewegungszustand eines Körpers vorherzusagen. Im Rahmen ihrer Aussagen ermitteln sie die Kraft, die bei dem jeweiligen Körper den Bewegungszustand verändert, indem sie rechnerische und zeichnerische Strategien mithilfe von Kräfteplänen verfolgen.",
+      "lessons": [
+        "dy-traegheit",
+        "dy-newton2",
+        "dy-kraefteplan"
+      ],
+      "status": "implemented",
+      "evidence": "dy-traegheit: Beharrungsprinzip. dy-newton2: Fahrt mit dem Personenaufzug, F = m · a (Modell aufzug). dy-kraefteplan: Kräfteplan zeichnerisch und rechnerisch, Wechselwirkungsprinzip."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "treffen physikalisch fundierte Vorhersagen über reibungsbehaftete bzw. reibungsfreie Bewegungsabläufe bei ausgewählten Beispielen, insbesondere die Bergauf‑ und Bergabbewegung von Fahrzeugen mit sowie ohne eigenen Antrieb entlang einer geneigten Ebene.",
+      "lessons": [
+        "dy-reibung",
+        "dy-ebene"
+      ],
+      "status": "implemented",
+      "evidence": "dy-reibung: Haft- und Gleitreibung. dy-ebene: Bergauf- und Bergabfahrt mit und ohne eigenen Antrieb, mit und ohne Reibung (Modell ebene)."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "analysieren die Impulsänderungen bei ein‑ und zweidimensionalen Stoßvorgängen unter Anwendung des Wechselwirkungsprinzips. Dabei ermitteln sie die Impulsänderungen der beteiligten Stoßpartner bei eindimensionalen Vorgängen zeichnerisch und rechnerisch sowie bei zweidimensionalen Vorgängen zeichnerisch, um damit z. B. Geschwindigkeitsänderungen und dabei auftretende Beschleunigungen beim Zusammenstoß von Fahrzeugen zu diskutieren.",
+      "lessons": [
+        "dy-impuls",
+        "dy-stoss2d"
+      ],
+      "status": "implemented",
+      "evidence": "dy-impuls: Impuls als Vektorgröße, Impulserhaltung, eindimensionaler Stoß rechnerisch und zeichnerisch. dy-stoss2d: zweidimensionaler Stoß zeichnerisch, Geschwindigkeitsänderung und Beschleunigung beim Zusammenstoß."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben bei mechanischen Vorgängen in Alltagssituationen die auftretenden Energieumwandlungen zwischen unterschiedlichen Formen mechanischer Energie verbal und anhand geeigneter grafischer Darstellungen. Sie bilanzieren diese quantitativ unter Anwendung des Prinzips der Energieerhaltung, um beispielsweise das Bewegungsverhalten von Körpern vorherzusagen. Dabei beziehen sie die Größe Arbeit in ihre Überlegungen und Berechnungen mit ein.",
+      "lessons": [
+        "en-energieformen",
+        "en-arbeit",
+        "en-erhaltung"
+      ],
+      "status": "implemented",
+      "evidence": "Energieformen und Umwandlungen verbal und grafisch, Arbeit als Größe einbezogen, quantitative Bilanz mit dem Prinzip der Energieerhaltung."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "bestimmen mithilfe elementarer geometrischer Überlegungen die verrichtete Arbeit als Maßzahl des Flächeninhalts der Fläche unter dem Graphen im gegebenen Weg‑Kraft‑Diagramm auch für Situationen, in denen nicht konstante Kräfte entlang eines Wegs wirken, z. B. beim Spannen einer Feder oder beim Beschleunigen eines Fahrzeugs unter Einbeziehung des Luftwiderstands.",
+      "lessons": [
+        "en-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "Arbeit als Maßzahl des Flächeninhalts unter dem Graphen im x-F-Diagramm, auch bei nicht konstanter Kraft (Spannen einer Feder, Beschleunigen mit Luftwiderstand)."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "setzen den Energieerhaltungssatz zusätzlich zum Impulserhaltungssatz und dem Kraftkonzept vorteilhaft ein, um realitätsnahe Situationen (z. B. Looping fahrt, zentraler Zusammenstoß zweier Fahrzeuge) quantitativ zu analysieren und präsentieren ihre Ergebnisse unter sicherer Verwendung der physikalischen Fachsprache.",
+      "lessons": [
+        "en-kombi"
+      ],
+      "status": "implemented",
+      "evidence": "Energieerhaltungssatz zusammen mit Impulserhaltungssatz und Kraftkonzept am Looping und am zentralen Zusammenstoß; das Präsentieren der Ergebnisse bleibt Aufgabe des Unterrichts."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "werten Messreihen auf geeignete Weise rechnerisch und grafisch, auch durch Transformation der Koordinatenachsen, aus, um Zusammenhänge zwischen Messgrößen zu formulieren und physikalische Gesetzmäßigkeiten abzuleiten, z. B. bei gleichförmigen und konstant beschleunigten linearen Bewegungen. Im Fall von sich ergebenden Ausgleichsgeraden erläutern sie, ausgehend von der physikalischen Theorie, die der Messreihe zugrunde liegt, die physikalische Bedeutung der Proportionalitätskonstante.",
+      "lessons": [
+        "ex-messreihen"
+      ],
+      "status": "implemented",
+      "evidence": "Auswertung vorgegebener Messreihen mit Ausgleichsgerade, transformierten Achsen und Proportionalitätskonstante (Modell ausgleich); die Messung selbst findet im Unterricht statt."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "führen vorgegebene Experimente selbstständig durch und werten diese geeignet aus. Zur Gewinnung der Messwerte verwenden sie analoge bzw. digitale Messgeräte. Die physikalischen Theorien und Gesetzmäßigkeiten für das jeweilige Experiment erschließen sie sich auf unterschiedlichem Anspruchsniveau. z. B. mithilfe von Texten, Simulationen, Videos, KI-Suchmaschinen und KI-Tools.",
+      "lessons": [
+        "ex-versuche"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion erklärt analoge und digitale Messgeräte und das Vorgehen bei vorgegebenen Experimenten; Durchführung und Geräte gehören in den Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "entwickeln eigenständig einfache Versuchsaufbauten zu vorgegebenen physikalischen Problemstellungen und bewerten diese hinsichtlich der Qualität der Versuchsbedingungen, der Genauigkeit der Messergebnisse und deren Tauglichkeit für die Verallgemeinerung zu physikalischen Gesetzmäßigkeiten. Sie wägen hierbei auftretende Messunsicherheiten und Messabweichungen qualitativ ab und führen ohne intensive Rechnung grobe Abschätzungen der maximalen Abweichungen bei den eigenen Messungen durch.",
+      "lessons": [
+        "ex-aufbau"
+      ],
+      "status": "supported",
+      "evidence": "Kriterien für die Qualität von Versuchsbedingungen, qualitative Fehlerbetrachtung und grobe Abschätzung der maximalen Abweichungen; der Aufbau selbst entsteht im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erfassen Messwerte in einfachen Versuchssituationen mit computergestützten Messwerterfassungssystemen und stellen diese mit geeigneten Programmen grafisch dar. Sie analysieren die Ergebnisse im Rahmen der zugrunde liegenden physikalischen Gesetzmäßigkeiten durch das softwareunterstützte Einpassen von Regressionskurven.",
+      "lessons": [
+        "ex-digital"
+      ],
+      "status": "supported",
+      "evidence": "Digitale Messwerterfassung und das Einpassen von Regressionskurven werden an nachgebildeten Messreihen geübt; das Erfassen mit einem realen System gehört in den Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "dokumentieren Versuchsaufbauten, Versuchsdurchführungen, Messwerttabellen, Messauswertungen und Schlussfolgerungen in einer sowohl fachsprachlich als auch formal korrekten Art in Form von Versuchsprotokollen.",
+      "lessons": [
+        "ex-protokoll"
+      ],
+      "status": "supported",
+      "evidence": "Das Versuchsnotizbuch hält Aufbau, Durchführung, Messwerte, Auswertung und Schlussfolgerung fest; die App prüft nur ausgefüllte Felder, die fachliche Qualität bespricht der Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "entwickeln aus gegebenen Ausgangssituationen fundierte Hypothesen, konzipieren dazu Experimente zur quantitativen Überprüfung und führen diese durch. Sie reflektieren mithilfe einer passenden Auswertung die zuvor aufgestellten Hypothesen und stellen ihre Resultate unter Verwendung dazu geeigneter Präsentationstechniken dar.",
+      "lessons": [
+        "ex-hypothesen"
+      ],
+      "status": "supported",
+      "evidence": "Hypothesenbildung und Prüfplan werden geübt; Experiment und Präsentation finden im Unterricht statt."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "erstellen Videofilme zu Bewegungsabläufen, die sie aus ihrer Erfahrungswelt kennen, wie z. B. einem schiefen Wurf aus der Welt des Sports. Sie analysieren diese mithilfe geeigneter Programme und ermitteln damit die physikalischen Größen Zeit, Ort, Geschwindigkeit und Beschleunigung. Anhand ihrer Messergebnisse schließen sie auf die wirkenden Kräfte.",
+      "lessons": [
+        "ex-video"
+      ],
+      "status": "supported",
+      "evidence": "Videoanalyse wird an einem nachgebildeten Film geübt (Zeit, Ort, Geschwindigkeit, Beschleunigung, daraus die Kräfte); das Erstellen des Films gehört in den Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "ermitteln aus Stroboskopbildern von geradlinig bewegten Körpern, die in ihrer Alltagserfahrung vorkommen, nach Festlegung eines geeigneten Bezugssystems Orte und Ortsänderungen durch Messen und ziehen anhand unterschiedlicher Zeitauflösungen der Bilder Rückschlüsse über den Betrag mittlerer und momentaner Geschwindigkeiten.",
+      "lessons": [
+        "bw-stroboskop",
+        "bw-gleichfoermig"
+      ],
+      "status": "implemented",
+      "evidence": "Stroboskopbild geradliniger Bewegungen mit geeignetem Bezugssystem, Orte und Ortsänderungen messen, mittlere und momentane Geschwindigkeit."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "planen unter Anleitung einfache Experimente zu gleichförmigen und gleichmäßig beschleunigten linearen Bewegungen und führen diese mit dem Ziel durch, funktionale Abhängigkeiten zwischen zwei kinematischen Größen zu formulieren oder zu bestätigen. Dazu werten sie ihre Messdaten vorteilhaft in Tabellen oder geeigneten Diagrammen aus und führen Abhängigkeiten, ggf. auch mit transformierten Werten, auf direkte Proportionalitäten zurück.",
+      "lessons": [
+        "bw-versuch",
+        "bw-diagramme",
+        "bw-beschleunigt"
+      ],
+      "status": "supported",
+      "evidence": "bw-versuch: Planung mit einer variierten Größe, Messwerte in Tabelle und Diagramm, direkte Proportionalität auch mit transformierten Werten; das Experiment selbst gehört in den Unterricht. bw-diagramme und bw-beschleunigt liefern die Auswertung."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "verbalisieren und interpretieren in Diagrammen dargestellte Bewegungsabläufe, die auf Alltagssituationen basieren. Sie verwenden Koordinatengleichungen und führen einfache Berechnungen durch, um ihre Ergebnisse in Bezug auf situationsgerechtes, vorausschauendes, ressourcenschonendes und umweltbewusstes Verhalten im Straßenverkehr anzuwenden.",
+      "lessons": [
+        "bw-gleichfoermig",
+        "bw-beschleunigt",
+        "bw-diagramme",
+        "bw-freier-fall",
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Diagramme verbalisieren und interpretieren, Koordinatengleichungen anwenden, einfache Berechnungen; freier Fall als Anwendungsfall; Bezug zum Straßenverkehr in bw-verkehr."
+    },
+    {
+      "track": "ABU",
+      "lb": 1,
+      "competence": "bewerten z. B. kritische Situationen im Straßenverkehr, indem sie die Maßzahl des Flächeninhaltes der Fläche unter dem Graphen im Zeit-Geschwindigkeit‑ bzw. im Zeit-Beschleunigung-Diagramm von alltäglichen Bewegungsvorgängen abschätzen und diese als Wert für den zurückgelegten Weg bzw. die Geschwindigkeitsänderung interpretieren.",
+      "lessons": [
+        "bw-diagramme",
+        "bw-verkehr"
+      ],
+      "status": "implemented",
+      "evidence": "Flächeninhalt unter dem t-v- und dem t-a-Graphen als Weg bzw. Geschwindigkeitsänderung; beide Schreibaufgaben bewerten kritische Situationen im Straßenverkehr."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "setzen bei der Betrachtung von alltagsnahen Situationen (z. B. der Fahrt mit einem Personenaufzug) gezielt die Newton 'schen Gesetze ein, um die qualitativen Auswirkungen von Kräften auf den Bewegungszustand eines Körpers vorherzusagen. Im Rahmen ihrer Aussagen ermitteln sie die Kraft, die bei dem jeweiligen Körper den Bewegungszustand verändert, indem sie zeichnerische Strategien mithilfe von Kräfteplänen verfolgen.",
+      "lessons": [
+        "dy-traegheit",
+        "dy-newton2",
+        "dy-kraefteplan"
+      ],
+      "status": "implemented",
+      "evidence": "Beharrungsprinzip, Fahrt mit dem Personenaufzug und Kräfteplan zeichnerisch; die Auswirkungen der Kräfte werden qualitativ vorhergesagt."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "berechnen die Werte der dynamischen Größen Kraft, Masse und Beschleunigung, um zum Beispiel die Bedeutung von Knautschzonen, Aufpralldämpfern oder die Polsterung von Sturzhelmen für den Personenschutz zu beurteilen.",
+      "lessons": [
+        "dy-newton2",
+        "dy-knautschzone"
+      ],
+      "status": "implemented",
+      "evidence": "Kraft, Masse und Beschleunigung rechnerisch; Knautschzone, Aufpralldämpfer und Polsterung von Sturzhelmen als Anwendungsfall (Modell knautsch)."
+    },
+    {
+      "track": "ABU",
+      "lb": 2,
+      "competence": "treffen physikalisch fundierte Vorhersagen über reibungsbehaftete bzw. reibungsfreie Bewegungsabläufe an ausgewählten Beispielen, insbesondere die Bewegung von Fahrzeugen entlang einer geneigten Ebene.",
+      "lessons": [
+        "dy-reibung",
+        "dy-ebene"
+      ],
+      "status": "implemented",
+      "evidence": "Reibungskraft und Bewegung von Fahrzeugen entlang einer geneigten Ebene mit und ohne Reibung."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "führen einfache Drehbewegungen von Körpern aus ihrer Alltagserfahrung (z. B. Windrad) auf Kreisbewegungen punktförmiger Körper mit konstanter Winkelgeschwindigkeit zurück. Sie verwenden die Größen Umlaufdauer, Frequenz, Bahnradius, Drehwinkel, Bahn‑ und Winkelgeschwindigkeit sowie Zusammenhänge zwischen diesen Größen zur quantitativen Beschreibung dieser Bewegungen und erklären ihre Dynamik mithilfe der Zentripetalbeschleunigung bzw. der Zentripetalkraft.",
+      "lessons": [
+        "kb-groessen",
+        "kb-zentripetal"
+      ],
+      "status": "implemented",
+      "evidence": "Umlaufdauer, Frequenz, Bahnradius, Drehwinkel, Bahn- und Winkelgeschwindigkeit; Zentripetalbeschleunigung und Zentripetalkraft (Modelle circular und centripetal)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "zeigen durch die Auswertung von Messreihen die Zusammenhänge zwischen den Größen Radialbeschleunigung, Radialkraft, Winkelgeschwindigkeit und Radius auf. Dabei formulieren sie mathematische Zusammenhänge unter Verwendung der Newton 'schen Gesetze.",
+      "lessons": [
+        "kb-messreihe"
+      ],
+      "status": "supported",
+      "evidence": "Auswertung einer nachgebildeten Messreihe zu Radialbeschleunigung, Radialkraft, Winkelgeschwindigkeit und Radius (Modell centriexp); die Messung selbst gehört in den Unterricht."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "beschreiben Bewegungen von Körpern aus dem Bereich des Straßenverkehrs als Kreisbewegungen mit konstanten Winkelgeschwindigkeiten und ermitteln die Kräfte, die an einem Körper angreifen und in ihrer Summe als Zentripetalkraft wirken. Auf Grundlage dieser Analysen und geeigneter, berechneter Werte hinterfragen und beurteilen sie die Notwendigkeit von Geschwindigkeitsbegrenzungen.",
+      "lessons": [
+        "kb-kurve"
+      ],
+      "status": "implemented",
+      "evidence": "Kurvenfahrt mit Haftkraft, Kräfte in ihrer Summe als Zentripetalkraft, Beurteilung von Geschwindigkeitsbegrenzungen (Modell curve)."
+    },
+    {
+      "track": "ABU",
+      "lb": 3,
+      "competence": "erläutern die Bedeutung von Schutzeinrichtungen und die Notwendigkeit der Angabe von Höchstdrehzahlen, z. B. bei Maschinen mit rotierenden Teilen.",
+      "lessons": [
+        "kb-schutz"
+      ],
+      "status": "implemented",
+      "evidence": "Schutzeinrichtungen und die Notwendigkeit von Höchstdrehzahlen bei Maschinen mit rotierenden Teilen (Modell drehzahl)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "beschreiben insbesondere bei mechanischen Vorgängen in Alltagssituationen die dabei auftretenden Energieumwandlungen zwischen unterschiedlichen Formen mechanischer Energie. Hierbei verwenden sie die physikalische Fachsprache und trennen bewusst die Begriffe von denen der Alltagssprache.",
+      "lessons": [
+        "en-energieformen"
+      ],
+      "status": "implemented",
+      "evidence": "Energieumwandlungen in Alltagssituationen; die Fachsprache wird bewusst von der Alltagssprache getrennt."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "bestimmen mithilfe elementarer geometrischer Überlegungen die verrichtete Arbeit als Maßzahl des Flächeninhalts unter dem Graphen im gegebenen Weg-Kraft-Diagramm auch für Situationen, in denen nicht konstante Kräfte entlang eines Weges wirken, um damit die zu verrichtende Arbeit (z. B. beim Spannen einer Feder oder beim Beschleunigen unter Einbeziehung des Luftwiderstandes eines Fahrzeugs) zu berechnen.",
+      "lessons": [
+        "en-flaeche",
+        "en-arbeit"
+      ],
+      "status": "implemented",
+      "evidence": "Arbeit als Maßzahl des Flächeninhalts unter dem Graphen im x-F-Diagramm, auch bei nicht konstanter Kraft (Spannen einer Feder, Beschleunigen mit Luftwiderstand)."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "berechnen Lösungen für alltagsrelevante Problemstellungen mithilfe der Größen Kraft, Energie, Arbeit und Leistung auch unter Einbeziehung des Wirkungsgrades. Dabei setzen sie den Energieerhaltungssatz vorteilhaft ein. Sie führen dabei sicher Einheitenumrechnungen durch.",
+      "lessons": [
+        "en-erhaltung",
+        "en-leistung",
+        "en-wirkungsgrad"
+      ],
+      "status": "implemented",
+      "evidence": "Kraft, Energie, Arbeit und Leistung mit Wirkungsgrad und Energieerhaltungssatz; Einheitenumrechnungen in beiden Aufgabenstufen."
+    },
+    {
+      "track": "ABU",
+      "lb": 4,
+      "competence": "erläutern die Auswirkungen des Energietransports und der Energieumwandlung, indem sie mithilfe der Größen Arbeit, Energie und Leistung unter Berücksichtigung des Wirkungsgrades Berechnungen durchführen, um die Bedeutung der effizienten Energienutzung für Mensch und Umwelt einzuschätzen.",
+      "lessons": [
+        "en-wirkungsgrad",
+        "en-effizienz"
+      ],
+      "status": "implemented",
+      "evidence": "Energietransport und Energieumwandlung mit Wirkungsgrad; die Level-2-Aufgabe schätzt die Bedeutung effizienter Energienutzung für Mensch und Umwelt ein."
+    }
+  ],
+  "outside_app": [
+    "Schülerexperimente mit schulischen Geräten, Messwerterfassungssystemen und Sensoren",
+    "Erstellen und Präsentieren von Versuchsergebnissen",
+    "Recherche in Bibliotheken, Ausstellungen und im Internet",
+    "Videofilme aufnehmen und mit einer Videoanalysesoftware vermessen"
+  ]
+}

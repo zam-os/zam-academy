@@ -294,6 +294,18 @@ describe("Politik und Gesellschaft 11 interactive labs", () => {
     ).toBe(true);
     expect(
       pruefeWehrhafteDemokratie({
+        instrument: "verein_verbot",
+        tatbestand: "verfassungsfeindlich",
+        pruefung: "bverfg",
+      }).zulaessig,
+    ).toBe(false);
+    const wrongOrganState = freshLab("wehrhafteDemokratieLab");
+    applyControl(LABS.wehrhafteDemokratieLab, wrongOrganState, "instrument", "verein_verbot");
+    applyControl(LABS.wehrhafteDemokratieLab, wrongOrganState, "tatbestand", "verfassungsfeindlich");
+    applyControl(LABS.wehrhafteDemokratieLab, wrongOrganState, "pruefung", "bverfg");
+    expect(LABS.wehrhafteDemokratieLab.goals(wrongOrganState)[0].met).toBe(false);
+    expect(
+      pruefeWehrhafteDemokratie({
         instrument: "partei_verbot",
         tatbestand: "verfassungsfeindlich",
         pruefung: "bverfg",

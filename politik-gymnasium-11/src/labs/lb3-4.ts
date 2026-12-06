@@ -19,13 +19,20 @@ export function pruefeWehrhafteDemokratie(params: {
     };
   }
   if (instrument === "verein_verbot") {
+    if (pruefung === "bverfg") {
+      return {
+        zulaessig: false,
+        status: "abgewiesen",
+        text: "Falsches Organ: Vereinsverbote nach Art. 9 Abs. 2 GG (§ 3 VereinsG) verfügt das Innenministerium unter Kontrolle der Verwaltungsgerichte – nicht das BVerfG.",
+      };
+    }
     return {
-      zulaessig: pruefung !== "behoerde_ohne",
+      zulaessig: pruefung === "minister_gericht",
       status: pruefung === "behoerde_ohne" ? "missbrauch" : "zulaessig",
       text:
         pruefung === "behoerde_ohne"
           ? "Rechtsstaatsmangel: Auch ein Vereinsverbot nach Art. 9 Abs. 2 GG muss gerichtlich voll überprüfbar sein."
-          : "Art. 9 Abs. 2 GG greift: Innenministerium darf verfassungsfeindliche Vereinigung unter gerichtlicher Kontrolle verbieten.",
+          : "Art. 9 Abs. 2 GG (§ 3 VereinsG) greift: Innenministerium darf verfassungsfeindliche Vereinigung unter gerichtlicher Kontrolle verbieten.",
     };
   }
   if (pruefung !== "bverfg") {
@@ -100,7 +107,7 @@ export function pruefePlebiszitBayern(params: {
   const quorumOk = !verfassung || beteiligungAnteilPct >= 25;
   const angenommen = zulaessig && mehrheitOk && quorumOk;
   const text = !zulaessig
-    ? `Volksbegehren gescheitert: Nach Art. 74 Abs. 1 BV müssen sich mind. 10 % der Stimmberechtigten binnen 14 Tagen eintragen (aktuell ${fmtDe(unterschriftenPct)} %).`
+    ? `Volksbegehren gescheitert: Nach Art. 74 Abs. 1 BV i. V. m. Art. 65 Abs. 3 BayLWG müssen sich mind. 10 % der Stimmberechtigten binnen 14 Tagen eintragen (aktuell ${fmtDe(unterschriftenPct)} %).`
     : !mehrheitOk
       ? `Volksentscheid abgelehnt: Keine Mehrheit der gültigen Stimmen (${fmtDe(zustimmungJaPct)} % Ja).`
       : !quorumOk
@@ -236,6 +243,7 @@ export const wehrhafteDemokratieLab: LabDef = {
       met:
         str(s, "instrument") === "verein_verbot" &&
         str(s, "tatbestand") === "verfassungsfeindlich" &&
+        str(s, "pruefung") === "minister_gericht" &&
         pruefeWehrhafteDemokratie({
           instrument: str(s, "instrument"),
           tatbestand: str(s, "tatbestand"),

@@ -495,7 +495,7 @@
             "type": "binary_choice",
             "options": [
               "Das Verhältnis der Menschen im Ruhestandsalter zur Bevölkerung im erwerbsfähigen Alter.",
-              "Die jährliche Zahl der Einbürgerungen pro tausend Einwohner einer Großstadt."
+              "Den reinen Anteil der unter zwanzigjährigen Jugendlichen an der Gesamtbevölkerung."
             ],
             "correct_index": 0
           },
@@ -570,7 +570,7 @@
             "type": "binary_choice",
             "options": [
               "Ein abgeschnittener Achsenbeginn knapp unter dem kleinsten Messwert statt bei null.",
-              "Die Angabe der vollständigen amtlichen Quelle direkt unter dem Schaubild."
+              "Die Wahl eines besonders breiten dreißigjährigen Gesamtzeitraums mit Nulllinie."
             ],
             "correct_index": 0
           },
@@ -645,7 +645,7 @@
             "type": "binary_choice",
             "options": [
               "Geburtenrate, Lebenserwartung sowie der Wanderungssaldo einer Gesellschaft.",
-              "Allein der kommunale Steuersatz sowie die jährliche Anzahl neuer Schulgebäude."
+              "Vor allem das Renteneintrittsalter sowie die aktuelle Höhe des Erwerbseinkommens."
             ],
             "correct_index": 0
           },
@@ -720,7 +720,7 @@
             "type": "binary_choice",
             "options": [
               "Auf dem Umlageverfahren: Laufende Beiträge der Erwerbstätigen finanzieren direkt die aktuellen Renten.",
-              "Auf reinen Strafzöllen, die Städte ausschließlich auf unbebaute Baugrundstücke erheben."
+              "Auf einem verpflichtenden Staatsfonds, der Beiträge vierzig Jahre lang allein für den eigenen Jahrgang anlegt."
             ],
             "correct_index": 0
           },
@@ -788,25 +788,25 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Was meint das Verfassungsziel „gleichwertige Lebensverhältnisse“ (Art. 72 Abs. 2 GG) für Stadt und Land?",
-          "concept": "Verlässlichen Zugang zu Grundversorgung, Bildung, Mobilität und Gesundheit trotz unterschiedlicher Siedlungsstruktur.",
+          "question": "Welche rechtliche Bedeutung hat Art. 72 Abs. 2 GG für die Herstellung gleichwertiger Lebensverhältnisse in Deutschland?",
+          "concept": "Als Erforderlichkeitsklausel begrenzt er die konkurrierende Bundesgesetzgebung auf bestimmte Sachgebiete des Art. 74 Abs. 1 GG.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-solidaritaet-zusammenhalt",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Verlässlichen Zugang zu Grundversorgung, Bildung, Mobilität und Gesundheit trotz unterschiedlicher Siedlungsstruktur.",
-              "Die Pflicht, in jeder bayerischen Landgemeinde eine identische Großstadt-U-Bahn zu bauen."
+              "Als Erforderlichkeitsklausel begrenzt er die konkurrierende Bundesgesetzgebung auf bestimmte Sachgebiete des Art. 74 Abs. 1 GG.",
+              "Er verpflichtet als unmittelbar geltendes Grundrecht jede Gemeinde auf eine einheitliche bundesweite ÖPNV-Taktung."
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "Die Verpflichtung, alle ländlichen Schulen zugunsten zentraler Internate aufzulösen.",
-              "reason": "Verkehrt dezentrale Daseinsvorsorge in den Abbau wohnortnaher Infrastruktur."
+              "text": "Er ermächtigt den Bund ohne sachliche Begrenzung, kommunale Daseinsvorsorge vollständig in eigene Regie zu übernehmen.",
+              "reason": "Verkennt die Kompetenzschranke und die Bindung an abschließende Gebiete des Art. 74 Abs. 1 GG."
             },
             {
-              "text": "Den vollständigen Verzicht des Bundes auf Sozialgesetze zugunsten reiner Privatversicherung.",
-              "reason": "Ignoriert das Sozialstaatsprinzip aus Art. 20 Abs. 1 GG."
+              "text": "Er ersetzt das Sozialstaatsprinzip aus Art. 20 Abs. 1 GG durch eine reine freiwillige Länderkooperation ohne Bundesrecht.",
+              "reason": "Verwechselt die bundesstaatliche Kompetenzzuweisung mit der Aufhebung des Sozialstaatsgebots."
             }
           ]
         },
@@ -817,8 +817,8 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Erkläre, wie staatliche Daseinsvorsorge und gelebte Solidarität im Alltag gesellschaftlichen Zusammenhalt stabilisieren.",
-          "concept": "Indem angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser Teilhabe auf dem Land wie in der Stadt sichern und Ehrenamt wie Solidarität zwischen Generationen stützen.",
-          "sample_solution": "Indem angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser Teilhabe auf dem Land wie in der Stadt sichern und Ehrenamt wie Solidarität zwischen Generationen stützen.",
+          "concept": "Indem das Sozialstaatsprinzip (Art. 20 Abs. 1 GG) angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser stützt, während Ehrenamt und Solidarität Vertrauen zwischen Stadt, Land und Generationen sichern.",
+          "sample_solution": "Indem das Sozialstaatsprinzip (Art. 20 Abs. 1 GG) angepasste Infrastruktur wie Rufbusse, Telemedizin und Mehrgenerationenhäuser stützt, während Ehrenamt und Solidarität Vertrauen zwischen Stadt, Land und Generationen sichern.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-solidaritaet-zusammenhalt"
         }
       ]
@@ -871,7 +871,7 @@
             "type": "binary_choice",
             "options": [
               "Sie setzen einen Anreiz für beide Elternteile, Erwerbs- und Sorgearbeit partnerschaftlich aufzuteilen.",
-              "Sie kürzen das Kindergeld automatisch, sobald beide Eltern einer Berufstätigkeit nachgehen."
+              "Sie schreiben eine exakt hälftige gesetzliche Arbeitszeitaufteilung nach Ende der Elternzeit verbindlich vor."
             ],
             "correct_index": 0
           },
@@ -947,7 +947,7 @@
             "type": "binary_choice",
             "options": [
               "Die Mangelhypothese zu knappen Gütern sowie die Sozialisationshypothese der Jugendprägung.",
-              "Die Annahme, dass ausschließlich Wahlgesetze die persönlichen Werte alle vier Jahre neu festlegen."
+              "Die Annahme einer festen genetischen Wertestabilität ohne Einfluss der Wirtschaftslage in der Jugend."
             ],
             "correct_index": 0
           },
@@ -1023,7 +1023,7 @@
             "type": "binary_choice",
             "options": [
               "Vorgegebene Lebenswege durch Herkunft oder Geschlecht verlieren ihre alte Verbindlichkeit.",
-              "Das staatliche Verbot traditioneller Feste, Vereine und kommunaler Kulturpflege."
+              "Die völlige Ablehnung jeder freiwilligen sozialen Bindung zugunsten rein isolierter Lebensweisen."
             ],
             "correct_index": 0
           },
@@ -1093,7 +1093,7 @@
             "type": "binary_choice",
             "options": [
               "Sinkende Zeitungsauflagen und abwandernde Werbeeinnahmen schwächen die Finanzierung klassischer Lokal- und Redaktionsarbeit.",
-              "Eine Grundgesetzänderung, die gedruckte Tageszeitungen ab sofort grundsätzlich untersagt."
+              "Ein generelles staatliches Verbot für Printverlage, eigene Nachrichten auch über digitale Plattformen zu verbreiten."
             ],
             "correct_index": 0
           },
@@ -1168,7 +1168,7 @@
             "type": "binary_choice",
             "options": [
               "Er wacht über den Pressekodex aus Wahrhaftigkeit und Sorgfalt und spricht Rügen aus.",
-              "Er zensiert als Bundesbehörde sämtliche Zeitungsartikel vor dem Druck durch Strafbescheide."
+              "Er fungiert als staatliche Medienaufsicht der Bundesregierung und verhängt gesetzliche Bußgelder."
             ],
             "correct_index": 0
           },
@@ -1243,7 +1243,7 @@
             "type": "binary_choice",
             "options": [
               "Komplexe Sachargumente und Kompromisse werden durch unterhaltsame Zuspitzung und inszeniertes Privatleben überdeckt.",
-              "Alle Parteiprogramme werden in den Medien künftig ausschließlich ungekürzt als Gesetzestext verlesen."
+              "Relevante Konfliktfelder verschwinden vollständig aus der Berichterstattung, weil Talkshows ausschließlich über Haushaltszahlen streiten."
             ],
             "correct_index": 0
           },
@@ -1318,7 +1318,7 @@
             "type": "binary_choice",
             "options": [
               "Automatisierte Konten täuschen künstliche Mehrheiten oder Empörungswellen vor und verzerren Empfehlungsalgorithmen.",
-              "Sie übersetzen Wahlprogramme kostenfrei und neutral in über zwanzig Sprachen."
+              "Sie gleichen als moderierte Debattierplattformen alle extremen Meinungsbeiträge durch Gegengutachten automatisch aus."
             ],
             "correct_index": 0
           },
@@ -1393,7 +1393,7 @@
             "type": "binary_choice",
             "options": [
               "Fehlende Beweise und widersprechende Fachgutachten werden selbst zum Beweis für die Allmacht und Vertuschung der Verschwörer erklärt.",
-              "Verschwörungsmythen veröffentlichen grundsätzlich lückenlose Primärakten samt Gegenprüfung."
+              "Verschwörungsmythen verzichten vollständig auf Verweise zu realen Krisen und stützen sich ausschließlich auf anerkannte Methodenkritik."
             ],
             "correct_index": 0
           },
@@ -1472,7 +1472,7 @@
             "type": "binary_choice",
             "options": [
               "Klare Meldewege für rechtswidrige Inhalte und Risikoprüfung ohne Vorzensur.",
-              "Er verbietet sämtlichen Bürgerinnen und Bürgern, im Internet politische Kommentare zu verfassen."
+              "Eine zentrale EU-Behörde prüft jeden hochgeladenen politischen Beitrag noch vor Veröffentlichung auf sachliche Richtigkeit."
             ],
             "correct_index": 0
           },
@@ -1548,7 +1548,7 @@
             "type": "binary_choice",
             "options": [
               "Unabhängige Redaktionen werden durch Lizenzentzug, Netzsperren und Einschüchterung verdrängt, während staatsnahe Kanäle dominieren.",
-              "In autoritären Systemen genießen alle Oppositionszeitungen ein besonderes Verfassungsprivileg."
+              "Autoritäre Systeme verbieten grundsätzlich jede digitale Infrastruktur, während sie gedruckte Oppositionsblätter frei zulassen."
             ],
             "correct_index": 0
           },
@@ -1624,7 +1624,7 @@
             "type": "binary_choice",
             "options": [
               "Sie erschließen Menschen mit Lese-, Hör- oder Sehbeeinträchtigung eigenständigen Zugang zu Wahlprogrammen, Debatten und Abstimmungen.",
-              "Sie schließen alle Menschen ohne Hochschulabschluss dauerhaft von Online-Beteiligung aus."
+              "Sie ersetzen sämtliche verfassungsrechtlichen Wahlgrundsätze wie das Wahlgeheimnis durch offene Stimmabgaben per Social Media."
             ],
             "correct_index": 0
           },
@@ -1704,7 +1704,7 @@
             "type": "binary_choice",
             "options": [
               "Sachkritik belegt konkrete Fehler, während „Lügenpresse“ pauschal Täuschung unterstellt.",
-              "„Lügenpresse“ ist der amtliche Fachbegriff für Rügen des Deutschen Presserats."
+              "Beide Begriffe lehnen redaktionelle Richtigstellungen gleichermaßen als Verletzung der Pressefreiheit ab."
             ],
             "correct_index": 0
           },
@@ -1774,7 +1774,7 @@
             "type": "binary_choice",
             "options": [
               "Die Rechtsweggarantie: Jeder Eingriff der öffentlichen Gewalt in eigene Rechte kann gerichtlich überprüft werden.",
-              "Das Recht von Polizeibehörden, jede Entscheidung ohne gerichtliche Kontrolle endgültig festzulegen."
+              "Das Recht staatlicher Verwaltungsbehörden, bei Sicherheitsgefahren selbst verbindlich über die eigene Zuständigkeit ohne Gericht zu entscheiden."
             ],
             "correct_index": 0
           },
@@ -1849,7 +1849,7 @@
             "type": "binary_choice",
             "options": [
               "Terrorismus verübt planmäßig schwere Gewalt, um Angst zu säen und Ziele zu erzwingen.",
-              "Terrorismus bezeichnet ausschließlich angemeldete friedliche Demonstrationen auf öffentlichen Plätzen."
+              "Terrorismus umfasst bereits jede legale, aber scharfe Verfassungskritik ohne Gewaltanwendung oder Einschüchterungsabsicht."
             ],
             "correct_index": 0
           },
@@ -1928,7 +1928,7 @@
             "type": "binary_choice",
             "options": [
               "Ausschließlich das Bundesverfassungsgericht gemäß dem Parteienprivileg.",
-              "Jedes Kreisverwaltungsamt mit einfacher Mehrheit im Gemeinderat."
+              "Der Bundesinnenminister nach vorherigem Anhörungsbeschluss des Bundestags, analog zum Vereinsverbot."
             ],
             "correct_index": 0
           },
@@ -2003,7 +2003,7 @@
             "type": "binary_choice",
             "options": [
               "Es verbietet Benachteiligungen im Arbeitsleben und Zivilrecht wegen persönlicher Merkmale.",
-              "Es verpflichtet alle Schulen, sämtliche Klassenfahrten ins Ausland gesetzlich abzusagen."
+              "Es bindet ausschließlich staatliche Behörden gegenüber Bürgerinnen, während private Betriebe bei Arbeitsverträgen völlig ungebunden bleiben."
             ],
             "correct_index": 0
           },
@@ -2078,7 +2078,7 @@
             "type": "binary_choice",
             "options": [
               "Die Behauptung, allein den wahren Volkswillen zu vertreten, während andere Gruppen, Medien und Gerichte als illegitim gelten.",
-              "Die Forderung, bei jeder Kommunalwahl möglichst viele unterschiedliche Listen zuzulassen."
+              "Das Bemühen um breite Koalitionen über alle Parteigrenzen hinweg bei ausdrücklicher Stärkung von Minderheitenrechten."
             ],
             "correct_index": 0
           },
@@ -2154,7 +2154,7 @@
             "type": "binary_choice",
             "options": [
               "Weil Recht unbegrenzte Willkür begrenzen muss, um durch Schutz- und Ordnungsfunktion die gleiche Freiheit aller zu sichern.",
-              "Weil das Grundgesetz persönliche Entfaltung ausschließlich gewählten Abgeordneten einräumt."
+              "Weil staatliche Gesetze grundsätzlich jedes individuelle Handeln bis ins Detail steuern müssen statt Spielräume offen zu lassen."
             ],
             "correct_index": 0
           },
@@ -2230,7 +2230,7 @@
             "type": "binary_choice",
             "options": [
               "Anreize lassen Menschen und Unternehmen Spielraum für eigene Anpassungswege, während Verbote ein Verhalten direkt verbindlich untersagen.",
-              "Anreizsteuerung verzichtet vollständig auf jede rechtliche oder finanzielle Wirkung im Alltag."
+              "Anreizsteuerung greift stärker in die persönliche Handlungsfreiheit ein, weil sie jede einzelne Nutzungsvariante ordnungsrechtlich verbietet."
             ],
             "correct_index": 0
           },
@@ -2306,7 +2306,7 @@
             "type": "binary_choice",
             "options": [
               "Weil berechtigte Interessen ausgehandelt werden müssen statt Parlamente zu blockieren.",
-              "Weil jede Mehrheit im Bundestag Grundrechte der Minderheit nach Belieben aufheben darf."
+              "Weil in einer Demokratie nur solche Beschlüsse zulässig sind, denen alle Stimmberechtigten einstimmig zustimmen."
             ],
             "correct_index": 0
           },
@@ -2386,7 +2386,7 @@
             "type": "binary_choice",
             "options": [
               "Es zwingt zu konkreten Belegen und löst Pauschalisierungen im Gespräch auf.",
-              "Es ersetzt das direkte Gespräch durch vollständiges Schweigen bis zum Ende der Veranstaltung."
+              "Es soll die sprechende Person vor der Gruppe gezielt bloßstellen, ohne auf Belege einzugehen."
             ],
             "correct_index": 0
           },
@@ -2456,7 +2456,7 @@
             "type": "binary_choice",
             "options": [
               "Kommunale Selbstverwaltung: Gemeinden regeln örtliche Belange eigenverantwortlich.",
-              "Das Recht jeder Gemeinde, eigene Zölle gegenüber Nachbarlandkreisen und Bundesländern einzuführen."
+              "Die bloße Ausführung staatlicher Weisungen durch das Rathaus ohne eigene politische Entscheidungsbefugnis vor Ort."
             ],
             "correct_index": 0
           },
@@ -2531,7 +2531,7 @@
             "type": "binary_choice",
             "options": [
               "25 000 Unterschriften samt Entwurf sowie Eintragung von 10 % der Wahlberechtigten.",
-              "Eine einzige Online-Umfrage unter tausend Studierenden ohne Vorlage eines Gesetzestextes."
+              "Bereits 25 000 Unterschriften für den Zulassungsantrag lösen unmittelbar den verbindlichen Volksentscheid ohne zweite Sammlung aus."
             ],
             "correct_index": 0
           },
@@ -2606,7 +2606,7 @@
             "type": "binary_choice",
             "options": [
               "Bei Neugliederung des Bundesgebiets nach Art. 29 GG sowie einer neuen Verfassung nach Art. 146 GG.",
-              "Für sämtliche jährlichen Bundeshaushalte sowie jede Ernennung einzelner Bundesminister."
+              "Bei jedem einfachen Bundesgesetz, sobald mindestens zehn Prozent der Wahlberechtigten eine Petition an den Bundestag zeichnen."
             ],
             "correct_index": 0
           },
@@ -2681,7 +2681,7 @@
             "type": "binary_choice",
             "options": [
               "Sie stärkt vertikale Gewaltenteilung, Bürgernähe, regionale Vielfalt und einen Ideenwettbewerb zwischen den Ländern.",
-              "Sie garantiert, dass jedes einzelne Gesetz im Land innerhalb von zwei Tagen ohne Abstimmung gilt."
+              "Sie garantiert stets schnellere und bundesweit vollkommen einheitliche Verwaltungsabläufe ohne jeden Koordinierungsaufwand."
             ],
             "correct_index": 0
           },
@@ -2757,7 +2757,7 @@
             "type": "binary_choice",
             "options": [
               "Ein klares Mandat, eigene Mittel wie ein Jugendbudget und eine verbindliche Ratsantwort.",
-              "Die Vorgabe, Ideen von Jugendlichen grundsätzlich geheim zu halten und nie im Stadtrat vorzustellen."
+              "Rein beratende Gesprächsrunden ohne eigenes Budget, festgelegtes Antragsrecht oder Antwortpflicht des Gemeinderats."
             ],
             "correct_index": 0
           },
@@ -2833,7 +2833,7 @@
             "type": "binary_choice",
             "options": [
               "Im eigenen Wirkungskreis entscheidet der Ort frei; im übertragenen führt er Gesetze aus.",
-              "Im eigenen Wirkungskreis erlässt der Gemeinderat landesweite Strafgesetze für ganz Deutschland."
+              "Im übertragenen Wirkungskreis legt der Gemeinderat frei über neue Satzungen, während der eigene nur Bundesgesetze vollzieht."
             ],
             "correct_index": 0
           },
@@ -2903,7 +2903,7 @@
             "type": "binary_choice",
             "options": [
               "Klimafolgen treffen oft Länder des Globalen Südens trotz geringer eigener Emissionen.",
-              "Weil jede Fabrik per Vertrag verpflichtet ist, ihre Emissionen genau innerhalb des Heimatlandkreises einzuschließen."
+              "Weil Umweltbelastungen globaler Lieferketten stets gleichmäßig im Verhältnis zum Anteil an den bisherigen Emissionen wirken."
             ],
             "correct_index": 0
           },
@@ -2978,7 +2978,7 @@
             "type": "binary_choice",
             "options": [
               "Trittbrettfahrer-Anreize: Vorreiter tragen Kosten allein, während globale Emissionen steigen.",
-              "Das Völkerrecht verbietet jedem einzelnen Staat den Bau nationaler Windräder und Solarflächen."
+              "Nationalstaaten können ihre eigenen Klima- und Sozialstandards ohne jedes Abstimmungsproblem auf alle Importländer zwingend ausdehnen."
             ],
             "correct_index": 0
           },
@@ -3128,7 +3128,7 @@
             "type": "binary_choice",
             "options": [
               "Die Resolution gilt nach ständiger UN-Praxis zu Art. 27 Abs. 3 UN-Charta als angenommen – nur ein Nein ist ein Veto.",
-              "Jede Stimmenthaltung führt automatisch zum Ausschluss des betroffenen Staates aus den Vereinten Nationen."
+              "Die Resolution ist vertagt, bis alle fünf ständigen Sicherheitsratsmitglieder mit ausdrücklichem Ja abstimmen."
             ],
             "correct_index": 0
           },
@@ -3150,8 +3150,8 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Prüfe das Handeln der Vereinten Nationen anhand von Legitimation, Entscheidungsfähigkeit und Durchsetzbarkeit in aktuellen Krisen.",
-          "concept": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte, und ohne eigene UN-Armee bleiben Kapitel-VI/VII-Einsätze von Truppen und Mitteln der Mitglieder abhängig.",
-          "sample_solution": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte, und ohne eigene UN-Armee bleiben Kapitel-VI/VII-Einsätze von Truppen und Mitteln der Mitglieder abhängig.",
+          "concept": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte; Kapitel VI regelt friedliche Streitbeilegung, und ohne eigene UN-Armee bleiben Blauhelm-Mandate wie Kapitel-VII-Sanktionen von Truppen und Mitteln der Mitglieder abhängig.",
+          "sample_solution": "Die universelle Charta verleiht hohe Legitimation, doch Veto-Einsätze im Sicherheitsrat blockieren Großmachtkonflikte; Kapitel VI regelt friedliche Streitbeilegung, und ohne eigene UN-Armee bleiben Blauhelm-Mandate wie Kapitel-VII-Sanktionen von Truppen und Mitteln der Mitglieder abhängig.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-legitimation-durchsetzung"
         }
       ]
@@ -3203,7 +3203,7 @@
             "type": "binary_choice",
             "options": [
               "Die bewusste Anpassung globaler Ideen, Technologien oder Märkte an regionale Besonderheiten und Bedürfnisse vor Ort.",
-              "Die vollständige Aufgabe sämtlicher regionaler Sprachen und Vereine zugunsten einer Welteinheitssprache."
+              "Die vollständige Rücknahme aller internationalen Verträge zugunsten rein nationaler Schutzzölle und Grenzkontrollen."
             ],
             "correct_index": 0
           },
@@ -3282,7 +3282,7 @@
             "type": "binary_choice",
             "options": [
               "Auf gegenseitige Verflechtung, die Kriege für beteiligte Staaten kostspielig macht.",
-              "Auf die Abschaffung sämtlichen internationalen Handels zugunsten autarker Einzelwirtschaften."
+              "Auf die Erwartung, dass ein einheitlicher Weltstaat künftig alle nationalen Regierungen und Parlamente vollständig ersetzt."
             ],
             "correct_index": 0
           },
@@ -3358,7 +3358,7 @@
             "type": "binary_choice",
             "options": [
               "Sie verbinden soziale, wirtschaftliche und ökologische Ziele untrennbar und verpflichten alle Länder weltweit bis 2030.",
-              "Sie legen für jedes Land verbindliche Strafsteuern fest, die ein Weltfinanzamt direkt eintreibt."
+              "Sie gelten als reines Entwicklungshilfeprogramm ausschließlich für Länder des Globalen Südens ohne Ziele für Industriestaaten."
             ],
             "correct_index": 0
           },
@@ -3427,25 +3427,25 @@
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
-          "question": "Welche doppelte Hürde legt Art. 108 UN-Charta für jede formelle Änderung des UN-Sicherheitsrats fest?",
-          "concept": "Eine Zweidrittelmehrheit der Generalversammlung UND die Ratifikation durch alle fünf ständigen Sicherheitsratsmitglieder.",
+          "question": "Welche doppelte Hürde legt Art. 108 UN-Charta für jede formelle Änderung der Charta und des UN-Sicherheitsrats fest?",
+          "concept": "Einen Zweidrittel-Beschluss der Generalversammlung UND die Ratifikation durch zwei Drittel aller Mitglieder einschließlich aller P5.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-reformvorschlaege",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "Eine Zweidrittelmehrheit der Generalversammlung UND die Ratifikation durch alle fünf ständigen Sicherheitsratsmitglieder.",
-              "Bereits eine einfache Mehrheit von zehn nichtständigen Mitgliedern im Sicherheitsrat allein."
+              "Einen Zweidrittel-Beschluss der Generalversammlung UND die Ratifikation durch zwei Drittel aller Mitglieder einschließlich aller P5.",
+              "Einen Zweidrittel-Beschluss der Generalversammlung allein ohne anschließende einzelstaatliche Ratifikation durch die P5."
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "Die alleinige Entscheidung des UN-Generalsekretärs nach Konsultation des Internationalen Gerichtshofs.",
-              "reason": "Verkennt die vertragliche Ratifikationshoheit der Mitgliedstaaten und P5."
+              "text": "Die bloße Zweidrittel-Mehrheit der Generalversammlung zusammen mit dem Präsidenten des Internationalen Gerichtshofs.",
+              "reason": "Verkennt das vertragliche Ratifikationsquorum von zwei Dritteln aller Mitglieder inklusive aller P5."
             },
             {
-              "text": "Einen gemeinsamen Volksentscheid aller Bürgerinnen und Bürger auf jedem Kontinent.",
-              "reason": "Erfindet ein plebiszitäres Weltverfahren, das in der UN-Charta fehlt."
+              "text": "Eine einfache Mehrheit im 15er-Sicherheitsrat sowie die anschließende Zustimmung von höchstens fünfzig UN-Mitgliedstaaten.",
+              "reason": "Unterschätzt sowohl die Zweidrittelmehrheit der Generalversammlung als auch das P5-Ratifikationsquorum."
             }
           ]
         },
@@ -3456,8 +3456,8 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Diskutiere einen Reformvorschlag für die UN (z. B. G4 oder Vetobegrenzung) vor dem Hintergrund der Komplexität nach Art. 108 UN-Charta.",
-          "concept": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, Vetoreformen zumindest Rechtfertigungsdruck; an Art. 108 UN-Charta und regionalen Rivalen scheiterten Charta-Änderungen bisher.",
-          "sample_solution": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, Vetoreformen zumindest Rechtfertigungsdruck; an Art. 108 UN-Charta und regionalen Rivalen scheiterten Charta-Änderungen bisher.",
+          "concept": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, während GV-Debatten nach jedem Veto (Res. 76/262) politischen Rechtfertigungsdruck erzeugen; an Art. 108 UN-Charta (Zweidrittel-Beschluss der GV plus Ratifikation durch zwei Drittel aller Mitglieder inkl. aller P5) scheiterten Charta-Änderungen bisher.",
+          "sample_solution": "G4 streben mehr regionale Gerechtigkeit an, „Uniting for Consensus“ mehr Rotationssitze, während GV-Debatten nach jedem Veto (Res. 76/262) politischen Rechtfertigungsdruck erzeugen; an Art. 108 UN-Charta (Zweidrittel-Beschluss der GV plus Ratifikation durch zwei Drittel aller Mitglieder inkl. aller P5) scheiterten Charta-Änderungen bisher.",
           "source_link": "https://academy.zam-os.org/politik-gymnasium-11/#lesson=pg11-un-reformvorschlaege"
         }
       ]
@@ -3514,7 +3514,7 @@
             "type": "binary_choice",
             "options": [
               "Regieren ohne Weltregierung durch Mehrebenen-Kooperation von Staaten, IOs und Zivilgesellschaft.",
-              "Die Errichtung eines zentralistischen Weltstaats unter Abschaffung aller nationalen Verfassungen."
+              "Eine überstaatliche Weltregierung mit direktem Weisungsrecht gegenüber allen nationalen Parlamenten."
             ],
             "correct_index": 0
           },
@@ -3590,7 +3590,7 @@
             "type": "binary_choice",
             "options": [
               "Bezahlbare Ersatzstoffe, ein Hilfsfonds und Handelsregeln gegen Trittbrettfahrer wirkten zusammen.",
-              "Weil das Protokoll sofort alle Kraftwerke, Flugzeuge und Autos weltweit für zehn Jahre stilllegte."
+              "Weil der Sicherheitsrat bei Verstößen sofort automatische militärische Sanktionen nach Kapitel VII verhängte."
             ],
             "correct_index": 0
           },

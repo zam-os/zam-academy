@@ -363,7 +363,7 @@ export function foederaleEbenenBayern(active = 0): ExplorerFigureOutput {
       },
       {
         head: "Bund & Bundesrat",
-        body: "Bundesweite Rahmengesetze\nLänderwirken im Bundesrat\nAsyl-, Straf- & Zivilrecht",
+        body: "Einheitliche Bundesgesetze\nLänderwirken im Bundesrat\nAsyl-, Straf- & Zivilrecht",
         colour: P.teal,
         detail:
           "Bundestag und Bundesrat regeln einheitliche Bundesaufgaben – die Länder bringen dort ihre Perspektive ein.",

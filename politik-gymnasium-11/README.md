@@ -22,7 +22,7 @@ Lernstand, gewählte Ausbildungsrichtung und eigene Texte bleiben ausschließlic
 
 ```sh
 npm ci
-npm run dev          # http://localhost:5353/politik-gymnasium-11/
+npm run dev          # http://localhost:5355/politik-gymnasium-11/
 npm run typecheck
 npm test
 npm run build

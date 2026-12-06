@@ -293,14 +293,14 @@ export function unReformHuerden(active = 0): ExplorerFigureOutput {
       },
       {
         head: "Vetobegrenzung",
-        body: "Begründungspflicht vor GV\nVerzicht bei Massengräueltaten\nOhne Charta-Umbau nutzbar",
+        body: "GV-Debatte nach Veto (Res. 76/262)\nFreiwilliger Verzicht (Vorschlag)\nOhne Charta-Umbau diskutiert",
         colour: P.green,
         detail:
           "Selbstbeschränkungen beim Veto erhöhen politischen Druck auf Blockierer bereits unter geltender UN-Charta.",
       },
       {
         head: "Hürde: Art. 108 UN-Charta",
-        body: "2/3 der Generalversammlung\nPLUS Ratifikation aller 5 P5\nFaktisches Reform-Veto",
+        body: "2/3 der Generalversammlung\nRatifikation: 2/3 aller Staaten\ninkl. aller 5 P5 (Reform-Veto)",
         colour: P.red,
         detail:
           "Solange jedes einzelne der fünf ständigen Mitglieder zustimmen muss, scheitern tiefgreifende Sitzreformen meist an Eigeninteressen.",

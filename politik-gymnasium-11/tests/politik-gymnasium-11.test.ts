@@ -365,6 +365,7 @@ describe("Coverage matrix, dual-track ZAM cell, and legacy proposal contract", (
     expect(cell.title).toBe(ZAM_CELL_TITLE);
     expect(publicContract.tileId).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(42);
+    expect(publicContract.atomIds).toHaveLength(42);
     expect(publicContract.lessonIds).toHaveLength(42);
     expect(publicContract.itemIds).toHaveLength(84);
 
@@ -381,6 +382,7 @@ describe("Coverage matrix, dual-track ZAM cell, and legacy proposal contract", (
       const atom = cell.atoms[i];
       const lesson = lessonById.get(atom.slug)!;
       expect(atom.slug).toBe(publicContract.lessonIds[i]);
+      expect(atom.id).toBe(publicContract.atomIds[i]);
       expect(atom.id).toMatch(ULID_RE);
       expect(allUlids.has(atom.id)).toBe(false);
       allUlids.add(atom.id);
