@@ -11,7 +11,7 @@ import {
   saveProgress,
   writingKey,
 } from "./storage/progress";
-import { renderVisual } from "./visuals";
+import { renderHeroAtlas, renderVisual } from "./visuals";
 import { showToast } from "./ui/toast";
 import {
   canAcceptSelfAssessment,
@@ -97,13 +97,19 @@ function status(lesson: Lesson): string {
 
 function renderPath(): string {
   const stats = completion(progress);
-  return `<section class="hero"><div><span class="eyebrow">11. KLASSE · GYMNASIUM</span><h1>Wie wir Geschichte<br>erinnern und bewegen</h1><p>Untersuche Geschichtsbilder, digitale Narrationen, Holocaustgedenken und Zeitzeugenberichte. Folge Migrationswegen nach Bayern und beurteile ihre Folgen.</p><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button></div><aside class="hero-note"><strong>Erinnerung und Migration</strong><ol class="hero-timeline"><li><time>Quelle</time> Herkunft und Perspektive</li><li><time>Narration</time> Auswahl und Wirkung</li><li><time>Migration</time> Motive und Wege</li><li><time>Aufnahme</time> Chancen und Barrieren</li></ol></aside></section>
+  const completedByArea = STAGES.map((stage) =>
+    LESSONS.filter((lesson) => lesson.lb === stage.lb && isComplete(progress, lesson.id)).length,
+  );
+  const totalsByArea = STAGES.map((stage) =>
+    LESSONS.filter((lesson) => lesson.lb === stage.lb).length,
+  );
+  return `<section class="hero"><div class="hero-copy"><h1>Wie wir Geschichte <br>erinnern und bewegen</h1><p>Untersuche Geschichtsbilder, digitale Narrationen, Holocaustgedenken und Zeitzeugenberichte. Folge Migrationswegen nach Bayern und beurteile ihre Folgen.</p><div class="hero-actions"><button type="button" class="button accent" data-open="${esc(progress.activeLessonId)}">${stats.completed ? "Weiterlernen" : "Loslegen"}</button><button type="button" class="button secondary" data-view="reference">Begriffe nachschlagen</button></div></div><div class="hero-visual">${renderHeroAtlas(completedByArea[0], completedByArea[1], totalsByArea[0], totalsByArea[1])}</div></section>
   <div class="path-heading"><h2>Dein Lernpfad</h2><p>${LESSONS.length} Lektionen · ${STAGES.length} Lernbereiche</p></div>
   <div class="stages">${STAGES
     .map((stage) => {
       const lessons = LESSONS.filter((lesson) => lesson.lb === stage.lb);
       const complete = lessons.filter((lesson) => isComplete(progress, lesson.id)).length;
-      return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><span class="eyebrow">LERNBEREICH ${stage.lb}</span><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
+      return `<section class="stage" data-lb="${stage.lb}"><div class="stage-header"><span class="stage-icon" aria-hidden="true">${stage.icon}</span><div><span class="stage-kicker">Lernbereich ${stage.lb} · ${stage.hours} Stunden</span><h3>${esc(stage.shortTitle)}</h3></div><span class="stage-count">${complete} / ${lessons.length}</span></div><div class="stage-progress" role="progressbar" aria-label="${esc(stage.shortTitle)} abgeschlossen" aria-valuemin="0" aria-valuemax="${lessons.length}" aria-valuenow="${complete}"><span style="--progress:${complete / lessons.length}"></span></div><ol>${lessons.map((lesson) => `<li><button type="button" class="lesson-link ${isComplete(progress, lesson.id) ? "complete" : ""}" data-open="${lesson.id}"><span class="lesson-dot" aria-hidden="true">${isComplete(progress, lesson.id) ? "✓" : "·"}</span><span><strong>${esc(lesson.title)}</strong><small>${esc(lesson.period)}</small></span><span class="lesson-status">${status(lesson)}</span></button></li>`).join("")}</ol></section>`;
     })
     .join(
       "",

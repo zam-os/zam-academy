@@ -9,7 +9,10 @@ Erinnerung an Holocaust bzw. Shoa und DDR-Zeitzeugnisse. Sechs Lektionen
 verfolgen Migration in Bayern von der Frühen Neuzeit bis zum 20. Jahrhundert.
 
 Jede Lektion verbindet drei Erklärungsabschnitte, einen Schnellcheck, eine
-lokale Quellen- oder Kategorienwerkstatt und zwei Schreibaufgaben. Level 1
+lokale Quellen- oder Kategorienwerkstatt, eine auf den Gegenstand abgestimmte
+Visualisierung und zwei Schreibaufgaben. Prozessflüsse, Perspektivenlinsen,
+Vergleiche, Routen und Chronologien helfen beim historischen Denken statt nur
+zu dekorieren. Level 1
 arbeitet mit Leitfragen; Level 2 überträgt die Kriterien auf einen neuen Fall.
 Die Werkstätten beginnen ungelöst und enthalten erreichte Vergleichslösungen,
 Quellenkritik oder eine kontrollierbare Zeitleiste. Persönliche Texte werden
