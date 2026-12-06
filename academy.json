@@ -6,7 +6,8 @@
     { "id": "realschule", "name": "Realschule", "wo": "an der Realschule", "short": "Real", "from": 5, "to": 10 },
     { "id": "gymnasium", "name": "Gymnasium", "wo": "am Gymnasium", "short": "Gym", "from": 5, "to": 13 },
     { "id": "mittelschule", "name": "Mittelschule", "wo": "an der Mittelschule", "short": "MS", "from": 5, "to": 10 },
-    { "id": "fosbos", "name": "FOS / BOS", "wo": "an der FOS / BOS", "short": "FOS/BOS", "from": 11, "to": 13 }
+    { "id": "fos", "name": "Fachoberschule", "wo": "an der Fachoberschule", "short": "FOS", "from": 11, "to": 13 },
+    { "id": "bos", "name": "Berufsoberschule", "wo": "an der Berufsoberschule", "short": "BOS", "from": 12, "to": 13 }
   ],
   "bereiche": [
     { "id": "sprachen", "name": "Sprachen", "glyph": "Aa" },
