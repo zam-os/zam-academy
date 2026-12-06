@@ -1,7 +1,7 @@
 {
   "$schema": "https://zam.app/schemas/v1/kvt-tile.json",
   "tile_id": "zam-academy:latein-gymnasium-10",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "title": "Latein 10 Gymnasium · 1./2. Fremdsprache (ZAM Academy)",
   "description": "Originallektüre mit Cicero, Plinius, Catull, Ovid, Einhard, Legenda aurea, Carmina Burana, Piccolomini und dem Augsburger Siegesaltar. 41 Lektionen zu Text, Kultur, Sprache und Methode mit 123 verknüpften ZAM-Karten.",
   "publisher": "ZAM Academy",
@@ -1986,6 +1986,9 @@
         {
           "id": "01M926YH70AK0P7KB9Z42GC4DE",
           "slug": "l10-distichon-check",
+          "replaces": [
+            "01K8GAC0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

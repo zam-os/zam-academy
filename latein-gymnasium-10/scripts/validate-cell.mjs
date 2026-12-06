@@ -8,23 +8,12 @@ const zam = await import(process.env.ZAM_CORE ?? "zam-core");
 const tile = JSON.parse(
 	readFileSync(new URL("../cell.json", import.meta.url), "utf8"),
 );
-const legacy = JSON.parse(
-	readFileSync(
-		new URL(
-			"../tests/fixtures/de-by-gymnasium-10-latein-philosophie-seneca-ovid-metamorphosen-kvt.json",
-			import.meta.url,
-		),
-		"utf8",
-	),
-);
 assert.deepEqual(tile.retired_items ?? [], []);
-for (const atom of tile.atoms)
-	for (const item of atom.practice_items)
-		assert.equal(item.replaces, undefined, `${item.slug} must not replace before approval`);
+// The approved history transfer from the legacy Grade 10 cell is checked by
+// scripts/validate-migration.mjs.
 
 const dir = mkdtempSync(join(tmpdir(), "zam-latein10-"));
 const items = tile.atoms.flatMap((a) => a.practice_items);
-const legacyItems = legacy.atoms.flatMap((a) => a.practice_items);
 let db;
 try {
 	db = await zam.openDatabase({
@@ -76,28 +65,4 @@ try {
 } finally {
 	if (db) await db.close();
 	rmSync(dir, { recursive: true, force: true });
-}
-
-// The proposal moves no history: installed beside the old Grade 10 cell, all four old cards stay active.
-const beside = mkdtempSync(join(tmpdir(), "zam-latein10-legacy-"));
-let db2;
-try {
-	db2 = await zam.openDatabase({
-		dbPath: join(beside, "library.db"),
-		initialize: true,
-		useConfiguredCloud: false,
-	});
-	await zam.installKvtTile(db2, legacy);
-	await zam.installKvtTile(db2, tile);
-	for (const item of legacyItems) {
-		const token = await zam.getTokenById(db2, item.id);
-		assert.ok(token, item.id);
-		assert.equal(token.deprecated_at, null, `${item.id} stays active while the mapping is a proposal`);
-	}
-	console.log(
-		"ok: beside the legacy cell all 4 old Grade 10 cards stay active; the cell declares no replaces and no retired_items.",
-	);
-} finally {
-	if (db2) await db2.close();
-	rmSync(beside, { recursive: true, force: true });
 }
