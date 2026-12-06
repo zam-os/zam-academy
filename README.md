@@ -74,6 +74,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Physik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU) | [`physik-fos-11/`](physik-fos-11/) | Built by Pages on merge | `zam-academy:physik-fos-11` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
+| Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -275,6 +276,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
+# Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
 # Geographie 7 Realschule: cd geographie-realschule-7 (dev server on :5287)
@@ -607,3 +609,16 @@ Teacher review remains open (`version: "0.1"`). See
 [curriculum and legacy inventory](docs/geschichte-gymnasium-11-coverage.md).
 
 The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lernbereiche (`B11 LB 1`–`8`, Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie — ABU) of the Bavarian LehrplanPLUS FOS 11 across 34 lessons, 34 interactive four-part SVG scenes, 16 live-updating SVG labs (three goals each), 68 two-level writing tasks (`biologie_fos11_academy_progress_v1`), and 102 linked ZAM cards (`136` unique ULIDs): scientific inquiry, validity and fpA reflection, characteristics of life, taxonomy and evolution, prokaryotic vs. eukaryotic cells, membranes and osmosis, microbiology, fermentation and hygiene, carbohydrates, lipids, proteins and balanced nutrition, cell cycle, mitosis and semiconservative replication, innate and adaptive immunity, vaccination, HIV, blood groups and allergies, plus biological lab practice (microscopy, sterile technique, photosynthesis, leaf pigments, statistics, water/soil ecology and plant systematics). Its [coverage matrix](biologie-fos-11/coverage.json) checks all 47 verbatim LehrplanPLUS rows (`31` `implemented`, `16` `supported`, `0` not found); no legacy `de-by` FOS Biology cells exist in ZAM, so the cell ships without `replaces-de-by.json` or `replaces`/`retired_items`. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/biologie-fos-11-coverage.md).
+
+The [Chemie 11 Fachoberschule package](chemie-fos-11/) follows the three
+LehrplanPLUS Fachlehrpläne for Chemie 11 at the FOS: Technik (T), ABU and
+Sozialwesen (S). The learner chooses the Ausbildungsrichtung on the learning
+path; 49 lessons in eight stages give T 43, ABU 41 and S 36 lessons (S has
+Biomoleküle instead of Stöchiometrie and Chemisches Praktikum). Each lesson
+has an interactive model with three goals and exercises on two levels
+(`chemie_fos11_academy_progress_v1`). `node scripts/check-curriculum.mjs` in
+the package checks all 143 competence rows verbatim against the stored page
+snapshots (T 52, ABU 51, S 40; 0 not found). The cell has 49 atoms and 147
+cards; no legacy `de-by` cells exist for FOS Chemie, so it declares no
+`replaces`. Teacher review remains open (`version: "0.0"`). See
+[curriculum and coverage](docs/chemie-fos-11-coverage.md).
