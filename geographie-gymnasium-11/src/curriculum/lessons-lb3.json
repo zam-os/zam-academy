@@ -10,9 +10,9 @@
       "Östlich der Rocky Mountains dachen die weiten, leicht geneigten Great Plains in die fruchtbaren Central Lowlands und das riesige Flusssystem des Mississippi-Missouri ab. Den Ostrand begrenzen das deutlich ältere, stärker abgetragene Mittelgebirge der Appalachen sowie die breiten atlantischen und golfseitigen Küstenebenen.",
       "Diese Nord-Süd-Anordnung steuert das Klima dramatisch: Im Westen zwingen Küstengebirge und Rockies feuchte Pazifikluft zum Aufsteigen und Abregnen (Steigungsregen im Luv) und erzeugen im Regenschatten (Lee) Trockenbecken wie das Great Basin sowie eine ausgeprägte Trockengrenze entlang etwa 100° W. Zugleich fehlt im Zentrum jedes West-Ost-Quergebirge wie die europäischen Alpen: Arktische Kaltluft aus Kanada und feuchtwarme Tropenluft vom Golf von Mexiko strömen ungehindert durch den mittleren Kontinent und verursachen schroffe Temperaturstürze und Starkwetterlagen."
     ],
-    "workedExample": "Fährst du bei 40° N von West nach Ost, erlebst du an der Küste Kaliforniens bzw. Oregons feuchtes Luv-Klima (bis 1500 mm), im Großen Becken hinter der Sierra Nevada aride Verhältnisse (oft unter 250 mm), in den westlichen Great Plains halbtrockene Kurzgrasprärie (rund 400 mm) und erst am unteren Mississippi wieder feuchtes subtropisches Klima (über 1100 mm).",
+    "workedExample": "Fährst du bei 40° N von West nach Ost, erlebst du an der Küste Nordkaliforniens feuchtes Luv-Klima (bis 1500 mm), im Großen Becken hinter der Sierra Nevada aride Verhältnisse (oft unter 250 mm), in den westlichen Great Plains halbtrockene Kurzgrasprärie (rund 400 mm) und nach den Appalachen an der Atlantikküste (etwa New Jersey) wieder feucht-gemäßigtes Klima (über 1100 mm).",
     "takeaway": "Nord-Süd-streichende Gebirge schaffen in den USA scharfe Luv-Lee-Kontraste im Westen und einen freien Korridor für polare wie tropische Luftmassen in der Mitte.",
-    "sourceIds": ["lehrplan", "natural-earth", "noaa", "bpb-usa"],
+    "sourceIds": ["lehrplan", "natural-earth", "nasa-climate", "bpb-usa"],
     "figures": ["usa-naturraum-karte"],
     "lab": "usa-relief-klima",
     "quiz": {
@@ -85,12 +85,12 @@
     "intro": "Reiche Böden, Küstenhäfen und Rohstoffe treffen in den USA auf Tornados, Hurrikane, Dürren und Erdbeben – was macht einzelne Räume besonders verwundbar?",
     "paragraphs": [
       "Kaum ein Staat besitzt so vielseitige naturräumliche Gunstfaktoren wie die USA: riesige fruchtbare Steppenböden im Mittleren Westen, milde Küsten- und Sonnengürtellagen im Süden, bedeutende Kohle-, Erdgas- und Erdölvorkommen sowie naturgeschützte Tiefwasserhäfen an Atlantik, Golf und Pazifik.",
-      "Diesen Stärken stehen jedoch massive Ungunstfaktoren und Naturgefahren gegenüber. In der ‚Tornado Alley‘ der Plains treffen kalte Trockenluft aus den Rockies und feuchte Warmluft vom Golf aufeinander und bilden gewaltige Gewitter-Superzellen. An Golf- und Südatlantikküste wüten im Spätsommer und Herbst Hurrikane mit Sturmfluten und Starkregen.",
+      "Diesen Stärken stehen jedoch massive Ungunstfaktoren und Naturgefahren gegenüber. In der ‚Tornado Alley‘ der Plains treffen drei Luftmassen aufeinander: kalte trockene Luft aus dem Norden (Kanada), heiße trockene Absinkluft aus dem Südwesten bzw. den Rockies (Dryline) und feuchtwarme Luft vom Golf von Mexiko – gemeinsam lösen sie gewaltige Gewitter-Superzellen aus. An Golf- und Südatlantikküste wüten im Spätsommer und Herbst Hurrikane mit Sturmfluten und Starkregen.",
       "Im Westen bedrohen tektonische Spannungen entlang der San-Andreas-Transformstörung in Kalifornien Millionenmetropolen durch Erdbeben, während mehrjährige Dürren und Hitzewellen die Waldbrandgefahr drastisch steigern. Wie verletzlich (vulnerabel) ein Raum ist, hängt aber nicht nur von der Naturgewalt ab, sondern auch von Besiedlungsdichte, Bauweise, Frühwarnsystemen, Versicherungsschutz und sozialer Absicherung der Bevölkerung."
     ],
     "workedExample": "Trifft ein Hurrikan auf eine flache Golfküstenstadt (z. B. New Orleans in Tieflage unter dem Meeresspiegel), verstärken versiegelte Flächen, abgesunkene Schutzdeiche und fehlende Evakuierungsmittel ärmerer Haushalte das Naturereignis zur sozialen Katastrophe.",
     "takeaway": "Die USA verbinden reiche Naturgunst mit tektonischen und klimatischen Risiken; die reale Vulnerabilität hängt maßgeblich von Schutzbauten, Besiedlung und Vorsorge ab.",
-    "sourceIds": ["lehrplan", "usgs-hazards", "noaa", "bpb-usa"],
+    "sourceIds": ["lehrplan", "usgs-hazards", "nasa-climate", "bpb-usa"],
     "figures": ["usa-naturgefahren"],
     "quiz": {
       "question": "Welche beiden Hauptfaktoren lösen entlang der kalifornischen Pazifikküste schwere Erdbebengefahren aus?",
@@ -167,7 +167,7 @@
     ],
     "workedExample": "Im Modell des Ogallala-Aquifers entnehmen alte Hochdruck-Sprinkler bei enger Mais-Monokultur deutlich mehr Wasser als die jährliche Neubildung von rund 20 mm; der Grundwasserspiegel fällt sichtbar, und die Bodenerosion steigt – während präzise Tröpfchen- bzw. Niederdrucksysteme plus Fruchtwechsel den Verlust bremsen.",
     "takeaway": "Vertikale und horizontale Integration steigern die Erträge des US-Agrobusiness enorm, gefährden aber bei Übernutzung Böden, Grundwasser (Ogallala) und Gewässer.",
-    "sourceIds": ["lehrplan", "bpb-usa", "uba-wasser", "usgs-hazards"],
+    "sourceIds": ["lehrplan", "bpb-usa", "uba-wasser", "nasa-earth"],
     "figures": ["agrobusiness-integration"],
     "lab": "agrobusiness-wasser",
     "quiz": {

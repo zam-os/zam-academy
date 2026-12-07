@@ -132,10 +132,16 @@ export const kontinentalklimaLabor: LabDef = {
   render: (s) => {
     const dist = num(s, "distKm");
     const summer = num(s, "summerWarmth");
-    const janWest = 6;
-    const janMoskau = Math.round(6 - (Math.min(2800, dist) / 2800) * 14);
     const janEast = Math.round(6 - (dist / 6200) * 45);
     const amp = summer - janEast;
+    const eastLabel =
+      dist <= 1200
+        ? "Messstation\n(Übergang)"
+        : dist <= 3200
+          ? "Messstation\n(Westsibirien)"
+          : dist <= 4700
+            ? "Messstation\n(Mittelsibirien)"
+            : "Messstation\n(Ostsibirien)";
     const zone =
       janEast < -28
         ? "Extrem kontinentale Taiga / Permafrost"
@@ -144,10 +150,10 @@ export const kontinentalklimaLabor: LabDef = {
           : "Kontinentales Binnenland";
     return (
       range("distKm", "Entfernung vom Atlantik", dist, 200, 6200, 500, `${fmtDe(dist, 0)} km`) +
-      range("summerWarmth", "Julimittel im Binnenland", summer, 14, 24, 1, `${fmtDe(summer, 0)} °C`) +
-      continentalClimateSvg(janWest, janMoskau, janEast, 17, summer, summer) +
+      range("summerWarmth", "Julimittel an der Messstation", summer, 14, 24, 1, `${fmtDe(summer, 0)} °C`) +
+      continentalClimateSvg(6, -8, janEast, 17, 19, summer, eastLabel) +
       readout(
-        `Ost-Station Januar: <strong>${fmtDe(janEast, 0)} °C</strong> · Jahresamplitude: <strong>${fmtDe(amp, 0)} K</strong> · Zone: ${zone}`,
+        `Messstation (${fmtDe(dist, 0)} km) Januar: <strong>${fmtDe(janEast, 0)} °C</strong> · Jahresamplitude: <strong>${fmtDe(amp, 0)} K</strong> · Zone: ${zone}`,
         janEast < -34 ? "warn" : "",
       )
     );
@@ -290,6 +296,10 @@ export const wasserbauAbwaegung: LabDef = {
   },
 };
 
+function computeOceaniaRisk(hazard: number, schutz: number): number {
+  return Math.max(10, Math.min(100, Math.round(25 + hazard * 1.05 - schutz * 0.35)));
+}
+
 export const vulnerabilitaetOzeanien: LabDef = {
   id: "vulnerabilitaet-ozeanien",
   title: "Vulnerabilität in Atollstaaten und Australien testen",
@@ -298,12 +308,12 @@ export const vulnerabilitaetOzeanien: LabDef = {
   initial: () => ({ mode: "atoll", hazard: 30, schutz: 20 }),
   goals: [
     {
-      text: "Löse beim Atoll eine kritische Versalzung aus (Meeresspiegel ≥ 60 cm, Vulnerabilität ≥ 75 %).",
-      reached: (s) => str(s, "mode") === "atoll" && num(s, "hazard") >= 60 && Math.max(5, Math.min(100, Math.round(num(s, "hazard") * 1.15 - num(s, "schutz") * 0.6 + 15))) >= 75,
+      text: "Löse beim Atoll eine kritische Versalzung aus (Meeresspiegel ≥ 60 cm, Vulnerabilität ≥ 80 %).",
+      reached: (s) => str(s, "mode") === "atoll" && num(s, "hazard") >= 60 && computeOceaniaRisk(num(s, "hazard"), num(s, "schutz")) >= 80,
     },
     {
-      text: "Drücke die Atoll-Vulnerabilität trotz ≥ 40 cm Anstieg über Küstenschutz (≥ 70 %) auf ≤ 25 %.",
-      reached: (s) => str(s, "mode") === "atoll" && num(s, "hazard") >= 40 && num(s, "schutz") >= 70 && Math.max(5, Math.min(100, Math.round(num(s, "hazard") * 1.15 - num(s, "schutz") * 0.6 + 15))) <= 25,
+      text: "Dämpfe die Atoll-Vulnerabilität bei mindestens 40 cm Anstieg durch starken Küstenschutz (≥ 70 %) auf unter 45 % – beachte, dass das Restrisiko hoch bleibt.",
+      reached: (s) => str(s, "mode") === "atoll" && num(s, "hazard") >= 40 && num(s, "schutz") >= 70 && computeOceaniaRisk(num(s, "hazard"), num(s, "schutz")) < 45,
     },
     {
       text: "Wechsle nach Australien und simuliere hohe Dürre- und Brandgefahr (≥ 60 Pkt.).",
@@ -319,7 +329,7 @@ export const vulnerabilitaetOzeanien: LabDef = {
     const mode = str(s, "mode") as "atoll" | "australien";
     const hazard = num(s, "hazard");
     const schutz = num(s, "schutz");
-    const riskIdx = Math.max(5, Math.min(100, Math.round(hazard * 1.15 - schutz * 0.6 + 15)));
+    const riskIdx = computeOceaniaRisk(hazard, schutz);
     return (
       choice("mode", "Raumbeispiel wählen", mode, [
         ["atoll", "Atollstaat (Meeresspiegel)"],
@@ -330,7 +340,7 @@ export const vulnerabilitaetOzeanien: LabDef = {
       oceaniaVulnerabilitySvg(mode, hazard, schutz, riskIdx) +
       readout(
         `Aktuelle Vulnerabilität: <strong>${fmtDe(riskIdx, 0)} %</strong> · Anpassungsschutz: <strong>${fmtDe(schutz, 0)} %</strong>`,
-        riskIdx >= 75 ? "warn" : riskIdx <= 25 ? "good" : "",
+        riskIdx >= 80 ? "warn" : schutz >= 70 && riskIdx < 45 ? "good" : "",
       )
     );
   },

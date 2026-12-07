@@ -217,7 +217,7 @@ export const EXPLORERS: Record<string, ExplorerSpec> = {
     caption: "Tektonik im Westen, Luftmassenkollision im Zentrum und warme Küstenmeere im Süden erzeugen unterschiedliche Risiken.",
     parts: [
       { label: "1. Kalifornien (Tektonik/Dürre)", detail: "Die San-Andreas-Transformstörung droht mit schweren Beben, während Hitzewellen und Trockenheit Großbrände befeuern." },
-      { label: "2. Tornado Alley", detail: "Über den offenen Plains prallen Kaltluft aus Nord und feuchte Golfluft aufeinander und bilden zerstörerische Superzellen." },
+      { label: "2. Tornado Alley", detail: "Über den Plains treffen kalte Luft aus Kanada, trockene Luft aus dem Südwesten/Rockies und feuchtwarme Golfluft aufeinander." },
       { label: "3. Golfküste (Hurrikane)", detail: "Warmes Golfwasser speist Spätsommer-Hurrikane mit Sturmfluten – flache Küstenstädte sind besonders verwundbar." },
     ],
     draw: (active) =>

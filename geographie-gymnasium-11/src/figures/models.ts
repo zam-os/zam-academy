@@ -251,12 +251,13 @@ export function continentalClimateSvg(
   julWest = 17,
   julMoskau = 19,
   julJakutsk = 19,
+  eastName = "Jakutsk\n(Extrem)",
 ): string {
   const stations = [
     { name: "Brest\n(Atlantik)", jan: janWest, jul: julWest, x: 105 },
     { name: "Berlin\n(Übergang)", jan: Math.round((janWest + janMoskau) / 2), jul: 19, x: 225 },
     { name: "Moskau\n(Kontinental)", jan: janMoskau, jul: julMoskau, x: 350 },
-    { name: "Jakutsk\n(Extrem)", jan: janJakutsk, jul: julJakutsk, x: 475 },
+    { name: eastName, jan: janJakutsk, jul: julJakutsk, x: 475 },
   ];
   const y0 = 114; // 0 °C
   const scale = 2.4; // 1 °C = 2,4 px -> +25°C = 54, -45°C = 222
@@ -453,7 +454,7 @@ export function oceaniaVulnerabilitySvg(
         label(146, 174, "Salzwasser verdrängt Süßwasserlinse", "lbl tiny strong") +
         comparisonRow("Gesamtvulnerabilität", riskIdx, 1, 288, 68) +
         comparisonRow("Schutzwirkung (Mangroven/Tanks)", protection, 0, 288, 128) +
-        label(290, 226, "Schützt man Küstenmangroven und Regenwassertanks, bleibt Grundversorgung länger stabil.", "lbl tiny muted"),
+        label(290, 226, "Mangroven und Regenwassertanks dämpfen Schäden spürbar, ersetzen aber keinen globalen Klimaschutz.", "lbl tiny muted"),
     );
   }
   return svg(
