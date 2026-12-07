@@ -69,4 +69,16 @@ Erklärvideos folgen gemäß `AGENTS.md` Abschnitt 4 in einem eigenen Schritt; d
 
 Im Verzeichnis `tests/fixtures/curriculum` von zam-os/zam (Baum von `main`, abgerufen am 7.12.2026 mit `gh api repos/zam-os/zam/contents/tests/fixtures/curriculum --paginate`) liegt keine `de-by`-Zelle für Deutsch an der Fachoberschule oder Berufsoberschule. Das Paket hat deshalb kein `replaces-de-by.json`, kein `retired_items` und kein `scripts/validate-migration.mjs`; die Zelle deklariert keine `replaces`, und `scripts/validate-cell.mjs` prüft Einschreibung, Idempotenz und Voraussetzungskanten ohne Migration.
 
-Frage an Thomas: Liegt in zam-os/zam doch eine Deutsch-Zelle für die FOS oder eine BOS-Deutsch-Zelle mit Themen der FOS 11, deren Karten hier abgelöst werden müssten? Solange das offen ist, bleibt die Zelle ohne `replaces`.
+Im selben Verzeichnis liegen drei `de-by`-Deutsch-Zellen des Gymnasiums, deren Themen in die FOS 11 ragen (Fixture-Dateien in `tests/fixtures/curriculum`):
+
+| Datei | Thema | Bezug zur FOS 11 |
+| --- | --- | --- |
+| `de-by-gymnasium-11-deutsch-romantik-sehnsucht-schauerromantik-realismus-kvt.json` | Romantik, Schauerromantik, Realismus | vermutlich kein Kandidat: der FOS-Plan verlangt Literatur des 20. und 21. Jahrhunderts |
+| `de-by-gymnasium-12-deutsch-literatur-der-moderne-kafka-verwandlung-thomas-mann-kvt.json` | Kafka, Die Verwandlung; Thomas Mann | die Lektion `dfos11-ganzschrift-lektuere` verweist auf Die Verwandlung, und ihr Beispiel-Leseplan folgt dem Plot dieser Erzählung |
+| `de-by-gymnasium-13-deutsch-gegenwartsliteratur-erinnerungskultur-schlink-vorleser-postmoderne-kvt.json` | Gegenwartsliteratur, Erinnerungskultur | das Paket hat eine eigene Lektion `dfos11-gegenwartsliteratur-leitideen` |
+
+Aufgenommen wurde keine dieser drei Zellen: Sie gehören zu einer anderen Schulart und zu anderen Jahrgangsstufen, und die FOS-11-Zelle ersetzt keine Gymnasium-Karten. Zwölf Lektionen verweisen auf Kafkas Texte als Weiterlesen-Hinweise (`sourceIds`); die Beispieltexte der Lektionen sind eigene.
+
+Entscheidung von Thomas am 7.12.2026: Alle drei Gymnasium-Zellen bleiben außen (C, keep-active). Die Zelle `zam-academy:deutsch-fos-11` deklariert deshalb weder `replaces` noch `retired_items`, und es gibt weiterhin kein `replaces-de-by.json`.
+
+Offen bleibt nur die Bestandsfrage, ob in zam-os/zam inzwischen eine Deutsch-Zelle für die FOS oder eine BOS-Deutsch-Zelle mit Themen der FOS 11 liegt. Der Abgleich vom 7.12.2026 fand keine; solange das so ist, bleibt die Zelle ohne `replaces`.

@@ -193,6 +193,27 @@ describe("Interactive visual examples", () => {
 		}
 	});
 
+	it("keeps the labels of a five-station timeline on alternating rows", () => {
+		for (const lesson of byKind("timeline")) {
+			const points = lesson.visual.timeline?.points ?? [];
+			const svg = model(lesson.id, -1);
+			const rows = [
+				...svg.matchAll(/<text class="timeline-label" x="[^"]*" y="(\d+)"/g),
+			].map((match) => Number(match[1]));
+			expect(rows).toHaveLength(points.length);
+			if (points.length > 4) {
+				// On one row the labels of neighbouring stations ran into each other.
+				expect(rows).toEqual(
+					points.map((_, index) => (index % 2 === 1 ? 100 : 68)),
+				);
+				expect(svg).toContain('viewBox="0 0 440 124"');
+			} else {
+				expect(new Set(rows)).toEqual(new Set([68]));
+				expect(svg).toContain('viewBox="0 0 440 96"');
+			}
+		}
+	});
+
 	it("branches every comparison from its root and chains the sentence blocks", () => {
 		for (const lesson of byKind("comparison")) {
 			expect(lesson.visual.initial.blocks[0]?.label.length).toBeGreaterThan(0);

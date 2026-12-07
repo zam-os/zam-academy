@@ -122,13 +122,13 @@ const FIGURE_POSITIONS: Record<number, [number, number][]> = {
 	],
 };
 
-function splitTwoLines(text: string): [string, string] {
-	if (text.length <= 14) return [text, ""];
+function splitTwoLines(text: string, maxLen = 17): [string, string] {
+	if (text.length <= Math.min(14, maxLen)) return [text, ""];
 	const mid = Math.ceil(text.length / 2);
 	let split = text.lastIndexOf(" ", mid + 3);
 	if (split <= 0) split = text.indexOf(" ", mid - 3);
-	if (split <= 0) return [svgText(text, 17), ""];
-	return [svgText(text.slice(0, split), 17), svgText(text.slice(split + 1), 17)];
+	if (split <= 0) return [svgText(text, maxLen), ""];
+	return [svgText(text.slice(0, split), maxLen), svgText(text.slice(split + 1), maxLen)];
 }
 
 /** Figures on fixed places; the selected step marks one relation. */
@@ -186,6 +186,12 @@ export function timeline(data: TimelineData, selection: number): string {
 			: count === 3
 				? [78, 220, 362]
 				: data.points.map((_, i) => 60 + (i * 320) / Math.max(1, count - 1));
+	// Five stations leave 80 units between neighbours, too little for a two-line
+	// label. Their labels therefore alternate between two rows, so that only
+	// every second label shares a row and none runs into its neighbour.
+	const staggered = count > 4;
+	const rowY = (index: number) => (staggered && index % 2 === 1 ? 100 : 68);
+	const height = staggered ? 124 : 96;
 	const segments = xs
 		.slice(0, -1)
 		.map(
@@ -197,11 +203,11 @@ export function timeline(data: TimelineData, selection: number): string {
 		.map((point, index) => {
 			const cx = xs[index];
 			const isActive = index === active;
-			const [l1, l2] = splitTwoLines(point);
-			return `<g class="model-time-point ${isActive ? "time-active" : ""}" data-time-point="${index}" data-active="${isActive}">${isActive ? `<circle class="timeline-halo" cx="${cx}" cy="34" r="20"/>` : ""}<circle class="timeline-dot" cx="${cx}" cy="34" r="14"/><text class="timeline-num" x="${cx}" y="38" text-anchor="middle">${index + 1}</text><text class="timeline-label" x="${cx}" y="68" text-anchor="middle">${esc(l1)}${l2 ? `<tspan x="${cx}" dy="15">${esc(l2)}</tspan>` : ""}</text></g>`;
+			const [l1, l2] = splitTwoLines(point, staggered ? 18 : 17);
+			return `<g class="model-time-point ${isActive ? "time-active" : ""}" data-time-point="${index}" data-active="${isActive}">${isActive ? `<circle class="timeline-halo" cx="${cx}" cy="34" r="20"/>` : ""}<circle class="timeline-dot" cx="${cx}" cy="34" r="14"/><text class="timeline-num" x="${cx}" y="38" text-anchor="middle">${index + 1}</text><text class="timeline-label" x="${cx}" y="${rowY(index)}" text-anchor="middle">${esc(l1)}${l2 ? `<tspan x="${cx}" dy="15">${esc(l2)}</tspan>` : ""}</text></g>`;
 		})
 		.join("");
-	return `<svg class="timeline-svg" viewBox="0 0 440 96" role="img" aria-label="${esc(`Ablauf: ${data.points.join(", ")}`)}">${segments}${nodes}</svg>`;
+	return `<svg class="timeline-svg" viewBox="0 0 440 ${height}" role="img" aria-label="${esc(`Ablauf: ${data.points.join(", ")}`)}">${segments}${nodes}</svg>`;
 }
 
 /** Live branching SVG for comparison lessons. */

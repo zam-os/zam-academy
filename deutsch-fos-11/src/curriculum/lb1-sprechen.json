@@ -9,7 +9,7 @@
 		],
 		"paragraphs": [
 			"Wer einem längeren Beitrag folgt, hält drei Ebenen auseinander: die Aussage (Was wird behauptet?), die Intention (Was will die sprechende Person erreichen?) und die Argumentation (Womit wird die Aussage gestützt?). Nonverbale und paraverbale Signale wie Blick, Gestik, Stimmlage und Tempo verraten zusätzlich, ob ein Beitrag sachlich, ironisch oder drängend gemeint ist. Eine Mitschrift hält diese Ebenen getrennt fest, damit du später genau auf den Kern antwortest.",
-			"Beispiel aus einer Podiumsdiskussion an der Fachoberschule: Mara spricht sich gegen ein verpflichtendes Praktikum in der Vorklasse aus. Sie nennt den Zeitdruck durch die vielen Klausuren, verweist auf Erfahrungen aus der zehnten Klasse und schlägt vor, Praktika in die Ferien zu legen. Deine Mitschrift notiert Aussage, Absicht, Adressaten und Stützung. Auf dieser Grundlage formulierst du ein Feedback, das zuerst den Kern wiedergibt und dann einen konkreten Vorschlag macht."
+			"Beispiel aus einer Podiumsdiskussion an der Fachoberschule: Mara spricht sich gegen ein verpflichtendes Praktikum in der Vorklasse aus. Sie nennt den Zeitdruck durch die vielen Klausuren, verweist auf Erfahrungen aus der zehnten Klasse und schlägt vor, Praktika in die Ferien zu legen. Deine Mitschrift notiert Aussage, Intention, Argumentation und die Signale der Stimme. Auf dieser Grundlage formulierst du ein Feedback, das zuerst den Kern wiedergibt und dann einen konkreten Vorschlag macht."
 		],
 		"material": "Gesprächsbeitrag von Mara (zum Vorlesen):\n„Ich bin gegen ein verpflichtendes Praktikum in der elften Klasse. Wir schreiben in diesem Jahr so viele Klausuren, dass ein zweiwöchiges Praktikum mitten im Halbjahr den Stoff der Vorklasse gefährdet. In der zehnten Klasse habe ich erlebt, dass ein Betrieb uns nur zugeschaut hat, ohne uns etwas zu erklären. Deshalb schlage ich vor, Praktika in die Ferien zu legen und sie mit einem Bericht zu verbinden, den wir im Deutschunterricht besprechen.“",
 		"materialLabel": "Hörtext zum Vorlesen",
@@ -47,7 +47,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören Aussage, Intention und Argumentation in drei Stichpunkten und formuliere danach ein wertschätzendes Feedback in vier Sätzen.",
-				"model": "Aussage: Ein verpflichtendes Praktikum mitten im Halbjahr gefährdet den Stoff der Vorklasse. Intention: Mara möchte den Lernstoff schützen und eine machbare Alternative vorschlagen. Argumentation: Sie nennt die vielen Klausuren und ihre Erfahrung aus der zehnten Klasse. Feedback: Ich greife deinen Punkt auf, dass der Zeitdruck im Halbjahr groß ist. Dein Vorschlag, das Praktikum in die Ferien zu legen und mit einem Bericht zu verbinden, ist nachvollziehbar. Ich würde ergänzen, dass die Schule die Betriebe vorher über die Erwartungen informiert.",
+				"model": "Aussage: Ein verpflichtendes Praktikum mitten im Halbjahr gefährdet den Stoff der Vorklasse. Intention: Mara möchte den Lernstoff schützen und eine machbare Alternative vorschlagen. Argumentation: Sie nennt die vielen Klausuren und ihre Erfahrung aus der zehnten Klasse. Feedback: Ich greife deinen Punkt auf, dass der Zeitdruck im Halbjahr groß ist. Dein Vorschlag, das Praktikum in die Ferien zu legen und mit einem Bericht zu verbinden, ist nachvollziehbar. Ich würde ergänzen, dass die Schule die Betriebe vorher über die Erwartungen informiert. So weiß jeder Betrieb, was auf ihn zukommt, und die Klasse kann die Berichte besser vorbereiten.",
 				"criteria": [
 					"Aussage, Intention und Argumentation getrennt notiert",
 					"Feedback beginnt mit einer wertschätzenden Wiedergabe",
@@ -227,8 +227,8 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören in Stichworten, was Ilka behauptet und womit sie begründet, und lege danach fest, was ihre Intention ist. Fasse den Beitrag in zwei Sätzen in eigenen Worten zusammen und formuliere anschließend deine eigene Position in einem Satz, der mit einem eigenen Argument beginnt.",
-				"model": "Inhalt: Ilka Roth will digitale Lerngeräte an der Schule einführen, aber nicht über den Kauf durch die Familien. Sie schlägt ein Leihmodell vor, weil die Geräte zu Hause ungleich verteilt sind, und fordert eine schrittweise Einführung mit Fortbildungen für die Lehrkräfte. Intention: Sie will, dass die Schule die Vorteile der Geräte nutzt, ohne dass Familien ohne Geld benachteiligt werden, und sie will die Akzeptanz durch gemeinsam vereinbarte Regeln sichern. Meine Position: Ich finde das Leihmodell überzeugend, weil es die Geräte fair verteilt. Ich ergänze, dass die Nutzungsregeln mit der Schülervertretung gemeinsam festgelegt werden, weil Regeln, die nur von oben kommen, schnell umgangen werden.",
+				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören in Stichworten, was Ilka behauptet und womit sie begründet, und lege danach fest, was ihre Intention ist. Fasse den Beitrag in zwei Sätzen in eigenen Worten zusammen und formuliere anschließend deine eigene Position in einem Satz, der dein eigenes Argument enthält.",
+				"model": "Inhalt: Ilka Roth will digitale Lerngeräte an der Schule einführen, aber nicht über den Kauf durch die Familien. Sie schlägt ein Leihmodell vor, weil die Geräte zu Hause ungleich verteilt sind, und fordert eine schrittweise Einführung mit Fortbildungen für die Lehrkräfte. Intention: Sie will, dass die Schule die Vorteile der Geräte nutzt, ohne dass Familien ohne Geld benachteiligt werden, und sie will die Akzeptanz durch gemeinsam vereinbarte Regeln sichern. Meine Position: Ich finde das Leihmodell überzeugend und ergänze, dass die Nutzungsregeln mit der Schülervertretung gemeinsam festgelegt werden sollten, weil Regeln, die nur von oben kommen, schnell umgangen werden.",
 				"criteria": [
 					"Inhalt und Intention getrennt wiedergegeben",
 					"Zusammenfassung in eigenen Worten statt in wörtlichen Auszügen",
@@ -236,10 +236,10 @@
 				]
 			},
 			"2": {
-				"prompt": "In einer zweiten Runde der Podiumsdiskussion nennt eine Lehrkraft drei Einwände gegen Ilkas Vorschlag. Wähle einen Einwand aus und widerlege ihn, indem du zuerst seine Stärke anerkennst, dann mit einem Argument aus dem Gehörten antwortest und zuletzt deine eigene Position präzisierst.",
+				"prompt": "In einer zweiten Runde der Podiumsdiskussion nennt eine Lehrkraft drei Einwände gegen Ilkas Vorschlag. Wähle zwei davon aus und widerlege sie, indem du zuerst ihre Stärke anerkennst, dann mit einem Argument aus dem Gehörten antwortest und zuletzt deine eigene Position präzisierst.",
 				"model": "Die Lehrkraft wendet zu Recht ein, dass Leihgeräte in den Pausen knapp sein könnten und dass Reparaturen Zeit kosten. Den ersten Punkt kann ich mit Ilkas Vorschlag beantworten: Die Geräte werden im Unterricht ausgegeben und danach wieder eingesammelt, sie bleiben also in der Schule und stehen in den Pausen nicht zur Verfügung. Beim zweiten Punkt räume ich ein, dass eine Reparaturliste nötig wäre, und schlage vor, dass die Schülervertretung sie gemeinsam mit der Schulleitung erstellt. Meine Position bleibt, dass das Leihmodell die gerechtere Lösung ist, allerdings nur mit verbindlichen Regeln, die vorher festgelegt werden.",
 				"criteria": [
-					"Einwand wird zuerst wertschätzend anerkannt",
+					"Beide Einwände werden zuerst wertschätzend anerkannt",
 					"Antwort stützt sich auf Inhalt des Hörtextes",
 					"Eigene Position wird präzisiert statt nur wiederholt"
 				]
@@ -362,7 +362,7 @@
 		],
 		"paragraphs": [
 			"Formgerecht vorlesen und sinngestaltend vortragen sind zwei verschiedene Anforderungen. Formgerecht heißt: du sprichst deutlich, gibst jedem Satz ein Ende, sprichst in normalem Tempo und hältst den Satzbau des Textes ein, statt zu erzählen. Sinngestaltend heißt: du setzt Pausen an die Stellen, an denen die Bedeutung kippt, betonst die entscheidenden Wörter und wechselst das Tempo, wenn die Stimmung wechselt. Beides hängt zusammen. Wer sinngestaltend vorträgt, merkt beim Üben, wo er den Text noch nicht verstanden hat, und vertieft so sein Textverständnis.",
-			"Beispiel: In der Erzählung über Nele, die auf den letzten Bus wartet, steht am Ende der Satz, dass sie ihre Handschuhe im Bus liegen gelassen hat. Formgerecht gelesen klingt der Satz wie eine nüchterne Information. Sinngestaltend gelesen trägt er die halbe Geschichte: Erst der startende Motor macht Nele bewusst, was passiert ist. Du setzt vor das letzte Komma eine kurze Pause, senkst am Schluss die Stimme und lässt die letzte Silbe fallen. Beim Üben merkst du, dass die Bedeutung am Ende stärker wirkt als der Bus selbst: Nele hat die Nachricht und die drei ungesagten Sätze zurückgelassen. Diese Erkenntnis hast du erst durch das Vortragen gefunden."
+			"Beispiel: In der Erzählung über Nele, die auf den letzten Bus wartet, steht am Ende der Satz, dass ihre Handschuhe im Bus liegen geblieben sind. Formgerecht gelesen klingt der Satz wie eine nüchterne Information. Sinngestaltend gelesen trägt er die halbe Geschichte: Erst der startende Motor macht Nele bewusst, was passiert ist. Du setzt vor das letzte Komma eine kurze Pause, senkst am Schluss die Stimme und lässt die letzte Silbe fallen. Beim Üben merkst du, dass die Bedeutung am Ende stärker wirkt als der Bus selbst: Nele hat die Nachricht und die drei ungesagten Sätze zurückgelassen. Diese Erkenntnis hast du erst durch das Vortragen gefunden."
 		],
 		"material": "Die letzte Bushaltestelle am Stadtrand hat kein Dach. Als der Bus um 18 Uhr 40 nicht kam, trat Nele in den Windschatten der Telefonzelle und zählte die Sekunden mit. Ihre Mutter hatte gesagt, sie sei spätestens um sieben zu Hause. Nele dachte an die Nachricht, die sie am Nachmittag nicht beantwortet hatte, und an die drei Sätze, die sie in der Deutschstunde nicht gesagt hatte. Um 18 Uhr 47 bog der Bus um die Ecke. Nele stieg ein, ohne aufzusehen. Erst als der Motor ansprang, merkte sie, dass ihre Handschuhe im Bus liegen geblieben waren.",
 		"materialLabel": "Erzähltext zum Vorlesen",
@@ -400,7 +400,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Lies die Erzählung zweimal vor. Markiere beim ersten Mal im Text, wo eine Pause nötig ist und welches Wort betont werden muss. Trage den Text beim zweiten Mal mit diesen Markierungen vor und notiere danach, an welcher Stelle dein Verständnis noch nicht sicher war.",
-				"model": "Meine Markierungen: Vor dem Gedanken an die Nachricht setze ich eine kleine Pause, weil Nele den Gedanken erst dort zulässt. Das Wort nicht im Satz über die Nachricht betone ich, es trägt das Verschweigen. Vor der Zeile mit dem Motor halte ich eine deutlich längere Pause, damit die Zuhörenden den Irrtum mitbekommen. Beim Vortragen habe ich an der Stelle mit der Uhrzeit gestottert, weil ich mir nicht sicher war, ob Nele erleichtert oder enttäuscht ist. Nach dem zweiten Lesen war mir klar, dass der Motor sie erst aufscheinen lässt: Die Handschuhe sind ein Nebelbild, sie hat die Nachricht und die drei ungesagten Sätze zurückgelassen. Genau an dieser Stelle war mein Verständnis vorher unsicher.",
+				"model": "Meine Markierungen: Vor dem Gedanken an die Nachricht setze ich eine kleine Pause, weil Nele den Gedanken erst dort zulässt. Das Wort nicht im Satz über die Nachricht betone ich, es trägt das Verschweigen. Vor der Zeile mit dem Motor halte ich eine deutlich längere Pause, damit die Zuhörenden mitbekommen, dass Nele es erst dort bemerkt. Beim Vortragen habe ich an der Stelle mit der Uhrzeit gestottert, weil ich mir nicht sicher war, ob Nele erleichtert oder enttäuscht ist. Nach dem zweiten Lesen war mir klar, dass Nele die vergessenen Handschuhe erst bemerkt, als der Motor anspringt. Die Handschuhe sind nur der äußere Anlass, eigentlich zurückgelassen hat sie die Nachricht und die drei ungesagten Sätze. Genau an dieser Stelle war mein Verständnis vorher unsicher.",
 				"criteria": [
 					"Pausen und Betonungsstellen im Text begründet markiert",
 					"Vortrag setzt die Markierungen tatsächlich um",
@@ -409,7 +409,7 @@
 			},
 			"2": {
 				"prompt": "Die Erzählung eignet sich auch als pragmatischer Text: Formuliere eine kurze Nachricht, in der Nele ihrer Mutter erklärt, warum sie später kommt. Halte dabei die Rolle einer Person bei, die sich nicht ausdrücken will, und nutze Pausen und Betonung, um diese Zurückhaltung sprachlich zu gestalten.",
-				"model": "Meine Nachricht: „Mama, ich komme heute etwas später. Der Bus ist nicht gekommen, und dann habe ich lange gewartet. Ich schreibe dir später noch, warum. Bis gleich, Nele.“ Ich habe vor „ich schreibe dir später noch, warum“ eine Pause gesetzt, weil Nele die Frage nicht beantworten will, und die Betonung liegt auf „später“. Vor „Der Bus ist nicht gekommen“ spreche ich schneller, das klingt nach einer Ausrede und nach jemandem, der die eigentliche Antwort meidet. Die ruhige, niedrige Stimme am Ende soll zeigen, dass sie dennoch verlässlich ist. So bleibt die Zurückhaltung hörbar, ohne dass ich sie erkläre.",
+				"model": "Meine Nachricht: „Mama, ich komme heute etwas später. Der Bus hat sieben Minuten Verspätung, ich stand an der Haltestelle. Ich schreibe dir später noch, warum. Bis gleich, Nele.“ Ich habe vor „ich schreibe dir später noch, warum“ eine Pause gesetzt, weil Nele die Frage nicht beantworten will, und die Betonung liegt auf „später“. Vor „Der Bus hat sieben Minuten Verspätung“ spreche ich schneller, das klingt nach einer Ausrede und nach jemandem, der die eigentliche Antwort meidet. Die ruhige, niedrige Stimme am Ende soll zeigen, dass sie dennoch verlässlich ist. So bleibt die Zurückhaltung hörbar, ohne dass ich sie erkläre.",
 				"criteria": [
 					"Nachricht übernimmt die Zurückhaltung der Figur",
 					"Pausen und Betonung wirken auf die Haltung der Figur",
@@ -534,7 +534,7 @@
 		],
 		"paragraphs": [
 			"Frei sprechen zu können heißt, einen vorbereiteten Plan im Kopf zu haben und nicht abzulesen. Dafür brauchst du einen roten Faden: eine Kette aus wenigen Schritten, die deine Zuhörenden ohne Mitzettel nachvollziehen können. Typisch für einen freien Vortrag sind ein Einstieg, der auf das Thema hinführt, eine klare Position, eine oder zwei Begründungen mit Beispiel, ein Gegenargument und ein Fazit. Jeder Schritt wird angekündigt, damit die Zuhörenden wissen, womit sie rechnen können. Adressatenorientiert heißt, du wählst Fachbegriffe und Erklärungen so, wie dein Publikum sie braucht. Fachbegriffe werden erklärt, nicht bloß verwendet.",
-			"Beispiel: Deniz Aydin spricht in einer Podiumsdiskussion über Lernmethoden. Sie plant sechs Schritte: eine Alltagserfahrung als Einstieg, ihre Position, zwei Argumente, ein Gegenargument mit Entkräftung und ein Fazit mit einer Empfehlung an die Schule. Ihren Plan notiert sie stichwortartig, den Vortrag schreibt sie nicht ab. Ihre Fachbegriffe wählt sie bewusst: Sie spricht von Lernstrategie statt von Lernmethode und erklärt den Begriff, indem sie ihn auf die konkrete Situation am Pult bezieht. So bleibt sie themengerecht, ohne dass der Vortrag wie ein Vortrag klingt."
+			"Beispiel: Deniz Aydin spricht in einer Podiumsdiskussion über das Lernen in der Vorklasse. Sie plant sechs Schritte: eine Alltagsfrage als Einstieg, ihre Position, zwei Argumente, ein Gegenargument mit Entkräftung und ein Fazit mit einer Empfehlung an die Schule. Ihren Plan notiert sie stichwortartig, den Vortrag schreibt sie nicht ab. Ihre Fachbegriffe erklärt sie, statt sie nur zu verwenden: Lernmethode übersetzt sie sofort in die Art, wie wir lernen, und Lernstrategien macht sie am eigenen Beispiel verständlich: Sie teilt den Stoff in Abschnitte, die sie selbst benennt. So bleibt sie beim Thema, ohne dass ihr Vortrag abgelesen klingt."
 		],
 		"material": "Freier Vortrag von Deniz Aydin in der Podiumsdiskussion der Fachoberschule (Auszug):\n„Guten Morgen. Ich möchte heute mit einer Frage beginnen: Wer von euch hat schon eine Stunde lang gelernt und danach trotzdem nichts behalten? Ich glaube, das liegt nicht an euch, sondern an der Lernmethode, also an der Art, wie wir lernen. Meine Position ist: In der Vorklasse sollten wir feste Lernzeiten mit wechselnden Lernstrategien einführen, statt nur den Stoff abzuhören. Ich stütze das auf zwei Argumente. Erstens brauchen Lernstrategien Wiederholung, und die findet im normalen Unterricht selten statt. Zweitens kann ich selbst besser lernen, wenn ich den Stoff in Abschnitte teile, die ich selbst benenne, statt die Überschriften des Lehrbuchs zu übernehmen. Ein Gegenargument kommt sicher: Wer mehr selbst plant, hat zu Hause mehr zu tun. Dem stimme ich zu, deshalb schlage ich kleinere Abschnitte vor. Meine Empfehlung an die Schule ist: Jede Klasse testet in der Vorklasse zwei Wochen lang eine Lernstrategie und berichtet danach darüber. Dann entscheiden wir gemeinsam, was bleibt.“",
 		"materialLabel": "Vortragsprotokoll einer Podiumsdiskussion",
@@ -571,8 +571,8 @@
 		],
 		"tasks": {
 			"1": {
-				"prompt": "Analysiere das Vortragsprotokoll von Deniz. Markiere jeden Schritt ihres Vortrags, nenne die Formulierung, mit der sie den Schritt angekündigt hat, und notiere die zwei Fachbegriffe, die sie erklärt. Schreibe danach in vier Sätzen auf, wie du ihren roten Faden in einer Karte mit fünf Stichpunkten festhalten würdest.",
-				"model": "Die Schritte im Protokoll sind: Einstieg mit der Frage, wer schon länger gelernt hat und nichts behielt; Position, dass feste Lernzeiten mit wechselnden Lernstrategien eingeführt werden sollen; erstes Argument, dass Lernstrategien Wiederholung brauchen; zweites Argument, dass selbst benannte Abschnitte besser sitzen; Gegenargument mit dem Hinweis auf den höheren Aufwand zu Hause und dessen Entkräftung durch kleinere Abschnitte; Fazit mit der Empfehlung, zwei Wochen lang zu testen. Die Ankündigungen erkenne ich an Formulierungen wie meiner Position ist, ich stütze das auf zwei Argumente, ein Gegenargument kommt sicher und meine Empfehlung an die Schule ist. Den Fachbegriff Lernstrategie erklärt sie über die Frage, wer schon gelernt und nichts behalten hat; den Begriff Lernmethode grenzt sie davon ab. Meine Karte würde fünf Stichpunkte tragen: Frage als Einstieg, Position, zwei Argumente, Gegenargument mit Entkräftung und Testempfehlung.",
+				"prompt": "Analysiere das Vortragsprotokoll von Deniz. Markiere jeden Schritt ihres Vortrags, nenne die Formulierung, mit der sie den Schritt angekündigt hat, und notiere die zwei Fachbegriffe, die sie verwendet, mit der Erklärung, die sie dafür gibt. Fasse deine Analyse in vier Sätzen zusammen und stelle ihren roten Faden in einer Karte mit fünf Stichpunkten dar.",
+				"model": "Die Schritte im Protokoll sind: Einstieg mit der Frage, wer schon länger gelernt hat und nichts behielt; Position, dass feste Lernzeiten mit wechselnden Lernstrategien eingeführt werden sollen; erstes Argument, dass Lernstrategien Wiederholung brauchen; zweites Argument, dass selbst benannte Abschnitte besser sitzen; Gegenargument mit dem Hinweis auf den höheren Aufwand zu Hause und dessen Entkräftung durch kleinere Abschnitte; Fazit mit der Empfehlung, zwei Wochen lang zu testen. Die Ankündigungen erkenne ich an Formulierungen wie meiner Position ist, ich stütze das auf zwei Argumente, ein Gegenargument kommt sicher und meine Empfehlung an die Schule ist. Die beiden Fachbegriffe sind Lernmethode und Lernstrategie: Lernmethode erklärt sie mit dem Zusatz „also an der Art, wie wir lernen“, Lernstrategien macht sie am eigenen Beispiel verständlich, wenn sie den Stoff in Abschnitte teilt, die sie selbst benennt. Meine Karte würde fünf Stichpunkte tragen: Frage als Einstieg, Position, zwei Argumente, Gegenargument mit Entkräftung und Testempfehlung.",
 				"criteria": [
 					"Alle Schritte des Vortrags korrekt getrennt erfasst",
 					"Ankündigungsformulierungen und Fachbegriffe benannt",
@@ -750,7 +750,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Markiere im Referatsskript jede Stelle, an der ein Medium eingebunden wird. Ordne jedem Medium die Funktion Übersicht, Beleg oder Anschauung zu und notiere, welche Herkunftsangabe Tarek jeweils macht. Formuliere anschließend einen Satz, der das Handout als Material für die Zuhörenden begründet.",
-				"model": "Die Mindmap erscheint direkt nach dem ersten Satz und erfüllt die Funktion Übersicht: Sie macht den roten Faden sichtbar und dient Tarek als Sicherung. Der Artikel aus der Schülerzeitung wird dort eingeblendet, wo er den aktuellen Stand der Diskussion belegen will; als Herkunftsangabe nennt er die Ausgabe und den Autor. Das Foto des Schulhofs veranschaulicht nur den Ort und wird ausdrücklich als Anschauungsbild bezeichnet. Das Handout nennt er am Ende, es enthält Ergebnisse und Links für die Nacharbeit. Mein Satz zum Handout lautet: Das Handout am Ende fasst die Ergebnisse und die Fundstellen zusammen, damit ihr nach dem Vortrag weiterarbeiten könnt, ohne dass ich alles vorlesen muss.",
+				"model": "Die Mindmap erscheint direkt nach dem ersten Satz und erfüllt die Funktion Übersicht: Sie macht den roten Faden sichtbar und dient Tarek als Sicherung. Der Artikel aus der Schülerzeitung wird dort eingeblendet, wo er den aktuellen Stand der Diskussion belegen will; als Herkunftsangabe nennt er die Ausgabe und den Autor. Das Foto des Schulhofs veranschaulicht nur den Ort und wird ausdrücklich als Anschauungsbild bezeichnet. Das Handout nennt er am Ende, es enthält Ergebnisse und Links für die Nacharbeit. Mein Satz zum Handout lautet: Das Handout am Ende fasst die Ergebnisse und die Links zusammen, damit ihr nach dem Vortrag weiterarbeiten könnt, ohne dass ich alles vorlesen muss.",
 				"criteria": [
 					"Jedes Medium einer Funktion zugeordnet",
 					"Herkunftsangaben von Tarek benannt",
@@ -823,7 +823,7 @@
 					"blocks": [
 						{
 							"label": "Handout",
-							"text": "Ergebnisse und Fundstellen",
+							"text": "Ergebnisse und Links",
 							"tone": "subject"
 						},
 						{
@@ -909,7 +909,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Vortrage den Einstieg aus dem Skript dreimal: einmal sachlich, einmal drängend, einmal humorvoll. Notiere für jede Variante, welches stimmliche Mittel, welcher körpersprachliche Einsatz und welcher sprachliche Kniff die Wirkung erzeugt, und begründe deine Wahl mit einer Stelle im Text.",
-				"model": "Sachlich: Ich spreche den Einstieg gleichmäßig, lasse die Stimme am Ende der Frage ruhig und nutze den Blickkontakt nur zur Bestätigung. Das sprachliche Mittel ist der nüchterne Wechsel zwischen der Frage und der Erklärung. Drängend: Ich senke die Stimme am Ende der Frage, mache die Pause kürzer und trete beim Nebensatz einen Schritt vor; sprachlich ziehe ich den Nebensatz mit dem Satzanfang vor, damit die Wiederholung wirkt. Humorvoll: Ich hebe die Schultern, lächle kurz und lasse die Pause nach der Frage länger stehen; sprachlich nutze ich die doppelte Bedeutung von verloren, indem ich sie erst wörtlich und dann übertragen einsetze. Alle drei Varianten nutzen denselben Wortlaut, nur die Mittel ändern sich.",
+				"model": "Sachlich: Ich spreche den Einstieg gleichmäßig, lasse die Stimme am Ende der Frage ruhig und nutze den Blickkontakt nur zur Bestätigung. Das sprachliche Mittel ist der nüchterne Wechsel zwischen der Frage und der Erklärung. Drängend: Ich senke die Stimme am Ende der Frage, mache die Pause kürzer und trete bei der Begründung einen Schritt vor; sprachlich nutze ich die Wiederholung von „Ich sage“, damit der zweite Satz als Begründung wirkt. Humorvoll: Ich hebe die Schultern, lächle kurz und lasse die Pause nach der Frage länger stehen; sprachlich nutze ich die doppelte Bedeutung von verloren, indem ich sie erst wörtlich und dann übertragen einsetze. Alle drei Varianten nutzen denselben Wortlaut, nur die Mittel ändern sich.",
 				"criteria": [
 					"Drei Varianten mit je eigener Mittelkombination",
 					"Wirkung an einer konkreten Textstelle begründet",
@@ -1067,7 +1067,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Analysiere das Debattenprotokoll. Markiere jeden Moment, an dem ein Argument aufgegriffen, gezielt nachgefragt oder ein Gegenargument entkräftet wird, und notiere daneben, was jeweils gesagt wird. Formuliere anschließend eine Rückfrage, die Tims schwächsten Punkt trifft.",
-				"model": "Aylin greift Tims Einwand auf, dass nicht alle ein Gerät haben, und beantwortet ihn mit dem Leihmodell; das ist ein Aufgreifen mit einer sofortigen Lösung. Die Moderatorin greift mit der Frage nach, welche Aufgaben leichter werden; das ist eine gezielte Nachfrage, weil Tims Einwand nur den Zugang betrifft. Aylin entkräftet Tims Vorwurf, digitale Aufgaben seien einseitig, indem sie zwischen Vokabeln und Rechnen unterscheidet. Tims schwächster Punkt liegt am Ende: Dort führt er die geteilten Aufgaben plötzlich als gemeinsame Idee ein, obwohl er sie gerade noch abgelehnt hat. Meine Rückfrage lautet: Tim, wenn geteilte Aufgaben dein Ziel sind, warum führst du sie als Vorschlag der Gegenseite ein?",
+				"model": "Aylin greift Tims Einwand auf, dass nicht alle ein Gerät haben, und beantwortet ihn mit dem Leihmodell; das ist ein Aufgreifen mit einer sofortigen Lösung. Die Moderatorin greift mit der Frage nach, welche Aufgaben leichter werden; das ist eine gezielte Nachfrage, weil Tims Einwand nur den Zugang betrifft. Aylin entkräftet Tims Vorwurf, digitale Aufgaben seien einseitig, indem sie zwischen Vokabeln und Rechnen unterscheidet. Tims schwächster Punkt liegt am Ende: Auf die Frage der Moderatorin, welche Aufgaben durch digitale Formen leichter werden, antwortet er nicht, sondern schlägt zwei Wege vor und übernimmt damit die Lösung der Gegenseite. Meine Rückfrage lautet: Tim, welche Aufgaben sind für dich mit dem Gerät leichter zu bearbeiten?",
 				"criteria": [
 					"Aufgreifen, Nachfragen und Entkräften getrennt markiert",
 					"Jeder Markierung das konkrete Zitat zugeordnet",
@@ -1249,7 +1249,7 @@
 		"tasks": {
 			"1": {
 				"prompt": "Analysiere das Diskussionsprotokoll. Markiere jede Stelle, an der eine Regel verletzt oder eingehalten wird, und ordne die Züge den Argumentationsstrategien zu: Person angreifen, Sachargument prüfen, Position abschwächen, Vorschlag entwerfen. Formuliere anschließend eine eigene Diskussionsregel, die in diesem Gespräch geholfen hätte.",
-				"model": "Lea eröffnet regelkonform mit einer Position und einer Begründung: Ausgabe nach Bedarf bevorzugt die, die zuerst kommen. Tobias verletzt die Regel der Sachbezogenheit, weil er die Personen statt des Arguments angreift, und zugleich die Regel des Aufgreifens, weil er Leas Grund nicht nennt. Die Moderation greift die Form der Aussage auf und fordert eine sachliche Formulierung. Tobias nutzt danach die Strategie des sachlichen Präzisierens: Ein Verbot verhindert jede Nutzung, auch das Nachsehen einer Uhrzeit. Lea greift seinen Einwand auf und entwirft einen Vorschlag, eine klare Regel für den Umgang mit dem Handy. Tobias schließt mit einem überprüfbaren Test, ob die Regel trägt. Meine zusätzliche Regel wäre: Auf jede Personalisierung folgt eine sachliche Formulierung, bevor weiterdiskutiert wird.",
+				"model": "Lea eröffnet regelkonform mit einer Position und einer Begründung: Wenn die Handys eingeschaltet bleiben, leidet ihre Konzentration darunter. Tobias verletzt die Regel der Sachbezogenheit, weil er die Personen statt des Arguments angreift, und zugleich die Regel des Aufgreifens, weil er Leas Grund nicht nennt. Die Moderation greift die Form der Aussage auf und fordert eine sachliche Formulierung. Tobias nutzt danach die Strategie des sachlichen Präzisierens: Ein Verbot verhindert jede Nutzung, auch das Nachsehen einer Uhrzeit. Lea greift seinen Einwand auf und entwirft einen Vorschlag, eine klare Regel für den Umgang mit dem Handy. Tobias schließt mit einem überprüfbaren Test, ob die Regel trägt. Meine zusätzliche Regel wäre: Auf jede Personalisierung folgt eine sachliche Formulierung, bevor weiterdiskutiert wird.",
 				"criteria": [
 					"Regelverstöße und regelkonformes Verhalten getrennt markiert",
 					"Züge den genannten Argumentationsstrategien zugeordnet",
@@ -1327,7 +1327,7 @@
 						},
 						{
 							"label": "Beispiel",
-							"text": "Regel für ein Monat testen",
+							"text": "Regel einen Monat lang testen",
 							"tone": "predicate"
 						},
 						{
