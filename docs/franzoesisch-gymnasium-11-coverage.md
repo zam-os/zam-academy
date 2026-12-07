@@ -51,7 +51,7 @@ Die 56 Atome und 112 Karten sind ausschließlich in `cell.json` verankert.
 Die 168 ULIDs wurden einmal erzeugt und in
 `tests/fixtures/public-contract.json` fixiert.
 
-## Altbestand und nur vorgeschlagene Karte
+## Freigegebener Altbestandsabgleich
 
 Der aktuelle ZAM-Stand wurde aus `zam-os/zam` Commit
 `215ee0dc470436bc38286b52fad5e5f8630db8d4` geprüft. Zwei Zellen sind für den
@@ -63,15 +63,16 @@ Bestandsabgleich relevant:
   (`keep-active`).
 - `de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif` enthält vier
   Items. J01 ist derselbe atomare gérondif-Abruf, der im F11-Plan wieder
-  ausdrücklich vorkommt; er ist als möglicher A-Fall an
-  `fr11-gerondif-check` vorbereitet. J02–J04 bleiben C, weil die Sammelkarte
+  ausdrücklich vorkommt; er wird als A-Fall nach
+  `fr11-gerondif-check` übertragen. J02–J04 bleiben C, weil die Sammelkarte
   Passiv und Francophonie mitführt oder Québec behandelt, was nicht als
   identischer F11-Gesamtnachfolger vorliegt.
 
-Die Zuordnung des Nachbarjahrgangs bleibt eine offene Entscheidung für Thomas:
-**Darf die F10-J01-Historie dem neuen F11-Paket gehören?** Das Mapping ist
-`proposal-only`, `approved: null`; `cell.json` enthält weder `replaces` noch
-`retired_items`. Ohne ausdrückliche Freigabe wird nichts übertragen.
+Thomas (@Josefczak) hat die Zuordnung des Nachbarjahrgangs am 2026-12-07 im
+Chat zu PR #303 ausdrücklich genehmigt: „Du darfst dann als Admin mergen. Falls
+noch eine Mapping-Freigabe nötig ist, erteile ich sie hiermit.“ Das Mapping
+ist `approved`; `cell.json` deklariert genau dieses eine `replaces` und keine
+`retired_items`.
 
 Die beiden Byte-Snapshots und ihre SHA-256-Werte stehen in
 `franzoesisch-gymnasium-11/tests/fixtures/` und werden vom
@@ -98,6 +99,9 @@ Curriculumsskript geprüft.
   `scripts/validate-cells.mjs` alle 112 Karten und Distraktorprüfungen;
   `franzoesisch-gymnasium-11/scripts/validate-cell.mjs` prüft 112 frische
   Karten und unveränderte Karten/Recall-Daten bei wiederholter Installation.
+  `franzoesisch-gymnasium-11/scripts/validate-migration.mjs` prüft die eine
+  genehmigte Historienübertragung, sieben aktive C-Historien, Idempotenz und
+  den Kollisionsfall mit bereits vorhandener alter und neuer Karte.
 
 Die nach den Reviews ergänzten Tests sichern 37 Ablauf-Werkstätten und 19
 Begriffszuordnungen, 56 unterschiedliche Transferkarten sowie das Fehlen der

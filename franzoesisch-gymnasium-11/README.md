@@ -30,15 +30,13 @@ Fortschritt und sämtliche Entwürfe.
 ## ZAM und Altbestände
 
 `cell.json` enthält 56 Atome und 112 Karten; alle 168 ULIDs sind durch
-`tests/fixtures/public-contract.json` fixiert. Die Zelle deklariert weder
-`replaces` noch `retired_items`.
+`tests/fixtures/public-contract.json` fixiert. Die Zelle deklariert genau eine
+genehmigte `replaces`-Übernahme und keine `retired_items`.
 
-`replaces-de-by.json` ist ausdrücklich `proposal-only` (`approved: null`). Es
-erfasst alle vier Items der alten F11-Zelle plus die vier Items der
-Nachbarzelle Französisch 10. Sieben bleiben `C / keep-active`; für den
-atomaren F10-Gérondif-Abruf ist derselbe Fachinhalt als `A` vorgeschlagen.
-Thomas muss diesen Nachbarjahrgangs-Transfer ausdrücklich freigeben, bevor
-irgendein `replaces` veröffentlicht werden darf.
+`replaces-de-by.json` ist am 2026-12-07 freigegeben. Es erfasst alle vier Items
+der alten F11-Zelle plus die vier Items der Nachbarzelle Französisch 10. Der
+atomare F10-Gérondif-Abruf wird als `A` nach `fr11-gerondif-check` übertragen;
+die sieben übrigen Karten bleiben als `C / keep-active` aktiv.
 
 ## Prüfen
 
@@ -50,6 +48,7 @@ npm run build
 npm run package:zip
 node scripts/verify-browser.mjs
 ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
+ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-migration.mjs
 ```
 
 Die aktuelle Curriculumsprüfung meldet 53 wörtlich gefundene Zeilen und
@@ -58,10 +57,13 @@ prüft das exakte selbstenthaltene HTML und drei Starter. Der reale
 Headless-Browsercheck öffnet 280 Lektion-/Niveau-/Theme-/Viewport-Zustände,
 inklusive 375 px, Light/Dark, Quellen, Reset und 0 externe Laufzeitanfragen.
 Gegen `zam-core@0.54.0` bestehen alle 112 Karten die Distraktorprüfung; die
-Wiederholungsinstallation erhält Karten und Recall-Datensatz unverändert.
+Wiederholungsinstallation erhält Karten und Recall-Datensatz unverändert. Die
+Migrationsprüfung überträgt genau die freigegebene gérondif-Historie, lässt
+sieben C-Historien aktiv, bleibt idempotent und weist eine bereits bestehende
+Alt-/Neu-Karte-Kollision zurück.
 Keine Lehrvideos wurden ergänzt. Das Paket startet als `version: 0.0`; die
 fachliche Prüfung durch eine Lehrkraft steht offen.
 
 Siehe [Coverage-Matrix](coverage.json), [Source-Titel](source-checks.json),
-[proposal-only Mapping](replaces-de-by.json) und die
+[genehmigtes Mapping](replaces-de-by.json) und die
 [fachliche Dokumentation](../docs/franzoesisch-gymnasium-11-coverage.md).

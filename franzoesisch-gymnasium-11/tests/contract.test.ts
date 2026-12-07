@@ -136,7 +136,11 @@ describe("public F11 contract", () => {
         expect(item.concept.length).toBeGreaterThan(20);
         expect(JSON.stringify(item.sample_solution).length).toBeGreaterThan(300);
       }
-      expect(item.replaces).toBeUndefined();
+      expect(item.replaces, item.slug).toEqual(
+        item.slug === "fr11-gerondif-check"
+          ? ["01K8GAD0000000000000000J01"]
+          : undefined,
+      );
     }
     expect(
       new Set(
@@ -201,16 +205,21 @@ describe("curriculum and legacy contracts", () => {
     }
   });
 
-  it("keeps all legacy histories proposal-only until Thomas approves", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("publishes exactly the one explicitly approved A transfer", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-07");
+    expect(mapping.source).toContain("erteile ich sie hiermit");
     expect(mapping.rows).toHaveLength(8);
     expect(mapping.rows.filter((row) => row.category === "A")).toHaveLength(1);
     expect(mapping.rows.filter((row) => row.category === "C")).toHaveLength(7);
-    expect(cell).not.toHaveProperty("replaces");
     expect(cell).not.toHaveProperty("retired_items");
-    expect(items.some((item) => item.replaces)).toBe(false);
-    const proposal = mapping.rows.find((row) => row.category === "A");
-    expect(proposal?.academy_slug).toBe("fr11-gerondif-check");
+    expect(
+      items.filter((item) => item.replaces).map((item) => [item.slug, item.replaces]),
+    ).toEqual([
+      ["fr11-gerondif-check", ["01K8GAD0000000000000000J01"]],
+    ]);
+    const approved = mapping.rows.find((row) => row.category === "A");
+    expect(approved?.academy_slug).toBe("fr11-gerondif-check");
+    expect(approved?.action).toBe("replace");
   });
 });

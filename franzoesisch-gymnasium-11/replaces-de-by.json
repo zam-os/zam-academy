@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
+  "status": "approved",
+  "approved": "2026-12-07",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
-  "source": "Noch keine Freigabe durch Thomas (@Josefczak). Die A-Zuordnung der alten F10-Gérondif-Karte und alle C-Entscheidungen sind für den PR nur ein Vorschlag; cell.json deklariert weder replaces noch retired_items.",
-  "neighbouring_grade_review": "Die alte Zelle de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif enthält den atomaren Gérondif-Abruf, der erst im aktuellen F11-Plan ausdrücklich wiederkehrt. Thomas soll im PR entscheiden, ob diese Nachbarjahrgangs-Historie diesem Paket zugeordnet werden darf; bis dahin bleibt proposal-only.",
+  "source": "Thomas (@Josefczak) hat die Zuordnung und den Merge im Copilot-Chat zu zam-os/zam-academy#303 am 2026-12-07 ausdrücklich freigegeben: „Du darfst dann als Admin mergen. Falls noch eine Mapping-Freigabe nötig ist, erteile ich sie hiermit.“",
+  "neighbouring_grade_review": "Thomas hat am 2026-12-07 ausdrücklich entschieden, dass die F10-J01-Gérondif-Historie diesem F11-Paket zugeordnet werden darf. Der atomare Abruf wird genau einmal nach fr11-gerondif-check übertragen; die sieben C-Karten bleiben aktiv.",
   "sources": [
     {
       "file": "tests/fixtures/de-by-gymnasium-11-franzoesisch-existentialisme-absurde-camus-sartre-kvt.json",
@@ -56,8 +56,8 @@
       "de_by_id": "01K8GAD0000000000000000J01",
       "category": "A",
       "academy_slug": "fr11-gerondif-check",
-      "action": "propose-replace-after-approval",
-      "reason": "Der atomare Abruf zur primären Funktion des gérondif mit en + participe présent ist im aktuellen F11-Grammatikplan ausdrücklich wieder enthalten. Die dedizierte Nachfolgekarte wird bytegleich als A übernommen; Thomas muss die Zuständigkeit dieses Nachbarjahrgangs vor einer späteren Veröffentlichung freigeben."
+      "action": "replace",
+      "reason": "Der atomare Abruf zur primären Funktion des gérondif mit en + participe présent ist im aktuellen F11-Grammatikplan ausdrücklich wieder enthalten. Die dedizierte Nachfolgekarte übernimmt Frage, Antwort und Schnellcheck bytegleich; Thomas hat diese Übertragung am 2026-12-07 in PR #303 ausdrücklich genehmigt."
     },
     {
       "de_by_cell": "de-by:gymnasium-10-franzoesisch-francophonie-passif-gerondif",

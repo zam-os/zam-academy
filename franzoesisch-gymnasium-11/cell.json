@@ -1350,6 +1350,9 @@
           "slug": "fr11-gerondif-check",
           "tier": "tier1_fast",
           "bloom_level": 1,
+          "replaces": [
+            "01K8GAD0000000000000000J01"
+          ],
           "question": "Welche Funktion erfüllt das französische Gérondif (gebildet mit 'en' + Participe Présent, z. B. 'en lisant') primär im Satz?",
           "concept": "Es drückt Gleichzeitigkeit (während), Art und Weise (indem/durch) oder eine Bedingung (wenn) einer Handlung aus, bezogen auf das Subjekt des Hauptsatzes",
           "fast_check": {

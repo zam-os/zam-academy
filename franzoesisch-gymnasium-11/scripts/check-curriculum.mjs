@@ -55,8 +55,9 @@ assert.deepEqual(coverage.sequences, ["F1", "F2"]);
 for (const neighbour of coverage.neighbours)
   assert.equal(hash(read(neighbour.file)), neighbour.sha256, neighbour.file);
 
-assert.equal(mapping.status, "proposal-only");
-assert.equal(mapping.approved, null);
+assert.equal(mapping.status, "approved");
+assert.equal(mapping.approved, "2026-12-07");
+assert.match(mapping.source, /erteile ich sie hiermit/);
 assert.equal(cell.replaces, undefined);
 assert.equal(cell.retired_items, undefined);
 assert.equal(mapping.rows.length, 8);
@@ -79,7 +80,7 @@ assert.deepEqual(
 );
 for (const row of mapping.rows) {
   if (row.category === "A" || row.category === "B") {
-    assert.equal(row.action, "propose-replace-after-approval");
+    assert.equal(row.action, "replace");
     assert.equal(itemSlugs.has(row.academy_slug), true, row.academy_slug);
   } else {
     assert.equal(row.action, "keep-active");
@@ -93,7 +94,8 @@ const nextA = cell.atoms
 assert.equal(nextA.question, oldA.question);
 assert.equal(nextA.concept, oldA.concept);
 assert.deepEqual(nextA.fast_check, oldA.fast_check);
+assert.deepEqual(nextA.replaces, [oldA.id]);
 
 console.log("ok: 53 verbatim rows (42 expectations, 11 contents); 0 missing.");
 console.log("ok: Grade 10, Grade 11 and both legacy snapshots match their hashes.");
-console.log("ok: 8 legacy items proposal-only; no replaces or retired_items declared.");
+console.log("ok: 8 legacy items approved: one A transfer and seven C cards active; no retired_items.");
