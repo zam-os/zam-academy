@@ -191,7 +191,7 @@ export function lesson(
 export function explain(paragraphs: string[], example: string, rule: string): string {
   return (
     paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("") +
-    `<div class="example"><strong>Beispiel</strong>${example}</div>` +
+    `<div class="example"><strong>Beispiel</strong> ${example}</div>` +
     `<div class="merke"><strong>Merke</strong><p>${rule}</p></div>`
   );
 }

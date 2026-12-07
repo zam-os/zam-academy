@@ -479,7 +479,7 @@ const diagrammWahl = cases(
       "Welche Form verbindet aufeinanderfolgende Werte?",
     ),
     cc(
-      "Welche Diagrammform eignet sich, um Anteile eines Ganzes zu zeigen?",
+      "Welche Diagrammform eignet sich, um Anteile eines Ganzen zu zeigen?",
       "Kreisdiagramm",
       ["Liniendiagramm", "Säulendiagramm"],
       "Ein Kreisdiagramm teilt die Fläche in Anteile am Ganzen.",
@@ -640,7 +640,7 @@ const adressierung = lesson(
         "Absolute Adressierung mit $-Zeichen bleibt stehen: =A1+$B$2 verweist immer auf B2, auch wenn die Formel wandert. Das brauchst du für feste Größen wie einen Umrechnungsfaktor, einen Stundensatz oder einen Grenzwert. Beides zusammen ergibt einen gemischten Bezug wie =A1*$B$2: der erste Teil wandert, der zweite bleibt.",
         "Zellformatierung hilft beim Lesen. Das Zahlenformat mit zwei Nachkommastellen, ein Währungsformat, ein Prozentformat und eine farbige Hervorhebung machen Werte vergleichbar. Formatiert wird immer die Zelle, nie der Wert: Die Zahl bleibt dieselbe, nur ihre Darstellung ändert sich. Formatiere also lieber die ganze Spalte als einzelne Zellen.",
       ],
-      "In D2 steht die Formel =A2*$G$1. Die 100 in A2 ist ein Messwert, $G$1 ist der Faktor 3. Wird die Formel nach D4 kopiert, so steht dort =A4*$G$1: der Messwert wandert zwei Zeilen nach unten, der Faktor bleibt in G1 stehen. Der Ergebniswert wechselt von 300 auf 420, der Faktor bleibt 3.",
+      "In D2 steht die Formel =A2*$G$1. Die 100 in A2 ist ein Messwert, $G$1 ist der Faktor 3. Wird die Formel nach D4 kopiert, so steht dort =A4*$G$1: der Messwert wandert zwei Zeilen nach unten, der Faktor bleibt in G1 stehen. In A4 steht der nächste Messwert 140, der Ergebniswert wechselt deshalb von 300 auf 420, der Faktor bleibt 3.",
       "Ein Bezug ohne $ wandert beim Kopieren mit, ein Bezug mit $ bleibt stehen: =A1*$B$2 nutzt beides.",
     ),
     rule: "Ein Bezug ohne $ wandert beim Kopieren mit, ein Bezug mit $ bleibt stehen: =A1*$B$2 nutzt beides.",
@@ -694,7 +694,7 @@ const funktionenVerzweigung = lesson(
         "Logische Funktionen verbinden Bedingungen. UND verlangt, dass alle Bedingungen zutreffen, ODER genügt, wenn eine einzige zutrifft, NICHT kehrt eine Bedingung um. So entstehen Regeln wie Rabatt nur ab zehn Stück und zugleich bei Rechnungen über 500 €. Mit =WENN(UND(B4>=10; C4>500); ...; ...) baust du daraus eine Verzweigung mit zwei Prüfungen.",
         "Beim Formulieren hilft die Reihenfolge: erst die Bedingung, dann die beiden Ergebnisse. Prüfe jeden Zweig mit einem Beispiel, bei dem die Bedingung gerade noch erfüllt ist, denn dort zeigen sich Fehler am deutlichsten. Und achte darauf, dass die Funktionen in der deutschen Oberfläche deutsch heißen: SUMME statt SUM, WENN statt IF, ODER statt OR.",
       ],
-      "Ein Warenkorb enthält 12 Geräte zu je 45,00 €. Die Regel lautet: ab 10 Stück gibt es 10 Prozent Rabatt, sonst 5 Prozent. In B12 steht die Stückzahl, die Formel in D12 lautet =WENN(B12>=10; SUMME(B2:D12)*0,9; SUMME(B2:D12)*0,95). Der Vergleich steht zuerst, danach die beiden Ergebnisse; mit 12 Stück greift der erste Zweig.",
+      "Ein Warenkorb enthält 12 Geräte zu je 45,00 €. Die Regel lautet: ab 10 Stück gibt es 10 Prozent Rabatt, sonst 5 Prozent. In B2 steht die Stückzahl 12, in C2 der Einzelpreis 45,00 €, die Formel in D2 lautet =WENN(B2>=10; B2*C2*0,9; B2*C2*0,95). Der Vergleich steht zuerst, danach die beiden Ergebnisse; mit 12 Stück greift der erste Zweig: 12 · 45,00 € · 0,9 = 486,00 €.",
       "Summiere mit SUMME, prüfe mit WENN und verknüpfe Bedingungen mit UND, ODER und NICHT.",
     ),
     rule: "Summiere mit SUMME, prüfe mit WENN und verknüpfe Bedingungen mit UND, ODER und NICHT.",
@@ -743,7 +743,7 @@ const diagramme = lesson(
     why: "Ein Diagramm macht Muster sichtbar, die in Zahlen verborgen bleiben. Entscheidend ist aber nicht das Diagramm, sondern die Aussage, die es tragen soll.",
     html: explain(
       [
-        "Ein Diagramm macht eine Datenreihe sichtbar, die man in Zahlen nur schwer vergleichen kann. Welche Form du wählst, hängt von der Art der Daten ab: Verläufe über die Zeit zeigt das Liniendiagramm, Vergleiche von Größen das Säulendiagramm, Anteile eines Ganzes das Kreisdiagramm.",
+        "Ein Diagramm macht eine Datenreihe sichtbar, die man in Zahlen nur schwer vergleichen kann. Welche Form du wählst, hängt von der Art der Daten ab: Verläufe über die Zeit zeigt das Liniendiagramm, Vergleiche von Größen das Säulendiagramm, Anteile eines Ganzen das Kreisdiagramm.",
         "Zur Aussagekraft gehören Angaben, die häufig fehlen: ein Titel, der die Aussage benennt statt nur das Thema, Achsenbeschriftungen mit der Einheit und, wenn nötig, eine Skala, die Nullpunkt und Wertebereich festlegt. Ohne diese Angaben ist ein Diagramm eine Bildfläche, aber keine Information.",
         "Ein Diagramm kann trotz richtiger Form täuschen. Eine y-Achse, die nicht bei null beginnt, lässt kleine Veränderungen groß erscheinen; ein Kreisdiagramm mit zwanzig gleich großen Kreisen zählt schlecht; zu viele Farben und dreidimensionale Effekte lenken vom Inhalt ab. Auch die Beschriftung entscheidet: Ohne Einheit ist unklar, ob 80 Gramm, Meter oder Kilowattstunden gemeint sind.",
         "Beim Beurteilen fragst du deshalb immer: Was soll der Betrachter erkennen? Passt die Form zur Aussage? Sind die Angaben vollständig? Und: Muss es überhaupt ein Diagramm sein? Für einzelne genaue Werte bleibt die Tabelle die bessere Wahl, für den Vergleich ganzer Reihen das Diagramm.",

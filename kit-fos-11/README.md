@@ -40,13 +40,14 @@ Für dieses Fach und diese Schulart gibt es keine alten `de-by`-Karten; die Zell
 
 ```bash
 npm ci
-npm run dev                  # Entwicklungsserver auf http://localhost:5363/kit-fos-11/
+npm run dev                  # Entwicklungsserver auf http://localhost:5364/kit-fos-11/
 npm run typecheck
 npm test
 npm run build
 npm run package:zip
 node scripts/verify-release.mjs
 node scripts/check-curriculum.mjs
+ZAM_CORE=<file URL of zam-core's dist/index.js> node scripts/validate-cell.mjs
 ```
 
 `node scripts/check-curriculum.mjs` prüft alle 26 Kompetenzerwartungen und alle 26 Inhalte aus [`coverage.json`](coverage.json) wörtlich gegen den gespeicherten Snapshot des Fachlehrplans in `tests/fixtures/` und dessen SHA-256. Die Zuordnung und die Abgrenzung zum Unterricht stehen in [`docs/kit-fos-11-coverage.md`](../docs/kit-fos-11-coverage.md). Paketversion 0.0 ist offen für die Lehrkraftprüfung.

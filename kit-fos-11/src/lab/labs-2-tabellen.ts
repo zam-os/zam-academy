@@ -480,6 +480,7 @@ export function wennBedingungen(v: LabValues): string {
 
 /** The rule of the task with the chosen link. */
 export function wennRegel(v: LabValues): string {
+  if (v.operator === 1) return "Wähle die Verknüpfung: UND, ODER oder NICHT.";
   const operator = OPERATOR_OPTIONEN[v.operator - 1].label;
   if (v.operator === 4)
     return `nicht bestanden, wenn NICHT (die Note schlechter als 2 ist ODER die Zeit über ${de(v.grenze, 0)} min liegt)`;
@@ -658,7 +659,7 @@ export function diagrammAussage(v: LabValues): string {
   if (v.diagramm === 1) return "noch kein Diagramm gewählt";
   if (v.diagramm === 2) return "Säulendiagramm: Größen werden als Balken verglichen.";
   if (v.diagramm === 3) return "Liniendiagramm: ein Verlauf über die Zeit wird sichtbar.";
-  return "Kreisdiagramm: Anteile eines Ganzes werden verglichen.";
+  return "Kreisdiagramm: Anteile eines Ganzen werden verglichen.";
 }
 
 /** How well the chosen diagram fits data set and labelling. */

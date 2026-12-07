@@ -110,6 +110,17 @@ describe("LehrplanPLUS Fachoberschule KIT 11, Lernbereiche 1–7", () => {
     }
   });
 
+  it("separates the labels of example and key rule from their text", () => {
+    for (const lesson of ALL_LESSONS) {
+      for (const match of lesson.explanationHtml.matchAll(/<\/strong>(.)/g)) {
+        const next = match[1] ?? "";
+        expect([" ", "<"].includes(next), `${lesson.id}: a label runs into its text`).toBe(
+          true,
+        );
+      }
+    }
+  });
+
   it("maps every verbatim Kompetenzerwartung and content bullet of KIT11 LB 1–7 to lessons, and covers every lesson", () => {
     expect(coverage.rows).toHaveLength(COVERAGE_ROWS);
     expect(coverage.contents).toHaveLength(COVERAGE_CONTENTS);

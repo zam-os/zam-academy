@@ -239,10 +239,10 @@ const baulogistikZustaendig = cases(
   ],
   [
     cc(
-      "Der Innenausbau gerät 4 Tage in Verzug, die Fassade hat aber noch 6 Tage Puffer. Was passiert mit dem Fertigstellungstermin?",
+      "Der Innenausbau gerät 4 Tage in Verzug. Er hat noch 6 Tage Puffer, die Fassade liegt auf dem kritischen Pfad. Was passiert mit dem Fertigstellungstermin?",
       "Der Termin bleibt, weil der Puffer den Verzug auffängt",
       ["Der Termin verschiebt sich um 4 Tage", "Der Termin verschiebt sich um 6 Tage"],
-      "Der Verzug liegt außerhalb des kritischen Pfads und wird vom Puffer aufgefangen.",
+      "Der Innenausbau liegt nicht auf dem kritischen Pfad; sein Puffer von 6 Tagen fängt die 4 Tage auf.",
       "Liegt das betroffene Gewerk auf dem kritischen Pfad?",
     ),
     cc(
@@ -382,25 +382,27 @@ const uWertBerechnen: ExerciseGenerator = {
     }
     const rGips = 0.01 / 0.6;
     const rMauer = 0.115 / 0.35;
-    const rGesamt = 0.13 + rGips + rMauer + 0.04;
+    const rGesamt = 0.13 + rGips + rMauer + 0.13;
     const u = 1 / rGesamt;
     const antwort = Math.round(u * 100) / 100;
     const ohneUebergang = Math.round((1 / (rGips + rMauer)) * 100) / 100;
+    const mitAussen = Math.round((1 / (0.13 + rGips + rMauer + 0.04)) * 100) / 100;
     const malStattGeteilt =
-      Math.round((1 / (0.13 + 0.04 + 0.01 * 0.6 + 0.115 * 0.35)) * 100) / 100;
-    const cmStattM = Math.round((1 / (0.13 + 0.04 + rGips + 11.5 / 0.35)) * 10000) / 10000;
+      Math.round((1 / (0.26 + 0.01 * 0.6 + 0.115 * 0.35)) * 100) / 100;
+    const cmStattM = Math.round((1 / (0.26 + rGips + 11.5 / 0.35)) * 10000) / 10000;
     return {
       prompt:
-        "Eine Innenwand besteht aus 1,0 cm Gipsputz (λ = 0,6 W/(m·K)) und 11,5 cm Mauerwerk (λ = 0,35 W/(m·K)). Innen und außen gelten Rsi = 0,13 m²·K/W und Rse = 0,04 m²·K/W. Bestimme den U-Wert dieser Innenwand und gib ihn auf zwei Nachkommastellen an.",
+        "Eine Innenwand besteht aus 1,0 cm Gipsputz (λ = 0,6 W/(m·K)) und 11,5 cm Mauerwerk (λ = 0,35 W/(m·K)). Beide Seiten grenzen an Raumluft, dort gilt jeweils Rsi = 0,13 m²·K/W. Bestimme den U-Wert dieser Innenwand und gib ihn auf zwei Nachkommastellen an.",
       given: [
         "Gipsputz: 1,0 cm, λ = 0,6 W/(m·K)",
         "Mauerwerk: 11,5 cm, λ = 0,35 W/(m·K)",
-        "Rsi = 0,13 m²·K/W und Rse = 0,04 m²·K/W",
+        "Beide Seiten: Rsi = 0,13 m²·K/W",
       ],
       fields: [
         withSlips(
           { ...numberField("U-Wert =", antwort, "W/(m²·K)", 2), absTolerance: 0.015 },
           [ohneUebergang, "Du hast die Wärmeübergangswiderstände vergessen."],
+          [mitAussen, "Du hast außen Rse = 0,04 angesetzt. Eine Innenwand grenzt auf beiden Seiten an Raumluft."],
           [malStattGeteilt, "Du hast d mit λ multipliziert statt zu teilen."],
           [cmStattM, "Du hast die Dicke in Zentimetern statt in Metern eingesetzt."],
         ),
@@ -408,7 +410,7 @@ const uWertBerechnen: ExerciseGenerator = {
       steps: [
         "R Gipsputz = 0,01 m ÷ 0,6 W/(m·K) = 0,0167 m²·K/W",
         "R Mauerwerk = 0,115 m ÷ 0,35 W/(m·K) = 0,3286 m²·K/W",
-        `R gesamt = 0,13 + 0,0167 + 0,3286 + 0,04 = ${zahl(rGesamt, 4)} m²·K/W`,
+        `R gesamt = 0,13 + 0,0167 + 0,3286 + 0,13 = ${zahl(rGesamt, 4)} m²·K/W`,
         `U = 1 ÷ ${zahl(rGesamt, 4)} = ${zahl(u, 3)} W/(m²·K)`,
       ],
     };
@@ -470,17 +472,17 @@ const heizlastBerechnen: ExerciseGenerator = {
   make(rng, level): ExerciseTask {
     if (level === 1) {
       const fall = rng.pick([
-        { raum: "Wohnraum", kennwert: 60, flaeche: 24 },
-        { raum: "Wohnraum", kennwert: 60, flaeche: 30 },
-        { raum: "Schlafzimmer", kennwert: 45, flaeche: 18 },
-        { raum: "Küche", kennwert: 120, flaeche: 12 },
+        { artikel: "Ein", raum: "Wohnraum", kennwert: 60, flaeche: 24 },
+        { artikel: "Ein", raum: "Wohnraum", kennwert: 60, flaeche: 30 },
+        { artikel: "Ein", raum: "Schlafzimmer", kennwert: 45, flaeche: 18 },
+        { artikel: "Eine", raum: "Küche", kennwert: 120, flaeche: 12 },
       ]);
       const q = fall.kennwert * fall.flaeche;
       const addiert = fall.flaeche + fall.kennwert;
       const geteilt = Math.round((fall.kennwert / fall.flaeche) * 100) / 100;
       const mitZuschlag = Math.round(q * 1.2);
       return task({
-        prompt: `Ein ${fall.raum} mit ${fall.flaeche} m² Fläche hat den Kennwert ${fall.kennwert} W/m². Berechne die Heizlast des Raums in Watt.`,
+        prompt: `${fall.artikel} ${fall.raum} mit ${fall.flaeche} m² Fläche hat den Kennwert ${fall.kennwert} W/m². Berechne die Heizlast des Raums in Watt.`,
         given: [`Kennwert: ${fall.kennwert} W/m²`, `Fläche: ${fall.flaeche} m²`],
         hint: "Heizlast = Kennwert · Fläche",
         steps: [
@@ -638,7 +640,7 @@ const baulogistik = lesson(
     html: explain(
       [
         "Baulogistik beschreibt die Grundprinzipien der Baustelle: Der Materialfluss bringt Baustoffe zum richtigen Ort zur richtigen Zeit, der Informationsfluss bringt Pläne, Termine und Entscheidungen zu den Beteiligten, der Personalfluss verteilt die Kapazität der Fachbetriebe. Der Bauablaufplan macht diese Grundprinzipien sichtbar.",
-        "Der Bauablaufplan zeigt für jedes Gewerk die Dauer, den frühestmöglichen Beginn und den spätesten Termin. Zwischen den Gewerken bestehen Abhängigkeiten: Der Innenausbau kann erst auf dem Dach beginnen, die technischen Gewerke erst nach den Öffnungen im Rohbau. Die wichtigsten Schnittstellen sind Öffnungen in Wänden und Decken, Leitungswege und die Toleranzen zwischen Rohbau und Ausbau.",
+        "Der Bauablaufplan zeigt für jedes Gewerk die Dauer, den frühestmöglichen Beginn und den spätesten Termin. Zwischen den Gewerken bestehen Abhängigkeiten: Der Innenausbau kann erst nach dem Dach beginnen, die technischen Gewerke erst nach den Öffnungen im Rohbau. Die wichtigsten Schnittstellen sind Öffnungen in Wänden und Decken, Leitungswege und die Toleranzen zwischen Rohbau und Ausbau.",
         "Der kritische Pfad ist die längste Kette von abhängigen Gewerken. Nur sie bestimmt die Bauzeit: Ein Verzug auf dem kritischen Pfad verschiebt den Fertigstellungstermin Tag für Tag, ein Verzug außerhalb dieses Pfads wird vom Puffer aufgefangen.",
         "Die Pufferzeit ist die Differenz zwischen dem frühesten und dem spätesten Termin eines Gewerks. Parallel laufende Gewerke erzeugen Puffer: Läuft die Fassade 15 Tage und der Innenausbau 12 Tage, kann der Ausbau 3 Tage verzögert werden, ohne dass die Bauübergabe leidet. Puffer ist Wert, den man bewusst nutzt oder mit Gewinn verkleinert.",
       ],
@@ -693,7 +695,7 @@ const uWert = lesson(
       [
         "Wärme fließt von der warmen zur kalten Seite eines Bauteils. Wie viel Wärme verloren geht, hängt vom Aufbau ab: von der Dicke jeder Schicht und ihrer Wärmeleitfähigkeit λ. Der Wärmedurchgangskoeffizient U, früher k-Wert, fasst das zusammen. U gibt an, wie viele Watt je Quadratmeter Bauteilfläche bei einem Kelvin Temperaturunterschied verloren gehen.",
         "Der Rechenweg führt über den Wärmedurchgangswiderstand. Für jede Schicht gilt R = d/λ, wobei d die Schichtdicke in Metern und λ die Wärmeleitfähigkeit in W/(m·K) ist. Der Gesamtwiderstand addiert die Schichten und die beiden Wärmeübergangswiderstände: R = R<sub>si</sub> + Σ d<sub>i</sub>/λ<sub>i</sub> + R<sub>se</sub>. Der U-Wert ist der Kehrwert: U = 1/R.",
-        "Die Tabellenwerke liefern die Zahlen: Wärmeleitfähigkeiten der Baustoffe und die Wärmeübergangswiderstände. Für senkrechte Flächen gelten als Richtwerte R<sub>si</sub> = 0,13 m²·K/W innen und R<sub>se</sub> = 0,04 m²·K/W außen. Als Richtwert für Außenwände wird ein U-Wert von höchstens 0,24 W/(m²·K) gefordert; Innenwände brauchen keine Dämmung.",
+        "Die Tabellenwerke liefern die Zahlen: Wärmeleitfähigkeiten der Baustoffe und die Wärmeübergangswiderstände. Für senkrechte Flächen gelten als Richtwerte R<sub>si</sub> = 0,13 m²·K/W innen und R<sub>se</sub> = 0,04 m²·K/W außen. Eine Innenwand grenzt auf beiden Seiten an Raumluft: Dort gilt zweimal R<sub>si</sub>. Als Richtwert für Außenwände wird ein U-Wert von höchstens 0,24 W/(m²·K) gefordert; Innenwände brauchen keine Dämmung.",
         "Der entscheidende Punkt: Der U-Wert ist nicht die Summe, sondern der Kehrwert einer Summe. Deshalb bringt mehr Dämmung nur begrenzt: Wird die Dämmschicht verdoppelt, verdoppelt sich ihr Anteil am Widerstand, der U-Wert sinkt aber nicht auf die Hälfte. Entscheidend ist, welcher Anteil des Bauteils den Wärmestrom bremst.",
       ],
       "Eine Außenwand aus 1,5 cm Außenputz (λ = 1,0 W/(m·K)), 24 cm Mauerwerk (λ = 0,35 W/(m·K)) und 16 cm Mineralwolle (λ = 0,04 W/(m·K)) hat die Schichtwiderstände 0,015, 0,686 und 4,000 m²·K/W. Mit den Übergangswiderständen ergibt sich R = 0,13 + 0,015 + 0,686 + 4,000 + 0,04 = 4,87 m²·K/W, also U = 1/4,87 ≈ 0,21 W/(m²·K). Der U-Wert erfüllt damit den Richtwert für Außenwände.",

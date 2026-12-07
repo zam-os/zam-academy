@@ -281,7 +281,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
-# KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5363)
+# KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)

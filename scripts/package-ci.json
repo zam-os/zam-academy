@@ -115,7 +115,7 @@
     "cellInputs": ["algorithmen/cell.json", "datennetze/cell.json", "sql/cell.json", "uml/cell.json"]
   },
   "informatik-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
-  "kit-fos-11": {"appChecks": ["check-curriculum", "verify-release"]},
+  "kit-fos-11": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "latein-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "latein-gymnasium-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "latein-gymnasium-6-l2": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},

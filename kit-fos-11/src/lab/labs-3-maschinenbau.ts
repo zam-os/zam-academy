@@ -726,13 +726,13 @@ export const MASCHINEN: Record<number, Maschinendaten> = {
     bauteile: [
       "Diesel oder Stromnetz",
       "Motor",
-      "Getriebe und Seilwinden",
+      "Getriebe und Seilwinde",
       "Kranhaken mit Last",
     ],
     funktionen: [
       "Diesel oder Stromnetz liefern die Energie für den Kran.",
       "Der Motor wandelt die Energie in eine Drehung um.",
-      "Getriebe und Seilwinden übertragen das Drehmoment auf den Haken.",
+      "Getriebe und Seilwinde übertragen das Drehmoment auf den Haken.",
       "Der Kranhaken hebt die Last, senkt sie ab und setzt sie ab.",
     ],
   },
