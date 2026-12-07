@@ -1,0 +1,847 @@
+{
+  "schema": 1,
+  "checked": "2026-12-07",
+  "curriculum": {
+    "T": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/mathematik/t_gueltig_ab_27_28",
+    "NT": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/mathematik/abu-g-s-w-gh-iw_gueltig_ab_27_28"
+  },
+  "curriculum_sha256": {
+    "T": "7e05ed458a89755c7033862315aeb26d8b0b3ac7a5ba8a5575c16aa7cc67692c",
+    "NT": "4266ef31fdb9253ccde7b09f2b65ac7b6d5e34fc02e93721c6fdb926b4ffb26c"
+  },
+  "school_type": "fos",
+  "grade": 12,
+  "subject": "mathematik",
+  "tracks": {
+    "T": "Technik (Fachlehrplan gültig ab Schuljahr 2027/28)",
+    "NT": "Agrarwirtschaft, Bio- und Umwelttechnologie, Gestaltung, Sozialwesen, Wirtschaft, Gesundheit und Pflege, Informatik und Wirtschaft (Fachlehrplan gültig ab Schuljahr 2027/28)"
+  },
+  "core_lessons": 48,
+  "optional_lessons": [],
+  "scope_note": "Zwei Fachlehrpläne, beide gültig ab Schuljahr 2027/28. Die Lernbereiche 1 bis 3 sind gemeinsam; nur d6-parameter-extrema gehört ausschließlich zu Technik, e8-ableitung-integral ausschließlich zu NT. Technik setzt mit Kurvendiskussion verknüpfter Exponentialfunktionen (LB 4) und Geraden/Ebenen (LB 5) fort, NT mit Bernoulli-Ketten (LB 4), Zufallsgrößen (LB 5) und Hypothesentests (LB 6). Es gibt 48 Lektionen: Technik nutzt 35, NT 34. Die 76 Kompetenzerwartungen stammen wortgleich aus den beiden direkt abgerufenen, LF-normalisierten Snapshots. Formelbilder der Seiten haben im abgerufenen HTML teils ein leeres alt-Attribut; die Prüfroutine vergleicht deshalb exakt denselben sichtbaren Seitentext nach Entfernung dieser Bilder. Werkzeug-only-Erwartungen tragen den Status supported; die Bedienung und Bewertung externer Mathematiksoftware oder KI-Tools bleibt in der Klasse.",
+  "rows": [
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "bestimmen Art und Lage von relativen Extrempunkten, insbesondere bei Funktionen mit beschränkter Definitionsmenge. Sie beurteilen, ob es sich dabei um absolute Extrempunkte handelt. Sie ermitteln damit auch die Wertemenge der Funktion.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge"
+      ],
+      "status": "implemented",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "verwenden eine vorgegebene Funktion als mathematisches Modell für einen gegebenen Sachkontext, um damit sachbezogene Fragestellungen zu beantworten (z. B. minimaler Materialbedarf). Sie bestimmen einen im Anwendungsbezug sinnvollen Gültigkeitsbereich des Modells.",
+      "lessons": [
+        "d4-modell-extremwert"
+      ],
+      "status": "implemented",
+      "evidence": "d4-modell-extremwert: Erklärung, Labor und Aufgaben decken Extremwertfragen in Sachkontexten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "beschreiben das Krümmungsverhalten des Graphen einer Funktion als Monotonieverhalten des Graphen ihrer ersten Ableitungsfunktion. Sie ermitteln die Stellen eines Funktionsgraphen, bei denen die Änderungsrate extremal ist. Sie interpretieren diese Stellen im Sachkontext.",
+      "lessons": [
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "d5-kruemmung-aenderungsrate: Erklärung, Labor und Aufgaben decken Krümmung und extremale Änderungsrate. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "bestimmen bei einer ganzrationalen Funktion, die von einem linearen Parameter abhängt und eine beschränkte Definitionsmenge hat, sämtliche Werte des Parameters, für die der zugehörige Graph einen vorgegebenen absoluten Extrempunkt oder Randextrempunkt hat, oder eine Stelle besitzt, bei der die Änderungsrate extremal ist.",
+      "lessons": [
+        "d6-parameter-extrema"
+      ],
+      "status": "implemented",
+      "evidence": "d6-parameter-extrema: Erklärung, Labor und Aufgaben decken Parameter bei Rand- und Extrempunkten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "ermitteln auch im Sachkontext anhand von vorgegebenen Informationen bezüglich einer ganzrationalen Funktion und ihrer Ableitungsfunktionen (bzw. deren Graphen) die Bedingungsgleichungen für einen gesuchten Funktionsterm. Sie bestimmen diesen Funktionsterm, indem sie das daraus resultierende lineare Gleichungssystem auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools) lösen.",
+      "lessons": [
+        "d7-term-aus-bedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "d7-term-aus-bedingungen: Erklärung, Labor und Aufgaben decken Funktionsterm aus Bedingungen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "schließen aus dem Ausschnitt eines gegebenen Graphen einer Funktion auf Eigenschaften der Graphen seiner Ableitungsfunktionen. Sie nutzen diese Zusammenhänge beim Anfertigen von Skizzen von Ausschnitten der Graphen der zugehörigen Ableitungsfunktionen.",
+      "lessons": [
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Graphen von f, f′ und f″. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "stellen geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar. Sie berücksichtigen dabei ggf. auch eine beschränkte Definitionsmenge.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge, d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten, Graphen von f, f′ und f″. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 1,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu ganzrationalen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge",
+        "d4-modell-extremwert",
+        "d5-kruemmung-aenderungsrate",
+        "d6-parameter-extrema",
+        "d7-term-aus-bedingungen",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "supported",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge, d4-modell-extremwert, d5-kruemmung-aenderungsrate, d6-parameter-extrema, d7-term-aus-bedingungen, d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten, Extremwertfragen in Sachkontexten, Krümmung und extremale Änderungsrate, Parameter bei Rand- und Extrempunkten, Funktionsterm aus Bedingungen, Graphen von f, f′ und f″. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "führen mithilfe geeigneter Ableitungsregeln den Nachweis, dass eine vorgegebene Funktion eine Stammfunktion von ist.",
+      "lessons": [
+        "i1-stammfunktion-nachweis"
+      ],
+      "status": "implemented",
+      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "bestimmen die Terme aller Stammfunktionen einer ganzrationalen Funktion mithilfe geeigneter Integrationsregeln.",
+      "lessons": [
+        "i2-stammfunktionen-regeln"
+      ],
+      "status": "implemented",
+      "evidence": "i2-stammfunktionen-regeln: Erklärung, Labor und Aufgaben decken Alle Stammfunktionen bestimmen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "interpretieren das unbestimmte Integral einer Funktion als Beschreibung aller Stammfunktionen dieser Funktion und nutzen dabei die spezifischen Fachbegriffe.",
+      "lessons": [
+        "i3-unbestimmtes-integral"
+      ],
+      "status": "implemented",
+      "evidence": "i3-unbestimmtes-integral: Erklärung, Labor und Aufgaben decken Unbestimmtes Integral und Fachbegriffe. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "berechnen den Wert eines bestimmten Integrals einer Funktion mithilfe einer Stammfunktion von und berücksichtigen dabei die spezifischen Fachbegriffe und Eigenschaften des bestimmten Integrals.",
+      "lessons": [
+        "i4-bestimmtes-integral"
+      ],
+      "status": "implemented",
+      "evidence": "i4-bestimmtes-integral: Erklärung, Labor und Aufgaben decken Bestimmtes Integral und Hauptsatz. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "interpretieren das bestimmte Integral einer Funktion als Flächenbilanz bzw. Flächeninhalt einer Fläche, die in y‑Richtung von Funktionsgraphen und in x‑Richtung von den Grenzen eines geschlossenen Intervalls begrenzt wird.",
+      "lessons": [
+        "i5-flaechenbilanz"
+      ],
+      "status": "implemented",
+      "evidence": "i5-flaechenbilanz: Erklärung, Labor und Aufgaben decken Flächenbilanz und Flächeninhalt. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "verwenden das bestimmte Integral zur Bestimmung von Mittelwerten einer Größe auch im Sachkontext.",
+      "lessons": [
+        "i6-mittelwert"
+      ],
+      "status": "implemented",
+      "evidence": "i6-mittelwert: Erklärung, Labor und Aufgaben decken Mittelwert einer Größe. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "interpretieren das bestimmte Integral auch im Sachkontext als Gesamtänderung einer Größe, wenn die Integrandenfunktion die lokale bzw. momentane Änderungsrate dieser Größe beschreibt (u. a. Zusammenhang zwischen Geschwindigkeit und zurückgelegtem Weg bzw. zwischen Kraft und Arbeit).",
+      "lessons": [
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "implemented",
+      "evidence": "i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Gesamtänderung und Graph einer Stammfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "beschreiben und begründen die Zusammenhänge zwischen dem Graphen einer Funktion und dem Graphen einer zugehörigen Stammfunktion. Damit skizzieren sie zu dem Graphen einer Funktion den Graphen einer zugehörigen Stammfunktion.",
+      "lessons": [
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "implemented",
+      "evidence": "i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Gesamtänderung und Graph einer Stammfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 2,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu bestimmten und unbestimmten Integralen von ganzrationalen Funktionen zu beantworten.",
+      "lessons": [
+        "i1-stammfunktion-nachweis",
+        "i2-stammfunktionen-regeln",
+        "i3-unbestimmtes-integral",
+        "i4-bestimmtes-integral",
+        "i5-flaechenbilanz",
+        "i6-mittelwert",
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "supported",
+      "evidence": "i1-stammfunktion-nachweis, i2-stammfunktionen-regeln, i3-unbestimmtes-integral, i4-bestimmtes-integral, i5-flaechenbilanz, i6-mittelwert, i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen, Alle Stammfunktionen bestimmen, Unbestimmtes Integral und Fachbegriffe, Bestimmtes Integral und Hauptsatz, Flächenbilanz und Flächeninhalt, Mittelwert einer Größe, Gesamtänderung und Graph einer Stammfunktion. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben die Funktion als Exponentialfunktion zur Basis (). Dabei nutzen sie die für Exponentialfunktionen spezifischen Fachbegriffe.",
+      "lessons": [
+        "e1-exponentialfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "beschreiben, ermitteln und begründen für eine Funktion mit vorgegebenen Werten für die wesentlichen Eigenschaften der Funktion bzw. ihres Graphen und argumentieren dabei u. a. mit den vorgegebenen Werten für . Damit skizzieren sie einen aussagekräftigen Ausschnitt des Funktionsgraphen.",
+      "lessons": [
+        "e2-eigenschaften-graph"
+      ],
+      "status": "implemented",
+      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "erläutern für die Funktion , welchen Einfluss eine Veränderung der Werte der Parameter jeweils auf die Eigenschaften der Funktion und ihres Graphen hat.",
+      "lessons": [
+        "e3-parameter-exponential"
+      ],
+      "status": "implemented",
+      "evidence": "e3-parameter-exponential: Erklärung, Labor und Aufgaben decken Parameter der Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "führen den Term a_1 mal b_1 hoch c mal x minus d plus y_0 in die Form a_2 mal b_2 hoch x plus y_0 über.",
+      "lessons": [
+        "e4-darstellungsformen"
+      ],
+      "status": "implemented",
+      "evidence": "e4-darstellungsformen: Erklärung, Labor und Aufgaben decken Darstellungsformen ineinander überführen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "ermitteln anhand eines vorgegebenen Graphen einer Funktion x wird abgebildet auf a mal b hoch x plus y_0 und dessen Asymptote die Vorzeichen sowie ggf. mögliche Werte von .",
+      "lessons": [
+        "e5-graph-auslesen"
+      ],
+      "status": "implemented",
+      "evidence": "e5-graph-auslesen: Erklärung, Labor und Aufgaben decken Graph und Asymptote rückwärts deuten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "modellieren den exponentiellen Zusammenhang zweier Größen in anwendungsorientierten Problemstellungen (z. B. Kapitalverzinsung, radioaktiver Zerfall, Bakterienwachstum) durch Funktionen der Form x wird abgebildet auf a mal b hoch x plus y_0 auch mit beschränkter Definitionsmenge, um Aussagen über die Entwicklung einer Größe in Abhängigkeit von der anderen Größe zu treffen. Dabei unterscheiden sie verschiedene Arten von exponentiellem Wachstum.",
+      "lessons": [
+        "e6-exponentielle-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "e6-exponentielle-modelle: Erklärung, Labor und Aufgaben decken Exponentielle Modelle. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "berechnen, für welche Werte der unabhängigen Größe (z. B. Zeit t) die abhängige exponentiell wachsende Größe (z. B. Anzahl der Bakterien) bestimmte Werte annimmt, um beispielsweise Vorhersagen bezüglich der zeitlichen Entwicklung einer Populationsgröße zu treffen. Beim Lösen der auftretenden Exponentialgleichungen verwenden sie Logarithmen und bereits bekannte sowie zusätzlich erforderliche Rechengesetze und ‑verfahren.",
+      "lessons": [
+        "e7-logarithmus-gleichung"
+      ],
+      "status": "implemented",
+      "evidence": "e7-logarithmus-gleichung: Erklärung, Labor und Aufgaben decken Exponentialgleichungen mit Logarithmen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 3,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu Funktionen vom Typ und deren Graphen zu beantworten.",
+      "lessons": [
+        "e1-exponentialfunktion",
+        "e2-eigenschaften-graph",
+        "e3-parameter-exponential",
+        "e4-darstellungsformen",
+        "e5-graph-auslesen",
+        "e6-exponentielle-modelle",
+        "e7-logarithmus-gleichung"
+      ],
+      "status": "supported",
+      "evidence": "e1-exponentialfunktion, e2-eigenschaften-graph, e3-parameter-exponential, e4-darstellungsformen, e5-graph-auslesen, e6-exponentielle-modelle, e7-logarithmus-gleichung: Erklärung, Labor und Aufgaben decken Exponentialfunktion, Eigenschaften des Exponentialgraphen, Parameter der Exponentialfunktion, Darstellungsformen ineinander überführen, Graph und Asymptote rückwärts deuten, Exponentielle Modelle, Exponentialgleichungen mit Logarithmen. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "beschreiben die Funktion als Exponentialfunktion zur Basis e und stellen den Term b hoch g von x in der Form e hoch g von x mal ln von b dar, um ggf. die Vorteile der e‑Funktion nutzen zu können.",
+      "lessons": [
+        "k1-e-funktion"
+      ],
+      "status": "implemented",
+      "evidence": "k1-e-funktion: Erklärung, Labor und Aufgaben decken b^g(x) als e-Funktion schreiben. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "ermitteln die wesentlichen Eigenschaften von Funktionen der Form x wird abgebildet auf f von x mal e hoch g von x und deren Graphen sowie die Art und Koordinaten besonderer Punkte der Graphen dieser Funktionen ggf. unter Verwendung von Ableitungsregeln, auch bei beschränkter Definitionsmenge.",
+      "lessons": [
+        "k2-produkt-kette",
+        "k3-besondere-punkte"
+      ],
+      "status": "implemented",
+      "evidence": "k2-produkt-kette, k3-besondere-punkte: Erklärung, Labor und Aufgaben decken Produkt- und Kettenregel, Besondere Punkte. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "stellen geeignete Ausschnitte der Graphen von Funktionen der Form x wird abgebildet auf f von x mal e hoch g von x unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle graphisch dar.",
+      "lessons": [
+        "k4-graph-eigenschaften",
+        "k3-besondere-punkte"
+      ],
+      "status": "implemented",
+      "evidence": "k4-graph-eigenschaften, k3-besondere-punkte: Erklärung, Labor und Aufgaben decken Graph und wesentliche Eigenschaften, Besondere Punkte. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "führen mithilfe von Ableitungsregeln den Nachweis, dass eine vorgegebene Funktion H eine Stammfunktion der Funktion x wird abgebildet auf f von x mal e hoch g von x ist. Damit ermitteln sie das bestimmte Integral von h und interpretieren es als Flächenbilanz bzw. Flächeninhalt einer endlichen Fläche, die in y‑Richtung von Funktionsgraphen und in x‑Richtung von den Grenzen eines geschlossenen Intervalls begrenzt wird.",
+      "lessons": [
+        "k5-stammfunktion-flaeche"
+      ],
+      "status": "implemented",
+      "evidence": "k5-stammfunktion-flaeche: Erklärung, Labor und Aufgaben decken Stammfunktion nachweisen und Integral deuten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "lösen anwendungsorientierte Problemstellungen (z. B. Analyse der Entwicklung der Schadstoffkonzentration in der Atmosphäre), bei denen durch Idealisierung und/oder Modellierung Funktionen der Form x wird abgebildet auf f von x mal e hoch g von x auftreten.",
+      "lessons": [
+        "k6-anwendungsmodelle"
+      ],
+      "status": "implemented",
+      "evidence": "k6-anwendungsmodelle: Erklärung, Labor und Aufgaben decken Anwendungen mit verknüpften Exponentialfunktionen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 4,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu Funktionen vom Typ x wird abgebildet auf f von x mal e hoch g von x und deren Graphen zu beantworten, z. B. zur Ermittlung integralfreier Darstellungen von unbestimmten Integralen.",
+      "lessons": [
+        "k1-e-funktion",
+        "k2-produkt-kette",
+        "k3-besondere-punkte",
+        "k4-graph-eigenschaften",
+        "k5-stammfunktion-flaeche",
+        "k6-anwendungsmodelle"
+      ],
+      "status": "supported",
+      "evidence": "k1-e-funktion, k2-produkt-kette, k3-besondere-punkte, k4-graph-eigenschaften, k5-stammfunktion-flaeche, k6-anwendungsmodelle: Erklärung, Labor und Aufgaben decken b^g(x) als e-Funktion schreiben, Produkt- und Kettenregel, Besondere Punkte, Graph und wesentliche Eigenschaften, Stammfunktion nachweisen und Integral deuten, Anwendungen mit verknüpften Exponentialfunktionen. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "beschreiben Geraden und Ebenen im dreidimensionalen Raum durch geeignete Gleichungen.",
+      "lessons": [
+        "r1-gerade",
+        "r2-ebene-parameterform",
+        "r3-ebenenformen"
+      ],
+      "status": "implemented",
+      "evidence": "r1-gerade, r2-ebene-parameterform, r3-ebenenformen: Erklärung, Labor und Aufgaben decken Geraden im Raum, Ebenen in Parameterform, Normalen- und Koordinatenform. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "untersuchen, ob eine Gerade bzw. eine Ebene eine besondere Lage im kartesischen Koordinatensystem hat.",
+      "lessons": [
+        "r4-besondere-lage-schraegbild"
+      ],
+      "status": "implemented",
+      "evidence": "r4-besondere-lage-schraegbild: Erklärung, Labor und Aufgaben decken Besondere Lage im Koordinatensystem. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "veranschaulichen die Lage von Geraden und Ebenen im dreidimensionalen kartesischen Koordinatensystem in einem Schrägbild.",
+      "lessons": [
+        "r4-besondere-lage-schraegbild"
+      ],
+      "status": "implemented",
+      "evidence": "r4-besondere-lage-schraegbild: Erklärung, Labor und Aufgaben decken Besondere Lage im Koordinatensystem. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen die Lagebeziehung zweier Objekte und ermitteln ggf. deren Schnittmenge und Schnittwinkel.",
+      "lessons": [
+        "r5-lage-schnitt"
+      ],
+      "status": "implemented",
+      "evidence": "r5-lage-schnitt: Erklärung, Labor und Aufgaben decken Lagebeziehungen, Schnittmengen und Winkel. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "bestimmen den Lotfußpunkt eines Punktes bzgl. einer Geraden bzw. einer Ebene. Sie ermitteln den Abstand zweier Objekte und die Spiegelbilder von Punkten oder Geraden bzgl. vorgegebener Ebenen oder Geraden u. a. mithilfe der Lotfußpunktmethode.",
+      "lessons": [
+        "r6-abstand-spiegelung"
+      ],
+      "status": "implemented",
+      "evidence": "r6-abstand-spiegelung: Erklärung, Labor und Aufgaben decken Lotfußpunkt, Abstände und Spiegelbilder. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "modellieren mithilfe von Geraden und Ebenen anwendungsbezogene Situationen und lösen dabei auftretende Problemstellungen.",
+      "lessons": [
+        "r7-modellierung-raum"
+      ],
+      "status": "implemented",
+      "evidence": "r7-modellierung-raum: Erklärung, Labor und Aufgaben decken Situationen mit Geraden und Ebenen modellieren. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "T",
+      "lb": 5,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um damit Lagebeziehungen, Schnittmengen und Abstände zweier Objekte zu visualisieren und zu ermitteln.",
+      "lessons": [
+        "r1-gerade",
+        "r2-ebene-parameterform",
+        "r3-ebenenformen",
+        "r4-besondere-lage-schraegbild",
+        "r5-lage-schnitt",
+        "r6-abstand-spiegelung",
+        "r7-modellierung-raum"
+      ],
+      "status": "supported",
+      "evidence": "r1-gerade, r2-ebene-parameterform, r3-ebenenformen, r4-besondere-lage-schraegbild, r5-lage-schnitt, r6-abstand-spiegelung, r7-modellierung-raum: Erklärung, Labor und Aufgaben decken Geraden im Raum, Ebenen in Parameterform, Normalen- und Koordinatenform, Besondere Lage im Koordinatensystem, Lagebeziehungen, Schnittmengen und Winkel, Lotfußpunkt, Abstände und Spiegelbilder, Situationen mit Geraden und Ebenen modellieren. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "bestimmen Art und Lage von relativen Extrempunkten, insbesondere bei Funktionen mit beschränkter Definitionsmenge. Sie beurteilen, ob es sich dabei um absolute Extrempunkte handelt. Sie ermitteln damit auch die Wertemenge der Funktion.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge"
+      ],
+      "status": "implemented",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "verwenden eine vorgegebene Funktion als mathematisches Modell für einen gegebenen Sachkontext, um damit sachbezogene Fragestellungen zu beantworten (z. B. minimaler Materialbedarf). Sie bestimmen einen im Anwendungsbezug sinnvollen Gültigkeitsbereich des Modells.",
+      "lessons": [
+        "d4-modell-extremwert"
+      ],
+      "status": "implemented",
+      "evidence": "d4-modell-extremwert: Erklärung, Labor und Aufgaben decken Extremwertfragen in Sachkontexten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "beschreiben das Krümmungsverhalten des Graphen einer Funktion als Monotonieverhalten des Graphen ihrer ersten Ableitungsfunktion. Sie ermitteln die Stellen eines Funktionsgraphen, bei denen die Änderungsrate extremal ist. Sie interpretieren diese Stellen im Sachkontext.",
+      "lessons": [
+        "d5-kruemmung-aenderungsrate"
+      ],
+      "status": "implemented",
+      "evidence": "d5-kruemmung-aenderungsrate: Erklärung, Labor und Aufgaben decken Krümmung und extremale Änderungsrate. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "ermitteln auch im Sachkontext anhand von vorgegebenen Informationen bezüglich einer ganzrationalen Funktion und ihrer Ableitungsfunktionen (bzw. deren Graphen) die Bedingungsgleichungen für einen gesuchten Funktionsterm. Sie bestimmen diesen Funktionsterm, indem sie das daraus resultierende lineare Gleichungssystem auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools) lösen.",
+      "lessons": [
+        "d7-term-aus-bedingungen"
+      ],
+      "status": "implemented",
+      "evidence": "d7-term-aus-bedingungen: Erklärung, Labor und Aufgaben decken Funktionsterm aus Bedingungen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "schließen aus dem Ausschnitt eines gegebenen Graphen einer Funktion auf Eigenschaften der Graphen seiner Ableitungsfunktionen. Sie nutzen diese Zusammenhänge beim Anfertigen von Skizzen von Ausschnitten der Graphen der zugehörigen Ableitungsfunktionen.",
+      "lessons": [
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Graphen von f, f′ und f″. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "stellen geeignete Ausschnitte der Graphen von ganzrationalen Funktionen unter Verwendung vorgegebener oder bereits durch Rechnung ermittelter Eigenschaften der Funktionen bzw. ihrer Graphen und ggf. unter Verwendung einer Wertetabelle dar. Sie berücksichtigen dabei ggf. auch eine beschränkte Definitionsmenge.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "implemented",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge, d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten, Graphen von f, f′ und f″. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 1,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu ganzrationalen Funktionen bzw. deren Graphen zu beantworten.",
+      "lessons": [
+        "d1-relative-extrempunkte",
+        "d2-rand-absolut",
+        "d3-wertemenge",
+        "d4-modell-extremwert",
+        "d5-kruemmung-aenderungsrate",
+        "d7-term-aus-bedingungen",
+        "d8-ableitungsgraphen"
+      ],
+      "status": "supported",
+      "evidence": "d1-relative-extrempunkte, d2-rand-absolut, d3-wertemenge, d4-modell-extremwert, d5-kruemmung-aenderungsrate, d7-term-aus-bedingungen, d8-ableitungsgraphen: Erklärung, Labor und Aufgaben decken Relative Extrempunkte, Rand- und absolute Extrempunkte, Wertemenge aus Extrem- und Randwerten, Extremwertfragen in Sachkontexten, Krümmung und extremale Änderungsrate, Funktionsterm aus Bedingungen, Graphen von f, f′ und f″. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "führen mithilfe geeigneter Ableitungsregeln den Nachweis, dass eine vorgegebene Funktion eine Stammfunktion von ist.",
+      "lessons": [
+        "i1-stammfunktion-nachweis"
+      ],
+      "status": "implemented",
+      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "bestimmen die Terme aller Stammfunktionen einer ganzrationalen Funktion mithilfe geeigneter Integrationsregeln.",
+      "lessons": [
+        "i2-stammfunktionen-regeln"
+      ],
+      "status": "implemented",
+      "evidence": "i2-stammfunktionen-regeln: Erklärung, Labor und Aufgaben decken Alle Stammfunktionen bestimmen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "interpretieren das unbestimmte Integral einer Funktion als Beschreibung aller Stammfunktionen dieser Funktion und nutzen dabei die spezifischen Fachbegriffe.",
+      "lessons": [
+        "i3-unbestimmtes-integral"
+      ],
+      "status": "implemented",
+      "evidence": "i3-unbestimmtes-integral: Erklärung, Labor und Aufgaben decken Unbestimmtes Integral und Fachbegriffe. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "berechnen den Wert eines bestimmten Integrals einer Funktion mithilfe einer Stammfunktion von und berücksichtigen dabei die spezifischen Fachbegriffe und Eigenschaften des bestimmten Integrals.",
+      "lessons": [
+        "i4-bestimmtes-integral"
+      ],
+      "status": "implemented",
+      "evidence": "i4-bestimmtes-integral: Erklärung, Labor und Aufgaben decken Bestimmtes Integral und Hauptsatz. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "interpretieren das bestimmte Integral einer Funktion als Flächenbilanz bzw. Flächeninhalt einer Fläche, die in y‑Richtung von Funktionsgraphen und in x‑Richtung von den Grenzen eines geschlossenen Intervalls begrenzt wird.",
+      "lessons": [
+        "i5-flaechenbilanz"
+      ],
+      "status": "implemented",
+      "evidence": "i5-flaechenbilanz: Erklärung, Labor und Aufgaben decken Flächenbilanz und Flächeninhalt. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "verwenden das bestimmte Integral zur Bestimmung von Mittelwerten einer Größe auch im Sachkontext.",
+      "lessons": [
+        "i6-mittelwert"
+      ],
+      "status": "implemented",
+      "evidence": "i6-mittelwert: Erklärung, Labor und Aufgaben decken Mittelwert einer Größe. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "interpretieren das bestimmte Integral auch im Sachkontext als Gesamtänderung einer Größe, wenn die Integrandenfunktion die lokale bzw. momentane Änderungsrate dieser Größe beschreibt (z. B. Zusammenhang zwischen Geschwindigkeit und zurückgelegtem Weg bzw. zwischen Kosten und Grenzkosten).",
+      "lessons": [
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "implemented",
+      "evidence": "i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Gesamtänderung und Graph einer Stammfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "beschreiben und begründen die Zusammenhänge zwischen dem Graphen einer Funktion und dem Graphen einer zugehörigen Stammfunktion. Damit skizzieren sie zu dem Graphen einer Funktion den Graphen einer zugehörigen Stammfunktion.",
+      "lessons": [
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "implemented",
+      "evidence": "i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Gesamtänderung und Graph einer Stammfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 2,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu bestimmten und unbestimmten Integralen von ganzrationalen Funktionen zu beantworten.",
+      "lessons": [
+        "i1-stammfunktion-nachweis",
+        "i2-stammfunktionen-regeln",
+        "i3-unbestimmtes-integral",
+        "i4-bestimmtes-integral",
+        "i5-flaechenbilanz",
+        "i6-mittelwert",
+        "i7-gesamt-aenderung-graph-stamm"
+      ],
+      "status": "supported",
+      "evidence": "i1-stammfunktion-nachweis, i2-stammfunktionen-regeln, i3-unbestimmtes-integral, i4-bestimmtes-integral, i5-flaechenbilanz, i6-mittelwert, i7-gesamt-aenderung-graph-stamm: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen, Alle Stammfunktionen bestimmen, Unbestimmtes Integral und Fachbegriffe, Bestimmtes Integral und Hauptsatz, Flächenbilanz und Flächeninhalt, Mittelwert einer Größe, Gesamtänderung und Graph einer Stammfunktion. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beschreiben die Funktion als Exponentialfunktion zur Basis (, auch ). Dabei nutzen sie die für Exponentialfunktionen spezifischen Fachbegriffe.",
+      "lessons": [
+        "e1-exponentialfunktion"
+      ],
+      "status": "implemented",
+      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "beschreiben, ermitteln und begründen für eine Funktion (auch ) mit vorgegebenen Werten für die wesentlichen Eigenschaften der Funktion bzw. ihres Graphen und argumentieren dabei u. a. mit den vorgegebenen Werten für . Damit skizzieren sie einen aussagekräftigen Ausschnitt des Funktionsgraphen.",
+      "lessons": [
+        "e2-eigenschaften-graph"
+      ],
+      "status": "implemented",
+      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "erläutern für die Funktion (auch b=e), welchen Einfluss eine Veränderung der Werte der Parameter jeweils auf die Eigenschaften der Funktion und ihres Graphen hat.",
+      "lessons": [
+        "e3-parameter-exponential"
+      ],
+      "status": "implemented",
+      "evidence": "e3-parameter-exponential: Erklärung, Labor und Aufgaben decken Parameter der Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "zeigen mithilfe der Potenzgesetze, dass sich der Term x wird abgebildet auf a_1 mal b hoch c_1 mal x-d auch in der Form x wird abgebildet auf a_2 mal e hoch c_2 mal x plus y_0 darstellen lässt.",
+      "lessons": [
+        "e4-darstellungsformen"
+      ],
+      "status": "implemented",
+      "evidence": "e4-darstellungsformen: Erklärung, Labor und Aufgaben decken Darstellungsformen ineinander überführen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "ermitteln anhand eines vorgegebenen Graphen einer Funktion x wird abgebildet auf a mal e hoch c mal x plus y_0 und dessen Asymptote die Vorzeichen sowie ggf. mögliche Werte von .",
+      "lessons": [
+        "e5-graph-auslesen"
+      ],
+      "status": "implemented",
+      "evidence": "e5-graph-auslesen: Erklärung, Labor und Aufgaben decken Graph und Asymptote rückwärts deuten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "modellieren den exponentiellen Zusammenhang zweier Größen in anwendungsorientierten Problemstellungen (z. B. Kapitalverzinsung, radioaktiver Zerfall, Bakterienwachstum) durch Funktionen der Form x wird abgebildet auf a mal b hoch x plus y_0 auch mit beschränkter Definitionsmenge, um Aussagen über die Entwicklung einer Größe in Abhängigkeit von der anderen Größe zu treffen. Dabei unterscheiden sie verschiedene Arten von exponentiellem Wachstum.",
+      "lessons": [
+        "e6-exponentielle-modelle"
+      ],
+      "status": "implemented",
+      "evidence": "e6-exponentielle-modelle: Erklärung, Labor und Aufgaben decken Exponentielle Modelle. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "berechnen, für welche Werte der unabhängigen Größe (z. B. Zeit t) die abhängige exponentiell wachsende Größe (z. B. Anzahl der Bakterien) bestimmte Werte annimmt, um beispielsweise Vorhersagen bezüglich der zeitlichen Entwicklung einer Populationsgröße zu treffen. Beim Lösen der auftretenden Exponentialgleichungen verwenden sie Logarithmen und bereits bekannte sowie zusätzlich erforderliche Rechengesetze und ‑verfahren.",
+      "lessons": [
+        "e7-logarithmus-gleichung"
+      ],
+      "status": "implemented",
+      "evidence": "e7-logarithmus-gleichung: Erklärung, Labor und Aufgaben decken Exponentialgleichungen mit Logarithmen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "ermitteln momentane Änderungsraten von Funktionen der Form auch in anwendungsorientierten Problemstellungen. Die in diesem Zusammenhang auftretenden Ableitungen berechnen sie unter Verwendung erforderlicher Ableitungsregeln.",
+      "lessons": [
+        "e8-ableitung-integral"
+      ],
+      "status": "implemented",
+      "evidence": "e8-ableitung-integral: Erklärung, Labor und Aufgaben decken Ableitung und Integral natürlicher Exponentialfunktionen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "weisen erforderliche Stammfunktionen von Funktionen der Form durch Anwendung geeigneter Ableitungsregeln nach oder bestimmen deren Terme mithilfe der Integrationsregel. Damit ermitteln sie Flächenbilanzen und Flächeninhalte endlicher Flächenstücke, die in y‑Richtung von Funktionsgraphen und in ‑Richtung von den Grenzen eines geschlossenen Intervalls begrenzt werden. Sie nutzen für Argumentationen im Sachkontext ihr Verständnis, dass das bestimmte Integral eine Flächenbilanz beschreibt.",
+      "lessons": [
+        "e8-ableitung-integral"
+      ],
+      "status": "implemented",
+      "evidence": "e8-ableitung-integral: Erklärung, Labor und Aufgaben decken Ableitung und Integral natürlicher Exponentialfunktionen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 3,
+      "competence": "setzen digitale Werkzeuge (z. B. Mathematiksoftware, KI-Tools) sachgerecht ein, um Fragestellungen zu Funktionen vom Typ (auch ) bzw. deren Graphen zu beantworten, und um damit integralfreie Darstellungen unbestimmter Integrale und Werte bestimmter Integrale zu ermitteln.",
+      "lessons": [
+        "e1-exponentialfunktion",
+        "e2-eigenschaften-graph",
+        "e3-parameter-exponential",
+        "e4-darstellungsformen",
+        "e5-graph-auslesen",
+        "e6-exponentielle-modelle",
+        "e7-logarithmus-gleichung",
+        "e8-ableitung-integral"
+      ],
+      "status": "supported",
+      "evidence": "e1-exponentialfunktion, e2-eigenschaften-graph, e3-parameter-exponential, e4-darstellungsformen, e5-graph-auslesen, e6-exponentielle-modelle, e7-logarithmus-gleichung, e8-ableitung-integral: Erklärung, Labor und Aufgaben decken Exponentialfunktion, Eigenschaften des Exponentialgraphen, Parameter der Exponentialfunktion, Darstellungsformen ineinander überführen, Graph und Asymptote rückwärts deuten, Exponentielle Modelle, Exponentialgleichungen mit Logarithmen, Ableitung und Integral natürlicher Exponentialfunktionen. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "beurteilen, ob es sich bei einem Zufallsexperiment um ein Bernoulli-Experiment (z. B. Werfen einer Laplace-Münze) bzw. um eine Bernoulli-Kette (z. B. dreimaliges Werfen eines Laplace-Würfels) handelt, und geben ggf. die zugehörigen Parameter an.",
+      "lessons": [
+        "s1-bernoulli-experiment"
+      ],
+      "status": "implemented",
+      "evidence": "s1-bernoulli-experiment: Erklärung, Labor und Aufgaben decken Bernoulli-Experiment und Bernoulli-Kette. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 4,
+      "competence": "bestimmen die Wahrscheinlichkeiten von Ereignissen einer Bernoulli-Kette unter Zuhilfenahme geeigneter Formeln oder anderer kombinatorischer Überlegungen bei Einschränkung der möglichen Anordnungen von Treffern und Nieten (z. B. Treffer und Niete wechseln sich ab, zwei Treffer folgen aufeinander …).",
+      "lessons": [
+        "s2-bernoulli-wahrscheinlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "s2-bernoulli-wahrscheinlichkeiten: Erklärung, Labor und Aufgaben decken Wahrscheinlichkeiten in Bernoulli-Ketten. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "erläutern anhand geeigneter Realsituationen die Begriffe Zufallsgröße und Zufallswert. Sie stellen den durch eine diskrete Zufallsgröße festgelegten Zusammenhang zwischen den Ergebnissen eines Zufallsexperiments und den Zufallswerten dar.",
+      "lessons": [
+        "z1-zufallsgroesse"
+      ],
+      "status": "implemented",
+      "evidence": "z1-zufallsgroesse: Erklärung, Labor und Aufgaben decken Zufallsgröße und Zufallswert. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen die Wahrscheinlichkeiten dafür, dass eine diskrete Zufallsgröße bestimmte Werte annimmt. Sie stellen die Wahrscheinlichkeitsverteilung einer diskreten Zufallsgröße dar.",
+      "lessons": [
+        "z2-wahrscheinlichkeitsverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "z2-wahrscheinlichkeitsverteilung: Erklärung, Labor und Aufgaben decken Wahrscheinlichkeitsverteilung. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "berechnen die charakteristischen Maßzahlen von Zufallsgrößen und interpretieren diese auch im Sachkontext, um u. a. zu beurteilen, ob Spielangebote fair, günstig oder ungünstig sind, oder um über die Vergleichbarkeit zweier Wahrscheinlichkeitsverteilungen zu entscheiden.",
+      "lessons": [
+        "z3-masszahlen"
+      ],
+      "status": "implemented",
+      "evidence": "z3-masszahlen: Erklärung, Labor und Aufgaben decken Erwartungswert, Varianz und Standardabweichung. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "beurteilen, ob eine Zufallsgröße binomialverteilt ist, und ermitteln ggf. deren charakteristische Maßzahlen.",
+      "lessons": [
+        "z4-binomialverteilung"
+      ],
+      "status": "implemented",
+      "evidence": "z4-binomialverteilung: Erklärung, Labor und Aufgaben decken Binomialverteilte Zufallsgröße. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 5,
+      "competence": "ermitteln die Wahrscheinlichkeit dafür, dass eine Zufallsgröße Werte annimmt, die in einem vorgegebenen Bereich liegen, auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools). Hierbei verwenden sie auch die kumulierte Binomialverteilung sowie die Gegenereignisregel und veranschaulichen diese Wahrscheinlichkeit.",
+      "lessons": [
+        "z5-kumulierte-bereiche"
+      ],
+      "status": "implemented",
+      "evidence": "z5-kumulierte-bereiche: Erklärung, Labor und Aufgaben decken Wahrscheinlichkeiten für Wertebereiche. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "stellen für Realsituationen Hypothesen darüber auf, ob der prozentuale Anteil eines bestimmten Merkmals in einer Grundgesamtheit größer bzw. kleiner als ein bestimmter Wert ist. Sie entwickeln einen einseitigen Hypothesentest mit binomialverteilter Testgröße, um sich anhand einer Stichprobe aus dieser Grundgesamtheit mithilfe einer sinnvollen Entscheidungsregel für oder gegen diese Hypothesen zu entscheiden.",
+      "lessons": [
+        "h1-testidee"
+      ],
+      "status": "implemented",
+      "evidence": "h1-testidee: Erklärung, Labor und Aufgaben decken Hypothesen und einseitiger Test. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "beschreiben, welche Fehlerarten bei der Anwendung der Entscheidungsregel auftreten können, und berechnen die Wahrscheinlichkeiten der verschiedenen Fehler ggf. unter Annahme der Gültigkeit einer konkreten alternativen Hypothese auch mithilfe von digitalen Werkzeugen (z. B. Mathematiksoftware, KI-Tools). Sie verwenden digitale Werkzeuge, um die Fehlerwahrscheinlichkeiten zu veranschaulichen.",
+      "lessons": [
+        "h2-fehlerarten"
+      ],
+      "status": "implemented",
+      "evidence": "h2-fehlerarten: Erklärung, Labor und Aufgaben decken Fehler erster und zweiter Art. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "erläutern, wie sich eine Veränderung der Entscheidungsregel auf fehlerhafte Entscheidungen auswirkt.",
+      "lessons": [
+        "h3-entscheidungsregel-aendern"
+      ],
+      "status": "implemented",
+      "evidence": "h3-entscheidungsregel-aendern: Erklärung, Labor und Aufgaben decken Entscheidungsregel und Fehlerrisiko. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "ermitteln beim einseitigen Signifikanztest zu einem vorgegebenen Signifikanzniveau den maximalen Ablehnungsbereich und den zugehörigen Annahmebereich der Nullhypothese.",
+      "lessons": [
+        "h4-signifikanzniveau"
+      ],
+      "status": "implemented",
+      "evidence": "h4-signifikanzniveau: Erklärung, Labor und Aufgaben decken Signifikanzniveau und maximaler Ablehnungsbereich. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    },
+    {
+      "track": "NT",
+      "lb": 6,
+      "competence": "interpretieren Ergebnisse einseitiger Signifikanztests im Sachkontext (z. B. Umfragen vor Wahlen) und erkennen Fehlinterpretationen.",
+      "lessons": [
+        "h5-test-interpretieren"
+      ],
+      "status": "implemented",
+      "evidence": "h5-test-interpretieren: Erklärung, Labor und Aufgaben decken Testergebnisse richtig interpretieren. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+    }
+  ]
+}

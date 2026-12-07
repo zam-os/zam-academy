@@ -1854,6 +1854,21 @@
       "desc": "Mathematik der 11. Klasse an der Fachoberschule: lineare und quadratische Funktionen, ganzrationale Funktionen und Differenzialrechnung für beide Ausbildungsrichtungen, dazu Vektoren und Vektorprodukte für Technik sowie Wahrscheinlichkeitsrechnung und Kombinatorik für ABU, G, S, W, GH und IW. 39 Lektionen für Technik, 37 für die anderen, 24 gemeinsame. Mit veränderbaren Laboren, Rechenaufgaben auf zwei Stufen und 156 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
     },
     {
+      "id": "mathematik-fos-12",
+      "app": "mathematik-fos-12",
+      "version": "0.0",
+      "title": "Mathematik 12",
+      "fach": "mathematik",
+      "grade": 12,
+      "school": "fos",
+      "zweige": "Technik (T) und Agrarwirtschaft, Bio- und Umwelttechnologie (ABU), Gestaltung (G), Sozialwesen (S), Wirtschaft (W), Gesundheit und Pflege (GH), Informatik und Wirtschaft (IW)",
+      "lessons": 48,
+      "cards": 144,
+      "lang": ["de"],
+      "gebiete": ["Vertiefte Differenzialrechnung", "Integralrechnung", "Exponentialfunktion und Logarithmus", "Verknüpfte Exponentialfunktionen", "Geraden und Ebenen im Raum", "Bernoulli-Ketten", "Zufallsgrößen und Verteilungen", "Hypothesentests"],
+      "desc": "Mathematik der 12. Klasse an der Fachoberschule: vertiefte Differenzialrechnung, Integrale und Exponentialfunktionen gemeinsam; Technik ergänzt Kurvendiskussion verknüpfter Exponentialfunktionen und Raumgeometrie, die nichttechnischen Richtungen Bernoulli-Ketten, Zufallsgrößen und Hypothesentests. 35 Lektionen für Technik, 34 für NT. Mit interaktiven Laboren, Aufgaben auf zwei Stufen und 144 ZAM-Karten. LehrplanPLUS Bayern, gültig ab Schuljahr 2027/28."
+    },
+    {
       "id": "physik-fos-11",
       "app": "physik-fos-11",
       "version": "0.0",
