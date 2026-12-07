@@ -1,0 +1,581 @@
+{
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/11/geographie",
+  "checked": "2026-12-07",
+  "curriculum_sha256": "d9e16aff019830d96b6dfb38f7361c588ee820a3bea12588593dd25e2abe6fc0",
+  "school_type": "gymnasium",
+  "grade": 11,
+  "subject": "geographie",
+  "track": "Ein gemeinsamer Fachlehrplan für alle Ausbildungsrichtungen am bayerischen Gymnasium (G9).",
+  "hours": "Stundenansätze laut Fachlehrplan: LB 2 ca. 6 Std., LB 3 ca. 14 Std., LB 4 ca. 10 Std., LB 5 ca. 12 Std., LB 6 ca. 12 Std.; LB 1 fortlaufend (zuzüglich Wissenschaftswoche).",
+  "note": "Lernbereich 1 (Geographische Arbeitstechniken) wird über das gesamte Schuljahr an den Inhalten der Lernbereiche 2 bis 6 erworben.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "id": "1.1",
+      "lb": 1,
+      "position": 1,
+      "competence": "werten analoge und digitale Karten und Kartogramme, Bilder und Satellitenaufnahmen aus, um Strukturen und Prozesse sichtbar zu machen.",
+      "lessons": [
+        "karten-kartogramme-satelliten",
+        "akteure-und-triebkraefte-globalisierung",
+        "usa-naturraum-und-klima",
+        "russland-usa-naturraumvergleich",
+        "china-naturraum-und-disparitaeten",
+        "australien-ozeanien-vulnerabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Schaltbares Karten- und Kartogrammlabor (Welthandelsanteile, Seehandelsrouten, Satellitenprozesse), Natural-Earth-Regionalkarten und Aufgaben auf zwei Niveaus."
+    },
+    {
+      "id": "1.2",
+      "lb": 1,
+      "position": 2,
+      "competence": "ziehen komplexe Diagramme heran, um geographisch relevante Sachverhalte zu ermitteln, z. B. Pyramiden- und Dreiecksdiagramme.",
+      "lessons": [
+        "pyramiden-und-dreiecksdiagramme",
+        "china-bevoelkerungspolitik-und-wandel"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktives Dreiecksdiagramm-Labor mit Baryzentrik und Live-Ablesung sowie steuerbares Bevölkerungspyramiden-Labor zur demographischen Entwicklung Chinas."
+    },
+    {
+      "id": "1.3",
+      "lb": 1,
+      "position": 3,
+      "competence": "legen ein mehrschichtiges Kausal- und Klimaprofil an.",
+      "lessons": [
+        "mehrschichtiges-kausal-klimaprofil",
+        "usa-naturraum-und-klima",
+        "russland-kontinentalklima-agrardreieck"
+      ],
+      "status": "supported",
+      "evidence": "Die App erläutert den Aufbau synchronisierter vierstufiger Profile, trainiert die Schrittfolge in der Werkstatt und bietet das US-Profil- und das Kontinentalitäts-Labor. Das eigenständige Zeichnen eines eigenen Profils auf Papier bleibt Präsenzaufgabe.",
+      "additional": "Ein vollständiges mehrschichtiges Kausal- und Klimaprofil zu einem selbst gewählten Kontinentalschnitt auf Papier zeichnen."
+    },
+    {
+      "id": "1.4",
+      "lb": 1,
+      "position": 4,
+      "competence": "wählen unter Anleitung geeignete digitale Darstellungsformen, u. a. Karten, Tabellen, Diagramme, um Zusammenhänge deutlich zu machen.",
+      "lessons": [
+        "karten-kartogramme-satelliten",
+        "pyramiden-und-dreiecksdiagramme"
+      ],
+      "status": "supported",
+      "evidence": "Werkstätten und Übungen lassen Lernende gezielt zwischen Karte, Kartogramm, Pyramide, Dreiecksdiagramm und Satellitenbild wählen. Das eigene Erstellen digitaler Grafiken mit Tabellen- oder GIS-Werkzeugen bleibt Teil des Unterrichts.",
+      "additional": "Statistische Datensätze selbst in digitale Diagramme oder Webkarten überführen."
+    },
+    {
+      "id": "1.5",
+      "lb": 1,
+      "position": 5,
+      "competence": "führen überwiegend selbstständig Analysen anhand mehrerer Quellen, auch digitaler, durch und beurteilen deren Aussagekraft kritisch.",
+      "lessons": [
+        "quellen-modelle-medienbilder",
+        "globalisierung-differenziert-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Kriterien geleiteter Mehrquellenprüfung (Urheber, Methode, Zeitraum, Gegenbeleg), verlinkte Primärangebote (Destatis, bpb, BMZ, Copernicus) und Urteilsaufgaben."
+    },
+    {
+      "id": "1.6",
+      "lb": 1,
+      "position": 6,
+      "competence": "überprüfen geographische Modellbildungen.",
+      "lessons": [
+        "quellen-modelle-medienbilder",
+        "usa-stadtmodell-und-global-city"
+      ],
+      "status": "implemented",
+      "evidence": "Systematische Modellüberprüfung am modernen nordamerikanischen Stadtmodell (CBD, Edge Cities, Reurbanisierung) sowie Modellkritik an Globalisierungs- und Sektormodellen."
+    },
+    {
+      "id": "1.7",
+      "lb": 1,
+      "position": 7,
+      "competence": "recherchieren und verarbeiten Informationen aus wissenschaftlichen Publikationen.",
+      "lessons": [
+        "quellen-modelle-medienbilder"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion vermittelt Merkmale wissenschaftlicher Publikationen und Methodenkritik als Vorbereitung auf die Wissenschaftswoche und das W-Seminar. Eigene Literaturrecherchen in Fachdatenbanken erfolgen begleitend.",
+      "additional": "Ausgewählte Fachartikel in der Wissenschaftswoche eigenständig recherchieren, exzerpieren und zitieren."
+    },
+    {
+      "id": "1.8",
+      "lb": 1,
+      "position": 8,
+      "competence": "beurteilen kritisch die mediale Darstellung eines Raumes.",
+      "lessons": [
+        "quellen-modelle-medienbilder",
+        "ferntourismus-und-reiseformen-jugendlicher"
+      ],
+      "status": "implemented",
+      "evidence": "Kritische Prüfung von Hochglanz- und Krisenbildern anhand konkreter Kontraste zwischen Werbeclips, Medienfokus und Primärdaten."
+    },
+    {
+      "id": "2.1",
+      "lb": 2,
+      "position": 1,
+      "competence": "analysieren ökonomische, ökologische und soziokulturelle Dimensionen der Globalisierung in ihrem Alltag.",
+      "lessons": [
+        "globalisierung-im-alltag"
+      ],
+      "status": "implemented",
+      "evidence": "Dreiteiliges Entdeckerbild, Alltagsprodukt-Werkstatt (Sneaker/T-Shirt/Medien), Glokalisierung sowie zweistufige Begründungsaufgaben."
+    },
+    {
+      "id": "2.2",
+      "lb": 2,
+      "position": 2,
+      "competence": "verdeutlichen, auch mithilfe digitaler Geomedien, kartographisch die globale Vernetzung anhand eines Beispiels.",
+      "lessons": [
+        "akteure-und-triebkraefte-globalisierung",
+        "karten-kartogramme-satelliten"
+      ],
+      "status": "implemented",
+      "evidence": "Natural-Earth-Weltkarte globaler Seehandelskorridore, Engpässe (Suez, Panama, Malakka) und Container-Drehkreuze plus schaltbares Kartogramm-Labor."
+    },
+    {
+      "id": "2.3",
+      "lb": 2,
+      "position": 3,
+      "competence": "beschreiben und beurteilen Auswirkungen der globalisierten Wirtschaft an einem Beispiel unter Berücksichtigung der Nachhaltigkeit.",
+      "lessons": [
+        "lieferketten-und-nachhaltigkeit"
+      ],
+      "status": "implemented",
+      "evidence": "Lieferkettenanalyse am Beispiel Smartphone, Live-Labor zu Nutzungsdauer, Modularität und Recycling im Nachhaltigkeitsdreieck sowie Beurteilung von Sorgfaltspflichten."
+    },
+    {
+      "id": "2.4",
+      "lb": 2,
+      "position": 4,
+      "competence": "entwickeln eine differenzierte Sichtweise auf Globalisierungsprozesse.",
+      "lessons": [
+        "globalisierung-differenziert-bewerten"
+      ],
+      "status": "implemented",
+      "evidence": "Abwägung von Chancen und Risiken auf globaler wie regionaler Ebene am Beispiel eines mittelständischen bayerischen Maschinenbauers."
+    },
+    {
+      "id": "3.1",
+      "lb": 3,
+      "position": 1,
+      "competence": "stellen die Bedeutung der geographischen Lage und der naturräumlichen Gliederung der USA für das Klima dar.",
+      "lessons": [
+        "usa-naturraum-und-klima"
+      ],
+      "status": "implemented",
+      "evidence": "Natural-Earth-USA-Karte (Kordilleren, Great Plains, Appalachen, 100° W) und Live-Kausalprofil (40° N) zu Luv/Lee und Nord-Süd-Luftmassenkorridor."
+    },
+    {
+      "id": "3.2",
+      "lb": 3,
+      "position": 2,
+      "competence": "erläutern naturräumliche Gunst- und Ungunstfaktoren und untersuchen die Vulnerabilität ausgewählter Räume auch mithilfe digitaler Medien.",
+      "lessons": [
+        "usa-gunst-ungunst-vulnerabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Analyse von San-Andreas-Tektonik, Tornado Alley, Hurrikanen und Dürren mit verlinkten USGS-/NOAA-Portalen sowie Bewertung gesellschaftlicher Verwundbarkeit."
+    },
+    {
+      "id": "3.3",
+      "lb": 3,
+      "position": 3,
+      "competence": "analysieren aktuelle Entwicklungstendenzen der Landwirtschaft, der Industrie und des Dienstleistungssektors.",
+      "lessons": [
+        "usa-agrobusiness-und-oekologie",
+        "usa-industrie-it-und-big-data"
+      ],
+      "status": "implemented",
+      "evidence": "Vertikale/horizontale Integration im Agrobusiness mit Ogallala-Wasserlabor sowie Strukturwandel vom Manufacturing/Rust Belt zum Sun Belt und IT-Clustern."
+    },
+    {
+      "id": "3.4",
+      "lb": 3,
+      "position": 4,
+      "competence": "arbeiten die Einbindung der amerikanischen Wirtschaft in globale Prozesse an einem Beispiel heraus und erörtern damit verbundene soziale, ökonomische und ökologische Folgen auf verschiedenen Maßstabsebenen.",
+      "lessons": [
+        "usa-industrie-it-und-big-data",
+        "usa-agrobusiness-und-oekologie"
+      ],
+      "status": "implemented",
+      "evidence": "Mehrskalige Analyse der US-IT-Branche (lokale Mieten/Wasser, nationale Cluster, globale Plattform- und Lieferkettenmacht) inkl. Big Data / Scoring."
+    },
+    {
+      "id": "3.5",
+      "lb": 3,
+      "position": 5,
+      "competence": "analysieren ein aktuelles Modell der nordamerikanischen Stadt und überprüfen dessen Aussagekraft.",
+      "lessons": [
+        "usa-stadtmodell-und-global-city"
+      ],
+      "status": "implemented",
+      "evidence": "Entdeckerbild zu CBD, Suburbs, Edge Cities, Gated Communities, Segregation und Global City (Saskia Sassen) sowie Aufgaben zur Modellüberprüfung am Luftbild."
+    },
+    {
+      "id": "3.6",
+      "lb": 3,
+      "position": 6,
+      "competence": "erschließen anhand aktueller Daten regionale Disparitäten sowie typische Segregations- und Migrationsmuster in den USA.",
+      "lessons": [
+        "usa-disparitaeten-migration-heimatraum",
+        "usa-stadtmodell-und-global-city"
+      ],
+      "status": "implemented",
+      "evidence": "Vergleichsgrafik Frost Belt vs. Sun Belt (US-Census-Daten), Einwanderung, innerstädtische Segregation und regionaler Rückblick auf US-Kultureinflüsse in Bayern."
+    },
+    {
+      "id": "4.1",
+      "lb": 4,
+      "position": 1,
+      "competence": "vergleichen die Lage und Naturausstattung Russlands mit derjenigen der USA und leiten hieraus Chancen und Probleme für die Erschließung und Inwertsetzung des Raums ab.",
+      "lessons": [
+        "russland-usa-naturraumvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "Natural-Earth-Russlandkarte und strukturierter Vergleich zu Breitenlage (> 50° N vs. 25–49° N), eisfreien Weltmeerhäfen, Relief und Erschließungskosten."
+    },
+    {
+      "id": "4.2",
+      "lb": 4,
+      "position": 2,
+      "competence": "erläutern die Merkmale und Auswirkungen des kontinentalen Klimas und beschreiben dessen Folgen für die Vegetation und Landnutzung.",
+      "lessons": [
+        "russland-kontinentalklima-agrardreieck"
+      ],
+      "status": "implemented",
+      "evidence": "Live-Kontinentalitätslabor (Brest–Moskau–Jakutsk, Amplitude bis 58 K), Abfolge Tundra–Taiga–Steppe sowie Verortung des russischen Agrardreiecks auf Tschernosem."
+    },
+    {
+      "id": "4.3",
+      "lb": 4,
+      "position": 3,
+      "competence": "erörtern anhand geeigneter Raumbeispiele Herausforderungen bei der Erschließung peripherer Räume.",
+      "lessons": [
+        "russland-periphere-raeume-rohstoffe"
+      ],
+      "status": "implemented",
+      "evidence": "Analyse westsibirischer und arktischer Öl-/Gas-/Erzräume: Permafrost-Bauweise, Rasputiza, Schichtlogistik, Ökoschäden und indigene Rentierzucht."
+    },
+    {
+      "id": "4.4",
+      "lb": 4,
+      "position": 4,
+      "competence": "bewerten die geopolitische Bedeutung sowohl im globalen als auch im europäischen Kontext, u. a. anhand des Rohstoffreichtums.",
+      "lessons": [
+        "russland-geopolitik-und-erdgas"
+      ],
+      "status": "implemented",
+      "evidence": "Pipeline-Geopolitik, Umbruch ab 2022, schwierige Umorientierung nach Asien sowie regionaler Rückblick auf deutsche Erdgas-Diversifizierung."
+    },
+    {
+      "id": "4.5",
+      "lb": 4,
+      "position": 5,
+      "competence": "werten geeignetes digitales Material aus, z. B. Satellitenbilder, um ökologische Veränderungen zu beschreiben.",
+      "lessons": [
+        "russland-satellitenblick-oekologie"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion schult an schematischen Signaturen die Deutung von Taiga-Waldbränden, Thermokarstseen und Industriehöfen und verweist auf Copernicus. Das eigenständige Öffnen realer Zeitreihen im digitalen Globus bleibt ergänzende Praxis.",
+      "additional": "Reale Sentinel-2-Aufnahmen von Taiga-Bränden oder Thermokarstgebieten in Copernicus Data Space selbst auswerten."
+    },
+    {
+      "id": "5.1",
+      "lb": 5,
+      "position": 1,
+      "competence": "analysieren das naturräumliche Potenzial Chinas.",
+      "lessons": [
+        "china-naturraum-und-disparitaeten"
+      ],
+      "status": "implemented",
+      "evidence": "Natural-Earth-Chinakarte mit Dreistufenrelief (Tibet – Becken/Plateaus – Schwemmebenen), Monsun vs. Regenschatten und Hu-Huanyong-Linie."
+    },
+    {
+      "id": "5.2",
+      "lb": 5,
+      "position": 2,
+      "competence": "veranschaulichen die Bevölkerungsentwicklung anhand geeigneter digitaler Darstellungsformen und bewerten die Auswirkungen der chinesischen Bevölkerungspolitik.",
+      "lessons": [
+        "china-bevoelkerungspolitik-und-wandel"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktives Bevölkerungspyramiden-Labor zur Simulation von Geburtenrate und Alterung sowie Bewertung von Ein-Kind-Politik, 4-2-1-Problem und Geschlechterungleichgewicht."
+    },
+    {
+      "id": "5.3",
+      "lb": 5,
+      "position": 3,
+      "competence": "stellen Chinas Integration in die Weltwirtschaft vor und erläutern seine Bedeutung als Global Player.",
+      "lessons": [
+        "china-weltwirtschaft-global-player"
+      ],
+      "status": "implemented",
+      "evidence": "Entwicklung von küstennahen Sonderwirtschaftszonen und WTO-Beitritt hin zu Solar-/E-Auto-Hochtechnologie, Seltenen Erden und Neuer Seidenstraße (BRI)."
+    },
+    {
+      "id": "5.4",
+      "lb": 5,
+      "position": 4,
+      "competence": "analysieren ökologische Herausforderungen in China und zeigen sowohl Schwierigkeiten als auch Lösungsansätze bei der Umsetzung des Umweltschutzes auf.",
+      "lessons": [
+        "china-oekologie-und-umweltschutz"
+      ],
+      "status": "implemented",
+      "evidence": "Analyse von Feinstaub, Gewässerverschmutzung, Lösserosion und Desertifikation sowie Zielkonflikten zwischen Erneuerbaren, Grüner Mauer und Kohlesicherheit."
+    },
+    {
+      "id": "5.5",
+      "lb": 5,
+      "position": 5,
+      "competence": "arbeiten Chancen und Probleme von Wasserbaumaßnahmen heraus und diskutieren die daraus resultierenden Interessenskonflikte unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte.",
+      "lessons": [
+        "china-wasserbau-und-passau"
+      ],
+      "status": "implemented",
+      "evidence": "Interaktives Wasserbau-Abwägungslabor zu Drei-Schluchten-Damm, Süd-Nord-Transfer und regionalem Hochwasserschutz (Polder) in Passau."
+    },
+    {
+      "id": "6.1",
+      "lb": 6,
+      "position": 1,
+      "competence": "erläutern die Vulnerabilität Australiens und Ozeaniens an ausgewählten Beispielen.",
+      "lessons": [
+        "australien-ozeanien-vulnerabilitaet"
+      ],
+      "status": "implemented",
+      "evidence": "Natural-Earth-Ozeanienkarte und Live-Vulnerabilitätslabor zu Süßwasserlinsen-Versalzung auf Atollen, australischen Buschbränden/Dürren und Tsunamis inkl. Rückblick Südeuropa."
+    },
+    {
+      "id": "6.2",
+      "lb": 6,
+      "position": 2,
+      "competence": "stellen mithilfe von Satellitenbildern oder Luftbildern aktuelle Probleme und Schutzmöglichkeiten für ein sensibles Ökosystem dar.",
+      "lessons": [
+        "great-barrier-reef-und-oekosystemschutz"
+      ],
+      "status": "supported",
+      "evidence": "Die Lektion wertet schematische Satellitenmuster (Korallenbleiche, Sedimentfahnen, Marine-Park-Zonierung) aus und verlinkt UNESCO/GBRMPA/Copernicus. Das eigene Präsentieren aktueller Originalbilder im Unterricht bleibt eigenständige Leistung.",
+      "additional": "Aktuelle Aufnahmen des Great Barrier Reef im digitalen Globus recherchieren und vorstellen."
+    },
+    {
+      "id": "6.3",
+      "lb": 6,
+      "position": 3,
+      "competence": "beschreiben die traditionelle Lebensweise eines indigenen Volkes und erörtern die Einflüsse moderner Entwicklungen.",
+      "lessons": [
+        "indigene-voelker-tradition-akkulturation"
+      ],
+      "status": "implemented",
+      "evidence": "Traditionelles Leben der Aboriginal Peoples (Country, Cultural Burning), koloniale Brüche (Terra Nullius, Stolen Generations) und heutige Akkulturation/Native Title."
+    },
+    {
+      "id": "6.4",
+      "lb": 6,
+      "position": 4,
+      "competence": "analysieren vor dem Hintergrund der Nachhaltigkeit Strukturen und Auswirkungen des Ferntourismus auf ein ausgewähltes Raumbeispiel Ozeaniens.",
+      "lessons": [
+        "ferntourismus-und-reiseformen-jugendlicher"
+      ],
+      "status": "implemented",
+      "evidence": "Raumbeispiel Fidschi: Resort-Enklaven, Wasserverbrauch, Sickerrate (Leakage) vs. dörflich getragener Ökotourismus und Riffschutz."
+    },
+    {
+      "id": "6.5",
+      "lb": 6,
+      "position": 5,
+      "competence": "präsentieren Möglichkeiten von typischen Reiseformen junger Erwachsener und bewerten deren Nachhaltigkeit.",
+      "lessons": [
+        "ferntourismus-und-reiseformen-jugendlicher"
+      ],
+      "status": "supported",
+      "evidence": "Das Live-Reiselabor vergleicht Kurztrip, Work and Travel und ein europäisches Freiwilligenjahr quantitativ bei Flug-CO₂ und lokaler Wertschöpfung. Eine mündliche Präsentation mit eigenen Kriterien verbleibt im Unterricht.",
+      "additional": "Nachhaltige Kriterien für ein eigenes geplantes Auslandsjahr oder Freiwilligenprojekt im Kurs präsentieren."
+    }
+  ],
+  "contents": [
+    {
+      "id": "2.1",
+      "lb": 2,
+      "content": "Dimensionen der Globalisierung im Alltag der Schülerinnen und Schüler",
+      "lessons": ["globalisierung-im-alltag"]
+    },
+    {
+      "id": "2.2",
+      "lb": 2,
+      "content": "Grundlagen, Akteure und steuernde Faktoren der Globalisierung",
+      "lessons": ["akteure-und-triebkraefte-globalisierung"]
+    },
+    {
+      "id": "2.3",
+      "lb": 2,
+      "content": "Dimensionen der Nachhaltigkeit",
+      "lessons": ["lieferketten-und-nachhaltigkeit", "ferntourismus-und-reiseformen-jugendlicher"]
+    },
+    {
+      "id": "2.4",
+      "lb": 2,
+      "content": "Schritte der Globalisierung anhand eines ausgewählten Produkts: Rohstoffe, Produktions- und Lieferketten, Entsorgung und Recycling, z. B. Jeans, Smartphone",
+      "lessons": ["lieferketten-und-nachhaltigkeit"]
+    },
+    {
+      "id": "2.5",
+      "lb": 2,
+      "content": "regionaler Rückblick/ globale Erweiterung, z. B. Globalisierung als Herausforderung für ein mittelständisches Unternehmen in der Region, ggfs. mit einem externen Partner",
+      "lessons": ["globalisierung-differenziert-bewerten"]
+    },
+    {
+      "id": "3.1",
+      "lb": 3,
+      "content": "topographischer Überblick und naturräumliche Gliederung: Großlandschaften, Klima und Vegetation unter dem Einfluss des Reliefs",
+      "lessons": ["usa-naturraum-und-klima"]
+    },
+    {
+      "id": "3.2",
+      "lb": 3,
+      "content": "naturgeographische Gunst- und Ungunstfaktoren, Vulnerabilität gegenüber klimatischen oder tektonischen Naturereignissen",
+      "lessons": ["usa-gunst-ungunst-vulnerabilitaet"]
+    },
+    {
+      "id": "3.3",
+      "lb": 3,
+      "content": "Agrobusiness in der Landwirtschaft mit vertikaler und horizontaler Integration an einem Beispiel; ökologische Auswirkungen",
+      "lessons": ["usa-agrobusiness-und-oekologie"]
+    },
+    {
+      "id": "3.4",
+      "lb": 3,
+      "content": "IT-Branche: Standortkriterien und globale wirtschaftliche, soziale und ökologische Wirkung",
+      "lessons": ["usa-industrie-it-und-big-data"]
+    },
+    {
+      "id": "3.5",
+      "lb": 3,
+      "content": "Einfluss von Big Data auf die Gesellschaft, z. B. Social Scoring",
+      "lessons": ["usa-industrie-it-und-big-data"]
+    },
+    {
+      "id": "3.6",
+      "lb": 3,
+      "content": "aktuelles nordamerikanisches Stadtmodell, ethnische und soziale Segregation; Stadt-Land-Gegensätze, Global City",
+      "lessons": ["usa-stadtmodell-und-global-city"]
+    },
+    {
+      "id": "3.7",
+      "lb": 3,
+      "content": "räumliche Mobilität und Migrationstendenzen im Einwanderungsland USA",
+      "lessons": ["usa-disparitaeten-migration-heimatraum"]
+    },
+    {
+      "id": "3.8",
+      "lb": 3,
+      "content": "regionaler Rückblick/ globale Erweiterung, z. B. kulturelle Einflüsse der USA auf den Heimatraum",
+      "lessons": ["usa-disparitaeten-migration-heimatraum"]
+    },
+    {
+      "id": "4.1",
+      "lb": 4,
+      "content": "Lage, Klima, Böden, Vegetation und ihre Bedeutung für die Nutzung des Naturraums, Agrardreieck",
+      "lessons": ["russland-usa-naturraumvergleich", "russland-kontinentalklima-agrardreieck"]
+    },
+    {
+      "id": "4.2",
+      "lb": 4,
+      "content": "Rohstofferschließung und ökologische Herausforderungen in peripheren Räumen",
+      "lessons": ["russland-periphere-raeume-rohstoffe", "russland-satellitenblick-oekologie"]
+    },
+    {
+      "id": "4.3",
+      "lb": 4,
+      "content": "aktuelle geopolitische Situation anhand eines Beispiels",
+      "lessons": ["russland-geopolitik-und-erdgas"]
+    },
+    {
+      "id": "4.4",
+      "lb": 4,
+      "content": "regionaler Rückblick/ globale Erweiterung, z. B. Erdgas aus Russland für Deutschland",
+      "lessons": ["russland-geopolitik-und-erdgas"]
+    },
+    {
+      "id": "5.1",
+      "lb": 5,
+      "content": "topographischer Überblick und naturräumliches Potenzial",
+      "lessons": ["china-naturraum-und-disparitaeten"]
+    },
+    {
+      "id": "5.2",
+      "lb": 5,
+      "content": "politische Einflussnahme auf Bevölkerungsentwicklung und Besiedelung",
+      "lessons": ["china-bevoelkerungspolitik-und-wandel"]
+    },
+    {
+      "id": "5.3",
+      "lb": 5,
+      "content": "Raumwirksamkeit von Disparitäten",
+      "lessons": ["china-naturraum-und-disparitaeten"]
+    },
+    {
+      "id": "5.4",
+      "lb": 5,
+      "content": "Wirtschaftsmacht China im Wandel: Rohstoffversorgung, ökonomische Potenziale und weltwirtschaftliche Verflechtung",
+      "lessons": ["china-weltwirtschaft-global-player"]
+    },
+    {
+      "id": "5.5",
+      "lb": 5,
+      "content": "ökologische Probleme und Gegenmaßnahmen, z. B. Luft- oder Gewässerverschmutzung, Erosion, Desertifikation",
+      "lessons": ["china-oekologie-und-umweltschutz"]
+    },
+    {
+      "id": "5.6",
+      "lb": 5,
+      "content": "Wasserbaumaßnahmen, z. B. Drei-Schluchten-Damm, Wassertransfer",
+      "lessons": ["china-wasserbau-und-passau"]
+    },
+    {
+      "id": "5.7",
+      "lb": 5,
+      "content": "regionaler Rückblick/ globale Erweiterung, z. B. Hochwasserschutz in der Region Passau",
+      "lessons": ["china-wasserbau-und-passau"]
+    },
+    {
+      "id": "6.1",
+      "lb": 6,
+      "content": "Vulnerabilität Australiens oder Ozeaniens gegenüber Extremereignissen, z. B. Dürre, Meeresspiegelanstieg, Tsunamis",
+      "lessons": ["australien-ozeanien-vulnerabilitaet"]
+    },
+    {
+      "id": "6.2",
+      "lb": 6,
+      "content": "Gefährdung und Schutz eines sensiblen Ökosystems anhand eines ausgewählten Beispiels, u. a. Great Barrier Reef, Trockenwald",
+      "lessons": ["great-barrier-reef-und-oekosystemschutz"]
+    },
+    {
+      "id": "6.3",
+      "lb": 6,
+      "content": "indigene Bevölkerung im Spannungsfeld zwischen Tradition und Akkulturation",
+      "lessons": ["indigene-voelker-tradition-akkulturation"]
+    },
+    {
+      "id": "6.4",
+      "lb": 6,
+      "content": "Strukturen und Auswirkungen des Ferntourismus auf Inselstaaten an einem Beispiel",
+      "lessons": ["ferntourismus-und-reiseformen-jugendlicher"]
+    },
+    {
+      "id": "6.5",
+      "lb": 6,
+      "content": "beliebte Reiseformen junger Erwachsener: Work and Travel, Freiwilliges Internationales Jahr",
+      "lessons": ["ferntourismus-und-reiseformen-jugendlicher"]
+    },
+    {
+      "id": "6.6",
+      "lb": 6,
+      "content": "regionaler Rückblick/ globale Erweiterung, z. B. Waldbrände in Südeuropa",
+      "lessons": ["australien-ozeanien-vulnerabilitaet"]
+    }
+  ]
+}

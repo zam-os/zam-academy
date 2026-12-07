@@ -1,0 +1,314 @@
+[
+  {
+    "id": "karten-kartogramme-satelliten",
+    "lb": 1,
+    "title": "Karten, Kartogramme und Satellitenbilder auswerten",
+    "period": "Geo11 LB 1 · Geomedien",
+    "review": "Wiederholung aus Geographie 10: Kartenebenen und Satellitenzeitreihen",
+    "intro": "Wie machst du globale Warenströme, Wirtschaftskraft oder ökologische Veränderungen auf einen Blick sichtbar – ohne dass eine einzige Karte alles verzerrt?",
+    "paragraphs": [
+      "In Jahrgangsstufe 11 arbeitest du nicht mehr nur mit physischen Atlaskarten, sondern verknüpfst analoge und digitale Karten mit Kartogrammen, Fotos und Satellitenaufnahmen. Ein Kartogramm skaliert Räume oder Kreise bewusst proportional zu einem Sachwert – etwa dem Außenhandelsvolumen oder dem Energieverbrauch – und löst sich dafür teilweise von der tatsächlichen Landesfläche.",
+      "Gerade darin liegt die Stärke und Tücke des Kartogramms: Du erkennst sofort wirtschaftliche Ballungszentren wie Ostasien, Nordamerika und Westeuropa, musst aber anhand der Legende prüfen, ob absolute Mengen oder relative Pro-Kopf-Werte dargestellt sind. Ein sehr bevölkerungsreicher Staat wirkt bei absoluten Summen riesig, obwohl das Pro-Kopf-Niveau deutlich niedriger sein kann.",
+      "Ergänzt wird die Raumauswertung durch Luft- und Satellitenaufnahmen sowie Fotos vor Ort. Während Karten und Kartogramme statistische Strukturen bündeln, zeigen Zeitreihen von Satellitenbildern konkrete Prozesse auf der Landoberfläche – von Taiga-Waldbränden und Permafrost-Thermokarst in Sibirien bis zu Stauseen am Jangtsekiang oder Korallenriffen vor Australien."
+    ],
+    "workedExample": "Vergleichst du Ostasien und Australien auf der Weltkarte, dominiert Australien durch seine Fläche von 7,7 Mio km². Schaltest du im Kartogramm auf den Anteil am weltweiten Warenhandel um, wächst das Symbol über Ostasien und Nordamerika stark an, während dünn besiedelte Flächenräume optisch zurücktreten.",
+    "takeaway": "Karten zeigen Lage und Relief, Kartogramme machen statistische Größenverhältnisse sichtbar und Satellitenbilder dokumentieren konkrete Prozesse auf der Erdoberfläche.",
+    "sourceIds": ["lehrplan", "natural-earth", "copernicus", "bayernatlas"],
+    "figures": ["kartogramm-ebenen"],
+    "lab": "kartogramm-labor",
+    "quiz": {
+      "question": "Was unterscheidet ein proportionales Kartogramm grundlegend von einer klassischen topographischen Karte?",
+      "answer": "Es skaliert Flächen oder Signaturen nach einem statistischen Sachwert statt maßstabstreuer Landesgröße",
+      "wrong": [
+        "Es verzichtet grundsätzlich auf jede Legende und stellt ausschließlich Höhenlinien dar",
+        "Es bildet immer nur unbesiedelte Naturräume ohne menschliche Daten ab"
+      ],
+      "explanation": "Ein Kartogramm ordnet die Größe von Flächen oder Kreisen einem Themenwert (z. B. Handelsvolumen) zu, sodass Schwerpunkte sofort ins Auge fallen."
+    },
+    "transferCheck": {
+      "question": "Ein digitales Kartogramm zeigt Chinas gesamten CO₂-Ausstoß als sehr großen Kreis und den Ausstoß pro Kopf in einer zweiten Ebene deutlich kleiner als jenen der USA. Welche Folgerung ist fachlich sauber?",
+      "answer": "Absolute Gesamtsumme und Pro-Kopf-Belastung messen unterschiedliche Dimensionen und müssen getrennt beurteilt werden",
+      "wrong": [
+        "Einer der beiden Datensätze muss rechnerisch falsch sein, weil beide auf China verweisen",
+        "Pro-Kopf-Werte sind in bevölkerungsreichen Staaten automatisch höher als Gesamtsummen"
+      ],
+      "explanation": "Bei über 1,4 Mrd Einwohnern ergibt ein mittlerer Pro-Kopf-Wert eine gewaltige Gesamtsumme; gute Kartenanalysen prüfen immer die Bezugsgröße."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Geomedien gezielt auswählen",
+      "instruction": "Ordne die sechs Fragestellungen dem jeweils geeignetsten Darstellungsmedium zu.",
+      "categories": ["Kartogramm", "Satellitenbild-Zeitreihe", "Topographische / Physische Karte"],
+      "entries": [
+        { "text": "Anteil von USA, EU und China am globalen Containerumschlag vergleichen", "target": 0, "feedback": "Handelsanteile lassen sich als flächen- oder kreisproportionales Kartogramm unmittelbar erfassen." },
+        { "text": "Fortschreitende Vergrößerung eines Stausees am Jangtsekiang nachweisen", "target": 1, "feedback": "Aufnahmen aus verschiedenen Jahren zeigen den realen Flächenwandel am Flusslauf." },
+        { "text": "Verlauf der Rocky Mountains und der Appalachen als Klimabarrieren verorten", "target": 2, "feedback": "Höhenschichten, Gebirgszüge und Entfernungen liefert die physische Karte." },
+        { "text": "Prozentuale Verteilung ausländischer Direktinvestitionen nach Weltregionen abbilden", "target": 0, "feedback": "Statistische Finanzströme gehören in ein klar skaliertes Kartogramm mit Legende." },
+        { "text": "Schäden durch Buschbrände oder Bleiche im Great Barrier Reef im Jahresgang erkennen", "target": 1, "feedback": "Multispektrale Satellitendaten decken Vegetations- und Riffstress großflächig auf." },
+        { "text": "Abflussrichtung des Mississippi in den Golf von Mexiko bestimmen", "target": 2, "feedback": "Flussnetz, Gefälle und Mündungsraum liest du aus der physischen Übersichtskarte ab." }
+      ],
+      "conclusion": "Erst die bewusste Kombination aus physischer Lage, statistischem Kartogramm und Satellitenblick vermeidet Fehlschlüsse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem Beispiel deiner Wahl, weshalb ein Kartogramm denselben Raum völlig anders erscheinen lässt als eine flächentreue Weltkarte.",
+        "hints": [
+          "Vergleiche zunächst die reale Landesfläche (z. B. Russland oder Australien vs. Ostküste Chinas) mit der wirtschaftlichen oder demographischen Größe.",
+          "Erwähne, warum du beim Lesen zuerst auf Maßstabseinheit und Legende achten musst."
+        ],
+        "model": "Auf einer klassischen Weltkarte dominieren flächenstarke Staaten wie Russland (17 Mio km²) oder Australien (7,7 Mio km²). Stellt ein Kartogramm hingegen Bevölkerung oder Handelsvolumen dar, wachsen dicht besiedelte Industrie- und Küstenräume etwa in Ostchina stark an, während riesige, dünn besiedelte Flächen schrumpfen. Deshalb musst du bei jedem Kartogramm zuerst anhand der Legende prüfen, welche Bezugsgröße dargestellt wird.",
+        "criteria": [
+          "Ich nenne ein konkretes Raumbeispiel für den Kontrast zwischen Fläche und Sachwert.",
+          "Ich erkläre die bewusste Verzerrung bzw. Skalierung im Kartogramm.",
+          "Ich verweise auf die Prüfung von Legende und Bezugsgröße (absolut vs. relativ)."
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Ein einziges hochaufgelöstes Satellitenbild beweist eindeutig die wirtschaftliche Bedeutung einer Region.“",
+        "hints": [
+          "Was sieht ein Satellitenbild auf der Erdoberfläche direkt (z. B. Gebäude, Straßen, Häfen, Nachtlichter)?",
+          "Welche unsichtbaren Größen fehlen ohne Statistik, Kartenebenen und Bodenquellen?"
+        ],
+        "model": "Die Aussage greift zu kurz. Ein Satellitenbild zeigt zwar physische Spuren wie Hafenbecken, Containerterminals, Industrieanlagen oder nächtliche Beleuchtung, sagt allein aber noch nichts über Wertschöpfung, Eigentumsverhältnisse, Löhne, Verschuldung oder Umweltbelastungen vor Ort aus. Erst in Verbindung mit statistischen Karten, Kartogrammen und geprüften Textquellen entsteht eine belastbare Raumanalyse.",
+        "criteria": [
+          "Ich benenne, welche sichtbaren Strukturen ein Satellitenbild erfasst.",
+          "Ich begründe, welche wirtschaftlichen und sozialen Zusammenhänge im Bild unsichtbar bleiben.",
+          "Ich fordere die Verknüpfung mehrerer Geomedien und Datenquellen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "pyramiden-und-dreiecksdiagramme",
+    "lb": 1,
+    "title": "Bevölkerungspyramiden und Dreiecksdiagramme lesen",
+    "period": "Geo11 LB 1 · Komplexe Diagramme",
+    "intro": "Wie liest du aus einer Altersstruktur die Zukunft eines Arbeitsmarkts ab – und wie ordnest du drei Wirtschaftssektoren präzise in ein einziges Dreieck ein?",
+    "paragraphs": [
+      "Komplexe Diagramme verdichten große Datensätze. Eine Bevölkerungspyramide gliedert eine Bevölkerung nach Altersjahrgängen auf der Hochachse und nach Geschlecht auf den beiden waagerechten Achsen. Eine breite Basis zeigt hohe Geburtenraten und künftig rasch wachsende Erwerbsjahrgänge, eine eingeschnürte Basis mit breitem Mittelbau weist auf sinkende Geburtenzahlen und rasche Alterung hin – wie aktuell in China.",
+      "Dreiecksdiagramme (Ternärdiagramme) stellen drei Prozentanteile gleichzeitig dar, deren Summe exakt 100 % beträgt – klassischerweise die Erwerbstätigenanteile im primären (Land-/Forstwirtschaft), sekundären (Industrie/Bau) und tertiären Sektor (Dienstleistungen). Jede der drei Seiten bildet eine eigene 0-%-bis-100-%-Achse.",
+      "Beim Ablesen hilft eine feste Leseregel: Folge an der jeweiligen Achse der Richtung der Hilfslinien, die parallel zur gegenüberliegenden Dreiecksseite verlaufen (0 % liegt auf der Gegenkante, 100 % in der benannten Ecke). Zur Kontrolle addierst du alle drei abgelesenen Werte: Ergeben sie genau 100 %, stimmt die Ableserichtung."
+    ],
+    "workedExample": "Ein Staat hat 5 % Erwerbstätige im primären, 20 % im sekundären und 75 % im tertiären Sektor (Summe = 100 %). Der Punkt liegt sehr nah an der tertiären Dienstleistungsecke, weit weg von der primären Grundlinie – typisch für postindustrielle Länder wie die USA oder Deutschland.",
+    "takeaway": "Bevölkerungspyramiden zeigen Altersdynamik und Geschlechterverhältnisse; Dreiecksdiagramme erfassen drei sich auf 100 % ergänzende Strukturanteile zugleich.",
+    "sourceIds": ["lehrplan", "destatis-bevoelkerung", "census-usa"],
+    "figures": ["dreieck-pyramide-schema"],
+    "lab": "dreiecksdiagramm",
+    "quiz": {
+      "question": "Welche Grundvoraussetzung müssen drei Größen erfüllen, damit man sie in einem Dreiecksdiagramm darstellen kann?",
+      "answer": "Ihre Anteile müssen sich zusammen immer genau auf 100 % ergänzen",
+      "wrong": [
+        "Alle drei Größen müssen unterschiedliche physikalische Einheiten wie Meter, Tonnen und Euro besitzen",
+        "Jeder einzelne Anteil muss kleiner als 30 % bleiben"
+      ],
+      "explanation": "Im baryzentrischen Dreieck gilt zwingend A + B + C = 100 %; nur so definiert jeder Punkt im Inneren genau ein Zahlentripel."
+    },
+    "transferCheck": {
+      "question": "Eine Bevölkerungspyramide zeigt in den Jahrgängen zwischen 20 und 39 Jahren einen deutlich größeren Männer- als Frauenanteil und eine schmale Basis unter 10 Jahren. Welches Land oder Phänomen bildet sie am ehesten ab?",
+      "answer": "Sinkende Geburtenraten nach früherer Geburtenkontrolle bei gleichzeitigem Geschlechterungleichgewicht",
+      "wrong": [
+        "Ungebremstes Bevölkerungswachstum durch sehr hohe Geburtenzahlen und hohe Säuglingssterblichkeit",
+        "Ein reines Auswanderungsgebiet ausschließlich junger männlicher Erwerbstätiger bei rasant wachsender Kinderzahl"
+      ],
+      "explanation": "Die schmale Basis belegt niedrige Geburtenraten; der Männerüberschuss in jungen Erwachsenenkohorten ist typisch für Phasen geschlechtsspezifischer Präferenzen (wie in Teilen Chinas)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Diagrammtypen und Aussagen sicher deuten",
+      "instruction": "Ordne die sechs Befunde dem passenden Diagrammtyp und seiner fachlichen Deutung zu.",
+      "categories": ["Pyramide · Wachstum / junge Bevölkerung", "Pyramide · Alterung / Urnenform", "Dreiecksdiagramm · Strukturwandel"],
+      "entries": [
+        { "text": "Breite Basis bei den unter 15-Jährigen, schmale Spitze über 65 Jahren", "target": 0, "feedback": "Hohe Geburtenziffern schaffen großen Bedarf an Schulen und künftigen Arbeitsplätzen." },
+        { "text": "Eingeschnürte Basis, stark besetzte Jahrgänge zwischen 40 und 65 Jahren", "target": 1, "feedback": "Die schrumpfende Jugendbasis stellt Renten- und Pflegesysteme vor wachsende Lasten." },
+        { "text": "Verschiebung eines Länderpunktes über 40 Jahre von 60 % Primär- zu 55 % Tertiärsektor", "target": 2, "feedback": "Das Dreiecksdiagramm macht Tertiärisierung und Arbeitsplatzwandel als Pfad sichtbar." },
+        { "text": "Starker Knick in genau zwei Geburtskohorten durch historischen Konflikt oder Krise", "target": 1, "feedback": "Einschnitte in einzelnen Balkenpaaren markieren Geburtenausfälle oder Krisenjahre." },
+        { "text": "Abnahme von 45 % auf 22 % Industriesektor bei gleichzeitigem Anstieg der Dienstleistungen", "target": 2, "feedback": "Deindustrialisierung zugunsten wissensintensiver Dienste lässt sich im Dreieck exakt ablesen." },
+        { "text": "Hoher Jugendquotient ermöglicht bei passender Bildung eine demographische Dividende", "target": 0, "feedback": "Viele nachrückende Erwerbspersonen können Wachstum tragen, sofern Ausbildung und Jobs entstehen." }
+      ],
+      "conclusion": "Mit der Summe = 100 % im Dreieck und der Kohortenform in der Pyramide deckst du langfristige Strukturumbrüche auf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe Schritt für Schritt, wie du im Dreiecksdiagramm zu einem markierten Punkt die drei Prozentwerte der Wirtschaftssektoren abliest und überprüfst.",
+        "hints": [
+          "Erkläre die Rolle der Grundseite (0 %) und der gegenüberliegenden Ecke (100 %) je Achse.",
+          "Nenne die abschließende Rechenkontrolle."
+        ],
+        "model": "Ich wähle eine der drei Achsen und fahre vom markierten Punkt aus parallel zur gegenüberliegenden Grundlinie (der 0-%-Linie des jeweiligen Sektors) bis zur beschrifteten Skala. Diesen Schritt wiederhole ich für alle drei Sektoren. Zum Schluss addiere ich die drei abgelesenen Prozentwerte: Nur wenn ihre Summe genau 100 % ergibt, habe ich alle drei Achsen in der richtigen Richtung abgelesen.",
+        "criteria": [
+          "Ich erkläre das Parallel-Ablesen entlang der Hilfslinien zur 0-%-Grundlinie.",
+          "Ich benenne alle drei Wirtschaftssektoren (primär, sekundär, tertiär).",
+          "Ich führe die Summenkontrolle auf 100 % an."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre, welche wirtschafts- und sozialpolitischen Chancen und Risiken entstehen, wenn sich ein Land innerhalb von zwei Generationen von einer klassischen Dreiecks-Pyramide zu einer stark alternden Urnenform wandelt.",
+        "hints": [
+          "Denke an das vorübergehende Zeitfenster mit vielen Menschen im erwerbsfähigen Alter (demographische Dividende).",
+          "Beschreibe anschließend die Belastung für Rente, Pflege und Arbeitskräftemangel."
+        ],
+        "model": "Während des Übergangs sinken zunächst die Kinderzahlen, während viele Menschen im erwerbsfähigen Alter arbeiten und relativ wenige Alte versorgt werden müssen – dieses Fenster kann starkes Wirtschaftswachstum auslösen. Nach zwei Generationen rücken diese starken Jahrgänge jedoch gemeinsam ins Rentenalter auf, während kaum junge Fachkräfte nachkommen. Ohne höhere Produktivität, längere Lebensarbeitszeit oder Zuwanderung drohen Fachkräftemangel und steigende Sozialabgaben.",
+        "criteria": [
+          "Ich beschreibe die vorübergehende demographische Dividende im Erwerbsalter.",
+          "Ich erkläre den späteren Fachkräftemangel und die Renten-/Pflegebelastung.",
+          "Ich nenne mindestens eine gesellschaftliche Anpassungsstrategie."
+        ]
+      }
+    }
+  },
+  {
+    "id": "mehrschichtiges-kausal-klimaprofil",
+    "lb": 1,
+    "title": "Mehrschichtige Kausal- und Klimaprofile anlegen",
+    "period": "Geo11 LB 1 · Profilarbeit",
+    "review": "Wiederholung aus Geographie 10: Einfache Kausalprofile und Luv-Lee-Effekt",
+    "intro": "Wie verbindest du Relief, Klimawerte, Böden, Vegetation und wirtschaftliche Nutzung über einen ganzen Kontinent hinweg in einem einzigen Profil?",
+    "paragraphs": [
+      "Während ein einfaches Kausalprofil in Klasse 10 meist ein lokales Relief mit Luv und Lee zeigt, verknüpft ein mehrschichtiges Kausal- und Klimaprofil in Klasse 11 mehrere Informationsebenen exakt entlang derselben Schnittlinie – etwa von der US-Pazifikküste bis zum Atlantik oder vom Polarkreis bis zur Steppe Russlands.",
+      "Unter dem Höhenprofil des Geländes (Schicht 1: Relief und Meereshöhe) liegen übereinander präzise synchronisierte Bänder für Jahresniederschlag und Temperaturamplitude (Schicht 2: Klima), Bodenarten und Vegetationszonen (Schicht 3: Bio- und Pedosphäre) sowie Agrar-, Industrie- oder Rohstoffnutzung (Schicht 4: Anthroposphäre).",
+      "Entscheidend ist der Kausalzusammenhang zwischen den Schichten: Pfeile oder knappe Leitbegriffe markieren, warum genau dort etwas entsteht – etwa warum im Regenschatten der Rocky Mountains eine Kurzgrassteppe mit Grundwasserbewässerung liegt oder warum erst südlich der Taiga das russische Agrardreieck auf Schwarzerdeböden (Tschernosem) einsetzt."
+    ],
+    "workedExample": "Auf einem West-Ost-Profil durch die USA bei 40° N sinken die Jahresniederschläge von über 1400 mm an der Luvseite der Kaskaden/Sierra Nevada abrupt auf unter 250 mm in den intermontanen Becken und auf rund 400 mm in den westlichen Great Plains – genau dort ersetzt Bewässerungslandwirtschaft den feuchtigkeitsintensiven Anbau.",
+    "takeaway": "Ein mehrschichtiges Kausal- und Klimaprofil ordnet Relief, Klima, Boden, Vegetation und Nutzung räumlich deckungsgleich übereinander und erklärt ihre Ursachen.",
+    "sourceIds": ["lehrplan", "natural-earth", "dwd-klima"],
+    "figures": ["kausal-klimaprofil"],
+    "quiz": {
+      "question": "Was unterscheidet ein mehrschichtiges Kausalprofil von einer rein beschreibenden Reliefzeichnung?",
+      "answer": "Es verknüpft deckungsgleich Relief, Klimagrößen, Boden, Vegetation und menschliche Nutzung mit Ursache-Wirkungs-Bezügen",
+      "wrong": [
+        "Es zeigt nur Gebirgshöhen in Metern ohne jedes Klima-, Boden- oder Nutzungsmerkmal",
+        "Es ersetzt jede Raumordnung durch alphabetisch sortierte Ländersteckbriefe"
+      ],
+      "explanation": "Erst die vertikal deckungsgleiche Kopplung mehrerer Schichten zeigt sichtbar auf, warum sich Nutzung und Klima entlang der Schnittlinie ändern."
+    },
+    "transferCheck": {
+      "question": "In einem Nord-Süd-Profil durch Westsibirien zeigt sich bei 60° N Permafrost und Nadelwald (Taiga), bei 53° N Schwarzerde und Weizenanbau. Welche Klimakurve gehört zum Übergang nach Süden?",
+      "answer": "Steigende Sommertemperaturen und längere frostfreie Vegetationsperiode bei mäßigem Niederschlag",
+      "wrong": [
+        "Dauerfrost unter 0 °C im gesamten Juli und ständiges Packeis an der Oberfläche",
+        "Ganzjährig konstantes Tageszeitenklima mit über 26 °C und 2500 mm Zenitalregen"
+      ],
+      "explanation": "Die Sommertemperaturen tauen den Oberboden dauerhaft auf und erlauben Getreidebau, bevor weiter südlich Trockenheit in die Steppe übergeht."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein mehrschichtiges Kausalprofil sauber aufbauen",
+      "instruction": "Bringe die sechs Arbeitsschritte zum Anlegen eines Kausal- und Klimaprofils in die sinnvolle Reihenfolge.",
+      "categories": ["Reihenfolge"],
+      "entries": [
+        { "text": "Schnittlinie in der Karte festlegen und Anfangs-/Endkoordinaten mit Maßstab angeben", "target": 0, "feedback": "Ohne eindeutig definierte Schnittlinie hängen alle Messwerte räumlich in der Luft." },
+        { "text": "Überhöhtes Relief- und Höhenprofil maßstäblich auf die Grundachse zeichnen", "target": 1, "feedback": "Das Relief bildet das räumliche Gerüst für Gebirgsbarrieren, Becken und Ebenen." },
+        { "text": "Darunter synchronisierte Kurven für Temperatur und Niederschlag (Klimaband) anlegen", "target": 2, "feedback": "Luv-Lee-Sprünge oder zunehmende Kontinentalität werden direkt unter dem Relief sichtbar." },
+        { "text": "Passende Bodenarten und natürliche Vegetationszonen exakt zuordnen", "target": 3, "feedback": "Klima und Ausgangsgestein erklären den Wechsel von Podsol zu Schwarzerde oder Steppe." },
+        { "text": "Menschliche Landnutzung, Städte oder Infrastrukturachsen als oberste bzw. letzte Schicht ergänzen", "target": 4, "feedback": "So wird klar, wo Naturgunst den Anbau trägt und wo Ungunst (Dürre, Frost) hemmt." },
+        { "text": "Kausalpfeile und knappe Schlüsselbegriffe zwischen den Schichten eintragen", "target": 5, "feedback": "Erst die kausale Verknüpfung macht aus gestapelten Balken ein Kausalprofil." }
+      ],
+      "conclusion": "Mit der festen Abfolge von Schnittlinie bis Kausalpfeil bleibt jedes Großraumprofil übersichtlich und schlüssig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne die vier zentralen Schichten eines geographischen Kausal- und Klimaprofils und erkläre an einem Übergang (z. B. Gebirge → Becken), warum sie deckungsgleich untereinander stehen müssen.",
+        "hints": [
+          "Zähle Relief, Klima, Boden/Vegetation und Landnutzung geordnet auf.",
+          "Begründe anhand eines Luv-Lee-Übergangs, was verloren ginge, wenn die X-Achsen verschoben wären."
+        ],
+        "model": "Ein mehrschichtiges Profil umfasst (1) Relief/Höhenlage, (2) Klima (Temperatur und Niederschlag), (3) Böden und Vegetation sowie (4) menschliche Raumnutzung. Sie müssen entlang derselben Schnittlinie exakt deckungsgleich übereinanderliegen, weil man nur so sofort sieht, dass genau hinter dem Kamm eines Gebirges der Niederschlag im Lee einbricht, dort nur noch Steppenböden entstehen und folglich Weidewirtschaft oder Bewässerungsbau dominieren.",
+        "criteria": [
+          "Ich nenne alle vier Schichten (Relief, Klima, Boden/Vegetation, Nutzung).",
+          "Ich begründe die exakte räumliche Deckungsgleichheit auf der Horizontalachse.",
+          "Ich veranschauliche mindestens einen konkreten Kausalübergang."
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf gedanklich ein mehrschichtiges Profil durch China von West (Hochland von Tibet, ca. 4500 m) nach Ost (Nordchinesische Tiefebene, Küste). Welche Veränderungen erwartest du in Klima, Boden und Besiedlung?",
+        "hints": [
+          "Berücksichtige Temperaturabnahme mit der Höhe und Regenschatten im Westen gegenüber dem Sommermonsun im Osten.",
+          "Beziehe die Bevölkerungsverteilung westlich und östlich der Hu-Huanyong-Linie ein."
+        ],
+        "model": "Im hochgelegenen Westen prägen extreme Kälte, geringe Luftfeuchte, Gebirgsschuttböden und alpine Matten bzw. Trockenwüsten die sehr dünn besiedelten Räume (Weidewirtschaft). Über die Lössterrassen und großen Becken sinkt das Relief stufenförmig zur fruchtbaren Nordchinesischen Tiefebene ab: Hier sorgen warme Sommer und der feuchte Monsun auf tiefgründigen Schwemmböden für intensiven Ackerbau, hohe Erträge und Millionenstädte entlang der Küste.",
+        "criteria": [
+          "Ich beschreibe den Höhenabfall von Tibet zur Ostküste sachlich.",
+          "Ich verknüpfe Monsun/Trockenheit mit Bodenfruchtbarkeit und Agrarnutzung.",
+          "Ich leite daraus den starken Besiedlungskontrast zwischen West und Ost ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "quellen-modelle-medienbilder",
+    "lb": 1,
+    "title": "Mehrquellenanalyse, Fachpublikationen und mediale Raumbilder",
+    "period": "Geo11 LB 1 · Wissenschaft & Medien",
+    "intro": "Wie überprüfst du geographische Modelle, verarbeitest wissenschaftliche Fachartikel (etwa für die Wissenschaftswoche) und durchschaust einseitige Medienbilder?",
+    "paragraphs": [
+      "In Jahrgangsstufe 11 bereitest du dich – auch mit Blick auf die Wissenschaftswoche und das spätere W-Seminar – darauf vor, eigenständig mehrere Quellen auszuwerten und wissenschaftliche Publikationen zu nutzen. Anders als verkürzte Social-Media-Beiträge legen Fachstudien (etwa von Universitäten, Statistischen Ämtern oder Umweltinstituten) Methodik, Datengrundlage, Stichprobenumfang und Unsicherheiten offen.",
+      "Ein zweiter Kernbereich ist die kritische Überprüfung geographischer Modelle, etwa des Modells der nordamerikanischen Stadt oder von Globalisierungsmodellen. Modelle reduzieren die Wirklichkeit bewusst auf wesentliche Strukturen; du prüfst anhand konkreter Raumdaten, welche Elemente zutreffen (z. B. Edge Cities) und wo reale Entwicklungen abweichen (z. B. Reurbanisierung alter Innenstädte).",
+      "Ebenso wichtig ist die kritische Prüfung medialer Raumdarstellungen: Schlagzeilen, Werbebroschüren oder kurze Reiseclips wählen oft gezielt extreme Ausschnitte – entweder ein Hochglanz-Bild von Kalifornien ohne Wohnungsnot oder ein reines Krisenklischee über eine Region. Erst der Gegenabgleich mehrerer unabhängiger Quellen schützt vor verzerrten Raumbildern."
+    ],
+    "workedExample": "Ein Werbefilm über eine ozeanische Insel zeigt nur leere Palmenstrände und Luxusresorts. Eine wissenschaftliche Studie der Umweltbehörde und lokale Gemeindedaten zeigen zugleich Süßwasserknappheit, Korallenbleiche und dass ein großer Teil der Tourismuseinnahmen an ausländische Konzerne abfließt (Sickerrate).",
+    "takeaway": "Verlässliche Raumanalysen verbinden kritisch geprüfte Fachpublikationen, überprüfte Modelle und mehrere Perspektiven gegen einseitige Medienbilder.",
+    "sourceIds": ["lehrplan", "bpb-digitalisierung", "destatis-aussenhandel"],
+    "figures": ["quellen-medien-kritik"],
+    "quiz": {
+      "question": "Woran erkennst du bei der Recherche für eine geographische Facharbeit eine belastbare wissenschaftliche Publikation am sichersten?",
+      "answer": "An nachvollziehbarer Methodik, klaren Quellen- und Datenangaben, benannten Grenzen und der Prüfung durch Fachkollegen",
+      "wrong": [
+        "Daran, dass ein Blogartikel besonders emotionale Bilder ohne jede Zahlenangabe verwendet",
+        "An einer anonymen Grafik ohne Erhebungsjahr und ohne genannte Messmethode"
+      ],
+      "explanation": "Wissenschaftliche Publikationen machen Datenerhebung, Zeitraum und Gültigkeitsgrenzen transparent und bleiben dadurch nachprüfbar."
+    },
+    "transferCheck": {
+      "question": "Du überprüfst ein klassisches Stadtmodell anhand einer realen US-Großstadt und stellst fest, dass wohlhabende Haushalte wieder verstärkt sanierte Innenstadtviertel beziehen. Was folgt daraus für das Modell?",
+      "answer": "Das Modell erklärt historische Grundmuster gut, muss aber bei aktuellen Reurbanisierungs- und Gentrifizierungsprozessen erweitert werden",
+      "wrong": [
+        "Das gesamte Modell muss wegen einer einzigen Abweichung als völlig unbrauchbar verworfen werden",
+        "Die realen Messdaten der Stadtverwaltung müssen an das ältere Lehrbuchmodell angepasst werden"
+      ],
+      "explanation": "Modelle sind vereinfachte Denkwerkzeuge: Abweichungen zeigen historischen Wandel an und führen zur Aktualisierung, nicht zur Anpassung der Realität."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Quellen, Modelle und Medienbilder prüfen",
+      "instruction": "Ordne die sechs Beispiele jeweils dem passenden Prüfkriterium der Quellen- und Medienkritik zu.",
+      "categories": ["Wissenschaftliche Fundierung prüfen", "Geographisches Modell überprüfen", "Mediale Raumdarstellung entlarven"],
+      "entries": [
+        { "text": "Prüfen, auf welchen Messjahren, Stichproben und Methoden eine Klima- oder Handelsstatistik beruht", "target": 0, "feedback": "Ohne Methodik und Bezugszeitraum sind Kennzahlen nicht vergleichbar." },
+        { "text": "Untersuchen, ob ein klassisches Stadtstrukturmodell im aktuellen Luftbild noch erkennbar ist", "target": 1, "feedback": "Der Abgleich zwischen Modellannahme und realem Grundriss deckt neue Prozesse auf." },
+        { "text": "Analysieren, warum eine Reportage über China ausschließlich graue Smogbilder ohne Umweltprojekte zeigt", "target": 2, "feedback": "Einseitige Bildauswahl erzeugt ein verengtes Raumklischee." },
+        { "text": "Primärdaten eines Statistischen Amtes einem meinungsstarken Online-Kommentar gegenüberstellen", "target": 0, "feedback": "Primärstatistiken und Begutachtung unterscheiden belastbare Befunde von bloßen Meinungen." },
+        { "text": "Testen, wo das Drei-Sektoren-Modell den Aufstieg plattformbasierter Digitalarbeit nur ungenau erfasst", "target": 1, "feedback": "Modellgrenzen sichtbar zu machen ist ein zentrales Ziel geographischer Erkenntnis." },
+        { "text": "Hinterfragen, ob ein Influencer-Clip über Work and Travel nur Traumstrände zeigt und Flugemissionen verschweigt", "target": 2, "feedback": "Kommerzielle oder persönliche Selbstdarstellungen blenden ökologische Kosten oft systematisch aus." }
+      ],
+      "conclusion": "Wer Quellen methodisch prüft, Modelle an der Wirklichkeit testet und Medienbilder kontextualisiert, urteilt eigenständig."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne drei konkrete Leitfragen, mit denen du bei einer Recherche (z. B. in der Wissenschaftswoche) eine digitale Quelle und eine mediale Raumdarstellung auf ihre Aussagekraft prüfst.",
+        "hints": [
+          "Denke an Urheber/Interesse, Datengrundlage/Aktualität und Gegenperspektive.",
+          "Unterscheide zwischen belegten Messdaten und selektiver Bildsprache."
+        ],
+        "model": "Erstens frage ich nach Urheber und Interesse: Wer veröffentlicht den Beitrag (Forschungsinstitut, Behörde oder Werbekampagne) und welches Ziel verfolgt er? Zweitens prüfe ich Datengrundlage, Methode und Jahr: Sind Zahlen nachvollziehbar belegt und aktuell? Drittens prüfe ich die räumliche Ausgewogenheit: Welche Teilräume oder Perspektiven (z. B. lokale Bevölkerung, ökologische Kosten) lässt die mediale Darstellung weg?",
+        "criteria": [
+          "Ich formuliere drei konkrete, auf geographische Quellen anwendbare Prüffragen.",
+          "Ich berücksichtige Datenbasis/Aktualität sowie mögliche Interessen des Urhebers.",
+          "Ich beachte Auslassungen in medialen Raumdarstellungen."
+        ]
+      },
+      "2": {
+        "prompt": "Warum dürfen geographische Modelle (wie Stadt- oder Globalisierungsmodelle) niemals als starre Abbilder der Wirklichkeit missverstanden werden, bleiben aber für die Forschung unverzichtbar?",
+        "hints": [
+          "Erkläre den Nutzen von Vereinfachung und Vergleichbarkeit über verschiedene Räume hinweg.",
+          "Zeige an einem Beispiel, wie der Abweichungsvergleich neue Erkenntnisse liefert."
+        ],
+        "model": "Modelle reduzieren komplexe räumliche Wirklichkeit auf wesentliche Triebkräfte und ermöglichen es so, Grundmuster zwischen Städten oder Regionen systematisch zu vergleichen. Genau deshalb bilden sie nie jedes Detail ab: Wenn wir ein Modell an aktuellen Daten zu einer realen Stadt überprüfen, machen gerade die Abweichungen sichtbar, welche neuen Faktoren – etwa Digitalisierung, Klimawandel oder Reurbanisierung – den Raum heute neu prägen.",
+        "criteria": [
+          "Ich begründe den wissenschaftlichen Nutzen der Vereinfachung in Modellen.",
+          "Ich erkläre die Gefahr einer Verwechslung von Modell und Realität.",
+          "Ich zeige auf, wie der Abgleich zwischen Modell und Realität Wandel sichtbar macht."
+        ]
+      }
+    }
+  }
+]

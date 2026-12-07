@@ -1,0 +1,388 @@
+[
+  {
+    "id": "russland-usa-naturraumvergleich",
+    "lb": 4,
+    "title": "Russland und USA im Lage- und Naturraumvergleich",
+    "period": "Geo11 LB 4 · Raumvergleich",
+    "intro": "Russland ist fast doppelt so groß wie die USA – warum bietet diese riesige Fläche gleichzeitig reiche Rohstoffpotenziale und gewaltige Erschließungsprobleme?",
+    "paragraphs": [
+      "Mit rund 17,1 Mio km² Fläche über elf Zeitzonen hinweg ist Russland der flächenmäßig größte Staat der Erde. Während der Hauptteil der USA zwischen etwa 25° N und 49° N in subtropischen bis kühlgemäßigten Breiten liegt, erstreckt sich Russland hauptsächlich nördlich von 50° N bis weit über den Polarkreis hinaus (ca. 41° N bis 81° N) – vergleichbar eher mit Kanada und Alaska als mit den zentralen USA.",
+      "Auch die Lage zu den Ozeanen unterscheidet beide Staaten scharf: Die USA verfügen über ganzjährig eisfreie, weit geöffnete Küsten an Atlantik, Golf und Pazifik. Russland hingegen öffnet sich zwar über eine enorme Küstenlinie zum Nordpolarmeer, das jedoch den Großteil des Jahres vereist oder schwer befahrbar bleibt; eisfreie Tiefwasserzugänge zu den Weltmeeren sind selten oder durch Meerengen (Ostsee, Schwarzes Meer) eingeengt.",
+      "Das Relief Russlands gliedert sich von West nach Ost in die Osteuropäische Ebene, das alte Mittelgebirge des Ural, das flache und stark versumpfte Westsibirische Tiefland, das Mittelsibirische Bergland sowie gebirgige Ränder im Süden und Osten (Kaukasus, Altai, Kamtschatka). Im Gegensatz zu den Nord-Süd-Kordilleren im Westen der USA bleibt Russland nach Norden weit offen für polare Kälte, während die riesigen Entfernungen von bis zu 9000 km West-Ost gewaltige Bau- und Transportkosten für jede Inwertsetzung verursachen."
+    ],
+    "workedExample": "Vergleichst du Moskau (ca. 55,8° N) und New York (ca. 40,7° N), liegt Moskau rund 15 Breitengrade weiter nördlich – damit erhält es deutlich weniger Sonnenenergie im Winter und liegt abseits offener Weltmeerhäfen, während das Rohstoffpotenzial an Erdgas, Erdöl, Kohle und Erzen im Norden und Osten auf schwieriges Permafrost-Gelände trifft.",
+    "takeaway": "Im Vergleich zu den USA liegt Russland weit nördlicher, besitzt kaum offene eisfreie Weltmeerhäfen und leidet unter riesigen Distanzen – vereint aber gewaltige Rohstoffreserven.",
+    "sourceIds": ["lehrplan", "natural-earth", "bpb-russland"],
+    "figures": ["russland-naturraum-karte"],
+    "quiz": {
+      "question": "Welcher Lageunterschied benachteiligt Russland gegenüber den USA bei Landwirtschaft und Seehandel am stärksten?",
+      "answer": "Die deutlich nördlichere Breitenlage (überwiegend nördlich von 50° N) und die fehlenden breiten, ganzjährig eisfreien Weltmeerhäfen",
+      "wrong": [
+        "Das Fehlen jeder Art von fossilen Rohstoffen oder metallischen Erzen",
+        "Die Lage mitten am Äquator mit ganzjährigem tropischen Zenitalregen"
+      ],
+      "explanation": "Nördliche Breiten verkürzen die Vegetationszeit stark, und die langen Küsten am Nordpolarmeer sind monatelang durch Meereis blockiert."
+    },
+    "transferCheck": {
+      "question": "Wie verändert das Relief Russlands im Vergleich zu den USA die Bewegung polarer Kaltluftmassen?",
+      "answer": "In beiden Ländern strömt arktische Kaltluft nach Süden, doch liegt Russland von vornherein viel weiter nördlich und hat keine Gebirgsketten am Nordrand",
+      "wrong": [
+        "Das Uralgebirge verläuft Ost-West und blockiert jede Arktisluft für ganz Sibirien vollständig",
+        "Hohe Tropengebirge an der Nordküste halten Russland ganzjährig eisfrei"
+      ],
+      "explanation": "Der Ural verläuft Nord-Süd, und die Gebirge Russlands liegen meist am Süd- und Ostrand – das Landesinnere ist dem arktischen Norden schutzlos geöffnet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "USA und Russland im Raumvergleich ordnen",
+      "instruction": "Ordne die sechs Natur- und Raummerkmale den USA, Russland oder beiden Staaten zu.",
+      "categories": ["Typisch für die USA", "Typisch für Russland", "Gemeinsamkeit beider Großräume"],
+      "entries": [
+        { "text": "Hauptteil liegt zwischen 25° N und 49° N mit ganzjährig eisfreien Häfen an zwei Weltmeeren", "target": 0, "feedback": "Günstigere Breitenlage und offene Küsten begünstigen Handel und lange Anbauzeiten." },
+        { "text": "Überwiegend nördlich von 50° N gelegen mit weiten Permafrostflächen und versumpftem Tiefland", "target": 1, "feedback": "Klimaungunst und Frostboden prägen einen Großteil Sibiriens und des Nordens." },
+        { "text": "Reiche Ausstattung mit Energieträgern, Metallen, Waldflächen und weiten Kontinentalebenen", "target": 2, "feedback": "Beide Flächenstaaten verfügen über enorme eigene Ressourcen und kontinentale Weiten." },
+        { "text": "Hochgebirge entlang der gesamten Süd- und Ostflanke erschweren den Zugang zum warmen Ozean", "target": 1, "feedback": "Während Sibirien zum Eismeer abfällt, grenzen Gebirge und Binnenmeere im Süden an." },
+        { "text": "Schiffbares Flusssystem des Mississippi-Missouri mündet direkt in einen eisfreien Golf", "target": 0, "feedback": "Große russische Ströme wie Ob, Jenissei und Lena fließen dagegen nach Norden ins Eismeer." },
+        { "text": "Große Ost-West-Ausdehnung erfordert leistungsfähige transkontinentale Bahn- oder Pipelinenetze", "target": 2, "feedback": "Kontinentale Distanzen stellen Infrastruktur und Logistik in beiden Staaten vor hohe Kosten." }
+      ],
+      "conclusion": "Obwohl beide Länder riesige Flächenstaaten sind, hat die USA eine weit günstigere Lage- und Meeresausstattung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche Russland und die USA anhand zweier Kriterien (Breitenlage/Klima sowie Meereszugang) und leite jeweils eine konkrete Folge für Wirtschaft oder Nutzung ab.",
+        "hints": [
+          "Vergleiche 25–49° N (USA) mit überwiegend > 50° N (Russland).",
+          "Vergleiche offene Tiefwasserhäfen mit vereisten Nordküsten und nördlich fließenden Strömen."
+        ],
+        "model": "Erstens liegt der Kernraum der USA viel weiter südlich (25–49° N) als Russland (überwiegend nördlich von 50° N): Dadurch besitzen die USA eine viel längere Vegetationszeit und größere Gunsträume für ertragreiche Landwirtschaft, während in Russland Frost und Permafrost die Anbaufläche stark einengen. Zweitens öffnen sich die USA zu eisfreien Weltmeeren mit großen Häfen und dem nach Süden fließenden Mississippi; Russlands Hauptströme fließen dagegen ins lange vereiste Polarmeer, was den kostengünstigen Gütertransport erschwert.",
+        "criteria": [
+          "Ich vergleiche Breitenlage/Temperaturgunst mit konkreter agrarischer oder infrastruktureller Folge.",
+          "Ich vergleiche Meereszugänge und Flussabflüsse beider Länder.",
+          "Ich formuliere eindeutige Lageunterschiede statt allgemeiner Klischees."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte, inwiefern ein Rückgang des arktischen Meereises durch den Klimawandel ein ‚Potenzial‘ für Russland bedeuten könnte, zugleich aber neue Probleme schafft.",
+        "hints": [
+          "Denke an die Nordostpassage als kürzeren Seeweg nach Asien.",
+          "Vergiss nicht das gleichzeitige Auftauen von Permafrost an Land unter Pipelines und Städten."
+        ],
+        "model": "Länger eisfreie Sommer entlang der arktischen Küste könnten die Nordostpassage als Abkürzung zwischen Europa und Ostasien sowie den Abtransport sibirischer Rohstoffe per Schiff zeitweise erleichtern. Gleichzeitig destabilisiert dieselbe Erwärmung an Land die Permafrostböden, sodass Pipelines, Straßen, Gebäude und Hafenanlagen einsinken und brechen – während Methanfreisetzungen und Waldbrände die ökologischen Schäden enorm vergrößern.",
+        "criteria": [
+          "Ich benenne das maritime Potenzial (Nordostpassage, Rohstoffverschiffung).",
+          "Ich stelle die massiven landseitigen Permafrost- und Umweltschäden dagegen.",
+          "Ich komme zu einer ausgewogenen geographischen Bewertung."
+        ]
+      }
+    }
+  },
+  {
+    "id": "russland-kontinentalklima-agrardreieck",
+    "lb": 4,
+    "title": "Kontinentales Klima, Vegetation und das russische Agrardreieck",
+    "period": "Geo11 LB 4 · Klima & Landwirtschaft",
+    "intro": "Warum schwanken Temperaturen in Ostsibirien um über 60 Grad zwischen Winter und Sommer – und wo liegt überhaupt Russlands fruchtbares Herz?",
+    "paragraphs": [
+      "Mit wachsender Entfernung vom Atlantik nimmt in Eurasien die Kontinentalität drastisch zu: Da Landmassen sich im Sommer rasch erhitzen und im Winter extrem schnell auskühlen (geringe Wärmespeicherfähigkeit im Vergleich zum Ozean), schrumpfen die ausgleichenden Westwinde ostwärts. Die Jahresamplitude – der Unterschied zwischen wärmstem und kältestem Monatsmittel – steigt von rund 11 K in Westeuropa über etwa 27 K in Moskau auf über 55 K bis 60 K in Zentralsibirien.",
+      "Hand in Hand damit sinken die Niederschläge ins Landesinnere ab und konzentrieren sich als konvektive Sommerregen auf wenige Monate, während strenge Winterhochdruckgebiete trockene Eiskälte bringen. Von Nord nach Süd folgen die Vegetations- und Bodenzonen aufeinander: baumlose Tundra mit Dauerfrost (Permafrost), der riesige boreale Nadelwaldgürtel (Taiga auf nährstoffarmen Podsolböden) sowie die fruchtbare Waldsteppe und Steppe auf tiefgründiger Schwarzerde (Tschernosem).",
+      "Weil Norden und Osten zu kalt oder versumpft und der äußerste Süden (Kaspische Senke) zu trocken ist, konzentriert sich der ertragreiche Ackerbau im ‚Agrardreieck‘: Es spannt sich etwa von Sankt Petersburg über das südliche Schwarzerdegebiet um die Wolga und den Nordkaukasus bis in einen schmalen Keil nach Westsibirien (Nowosibirsk). Dort passen Sommertemperaturen, frostfreie Tage und Niederschläge auf fruchtbaren Böden zusammen."
+    ],
+    "workedExample": "In Jakutsk (62° N, Ostsibirien) sinkt das Januarmittel auf −39 °C und steigt im Juli auf +19 °C – eine Jahresamplitude von 58 K! Dennoch ermöglicht der kurze, warme Sommer zusammen mit dem oberen Auftauhorizont (Active Layer) robustes Nadelholz (Lärche), während großflächiger Weizenanbau erst weit südwestlich im wärmeren Agrardreieck gelingt.",
+    "takeaway": "Zunehmende Kontinentalität erzeugt enorme Jahrestemperaturschwankungen und beschränkt intensive Landwirtschaft auf das russische Agrardreieck mit Schwarzerdeböden.",
+    "sourceIds": ["lehrplan", "dwd-klima", "bpb-russland", "natural-earth"],
+    "figures": ["kontinentalitaet-diagramm"],
+    "lab": "kontinentalklima-labor",
+    "quiz": {
+      "question": "Was versteht die Klimatologie unter ‚Kontinentalität‘ eines Standorts?",
+      "answer": "Den mit wachsender Entfernung vom Ozean steigenden Gegensatz zwischen extrem kalten Wintern und warmen Sommern bei abnehmenden Niederschlägen",
+      "wrong": [
+        "Das gleichmäßige Tageszeitenklima entlang des Äquators mit ganzjährigem Zenitalregen",
+        "Eine ganzjährig frostfreie Meeresbrise mit extrem geringer Jahrestemperaturspanne"
+      ],
+      "explanation": "Landoberflächen erwärmen und kühlen viel stärker als Meerwasser, sodass die Jahresamplitude mit der Meeresferne stark ansteigt."
+    },
+    "transferCheck": {
+      "question": "Warum liegt das russische Agrardreieck ausgerechnet in der Übergangszone zwischen südlichem Mischwald, Waldsteppe und Steppe – und weder weiter nördlich noch viel weiter südöstlich?",
+      "answer": "Weiter nördlich begrenzen Frost und saure Podsolböden das Wachstum, weiter südöstlich fehlt es in der Halbwüste an ausreichendem Niederschlag",
+      "wrong": [
+        "Weil im Norden ein Hochgebirge von 6000 m Höhe liegt und im Südosten tropischer Regenwald wächst",
+        "Weil die Böden des Nordens zu nährstoffreich und schwer zu bewirtschaften sind"
+      ],
+      "explanation": "Das Agrardreieck markiert den schmalen Korridor, in dem Wärme (Vegetationszeit), Wasser und fruchtbare Tschernoseme zugleich stimmen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vegetations- und Bodenzonen Russlands von Nord nach Süd einordnen",
+      "instruction": "Ordne die sechs Merkmale jeweils der passenden Naturzone zu.",
+      "categories": ["Tundra & Taiga (Norden)", "Agrardreieck (Schwarzerde / Steppe)", "Halbwüste / Kaspische Trockenzone (Südost)"],
+      "entries": [
+        { "text": "Tiefgründiger Permafrostboden und ausgewaschene, nährstoffarme Podsolböden", "target": 0, "feedback": "Kälte und Nadelstreu hemmen den Humusaufbau und schließen großflächigen Ackerbau aus." },
+        { "text": "Fruchtbare Schwarzerden (Tschernosem) ermöglichen intensiven Weizen-, Sonnenblumen- und Zuckerrübenanbau", "target": 1, "feedback": "Humusreicher Boden und warme Sommer machen dieses Band zur Kornkammer." },
+        { "text": "Hohe Sommertrockenheit und Versalzungsgefahr bei künstlicher Bewässerung", "target": 2, "feedback": "Im Südosten übersteigt die Sommerverdunstung den Niederschlag deutlich." },
+        { "text": "Lichte boreale Lärchen- und Kiefernwälder auf flachgründig auftauender Sommerschicht", "target": 0, "feedback": "Flachwurzler wie die sibirische Lärche überstehen extreme Winterfröste über Dauerfrost." },
+        { "text": "Starke Bodenerosion durch Starkregen, Schneeschmelze und Winderosion auf riesigen Schlägen", "target": 1, "feedback": "Intensive Ackernutzung auf offenen Ebenen erfordert Windschutzstreifen." },
+        { "text": "Extensive Weidewirtschaft auf kargen Trockenböden statt Regenfeldbau", "target": 2, "feedback": "Ohne Fremdwasserzufuhr trägt die Steppe im Südosten nur angepasste Viehwirtschaft." }
+      ],
+      "conclusion": "Russlands Nutzflächen unterliegen zugleich einer polaren Kältegrenze im Norden und einer Trockengrenze im Südosten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre physikalisch-geographisch, warum die Januartemperaturen von Westeuropa bis Jakutsk stark absinken, die Julitemperaturen im Binnenland aber erstaunlich warm bleiben.",
+        "hints": [
+          "Vergleiche die Wärmekapazität und Abkühlung von Meerwasser und Gestein/Boden.",
+          "Beziehe ein, wie stark der Atlantik über Westwinde noch nach Ostsibirien wirkt."
+        ],
+        "model": "Ozeanwasser speichert Wärme tiefgründig und kühlt im Winter nur langsam ab; milde Westwinde mildern daher den Winter in Westeuropa stark ab. Auf dem Weg nach Ostsibirien schwindet dieser maritime Einfluss: Die riesige eurasische Landmasse besitzt eine geringe Wärmekapazität, strahlt im langen, wolkenarmen Winter unter einem stabilen Kältehoch extrem aus (bis −40 °C), erwärmt sich aber unter langer Sonnenscheindauer im Juni/Juli rasch wieder auf fast +20 °C.",
+        "criteria": [
+          "Ich erkläre die abnehmende maritime Milderung durch Westwinde nach Osten.",
+          "Ich vergleiche das Speicherverhalten von Wasser und Festland.",
+          "Ich erkläre sowohl den extrem kalten Winter als auch den vergleichsweise warmen Sommer."
+        ]
+      },
+      "2": {
+        "prompt": "Erläutere Lage, Bodenausstattung und Grenzen des russischen Agrardreiecks und bewerte kurz, wie Dürren den globalen Getreidemarkt treffen können.",
+        "hints": [
+          "Beschreibe die Eckpunkte (Sankt Petersburg, Wolga/Schwarzes Meer, Westsibirien) und die Schwarzerde.",
+          "Verknüpfe Ernteschwankungen Russlands als großem Weizenexporteur mit weltweiten Lebensmittelpreisen."
+        ],
+        "model": "Das Agrardreieck verläuft grob von Sankt Petersburg und dem Gebiet südlich davon über die Wolga- und Schwarzerderegion spitz zulaufend nach Westsibirien. Im Zentrum stehen sehr fruchtbare Tschernosemböden und warme Sommer bei meist 400–600 mm Niederschlag. Da Russland zu den größten Weizenexporteuren zählt, lassen schwere Dürren im südlichen Agrardreieck unmittelbar die Weltmarktpreise steigen und gefährden vor allem importabhängige Länder im Nahen Osten und Afrika.",
+        "criteria": [
+          "Ich verorte das Agrardreieck zutreffend und nenne Tschernosem.",
+          "Ich benenne Kältegrenze (Norden) und Trockengrenze (Südosten).",
+          "Ich verknüpfe Ernteausfälle mit globalen Ernährungspreisen."
+        ]
+      }
+    }
+  },
+  {
+    "id": "russland-periphere-raeume-rohstoffe",
+    "lb": 4,
+    "title": "Rohstofferschließung in peripheren Räumen Sibiriens",
+    "period": "Geo11 LB 4 · Peripherie & Ressourcen",
+    "intro": "Unter Tundren und Sümpfen Westsibiriens und der Arktis liegen riesige Öl-, Gas- und Erzfelder – welche Kosten und Risiken birgt ihre Erschließung?",
+    "paragraphs": [
+      "Periphere Räume liegen weit abseits der wirtschaftlichen und bevölkerungsreichen Kernräume eines Landes (in Russland westlich des Urals) und weisen geringe Infrastrukturdichte auf. Dennoch stammen ein Großteil des russischen Erdöls (Westsibirisches Becken, etwa um Tjumen/Chanty-Mansijsk), fast das gesamte Erdgas (Halbinsel Jamal) sowie Nickel, Palladium, Gold und Diamanten aus diesen extrem entlegenen Nord- und Ostgebieten.",
+      "Die Erschließung stößt auf gewaltige technische und finanzielle Hürden: Über der Hälfte Russlands liegt Permafrost (dauerhaft gefrorener Untergrund). Häuser, Pumpstationen und Pipelines müssen tief auf Pfählen verankert und thermisch isoliert werden, damit warme Öl- und Gasleitungen den Boden nicht auftauen, absacken und brechen.",
+      "Im Sommer verwandeln sich unbefestigte Wege in Westsibirien in kaum passierbare Sumpfflächen (‚Rasputiza‘), sodass schwere Anlagen oft nur über gefrorene Winterpisten oder per Hubschrauber bewegt werden. Ökologisch hinterlassen Lecks an korrodierten Pipelines, Abfackeln von Begleitgas und Schwermetallabgase rund um Förder- und Hüttenzentren (wie Norilsk) jahrzehntelang schwer regenerierbare Schäden in kälteempfindlichen Ökosystemen und bedrohen die Lebensgrundlagen indigener Rentierzüchter."
+    ],
+    "workedExample": "In der westsibirischen Taiga verrotten bei Temperatursprüngen und Sumpfböden überalterte Zubringerleitungen: Schon kleine Öl- und Bohrschlammsickerstellen breiten sich auf dem undurchlässigen Permafrost oberflächennah aus, zerstören Rentierweiden und erreichen während der Schneeschmelze die großen Flusssysteme Richtung Polarmeer.",
+    "takeaway": "Die Rohstoffförderung in Russlands peripheren Nordräumen erfordert extrem teure Spezialtechnik und verursacht in empfindlichen Frostökosystemen schwer heilbare Schäden.",
+    "sourceIds": ["lehrplan", "bpb-russland", "uba-energie"],
+    "figures": ["sibirien-peripherie"],
+    "quiz": {
+      "question": "Warum stellt Permafrost ein besonders großes Bau- und Umweltproblem für Pipelines und Förderstädte in Sibirien dar?",
+      "answer": "Taut der eisreiche Untergrund durch Bauwärme oder Klimawandel auf, verliert er seine Tragfähigkeit, sodass Bauwerke und Rohre einsinken und brechen",
+      "wrong": [
+        "Permafrost verhindert durch seine extrem hohen Temperaturen über 40 °C jede Metallverarbeitung",
+        "Permafrost besteht ausschließlich aus trockenem Flugsand ohne jedes Wasser"
+      ],
+      "explanation": "Solange Eis im Boden fest gefroren bleibt, trägt er wie Beton; beim Antauen entsteht instabiler Schlamm, der Fundamente schief stellt und Pipelines zerreißt."
+    },
+    "transferCheck": {
+      "question": "In vielen entlegenen Gas- und Ölfeldern werden Arbeiter im mehrwöchigen Schichtwechsel per Flugzeug aus Zentralrussland eingeflogen (Fly-in/Fly-out), statt neue Großstädte zu errichten. Welchen Grund hat dies?",
+      "answer": "Die extremen Versorgungskosten, Kälte und hohe Belastungen für Familien machen dauerhafte Siedlungen für erschöpfbare Lagerstätten unrentabel",
+      "wrong": [
+        "Weil in Sibirien gesetzlich niemand unter 60 Jahren dauerhaft wohnen darf",
+        "Weil Flugzeuge dort weniger Kerosin verbrauchen als kurze Bahnstrecken in Europa"
+      ],
+      "explanation": "Moderne Rohstofferschließung nutzt zunehmend mobile Schichtcamps statt teurer isolierter Planstädte aus der Sowjetzeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Herausforderungen peripherer Rohstoffräume einordnen",
+      "instruction": "Ordne die sechs Beispiele den naturräumlichen, infrastrukturellen oder ökologisch-sozialen Problemen Sibiriens zu.",
+      "categories": ["Naturraum & Permafrost", "Infrastruktur & Kosten", "Ökologie & indigene Bevölkerung"],
+      "entries": [
+        { "text": "Gefrorener Dauerboden taut im Sommer oberflächlich auf und versackt bei Wärmeeintrag", "target": 0, "feedback": "Instabile Auftauhorizonte verformen Fundamente, Gleise und Straßen." },
+        { "text": "Schwertransporte gelingen teilweise nur über zeitweise befahrbare Eisstraßen im Hochwinter", "target": 1, "feedback": "Versumpfte Taiga im Sommer unterbricht Landverbindungen über tausende Kilometer." },
+        { "text": "Pipeline-Korrosion und Schwermetall-Emissionen zerstören empfindliche Flechtenweiden für Rentiere", "target": 2, "feedback": "Tundra-Pflanzen wachsen sehr langsam, sodass Schäden Jahrzehnte sichtbar bleiben." },
+        { "text": "Lange Winterdunkelheit und Extreme bis unter −45 °C belasten Material und Personal", "target": 0, "feedback": "Kälte macht Stahl spröde und verlangt teure Sonderlegierungen." },
+        { "text": "Pfahlgründungen, Kühlthermosyphone und tausende Kilometer Pipeline-Heizung vervielfachen Investitionen", "target": 1, "feedback": "Die Inwertsetzung wird nur bei hohen Weltmarktpreisen wirtschaftlich tragfähig." },
+        { "text": "Zerschneidung traditioneller Wanderrouten indigener Gruppen wie der Nenzen durch Trassen", "target": 2, "feedback": "Rohstoffkorridore verdrängen traditionelle Rentierwirtschaft auf immer kleinere Flächen." }
+      ],
+      "conclusion": "Peripherie heißt hier nicht Wertlosigkeit, sondern extrem hohe technische, ökonomische und ökologische Grenzkosten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Nenne zwei natürliche Erschwernisse bei der Erschließung westsibirischer oder arktischer Rohstofflagerstätten und erkläre jeweilige technische Gegenmaßnahmen.",
+        "hints": [
+          "Denke an Permafrostböden unter Gebäuden/Pipelines und an Sumpfgebiete (Rasputiza).",
+          "Nenne Lösungen wie Pfahlgründungen, aufgeständerte Leitungen oder Winterpisten."
+        ],
+        "model": "Erstens drohen Permafrostböden durch die Wärme von Gebäuden oder Ölpipelines aufzutauen und abzurutschen; deshalb werden Bauten auf tief eingerammten Beton- oder Stahlpfählen aufgeständert und isoliert, sodass kalte Luft darunter zirkuliert. Zweitens machen weite Sümpfe von Frühjahr bis Herbst jeden Straßenbau unmöglich; daher nutzt die Logistik Flüsse, Wintereisstraßen (Winterpisten) und teure Hubschrauber- bzw. Flugverbindungen.",
+        "criteria": [
+          "Ich benenne zwei konkrete physisch-geographische Hindernisse.",
+          "Ich ordne jeweils eine passende technische oder logistische Anpassung zu.",
+          "Ich erläutere den Grund für die entstehenden Mehrkosten."
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere den Konflikt zwischen staatlich-wirtschaftlichem Interesse an arktischen Rohstoffen und dem Schutz indigener Lebensweisen sowie sensibler Ökosysteme.",
+        "hints": [
+          "Stelle Staatseinnahmen und Exportstrategie den Bedürfnissen der Natur und lokaler Völker (z. B. Nenzen, Chanten) gegenüber.",
+          "Erwähne die extrem langsame Regeneration kalter Ökosysteme."
+        ],
+        "model": "Für den russischen Staat und große Energiekonzerne sichern Öl, Gas und Metalle aus Sibirien und der Arktis Devisen, Arbeitsplätze und politischen Einfluss. Auf der anderen Seite zerschneiden Trassen, Bohrstellen und Umweltverschmutzung durch Öl- oder Säureeinträge die Rentierweiden und Fischgründe indigener Gruppen. Da Flechten und Tundravegetation unter extremen Kältebedingungen nur millimeterweise im Jahr nachwachsen, sind ökologische Schäden kaum rückgängig zu machen.",
+        "criteria": [
+          "Ich benenne wirtschaftliche und strategische Motive der Rohstoffförderung.",
+          "Ich beschreibe Folgen für indigene Gruppen und Tundra-/Taiga-Ökosysteme.",
+          "Ich begründe die besondere Verletzlichkeit kalter Ökosysteme (langsame Regeneration)."
+        ]
+      }
+    }
+  },
+  {
+    "id": "russland-geopolitik-und-erdgas",
+    "lb": 4,
+    "title": "Geopolitische Bedeutung, Rohstoffe und Erdgas für Deutschland",
+    "period": "Geo11 LB 4 · Geopolitik & Energie",
+    "intro": "Wie wird unterirdischer Reichtum zum politischen Druckmittel – und wie veränderte der Bruch im Gasgeschäft die Energieversorgung Deutschlands und Europas?",
+    "paragraphs": [
+      "Russlands globale und europäische Bedeutung beruht neben seiner Fläche, dem Atomwaffenstatus und dem Sitz im UN-Sicherheitsrat maßgeblich auf seinem gewaltigen Rohstoff- und Energiereichtum (Erdöl, Erdgas, Kohle, Düngemittel, Metalle und Getreide). Jahrzehntelang verband ein dichtes Netz aus Großpipelines wie Nord Stream, Jamal und Druschba westsibirische Förderfelder eng mit europäischen und deutschen Verbrauchern.",
+      "Geopolitik zeigte sich hier unmittelbar: Energielieferungen dienten nicht nur dem Handel, sondern zunehmend als politisches Macht- und Druckmittel – etwa durch Preisrabatte, Lieferkürzungen oder Transitstreitigkeiten. Nach dem völkerrechtswidrigen russischen Angriffskrieg auf die Ukraine seit 2022 und der Unterbrechung der Pipeline-Lieferungen nach Westeuropa orientierte sich Europa radikal um, während Russland versuchte, seine Rohstoffe über Schattentransporte und neue Pipelines verstärkt nach Asien (vor allem China und Indien) umzuleiten.",
+      "Im regionalen Rückblick zeigt Deutschland diesen Strukturwandel deutlich: Bis 2021 stammte über die Hälfte der deutschen Erdgasimporte aus Russland – zu Beginn der Krise schnellen Energiepreise in die Höhe und trafen Industrie wie Haushalte in Bayern hart. Durch beschleunigten Ausbau von Flüssigerdgasterminals (LNG), höhere Bezüge aus Norwegen, den Niederlanden und Belgien sowie den Ausbau erneuerbarer Energien und Speicher gelang die Diversifizierung weg von einer einseitigen Abhängigkeit."
+    ],
+    "workedExample": "Vor 2022 bezog Deutschland rund 55 % seiner Erdgasimporte aus Russland. Durch Lieferstopp und Sanktionen fielen die direkten Pipelinebezüge auf nahezu null – die Lücke schlossen neue Verträge mit Norwegen, Lieferungen über westeuropäische Häfen und deutsche LNG-Terminals sowie Energieeinsparung.",
+    "takeaway": "Rohstoffe verleihen Russland geopolitische Hebelwirkung, doch einseitige Exportabhängigkeiten können durch Diversifizierung und Energiewende beiderseits gebrochen werden.",
+    "sourceIds": ["lehrplan", "bpb-russland", "uba-energie", "destatis-aussenhandel"],
+    "figures": ["russland-energie-geopolitik"],
+    "quiz": {
+      "question": "Worin lag das größte wirtschaftliche und sicherheitspolitische Risiko für Deutschland vor 2022 bei der Erdgasversorgung?",
+      "answer": "In der hohen einseitigen Abhängigkeit von über 50 % Gasimporten aus einem einzigen Lieferstaat",
+      "wrong": [
+        "Im vollständigen Verbot jeglicher Gasnutzung in der Industrie seit 1990",
+        "Darin, dass Erdgas ausschließlich in unzugänglichen Gebirgen Bayerns gefördert wurde"
+      ],
+      "explanation": "Fällt bei einer über 50-prozentigen Konzentration der Hauptlieferant plötzlich aus, fehlen kurzfristig passende Alternativtrassen und Importkapazitäten."
+    },
+    "transferCheck": {
+      "question": "Russland leitet nach dem Verlust europäischer Gasmärkte verstärkt Rohöl und Gas nach Asien um. Welches räumliche Hindernis erschwert dabei besonders den Gasexport?",
+      "answer": "Die fehlenden großen Pipelinenetze aus Westsibirien direkt nach China bzw. in südasiatische Häfen erfordern jahrelangen, milliardenteuren Neubau",
+      "wrong": [
+        "Erdgas lässt sich per Postpaket weltweit genauso leicht umlenken wie verpackte Software",
+        "China verbraucht grundsätzlich keinerlei fossile Energieträger oder Metalle"
+      ],
+      "explanation": "Während Öl über Tankschiffe leichter umlenkbar ist, bleibt leitungsgebundenes Pipelinegas räumlich an bestehende Trassen gebunden; deren Neubau dauert Jahre."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Geopolitik und Energiebeziehungen analysieren",
+      "instruction": "Ordne die sechs Aussagen den Wirkungen für Russland bzw. Europa/Deutschland zu.",
+      "categories": ["Geopolitische Hebel & Strategie Russlands", "Folgen & Gegenstrategien für Europa / Deutschland"],
+      "entries": [
+        { "text": "Nutzung von Energiepreisen, Lieferdrosselungen und Transitwegen zur politischen Einflussnahme", "target": 0, "feedback": "Leitungsgebundene Rohstoffe wurden gezielt als geopolitisches Druckmittel eingesetzt." },
+        { "text": "Diversifizierung der Gasbezüge auf Norwegen, Niederlande und Flüssigerdgas (LNG)", "target": 1, "feedback": "Mehrere Lieferanten auf verschiedenen Routen beseitigen einseitige Erpressbarkeit." },
+        { "text": "Schwierige und kostspielige Umorientierung westsibirischer Gasfelder auf asiatische Abnehmer", "target": 0, "feedback": "Neue Ost-Pipelines ersetzen den hochpreisigen europäischen Markt technisch nur langfristig." },
+        { "text": "Beschleunigter Ausbau von Wind-, Solarstrom, Wärmepumpen und Energieeffizienz im Inland", "target": 1, "feedback": "Heimische Erneuerbare senken dauerhaft den gesamten Importbedarf an fossilen Brennstoffen." },
+        { "text": "Ausbau eigener Arktis-Präsenz und Sicherung von Seewegen entlang der Nordostpassage", "target": 0, "feedback": "Geographische Kontrolle arktischer Korridore verbindet Rohstoffe mit militärischer Strategie." },
+        { "text": "Hohe Belastungen für energieintensive Branchen wie Chemie oder Glas durch Preisschocks", "target": 1, "feedback": "Der plötzliche Umbau alter Lieferstrukturen verursachte spürbare Anpassungskosten in der Industrie." }
+      ],
+      "conclusion": "Energiegeographie zeigt, wie stark Infrastruktur, Verträge und politische Konflikte bis in regionale Strom- und Heizkosten wirken."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre im regionalen Rückblick, warum der Ausfall russischer Erdgaslieferungen ab 2022 besonders die deutsche Industrie herausforderte und wie die Lücke geschlossen wurde.",
+        "hints": [
+          "Nenne den früher hohen Importanteil und energieintensive Branchen.",
+          "Beschreibe zwei konkrete Maßnahmen (neue Lieferanten/LNG, Einsparung, Erneuerbare)."
+        ],
+        "model": "Weil Deutschland zuvor mehr als die Hälfte seines Erdgases aus Russland bezog und Pipeline-Infrastruktur stark darauf ausgerichtet war, schossen beim Lieferausfall 2022 die Großhandelspreise hoch – das bedrohte besonders Chemie, Papier-, Metall- und Glasbetriebe. Geschlossen wurde die Lücke durch höhere Pipeline-Importe aus Norwegen und Westeuropa, den zügigen Bau eigener LNG-Terminals an der Küste, Einsparungen in Industrie und Haushalten sowie den weiteren Ausbau erneuerbarer Energien.",
+        "criteria": [
+          "Ich benenne die Ausgangsabhängigkeit und betroffene Industriesektoren.",
+          "Ich nenne mindestens zwei wirksame Ausgleichsmaßnahmen.",
+          "Ich beziehe die räumliche Bindung von Pipeline-Infrastruktur ein."
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte kritisch, inwieweit fossile Rohstoffe für Russland sowohl politische Stärke als auch strukturelle Verwundbarkeit bedeuten.",
+        "hints": [
+          "Zeige zuerst auf, warum Energie- und Rohstoffexporte Macht und Staatseinnahmen bringen.",
+          "Prüfe danach die Einseitigkeit der Wirtschaftsstruktur (Rentenökonomie) und die Risiken von Sanktionen und globaler Dekarbonisierung."
+        ],
+        "model": "Fossile Rohstoffe verschaffen Russland enorme Staatseinnahmen und gegenüber importabhängigen Nachbarn kurzfristig politische Erpressungs- und Verhandlungsmacht. Zugleich macht gerade diese Fixierung auf Öl, Gas und Erze das Land selbst extrem verwundbar: Moderne Industriezweige abseits der Rüstungs- und Rohstoffbranche bleiben schwach entwickelt, und sowohl westliche Sanktionen als auch die weltweite Abkehr von fossilen Energien treffen das Haushaltsmodell im Kern.",
+        "criteria": [
+          "Ich erkläre die kurzfristige Stärke durch Devisen und Exporthebel.",
+          "Ich analysiere die strukturelle Schwäche einseitiger Rohstoffabhängigkeit.",
+          "Ich berücksichtige Sanktionen und weltweite Dekarbonisierung im Urteil."
+        ]
+      }
+    }
+  },
+  {
+    "id": "russland-satellitenblick-oekologie",
+    "lb": 4,
+    "title": "Ökologische Veränderungen in Russland im Satellitenbild auswerten",
+    "period": "Geo11 LB 4 · Digitaler Satellitenblick",
+    "intro": "Wie erkennst du im Satellitenbild, wo sibirischer Permafrost einbricht, Riesenbrände die Taiga vernichten oder Industrieabgase den Wald entlauben?",
+    "paragraphs": [
+      "In den riesigen, dünn besiedelten Weiten Sibiriens und der russischen Arktis wären reine Bodenmessungen lückenhaft. Digitale Erdbeobachtungssatelliten (wie das europäische Copernicus-Sentinel-Programm) liefern dagegen alle paar Tage flächendeckende Aufnahmen im sichtbaren und infraroten Lichtspektrum und machen ökologische Veränderungen unmittelbar nachvollziehbar.",
+      "Drei typische Veränderungsmuster fallen in Russland sofort auf: (1) Taiga-Waldbrände: Rauchfahnen und dunkle, scharf umrissene Brandnarben in Nadelwäldern Ostsibiriens, die in heißen, trockenen Sommern hunderttausende Hektar zerstören und rußhaltigen Staub bis auf arktisches Eis tragen. (2) Thermokarst und Permafrost-Sackung: Aufgetaute Eiskeile lassen im ebenen Tiefland tausende kreis- oder muldenförmige Tümpel und abrutschende Küstenhänge entstehen.",
+      "(3) Bergbau-, Verhüttungs- und Ölförderschäden: Um Hüttenstädte (etwa auf der Kola-Halbinsel oder rund um Norilsk) zeigen graubraune, vegetationsfreie Höfe in Falschfarben-Aufnahmen das Absterben der Taiga durch sauren Regen und Schwermetalle; auf Schneeflächen zeichnen sich Pipeline-Lecks oder verschmutzte Flussschleifen deutlich ab."
+    ],
+    "workedExample": "Vergleichst du eine Falschfarben-Aufnahme (gesunde Vegetation erscheint knallrot/sattgrün) vor und nach einem heißen Juli in Jakutien, wandelt sich ein zusammenhängender Waldstreifen durch Brandnarben in dunkle Flecken – und direkt daneben vergrößern sich tauende Thermokarstseen, weil die isolierende Wald- und Moosschicht fehlt.",
+    "takeaway": "Satellitenzeitreihen decken in Russlands entlegenen Nordräumen Waldbrände, Permafrost-Thermokarst und Industrieschäden flächendeckend und überprüfbar auf.",
+    "sourceIds": ["lehrplan", "copernicus", "bpb-russland"],
+    "figures": ["satelliten-taiga-permafrost"],
+    "quiz": {
+      "question": "Woran erkennst du auf einer Satelliten-Zeitreihe in der sibirischen Tundra oder Waldzone beginnendes Permafrost-Auftauen (Thermokarst)?",
+      "answer": "An neu entstehenden, unregelmäßigen Wasserflächen und sackenden Erdhängen durch abschmelzendes Bodeneis",
+      "wrong": [
+        "An schnurgeraden Straßenrastern für neue tropische Bananenplantagen",
+        "An plötzlich aus dem Ozean auftauchenden vulkanischen Korallenriffen"
+      ],
+      "explanation": "Schmilzt gefrorenes Bodeneis ab, sackt die Erdoberfläche ein und füllt sich mit Schmelzwasser zu charakteristischen Thermokarst-Seen."
+    },
+    "transferCheck": {
+      "question": "Warum verstärkt ein großer Taiga-Waldbrand auf Permafrostboden langfristig die Erderwärmung auf doppelte Weise?",
+      "answer": "Erstens entweicht gespeichertes CO₂ beim Verbrennen direkt, zweitens fehlt anschließend die beschattende Moos- und Baumschicht, sodass der Permafrost darunter rascher taut",
+      "wrong": [
+        "Weil verbrannte schwarze Baumstämme mehr Sonnenlicht zurückstrahlen als frischer weißer Schnee",
+        "Weil Feuer den Dauerfrostboden im Untergrund dauerhaft um 20 Grad abkühlt"
+      ],
+      "explanation": "Dunkle Brandflächen senken die Albedo und zerstören die isolierende Vegetationsdecke, was Permafrost-Tau und Methanfreisetzung zusätzlich beschleunigt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Satellitenbefunde in Nordrussland richtig deuten",
+      "instruction": "Ordne die sechs beobachtbaren Satellitensignaturen jeweils dem passenden ökologischen Prozess zu.",
+      "categories": ["Taiga-Waldbrand", "Permafrost-Auftauen (Thermokarst)", "Industrie- & Rohstoffbelastung"],
+      "entries": [
+        { "text": "Ausgedehnte Rauchfahnen im Infrarotbild, gefolgt von dunklen, scharf umrandeten Vegetationslücken", "target": 0, "feedback": "Hitzepeaks und großflächige Ausfallzonen der Vitalität dokumentieren Waldbrände." },
+        { "text": "Zunehmende Ansammlung kleiner Tümpel und abrutschender Hangstufen im ebenen Tiefland", "target": 1, "feedback": "Schmelzendes unterirdisches Bodeneis hinterlässt wassergefüllte Einbruchsmulden." },
+        { "text": "Kegelförmiger Hof toter Vegetation im Lee einer Nickel- und Kupferhütte", "target": 2, "feedback": "Schwefeldioxid und Schwermetalle vernichten empfindliche Nadelbäume in Hauptwindrichtung." },
+        { "text": "Scharfe Linien- und Rastermuster aus Schneisen, Bohrfeldern und Schlammgruben im Sumpfland", "target": 2, "feedback": "Erschließungstrassen zerschneiden zusammenhängende Lebensräume." },
+        { "text": "Verlust des jahreszeitlichen Grün-Signals und dunkler Rußbelag auf benachbarten Schneefeldern", "target": 0, "feedback": "Rußpartikel aus Waldbränden senken zudem das Rückstrahlvermögen nördlicher Eisflächen." },
+        { "text": "Ausweitung von Flussufererosion durch aufgetaute Eiskeile im Sommerhochwasser", "target": 1, "feedback": "Ohne Eis-Zementierung spülen Flüsse lockere Uferbänke rasch fort." }
+      ],
+      "conclusion": "Ohne Satellitenerdbeobachtung blieben weiträumige Schäden in den kaum zugänglichen Regionen Sibiriens oft jahrelang verborgen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe anhand zweier Beispiele (z. B. Waldbrand und Thermokarst oder Industrie), welche Informationen aus digitalen Satellitenbildern für Russland ablesbar sind – und warum eine Bodenprüfung dennoch wichtig bleibt.",
+        "hints": [
+          "Nenne typische visuelle Merkmale von Brandnarben und Thermokarstseen.",
+          "Erkläre, was ein Satellit nicht sieht (z. B. genaue Schadstoffkonzentration im Wasser oder unter der Oberfläche)."
+        ],
+        "model": "Satellitenaufnahmen zeigen zeitlich genau die Ausbreitung von Brandnarben in der Taiga sowie die Zunahme einsinkender Thermokarstseen im auftauenden Permafrost und machen Schneisen oder Abgashöfe um Industriezentren sichtbar. Dennoch ersetzen sie keine Untersuchungen am Boden, weil exakte Schadstoffkonzentrationen in Flüssen, die Tiefe der Auftauschicht oder soziale Folgen für betroffene Dörfer erst durch direkte Messungen vor Ort erfasst werden.",
+        "criteria": [
+          "Ich beschreibe zwei konkrete Befunde aus Satellitenbildern präzise.",
+          "Ich benenne den Vorteil flächendeckender, zeitnaher Überwachung.",
+          "Ich zeige Grenzen reiner Fernerkundung gegenüber Bodenmessungen auf."
+        ]
+      },
+      "2": {
+        "prompt": "Erkläre die Rückkopplungsschleife zwischen zunehmender Sommertrockenheit in Ostsibirien, Taigabränden und dem Permafrost-Auftauen.",
+        "hints": [
+          "Zeichne eine klare Ursache-Wirkungs-Kette in vier Schritten.",
+          "Berücksichtige die Rolle der isolierenden Moosdecke und der Treibhausgase."
+        ],
+        "model": "Steigende Sommertemperaturen trocknen die Taiga aus und begünstigen riesige Waldbrände, die große Mengen CO₂ freisetzen. Nach dem Brand fehlen schattenspendende Bäume und die isolierende Moosschicht, während die verkohlte dunkle Oberfläche Sonnenwärme stark absorbiert. Dadurch taut der darunterliegende Permafrost tiefer auf, setzt zusätzlich Methan und CO₂ frei und heizt den globalen Temperaturanstieg – und damit neue Sommerhitze – weiter an.",
+        "criteria": [
+          "Ich stelle die Kausalkette Hitze → Brand → fehlende Isolation → Permafrost-Tau schlüssig dar.",
+          "Ich berücksichtige Albedo und Treibhausgase (CO₂/Methan).",
+          "Ich benenne den selbstverstärkenden Charakter (positive Rückkopplung)."
+        ]
+      }
+    }
+  }
+]

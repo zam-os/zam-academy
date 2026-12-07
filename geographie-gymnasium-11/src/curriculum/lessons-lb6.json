@@ -1,0 +1,313 @@
+[
+  {
+    "id": "australien-ozeanien-vulnerabilitaet",
+    "lb": 6,
+    "title": "Vulnerabilität Australiens und Ozeaniens gegenüber Extremereignissen",
+    "period": "Geo11 LB 6 · Naturgefahren & Rückblick",
+    "review": "Wiederholung aus Geographie 10: Klimawandel, Extremereignisse und Vulnerabilität",
+    "intro": "Hier wüten verheerende Dürren und Buschfeuer durch ein trockenes Outback, wenige tausend Kilometer weiter versinken Korallenatolle im steigenden Ozean – warum ist diese Region besonders verwundbar?",
+    "paragraphs": [
+      "Obwohl Australien ein hoch entwickelter Flächenkontinent und viele Inselstaaten Ozeaniens winzige Entwicklungsstaaten im Pazifik sind, verbindet beide eine hohe geographische Vulnerabilität gegenüber Extremereignissen. Im ariden und semiariden Inneren sowie Südosten Australiens lösen langjährige Dürren, Hitzewellen und El-Niño-Phasen verheerende Buschbrände (wie im ‚Black Summer‘ 2019/2020) mit gewaltigen Wald-, Tier- und Gebäudeverlusten aus.",
+      "Die tief liegenden Atollstaaten Mikronesiens und Polynesiens – etwa Tuvalu, Kiribati oder die Marshallinseln – ragen oft nur ein bis drei Meter über den mittleren Meeresspiegel hinaus. Schon ein schleichender Meeresspiegelanstieg verstärkt Sturzfluten bei Zyklonen und lässt Salzwasser in die einzige unterirdische Süßwasserlinse eindringen, sodass Trinkwasser und Anbaupflanzen wie Taro versalzen. Zugleich bedrohen entlang der Subduktionszonen des Pazifischen Feuerrings (z. B. Tonga, Fidschi, Neuseeland) Seebeben und Tsunamis ganze Küstenorte.",
+      "Im regionalen Rückblick lässt sich das Phänomen steigender Dürre- und Brandgefahr auch an Südeuropa erkennen: Heiße Sommer, ausbleibender Regen und veränderte Landnutzung (Verbuschung verlassener Flächen) lassen Waldbrände dort inzwischen ähnlich explosiv verlaufen wie in Teilen Südostaustraliens – Klimawandel und Siedlungsnähe zum Wald verlangen überall angepassten Schutz."
+    ],
+    "workedExample": "Steigt im Ozeanien-Labor der Meeresspiegel um 45 cm und greift zudem ein Zyklon oder eine Dürre ohne Küstenschutz ein, verdrängt Salzwasser die flache Süßwasserlinse des Atolls weitgehend – erst Mangrovenrenaturierung, Regenwassertanks und lokale Frühwarnsysteme senken die Verwundbarkeit messbar.",
+    "takeaway": "Australien kämpft vor allem mit Dürren und Buschbränden, die Inselstaaten Ozeaniens mit Meeresspiegelanstieg, Versalzung und Tsunamis – beides spiegelt den globalen Klimawandel.",
+    "sourceIds": ["lehrplan", "natural-earth", "noaa", "dwd-klima", "aa-australien", "aa-fidschi"],
+    "figures": ["ozeanien-karte"],
+    "lab": "vulnerabilitaet-ozeanien",
+    "quiz": {
+      "question": "Warum gefährdet ein steigender Meeresspiegel flache Atollstaaten wie Tuvalu oder Kiribati schon lange bevor die gesamte Insel dauerhaft unter Wasser steht?",
+      "answer": "Weil eindringendes Salzwasser bei Fluten und Stürmen die empfindliche unterirdische Süßwasserlinse und Böden unbrauchbar macht",
+      "wrong": [
+        "Weil Korallenatolle über 3000 m hohe Schneeberge besitzen, die schlagartig vereisen",
+        "Weil Meeresspiegelanstieg ausschließlich zu extremen Minusgraden unter −30 °C führt"
+      ],
+      "explanation": "Süßwasser schwimmt als dünne Linse auf dem salzigen Grundwasser; Überflutungen und Küstenerosion zerstören Trinkwasser und Anbau lange vor dem endgültigen Untergang."
+    },
+    "transferCheck": {
+      "question": "Welche gemeinsame Ursache verbindet zunehmende Waldbrandkatastrophen in Südostaustralien mit denen im Mittelmeerraum Südeuropas?",
+      "answer": "Längere Hitze- und Trockenperioden im Zuge des Klimawandels treffen auf brennbare Vegetation direkt an wachsenden Siedlungsrändern",
+      "wrong": [
+        "Beide Regionen liegen unmittelbar auf dem Äquator unter ganzjährigem Zenitalregen",
+        "In beiden Räumen wachsen nur flache Korallenriffe ohne jedes Festland"
+      ],
+      "explanation": "Sowohl im subtropisch-gemäßigten Australien als auch in Südeuropa heizen längere Dürren trockenes Holz auf, während Siedlungen in Gefahrenzonen wachsen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gefährdungspotenziale in Australien, Ozeanien und Südeuropa einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils der passenden Naturgefahr und Region zu.",
+      "categories": ["Australien (Dürre & Buschbrand)", "Pazifische Inseln (Meer & Tektonik)", "Südeuropa (Regionaler Rückblick)"],
+      "entries": [
+        { "text": "El-Niño-Trockenperioden trocknen Eukalyptuswälder aus und lösen Flächenbrände aus", "target": 0, "feedback": "Ölreiche Eukalyptusarten brennen nach langen Trockenphasen extrem rasch und heiß." },
+        { "text": "Versalzung der Süßwasserlinse in Korallenatollen bei Sturmfluten und steigendem Ozean", "target": 1, "feedback": "Ohne Regenwasserspeicher verlieren Atollgemeinden ihre Trinkwasserbasis." },
+        { "text": "Subduktionsbeben entlang pazifischer Tiefseegräben lösen plötzlich Tsunamis aus", "target": 1, "feedback": "Entlang des Feuerrings drohen rasche Flutwellen mit extrem kurzer Vorwarnzeit." },
+        { "text": "Heiße, trockene Mittelmeersommer auf verlassenen Hängen begünstigen Waldbrände in Spanien oder Griechenland", "target": 2, "feedback": "Aufgegebene Kulturlandschaften verbuschen und liefern Bränden reichlich Brennstoff." },
+        { "text": "Extreme Niederschlagsrückgänge im Murray-Darling-Becken bedrohen Ernten und Viehherden", "target": 0, "feedback": "Australiens wichtigste Agrarregion leidet empfindlich unter mehrjährigen Dürrezyklen." },
+        { "text": "Küstenerosion nagt an Startbahnen, Straßen und Friedhöfen auf schmalen Inseln", "target": 1, "feedback": "Wenig Hinterland verhindert auf kleinen Inseln einen einfachen Rückzug ins Landesinnere." }
+      ],
+      "conclusion": "Verwundbarkeit entsteht überall dort, wo Klimawandel oder Tektonik auf knappe Ausweichräume und empfindliche Infrastruktur stoßen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere anhand zweier Beispiele aus Australien bzw. Ozeanien (z. B. Dürre/Brand und Meeresspiegelanstieg/Tsunami), woraus die besondere Vulnerabilität dieser Räume erwächst.",
+        "hints": [
+          "Verknüpfe ein extremes Naturereignis mit räumlichen Merkmalen (z. B. geringe Inselhöhe, arides Outback).",
+          "Benenne konkrete Schäden an Wasser, Ökosystemen oder Siedlungen."
+        ],
+        "model": "Kleine pazifische Atollstaaten sind besonders verwundbar, weil sie meist nur ein bis drei Meter über dem Meer liegen und über keine höher gelegenen Ausweichgebiete verfügen: Schon mäßiger Meeresspiegelanstieg und Sturmfluten versalzen ihre unterirdische Süßwasserlinse und Böden. Australien dagegen ist durch seine überwiegend trockene Binnenlage und ausgeprägte Dürrezyklen (oft verstärkt durch El Niño) hochgradig anfällig für Hitzewellen und ausgedehnte Buschbrände, die Siedlungen, Landwirtschaft und Tierwelt schwer treffen.",
+        "criteria": [
+          "Ich erkläre je ein konkretes Beispiel für Australien und für Insel-Ozeanien.",
+          "Ich benenne räumliche Verwundbarkeitsfaktoren (Flachheit, Ausweichmangel, Aridität).",
+          "Ich stelle die konkreten Folgen für Mensch und Natur dar."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche die soziale und finanzielle Anpassungsfähigkeit des wohlhabenden Industriestaates Australien mit der eines kleinen pazifischen Inselstaates – und ziehe eine Konsequenz für internationale Klimapolitik.",
+        "hints": [
+          "Vergleiche Steuereinnahmen, Versicherungen, Feuerwehrtechnik und Flächenausweichmöglichkeiten.",
+          "Bedenke den sehr geringen eigenen Anteil der Pazifikinseln an den weltweiten Emissionen."
+        ],
+        "model": "Australien kann als reicher Industriestaat mit hochprofessionellen Löschflotten, Frühwarnsystemen, Entsalzungsanlagen und eigener Versicherungs- und Binnenfläche Schäden abfedern oder betroffene Bevölkerung im Inland auffangen. Winzige Inselstaaten wie Tuvalu haben hingegen weder die finanziellen Mittel für Küstenbefestigungen noch sicheres Hinterland und tragen selbst fast nichts zu den globalen Treibhausgasen bei. Daraus folgt eine besondere Verantwortung der Hauptemittenten für ambitionierten Klimaschutz sowie internationale Anpassungs- und Schadensfonds.",
+        "criteria": [
+          "Ich arbeite den deutlichen Unterschied bei Kapital, Technik und Ausweichraum heraus.",
+          "Ich berücksichtige Fragen globaler Klimagerechtigkeit.",
+          "Ich leite konkrete Konsequenzen für internationale Unterstützung und Klimaschutz ab."
+        ]
+      }
+    }
+  },
+  {
+    "id": "great-barrier-reef-und-oekosystemschutz",
+    "lb": 6,
+    "title": "Sensible Ökosysteme im Satellitenbild: Great Barrier Reef",
+    "period": "Geo11 LB 6 · Ökosystem & Fernerkundung",
+    "intro": "Aus dem All leuchtet das über 2300 km lange Korallenriff vor Queensland türkisblau – doch Luft- und Satellitenbilder dokumentieren längst auch weiße Bleichzonen und braune Flussfahnen.",
+    "paragraphs": [
+      "Das Great Barrier Reef vor der Nordostküste Australiens ist das größte Korallenriffsystem der Erde und UNESCO-Welterbe. Steinkorallen leben in enger Symbiose mit mikroskopischen Algen (Zooxanthellen), die ihnen Nahrung und ihre leuchtenden Farben geben – dafür benötigen sie klares, nährstoffarmes, lichtdurchflutetes Wasser in einem engen Temperaturfenster um ca. 23–29 °C.",
+      "Satelliten- und Luftbildauswertungen machen heute zwei zentrale Bedrohungen unmittelbar sichtbar: Erstens zeigen thermische Satellitenkarten maritime Hitzewellen, bei denen die Korallen ihre Algen abstoßen und schneeweiß ausbleichen (Korallenbleiche) – dauern die Temperaturen zu lange an, sterben riesige Riffabschnitte ab; zudem erschwert die Ozeanversauerung durch aufgenommenes CO₂ die Kalkbildung. Zweitens zeichnen optische Satellitenbilder nach Starkregen braune Sediment-, Dünge- und Pestizid-Fahnen von Flüssen des Festlands (Zuckerrohr- und Rindergebiete Queenslands) nach, die Algenblüten und Dornenkronenseesterne fördern.",
+      "Zum Schutz kombinieren Australien und die Riffbehörde (GBRMPA) eine strenge räumliche Zonierung (Ausweisung fischerei- und bootfreier Schutzzonen neben regulierten Tourismuskorridoren), Programme für naturnahe Düngereduktion an den Küstenflüssen sowie Luft- und Satellitenüberwachung in Echtzeit. Ähnliche Luftbildvergleiche zeigen weltweit auch bei trockenen Tropenwäldern (z. B. Brandrodungsinseln in Trockenwäldern Australiens oder Ozeaniens), wie schmal die Grenze zwischen angepasster Pflege und Überlastung ist."
+    ],
+    "workedExample": "Auf der küstennahen Satellitenaufnahme erkennst du nach zyklonalem Starkregen eine trübe Sedimentfahne aus dem Hinterland, die genau auf ein inneres Saumriff trifft, während seewärts im blaugrünen Kernbereich der ‚Green Zone‘ (strenges Fischereiverbot) gesündere Riffstrukturen schneller regenerieren.",
+    "takeaway": "Satelliten- und Luftbilder entlarven beim Great Barrier Reef Korallenbleiche und Sedimenteintrag vom Land; wirksamer Schutz verlangt lokale Riffzonierung plus globalen Klimaschutz.",
+    "sourceIds": ["lehrplan", "unesco-gbr", "gbrmpa", "copernicus", "noaa"],
+    "figures": ["riff-satellitenblick"],
+    "quiz": {
+      "question": "Was geschieht biologisch bei einer auf Luft- und Satellitenbildern sichtbaren ‚Korallenbleiche‘?",
+      "answer": "Durch Hitzestress stoßen die Korallen ihre farbgebenden symbiontischen Algen (Zooxanthellen) ab, wodurch das weiße Kalkskelett sichtbar wird",
+      "wrong": [
+        "Touristen streichen die Korallen im Sommer zur Verschönerung mit weißer Kalkfarbe an",
+        "Das Meerwasser friert im tropischen Sommer fest zu einer weißen Eisschicht ein"
+      ],
+      "explanation": "Ohne die Algen verlieren die Korallen nicht nur ihre Farbe, sondern ihre wichtigste Energiequelle und verhungern, wenn sich das Meer nicht rasch abkühlt."
+    },
+    "transferCheck": {
+      "question": "Warum bekämpft ein guter Schutzplan fürs Great Barrier Reef nicht nur Überfischung und Ankerwürfe im Wasser, sondern auch Düngepraktiken auf Zuckerrohrfarmen am Festland?",
+      "answer": "Weil mit Regenwasser abgespülte Nährstoffe und Sedimente über Flüsse ins Meer gelangen, Licht schlucken und korallenfressende Dornenkronenseesterne begünstigen",
+      "wrong": [
+        "Weil Zuckerrohrfelder direkt auf tiefen Hochseekorallen wachsen",
+        "Weil Süßwasser aus Flüssen das gesamte Korallenriff in Wüste verwandelt"
+      ],
+      "explanation": "Land- und Meeresökosysteme sind direkt gekoppelt: Saubere Küstenflüsse stärken die Widerstandsfähigkeit der Korallen gegen Hitzestress."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Gefährdungen und Schutz im Great Barrier Reef einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils Ursache/Satellitenbefund oder Schutzstrategie zu.",
+      "categories": ["Globale Bedrohung (Klima)", "Regionale Bedrohung (Land & Meer)", "Schutzkonzept / Überwachung"],
+      "entries": [
+        { "text": "Anhaltende Meereshitzewellen lösen großflächige Korallenbleichen aus", "target": 0, "feedback": "Erwärmte Ozeane überfordern das enge Temperaturfenster der Korallensymbiose." },
+        { "text": "Aufgenommenes CO₂ senkt den pH-Wert des Meerwassers (Versauerung) und hemmt das Kalkwachstum", "target": 0, "feedback": "Kalkgerüste wachsen langsamer und brechen bei Stürmen leichter ab." },
+        { "text": "Trübe Sediment- und Nitratfahnen nach Starkregen aus küstennahen Agrargebieten", "target": 1, "feedback": "Optische Satelliten zeigen genau, welche Flussmündungen Schwebstoffe ins Riff tragen." },
+        { "text": "Massenvermehrung von Dornenkronenseesternen und Ankerschäden durch unregulierten Bootsverkehr", "target": 1, "feedback": "Nährstoffeintrag und mechanische Zerstörung schwächen das Riff zusätzlich." },
+        { "text": "Strenge Zonierung mit geschützten Ruhe- und Regenerationszonen (Marine Park Zones)", "target": 2, "feedback": "Räumliche Trennung entlastet intakte Riffteile und lässt gesunde Fischbestände nachwachsen." },
+        { "text": "Kombination aus Satelliten-Frühwarnung, Uferbepflanzung an Flüssen und Düngereduktion", "target": 2, "feedback": "Weniger Nährstoffabschwemmung an Land macht Korallen widerstandsfähiger gegen leichte Erwärmung." }
+      ],
+      "conclusion": "Lokale Küsten- und Riffpflege gewinnt dem Ökosystem wertvolle Zeit – ohne weltweite Emissionssenkung droht ihm dennoch langfristiger Kollaps."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe, welche Probleme des Great Barrier Reef auf Luft- und Satellitenbildern sichtbar werden und welche zwei konkreten Schutzmaßnahmen dagegen ergriffen werden.",
+        "hints": [
+          "Nenne weiße Bleichzonen (inkl. Temperaturkarten) und braune Sedimentfahnen vor Flussmündungen.",
+          "Nenne Maßnahmen wie Zonierung im Marine Park und Reduktion von Landeinträgen."
+        ],
+        "model": "Luft- und Satellitenbilder machen sowohl großflächige Korallenbleichen durch verfärbte, schneeweiße Riffabschnitte (kombiniert mit Wärmekarten der Meeresoberfläche) als auch trübe Sediment- und Nährstofffahnen sichtbar, die nach Starkregen aus Küstenflüssen ins Riff driften. Dagegen schützen zum einen strenge räumliche Zonierungen im Marine Park (fischerei- und ankerfreie Schutzzonen zur Regeneration) und zum anderen Uferbepflanzungen sowie geringerer Dünger- und Pestizideinsatz in der Küstenlandwirtschaft.",
+        "criteria": [
+          "Ich nenne zwei in Luft-/Satellitenbildern erkennbare Problembereiche.",
+          "Ich beschreibe zwei passende Schutzmaßnahmen auf Meer- oder Landseite.",
+          "Ich zeige den räumlichen Zusammenhang zwischen Festland und Riff auf."
+        ]
+      },
+      "2": {
+        "prompt": "Begründe kritisch, warum selbst die beste regionale Schutzbehörde in Australien das Great Barrier Reef allein nicht retten kann.",
+        "hints": [
+          "Trenne lokale Belastungsfaktoren (Fischerei, Abwässer, Boote) von globalen Faktoren (Erderwärmung, Ozeanversauerung).",
+          "Bewerte das Zusammenspiel von regionaler Resilienz und globalem Klimaschutz."
+        ],
+        "model": "Regionale Schutzmaßnahmen wie Fischereiverbote und sauberere Küstenflüsse können zwar mechanische Schäden verhindern und die Widerstandsfähigkeit (Resilienz) der Korallen stärken, sodass sie sich nach einzelnen Stressphasen besser erholen. Die Haupttreiber von Massenbleichen und Ozeanversauerung – die globale Erhöhung der Meerestemperaturen und der weltweite CO₂-Anstieg – entstehen aber planetar. Ohne deutliche Begrenzung der weltweiten Treibhausgasemissionen folgen Hitzewellen zu dicht aufeinander, als dass sich das Riff noch rechtzeitig regenerieren könnte.",
+        "criteria": [
+          "Ich würdige den realen Nutzen regionaler Schutzkonzepte (Resilienz).",
+          "Ich grenze globale Ursachen (Ozeanerwärmung, Versauerung) klar davon ab.",
+          "Ich zeige die Notwendigkeit globaler Emissionsminderung schlüssig auf."
+        ]
+      }
+    }
+  },
+  {
+    "id": "indigene-voelker-tradition-akkulturation",
+    "lb": 6,
+    "title": "Indigene Bevölkerung zwischen Tradition und Akkulturation",
+    "period": "Geo11 LB 6 · Indigene Kulturen",
+    "intro": "Jahrzehntausende alte Verbundenheit mit ‚Country‘, Feuerpflege und reiche Sprachen treffen auf britische Kolonialisierung und moderne Gesellschaft – wie gestalten indigene Völker heute ihre Zukunft?",
+    "paragraphs": [
+      "Australien wurde lange vor europäischer Besiedlung über 50 000 Jahre lang von den vielfältigen Gemeinschaften der Aboriginal Peoples und Torres Strait Islander Peoples geprägt – mit hunderten eigenen Sprachen, tiefen spirituellen Bindungen an das Land (‚Country‘ und Schöpfungsgeschichten der ‚Dreamtime‘) sowie nachhaltiger Landschaftspflege durch kleinteiliges, kontrolliertes Bodenfeuer (‚Cultural Burning‘) und Jagen/Sammeln im Einklang mit den Jahreszeiten.",
+      "Ab 1788 griff die koloniale Landnahme unter der Rechtsfiktion ‚Terra Nullius‘ (angeblich herrenloses Land) brutal in diese Lebensweisen ein: Vertreibung von den besten Weide- und Wasserplätzen, eingeschleppte Krankheiten, Verlust vieler Sprachen sowie bis ins 20. Jahrhundert hinein die staatlich verordnete Wegnahme indigener Kinder von ihren Familien (‚Stolen Generations‘) hinterließen schwere soziale Brüche.",
+      "Heute stehen indigene Gruppen in Australien und Ozeanien (wie auch die Māori in Neuseeland) im Spannungsfeld zwischen Tradition und Akkulturation – der teilweisen Übernahme von Elementen moderner Mehrheitskultur in Sprache, Schule, Beruf und Digitalisierung. Während Armut, kürzere Lebenserwartung und Konflikte um Bergbau auf traditionellem Land fortbestehen, gewinnen Selbstbestimmung, gerichtliche Landtitel (Native Title), gemeinsames Parkmanagement (z. B. Uluru-Kata Tjuta), indigene Sprachpflege und Ökotourismus zunehmend an Kraft."
+    ],
+    "workedExample": "Im tropischen und trockenen Nordaustralien verbinden indigene Ranger heute traditionelles Wissen über jahreszeitliches ‚Cultural Burning‘ mit moderner Satellitenkartierung: Frühjahrs-Kleinfeuer beseitigen trockenes Gras rechtzeitig und verhindern katastrophale Spätsommer-Großbrände.",
+    "takeaway": "Indigene Gemeinschaften in Australien und Ozeanien bewahren traditionelles Raumwissen trotz kolonialer Brüche und verbinden es heute selbstbewusst mit modernen Lebensformen.",
+    "sourceIds": ["lehrplan", "aa-australien", "bpb-migration"],
+    "figures": ["indigene-akkulturation"],
+    "quiz": {
+      "question": "Was bedeutet ‚Cultural Burning‘ in der traditionellen Landpflege vieler Aboriginal-Gemeinschaften Australiens?",
+      "answer": "Gezielte, jahreszeitlich frühe und kühle Kleinfeuer, die Unterholz ausdünnen, Bodennährstoffe erneuern und zerstörerische Großbrände verhindern",
+      "wrong": [
+        "Das unkontrollierte Abfackeln aller Städte zur Erzeugung von Steinkohle",
+        "Die künstliche Umleitung von Ozeanen über die Great Dividing Range"
+      ],
+      "explanation": "Traditionelles Feuermanagement erhält offene Landschaftsmosaike, schützt Lebensräume und vermeidet unkontrollierbare Kronenbrände."
+    },
+    "transferCheck": {
+      "question": "Wie unterscheidet die Geographie ‚Akkulturation‘ von vollständiger Zwangsanpassung (Assimilation)?",
+      "answer": "Akkulturation beschreibt die eigenständige, oft wechselseitige Übernahme moderner Elemente bei gleichzeitigem Fortbestand eigener kultureller Wurzeln",
+      "wrong": [
+        "Akkulturation bezeichnet ausschließlich das geologische Abtragen von Hochgebirgen durch Gletscher",
+        "Akkulturation zwingt jede Gruppe zum völligen Verbot aller modernen Kommunikationsmittel"
+      ],
+      "explanation": "Zwischen völligem Verlust der Herkunftskultur und kompletter Abschottung entstehen vielfältige hybride Lebensformen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Tradition, kolonialen Bruch und heutige Selbstbestimmung einordnen",
+      "instruction": "Ordne die sechs Beispiele jeweils der historischen Tradition, der kolonialen Verdrängung oder der heutigen Entwicklung zu.",
+      "categories": ["Traditionelle Lebensweise & Wissen", "Koloniale Brüche & Benachteiligung", "Akkulturation & Selbstbestimmung heute"],
+      "entries": [
+        { "text": "Spirituelle und ökologische Verantwortung für angestammtes Land (‚Country‘) und kontrollierte Kleinfeuer", "target": 0, "feedback": "Mensch und Landschaft gelten traditionell als unzertrennliche Einheit mit Pflegepflicht." },
+        { "text": "Enteignung durch das britische Prinzip ‚Terra Nullius‘ und Kindeswegnahme (‚Stolen Generations‘)", "target": 1, "feedback": "Kolonialrecht und Zwangsassimilation zerstörten über Generationen Familien und Sprachweitergabe." },
+        { "text": "Gemeinsames Management großer Nationalparks (Co-Management) und geführte Kultur-Touren", "target": 2, "feedback": "Anerkannte Landtitel eröffnen eigene Einkommensquellen unter Wahrung kultureller Regeln." },
+        { "text": "Große Vielfalt eigenständiger Sprachen und präzises Wissen über saisonale Wasser- und Nahrungsquellen", "target": 0, "feedback": "Fein abgestimmte Mobilität sicherte das Überleben selbst in Trockenräumen über Jahrtausende." },
+        { "text": "Bis heute niedrigere Lebenserwartung, höhere Arbeitslosigkeit und Bergbaukonflikte in entlegenen Orten", "target": 1, "feedback": "Strukturelle Nachteile aus der Kolonialzeit wirken sozial und gesundheitlich bis heute fort." },
+        { "text": "Verknüpfung von Hochschulbildung, digitalen Medien und Wiederbelebung indigener Sprachen bei Jugendlichen", "target": 2, "feedback": "Moderne Werkzeuge werden selbstbestimmt zur Stärkung eigener Identität eingesetzt." }
+      ],
+      "conclusion": "Indigene Gesellschaften sind keine Museumskulturen – sie verbinden jahrtausendealte Tradition selbstbestimmt mit der Gegenwart."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe zwei wesentliche Merkmale der traditionellen Lebensweise der Aboriginal Peoples (oder eines anderen indigenen Volkes Ozeaniens) und zeige, wie koloniale Einflüsse diese erschüttert haben.",
+        "hints": [
+          "Nenne die enge Bindung an ‚Country‘, saisonale Nutzung und nachhaltiges Feuermanagement.",
+          "Nenne Enteignung (‚Terra Nullius‘), Sprachverlust und ‚Stolen Generations‘."
+        ],
+        "model": "Traditionell pflegten die vielfältigen Gemeinschaften der Aboriginal Peoples eine tiefe spirituelle und praktische Bindung an ihr jeweiliges ‚Country‘, lebten mobil angepasst an Jahreszeiten und pflegten Ökosysteme etwa durch kontrolliertes ‚Cultural Burning‘. Durch die europäische Besiedlung ab 1788 wurden sie unter der Behauptung ‚Terra Nullius‘ von fruchtbaren Gebieten und Wasserstellen vertrieben, litten unter eingeschleppten Krankheiten und verloren durch staatliche Zwangsassimilation (‚Stolen Generations‘) vielerorts ihre Sprachen und Familienbindungen.",
+        "criteria": [
+          "Ich beschreibe zwei zentrale Merkmale der traditionellen Lebensweise.",
+          "Ich benenne konkrete koloniale Brüche und Folgen.",
+          "Ich vermeide abwertende oder romantisierende Stereotype."
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, wie moderne Entwicklungen (Tourismus, Bildung, digitale Medien, Landrechte) für indigene Bevölkerungsgruppen zugleich Chance auf Selbstbestimmung und Risiko für kulturelle Eigenständigkeit bedeuten.",
+        "hints": [
+          "Zeige Chancen wie Native Title, eigene Tourismusunternehmen, Schutz von Kulturerbe und Bildung.",
+          "Zeige Risiken wie Kommerzialisierung von Ritualen oder Abwanderung in Großstädte."
+        ],
+        "model": "Moderne Entwicklungen bieten heute reale Chancen: Gerichtliche Landrechte (Native Title), gemeinsames Nationalpark-Management, digitale Spracharchive und eigene Ökotourismus-Angebote schaffen Einkommen und politisches Gewicht. Zugleich birgt unkontrollierte Kommerzialisierung die Gefahr, heilige Stätten und Traditionen zur reinen Touristenkulisse zu verflachen, während der wirtschaftliche Druck zum Umzug in Großstädte kulturelle Bindungen der jüngeren Generation schwächen kann.",
+        "criteria": [
+          "Ich benenne Chancen durch Rechte, Bildung, Medien und eigenständigen Tourismus.",
+          "Ich arbeite konkrete Risiken von Akkulturation und Vermarktung heraus.",
+          "Ich formuliere ein differenziertes, respektvolles Gesamturteil."
+        ]
+      }
+    }
+  },
+  {
+    "id": "ferntourismus-und-reiseformen-jugendlicher",
+    "lb": 6,
+    "title": "Ferntourismus in Ozeanien und Reiseformen junger Erwachsener",
+    "period": "Geo11 LB 6 · Tourismus & Nachhaltigkeit",
+    "intro": "Trauminseln im Südpazifik oder ein Jahr ‚Work and Travel‘ nach dem Abitur – wem nützen die Einnahmen vor Ort, und wie lässt sich die Klimabilanz ehrlich bewerten?",
+    "paragraphs": [
+      "Für viele Inselstaaten Ozeaniens wie Fidschi, Samoa oder Palau gehört der Ferntourismus zu den wichtigsten Devisen- und Arbeitsplatzbringern. Zugleich deckt die geographische Analyse gravierende strukturelle Spannungen auf: In abgesicherten Großresorts auf kleinen Inseln verbrauchen Kreuzfahrten und Luxushotels enorme Mengen knappen Süßwassers und Energie, während ein großer Teil des Reisepreises an internationale Fluglinien, Reiseveranstalter und importierte Lebensmittel abfließt (hohe ‚Sickerrate‘ / Leakage).",
+      "Nachhaltiger Inseltourismus setzt dagegen auf kleine, lokal geführte Unterkünfte, regionale Landwirtschaft statt Importbuffets, faire Löhne und verbindliche Naturschutzabgaben zum Schutz der Riffe – sodass Wertschöpfung wirklich in den Dörfern ankommt.",
+      "Ein besonderes Phänomen vieler junger Erwachsener nach dem Abitur sind Reiseformen wie ‚Work and Travel‘ (etwa ein Jahr in Australien oder Neuseeland mit Gelegenheitsjobs auf Farmen oder in der Gastronomie) oder ein ‚Freiwilliges Internationales Jahr‘ (z. B. IJFD). Beide bieten unschätzbare interkulturelle Erfahrungen, Sprachpraxis und persönliche Reife – fallen ökologisch bei kurzen Fernaufenthalten durch extrem hohe Langstrecken-Flugemissionen (ca. 16 500 km einfach nach Sydney) aber schwer ins Gewicht und verlangen beim Freiwilligendienst sorgfältige Prüfung, ob echte Fachkräfte vor Ort ergänzt statt verdrängt werden."
+    ],
+    "workedExample": "Ein kurzer dreiwöchiger Fernurlaub nach Ozeanien verursacht pro Woche weit über 1500 kg CO₂e allein durch den Hin- und Rückflug – bleibst du bei einem einmaligen, gut geplanten Work-and-Travel-Jahr 36 Wochen im Land, verteilt sich derselbe Flug auf zwölfmal so viele Wochen und die Wertschöpfung vor Ort steigt deutlich, wenn du regionale Betriebe nutzt.",
+    "takeaway": "Ferntourismus in Ozeanien und Jugendreiseformen wie Work and Travel oder Freiwilligendienst erfordern eine ehrliche Abwägung aus persönlichem Gewinn, lokaler Wertschöpfung (Sickerrate) und Flugemissionen.",
+    "sourceIds": ["lehrplan", "uba-tourismus", "aa-fidschi", "ijfd"],
+    "figures": ["ferntourismus-reiseformen"],
+    "lab": "reise-nachhaltigkeit",
+    "quiz": {
+      "question": "Was beschreibt im Ferntourismus auf Inselstaaten wie Fidschi das Problem einer hohen ‚Sickerrate‘ (Leakage)?",
+      "answer": "Ein Großteil der Reiseausgaben fließt direkt an ausländische Flugkonzerne, Hotelketten und Importlieferanten zurück, statt der lokalen Bevölkerung zu nutzen",
+      "wrong": [
+        "Sämtliches Meerwasser sickert durch die Hotels in unterirdische Vulkane ab",
+        "Touristen dürfen gesetzlich niemals mit lokaler Währung vor Ort bezahlen"
+      ],
+      "explanation": "Nur der Betrag, der für lokale Löhne, regionale Lebensmittel und heimische Betriebe ausgegeben wird, schafft echte wirtschaftliche Entwicklung vor Ort."
+    },
+    "transferCheck": {
+      "question": "Warum schneidet ein dreiwöchiger Fernflug-Urlaub nach Australien pro Reisetag ökologisch deutlich schlechter ab als ein einjähriger Arbeits- oder Freiwilligenaufenthalt bei Nutzung öffentlicher Verkehrsmittel im Zielland?",
+      "answer": "Weil dieselbe sehr hohe Emission des Interkontinentalflugs sich auf nur wenige Tage statt auf fast ein ganzes Jahr verteilt",
+      "wrong": [
+        "Weil Flugzeuge nach drei Wochen Aufenthalt am Rückflug kein Kerosin mehr verbrauchen",
+        "Weil längere Aufenthalte die Entfernung zwischen München und Sydney halbieren"
+      ],
+      "explanation": "Bei Fernreisen dominiert der Hin- und Rückflug die Klimabilanz; je seltener geflogen und je länger vor Ort gelebt wird, desto geringer fällt die Emission je Woche aus."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ferntourismus und Reiseformen nachhaltig bewerten",
+      "instruction": "Ordne die sechs Beispiele jeweils den Nachhaltigkeits-Stärken oder Problembereichen im Ferntourismus bzw. bei Jugendreisen zu.",
+      "categories": ["Ökonomische / soziale Chance vor Ort", "Problembereich (Sickerrate / Ökologie / Voluntarismus)", "Nachhaltige Handlungsoption"],
+      "entries": [
+        { "text": "Direkte Buchung familiär geführter Gästehäuser und Verzehr lokaler Fidschi-Agrarprodukte", "target": 0, "feedback": "Kurze Lieferketten lassen Einnahmen und Arbeitsplätze unmittelbar in den Dörfern." },
+        { "text": "All-inclusive-Resorts importieren europäische Speisen und verbrauchen enorme Süßwassermengen", "target": 1, "feedback": "Hohe Sickerrate und knappe Inselressourcen verstärken Konflikte mit Anwohnern." },
+        { "text": "Mehrere kurze Interkontinental-Trips für wenige Tage pro Jahr erhöhen die Pro-Kopf-Emission extrem", "target": 1, "feedback": "Kurze Fernreisen maximieren die Klimabelastung pro Urlaubswoche." },
+        { "text": "Work and Travel über ein volles Jahr mit Bahn-/Busreisen statt zahlreicher Inlandsflüge", "target": 2, "feedback": "Lange Verweildauer und Bodenverkehr im Zielgebiet dämpfen die Emission je Aufenthaltswoche." },
+        { "text": "Anerkannter Freiwilligendienst (z. B. IJFD) mit Vorbereitung, Partnerschaft auf Augenhöhe und Mindestdauer", "target": 2, "feedback": "Qualifizierte Programme vermeiden fragwürdige Kurzzeit-Projekte (‚Voluntourismus‘)." },
+        { "text": "Unqualifizierte Zwei-Wochen-Freiwilligeneinsätze verdrängen teils bezahlte einheimische Handwerker", "target": 1, "feedback": "Gut gemeinte Hilfsreisen ohne echte Qualifikation können lokale Strukturen schädigen." }
+      ],
+      "conclusion": "Verantwortungsvolles Reisen prüft gleichzeitig Klima-Fußabdruck, faire Beteiligung vor Ort und den Sinn von Aufenthaltsdauer und Zielen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere anhand eines Inselstaates in Ozeanien (z. B. Fidschi) je einen ökonomischen Vorteil und zwei ökologische oder soziale Probleme des Ferntourismus.",
+        "hints": [
+          "Nenne Arbeitsplätze und Devisen als wirtschaftlichen Impuls.",
+          "Gehe auf Wasserverbrauch/Riffbelastung, Sickerrate und Abflugemissionen ein."
+        ],
+        "model": "Für Inselstaaten wie Fidschi bringt der Ferntourismus wichtige Deviseneinnahmen und Arbeitsplätze außerhalb der begrenzten Landwirtschaft. Dem stehen jedoch erstens ökologische Lasten durch knappen Süßwasserverbrauch in Großresorts, Abwässer an Korallenriffen und extrem hohe Flugemissionen der Gäste gegenüber. Zweitens verringert eine hohe Sickerrate den Nutzen, wenn internationale Ketten Gewinne abziehen und Luxusspeisen importiert werden, während Einheimische oft nur einfache Dienstjobs erhalten.",
+        "criteria": [
+          "Ich benenne die wirtschaftliche Bedeutung für Inselstaaten.",
+          "Ich erläutere sowohl ökologische Probleme (Wasser, Riff, Flug) als auch die Sickerrate.",
+          "Ich beziehe mich auf ein konkretes Raumbeispiel Ozeaniens."
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche ‚Work and Travel‘ in Australien/Neuseeland mit einem ‚Freiwilligen Internationalen Jahr‘ (auch innerhalb Europas) unter den drei Säulen der Nachhaltigkeit und gib eine eigene Empfehlung.",
+        "hints": [
+          "Wäge Klimabilanz (Anreise per Flug vs. Bahn), kulturelles Lernen, soziale Wirkung im Projekt und eigene Kosten ab.",
+          "Begründe deine Empfehlung ehrlich und differenziert."
+        ],
+        "model": "Beide Formate ermöglichen intensive Begegnung, Sprachpraxis und Selbstständigkeit. Ökologisch schneidet ein Freiwilliges Internationales Jahr innerhalb Europas mit Bahnanreise deutlich besser ab als ein Hin- und Rückflug nach Australien. Wenn sich jemand dennoch bewusst für Work and Travel in Ozeanien entscheidet, sollte der Aufenthalt möglichst lange (z. B. ein ganzes Jahr statt weniger Wochen) dauern, vor Ort ohne ständige Inlandsflüge auskommen und in Betrieben arbeiten, die faire Standards bieten. Bei Freiwilligendiensten sollte man zudem streng auf anerkannte Träger wie den IJFD achten, damit lokale Arbeitsplätze nicht verdrängt werden.",
+        "criteria": [
+          "Ich vergleiche beide Reiseformen anhand ökologischer, sozialer und ökonomischer Aspekte.",
+          "Ich berücksichtige Unterschiede bei Anreise (Flug vs. Bahn) und Programmwahl.",
+          "Ich formuliere eine abgewogene, persönliche Empfehlung."
+        ]
+      }
+    }
+  }
+]
