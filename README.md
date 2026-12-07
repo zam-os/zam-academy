@@ -45,6 +45,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | French 8 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-8/`](franzoesisch-gymnasium-8/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-8` |
 | French 9 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-9/`](franzoesisch-gymnasium-9/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-9` |
 | French 10 Gymnasium (Bavaria, 1st and 2nd foreign language) | [`franzoesisch-gymnasium-10/`](franzoesisch-gymnasium-10/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-10` |
+| French 11 Gymnasium (Bavaria, 1st and 2nd foreign language) | [`franzoesisch-gymnasium-11/`](franzoesisch-gymnasium-11/) | Built by Pages on merge | `zam-academy:franzoesisch-gymnasium-11` |
 | French 6 Gymnasium (Bavaria, 1. FS) | [`franzoesisch-gymnasium-6/`](franzoesisch-gymnasium-6/) | https://academy.zam-os.org/franzoesisch-gymnasium-6/ | `zam-academy:franzoesisch-gymnasium-6` |
 | French 5 Gymnasium (Bavaria, first foreign language) | [`franzoesisch-gymnasium-5/`](franzoesisch-gymnasium-5/) | https://academy.zam-os.org/franzoesisch-gymnasium-5/ | `zam-academy:franzoesisch-gymnasium-5` |
 | French 9 Gymnasium (Bavaria, second foreign language) | [`franzoesisch-2fs-gymnasium-9/`](franzoesisch-2fs-gymnasium-9/) | https://academy.zam-os.org/franzoesisch-2fs-gymnasium-9/ | `zam-academy:franzoesisch-2fs-gymnasium-9` |
@@ -362,6 +363,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 8 Gymnasium (first foreign language): cd franzoesisch-gymnasium-8 (dev server on :5308)
 # French 9 Gymnasium (first foreign language): cd franzoesisch-gymnasium-9 (dev server on :5335)
 # French 10 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-10 (dev server on :5339)
+# French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5365)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
@@ -599,6 +601,19 @@ plan entries and `0` misses. The
 all eight relevant legacy items as A 1, B 1 and C 6. It publishes exactly two
 `replaces` for the Subjonctif histories and keeps the six C cards active. See
 [curriculum and legacy record](docs/franzoesisch-gymnasium-10-coverage.md).
+
+The [Französisch 11 Gymnasium package](franzoesisch-gymnasium-11/) serves the
+common Grade 11 plan for the 1st and 2nd foreign language with 56 lessons and
+112 linked ZAM cards. It covers advanced communication and mediation,
+applications, the gérondif and relative/pronominal grammar, text and media
+analysis, Belgium and Brussels, environment, Europe, digital participation,
+youth novel, comics, and the mandatory cultural-identity sequence through
+film, music and visual art. Its [coverage matrix](franzoesisch-gymnasium-11/coverage.json)
+checks all 53 verbatim LehrplanPLUS entries (`42` expectations and `11` topic
+contents, `0` misses). The [approved legacy inventory](franzoesisch-gymnasium-11/replaces-de-by.json)
+maps all eight F11/F10 legacy items as A 1 and C 7, publishes exactly one
+`replaces` for the Grade 10 gérondif history and no `retired_items`. See
+[curriculum and legacy record](docs/franzoesisch-gymnasium-11-coverage.md).
 
 The [Politik und Gesellschaft 11 Gymnasium package](politik-gymnasium-11/) covers all five mandatory Lernbereiche (`LB 1`–`LB 5`) of both official Bavarian LehrplanPLUS Gymnasium curricula—the two-hour track for HG, SG, NTG, MuG and WWG (`zweistuendig`, ca. 54 hours) and the three-hour track for SWG (`dreistuendig`, ca. 81 hours)—across 42 lessons (26 shared core lessons plus 16 SWG extensions with an Ausbildungsrichtung switch and track-conditional progress counter in `politik_gy11_academy_progress_v1`): age structure and demographic projections, evaluating demographic charts cleanly, demographic drivers and constitutional limits (`Art. 2 Abs. 1, Art. 6 GG`), pay-as-you-go pension solidarity and regional disparities (`Art. 72 Abs. 2 GG`), *Daseinsvorsorge* and solidarity, family policy (`BEEG`), Inglehart's and Klages's value-change theories and individualisation, media change and generational cohorts, mass media as "Fourth Estate" and the *Deutscher Presserat*, political staging and infotainment, social bots and `Wahl-O-Mat`, conspiracy narratives, online platform regulation (`Art. 5 Abs. 2 GG`, EU `DSA`), press freedom across political systems, digital accessibility and inclusion, wholesale media scepticism vs. factual criticism, the rule of law (`Art. 19 Abs. 4 GG`), pre-crime and AI challenges, extremism/fundamentalism/terrorism, militant democracy (`Art. 9 Abs. 2, Art. 18, Art. 21 Abs. 2–4 GG`), anti-discrimination (`Art. 3 GG`, `AGG`) and civil courage, populism's anti-pluralism, freedom-securing law, bans vs. incentives (`CO₂` pricing + *Klimageld*), depolarisation and compromises, argument training against slogans, municipal self-government in Bavaria (`Art. 28 Abs. 2 GG`, `Art. 11 BV`), Bavarian *Bürger-* and *Volksentscheide* (`Art. 18a BayGO`, `Art. 74 BV`, `Art. 63/65/79 BayLWG`), federal plebiscite rules (`Art. 29, 146 GG`) and safeguards, federalism vs. centralism (`Art. 20, 79 Abs. 3 GG`), youth participation and municipal practice, dimensions of globalisation, governance levels and free-rider dilemmas, the United Nations organs, Security Council voting rules (`Art. 27 Abs. 3 UN-Charta`) and Chapter VI/VII mandates, renationalisation vs. *Glokalisierung* and layered identity, pro/contra globalisation debates, the 17 UN SDGs and UN relief agencies, Security Council reform barriers (`Art. 108 UN-Charta`), Global Governance and international regimes (Montreal Protocol vs. Paris Agreement). It provides 42 interactive SVG ExplorerFigures plus overview SVGs, 15 live SVG labs (3 per Lernbereich), 7 Kriterienkataloge, 84 two-level writing tasks, and 84 linked ZAM cards (26 trackless atoms plus 16 `SWG`-tracked atoms). Its [coverage matrix](politik-gymnasium-11/coverage.json) checks all 75 verbatim LehrplanPLUS rows (`30 basis` + `45 swg`; `64 implemented`, `11 supported`, `0 not found`); [`replaces-de-by.json`](politik-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records zero existing Gymnasium PuG `de-by` cells (`zam-os/zam` commit `d1fcaaa1a391c7945f55c7808a6e68bd382706df`). Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/politik-gymnasium-11-coverage.md).
 
