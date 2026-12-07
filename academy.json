@@ -228,6 +228,13 @@
       "school": "fos",
       "note": "Das Fach Informatik wird an der Fachoberschule erst in den Jahrgangsstufen 12 und 13 angeboten. In Jahrgangsstufe 11 steht stattdessen das Fach Künstliche Intelligenz, Informatik und Technologie (KIT) im Lehrplan.",
       "source": "https://www.lehrplanplus.bayern.de/fachprofil/fos/informatik"
+    },
+    {
+      "fach": "pug",
+      "grade": 11,
+      "school": "fos",
+      "note": "In der Stundentafel der bayerischen Fachoberschule (FOBOSO, Anlage 1) wird in Jahrgangsstufe 11 Geschichte unterrichtet; Politik und Gesellschaft folgt erst in Jahrgangsstufe 12 und in Jahrgangsstufe 13 als Kombinationsfach Geschichte/Politik und Gesellschaft.",
+      "source": "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1"
     }
   ],
   "pakete": [
@@ -2530,7 +2537,7 @@
     {
       "id": "politik-realschule-10",
       "app": "politik-realschule-10",
-      "version": "0.0",
+      "version": "0.1",
       "title": "Politik und Gesellschaft 10",
       "fach": "pug",
       "grade": 10,
