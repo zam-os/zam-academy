@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Proposal for Thomas, not approved. The cell ships without replaces and retired_items until Thomas approves the mapping explicitly.",
-  "note": "Proposal: 4 A, 0 B, 8 C. Grade 11 J01 (real GDP) and J03 (ECB objective) and the neighbouring-grade items Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) would move their histories to one successor each. The eight C items stay active. Open questions are listed in docs/wirtschaft-recht-gymnasium-11-coverage.md.",
+  "status": "approved",
+  "approved": "2026-12-07",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #306, 2026-12-07: „Zuordnung freigeben“ — his answer to the question whether he approves the proposed card mapping (4 A, 8 C) as proposed. It settles the open questions as proposed: Grade 12 J03 and Grade 13 J03 move into this cell, and the eight C items stay active.",
+  "note": "Approved: 4 A, 0 B, 8 C. Grade 11 J01 (real GDP) and J03 (ECB objective) and the neighbouring-grade items Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) move their histories to one successor each (replaces). The eight C items stay active; nothing is retired.",
   "source_repository": "zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "sources": [
@@ -36,7 +36,7 @@
       "de_by_question": "Warum ist das reale Bruttoinlandsprodukt (reales BIP) für den volkswirtschaftlichen Zeitvergleich besser geeignet als das nominale BIP?",
       "category": "A",
       "academy_slug": "wrg11-bruttoinlandsprodukt-real",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same atomic retrieval: the real GDP is adjusted for price increases and shows the change in quantities. WR 11 LB 1 (both plans) teaches the concept of GDP with nominal and real GDP in lesson bruttoinlandsprodukt."
     },
     {
@@ -54,7 +54,7 @@
       "de_by_question": "Was ist das primäre, im Vertrag von Maastricht völkerrechtlich festgeschriebene Ziel der Europäischen Zentralbank (EZB)?",
       "category": "A",
       "academy_slug": "wrg11-waehrungsunion-ezb",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "reason": "Same atomic retrieval: the primary objective of the ECB is price stability in the euro area, a medium-term inflation rate of 2 %. WR 11 LB 3 (both plans) teaches it with the monetary union; the ECB's monetary policy itself follows in WR 13."
     },
     {
@@ -90,8 +90,8 @@
       "de_by_question": "Welche beiden ökonomischen Eigenschaften kennzeichnen ein 'Reines Öffentliches Gut' (z. B. Deichbau, Landesverteidigung, Straßenbeleuchtung)?",
       "category": "A",
       "academy_slug": "wrg11-oeffentliche-gueter-merkmale",
-      "action": "propose-replace-after-approval",
-      "reason": "Same atomic retrieval: non-rivalry and non-excludability. The LehrplanPLUS teaches public goods as a limit of market coordination in WR 11 LB 1 (both plans), lesson oeffentliche-gueter. Neighbouring-grade cell: Thomas decides whether the item moves here."
+      "action": "replace",
+      "reason": "Same atomic retrieval: non-rivalry and non-excludability. The LehrplanPLUS teaches public goods as a limit of market coordination in WR 11 LB 1 (both plans), lesson oeffentliche-gueter. Neighbouring-grade cell; Thomas approved the move on 2026-12-07."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",
@@ -126,8 +126,8 @@
       "de_by_question": "Was besagt das Theorem der komparativen Kostenvorteile von David Ricardo (1817) über den internationalen Handel?",
       "category": "A",
       "academy_slug": "wrg11-kostenvorteile-komparativ",
-      "action": "propose-replace-after-approval",
-      "reason": "Same atomic retrieval: trade pays for both countries if each specialises in the good with lower opportunity costs. The LehrplanPLUS teaches absolute and comparative cost advantages in WR 11 LB 3 (both plans), lesson kostenvorteile. Neighbouring-grade cell: Thomas decides whether the item moves here."
+      "action": "replace",
+      "reason": "Same atomic retrieval: trade pays for both countries if each specialises in the good with lower opportunity costs. The LehrplanPLUS teaches absolute and comparative cost advantages in WR 11 LB 3 (both plans), lesson kostenvorteile. Neighbouring-grade cell; Thomas approved the move on 2026-12-07."
     },
     {
       "de_by_cell": "de-by:gymnasium-13-wirtschaft-recht-wirtschaftspolitik-stabilitaetsgesetz-aussenhandel",

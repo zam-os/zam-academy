@@ -518,6 +518,9 @@
         {
           "id": "01M97K90NTQ97SSKXJCGY919CX",
           "slug": "wrg11-oeffentliche-gueter-merkmale",
+          "replaces": [
+            "01K8GCJ0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1495,6 +1498,9 @@
         {
           "id": "01M97K90NT7ZW3F35HAE4JRV36",
           "slug": "wrg11-bruttoinlandsprodukt-real",
+          "replaces": [
+            "01K8GBM0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -2854,6 +2860,9 @@
         {
           "id": "01M97K90NTQRT9H5HPFR2QHK23",
           "slug": "wrg11-kostenvorteile-komparativ",
+          "replaces": [
+            "01K8GDH0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,
@@ -3519,6 +3528,9 @@
         {
           "id": "01M97K90NTKQMY7CQ27JPMEPDX",
           "slug": "wrg11-waehrungsunion-ezb",
+          "replaces": [
+            "01K8GBM0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

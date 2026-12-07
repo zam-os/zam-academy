@@ -223,12 +223,13 @@ it("pins the cell's ULIDs, prerequisite links, curricula and lesson deep links",
   }
 });
 
-it("keeps the legacy mapping a proposal: every old item once, successors exist, nothing replaced or retired", async () => {
-  expect(mapping.status).toBe("proposal-only");
-  expect(mapping.approved).toBeNull();
+it("applies the approved mapping: four histories move, eight cards stay active, nothing is retired", async () => {
+  expect(mapping.status).toBe("approved");
+  expect(mapping.approved).toBe("2026-12-07");
+  expect(mapping.source).toContain(mapping.approved);
+  expect(mapping.source).toContain("Zuordnung freigeben");
   expect("retired_items" in cell).toBe(false);
   const items = cell.atoms.flatMap((atom) => atom.practice_items) as Array<{ slug: string; replaces?: string[] }>;
-  expect(items.some((item) => "replaces" in item)).toBe(false);
   const fixtures = new Map([
     ["de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik", legacyEleven],
     ["de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen", legacyTwelve],
@@ -259,12 +260,24 @@ it("keeps the legacy mapping a proposal: every old item once, successors exist, 
     expect(row.reason.length).toBeGreaterThan(40);
     if (row.category === "C") {
       expect(row.academy_slug).toBeNull();
-      expect(["keep-active", "propose-retire-after-approval"]).toContain(row.action);
+      expect(row.action).toBe("keep-active");
     } else {
-      expect(row.action).toBe("propose-replace-after-approval");
+      expect(row.action).toBe("replace");
       expect(slugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);
     }
   }
+  const byPair = (a: [unknown, unknown], b: [unknown, unknown]) => String(a[0]).localeCompare(String(b[0]));
+  expect(
+    items
+      .filter((item) => item.replaces)
+      .map((item) => [item.slug, item.replaces] as [unknown, unknown])
+      .sort(byPair),
+  ).toEqual(
+    mapping.rows
+      .filter((row) => row.action === "replace")
+      .map((row) => [row.academy_slug, [row.de_by_id]] as [unknown, unknown])
+      .sort(byPair),
+  );
   expect(mapping.rows.filter((row) => row.category === "A").map((row) => row.academy_slug)).toEqual([
     "wrg11-bruttoinlandsprodukt-real",
     "wrg11-waehrungsunion-ezb",

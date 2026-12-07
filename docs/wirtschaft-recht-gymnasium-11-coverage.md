@@ -65,10 +65,11 @@ Academy cells were bundled. Three Gymnasium cells remain: Grade 11 (national acc
 (market forms, monopoly, market failure) and Grade 13 (economic policy, foreign trade). Their snapshots and SHA-256
 are in `tests/fixtures/`.
 
-[`replaces-de-by.json`](../wirtschaft-recht-gymnasium-11/replaces-de-by.json) is **proposal-only**
-(`approved: null`). The cell declares neither `replaces` nor `retired_items`.
+[`replaces-de-by.json`](../wirtschaft-recht-gymnasium-11/replaces-de-by.json) was approved by Thomas on 2026-12-07
+(Claude Code chat for PR 306: „Zuordnung freigeben“). Four successors declare `replaces`; the cell declares no
+`retired_items`.
 
-| Item | Category | Proposal |
+| Item | Category | Decision |
 | --- | --- | --- |
 | Grade 11 J01: real versus nominal GDP | A | history moves to `wrg11-bruttoinlandsprodukt-real` |
 | Grade 11 J02: national accounts synthesis | C | stays active |
@@ -81,16 +82,15 @@ are in `tests/fixtures/`.
 | Grade 13 J03: comparative cost advantages | A | history moves to `wrg11-kostenvorteile-komparativ` |
 | Grade 13 J04: foreign trade synthesis with WTO principles | C | stays active |
 
-Questions for Thomas:
+The approval settles the questions put in the PR as proposed: the neighbouring-grade items Grade 12 J03 (public
+goods) and Grade 13 J03 (comparative advantage) move into this cell, because the LehrplanPLUS teaches both in Grade 11
+for all Ausbildungsrichtungen, and the eight C items stay active. Later WR 12 and WR 13 packages must not map these two
+items again.
 
-1. Do you approve the mapping (4 A, 0 B, 8 C)?
-2. Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) belong to neighbouring-grade cells, but the
-   LehrplanPLUS teaches both topics in Grade 11 for all Ausbildungsrichtungen. Should their histories move here, or
-   stay for later WR 12 and WR 13 packages?
-3. ZAM retires a school cell once an Academy cell covers its school type, grade and subject. Bundling this cell
-   would retire the whole Grade 11 cell, including J02 and J04, whose topics the LehrplanPLUS teaches in WR 12 and
-   WR 13. Should they be retired then, or kept active until those packages exist?
+`wirtschaft-recht-gymnasium-11/scripts/validate-migration.mjs` (a `cellChecks` entry in `scripts/package-ci.json`)
+installs the legacy cells, records reviews and then installs this cell. It checks that the four histories move
+unchanged, the four old ids leave active reviews, the eight C items stay active, repeated installs change nothing, and
+a learner holding cards on both an old id and its successor makes the install refuse and roll back.
 
-Until the approval, the cell ships without `replaces`; a learner who meanwhile holds cards on both an old id and its
-successor would make zam-core refuse the later install, so the approved version should follow before ZAM bundles
-the cell.
+When ZAM bundles this cell, its rule of retiring a school cell that an Academy cell covers (school type, grade and
+subject) would also retire Grade 11 J02 and J04, whose topics follow in WR 12 and WR 13; that is decided in ZAM.
