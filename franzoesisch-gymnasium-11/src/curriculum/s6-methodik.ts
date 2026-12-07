@@ -204,7 +204,7 @@ const specs: LessonSpec[] = [
       transfer:
         "Erstelle eine sprachvergleichende Korrekturkarte für gérondif, Stilebene und zwei falsche Freunde; teste jede Warnregel an zwei Sätzen.",
       guidedModel:
-        "Positiver Transfer: by doing → en faisant für eine Art und Weise. Warnung: to enjoy doing → aimer faire, kein gérondif. Faux ami: demander bedeutet fragen; demand im Deutschen muss demandieren/fordern je nach Kontext anders geprüft werden.",
+        "Positiver Transfer: by doing → en faisant für eine Art und Weise. Warnung: to enjoy doing → aimer faire, kein gérondif. Faux ami: demander bedeutet fragen oder bitten; das ähnlich klingende deutsche demandieren bedeutet dagegen nachdrücklich fordern.",
       transferModel:
         "Ich leite keine pauschale Gleichheit ab. « en sachant » kann eine Bedingung ausdrücken; nach aimer steht der Infinitiv. Jedes Beispiel erhält einen deutschen oder englischen Vergleich und einen Satz, in dem die französische Funktion von der fremdsprachlichen abweicht.",
     },

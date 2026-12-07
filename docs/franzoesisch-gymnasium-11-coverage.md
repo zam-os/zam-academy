@@ -82,20 +82,29 @@ Curriculumsskript geprüft.
 - `node scripts/check-curriculum.mjs`: 53 verbatime Zeilen, 42 Kompetenzen,
   elf Inhalte, 0 Treffer fehlen; F10/F11- und beide Legacy-Hashes passen.
 - `npx tsc --noEmit && npm test`: TypeScript sauber, 6 Vitest-Dateien mit
-  257 Tests grün.
+  258 Tests grün.
 - `npm run package:zip`: 251,06 kB großes Single-File-HTML; ZIP enthält bytegenau
   dasselbe HTML, Windows-, macOS- und Linux-Starter sowie Shell-Syntaxcheck.
 - `node scripts/verify-browser.mjs`: reales Headless-Chrome, 280 Zustände in
   Desktop/375 px, beide Niveaus und Light/Dark; Lernpfad, Quellen, Reset,
   keine externen Laufzeitanfragen, keine `NaN`/`undefined` und kein
   horizontaler Overflow. Die ausgewählten Lernpfad-, Grammatik-, Belgien-,
-  Kunst- und Quellen-Screenshots wurden visuell geprüft.
+  Kunst- und Quellen-Screenshots wurden visuell geprüft. Nach den Reviews
+  wurden darin sowohl Ablauf-Werkstätten als auch Begriffszuordnungen und die
+  jeweils auf den Fall bezogenen Fragen sichtbar geprüft.
 - `node --test scripts/*.test.mjs`: 85 Root-Tests grün; Registry, Karten- und
   Lektionenzahlen, Pages/CI, Versions- und Mapping-Gates sind gedeckt.
 - Gegen das CI-gepinnte `zam-core@0.54.0` besteht
   `scripts/validate-cells.mjs` alle 112 Karten und Distraktorprüfungen;
   `franzoesisch-gymnasium-11/scripts/validate-cell.mjs` prüft 112 frische
   Karten und unveränderte Karten/Recall-Daten bei wiederholter Installation.
+
+Die nach den Reviews ergänzten Tests sichern 37 Ablauf-Werkstätten und 19
+Begriffszuordnungen, 56 unterschiedliche Transferkarten sowie das Fehlen der
+früheren Wiederholungs- und Polsterungssätze. Die aufgedeckten Fachdarstellungen
+zu Pronomenfolge, gérondif, `après` plus infinitif passé, Verbmorphologie,
+falschen Freunden und belgischen Regionen/Gemeinschaften wurden in Lektion und
+Zelltext korrigiert.
 
 ## Offene Prüfung
 

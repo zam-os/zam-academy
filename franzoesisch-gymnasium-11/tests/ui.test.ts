@@ -25,21 +25,29 @@ function open(id: string) {
   window.dispatchEvent(new HashChangeEvent("hashchange"));
 }
 
-function solveTimeline(lesson: Lesson) {
-  if (lesson.workshop.kind !== "timeline") throw new Error("F11 workshops are timelines.");
-  const desired = [...lesson.workshop.entries]
-    .sort((a, b) => a.target - b.target)
-    .map((entry) => entry.text);
-  for (let index = 0; index < desired.length; index++) {
-    let rows = all(".order-row > span:first-child").map((span) => span.textContent);
-    let current = rows.indexOf(desired[index]);
-    while (current > index) {
-      click($(`[data-move="${current}:-1"]`));
-      rows = all(".order-row > span:first-child").map((span) => span.textContent);
-      current = rows.indexOf(desired[index]);
+function solveWorkshop(lesson: Lesson) {
+  if (lesson.workshop.kind === "classify") {
+    lesson.workshop.entries.forEach((entry, index) => {
+      $<HTMLSelectElement>(`[name="case-${index}"]`).value = String(entry.target);
+    });
+    submit($("#workshop"));
+  } else if (lesson.workshop.kind === "timeline") {
+    const desired = [...lesson.workshop.entries]
+      .sort((a, b) => a.target - b.target)
+      .map((entry) => entry.text);
+    for (let index = 0; index < desired.length; index++) {
+      let rows = all(".order-row > span:first-child").map((span) => span.textContent);
+      let current = rows.indexOf(desired[index]);
+      while (current > index) {
+        click($(`[data-move="${current}:-1"]`));
+        rows = all(".order-row > span:first-child").map((span) => span.textContent);
+        current = rows.indexOf(desired[index]);
+      }
     }
+    click($("#check-order"));
+  } else {
+    throw new Error(`${lesson.id}: unsupported F11 workshop ${lesson.workshop.kind}`);
   }
-  click($("#check-order"));
 }
 
 function complete(lesson: Lesson) {
@@ -51,7 +59,7 @@ function complete(lesson: Lesson) {
   submit($("#quiz"));
   expect($("#quiz-feedback").textContent).toContain("Richtig");
 
-  solveTimeline(lesson);
+  solveWorkshop(lesson);
   expect($("#workshop-feedback").textContent).toContain("Alles richtig");
 
   lesson.casework.steps.forEach((_, index) => {
@@ -112,7 +120,8 @@ describe("the F11 app is operable through its page", () => {
   });
 
   it("does not reveal or count wrong quick and timeline answers", () => {
-    const lesson = LESSONS[1];
+    const lesson = LESSONS.find((entry) => entry.workshop.kind === "timeline");
+    if (!lesson) throw new Error("a timeline lesson is required");
     open(lesson.id);
     click($("#check-order"));
     expect($("#workshop-feedback").textContent).toContain("noch nicht an der richtigen Stelle");

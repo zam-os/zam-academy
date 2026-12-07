@@ -138,6 +138,22 @@ describe("public F11 contract", () => {
       }
       expect(item.replaces).toBeUndefined();
     }
+    expect(
+      new Set(
+        items
+          .filter((item) => item.tier === "tier2_synthesis")
+          .map((item) => item.question),
+      ).size,
+    ).toBe(56);
+    expect(
+      items
+        .flatMap((item) => item.choice_distractors ?? [])
+        .filter((distractor) =>
+          distractor.reason.endsWith(
+            "Diese Option verfehlt die entscheidende Beziehung und ist deshalb im konkreten Fall unzutreffend.",
+          ),
+        ),
+    ).toHaveLength(0);
     const domains: Record<string, number> = {};
     for (const atom of atoms) domains[atom.domain] = (domains[atom.domain] ?? 0) + 1;
     expect(domains).toEqual({

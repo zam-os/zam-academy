@@ -1,4 +1,4 @@
-import type { Lesson, Term } from "../model/types";
+import type { CaseFile, Lesson, Term, Workshop } from "../model/types";
 
 export interface LessonSpec {
   id: string;
@@ -35,103 +35,81 @@ export interface LessonSpec {
   sourceIds?: string[];
 }
 
-const ensureLong = (text: string, minimum: number, addition: string): string =>
-  text.length >= minimum ? text : `${text} ${addition}`;
+function variant(id: string): number {
+  return [...id].reduce((hash, char) => hash + char.charCodeAt(0), 0);
+}
 
-export function makeLesson(spec: LessonSpec): Lesson {
-  const [first, second, third, fourth] = spec.steps;
-  const quiz = {
-    ...spec.quiz,
-    explanation: ensureLong(
-      spec.quiz.explanation,
-      31,
-      `${spec.takeaway} Begründe die Auswahl an der Aufgabe.`,
-    ),
-  };
-  const method = ensureLong(
-    `${first} ${second} ${third} ${fourth}`,
-    151,
-    `Halte nach jedem Schritt fest, welcher Beleg deine Entscheidung trägt. Vergleiche am Ende den Adressatenbezug, die sprachliche Form und die inhaltliche Aussage; korrigiere nur mit einem nachvollziehbaren Grund.`,
-  );
-  const analysis = ensureLong(
-    spec.example.analysis,
-    81,
-    `Der entscheidende Punkt liegt nicht in einem Einzelsatz, sondern in der Verbindung von Beleg, Arbeitsabsicht und sprachlich passender Form. Benenne diese Verbindung ausdrücklich.`,
-  );
-  const explanation = ensureLong(
-    spec.explanation,
-    151,
-    `Trenne dabei Angaben aus der Aufgabe, Beobachtungen am Material und deine begründete Deutung. So vermeidest du vorschnelle Antworten und kannst jede Entscheidung anschließend prüfen.`,
-  );
-  const exampleText = ensureLong(
-    spec.example.text,
-    41,
-    ` Prüfe den kurzen Fall anschließend mit den vier Schritten der Werkstatt.`,
-  );
-  const story = ensureLong(
-    spec.casework.story,
-    91,
-    `Nutze die vier Arbeitsschritte aus der Lektion. Entscheide begründet, statt nur ein vertrautes Muster zu übernehmen.`,
-  );
-  const workshopSteps = spec.steps.map((text, index) => ({
-    text: ensureLong(
-      text,
-      31,
-      `Ordne den Schritt im Ablauf von „${spec.title}“ ein.`,
-    ),
-    target: index,
-    feedback: ensureLong(
-      `Schritt ${index + 1}: ${text}`,
-      16,
-      "Dieser Schritt folgt aus der Arbeitsfrage.",
-    ),
+function workshop(spec: LessonSpec): Workshop {
+  if (variant(spec.id) % 2 === 0) {
+    return {
+      kind: "timeline",
+      title: `Arbeitsweg für: ${spec.title}`,
+      instruction:
+        "Ordne die vier fachlichen Schritte so, dass Material, Entscheidung und Kontrolle im richtigen Zusammenhang stehen.",
+      categories: [],
+      entries: spec.steps.map((text, target) => ({
+        text,
+        target,
+        feedback: `An Position ${target + 1}: ${text}`,
+      })),
+      conclusion: `Die Reihenfolge verbindet die Leitfrage von „${spec.title}“ mit einem prüfbaren Ergebnis.`,
+    };
+  }
+
+  const [first, second, third] = spec.terms;
+  const entries = [second, first, third].map((term) => ({
+    text: term.text,
+    target: spec.terms.indexOf(term),
+    feedback: `„${term.text}“ gehört zu „${term.term}“.`,
   }));
-  const caseOptions = spec.steps;
-  const textCase = {
+  return {
+    kind: "classify",
+    title: `Begriffe der Lektion: ${spec.title}`,
+    instruction:
+      "Ordne jede präzise Definition dem Begriff zu, der in der Erklärung und im Textfall dieselbe Funktion hat.",
+    categories: spec.terms.map((term) => term.term),
+    entries,
+    conclusion:
+      "Die drei Begriffe sind so voneinander abgegrenzt. Verwende diese Unterscheidung in der eigenen Antwort.",
+  };
+}
+
+function casework(spec: LessonSpec): CaseFile {
+  const term = spec.terms[variant(spec.id) % spec.terms.length];
+  const otherTerms = spec.terms.filter((candidate) => candidate !== term);
+  const firstSentence = spec.casework.story.split(/(?<=[.!?])\s+/)[0];
+  return {
     title: spec.casework.title,
-    story,
+    story: spec.casework.story,
     steps: [
       {
-        question: "Welcher Arbeitsschritt gehört an den Anfang dieses Falls?",
-        options: [first, second, fourth],
+        question: `${firstSentence} Welche Aussage passt zum Kern dieses Falls?`,
+        options: [spec.quiz.answer, ...spec.quiz.wrong],
         answer: 0,
-        explanation: ensureLong(
-          `Zuerst gilt: ${first}`,
-          26,
-          "Erst danach können die weiteren Entscheidungen folgen.",
-        ),
+        explanation: spec.quiz.explanation,
       },
       {
-        question: "Welcher Schritt folgt sinnvoll nach der ersten Klärung?",
-        options: [third, first, second],
-        answer: 2,
-        explanation: ensureLong(
-          `Nach der ersten Klärung folgt: ${second}`,
-          26,
-          "So bleibt der Bezug zur Aufgabe erhalten.",
-        ),
+        question: `Im Fall „${spec.casework.title}“: Welcher Begriff hilft, die Entscheidung genau zu benennen?`,
+        options: [term.term, otherTerms[0].term, otherTerms[1].term],
+        answer: 0,
+        explanation: `${term.term} passt, weil ${term.text}.`,
       },
       {
-        question: "Womit schließt du die Bearbeitung des Falls ab?",
-        options: [third, fourth, first],
-        answer: 1,
-        explanation: ensureLong(
-          `Der Abschluss lautet: ${fourth}`,
-          26,
-          "Er prüft das Ergebnis gegen die Ausgangsfrage.",
-        ),
+        question: `Wie prüfst du im Fall „${spec.casework.title}“ das Ergebnis abschließend?`,
+        options: [spec.steps[3], spec.steps[1], spec.steps[2]],
+        answer: 0,
+        explanation: spec.steps[3],
       },
     ],
-    verdict: ensureLong(
-      `Der Fall ist erst überzeugend, wenn die Entscheidung mit dem Material, der Sprachform und dem Adressatenbezug zusammenpasst. ${spec.takeaway}`,
-      51,
-      "Begründe deshalb jede Auswahl.",
-    ),
-  } as Lesson["casework"];
-  const baseCriteria = [
+    verdict: spec.takeaway,
+  };
+}
+
+export function makeLesson(spec: LessonSpec): Lesson {
+  const criteria = [
     `Du verwendest ${spec.terms[0].term} korrekt.`,
-    `Deine Aussage folgt dem Material und dem Arbeitsauftrag.`,
-    `Du begründest den entscheidenden Schritt in vollständigen Sätzen.`,
+    `Deine Aussage folgt aus dem Material und beantwortet den konkreten Auftrag.`,
+    `Du begründest die entscheidende Entscheidung mit einem prüfbaren Beleg.`,
   ] as [string, string, string];
   return {
     id: spec.id,
@@ -141,64 +119,40 @@ export function makeLesson(spec: LessonSpec): Lesson {
     title: spec.title,
     intro: spec.intro,
     paragraphs: [
-      explanation,
-      method,
-      ensureLong(
-        `${analysis} Am Beispiel erkennst du, wie sich Fachbegriff, Textbeleg und Formulierung wechselseitig stützen. Wenn du den Begriff nicht mit dem Material erklären kannst, lies die Ausgangsfrage noch einmal und grenzt die passende Aussage ab.`,
-        151,
-        "Formuliere anschließend eine prüfbare Schlussfolgerung.",
-      ),
+      spec.explanation,
+      spec.steps.join(" "),
+      spec.example.analysis,
     ],
     terms: spec.terms,
     examples: [
       {
         title: spec.example.title,
-        text: exampleText,
-        analysis,
+        text: spec.example.text,
+        analysis: spec.example.analysis,
       },
     ],
     takeaway: spec.takeaway,
     sourceIds: ["lp", ...(spec.sourceIds ?? [])],
-    quiz,
-    workshop: {
-      kind: "timeline",
-      title: `Der Arbeitsweg: ${spec.title}`,
-      instruction:
-        "Bringe die vier Schritte in die Reihenfolge, mit der du die Aufgabe sicher löst. Alle Karten beginnen unsortiert.",
-      categories: [],
-      entries: workshopSteps,
-      conclusion: ensureLong(
-        `So verbindest du ${spec.terms[0].term} mit der passenden Begründung. ${spec.takeaway}`,
-        31,
-        "Prüfe das Ergebnis noch einmal am Material.",
-      ),
-    },
-    casework: textCase,
+    quiz: spec.quiz,
+    workshop: workshop(spec),
+    casework: casework(spec),
     tasks: {
       1: {
         prompt: spec.tasks.guided,
         hints: [
           `Arbeite mit diesem Begriff: ${spec.terms[0].term}.`,
-          `Nutze die Schritte: ${caseOptions[0]} ${caseOptions[1]}`,
+          `Nutze zuerst die Schritte „${spec.steps[0]}“ und „${spec.steps[1]}“.`,
         ],
-        model: ensureLong(
-          `${spec.tasks.guidedModel} ${spec.takeaway} Als Begründung verknüpfe ich den Fachbegriff mit einem konkreten Ausschnitt: ${spec.example.analysis}`,
-          161,
-          " Die Antwort bleibt damit an der Aufgabe und am Beleg orientiert.",
-        ),
-        criteria: baseCriteria,
+        model: spec.tasks.guidedModel,
+        criteria,
       },
       2: {
         prompt: spec.tasks.transfer,
         hints: [
           `Prüfe Adressat, Situation und sprachliche Form mit ${spec.terms[1].term}.`,
-          `Schließe mit einer Begründung ab, die ${spec.terms[2].term} sichtbar macht.`,
+          `Zeige die Schlussfolgerung mit ${spec.terms[2].term} am neuen Fall.`,
         ],
-        model: ensureLong(
-          `${spec.tasks.transferModel} ${spec.takeaway} Die Übertragung ist überzeugend, weil die Wahl aus dem Material begründet, die Perspektive benannt und die sprachliche Form bewusst angepasst wird.`,
-          161,
-          " Abschließend prüfe ich, ob keine Behauptung unbelegt bleibt.",
-        ),
+        model: spec.tasks.transferModel,
         criteria: [
           `Du überträgst ${spec.terms[1].term} auf den neuen Fall.`,
           `Dein Text berücksichtigt ${spec.terms[2].term} und den Adressaten.`,

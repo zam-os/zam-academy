@@ -10,12 +10,12 @@ const specs: LessonSpec[] = [
     title: "Satzverkürzung mit « sans », « après » und « avant de »",
     intro: "Infinitivkonstruktionen machen Zeit und zugleich fehlende Handlung kompakt sichtbar.",
     explanation:
-      "« Avant de » nennt eine Handlung, die vor dem finiten Verb geschieht; « après » leitet mit dem Infinitiv, häufig dem infinitif passé, eine abgeschlossene vorherige Handlung ein. « Sans » verbindet das finite Verb mit einer gleichzeitigen, fehlenden oder verhinderten Handlung. Verwende die Konstruktionen bevorzugt, wenn das Subjekt gleich ist, und schlage Ellipsen nicht in persönliche Nebensätze um, wenn dadurch die Beziehung unklar wird.",
+      "« Avant de » steht mit dem Infinitiv Präsens und nennt eine Handlung vor dem finiten Verb. « Après » steht mit dem infinitif passé und kennzeichnet eine abgeschlossene vorherige Handlung. « Sans » steht mit dem Infinitiv Präsens und verbindet das finite Verb mit einer fehlenden, verhinderten oder gleichzeitigen Handlung. Verwende die Konstruktionen bei gleichem Subjekt; sonst ist ein vollständiger Nebensatz häufig klarer.",
     takeaway:
-      "Bei gleichem Subjekt verdichten « avant de » Vorzeitigkeit, « après » eine abgeschlossene frühere Handlung und « sans » deren Fehlen oder Ausbleiben.",
+      "Bei gleichem Subjekt verdichten « avant de » und « sans » mit dem Infinitiv Präsens; « après » verlangt den infinitif passé.",
     terms: [
       { term: "avant de + infinitif", text: "eine Handlung, die vor der Haupthandlung bei gleichem Subjekt steht" },
-      { term: "après + infinitif", text: "eine bereits abgeschlossene Handlung; oft mit infinitif passé wie « après avoir lu »" },
+      { term: "après + infinitif passé", text: "eine bereits abgeschlossene Handlung wie « après avoir lu »" },
       { term: "sans + infinitif", text: "eine begleitende Handlung, die fehlt, ausbleibt oder nicht ausgeführt wird" },
     ],
     example: {
@@ -62,7 +62,7 @@ const specs: LessonSpec[] = [
     title: "Das gérondif für Gleichzeitigkeit, Art und Bedingung",
     intro: "Das gérondif verbindet zwei Handlungen mit « en » und einem gemeinsamen Subjekt.",
     explanation:
-      "Du bildest das gérondif aus « en » plus der Stammsilbe der nous-Form des Präsens und « -ant ». Es kann Gleichzeitigkeit, Art und Weise oder eine Bedingung ausdrücken. Es ersetzt keine unabhängige Aussage, wenn die Subjekte verschieden sind. Regelmäßige Herleitungen helfen; Ausnahmeformen wie « en sachant », « en étant » und « en ayant » musst du direkt beherrschen.",
+      "Du bildest das gérondif aus « en » plus dem Stamm der nous-Form des Präsens und « -ant ». Es kann Gleichzeitigkeit, Art und Weise oder eine Bedingung ausdrücken. Es ersetzt keine unabhängige Aussage, wenn die Subjekte verschieden sind. Regelmäßige Herleitungen helfen; Ausnahmeformen wie « en sachant », « en étant » und « en ayant » musst du direkt beherrschen.",
     takeaway:
       "Das gérondif mit « en » drückt bei gleichem Subjekt Gleichzeitigkeit, Art und Weise oder eine Bedingung aus.",
     terms: [
@@ -77,11 +77,14 @@ const specs: LessonSpec[] = [
         "Der erste Satz zeigt Gleichzeitigkeit, der zweite Art und Weise, der dritte eine Bedingung. Das Subjekt des gérondif ist in allen Fällen mit dem Hauptverb identisch.",
     },
     quiz: {
-      question: "Welche Umformung hält dasselbe Subjekt und denselben Sinn?",
+      question: "Welcher Satz verwendet das gérondif mit demselben Subjekt im Hauptsatz korrekt?",
       answer: "En relisant, il corrige ses erreurs.",
-      wrong: ["En relisant, ses erreurs deviennent claires.", "En relisant, le professeur corrige son erreur."],
+      wrong: [
+        "En relisant, ses erreurs deviennent plus claires.",
+        "Le professeur corrige le texte pendant qu’elle relit l’article.",
+      ],
       explanation:
-        "« Il » liest und korrigiert. Bei den falschen Formen wären die Akteure in Hauptsatz und gérondif nicht derselbe.",
+        "« Il » liest und korrigiert; beide Handlungen tragen dasselbe Subjekt. Im ersten falschen Satz würde das gérondif an « ses erreurs » hängen. Im zweiten Satz fehlt das gemeinsame Subjekt, weil Lehrkraft und Leserinnen verschieden sind.",
     },
     steps: [
       "Finde die nous-Form des Präsens und bilde den richtigen Stamm plus « -ant ».",
@@ -129,11 +132,11 @@ const specs: LessonSpec[] = [
         "Im ersten Satz steht « le » vor « lui ». Im zweiten ersetzt « leur » die Personen, « en » die Menge der Fotos; die Zahl bleibt am Ende sichtbar.",
     },
     quiz: {
-      question: "Welche Aussage hat die Pronomen in korrekter Reihenfolge?",
-      answer: "Je le lui en parle.",
-      wrong: ["Je lui le en parle.", "Je en le lui parle."],
+      question: "Welche Aussage ordnet indirektes Objekt und adverbiales « en » korrekt?",
+      answer: "Je leur en envoie trois.",
+      wrong: ["Je en leur envoie trois.", "Je leur trois en envoie."],
       explanation:
-        "« le » steht vor « lui », und das adverbiale « en » schließt die Kette. Die Reihenfolge bleibt unabhängig von deutschen Gewohnheiten.",
+        "« Leur » ersetzt die Personen, « en » die drei Fotos. Das Adverbialpronomen « en » folgt dem indirekten Objekt, und die Zahl bleibt am Satzende.",
     },
     steps: [
       "Bestimme für jedes nominale Komplement Funktion und möglichen Pronomenersatz.",
@@ -287,9 +290,9 @@ const specs: LessonSpec[] = [
     quiz: {
       question: "Welche Form passt zu « les associations avec … le lycée travaille »?",
       answer: "lesquelles",
-      wrong: ["qui", "dont"],
+      wrong: ["qui", "desquelles"],
       explanation:
-        "Nach « avec » passt bei einer femininen Pluralgruppe « avec lesquelles »; dont würde « de » voraussetzen.",
+        "Nach « avec » passt bei einer femininen Pluralgruppe « avec lesquelles ». « Desquelles » würde eine de-Ergänzung verlangen, und « qui » dient hier nicht der Sache.",
     },
     steps: [
       "Bilde den Ausgangssatz und markiere die Präposition des Relativbezuges.",
@@ -322,7 +325,7 @@ const specs: LessonSpec[] = [
     title: "Unregelmäßige Verben gezielt vertiefen",
     intro: "Statt ganze Listen zufällig zu wiederholen, gruppierst du Verben nach stabilen und wechselnden Stämmen.",
     explanation:
-      "Lerne zu jedem Verb Präsens, participe passé, imperfective bzw. future Stämme und den fehlenden Konjunktivstamm nur als verknüpfte Formenfamilie. Teste eine Form im Satz und vergleiche ähnlich flektierte Verben; übertrage eine Familie jedoch nicht auf Verben ohne gemeinsame Systematik. Nutze Fehlerprotokolle, um Zeit, Person und Endung getrennt zu diagnostizieren.",
+      "Lerne zu jedem Verb die Stämme des Präsens, des imparfait, des futur simple, das participe passé und benötigte Konjunktivformen als verknüpfte Formenfamilie. Teste eine Form im Satz und vergleiche ähnlich flektierte Verben; übertrage eine Familie jedoch nicht auf Verben ohne gemeinsame Systematik. Nutze Fehlerprotokolle, um Zeit, Person und Endung getrennt zu diagnostizieren.",
     takeaway:
       "Unregelmäßige Verben sicherst du über Formenfamilien, Ableitungsbasis und Satzgebrauch, nicht über isolierte Tabellen ohne Kontext.",
     terms: [
@@ -332,7 +335,7 @@ const specs: LessonSpec[] = [
     ],
     example: {
       title: "Drei produktive Familien",
-      text: "« Recevoir » bildet « nous recevons / je recevrai »; « venir » wechselt in « nous venons / ils viennent »; « suivre » bleibt in « je suis / nous suivons » erkennbar.",
+      text: "« Recevoir » bildet « nous recevons / je recevrai »; « venir » wechselt in « nous venons / ils viennent »; « suivre » zeigt den Stamm klar in « elle suit / nous suivons / ils suivront ».",
       analysis:
         "Ähnlichkeiten helfen nur mit der geprüften Person und Zeit. Der Fehlerprotokolleintrag nennt deshalb stets Verb, Zeit, Person und den gewählten falschen Stamm.",
     },
@@ -352,7 +355,7 @@ const specs: LessonSpec[] = [
     casework: {
       title: "Fünf Verben in einem Bewerbungstext",
       story:
-        "Ein Entwurf mischt « je reçois / nous recevrons », « elle suit / ils suivent » und « j’ai voulu ». Du sollst die Fehler gruppieren, ohne alle Formen blind aus einer Liste zu übernehmen.",
+        "Ein Entwurf enthält « je reçois », « nous reçoivons », « elle suit », « ils suivont » und « j’ai voulu ». Du sollst richtige und fehlerhafte Formen gruppieren, ohne alle Angaben blind aus einer Liste zu übernehmen.",
     },
     tasks: {
       guided:
@@ -360,7 +363,7 @@ const specs: LessonSpec[] = [
       transfer:
         "Diagnostiziere zehn fehlerhafte Verbformen in einem Text. Ordne jeden Fehler Person, Stamm, Endung oder Zeit zu und korrigiere ihn mit Satzbeleg.",
       guidedModel:
-        "Recevoir: je reçois, nous recevons; futur je recevrai; participe reçu. Venir: je viens, nous venons; viendrai; venu. Je reçois la réponse lundi, weil das Präsens eine geplante oder aktuelle Handlung bezeichnet. Der Stamm wechselt, die Person bleibt eindeutig.",
+        "Recevoir: je reçois, nous recevons; futur je recevrai; participe reçu. Venir: je viens, nous venons; viendrai; venu. In « nous recevons » und « nous reçoivons » unterscheiden sich Stamm und Endung klar; nur die erste Form ist richtig.",
       transferModel:
         "Ich bearbeite zuerst alle Fehler mit recevoir, dann suivre, bevor ich zur nächsten Familie wechsle. « Nous recevrons » ist das korrekte futur simple mit dem Stamm recevr-. Ich prüfe jede Korrektur in einem vollständigen Satz und notiere als Ursache Stammwechsel oder falsche Zeit.",
     },

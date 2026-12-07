@@ -121,7 +121,7 @@ const specs: LessonSpec[] = [
     terms: [
       { term: "fédéralisme", text: "eine Staatsordnung mit mehreren politischen Ebenen und eigenen Zuständigkeiten" },
       { term: "région", text: "eine territoriale Ebene mit bestimmten politischen Aufgaben" },
-      { term: "institution européenne", text: "eine EU-Institution, deren Aufgaben nicht mit Stadt oder Region gleichzusetzen sind" },
+      { term: "communauté", text: "eine sprachlich-kulturelle föderale Ordnung mit eigenen Aufgaben, getrennt von den Gebietskörperschaften" },
     ],
     example: {
       title: "Eine Karte mit Ebenen",
@@ -149,11 +149,11 @@ const specs: LessonSpec[] = [
     },
     tasks: {
       guided:
-        "Erstelle eine Kartenlegende zu Belgien mit vier Ebenen und ordne sechs gegebene Begriffe der richtigen Ebene zu.",
+        "Erstelle eine Kartenlegende zu Belgien mit fünf Ebenen und ordne acht gegebene Begriffe der richtigen Ebene zu.",
       transfer:
         "Verfasse eine Präsentation zu Bruxelles, die Stadtalltag, Sprachräume und europäische Institution mit je einer unterschiedlichen Belegart zeigt.",
       guidedModel:
-        "Ebene 1 Föderation; Ebene 2 Regionen/Gemeinschaften; Ebene 3 Bruxelles als Hauptstadtregion; Ebene 4 konkrete EU-Institution. Verkehrs-, Bildungs- und Sprachfragen werden nicht automatisch einer europäischen Institution zugeordnet.",
+        "Ebene 1 Föderation; Ebene 2 Region als Gebietskörperschaft; Ebene 3 Gemeinschaft als sprachlich-kulturelle Ordnung; Ebene 4 Bruxelles als Hauptstadtregion; Ebene 5 konkrete EU-Institution. Verkehrs-, Bildungs- und Sprachfragen gehören je nach Kompetenz verschiedenen Ebenen.",
       transferModel:
         "Ich beginne mit einem Stadtort und seiner Funktion. Dann zeige ich eine regionale oder sprachliche Quelle und erst anschließend die europäische Institution. Jede Aussage erhält ihre Ebene und einen Beleg; so wird Brüsseler Alltag nicht zur Metapher für Europa insgesamt.",
     },

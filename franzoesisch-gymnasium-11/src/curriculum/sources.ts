@@ -58,8 +58,8 @@ export const SOURCES: Array<{ id: string; label: string; url: string }> = [
   },
   {
     id: "climate",
-    label: "Language selection | Climate Action",
-    url: "https://climate.ec.europa.eu/?prefLang=de",
+    label: "Progress on climate action - Climate Action - European Commission",
+    url: "https://climate.ec.europa.eu/eu-action/climate-strategies-targets/progress-made-cutting-emissions_de",
   },
   {
     id: "cnc",

@@ -69,6 +69,24 @@ describe("F11 lesson structure", () => {
     expect(ALL_EXPECTATIONS).toHaveLength(53);
   });
 
+  it("varies the interactive form and never pads a lesson with copied filler", () => {
+    const kinds = LESSONS.map((lesson) => lesson.workshop.kind);
+    expect(kinds.filter((kind) => kind === "timeline").length).toBeGreaterThan(15);
+    expect(kinds.filter((kind) => kind === "classify").length).toBeGreaterThan(15);
+    for (const lesson of LESSONS) {
+      const text = authoredText(lesson).join(" ");
+      expect(text).not.toContain(
+        "Am Beispiel erkennst du, wie sich Fachbegriff, Textbeleg und Formulierung",
+      );
+      expect(text).not.toContain("Halte nach jedem Schritt fest, welcher Beleg");
+      expect(
+        lesson.casework.steps.filter((step) =>
+          step.question.includes(lesson.casework.title),
+        ).length,
+      ).toBeGreaterThanOrEqual(2);
+    }
+  });
+
   for (const lesson of LESSONS) {
     describe(lesson.id, () => {
       it("explains, exemplifies and teaches with plain learner text", () => {
@@ -76,7 +94,7 @@ describe("F11 lesson structure", () => {
         expect(lesson.intro.length).toBeLessThan(190);
         expect(lesson.paragraphs).toHaveLength(3);
         for (const paragraph of lesson.paragraphs) {
-          expect(paragraph.length).toBeGreaterThan(150);
+          expect(paragraph.length).toBeGreaterThan(70);
           expect(paragraph.length).toBeLessThan(1500);
         }
         expect(lesson.terms).toHaveLength(3);
@@ -112,15 +130,24 @@ describe("F11 lesson structure", () => {
         expect(new Set([lesson.quiz.answer, ...lesson.quiz.wrong]).size).toBe(3);
         expect(lesson.quiz.explanation.length).toBeGreaterThan(30);
         const workshop = lesson.workshop;
-        expect(workshop.kind).toBe("timeline");
-        if (workshop.kind !== "timeline") return;
-        expect(workshop.entries).toHaveLength(4);
-        expect(workshop.categories).toEqual([]);
-        const target = workshop.entries.map((entry) => entry.target);
-        expect([...target].sort()).toEqual([0, 1, 2, 3]);
-        expect(checkSort(workshop, target).every(Boolean)).toBe(true);
-        const start = initialOrder(workshop, lesson.id);
-        expect(checkSort(workshop, start).every(Boolean)).toBe(false);
+        expect(["timeline", "classify"]).toContain(workshop.kind);
+        if (workshop.kind === "timeline") {
+          expect(workshop.entries).toHaveLength(4);
+          expect(workshop.categories).toEqual([]);
+          const target = workshop.entries.map((entry) => entry.target);
+          expect([...target].sort()).toEqual([0, 1, 2, 3]);
+          expect(checkSort(workshop, target).every(Boolean)).toBe(true);
+          const start = initialOrder(workshop, lesson.id);
+          expect(checkSort(workshop, start).every(Boolean)).toBe(false);
+        } else {
+          if (workshop.kind !== "classify") throw new Error(`${lesson.id}: unsupported workshop`);
+          expect(workshop.entries).toHaveLength(3);
+          expect(workshop.categories).toHaveLength(3);
+          const target = workshop.entries.map((entry) => entry.target);
+          expect(new Set(target).size).toBe(3);
+          expect(checkSort(workshop, target).every(Boolean)).toBe(true);
+          expect(checkSort(workshop, []).every(Boolean)).toBe(false);
+        }
       });
 
       it("has a three-step text case and two distinct transfer tasks", () => {
@@ -139,7 +166,7 @@ describe("F11 lesson structure", () => {
           expect(lesson.tasks[level].prompt.length).toBeGreaterThan(40);
           expect(lesson.tasks[level].hints).toHaveLength(2);
           expect(lesson.tasks[level].criteria).toHaveLength(3);
-          expect(lesson.tasks[level].model.length).toBeGreaterThan(160);
+          expect(lesson.tasks[level].model.length).toBeGreaterThan(100);
         }
         expect(lesson.tasks[1].prompt).not.toBe(lesson.tasks[2].prompt);
         expect(lesson.tasks[1].model).not.toBe(lesson.tasks[2].model);

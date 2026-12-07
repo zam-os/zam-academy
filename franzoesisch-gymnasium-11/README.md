@@ -16,8 +16,8 @@ an 56 Lektionen.
 6. **Lernen und prüfen**: individuelle Strategien, Online-Angebote, einsprachiges Wörterbuch, Recherche/Exzerpt, Textbelege, Sprachvergleich und kombinierte Rezeptions-/Produktionsstrategien.
 7. **Themengebiete**: Gesellschaft und Berufsorientierung, Belgien/Bruxelles, Umwelt, deutsch-französische Beziehungen, Aktualität, Jugendroman, BD, Digitalisierung, Mehrsprachigkeit und die sechs-stündige Identitätssequenz mit Film, Musik und Bildender Kunst.
 
-Jede Lektion enthält Erklärung, Begriffe, Beispiel, Schnellcheck, eine lösbare
-Ablaufwerkstatt, Textfall und zwei Schreibaufgaben. Reale Audio-, Sprech- und
+Jede Lektion enthält Erklärung, Begriffe, Beispiel, Schnellcheck, eine
+fachspezifische Werkstatt, Textfall und zwei Schreibaufgaben. Reale Audio-, Sprech- und
 Präsentationsarbeit sowie aktuelle Quellen- und Kunstrecherche bleiben
 Unterrichtspraxis; die App bewertet keine Stimme oder freien Texte.
 
@@ -53,7 +53,7 @@ ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
 ```
 
 Die aktuelle Curriculumsprüfung meldet 53 wörtlich gefundene Zeilen und
-0 fehlende Treffer. Die Vitest-Suite enthält 257 Tests. `npm run package:zip`
+0 fehlende Treffer. Die Vitest-Suite enthält 258 Tests. `npm run package:zip`
 prüft das exakte selbstenthaltene HTML und drei Starter. Der reale
 Headless-Browsercheck öffnet 280 Lektion-/Niveau-/Theme-/Viewport-Zustände,
 inklusive 375 px, Light/Dark, Quellen, Reset und 0 externe Laufzeitanfragen.
