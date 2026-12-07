@@ -260,7 +260,9 @@ it("applies the approved mapping: four histories move, eight cards stay active, 
     expect(row.reason.length).toBeGreaterThan(40);
     if (row.category === "C") {
       expect(row.academy_slug).toBeNull();
-      expect(row.action).toBe("keep-active");
+      // Grade 11 J02 and J04 leave with the Grade 11 cell when ZAM bundles this one (Thomas, 2026-12-07).
+      const withCell = row.de_by_cell.startsWith("de-by:gymnasium-11-") && /J0[24]$/.test(row.de_by_id);
+      expect(row.action).toBe(withCell ? "retire-with-cell" : "keep-active");
     } else {
       expect(row.action).toBe("replace");
       expect(slugs.filter((slug) => slug === row.academy_slug)).toHaveLength(1);

@@ -149,7 +149,7 @@ try {
 		});
 	}
 	console.log(
-		`ok: ${approved.size} approved histories move on install (Grade 11 J01 and J03, Grade 12 J03, Grade 13 J03), ${oldItems.length - approved.size} C cards stay active, ${items.length} cards enrol fresh, repeat installs preserve state and each collision rolls back`,
+		`ok: ${approved.size} approved histories move on install (Grade 11 J01 and J03, Grade 12 J03, Grade 13 J03), ${oldItems.length - approved.size} C cards stay active on install (Grade 11 J02 and J04 leave later with the Grade 11 cell, which ZAM retires when it bundles this one), ${items.length} cards enrol fresh, repeat installs preserve state and each collision rolls back`,
 	);
 } finally {
 	rmSync(directory, { recursive: true, force: true });

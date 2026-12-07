@@ -2,8 +2,8 @@
   "schema": 1,
   "status": "approved",
   "approved": "2026-12-07",
-  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #306, 2026-12-07: „Zuordnung freigeben“ — his answer to the question whether he approves the proposed card mapping (4 A, 8 C) as proposed. It settles the open questions as proposed: Grade 12 J03 and Grade 13 J03 move into this cell, and the eight C items stay active.",
-  "note": "Approved: 4 A, 0 B, 8 C. Grade 11 J01 (real GDP) and J03 (ECB objective) and the neighbouring-grade items Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) move their histories to one successor each (replaces). The eight C items stay active; nothing is retired.",
+  "source": "Thomas, Claude Code (Desktop) chat for zam-os/zam-academy PR #306, 2026-12-07: „Zuordnung freigeben“ — his answer to the question whether he approves the proposed card mapping (4 A, 8 C) as proposed. It settles the open questions as proposed: Grade 12 J03 and Grade 13 J03 move into this cell. Later the same day, in the same chat, „Mit Zelle stilllegen“ — his answer to the question whether Grade 11 J02 and J04 should stay active although ZAM retires the whole Grade 11 cell when it bundles this one: they leave active reviews with that cell.",
+  "note": "Approved: 4 A, 0 B, 8 C. Grade 11 J01 (real GDP) and J03 (ECB objective) and the neighbouring-grade items Grade 12 J03 (public goods) and Grade 13 J03 (comparative advantage) move their histories to one successor each (replaces). Grade 11 J02 and J04 (C, retire-with-cell) leave active reviews when ZAM retires the Grade 11 cell under its school-cell rule; this cell declares no retired_items for them. The six C items of Grades 12 and 13 stay active.",
   "source_repository": "zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
   "sources": [
@@ -45,8 +45,8 @@
       "de_by_question": "(tier2_synthesis without a question text; concept: VGR 11: BIP-Definition (Inlandskonzept); Nominales vs. Reales BIP; 3 Berechnungswege …)",
       "category": "C",
       "academy_slug": null,
-      "action": "keep-active",
-      "reason": "Multi-part synthesis: GDP definition, nominal and real GDP, the three calculation methods of national accounts and welfare criticism. WR 11 teaches the GDP concept and its limits, not the production, expenditure and income approaches, so no single successor keeps the whole retrieval."
+      "action": "retire-with-cell",
+      "reason": "Multi-part synthesis: GDP definition, nominal and real GDP, the three calculation methods of national accounts and welfare criticism. WR 11 teaches the GDP concept and its limits, not the production, expenditure and income approaches, so no single successor keeps the whole retrieval. Thomas decided on 2026-12-07 that it leaves active reviews together with the Grade 11 cell, which ZAM retires when it bundles this Academy cell."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-wirtschaft-recht-vwl-vgr-ezb-geldpolitik-fiskalpolitik",
@@ -63,8 +63,8 @@
       "de_by_question": "(tier2_synthesis without a question text; concept: Geld- & Fiskalpolitik 11: EZB, Leitzinsen, magisches Viereck, Keynes vs. Friedman …)",
       "category": "C",
       "academy_slug": null,
-      "action": "keep-active",
-      "reason": "Multi-part synthesis on monetary and fiscal policy (ECB instruments, magic square, demand- and supply-side policy). The LehrplanPLUS teaches these in WR 12 LB 2 and WR 13 LB 2, not in WR 11."
+      "action": "retire-with-cell",
+      "reason": "Multi-part synthesis on monetary and fiscal policy (ECB instruments, magic square, demand- and supply-side policy). The LehrplanPLUS teaches these in WR 12 LB 2 and WR 13 LB 2, not in WR 11. Thomas decided on 2026-12-07 that it leaves active reviews together with the Grade 11 cell, which ZAM retires when it bundles this Academy cell."
     },
     {
       "de_by_cell": "de-by:gymnasium-12-wirtschaft-recht-mikrooekonomie-marktformen-monopol-marktversagen",

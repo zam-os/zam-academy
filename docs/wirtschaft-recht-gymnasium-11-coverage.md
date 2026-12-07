@@ -72,9 +72,9 @@ are in `tests/fixtures/`.
 | Item | Category | Decision |
 | --- | --- | --- |
 | Grade 11 J01: real versus nominal GDP | A | history moves to `wrg11-bruttoinlandsprodukt-real` |
-| Grade 11 J02: national accounts synthesis | C | stays active |
+| Grade 11 J02: national accounts synthesis | C | leaves with the Grade 11 cell |
 | Grade 11 J03: primary objective of the ECB | A | history moves to `wrg11-waehrungsunion-ezb` |
-| Grade 11 J04: monetary and fiscal policy synthesis | C | stays active |
+| Grade 11 J04: monetary and fiscal policy synthesis | C | leaves with the Grade 11 cell |
 | Grade 12 J01, J02: monopoly, Cournot point | C | stay active |
 | Grade 12 J03: properties of a public good | A | history moves to `wrg11-oeffentliche-gueter-merkmale` |
 | Grade 12 J04: market failure synthesis | C | stays active |
@@ -84,13 +84,16 @@ are in `tests/fixtures/`.
 
 The approval settles the questions put in the PR as proposed: the neighbouring-grade items Grade 12 J03 (public
 goods) and Grade 13 J03 (comparative advantage) move into this cell, because the LehrplanPLUS teaches both in Grade 11
-for all Ausbildungsrichtungen, and the eight C items stay active. Later WR 12 and WR 13 packages must not map these two
-items again.
+for all Ausbildungsrichtungen. Later WR 12 and WR 13 packages must not map these two items again. The six C items of
+Grades 12 and 13 stay active.
 
 `wirtschaft-recht-gymnasium-11/scripts/validate-migration.mjs` (a `cellChecks` entry in `scripts/package-ci.json`)
 installs the legacy cells, records reviews and then installs this cell. It checks that the four histories move
-unchanged, the four old ids leave active reviews, the eight C items stay active, repeated installs change nothing, and
+unchanged, the four old ids leave active reviews, the eight C items stay active on install, repeated installs change nothing, and
 a learner holding cards on both an old id and its successor makes the install refuse and roll back.
 
 When ZAM bundles this cell, its rule of retiring a school cell that an Academy cell covers (school type, grade and
-subject) would also retire Grade 11 J02 and J04, whose topics follow in WR 12 and WR 13; that is decided in ZAM.
+subject) also retires Grade 11 J02 and J04, whose topics follow in WR 12 and WR 13. Thomas decided on 2026-12-07 in the
+same chat („Mit Zelle stilllegen“) that they leave with the cell. `replaces-de-by.json` marks both rows
+`retire-with-cell`; this cell declares no `retired_items`, so the install of this cell alone keeps them active until
+ZAM retires the Grade 11 cell.

@@ -47,8 +47,9 @@ account, use **Fortschritt zurücksetzen** to clear both at the end of a session
 - [ZAM cell](cell.json) declares one atom per lesson. Every atom binds the track `WWG`; the 28 shared atoms also bind
   HG, SG, NTG, MuG and SWG. The practice items link to the lesson through its stable `#lesson=` URL.
 - The [legacy card mapping](replaces-de-by.json) was approved by Thomas on 2026-12-07: four old cards (Grade 11 J01
-  and J03, Grade 12 J03, Grade 13 J03) move their review histories to one successor each (`replaces`), eight stay
-  active, nothing is retired. `scripts/validate-migration.mjs` checks the move; the
+  and J03, Grade 12 J03, Grade 13 J03) move their review histories to one successor each (`replaces`). Grade 11 J02
+  and J04 leave active reviews with the Grade 11 cell, which ZAM retires when it bundles this one; the six C cards of
+  Grades 12 and 13 stay active. This cell declares no `retired_items`. `scripts/validate-migration.mjs` checks the move; the
   [coverage notes](../docs/wirtschaft-recht-gymnasium-11-coverage.md) give the reasons.
 
 Package version 0.0 is ready for first publication. Review by a teacher of this grade and teacher videos are open.
