@@ -30,6 +30,7 @@
     { "id": "chemie", "name": "Chemie", "bereich": "naturwissenschaften", "glyph": "H₂O", "hue": 168, "from": 8 },
     { "id": "biologie", "name": "Biologie", "bereich": "naturwissenschaften", "glyph": "DNA", "hue": 130, "from": 5 },
     { "id": "informatik", "name": "Informatik", "bereich": "informatik", "glyph": "</>", "hue": 190, "from": 6 },
+    { "id": "kit", "name": "Künstliche Intelligenz, Informatik und Technologie", "bereich": "informatik", "glyph": "KI", "hue": 210, "from": 11, "to": 11, "schools": ["fos"] },
     { "id": "geschichte", "name": "Geschichte", "bereich": "gesellschaft", "glyph": "1918", "hue": 30, "from": 6 },
     { "id": "geographie", "name": "Geographie", "bereich": "gesellschaft", "glyph": "N↑", "hue": 76, "from": 5 },
     { "id": "hsu", "name": "Heimat- und Sachunterricht", "bereich": "gesellschaft", "glyph": "HSU", "hue": 110, "from": 4, "to": 4 },
@@ -220,6 +221,13 @@
       "school": "gymnasium",
       "note": "Am bayerischen Gymnasium ist Informatik in den Jahrgangsstufen 6 und 7 ein Schwerpunkt von Natur und Technik, in 9 und 10 ein Fach des NTG und in 11 Pflicht für alle. In Jahrgangsstufe 8 gibt es kein Fach Informatik.",
       "source": "https://www.lehrplanplus.bayern.de/fachprofil/gymnasium/informatik"
+    },
+    {
+      "fach": "informatik",
+      "grade": 11,
+      "school": "fos",
+      "note": "Das Fach Informatik wird an der Fachoberschule erst in den Jahrgangsstufen 12 und 13 angeboten. In Jahrgangsstufe 11 steht stattdessen das Fach Künstliche Intelligenz, Informatik und Technologie (KIT) im Lehrplan.",
+      "source": "https://www.lehrplanplus.bayern.de/fachprofil/fos/informatik"
     }
   ],
   "pakete": [
@@ -4150,6 +4158,31 @@
         "Biologisches Praktikum"
       ],
       "desc": "Alle acht Lernbereiche der 11. Klasse Fachoberschule (ABU) in 34 Lektionen: Erkenntnisweg und Versuchsplan, Selektion und Artbildung, Biomembran und Osmose, Bakterien, Viren und Hygiene, Kohlenhydrate, Lipide, Proteine und Vollwertkost, Zellzyklus, Mitose und semikonservative Replikation, angeborene und erworbene Immunabwehr, Impfung, Blutgruppen und Allergien sowie Biostatistik, Boden, Fotosynthese und Gewässergüte im Praktikum. 16 Live-Modelle, 34 Entdeckerbilder, Aufgaben in zwei Stufen und 102 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
+      "id": "kit-fos-11",
+      "app": "kit-fos-11",
+      "version": "0.0",
+      "title": "Künstliche Intelligenz, Informatik und Technologie 11",
+      "fach": "kit",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "Pflichtmodule LB 1, LB 2 und LB 7 sowie zwei Wahlmodule aus LB 3 bis LB 6",
+      "lessons": 28,
+      "cards": 84,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Arbeiten und Lernen mit KI",
+        "Tabellenkalkulation",
+        "Maschinenbau (optional)",
+        "Elektrotechnik – Gleichstromtechnik (optional)",
+        "Bautechnik (optional)",
+        "Informations- und Kommunikationstechnik (optional)",
+        "Einfache kompetenzorientierte Projektarbeit"
+      ],
+      "desc": "Das ganze Fach Künstliche Intelligenz, Informatik und Technologie der 11. Klasse Fachoberschule in 28 Lektionen: KI und Sprachmodelle, Tabellenkalkulation, Maschinenbau, Elektrotechnik, Bautechnik, Informations- und Kommunikationstechnik und eine einfache Projektarbeit. Jede Lektion hat ein einstellbares Modell und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
     }
   ]
 }
