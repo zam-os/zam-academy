@@ -1,0 +1,724 @@
+{
+	"curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/deutsch/gueltig_ab_26_27",
+	"plan": "Deutsch 11, gültig ab Schuljahr 2026/27",
+	"school_type": "fos",
+	"grade": 11,
+	"subject": "deutsch",
+	"checked": "2026-12-07",
+	"curriculum_sha256": "dd3ecce4e15d6244406a6138c2716692045540ab8050633c4b99f45f01794061",
+	"areas": [
+		{
+			"lb": 1,
+			"title": "Sprechen und Zuhören",
+			"hours": null
+		},
+		{
+			"lb": 2,
+			"title": "Lesen – mit Texten und weiteren Medien umgehen",
+			"hours": null
+		},
+		{
+			"lb": 3,
+			"title": "Schreiben",
+			"hours": null
+		},
+		{
+			"lb": 4,
+			"title": "Sprachgebrauch und Sprache untersuchen und reflektieren",
+			"hours": null
+		}
+	],
+	"rows": [
+		{
+			"id": "1.1.1",
+			"lb": 1,
+			"section": "1.1",
+			"position": 1,
+			"competence": "hören mündlichen Beiträgen (z. B. Gespräche, Debatten, Referate) aufmerksam zu, um auch unter Berücksichtigung nonverbaler und paraverbaler Signale Aussage, Intention sowie ggf. Argumentation zu erfassen und Wertschätzung auszudrücken. Sie geben mithilfe von strukturierten Mitschriften konstruktiv Feedback.",
+			"lessons": [
+				"dfos11-zuhoeren-mitschrift"
+			],
+			"status": "supported",
+			"evidence": "The lesson separates statement, intention and argument, models a structured note and appreciative feedback; listening to live contributions and answering in real conversations stay in class."
+		},
+		{
+			"id": "1.1.2",
+			"lb": 1,
+			"section": "1.1",
+			"position": 2,
+			"competence": "erfassen wesentliche Aussagen aus komplexeren gesprochenen literarischen oder pragmatischen Texten, indem sie Inhalte in eigenen Worten zusammenfassen, Intentionen darlegen und eine eigene Position zum Gehörten entwickeln.",
+			"lessons": [
+				"dfos11-hoertext-position"
+			],
+			"status": "supported",
+			"evidence": "The package ships no recordings: a partner reads the text aloud before it is shown. The tasks summarise content, lay out intentions and develop an own position; longer authentic listening stays in class."
+		},
+		{
+			"id": "1.2.1",
+			"lb": 1,
+			"section": "1.2",
+			"position": 1,
+			"competence": "lesen bzw. tragen literarische und pragmatische Texte formgerecht und sinngestaltend vor und vertiefen so ihr Textverständnis.",
+			"lessons": [
+				"dfos11-vortragen-sinngestaltend"
+			],
+			"status": "supported",
+			"evidence": "The lesson prepares a form-appropriate, meaning-shaped recitation with marks for pauses and emphasis; the recitation in front of others stays in class."
+		},
+		{
+			"id": "1.2.2",
+			"lb": 1,
+			"section": "1.2",
+			"position": 2,
+			"competence": "sprechen frei, strukturiert, adressatenorientiert sowie themengerecht und verwenden dabei Fachbegriffe.",
+			"lessons": [
+				"dfos11-frei-sprechen-struktur"
+			],
+			"status": "supported",
+			"evidence": "The lesson builds a structured, addressee-oriented talk with technical terms; speaking freely in front of a class and the feedback of the audience stay in class."
+		},
+		{
+			"id": "1.2.3",
+			"lb": 1,
+			"section": "1.2",
+			"position": 3,
+			"competence": "referieren über komplexere Themen und Texte und unterstützen ihre Beiträge mit unterschiedlichen Materialien und Medien.",
+			"lessons": [
+				"dfos11-referieren-medien"
+			],
+			"status": "supported",
+			"evidence": "The lesson plans a report on a complex topic with material and media and checks their fit; holding the report and handling the media in the room stay in class."
+		},
+		{
+			"id": "1.2.4",
+			"lb": 1,
+			"section": "1.2",
+			"position": 4,
+			"competence": "gestalten ihren Vortrag sprachlich bewusst und setzen nonverbale und paraverbale Mittel gezielt ein.",
+			"lessons": [
+				"dfos11-vortrag-wirkung"
+			],
+			"status": "supported",
+			"evidence": "The lesson works on the verbal, paraverbal and nonverbal means of a presentation; their effect on a real audience stays in class."
+		},
+		{
+			"id": "1.3.1",
+			"lb": 1,
+			"section": "1.3",
+			"position": 1,
+			"competence": "handeln in unterschiedlichen Gesprächssituationen (z. B. Diskussionen und Debatten) wertschätzend sowie verbal, paraverbal und nonverbal überlegt, indem sie die Argumente anderer aufgreifen und gezielt nachfragen. Sie stellen die eigene Position überzeugend dar und nehmen verschiedene Standpunkte ein, um Diskussionsregeln zu vertiefen sowie Argumentationsstrategien sicher und bewusst anzuwenden und zu analysieren.",
+			"lessons": [
+				"dfos11-debatte-argumentation",
+				"dfos11-diskussionsregeln-strategien"
+			],
+			"status": "supported",
+			"evidence": "Two lessons train debate rules, argument strategies and respectful questioning with cases and model answers; the live discussion and the debate itself stay in class."
+		},
+		{
+			"id": "2.1.1",
+			"lb": 2,
+			"section": "2.1",
+			"position": 1,
+			"competence": "wählen dem jeweiligen Leseziel entsprechend passende Lesestrategien (z. B. orientierendes, selektives, intensives, analytisches Lesen) zur Erschließung pragmatischer und literarischer Texte und nutzen diese zielgerichtet.",
+			"lessons": [
+				"dfos11-lesestrategien-ziel"
+			],
+			"status": "implemented",
+			"evidence": "The lesson compares the reading strategies and assigns them to reading goals with cases and transfer tasks."
+		},
+		{
+			"id": "2.1.2",
+			"lb": 2,
+			"section": "2.1",
+			"position": 2,
+			"competence": "berücksichtigen die Besonderheiten digitaler Texte (z. B. multiple Dokumente, Multimodalität, Hyperlinks, dynamische Schriftanpassung) und nutzen Strategien zu deren effektiver und konzentrierter Erschließung.",
+			"lessons": [
+				"dfos11-digitale-texte-multimodal"
+			],
+			"status": "implemented",
+			"evidence": "The lesson works on multiple documents, multimodality, hyperlinks and dynamic type with an example digital text and tasks."
+		},
+		{
+			"id": "2.1.3",
+			"lb": 2,
+			"section": "2.1",
+			"position": 3,
+			"competence": "dokumentieren ihr Textverständnis in unterschiedlichen Formen, z. B. Glossare, Visualisierungen, kreative Leseprodukte wie Figurenporträt.",
+			"lessons": [
+				"dfos11-textverstaendnis-dokumentieren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson documents understanding in a glossary, a visualisation and a figure portrait and reflects the chosen form."
+		},
+		{
+			"id": "2.1.4",
+			"lb": 2,
+			"section": "2.1",
+			"position": 4,
+			"competence": "erschließen komplexere literarische und pragmatische Texte auch mit größerem Umfang nach vorgegebenen Schwerpunkten und setzen diese in Beziehung zueinander.",
+			"lessons": [
+				"dfos11-schwerpunkte-texte-verknuepfen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson structures a longer text by given focuses, links the parts and documents the result."
+		},
+		{
+			"id": "2.1.5",
+			"lb": 2,
+			"section": "2.1",
+			"position": 5,
+			"competence": "entwickeln im Leseprozess selbständig Verstehensentwürfe und komplexere Deutungshypothesen zu pragmatischen bzw. literarischen Texten, beziehen Zusatzinformationen ein und nutzen Kontextualisierungen für ihr Textverständnis.",
+			"lessons": [
+				"dfos11-deutungshypothese-kontext"
+			],
+			"status": "implemented",
+			"evidence": "The lesson develops hypotheses of meaning, adds context information and revises the hypothesis in a worked example."
+		},
+		{
+			"id": "2.2.1",
+			"lb": 2,
+			"section": "2.2",
+			"position": 1,
+			"competence": "erfahren Literatur als Möglichkeit der Begegnung mit anderen Zeiten, Gesellschaften, Kulturen oder Milieus und begreifen die Mehrdeutigkeit von literarischen Texten. Sie diskutieren dabei eigene Einstellungen, Verhaltensweisen, Wertvorstellungen sowie Grundfragen menschlicher Existenz.",
+			"lessons": [
+				"dfos11-literatur-begegnung-mehrdeutigkeit"
+			],
+			"status": "implemented",
+			"evidence": "The lesson opens literature as an encounter with other times and milieus and works on ambiguity with an example text."
+		},
+		{
+			"id": "2.2.2",
+			"lb": 2,
+			"section": "2.2",
+			"position": 2,
+			"competence": "erschließen und deuten epische sowie ggf. szenisch-dialogische (z. B. Drama, Drehbuch bzw. Filmtranskript, Hörspielskript) oder lyrische Texte. Sie untersuchen dabei u. a. Inhalt, Aufbau, Sprache, zentrale Konflikte, die Gestaltung von Raum und Zeit und v. a. die Gestaltung der Figuren, um deren Haltungen und Handlungen zu verstehen.",
+			"lessons": [
+				"dfos11-epik-analyse-figuren",
+				"dfos11-drama-szenisch",
+				"dfos11-lyrik-analyse"
+			],
+			"status": "implemented",
+			"evidence": "Three lessons analyse epic, scenic-dialogic and lyrical texts: content, structure, language, conflicts, space, time and the figures."
+		},
+		{
+			"id": "2.2.3",
+			"lb": 2,
+			"section": "2.2",
+			"position": 3,
+			"competence": "bewerten auch im Austausch mit anderen kriteriengeleitet (z. B. subjektive Relevanz, zeitgenössische Bedeutsamkeit) die Qualität von literarischen Texten, um sich ein reflektiertes eigenes Urteil über die von ihnen gelesene Literatur bilden zu können.",
+			"lessons": [
+				"dfos11-literatur-bewerten"
+			],
+			"status": "implemented",
+			"evidence": "The lesson evaluates the quality of literary texts against criteria such as subjective relevance and contemporary significance."
+		},
+		{
+			"id": "2.2.4",
+			"lb": 2,
+			"section": "2.2",
+			"position": 4,
+			"competence": "erschließen und verstehen literarische Texte, indem sie handlungs- und produktionsorientierte Verfahren nutzen (z. B. kreative Schreibformen, Lesetagebuch) und ihr Ergebnis reflektieren.",
+			"lessons": [
+				"dfos11-handlungsorientiert-lesetagebuch"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses action- and production-oriented procedures such as a reading log and creative rewriting and reflects the result."
+		},
+		{
+			"id": "2.2.5",
+			"lb": 2,
+			"section": "2.2",
+			"position": 5,
+			"competence": "erschließen exemplarische literarische Texte des 20. und 21. Jahrhunderts. Sie berücksichtigen dabei ggf. Zeitbezug, Leitideen und Motivik.",
+			"lessons": [
+				"dfos11-gegenwartsliteratur-leitideen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson reads example texts of the 20th and 21st century with regard to time, guiding ideas and motifs."
+		},
+		{
+			"id": "2.2.6",
+			"lb": 2,
+			"section": "2.2",
+			"position": 6,
+			"competence": "lesen mindestens eine epische oder dramatische Ganzschrift aus dem 20. oder 21. Jahrhundert, die Bezüge zur eigenen Lebenswelt und Anlass zur kritischen Reflexion bietet.",
+			"lessons": [
+				"dfos11-ganzschrift-lektuere"
+			],
+			"status": "supported",
+			"evidence": "The lesson prepares the reading of a complete epic or dramatic work with a reading plan, focus questions and a reflection task; reading the work itself stays outside the app."
+		},
+		{
+			"id": "2.3.1",
+			"lb": 2,
+			"section": "2.3",
+			"position": 1,
+			"competence": "werten komplexere lineare, nichtlineare und ggf. multiple pragmatische Texte kritisch aus, um sich mit Themen von gesellschaftlicher Relevanz auseinanderzusetzen und sich eine Grundlage an Informationen für das Verfassen eigener Texte zu verschaffen.",
+			"lessons": [
+				"dfos11-sachtexte-auswerten"
+			],
+			"status": "implemented",
+			"evidence": "The lesson evaluates linear, non-linear and multiple pragmatic texts, including a diagram with clearly labelled example data."
+		},
+		{
+			"id": "2.3.2",
+			"lb": 2,
+			"section": "2.3",
+			"position": 2,
+			"competence": "analysieren pragmatische Texte im Hinblick auf Intention, Kernaussagen, Adressatenbezug und Gedankenstruktur und setzen sich kritisch mit grundlegenden argumentativen Strategien der Meinungsbildung im Text auseinander.",
+			"lessons": [
+				"dfos11-sachtext-analyse-argumentation"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses intention, core statements, addressee and thought structure and examines argumentative strategies of opinion formation."
+		},
+		{
+			"id": "2.3.3",
+			"lb": 2,
+			"section": "2.3",
+			"position": 3,
+			"competence": "beurteilen die inhaltliche und argumentative Gestaltung von pragmatischen Texten, auch indem sie themengleiche Texte unter vorgegebenen Aspekten vergleichen. Sie entwickeln einen eigenen Standpunkt und überprüfen Werthaltungen.",
+			"lessons": [
+				"dfos11-sachtexte-vergleichen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson compares texts on the same topic under given aspects and develops an own standpoint."
+		},
+		{
+			"id": "2.4.1",
+			"lb": 2,
+			"section": "2.4",
+			"position": 1,
+			"competence": "nutzen moderne Medien sowie digitale Hilfsmittel in verantwortlicher Weise zum Informationsgewinn. Dabei vergleichen sie systematisch verschiedene Darstellungen zu einem Thema, bewerten diese v. a. im Hinblick auf deren Intentionen und Wirkungen kritisch und überprüfen die Objektivität der Quellen.",
+			"lessons": [
+				"dfos11-medien-informationsgewinn"
+			],
+			"status": "implemented",
+			"evidence": "The lesson compares representations of one topic, checks intentions and effects and tests the objectivity of the sources."
+		},
+		{
+			"id": "2.4.2",
+			"lb": 2,
+			"section": "2.4",
+			"position": 2,
+			"competence": "analysieren Einfluss und Auswirkungen moderner Medien auf das Individuum in unterschiedlichen Lebensbereichen, z. B. (Selbst-)Inszenierung in Social Media, Social Proof, Filterblasen, FOMO, Up- und Deskilling durch zunehmende KI-Nutzung.",
+			"lessons": [
+				"dfos11-medien-selbstinszenierung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses self-staging, social proof, filter bubbles, fear of missing out and deskilling through AI with example material."
+		},
+		{
+			"id": "2.4.3",
+			"lb": 2,
+			"section": "2.4",
+			"position": 3,
+			"competence": "gestalten adressatengerechte und zweckbestimmte Medienprodukte, z. B. Plakat, Multimedia-Präsentation, Filmdokumentation, Audio- oder Video-Podcast. Dabei nutzen sie medienspezifische Gestaltungsmittel und reflektieren den Zusammenhang zwischen Inhalt und Form.",
+			"lessons": [
+				"dfos11-medienprodukt-gestalten"
+			],
+			"status": "supported",
+			"evidence": "The lesson plans an addressee-oriented media product with storyboard and criteria; producing the poster, presentation, film or podcast stays in class."
+		},
+		{
+			"id": "2.4.4",
+			"lb": 2,
+			"section": "2.4",
+			"position": 4,
+			"competence": "untersuchen Medienbeiträge (z. B. Filmszenen, Videoclips, Social-Media- bzw. Bloginhalte, Memes) im Hinblick auf medienspezifische Gestaltungsmittel und dahinterstehende Wirkungsabsichten.",
+			"lessons": [
+				"dfos11-medienbeitraege-wirkung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson examines media contributions such as film scenes, clips, posts and memes for their design means and intended effects."
+		},
+		{
+			"id": "3.1.1",
+			"lb": 3,
+			"section": "3.1",
+			"position": 1,
+			"competence": "nutzen das eigenständige Mit- und Herausschreiben, um komplexere Texte oder Themen selbständig zu erschließen und zu strukturieren.",
+			"lessons": [
+				"dfos11-mitschreiben-exzerpt"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses copying out and excerpting to open and structure a complex text."
+		},
+		{
+			"id": "3.1.2",
+			"lb": 3,
+			"section": "3.1",
+			"position": 2,
+			"competence": "nutzen das eigenständige Schreiben, um komplexere Gedanken und Ideen zu aktuellen Themen zu entwickeln und auszudrücken und eine Auseinandersetzung mit ihrer eigenen Identität und ihren Werten zu fördern.",
+			"lessons": [
+				"dfos11-schreiben-gedanken-identitaet"
+			],
+			"status": "implemented",
+			"evidence": "The lesson develops thoughts and an own position on a current topic in writing and reflects identity and values."
+		},
+		{
+			"id": "3.1.3",
+			"lb": 3,
+			"section": "3.1",
+			"position": 3,
+			"competence": "nutzen das Schreiben zur Reflexion persönlicher Erfahrungen, Gefühle und Einstellungen, auch in der Auseinandersetzung mit fremden Gedanken. Sie nehmen verschiedene Perspektiven ein und hinterfragen ihre Gedanken.",
+			"lessons": [
+				"dfos11-schreiben-reflexion-perspektive"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes about personal experience and takes over other perspectives in a reflected way."
+		},
+		{
+			"id": "3.1.4",
+			"lb": 3,
+			"section": "3.1",
+			"position": 4,
+			"competence": "nutzen kooperative und kollaborative Formen des Schreibens als Mittel zur Entwicklung von gemeinsamen oder eigenen Gedanken. Dabei handhaben sie die jeweiligen Methoden bzw. Anwendungen sicher und setzen sich mit anderen Beiträgen konstruktiv auseinander.",
+			"lessons": [
+				"dfos11-kollaboratives-schreiben"
+			],
+			"status": "supported",
+			"evidence": "The lesson explains cooperative and collaborative writing methods and their rules; writing together in a real group stays in class."
+		},
+		{
+			"id": "3.1.5",
+			"lb": 3,
+			"section": "3.1",
+			"position": 5,
+			"competence": "nutzen geeignete KI-Anwendungen als Hilfsmittel zur Erfassung von Gedankengängen sowie Weiterentwicklung eigener Ideen und Schreibfähigkeiten. Dabei prüfen sie die KI-generierten Antworten kritisch und verbessern diese ggf. durch Interaktion.",
+			"lessons": [
+				"dfos11-ki-schreibhilfe-kritisch"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses AI applications as a writing aid and checks the generated answers critically with an example."
+		},
+		{
+			"id": "3.2.1",
+			"lb": 3,
+			"section": "3.2",
+			"position": 1,
+			"competence": "entwickeln aus dem Schreibauftrag mit Hilfestellungen eine aufgabenadäquate und adressatengerechte eigene Zielsetzung ihrer Texte mit Schwerpunktsetzung, z. B. eigene Position, Charakterhypothese.",
+			"lessons": [
+				"dfos11-schreibauftrag-zielsetzung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson derives an own goal with focuses such as own position or character hypothesis from the writing task."
+		},
+		{
+			"id": "3.2.2",
+			"lb": 3,
+			"section": "3.2",
+			"position": 2,
+			"competence": "nutzen unterschiedliche Methoden (z. B. Mindmap, Cluster) und Hilfsmittel (z. B. digitale Pinnwände, KI-Anwendungen) zur Stoffsammlung und Stoffordnung. Dabei werten sie verschiedene Materialien (auch in nichtlinearer und ggf. multipler Form) im Hinblick auf die Verwendbarkeit in der eigenen Textproduktion kritisch aus.",
+			"lessons": [
+				"dfos11-stoffsammlung-material"
+			],
+			"status": "implemented",
+			"evidence": "The lesson collects and orders material with methods such as mind map and cluster and evaluates material for usability."
+		},
+		{
+			"id": "3.2.3",
+			"lb": 3,
+			"section": "3.2",
+			"position": 3,
+			"competence": "kennen unterschiedliche Schreibstrategien (z. B. assoziatives Schreiben, geplantes Schreiben, kollaboratives Schreiben, KI-gestütztes Schreiben) und nutzen diese.",
+			"lessons": [
+				"dfos11-schreibstrategien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson compares associative, planned, collaborative and AI-assisted writing strategies and applies them."
+		},
+		{
+			"id": "3.2.4",
+			"lb": 3,
+			"section": "3.2",
+			"position": 4,
+			"competence": "strukturieren ihre Texte schlüssig sowie dem jeweiligen Schreibauftrag und der eigenen Zielsetzung angemessen und dokumentieren dies durch ein geeignetes Gliederungssystem.",
+			"lessons": [
+				"dfos11-gliederung-struktur"
+			],
+			"status": "implemented",
+			"evidence": "The lesson structures a text and documents the structure with a suitable outline."
+		},
+		{
+			"id": "3.2.5",
+			"lb": 3,
+			"section": "3.2",
+			"position": 5,
+			"competence": "formulieren der Zielsetzung des eigenen Textes und dem Adressatenkreis gemäß und erproben dabei unterschiedliche sprachliche Strategien zur Gestaltung ihrer Texte.",
+			"lessons": [
+				"dfos11-formulieren-adressaten"
+			],
+			"status": "implemented",
+			"evidence": "The lesson formulates for goal and addressees and tries different linguistic strategies."
+		},
+		{
+			"id": "3.2.6",
+			"lb": 3,
+			"section": "3.2",
+			"position": 6,
+			"competence": "arbeiten methodisch korrekt, indem sie fremde Aussagen belegen und unterschiedliche Formen des Zitierens im eigenen Text integrieren sowie Quellen und ggf. andere Hilfsmittel (z. B. KI-Anwendungen) angeben.",
+			"lessons": [
+				"dfos11-zitieren-belege"
+			],
+			"status": "implemented",
+			"evidence": "The lesson proves foreign statements, integrates citation forms and names sources and tools."
+		},
+		{
+			"id": "3.2.7",
+			"lb": 3,
+			"section": "3.2",
+			"position": 7,
+			"competence": "geben unter Zuhilfenahme von textsortenspezifischen Kriterienkatalogen konstruktives Feedback.",
+			"lessons": [
+				"dfos11-feedback-geben"
+			],
+			"status": "implemented",
+			"evidence": "The lesson gives constructive feedback with text-type-specific criteria catalogues."
+		},
+		{
+			"id": "3.2.8",
+			"lb": 3,
+			"section": "3.2",
+			"position": 8,
+			"competence": "holen zu ihren Texten unterschiedliche Formen des Feedbacks (Lehrkraft, Peergroup, KI-Anwendungen) ein, erfassen dieses korrekt und leiten daraus mit Hilfestellungen Überarbeitungsziele ab.",
+			"lessons": [
+				"dfos11-feedback-einholen"
+			],
+			"status": "implemented",
+			"evidence": "The lesson collects feedback from teachers, peers and AI applications, records it correctly and derives revision goals."
+		},
+		{
+			"id": "3.2.9",
+			"lb": 3,
+			"section": "3.2",
+			"position": 9,
+			"competence": "überarbeiten kriteriengeleitet eigene und fremde, auch KI-generierte Texte, ggf. unter Berücksichtigung von Feedback.",
+			"lessons": [
+				"dfos11-ueberarbeiten-entwicklung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson revises own and foreign, also AI-generated texts against criteria."
+		},
+		{
+			"id": "3.2.10",
+			"lb": 3,
+			"section": "3.2",
+			"position": 10,
+			"competence": "ermitteln individuelle Entwicklungsschwerpunkte und nutzen gezielt passende Strategien, um diese zu verfolgen.",
+			"lessons": [
+				"dfos11-ueberarbeiten-entwicklung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson determines individual development focuses and follows them with suitable strategies."
+		},
+		{
+			"id": "3.3.1",
+			"lb": 3,
+			"section": "3.3",
+			"position": 1,
+			"competence": "verfassen auf der Grundlage einer kritischen Auseinandersetzung mit (auch nichtlinearen oder ggf. multiplen) Materialien argumentative Beiträge (z. B. Stellungnahme, Leserbrief, Foren- bzw. Blogbeitrag) zu lebensweltlich relevanten und gesellschaftlichen Fragestellungen. Sie entwickeln dabei dialektisch einen eigenen Standpunkt, setzen dazu passende Schwerpunkte und strukturieren ihre Argumentation schlüssig.",
+			"lessons": [
+				"dfos11-stellungnahme-dialektisch"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes argumentative contributions such as a statement or a letter to the editor, develops a standpoint dialectically and structures the argument."
+		},
+		{
+			"id": "3.3.2",
+			"lb": 3,
+			"section": "3.3",
+			"position": 2,
+			"competence": "informieren zum Schreibauftrag passend auf der Basis einer Auswertung unterschiedlicher (auch nichtlinearer oder ggf. multipler) Materialien über fachspezifische und lebensweltlich relevante Sachverhalte und stellen Problemstellungen adressatengerecht und nachvollziehbar dar.",
+			"lessons": [
+				"dfos11-informieren-materialien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson informs on the basis of different materials about subject-specific and everyday topics."
+		},
+		{
+			"id": "3.3.3",
+			"lb": 3,
+			"section": "3.3",
+			"position": 3,
+			"competence": "informieren mit zum Schreibauftrag passender Schwerpunktsetzung über den Inhalt anspruchsvollerer pragmatischer Texte. Sie arbeiten dabei Thema, Kernaussagen und Intention heraus.",
+			"lessons": [
+				"dfos11-informieren-pragmatisch"
+			],
+			"status": "implemented",
+			"evidence": "The lesson informs about the content of demanding pragmatic texts: topic, core statements and intention."
+		},
+		{
+			"id": "3.3.4",
+			"lb": 3,
+			"section": "3.3",
+			"position": 4,
+			"competence": "interpretieren – unter Einbezug von literarischem Vorwissen und ggf. Zusatzmaterialien (z. B. zu Entstehungskontext oder thematischen Hintergründen) – anspruchsvollere literarische Texte, indem sie Charakterhypothesen formulieren und diese nachvollziehbar begründen.",
+			"lessons": [
+				"dfos11-interpretieren-charakterhypothese"
+			],
+			"status": "implemented",
+			"evidence": "The lesson interprets literary texts with character hypotheses and justifies them."
+		},
+		{
+			"id": "3.3.5",
+			"lb": 3,
+			"section": "3.3",
+			"position": 5,
+			"competence": "informieren angemessen abstrahiert über Inhalt, thematische Aspekte und für das Verständnis relevante Gestaltungsmerkmale epischer und ggf. szenisch-dialogischer Texte. Sie arbeiten dabei innere und äußere Handlung heraus.",
+			"lessons": [
+				"dfos11-informieren-epik"
+			],
+			"status": "implemented",
+			"evidence": "The lesson informs in an appropriately abstract way about content, themes and design features of epic texts, including inner and outer action."
+		},
+		{
+			"id": "3.3.6",
+			"lb": 3,
+			"section": "3.3",
+			"position": 6,
+			"competence": "analysieren in epischen sowie ggf. szenisch-dialogischen Texten mit zur eigenen Interpretation passender Schwerpunktsetzung die Gestaltung von Figuren und ggf. ihre Beziehungen und berücksichtigen auch ausgewählte sprachlich-stilistische Mittel, um zu einer schlüssigen Gesamtdeutung zu gelangen.",
+			"lessons": [
+				"dfos11-figurenanalyse-gesamtdeutung"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses figures and their relations with selected stylistic means and arrives at an overall interpretation."
+		},
+		{
+			"id": "3.3.7",
+			"lb": 3,
+			"section": "3.3",
+			"position": 7,
+			"competence": "gestalten im Rahmen einer handlungs- und produktionsorientierten Auseinandersetzung mit Literatur reflektiert eigene erzählende oder szenisch-dialogische Texte, indem sie Inhalt und Strukturelemente von literarischen Texten stimmig aufgreifen und Leerstellen kreativ ausfüllen.",
+			"lessons": [
+				"dfos11-produktiv-szenisch-schreiben"
+			],
+			"status": "implemented",
+			"evidence": "The lesson writes own narrative or scenic-dialogic texts that take up content and structure of a literary text and fill gaps."
+		},
+		{
+			"id": "4.1.1",
+			"lb": 4,
+			"section": "4.1",
+			"position": 1,
+			"competence": "unterscheiden und reflektieren Merkmale und Funktionen von verschiedenen Sprach- sowie Stilebenen (z. B. Sprachcodes der Jugendsprache, Dialekt, Soziolekt) und vertiefen so ihr Sprachbewusstsein auch im Hinblick auf die (bewusste) Herstellung von Zugehörigkeit und Ausgrenzung.",
+			"lessons": [
+				"dfos11-stilebenen-zugehoerigkeit"
+			],
+			"status": "implemented",
+			"evidence": "The lesson distinguishes language and style levels such as youth language, dialect and sociolect and works on belonging and exclusion."
+		},
+		{
+			"id": "4.1.2",
+			"lb": 4,
+			"section": "4.1",
+			"position": 2,
+			"competence": "analysieren spezifische sprachliche Strategien moderner digitaler Medienformate (z. B. Storytelling, Influencer-Kommunikation) im politischen, gesellschaftlichen, kommerziellen oder zwischenmenschlichen Kontext.",
+			"lessons": [
+				"dfos11-digitale-sprachstrategien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses linguistic strategies of digital formats such as storytelling and influencer communication."
+		},
+		{
+			"id": "4.1.3",
+			"lb": 4,
+			"section": "4.1",
+			"position": 3,
+			"competence": "beobachten eigenes und fremdes Gesprächsverhalten (z. B. bei Debatten) und untersuchen und reflektieren Aspekte gelingender bzw. misslingender Kommunikation auf verbaler, paraverbaler und nonverbaler Ebene.",
+			"lessons": [
+				"dfos11-gespraechsverhalten-kommunikation"
+			],
+			"status": "supported",
+			"evidence": "The lesson observes conversation behaviour and analyses the verbal, paraverbal and nonverbal levels with example transcripts; observing real conversations stays in class."
+		},
+		{
+			"id": "4.2.1",
+			"lb": 4,
+			"section": "4.2",
+			"position": 1,
+			"competence": "analysieren Texte im Hinblick auf Textprozeduren bzw. Textkohärenz, um das Textverständnis zu sichern und ihre Erkenntnisse bei der Gestaltung eigener Textprodukte reflektiert anzuwenden.",
+			"lessons": [
+				"dfos11-textkohaerenz-prozeduren"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses text procedures and text coherence and applies the findings to own texts."
+		},
+		{
+			"id": "4.2.2",
+			"lb": 4,
+			"section": "4.2",
+			"position": 2,
+			"competence": "analysieren Sprache in unterschiedlichen Kontexten auf der Basis eines gesicherten Grammatikwissens sowie semantischer Kategorien, um ihr Bewusstsein für sprachliche Gestaltungsmöglichkeiten und deren Wirkung weiterzuentwickeln.",
+			"lessons": [
+				"dfos11-grammatik-semantik-kontext"
+			],
+			"status": "implemented",
+			"evidence": "The lesson analyses language in different contexts with grammatical knowledge and semantic categories."
+		},
+		{
+			"id": "4.2.3",
+			"lb": 4,
+			"section": "4.2",
+			"position": 3,
+			"competence": "erweitern selbständig ihren aktiven und passiven Wortschatz sowie ihr Ausdrucksvermögen, indem sie sich neue Begriffe durch passende Strategien erschließen, z. B. Synonyme/Antonyme, Wortfelder, Bedeutungsklärung.",
+			"lessons": [
+				"dfos11-wortschatz-strategien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson extends the vocabulary with synonyms, antonyms, word fields and meaning clarification."
+		},
+		{
+			"id": "4.3.1",
+			"lb": 4,
+			"section": "4.3",
+			"position": 1,
+			"competence": "kennen den Wert orthografisch und grammatikalisch korrekten und stilistisch angemessenen Schreibens für die Vermittlung von Inhalten.",
+			"lessons": [
+				"dfos11-rechtschreibung-wert"
+			],
+			"status": "implemented",
+			"evidence": "The lesson shows the value of orthographically and grammatically correct, stylistically appropriate writing for conveying content."
+		},
+		{
+			"id": "4.3.2",
+			"lb": 4,
+			"section": "4.3",
+			"position": 2,
+			"competence": "wenden ihre differenzierten Kenntnisse der Orthografie und des grammatikalischen Systems bei der Produktion eigener Texte an und setzen dabei Rechtschreibstrategien und Methoden der Fehleranalyse ein, z. B. die Reflexion orthografischer Besonderheiten.",
+			"lessons": [
+				"dfos11-fehleranalyse-strategien"
+			],
+			"status": "implemented",
+			"evidence": "The lesson applies orthography and grammar, uses spelling strategies and methods of error analysis."
+		},
+		{
+			"id": "4.3.3",
+			"lb": 4,
+			"section": "4.3",
+			"position": 3,
+			"competence": "verfassen ihre Texte stilistisch treffend und achten auf eine angemessene Wortwahl.",
+			"lessons": [
+				"dfos11-stil-wortwahl"
+			],
+			"status": "implemented",
+			"evidence": "The lesson formulates with a fitting style and an appropriate choice of words."
+		},
+		{
+			"id": "4.3.4",
+			"lb": 4,
+			"section": "4.3",
+			"position": 4,
+			"competence": "nutzen auch KI-gestützte Anwendungen, um an individuellen Fehlerschwerpunkten zu arbeiten.",
+			"lessons": [
+				"dfos11-ki-fehlerschwerpunkte"
+			],
+			"status": "implemented",
+			"evidence": "The lesson uses AI-supported applications to work on individual error focuses and checks their output."
+		}
+	],
+	"neighbours": [],
+	"neighbours_note": "The LehrplanPLUS page for Deutsch 11 at the FOS links FOS 12 and 13 plans for other subjects only; the paths fachlehrplan/fos/12/deutsch and fachlehrplan/fos/13/deutsch answer with the start page, so this package pins no neighbouring Deutsch snapshot.",
+	"hours_note": "The official plan states no lesson hours per Lernbereich.",
+	"optional_lessons": []
+}
