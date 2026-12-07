@@ -329,7 +329,7 @@ export const LAW = place(
       title: "Recht im Wandel: Antworten auf die Digitalisierung",
       intro: "Gesetze aus dem 20. Jahrhundert kannten weder Apps noch künstliche Intelligenz. Wie hält das Recht Schritt?",
       paragraphs: [
-        "Recht ist nicht starr. Es entwickelt sich fort, wenn sich Gesellschaft und Technik ändern. Das geschieht auf zwei Wegen: Der **Gesetzgeber** beschließt neue oder geänderte Gesetze, und die **Gerichte** legen bestehende Gesetze für neue Fälle aus. Beispiel: 2014 entschied der Europäische Gerichtshof, dass Suchmaschinen Links zu veralteten persönlichen Informationen auf Antrag unter bestimmten Umständen entfernen müssen. Dieses „Recht auf Vergessenwerden“ wurde später als Recht auf Löschung in die Datenschutz-Grundverordnung aufgenommen.",
+        "Recht ist nicht starr. Es entwickelt sich fort, wenn sich Gesellschaft und Technik ändern. Das geschieht auf zwei Wegen: Der **Gesetzgeber** beschließt neue oder geänderte Gesetze, und die **Gerichte** legen bestehende Gesetze für neue Fälle aus. Beispiel: Seit 2012 beriet die EU über eine Datenschutz-Grundverordnung, die schon im Entwurf ein Recht auf Löschung vorsah. 2014 legte der Europäische Gerichtshof das damals geltende Datenschutzrecht so aus, dass Suchmaschinen Links zu veralteten persönlichen Informationen auf Antrag unter bestimmten Umständen entfernen müssen. Seit 2018 regelt die Datenschutz-Grundverordnung dieses Recht ausdrücklich („Recht auf Vergessenwerden“, Art. 17); das Urteil hat die Regel mitgeprägt.",
         "Die Digitalisierung hat besonders viel neues Recht hervorgebracht, häufig auf Ebene der Europäischen Union. Die **Datenschutz-Grundverordnung** (DSGVO) gilt seit 2018: Personenbezogene Daten dürfen nur für festgelegte Zwecke und auf rechtlicher Grundlage verarbeitet werden, und Betroffene haben Rechte auf Auskunft, Berichtigung und Löschung. Das **Gesetz über digitale Dienste** (Digital Services Act) verpflichtet Plattformen, gemeldete illegale Inhalte zu prüfen und Werbung transparent zu machen. Die **KI-Verordnung** der EU teilt Anwendungen künstlicher Intelligenz nach ihrem Risiko ein: Manche Praktiken sind verboten, Hochrisiko-Anwendungen müssen strenge Anforderungen erfüllen, und künstlich erzeugte Inhalte müssen in bestimmten Fällen gekennzeichnet werden. Auch das BGB regelt inzwischen Verträge über digitale Produkte wie Apps und Streamingdienste.",
         "Neues Recht muss dieselben Prüfsteine bestehen wie altes: Erfüllt es die Funktionen des Rechts, achtet es die Grundrechte und schafft es einen gerechten Ausgleich? Beim Datenschutz etwa stehen das Recht auf informationelle Selbstbestimmung und die Interessen von Unternehmen an Daten gegeneinander. Kritiker bemängeln zu viel Bürokratie für kleine Firmen, Befürworter betonen den Schutz der Nutzer. Das Recht hinkt der Technik oft hinterher; zu frühe Regeln können aber Innovation behindern.",
       ],
@@ -374,13 +374,13 @@ export const LAW = place(
             "Was kann Lena verlangen?",
             "Die Löschung des Links bei der Suchmaschine, gestützt auf ihr Recht auf Löschung",
             "Dass die Suchmaschine allen Bewerbern einen Ausgleich zahlt",
-            "Die DSGVO kennt ein Recht auf Löschung, das der EuGH zuvor als „Recht auf Vergessenwerden“ entwickelt hatte.",
+            "Art. 17 DSGVO regelt das Recht auf Löschung („Recht auf Vergessenwerden“); schon 2014 hatte der EuGH Betroffenen einen solchen Anspruch gegen Suchmaschinen zugesprochen.",
           ),
           decide(
             "Wie ist dieses Recht entstanden?",
-            "Zuerst durch ein Urteil des Europäischen Gerichtshofs, dann durch die Gesetzgebung der EU",
+            "Durch ein Urteil des Europäischen Gerichtshofs und durch die Datenschutz-Grundverordnung der EU",
             "Durch eine Volksabstimmung in Deutschland",
-            "Ein Beispiel für Rechtsfortbildung erst durch Gerichte, dann durch den Gesetzgeber.",
+            "Rechtsprechung und Gesetzgebung haben das Recht hier gemeinsam fortentwickelt: Der EuGH legte 2014 das alte Recht aus, die DSGVO regelt es seit 2018 ausdrücklich.",
           ),
         ],
         "Das Recht hat auf ein neues Problem reagiert. Abzuwägen bleibt im Einzelfall das öffentliche Interesse an Information gegen Lenas Persönlichkeitsrecht.",
@@ -389,7 +389,7 @@ export const LAW = place(
         1: write(
           "Erkläre an einem Beispiel, wie sich Recht infolge der Digitalisierung weiterentwickelt hat.",
           ["Welches Problem gab es vorher?", "Wer hat darauf reagiert: Gericht oder Gesetzgeber?"],
-          "Früher konnten Suchmaschinen alte persönliche Informationen unbegrenzt auffindbar machen. 2014 entschied der Europäische Gerichtshof, dass Betroffene unter bestimmten Umständen die Entfernung solcher Links verlangen können. Später nahm die EU ein Recht auf Löschung in die Datenschutz-Grundverordnung auf. So entwickelte sich das Recht zuerst durch die Rechtsprechung, dann durch Gesetzgebung fort.",
+          "Früher konnten Suchmaschinen alte persönliche Informationen unbegrenzt auffindbar machen. 2014 legte der Europäische Gerichtshof das damalige Datenschutzrecht so aus, dass Betroffene unter bestimmten Umständen die Entfernung solcher Links verlangen können. Die Datenschutz-Grundverordnung, über die die EU seit 2012 beriet, regelt das Recht auf Löschung seit 2018 ausdrücklich. So haben Rechtsprechung und Gesetzgebung das Recht gemeinsam fortentwickelt.",
           ["Beschreibt das neue Problem", "Nennt die rechtliche Reaktion", "Unterscheidet Rechtsprechung und Gesetzgebung"],
         ),
         2: write(

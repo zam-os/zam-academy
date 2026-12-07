@@ -505,7 +505,7 @@ export const ORDER = place({ WWG: "1", andere: "1" }, [
     title: "Umverteilung: Steuern, Abgaben und soziale Sicherung",
     intro: "Vom Bruttolohn bis zum Kontostand verschwindet ein guter Teil. Wohin, und warum nicht bei allen gleich viel?",
     paragraphs: [
-      "Der Markt verteilt Einkommen nach Leistung und Marktwert (**Primärverteilung**). Der Staat korrigiert diese Verteilung über Steuern, Abgaben und Sozialleistungen (**Sekundärverteilung**). Die wichtigste Steuer dafür ist die **Einkommensteuer**. Sie folgt einem **progressiven Tarif**: Das Existenzminimum bleibt steuerfrei (Grundfreibetrag), danach steigt der Steuersatz von 14 % auf bis zu 42 %, für sehr hohe Einkommen 45 %. Der **Grenzsteuersatz** gilt für den nächsten verdienten Euro, der **Durchschnittssteuersatz** gibt an, welcher Anteil des ganzen Einkommens als Steuer abgeht. Er liegt immer unter dem Grenzsteuersatz.",
+      "Der Markt verteilt Einkommen nach Leistung und Marktwert (**Primärverteilung**). Der Staat korrigiert diese Verteilung über Steuern, Abgaben und Sozialleistungen (**Sekundärverteilung**). Die wichtigste Steuer dafür ist die **Einkommensteuer**. Sie folgt einem **progressiven Tarif**: Das Existenzminimum bleibt steuerfrei (Grundfreibetrag), danach steigt der Steuersatz von 14 % auf bis zu 42 %, für sehr hohe Einkommen 45 %. Der **Grenzsteuersatz** gilt für den nächsten verdienten Euro, der **Durchschnittssteuersatz** gibt an, welcher Anteil des ganzen Einkommens als Steuer abgeht. Oberhalb des Grundfreibetrags liegt er immer unter dem Grenzsteuersatz.",
       "Neben Steuern zahlen Beschäftigte **Sozialversicherungsbeiträge** für Renten-, Kranken-, Pflege- und Arbeitslosenversicherung; Arbeitgeber zahlen in der Regel die Hälfte dazu und die Unfallversicherung allein. Beiträge richten sich nach dem Lohn bis zu einer Obergrenze. Beispiel: Ein Angestellter verdient im Modell 3 500 € brutto im Monat. Davon gehen etwa 21 % Sozialbeiträge ab (735 €) und im Modell 400 € Lohnsteuer. Netto bleiben 2 365 €. Kauft er davon ein, zahlt er zusätzlich Umsatzsteuer, meist 19 % oder 7 % auf den Nettopreis.",
       "Umverteilung geschieht auch über Leistungen: Kindergeld, Wohngeld, die Grundsicherung oder Zuschüsse zur Rente. Sie hilft denen, die am Markt wenig verdienen, und sichert Lebensrisiken ab. Gleichzeitig mindern hohe Abgaben den Anreiz, mehr zu arbeiten oder zu investieren. Die aktuellen Grenzbeträge und Beitragssätze ändern sich fast jedes Jahr; der Steuerrechner des Bundesfinanzministeriums zeigt sie.",
     ],
@@ -889,7 +889,7 @@ export const ORDER = place({ WWG: "1", andere: "1" }, [
           "Wie stark ist die Wirtschaft real ungefähr gewachsen?",
           "Um rund 1 %",
           "Um 9 %",
-          "Wachstum in Mengen ≈ 5 % − 4 % = 1 %. Genau: 1,05 : 1,04 ≈ 1,0096.",
+          "Wachstum in Mengen ≈ 5 % − 4 % = 1 %. Genau: 1,05 : 1,04 ≈ 1,0096, also ein Wachstum von rund 0,96 %.",
         ),
       ],
       "Für Wachstum zählt das reale BIP. Eine nominale Zahl ohne Preisbereinigung übertreibt das Wachstum in Zeiten hoher Inflation.",

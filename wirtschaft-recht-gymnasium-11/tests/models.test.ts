@@ -6,7 +6,7 @@ import { createRng } from "../src/exercises/rng";
 import { clampState, goalsReached, initialState } from "../src/labs/engine";
 import { dominantA, isNash, isPareto, lemons, portfolio } from "../src/labs/games";
 import { demand, equilibrium, supply, triangle } from "../src/labs/markets";
-import { apparentGrowth, averageRate, circularFlow, externality, gdp, goodType, growthPath, incomeTax, marginalRate } from "../src/labs/order";
+import { apparentGrowth, averageRate, circularFlow, externality, gdp, goodType, growthPath, incomeTax, KREISLAUF, marginalRate } from "../src/labs/order";
 import { goalsOf, LABS } from "../src/labs/registry";
 import { exchange, ricardo, tariff } from "../src/labs/trade";
 
@@ -90,6 +90,33 @@ describe("interactive models", () => {
             expect(f.saving).toBe(s.i + (g - t) + (offen ? x - 60 : 0));
             expect(f.y).toBe(f.saving + s.c + t);
           }
+  });
+
+  it("states in every circular-flow note only what the numbers show", () => {
+    let checked = 0;
+    const seen = new Set<string>();
+    for (const offen of [0, 1])
+      for (const c of [150, 300])
+        for (const i of [20, 60, 100])
+          for (const g of [40, 90, 140])
+            for (const t of [40, 90, 140])
+              for (const x of [0, 60, 120])
+                for (const m of [0, 60, 120]) {
+                  const s = { offen, c, i, g, t, x, m };
+                  const f = circularFlow(s);
+                  const note = KREISLAUF.view(s).note ?? "";
+                  const deficit = g - t;
+                  if (note.includes("größer als Investitionen und Staatsdefizit")) expect(f.saving).toBeGreaterThan(i + deficit);
+                  if (note.includes("kleiner als Investitionen und Staatsdefizit")) expect(f.saving).toBeLessThan(i + deficit);
+                  if (note.includes("um das Defizit größer als die Investitionen")) expect(f.saving - i).toBe(deficit);
+                  if (note.includes("um den Überschuss kleiner als die Investitionen")) expect(i - f.saving).toBe(-deficit);
+                  if (note.includes("S = I")) expect(f.saving).toBe(i);
+                  expect(note).not.toMatch(/weniger übrig/);
+                  seen.add(note);
+                  checked++;
+                }
+    expect(checked).toBe(2 * 2 * 3 ** 5);
+    expect(seen.size).toBe(6);
   });
 
   it("lets saving above the depreciation rate grow output and below it shrink", () => {

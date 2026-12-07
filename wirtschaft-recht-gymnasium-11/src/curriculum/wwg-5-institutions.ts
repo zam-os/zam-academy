@@ -419,7 +419,7 @@ export const INSTITUTIONS = place({ WWG: "5" }, [
     terms: [
       term("Wiederholtes Spiel", "Dasselbe Spiel wird mehrfach mit denselben Spielern gespielt; künftige Reaktionen beeinflussen heutige Entscheidungen."),
       term("Tit for Tat", "Strategie, die zuerst kooperiert und danach den letzten Zug des Gegenübers wiederholt."),
-      term("Kronzeugenregelung", "Regel im Kartellrecht, nach der ein Kartellmitglied, das als Erstes die Absprache aufdeckt, auf Straffreiheit hoffen kann."),
+      term("Kronzeugenregelung", "Regel im Kartellrecht, nach der ein Kartellmitglied, das als Erstes die Absprache aufdeckt, auf den Erlass des Bußgelds hoffen kann."),
     ],
     visual: sequence(
       "Wie Institutionen Kooperation ermöglichen",

@@ -332,12 +332,14 @@ export const KREISLAUF: LabDef = {
         f.saving < 0
           ? "Die Haushalte geben mehr aus, als sie nach Steuern verdienen: Sie entsparen, also lösen sie Ersparnisse auf oder nehmen Kredite auf."
           : f.open && f.trade > 0
-            ? "Das Inland verkauft mehr ans Ausland, als es von dort kauft. Die Ersparnis reicht für Investitionen und Staat und fließt zum Teil als Kredit ins Ausland."
+            ? "Das Inland verkauft mehr ans Ausland, als es von dort kauft. Die Ersparnis ist größer als Investitionen und Staatsdefizit zusammen: Der Rest fließt als Kredit ins Ausland."
             : f.open && f.trade < 0
-              ? "Das Inland kauft mehr im Ausland, als es dorthin verkauft. Das Ausland finanziert die Lücke: Die inländische Ersparnis ist kleiner als die Investitionen."
+              ? "Das Inland kauft mehr im Ausland, als es dorthin verkauft. Das Ausland gibt Kredit: Die inländische Ersparnis ist kleiner als Investitionen und Staatsdefizit zusammen."
               : f.budget < 0
-                ? "Der Staat gibt mehr aus, als er einnimmt. Er leiht sich die Differenz bei den Banken, also aus der Ersparnis der Haushalte. Für Investitionen bleibt entsprechend weniger übrig."
-                : "Jeder Euro, den die Haushalte nicht konsumieren und nicht als Steuer zahlen, wird gespart. Über die Banken wird diese Ersparnis zu Investitionen oder zu Krediten an den Staat.",
+                ? "Der Staat gibt mehr aus, als er einnimmt, und leiht sich die Differenz bei den Banken. Die Investitionen stellst du selbst ein: Die Ersparnis ist um das Defizit größer als die Investitionen, denn die Staatsausgaben erhöhen auch das Einkommen. Ob ein hoher Kreditbedarf des Staates in Wirklichkeit private Investitionen verdrängt, bildet dieses Modell nicht ab."
+                : f.budget > 0
+                  ? "Der Staat nimmt mehr ein, als er ausgibt. Sein Überschuss steht über die Banken für Investitionen bereit: Die Ersparnis der Haushalte ist um den Überschuss kleiner als die Investitionen."
+                  : "Jeder Euro, den die Haushalte nicht konsumieren und nicht als Steuer zahlen, wird gespart. Bei ausgeglichenem Staatshaushalt und Außenhandel wird diese Ersparnis über die Banken genau zu den Investitionen: S = I.",
     };
   },
 };
