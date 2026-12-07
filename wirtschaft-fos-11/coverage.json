@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "checked": "2026-12-07",
+  "curriculum": {
+    "BWL": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/betriebswirtschaftslehre",
+    "VWL": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/volkswirtschaftslehre"
+  },
+  "curriculum_sha256": {
+    "BWL": "810994a116eee8e77bf8c55cd0ebde1ad4448fd18e15458e3e1786e3ee95ca29",
+    "VWL": "ce6f2d1b5e3a50d768f5d3cc293b23491e268d1c2cb7808a11a2e014148154f1"
+  },
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "wirtschaft",
+  "tracks": {
+    "W": "Wirtschaft (W)"
+  },
+  "core_lessons": 35,
+  "optional_lessons": [],
+  "scope_note": "Ein Paket für die beiden profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule, Jahrgangsstufe 11. Betriebswirtschaftslehre (BWL): Fachlehrplan gültig ab Schuljahr 2026/27, vier Lernbereiche mit 23 Kompetenzerwartungen (ca. 84 Stunden). Der ältere Fachlehrplan Betriebswirtschaftslehre/Rechnungswesen (BwR, gültig ab 2017/18, fünf Lernbereiche mit Personal und Geschäftsbuchführung) gilt für die auslaufenden Kohorten und ist nicht Grundlage dieses Pakets; der aktuelle BWL-Plan verlangt keine Buchungssätze, sondern die Analyse von Bilanz und GuV. Volkswirtschaftslehre (VWL): Fachlehrplan gültig ab 2017/18, drei Lernbereiche mit zwölf Kompetenzerwartungen (ca. 56 Stunden); ein neuerer VWL-Fachlehrplan ist auf LehrplanPLUS nicht veröffentlicht, dieser Plan ist für die Jahrgangsstufe 11 weiterhin gültig. Beide Seiten wurden am 7.12.2026 direkt abgerufen (keine Archivfassung); die SHA-256-Werte beziehen sich auf die LF-normalisierten Snapshots in tests/fixtures. Die 35 Kompetenzerwartungen stehen wortgleich wie auf den Seiten (Prüfung: 23 BWL-Zeilen und 12 VWL-Zeilen, 0 nicht gefunden); das nicht umbrechende Trennzeichen U+2011 in „Gewinn‑ und Verlustrechnung“ ist übernommen. Alle Zeilen tragen den Status „implemented“; was nur im Kurs geschehen kann (eigene Recherche in aktuellen Originalquellen, Diskussionen, eigene Tabellenkalkulationssoftware), steht in den Nachweisen und in outside_app. Die Jahrgangsstufe 11 ist nicht Gegenstand der Abschlussprüfung; die Zelle bindet exam_relevant: false. Lehrervideos enthält das Paket nicht.",
+  "rows": [
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "erläutern unter Einbezug persönlicher und ggf. beruflicher Vorerfahrungen die Struktur eines Industriebetriebs über dessen funktionalen Aufbau mithilfe eines Organigramms.",
+      "lessons": [
+        "bw1-funktionsbereiche"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-funktionsbereiche: Grundfunktionen (Materialwirtschaft, Produktion, Absatz) und Querschnittsfunktionen (Finanzwirtschaft, Rechnungswesen, Controlling, Personalwirtschaft, Unternehmensführung); Organigramm der fiktiven Isarwerk AG; Fallwerkstatt ordnet Aufgaben den Funktionsbereichen zu."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "analysieren, wie durch das Zusammenwirken der Funktionsbereiche die betrieblichen Produktionsfaktoren im Sinne einer Leistungserstellung kombiniert werden.",
+      "lessons": [
+        "bw1-produktionsfaktoren"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-produktionsfaktoren: Elementarfaktoren (Betriebsmittel, Werkstoffe mit Roh-, Hilfs- und Betriebsstoffen sowie Fremdbauteilen, ausführende Arbeit) und dispositiver Faktor; Leistungserstellung als Kombination der Faktoren; Fallwerkstatt und eigene Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "grenzen Unternehmensziele aus geeigneten analogen oder digitalen Quellen voneinander ab. Dabei berücksichtigen sie auch das Regelwerk für die Berichterstattung zu Nachhaltigkeitsthemen.",
+      "lessons": [
+        "bw1-ziele"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-ziele: ökonomische (monetäre und nicht monetäre), soziale und ökologische Ziele; ESG-Kriterien, ESRS und doppelte Wesentlichkeitsanalyse, SMART; Quellenauszüge eines fiktiven Geschäfts- und Nachhaltigkeitsberichts. Die eigene Recherche in aktuellen Originalberichten bleibt im Unterricht; die App verlinkt offizielle Quellen."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 1,
+      "competence": "analysieren Zielbeziehungen und entscheiden sich bei Zielkonflikten begründet.",
+      "lessons": [
+        "bw1-zielkonflikte"
+      ],
+      "status": "implemented",
+      "evidence": "bw1-zielkonflikte: Zielharmonie, Zielkonflikt und Zielindifferenz; begründete Prioritätensetzung in Fallwerkstatt und eigener Begründung auf zwei Niveaus."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "werten die Ergebnisse einer vorliegenden ABC-Analyse aus, um zu entscheiden, ob Werkstoffe fertigungssynchron oder auf Vorrat beschafft werden.",
+      "lessons": [
+        "bw2-abc"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-abc: Auswertung einer vorliegenden ABC-Analyse (Wert- und Mengenanteile, Klassen A, B, C) im Labor abc; Entscheidung über Vorratsbeschaffung oder fertigungssynchrone Beschaffung (Just-in-Time: Möglichkeiten und Grenzen). Eine Erstellung der Analyse verlangt der Lehrplan nicht."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "berechnen den Einstandspreis mithilfe der einfachen Bezugskalkulation.",
+      "lessons": [
+        "bw2-bezugskalkulation"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-bezugskalkulation: einfache Bezugskalkulation (Listeneinkaufspreis − Rabatt = Zieleinkaufspreis − Skonto = Bareinkaufspreis + Bezugskosten = Einstandspreis); Generator bezug auf zwei Niveaus, Labor bezug."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "ermitteln die Höhe der optimalen Bestellmenge bei Vorratsbeschaffung unter Berücksichtigung von Lagerhaltungskosten und Bestellkosten.",
+      "lessons": [
+        "bw2-bestellmenge"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-bestellmenge: optimale Bestellmenge bei Vorratsbeschaffung rechnerisch, tabellarisch und grafisch im Labor bestellmenge (Bestellkosten, Lagerhaltungskosten, Gesamtkosten); Generator bestellmenge."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "analysieren mithilfe der Nutzwertanalyse (Scoring-Modell) den Beschaffungsmarkt auch unter Zuhilfenahme von ESG-Kriterien.",
+      "lessons": [
+        "bw2-nutzwertanalyse"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-nutzwertanalyse: Nutzwertanalyse (Scoring-Modell) mit Kriterien, Gewichtung und Punkten; Beschaffungsmarktanalyse mittels Lieferanten-Matrix und ESG-Kriterien (z. B. Umweltverschmutzung, Arbeitsbedingungen); Labor nutzwert, Generator nutzwert."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 2,
+      "competence": "analysieren die Lagerhaltung anhand ausgewählter Kennzahlen und diskutieren Maßnahmen zu deren Verbesserung.",
+      "lessons": [
+        "bw2-lagerkennzahlen"
+      ],
+      "status": "implemented",
+      "evidence": "bw2-lagerkennzahlen: durchschnittlicher Lagerbestand, Lagerumschlagshäufigkeit und durchschnittliche Lagerdauer; Generator lager; Maßnahmen zur Verbesserung (Just-in-Time, Bestandssenkung) in Fallwerkstatt und eigener Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "erklären die Notwendigkeit des externen sowie des internen Rechnungswesens und die Unterschiede zwischen den beiden Rechnungskreisen.",
+      "lessons": [
+        "bw3-rechnungskreise"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-rechnungskreise: Zweck, Informationsgehalt, Adressaten und gesetzliche Grundlagen des externen Rechnungswesens gegenüber dem internen (Planung, Steuerung, Kontrolle); Fallwerkstatt ordnet Aufgaben den beiden Rechnungskreisen zu."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "stellen auf Basis gesetzlicher Grundlagen die Vermögenswerte (Mittelverwendung) und das Kapital (Mittelherkunft) einer Aktiengesellschaft in der Bilanz dar und begründen dabei die Gültigkeit der Bilanzgleichung.",
+      "lessons": [
+        "bw3-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-bilanz: Bilanz einer Aktiengesellschaft, Aktiva als Mittelverwendung und Passiva als Mittelherkunft, Bilanzgleichung; Gliederung nach Liquidität und Fristigkeit (§§ 242, 266 HGB); Generator bilanz."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "analysieren Wertveränderungen des Vermögens und der Schulden in der Bilanz.",
+      "lessons": [
+        "bw3-bilanzveraenderungen"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-bilanzveraenderungen: Aktivtausch, Passivtausch, Aktiv-Passiv-Minderung (Bilanzverkürzung) und Aktiv-Passiv-Mehrung (Bilanzverlängerung); Labor bilanz zeigt die Wirkung auf Bilanzsumme und Eigenkapital; Generator bilanzart."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "unterscheiden zwischen erfolgsneutralen und erfolgswirksamen Geschäftsvorfällen und erläutern deren Auswirkungen auf Bilanz und Gewinn‑ und Verlustrechnung.",
+      "lessons": [
+        "bw3-erfolgswirksam"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-erfolgswirksam: erfolgsneutrale und erfolgswirksame Geschäftsvorfälle und ihre Auswirkungen auf Bilanz und Gewinn- und Verlustrechnung; Generator erfolg, Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "ermitteln mithilfe des Umsatzkostenverfahrens das Gesamtergebnis in Staffelform nach HGB und erklären wesentliche Einflussfaktoren.",
+      "lessons": [
+        "bw3-guv"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-guv: Umsatzkostenverfahren in Staffelform nach HGB (§ 275): Umsatzerlöse − Herstellungskosten = Bruttoergebnis vom Umsatz, − Vertriebs- und Verwaltungskosten ± sonstiges Ergebnis = Betriebsergebnis, ± Finanzergebnis − Steuern = Jahresüberschuss oder Jahresfehlbetrag; Labor guv, Generator guv; wesentliche Einflussfaktoren in der eigenen Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "analysieren den Zusammenhang zwischen GuV und Bilanz.",
+      "lessons": [
+        "bw3-guv-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-guv-bilanz: Zusammenhang zwischen GuV und Bilanz, Jahresüberschuss als Eigenkapitalveränderung; Generator ek (Eigenkapitalentwicklung einer AG), Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 3,
+      "competence": "erläutern das System der Umsatzsteuer und berechnen Warenwert, Umsatzsteuer sowie den Rechnungsbetrag.",
+      "lessons": [
+        "bw3-umsatzsteuer"
+      ],
+      "status": "implemented",
+      "evidence": "bw3-umsatzsteuer: System der Umsatzsteuer (indirekte Steuer, Endverbraucher, Vorsteuerabzug, Zahllast); Warenwert, Umsatzsteuer (19 und 7 Prozent) und Rechnungsbetrag; Generator ust."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "grenzen die im internen Rechnungswesen anfallenden Kosten und Leistungen von den im externen Rechnungswesen erfassten Aufwendungen und Erträgen ab und erläutern dadurch die unterschiedlichen Zielsetzungen von Betriebs- und Gesamtergebnisrechnung.",
+      "lessons": [
+        "bw4-abgrenzung"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-abgrenzung: Kosten und Leistungen des internen Rechnungswesens gegenüber Aufwendungen und Erträgen des externen; Grund-, Anders- und Zusatzkosten, Grundleistungen; neutrale Aufwendungen und Erträge; unterschiedliche Zielsetzungen von Betriebs- und Gesamtergebnisrechnung; Generator kalkkosten (kalkulatorische Abschreibung, kalkulatorische Zinsen, Unternehmerlohn)."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "unterscheiden die in einem Unternehmen anfallenden Kosten nach der Zurechenbarkeit auf die Kostenträger.",
+      "lessons": [
+        "bw4-kostenarten"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-kostenarten: Einzelkosten, Sondereinzelkosten der Fertigung und des Vertriebs sowie Gemeinkosten; Zurechenbarkeit auf die Kostenträger; Generator kostenarten, Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "bestimmen geeignete Verteilungsschlüssel, mit deren Hilfe sie die tatsächlich angefallenen Gemeinkosten verursachungsgerecht auf die Kostenstellen des Unternehmens verteilen und ermitteln die entsprechenden Zuschlagssätze.",
+      "lessons": [
+        "bw4-bab"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-bab: ein- und mehrstufiger Betriebsabrechnungsbogen mit maximal fünf Hauptkostenstellen und einfacher Kostenumlage ohne gegenseitige Verrechnung; Verteilungsschlüssel und Zuschlagssätze; differenzierte Erfassung der Fertigungsgemeinkosten in lohn- und maschinenabhängige Kosten; Labor bab, Generator bab."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "berechnen unter Berücksichtigung der kalkulatorischen Kosten den Maschinenstundensatz.",
+      "lessons": [
+        "bw4-maschinenstundensatz"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-maschinenstundensatz: kalkulatorische Abschreibung vom Wiederbeschaffungswert, kalkulatorische Zinsen, Raumkosten, Energiekosten, Instandhaltungskosten und sonstige fixe Maschinenkosten je Maschinenlaufstunde; Labor maschine, Generator maschine."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "berechnen mit gegebenen Gemeinkostenzuschlagssätzen die Gemeinkosten der Vorkalkulation und analysieren die Abweichungen zu den tatsächlich angefallenen Gemeinkosten.",
+      "lessons": [
+        "bw4-abweichungen"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-abweichungen: Gemeinkosten der Vorkalkulation mit gegebenen Gemeinkostenzuschlagssätzen und Analyse der Abweichungen zu den tatsächlich angefallenen Gemeinkosten; Generator abweichung."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "ermitteln den vorkalkulierten und tatsächlichen Erfolg des Unternehmens.",
+      "lessons": [
+        "bw4-erfolg"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-erfolg: Kostenträgerzeitrechnung (kurzfristige Erfolgsrechnung) mit vorkalkuliertem und tatsächlichem Erfolg des Unternehmens, Umsatzergebnis und Betriebsergebnis; Generator ker."
+    },
+    {
+      "track": "W",
+      "subject": "bwl",
+      "lb": 4,
+      "competence": "ermitteln mithilfe einer vollständigen Angebotskalkulation den Angebotspreis (Listenverkaufspreis) je Stück, der die Selbstkosten des Kostenträgers deckt und den Gewinn sowie die Vertriebskonditionen berücksichtigt. Dazu verwenden sie auch eine geeignete Tabellenkalkulationssoftware oder ein anderes geeignetes digitales Hilfsmittel.",
+      "lessons": [
+        "bw4-kalkulation"
+      ],
+      "status": "implemented",
+      "evidence": "bw4-kalkulation: vollständige Angebotskalkulation (Vorwärts-, Rückwärts- und Differenzkalkulation) bis zum Angebotspreis (Listenverkaufspreis) je Stück mit Selbstkosten, Gewinn und Vertriebskonditionen (Skonto, Rabatt); Labor kalkulation, Generator kalkulation. Das Labor ist das digitale Hilfsmittel des Pakets; die eigene Tabellenkalkulationssoftware bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "bewerten das wirtschaftliche Handeln von Wirtschaftssubjekten in ökonomischen Knappheitssituationen im Hinblick auf wirtschaftliche, ökologische und soziale Aspekte.",
+      "lessons": [
+        "vw1-knappheit"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-knappheit: Wirtschaftssubjekte, ökonomische Knappheit, ökonomisches Prinzip, Homo oeconomicus, Opportunitätskosten und Kosten-Nutzen-Analyse; Generator opportunitaet; wirtschaftliche, ökologische und soziale Aspekte in der eigenen Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "nutzen ihre eigenen Erfahrungen als Wirtschaftssubjekte und hinterfragen eigene Konsumentscheidungen auf Grundlage persönlicher Präferenzen, um reflektiert zu konsumieren.",
+      "lessons": [
+        "vw1-konsum"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-konsum: Bedürfnisvielfalt, persönliche Präferenzen und reflektierter Konsum; eigene Konsumentscheidungen als lokale Schreibaufgabe (nicht automatisch bewertet), Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "beurteilen die Auswirkungen der Arbeitsteilung auf die Wirtschaftssubjekte und diskutieren die daraus resultierenden Chancen und Risiken.",
+      "lessons": [
+        "vw1-arbeitsteilung"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-arbeitsteilung: innerbetriebliche, zwischenbetriebliche und internationale Arbeitsteilung, Produktivität; Chancen und Risiken in Fallwerkstatt und eigener Begründung. Die Diskussion im Kurs bleibt im Unterricht."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 1,
+      "competence": "vergleichen die idealtypischen Wirtschaftsordnungen mit der Sozialen Marktwirtschaft, um diese als Wirtschaftsordnung der Bundesrepublik Deutschland wertzuschätzen.",
+      "lessons": [
+        "vw1-wirtschaftsordnungen"
+      ],
+      "status": "implemented",
+      "evidence": "vw1-wirtschaftsordnungen: freie Marktwirtschaft, Zentralverwaltungswirtschaft und Soziale Marktwirtschaft im Vergleich; Merkmale und Wertung in Fallwerkstatt und eigener Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "analysieren und diskutieren auch anhand aktueller Beispiele individuelles und idealtypisches Nachfrageverhalten bei unterschiedlichen Gütern als Folge von Preis- und Einkommensänderungen auf Grundlage eigener Berechnungen.",
+      "lessons": [
+        "vw2-nachfrage"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-nachfrage: individuelles und idealtypisches Nachfrageverhalten, Bestimmungsfaktoren (Preis, Einkommen, Komplementär- und Substitutionsgüter), Gesamtnachfrage, Preis- und Einkommenselastizität (superiore und inferiore Güter); Labor nachfrage, Generator nachfrage. Die Diskussion aktueller Beispiele mit eigener Recherche an amtlichen Quellen bleibt im Unterricht; die App verlinkt Quellen und gibt keine aktuellen Zahlen aus dem Gedächtnis."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "schlussfolgern das Verhalten von Anbietern bei Preisänderungen unter Anwendung ihrer Kenntnisse aus dem Nachfrageverhalten.",
+      "lessons": [
+        "vw2-angebot"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-angebot: Verhalten von Anbietern bei Preisänderungen, Bestimmungsfaktoren des individuellen Angebots, Gesamtangebot und Angebotselastizität; Generator angebot, Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "veranschaulichen die Preisbildung durch Anwendung des Marktmodells (vollkommener Markt) mit dem typischen Nachfrage- und Angebotsverhalten, wobei sie die Prämissen des Modells mit der Realität kontrastieren.",
+      "lessons": [
+        "vw2-markt"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-markt: Marktmodell des vollkommenen Markts mit typischem Nachfrage- und Angebotsverhalten, Prämissen im Kontrast zur Realität, Gleichgewichtspreis aus linearer Nachfrage und Angebot; Labor markt, Generator gleichgewicht."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 2,
+      "competence": "beurteilen die Auswirkungen der Preisbildung im vollkommenen Markt für Anbieter und Nachfrager, um daraus mögliche Konsequenzen für Unternehmer und Verbraucher abzuleiten.",
+      "lessons": [
+        "vw2-preiswirkungen"
+      ],
+      "status": "implemented",
+      "evidence": "vw2-preiswirkungen: Funktionen des Gleichgewichtspreises, Konsumenten- und Produzentenrente, Käufer- und Verkäufermarkt, Änderungen des Gleichgewichtspreises; das Labor markt zeigt die Rentenflächen, Generator rente; Konsequenzen für Unternehmer und Verbraucher in der eigenen Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "veranschaulichen die Preisbildung im unvollkommenen Polypol durch Abwandlung des Marktmodells, um möglich werdende Preisspielräume einzelner Anbieter sichtbar zu machen.",
+      "lessons": [
+        "vw3-polypol"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-polypol: Preisbildung im unvollkommenen Polypol durch Abwandlung des Marktmodells (persönliche, räumliche und zeitliche Präferenzen, akquisitorisches Potenzial, Preisspielräume einzelner Anbieter); Labor polypol, Fallwerkstatt."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "analysieren und beurteilen die Preisbildung in Märkten mit unterschiedlicher Anzahl an Marktteilnehmern, um die daraus resultierende Marktmacht nachzuvollziehen.",
+      "lessons": [
+        "vw3-marktformen"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-marktformen: Preisbildung im Monopol (u. a. Preisdifferenzierung) und im Oligopol, Anzahl der Marktteilnehmer und daraus resultierende Marktmacht; Fallwerkstatt und eigene Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "beurteilen staatliche Eingriffe in die Preisbildung aus Konsumenten- und Produzentensicht und diskutieren diese im Hinblick auf wirtschaftliche Effizienz und soziale Gerechtigkeit.",
+      "lessons": [
+        "vw3-staatseingriffe"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-staatseingriffe: marktkonforme und marktkonträre Staatseingriffe (Höchst- und Mindestpreis, Steuern und Subventionen); Labor preisgrenze zeigt Mangel und Überschuss, Generator eingriff; wirtschaftliche Effizienz und soziale Gerechtigkeit in der eigenen Begründung."
+    },
+    {
+      "track": "W",
+      "subject": "vwl",
+      "lb": 3,
+      "competence": "begründen anhand eines einfachen Beispiels die Notwendigkeit einer Wettbewerbspolitik für das Funktionieren der Märkte und als Schutz der Marktteilnehmer im Rahmen der Sozialen Marktwirtschaft.",
+      "lessons": [
+        "vw3-wettbewerbspolitik"
+      ],
+      "status": "implemented",
+      "evidence": "vw3-wettbewerbspolitik: Notwendigkeit einer Wettbewerbspolitik (Kartellverbot, Missbrauchsaufsicht, GWB) an einem einfachen Beispiel; Schutz der Marktteilnehmer im Rahmen der Sozialen Marktwirtschaft; Fallwerkstatt und eigene Begründung."
+    }
+  ],
+  "outside_app": [
+    "Eigene Recherche in aktuellen Geschäfts- und Nachhaltigkeitsberichten sowie amtlichen Statistiken; die App verlinkt offizielle Quellen und gibt keine aktuellen Zahlen aus dem Gedächtnis.",
+    "Diskussionen, Gruppenarbeit und Präsentationen im Kurs; die eigene Begründung in der App ist eine lokale Schreibaufgabe ohne automatische fachliche Bewertung.",
+    "Eigene Tabellenkalkulationssoftware für die Angebotskalkulation; das Labor des Pakets ist ein digitales Hilfsmittel und ersetzt nicht die Arbeit mit der Tabellenkalkulation im Unterricht.",
+    "Schulmodelle mit frei gewählten Beispielwerten; keine vollständige steuerliche oder rechtliche Fallbearbeitung."
+  ]
+}

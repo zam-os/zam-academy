@@ -1,0 +1,2941 @@
+[
+ {
+  "id": "bw1-funktionsbereiche",
+  "subject": "bwl",
+  "lb": 1,
+  "title": "Grundfunktionen und Querschnittsfunktionen",
+  "intro": "Ein Industriebetrieb ist mehr als eine Maschine und ein Produkt.",
+  "paragraphs": [
+   "Ein Industriebetrieb beschafft Werkstoffe, fertigt daraus Produkte und setzt sie am Markt ab. Diese drei Grundfunktionen – Materialwirtschaft, Produktion und Absatz – erstellen die Leistung unmittelbar. Querschnittsfunktionen begleiten sie: Finanzwirtschaft, Rechnungswesen, Controlling, Personalwirtschaft und Unternehmensführung. Sie stellen Mittel, Informationen und Beschäftigte bereit und steuern den Ablauf.",
+   "Ein Organigramm zeigt diesen funktionalen Aufbau: an der Spitze die Geschäftsleitung, darunter die Funktionsbereiche. Die fiktive Isarwerk AG fertigt Fahrräder. Ihre Materialwirtschaft kauft Rahmen und Speichen, die Produktion montiert, der Absatz verkauft an Händler. Rechnungswesen und Controlling liefern die Zahlen für die Steuerung, die Personalwirtschaft gewinnt die Beschäftigten. Wartet die Produktion oft auf Werkstoffe, müssen Materialwirtschaft und Produktion ihre Termine abstimmen."
+  ],
+  "takeaway": "Die Grundfunktionen Materialwirtschaft, Produktion und Absatz erstellen die Leistung; Querschnittsfunktionen wie Finanzwirtschaft, Rechnungswesen, Controlling und Personalwirtschaft unterstützen sie, die Unternehmensführung koordiniert alles.",
+  "sourceIds": [
+   "lp-bwl",
+   "isb"
+  ],
+  "quiz": {
+   "question": "Welche Funktion gehört zu den Grundfunktionen eines Industriebetriebs?",
+   "answer": "Produktion",
+   "wrong": [
+    "Rechnungswesen",
+    "Personalwirtschaft"
+   ],
+   "explanation": "Grundfunktionen sind Materialwirtschaft, Produktion und Absatz; Rechnungswesen und Personalwirtschaft sind Querschnittsfunktionen."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Grundfunktion",
+    "Querschnittsfunktion"
+   ],
+   "entries": [
+    {
+     "text": "Die Montage der Fahrräder in der Werkhalle.",
+     "target": 0,
+     "feedback": "Produktion ist eine Grundfunktion der Leistungserstellung."
+    },
+    {
+     "text": "Die monatliche Lohnabrechnung für die Beschäftigten.",
+     "target": 1,
+     "feedback": "Personalwirtschaft und Rechnungswesen sind Querschnittsfunktionen."
+    },
+    {
+     "text": "Der Verkauf der Fahrräder an Großhändler.",
+     "target": 0,
+     "feedback": "Absatz ist eine Grundfunktion."
+    },
+    {
+     "text": "Die Planung der Liquidität für das nächste Quartal.",
+     "target": 1,
+     "feedback": "Finanzwirtschaft ist eine Querschnittsfunktion."
+    }
+   ],
+   "conclusion": "Grundfunktionen erstellen die Leistung direkt, Querschnittsfunktionen unterstützen und steuern sie."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG stellt fest, dass die Produktion oft auf Werkstoffe wartet. Ordne das Problem einer Funktion zu und erkläre, wie zwei Funktionen zusammenwirken müssen.",
+    "hints": [
+     "Die betroffene Grundfunktion benennen",
+     "Die unterstützende Funktion benennen"
+    ],
+    "model": "Das Problem liegt in der Materialwirtschaft: Sie muss die Werkstoffe rechtzeitig bereitstellen. Produktion und Materialwirtschaft müssen ihre Mengen und Termine abstimmen; das Controlling liefert die Kennzahlen, an denen beide die Verbesserung prüfen.",
+    "criteria": [
+     "Die betroffene Funktion benennen",
+     "Das Zusammenwirken zweier Funktionen erklären",
+     "Eine überprüfbare Verbesserung vorschlagen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein neuer Bereich ‚Nachhaltigkeitsmanagement‘ wird eingerichtet. Begründe, ob er als Grund- oder Querschnittsfunktion einzuordnen ist, und zeige an einem Beispiel, wie er mit einer Grundfunktion zusammenwirkt.",
+    "hints": [
+     "Die Einordnung fachlich begründen",
+     "Ein konkretes Zusammenwirken nennen"
+    ],
+    "model": "Nachhaltigkeitsmanagement ist eine Querschnittsfunktion: Es erstellt keine Leistung direkt, sondern begleitet alle Bereiche. Es wirkt etwa mit der Materialwirtschaft zusammen, indem es Kriterien für umweltfreundliche Werkstoffe vorgibt, an denen der Einkauf seine Lieferanten auswählt.",
+    "criteria": [
+     "Die Einordnung begründen",
+     "Ein Zusammenwirken mit einer Grundfunktion nennen",
+     "Die Wirkung auf die Leistungserstellung erklären"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bw1-produktionsfaktoren",
+  "subject": "bwl",
+  "lb": 1,
+  "title": "Produktionsfaktoren kombinieren",
+  "intro": "Damit ein Fahrrad entsteht, müssen mehrere Faktoren zusammenwirken.",
+  "paragraphs": [
+   "Die Leistungserstellung kombiniert Produktionsfaktoren. Zu den Elementarfaktoren zählen die Betriebsmittel (Maschinen, Werkzeuge, Gebäude), die Werkstoffe und die ausführende Arbeit. Werkstoffe unterteilt man in Rohstoffe (gehen als Hauptbestandteil ins Produkt ein), Hilfsstoffe (Nebenbestandteil, etwa Schweißdraht), Betriebsstoffe (treiben die Anlagen an, etwa Strom und Schmieröl) und Fremdbauteile (zugelieferte, unverändert montierte Teile wie Speichen).",
+   "Der dispositive Faktor – die Unternehmensführung – plant, entscheidet und kontrolliert den Einsatz der Elementarfaktoren; ohne ihn bleiben Maschinen und Werkstoffe ungenutzt. Die Isarwerk AG kauft Rahmen (Fremdbauteil), Schweißdraht (Hilfsstoff) und Strom (Betriebsstoff); die Monteure (ausführende Arbeit) fügen alles auf den Anlagen (Betriebsmittel) zusammen. Erst die Leitung entscheidet, wie viele Fahrräder in welcher Qualität gefertigt werden."
+  ],
+  "takeaway": "Elementarfaktoren sind Betriebsmittel, Werkstoffe (Roh-, Hilfs- und Betriebsstoffe sowie Fremdbauteile) und ausführende Arbeit; der dispositive Faktor Leitung kombiniert sie zur Leistungserstellung.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Was ist ein Betriebsmittel?",
+   "answer": "Eine Maschine, die der Fertigung dient",
+   "wrong": [
+    "Der Rohstoff, aus dem das Produkt entsteht",
+    "Die Arbeitsleistung der Monteure"
+   ],
+   "explanation": "Betriebsmittel sind die Anlagen und Werkzeuge; Rohstoffe sind Werkstoffe, die ausführende Arbeit ist ein eigener Elementarfaktor."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Betriebsmittel",
+    "Werkstoff",
+    "Ausführende Arbeit",
+    "Dispositiver Faktor"
+   ],
+   "entries": [
+    {
+     "text": "Die Schweißroboter in der Fertigung.",
+     "target": 0,
+     "feedback": "Maschinen sind Betriebsmittel."
+    },
+    {
+     "text": "Die zugekauften Fahrradrahmen.",
+     "target": 1,
+     "feedback": "Fremdbauteile sind Werkstoffe."
+    },
+    {
+     "text": "Die Arbeitsleistung der Montagekräfte.",
+     "target": 2,
+     "feedback": "Ausführende Arbeit ist ein Elementarfaktor."
+    },
+    {
+     "text": "Die Entscheidung über das Produktionsprogramm.",
+     "target": 3,
+     "feedback": "Planung und Entscheidung sind der dispositive Faktor."
+    }
+   ],
+   "conclusion": "Die Elementarfaktoren werden vom dispositiven Faktor Leitung zur Leistungserstellung kombiniert."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG will die Fertigung ausweiten. Benenne je einen Betriebsmittel-, einen Werkstoff- und einen Arbeitsfaktor, die sie zusätzlich braucht, und erkläre die Rolle der Leitung.",
+    "hints": [
+     "Je Elementarfaktor ein Beispiel nennen",
+     "Die Rolle der Leitung erklären"
+    ],
+    "model": "Sie braucht eine weitere Montageanlage (Betriebsmittel), zusätzliche Rahmen (Werkstoff) und weitere Monteure (ausführende Arbeit). Die Leitung plant, wie diese Faktoren kombiniert werden, entscheidet über die Stückzahl und kontrolliert das Ergebnis.",
+    "criteria": [
+     "Je Elementarfaktor ein Beispiel nennen",
+     "Den dispositiven Faktor benennen",
+     "Das Zusammenwirken erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Lieferant bietet billigere, aber dünnere Rahmen an. Begründe, welche Produktionsfaktoren davon berührt sind und warum die Entscheidung nicht allein über den Werkstoffpreis fallen darf.",
+    "hints": [
+     "Die berührten Faktoren benennen",
+     "Ein Qualitäts- oder Folgerisiko nennen"
+    ],
+    "model": "Berührt sind der Werkstoff (Rahmen) und mittelbar die Betriebsmittel und die ausführende Arbeit, weil dünnere Rahmen anders geschweißt werden müssen. Ein niedrigerer Preis allein darf nicht entscheiden: Ausschuss, Nacharbeit und Sicherheit wirken auf Kosten und Qualität, die Leitung muss das Gesamturteil fällen.",
+    "criteria": [
+     "Die berührten Faktoren benennen",
+     "Ein Qualitäts- oder Folgerisiko nennen",
+     "Die mehrperspektivische Entscheidung begründen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bw1-ziele",
+  "subject": "bwl",
+  "lb": 1,
+  "title": "Unternehmensziele und Nachhaltigkeit",
+  "intro": "Ein Unternehmen verfolgt mehr als nur Gewinn.",
+  "paragraphs": [
+   "Unternehmensziele lassen sich aus Geschäfts- und Nachhaltigkeitsberichten ablesen. Ökonomische Ziele sind monetär (Gewinn, Umsatz, Rentabilität) oder nicht monetär (Marktanteil, Image). Soziale Ziele betreffen Beschäftigte und Gesellschaft (faire Löhne, Arbeitssicherheit), ökologische Ziele die Umwelt (weniger Emissionen, Ressourcenschonung). Die ESG-Kriterien environmental, social und governance bündeln diese drei Dimensionen.",
+   "Die European Sustainability Reporting Standards (ESRS) geben vor, worüber Unternehmen berichten müssen; eine doppelte Wesentlichkeitsanalyse prüft sowohl die Auswirkungen des Unternehmens auf Umwelt und Gesellschaft als auch die finanziellen Risiken durch Nachhaltigkeitsthemen. Ziele sollen SMART sein: spezifisch, messbar, attraktiv, realistisch und terminiert. ‚Wir wollen nachhaltiger werden‘ ist kein überprüfbares Ziel; ‚Wir senken den CO₂-Ausstoß je Fahrrad bis 2028 um 20 Prozent‘ schon."
+  ],
+  "takeaway": "Ökonomische, soziale und ökologische Ziele werden durch ESG und ESRS berichtspflichtig; die doppelte Wesentlichkeitsanalyse und das SMART-Raster machen Ziele überprüfbar.",
+  "sourceIds": [
+   "lp-bwl",
+   "esg",
+   "csrd"
+  ],
+  "quiz": {
+   "question": "Was bedeutet das M in SMART?",
+   "answer": "messbar",
+   "wrong": [
+    "monetär",
+    "moralisch"
+   ],
+   "explanation": "SMART steht für spezifisch, messbar, attraktiv, realistisch und terminiert."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Ökonomisch",
+    "Sozial",
+    "Ökologisch"
+   ],
+   "entries": [
+    {
+     "text": "Die Umsatzrendite soll auf 8 Prozent steigen.",
+     "target": 0,
+     "feedback": "Gewinn und Rendite sind ökonomische, monetäre Ziele."
+    },
+    {
+     "text": "Alle Beschäftigten erhalten eine jährliche Sicherheitsunterweisung.",
+     "target": 1,
+     "feedback": "Arbeitssicherheit ist ein soziales Ziel."
+    },
+    {
+     "text": "Der Wasserverbrauch je Fertigungshalle sinkt um ein Fünftel.",
+     "target": 2,
+     "feedback": "Ressourcenschonung ist ein ökologisches Ziel."
+    },
+    {
+     "text": "Der Marktanteil soll von 12 auf 15 Prozent wachsen.",
+     "target": 0,
+     "feedback": "Marktanteil ist ein nicht monetäres ökonomisches Ziel."
+    }
+   ],
+   "conclusion": "Ökonomische Ziele betreffen den Erfolg, soziale die Menschen, ökologische die Umwelt."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Im Nachhaltigkeitsbericht der Isarwerk AG steht: ‚Wir wollen umweltfreundlicher werden.‘ Prüfe das Ziel an den SMART-Kriterien und formuliere eine überprüfbare Fassung.",
+    "hints": [
+     "Ein fehlendes SMART-Kriterium benennen",
+     "Eine messbare, terminierte Fassung nennen"
+    ],
+    "model": "Das Ziel ist nicht spezifisch, nicht messbar und nicht terminiert. Eine überprüfbare Fassung lautet: ‚Wir senken den CO₂-Ausstoß je gefertigtem Fahrrad bis zum Geschäftsjahr 2028 um 20 Prozent gegenüber 2025.‘ So sind Zielinhalt, Zielausmaß und Zeitbezug festgelegt.",
+    "criteria": [
+     "Ein fehlendes SMART-Kriterium benennen",
+     "Eine messbare Fassung formulieren",
+     "Einen Zeitbezug nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Isarwerk AG prüft nach ESRS, ob ein neues Werkstofflager wesentlich ist. Erläutere die doppelte Wesentlichkeitsanalyse an diesem Beispiel und ordne die beiden Perspektiven.",
+    "hints": [
+     "Die Innenperspektive erklären",
+     "Die Außenperspektive erklären"
+    ],
+    "model": "Die doppelte Wesentlichkeit fragt zum einen, welche finanziellen Risiken das Lager für das Unternehmen birgt (Innenperspektive, etwa Überschwemmungsrisiko und Wertverlust), und zum anderen, welche Auswirkungen der Bau auf Umwelt und Anwohner hat (Außenperspektive, etwa Flächenverbrauch und Lärm). Beide Perspektiven zusammen entscheiden über die Berichtspflicht.",
+    "criteria": [
+     "Die finanzielle Innenperspektive erklären",
+     "Die ökologische und soziale Außenperspektive erklären",
+     "Beide Perspektiven zur Wesentlichkeit verbinden"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bw1-zielkonflikte",
+  "subject": "bwl",
+  "lb": 1,
+  "title": "Zielbeziehungen und Zielkonflikte",
+  "intro": "Zwei Ziele können sich fördern – oder behindern.",
+  "paragraphs": [
+   "Zielbeziehungen beschreiben, wie sich zwei Ziele zueinander verhalten. Bei Zielharmonie fördert die Erreichung des einen Ziels das andere (mehr Umsatz kann den Gewinn steigern). Bei einem Zielkonflikt behindert das eine Ziel das andere (höhere Löhne steigern die Kosten und können den Gewinn senken). Bei Zielindifferenz berühren sich die Ziele nicht (die Farbe des Firmenlogos und der Lagerbestand).",
+   "In Zielkonflikten muss die Führung begründet Prioritäten setzen. Die Isarwerk AG will faire Löhne zahlen (sozial) und zugleich günstige Fahrräder anbieten (ökonomisch). Sie wählt einen Mittelweg: leicht höhere Löhne, dafür automatisierte Fertigung, die die Stückkosten senkt. Eine einzelne Kennzahl ersetzt dieses Urteil nicht; es braucht die Abwägung der Unternehmer-, Arbeitnehmer-, Konsumenten- und Staatsbürgerperspektive."
+  ],
+  "takeaway": "Zielharmonie fördert, Zielkonflikt behindert, Zielindifferenz berührt nicht; in Konflikten setzt die Führung begründete Prioritäten.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wenn höhere Löhne den Gewinn senken, liegt … vor.",
+   "answer": "ein Zielkonflikt",
+   "wrong": [
+    "eine Zielharmonie",
+    "eine Zielindifferenz"
+   ],
+   "explanation": "Die Erreichung des einen Ziels behindert das andere – das ist ein Zielkonflikt."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Zielharmonie",
+    "Zielkonflikt",
+    "Zielindifferenz"
+   ],
+   "entries": [
+    {
+     "text": "Mehr Umsatz und höherer Gewinn.",
+     "target": 0,
+     "feedback": "Mehr Umsatz kann den Gewinn steigern – die Ziele fördern sich."
+    },
+    {
+     "text": "Höhere Löhne und niedrigerer Gewinn.",
+     "target": 1,
+     "feedback": "Höhere Kosten können den Gewinn senken – die Ziele behindern sich."
+    },
+    {
+     "text": "Die Farbe des Firmenlogos und der Lagerbestand.",
+     "target": 2,
+     "feedback": "Die Ziele berühren sich nicht."
+    },
+    {
+     "text": "Bessere Qualität und höherer Absatz.",
+     "target": 0,
+     "feedback": "Bessere Qualität kann den Absatz fördern."
+    }
+   ],
+   "conclusion": "Zielbeziehungen zeigen, ob sich Ziele fördern, behindern oder gleichgültig sind."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG will den Lagerbestand senken (ökonomisch) und zugleich jederzeit liefern können (sozial/absatz). Benenne die Zielbeziehung und schlage eine begründete Priorität vor.",
+    "hints": [
+     "Die Zielbeziehung benennen",
+     "Eine begründete Priorität nennen"
+    ],
+    "model": "Ein niedriger Lagerbestand spart Kapital, gefährdet aber die Lieferbereitschaft – ein Zielkonflikt. Die Leitung sollte eine Untergrenze für den Sicherheitsbestand festlegen, die Lieferung sichert, und darüber hinaus den Bestand senken; so wird die Lieferfähigkeit zur Priorität und die Kostensenkung zum nachgeordneten Ziel.",
+    "criteria": [
+     "Die Zielbeziehung benennen",
+     "Eine Priorität begründen",
+     "Einen konkreten Mittelweg nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Investor verlangt kurzfristig mehr Gewinn, die Belegschaft fordert höhere Löhne. Analysiere den Konflikt aus zwei Perspektiven und begründe eine Entscheidung, die nicht nur eine Kennzahl berücksichtigt.",
+    "hints": [
+     "Zwei Perspektiven benennen",
+     "Eine abgewogene Entscheidung begründen"
+    ],
+    "model": "Aus Unternehmerperspektive zählt die Rendite, aus Arbeitnehmerperspektive das Einkommen. Eine tragfähige Entscheidung koppelt eine moderate Lohnerhöhung an Produktivitätsfortschritte, etwa durch Automatisierung, sodass die Stückkosten stabil bleiben. Sie würdigt beide Perspektiven statt allein die Gewinnkennzahl zu maximieren.",
+    "criteria": [
+     "Zwei Perspektiven benennen",
+     "Den Konflikt analysieren",
+     "Eine abgewogene Entscheidung begründen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bw2-abc",
+  "subject": "bwl",
+  "lb": 2,
+  "title": "ABC-Analyse auswerten",
+  "intro": "Nicht jeder Werkstoff verdient dieselbe Aufmerksamkeit.",
+  "paragraphs": [
+   "Die ABC-Analyse ordnet Werkstoffe nach ihrem Wertanteil. A-Güter haben einen hohen Wertanteil bei geringem Mengenanteil, B-Güter einen mittleren, C-Güter einen geringen Wertanteil bei hohem Mengenanteil. Der Lehrplan verlangt hier die Auswertung einer vorliegenden Analyse, nicht ihre Erstellung: Aus den Wert- und Mengenanteilen liest man ab, welche Güter welche Beschaffung verdienen.",
+   "Daraus folgt das Bereitstellungsprinzip. Teure A-Güter werden oft fertigungssynchron beschafft (Just-in-Time), weil sonst viel Kapital im Lager gebunden wäre; Just-in-Time ist aber anfällig für Lieferstörungen. Billige C-Güter beschafft man auf Vorrat, weil die Lagerkosten gering sind und eine Bevorratung die Lieferbereitschaft sichert. Die Isarwerk AG wertet eine vorgelegte Analyse aus: Rahmen (A) 70 Prozent des Werts bei 10 Prozent der Menge, Schrauben (C) 5 Prozent des Werts bei 60 Prozent der Menge – Rahmen fertigungssynchron, Schrauben auf Vorrat."
+  ],
+  "takeaway": "A-Güter mit hohem Wertanteil werden eher fertigungssynchron beschafft, C-Güter mit geringem Wertanteil auf Vorrat; die ABC-Analyse liefert dafür die Wert- und Mengenanteile.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Ein Werkstoff hat einen hohen Wertanteil und einen geringen Mengenanteil. Er ist …",
+   "answer": "ein A-Gut",
+   "wrong": [
+    "ein C-Gut",
+    "ein B-Gut"
+   ],
+   "explanation": "A-Güter haben einen hohen Wert- und geringen Mengenanteil; C-Güter den umgekehrten Fall."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Werkstoffe dem passenden Bereitstellungsprinzip zu.",
+   "categories": [
+    "Eher fertigungssynchron",
+    "Eher auf Vorrat"
+   ],
+   "entries": [
+    {
+     "text": "Teure Rahmen, geringer Mengenanteil, hohe Kapitalbindung.",
+     "target": 0,
+     "feedback": "A-Güter bindet man ungern im Lager – fertigungssynchrone Beschaffung."
+    },
+    {
+     "text": "Billige Schrauben, großer Mengenanteil, geringe Lagerkosten.",
+     "target": 1,
+     "feedback": "C-Güter bevorratet man, weil die Lagerkosten gering sind."
+    },
+    {
+     "text": "Mittelpreisige Speichen, mittlerer Wertanteil.",
+     "target": 1,
+     "feedback": "B-Güter werden oft bevorratet und regelmäßig überprüft."
+    }
+   ],
+   "conclusion": "Der Wertanteil entscheidet über das Bereitstellungsprinzip."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die vorgelegte ABC-Analyse der Isarwerk AG weist aus: A-Güter 70 Prozent Wertanteil und 10 Prozent Mengenanteil, C-Güter 5 Prozent Wertanteil und 60 Prozent Mengenanteil. Empfehle je Klasse ein Bereitstellungsprinzip und begründe es.",
+    "hints": [
+     "Je Klasse ein Prinzip nennen",
+     "Die Begründung an den Anteilen festmachen"
+    ],
+    "model": "A-Güter sollten fertigungssynchron beschafft werden, weil ihr hoher Wertanteil viel Kapital bindet und die geringe Menge das erlaubt. C-Güter sollten auf Vorrat beschafft werden, weil ihr geringer Wertanteil nur wenig Lagerkosten verursacht und die große Menge eine Bevorratung einfach macht.",
+    "criteria": [
+     "Je Klasse ein Prinzip nennen",
+     "Die Wert- und Mengenanteile nutzen",
+     "Eine Grenze von Just-in-Time nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Lieferant der A-Güter streikt. Beurteile, welche Gefahr die fertigungssynchrone Beschaffung hier zeigt, und schlage eine Absicherung vor, ohne zur vollen Bevorratung zurückzukehren.",
+    "hints": [
+     "Die Gefahr von Just-in-Time benennen",
+     "Eine differenzierte Absicherung nennen"
+    ],
+    "model": "Just-in-Time ist anfällig für Lieferstörungen: Fällt der Lieferant aus, steht die Produktion still. Eine Absicherung ist ein kleiner Sicherheitsbestand oder ein zweiter Lieferant für die A-Güter, statt alle Werkstoffe wieder voll zu bevorraten; so bleibt die geringe Kapitalbindung weitgehend erhalten.",
+    "criteria": [
+     "Die Gefahr von Just-in-Time benennen",
+     "Eine Absicherung vorschlagen",
+     "Die Kapitalbindung berücksichtigen"
+    ]
+   }
+  },
+  "lab": "abc"
+ },
+ {
+  "id": "bw2-bezugskalkulation",
+  "subject": "bwl",
+  "lb": 2,
+  "title": "Einstandspreis berechnen",
+  "intro": "Der Listenpreis ist noch nicht der Preis, den der Werkstoff wirklich kostet.",
+  "paragraphs": [
+   "Die einfache Bezugskalkulation ermittelt den Einstandspreis, also die tatsächlichen Kosten eines beschafften Werkstoffs. Vom Listeneinkaufspreis wird der Rabatt abgezogen; das ergibt den Zieleinkaufspreis. Davon wird das Skonto abgezogen; das ergibt den Bareinkaufspreis. Die Bezugskosten (Fracht, Verpackung, Versicherung) werden addiert; das ergibt den Einstandspreis.",
+   "Beispiel der Isarwerk AG: Listeneinkaufspreis 10.000 Euro, 10 Prozent Rabatt (1.000 Euro) ergeben einen Zieleinkaufspreis von 9.000 Euro. 2 Prozent Skonto (180 Euro) ergeben einen Bareinkaufspreis von 8.820 Euro. Zuzüglich 200 Euro Bezugskosten beträgt der Einstandspreis 9.020 Euro. Rabatt und Skonto werden jeweils von der vorherigen Stufe abgezogen, nicht beide vom Listenpreis."
+  ],
+  "takeaway": "Einstandspreis = Listeneinkaufspreis − Rabatt (= Zieleinkaufspreis) − Skonto (= Bareinkaufspreis) + Bezugskosten.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wovon wird das Skonto in der Bezugskalkulation abgezogen?",
+   "answer": "Vom Zieleinkaufspreis",
+   "wrong": [
+    "Vom Listenpreis",
+    "Von den Bezugskosten"
+   ],
+   "explanation": "Skonto wird vom Zieleinkaufspreis (Listenpreis minus Rabatt) abgezogen; das ergibt den Bareinkaufspreis."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Rabatt",
+    "Skonto",
+    "Bezugskosten"
+   ],
+   "entries": [
+    {
+     "text": "Ein Preisnachlass von 10 Prozent auf den Listenpreis bei Großabnahme.",
+     "target": 0,
+     "feedback": "Rabatt wird vom Listenpreis abgezogen."
+    },
+    {
+     "text": "2 Prozent Nachlass bei Zahlung innerhalb von 10 Tagen.",
+     "target": 1,
+     "feedback": "Skonto ist ein Zahlungsanreiz auf den Zieleinkaufspreis."
+    },
+    {
+     "text": "Die Frachtkosten für die Anlieferung der Rahmen.",
+     "target": 2,
+     "feedback": "Bezugskosten werden zum Bareinkaufspreis addiert."
+    }
+   ],
+   "conclusion": "Rabatt und Skonto mindern, Bezugskosten erhöhen den Einstandspreis."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Ein Werkstoff hat einen Listenpreis von 8.000 Euro, 5 Prozent Rabatt, 2 Prozent Skonto und 150 Euro Bezugskosten. Berechne den Einstandspreis und erkläre die Reihenfolge der Schritte.",
+    "hints": [
+     "Die Reihenfolge nennen",
+     "Den Einstandspreis berechnen"
+    ],
+    "model": "Zieleinkaufspreis = 8.000 − 400 = 7.600 Euro; Bareinkaufspreis = 7.600 − 152 = 7.448 Euro; Einstandspreis = 7.448 + 150 = 7.598 Euro. Rabatt wird zuerst vom Listenpreis abgezogen, dann Skonto vom Zieleinkaufspreis, zuletzt die Bezugskosten addiert.",
+    "criteria": [
+     "Die Reihenfolge nennen",
+     "Rabatt und Skonto getrennt rechnen",
+     "Den Einstandspreis korrekt berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Zwei Lieferanten bieten zum selben Listenpreis an: A gewährt 10 Prozent Rabatt und 2 Prozent Skonto bei 200 Euro Bezugskosten, B 5 Prozent Rabatt und 3 Prozent Skonto bei 100 Euro Bezugskosten. Begründe, welchen Lieferanten du wählst, und welche nicht preislichen Kriterien zusätzlich zählen.",
+    "hints": [
+     "Beide Einstandspreise vergleichen",
+     "Nicht preisliche Kriterien nennen"
+    ],
+    "model": "Man berechnet beide Einstandspreise mit der Bezugskalkulation und wählt den niedrigeren. Zusätzlich zählen Qualität, Lieferzeit, Zuverlässigkeit und ESG-Kriterien wie Arbeitsbedingungen; der reine Preisvergleich darf diese nicht verdrängen.",
+    "criteria": [
+     "Beide Einstandspreise vergleichen",
+     "Den günstigeren Anbieter begründen",
+     "Nicht preisliche Kriterien nennen"
+    ]
+   }
+  },
+  "practice": "bezug",
+  "lab": "bezug"
+ },
+ {
+  "id": "bw2-bestellmenge",
+  "subject": "bwl",
+  "lb": 2,
+  "title": "Optimale Bestellmenge",
+  "intro": "Zwischen Bestellkosten und Lagerkosten liegt ein Optimum.",
+  "paragraphs": [
+   "Bei Vorratsbeschaffung stehen zwei Kostenarten im Widerstreit: Bestellkosten (je Bestellung, etwa für Abwicklung und Transport) sinken, wenn man seltener und dafür größere Mengen bestellt; Lagerhaltungskosten (Kapitalbindung, Lagerfläche, Schwund) steigen mit der Menge. Die optimale Bestellmenge liegt im Minimum der Gesamtkosten.",
+   "Rechnerisch liefert die Andler-Formel das Optimum: Bestellmenge = Wurzel aus (200 · Jahresbedarf · Bestellkosten je Bestellung) / (Einstandspreis · Lagerhaltungssatz in Prozent). Beispiel: Jahresbedarf 2.000 Stück, Bestellkosten 50 Euro, Einstandspreis 10 Euro, Lagerhaltungssatz 20 Prozent ergeben Wurzel(20.000.000 / 200) = Wurzel(100.000) ≈ 316,23 Stück. Tabellarisch und grafisch zeigt sich dasselbe Minimum, wenn man Bestell- und Lagerkosten für verschiedene Mengen addiert."
+  ],
+  "takeaway": "Die optimale Bestellmenge minimiert die Summe aus Bestell- und Lagerhaltungskosten; die Andler-Formel lautet Wurzel(200 · Jahresbedarf · Bestellkosten / (Einstandspreis · Lagerhaltungssatz)).",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Was passiert mit den Lagerhaltungskosten, wenn die Bestellmenge steigt?",
+   "answer": "Sie steigen",
+   "wrong": [
+    "Sie sinken",
+    "Sie bleiben gleich"
+   ],
+   "explanation": "Größere Bestellmengen erhöhen den durchschnittlichen Lagerbestand und damit die Lagerhaltungskosten."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Bestellkosten",
+    "Lagerhaltungskosten"
+   ],
+   "entries": [
+    {
+     "text": "Die Bearbeitungsgebühr je Bestellung.",
+     "target": 0,
+     "feedback": "Bestellkosten fallen je Bestellung an."
+    },
+    {
+     "text": "Die Zinsen auf das im Lager gebundene Kapital.",
+     "target": 1,
+     "feedback": "Kapitalbindung ist ein Lagerhaltungskostenbestandteil."
+    },
+    {
+     "text": "Die Miete für die Lagerhalle.",
+     "target": 1,
+     "feedback": "Lagerfläche verursacht Lagerhaltungskosten."
+    },
+    {
+     "text": "Der Transport je Lieferung.",
+     "target": 0,
+     "feedback": "Transport je Bestellung zählt zu den Bestellkosten."
+    }
+   ],
+   "conclusion": "Bestellkosten sinken, Lagerkosten steigen mit der Bestellmenge."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Jahresbedarf 3.000 Stück, Bestellkosten 40 Euro, Einstandspreis 8 Euro, Lagerhaltungssatz 25 Prozent. Berechne die optimale Bestellmenge mit der Andler-Formel.",
+    "hints": [
+     "Die Formel anwenden",
+     "Das Ergebnis deuten"
+    ],
+    "model": "Optimale Bestellmenge = Wurzel(200 · 3.000 · 40 / (8 · 25)) = Wurzel(24.000.000 / 200) = Wurzel(120.000) ≈ 346,41 Stück. Bei dieser Menge ist die Summe aus Bestell- und Lagerhaltungskosten am geringsten.",
+    "criteria": [
+     "Die Formel anwenden",
+     "Die Werte korrekt einsetzen",
+     "Das Ergebnis als Kostenminimum deuten"
+    ]
+   },
+   "2": {
+    "prompt": "Die Lagerhalle wird teurer, der Lagerhaltungssatz steigt von 20 auf 30 Prozent. Begründe ohne Rechnung, wie sich die optimale Bestellmenge verändert, und welche Maßnahme das für die Beschaffung bedeutet.",
+    "hints": [
+     "Die Richtung der Änderung begründen",
+     "Eine Maßnahme nennen"
+    ],
+    "model": "Ein höherer Lagerhaltungssatz macht große Bestände teurer; die optimale Bestellmenge sinkt, man bestellt häufiger kleinere Mengen. Die Beschaffung sollte darauf mit engeren Lieferterminen oder Just-in-Time für die betroffenen Werkstoffe reagieren.",
+    "criteria": [
+     "Die Richtung der Änderung begründen",
+     "Den Zusammenhang Bestell- und Lagerkosten nutzen",
+     "Eine Maßnahme nennen"
+    ]
+   }
+  },
+  "practice": "bestellmenge",
+  "lab": "bestellmenge"
+ },
+ {
+  "id": "bw2-nutzwertanalyse",
+  "subject": "bwl",
+  "lb": 2,
+  "title": "Lieferanten bewerten",
+  "intro": "Der beste Lieferant ist nicht immer der billigste.",
+  "paragraphs": [
+   "Die Nutzwertanalyse (Scoring-Modell) bewertet Lieferanten mit mehreren Kriterien. Jedes Kriterium erhält ein Gewicht (in Prozent, zusammen 100) und jeder Lieferant je Kriterium Punkte (etwa 0 bis 10). Der Nutzwert ist die gewichtete Punktesumme: Summe aus (Punkte · Gewicht) / 100. So werden auch qualitative Unterschiede vergleichbar.",
+   "Beispiel: Kriterien Preis (Gewicht 40), Qualität (35), Lieferzeit (25). Lieferant A erhält die Punkte 8, 6 und 7; sein Nutzwert ist (8·40 + 6·35 + 7·25)/100 = (320 + 210 + 175)/100 = 7,05. Die Beschaffungsmarktanalyse nutzt eine Lieferanten-Matrix und bezieht ESG-Kriterien ein, etwa Umweltverschmutzung und Arbeitsbedingungen. Ein Lieferant mit niedrigem Preis, aber schlechten Arbeitsbedingungen kann im Nutzwert hinter einem teureren, nachhaltigen Anbieter zurückbleiben."
+  ],
+  "takeaway": "Die Nutzwertanalyse gewichtet Kriterien und Punkte zu einem vergleichbaren Nutzwert; ESG-Kriterien wie Umwelt und Arbeitsbedingungen fließen in die Lieferantenwahl ein.",
+  "sourceIds": [
+   "lp-bwl",
+   "esg"
+  ],
+  "quiz": {
+   "question": "Wie wird der Nutzwert eines Lieferanten berechnet?",
+   "answer": "Als gewichtete Punktesumme",
+   "wrong": [
+    "Als reine Punktesumme ohne Gewichte",
+    "Als Durchschnitt der Preise"
+   ],
+   "explanation": "Der Nutzwert ist die Summe aus (Punkte · Gewicht) / 100; die Gewichte spiegeln die Bedeutung der Kriterien."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Preis-Kriterium",
+    "Qualitäts-Kriterium",
+    "ESG-Kriterium"
+   ],
+   "entries": [
+    {
+     "text": "Der Einstandspreis je Werkstoff.",
+     "target": 0,
+     "feedback": "Der Preis ist ein ökonomisches Kriterium."
+    },
+    {
+     "text": "Die Ausschussquote der gelieferten Teile.",
+     "target": 1,
+     "feedback": "Qualität zeigt sich etwa in der Ausschussquote."
+    },
+    {
+     "text": "Die Arbeitsbedingungen beim Lieferanten.",
+     "target": 2,
+     "feedback": "Arbeitsbedingungen sind ein soziales ESG-Kriterium."
+    },
+    {
+     "text": "Der CO₂-Ausstoß der Anlieferung.",
+     "target": 2,
+     "feedback": "Emissionen sind ein ökologisches ESG-Kriterium."
+    }
+   ],
+   "conclusion": "Ökonomische, qualitative und ESG-Kriterien werden gemeinsam gewichtet."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Kriterien: Preis 50 Prozent, Qualität 30 Prozent, Lieferzeit 20 Prozent. Lieferant A erhält die Punkte 7, 9, 5. Berechne seinen Nutzwert und erkläre, warum die Gewichtung das Ergebnis prägt.",
+    "hints": [
+     "Die gewichtete Summe bilden",
+     "Die Wirkung der Gewichtung erklären"
+    ],
+    "model": "Nutzwert = (7·50 + 9·30 + 5·20)/100 = (350 + 270 + 100)/100 = 7,20. Das Preis-Kriterium hat das höchste Gewicht, deshalb wirkt der mittlere Preis-Punkt stärker als die gute Qualität; eine andere Gewichtung kann die Rangfolge ändern.",
+    "criteria": [
+     "Die gewichtete Summe bilden",
+     "Die Gewichte korrekt anwenden",
+     "Die Wirkung der Gewichtung erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Lieferant A ist billiger, Lieferant B hat nachweislich bessere Arbeitsbedingungen und weniger Emissionen. Begründe mit der Nutzwertanalyse und den ESG-Kriterien, wann B trotz höheren Preises gewählt werden sollte.",
+    "hints": [
+     "Die ESG-Kriterien einbeziehen",
+     "Eine begründete Wahl treffen"
+    ],
+    "model": "Wenn die ESG-Kriterien ein ausreichendes Gewicht erhalten, kann der höhere Nutzwert von B seinen Mehrpreis überwiegen. Das Unternehmen wählt B, wenn es Nachhaltigkeit als Ziel gewichtet und die besseren Arbeitsbedingungen und geringeren Emissionen die Mehrkosten rechtfertigen; die Entscheidung ist eine Abwägung, kein reiner Preisvergleich.",
+    "criteria": [
+     "Die ESG-Kriterien einbeziehen",
+     "Die Gewichtung begründen",
+     "Eine nachvollziehbare Wahl treffen"
+    ]
+   }
+  },
+  "practice": "nutzwert",
+  "lab": "nutzwert"
+ },
+ {
+  "id": "bw2-lagerkennzahlen",
+  "subject": "bwl",
+  "lb": 2,
+  "title": "Lagerhaltung analysieren",
+  "intro": "Kennzahlen zeigen, ob das Lager zu viel Kapital bindet.",
+  "paragraphs": [
+   "Drei Kennzahlen beschreiben die Lagerhaltung. Der durchschnittliche Lagerbestand ist vereinfacht (Anfangsbestand + Endbestand) / 2. Die Lagerumschlagshäufigkeit gibt an, wie oft der Bestand im Jahr verbraucht wird: Jahresverbrauch / durchschnittlicher Lagerbestand. Die durchschnittliche Lagerdauer ist 360 Tage / Lagerumschlagshäufigkeit; sie sagt, wie lange ein Werkstoff im Mittel liegt.",
+   "Beispiel: Anfangsbestand 20.000 Euro, Endbestand 10.000 Euro, Jahresverbrauch 60.000 Euro. Durchschnittlicher Bestand = 15.000 Euro, Lagerumschlagshäufigkeit = 60.000 / 15.000 = 4, durchschnittliche Lagerdauer = 360 / 4 = 90 Tage. Eine lange Lagerdauer bindet Kapital und kostet. Maßnahmen zur Verbesserung sind Just-in-Time, kleinere Bestellmengen, ein Abbau von Sicherheitsbeständen oder die Straffung des Sortiments – jeweils abgewogen gegen die Lieferbereitschaft."
+  ],
+  "takeaway": "Durchschnittlicher Lagerbestand = (Anfang + Ende) / 2; Lagerumschlagshäufigkeit = Verbrauch / Durchschnitt; durchschnittliche Lagerdauer = 360 / Umschlagshäufigkeit.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Eine hohe Lagerumschlagshäufigkeit bedeutet …",
+   "answer": "der Bestand wird oft verbraucht und ersetzt",
+   "wrong": [
+    "der Bestand liegt sehr lange",
+    "der Bestand ist sehr teuer"
+   ],
+   "explanation": "Eine hohe Umschlagshäufigkeit heißt, dass der Bestand häufig verbraucht und erneuert wird – die Lagerdauer ist kurz."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Maßnahme danach, ob sie die genannte Kennzahl eher senkt oder steigert.",
+   "categories": [
+    "Kennzahl senken",
+    "Kennzahl steigern"
+   ],
+   "entries": [
+    {
+     "text": "Die durchschnittliche Lagerdauer durch Just-in-Time.",
+     "target": 0,
+     "feedback": "Just-in-Time verkürzt die Lagerdauer."
+    },
+    {
+     "text": "Die Lagerumschlagshäufigkeit durch kleinere Bestellmengen.",
+     "target": 1,
+     "feedback": "Kleinere, häufigere Bestellungen erhöhen den Umschlag."
+    },
+    {
+     "text": "Den durchschnittlichen Lagerbestand durch Sortimentsstraffung.",
+     "target": 0,
+     "feedback": "Weniger gelagerte Artikel senken den Bestand."
+    }
+   ],
+   "conclusion": "Maßnahmen zielen auf kürzere Lagerdauer und geringere Kapitalbindung."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Anfangsbestand 30.000 Euro, Endbestand 10.000 Euro, Jahresverbrauch 80.000 Euro. Berechne den durchschnittlichen Lagerbestand, die Lagerumschlagshäufigkeit und die durchschnittliche Lagerdauer.",
+    "hints": [
+     "Die drei Kennzahlen berechnen",
+     "Die Lagerdauer deuten"
+    ],
+    "model": "Durchschnitt = (30.000 + 10.000)/2 = 20.000 Euro; Umschlag = 80.000/20.000 = 4; Lagerdauer = 360/4 = 90 Tage. Ein Werkstoff liegt also im Mittel 90 Tage, was Kapital bindet.",
+    "criteria": [
+     "Den Durchschnitt berechnen",
+     "Umschlag und Lagerdauer berechnen",
+     "Die Lagerdauer deuten"
+    ]
+   },
+   "2": {
+    "prompt": "Die Lagerdauer soll von 90 auf 60 Tage sinken, der Jahresverbrauch bleibt 80.000 Euro. Berechne den dafür nötigen durchschnittlichen Lagerbestand und nenne eine Maßnahme, die ihn erreicht, ohne die Lieferung zu gefährden.",
+    "hints": [
+     "Den nötigen Bestand berechnen",
+     "Eine Maßnahme nennen"
+    ],
+    "model": "Bei 60 Tagen Lagerdauer ist der Umschlag 360/60 = 6; der nötige Durchschnittsbestand = 80.000/6 ≈ 13.333,33 Euro. Das erreicht man etwa durch kleinere, häufigere Bestellungen oder Just-in-Time für gut planbare Werkstoffe, während ein Sicherheitsbestand die Lieferbereitschaft sichert.",
+    "criteria": [
+     "Den nötigen Bestand berechnen",
+     "Den Zusammenhang Umschlag und Bestand nutzen",
+     "Eine Maßnahme mit Lieferabsicherung nennen"
+    ]
+   }
+  },
+  "practice": "lager"
+ },
+ {
+  "id": "bw3-rechnungskreise",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "Externes und internes Rechnungswesen",
+  "intro": "Zwei Rechnungskreise mit zwei verschiedenen Adressaten.",
+  "paragraphs": [
+   "Das externe Rechnungswesen (Finanzbuchhaltung und Jahresabschluss) dokumentiert die Geschäftsvorfälle nach gesetzlichen Grundlagen (HGB, AktG) und informiert Außenstehende: Gläubiger, Investoren, das Finanzamt und die Öffentlichkeit. Es ist vergangenheitsbezogen, muss vollständig und nachprüfbar sein und dient der Rechenschaft und der Besteuerung.",
+   "Das interne Rechnungswesen (Kosten- und Leistungsrechnung) liefert dem Management Zahlen für Planung, Steuerung und Kontrolle. Es ist nicht an gesetzliche Gliederungen gebunden, kann zukunftsbezogen rechnen und nutzt Begriffe wie Kosten und Leistungen statt Aufwendungen und Erträge. Beide Kreise nutzen dieselben Grunddaten, stellen sie aber unterschiedlich zusammen: Die Isarwerk AG erstellt aus der Buchführung die Bilanz für die Gläubiger und aus derselben Datenbasis die Kalkulation für die eigene Preisentscheidung."
+  ],
+  "takeaway": "Das externe Rechnungswesen informiert Außenstehende nach gesetzlichen Regeln (Vergangenheit), das interne liefert dem Management Zahlen für Planung und Steuerung (Zukunft); beide nutzen dieselben Grunddaten.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb242"
+  ],
+  "quiz": {
+   "question": "Wer ist der wichtigste Adressat des externen Rechnungswesens?",
+   "answer": "Gläubiger und Investoren",
+   "wrong": [
+    "Die Produktionsleitung",
+    "Die Marketingabteilung"
+   ],
+   "explanation": "Das externe Rechnungswesen informiert Außenstehende wie Gläubiger, Investoren und das Finanzamt; das interne richtet sich an das Management."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Externes Rechnungswesen",
+    "Internes Rechnungswesen"
+   ],
+   "entries": [
+    {
+     "text": "Die Bilanz für die kreditgebende Bank.",
+     "target": 0,
+     "feedback": "Die Bilanz informiert externe Adressaten nach HGB."
+    },
+    {
+     "text": "Die Kalkulation des Angebotspreises für die Geschäftsführung.",
+     "target": 1,
+     "feedback": "Die Kalkulation dient der internen Steuerung."
+    },
+    {
+     "text": "Die Gewinn- und Verlustrechnung für das Finanzamt.",
+     "target": 0,
+     "feedback": "Der Jahresabschluss ist extern und gesetzlich geregelt."
+    },
+    {
+     "text": "Die Planung der Kostenstellenbudgets für das nächste Jahr.",
+     "target": 1,
+     "feedback": "Budgetplanung ist internes, zukunftsbezogenes Rechnungswesen."
+    }
+   ],
+   "conclusion": "Extern heißt Rechenschaft nach außen, intern heißt Steuerung nach innen."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG muss einer Bank die Bilanz vorlegen und zugleich intern den Angebotspreis kalkulieren. Ordne beide Aufgaben einem Rechnungskreis zu und erkläre den unterschiedlichen Zweck.",
+    "hints": [
+     "Je Aufgabe den Kreis benennen",
+     "Den unterschiedlichen Zweck erklären"
+    ],
+    "model": "Die Bilanz für die Bank gehört zum externen Rechnungswesen: Sie rechenschaftet nach HGB über die Vermögens- und Kapitallage. Die Angebotskalkulation gehört zum internen Rechnungswesen: Sie dient der Preisentscheidung des Managements. Beide nutzen dieselben Grunddaten, aber mit unterschiedlichem Zweck und Adressaten.",
+    "criteria": [
+     "Je Aufgabe den Kreis benennen",
+     "Den Zweck erklären",
+     "Die gemeinsamen Grunddaten nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Controller schlägt vor, die interne Kostenrechnung künftig nach denselben strengen Regeln wie die externe Bilanz zu führen. Beurteile, ob das sinnvoll ist, und begründe deine Antwort an den Zielen beider Kreise.",
+    "hints": [
+     "Die Ziele beider Kreise nennen",
+     "Eine begründete Beurteilung abgeben"
+    ],
+    "model": "Das ist nur teilweise sinnvoll: Das externe Rechnungswesen muss nachprüfbar und gesetzlich konform sein, das interne soll schnell und entscheidungsrelevant für Planung und Steuerung liefern. Starre externe Regeln würden die interne Flexibilität einschränken; eine gemeinsame Datenbasis ist gut, aber die Aufbereitung sollte den jeweiligen Zielen folgen.",
+    "criteria": [
+     "Die Ziele beider Kreise nennen",
+     "Den Unterschied bewerten",
+     "Eine begründete Beurteilung abgeben"
+    ]
+   }
+  }
+ },
+ {
+  "id": "bw3-bilanz",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "Bilanz einer Aktiengesellschaft",
+  "intro": "Die Bilanz zeigt Vermögen und Kapital zu einem Stichtag.",
+  "paragraphs": [
+   "Die Bilanz stellt das Vermögen einer Aktiengesellschaft dem Kapital gegenüber. Die Aktivseite zeigt die Mittelverwendung: Anlagevermögen (langfristig genutzt, etwa Maschinen und Gebäude) und Umlaufvermögen (kurzfristig, etwa Vorräte, Forderungen und Bank). Die Passivseite zeigt die Mittelherkunft: Eigenkapital (Gezeichnetes Kapital und Rücklagen), Rückstellungen und Verbindlichkeiten. Nach § 266 HGB wird das Anlagevermögen zunehmend nach Liquidität, das Kapital zunehmend nach Fristigkeit gegliedert.",
+   "Die Bilanzgleichung lautet Aktiva = Passiva; sie gilt immer, weil jede Mittelverwendung eine Herkunft hat. Beispiel der Isarwerk AG: Aktiva 500.000 Euro (Anlagevermögen 300.000 + Umlaufvermögen 200.000) stehen Passiva von 500.000 Euro gegenüber (Eigenkapital 200.000 + Rückstellungen 50.000 + Verbindlichkeiten 250.000). Fehlt eine Größe, lässt sie sich aus der Gleichung bestimmen."
+  ],
+  "takeaway": "Aktiva (Mittelverwendung: Anlage- und Umlaufvermögen) = Passiva (Mittelherkunft: Eigenkapital, Rückstellungen, Verbindlichkeiten); die Bilanzgleichung gilt immer.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb266"
+  ],
+  "quiz": {
+   "question": "Was zeigt die Passivseite der Bilanz?",
+   "answer": "Die Mittelherkunft",
+   "wrong": [
+    "Die Mittelverwendung",
+    "Nur die Schulden"
+   ],
+   "explanation": "Die Passivseite zeigt die Mittelherkunft: Eigenkapital, Rückstellungen und Verbindlichkeiten; die Aktivseite die Mittelverwendung."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Anlagevermögen",
+    "Umlaufvermögen",
+    "Eigenkapital",
+    "Verbindlichkeiten"
+   ],
+   "entries": [
+    {
+     "text": "Die Fertigungsmaschinen der Isarwerk AG.",
+     "target": 0,
+     "feedback": "Maschinen werden langfristig genutzt – Anlagevermögen."
+    },
+    {
+     "text": "Das Guthaben auf dem Geschäftskonto.",
+     "target": 1,
+     "feedback": "Bankguthaben ist kurzfristig verfügbar – Umlaufvermögen."
+    },
+    {
+     "text": "Das gezeichnete Kapital der Aktionäre.",
+     "target": 2,
+     "feedback": "Gezeichnetes Kapital ist Eigenkapital."
+    },
+    {
+     "text": "Die offene Rechnung beim Lieferanten.",
+     "target": 3,
+     "feedback": "Eine Lieferantenschuld ist eine Verbindlichkeit."
+    }
+   ],
+   "conclusion": "Aktiva gliedern sich in Anlage- und Umlaufvermögen, Passiva in Eigenkapital, Rückstellungen und Verbindlichkeiten."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Aktiva einer AG betragen 800.000 Euro, das Eigenkapital 300.000 Euro, die Rückstellungen 100.000 Euro. Berechne die Verbindlichkeiten und erkläre, warum die Bilanz immer ausgeglichen ist.",
+    "hints": [
+     "Die Bilanzgleichung anwenden",
+     "Die Verbindlichkeiten berechnen"
+    ],
+    "model": "Verbindlichkeiten = Aktiva − Eigenkapital − Rückstellungen = 800.000 − 300.000 − 100.000 = 400.000 Euro. Die Bilanz ist immer ausgeglichen, weil jede Mittelverwendung (Aktiva) eine Mittelherkunft (Passiva) hat.",
+    "criteria": [
+     "Die Bilanzgleichung anwenden",
+     "Die fehlende Größe berechnen",
+     "Die Gleichung begründen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Isarwerk AG kauft eine Maschine für 50.000 Euro und zahlt sofort per Bank. Begründe, warum sich die Bilanzsumme nicht ändert, und ordne den Vorgang einer Bilanzveränderungsart zu.",
+    "hints": [
+     "Die Wirkung auf beide Seiten erklären",
+     "Die Art benennen"
+    ],
+    "model": "Bank (Umlaufvermögen) nimmt um 50.000 Euro ab, Maschinen (Anlagevermögen) nehmen um 50.000 Euro zu – ein Aktivtausch. Beide Seiten bleiben gleich, die Bilanzsumme ändert sich nicht, nur die Zusammensetzung des Vermögens.",
+    "criteria": [
+     "Die Wirkung auf beide Aktivposten erklären",
+     "Den Aktivtausch benennen",
+     "Die unveränderte Bilanzsumme begründen"
+    ]
+   }
+  },
+  "practice": "bilanz"
+ },
+ {
+  "id": "bw3-bilanzveraenderungen",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "Vier Arten der Bilanzveränderung",
+  "intro": "Jeder Geschäftsvorfall verändert die Bilanz auf eine von vier Arten.",
+  "paragraphs": [
+   "Geschäftsvorfälle wirken sich auf vier Arten auf die Bilanz aus. Beim Aktivtausch steigt ein Aktivposten und ein anderer fällt (Kauf einer Maschine per Bank); die Bilanzsumme bleibt gleich. Beim Passivtausch steigt ein Passivposten und ein anderer fällt (Umwandlung einer Lieferantenschuld in ein Darlehen); die Bilanzsumme bleibt gleich.",
+   "Bei der Aktiv-Passiv-Minderung fallen ein Aktiv- und ein Passivposten (Zahlung einer Verbindlichkeit per Bank); die Bilanz verkürzt sich. Bei der Aktiv-Passiv-Mehrung steigen ein Aktiv- und ein Passivposten (Kauf auf Ziel); die Bilanz verlängert sich. Beispiel: Die Isarwerk AG begleicht eine Lieferantenschuld von 20.000 Euro per Bank – Bank und Verbindlichkeiten sinken, die Bilanzsumme schrumpft um 20.000 Euro."
+  ],
+  "takeaway": "Aktivtausch und Passivtausch lassen die Bilanzsumme gleich; Aktiv-Passiv-Minderung verkürzt, Aktiv-Passiv-Mehrung verlängert die Bilanz.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb266"
+  ],
+  "quiz": {
+   "question": "Ein Kauf auf Ziel ist eine …",
+   "answer": "Aktiv-Passiv-Mehrung",
+   "wrong": [
+    "Aktiv-Passiv-Minderung",
+    "einen Aktivtausch"
+   ],
+   "explanation": "Beim Kauf auf Ziel steigen ein Aktivposten (Vorräte) und ein Passivposten (Verbindlichkeiten) – die Bilanz verlängert sich."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Aktivtausch",
+    "Passivtausch",
+    "Aktiv-Passiv-Minderung",
+    "Aktiv-Passiv-Mehrung"
+   ],
+   "entries": [
+    {
+     "text": "Kauf einer Maschine per Bank.",
+     "target": 0,
+     "feedback": "Ein Aktivposten steigt, ein anderer fällt."
+    },
+    {
+     "text": "Umwandlung einer Lieferantenschuld in ein langfristiges Darlehen.",
+     "target": 1,
+     "feedback": "Ein Passivposten steigt, ein anderer fällt."
+    },
+    {
+     "text": "Zahlung einer Verbindlichkeit per Bank.",
+     "target": 2,
+     "feedback": "Aktiv- und Passivposten fallen – Bilanzverkürzung."
+    },
+    {
+     "text": "Kauf von Werkstoffen auf Ziel.",
+     "target": 3,
+     "feedback": "Aktiv- und Passivposten steigen – Bilanzverlängerung."
+    }
+   ],
+   "conclusion": "Die vier Arten unterscheiden sich darin, ob und wie sich die Bilanzsumme ändert."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Bilanzsumme betrage 600.000 Euro. Die Isarwerk AG kauft Werkstoffe für 30.000 Euro auf Ziel. Bestimme die Art der Veränderung und die neue Bilanzsumme.",
+    "hints": [
+     "Die Art benennen",
+     "Die neue Summe berechnen"
+    ],
+    "model": "Der Kauf auf Ziel ist eine Aktiv-Passiv-Mehrung: Vorräte (Aktiva) und Verbindlichkeiten (Passiva) steigen um 30.000 Euro. Die neue Bilanzsumme beträgt 630.000 Euro.",
+    "criteria": [
+     "Die Art benennen",
+     "Die Wirkung auf beide Seiten erklären",
+     "Die neue Bilanzsumme berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Nacheinander: erst eine Aktiv-Passiv-Mehrung über 40.000 Euro, dann eine Aktiv-Passiv-Minderung über 15.000 Euro, Ausgangssumme 500.000 Euro. Berechne die Bilanzsumme nach beiden Vorgängen und erkläre, warum ein Aktivtausch die Summe nicht ändern würde.",
+    "hints": [
+     "Je Vorgang die Wirkung nennen",
+     "Die Endsumme berechnen"
+    ],
+    "model": "Nach der Mehrung: 540.000 Euro; nach der Minderung: 525.000 Euro. Ein Aktivtausch würde die Summe nicht ändern, weil nur ein Aktivposten gegen einen anderen getauscht wird, ohne dass die Passivseite oder die Gesamtsumme berührt wird.",
+    "criteria": [
+     "Je Vorgang die Wirkung nennen",
+     "Die Endsumme berechnen",
+     "Den Aktivtausch abgrenzen"
+    ]
+   }
+  },
+  "practice": "bilanzart",
+  "lab": "bilanz"
+ },
+ {
+  "id": "bw3-erfolgswirksam",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "Erfolgsneutral und erfolgswirksam",
+  "intro": "Manche Vorgänge ändern den Gewinn, manche nicht.",
+  "paragraphs": [
+   "Geschäftsvorfälle sind erfolgsneutral, wenn sie nur Bilanzposten berühren und keinen Aufwand oder Ertrag auslösen: Ein Aktivtausch, ein Passivtausch oder die Aufnahme eines Darlehens ändern die Vermögens- oder Kapitalstruktur, aber nicht den Gewinn. Erfolgswirksam sind Vorgänge, die einen Aufwand oder Ertrag erzeugen: ein Verkauf (Ertrag), eine Lohnzahlung oder ein Materialverbrauch (Aufwand).",
+   "Erfolgswirksame Vorgänge wirken auf die Gewinn- und Verlustrechnung und über den Jahresüberschuss auf das Eigenkapital der Bilanz. Beispiel: Die Isarwerk AG verkauft Fahrräder für 50.000 Euro (Ertrag, erfolgswirksam, Gewinn steigt) und zahlt Löhne von 20.000 Euro (Aufwand, erfolgswirksam, Gewinn sinkt). Die bloße Aufnahme eines Bankdarlehens über 30.000 Euro ist dagegen erfolgsneutral: Bank und Verbindlichkeiten steigen, der Gewinn bleibt unberührt."
+  ],
+  "takeaway": "Erfolgsneutrale Vorgänge berühren nur Bilanzposten; erfolgswirksame erzeugen Aufwand oder Ertrag und ändern über die GuV den Gewinn und das Eigenkapital.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb275"
+  ],
+  "quiz": {
+   "question": "Welcher Vorgang ist erfolgswirksam?",
+   "answer": "Die Zahlung von Löhnen",
+   "wrong": [
+    "Die Aufnahme eines Bankdarlehens",
+    "Der Kauf einer Maschine per Bank"
+   ],
+   "explanation": "Löhne sind ein Aufwand und ändern den Gewinn; Darlehensaufnahme und Aktivtausch sind erfolgsneutral."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Erfolgsneutral",
+    "Erfolgswirksam"
+   ],
+   "entries": [
+    {
+     "text": "Die Aufnahme eines Bankdarlehens.",
+     "target": 0,
+     "feedback": "Nur Bilanzposten ändern sich, kein Aufwand oder Ertrag."
+    },
+    {
+     "text": "Der Verkauf von Erzeugnissen.",
+     "target": 1,
+     "feedback": "Ein Ertrag entsteht und erhöht den Gewinn."
+    },
+    {
+     "text": "Der Verbrauch von Rohstoffen in der Fertigung.",
+     "target": 1,
+     "feedback": "Ein Aufwand entsteht und mindert den Gewinn."
+    },
+    {
+     "text": "Die Umbuchung einer Forderung auf ein anderes Aktivkonto.",
+     "target": 0,
+     "feedback": "Ein Aktivtausch ist erfolgsneutral."
+    }
+   ],
+   "conclusion": "Nur Aufwendungen und Erträge machen einen Vorgang erfolgswirksam."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG erzielt Erträge von 120.000 Euro und hat Aufwendungen von 90.000 Euro. Berechne den Jahresüberschuss und erkläre, warum eine zusätzliche Darlehensaufnahme über 20.000 Euro ihn nicht verändert.",
+    "hints": [
+     "Den Jahresüberschuss berechnen",
+     "Die Erfolgsneutralität erklären"
+    ],
+    "model": "Jahresüberschuss = 120.000 − 90.000 = 30.000 Euro. Die Darlehensaufnahme ist erfolgsneutral: Sie erhöht Bank und Verbindlichkeiten, erzeugt aber keinen Aufwand oder Ertrag, sodass der Gewinn gleich bleibt.",
+    "criteria": [
+     "Den Jahresüberschuss berechnen",
+     "Erträge und Aufwendungen gegenüberstellen",
+     "Die Erfolgsneutralität der Darlehensaufnahme erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Buchhalter verbucht eine Maschinenreparatur von 5.000 Euro als erfolgsneutral. Prüfe, ob das richtig ist, und begründe die Auswirkung auf GuV und Bilanz bei korrekter Behandlung.",
+    "hints": [
+     "Die Behandlung prüfen",
+     "Die Auswirkung auf GuV und Bilanz erklären"
+    ],
+    "model": "Eine Reparatur ist ein Aufwand und damit erfolgswirksam, nicht erfolgsneutral. Korrekt gebucht mindert sie den Jahresüberschuss in der GuV um 5.000 Euro und damit das Eigenkapital in der Bilanz; die erfolgsneutrale Behandlung würde den Gewinn zu hoch ausweisen.",
+    "criteria": [
+     "Die Behandlung prüfen",
+     "Den Aufwand benennen",
+     "Die Auswirkung auf GuV und Bilanz erklären"
+    ]
+   }
+  },
+  "practice": "erfolg"
+ },
+ {
+  "id": "bw3-guv",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "GuV im Umsatzkostenverfahren",
+  "intro": "Die GuV zeigt in Staffelform, wie der Gewinn entsteht.",
+  "paragraphs": [
+   "Die Gewinn- und Verlustrechnung kann nach § 275 HGB im Umsatzkostenverfahren in Staffelform gegliedert werden. Von den Umsatzerlösen werden die Herstellungskosten abgezogen; das ergibt das Bruttoergebnis vom Umsatz. Davon gehen Vertriebskosten und allgemeine Verwaltungskosten ab, sonstige betriebliche Erträge kommen hinzu, sonstige betriebliche Aufwendungen ab; das ergibt das Betriebsergebnis.",
+   "Das Finanzergebnis (etwa Zinserträge minus Zinsaufwand) wird hinzugerechnet; nach Abzug der Steuern vom Einkommen und Ertrag bleibt der Jahresüberschuss oder Jahresfehlbetrag. Beispiel: Umsatzerlöse 1.000.000, Herstellungskosten 600.000 ergeben ein Bruttoergebnis von 400.000 Euro; minus Vertrieb 80.000 und Verwaltung 120.000, plus sonstige Erträge 20.000, minus sonstige Aufwendungen 10.000 ergibt ein Betriebsergebnis von 210.000 Euro; plus Finanzergebnis −10.000 und minus Steuern 50.000 bleibt ein Jahresüberschuss von 150.000 Euro. Wesentliche Einflussfaktoren sind Absatzmenge, Preise und die Kostenstruktur."
+  ],
+  "takeaway": "Umsatzerlöse − Herstellungskosten = Bruttoergebnis; − Vertrieb − Verwaltung + sonstige Erträge − sonstige Aufwendungen = Betriebsergebnis; + Finanzergebnis − Steuern = Jahresüberschuss.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb275"
+  ],
+  "quiz": {
+   "question": "Was ergibt Umsatzerlöse minus Herstellungskosten?",
+   "answer": "Das Bruttoergebnis vom Umsatz",
+   "wrong": [
+    "Den Jahresüberschuss",
+    "Das Finanzergebnis"
+   ],
+   "explanation": "Umsatzerlöse minus Herstellungskosten ergeben das Bruttoergebnis vom Umsatz; der Jahresüberschuss steht erst nach allen Kosten und Steuern."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Bruttoergebnis",
+    "Betriebsergebnis",
+    "Jahresüberschuss"
+   ],
+   "entries": [
+    {
+     "text": "Umsatzerlöse minus Herstellungskosten.",
+     "target": 0,
+     "feedback": "Das ist das Bruttoergebnis vom Umsatz."
+    },
+    {
+     "text": "Bruttoergebnis minus Vertrieb und Verwaltung plus sonstiges Ergebnis.",
+     "target": 1,
+     "feedback": "Das ergibt das Betriebsergebnis."
+    },
+    {
+     "text": "Betriebsergebnis plus Finanzergebnis minus Steuern.",
+     "target": 2,
+     "feedback": "Das ist der Jahresüberschuss."
+    }
+   ],
+   "conclusion": "Die Staffelform führt stufenweise vom Umsatz zum Jahresüberschuss."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Umsatzerlöse 800.000 Euro, Herstellungskosten 500.000, Vertriebskosten 60.000, Verwaltungskosten 90.000, sonstige Erträge 10.000, sonstige Aufwendungen 5.000, Finanzergebnis −20.000, Steuern 40.000 Euro. Berechne Bruttoergebnis, Betriebsergebnis und Jahresüberschuss.",
+    "hints": [
+     "Die Staffelform anwenden",
+     "Die drei Ergebnisse berechnen"
+    ],
+    "model": "Bruttoergebnis = 800.000 − 500.000 = 300.000; Betriebsergebnis = 300.000 − 60.000 − 90.000 + 10.000 − 5.000 = 155.000; Jahresüberschuss = 155.000 − 20.000 − 40.000 = 95.000 Euro.",
+    "criteria": [
+     "Die Staffelform anwenden",
+     "Die drei Ergebnisse berechnen",
+     "Das Finanzergebnis korrekt einbeziehen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Umsatzerlöse steigen um 100.000 Euro, alle Kosten bleiben gleich. Erkläre, welche Ergebnisse sich dadurch ändern und warum, und berechne den neuen Jahresüberschuss ausgehend von 95.000 Euro.",
+    "hints": [
+     "Die betroffenen Stufen benennen",
+     "Den neuen Jahresüberschuss berechnen"
+    ],
+    "model": "Bruttoergebnis, Betriebsergebnis und Jahresüberschuss steigen jeweils um 100.000 Euro, weil nur die Umsatzerlöse wachsen und keine Kosten hinzugewachsen sind. Der neue Jahresüberschuss beträgt 195.000 Euro (vor Steuern; die Steuerwirkung ist hier vereinfacht ausgeklammert).",
+    "criteria": [
+     "Die betroffenen Stufen benennen",
+     "Die Wirkung der Umsatzsteigerung erklären",
+     "Den neuen Jahresüberschuss berechnen"
+    ]
+   }
+  },
+  "practice": "guv",
+  "lab": "guv"
+ },
+ {
+  "id": "bw3-guv-bilanz",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "GuV und Bilanz im Zusammenhang",
+  "intro": "Der Gewinn verbindet zwei Rechnungen.",
+  "paragraphs": [
+   "Die Bilanz zeigt Vermögen und Kapital zu einem Stichtag, die GuV den Erfolg über einen Zeitraum. Beide hängen über das Eigenkapital zusammen: Der Jahresüberschuss der GuV erhöht das Eigenkapital der Bilanz, ein Jahresfehlbetrag mindert es. Eine Ausschüttung an die Aktionäre verringert das Eigenkapital zusätzlich.",
+   "Die Eigenkapitalentwicklung lautet: Anfangs-Eigenkapital + Jahresüberschuss − Ausschüttung = End-Eigenkapital. Beispiel: Die Isarwerk AG startet mit 200.000 Euro Eigenkapital, erzielt einen Jahresüberschuss von 150.000 Euro und schüttet 50.000 Euro aus; das End-Eigenkapital beträgt 300.000 Euro. So erklärt die GuV, warum sich das Eigenkapital zwischen zwei Bilanzstichtagen verändert hat."
+  ],
+  "takeaway": "Anfangs-Eigenkapital + Jahresüberschuss − Ausschüttung = End-Eigenkapital; die GuV erklärt die Veränderung des Eigenkapitals zwischen zwei Bilanzstichtagen.",
+  "sourceIds": [
+   "lp-bwl",
+   "hgb266",
+   "hgb275"
+  ],
+  "quiz": {
+   "question": "Wie wirkt ein Jahresüberschuss auf die Bilanz?",
+   "answer": "Er erhöht das Eigenkapital",
+   "wrong": [
+    "Er erhöht die Verbindlichkeiten",
+    "Er mindert das Anlagevermögen"
+   ],
+   "explanation": "Der Jahresüberschuss erhöht das Eigenkapital; eine Ausschüttung mindert es wieder."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Erhöht das Eigenkapital",
+    "Mindert das Eigenkapital"
+   ],
+   "entries": [
+    {
+     "text": "Ein Jahresüberschuss.",
+     "target": 0,
+     "feedback": "Der Gewinn erhöht das Eigenkapital."
+    },
+    {
+     "text": "Eine Ausschüttung an die Aktionäre.",
+     "target": 1,
+     "feedback": "Die Ausschüttung mindert das Eigenkapital."
+    },
+    {
+     "text": "Ein Jahresfehlbetrag.",
+     "target": 1,
+     "feedback": "Der Verlust mindert das Eigenkapital."
+    }
+   ],
+   "conclusion": "Gewinn und Ausschüttung erklären die Eigenkapitalveränderung."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Anfangs-Eigenkapital 250.000 Euro, Jahresüberschuss 80.000 Euro, Ausschüttung 30.000 Euro. Berechne das End-Eigenkapital und erkläre den Zusammenhang zwischen GuV und Bilanz.",
+    "hints": [
+     "Die Entwicklung berechnen",
+     "Den Zusammenhang erklären"
+    ],
+    "model": "End-Eigenkapital = 250.000 + 80.000 − 30.000 = 300.000 Euro. Die GuV weist den Jahresüberschuss aus, der das Eigenkapital der Bilanz erhöht; die Ausschüttung mindert es. So verbindet der Gewinn die beiden Rechnungen.",
+    "criteria": [
+     "Die Entwicklung berechnen",
+     "Jahresüberschuss und Ausschüttung einbeziehen",
+     "Den Zusammenhang erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Das Eigenkapital sank von 400.000 auf 350.000 Euro, obwohl keine Ausschüttung stattfand. Begründe, was in der GuV passiert sein muss, und berechne das Ergebnis.",
+    "hints": [
+     "Die Ursache benennen",
+     "Das Ergebnis berechnen"
+    ],
+    "model": "Ohne Ausschüttung kann das Eigenkapital nur durch einen Jahresfehlbetrag sinken. Der Fehlbetrag beträgt 400.000 − 350.000 = 50.000 Euro; die GuV muss also Aufwendungen oberhalb der Erträge ausgewiesen haben.",
+    "criteria": [
+     "Die Ursache benennen",
+     "Den Fehlbetrag berechnen",
+     "GuV und Bilanz verbinden"
+    ]
+   }
+  },
+  "practice": "ek"
+ },
+ {
+  "id": "bw3-umsatzsteuer",
+  "subject": "bwl",
+  "lb": 3,
+  "title": "Umsatzsteuer und Vorsteuer",
+  "intro": "Die Umsatzsteuer trägt am Ende der Verbraucher.",
+  "paragraphs": [
+   "Die Umsatzsteuer ist eine indirekte Steuer auf den Verbrauch. Das Unternehmen hebt sie vom Kunden ein (Umsatzsteuer auf Ausgangsrechnungen) und zahlt sie selbst an Lieferanten (Vorsteuer auf Eingangsrechnungen). Die Differenz führt es ans Finanzamt ab: Zahllast = Umsatzsteuer − Vorsteuer. Ist die Vorsteuer größer, entsteht ein Vorsteuerüberhang. Der Vorsteuerabzug (§ 15 UStG) verhindert, dass die Steuer die Unternehmen mehrfach belastet; wirtschaftlich trägt sie der Endverbraucher.",
+   "Der Rechnungsbetrag (brutto) besteht aus Warenwert (netto) und Umsatzsteuer. Der Regelsatz beträgt 19 Prozent, der ermäßigte Satz 7 Prozent (etwa für Lebensmittel und Bücher). Beispiel: Warenwert 1.000 Euro, 19 Prozent Umsatzsteuer sind 190 Euro, der Rechnungsbetrag beträgt 1.190 Euro. Aus einem Bruttopreis lässt sich der Nettowert durch Division durch 1,19 zurückrechnen."
+  ],
+  "takeaway": "Zahllast = Umsatzsteuer − Vorsteuer; Rechnungsbetrag (brutto) = Warenwert (netto) + Umsatzsteuer (19 oder 7 Prozent); die Steuer trägt der Endverbraucher.",
+  "sourceIds": [
+   "lp-bwl",
+   "ustg1",
+   "ustg15"
+  ],
+  "quiz": {
+   "question": "Wer trägt die Umsatzsteuer wirtschaftlich?",
+   "answer": "Der Endverbraucher",
+   "wrong": [
+    "Das Unternehmen",
+    "Der Lieferant"
+   ],
+   "explanation": "Die Umsatzsteuer ist eine indirekte Steuer; das Unternehmen führt sie nur ab, wirtschaftlich trägt sie der Endverbraucher."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Umsatzsteuer",
+    "Vorsteuer",
+    "Zahllast"
+   ],
+   "entries": [
+    {
+     "text": "Die Steuer auf eine Ausgangsrechnung an den Kunden.",
+     "target": 0,
+     "feedback": "Auf Ausgangsrechnungen hebt das Unternehmen Umsatzsteuer ein."
+    },
+    {
+     "text": "Die Steuer auf eine Eingangsrechnung des Lieferanten.",
+     "target": 1,
+     "feedback": "Auf Eingangsrechnungen zahlt das Unternehmen Vorsteuer."
+    },
+    {
+     "text": "Die Differenz, die ans Finanzamt abgeführt wird.",
+     "target": 2,
+     "feedback": "Zahllast = Umsatzsteuer − Vorsteuer."
+    }
+   ],
+   "conclusion": "Umsatzsteuer und Vorsteuer werden verrechnet, die Differenz ist die Zahllast."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Ein Warenwert von 2.000 Euro wird mit 19 Prozent Umsatzsteuer berechnet. Berechne Umsatzsteuer und Rechnungsbetrag und erkläre, warum das Unternehmen die Steuer nicht als Aufwand trägt.",
+    "hints": [
+     "Steuer und Bruttobetrag berechnen",
+     "Die Weitergabe erklären"
+    ],
+    "model": "Umsatzsteuer = 2.000 · 0,19 = 380 Euro; Rechnungsbetrag = 2.380 Euro. Das Unternehmen trägt die Steuer nicht als Aufwand, weil es sie vom Kunden einhebt und nach Abzug der Vorsteuer ans Finanzamt abführt; wirtschaftlich trägt sie der Endverbraucher.",
+    "criteria": [
+     "Steuer und Bruttobetrag berechnen",
+     "Den Vorsteuerabzug nennen",
+     "Die Weitergabe an den Verbraucher erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Unternehmen hat 30.000 Euro Umsatzsteuer eingenommen und 22.000 Euro Vorsteuer gezahlt. Berechne die Zahllast und erkläre, was ein Vorsteuerüberhang bedeuten würde.",
+    "hints": [
+     "Die Zahllast berechnen",
+     "Den Vorsteuerüberhang erklären"
+    ],
+    "model": "Zahllast = 30.000 − 22.000 = 8.000 Euro, die ans Finanzamt abgeführt werden. Wäre die Vorsteuer größer als die Umsatzsteuer, entstünde ein Vorsteuerüberhang: Das Finanzamt erstattet die Differenz, statt dass das Unternehmen zahlt.",
+    "criteria": [
+     "Die Zahllast berechnen",
+     "Umsatzsteuer und Vorsteuer verrechnen",
+     "Den Vorsteuerüberhang erklären"
+    ]
+   }
+  },
+  "practice": "ust"
+ },
+ {
+  "id": "bw4-abgrenzung",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Kosten, Leistungen, Aufwendungen, Erträge",
+  "intro": "Internes und externes Rechnungswesen bewerten unterschiedlich.",
+  "paragraphs": [
+   "Aufwendungen und Erträge gehören zum externen Rechnungswesen und erfassen alle Werteverzehre und -zuwächse einer Periode. Kosten und Leistungen gehören zum internen Rechnungswesen und erfassen nur den betriebsbedingten, bewerteten Verbrauch und die betriebsbedingte Leistung. Grundkosten sind Aufwendungen, die zugleich Kosten sind (Materialverbrauch, Löhne). Anderskosten sind Aufwendungen, die in anderer Höhe als Kosten angesetzt werden (kalkulatorische Abschreibung vom Wiederbeschaffungswert statt von den Anschaffungskosten, kalkulatorische Zinsen). Zusatzkosten sind Kosten ohne entsprechenden Aufwand (kalkulatorischer Unternehmerlohn, kalkulatorische Miete für eigene Räume).",
+   "Neutrale Aufwendungen und Erträge (betriebsfremd, außerordentlich oder periodenfremd) sind keine Kosten oder Leistungen. Beispiel: Eine Maschine mit Wiederbeschaffungswert 100.000 Euro und 10 Jahren Nutzungsdauer hat eine kalkulatorische Abschreibung von 10.000 Euro; die buchmäßige Abschreibung von den Anschaffungskosten 80.000 Euro beträgt 8.000 Euro – die Differenz von 2.000 Euro sind Anderskosten. Kalkulatorische Zinsen auf das Durchschnittskapital (100.000/2 · 5 Prozent) betragen 2.500 Euro. So erklären sich die unterschiedlichen Zielsetzungen: Das Betriebsergebnis steuert intern, das Gesamtergebnis rechenschaftet extern."
+  ],
+  "takeaway": "Grundkosten entsprechen Aufwendungen, Anderskosten weichen in der Höhe ab (kalkulatorische Abschreibung und Zinsen), Zusatzkosten haben keinen Aufwand (Unternehmerlohn); neutrale Posten bleiben außer Ansatz.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Was sind Zusatzkosten?",
+   "answer": "Kosten ohne entsprechenden Aufwand",
+   "wrong": [
+    "Aufwendungen ohne Kostencharakter",
+    "Kosten, die den Aufwendungen exakt entsprechen"
+   ],
+   "explanation": "Zusatzkosten wie der kalkulatorische Unternehmerlohn haben keinen entsprechenden Aufwand in der Finanzbuchhaltung."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Grundkosten",
+    "Anderskosten",
+    "Zusatzkosten",
+    "Neutraler Aufwand"
+   ],
+   "entries": [
+    {
+     "text": "Der Verbrauch von Rohstoffen in der Fertigung.",
+     "target": 0,
+     "feedback": "Materialverbrauch ist Aufwand und zugleich Kosten."
+    },
+    {
+     "text": "Die kalkulatorische Abschreibung vom Wiederbeschaffungswert.",
+     "target": 1,
+     "feedback": "Sie weicht von der buchmäßigen Abschreibung ab."
+    },
+    {
+     "text": "Der kalkulatorische Unternehmerlohn.",
+     "target": 2,
+     "feedback": "Für die Arbeit des Unternehmers gibt es keinen Aufwand."
+    },
+    {
+     "text": "Eine Spende an einen gemeinnützigen Verein.",
+     "target": 3,
+     "feedback": "Betriebsfremder Aufwand ist neutral, keine Kosten."
+    }
+   ],
+   "conclusion": "Die Abgrenzung trennt Kosten und Leistungen von Aufwendungen und Erträgen."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Eine Maschine hat einen Wiederbeschaffungswert von 90.000 Euro, eine Nutzungsdauer von 9 Jahren und einen kalkulatorischen Zinssatz von 4 Prozent. Berechne die kalkulatorische Abschreibung und die kalkulatorischen Zinsen.",
+    "hints": [
+     "Beide kalkulatorischen Kosten berechnen",
+     "Die Formeln nennen"
+    ],
+    "model": "Kalkulatorische Abschreibung = 90.000 / 9 = 10.000 Euro; kalkulatorische Zinsen = (90.000 / 2) · 0,04 = 1.800 Euro. Die Zinsen rechnen auf das Durchschnittskapital, weil der Wert über die Nutzungsdauer abschmilzt.",
+    "criteria": [
+     "Die kalkulatorische Abschreibung berechnen",
+     "Die kalkulatorischen Zinsen berechnen",
+     "Das Durchschnittskapital nutzen"
+    ]
+   },
+   "2": {
+    "prompt": "Die buchmäßige Abschreibung beträgt 7.000 Euro, die kalkulatorische 10.000 Euro. Ordne die Differenz einer Kostenart zu und erkläre, warum das Betriebsergebnis dadurch vom Gesamtergebnis abweicht.",
+    "hints": [
+     "Die Kostenart benennen",
+     "Die Abweichung erklären"
+    ],
+    "model": "Die Differenz von 3.000 Euro sind Anderskosten: Die kalkulatorische Abschreibung ist höher als die buchmäßige. Das Betriebsergebnis (intern) belastet 10.000 Euro, das Gesamtergebnis (extern) nur 7.000 Euro; deshalb weichen beide Ergebnisse um die Anderskosten voneinander ab.",
+    "criteria": [
+     "Die Anderskosten benennen",
+     "Die Differenz berechnen",
+     "Die unterschiedlichen Zielsetzungen erklären"
+    ]
+   }
+  },
+  "practice": "kalkkosten"
+ },
+ {
+  "id": "bw4-kostenarten",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Einzelkosten und Gemeinkosten",
+  "intro": "Nicht jede Kostenart lässt sich dem Produkt direkt zurechnen.",
+  "paragraphs": [
+   "Kosten werden nach ihrer Zurechenbarkeit auf die Kostenträger (die Produkte) unterschieden. Einzelkosten sind direkt zurechenbar: Materialeinzelkosten (der Rohstoff, der ins Produkt eingeht) und Fertigungseinzelkosten (der Lohn, der unmittelbar am Produkt arbeitet). Gemeinkosten sind nur mittelbar zurechenbar und werden über Zuschlagssätze verrechnet: Materialgemeinkosten, Fertigungsgemeinkosten, Verwaltungsgemeinkosten und Vertriebsgemeinkosten.",
+   "Sondereinzelkosten sind gesondert zurechenbar: Sondereinzelkosten der Fertigung (etwa Modelle und Vorrichtungen für einen Auftrag) und Sondereinzelkosten des Vertriebs (etwa Verpackung, Fracht und Provision je Auftrag). Beispiel: Für einen Auftrag fallen 5.000 Euro Materialeinzelkosten und 3.000 Euro Fertigungseinzelkosten an (Einzelkosten 8.000 Euro), dazu 2.000 Euro Gemeinkosten und 500 Euro Sondereinzelkosten. Die Einzelkosten gehen direkt in die Kalkulation ein, die Gemeinkosten über Zuschläge."
+  ],
+  "takeaway": "Einzelkosten sind direkt zurechenbar, Gemeinkosten nur mittelbar (über Zuschlagssätze), Sondereinzelkosten der Fertigung und des Vertriebs sind gesondert zurechenbar.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Welche Kosten sind Gemeinkosten?",
+   "answer": "Die Miete der Fertigungshalle",
+   "wrong": [
+    "Der Rohstoff, der ins Produkt eingeht",
+    "Der Akkordlohn am Produkt"
+   ],
+   "explanation": "Die Hallenmiete ist nur mittelbar zurechenbar (Gemeinkosten); Rohstoff und Akkordlohn sind Einzelkosten."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Einzelkosten",
+    "Gemeinkosten",
+    "Sondereinzelkosten"
+   ],
+   "entries": [
+    {
+     "text": "Das Holz, aus dem ein Möbelstück gefertigt wird.",
+     "target": 0,
+     "feedback": "Material, das direkt ins Produkt eingeht, ist Materialeinzelkosten."
+    },
+    {
+     "text": "Die Gehälter der Buchhaltung.",
+     "target": 1,
+     "feedback": "Verwaltungskosten sind Gemeinkosten."
+    },
+    {
+     "text": "Die Fracht für eine bestimmte Kundenlieferung.",
+     "target": 2,
+     "feedback": "Auftragsbezogene Fracht ist Sondereinzelkosten des Vertriebs."
+    },
+    {
+     "text": "Der Lohn des Schreiners am Möbelstück.",
+     "target": 0,
+     "feedback": "Unmittelbarer Fertigungslohn ist Fertigungseinzelkosten."
+    }
+   ],
+   "conclusion": "Die Zurechenbarkeit entscheidet über die Verrechnungsart."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Materialeinzelkosten 6.000, Fertigungseinzelkosten 4.000, Materialgemeinkosten 1.500, Fertigungsgemeinkosten 2.500, Verwaltungsgemeinkosten 1.000, Vertriebsgemeinkosten 800, Sondereinzelkosten der Fertigung 500, Sondereinzelkosten des Vertriebs 300 Euro. Berechne die Summe der Einzelkosten, der Gemeinkosten und der Sondereinzelkosten.",
+    "hints": [
+     "Die Kostenarten zuordnen",
+     "Die drei Summen berechnen"
+    ],
+    "model": "Einzelkosten = 6.000 + 4.000 = 10.000 Euro; Gemeinkosten = 1.500 + 2.500 + 1.000 + 800 = 5.800 Euro; Sondereinzelkosten = 500 + 300 = 800 Euro. Die Zuordnung folgt der Zurechenbarkeit auf den Kostenträger.",
+    "criteria": [
+     "Die Kostenarten zuordnen",
+     "Die drei Summen berechnen",
+     "Die Zurechenbarkeit begründen"
+    ]
+   },
+   "2": {
+    "prompt": "Aus denselben Werten (MEK 6.000, MGK 1.500, FEK 4.000, FGK 2.500, SEKF 500, VwGK 1.000, VtGK 800, SEKV 300 Euro) berechne die Herstellkosten und die Selbstkosten des Kostenträgers.",
+    "hints": [
+     "Die Herstellkosten bilden",
+     "Die Selbstkosten bilden"
+    ],
+    "model": "Herstellkosten = MEK + MGK + FEK + FGK + SEKF = 6.000 + 1.500 + 4.000 + 2.500 + 500 = 14.500 Euro. Selbstkosten = Herstellkosten + VwGK + VtGK + SEKV = 14.500 + 1.000 + 800 + 300 = 16.600 Euro.",
+    "criteria": [
+     "Die Herstellkosten bilden",
+     "Die Sondereinzelkosten richtig zuordnen",
+     "Die Selbstkosten bilden"
+    ]
+   }
+  },
+  "practice": "kostenarten"
+ },
+ {
+  "id": "bw4-bab",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Betriebsabrechnungsbogen",
+  "intro": "Der BAB verteilt die Gemeinkosten auf die Kostenstellen.",
+  "paragraphs": [
+   "Der Betriebsabrechnungsbogen (BAB) verteilt die Gemeinkosten verursachungsgerecht auf die Kostenstellen. Hauptkostenstellen sind Material, Fertigung, Verwaltung und Vertrieb (maximal fünf). Wo eine Kostenstelle mehrere Bereiche umfasst, wird mit Verteilungsschlüsseln umgelegt (etwa Fläche für Raumkosten, Mitarbeiterzahl für Betreuung). Der Lehrplan verlangt eine einfache Umlage ohne gegenseitige Verrechnung, ein- oder mehrstufig.",
+   "Aus den Gemeinkosten je Kostenstelle und einer Bezugsgröße ergibt sich der Zuschlagssatz: Gemeinkosten / Bezugsgröße · 100. Materialgemeinkostenzuschlag = MGK / Materialeinzelkosten, Fertigungsgemeinkostenzuschlag = FGK / Fertigungseinzelkosten (lohnabhängig) oder FGK / Maschinenstunden (maschinenabhängig), Verwaltungs- und Vertriebsgemeinkostenzuschlag jeweils bezogen auf die Herstellkosten. Beispiel: Materialgemeinkosten 20.000 Euro bei Materialeinzelkosten 100.000 Euro ergeben einen Zuschlagssatz von 20 Prozent. Die Fertigungsgemeinkosten werden differenziert in lohn- und maschinenabhängige Kosten erfasst."
+  ],
+  "takeaway": "Der BAB verteilt Gemeinkosten über Schlüssel auf die Kostenstellen; der Zuschlagssatz ist Gemeinkosten / Bezugsgröße · 100, die Fertigungsgemeinkosten werden lohn- und maschinenabhängig differenziert.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wie berechnet sich der Materialgemeinkostenzuschlagssatz?",
+   "answer": "Materialgemeinkosten / Materialeinzelkosten · 100",
+   "wrong": [
+    "Materialeinzelkosten / Materialgemeinkosten · 100",
+    "Materialgemeinkosten / Herstellkosten · 100"
+   ],
+   "explanation": "Der Materialgemeinkostenzuschlag bezieht die Materialgemeinkosten auf die Materialeinzelkosten."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Material",
+    "Fertigung",
+    "Verwaltung",
+    "Vertrieb"
+   ],
+   "entries": [
+    {
+     "text": "Die Lagerkosten für Rohstoffe.",
+     "target": 0,
+     "feedback": "Lagerkosten der Rohstoffe gehören zur Kostenstelle Material."
+    },
+    {
+     "text": "Die Energiekosten der Maschinen.",
+     "target": 1,
+     "feedback": "Maschinenenergie gehört zur Kostenstelle Fertigung."
+    },
+    {
+     "text": "Die Gehälter der Buchhaltung.",
+     "target": 2,
+     "feedback": "Die Buchhaltung ist Verwaltung."
+    },
+    {
+     "text": "Die Provisionen der Verkäufer.",
+     "target": 3,
+     "feedback": "Vertriebsprovisionen gehören zur Kostenstelle Vertrieb."
+    }
+   ],
+   "conclusion": "Gemeinkosten werden den verursachenden Kostenstellen zugeordnet."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Materialgemeinkosten 30.000 Euro bei Materialeinzelkosten 150.000 Euro, Fertigungsgemeinkosten 45.000 Euro bei Fertigungseinzelkosten 90.000 Euro. Berechne beide Zuschlagssätze.",
+    "hints": [
+     "Die Bezugsgrößen nennen",
+     "Beide Sätze berechnen"
+    ],
+    "model": "Materialgemeinkostenzuschlag = 30.000 / 150.000 · 100 = 20 Prozent; Fertigungsgemeinkostenzuschlag = 45.000 / 90.000 · 100 = 50 Prozent. Je Kostenstelle werden die Gemeinkosten auf die passende Bezugsgröße bezogen.",
+    "criteria": [
+     "Die Bezugsgrößen nennen",
+     "Beide Sätze berechnen",
+     "Die Formel anwenden"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Gemeinkostenbetrag von 60.000 Euro wird nach dem Flächenschlüssel 2 : 3 : 5 auf drei Kostenstellen verteilt. Berechne den Anteil jeder Kostenstelle und erkläre, warum ein Schlüssel nötig ist.",
+    "hints": [
+     "Den Schlüssel anwenden",
+     "Die drei Anteile berechnen"
+    ],
+    "model": "Schlüsselsumme = 10; Anteile: 60.000 · 2/10 = 12.000, 60.000 · 3/10 = 18.000, 60.000 · 5/10 = 30.000 Euro. Ein Schlüssel ist nötig, weil diese Gemeinkosten nicht direkt einer Kostenstelle zurechenbar sind und verursachungsgerecht verteilt werden sollen.",
+    "criteria": [
+     "Den Schlüssel anwenden",
+     "Die drei Anteile berechnen",
+     "Die Notwendigkeit des Schlüssels erklären"
+    ]
+   }
+  },
+  "practice": "bab",
+  "lab": "bab"
+ },
+ {
+  "id": "bw4-maschinenstundensatz",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Maschinenkosten und Stundensatz",
+  "intro": "Maschinenkosten verursachungsgerecht je Stunde verrechnen.",
+  "paragraphs": [
+   "Im Fertigungsbereich werden Maschinenkosten über einen Maschinenstundensatz verrechnet, damit jedes Produkt die von ihm beanspruchte Maschinenzeit trägt. Die jährlichen Maschinenkosten umfassen kalkulatorische Abschreibung (vom Wiederbeschaffungswert durch die Nutzungsdauer), kalkulatorische Zinsen (auf das Durchschnittskapital), Raumkosten (Fläche mal Kostensatz), Energiekosten, Instandhaltungskosten und sonstige fixe Maschinenkosten.",
+   "Der Maschinenstundensatz ist die Summe der Maschinenkosten geteilt durch die Maschinenlaufstunden. Beispiel: Wiederbeschaffungswert 120.000 Euro, Nutzungsdauer 8 Jahre ergeben eine kalkulatorische Abschreibung von 15.000 Euro; bei 6 Prozent Zins sind die kalkulatorischen Zinsen 3.600 Euro. Mit Raumkosten 2.000, Energie 3.000, Instandhaltung 4.000 und sonstigen 1.000 Euro summieren sich 28.600 Euro; bei 1.600 Laufstunden beträgt der Stundensatz 17,88 Euro."
+  ],
+  "takeaway": "Maschinenstundensatz = Summe der Maschinenkosten (kalkulatorische Abschreibung und Zinsen, Raum, Energie, Instandhaltung, sonstige fixe) / Maschinenlaufstunden.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wovon wird die kalkulatorische Abschreibung der Maschine berechnet?",
+   "answer": "Vom Wiederbeschaffungswert",
+   "wrong": [
+    "Vom Buchwert",
+    "Vom Schrottwert"
+   ],
+   "explanation": "Die kalkulatorische Abschreibung wird vom Wiederbeschaffungswert berechnet, nicht von den Anschaffungskosten oder dem Buchwert."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Kalkulatorische Kosten",
+    "Laufende Maschinenkosten"
+   ],
+   "entries": [
+    {
+     "text": "Die kalkulatorische Abschreibung vom Wiederbeschaffungswert.",
+     "target": 0,
+     "feedback": "Sie ist eine kalkulatorische Kostenart."
+    },
+    {
+     "text": "Die kalkulatorischen Zinsen auf das Durchschnittskapital.",
+     "target": 0,
+     "feedback": "Auch sie sind kalkulatorisch."
+    },
+    {
+     "text": "Die Energiekosten der Maschine.",
+     "target": 1,
+     "feedback": "Energie ist eine laufende Maschinenkostenart."
+    },
+    {
+     "text": "Die Instandhaltungskosten.",
+     "target": 1,
+     "feedback": "Instandhaltung zählt zu den laufenden Maschinenkosten."
+    }
+   ],
+   "conclusion": "Kalkulatorische und laufende Kosten ergeben zusammen die Maschinenkosten."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Wiederbeschaffungswert 80.000 Euro, Nutzungsdauer 10 Jahre, Zinssatz 5 Prozent, Raumkosten 1.500, Energie 2.500, Instandhaltung 3.000, sonstige fixe Kosten 1.000 Euro, Laufstunden 1.500. Berechne den Maschinenstundensatz.",
+    "hints": [
+     "Die kalkulatorischen Kosten berechnen",
+     "Den Stundensatz berechnen"
+    ],
+    "model": "Kalkulatorische Abschreibung = 80.000/10 = 8.000; kalkulatorische Zinsen = 40.000 · 0,05 = 2.000; Summe = 8.000 + 2.000 + 1.500 + 2.500 + 3.000 + 1.000 = 18.000 Euro; Stundensatz = 18.000/1.500 = 12,00 Euro.",
+    "criteria": [
+     "Die kalkulatorischen Kosten berechnen",
+     "Alle Kostenbestandteile summieren",
+     "Den Stundensatz berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Maschinenlaufstunden sinken von 1.500 auf 1.200, die Maschinenkosten bleiben gleich. Begründe, wie sich der Stundensatz verändert und welche Folge das für die Kalkulation der Produkte hat.",
+    "hints": [
+     "Die Richtung begründen",
+     "Die Folge für die Kalkulation nennen"
+    ],
+    "model": "Bei gleichen Kosten und weniger Laufstunden steigt der Stundensatz (18.000/1.200 = 15,00 Euro), weil sich die Fixkosten auf weniger Stunden verteilen. Produkte, die diese Maschine nutzen, werden dadurch teurer kalkuliert; die Beschäftigung sollte ausgelastet werden, um die Stückkosten zu senken.",
+    "criteria": [
+     "Die Richtung begründen",
+     "Den neuen Stundensatz nennen",
+     "Die Folge für die Kalkulation erklären"
+    ]
+   }
+  },
+  "practice": "maschine",
+  "lab": "maschine"
+ },
+ {
+  "id": "bw4-abweichungen",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Vorkalkulation und Istkosten",
+  "intro": "Abweichungen zeigen, wo die Planung nicht eingehalten wurde.",
+  "paragraphs": [
+   "Mit gegebenen Gemeinkostenzuschlagssätzen werden die Gemeinkosten der Vorkalkulation (Sollgemeinkosten) ermittelt: verrechnete Gemeinkosten = Bezugsgröße · Zuschlagssatz. Nach der Periode werden sie mit den tatsächlich angefallenen Istgemeinkosten verglichen. Die Abweichung (Ist minus Soll) zeigt, ob mehr oder weniger verbraucht wurde als geplant.",
+   "Beispiel: Ein Fertigungsgemeinkostenzuschlag von 20 Prozent auf Fertigungseinzelkosten von 100.000 Euro ergibt Sollgemeinkosten von 20.000 Euro. Fallen tatsächlich 22.000 Euro an, beträgt die Abweichung +2.000 Euro (+10 Prozent). Solche Abweichungen werden analysiert: Eine Verbrauchsabweichung entsteht durch Mehrverbrauch bei gleicher Beschäftigung, eine Beschäftigungsabweichung durch abweichende Auslastung. Die Analyse mit Normalkosten macht die Ursachen sichtbar und steuert gegen."
+  ],
+  "takeaway": "Sollgemeinkosten = Bezugsgröße · Zuschlagssatz; die Abweichung Ist minus Soll (in Euro und Prozent) wird auf Verbrauchs- und Beschäftigungsursachen analysiert.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wie entstehen die Sollgemeinkosten der Vorkalkulation?",
+   "answer": "Bezugsgröße mal Zuschlagssatz",
+   "wrong": [
+    "Istkosten mal Zuschlagssatz",
+    "Gemeinkosten geteilt durch Bezugsgröße"
+   ],
+   "explanation": "Die verrechneten Sollgemeinkosten sind Bezugsgröße · Zuschlagssatz; die Istkosten werden erst später verglichen."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Verbrauchsabweichung",
+    "Beschäftigungsabweichung"
+   ],
+   "entries": [
+    {
+     "text": "Mehr Materialverbrauch bei gleicher Auslastung.",
+     "target": 0,
+     "feedback": "Mehrverbrauch bei gleicher Beschäftigung ist eine Verbrauchsabweichung."
+    },
+    {
+     "text": "Geringere Maschinenauslastung als geplant.",
+     "target": 1,
+     "feedback": "Abweichende Auslastung ist eine Beschäftigungsabweichung."
+    },
+    {
+     "text": "Höhere Energiepreise bei gleicher Laufzeit.",
+     "target": 0,
+     "feedback": "Ein Preis- oder Verbrauchseffekt bei gleicher Beschäftigung."
+    }
+   ],
+   "conclusion": "Abweichungen werden nach ihren Ursachen getrennt analysiert."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Ein Zuschlagssatz von 25 Prozent wird auf eine Bezugsgröße von 80.000 Euro angewandt; tatsächlich fallen 23.000 Euro Gemeinkosten an. Berechne die Sollgemeinkosten und die Abweichung in Euro und Prozent.",
+    "hints": [
+     "Die Sollgemeinkosten berechnen",
+     "Die Abweichung berechnen"
+    ],
+    "model": "Sollgemeinkosten = 80.000 · 0,25 = 20.000 Euro; Abweichung = 23.000 − 20.000 = +3.000 Euro, in Prozent 3.000/20.000 · 100 = +15 Prozent. Es wurde mehr verbraucht als verrechnet.",
+    "criteria": [
+     "Die Sollgemeinkosten berechnen",
+     "Die Abweichung in Euro berechnen",
+     "Die Abweichung in Prozent berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Istgemeinkosten liegen über den Sollgemeinkosten. Nenne zwei mögliche Ursachen und erkläre, wie die Analyse mit Normalkosten zwischen ihnen unterscheidet.",
+    "hints": [
+     "Zwei Ursachen nennen",
+     "Die Unterscheidung erklären"
+    ],
+    "model": "Mögliche Ursachen sind ein Mehrverbrauch (Verbrauchsabweichung) oder eine geringere Beschäftigung, auf die sich die Fixkosten verteilen (Beschäftigungsabweichung). Die Normalkostenrechnung trennt beide, indem sie die Sollkosten an die tatsächliche Beschäftigung anpasst und so den Verbrauchseffekt vom Beschäftigungseffekt isoliert.",
+    "criteria": [
+     "Zwei Ursachen nennen",
+     "Verbrauchs- und Beschäftigungsabweichung unterscheiden",
+     "Die Rolle der Normalkosten erklären"
+    ]
+   }
+  },
+  "practice": "abweichung"
+ },
+ {
+  "id": "bw4-erfolg",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Kostenträgerzeitrechnung",
+  "intro": "Die kurzfristige Erfolgsrechnung zeigt den Periodenerfolg.",
+  "paragraphs": [
+   "Die Kostenträgerzeitrechnung (kurzfristige Erfolgsrechnung) ermittelt den Erfolg einer Periode für das ganze Unternehmen oder einzelne Kostenträger. Die Gesamtleistung besteht aus den Umsatzerlösen zuzüglich Bestandsveränderungen an unfertigen und fertigen Erzeugnissen und aktivierten Eigenleistungen. Davon werden die Gesamtkosten abgezogen; das ergibt das Betriebsergebnis (Umsatzergebnis).",
+   "Man rechnet vorkalkuliert mit Normalkosten und tatsächlich mit Istkosten; die Differenz zeigt die Abweichung. Beispiel: Umsatzerlöse 500.000 Euro plus Bestandsveränderung 20.000 Euro ergeben eine Gesamtleistung von 520.000 Euro; minus Gesamtkosten 450.000 Euro beträgt das Betriebsergebnis 70.000 Euro. Bestandsmehrungen erhöhen die Leistung, Bestandsminderungen mindern sie, weil produzierte, aber nicht verkaufte Erzeugnisse im Lager bleiben."
+  ],
+  "takeaway": "Gesamtleistung = Umsatzerlöse + Bestandsveränderungen + aktivierte Eigenleistungen; Gesamtleistung − Gesamtkosten = Betriebsergebnis, vorkalkuliert und tatsächlich vergleichbar.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Was gehört zur Gesamtleistung der kurzfristigen Erfolgsrechnung?",
+   "answer": "Umsatzerlöse plus Bestandsveränderungen",
+   "wrong": [
+    "Nur die Umsatzerlöse",
+    "Nur der Jahresüberschuss"
+   ],
+   "explanation": "Die Gesamtleistung umfasst Umsatzerlöse, Bestandsveränderungen und aktivierte Eigenleistungen."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Erhöht die Gesamtleistung",
+    "Mindert die Gesamtleistung"
+   ],
+   "entries": [
+    {
+     "text": "Eine Bestandsmehrung an fertigen Erzeugnissen.",
+     "target": 0,
+     "feedback": "Mehr Bestand bedeutet mehr produzierte Leistung."
+    },
+    {
+     "text": "Eine Bestandsminderung an fertigen Erzeugnissen.",
+     "target": 1,
+     "feedback": "Weniger Bestand mindert die Gesamtleistung."
+    },
+    {
+     "text": "Aktivierte Eigenleistungen.",
+     "target": 0,
+     "feedback": "Selbst erstellte Anlagen erhöhen die Leistung."
+    }
+   ],
+   "conclusion": "Bestandsveränderungen und Eigenleistungen korrigieren die Umsatzerlöse zur Gesamtleistung."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Umsatzerlöse 400.000 Euro, Bestandsmehrung 30.000 Euro, Gesamtkosten 380.000 Euro. Berechne die Gesamtleistung und das Betriebsergebnis.",
+    "hints": [
+     "Die Gesamtleistung bilden",
+     "Das Betriebsergebnis berechnen"
+    ],
+    "model": "Gesamtleistung = 400.000 + 30.000 = 430.000 Euro; Betriebsergebnis = 430.000 − 380.000 = 50.000 Euro. Die Bestandsmehrung zählt zur Leistung, weil sie produziert, aber noch nicht verkauft wurde.",
+    "criteria": [
+     "Die Gesamtleistung bilden",
+     "Die Bestandsveränderung einbeziehen",
+     "Das Betriebsergebnis berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Gesamtleistung betrage 430.000 Euro. Mit Normalkosten von 380.000 Euro und Istkosten von 395.000 Euro: berechne das vorkalkulierte und das tatsächliche Betriebsergebnis und deute die Differenz.",
+    "hints": [
+     "Beide Ergebnisse berechnen",
+     "Die Differenz deuten"
+    ],
+    "model": "Vorkalkuliert: 430.000 − 380.000 = 50.000 Euro; tatsächlich: 430.000 − 395.000 = 35.000 Euro; Differenz −15.000 Euro. Die Istkosten lagen über den Normalkosten, der tatsächliche Erfolg ist geringer – eine ungünstige Abweichung, die analysiert werden muss.",
+    "criteria": [
+     "Beide Ergebnisse berechnen",
+     "Die Differenz berechnen",
+     "Die Abweichung deuten"
+    ]
+   }
+  },
+  "practice": "ker"
+ },
+ {
+  "id": "bw4-kalkulation",
+  "subject": "bwl",
+  "lb": 4,
+  "title": "Angebotskalkulation",
+  "intro": "Vom Materialeinzelkostenpreis bis zum Listenverkaufspreis.",
+  "paragraphs": [
+   "Die Kostenträgerstückrechnung ermittelt den Angebotspreis (Listenverkaufspreis) je Stück. Bei der Vorwärtskalkulation werden Materialeinzelkosten plus Materialgemeinkosten zu den Materialkosten und Fertigungseinzelkosten plus Fertigungsgemeinkosten zu den Fertigungskosten addiert; mit den Sondereinzelkosten der Fertigung ergeben sie die Herstellkosten. Zuzüglich Verwaltungs- und Vertriebsgemeinkosten und Sondereinzelkosten des Vertriebs entstehen die Selbstkosten.",
+   "Auf die Selbstkosten wird der Gewinnzuschlag gerechnet; das ergibt den Barverkaufspreis. Kundenskonto und Kundenrabatt sind im Hundert zu rechnen: Der Barverkaufspreis wird durch (100 − Skontosatz) und das Ergebnis durch (100 − Rabattsatz) geteilt, jeweils mal 100, bis der Listenverkaufspreis erreicht ist. Die Rückwärtskalkulation geht vom gegebenen Listenpreis zurück zu den Materialeinzelkosten, die Differenzkalkulation ermittelt bei gegebenem Listenpreis und Selbstkosten den Gewinn. Eine Tabellenkalkulationssoftware unterstützt diese Rechnung; das Labor dieses Pakets ist ein solches digitales Hilfsmittel."
+  ],
+  "takeaway": "Selbstkosten + Gewinn = Barverkaufspreis; Skonto und Rabatt im Hundert führen zum Ziel- und Listenverkaufspreis; Vorwärts-, Rückwärts- und Differenzkalkulation sind die drei Richtungen.",
+  "sourceIds": [
+   "lp-bwl"
+  ],
+  "quiz": {
+   "question": "Wie sind Kundenskonto und Kundenrabatt in der Angebotskalkulation zu rechnen?",
+   "answer": "Im Hundert",
+   "wrong": [
+    "Vom Hundert",
+    "Als feste Eurobeträge"
+   ],
+   "explanation": "Skonto und Rabatt sind im Hundert: der Barverkaufspreis ist die Basis nach Abzug, man teilt durch (100 − Satz)."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Herstellkosten",
+    "Selbstkosten",
+    "Listenverkaufspreis"
+   ],
+   "entries": [
+    {
+     "text": "Material- und Fertigungskosten plus Sondereinzelkosten der Fertigung.",
+     "target": 0,
+     "feedback": "Das sind die Herstellkosten."
+    },
+    {
+     "text": "Herstellkosten plus Verwaltung, Vertrieb und Sondereinzelkosten des Vertriebs.",
+     "target": 1,
+     "feedback": "Das sind die Selbstkosten."
+    },
+    {
+     "text": "Barverkaufspreis zuzüglich Skonto und Rabatt im Hundert.",
+     "target": 2,
+     "feedback": "Das ergibt den Listenverkaufspreis."
+    }
+   ],
+   "conclusion": "Die Kalkulation führt stufenweise von den Einzelkosten zum Angebotspreis."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Materialeinzelkosten 200 Euro, Materialgemeinkostenzuschlag 20 Prozent, Fertigungseinzelkosten 150 Euro, Fertigungsgemeinkostenzuschlag 40 Prozent, Sondereinzelkosten der Fertigung 20 Euro, Verwaltungsgemeinkostenzuschlag 10 Prozent, Vertriebsgemeinkostenzuschlag 5 Prozent, Sondereinzelkosten des Vertriebs 10 Euro. Berechne die Herstellkosten und die Selbstkosten.",
+    "hints": [
+     "Die Herstellkosten bilden",
+     "Die Selbstkosten bilden"
+    ],
+    "model": "Materialkosten = 200 + 40 = 240; Fertigungskosten = 150 + 60 = 210; Herstellkosten = 240 + 210 + 20 = 470 Euro. Verwaltungsgemeinkosten = 47, Vertriebsgemeinkosten = 23,5; Selbstkosten = 470 + 47 + 23,5 + 10 = 550,50 Euro.",
+    "criteria": [
+     "Die Herstellkosten bilden",
+     "Die Gemeinkostenzuschläge anwenden",
+     "Die Selbstkosten bilden"
+    ]
+   },
+   "2": {
+    "prompt": "Der Listenverkaufspreis betrage 660 Euro, die Selbstkosten 500 Euro, Kundenskonto 2 Prozent und Kundenrabatt 10 Prozent (im Hundert). Berechne den Barverkaufspreis und den Gewinn je Stück (Differenzkalkulation).",
+    "hints": [
+     "Rabatt und Skonto zurückrechnen",
+     "Den Gewinn berechnen"
+    ],
+    "model": "Zielverkaufspreis = 660 · (100 − 10)/100 = 594 Euro; Barverkaufspreis = 594 · (100 − 2)/100 = 582,12 Euro; Gewinn = 582,12 − 500 = 82,12 Euro. Skonto und Rabatt werden im Hundert zurückgerechnet.",
+    "criteria": [
+     "Rabatt und Skonto im Hundert zurückrechnen",
+     "Den Barverkaufspreis berechnen",
+     "Den Gewinn berechnen"
+    ]
+   }
+  },
+  "practice": "kalkulation",
+  "lab": "kalkulation"
+ },
+ {
+  "id": "vw1-knappheit",
+  "subject": "vwl",
+  "lb": 1,
+  "title": "Knappheit und ökonomisches Prinzip",
+  "intro": "Weil Güter knapp sind, müssen wir wählen.",
+  "paragraphs": [
+   "Wirtschaftssubjekte – Haushalte, Unternehmen und der Staat – stehen vor dem Grundproblem der Knappheit: Die Bedürfnisse sind unbegrenzt, die Güter und Mittel begrenzt. Deshalb muss gewählt werden. Das ökonomische Prinzip verlangt entweder, ein gegebenes Ziel mit minimalem Mitteleinsatz zu erreichen (Minimalprinzip), oder mit gegebenen Mitteln den größten Erfolg zu erzielen (Maximalprinzip). Der Homo oeconomicus ist ein Modell des rationalen, nutzenmaximierenden Wirtschaftssubjekts.",
+   "Jede Wahl hat Opportunitätskosten: den entgangenen Vorteil der besten nicht gewählten Alternative. Beispiel: Du hast 50 Euro und kannst ein Buch (Nutzen 40) oder ein Spiel (Nutzen 60) kaufen. Wählst du das Buch, sind die Opportunitätskosten 60 – der entgangene Nutzen des Spiels. Eine Kosten-Nutzen-Analyse wägt Vorteile und Kosten ab; das Prinzip der Nachhaltigkeit verlangt, auch ökologische und soziale Folgen einzubeziehen, nicht nur den eigenen kurzfristigen Nutzen."
+  ],
+  "takeaway": "Knappheit zwingt zur Wahl; das ökonomische Prinzip fordert Minimal- oder Maximaleinsatz, Opportunitätskosten sind der entgangene beste Vorteil der nicht gewählten Alternative.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was sind Opportunitätskosten?",
+   "answer": "Der entgangene beste Vorteil der nicht gewählten Alternative",
+   "wrong": [
+    "Die Geldkosten einer Wahl",
+    "Die Summe aller Alternativen"
+   ],
+   "explanation": "Opportunitätskosten sind der entgangene Nutzen der besten nicht gewählten Alternative, nicht die Geldkosten."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Minimalprinzip",
+    "Maximalprinzip"
+   ],
+   "entries": [
+    {
+     "text": "Ein gegebenes Produktionsziel mit möglichst geringem Materialeinsatz erreichen.",
+     "target": 0,
+     "feedback": "Gegebenes Ziel, minimaler Einsatz – Minimalprinzip."
+    },
+    {
+     "text": "Mit einem festen Budget den größtmöglichen Nutzen erzielen.",
+     "target": 1,
+     "feedback": "Gegebene Mittel, maximaler Erfolg – Maximalprinzip."
+    },
+    {
+     "text": "Eine feste Liefermenge mit dem kleinsten Maschineneinsatz fertigen.",
+     "target": 0,
+     "feedback": "Gegebenes Ziel, minimaler Einsatz."
+    }
+   ],
+   "conclusion": "Das ökonomische Prinzip hat zwei Ausprägungen."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Du kannst eine knappe Stunde für Lernen (Nutzen 70), Sport (Nutzen 50) oder Treffen mit Freunden (Nutzen 60) nutzen. Du wählst Lernen. Berechne die Opportunitätskosten und erkläre das ökonomische Prinzip an diesem Beispiel.",
+    "hints": [
+     "Die Opportunitätskosten berechnen",
+     "Das Prinzip erklären"
+    ],
+    "model": "Die Opportunitätskosten sind 60 (der entgangene Nutzen der besten Alternative, Treffen mit Freunden). Das ökonomische Prinzip verlangt, die knappe Stunde so einzusetzen, dass der Nutzen maximiert wird; die Wahl von Lernen (70) ist nutzenmaximierend.",
+    "criteria": [
+     "Die Opportunitätskosten berechnen",
+     "Die beste Alternative identifizieren",
+     "Das ökonomische Prinzip erklären"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Unternehmen wählt eine billige, aber umweltbelastende Produktion. Beurteile die Entscheidung mit einer Kosten-Nutzen-Analyse und dem Prinzip der Nachhaltigkeit aus drei Perspektiven.",
+    "hints": [
+     "Drei Perspektiven nennen",
+     "Eine nachhaltige Bewertung abgeben"
+    ],
+    "model": "Aus Unternehmensperspektive senkt die billige Produktion die Kosten, aus Konsumentenperspektive kann der Preis niedriger sein, aus Staatsbürger- und Umweltperspektive entstehen ökologische Schäden. Eine nachhaltige Bewertung stellt den kurzfristigen Kostenvorteil den langfristigen Umwelt- und Gesundheitskosten gegenüber und kommt oft zu einer anderen Wahl.",
+    "criteria": [
+     "Drei Perspektiven nennen",
+     "Kosten und Nutzen abwägen",
+     "Eine nachhaltige Bewertung abgeben"
+    ]
+   }
+  },
+  "practice": "opportunitaet"
+ },
+ {
+  "id": "vw1-konsum",
+  "subject": "vwl",
+  "lb": 1,
+  "title": "Reflektiert konsumieren",
+  "intro": "Konsumentscheidungen folgen Präferenzen – und lassen sich hinterfragen.",
+  "paragraphs": [
+   "Haushalte konsumieren nach ihren persönlichen Präferenzen und ihrem Budget. Die Bedürfnisvielfalt reicht von Grundbedürfnissen (Nahrung, Wohnen) bis zu Wahlbedürfnissen. Das Modell des Homo oeconomicus unterstellt rationale Nutzenmaximierung; real sind Entscheidungen oft von Gewohnheiten, Werbung, sozialen Einflüssen und begrenzter Information geprägt.",
+   "Reflektierter Konsum heißt, die eigenen Entscheidungen zu hinterfragen: Brauche ich das Gut, passt es zu meinem Budget und meinen Werten, welche ökologischen und sozialen Folgen hat es? Die Isarwerk-Kundin prüft vor einem Kauf, ob ein günstiges Angebot wirklich ihren Präferenzen entspricht oder nur ein Impuls ist. Wer seine Konsumentscheidungen an persönlichen Zielen und Nachhaltigkeit ausrichtet, handelt bewusster als ein reiner Impulskäufer."
+  ],
+  "takeaway": "Konsum folgt Präferenzen und Budget; reflektierter Konsum hinterfragt eigene Entscheidungen nach Bedarf, Werten und ökologischen sowie sozialen Folgen.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was kennzeichnet reflektierten Konsum?",
+   "answer": "Das Hinterfragen der eigenen Kaufentscheidung",
+   "wrong": [
+    "Den Kauf des billigsten Guts",
+    "Den Kauf ohne Budgetgrenze"
+   ],
+   "explanation": "Reflektierter Konsum prüft die eigene Entscheidung nach Bedarf, Budget, Werten und Folgen."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Reflektiert",
+    "Impulsiv"
+   ],
+   "entries": [
+    {
+     "text": "Vor dem Kauf Bedarf, Budget und Folgen prüfen.",
+     "target": 0,
+     "feedback": "Abwägen ist reflektierter Konsum."
+    },
+    {
+     "text": "Ein Angebot kaufen, nur weil es zeitlich befristet ist.",
+     "target": 1,
+     "feedback": "Zeitdruck ohne Bedarfprüfung ist impulsiv."
+    },
+    {
+     "text": "Eine Kaufentscheidung an den eigenen Werten ausrichten.",
+     "target": 0,
+     "feedback": "Wertorientierung ist reflektiert."
+    }
+   ],
+   "conclusion": "Reflektierter Konsum wägt ab, impulsiver reagiert auf Reize."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Beschreibe eine eigene Konsumentscheidung der letzten Woche. Prüfe sie an deinen Präferenzen, deinem Budget und mindestens einer ökologischen oder sozialen Folge.",
+    "hints": [
+     "Die eigene Entscheidung nennen",
+     "Sie an Kriterien prüfen"
+    ],
+    "model": "Eine mögliche Antwort: Der Kauf eines neuen Kopfhörers wurde geprüft – der alte funktionierte noch (Bedürfnis fraglich), das Budget war knapp, und die Herstellung belastet Ressourcen. Reflektiert wäre gewesen, den Kauf zu verschieben oder ein gebrauchtes Gerät zu wählen.",
+    "criteria": [
+     "Die eigene Entscheidung nennen",
+     "Präferenzen und Budget prüfen",
+     "Eine ökologische oder soziale Folge nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Werbung wirbt für ein Gut, das du eigentlich nicht brauchst. Analysiere, welche Mechanismen deine Präferenz beeinflussen, und begründe eine reflektierte Entscheidung.",
+    "hints": [
+     "Einen Werbemechanismus benennen",
+     "Eine reflektierte Entscheidung begründen"
+    ],
+    "model": "Werbung nutzt etwa Verknappung, soziale Zugehörigkeit oder Prominente, um eine künstliche Präferenz zu erzeugen. Eine reflektierte Entscheidung trennt den echten Bedarf vom Werbeimpuls, prüft das Budget und die Folgen und kauft nur, wenn das Gut den eigenen Zielen dient.",
+    "criteria": [
+     "Einen Werbemechanismus benennen",
+     "Bedarf und Impuls trennen",
+     "Eine reflektierte Entscheidung begründen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "vw1-arbeitsteilung",
+  "subject": "vwl",
+  "lb": 1,
+  "title": "Arbeitsteilung und ihre Folgen",
+  "intro": "Spezialisierung steigert die Produktivität – und schafft Abhängigkeit.",
+  "paragraphs": [
+   "Arbeitsteilung bedeutet, dass sich Wirtschaftssubjekte auf bestimmte Aufgaben spezialisieren: innerbetrieblich (jeder Handgriff wird geteilt), zwischenbetrieblich (Lieferanten und Hersteller) und international (Länder produzieren, was sie am besten können). Spezialisierung steigert die Produktivität, weil Übung, Zeitersparnis und Maschineneinsatz wirken; der Wohlstand wächst.",
+   "Doch Arbeitsteilung hat Risiken: Abhängigkeit von anderen (fällt ein Lieferant aus, steht die Produktion still), Strukturwandel (Berufe verschwinden), Monotonie der Arbeit und Verletzlichkeit bei Störungen. Die Isarwerk AG bezieht Speichen von einem einzigen Zulieferer – das ist effizient, aber riskant. Chancen (Wohlstand, Vielfalt, Effizienz) und Risiken (Abhängigkeit, Wandel) müssen gegeneinander abgewogen werden."
+  ],
+  "takeaway": "Arbeitsteilung steigert durch Spezialisierung die Produktivität und den Wohlstand, schafft aber Abhängigkeit, Strukturwandel und Verletzlichkeit bei Störungen.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Warum steigert Arbeitsteilung die Produktivität?",
+   "answer": "Durch Spezialisierung, Übung und Zeitersparnis",
+   "wrong": [
+    "Durch höhere Löhne",
+    "Durch mehr Arbeitsstunden"
+   ],
+   "explanation": "Spezialisierung bringt Übung, Zeitersparnis und Maschineneinsatz und steigert so die Produktivität."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Chance",
+    "Risiko"
+   ],
+   "entries": [
+    {
+     "text": "Höherer Wohlstand durch effiziente Produktion.",
+     "target": 0,
+     "feedback": "Effizienz und Wohlstand sind Chancen."
+    },
+    {
+     "text": "Abhängigkeit von einem einzigen Lieferanten.",
+     "target": 1,
+     "feedback": "Abhängigkeit ist ein Risiko."
+    },
+    {
+     "text": "Strukturwandel lässt Berufe verschwinden.",
+     "target": 1,
+     "feedback": "Strukturwandel ist ein Risiko."
+    },
+    {
+     "text": "Größere Produktvielfalt durch internationalen Handel.",
+     "target": 0,
+     "feedback": "Vielfalt ist eine Chance."
+    }
+   ],
+   "conclusion": "Arbeitsteilung bringt Chancen und Risiken zugleich."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Die Isarwerk AG fertigt Rahmen selbst und kauft Speichen zu. Benenne die Form der Arbeitsteilung, eine Chance und ein Risiko und schlage eine Absicherung vor.",
+    "hints": [
+     "Die Form benennen",
+     "Chance und Risiko nennen"
+    ],
+    "model": "Es liegt zwischenbetriebliche Arbeitsteilung vor. Chance: Der Zulieferer fertigt Speichen effizienter und billiger. Risiko: Fällt er aus, steht die Montage still. Eine Absicherung ist ein zweiter Lieferant oder ein kleiner Sicherheitsbestand.",
+    "criteria": [
+     "Die Form benennen",
+     "Eine Chance und ein Risiko nennen",
+     "Eine Absicherung vorschlagen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Land spezialisiert sich vollständig auf den Export eines Rohstoffs. Beurteile die Chancen und Risiken dieser internationalen Arbeitsteilung für das Land.",
+    "hints": [
+     "Chancen und Risiken nennen",
+     "Eine abgewogene Beurteilung abgeben"
+    ],
+    "model": "Chance: Hohe Effizienz und Exporteinnahmen steigern den Wohlstand. Risiko: Abhängigkeit vom Weltmarktpreis und von der Nachfrage; bricht der Preis ein, leidet die ganze Volkswirtschaft. Eine abgewogene Beurteilung empfiehlt Diversifikation, um die Verletzlichkeit zu senken.",
+    "criteria": [
+     "Chancen und Risiken nennen",
+     "Die Abhängigkeit analysieren",
+     "Eine abgewogene Beurteilung abgeben"
+    ]
+   }
+  }
+ },
+ {
+  "id": "vw1-wirtschaftsordnungen",
+  "subject": "vwl",
+  "lb": 1,
+  "title": "Wirtschaftsordnungen im Vergleich",
+  "intro": "Freie Marktwirtschaft, Zentralverwaltungswirtschaft, Soziale Marktwirtschaft.",
+  "paragraphs": [
+   "Idealtypische Wirtschaftsordnungen unterscheiden sich in Eigentum, Koordination und Staatseingriff. Die freie Marktwirtschaft setzt auf Privateigentum, freie Preisbildung und Wettbewerb ohne Staatseingriff; die Koordination erfolgt über den Markt. Die Zentralverwaltungswirtschaft setzt auf Kollektiveigentum und staatliche Planung; der Staat legt Produktion und Preise fest.",
+   "Die Soziale Marktwirtschaft – die Wirtschaftsordnung der Bundesrepublik Deutschland – verbindet den freien Markt mit sozialem Ausgleich: Wettbewerb und Privateigentum bleiben, der Staat schützt den Wettbewerb (Kartellverbot) und federt soziale Härten ab (Sozialpolitik, Arbeitnehmerrechte). Sie soll die Effizienz des Marktes mit sozialer Gerechtigkeit verbinden. Im Vergleich schneidet die reine freie Marktwirtschaft bei der Effizienz, aber nicht beim sozialen Schutz gut ab; die Zentralverwaltungswirtschaft plant, erstickt aber Initiative und Wettbewerb."
+  ],
+  "takeaway": "Freie Marktwirtschaft (Markt ohne Staat), Zentralverwaltungswirtschaft (staatliche Planung), Soziale Marktwirtschaft (Markt plus Wettbewerbsschutz und sozialer Ausgleich) – die Ordnung der Bundesrepublik.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was kennzeichnet die Soziale Marktwirtschaft?",
+   "answer": "Markt plus Wettbewerbsschutz und sozialer Ausgleich",
+   "wrong": [
+    "Reine staatliche Planung",
+    "Markt ohne jeden Staatseingriff"
+   ],
+   "explanation": "Die Soziale Marktwirtschaft verbindet den freien Markt mit Wettbewerbsschutz und sozialem Ausgleich."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Freie Marktwirtschaft",
+    "Zentralverwaltungswirtschaft",
+    "Soziale Marktwirtschaft"
+   ],
+   "entries": [
+    {
+     "text": "Der Staat legt Produktionsmengen und Preise zentral fest.",
+     "target": 1,
+     "feedback": "Zentrale Planung ist das Merkmal der Zentralverwaltungswirtschaft."
+    },
+    {
+     "text": "Privateigentum und freie Preise ohne Staatseingriff.",
+     "target": 0,
+     "feedback": "Das ist die reine freie Marktwirtschaft."
+    },
+    {
+     "text": "Wettbewerb mit Kartellverbot und Sozialpolitik.",
+     "target": 2,
+     "feedback": "Wettbewerbsschutz und sozialer Ausgleich kennzeichnen die Soziale Marktwirtschaft."
+    }
+   ],
+   "conclusion": "Die Ordnungen unterscheiden sich in Eigentum, Koordination und Staatseingriff."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Vergleiche freie Marktwirtschaft und Soziale Marktwirtschaft an den Kriterien Eigentum, Koordination und Staatseingriff und begründe, warum die Bundesrepublik die Soziale Marktwirtschaft wählt.",
+    "hints": [
+     "Die Kriterien vergleichen",
+     "Die Wahl begründen"
+    ],
+    "model": "Beide setzen auf Privateigentum und Marktkoordination. Die freie Marktwirtschaft lehnt Staatseingriffe ab, die Soziale Marktwirtschaft bejaht Wettbewerbsschutz und sozialen Ausgleich. Die Bundesrepublik wählt sie, um die Effizienz des Marktes mit sozialer Gerechtigkeit zu verbinden und Härten des reinen Marktes abzufedern.",
+    "criteria": [
+     "Die Kriterien vergleichen",
+     "Den Unterschied im Staatseingriff nennen",
+     "Die Wahl begründen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Kritiker behauptet, die Soziale Marktwirtschaft sei ‚nur Sozialismus mit Marktfassade‘. Prüfe die Behauptung fachlich und begründe dein Urteil an den Ordnungsmerkmalen.",
+    "hints": [
+     "Die Behauptung prüfen",
+     "Ein fachliches Urteil begründen"
+    ],
+    "model": "Die Behauptung ist falsch: Die Soziale Marktwirtschaft beruht auf Privateigentum, freier Preisbildung und Wettbewerb, nicht auf staatlicher Planung und Kollektiveigentum wie die Zentralverwaltungswirtschaft. Der Staat schützt nur den Wettbewerb und federt soziale Härten ab; die Koordination bleibt beim Markt.",
+    "criteria": [
+     "Die Behauptung prüfen",
+     "Die Ordnungsmerkmale heranziehen",
+     "Ein fachliches Urteil begründen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "vw2-nachfrage",
+  "subject": "vwl",
+  "lb": 2,
+  "title": "Nachfrage und Elastizität",
+  "intro": "Die Nachfrage folgt dem Preis – aber nicht immer gleich stark.",
+  "paragraphs": [
+   "Nachfrage ist die zahlungswirksame Bereitschaft, ein Gut zu kaufen. Das Gesetz der Nachfrage besagt: Steigt der Preis, sinkt die nachgefragte Menge (und umgekehrt). Weitere Bestimmungsfaktoren sind das Einkommen, die Preise anderer Güter und Präferenzen. Bei Substitutionsgütern (Ersatz, etwa Butter und Margarine) steigt die Nachfrage nach B, wenn A teurer wird; bei Komplementärgütern (Ergänzung, etwa Auto und Benzin) sinkt sie. Die Gesamtnachfrage ist die Summe der individuellen Nachfragen.",
+   "Die Preiselastizität misst die Stärke der Reaktion: Prozentänderung der Menge geteilt durch Prozentänderung des Preises. Ist der Betrag größer als 1, ist die Nachfrage elastisch, kleiner als 1 unelastisch. Beispiel: Steigt der Preis um 10 Prozent und sinkt die Menge um 20 Prozent, ist die Elastizität −20/10 = −2 (elastisch). Die Einkommenselastizität (Mengenänderung / Einkommensänderung) unterscheidet superiore Güter (positiv, Nachfrage steigt mit Einkommen) und inferiore Güter (negativ, Nachfrage sinkt mit Einkommen)."
+  ],
+  "takeaway": "Nachfrage sinkt mit steigendem Preis; Substitutions- und Komplementärgüter sowie Einkommen verschieben sie; die Preiselastizität ist %ΔMenge / %ΔPreis, die Einkommenselastizität trennt superior und inferior.",
+  "sourceIds": [
+   "lp-vwl",
+   "destatis"
+  ],
+  "quiz": {
+   "question": "Ein Gut hat eine Preiselastizität von −0,5. Die Nachfrage ist …",
+   "answer": "unelastisch",
+   "wrong": [
+    "elastisch",
+    "vollkommen elastisch"
+   ],
+   "explanation": "Ist der Betrag der Elastizität kleiner als 1, reagiert die Menge schwächer als der Preis – unelastisch."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Substitutionsgüter",
+    "Komplementärgüter"
+   ],
+   "entries": [
+    {
+     "text": "Butter und Margarine.",
+     "target": 0,
+     "feedback": "Sie ersetzen einander – Substitutionsgüter."
+    },
+    {
+     "text": "Auto und Benzin.",
+     "target": 1,
+     "feedback": "Sie ergänzen einander – Komplementärgüter."
+    },
+    {
+     "text": "Kaffee und Tee.",
+     "target": 0,
+     "feedback": "Sie ersetzen einander."
+    },
+    {
+     "text": "Drucker und Patronen.",
+     "target": 1,
+     "feedback": "Sie ergänzen einander."
+    }
+   ],
+   "conclusion": "Substitutionsgüter ersetzen, Komplementärgüter ergänzen einander."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Der Preis eines Gutes steigt um 8 Prozent, die nachgefragte Menge sinkt um 12 Prozent. Berechne die Preiselastizität und deute sie.",
+    "hints": [
+     "Die Elastizität berechnen",
+     "Sie deuten"
+    ],
+    "model": "Preiselastizität = −12/8 = −1,5. Der Betrag ist größer als 1, die Nachfrage ist elastisch: Die Menge reagiert stärker als der Preis.",
+    "criteria": [
+     "Die Elastizität berechnen",
+     "Das Vorzeichen deuten",
+     "Elastisch oder unelastisch einordnen"
+    ]
+   },
+   "2": {
+    "prompt": "Das Einkommen steigt um 10 Prozent, die Nachfrage nach einem Gut sinkt um 5 Prozent. Berechne die Einkommenselastizität, ordne das Gut ein und nenne ein aktuelles Beispiel, das du selbst an einer amtlichen Quelle recherchierst.",
+    "hints": [
+     "Die Elastizität berechnen",
+     "Das Gut einordnen"
+    ],
+    "model": "Einkommenselastizität = −5/10 = −0,5; negativ, also ein inferiores Gut (die Nachfrage sinkt mit steigendem Einkommen). Ein aktuelles Beispiel ist selbst am Statistischen Bundesamt zu recherchieren; die App gibt keine aktuellen Zahlen aus dem Gedächtnis.",
+    "criteria": [
+     "Die Elastizität berechnen",
+     "Das Gut als inferior einordnen",
+     "Eine eigene Recherche an amtlicher Quelle nennen"
+    ]
+   }
+  },
+  "practice": "nachfrage",
+  "lab": "nachfrage"
+ },
+ {
+  "id": "vw2-angebot",
+  "subject": "vwl",
+  "lb": 2,
+  "title": "Angebot und Anbieterverhalten",
+  "intro": "Anbieter reagieren auf Preise – und auf ihre Kosten.",
+  "paragraphs": [
+   "Das Angebot ist die Bereitschaft der Anbieter, ein Gut zu verkaufen. Das Gesetz des Angebots besagt: Steigt der Preis, steigt die angebotene Menge, weil höhere Preise mehr Anbieter anlocken und bestehende mehr produzieren lassen. Aus dem Nachfrageverhalten lässt sich das Anbieterverhalten schlussfolgern: Wo Nachfrage und Preis steigen, lohnt sich Mehrproduktion.",
+   "Bestimmungsfaktoren des individuellen Angebots sind neben dem Preis die Produktionskosten, die Technik, Erwartungen und die Anzahl der Anbieter; das Gesamtangebot ist ihre Summe. Die Angebotselastizität (Prozentänderung der Menge / Prozentänderung des Preises) misst die Reaktionsstärke. Beispiel: Steigt der Preis um 10 Prozent und das Angebot um 15 Prozent, ist die Angebotselastizität 1,5 (elastisch). Kurzfristig ist das Angebot oft unelastischer, weil Kapazitäten nicht sofort angepasst werden können."
+  ],
+  "takeaway": "Angebot steigt mit dem Preis; Kosten, Technik, Erwartungen und Anbieterzahl bestimmen es; die Angebotselastizität ist %ΔMenge / %ΔPreis und kurzfristig oft geringer.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was besagt das Gesetz des Angebots?",
+   "answer": "Steigt der Preis, steigt die angebotene Menge",
+   "wrong": [
+    "Steigt der Preis, sinkt das Angebot",
+    "Das Angebot ist immer preisunabhängig"
+   ],
+   "explanation": "Höhere Preise locken mehr Anbieter und Mehrproduktion an – das Angebot steigt."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Angebot steigt",
+    "Angebot sinkt"
+   ],
+   "entries": [
+    {
+     "text": "Der Marktpreis des Gutes steigt.",
+     "target": 0,
+     "feedback": "Höhere Preise erhöhen die angebotene Menge."
+    },
+    {
+     "text": "Die Produktionskosten steigen stark.",
+     "target": 1,
+     "feedback": "Höhere Kosten senken das Angebot."
+    },
+    {
+     "text": "Eine neue Technik verbilligt die Fertigung.",
+     "target": 0,
+     "feedback": "Niedrigere Kosten erhöhen das Angebot."
+    }
+   ],
+   "conclusion": "Preis und Kosten wirken gegenläufig auf das Angebot."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Der Preis steigt um 6 Prozent, die angebotene Menge um 9 Prozent. Berechne die Angebotselastizität und deute sie.",
+    "hints": [
+     "Die Elastizität berechnen",
+     "Sie deuten"
+    ],
+    "model": "Angebotselastizität = 9/6 = 1,5; größer als 1, also elastisch. Die Anbieter reagieren stark auf den Preis.",
+    "criteria": [
+     "Die Elastizität berechnen",
+     "Das Vorzeichen deuten",
+     "Elastisch oder unelastisch einordnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Energiekosten steigen stark. Schlussfolgere aus dem Nachfrage- und Anbieterverhalten, wie sich Angebot, Gleichgewichtspreis und Menge verändern, und begründe die Kette.",
+    "hints": [
+     "Die Kostenwirkung nennen",
+     "Die Kette begründen"
+    ],
+    "model": "Höhere Energiekosten senken das Angebot (Kurve verschiebt sich nach links). Bei unveränderter Nachfrage steigt der Gleichgewichtspreis und die Gleichgewichtsmenge sinkt. Die Anbieter geben die Kosten teilweise über den Preis weiter; die Nachfrager kaufen weniger.",
+    "criteria": [
+     "Die Kostenwirkung nennen",
+     "Die Verschiebung und Preiswirkung begründen",
+     "Die Mengensteigerung oder -senkung nennen"
+    ]
+   }
+  },
+  "practice": "angebot"
+ },
+ {
+  "id": "vw2-markt",
+  "subject": "vwl",
+  "lb": 2,
+  "title": "Marktmodell und Gleichgewichtspreis",
+  "intro": "Auf dem vollkommenen Markt treffen Angebot und Nachfrage aufeinander.",
+  "paragraphs": [
+   "Das Marktmodell des vollkommenen Markts unterstellt viele Anbieter und Nachfrager, homogene Güter, keine persönlichen, räumlichen oder zeitlichen Präferenzen, vollkommene Information und freien Marktzutritt. Die Nachfragekurve fällt, die Angebotskurve steigt; ihr Schnittpunkt ist der Gleichgewichtspreis P* mit der Gleichgewichtsmenge Q*. Oberhalb von P* entsteht ein Überschuss (Anbieter konkurrieren, der Preis sinkt), unterhalb ein Mangel (Nachfrager konkurrieren, der Preis steigt).",
+   "Beispiel: Nachfrage Qd = 100 − 2·P, Angebot Qs = −20 + 4·P. Gleichsetzen: 100 − 2P = −20 + 4P, also 120 = 6P und P* = 20 Euro; Q* = 100 − 2·20 = 60 Stück. Die Prämissen sind in der Realität selten erfüllt (Information ist unvollkommen, Güter sind heterogen, es gibt Präferenzen); das Modell ist eine Idealisierung, die die Preisbildung dennoch erklärt."
+  ],
+  "takeaway": "Im vollkommenen Markt bestimmen fallende Nachfrage und steigendes Angebot den Gleichgewichtspreis P* = (a + c)/(b + d); Überschuss und Mangel treiben den Preis zurück zum Gleichgewicht.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was entsteht bei einem Preis oberhalb des Gleichgewichtspreises?",
+   "answer": "Ein Angebotsüberschuss",
+   "wrong": [
+    "Ein Nachfragemangel",
+    "Das Gleichgewicht"
+   ],
+   "explanation": "Oberhalb des Gleichgewichtspreises übersteigt das Angebot die Nachfrage – ein Überschuss."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Prämisse des vollkommenen Markts",
+    "Keine Prämisse"
+   ],
+   "entries": [
+    {
+     "text": "Viele Anbieter und Nachfrager.",
+     "target": 0,
+     "feedback": "Das ist eine Prämisse."
+    },
+    {
+     "text": "Homogene Güter ohne Präferenzen.",
+     "target": 0,
+     "feedback": "Homogenität ist eine Prämisse."
+    },
+    {
+     "text": "Unvollkommene Information der Käufer.",
+     "target": 1,
+     "feedback": "Unvollkommene Information widerspricht der Prämisse."
+    },
+    {
+     "text": "Persönliche Vorlieben für einen Anbieter.",
+     "target": 1,
+     "feedback": "Präferenzen widersprechen dem vollkommenen Markt."
+    }
+   ],
+   "conclusion": "Die Prämissen sind Idealisierungen, die die Realität kontrastieren."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Nachfrage Qd = 120 − 3·P, Angebot Qs = −30 + 2·P. Berechne Gleichgewichtspreis und Gleichgewichtsmenge.",
+    "hints": [
+     "Die Gleichung aufstellen",
+     "Beide Werte berechnen"
+    ],
+    "model": "Gleichsetzen von Nachfrage und Angebot: 120 − 3P = −30 + 2P, also 150 = 5P und P* = 30 Euro. Die Gleichgewichtsmenge folgt aus Q* = 120 − 3·30 = 30 Stück; bei diesem Preis stimmen nachgefragte und angebotene Menge überein.",
+    "criteria": [
+     "Die Gleichung aufstellen",
+     "Den Gleichgewichtspreis berechnen",
+     "Die Gleichgewichtsmenge berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Nachfrage steigt dauerhaft (die Kurve verschiebt sich nach rechts). Begründe, wie sich Gleichgewichtspreis und -menge verändern, und kontrastiere eine Prämisse des vollkommenen Markts mit der Realität.",
+    "hints": [
+     "Die Veränderung begründen",
+     "Eine Prämisse kontrastieren"
+    ],
+    "model": "Eine steigende Nachfrage verschiebt die Nachfragekurve nach rechts: Bei jedem Preis wird mehr gekauft, die Anbieter liefern erst zu höheren Preisen mehr. Deshalb steigen Gleichgewichtspreis und -menge. Eine Prämisse wie vollkommene Information ist real selten erfüllt, weil Käufer nicht alle Preise und Qualitäten kennen; reale Märkte weichen darum vom Modell ab.",
+    "criteria": [
+     "Die Veränderung begründen",
+     "Die Verschiebung deuten",
+     "Eine Prämisse mit der Realität kontrastieren"
+    ]
+   }
+  },
+  "practice": "gleichgewicht",
+  "lab": "markt"
+ },
+ {
+  "id": "vw2-preiswirkungen",
+  "subject": "vwl",
+  "lb": 2,
+  "title": "Wirkungen des Gleichgewichtspreises",
+  "intro": "Der Gleichgewichtspreis koordiniert, verteilt und schafft Renten.",
+  "paragraphs": [
+   "Der Gleichgewichtspreis hat Funktionen: Er koordiniert Angebot und Nachfrage, alloziert die Ressourcen dorthin, wo sie am meisten wertgeschätzt werden, und distribuiert Einkommen zwischen Anbietern und Nachfragern. Die Konsumentenrente ist die Differenz zwischen der Zahlungsbereitschaft und dem tatsächlichen Preis (Fläche unter der Nachfragekurve, über dem Preis); die Produzentenrente ist die Differenz zwischen Preis und dem Mindestpreis der Anbieter (Fläche über der Angebotskurve, unter dem Preis).",
+   "Ein Käufermarkt (Überangebot) gibt den Nachfragern Macht, ein Verkäufermarkt (Übernachfrage) den Anbietern. Verschieben sich Angebot oder Nachfrage, ändert sich der Gleichgewichtspreis und mit ihm die Renten. Beispiel: Bei Qd = 100 − 2P und Qs = −20 + 4P liegt P* = 20, Q* = 60; der höchste Zahlungsbereitschaftspreis ist 50 (Qd = 0), der niedrigste Anbieterpreis 5 (Qs = 0). Konsumentenrente = ½·60·(50 − 20) = 900, Produzentenrente = ½·60·(20 − 5) = 450. Unternehmer und Verbraucher leiten daraus ihre Preis- und Mengenpolitik ab."
+  ],
+  "takeaway": "Der Gleichgewichtspreis koordiniert, alloziert und distribuiert; Konsumentenrente = ½·Q*·(Zahlungsbereitschaft − P*), Produzentenrente = ½·Q*·(P* − Mindestpreis).",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was ist die Konsumentenrente?",
+   "answer": "Die Differenz zwischen Zahlungsbereitschaft und Preis",
+   "wrong": [
+    "Der Gewinn der Anbieter",
+    "Die Steuer auf den Kauf"
+   ],
+   "explanation": "Die Konsumentenrente ist die Differenz zwischen der Zahlungsbereitschaft und dem tatsächlichen Preis."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Käufermarkt",
+    "Verkäufermarkt"
+   ],
+   "entries": [
+    {
+     "text": "Überangebot: Die Nachfrager können wählen.",
+     "target": 0,
+     "feedback": "Überangebot gibt den Nachfragern Macht – Käufermarkt."
+    },
+    {
+     "text": "Übernachfrage: Die Anbieter können wählen.",
+     "target": 1,
+     "feedback": "Übernachfrage gibt den Anbietern Macht – Verkäufermarkt."
+    },
+    {
+     "text": "Ein Mangel treibt den Preis nach oben.",
+     "target": 1,
+     "feedback": "Mangel bedeutet Verkäufermarkt."
+    }
+   ],
+   "conclusion": "Marktform und Machtverteilung hängen von Angebot und Nachfrage ab."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Nachfrage Qd = 100 − 2P, Angebot Qs = −20 + 4P (P* = 20, Q* = 60). Berechne Konsumenten- und Produzentenrente.",
+    "hints": [
+     "Die Grenzpreise bestimmen",
+     "Beide Renten berechnen"
+    ],
+    "model": "Höchster Zahlungsbereitschaftspreis = 100/2 = 50; niedrigster Anbieterpreis = 20/4 = 5. Konsumentenrente = ½·60·(50 − 20) = 900; Produzentenrente = ½·60·(20 − 5) = 450.",
+    "criteria": [
+     "Die Grenzpreise bestimmen",
+     "Die Konsumentenrente berechnen",
+     "Die Produzentenrente berechnen"
+    ]
+   },
+   "2": {
+    "prompt": "Die Nachfrage steigt und der Gleichgewichtspreis steigt. Beurteile die Wirkung auf Konsumenten- und Produzentenrente und leite eine Konsequenz für Unternehmer und eine für Verbraucher ab.",
+    "hints": [
+     "Die Rentenwirkung beurteilen",
+     "Konsequenzen ableiten"
+    ],
+    "model": "Ein höherer Preis vergrößert tendenziell die Produzentenrente (Anbieter erhalten mehr) und kann die Konsumentenrente verändern; die Gesamtwohlfahrt steigt oft. Unternehmer können die höhere Zahlungsbereitschaft nutzen, Verbraucher sollten Preise vergleichen und auf Substitute ausweichen.",
+    "criteria": [
+     "Die Rentenwirkung beurteilen",
+     "Eine Konsequenz für Unternehmer nennen",
+     "Eine Konsequenz für Verbraucher nennen"
+    ]
+   }
+  },
+  "practice": "rente",
+  "lab": "markt"
+ },
+ {
+  "id": "vw3-polypol",
+  "subject": "vwl",
+  "lb": 3,
+  "title": "Unvollkommenes Polypol",
+  "intro": "Viele Anbieter – aber Präferenzen geben Preisspielräume.",
+  "paragraphs": [
+   "Auf dem unvollkommenen Polypol gibt es viele Anbieter und Nachfrager, aber die Güter sind nicht homogen: Es bestehen persönliche, räumliche und zeitliche Präferenzen. Dadurch besitzt jeder Anbieter ein akquisitorisches Potenzial – einen Stamm Kunden, die ihn bevorzugen – und einen Preisspielraum, innerhalb dessen er den Preis ändern kann, ohne alle Kunden zu verlieren.",
+   "Das Marktmodell wird abgewandelt: Statt einer horizontalen Nachfragekurve (vollkommener Markt) steht jeder Anbieter einer fallenden individuellen Nachfragekurve gegenüber. Er kann den Preisin einem bestimmten Bereich über den Marktpreis heben, ohne dass alle Kunden abwandern – ein monopolistischer Bereich. Beispiel: Die Isarwerk AG verkauft Fahrräder in einem Markt mit vielen Händlern; weil Kunden ihre Nähe und Beratung schätzen, kann sie den Preis leicht über den Wettbewerbspreis heben, ohne alle Käufer zu verlieren."
+  ],
+  "takeaway": "Im unvollkommenen Polypol schaffen Präferenzen ein akquisitorisches Potenzial und Preisspielräume; der Anbieter steht einer fallenden individuellen Nachfragekurve gegenüber.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was verschafft einem Anbieter im unvollkommenen Polypol einen Preisspielraum?",
+   "answer": "Präferenzen der Kunden",
+   "wrong": [
+    "Vollkommene Information",
+    "Homogene Güter"
+   ],
+   "explanation": "Präferenzen (persönlich, räumlich, zeitlich) binden Kunden und geben dem Anbieter einen Preisspielraum."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Persönliche Präferenz",
+    "Räumliche Präferenz",
+    "Zeitliche Präferenz"
+   ],
+   "entries": [
+    {
+     "text": "Kunden mögen die Beratung eines bestimmten Händlers.",
+     "target": 0,
+     "feedback": "Persönliche Vorliebe für den Anbieter."
+    },
+    {
+     "text": "Kunden kaufen beim nächstgelegenen Geschäft.",
+     "target": 1,
+     "feedback": "Nähe ist eine räumliche Präferenz."
+    },
+    {
+     "text": "Kunden brauchen das Gut sofort und warten nicht.",
+     "target": 2,
+     "feedback": "Zeitdruck ist eine zeitliche Präferenz."
+    }
+   ],
+   "conclusion": "Präferenzen binden Kunden und schaffen Preisspielräume."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Erkläre, warum ein Anbieter im unvollkommenen Polypol den Preis über den Wettbewerbspreis heben kann, ohne alle Kunden zu verlieren, und nenne eine Präferenzart als Beispiel.",
+    "hints": [
+     "Den Preisspielraum erklären",
+     "Eine Präferenzart nennen"
+    ],
+    "model": "Weil Kunden Präferenzen haben (etwa räumliche Nähe), bleiben sie auch bei einem etwas höheren Preis; der Anbieter hat ein akquisitorisches Potenzial. Eine räumliche Präferenz ist etwa, dass Kunden das nächstgelegene Geschäft bevorzugen und nicht für einen kleinen Preisvorteil weiter fahren.",
+    "criteria": [
+     "Den Preisspielraum erklären",
+     "Das akquisitoriale Potenzial nennen",
+     "Eine Präferenzart nennen"
+    ]
+   },
+   "2": {
+    "prompt": "Vergleiche die Nachfragekurve eines Anbieters im vollkommenen und im unvollkommenen Polypol und begründe, warum der Anbieter im unvollkommenen Polypol einen monopolistischen Bereich hat.",
+    "hints": [
+     "Die Kurven vergleichen",
+     "Den monopolistischen Bereich begründen"
+    ],
+    "model": "Im vollkommenen Polypol ist die individuelle Nachfragekurve horizontal (der Anbieter kann zum Marktpreis beliebig viel verkaufen, bei höherem Preis nichts). Im unvollkommenen Polypol fällt sie, weil Präferenzen Kunden binden; deshalb kann der Anbieter den Preisin einem bestimmten Bereich heben – das ist sein monopolistischer Bereich.",
+    "criteria": [
+     "Die Kurven vergleichen",
+     "Die Präferenzen einbeziehen",
+     "Den monopolistischen Bereich begründen"
+    ]
+   }
+  },
+  "lab": "polypol"
+ },
+ {
+  "id": "vw3-marktformen",
+  "subject": "vwl",
+  "lb": 3,
+  "title": "Monopol und Oligopol",
+  "intro": "Wenige Anbieter bedeuten Marktmacht.",
+  "paragraphs": [
+   "Marktformen werden nach der Anzahl der Anbieter unterschieden. Im Polypol gibt es viele Anbieter, im Oligopol wenige, im Monopol einen. Mit sinkender Anbieterzahl wächst die Marktmacht: Ein Monopolist kann den Preis setzen, ohne Wettbewerb fürchten zu müssen; ein Oligopolist muss die Reaktion der wenigen Rivalen beachten (Interdependenz), was zu Preisführerschaft oder Kartellabsprachen führen kann.",
+   "Ein Monopolist kann Preisdifferenzierung betreiben – denselben Wert zu unterschiedlichen Preisen verkaufen, zeitlich (Frühbucher), räumlich (Länder) oder personell (Studentenrabatt). Im Oligopol besteht die Gefahr stillschweigender oder ausdrücklicher Absprachen, die den Wettbewerb ausschalten. Beispiel: Auf einem Markt mit nur zwei Anbietern für ein Spezialteil können beide die Preise hoch halten; die Nachfrager haben kaum Ausweichmöglichkeiten und tragen die Marktmacht."
+  ],
+  "takeaway": "Polypol (viele), Oligopol (wenige, Interdependenz), Monopol (einer, Preisdifferenzierung): Mit sinkender Anbieterzahl wächst die Marktmacht.",
+  "sourceIds": [
+   "lp-vwl",
+   "gwb1"
+  ],
+  "quiz": {
+   "question": "Was kennzeichnet ein Oligopol?",
+   "answer": "Wenige Anbieter, die aufeinander reagieren",
+   "wrong": [
+    "Ein einziger Anbieter",
+    "Viele Anbieter ohne Marktmacht"
+   ],
+   "explanation": "Ein Oligopol hat wenige Anbieter, deren Entscheidungen voneinander abhängen (Interdependenz)."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Polypol",
+    "Oligopol",
+    "Monopol"
+   ],
+   "entries": [
+    {
+     "text": "Viele kleine Anbieter ohne Marktmacht.",
+     "target": 0,
+     "feedback": "Viele Anbieter kennzeichnen das Polypol."
+    },
+    {
+     "text": "Wenige Anbieter, die die Preise der Rivalen beobachten.",
+     "target": 1,
+     "feedback": "Wenige, interdependente Anbieter sind ein Oligopol."
+    },
+    {
+     "text": "Ein einziger Anbieter eines Gutes ohne Substitute.",
+     "target": 2,
+     "feedback": "Ein Anbieter ist ein Monopol."
+    },
+    {
+     "text": "Preisdifferenzierung nach Kundengruppen.",
+     "target": 2,
+     "feedback": "Preisdifferenzierung ist typisch für ein Monopol."
+    }
+   ],
+   "conclusion": "Die Anbieterzahl bestimmt die Marktform und die Marktmacht."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Ordne drei Märkte den Marktformen zu: ein Wochenmarkt mit vielen Händlern, der Mobilfunkmarkt mit drei Netzbetreibern, die örtliche Wasserversorgung mit einem Anbieter. Begründe die Marktmacht.",
+    "hints": [
+     "Die Marktformen zuordnen",
+     "Die Marktmacht begründen"
+    ],
+    "model": "Wochenmarkt: Polypol (viele Anbieter, geringe Marktmacht). Mobilfunk: Oligopol (wenige, interdependente Anbieter, erhebliche Marktmacht). Wasserversorgung: Monopol (ein Anbieter, hohe Marktmacht, oft reguliert).",
+    "criteria": [
+     "Die Marktformen zuordnen",
+     "Die Anbieterzahl nennen",
+     "Die Marktmacht begründen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Monopolist verlangt von Studenten weniger als von Berufstätigen. Erkläre die Preisdifferenzierung, ihren Zweck und warum sie im Wettbewerb so nicht möglich wäre.",
+    "hints": [
+     "Die Preisdifferenzierung erklären",
+     "Den Zweck nennen"
+    ],
+    "model": "Der Monopolist differenziert personell nach Kundengruppen, um die unterschiedliche Zahlungsbereitschaft abzuschöpfen und mehr Absatz zu erzielen. Im vollkommenen Wettbewerb wäre das nicht möglich, weilhomogene Güter zum einheitlichen Marktpreis gehandelt werden und Kunden sonst zum billigeren Anbieter wechseln.",
+    "criteria": [
+     "Die Preisdifferenzierung erklären",
+     "Den Zweck der Abschöpfung nennen",
+     "Den Unterschied zum Wettbewerb erklären"
+    ]
+   }
+  }
+ },
+ {
+  "id": "vw3-staatseingriffe",
+  "subject": "vwl",
+  "lb": 3,
+  "title": "Staatliche Eingriffe in die Preisbildung",
+  "intro": "Marktkonform oder marktkonträr – der Staat greift ein.",
+  "paragraphs": [
+   "Staatliche Eingriffe sind marktkonform, wenn sie über den Preis wirken und die Marktmechanik nutzen: Steuern verteuern, Subventionen verbilligen, die Kurven verschieben sich und ein neues Gleichgewicht entsteht. Marktkonträr sind Eingriffe, die den Preis direkt festsetzen: Ein Höchstpreis unter dem Gleichgewichtspreis erzeugt einen Mangel (Nachfrage übersteigt Angebot), ein Mindestpreis darüber einen Überschuss.",
+   "Beispiel: Nachfrage Qd = 100 − 2P, Angebot Qs = −20 + 4P, Gleichgewicht P* = 20. Ein Höchstpreis von 14 ergibt Qd = 72 und Qs = 36, also einen Mangel von 36 Stück. Solche Eingriffe werden aus Konsumenten- und Produzentensicht beurteilt und im Hinblick auf wirtschaftliche Effizienz und soziale Gerechtigkeit abgewogen: Ein Mietendeckel soll Wohnen bezahlbar machen (Gerechtigkeit), kann aber das Angebot verknappen (Effizienzverlust)."
+  ],
+  "takeaway": "Marktkonforme Eingriffe (Steuern, Subventionen) wirken über den Preis; marktkonträre (Höchst-/Mindestpreis) erzeugen Mangel oder Überschuss und werden nach Effizienz und Gerechtigkeit beurteilt.",
+  "sourceIds": [
+   "lp-vwl"
+  ],
+  "quiz": {
+   "question": "Was erzeugt ein Höchstpreis unter dem Gleichgewichtspreis?",
+   "answer": "Einen Nachfragemangel",
+   "wrong": [
+    "Einen Angebotsüberschuss",
+    "Das Gleichgewicht"
+   ],
+   "explanation": "Ein Höchstpreis unter P* lässt die Nachfrage das Angebot übersteigen – es entsteht ein Mangel."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Marktkonform",
+    "Marktkonträr"
+   ],
+   "entries": [
+    {
+     "text": "Eine Steuer auf das Gut.",
+     "target": 0,
+     "feedback": "Steuern wirken über den Preis – marktkonform."
+    },
+    {
+     "text": "Ein staatlich festgesetzter Höchstpreis.",
+     "target": 1,
+     "feedback": "Direkte Preisfestsetzung ist marktkonträr."
+    },
+    {
+     "text": "Eine Subvention für die Anbieter.",
+     "target": 0,
+     "feedback": "Subventionen wirken über den Preis – marktkonform."
+    },
+    {
+     "text": "Ein Mindestpreis über dem Gleichgewicht.",
+     "target": 1,
+     "feedback": "Direkte Preisfestsetzung ist marktkonträr."
+    }
+   ],
+   "conclusion": "Marktkonform heißt über den Preis wirken, marktkonträr heißt den Preis festsetzen."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Nachfrage Qd = 100 − 2P, Angebot Qs = −20 + 4P. Der Staat setzt einen Höchstpreis von 14 Euro. Berechne nachgefragte Menge, angebotene Menge und den Mangel.",
+    "hints": [
+     "Die Mengen einsetzen",
+     "Den Mangel berechnen"
+    ],
+    "model": "Qd = 100 − 2·14 = 72; Qs = −20 + 4·14 = 36; Mangel = 72 − 36 = 36 Stück. Der Höchstpreis liegt unter dem Gleichgewichtspreis von 20 Euro.",
+    "criteria": [
+     "Die Mengen einsetzen",
+     "Den Mangel berechnen",
+     "Den Höchstpreis einordnen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Mindestlohn wird als Mindestpreis auf dem Arbeitsmarkt diskutiert. Beurteile ihn aus Konsumenten- (Arbeitnehmer-) und Produzentensicht (Arbeitgeber) und im Hinblick auf Effizienz und soziale Gerechtigkeit.",
+    "hints": [
+     "Zwei Perspektiven nennen",
+     "Effizienz und Gerechtigkeit abwägen"
+    ],
+    "model": "Aus Arbeitnehmersicht sichert der Mindestlohn ein existenzsicherndes Einkommen (Gerechtigkeit); aus Arbeitgebersicht steigen die Kosten, was Beschäftigung kosten kann (Effizienzverlust, möglicher Überschuss an Arbeitsangebot). Die Abwägung stellt soziale Gerechtigkeit gegen mögliche Effizienz- und Beschäftigungsverluste.",
+    "criteria": [
+     "Zwei Perspektiven nennen",
+     "Effizienz und Gerechtigkeit abwägen",
+     "Ein begründetes Urteil abgeben"
+    ]
+   }
+  },
+  "practice": "eingriff",
+  "lab": "preisgrenze"
+ },
+ {
+  "id": "vw3-wettbewerbspolitik",
+  "subject": "vwl",
+  "lb": 3,
+  "title": "Wettbewerbspolitik",
+  "intro": "Märkte brauchen Schutz vor Marktmacht.",
+  "paragraphs": [
+   "Märkte funktionieren nur, wenn Wettbewerb herrscht. Monopole und Kartelle setzen Preise zu hoch, schränken die Menge ein und schaden den Verbrauchern; die Wohlfahrt sinkt. Wettbewerbspolitik schützt den Wettbewerb als Rahmen der Sozialen Marktwirtschaft: Das Gesetz gegen Wettbewerbsbeschränkungen (GWB) verbietet Kartelle (§ 1), beaufsichtigt den Missbrauch marktmächtiger Stellung und kontrolliert Zusammenschlüsse.",
+   "Ein einfaches Beispiel: Zwei Anbieter eines Spezialteils bilden ein Kartell und erhöhen gemeinsam den Preis. Die Nachfrager zahlen mehr, die gehandelte Menge sinkt, Konsumentenrente und Gesamtwohlfahrt gehen verloren. Ohne Wettbewerbspolitik könnten die Anbieter die Marktmacht dauerhaft ausnutzen; das Kartellverbot schützt die Marktteilnehmer und hält den Markt funktionsfähig. Wettbewerbspolitik ist damit kein Gegensatz zur Sozialen Marktwirtschaft, sondern ihre Voraussetzung."
+  ],
+  "takeaway": "Wettbewerbspolitik schützt den Wettbewerb (Kartellverbot § 1 GWB, Missbrauchsaufsicht, Fusionskontrolle); ohne sie nutzen Monopole und Kartelle Marktmacht zum Schaden der Verbraucher aus.",
+  "sourceIds": [
+   "lp-vwl",
+   "gwb1"
+  ],
+  "quiz": {
+   "question": "Was verbietet § 1 GWB?",
+   "answer": "Kartelle",
+   "wrong": [
+    "Sozialpolitik",
+    "Den freien Marktzutritt"
+   ],
+   "explanation": "§ 1 GWB verbietet Kartelle – Absprachen, die den Wettbewerb beschränken."
+  },
+  "workshop": {
+   "kind": "classify",
+   "title": "Fälle untersuchen",
+   "instruction": "Ordne die Fälle der passenden Kategorie zu und prüfe anschließend deine Entscheidungen.",
+   "categories": [
+    "Wettbewerbsbeschränkung",
+    "Wettbewerbsschutz"
+   ],
+   "entries": [
+    {
+     "text": "Zwei Anbieter sprechen Preise ab.",
+     "target": 0,
+     "feedback": "Preisabsprachen sind ein Kartell und beschränken den Wettbewerb."
+    },
+    {
+     "text": "Das Kartellamt verbietet eine Preisabsprache.",
+     "target": 1,
+     "feedback": "Das Verbot schützt den Wettbewerb."
+    },
+    {
+     "text": "Ein Monopolist missbraucht seine Stellung.",
+     "target": 0,
+     "feedback": "Missbrauch marktmächtiger Stellung beschränkt den Wettbewerb."
+    },
+    {
+     "text": "Die Fusionskontrolle prüft einen Zusammenschluss.",
+     "target": 1,
+     "feedback": "Fusionskontrolle schützt den Wettbewerb."
+    }
+   ],
+   "conclusion": "Wettbewerbspolitik verbietet Beschränkungen und schützt den Markt."
+  },
+  "tasks": {
+   "1": {
+    "prompt": "Zwei Anbieter bilden ein Kartell und erhöhen den Preis. Erkläre an diesem einfachen Beispiel, warum Wettbewerbspolitik nötig ist und wer geschädigt wird.",
+    "hints": [
+     "Die Schädigung benennen",
+     "Die Notwendigkeit begründen"
+    ],
+    "model": "Die Nachfrager zahlen mehr und kaufen weniger; Konsumentenrente und Gesamtwohlfahrt sinken, die Anbieter gewinnen auf Kosten der Verbraucher. Ohne Wettbewerbspolitik (Kartellverbot) könnten sie die Marktmacht dauerhaft ausnutzen; der Staat schützt deshalb den Wettbewerb.",
+    "criteria": [
+     "Die Schädigung benennen",
+     "Den Wohlfahrtsverlust erklären",
+     "Die Notwendigkeit des Kartellverbots begründen"
+    ]
+   },
+   "2": {
+    "prompt": "Ein Kritiker meint, Wettbewerbspolitik sei überflüssig, der Markt regele sich selbst. Prüfe die Aussage am Beispiel eines Monopols und begründe, warum die Soziale Marktwirtschaft Wettbewerbsschutz braucht.",
+    "hints": [
+     "Die Aussage prüfen",
+     "Den Wettbewerbsschutz begründen"
+    ],
+    "model": "Die Aussage ist falsch: Ein Monopolist kann ohne Wettbewerb Preis und Menge zu seinen Gunsten setzen und die Wohlfahrt mindern; der Markt regelt das nicht selbst. Die Soziale Marktwirtschaft braucht Wettbewerbsschutz (Kartellverbot, Missbrauchsaufsicht), damit der Markt seine Koordinationsfunktion erfüllt und die Verbraucher geschützt sind.",
+    "criteria": [
+     "Die Aussage prüfen",
+     "Das Marktversagen am Monopol erklären",
+     "Den Wettbewerbsschutz begründen"
+    ]
+   }
+  }
+ }
+]

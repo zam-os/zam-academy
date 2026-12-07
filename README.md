@@ -80,6 +80,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
+| Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -285,6 +286,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
+# Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -653,3 +655,20 @@ snapshots (T 52, ABU 51, S 40; 0 not found). The cell has 49 atoms and 147
 cards; no legacy `de-by` cells exist for FOS Chemie, so it declares no
 `replaces`. Teacher review remains open (`version: "0.0"`). See
 [curriculum and coverage](docs/chemie-fos-11-coverage.md).
+
+The [Wirtschaft 11 Fachoberschule package](wirtschaft-fos-11/) covers both
+profilbildenden Wirtschaftsfächer of the Ausbildungsrichtung Wirtschaft (W) at
+the Bavarian Fachoberschule: Betriebswirtschaftslehre (BWL, Fachlehrplan gültig
+ab Schuljahr 2026/27, vier Lernbereiche) and Volkswirtschaftslehre (VWL,
+Fachlehrplan gültig ab 2017/18, drei Lernbereiche). Der ältere BwR-Plan
+(2017/18, mit Personal und Geschäftsbuchführung) gilt für die auslaufenden
+Kohorten und ist nicht Grundlage dieses Pakets; der aktuelle BWL-Plan verlangt
+die Analyse von Bilanz und GuV statt Buchungssätzen. 35 Lektionen in sieben
+Etappen mit 13 veränderbaren Laboren, einer Fallwerkstatt je Lektion und
+Rechenaufgaben auf zwei Stufen (`wirtschaft_fos11_academy_progress_v1`).
+`node scripts/check-curriculum.mjs` prüft alle 35 Kompetenzerwartungen wortgleich
+gegen die gespeicherten Seiten-Snapshots (BWL 23, VWL 12; 0 nicht gefunden). Die
+Zelle hat 35 Atome und 70 Karten; es gibt keine alten `de-by`-FOS-Zellen in ZAM,
+also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
+und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
+[Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
