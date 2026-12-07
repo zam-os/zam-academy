@@ -79,6 +79,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
+| Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -281,6 +282,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
+# KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -361,7 +363,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 8 Gymnasium (first foreign language): cd franzoesisch-gymnasium-8 (dev server on :5308)
 # French 9 Gymnasium (first foreign language): cd franzoesisch-gymnasium-9 (dev server on :5335)
 # French 10 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-10 (dev server on :5339)
-# French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5364)
+# French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5365)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
