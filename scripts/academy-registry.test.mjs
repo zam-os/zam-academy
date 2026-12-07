@@ -445,6 +445,27 @@ test("Gymnasium geography omits grades 6, 8 and 9 and links grade 10 to its live
   assert.equal(grade10.pkg.app, "geographie-gymnasium-10");
 });
 
+test("FOS Politics and Society omits grade 11 and keeps grades 12 and 13", () => {
+  const trees = atlasTrees();
+  assert.ok(!schoolSubject(trees, 11, "pug")?.children.some((n) => n.school?.id === "fos"));
+  const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "pug");
+  assert.ok(
+    !world.children.some(
+      (n) => n.offerKey === "slot:fos:11:pug" || n.offerGroup?.includes("slot:fos:11:pug"),
+    ),
+  );
+  const { nodes } = matrix(registry, "fos");
+  const row = matrixRow(nodes, "pug");
+  const grade11 = row.children[11 - 3].children[0];
+  assert.equal(grade11.attrs.class, "na none");
+  assert.equal(grade11.attrs.href, "https://www.gesetze-bayern.de/Content/Document/BayFOBOSO-ANL_1");
+  assert.ok(grade11.attrs["aria-label"].includes("kein Fach"));
+  for (const grade of [12, 13]) {
+    const cell = row.children[grade - 3].children[0];
+    assert.equal(cell.attrs.class, "cell");
+  }
+});
+
 test("GPG is reachable through all three paths in both lenses, including grades before the standalone subject starts", () => {
   const trees = atlasTrees();
   for (const grade of [5, 6, 7, 8, 9, 10]) {
