@@ -1,0 +1,80 @@
+{
+	"stages": [
+		{
+			"id": "sprechen",
+			"title": "Sprechen und Zuhören",
+			"subtitle": "Mitschrift und Feedback, Vortrag und Referat, Debatte und Gesprächsstrategien",
+			"icon": "sprechen"
+		},
+		{
+			"id": "lesen",
+			"title": "Lesen und Medien",
+			"subtitle": "Lesestrategien, digitale Texte, Epik, Drama und Lyrik, Sachtexte und Medienkritik",
+			"icon": "lesen"
+		},
+		{
+			"id": "schreiben",
+			"title": "Schreiben",
+			"subtitle": "Schreibfunktionen, Planung und Überarbeitung, Stellungnahme, Information und Interpretation",
+			"icon": "schreiben"
+		},
+		{
+			"id": "sprache",
+			"title": "Sprache und Rechtschreibung",
+			"subtitle": "Stilebenen, digitale Kommunikation, Textkohärenz, Grammatik, Wortschatz und Normen",
+			"icon": "sprache"
+		}
+	],
+	"sources": [
+		{
+			"id": "lehrplan",
+			"label": "LehrplanPLUS · Deutsch 11, Fachoberschule (gültig ab Schuljahr 2026/27)",
+			"url": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/11/deutsch/gueltig_ab_26_27"
+		},
+		{
+			"id": "kafka-verwandlung",
+			"label": "Franz Kafka · Die Verwandlung (1915) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Die_Verwandlung"
+		},
+		{
+			"id": "kafka-vor-dem-gesetz",
+			"label": "Franz Kafka · Vor dem Gesetz (1915) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Vor_dem_Gesetz"
+		},
+		{
+			"id": "kafka-hungerkuenstler",
+			"label": "Franz Kafka · Ein Hungerkünstler (1922) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Ein_Hungerkünstler"
+		},
+		{
+			"id": "schwitters-anna-blume",
+			"label": "Kurt Schwitters · An Anna Blume (1919) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/An_Anna_Blume"
+		},
+		{
+			"id": "hoddis-weltende",
+			"label": "Jakob van Hoddis · Weltende (1911) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Weltende"
+		},
+		{
+			"id": "trakl-grodek",
+			"label": "Georg Trakl · Grodek (1914) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Grodek"
+		},
+		{
+			"id": "tucholsky-ratschlaege",
+			"label": "Kurt Tucholsky · Ratschläge für einen schlechten Redner (1930) · Wikisource",
+			"url": "https://de.wikisource.org/wiki/Ratschläge_für_einen_schlechten_Redner"
+		},
+		{
+			"id": "sprache-regelwerk",
+			"label": "Amtliches Regelwerk · Rat für deutsche Rechtschreibung",
+			"url": "https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/"
+		},
+		{
+			"id": "dwds",
+			"label": "Digitales Wörterbuch der deutschen Sprache (DWDS)",
+			"url": "https://www.dwds.de/"
+		}
+	]
+}
