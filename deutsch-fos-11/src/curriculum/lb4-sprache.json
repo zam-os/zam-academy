@@ -658,7 +658,7 @@
 		"sourceIds": [
 			"lehrplan"
 		],
-		"takeaway": "Prüfe Form und Bedeutung im Kontext: Modalität, Aktiv oder Passiv und Satzzeichen verraten, wie verbindlich eine Aussage ist und wer zuständig ist.",
+		"takeaway": "Prüfe Form und Bedeutung im Kontext: Modalität zeigt, wie verbindlich eine Aussage ist, Aktiv oder Passiv zeigen, wer handelt und wer zuständig ist, und die Wortstellung setzt den Schwerpunkt.",
 		"lehrplan": "D11 · 4.2",
 		"check": {
 			"wrong": "Nur die Satzbauform prüfen, weil die Bedeutung sich daraus von selbst ergibt",
@@ -698,7 +698,7 @@
 			},
 			"2": {
 				"prompt": "Untersuche die Bedeutung des Wortes passen anhand des Kontextes der Nachricht und anhand einer selbst gewählten Alltagssituation. Formuliere zu beiden Bedeutungen je einen eigenen Satz und erkläre, woran du den Unterschied erkennst. Ergänze außerdem eine Redewendung aus deinem Alltag und kläre, ob sie wörtlich oder übertragen gemeint ist.",
-				"model": "In der Betriebsnachricht bedeutet passen, dass die Arbeitszeiten zu den Möglichkeiten der Auszubildenden passen, also zeitlich und inhaltlich brauchbar sind. Die Auszubildenden haben gefragt, ob die Arbeitszeiten passen. In meiner Alltagssituation habe ich am Wochenende einen Termin beim Zahnarzt und sage zu einer Freundin: Der Termin passt nicht, ich habe an dem Tag schon etwas anderes. Hier bedeutet passen, dass ein Zeitpunkt mit einem anderen Zeitpunkt zusammenpasst. Beide Bedeutungen hängen also an der Situation: einmal geht es um Brauchbarkeit im Allgemeinen, einmal um zeitliche Übereinstimmung. Als Redewendung nutze ich das passt. Wörtlich geht es darum, dass zwei Dinge zueinander passen; übertragen sage ich das passt auch, wenn ich meine Zustimmung zu einer Idee oder einem Vorschlag gebe. Im Unterricht benutze ich es, um eine unpassende Formulierung zu markieren.",
+				"model": "In der Betriebsnachricht bedeutet passen, dass die Arbeitszeiten zu den Möglichkeiten der Auszubildenden passen, also zeitlich und inhaltlich brauchbar sind. Die Auszubildenden haben gefragt, ob die Arbeitszeiten passen. In meiner Alltagssituation habe ich am Wochenende einen Termin beim Zahnarzt und sage zu einer Freundin: Der Termin passt nicht, ich habe an dem Tag schon etwas anderes. Hier bedeutet passen, dass ein Zeitpunkt mit einem anderen Zeitpunkt zusammenpasst. Beide Bedeutungen hängen also an der Situation: einmal geht es um Brauchbarkeit im Allgemeinen, einmal um zeitliche Übereinstimmung. Als Redewendung nutze ich das passt wie die Faust aufs Auge. Wörtlich genommen passt eine Faust nicht auf ein Auge; übertragen bedeutet die Redewendung, dass etwas genau passt. Ich sage sie, wenn ein Vorschlag genau zu dem passt, was ich gesucht habe: Dein Vorschlag passt wie die Faust aufs Auge.",
 				"criteria": [
 					"Beide Bedeutungen sind mit je einem eigenen Satz belegt",
 					"Das Unterscheidungsmerkmal der Bedeutungen ist benannt",

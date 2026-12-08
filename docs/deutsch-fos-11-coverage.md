@@ -79,6 +79,6 @@ Im selben Verzeichnis liegen drei `de-by`-Deutsch-Zellen des Gymnasiums, deren T
 
 Aufgenommen wurde keine dieser drei Zellen: Sie gehören zu einer anderen Schulart und zu anderen Jahrgangsstufen, und die FOS-11-Zelle ersetzt keine Gymnasium-Karten. Zwölf Lektionen verweisen auf Kafkas Texte als Weiterlesen-Hinweise (`sourceIds`); die Beispieltexte der Lektionen sind eigene.
 
-Entscheidung von Thomas am 7.12.2026: Alle drei Gymnasium-Zellen bleiben außen (C, keep-active). Die Zelle `zam-academy:deutsch-fos-11` deklariert deshalb weder `replaces` noch `retired_items`, und es gibt weiterhin kein `replaces-de-by.json`.
+Vorschlag des Autors, noch nicht von Thomas bestätigt: Alle drei Gymnasium-Zellen bleiben außen (C, keep-active); die Zuordnung ist nicht genehmigt. Die Zelle `zam-academy:deutsch-fos-11` deklariert deshalb weder `replaces` noch `retired_items`, und es gibt weiterhin kein `replaces-de-by.json`.
 
 Offen bleibt nur die Bestandsfrage, ob in zam-os/zam inzwischen eine Deutsch-Zelle für die FOS oder eine BOS-Deutsch-Zelle mit Themen der FOS 11 liegt. Der Abgleich vom 7.12.2026 fand keine; solange das so ist, bleibt die Zelle ohne `replaces`.
