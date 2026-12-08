@@ -80,7 +80,7 @@ export const S2E: Lesson[] = [
             "Verwende keine Inversion und kein est-ce que.",
           ],
           model:
-            "1. Paul dit qu’il a faim. 2. Marie demande si j’ai faim. 3. Max demande où est sa veste. In Satz 1 wird je zu il und que zu qu’. In Satz 2 wird tu zu je, weil du berichtest. In Satz 3 bleibt où stehen und ma wird zu sa.",
+            "1. Paul dit qu’il a faim. 2. Marie demande si j’ai faim. 3. Max demande où sa veste est. In Satz 1 wird je zu il und que zu qu’. In Satz 2 wird tu zu je, weil du berichtest. In Satz 3 bleibt où stehen, ma wird zu sa und die Wortfolge ist die eines Aussagesatzes.",
           criteria: [
             "Die Einleitung (que, si, Fragewort) ist richtig gewählt.",
             "Pronomen und Possessiva passen zum Berichtenden.",
@@ -123,7 +123,7 @@ export const S2E: Lesson[] = [
             { before: "Mon père dit: « Je pars demain matin. » → Mon père dit ", options: ["qu’il part demain matin", "que je pars demain matin", "que il part demain matin"], answer: 0, after: ".", feedback: "Je wird zu il und que zu qu’. Die Zeit bleibt unverändert, weil das Einleitungsverb im Präsens steht." },
             { before: "La prof demande aux élèves: « Avez-vous fini vos devoirs? » → La prof demande ", options: ["s’ils ont fini leurs devoirs", "si ils ont fini leurs devoirs", "que vous avez fini vos devoirs"], answer: 0, after: ".", feedback: "Vor ils wird si zu s’, und vous wird zu ils, vos zu leurs." },
             { before: "Mon voisin demande: « Qu’est-ce que tu fais pendant les vacances? » → Mon voisin demande ", options: ["ce que je fais pendant les vacances", "qu’est-ce que je fais pendant les vacances", "ce que tu fais pendant les vacances"], answer: 0, after: ".", feedback: "Qu’est-ce que wird zu ce que, und tu wird zu je, weil du berichtest." },
-            { before: "Ma mère répond: « Je ne sais pas où est ma clé. » → Ma mère répond ", options: ["qu’elle ne sait pas où est sa clé", "que je ne sais pas où est ma clé", "qu’elle ne sait pas où est ma clé"], answer: 0, after: ".", feedback: "Je wird zu elle, ma zu sa. Nach où steht ohne Inversion die normale Wortstellung." },
+            { before: "Ma mère répond: « Je ne sais pas où est ma clé. » → Ma mère répond ", options: ["qu’elle ne sait pas où sa clé est", "que je ne sais pas où est ma clé", "qu’elle ne sait pas où est sa clé"], answer: 0, after: ".", feedback: "Je wird zu elle, ma zu sa. In der indirekten Frage steht nach où die Wortstellung des Aussagesatzes: où sa clé est." },
             { before: "Le guide demande: « Qui parle français dans le groupe? » → Le guide demande ", options: ["qui parle français dans le groupe", "ce qui parle français dans le groupe", "si qui parle français dans le groupe"], answer: 0, after: ".", feedback: "Qui bleibt qui, auch in der indirekten Frage." },
             { before: "Léa demande à son ami: « Pourquoi n’es-tu pas venu? » → Léa demande à son ami ", options: ["pourquoi il n’est pas venu", "pourquoi n’est-il pas venu", "si il n’est pas venu"], answer: 0, after: ".", feedback: "Pourquoi bleibt stehen, die Inversion fällt weg und tu wird zu il." },
             { before: "Mes parents me disent: « Tu dois rentrer avant minuit. » → Mes parents me disent ", options: ["que je dois rentrer avant minuit", "que tu dois rentrer avant minuit", "qu’ils doivent rentrer avant minuit"], answer: 0, after: ".", feedback: "Du berichtest von dir, deshalb wird tu zu je." },

@@ -66,14 +66,14 @@ describe("public FOS French contract", () => {
       })),
     ).toEqual(contract.atoms);
     const ids = [...atoms.map((atom) => atom.id), ...items.map((item) => item.id)];
-    expect(ids).toHaveLength(195);
+    expect(ids).toHaveLength(219);
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids.every((id) => /^[0-7][0-9A-HJKMNP-TV-Z]{25}$/.test(id))).toBe(true);
   });
 
   it("has one atom and two cards per lesson", () => {
-    expect(atoms).toHaveLength(65);
-    expect(items).toHaveLength(130);
+    expect(atoms).toHaveLength(73);
+    expect(items).toHaveLength(146);
     for (const [index, atom] of atoms.entries()) {
       const lesson = LESSONS[index];
       expect(atom.slug).toBe(lesson.id);
@@ -157,6 +157,7 @@ describe("curriculum contract", () => {
     expect(rows.map((row) => row.code)).toEqual(ALL_EXPECTATIONS);
     for (const row of rows) {
       expect(row.competence.length).toBeGreaterThan(20);
+      expect(row.competence).not.toMatch(/\[\/?lang/i);
       expect(row.evidence.length).toBeGreaterThan(35);
       const expected = LESSONS.filter((lesson) => lesson.covers.includes(row.code)).map((lesson) => lesson.id);
       expect(row.lessons).toEqual(expected);
@@ -166,7 +167,7 @@ describe("curriculum contract", () => {
       expect(lesson.covers.some((code) => rows.some((row) => row.code === code))).toBe(true);
       expect(lesson.sourceIds).toContain("lp");
     }
-    expect(coverage.core_lessons).toBe(65);
+    expect(coverage.core_lessons).toBe(73);
     expect(coverage.optional_lessons).toEqual([]);
   });
 

@@ -3,7 +3,7 @@
 Offline-fähiges Lernpaket für Französisch in Jahrgangsstufe 11 an der
 bayerischen Fachoberschule. LehrplanPLUS führt den Grundkurs und Aufbaukurs
 unter FOS 12 mit dem gemeinsamen Geltungsbereich 12/11. Das Paket bindet beide
-für Jgst. 11 geltenden Pläne an 65 Lektionen.
+für Jgst. 11 geltenden Pläne an 73 Lektionen.
 
 ## Lernpfad
 
@@ -27,8 +27,8 @@ Benutzerkonten. **„Lernstand und eigene Texte zurücksetzen“** löscht beide
 
 ## ZAM und Altbestände
 
-`cell.json` enthält 65 Atome und 130 Karten. `tests/fixtures/public-contract.json`
-fixiert alle 195 atomar erzeugten ULIDs. Die Zelle enthält weder `replaces` noch
+`cell.json` enthält 73 Atome und 146 Karten. `tests/fixtures/public-contract.json`
+fixiert alle 219 atomar erzeugten ULIDs. Die Zelle enthält weder `replaces` noch
 `retired_items`.
 
 `replaces-de-by.json` ist proposal-only mit `approved: null`. Im vollständigen
@@ -50,13 +50,13 @@ ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
 ```
 
 `npm test` prüft 112 wörtliche Curriculum-Zeilen (104 Kompetenzerwartungen und
-acht Inhaltszeilen) gegen die beiden snapshots sowie 698 Vitest-Tests. Die
+acht Inhaltszeilen) gegen die beiden snapshots sowie 780 Vitest-Tests. Die
 beiden Snapshots in `tests/fixtures/` tragen die in `coverage.json`
 dokumentierten SHA-256-Werte. `npm run package:zip` prüft den selbstenthaltenen
-Offline-Export mit seinen drei Startdateien; `npm run test:browser` prüft 325
-Zustände aus 65 Lektionen, zwei Übungsniveaus, drei Viewports/Themes, Quellen,
+Offline-Export mit seinen drei Startdateien; `npm run test:browser` prüft 365
+Zustände aus 73 Lektionen, zwei Übungsniveaus, drei Viewports/Themes, Quellen,
 Reset und null externen Laufzeitanfragen. Gegen `zam-core@0.54.0` bestehen alle
-130 Karten die Distraktorprüfung und installieren sich wiederholt ohne
+146 Karten die Distraktorprüfung und installieren sich wiederholt ohne
 Änderung der Karten oder des Recall-Datensatzes.
 
 Das Paket startet als `version: 0.0`; die fachliche Prüfung durch eine

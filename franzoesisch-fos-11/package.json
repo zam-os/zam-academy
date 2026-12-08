@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "package:zip": "npm run build && node scripts/build-release-zip.mjs && node scripts/verify-release.mjs",
-    "check:curriculum": "node scripts/check-curriculum.mjs"
+    "check:curriculum": "node scripts/check-curriculum.mjs",
+    "test:browser": "node scripts/verify-browser.mjs"
   },
   "devDependencies": {
     "jsdom": "^30.1.3",

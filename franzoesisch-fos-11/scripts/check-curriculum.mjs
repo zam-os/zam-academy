@@ -31,6 +31,9 @@ const pageText = (source) =>
       ),
     )
     .replace(/&([a-z]+);/gi, (match, name) => entities[name] ?? match)
+    .replace(/\[\/?lang(?:=[^\]]+)?\]/gi, " ")
+    .replace(/\[lang\]/gi, " ")
+    .replace(/\s*\.{3}\s*/g, " … ")
     .replace(/\s+/g, " ")
     .trim();
 
@@ -42,12 +45,19 @@ for (const track of ["G", "A"]) {
   const text = pageText(source);
   const rows = coverage.rows.filter((row) => row.track === track);
   const missing = rows
-    .filter((row) => !text.includes(row.competence.replace(/\s+/g, " ").trim()))
+    .filter((row) => {
+      const competence = row.competence
+        .replace(/\[\/?lang(?:=[^\]]+)?\]/gi, " ")
+        .replace(/\s*\.{3}\s*/g, " … ")
+        .replace(/\s+/g, " ")
+        .trim();
+      return !text.includes(competence);
+    })
     .map((row) => row.code);
   assert.deepEqual(missing, [], `${track}: wörtliche Curriculum-Zeilen fehlen`);
   total += rows.length;
   console.log(`${track}: ${rows.length} rows, 0 not found; SHA-256 matches.`);
 }
 assert.equal(total, 112);
-assert.equal(coverage.core_lessons, 65);
+assert.equal(coverage.core_lessons, 73);
 console.log("ok: 112 verbatim rows (104 expectations, 8 topic contents), 0 missing.");

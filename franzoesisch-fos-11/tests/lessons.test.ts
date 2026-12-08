@@ -129,6 +129,45 @@ describe("lesson contract", () => {
     expect(new Set(Object.values(UNITS).map((u) => u.lb))).toEqual(new Set([1, 2, 3, 4, 5, 6, 7]));
     expect(ALL_EXPECTATIONS).toHaveLength(112);
   });
+  it("tests German number and minus-sign conventions in learner tasks", () => {
+    for (const lesson of LESSONS) {
+      const taskTexts = [
+        lesson.title,
+        lesson.intro,
+        lesson.takeaway,
+        lesson.quiz.explanation,
+        ...lesson.casework.steps.flatMap((step) => [step.question, step.explanation]),
+        ...([1, 2] as const).flatMap((level) => {
+          const task = lesson.tasks[level];
+          return [task.prompt, ...task.hints, task.model, ...task.criteria];
+        }),
+      ];
+      for (const text of taskTexts) {
+        expect(text, `${lesson.id}: Dezimalpunkt statt Komma`).not.toMatch(/\d\.\d/);
+        expect(text, `${lesson.id}: ASCII-Minus statt U+2212`).not.toMatch(/-\d/);
+      }
+    }
+  });
+  it("gives every former factory lesson language-specific depth", () => {
+    const ids = [
+      "frfos11-gerondif",
+      "frfos11-deux-pronoms-y-en",
+      "frfos11-pronoms-demonstratifs",
+      "frfos11-relatifs-dont-prepositions",
+      "frfos11-temps-modes-revision",
+      "frfos11-donnees-heures-quantites",
+      "frfos11-vie-jeunes",
+    ];
+    for (const id of ids) {
+      const lesson = findLesson(id);
+      expect(lesson, id).toBeDefined();
+      expect(lesson?.workshop.kind, id).toBe("choose");
+      expect(lesson?.workshop.kind === "choose" ? lesson.workshop.items.length : 0, id).toBeGreaterThanOrEqual(4);
+      expect(lesson?.practice?.kind, id).toBe("choose");
+      expect(lesson?.practice?.pool[1].length, id).toBeGreaterThanOrEqual(8);
+      expect(lesson?.practice?.pool[2].length, id).toBeGreaterThanOrEqual(8);
+    }
+  });
 
   for (const lesson of LESSONS)
     describe(lesson.id, () => {

@@ -39,14 +39,14 @@ try {
     reviews: await db.prepare("SELECT * FROM review_logs ORDER BY id").all(),
   });
   const before = await snapshot();
-  assert.equal(before.cards.length, 130);
+  assert.equal(before.cards.length, 146);
   assert.equal(before.reviews.length, 1);
   for (let repeat = 0; repeat < 2; repeat++) {
     await zam.installKvtTile(db, tile);
     for (const item of items) await zam.ensureCard(db, item.id, user);
     assert.deepEqual(await snapshot(), before);
   }
-  console.log("ok: 130 cards install and re-install idempotently with the recall record intact.");
+  console.log("ok: 146 cards install and re-install idempotently with the recall record intact.");
 } finally {
   await db?.close();
   rmSync(dir, { recursive: true, force: true });

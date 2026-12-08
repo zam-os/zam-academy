@@ -209,7 +209,13 @@ try {
       }
       if (
         width === 1280 &&
-        ["frfos11-gerondif", "frfos11-berufswelt", "frfos11-frankophonie"].includes(lessonId)
+        [
+          "frfos11-gerondif",
+          "frfos11-plus-que-parfait",
+          "frfos11-formes-avancees-receptives",
+          "frfos11-berufswelt",
+          "frfos11-frankophonie",
+        ].includes(lessonId)
       ) {
         await evaluate('document.querySelector("#writing")?.scrollIntoView()');
         await frame();

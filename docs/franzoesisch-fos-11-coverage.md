@@ -28,15 +28,16 @@ Tags und fehlende Semikola einer numerischen HTML-Entität werden beim Vergleich
 ohne inhaltliche Änderung normalisiert. Die byte-exakten HTML-Snapshots liegen
 unter `franzoesisch-fos-11/tests/fixtures/`.
 
-Hören, Sprechen, Interaktion und aktuelle Recherche sind als `supported`
-markiert: Die App bereitet sie mit Transkript, Planungsgerüst, Textfall,
+92 Zeilen sind `implemented`; 20 auf echte Hör-, Sprech-, Interaktions- oder
+Recherchepraxis angewiesene Zeilen sind `supported`. Die App bereitet diese
+`supported`-Kompetenzen mit Transkript, Planungsgerüst, Textfall,
 Kriterien und Modellantwort vor, nimmt aber keine Stimme auf und spielt keinen
 Fremdton ab. Rechtschreibung, Textarbeit, Grammatik, Schreiben, Sprachmittlung
 und Methoden werden innerhalb der App als `implemented` bearbeitet.
 
 ## Lernpfad
 
-65 Lektionen verteilen sich auf sieben Stufen:
+73 Lektionen verteilen sich auf sieben Stufen:
 
 1. Kommunikative Fertigkeiten
 2. Grammatik
@@ -47,7 +48,14 @@ und Methoden werden innerhalb der App als `implemented` bearbeitet.
 7. Themengebiete
 
 Jede Lektion trägt `G`, `A` oder beide Kursarten. Die Zelle bindet die
-entsprechenden FOS-Atome an dieselben Tracks.
+entsprechenden FOS-Atome an dieselben Tracks. Acht Ergänzungen schließen die im
+ersten Review benannten Grundkurs- und Aufbaukursformen ausdrücklich:
+Artikel/Teilungsartikel/`tout`, `qui`/`que`/`où` und Präsentativformen,
+betonte Personalpronomen, `quel`, `plus-que-parfait`, `conditionnel du passé`
+und Bedingungstyp 3, Possessivpronomen sowie die rezeptive Unterscheidung von
+Passiv, gérondif und participe présent. Die sieben zuvor vom Factory-Gerüst
+versorgten Sonderlektionen haben jeweils französischspezifische Werkstatt,
+Textfall und Übungsrunde.
 
 ## Altbestand
 
