@@ -1,0 +1,667 @@
+[
+	{
+		"id": "efos11-topic-sport-health",
+		"stage": "topics",
+		"title": "Sport and health in everyday life",
+		"skill": "In Alltagsthemen wie Sport und Gesundheit Meinungen mit Beispielen, Vorschlägen und persönlicher Erfahrung begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"who-activity"
+		],
+		"paragraphs": [
+			"In Themen wie Sport und Gesundheit geht es darum, eine eigene Position zu vertreten und sie zu begründen. Das gelingt, wenn du nicht nur sagst, was gesund ist, sondern beobachtest, was bei dir wirkt. Ein persönlicher Bericht ist dabei ein Beispiel und kein Beweis für alle.",
+			"Für eine Empfehlung nennst du drei Dinge: die konkrete Veränderung, den beobachteten Effekt und die Grenze. Die Grenze kann eine Ausnahme sein, ein Zeitraum oder der Hinweis, dass du den Zusammenhang nicht sicher weißt. Gerade diese dritte Angabe macht deine Aussage glaubwürdig.",
+			"Typische Falle: Du wechselst in den Feldruf der Broschüre und behauptest allgemeine Wirkungen. Oder du formulierst so sicher, dass etwas bei allen wirkt. Bleib bei deiner Erfahrung und sage deutlich, was du nicht weißt."
+		],
+		"material": "I changed three things in my daily routine last autumn and kept a simple diary to see what helped. First, I started walking home instead of taking the bus, which gave me about twenty minutes of movement on school days. Second, I began to prepare breakfast instead of skipping it, and I kept water at my desk during the revision weeks. Third, I moved the phone charger to the other side of the room so that I would have to stand up to look at the time. The first two weeks felt strange because I felt restless in the evening. Then something unexpected happened: my sleep got better and I stopped feeling that heavy tiredness in the afternoon. My mood was still not perfect, especially before tests, but the tiredness was gone. I also noticed that I could concentrate longer in English lessons, which surprised me because I did not expect a walk to change anything in class. My teacher asked whether the routine helped me learn, and I had to admit that I do not know. What I can say is that I felt better in body and head, and that the diary showed me which change actually made the difference: it was the sleep. Now I keep the walking habit, but I have dropped the breakfast rule, because I no longer need it.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which habit does the writer still keep?",
+			"answer": "Walking home instead of taking the bus.",
+			"wrong": [
+				"Eating breakfast every morning.",
+				"Keeping the phone across the room."
+			],
+			"explanation": "Der Bericht nennt ausdrücklich, dass nur das Gehen blieb, während Frühstückregel und Ladefläschchen-Trick gestrichen wurden."
+		},
+		"takeaway": "Bei einer Empfehlung zu Gesundheit und Bewegung nennst du deine eigene Erfahrung, den beobachteten Effekt und die Grenze deiner Aussage.",
+		"practice": [
+			{
+				"prompt": "A personal report gives an example, not proof for ___.",
+				"answers": [
+					"everyone"
+				],
+				"feedback": "Eigene Erfahrung begrenzt die Reichweite der Aussage."
+			},
+			{
+				"prompt": "A good health tip also names its ___.",
+				"answers": [
+					"limits"
+				],
+				"feedback": "Die Grenze schützt deine Empfehlung vor Übertreibung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise the three changes from the diary and say which habit the writer kept.",
+				"model": "The writer walked home instead of taking the bus, ate breakfast instead of skipping it and moved the phone charger to force himself to stand up. After two restless weeks the sleep improved and the afternoon tiredness disappeared. In the end only the walking habit remained, because it was the change that made the difference for him.",
+				"criteria": [
+					"Die drei Veränderungen werden vollständig und korrekt wiedergegeben.",
+					"Der beobachtete Effekt wird in der Reihenfolge des Berichts beschrieben, ohne verallgemeinert zu werden.",
+					"Die behaltene Gewohnheit wird klar von den gestrichenen getrennt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Give a two-minute recommendation on sport or sleep to a classmate who struggles to concentrate and say how far your advice goes.",
+				"model": "I would suggest one small change, not a whole programme: a walk of twenty minutes after school and a fixed end of revision in the evening. In my case the walk and the regular end helped, and the tiredness in class disappeared after a fortnight. I cannot promise the same for you, because I do not know how your timetable looks and I do not know whether sleep is really the problem. If the tiredness continues, I would ask a doctor first. What I can offer is a low effort start that I can describe accurately.",
+				"criteria": [
+					"Die Empfehlung ist konkret, klein und in der angegebenen Zeit sprachlich umsetzbar.",
+					"Der eigene Effekt wird als persönliche Erfahrung und nicht als allgemeine Wirkung dargestellt.",
+					"Die Grenze der Empfehlung wird benannt, ohne die Aussage abzuschwächen oder zu verallgemeinern."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Veränderung, Effekt oder Grenze?",
+				"pieces": [
+					{
+						"id": "change",
+						"label": "Change",
+						"note": "Die konkrete Veränderung ist der erste Teil einer Empfehlung."
+					},
+					{
+						"id": "effect",
+						"label": "Effect",
+						"note": "Der beobachtete Effekt wird zeitlich und sachlich beschrieben."
+					},
+					{
+						"id": "limit",
+						"label": "Limit",
+						"note": "Die Grenze hält die Empfehlung glaubwürdig."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "effect",
+					"label": "What changed?",
+					"explanation": "Der Effekt wird beschrieben, damit die Empfehlung nachvollziehbar bleibt."
+				},
+				{
+					"answer": "limit",
+					"label": "Limits of advice?",
+					"explanation": "Die genannte Grenze zeigt, wie weit die Empfehlung reicht."
+				},
+				{
+					"answer": "change",
+					"label": "Which change?",
+					"explanation": "Die konkrete Veränderung macht die Empfehlung ausführbar."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-topic-school-work",
+		"stage": "topics",
+		"title": "School, internships and the world of work",
+		"skill": "In Themen wie Schule, Praktikum und Arbeitswelt sachlich berichten, Regeln und Pflichten benennen und eigene Vorschläge begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"eures"
+		],
+		"paragraphs": [
+			"Die Arbeitswelt funktioniert nach Regeln, die niemand ausdrücklich nennt. Du lernst sie, wenn du auf sie achtest, sie fragst und sie dir notierst. Im Praktikum und im ersten Job zählen pünktlicher Beginn, Zuverlässigkeit und die Frage, ob du etwas tun sollst, das du nicht verstanden hast.",
+			"Für deine Darstellung hilft ein Dreischritt: Situation schildern, Regel oder Erwartung nennen, eigene Konsequenz beschreiben. In einer Bewerbung oder im Gespräch nach dem Praktikum heißt das: Was war Ihre Aufgabe, was wurde von Ihnen erwartet, was haben Sie daraus mitgenommen. Klare Ansätze und Handlungswörter zeigen Verlässlichkeit.",
+			"Typische Falle: Du beschreibst nur deinen Einsatz und nennst keine Erwartung. Oder du versprichst im Gespräch mehr, als du halten kannst, um einen guten Eindruck zu machen. Ein ehrliches, klar begrenztes Versprechen ist langfristig besser."
+		],
+		"material": "My internship lasted three weeks in the office of a small travel company near the main station. On the first morning I was given a list of tasks, a key for the building and a place at a desk near the window. The plan for my week was simple: on Monday I sorted customer requests, on Tuesday I helped with the daily mail, on Wednesday I was allowed to answer the phone myself and on Thursday we looked at what I had done and what I could improve. My supervisor explained the rules on the first day: arrive on time, ask before you change a booking and write down every promise you make to a customer. I wrote them on a card and kept the card in my notebook. The hardest part was the phone. The customers spoke quickly and they were often angry about a delay that had nothing to do with me. I learned to repeat the problem in my own words before I gave an answer and to promise only what I could keep. On the last day my supervisor showed me my own notes from the first morning. She said the list had been too long and that the real skill is deciding what matters. I left with three useful habits: a daily order for my tasks, a short note after every call and the confidence to ask before I act.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What did the writer learn to do on the phone?",
+			"answer": "Repeat the problem in own words before giving an answer.",
+			"wrong": [
+				"Promise a quick solution to calm the customer down.",
+				"Hand every difficult call over to a colleague."
+			],
+			"explanation": "Am Telefon wiederholst du das Problem zuerst in eigenen Worten; ein Versprechen, das du nicht halten kannst, wird später zum Problem."
+		},
+		"takeaway": "In der Arbeitswelt gelten klare Regeln und Absprachen: Was du zusagst, hältst du auch, und über Unklarheiten fragst du vorher nach.",
+		"practice": [
+			{
+				"prompt": "In a new workplace you should ask before you ___ a booking.",
+				"answers": [
+					"change"
+				],
+				"feedback": "Eine Änderung ohne Freigabe kann Fehler verursachen."
+			},
+			{
+				"prompt": "Keep a short note after every ___ so nothing gets lost.",
+				"answers": [
+					"call"
+				],
+				"feedback": "Notizen schützen dich und den Kunden."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise the internship week and the three rules that the supervisor gave.",
+				"model": "The internship lasted three weeks in the office of a small travel company. The supervisor asked me to arrive on time, to ask before changing a booking and to write down every promise I made. My week ran from sorting customer requests to answering the phone myself. On the last day she showed me my first list and told me that the real skill is deciding what matters.",
+				"criteria": [
+					"Dauer, Einsatzort und die wöchentliche Aufgabenfolge werden klar wiedergegeben.",
+					"Die drei Regeln der Vorgesetzten werden vollständig und sinngemäß genannt.",
+					"Die Schlusslektion ist als eigene Erkenntnis formuliert und nicht als Wiederholung der Regeln."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You start a new placement next week. Write what you do on your first day, what you promise and what you do when you are unsure.",
+				"model": "On the first day I ask for the list of tasks, the working hours and the rules of the team, and I write them down. I promise to be on time, to ask before I change something and to report a problem on the same day. When I am unsure, I ask one short question before I act, because a wrong change is harder to repair than a question. At the end of the week I look at my notes with my supervisor and ask what she would like me to do differently.",
+				"criteria": [
+					"Die Handlungen des ersten Tages sind konkret und in der Reihenfolge des Tages geplant.",
+					"Die Zusagen sind realistisch, überprüfbar und halten sich an die genannten Regeln.",
+					"Der Umgang mit Unsicherheit ist über eine klare Frage und eine Begründung geregelt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Erster Tag, Arbeitswoche oder Rückblick?",
+				"pieces": [
+					{
+						"id": "start",
+						"label": "First day",
+						"note": "Aufgaben, Regeln und Arbeitszeiten klären und notieren."
+					},
+					{
+						"id": "routine",
+						"label": "In the week",
+						"note": "Tagesordnung, Notizen und Rücksprache mit der Vorgesetzten."
+					},
+					{
+						"id": "reflect",
+						"label": "Last day",
+						"note": "Rückblick auf die eigenen Notizen und den nächsten Schritt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "reflect",
+					"label": "What counts now?",
+					"explanation": "Der Rückblick zeigt, welche Fähigkeit im Praktikum wirklich gewachsen ist."
+				},
+				{
+					"answer": "start",
+					"label": "What to ask first",
+					"explanation": "Zu Beginn klärst du Aufgaben, Regeln und Arbeitszeiten."
+				},
+				{
+					"answer": "routine",
+					"label": "What to note?",
+					"explanation": "Notizen und feste Abläufe tragen den Alltag in der Arbeitswelt."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-topic-leisure",
+		"stage": "topics",
+		"title": "Free time: what people do and why",
+		"skill": "Freizeitaktivitäten beschreiben, Gründe und Gewohnheiten vergleichen und eigene Vorlieben begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Freizeit beschreibst du nicht nur über Aktivitäten, sondern über die Gründe dahinter. Wer schwimmt, radelt oder online spielt, will unterschiedliche Dinge: abschalten, fit bleiben, Freunde treffen oder etwas fertigstellen. Wenn du diese Gründe nennst, kannst du Aktivitäten vergleichen, die auf den ersten Blick nichts miteinander zu tun haben.",
+			"Gehe in drei Schritten vor: erst die Aktivität, dann den Grund, dann den Kontext. Der Kontext sagt, wann und wo etwas geschieht und ob es online oder offline passiert. Erst danach vergleichst du zwei Personen oder zwei Generationen und sagst, was sich ähnelt und was sich unterscheidet.",
+			"Typische Falle: Du schließt aus einer Gruppe auf alle. Nicht alle Menschen einer Generation verhalten sich gleich, und digitale Freizeit ist nicht automatisch passiv. Wenn du eine Person beurteilst, prüfe zuerst ihren Grund und nicht die Aktivität."
+		],
+		"material": "Free time is not the same for everybody, and the reason behind an activity often matters more than the activity itself. Mira, a student in a small Bavarian town, spends her afternoons swimming and cycling, because she wants to switch off after a long school day. Her grandfather repairs old radios in his workshop, and he says the same thing in different words: what he does in his free time has to be different from what he does all week. Digital free time splits the group even further. Some students play online games with friends who live far away, others watch short videos alone, and a few of them edit videos about their own hobbies and publish them for a small audience. When Mira is asked why she prefers outdoor activities, she does not say that gaming is bad. She says she likes activities where she can notice the result at the end of the day. Her grandfather agrees and adds that for him the radio only works if the result is a sound he can hear.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does Mira prefer outdoor activities?",
+			"answer": "She wants to switch off after a long school day and to notice the result.",
+			"wrong": [
+				"She believes that every free time activity has to be done outdoors.",
+				"She wants to spend more time with people at the weekend."
+			],
+			"explanation": "Mira nennt zwei Gründe: abschalten nach der Schule und ein sichtbares Ergebnis. Sie sagt nicht, dass digitale Freizeit schlecht ist, deshalb ist die erste Antwort zu absolut."
+		},
+		"takeaway": "Freizeit wird über Aktivität plus Grund beschrieben. Nenne Aktivität, Grund und Kontext, bevor du vergleichst.",
+		"practice": [
+			{
+				"prompt": "Mira swims and cycles because she wants to ___ off after a long school day. (abschalten)",
+				"answers": [
+					"switch"
+				],
+				"feedback": "switch off heißt abschalten und passt zur Pause nach einem langen Schultag."
+			},
+			{
+				"prompt": "Her grandfather repairs radios because his free time must be ___ from his job. (anders)",
+				"answers": [
+					"different"
+				],
+				"feedback": "different markiert den Gegensatz zwischen Freizeit und Arbeit."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Describe two leisure habits from the text. For each one, name the activity, the reason and the context, and say whether it happens online or offline.",
+				"model": "Mira swims and cycles after school because she wants to switch off, and her activity happens offline in her town. Her grandfather repairs radios in his workshop because he wants to do something different from his working week. Both of them judge a leisure activity by the result they can notice at the end of the day.",
+				"criteria": [
+					"Für beide Personen werden Aktivität, Grund und Kontext getrennt und mit eigenen Worten benannt.",
+					"Die Begründungen stammen aus dem Material und werden nicht durch allgemeine Vermutungen ersetzt.",
+					"Der Vergleich zeigt, dass unterschiedliche Gewohnheiten unterschiedliche Gründe haben können."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You have to give a short talk to a partner school about leisure habits in your class. Present two typical free time activities, justify both with a reason, and compare them with the habits in the text. End with one sentence that shows your own view.",
+				"model": "In our class, two habits are typical. Many of us play team sports in the afternoon because the activity gives us energy for the next school day. Some students spend their evening online because they want to keep in touch with friends who live far away. The habits in the text are similar in one way: the reason matters more than the activity itself. In my view, digital and outdoor free time can both work well if the result is visible in the evening.",
+				"criteria": [
+					"Beide Aktivitäten werden mit Aktivität, Grund und Kontext begründet und nicht nur benannt.",
+					"Der Bezug zum Material ist deutlich: mindestens eine Gemeinsamkeit und ein Unterschied werden genannt.",
+					"Die eigene Sichtweise steht als eigener, begründeter Schlusssatz am Ende."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Aktivität, Grund oder Kontext?",
+				"pieces": [
+					{
+						"id": "activity",
+						"label": "Swim and cycle",
+						"note": "Die konkrete Aktivität benennt, was gemacht wird."
+					},
+					{
+						"id": "reason",
+						"label": "Switch off",
+						"note": "Der Grund erklärt, warum die Aktivität gewählt wird."
+					},
+					{
+						"id": "context",
+						"label": "After school",
+						"note": "Der Kontext verortet die Gewohnheit im Alltag."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "reason",
+					"label": "Why she relaxes",
+					"explanation": "Der Grund erklärt, warum die Aktivität gewählt wird."
+				},
+				{
+					"answer": "activity",
+					"label": "Swim and cycle",
+					"explanation": "Die konkrete Aktivität benennt, was gemacht wird."
+				},
+				{
+					"answer": "context",
+					"label": "After school",
+					"explanation": "Der Kontext verortet die Gewohnheit im Alltag."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-topic-tourism-environment",
+		"stage": "topics",
+		"title": "Tourism and the environment",
+		"skill": "Chancen und Belastungen des Tourismus abwägen und nachhaltiges Reisen mit eigener Begründung vertreten.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-tourism",
+			"un-climate",
+			"eea"
+		],
+		"paragraphs": [
+			"Tourismus bringt einer Region Einkommen, Arbeitsplätze und Geld für die Pflege von Wegen und Gebäuden. Gleichzeitig belastet er Wasser, Fläche und Abfall. Nachhaltiger Tourismus, wie ihn die Vereinten Nationen beschreiben, fragt deshalb doppelt: Wie bleibt der Nutzen erhalten, und wie wird die Belastung kleiner, ohne sie nur an andere Orte zu schieben?",
+			"Gute Argumente entstehen in vier Schritten: Nutzen benennen, Belastung benennen, Lasten verteilen, Alternative anbieten. Erst dann kannst du sagen, ob eine Maßnahme wie eine Grenze für Tagesgäste, eine Anreise mit der Bahn oder kleine Unterkünfte wirklich etwas bewirkt. Jeder Vorschlag schützt einen Interessenten und kostet einen anderen, das gehört zur Abwägung.",
+			"Typische Falle: Du hältst eine Region mit viel Tourismus automatisch für erfolgreich. Einnahmen allein sagen nichts über die Lebensqualität der Menschen, die das ganze Jahr dort wohnen. Und nachhaltig heißt nicht Null-Tourismus: es kann auch heißen, dass weniger Gäste länger bleiben und dafür mehr vor Ort ausgegeben wird."
+		],
+		"material": "Wren Bay is a small coastal region that receives visitors mainly between May and September. Tourism brings money into the region: guest houses hire seasonal staff, local farmers sell their produce at the weekly market, and part of the income is used to repair the old stone path along the cliff. The same visitors also create pressure. Most guests arrive by car, the parking area near the beach fills before noon, and the wastewater system of the small town was built for a fraction of the people who now live there in summer. Residents complain about noise in the evenings, and the council has started to discuss a limit for day visitors. Local groups propose an alternative: guests who come by train would pay less for the shuttle bus, stay longer in the small guest houses instead of large holiday flats, and join a community project that repairs the cliff path. The region still has to decide whether it wants more visitors or fewer, because every solution protects one interest and costs another.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the community project achieve?",
+			"answer": "It brings guests by train, keeps them in small guest houses and repairs the cliff path.",
+			"wrong": [
+				"It gives up all income from visitors in order to protect the coast.",
+				"It gives the council the right to close the beach in high season."
+			],
+			"explanation": "Die Alternative verbindet Anreise, Unterkunft und Pflege. Nachhaltig heißt nicht Null-Tourismus, und die Begrenzung betrifft nur Tagesgäste."
+		},
+		"takeaway": "Nachhaltiger Tourismus prüft drei Ebenen: Nutzen für die Region, Belastung der Umwelt und Verteilung der Lasten. Nenne immer beides, Nutzen und Belastung.",
+		"practice": [
+			{
+				"prompt": "Because the guests stay longer, more of their money stays in the local ___. (Wirtschaft)",
+				"answers": [
+					"economy"
+				],
+				"feedback": "economy bezeichnet die Wirtschaft der Region, nicht den Staat."
+			},
+			{
+				"prompt": "The council is discussing a ___ for day visitors. (Grenze)",
+				"answers": [
+					"limit"
+				],
+				"feedback": "limit meint die Menge, die erlaubt bleibt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Make a balance sheet for the region in the text: list two benefits for the region, two costs for the environment and one group that carries the costs. Work only with the text.",
+				"model": "Benefits: seasonal work in the guest houses and money for repairing the cliff path. Costs: cars and parking near the beach, and a wastewater system that was built for a smaller population. The residents of the small town carry much of the cost, because they live with the evening noise in high season while the income goes to many different people.",
+				"criteria": [
+					"Zwei Nutzen und zwei Belastungen sind je dem Text zugeordnet und nicht allgemein formuliert.",
+					"Die Gruppe, die die Kosten trägt, wird benannt und mit einem Beleg aus dem Text erklärt.",
+					"Nutzen und Belastung stehen getrennt, ohne dass eine Seite weggerechnet wird."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Your friend is planning a trip to a coastal region and asks whether it is worth the price. Write a short answer of about one hundred and twenty words in which you weigh benefits and costs, name one measure that protects the region and give your own recommendation.",
+				"model": "A trip to a coastal region can be worth it if the money stays in the region. Guests who travel by train and stay in small guest houses support local work and help to repair paths that would otherwise be neglected. At the same time, cars, parking and a wastewater system that is too small can damage the place that visitors came to see. One useful measure is a limit for day visitors, because it keeps noise and waste down without stopping tourism completely. My recommendation is to travel in the off-season, by train and in a small guest house, because the region then benefits while the pressure stays lower.",
+				"criteria": [
+					"Nutzen und Belastung werden abgewogen und nicht nur nebeneinander aufgezählt.",
+					"Eine konkrete Maßnahme benennt die Region, die Art der Regel und ihre Wirkung.",
+					"Die eigene Empfehlung begründet, warum genau diese Wahl sinnvoll ist."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Nutzen, Belastung oder Maßnahme?",
+				"pieces": [
+					{
+						"id": "benefit",
+						"label": "Jobs and income",
+						"note": "Der Nutzen für die Region kommt zuerst."
+					},
+					{
+						"id": "cost",
+						"label": "Cars and waste",
+						"note": "Die Belastung benennt die Umweltseite."
+					},
+					{
+						"id": "measure",
+						"label": "Train and paths",
+						"note": "Die Maßnahme verbindet Anreise und Pflege."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "cost",
+					"label": "Cars and waste",
+					"explanation": "Die Belastung benennt die Umweltseite."
+				},
+				{
+					"answer": "measure",
+					"label": "Train and paths",
+					"explanation": "Die Maßnahme verbindet Anreise und Pflege."
+				},
+				{
+					"answer": "benefit",
+					"label": "Jobs and income",
+					"explanation": "Der Nutzen für die Region kommt zuerst."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-topic-current-events",
+		"stage": "topics",
+		"title": "Current events and developments",
+		"skill": "Eine Meldung auswählen, zusammenfassen, einordnen, die Quelle prüfen und die eigene Meinung begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"bbc-news",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Eine aktuelle Meldung ist erst dann eine Information, wenn du sie einordnen kannst. Dazu brauchst du vier Dinge: die Quelle, das Datum, die Kernaussage und die Grenze, die die Quelle selbst nennt. Ohne diese vier Angaben bleibt ein Text eine Behauptung mit schönem Layout.",
+			"Arbeite dich in drei Schritten durch einen Nachrichtenüberblick: wähle einen Beitrag aus, fasse ihn in einem Satz zusammen und ordne ihn ein, also Meldung, Kommentar, Werbung oder Recherche. Prüfe dann die Quelle selbst, und wenn du eine Behauptung weiterträgst, muss deine eigene Meinung mit einem Grund kommen.",
+			"Typische Falle: Du hältst eine vertraute Quelle für eine gute Quelle. Ein Bericht aus der eigenen Schule oder von einem Verein wirkt nah, kann aber eine geschätzte Zahl enthalten. Umgekehrt ist eine offizielle Quelle nicht automatisch neutral, wenn sie selbst ein Interesse am Ergebnis hat."
+		],
+		"material": "Here is a digest of four reports that a school newsroom collected for this week, together with the type of source behind each item. The first item comes from an official city report: the transport department now publishes how many journeys each bus line carries, and local groups use those figures to argue for more night buses. The second item comes from a school newsletter: a group of students compared their screen time with their sleep and found that most of them used a phone in bed, and the text says clearly that these numbers are only a rough estimate. The third item comes from a fact check that looked into the claim that blue light from screens permanently damages the eyes, and the check could not find reliable proof for that claim. The last item comes from a short interview with a volunteer who repairs old bicycles, and it contains no numbers at all, but it explains why a repair workshop matters for the neighbourhood. The digest says at the end that one strong source is worth more than ten headlines.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which item of the digest is the weakest as evidence?",
+			"answer": "The student comparison, because the text says the numbers are only a rough estimate.",
+			"wrong": [
+				"The city report, because the city has an interest in more night buses.",
+				"The interview, because it contains no numbers at all."
+			],
+			"explanation": "Eine Quelle mit offengelegter Grenze bleibt brauchbar. Eigenes Interesse am Ergebnis oder fehlende Zahlen allein machen eine Quelle nicht schwach."
+		},
+		"takeaway": "Eine Meldung ist erst brauchbar, wenn du Quelle, Datum, Beleg und Grenze nennst. Prüfe immer, was die Quelle selbst einschränkt.",
+		"practice": [
+			{
+				"prompt": "A report that calls its figures an estimate must be used with ___. (Vorsicht)",
+				"answers": [
+					"caution"
+				],
+				"feedback": "caution markiert den Vorbehalt gegenüber den Zahlen."
+			},
+			{
+				"prompt": "Before you share a headline, you should read the original ___. (Quelle)",
+				"answers": [
+					"source"
+				],
+				"feedback": "Erst die Originalquelle lesen, dann die Schlagzeilen bewerten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Summarise two items of the digest in one sentence each. For every item, name the type of source and one limitation that the text itself gives.",
+				"model": "The city report publishes how many journeys each bus line carries, which helps local groups argue for more night buses, and the limitation is that the city itself benefits from the result. The bicycle workshop interview explains why a repair workshop matters for the neighbourhood, and the limitation is that it is one personal view without any data.",
+				"criteria": [
+					"Für beide Meldungen wird der Inhalt in genau einem Satz zusammengefasst.",
+					"Die Art der Quelle wird bei beiden Meldungen ausdrücklich genannt.",
+					"Eine Grenze wird sachlich benutzt und nicht erfunden, obwohl sie im Text steht."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "A headline about a health claim appears in your feed. Write a short answer of about one hundred and twenty words in which you check the claim, describe what reliable evidence would have to look like, and give your own opinion with a reason.",
+				"model": "I would first look for the original claim and the source behind it, not for the headline. A video without a named source is not evidence. For me, reliable evidence means a source that names its method, a clear date and a limit of the claim, ideally with an independent check of the same question. I also want to know who benefits if the claim turns out to be true, and my own opinion is that I stay open until I have seen that kind of evidence. A single video is not enough for me, because health claims spread quickly and can change how people behave.",
+				"criteria": [
+					"Die Prüfung nennt Quelle, Datum und Beleg und stützt sich nicht nur auf den Eindruck der Überschrift.",
+					"Die Beschreibung zuverlässiger Evidenz trennt Behauptung und Nachweis.",
+					"Die eigene Meinung wird mit einem Grund formuliert und nicht als allgemeine Wahrheit gesetzt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Quelle, Beleg oder Grenze?",
+				"pieces": [
+					{
+						"id": "source",
+						"label": "Official report",
+						"note": "Die Quelle verrät, wer spricht."
+					},
+					{
+						"id": "evidence",
+						"label": "Data and method",
+						"note": "Der Beleg trägt die Aussage."
+					},
+					{
+						"id": "limit",
+						"label": "Rough estimate",
+						"note": "Die Grenze schwächt das Ergebnis ab."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "source",
+					"label": "Official report",
+					"explanation": "Die Quelle verrät, wer spricht."
+				},
+				{
+					"answer": "limit",
+					"label": "Rough estimate",
+					"explanation": "Die Grenze schwächt das Ergebnis ab."
+				},
+				{
+					"answer": "evidence",
+					"label": "Data and method",
+					"explanation": "Der Beleg trägt die Aussage."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-english-world",
+		"stage": "topics",
+		"title": "English-speaking cultures: USA, Great Britain, Australia",
+		"skill": "Die englische Sprache und ihre Varietäten mit den Kulturräumen USA, Großbritannien und Australien bewusst vergleichen und die eigene Sichtweise begründen.",
+		"bindings": [
+			"5"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"gov-uk",
+			"usa-gov",
+			"australia-gov"
+		],
+		"paragraphs": [
+			"Englisch ist kein einheitlicher Block, sondern ein Verbund von verwandten Varietäten. Wörter, Schreibweisen, Aussprache und Sprechweisen verraten den Kulturrraum, in dem du gerade sprichst. Wer das bewusst wahrnimmt, kann Missverständnisse aufklären und seine eigene Sichtweise begründen.",
+			"Gehe bei einem Vergleich in vier Schritten vor: Wähle ein Wort oder einen Ausdruck, erkläre die Bedeutung in der jeweiligen Alltagssituation, ordne ihn dem Alltag des Landes zu und formuliere dann deine eigene Sicht. Institutionen helfen dabei: offizielle Seiten, Schulen und Behörden zeigen, wie eine Gesellschaft ihren Alltag organisiert.",
+			"Typische Falle: Du erklärst eine Variante zur richtigen und die anderen zu Fehlern. Sprecherinnen und Sprecher aus Großbritannien, den USA und Australien verständigen sich trotz der Unterschiede, weil alle drei Gebiete die Sprache weiterentwickeln. Bewusste Auseinandersetzung heißt vergleichen und nicht eine Seite zur Norm erklären."
+		],
+		"material": "English is used in several cultural areas, and each of them has its own habits. In Great Britain, an official government website explains public services in plain words, and school students often meet two spellings of the same word in the same lesson, for example colour and color. In the United States, a public service portal asks for an identification number before it explains any benefit, which sounds bureaucratic to a visitor from another country. In Australia, the greeting is short and casual, and sport plays a bigger role in everyday talk, so a match is discussed with terms like the final and the crowd. Words also travel: a speaker from one area understands the other areas easily, yet the accent changes the music of a sentence and some local expressions only make sense with local knowledge. A German learner often starts with the idea that one country has the correct English and the others make mistakes. The three areas show something else. Each of them uses English for its own daily life, and each of them keeps the language alive by adding new words, new rhythms and new ways of being polite.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What do the three cultural areas have in common?",
+			"answer": "They all use English for daily life and keep it alive with new words and new ways of being polite.",
+			"wrong": [
+				"Only Great Britain uses English correctly and the other areas make mistakes.",
+				"They speak different languages that only partly resemble each other."
+			],
+			"explanation": "Englisch ist ein Verbund von Varietäten. Keine Variante ist die richtige, und die Gebiete bleiben untereinander verständlich."
+		},
+		"takeaway": "Englisch als Verbund von Varietäten verstehen: Wortwahl, Schreibweise und Sprechweise verraten den Kulturrraum. Vergleiche, statt eine Variante zur Norm zu erklären.",
+		"practice": [
+			{
+				"prompt": "Students in Great Britain often learn the British ___ and the American spelling of the same word. (Schreibweise)",
+				"answers": [
+					"spelling"
+				],
+				"feedback": "spelling meint die Schreibweise, nicht die Aussprache."
+			},
+			{
+				"prompt": "Each of the three areas uses English for its own daily life, so the language stays ___. (lebendig)",
+				"answers": [
+					"alive"
+				],
+				"feedback": "alive überträgt das Bild vom lebendigen Sprachgebrauch."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Compare two English areas from the text. For each of them, name one word, one everyday habit and one thing you could get wrong as a learner.",
+				"model": "In Great Britain, an official government website explains things in plain words, and students often see two spellings of the same word in one lesson. In the United States, a public service portal asks for an identification number before it explains any benefit, which can feel bureaucratic to a visitor. A German learner can get two things wrong here: the spelling of colour and color, and the expectation that an official portal will give a short answer without any form.",
+				"criteria": [
+					"Für beide Gebiete werden je ein Wort, eine Alltagsgewohnheit und ein typischer Irrtum benannt.",
+					"Die Beispiele stammen aus dem Material und werden nicht frei erfunden.",
+					"Der Vergleich macht deutlich, dass die Unterschiede Regeln haben und keine Fehler sind."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are asked to introduce your own English to students from another country. Write a short answer of about one hundred and twenty words in which you explain which variety you use, what learners often get wrong about it, and what you think about the claim that one variety is the correct one.",
+				"model": "I mainly use the variety I learned at school, which follows British spelling and a fairly clear pronunciation. People often get two things wrong: they think that written English has to sound the way it is written, and they expect the same word to mean the same thing in every country. Both expectations are wrong, because each area uses English for its own daily life. In my view, the claim about a correct variety is not useful, since it turns a living language into a test of correctness. A better goal is to understand several varieties and to know which one you are using and why.",
+				"criteria": [
+					"Die eigene Varietät wird benannt und mit einer konkreten Eigenschaft erklärt.",
+					"Zwei typische Irrtümer von Lernenden werden unterschieden und begründet.",
+					"Die eigene Sichtweise ist klar formuliert und begründet und nicht nur behauptet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Varietät, Wortwahl oder Haltung?",
+				"pieces": [
+					{
+						"id": "variety",
+						"label": "British and US",
+						"note": "Die Varietät benennt den Kulturrraum."
+					},
+					{
+						"id": "word",
+						"label": "Colour and color",
+						"note": "Die Wortwahl zeigt die Varietät."
+					},
+					{
+						"id": "view",
+						"label": "One is correct?",
+						"note": "Die Haltung prüft die eigene Meinung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "word",
+					"label": "Colour and color",
+					"explanation": "Die Wortwahl zeigt die Varietät."
+				},
+				{
+					"answer": "view",
+					"label": "One is correct?",
+					"explanation": "Die Haltung prüft die eigene Meinung."
+				},
+				{
+					"answer": "variety",
+					"label": "British and US",
+					"explanation": "Die Varietät benennt den Kulturrraum."
+				}
+			]
+		}
+	}
+]

@@ -1,0 +1,445 @@
+[
+	{
+		"id": "efos11-text-tools",
+		"stage": "texts-media",
+		"title": "Work through a text with a dictionary",
+		"skill": "Sachtexte mit Hilfsmitteln erschließen, erst Globalverständnis und Argumentationsaufbau, dann Details und Wortschatz.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Beim Erschließen eines authentischen Textes trennst du Globalverständnis und Detailarbeit. Zuerst liest du auf der Makroebene: Thema, Textsorte, Argumentationsaufbau und Haltung. Erst wenn diese Ebene steht, lohnen sich Detailfragen und das Wörterbuch.",
+			"Ein Wörterbuch arbeitest du gezielt ein: Vermutung aus dem Kontext bilden, dann Definition und Beispiel prüfen, dann die passende Form in den Satz einsetzen. Nicht jedes seltene Wort ist für deine Aufgabe wichtig, und die Zeit für die Suche gehört in ein festes Budget.",
+			"Typische Falle: Du liest von vorn bis hinten Wörter für Wörter und verlierst dabei den roten Faden. Oder du markierst jedes Fachwort, auch wenn es für die Argumentation keine Rolle spielt."
+		],
+		"material": "A repair workshop in a small town lends tools and teaches visitors how to fix everyday objects instead of throwing them away. Many visitors have never opened a device before, so every session begins with a short demonstration of the tool that will be used. Some objects are refused: anything with a swollen battery is put aside, because a damaged battery can ignite and only a specialist should handle it. The workshop also keeps a shelf of spare screws, buttons and cables that visitors have donated and nobody needs any more. In return, visitors pay a small fee that covers the rent of the hall, and the volunteers keep the rest for tools that wear out. The rules are explained at the door, and a notice above the workbench lists what the afternoon will cover.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How should you read this text with a dictionary?",
+			"answer": "First for the topic and the structure, then for details and hard words.",
+			"wrong": [
+				"Word by word from the first line.",
+				"Only for the rules at the end."
+			],
+			"explanation": "Das Globalverständnis kommt vor der Detailarbeit, und das Wörterbuch gehört in die zweite Phase."
+		},
+		"takeaway": "Erst Globalverständnis und Argumentationsaufbau, dann Detailarbeit; das Wörterbuch kommt gezielt und mit einer Vermutung davor.",
+		"practice": [
+			{
+				"prompt": "The ___ idea of the text comes before the difficult details.",
+				"answers": [
+					"main"
+				],
+				"feedback": "Globalverständnis meint Thema und Struktur zuerst."
+			},
+			{
+				"prompt": "Use the context to guess the meaning ___ you look up the word.",
+				"answers": [
+					"before"
+				],
+				"feedback": "Eine Vermutung vor dem Nachschlagen spart Zeit und trainiert das Lesen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Work through the text in three steps: name the topic, describe the order of the paragraphs, and explain two hard words with the help of the context.",
+				"model": "Topic: how a repair workshop works. Order: the idea of repair, the dangerous exception, the practical rules at the end. Words: refuse, here not accept the object, and ignite, catch fire. Both words were clear enough from the context, and only ignite needed the dictionary for the pronunciation.",
+				"criteria": [
+					"Thema und Reihenfolge der Absätze werden getrennt von der Erklärung der Wörter benannt.",
+					"Jedes schwierige Wort wird mit einer konkreten Textstelle begründet.",
+					"Es bleibt erkennbar, welches Wort wirklich nachgeschlagen wurde und welches aus dem Kontext klar war."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You have an authentic article about waste and recycling at school. Plan the first ten minutes of reading and what you will look up afterwards.",
+				"model": "First ten minutes: title, first and last paragraph, the key terms, my own guess at the argument. Afterwards: two hard words, one number and one opinion. I write my guess down before the dictionary and correct it afterwards, so I can see how far I was right.",
+				"criteria": [
+					"Die Lesezeit ist in eine Globalphase und eine Detailphase geteilt.",
+					"Die Vokabelsuche ist begrenzt und knüpft an eine konkrete Frage an.",
+					"Der eigene Lösungsversuch wird vor dem Nachschlagen festgehalten und danach korrigiert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Lesephasen: was kommt zuerst?",
+				"pieces": [
+					{
+						"id": "global",
+						"label": "Topic first",
+						"note": "Thema und Textsorte stehen am Anfang."
+					},
+					{
+						"id": "structure",
+						"label": "Argument order",
+						"note": "Der Aufbau trägt die Detailfragen."
+					},
+					{
+						"id": "detail",
+						"label": "Hard words",
+						"note": "Wörterbuch und Details kommen danach."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "detail",
+					"label": "Two hard words",
+					"explanation": "Die Detailarbeit beginnt nach dem Globalverständnis."
+				},
+				{
+					"answer": "global",
+					"label": "Read topic first",
+					"explanation": "Thema und Textsorte bestimmen alles Weitere."
+				},
+				{
+					"answer": "structure",
+					"label": "Map the order",
+					"explanation": "Der Argumentationsaufbau leitet das Detaillesen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-outline-arguments",
+		"stage": "texts-media",
+		"title": "Build an outline before you write",
+		"skill": "Vor dem Schreiben eine Arbeitsgrundlage erstellen, Argumente nach Relevanz ordnen und das Gegenargument einbauen.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-sdgs"
+		],
+		"paragraphs": [
+			"Eine Arbeitsgrundlage ist die Brücke zwischen deinen Gedanken und dem Text. Mit ihr trennst du Position, Argumente, Belege und Gegenargument, bevor du flüssig formulierst. Ohne sie erfindest du beim Schreiben Argumente, die du gar nicht belegen kannst.",
+			"Zwei bewährte Formen sind eine Mindmap, die vom Thema zu den Argumenten zweigt, und eine Pro-und-Kontra-Liste, die die stärksten Punkte beider Seiten sammelt. Beide enden mit einer Reihenfolge: Was überzeugt die Zielgruppe am stärksten, und was kommt erst nach dem Gegenargument?",
+			"Typische Falle: Du sammelst nur Argumente, die deine Meinung stützen, und sortierst nach dem Prinzip Hoffnung. Der beste Schutz gegen Einseitigkeit ist das stärkste Gegenargument, nicht das schwächste."
+		],
+		"material": "Draft notes for a short speech on free public transport. The city would lose ticket revenue and would have to pay more from its budget. Low income families would travel more often, and students who live far away would benefit most. Drivers without a car have no alternative and would save money. Traffic could fall if more people left their cars at home. Bus drivers would need better conditions, because more passengers mean more work. Parking spaces could become cycle lanes. Someone should ask what happens to people who still need a ticket for the night bus. The notes mix strong points with weak ones, they do not say which side the speaker supports, and the counterargument is missing. The main question is still open: should the city keep a ticket system for every journey or only for some?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What is missing from these draft notes?",
+			"answer": "An order, a clear position and the counterargument.",
+			"wrong": [
+				"More technical terms.",
+				"A longer list of figures."
+			],
+			"explanation": "Eine Arbeitsgrundlage sortiert nach Relevanz, legt die Position fest und enthält das Gegenargument."
+		},
+		"takeaway": "Arbeitsgrundlage: Argumente sammeln, nach Relevanz ordnen, Position und Gegenargument festlegen, dann erst schreiben.",
+		"practice": [
+			{
+				"prompt": "A working plan sorts the arguments by ___ and logical build-up.",
+				"answers": [
+					"relevance"
+				],
+				"feedback": "Die Relevanz entscheidet, welches Argument zuerst kommt."
+			},
+			{
+				"prompt": "Include the counterargument so that readers can see both ___.",
+				"answers": [
+					"sides"
+				],
+				"feedback": "Beide Seiten sichtbar zu machen ist der Zweck des Gegenarguments."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Turn the draft notes into an outline with four parts: position, two main arguments, counterargument, conclusion.",
+				"model": "Position: free transport is fair, but it needs a clear rule. Main arguments: access for people without a car, and less traffic if people leave the car at home. Counterargument: the city loses revenue and the drivers carry more work. Conclusion: introduce a night ticket and test the idea in one district first.",
+				"criteria": [
+					"Die Position wird als eigene Haltung formuliert und nicht als Kompromiss zwischen den Notizen versteckt.",
+					"Die beiden Hauptargumente sind nach Relevanz geordnet und mit einem Beleg aus den Notizen versehen.",
+					"Das Gegenargument ist als eigener Block erkennbar und wird nicht nur erwähnt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Exam task with forty minutes on the question: Should students be paid for their work during a company placement? Prepare an outline with a position, two arguments, one counterargument and a weighing.",
+				"model": "Position: a small payment makes the placement more fair. Argument one: students cover real costs for travel and food. Argument two: the payment shows that the work is valued. Counterargument: small companies cannot pay much. Weighing and conclusion: a symbolic amount plus travel costs is possible for most firms, so the rule should be clear from the start.",
+				"criteria": [
+					"Die Gliederung nennt die Fragestellung und die eigene Haltung vor den Argumenten.",
+					"Jedes Argument steht mit einem Beleg aus der Fragestellung da und ist von den anderen getrennt.",
+					"Das Gegenargument wird gewichtet, und die Abwägung endet in einer klaren Schlussfolgerung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Bausteine einer Arbeitsgrundlage",
+				"pieces": [
+					{
+						"id": "position",
+						"label": "My position",
+						"note": "Die Haltung steht vor den Argumenten."
+					},
+					{
+						"id": "arguments",
+						"label": "Strong arguments",
+						"note": "Die Relevanz entscheidet die Reihenfolge."
+					},
+					{
+						"id": "counter",
+						"label": "Counterargument",
+						"note": "Das stärkste Gegenargument schützt die Argumentation."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "arguments",
+					"label": "Sort by relevance",
+					"explanation": "Die Reihenfolge nach Relevanz macht die Linie erkennbar."
+				},
+				{
+					"answer": "counter",
+					"label": "Add the counter",
+					"explanation": "Das stärkste Gegenargument gehört in die Gliederung."
+				},
+				{
+					"answer": "position",
+					"label": "Your position",
+					"explanation": "Ohne Haltung bleibt die Gliederung unverbindlich."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-argumentative-text",
+		"stage": "texts-media",
+		"title": "Write an argumentative text",
+		"skill": "Einen argumentativen Text gliedern, Argumente mit Belegen stützen, ein Gegenargument abwägen und kohärent verbinden.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"un-climate"
+		],
+		"paragraphs": [
+			"Ein argumentativer Text vertritt eine Position, und das merkt man an jedem Absatz. Die Einleitung stellt die Fragestellung vor und nennt die eigene Haltung; jeder weitere Absatz trägt genau ein Argument mit Beleg.",
+			"Der Aufbau ist schrittweise: These, Beleg, Gegenargument, Abwägung und Schlussfolgerung. In der Abwägung entscheidest du, wie stark das Gegenargument ist, und das darf offen im Text stehen. Verbindungswörter wie however, therefore und in contrast tragen die Kohärenz.",
+			"Typische Falle: Du zählst Beispiele auf, ohne sie einzuordnen, oder du verschweigst das Gegenargument, weil es unbequem ist. Beides schwächt die Argumentation schneller als ein kurzer, ehrlicher Einwand."
+		],
+		"material": "A starting text for a discussion. The canteen at a technical college has replaced its old heating system, planted trees along the entrance and started a repair club. The school council argues that these projects pay off: heating costs have fallen, students learn practical skills in the repair club, and the trees will cool the yard in summer. Some students would rather have new computers or a bigger library. A short note from the council adds that the heating work was expensive but will be cheaper over the years, that the trees need a long time to grow, and that the repair club runs with two teachers and one free afternoon each week. Suggested outline: an introduction with the question and your own position, two arguments for the projects with evidence from the text, one argument against with a reply, a sentence that weighs up the strongest point against you, and a short conclusion.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the introduction of an argumentative text do?",
+			"answer": "It names the question and the position of the writer.",
+			"wrong": [
+				"It lists every example.",
+				"It repeats the title word for word."
+			],
+			"explanation": "Ohne Fragestellung und Haltung hat der Text keinen Zielpunkt für den Leser."
+		},
+		"takeaway": "Einleitung mit Fragestellung, Argumente mit Beleg, Gegenargument mit Abwägung, Schlussfolgerung und kohärente Verknüpfung.",
+		"practice": [
+			{
+				"prompt": "In the weighing sentence you name the counterargument and then give your ___.",
+				"answers": [
+					"verdict"
+				],
+				"feedback": "Das Urteil macht die Abwägung sichtbar."
+			},
+			{
+				"prompt": "Linking words such as however or therefore help the reader to ___ the steps.",
+				"answers": [
+					"follow"
+				],
+				"feedback": "Verknüpfungswörter zeigen die argumentative Linie."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Write the introduction and the first body paragraph for the discussion in the material.",
+				"model": "Should a technical college spend its budget on trees and a repair club, or on computers and a library? The council believes that these projects pay off, and I partly agree with that view. The strongest argument is the one about running costs: the heating system was expensive, but the council reports that it will be cheaper over the years. This matters, because a college has to plan for years, not only for one budget.",
+				"criteria": [
+					"Die Einleitung nennt die Fragestellung und die eigene Haltung in klaren Sätzen.",
+					"Der erste Absatz trägt genau ein Argument, und dieses Argument ist mit einem Beleg aus dem Ausgangstext verbunden.",
+					"Der Übergang vom ersten zum nächsten Schritt ist sprachlich markiert und inhaltlich nachvollziehbar."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Exam task. Write the full argumentative text on the question: Should phones be banned during lessons? Use an introduction, two arguments, a counterargument, a weighing and a conclusion.",
+				"model": "Should phones be banned during lessons? In my view they should be, because they take attention away from the course. My first argument is concentration, since a message that arrives in class is hard to ignore, and my second argument is fairness, because students who do not use their phones are interrupted by those who do. The strongest point against the ban is that a phone can be needed for a medical reason. Nevertheless a rule with a clear exception is better than a rule without one, so phones should stay in the bag during lessons.",
+				"criteria": [
+					"Alle fünf Schritte des Textes sind erkennbar und in sinnvoller Reihenfolge angeordnet.",
+					"Jedes Argument ist mit einem Beleg oder einer Begründung ausgearbeitet und nicht nur benannt.",
+					"Die Abwägung benennt das stärkste Gegenargument und endet in einer begründeten Schlussfolgerung."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Textbausteine: was gehört wohin?",
+				"pieces": [
+					{
+						"id": "introduction",
+						"label": "Question + stance",
+						"note": "Die Einleitung nennt Fragestellung und Haltung."
+					},
+					{
+						"id": "argument",
+						"label": "Argument + proof",
+						"note": "Jeder Absatz trägt ein Argument mit Beleg."
+					},
+					{
+						"id": "counter",
+						"label": "Counter + verdict",
+						"note": "Gegenargument und Abwägung stärken den Text."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "introduction",
+					"label": "Your stance",
+					"explanation": "Die Einleitung setzt den Zielpunkt des Textes."
+				},
+				{
+					"answer": "argument",
+					"label": "Argument + proof",
+					"explanation": "Jeder Absatz bleibt bei einem Argument."
+				},
+				{
+					"answer": "counter",
+					"label": "Reply and weigh",
+					"explanation": "Das Gegenargument wird beantwortet und abgewogen."
+				}
+			]
+		}
+	},
+	{
+		"id": "efos11-research-check",
+		"stage": "texts-media",
+		"title": "Research and check what you find",
+		"skill": "Recherchestrategien anwenden, Quellen kritisch prüfen und wesentliche Informationen gezielt herausfiltern.",
+		"bindings": [
+			"3"
+		],
+		"sourceIds": [
+			"lehrplan",
+			"fullfact",
+			"bbc-news"
+		],
+		"paragraphs": [
+			"Recherche beginnt mit der Frage und nicht mit der Suchmaschine. Du formulierst Suchbegriffe, suchst nach Quellenarten, die zur Frage passen, und hältst Datum, Urheber und genauen Wortlaut jeder Information fest, damit du sie später prüfen kannst.",
+			"Prüfen heißt vergleichen: Eine Zahl wird in der Originalquelle nachgeschlagen, ein Zitat wird im Volltext gesucht, eine Behauptung wird an einer unabhängigen Stelle gegengeprüft. Am Ende filterst du: Was beantwortet meine Frage, was ist Nebensache, und was ist unsicher?",
+			"Typische Falle: Du übernimmst die Formulierung einer Überschrift, ohne die Quelle zu prüfen. Ebenso problematisch ist eine Zahl, die sich auf eine andere Gruppe oder ein anderes Jahr bezieht."
+		],
+		"material": "A research task: how many hours do students spend on screen time per day? Start with the official statistics office for the numbers, then read a news report that interprets them, and finish with an independent fact check that looks at the claim behind the headline. Write down the date, the author and the exact wording of every figure you want to use. In this small example, two headlines use the same number for two different groups, one article quotes a survey of parents instead of students, and the official table explains the difference in a footnote. Before you write, ask three questions: Which figure belongs to my question? Where does it come from? What does the source not say?",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why do you record the date and the exact wording of a figure?",
+			"answer": "So that you can check the claim and quote it correctly.",
+			"wrong": [
+				"To make the list look complete.",
+				"Because every source gives the same number."
+			],
+			"explanation": "Nur Datum und genauer Wortlaut machen eine Angabe überprüfbar und zitierfähig."
+		},
+		"takeaway": "Recherche heißt: Suchbegriffe festlegen, Quellenart wählen, Datum und Wortlaut notieren, Zahlen in der Originalquelle prüfen und Kernaussagen filtern.",
+		"practice": [
+			{
+				"prompt": "A good search uses specific ___ instead of a whole sentence.",
+				"answers": [
+					"terms",
+					"keywords"
+				],
+				"feedback": "Kurze, genaue Begriffe führen schneller zur gesuchten Quelle."
+			},
+			{
+				"prompt": "To check a figure, go back to the ___ source.",
+				"answers": [
+					"original",
+					"primary"
+				],
+				"feedback": "Die Originalquelle entscheidet, welche Zahl gilt."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Do the small research task from the material: list the source types, name the figure you would keep and the figure you would drop.",
+				"model": "Sources: the official statistics office for the number, the news report for the interpretation, the fact check for the claim behind the headline. Keep: the figure for students from the official table, checked against the footnote. Drop: the headline figure that mixes parents and students, because the groups are different. Date and author are noted for each source.",
+				"criteria": [
+					"Jede Quelle wird einer Aufgabe zugeordnet, statt in eine allgemeine Rangliste von gut und schlecht zu passen.",
+					"Die behaltene Angabe wird mit der Originalquelle und dem zugehörigen Datum belegt.",
+					"Die verworfene Angabe wird mit einem konkreten Grund verworfen, nicht pauschal bezweifelt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Exam task. You have to research the claim that students who sleep less learn less. Write a search plan with three search terms, three source types and two checks.",
+				"model": "Search terms: sleep duration and exam results, sleep and learning in secondary school, sleep and grades research. Source types: a study from a university or a public research body, a report of a school or health office, and an independent article that checks popular claims. Checks: the same figure in the original study, and the group that was actually measured.",
+				"criteria": [
+					"Die drei Suchbegriffe sind knapp, fachlich genau und als Begriffe formuliert.",
+					"Zu jeder Quelle steht die Frage, die sie beantworten soll.",
+					"Die beiden Prüfschritte benennen konkret, was überprüft wird und wo."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Recherche: suchen, prüfen, filtern",
+				"pieces": [
+					{
+						"id": "terms",
+						"label": "Search terms",
+						"note": "Klare Begriffe führen schneller zum Ziel."
+					},
+					{
+						"id": "check",
+						"label": "Check the source",
+						"note": "Die Originalquelle entscheidet, was gilt."
+					},
+					{
+						"id": "filter",
+						"label": "Keep what fits",
+						"note": "Nur Informationen zur eigenen Frage bleiben."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "filter",
+					"label": "Keep what fits",
+					"explanation": "Die Fragestellung sortiert das gefundene Material."
+				},
+				{
+					"answer": "check",
+					"label": "Check the source",
+					"explanation": "Zahlen und Zitate werden an der Quelle geprüft."
+				},
+				{
+					"answer": "terms",
+					"label": "Your search terms",
+					"explanation": "Gezielte Suchbegriffe sparen Zeit und schaffen Übersicht."
+				}
+			]
+		}
+	}
+]
