@@ -57,10 +57,12 @@ Datenarten. Die App liest, bewertet und sendet die Texte nicht.
 ## ZAM-Zelle
 
 `cell.json` hat 29 Atome und 87 Karten (je zwei Schnellkarten und eine
-Synthesekarte), jede mit Verweis auf ihre Lektion. Der Vorschlag zur
-Übernahme alter `de-by`-Karten in `replaces-de-by.json` ist nicht freigegeben;
-die Zelle deklariert deshalb keine `replaces`.
+Synthesekarte), jede mit Verweis auf ihre Lektion. Zwei Karten übernehmen
+mit `replaces` die Lernverläufe alter Karten der Gymnasium-13-Zelle zur
+Nachkriegszeit (J01 Grundgesetz, J03 Beitritt und Zwei-plus-Vier-Vertrag);
+die beiden Sammelkarten J02 und J04 bleiben aktiv. Thomas hat diese
+Zuordnung am 8. Dezember 2026 freigegeben (`replaces-de-by.json`).
 
 ```sh
-ZAM_CORE=<file URL von zam-core/dist/index.js> node scripts/validate-cell.mjs
+ZAM_CORE=<file URL von zam-core/dist/index.js> node scripts/validate-migration.mjs
 ```

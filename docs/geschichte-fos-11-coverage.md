@@ -91,21 +91,29 @@ Geprüft: `tests/fixtures/curriculum/` in zam-os/zam auf Commit
   `geschichte-gymnasium-10` ersetzt; die Grade-11-Zelle gehört zu
   `geschichte-gymnasium-8`.
 
-[`replaces-de-by.json`](../geschichte-fos-11/replaces-de-by.json) ist ein
-**Vorschlag** (`status: "proposal-only"`, `approved: null`) für die vier
-Karten der Grade-13-Zelle; der Schnappschuss liegt byte-genau in
+[`replaces-de-by.json`](../geschichte-fos-11/replaces-de-by.json) ordnet die
+vier Karten der Grade-13-Zelle zu (`status: "approved"`, `approved:
+"2026-12-08"`); der Schnappschuss liegt byte-genau in
 `tests/fixtures/` (SHA-256
 `877bfc33ab6931eb13163758edfb8848692f89dbc840e1c22c7caf6db3d84df6`).
 
-| Alte Karte | Kat. | Vorschlag | Begründung |
+| Alte Karte | Kat. | Zuordnung | Begründung |
 | --- | --- | --- | --- |
 | J01 Verkündung des Grundgesetzes (23. Mai 1949) | A | `g11f-doppelte-staatsgruendung-grundgesetz` | gleicher Abruf: das Datum |
 | J02 Synthese Potsdam bis Mauerbau | C | aktiv lassen | auf mehrere Karten verteilt |
 | J03 Beitritt nach Art. 23 GG und Zwei-plus-Vier-Vertrag | A | `g11f-friedliche-revolution-einheit-beitritt` | gleicher Abruf mit gleicher zweiteiliger Antwort |
 | J04 Synthese Ostpolitik bis Einheit | C | aktiv lassen | auf mehrere Karten verteilt |
 
-Offene Frage an Thomas: Darf ein FOS-Paket Lernverläufe einer
-Gymnasium-Zelle übernehmen, oder bleibt die Zelle einem späteren
-Gymnasium-13-Paket vorbehalten? Bis zur Entscheidung deklariert die Zelle
-weder `replaces` noch `retired_items`; `scripts/validate-cell.mjs` und die
-Tests prüfen das.
+Die Frage, ob ein FOS-Paket Lernverläufe einer Gymnasium-Zelle übernehmen
+darf, hat Thomas am 8. Dezember 2026 im Chat zu PR 309 beantwortet: „Yes,
+take them over“ auf die Frage „May the FOS package take over cards J01 and
+J03 from the Gymnasium-13 post-war cell?“. J01 und J03 ziehen deshalb mit
+`replaces` in diese Zelle; J02 und J04 bleiben aktiv, die Zelle deklariert
+keine `retired_items`. Ein späteres Gymnasium-13-Geschichtspaket übernimmt
+J01 und J03 nicht mehr und entscheidet selbst über J02 und J04.
+
+```bash
+ZAM_CORE=<file URL> node geschichte-fos-11/scripts/validate-migration.mjs
+# Verläufe wandern unverändert, alte Karten verlassen die aktiven
+# Wiederholungen, wiederholte Installation ändert nichts, Kollision bricht ab
+```

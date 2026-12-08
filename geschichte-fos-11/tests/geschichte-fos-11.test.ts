@@ -363,26 +363,35 @@ describe("progress and publication contract", () => {
     expect(cell).not.toHaveProperty("retired_items");
   });
 
-  it("keeps the legacy mapping a proposal until Thomas approves it", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+  it("applies the approved mapping: J01 and J03 move here, J02 and J04 stay active", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-08");
+    expect(mapping.source).toContain(mapping.approved);
+    expect(mapping.source).toContain("Yes, take them over");
     expect(mapping.sources.map((source) => source.tile_id)).toEqual([
       "de-by:gymnasium-13-geschichte-nachkriegszeit-kalter-krieg-mauerfall-deutsche-einheit",
     ]);
     const ids = mapping.rows.map((row) => row.de_by_id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids).toEqual(["J01", "J02", "J03", "J04"].map((suffix) => `01K8GDG0000000000000000${suffix}`));
-    const items = cell.atoms.flatMap((atom) => atom.practice_items);
+    const items = cell.atoms.flatMap((atom) => atom.practice_items) as Array<{ slug: string; replaces?: string[] }>;
     for (const row of mapping.rows) {
+      expect(row.reason.length).toBeGreaterThan(40);
       if (row.category === "C") {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       } else {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.category).toBe("A");
+        expect(row.action).toBe("replace");
         expect(items.filter((item) => item.slug === row.academy_slug)).toHaveLength(1);
       }
     }
-    expect(items.every((item) => !("replaces" in item))).toBe(true);
+    expect(
+      items.filter((item) => item.replaces).map((item) => [item.slug, item.replaces]),
+    ).toEqual([
+      ["g11f-doppelte-staatsgruendung-grundgesetz", ["01K8GDG0000000000000000J01"]],
+      ["g11f-friedliche-revolution-einheit-beitritt", ["01K8GDG0000000000000000J03"]],
+    ]);
     expect(publication).toEqual({ schema: 1, status: "ready", version: "0.0" });
   });
 });

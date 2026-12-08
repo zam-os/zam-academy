@@ -657,10 +657,11 @@ including a West–East split view) and writing tasks on two levels
 (`geschichte_fos11_academy_progress_v1`). `node scripts/check-curriculum.mjs`
 in the package checks all 20 competences verbatim against the saved page
 (`15 implemented`, `5 supported`, `0 not found`). The cell has 29 atoms and
-87 cards. [`replaces-de-by.json`](geschichte-fos-11/replaces-de-by.json) is a
-proposal only (`approved: null`): no FOS history cells exist, and whether the
-package may take over two items of the unmapped Gymnasium Grade 13 postwar
-cell is Thomas's decision. Teacher review remains open (`version: "0.0"`).
+87 cards. No FOS history cells exist; Thomas approved on 2026-12-08 that
+the package takes over two items of the unmapped Gymnasium Grade 13 postwar
+cell ([`replaces-de-by.json`](geschichte-fos-11/replaces-de-by.json): J01 and
+J03 move with `replaces`, J02 and J04 stay active). Teacher review remains
+open (`version: "0.0"`).
 See [curriculum and legacy inventory](docs/geschichte-fos-11-coverage.md).
 
 The [Chemie 11 Fachoberschule package](chemie-fos-11/) follows the three
