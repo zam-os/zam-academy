@@ -80,6 +80,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
+| Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
@@ -287,7 +288,8 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
-# Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5367)
+# Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
+# Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -644,6 +646,27 @@ Teacher review remains open (`version: "0.1"`). See
 [curriculum and legacy inventory](docs/geschichte-gymnasium-11-coverage.md).
 
 The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lernbereiche (`B11 LB 1`–`8`, Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie — ABU) of the Bavarian LehrplanPLUS FOS 11 across 34 lessons, 34 interactive four-part SVG scenes, 16 live-updating SVG labs (three goals each), 68 two-level writing tasks (`biologie_fos11_academy_progress_v1`), and 102 linked ZAM cards (`136` unique ULIDs): scientific inquiry, validity and fpA reflection, characteristics of life, taxonomy and evolution, prokaryotic vs. eukaryotic cells, membranes and osmosis, microbiology, fermentation and hygiene, carbohydrates, lipids, proteins and balanced nutrition, cell cycle, mitosis and semiconservative replication, innate and adaptive immunity, vaccination, HIV, blood groups and allergies, plus biological lab practice (microscopy, sterile technique, photosynthesis, leaf pigments, statistics, water/soil ecology and plant systematics). Its [coverage matrix](biologie-fos-11/coverage.json) checks all 47 verbatim LehrplanPLUS rows (`31` `implemented`, `16` `supported`, `0` not found); no legacy `de-by` FOS Biology cells exist in ZAM, so the cell ships without `replaces-de-by.json` or `replaces`/`retired_items`. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/biologie-fos-11-coverage.md).
+
+The [Geschichte 11 Fachoberschule package](geschichte-fos-11/) covers all
+five Lernbereiche of the single LehrplanPLUS Fachlehrplan for every
+Ausbildungsrichtung across 29 lessons: the methods of LB 1 (text sources,
+photos, posters and statistics, cartoons, history maps, film and sound
+documents, terminology and research), the question of a new epoch (regional
+sources in Bavaria, epoch boundaries, present-day challenges), the ideologies
+of the short 20th century and the Cold War from the 14 Points to 1991,
+German history since 1945 in both states up to unification and after 1990,
+and how Germany dealt with both dictatorships, including revisionist theses.
+Each lesson has a source or category workshop, a visual (eight grammars,
+including a West–East split view) and writing tasks on two levels
+(`geschichte_fos11_academy_progress_v1`). `node scripts/check-curriculum.mjs`
+in the package checks all 20 competences verbatim against the saved page
+(`15 implemented`, `5 supported`, `0 not found`). The cell has 29 atoms and
+87 cards. No FOS history cells exist; Thomas approved on 2026-12-08 that
+the package takes over two items of the unmapped Gymnasium Grade 13 postwar
+cell ([`replaces-de-by.json`](geschichte-fos-11/replaces-de-by.json): J01 and
+J03 move with `replaces`, J02 and J04 stay active). Teacher review remains
+open (`version: "0.0"`).
+See [curriculum and legacy inventory](docs/geschichte-fos-11-coverage.md).
 
 The [Chemie 11 Fachoberschule package](chemie-fos-11/) follows the three
 LehrplanPLUS Fachlehrpläne for Chemie 11 at the FOS: Technik (T), ABU and

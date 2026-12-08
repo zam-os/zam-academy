@@ -7,7 +7,7 @@ export default defineConfig({
 	base: "/deutsch-fos-11/",
 	plugins: [viteSingleFile()],
 	server: {
-		port: 5367,
+		port: 5368,
 		strictPort: true,
 		open: false,
 	},
