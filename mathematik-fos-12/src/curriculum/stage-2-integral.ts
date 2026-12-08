@@ -31,7 +31,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Die definierende Bedingung einer Stammfunktion lautet F′ = f.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Verändere eine quadratische Funktion und berechne den zugehörigen Flächeninhalt; die Ableitungsprobe hält den Zusammenhang zur Stammfunktion fest." },
+    lab: { kind: "integral-plot" as const, intro: "Verändere eine quadratische Funktion und berechne den zugehörigen Flächeninhalt; die Ableitungsprobe hält den Zusammenhang zur Stammfunktion fest." },
     exerciseFocus: 0,
   },
   {
@@ -60,7 +60,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Ableiten von 2x³ − 2x² + 3x ergibt 6x² − 4x + 3.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Baue eine quadratische Funktion aus drei Summanden und prüfe ihren Integralausdruck auf dem gewählten Intervall." },
+    lab: { kind: "integral-plot" as const, intro: "Baue eine quadratische Funktion aus drei Summanden und prüfe ihren Integralausdruck auf dem gewählten Intervall." },
     exerciseFocus: 1,
   },
   {
@@ -68,7 +68,7 @@ const specs = [
     title: "Unbestimmtes Integral und Fachbegriffe",
     subtitle: "Integrand, Differenzial und Integrationskonstante",
     whyItMatters:
-      "Klare Begriffe verhindern, dass man eine Funktion mit einem Flächenwert oder einer Integrationsgrenze verwechselt.",
+      "Klare Begriffe verhindern, dass du eine Funktion mit einem Flächenwert oder einer Integrationsgrenze verwechselst.",
     explanation:
       "Das unbestimmte Integral ∫ f(x) dx steht für die Menge aller Stammfunktionen von f. f heißt Integrand, dx Differenzial, C Integrationskonstante. Eine integralfreie Darstellung ist der Term F(x) + C.",
     example:
@@ -89,7 +89,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Jede additive Konstante liefert eine weitere Stammfunktion derselben Ableitung.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Der Integrand bestimmt die Flächenbilanz, der fehlende Zahlenwert C spielt in Differenzen dagegen keine Rolle." },
+    lab: { kind: "integral-plot" as const, intro: "Der Integrand bestimmt die Flächenbilanz, der fehlende Zahlenwert C spielt in Differenzen dagegen keine Rolle." },
     exerciseFocus: 2,
   },
   {
@@ -118,7 +118,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Beim Vertauschen der Integrationsgrenzen kehrt sich das Vorzeichen um.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Stelle Grenzen und Integrand ein. Das Labor berechnet F(b) − F(a) und zeigt unmittelbar, wie die Grenzen die Bilanz ändern." },
+    lab: { kind: "integral-plot" as const, intro: "Stelle Grenzen und Integrand ein. Das Labor berechnet F(b) − F(a) und zeigt unmittelbar, wie die Grenzen die Bilanz ändern." },
     exerciseFocus: 1,
   },
   {
@@ -147,7 +147,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Vorzeichen der Teilintegrale können sich aufheben, obwohl die geometrische Fläche besteht.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Stelle positive und negative Flächenbilanzen her. Vergleiche das Vorzeichen des Integrals mit der Form des Graphen." },
+    lab: { kind: "integral-plot" as const, intro: "Stelle positive und negative Flächenbilanzen her. Vergleiche das Vorzeichen des Integrals mit der Form des Graphen." },
     exerciseFocus: 2,
   },
   {
@@ -176,7 +176,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Der Mittelwert ist die Integralfläche bezogen auf die Breite des Intervalls.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Vergleiche Integral und Intervalllänge. Der Readout des Mittelwerts zeigt die Höhe eines flächengleichen Rechtecks." },
+    lab: { kind: "integral-plot" as const, intro: "Vergleiche Integral und Intervalllänge. Der Readout des Mittelwerts zeigt die Höhe eines flächengleichen Rechtecks." },
     exerciseFocus: 2,
   },
   {
@@ -188,7 +188,7 @@ const specs = [
     explanation:
       "Ist v eine momentane Rate, so ist ∫ₐᵇ v(t) dt die Gesamtänderung. Wo f = F′ positiv ist, steigt F; wo f negativ ist, fällt F. Nullstellen von f mit Vorzeichenwechsel werden zu Extremstellen von F.",
     example:
-      "Eine Rate f(t) = 6 − 2t beschreibt für 0 ≤ t ≤ 3 eine noch positive, aber sinkende Menge. Der Zuwachs ist [6t − t²]₀³ = 9. Vor t = 3 steigt die zugehörige Stammfunktion, danach nur bis zur Nullstelle t = 3 mit abnehmender Steigung.",
+      "Eine Rate f(t) = 6 − 2t beschreibt für 0 ≤ t ≤ 3 einen noch positiven, aber sinkenden Zuwachs. Die Gesamtänderung ist [6t − t²]₀³ = 9. Die zugehörige Bestandsgröße steigt auf dem ganzen Intervall und erreicht bei t = 3 eine waagerechte Tangente.",
     rule:
       "Rate integrieren heißt Gesamtänderung berechnen. Das Vorzeichen des Raten-Graphen bestimmt das Monotonieverhalten jeder Stammfunktion.",
     formulas: [
@@ -205,7 +205,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "F′ = f. Wechselt f von + nach −, hat F einen Hochpunkt; bei − nach + einen Tiefpunkt.",
     },
-    lab: { kind: "poly-degree" as const, intro: "Behandle die dargestellte Funktion als Rate. Integral und Flächenbilanz zeigen die gesamte Änderung, der Vorzeichenverlauf den Verlauf einer Stammfunktion." },
+    lab: { kind: "integral-plot" as const, intro: "Behandle die dargestellte Funktion als Rate. Integral und Flächenbilanz zeigen die gesamte Änderung, der Vorzeichenverlauf den Verlauf einer Stammfunktion." },
     exerciseFocus: 0,
   },
 ].map((spec) => ({
@@ -215,7 +215,7 @@ const specs = [
   lab: spec.lab,
 }));
 
-export const STAGE_GANZRATIONAL: Stage = {
+export const STAGE_INTEGRAL: Stage = {
   id: STAGE_ID,
   stageNumber: 2,
   title: "Integralrechnung",

@@ -170,13 +170,13 @@ const specs = [
   whyItMatters:
     "Die Verknüpfung von Exponentialfunktion und Polynom tritt in Technikprozessen als Anstieg, Abklingen oder zeitlich begrenzte Belastung auf.",
   lab: {
-    kind: "space-points" as const,
+    kind: "composite-graph" as const,
     intro:
       "Verändere den linearen Faktor und den Exponenten. Der Graph, sein Funktionswert und seine Ableitung machen Produkt- und Kettenregel sichtbar.",
   },
 }));
 
-export const STAGE_VEKTOREN: Stage = {
+export const STAGE_COMPOSITE_EXPONENTIAL: Stage = {
   id: STAGE_ID,
   stageNumber: 4,
   title: "Verknüpfte Exponentialfunktionen",

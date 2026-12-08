@@ -64,13 +64,13 @@ const specs = [
   whyItMatters:
     "Qualitätskontrolle und wiederholte Ja/Nein-Entscheidungen sind typische Bernoulli-Situationen. Die Voraussetzungen müssen vor jeder Rechnung geprüft werden.",
   lab: {
-    kind: "sample-space" as const,
+    kind: "bernoulli-distribution" as const,
     intro:
       "Stelle Kettenlänge, Trefferquote und Trefferzahl ein. Die Stäbe zeigen die Bernoulli-Wahrscheinlichkeit und die Kennzahlen der Kette.",
   },
 }));
 
-export const STAGE_WAHRSCHEINLICHKEIT: Stage = {
+export const STAGE_BERNOULLI: Stage = {
   id: STAGE_ID,
   stageNumber: 6,
   title: "Bernoulli-Ketten",

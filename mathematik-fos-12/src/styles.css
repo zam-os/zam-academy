@@ -1511,6 +1511,47 @@ code {
   fill: var(--lab-shape-2);
 }
 
+.lab-vector-a {
+  stroke: var(--lab-a);
+  fill: var(--lab-a);
+  stroke-width: 3;
+}
+
+.lab-vector-b {
+  stroke: var(--lab-b);
+  fill: var(--lab-b);
+  stroke-width: 3;
+}
+
+.lab-area {
+  fill: var(--lab-fill-c);
+  stroke: var(--lab-c);
+  stroke-width: 1.5;
+}
+
+.lab-guide {
+  stroke: var(--muted);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.lab-info,
+.lab-text-label {
+  fill: var(--lab-ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lab-info-big {
+  fill: var(--lab-ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.lab-bar-emphasis {
+  fill: var(--lab-ok);
+}
+
 .lab-emoji {
   font-size: 15px;
 }

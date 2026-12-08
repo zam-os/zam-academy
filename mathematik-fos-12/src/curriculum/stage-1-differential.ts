@@ -36,7 +36,7 @@ const LESSONS = [
         "f′(x₀) = 0 ist notwendig, aber nicht hinreichend. Erst Vorzeichenwechsel oder eine weitere Bedingung entscheidet.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Verändere die Koeffizienten und die Stelle x₀. Beobachte, wie f′ den Extremwert-Kandidaten und f″ die Art des Extrempunkts erkennen lässt.",
     },
@@ -72,7 +72,7 @@ const LESSONS = [
         "Nur der Vergleich aller Kandidaten garantiert den absoluten Bestwert; ein Randpunkt kann stärker als jeder lokale Extremwert sein.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Erzeuge steigende und fallende Bereiche. Die angezeigten Werte von f, f′ und f″ helfen dir, innere Kandidaten und Randwerte getrennt zu beurteilen.",
     },
@@ -108,7 +108,7 @@ const LESSONS = [
         "Die Randwerte liefern 0, der Scheitelwert 4. Wegen Stetigkeit gibt es dazwischen keine Lücken.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Bewege die Parameter der Funktion und stelle verschiedene Bereiche ein. Lies aus Extremwerten und Randwerten ab, welcher Wertebereich entsteht.",
     },
@@ -125,7 +125,7 @@ const LESSONS = [
     explanation:
       "Übersetze die Situation in eine Zielfunktion. Lege anschließend 𝔻 aus Sachgründen fest, suche lokale und absolute Extrema und überprüfe am Ende Einheiten, Plausibilität und Randfälle.",
     example:
-      "Aus 10 m Zaun entsteht ein Rechteck mit Breite x und Länge 10 − x. Die Fläche ist A(x) = x(10 − x) auf 0 ≤ x ≤ 10. A′(x) = 10 − 2x wird bei x = 5 null. Dort liegt mit A(5) = 25 m² das Maximum.",
+      "Aus 10 m Zaun entsteht ein vollständig rechteckiges Gehege mit Breite x und Länge 5 − x. Die Fläche ist A(x) = x(5 − x) auf 0 ≤ x ≤ 5. A′(x) = 5 − 2x wird bei x = 2,5 null. Dort liegt mit A(2,5) = 6,25 m² das Maximum.",
     rule:
       "Eine Extremwertaufgabe endet erst mit Sachbezug: Definitionsmenge nennen, absoluten Bestwert vergleichen, Einheit angeben und Plausibilität prüfen.",
     formulas: [
@@ -144,7 +144,7 @@ const LESSONS = [
         "Der rechnerisch gefundene Wert muss im Modell liegen, absolut bestmöglich sein und zur Situation passen.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Verwende den Graphen als Zielfunktion. Suche Stellen mit gewünschter Änderungsrate und kontrolliere, ob die Werte im Modellbereich liegen.",
     },
@@ -181,7 +181,7 @@ const LESSONS = [
         "f″ ist die Steigung von f′. Ein negatives f″ bedeutet fallende Steigung und damit Rechtskrümmung von f.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Verfolge f′ und f″ an derselben Stelle. Finde Punkte mit steigender und fallender Änderungsrate und damit unterschiedliche Krümmung.",
     },
@@ -217,7 +217,7 @@ const LESSONS = [
         "Der Extremwert der Funktion kann nur bei x₀ liegen, wenn x₀ zur Definitionsmenge gehört; andernfalls entscheiden die Ränder.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Ein Koeffizient übernimmt die Rolle des Parameters. Beobachte, wie sich Lage und Vorzeichen der Änderungsrate verschieben und wann ein Randwert gewinnt.",
     },
@@ -253,7 +253,7 @@ const LESSONS = [
         "Eine Steigung ist ein Wert der ersten Ableitung an der genannten Stelle.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Setze Koeffizienten und lies Funktionswert, Steigung und Krümmung ab. So kannst du jede Bedingung am Term unmittelbar prüfen.",
     },
@@ -289,7 +289,7 @@ const LESSONS = [
         "f steigt vor dem Zeichenwechsel und fällt danach; daraus folgt ein relativer Hochpunkt.",
     },
     lab: {
-      kind: "mapping" as const,
+      kind: "polynomial-graph" as const,
       intro:
         "Vergleiche f(x₀), f′(x₀) und f″(x₀). Ziehe aus Vorzeichen und Nullstellen Schlüsse und prüfe die passende Graphskizze.",
     },
@@ -302,7 +302,7 @@ const LESSONS = [
   ),
 );
 
-export const STAGE_FUNKTIONEN: Stage = {
+export const STAGE_DIFFERENTIAL: Stage = {
   id: STAGE_ID,
   stageNumber: 1,
   title: "Vertiefte Differenzialrechnung",

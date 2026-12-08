@@ -61,11 +61,19 @@ um Integrale, Exponentialfunktionen, Raumgeometrie sowie Binomial- und
 Testverfahren. Inhalte aus Gymnasium M13 wie Kugeln, Normalverteilung,
 uneigentliche Integrale oder Rotationskörper liegen außerhalb des FOS-12-Plans.
 
-**Interaktionen.** Acht Laborfamilien zeigen Funktions- und Ableitungswerte,
-Integrale, exponentielle Verläufe, Produktfunktionen, Richtungsvektoren,
-Binomialstäbe und Ablehnungsbereiche. Jeder Aufbau beginnt mit keinem erfüllten
-Ziel; die Tests durchsuchen den gesamten erlaubten Regler-Raster und belegen
-für jedes der drei Ziele pro Lektion einen erreichbaren Zustand.
+**Interaktionen.** Acht fachliche Laborfamilien zeigen Funktions- und
+Ableitungswerte, Integrale, exponentielle Verläufe, Produktfunktionen,
+dreidimensionale Richtungsvektoren, Binomialstäbe und Ablehnungsbereiche. Die
+48 Labordefinitionen besitzen lektionsspezifische Zielsignaturen; Funktions- und
+Raumdiagramme haben ziehbare Punkte. Jeder Aufbau beginnt mit keinem erfüllten
+Ziel; die Tests durchsuchen das erlaubte Regler-Raster und belegen für jedes
+der drei Ziele pro Lektion einen erreichbaren Zustand.
+
+**Aufgaben.** Jede der 48 Lektions-IDs besitzt eigene Level-1- und
+Level-2-Logik. Der Transferstand wechselt in Sachkontext, Gegenprobe,
+Bedingungsaufgabe oder vollständige Entscheidung. Raumaufgaben verwenden
+3D-Koordinaten und Ebenen, Stochastik kumulierte Bereiche und Hypothesentests
+konkrete Ablehnungsbereiche.
 
 ## ZAM und Bestandsabgleich
 
@@ -96,11 +104,11 @@ npm run package:zip
 node scripts/verify-release.mjs
 ```
 
-Ergebnis: Typprüfung ohne Befund; 155 Tests grün; 76 wortgleiche
+Ergebnis: Typprüfung ohne Befund; 158 Tests grün; 76 wortgleiche
 Kompetenzerwartungen, 0 fehlend, und beide Snapshot-Hashes stimmen. Die
 Root-Suite hat 86/86 Tests bestanden; die Zellvalidierung meldet 48 Atome und
 144 Karten, die zweite Installation verändert die Bibliothek nicht. Der
-Katalog enthält 189 Zellen. `dist/index.html` hat 170,08 kB, das Offline-ZIP
+Katalog enthält 189 Zellen. `dist/index.html` hat 214,21 kB, das Offline-ZIP
 enthält dieselbe Einzeldatei und `verify-release.mjs` bestätigt den Abschluss.
 
 **Gebaute App.** Headless Chrome hat alle 48 Lektionen auf Level 1 und 2 in
@@ -109,4 +117,7 @@ erwarteten Lektionstitel, das Labor-SVG, die Aufgabenstellung und das Level;
 `NaN`, `undefined`, `Infinity` und doppelt codierte Entities fehlten im gerenderten
 `<main>`. Lernpfad, Formelsammlung sowie je eine T- und NT-Lektion wurden zudem
 als Bildschirmfotos in Hell und Dunkel betrachtet; die Achsen, Stabdiagramme,
-Aufgaben und Navigation waren in beiden Schemata sichtbar.
+Aufgaben und Navigation waren in beiden Schemata sichtbar. Nach den Reviews
+wurde zusätzlich `r5-lage-schnitt` mit 3D-Richtungen, Reglergriffen,
+kontrastierender Infobox und sichtbaren Aufgaben in Hell/Dunkel geprüft;
+`h1-testidee` zeigt im Dunkelmodus einen differenzierten Ablehnungsbereich.

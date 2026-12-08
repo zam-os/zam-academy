@@ -142,13 +142,13 @@ const specs = [
   whyItMatters:
     "Hypothesentests strukturieren Entscheidungen in Qualitätskontrolle und Umfragen. Fehlinterpretationen können die Statistik überzeugender erscheinen lassen, als sie ist.",
   lab: {
-    kind: "counting" as const,
+    kind: "hypothesis-test" as const,
     intro:
       "Stelle p₀, Alternative, Stichprobenumfang und kritischen Wert ein. Die Readouts trennen Risiko erster Art, Trennschärfe und Risiko zweiter Art.",
   },
 }));
 
-export const STAGE_KOMBINATORIK: Stage = {
+export const STAGE_HYPOTHESIS: Stage = {
   id: STAGE_ID,
   stageNumber: 8,
   title: "Hypothesen testen",

@@ -33,7 +33,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Die unabhängige Größe steht im Exponenten und verändert sich um einen festen Faktor 1,2.",
     },
-    lab: { kind: "secant" as const, intro: "Verändere Vorfaktor, Exponentenfaktor und Verschiebung. Beobachte, wann exponentielles Wachstum oder Abnahme vorliegt." },
+    lab: { kind: "exponential-graph" as const, intro: "Verändere Vorfaktor, Exponentenfaktor und Verschiebung. Beobachte, wann exponentielles Wachstum oder Abnahme vorliegt." },
     exerciseFocus: 0,
   },
   {
@@ -64,7 +64,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Die exponentielle Potenz nähert sich 0; der konstante Verschiebungswert bleibt y = −3.",
     },
-    lab: { kind: "secant" as const, intro: "Verschiebe die Funktion und ändere das Vorzeichen des Exponentenfaktors. Lies Funktionswert und Asymptote direkt ab." },
+    lab: { kind: "exponential-graph" as const, intro: "Verschiebe die Funktion und ändere das Vorzeichen des Exponentenfaktors. Lies Funktionswert und Asymptote direkt ab." },
     exerciseFocus: 1,
   },
   {
@@ -88,14 +88,14 @@ const specs = [
     quiz: {
       question: "Welche Aussage beschreibt y₀ in f(x) = a · e^(cx) + y₀?",
       options: [
-        "y₀ ist die horizontale Verschiebung und bestimmt die Asymptote y = y₀.",
+        "y₀ ist die senkrechte Verschiebung und bestimmt die Asymptote y = y₀.",
         "y₀ ist die Wachstumsbasis.",
         "y₀ ist immer die Nullstelle.",
         "y₀ hat keinen Einfluss auf den Graphen.",
       ] as [string, string, string, string],
       explanation: "Der exponentielle Summand nähert sich für eine Richtung der 0; der konstante Summand bleibt als Asymptote.",
     },
-    lab: { kind: "secant" as const, intro: "Ein einzelner Regler verändert Anfangsfaktor, Exponentenrichtung oder senkrechte Verschiebung. Prüfe jede Wirkung getrennt." },
+    lab: { kind: "exponential-graph" as const, intro: "Ein einzelner Regler verändert Anfangsfaktor, Exponentenrichtung oder senkrechte Verschiebung. Prüfe jede Wirkung getrennt." },
     exerciseFocus: 2,
   },
   {
@@ -126,7 +126,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "4 · 2^(3x − 2) = 4/4 · (2³)ˣ = 8ˣ.",
     },
-    lab: { kind: "secant" as const, intro: "Vergleiche Parameterdarstellung und e-Form numerisch. Gleiche Funktionswerte zeigen, dass die Terme äquivalent sind." },
+    lab: { kind: "exponential-graph" as const, intro: "Vergleiche Parameterdarstellung und e-Form numerisch. Gleiche Funktionswerte zeigen, dass die Terme äquivalent sind." },
     exerciseFocus: 0,
   },
   {
@@ -140,7 +140,7 @@ const specs = [
     explanation:
       "Die Höhe der Asymptote liefert y₀. Liegt der Graph darüber, ist a positiv; liegt er darunter, negativ. Wächst die Funktion betragsmäßig nach rechts, ist c positiv, andernfalls negativ bei einer Exponentialfunktion in x-Richtung.",
     example:
-      "Ein Graph nähert sich von unten y = 2 und fällt als x größer wird. Damit gilt y₀ = 2, a < 0 und für e^(cx) gilt c < 0.",
+      "Ein Graph nähert sich von unten y = 2 und steigt, wenn x größer wird. Damit gilt y₀ = 2, a < 0 und für e^(cx) gilt c < 0.",
     rule:
       "Erst die Asymptote, dann die Seite des Graphen, dann die Richtung der Änderung bestimmen.",
     formulas: [
@@ -157,7 +157,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Unter der Asymptote bedeutet negatives a; Annäherung für x → ∞ verlangt c < 0.",
     },
-    lab: { kind: "secant" as const, intro: "Erzeuge Graphen oberhalb und unterhalb der Asymptote. Formuliere aus Bild und Readouts, welche Vorzeichen zwingend sind." },
+    lab: { kind: "exponential-graph" as const, intro: "Erzeuge Graphen oberhalb und unterhalb der Asymptote. Formuliere aus Bild und Readouts, welche Vorzeichen zwingend sind." },
     exerciseFocus: 1,
   },
   {
@@ -188,7 +188,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "1 − 8/100 = 0,92; der Bestand wird in jedem Schritt mit 0,92 multipliziert.",
     },
-    lab: { kind: "secant" as const, intro: "Baue Wachstum und Abnahme als e-Funktion nach. Prüfe Funktionswerte, Änderungsrate und die sachliche Gültigkeit des Ausschnitts." },
+    lab: { kind: "exponential-graph" as const, intro: "Baue Wachstum und Abnahme als e-Funktion nach. Prüfe Funktionswerte, Änderungsrate und die sachliche Gültigkeit des Ausschnitts." },
     exerciseFocus: 2,
   },
   {
@@ -219,7 +219,7 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Logarithmieren bringt x vor die Logarithmen: x ln(2) = ln(10).",
     },
-    lab: { kind: "secant" as const, intro: "Wähle den gewünschten Funktionswert über die Parameter und prüfe die zugehörige Stelle durch Logarithmieren nach." },
+    lab: { kind: "exponential-graph" as const, intro: "Wähle den gewünschten Funktionswert über die Parameter und prüfe die zugehörige Stelle durch Logarithmieren nach." },
     exerciseFocus: 1,
   },
   {
@@ -250,12 +250,12 @@ const specs = [
       ] as [string, string, string, string],
       explanation: "Faktor 5 bleibt, die innere Ableitung −2 kommt als Faktor hinzu.",
     },
-    lab: { kind: "secant" as const, intro: "Vergleiche Funktionswert, momentane Änderungsrate und Exponentenfaktor. Berechne bei Bedarf auch den Wert eines bestimmten Integrals." },
+    lab: { kind: "exponential-graph" as const, intro: "Vergleiche Funktionswert, momentane Änderungsrate und Exponentenfaktor. Berechne bei Bedarf auch den Wert eines bestimmten Integrals." },
     exerciseFocus: 2,
   },
 ];
 
-export const STAGE_DIFFERENZIAL: Stage = {
+export const STAGE_EXPONENTIAL: Stage = {
   id: STAGE_ID,
   stageNumber: 3,
   title: "Exponentialfunktion und Logarithmus",

@@ -1,14 +1,15 @@
-import { fmt } from "../exercises/format";
+import { lessonTask } from "../exercises/lesson-tasks";
 import type { Rng } from "../exercises/rng";
 import type {
+  DifficultyLevel,
   ExerciseGenerator,
   ExerciseTask,
   LabDefinition,
+  LabGoal,
   LabKind,
   Lesson,
   Track,
 } from "../model/types";
-import { numberField } from "./helpers";
 
 export interface LessonSpec {
   id: string;
@@ -254,8 +255,16 @@ function compositeLab(spec: LessonSpec): LabDefinition {
 }
 
 function geometryLab(spec: LessonSpec): LabDefinition {
-  const dot = (v: Record<string, number>) => v.x * v.u + v.y * v.w;
-  const norm = (v: Record<string, number>) => Math.hypot(v.x, v.y);
+  const dot = (v: Record<string, number>) =>
+    v.x * v.u + v.y * v.v + v.z * v.w;
+  const norm = (v: Record<string, number>) =>
+    Math.hypot(v.x, v.y, v.z);
+  const crossNorm = (v: Record<string, number>) =>
+    Math.hypot(
+      v.y * v.w - v.z * v.v,
+      v.z * v.u - v.x * v.w,
+      v.x * v.v - v.y * v.u,
+    );
   return {
     kind: spec.lab.kind,
     title: `Labor: ${spec.title}`,
@@ -263,8 +272,10 @@ function geometryLab(spec: LessonSpec): LabDefinition {
     params: [
       range("x", "x-Koordinate von a⃗", -5, 5, 1, 0, "", 0),
       range("y", "y-Koordinate von a⃗", -5, 5, 1, 0, "", 0),
+      range("z", "z-Koordinate von a⃗", -5, 5, 1, 0, "", 0),
       range("u", "x-Koordinate von b⃗", -5, 5, 1, 0, "", 0),
-      range("w", "y-Koordinate von b⃗", -5, 5, 1, 0, "", 0),
+      range("v", "y-Koordinate von b⃗", -5, 5, 1, 0, "", 0),
+      range("w", "z-Koordinate von b⃗", -5, 5, 1, 0, "", 0),
     ],
     readouts: [
       { key: "norm", label: "|a⃗|", emphasis: true, compute: norm },
@@ -272,7 +283,15 @@ function geometryLab(spec: LessonSpec): LabDefinition {
       {
         key: "parallel",
         label: "parallel?",
-        compute: (v) => (Math.abs(v.x * v.w - v.y * v.u) < 1e-9 && norm(v) > 0 ? "ja" : "nein"),
+        compute: (v) =>
+          crossNorm(v) < 1e-9 && norm(v) > 0 && Math.hypot(v.u, v.v, v.w) > 0
+            ? "ja"
+            : "nein",
+      },
+      {
+        key: "cross",
+        label: "Fläche des Spannparallelogramms",
+        compute: crossNorm,
       },
     ],
     goals: [
@@ -287,7 +306,7 @@ function geometryLab(spec: LessonSpec): LabDefinition {
         check: (v) =>
           Math.abs(dot(v)) < 1e-9 &&
           norm(v) > 0 &&
-          Math.hypot(v.u, v.w) > 0,
+          Math.hypot(v.u, v.v, v.w) > 0,
       },
       {
         id: "gegenrichtung",
@@ -299,6 +318,8 @@ function geometryLab(spec: LessonSpec): LabDefinition {
 }
 
 function bernoulliLab(spec: LessonSpec, distribution = false): LabDefinition {
+  const cumulative = (values: Record<string, number>) =>
+    cumulativeBinomial(values.n, values.p, 0, Math.min(values.n, values.k));
   return {
     kind: spec.lab.kind,
     title: `Labor: ${spec.title}`,
@@ -324,6 +345,11 @@ function bernoulliLab(spec: LessonSpec, distribution = false): LabDefinition {
         key: "sigma",
         label: "Standardabweichung σ",
         compute: (v) => Math.sqrt(v.n * v.p * (1 - v.p)),
+      },
+      {
+        key: "cumulative",
+        label: "P(X ≤ k)",
+        compute: cumulative,
       },
     ],
     goals: distribution
@@ -404,467 +430,327 @@ function hypothesisLab(spec: LessonSpec): LabDefinition {
   };
 }
 
+function customLabGoals(id: string): LabGoal[] | undefined {
+  const value = (v: Record<string, number>) =>
+    v.a * v.x0 ** 3 + v.b * v.x0 ** 2 + v.c * v.x0;
+  const slope = (v: Record<string, number>) =>
+    3 * v.a * v.x0 ** 2 + 2 * v.b * v.x0 + v.c;
+  const curvature = (v: Record<string, number>) =>
+    6 * v.a * v.x0 + 2 * v.b;
+  const integral = (v: Record<string, number>) =>
+    (v.a / 3) * (v.right ** 3 - v.left ** 3) +
+    (v.b / 2) * (v.right ** 2 - v.left ** 2) +
+    v.c * (v.right - v.left);
+  const expValue = (v: Record<string, number>) =>
+    v.a * Math.exp(v.c * v.x0) + v.y0;
+  const expSlope = (v: Record<string, number>) =>
+    v.a * v.c * Math.exp(v.c * v.x0);
+  const compositeValue = (v: Record<string, number>) =>
+    (v.a * v.x0 + v.b) * Math.exp(v.c * v.x0);
+  const compositeSlope = (v: Record<string, number>) =>
+    (v.a + v.c * (v.a * v.x0 + v.b)) * Math.exp(v.c * v.x0);
+  const dot = (v: Record<string, number>) =>
+    v.x * v.u + v.y * v.v + v.z * v.w;
+  const length = (v: Record<string, number>) =>
+    Math.hypot(v.x, v.y, v.z);
+  const cross = (v: Record<string, number>) =>
+    Math.hypot(
+      v.y * v.w - v.z * v.v,
+      v.z * v.u - v.x * v.w,
+      v.x * v.v - v.y * v.u,
+    );
+  const goals = (
+    entries: Array<[string, string, (v: Record<string, number>) => boolean]>,
+  ): LabGoal[] =>
+    entries.map(([goalId, text, check]) => ({ id: goalId, text, check }));
+
+  if (id === "d1-relative-extrempunkte") return goals([
+    ["kandidat", "Stelle x₀ so ein, dass f′(x₀) = 0 und a ≠ 0 gilt.", (v) => v.a !== 0 && Math.abs(slope(v)) < 0.1],
+    ["hochpunkt", "Erzeuge einen Kandidaten mit f″(x₀) < 0 für einen Hochpunkt.", (v) => Math.abs(slope(v)) < 0.1 && curvature(v) < -0.1],
+    ["tiefpunkt", "Erzeuge einen Kandidaten mit f″(x₀) > 0 für einen Tiefpunkt.", (v) => Math.abs(slope(v)) < 0.1 && curvature(v) > 0.1],
+  ]);
+  if (id === "d2-rand-absolut") return goals([
+    ["linke-hälfte", "Lege x₀ in der linken Hälfte und finde f(x₀) > 4.", (v) => v.x0 < 0 && value(v) > 4],
+    ["rechte-hälfte", "Lege x₀ in der rechten Hälfte und finde f(x₀) < −4.", (v) => v.x0 > 0 && value(v) < -4],
+    ["intervallvergleich", "Stelle unterschiedliche Vorzeichen von f′ links und rechts her und vergleiche die Randkandidaten.", (v) => v.a !== 0 && v.x0 !== 0 && Math.abs(slope(v)) > 2],
+  ]);
+  if (id === "d3-wertemenge") return goals([
+    ["obergrenze", "Erzeuge einen positiven Höchstwert über 4.", (v) => value(v) > 4 && curvature(v) < 0],
+    ["untergrenze", "Erzeuge einen negativen Tiefstwert unter −4.", (v) => value(v) < -4 && curvature(v) > 0],
+    ["wertebereich", "Stelle eine Funktion mit f(x₀) > 2 und negativer Krümmung ein.", (v) => value(v) > 2 && curvature(v) < 0],
+  ]);
+  if (id === "d4-modell-extremwert") return goals([
+    ["bestwert", "Stelle einen positiven Modellwert mit kleiner Änderungsrate ein.", (v) => Math.abs(slope(v)) < 1 && value(v) > 1],
+    ["rand-na", "Erzeuge nahe bei x₀ = 3 einen negativen Wert als Gegenbeispiel zum Optimum.", (v) => v.x0 === 3 && value(v) < 0],
+    ["plausibel", "Wähle einen nichtnegativen Zielfunktionswert im Inneren x₀ zwischen −1 und 1.", (v) => Math.abs(v.x0) <= 1 && value(v) >= 0 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "d5-kruemmung-aenderungsrate") return goals([
+    ["f-links", "Stelle Linkskrümmung mit f″(x₀) > 0 ein.", (v) => curvature(v) > 0.5],
+    ["f-rechts", "Stelle Rechtskrümmung mit f″(x₀) < 0 ein.", (v) => curvature(v) < -0.5],
+    ["rate-extrem", "Finde einen Bereich, in dem f′(x₀) zwischen −3 und 0 liegt: Dort ist die Rate klein.", (v) => slope(v) > -3 && slope(v) < -0.1],
+  ]);
+  if (id === "d6-parameter-extrema") return goals([
+    ["parameter-positiv", "Wähle den Parameter a > 0 und einen inneren Tiefpunktkandidaten.", (v) => v.a > 0 && Math.abs(slope(v)) < 0.1 && curvature(v) > 0],
+    ["parameter-negativ", "Wähle den Parameter a < 0 und einen inneren Hochpunktkandidaten.", (v) => v.a < 0 && Math.abs(slope(v)) < 0.1 && curvature(v) < 0],
+    ["rand gewinnt", "Verschiebe den Parameter a so, dass bei x₀ ≥ 2 die Steigung positiv ist: Der Rand gewinnt.", (v) => v.a > 0 && v.x0 >= 2 && slope(v) > 0.1],
+  ]);
+  if (id === "d7-term-aus-bedingungen") return goals([
+    ["punkt", "Erfülle f(0) = 0 und f(1) > 0 mit passenden Koeffizienten.", (v) => v.x0 === 1 && value(v) > 0],
+    ["steigung", "Erfülle an x₀ eine Steigung von genau 2.", (v) => Math.abs(slope(v) - 2) < 0.1 && (v.a !== 0 || v.b !== 0)],
+    ["kruemmung", "Erfülle f″(x₀) = 2 mit einer nichtkonstanten Funktion.", (v) => Math.abs(curvature(v) - 2) < 0.1 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "d8-ableitungsgraphen") return goals([
+    ["f-steigt", "Wähle einen Punkt mit f′ > 0.", (v) => slope(v) > 0.5],
+    ["f-faellt", "Wähle einen Punkt mit f′ < 0.", (v) => slope(v) < -0.5],
+    ["extrem-aus-null", "Erzeuge f′ = 0 und einen Vorzeichenhinweis durch f″ ≠ 0.", (v) => Math.abs(slope(v)) < 0.1 && Math.abs(curvature(v)) > 0.5],
+  ]);
+
+  if (id === "i1-stammfunktion-nachweis") return goals([
+    ["ableiten", "Stelle einen nichtkonstanten Integranden her, dessen Ableitungsprobe sichtbar ist.", (v) => v.a !== 0 || v.b !== 0],
+    ["konstante", "Wähle a = 0 und b ≠ 0: Faktor- und Potenzregel reichen.", (v) => v.a === 0 && v.b !== 0],
+    ["positiver-wert", "Erzeuge auf dem Intervall eine positive Flächenbilanz.", (v) => integral(v) > 1],
+  ]);
+  if (id === "i2-stammfunktionen-regeln") return goals([
+    ["quadratisch", "Wähle einen quadratischen Integranden mit a ≠ 0.", (v) => v.a !== 0],
+    ["linear", "Wähle a = 0, b ≠ 0 und integriere mit der Potenzregel.", (v) => v.a === 0 && v.b !== 0],
+    ["konstant", "Wähle a = b = 0, c ≠ 0 und bestimme die Stammschar.", (v) => v.a === 0 && v.b === 0 && v.c !== 0],
+  ]);
+  if (id === "i3-unbestimmtes-integral") return goals([
+    ["schar", "Erzeuge denselben Integranden bei positivem und negativem Intervallumfang.", (v) => integral(v) !== 0 && v.a * v.c < 0],
+    ["null-integral", "Stelle ein Intervall her, dessen Flächenbilanz 0 beträgt.", (v) => Math.abs(integral(v)) < 0.1 && (v.a !== 0 || v.b !== 0 || v.c !== 0)],
+    ["fachbegriffe", "Wähle c = 0 und a oder b ungleich 0.", (v) => v.c === 0 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "i4-bestimmtes-integral") return goals([
+    ["berechnen", "Stelle ein Intervall der Länge mindestens 2,5 und einen nichtkonstanten Integranden ein.", (v) => v.right - v.left >= 2.5 && (v.a !== 0 || v.b !== 0)],
+    ["invertieren", "Erzeuge eine negative Flächenbilanz.", (v) => integral(v) < -1],
+    ["additiv", "Erzeuge zwei verschiedene Koeffizienten und eine positive Bilanz.", (v) => v.a !== 0 && v.b !== 0 && integral(v) > 1],
+  ]);
+  if (id === "i5-flaechenbilanz") return goals([
+    ["positiv", "Erzeuge eine positive Bilanz des Integranden.", (v) => integral(v) > 1],
+    ["negativ", "Erzeuge eine negative Bilanz mit nichtverschwindendem Graphen.", (v) => integral(v) < -1],
+    ["ausgleich", "Suche eine Bilanz nahe 0, obwohl f nicht identisch null ist.", (v) => Math.abs(integral(v)) < 0.1 && (v.a !== 0 || v.b !== 0 || v.c !== 0)],
+  ]);
+  if (id === "i6-mittelwert") return goals([
+    ["mittel-eins", "Stelle einen Mittelwert größer als 1 ein.", (v) => integral(v) / (v.right - v.left) > 1],
+    ["mittel-negativ", "Stelle einen Mittelwert kleiner als −1 ein.", (v) => integral(v) / (v.right - v.left) < -1],
+    ["mittel-null", "Erzeuge einen Mittelwert nahe 0 bei einem nicht konstanten Integranden.", (v) => Math.abs(integral(v)) < 0.1 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "i7-gesamt-aenderung-graph-stamm") return goals([
+    ["gesamt-positiv", "Die Rate soll insgesamt positiv sein.", (v) => integral(v) > 2],
+    ["gesamt-negativ", "Die Rate soll insgesamt negativ sein.", (v) => integral(v) < -2],
+    ["stamm-steigt", "Wähle einen Integranden mit positiver mittlerer Rate.", (v) => integral(v) / (v.right - v.left) > 0.5],
+  ]);
+
+  if (id === "e1-exponentialfunktion") return goals([
+    ["wachstum", "Stelle eine exponentielle Zunahme mit c > 0 ein.", (v) => v.a * v.c > 0.1],
+    ["abnahme", "Stelle eine exponentielle Abnahme mit c < 0 und a > 0 ein.", (v) => v.a > 0 && v.c < -0.1],
+    ["startwert", "Erzeuge bei kleinem Exponenten c einen positiven Referenzwert.", (v) => Math.abs(v.c) < 0.5 && v.a > 0 && expValue(v) > 0],
+  ]);
+  if (id === "e2-eigenschaften-graph") return goals([
+    ["oberhalb", "Lege den Graphen oberhalb seiner Asymptote.", (v) => expValue(v) - v.y0 > 2],
+    ["unterhalb", "Lege den Graphen unterhalb seiner Asymptote.", (v) => expValue(v) - v.y0 < -2],
+    ["asymptote-drei", "Verschiebe die horizontale Asymptote auf y = 3.", (v) => v.y0 === 3],
+  ]);
+  if (id === "e3-parameter-exponential") return goals([
+    ["referenz", "Stelle einen Referenzwert f(x₀) > 3 bei positivem a ein.", (v) => v.a > 0 && expValue(v) > 3],
+    ["exponent-richtung", "Ändere c so, dass die momentane Rate positiv ist.", (v) => expSlope(v) > 0.1],
+    ["senkrecht", "Verschiebe y₀ unter 0 und behalte einen nichtverschwindenden Graphen.", (v) => v.y0 < 0 && v.a !== 0],
+  ]);
+  if (id === "e4-darstellungsformen") return goals([
+    ["e-form", "Erzeuge c > 0 und lies die gleiche Wirkung im e-Exponenten ab.", (v) => v.c > 0 && v.a !== 0],
+    ["negative-e", "Erzeuge c < 0 und einen positiven Funktionswert.", (v) => v.c < 0 && expValue(v) > 0],
+    ["konstant", "Stelle einen kleinen Exponenten mit |c| < 0,3 ein.", (v) => Math.abs(v.c) < 0.3 && v.a !== 0],
+  ]);
+  if (id === "e5-graph-auslesen") return goals([
+    ["a-negativ", "Stelle a < 0 her: Der Graph liegt unter seiner Asymptote.", (v) => v.a < 0],
+    ["a-positiv", "Stelle a > 0 her: Der Graph liegt oberhalb seiner Asymptote.", (v) => v.a > 0],
+    ["annaherung", "Erzeuge c < 0 und Annäherung an die Asymptote für x → ∞.", (v) => v.c < 0 && v.a !== 0],
+  ]);
+  if (id === "e6-exponentielle-modelle") return goals([
+    ["zunahme", "Modelliere Zunahme mit positiver Änderungsrate.", (v) => expSlope(v) > 0.5],
+    ["abnahme", "Modelliere Abnahme mit negativer Änderungsrate.", (v) => expSlope(v) < -0.5],
+    ["sinnvoller-wert", "Wähle einen positiven Wert auf der beschränkten Asymptote y₀ ≥ 0.", (v) => v.y0 >= 0 && expValue(v) > 2],
+  ]);
+  if (id === "e7-logarithmus-gleichung") return goals([
+    ["zeit-suchen", "Erzeuge bei x₀ > 0 einen Funktionswert über der Asymptote.", (v) => v.x0 > 0 && expValue(v) - v.y0 > 1],
+    ["inverse-richtung", "Erzeuge c < 0 und eine Abnahme gegenüber f(0).", (v) => v.c < 0 && v.a > 0 && v.x0 > 0],
+    ["ziel-wert", "Stelle f(x₀) = 3 oder einen Wert möglichst nahe daran ein.", (v) => Math.abs(expValue(v) - 3) < 0.1],
+  ]);
+  if (id === "e8-ableitung-integral") return goals([
+    ["ableiten", "Erzeuge f′(x₀) > 1 für die natürliche Exponentialfunktion.", (v) => expSlope(v) > 1],
+    ["stammfunktion", "Erzeuge c < 0 und eine negative Änderungsrate.", (v) => v.c < 0 && v.a > 0],
+    ["sachflaeche", "Erzeuge eine positive Funktion mit |y₀| ≤ 1.", (v) => Math.abs(v.y0) <= 1 && v.a > 0 && expValue(v) > 1],
+  ]);
+
+  if (id === "k1-e-funktion") return goals([
+    ["basiswechsel", "Wähle c ≠ 0 und positive e-Äquivalenzparameter.", (v) => v.c !== 0 && v.a !== 0],
+    ["lineare-inneres", "Stelle a > 0 und b ≠ 0 ein.", (v) => v.a > 0 && v.b !== 0],
+    ["konstante", "Erzeuge |c| < 0,3 als annähernd konstante Exponentialkomponente.", (v) => Math.abs(v.c) < 0.3 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "k2-produkt-kette") return goals([
+    ["produktregel", "Erzeuge h(x₀) und h′(x₀) beide positiv.", (v) => compositeValue(v) > 0 && compositeSlope(v) > 0],
+    ["kettenregel", "Erzeuge c < 0 und nichtverschwindende Steigung.", (v) => v.c < 0 && Math.abs(compositeSlope(v)) > 0.1],
+    ["vorzeichen", "Erzeuge negative Rate trotz positivem Funktionswert.", (v) => compositeValue(v) > 0 && compositeSlope(v) < -0.1],
+  ]);
+  if (id === "k3-besondere-punkte") return goals([
+    ["null", "Wähle a x₀ + b = 0: Die e-Potenz bleibt positiv, trotzdem ist h = 0.", (v) => Math.abs(v.a * v.x0 + v.b) < 0.1 && (v.a !== 0 || v.b !== 0)],
+    ["extrem", "Erzeuge h′(x₀) = 0 an einer nichtverschwindenden Stelle.", (v) => Math.abs(compositeSlope(v)) < 0.05 && Math.abs(compositeValue(v)) > 0.1],
+    ["hochpunkt", "Erzeuge ein Maximumkriterium mit c < 0 und Wert > 0.", (v) => v.c < 0 && compositeValue(v) > 0 && Math.abs(compositeSlope(v)) < 0.05],
+  ]);
+  if (id === "k4-graph-eigenschaften") return goals([
+    ["dominanz", "Stelle c < 0 ein und prüfe den Grenzwert über x → ∞.", (v) => v.c < 0],
+    ["wachstum", "Stelle c > 0 und a ≠ 0 für unbegrenztes Wachstum ein.", (v) => v.c > 0 && v.a !== 0],
+    ["krümmung", "Wähle |c| < 0,3: Der lineare Anteil bestimmt den lokalen Verlauf.", (v) => Math.abs(v.c) < 0.3 && (v.a !== 0 || v.b !== 0)],
+  ]);
+  if (id === "k5-stammfunktion-flaeche") return goals([
+    ["nachweis", "Stelle c = 1 ein, damit Produktregel und e-Ableitung direkt prüfbar sind.", (v) => v.c === 1],
+    ["positive-flaeche", "Erzeuge h(x₀) > 0 bei c ≠ 0.", (v) => compositeValue(v) > 1 && v.c !== 0],
+    ["bilanz-negativ", "Erzeuge h(x₀) < 0 bei c ≠ 0.", (v) => compositeValue(v) < -1 && v.c !== 0],
+  ]);
+  if (id === "k6-anwendungsmodelle") return goals([
+    ["maximum", "Erzeuge im Sachbereich c < 0 und eine waagerechte Tangente.", (v) => v.c < 0 && Math.abs(compositeSlope(v)) < 0.05],
+    ["anstieg", "Erzeuge einen positiven Funktionswert mit positiver Rate.", (v) => compositeValue(v) > 0 && compositeSlope(v) > 0.1],
+    ["abklingen", "Erzeuge einen positiven Funktionswert mit negativer Rate.", (v) => compositeValue(v) > 0 && compositeSlope(v) < -0.1],
+  ]);
+
+  if (id === "r1-gerade") return goals([
+    ["richtung", "Ziehe a als Richtungsvektor auf die Länge zwischen 3 und 5.", (v) => length(v) >= 3 && length(v) <= 5],
+    ["raum", "Ziehe a so, dass x, y und z ungleich 0 sind.", (v) => v.x * v.y * v.z !== 0],
+    ["parameter", "Stelle zwei Vektoren mit unterschiedlicher Richtung ein.", (v) => cross(v) > 1],
+  ]);
+  if (id === "r2-ebene-parameterform") return goals([
+    ["spannt", "Die beiden Spannvektoren sollen eine positive Fläche aufspannen.", (v) => cross(v) > 1],
+    ["nicht-eben", "Vermeide kollineare Vektoren: Das Kreuzprodukt muss groß sein.", (v) => cross(v) > 4],
+    ["unabhaengig", "Stelle a und b orthogonal und vom Nullvektor verschieden ein.", (v) => Math.abs(dot(v)) < 0.1 && length(v) > 0 && Math.hypot(v.u, v.v, v.w) > 0],
+  ]);
+  if (id === "r3-ebenenformen") return goals([
+    ["normal", "Ziehe a und b orthogonal: b kann als Normalenvektor dienen.", (v) => Math.abs(dot(v)) < 0.1 && length(v) > 0 && Math.hypot(v.u, v.v, v.w) > 0],
+    ["koordinaten", "Wähle einen Nichtnull-Normalenvektor mit x- und z-Komponente.", (v) => v.u !== 0 && v.w !== 0],
+    ["kein-normal", "Erzeuge ein positives Skalarprodukt als Gegenbeispiel zur Normalenlage.", (v) => dot(v) > 2],
+  ]);
+  if (id === "r4-besondere-lage-schraegbild") return goals([
+    ["parallel-z", "Stelle a so ein, dass die z-Komponente 0 ist und x,y nicht.", (v) => v.z === 0 && v.x * v.y !== 0],
+    ["koordinatenachsen", "Stelle a parallel zur x-Achse.", (v) => v.x !== 0 && v.y === 0 && v.z === 0],
+    ["allgemein", "Stelle einen Richtungsvektor mit drei Nichtnull-Komponenten ein.", (v) => v.x * v.y * v.z !== 0],
+  ]);
+  if (id === "r5-lage-schnitt") return goals([
+    ["schneidend", "Stelle Vektoren mit Schnittwinkel kleiner als 90 Grad ein.", (v) => dot(v) > 1 && cross(v) > 1],
+    ["orthogonal", "Stelle Richtungen orthogonal zueinander ein.", (v) => Math.abs(dot(v)) < 0.1 && cross(v) > 1],
+    ["parallel", "Stelle zwei parallele, nichtverschwindende Raumrichtungen ein.", (v) => cross(v) < 0.1 && length(v) > 0 && Math.hypot(v.u, v.v, v.w) > 0],
+  ]);
+  if (id === "r6-abstand-spiegelung") return goals([
+    ["lot", "Erzeuge senkrechte Richtungen als Lotbeziehung.", (v) => Math.abs(dot(v)) < 0.1 && cross(v) > 1],
+    ["abstand", "Stelle einen Normalenvektor mit Betrag mindestens 5 ein.", (v) => Math.hypot(v.u, v.v, v.w) >= 5],
+    ["spiegel", "Stelle einen negativen Koordinatenspiegel in z-Richtung her.", (v) => v.z * v.w < 0],
+  ]);
+  if (id === "r7-modellierung-raum") return goals([
+    ["rampe", "Modelliere eine Rampe mit positiven x- und z-Richtungen.", (v) => v.x > 0 && v.z > 0],
+    ["sichtlinie", "Stelle eine nicht waagerechte Raumrichtung mit |a| > 4 ein.", (v) => v.z !== 0 && length(v) > 4],
+    ["montage", "Wähle zwei vom Nullvektor verschiedene orthogonale Richtungen.", (v) => Math.abs(dot(v)) < 0.1 && cross(v) > 0.1],
+  ]);
+
+  if (id === "s1-bernoulli-experiment") return goals([
+    ["kette", "Stelle eine Kette mit n ≥ 6 ein.", (v) => v.n >= 6],
+    ["trefferquote", "Stelle eine konstante Trefferquote p ≥ 0,7 ein.", (v) => v.p >= 0.7],
+    ["parameter", "Wähle n ≥ 4 und k = 2.", (v) => v.n >= 4 && v.k === 2],
+  ]);
+  if (id === "s2-bernoulli-wahrscheinlichkeiten") return goals([
+    ["genau", "Wähle k = 2 und n ≥ 4; P(X = 2) ist positiv.", (v) => v.k === 2 && v.n >= 4],
+    ["unwahrscheinlich", "Stelle eine Einzelwahrscheinlichkeit unter 0,05 ein.", (v) => v.k <= v.n && binomialProbability(v.n, v.k, v.p) < 0.05],
+    ["gegenereignis", "Wähle k ≥ 1 mit P(X = k) über 0,1.", (v) => v.k >= 1 && v.k <= v.n && binomialProbability(v.n, v.k, v.p) > 0.1],
+  ]);
+  if (id === "z1-zufallsgroesse") return goals([
+    ["werteabbildung", "Wähle k ≤ n: Der Trefferwert ist dann eindeutig.", (v) => v.k <= v.n && v.k > 0],
+    ["nullwert", "Stelle den inneren Zufallswert 4 ein.", (v) => v.k === 4],
+    ["hoher-wert", "Stelle einen Zufallswert k ≥ 6 ein.", (v) => v.k >= 6],
+  ]);
+  if (id === "z2-wahrscheinlichkeitsverteilung") return goals([
+    ["normiert", "Wähle n ≥ 8 und einen zentralen Stab mit k zwischen n/3 und 2n/3.", (v) => v.n >= 8 && v.k >= v.n / 3 && v.k <= 2 * v.n / 3],
+    ["summe", "Erzeuge eine kumulierte Wahrscheinlichkeit über 0,8.", (v) => cumulativeBinomial(v.n, v.p, 0, Math.min(v.n, v.k)) > 0.8],
+    ["stab", "Wähle den Stab mit k = n.", (v) => v.k === v.n],
+  ]);
+  if (id === "z3-masszahlen") return goals([
+    ["erwartung", "Stelle μ > 5 ein.", (v) => v.n * v.p > 5],
+    ["varianz", "Stelle eine Varianz über 2 ein.", (v) => v.n * v.p * (1 - v.p) > 2],
+    ["sigma", "Stelle eine Standardabweichung über 1,4 ein.", (v) => Math.sqrt(v.n * v.p * (1 - v.p)) > 1.4],
+  ]);
+  if (id === "z4-binomialverteilung") return goals([
+    ["modell", "Wähle n ≥ 8 und p zwischen 0,2 und 0,8.", (v) => v.n >= 8 && v.p >= 0.2 && v.p <= 0.8],
+    ["mu", "Erzeuge μ = n · p größer als 4.", (v) => v.n * v.p > 4],
+    ["sigma", "Erzeuge σ über 1.", (v) => Math.sqrt(v.n * v.p * (1 - v.p)) > 1],
+  ]);
+  if (id === "z5-kumulierte-bereiche") return goals([
+    ["wenigstens", "Stelle k ≥ 4 ein und berechne P(X ≥ k) über das Gegenereignis.", (v) => v.n >= 4 && v.k >= 4 && v.k <= v.n],
+    ["hoechstens", "Stelle P(X ≤ k) über 0,9 ein.", (v) => cumulativeBinomial(v.n, v.p, 0, Math.min(v.n, v.k)) > 0.9],
+    ["zwischen", "Wähle 2 ≤ k < n für einen inneren Wertebereich.", (v) => v.k >= 2 && v.k < v.n],
+  ]);
+
+  const alpha = (v: Record<string, number>) =>
+    cumulativeBinomial(v.n, v.p0, v.cutoff, v.n);
+  const power = (v: Record<string, number>) =>
+    cumulativeBinomial(v.n, v.p1, v.cutoff, v.n);
+  if (id === "h1-testidee") return goals([
+    ["rechts", "Wähle eine große kritische Grenze für einen rechtsseitigen Ablehnungsbereich.", (v) => v.cutoff > v.n * v.p0 && v.cutoff <= v.n],
+    ["links-richtung", "Stelle p₁ > p₀ ein: Die Gegenhypothese liegt rechts.", (v) => v.p1 > v.p0],
+    ["testgroesse", "Stelle X mit n ≥ 25 und einer Schwelle höchstens n dar.", (v) => v.n >= 25 && v.p0 > 0 && v.p0 < 1 && v.cutoff <= v.n],
+  ]);
+  if (id === "h2-fehlerarten") return goals([
+    ["alpha", "Erzeuge ein Risiko erster Art zwischen 0 und 0,05.", (v) => v.cutoff <= v.n && alpha(v) > 0 && alpha(v) <= 0.05],
+    ["beta", "Stelle eine konkrete Alternative mit Risiko zweiter Art über 0,2 ein.", (v) => v.p1 > v.p0 && v.cutoff <= v.n && 1 - power(v) > 0.2],
+    ["tradeoff", "Vergrößere die Stichprobe bei gleicher Schwellenidee auf n ≥ 25.", (v) => v.n >= 25 && v.cutoff <= v.n],
+  ]);
+  if (id === "h3-entscheidungsregel-aendern") return goals([
+    ["streng", "Verschiebe k so, dass α höchstens 0,05 beträgt.", (v) => v.cutoff <= v.n && alpha(v) <= 0.05 && alpha(v) > 0],
+    ["mild", "Wähle eine Regel mit α über 0,05 als Vergleich.", (v) => v.cutoff <= v.n && alpha(v) > 0.05],
+    ["wirkung", "Stelle p₁ > p₀ ein und beobachte die Trennschärfe über 0,5.", (v) => v.p1 > v.p0 && v.cutoff <= v.n && power(v) > 0.5],
+  ]);
+  if (id === "h4-signifikanzniveau") return goals([
+    ["niveau", "Finde die größte Schwelle mit α ≤ 0,05.", (v) => v.cutoff <= v.n && alpha(v) <= 0.05 && (v.cutoff <= 0 || cumulativeBinomial(v.n, v.p0, v.cutoff - 1, v.n) > 0.05)],
+    ["klein-alpha", "Stelle α unter 0,01 ein.", (v) => v.cutoff <= v.n && alpha(v) > 0 && alpha(v) < 0.01],
+    ["annahme", "Erzeuge eine Schwelle innerhalb von 0 und n.", (v) => v.cutoff >= 0 && v.cutoff <= v.n],
+  ]);
+  if (id === "h5-test-interpretieren") return goals([
+    ["evidenz", "Wähle eine Regel mit α ≤ 0,05 und p₁ > p₀.", (v) => v.p1 > v.p0 && v.cutoff <= v.n && alpha(v) <= 0.05],
+    ["keine-beweis", "Stelle eine Alternative mit Trennschärfe unter 1 ein.", (v) => v.p1 > v.p0 && v.cutoff <= v.n && power(v) < 1],
+    ["kontext", "Halte p₀ konstant und ändere n auf mindestens 25.", (v) => v.n >= 25 && v.cutoff <= v.n],
+  ]);
+  return undefined;
+}
+
 function labOf(spec: LessonSpec): LabDefinition {
-  if (spec.lab.kind === "mapping") return polynomialLab(spec);
-  if (spec.lab.kind === "poly-degree") return integralLab(spec);
-  if (spec.lab.kind === "secant") return exponentialLab(spec);
-  if (spec.lab.kind === "space-points") return compositeLab(spec);
-  if (spec.lab.kind === "dot-product") return geometryLab(spec);
-  if (spec.lab.kind === "sample-space") return bernoulliLab(spec);
-  if (spec.lab.kind === "conditional") return bernoulliLab(spec, true);
-  return hypothesisLab(spec);
-}
-
-function integer(rng: Rng, min: number, max: number): number {
-  return Math.floor(rng.next() * (max - min + 1)) + min;
-}
-
-function basicTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const x = integer(rng, 1, 5);
-  const mode = (focus + variant) % 5;
-  if (mode === 0) {
-    const a = integer(rng, 1, 3);
-    const b = integer(rng, -4, 4);
-    const c = integer(rng, -8, 8);
-    const answer = a * x * x + b * x + c;
-    return {
-      prompt:
-        "Berechne den Funktionswert der gegebenen quadratischen Funktion an der angegebenen Stelle.",
-      given: [`f(x) = ${fmt(a)}x² ${b < 0 ? "−" : "+"} ${fmt(Math.abs(b))}x ${c < 0 ? "−" : "+"} ${fmt(Math.abs(c))}`, `x = ${fmt(x)}`],
-      formulaHint: "Setze x in jeden Term ein und berechne anschließend.",
-      fields: [numberField("f(x) =", answer, "", 0)],
-      steps: [
-        `f(${x}) = ${a} · ${x}² ${b < 0 ? "−" : "+"} ${Math.abs(b)} · ${x} ${c < 0 ? "−" : "+"} ${Math.abs(c)}`,
-        `Der Funktionswert ist <strong>${fmt(answer)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 1) {
-    const a = integer(rng, 1, 4);
-    const b = integer(rng, -5, 5);
-    const answer = 2 * a * x + b;
-    return {
-      prompt: "Bestimme die Steigung des Graphen an der gegebenen Stelle.",
-      given: [`f(x) = ${a}x² ${b < 0 ? "−" : "+"} ${Math.abs(b)}x`, `x₀ = ${x}`],
-      formulaHint: "Leite termweise ab: (ax² + bx)′ = 2ax + b.",
-      fields: [numberField("f′(x₀) =", answer, "", 0)],
-      steps: [
-        `f′(x) = ${2 * a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)}`,
-        `f′(${x}) = ${2 * a} · ${x} ${b < 0 ? "−" : "+"} ${Math.abs(b)} = <strong>${fmt(answer)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 2) {
-    const a = integer(rng, 1, 4);
-    const b = integer(rng, -8, 8);
-    const answer = -b / (2 * a);
-    return {
-      prompt: "Bestimme die x-Koordinate des Scheitelpunkts beziehungsweise des Extrempunkts.",
-      given: [`f(x) = ${a}x² ${b < 0 ? "−" : "+"} ${Math.abs(b)}x + 3`],
-      formulaHint: "Setze f′(x) = 2ax + b gleich 0.",
-      fields: [numberField("x_E =", answer, "", 2)],
-      steps: [
-        `f′(x) = ${2 * a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)}`,
-        `0 = f′(x) liefert x_E = <strong>${fmt(answer, 2)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 3) {
-    const width = integer(rng, 2, 8);
-    const height = integer(rng, 2, 6);
-    const answer = width * height;
-    return {
-      prompt:
-        "Ein rechteckiger Einsatz hat die angegebene Breite und Höhe. Bestimme das Produkt der beiden Seiten als Flächeninhalt.",
-      given: [`Breite b = ${width} m`, `Höhe h = ${height} m`],
-      formulaHint: "Der Flächeninhalt eines Rechtecks ist b · h.",
-      fields: [numberField("A =", answer, "m²", 0)],
-      steps: [
-        `A = ${width} m · ${height} m`,
-        `Das Produkt ist <strong>${answer} m²</strong>.`,
-      ],
-    };
-  }
-  const slope1 = integer(rng, -3, 3);
-  const x0 = integer(rng, -4, 4);
-  const y0 = integer(rng, -8, 8);
-  const answer = y0 - slope1 * x0;
-  return {
-    prompt:
-      "Die Änderungsrate einer linearen Modellfunktion ist konstant. Bestimme den y-Achsenabschnitt aus dem gegebenen Punkt.",
-    given: [`m = ${fmt(slope1)}`, `P(${fmt(x0)} | ${fmt(y0)})`],
-    formulaHint: "Setze den Punkt in y = m · x + t ein.",
-    fields: [numberField("t =", answer, "", 0)],
-    steps: [
-      `${fmt(y0)} = ${fmt(slope1)} · ${fmt(x0)} + t`,
-      `Damit ist t = <strong>${fmt(answer)}</strong>.`,
-    ],
-  };
-}
-
-function integralTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const a = integer(rng, 1, 4);
-  const b = integer(rng, -3, 3);
-  const lo = integer(rng, -2, 1);
-  const hi = lo + integer(rng, 2, 4);
-  const mode = (focus + variant) % 3;
-  const antiderivative = (x: number) => (a / 3) * x ** 3 + (b / 2) * x ** 2;
-  const integral = antiderivative(hi) - antiderivative(lo);
-  if (mode === 0) {
-    const x = integer(rng, 0, 4);
-    return {
-      prompt: "Bestimme den Wert einer Stammfunktion von f an der angegebenen Stelle, wenn F(0) = 0 gilt.",
-      given: [`f(x) = ${a}x² ${b < 0 ? "−" : "+"} ${Math.abs(b)}x`, `x = ${x}`],
-      formulaHint: "Erhöhe den Exponenten um 1 und teile durch den neuen Exponenten.",
-      fields: [numberField("F(x) =", antiderivative(x), "", 2)],
-      steps: [
-        `F(x) = ${fmt(a / 3, 2)}x³ ${b < 0 ? "−" : "+"} ${fmt(Math.abs(b) / 2, 2)}x² + C, C = 0`,
-        `F(${x}) = <strong>${fmt(antiderivative(x), 2)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 1) {
-    return {
-      prompt: "Berechne das bestimmte Integral mit dem Hauptsatz der Differenzial- und Integralrechnung.",
-      given: [`f(x) = ${a}x² ${b < 0 ? "−" : "+"} ${Math.abs(b)}x`, `Grenzen: ${lo} und ${hi}`],
-      formulaHint: "Finde F und berechne F(b) − F(a).",
-      fields: [numberField("Integral =", integral, "", 2)],
-      steps: [
-        `F(x) = ${fmt(a / 3, 2)}x³ ${b < 0 ? "−" : "+"} ${fmt(Math.abs(b) / 2, 2)}x²`,
-        `F(${hi}) − F(${lo}) = <strong>${fmt(integral, 2)}</strong>.`,
-      ],
-    };
-  }
-  const mean = integral / (hi - lo);
-  return {
-    prompt:
-      "Bestimme den Mittelwert der gegebenen Funktion auf dem angegebenen Intervall.",
-    given: [`f(x) = ${a}x² ${b < 0 ? "−" : "+"} ${Math.abs(b)}x`, `[${lo}; ${hi}]`],
-    formulaHint: "Mittelwert = Integral von f von a bis b, geteilt durch b − a.",
-    fields: [numberField("m =", mean, "", 2)],
-    steps: [
-      `Das Integral auf [${lo}; ${hi}] ist ${fmt(integral, 2)}.`,
-      `m = ${fmt(integral, 2)} : ${hi - lo} = <strong>${fmt(mean, 2)}</strong>.`,
-    ],
-  };
-}
-
-function exponentialTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const a = integer(rng, 2, 8);
-  const base = [1.2, 1.5, 2, 0.5, 0.8][integer(rng, 0, 4)];
-  const t = integer(rng, 2, 7);
-  const mode = (focus + variant) % 3;
-  if (mode === 0) {
-    const answer = a * base ** t;
-    return {
-      prompt:
-        "Eine Größe entwickelt sich exponentiell. Berechne ihren Wert nach der gegebenen Zeit.",
-      given: [`f(t) = ${a} · ${fmt(base, 1)}^t`, `t = ${t}`],
-      formulaHint: "Setze t in den Exponenten ein.",
-      fields: [numberField("f(t) =", answer, "", 2)],
-      steps: [
-        `f(${t}) = ${a} · ${fmt(base, 1)}^${t}`,
-        `Der Wert ist <strong>${fmt(answer, 2)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 1) {
-    const target = a * base ** t;
-    const answer = t;
-    return {
-      prompt:
-        "Ermittle die Zeit, nach der die exponentiell wachsende Größe den angegebenen Wert erreicht.",
-      given: [`f(t) = ${a} · ${fmt(base, 1)}^t`, `f(t) = ${fmt(target, 2)}`],
-      formulaHint: "Teile durch a und logarithmiere beide Seiten.",
-      fields: [numberField("t =", answer, "", 2)],
-      steps: [
-        `t = ln(${fmt(target, 2)} : ${a}) : ln(${fmt(base, 1)})`,
-        `Damit ist t = <strong>${fmt(answer, 2)}</strong>.`,
-      ],
-    };
-  }
-  const c = integer(rng, 1, 3) * 0.1;
-  const x = integer(rng, 1, 6);
-  const answer = a * c * Math.exp(c * x);
-  return {
-    prompt:
-      "Bestimme die momentane Änderungsrate einer natürlichen Exponentialfunktion.",
-    given: [`f(x) = ${a}e^(${fmt(c, 1)}x)`, `x = ${x}`],
-    formulaHint: "Kettenregel: (a e^(cx))′ = a · c · e^(cx).",
-    fields: [numberField("f′(x) =", answer, "", 2)],
-    steps: [
-      `f′(x) = ${a} · ${fmt(c, 1)} · e^(${fmt(c, 1)}x)`,
-      `f′(${x}) = <strong>${fmt(answer, 2)}</strong>.`,
-    ],
-  };
-}
-
-function compositeTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const a = integer(rng, 1, 4);
-  const b = integer(rng, -3, 3);
-  const c = integer(rng, 1, 3) / 2;
-  const x = integer(rng, 0, 3);
-  const mode = (focus + variant) % 2;
-  if (mode === 0) {
-    const value = (a * x + b) * Math.exp(c * x);
-    return {
-      prompt:
-        "Eine exponentiell gedämpfte oder verstärkte Größe wird durch eine Produktfunktion beschrieben. Berechne den Funktionswert.",
-      given: [`f(x) = (${a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)}) · e^(${fmt(c, 1)}x)`, `x = ${x}`],
-      formulaHint: "Berechne zuerst den linearen Faktor und danach die e-Potenz.",
-      fields: [numberField("f(x) =", value, "", 2)],
-      steps: [
-        `Der lineare Faktor ist ${a * x + b}, die e-Potenz ist e^(${fmt(c * x, 1)}).`,
-        `f(${x}) = <strong>${fmt(value, 2)}</strong>.`,
-      ],
-    };
-  }
-  const slope =
-    (a + c * (a * x + b)) * Math.exp(c * x);
-  return {
-    prompt:
-      "Bestimme die Ableitung der Produktfunktion an der angegebenen Stelle.",
-    given: [`f(x) = (${a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)}) · e^(${fmt(c, 1)}x)`, `x = ${x}`],
-    formulaHint: "Produkt- und Kettenregel: (u · v)′ = u′v + uv′.",
-    fields: [numberField("f′(x) =", slope, "", 2)],
-    steps: [
-      `f′(x) = [${a} + ${fmt(c, 1)}(${a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)})] · e^(${fmt(c, 1)}x)`,
-      `f′(${x}) = <strong>${fmt(slope, 2)}</strong>.`,
-    ],
-  };
-}
-
-function geometryTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const x = integer(rng, -3, 3);
-  const y = integer(rng, -3, 3);
-  const u = integer(rng, -3, 3);
-  const w = integer(rng, -3, 3);
-  const mode = (focus + variant) % 3;
-  if (mode === 0) {
-    const dot = x * u + y * w;
-    return {
-      prompt: "Berechne das Skalarprodukt zweier Vektoren im zweidimensionalen Anschauungsraum.",
-      given: [
-        `a⃗ = (${fmt(x)} | ${fmt(y)})`,
-        `b⃗ = (${fmt(u)} | ${fmt(w)})`,
-      ],
-      formulaHint: "Multipliziere die passenden Koordinaten und addiere die Produkte.",
-      fields: [numberField("a⃗ · b⃗ =", dot, "", 0)],
-      steps: [
-        `a⃗ · b⃗ = ${fmt(x)} · (${fmt(u)}) ${y * w < 0 ? "−" : "+"} ${fmt(Math.abs(y * w))}`,
-        `Das Skalarprodukt ist <strong>${fmt(dot)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 1) {
-    const length = Math.hypot(x, y);
-    return {
-      prompt: "Bestimme die Länge eines Richtungsvektors einer Geraden.",
-      given: [`v⃗ = (${fmt(x)} | ${fmt(y)})`],
-      formulaHint: "|v⃗| = √(x² + y²).",
-      fields: [numberField("|v⃗| =", length, "", 2)],
-      steps: [
-        `|v⃗| = √((${fmt(x)})² + (${fmt(y)})²)`,
-        `Die Länge ist <strong>${fmt(length, 2)}</strong>.`,
-      ],
-    };
-  }
-  const px = integer(rng, 0, 6);
-  const py = integer(rng, 0, 6);
-  const parameter = integer(rng, 1, 4);
-  return {
-    prompt:
-      "Eine Gerade ist in Parameterform gegeben. Bestimme den Punkt für den angegebenen Parameter.",
-    given: [
-      `g: X⃗ = (${px} | ${py}) + t · (${fmt(x)} | ${fmt(y)})`,
-      `t = ${parameter}`,
-    ],
-    formulaHint: "Ortsvektor plus t mal Richtungsvektor.",
-    fields: [
-      numberField("x =", px + parameter * x, "", 0),
-      numberField("y =", py + parameter * y, "", 0),
-    ],
-    steps: [
-      `X⃗ = (${px} + ${parameter} · (${fmt(x)}) | ${py} + ${parameter} · (${fmt(y)}))`,
-      `Der Punkt ist P(<strong>${fmt(px + parameter * x)} | ${fmt(py + parameter * y)}</strong>).`,
-    ],
-  };
-}
-
-function stochasticTask(
-  family: "bernoulli" | "distribution",
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const n = integer(rng, 4, 10);
-  const p = integer(rng, 2, 8) / 10;
-  const k = integer(rng, 1, n - 1);
-  const mode = (focus + variant) % 3;
-  if (family === "bernoulli" || mode === 0) {
-    const probability = binomialProbability(n, k, p);
-    return {
-      prompt:
-        "Berechne die Wahrscheinlichkeit für genau k Treffer in einer Bernoulli-Kette.",
-      given: [`n = ${n}`, `k = ${k}`, `p = ${fmt(p, 1)}`],
-      formulaHint: "P(X = k) = (n über k) · p^k · (1 − p)^(n − k).",
-      fields: [numberField("P(X = k) =", probability, "", 3)],
-      steps: [
-        `P(X = ${k}) = ( ${n} über ${k} ) · ${fmt(p, 1)}^${k} · ${fmt(1 - p, 1)}^${n - k}`,
-        `Die Wahrscheinlichkeit ist <strong>${fmt(probability, 3)}</strong>.`,
-      ],
-    };
-  }
-  if (mode === 1) {
-    const expected = n * p;
-    return {
-      prompt:
-        "Eine Zufallsgröße ist binomialverteilt. Berechne ihren Erwartungswert.",
-      given: [`n = ${n}`, `p = ${fmt(p, 1)}`],
-      formulaHint: "Für X ∼ B(n; p) gilt μ = n · p.",
-      fields: [numberField("μ =", expected, "", 2)],
-      steps: [
-        `μ = ${n} · ${fmt(p, 1)}`,
-        `Der Erwartungswert ist <strong>${fmt(expected, 2)}</strong>.`,
-      ],
-    };
-  }
-  const sigma = Math.sqrt(n * p * (1 - p));
-  return {
-    prompt:
-      "Bestimme die Standardabweichung einer binomialverteilten Zufallsgröße.",
-    given: [`n = ${n}`, `p = ${fmt(p, 1)}`],
-    formulaHint: "σ = √(n · p · (1 − p)).",
-    fields: [numberField("σ =", sigma, "", 2)],
-    steps: [
-      `σ = √(${n} · ${fmt(p, 1)} · ${fmt(1 - p, 1)})`,
-      `Die Standardabweichung ist <strong>${fmt(sigma, 2)}</strong>.`,
-    ],
-  };
-}
-
-function hypothesisTask(
-  focus: number,
-  rng: Rng,
-  variant: number,
-): ExerciseTask {
-  const n = integer(rng, 12, 24);
-  const p0 = integer(rng, 3, 6) / 10;
-  const cutoff = Math.min(n, Math.ceil(n * p0 + 3));
-  const mode = (focus + variant) % 2;
-  if (mode === 0) {
-    const alpha = cumulativeBinomial(n, p0, cutoff, n);
-    return {
-      prompt:
-        "Bestimme das Risiko erster Art des rechtsseitigen Hypothesentests.",
-      given: [`H₀: p = ${fmt(p0, 1)}`, `n = ${n}`, `Ablehnungsbereich: {${cutoff}, …, ${n}}`],
-      formulaHint: "Unter H₀ ist X binomialverteilt. Addiere P(X = k) über den Ablehnungsbereich.",
-      fields: [numberField("α =", alpha, "", 3, { absTolerance: 0.002 })],
-      steps: [
-        `X ∼ B(${n}; ${fmt(p0, 1)})`,
-        `α = P(X ≥ ${cutoff}) = <strong>${fmt(alpha, 3)}</strong>.`,
-      ],
-    };
-  }
-  const p1 = Math.min(0.9, p0 + 0.2);
-  const reject = cumulativeBinomial(n, p1, cutoff, n);
-  return {
-    prompt:
-      "Eine Alternative behauptet eine höhere Trefferquote. Berechne das Risiko zweiter Art.",
-    given: [`p₁ = ${fmt(p1, 1)}`, `n = ${n}`, `Ablehnungsbereich: {${cutoff}, …, ${n}}`],
-    formulaHint: "β ist die Annahmewahrscheinlichkeit P(X ≤ k − 1), wenn p₁ gilt.",
-    fields: [numberField("β =", 1 - reject, "", 3, { absTolerance: 0.002 })],
-    steps: [
-      `Unter p₁ gilt P(X ≥ ${cutoff}) = ${fmt(reject, 3)}.`,
-      `β = 1 − ${fmt(reject, 3)} = <strong>${fmt(1 - reject, 3)}</strong>.`,
-    ],
-  };
+  const lab =
+    spec.lab.kind === "polynomial-graph"
+      ? polynomialLab(spec)
+      : spec.lab.kind === "integral-plot"
+        ? integralLab(spec)
+        : spec.lab.kind === "exponential-graph"
+          ? exponentialLab(spec)
+          : spec.lab.kind === "composite-graph"
+            ? compositeLab(spec)
+            : spec.lab.kind === "space-vectors"
+              ? geometryLab(spec)
+              : spec.lab.kind === "bernoulli-distribution"
+                ? bernoulliLab(spec)
+                : spec.lab.kind === "random-variable-distribution"
+                  ? bernoulliLab(spec, true)
+                  : hypothesisLab(spec);
+  const goals = customLabGoals(spec.id);
+  return goals ? { ...lab, goals } : lab;
 }
 
 function taskFor(
   spec: LessonSpec,
   variant: number,
   rng: Rng,
+  level: DifficultyLevel,
 ): ExerciseTask {
-  const focus = spec.exerciseFocus ?? 0;
-  if (spec.lab.kind === "mapping") return basicTask(focus, rng, variant);
-  if (spec.lab.kind === "poly-degree") return integralTask(focus, rng, variant);
-  if (spec.lab.kind === "secant") return exponentialTask(focus, rng, variant);
-  if (spec.lab.kind === "space-points") return compositeTask(focus, rng, variant);
-  if (spec.lab.kind === "dot-product") return geometryTask(focus, rng, variant);
-  if (spec.lab.kind === "sample-space") {
-    return stochasticTask("bernoulli", focus, rng, variant);
-  }
-  if (spec.lab.kind === "conditional") {
-    return stochasticTask("distribution", focus, rng, variant);
-  }
-  return hypothesisTask(focus, rng, variant);
+  return lessonTask(spec.id, rng, level, variant);
 }
 
 function exerciseGenerators(spec: LessonSpec): ExerciseGenerator[] {
-  const germanMinus = (text: string) =>
-    text.replace(/(^|[\s(=:|,{±>])-(?=\d)/g, "$1−");
   return [0, 1].map((variant) => ({
     id: variant === 0 ? "grundrechung" : "transfer",
-    make: (rng, level) => {
-      const task = taskFor(spec, variant + (level === 2 ? 1 : 0), rng);
-      return {
-        ...task,
-        prompt: germanMinus(
-          level === 2
-            ? `${task.prompt} Begründe den Rechenweg so, dass du das Ergebnis im Sachkontext prüfen kannst.`
-            : task.prompt,
-        ),
-        given: task.given.map(germanMinus),
-        formulaHint:
-          level === 1 && task.formulaHint
-            ? germanMinus(task.formulaHint)
-            : undefined,
-        fields: task.fields.map((field) =>
-          field.kind === "number"
-            ? {
-                ...field,
-                label: germanMinus(field.label),
-                slips: field.slips?.map((slip) => ({
-                  ...slip,
-                  hint: germanMinus(slip.hint),
-                })),
-              }
-            : {
-                ...field,
-                label: germanMinus(field.label),
-                options: field.options.map(germanMinus),
-              },
-        ),
-        steps: task.steps.map((step, i) =>
-          germanMinus(
-            i === task.steps.length - 1 && !step.includes("<strong>")
-              ? `<strong>${step}</strong>`
-              : step,
-          ),
-        ),
-      };
-    },
+    make: (rng, level) => taskFor(spec, variant, rng, level),
   }));
 }
 

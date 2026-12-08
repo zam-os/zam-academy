@@ -1,9 +1,11 @@
 import type { LabValues } from "../model/types";
+import { fmt } from "../exercises/format";
 import {
   arrow,
   circle,
   clipped,
   close,
+  handle,
   infoBox,
   type LabView,
   line,
@@ -31,6 +33,7 @@ function graphView(
       const y0 = fn(values, x0);
       if (p.contains(x0, y0)) {
         out += circle(p.X(x0), p.Y(y0), 5, "lab-point");
+        out += handle("P", p.X(x0), p.Y(y0), "Punkt P auf dem Graphen");
       }
       const slope = readouts.fp ?? readouts.slope;
       out += infoBox(
@@ -38,12 +41,12 @@ function graphView(
         30,
         [
           [
-            `Wert: ${Number(num(readouts, "f") || num(readouts, "value") || 0).toLocaleString("de-DE", { maximumFractionDigits: 2 })}`,
+            `Wert: ${fmt(Number(num(readouts, "f") || num(readouts, "value") || 0), 2)}`,
             "lab-info",
           ],
           [
             typeof slope === "number"
-              ? `Änderung: ${slope.toLocaleString("de-DE", { maximumFractionDigits: 2 })}`
+              ? `Änderung: ${fmt(slope, 2)}`
               : "",
             "lab-info",
           ],
@@ -51,6 +54,15 @@ function graphView(
         "end",
       );
       return out + close();
+    },
+    handles: {
+      P: {
+        x: "x0",
+        drag: (point) => {
+          const p = plot();
+          return { x0: p.invX(point.x) };
+        },
+      },
     },
   };
 }
@@ -85,8 +97,8 @@ const INTEGRAL: LabView = {
       485,
       30,
       [
-        [`Bilanz: ${num(r, "integral").toLocaleString("de-DE", { maximumFractionDigits: 2 })}`, "lab-info-big"],
-        [`Mittelwert: ${num(r, "mean").toLocaleString("de-DE", { maximumFractionDigits: 2 })}`, "lab-info"],
+        [`Bilanz: ${fmt(num(r, "integral"), 2)}`, "lab-info-big"],
+        [`Mittelwert: ${fmt(num(r, "mean"), 2)}`, "lab-info"],
       ],
       "end",
     );
@@ -107,25 +119,59 @@ const COMPOSITE = graphView(
 const GEOMETRY: LabView = {
   render: (v, r) => {
     const p = new Plot(-6, 6, -6, 6);
-    const a = p.P(v.x, v.y);
-    const b = p.P(v.u, v.w);
+    const project = (x: number, y: number, z: number) => ({
+      x: x + 0.42 * z,
+      y: y + 0.28 * z,
+    });
+    const pa = project(v.x, v.y, v.z);
+    const pb = project(v.u, v.v, v.w);
+    const a = p.P(pa.x, pa.y);
+    const b = p.P(pb.x, pb.y);
     let out = open("Richtungsvektoren im Schrägbild einer Ebene");
     out += p.grid(1, 2);
     out += arrow(p.X(0), p.Y(0), a.x, a.y, "lab-vector-a");
     out += arrow(p.X(0), p.Y(0), b.x, b.y, "lab-vector-b");
-    out += text(a.x + 7, a.y - 6, "a⃗", "lab-text-label");
-    out += text(b.x + 7, b.y - 6, "b⃗", "lab-text-label");
+    out += text(a.x + 7, a.y - 6, "a", "lab-text-label");
+    out += text(b.x + 7, b.y - 6, "b", "lab-text-label");
+    out += handle("a", a.x, a.y, "Richtungsvektor a in der xy-Projektion verändern");
+    out += handle("b", b.x, b.y, "Richtungsvektor b in der xy-Projektion verändern", "lab-handle lab-handle-b");
     out += infoBox(
       485,
       30,
       [
-        [`|a⃗|: ${num(r, "norm").toLocaleString("de-DE", { maximumFractionDigits: 2 })}`, "lab-info-big"],
-        [`a⃗ · b⃗: ${num(r, "dot").toLocaleString("de-DE", { maximumFractionDigits: 2 })}`, "lab-info"],
+        [`|a|: ${fmt(num(r, "norm"), 2)}`, "lab-info-big"],
+        [`a · b: ${fmt(num(r, "dot"), 2)}`, "lab-info"],
         [`parallel: ${String(r.parallel)}`, "lab-info"],
       ],
       "end",
     );
     return out + close();
+  },
+  handles: {
+    a: {
+      x: "x",
+      y: "y",
+      drag: (point, values) => {
+        const p = new Plot(-6, 6, -6, 6);
+        const projected = { x: p.invX(point.x), y: p.invY(point.y) };
+        return {
+          x: projected.x - 0.42 * values.z,
+          y: projected.y - 0.28 * values.z,
+        };
+      },
+    },
+    b: {
+      x: "u",
+      y: "v",
+      drag: (point, values) => {
+        const p = new Plot(-6, 6, -6, 6);
+        const projected = { x: p.invX(point.x), y: p.invY(point.y) };
+        return {
+          u: projected.x - 0.42 * values.w,
+          v: projected.y - 0.28 * values.w,
+        };
+      },
+    },
   },
 };
 
@@ -179,14 +225,14 @@ function distributionView(label: string, rejection = false): LabView {
       });
       const readout =
         rejection
-          ? `α = ${num(r, "alpha").toLocaleString("de-DE", { maximumFractionDigits: 4 })}`
-          : `P(X = k) = ${num(r, "exact").toLocaleString("de-DE", { maximumFractionDigits: 4 })}`;
+          ? `α = ${fmt(num(r, "alpha"), 4)}`
+          : `P(X = k) = ${fmt(num(r, "exact"), 4)}`;
       out += text(260, 26, readout, "lab-info-big", "middle");
       if (!rejection) {
         out += text(
           260,
           43,
-          `μ = ${num(r, "expected").toLocaleString("de-DE", { maximumFractionDigits: 2 })}; σ = ${num(r, "sigma").toLocaleString("de-DE", { maximumFractionDigits: 2 })}`,
+          `μ = ${fmt(num(r, "expected"), 2)}; σ = ${fmt(num(r, "sigma"), 2)}`,
           "lab-info",
           "middle",
         );
@@ -206,14 +252,14 @@ const HYPOTHESIS = distributionView(
 );
 
 export const GENERIC_VIEWS = {
-  mapping: POLYNOMIAL,
-  "poly-degree": INTEGRAL,
-  secant: EXPONENTIAL,
-  "space-points": COMPOSITE,
-  "dot-product": GEOMETRY,
-  "sample-space": BERNOULLI,
-  conditional: DISTRIBUTION,
-  counting: HYPOTHESIS,
+  "polynomial-graph": POLYNOMIAL,
+  "integral-plot": INTEGRAL,
+  "exponential-graph": EXPONENTIAL,
+  "composite-graph": COMPOSITE,
+  "space-vectors": GEOMETRY,
+  "bernoulli-distribution": BERNOULLI,
+  "random-variable-distribution": DISTRIBUTION,
+  "hypothesis-test": HYPOTHESIS,
 } as const;
 
 export type GenericKind = keyof typeof GENERIC_VIEWS;

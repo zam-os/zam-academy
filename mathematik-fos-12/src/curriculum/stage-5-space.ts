@@ -117,7 +117,7 @@ const specs = [
     explanation:
       "Vergleiche Richtungsvektoren und löse das Gleichungssystem der Parameter. Bei Geraden unterscheidest du identisch, echt parallel, schneidend oder windschief. Für Gerade–Ebene entsteht ein Punkt, die Gerade liegt in der Ebene oder ist parallel.",
     example:
-      "Setzt man g: (1 | 0 | 2) + t(2 | 1 | 1) in E: x + y − z = 0 ein, erhält man 1 + 2t + t − (2 + t) = −1 + 2t = 0. Mit t = 1/2 liegt der Durchstoßpunkt bei (2 | 0,5 | 2,5).",
+      "Setzt du g: (1 | 0 | 2) + t(2 | 1 | 1) in E: x + y − z = 0 ein, erhältst du 1 + 2t + t − (2 + t) = −1 + 2t = 0. Mit t = 1/2 liegt der Durchstoßpunkt bei (2 | 0,5 | 2,5).",
     rule:
       "Parameteransatz aufstellen, Gleichungen lösen, Anzahl und Bedeutung der Lösungen geometrisch deuten.",
     formulas: [
@@ -169,7 +169,7 @@ const specs = [
     explanation:
       "Technische und räumliche Probleme werden durch Punkte, Richtungsvektoren, Ebenen und Abstände beschrieben. Zuerst legst du das Koordinatensystem fest, dann übersetzt du die Situation in Objektgleichungen.",
     example:
-      "Eine Rampe liegt in E: z = 0,2x. Ein Punkt P(0 | 1 | 4) wird senkrecht auf die Rampe projiziert. Die Hilfsgerade P + t(0,2 | 0 | −1), denn (0,2 | 0 | −1) ist Normalenvektor der Ebene z − 0,2x = 0.",
+      "Eine Rampe liegt in E: z = 0,2x. Von P(0 | 1 | 4) führt das Lot in Richtung (0,2 | 0 | −1). Aus (0 | 1 | 4) + t(0,2 | 0 | −1) in E folgt 4 − t = 0,04t, also t = 4/1,04 ≈ 3,85. Der Lotfußpunkt ist damit (0,77 | 1 | 0,15).",
     rule:
       "Koordinatenwahl dokumentieren, Objekte benennen, gesuchte Beziehung analytisch lösen und die Antwort räumlich prüfen.",
     formulas: [
@@ -195,13 +195,13 @@ const specs = [
   whyItMatters:
     "Geraden und Ebenen beschreiben Kanten, Bewegungen, Flächen und kürzeste Verbindungen in technischen räumlichen Modellen.",
   lab: {
-    kind: "dot-product" as const,
+    kind: "space-vectors" as const,
     intro:
       "Ziehe die beiden Richtungsvektoren in einer Projektion des Raums. Skalarprodukt, Länge und Parallelitätsanzeige unterstützen die Raumanschauung.",
   },
 }));
 
-export const STAGE_VEKTORPRODUKTE: Stage = {
+export const STAGE_SPACE: Stage = {
   id: STAGE_ID,
   stageNumber: 5,
   title: "Geraden und Ebenen im Raum",

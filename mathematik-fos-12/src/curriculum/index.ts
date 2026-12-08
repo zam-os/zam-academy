@@ -1,12 +1,12 @@
 import type { Lesson, Stage, Track } from "../model/types";
-import { STAGE_FUNKTIONEN } from "./stage-1-funktionen";
-import { STAGE_GANZRATIONAL } from "./stage-2-ganzrational";
-import { STAGE_DIFFERENZIAL } from "./stage-3-differenzial";
-import { STAGE_VEKTOREN } from "./stage-4-vektoren";
-import { STAGE_VEKTORPRODUKTE } from "./stage-5-vektorprodukte";
-import { STAGE_WAHRSCHEINLICHKEIT } from "./stage-6-wahrscheinlichkeit";
-import { STAGE_BEDINGT } from "./stage-7-bedingt";
-import { STAGE_KOMBINATORIK } from "./stage-8-kombinatorik";
+import { STAGE_DIFFERENTIAL } from "./stage-1-differential";
+import { STAGE_INTEGRAL } from "./stage-2-integral";
+import { STAGE_EXPONENTIAL } from "./stage-3-exponential";
+import { STAGE_COMPOSITE_EXPONENTIAL } from "./stage-4-composite-exponential";
+import { STAGE_SPACE } from "./stage-5-space";
+import { STAGE_BERNOULLI } from "./stage-6-bernoulli";
+import { STAGE_RANDOM_VARIABLES } from "./stage-7-random-variables";
+import { STAGE_HYPOTHESIS } from "./stage-8-hypothesis";
 
 /**
  * The stages follow the Lernbereiche of LehrplanPLUS Mathematik 12
@@ -16,14 +16,14 @@ import { STAGE_KOMBINATORIK } from "./stage-8-kombinatorik";
  * Lessons name their Ausbildungsrichtungen.
  */
 export const STAGES: Stage[] = [
-  STAGE_FUNKTIONEN,
-  STAGE_GANZRATIONAL,
-  STAGE_DIFFERENZIAL,
-  STAGE_VEKTOREN,
-  STAGE_VEKTORPRODUKTE,
-  STAGE_WAHRSCHEINLICHKEIT,
-  STAGE_BEDINGT,
-  STAGE_KOMBINATORIK,
+  STAGE_DIFFERENTIAL,
+  STAGE_INTEGRAL,
+  STAGE_EXPONENTIAL,
+  STAGE_COMPOSITE_EXPONENTIAL,
+  STAGE_SPACE,
+  STAGE_BERNOULLI,
+  STAGE_RANDOM_VARIABLES,
+  STAGE_HYPOTHESIS,
 ];
 
 export const ALL_LESSONS: Lesson[] = STAGES.flatMap((stage) => stage.lessons);

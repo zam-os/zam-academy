@@ -91,14 +91,14 @@ export interface LabAction {
 }
 
 export type LabKind =
-  | "mapping"
-  | "poly-degree"
-  | "secant"
-  | "space-points"
-  | "dot-product"
-  | "sample-space"
-  | "conditional"
-  | "counting";
+  | "polynomial-graph"
+  | "integral-plot"
+  | "exponential-graph"
+  | "composite-graph"
+  | "space-vectors"
+  | "bernoulli-distribution"
+  | "random-variable-distribution"
+  | "hypothesis-test";
 
 export interface LabDefinition {
   kind: LabKind;

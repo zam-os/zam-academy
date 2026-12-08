@@ -145,13 +145,13 @@ const specs = [
   whyItMatters:
     "Zufallsgrößen beschreiben Gewinne, Trefferzahlen, Messwerte und Entscheidungen. Maßzahlen und Verteilungen machen Risiken vergleichbar.",
   lab: {
-    kind: "conditional" as const,
+    kind: "random-variable-distribution" as const,
     intro:
       "Verändere n, p und k. Verteilung, Erwartungswert und Standardabweichung reagieren gemeinsam, sodass du Aussagen zu Werten und Bereichen prüfst.",
   },
 }));
 
-export const STAGE_BEDINGT: Stage = {
+export const STAGE_RANDOM_VARIABLES: Stage = {
   id: STAGE_ID,
   stageNumber: 7,
   title: "Zufallsgrößen und Verteilungen",

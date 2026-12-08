@@ -120,7 +120,8 @@
         "i1-stammfunktion-nachweis"
       ],
       "status": "implemented",
-      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt; gemeint ist: F ist Stammfunktion von f, also F′(x) = f(x)."
     },
     {
       "track": "T",
@@ -216,7 +217,8 @@
         "e1-exponentialfunktion"
       ],
       "status": "implemented",
-      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt. Gemeint ist f(x) = a · bˣ + y₀ mit b > 0 und b ≠ 1; Parameter a, b und y₀ werden aus den Vorgaben gelesen."
     },
     {
       "track": "T",
@@ -226,7 +228,8 @@
         "e2-eigenschaften-graph"
       ],
       "status": "implemented",
-      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt. Gemeint ist f(x) = a · bˣ + y₀ mit b > 0 und b ≠ 1; Parameter a, b und y₀ werden aus den Vorgaben gelesen."
     },
     {
       "track": "T",
@@ -528,7 +531,8 @@
         "i1-stammfunktion-nachweis"
       ],
       "status": "implemented",
-      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "i1-stammfunktion-nachweis: Erklärung, Labor und Aufgaben decken Stammfunktion durch Ableiten nachweisen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt; gemeint ist: F ist Stammfunktion von f, also F′(x) = f(x)."
     },
     {
       "track": "NT",
@@ -624,7 +628,8 @@
         "e1-exponentialfunktion"
       ],
       "status": "implemented",
-      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "e1-exponentialfunktion: Erklärung, Labor und Aufgaben decken Exponentialfunktion. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt. Gemeint ist f(x) = a · bˣ + y₀ bzw. a · e^(cx) + y₀; Parameter a, b, c und y₀ werden aus den Vorgaben gelesen."
     },
     {
       "track": "NT",
@@ -634,7 +639,8 @@
         "e2-eigenschaften-graph"
       ],
       "status": "implemented",
-      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft."
+      "evidence": "e2-eigenschaften-graph: Erklärung, Labor und Aufgaben decken Eigenschaften des Exponentialgraphen. Die Verfahren und die Deutung werden mit berechenbaren Beispielen und erreichbaren Laborzielen geprüft.",
+      "note": "Das Formelbild der Seite enthält kein alt. Gemeint ist f(x) = a · bˣ + y₀ bzw. a · e^(cx) + y₀; Parameter a, b, c und y₀ werden aus den Vorgaben gelesen."
     },
     {
       "track": "NT",
@@ -721,7 +727,8 @@
         "e8-ableitung-integral"
       ],
       "status": "supported",
-      "evidence": "e1-exponentialfunktion, e2-eigenschaften-graph, e3-parameter-exponential, e4-darstellungsformen, e5-graph-auslesen, e6-exponentielle-modelle, e7-logarithmus-gleichung, e8-ableitung-integral: Erklärung, Labor und Aufgaben decken Exponentialfunktion, Eigenschaften des Exponentialgraphen, Parameter der Exponentialfunktion, Darstellungsformen ineinander überführen, Graph und Asymptote rückwärts deuten, Exponentielle Modelle, Exponentialgleichungen mit Logarithmen, Ableitung und Integral natürlicher Exponentialfunktionen. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht."
+      "evidence": "e1-exponentialfunktion, e2-eigenschaften-graph, e3-parameter-exponential, e4-darstellungsformen, e5-graph-auslesen, e6-exponentielle-modelle, e7-logarithmus-gleichung, e8-ableitung-integral: Erklärung, Labor und Aufgaben decken Exponentialfunktion, Eigenschaften des Exponentialgraphen, Parameter der Exponentialfunktion, Darstellungsformen ineinander überführen, Graph und Asymptote rückwärts deuten, Exponentielle Modelle, Exponentialgleichungen mit Logarithmen, Ableitung und Integral natürlicher Exponentialfunktionen. Die Bedienung externer Mathematiksoftware oder KI-Tools und die Bewertung ihrer Ausgaben bleiben im Unterricht.",
+      "note": "Das Formelbild der Seite enthält kein alt. Gemeint ist f(x) = a · bˣ + y₀ bzw. a · e^(cx) + y₀; Parameter a, b, c und y₀ werden aus den Vorgaben gelesen."
     },
     {
       "track": "NT",

@@ -10,6 +10,7 @@ import {
   STAGES,
 } from "../src/curriculum";
 import { quizOrder } from "../src/exercises/quiz-order";
+import { createRng, seedFrom } from "../src/exercises/rng";
 import type { Track } from "../src/model/types";
 import {
   ZAM_ACADEMY_APP_URL,
@@ -121,8 +122,9 @@ describe("FOS 12 curriculum contract", () => {
   it("keeps 48 atoms and 144 cards linked to exactly one lesson", () => {
     expect(cell.tile_id).toBe(ZAM_CELL_ID);
     expect(cell.atoms).toHaveLength(48);
-    const items = cell.atoms.flatMap((atom) => atom.practice_items);
-    expect(items).toHaveLength(144);
+    expect(
+      cell.atoms.reduce((count, atom) => count + atom.practice_items.length, 0),
+    ).toBe(144);
     const linked = new Set(
       cell.atoms.map((atom) => atom.slug.replace(/^mfos12-/, "")),
     );
@@ -136,6 +138,79 @@ describe("FOS 12 curriculum contract", () => {
       expect(atom.practice_items.every((item) => item.source_link === atom.source_link)).toBe(true);
       expect(atom.source_link).toBe(lessonLink(lessonId));
     }
+  });
+
+  it("uses different, lesson-specific task types for level 1 and level 2", () => {
+    for (const lesson of ALL_LESSONS) {
+      const l1 = lesson.exercises[0].make(
+        createRng(seedFrom(`${lesson.id}:L1`)),
+        1,
+      );
+      const l2 = lesson.exercises[0].make(
+        createRng(seedFrom(`${lesson.id}:L2`)),
+        2,
+      );
+      expect(
+        `${l1.prompt}\n${l1.given.join("\n")}`,
+        `${lesson.id}: level 2 changes the task`,
+      ).not.toBe(`${l2.prompt}\n${l2.given.join("\n")}`);
+      expect(l1.formulaHint, `${lesson.id}: guided level 1`).toBeTruthy();
+      expect(l2.formulaHint, `${lesson.id}: transfer level 2`).toBeUndefined();
+    }
+  });
+
+  it("gives every lesson a distinct signature of lab goals", () => {
+    const signatures = new Set<string>();
+    for (const lesson of ALL_LESSONS) {
+      const signature = lesson.lab.goals
+        .map((goal) => `${goal.id}:${goal.text}`)
+        .sort()
+        .join("|");
+      expect(signatures.has(signature), `${lesson.id}: distinct lab goals`).toBe(false);
+      signatures.add(signature);
+      expect(signature).toContain(lesson.lab.goals[0].id);
+    }
+    expect(signatures.size).toBe(48);
+  });
+
+  it("has non-template cards with valid curriculum and distractor contracts", () => {
+    const questions = new Set<string>();
+    for (const atom of cell.atoms) {
+      const lesson = findLessonById(atom.slug.slice("mfos12-".length))!.lesson;
+      const curricula = atom.curricula.filter(
+        (entry) => entry.provider === "lehrplanplus-bayern",
+      );
+      expect(curricula.every((entry) => /^lb[1-6]$/.test(entry.topic_code))).toBe(true);
+      expect(curricula.map((entry) => entry.track).sort()).toEqual([...lesson.tracks].sort());
+      const atomQuestions = atom.practice_items.map((item) =>
+        item.question ??
+        item.question_segments
+          ?.map((segment) => "text" in segment ? segment.text : "")
+          .join("") ??
+        "",
+      );
+      expect(new Set(atomQuestions).size, atom.slug).toBe(3);
+      for (const [index, item] of atom.practice_items.entries()) {
+        const question = atomQuestions[index];
+        expect(questions.has(question), `${item.slug}: unique question`).toBe(false);
+        questions.add(question);
+        expect(item.choice_distractors, item.slug).toHaveLength(2);
+        expect(new Set(item.choice_distractors.map((entry) => entry.text)).size).toBe(2);
+        expect(item.sample_solution.length, item.slug).toBeGreaterThan(25);
+        expect("concept" in item !== "concept_segments" in item, item.slug).toBe(true);
+        if ("concept_segments" in item) {
+          expect(item.concept_segments?.length).toBeGreaterThan(0);
+        }
+      }
+    }
+    expect(questions.size).toBe(144);
+    const formulaCards = cell.atoms.reduce(
+      (count, atom) =>
+        count +
+        atom.practice_items.filter((item) => "concept_segments" in item).length,
+      0,
+    );
+    expect(formulaCards).toBe(48);
   });
 
   it("uses public app and cell identities", () => {
