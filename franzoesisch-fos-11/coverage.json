@@ -1,0 +1,1548 @@
+{
+  "schema": 1,
+  "checked": "2026-12-08",
+  "curriculum": {
+    "G": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_grundkurs",
+    "A": "https://www.lehrplanplus.bayern.de/fachlehrplan/fos/12/franzoesisch/franzoesisch_aufbaukurs"
+  },
+  "curriculum_file": {
+    "G": "tests/fixtures/curriculum-grundkurs.html",
+    "A": "tests/fixtures/curriculum-aufbaukurs.html"
+  },
+  "curriculum_sha256": {
+    "G": "012ac68e5c073848a0f258ad2e7c0624faaee4c5363e3e07bcb37e4033488128",
+    "A": "2dd35742f7d54e73a6764fe67f6646db4b6b4f7e26bdaaba907fe94cdf8a244c"
+  },
+  "school_type": "fos",
+  "grade": 11,
+  "subject": "franzoesisch",
+  "tracks": {
+    "G": "Französisch Grundkurs, gemeinsamer Fachlehrplan der Jahrgangsstufen 12/11",
+    "A": "Französisch Aufbaukurs, gemeinsamer Fachlehrplan der Jahrgangsstufen 12/11"
+  },
+  "core_lessons": 65,
+  "optional_lessons": [],
+  "scope_note": "LehrplanPLUS führt Französisch an der FOS für den Grundkurs und Aufbaukurs unter Jahrgangsstufe 12 mit dem gemeinsamen Geltungsbereich 12/11; der offizielle AHR-Fachlehrplan gilt erst ab 12. Das Paket bildet deshalb die beiden für Jahrgangsstufe 11 geltenden Kursarten ab. 65 gemeinsame oder kursgebundene Lektionen decken 112 wortgetreue Zeilen ab. Reale Audio-, Sprech- und Gruppenpraxis bleibt im Unterricht und wird als supported ausgewiesen.",
+  "rows": [
+    {
+      "track": "G",
+      "code": "G-1.1.1",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, kurze und einfache Mitteilungen, Äußerungen und Gespräche über vertraute allgemeine sowie berufliche Themen (siehe Themengebiete) mit weitgehend bekanntem oder leicht erschließbarem Wortschatz, wenn deutlich artikulierte Standardsprache relativ langsam gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.2",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt die Hauptinformationen aus Gesprächen, Äußerungen, Mitteilungen und audiovisuellem Material (z. B. Nachricht auf Anrufbeantworter, Telefongespräch, Durchsage, Wetterbericht, Werbespot), um unkomplizierte Situationen des privaten sowie beruflichen Alltags (z. B. Kennenlernen, Terminabsprache, Einkauf, Fahrkarten- und Ticketkauf, Wegbeschreibung, Wohnungssuche, Restaurantbesuch) zu bewältigen.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.3",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer kurzen Notiz.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.4",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global und in wichtigen Details kurze, einfache Texte, die in geringem Umfang unbekanntes, aber leicht erschließbares Sprachmaterial enthalten und in denen es um vertraute allgemeine sowie berufliche Themen (siehe Themengebiete) geht.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.5",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten des privaten sowie beruflichen Alltags (z. B. Kurznachricht, E-Mail, Blog-Eintrag, Annonce, Werbematerial, Speisekarte, Fahrplan, Programm, Zeitungsmeldung), je nach Situation und Leseabsicht, gezielt Informationen.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.6",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von einfachen Formularen, Anfertigen von kurzen Notizen, Weitergabe von Informationen.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.7",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verständigen sich in unkomplizierten Situationen des privaten sowie beruflichen Alltags, z. B. Kennenlernen, Wegbeschreibung, Einkauf, Restaurantbesuch, Verkehrsmittelnutzung, Terminvereinbarung, Smalltalk.",
+      "lessons": [
+        "frfos11-dienstleistung-konflikt"
+      ],
+      "status": "implemented",
+      "evidence": "„Konflikt- und Dienstleistungsgespräche führen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.8",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "tauschen in Gesprächen des privaten sowie beruflichen Alltags Informationen über vertraute Themen aus (siehe Themengebiete, z. B. zur eigenen Person, zu Familie, Hobbys, Tagesablauf, Beruf/Praktikum, Ausbildung), indem sie Fragen stellen und in kurzen, zusammenhängenden Sätzen Auskunft geben.",
+      "lessons": [
+        "frfos11-erfahrungen-plaene"
+      ],
+      "status": "supported",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.9",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "drücken ihre persönliche Meinung aus, begründen diese und nehmen kurz zu Standpunkten anderer Stellung.",
+      "lessons": [
+        "frfos11-meinung-gefuehle"
+      ],
+      "status": "implemented",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.10",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verwenden idiomatische Ausdrücke und Wendungen, um ein Gespräch zu beginnen und zu beenden.",
+      "lessons": [
+        "frfos11-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Als Sprachmittler in Problemsituationen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.11",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "stellen ein ihnen vertrautes Thema (z. B. Tagesablauf, Tätigkeiten im Beruf/im Praktikum, Freizeit, Planung für Exkursionen und Reisen) in einer sehr kurzen, vorbereiteten Präsentation mithilfe von Stichpunkten und gezieltem Medieneinsatz vor.",
+      "lessons": [
+        "frfos11-kurzpraesentation"
+      ],
+      "status": "supported",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.12",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze trotz erkennbarem Einfluss der Muttersprache im Allgemeinen klar und verständlich.",
+      "lessons": [
+        "frfos11-aussprache"
+      ],
+      "status": "implemented",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.13",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen kurze, einfache Texte für schriftlich zu bewältigende private sowie berufliche Alltagssituationen (Kurznachrichten, Notizen, Annoncen, Grußkarten, Glückwünsche, Blog-Einträge, E-Mails, informelles Bewerbungsschreiben).",
+      "lessons": [
+        "frfos11-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.14",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben in einfachen, zusammenhängenden Sätzen über alltägliche Aspekte des eigenen, auch beruflichen Umfelds, geben Informationen sowie persönliche Erlebnisse wieder und beschreiben Orte und Personen. Sie drücken ihre Meinung und ihre Gefühle aus.",
+      "lessons": [
+        "frfos11-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.15",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verwenden je nach Schreibabsicht und Textsorte angemessene sprachliche Mittel (Anrede und Grußformel, Ausdruck von Dank, Entschuldigung und Bitte, Abkürzungen).",
+      "lessons": [
+        "frfos11-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.16",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden grundlegende Rechtschreibregeln sowie gängige Regeln der Zeichensetzung an.",
+      "lessons": [
+        "frfos11-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.17",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln in einfachen Routinesituationen der privaten sowie beruflichen Erfahrungswelt (z. B. im Hotel, im Restaurant, beim Einkauf, auf Reisen), indem sie Inhalte kurzer Gespräche (z. B. Kennenlerngespräch, Verabredung, Wegbeschreibung) sinngemäß, ggf. zusammenfassend oder vereinfachend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frfos11-mediation-deutsch"
+      ],
+      "status": "supported",
+      "evidence": "„Französische Texte auf Deutsch sinngemäß wiedergeben“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.18",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verwenden bei der Sprachmittlung situations- und adressatengerecht einfache sprachliche Strukturen und wenden grundlegende Kompensationsstrategien (z. B. Internationalismen, Antonyme, einfache Umschreibungen) an.",
+      "lessons": [
+        "frfos11-sprachmittler-probleme"
+      ],
+      "status": "implemented",
+      "evidence": "„Als Sprachmittler in Problemsituationen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.1.19",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich Informationen aus kurzen und einfachen, auch bildgestützten Texten (z. B. Durchsagen, Anzeigen, Plakate, Hinweisschilder, Fahrpläne, einfache Korrespondenz, Webseiten, Programmhinweise, Speisekarten, Rezepte) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frfos11-uebersetzen"
+      ],
+      "status": "implemented",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen angemessenen Wortschatz, um in vertrauten Situationen des privaten sowie beruflichen Alltags und in Bezug auf vertraute Themen (siehe Themengebiete) routinemäßige, alltägliche Kommunikationssituationen zu bewältigen.",
+      "lessons": [
+        "frfos11-wortschatz-bewerbung",
+        "frfos11-wortschatz-umwelt-engagement",
+        "frfos11-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Wortschatz: Umweltschutz und soziales Engagement“; „Eigener Wortschatz: Berufswünsche und Interessen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Verkaufs- und Servicepersonal) situationsgerecht gängige Formulierungen und feste Wendungen.",
+      "lessons": [
+        "frfos11-wortschatz-bewerbung",
+        "frfos11-wortschatz-umwelt-engagement",
+        "frfos11-wortschatz-berufswunsch",
+        "frfos11-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Wortschatz: Umweltschutz und soziales Engagement“; „Eigener Wortschatz: Berufswünsche und Interessen“; „Logische Zusammenhänge: même si, pendant que, alors que“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit grundlegenden Umschreibungs- und (auch nichtsprachlichen) Kompensationsstrategien.",
+      "lessons": [
+        "frfos11-umschreiben",
+        "frfos11-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“; „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "benennen und beschreiben Personen, Gegenstände, Orte sowie Sachverhalte, setzen diese zueinander in Beziehung und werten sie: Substantiv (Singular, Plural und Genus) Artikel (bestimmt, unbestimmt und Teilungsartikel) Possessivbegleiter Indefinitbegleiter tout Relativpronomen qui, que, où Adjektiv (veränderlich und unveränderlich, Stellung, vieux, nouveau, beau ) il faut c’est, ce sont, il y a Verneinung mit ne ... pas, ne … plus, ne … jamais Präpositionen",
+      "lessons": [
+        "frfos11-ne-pas-non-plus-ne-que",
+        "frfos11-ce-qui-ce-que",
+        "frfos11-adverbes",
+        "frfos11-wdh-adjektiv",
+        "frfos11-wdh-verneinung"
+      ],
+      "status": "implemented",
+      "evidence": "„ne … pas non plus und ne … que“; „Die Relativpronomen ce qui und ce que“; „Adverbien auf -ment und unregelmäßige Adverbien“; „Wiederholung: Stellung und Angleichung des Adjektivs“; „Wiederholung: Verneinungen und ihre Stellung“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: betonte und unbetonte Personalpronomen direkte und indirekte Objektpronomen Demonstrativbegleiter",
+      "lessons": [
+        "frfos11-wdh-objektpronomen"
+      ],
+      "status": "supported",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "beschreiben Handlungen und Abläufe in Gegenwart, Zukunft und Vergangenheit: regelmäßige und unregelmäßige Verben Hilfsverben avoir, être Modalverben pouvoir, vouloir, devoir, savoir reflexive Verben Zeiten: présent, futur composé, passé composé (mit avoir und être )",
+      "lessons": [
+        "frfos11-courir-recevoir",
+        "frfos11-suivre-vivre",
+        "frfos11-wdh-zeiten-modi"
+      ],
+      "status": "implemented",
+      "evidence": "„Die unregelmäßigen Verben courir und recevoir“; „Die unregelmäßigen Verben suivre und vivre“; „Wiederholung: Zeiten und Modi sicher wählen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.4",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "geben und erfragen Informationen, äußern Bitten, Aufforderungen und Verbote: Aussage- und Fragesatz Interrogativbegleiter und -pronomen quel Imperativ",
+      "lessons": [
+        "frfos11-imperatif-etre-avoir"
+      ],
+      "status": "implemented",
+      "evidence": "„Ratschläge und Befehle: Sois calme! N’aie pas peur!“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.5",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "geben Mengen und Daten an: Grund- und Ordnungszahlen Uhrzeit Datumsangabe Mengenangaben",
+      "lessons": [
+        "frfos11-donnees-heures-quantites"
+      ],
+      "status": "implemented",
+      "evidence": "„Zahlen, Zeit, Datum und Mengen sicher angeben“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-1.2.2.6",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "geben Äußerungen anderer in der Gegenwart wieder: indirekte Rede im Präsens",
+      "lessons": [
+        "frfos11-discours-indirect"
+      ],
+      "status": "implemented",
+      "evidence": "„Indirekte Rede und indirekte Fragen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nutzen ihr Wissen über französischsprachige Länder (zu Festen und Bräuchen, Geographie, Sehenswürdigkeiten, Lebensgewohnheiten und aktuellen Ereignissen), um sich dort zurechtzufinden sowie um neue Erfahrungen und Informationen einzuordnen.",
+      "lessons": [
+        "frfos11-zeitgeschehen",
+        "frfos11-persoenlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“; „Herausragende französische Persönlichkeiten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "wenden ihr Wissen in relevanten Situationen an, z. B. in Gesprächen, zum weiteren Wissenserwerb, zum Vergleich mit Gegebenheiten in anderen Ländern.",
+      "lessons": [
+        "frfos11-deutsch-franzoesisch"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "zeigen auf der Grundlage ihrer Kenntnisse über kulturelle Unterschiede und Gemeinsamkeiten in Verhalten und Lebensweise (z. B. Tagesablauf, Arbeitsalltag, Esskultur) sowie ihres Wissens um die kulturelle Prägung des eigenen Denkens und Handelns Aufgeschlossenheit und Respekt im Kontakt mit Menschen aus französischsprachigen Ländern.",
+      "lessons": [
+        "frfos11-deutsch-franzoesisch",
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "supported",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“; „Andere Meinungen respektieren und die eigene prüfen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen einfache Situationen des privaten und beruflichen Alltags (z. B. Kennenlernen, Benutzen öffentlicher Verkehrsmittel, Einkauf, Restaurant-/Bar-/Cafébesuch) und beachten dabei grundlegende Konventionen des gesellschaftlichen Umgangs, z. B. hinsichtlich Begrüßung und Verabschiedung, Anrede, Höflichkeit, Direktheit.",
+      "lessons": [
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "begegnen Menschen aus französischsprachigen Ländern und der jeweiligen Kultur aufgeschlossen und interessiert, indem sie z. B. gezielt kulturelle Angebote wahrnehmen, Musik hören, Filme und Videoclips ansehen, Kontakt aufnehmen (auch in sozialen Netzwerken), Aufenthalte planen.",
+      "lessons": [
+        "frfos11-persoenlichkeiten"
+      ],
+      "status": "supported",
+      "evidence": "„Herausragende französische Persönlichkeiten“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit den geläufigsten Stereotypen und Klischees über Deutschland und französischsprachige Länder bewusst um, indem sie diese erkennen und hinterfragen.",
+      "lessons": [
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erschließen anhand ihrer bisher erworbenen Sprachkenntnisse (auch anderer Sprachen) und elementarer Kenntnisse über Wortbildung (Wortstamm, Präfixe, Suffixe) sowie mithilfe des Kontexts die Bedeutung von unbekannten Wörtern in einfachen Texten.",
+      "lessons": [
+        "frfos11-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen Lesetechniken zum globalen, selektiven und detaillierten Verstehen (z. B. Überschriften finden, Schlüsselwörter und wesentliche Informationen markieren) gezielt ein, um kurzen Texten der alltäglichen Lebenswelt (z. B. Plakate, Broschüren, Fahrpläne, Koch- und Backrezepte, Eingangsseiten von Homepages, Beschreibungen von Personen und Orten, Erfahrungsberichte, Fernseh- oder Veranstaltungsprogramme) Informationen zu entnehmen.",
+      "lessons": [
+        "frfos11-textfragen",
+        "frfos11-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“; „Argumentieren: Pro und Contra abwägen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden Techniken des Hör- und Hörsehverstehens (Sprachmelodie beachten, grundlegende Text-Bild-Beziehungen erfassen) an, um je nach Situation einfachen, kurzen Hör- oder Hörsehtexten (z. B. Durchsagen, Kurznachrichten und Ansagen im Fernsehen, Wetterbericht, Werbespot, Videoclip, Zeichentrickfilm) Informationen zu entnehmen.",
+      "lessons": [
+        "frfos11-zusammenfassen"
+      ],
+      "status": "supported",
+      "evidence": "„Textpassagen auf Französisch zusammenfassen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "G",
+      "code": "G-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen zu bekannten Themen (z. B. Cartoons, Comics, Hinweisschilder, Stadtpläne, Werbebotschaften und einfache Statistiken) wesentliche Informationen und versprachlichen diese, wenn es Kontext und Situation erfordern.",
+      "lessons": [
+        "frfos11-rollenspiel"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen ihre Kenntnisse über grundlegende Merkmale verschiedener Textsorten zur Texterschließung (z. B. Aufbau, Grußformeln, Unterschiede zwischen mündlichem und schriftlichem Sprachgebrauch) und setzen diese weitgehend bei ihrer eigenen Textproduktion um. Dabei beachten sie grundlegende Gestaltungskonventionen, z. B. äußere Form von Briefen, Anschrift auf dem Briefumschlag, Gebrauch von Abkürzungen.",
+      "lessons": [
+        "frfos11-formelle-briefe"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "bereiten mündliche und schriftliche Textproduktionen in geeigneter Weise (z. B. durch Brainstorming, Mindmap) vor und strukturieren diese textsorten- und adressatengerecht.",
+      "lessons": [
+        "frfos11-rollenspiel",
+        "frfos11-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "verwenden geeignete Informationen aus Texten und anderen Quellen als Grundlage für die Erstellung von eigenen Texten und Dokumenten, z. B. Flyer, Beschreibungen, kurze Berichte und Zusammenfassungen.",
+      "lessons": [
+        "frfos11-formelle-briefe",
+        "frfos11-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“; „Argumentieren: Pro und Contra abwägen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen je nach Situation und Absicht verschiedene Medien zur gestalterischen Umsetzung eigener Ideen, z. B. Speisekarten, Einladungen, Veranstaltungsplakate, Flyer, Kleinanzeigen.",
+      "lessons": [
+        "frfos11-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "vernetzen, strukturieren, memorieren und wiederholen sprachliche Inhalte anhand von Methoden, mit deren Hilfe sie effizient lernen, z. B. thematische Wortfelder erstellen, Wortfamilien zusammenstellen, Synonyme/Antonyme finden, Bildern Vokabeln zuordnen, Lernkartei nutzen, „Eselsbrücken“ erfinden.",
+      "lessons": [
+        "frfos11-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden, ggf. unter Anleitung, Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zur Erweiterung ihres Repertoires an sprachlichen Mitteln an.",
+      "lessons": [
+        "frfos11-pruefungsvorbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "setzen vorhandene Kenntnisse aus der Muttersprache und aus anderen Fremdsprachen bewusst zum Erwerb der neuen Sprache ein, indem sie unter Anleitung Strukturen und Wortschatz (z. B. Internationalismen, Lehnwörter) in verschiedenen Sprachen vergleichen, um Gemeinsamkeiten und Unterschiede zu erkennen.",
+      "lessons": [
+        "frfos11-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden unter Anleitung verschiedene Worterschließungstechniken (z. B. Erkennen von Nominalisierungen, Prä- und Suffixen) an, um unbekanntes Vokabular zu erschließen und ihren Wortschatz zu erweitern.",
+      "lessons": [
+        "frfos11-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie eigene Fehler erkennen, dokumentieren und korrigieren (z. B. durch das Anlegen eines Fehlertagebuchs oder -protokolls) und, ggf. unter Anleitung, geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lessons": [
+        "frfos11-strategien"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen unter Anleitung Möglichkeiten, um den eigenen Lernfortschritt zu dokumentieren, z. B. Portfolio, Selbstevaluationsbögen.",
+      "lessons": [
+        "frfos11-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-berufswelt",
+        "frfos11-frankophonie",
+        "frfos11-aktuelle-themen",
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Berufs- und Arbeitswelt in Frankreich“; „Die Frankophonie: Französisch in Afrika und in Übersee“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“; „Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-berufswelt",
+        "frfos11-frankophonie",
+        "frfos11-aktuelle-themen",
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Berufs- und Arbeitswelt in Frankreich“; „Die Frankophonie: Französisch in Afrika und in Übersee“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“; „Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Angaben zur Person Familie und Freunde Schule, Freizeit und Reisen Gewohnheiten und Tätigkeiten im Alltag (z. B. Essen, Einkaufen, Restaurantbesuch)",
+      "lessons": [
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: Lebenswelt von Jugendlichen und jungen Erwachsenen (z. B. Interessen, Beziehungen, Wohnen, Sport) aktuelle Ereignisse",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung und Praktikum Berufe Erfahrungen in der Arbeitswelt (z. B. Nebenjob, Ferienarbeit)",
+      "lessons": [
+        "frfos11-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Berufs- und Arbeitswelt in Frankreich“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "G",
+      "code": "G-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "französischsprachige Welt: einzelne Regionen, Städte, Sehenswürdigkeiten wichtige Feste, Feiertage und Traditionen",
+      "lessons": [
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-frankophonie"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Die Frankophonie: Französisch in Afrika und in Übersee“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.1",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen, je nach Situation und (Hör‑)Absicht global oder im Detail, längere und etwas komplexere Äußerungen und Gespräche zu vertrauten allgemeinen sowie beruflichen Themenbereichen (siehe Themengebiete) mit teils unbekanntem, aber erschließbarem Wortschatz, wenn Standardsprache gesprochen wird und die Möglichkeit zu wiederholtem Hören bzw. Nachfragen besteht.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.2",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen gezielt Informationen aus längeren, klar strukturierten Gesprächen, Äußerungen und audiovisuellem Material (z. B. Podcast, Videoclip, Filmausschnitt, Kurzfilm, Nachrichten, Werbespot, Reisebericht, Reportage), um Standardsituationen des privaten sowie beruflichen Alltags (z. B. Interview, Smalltalk, Telefongespräch, Dienstleistungsgespräch, einfache Diskussion, Grußwort, Kurzvortrag, Präsentation von Arbeitsergebnissen) zu bewältigen.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "supported",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.3",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen die gehörten Informationen als Basis für situationsangemessenes Handeln, z. B. Erstellen einer Notiz, Weitergabe von Informationen.",
+      "lessons": [
+        "frfos11-hoeren-global-detail"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Hörtexte global und im Detail verstehen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.4",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verstehen global sowie im Detail längere und etwas komplexere Texte, die auch unbekanntes, aber größtenteils erschließbares Sprachmaterial enthalten, auch zu weniger vertrauten Themen des gesellschaftlichen sowie beruflichen Lebens (siehe Themengebiete).",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.5",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "entnehmen Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Korrespondenz, Werbematerial, Bericht, Zeitungsartikel, Statistik, Internetauftritt), je nach Situation und Leseabsicht, gezielt auch umfangreichere Informationen.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.6",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "erkennen Argumente, Meinungen und Schlussfolgerungen in klar strukturierten Texten (z. B. persönlicher Erfahrungsbericht, Zeitungsartikel, Leserbrief, Kommentar) und nutzen diese zur eigenen Meinungsbildung.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.7",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "nutzen gelesene Informationen als Basis für Entscheidungen und Handlungen, z. B. Ausfüllen von Formularen, Anfertigen von Notizen, Weitergabe von Informationen.",
+      "lessons": [
+        "frfos11-lesen-textsorte-absicht"
+      ],
+      "status": "implemented",
+      "evidence": "„Texte lesen: Textsorte und Aussageabsicht erkennen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.8",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "beteiligen sich mit einiger Sicherheit aktiv an Gesprächen in Situationen des privaten sowie beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, unkomplizierte Telefongespräche) und wenden dabei je nach Situation und Gesprächspartner passende sprachliche Mittel (z. B. geeignete Höflichkeitsformen, Anrede, Verwendung von Du- und Sie-Formen) an.",
+      "lessons": [
+        "frfos11-dienstleistung-konflikt"
+      ],
+      "status": "supported",
+      "evidence": "„Konflikt- und Dienstleistungsgespräche führen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.9",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "berichten zusammenhängend über Interessen, Erfahrungen und Sachverhalte, z. B. über Gewohnheiten, Reisen, Schule, Beruf, Praktikum, Mediennutzung, aktuelle Ereignisse (siehe Themengebiete).",
+      "lessons": [
+        "frfos11-erfahrungen-plaene"
+      ],
+      "status": "implemented",
+      "evidence": "„Erfahrungen, Träume, Hoffnungen und Pläne beschreiben“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.10",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "tauschen im Gespräch Meinungen und Informationen zu bekannten Themen (siehe Themengebiete) aus und begründen dabei ihren eigenen Standpunkt.",
+      "lessons": [
+        "frfos11-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.11",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "drücken in Gesprächen Gefühle und Wünsche aus und formulieren Ratschläge. Dabei gehen sie auch auf die Aussagen anderer Sprecher ein.",
+      "lessons": [
+        "frfos11-meinung-gefuehle"
+      ],
+      "status": "supported",
+      "evidence": "„Meinungen und Gefühle differenziert ausdrücken“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.12",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in einem Interview, beispielsweise im Rahmen eines Vorstellungsgesprächs, konkrete Auskünfte zu ihrer Person, ihren Fähigkeiten und beruflichen Erfahrungen, Absichten und Beweggründen.",
+      "lessons": [
+        "frfos11-kurzpraesentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Eine Kurzpräsentation vorbereiten und halten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.13",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "setzen gezielt geeignete Redemittel zum Beginnen, Aufrechterhalten und Beenden von Gesprächen ein.",
+      "lessons": [
+        "frfos11-sprachmittler-probleme"
+      ],
+      "status": "supported",
+      "evidence": "„Als Sprachmittler in Problemsituationen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.14",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten zu einem breiteren Spektrum von Themen (z. B. aktuelle Ereignisse und Probleme; Länder, Sehenswürdigkeiten, Regionen und Städte; Unternehmen, Personen und Organisationen) weitgehend frei und mithilfe ausgewählter Medien eine vorbereitete, kurze, adressatengerechte Präsentation.",
+      "lessons": [
+        "frfos11-stellung-nehmen"
+      ],
+      "status": "supported",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.15",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "wenden die Aussprache- und Intonationsregeln der Standardsprache auch bei unbekannten Wörtern, die bekannten Aussprachemustern folgen, weitgehend sicher an.",
+      "lessons": [
+        "frfos11-stellung-nehmen"
+      ],
+      "status": "supported",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.16",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "artikulieren und betonen Wörter und Sätze im Allgemeinen klar, verständlich und an zielsprachlichen Standards orientiert.",
+      "lessons": [
+        "frfos11-aussprache"
+      ],
+      "status": "implemented",
+      "evidence": "„Aussprache: Laut und Schrift, Intonation und digitale Hilfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.17",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "verfassen strukturierte, zusammenhängende Texte für den privaten sowie beruflichen Alltag (z. B. private und formelle Briefe und E-Mails, Anfragen, Reservierungen, Blog-Einträge, Bewerbungsschreiben, Lebenslauf, Erfahrungsberichte, detaillierte Beschreibungen, Flyer) zu vertrauten Themen (siehe Themengebiete).",
+      "lessons": [
+        "frfos11-forum-schuelerzeitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte für Forum, Schülerzeitung und Reisebericht“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.18",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "geben in ihren Texten Sachinformationen detailliert oder zusammenfassend wieder, drücken ihre Gefühle differenziert aus und äußern und begründen ihre eigene Meinung. Sie stellen vertraute Themen (siehe Themengebiete) auch abwägend dar.",
+      "lessons": [
+        "frfos11-strukturwoerter"
+      ],
+      "status": "implemented",
+      "evidence": "„Strukturwörter und komplexe Sätze“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.19",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "halten sich an Textkonventionen, z. B. Betreffzeile und Grußfloskeln in privaten und formellen Briefen und E-Mails, Formulierungen für Einleitungen und Schlussgedanken in erzählenden, beschreibenden und kommentierenden Texten. Sie verwenden dabei ein angemessen breites Repertoire an sprachlichen Mitteln.",
+      "lessons": [
+        "frfos11-stellung-nehmen"
+      ],
+      "status": "implemented",
+      "evidence": "„Stellung nehmen: Gründe, Vor- und Nachteile“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.20",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "schreiben orthographisch korrekt und wenden die wichtigsten Regeln der Zeichensetzung an.",
+      "lessons": [
+        "frfos11-rechtschreibung"
+      ],
+      "status": "implemented",
+      "evidence": "„Rechtschreibung: Akzente, Angleichung und gleich klingende Wörter“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.21",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "vermitteln in Standardsituationen des privaten sowie beruflichen Alltags (z. B. Alltagsdiskussionen, Smalltalk mit Kunden und Besuchern, Terminvereinbarung, Interview, Dienstleistungsgespräch, Klärung von Missverständnissen und Problemen auf Reisen), indem sie die relevanten Gesprächsinhalte sinngemäß, ggf. zusammenfassend, in der jeweils anderen Sprache mündlich wiedergeben.",
+      "lessons": [
+        "frfos11-mediation-deutsch"
+      ],
+      "status": "supported",
+      "evidence": "„Französische Texte auf Deutsch sinngemäß wiedergeben“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.22",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "kompensieren bei der Sprachmittlung sprachliche Defizite durch Umschreibungen und die Verwendung von Synonymen und Antonymen.",
+      "lessons": [
+        "frfos11-sprachmittler-probleme"
+      ],
+      "status": "implemented",
+      "evidence": "„Als Sprachmittler in Problemsituationen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.1.23",
+      "unit": "1.1",
+      "lb": 1,
+      "kind": "expectation",
+      "competence": "übertragen je nach Anforderung der Situation mündlich oder schriftlich die relevanten Inhalte von längeren und etwas komplexeren Texten (z. B. journalistische Texte, Ton- und Filmbeiträge, Korrespondenz, Informations- bzw. Werbematerial und Internetauftritte von Institutionen, Organisationen sowie Unternehmen) sinngemäß, ggf. zusammenfassend, in die jeweils andere Sprache.",
+      "lessons": [
+        "frfos11-uebersetzen"
+      ],
+      "status": "implemented",
+      "evidence": "„Übersetzen: Wortgleichungen und ihre Grenzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.1",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verfügen über einen ausreichend großen Wortschatz und idiomatische Wendungen, um die genannten kommunikativen Aktivitäten des privaten sowie beruflichen Alltags und die ausgewiesenen Themen (siehe Themengebiete) sprachlich angemessen zu bewältigen.",
+      "lessons": [
+        "frfos11-wortschatz-bewerbung",
+        "frfos11-wortschatz-umwelt-engagement",
+        "frfos11-wortschatz-berufswunsch"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Wortschatz: Umweltschutz und soziales Engagement“; „Eigener Wortschatz: Berufswünsche und Interessen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.2",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "verwenden in der Kommunikation (z. B. mit Freunden, Kollegen, Vorgesetzten) Formulierungen und feste Wendungen situations- und adressatengerecht.",
+      "lessons": [
+        "frfos11-wortschatz-bewerbung",
+        "frfos11-wortschatz-umwelt-engagement",
+        "frfos11-wortschatz-berufswunsch",
+        "frfos11-konnektoren-meme-si"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz: Bewerbung und Vorstellungsgespräch“; „Wortschatz: Umweltschutz und soziales Engagement“; „Eigener Wortschatz: Berufswünsche und Interessen“; „Logische Zusammenhänge: même si, pendant que, alors que“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.1.3",
+      "unit": "1.2.1",
+      "lb": 3,
+      "kind": "expectation",
+      "competence": "lösen wortschatzbedingte Kommunikationsprobleme mit geeigneten Umschreibungs-und Kompensationsstrategien, z. B. Paraphrasieren, Verwendung von Synonymen, Antonymen, Hyperonymen und Internationalismen.",
+      "lessons": [
+        "frfos11-umschreiben",
+        "frfos11-wortbildung"
+      ],
+      "status": "implemented",
+      "evidence": "„Umschreiben: Synonyme, Antonyme und Erklärungen“; „Wörter erschließen: Präfixe, Suffixe und Wortfamilien“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.1",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "setzen Personen, Gegenstände, Orte, Sachverhalte und Tätigkeiten zueinander in Beziehung, werten sie und drücken Besitzverhältnisse aus: Relativsatz mit dont Präposition + lequel Demonstrativ- und Possessivpronomen",
+      "lessons": [
+        "frfos11-pronoms-demonstratifs",
+        "frfos11-relatifs-dont-prepositions"
+      ],
+      "status": "implemented",
+      "evidence": "„Demonstrativbegleiter und Demonstrativpronomen“; „« Dont », « préposition + qui » und « préposition + lequel »“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.2",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "stellen zeitliche Bezüge zwischen Handlungen her: plus-que-parfait [Lang]",
+      "lessons": [
+        "frfos11-temps-modes-revision"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeiten und Modi gezielt wiederholen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.3",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "sprechen über bereits Genanntes und vermeiden Wiederholungen: Angleichung des Partizips bei vorausgehendem Objekt Stellung von zwei Objektpronomen (auch in Kombination mit [Lang=fr] y[/lang] und en )",
+      "lessons": [
+        "frfos11-wdh-objektpronomen",
+        "frfos11-deux-pronoms-y-en"
+      ],
+      "status": "supported",
+      "evidence": "„Wiederholung: direkte und indirekte Objektpronomen“; „Zwei Objektpronomen sowie « y » und « en » ordnen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.4",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "äußern Wünsche und Zweifel, geben Ratschläge, drücken Gefühle aus, formulieren Hypothesen und nicht mehr erfüllbare Bedingungen: subjonctif présent (nach gebräuchlichen Ausdrücken) conditionnel du passé Bedingungssatz Typ 3",
+      "lessons": [
+        "frfos11-conditionnel-formes",
+        "frfos11-conditionnel-emploi",
+        "frfos11-si-irreel",
+        "frfos11-subjonctif-wendungen"
+      ],
+      "status": "implemented",
+      "evidence": "„Der conditionnel présent: Formen“; „Der conditionnel: Wünsche, Bitten und Ratschläge“; „Nicht erfüllbare Bedingungen: si + imparfait, conditionnel“; „Wertungen und Gefühle: Wendungen mit Subjonctif“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-1.2.2.5",
+      "unit": "1.2.2",
+      "lb": 2,
+      "kind": "expectation",
+      "competence": "verstehen stilistisch anspruchsvollere Texte la voix passive (rezeptiv) gérondif (rezeptiv) participe présent (rezeptiv)",
+      "lessons": [
+        "frfos11-gerondif",
+        "frfos11-passiv-ersatz"
+      ],
+      "status": "implemented",
+      "evidence": "„Das gérondif für Gleichzeitigkeit, Art und Bedingung“; „Das deutsche Passiv französisch wiedergeben“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.1",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "setzen ihr Wissen über französischsprachige Länder (z. B. zu Politik, Geschichte, Kultur, Wirtschaft, länderspezifischen und regionalen Besonderheiten, Bildungs- und Ausbildungssystem, Arbeitswelt) in relevanten Situationen gezielt ein, z. B. zur Kommunikation, zur Einordnung neuer Informationen und aktueller Ereignisse, zu vertiefendem Wissenserwerb.",
+      "lessons": [
+        "frfos11-zeitgeschehen",
+        "frfos11-persoenlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "„Zeitgeschehen in französischsprachigen Ländern einordnen“; „Herausragende französische Persönlichkeiten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.2",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "nehmen Gemeinsamkeiten und Unterschiede in der privaten und beruflichen Lebenswelt in Deutschland und in französischsprachigen Ländern bewusst wahr (z. B. hinsichtlich Arbeitsalltag, Berufsleben, Freizeitverhalten, Mediennutzung, Lebensentwürfen), akzeptieren und reflektieren diese.",
+      "lessons": [
+        "frfos11-deutsch-franzoesisch"
+      ],
+      "status": "implemented",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.3",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "verhalten sich aufgrund ihrer Vertrautheit mit grundlegenden Aspekten der anderen kulturellen Denkweise (z. B. Stellenwert von Familie, Partnerschaft und Beziehungen, Rollenverständnis, Zeitverständnis) ihren Kommunikationspartnern gegenüber aufgeschlossen und kooperativ.",
+      "lessons": [
+        "frfos11-deutsch-franzoesisch",
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Die deutsch-französische Freundschaft und Europa“; „Andere Meinungen respektieren und die eigene prüfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.4",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "bewältigen private und berufliche Begegnungssituationen mit französischen Muttersprachlern, indem sie wichtige kulturspezifische Konventionen des gesellschaftlichen Umgangs (z. B. angemessene Höflichkeit, Inhalt und Umfang von Smalltalk im privaten und beruflichen Kontext, Verhalten bei Einladungen) beachten.",
+      "lessons": [
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.5",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "achten für das Gelingen der Kommunikation auch auf kulturspezifische nichtsprachliche Mittel (Gestik und Mimik).",
+      "lessons": [
+        "frfos11-persoenlichkeiten"
+      ],
+      "status": "implemented",
+      "evidence": "„Herausragende französische Persönlichkeiten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-2.6",
+      "unit": "2",
+      "lb": 4,
+      "kind": "expectation",
+      "competence": "gehen mit stereotypen Vorstellungen und Vorurteilen problembewusst um, indem sie diese hinterfragen und ggf. angemessen reagieren.",
+      "lessons": [
+        "frfos11-meinungen-respektieren"
+      ],
+      "status": "implemented",
+      "evidence": "„Andere Meinungen respektieren und die eigene prüfen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.1",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "nutzen zur Erschließung unbekannter Wörter ihre Mutter- und Fremdsprachenkenntnisse, ihr erweitertes Wissen über Wortbildung und Wortfamilien sowie den Kontext.",
+      "lessons": [
+        "frfos11-textfragen"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.2",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "setzen Techniken des Leseverstehens zum globalen, selektiven und detaillierten Lesen (z. B. Struktur- und Schlüsselwörter erkennen bzw. markieren, Stichpunkte notieren) ein, um komplexeren Texten aus der alltäglichen privaten sowie beruflichen Lebenswelt (z. B. Flyer, Werbematerial, (Reise‑)Bericht, Korrespondenz, Zeitungsartikel, Internetauftritt) gezielt Informationen zu entnehmen.",
+      "lessons": [
+        "frfos11-textfragen",
+        "frfos11-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Längere Texte erschließen und Fragen beantworten“; „Argumentieren: Pro und Contra abwägen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.3",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen Hör- und Hörsehtexten (z. B. Nachrichten, Reportage, Podcast, Interview, Kurzvortrag, Grußwort, Präsentation, Kurzfilm, Filmausschnitt, Videoclip, Werbespot) gezielt Informationen, indem sie Techniken des Hör- und Hörsehverstehens (z. B. Schlüsselbegriffe wahrnehmen, Text-Bild-Beziehungen sowie nonverbale und extraverbale Elemente erfassen) einsetzen.",
+      "lessons": [
+        "frfos11-zusammenfassen"
+      ],
+      "status": "supported",
+      "evidence": "„Textpassagen auf Französisch zusammenfassen“: Die App bereitet die Kompetenz mit Transkript, Planung, Fallarbeit und Modellantwort vor; echte Ton-, Sprech- oder Interaktionspraxis bleibt im Unterricht."
+    },
+    {
+      "track": "A",
+      "code": "A-3.4",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "entnehmen bildlichen und grafischen Darstellungen (z. B. Karikaturen, Statistiken, Infografiken, Plakate, Werbeanzeigen, Fotos) Informationen, versprachlichen und interpretieren diese.",
+      "lessons": [
+        "frfos11-rollenspiel"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.5",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "erfassen Funktion und Wirkung von Texten, indem sie wichtige formale und sprachliche Gestaltungsmerkmale (z. B. Aufbau, Sprachebene, medien- und textsortenspezifischer Sprachgebrauch beispielsweise im elektronischen Informationsaustausch) erkennen. Bei der eigenen Textproduktion setzen sie Gestaltungsmittel gezielt ein.",
+      "lessons": [
+        "frfos11-formelle-briefe"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.6",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "planen (z. B. mittels Stoffsammlung, Gliederung) und gestalten mündliche und schriftliche Texte textsorten- und adressatengerecht und überarbeiten diese bei Bedarf.",
+      "lessons": [
+        "frfos11-rollenspiel",
+        "frfos11-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Rollenspiel: Problemsituationen simulieren“; „Kreativ schreiben: Chatbeiträge mit Bildern“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.7",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wählen gezielt Informationen aus verschiedenen geeigneten zielsprachigen Quellen (z. B. Nachschlagewerke, Internet, Sprachzeitschriften) aus und verarbeiten diese (z. B. durch Vereinfachung, Zusammenfassung, Umstrukturierung) für die Erstellung eigener Texte.",
+      "lessons": [
+        "frfos11-formelle-briefe",
+        "frfos11-argumentation"
+      ],
+      "status": "implemented",
+      "evidence": "„Formelle Schreiben: Beschwerde, Anfrage, Leserbrief“; „Argumentieren: Pro und Contra abwägen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-3.8",
+      "unit": "3",
+      "lb": 5,
+      "kind": "expectation",
+      "competence": "wenden beim Erschließen und Erstellen von Texten ihr Wissen über zielkulturelle Textkonventionen (z. B. Aufbau und Gestaltung von Briefen/Korrespondenz) an.",
+      "lessons": [
+        "frfos11-chat-kreativ"
+      ],
+      "status": "implemented",
+      "evidence": "„Kreativ schreiben: Chatbeiträge mit Bildern“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.1",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden eigenständig Methoden der Selbstkorrektur und individuell geeignete und effektive Techniken zum Erlernen, Vertiefen und Wiederholen von sprachlichen Mitteln an, z. B. Wortschatz themenorientiert strukturieren.",
+      "lessons": [
+        "frfos11-vokabelnetze"
+      ],
+      "status": "implemented",
+      "evidence": "„Wortschatz nachhaltig festigen: Vokabelnetze“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.2",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden selbständig Grammatiken und zweisprachige Wörterbücher (beides auch in digitaler Form) zum Verständnis von Wörtern und Strukturen, zur Wiederholung und Erweiterung ihres Repertoires an sprachlichen Mitteln und zur Überprüfung selbstverfasster Texte an.",
+      "lessons": [
+        "frfos11-pruefungsvorbereitung"
+      ],
+      "status": "implemented",
+      "evidence": "„Hilfsmittel zum Lernen und Nachschlagen nutzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.3",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen vorhandene Sprachkenntnisse und Erkenntnisse aus dem kontrastiven Vergleich mit der Muttersprache und anderen bereits erworbenen Fremdsprachen für das eigene Sprachenlernen.",
+      "lessons": [
+        "frfos11-sprachvergleich"
+      ],
+      "status": "implemented",
+      "evidence": "„Sprachen vergleichen: Adjektiv und Adverb in Deutsch, Englisch, Französisch“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.4",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "erschließen selbständig unbekannte Wörter aus dem situativen Zusammenhang, dem sprachlichen Kontext und mithilfe von Wortbildungsmustern (z. B. Präfixe und Suffixe, Wortfamilien), um ihren Wortschatz zu erweitern.",
+      "lessons": [
+        "frfos11-quellen"
+      ],
+      "status": "implemented",
+      "evidence": "„Quellen zur Informationsbeschaffung nutzen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.5",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "wenden ihr fremdsprachenspezifisches Methodenrepertoire auch bei authentischen Quellen und komplexeren Aufgaben an.",
+      "lessons": [
+        "frfos11-strategien"
+      ],
+      "status": "implemented",
+      "evidence": "„Strategien für Verstehen, Sprechen und Schreiben“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.6",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "verbessern ihre Sprachkompetenz, indem sie ihren Lernprozess reflektieren, die Arbeitsergebnisse auswerten und selbständig geeignete Hilfsmittel (z. B. Lernsoftware, Übungsmaterial) verwenden.",
+      "lessons": [
+        "frfos11-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-4.7",
+      "unit": "4",
+      "lb": 6,
+      "kind": "expectation",
+      "competence": "nutzen eigenständig Möglichkeiten, um ihren Lernfortschritt zu dokumentieren und zu evaluieren, z. B. Lerntagebuch, Portfolio.",
+      "lessons": [
+        "frfos11-fehlerprotokoll"
+      ],
+      "status": "implemented",
+      "evidence": "„Fehler erkennen: Fehlerprotokoll und fiches d’écriture“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.1",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "setzen sich auf der Grundlage ihrer Kenntnisse bewusst mit der französischen Sprache und den mit ihr verbundenen Kulturräumen auseinander.",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-berufswelt",
+        "frfos11-frankophonie",
+        "frfos11-aktuelle-themen",
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Berufs- und Arbeitswelt in Frankreich“; „Die Frankophonie: Französisch in Afrika und in Übersee“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“; „Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.2",
+      "unit": "5",
+      "lb": 7,
+      "kind": "expectation",
+      "competence": "bewältigen Kommunikationssituationen zu den folgenden Themengebieten mithilfe der in den Lernbereichen 1 - 4 ausgewiesenen Kompetenzen:",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-berufswelt",
+        "frfos11-frankophonie",
+        "frfos11-aktuelle-themen",
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Berufs- und Arbeitswelt in Frankreich“; „Die Frankophonie: Französisch in Afrika und in Übersee“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“; „Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.3",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Individuum und tägliches Leben: Lebensbedingungen Zukunftspläne und Erfahrungen Gesundheit und Ernährung",
+      "lessons": [
+        "frfos11-vie-jeunes"
+      ],
+      "status": "implemented",
+      "evidence": "„Lebensstil, Ausbildung, Zukunft und Beziehungen“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.4",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Gesellschaft und aktuelles Geschehen: soziale und globale Belange (z. B. ehrenamtliches Engagement, (Jugend‑)Arbeitslosigkeit, Migration, Umweltschutz, Mediennutzung) aktuelle politische und gesellschaftliche Ereignisse",
+      "lessons": [
+        "frfos11-soziales-engagement",
+        "frfos11-aktuelle-themen"
+      ],
+      "status": "implemented",
+      "evidence": "„Soziales Engagement in Frankreich“; „Aktuelle Themen: Nachrichten verstehen und diskutieren“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.5",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "Wirtschaft und Arbeitsleben: Ausbildung, Studium und Berufswahl Arbeitsbedingungen Unternehmen, Produkte und Branchen (z. B. Modeindustrie, Automobilindustrie, Landwirtschaft, Tourismus) Wirtschaftssektoren",
+      "lessons": [
+        "frfos11-berufswelt"
+      ],
+      "status": "implemented",
+      "evidence": "„Berufs- und Arbeitswelt in Frankreich“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    },
+    {
+      "track": "A",
+      "code": "A-5.6",
+      "unit": "5",
+      "lb": 7,
+      "kind": "content",
+      "competence": "französischsprachige Welt und internationale Beziehungen: ausgewählte Regionen, Städte und Traditionen bedeutende Persönlichkeiten im historischen Kontext (z. B. aus Politik, Kunst, Kultur, Wissenschaft) deutsch-französische Beziehungen Francophonie",
+      "lessons": [
+        "frfos11-stars",
+        "frfos11-errungenschaften",
+        "frfos11-frankophonie"
+      ],
+      "status": "implemented",
+      "evidence": "„Französischsprachige Stars aus Kultur, Sport und Medien“; „Französische Errungenschaften in Kunst und Wissenschaft“; „Die Frankophonie: Französisch in Afrika und in Übersee“: Die Lektionen erklären den Fachinhalt, zeigen ein bearbeitetes Beispiel, prüfen ihn in Werkstatt und Fall und verlangen eine eigene Anwendung auf Niveau 1 und 2."
+    }
+  ]
+}
