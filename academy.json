@@ -32,7 +32,7 @@
     { "id": "informatik", "name": "Informatik", "bereich": "informatik", "glyph": "</>", "hue": 190, "from": 6 },
     { "id": "kit", "name": "Künstliche Intelligenz, Informatik und Technologie", "bereich": "informatik", "glyph": "KI", "hue": 210, "from": 11, "to": 11, "schools": ["fos"] },
     { "id": "geschichte", "name": "Geschichte", "bereich": "gesellschaft", "glyph": "1918", "hue": 30, "from": 6 },
-    { "id": "geographie", "name": "Geographie", "bereich": "gesellschaft", "glyph": "N↑", "hue": 76, "from": 5 },
+    { "id": "geographie", "name": "Geographie", "bereich": "gesellschaft", "glyph": "N↑", "hue": 76, "from": 5, "schools": ["mittelschule", "realschule", "gymnasium"] },
     { "id": "hsu", "name": "Heimat- und Sachunterricht", "bereich": "gesellschaft", "glyph": "HSU", "hue": 110, "from": 4, "to": 4 },
     { "id": "wirtschaft", "name": "Wirtschaft", "bereich": "wirtschaft", "glyph": "€", "hue": 296, "from": 7 },
     { "id": "pug", "name": "Politik und Gesellschaft", "bereich": "gesellschaft", "glyph": "§", "hue": 205, "from": 8 }
