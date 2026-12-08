@@ -49,9 +49,12 @@ export function makeExercise(kind: PracticeKind, rng: Rng, level: Level): Exerci
         field("Zieleinkaufspreis", r.zieleinkauf);
         field("Einstandspreis", r.einstand);
       } else {
+        const rabattB = rng.int(5, 20),
+          skontoB = rng.int(1, 3),
+          bezugB = rng.int(1, 10) * 50;
         const rA = einstandspreis(liste, rabatt, skonto, bezug);
-        const rB = einstandspreis(liste, rng.int(5, 20), rng.int(1, 3), rng.int(1, 10) * 50);
-        task.prompt = `Zwei Lieferanten bieten dieselbe Maschine zum Listenpreis ${fmt(liste)} Euro an. Lieferant A: ${rabatt} Prozent Rabatt, ${skonto} Prozent Skonto, ${fmt(bezug)} Euro Bezugskosten. Lieferant B gewährt andere Konditionen (siehe Rechenhilfe). Berechne beide Einstandspreise und die Differenz (A minus B).`;
+        const rB = einstandspreis(liste, rabattB, skontoB, bezugB);
+        task.prompt = `Zwei Lieferanten bieten dieselbe Maschine zum Listenpreis ${fmt(liste)} Euro an. Lieferant A: ${rabatt} Prozent Rabatt, ${skonto} Prozent Skonto, ${fmt(bezug)} Euro Bezugskosten. Lieferant B: ${rabattB} Prozent Rabatt, ${skontoB} Prozent Skonto, ${fmt(bezugB)} Euro Bezugskosten. Berechne beide Einstandspreise und die Differenz (A minus B).`;
         task.hint = "Je Lieferant die einfache Bezugskalkulation rechnen, dann die Einstandspreise vergleichen.";
         field("Einstandspreis A", rA.einstand);
         field("Einstandspreis B", rB.einstand);

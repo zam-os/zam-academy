@@ -353,13 +353,16 @@ export function marktgleichgewicht(a: number, b: number, c: number, d: number) {
   return { preis: roundTo(preis, 2), menge: roundTo(menge, 2) };
 }
 
-/** Konsumenten- und Produzentenrente im Gleichgewicht (Dreiecksflächen). */
+/** Konsumenten- und Produzentenrente im Gleichgewicht (Dreiecksflächen).
+ *  Aus dem ungerundeten Gleichgewicht rechnen; nur das Endergebnis runden. */
 export function renten(a: number, b: number, c: number, d: number) {
-  const { preis, menge } = marktgleichgewicht(a, b, c, d);
+  if (![a, b, c, d].every(positive)) throw new Error("Die Parameter a, b, c, d müssen positiv sein.");
+  const preis = (a + c) / (b + d);
+  const menge = a - b * preis;
   const hoechstpreis = a / b; // Nachfrage wird null
   const mindestpreis = c / d; // Angebot wird null
-  if (hoechstpreis <= preis || preis <= mindestpreis)
-    throw new Error("Die Renten setzen einen inneren Gleichgewichtspreis voraus.");
+  if (menge <= 0 || hoechstpreis <= preis || preis <= mindestpreis)
+    throw new Error("Die Renten setzen eine positive Menge und einen inneren Gleichgewichtspreis voraus.");
   return {
     konsumentenrente: roundTo(0.5 * menge * (hoechstpreis - preis), 2),
     produzentenrente: roundTo(0.5 * menge * (preis - mindestpreis), 2),

@@ -43,6 +43,14 @@ describe("generated tasks", () => {
           for (const f of task.fields) expect(Number.isFinite(f.answer)).toBe(true);
         }
   });
+  it("shows every supplier's input data in the bezug level-2 prompt", () => {
+    for (let seed = 1; seed <= 80; seed++) {
+      const task = makeExercise("bezug", createRng(seed), 2);
+      expect(task.prompt, `bezug/2/${seed}`).toMatch(
+        /Lieferant B: \d+ Prozent Rabatt, \d+ Prozent Skonto, \d+,\d{2} Euro Bezugskosten/,
+      );
+    }
+  });
   it("changes the task between the two levels", () => {
     for (const kind of KINDS) {
       const a = makeExercise(kind, createRng(7), 1);

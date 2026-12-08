@@ -18,11 +18,13 @@ import { bindLab, labHtml } from "./labs";
 import type { Lesson } from "./model/types";
 import {
   completion,
+  freshProgress,
   isComplete,
   keyOf,
   loadProgress,
   noteDocumented,
   saveProgress,
+  STORAGE_KEY,
 } from "./storage/progress";
 import { canAcceptSelfAssessment, checkWorkshop, esc, shuffle } from "./workshop";
 import { parseTrainingDeepLink, zamEnrolRequest } from "./zam/zam-link";
@@ -45,6 +47,27 @@ function persist() {
 }
 function addOnce(list: string[], id: string) {
   if (!list.includes(id)) list.push(id);
+}
+/** Freie Lerntexte bleiben lokal; bei geteiltem Konto müssen sie löschbar sein. */
+const SHARED_WARNING =
+  "Hast du dein eigenes Benutzerkonto oder teilst du es mit anderen? Falls du es teilst, lösche am Ende den Lernstand und die Texte.";
+const sharedMarker = () =>
+  `<details class="shared-note"><summary>ⓘ Gemeinsam genutztes Konto?</summary><p>${SHARED_WARNING} Die App liest, bewertet und versendet deine Texte nicht.</p></details>`;
+function resetProgress() {
+  if (
+    !window.confirm(
+      "Fortschritt zurücksetzen? Das löscht deinen Lernstand und alle eigenen Texte (Begründungen und Praxisnotizen) in diesem Browser.",
+    )
+  )
+    return;
+  try {
+    localStorage.removeItem(STORAGE_KEY);
+  } catch {}
+  const active = p.active;
+  Object.assign(p, freshProgress());
+  p.active = findLesson(active) ? active : LESSONS[0].id;
+  attempts.clear();
+  render();
 }
 function systemTheme(): "light" | "dark" {
   return window.matchMedia?.("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -133,6 +156,7 @@ function render() {
   bindWorkshop(lesson);
   bindWriting(lesson);
   bindNote();
+  $("#reset-progress").addEventListener("click", resetProgress);
   if (lesson.practice) bindPractice(lesson);
   if (lesson.lab) bindLab(lesson.lab);
   updateEvidence();
@@ -269,7 +293,7 @@ function writingHtml(l: Lesson) {
   const task = l.tasks[p.level],
     key = keyOf(l.id, p.level),
     draft = p.drafts[key] ?? "";
-  return `<section class="panel"><div class="eyebrow">${l.practice ? "04" : "03"} · Begründen · Niveau ${p.level}</div><h2>In deinen eigenen Worten</h2><p>${esc(task.prompt)}</p><details><summary>Leitfragen</summary><ul>${task.hints.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></details><label for="draft">Deine Begründung</label><textarea id="draft" maxlength="8000" rows="5" placeholder="Erkläre den Zusammenhang und begründe dein Urteil …">${esc(draft)}</textarea><p class="small">Dein Text wird lokal gespeichert und nicht automatisch bewertet.</p><button id="compare-writing" ${draft.trim().length < 20 ? "disabled" : ""}>Mit dem Beispiel vergleichen</button><div id="self-review" ${p.assessed.includes(key) ? "" : "hidden"}><div class="solution"><strong>Ein mögliches Beispiel</strong><p>${esc(task.model)}</p></div><p>Prüfe deinen eigenen Text an diesen Kriterien:</p>${task.criteria.map((criterion, i) => `<label class="criterion"><input type="checkbox" name="criterion" value="${i}" ${p.assessed.includes(key) ? "checked" : ""}> ${esc(criterion)}</label>`).join("")}<button id="accept-writing">Eigene Einschätzung speichern</button><p id="writing-feedback" role="status"></p></div></section>`;
+  return `<section class="panel"><div class="eyebrow">${l.practice ? "04" : "03"} · Begründen · Niveau ${p.level}</div><h2>In deinen eigenen Worten</h2><p>${esc(task.prompt)}</p><details><summary>Leitfragen</summary><ul>${task.hints.map((h) => `<li>${esc(h)}</li>`).join("")}</ul></details><label for="draft">Deine Begründung</label><textarea id="draft" maxlength="8000" rows="5" placeholder="Erkläre den Zusammenhang und begründe dein Urteil …">${esc(draft)}</textarea><p class="small">Dein Text wird lokal gespeichert und nicht automatisch bewertet.</p>${sharedMarker()}<button id="compare-writing" ${draft.trim().length < 20 ? "disabled" : ""}>Mit dem Beispiel vergleichen</button><div id="self-review" ${p.assessed.includes(key) ? "" : "hidden"}><div class="solution"><strong>Ein mögliches Beispiel</strong><p>${esc(task.model)}</p></div><p>Prüfe deinen eigenen Text an diesen Kriterien:</p>${task.criteria.map((criterion, i) => `<label class="criterion"><input type="checkbox" name="criterion" value="${i}" ${p.assessed.includes(key) ? "checked" : ""}> ${esc(criterion)}</label>`).join("")}<button id="accept-writing">Eigene Einschätzung speichern</button><p id="writing-feedback" role="status"></p></div></section>`;
 }
 function bindWriting(l: Lesson) {
   const key = keyOf(l.id, p.level);
@@ -310,7 +334,7 @@ function footerHtml() {
     ] as const
   )
     .map(([key, label]) => `<label>${label}<textarea data-note="${key}" rows="2" maxlength="4000">${esc(note[key])}</textarea></label>`)
-    .join("")}<label class="criterion"><input id="performed" type="checkbox" ${note.performed ? "checked" : ""}> Ich habe die Maßnahme selbst durchgeführt.</label><p id="note-status" role="status"></p><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Karten führen direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Nachschlagen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Wirtschaft 11 an der Fachoberschule, Ausbildungsrichtung Wirtschaft (W): Betriebswirtschaftslehre (gültig ab 2026/27) und Volkswirtschaftslehre. Keine externen Laufzeitanfragen, Konten oder Telemetrie. Stand: ${EDITORIAL_DATE}.</p></details>`;
+    .join("")}<label class="criterion"><input id="performed" type="checkbox" ${note.performed ? "checked" : ""}> Ich habe die Maßnahme selbst durchgeführt.</label><p id="note-status" role="status"></p>${sharedMarker()}<p class="small">Hinweis für Eltern und Lehrkräfte: Fortschritt und freie Texte bleiben lokal in diesem Browser und werden nicht synchronisiert. Bei einem gemeinsam genutzten Benutzerkonto bitte am Ende den Lernstand und die Texte über „Fortschritt zurücksetzen“ löschen.</p><button id="reset-progress" class="quiet">Fortschritt zurücksetzen</button><h2>Mit ZAM behalten</h2><p>Die zugehörige Zelle hält das Gelernte mit Wiederholungskarten fest. Karten führen direkt zur passenden Lektion.</p><p class="small">Die Anfrage an deinen ZAM-Agenten lautet: „${esc(zamEnrolRequest())}“</p><h2>Nachschlagen</h2><ul>${SOURCES.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join("")}</ul><p class="small">Wirtschaft 11 an der Fachoberschule, Ausbildungsrichtung Wirtschaft (W): Betriebswirtschaftslehre (gültig ab 2026/27) und Volkswirtschaftslehre. Keine externen Laufzeitanfragen, Konten oder Telemetrie. Stand: ${EDITORIAL_DATE}.</p></details>`;
 }
 function bindNote() {
   const update = () => {

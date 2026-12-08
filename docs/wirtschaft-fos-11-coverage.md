@@ -57,7 +57,7 @@ node scripts/verify-release.mjs
 node scripts/check-curriculum.mjs
 ```
 
-Ergebnis: keine Typfehler; 3 Testdateien mit 64 Tests grün (darunter 23 Aufgabenfamilien × 2 Stufen × 80 Seeds = 3680 generierte Aufgaben, die die Rundung akzeptieren und eine Ein-Cent-Abweichung ablehnen); `dist/index.html` mit 212,56 kB gebaut; `release/ZAM-Academy-Wirtschaft-11-FOS-offline.zip` erzeugt; `verify-release` meldet „Verified self-contained HTML and ZAM-Academy-Wirtschaft-11-FOS-offline.zip."; `check-curriculum` meldet „BWL: 23 rows, 0 not found in the snapshot", „VWL: 12 rows, 0 not found in the snapshot" und „35 verbatim competence rows in total; both snapshot SHA-256 hashes match coverage.json."
+Ergebnis: keine Typfehler; 3 Testdateien mit 66 Tests grün (darunter 23 Aufgabenfamilien × 2 Stufen × 80 Seeds = 3680 generierte Aufgaben, die die Rundung akzeptieren und eine Ein-Cent-Abweichung ablehnen); `dist/index.html` gebaut; `release/ZAM-Academy-Wirtschaft-11-FOS-offline.zip` erzeugt; `verify-release` meldet „Verified self-contained HTML and ZAM-Academy-Wirtschaft-11-FOS-offline.zip."; `check-curriculum` meldet „BWL: 23 rows, 0 not found in the snapshot", „VWL: 12 rows, 0 not found in the snapshot" und „35 verbatim competence rows in total; both snapshot SHA-256 hashes match coverage.json."
 
 Am Repository-Stamm mit zam-core 0.54.0 in einem Ordner außerhalb des Repositorys:
 
@@ -72,6 +72,15 @@ node scripts/build-catalog.mjs <Pfad außerhalb des Repositorys>
 Ergebnis: 86 Tests grün; `validate-cells` meldet „ok wirtschaft-fos-11/cell.json zam-academy:wirtschaft-fos-11 2026.12.0 (70 items)" und „ok … curated distractors pass zam-core's choice checks"; das Paketskript meldet „ok: 35 atoms / 70 cards installed and verified idempotently."; `package-version` meldet „Every changed package raised its version."; der Katalog enthält 189 Zellen.
 
 **Gebaute App.** Die `dist/index.html` wurde in Chrome geöffnet. Ein Skript hat alle 35 Lektionen auf beiden Stufen über das gerenderte DOM geprüft (Titel, Aufgabenstellung der Stufe, Schnellcheck, Fallwerkstatt, Labor und Rechenwerkstatt wo vorhanden, kein `NaN` und kein `undefined`) und meldet „70 Seiten geprüft, 0 Beanstandungen". Alle 13 Labore wurden einzeln über ihr Readout geprüft (ABC-Klassen, Bezugskalkulation, Andler-Optimum 316,23, Nutzwert 7,05/7,55, Bilanzsumme, GuV-Staffel 400.000/210.000/150.000, BAB-Sätze 20/50 Prozent, Maschinenstundensatz, Kalkulation 240/210/470/550,50/748,98, Nachfrage, Marktgleichgewicht 20 Euro/60 Stück mit Renten 900/450, Polypol-Preisspielraum, Preisgrenze mit Mangel). Bildschirmfotos von Lernpfad, BWL- und VWL-Lektionen mit Labor im hellen und dunklen Schema bestätigen die Darstellung; die Konsole blieb ohne Warnungen und Fehler. Ein erster Durchlauf hatte neun Labore ohne Readout gefunden (Schrittweiten-Basis der Zahlenfelder passte nicht zum Startwert, `reportValidity()` schlug fehl); die Felder nutzen jetzt `step="any"`, danach rendern alle 13 Labore.
+
+## Korrekturen aus dem Review
+
+Ein Review hat das Paket geprüft; vier Befunde sind behoben:
+
+- **[P1] Bezugskalkulation Niveau 2.** Der Vergleich zweier Lieferanten nannte die Konditionen von Lieferant B nicht im Aufgabentext. Die generierten Rabatt-, Skonto- und Bezugskostenwerte von B stehen jetzt vollständig in der Aufgabenstellung; ein Test prüft über 80 Seeds, dass die Daten von B im gerenderten Text erscheinen.
+- **[P1] Renten aus ungerundetem Gleichgewicht.** `renten()` rechnete mit den bereits auf zwei Dezimalstellen gerundeten Werten von `marktgleichgewicht()` und verfälschte damit das Endergebnis. Die Renten werden jetzt aus dem ungerundeten Gleichgewicht berechnet und nur das Endergebnis gerundet; ein Regressionstest mit nicht ganzzahligem Gleichgewicht (a=120, b=1, c=10, d=2 → 2938,89 / 1469,44) sichert das ab.
+- **[P1] Freie Lerntexte: Warnung und Löschweg.** Neben den Begründungs- und Praxisnotiz-Feldern steht jetzt ein aufklappbarer Hinweis „Gemeinsam genutztes Konto?" mit dem Wortlaut aus `AGENTS.md`, dazu ein Hinweis für Eltern und Lehrkräfte und die Schaltfläche „Fortschritt zurücksetzen", die den Speicher-Schlüssel samt Entwürfen und Notizen löscht.
+- **[P2] Bilanz-Gliederung nach § 266 HGB.** Die Lektion formulierte fälschlich, das Anlagevermögen selbst sei „zunehmend nach Liquidität" gegliedert. Korrigiert: Die Aktivseite ist grob nach zunehmender Liquidität (Anlage- vor Umlaufvermögen), die Passivseite nach zunehmender Fristigkeit gegliedert.
 
 ## Offen
 

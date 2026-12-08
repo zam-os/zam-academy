@@ -195,6 +195,10 @@ describe("VWL – Märkte", () => {
     expect(preisgrenze(100, 2, 20, 4, 26).art).toBe("ueberschuss");
     expect(preisgrenze(100, 2, 20, 4, 20).art).toBe("gleichgewicht");
   });
+  it("computes rents from the unrounded equilibrium (non-integer case)", () => {
+    // P* = 130/3, Q* = 230/3: rounding only the final result, not the inputs.
+    expect(renten(120, 1, 10, 2)).toEqual({ konsumentenrente: 2938.89, produzentenrente: 1469.44 });
+  });
   it("keeps Qd = Qs at equilibrium and rents positive across a grid", () => {
     for (const a of [80, 100, 150])
       for (const b of [1, 2, 4])
