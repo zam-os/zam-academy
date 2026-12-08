@@ -22,6 +22,7 @@
   "chemie-realschule-10": {"cellChecks": ["validate-migration"]},
   "chemie-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-migration"]},
   "chemie-realschule-9": {"cellChecks": ["validate-migration"]},
+  "deutsch-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "deutsch-grundschule-4": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "deutsch-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "deutsch-gymnasium-6": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},

@@ -1,0 +1,1362 @@
+[
+	{
+		"id": "dfos11-zuhoeren-mitschrift",
+		"stage": "sprechen",
+		"title": "Zuhören, mitschreiben, zurückmelden",
+		"skill": "Trenne in Gesprächen und Referaten Aussage, Intention und Argumentation, halte sie in einer strukturierten Mitschrift fest und gib wertschätzend Feedback.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Wer einem längeren Beitrag folgt, hält drei Ebenen auseinander: die Aussage (Was wird behauptet?), die Intention (Was will die sprechende Person erreichen?) und die Argumentation (Womit wird die Aussage gestützt?). Nonverbale und paraverbale Signale wie Blick, Gestik, Stimmlage und Tempo verraten zusätzlich, ob ein Beitrag sachlich, ironisch oder drängend gemeint ist. Eine Mitschrift hält diese Ebenen getrennt fest, damit du später genau auf den Kern antwortest.",
+			"Beispiel aus einer Podiumsdiskussion an der Fachoberschule: Mara spricht sich gegen ein verpflichtendes Praktikum in der Vorklasse aus. Sie nennt den Zeitdruck durch die vielen Klausuren, verweist auf Erfahrungen aus der zehnten Klasse und schlägt vor, Praktika in die Ferien zu legen. Deine Mitschrift notiert Aussage, Intention, Argumentation und die Signale der Stimme. Auf dieser Grundlage formulierst du ein Feedback, das zuerst den Kern wiedergibt und dann einen konkreten Vorschlag macht."
+		],
+		"material": "Gesprächsbeitrag von Mara (zum Vorlesen):\n„Ich bin gegen ein verpflichtendes Praktikum in der elften Klasse. Wir schreiben in diesem Jahr so viele Klausuren, dass ein zweiwöchiges Praktikum mitten im Halbjahr den Stoff der Vorklasse gefährdet. In der zehnten Klasse habe ich erlebt, dass ein Betrieb uns nur zugeschaut hat, ohne uns etwas zu erklären. Deshalb schlage ich vor, Praktika in die Ferien zu legen und sie mit einem Bericht zu verbinden, den wir im Deutschunterricht besprechen.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Notiere beim Zuhören Aussage, Intention, Argumentation und Signale getrennt und gib Feedback, das den Kern zuerst wiedergibt.",
+		"lehrplan": "D11 · 1.1",
+		"check": {
+			"wrong": "Den Beitrag sofort bewerten, ohne ihn wiederzugeben",
+			"explanation": "Verstehendes Zuhören sichert zuerst Aussage, Intention und Argumentation und zeigt Wertschätzung, bevor du differenziert Stellung nimmst."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Rückmeldung trifft Aussage, Intention und Begründung von Maras Beitrag genau?",
+				"options": [
+					"Du hältst das Praktikum für überflüssig und willst es ganz abschaffen.",
+					"Du findest, dass zwei Wochen Praktikum im Halbjahr zu kurz sind.",
+					"Du gibst wieder, dass Mara den Stoff der Vorklasse schützen will, und schlägst ein Ferienpraktikum mit Bericht vor."
+				],
+				"answer": "Du gibst wieder, dass Mara den Stoff der Vorklasse schützen will, und schlägst ein Ferienpraktikum mit Bericht vor.",
+				"feedback": "Mara wendet sich nicht gegen Praktika überhaupt, sondern gegen den Zeitpunkt mitten im Halbjahr und schlägt selbst eine Alternative vor."
+			},
+			{
+				"prompt": "Woran erkennst du beim Zuhören, ob ein Beitrag drängend oder sachlich gemeint ist?",
+				"options": [
+					"An der Stimmlage, am Tempo und an der Körpersprache der sprechenden Person.",
+					"An der Länge des Beitrags in Minuten.",
+					"An der Anzahl der Personen, die gleichzeitig sprechen."
+				],
+				"answer": "An der Stimmlage, am Tempo und an der Körpersprache der sprechenden Person.",
+				"feedback": "Paraverbale und nonverbale Signale ergänzen den Wortlaut und zeigen, wie ein Beitrag gemeint ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören Aussage, Intention und Argumentation in drei Stichpunkten und formuliere danach ein wertschätzendes Feedback in vier Sätzen.",
+				"model": "Aussage: Ein verpflichtendes Praktikum mitten im Halbjahr gefährdet den Stoff der Vorklasse. Intention: Mara möchte den Lernstoff schützen und eine machbare Alternative vorschlagen. Argumentation: Sie nennt die vielen Klausuren und ihre Erfahrung aus der zehnten Klasse. Feedback: Ich greife deinen Punkt auf, dass der Zeitdruck im Halbjahr groß ist. Dein Vorschlag, das Praktikum in die Ferien zu legen und mit einem Bericht zu verbinden, ist nachvollziehbar. Ich würde ergänzen, dass die Schule die Betriebe vorher über die Erwartungen informiert. So weiß jeder Betrieb, was auf ihn zukommt, und die Klasse kann die Berichte besser vorbereiten.",
+				"criteria": [
+					"Aussage, Intention und Argumentation getrennt notiert",
+					"Feedback beginnt mit einer wertschätzenden Wiedergabe",
+					"Ein konkreter Vorschlag aus dem Beitrag aufgegriffen"
+				]
+			},
+			"2": {
+				"prompt": "Nimm kritisch zu Maras Vorschlag Stellung: Gib zuerst ihr stärkstes Argument fair wieder, bringe dann einen sachlichen Einwand gegen ein Ferienpraktikum ein und beende mit einem Kompromiss, der beide Seiten berücksichtigt.",
+				"model": "Mara benennt zu Recht, dass ein Praktikum mitten im Halbjahr die Vorklasse belastet. Gegen ein Ferienpraktikum spricht, dass viele Betriebe in den Sommerferien schließen und dass Jugendliche dann keine Erholungszeit mehr haben. Ein Kompromiss wäre ein einwöchiges Praktikum in den Herbstferien mit einem kurzen Bericht, den wir im Deutschunterricht besprechen. So bleibt der Stoff geschützt und die Erfahrung trotzdem verbindlich.",
+				"criteria": [
+					"Stärkstes Argument fair wiedergegeben",
+					"Einwand sachlich und konkret begründet",
+					"Kompromiss nennt beide Seiten"
+				]
+			}
+		},
+		"visual": {
+			"kind": "constellation",
+			"title": "Drei Ebenen eines Beitrags",
+			"constellation": {
+				"figures": [
+					"Sprecherin",
+					"Zuhörer",
+					"Kursgruppe"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Aussage und Intention"
+					},
+					{
+						"from": 1,
+						"to": 2,
+						"label": "Mitschrift und Feedback"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Signale der Stimme"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Erfassen",
+					"text": "Aussage, Absicht, Begründung",
+					"detail": "Beim Zuhören trennst du, was gesagt wird, welches Ziel verfolgt wird und wie es gestützt wird.",
+					"blocks": [
+						{
+							"text": "Kein Praktikum im Halbjahr",
+							"label": "Aussage",
+							"tone": "subject"
+						},
+						{
+							"text": "Stoff der Vorklasse schützen",
+							"label": "Intention",
+							"tone": "predicate"
+						},
+						{
+							"text": "Klausurdruck und Erfahrung",
+							"label": "Argumentation",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Mitschreiben",
+					"text": "Strukturierte Notiz",
+					"detail": "Eine Mitschrift hält die Ebenen getrennt fest und notiert, was offen geblieben ist.",
+					"blocks": [
+						{
+							"text": "Kernaussage in einem Satz",
+							"label": "Kopf",
+							"tone": "subject"
+						},
+						{
+							"text": "Stützung mit Beispiel",
+							"label": "Hauptfeld",
+							"tone": "predicate"
+						},
+						{
+							"text": "Offene Frage am Rand",
+							"label": "Rand",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Rückmelden",
+					"text": "Erst wiedergeben, dann ergänzen",
+					"detail": "Ein wertschätzendes Feedback gibt den Kern wieder und schlägt auf dieser Basis eine Verbesserung vor.",
+					"blocks": [
+						{
+							"text": "Kern in eigenen Worten",
+							"label": "Wertschätzung",
+							"tone": "subject"
+						},
+						{
+							"text": "Konkretes Anliegen",
+							"label": "Vorschlag",
+							"tone": "predicate"
+						},
+						{
+							"text": "Rückfrage statt Urteil",
+							"label": "Dialog",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"text": "Wer spricht?",
+						"label": "Beitrag",
+						"tone": "subject"
+					},
+					{
+						"text": "Worüber?",
+						"label": "Thema",
+						"tone": "predicate"
+					},
+					{
+						"text": "Wie wirkt es?",
+						"label": "Eindruck",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-hoertext-position",
+		"stage": "sprechen",
+		"title": "Hörtexte zusammenfassen und Position beziehen",
+		"skill": "Fasse wesentliche Aussagen komplexerer gesprochener Texte in eigenen Worten zusammen, lege die Intention offen und entwickle daraus eine eigene, eigenständig begründete Position.",
+		"bindings": [
+			"1.1"
+		],
+		"paragraphs": [
+			"Beim Zuhören gehst du in drei Schritten vor. Erst erfasst du den Inhalt, also die wesentlichen Aussagen des Textes, und hältst sie in eigenen Worten fest. Dann legst du die Intention offen: Was will die sprechende Person mit ihrem Beitrag erreichen? Schließlich entwickelst du eine eigene Position zum Gehörten. Diese Position ist nicht dasselbe wie die Position der sprechenden Person. Du kannst sie teilen, ergänzen oder mit einem Gegenargument versehen. Gerade bei komplexeren Beiträgen ist das wichtig, weil dort mehrere Argumente nebeneinander stehen und ein Einwand die Aussage nicht einfach umkehrt. Wer sofort zustimmt oder sofort widerspricht, verliert die Kette der Begründung aus dem Blick.",
+			"Beispiel: In einer Podiumsdiskussion zur Einführung digitaler Lerngeräte hält Ilka Roth, Sprecherin der Schülervertretung, einen kurzen Beitrag. Sie fordert ein Leihmodell statt eines Kaufs, weil die Geräte zu Hause ungleich verteilt sind, und sie räumt ein, dass Ablenkung möglich ist. Deine Zusammenfassung lautet: Digitale Geräte sollen eingeführt, aber durch ein Leihmodell fair zugänglich gemacht werden. Die Intention ist, die Akzeptanz in der Schule zu sichern, statt ein Verbot zu verhängen. Deine eigene Position kann lauten: Du findest das Leihmodell überzeugend, willst aber zusätzlich, dass die Nutzungsregeln mit der Schülervertretung gemeinsam vereinbart werden. So bleibt dein Urteil erkennbar vom Standpunkt der Sprecherin getrennt."
+		],
+		"material": "Gesprächsbeitrag von Ilka Roth (zum Vorlesen):\n„Mein Name ist Ilka Roth, und ich vertrete in dieser Schule die Schülerinnen und Schüler der Vorklasse. Ich spreche heute über digitale Lerngeräte, also Tablets, die im Unterricht benutzt werden könnten. Viele von uns haben zu Hause ein Gerät, andere nicht. Wer von der Schule verlangt, dass jeder ein eigenes Tablet kauft, trifft diejenigen am härtesten, die ohnehin wenig dafür haben. Deshalb schlage ich ein Leihmodell vor: Die Geräte bleiben in der Schule, sie werden im Unterricht ausgegeben und danach wieder eingesammelt. Ein zweiter Punkt ist mir wichtig. Die Einführung soll schrittweise erfolgen, zuerst in einem Fach, und die Lehrkräfte sollen Fortbildungen bekommen, bevor die Geräte in mehreren Klassen stehen. Ich weiß, dass es Einwände gibt. Manche sagen, Tablets lenken beim Lernen ab. Das stimmt, wenn man sie falsch einsetzt. Deshalb halte ich es für wichtiger, Regeln zu vereinbaren, die alle mittragen, als ein Verbot zu verhängen, das man umgeht. Ich bitte euch, über die Bedingungen zu reden und nicht nur über das Für und Wider.“",
+		"materialLabel": "Hörtext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Fasse zuerst Inhalt und Intention des Gehörten in eigenen Worten zusammen und entwickle erst danach deine eigene Position, die du vom Standpunkt der sprechenden Person klar trennst.",
+		"lehrplan": "D11 · 1.1",
+		"check": {
+			"wrong": "Den Beitrag sofort bewerten, ohne vorher Inhalt und Intention zusammenzufassen",
+			"explanation": "Erst das Erfassen von Inhalt und Intention sichert die Kette der Begründung. Erst danach kannst du eine eigene Position entwickeln, ohne sie mit der Position der sprechenden Person zu verwechseln."
+		},
+		"cases": [
+			{
+				"prompt": "Was ist die zentrale Aussage von Ilkas Beitrag?",
+				"options": [
+					"Digitale Lerngeräte sollen eingeführt, aber durch ein Leihmodell fair zugänglich gemacht werden.",
+					"Digitale Lerngeräte gehören an der Fachoberschule grundsätzlich verboten.",
+					"Die Schülervertretung will die Anschaffung von Tablets sofort für alle Klassen beschließen."
+				],
+				"answer": "Digitale Lerngeräte sollen eingeführt, aber durch ein Leihmodell fair zugänglich gemacht werden.",
+				"feedback": "Ilka fordert weder ein Verbot noch eine Sofortentscheidung, sondern ein Leihmodell und eine schrittweise Einführung mit Fortbildungen."
+			},
+			{
+				"prompt": "Wie entwickelst du eine eigene Position zum Gehörten?",
+				"options": [
+					"Du formulierst eine Position, die du mit einem eigenen Argument begründest, und sagst, worin sie sich von Ilkas Position unterscheidet.",
+					"Du gibst wieder, dass Ilka Tablets skeptisch sieht, und lässt die eigene Meinung weg.",
+					"Du übernimmst Ilkas Position, weil ihre Argumente in der Diskussion überzeugend waren."
+				],
+				"answer": "Du formulierst eine Position, die du mit einem eigenen Argument begründest, und sagst, worin sie sich von Ilkas Position unterscheidet.",
+				"feedback": "Eine eigene Position ist eigenständig begründet und lässt sich von der Position der sprechenden Person abgrenzen; bloße Übernahme oder Weglassen ist keine Position."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Bitte eine andere Person, dir den Hörtext vorzulesen, bevor du ihn öffnest. Notiere beim ersten Hören in Stichworten, was Ilka behauptet und womit sie begründet, und lege danach fest, was ihre Intention ist. Fasse den Beitrag in zwei Sätzen in eigenen Worten zusammen und formuliere anschließend deine eigene Position in einem Satz, der dein eigenes Argument enthält.",
+				"model": "Inhalt: Ilka Roth will digitale Lerngeräte an der Schule einführen, aber nicht über den Kauf durch die Familien. Sie schlägt ein Leihmodell vor, weil die Geräte zu Hause ungleich verteilt sind, und fordert eine schrittweise Einführung mit Fortbildungen für die Lehrkräfte. Intention: Sie will, dass die Schule die Vorteile der Geräte nutzt, ohne dass Familien ohne Geld benachteiligt werden, und sie will die Akzeptanz durch gemeinsam vereinbarte Regeln sichern. Meine Position: Ich finde das Leihmodell überzeugend und ergänze, dass die Nutzungsregeln mit der Schülervertretung gemeinsam festgelegt werden sollten, weil Regeln, die nur von oben kommen, schnell umgangen werden.",
+				"criteria": [
+					"Inhalt und Intention getrennt wiedergegeben",
+					"Zusammenfassung in eigenen Worten statt in wörtlichen Auszügen",
+					"Eigene Position mit einem eigenen Argument formuliert"
+				]
+			},
+			"2": {
+				"prompt": "In einer zweiten Runde der Podiumsdiskussion nennt eine Lehrkraft drei Einwände gegen Ilkas Vorschlag. Wähle zwei davon aus und widerlege sie, indem du zuerst ihre Stärke anerkennst, dann mit einem Argument aus dem Gehörten antwortest und zuletzt deine eigene Position präzisierst.",
+				"model": "Die Lehrkraft wendet zu Recht ein, dass Leihgeräte in den Pausen knapp sein könnten und dass Reparaturen Zeit kosten. Den ersten Punkt kann ich mit Ilkas Vorschlag beantworten: Die Geräte werden im Unterricht ausgegeben und danach wieder eingesammelt, sie bleiben also in der Schule und stehen in den Pausen nicht zur Verfügung. Beim zweiten Punkt räume ich ein, dass eine Reparaturliste nötig wäre, und schlage vor, dass die Schülervertretung sie gemeinsam mit der Schulleitung erstellt. Meine Position bleibt, dass das Leihmodell die gerechtere Lösung ist, allerdings nur mit verbindlichen Regeln, die vorher festgelegt werden.",
+				"criteria": [
+					"Beide Einwände werden zuerst wertschätzend anerkannt",
+					"Antwort stützt sich auf Inhalt des Hörtextes",
+					"Eigene Position wird präzisiert statt nur wiederholt"
+				]
+			}
+		},
+		"extension": "Klassenarbeit: Drei Personen aus der Kursgruppe tragen den Hörtext vor und vergleichen danach, wie unterschiedlich die Intention der Sprecherin bei ihnen ankommt. Wer die eigene Position begründen kann, ohne sie mit der Sprecherin zu verwechseln, hat den Kern der Aufgabe verstanden.",
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Gehörten zur eigenen Position",
+			"timeline": {
+				"points": [
+					"Hören und markieren",
+					"Inhalt verdichten",
+					"Intention bestimmen",
+					"Gegenposition prüfen",
+					"eigene Position formulieren"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Erfassen",
+					"text": "Hören und markieren",
+					"detail": "Beim ersten Hören markierst du Wendungen, die begründen, bewerten oder einwenden. So behältst du die Kette des Gedankens auch bei schnellem Sprechtempo.",
+					"blocks": [
+						{
+							"label": "Markierung",
+							"text": "Begründung mit einem Wenn",
+							"tone": "subject"
+						},
+						{
+							"label": "Stützung",
+							"text": "Viele haben ein Gerät, andere nicht",
+							"tone": "predicate"
+						},
+						{
+							"label": "Einwand",
+							"text": "Tablets können beim Lernen ablenken",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Verdichten",
+					"text": "Inhalt in eigenen Worten",
+					"detail": "Du fasst das Gehörte zusammen, ohne die Formulierungen der sprechenden Person zu übernehmen. Ein Satz trägt die Kernaussage, ein zweiter die wichtigste Stützung.",
+					"blocks": [
+						{
+							"label": "Kernaussage",
+							"text": "Geräte ja, aber als Leihmodell",
+							"tone": "subject"
+						},
+						{
+							"label": "Stützung",
+							"text": "Geräte sind zu Hause ungleich verteilt",
+							"tone": "predicate"
+						},
+						{
+							"label": "Offen",
+							"text": "Regeln gemeinsam vereinbaren",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Prüfen",
+					"text": "Intention und Gegenposition",
+					"detail": "Nun klärst du, was die sprechende Person will, und prüfst, ob deine Position sich von ihrer unterscheidet oder sie ergänzt.",
+					"blocks": [
+						{
+							"label": "Intention",
+							"text": "Akzeptanz durch Regeln statt durch ein Verbot",
+							"tone": "subject"
+						},
+						{
+							"label": "Abgrenzung",
+							"text": "Zustimmung mit eigener Ergänzung",
+							"tone": "predicate"
+						},
+						{
+							"label": "Position",
+							"text": "Regeln mit der Schülervertretung vereinbaren",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Gehörter Text",
+						"text": "Beitrag einer Sprecherin",
+						"tone": "subject"
+					},
+					{
+						"label": "Meine Notiz",
+						"text": "Kern und Stützung",
+						"tone": "predicate"
+					},
+					{
+						"label": "Mein Urteil",
+						"text": "Position mit Argument",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-vortragen-sinngestaltend",
+		"stage": "sprechen",
+		"title": "Texte formgerecht und sinngestaltend vortragen",
+		"skill": "Trage literarische und pragmatische Texte formgerecht und sinngestaltend vor, setze Pausen, Betonung und Tempo bewusst und vertiefe darüber dein Textverständnis.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Formgerecht vorlesen und sinngestaltend vortragen sind zwei verschiedene Anforderungen. Formgerecht heißt: du sprichst deutlich, gibst jedem Satz ein Ende, sprichst in normalem Tempo und hältst den Satzbau des Textes ein, statt zu erzählen. Sinngestaltend heißt: du setzt Pausen an die Stellen, an denen die Bedeutung kippt, betonst die entscheidenden Wörter und wechselst das Tempo, wenn die Stimmung wechselt. Beides hängt zusammen. Wer sinngestaltend vorträgt, merkt beim Üben, wo er den Text noch nicht verstanden hat, und vertieft so sein Textverständnis.",
+			"Beispiel: In der Erzählung über Nele, die auf den letzten Bus wartet, steht am Ende der Satz, dass ihre Handschuhe im Bus liegen geblieben sind. Formgerecht gelesen klingt der Satz wie eine nüchterne Information. Sinngestaltend gelesen trägt er die halbe Geschichte: Erst der startende Motor macht Nele bewusst, was passiert ist. Du setzt vor das letzte Komma eine kurze Pause, senkst am Schluss die Stimme und lässt die letzte Silbe fallen. Beim Üben merkst du, dass die Bedeutung am Ende stärker wirkt als der Bus selbst: Nele hat die Nachricht und die drei ungesagten Sätze zurückgelassen. Diese Erkenntnis hast du erst durch das Vortragen gefunden."
+		],
+		"material": "Die letzte Bushaltestelle am Stadtrand hat kein Dach. Als der Bus um 18 Uhr 40 nicht kam, trat Nele in den Windschatten der Telefonzelle und zählte die Sekunden mit. Ihre Mutter hatte gesagt, sie sei spätestens um sieben zu Hause. Nele dachte an die Nachricht, die sie am Nachmittag nicht beantwortet hatte, und an die drei Sätze, die sie in der Deutschstunde nicht gesagt hatte. Um 18 Uhr 47 bog der Bus um die Ecke. Nele stieg ein, ohne aufzusehen. Erst als der Motor ansprang, merkte sie, dass ihre Handschuhe im Bus liegen geblieben waren.",
+		"materialLabel": "Erzähltext zum Vorlesen",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Markiere Pausen, Betonung und Tempowechsel, bevor du vorträgst: Jede Haltung an einer Stelle folgt aus deinem Textverständnis und macht beim Üben sichtbar, wo es noch fehlt.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Den Text fließend und ohne Pausen vorlesen, damit er in der Zeit bleibt",
+			"explanation": "Ohne gesetzte Pausen und Betonung verschwindet die Bedeutungsebene des Textes. Erst das bewusste Setzen der Mittel macht sichtbar, wo der Text kippt, und vertieft dein Textverständnis."
+		},
+		"cases": [
+			{
+				"prompt": "Was bedeutet es, einen Text sinngestaltend vorzutragen?",
+				"options": [
+					"Du setzt Pausen, Betonung und Tempo dort bewusst ein, wo sie die Bedeutung des Textes tragen.",
+					"Du liest den Text gleichmäßig von Anfang bis Ende, ohne die Betonung zu verändern.",
+					"Du sprichst möglichst laut, damit alle im Raum deine Aussage hören können."
+				],
+				"answer": "Du setzt Pausen, Betonung und Tempo dort bewusst ein, wo sie die Bedeutung des Textes tragen.",
+				"feedback": "Sinngestaltend heißt, die Mittel an der passenden Stelle einzusetzen; gleichmäßiges Vorlesen oder reine Lautstärke sind keine sinngestaltende Gestaltung."
+			},
+			{
+				"prompt": "Warum kann das Vortragen dein Textverständnis vertiefen?",
+				"options": [
+					"Weil du beim Üben merkst, an welcher Stelle der Text für dich noch keine klare Bedeutung trägt.",
+					"Weil du durch das Vorlesen den Wortlaut des Textes garantiert unverändert behältst.",
+					"Weil das Vorlesen immer länger dauert als das Lesen und dadurch mehr Zeit bleibt."
+				],
+				"answer": "Weil du beim Üben merkst, an welcher Stelle der Text für dich noch keine klare Bedeutung trägt.",
+				"feedback": "An einer Stelle, an der du stockst oder falsch betont, liegt oft ein Verständnisproblem: Genau das macht das Vortragen sichtbar und führt zu einer klärenden Neuerschließung."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Lies die Erzählung zweimal vor. Markiere beim ersten Mal im Text, wo eine Pause nötig ist und welches Wort betont werden muss. Trage den Text beim zweiten Mal mit diesen Markierungen vor und notiere danach, an welcher Stelle dein Verständnis noch nicht sicher war.",
+				"model": "Meine Markierungen: Vor dem Gedanken an die Nachricht setze ich eine kleine Pause, weil Nele den Gedanken erst dort zulässt. Das Wort nicht im Satz über die Nachricht betone ich, es trägt das Verschweigen. Vor der Zeile mit dem Motor halte ich eine deutlich längere Pause, damit die Zuhörenden mitbekommen, dass Nele es erst dort bemerkt. Beim Vortragen habe ich an der Stelle mit der Uhrzeit gestottert, weil ich mir nicht sicher war, ob Nele erleichtert oder enttäuscht ist. Nach dem zweiten Lesen war mir klar, dass Nele die vergessenen Handschuhe erst bemerkt, als der Motor anspringt. Die Handschuhe sind nur der äußere Anlass, eigentlich zurückgelassen hat sie die Nachricht und die drei ungesagten Sätze. Genau an dieser Stelle war mein Verständnis vorher unsicher.",
+				"criteria": [
+					"Pausen und Betonungsstellen im Text begründet markiert",
+					"Vortrag setzt die Markierungen tatsächlich um",
+					"Stelle mit unsicherem Verständnis benannt und geklärt"
+				]
+			},
+			"2": {
+				"prompt": "Die Erzählung eignet sich auch als pragmatischer Text: Formuliere eine kurze Nachricht, in der Nele ihrer Mutter erklärt, warum sie später kommt. Halte dabei die Rolle einer Person bei, die sich nicht ausdrücken will, und nutze Pausen und Betonung, um diese Zurückhaltung sprachlich zu gestalten.",
+				"model": "Meine Nachricht: „Mama, ich komme heute etwas später. Der Bus hat sieben Minuten Verspätung, ich stand an der Haltestelle. Ich schreibe dir später noch, warum. Bis gleich, Nele.“ Ich habe vor „ich schreibe dir später noch, warum“ eine Pause gesetzt, weil Nele die Frage nicht beantworten will, und die Betonung liegt auf „später“. Vor „Der Bus hat sieben Minuten Verspätung“ spreche ich schneller, das klingt nach einer Ausrede und nach jemandem, der die eigentliche Antwort meidet. Die ruhige, niedrige Stimme am Ende soll zeigen, dass sie dennoch verlässlich ist. So bleibt die Zurückhaltung hörbar, ohne dass ich sie erkläre.",
+				"criteria": [
+					"Nachricht übernimmt die Zurückhaltung der Figur",
+					"Pausen und Betonung wirken auf die Haltung der Figur",
+					"Formulierung passt zum Adressaten"
+				]
+			}
+		},
+		"extension": "Stimmübung in der Klasse: Jede Gruppe trägt denselben Abschnitt mit einer anderen Vorgabe vor, etwa als aufgeregte Person, als jemand, der schweigt, oder als jemand, der erleichtert ist. Danach wird verglichen, welche Textstelle durch die veränderte Stimme überhaupt erst sichtbar wurde.",
+		"visual": {
+			"kind": "timeline",
+			"title": "Vom Text zur sinngestaltenden Stimme",
+			"timeline": {
+				"points": [
+					"Text erschließen",
+					"Pausen und Betonung markieren",
+					"Probelauf",
+					"Vortrag",
+					"Rückmeldung"
+				],
+				"active": [
+					0,
+					1,
+					3
+				]
+			},
+			"steps": [
+				{
+					"label": "Erschließen",
+					"text": "Text erschließen",
+					"detail": "Lies den Text zuerst still und fasse zusammen, was er erzählt. Markiere danach die Stellen, an denen die Aussage kippt: dort brauchst du Pause, Betonung oder einen Tempowechsel.",
+					"blocks": [
+						{
+							"label": "Inhalt",
+							"text": "Warten auf den letzten Bus",
+							"tone": "subject"
+						},
+						{
+							"label": "Stelle",
+							"text": "Die Handschuhe bleiben im Bus",
+							"tone": "predicate"
+						},
+						{
+							"label": "Bedeutung",
+							"text": "Erst der Motor lässt Nele es merken",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Setzen",
+					"text": "Pausen und Betonung markieren",
+					"detail": "Setze ein Pausezeichen an die kippenden Stellen und notiere, welches Wort betont wird. Leise gelesene Stellen sind ein Warnsignal: Dort ist die Bedeutung oft noch nicht geklärt.",
+					"blocks": [
+						{
+							"label": "Pausezeichen",
+							"text": "Drei Atemzüge vor dem Nebensatz",
+							"tone": "subject"
+						},
+						{
+							"label": "Betonung",
+							"text": "Das Verb des Verschweigens",
+							"tone": "predicate"
+						},
+						{
+							"label": "Tempo",
+							"text": "Erzählung langsam, Erinnerung schneller",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Vortragen",
+					"text": "Vortrag vor der Gruppe",
+					"detail": "Beim Vortrag hältst du die markierten Stellen ein und prüfst danach, ob die Zuhörenden die Wendung bemerken. Andernfalls liegt die Markierung noch nicht auf der richtigen Höhe.",
+					"blocks": [
+						{
+							"label": "Auftritt",
+							"text": "Ruhiger Beginn, sichere Stimme",
+							"tone": "subject"
+						},
+						{
+							"label": "Mittel",
+							"text": "Pause, Betonung und Tempowechsel",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Wendung wird bemerkt",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Text",
+						"text": "Erzählung mit einer Wendung am Ende",
+						"tone": "subject"
+					},
+					{
+						"label": "Stimmen",
+						"text": "Leise und laut im Wechsel",
+						"tone": "predicate"
+					},
+					{
+						"label": "Wirkung",
+						"text": "Die Wendung soll ankommen",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-frei-sprechen-struktur",
+		"stage": "sprechen",
+		"title": "Frei, strukturiert und adressatenorientiert sprechen",
+		"skill": "Sprich frei, strukturiert und adressatenorientiert über ein Thema, halte einen roten Faden und setze Fachbegriffe so ein, dass dein Publikum sie versteht.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Frei sprechen zu können heißt, einen vorbereiteten Plan im Kopf zu haben und nicht abzulesen. Dafür brauchst du einen roten Faden: eine Kette aus wenigen Schritten, die deine Zuhörenden ohne Mitzettel nachvollziehen können. Typisch für einen freien Vortrag sind ein Einstieg, der auf das Thema hinführt, eine klare Position, eine oder zwei Begründungen mit Beispiel, ein Gegenargument und ein Fazit. Jeder Schritt wird angekündigt, damit die Zuhörenden wissen, womit sie rechnen können. Adressatenorientiert heißt, du wählst Fachbegriffe und Erklärungen so, wie dein Publikum sie braucht. Fachbegriffe werden erklärt, nicht bloß verwendet.",
+			"Beispiel: Deniz Aydin spricht in einer Podiumsdiskussion über das Lernen in der Vorklasse. Sie plant sechs Schritte: eine Alltagsfrage als Einstieg, ihre Position, zwei Argumente, ein Gegenargument mit Entkräftung und ein Fazit mit einer Empfehlung an die Schule. Ihren Plan notiert sie stichwortartig, den Vortrag schreibt sie nicht ab. Ihre Fachbegriffe erklärt sie, statt sie nur zu verwenden: Lernmethode übersetzt sie sofort in die Art, wie wir lernen, und Lernstrategien macht sie am eigenen Beispiel verständlich: Sie teilt den Stoff in Abschnitte, die sie selbst benennt. So bleibt sie beim Thema, ohne dass ihr Vortrag abgelesen klingt."
+		],
+		"material": "Freier Vortrag von Deniz Aydin in der Podiumsdiskussion der Fachoberschule (Auszug):\n„Guten Morgen. Ich möchte heute mit einer Frage beginnen: Wer von euch hat schon eine Stunde lang gelernt und danach trotzdem nichts behalten? Ich glaube, das liegt nicht an euch, sondern an der Lernmethode, also an der Art, wie wir lernen. Meine Position ist: In der Vorklasse sollten wir feste Lernzeiten mit wechselnden Lernstrategien einführen, statt nur den Stoff abzuhören. Ich stütze das auf zwei Argumente. Erstens brauchen Lernstrategien Wiederholung, und die findet im normalen Unterricht selten statt. Zweitens kann ich selbst besser lernen, wenn ich den Stoff in Abschnitte teile, die ich selbst benenne, statt die Überschriften des Lehrbuchs zu übernehmen. Ein Gegenargument kommt sicher: Wer mehr selbst plant, hat zu Hause mehr zu tun. Dem stimme ich zu, deshalb schlage ich kleinere Abschnitte vor. Meine Empfehlung an die Schule ist: Jede Klasse testet in der Vorklasse zwei Wochen lang eine Lernstrategie und berichtet danach darüber. Dann entscheiden wir gemeinsam, was bleibt.“",
+		"materialLabel": "Vortragsprotokoll einer Podiumsdiskussion",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Baue jeden freien Vortrag aus wenigen klar angekündigten Schritten und formuliere Fachbegriffe so, dass dein Publikum sie verstehen und selbst anwenden kann.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Den Vortrag wörtlich ablesen, damit kein Gedanke verloren geht",
+			"explanation": "Ablesen wirkt sicher, nimmt den Zuhörenden aber den roten Faden und jeden Blickkontakt. Ein kurzer Schrittplan mit angekündigten Fachbegriffen gibt Sicherheit, ohne dass der Vortrag starr wirkt."
+		},
+		"cases": [
+			{
+				"prompt": "Was macht einen freien Vortrag strukturiert?",
+				"options": [
+					"Die Zuhörenden erkennen jederzeit, welcher Schritt gerade kommt und warum der nächste folgt.",
+					"Der Vortrag ist so kurz, dass weder Pausen noch ein roter Faden nötig sind.",
+					"Jeder Satz wird mit einem Fachbegriff eingeleitet, damit die Struktur deutlich wird."
+				],
+				"answer": "Die Zuhörenden erkennen jederzeit, welcher Schritt gerade kommt und warum der nächste folgt.",
+				"feedback": "Struktur entsteht durch angekündigte Schritte und nachvollziehbare Übergänge, nicht durch Fachbegriffe in jedem Satz oder durch Kürze."
+			},
+			{
+				"prompt": "Wie setzt du Fachbegriffe adressatenorientiert ein?",
+				"options": [
+					"Du erklärst den Begriff mit einem Beispiel aus dem Alltag deiner Zuhörenden.",
+					"Du verwendest möglichst viele Fachbegriffe, damit dein Wissen sichtbar wird.",
+					"Du lässt alle Fachbegriffe weg, damit dein Vortrag für alle verständlich bleibt."
+				],
+				"answer": "Du erklärst den Begriff mit einem Beispiel aus dem Alltag deiner Zuhörenden.",
+				"feedback": "Fachbegriffe zeigen Fachwissen, wenn sie erklärt und auf den Alltag bezogen werden; bloßes Häufen wirkt unreflektiert, vollständiges Vermeiden nimmt dem Thema die Tiefe."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Vortragsprotokoll von Deniz. Markiere jeden Schritt ihres Vortrags, nenne die Formulierung, mit der sie den Schritt angekündigt hat, und notiere die zwei Fachbegriffe, die sie verwendet, mit der Erklärung, die sie dafür gibt. Fasse deine Analyse in vier Sätzen zusammen und stelle ihren roten Faden in einer Karte mit fünf Stichpunkten dar.",
+				"model": "Die Schritte im Protokoll sind: Einstieg mit der Frage, wer schon länger gelernt hat und nichts behielt; Position, dass feste Lernzeiten mit wechselnden Lernstrategien eingeführt werden sollen; erstes Argument, dass Lernstrategien Wiederholung brauchen; zweites Argument, dass selbst benannte Abschnitte besser sitzen; Gegenargument mit dem Hinweis auf den höheren Aufwand zu Hause und dessen Entkräftung durch kleinere Abschnitte; Fazit mit der Empfehlung, zwei Wochen lang zu testen. Die Ankündigungen erkenne ich an Formulierungen wie meiner Position ist, ich stütze das auf zwei Argumente, ein Gegenargument kommt sicher und meine Empfehlung an die Schule ist. Die beiden Fachbegriffe sind Lernmethode und Lernstrategie: Lernmethode erklärt sie mit dem Zusatz „also an der Art, wie wir lernen“, Lernstrategien macht sie am eigenen Beispiel verständlich, wenn sie den Stoff in Abschnitte teilt, die sie selbst benennt. Meine Karte würde fünf Stichpunkte tragen: Frage als Einstieg, Position, zwei Argumente, Gegenargument mit Entkräftung und Testempfehlung.",
+				"criteria": [
+					"Alle Schritte des Vortrags korrekt getrennt erfasst",
+					"Ankündigungsformulierungen und Fachbegriffe benannt",
+					"Roter Faden als Karte mit fünf Stichpunkten verdichtet"
+				]
+			},
+			"2": {
+				"prompt": "Halte einen freien Vortrag von zwei Minuten zum Thema Lernorganisation in der Vorklasse. Nutze fünf angekündigte Schritte, nenne zwei Fachbegriffe und erkläre sie mit einem Beispiel. Schließe mit einer konkreten Empfehlung, die die Kursgruppe mitentscheiden kann.",
+				"model": "Guten Morgen. Ich beginne mit einer Beobachtung aus unserem Alltag: Wer von euch hat schon eine ganze Woche mit Lernen verbracht und am Ende trotzdem das Gefühl, nichts zu können? Aus meiner Erfahrung liegt das an der Lernstrategie, also daran, wie wir den Stoff aufnehmen und wiederholen. Meine Position ist: Wir brauchen in der Vorklasse feste Lernzeiten, in denen wir Stoff wiederholen, und keine zusätzlichen Hausaufgaben. Ich stütze das auf zwei Argumente. Erstens braucht jede Lernstrategie Wiederholung in Abständen, sonst verliert sich der Stoff. Zweitens zeigt das Abschreiben der Überschriften keinen Lernzuwachs, weil ich den Stoff nicht selbst ordne. Ein Gegenargument nenne ich selbst: Mehr Lernen im Unterricht bedeutet weniger Freizeit. Darauf antworte ich mit kürzeren Abschnitten und einem festen Plan, der nicht jede Woche gleich aussieht. Meine Empfehlung ist: Die Klasse probiert zwei Wochen lang eine gemeinsame Lernzeit am Freitag und stimmt danach ab, ob sie bleibt.",
+				"criteria": [
+					"Fünf Schritte sind angekündigt und gehen logisch ineinander über",
+					"Zwei Fachbegriffe sind erklärt und mit einem Beispiel verbunden",
+					"Fazit formuliert eine Entscheidung, die die Kursgruppe mittragen kann"
+				]
+			}
+		},
+		"extension": "Partnerübung: Zwei Personen bereiten denselben Vortrag vor, eine Person hält ihn frei, die andere liest ihn ab. Danach beurteilt die Gruppe, welcher Vortrag klarer war und woran das lag.",
+		"visual": {
+			"kind": "outline",
+			"title": "Der rote Faden eines freien Vortrags",
+			"steps": [
+				{
+					"label": "Aufbau",
+					"text": "Von der Frage zur Position",
+					"detail": "Der Einstieg holt die Zuhörenden ab, die Position steht vor dem ersten Argument. Beides wird angesagt, damit der rote Faden für alle sichtbar ist.",
+					"blocks": [
+						{
+							"label": "1",
+							"text": "Einstieg: Alltag oder Frage",
+							"tone": "depth-0"
+						},
+						{
+							"label": "1.1",
+							"text": "Beobachtung, die das Thema öffnet",
+							"tone": "depth-1"
+						},
+						{
+							"label": "2",
+							"text": "Position in einem Satz",
+							"tone": "depth-0"
+						},
+						{
+							"label": "2.1",
+							"text": "Die Position steht vor dem ersten Argument",
+							"tone": "depth-1"
+						}
+					]
+				},
+				{
+					"label": "Stützung",
+					"text": "Argumente und Gegenargument",
+					"detail": "Jedes Argument wird mit einem Beispiel belegt, damit es überprüfbar bleibt. Ein Gegenargument zeigt, dass du die Debatte kennst und nicht gegen eine schwache Fassung argumentierst.",
+					"blocks": [
+						{
+							"label": "3",
+							"text": "Argumente mit Beispiel",
+							"tone": "depth-0"
+						},
+						{
+							"label": "3.1",
+							"text": "Erstes Argument mit Alltagsbeispiel",
+							"tone": "depth-1"
+						},
+						{
+							"label": "3.2",
+							"text": "Zweites Argument mit Gegenprobe",
+							"tone": "depth-2"
+						},
+						{
+							"label": "4",
+							"text": "Gegenargument und Entkräftung",
+							"tone": "depth-0"
+						}
+					]
+				},
+				{
+					"label": "Schluss",
+					"text": "Fazit und Empfehlung",
+					"detail": "Das Fazit greift die Position noch einmal auf und mündet in eine Empfehlung, die die Zuhörenden mitentscheiden können. So endet der Vortrag offen und handlungsfähig.",
+					"blocks": [
+						{
+							"label": "5",
+							"text": "Fazit und Empfehlung",
+							"tone": "depth-0"
+						},
+						{
+							"label": "5.1",
+							"text": "Fazit greift die Position noch einmal auf",
+							"tone": "depth-1"
+						},
+						{
+							"label": "5.2",
+							"text": "Empfehlung, die die Gruppe entscheiden kann",
+							"tone": "depth-2"
+						},
+						{
+							"label": "6",
+							"text": "Anschluss an die Diskussion",
+							"tone": "depth-0"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "1",
+						"text": "Thema und Publikum klären",
+						"tone": "depth-0"
+					},
+					{
+						"label": "1.1",
+						"text": "Worum geht es und wen interessiert es",
+						"tone": "depth-1"
+					},
+					{
+						"label": "2",
+						"text": "Position und Begründung planen",
+						"tone": "depth-0"
+					},
+					{
+						"label": "2.1",
+						"text": "Welches Argument trägt sie",
+						"tone": "depth-1"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-referieren-medien",
+		"stage": "sprechen",
+		"title": "Referieren mit Materialien und Medien",
+		"skill": "Referiere über komplexere Themen und Texte und binde Materialien und Medien so ein, dass sie deinen Vortrag tragen und die Zuhörenden nicht ablenken.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Referieren heißt, über ein Thema zu sprechen und dabei fremde Materialien so einzubeziehen, dass die Zuhörenden sie einordnen können. Dafür brauchst du drei Sorten von Angaben: Was zeigt das Material, was soll es belegen, und woher stammt es. Ein Bild oder eine Grafik erklärt sich nicht von selbst, und eine zitierte Stelle wirkt erst mit Herkunftsangabe. Verschiedene Medien erfüllen verschiedene Aufgaben: eine Folie bündelt Übersichtliches, ein Handout liefert Details zum Mitnehmen, ein kurzer Film oder eine Tonaufnahme belegt einen Ablauf, eine Tabelle macht Vergleiche sichtbar. Entscheidend ist, dass jedes Medium eine Aufgabe hat und dass du diese Aufgabe im Vortrag benennst.",
+			"Beispiel: In einem Referat über die Organisation von Lernzeit bindet Tarek Özdemir drei Medien ein. Er zeigt eine Mindmap, die die Gliederung seines Vortrags sichtbar macht, und erklärt, dass die Karte ihm als Sicherung dient. Er zeigt einen Artikel aus einer Schülerzeitung und nennt die Ausgabe sowie den Autor, um zu belegen, dass die Diskussion im Schulalltag angekommen ist. Ein Foto des Schulhofs zeigt er nur, um den Ort des Gesprächs zu veranschaulichen, und er sagt das auch. Der Unterschied liegt in der Funktion: Übersicht, Beleg, Anschauung. Kein Medium wird eingeblendet, ohne dass Tarek im selben Moment erklärt, wozu es dient."
+		],
+		"material": "Referatsskript von Tarek Özdemir (Auszug aus dem Referat „Lernen zwischen Schule und Alltag“):\n„Ich zeige euch zuerst diese Mindmap. Sie zeigt den roten Faden meines Vortrags: erst der Schulalltag, dann die Lernstrategien, die wir dort brauchen, und am Ende mein Vorschlag für die Kursgruppe. Die Karte dient mir als Sicherung, damit ich nicht vom Thema wegkomme; die Inhalte trage ich im Kopf. Der zweite Teil ist ein Artikel aus unserer Schülerzeitung. Er berichtet, dass wir bei der letzten Kurskonferenz über feste Lernzeiten gesprochen haben. Ich zitiere daraus die Formulierung, Lernen brauche einen festen Ort in der Woche, und nenne die Ausgabe und den Autor, damit ihr nachlesen könnt. Dann das Foto: Unser Schulhof in der Pause. Ich zeige es, damit ihr seht, wo die Diskussion entstanden ist; es ist ein Anschauungsbild und kein Beleg. Wenn euch der letzte Abschnitt interessiert, bekommt ihr das Handout mit den Ergebnissen und den Links.“",
+		"materialLabel": "Referatsskript mit Medienbezug",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Sag bei jedem Medium, was es zeigt, wozu es dient und woher es stammt; erst dann tragen Folie, Handout, Bild und Ton deinen Vortrag, statt ihn zu überladen.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Viele Folien einbauen, damit der Vortrag nach Material aussieht",
+			"explanation": "Material ohne Funktion lenkt von deiner Kernaussage ab. Entscheidend sind drei Angaben: Was zeigt es, wozu dient es, woher stammt es. Erst dann tragen Folie, Handout, Bild und Ton deinen Vortrag, statt ihn zu überladen."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Angaben brauchst du zu jedem eingeblendeten Medium?",
+				"options": [
+					"Was es zeigt, wozu es dient und woher es stammt.",
+					"Wie lange es eingeblendet wird und welche Schriftgröße du wählst.",
+					"Dass es ohne Umwege erklärbar ist, damit keine Rückfragen entstehen."
+				],
+				"answer": "Was es zeigt, wozu es dient und woher es stammt.",
+				"feedback": "Diese drei Angaben verbinden das Medium mit deiner Aussage; technische Angaben allein sagen nichts über die Funktion im Vortrag."
+			},
+			{
+				"prompt": "Wozu dient das Foto des Schulhofs in Tareks Referat?",
+				"options": [
+					"Es veranschaulicht den Ort, an dem die Diskussion entstanden ist, und ist ausdrücklich kein Beleg.",
+					"Es belegt die Wirksamkeit der festen Lernzeiten in der Kursgruppe.",
+					"Es ersetzt den Artikel aus der Schülerzeitung, damit der Vortrag kürzer wird."
+				],
+				"answer": "Es veranschaulicht den Ort, an dem die Diskussion entstanden ist, und ist ausdrücklich kein Beleg.",
+				"feedback": "Tarek unterscheidet Anschauung und Beleg; ein Bild kann einen Ort zeigen, trägt aber keine Wirkungsaussage über Lernzeiten."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Markiere im Referatsskript jede Stelle, an der ein Medium eingebunden wird. Ordne jedem Medium die Funktion Übersicht, Beleg oder Anschauung zu und notiere, welche Herkunftsangabe Tarek jeweils macht. Formuliere anschließend einen Satz, der das Handout als Material für die Zuhörenden begründet.",
+				"model": "Die Mindmap erscheint direkt nach dem ersten Satz und erfüllt die Funktion Übersicht: Sie macht den roten Faden sichtbar und dient Tarek als Sicherung. Der Artikel aus der Schülerzeitung wird dort eingeblendet, wo er den aktuellen Stand der Diskussion belegen will; als Herkunftsangabe nennt er die Ausgabe und den Autor. Das Foto des Schulhofs veranschaulicht nur den Ort und wird ausdrücklich als Anschauungsbild bezeichnet. Das Handout nennt er am Ende, es enthält Ergebnisse und Links für die Nacharbeit. Mein Satz zum Handout lautet: Das Handout am Ende fasst die Ergebnisse und die Links zusammen, damit ihr nach dem Vortrag weiterarbeiten könnt, ohne dass ich alles vorlesen muss.",
+				"criteria": [
+					"Jedes Medium einer Funktion zugeordnet",
+					"Herkunftsangaben von Tarek benannt",
+					"Handout als Material begründet und nicht nur erwähnt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf für dein eigenes Referat eine Medienliste mit genau drei Medien aus unterschiedlichen Gattungen, zum Beispiel Übersicht, Beleg und Anschauung. Formuliere zu jedem Medium einen Ankersatz für den Vortrag und eine Angabe, woher es stammt.",
+				"model": "Mein Thema ist die Nachbarschaftshilfe in meiner Straße. Als Übersicht zeige ich eine Karte mit den Wegen, die die Nachbarinnen und Nachbarn täglich gehen. Als Beleg verwende ich einen selbst geschriebenen Interviewauszug mit Frau Demir, die seit Jahren einer alleinstehenden Nachbarin beim Einkauf hilft; ich nenne Datum und Anlass des Gesprächs. Als Anschauungsmaterial zeige ich eine Skizze des Nachbarschaftsbriefkastens, damit die Organisation sichtbar wird. Mein Ankersatz zur Karte lautet: Diese Karte zeigt, wo sich die Wege kreuzen, und erklärt, warum der Treffpunkt an der Ecke liegt. Zum Interview sage ich: Frau Demir beschreibt hier, wie die Hilfe begonnen hat und was ihr wichtig ist. Zur Skizze sage ich: So sieht die Organisation aus, die wir übernehmen könnten.",
+				"criteria": [
+					"Drei Medien aus verschiedenen Gattungen mit je einer Funktion",
+					"Zu jedem Medium ein Ankersatz mit Zweck",
+					"Herkunft oder Datierung des Belegs angegeben"
+				]
+			}
+		},
+		"extension": "Probevortrag: Beschreibe deine drei Medien an der Tastatur, ohne sie zu zeigen. Die Gruppe notiert, welches Medium sie zuerst sehen möchte, und warum. Danach entscheidest du, ob du die Reihenfolge änderst.",
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Medien, drei Aufgaben",
+			"steps": [
+				{
+					"label": "Variante Folie",
+					"text": "Übersicht zu Beginn",
+					"detail": "Eine Übersicht kommt an den Anfang, damit die Zuhörenden sofort wissen, wie der Vortrag aufgebaut ist. Du sagst dazu, dass die Karte den roten Faden vorgibt.",
+					"blocks": [
+						{
+							"label": "Folie",
+							"text": "Gliederung oder Grafik",
+							"tone": "subject"
+						},
+						{
+							"label": "Funktion",
+							"text": "Übersicht und roter Faden",
+							"tone": "predicate"
+						},
+						{
+							"label": "Anker",
+							"text": "Diese Folie zeigt die Gliederung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante Beleg",
+					"text": "Beleg in der Mitte",
+					"detail": "Ein Beleg stützt die Aussage, an der du gerade arbeitest. Du nennst die Herkunft im selben Moment, damit die Stützung nachvollziehbar bleibt.",
+					"blocks": [
+						{
+							"label": "Beleg",
+							"text": "Zitat, Interview oder Auszug",
+							"tone": "subject"
+						},
+						{
+							"label": "Funktion",
+							"text": "Aussage mit Herkunft stützen",
+							"tone": "predicate"
+						},
+						{
+							"label": "Anker",
+							"text": "Ich zitiere daraus die Formulierung",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante Handout",
+					"text": "Handout zum Schluss",
+					"detail": "Das Handout kommt zum Schluss, weil es die Zuhörenden nach dem Vortrag weiterarbeiten lässt. Du begründest es, damit es nicht als Lücke im Vortrag wirkt.",
+					"blocks": [
+						{
+							"label": "Handout",
+							"text": "Ergebnisse und Links",
+							"tone": "subject"
+						},
+						{
+							"label": "Funktion",
+							"text": "Material für die Nacharbeit",
+							"tone": "predicate"
+						},
+						{
+							"label": "Anker",
+							"text": "Das Handout bekommt ihr am Ende",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Referat mit Medien",
+						"text": "Jedes Medium bekommt eine Aufgabe",
+						"tone": "subject"
+					},
+					{
+						"label": "Anker",
+						"text": "Im Vortrag benennen, wozu es dient",
+						"tone": "predicate"
+					},
+					{
+						"label": "Quelle",
+						"text": "Herkunft und Fundstelle angeben",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-vortrag-wirkung",
+		"stage": "sprechen",
+		"title": "Sprache, Stimme und Körpersprache gezielt einsetzen",
+		"skill": "Gestalte deinen Vortrag sprachlich bewusst und setze stimmliche, nonverbale und paraverbale Mittel gezielt so ein, dass eine gewünschte Wirkung entsteht.",
+		"bindings": [
+			"1.2"
+		],
+		"paragraphs": [
+			"Zu einem guten Vortrag gehört mehr als der Inhalt. Wie du sprichst, wie du stehst und wohin du schaust, steuert, wie deine Aussage wirkt. Paraverbale Mittel sind alles, was stimmlich passiert: Lautstärke, Tempo, Pause, Tonhöhe. Nonverbale Mittel sind Körper und Blick: Stand, Gestik, Mimik, Blickkontakt. Sprachliche Mittel liegen auf der Wort- und Satzebene: die konkrete Formulierung, die Wiederholung, der Rhythmus. Wenn du diese drei Ebenen bewusst kombinierst, kannst du dieselbe Aussage sachlich, drängend oder humorvoll wirken lassen, ohne den Inhalt zu verändern. Entscheidend ist, dass die Mittel zur beabsichtigten Wirkung passen und nicht zufällig entstehen.",
+			"Beispiel: Nils Ferreira eröffnet sein Schulreferat über die Ausstattung des Sportplatzes mit dem Satz: „Ich beginne mit einer Frage: Wer hat auf diesem Platz schon einen Ball verloren?“ In der sachlichen Variante liest er den Satz gleichmäßig vor und steht ruhig. In der drängenden Variante senkt er die Stimme am Ende der Frage, tritt einen Schritt vor und hält eine kurze Pause. In der humorvollen Variante hebt er die Schultern, lächelt und lässt die Pause länger stehen. Der Wortlaut bleibt gleich, die Wirkung ist eine andere. Das ist der Kern dieser Lektion: Die Wirkung ist eine Entscheidung, keine Begleiterscheinung."
+		],
+		"material": "Referatsskript von Nils Ferreira, Einstieg aus dem Schulreferat „Unser Sportplatz“ (Auszug):\n„Ich beginne mit einer Frage: Wer hat auf diesem Platz schon einen Ball verloren? Ich meine nicht die Bälle, die über den Zaun gehen, sondern diejenigen, die im Gebrauch einfach verschwinden. Am letzten Dienstag waren wir gut ein Dutzend Personen hier, und am Ende fehlten mehrere Bälle. Ich sage das nicht, um jemanden zu beschuldigen. Ich sage es, weil fehlende Bälle bei uns keine Ausnahme sind, sondern der Normalfall. In der nächsten Schulwoche möchte ich mit euch einen Vorschlag besprechen: eine Liste, auf der jede Ausleihe eingetragen wird, und einen festen Platz für die Taschen. Danach sprechen wir über die Fläche, und am Ende entscheidet die Kursgruppe, was zuerst kommt. Ich habe meine Notizen aufgeschrieben und lege sie euch heute als Handout hin. Was ich euch vor allem zeigen möchte: Dieser Platz wird genutzt, aber er wird nicht gepflegt, und das lässt sich ändern.“",
+		"materialLabel": "Referatsskript eines Schülers",
+		"sourceIds": [
+			"lehrplan",
+			"tucholsky-ratschlaege"
+		],
+		"takeaway": "Wähle vor deinem Vortrag, welche Wirkung du an jeder Stelle willst, und setze dazu Wortwahl, Stimme und Körpersprache bewusst und passend ein.",
+		"lehrplan": "D11 · 1.2",
+		"check": {
+			"wrong": "Die Stimme möglichst laut und die Haltung möglichst ruhig halten, damit alles gleich wirkt",
+			"explanation": "Wirkung entsteht aus dem Zusammenspiel von Wortwahl, Stimme und Körpersprache. Wer alles gleich macht, kann den Unterschied zwischen einer sachlichen, einer drängenden und einer humorvollen Stelle nicht herstellen und verliert die Führung über die Zuhörenden."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Mittel gehören zu den paraverbalen Mitteln?",
+				"options": [
+					"Lautstärke, Tempo, Pause und Tonhöhe.",
+					"Stand, Gestik und Mimik.",
+					"Wortwahl, Wiederholung und Satzbau."
+				],
+				"answer": "Lautstärke, Tempo, Pause und Tonhöhe.",
+				"feedback": "Paraverbal betrifft die Stimme, nonverbal den Körper und den Blick; die Wort- und Satzebene ist die sprachliche Ebene."
+			},
+			{
+				"prompt": "Was bewirkt eine kurze Pause nach einer Frage an die Zuhörenden?",
+				"options": [
+					"Sie gibt den Zuhörenden Zeit zum Nachdenken und lässt die Frage wirken.",
+					"Sie verkürzt deinen Vortrag auf die zur Verfügung stehende Zeit.",
+					"Sie signalisiert, dass du die Frage nicht selbst beantworten willst."
+				],
+				"answer": "Sie gibt den Zuhörenden Zeit zum Nachdenken und lässt die Frage wirken.",
+				"feedback": "Die Pause richtet die Aufmerksamkeit auf die Zuhörenden; als Ausweg aus der Frage verleugnet sie gerade die eigene Verantwortung für den Vortrag."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Vortrage den Einstieg aus dem Skript dreimal: einmal sachlich, einmal drängend, einmal humorvoll. Notiere für jede Variante, welches stimmliche Mittel, welcher körpersprachliche Einsatz und welcher sprachliche Kniff die Wirkung erzeugt, und begründe deine Wahl mit einer Stelle im Text.",
+				"model": "Sachlich: Ich spreche den Einstieg gleichmäßig, lasse die Stimme am Ende der Frage ruhig und nutze den Blickkontakt nur zur Bestätigung. Das sprachliche Mittel ist der nüchterne Wechsel zwischen der Frage und der Erklärung. Drängend: Ich senke die Stimme am Ende der Frage, mache die Pause kürzer und trete bei der Begründung einen Schritt vor; sprachlich nutze ich die Wiederholung von „Ich sage“, damit der zweite Satz als Begründung wirkt. Humorvoll: Ich hebe die Schultern, lächle kurz und lasse die Pause nach der Frage länger stehen; sprachlich nutze ich die doppelte Bedeutung von verloren, indem ich sie erst wörtlich und dann übertragen einsetze. Alle drei Varianten nutzen denselben Wortlaut, nur die Mittel ändern sich.",
+				"criteria": [
+					"Drei Varianten mit je eigener Mittelkombination",
+					"Wirkung an einer konkreten Textstelle begründet",
+					"Unterschied zwischen sprachlich, paraverbal und nonverbal benannt"
+				]
+			},
+			"2": {
+				"prompt": "Entwirf die ersten drei Sätze eines eigenen Vortrags über ein Thema aus deinem Kurs. Lege für jeden Satz fest, welche Wirkung er haben soll und welches Mittel du dafür einsetzt. Führe die Wirkung anschließend mit einer Gruppe durch und frage nach, was angekommen ist.",
+				"model": "Satz eins soll neugierig machen: Ich beginne mit einer Frage aus unserem Alltag, halte dabei den Blickkontakt und senke die Stimme am Ende. Satz zwei soll sachlich orientieren: Ich stelle den Stand der Dinge dar und spreche hier gleichmäßig mit deutlicher Artikulation. Satz drei soll eine Position sichtbar machen: Ich spreche das mit geradem Rücken und betone das entscheidende Verb. In der Durchführung habe ich gemerkt, dass die Gruppe nach Satz zwei noch nicht wusste, worauf die Frage zielte. Darum setze ich in Satz zwei einen kurzen Kontrast ein, bevor ich die Position nenne. Die Gruppe bestätigte, dass die Frage hängen blieb und die Position danach klar war.",
+				"criteria": [
+					"Jeder der drei Sätze hat eine benannte Zielwirkung",
+					"Zu jedem Satz passt ein stimmliches, körperliches oder sprachliches Mittel",
+					"Rückmeldung der Gruppe fließt in die Überarbeitung ein"
+				]
+			}
+		},
+		"extension": "Videoanalyse in der Gruppe: Filmt euch beim Vortrag ab und schaut die Aufnahme nur mit dem Ton an, um zu prüfen, ob die Stimme die beabsichtigte Wirkung trägt. Danach vergleicht ihr mit dem Bild.",
+		"visual": {
+			"kind": "comparison",
+			"title": "Ein Satz, drei Wirkungen",
+			"steps": [
+				{
+					"label": "Variante sachlich",
+					"text": "Gleichmäßig und ruhig",
+					"detail": "Die sachliche Variante setzt auf Verlässlichkeit. Stimme und Stand bleiben ruhig, und die Frage wirkt als Einstieg, nicht als Aufforderung zum Widerspruch.",
+					"blocks": [
+						{
+							"label": "Sachlich",
+							"text": "Gleichmäßiges Tempo, ruhiger Stand",
+							"tone": "subject"
+						},
+						{
+							"label": "Stimmlich",
+							"text": "Deutliche Artikulation ohne Betonungsspitze",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Zuhörenden nehmen die Frage als Einstieg",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante drängend",
+					"text": "Leise, kurz, nah",
+					"detail": "Die drängende Variante will eine Reaktion. Leiser werdende Stimme, ein Schritt nach vorn und eine kurze Pause richten die Aufmerksamkeit auf die Anwesenden.",
+					"blocks": [
+						{
+							"label": "Drängend",
+							"text": "Leiser werdende Stimme, kurze Pause",
+							"tone": "subject"
+						},
+						{
+							"label": "Körperlich",
+							"text": "Ein Schritt nach vorn, offene Hände",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Frage drängt auf eine Antwort",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante humorvoll",
+					"text": "Lächeln und längere Pause",
+					"detail": "Die humorvolle Variante nutzt das Lächeln und eine längere Pause, damit die Anwesenden selbst auf die Frage reagieren. Der doppelte Sinn im Text trägt die Ironie.",
+					"blocks": [
+						{
+							"label": "Humorvoll",
+							"text": "Kurzes Lächeln, längere Pause",
+							"tone": "subject"
+						},
+						{
+							"label": "Sprachlich",
+							"text": "Doppelte Bedeutung des Wortes im Text",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Gruppe lacht mit, statt daneben",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Satz",
+						"text": "Wer hat auf diesem Platz schon einen Ball verloren?",
+						"tone": "subject"
+					},
+					{
+						"label": "Wirkung",
+						"text": "Die beabsichtigte Wirkung wird vorher festgelegt",
+						"tone": "predicate"
+					},
+					{
+						"label": "Mittel",
+						"text": "Stimme, Körper und Wortwahl passen zusammen",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-debatte-argumentation",
+		"stage": "sprechen",
+		"title": "Debattieren: Argumente aufbauen und entkräften",
+		"skill": "Greife in Debatten die Argumente anderer auf, frage gezielt nach, stelle deine eigene Position überzeugend dar und entkräfte Gegenargumente sachlich.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"In einer Debatte geht es nicht darum, lauter zu werden, sondern darum, Argumente zu sortieren. Ein überzeugender Beitrag folgt drei Regeln: Du greifst zuerst auf, was die Gegenseite gesagt hat, und zeigst, dass du es verstanden hast. Du fragst nach, wenn dir ein Argument unklar ist oder zu allgemein bleibt. Und du stellst deine Position so dar, dass sie überprüfbar ist, also mit Begründung, Beispiel und einem Hinweis darauf, welche Einwände du erwartest. Wer die Gegenseite nur wiederholt, ohne auf ihre Argumente einzugehen, verliert den Faden. Wer dagegen sofort zustimmt oder empört abweicht, verschenkt die Chance, den eigenen Standpunkt zu präzisieren.",
+			"Beispiel: In einer Debatte behauptet ein Schüler, digitale Aufgaben seien grundsätzlich leichter zu bearbeiten als Aufgaben auf Papier. Eine gute Erwiderung greift diesen Punkt auf, fragt nach der Begründung und liefert dann eine eigene Beobachtung: Welche Aufgaben genau sind gemeint, und was passiert bei Aufgaben, die man nicht abschreiben kann? Sie stellt anschließend ihre eigene Position dar, indem sie zwischen zwei Aufgabentypen unterscheidet. Erst dadurch wird aus einem Glaubenssatz eine überprüfbare Aussage, an der die Gegenseite ansetzen kann."
+		],
+		"material": "Debattenprotokoll der Kursgruppe zum Thema „Sollen digitale Aufgaben die klassischen Hausaufgaben ersetzen?“:\nThesenrednerin Aylin Kaya: „Ich bin dafür, dass digitale Aufgaben die klassischen Hausaufgaben ablösen. Jede Schülerin und jeder Schüler hat ein Gerät, und Aufgaben können sofort korrigiert werden.“\nGegenredner Tim Baumann: „Das stimmt doch nicht. Es gibt Schülerinnen und Schüler, die zu Hause kein Gerät haben. Das wäre ungerecht.“\nAylin Kaya: „Dann gibt es eben ein Leihmodell.“\nTim Baumann: „Und wer entscheidet, welche Aufgaben gestellt werden? Die Lehrkraft natürlich, und die Aufgaben sind am Bildschirm genauso einseitig wie im Buch.“\nModeratorin Frau Berger: „Bitte kommt auf die Frage zurück: Welche Aufgaben werden durch digitale Formen leichter, welche nicht?“\nAylin Kaya: „Ein Beispiel: Vokabeln lernen ist mit dem Gerät leichter, weil ich die Lernwörter wiederholen kann. Rechnen auf Papier finde ich besser, weil ich den ganzen Weg aufschreibe. Ich bin also nicht für alle Aufgaben.“\nTim Baumann: „Dann müsste man also zwei Wege anbieten.“\nAylin Kaya: „Ja, das wäre mein Vorschlag: geteilte Aufgaben, und wer kein Gerät hat, macht die analoge Variante.“",
+		"materialLabel": "Debattenprotokoll einer Kursgruppe",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Greife das Argument deiner Gegenseite zuerst auf, frage gezielt nach und stelle deine Position mit Beispiel und erwartetem Einwand dar.",
+		"lehrplan": "D11 · 1.3",
+		"check": {
+			"wrong": "Auf den Einwand sofort mit einem Gegenangriff antworten, damit die Stimmung stimmt",
+			"explanation": "Das Aufgreifen des fremden Arguments ist die Grundlage einer Debatte. Es zeigt, dass du zugehört hast, und macht sichtbar, an welchem Punkt deine eigene Position steht. Erst danach lohnen sich Nachfrage und Gegenargument."
+		},
+		"cases": [
+			{
+				"prompt": "Wie beginnt eine überzeugende Erwiderung in einer Debatte?",
+				"options": [
+					"Mit dem Aufgreifen des Arguments der Gegenseite, um den eigenen Standpunkt daran zu verankern.",
+					"Mit einem lauten Widerspruch, damit alle auf deine Position aufmerksam werden.",
+					"Mit einem neuen Beispiel aus deinem Privatleben, unabhängig vom bisherigen Verlauf."
+				],
+				"answer": "Mit dem Aufgreifen des Arguments der Gegenseite, um den eigenen Standpunkt daran zu verankern.",
+				"feedback": "Der Einstieg über das fremde Argument signalisiert Zuhören und macht die Debatte nachvollziehbar; Lautstärke oder Themenwechsel ersetzen das nicht."
+			},
+			{
+				"prompt": "Wann ist eine gezielte Nachfrage in einer Debatte sinnvoll?",
+				"options": [
+					"Wenn ein Argument zu allgemein bleibt oder seine Begründung noch fehlt.",
+					"Wenn du dem Gegenredner Zeit geben willst, deine eigene Position länger auszuführen.",
+					"Wenn die Moderation eine Pause ansagt, damit das Publikum etwas sagen kann."
+				],
+				"answer": "Wenn ein Argument zu allgemein bleibt oder seine Begründung noch fehlt.",
+				"feedback": "Eine gezielte Nachfrage prüft die Tragfähigkeit des Arguments; sie ist kein Füllmittel und keine Vertagung der eigenen Position."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Debattenprotokoll. Markiere jeden Moment, an dem ein Argument aufgegriffen, gezielt nachgefragt oder ein Gegenargument entkräftet wird, und notiere daneben, was jeweils gesagt wird. Formuliere anschließend eine Rückfrage, die Tims schwächsten Punkt trifft.",
+				"model": "Aylin greift Tims Einwand auf, dass nicht alle ein Gerät haben, und beantwortet ihn mit dem Leihmodell; das ist ein Aufgreifen mit einer sofortigen Lösung. Die Moderatorin greift mit der Frage nach, welche Aufgaben leichter werden; das ist eine gezielte Nachfrage, weil Tims Einwand nur den Zugang betrifft. Aylin entkräftet Tims Vorwurf, digitale Aufgaben seien einseitig, indem sie zwischen Vokabeln und Rechnen unterscheidet. Tims schwächster Punkt liegt am Ende: Auf die Frage der Moderatorin, welche Aufgaben durch digitale Formen leichter werden, antwortet er nicht, sondern schlägt zwei Wege vor und übernimmt damit die Lösung der Gegenseite. Meine Rückfrage lautet: Tim, welche Aufgaben sind für dich mit dem Gerät leichter zu bearbeiten?",
+				"criteria": [
+					"Aufgreifen, Nachfragen und Entkräften getrennt markiert",
+					"Jeder Markierung das konkrete Zitat zugeordnet",
+					"Rückfrage trifft den schwächsten Punkt der Gegenseite"
+				]
+			},
+			"2": {
+				"prompt": "Führe deine eigene Stellungnahme in der Debatte durch. Greife zuerst ein Gegenargument auf, stelle deine Position mit einem Beispiel dar, nenne einen erwarteten Einwand und beantworte ihn. Halte dabei fest, welche stimmlichen und körperlichen Mittel du bewusst einsetzt.",
+				"model": "Ich greife Tims Vorschlag auf, die Aufgaben zu teilen, und sage, dass ich diesen Gedanken teile, weil er die Gerechtigkeit ernst nimmt. Meine Position ist, dass digitale Aufgaben nicht alle Aufgaben ersetzen sollen, sondern ergänzen, und meine Begründung ist, dass konzentriertes Schreiben am Bildschirm schwerer fällt als auf Papier. Als Beispiel nenne ich die Wochenaufgabe, bei der wir eine Argumentation handschriftlich vorbereiten mussten. Ein erwarteter Einwand ist, dass die analoge Variante benachteiligt sei, weil sie länger dauert. Darauf antworte ich, dass beide Varianten gleich bewertet werden und die analoge Form genau das trainiert, was am Bildschirm schwerfällt. Ich spreche langsamer bei der Position und mache nach dem Beispiel eine Pause.",
+				"criteria": [
+					"Gegenargument zuerst aufgegriffen und gewürdigt",
+					"Position mit Beispiel und erwartetem Einwand dargestellt",
+					"Bewusst eingesetzte stimmliche oder körperliche Mittel benannt"
+				]
+			}
+		},
+		"extension": "Moderationsübung: Eine Person moderiert die Debatte und notiert bei jedem Redner, ob er den vorherigen Beitrag aufgegriffen hat. Am Ende wird ausgewertet, an welcher Stelle die Debatte kippt.",
+		"visual": {
+			"kind": "constellation",
+			"title": "Rollen und Schritte einer Debatte",
+			"constellation": {
+				"figures": [
+					"Thesenrednerin",
+					"Gegenredner",
+					"Moderation"
+				],
+				"relations": [
+					{
+						"from": 0,
+						"to": 1,
+						"label": "Gegenargument aufgreifen"
+					},
+					{
+						"from": 1,
+						"to": 0,
+						"label": "Einwand sachlich entkräften"
+					},
+					{
+						"from": 0,
+						"to": 2,
+						"label": "Position überprüfbar machen"
+					}
+				]
+			},
+			"steps": [
+				{
+					"label": "Aufgreifen",
+					"text": "Das Argument einordnen",
+					"detail": "Du benennst zuerst den Punkt der Gegenseite und zeigst, dass er zutrifft. Darauf baust du deine eigene Antwort auf, damit die Debatte zusammenhängt.",
+					"blocks": [
+						{
+							"label": "Aufgreifen",
+							"text": "Den Punkt der Gegenseite zuerst benennen",
+							"tone": "subject"
+						},
+						{
+							"label": "Wertschätzung",
+							"text": "Der Einwand trifft eine echte Lücke",
+							"tone": "predicate"
+						},
+						{
+							"label": "Anschluss",
+							"text": "Eigene Position darauf aufbauen",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Nachfragen",
+					"text": "Gezielt nachfragen",
+					"detail": "Eine Nachfrage prüft, wie gut das Argument begründet ist. Sie zielt auf die Begründung, nicht auf die Person, und wird ruhig gestellt.",
+					"blocks": [
+						{
+							"label": "Nachfrage",
+							"text": "Welche Aufgaben genau sind gemeint",
+							"tone": "subject"
+						},
+						{
+							"label": "Zweck",
+							"text": "Begründung prüfen, nicht verunsichern",
+							"tone": "predicate"
+						},
+						{
+							"label": "Signal",
+							"text": "Ruhige Stimme, offene Hand",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Entkräften",
+					"text": "Gegenargument sachlich entkräften",
+					"detail": "Du widerlegst nicht die Person, sondern die Verallgemeinerung. Meist wird deine Position dabei enger und dadurch stärker.",
+					"blocks": [
+						{
+							"label": "Entkräftung",
+							"text": "Ein Beispiel gegen die Verallgemeinerung",
+							"tone": "subject"
+						},
+						{
+							"label": "Begrenzung",
+							"text": "Die Position wird enger, nicht aufgegeben",
+							"tone": "predicate"
+						},
+						{
+							"label": "Anschluss",
+							"text": "Eigener Vorschlag für den Streitfall",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Debatte",
+						"text": "Zwei Positionen, eine Moderation",
+						"tone": "subject"
+					},
+					{
+						"label": "Regel",
+						"text": "Aufgreifen vor Widersprechen",
+						"tone": "predicate"
+					},
+					{
+						"label": "Ziel",
+						"text": "Überprüfbare Position statt Lautstärke",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	},
+	{
+		"id": "dfos11-diskussionsregeln-strategien",
+		"stage": "sprechen",
+		"title": "Diskussionsregeln und Argumentationsstrategien prüfen",
+		"skill": "Wende Diskussionsregeln und Argumentationsstrategien sicher an, erkenne Regelverstöße im Gespräch und prüfe fremde Beiträge auf ihre Wirkung.",
+		"bindings": [
+			"1.3"
+		],
+		"paragraphs": [
+			"Eine Diskussion lebt von Regeln, die alle kennen und einhalten. Typische Regeln sind: eine Person spricht, andere hören zu; man greift den vorherigen Beitrag auf, statt ihn zu übergehen; man argumentiert mit Sache und Beleg, nicht mit Person; man bleibt in der Sache, auch wenn es persönlich wird. Wer eine Regel bricht, muss das nicht böse meinen, sondern zeigt oft, dass er die Gesprächssituation nicht beobachtet hat. Deshalb gehört zu einer Diskussion auch die Analyse: Welche Strategie wurde verwendet, welche Wirkung hatte sie, und welche Regel wäre passender gewesen? Erst diese Analyse macht die Argumentationsstrategien sicher und bewusst anwendbar.",
+			"Beispiel: In einer Kursdiskussion sagt ein Teilnehmer: „Das ist doch reine Ausrede, ihr habt alle keine Ahnung.“ Diese Äußerung greift keine Position auf und behauptet ohne Beleg, die anderen hätten keine Ahnung. Sie verletzt zwei Regeln: die Sachbezogenheit und den Respekt vor der Person. Die passende Antwort ist keine Gegenattacke, sondern eine sachliche Klarstellung: Ich fasse kurz zusammen, worum es geht, und bitte um einen Beleg für die Aussage. So wird die Diskussion wieder auf die Sache zurückgeführt und die Regel für alle sichtbar gemacht."
+		],
+		"material": "Protokoll einer Kursdiskussion zum Thema „Dürfen Smartphones in der Schule eingeschaltet bleiben?“:\nSchülerin Lea Sommer: „Wenn die Handys eingeschaltet bleiben, kann in jeder Stunde jemand am Handy sein. Meine Konzentration leidet darunter, und das betrifft nicht nur mich.“\nSchüler Tobias Krug: „Das ist doch keine Lösung. Ihr verlangt einfach, dass alle das Handy wegpacken.“\nLea Sommer: „Dann sagt doch, was ihr wollt.“\nTobias Krug: „Wir brauchen klare Regeln und keine Verbote. Und wir brauchen Argumente, sonst bleibt es bei der Meinung.“\nModerator Elias Kern: „Stopp. Tobias, dein Gegenargument ist wichtig, aber die Formulierung ihr verlangt einfach klingt wie ein Vorwurf an die Personen. Formuliere bitte den Einwand am Argument.“\nTobias Krug: „Du hast recht. Mein Einwand ist, dass ein Verbot jede Nutzung verhindert, auch das Nachsehen einer Uhrzeit während der Pause.“\nLea Sommer: „Genau das meine ich. Und mein Vorschlag ist eine klare Regel: Das Handy bleibt auf dem Tisch, nur während der Pause wird es benutzt.“\nTobias Krug: „Das wäre ein Test, den wir nach einem Monat auswerten könnten.“",
+		"materialLabel": "Protokoll einer Kursdiskussion",
+		"sourceIds": [
+			"lehrplan"
+		],
+		"takeaway": "Benenne Regelverstöße präzise, formuliere Einwände an der Sache statt an der Person und nutze Nachfragen, um Argumentationsstrategien sichtbar zu machen.",
+		"lehrplan": "D11 · 1.3",
+		"check": {
+			"wrong": "Regelverstöße mit einem Gegenangriff beantworten, damit die eigene Stärke sichtbar bleibt",
+			"explanation": "Regeln schützen die Sache und die Personen. Wird eine Regel gebrochen, hilft eine sachliche Klarstellung, weil sie den Ablauf wieder öffnet; ein Gegenangriff verschärft die Situation und macht die eigene Position nicht stärker."
+		},
+		"cases": [
+			{
+				"prompt": "Welche Regel verletzt Tobias’ Aussage, ihr verlangt einfach, dass alle das Handy wegpacken?",
+				"options": [
+					"Die Regel der Sachbezogenheit, weil die Aussage die Personen statt des Arguments angreift.",
+					"Die Regel der Höflichkeit, weil die Aussage in der Sache falsch liegt.",
+					"Die Regel der Redezeit, weil die Aussage zu kurz gehalten wurde."
+				],
+				"answer": "Die Regel der Sachbezogenheit, weil die Aussage die Personen statt des Arguments angreift.",
+				"feedback": "Die Moderation weist die Form der Äußerung zurück, nicht den Inhalt; verletzt ist die Sachbezogenheit, während die Redezeit hier keine Rolle spielt."
+			},
+			{
+				"prompt": "Welche Argumentationsstrategie nutzt Tobias nach der Moderation?",
+				"options": [
+					"Er präzisiert seinen Einwand an der Sache und begründet die Fairness seiner Forderung.",
+					"Er wiederholt seinen Vorwurf, damit die Stimmung in der Gruppe erhalten bleibt.",
+					"Er verzichtet auf seinen Einwand, weil Leas Position überzeugender klingt."
+				],
+				"answer": "Er präzisiert seinen Einwand an der Sache und begründet die Fairness seiner Forderung.",
+				"feedback": "Tobias nimmt den sachlichen Kern seiner Kritik auf, macht ihn prüfbar und kann ihn später mit einem Vorschlag verbinden; das Aufgeben wäre keine Strategie."
+			}
+		],
+		"tasks": {
+			"1": {
+				"prompt": "Analysiere das Diskussionsprotokoll. Markiere jede Stelle, an der eine Regel verletzt oder eingehalten wird, und ordne die Züge den Argumentationsstrategien zu: Person angreifen, Sachargument prüfen, Position abschwächen, Vorschlag entwerfen. Formuliere anschließend eine eigene Diskussionsregel, die in diesem Gespräch geholfen hätte.",
+				"model": "Lea eröffnet regelkonform mit einer Position und einer Begründung: Wenn die Handys eingeschaltet bleiben, leidet ihre Konzentration darunter. Tobias verletzt die Regel der Sachbezogenheit, weil er die Personen statt des Arguments angreift, und zugleich die Regel des Aufgreifens, weil er Leas Grund nicht nennt. Die Moderation greift die Form der Aussage auf und fordert eine sachliche Formulierung. Tobias nutzt danach die Strategie des sachlichen Präzisierens: Ein Verbot verhindert jede Nutzung, auch das Nachsehen einer Uhrzeit. Lea greift seinen Einwand auf und entwirft einen Vorschlag, eine klare Regel für den Umgang mit dem Handy. Tobias schließt mit einem überprüfbaren Test, ob die Regel trägt. Meine zusätzliche Regel wäre: Auf jede Personalisierung folgt eine sachliche Formulierung, bevor weiterdiskutiert wird.",
+				"criteria": [
+					"Regelverstöße und regelkonformes Verhalten getrennt markiert",
+					"Züge den genannten Argumentationsstrategien zugeordnet",
+					"Eigene Diskussionsregel formuliert und begründet"
+				]
+			},
+			"2": {
+				"prompt": "Führe in deinem Kurs eine kurze Diskussion zu einer strittigen Frage. Wende mindestens zwei Argumentationsstrategien an, halte zwei Regeln ein und sorge dafür, dass die Diskussion zu einem überprüfbaren Vorschlag führt. Notiere danach, welche Strategie an welcher Stelle deiner Diskussion geholfen hat.",
+				"model": "Mein Diskussionsthema war die Nutzung der Schulbibliothek in den Pausen. Ich habe zuerst mit einer Position begonnen und sie mit einem Beispiel begründet, dann den Einwand einer Schülerin aufgegriffen und mit einer Frage nach dem konkreten Ablauf geprüft. Danach habe ich meine Position abgeschwächt: Statt eines festen Leseraums schlage ich einen festen Nachmittag vor. Zum Schluss haben wir einen überprüfbaren Vorschlag entwickelt: Für zwei Wochen wird der Raum an einem festen Tag geöffnet, danach werten wir gemeinsam aus. Das hat geholfen, weil die Diskussion nicht beim Widerspruch stehen blieb, sondern zu einer Entscheidung kam. Die Regeln habe ich eingehalten, indem ich Einwände an der Sache und nicht an der Person formuliert habe.",
+				"criteria": [
+					"Zwei Argumentationsstrategien sind angewandt und benannt",
+					"Zwei Diskussionsregeln werden eingehalten",
+					"Ergebnis der Diskussion ist ein überprüfbarer Vorschlag"
+				]
+			}
+		},
+		"extension": "Regelspiel: Die Kursgruppe einigt sich auf drei Diskussionsregeln und hält sie sichtbar im Raum. Nach zehn Minuten werden sie ausgewertet: Welche Regel hat geholfen, welche hat gestört, und welche Regel fehlt noch?",
+		"visual": {
+			"kind": "comparison",
+			"title": "Drei Regeln, die eine Diskussion tragen",
+			"steps": [
+				{
+					"label": "Variante Sache vor Person",
+					"text": "Einwand am Argument",
+					"detail": "Statt die Handlung der anderen zu bewerten, wird der Punkt am Argument gemacht. So bleibt die Aussage prüfbar und die Diskussion kann weitergehen.",
+					"blocks": [
+						{
+							"label": "Regel",
+							"text": "Sachbezogenheit",
+							"tone": "subject"
+						},
+						{
+							"label": "Beispiel",
+							"text": "Ein Verbot verhindert jede Nutzung",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Der Einwand bleibt prüfbar",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante Nachfragen",
+					"text": "Fragen statt behaupten",
+					"detail": "Eine gezielte Frage nach der Begründung prüft, wie tragfähig eine Aussage ist. Sie wird ruhig gestellt und nicht als Angriff formuliert.",
+					"blocks": [
+						{
+							"label": "Regel",
+							"text": "Gezielt nachfragen",
+							"tone": "subject"
+						},
+						{
+							"label": "Beispiel",
+							"text": "Welche Nutzung genau ist gemeint",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Begründung wird überprüfbar",
+							"tone": "detail"
+						}
+					]
+				},
+				{
+					"label": "Variante Vorschlag",
+					"text": "Ende mit einem prüfbaren Vorschlag",
+					"detail": "Eine Diskussion endet erfolgreich, wenn aus der Auseinandersetzung ein Vorschlag mit Frist hervorgeht. Erst dann kann die Gruppe später Wirkung und Grenzen prüfen.",
+					"blocks": [
+						{
+							"label": "Regel",
+							"text": "Mit einem überprüfbaren Vorschlag enden",
+							"tone": "subject"
+						},
+						{
+							"label": "Beispiel",
+							"text": "Regel einen Monat lang testen",
+							"tone": "predicate"
+						},
+						{
+							"label": "Wirkung",
+							"text": "Die Diskussion endet mit einer Entscheidung",
+							"tone": "detail"
+						}
+					]
+				}
+			],
+			"initial": {
+				"blocks": [
+					{
+						"label": "Diskussion",
+						"text": "Regeln machen den Ablauf sichtbar",
+						"tone": "subject"
+					},
+					{
+						"label": "Analyse",
+						"text": "Regelverstoß oder bewusste Strategie",
+						"tone": "predicate"
+					},
+					{
+						"label": "Wirkung",
+						"text": "Sache vor Person, Nachfrage statt Streit",
+						"tone": "detail"
+					}
+				]
+			}
+		}
+	}
+]
