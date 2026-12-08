@@ -170,6 +170,7 @@
   "politik-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "politik-mittelschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "politik-realschule-10": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"], "dependsOn": ["geographie-realschule-9"]},
+  "wirtschaft-fos-11": {"appChecks": ["check-curriculum", "verify-release"], "cellChecks": ["validate-cell"]},
   "wirtschaft-mittelschule-7": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-mittelschule-8": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "wirtschaft-mittelschule-9": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},

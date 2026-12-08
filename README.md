@@ -80,6 +80,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
+| Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
@@ -287,6 +288,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 11 Fachoberschule: cd mathematik-fos-11 (dev server on :5359)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
+# Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
@@ -680,3 +682,20 @@ cards; no legacy `de-by` cells exist for FOS Chemie, so it declares no
 [curriculum and coverage](docs/chemie-fos-11-coverage.md).
 
 The [Geographie 11 Gymnasium package](geographie-gymnasium-11/) covers all six LehrplanPLUS Bayern Lernbereiche for Grade 11 across `28` lessons: geographical working methods (cartograms, ternary diagrams, population pyramids, multi-layered causal and climate profiles, multi-source analysis and scientific publications, model testing and media criticism), globalization (everyday economic, ecological and sociocultural dimensions, maritime corridors, containerization, global supply chains on the example of a smartphone, differentiated appraisal including a Bavarian medium-sized manufacturer), the USA (relief and climate corridor at 40° N, natural hazards and vulnerability, vertical/horizontal agribusiness and the Ogallala Aquifer, Rust Belt to Sun Belt, Silicon Valley IT cluster and Big Data/scoring, modern North American urban model, Global Cities after Saskia Sassen, internal migration and cultural influences), Russia (latitudinal/maritime comparison with the USA, continentality and the fertile *Agrardreieck*, permafrost and peripheral resource extraction in Siberia, energy geopolitics and German gas diversification, satellite detection of taiga fires and thermokarst), China (three-step relief, monsoon vs. Hu-Huanyong Line and Hukou disparities, demographic transition and one-child/three-child policy, SEZs, rare earths and Belt and Road Initiative, environmental protection vs. coal security, Three Gorges Dam and South–North Water Transfer contrasted with flood retention in Passau), and Australia/Oceania (drought/bushfire and atoll sea-level/tsunami vulnerability with a look back at southern Europe, Great Barrier Reef satellite monitoring and zoning, indigenous Country, Cultural Burning and acculturation, and long-distance tourism leakage in Fiji plus Work and Travel / IJFD sustainability). It renders five Natural Earth vector maps (`world`, `usa`, `russia`, `china`, `oceania`), `18` interactive three-part explorer SVGs, `10` live SVG labs (`30` goals), `28` workshops, `56` two-level writing tasks (`geo_gym11_academy_progress_v1`), and `56` linked ZAM cards. Its [coverage matrix](geographie-gymnasium-11/coverage.json) verifies `33` verbatim competence rows (`27` `implemented`, `6` `supported`, `0` not found) and `30` verbatim content items (`0` not found); [`replaces-de-by.json`](geographie-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) inventories all `4` items from `de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten` (`2` A, `0` B, `2` C) while leaving `cell.json` without `replaces` or `retired_items` pending Thomas's review. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/geographie-gymnasium-11-coverage.md).
+
+The [Wirtschaft 11 Fachoberschule package](wirtschaft-fos-11/) covers both
+profilbildenden Wirtschaftsfächer of the Ausbildungsrichtung Wirtschaft (W) at
+the Bavarian Fachoberschule: Betriebswirtschaftslehre (BWL, Fachlehrplan gültig
+ab Schuljahr 2026/27, vier Lernbereiche) and Volkswirtschaftslehre (VWL,
+Fachlehrplan gültig ab 2017/18, drei Lernbereiche). Der ältere BwR-Plan
+(2017/18, mit Personal und Geschäftsbuchführung) gilt für die auslaufenden
+Kohorten und ist nicht Grundlage dieses Pakets; der aktuelle BWL-Plan verlangt
+die Analyse von Bilanz und GuV statt Buchungssätzen. 35 Lektionen in sieben
+Etappen mit 13 veränderbaren Laboren, einer Fallwerkstatt je Lektion und
+Rechenaufgaben auf zwei Stufen (`wirtschaft_fos11_academy_progress_v1`).
+`node scripts/check-curriculum.mjs` prüft alle 35 Kompetenzerwartungen wortgleich
+gegen die gespeicherten Seiten-Snapshots (BWL 23, VWL 12; 0 nicht gefunden). Die
+Zelle hat 35 Atome und 70 Karten; es gibt keine alten `de-by`-FOS-Zellen in ZAM,
+also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
+und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
+[Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
