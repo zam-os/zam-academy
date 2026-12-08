@@ -289,18 +289,18 @@ export const DEUTSCHLAND = [
     paragraphs: [
       "Die Voraussetzungen lagen innen und außen. Die Wirtschaft der DDR war am Ende ihrer Kräfte, die Kommunalwahl im Mai 1989 war nachweislich gefälscht, und Gorbatschows Reformkurs entzog der SED die sowjetische Rückendeckung. Im Sommer 1989 flohen Tausende über Ungarn oder suchten Zuflucht in den bundesdeutschen Botschaften in Prag und Warschau. Gleichzeitig gründeten sich Bürgerbewegungen wie das Neue Forum.",
       "In Leipzig zogen nach den Friedensgebeten in der Nikolaikirche montags immer mehr Menschen über den Ring. Am 9. Oktober 1989 demonstrierten Zehntausende, und die bewaffneten Kräfte griffen nicht ein. „Wir sind das Volk“ wurde zum Ruf der Friedlichen Revolution. Honecker trat am 18. Oktober zurück, am 9. November fiel die Mauer. Am Runden Tisch verhandelten Opposition und Regierung, und am 18. März 1990 wählten die DDR-Bürger erstmals frei eine Volkskammer. Aus „Wir sind das Volk“ wurde zunehmend „Wir sind ein Volk“.",
-      "Die Einheit wurde in Verträgen vollzogen. Am 1. Juli 1990 trat die Währungs-, Wirtschafts- und Sozialunion in Kraft, die D-Mark kam in die DDR. Der Einigungsvertrag vom 31. August 1990 regelte die innere Einheit. Im Zwei-plus-Vier-Vertrag vom 12. September 1990 erhielt Deutschland mit Zustimmung der vier Siegermächte die volle Souveränität, bestätigte die Oder-Neiße-Grenze und blieb in der NATO. Am 3. Oktober 1990 traten die neu gebildeten ostdeutschen Länder nach Artikel 23 des Grundgesetzes der Bundesrepublik bei.",
+      "Die Einheit wurde in Verträgen vollzogen. Am 1. Juli 1990 trat die Währungs-, Wirtschafts- und Sozialunion in Kraft, die D-Mark kam in die DDR. Der Einigungsvertrag vom 31. August 1990 regelte die innere Einheit. Im Zwei-plus-Vier-Vertrag vom 12. September 1990 erhielt Deutschland mit Zustimmung der vier Siegermächte die volle Souveränität, bestätigte die Oder-Neiße-Grenze und blieb in der NATO. Am 3. Oktober 1990 traten die neu gebildeten ostdeutschen Länder nach Artikel 23 des Grundgesetzes der Bundesrepublik bei. Gemeint ist die damals geltende Fassung: Das Grundgesetz sei „in anderen Teilen Deutschlands … nach deren Beitritt in Kraft zu setzen“. Der Einigungsvertrag hob diesen Artikel mit dem Beitritt auf. Der heutige Artikel 23 ist der Europa-Artikel über die Mitwirkung in der Europäischen Union und nicht die Beitrittsgrundlage von 1990.",
     ],
-    takeaway: "Massenflucht, Bürgerbewegungen und gewaltlose Demonstrationen stürzten 1989 die SED-Herrschaft. 1990 folgten freie Wahlen, die Währungsunion, der Einigungsvertrag, der Zwei-plus-Vier-Vertrag vom 12. September und am 3. Oktober der Beitritt nach Art. 23 GG.",
-    sourceIds: ["montagsdemos", "mauerfall", "wwsu", "zwei-plus-vier", "einigungsvertrag", "gg-23"],
+    takeaway: "Massenflucht, Bürgerbewegungen und gewaltlose Demonstrationen stürzten 1989 die SED-Herrschaft. 1990 folgten freie Wahlen, die Währungsunion, der Einigungsvertrag, der Zwei-plus-Vier-Vertrag vom 12. September und am 3. Oktober der Beitritt nach Art. 23 GG in seiner damaligen Fassung.",
+    sourceIds: ["montagsdemos", "mauerfall", "wwsu", "zwei-plus-vier", "einigungsvertrag", "einigvtr-art-1", "einigvtr-art-4", "gg-1949", "gg-23"],
     check: [
       "Auf welcher Grundlage traten die ostdeutschen Länder am 3. Oktober 1990 bei, und welcher Vertrag regelte die äußeren Aspekte?",
-      "Beitritt nach Artikel 23 des Grundgesetzes; die äußeren Aspekte regelte der Zwei-plus-Vier-Vertrag vom 12. September 1990.",
+      "Beitritt nach Artikel 23 des Grundgesetzes in der damaligen Fassung; die äußeren Aspekte regelte der Zwei-plus-Vier-Vertrag vom 12. September 1990.",
       [
         "Beitritt nach Artikel 146 des Grundgesetzes; die äußeren Aspekte regelte der Grundlagenvertrag.",
         "Beitritt durch eine Volksabstimmung; die äußeren Aspekte regelte der Einigungsvertrag.",
       ],
-      "Artikel 23 alter Fassung erlaubte den Beitritt weiterer Teile Deutschlands. Der Einigungsvertrag regelte die innere, der Zwei-plus-Vier-Vertrag die äußere Seite der Einheit.",
+      "Artikel 23 alter Fassung erlaubte den Beitritt weiterer Teile Deutschlands; der Einigungsvertrag hob ihn danach auf. Der heutige Artikel 23 regelt die Mitwirkung in der Europäischen Union. Der Einigungsvertrag regelte die innere, der Zwei-plus-Vier-Vertrag die äußere Seite der Einheit.",
     ],
     workshop: timeline(
       [
@@ -333,7 +333,7 @@ export const DEUTSCHLAND = [
     period: "1990 bis heute",
     intro: "Was wuchs nach 1990 zusammen, und wo zeigen sich die Unterschiede zwischen Ost und West bis heute?",
     paragraphs: [
-      "Mit der Einheit erhielten die Ostdeutschen Freiheitsrechte, freie Wahlen, Reisefreiheit und die D-Mark. Zugleich brach die Wirtschaft der früheren DDR ein. Die Treuhandanstalt privatisierte, sanierte oder schloss die volkseigenen Betriebe; viele waren auf dem Weltmarkt nicht konkurrenzfähig, nachdem der Absatz in Osteuropa weggefallen war. Hunderttausende verloren ihre Arbeit, Lebensläufe und Gewissheiten zerbrachen. Viele junge Menschen zogen in den Westen.",
+      "Mit der Einheit erhielten die Ostdeutschen Freiheitsrechte, freie Wahlen, Reisefreiheit und die D-Mark. Zugleich brach die Wirtschaft der früheren DDR ein. Die Treuhandanstalt übernahm die volkseigenen Betriebe mit fast vier Millionen Beschäftigten und privatisierte, sanierte oder schloss sie; viele waren auf dem Weltmarkt nicht konkurrenzfähig, nachdem der Absatz in Osteuropa weggefallen war. Die Folgen waren eine weitgehende Deindustrialisierung und Massenarbeitslosigkeit: Millionen Menschen verloren ihre Arbeit, Lebensläufe und Gewissheiten zerbrachen. Viele junge Menschen zogen in den Westen.",
       "Der Aufbau Ost kostete viel Geld. Ab 1991 wurde ein Solidaritätszuschlag erhoben, Solidarpakte finanzierten Straßen, Schienen, Sanierungen und Verwaltung. Städte wurden saniert, Infrastruktur und Umwelt verbesserten sich deutlich. Gleichzeitig entstanden Enttäuschungen: Viele Ostdeutsche fühlten sich in Führungspositionen, Medien und Politik unterrepräsentiert und ihre Lebensleistung entwertet. Im Westen klagten manche über die Kosten.",
       "Zu den Herausforderungen gehörten auch fremdenfeindliche Gewalt und Rechtsextremismus, etwa die Angriffe in Hoyerswerda 1991 und Rostock-Lichtenhagen 1992 sowie die Brandanschläge in Mölln 1992 und Solingen 1993 im Westen. Am regionalen Beispiel zeigt sich der Wandel besonders deutlich: Im Dorf Mödlareuth an der Grenze zwischen Bayern und Thüringen trennte eine Mauer jahrzehntelang die Nachbarn, heute erinnert dort ein Museum daran. Wie weit Ost und West heute angeglichen sind, recherchierst du mit aktuellen amtlichen Daten.",
     ],
@@ -364,7 +364,7 @@ export const DEUTSCHLAND = [
     guided: [
       "Erkläre an zwei Beispielen, warum viele Ostdeutsche die Jahre nach 1990 als Umbruch erlebten.",
       ["Was änderte sich bei der Arbeit?", "Was änderte sich im Alltag?"],
-      "Viele Betriebe wurden von der Treuhand geschlossen oder verkauft, sodass Hunderttausende arbeitslos wurden oder sich neu orientieren mussten. Im Alltag änderten sich Geld, Behörden, Schulen und Rechtsordnung fast gleichzeitig. Deshalb erlebten viele die Einheit als tiefen Umbruch, auch wenn sie die Freiheit begrüßten.",
+      "Die Treuhand übernahm Betriebe mit fast vier Millionen Beschäftigten und schloss oder verkaufte viele davon. Es kam zu Massenarbeitslosigkeit, und Millionen Menschen mussten sich beruflich neu orientieren. Im Alltag änderten sich Geld, Behörden, Schulen und Rechtsordnung fast gleichzeitig. Deshalb erlebten viele die Einheit als tiefen Umbruch, auch wenn sie die Freiheit begrüßten.",
       ["Ich nenne ein Beispiel aus der Arbeitswelt.", "Ich nenne ein Beispiel aus dem Alltag.", "Ich erkläre das Erleben als Umbruch."],
     ],
     transfer: [

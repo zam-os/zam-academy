@@ -141,6 +141,18 @@ describe("historical facts that reviews must not lose", () => {
     }
     expect(unity).toContain("Artikel 23");
     expect(findLesson("friedliche-revolution-einheit")!.quiz.wrong.join(" ")).toContain("Artikel 146");
+    // The accession used Article 23 as worded until 1990; today's Article 23 is the Europe article.
+    expect(unity).toContain("damals geltende Fassung");
+    expect(unity).toContain("Europa-Artikel");
+    expect(findLesson("friedliche-revolution-einheit")!.sourceIds).toEqual(
+      expect.arrayContaining(["einigvtr-art-1", "einigvtr-art-4", "gg-1949"]),
+    );
+    const gg23 = SOURCES.find(({ id }) => id === "gg-23")!;
+    expect(gg23.label).toContain("nicht die Beitrittsgrundlage");
+    // LeMO "Treuhand": companies with almost four million employees, mass unemployment.
+    const treuhand = text("deutschland-seit-1990");
+    expect(treuhand).toContain("fast vier Millionen Beschäftigten");
+    expect(treuhand).not.toContain("Hunderttausende");
   });
 
   it("keeps the Cold War chronology consistent across lesson, visual and cards", () => {

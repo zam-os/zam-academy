@@ -379,7 +379,7 @@ const visuals: Record<string, VisualSpec> = {
       ["1. Juli 1990", "Währungs-, Wirtschafts- und Sozialunion"],
       ["31. August 1990", "Einigungsvertrag"],
       ["12. September 1990", "Zwei-plus-Vier-Vertrag"],
-      ["3. Oktober 1990", "Beitritt nach Art. 23 GG"],
+      ["3. Oktober 1990", "Beitritt nach Art. 23 GG (alte Fassung)"],
     ],
   },
   "deutschland-seit-1990": {

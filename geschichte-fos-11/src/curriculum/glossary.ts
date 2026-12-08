@@ -45,7 +45,7 @@ export const GLOSSARY = [
   ["Friedliche Revolution", "Gewaltloser Sturz der SED-Herrschaft durch Proteste und Bürgerbewegungen 1989.", "friedliche-revolution-einheit"],
   ["9. November 1989", "Öffnung der Berliner Mauer und der innerdeutschen Grenze.", "friedliche-revolution-einheit"],
   ["Zwei-plus-Vier-Vertrag", "Vertrag vom 12. September 1990, der die äußeren Aspekte der Einheit regelte und Deutschland die volle Souveränität gab.", "friedliche-revolution-einheit"],
-  ["3. Oktober 1990", "Beitritt der ostdeutschen Länder zur Bundesrepublik nach Artikel 23 des Grundgesetzes.", "friedliche-revolution-einheit"],
+  ["3. Oktober 1990", "Beitritt der ostdeutschen Länder zur Bundesrepublik nach Artikel 23 des Grundgesetzes in der damaligen Fassung.", "friedliche-revolution-einheit"],
   ["Treuhandanstalt", "Behörde, die ab 1990 die volkseigenen Betriebe der früheren DDR privatisierte, sanierte oder schloss.", "deutschland-seit-1990"],
   ["Entnazifizierung", "Maßnahmen der Alliierten, NS-Belastete zu erfassen, einzustufen und aus Ämtern zu entfernen.", "ns-aufarbeitung-bundesrepublik"],
   ["Frankfurter Auschwitz-Prozess", "Strafverfahren von 1963 bis 1965 gegen Täter des Lagers Auschwitz vor einem deutschen Gericht.", "ns-aufarbeitung-bundesrepublik"],

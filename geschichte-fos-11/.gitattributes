@@ -1,1 +1,2 @@
-tests/fixtures/lehrplanplus-geschichte-11.html -whitespace
+tests/fixtures/*.html -whitespace
+tests/fixtures/*.json -text

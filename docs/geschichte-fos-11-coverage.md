@@ -66,14 +66,24 @@ amtliche Stellen und lässt die Daten recherchieren.
 
 ## Quellen
 
-Alle 65 Links in [`src/curriculum/sources.ts`](../geschichte-fos-11/src/curriculum/sources.ts)
-wurden am 7. Dezember 2026 einmal abgerufen und ihr Seitentitel gelesen
+Alle 68 Links in [`src/curriculum/sources.ts`](../geschichte-fos-11/src/curriculum/sources.ts)
+wurden einmal abgerufen und ihr Seitentitel gelesen (65 am 7. Dezember 2026,
+die drei Belege zu Artikel 23 nach dem Review am 8. Dezember 2026)
 (`curl -sL -A "Mozilla/5.0" <url> | grep -o "<title[^>]*>[^<]*"`).
 LeMO-Seiten, die nicht existieren, antworten ebenfalls mit Status 200 und dem
 Titel „Fehler: Seite nicht gefunden!“; solche Pfade wurden verworfen und durch
 Seiten aus den Kapitelübersichten ersetzt. Nicht aufgenommen wurden Seiten,
 die Skripten den Zugriff verweigern (Bundesstiftung Aufarbeitung, Yad Vashem,
 Zentrale Stelle Ludwigsburg, bavarikon, Filmothek des Bundesarchivs).
+
+Der Beitritt vom 3. Oktober 1990 beruhte auf Artikel 23 in der damals
+geltenden Fassung. Belegt wird das mit Art. 1 und Art. 4 Nr. 2 des
+Einigungsvertrags (Beitritt „gemäß Artikel 23“, „Artikel 23 wird
+aufgehoben“) und mit dem Wortlaut von 1949 in den 1000 Schlüsseldokumenten.
+Der Link auf den heutigen Artikel 23 ist als Europa-Artikel beschriftet, nicht
+als Beitrittsgrundlage. Die Zahlen zur Treuhand folgen der verlinkten
+LeMO-Seite (Betriebe mit fast vier Millionen Beschäftigten,
+Deindustrialisierung und Massenarbeitslosigkeit).
 
 ## Altbestand in zam-os/zam
 
