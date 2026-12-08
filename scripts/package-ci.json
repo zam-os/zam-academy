@@ -79,7 +79,7 @@
   "franzoesisch-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "franzoesisch-realschule-9": {"cellChecks": ["validate-migration"]},
   "geographie-gymnasium-10": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
-  "geographie-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"]},
+  "geographie-gymnasium-11": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-migration"]},
   "geographie-gymnasium-7": {"cellChecks": ["check-curriculum", "validate-migration"]},
   "geographie-realschule-5": {"appChecks": ["verify-content", "verify-release"]},

@@ -34,17 +34,17 @@ Sechs Kompetenzreihen in LB 1, LB 4 und LB 6 tragen den Status `supported` (stat
 
 Jede verlinkte Quelle in `geographie-gymnasium-11/src/curriculum/index.ts` (`SOURCES`) wurde am 7. Dezember 2026 einzeln mit `curl -sL --compressed -A "Mozilla/5.0"` abgerufen (HTTP 200 und realer Seitentitel geprüft). Seiten mit Bot-Schutz, 403/502 oder 404 (`data.worldbank.org`, `bundeswirtschaftsministerium.de`, `lfu.bayern.de/wasser/hochwasser/index.htm`, `bundesnetzagentur.de/...`, `whc.unesco.org`, `www2.gbrmpa.gov.au`, `www.usgs.gov`, `www.noaa.gov`) wurden bewusst weggelassen bzw. durch direkt abrufbare offizielle Angebote (`earthquake.usgs.gov`, `science.nasa.gov`, `earthobservatory.nasa.gov`, `unesco.de/welterbe`) ersetzt; alle Welt- und Regionalkarten (`world`, `usa`, `russia`, `china`, `oceania`) stammen aus Natural Earth v5.1.1 (gemeinfrei) und werden offline als Inline-SVG gerendert.
 
-## Vorhandene ZAM-Karten (`replaces-de-by.json`, `proposal-only`)
+## Vorhandene ZAM-Karten (`replaces-de-by.json`, `approved`)
 
-Geprüft in `zam-os/zam` auf Commit `215ee0dc470436bc38286b52fad5e5f8630db8d4` (`tests/fixtures/curriculum/`):
+Geprüft in `zam-os/zam` auf Commit `215ee0dc470436bc38286b52fad5e5f8630db8d4` (`tests/fixtures/curriculum/`) und durch Thomas am **2026-12-08** ausdrücklich freigegeben (*„Mappings freigegeben. Du darfst als Admin mergen“*):
 
 - `de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten` (4 Karten, Snapshot-SHA-256 `ded858f3ebed6f5389bbb8b6c5c149e32bd36047b9c133512d4412389b6f3770`)
 
-| Alte Karte (`de-by`) | Kategorie | Vorgeschlagener Nachfolger (`proposal-only`) | Kurze Begründung |
+| Alte Karte (`de-by`) | Kategorie | Umsetzung in `cell.json` | Kurze Begründung |
 | --- | --- | --- | --- |
-| `01K8GBJ0000000000000000J01` | A (`propose-replace-after-approval`) | `geo11-containerisierung-check` | Identischer Einzelabruf zur Standardisierung durch den ISO-Überseecontainer seit den 1960er-Jahren |
+| `01K8GBJ0000000000000000J01` | A (`replace`) | `geo11-containerisierung-check` (`replaces`) | Identischer Einzelabruf zur Standardisierung durch den ISO-Überseecontainer seit den 1960er-Jahren |
 | `01K8GBJ0000000000000000J02` | C (`keep-active`) | – | Mehrteilige Synthese zu vier Globalisierungstriebkräften, Wertschöpfungsketten, Outsourcing/Offshoring und Nearshoring |
-| `01K8GBJ0000000000000000J03` | A (`propose-replace-after-approval`) | `geo11-global-city-check` | Identischer Einzelabruf zum Global-City-Kernkonzept nach Saskia Sassen (Steuerungszentrale & APS) |
+| `01K8GBJ0000000000000000J03` | A (`replace`) | `geo11-global-city-check` (`replaces`) | Identischer Einzelabruf zum Global-City-Kernkonzept nach Saskia Sassen (Steuerungszentrale & APS) |
 | `01K8GBJ0000000000000000J04` | C (`keep-active`) | – | Mehrteilige Synthese über Global Cities (Sassen) und Fragmentierende Entwicklung (Fred Scholz) |
 
 ### Abgrenzung zu Nachbarjahrgangsstufen
@@ -52,4 +52,4 @@ Geprüft in `zam-os/zam` auf Commit `215ee0dc470436bc38286b52fad5e5f8630db8d4` (
 - `de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente` ist bereits in `geographie-gymnasium-10/` erfasst.
 - `de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt` (Stadtmodelle, Charta von Athen, Schwammstadt) und `de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen` (Erdsystemphysik, Kippelemente, IPCC/Paris, Nil/Rohstoffe) gehören thematisch zur Qualifikationsphase Q12/Q13 und bleiben hier bewusst unberührt.
 
-Die Zelle `geographie-gymnasium-11/cell.json` deklariert entsprechend den Vorgaben vorerst keine `replaces` und keine `retired_items` (`approved: null` in `replaces-de-by.json`).
+`geographie-gymnasium-11/cell.json` deklariert die beiden freigegebenen Kategorie-A-Ersetzungen (`replaces`, keine `retired_items`). `geographie-gymnasium-11/scripts/validate-migration.mjs` ist in `scripts/package-ci.json` unter `cellChecks` eingetragen und prüft Übernahme, Upgrade, Idempotenz und Kollisionsschutz mit `zam-core`.

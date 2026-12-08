@@ -175,7 +175,7 @@ describe("workshops", () => {
   });
 });
 
-describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
+describe("ZAM cell, coverage and approved legacy mapping", () => {
   it("pins 28 atoms, 56 items and the public contract", () => {
     expect(publication.status).toBe("ready");
     expect(publication.version).toBe("0.0");
@@ -197,7 +197,6 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
       expect(atom.source_link).toBe(lessonLink(new URL(atom.source_link).hash.replace(/^#lesson=/, "")));
       for (const item of atom.practice_items) {
         expect(item.source_link).toBe(atom.source_link);
-        expect("replaces" in item).toBe(false);
         const texts = [
           item.question,
           item.concept,
@@ -215,9 +214,9 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
     expect("retired_items" in cell).toBe(false);
   });
 
-  it("records a valid proposal-only mapping for every legacy item without declaring replaces yet", () => {
-    expect(replacesMapping.status).toBe("proposal-only");
-    expect(replacesMapping.approved).toBeNull();
+  it("maps every legacy item once under the approved migration", () => {
+    expect(replacesMapping.status).toBe("approved");
+    expect(replacesMapping.approved).toBe("2026-12-08");
 
     const oldIds = fixtureEleven.atoms.flatMap((a) =>
       a.practice_items.map((item) => item.id),
@@ -225,16 +224,26 @@ describe("ZAM cell, coverage and proposal-only legacy mapping", () => {
     expect(oldIds).toHaveLength(4);
     expect(replacesMapping.rows.map((r) => r.de_by_id).sort()).toEqual([...oldIds].sort());
 
-    const itemSlugs = cell.atoms.flatMap((a) => a.practice_items.map((item) => item.slug));
+    const items = cell.atoms.flatMap((a) => a.practice_items);
+    const itemsBySlug = new Map(items.map((item) => [item.slug, item]));
+    const cellReplacements = items.flatMap((item) =>
+      ("replaces" in item && Array.isArray(item.replaces) ? item.replaces : []).map(
+        (oldId) => [oldId, item.slug],
+      ),
+    );
+    expect(cellReplacements).toHaveLength(2);
+    const expectedPairs: Array<[string, string]> = [];
     for (const row of replacesMapping.rows) {
-      if (row.action === "propose-replace-after-approval") {
+      if (row.action === "replace") {
         expect(row.academy_slug).toBeTruthy();
-        expect(itemSlugs.filter((s) => s === row.academy_slug)).toHaveLength(1);
+        expect(itemsBySlug.has(row.academy_slug!)).toBe(true);
+        expectedPairs.push([row.de_by_id, row.academy_slug!]);
       } else {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();
       }
     }
+    expect(cellReplacements.sort()).toEqual(expectedPairs.sort());
   });
 
   it("covers all curriculum rows and cites every lesson in coverage.json", () => {

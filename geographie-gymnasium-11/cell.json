@@ -444,6 +444,9 @@
         {
           "id": "01M993J8ARFR3GN7C156P1382D",
           "slug": "geo11-containerisierung-check",
+          "replaces": [
+            "01K8GBJ0000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1012,6 +1015,9 @@
         {
           "id": "01M993J8ARA34MCGRT5ZHT50TN",
           "slug": "geo11-global-city-check",
+          "replaces": [
+            "01K8GBJ0000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,

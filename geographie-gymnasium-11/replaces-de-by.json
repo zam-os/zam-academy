@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": "Proposal created 2026-12-07 against zam-os/zam commit 215ee0dc470436bc38286b52fad5e5f8630db8d4. Pending explicit approval by Thomas; cell.json declares neither replaces nor retired_items.",
+  "status": "approved",
+  "approved": "2026-12-08",
+  "source": "Thomas, Antigravity chat for PR #308 on 2026-12-08: “Mappings freigegeben. Du darfst als Admin mergen”. The approval covers the two Category A history transfers in this package; the two Category C items stay active and the Grade 12/13 legacy cells remain untouched.",
   "source_repository": "https://github.com/zam-os/zam",
   "source_commit": "215ee0dc470436bc38286b52fad5e5f8630db8d4",
-  "note": "All four items from de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten are inventoried: two single-concept Category A transfer proposals and two Category C multi-part synthesis prompts kept active.",
+  "note": "All four items from de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten are inventoried: two approved Category A transfers and two Category C multi-part synthesis prompts kept active.",
   "neighbouring_grade_review": "Neighbouring legacy cell de-by:gymnasium-10-geographie-geooekozonen-klimawandel-kippelemente is already handled by geographie-gymnasium-10. Legacy cells de-by:gymnasium-12-geographie-stadtentwicklung-charta-von-athen-suburbanisierung-nachhaltige-stadt (urban structure models, Charta von Athen, urban cycle, sponge city) and de-by:gymnasium-13-geographie-klimawandel-kippelemente-ipcc-ressourcen (Earth-system climate physics, tipping points, Paris Agreement, global water/mineral resource geopolitics) belong to Q12/Q13 under LehrplanPLUS G9 and remain untouched here.",
   "sources": [
     {
@@ -21,7 +21,7 @@
       "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
       "de_by_id": "01K8GBJ0000000000000000J01",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo11-containerisierung-check",
       "reason": "Identical single-concept retrieval asking which standardized maritime logistics innovation from the 1960s dramatically cut sea freight costs and enabled global just-in-time production (ISO containerization)."
     },
@@ -37,7 +37,7 @@
       "de_by_cell": "de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten",
       "de_by_id": "01K8GBJ0000000000000000J03",
       "category": "A",
-      "action": "propose-replace-after-approval",
+      "action": "replace",
       "academy_slug": "geo11-global-city-check",
       "reason": "Identical single-concept retrieval asking what defines a Global City according to Saskia Sassen (strategic control hub and cluster of Advanced Producer Services rather than population size alone)."
     },
