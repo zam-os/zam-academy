@@ -730,6 +730,27 @@
       "desc": "Globale Zusammenhänge, Tropen und aride Subtropen, Klimawandel sowie die Großräume Nordafrika/Naher Osten, Afrika südlich der Sahara und Lateinamerika mit Natural-Earth-Karten, 16 dreiteiligen Entdeckerbildern und zehn Live-Modellen erkunden. Mit Aufgaben auf zwei Niveaus und 60 ZAM-Karten nach LehrplanPLUS Bayern."
     },
     {
+      "id": "geographie-gymnasium-11",
+      "app": "geographie-gymnasium-11",
+      "version": "0.0",
+      "title": "Geographie 11",
+      "fach": "geographie",
+      "grade": 11,
+      "school": "gymnasium",
+      "lessons": 28,
+      "cards": 56,
+      "lang": ["de"],
+      "gebiete": [
+        "Geographische Arbeitstechniken",
+        "Einblick in die Globalisierung",
+        "Die USA im Spannungsfeld globaler Einflüsse",
+        "Russland – Raum als Potenzial und Herausforderung",
+        "China – Global Player mit nationaler und globaler Agenda",
+        "Australien und Ozeanien zwischen Vulnerabilität und Nachhaltigkeit"
+      ],
+      "desc": "Kartogramme, Dreiecksdiagramme, Bevölkerungspyramiden, Globalisierung und Lieferketten sowie die Großräume USA, Russland, China und Australien/Ozeanien mit fünf Natural-Earth-Karten, 18 dreiteiligen Entdeckerbildern und zehn Live-Modellen erkunden. Mit Aufgaben auf zwei Niveaus und 56 ZAM-Karten nach LehrplanPLUS Bayern."
+    },
+    {
       "id": "geographie-gymnasium-7",
       "app": "geographie-gymnasium-7",
       "version": "0.0",
@@ -3387,6 +3408,29 @@
       "desc": "15 Lektionen zu Erinnerungskultur, digitalen Geschichtsnarrationen, Holocaustgedenken und Migration in Bayern mit Quellenwerkstätten, Biografievergleichen und 45 ZAM-Lernkarten."
     },
     {
+      "id": "geschichte-fos-11",
+      "app": "geschichte-fos-11",
+      "version": "0.0",
+      "title": "Geschichte 11",
+      "fach": "geschichte",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "alle Ausbildungsrichtungen",
+      "lessons": 29,
+      "cards": 87,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Methodenkompetenzen",
+        "Stehen wir am Beginn einer neuen Epoche?",
+        "Ideen und Ideologien des kurzen 20. Jahrhunderts im globalen Wettstreit",
+        "Deutsche Geschichte seit dem Ende des Zweiten Weltkriegs",
+        "Der Umgang mit Diktaturen in Deutschland"
+      ],
+      "desc": "Alle fünf Lernbereiche der 11. Klasse Fachoberschule in 29 Lektionen: Textquellen, Bilder, Karikaturen, Karten und Filmdokumente, Epochengrenzen und Gegenwart, Leitideen der USA und Sowjetsystem, Kalter Krieg von der Blockbildung bis 1991, Bundesrepublik und DDR, Friedliche Revolution und Einheit sowie die Aufarbeitung beider deutscher Diktaturen und revisionistische Thesen. Werkstätten, Schreibaufgaben auf zwei Stufen und 87 ZAM-Karten. LehrplanPLUS Bayern."
+    },
+    {
       "id": "informatik-mittelschule-6",
       "app": "informatik-mittelschule-6",
       "version": "0.0",
@@ -4255,6 +4299,31 @@
         "Einfache kompetenzorientierte Projektarbeit"
       ],
       "desc": "Das ganze Fach Künstliche Intelligenz, Informatik und Technologie der 11. Klasse Fachoberschule in 28 Lektionen: KI und Sprachmodelle, Tabellenkalkulation, Maschinenbau, Elektrotechnik, Bautechnik, Informations- und Kommunikationstechnik und eine einfache Projektarbeit. Jede Lektion hat ein einstellbares Modell und Aufgaben auf zwei Stufen. LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27."
+    },
+    {
+      "id": "wirtschaft-fos-11",
+      "app": "wirtschaft-fos-11",
+      "version": "0.0",
+      "title": "Wirtschaft 11",
+      "fach": "wirtschaft",
+      "grade": 11,
+      "school": "fos",
+      "zweige": "Wirtschaft (W)",
+      "lessons": 35,
+      "cards": 70,
+      "lang": [
+        "de"
+      ],
+      "gebiete": [
+        "Unternehmen und Ziele",
+        "Material beschaffen",
+        "Bilanz und GuV analysieren",
+        "Vollkostenrechnung",
+        "Ökonomisches Denken",
+        "Vollkommener Markt",
+        "Unvollkommener Markt"
+      ],
+      "desc": "Beide profilbildenden Wirtschaftsfächer der Ausbildungsrichtung Wirtschaft (W) an der Fachoberschule: Betriebswirtschaftslehre (gültig ab 2026/27) und Volkswirtschaftslehre. 35 Lektionen in sieben Lernbereichen mit 13 veränderbaren Laboren, einer Fallwerkstatt je Lektion und Rechenaufgaben auf zwei Stufen: Unternehmensziele und ESG, ABC-Analyse und Bezugskalkulation, optimale Bestellmenge, Bilanz und GuV im Umsatzkostenverfahren, Vollkostenrechnung mit BAB und Angebotskalkulation, Knappheit und Märkte, Monopol und Oligopol, Staatseingriffe und Wettbewerbspolitik. LehrplanPLUS Bayern."
     }
   ]
 }

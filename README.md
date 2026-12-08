@@ -81,6 +81,8 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Mathematik 12 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-12/`](mathematik-fos-12/) | Built by Pages on merge | `zam-academy:mathematik-fos-12` |
 | Chemie 11 Fachoberschule (LehrplanPLUS Bayern, Technik, ABU und Sozialwesen) | [`chemie-fos-11/`](chemie-fos-11/) | Built by Pages on merge | `zam-academy:chemie-fos-11` |
 | Künstliche Intelligenz, Informatik und Technologie 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27) | [`kit-fos-11/`](kit-fos-11/) | Built by Pages on merge | `zam-academy:kit-fos-11` |
+| Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
+| Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -99,6 +101,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Geographie 5 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-5/`](geographie-gymnasium-5/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-5` |
 | Geographie 7 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-7/`](geographie-gymnasium-7/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-7` |
 | Geographie 10 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-10/`](geographie-gymnasium-10/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-10` |
+| Geographie 11 Gymnasium (LehrplanPLUS Bayern) | [`geographie-gymnasium-11/`](geographie-gymnasium-11/) | Built by Pages on merge | `zam-academy:geographie-gymnasium-11` |
 | Biologie 5 Gymnasium: Natur und Technik 5, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-5/`](biologie-gymnasium-5/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-5` |
 | Biologie 6 Gymnasium: Natur und Technik 6, Schwerpunkt Biologie (LehrplanPLUS Bayern) | [`biologie-gymnasium-6/`](biologie-gymnasium-6/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-6` |
 | Grade 8 Biology Gymnasium (Bavaria, all tracks) | [`biologie-gymnasium-8/`](biologie-gymnasium-8/) | Built by Pages on merge | `zam-academy:biologie-gymnasium-8` |
@@ -287,6 +290,8 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Mathematik 12 Fachoberschule: cd mathematik-fos-12 (dev server on :5366)
 # Chemie 11 Fachoberschule: cd chemie-fos-11 (dev server on :5360)
 # KIT 11 Fachoberschule: cd kit-fos-11 (dev server on :5364)
+# Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
+# Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -368,6 +373,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # French 9 Gymnasium (first foreign language): cd franzoesisch-gymnasium-9 (dev server on :5335)
 # French 10 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-10 (dev server on :5339)
 # French 11 Gymnasium (1st/2nd foreign language): cd franzoesisch-gymnasium-11 (dev server on :5365)
+# Geography 11 Gymnasium: cd geographie-gymnasium-11 (dev server on :5366)
 # French 6 Gymnasium: cd franzoesisch-gymnasium-6 (dev server on :5263)
 # French 5 Gymnasium: cd franzoesisch-gymnasium-5 (dev server on :5245)
 # French 9 Gymnasium (2nd foreign language): cd franzoesisch-2fs-gymnasium-9 (dev server on :5325)
@@ -643,6 +649,27 @@ Teacher review remains open (`version: "0.1"`). See
 
 The [Biologie 11 Fachoberschule package](biologie-fos-11/) covers all eight Lernbereiche (`B11 LB 1`–`8`, Ausbildungsrichtung Agrarwirtschaft, Bio- und Umwelttechnologie — ABU) of the Bavarian LehrplanPLUS FOS 11 across 34 lessons, 34 interactive four-part SVG scenes, 16 live-updating SVG labs (three goals each), 68 two-level writing tasks (`biologie_fos11_academy_progress_v1`), and 102 linked ZAM cards (`136` unique ULIDs): scientific inquiry, validity and fpA reflection, characteristics of life, taxonomy and evolution, prokaryotic vs. eukaryotic cells, membranes and osmosis, microbiology, fermentation and hygiene, carbohydrates, lipids, proteins and balanced nutrition, cell cycle, mitosis and semiconservative replication, innate and adaptive immunity, vaccination, HIV, blood groups and allergies, plus biological lab practice (microscopy, sterile technique, photosynthesis, leaf pigments, statistics, water/soil ecology and plant systematics). Its [coverage matrix](biologie-fos-11/coverage.json) checks all 47 verbatim LehrplanPLUS rows (`31` `implemented`, `16` `supported`, `0` not found); no legacy `de-by` FOS Biology cells exist in ZAM, so the cell ships without `replaces-de-by.json` or `replaces`/`retired_items`. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/biologie-fos-11-coverage.md).
 
+The [Geschichte 11 Fachoberschule package](geschichte-fos-11/) covers all
+five Lernbereiche of the single LehrplanPLUS Fachlehrplan for every
+Ausbildungsrichtung across 29 lessons: the methods of LB 1 (text sources,
+photos, posters and statistics, cartoons, history maps, film and sound
+documents, terminology and research), the question of a new epoch (regional
+sources in Bavaria, epoch boundaries, present-day challenges), the ideologies
+of the short 20th century and the Cold War from the 14 Points to 1991,
+German history since 1945 in both states up to unification and after 1990,
+and how Germany dealt with both dictatorships, including revisionist theses.
+Each lesson has a source or category workshop, a visual (eight grammars,
+including a West–East split view) and writing tasks on two levels
+(`geschichte_fos11_academy_progress_v1`). `node scripts/check-curriculum.mjs`
+in the package checks all 20 competences verbatim against the saved page
+(`15 implemented`, `5 supported`, `0 not found`). The cell has 29 atoms and
+87 cards. No FOS history cells exist; Thomas approved on 2026-12-08 that
+the package takes over two items of the unmapped Gymnasium Grade 13 postwar
+cell ([`replaces-de-by.json`](geschichte-fos-11/replaces-de-by.json): J01 and
+J03 move with `replaces`, J02 and J04 stay active). Teacher review remains
+open (`version: "0.0"`).
+See [curriculum and legacy inventory](docs/geschichte-fos-11-coverage.md).
+
 The [Chemie 11 Fachoberschule package](chemie-fos-11/) follows the three
 LehrplanPLUS Fachlehrpläne for Chemie 11 at the FOS: Technik (T), ABU and
 Sozialwesen (S). The learner chooses the Ausbildungsrichtung on the learning
@@ -655,3 +682,22 @@ snapshots (T 52, ABU 51, S 40; 0 not found). The cell has 49 atoms and 147
 cards; no legacy `de-by` cells exist for FOS Chemie, so it declares no
 `replaces`. Teacher review remains open (`version: "0.0"`). See
 [curriculum and coverage](docs/chemie-fos-11-coverage.md).
+
+The [Geographie 11 Gymnasium package](geographie-gymnasium-11/) covers all six LehrplanPLUS Bayern Lernbereiche for Grade 11 across `28` lessons: geographical working methods (cartograms, ternary diagrams, population pyramids, multi-layered causal and climate profiles, multi-source analysis and scientific publications, model testing and media criticism), globalization (everyday economic, ecological and sociocultural dimensions, maritime corridors, containerization, global supply chains on the example of a smartphone, differentiated appraisal including a Bavarian medium-sized manufacturer), the USA (relief and climate corridor at 40° N, natural hazards and vulnerability, vertical/horizontal agribusiness and the Ogallala Aquifer, Rust Belt to Sun Belt, Silicon Valley IT cluster and Big Data/scoring, modern North American urban model, Global Cities after Saskia Sassen, internal migration and cultural influences), Russia (latitudinal/maritime comparison with the USA, continentality and the fertile *Agrardreieck*, permafrost and peripheral resource extraction in Siberia, energy geopolitics and German gas diversification, satellite detection of taiga fires and thermokarst), China (three-step relief, monsoon vs. Hu-Huanyong Line and Hukou disparities, demographic transition and one-child/three-child policy, SEZs, rare earths and Belt and Road Initiative, environmental protection vs. coal security, Three Gorges Dam and South–North Water Transfer contrasted with flood retention in Passau), and Australia/Oceania (drought/bushfire and atoll sea-level/tsunami vulnerability with a look back at southern Europe, Great Barrier Reef satellite monitoring and zoning, indigenous Country, Cultural Burning and acculturation, and long-distance tourism leakage in Fiji plus Work and Travel / IJFD sustainability). It renders five Natural Earth vector maps (`world`, `usa`, `russia`, `china`, `oceania`), `18` interactive three-part explorer SVGs, `10` live SVG labs (`30` goals), `28` workshops, `56` two-level writing tasks (`geo_gym11_academy_progress_v1`), and `56` linked ZAM cards. Its [coverage matrix](geographie-gymnasium-11/coverage.json) verifies `33` verbatim competence rows (`27` `implemented`, `6` `supported`, `0` not found) and `30` verbatim content items (`0` not found); [`replaces-de-by.json`](geographie-gymnasium-11/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) inventories all `4` items from `de-by:gymnasium-11-geographie-globalisierung-wirtschaftsraeume-global-cities-disparitaeten` (`2` A, `0` B, `2` C) while leaving `cell.json` without `replaces` or `retired_items` pending Thomas's review. Teacher review and teacher videos remain open (`version: "0.0"`). See [Curriculum coverage and legacy inventory](docs/geographie-gymnasium-11-coverage.md).
+
+The [Wirtschaft 11 Fachoberschule package](wirtschaft-fos-11/) covers both
+profilbildenden Wirtschaftsfächer of the Ausbildungsrichtung Wirtschaft (W) at
+the Bavarian Fachoberschule: Betriebswirtschaftslehre (BWL, Fachlehrplan gültig
+ab Schuljahr 2026/27, vier Lernbereiche) and Volkswirtschaftslehre (VWL,
+Fachlehrplan gültig ab 2017/18, drei Lernbereiche). Der ältere BwR-Plan
+(2017/18, mit Personal und Geschäftsbuchführung) gilt für die auslaufenden
+Kohorten und ist nicht Grundlage dieses Pakets; der aktuelle BWL-Plan verlangt
+die Analyse von Bilanz und GuV statt Buchungssätzen. 35 Lektionen in sieben
+Etappen mit 13 veränderbaren Laboren, einer Fallwerkstatt je Lektion und
+Rechenaufgaben auf zwei Stufen (`wirtschaft_fos11_academy_progress_v1`).
+`node scripts/check-curriculum.mjs` prüft alle 35 Kompetenzerwartungen wortgleich
+gegen die gespeicherten Seiten-Snapshots (BWL 23, VWL 12; 0 nicht gefunden). Die
+Zelle hat 35 Atome und 70 Karten; es gibt keine alten `de-by`-FOS-Zellen in ZAM,
+also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
+und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
+[Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
