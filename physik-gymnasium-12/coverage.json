@@ -1,0 +1,687 @@
+{
+  "schema": 1,
+  "checked": "2026-12-08",
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/physik/grundlegend",
+  "curriculum_sha256": "c99bd1a7057bb4f30b2a9200c6c048c5ea4d71ee0e8ed646ce3a7bc30f7a035c",
+  "curriculum_ea": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/physik/erhoeht",
+  "curriculum_ea_sha256": "1f049c03db30c733b83e4030c04db555c4ca626eaf3a3df56c9ec34e2a1dd315",
+  "school_type": "gymnasium",
+  "grade": 12,
+  "subject": "physik",
+  "tracks": {
+    "gA": "grundlegendes Anforderungsniveau (Lernbereiche 1 bis 3)",
+    "eA": "erhöhtes Anforderungsniveau (vertiefte Lernbereiche 1 bis 3 sowie Lernbereich 4: Experimentelle Methoden)"
+  },
+  "core_lessons": 42,
+  "optional_lessons": [],
+  "scope_note": "Zwei getrennte Fachlehrpläne (grundlegend und erhöht). Die Lehrplanalternative Biophysik wird nicht behandelt. Alle 64 Kompetenzerwartungen stehen wortgleich wie auf den direkt abgerufenen Seiten (keine Archivkopien). Echte Schülerexperimente, Messwerterfassung am Laborinterface, eigene Quellenrecherche und Präsentationen finden im Unterricht statt; entsprechende Zeilen tragen den Status „supported“.",
+  "rows": [
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "beschreiben und erklären Beobachtungen und experimentelle Ergebnisse mithilfe des Konzepts von elektrischem und magnetischem Feld, auch unter Einsatz von Simulationen. Sie beschreiben die Aussage- und Vorhersagemöglichkeiten der Modellierung von alltagsrelevanten Sachverhalten und beachten die Grenzen der verwendeten Modelle. Sie beziehen Überlegungen im Rahmen des Feldkonzepts zurück auf Alltagssituationen und reflektieren Fragen der Generalisierbarkeit. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-feldbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "ef-feldbegriff erklärt Feldlinien, Radial-/Homogen-/Dipolfeld, Probeladung, interaktive Feldlinien-Simulation und reflektiert Modellgrenzen im Alltag."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "nutzen bei quantitativen Betrachtungen Größengleichungen für die elektrische Feldstärke, die magnetische Flussdichte sowie die zugehörigen Kräfte. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "ef-feldbegriff",
+        "ef-magnetfeld",
+        "ef-lorentzkraft"
+      ],
+      "status": "implemented",
+      "evidence": "Quantitatives Rechnen mit E = F_el / q, B = F_L / (I·s), F_L = |q|·v·B und B_Spule auf zwei Niveaustufen in Modellen und Rechenaufgaben."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "nutzen unter Zuhilfenahme von Pfeildarstellungen das Superpositionsprinzip zur Beschreibung der Überlagerung von Feldern. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "ef-superposition"
+      ],
+      "status": "implemented",
+      "evidence": "ef-superposition stellt Superposition zeichnerisch mit Vektorpfeilen dar; interaktives Modell berechnet resultierendes E-Feld."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "formulieren Hypothesen zur Abhängigkeit der vom Kondensator gespeicherten Ladung und Energie. Sie diskutieren die Eignung vorgegebener Experimente zur Überprüfung dieser Hypothesen und planen ihre Auswertung. Dabei reflektieren sie die Bedeutung von Experimenten für die physikalische Erkenntnisgewinnung. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-kondensator"
+      ],
+      "status": "implemented",
+      "evidence": "ef-kondensator überprüft Hypothesen zu Q = C·U, C = ε₀·A/d und W_el am interaktiven Plattenkondensator-Modell mit zweistufigen Aufgaben."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "planen ein Experiment zur Aufnahme des Zeit-Stromstärke-Diagramms bei der Auf- und Entladung eines Kondensators und untersuchen qualitativ Auswirkungen von Veränderungen der Versuchsparameter. Den zeitlichen Verlauf der Stromstärke beim Entladevorgang beschreiben sie quantitativ durch eine Exponentialfunktion. Sie ermitteln unter Zuhilfenahme geeigneter Software die im Kondensator gespeicherte Ladung aus dem Diagramm und benennen Ursachen der Abweichungen vom theoretisch zu erwartenden Wert. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-rc-entladung"
+      ],
+      "status": "supported",
+      "evidence": "ef-rc-entladung vermittelt Exponentialgesetz I(t), τ = R·C, Q = ∫I dt durch grafische Integration und liefert das interaktive RC-Modell sowie den Versuchsnotizbuch-Slot; das reale Schülerexperiment findet im Unterricht statt."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "beschreiben Analogien zwischen elektrischen, magnetischen und Gravitationsfeldern und nutzen die Analogie zwischen potentieller Energie im elektrischen Feld und Höhenenergie, um das elektrische Potential zu erläutern. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen | Modelle und Experimente nutzen",
+      "lessons": [
+        "ef-potential"
+      ],
+      "status": "implemented",
+      "evidence": "ef-potential verbindet homogene und radiale Felder mit der Höhenenergie-Analogie im Gravitationsfeld und führt Potential φ sowie U = Δφ ein."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "entwickeln ein Messverfahren zur Bestimmung des Potentials bei einer vorgegebenen Ladungsverteilung. Den selbständig bestimmten Potentialverlauf vergleichen sie mit dem durch reflektierten Einsatz einer Simulation erhaltenen Verlauf der Äquipotentiallinien. Sie nutzen Software zur Auswertung der experimentellen Daten mittels Regression. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-potential"
+      ],
+      "status": "supported",
+      "evidence": "ef-potential übt das Messprinzip über φ = Δφ und vergleicht Potentialflächen im Modell; die reale Potentialaufnahme mit Regression wird über das Versuchsnotizbuch im Unterricht dokumentiert."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "beschreiben, insbesondere auch in alltagsrelevanten Kontexten, die Bewegung geladener Teilchen in homogenen elektrischen Längsfeldern sowie auf Kreisbahnen in homogenen Magnetfeldern quantitativ, in elektrischen Querfeldern qualitativ. Hierzu wählen sie selbstständig geeignete Modellierungen und physikalische Konzepte. Im Zusammenhang mit hohen Geschwindigkeiten erläutern sie den beschränkten Gültigkeitsbereich der Newton’schen Mechanik und verwenden den relativistischen Impuls sowie die relativistische Energie. Sie erschließen sich zielgerichtet Informationen aus digitalen Lernumgebungen sowie für ihre Zwecke passenden selbst gewählten Quellen. Ihre Arbeitsergebnisse dokumentieren sie unter Verwendung geeigneter Darstellungsformen und schlüssiger physikalischer Argumentationsketten. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-teilchen-laengs",
+        "ef-lorentzkraft"
+      ],
+      "status": "supported",
+      "evidence": "Quantitatives Längsfeld (inkl. relativistischem Impuls und Energie), qualitative elektrische Querfelder in ef-teilchen-laengs sowie Kreisbahnen unter Lorentzkraft; eigenständige Quellenrecherche erfolgt laut Lehrplan im EVA-Unterricht (quantitative Parabelbahn im eA-Kurs unter ef-querfeld)."
+    },
+    {
+      "lb": 1,
+      "track": "gA",
+      "competence": "erschließen sich physikalische Grundlagen sowie technische Umsetzungen von Hall-Effekt und Hall-Sonde, eines Massenspektrometers sowie eines einfachen Teilchenbeschleunigers. Sie präsentieren ihre Ergebnisse mit ziel- und sachgerechter Schwerpunktsetzung in passender Struktur und unter Verwendung korrekter Fachsprache mithilfe selbst gewählter, auch digitaler Medien unter Berücksichtigung formaler und ästhetischer Gestaltungskriterien. Dabei beachten sie die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-wien-massenspektrometer",
+        "ef-hall-beschleuniger"
+      ],
+      "status": "supported",
+      "evidence": "Fachliche Herleitung und Modelle für Wien-Filter, Massenspektrometer, Hall-Sonde und Beschleuniger (mit Rechenaufgaben); eigene Präsentation mit Quellenbelegen bleibt EVA-Unterrichtsaufgabe."
+    },
+    {
+      "lb": 2,
+      "track": "gA",
+      "competence": "identifizieren und entwickeln Fragestellungen zu Induktionsphänomenen sowie Induktionsvorgängen in einer Spule, zu deren Bearbeitung sie das Induktionsgesetz und das Energiekonzept nutzen. Um Abhängigkeiten zwischen Größen darzustellen bzw. Beziehungen herzuleiten und Strukturen in experimentellen Daten zu erklären, kombinieren sie geeignete Größengleichungen und verwenden sachgerechte graphische Darstellungen sowie graphische Integrationen und Ableitungen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen | kommunizieren",
+      "lessons": [
+        "in-induktionsgesetz",
+        "in-wechselspannung"
+      ],
+      "status": "implemented",
+      "evidence": "in-induktionsgesetz und in-wechselspannung behandeln Φ = B·A·cos α, U_ind = −N·dΦ/dt, grafische Ableitung/Integration und sinusförmige Induktionsspannung."
+    },
+    {
+      "lb": 2,
+      "track": "gA",
+      "competence": "erklären die Selbstinduktion in einer Spule beim Ein- und Ausschalten des Stroms mit Fokus auf einer kausal korrekten Argumentationsstruktur. Sie beurteilen Nutzen und Risiken hoher Selbstinduktionsspannungen, auch im Zusammenhang mit technischen Anwendungen. Sie tauschen sich mit anderen konstruktiv über ihre Betrachtungen aus, wobei sie ihre Ergebnisse vertreten, reflektieren und gegebenenfalls korrigieren. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren | bewerten",
+      "lessons": [
+        "in-selbstinduktion"
+      ],
+      "status": "implemented",
+      "evidence": "in-selbstinduktion erklärt kausal Lenz-Effekt beim Ein-/Ausschalten, hohe Ausschaltspitzen sowie Nutzen und Risiken im Modell und in Transferaufgaben."
+    },
+    {
+      "lb": 2,
+      "track": "gA",
+      "competence": "erklären die auf Induktion beruhenden Funktionsprinzipien technischer Anwendungen unter Beachtung kausal korrekter Beschreibungen. Dazu nutzen sie digitale Lernumgebungen und selbst recherchierte Quellen, die sie anhand von Suchstrategien begründet auswählen. Letztere prüfen sie auch hinsichtlich ihrer Relevanz für die untersuchten Fragestellungen. Sie veranschaulichen ihre Arbeitsergebnisse unter Verwendung von sach-, ziel- und adressatengerechten Darstellungsformen und reflektieren bei ihren Erklärungen auch die große Bedeutung physikalischer Erkenntnisse für den durch Technik geprägten Alltag. Prozessbezogene Kompetenzen: kommunizieren | bewerten Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "in-anwendungen"
+      ],
+      "status": "supported",
+      "evidence": "in-anwendungen erklärt Generator, Transformator und Wirbelstrombremse kausal; eigenständige Suchstrategien und Quellenbewertung werden durch Werkstatt und Aufgaben unterstützt und im Unterricht vertieft."
+    },
+    {
+      "lb": 2,
+      "track": "gA",
+      "competence": "erklären für den Idealfall der freien ungedämpften elektromagnetischen Schwingung das Zusammenwirken von Kondensator und Spule im Schwingkreis in Analogie zum Federpendel. Sie führen mithilfe des Energieerhaltungssatzes auch quantitative Betrachtungen durch und verwenden Diagramme sowie mathematische Funktionen zur Beschreibung der Schwingungen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "in-schwingkreis"
+      ],
+      "status": "implemented",
+      "evidence": "in-schwingkreis koppelt Energiebetrachtung W_el ↔ W_mag und Thomson-Gleichung eng an die Analogie zum mechanischen Federpendel."
+    },
+    {
+      "lb": 2,
+      "track": "gA",
+      "competence": "stellen Hypothesen über Auswirkungen von Veränderungen der Versuchsparameter beim elektromagnetischen Schwingkreis auf. Sie planen experimentelle Vorgehensweisen zur Überprüfung dieser Hypothesen und führen diese Experimente mithilfe eines computergestützten Messwerterfassungssystems angeleitet durch. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "in-schwingkreis"
+      ],
+      "status": "supported",
+      "evidence": "in-schwingkreis prüft Parameterabhängigkeiten (L, C, f₀) modellbasiert; das angeleitete Schülerexperiment mit Messwerterfassung gehört ins Labor und wird im Versuchsnotizbuch festgehalten."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "beschreiben auf Grundlage von Beobachtungen in Simulationen oder Experimenten die Struktur des elektromagnetischen Feldes im Fernbereich eines Dipols sowie Phänomene bei der Ausbreitung elektromagnetischer Wellen. Sie erkennen die Polarisierbarkeit als Merkmal transversaler Wellen. Prozessbezogene Kompetenzen: kommunizieren",
+      "lessons": [
+        "em-fernfeld-polarisation"
+      ],
+      "status": "implemented",
+      "evidence": "em-fernfeld-polarisation zeigt E ⊥ B ⊥ c im Fernfeld, lineare Polarisation und das Gesetz von Malus als Merkmal transversaler Wellen."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "beziehen bei der Untersuchung der Interferenz von Dipol- und Mikrowellenstrahlung sowie Licht am Doppelspalt theoretische Überlegungen und experimentelle Erkenntnisse aufeinander. Dabei identifizieren sie Licht als sichtbaren Teil des elektromagnetischen Spektrums. Sie erläutern die experimentelle Bestimmung der Wellenlänge am Doppelspalt sowie mithilfe der Erzeugung einer stehenden Welle durch Reflexion. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-interferenz-stehend"
+      ],
+      "status": "supported",
+      "evidence": "em-interferenz-stehend verknüpft Doppelspalt (b·sin α = k·λ) und stehende Mikrowelle (Δx = λ/2) und ordnet Licht ins EM-Spektrum ein; reale Versuchsaufbauten bleiben im Unterricht."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "bestimmen selbständig die Wellenlängen verschiedenfarbigen, von Leuchtdioden emittierten Lichts mithilfe eines Gitters. Dabei erläutern sie die Funktion der einzelnen Komponenten des Aufbaus, diskutieren Möglichkeiten der Minimierung von Messunsicherheiten und ermitteln den quantitativen Einfluss der Unsicherheiten auf das Ergebnis. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-gitter-led"
+      ],
+      "status": "supported",
+      "evidence": "em-gitter-led erklärt den Gitteraufbau (g·sin α_k = k·λ), Fehlerminimierung und Fehlerfortpflanzung am Gittermodell; die reale Messung an LEDs wird im Versuchsnotizbuch dokumentiert."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "erklären die Entstehung von Röntgenbremsstrahlung durch die Beschleunigung von Elektronen sowie das Bremsspektrum durch Rückgriff auf das Photonenmodell. Sie reflektieren die Folgen einer Entscheidung für den Einsatz von Röntgenstrahlung in der Medizin unter Berücksichtigung des Spektralbereichs von Röntgenstrahlung. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | bewerten",
+      "lessons": [
+        "em-roentgen"
+      ],
+      "status": "implemented",
+      "evidence": "em-roentgen leitet das Bremsspektrum mit λ_min = h·c/(e·U_B) im Photonenmodell her und übt die medizinische Nutzen-Risiko-Abwägung."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "reflektieren die Universalität des Konzepts der elektromagnetischen Wellen zur Deutung von Phänomenen im gesamten elektromagnetischen Spektrum. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "em-spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "em-spektrum verbindet alle Spektralbereiche über c = λ·f und reflektiert passende Nachweismethoden vom Dipol bis zum Kristall."
+    },
+    {
+      "lb": 3,
+      "track": "gA",
+      "competence": "beurteilen am Beispiel elektromagnetischer Wellen im Alltag vorgegebene Argumentationen, z. B. zum Umgang mit Mobiltelefonen, hinsichtlich ihrer Vertrauenswürdigkeit und Relevanz, wobei sie auch die interessengeleitete Setzung und Verbreitung medialer Inhalte erkennen und den Einfluss der Medien auf gesellschaftliche Diskurse zu technischen Anwendungen hinterfragen. Sie reflektieren auf der Grundlage fachlicher Kriterien sowie ihrer Kenntnisse über schlüssige und überzeugende Argumentationen vorgegebene Risikoeinschätzungen hinsichtlich der Güte des durchgeführten Bewertungsprozesses und entwickeln daraus Handlungsoptionen für den Umgang mit den betrachteten Technologien, die sie durch eine Nutzwertanalyse vergleichen. Prozessbezogene Kompetenzen: bewerten Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "em-alltag-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "em-alltag-bewerten trainiert Quellenglaubwürdigkeit, Interessenanalyse bei Mobilfunk-Argumenten und Nutzwertanalysen an einem interaktiven Modell; Gruppendiskussionen ergänzen den Unterricht."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "beschreiben und erklären Beobachtungen und experimentelle Ergebnisse mithilfe des Konzepts von elektrischem und magnetischem Feld, auch unter Einsatz von Simulationen, die sie sach‑ und zielorientiert handhaben. Sie beschreiben die Aussage‑ und Vorhersagemöglichkeiten der Modellierung von alltagsrelevanten Sachverhalten und beachten die Grenzen der verwendeten Modelle. Sie beziehen Überlegungen im Rahmen des Feldkonzepts zurück auf Alltagssituationen und reflektieren Fragen der Generalisierbarkeit. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-feldbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "ef-feldbegriff vermittelt Feldkonzept, interaktive Simulation, Aussagekraft und Modellgrenzen im Alltag."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "nutzen bei quantitativen Betrachtungen Größengleichungen für die elektrische Feldstärke, die magnetische Flussdichte sowie die zugehörigen Kräfte. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "ef-feldbegriff",
+        "ef-coulomb",
+        "ef-magnetfeld"
+      ],
+      "status": "implemented",
+      "evidence": "Quantitatives Arbeiten mit Größengleichungen für E, B und Kräfte in ef-feldbegriff, ef-coulomb und ef-magnetfeld."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "bestätigen anhand von Messwerten durch Regression den Term für die Coulombkraft. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-coulomb"
+      ],
+      "status": "implemented",
+      "evidence": "ef-coulomb prüft F_C ∼ 1/r² anhand verrauschter Messdaten und Potenzregression im interaktiven Coulomb-Modell."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "nutzen unter Zuhilfenahme von Pfeildarstellungen das Superpositionsprinzip zur Beschreibung der Überlagerung von Feldern, für den Fall paralleler und orthogonaler Felder auch rechnerisch. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "ef-superposition"
+      ],
+      "status": "implemented",
+      "evidence": "ef-superposition behandelt das Superpositionsprinzip grafisch sowie rechnerisch für parallele und orthogonale Felder."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "formulieren Hypothesen zur Abhängigkeit der vom Kondensator gespeicherten Ladung und Energie. Sie diskutieren die Eignung vorgegebener Experimente zur Überprüfung dieser Hypothesen und planen ihre Auswertung. Dabei reflektieren sie die Bedeutung von Experimenten für die physikalische Erkenntnisgewinnung. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-kondensator"
+      ],
+      "status": "implemented",
+      "evidence": "ef-kondensator prüft Hypothesen zu Q, C und Energie am Plattenkondensator inklusive Experimenteignung und Erkenntnisgewinn."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "modellieren die Wirkung elektrischer Felder auf Materie anhand der Phänomene Influenz und Polarisation und erläutern die Auswirkung eines Dielektrikums auf die Kapazität eines Plattenkondensators, insbesondere im Kontext technischer Anwendungen im Alltag. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-materie"
+      ],
+      "status": "implemented",
+      "evidence": "ef-materie modelliert Influenz und Polarisation in Materie sowie die Wirkung von Dielektrika (ε_r) auf Kapazität und technische Kondensatoren."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "modellieren den zeitlichen Verlauf von Spannung und Stromstärke bei der Auf‑ und Entladung eines Kondensators mithilfe von Differentialgleichungen und ermitteln die im Kondensator gespeicherte Ladung. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-rc-entladung",
+        "ef-rc-dgl"
+      ],
+      "status": "implemented",
+      "evidence": "ef-rc-entladung plus eA-Vertiefung ef-rc-dgl: Aufstellen und Lösen der DGL für Q(t), U(t), I(t) mit Zeitkonstante τ = R·C."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "beschreiben Analogien zwischen elektrischen, magnetischen und Gravitationsfeldern. Sie nutzen die Analogien zwischen elektrischem Feld und Gravitationsfeld insbesondere für die Beschreibung von Kraft, Feldstärke, Energie und Potential für das homogene und das radialsymmetrische Feld. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-potential"
+      ],
+      "status": "implemented",
+      "evidence": "ef-potential nutzt Analogien zwischen elektrischem, magnetischem und Gravitationsfeld qualitativ und quantitativ für Kraft, Energie und Potential."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "entwickeln auf Grundlage der Definition der Spannung als Potentialdifferenz ein Messverfahren zur Bestimmung des Potentials bei einer vorgegebenen Ladungsverteilung. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "ef-potential"
+      ],
+      "status": "supported",
+      "evidence": "ef-potential erklärt die Potentialmessung über U = Δφ; experimentelle Durchführung siehe LB 4 / Versuchsnotizbuch."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "beschreiben, insbesondere auch in alltagsrelevanten Kontexten, quantitativ die Bewegung geladener Teilchen in homogenen elektrischen und magnetischen Feldern. Hierzu wählen sie selbstständig geeignete Modellierungen und physikalische Konzepte. Im Zusammenhang mit hohen Geschwindigkeiten erläutern sie den beschränkten Gültigkeitsbereich der Newton’schen Mechanik und verwenden den relativistischen Impuls sowie die relativistische Energie. Sie erschließen sich zielgerichtet Informationen aus digitalen Lernumgebungen sowie für ihre Zwecke passenden selbst gewählten Quellen. Die recherchierten Informationen fassen sie zielorientiert zusammen und speichern sie strukturiert unter Verwendung geeigneter digitaler Werkzeuge. Ihre Arbeitsergebnisse dokumentieren sie unter Verwendung geeigneter Darstellungsformen und schlüssiger physikalischer Argumentationsketten. Prozessbezogene Kompetenzen: kommunizieren | Modelle und Experimente nutzen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-teilchen-laengs",
+        "ef-querfeld",
+        "ef-lorentzkraft"
+      ],
+      "status": "supported",
+      "evidence": "Quantitatives Längsfeld (inkl. relativistischem p und E), quantitatives Querfeld mit Parabelgleichung in ef-querfeld sowie Kreisbahnen in ef-lorentzkraft; eigenständige Quellenarbeit begleitet das EVA im Unterricht."
+    },
+    {
+      "lb": 1,
+      "track": "eA",
+      "competence": "erschließen sich physikalische Grundlagen sowie technische Umsetzungen von Hall‑Effekt und Hall‑Sonde, eines Massenspektrometers sowie eines einfachen Teilchenbeschleunigers und präsentieren mit ziel‑ und sachgerechter Schwerpunktsetzung ihre Ergebnisse in passender Struktur und unter Verwendung korrekter Fachsprache mithilfe selbst gewählter, auch digitaler Medien unter Berücksichtigung formaler und ästhetischer Gestaltungskriterien. Dabei beachten sie die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ef-wien-massenspektrometer",
+        "ef-hall-beschleuniger"
+      ],
+      "status": "supported",
+      "evidence": "Herleitung und Berechnung für Wien-Filter, Massenspektrometer, Hall-Sonde und Beschleuniger; eigene Schülerpräsentation bleibt im Unterricht."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "identifizieren und entwickeln Fragestellungen zu Induktionsphänomenen sowie Induktionsvorgängen in einer Spule, zu deren Bearbeitung sie das Induktionsgesetz und das Energiekonzept unter besonderer Beachtung einer kausal korrekten Argumentationsstruktur nutzen. Um Abhängigkeiten zwischen Größen darzustellen bzw. Beziehungen herzuleiten und Strukturen in experimentellen Daten zu erklären, kombinieren sie geeignete Größengleichungen und verwenden funktionale Zusammenhänge sowie ihre Darstellung in Diagrammen, Ableitungsfunktionen und graphische Integrationen, auch in komplexeren Kontexten. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen | kommunizieren",
+      "lessons": [
+        "in-induktionsgesetz",
+        "in-wechselspannung"
+      ],
+      "status": "implemented",
+      "evidence": "in-induktionsgesetz (inkl. Produktregel dΦ/dt) und in-wechselspannung mit grafischer Differentiation und Integration."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erklären die Selbstinduktion in einer Spule beim Ein‑ und Ausschalten des Stroms mit Fokus auf einer kausal korrekten Argumentationsstruktur. Sie beurteilen Nutzen und Risiken hoher Selbstinduktionsspannungen, auch im Zusammenhang mit technischen Anwendungen. Sie tauschen sich mit anderen konstruktiv über ihre Betrachtungen aus, wobei sie ihre Ergebnisse vertreten, reflektieren und gegebenenfalls korrigieren. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren | bewerten",
+      "lessons": [
+        "in-selbstinduktion"
+      ],
+      "status": "implemented",
+      "evidence": "in-selbstinduktion vermittelt kausal korrekte Selbstinduktion, Schutzdioden/Risiken und konstruktive Reflexion."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "nutzen Differentialgleichungen und ihre Lösungen zur Beschreibung von Ein‑ und Ausschaltvorgängen bei einer Reihenschaltung aus Spule und Ohm'schem Widerstand sowie zur Untersuchung des Einflusses der relevanten Größen. Dabei reflektieren sie die Bedeutung von Differentialgleichungen für die Modellierung physikalischer Systeme und die Vorhersage ihres Verhaltens. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "in-rl-dgl"
+      ],
+      "status": "implemented",
+      "evidence": "in-rl-dgl modelliert Ein- und Ausschaltvorgänge an L und R mithilfe von Differentialgleichungen I(t) und U_ind(t)."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erklären die auf Induktion beruhenden Funktionsprinzipien technischer Anwendungen unter Beachtung kausal korrekter Beschreibungen. Dazu nutzen sie digitale Lernumgebungen und selbst recherchierte Quellen, einschließlich komplexerer Fachtexte, die sie anhand von Suchstrategien begründet auswählen. Sie prüfen Quellen hinsichtlich ihrer Relevanz für die untersuchten Fragestellungen. Sie veranschaulichen ihre Arbeitsergebnisse unter Verwendung von sach‑, ziel‑ und adressatengerechten Darstellungsformen. Sie reflektieren bei ihren Erklärungen auch die große Bedeutung physikalischer Erkenntnisse für den durch Technik geprägten Alltag. Prozessbezogene Kompetenzen: kommunizieren | bewerten Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "in-anwendungen"
+      ],
+      "status": "supported",
+      "evidence": "in-anwendungen behandelt Generator und Wirbelstrombremse kausal; eigenständige Literatur-/Fachtextrecherche ergänzt den Unterricht."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erklären für den Idealfall der freien ungedämpften elektromagnetischen Schwingung das Zusammenwirken von Kondensator und Spule im Schwingkreis in Analogie zum Federpendel und beschreiben Schwingungsvorgänge mithilfe von Diagrammen. Diese Analogiebetrachtungen setzen sie bei quantitativen Untersuchungen, unter anderem durch Energiebetrachtungen und die Beschreibung mithilfe von Differentialgleichungen, fort und reflektieren die Generalisierbarkeit dieser Modellierungen. Sie erkennen das lineare Kraftgesetz als Bedingung für die Entstehung einer mechanischen harmonischen Schwingung. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "in-schwingkreis",
+        "in-schwingkreis-dgl"
+      ],
+      "status": "implemented",
+      "evidence": "in-schwingkreis und in-schwingkreis-dgl verbinden Energieerhaltung, Thomson-Gleichung, DGL Q̈ + (1/LC)·Q = 0 und Federpendel-Analogie."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erschließen sich aus Fachtexten die Lösung der Differentialgleichung einer gedämpften Schwingung für den Fall einer geschwindigkeitsproportionalen Dämpfung. Sie erläutern Analogien zwischen mechanischen und elektromagnetischen gedämpften schwingungsfähigen Systemen und den Einfluss der Parameter dieser Systeme auf ihr Verhalten. Sie entnehmen selbst recherchierten Quellen Informationen über eine technische Anwendung der Dämpfung von Schwingungen und erstellen unter Verwendung angemessener Darstellungsformen Informationsmaterial für einen Adressatenkreis mit nicht vertieften physikalischen Kenntnissen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen | kommunizieren Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "in-daempfung"
+      ],
+      "status": "supported",
+      "evidence": "in-daempfung erschließt DGL-Lösung I(t) = I₀·e^(−δt)·cos(ωt), mechanisch-elektrische Analogie und Parameterwirkung; Erstellen eigenen Infomaterials erfolgt im Unterricht."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erschließen sich aus Beobachtungen bei einem Experiment zu einer erzwungenen mechanischen Schwingung grundlegende Abhängigkeiten der resultierenden Amplitude sowie der Phasenverschiebung zwischen Anregung und Schwingung von der Anregungsfrequenz und weiteren Parametern. Diese geben sie in passender Struktur und angemessener Fachsprache wieder. Sie erklären durch Analogiebetrachtungen Strukturen in experimentellen Daten zu einer erzwungenen Schwingung in einem elektromagnetischen Schwingkreis. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen | kommunizieren",
+      "lessons": [
+        "in-resonanz"
+      ],
+      "status": "implemented",
+      "evidence": "in-resonanz untersucht Amplitude und Phase über f/f₀ an der erzwungenen mechanisch-elektrischen Resonanzkurve."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "nutzen Zeigerdiagramme als fachtypische Darstellungsform zur Beschreibung des sinusförmigen zeitlichen Verlaufs von Spannung und Stromstärke in einem Wechselstromkreis mit einem Ohm'schen Widerstand. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "in-zeiger"
+      ],
+      "status": "implemented",
+      "evidence": "in-zeiger führt das Zeigerdiagramm für Sinusgrößen u(t) und i(t) am Ohm'schen Widerstand ein."
+    },
+    {
+      "lb": 2,
+      "track": "eA",
+      "competence": "erschließen sich aus differentiellen Zusammenhängen die Amplitudenverhältnisse und Phasenbeziehungen zwischen Spannung und Stromstärke für einen Kondensator und eine Spule im Wechselstromkreis. Sie beschreiben das Verhalten von RL‑ und RC‑Gliedern durch Zeigerdiagramme und erläutern anhand dieser Diagramme technische Anwendungen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "in-wechselstrom-bauteile"
+      ],
+      "status": "implemented",
+      "evidence": "in-wechselstrom-bauteile leitet X_C = 1/(ωC) und X_L = ωL differentiell her (90° Phasenversatz) und erklärt RC/RL-Tief- und Hochpässe per Zeigerdiagramm."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "beschreiben experimentelle Untersuchungen zur Struktur des elektromagnetischen Feldes im Nahbereich eines Dipols. Die Ergebnisse stellen sie, unterstützt durch Beobachtungen aus Simulationen, in ziel‑ und sachgerechten Darstellungsformen graphisch dar. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "em-dipol-nahfeld"
+      ],
+      "status": "implemented",
+      "evidence": "em-dipol-nahfeld beschreibt Nahfeldstruktur, T/4-Phasenversatz und Dipolabstrahlung grafisch am animierten Modell."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären auf der Grundlage einer graphischen Darstellung der Maxwellgleichungen in kausal korrekter Struktur das Zustandekommen der elektromagnetischen Schwingung in einem Dipol und die Ausbreitung der elektromagnetischen Welle in seinem Fernbereich. Sie reflektieren die Bedeutung von grundlegenden Naturgesetzen in der Physik. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen | kommunizieren",
+      "lessons": [
+        "em-maxwell"
+      ],
+      "status": "implemented",
+      "evidence": "em-maxwell erklärt kausal über dE/dt und dB/dt auf Basis der Maxwellgleichungen Schwingung und Fernfeldablösung."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "beschreiben auf Grundlage von Beobachtungen in Simulationen oder Experimenten die Struktur des elektromagnetischen Feldes im Fernbereich eines Dipols sowie Phänomene bei der Ausbreitung elektromagnetischer Wellen. Sie erkennen die Polarisierbarkeit als Merkmal transversaler Wellen. Prozessbezogene Kompetenzen: kommunizieren",
+      "lessons": [
+        "em-fernfeld-polarisation"
+      ],
+      "status": "implemented",
+      "evidence": "em-fernfeld-polarisation zeigt Fernfeldstruktur, E ⊥ B ⊥ c und Polarisation nach Malus."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "beschreiben die zeitliche und räumliche Entwicklung des elektrischen und des magnetischen Feldes einer ebenen elektromagnetischen Welle mathematisch. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "em-wellengleichung"
+      ],
+      "status": "implemented",
+      "evidence": "em-wellengleichung formuliert E(x,t) und B(x,t) mathematisch mit ω, Wellenzahl k und E₀ = c·B₀."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "beziehen bei der Untersuchung der Interferenz von Dipol‑ und Mikrowellenstrahlung sowie der Ausbildung einer stehenden Welle durch Reflexion theoretische Überlegungen und experimentelle Erkenntnisse aufeinander. Die resultierende Amplitude und Intensität an beliebigen Punkten ermitteln sie durch die Addition von Zeigern. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-interferenz-stehend",
+        "em-zeiger-kohaerenz"
+      ],
+      "status": "implemented",
+      "evidence": "em-interferenz-stehend und em-zeiger-kohaerenz ermitteln Amplitude und Intensität beliebiger Punkte über Zeigeraddition."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "Bei der Betrachtung der Interferenz von Licht am Doppelspalt reflektieren sie verwendete Annahmen und Näherungen und erläutern Abweichungen der experimentellen Beobachtungen von der mathematischen Modellierung. Sie identifizieren Licht als sichtbaren Teil des elektromagnetischen Spektrums und reflektieren die Generalisierbarkeit theoretischer Überlegungen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-interferenz-stehend"
+      ],
+      "status": "implemented",
+      "evidence": "em-interferenz-stehend reflektiert Kleinwinkelnäherung, Fernfeldannahme und Einhüllende am Doppelspalt sowie die Lichteinordnung ins Spektrum."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären die Kohärenzbedingungen zur Beobachtung von Interferenzeffekten und erläutern die Bedeutung von Interferenzexperimenten zum Nachweis der Welleneigenschaft und zur Bestimmung von Wellenlängen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-zeiger-kohaerenz"
+      ],
+      "status": "implemented",
+      "evidence": "em-zeiger-kohaerenz begründet Kohärenzbedingungen (gleiche Frequenz, konstante Phasendifferenz) und die Bedeutung von Interferenz für Wellenlängen."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären anhand von Zeigerdarstellungen grundlegende Phänomene bei der Interferenz am Mehrfachspalt. Sie erweitern diese Betrachtungen hin zu einem grundlegenden Verständnis der Intensitätsverteilung bei der Interferenz am optischen Gitter. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-mehrfachspalt"
+      ],
+      "status": "implemented",
+      "evidence": "em-mehrfachspalt erweitert Zeigerpolygone vom Mehrfachspalt (N²-Skalierung, Δφ = 360°/N) nahtlos auf das optische Gitter."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erläutern die Wellenlängenbestimmung mithilfe eines optischen Gitters sowie die Bedeutung einzelner Komponenten des Versuchsaufbaus und untersuchen die Spektren alltagsrelevanter Lichtquellen. Sie ziehen in Alltagskontexten Rückschlüsse von beobachteten Spektren auf Eigenschaften der Lichtquelle. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "em-gitter-led"
+      ],
+      "status": "supported",
+      "evidence": "em-gitter-led leitet Gittermessung her und ordnet LED-, Glühlampen- und Entladungsspektren Alltagslichtquellen zu; eigene Spektroskopie im Unterricht."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären die im Experiment beobachtete Intensitätsverteilung bei der Beugung am Einfachspalt mithilfe des Zeigerformalismus. Sie erläutern die Einflüsse der Beugung am Einfachspalt auf die beobachtete Intensitätsverteilung bei der Interferenz von Licht an Doppelspalt und Gitter. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "em-einfachspalt"
+      ],
+      "status": "implemented",
+      "evidence": "em-einfachspalt erklärt Intensitätsverteilung am Einfachspalt im Kreisbogen-Zeigermodell und fehlende Ordnungen als Einhüllende."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären Beobachtungen zur Bragg-Reflexion in einem Modellversuch mit Mikrowellen oder Ultraschall. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "em-bragg"
+      ],
+      "status": "supported",
+      "evidence": "em-bragg leitet 2·d·sin ϑ = k·λ her und simuliert den Mikrowellen-Modellversuch; reale Bragg-Aufbauten bleiben im Unterricht."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "erklären die Entstehung von Röntgenbremsstrahlung durch die Beschleunigung von Elektronen sowie das Bremsspektrum durch Rückgriff auf das Photonenmodell. Sie reflektieren die Folgen einer Entscheidung für den Einsatz von Röntgenstrahlung in der Medizin unter Berücksichtigung des Spektralbereichs von Röntgenstrahlung. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | bewerten",
+      "lessons": [
+        "em-roentgen"
+      ],
+      "status": "implemented",
+      "evidence": "em-roentgen erklärt Bremsstrahlung, λ_min = h·c/(e·U_B) im Photonenmodell und reflektiert medizinischen Nutzen und Risiken."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "reflektieren die Universalität des Konzepts der elektromagnetischen Wellen zur Deutung von Phänomenen im gesamten elektromagnetischen Spektrum und beurteilen vergleichend die Eignung unterschiedlicher Verfahren zur Wellenlängenbestimmung. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen",
+      "lessons": [
+        "em-spektrum"
+      ],
+      "status": "implemented",
+      "evidence": "em-spektrum vergleicht Verfahren zur Wellenlängenbestimmung (Stehwelle, Gitter, Bragg) über das gesamte EM-Spektrum."
+    },
+    {
+      "lb": 3,
+      "track": "eA",
+      "competence": "beurteilen am Beispiel elektromagnetischer Wellen im Alltag vorgegebene Argumentationen, z. B. zum Umgang mit Mobiltelefonen, hinsichtlich ihrer Vertrauenswürdigkeit und Relevanz, wobei sie auch die interessengeleitete Setzung und Verbreitung medialer Inhalte erkennen und den Einfluss der Medien auf gesellschaftliche Diskurse zu technischen Anwendungen hinterfragen. Sie reflektieren auf der Grundlage fachlicher Kriterien sowie ihrer Kenntnisse über schlüssige und überzeugende Argumentationen vorgegebene Risikoeinschätzungen hinsichtlich der Güte des durchgeführten Bewertungsprozesses und entwickeln daraus Handlungsoptionen für den Umgang mit den betrachteten Technologien, die sie durch eine Nutzwertanalyse vergleichen. Prozessbezogene Kompetenzen: bewerten Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "em-alltag-bewerten"
+      ],
+      "status": "supported",
+      "evidence": "em-alltag-bewerten prüft mediale Mobilfunk-Argumente anhand physikalischer Kriterien und Nutzwertanalyse; Diskurs im Unterricht."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "planen ein Experiment zur Überprüfung der mathematischen Modellierung des Auf‑ oder Entladevorgangs eines Kondensators. Sie untersuchen den Einfluss des Ohm‘schen Widerstands und der Kapazität auf die Zeitkonstante sowie auf die im Kondensator gespeicherte Ladung. Zum Vergleich der experimentellen Ergebnisse mit dem Modell nutzen sie digitale Werkzeuge zur Regression und zur graphischen Integration. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ex-felder-messung"
+      ],
+      "status": "supported",
+      "evidence": "ex-felder-messung und Modell rcregress linearisieren RC-Entladungen (ln(U/U₀) über t) und integrieren I(t); reale Praktikumsversuche bleiben im Versuchsnotizbuch/Labor."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "nehmen selbständig verschiedene Potentialverläufe auf, insbesondere für das homogene und radialsymmetrische Feld sowie für das Dipolfeld. Sie vergleichen diese mit den durch Simulation berechneten Verläufen der Äquipotentiallinien. Zur Auswertung der experimentell ermittelten Potentialverläufe entlang geeigneter Linien nutzen sie Regressionsverfahren mithilfe digitaler Werkzeuge. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ex-felder-messung"
+      ],
+      "status": "supported",
+      "evidence": "ex-felder-messung behandelt Potential-Regressionen und Simulationen zu homogenem Feld, Radialfeld und Dipolfeld; Vermessung realer Felder im Unterricht."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "verifizieren die theoretisch hergeleitete Bahnkurve der Elektronen im elektrischen Querfeld durch Messungen an der Elektronenablenkröhre. Zur Auswertung mittels Regression nutzen sie digitale Werkzeuge. Sie bestimmen die Masse des Elektrons mit dem Fadenstrahlrohr. Dazu identifizieren sie zu messende Eingangsgrößen, schätzen deren Messunsicherheiten ab und ermitteln die Messgröße mit ihrer Messunsicherheit. Sie beurteilen die Güte ihrer Messung anhand der Messabweichung vom Tabellenwert. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ex-felder-messung",
+        "ef-querfeld",
+        "ef-lorentzkraft"
+      ],
+      "status": "supported",
+      "evidence": "ex-felder-messung erläutert Parabel-Regression (y über x²) und Messunsicherheitsabschätzung für m_e im Fadenstrahlrohr; Durchführung in den Praktikumsstunden."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "bestimmen experimentell am Plattenkondensator die relative Permittivität eines vorgegebenen Materials. In einem selbst geplanten Experiment bestimmen sie die Kapazität eines Kondensators anderer Geometrie und vergleichen sie mit einem recherchierten Wert. Prozessbezogene Kompetenzen: Erkenntnisse gewinnen | kommunizieren",
+      "lessons": [
+        "ex-felder-messung",
+        "ef-materie"
+      ],
+      "status": "supported",
+      "evidence": "ex-felder-messung (Task 2) und ef-materie führen experimentelle ε_r-Bestimmung und Vergleich weiterer Kondensatorgeometrien aus; reale Messung per Versuchsnotizbuch."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "untersuchen die Struktur des Magnetfeldes im Innenraum einer langgestreckten Spule oder eines Helmholtz‑Spulenpaars, identifizieren Homogenitätsbereiche und visualisieren ihre Ergebnisse in passenden Darstellungsformen. Sie untersuchen die Überlagerung der Magnetfelder von hintereinandergeschalteten kurzen Spulen entlang der Spulenachse und ermitteln die radiale Abhängigkeit der magnetischen Flussdichte bei einem stromdurchflossenen geraden Draht. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | kommunizieren",
+      "lessons": [
+        "ex-teilchen-spule",
+        "ef-magnetfeld"
+      ],
+      "status": "supported",
+      "evidence": "ex-teilchen-spule mit Modell helmholtz untersucht langgestreckte Spule, Helmholtz-Paar (Homogenität) und 1/r-Drahtprofil; Hall-Sondenmessung bleibt Laboraufgabe."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "planen Experimente zum Ein‑ und Ausschaltvorgang von Spulen, in denen sie unter sach‑ und zielgerichteter Handhabung digitaler Werkzeuge den Einfluss des Ohm’schen Widerstands und der Induktivität auf die induzierte Spannung untersuchen. Im Rahmen der Auswertung analysieren sie die Maximalwerte der Induktionsspannung und stellen einen Bezug zur Änderung des magnetischen Flusses her. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ex-schwingung-ac",
+        "in-selbstinduktion",
+        "in-rl-dgl"
+      ],
+      "status": "supported",
+      "evidence": "ex-schwingung-ac und in-rl-dgl bereiten Spulen-Ein-/Ausschaltexperimente und Maximalwertanalyse aus; reale Versuche mit digitalen Sensoren im Labor."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "bestimmen hypothesengeleitet die Abhängigkeit der Eigenfrequenz eines schwingungsfähigen mechanischen Systems von Systemparametern und vergleichen sie mit der theoretischen Vorhersage. Bei einer erzwungenen Schwingung ermitteln sie die Amplitude in Abhängigkeit von der Erregerfrequenz und stellen qualitative Beobachtungen zur Phasenverschiebung zwischen Erreger und Oszillator an. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen Übergreifende Ziele: Medienbildung",
+      "lessons": [
+        "ex-schwingung-ac",
+        "in-schwingkreis-dgl",
+        "in-resonanz"
+      ],
+      "status": "supported",
+      "evidence": "ex-schwingung-ac, in-schwingkreis-dgl und in-resonanz sichern theoretische Vorhersagen für Eigenfrequenz, Amplitude und Phase bei mechanischen Schwingungen ab."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "bestimmen hypothesengeleitet die Abhängigkeit der Eigenfrequenz eines elektromagnetischen Schwingkreises von Systemparametern mithilfe einer computergestützten Messwerterfassung und bestätigen die Thomson‑Gleichung. Sie untersuchen die Dämpfung der Schwingung in Abhängigkeit vom Ohm’schen Widerstand. Für die erzwungene Schwingung ermitteln sie experimentell die Resonanzkurve und die Phasenbeziehung zwischen Erreger und Oszillator für zwei unterschiedlich starke Dämpfungen. Sie beschreiben die prinzipielle Funktionsweise eines digitalen Messwerterfassungssystems. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ex-schwingung-ac",
+        "in-daempfung",
+        "in-resonanz"
+      ],
+      "status": "supported",
+      "evidence": "ex-schwingung-ac mit Modell daq behandelt AD-Wandler, Quantisierung und Nyquist-Abtastung sowie Resonanz/Dämpfung; Messung am Schwingkreis im Labor."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "ermitteln für sinusförmige Wechselspannung bei einem Ohm’schen, einem kapazitiven und einem induktiven Widerstand die Phasenbeziehung zwischen Spannung und Stromstärke und stellen die Frequenzabhängigkeiten graphisch dar. Sie untersuchen das frequenzabhängige Verhalten einer Schaltung von Bauteilen mit mindestens einem frequenzabhängigen Widerstand (z. B. Hochpass, Tiefpass, Bandpass, Bandfilter). Prozessbezogene Kompetenzen: Modelle und Experimente nutzen",
+      "lessons": [
+        "ex-schwingung-ac",
+        "in-zeiger",
+        "in-wechselstrom-bauteile"
+      ],
+      "status": "supported",
+      "evidence": "ex-schwingung-ac und in-wechselstrom-bauteile stellen Phasenverschiebung und Filter-Frequenzgänge (Hoch-/Tiefpass) dar; Schaltungsaufbau im Praktikum."
+    },
+    {
+      "lb": 4,
+      "track": "eA",
+      "competence": "bestimmen die Wellenlängen verschiedenfarbigen, von Leuchtdioden emittierten Lichts mithilfe eines Gitters. Sie minimieren die Auswirkungen der Messunsicherheiten, indem sie den quantitativen Einfluss der Unsicherheiten der Eingangsgrößen auf das Ergebnis ermitteln. Sie erläutern die Funktion der einzelnen Komponenten des Aufbaus und kombinieren Größengleichungen zur Auswertung des Experiments. Zur Bestimmung von Strukturgrößen mittels Interferenz planen sie ein Experiment und vergleichen die ermittelten Abmessungen mit den bekannten Strukturgrößen. Prozessbezogene Kompetenzen: Modelle und Experimente nutzen | Erkenntnisse gewinnen",
+      "lessons": [
+        "ex-interferenz-fehler",
+        "em-gitter-led"
+      ],
+      "status": "supported",
+      "evidence": "ex-interferenz-fehler (Modell structure) und em-gitter-led vermitteln Fehlerminimierung, Babinet-Strukturgrößenbestimmung (Haardicke/CD) und quantitative Maximalunsicherheit Δd."
+    }
+  ]
+}

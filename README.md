@@ -75,6 +75,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Chemistry 11 Gymnasium (Bavarian LehrplanPLUS, NTG only, LB 1–3) | [`chemie-gymnasium-11/`](chemie-gymnasium-11/) | Built by Pages on merge | `zam-academy:chemie-gymnasium-11` |
 | Physics 10 Gymnasium (Bavarian LehrplanPLUS, including the NTG profile) | [`physik-gymnasium-10/`](physik-gymnasium-10/) | Built by Pages on merge | `zam-academy:physik-gymnasium-10` |
 | Physik 11 Gymnasium (LehrplanPLUS Bayern, alle Ausbildungsrichtungen, Profilbereich NTG) | [`physik-gymnasium-11/`](physik-gymnasium-11/) | https://academy.zam-os.org/physik-gymnasium-11/ | `zam-academy:physik-gymnasium-11` |
+| Physik 12 Gymnasium (LehrplanPLUS Bayern, grundlegendes und erhöhtes Anforderungsniveau; [coverage](docs/physik-gymnasium-12-coverage.md)) | [`physik-gymnasium-12/`](physik-gymnasium-12/) | Built by Pages on merge | `zam-academy:physik-gymnasium-12` |
 | Physik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU) | [`physik-fos-11/`](physik-fos-11/) | Built by Pages on merge | `zam-academy:physik-fos-11` |
 | Biologie 11 Fachoberschule (LehrplanPLUS Bayern, Ausbildungsrichtung ABU) | [`biologie-fos-11/`](biologie-fos-11/) | Built by Pages on merge | `zam-academy:biologie-fos-11` |
 | Mathematik 11 Fachoberschule (LehrplanPLUS Bayern, Technik und ABU, G, S, W, GH, IW) | [`mathematik-fos-11/`](mathematik-fos-11/) | Built by Pages on merge | `zam-academy:mathematik-fos-11` |
@@ -284,6 +285,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
+# Physik 12 Gymnasium: cd physik-gymnasium-12 (dev server on :5369)
 # Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
@@ -703,3 +705,5 @@ Zelle hat 35 Atome und 70 Karten; es gibt keine alten `de-by`-FOS-Zellen in ZAM,
 also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
 und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
 [Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
+
+The [Physik 12 Gymnasium package](physik-gymnasium-12/) covers both Anforderungsniveaus of the Bavarian LehrplanPLUS Gymnasium curriculum (excluding Biophysik) across 42 lessons in four Lernbereiche: `21` shared core lessons for `gA` (`LB 1`–`LB 3`) plus `21` `eA`-only extensions and experimental methods (`LB 4`), covering static electric/magnetic fields, Coulomb regression, RC/RL/LC differential equations, particle trajectories and relativity, Hall effect, induction, damped/forced oscillations, AC phasors and filters, dipole/Maxwell radiation, polarization, double-slit/grating/single-slit/Bragg diffraction, X-ray bremsstrahlung, the EM spectrum, everyday EMF evaluation, and measurement uncertainty. It provides `42` live SVG models, `38` two-level calculation generators, `42` workshops, an experiment notebook (`4` `gA` / `10` `eA` tasks, `physik_gym12_academy_progress_v1`), and `126` linked ZAM cards (`63` trackless + `63` `track: "eA"`). Its [coverage matrix](physik-gymnasium-12/coverage.json) verifies all `64` verbatim LehrplanPLUS rows (`20` `gA` + `44` `eA`, `0` not found); [`replaces-de-by.json`](physik-gymnasium-12/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records all `20` items across the `5` adjacent legacy `de-by` cells (`5` A, `0` B, `15` C) without activating `replaces` or `retired_items` in `cell.json`. Teacher review and teacher videos remain open (`version: "0.0"`). See [curriculum coverage and legacy inventory](docs/physik-gymnasium-12-coverage.md).

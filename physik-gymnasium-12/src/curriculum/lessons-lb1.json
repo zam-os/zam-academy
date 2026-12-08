@@ -1,0 +1,797 @@
+[
+  {
+    "id": "ef-feldbegriff",
+    "lb": 1,
+    "title": "Elektrisches Feld und elektrische Feldstärke",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie beschreiben Felder Kräfte über den leeren Raum hinweg, und wo endet ein einfaches Feldmodell?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Zwischen geladenen Körpern wirken Kräfte ohne mechanische Berührung. Um diese Fernwirkung lokal zu beschreiben, ordnest du jedem Punkt des Raums einen Zustand zu: das elektrische Feld. Eine positive Probeladung q erfährt an diesem Ort eine elektrische Kraft F_el. Da die Kraft proportional zu q ist, definierst du die elektrische Feldstärke als Quotient E = F_el / q mit der Einheit N/C = V/m. So charakterisiert E den Raum unabhängig von der gewählten Probeladung, sofern q selbst das bestehende Feld nicht merklich stört.",
+      "Feldlinien machen Richtung und Stärke des elektrischen Feldes sichtbar: Ihre Tangente zeigt in Richtung der Kraft auf eine positive Probeladung, sie beginnen an positiven und enden an negativen Ladungen und schneiden sich nie. Je dichter die Feldlinien verlaufen, desto größer ist der Betrag der Feldstärke. Zwischen zwei großen parallelen Platten entsteht im Innern ein homogenes Feld mit überall gleicher Feldstärke; um eine Punktladung verläuft es radial nach außen oder innen, und bei zwei ungleichnamigen Ladungen bildet sich ein Dipolfeld.",
+      "Beispiel: Auf eine kleine Probeladung q = 2 µC = 2 · 10⁻⁶ C wirkt im Innern eines Plattenkondensators die Kraft F_el = 0,1 N. Die Feldstärke beträgt dann E = 0,1 N / (2 · 10⁻⁶ C) = 50.000 V/m = 50 kV/m. In der Technik modelliert man einen Kondensator oft als rein homogenes Feld – nahe am Plattenrand wölben sich die Feldlinien jedoch nach außen (Randfeld). Wer die Gültigkeitsgrenzen des Modells kennt, erkennt rechtzeitig, ab wann Randeffekte bei einer Alltagsanwendung wie einem kapazitiven Berührungssensor wichtig werden."
+    ],
+    "takeaway": "Die elektrische Feldstärke E = F_el / q beschreibt die Kraft pro Probeladung unabhängig von q; parallele äquidistante Feldlinien kennzeichnen ein homogenes Feld.",
+    "formulas": ["E = F_el / q", "F_el = q · E", "[E] = 1 N/C = 1 V/m"],
+    "sourceIds": ["lp", "os-efield", "os-flines"],
+    "quiz": {
+      "question": "Was verändert sich an der elektrischen Feldstärke E an einem festen Punkt im Kondensator, wenn du die kleine Probeladung q verdoppelst?",
+      "answer": "Die Feldstärke E bleibt gleich; die elektrische Kraft F_el auf die Probeladung verdoppelt sich.",
+      "wrong": [
+        "Die Feldstärke E verdoppelt sich ebenfalls, weil F_el = q · E gilt.",
+        "Die Feldstärke E halbiert sich, weil E = F_el / q umgekehrt proportional zu q ist."
+      ],
+      "explanation": "Das Feld wird von den Ladungen auf den Kondensatorplatten erzeugt, nicht von der Probeladung. Verdoppelt sich q, verdoppelt sich F_el im selben Maß, sodass der Quotient E = F_el / q konstant bleibt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Feldlinienbilder und Eigenschaften zuordnen",
+      "instruction": "Ordne jede Aussage dem passenden Feldmodell zu.",
+      "categories": [
+        "Homogenes Feld (Plattenkondensator)",
+        "Radialfeld (Punktladung)",
+        "Dipolfeld (zwei ungleichnamige Ladungen)"
+      ],
+      "entries": [
+        { "text": "Feldlinien verlaufen im Innenraum parallel und in gleichen Abständen.", "target": 0, "feedback": "Parallele und gleich dichte Feldlinien bedeuten überall gleiche Richtung und gleichen Betrag von E." },
+        { "text": "Die Feldliniendichte nimmt mit wachsendem Abstand r schnell ab.", "target": 1, "feedback": "Beim Radialfeld verteilt sich derselbe Fluss auf immer größere Kugeloberflächen (E ∝ 1/r²)." },
+        { "text": "Gekrümmte Feldlinien verlaufen von der positiven zur negativen Ladung.", "target": 2, "feedback": "Zwischen zwei entgegengesetzten Ladungen schließen sich die Feldlinien bogenförmig." },
+        { "text": "Zur Randzone hin müssen Ausbuchtungen der Feldlinien beachtet werden.", "target": 0, "feedback": "Das ideale Plattenmodell vernachlässigt das Streufeld am Plattenrand." }
+      ],
+      "conclusion": "Jedes Feldmodell beschreibt einen typischen Ausschnitt der Wirklichkeit und besitzt klare Gültigkeitsgrenzen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwischen zwei Metallplatten herrscht eine Feldstärke von E = 40 kV/m. Berechne die Kraft auf eine Probeladung von q = 3 µC und begründe, warum der Pfeil bei einer negativen Ladung umgedreht wird.",
+        "hints": ["F_el = q · E mit µC = 10⁻⁶ C und kV/m = 10³ V/m einsetzen", "Die Feldrichtung ist für positive Probeladungen definiert"],
+        "model": "Es gilt F_el = q · E = 3 · 10⁻⁶ C · 40 · 10³ V/m = 0,12 N = 120 mN. Weil die Feldrichtung vereinbarungsgemäß die Kraftrichtung auf eine positive Probeladung angibt, erfährt eine negative Ladung nach F_el = q · E eine Kraft exakt entgegengesetzt zur Feldrichtung.",
+        "criteria": ["Einheiten korrekt in C und V/m umgerechnet", "Kraftbetrag 0,12 N bzw. 120 mN richtig bestimmt", "Richtungsumkehr für negative Ladung begründet"]
+      },
+      "2": {
+        "prompt": "Bei einem kapazitiven Touchscreen ändert ein Finger das elektrische Streufeld am Rand der Elektroden. Erkläre anhand von Aussagekraft und Grenzen des Modells „homogenes Feld“, warum das reine Plattenmodell für den Touchscreen nicht ausreicht.",
+        "hints": ["Wo verlaufen die Feldlinien beim kapazitiven Sensor – zwischen den Platten oder darüber?", "Wann darf man Randeffekte vernachlässigen und wann nicht?"],
+        "model": "Das Modell des homogenen Feldes sagt die Feldstärke zwischen großen, eng beieinanderliegenden Platten zuverlässig voraus. Ein Touchscreen misst jedoch die Veränderung des gewölbten Streufelds oberhalb der Glasoberfläche, wenn ein leitfähiger Finger das Feld verzerrt. Genau dort gilt die Vereinfachung „homogen und vollständig im Spalt eingeschlossen“ nicht mehr; das Modell muss um das Rand- und Dipolfeld erweitert werden.",
+        "criteria": ["Stärke des homogenen Modells im Innenraum benannt", "Bedeutung des Rand-/Streufelds beim Touchscreen erklärt", "Modellgrenze fachlich sauber auf die Alltagssituation bezogen"]
+      }
+    },
+    "model": "efield",
+    "calculation": "efield"
+  },
+  {
+    "id": "ef-superposition",
+    "lb": 1,
+    "title": "Überlagerung von Feldern: Superpositionsprinzip",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie wirken mehrere Ladungen oder Magnete am selben Ort zusammen?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Oft befindet sich eine Ladung nicht im Feld einer einzigen Quelle, sondern im Einflussbereich mehrerer Ladungen oder Magnetpole zugleich. Experimente zeigen, dass sich einzelne elektrische oder magnetische Felder im Raum gegenseitig ungestört durchdringen. Die resultierende Wirkung auf eine Probeladung an einem bestimmten Ort erhältst du, indem du die einzelnen Teilfelder am selben Ort zu einem Gesamtfeld zusammenfügst.",
+      "Da Feldstärken wie E und magnetische Flussdichten B gerichtete Größen (Vektoren) sind, darfst du ihre Beträge nicht einfach addieren. Stattdessen zeichnest du am interessierenden Punkt die Pfeile beider Teilfelder und addierst sie grafisch mithilfe eines Kräfte- oder Vektorparallelogramms (Pfeilkette). Zeigen beide Teilfelder in dieselbe Richtung, addieren sich die Beträge; zeigen sie gegeneinander, subtrahierst du sie. Stehen sie senkrecht aufeinander, ergibt der Satz des Pythagoras den Gesamtbetrag.",
+      "Im Alltag begegnet dir das Superpositionsprinzip ständig: Das Erdmagnetfeld wird im Raum von den Magnetfeldern elektrischer Leitungen oder von Lautsprechermagneten überlagert, sodass eine Kompassnadel auf die Vektorsumme aus Erd- und Störfeld zeigt. Im Labor nutzt du dieses Prinzip beim Helmholtz-Spulenpaar oder im gekreuzten Feld eines Wien-Filters, um Teilfelder gezielt zu verstärken oder auszugleichen."
+    ],
+    "takeaway": "Elektrische und magnetische Felder überlagern sich vektoriell am selben Ort (Superpositionsprinzip): E_res = E₁ + E₂ und B_res = B₁ + B₂ als Pfeiladdition.",
+    "formulas": ["E_res = E₁ + E₂ (vektoriell)", "B_res = B₁ + B₂ (vektoriell)", "E₁ ⊥ E₂ ⇒ E_res = √(E₁² + E₂²)"],
+    "sourceIds": ["lp", "os-flines"],
+    "quiz": {
+      "question": "Am selben Ort wirken zwei gleich große elektrische Teilfelder mit je E = 30 kV/m. Wie groß ist das Gesamtfeld, wenn die beiden Pfeile einen Winkel von 180° einschließen?",
+      "answer": "0 kV/m, weil die beiden gleich großen, entgegengesetzten Vektoren sich aufheben.",
+      "wrong": [
+        "60 kV/m, weil sich Beträge von Feldern immer addieren.",
+        "42,4 kV/m wie bei einem rechten Winkel."
+      ],
+      "explanation": "Bei 180° zeigen die beiden Pfeile exakt in entgegengesetzte Richtungen. Ihre Vektorsumme ergibt 30 kV/m − 30 kV/m = 0 kV/m."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Vektoraddition von Teilfeldern einordnen",
+      "instruction": "Ordne jede Situation dem passenden Ergebnis für den Betrag des Gesamtfeldes aus E₁ und E₂ zu.",
+      "categories": [
+        "Betrag = E₁ + E₂",
+        "Betrag = |E₁ − E₂|",
+        "Betrag liegt zwischen |E₁ − E₂| und E₁ + E₂"
+      ],
+      "entries": [
+        { "text": "Beide Teilfelder zeigen am Messpunkt nach rechts (Winkel 0°).", "target": 0, "feedback": "Gleichgerichtete Pfeile bilden die längstmögliche Pfeilkette." },
+        { "text": "Feld 1 zeigt nach rechts, Feld 2 nach links (Winkel 180°).", "target": 1, "feedback": "Entgegengesetzte Pfeile schwächen einander maximal ab." },
+        { "text": "Feld 1 zeigt nach rechts, Feld 2 senkrecht nach oben (Winkel 90°).", "target": 2, "feedback": "Die Diagonale im Rechteck ist nach Pythagoras kürzer als E₁ + E₂." },
+        { "text": "Feld 1 und Feld 2 schließen einen Winkel von 60° ein.", "target": 2, "feedback": "Im schrägen Parallelogramm addieren sich die Vektoren geometrisch." }
+      ],
+      "conclusion": "Nur bei exakt gleicher Richtung addierst du die Beträge direkt; in allen anderen Fällen entscheidet die Pfeilrichtung."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei gleich starke Ladungen sitzen links und rechts im gleichen Abstand zu einem Punkt M genau in der Mitte dazwischen. Beschreibe mithilfe einer Pfeilbetrachtung, wie sich die Gesamtfeldstärke in M verhält, wenn beide Ladungen positiv sind versus wenn eine positiv und die andere negativ ist.",
+        "hints": ["Überlege jeweils, in welche Richtung E₁ und E₂ auf eine positive Probeladung in M zeigen", "Vergleiche 180° (entgegengesetzt) mit 0° (gleichgerichtet)"],
+        "model": "Sind beide Ladungen positiv, zeigt das Feld der linken Ladung in M nach rechts und das der rechten Ladung nach links. Beide Pfeile sind gleich lang und entgegengesetzt, sodass E_res = 0 ist. Ist links eine positive und rechts eine negative Ladung (Dipol), zeigen beide Teilfelder in M nach rechts und verstärken sich zum doppelten Betrag.",
+        "criteria": ["Pfeilrichtungen beider Teilfelder für beide Fälle angegeben", "Auslöschung bei zwei gleichen Ladungen erklärt", "Verstärkung beim Dipol richtig begründet"]
+      },
+      "2": {
+        "prompt": "Ein Kompass richtet sich in einem Raum ohne Störung nach Norden (B_Erde = 20 µT waagrecht). Neben ihm fließt in einem Kabel ein Gleichstrom, der am Ort des Kompasses ein Ost-West-Magnetfeld von ebenfalls 20 µT erzeugt. Erkläre anhand des Superpositionsprinzips, in welche Richtung die Kompassnadel zeigt.",
+        "hints": ["Welchen Winkel schließen Nordrichtung und Ost- bzw. Westrichtung ein?", "Wie richtet sich die Nadel im überlagerten Rechteck?"],
+        "model": "Die beiden waagrechten Flussdichten stehen senkrecht aufeinander (90°). Nach dem Superpositionsprinzip überlagern sie sich zu einem Vektor entlang der Diagonale eines Quadrats mit gleichen Katheten von je 20 µT. Die Kompassnadel dreht sich deshalb um 45° von Norden in Richtung Osten (bzw. Westen, je nach Stromrichtung), und die Gesamtflussdichte beträgt √2 · 20 µT ≈ 28,3 µT.",
+        "criteria": ["Orthogonalität von Erd- und Störfeld erkannt", "45°-Ablenkung aus den gleichen Beträgen abgeleitet", "Superposition als Vektoraddition benannt"]
+      }
+    },
+    "model": "superpos"
+  },
+  {
+    "id": "ef-coulomb",
+    "lb": 1,
+    "title": "Coulomb-Gesetz und radialsymmetrisches Feld (eA)",
+    "period": "Ph12 · Lernbereich 1 · eA",
+    "intro": "Mit welcher Gesetzmäßigkeit hängen Kraft und Feldstärke einer Punktladung vom Abstand ab?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Charles Augustin de Coulomb untersuchte mit einer empfindlichen Drehwaage die elektrische Kraft zwischen zwei kleinen geladenen Kugeln, die als Punktladungen modelliert werden können. Misst du die Kraft F_C für verschiedene Abstände r bei festen Ladungen q₁ und q₂, ergibt eine Regression der Messwerte den Zusammenhang F_C ∝ 1/r². Verdoppelst du den Abstand, sinkt die Kraft auf ein Viertel; verdreifachst du ihn, bleibt ein Neuntel.",
+      "Die quantitative Größengleichung lautet im Vakuum (und näherungsweise in Luft) F_C = (1 / (4π·ε₀)) · (|q₁ · q₂|) / r² mit der elektrischen Feldkonstanten ε₀ ≈ 8,854 · 10⁻¹² A·s/(V·m) und dem Vorfaktor k_e = 1 / (4π·ε₀) ≈ 8,988 · 10⁹ N·m²/C². Aus der Definition E = F_C / q₂ folgt direkt die Feldstärke für das radialsymmetrische Feld einer Punktladung q₁: E(r) = (1 / (4π·ε₀)) · |q₁| / r². Überlagern sich zwei parallele oder orthogonale Radialfelder am selben Ort, berechnest du zuerst die Einzelbeträge E₁ und E₂ und addierst sie algebraisch oder nach Pythagoras.",
+      "Beispiel: Zwei Punktladungen q₁ = 2 µC und q₂ = 3 µC stehen im Abstand r = 30 cm = 0,3 m. Dann gilt F_C = 8,988 · 10⁹ N·m²/C² · (2 · 10⁻⁶ C · 3 · 10⁻⁶ C) / (0,3 m)² = 8,988 · 10⁹ · 6 · 10⁻¹² / 0,09 ≈ 0,599 N. Am Ort von q₂ erzeugt q₁ die Feldstärke E₁ = F_C / q₂ = 0,599 N / (3 · 10⁻⁶ C) ≈ 199,7 kV/m. Würde dort senkrecht dazu ein zweites Feld E₂ = 150 kV/m wirken, ergäbe sich rechnerisch E_res = √(199,7² + 150²) kV/m ≈ 249,8 kV/m."
+    ],
+    "takeaway": "Die Coulomb-Kraft F_C = (1 / (4π·ε₀)) · (|q₁·q₂|) / r² und die Radialfeldstärke E(r) = (1 / (4π·ε₀)) · |q| / r² fallen mit dem Quadrat des Abstands.",
+    "formulas": ["F_C = (1 / (4π·ε₀)) · |q₁·q₂| / r²", "E(r) = (1 / (4π·ε₀)) · |q| / r²", "ε₀ ≈ 8,854 · 10⁻¹² A·s/(V·m)"],
+    "sourceIds": ["lp-ea", "os-coulomb"],
+    "quiz": {
+      "question": "Eine Messreihe liefert F(r) zwischen zwei geladenen Kugeln. Welche Auftragung ergibt bei Gültigkeit des Coulomb-Gesetzes eine Ursprungsgerade?",
+      "answer": "F aufgetragen über 1 / r².",
+      "wrong": [
+        "F aufgetragen über r.",
+        "F aufgetragen über 1 / r."
+      ],
+      "explanation": "Wegen F = k_e · q₁ · q₂ · (1 / r²) ist F direkt proportional zu x = 1 / r². Im F-(1/r²)-Diagramm liegen die Messwerte auf einer Ursprungsgeraden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Abstandsgesetz und Überlagerung sicher anwenden",
+      "instruction": "Ordne jede Berechnung bzw. Aussage der richtigen mathematischen Beziehung zu.",
+      "categories": [
+        "Coulomb-Kraft (1/r²-Gesetz)",
+        "Parallele Superposition",
+        "Orthogonale Superposition"
+      ],
+      "entries": [
+        { "text": "Bei halbem Abstand wächst die Kraft auf das Vierfache.", "target": 0, "feedback": "1 / (0,5)² = 4." },
+        { "text": "Am Punkt zwischen +q und −q zeigen beide Teilfelder nach rechts: E_res = E₁ + E₂.", "target": 1, "feedback": "Gleichgerichtete Vektoren werden direkt addiert." },
+        { "text": "Ein Radialfeld nach rechts und ein Plattenfeld nach unten ergeben E_res = √(E₁² + E₂²).", "target": 2, "feedback": "Orthogonale Vektoren addierst du mit dem Satz des Pythagoras." },
+        { "text": "Die Ausgleichskurve durch (r | F) folgt einer Potenzfunktion mit Exponent −2.", "target": 0, "feedback": "F(r) ∝ r⁻² bestätigt das Abstandsgesetz durch Regression." }
+      ],
+      "conclusion": "Mit dem 1/r²-Gesetz und der rechnerischen Superposition bestimmst du Kräfte und Felder beliebiger Punktladungskombinationen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Zwei kleine Kugeln tragen q₁ = 4 µC und q₂ = 2 µC im Abstand r = 20 cm. Berechne die Coulomb-Kraft und die elektrische Feldstärke E₁ von q₁ am Ort der zweiten Kugel.",
+        "hints": ["r = 0,2 m in die Formel einsetzen", "E₁ = F_C / q₂ oder direkt mit r² berechnen"],
+        "model": "F_C = 8,988 · 10⁹ N·m²/C² · (4 · 10⁻⁶ C · 2 · 10⁻⁶ C) / (0,2 m)² = 8,988 · 10⁹ · 8 · 10⁻¹² / 0,04 ≈ 1,798 N. Die Feldstärke von q₁ dort beträgt E₁ = 1,798 N / (2 · 10⁻⁶ C) ≈ 899 kV/m.",
+        "criteria": ["Abstand 0,2 m und Ladungen in C korrekt eingesetzt", "Coulomb-Kraft ≈ 1,80 N richtig berechnet", "Feldstärke E₁ ≈ 899 kV/m nachvollziehbar bestimmt"]
+      },
+      "2": {
+        "prompt": "Am Ort P wirkt eine Punktladung q₁ = 2 µC aus 30 cm Abstand entlang der x-Achse, während ein Plattenkondensator entlang der y-Achse E_y = 150 kV/m erzeugt. Berechne die resultierende Feldstärke in P und den Winkel zur x-Achse.",
+        "hints": ["Erst E_x von q₁ bei r = 0,3 m berechnen", "Dann E_res = √(E_x² + E_y²) und tan α = E_y / E_x anwenden"],
+        "model": "Die Punktladung erzeugt E_x = 8,988 · 10⁹ · 2 · 10⁻⁶ / 0,3² ≈ 199,7 kV/m. Zusammen mit dem senkrechten Feld E_y = 150 kV/m folgt E_res = √(199,7² + 150²) kV/m ≈ 249,8 kV/m. Der Winkel gegen die x-Achse beträgt α = arctan(150 / 199,7) ≈ 36,9°.",
+        "criteria": ["Radialfeld E_x richtig bestimmt", "Betrag per Pythagoras korrekt berechnet", "Richtungswinkel über arctan bestimmt"]
+      }
+    },
+    "model": "coulomb",
+    "calculation": "coulomb"
+  },
+  {
+    "id": "ef-kondensator",
+    "lb": 1,
+    "title": "Plattenkondensator, Kapazität und Feldenergie",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie viel Ladung und Energie speichert ein Kondensator – und warum macht es einen Unterschied, ob die Quelle angeschlossen bleibt?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Ein Kondensator speichert elektrische Ladung und Energie im elektrischen Feld zwischen zwei gegenüberliegenden Leitern. Bei einem Plattenkondensator wächst die gespeicherte Ladung Q proportional zur angelegten Spannung U. Den konstanten Quotienten definierst du als Kapazität C = Q / U mit der Einheit 1 Farad (1 F = 1 C/V). Aus Messreihen mit veränderter Plattenfläche A und verändertem Plattenabstand d folgt für Luft bzw. Vakuum C = ε₀ · A / d.",
+      "Lädt man einen Kondensator von 0 auf die Spannung U auf, steigt U während des Ladevorgangs linear mit der bereits geflossenen Ladung Q. Im Q-U-Diagramm (bzw. U-Q-Diagramm) bildet die geleistete elektrische Arbeit deshalb ein Dreieck mit dem Flächeninhalt W_el = 0,5 · Q · U. Ersetzt man Q oder U mithilfe von Q = C · U, erhältst du zwei weitere sehr nützliche Formen: W_el = 0,5 · C · U² = Q² / (2 · C). Damit hängen Ladung und Energie stark davon ab, ob beim Verändern von d die Spannungsquelle verbunden bleibt (U konstant) oder getrennt wurde (Q konstant).",
+      "Beispiel: Ein Kondensator mit Fläche A = 200 cm² = 0,02 m² und Abstand d = 2 mm = 0,002 m hat in Luft die Kapazität C = 8,854 · 10⁻¹² · 0,02 / 0,002 ≈ 88,54 pF. Lädt man ihn mit U = 200 V auf, speichert er Q = C · U ≈ 17,71 nC und W_el = 0,5 · C · U² ≈ 1,77 µJ. Trennt man ihn danach von der Quelle (Q bleibt konstant) und verdoppelt d auf 4 mm, halbiert sich C auf 44,27 pF. Wegen W_el = Q² / (2·C) verdoppelt sich die Energie auf 3,54 µJ, weil du gegen die Anziehung der Platten mechanische Trennarbeit verrichten musst."
+    ],
+    "takeaway": "C = Q / U = ε₀ · A / d und W_el = 0,5 · C · U² = Q² / (2·C): Bei getrennten Platten verdoppelt das Verdoppeln des Abstands die Feldenergie.",
+    "formulas": ["C = Q / U = ε₀ · A / d", "W_el = 0,5 · Q · U = 0,5 · C · U² = Q² / (2 · C)"],
+    "sourceIds": ["lp", "os-cap", "os-cap-energy"],
+    "quiz": {
+      "question": "Ein aufgeladener Plattenkondensator wird von der Spannungsquelle getrennt, sodass Q konstant bleibt. Danach verdoppelt man den Plattenabstand d. Wie verändert sich die gespeicherte elektrische Feldenergie?",
+      "answer": "Sie verdoppelt sich, weil C sich halbiert und beim Auseinanderziehen gegen die Anziehung Arbeit verrichtet wird.",
+      "wrong": [
+        "Sie halbiert sich, weil C kleiner wird und W_el = 0,5 · C · U² gilt.",
+        "Sie bleibt gleich, weil wegen des Energieerhaltungssatzes keine Ladung abfließt."
+      ],
+      "explanation": "Bei konstantem Q verdoppelt sich mit halbiertem C auch die Spannung U = Q / C. In W_el = Q² / (2·C) halbiert sich der Nenner, also verdoppelt sich W_el durch die zugeführte mechanische Trennarbeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hypothesen zum Plattenabstand prüfen",
+      "instruction": "Ordne jede Veränderung beim Verdoppeln des Plattenabstands d dem Fall „an der Quelle (U konstant)“ oder „getrennt (Q konstant)“ zu.",
+      "categories": [
+        "Quelle bleibt verbunden (U konstant)",
+        "Quelle ist getrennt (Q konstant)",
+        "Gilt in beiden Fällen"
+      ],
+      "entries": [
+        { "text": "Die Kapazität C halbiert sich.", "target": 2, "feedback": "C hängt nur von Geometrie und Material ab (C = ε₀ · A / d)." },
+        { "text": "Die gespeicherte Ladung Q halbiert sich.", "target": 0, "feedback": "Bei festem U fließt wegen Q = C · U die halbe Ladung zur Quelle zurück." },
+        { "text": "Die Spannung U zwischen den Platten verdoppelt sich.", "target": 1, "feedback": "Bei festem Q verdoppelt sich U = Q / C." },
+        { "text": "Die Feldenergie W_el halbiert sich.", "target": 0, "feedback": "Mit W_el = 0,5 · C · U² sinkt die Energie bei festem U auf die Hälfte." }
+      ],
+      "conclusion": "Prüfe vor jeder Hypothese zuerst, welche Größe (U oder Q) im Experiment konstant gehalten wird."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Formuliere eine überprüfbare Hypothese, wie die Ladung Q eines Kondensators bei fester Spannung U von der Plattenfläche A abhängt, und schlage ein Experiment zur Prüfung vor.",
+        "hints": ["Überlege, wie C von A abhängt und wie man Q messen kann", "Welche Größe muss beim Variieren von A konstant bleiben?"],
+        "model": "Hypothese: Bei fester Ladespannung U ist die gespeicherte Ladung Q direkt proportional zur Plattenfläche A, weil größere Flächen mehr Platz für gleichartige Ladungsträger bieten. Zur Prüfung lädt man Kondensatoren mit unterschiedlichem A bei konstantem Plattenabstand d stets an derselben Spannung U auf und misst beim Entladen über ein ballistisches Messgerät oder durch Integration des Strom-Zeit-Verlaufs jeweils die Ladung Q.",
+        "criteria": ["Klare Hypothese (Q ∝ A) formuliert", "Konstant gehaltene Größen (U, d) benannt", "Geeignetes Messprinzip für Q vorgeschlagen"]
+      },
+      "2": {
+        "prompt": "Ein Superkondensator (C = 2 F) speichert bei U = 2,5 V Energie für die kurzzeitige Bremsrückgewinnung. Berechne die gespeicherte Energie und vergleiche die Aussagekraft eines Experiments am Luft-Plattenkondensator gegenüber dem realen Superkondensator.",
+        "hints": ["W_el = 0,5 · C · U² berechnen", "Warum können Plattenkondensatoren in Luft keine Kapazität von mehreren Farad erreichen?"],
+        "model": "Die Energie beträgt W_el = 0,5 · 2 F · (2,5 V)² = 6,25 J. Ein Schulversuch am Plattenkondensator in Luft bestätigt zwar das Prinzip W_el = 0,5·C·U², liefert aber nur Kapazitäten im Picofarad-Bereich. Ein realer Superkondensator erreicht Kapazitäten von mehreren Farad nur durch extrem poröse Elektroden mit riesiger wirksamer Oberfläche und dünnen Doppelschichten im Nanometerbereich.",
+        "criteria": ["Energie 6,25 J korrekt berechnet", "Größenordnungsunterschied pF vs. F erkannt", "Technischen Aufbau des Superkondensators erläutert"]
+      }
+    },
+    "model": "capacitor",
+    "calculation": "capacitor"
+  },
+  {
+    "id": "ef-materie",
+    "lb": 1,
+    "title": "Materie im elektrischen Feld und Dielektrikum (eA)",
+    "period": "Ph12 · Lernbereich 1 · eA",
+    "intro": "Warum verschieben sich Ladungen in Leitern und Isolatoren, und wie steigert ein Dielektrikum die Kapazität?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Bringst du einen elektrischen Leiter in ein elektrisches Feld, verschieben sich seine frei beweglichen Elektronen so lange, bis die Oberfläche an einer Seite negativ und an der anderen positiv geladen ist: Das nennt man Influenz. Im Innern des Leiters bildet sich dadurch ein genau entgegengesetztes Feld aus, sodass sich dort Gesamtfeld und Kraft auf freie Ladungen aufheben (Faraday-Käfig). Bei einem Isolator (Dielektrikum) können die Elektronen ihre Atome nicht verlassen; stattdessen werden Moleküle leicht verformt oder vorhandene permanente Dipole drehen sich in Feldrichtung. Diesen Vorgang nennst du Polarisation.",
+      "Schiebst du ein Dielektrikum vollständig zwischen die Platten eines Kondensators, treten an den Grenzflächen des Isolators Polarisationsladungen auf, die das elektrische Feld im Spalt abschwächen. Bei unveränderter Ladung Q sinkt daher die Spannung U = E · d auf U / ε_r, und die Kapazität steigt gemäß C = ε₀ · ε_r · A / d um die materialspezifische Dielektrizitätszahl ε_r > 1 (relative Permittivität). Bleibt der Kondensator stattdessen an einer Spannungsquelle (U konstant), strömt zusätzliche Ladung aus der Quelle nach, sodass Q und die gespeicherte Energie W_el um den Faktor ε_r wachsen.",
+      "Beispiel: Ein Plattenkondensator hat mit Luft (ε_r ≈ 1) die Kapazität C₀ = 100 pF und wird bei getrennter Quelle mit U₀ = 300 V geladen (Q = 30 nC). Schiebst du nun eine Glasplatte mit ε_r = 5 hinein, erhöht sich die Kapazität auf C = 5 · 100 pF = 500 pF. Da die Ladung Q = 30 nC nicht abfließen kann, sinkt die Spannung auf U = Q / C = 30 nC / 500 pF = 60 V – genau auf ein Fünftel. Im Alltag nutzt man dünne Kunststoff- oder Keramik-Dielektrika in Folien- und Vielschichtkondensatoren, um auf kleinstem Bauraum hohe Kapazitäten und hohe Durchschlagfestigkeit zu erreichen."
+    ],
+    "takeaway": "Influenz (Leiter) und Polarisation (Isolator) schwächen das äußere Feld im Innern; ein Dielektrikum erhöht die Kondensatorkapazität um die relative Permittivität ε_r.",
+    "formulas": ["C = ε₀ · ε_r · A / d", "ε_r = C / C₀", "Q konstant ⇒ U = U₀ / ε_r, E = E₀ / ε_r"],
+    "sourceIds": ["lp-ea", "os-cap"],
+    "quiz": {
+      "question": "Was unterscheidet Polarisation im Dielektrikum von Influenz im Metall?",
+      "answer": "Bei der Polarisation verschieben bzw. drehen sich gebundene Ladungen nur innerhalb der Moleküle; bei der Influenz wandern freie Elektronen makroskopisch bis an die Oberfläche.",
+      "wrong": [
+        "Bei der Polarisation entstehen im Innern dauerhaft neue freie Elektronen.",
+        "Influenz tritt nur bei Isolatoren auf, Polarisation nur bei Metallen."
+      ],
+      "explanation": "Im Isolator gibt es keine frei beweglichen Leitungselektronen; es richten sich nur molekulare Dipole aus oder verschieben sich leicht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Influenz und Polarisation unterscheiden",
+      "instruction": "Ordne jedes Phänomen dem richtigen Mechanismus zu.",
+      "categories": [
+        "Influenz (Leiter)",
+        "Polarisation (Dielektrikum)",
+        "Wirkung auf den Kondensator"
+      ],
+      "entries": [
+        { "text": "Freie Elektronen fließen zur positiven Seite, bis das Innere feldfrei ist.", "target": 0, "feedback": "Makroskopische Ladungstrennung in Leitern." },
+        { "text": "Permanente Wasserdipole richten sich im E-Feld aus.", "target": 1, "feedback": "Ausrichtung molekularer Dipole im Isolator." },
+        { "text": "Die Kapazität steigt um den Faktor ε_r.", "target": 2, "feedback": "Polarisationsladungen reduzieren das Feld je gespeicherter Plattenladung." },
+        { "text": "Ein geschlossenes Metallgehäuse schirmt empfindliche Elektronik gegen äußere statische E-Felder ab.", "target": 0, "feedback": "Grundprinzip des Faraday-Käfigs durch Influenz." }
+      ],
+      "conclusion": "Beide Effekte schwächen das Feld im Innern ab, beruhen aber auf der Beweglichkeit bzw. Gebundenheit der Ladungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein luftgefüllter Kondensator (C₀ = 80 pF) wird mit Polyethylen (ε_r = 2,3) gefüllt und bleibt an einer Spannungsquelle U = 250 V. Berechne die neue Kapazität und die zusätzlich nachgeflossene Ladung.",
+        "hints": ["C = ε_r · C₀", "ΔQ = (C − C₀) · U"],
+        "model": "Die neue Kapazität ist C = 2,3 · 80 pF = 184 pF. Vorher war Q₀ = 80 pF · 250 V = 20 nC gespeichert, danach sind es Q = 184 pF · 250 V = 46 nC. Es fließen also ΔQ = 26 nC Ladung aus der Spannungsquelle auf die Platten nach.",
+        "criteria": ["Kapazität C = 184 pF korrekt berechnet", "Anfangs- und Endladung richtig bestimmt", "Nachgeflossene Ladung ΔQ = 26 nC angegeben"]
+      },
+      "2": {
+        "prompt": "Erkläre im Vergleich mit einem Luftkondensator, warum man zwischen die Platten von Hochspannungskondensatoren spezielle Keramik- oder Kunststofffolien einbringt, und erkläre dabei die Rolle von Polarisation und Durchschlagfestigkeit.",
+        "hints": ["Was bewirkt ε_r > 1 für C und U?", "Welchen zusätzlichen Vorteil hat ein fester Isolator gegenüber Luft bei hohen Feldstärken?"],
+        "model": "Durch Polarisation der Moleküle im Dielektrikum baut sich ein Gegenfeld auf, sodass der Kondensator bei gleicher Spannung das ε_r-fache an Ladung speichern kann (C = ε_r · C₀). Außerdem liegt die Durchschlagfestigkeit geeigneter Folien und Keramiken deutlich höher als die von Luft, sodass man wesentlich kleinere Plattenabstände d wählen kann, ohne dass Funken überschlagen. Beides zusammen ermöglicht kompakte Bauteile hoher Kapazität.",
+        "criteria": ["Polarisation und Kapazitätserhöhung durch ε_r erklärt", "Höhere Durchschlagfestigkeit gegenüber Luft erwähnt", "Auswirkung auf kleinen Plattenabstand d und kompakte Bauform verknüpft"]
+      }
+    },
+    "model": "dielectric",
+    "calculation": "dielectric"
+  },
+  {
+    "id": "ef-rc-entladung",
+    "lb": 1,
+    "title": "Auf- und Entladung eines Kondensators (RC-Glied)",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Warum klingt der Entladestrom exponentiell ab, und wie misst du die gespeicherte Ladung direkt aus dem Diagramm?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Schaltest du einen auf U₀ geladenen Kondensator der Kapazität C über einen Ohm’schen Widerstand R kurz, fließt zu Beginn die maximale Stromstärke I₀ = U₀ / R. Je mehr Ladung abfließt, desto kleiner werden jedoch die Kondensatorspannung U_C = Q / C und damit auch die treibende Stromstärke I = U_C / R. Weil die Abnahme der Ladung jederzeit proportional zum noch vorhandenen Vorrat ist, verläuft die Entladung exponentiell: I(t) = I₀ · e^(−t / τ) und U_C(t) = U₀ · e^(−t / τ). Die Zeitkonstante τ = R · C legt fest, nach welcher Zeit Spannung und Stromstärke auf 1/e ≈ 36,8 % gefallen sind.",
+      "Beim Aufladen eines leeren Kondensators über denselben Widerstand gilt derselbe charakteristische Wert τ = R · C: Zu Beginn fließt ebenfalls I₀ = U₀ / R, die Spannung am Kondensator steigt aber nach U_C(t) = U₀ · (1 − e^(−t / τ)) allmählich bis auf U₀ an. Weil I = ΔQ / Δt die momentane Änderungsrate der Ladung ist, entspricht die Fläche unter der I(t)-Kurve der insgesamt geflossenen Ladung Q = ∫I(t) dt. Mit einer Auswertesoftware (oder durch Zählen kleiner Rechteckstreifen) bestimmst du diese Fläche durch grafische Integration direkt aus den Messdaten.",
+      "Beispiel: Ein Kondensator mit C = 20 µF wird auf U₀ = 10 V geladen und über R = 50 kΩ entladen. Die Zeitkonstante beträgt τ = 50 · 10³ Ω · 20 · 10⁻⁶ F = 1,0 s, der Anfangsstrom I₀ = 10 V / 50 kΩ = 0,2 mA. Nach t = 1,0 s fließt noch I(1 s) = 0,2 mA / e ≈ 0,0736 mA. Theoretisch speichert der Kondensator Q₀ = C · U₀ = 0,2 mC. In einem realen Versuch weicht das gemessene Integral unter der Kurve oft leicht ab, etwa durch den Innenwiderstand des Strommessers, unvollständige Messdauer (Restladung nach Abbruch), Leckströme oder Toleranzen der Nennkapazität."
+    ],
+    "takeaway": "Im RC-Glied sinkt der Entladestrom exponentiell mit der Zeitkonstanten τ = R · C; die Fläche unter dem t-I-Diagramm liefert die geflossene Ladung Q.",
+    "formulas": ["τ = R · C", "I(t) = (U₀ / R) · e^(−t / τ)", "Q = ∫ I(t) dt (Fläche im t-I-Diagramm)"],
+    "sourceIds": ["lp", "os-rc"],
+    "quiz": {
+      "question": "Du verdoppelst beim Entladeversuch den Widerstand R und lässt C sowie U₀ gleich. Wie ändert sich das t-I-Diagramm?",
+      "answer": "Die Anfangsstromstärke halbiert sich und die Entladung dauert doppelt so lange (τ verdoppelt sich); die Fläche unter der Kurve bleibt gleich.",
+      "wrong": [
+        "Sowohl Anfangsstrom als auch die Fläche unter der Kurve halbieren sich.",
+        "Die Anfangsstromstärke bleibt gleich, nur die Zeitkonstante halbiert sich."
+      ],
+      "explanation": "Wegen I₀ = U₀ / R sinkt der Startstrom auf die Hälfte, während τ = R · C sich verdoppelt. Da Q = C · U₀ unverändert ist, bleibt auch der Flächeninhalt ∫I(t) dt derselbe."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Schülerexperiment RC-Entladung planen",
+      "instruction": "Bringe die Schritte zur Planung und Auswertung des Schülerexperiments in eine sinnvolle Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        { "text": "R und C so wählen, dass τ = R · C etwa 5 s bis 20 s beträgt (gut ablesbar).", "target": 0, "feedback": "Zu kurze Zeitkonstanten lassen sich per Hand kaum sinnvoll erfassen." },
+        { "text": "Kondensator auf feste Spannung U₀ aufladen und Umschalter zum Widerstand umlegen.", "target": 1, "feedback": "Ein eindeutiger Startzeitpunkt t = 0 sichert reproduzierbare Daten." },
+        { "text": "Stromstärke I(t) in festen Zeitabständen messen und ins Diagramm übertragen.", "target": 2, "feedback": "So entsteht die exponentielle Entladekurve." },
+        { "text": "Fläche unter I(t) per Software integrieren und mit Q₀ = C · U₀ sowie Abweichungen vergleichen.", "target": 3, "feedback": "Der Vergleich deckt Messabweichungen wie Innenwiderstand oder Restladung auf." }
+      ],
+      "conclusion": "Gute Versuchsplanung stimmt τ auf das Messgerät ab und erklärt Abweichungen zwischen Integral und Nennwert."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Plane ein Experiment zur Aufnahme des Zeit-Stromstärke-Diagramms bei der Entladung eines Kondensators (C = 47 µF, U₀ = 12 V). Welchen Widerstand wählst du für τ ≈ 5 s, und welche Größe erwartest du für das Integral unter der I(t)-Kurve?",
+        "hints": ["R = τ / C berechnen", "Fläche unter der Kurve entspricht Q₀ = C · U₀"],
+        "model": "Für τ ≈ 5 s wählt man R = τ / C = 5 s / (47 · 10⁻⁶ F) ≈ 106 kΩ, also z. B. einen 100-kΩ-Widerstand (τ = 4,7 s, I₀ = 12 V / 100 kΩ = 0,12 mA). Beim Ablesen alle 1 s über etwa 25 s (≈ 5·τ) fällt I fast auf null. Die Fläche unter dem t-I-Diagramm muss idealerweise Q₀ = 47 µF · 12 V = 0,564 mC ergeben.",
+        "criteria": ["Passenden Widerstand (~100 kΩ) aus τ = R·C bestimmt", "Messdauer von mehreren τ begründet", "Erwartete Fläche Q₀ = 0,564 mC richtig berechnet"]
+      },
+      "2": {
+        "prompt": "Bei der grafischen Integration eines gemessenen t-I-Diagramms erhältst du Q_mess = 0,51 mC statt des aus den Nennwerten berechneten Wertes Q₀ = 0,56 mC. Nenne und begründe drei physikalische oder messtechnische Ursachen für diese Abweichung.",
+        "hints": ["Wurde bis t → ∞ gemessen?", "Welche Rolle spielen Bauteiltoleranzen und Messgeräte?"],
+        "model": "Erstens endet die Messung nach endlicher Zeit (z. B. nach 3·τ bleiben rund 5 % der Ladung noch auf dem Kondensator, die Fläche fehlt). Zweitens besitzen reale Elektrolyt- oder Folienkondensatoren oft Bauteiltoleranzen von 10 % bis 20 % gegenüber dem Aufdruck. Drittens können ein geringer Leckstrom im Kondensator oder ein Spannungsabfall am Amperemeter die nutzbare Spannung und den Startwert leicht reduzieren.",
+        "criteria": ["Endliche Messdauer (abgeschnittene Restfläche) erkannt", "Bauteiltoleranz der Nennkapazität benannt", "Reale Verluste (Leckstrom / Gerätewiderstand) sinnvoll eingeordnet"]
+      }
+    },
+    "model": "rc",
+    "calculation": "rc"
+  },
+  {
+    "id": "ef-rc-dgl",
+    "lb": 1,
+    "title": "Differentialgleichung des RC-Glieds (eA)",
+    "period": "Ph12 · Lernbereich 1 · eA",
+    "intro": "Wie entsteht aus der Maschenregel eine Differentialgleichung – und warum löst sie die Exponentialfunktion?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Um den zeitlichen Verlauf von Spannung und Stromstärke mathematisch herzuleiten, wendest du im geschlossenen Entladekreis die Maschenregel an: U_C(t) + U_R(t) = 0 (bei entgegengesetzter Zählrichtung gilt U_C = R · I mit I = −dQ/dt). Mit Q(t) = C · U_C(t) wird daraus I(t) = −C · dU_C/dt. Einsetzen liefert die lineare Differentialgleichung erster Ordnung: dU_C/dt = −(1 / (R·C)) · U_C(t). Sie besagt: In jedem Augenblick ist die Änderungsrate der Spannung proportional zu ihrem momentanen Wert.",
+      "Ein Funktionsansatz U_C(t) = U₀ · e^(−k·t) besitzt die Ableitung dU_C/dt = −k · U₀ · e^(−k·t) = −k · U_C(t). Durch Koeffizientenvergleich mit der Differentialgleichung erhältst du k = 1 / (R·C) = 1 / τ. Dieselbe Differentialgleichung kannst du auch numerisch mit der Methode der kleinen Schritte (Euler-Verfahren) näherungsweise lösen: Ausgehend von U₀ berechnest du jeweils U_neu = U_alt − (U_alt / τ) · Δt. Beim Aufladevorgang tritt in der Maschenregel zusätzlich die feste Quellenspannung U₀ auf: R·C · dU_C/dt + U_C = U₀, was auf U_C(t) = U₀ · (1 − e^(−t/τ)) führt.",
+      "Beispiel: Ein Kondensator (U₀ = 10 V, R = 20 kΩ, C = 40 µF) hat die Zeitkonstante τ = 20 · 10³ · 40 · 10⁻⁶ = 0,8 s. Die Anfangssteigung der Entladekurve beträgt dU/dt(0) = −10 V / 0,8 s = −12,5 V/s. Legst du bei t = 0 die Tangente mit dieser Steigung an, schneidet sie die Zeitachse genau bei t = τ = 0,8 s, während die exakte Kurve dort U(0,8 s) = 10 V · e⁻¹ ≈ 3,68 V erreicht. Ein grober Zeitschritt Δt = 0,8 s würde im ersten Euler-Schritt fälschlich sofort auf U = 0 V springen; kleine Schritte wie Δt = 0,05 s schmiegen sich eng an die Exponentialkurve an."
+    ],
+    "takeaway": "Die Maschenregel führt für das RC-Glied auf dU_C/dt = −U_C / (R·C); diese Differentialgleichung wird exakt durch die Exponentialfunktion gelöst.",
+    "formulas": ["dU_C/dt = −U_C / (R·C)", "Entladung: U_C(t) = U₀ · e^(−t / τ)", "Aufladung: U_C(t) = U₀ · (1 − e^(−t / τ))"],
+    "sourceIds": ["lp-ea", "os-rc"],
+    "quiz": {
+      "question": "Die Differentialgleichung einer Entladung lautet dU/dt = −U / τ. Wo schneidet die Tangente bei t = 0 (mit U(0) = U₀) die Zeitachse (U = 0)?",
+      "answer": "Genau bei t = τ.",
+      "wrong": [
+        "Bei t = 0,368 · τ.",
+        "Sie schneidet die Zeitachse nie, genau wie die Exponentialfunktion."
+      ],
+      "explanation": "Die Tangente hat die Gleichung U_tan(t) = U₀ − (U₀ / τ) · t. Setzt man dies gleich 0, folgt t = τ."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Von der Maschenregel zur Entladefunktion",
+      "instruction": "Ordne die Schritte der mathematischen Herleitung in die logische Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        { "text": "Maschenregel für Kondensator und Widerstand aufstellen: U_R = U_C.", "target": 0, "feedback": "Im Entladekreis treibt U_C den Strom durch R." },
+        { "text": "Zusammenhang U_R = R · I und I = −dQ/dt = −C · dU_C/dt einsetzen.", "target": 1, "feedback": "Das Minuszeichen drückt die Abnahme der Ladung aus." },
+        { "text": "Differentialgleichung dU_C/dt = −U_C / (R·C) isolieren.", "target": 2, "feedback": "Die Änderungsrate ist proportional zur momentanen Spannung." },
+        { "text": "Exponentialansatz U_C(t) = U₀ · e^(−k·t) einsetzen und k = 1/(R·C) ablesen.", "target": 3, "feedback": "Die Exponentialfunktion reproduziert sich beim Ableiten." }
+      ],
+      "conclusion": "So übersetzt du physikalische Schaltgesetze direkt in eine eindeutige Vorhersage für beliebige Zeiten."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei der Entladung eines Kondensators mit U₀ = 8 V und τ = 2 s wird das Euler-Verfahren mit Δt = 0,2 s benutzt. Berechne die Spannungswerte nach den ersten zwei Schritten (t = 0,2 s und t = 0,4 s) und vergleiche mit der exakten Lösung bei t = 0,4 s.",
+        "hints": ["In jedem Schritt gilt U_neu = U_alt − (U_alt / τ) · Δt", "Exakter Wert: 8 · e^(−0,4 / 2)"],
+        "model": "Schritt 1 (t = 0,2 s): U₁ = 8 V − (8 / 2) · 0,2 V = 8 − 0,8 = 7,20 V. Schritt 2 (t = 0,4 s): U₂ = 7,20 − (7,20 / 2) · 0,2 = 7,20 − 0,72 = 6,48 V. Die exakte Lösung liefert U(0,4 s) = 8 · e^(−0,2) ≈ 6,55 V; das Euler-Verfahren liegt wegen der abnehmenden Steigung etwas zu tief.",
+        "criteria": ["Euler-Vorschrift in zwei Schritten fehlerfrei gerechnet", "Exakten Wert 6,55 V bestimmt", "Vorzeichen der Abweichung erklärt"]
+      },
+      "2": {
+        "prompt": "Zeige durch Einsetzen in die Differentialgleichung R·C · dU_C/dt + U_C = U₀, dass U_C(t) = U₀ · (1 − e^(−t/(R·C))) den Aufladevorgang mit Startwert U_C(0) = 0 beschreibt.",
+        "hints": ["Leite U_C(t) nach der Zeit t ab (Kettenregel)", "Setze U_C und dU_C/dt in die linke Seite ein"],
+        "model": "Die Ableitung lautet dU_C/dt = U₀ · (1/(R·C)) · e^(−t/(R·C)). Multipliziert man mit R·C und addiert U_C(t), erhält man R·C · dU_C/dt + U_C = U₀ · e^(−t/(R·C)) + U₀ − U₀ · e^(−t/(R·C)) = U₀ für alle Zeiten t. Zudem ist bei t = 0 der Term e⁰ = 1, also U_C(0) = 0.",
+        "criteria": ["Ableitung von U_C(t) per Kettenregel korrekt gebildet", "Einsetzen hebt den e-Term exakt gegen U₀ auf", "Anfangsbedingung U_C(0) = 0 überprüft"]
+      }
+    },
+    "model": "rcdgl",
+    "calculation": "rcdgl"
+  },
+  {
+    "id": "ef-potential",
+    "lb": 1,
+    "title": "Elektrisches Potential, Spannung und Äquipotentiallinien",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Was haben elektrische Spannung und Höhenunterschiede gemeinsam, und wie misst man ein Potentialfeld aus?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Im homogenen Gravitationsfeld der Erde besitzt eine Masse m in der Höhe h die potentielle Energie E_pot = m · g · h. Analog dazu hat eine Probeladung q im homogenen elektrischen Feld E zwischen zwei Platten im Abstand x von der geerdeten Minusplatte die potentielle Energie E_pot = q · E · x. Teilst du diese Energie durch die Probeladung q, erhältst du wie schon bei der Feldstärke eine Größe, die nur noch vom Ort im Feld abhängt: das elektrische Potential φ = E_pot / q in der Einheit 1 J/C = 1 V.",
+      "Die elektrische Spannung U zwischen zwei Punkten A und B ist schlicht die Differenz ihrer Potentiale: U_AB = φ_A − φ_B (Potentialdifferenz). Im homogenen Plattenkondensator mit Abstand d verknüpft die wichtige Gleichung U = E · d die Spannung mit der Feldstärke. Punkte mit gleichem Potential bilden sogenannte Äquipotentiallinien bzw. Äquipotentialflächen. Bewegst du eine Ladung entlang einer Äquipotentiallinie, ändert sich ihre Energie nicht (W = q · Δφ = 0) – deshalb stehen Feldlinien immer senkrecht auf Äquipotentiallinien. Im Experiment kannst du ein Potentialfeld z. B. im schwach leitfähigen Wasserbecken oder auf Leitpapier mit einer Messsonde gegen eine Bezugselektrode Punkt für Punkt ausmessen und mit einer Simulation vergleichen.",
+      "Beispiel: Zwischen zwei Kondensatorplatten im Abstand d = 4 cm = 0,04 m liegt die Spannung U = 200 V. Die Minusplatte werde als Bezugspunkt φ = 0 V gewählt. Im homogenen Feld beträgt die Feldstärke E = U / d = 200 V / 0,04 m = 5.000 V/m = 5 kV/m. In der Mitte zwischen den Platten (x = 2 cm = 0,02 m) liegt die Äquipotentiallinie φ = E · x = 5.000 V/m · 0,02 m = 100 V. Eine Probeladung q = 2 µC besitzt dort die potentielle Energie E_pot = q · φ = 2 · 10⁻⁶ C · 100 V = 0,2 mJ."
+    ],
+    "takeaway": "Das elektrische Potential φ = E_pot / q entspricht der Höhe im Schwerefeld; Spannung U = Δφ ist die Potentialdifferenz, und Äquipotentiallinien stehen stets senkrecht auf den Feldlinien.",
+    "formulas": ["φ = E_pot / q", "U = Δφ = φ₁ − φ₂", "Homogenes Feld: U = E · d"],
+    "sourceIds": ["lp", "os-pot", "os-e-u", "os-equipot"],
+    "quiz": {
+      "question": "Eine Probeladung q wird entlang derselben Äquipotentiallinie um 5 cm verschoben. Welche elektrische Arbeit wird dabei umgesetzt?",
+      "answer": "Gar keine Arbeit (W = 0), weil sich das Potential entlang einer Äquipotentiallinie nicht ändert und F_el senkrecht zur Bewegung steht.",
+      "wrong": [
+        "W = q · E · 5 cm.",
+        "Die Arbeit hängt davon ab, ob die Linie gerade oder gekrümmt verläuft."
+      ],
+      "explanation": "Für jeden Weg auf derselben Äquipotentiallinie gilt Δφ = 0, sodass W = q · Δφ = 0 ist."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Analogie zwischen Gravitationsfeld und elektrischem Feld",
+      "instruction": "Ordne jeden Begriff des elektrischen Feldes der passenden Entsprechung im Gravitationsfeld zu.",
+      "categories": [
+        "Entspricht der Masse m",
+        "Entspricht dem Ortsfaktor g",
+        "Entspricht Höhe / Höhenunterschied"
+      ],
+      "entries": [
+        { "text": "Probeladung q", "target": 0, "feedback": "Koppelnde Eigenschaft des Probekörpers (F_G = m·g bzw. F_el = q·E)." },
+        { "text": "Elektrische Feldstärke E", "target": 1, "feedback": "Kraft pro Einheitsmasse (g = F_G/m) bzw. Kraft pro Einheitsladung (E = F_el/q)." },
+        { "text": "Elektrisches Potential φ (mit Bezugsniveau)", "target": 2, "feedback": "Potentielle Energie pro Einheitsladung φ = E_pot / q (analog zu g·h)." },
+        { "text": "Spannung U als Potentialdifferenz Δφ", "target": 2, "feedback": "Eine Spannung misst eine Potentialdifferenz wie ein Höhenunterschied Δh." }
+      ],
+      "conclusion": "Spannung ist immer eine Differenz zwischen zwei Punkten, genau wie ein Höhenunterschied über einem frei gewählten Nullniveau."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwirf ein Messverfahren, um in einer flachen Schale mit schwach leitendem Wasser (oder Leitpapier) das Potentialfeld zweier Metallelektroden aufzunehmen, und erkläre den Einsatz von Regression bei der Auswertung.",
+        "hints": ["Wogegen misst das Spannungsmessgerät?", "Welcher Zusammenhang zwischen x und φ wird im homogenen Teil erwartet?"],
+        "model": "Man legt an die zwei parallelen Plattenelektroden eine feste Gleichspannung (z. B. 10 V) an und schließt den Minuspol des Voltmeters fest an die Minuselektrode (Bezugspotential φ = 0 V). Mit einer spitzen Prüfsonde tastet man auf einer Skala entlang einer Linie zwischen den Platten an bekannten Orten x die Spannung φ(x) ab und trägt sie grafisch auf. Im ideal homogenen Bereich liefert eine lineare Regression eine Ursprungsgerade φ(x) = E · x; die Steigung ergibt direkt E.",
+        "criteria": ["Festes Bezugspotential (Minuspol) und Prüfsonde benannt", "Ortsabhängige Messung auf Koordinatenraster beschrieben", "Lineare Regression φ(x) = E · x zur Überprüfung erklärt"]
+      },
+      "2": {
+        "prompt": "In der eA-Betrachtung gilt die Analogie auch im radialsymmetrischen Feld (Gravitationspotential φ_G = −G·M/r bzw. elektrisches Potential φ_el = q / (4π·ε₀·r)). Vergleiche die Feldlinien und das Bezugsniveau r → ∞ beider Fälle.",
+        "hints": ["Wo setzt man im Radialfeld das Nullpotential sinnvoll fest?", "Welcher Unterschied besteht bei der Ladung gegenüber der Masse?"],
+        "model": "Im Radialfeld um eine Kugel oder Punktladung verläuft die Feldstärke in beiden Fällen mit 1/r² und das Potential mit 1/r, wenn man das Nullniveau in unendlicher Entfernung (r → ∞) wählt. Bei der Gravitation gibt es nur positive Massen und Anziehung, sodass φ_G stets negativ ist und Feldlinien immer nach innen zeigen. Im elektrischen Feld können Ladungen positiv oder negativ sein, sodass das Potential je nach Vorzeichen positiv oder negativ ist und Feldlinien radial nach außen oder innen weisen.",
+        "criteria": ["1/r-Verlauf und Nullniveau r → ∞ erklärt", "Anziehung (immer negatives Potential) bei Gravitation genannt", "Beide Vorzeichen im elektrischen Feld unterschieden"]
+      }
+    },
+    "model": "potential",
+    "calculation": "potential"
+  },
+  {
+    "id": "ef-teilchen-laengs",
+    "lb": 1,
+    "title": "Teilchen im elektrischen Längs- und Querfeld · Relativistische Dynamik",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie schnell wird ein Elektron in einer Beschleunigungsspannung – und ab wann bricht Newtons Mechanik zusammen?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Tritt ein geladenes Teilchen der Ladung q aus der Ruhe in ein elektrisches Längsfeld mit der Spannung U_B ein, verrichtet das Feld an ihm die elektrische Arbeit W_el = q · U_B, die vollständig in kinetische Energie E_kin übergeht. Für kleine Geschwindigkeiten (v ≪ c) gilt klassisch 0,5 · m · v² = q · U_B, also v = √(2·q·U_B / m). Bei Spannungen bis zu einigen Kilovolt stimmt diese Formel für Elektronen noch gut. In der Teilchenphysik misst man Energien meist in Elektronenvolt: 1 eV = 1,602 · 10⁻¹⁹ J ist die Energie eines Elektrons nach Durchlaufen von 1 V.",
+      "Steigt U_B auf Hunderte Kilovolt oder Megavolt, liefert Newtons Formel irgendwann Geschwindigkeiten oberhalb der Vakuumlichtgeschwindigkeit c – ein Widerspruch zur speziellen Relativitätstheorie. In Wirklichkeit wächst der relativistische Impuls p = γ · m₀ · v mit dem Lorentzfaktor γ = 1 / √(1 − v²/c²) über alle Grenzen, während die Geschwindigkeit stets kleiner als c bleibt. Die relativistische Gesamtenergie ist E = γ · m₀ · c² = m₀ · c² + E_kin, und über die Energie-Impuls-Beziehung E² = (p·c)² + (m₀·c²)² verknüpfst du Energie und Impuls exakt. Tritt ein Teilchen stattdessen senkrecht zu den Feldlinien in ein elektrisches Querfeld ein, behält es seine Geschwindigkeit in Flugrichtung bei und wird quer dazu konstant beschleunigt, sodass im gA qualitativ eine Parabelbahn entsteht.",
+      "Beispiel: Ein Elektron (Ruheenergie m_e·c² ≈ 511 keV) wird mit U_B = 511 kV beschleunigt. Es erhält E_kin = 511 keV = m_e·c², sodass die Gesamtenergie E = 2 · m_e·c² und damit γ = 2 beträgt. Aus 1 − v²/c² = 1/γ² = 0,25 folgt v = √0,75 · c ≈ 0,866 c ≈ 2,60 · 10⁸ m/s – deutlich unter c, während die klassische Rechnung fälschlich v = √2 · c ≈ 1,414 c ergäbe."
+    ],
+    "takeaway": "Im elektrischen Längsfeld gilt exakt E_kin = q · U_B = (γ − 1) · m₀ · c²; die klassische Näherung 0,5·m·v² versagt bei hohen Geschwindigkeiten.",
+    "formulas": ["E_kin = q · U_B = (γ − 1) · m₀ · c²", "p = γ · m₀ · v", "E² = (p·c)² + (m₀·c²)²"],
+    "sourceIds": ["lp", "os-rel-p", "os-rel-e"],
+    "quiz": {
+      "question": "Ein Elektron hat nach Durchlaufen einer Spannung U_B die kinetische Energie E_kin = 511 keV (so groß wie seine Ruheenergie m_e·c²). Welchen Lorentzfaktor γ besitzt es?",
+      "answer": "γ = 2, weil die Gesamtenergie E = m_e·c² + E_kin das Doppelte der Ruheenergie beträgt.",
+      "wrong": [
+        "γ = 1, weil die Ruhemasse unverändert bleibt.",
+        "γ = √2, weil die Geschwindigkeit sich verdoppelt."
+      ],
+      "explanation": "Aus E = γ · m₀·c² = m₀·c² + E_kin folgt γ = 1 + E_kin / (m₀·c²) = 1 + 1 = 2."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Klassische oder relativistische Beschreibung?",
+      "instruction": "Ordne jede Aussage dem Gültigkeitsbereich zu.",
+      "categories": [
+        "Klassische Mechanik ausreichend (v ≪ c)",
+        "Relativistische Mechanik erforderlich",
+        "Elektrisches Querfeld (qualitativ)"
+      ],
+      "entries": [
+        { "text": "Ein Elektron wird in einer Schulröhre mit U_B = 2 kV beschleunigt (v ≈ 0,09 c).", "target": 0, "feedback": "Bei v < 0,1 c liegt der Fehler von γ unter 0,5 %." },
+        { "text": "Elektronen in einem Linearbeschleuniger erreichen E_kin = 5 MeV.", "target": 1, "feedback": "E_kin übertrifft die Ruheenergie 511 keV um das Zehnfache (v ≈ 0,996 c)." },
+        { "text": "Ein Strahl tritt senkrecht zu den Feldlinien in einen Kondensator ein und beschreibt eine Parabel.", "target": 2, "feedback": "Die Überlagerung von gleichförmiger Längs- und beschleunigter Querbewegung erzeugt eine Parabel." },
+        { "text": "Für die Impuls-Energie-Bilanz nutzt man E² = (p·c)² + (m₀·c²)².", "target": 1, "feedback": "Gilt universell bei jeder Geschwindigkeit bis hin zu masselosen Photonen." }
+      ],
+      "conclusion": "Vergleiche vor jeder Rechnung E_kin mit der Ruheenergie m₀·c², um zu entscheiden, ob die klassische Näherung trägt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Elektron wird mit U_B = 3 kV beschleunigt. Prüfe, warum man hier klassisch rechnen darf, und berechne seine Geschwindigkeit. Was passiert anschließend qualitativ, wenn es in ein elektrisches Querfeld fliegt?",
+        "hints": ["Vergleiche 3 keV mit der Ruheenergie 511 keV", "v = √(2·e·U_B / m_e)"],
+        "model": "Die kinetische Energie beträgt 3 keV und ist gegenüber 511 keV klein (< 1 %), daher ist die klassische Formel zulässig: v = √(2 · 1,602 · 10⁻¹⁹ · 3000 / (9,109 · 10⁻³¹)) ≈ 3,25 · 10⁷ m/s (etwa 0,11 c). Im anschließenden Querfeld bleibt v_x unverändert, während das Elektron zur positiven Platte hin beschleunigt wird und eine Parabelbahn beschreibt.",
+        "criteria": ["Vergleich von E_kin mit m_e·c² begründet", "Geschwindigkeit ≈ 3,25 · 10⁷ m/s korrekt berechnet", "Parabelbahn im Querfeld qualitativ beschrieben"]
+      },
+      "2": {
+        "prompt": "In einem medizinischen Elektronenbeschleuniger werden Elektronen auf eine kinetische Energie von E_kin = 2,044 MeV beschleunigt (das Vierfache ihrer Ruheenergie 0,511 MeV). Berechne den Lorentzfaktor γ, die Geschwindigkeit als Anteil von c und begründe, warum kein Teilchen c erreicht.",
+        "hints": ["γ = 1 + E_kin / E₀", "v / c = √(1 − 1 / γ²)"],
+        "model": "Es gilt γ = 1 + 4 = 5. Daraus folgt v = c · √(1 − 1/25) = c · √0,96 ≈ 0,9798 c. Nähert sich die Geschwindigkeit weiter c, wächst γ = 1 / √(1 − v²/c²) über alle Grenzen; um ein massebehaftetes Teilchen auf c zu beschleunigen, wäre daher unendlich viel Energie nötig.",
+        "criteria": ["γ = 5 richtig bestimmt", "Geschwindigkeit ≈ 0,98 c korrekt berechnet", "Divergenz der Energie bei v → c schlüssig erklärt"]
+      }
+    },
+    "model": "relparticle",
+    "calculation": "relparticle"
+  },
+  {
+    "id": "ef-querfeld",
+    "lb": 1,
+    "title": "Elektrisches Querfeld quantitativ (eA)",
+    "period": "Ph12 · Lernbereich 1 · eA",
+    "intro": "Welche exakte Parabelgleichung beschreibt Elektronen im Ablenkkondensator?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Tritt ein Elektron mit der Geschwindigkeit v_x aus einer Elektronenkanone (Beschleunigungsspannung U_B, klassisch v_x = √(2·e·U_B / m_e)) senkrecht zu den Feldlinien in einen Plattenkondensator der Länge l, des Plattenabstands d und der Ablenkspannung U_y ein, überlagern sich zwei unabhängige Bewegungen (Superpositionsprinzip). In x-Richtung wirkt keine Kraft, also gilt x(t) = v_x · t. In y-Richtung wirkt die konstante Kraft F_el = e · U_y / d, woraus die konstante Querbeschleunigung a_y = e · U_y / (m_e · d) folgt.",
+      "Eliminierst du die Zeit t = x / v_x in y(t) = 0,5 · a_y · t², erhältst du die Bahnkurve im Kondensator: y(x) = (e · U_y / (2 · m_e · d · v_x²)) · x². Ersetzt du v_x² durch 2·e·U_B / m_e, kürzen sich Elementarladung e und Elektronenmasse m_e vollständig heraus! Das überraschende Ergebnis lautet y(x) = (U_y / (4 · U_B · d)) · x². Beim Verlassen des Kondensators (x = l) fliegt das Elektron geradlinig tangential weiter; die Steigung der Tangente dort beträgt tan α = y'(l) = U_y · l / (2 · U_B · d). Im Experiment an der Elektronenablenkröhre kannst du diese Parabel direkt ablesen und durch quadratische Regression bestätigen.",
+      "Beispiel: Elektronen aus U_B = 2 kV = 2.000 V treten in einen Kondensator mit l = 8 cm = 0,08 m, d = 4 cm = 0,04 m und U_y = 150 V ein. Am Plattenende beträgt die Auslenkung y(l) = (150 V · (0,08 m)²) / (4 · 2.000 V · 0,04 m) = 0,96 / 320 m = 0,003 m = 0,3 cm. Weil die halbe Plattenhöhe d/2 = 2 cm deutlich größer als 0,3 cm ist, schlagen die Elektronen nicht an der oberen Platte an, sondern verlassen den Kondensator unter dem Ablenkwinkel α = arctan(150 · 0,08 / (2 · 2.000 · 0,04)) = arctan(0,075) ≈ 4,29°."
+    ],
+    "takeaway": "Im elektrischen Querfeld bewegen sich Ladungen auf einer Parabel y(x) = (U_y / (4·U_B·d)) · x², deren Bahnform für nichtrelativistische Teilchen unabhängig von q und m ist.",
+    "formulas": ["y(x) = (U_y / (4 · U_B · d)) · x²", "tan α = v_y / v_x = U_y · l / (2 · U_B · d)"],
+    "sourceIds": ["lp-ea", "os-efield"],
+    "quiz": {
+      "question": "Bei sonst unveränderten Daten eines Querfeldkondensators verdoppelst du die Beschleunigungsspannung U_B vor dem Kondensator. Wie ändert sich die Auslenkung y am Plattenende?",
+      "answer": "Sie halbiert sich, weil y umgekehrt proportional zu U_B ist.",
+      "wrong": [
+        "Sie sinkt auf ein Viertel, weil die Geschwindigkeit sich verdoppelt.",
+        "Sie bleibt gleich, weil nur U_y für die Ablenkung sorgt."
+      ],
+      "explanation": "Mit doppeltem U_B verdoppelt sich v_x², sodass die Quadrate der Durchflugzeit t² = l² / v_x² auf die Hälfte sinken. Deshalb halbiert sich y."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Bahnkurve im Querfeld herleiten",
+      "instruction": "Ordne die Schritte der mathematischen Herleitung der Elektronenbahn in die richtige Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        { "text": "Bewegungsfunktionen x(t) = v_x · t und y(t) = 0,5 · a_y · t² getrennt ansetzen.", "target": 0, "feedback": "Unabhängigkeitsprinzip in x- und y-Richtung." },
+        { "text": "Zeit t = x / v_x nach x auflösen und in y(t) einsetzen.", "target": 1, "feedback": "So verschwindet der Zeitparameter und du erhältst y(x)." },
+        { "text": "Querbeschleunigung a_y = e · U_y / (m_e · d) einsetzen.", "target": 2, "feedback": "Verknüpfung mit Feldstärke E = U_y / d." },
+        { "text": "v_x² = 2·e·U_B / m_e einsetzen und e sowie m_e herauskürzen.", "target": 3, "feedback": "Liefert y(x) = (U_y / (4·U_B·d)) · x²." }
+      ],
+      "conclusion": "Auch schwerere Ionen (nichtrelativistisch, aus Ruhe mit U_B beschleunigt) fliegen bei gleichem U_y und U_B auf derselben geometrischen Parabel."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Elektronen (U_B = 2,5 kV) treten in einen Ablenkkondensator (l = 10 cm, d = 4 cm, U_y = 200 V) ein. Berechne die Auslenkung am Ende des Kondensators und prüfe, ob der Strahl die Platte berührt.",
+        "hints": ["y(l) = U_y · l² / (4 · U_B · d)", "Vergleiche y(l) mit dem halben Plattenabstand d/2"],
+        "model": "Mit U_B = 2.500 V, l = 0,1 m, d = 0,04 m und U_y = 200 V folgt y(l) = (200 · 0,01) / (4 · 2.500 · 0,04) = 2 / 400 m = 0,005 m = 0,5 cm. Da der Strahl mittig eintritt und die halbe Plattenhöhe d/2 = 2 cm beträgt, bleibt reichlich Platz (0,5 cm < 2 cm); der Strahl tritt frei aus.",
+        "criteria": ["Gleichung korrekt aufgestellt und Einheiten umgerechnet", "Auslenkung 0,5 cm richtig berechnet", "Vergleich mit d/2 = 2 cm durchgeführt"]
+      },
+      "2": {
+        "prompt": "In einer Oszilloskopröhre trifft der Elektronenstrahl 15 cm hinter dem Ende eines 6 cm langen Kondensators (d = 2 cm, U_B = 1,5 kV) auf den Leuchtschirm. Welche Ablenkspannung U_y ist nötig, um auf dem Schirm eine Gesamtauslenkung von 3 cm zu erreichen?",
+        "hints": ["Gesamtauslenkung y_ges = y(l) + s · tan α = y(l) + s · (2·y(l)/l)", "Die Tangente im Punkt (l | y(l)) schneidet die x-Achse genau bei x = l/2"],
+        "model": "Eine Parabeltangente bei x = l schneidet die Mittelachse genau bei x = l/2 (Strahlensatz). Damit ist das Verhältnis y_ges / y(l) = (l/2 + s) / (l/2) = (3 cm + 15 cm) / 3 cm = 6. Für y_ges = 3 cm muss am Kondensatorausgang y(l) = 0,5 cm = 0,005 m vorliegen. Umgestellt nach U_y ergibt sich U_y = 4 · U_B · d · y(l) / l² = 4 · 1.500 · 0,02 · 0,005 / 0,06² = 0,6 / 0,0036 ≈ 166,7 V.",
+        "criteria": ["Tangentenverlängerung ab x = l/2 geometrisch richtig angesetzt", "Zwischenwert y(l) = 0,5 cm ermittelt", "Spannung U_y ≈ 166,7 V korrekt berechnet"]
+      }
+    },
+    "model": "deflection",
+    "calculation": "deflection"
+  },
+  {
+    "id": "ef-magnetfeld",
+    "lb": 1,
+    "title": "Magnetische Flussdichte und Magnetfeld einer Spule",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie misst du die Stärke eines Magnetfeldes, und wie beeinflusst ein Eisenkern das Feld im Spuleninnern?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Während elektrische Felder durch ruhende Ladungen entstehen, rufen bewegte Ladungen (elektrische Ströme) sowie Elementarmagnete magnetische Felder hervor. Ihre Feldstärke beschreibst du über die magnetische Flussdichte B mit der Einheit 1 Tesla (1 T = 1 N / (A·m)). Experimentell definierst du den Betrag von B über die Kraft auf einen senkrecht zum Feld verlaufenden, geraden Leiter der Länge s mit Stromstärke I: B = F / (I · s). Mit der Drei-Finger-Regel oder einer Hall-Sonde bestimmst du zusätzlich die Richtung der Feldlinien.",
+      "Im Innern einer langgestreckten Zylinderspule (Länge l deutlich größer als der Durchmesser) ist das Magnetfeld nahezu homogen und zeigt parallel zur Spulenachse. Aus Messungen folgt die Formel B = μ₀ · (N / l) · I mit der magnetischen Feldkonstanten μ₀ = 4π · 10⁻⁷ V·s/(A·m), der Windungszahl N und der Spulenlänge l. Schiebst du einen ferromagnetischen Stoff wie Weicheisen in die Spule, richten sich dort die magnetischen Bezirke (Weiß’sche Bezirke) im äußeren Feld aus und verstärken das Gesamtmagnetfeld auf das μ_r-Fache: B = μ₀ · μ_r · (N / l) · I. In der eA-Betrachtung speichert dieses Spulenfeld eine messbare Energie proportional zu B².",
+      "Beispiel: Eine Luftspule (μ_r ≈ 1) hat N = 500 Windungen auf der Länge l = 25 cm = 0,25 m und führt den Strom I = 2 A. Dann beträgt die magnetische Flussdichte im Innern B = 4π · 10⁻⁷ V·s/(A·m) · (500 / 0,25 m) · 2 A = 4π · 10⁻⁷ · 4.000 ≈ 5,027 · 10⁻³ T ≈ 5,03 mT. Mit einem geschlossenen Eisenkern (z. B. μ_r = 400 bei moderater Sättigung) wächst B auf rund 2,01 T."
+    ],
+    "takeaway": "Die Flussdichte B = F / (I·s) hat die Einheit Tesla; im Innern einer langen Spule gilt B = μ₀ · μ_r · (N / l) · I.",
+    "formulas": ["B = F / (I · s)", "B = μ₀ · μ_r · (N / l) · I", "μ₀ = 4π · 10⁻⁷ V·s/(A·m)"],
+    "sourceIds": ["lp", "os-bfield", "os-solenoid"],
+    "quiz": {
+      "question": "Du wickelst eine Spule bei gleicher Windungszahl N und gleicher Stromstärke I auf die doppelte Länge l (gleicher Durchmesser). Wie ändert sich B im Innern?",
+      "answer": "B halbiert sich, weil die Windungsdichte N / l auf die Hälfte sinkt.",
+      "wrong": [
+        "B verdoppelt sich, weil sich das Feld auf eine längere Strecke erstreckt.",
+        "B bleibt unverändert, weil nur die Windungszahl N zählt."
+      ],
+      "explanation": "Entscheidend ist nicht N allein, sondern die Windungszahl pro Meter N / l. Doppelte Länge bei gleichem N halbiert die Windungsdichte und damit B."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Magnetische Größen und Materieeinfluss einordnen",
+      "instruction": "Ordne jede Aussage der passenden Größe oder Materialklasse zu.",
+      "categories": [
+        "Definition von B über Leiterkraft",
+        "Geometrie und Strom der Spule",
+        "Materieeinfluss μ_r"
+      ],
+      "entries": [
+        { "text": "Auf ein 10 cm langes Leiterstück mit I = 5 A wirkt senkrecht zu B eine Kraft von 0,1 N.", "target": 0, "feedback": "Aus B = F / (I·s) erhältst du 0,2 T." },
+        { "text": "Die Windungsdichte N / l bestimmt bei gegebenem Strom das Spulenfeld.", "target": 1, "feedback": "Enge Wicklungen erzeugen ein dichteres Innenfeld." },
+        { "text": "Ein Weicheisenkern bündelt und verstärkt das Feld um Hunderte Male.", "target": 2, "feedback": "Ferromagnetismus durch Ausrichtung der Weiß’schen Bezirke (μ_r ≫ 1)." },
+        { "text": "Aluminium oder Glas verändern das Spulenfeld kaum (μ_r ≈ 1).", "target": 2, "feedback": "Para- und diamagnetische Stoffe besitzen nahezu μ_r = 1." }
+      ],
+      "conclusion": "Mit Luftspulen erzeugst du definierte, linear mit I wachsende Felder; Eisenkerne verstärken B stark, sind aber nicht mehr linear (Sättigung)."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine 40 cm lange Luftspule mit 800 Windungen soll im Innern eine Flussdichte von 10 mT erzeugen. Berechne die nötige Stromstärke I und erkläre, warum in der Praxis bei zu großem Strom die Spule heiß wird.",
+        "hints": ["I = B · l / (μ₀ · N)", "Denke an den Ohm’schen Widerstand des Kupferdrahts"],
+        "model": "Aus I = B · l / (μ₀ · N) folgt I = (10 · 10⁻³ T · 0,4 m) / (4π · 10⁻⁷ · 800) ≈ 3,98 A. Bei noch höheren Strömen erwärmt die Verlustleistung P = R · I² den Spulendraht stark, weshalb man Hochfeldmagnete kühlt oder supraleitend betreibt.",
+        "criteria": ["Formel korrekt nach I umgestellt", "Stromstärke ≈ 3,98 A richtig berechnet", "Thermische Grenze (P = R · I²) genannt"]
+      },
+      "2": {
+        "prompt": "Ein gerader Leiter der Länge 5 cm befindet sich in einem homogenen Magnetfeld B = 0,4 T und trägt einen Strom von I = 6 A. Berechne die Kraft, wenn der Leiter senkrecht zu B steht, und erkläre qualitativ, was passiert, wenn er stattdessen parallel zu B liegt.",
+        "hints": ["F = B · I · s für θ = 90°", "Welche Komponente von B steht senkrecht zum Strom, wenn Leiter und Feld parallel sind?"],
+        "model": "Steht der Leiter senkrecht zu B, gilt F = 0,4 T · 6 A · 0,05 m = 0,12 N. Liegt der Leiter hingegen parallel zu den magnetischen Feldlinien, bewegen sich die Ladungsträger parallel zu B und die magnetische Kraft verschwindet vollständig (F = 0).",
+        "criteria": ["Kraft 0,12 N richtig berechnet", "Parallelfall F = 0 erkannt", "Begründung über die Richtung von Geschwindigkeit und Magnetfeld geliefert"]
+      }
+    },
+    "model": "solenoid",
+    "calculation": "solenoid"
+  },
+  {
+    "id": "ef-lorentzkraft",
+    "lb": 1,
+    "title": "Lorentzkraft und Kreisbahnen im Magnetfeld",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Warum zwingt ein homogenes Magnetfeld geladene Teilchen auf eine Kreisbahn, ohne sie schneller zu machen?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Bewegt sich ein einzelnes Teilchen der Ladung q mit der Geschwindigkeit v senkrecht durch ein Magnetfeld der Flussdichte B, wirkt auf das Teilchen die Lorentzkraft F_L = |q| · v · B (allgemein mit dem Winkel α zwischen v und B: F_L = |q| · v · B · sin α). Ihre Richtung bestimmst du mit der Drei-Finger-Regel: Zeigen die Elektronen bzw. negativen Ladungen mit den drei Fingern der linken Hand (Daumen: Bewegungsrichtung v, Zeigefinger: Feld B, Mittelfinger: Lorentzkraft F_L), nutzt man für positive Ladungen entsprechend die rechte Hand. Da die Lorentzkraft immer senkrecht auf v steht, verrichtet sie physikalisch keine Arbeit – der Betrag der Geschwindigkeit bleibt konstant.",
+      "Im homogenen Magnetfeld übernimmt die stets zum Bahnzentrum zeigende Lorentzkraft genau die Rolle der Zentripetalkraft: F_L = F_Z, also |q| · v · B = m · v² / r. Aufgelöst nach dem Bahnradius erhältst du r = (m · v) / (|q| · B). Im Fadenstrahlrohr beschleunigst du Elektronen durch die Spannung U_B auf v = √(2·e·U_B / m_e) und lenkst sie in einer evakuierten Glaskugel durch das Magnetfeld eines Helmholtz-Spulenpaars zu einem leuchtenden Kreis. Aus gemessenen Werten für U_B, B und den Kreisdurchmesser 2·r bestimmst du umgekehrt das Verhältnis e / m_e = 2·U_B / (B² · r²) und mit bekannter Elementarladung e auch die Elektronenmasse.",
+      "Beispiel: Elektronen werden mit U_B = 250 V beschleunigt und erreichen v = √(2 · 1,602 · 10⁻¹⁹ · 250 / (9,109 · 10⁻³¹)) ≈ 9,377 · 10⁶ m/s. Im Magnetfeld B = 1,5 mT = 1,5 · 10⁻³ T beträgt der Kreisradius r = (9,109 · 10⁻³¹ · 9,377 · 10⁶) / (1,602 · 10⁻¹⁹ · 1,5 · 10⁻³) ≈ 0,0355 m = 3,55 cm. Die Umlaufdauer T = 2π·r / v = 2π·m_e / (e·B) hängt dabei erstaunlicherweise nicht von der Geschwindigkeit ab."
+    ],
+    "takeaway": "Die Lorentzkraft F_L = |q| · v · B steht senkrecht auf v, verrichtet keine Arbeit und wirkt als Zentripetalkraft auf Kreisbahnen mit Radius r = m · v / (|q| · B).",
+    "formulas": ["F_L = |q| · v · B · sin α", "r = m · v / (|q| · B)", "Fadenstrahlrohr: e / m_e = 2 · U_B / (B² · r²)"],
+    "sourceIds": ["lp", "os-bfield", "os-lorentz-circ"],
+    "quiz": {
+      "question": "Warum ändert die reine magnetische Lorentzkraft F_L = q · (v × B) bei einem geladenen Teilchen im homogenen Magnetfeld niemals den Betrag der Geschwindigkeit?",
+      "answer": "Weil die Lorentzkraft jederzeit senkrecht auf der Bewegungsrichtung steht und damit keine Arbeit am Teilchen verrichtet.",
+      "wrong": [
+        "Weil der Bahndrehimpuls im Magnetfeld sofort auf null abgebaut wird.",
+        "Weil sich die Lorentzkraft innerhalb des Feldes automatisch nach innen aufhebt."
+      ],
+      "explanation": "Kraft senkrecht zum Weg bedeutet W = F_L · Δs · cos 90° = 0. Ohne Arbeitsumsatz bleibt auch die kinetische Energie und damit |v| unverändert."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Fadenstrahlrohr und Parameterabhängigkeit",
+      "instruction": "Ordne jede Parameteränderung im Fadenstrahlrohr der richtigen Auswirkung auf Bahnradius r und Geschwindigkeit v zu.",
+      "categories": [
+        "Bahnradius r wird kleiner",
+        "Bahnradius r wird größer",
+        "Umlaufdauer T bleibt konstant"
+      ],
+      "entries": [
+        { "text": "Die magnetische Flussdichte B wird verdoppelt.", "target": 0, "feedback": "Wegen r = m·v / (e·B) halbiert sich r bei doppeltem B." },
+        { "text": "Die Beschleunigungsspannung U_B wird vervierfacht.", "target": 1, "feedback": "v verdoppelt sich und damit verdoppelt sich auch r." },
+        { "text": "Bei festem B tritt ein schnelles statt eines langsamen Elektrons ein.", "target": 2, "feedback": "In T = 2π·m / (q·B) kürzt sich die Geschwindigkeit v heraus." },
+        { "text": "Statt eines Elektrons fliegt ein schwereres Ion mit gleicher Geschwindigkeit und Ladung ein.", "target": 1, "feedback": "Größere Masse m bedeutet größere Trägheit und größeren Radius r." }
+      ],
+      "conclusion": "Mit r = m·v / (|q|·B) trennen Magnetfelder Teilchen nach ihrem Impuls bzw. bei gleicher Geschwindigkeit nach ihrer Masse."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Im Fadenstrahlrohr misst man bei U_B = 300 V und B = 1,2 mT einen Kreisdurchmesser von 2·r = 9,7 cm. Berechne den Radius r, prüfe ihn mit dem theoretischen Radius und erkläre die Richtung der Kraft für Elektronen.",
+        "hints": ["Erst v aus U_B berechnen, dann r = m_e · v / (e · B)", "Linke-Hand-Regel für negative Elektronen nutzen"],
+        "model": "Der gemessene Radius ist r_mess = 4,85 cm. Theoretisch gilt v = √(2 · 1,602 · 10⁻¹⁹ · 300 / (9,109 · 10⁻³¹)) ≈ 1,027 · 10⁷ m/s und damit r = (9,109 · 10⁻³¹ · 1,027 · 10⁷) / (1,602 · 10⁻¹⁹ · 1,2 · 10⁻³) ≈ 0,0487 m = 4,87 cm, was gut übereinstimmt. Zeigt B in die Zeichenebene und fliegen die Elektronen nach rechts, weist die Linke-Hand-Regel mit der Lorentzkraft nach unten (Kreismittelpunkt).",
+        "criteria": ["v und theoretischer Radius 4,87 cm korrekt berechnet", "Vergleich mit dem Messwert 4,85 cm gezogen", "Linke-Hand-Regel für Elektronen korrekt angewendet"]
+      },
+      "2": {
+        "prompt": "Ein Proton und ein zweifach geladenes Alpha-Teilchen (m_α ≈ 4·m_p) treten mit derselben kinetischen Energie senkrecht in dasselbe Magnetfeld ein. Zeige rechnerisch, dass beide genau denselben Bahnradius beschreiben.",
+        "hints": ["Drücke v = √(2·E_kin / m) in r = m·v / (q·B) aus", "Setze q_α = 2·e und m_α = 4·m_p ein"],
+        "model": "Mit m·v = √(2·m·E_kin) lautet der Bahnradius r = √(2·m·E_kin) / (q·B). Für das Alpha-Teilchen wächst der Zähler um √4 = 2, und der Nenner wächst wegen q_α = 2·q_p ebenfalls um den Faktor 2. Beide Faktoren 2 kürzen sich exakt heraus, sodass r_α = r_p gilt.",
+        "criteria": ["Impuls durch E_kin ausgedrückt", "Faktor √4 im Zähler und Faktor 2 im Nenner verglichen", "Gleichheit der Bahnradien schlüssig bewiesen"]
+      }
+    },
+    "model": "lorentz",
+    "calculation": "lorentz"
+  },
+  {
+    "id": "ef-wien-massenspektrometer",
+    "lb": 1,
+    "title": "Geschwindigkeitsfilter (Wien-Filter) und Massenspektrometer",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie sortiert man Ionen erst nach ihrer Geschwindigkeit und trennt dann Isotope auf das Atomgewicht genau?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Aus einer Ionenquelle treten geladene Atome oder Moleküle oft mit unterschiedlichen Geschwindigkeiten aus. Um einen Strahl exakt einheitlicher Geschwindigkeit zu gewinnen, schaltet man einen Wien-Geschwindigkeitsfilter davor: Darin wirken ein elektrisches Feld E und ein dazu senkrechtes Magnetfeld B₁ gleichzeitig senkrecht auf die Flugrichtung der Teilchen. Elektrische Kraft F_el = q · E und Lorentzkraft F_L = q · v · B₁ werden so gepolt, dass sie einander entgegenwirken. Nur wenn F_el = F_L gilt, fliegt das Teilchen geradeaus durch den Ausgangsspalt – die Bedingung dafür lautet v₀ = E / B₁.",
+      "Bemerkenswert ist, dass sich sowohl Ladung q als auch Masse m vollständig aus v₀ = E / B₁ herauskürzen. Alle langsameren oder schnelleren Ionen werden zur Seite abgelenkt und von der Blende gestoppt. Anschließend treten die ausgewählten Ionen mit einheitlicher Geschwindigkeit v₀ senkrecht in ein zweites homogenes Magnetfeld B₂ ein (Bainbridge-Massenspektrometer). Dort beschreibt jedes Ion eine Halbkreisbahn mit dem Radius r = (m · v₀) / (|q| · B₂). Weil v₀, q und B₂ nun für alle gleich geladenen Ionen identisch sind, ist der Auftreffort s = 2·r auf dem Detektor direkt proportional zur Ionenmasse m.",
+      "Beispiel: Im Wien-Filter liegen E = 20 kV/m und B₁ = 100 mT = 0,1 T gekreuzt an. Nur Ionen mit v₀ = 20.000 V/m / 0,1 T = 200.000 m/s = 200 km/s kommen durch die Blende. Im anschließenden Magnetfeld B₂ = 200 mT = 0,2 T beschreibt ein einfach geladenes Kohlenstoff-12-Ion (m ≈ 12 · 1,661 · 10⁻²⁷ kg = 1,993 · 10⁻²⁶ kg) einen Halbkreis mit r = (1,993 · 10⁻²⁶ · 200.000) / (1,602 · 10⁻¹⁹ · 0,2) ≈ 0,1244 m = 12,44 cm. Ein Kohlenstoff-14-Isotop trifft im Abstand 2·r₁₄ − 2·r₁₂ ≈ 4,15 cm weiter außen auf."
+    ],
+    "takeaway": "Der Wien-Filter lässt unabhängig von m und q nur Teilchen mit v₀ = E / B₁ durch; im nachgeschalteten Magnetfeld B₂ trennen sich Isotope nach r = m · v₀ / (|q| · B₂).",
+    "formulas": ["v₀ = E / B₁", "m = |q| · B₁ · B₂ · r / E", "Auftreffabstand d = 2 · Δr"],
+    "sourceIds": ["lp", "os-lorentz-circ"],
+    "quiz": {
+      "question": "Welche Geschwindigkeit v muss ein einfach geladenes Teilchen haben, um einen Wien-Filter mit gekreuztem E- und B-Feld unabgelenkt zu passieren?",
+      "answer": "v = E / B, weil sich dann elektrische Kraft q·E und Lorentzkraft q·v·B genau aufheben.",
+      "wrong": [
+        "v = B / E, unabhängig von der Ladung.",
+        "v = √(2·E / (m·B)), abhängig von der Masse m."
+      ],
+      "explanation": "Aus dem Kräftegleichgewicht q · E = q · v · B kürzt sich die Ladung q heraus und es bleibt v = E / B unabhängig von Masse und Ladung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Funktionsweise eines Massenspektrometers verfolgen",
+      "instruction": "Bringe den Weg eines Isotopen-Gemischs von der Quelle bis zur Auswertung in die richtige Reihenfolge.",
+      "categories": ["Schritt 1", "Schritt 2", "Schritt 3", "Schritt 4"],
+      "entries": [
+        { "text": "Atome in der Ionenquelle ionisieren und mit einer Spannung vorbeschleunigen.", "target": 0, "feedback": "Nur geladene Teilchen reagieren auf E- und B-Felder." },
+        { "text": "Ionenstrahl durch den Wien-Filter mit gekreuztem E und B₁ auf v₀ = E / B₁ filtern.", "target": 1, "feedback": "Zu schnelle oder zu langsame Ionen scheiden an der Blende aus." },
+        { "text": "Homogenen Strahl in ein zweites Magnetfeld B₂ lenken (Halbkreis mit Radius r ∝ m).", "target": 2, "feedback": "Schwerere Isotope tragen größeren Impuls und fliegen weiter außen." },
+        { "text": "Auftreffabstände 2·r am Detektor messen und Atommassen bzw. Häufigkeiten ablesen.", "target": 3, "feedback": "Aus den Peak-Positionen lassen sich Isotope eindeutig identifizieren." }
+      ],
+      "conclusion": "Erst das Zusammenspiel von Geschwindigkeitsfilter und Magnetfeld macht das Massenspektrometer zum präzisen Analysetool."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Im Wien-Filter sollen Ionen mit genau v₀ = 150 km/s ausgewählt werden. Die Flussdichte beträgt B₁ = 80 mT. Welche elektrische Feldstärke E ist nötig, und wie groß ist der Plattenabstand, wenn U = 300 V anliegt?",
+        "hints": ["E = v₀ · B₁", "d = U / E"],
+        "model": "Es muss E = v₀ · B₁ = 150.000 m/s · 0,08 T = 12.000 V/m = 12 kV/m betragen. Bei der Spannung U = 300 V ergibt sich ein Plattenabstand von d = U / E = 300 V / 12.000 V/m = 0,025 m = 2,5 cm.",
+        "criteria": ["Feldstärke E = 12 kV/m richtig bestimmt", "Plattenabstand d = 2,5 cm korrekt berechnet", "Einheiten konsistent angegeben"]
+      },
+      "2": {
+        "prompt": "In ein Massenspektrometer (v₀ = 100 km/s, B₂ = 0,25 T) treten einfach geladene Neon-Ionen (²⁰Ne⁺ und ²²Ne⁺) ein. Berechne ihren Auftreffabstand am Detektor und beurteile, was mit zweifach geladenen ²⁰Ne²⁺-Ionen geschieht.",
+        "hints": ["m = A · 1,661 · 10⁻²⁷ kg", "Abstand am Detektor ist 2·r₂₂ − 2·r₂₀"],
+        "model": "Für ΔA = 2 u ist Δm = 2 · 1,661 · 10⁻²⁷ kg = 3,322 · 10⁻²⁷ kg. Der Radiusunterschied beträgt Δr = Δm · v₀ / (e · B₂) = (3,322 · 10⁻²⁷ · 10⁵) / (1,602 · 10⁻¹⁹ · 0,25) ≈ 0,0083 m = 0,83 cm; auf dem Detektor liegen die Spuren also 2·Δr ≈ 1,66 cm auseinander. Zweifach geladene ²⁰Ne²⁺-Ionen haben zwar dasselbe v₀, wegen q = 2·e aber nur den halben Radius – sie landen am selben Ort wie ein einfach geladenes Teilchen der Masse 10 u.",
+        "criteria": ["Radiusdifferenz und Detektorabstand (~1,66 cm) korrekt bestimmt", "Auswirkung doppelter Ladung auf r richtig erkannt", "Unabhängigkeit von v₀ im Wien-Filter benannt"]
+      }
+    },
+    "model": "massspec",
+    "calculation": "massspec"
+  },
+  {
+    "id": "ef-hall-beschleuniger",
+    "lb": 1,
+    "title": "Hall-Effekt, Hall-Sonde und Teilchenbeschleuniger",
+    "period": "Ph12 · Lernbereich 1 · gA & eA",
+    "intro": "Wie misst ein kleines Halbleiterplättchen Magnetfelder ohne Kompass, und wie bringt ein Zyklotron Teilchen auf Rekordenergien?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Fließt ein Strom I durch ein dünnes Leiter- oder Halbleiterplättchen der Dicke d, das senkrecht von einem Magnetfeld B durchsetzt wird, wirkt auf die bewegten Ladungsträger die Lorentzkraft zur Seite. Dadurch sammeln sich an einer Seitenkante vermehrt Elektronen und an der gegenüberliegenden Kante entsteht Ladungsmangel: Zwischen beiden Kanten baut sich quer zum Strom die Hall-Spannung U_H auf. Im Gleichgewicht kompensiert die elektrische Querkraft des entstehenden Feldes die Lorentzkraft genau, sodass e · U_H / b = e · v_d · B gilt. Ersetzt man die Driftgeschwindigkeit v_d mithilfe von I = n · e · b · d · v_d, folgt U_H = (I · B) / (n · e · d).",
+      "Weil Halbleiter eine rund eine Million Mal kleinere Ladungsträgerdichte n als Metalle wie Kupfer besitzen, ist ihre Hall-Spannung bei gleichem B millionenfach größer und leicht messbar. Eine Hall-Sonde liefert deshalb direkt ein zu B proportionales Spannungssignal – sie steckt in jedem Smartphone-Kompass und im Labor zur exakten Spulenvermessung. Zur Erzeugung schneller Teilchen nutzt die Physik wiederum elektrische Felder zur Beschleunigung und Magnetfelder zur Führung: Im Linearbeschleuniger durchlaufen Teilchen viele abgestufte Driftröhren im Takt einer Wechselspannung; im Zyklotron zwingt ein konstantes Magnetfeld sie zwischen zwei D-förmigen Hohlelektroden auf eine wachsende Spiralbahn. Solange v ≪ c ist, bleibt die Umlauffrequenz f_Z = |q|·B / (2π·m) unabhängig vom Radius konstant.",
+      "Beispiel: Durch eine Hall-Sonde aus dotiertem Silizium (n = 1 · 10²² m⁻³, Dicke d = 0,5 mm = 5 · 10⁻⁴ m) fließt der Querstrom I = 2 A in einem Magnetfeld B = 0,5 T. Die Hall-Spannung beträgt U_H = (2 A · 0,5 T) / (1 · 10²² · 1,602 · 10⁻¹⁹ · 5 · 10⁻⁴) ≈ 1,248 mV. In einem Kupferplättchen gleicher Maße (n ≈ 8,5 · 10²⁸ m⁻³) wären es nur winzige 0,15 nV. Beachte für Referate und Ausarbeitungen im Unterricht immer, alle verwendeten Quellen sauber zu belegen und wörtliche Übernahmen als Zitate zu kennzeichnen."
+    ],
+    "takeaway": "Beim Hall-Effekt baut die Lorentzkraft im stromdurchflossenen Plättchen die Spannung U_H = I·B / (n·e·d) auf; Halbleiter eignen sich wegen kleinem n besonders gut als Hall-Sonden.",
+    "formulas": ["U_H = I · B / (n · e · d)", "Zyklotronfrequenz: f_Z = |q| · B / (2π · m)"],
+    "sourceIds": ["lp", "os-hall", "os-lorentz-circ"],
+    "quiz": {
+      "question": "Warum bestehen technische Hall-Sonden zur Magnetfeldmessung aus dotiertem Halbleitermaterial und nicht aus reinem Kupfer?",
+      "answer": "Weil Halbleiter eine viel kleinere Ladungsträgerdichte n haben und nach U_H = I·B / (n·e·d) eine viel größere, gut messbare Hall-Spannung liefern.",
+      "wrong": [
+        "Weil Kupfer ein Diamagnet ist und keine Lorentzkraft erfährt.",
+        "Weil Halbleiter keinen Ohm’schen Widerstand haben."
+      ],
+      "explanation": "Im Nenner von U_H steht n: Je weniger freie Ladungsträger pro Volumen vorhanden sind, desto höher muss bei gleichem Strom ihre Driftgeschwindigkeit sein und desto größer wird U_H."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hall-Sonde und Teilchenbeschleuniger vergleichen",
+      "instruction": "Ordne jedes Prinzip dem passenden Gerät zu.",
+      "categories": [
+        "Hall-Sonde",
+        "Linearbeschleuniger",
+        "Zyklotron"
+      ],
+      "entries": [
+        { "text": "Kräftegleichgewicht F_el = F_L in einem dünnen Halbleiterplättchen erzeugt Querspannung.", "target": 0, "feedback": "Im Gleichgewicht fließt der Strom wieder geradeaus; die Querspannung ist proportional zu B." },
+        { "text": "Teilchen fliegen geradlinig durch immer längere Driftröhren im Takt einer Wechselspannung.", "target": 1, "feedback": "Jeder Spalt beschleunigt erneut; im Innern der Röhren sind die Teilchen feldfrei." },
+        { "text": "Konstante Umlauffrequenz f_Z = q·B / (2π·m) hält Teilchen auf Spiralbahn im Takt.", "target": 2, "feedback": "Zwischen den beiden Duanten beschleunigt das Wechselfeld pro Umlauf zweimal." },
+        { "text": "Erlaubt die direkte punktuelle Messung der magnetischen Flussdichte entlang einer Spulenachse.", "target": 0, "feedback": "Ideal zur Untersuchung von Homogenitätsbereichen (vgl. eA-Experiment)." }
+      ],
+      "conclusion": "Elektrische Felder beschleunigen Ladungen; magnetische Felder biegen Bahnen oder trennen Ladungen quer zum Strom."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Hall-Sonde (d = 0,2 mm, n = 1,2 · 10²² m⁻³) wird mit dem konstanten Querstrom I = 1,5 A betrieben. Berechne die Hall-Spannung bei B = 0,8 T und erkläre, warum man das Plättchen für hohe Empfindlichkeit möglichst dünn wählt.",
+        "hints": ["U_H = I · B / (n · e · d)", "d steht im Nenner der Formel"],
+        "model": "U_H = (1,5 A · 0,8 T) / (1,2 · 10²² m⁻³ · 1,602 · 10⁻¹⁹ C · 2 · 10⁻⁴ m) = 1,2 / 0,3845 ≈ 3,12 mV. Da die Dicke d im Nenner steht, erhöht ein dünneres Plättchen bei gleichem Strom I die Driftgeschwindigkeit v_d der Ladungsträger und vergrößert dadurch die Lorentzkraft und U_H.",
+        "criteria": ["Hall-Spannung 3,12 mV korrekt berechnet", "Einfluss der Dicke d im Nenner erkannt", "Physikalische Erklärung über höhere Driftgeschwindigkeit geliefert"]
+      },
+      "2": {
+        "prompt": "Protonen (m_p = 1,673 · 10⁻²⁷ kg) kreisen in einem Zyklotron mit B = 1,2 T. Berechne die nötige Frequenz der Wechselspannung und erkläre, warum ein klassisches Zyklotron bei sehr hohen Teilchengeschwindigkeiten aus dem Takt gerät.",
+        "hints": ["f_Z = e · B / (2π · m_p)", "Denke an die relativistische Masse-Energie-Zunahme (Lorentzfaktor γ)"],
+        "model": "Die Zyklotronfrequenz beträgt f_Z = (1,602 · 10⁻¹⁹ · 1,2) / (2π · 1,673 · 10⁻²⁷) ≈ 18,29 MHz. Bei Annäherung an die Lichtgeschwindigkeit gilt relativistisch T = 2π · γ · m_0 / (q · B): Mit wachsendem γ nimmt die Umlaufdauer zu, sodass die Teilchen zu spät am Beschleunigungsspalt ankommen und nicht mehr im Takt der festen Frequenz beschleunigt werden.",
+        "criteria": ["Zyklotronfrequenz ≈ 18,3 MHz korrekt berechnet", "Relativistischen Faktor γ in der Umlaufdauer genannt", "Phasenversatz gegenüber konstanter Wechselfrequenz erklärt"]
+      }
+    },
+    "model": "hall",
+    "calculation": "hall"
+  }
+]
