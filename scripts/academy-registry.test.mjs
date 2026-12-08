@@ -466,6 +466,26 @@ test("FOS Politics and Society omits grade 11 and keeps grades 12 and 13", () =>
   }
 });
 
+test("Geography is limited to Mittelschule, Realschule and Gymnasium and omitted at FOS and BOS", () => {
+  const subject = registry.faecher.find((f) => f.id === "geographie");
+  assert.deepEqual(subject.schools, ["mittelschule", "realschule", "gymnasium"]);
+  const trees = atlasTrees();
+  const world = trees.welt.children.flatMap((n) => n.children).find((n) => n.id === "geographie");
+  for (const [school, grades] of [["fos", [11, 12, 13]], ["bos", [12, 13]]]) {
+    assert.equal(matrixRow(matrix(registry, school).nodes, "geographie"), undefined);
+    for (const grade of grades) {
+      assert.ok(!schoolSubject(trees, grade, "geographie")?.children.some((n) => n.school?.id === school));
+      assert.ok(
+        !world.children.some(
+          (n) => n.offerKey === `slot:${school}:${grade}:geographie` || n.offerGroup?.includes(`slot:${school}:${grade}:geographie`),
+        ),
+      );
+    }
+  }
+  const grade11Gym = schoolSubject(trees, 11, "geographie").children.find((n) => n.school?.id === "gymnasium");
+  assert.equal(grade11Gym.pkg.app, "geographie-gymnasium-11");
+});
+
 test("GPG is reachable through all three paths in both lenses, including grades before the standalone subject starts", () => {
   const trees = atlasTrees();
   for (const grade of [5, 6, 7, 8, 9, 10]) {
