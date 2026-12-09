@@ -359,7 +359,7 @@
 			],
 			"explanation": "unless steht im Nebensatz und ersetzt if not; der Hauptsatz bleibt in der Form, die zur Situation passt, also will, would oder ein Modalverb."
 		},
-		"takeaway": "Die Form folgt der Realität: present für reale Folgen, past für Hypothesen, past perfect für verpasste Gelegenheiten; unless heißt wenn nicht. Prüfe immer, ob die Folge logisch aus der Bedingung folgt.",
+		"takeaway": "Die Form folgt der Realität: present für reale Fälle, past für Hypothesen, past perfect für verpasste Gelegenheiten; unless heißt wenn nicht. Prüfe immer, ob die Folge logisch aus der Bedingung folgt.",
 		"practice": [
 			{
 				"prompt": "You will miss the deadline ___ you start earlier. (wenn nicht)",
@@ -490,7 +490,7 @@
 			"1": {
 				"language": "en",
 				"prompt": "Take five sentences from the report, write each one in the active voice with a subject of your choice, then turn it back into the passive and keep the tense; add a by-phrase where the agent matters.",
-				"model": "A group of students measured the waste for two weeks, so the waste was measured for two weeks by a group of students. The school introduced a new system, so a new system was introduced. The canteen sold reusable bottles at the counter, so reusable bottles were sold at the counter. A recycling company took the old containers, so the old containers were taken to a recycling company. The school conference will receive a report, so a report will be presented to the school conference.",
+				"model": "A group of students measured the waste for two weeks, so the waste was measured for two weeks by a group of students. The school introduced a new system, so a new system was introduced. The canteen sold reusable bottles at the counter, so reusable bottles were sold at the counter. The project group took the old containers to a recycling company, so the old containers were taken to a recycling company. The project group will present a report to the school conference, so a report will be presented to the school conference.",
 				"criteria": [
 					"Alle fünf Sätze stehen am Ende im Passiv und behalten die Zeitform der Vorlage.",
 					"Ein Satz nennt das Agens in der by-Phrase, die anderen bleiben ohne Person.",
