@@ -1019,7 +1019,7 @@ export const gibbsRechnenGen: ExerciseGenerator = {
   id: "c12-gibbs-rechnen",
   make(rng, level) {
     const reactions = [
-      { label: "Kalkbrennen: CaCO₃(s) → CaO(s) + CO₂(g)", dH: 178.0, dS: 160.5 },
+      { label: "Kalkbrennen: CaCO₃(s) → CaO(s) + CO₂(g)", dH: 178.3, dS: 160.5 },
       { label: "Ammoniaksynthese: N₂(g) + 3 H₂(g) → 2 NH₃(g)", dH: -92.2, dS: -198.7 },
       { label: "Boudouard-Reaktion: C(s) + CO₂(g) → 2 CO(g)", dH: 172.5, dS: 175.9 },
     ];

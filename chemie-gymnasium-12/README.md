@@ -11,7 +11,7 @@ Jede Lektion verbindet eine schülernahe Erklärung mit gerechnetem Beispiel, ei
 
 ```sh
 npm ci
-npm run dev         # http://localhost:5372/chemie-gymnasium-12/
+npm run dev         # http://localhost:5374/chemie-gymnasium-12/
 npx tsc --noEmit
 npm test
 npm run build

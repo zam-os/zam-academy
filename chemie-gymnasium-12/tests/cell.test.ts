@@ -3,6 +3,10 @@ import cell from "../cell.json";
 import coverage from "../coverage.json";
 import mapping from "../replaces-de-by.json";
 import contract from "./fixtures/public-contract.json";
+import legacyGleichgewicht from "./fixtures/de-by-gymnasium-12-chemie-chemisches-gleichgewicht-massenwirkungsgesetz-le-chatelier-kvt.json";
+import legacyElektrochemie from "./fixtures/de-by-gymnasium-12-chemie-elektrochemie-galvanische-zelle-nernst-gleichung-elektrolyse-kvt.json";
+import legacySaeureBase from "./fixtures/de-by-gymnasium-12-chemie-saeure-base-gleichgewichte-ph-wert-titration-puffer-kvt.json";
+import legacyKomplexe from "./fixtures/de-by-gymnasium-13-chemie-komplexchemie-ligandenfeldtheorie-chelate-haemoglobin-kvt.json";
 import { ALL_LESSONS } from "../src/curriculum";
 import { lessonLink, ZAM_CELL_ID } from "../src/zam/zam-link";
 
@@ -20,6 +24,7 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
     const allIds = [...atomIds, ...cards.map((item) => item.id)];
     expect(new Set(allIds).size).toBe(allIds.length);
     expect(new Set(cards.map((card) => card.slug)).size).toBe(cards.length);
+    expect(cell.atoms[0].id.slice(10, 13)).not.toBe("000");
 
     for (const [index, atom] of cell.atoms.entries()) {
       const lesson = ALL_LESSONS[index];
@@ -85,6 +90,16 @@ describe("Published cell contract and proposal-only legacy mapping", () => {
     expect(mapping.sources).toHaveLength(4);
     expect(mapping.rows).toHaveLength(16);
     expect(new Set(mapping.rows.map((row) => row.de_by_id)).size).toBe(mapping.rows.length);
+
+    const legacyIds = [
+      legacyGleichgewicht,
+      legacyElektrochemie,
+      legacySaeureBase,
+      legacyKomplexe,
+    ].flatMap((legacyCell) =>
+      legacyCell.atoms.flatMap((atom) => atom.practice_items.map((item) => item.id)),
+    );
+    expect([...mapping.rows.map((row) => row.de_by_id)].sort()).toEqual([...legacyIds].sort());
 
     expect("retired_items" in cell).toBe(false);
     expect(cards.every((card) => !("replaces" in card))).toBe(true);

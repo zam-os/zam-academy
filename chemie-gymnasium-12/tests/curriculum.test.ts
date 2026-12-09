@@ -125,11 +125,11 @@ describe("The two LehrplanPLUS paths (gA & eA)", () => {
       ),
     ).toBeCloseTo(-890.3);
     expect(mesomerieEnergyKjMol(-360, -208)).toBe(152);
-    expect(massActionQuotient([{ c: 1.2, nu: 2 }], [{ c: 0.2, nu: 1 }, { c: 0.4, nu: 1 }])).toBeCloseTo(18);
+    expect(massActionQuotient([{ c: 1.4, nu: 2 }], [{ c: 0.2, nu: 1 }, { c: 0.2, nu: 1 }])).toBeCloseTo(49);
     expect(molarSolubility(1.8e-10, "AB")).toBeCloseTo(1.3416e-5, 8);
     expect(standardCellVoltage(0.34, -0.76)).toBeCloseTo(1.1);
     expect(nernstPotential(0.34, 2, 0.01)).toBeCloseTo(0.281, 3);
-    expect(gibbsFreeEnthalpyKj(178.0, 160.5, 298)).toBeCloseTo(130.17, 1);
-    expect(tippingTempK(178.0, 160.5)).toBeCloseTo(1109.03, 1);
+    expect(gibbsFreeEnthalpyKj(178.3, 160.5, 298)).toBeCloseTo(130.47, 1);
+    expect(tippingTempK(178.3, 160.5)).toBeCloseTo(1110.9, 1);
   });
 });

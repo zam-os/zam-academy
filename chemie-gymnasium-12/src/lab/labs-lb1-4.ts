@@ -573,7 +573,7 @@ function makeLabsLb1To4(): Record<LabKind, LabDefinition> {
       intro: "Untersuche Koordinationspolyeder, die Elektronenbilanz und den Entropiegewinn beim Chelatliganden EDTA.",
       params: [
         { type: "choice", key: "idx", label: "Komplexverbindung", value: 2, options: COMPLEX_EXAMPLES.map((c, i) => ({ value: i, label: `${c.formula} · ${c.name}` })) },
-        { type: "choice", key: "chelate", label: "Ligandenvergleich", value: 0, options: [{ value: 0, label: "6 einzähnige H₂O-Liganden" }, { value: 1, label: "1 sechszähniges EDTA⁴⁻-Ion" }] },
+        { type: "choice", key: "chelate", label: "Ligandenvergleich", value: 0, options: [{ value: 0, label: "6 einzähnige Liganden (z. B. NH₃)" }, { value: 1, label: "1 sechszähniges EDTA⁴⁻-Ion" }] },
       ],
       readouts: [
         {
@@ -615,9 +615,9 @@ function makeLabsLb1To4(): Record<LabKind, LabDefinition> {
             ? text(375, 198, "[M(H₂O)₆] + EDTA⁴⁻ → [M(EDTA)] + 6 H₂O", "lab-text-small", "middle") +
               rect(290, 214, 170, 28, "lab-fill-ok", 'rx="6"') +
               text(375, 232, "2 Teilchen → 7 Teilchen (ΔS ≫ 0)", "lab-text-ok", "middle")
-            : text(375, 198, "6 einzähnige Liganden tauschen einzeln", "lab-text-small", "middle") +
+            : text(375, 198, "[M(H₂O)₆] + 6 L → [ML₆] + 6 H₂O", "lab-text-small", "middle") +
               rect(290, 214, 170, 28, "lab-box", 'rx="6"') +
-              text(375, 232, "2 Teilchen → 2 Teilchen (ΔS ≈ 0)", "lab-text-small", "middle");
+              text(375, 232, "7 Teilchen → 7 Teilchen (ΔS ≈ 0)", "lab-text-small", "middle");
           return (
             open("Komplexverbindung & Chelateffekt") +
             text(260, 26, `${c.formula} · ${c.name}`, "lab-text", "middle") +

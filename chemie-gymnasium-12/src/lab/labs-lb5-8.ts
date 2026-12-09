@@ -134,7 +134,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
       params: [
         { type: "choice", key: "sys", label: "Thermodynamisches System", value: 0, options: [{ value: 0, label: "Offenes System (Becherglas)" }, { value: 1, label: "Geschlossenes System (beweglicher Kolben)" }, { value: 2, label: "Isoliertes System (Kalorimeter)" }] },
         { type: "range", key: "nFuel", label: "Verbrannte Stoffmenge n", unit: "mol", min: 0.01, max: 0.04, step: 0.01, value: 0.01, digits: 2 },
-        { type: "choice", key: "fuel", label: "Molekülbau", value: 0, options: [{ value: 0, label: "Alkan (unpolar, C–C / C–H)" }, { value: 1, label: "Alkohol (teiloxidiert, C–O / O–H)" }] },
+        { type: "choice", key: "fuel", label: "Molekülbau", value: 0, options: [{ value: 0, label: "Methan (CH₄, unpolar)" }, { value: 1, label: "Methanol (CH₃OH, teiloxidiert)" }] },
       ],
       readouts: [
         {
@@ -144,7 +144,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           digits: 1,
           emphasis: true,
           compute: (v) => {
-            const dH = v.fuel === 0 ? -890 : -650;
+            const dH = v.fuel === 0 ? -890.3 : -726;
             return (-dH * v.nFuel * 1000) / (250 * 4.18);
           },
         },
@@ -180,8 +180,8 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
             rect(295, 250 - tempH, 12, tempH, "lab-thermo", 'rx="5"') +
             text(324, 146, `ΔT = +${fmt(dT, 1)} K`, "lab-text-big", "start") +
             text(324, 176, `n = ${fmt(v.nFuel, 2)} mol`, "lab-text-small", "start") +
-            text(324, 200, v.fuel === 0 ? "Alkan: rein C–C/C–H" : "Alkohol: polare C–O/O–H", "lab-text-small", "start") +
-            text(324, 224, `Rechnerisch: ΔH = ${fmt(calorimetryEnthalpyKjMol(250, dT, v.nFuel), 0)} kJ/mol`, "lab-text-ok", "start") +
+            text(324, 200, v.fuel === 0 ? "Methan (−890,3): unpolare C–H" : "Methanol (−726): polare C–O/O–H", "lab-text-small", "start") +
+            text(324, 224, `ΔH = ${fmt(calorimetryEnthalpyKjMol(250, dT, v.nFuel), 0)} kJ/mol`, "lab-text-ok", "start") +
             text(260, 318, "Höherer H-Anteil ergibt größere Verbrennungswärme.", "lab-text-small", "middle") +
             "</svg>"
           );
@@ -302,7 +302,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
       ],
       readouts: [
         { key: "odp", label: "Ozonabbaupotential (ODP)", emphasis: true, compute: (v) => (v.sub === 0 ? "Hoch (1,0): Cl• baut O₃ katalytisch ab" : "0 (kein Chlor/Brom im Molekül)") },
-        { key: "gwp", label: "Treibhauspotential (GWP₁₀₀) & Lebensdauer", compute: (v) => ["GWP ~ 10.900 · ~100 Jahre", "GWP ~ 6.600 · > 10.000 Jahre", "GWP < 1 · wenige Tage (Abbau durch OH•)"][v.sub] },
+        { key: "gwp", label: "Treibhauspotential (GWP₁₀₀) & Lebensdauer", compute: (v) => ["GWP ~ 10 900 · ~100 Jahre", "GWP ~ 6 630 · > 10 000 Jahre", "GWP < 1 · wenige Tage (Abbau durch OH•)"][v.sub] },
       ],
       goals: [
         { id: "strat", text: "FCKW in der Stratosphäre (≥ 25 km, UV-C) aktivieren", check: (v) => v.sub === 0 && v.alt >= 25 },
@@ -319,7 +319,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
             rect(34, 48, 200, 110, "lab-fill-c", 'rx="8"') +
             rect(34, 158, 200, 110, "lab-fill-a", 'rx="8"') +
             text(134, 72, "Stratosphäre (UV-C, O₃)", "lab-text-small", "middle") +
-            text(134, 248, "Troposphäre (Wetter)", "lab-text-small", "middle") +
+            text(134, 180, "Troposphäre (Wetter)", "lab-text-small", "middle") +
             circle(134, layerY, 12, "lab-atom-cl") +
             text(134, layerY + 4, `${v.alt}`, "lab-atom-label", "middle") +
             rect(256, 48, 232, 220, clActive ? "lab-fill-bad" : "lab-panel", 'rx="10"') +
@@ -879,7 +879,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
                 : v.tempC <= 500 && v.pBar >= 200
                   ? "Technischer Kompromiss (400–500 °C, ≥ 200 bar, Fe-Katalysator)"
                   : "Ausbeute sinkt bei noch höherer Temperatur"
-              : "Steigendes CO₂ verschiebt zur H₃O⁺-Seite (Ozeanversauerung); Erwärmung setzt CO₂ wieder frei.",
+              : "Mehr CO₂ → Ozean saurer; Erwärmung gast CO₂ wieder aus.",
         },
       ],
       goals: [
@@ -892,7 +892,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           if (v.sys === 1) {
             return (
               open("Ozean-CO₂-Gleichgewicht") +
-              text(260, 28, "CO₂(atm) ⇌ CO₂(aq) + H₂O ⇌ H₂CO₃ ⇌ HCO₃⁻ + H₃O⁺", "lab-text-small", "middle") +
+              text(260, 28, "CO₂(atm) ⇌ CO₂(aq); CO₂(aq) + 2 H₂O ⇌ HCO₃⁻ + H₃O⁺", "lab-text-small", "middle") +
               rect(46, 62, 428, 96, "lab-mix-gas", 'rx="10"') +
               text(260, 102, "Atmosphäre: CO₂-Anstieg treibt Lösung ins Meer", "lab-text", "middle") +
               rect(46, 162, 428, 122, "lab-water", 'rx="10"') +
@@ -1233,7 +1233,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           label: "Reaktion",
           value: 0,
           options: [
-            { value: 0, label: "Kalkbrennen: ΔH = +178,0 kJ/mol, ΔS = +160,5 J/(mol·K)" },
+            { value: 0, label: "Kalkbrennen: ΔH = +178,3 kJ/mol, ΔS = +160,5 J/(mol·K)" },
             { value: 1, label: "Ammoniaksynthese: ΔH = −92,2 kJ/mol, ΔS = −198,7 J/(mol·K)" },
             { value: 2, label: "Boudouard: ΔH = +172,5 kJ/mol, ΔS = +175,9 J/(mol·K)" },
           ],
@@ -1249,7 +1249,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           emphasis: true,
           compute: (v) => {
             const p = [
-              { dH: 178.0, dS: 160.5 },
+              { dH: 178.3, dS: 160.5 },
               { dH: -92.2, dS: -198.7 },
               { dH: 172.5, dS: 175.9 },
             ][v.rxn];
@@ -1263,7 +1263,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           digits: 0,
           compute: (v) => {
             const p = [
-              { dH: 178.0, dS: 160.5 },
+              { dH: 178.3, dS: 160.5 },
               { dH: -92.2, dS: -198.7 },
               { dH: 172.5, dS: 175.9 },
             ][v.rxn];
@@ -1280,7 +1280,7 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
         handles: { tempK: { x: "tempK", drag: (p) => ({ tempK: GIBBS_PLOT.invX(p.x) }) } },
         render(v, r) {
           const p = [
-            { dH: 178.0, dS: 160.5 },
+            { dH: 178.3, dS: 160.5 },
             { dH: -92.2, dS: -198.7 },
             { dH: 172.5, dS: 175.9 },
           ][v.rxn];
@@ -1337,9 +1337,9 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
             (charging
               ? arrow(340, 158, 180, 158, "lab-side-b", 3) + text(260, 146, "Laden: Li⁺ ←", "lab-text-b", "middle")
               : arrow(180, 158, 340, 158, "lab-side-ok", 3) + text(260, 146, "Entladen: Li⁺ →", "lab-text-ok", "middle")) +
-            rect(180, 210, 160, 22, "lab-chip", 'rx="6"') +
-            rect(180, 210, (160 * v.soc) / 100, 22, "lab-bar-ok", 'rx="6"') +
-            text(260, 226, `SoC: ${v.soc} %`, "lab-atom-label", "middle") +
+            rect(180, 200, 160, 18, "lab-chip", 'rx="6"') +
+            rect(180, 200, (160 * v.soc) / 100, 18, "lab-bar-ok", 'rx="6"') +
+            text(260, 238, `Ladezustand (SoC): ${v.soc} %`, "lab-text-small", "middle") +
             text(260, 276, String(r.poles), "lab-text", "middle") +
             text(260, 320, String(r.loss), "lab-text-small", "middle") +
             "</svg>"

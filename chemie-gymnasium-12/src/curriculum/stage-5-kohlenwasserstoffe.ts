@@ -72,7 +72,7 @@ export const KOHLENWASSERSTOFFE: Stage = {
             cc("Wie prüfst du eine im Internet gefundene Statistik zur Rohstoffreichweite?", "Über die angegebene Primärquelle, das Erscheinungsjahr und eine mögliche Interessenbindung der herausgebenden Organisation.", ["Durch Abzählen der Ausrufezeichen in der Überschrift.", "Über die Schriftgröße des Diagramms."], "Urheberschaft, Methodik und Aktualität entscheiden über die Verlässlichkeit einer Quelle.", "Was gehört zur Quellenkritik?"),
           ],
           [
-            cc("Warum hat Erdgas (vorwiegend CH₄) bei gleicher freiwerdender Verbrennungsenergie geringere CO₂-Emissionen als Steinkohle?", "Methan enthält pro C-Atom vier H-Atome (hohe Wasserbildungsenthalpie), Steinkohle dagegen viel Kohlenstoff und kaum Wasserstoff.", ["Methan verbrennt endotherm und nimmt CO₂ auf.", "Steinkohle enthält überwiegend Stickstoff statt Kohlenstoff."], "Bei der Oxidation von H₂O wird Energie ohne CO₂-Bildung gewonnen, was die CO₂-Intensität je Megajoule senkt.", "Vergleiche das H : C-Verhältnis."),
+            cc("Warum hat Erdgas (vorwiegend CH₄) bei gleicher freiwerdender Verbrennungsenergie geringere CO₂-Emissionen als Steinkohle?", "Methan enthält pro C-Atom vier H-Atome (hohe Wasserbildungsenthalpie), Steinkohle dagegen viel Kohlenstoff und kaum Wasserstoff.", ["Methan verbrennt endotherm und nimmt CO₂ auf.", "Steinkohle enthält überwiegend Stickstoff statt Kohlenstoff."], "Bei der Oxidation von Wasserstoff zu Wasser (H₂O) wird Energie ohne CO₂-Bildung gewonnen, was die CO₂-Intensität je Megajoule senkt.", "Vergleiche das H : C-Verhältnis."),
             cc("Weshalb löst „Bio-Kunststoff“ aus Maisstärke allein nicht alle Umweltprobleme konventioneller Kunststoffe?", "Anbau beansprucht Agrarflächen und Dünger, und nicht jeder biobasierte Kunststoff ist überall rasch biologisch abbaubar.", ["Weil Pflanzen gar kein CO₂ aufnehmen.", "Weil Biokunststoffe zwingend giftige Schwermetalle enthalten."], "Biobasiert (Rohstoffherkunft) und biologisch abbaubar (Entsorgungsverhalten) sind zwei verschiedene Eigenschaften.", "Trenne Rohstoffherkunft von Abbaubarkeit."),
           ],
         ),
@@ -344,7 +344,7 @@ export const KOHLENWASSERSTOFFE: Stage = {
       title: "Induktive und mesomere Effekte: Acidität, Basizität und Dirigierung (eA)",
       subtitle: "+I/−I-Effekt · +M/−M-Effekt · Ladungsstabilisierung · ortho/para vs. meta",
       bindings: B_EA,
-      why: "Warum ist Trichloressigsäure über zehntausendmal stärker als Essigsäure, und Anilin tausendmal schwächer basisch als Cyclohexylamin? Elektronenschiebende und -ziehende Effekte erklären Reaktivität und Säure-Base-Stärke zugleich.",
+      why: "Warum ist Trichloressigsäure über zehntausendmal stärker als Essigsäure, und Anilin rund eine Million Mal schwächer basisch als Cyclohexylamin? Elektronenschiebende und -ziehende Effekte erklären Reaktivität und Säure-Base-Stärke zugleich.",
       html: `<p>Substituenten verändern die Elektronendichte im benachbarten Kohlenstoffgerüst oder am aromatischen Ring über zwei Mechanismen:</p>
 <ul>
 <li><strong>Induktive Effekte (+I / −I entlang der σ-Bindungen):</strong> Elektronegative Gruppen (z. B. –Cl, –F, –NO₂) ziehen Bindungselektronen an (<strong>−I-Effekt</strong>). Alkylgruppen (z. B. –CH₃, –C₂H₅) wirken im Vergleich zu Wasserstoff schwach elektronenschiebend (<strong>+I-Effekt</strong>).</li>
@@ -352,18 +352,18 @@ export const KOHLENWASSERSTOFFE: Stage = {
 </ul>
 <p><strong>Acidität und Basizität vergleichen:</strong></p>
 <ul>
-<li><strong>Säurestärke steigt</strong>, wenn −I- oder −M-Effekte die negative Ladung der konjugierten Base (Anion) nach Deprotonierung verteilen und stabilisieren (z. B. Ethanol pK<sub>S</sub> ≈ 16 &gt; Phenol pK<sub>S</sub> ≈ 10 durch −M-Delokalisierung im Phenolat-Ion; Essigsäure pK<sub>S</sub> = 4,76 &gt; Chloressigsäure pK<sub>S</sub> = 2,86 durch −I-Effekt des Cl-Atoms).</li>
+<li><strong>Säurestärke steigt</strong>, wenn die negative Ladung der konjugierten Base (Anion) nach Deprotonierung durch mesomere Delokalisierung (z. B. Phenolat-Ion, obwohl –OH am Aromaten ein +M-Substituent ist: Ethanol pK<sub>S</sub> ≈ 16 &gt; Phenol pK<sub>S</sub> ≈ 10) oder durch zusätzliche elektronenziehende −I-/−M-Substituenten stabilisiert wird (z. B. Essigsäure pK<sub>S</sub> = 4,76 &gt; Chloressigsäure pK<sub>S</sub> = 2,86 durch −I-Effekt des Cl-Atoms).</li>
 <li><strong>Basenstärke steigt</strong>, wenn das freie Elektronenpaar gut verfügbar ist (+I-Effekt verstärkt, z. B. Ethylamin &gt; Ammoniak), und <strong>sinkt</strong> stark, wenn es per +M-Effekt in den Ring wegdelokalisiert wird (Anilin deutlich schwächer basisch als Cyclohexylamin).</li>
 </ul>
 <p>Am Aromaten steuern Erstsubstituenten die <strong>Zweitsubstitution</strong>: Elektronenschiebende <strong>+I/+M-Gruppen</strong> aktivieren den Ring und dirigieren überwiegend in <strong>ortho- und para-Stellung</strong>; stark ziehende <strong>−I/−M-Gruppen</strong> desaktivieren ihn und lenken in <strong>meta-Stellung</strong>. Halogene bilden eine Ausnahme: −I desaktiviert den Ring insgesamt, ihr +M-Effekt dirigiert dennoch ortho/para.</p>
 <div class="example"><strong>Beispiel</strong><p>Phenol (pK<sub>S</sub> ≈ 10) gibt sein Proton millionenfach leichter ab als Cyclohexanol (pK<sub>S</sub> ≈ 16), weil die negative Ladung des Phenolat-Ions über vier Grenzstrukturen in die ortho- und para-Positionen des Benzolrings delokalisiert wird. Umgekehrt verliert Anilin genau durch diese Delokalisierung des N-Elektronenpaars an Basizität.</p></div>
-<div class="merke">Stabilisierung eines Anions (−I/−M) erhöht die Säurestärke; Delokalisierung eines freien Elektronenpaars in einen Ring senkt die Basenstärke. +I/+M dirigieren ortho/para, −M (z. B. –NO₂) meta.</div>`,
+<div class="merke">Anionstabilisierung (durch mesomere Ladungsdelokalisierung im Anion oder −I-/−M-Substituenten) erhöht die Säurestärke; Delokalisierung eines freien Elektronenpaars in einen Ring senkt die Basenstärke. +I/+M dirigieren ortho/para, −M (z. B. –NO₂) meta.</div>`,
       diagram: triDiagram("I- und M-Effekte auf Säuren, Basen und Ringe", [
         ["Induktiv (σ)", "+I vs. −I-Effekt", "Alkylschiebung (+I) vs. elektronegativer Zug (−I, z. B. Cl).", "arrow-down", "Cl–CH₂–COOH", "stärker sauer"],
         ["Mesomer (π)", "+M vs. −M-Effekt", "Delokalisierung verändert Säure-/Basenstärke und Grenzformeln.", "ring", "Phenolat: 4 Formeln", "Ladung verteilt"],
         ["Zweitangriff", "ortho/para vs. meta", "+I/+M dirigiert ortho/para; −M lenkt nach meta.", "bars", "–OH, –CH₃ → o/p", "–NO₂, –CHO → m"],
       ]),
-      rule: "−I/−M-Effekte stabilisieren Anionen (höhere Acidität); Verfügbarkeit des freien Elektronenpaars steuert die Basizität. +I/+M dirigieren ortho/para, −M dirigiert meta.",
+      rule: "Mesomere Delokalisierung im Anion sowie −I-/−M-Substituenten stabilisieren konjugierte Basen (höhere Acidität); Delokalisierung des freien Elektronenpaars senkt die Basizität. +I/+M dirigieren ortho/para, −M dirigiert meta.",
       terms: [
         ["+I / −I-Effekt", "Elektronen schiebend/ziehend entlang σ-Bindungen", "klingt nach wenigen Bindungen stark ab"],
         ["+M / −M-Effekt", "Elektronenliefernd/-ziehend über π-Konjugation", "wirkt in ortho- und para-Position besonders stark"],

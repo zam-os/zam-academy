@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "curriculum": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/pug/grundlegend",
+  "curriculum_sha256": "7affc0d848dc13bb33c656691fa3385f838ff0cae5d75e08abdea0976dd06b94",
+  "curriculum_ea": "https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/12/pug/erhoeht",
+  "curriculum_ea_sha256": "23540e8e2bfd02aaeba230aeacdb53fd4fd039ce06b75ae47fb0914ca7dc02b9",
+  "checked": "2026-12-09",
+  "school_type": "gymnasium",
+  "grade": 12,
+  "subject": "pug",
+  "tracks": {
+    "gA": "grundlegendes Anforderungsniveau (Lernbereiche 1 bis 4)",
+    "eA": "erhöhtes Anforderungsniveau (Lernbereiche 1 bis 5, mit LB 3 Theorien und Utopien)"
+  },
+  "scope": "Politik und Gesellschaft 12 Gymnasium (LehrplanPLUS Bayern): beide Fachlehrpläne in 48 Lektionen – 28 gemeinsame Lektionen für gA und eA sowie 20 Vertiefungen nur für das eA. Die Stufen des Lernpfads folgen der LB-Gliederung des eA; im gA entsprechen Stufe 4 und 5 den Lernbereichen 3 und 4.",
+  "optional_lessons": [],
+  "rows": [
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 1,
+      "competence": "erfassen zentrale sicherheitspolitische Herausforderungen des 21. Jahrhunderts, um die internationale Rolle Deutschlands und die Bedeutung der Bundeswehr als Parlamentsarmee zu beurteilen.",
+      "lessons": [
+        "pg12-sicherheit-herausforderungen",
+        "pg12-aussenpolitik-mittel-motive",
+        "pg12-bundeswehr-parlamentsarmee"
+      ],
+      "status": "implemented",
+      "evidence": "Herausforderungen, internationale Rolle Deutschlands und die Parlamentsarmee werden in drei Lektionen mit Wirkungskette, Mittel-Faktoren-Vergleich und Einsatz-Prüfer erarbeitet."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 2,
+      "competence": "vergleichen verschiedene Friedensdefinitionen, um zu einem differenzierten Verständnis des Friedensbegriffs zu gelangen und einen Einblick in politikwissenschaftliche Diskussionen zu bekommen.",
+      "lessons": [
+        "pg12-friedensbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-friedensbegriff vergleicht negativen und positiven Frieden (Galtung) sowie Frieden als Prozess (Senghaas) mit Spektrum-Schaubild und Zuordnungswerkstatt."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 3,
+      "competence": "gewinnen anhand konkreter Beispiele einen Überblick über zentrale Herausforderungen für Frieden und Sicherheit im 21. Jahrhundert sowie deren Wechselwirkungen, um die zentrale Bedeutung eines umfassenden Sicherheitsbegriffs für die internationale Konfliktbearbeitung nachzuvollziehen.",
+      "lessons": [
+        "pg12-sicherheit-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-sicherheit-herausforderungen zeigt Staatszerfall, Terrorismus, Klimawandel, Ressourcenknappheit und Migration in einer Wirkungskette und den umfassenden Sicherheitsbegriff (ressortgemeinsamer Ansatz, Nationale Sicherheitsstrategie)."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 4,
+      "competence": "untersuchen (z. B. ausgehend von einem meinungsbildenden Zeitungstext) an einem aktuellen Beispiel Mittel bundesdeutscher Außenpolitik, um wesentliche Motive und Einflussfaktoren zu begreifen und deren Beitrag zu Frieden und Sicherheit ggf. in Form eines Leserbriefs oder Forumsbeitrags zu beurteilen.",
+      "lessons": [
+        "pg12-aussenpolitik-mittel-motive"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-aussenpolitik-mittel-motive untersucht einen eigens verfassten Kommentar zu Sanktionen auf Mittel und Einflussfaktoren; Kriterienkatalog und Level-2-Aufgabe führen zum Leserbrief."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 5,
+      "competence": "setzen sich mit Beispielen hybrider Maßnahmen zur Interessendurchsetzung auseinander, um mögliche Kriterien zu deren Einstufung als Auffälligkeiten, Bedrohungen oder Krieg zu diskutieren.",
+      "lessons": [
+        "pg12-hybride-bedrohungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-hybride-bedrohungen erläutert hybride Bedrohungen und die drei Einstufungskriterien; das Einstufungs-Labor lässt Auffälligkeit, Bedrohung und Kriegsschwelle erkunden."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 6,
+      "competence": "setzen sich mit einem aktuellen Auslandseinsatz der Bundeswehr als Beitrag zu Frieden und Sicherheit in der Welt auseinander (z. B. Befragung einer Zeitzeugin bzw. eines Zeitzeugen oder einer Expertin bzw. eines Experten) und verschaffen sich einen Überblick über die rechtlichen Grundlagen für Bundeswehreinsätze im In- und Ausland, um die besondere Bedeutung der demokratischen Legitimation der Bundeswehr als sogenannte Parlamentsarmee wertzuschätzen.",
+      "lessons": [
+        "pg12-bundeswehr-parlamentsarmee"
+      ],
+      "status": "supported",
+      "evidence": "Rechtsgrundlagen (Art. 24, 35, 87a, 115a GG, Out-of-Area-Urteil 1994, ParlBG) und Parlamentsvorbehalt werden mit Labor und Werkstatt erarbeitet; die Befragung einer Zeitzeugin oder eines Experten zu einem aktuellen Einsatz findet im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 7,
+      "competence": "erarbeiten anhand konkreter Beispiele (z. B. des zivilen Friedensdienstes) Ablauf, Methoden und Ziele ziviler Konfliktbearbeitung, erkennen diese als einen weiteren Baustein der deutschen Friedens- und Sicherheitspolitik und reflektieren eigene Handlungsmöglichkeiten.",
+      "lessons": [
+        "pg12-zivile-konfliktbearbeitung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-zivile-konfliktbearbeitung erarbeitet Ablauf (Reihenfolge-Werkstatt), Methoden und Ziele ziviler Konfliktbearbeitung am Zivilen Friedensdienst und eigene Handlungsmöglichkeiten."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 1,
+      "competence": "erkennen die Bedeutung der europäischen Einigung für ein friedliches und demokratisches Zusammenleben in Europa, um das europäische Projekt wertzuschätzen und an der Umsetzung der europäischen Idee mitzuwirken.",
+      "lessons": [
+        "pg12-europaeische-einigung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-europaeische-einigung verfolgt die Einigung von der Schuman-Erklärung bis Lissabon als Friedens- und Demokratieprojekt mit Zeitstrahl und Mitgestaltungsperspektive."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 2,
+      "competence": "vergleichen eigene Erfahrungen mit der EU und aktuelle Umfragen, z. B. Eurobarometer, um den Einfluss der Europäischen Union auf ihre Lebenswelt zu erfassen und ggf. in Form eines Schaubilds zu präsentieren.",
+      "lessons": [
+        "pg12-eu-lebenswelt"
+      ],
+      "status": "supported",
+      "evidence": "pg12-eu-lebenswelt verbindet EU-Regeln im Alltag mit der quellenkritischen Lektüre des Eurobarometers und plant ein Schaubild; aktuelle Umfragewerte recherchieren die Lernenden selbst (keine Zahlen aus der App)."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 3,
+      "competence": "analysieren grundlegende Texte zur EU (z. B. Präambel des Vertrags von Lissabon), um das Selbstverständnis der EU als Wertegemeinschaft zu erkennen.",
+      "lessons": [
+        "pg12-eu-wertegemeinschaft"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-wertegemeinschaft analysiert Präambel und den wortgetreuen Auszug aus Art. 2 EUV sowie die Grundrechtecharta zum Selbstverständnis als Wertegemeinschaft."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 4,
+      "competence": "informieren sich (z. B. anhand von Infografiken) über den institutionellen Aufbau der EU nach dem Vertrag von Lissabon, um das Zusammenwirken von intergouvernementaler und supranationaler Ebene nachzuvollziehen.",
+      "lessons": [
+        "pg12-eu-institutionen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-institutionen stellt Parlament, Kommission, Europäischen Rat und Rat der EU im Organigramm dar und unterscheidet supranationale und intergouvernementale Ebene."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 5,
+      "competence": "diskutieren an einem konkreten Beispiel Chancen und Probleme einer Europäisierung des Rechts und analysieren den Prozess der Rechtsetzung in der EU mit dem Ziel, die Wechselwirkung zwischen EU und Nationalstaaten zu reflektieren.",
+      "lessons": [
+        "pg12-eu-rechtsetzung",
+        "pg12-europaeisierung-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Rechtsakte nach Art. 288 AEUV, ordentliches Gesetzgebungsverfahren und doppelte Mehrheit (Labor) sowie Chancen und Probleme der Europäisierung am Asyl- und Umweltrecht."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 6,
+      "competence": "beurteilen unter Zuhilfenahme von aktuellen Beispielen Strukturen, Möglichkeiten und Grenzen einer Gemeinsamen Außen- und Sicherheitspolitik der EU und wägen dabei ab, inwieweit sich die EU als einflussreicher Akteur in der internationalen Politik positionieren kann.",
+      "lessons": [
+        "pg12-gasp-gsvp"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-gasp-gsvp beurteilt Strukturen (Hoher Vertreter, Art. 31 und 42 EUV), Möglichkeiten und Grenzen der GASP; das Abstimmungslabor zeigt Veto und konstruktive Enthaltung."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 7,
+      "competence": "beurteilen Vorschläge zur weiteren Demokratisierung der EU, um (z. B. in einem Leserbrief oder einem Forumsbeitrag) differenziert Stellung zur aktuellen Reformdiskussion zu beziehen.",
+      "lessons": [
+        "pg12-eu-demokratisierung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-demokratisierung prüft transnationale Listen, Direktwahl der Kommissionsspitze, Struktur der Kommission und Bürgerentscheid mit Kriterienkatalog bis zum Forumsbeitrag."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 8,
+      "competence": "vergleichen (z. B. mithilfe der Szenariotechnik) verschiedene Szenarien zur künftigen Entwicklung der EU, um vor dem Hintergrund aktueller Herausforderungen Strategien für ein zukunftsfähiges Europa zu diskutieren und ggf. in einer Rede zur Zukunft des Projekts Europa zu entwerfen.",
+      "lessons": [
+        "pg12-eu-zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-zukunftsszenarien vermittelt die Szenariotechnik (Kriterienkatalog, Trichter) und die fünf Szenarien des Weißbuchs; Level 2 entwirft eine Rede zur Zukunft Europas."
+    },
+    {
+      "track": "gA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 9,
+      "competence": "reflektieren die Bedeutung der Unterstützung der Bürgerinnen und Bürger für das europäische Projekt, um Maßnahmen für die Förderung eines europäischen Bewusstseins zu entwickeln.",
+      "lessons": [
+        "pg12-europaeisches-bewusstsein"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-europaeisches-bewusstsein reflektiert Legitimität durch Bürgerunterstützung und entwickelt Maßnahmen wie Erasmus+, Schulpartnerschaften und Begegnungen."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 1,
+      "competence": "untersuchen Ausprägungen von Diktatur und Demokratie, um die Gefahren antidemokratischer Entwicklungen zu identifizieren und ihre demokratische Grundhaltung zu festigen.",
+      "lessons": [
+        "pg12-systeme-indizes",
+        "pg12-dimensionen-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Ausprägungen von Demokratie und Diktatur werden über Kriterien, Indizes und die sechs Herrschaftsdimensionen untersucht; Gefahren antidemokratischer Entwicklungen werden benannt."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 2,
+      "competence": "arbeiten aus einer Darstellung zu politischen Systemen der Welt (z. B. Freedom House Map oder Bertelsmann Transformationsindex) wesentliche Kriterien als Grundlage einer vergleichenden Betrachtung politischer Systeme heraus, um sich einen Überblick über Verbreitung und Ausprägung von Demokratien weltweit zu verschaffen.",
+      "lessons": [
+        "pg12-systeme-indizes"
+      ],
+      "status": "supported",
+      "evidence": "pg12-systeme-indizes arbeitet die Kriterien von Freedom House und BTI heraus (Status-Rechner, Kriterienkatalog); die aktuelle Weltkarte werten die Lernenden auf den Herausgeberseiten aus."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 3,
+      "competence": "untersuchen anhand der Dimensionen von Herrschaft aktuelle Beispiele politischer Systeme, um sie begründet den Herrschaftsformen Demokratie und Diktatur zuzuordnen und ihre Einschätzung (z. B. in Form eines Redebeitrags) zu präsentieren.",
+      "lessons": [
+        "pg12-dimensionen-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-dimensionen-herrschaft ordnet Systeme anhand der sechs Dimensionen nach Merkel zu; der Herrschafts-Analysator und ein Redebeitrag in Level 2 begründen die Einordnung."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 4,
+      "competence": "setzen sich an einem Beispiel mit dem Verhältnis von Verfassungsnorm und Verfassungsrealität im Bereich der Menschenrechte auseinander, um den Umgang mit Menschenrechten als zentrales Unterscheidungskriterium zwischen Diktatur und Demokratie zu erkennen und für ihre Einhaltung einzutreten.",
+      "lessons": [
+        "pg12-menschenrechte-norm-realitaet"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-menschenrechte-norm-realitaet vergleicht Verfassungsnorm und Verfassungsrealität (Art. 35 der chinesischen Verfassung) und die Einklagbarkeit der Grundrechte."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 5,
+      "competence": "analysieren anhand von Schaubildern parlamentarische und präsidentielle Systeme und untersuchen die jeweilige Ausprägung der Gewaltenteilung und Gewaltenverschränkung, um Unterschiede zu identifizieren und grundlegende Gemeinsamkeiten demokratischer Modelle zu erfassen.",
+      "lessons": [
+        "pg12-parlamentarisch-praesidentiell"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-parlamentarisch-praesidentiell analysiert Schaubilder zu Deutschland und den USA, Legitimationsketten, Gewaltenteilung und -verschränkung; der Baukasten ordnet Systemtypen zu."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 6,
+      "competence": "vollziehen konkrete politische Entwicklungen als Ausdruck für einen möglichen Systemwandel nach, um die Einordnung von Mischformen zwischen Demokratie und Diktatur zu diskutieren.",
+      "lessons": [
+        "pg12-mischformen-systemwandel"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-mischformen-systemwandel ordnet defekte Demokratien und Wahlautokratien ein und vollzieht Schritte der Autokratisierung am Beispiel Ungarn nach."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 7,
+      "competence": "setzen sich anhand eines aktuellen Beispiels kritisch mit antidemokratischen Tendenzen in Demokratien auseinander, um die Bedeutung der demokratischen Grundhaltung der Bürgerinnen und Bürger für die Stabilität des politischen Systems zu erkennen und freiheitssichernde Mechanismen sowie demokratische Problemlösungsprozesse wertzuschätzen.",
+      "lessons": [
+        "pg12-antidemokratische-tendenzen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-antidemokratische-tendenzen untersucht Tendenzen in Politik, Medien und Gesellschaft und freiheitssichernde Mechanismen wie Verfassungsbeschwerde, Minderheitenschutz und Diskriminierungsverbot."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 8,
+      "competence": "erfassen an einem Beispiel politische Reaktionen auf gesellschaftlichen Wandel, um den langwierigen Interessenausgleich und die notwendige Kompromissfindung als Ausdruck einer pluralistischen Demokratie zu reflektieren.",
+      "lessons": [
+        "pg12-wandel-kompromiss"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-wandel-kompromiss zeigt politische Reaktionen auf Frauen-, LGBTIQ+- und Klimabewegung und reflektiert Interessenausgleich und Kompromiss im Pluralismus."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 9,
+      "competence": "beschäftigen sich mit einem Reformvorschlag für das politische System der Bundesrepublik Deutschland (z. B. im Bereich von Partizipation oder Repräsentation), um die Fähigkeit zur Weiterentwicklung der Demokratie und deren Bedeutung für die Akzeptanz der Bürgerinnen und Bürger zu beurteilen.",
+      "lessons": [
+        "pg12-reformvorschlaege-brd"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-reformvorschlaege-brd beurteilt Plebiszite, E-Voting, Wahlrecht ab 16, Direktwahl des Bundespräsidenten und Bürgerräte nach Partizipation, Repräsentation und Akzeptanz."
+    },
+    {
+      "track": "gA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 10,
+      "competence": "untersuchen (z. B. ausgehend von einer Statistik) den aktuellen Einfluss der Digitalisierung auf die politische Willensbildung in Demokratie und Diktatur, um z. B. im Rahmen einer Podiumsdiskussion Chancen und Gefahren für die Meinungs- und Informationsfreiheit zu diskutieren.",
+      "lessons": [
+        "pg12-digitalisierung-willensbildung"
+      ],
+      "status": "supported",
+      "evidence": "pg12-digitalisierung-willensbildung vergleicht Chancen und Gefahren digitaler Willensbildung in Demokratie und Diktatur und bereitet eine Podiumsdiskussion vor; die Statistik recherchieren die Lernenden, die Diskussion findet im Unterricht statt."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 1,
+      "competence": "setzen sich mit Chancen und Grenzen der Demokratieförderung in der Welt auseinander, um eine realistische Einschätzung der politischen Handlungsmöglichkeiten zu gewinnen.",
+      "lessons": [
+        "pg12-demokratiefoerderung-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratiefoerderung-bilanz gewinnt am Vergleich von EU-Osterweiterung und Afghanistan eine realistische Einschätzung von Chancen und Grenzen der Demokratieförderung."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 2,
+      "competence": "analysieren einen konkreten „state building”-Prozess, um dessen Voraussetzungen und Ziele als Grundlage für Demokratisierungsprozesse zu begreifen.",
+      "lessons": [
+        "pg12-state-building"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-state-building analysiert Voraussetzungen und Ziele des State Building am Prozess in Afghanistan; das Engpass-Labor zeigt das Zusammenspiel der Voraussetzungen."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 3,
+      "competence": "grenzen an einem Länderbeispiel innere und äußere Maßnahmen zur Demokratisierung voneinander ab, visualisieren diese (z. B. in einem Schaubild oder einer digitalen Pinnwand) und reflektieren die Intentionen der Akteure.",
+      "lessons": [
+        "pg12-demokratisierung-innen-aussen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratisierung-innen-aussen grenzt am Beispiel Tunesien innere und äußere Maßnahmen ab, visualisiert sie nach Kriterienkatalog und reflektiert die Intentionen der Akteure."
+    },
+    {
+      "track": "gA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 4,
+      "competence": "untersuchen das Zusammenwirken der Maßnahmen, um grundlegende Chancen und Hemmnisse für Demokratisierungsprozesse zu diskutieren.",
+      "lessons": [
+        "pg12-demokratiefoerderung-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratiefoerderung-bilanz untersucht das Zusammenwirken innerer und äußerer Maßnahmen im Maßnahmen-Mix-Labor und diskutiert Chancen und Hemmnisse."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 1,
+      "competence": "erfassen zentrale sicherheitspolitische Herausforderungen des 21. Jahrhunderts, um die internationale Rolle Deutschlands und die Bedeutung der Bundeswehr als Parlamentsarmee zu beurteilen.",
+      "lessons": [
+        "pg12-sicherheit-herausforderungen",
+        "pg12-aussenpolitik-mittel-motive",
+        "pg12-bundeswehr-parlamentsarmee"
+      ],
+      "status": "implemented",
+      "evidence": "Herausforderungen, internationale Rolle Deutschlands und die Parlamentsarmee werden in drei Lektionen mit Wirkungskette, Mittel-Faktoren-Vergleich und Einsatz-Prüfer erarbeitet."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 2,
+      "competence": "vergleichen verschiedene Friedens- und Kriegsdefinitionen, um zu einem differenzierten Verständnis des Friedens- und Kriegsbegriffs zu gelangen und einen Einblick in politikwissenschaftliche Diskussionen zu bekommen.",
+      "lessons": [
+        "pg12-friedensbegriff",
+        "pg12-kriegsbegriff"
+      ],
+      "status": "implemented",
+      "evidence": "Friedensbegriffe (Galtung, Senghaas) und Kriegsdefinitionen (Clausewitz, AKUF, Uppsala) mit Erscheinungsformen asymmetrischer, hybrider und Bürgerkriege werden verglichen."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 3,
+      "competence": "gewinnen anhand konkreter Beispiele einen Überblick über zentrale Herausforderungen für Frieden und Sicherheit im 21. Jahrhundert sowie deren Wechselwirkungen, um die zentrale Bedeutung eines umfassenden Sicherheitsbegriffs für die internationale Konfliktbearbeitung nachzuvollziehen.",
+      "lessons": [
+        "pg12-sicherheit-herausforderungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-sicherheit-herausforderungen zeigt Staatszerfall, Terrorismus, Klimawandel, Ressourcenknappheit und Migration in einer Wirkungskette und den umfassenden Sicherheitsbegriff (ressortgemeinsamer Ansatz, Nationale Sicherheitsstrategie)."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 4,
+      "competence": "untersuchen (z. B. ausgehend von einem meinungsbildenden Zeitungstext) an einem aktuellen Beispiel Mittel bundesdeutscher Außenpolitik, um wesentliche Motive und Einflussfaktoren zu begreifen und deren Beitrag zu Frieden und Sicherheit ggf. in Form eines Leserbriefs oder eines Forumsbeitrags zu beurteilen.",
+      "lessons": [
+        "pg12-aussenpolitik-mittel-motive"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-aussenpolitik-mittel-motive untersucht einen eigens verfassten Kommentar zu Sanktionen auf Mittel und Einflussfaktoren; Kriterienkatalog und Level-2-Aufgabe führen zum Leserbrief."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 5,
+      "competence": "analysieren die gefährliche Anziehungskraft der Narrative terroristischer Bewegungen (z. B. Rechtsterrorismus, islamistischer Terrorismus) an einem Beispiel und begreifen Terrorismus im 21. Jahrhundert als globale Bedrohung, um sich mit wesentlichen Bekämpfungsstrategien auseinanderzusetzen.",
+      "lessons": [
+        "pg12-terrorismus-narrative"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-terrorismus-narrative analysiert rechtsterroristische und islamistische Narrative, Terrorismus als globale Bedrohung und repressive, präventive und internationale Bekämpfungsstrategien."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 6,
+      "competence": "befassen sich mit Beispielen hybrider Maßnahmen zur Interessendurchsetzung, um mögliche Kriterien zu deren Einstufung als Auffälligkeiten, Bedrohungen oder Krieg zu diskutieren.",
+      "lessons": [
+        "pg12-hybride-bedrohungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-hybride-bedrohungen erläutert hybride Bedrohungen und die drei Einstufungskriterien; das Einstufungs-Labor lässt Auffälligkeit, Bedrohung und Kriegsschwelle erkunden."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 7,
+      "competence": "verstehen, dass als Reaktionen auf diese sicherheitspolitischen Herausforderungen eine vernetzte Gefahrenanalyse und staatliche sowie gesellschaftliche Resilienz notwendig sind, um Möglichkeiten und Grenzen der Weiterentwicklung von Gegenmaßnahmen zu beurteilen.",
+      "lessons": [
+        "pg12-resilienz-vernetzte-sicherheit"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-resilienz-vernetzte-sicherheit erläutert vernetzte Gefahrenanalyse, staatliche und gesellschaftliche Resilienz (BSI, Bevölkerungsschutz, Rüstungskontrolle, Datensicherheit, politische Bildung) und ihre Grenzen."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 8,
+      "competence": "setzen sich mit einem aktuellen Auslandseinsatz der Bundeswehr als Beitrag zu Frieden und Sicherheit in der Welt auseinander (z. B. Befragung einer Zeitzeugin bzw. eines Zeitzeugen oder einer Expertin bzw. eines Experten) und analysieren die rechtlichen Grundlagen für Bundeswehreinsätze im In- und Ausland, um die besondere Bedeutung der demokratischen Legitimation der Bundeswehr als sogenannte Parlamentsarmee wertzuschätzen.",
+      "lessons": [
+        "pg12-bundeswehr-parlamentsarmee"
+      ],
+      "status": "supported",
+      "evidence": "Rechtsgrundlagen werden analysiert (Labor zu Art. 24, 35, 87a, 115a GG und ParlBG, Out-of-Area-Urteil); die Befragung einer Zeitzeugin oder eines Experten findet im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 9,
+      "competence": "untersuchen an einem aktuellen Beispiel politische Rahmenbedingungen bundesdeutscher Waffenlieferungen, um deren Zielsetzungen und Auswirkungen im Spannungsfeld zwischen Bündnistreue, internationalem Engagement, wirtschaftlichen Interessen und Menschenrechten nachzuvollziehen.",
+      "lessons": [
+        "pg12-waffenlieferungen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-waffenlieferungen untersucht Art. 26 Abs. 2 GG, KrWaffKontrG, AWG, EU-Standpunkt und die Zielkonflikte zwischen Bündnistreue, Engagement, Wirtschaft und Menschenrechten."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 10,
+      "competence": "erarbeiten anhand konkreter Beispiele (z. B. des zivilen Friedensdienstes) Ablauf, Methoden und Ziele ziviler Konfliktbearbeitung, erkennen diese als einen weiteren Baustein der deutschen Friedens- und Sicherheitspolitik und reflektieren eigene Handlungsmöglichkeiten.",
+      "lessons": [
+        "pg12-zivile-konfliktbearbeitung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-zivile-konfliktbearbeitung erarbeitet Ablauf (Reihenfolge-Werkstatt), Methoden und Ziele ziviler Konfliktbearbeitung am Zivilen Friedensdienst und eigene Handlungsmöglichkeiten."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 11,
+      "competence": "untersuchen eine konkrete Initiative des Bundesministeriums für wirtschaftliche Zusammenarbeit und Entwicklung, um Chancen und Hemmnisse des zivilen Einsatzes für den positiven Frieden zu diskutieren und das internationale Engagement der Bundesrepublik Deutschland zu bewerten.",
+      "lessons": [
+        "pg12-entwicklungszusammenarbeit-bmz"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-entwicklungszusammenarbeit-bmz untersucht die Beschäftigungsoffensive Nahost (Cash for Work, seit 2016) und Elemente der Entwicklungszusammenarbeit und bewertet Chancen und Hemmnisse."
+    },
+    {
+      "track": "eA",
+      "lb": "1",
+      "section": "PuG12 Lernbereich 1: Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+      "position": 12,
+      "competence": "ordnen polizeiliche und justizielle Unterstützungsmaßnahmen im Ausland in den Konfliktzyklus aus Prävention, Konfliktmanagement und Nachbereitung ein, um sich ein umfassendes Bild vernetzter Sicherheit zu machen.",
+      "lessons": [
+        "pg12-konfliktzyklus-vernetzt"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-konfliktzyklus-vernetzt ordnet Krisenfrüherkennung, Wahlbeobachtung, Mediation, Polizei-Ausbildung und Justizaufbau im Konfliktzyklus-Labor den Phasen zu."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 1,
+      "competence": "erkennen die Bedeutung der europäischen Einigung für ein friedliches und demokratisches Zusammenleben in Europa, um diese wertzuschätzen und an der Umsetzung der europäischen Idee mitzuwirken.",
+      "lessons": [
+        "pg12-europaeische-einigung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-europaeische-einigung verfolgt die Einigung von der Schuman-Erklärung bis Lissabon als Friedens- und Demokratieprojekt mit Zeitstrahl und Mitgestaltungsperspektive."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 2,
+      "competence": "vergleichen eigene Erfahrungen mit der Europäischen Union und aktuelle Umfragen, z. B. Eurobarometer, um den Einfluss der EU auf ihre Lebenswelt zu erfassen und ggf. in Form eines Schaubilds[/decision] zu präsentieren.",
+      "lessons": [
+        "pg12-eu-lebenswelt"
+      ],
+      "status": "supported",
+      "evidence": "pg12-eu-lebenswelt verbindet EU-Regeln im Alltag mit der quellenkritischen Lektüre des Eurobarometers und plant ein Schaubild; aktuelle Umfragewerte recherchieren die Lernenden selbst (keine Zahlen aus der App)."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 3,
+      "competence": "analysieren grundlegende Texte zur EU (z. B. die Präambel des Vertrags von Lissabon), um das Selbstverständnis der EU als Wertegemeinschaft zu erkennen.",
+      "lessons": [
+        "pg12-eu-wertegemeinschaft"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-wertegemeinschaft analysiert Präambel und den wortgetreuen Auszug aus Art. 2 EUV sowie die Grundrechtecharta zum Selbstverständnis als Wertegemeinschaft."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 4,
+      "competence": "diskutieren ausgehend von einem Beispiel den Umgang mit internen Verstößen gegen die Wertordnung der EU, um die Komplexität des politischen Systems EU und die Abhängigkeiten innerhalb der Europäischen Union zu erfassen.",
+      "lessons": [
+        "pg12-eu-wertverstoesse"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-wertverstoesse diskutiert Dialog, Vertragsverletzungsverfahren, Art. 7 EUV und Rechtsstaatsmechanismus und die Abhängigkeiten durch Einstimmigkeit."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 5,
+      "competence": "informieren sich (z. B. anhand einer Infografik) über den institutionellen Aufbau der EU nach dem Vertrag von Lissabon, um das Zusammenwirken von intergouvernementaler und supranationaler Ebene nachzuvollziehen.",
+      "lessons": [
+        "pg12-eu-institutionen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-institutionen stellt Parlament, Kommission, Europäischen Rat und Rat der EU im Organigramm dar und unterscheidet supranationale und intergouvernementale Ebene."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 6,
+      "competence": "erleben in einem Planspiel Rechtssetzung auf Ebene der EU und reflektieren anschließend den politischen Prozess in der Europäischen Union.",
+      "lessons": [
+        "pg12-eu-planspiel-trilog"
+      ],
+      "status": "supported",
+      "evidence": "pg12-eu-planspiel-trilog bereitet ein Planspiel vor (Phasenwerkstatt, Trilog-Simulator) und leitet die Reflexion an; das Planspiel selbst wird im Unterricht gespielt."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 7,
+      "competence": "diskutieren an einem konkreten Beispiel Chancen und Probleme einer Europäisierung des Rechts und analysieren den Prozess der Rechtsetzung in der EU mit dem Ziel, die Wechselwirkung zwischen EU und Nationalstaaten zu bewerten.",
+      "lessons": [
+        "pg12-eu-rechtsetzung",
+        "pg12-europaeisierung-recht"
+      ],
+      "status": "implemented",
+      "evidence": "Rechtsakte nach Art. 288 AEUV, ordentliches Gesetzgebungsverfahren und doppelte Mehrheit (Labor) sowie Chancen und Probleme der Europäisierung am Asyl- und Umweltrecht."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 8,
+      "competence": "erörtern den Einfluss verschiedener Interessengruppen auf den Prozess der Rechtsetzung in der EU, um ein differenziertes Bild der Mitwirkung vielfältiger Akteure in der EU zu gewinnen.",
+      "lessons": [
+        "pg12-eu-lobbyismus"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-lobbyismus erörtert Unternehmen, Verbände, NGOs und das Transparenzregister mit Blick auf Vielfalt, Transparenz und Ausgewogenheit."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 9,
+      "competence": "beurteilen unter Zuhilfenahme aktueller Beispiele Strukturen, Möglichkeiten und Grenzen einer Gemeinsamen Außen- und Sicherheitspolitik der EU und wägen dabei ab, inwieweit sich die EU als einflussreicher Akteur in der internationalen Politik positionieren kann.",
+      "lessons": [
+        "pg12-gasp-gsvp"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-gasp-gsvp beurteilt Strukturen (Hoher Vertreter, Art. 31 und 42 EUV), Möglichkeiten und Grenzen der GASP; das Abstimmungslabor zeigt Veto und konstruktive Enthaltung."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 10,
+      "competence": "bewerten Vorschläge zur weiteren Demokratisierung der EU, um (z. B. in einer Podiumsdiskussion) differenziert Stellung zur aktuellen Reformdiskussion zu beziehen.",
+      "lessons": [
+        "pg12-eu-demokratisierung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-demokratisierung bewertet Reformvorschläge mit Kriterienkatalog; die Level-2-Aufgabe bereitet einen Beitrag zur Podiumsdiskussion vor."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 11,
+      "competence": "informieren sich über zentrale Voraussetzungen für die Aufnahme von Staaten in die EU, um die Aussichten und Hemmnisse für einen aktuellen Beitrittskandidaten und davon ausgehend die Chancen und Herausforderungen einer Erweiterung aus Sicht der EU zu beurteilen.",
+      "lessons": [
+        "pg12-eu-erweiterung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-erweiterung erläutert Art. 49 EUV, Kopenhagener Kriterien und Aufnahmefähigkeit und beurteilt Aussichten der Ukraine sowie Chancen und Herausforderungen einer Erweiterung."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 12,
+      "competence": "vergleichen (z. B. mithilfe der Szenariotechnik) verschiedene Szenarien zur künftigen Entwicklung der EU, um vor dem Hintergrund aktueller Herausforderungen Strategien für ein zukunftsfähiges Europa zu diskutieren und ggf. diese in einer Rede zur Zukunft des Projekts Europa darzustellen.",
+      "lessons": [
+        "pg12-eu-zukunftsszenarien"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-eu-zukunftsszenarien vermittelt die Szenariotechnik (Kriterienkatalog, Trichter) und die fünf Szenarien des Weißbuchs; Level 2 entwirft eine Rede zur Zukunft Europas."
+    },
+    {
+      "track": "eA",
+      "lb": "2",
+      "section": "PuG12 Lernbereich 2: Das europäische Projekt verstehen und mitgestalten",
+      "position": 13,
+      "competence": "reflektieren die Bedeutung der Unterstützung durch die Bürgerinnen und Bürger für das europäische Projekt, um Maßnahmen für die Förderung eines europäischen Bewusstseins zu entwickeln.",
+      "lessons": [
+        "pg12-europaeisches-bewusstsein"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-europaeisches-bewusstsein reflektiert Legitimität durch Bürgerunterstützung und entwickelt Maßnahmen wie Erasmus+, Schulpartnerschaften und Begegnungen."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 1,
+      "competence": "setzen sich auf Basis ausgewählter politischer Theorien und Utopien bzw. Dystopien mit aktuellen Herausforderungen und Entwicklungstrends auseinander, um ihre Erkenntnisse für die Gestaltung der politisch-gesellschaftlichen Zukunft nutzbar zu machen.",
+      "lessons": [
+        "pg12-individuum-staat-ideologien",
+        "pg12-utopie-dystopie",
+        "pg12-eigene-utopie"
+      ],
+      "status": "implemented",
+      "evidence": "Theorien und Utopien bzw. Dystopien werden auf aktuelle Herausforderungen bezogen und für die Gestaltung der Zukunft nutzbar gemacht (Theorien-Kompass, Utopie-Prüfstand)."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 2,
+      "competence": "untersuchen konkrete Konzepte zur Gestaltung des Verhältnisses von Individuum und Staat anhand wissenschaftlicher Texte, um eine Entwicklung in der politischen Theorie ideengeschichtlich nachzuvollziehen.",
+      "lessons": [
+        "pg12-individuum-staat-ideologien"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-individuum-staat-ideologien vergleicht Liberalismus, Konservatismus und Sozialismus ideengeschichtlich; eigens verfasste Darstellungen ersetzen hier wissenschaftliche Originaltexte, die im Unterricht gelesen werden."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 3,
+      "competence": "analysieren ausgewählte Aspekte von Staatstheorien der Aufklärung (z. B. Gewaltenteilung, Menschenrechte, Volkssouveränität) und verstehen sie vor ihrem historischen Hintergrund als utopische Denkmodelle, um davon ausgehend ihre Bedeutung als Grundlage moderner Demokratien zu reflektieren.",
+      "lessons": [
+        "pg12-aufklaerung-staatstheorien"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-aufklaerung-staatstheorien analysiert Locke, Montesquieu und Rousseau als utopische Denkmodelle und ihre Bedeutung für das Grundgesetz (Gewaltenteilungs-Labor)."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 4,
+      "competence": "setzen sich mit einer zeitgenössischen Utopie bzw. Dystopie (z. B. in Form eines literarischen Werks, eines Films bzw. einer Fernsehserie, einer Graphic Novel) auseinander, um die dort aufgegriffenen politischen und gesellschaftlichen Herausforderungen zu erfassen und konkrete politische Maßnahmen sowie eigene Handlungsmöglichkeiten für deren Bewältigung zu entwickeln.",
+      "lessons": [
+        "pg12-utopie-dystopie"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-utopie-dystopie analysiert zeitgenössische Werke wie Corpus Delicti und QualityLand nach Kriterienkatalog und leitet Maßnahmen und Handlungsmöglichkeiten ab."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 5,
+      "competence": "unterscheiden Utopien bzw. Dystopien von wissenschaftlichen Zukunftsprognosen hinsichtlich ihrer Funktion, um deren Potenzial für die politische Gestaltung der zukünftigen Gesellschaft zu diskutieren.",
+      "lessons": [
+        "pg12-prognose-politikberatung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-prognose-politikberatung unterscheidet Funktionen von Utopien und wissenschaftlichen Prognosen in der Politikberatung (TAB, Enquete-Kommissionen, Weltklimarat)."
+    },
+    {
+      "track": "eA",
+      "lb": "3",
+      "section": "PuG12 Lernbereich 3: Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+      "position": 6,
+      "competence": "entwickeln zu aktuellen politischen oder gesellschaftlichen Herausforderungen eigene Utopien bzw. Dystopien (z. B. in Form von Texten, Audio- oder Videobeiträgen) und diskutieren, wie realistisch und wünschenswert deren Umsetzung vor dem Hintergrund der freiheitlich-demokratischen Werteordnung ist, um die Zukunft verantwortungsvoll mitzugestalten.",
+      "lessons": [
+        "pg12-eigene-utopie"
+      ],
+      "status": "supported",
+      "evidence": "pg12-eigene-utopie leitet das Entwickeln eigener Utopien an und prüft sie im Utopie-Prüfstand auf Realisierbarkeit und fdGO; Audio- und Videobeiträge entstehen außerhalb der App."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 1,
+      "competence": "untersuchen Ausprägungen von Diktatur und Demokratie, um die Gefahren antidemokratischer Entwicklungen zu identifizieren und ihre demokratische Grundhaltung zu festigen.",
+      "lessons": [
+        "pg12-systeme-indizes",
+        "pg12-dimensionen-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "Ausprägungen von Demokratie und Diktatur werden über Kriterien, Indizes und die sechs Herrschaftsdimensionen untersucht; Gefahren antidemokratischer Entwicklungen werden benannt."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 2,
+      "competence": "arbeiten aus einer Darstellung zu politischen Systemen der Welt (z. B. Freedom House Map oder Bertelsmann Transformationsindex) wesentliche Kriterien als Grundlage einer vergleichenden Betrachtung politischer Systeme heraus, um sich einen Überblick über Verbreitung und Ausprägung von Demokratien weltweit zu verschaffen.",
+      "lessons": [
+        "pg12-systeme-indizes"
+      ],
+      "status": "supported",
+      "evidence": "pg12-systeme-indizes arbeitet die Kriterien von Freedom House und BTI heraus (Status-Rechner, Kriterienkatalog); die aktuelle Weltkarte werten die Lernenden auf den Herausgeberseiten aus."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 3,
+      "competence": "untersuchen anhand der Dimensionen von Herrschaft aktuelle Beispiele politischer Systeme, um sie begründet den Herrschaftsformen Demokratie und Diktatur zuzuordnen und ihre Einschätzung (z. B. in Form eines Redebeitrags) zu präsentieren.",
+      "lessons": [
+        "pg12-dimensionen-herrschaft"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-dimensionen-herrschaft ordnet Systeme anhand der sechs Dimensionen nach Merkel zu; der Herrschafts-Analysator und ein Redebeitrag in Level 2 begründen die Einordnung."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 4,
+      "competence": "setzen sich an einem Beispiel mit dem Verhältnis von Verfassungsnorm und Verfassungsrealität im Bereich der Menschenrechte auseinander, um den Umgang mit Menschenrechten als zentrales Unterscheidungskriterium zwischen Diktatur und Demokratie zu erkennen und für ihre Einhaltung einzutreten.",
+      "lessons": [
+        "pg12-menschenrechte-norm-realitaet"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-menschenrechte-norm-realitaet vergleicht Verfassungsnorm und Verfassungsrealität (Art. 35 der chinesischen Verfassung) und die Einklagbarkeit der Grundrechte."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 5,
+      "competence": "analysieren anhand von Schaubildern parlamentarische, semipräsidentielle sowie präsidentielle Systeme und untersuchen die jeweiligen Ausprägungen der Gewaltenteilung und Gewaltenverschränkung, um grundlegende Unterschiede und Gemeinsamkeiten demokratischer Modelle zu reflektieren.",
+      "lessons": [
+        "pg12-parlamentarisch-praesidentiell",
+        "pg12-semipraesidentiell"
+      ],
+      "status": "implemented",
+      "evidence": "Parlamentarische, semipräsidentielle (Frankreich, Kohabitation) und präsidentielle Systeme werden in Schaubildern und im Baukasten-Labor verglichen."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 6,
+      "competence": "entwerfen für fiktive Nationen im Übergang zu einer Demokratie mit ausgewählten gesellschaftlich-politischen Rahmenbedingungen eine begründete Empfehlung für ein parlamentarisches oder ein präsidentielles System, um Auswirkungen der beiden Herrschaftsformen abzuwägen.",
+      "lessons": [
+        "pg12-systemempfehlung"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-systemempfehlung entwirft für die fiktive Republik Novarien eine begründete Empfehlung nach Kriterienkatalog unter Einbezug der Linz-Debatte."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 7,
+      "competence": "setzen sich auf der Basis eigener Recherche mit der Tendenz zu politischer Personalisierung sowie Präsidentialisierung in ausgewählten Ländern auseinander, um daraus erwachsende Chancen und Gefahren für demokratische Prozesse zu beurteilen.",
+      "lessons": [
+        "pg12-personalisierung"
+      ],
+      "status": "supported",
+      "evidence": "pg12-personalisierung erläutert Personalisierung und Präsidentialisierung mit Chancen und Gefahren; die eigene Länderrecherche führen die Lernenden außerhalb der App durch."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 8,
+      "competence": "vollziehen konkrete politische Entwicklungen als Ausdruck für einen möglichen Systemwandel nach, um die Einordnung von Mischformen zwischen Demokratie und Diktatur zu diskutieren.",
+      "lessons": [
+        "pg12-mischformen-systemwandel"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-mischformen-systemwandel ordnet defekte Demokratien und Wahlautokratien ein und vollzieht Schritte der Autokratisierung am Beispiel Ungarn nach."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 9,
+      "competence": "setzen sich anhand eines aktuellen Beispiels kritisch mit antidemokratischen Tendenzen in Demokratien auseinander, um die Bedeutung der demokratischen Grundhaltung der Bürgerinnen und Bürger für die Stabilität des politischen Systems zu erkennen und freiheitssichernde Mechanismen sowie demokratische Problemlösungsprozesse wertzuschätzen.",
+      "lessons": [
+        "pg12-antidemokratische-tendenzen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-antidemokratische-tendenzen untersucht Tendenzen in Politik, Medien und Gesellschaft und freiheitssichernde Mechanismen wie Verfassungsbeschwerde, Minderheitenschutz und Diskriminierungsverbot."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 10,
+      "competence": "gestalten ein Projekt zum Umgang mit antidemokratischen Einstellungen (z. B. unter Einbeziehung externer Expertinnen und Experten) und präsentieren ihre Ergebnisse im schulischen Rahmen (z. B. in Form einer Informationsveranstaltung, Lernen durch Lehren, eines digitalen Angebots), um sich für eine demokratische Grundhaltung zu engagieren.",
+      "lessons": [
+        "pg12-projekt-gegen-antidemokratie"
+      ],
+      "status": "supported",
+      "evidence": "pg12-projekt-gegen-antidemokratie bereitet das Projekt vor (Strategien gegen Parolen, Antisemitismusprävention, Schule ohne Rassismus, Projektplanung); Durchführung und Präsentation finden in der Schule statt."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 11,
+      "competence": "erfassen an zwei Beispielen politische Reaktionen auf gesellschaftlichen Wandel, um den langwierigen Interessenausgleich und die notwendige Kompromissfindung als Ausdruck einer pluralistischen Demokratie zu reflektieren.",
+      "lessons": [
+        "pg12-wandel-kompromiss"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-wandel-kompromiss behandelt Frauenrechte, LGBTIQ+-Rechte und Klimaproteste; die Level-2-Aufgabe vergleicht zwei Beispiele."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 12,
+      "competence": "beschäftigen sich mit einem Reformvorschlag für das politische System der Bundesrepublik Deutschland (z. B. im Bereich von Partizipation oder Repräsentation), um die Fähigkeit zur Weiterentwicklung der Demokratie und deren Bedeutung für die Akzeptanz der Bürgerinnen und Bürger zu beurteilen.",
+      "lessons": [
+        "pg12-reformvorschlaege-brd"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-reformvorschlaege-brd beurteilt Plebiszite, E-Voting, Wahlrecht ab 16, Direktwahl des Bundespräsidenten und Bürgerräte nach Partizipation, Repräsentation und Akzeptanz."
+    },
+    {
+      "track": "eA",
+      "lb": "4",
+      "section": "PuG12 Lernbereich 4: Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+      "position": 13,
+      "competence": "untersuchen (z. B. ausgehend von einer Statistik) den aktuellen Einfluss der Digitalisierung auf die politische Willensbildung in Demokratie und Diktatur, um z. B. im Rahmen einer Podiumsdiskussion Chancen und Gefahren für die Meinungs- und Informationsfreiheit zu diskutieren.",
+      "lessons": [
+        "pg12-digitalisierung-willensbildung"
+      ],
+      "status": "supported",
+      "evidence": "pg12-digitalisierung-willensbildung vergleicht Chancen und Gefahren digitaler Willensbildung in Demokratie und Diktatur und bereitet eine Podiumsdiskussion vor; die Statistik recherchieren die Lernenden, die Diskussion findet im Unterricht statt."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 1,
+      "competence": "setzen sich mit Chancen und Grenzen der Demokratieförderung in der Welt auseinander, um eine realistische Einschätzung der politischen Handlungsmöglichkeiten zu gewinnen.",
+      "lessons": [
+        "pg12-demokratiefoerderung-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratiefoerderung-bilanz gewinnt am Vergleich von EU-Osterweiterung und Afghanistan eine realistische Einschätzung von Chancen und Grenzen der Demokratieförderung."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 2,
+      "competence": "gleichen die Bedingungen in einem aktuellen Länderbeispiel mit den Merkmalen fragiler Staatlichkeit ab, um die Möglichkeiten und Grenzen wissenschaftlicher Kategorisierungen zu reflektieren.",
+      "lessons": [
+        "pg12-fragile-staatlichkeit"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-fragile-staatlichkeit gleicht das Länderbeispiel Haiti mit den Merkmalen fragiler Staatlichkeit ab und reflektiert Grenzen von Kategorien wie dem Fragile States Index."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 3,
+      "competence": "analysieren einen konkreten „state building”-Prozess, um dessen Voraussetzungen und Ziele als Grundlage für Demokratisierungsprozesse zu begreifen.",
+      "lessons": [
+        "pg12-state-building"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-state-building analysiert Voraussetzungen und Ziele des State Building am Prozess in Afghanistan; das Engpass-Labor zeigt das Zusammenspiel der Voraussetzungen."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 4,
+      "competence": "grenzen an einem Länderbeispiel innere und äußere Maßnahmen zur Demokratisierung voneinander ab, visualisieren diese (z. B. in einem Schaubild oder einer digitalen Pinnwand) und reflektieren die Intentionen der Akteure.",
+      "lessons": [
+        "pg12-demokratisierung-innen-aussen"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratisierung-innen-aussen grenzt am Beispiel Tunesien innere und äußere Maßnahmen ab, visualisiert sie nach Kriterienkatalog und reflektiert die Intentionen der Akteure."
+    },
+    {
+      "track": "eA",
+      "lb": "5",
+      "section": "PuG12 Lernbereich 5: Möglichkeiten der Demokratieförderung beurteilen",
+      "position": 5,
+      "competence": "untersuchen das Zusammenwirken der Maßnahmen, um grundlegende Chancen und Hemmnisse für Demokratisierungsprozesse zu diskutieren.",
+      "lessons": [
+        "pg12-demokratiefoerderung-bilanz"
+      ],
+      "status": "implemented",
+      "evidence": "pg12-demokratiefoerderung-bilanz untersucht das Zusammenwirken innerer und äußerer Maßnahmen im Maßnahmen-Mix-Labor und diskutiert Chancen und Hemmnisse."
+    }
+  ]
+}
