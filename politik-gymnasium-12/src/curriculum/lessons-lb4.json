@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "pg12-systeme-indizes",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Demokratie und Diktatur messen: Freedom House und Transformationsindex",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Wie demokratisch ist ein Land? Weltkarten von Freedom House oder der Bertelsmann Transformationsindex geben Antworten – wenn man versteht, welche Kriterien dahinterstehen.",
+    "review": "Rückgriff auf PuG 10 und 11: Merkmale der Demokratie, Rechtsstaat und Gewaltenteilung im Grundgesetz.",
+    "grundwissen": [
+      "Demokratieindex",
+      "Politische Rechte",
+      "Bürgerliche Freiheiten",
+      "Defekte Demokratie"
+    ],
+    "paragraphs": [
+      "Demokratie und Diktatur unterscheiden sich nicht nur in Schlagworten, sondern in überprüfbaren Merkmalen. Wesentliche Kriterien sind die Formen der Partizipation (freie, faire und regelmäßige Wahlen, Versammlungs- und Meinungsfreiheit), die Ausprägung der Gewaltenteilung (unabhängige Gerichte, Kontrolle der Regierung durch Parlament und Medien) und der Rechtsstaat (Bindung aller Staatsgewalt an Recht und Gesetz, Schutz der Grundrechte). Wer diese Kriterien kennt, erkennt auch antidemokratische Entwicklungen früh.",
+      "Die US-Organisation Freedom House bewertet jedes Jahr fast alle Staaten im Bericht „Freedom in the World“. Für politische Rechte (Wahlen, Pluralismus, Funktionsweise der Regierung) und bürgerliche Freiheiten (Meinungs- und Vereinigungsfreiheit, Rechtsstaat, persönliche Rechte) werden Punkte vergeben und in Bewertungen von 1 (am freiesten) bis 7 (am unfreiesten) übersetzt. Aus dem Durchschnitt ergibt sich der Status: frei bei 1,0 bis 2,5, teilweise frei bei 3,0 bis 5,0 und nicht frei bei 5,5 bis 7,0. Auf der Weltkarte erscheinen diese drei Gruppen in verschiedenen Farben.",
+      "Der Bertelsmann Transformationsindex (BTI) untersucht Staaten im Wandel. Die politische Transformation wird an fünf Kriterien gemessen: Staatlichkeit, politische Partizipation, Rechtsstaatlichkeit, Stabilität demokratischer Institutionen sowie politische und gesellschaftliche Integration. Daraus ergeben sich Kategorien von Demokratien in Konsolidierung über defekte und stark defekte Demokratien bis zu gemäßigten und harten Autokratien. Weitere Indizes wie das V-Dem-Projekt unterscheiden etwa liberale Demokratien, Wahldemokratien, Wahlautokratien und geschlossene Autokratien.",
+      "Indizes verdichten Komplexität und haben deshalb Grenzen. Sie hängen von Expertenurteilen, Gewichtungen und Datenquellen ab, und ein Durchschnittswert kann sehr unterschiedliche Profile verdecken. Wer eine Karte auswertet, prüft Herausgeber, Kriterien, Erhebungsjahr und Methode und vergleicht mehrere Indizes. Aktuelle Ergebnisse findest du auf den Seiten der Herausgeber; die Verteilung von Demokratien weltweit verändert sich von Jahr zu Jahr."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Eine Demokratie-Weltkarte auswerten",
+      "steps": [
+        "Herausgeber, Erhebungsjahr und Zweck der Darstellung nennen",
+        "Kriterien und Skala klären: Was wird gemessen, wie werden Punkte vergeben?",
+        "Verteilung beschreiben: Welche Regionen sind überwiegend frei, teilweise frei oder unfrei?",
+        "Auffälligkeiten und Veränderungen gegenüber früheren Jahren benennen",
+        "Grenzen prüfen: Expertenurteile, Gewichtung, verdeckte Profile",
+        "Mit einem zweiten Index vergleichen und ein begründetes Fazit ziehen"
+      ]
+    },
+    "takeaway": "Politische Systeme werden an Partizipation, Gewaltenteilung und Rechtsstaatlichkeit gemessen. Freedom House und BTI übersetzen diese Kriterien in Werte und Kategorien; ihre Ergebnisse sind nur mit Blick auf Methode und Grenzen aussagekräftig.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "freedomhouse",
+      "freedomhouse-methode",
+      "bti",
+      "bti-methode",
+      "vdem",
+      "wiki-freedom-house",
+      "wiki-bti"
+    ],
+    "figures": [
+      "indexKriterien"
+    ],
+    "lab": "freedomStatusLab",
+    "quiz": {
+      "question": "Wie ermittelt Freedom House den Status „frei“, „teilweise frei“ oder „nicht frei“?",
+      "answer": "Aus dem Durchschnitt der Bewertungen für politische Rechte und bürgerliche Freiheiten auf einer Skala von 1 bis 7.",
+      "wrong": [
+        "Aus der Höhe des Bruttoinlandsprodukts pro Kopf eines Landes.",
+        "Aus einer weltweiten Umfrage, in der Bürgerinnen und Bürger ihr Land bewerten."
+      ],
+      "explanation": "Freedom House stützt sich auf Expertenbewertungen zu Rechten und Freiheiten, nicht auf Wirtschaftsdaten oder Bevölkerungsumfragen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kriterien politischer Systeme zuordnen",
+      "instruction": "Ordne die Befunde aus fiktiven Länderberichten dem passenden Kriterium zu.",
+      "categories": [
+        "Partizipation",
+        "Gewaltenteilung",
+        "Rechtsstaat"
+      ],
+      "entries": [
+        {
+          "text": "Oppositionsparteien werden kurz vor der Wahl nicht zugelassen.",
+          "target": 0,
+          "feedback": "Eingeschränkter Wettbewerb bei Wahlen betrifft die Partizipation."
+        },
+        {
+          "text": "Der Präsident ernennt alle Richterinnen des Verfassungsgerichts ohne Zustimmung des Parlaments.",
+          "target": 1,
+          "feedback": "Fehlende Kontrolle zwischen den Gewalten schwächt die Gewaltenteilung."
+        },
+        {
+          "text": "Journalisten werden ohne Gerichtsverfahren monatelang festgehalten.",
+          "target": 2,
+          "feedback": "Haft ohne Verfahren verletzt rechtsstaatliche Grundsätze."
+        },
+        {
+          "text": "Bürgerinnen können ohne Genehmigung friedlich demonstrieren.",
+          "target": 0,
+          "feedback": "Versammlungsfreiheit ist eine Form politischer Teilhabe."
+        }
+      ],
+      "conclusion": "Erst das Zusammenspiel der Kriterien zeigt, ob ein System demokratisch ist. Wahlen allein genügen nicht, wenn Gerichte und Medien unfrei sind."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Arbeite aus der Methode von Freedom House oder dem BTI wesentliche Kriterien für den Vergleich politischer Systeme heraus.",
+        "hints": [
+          "Nutze die Kategorien politische Rechte und bürgerliche Freiheiten oder die fünf BTI-Kriterien.",
+          "Ordne sie den Begriffen Partizipation, Gewaltenteilung und Rechtsstaat zu."
+        ],
+        "model": "Freedom House unterscheidet politische Rechte und bürgerliche Freiheiten. Zu den politischen Rechten gehören freie und faire Wahlen, politischer Pluralismus und eine kontrollierte, transparente Regierung; sie betreffen vor allem die Partizipation und die Gewaltenteilung. Zu den bürgerlichen Freiheiten zählen Meinungs- und Versammlungsfreiheit, ein unabhängiger Rechtsstaat und persönliche Rechte. Aus den Punkten werden Bewertungen von 1 bis 7, deren Durchschnitt den Status frei, teilweise frei oder nicht frei ergibt.",
+        "criteria": [
+          "Kriterien eines Index korrekt wiedergegeben",
+          "Zuordnung zu Partizipation, Gewaltenteilung, Rechtsstaat",
+          "Bewertungslogik bis zum Status erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Werte die aktuelle Freedom-House-Weltkarte mithilfe des Kriterienkatalogs aus und beurteile die Aussagekraft solcher Karten.",
+        "hints": [
+          "Rufe die aktuelle Karte auf der Seite von Freedom House auf.",
+          "Vergleiche mit dem BTI oder V-Dem."
+        ],
+        "model": "Eine gute Lösung nennt Herausgeber und Erhebungsjahr und beschreibt, welche Weltregionen überwiegend als frei, teilweise frei oder nicht frei eingestuft sind, ohne Zahlen aus dem Gedächtnis zu verwenden. Sie benennt auffällige Veränderungen, etwa Staaten, deren Status sich zuletzt verschlechtert hat. Anschließend prüft sie die Grenzen: Die Karte zeigt nur drei Farben, verdeckt Unterschiede innerhalb einer Gruppe und beruht auf Expertenurteilen. Der Vergleich mit dem BTI zeigt, ob andere Methoden zu ähnlichen Einschätzungen kommen. Fazit: Die Karte ist ein guter Überblick, ersetzt aber nicht die genaue Analyse einzelner Länder.",
+        "criteria": [
+          "Karte quellenkritisch eingeordnet und beschrieben",
+          "Grenzen der Darstellung erörtert",
+          "Vergleich mit einem zweiten Index und Fazit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-dimensionen-herrschaft",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Sechs Dimensionen von Herrschaft: Demokratie, autoritäres und totalitäres Regime",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Wer herrscht, mit welchem Recht, wie weit und auf welche Weise? Sechs Fragen genügen, um politische Systeme begründet als Demokratie oder Diktatur einzuordnen.",
+    "grundwissen": [
+      "Herrschaftslegitimation",
+      "Herrschaftszugang",
+      "Autoritäres Regime",
+      "Totalitäres Regime"
+    ],
+    "paragraphs": [
+      "Der Politikwissenschaftler Wolfgang Merkel unterscheidet sechs Dimensionen, an denen sich Herrschaftsformen vergleichen lassen. Die Herrschaftslegitimation fragt, worauf sich Herrschaft beruft: in Demokratien auf die Volkssouveränität, in Diktaturen etwa auf eine Ideologie, Religion, Tradition oder einen Führer. Der Herrschaftszugang fragt, wie man an die Macht kommt: in Demokratien offen über freie, gleiche und geheime Wahlen, in Diktaturen eingeschränkt oder geschlossen.",
+      "Das Herrschaftsmonopol fragt, wer tatsächlich entscheidet: demokratisch legitimierte Institutionen oder nicht legitimierte Akteure wie Militär, Partei oder ein Clan. Die Herrschaftsstruktur fragt, ob die Macht geteilt und kontrolliert ist (pluralistisch, gewaltenteilig) oder in einer Hand konzentriert (monistisch).",
+      "Der Herrschaftsanspruch fragt, wie weit Herrschaft in das Leben der Menschen eingreift: in Demokratien begrenzt durch Grundrechte, in autoritären Regimen begrenzt, aber ohne gesicherte Rechte, in totalitären Regimen umfassend bis in Privatleben, Denken und Freizeit. Die Herrschaftsweise schließlich fragt, wie regiert wird: rechtsstaatlich, repressiv oder mit systematischem Terror.",
+      "Daraus ergeben sich Grundtypen. Demokratien sind in allen Dimensionen offen, begrenzt und rechtsstaatlich. Autoritäre Regime schränken Zugang und Pluralismus ein, dulden aber Freiräume, solange niemand die Macht infrage stellt. Totalitäre Regime wie der Nationalsozialismus oder der Stalinismus erheben mit einer Ideologie einen umfassenden Anspruch und herrschen mit Terror. Viele heutige Systeme liegen dazwischen. Im Labor ordnest du Systeme anhand der sechs Dimensionen ein."
+    ],
+    "takeaway": "Herrschaftslegitimation, -zugang, -monopol, -struktur, -anspruch und -weise ermöglichen eine begründete Zuordnung politischer Systeme. Demokratien sind offen, pluralistisch, begrenzt und rechtsstaatlich, totalitäre Regime geschlossen, monistisch, umfassend und terroristisch.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "wiki-demokratie",
+      "wiki-diktatur",
+      "wiki-autoritarismus",
+      "wiki-totalitarismus",
+      "bpb-politisches-system",
+      "bpb-politiklexikon"
+    ],
+    "figures": [
+      "herrschaftsDimensionen"
+    ],
+    "lab": "herrschaftsDimensionenLab",
+    "quiz": {
+      "question": "Welche Dimension unterscheidet ein totalitäres von einem autoritären Regime besonders deutlich?",
+      "answer": "Der Herrschaftsanspruch: Totalitäre Regime wollen alle Lebensbereiche bis ins Private durchdringen.",
+      "wrong": [
+        "Der Herrschaftszugang: Nur in totalitären Regimen gibt es keine freien Wahlen.",
+        "Die Herrschaftslegitimation: Autoritäre Regime berufen sich immer auf die Volkssouveränität."
+      ],
+      "explanation": "Auch autoritäre Regime haben keine freien Wahlen und berufen sich selten glaubwürdig auf das Volk. Der umfassende Anspruch auf den ganzen Menschen ist typisch totalitär."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Befunde den Dimensionen zuordnen",
+      "instruction": "Ordne jeden Befund der Herrschaftsdimension zu, die er beschreibt.",
+      "categories": [
+        "Legitimation & Zugang",
+        "Monopol & Struktur",
+        "Anspruch & Weise"
+      ],
+      "entries": [
+        {
+          "text": "Die Regierungspartei beruft sich auf den „historischen Auftrag der Nation“ statt auf Wahlen.",
+          "target": 0,
+          "feedback": "Die Begründung der Macht betrifft die Herrschaftslegitimation."
+        },
+        {
+          "text": "Wichtige Entscheidungen trifft ein Militärrat, nicht das gewählte Parlament.",
+          "target": 1,
+          "feedback": "Wer tatsächlich herrscht, beschreibt das Herrschaftsmonopol."
+        },
+        {
+          "text": "Jugendliche müssen einer Staatsjugend beitreten, private Vereine sind verboten.",
+          "target": 2,
+          "feedback": "Der Zugriff auf Freizeit und Privatleben zeigt einen umfassenden Herrschaftsanspruch."
+        },
+        {
+          "text": "Kritiker verschwinden ohne Gerichtsverfahren in Lagern.",
+          "target": 2,
+          "feedback": "Willkür und Terror kennzeichnen die Herrschaftsweise."
+        },
+        {
+          "text": "Kandidaten dürfen nur antreten, wenn ein Wächterrat sie zulässt.",
+          "target": 0,
+          "feedback": "Eingeschränkte Wahlzulassung betrifft den Herrschaftszugang."
+        }
+      ],
+      "conclusion": "Erst die Prüfung aller sechs Dimensionen ergibt ein begründetes Gesamturteil – einzelne Merkmale können täuschen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere die sechs Dimensionen von Herrschaft jeweils mit ihrer demokratischen und ihrer diktatorischen Ausprägung.",
+        "hints": [
+          "Arbeite mit einer Gegenüberstellung.",
+          "Unterscheide bei Anspruch und Weise autoritär und totalitär."
+        ],
+        "model": "Legitimation: Volkssouveränität gegenüber Ideologie, Religion oder Führer. Zugang: offen durch freie Wahlen gegenüber eingeschränkt oder geschlossen. Monopol: demokratisch legitimierte Institutionen gegenüber Militär, Partei oder Clan. Struktur: pluralistisch und gewaltenteilig gegenüber monistisch und konzentriert. Anspruch: durch Grundrechte begrenzt gegenüber begrenzt ohne Rechte (autoritär) oder umfassend (totalitär). Weise: rechtsstaatlich gegenüber repressiv (autoritär) oder terroristisch (totalitär).",
+        "criteria": [
+          "Alle sechs Dimensionen genannt",
+          "Demokratische und diktatorische Ausprägung je korrekt",
+          "Unterscheidung autoritär – totalitär berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Ordne ein aktuelles politisches System anhand der sechs Dimensionen begründet einer Herrschaftsform zu und formuliere deine Einschätzung als kurzen Redebeitrag.",
+        "hints": [
+          "Recherchiere Wahlen, Gerichte, Medien und Umgang mit Opposition.",
+          "Halte fest, wo das System uneinheitlich ist."
+        ],
+        "model": "Eine gute Lösung wählt ein konkretes Land und prüft jede Dimension mit belegten Beispielen: Wie frei waren die letzten Wahlen, wer kontrolliert Armee und Sicherheitsdienste, sind Gerichte und Medien unabhängig, wie wird mit Kritikern umgegangen? Sie zeigt, dass ein System in einzelnen Dimensionen demokratische Züge haben kann, etwa regelmäßige Wahlen, während Zugang und Herrschaftsweise autoritär sind. Der Redebeitrag schließt mit einer klaren Einordnung, zum Beispiel „autoritäres Regime mit Wahlen“, und begründet sie mit den zwei aussagekräftigsten Dimensionen.",
+        "criteria": [
+          "Alle Dimensionen am Fall geprüft",
+          "Einordnung begründet und differenziert",
+          "Adressatengerechte Redeform"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-menschenrechte-norm-realitaet",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Menschenrechte: Verfassungsnorm und Verfassungsrealität",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Fast jede Verfassung der Welt verspricht Meinungsfreiheit. Ob sie gilt, zeigt sich erst, wenn jemand Kritik übt. Der Umgang mit Menschenrechten trennt Demokratie und Diktatur.",
+    "grundwissen": [
+      "Verfassungsnorm",
+      "Verfassungsrealität",
+      "Menschenrechte",
+      "Einklagbarkeit"
+    ],
+    "paragraphs": [
+      "Die Allgemeine Erklärung der Menschenrechte der Vereinten Nationen von 1948 hält fest, dass alle Menschen frei und gleich an Würde und Rechten geboren sind. Internationale Pakte und regionale Abkommen wie die Europäische Menschenrechtskonvention machen diese Rechte verbindlich. In Deutschland schützt das Grundgesetz sie in den Grundrechten der Art. 1 bis 19.",
+      "Die Verfassungsnorm ist das, was eine Verfassung verspricht; die Verfassungsrealität ist, wie Staat und Gesellschaft tatsächlich handeln. Viele Diktaturen haben Verfassungen mit Grundrechtskatalogen. So garantiert die Verfassung der Volksrepublik China in Art. 35 Rede-, Presse-, Versammlungs- und Vereinigungsfreiheit. In der Wirklichkeit werden kritische Stimmen zensiert, Anwältinnen und Journalisten inhaftiert, und die Kommunistische Partei steht über dem Recht. Die Verfassung dient hier eher als Fassade.",
+      "In Demokratien können Norm und Realität ebenfalls auseinanderfallen, etwa bei Diskriminierung im Alltag oder unverhältnismäßigen Polizeieinsätzen. Der entscheidende Unterschied: Grundrechte sind einklagbar. Unabhängige Gerichte, in Deutschland bis zum Bundesverfassungsgericht mit der Verfassungsbeschwerde, freie Medien, Opposition und Zivilgesellschaft können Verletzungen aufdecken und korrigieren. In Diktaturen fehlen diese Mechanismen, oder sie werden selbst unterdrückt.",
+      "Deshalb gilt der Umgang mit Menschenrechten als zentrales Unterscheidungskriterium zwischen Demokratie und Diktatur. Wer für die Einhaltung der Menschenrechte eintritt, kann das auf vielen Wegen tun: durch Information, Petitionen, Unterstützung von Menschenrechtsorganisationen oder Briefe an inhaftierte Menschenrechtsverteidigerinnen und -verteidiger."
+    ],
+    "takeaway": "Verfassungsnorm und Verfassungsrealität können auseinanderfallen. Entscheidend ist, ob Menschenrechte einklagbar sind und Verletzungen durch unabhängige Gerichte, freie Medien und Opposition korrigiert werden – darin unterscheiden sich Demokratie und Diktatur.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "aemr",
+      "dimr",
+      "wiki-menschenrechte",
+      "wiki-verfassungswirklichkeit",
+      "wiki-verfassungsbeschwerde",
+      "gg-art1"
+    ],
+    "figures": [
+      "normRealitaet"
+    ],
+    "quiz": {
+      "question": "Was unterscheidet beim Thema Menschenrechte eine Demokratie grundlegend von einer Diktatur?",
+      "answer": "In der Demokratie sind Menschenrechte einklagbar, und Verletzungen können durch unabhängige Gerichte und freie Medien korrigiert werden.",
+      "wrong": [
+        "Nur Demokratien haben Verfassungen, in denen Menschenrechte stehen.",
+        "In Demokratien kommen Menschenrechtsverletzungen grundsätzlich nie vor."
+      ],
+      "explanation": "Auch Diktaturen schreiben Grundrechte in Verfassungen, und auch Demokratien verletzen manchmal Rechte. Entscheidend sind Einklagbarkeit und Korrekturmechanismen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Norm oder Realität?",
+      "instruction": "Ordne die Aussagen danach, ob sie die Verfassungsnorm, eine Verfassungsrealität in einer Diktatur oder einen demokratischen Korrekturmechanismus beschreiben.",
+      "categories": [
+        "Verfassungsnorm",
+        "Realität in der Diktatur",
+        "Korrektur in der Demokratie"
+      ],
+      "entries": [
+        {
+          "text": "Die Verfassung garantiert allen Bürgern die Freiheit der Presse.",
+          "target": 0,
+          "feedback": "Das ist ein Versprechen der Verfassung – also die Norm."
+        },
+        {
+          "text": "Eine Bloggerin wird wegen „Störung der öffentlichen Ordnung“ für Kritik an der Regierung verurteilt.",
+          "target": 1,
+          "feedback": "Die Strafe für Kritik zeigt, dass die Norm in der Realität nicht gilt."
+        },
+        {
+          "text": "Ein Gericht hebt ein Versammlungsverbot auf, weil es die Grundrechte verletzt.",
+          "target": 2,
+          "feedback": "Unabhängige Gerichte korrigieren staatliches Handeln."
+        },
+        {
+          "text": "Eine Zeitung deckt rechtswidrige Abschiebungen auf; das Parlament richtet einen Ausschuss ein.",
+          "target": 2,
+          "feedback": "Freie Presse und parlamentarische Kontrolle schließen die Lücke zwischen Norm und Realität."
+        }
+      ],
+      "conclusion": "Eine Verfassung ist so viel wert wie die Institutionen, die sie durchsetzen. Das macht unabhängige Gerichte, freie Medien und eine aktive Zivilgesellschaft unverzichtbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem Beispiel den Unterschied zwischen Verfassungsnorm und Verfassungsrealität im Bereich der Menschenrechte.",
+        "hints": [
+          "Zitiere oder umschreibe die Norm.",
+          "Beschreibe, wie die Wirklichkeit aussieht und warum."
+        ],
+        "model": "Die Verfassung der Volksrepublik China garantiert in Art. 35 Rede-, Presse-, Versammlungs- und Vereinigungsfreiheit; das ist die Verfassungsnorm. In der Verfassungsrealität werden kritische Inhalte im Internet zensiert, Demonstrationen unterbunden und Menschenrechtsanwälte inhaftiert. Die Lücke entsteht, weil die Kommunistische Partei über dem Recht steht und es keine unabhängigen Gerichte gibt, bei denen Bürgerinnen und Bürger ihre Rechte einklagen könnten.",
+        "criteria": [
+          "Norm am Beispiel benannt",
+          "Realität mit Belegen beschrieben",
+          "Ursache der Lücke erklärt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Auch in Deutschland werden Menschenrechte verletzt – also ist der Unterschied zur Diktatur nur ein gradueller.“",
+        "hints": [
+          "Erkenne Defizite in Demokratien an.",
+          "Prüfe, wie mit Verletzungen umgegangen wird."
+        ],
+        "model": "Es stimmt, dass auch in Deutschland Rechte verletzt werden, etwa durch Diskriminierung bei der Wohnungssuche oder durch rechtswidrige Polizeimaßnahmen. Der Unterschied zur Diktatur ist aber grundsätzlich: In Deutschland können Betroffene klagen, bis zum Bundesverfassungsgericht und zum Europäischen Gerichtshof für Menschenrechte, Medien dürfen berichten, und Parlament und Zivilgesellschaft können Missstände öffentlich machen. In einer Diktatur werden genau diese Kritiker verfolgt. Die Aussage ist daher falsch: Demokratien sind nicht fehlerfrei, aber sie haben Mechanismen, Fehler zu korrigieren.",
+        "criteria": [
+          "Defizite in der Demokratie anerkannt",
+          "Korrekturmechanismen als Unterschied begründet",
+          "Klares, begründetes Urteil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-parlamentarisch-praesidentiell",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Parlamentarisches und präsidentielles Regierungssystem im Vergleich",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Deutschland und die USA sind beide Demokratien – und doch funktionieren sie sehr verschieden. Der entscheidende Unterschied liegt in der Frage, ob das Parlament die Regierung abberufen kann.",
+    "review": "Rückgriff auf PuG 10: Bundestag, Bundeskanzler und konstruktives Misstrauensvotum.",
+    "grundwissen": [
+      "Parlamentarisches System",
+      "Präsidentielles System",
+      "Legitimationskette",
+      "Gewaltenverschränkung"
+    ],
+    "paragraphs": [
+      "Im parlamentarischen Regierungssystem geht die Regierung aus dem Parlament hervor und ist von dessen Vertrauen abhängig. In Deutschland wählt der Bundestag die Bundeskanzlerin oder den Bundeskanzler (Art. 63 GG) und kann sie oder ihn durch ein konstruktives Misstrauensvotum abwählen, indem er eine Nachfolge wählt (Art. 67 GG). Die Legitimationskette verläuft vom Volk über das Parlament zur Regierung. Staatsoberhaupt ist der Bundespräsident mit vor allem repräsentativen Aufgaben.",
+      "Im präsidentiellen System, wie in den USA, wird der Präsident unabhängig vom Parlament gewählt – formal über Wahlleute, faktisch vom Volk – und ist zugleich Staatsoberhaupt und Regierungschef. Der Kongress kann ihn nicht aus politischen Gründen abwählen, nur in einem Amtsenthebungsverfahren wegen schwerer Vergehen absetzen. Umgekehrt kann der Präsident den Kongress nicht auflösen. Präsident und Kongress haben jeweils eine eigene, direkte Legitimation.",
+      "Daraus ergeben sich unterschiedliche Formen der Gewaltenteilung. Im parlamentarischen System sind Regierung und Parlamentsmehrheit eng verschränkt: Die Regierung wird von den Mehrheitsfraktionen getragen, die Kontrolle übernimmt vor allem die Opposition. Man spricht von Gewaltenverschränkung. Im präsidentiellen System sind die Gewalten strikter getrennt, kontrollieren sich aber über checks and balances: Der Präsident kann Gesetze mit einem Veto blockieren, der Senat muss wichtige Ernennungen bestätigen, der Kongress hat das Haushaltsrecht.",
+      "Bei allen Unterschieden haben beide Modelle grundlegende Gemeinsamkeiten: Volkssouveränität, freie Wahlen, Machtbegrenzung durch Gewaltenteilung, unabhängige Gerichte und Grundrechte. Daneben gibt es Mischformen, etwa das semipräsidentielle System Frankreichs. Im Labor stellst du die Merkmale eines Systems zusammen und siehst, welcher Typ entsteht."
+    ],
+    "takeaway": "Kann das Parlament die Regierung aus politischen Gründen abberufen, ist das System parlamentarisch (Deutschland); ist der direkt legitimierte Präsident unabhängig vom Parlament, ist es präsidentiell (USA). Beide sichern Demokratie durch Gewaltenteilung, einmal als Verschränkung, einmal als strikte Trennung mit checks and balances.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg-art63",
+      "gg-art67",
+      "wiki-parlamentarisch",
+      "wiki-praesidentiell",
+      "wiki-usa",
+      "bpb-deutsche-demokratie"
+    ],
+    "figures": [
+      "systemSchaubild"
+    ],
+    "lab": "regierungssystemLab",
+    "quiz": {
+      "question": "Welches Merkmal entscheidet, ob ein Regierungssystem parlamentarisch ist?",
+      "answer": "Das Parlament kann die Regierung aus politischen Gründen abberufen.",
+      "wrong": [
+        "Das Staatsoberhaupt wird direkt vom Volk gewählt.",
+        "Es gibt ein Parlament mit zwei Kammern."
+      ],
+      "explanation": "Auch präsidentielle Systeme haben Parlamente, oft mit zwei Kammern, und manche parlamentarische Systeme wählen ihr Staatsoberhaupt direkt. Entscheidend ist die Abberufbarkeit der Regierung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale den Systemen zuordnen",
+      "instruction": "Ordne die Merkmale dem parlamentarischen oder dem präsidentiellen System zu oder kennzeichne sie als Gemeinsamkeit.",
+      "categories": [
+        "Parlamentarisches System",
+        "Präsidentielles System",
+        "Gemeinsamkeit"
+      ],
+      "entries": [
+        {
+          "text": "Der Regierungschef kann durch ein Misstrauensvotum gestürzt werden.",
+          "target": 0,
+          "feedback": "Abhängigkeit vom Vertrauen des Parlaments ist das Kernmerkmal."
+        },
+        {
+          "text": "Der Präsident ist zugleich Staatsoberhaupt und Chef der Regierung.",
+          "target": 1,
+          "feedback": "Die geschlossene Exekutive ist typisch präsidentiell."
+        },
+        {
+          "text": "Unabhängige Gerichte können Gesetze auf ihre Verfassungsmäßigkeit prüfen.",
+          "target": 2,
+          "feedback": "Unabhängige Justiz gehört zu beiden demokratischen Modellen."
+        },
+        {
+          "text": "Regierungsmitglieder sind meist zugleich Abgeordnete der Mehrheitsfraktionen.",
+          "target": 0,
+          "feedback": "Die Verschränkung von Regierung und Parlamentsmehrheit ist parlamentarisch."
+        },
+        {
+          "text": "Der Regierungschef kann Gesetze des Parlaments mit einem Veto zurückweisen.",
+          "target": 1,
+          "feedback": "Das Vetorecht ist Teil der checks and balances."
+        }
+      ],
+      "conclusion": "Beide Systeme teilen die Macht – nur auf unterschiedliche Weise. Wer sie vergleicht, erkennt, dass es mehr als einen demokratischen Weg gibt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere anhand eines Schaubilds die Legitimationskette und die Abhängigkeit von Parlament und Regierung in Deutschland und den USA.",
+        "hints": [
+          "Zeichne gedanklich die Wahlpfeile nach.",
+          "Wer kann wen abberufen oder auflösen?"
+        ],
+        "model": "In Deutschland wählt das Volk den Bundestag, der Bundestag wählt den Bundeskanzler, der die Ministerinnen und Minister vorschlägt. Die Regierung ist damit nur mittelbar legitimiert und vom Vertrauen des Parlaments abhängig: Der Bundestag kann den Kanzler durch ein konstruktives Misstrauensvotum ersetzen. In den USA wählen die Bürgerinnen und Bürger den Kongress und – über Wahlleute – den Präsidenten getrennt. Beide haben eine eigene Legitimation; der Kongress kann den Präsidenten nicht politisch abwählen, und der Präsident kann den Kongress nicht auflösen.",
+        "criteria": [
+          "Legitimationskette Deutschlands korrekt",
+          "Getrennte Legitimation in den USA erklärt",
+          "Abhängigkeit bzw. Unabhängigkeit herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Vergleiche, wie Gewaltenteilung und Gewaltenverschränkung in beiden Systemen die Regierung kontrollieren, und beurteile, welches Modell wirksamer kontrolliert.",
+        "hints": [
+          "Wer kontrolliert im parlamentarischen System tatsächlich?",
+          "Was passiert in den USA bei geteilter Mehrheit?"
+        ],
+        "model": "Im parlamentarischen System sind Regierung und Parlamentsmehrheit verbunden; die Mehrheitsfraktionen stützen die Regierung, die Kontrolle übernehmen vor allem Opposition, Bundesverfassungsgericht und Medien. Im präsidentiellen System kontrollieren sich Präsident und Kongress gegenseitig über Veto, Haushaltsrecht und Bestätigung von Ernennungen; das wirkt besonders stark, wenn der Kongress von der anderen Partei beherrscht wird, kann aber zur Blockade führen. Ich halte keines der Modelle für grundsätzlich überlegen: Das präsidentielle kontrolliert stärker, das parlamentarische ist handlungsfähiger und lässt sich flexibler korrigieren.",
+        "criteria": [
+          "Kontrollmechanismen beider Systeme dargestellt",
+          "Folgen gleicher und geteilter Mehrheiten erörtert",
+          "Abgewogenes Urteil"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-semipraesidentiell",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Das semipräsidentielle System: Frankreich und die Kohabitation",
+    "period": "LB 4 · Systeme im Vergleich (eA)",
+    "intro": "In Frankreich gibt es einen mächtigen, direkt gewählten Präsidenten – und zugleich einen Premierminister, den die Nationalversammlung stürzen kann. Wie passt das zusammen?",
+    "grundwissen": [
+      "Semipräsidentielles System",
+      "Doppelte Exekutive",
+      "Kohabitation",
+      "Fünfte Republik"
+    ],
+    "paragraphs": [
+      "Das semipräsidentielle System verbindet Merkmale beider Grundtypen. Es gibt eine doppelte Exekutive: einen direkt vom Volk gewählten Präsidenten mit erheblichen eigenen Befugnissen und einen Premierminister mit Regierung, die vom Vertrauen des Parlaments abhängig sind. Der französische Politikwissenschaftler Maurice Duverger hat diesen Typ beschrieben; neben Frankreich gehören etwa Portugal und Polen in diese Gruppe.",
+      "In der Fünften Republik Frankreichs, die seit 1958 besteht, wird der Präsident seit 1962 direkt gewählt, heute für fünf Jahre. Er ernennt den Premierminister, leitet den Ministerrat, kann die Nationalversammlung auflösen und hat in Krisen weitreichende Notstandsbefugnisse. Die Nationalversammlung kann die Regierung durch einen Misstrauensantrag stürzen. Gesetzgebung und Haushalt liegen beim Parlament, die Regierung hat aber starke Instrumente, um Gesetze durchzusetzen.",
+      "Gehören Präsident und Parlamentsmehrheit demselben Lager an, ist der Präsident sehr mächtig, und der Premierminister setzt seine Politik um. Hat die Opposition die Mehrheit, muss der Präsident einen Premier aus ihren Reihen ernennen. Diese Kohabitation gab es 1986 bis 1988, 1993 bis 1995 und 1997 bis 2002. Dann verschiebt sich die Macht in der Innenpolitik zum Premierminister, während der Präsident vor allem in Außen- und Verteidigungspolitik Einfluss behält.",
+      "Im Vergleich zeigen sich Unterschiede und Gemeinsamkeiten: Wie im parlamentarischen System ist die Regierung abberufbar, wie im präsidentiellen hat der Präsident eine eigene Legitimation durch das Volk. Gewaltenteilung und Gewaltenverschränkung mischen sich. Allen drei Modellen gemeinsam sind freie Wahlen, Gewaltenteilung, unabhängige Gerichte und Grundrechte. Kritiker sehen die Gefahr einer starken Machtkonzentration beim Präsidenten, Befürworter die Verbindung von Führungsstärke und parlamentarischer Kontrolle."
+    ],
+    "takeaway": "Das semipräsidentielle System hat eine doppelte Exekutive aus direkt gewähltem Präsidenten und vom Parlament abhängigem Premierminister. In Frankreich bestimmt die Parlamentsmehrheit, ob der Präsident dominiert oder ob in der Kohabitation der Premier die Innenpolitik führt.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-semipraesidentiell",
+      "wiki-frankreich",
+      "wiki-kohabitation",
+      "wiki-parlamentarisch"
+    ],
+    "figures": [
+      "semipraesidentiellFrankreich"
+    ],
+    "quiz": {
+      "question": "Was bedeutet Kohabitation im französischen System?",
+      "answer": "Präsident und Parlamentsmehrheit gehören verschiedenen politischen Lagern an, der Premierminister kommt aus dem Lager der Mehrheit.",
+      "wrong": [
+        "Präsident und Premierminister werden in einer gemeinsamen Wahl auf derselben Liste gewählt.",
+        "Der Präsident regiert ohne Premierminister, weil das Parlament aufgelöst ist."
+      ],
+      "explanation": "Weil die Regierung vom Vertrauen der Nationalversammlung abhängt, muss der Präsident einen Premier ernennen, der eine Mehrheit hat – auch aus dem gegnerischen Lager."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale der drei Systemtypen",
+      "instruction": "Ordne die Merkmale dem Systemtyp zu, für den sie besonders typisch sind.",
+      "categories": [
+        "Parlamentarisch",
+        "Semipräsidentiell",
+        "Präsidentiell"
+      ],
+      "entries": [
+        {
+          "text": "Ein direkt gewählter Präsident ernennt einen Premier, den das Parlament stürzen kann.",
+          "target": 1,
+          "feedback": "Die doppelte Exekutive mit abberufbarer Regierung ist semipräsidentiell."
+        },
+        {
+          "text": "Das Staatsoberhaupt hat vor allem repräsentative Aufgaben, die Regierung hängt vom Parlament ab.",
+          "target": 0,
+          "feedback": "Schwaches Staatsoberhaupt und abberufbare Regierung sind parlamentarisch."
+        },
+        {
+          "text": "Der Chef der Exekutive kann vom Parlament nur bei schweren Vergehen abgesetzt werden.",
+          "target": 2,
+          "feedback": "Fehlende politische Abberufbarkeit ist präsidentiell."
+        },
+        {
+          "text": "Bei gegnerischer Parlamentsmehrheit verschiebt sich die Macht zum Regierungschef.",
+          "target": 1,
+          "feedback": "Das beschreibt die Kohabitation im semipräsidentiellen System."
+        }
+      ],
+      "conclusion": "Das semipräsidentielle System ist kein bloßer Zwischentyp: Je nach Mehrheiten funktioniert es eher präsidentiell oder eher parlamentarisch."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere anhand eines Schaubilds die Stellung von Präsident, Premierminister und Nationalversammlung in Frankreich.",
+        "hints": [
+          "Wer wählt, ernennt, stürzt oder löst auf?",
+          "Was ändert sich in der Kohabitation?"
+        ],
+        "model": "Das Volk wählt den Präsidenten direkt und die Nationalversammlung in eigenen Wahlen. Der Präsident ernennt den Premierminister und kann die Nationalversammlung auflösen; diese kann die Regierung durch einen Misstrauensantrag stürzen. Dadurch hat die Exekutive zwei Köpfe mit unterschiedlicher Legitimation. Gehören Präsident und Mehrheit zum selben Lager, dominiert der Präsident. In der Kohabitation muss er einen Premier der gegnerischen Mehrheit ernennen, der dann die Innenpolitik bestimmt, während der Präsident in Außen- und Verteidigungspolitik stark bleibt.",
+        "criteria": [
+          "Wahl- und Abberufungsbeziehungen korrekt",
+          "Doppelte Exekutive erklärt",
+          "Kohabitation und Machtverschiebung erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Reflektiere grundlegende Unterschiede und Gemeinsamkeiten parlamentarischer, semipräsidentieller und präsidentieller Demokratien.",
+        "hints": [
+          "Nutze die Kriterien Legitimationskette und Abhängigkeit von Parlament und Regierung.",
+          "Was verbindet alle drei als Demokratien?"
+        ],
+        "model": "Die Systeme unterscheiden sich vor allem in der Legitimationskette und in der Abhängigkeit der Regierung vom Parlament. Im parlamentarischen System ist die Regierung nur über das Parlament legitimiert und von ihm abhängig, im präsidentiellen hat der Präsident eine eigene Legitimation und ist unabhängig, im semipräsidentiellen gibt es beides nebeneinander. Daraus folgen unterschiedliche Machtverteilungen und Konfliktmuster, etwa Kohabitation oder Blockade. Gemeinsam ist allen drei, dass Herrschaft auf freien Wahlen beruht, durch Gewaltenteilung begrenzt ist und unabhängige Gerichte die Grundrechte schützen. Das zeigt: Demokratie lässt sich unterschiedlich organisieren, solange diese Grundprinzipien gesichert sind.",
+        "criteria": [
+          "Unterschiede mit beiden Kriterien herausgearbeitet",
+          "Gemeinsamkeiten demokratischer Modelle benannt",
+          "Reflektierendes Fazit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-systemempfehlung",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Verfassungsberatung: Parlamentarisch oder präsidentiell für eine junge Demokratie?",
+    "period": "LB 4 · Systeme im Vergleich (eA)",
+    "intro": "Eine Nation verabschiedet sich von der Diktatur und braucht eine Verfassung. Du sollst beraten: Welches Regierungssystem passt zu ihren Bedingungen?",
+    "grundwissen": [
+      "Systemwahl",
+      "Duale Legitimität",
+      "Koalitionsbildung",
+      "Verfassungsberatung"
+    ],
+    "paragraphs": [
+      "Staaten im Übergang zur Demokratie müssen entscheiden, wie sie ihre Macht organisieren. Die Wahl des Regierungssystems hat langfristige Folgen für Stabilität, Machtverteilung und die Chance, dass die Demokratie überlebt. Verfassungsberaterinnen und -berater wägen deshalb ab, welches Modell zu den gesellschaftlich-politischen Rahmenbedingungen eines Landes passt.",
+      "Für ein präsidentielles System spricht, dass die Bürgerinnen und Bürger ihre Regierungsspitze direkt wählen, die Verantwortlichkeit klar ist und die Regierung für eine feste Amtszeit stabil bleibt. Der Politikwissenschaftler Juan Linz warnte aber vor den „Gefahren des Präsidentialismus“: Präsident und Parlament haben beide eine eigene Legitimation und können sich blockieren, feste Amtszeiten machen das System starr, und die Präsidentschaftswahl funktioniert nach dem Prinzip „der Gewinner bekommt alles“. In jungen Demokratien kann ein Präsident versucht sein, seine Macht über die Verfassung hinaus auszudehnen.",
+      "Für ein parlamentarisches System spricht seine Flexibilität: Eine Regierung, die das Vertrauen verliert, kann ohne Verfassungskrise ausgetauscht werden. Koalitionen zwingen unterschiedliche Gruppen zur Zusammenarbeit, was in gespaltenen Gesellschaften Minderheiten einbinden kann. Allerdings braucht das System funktionierende Parteien; bei einem zersplitterten Parlament drohen instabile Regierungen und häufige Wechsel.",
+      "Eine begründete Empfehlung prüft die Rahmenbedingungen: Ist die Gesellschaft ethnisch, religiös oder regional gespalten? Gibt es gefestigte Parteien? Hat das Land Erfahrungen mit Machtmissbrauch durch starke Führungspersonen? Wie groß ist der Bedarf an schnellem Handeln, etwa nach einem Bürgerkrieg? Ergänzend lassen sich Sicherungen einbauen, etwa ein starkes Verfassungsgericht, Amtszeitbegrenzungen, Föderalismus oder eine Sperrklausel."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Eine Verfassungsempfehlung begründen",
+      "steps": [
+        "Rahmenbedingungen erfassen: Gesellschaftsstruktur, Parteiensystem, historische Erfahrungen, Sicherheitslage",
+        "Chancen des präsidentiellen Systems auf den Fall beziehen",
+        "Risiken des präsidentiellen Systems (duale Legitimität, Starrheit, Machtkonzentration) prüfen",
+        "Chancen und Risiken des parlamentarischen Systems (Flexibilität, Koalitionen, Instabilität) prüfen",
+        "Ergänzende Sicherungen vorschlagen (Verfassungsgericht, Amtszeitbegrenzung, Föderalismus)",
+        "Empfehlung formulieren und mit den wichtigsten zwei Bedingungen begründen"
+      ]
+    },
+    "takeaway": "Die Wahl zwischen parlamentarischem und präsidentiellem System hängt von den Rahmenbedingungen ab. Präsidentialismus bietet klare Verantwortlichkeit, birgt aber Blockade- und Machtkonzentrationsrisiken; Parlamentarismus ist flexibel und integrierend, braucht aber stabile Parteien.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-praesidentiell",
+      "wiki-parlamentarisch",
+      "idea",
+      "wiki-demokratisierung"
+    ],
+    "figures": [
+      "systemwahlWaage"
+    ],
+    "quiz": {
+      "question": "Welches Risiko des präsidentiellen Systems betonte Juan Linz besonders?",
+      "answer": "Präsident und Parlament haben jeweils eine eigene Legitimation und können sich ohne Ausweg gegenseitig blockieren.",
+      "wrong": [
+        "Die Regierung kann jederzeit vom Parlament gestürzt werden und ist deshalb instabil.",
+        "Das Volk hat keinen Einfluss auf die Wahl der Regierungsspitze."
+      ],
+      "explanation": "Die falschen Antworten beschreiben Probleme oder Merkmale anderer Systeme. Die duale Legitimität ist das Kernargument von Linz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Rahmenbedingungen gewichten",
+      "instruction": "Für die fiktive Republik Novarien liegen Befunde vor. Ordne sie danach, ob sie eher für ein parlamentarisches oder eher für ein präsidentielles System sprechen.",
+      "categories": [
+        "Eher parlamentarisch",
+        "Eher präsidentiell"
+      ],
+      "entries": [
+        {
+          "text": "Die Bevölkerung besteht aus drei Volksgruppen, die einander misstrauen.",
+          "target": 0,
+          "feedback": "Koalitionsregierungen können alle Gruppen einbinden, ein „Gewinner bekommt alles“-Amt würde Verlierer ausschließen."
+        },
+        {
+          "text": "Der frühere Diktator regierte als allmächtiger Präsident.",
+          "target": 0,
+          "feedback": "Erfahrungen mit Machtmissbrauch sprechen gegen ein starkes Präsidentenamt."
+        },
+        {
+          "text": "Es gibt kaum Parteien, das Parlament wäre stark zersplittert.",
+          "target": 1,
+          "feedback": "Ohne stabile Parteien drohen im parlamentarischen System instabile Regierungen."
+        },
+        {
+          "text": "Die Bevölkerung wünscht sich eine klar verantwortliche, direkt gewählte Führung.",
+          "target": 1,
+          "feedback": "Direkte Wahl und klare Verantwortlichkeit sind Stärken des Präsidentialismus."
+        }
+      ],
+      "conclusion": "Die Befunde widersprechen sich – wie in der Wirklichkeit. Eine gute Empfehlung gewichtet sie und ergänzt das gewählte System um Sicherungen gegen seine Schwächen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere je zwei Chancen und Risiken des parlamentarischen und des präsidentiellen Systems für eine junge Demokratie.",
+        "hints": [
+          "Denke an Stabilität, Machtverteilung und Einbindung von Minderheiten.",
+          "Nutze das Argument von Juan Linz."
+        ],
+        "model": "Das präsidentielle System bietet klare Verantwortlichkeit und eine direkt gewählte, für die Amtszeit stabile Führung. Risiken sind nach Juan Linz die duale Legitimität, die zu Blockaden führen kann, und die Gefahr, dass ein Präsident seine Macht über die Verfassung hinaus ausdehnt. Das parlamentarische System ist flexibel, weil eine Regierung ohne Verfassungskrise ausgetauscht werden kann, und bindet über Koalitionen verschiedene Gruppen ein. Seine Risiken sind instabile Regierungen bei zersplittertem Parlament und die Abhängigkeit von funktionierenden Parteien.",
+        "criteria": [
+          "Je zwei Chancen korrekt erläutert",
+          "Je zwei Risiken korrekt erläutert",
+          "Bezug auf junge Demokratien"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf für die fiktive Republik Novarien eine begründete Empfehlung für ein parlamentarisches oder ein präsidentielles System.",
+        "hints": [
+          "Nutze die Befunde aus der Werkstatt und den Kriterienkatalog.",
+          "Schlage Sicherungen gegen die Schwächen deines Modells vor."
+        ],
+        "model": "Ich empfehle Novarien ein parlamentarisches System. Entscheidend sind die Spaltung in drei misstrauische Volksgruppen und die Erfahrung mit einem allmächtigen Präsidenten: Ein Präsidentenamt, das eine Gruppe allein gewinnen kann, würde die anderen ausschließen und an die Diktatur erinnern, während Koalitionsregierungen alle Gruppen einbinden können. Die Schwäche, das zersplitterte Parteiensystem, lässt sich durch eine moderate Sperrklausel, ein konstruktives Misstrauensvotum und Förderung von Parteien abmildern. Ein starkes Verfassungsgericht und föderale Rechte für die Regionen sichern zusätzlich Minderheiten.",
+        "criteria": [
+          "Empfehlung klar formuliert",
+          "Mit Rahmenbedingungen begründet und abgewogen",
+          "Sicherungen gegen Schwächen vorgeschlagen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-personalisierung",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Personalisierung und Präsidentialisierung: Chancen und Gefahren",
+    "period": "LB 4 · Systeme im Vergleich (eA)",
+    "intro": "Wahlplakate zeigen Gesichter, TV-Duelle entscheiden Wahlkämpfe, und Regierungschefs regieren an ihren Parteien vorbei. Wird Politik immer mehr zur Sache einzelner Personen?",
+    "grundwissen": [
+      "Personalisierung",
+      "Präsidentialisierung",
+      "Machtkonzentration",
+      "Identifikation"
+    ],
+    "paragraphs": [
+      "Personalisierung bedeutet, dass in Politik und Berichterstattung Personen gegenüber Parteien, Programmen und Institutionen an Bedeutung gewinnen. Wahlkämpfe stellen Spitzenkandidatinnen und -kandidaten in den Mittelpunkt, Medien berichten über Charakter und Privatleben, und viele Menschen wählen eine Partei vor allem wegen ihrer Führungsperson. In Deutschland gibt es seit 2002 Fernsehduelle der Kanzlerkandidaten, die an US-amerikanische Präsidentschaftsdebatten erinnern.",
+      "Präsidentialisierung beschreibt eine tiefergehende Entwicklung: Auch in parlamentarischen Systemen gewinnen Regierungschefs mehr Machtressourcen und Unabhängigkeit gegenüber ihrer Partei und dem Parlament. Sie stützen sich auf eigene Beraterstäbe, sprechen über soziale Medien direkt die Bevölkerung an und treffen auf Gipfeln Entscheidungen, die Parlamente nachträglich bestätigen. Die Politikwissenschaftler Thomas Poguntke und Paul Webb haben diese Tendenz für viele Demokratien untersucht.",
+      "Die Entwicklung bietet Chancen. Klare Verantwortlichkeiten zeigen, wer für eine Politik einsteht und abgewählt werden kann. Bekannte Gesichter schaffen Bürgernähe und Identifikationspotenzial, besonders für Menschen, die sich wenig für Programme interessieren. Zugleich birgt sie Gefahren: Politische Inhalte werden vereinfacht und auf Sympathie reduziert, es kann ein Personenkult entstehen, und Macht konzentriert sich bei wenigen Personen, während Parteien und Parlamente an Einfluss verlieren.",
+      "In manchen Ländern geht die Entwicklung weiter: Populistische Führungspersonen inszenieren sich als einzige Stimme des Volkes und nutzen ihre Popularität, um Kontrollinstanzen zu schwächen. Für eine eigene Recherche lohnt es sich, ausgewählte Länder zu vergleichen: Wie werden Wahlkämpfe geführt, wie stark sind Parteien und Parlamente, wie wird Kritik an der Führungsperson behandelt?"
+    ],
+    "takeaway": "Personalisierung rückt Personen statt Programme in den Mittelpunkt, Präsidentialisierung verschiebt Macht zu Regierungschefs. Chancen sind klare Verantwortlichkeit, Bürgernähe und Identifikation, Gefahren Vereinfachung, Personenkult und Machtkonzentration.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-personalisierung",
+      "bpb-medien",
+      "bpb-deutsche-demokratie",
+      "wiki-praesidentiell"
+    ],
+    "figures": [
+      "personalisierungWaage"
+    ],
+    "quiz": {
+      "question": "Was beschreibt der Begriff Präsidentialisierung?",
+      "answer": "Regierungschefs gewinnen auch in parlamentarischen Systemen mehr Macht und Unabhängigkeit gegenüber Partei und Parlament.",
+      "wrong": [
+        "Ein parlamentarisches System wird durch Verfassungsänderung in ein präsidentielles umgewandelt.",
+        "Der Bundespräsident übernimmt die Aufgaben der Bundesregierung."
+      ],
+      "explanation": "Präsidentialisierung ist eine Entwicklung der Praxis, keine Änderung der Verfassung. Das System bleibt formal parlamentarisch."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Chancen und Gefahren unterscheiden",
+      "instruction": "Ordne die Beobachtungen als Chance oder Gefahr von Personalisierung und Präsidentialisierung ein.",
+      "categories": [
+        "Chance",
+        "Gefahr"
+      ],
+      "entries": [
+        {
+          "text": "Wählerinnen wissen genau, wer für die Regierungspolitik verantwortlich ist.",
+          "target": 0,
+          "feedback": "Klare Verantwortlichkeiten erleichtern die Kontrolle durch Wahlen."
+        },
+        {
+          "text": "Im Wahlkampf geht es fast nur noch um das Auftreten im TV-Duell, kaum um Programme.",
+          "target": 1,
+          "feedback": "Die Reduzierung auf Personen vereinfacht politische Inhalte."
+        },
+        {
+          "text": "Eine Kanzlerin erreicht über Videobotschaften auch politikferne Menschen.",
+          "target": 0,
+          "feedback": "Direkte Ansprache schafft Bürgernähe und Identifikation."
+        },
+        {
+          "text": "Ein Regierungschef ersetzt kritische Ministerinnen durch persönliche Vertraute.",
+          "target": 1,
+          "feedback": "Machtkonzentration bei einer Person schwächt Kontrolle."
+        }
+      ],
+      "conclusion": "Ob Personalisierung der Demokratie nützt, hängt davon ab, ob Parteien, Parlamente und Medien die Führungspersonen weiterhin wirksam kontrollieren."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere Personalisierung und Präsidentialisierung und zeige je eine Erscheinungsform in Deutschland.",
+        "hints": [
+          "Unterscheide Wahlkampf und Regierungspraxis.",
+          "Denke an TV-Duelle und Entscheidungen auf Gipfeln."
+        ],
+        "model": "Personalisierung meint, dass Personen gegenüber Parteien und Programmen wichtiger werden; in Deutschland zeigt sich das etwa in TV-Duellen der Kanzlerkandidaten seit 2002 und in Wahlplakaten, die vor allem Gesichter zeigen. Präsidentialisierung bedeutet, dass Regierungschefs auch im parlamentarischen System mehr Macht und Unabhängigkeit gewinnen; ein Beispiel sind Entscheidungen, die die Bundeskanzlerin oder der Bundeskanzler auf internationalen Gipfeln trifft und die Bundestag und Regierungsfraktionen anschließend nur noch bestätigen.",
+        "criteria": [
+          "Beide Begriffe zutreffend erklärt",
+          "Je eine Erscheinungsform in Deutschland",
+          "Unterschied Wahlkampf – Regierungspraxis deutlich"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile auf der Basis eigener Recherche Chancen und Gefahren der Präsidentialisierung in einem ausgewählten Land für demokratische Prozesse.",
+        "hints": [
+          "Recherchiere Wahlkampfstil, Rolle von Partei und Parlament und Umgang mit Kritik.",
+          "Wäge die Chancen und Gefahren aus der Lektion ab."
+        ],
+        "model": "Eine gute Lösung wählt ein konkretes Land und belegt mit Recherchen, wie stark die Regierungsspitze Partei, Parlament und Medien dominiert, etwa durch Personalentscheidungen, direkte Kommunikation über soziale Medien oder Umgang mit kritischen Journalistinnen. Sie benennt Chancen wie klare Verantwortlichkeit und Mobilisierung und Gefahren wie Vereinfachung, Personenkult und Schwächung der Kontrollinstanzen. Das Urteil unterscheidet, ob die Präsidentialisierung innerhalb demokratischer Grenzen bleibt oder bereits demokratische Prozesse aushöhlt, und begründet das mit dem Zustand von Parlament, Justiz und Presse.",
+        "criteria": [
+          "Recherchierte Belege zu einem Land",
+          "Chancen und Gefahren abgewogen",
+          "Urteil über Folgen für demokratische Prozesse begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-mischformen-systemwandel",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Mischformen zwischen Demokratie und Diktatur und Systemwandel",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Demokratien sterben heute selten durch Putsche. Häufiger werden sie schrittweise ausgehöhlt – mit Wahlen, aber ohne faire Bedingungen. Wie ordnet man solche Systeme ein?",
+    "grundwissen": [
+      "Defekte Demokratie",
+      "Wahlautokratie",
+      "Hybrides Regime",
+      "Autokratisierung"
+    ],
+    "paragraphs": [
+      "Zwischen Demokratie und Diktatur liegen Mischformen. Wolfgang Merkel spricht von defekten Demokratien: Es gibt Wahlen, aber Teilregime sind beschädigt. In einer exklusiven Demokratie sind Teile der Bevölkerung vom Wahlrecht ausgeschlossen, in einer illiberalen Demokratie sind Grundrechte und Rechtsstaat geschwächt, in einer delegativen Demokratie umgeht die Regierung Parlament und Gerichte, und in einer Enklavendemokratie entziehen sich Akteure wie das Militär der demokratischen Kontrolle.",
+      "Andere Begriffe beschreiben Regime, die schon autoritär sind, aber Wahlen abhalten: Wahlautokratien oder kompetitiv-autoritäre Regime. Die Opposition darf antreten, hat aber kaum faire Chancen, weil Medien kontrolliert, Wahlkreise zugeschnitten und Kritiker eingeschüchtert werden. Solche Systeme werden auch hybride Regime genannt.",
+      "Systemwandel verläuft heute oft schleichend. Typische Schritte der Autokratisierung sind: die Regierung bringt Verfassungsgericht und Justiz unter ihre Kontrolle, schränkt unabhängige Medien ein, ändert das Wahlrecht zu ihren Gunsten, erschwert die Arbeit von Nichtregierungsorganisationen und erklärt Kritiker zu Feinden des Volkes. Jeder Schritt wirkt einzeln legal, zusammen verändern sie den Charakter des Systems. Das Europäische Parlament bezeichnete Ungarn 2022 in einer Entschließung als „hybrides Regime der Wahlautokratie“. Umgekehrt zeigen Länder wie Taiwan oder Südkorea, dass auch Demokratisierung gelingen kann.",
+      "Die Einordnung von Mischformen ist umstritten. Wann ist eine Demokratie nur defekt, wann schon eine Autokratie? Indizes kommen zu unterschiedlichen Ergebnissen, und Regierungen wehren sich gegen Etiketten. Wer diskutiert, sollte konkrete Entwicklungen benennen, sie an den Kriterien Partizipation, Gewaltenteilung und Rechtsstaat messen und den Verlauf über mehrere Jahre betrachten."
+    ],
+    "takeaway": "Defekte Demokratien und Wahlautokratien sind Mischformen zwischen Demokratie und Diktatur. Autokratisierung geschieht oft schrittweise über Justiz, Medien und Wahlrecht; ihre Einordnung erfordert Kriterien und den Blick auf Entwicklungen über Zeit.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "wiki-defekte-demokratie",
+      "vdem",
+      "bti",
+      "wiki-autoritarismus"
+    ],
+    "figures": [
+      "regimeKontinuum"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet eine Wahlautokratie?",
+      "answer": "Es finden Wahlen statt, die Opposition hat aber wegen kontrollierter Medien und unfairer Bedingungen kaum echte Chancen.",
+      "wrong": [
+        "Es gibt keinerlei Wahlen, alle Ämter werden vererbt.",
+        "Die Wahlen sind frei und fair, nur die Wahlbeteiligung ist niedrig."
+      ],
+      "explanation": "Wahlautokratien nutzen Wahlen als Fassade der Legitimation. Entscheidend ist, dass der Wettbewerb nicht fair ist."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Schritte der Autokratisierung erkennen",
+      "instruction": "Ordne die Maßnahmen einer fiktiven Regierung dem Bereich zu, den sie aushöhlen.",
+      "categories": [
+        "Justiz & Gewaltenteilung",
+        "Medien & Öffentlichkeit",
+        "Wahlen & Opposition"
+      ],
+      "entries": [
+        {
+          "text": "Das Rentenalter für Richter wird gesenkt, frei gewordene Stellen besetzt die Regierung.",
+          "target": 0,
+          "feedback": "So bringt eine Regierung die Justiz unter ihre Kontrolle."
+        },
+        {
+          "text": "Eine staatsnahe Stiftung kauft regionale Zeitungen auf.",
+          "target": 1,
+          "feedback": "Die Konzentration der Medien schwächt die freie Öffentlichkeit."
+        },
+        {
+          "text": "Wahlkreise werden so zugeschnitten, dass die Regierungspartei mehr Sitze gewinnt.",
+          "target": 2,
+          "feedback": "Manipulierter Wahlkreiszuschnitt verzerrt den Wettbewerb."
+        },
+        {
+          "text": "Oppositionsparteien erhalten keine Sendezeit im öffentlichen Rundfunk.",
+          "target": 2,
+          "feedback": "Ungleicher Zugang zu Medien benachteiligt die Opposition bei Wahlen."
+        }
+      ],
+      "conclusion": "Keine Maßnahme allein beendet die Demokratie – zusammen aber verändern sie das System. Deshalb ist es wichtig, Entwicklungen früh zu erkennen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe an einem Beispiel, welche konkreten politischen Entwicklungen einen möglichen Systemwandel von der Demokratie zur Wahlautokratie anzeigen.",
+        "hints": [
+          "Prüfe Justiz, Medien, Wahlrecht und Zivilgesellschaft.",
+          "Nenne mindestens drei Entwicklungen."
+        ],
+        "model": "In Ungarn hat die Regierungsmehrheit nach 2010 die Verfassung mehrfach geändert und die Zuständigkeiten des Verfassungsgerichts beschränkt. Große Teile der Medien gingen an regierungsnahe Eigentümer oder eine staatsnahe Stiftung, sodass die Opposition kaum gleiche Chancen auf Aufmerksamkeit hat. Wahlrecht und Wahlkreise wurden geändert, und Nichtregierungsorganisationen mit ausländischer Finanzierung gerieten unter Druck. Diese Entwicklungen führten dazu, dass das Europäische Parlament das Land 2022 als hybrides Regime der Wahlautokratie bezeichnete.",
+        "criteria": [
+          "Konkretes Beispiel gewählt",
+          "Mindestens drei Entwicklungen beschrieben",
+          "Bezug zu Merkmalen der Wahlautokratie hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, wie ein solches System eingeordnet werden sollte: als defekte Demokratie oder als Autokratie.",
+        "hints": [
+          "Nutze die Kriterien Partizipation, Gewaltenteilung und Rechtsstaat.",
+          "Bedenke, warum Indizes zu unterschiedlichen Ergebnissen kommen."
+        ],
+        "model": "Für die Einordnung als defekte Demokratie spricht, dass weiterhin Wahlen stattfinden, Oppositionsparteien antreten und im Parlament sitzen und es eine Öffentlichkeit gibt, in der Kritik möglich ist. Für die Einordnung als Autokratie spricht, dass der Wettbewerb durch Medienkontrolle und Wahlrechtsänderungen nicht mehr fair ist und die Gewaltenteilung durch eine abhängige Justiz geschwächt wurde. Indizes gewichten diese Kriterien unterschiedlich und kommen deshalb zu verschiedenen Ergebnissen. Ich halte die Bezeichnung Wahlautokratie für treffend, wenn die Opposition die Regierung realistisch nicht mehr ablösen kann, denn die Möglichkeit eines friedlichen Machtwechsels ist der Kern der Demokratie.",
+        "criteria": [
+          "Argumente für beide Einordnungen",
+          "Kriterien ausdrücklich angewendet",
+          "Begründetes Urteil mit Maßstab"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-antidemokratische-tendenzen",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Antidemokratische Tendenzen und freiheitssichernde Mechanismen",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Demokratien werden nicht nur von außen bedroht. Wenn Menschen Institutionen verachten und Minderheiten ausgrenzen, gerät auch ein stabiles System ins Wanken – es sei denn, die Bürgerinnen und Bürger halten dagegen.",
+    "review": "Rückgriff auf PuG 11: wehrhafte Demokratie, Extremismus und Populismus.",
+    "grundwissen": [
+      "Demokratische Grundhaltung",
+      "Einklagbarkeit von Grundrechten",
+      "Minderheitenschutz",
+      "Diskriminierungsverbot"
+    ],
+    "paragraphs": [
+      "Antidemokratische Tendenzen zeigen sich in verschiedenen Bereichen. In der Politik etwa, wenn Wahlergebnisse ohne Belege als gefälscht bezeichnet und Gerichte als Feinde dargestellt werden; der Sturm auf das US-Kapitol am 6. Januar 2021 zeigte, wohin solche Behauptungen führen können. In den Medien, wenn Desinformation verbreitet und unabhängiger Journalismus pauschal als „Lügenpresse“ verunglimpft wird. In der Gesellschaft, wenn Verschwörungserzählungen, Antisemitismus und Hass auf Minderheiten zunehmen; 2022 deckten Ermittler in Deutschland ein Netzwerk aus dem Reichsbürgermilieu auf, das einen gewaltsamen Umsturz geplant haben soll.",
+      "Die Stabilität einer Demokratie hängt von der demokratischen Grundhaltung ihrer Bürgerinnen und Bürger ab: der Bereitschaft, Wahlniederlagen anzuerkennen, andere Meinungen auszuhalten, Konflikte friedlich auszutragen und Institutionen zu achten, auch wenn man ihre Entscheidungen kritisiert. Wo diese Haltung schwindet, können selbst gute Verfassungen ausgehöhlt werden.",
+      "Freiheitssichernde Mechanismen schützen vor dem Missbrauch von Mehrheiten. Grundrechte sind einklagbar: Wer sich durch den Staat in seinen Grundrechten verletzt sieht, kann nach Ausschöpfung des Rechtswegs Verfassungsbeschwerde beim Bundesverfassungsgericht erheben (Art. 93 GG). Minderheitenschutz und das Diskriminierungsverbot sichern, dass auch Menschen, die nicht zur Mehrheit gehören, gleiche Rechte haben. Seit 1994 bestimmt Art. 3 Abs. 3 GG: Niemand darf wegen seiner Behinderung benachteiligt werden; seit 2009 gilt in Deutschland auch die UN-Behindertenrechtskonvention, die volle Teilhabe und Inklusion verlangt.",
+      "Demokratische Problemlösungsprozesse sind oft langsam: Gesetze werden beraten, Interessen angehört, Gerichte prüfen. Gerade diese Verfahren schützen aber die Freiheit, weil sie Fehler korrigierbar machen und niemandem unbegrenzte Macht geben. Wer sie wertschätzt, unterscheidet berechtigte Kritik an einzelnen Entscheidungen von der Ablehnung der Demokratie selbst."
+    ],
+    "takeaway": "Antidemokratische Tendenzen in Politik, Medien und Gesellschaft gefährden auch stabile Demokratien. Schutz bieten die demokratische Grundhaltung der Bürgerinnen und Bürger und freiheitssichernde Mechanismen wie einklagbare Grundrechte, Minderheitenschutz und Diskriminierungsverbot.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg-art3",
+      "gg-art93",
+      "wiki-verfassungsbeschwerde",
+      "wiki-minderheitenschutz",
+      "brk",
+      "wiki-brk",
+      "verfassungsschutz"
+    ],
+    "figures": [
+      "freiheitsSicherung"
+    ],
+    "quiz": {
+      "question": "Wie kann sich eine Person wehren, die sich durch ein Gesetz in ihren Grundrechten verletzt sieht?",
+      "answer": "Sie kann nach Ausschöpfung des Rechtswegs Verfassungsbeschwerde beim Bundesverfassungsgericht erheben.",
+      "wrong": [
+        "Sie kann beim Bundespräsidenten beantragen, das Gesetz außer Kraft zu setzen.",
+        "Sie muss bis zur nächsten Bundestagswahl warten, weil Gesetze nur politisch änderbar sind."
+      ],
+      "explanation": "Die Einklagbarkeit der Grundrechte ist ein zentraler freiheitssichernder Mechanismus des Grundgesetzes."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Tendenzen und Gegenmittel",
+      "instruction": "Ordne die Beispiele zu: antidemokratische Tendenz oder freiheitssichernder Mechanismus?",
+      "categories": [
+        "Antidemokratische Tendenz",
+        "Freiheitssichernder Mechanismus"
+      ],
+      "entries": [
+        {
+          "text": "Ein Politiker erklärt eine verlorene Wahl ohne Belege für gefälscht.",
+          "target": 0,
+          "feedback": "Das Nicht-Anerkennen von Wahlergebnissen untergräbt das Vertrauen in die Demokratie."
+        },
+        {
+          "text": "Eine Rollstuhlfahrerin klagt erfolgreich auf barrierefreien Zugang zu einem Amt.",
+          "target": 1,
+          "feedback": "Diskriminierungsverbot und Einklagbarkeit sichern Teilhabe."
+        },
+        {
+          "text": "In Chatgruppen werden Journalistinnen als „Volksverräter“ beschimpft und bedroht.",
+          "target": 0,
+          "feedback": "Angriffe auf die Presse gefährden die freie Öffentlichkeit."
+        },
+        {
+          "text": "Das Bundesverfassungsgericht erklärt ein Gesetz für nichtig, weil es eine Minderheit benachteiligt.",
+          "target": 1,
+          "feedback": "Gerichtliche Kontrolle schützt Minderheiten vor Mehrheitsentscheidungen."
+        }
+      ],
+      "conclusion": "Institutionen allein reichen nicht. Sie wirken nur, wenn Bürgerinnen und Bürger sie nutzen, verteidigen und antidemokratischen Tendenzen widersprechen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem aktuellen Beispiel eine antidemokratische Tendenz und zeige, welche freiheitssichernden Mechanismen ihr entgegenwirken.",
+        "hints": [
+          "Wähle ein Beispiel aus Politik, Medien oder Gesellschaft.",
+          "Nenne mindestens zwei Mechanismen."
+        ],
+        "model": "Eine antidemokratische Tendenz ist die zunehmende Bedrohung von Kommunalpolitikerinnen und -politikern durch Hassnachrichten, die manche zum Rückzug aus ihrem Amt bewegt. Das schwächt die demokratische Beteiligung, weil sich weniger Menschen für Ämter zur Verfügung stellen. Dagegen wirken der Rechtsstaat, der Beleidigungen und Bedrohungen strafrechtlich verfolgt, und Beratungsstellen, die Betroffene unterstützen. Auch die Meinungsfreiheit selbst ist ein Schutz, weil Bürgerinnen und Bürger sich öffentlich mit Bedrohten solidarisieren können.",
+        "criteria": [
+          "Tendenz konkret beschrieben",
+          "Gefahr für die Demokratie erklärt",
+          "Mindestens zwei Gegenmechanismen erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, warum die demokratische Grundhaltung der Bürgerinnen und Bürger für die Stabilität eines politischen Systems wichtiger sein kann als eine gute Verfassung.",
+        "hints": [
+          "Denke an die Weimarer Republik oder an aktuelle Beispiele.",
+          "Was können Institutionen nicht allein leisten?"
+        ],
+        "model": "Eine Verfassung legt Regeln fest, kann sie aber nicht selbst durchsetzen. Wenn eine Mehrheit der Bürgerinnen und Bürger und der Eliten Wahlniederlagen nicht mehr akzeptiert, Gerichte verachtet und politische Gegner als Feinde sieht, lassen sich auch gute Regeln aushebeln; die Weimarer Republik scheiterte auch daran, dass zu wenige Menschen sie verteidigten. Umgekehrt können überzeugte Demokratinnen und Demokraten Schwächen einer Verfassung ausgleichen, etwa durch Protest, Wahlen und Engagement. Allerdings braucht auch die beste Haltung Institutionen, über die sie wirksam wird. Beides ergänzt sich, doch ohne demokratische Grundhaltung bleibt die Verfassung Papier.",
+        "criteria": [
+          "Grenzen der Verfassung allein erklärt",
+          "Historisches oder aktuelles Beispiel",
+          "Abgewogenes Fazit zum Verhältnis Haltung – Institution"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-projekt-gegen-antidemokratie",
+    "lb": 4,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Projekt: Antidemokratischen Einstellungen in der Schule begegnen",
+    "period": "LB 4 · Systeme im Vergleich (eA)",
+    "intro": "Wissen über Demokratie ist gut – sich für sie einzusetzen, ist besser. Diese Lektion bereitet ein Schulprojekt vor: vom Umgang mit Parolen bis zur Informationsveranstaltung.",
+    "grundwissen": [
+      "Stammtischparolen",
+      "Antisemitismusprävention",
+      "Schule ohne Rassismus – Schule mit Courage",
+      "Inklusion"
+    ],
+    "paragraphs": [
+      "Antidemokratische Einstellungen begegnen uns oft im Alltag: als Parole beim Familienessen, als Witz in der Klasse oder als Kommentar im Netz. Für den Umgang mit solchen „Stammtischparolen“ haben Bildungsangebote Strategien entwickelt. Wichtig ist, ruhig zu bleiben, nachzufragen und die Person zum Begründen aufzufordern, bei einem Punkt zu bleiben, Fakten gezielt einzusetzen, Gefühle hinter der Parole ernst zu nehmen, ohne der Aussage zuzustimmen, und klare Grenzen zu ziehen, wenn Menschen herabgewürdigt werden. Oft geht es weniger darum, den Sprecher zu überzeugen, als die Zuhörenden zu erreichen und Betroffene zu unterstützen.",
+      "Antisemitismusprävention setzt bei Wissen und Begegnung an: Informationen über jüdisches Leben heute, Erinnerungsarbeit, Besuche von Gedenkorten, Gespräche mit Zeitzeuginnen oder jüdischen Jugendlichen und die Auseinandersetzung mit antisemitischen Verschwörungsmythen, auch in sozialen Medien. Viele Schulen gehören zum Netzwerk „Schule ohne Rassismus – Schule mit Courage“: Mindestens 70 Prozent aller Menschen, die an einer Schule lernen und arbeiten, verpflichten sich per Unterschrift, gegen Diskriminierung aktiv zu werden und regelmäßig Projekte durchzuführen.",
+      "Auch Angebote zu Integration und Inklusion stärken die Demokratie, weil sie Ausgrenzung abbauen: Patenschaften für neu zugewanderte Schülerinnen und Schüler, barrierefreie Schulveranstaltungen oder gemeinsame Sportprojekte von Menschen mit und ohne Behinderung.",
+      "Ein Projekt gelingt mit klarer Planung: Problem und Ziel bestimmen, Zielgruppe festlegen, externe Expertinnen und Experten einbeziehen – etwa von Beratungsstellen, Gedenkstätten oder der politischen Bildung –, ein Format wählen, etwa eine Informationsveranstaltung, Lernen durch Lehren in jüngeren Klassen oder ein digitales Angebot, die Umsetzung verteilen, die Ergebnisse im schulischen Rahmen präsentieren und die Wirkung auswerten. Das Projekt selbst findet im Unterricht und in der Schule statt; diese Lektion hilft bei der Vorbereitung."
+    ],
+    "takeaway": "Gegen antidemokratische Einstellungen helfen Argumentationsstrategien gegen Parolen, Antisemitismusprävention, Netzwerke wie „Schule ohne Rassismus – Schule mit Courage“ und Angebote zu Integration und Inklusion. Ein gut geplantes Schulprojekt verbindet Wissen mit Engagement.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "sor-smc",
+      "wiki-antisemitismus",
+      "bpb-rechtsextremismus",
+      "exit",
+      "brk"
+    ],
+    "figures": [
+      "projektBausteine"
+    ],
+    "quiz": {
+      "question": "Welche Strategie ist im Umgang mit einer Stammtischparole besonders sinnvoll?",
+      "answer": "Ruhig nachfragen, die Person zum Begründen auffordern und klare Grenzen ziehen, wenn Menschen herabgewürdigt werden.",
+      "wrong": [
+        "Die Parole lautstark mit einer noch schärferen Gegenparole übertönen.",
+        "Schweigen, weil jede Antwort die Parole nur weiter verbreitet."
+      ],
+      "explanation": "Nachfragen bringt Behauptungen ins Wanken, Grenzen schützen Betroffene. Schweigen kann als Zustimmung verstanden werden, Gegenparolen eskalieren."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ein Schulprojekt planen",
+      "instruction": "Bringe die Schritte eines Projekts gegen antidemokratische Einstellungen in eine sinnvolle Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Problem bestimmen: Welche Einstellungen oder Vorfälle beschäftigen unsere Schule?",
+          "target": 0,
+          "feedback": "Ein Projekt braucht einen konkreten Anlass."
+        },
+        {
+          "text": "Ziel und Zielgruppe festlegen, z. B. Argumentationstraining für die 8. Klassen",
+          "target": 1,
+          "feedback": "Klare Ziele machen den Erfolg überprüfbar."
+        },
+        {
+          "text": "Externe Expertinnen und Experten einladen und Format planen",
+          "target": 2,
+          "feedback": "Fachleute bringen Wissen und Erfahrung ein."
+        },
+        {
+          "text": "Projekt durchführen und Ergebnisse im schulischen Rahmen präsentieren",
+          "target": 3,
+          "feedback": "Die Präsentation macht das Engagement sichtbar."
+        },
+        {
+          "text": "Wirkung auswerten und Folgeprojekte vereinbaren",
+          "target": 4,
+          "feedback": "Die Auswertung sichert, dass das Engagement nachhaltig bleibt."
+        }
+      ],
+      "conclusion": "Ein Projekt ist mehr als eine Veranstaltung: Es beginnt mit einer genauen Analyse und endet mit der Frage, was es bewirkt hat."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Reagiere schriftlich auf die Parole „Die Politiker machen doch eh, was sie wollen – Wählen bringt nichts.“ Wende mindestens drei Strategien an.",
+        "hints": [
+          "Frag nach, was genau gemeint ist.",
+          "Nutze Fakten und nimm das Gefühl ernst, ohne zuzustimmen."
+        ],
+        "model": "Ich würde zuerst nachfragen: „Woran machst du das fest – an einer bestimmten Entscheidung?“ Damit fordere ich eine Begründung ein. Dann nehme ich das Gefühl ernst: „Ich verstehe, dass man sich manchmal nicht gehört fühlt.“ Anschließend bringe ich Fakten ein: Wahlen haben in Deutschland immer wieder zu Regierungswechseln geführt, und Abgeordnete müssen sich in Wahlkreisen und vor der Presse rechtfertigen. Zum Schluss zeige ich eine Alternative auf: Wer nicht wählt, überlässt anderen die Entscheidung; man kann Abgeordnete auch direkt anschreiben oder sich in Initiativen engagieren.",
+        "criteria": [
+          "Mindestens drei Strategien erkennbar angewandt",
+          "Sachlicher, respektvoller Ton",
+          "Fakten und Alternative eingebracht"
+        ]
+      },
+      "2": {
+        "prompt": "Entwirf ein Konzept für ein Schulprojekt zum Umgang mit antidemokratischen Einstellungen, das externe Expertinnen und Experten einbezieht und im schulischen Rahmen präsentiert wird.",
+        "hints": [
+          "Nutze die Projektschritte aus der Werkstatt.",
+          "Begründe Format und Zielgruppe."
+        ],
+        "model": "Projekt „Courage-Tage“: Anlass sind abwertende Kommentare in Klassenchats. Ziel ist, dass Schülerinnen und Schüler der 9. Klassen Hassrede erkennen und angemessen reagieren können. Wir laden eine Referentin einer Beratungsstelle gegen Rechtsextremismus für ein Argumentationstraining ein und besuchen mit einer Gruppe eine Gedenkstätte. Anschließend gestalten Kursteilnehmende nach dem Prinzip Lernen durch Lehren Workshops für die 9. Klassen und ein kurzes Erklärvideo für die Schulhomepage. Die Ergebnisse präsentieren wir bei einem Informationsabend für Eltern. Eine Umfrage vor und nach dem Projekt zeigt, ob sich das Wissen verbessert hat.",
+        "criteria": [
+          "Anlass, Ziel und Zielgruppe klar",
+          "Externe Fachleute und passendes Format",
+          "Präsentation und Auswertung geplant"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-wandel-kompromiss",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Gesellschaftlicher Wandel und politische Reaktionen: Kompromisse brauchen Zeit",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Von der Ehe für alle bis zum Klimaschutzgesetz: Gesellschaftliche Bewegungen verändern Politik – aber selten sofort. Gerade das ist ein Kennzeichen pluralistischer Demokratie.",
+    "grundwissen": [
+      "Pluralismus",
+      "Interessenausgleich",
+      "Kompromiss",
+      "Soziale Bewegung"
+    ],
+    "paragraphs": [
+      "Gesellschaftlicher Wandel zeigt sich oft zuerst in Bewegungen. Die Frauenbewegung erkämpfte 1918 das Frauenwahlrecht; das Grundgesetz bestimmte 1949 die Gleichberechtigung von Männern und Frauen, doch es dauerte Jahrzehnte, bis widersprechende Gesetze geändert waren. Ein Gesetz von 2015 schreibt für die Aufsichtsräte großer börsennotierter und mitbestimmter Unternehmen eine Frauenquote von 30 Prozent vor; 2021 kamen Vorgaben für Vorstände hinzu.",
+      "Die Bewegung für die Rechte von Lesben, Schwulen, bisexuellen, trans-, inter- und queeren Menschen (LGBTIQ+) setzte ebenfalls schrittweise Veränderungen durch: 1994 wurde der Strafrechtsparagraf 175 gestrichen, 2001 die eingetragene Lebenspartnerschaft eingeführt, 2017 beschloss der Bundestag die Ehe für alle. Nach einem Beschluss des Bundesverfassungsgerichts von 2017 gibt es seit Ende 2018 im Personenstandsrecht neben „männlich“ und „weiblich“ auch die Angabe „divers“.",
+      "Die Klimaproteste von Fridays for Future brachten ab 2018 viele junge Menschen auf die Straße. 2019 beschloss der Bundestag das Bundes-Klimaschutzgesetz. Das Bundesverfassungsgericht entschied 2021, dass die Regelungen die Freiheitsrechte künftiger Generationen nicht ausreichend schützten; daraufhin wurde das Gesetz verschärft und das Ziel der Klimaneutralität auf 2045 vorgezogen. Über den Weg dorthin – etwa die Förderung erneuerbarer Energien und die Lastenverteilung – wird weiter gestritten.",
+      "Diese Beispiele zeigen den langwierigen Interessenausgleich in einer pluralistischen Demokratie. Viele Gruppen mit unterschiedlichen Werten und Interessen müssen gehört werden, Parteien suchen Mehrheiten, Gerichte prüfen. Das Ergebnis sind Kompromisse, die selten eine Seite ganz zufriedenstellen. Für Engagierte ist das oft frustrierend; zugleich sichert es, dass Veränderungen von breiten Mehrheiten getragen werden und Minderheiten nicht übergangen werden."
+    ],
+    "takeaway": "Bewegungen für Frauenrechte, LGBTIQ+-Rechte und Klimaschutz haben politische Reaktionen wie Frauenquote, Ehe für alle, die Option „divers“ und Klimaziele bewirkt. Der langwierige Interessenausgleich und notwendige Kompromisse sind Ausdruck pluralistischer Demokratie.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "wiki-frauenquote",
+      "wiki-ehe-fuer-alle",
+      "wiki-drittes-geschlecht",
+      "wiki-ksg",
+      "bverfg-klima",
+      "wiki-pluralismus",
+      "wiki-kompromiss"
+    ],
+    "figures": [
+      "wandelReaktionen"
+    ],
+    "quiz": {
+      "question": "Warum dauert es in einer pluralistischen Demokratie oft lange, bis gesellschaftlicher Wandel zu Gesetzen führt?",
+      "answer": "Weil viele Gruppen mit unterschiedlichen Interessen beteiligt sind und Mehrheiten und Kompromisse erst gefunden werden müssen.",
+      "wrong": [
+        "Weil Gesetze in Deutschland grundsätzlich erst nach einer Volksabstimmung in Kraft treten.",
+        "Weil das Grundgesetz Änderungen des Familienrechts ausdrücklich verbietet."
+      ],
+      "explanation": "Pluralismus bedeutet, dass verschiedene Interessen legitim sind. Ihr Ausgleich braucht Verhandlungen, Mehrheiten und oft gerichtliche Klärung."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Vom Protest zum Klimaziel",
+      "instruction": "Bringe die Stationen der Klimapolitik in Deutschland in die richtige Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Schülerinnen und Schüler beginnen mit wöchentlichen Klimastreiks (Fridays for Future).",
+          "target": 0,
+          "feedback": "Ab 2018 verbreitete sich die Bewegung von Schweden aus auch in Deutschland."
+        },
+        {
+          "text": "Der Bundestag beschließt das erste Bundes-Klimaschutzgesetz.",
+          "target": 1,
+          "feedback": "2019 wurden erstmals verbindliche Jahresemissionsmengen festgelegt."
+        },
+        {
+          "text": "Das Bundesverfassungsgericht verlangt mehr Schutz der Freiheit künftiger Generationen.",
+          "target": 2,
+          "feedback": "Der Klimabeschluss vom 24. März 2021 verpflichtete den Gesetzgeber nachzubessern."
+        },
+        {
+          "text": "Das Gesetz wird verschärft, Klimaneutralität soll bis 2045 erreicht werden.",
+          "target": 3,
+          "feedback": "Noch 2021 zog der Bundestag das Ziel vor."
+        }
+      ],
+      "conclusion": "Protest, Parlament und Gericht wirkten zusammen. Die Umsetzung bleibt umstritten – auch das gehört zum demokratischen Prozess."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe an einem Beispiel, wie eine gesellschaftliche Bewegung zu einer politischen Reaktion geführt hat.",
+        "hints": [
+          "Wähle Frauenrechte, LGBTIQ+-Rechte oder Klimaproteste.",
+          "Zeige die Schritte von der Forderung bis zum Gesetz."
+        ],
+        "model": "Die Bewegung für die Rechte homosexueller Menschen forderte über Jahrzehnte Gleichbehandlung. Zunächst wurde 1994 der Paragraf 175 gestrichen, der sexuelle Handlungen zwischen Männern unter bestimmten Umständen bestrafte. 2001 folgte die eingetragene Lebenspartnerschaft als eigene Rechtsform, die nach und nach der Ehe angeglichen wurde. 2017 beschloss der Bundestag schließlich die Ehe für alle. Der Weg zeigt, wie sich Forderungen schrittweise über Kompromisse durchsetzten.",
+        "criteria": [
+          "Bewegung und Forderung beschrieben",
+          "Mehrere politische Schritte genannt",
+          "Bezug zum schrittweisen Interessenausgleich"
+        ]
+      },
+      "2": {
+        "prompt": "Reflektiere an zwei Beispielen, ob der langwierige Interessenausgleich eine Schwäche oder eine Stärke der pluralistischen Demokratie ist.",
+        "hints": [
+          "Vergleiche die Dauer und die Akzeptanz der Ergebnisse.",
+          "Berücksichtige die Sicht von Engagierten und von Minderheiten."
+        ],
+        "model": "Bei der Ehe für alle vergingen von der Streichung des Paragrafen 175 bis zur Öffnung der Ehe mehr als zwanzig Jahre, beim Klimaschutz kritisieren Aktivistinnen und Aktivisten, dass Maßnahmen zu spät kommen. Aus ihrer Sicht ist die Langsamkeit eine Schwäche, weil Menschen lange benachteiligt bleiben oder Klimaschäden wachsen. Andererseits sorgt der lange Weg dafür, dass Entscheidungen breit diskutiert und von Mehrheiten getragen werden; die Ehe für alle ist heute weitgehend akzeptiert. Zudem können Gerichte, wie beim Klimabeschluss, den Prozess beschleunigen. Ich sehe den Interessenausgleich deshalb als Stärke, die aber bei drängenden Problemen wie dem Klimawandel an Grenzen stößt.",
+        "criteria": [
+          "Zwei Beispiele vergleichend genutzt",
+          "Schwächen und Stärken abgewogen",
+          "Differenziertes, begründetes Fazit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-reformvorschlaege-brd",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Die Demokratie weiterentwickeln: Reformvorschläge für Deutschland",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Wahlrecht ab 16, Bürgerräte, Volksentscheide auf Bundesebene: Die Demokratie des Grundgesetzes ist nicht fertig. Doch nicht jeder Reformvorschlag stärkt sie.",
+    "grundwissen": [
+      "Partizipation",
+      "Repräsentation",
+      "Bürgerrat",
+      "Akzeptanz"
+    ],
+    "paragraphs": [
+      "Eine lebendige Demokratie entwickelt sich weiter. Reformvorschläge betreffen vor allem zwei Bereiche: die Partizipation, also die direkte Beteiligung der Bürgerinnen und Bürger, und die Repräsentation, also wie gewählte Vertreterinnen und Vertreter die Bevölkerung abbilden und an sie gebunden sind. Ziel ist meist, die Akzeptanz politischer Entscheidungen zu erhöhen.",
+      "Plebiszite auf Bundesebene, also Volksbegehren und Volksentscheide über Gesetze, sieht das Grundgesetz nur für die Neugliederung des Bundesgebiets vor; in Bayern und allen anderen Ländern gibt es sie. Befürworter erhoffen sich mehr Beteiligung, Kritiker fürchten Vereinfachung komplexer Fragen. Das Wahlrecht ab 16 gilt in Deutschland seit 2024 bei Europawahlen und in einigen Ländern bei Landtags- oder Kommunalwahlen; für Bundestagswahlen müsste Art. 38 GG mit Zweidrittelmehrheit geändert werden. Eine Direktwahl des Bundespräsidenten, der bisher von der Bundesversammlung gewählt wird, könnte das Amt aufwerten, aber Konflikte mit der Regierung erzeugen.",
+      "E-Voting, also die Stimmabgabe über das Internet oder Wahlcomputer, könnte die Beteiligung erleichtern. Das Bundesverfassungsgericht entschied aber 2009, dass bei Wahlen alle wesentlichen Schritte für Bürgerinnen und Bürger ohne besondere Sachkenntnis überprüfbar sein müssen; die damals eingesetzten Wahlcomputer erfüllten das nicht. Bürgerräte, in denen ausgeloste Menschen ein Thema beraten und Empfehlungen geben, hat der Bundestag 2023 erstmals selbst eingesetzt, zum Thema „Ernährung im Wandel“.",
+      "Ob ein Reformvorschlag die Demokratie stärkt, lässt sich an Kriterien prüfen: Erhöht er die Beteiligung, auch von bisher unterrepräsentierten Gruppen? Bleiben Entscheidungen verantwortlich und kontrollierbar? Ist er mit dem Grundgesetz vereinbar und sicher? Stärkt er die Akzeptanz, ohne Minderheiten zu gefährden? Die Fähigkeit, sich weiterzuentwickeln, ist selbst eine Stärke der Demokratie."
+    ],
+    "takeaway": "Reformvorschläge wie Plebiszite auf Bundesebene, Wahlrecht ab 16, Direktwahl des Bundespräsidenten, E-Voting oder Bürgerräte zielen auf mehr Partizipation oder bessere Repräsentation. Ihr Wert bemisst sich an Beteiligung, Verantwortlichkeit, Verfassungsmäßigkeit und Akzeptanz.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg-art38",
+      "bverfg-wahlcomputer",
+      "bundestag-buergerraete",
+      "wiki-buergerrat",
+      "wiki-e-voting",
+      "wiki-direktwahl",
+      "wiki-volksentscheid"
+    ],
+    "figures": [
+      "reformPruefung"
+    ],
+    "quiz": {
+      "question": "Warum hielt das Bundesverfassungsgericht 2009 den Einsatz der damaligen Wahlcomputer für verfassungswidrig?",
+      "answer": "Weil die wesentlichen Schritte der Wahl für Bürgerinnen und Bürger ohne besondere Sachkenntnis nicht überprüfbar waren.",
+      "wrong": [
+        "Weil das Grundgesetz ausschließlich Stimmzettel aus Papier ausdrücklich vorschreibt.",
+        "Weil Wahlcomputer die Wahlbeteiligung gesenkt hatten."
+      ],
+      "explanation": "Das Gericht leitete aus dem Grundsatz der Öffentlichkeit der Wahl ab, dass Wahlvorgänge nachvollziehbar sein müssen. Elektronische Verfahren sind nicht grundsätzlich verboten, müssen das aber gewährleisten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Reformvorschläge einordnen",
+      "instruction": "Ordne die Reformvorschläge danach, ob sie vor allem die Partizipation oder die Repräsentation verändern sollen.",
+      "categories": [
+        "Partizipation",
+        "Repräsentation"
+      ],
+      "entries": [
+        {
+          "text": "Volksentscheide über Bundesgesetze",
+          "target": 0,
+          "feedback": "Bürgerinnen und Bürger entscheiden selbst über Sachfragen."
+        },
+        {
+          "text": "Ausgeloste Bürgerräte beraten den Bundestag",
+          "target": 0,
+          "feedback": "Bürgerräte erweitern die Beteiligung an der Meinungsbildung."
+        },
+        {
+          "text": "Wahlrecht ab 16 bei Bundestagswahlen",
+          "target": 1,
+          "feedback": "Eine größere Wählerschaft verändert, wer im Parlament vertreten wird."
+        },
+        {
+          "text": "Direktwahl des Bundespräsidenten",
+          "target": 1,
+          "feedback": "Die Direktwahl verändert die Legitimation eines Verfassungsorgans."
+        }
+      ],
+      "conclusion": "Viele Reformen berühren beide Bereiche. Wichtig ist, dass mehr Beteiligung nicht auf Kosten von Verantwortlichkeit und Minderheitenschutz geht."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere einen Reformvorschlag für das politische System der Bundesrepublik und ordne ihn dem Bereich Partizipation oder Repräsentation zu.",
+        "hints": [
+          "Beschreibe, was sich ändern würde.",
+          "Welche Erwartungen verbinden Befürworter damit?"
+        ],
+        "model": "Bürgerräte sind Gremien aus ausgelosten Bürgerinnen und Bürgern, die ein politisches Thema mehrere Wochen lang mit Expertinnen und Experten beraten und Empfehlungen an das Parlament geben. Der Bundestag hat 2023 erstmals einen eigenen Bürgerrat zum Thema Ernährung eingesetzt. Der Vorschlag gehört zur Partizipation, weil er Menschen direkt an der Meinungsbildung beteiligt, die sonst kaum politisch aktiv sind. Befürworter erwarten, dass Entscheidungen dadurch besser begründet und von der Bevölkerung eher akzeptiert werden.",
+        "criteria": [
+          "Vorschlag zutreffend beschrieben",
+          "Richtig zugeordnet und begründet",
+          "Erwartete Wirkung erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile, ob die Einführung des Wahlrechts ab 16 bei Bundestagswahlen die Demokratie stärken und ihre Akzeptanz erhöhen würde.",
+        "hints": [
+          "Nutze die Kriterien Beteiligung, Verantwortlichkeit, Verfassungsmäßigkeit und Akzeptanz.",
+          "Beziehe Erfahrungen bei Europa- und Landtagswahlen ein."
+        ],
+        "model": "Für das Wahlrecht ab 16 spricht, dass junge Menschen von langfristigen Entscheidungen etwa zu Klima und Renten besonders betroffen sind und früher in die Demokratie hineinwachsen können; bei Europawahlen und einigen Landtagswahlen gibt es bereits Erfahrungen. Dagegen wird eingewandt, dass Volljährigkeit und Wahlrecht zusammengehören sollten und manche Sechzehnjährige wenig politisches Interesse haben. Verfassungsrechtlich bräuchte es eine Zweidrittelmehrheit zur Änderung von Art. 38 GG. Ich halte die Reform für einen Gewinn an Beteiligung und Akzeptanz, wenn sie mit politischer Bildung an Schulen verbunden wird.",
+        "criteria": [
+          "Kriterien ausdrücklich angewandt",
+          "Pro- und Contra-Argumente abgewogen",
+          "Begründetes Urteil mit Bedingung"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-digitalisierung-willensbildung",
+    "lb": 4,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 3 (gA) · LB 4 (eA): Politische Systeme vor dem Hintergrund aktueller Entwicklungen vergleichen und Demokratie wertschätzen",
+    "title": "Digitalisierung und politische Willensbildung in Demokratie und Diktatur",
+    "period": "LB 3 (gA) · LB 4 (eA) · Systeme im Vergleich",
+    "intro": "Smartphones haben Proteste organisiert und Missstände aufgedeckt – und zugleich Überwachung und Manipulation erleichtert. Wie wirkt die Digitalisierung auf Meinungs- und Informationsfreiheit?",
+    "review": "Rückgriff auf PuG 11: Medien, Desinformation und Regulierung digitaler Plattformen.",
+    "grundwissen": [
+      "Gegenöffentlichkeit",
+      "Internetzensur",
+      "Manipulation",
+      "Informationsfreiheit"
+    ],
+    "paragraphs": [
+      "In Demokratien hat die Digitalisierung die politische Willensbildung erweitert. Bürgerinnen und Bürger können Missstände selbst dokumentieren und öffentlich machen, etwa mit Handyvideos von Polizeigewalt oder durch Hinweisgeber, die Dokumente veröffentlichen. Bewegungen wie #MeToo zeigen, wie Betroffene über soziale Medien eine Debatte anstoßen. Wer von etablierten Medien wenig beachtet wird, kann eine Gegenöffentlichkeit schaffen.",
+      "Dieselben Werkzeuge dienen aber auch der politischen Agitation und Manipulation. Desinformation verbreitet sich schnell, Social Bots täuschen Zustimmung vor, gezieltes Microtargeting spricht Menschen mit maßgeschneiderten Botschaften an, und täuschend echte gefälschte Videos, sogenannte Deepfakes, können Vertrauen zerstören. Algorithmen belohnen Empörung, was die Polarisierung verstärken kann. Demokratien reagieren mit Regeln für Plattformen, Faktenchecks und Medienbildung, müssen dabei aber die Meinungsfreiheit nach Art. 5 GG wahren.",
+      "In Diktaturen nutzen Regime die Digitalisierung zur Kontrolle. China filtert mit einem umfassenden Zensursystem, oft „Great Firewall“ genannt, ausländische Plattformen und kritische Inhalte und überwacht Kommunikation. Andere Regime schalten bei Protesten das Internet ab oder setzen Trollfabriken ein, die gezielt Propaganda verbreiten. Zugleich können digitale Medien auch in Diktaturen Proteste ermöglichen, wie im Arabischen Frühling 2011 oder bei den Protesten im Iran unter dem Motto „Frau, Leben, Freiheit“ seit 2022.",
+      "Wer den Einfluss der Digitalisierung beurteilt, sollte Daten nutzen, etwa Statistiken zur Nachrichtennutzung, zum Vertrauen in Medien oder zu Internetsperren, und sie quellenkritisch lesen. In einer Podiumsdiskussion lassen sich Chancen und Gefahren für Meinungs- und Informationsfreiheit aus verschiedenen Rollen beleuchten: Plattformbetreiber, Journalistin, Datenschützer, Aktivistin aus einem autoritären Staat."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Eine Podiumsdiskussion vorbereiten",
+      "steps": [
+        "Streitfrage präzise formulieren (z. B. „Stärkt die Digitalisierung die Demokratie mehr, als sie ihr schadet?“)",
+        "Rollen festlegen und je Rolle Interessen und Kernthesen klären",
+        "Belege sammeln: Statistik mit Quelle, Erhebungsjahr und Aussagegrenzen",
+        "Eingangsstatement von höchstens einer Minute je Rolle vorbereiten",
+        "Moderation planen: Leitfragen, Redezeiten, Publikumsfragen",
+        "Abschlussrunde und Auswertung: Welche Argumente haben überzeugt und warum?"
+      ]
+    },
+    "takeaway": "In Demokratien ermöglicht die Digitalisierung das Aufdecken von Missständen und Gegenöffentlichkeit, erleichtert aber auch Agitation und Manipulation. Diktaturen nutzen sie zu Zensur und Überwachung, können aber Protest nicht vollständig verhindern.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg-art5",
+      "wiki-gegenoeffentlichkeit",
+      "wiki-internetzensur",
+      "wiki-arabischer-fruehling",
+      "bpb-medien",
+      "wiki-desinformation"
+    ],
+    "figures": [
+      "digitalDemokratieDiktatur"
+    ],
+    "quiz": {
+      "question": "Welches Beispiel zeigt eine Chance der Digitalisierung für die Willensbildung in Demokratien?",
+      "answer": "Bürgerinnen und Bürger können Missstände selbst dokumentieren und eine Gegenöffentlichkeit schaffen.",
+      "wrong": [
+        "Social Bots verstärken bestimmte Meinungen und täuschen breite Zustimmung vor.",
+        "Ein Staat schaltet bei Protesten landesweit das mobile Internet ab."
+      ],
+      "explanation": "Social Bots sind ein Manipulationsrisiko, Internetabschaltungen ein Mittel autoritärer Kontrolle. Das Aufdecken von Missständen stärkt die demokratische Öffentlichkeit."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Digitale Phänomene einordnen",
+      "instruction": "Ordne die Beispiele zu: Chance in der Demokratie, Gefahr in der Demokratie oder Kontrolle in der Diktatur.",
+      "categories": [
+        "Chance in der Demokratie",
+        "Gefahr in der Demokratie",
+        "Kontrolle in der Diktatur"
+      ],
+      "entries": [
+        {
+          "text": "Ein Handyvideo deckt einen Behördenskandal auf, ein Untersuchungsausschuss folgt.",
+          "target": 0,
+          "feedback": "Das Aufzeigen von Missständen stärkt die Kontrolle der Macht."
+        },
+        {
+          "text": "Kurz vor einer Wahl verbreitet sich ein gefälschtes Video einer Kandidatin.",
+          "target": 1,
+          "feedback": "Deepfakes können Wahlentscheidungen manipulieren."
+        },
+        {
+          "text": "Ausländische Nachrichtenseiten sind nur über verbotene Umwege erreichbar.",
+          "target": 2,
+          "feedback": "Netzsperren sind ein Instrument der Zensur."
+        },
+        {
+          "text": "Bezahlte Konten fluten Kommentarspalten mit Regierungspropaganda.",
+          "target": 2,
+          "feedback": "Trollfabriken dienen autoritären Regimen zur Steuerung der Meinung."
+        }
+      ],
+      "conclusion": "Die Technik ist dieselbe – ob sie Freiheit stärkt oder gefährdet, hängt von Regeln, Institutionen und Medienkompetenz ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Untersuche ausgehend von einer Statistik zur Nachrichtennutzung, wie die Digitalisierung die politische Willensbildung verändert.",
+        "hints": [
+          "Recherchiere eine aktuelle Statistik mit Quelle und Erhebungsjahr.",
+          "Leite eine Chance und eine Gefahr ab."
+        ],
+        "model": "Eine gute Lösung nennt eine aktuelle Statistik mit Herausgeber, Erhebungsjahr und Befragtengruppe, etwa zur Frage, über welche Wege sich Jugendliche über Politik informieren. Sie beschreibt die zentrale Aussage, ohne Zahlen aus dem Gedächtnis zu verwenden, und prüft Grenzen wie Stichprobe und Fragewortlaut. Daraus leitet sie ab, dass soziale Medien den Zugang zu vielen Stimmen erleichtern und Gegenöffentlichkeit ermöglichen, zugleich aber Algorithmen und Desinformation die Meinungsbildung verzerren können, weil viele Inhalte ohne journalistische Prüfung verbreitet werden.",
+        "criteria": [
+          "Statistik quellenkritisch beschrieben",
+          "Chance der Digitalisierung abgeleitet",
+          "Gefahr der Digitalisierung abgeleitet"
+        ]
+      },
+      "2": {
+        "prompt": "Bereite ein Eingangsstatement für eine Podiumsdiskussion vor: „Digitale Medien sind für Diktaturen gefährlicher als für Demokratien.“ Wähle eine Rolle.",
+        "hints": [
+          "Nutze den Kriterienkatalog.",
+          "Vergleiche ausdrücklich Demokratie und Diktatur."
+        ],
+        "model": "Als Aktivistin aus einem autoritären Staat sage ich: Ja, digitale Medien sind für Diktaturen gefährlich. Sie haben Proteste wie im Arabischen Frühling möglich gemacht und zeigen der Welt, was Regime verbergen wollen; deshalb investieren diese so viel in Zensur, Überwachung und Internetsperren. Aber dieselbe Technik macht uns Aktivisten verwundbar, weil jede Nachricht überwacht werden kann. Demokratien sind ebenfalls herausgefordert, etwa durch Desinformation, haben aber freie Gerichte und Medien, die gegensteuern. Mein Fazit: Digitale Medien bedrohen jede Macht, die sich der Kontrolle entzieht – in Demokratien schützen Institutionen, in Diktaturen nur Mut und Technik.",
+        "criteria": [
+          "Rolle erkennbar und Statement kurz",
+          "Vergleich Demokratie – Diktatur",
+          "Klare These mit Begründung und Beispiel"
+        ]
+      }
+    }
+  }
+]

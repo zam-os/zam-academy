@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "pg12-friedensbegriff",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Was ist Frieden? Negativer und positiver Frieden",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Kein Krieg – ist das schon Frieden? Die Friedensforschung unterscheidet zwischen der bloßen Abwesenheit von Gewalt und einem Frieden, der auch Ungerechtigkeit abbaut.",
+    "review": "Rückgriff auf PuG 10 und 11: Grundgesetz, Vereinte Nationen und das Gewaltverbot der UN-Charta bilden den Rahmen, in dem deutsche Friedenspolitik stattfindet.",
+    "grundwissen": [
+      "Negativer Frieden",
+      "Positiver Frieden",
+      "Strukturelle Gewalt",
+      "Frieden als Prozess"
+    ],
+    "paragraphs": [
+      "Im Alltag meinen wir mit Frieden meist, dass nicht geschossen wird. Die Friedensforschung nennt diesen Zustand negativen Frieden: Es gibt keine direkte, personale Gewalt zwischen Staaten oder Gruppen, also keinen Krieg und keine bewaffneten Kämpfe. Ein Waffenstillstand, der von Beobachtern überwacht wird, ist ein typisches Beispiel. Negativer Frieden ist wertvoll, weil er Menschenleben schützt, er kann aber brüchig bleiben.",
+      "Der norwegische Friedensforscher Johan Galtung hat den Begriff erweitert. Positiver Frieden liegt erst vor, wenn auch strukturelle Gewalt abgebaut ist. Strukturelle Gewalt geht nicht von einer einzelnen Person aus, sondern ist in Verhältnisse eingebaut: Armut, fehlender Zugang zu Bildung und Gesundheit, politische Unterdrückung oder Diskriminierung verhindern, dass Menschen ihre Möglichkeiten verwirklichen. Positiver Frieden bedeutet daher soziale Gerechtigkeit, Kooperation und die Achtung der Menschenrechte.",
+      "Viele Politikwissenschaftlerinnen und -wissenschaftler verstehen Frieden zudem als Prozess. Dieter Senghaas beschreibt mit dem zivilisatorischen Hexagon sechs Bausteine, die Gesellschaften dauerhaft friedensfähig machen: staatliches Gewaltmonopol, Rechtsstaatlichkeit, gegenseitige Abhängigkeiten und Affektkontrolle, demokratische Beteiligung, soziale Gerechtigkeit und eine konstruktive Konfliktkultur. Frieden wird hier nicht einmal hergestellt, sondern muss ständig gepflegt werden.",
+      "Die Begriffe haben Folgen für die Politik. Ein enger, negativer Friedensbegriff ist klar und messbar, übersieht aber Ursachen künftiger Gewalt. Ein weiter, positiver Begriff erfasst diese Ursachen, droht jedoch so umfassend zu werden, dass fast jede Politik als Friedenspolitik gilt. Das Grundgesetz verpflichtet Deutschland in der Präambel, dem Frieden der Welt zu dienen, und verbietet in Art. 26 die Vorbereitung eines Angriffskrieges."
+    ],
+    "takeaway": "Negativer Frieden ist die Abwesenheit direkter Gewalt; positiver Frieden verlangt zusätzlich den Abbau struktureller Gewalt. Frieden ist ein Prozess, der Institutionen, Gerechtigkeit und Konfliktkultur braucht.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "fachprofil",
+      "wiki-frieden",
+      "wiki-positiver-frieden",
+      "wiki-galtung",
+      "wiki-strukturelle-gewalt",
+      "gg-art26"
+    ],
+    "figures": [
+      "friedensbegriffeSpektrum"
+    ],
+    "quiz": {
+      "question": "Welche Beschreibung trifft den positiven Frieden nach Johan Galtung?",
+      "answer": "Ein Zustand ohne direkte Gewalt, in dem auch strukturelle Gewalt wie Armut oder Unterdrückung abgebaut wird.",
+      "wrong": [
+        "Ein Waffenstillstand, der von internationalen Beobachtern überwacht wird und Kämpfe beendet.",
+        "Ein Zustand, in dem ein Staat militärisch so stark ist, dass ihn niemand anzugreifen wagt."
+      ],
+      "explanation": "Ein Waffenstillstand oder Abschreckung sichern höchstens negativen Frieden. Positiver Frieden verlangt zusätzlich gerechte Strukturen, damit Gewalt keine Ursachen mehr findet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Friedensbegriffe zuordnen",
+      "instruction": "Ordne die Situationen dem Friedensbegriff zu, den sie am besten veranschaulichen.",
+      "categories": [
+        "Negativer Frieden",
+        "Positiver Frieden",
+        "Frieden als Prozess"
+      ],
+      "entries": [
+        {
+          "text": "Blauhelme überwachen eine Pufferzone; seit Monaten wurde nicht mehr geschossen.",
+          "target": 0,
+          "feedback": "Die Waffen schweigen, die Konfliktursachen sind aber nicht bearbeitet – das ist negativer Frieden."
+        },
+        {
+          "text": "Alle Bevölkerungsgruppen haben gleichen Zugang zu Schulen, Gerichten und Gesundheitsversorgung.",
+          "target": 1,
+          "feedback": "Abbau struktureller Gewalt und Teilhabe für alle kennzeichnen positiven Frieden."
+        },
+        {
+          "text": "Nach einem Bürgerkrieg werden über Jahrzehnte Gerichte, Schlichtungsstellen und Wahlen aufgebaut.",
+          "target": 2,
+          "feedback": "Schrittweiser Aufbau von Institutionen und Konfliktkultur entspricht dem Verständnis von Frieden als Prozess."
+        },
+        {
+          "text": "Es herrscht kein Krieg, doch eine Minderheit ist vom Wahlrecht und vom Arbeitsmarkt ausgeschlossen.",
+          "target": 0,
+          "feedback": "Ohne direkte Gewalt, aber mit struktureller Gewalt: Hier besteht nur negativer Frieden."
+        }
+      ],
+      "conclusion": "Je nach Friedensbegriff fällt das Urteil über dieselbe Lage verschieden aus. Wer Friedenspolitik bewertet, sollte daher offenlegen, welchen Begriff er zugrunde legt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere den Unterschied zwischen negativem und positivem Frieden an einem selbst gewählten Beispiel.",
+        "hints": [
+          "Kläre, welche Form von Gewalt jeweils fehlt.",
+          "Nenne ein Merkmal struktureller Gewalt in deinem Beispiel."
+        ],
+        "model": "Negativer Frieden bedeutet, dass keine direkte Gewalt ausgeübt wird, etwa wenn nach einem Waffenstillstand die Kämpfe ruhen. Positiver Frieden geht weiter: Auch strukturelle Gewalt muss abgebaut sein. In einem Land, in dem zwar nicht gekämpft wird, Mädchen aber nicht zur Schule gehen dürfen, herrscht nur negativer Frieden, weil ihnen Lebenschancen systematisch vorenthalten werden. Erst gleiche Bildungschancen würden einen Schritt zum positiven Frieden bedeuten.",
+        "criteria": [
+          "Negativen Frieden als Abwesenheit direkter Gewalt erklärt",
+          "Positiven Frieden mit Abbau struktureller Gewalt verbunden",
+          "Beispiel stimmig auf beide Begriffe bezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die These: „Seit dem Ende des Kalten Krieges herrscht in Europa Frieden – mehr muss Friedenspolitik nicht leisten.“",
+        "hints": [
+          "Prüfe die These mit dem negativen und dem positiven Friedensbegriff.",
+          "Denke an Kriege in Europa seit 1990 und an Frieden als Prozess."
+        ],
+        "model": "Die These hält einer Prüfung nicht stand. Schon nach dem negativen Friedensbegriff gab es seit 1990 Kriege in Europa, etwa im zerfallenden Jugoslawien und den russischen Angriffskrieg gegen die Ukraine seit 2022. Nach dem positiven Friedensbegriff kommt hinzu, dass auch in friedlichen Staaten Armut oder Diskriminierung strukturelle Gewalt bedeuten. Versteht man Frieden als Prozess, muss Friedenspolitik Institutionen, Gerechtigkeit und Konfliktkultur dauerhaft pflegen. Sie ist daher eine ständige Aufgabe und kein erreichter Endzustand.",
+        "criteria": [
+          "Beide Friedensbegriffe zur Prüfung genutzt",
+          "Mindestens ein konkretes Gegenbeispiel angeführt",
+          "Begründetes Urteil zu Frieden als Daueraufgabe formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-kriegsbegriff",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Kriegsbegriffe und Erscheinungsformen von Krieg",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Wann ist ein Konflikt ein Krieg? Forschungseinrichtungen arbeiten mit genauen Definitionen – und neue Kriegsformen stellen diese Definitionen immer wieder infrage.",
+    "grundwissen": [
+      "Kriegsdefinition",
+      "Asymmetrischer Krieg",
+      "Hybridkrieg",
+      "Bürgerkrieg"
+    ],
+    "paragraphs": [
+      "Der preußische General Carl von Clausewitz verstand Krieg im 19. Jahrhundert als Fortsetzung der Politik mit anderen Mitteln: Staaten setzen organisierte Gewalt ein, um einem Gegner ihren Willen aufzuzwingen. Dieser klassische Kriegsbegriff denkt an zwischenstaatliche Kriege zwischen regulären Armeen, die mit einer Kriegserklärung beginnen und mit einem Friedensschluss enden.",
+      "Die Forschung arbeitet heute mit überprüfbaren Kriterien. Die Hamburger Arbeitsgemeinschaft Kriegsursachenforschung (AKUF) spricht von Krieg, wenn ein gewaltsamer Massenkonflikt vorliegt, an dem mindestens zwei bewaffnete Streitkräfte beteiligt sind, darunter mindestens eine reguläre Regierungsarmee, wenn beide Seiten zentral organisiert sind und die Kämpfe eine gewisse Kontinuität haben. Das Uppsala Conflict Data Program zählt einen bewaffneten Konflikt ab 25 und einen Krieg ab 1000 kampfbedingten Todesopfern im Kalenderjahr. Unterschiedliche Definitionen führen zu unterschiedlichen Kriegszahlen.",
+      "Die Erscheinungsformen haben sich gewandelt. Neben zwischenstaatlichen Kriegen sind Bürgerkriege, also bewaffnete Konflikte innerhalb eines Staates, häufig geworden. In asymmetrischen Kriegen stehen sich ungleich starke Gegner gegenüber: Die schwächere Seite, etwa eine Guerillagruppe, meidet die offene Schlacht und setzt auf Anschläge, Hinterhalte und Zermürbung. Hybride Kriegführung verbindet militärische Gewalt mit verdeckten und nichtmilitärischen Mitteln wie Desinformation, Cyberangriffen oder Kämpfern ohne Hoheitsabzeichen, wie bei der russischen Besetzung der Krim 2014.",
+      "Herfried Münkler und Mary Kaldor beschreiben solche Konflikte als „neue Kriege“: Nichtstaatliche Akteure wie Milizen oder Warlords gewinnen an Bedeutung, Kriegsökonomien aus Schmuggel und Plünderung finanzieren die Gewalt, und Zivilpersonen werden gezielt zu Opfern. Für die Politik ist der Begriff wichtig, weil an ihn Rechtsfolgen geknüpft sind, etwa im humanitären Völkerrecht oder beim Recht auf Selbstverteidigung."
+    ],
+    "sourceExcerpt": {
+      "label": "Klassischer Kriegsbegriff",
+      "quote": "Der Krieg ist eine bloße Fortsetzung der Politik mit anderen Mitteln.",
+      "attribution": "Carl von Clausewitz, Vom Kriege, 1832 (gemeinfrei)"
+    },
+    "takeaway": "Kriegsdefinitionen setzen Schwellen (Organisation, Kontinuität, Opferzahlen). Neben zwischenstaatlichen Kriegen prägen Bürgerkriege, asymmetrische und hybride Kriege das 21. Jahrhundert.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-krieg",
+      "wiki-asymmetrisch",
+      "wiki-buergerkrieg",
+      "wiki-hybrider-krieg",
+      "bpb-kriege"
+    ],
+    "figures": [
+      "kriegsformenMatrix"
+    ],
+    "quiz": {
+      "question": "Was kennzeichnet einen asymmetrischen Krieg?",
+      "answer": "Ungleich starke Gegner: Die schwächere Seite meidet die offene Schlacht und setzt auf Anschläge, Hinterhalte und Zermürbung.",
+      "wrong": [
+        "Zwei gleich starke reguläre Armeen kämpfen nach Kriegserklärung an einer klaren Frontlinie.",
+        "Ein Konflikt, der ausschließlich mit Wirtschaftssanktionen und ohne jede Gewalt ausgetragen wird."
+      ],
+      "explanation": "Asymmetrie meint das Machtgefälle zwischen den Parteien. Die unterlegene Seite gleicht es durch andere Kampfweisen aus, oft auf Kosten der Zivilbevölkerung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Erscheinungsformen von Krieg unterscheiden",
+      "instruction": "Ordne die Fallbeschreibungen der passenden Erscheinungsform von Krieg zu.",
+      "categories": [
+        "Zwischenstaatlicher Krieg",
+        "Bürgerkrieg",
+        "Asymmetrischer Krieg",
+        "Hybride Kriegführung"
+      ],
+      "entries": [
+        {
+          "text": "Die Armeen zweier Staaten kämpfen um ein umstrittenes Grenzgebiet.",
+          "target": 0,
+          "feedback": "Reguläre Streitkräfte zweier Staaten: der klassische zwischenstaatliche Krieg."
+        },
+        {
+          "text": "Regierungstruppen und eine Rebellenarmee kämpfen um die Macht im eigenen Land.",
+          "target": 1,
+          "feedback": "Ein innerstaatlicher bewaffneter Konflikt um die Herrschaft ist ein Bürgerkrieg."
+        },
+        {
+          "text": "Eine kleine Untergrundgruppe greift aus dem Hinterhalt Konvois einer überlegenen Armee an.",
+          "target": 2,
+          "feedback": "Das Machtgefälle und die Taktik der Schwächeren zeigen Asymmetrie."
+        },
+        {
+          "text": "Uniformierte ohne Hoheitszeichen besetzen Gebäude, begleitet von Desinformation und Cyberangriffen.",
+          "target": 3,
+          "feedback": "Verdeckte militärische Mittel und Informationsoperationen kennzeichnen hybride Kriegführung."
+        }
+      ],
+      "conclusion": "Die Formen überschneiden sich oft: Ein Bürgerkrieg kann asymmetrisch geführt und von außen hybrid beeinflusst werden. Definitionen helfen, solche Mischlagen genau zu beschreiben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche den klassischen Kriegsbegriff nach Clausewitz mit dem Begriff der „neuen Kriege“.",
+        "hints": [
+          "Wer führt jeweils Krieg, und wie wird er finanziert?",
+          "Welche Rolle spielt die Zivilbevölkerung?"
+        ],
+        "model": "Nach Clausewitz führen Staaten mit regulären Armeen Krieg, um politische Ziele durchzusetzen; Krieg ist ein Mittel staatlicher Politik und hat Anfang und Ende. In den neuen Kriegen treten dagegen nichtstaatliche Akteure wie Milizen und Warlords in den Vordergrund. Sie finanzieren sich über Kriegsökonomien wie Schmuggel und Plünderung, die Gewalt zieht sich oft über Jahre hin und richtet sich gezielt gegen Zivilpersonen. Gemeinsam ist beiden Begriffen, dass organisierte Gewalt zur Durchsetzung von Interessen eingesetzt wird.",
+        "criteria": [
+          "Merkmale des klassischen Begriffs genannt",
+          "Merkmale der neuen Kriege genannt",
+          "Unterschiede und eine Gemeinsamkeit herausgearbeitet"
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, ob eine Opferschwelle wie 1000 Tote im Jahr ein geeignetes Kriterium ist, um einen Konflikt als Krieg einzustufen.",
+        "hints": [
+          "Was spricht für ein messbares Kriterium?",
+          "Welche Konflikte fallen dadurch heraus, obwohl sie Menschen massiv bedrohen?"
+        ],
+        "model": "Für eine Opferschwelle spricht, dass sie vergleichbare und überprüfbare Zahlen liefert, mit denen Forschung Entwicklungen über Jahre beobachten kann. Dagegen spricht, dass Opferzahlen in Kriegsgebieten schwer zu erheben sind und dass Konflikte mit weniger Toten, etwa hybride Angriffe oder lang andauernde Unterdrückung, trotzdem großes Leid und Instabilität verursachen. Eine starre Schwelle trennt zudem knapp darunter liegende Konflikte willkürlich ab. Sinnvoll ist eine Schwelle daher als Forschungsinstrument, politisch sollte sie aber durch qualitative Kriterien wie Organisation, Dauer und Folgen für die Bevölkerung ergänzt werden.",
+        "criteria": [
+          "Vorteil eines messbaren Kriteriums begründet",
+          "Grenzen der Opferschwelle mit Beispiel erläutert",
+          "Abgewogenes Urteil mit Ergänzungsvorschlag formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-sicherheit-herausforderungen",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Herausforderungen für Frieden und Sicherheit im 21. Jahrhundert",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Staatszerfall, Terrorismus, Klimawandel, Ressourcenknappheit und Migration hängen miteinander zusammen. Deshalb setzt deutsche Sicherheitspolitik auf einen umfassenden Sicherheitsbegriff.",
+    "review": "Rückgriff auf PuG 11: Globalisierung und Vereinte Nationen zeigen, dass viele Probleme nur multilateral lösbar sind.",
+    "grundwissen": [
+      "Umfassender Sicherheitsbegriff",
+      "Vernetzte Sicherheit",
+      "Ressortgemeinsamer Ansatz",
+      "Staatszerfall"
+    ],
+    "paragraphs": [
+      "Im Kalten Krieg dachte Sicherheitspolitik vor allem an die militärische Verteidigung gegen einen Angriff. Heute gelten viele Gefahren als grenzüberschreitend und schwer zu fassen: Staatszerfall, wenn eine Regierung ihr Gewaltmonopol verliert und bewaffnete Gruppen Gebiete kontrollieren; transnationaler Terrorismus, der in Netzwerken über Grenzen hinweg plant; Klimawandel und Ressourcenknappheit, die Wasser, Weideland und Ernten verknappen; sowie Flucht und Migration, wenn Menschen vor Gewalt und Not fliehen. Seit dem russischen Angriff auf die Ukraine 2022 ist zudem die klassische Bedrohung durch zwischenstaatliche Kriege nach Europa zurückgekehrt.",
+      "Diese Herausforderungen verstärken sich gegenseitig. Eine Dürre kann Ernten vernichten und Konflikte um knappe Böden auslösen. Ein schwacher Staat kann diese Konflikte nicht schlichten, bewaffnete Gruppen füllen die Lücke, Terrornetzwerke finden Rückzugsräume, und Menschen fliehen in Nachbarstaaten, die dadurch selbst unter Druck geraten. Wer nur ein Glied dieser Kette betrachtet, bekämpft Symptome statt Ursachen.",
+      "Deutschland antwortet darauf mit einem umfassenden Sicherheitsbegriff. Er verbindet Diplomatie, Entwicklungszusammenarbeit, Polizei, Justiz und Militär. Man spricht von vernetzter Sicherheit oder vom ressortgemeinsamen Ansatz: Auswärtiges Amt, Verteidigungsministerium, Entwicklungsministerium und Innenministerium stimmen ihre Maßnahmen ab. Die erste Nationale Sicherheitsstrategie von 2023 nennt dieses Ziel „Integrierte Sicherheit“ und ordnet es den Dimensionen Wehrhaftigkeit, Resilienz und Nachhaltigkeit zu.",
+      "Für Deutschlands internationale Rolle bedeutet das: Das Land handelt fast immer multilateral, also in UN, NATO, EU und OSZE. Es soll Verantwortung übernehmen, ohne Alleingänge zu wagen, und setzt zivile und militärische Mittel nebeneinander ein. Die Bundeswehr ist dabei eine Parlamentsarmee: Über bewaffnete Einsätze im Ausland entscheidet der Bundestag. Ob Deutschland seiner Rolle gerecht wird, ist politisch umstritten – etwa bei der Frage, wie viel Geld in Verteidigung und wie viel in Entwicklung fließen soll."
+    ],
+    "takeaway": "Die Herausforderungen des 21. Jahrhunderts sind miteinander verflochten. Ein umfassender, vernetzter Sicherheitsbegriff verbindet zivile und militärische Mittel und setzt auf multilaterale Zusammenarbeit.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "nss",
+      "wiki-nss",
+      "wiki-vernetzte-sicherheit",
+      "wiki-staatszerfall",
+      "auswaertiges-amt"
+    ],
+    "figures": [
+      "herausforderungenNetz"
+    ],
+    "quiz": {
+      "question": "Was meint der ressortgemeinsame Ansatz der vernetzten Sicherheit?",
+      "answer": "Außen-, Verteidigungs-, Entwicklungs- und Innenpolitik stimmen zivile und militärische Maßnahmen gemeinsam ab.",
+      "wrong": [
+        "Die Bundeswehr übernimmt im Ausland auch Aufgaben von Polizei, Justiz und Entwicklungshilfe allein.",
+        "Jedes Ministerium plant seine Auslandsmaßnahmen unabhängig, um Zuständigkeitskonflikte zu vermeiden."
+      ],
+      "explanation": "Vernetzte Sicherheit verbindet die Stärken mehrerer Politikbereiche. Militär allein kann Konfliktursachen wie Armut oder schwache Institutionen nicht beheben."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Sicherheitspolitische Herausforderungen erkennen",
+      "instruction": "Ordne jede Meldung der Herausforderung zu, die sie in erster Linie beschreibt.",
+      "categories": [
+        "Staatszerfall",
+        "Transnationaler Terrorismus",
+        "Klimawandel & Ressourcen",
+        "Flucht & Migration"
+      ],
+      "entries": [
+        {
+          "text": "In mehreren Provinzen gibt es keine staatliche Polizei mehr; Milizen erheben eigene Abgaben.",
+          "target": 0,
+          "feedback": "Der Staat hat sein Gewaltmonopol verloren – ein Kennzeichen von Staatszerfall."
+        },
+        {
+          "text": "Ein Netzwerk plant Anschläge in mehreren Ländern und wirbt über verschlüsselte Kanäle an.",
+          "target": 1,
+          "feedback": "Grenzüberschreitende Planung und Rekrutierung kennzeichnen transnationalen Terrorismus."
+        },
+        {
+          "text": "Nach drei Dürrejahren streiten Hirten und Bauern gewaltsam um Brunnen und Weideflächen.",
+          "target": 2,
+          "feedback": "Klimafolgen verknappen Ressourcen und verschärfen Verteilungskonflikte."
+        },
+        {
+          "text": "Hunderttausende Menschen suchen Schutz in einem Nachbarland, dessen Lager überfüllt sind.",
+          "target": 3,
+          "feedback": "Fluchtbewegungen setzen Aufnahmestaaten unter Druck und können neue Spannungen erzeugen."
+        }
+      ],
+      "conclusion": "Die Meldungen könnten aus derselben Region stammen: Dürre, Staatszerfall, Terrorismus und Flucht verstärken sich gegenseitig. Genau deshalb braucht es einen umfassenden Sicherheitsbegriff."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einer Wirkungskette, wie zwei der genannten Herausforderungen zusammenhängen.",
+        "hints": [
+          "Beginne mit einer Ursache, z. B. einer Dürre.",
+          "Zeige mindestens zwei Folgeschritte."
+        ],
+        "model": "Eine lange Dürre vernichtet Ernten und Weideland. Dadurch verschärft sich der Streit zwischen Bauern und Viehhirten um die verbliebenen Flächen. Kann der Staat diesen Konflikt nicht schlichten, weil seine Institutionen schwach sind, greifen bewaffnete Gruppen ein und übernehmen die Kontrolle. Der Klimawandel wirkt so als Verstärker für Staatszerfall, und die Gewalt treibt Menschen zur Flucht.",
+        "criteria": [
+          "Ausgangsursache benannt",
+          "Mindestens zwei Folgeschritte logisch verknüpft",
+          "Zwei Herausforderungen ausdrücklich verbunden"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Forderung: „Wer Sicherheit will, muss vor allem in die Bundeswehr investieren.“",
+        "hints": [
+          "Nutze den umfassenden Sicherheitsbegriff.",
+          "Berücksichtige die Rückkehr zwischenstaatlicher Kriege nach Europa."
+        ],
+        "model": "Die Forderung ist zum Teil berechtigt: Seit dem russischen Angriff auf die Ukraine ist klar, dass Landes- und Bündnisverteidigung eine einsatzfähige Armee erfordern. Als alleinige Antwort greift sie aber zu kurz. Viele Bedrohungen wie Staatszerfall, Klimafolgen oder Radikalisierung lassen sich militärisch nicht lösen; hier wirken Diplomatie, Entwicklungszusammenarbeit, Polizeiaufbau und Krisenprävention. Ein umfassender Sicherheitsbegriff verlangt daher beides: glaubwürdige Verteidigung und Investitionen in zivile Instrumente, die Konfliktursachen bearbeiten.",
+        "criteria": [
+          "Berechtigten Kern der Forderung anerkannt",
+          "Grenzen militärischer Mittel mit Beispielen gezeigt",
+          "Urteil auf den umfassenden Sicherheitsbegriff gestützt"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-aussenpolitik-mittel-motive",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Mittel und Einflussfaktoren deutscher Außenpolitik",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Mit welchen Mitteln verfolgt Deutschland seine Ziele in der Welt – und was prägt seine Entscheidungen? An einem Meinungsbeitrag lernst du, Motive zu erkennen und selbst Stellung zu nehmen.",
+    "review": "Rückgriff auf PuG 10: Grundzüge deutscher Außenpolitik, NATO und Vereinte Nationen.",
+    "grundwissen": [
+      "Diplomatie",
+      "Bündnisse",
+      "Sanktionen",
+      "Einflussfaktoren der Außenpolitik"
+    ],
+    "paragraphs": [
+      "Außenpolitik verfügt über verschiedene Mittel. Diplomatie ist das wichtigste: Gespräche, Verhandlungen, Gipfeltreffen und die Arbeit der Botschaften sollen Interessen ausgleichen und Konflikte friedlich lösen. Bündnisse wie die NATO und die Europäische Union bündeln die Kräfte mehrerer Staaten und machen Zusagen glaubwürdig. Sanktionen, etwa Einreiseverbote, eingefrorene Konten oder Handelsbeschränkungen, sollen ein Verhalten ändern, ohne Gewalt anzuwenden. Die EU hat nach dem russischen Angriff auf die Ukraine zahlreiche Sanktionspakete beschlossen. Hinzu kommen Entwicklungszusammenarbeit und im äußersten Fall militärische Mittel.",
+      "Welche Mittel Deutschland wählt, hängt von Einflussfaktoren ab. Die historische Verantwortung aus Nationalsozialismus, Angriffskrieg und Holocaust prägt eine Kultur der Zurückhaltung, das Bekenntnis zu Multilateralismus und die besondere Verantwortung für die Sicherheit Israels. Die geostrategische Lage in der Mitte Europas, umgeben von Verbündeten, und die Abhängigkeit von offenen Handelswegen spielen ebenso eine Rolle wie die Einbindung in internationale Organisationen.",
+      "Das Grundgesetz gibt Werte vor: Die Präambel verpflichtet auf den Frieden der Welt, Art. 1 bekennt sich zu den Menschenrechten, Art. 24 erlaubt die Einordnung in Systeme kollektiver Sicherheit. Wirtschaftliche Interessen einer stark exportorientierten Volkswirtschaft, etwa sichere Rohstoffe und Absatzmärkte, können mit diesen Werten in Spannung geraten. Schließlich wirkt die öffentliche Meinung: Umfragen, Medienberichte und Proteste beeinflussen, was eine Regierung für vertretbar hält.",
+      "Meinungsbildende Zeitungstexte wie Kommentare zeigen diese Abwägungen zugespitzt. Wer einen Kommentar untersucht, fragt: Welche Maßnahme wird gefordert oder kritisiert? Welche Motive und Einflussfaktoren werden betont, welche ausgeblendet? Trägt die Maßnahme zu Frieden und Sicherheit bei? Ein eigener Leserbrief oder Forumsbeitrag bezieht sich knapp auf den Text, vertritt eine klare These und begründet sie mit Argumenten und Beispielen."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Leserbrief oder Forumsbeitrag",
+      "steps": [
+        "Bezug herstellen: Medium, Titel und Kernaussage des Ausgangstextes nennen",
+        "Eigene These zur außenpolitischen Maßnahme klar formulieren",
+        "Zwei Argumente mit Motiven oder Einflussfaktoren und je einem Beispiel begründen",
+        "Ein Gegenargument aufgreifen und entkräften oder abwägen",
+        "Beitrag zu Frieden und Sicherheit beurteilen und mit einem Fazit oder Appell schließen",
+        "Sachlich bleiben und knapp formulieren (Leserbrief etwa 150 bis 250 Wörter)"
+      ]
+    },
+    "takeaway": "Deutsche Außenpolitik nutzt vor allem Diplomatie, Bündnisse und Sanktionen. Historische Verantwortung, geostrategische Lage, internationale Einbindung, Werte des Grundgesetzes, wirtschaftliche Interessen und öffentliche Meinung beeinflussen die Wahl der Mittel.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "auswaertiges-amt",
+      "gg-art1",
+      "gg-art24",
+      "nato",
+      "bpb-politiklexikon"
+    ],
+    "figures": [
+      "aussenpolitikMittel"
+    ],
+    "quiz": {
+      "question": "Welches Beispiel zeigt den Einflussfaktor „historische Verantwortung“ in der deutschen Außenpolitik?",
+      "answer": "Deutschland bekennt sich wegen des Holocaust zu einer besonderen Verantwortung für die Sicherheit Israels.",
+      "wrong": [
+        "Deutschland sichert Handelswege, weil seine Wirtschaft stark vom Export abhängt.",
+        "Die Bundesregierung reagiert auf Umfragen, in denen eine Mehrheit einen Einsatz ablehnt."
+      ],
+      "explanation": "Der Export betrifft wirtschaftliche Interessen, Umfragen die öffentliche Meinung. Historische Verantwortung ergibt sich aus der deutschen Geschichte, vor allem aus NS-Zeit und Holocaust."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Einflussfaktoren in einem Meinungsbeitrag erkennen",
+      "instruction": "Lies den für diese Übung verfassten Kommentar. Ordne dann jede Aussage dem Einflussfaktor zu, auf den sie sich vor allem stützt.",
+      "materialLabel": "Fiktiver Kommentar (für diese Übung verfasst)",
+      "material": "„Sanktionen sind kein Allheilmittel, aber das richtige Signal. Wer Nachbarstaaten überfällt, darf nicht mit europäischen Geschäften rechnen. Gerade Deutschland, das im 20. Jahrhundert unermessliches Leid über Europa gebracht hat, muss für die Unverletzlichkeit von Grenzen einstehen. Natürlich kosten Sanktionen auch uns Exportaufträge und Arbeitsplätze. Doch ein Alleingang wäre wirkungslos: Nur gemeinsam mit unseren Partnern in EU und NATO entsteht Druck. Und die Umfragen zeigen, dass die Mehrheit diesen Kurs trägt.“",
+      "categories": [
+        "Historische Verantwortung",
+        "Wirtschaftliche Interessen",
+        "Internationale Einbindung",
+        "Öffentliche Meinung"
+      ],
+      "entries": [
+        {
+          "text": "Deutschland muss wegen seiner Geschichte für die Unverletzlichkeit von Grenzen einstehen.",
+          "target": 0,
+          "feedback": "Der Verweis auf das 20. Jahrhundert begründet die Haltung mit historischer Verantwortung."
+        },
+        {
+          "text": "Sanktionen kosten auch deutsche Exportaufträge und Arbeitsplätze.",
+          "target": 1,
+          "feedback": "Hier werden wirtschaftliche Interessen als Gegengewicht genannt."
+        },
+        {
+          "text": "Nur gemeinsam mit Partnern in EU und NATO entsteht wirksamer Druck.",
+          "target": 2,
+          "feedback": "Die Wirksamkeit wird aus der Einbindung in Bündnisse abgeleitet."
+        },
+        {
+          "text": "Die Mehrheit der Bevölkerung trägt den Sanktionskurs.",
+          "target": 3,
+          "feedback": "Umfragewerte verweisen auf die öffentliche Meinung als Legitimation."
+        }
+      ],
+      "conclusion": "Der Kommentar stützt sich auf mehrere Faktoren und blendet andere aus, etwa die Frage, ob Sanktionen ihr Ziel tatsächlich erreichen. Diese Lücke ist ein guter Ansatzpunkt für einen eigenen Leserbrief."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre an einem aktuellen Beispiel, welches Mittel deutscher Außenpolitik eingesetzt wurde und welche zwei Einflussfaktoren die Entscheidung geprägt haben.",
+        "hints": [
+          "Wähle zwischen Diplomatie, Bündnis und Sanktion.",
+          "Nutze die Liste der Einflussfaktoren aus der Lektion."
+        ],
+        "model": "Nach dem russischen Angriff auf die Ukraine hat Deutschland gemeinsam mit den EU-Partnern Sanktionen gegen Russland beschlossen, etwa Handelsbeschränkungen und eingefrorene Vermögen. Geprägt war die Entscheidung erstens durch die Einbindung in EU und NATO, denn nur gemeinsam entstehen spürbarer Druck und Glaubwürdigkeit. Zweitens wirkte die Wertebindung des Grundgesetzes, das zum Frieden der Welt verpflichtet und einen Angriffskrieg ächtet. Wirtschaftliche Interessen, etwa die bisherige Abhängigkeit von russischem Gas, sprachen zunächst dagegen und erklären, warum manche Schritte erst später erfolgten.",
+        "criteria": [
+          "Mittel korrekt benannt und beschrieben",
+          "Zwei Einflussfaktoren zutreffend zugeordnet",
+          "Bezug zum konkreten Beispiel hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Verfasse einen Leserbrief zu dem fiktiven Kommentar aus der Werkstatt, in dem du den Beitrag der Sanktionen zu Frieden und Sicherheit beurteilst.",
+        "hints": [
+          "Halte dich an den Kriterienkatalog.",
+          "Greife auf, was der Kommentar ausblendet."
+        ],
+        "model": "Zum Kommentar „Sanktionen sind das richtige Signal“: Ich stimme zu, dass Deutschland eine Grenzverletzung nicht folgenlos lassen darf. Sanktionen zeigen, dass die Staatengemeinschaft Völkerrechtsbrüche nicht hinnimmt, und sie verteuern die Kriegführung des Angreifers, ohne selbst Gewalt anzuwenden. Der Kommentar verschweigt aber, dass Sanktionen oft Jahre brauchen und umgangen werden können, etwa über Drittstaaten. Deshalb sollten sie mit Diplomatie und Unterstützung des angegriffenen Staates verbunden und regelmäßig auf ihre Wirkung geprüft werden. Sanktionen allein schaffen keinen Frieden, sie sind aber ein notwendiger Baustein.",
+        "criteria": [
+          "Bezug zum Ausgangstext und klare These",
+          "Argumente mit Beispielen und aufgegriffenes Gegenargument",
+          "Begründetes Urteil zum Beitrag für Frieden und Sicherheit"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-terrorismus-narrative",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Terrorismus: Narrative, globale Bedrohung und Bekämpfung",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Terroristische Bewegungen locken mit Geschichten über Bedrohung, Heldentum und Zugehörigkeit. Wer ihre Narrative durchschaut, kann Bekämpfungsstrategien besser beurteilen.",
+    "review": "Rückgriff auf PuG 11: Extremismus, Fundamentalismus und Terrorismus wurden dort voneinander abgegrenzt.",
+    "grundwissen": [
+      "Terrorismus",
+      "Narrativ",
+      "Radikalisierung",
+      "Prävention und Repression"
+    ],
+    "paragraphs": [
+      "Terrorismus ist planmäßig ausgeübte Gewalt nichtstaatlicher Gruppen oder Einzelner gegen Menschen und Symbole, um politische Ziele durchzusetzen. Er setzt auf Angst und Aufmerksamkeit: Der Politikwissenschaftler Peter Waldmann beschreibt Terrorismus als Kommunikationsstrategie. Die Anschläge sollen eine Botschaft senden, die Gesellschaft verunsichern und Unterstützer mobilisieren.",
+      "Die Anziehungskraft beruht auf Narrativen, also sinnstiftenden Erzählungen. Rechtsterroristen greifen etwa den Verschwörungsmythos eines angeblichen „großen Austauschs“ der Bevölkerung auf und stellen sich als Verteidiger ihres Volkes dar; die Anschläge von Halle 2019 und Hanau 2020 zeigen, wie solche Erzählungen in Gewalt münden. Islamistische Gruppen erzählen von einer angeblich weltweit angegriffenen Gemeinschaft der Muslime, versprechen Rache, Heldentum und eine idealisierte Ordnung. Beide Narrative bieten einfache Feindbilder, Zugehörigkeit, Bedeutung und Abenteuer – besonders für junge Menschen in Krisen.",
+      "Terrorismus ist eine globale Bedrohung, weil Netzwerke über Grenzen hinweg rekrutieren, sich über das Internet radikalisieren und finanzieren. Die Terrormiliz Islamischer Staat zog Tausende Kämpfer aus aller Welt an; rechtsextreme Täter beziehen sich online aufeinander und streamen ihre Taten. Auch in Deutschland gab es islamistische Anschläge, etwa 2016 auf den Weihnachtsmarkt am Berliner Breitscheidplatz.",
+      "Bekämpfungsstrategien setzen an mehreren Stellen an. Repressive Mittel sind Strafverfolgung, etwa nach §§ 129a und 129b StGB gegen terroristische Vereinigungen, Vereinsverbote und nachrichtendienstliche Beobachtung. Präventive Mittel sind politische Bildung, Beratungsstellen, Aussteigerprogramme und Gegenerzählungen im Netz. International arbeiten Staaten zusammen, etwa über Europol, gemeinsame Lagezentren wie das Gemeinsame Terrorismusabwehrzentrum (GTAZ) oder Resolutionen des UN-Sicherheitsrats. Jede Maßnahme muss dabei die Grundrechte wahren, sonst bestätigt sie das Feindbild der Terroristen."
+    ],
+    "takeaway": "Terrorismus ist Gewalt als Kommunikationsstrategie. Seine Narrative versprechen Sinn und Zugehörigkeit. Wirksame Bekämpfung verbindet Repression, Prävention und internationale Zusammenarbeit unter Wahrung der Grundrechte.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-terrorismus",
+      "wiki-radikalisierung",
+      "wiki-gtaz",
+      "bpb-islamismus",
+      "bpb-rechtsextremismus",
+      "exit",
+      "verfassungsschutz"
+    ],
+    "figures": [
+      "terrorNarrativ"
+    ],
+    "quiz": {
+      "question": "Warum bezeichnet die Forschung Terrorismus als Kommunikationsstrategie?",
+      "answer": "Anschläge sollen eine Botschaft senden, Angst verbreiten und Aufmerksamkeit sowie Unterstützer gewinnen.",
+      "wrong": [
+        "Terroristen verzichten auf Gewalt und versuchen, ihre Ziele allein über soziale Medien zu erreichen.",
+        "Terrorgruppen wollen vor allem militärische Stellungen eines Gegners dauerhaft erobern."
+      ],
+      "explanation": "Die militärische Wirkung eines Anschlags ist meist gering. Entscheidend ist die psychologische Wirkung auf Gesellschaft, Politik und mögliche Anhänger."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Strategien gegen Terrorismus ordnen",
+      "instruction": "Ordne die Maßnahmen der passenden Bekämpfungsstrategie zu.",
+      "categories": [
+        "Repression",
+        "Prävention",
+        "Internationale Zusammenarbeit"
+      ],
+      "entries": [
+        {
+          "text": "Anklage gegen Mitglieder einer terroristischen Vereinigung nach § 129a StGB",
+          "target": 0,
+          "feedback": "Strafverfolgung ist ein repressives Mittel gegen bereits begangene oder geplante Taten."
+        },
+        {
+          "text": "Ein Aussteigerprogramm begleitet Menschen, die eine rechtsextreme Szene verlassen wollen.",
+          "target": 1,
+          "feedback": "Ausstiegshilfe setzt vor neuer Gewalt an und gehört zur Prävention."
+        },
+        {
+          "text": "Sicherheitsbehörden mehrerer EU-Staaten tauschen über Europol Daten zu Gefährdern aus.",
+          "target": 2,
+          "feedback": "Grenzüberschreitender Informationsaustausch ist internationale Zusammenarbeit."
+        },
+        {
+          "text": "Jugendliche lernen in Workshops, Manipulationsstrategien in Propagandavideos zu erkennen.",
+          "target": 1,
+          "feedback": "Medien- und politische Bildung stärken gegen Radikalisierung."
+        },
+        {
+          "text": "Ein Verein, der Terrorgruppen Geld beschafft, wird verboten und aufgelöst.",
+          "target": 0,
+          "feedback": "Vereinsverbote sind repressive Eingriffe des Staates."
+        }
+      ],
+      "conclusion": "Repression stoppt akute Gefahren, Prävention entzieht Narrativen den Nährboden, internationale Zusammenarbeit schließt Lücken zwischen Staaten. Erst zusammen entsteht eine wirksame Strategie."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere, worin die Anziehungskraft terroristischer Narrative für junge Menschen besteht. Beziehe dich auf ein Beispiel.",
+        "hints": [
+          "Welche Bedürfnisse sprechen die Erzählungen an?",
+          "Welche Rolle spielen Feindbild und Heldenrolle?"
+        ],
+        "model": "Islamistische Narrative erzählen, die Muslime würden weltweit angegriffen und nur der bewaffnete Kampf stelle Gerechtigkeit her. Sie sprechen damit das Bedürfnis nach Zugehörigkeit zu einer starken Gemeinschaft an und bieten eine klare Erklärung für eigene Diskriminierungserfahrungen. Das Feindbild entlastet von Zweifeln, und die Rolle des Kämpfers verspricht Bedeutung, Abenteuer und Anerkennung. Gerade junge Menschen in persönlichen Krisen können dafür empfänglich sein, weil die Erzählung einfache Antworten auf komplizierte Fragen gibt.",
+        "criteria": [
+          "Narrativ an einem Beispiel beschrieben",
+          "Angesprochene Bedürfnisse erklärt",
+          "Funktion von Feindbild und Heldenrolle erläutert"
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, ob mehr Überwachungsbefugnisse für Sicherheitsbehörden die beste Antwort auf Terrorismus sind.",
+        "hints": [
+          "Wäge Sicherheitsgewinn und Grundrechtseingriffe ab.",
+          "Beziehe Prävention als Alternative oder Ergänzung ein."
+        ],
+        "model": "Mehr Überwachungsbefugnisse können helfen, Anschlagspläne frühzeitig zu entdecken, etwa wenn sich Täter in Chats verabreden. Sie greifen jedoch in Grundrechte wie das Fernmeldegeheimnis ein und betreffen oft viele Unbeteiligte; außerdem scheiterten frühere Ermittlungen häufig nicht an fehlenden Daten, sondern an mangelndem Austausch zwischen Behörden. Zudem erreichen sie die Ursachen der Radikalisierung nicht. Sinnvoller ist eine Kombination aus gezielten, gerichtlich kontrollierten Befugnissen, besserer Zusammenarbeit der Behörden und starker Prävention. Überwachung allein ist daher nicht die beste Antwort.",
+        "criteria": [
+          "Nutzen von Überwachung sachlich dargestellt",
+          "Grundrechtliche und praktische Grenzen erörtert",
+          "Abgewogenes Urteil mit Alternativen begründet"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-hybride-bedrohungen",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Hybride Bedrohungen einstufen: Auffälligkeit, Bedrohung oder Krieg?",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Desinformation, Cyberangriffe, Sabotage: Viele Angriffe bleiben unterhalb der Schwelle zum Krieg und verschleiern ihre Urheber. Mit Kriterien lassen sie sich trotzdem einordnen.",
+    "review": "Rückgriff auf PuG 11: Desinformation und Social Bots im digitalen Diskurs.",
+    "grundwissen": [
+      "Hybride Bedrohung",
+      "Grauzone",
+      "Desinformation",
+      "Kritische Infrastruktur"
+    ],
+    "paragraphs": [
+      "Hybride Bedrohungen verbinden verschiedene, oft nichtmilitärische Mittel, um einen anderen Staat zu schwächen. Dazu gehören gezielte Falschinformation, Eingriffe in die digitale und analoge Infrastruktur wie Cyberangriffe auf Behörden oder Sabotage an Kabeln und Bahnanlagen, verdeckte Geheimdiensttätigkeit, strategische Leaks gestohlener Dokumente, Doxing, also das Veröffentlichen privater Daten, um Personen einzuschüchtern, und Proliferation, die Weitergabe von Waffen oder Waffentechnik.",
+      "Typisch ist die Grauzone: Die Maßnahmen bleiben meist unterhalb der Schwelle eines bewaffneten Angriffs, und die Urheber verschleiern ihre Beteiligung. Das erschwert die Reaktion, weil ein Staat erst beweisen muss, wer hinter einem Angriff steckt. Die Bundesregierung machte etwa den Hackerangriff auf den Bundestag 2015 einem russischen Militärgeheimdienst verantwortlich. Als hybride Taktik gilt auch, wenn ein Staat Migrantinnen und Migranten gezielt an eine Grenze bringt, um Nachbarstaaten unter Druck zu setzen, wie 2021 an der Grenze zwischen Belarus und der EU.",
+      "Um hybride Maßnahmen einzustufen, nennt der Lehrplan drei Kriterien: den Umfang, in dem Entscheidungsprozesse gehemmt werden, den Grad der Destabilisierung der Gesellschaft und die Organisationsform der Akteure – vom Einzeltäter über Gruppen bis zum staatlich gesteuerten Netzwerk. Eine einzelne Falschmeldung ist eine Auffälligkeit. Eine organisierte, staatlich gesteuerte Kampagne, die Wahlen oder Infrastruktur gezielt schwächt, ist eine Bedrohung. Von Krieg spricht man erst, wenn militärische Gewalt eingesetzt wird oder ein Angriff in Ausmaß und Wirkung einem bewaffneten Angriff gleichkommt.",
+      "Die Einstufung hat Folgen. Bei einem bewaffneten Angriff hat ein Staat nach Art. 51 der UN-Charta das Recht auf Selbstverteidigung; die NATO hat erklärt, dass auch ein schwerer Cyberangriff den Bündnisfall nach Art. 5 auslösen kann. Unterhalb dieser Schwelle reagieren Staaten mit Aufklärung, Sanktionen, Ausweisung von Diplomaten und mehr Resilienz. Im Labor kannst du an einem vereinfachten Modell testen, wie die Kriterien zusammenwirken."
+    ],
+    "takeaway": "Hybride Bedrohungen nutzen die Grauzone unterhalb des Krieges. Eingestuft werden sie nach Hemmung von Entscheidungsprozessen, Destabilisierung der Gesellschaft und Organisationsform der Akteure; erst militärische Gewalt oder eine gleichwertige Wirkung überschreitet die Kriegsschwelle.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "wiki-hybrider-krieg",
+      "hybridcoe",
+      "wiki-desinformation",
+      "wiki-doxing",
+      "wiki-proliferation",
+      "unric-charta"
+    ],
+    "figures": [
+      "hybridSpektrum"
+    ],
+    "lab": "hybridEinstufungLab",
+    "quiz": {
+      "question": "Welches Merkmal macht hybride Bedrohungen für Staaten besonders schwer zu beantworten?",
+      "answer": "Sie bleiben meist unterhalb der Kriegsschwelle und verschleiern, wer hinter ihnen steckt.",
+      "wrong": [
+        "Sie werden immer offen von regulären Armeen mit Kriegserklärung durchgeführt.",
+        "Sie richten sich ausschließlich gegen militärische Ziele außerhalb des eigenen Landes."
+      ],
+      "explanation": "Grauzone und verschleierte Urheberschaft erschweren eine klare Zuordnung und eine angemessene Antwort; ein offener Angriff wäre leichter zu beantworten."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Hybride Maßnahmen einstufen",
+      "instruction": "Stufe die Fälle mithilfe der drei Kriterien ein.",
+      "categories": [
+        "Auffälligkeit",
+        "Bedrohung",
+        "Krieg"
+      ],
+      "entries": [
+        {
+          "text": "Ein einzelner Nutzer verbreitet ein gefälschtes Zitat einer Ministerin, das schnell widerlegt wird.",
+          "target": 0,
+          "feedback": "Einzelakteur, geringe Reichweite, kaum Wirkung auf Entscheidungen: eine Auffälligkeit."
+        },
+        {
+          "text": "Ein staatlich gesteuertes Netzwerk greift vor einer Wahl die IT von Wahlbehörden an und streut gestohlene Mails.",
+          "target": 1,
+          "feedback": "Staatliche Organisation und gezielte Störung demokratischer Prozesse: eine ernste Bedrohung."
+        },
+        {
+          "text": "Nach einer Desinformationskampagne marschieren Truppen ohne Hoheitszeichen ein und besetzen Regierungsgebäude.",
+          "target": 2,
+          "feedback": "Militärische Gewalt überschreitet die Schwelle zum bewaffneten Angriff."
+        },
+        {
+          "text": "Mehrere koordinierte Sabotageakte legen über Tage den Bahnverkehr eines Landes lahm.",
+          "target": 1,
+          "feedback": "Organisierte Eingriffe in kritische Infrastruktur destabilisieren das Land erheblich."
+        }
+      ],
+      "conclusion": "Die Grenzen sind fließend. Je organisierter die Akteure und je stärker Entscheidungen und Gesellschaft gestört werden, desto ernster die Einstufung – zum Krieg wird es durch militärische Gewalt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, was hybride Bedrohungen sind, und erläutere die drei Kriterien ihrer Einstufung an einem Beispiel.",
+        "hints": [
+          "Nenne mindestens zwei Erscheinungsformen.",
+          "Wende jedes Kriterium auf dein Beispiel an."
+        ],
+        "model": "Hybride Bedrohungen verbinden nichtmilitärische Mittel wie Desinformation, Cyberangriffe, Sabotage oder Doxing, um einen Staat zu schwächen, meist unterhalb der Kriegsschwelle. Beim Angriff auf die IT des Bundestages 2015 wurden Daten gestohlen; Entscheidungsprozesse wurden zeitweise behindert, weil Systeme vom Netz mussten. Die Gesellschaft wurde nur begrenzt destabilisiert, der Akteur war aber nach Angaben der Bundesregierung ein staatlicher Geheimdienst. Zusammen ergibt das eine ernste Bedrohung, aber keinen Krieg.",
+        "criteria": [
+          "Begriff mit Erscheinungsformen erklärt",
+          "Alle drei Kriterien benannt",
+          "Kriterien stimmig auf ein Beispiel angewendet"
+        ]
+      },
+      "2": {
+        "prompt": "Diskutiere, ob ein schwerer Cyberangriff, der das Stromnetz eines NATO-Staates für Tage ausfallen lässt, als Krieg gelten sollte.",
+        "hints": [
+          "Prüfe Ausmaß und Wirkung im Vergleich zu einem bewaffneten Angriff.",
+          "Bedenke Risiken einer Eskalation und das Problem der Zuordnung."
+        ],
+        "model": "Für eine Einstufung als Krieg spricht, dass ein tagelanger Stromausfall Krankenhäuser, Wasserversorgung und Heizungen lahmlegt und Menschenleben kosten kann – die Wirkung käme einem bewaffneten Angriff gleich. Die NATO hat deshalb erklärt, dass Cyberangriffe den Bündnisfall auslösen können. Dagegen spricht, dass die Urheberschaft oft unsicher ist und eine militärische Antwort auf einen falsch zugeordneten Angriff eine gefährliche Eskalation auslösen könnte. Ich halte die Einstufung als Krieg nur für vertretbar, wenn Ausmaß und staatlicher Urheber eindeutig belegt sind; sonst sind Sanktionen, Abwehr und Resilienz die angemessene Antwort.",
+        "criteria": [
+          "Wirkung mit der eines bewaffneten Angriffs verglichen",
+          "Zuordnungs- und Eskalationsproblem erörtert",
+          "Begründetes, bedingtes Urteil formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-resilienz-vernetzte-sicherheit",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Vernetzte Gefahrenanalyse und Resilienz von Staat und Gesellschaft",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Nicht jeder Angriff lässt sich verhindern. Umso wichtiger ist, dass Staat und Gesellschaft Störungen aushalten, sich anpassen und schnell wieder funktionieren.",
+    "grundwissen": [
+      "Resilienz",
+      "Vernetzte Gefahrenanalyse",
+      "Kritische Infrastruktur",
+      "Rüstungskontrolle"
+    ],
+    "paragraphs": [
+      "Hybride Bedrohungen, Terrorismus und Krisen wie Pandemien oder Extremwetter treffen dieselben Ziele: Stromnetze, Kommunikation, Verwaltung und das Vertrauen der Bevölkerung. Eine vernetzte Gefahrenanalyse führt deshalb Informationen verschiedener Behörden zusammen. Beispiele sind das Gemeinsame Terrorismusabwehrzentrum, das Nationale Cyber-Abwehrzentrum oder das europäische Kompetenzzentrum gegen hybride Bedrohungen in Helsinki. Nur ein gemeinsames Lagebild zeigt, ob einzelne Vorfälle Teil einer koordinierten Kampagne sind.",
+      "Resilienz bezeichnet die Fähigkeit, Störungen zu widerstehen, sich anzupassen und sich rasch zu erholen. Staatliche Resilienz entsteht etwa durch das Bundesamt für Sicherheit in der Informationstechnik (BSI), das Behörden und Betreiber kritischer Infrastruktur berät und warnt, durch das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe mit Warnsystemen wie Cell Broadcast, durch redundante Netze und Notfallpläne. Auf internationaler Ebene gehört Rüstungskontrolle dazu: Verträge wie der Atomwaffensperrvertrag begrenzen Waffen und schaffen Vorhersehbarkeit.",
+      "Gesellschaftliche Resilienz beginnt bei jeder und jedem Einzelnen: sichere Passwörter, Zwei-Faktor-Anmeldung und Updates schützen eigene Daten; Medienkompetenz hilft, Desinformation zu erkennen; Vorräte und Nachbarschaftshilfe tragen durch Krisen. Politische Bildung stärkt das Vertrauen in demokratische Verfahren, das hybride Angriffe untergraben wollen. Ehrenamtliche Strukturen wie Feuerwehr und Technisches Hilfswerk sind Teil dieser Widerstandskraft. Die Nationale Sicherheitsstrategie von 2023 nennt Resilienz deshalb als eigene Dimension integrierter Sicherheit.",
+      "Gegenmaßnahmen haben Grenzen. Mehr Überwachung kann Freiheitsrechte einschränken, Schutz kritischer Infrastruktur kostet viel Geld, und Angreifer passen ihre Methoden ständig an. Rüstungskontrolle setzt voraus, dass alle Seiten Verträge einhalten. Weiterentwicklung heißt daher: klare Zuständigkeiten, Übungen, Kooperation mit Wirtschaft und Zivilgesellschaft sowie eine Abwägung zwischen Sicherheit und Freiheit."
+    ],
+    "takeaway": "Vernetzte Gefahrenanalyse erkennt Zusammenhänge zwischen Vorfällen. Resilienz bedeutet, Störungen auszuhalten und sich schnell zu erholen – sie braucht staatliche Strukturen wie BSI und Rüstungskontrolle ebenso wie eine informierte, vorbereitete Gesellschaft.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "bsi",
+      "wiki-bsi",
+      "bbk",
+      "nss",
+      "hybridcoe",
+      "bpb-innere-sicherheit"
+    ],
+    "figures": [
+      "resilienzSchichten"
+    ],
+    "quiz": {
+      "question": "Was beschreibt Resilienz im sicherheitspolitischen Sinn?",
+      "answer": "Die Fähigkeit von Staat und Gesellschaft, Störungen zu widerstehen, sich anzupassen und sich schnell zu erholen.",
+      "wrong": [
+        "Die Fähigkeit, jeden Angriff schon vor seiner Planung sicher zu verhindern.",
+        "Die Pflicht der Bundeswehr, auf jeden Cyberangriff militärisch zu antworten."
+      ],
+      "explanation": "Resilienz geht davon aus, dass nicht jede Störung verhindert werden kann. Entscheidend ist, dass zentrale Funktionen weiterlaufen oder schnell wiederhergestellt werden."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bausteine der Resilienz zuordnen",
+      "instruction": "Ordne die Maßnahmen der Ebene zu, auf der sie Resilienz stärken.",
+      "categories": [
+        "Staatliche Resilienz",
+        "Gesellschaftliche Resilienz",
+        "Internationale Rüstungskontrolle"
+      ],
+      "entries": [
+        {
+          "text": "Das BSI warnt Krankenhäuser vor einer neuen Schadsoftware und gibt Schutzempfehlungen.",
+          "target": 0,
+          "feedback": "Eine Bundesbehörde schützt kritische Infrastruktur: staatliche Resilienz."
+        },
+        {
+          "text": "Eine Schülerin aktiviert die Zwei-Faktor-Anmeldung für alle ihre Konten.",
+          "target": 1,
+          "feedback": "Eigene Datensicherheit ist ein Beitrag zur gesellschaftlichen Resilienz."
+        },
+        {
+          "text": "Staaten vereinbaren gegenseitige Inspektionen ihrer Raketenbestände.",
+          "target": 2,
+          "feedback": "Überprüfbare Begrenzung von Waffen ist Rüstungskontrolle."
+        },
+        {
+          "text": "Ein Landkreis übt mit Feuerwehr und Hilfswerk einen tagelangen Stromausfall.",
+          "target": 0,
+          "feedback": "Notfallplanung und Übungen der Behörden stärken staatliche Resilienz."
+        },
+        {
+          "text": "Ein Sportverein organisiert einen Workshop, wie man Falschmeldungen erkennt.",
+          "target": 1,
+          "feedback": "Medienkompetenz in der Zivilgesellschaft macht Desinformation weniger wirksam."
+        }
+      ],
+      "conclusion": "Resilienz entsteht auf allen Ebenen. Fällt eine aus, müssen die anderen tragen – deshalb ist sie eine gemeinsame Aufgabe von Staat, Gesellschaft und internationaler Gemeinschaft."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre, warum eine vernetzte Gefahrenanalyse und Resilienz als Antworten auf hybride Bedrohungen notwendig sind.",
+        "hints": [
+          "Denke an verschleierte Urheber und koordinierte Kampagnen.",
+          "Was passiert, wenn ein Angriff nicht verhindert werden kann?"
+        ],
+        "model": "Hybride Angriffe bestehen oft aus vielen kleinen Vorfällen, die einzeln harmlos wirken, etwa Falschmeldungen, Störungen von Webseiten und Sabotage. Erst eine vernetzte Gefahrenanalyse, die Informationen mehrerer Behörden zusammenführt, zeigt, ob dahinter eine koordinierte Kampagne steckt. Weil sich nicht jeder Angriff verhindern lässt, braucht es zusätzlich Resilienz: Netze, Behörden und Bevölkerung müssen Störungen aushalten und schnell wieder funktionieren. So verliert der Angriff seine destabilisierende Wirkung.",
+        "criteria": [
+          "Zweck der vernetzten Gefahrenanalyse erklärt",
+          "Resilienz zutreffend bestimmt",
+          "Bezug zu Merkmalen hybrider Bedrohungen hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile Möglichkeiten und Grenzen einer Pflicht, nach der alle Bürgerinnen und Bürger Notvorräte und Krisenpläne vorhalten müssen.",
+        "hints": [
+          "Was würde eine Pflicht verbessern?",
+          "Wie ließe sie sich kontrollieren, und was spricht freiheitlich dagegen?"
+        ],
+        "model": "Eine Pflicht würde die gesellschaftliche Resilienz stärken, weil Haushalte einen Ausfall von Strom oder Versorgung einige Tage überbrücken könnten und Rettungskräfte entlastet würden. Sie ließe sich aber kaum kontrollieren, ohne tief in die Privatsphäre einzugreifen, und würde Menschen mit wenig Geld oder Platz unverhältnismäßig belasten. Wirksamer erscheinen Aufklärung, Anreize und gezielte Unterstützung schwächerer Gruppen. Eine freiwillige, gut informierte Vorsorge passt besser zu einer freiheitlichen Gesellschaft als eine Pflicht.",
+        "criteria": [
+          "Nutzen für die Resilienz begründet",
+          "Kontroll- und Freiheitsprobleme erörtert",
+          "Begründetes Urteil mit Alternative"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-bundeswehr-parlamentsarmee",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Die Bundeswehr als Parlamentsarmee: Einsätze und ihre Rechtsgrundlagen",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Über bewaffnete Auslandseinsätze entscheidet in Deutschland nicht die Regierung allein, sondern der Bundestag. Warum das so ist und wann welche Regel gilt, zeigt diese Lektion.",
+    "review": "Rückgriff auf PuG 10: Gewaltenteilung und die Kontrollrechte des Bundestages.",
+    "grundwissen": [
+      "Parlamentsarmee",
+      "Konstitutiver Parlamentsvorbehalt",
+      "Out-of-Area-Urteil",
+      "Wehrbeauftragter"
+    ],
+    "paragraphs": [
+      "Die Bundeswehr wurde 1955 gegründet. Aus den Erfahrungen mit Reichswehr und Wehrmacht zog das Grundgesetz eine Lehre: Die Streitkräfte stehen unter dem Primat der Politik und unter enger parlamentarischer Kontrolle. Der Bundestag bewilligt den Verteidigungshaushalt, der Verteidigungsausschuss kann sich nach Art. 45a GG selbst als Untersuchungsausschuss einsetzen, und der Wehrbeauftragte (Art. 45b GG) wacht über die Grundrechte der Soldatinnen und Soldaten. Das Leitbild der Inneren Führung versteht sie als „Staatsbürger in Uniform“.",
+      "Nach Art. 87a GG stellt der Bund Streitkräfte zur Verteidigung auf; außer zur Verteidigung dürfen sie nur eingesetzt werden, soweit das Grundgesetz es ausdrücklich zulässt. Art. 24 Abs. 2 GG erlaubt die Einordnung in ein System gegenseitiger kollektiver Sicherheit. Im Out-of-Area-Urteil vom 12. Juli 1994 entschied das Bundesverfassungsgericht, dass Einsätze im Rahmen von UN, NATO oder EU auch außerhalb des Bündnisgebiets zulässig sind, aber grundsätzlich der vorherigen Zustimmung des Bundestages bedürfen. Dieser konstitutive Parlamentsvorbehalt macht die Bundeswehr zur Parlamentsarmee.",
+      "Das Parlamentsbeteiligungsgesetz von 2005 regelt das Verfahren: Die Bundesregierung beantragt ein Mandat mit Auftrag, Einsatzgebiet, Höchstzahl der Soldatinnen und Soldaten und Dauer; der Bundestag stimmt mit einfacher Mehrheit zu oder lehnt ab. Bei Gefahr im Verzug, etwa einer eiligen Evakuierung, darf der Einsatz beginnen, die Zustimmung muss aber unverzüglich nachgeholt werden; verweigert der Bundestag sie, ist der Einsatz zu beenden. Unbewaffnete Hilfe, etwa humanitäre Transporte, braucht kein Mandat.",
+      "Im Inland darf die Bundeswehr bei Naturkatastrophen und schweren Unglücksfällen helfen (Art. 35 Abs. 2 und 3 GG), etwa bei Hochwasser. Den Verteidigungsfall stellt der Bundestag nach Art. 115a GG mit Zustimmung des Bundesrates und einer Zweidrittelmehrheit der abgegebenen Stimmen fest, die mindestens die Mehrheit seiner Mitglieder umfasst. Die Bundeswehr wandelt sich: Seit 2011 ist die allgemeine Wehrpflicht ausgesetzt, und seit 2022 rückt mit einem Sondervermögen die Landes- und Bündnisverteidigung wieder in den Mittelpunkt. Langjährige Auslandsmandate wie KFOR im Kosovo zeigen zugleich, dass der Bundestag Einsätze regelmäßig neu prüft."
+    ],
+    "takeaway": "Bewaffnete Auslandseinsätze der Bundeswehr brauchen grundsätzlich die vorherige Zustimmung des Bundestages (Out-of-Area-Urteil 1994, Parlamentsbeteiligungsgesetz). Diese demokratische Legitimation macht die Bundeswehr zur Parlamentsarmee.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "gg-art87a",
+      "gg-art24",
+      "gg-art35",
+      "gg-art115a",
+      "gg-art45b",
+      "parlbg",
+      "wiki-parlamentsarmee",
+      "wiki-parlbg",
+      "wehrbeauftragter",
+      "bundeswehr",
+      "bmvg",
+      "wiki-bundeswehr"
+    ],
+    "figures": [
+      "bundeswehrRecht"
+    ],
+    "lab": "bundeswehrEinsatzLab",
+    "quiz": {
+      "question": "Was entschied das Bundesverfassungsgericht im Out-of-Area-Urteil von 1994?",
+      "answer": "Bewaffnete Einsätze im Rahmen von UN, NATO oder EU sind zulässig, brauchen aber grundsätzlich die vorherige Zustimmung des Bundestages.",
+      "wrong": [
+        "Die Bundeswehr darf außerhalb des NATO-Gebiets niemals eingesetzt werden.",
+        "Die Bundesregierung allein entscheidet über Auslandseinsätze, der Bundestag wird nur informiert."
+      ],
+      "explanation": "Das Urteil erlaubte Einsätze in Systemen kollektiver Sicherheit nach Art. 24 Abs. 2 GG und band sie an den konstitutiven Parlamentsvorbehalt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Welche Rechtsgrundlage gilt?",
+      "instruction": "Ordne jedem Szenario die Regel zu, die für die Beteiligung des Parlaments gilt.",
+      "categories": [
+        "Kein Bundestagsmandat nötig",
+        "Vorherige Zustimmung des Bundestages",
+        "Nachträgliche Zustimmung (Gefahr im Verzug)"
+      ],
+      "entries": [
+        {
+          "text": "Soldatinnen und Soldaten füllen bei einem Hochwasser in Bayern Sandsäcke.",
+          "target": 0,
+          "feedback": "Katastrophenhilfe im Inland nach Art. 35 GG braucht kein Mandat des Bundestages."
+        },
+        {
+          "text": "Die Bundesregierung will bewaffnete Kräfte für eine UN-Friedensmission entsenden.",
+          "target": 1,
+          "feedback": "Ein geplanter bewaffneter Einsatz im System kollektiver Sicherheit braucht die vorherige Zustimmung."
+        },
+        {
+          "text": "Deutsche Staatsangehörige müssen innerhalb weniger Stunden bewaffnet aus einem Kriegsgebiet evakuiert werden.",
+          "target": 2,
+          "feedback": "Bei Gefahr im Verzug darf der Einsatz beginnen; die Zustimmung wird unverzüglich nachgeholt."
+        },
+        {
+          "text": "Die Luftwaffe fliegt unbewaffnet Hilfsgüter in ein Erdbebengebiet im Ausland.",
+          "target": 0,
+          "feedback": "Ohne Bewaffnung und ohne Einbeziehung in bewaffnete Unternehmungen liegt kein mandatspflichtiger Einsatz vor."
+        }
+      ],
+      "conclusion": "Entscheidend sind Ort, Bewaffnung und Eilbedürftigkeit. Sobald Soldatinnen und Soldaten bewaffnet ins Ausland gehen, entscheidet am Ende das Parlament."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, warum die Bundeswehr als Parlamentsarmee bezeichnet wird. Nenne dazu mindestens drei Kontroll- oder Entscheidungsrechte des Bundestages.",
+        "hints": [
+          "Denke an Mandat, Haushalt und Wehrbeauftragten.",
+          "Beziehe das Out-of-Area-Urteil ein."
+        ],
+        "model": "Die Bundeswehr heißt Parlamentsarmee, weil der Bundestag über ihren Einsatz und ihre Ausstattung entscheidet und sie kontrolliert. Erstens brauchen bewaffnete Auslandseinsätze seit dem Out-of-Area-Urteil von 1994 grundsätzlich die vorherige Zustimmung des Bundestages. Zweitens beschließt das Parlament den Verteidigungshaushalt. Drittens wacht der Wehrbeauftragte über die Grundrechte der Soldatinnen und Soldaten, und der Verteidigungsausschuss kann als Untersuchungsausschuss tätig werden. So ist militärische Gewalt an die gewählte Volksvertretung gebunden.",
+        "criteria": [
+          "Begriff Parlamentsarmee erklärt",
+          "Mindestens drei Rechte korrekt genannt",
+          "Bezug zum Out-of-Area-Urteil hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte die Forderung, den Parlamentsvorbehalt für Einsätze mit EU- und NATO-Partnern abzuschaffen, damit Deutschland schneller handeln kann.",
+        "hints": [
+          "Was gewinnt die Bündnisfähigkeit, was verliert die Demokratie?",
+          "Gibt es schon Regeln für eilige Fälle?"
+        ],
+        "model": "Befürworter verweisen darauf, dass Partner sich auf schnelle deutsche Beiträge verlassen müssen und lange Mandatsdebatten gemeinsame Einsätze verzögern können. Dagegen spricht, dass der Parlamentsvorbehalt militärische Gewalt demokratisch legitimiert, öffentliche Debatten ermöglicht und Soldatinnen und Soldaten den Rückhalt der Volksvertretung gibt. Zudem erlaubt das Parlamentsbeteiligungsgesetz schon heute, bei Gefahr im Verzug sofort zu handeln und die Zustimmung nachzuholen. Ich halte eine Abschaffung daher nicht für nötig; denkbar wären schnellere Verfahren oder Vorratsbeschlüsse, ohne die Entscheidung des Parlaments aufzugeben.",
+        "criteria": [
+          "Argument der Bündnisfähigkeit sachlich dargestellt",
+          "Demokratische Funktion des Vorbehalts und Eilregel einbezogen",
+          "Begründetes Urteil mit möglicher Alternative"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-waffenlieferungen",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Waffenlieferungen: Rahmenbedingungen und Zielkonflikte",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Darf Deutschland Waffen in andere Länder liefern – und wenn ja, wohin? Die Antwort bewegt sich zwischen Bündnistreue, internationalem Engagement, wirtschaftlichen Interessen und Menschenrechten.",
+    "grundwissen": [
+      "Rüstungsexportkontrolle",
+      "Kriegswaffenkontrollgesetz",
+      "Bundessicherheitsrat",
+      "Gemeinsamer Standpunkt der EU"
+    ],
+    "paragraphs": [
+      "Das Grundgesetz stellt Kriegswaffen unter Genehmigungsvorbehalt: Nach Art. 26 Abs. 2 GG dürfen zur Kriegführung bestimmte Waffen nur mit Genehmigung der Bundesregierung hergestellt, befördert und in Verkehr gebracht werden. Das Kriegswaffenkontrollgesetz regelt Kriegswaffen wie Panzer oder Kampfflugzeuge, das Außenwirtschaftsgesetz sonstige Rüstungsgüter. Über besonders heikle Exporte berät der Bundessicherheitsrat, ein Kabinettsausschuss, der vertraulich tagt; die Bundesregierung berichtet nachträglich in ihrem Rüstungsexportbericht.",
+      "Politisch binden die „Politischen Grundsätze“ der Bundesregierung für den Rüstungsexport (2000, überarbeitet 2019), der Gemeinsame Standpunkt der EU von 2008 mit acht Kriterien – darunter die Achtung der Menschenrechte im Empfängerland, die innere Lage und die regionale Stabilität – sowie der internationale Waffenhandelsvertrag (Arms Trade Treaty). Lieferungen an EU- und NATO-Staaten sind grundsätzlich nicht beschränkt; Exporte an andere Staaten sollen restriktiv gehandhabt und nur bei besonderen außen- oder sicherheitspolitischen Interessen genehmigt werden.",
+      "Lange galt der Grundsatz, keine Waffen in Spannungs- und Kriegsgebiete zu liefern. Er wurde 2014 mit Lieferungen an kurdische Kämpfer gegen den Islamischen Staat und vor allem seit 2022 mit der Unterstützung der Ukraine aufgegeben. Begründet wird das mit dem Recht auf Selbstverteidigung nach Art. 51 der UN-Charta und mit der Verantwortung, einen Angriffskrieg nicht erfolgreich werden zu lassen. Kritiker warnen vor Eskalation und davor, Konfliktpartei zu werden.",
+      "Jede Entscheidung bewegt sich in einem Spannungsfeld. Bündnistreue verlangt, Partner nicht allein zu lassen; internationales Engagement soll Frieden und Völkerrecht stärken; wirtschaftliche Interessen betreffen Arbeitsplätze und eine eigene Rüstungsindustrie, die auch für die Bundeswehr wichtig ist; Menschenrechte verbieten Lieferungen, wenn Waffen zur Unterdrückung der eigenen Bevölkerung eingesetzt werden könnten. Wer eine Lieferung beurteilt, sollte offenlegen, welches dieser Ziele er am höchsten gewichtet."
+    ],
+    "takeaway": "Rüstungsexporte brauchen nach Art. 26 Abs. 2 GG eine Genehmigung der Bundesregierung und folgen nationalen, europäischen und internationalen Regeln. Jede Lieferung ist eine Abwägung zwischen Bündnistreue, internationalem Engagement, wirtschaftlichen Interessen und Menschenrechten.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "gg-art26",
+      "krwaffkontrg",
+      "awg",
+      "wiki-waffenexport",
+      "wiki-bundessicherheitsrat",
+      "unric-charta"
+    ],
+    "figures": [
+      "ruestungsexportWaage"
+    ],
+    "quiz": {
+      "question": "Welche Regel gilt nach Art. 26 Abs. 2 GG für Waffen, die zur Kriegführung bestimmt sind?",
+      "answer": "Sie dürfen nur mit Genehmigung der Bundesregierung hergestellt, befördert und in Verkehr gebracht werden.",
+      "wrong": [
+        "Ihr Export ist grundsätzlich verboten und kann nur durch eine Grundgesetzänderung erlaubt werden.",
+        "Über jede einzelne Lieferung muss der Bundestag öffentlich mit Zweidrittelmehrheit abstimmen."
+      ],
+      "explanation": "Art. 26 Abs. 2 GG legt die Entscheidung bei der Bundesregierung. Das Parlament erfährt von Genehmigungen meist erst nachträglich, was Kritiker bemängeln."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Argumente im Spannungsfeld zuordnen",
+      "instruction": "Ordne jedes Argument aus einer Debatte über Waffenlieferungen dem Ziel zu, auf das es sich vor allem beruft.",
+      "categories": [
+        "Bündnistreue",
+        "Internationales Engagement",
+        "Wirtschaftliche Interessen",
+        "Menschenrechte"
+      ],
+      "entries": [
+        {
+          "text": "Unsere NATO-Partner erwarten, dass wir gemeinsame Rüstungsprojekte mittragen.",
+          "target": 0,
+          "feedback": "Das Argument beruft sich auf die Verlässlichkeit gegenüber Bündnispartnern."
+        },
+        {
+          "text": "Ein angegriffener Staat hat das Recht, sich zu verteidigen, und braucht dafür Unterstützung.",
+          "target": 1,
+          "feedback": "Hier geht es um die Stärkung des Völkerrechts und des Selbstverteidigungsrechts."
+        },
+        {
+          "text": "Ohne Exportaufträge gehen Arbeitsplätze und technisches Know-how verloren.",
+          "target": 2,
+          "feedback": "Arbeitsplätze und Industrie sind wirtschaftliche Interessen."
+        },
+        {
+          "text": "Das Empfängerland setzt gepanzerte Fahrzeuge gegen friedliche Demonstrationen ein.",
+          "target": 3,
+          "feedback": "Die Gefahr der Unterdrückung spricht aus Sicht der Menschenrechte gegen eine Lieferung."
+        }
+      ],
+      "conclusion": "Die Argumente lassen sich nicht einfach verrechnen. Ein Urteil verlangt eine begründete Gewichtung – und die Prüfung, ob eine Lieferung tatsächlich zu Frieden und Sicherheit beiträgt."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Stelle die politischen und rechtlichen Rahmenbedingungen deutscher Waffenlieferungen dar.",
+        "hints": [
+          "Unterscheide Grundgesetz, Gesetze und politische Leitlinien.",
+          "Wer entscheidet, und wer kontrolliert?"
+        ],
+        "model": "Rechtlich verlangt Art. 26 Abs. 2 GG für Kriegswaffen eine Genehmigung der Bundesregierung; Einzelheiten regeln das Kriegswaffenkontrollgesetz und für sonstige Rüstungsgüter das Außenwirtschaftsgesetz. Politisch binden die Politischen Grundsätze der Bundesregierung, der Gemeinsame Standpunkt der EU mit acht Kriterien wie der Menschenrechtslage sowie der internationale Waffenhandelsvertrag. Lieferungen an EU- und NATO-Staaten sind grundsätzlich möglich, an andere Staaten nur restriktiv. Heikle Fälle berät der Bundessicherheitsrat vertraulich, das Parlament wird über den Rüstungsexportbericht nachträglich informiert.",
+        "criteria": [
+          "Verfassungs- und Gesetzesgrundlagen genannt",
+          "Politische und europäische Leitlinien erläutert",
+          "Entscheidungs- und Kontrollverfahren beschrieben"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile an einem aktuellen Beispiel, ob eine deutsche Waffenlieferung im Spannungsfeld der vier Ziele gerechtfertigt ist.",
+        "hints": [
+          "Gewichte die vier Ziele ausdrücklich.",
+          "Prüfe Zielsetzung und mögliche Auswirkungen der Lieferung."
+        ],
+        "model": "Die Lieferung von Flugabwehrsystemen an die Ukraine halte ich für gerechtfertigt. Ziel ist, die Zivilbevölkerung und Infrastruktur gegen Luftangriffe zu schützen, was dem Selbstverteidigungsrecht nach Art. 51 der UN-Charta und dem internationalen Engagement für das Gewaltverbot entspricht. Bündnistreue spricht ebenfalls dafür, weil die Partner gemeinsam handeln. Menschenrechtliche Bedenken sind gering, da es sich um Abwehrwaffen handelt; das Risiko einer Eskalation besteht, wird aber durch die defensive Ausrichtung begrenzt. Wirtschaftliche Interessen sind hier nachrangig. Entscheidend ist für mich der Schutz von Menschenleben und des Völkerrechts.",
+        "criteria": [
+          "Konkretes Beispiel mit Zielsetzung",
+          "Alle vier Ziele erkennbar gewichtet",
+          "Auswirkungen und Risiken in das Urteil einbezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-zivile-konfliktbearbeitung",
+    "lb": 1,
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (gA · eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Zivile Konfliktbearbeitung: Ablauf, Methoden und Ziele",
+    "period": "LB 1 · Frieden & Sicherheit",
+    "intro": "Frieden entsteht nicht nur durch Diplomaten und Soldaten. Fachkräfte des Zivilen Friedensdienstes arbeiten mit Menschen vor Ort daran, dass Konflikte ohne Gewalt ausgetragen werden.",
+    "grundwissen": [
+      "Zivile Konfliktbearbeitung",
+      "Ziviler Friedensdienst",
+      "Mediation",
+      "Lokale Partner"
+    ],
+    "paragraphs": [
+      "Zivile Konfliktbearbeitung umfasst alle gewaltfreien Verfahren, mit denen Konflikte verhindert, eingedämmt oder nachhaltig gelöst werden. Ihr Ziel geht über einen Waffenstillstand hinaus: Sie will die Ursachen von Gewalt bearbeiten, Vertrauen zwischen verfeindeten Gruppen aufbauen und so zu positivem Frieden beitragen. Sie ergänzt Diplomatie und Militär als weiterer Baustein deutscher Friedens- und Sicherheitspolitik.",
+      "Ein zentrales Instrument ist der Zivile Friedensdienst (ZFD), den es seit 1999 gibt und den das Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung finanziert. Getragen wird er von deutschen Friedens- und Entwicklungsorganisationen. Sie entsenden Fachkräfte für mehrere Jahre zu Partnerorganisationen in Konfliktregionen. Die Fachkräfte arbeiten nicht für, sondern mit lokalen Akteuren, denn nachhaltiger Frieden muss von der Gesellschaft vor Ort getragen werden.",
+      "Die Methoden sind vielfältig: Mediation und Dialogforen bringen Konfliktparteien an einen Tisch; Friedenspädagogik und Jugendarbeit bauen Vorurteile ab; Traumaarbeit hilft Menschen, Gewalterfahrungen zu verarbeiten; Menschenrechtsbeobachtung und Schutzbegleitung schützen bedrohte Aktivistinnen und Aktivisten; Versöhnungs- und Erinnerungsarbeit bereitet ein gemeinsames Zusammenleben vor. Ein Projekt beginnt mit einer Konfliktanalyse, wird mit Partnern geplant, umgesetzt und regelmäßig ausgewertet und angepasst.",
+      "Zivile Konfliktbearbeitung braucht Geduld, und ihre Erfolge sind schwer messbar, weil verhinderte Gewalt nicht in Statistiken erscheint. Auch du hast Handlungsmöglichkeiten: Streitschlichtung an der Schule, ein Freiwilligendienst im Ausland, Engagement in Initiativen oder die bewusste Auseinandersetzung mit Konflikten in den Medien. Konstruktive Konfliktkultur beginnt im eigenen Umfeld."
+    ],
+    "takeaway": "Zivile Konfliktbearbeitung bearbeitet Konfliktursachen gewaltfrei – mit Methoden wie Mediation, Dialog, Friedenspädagogik und Traumaarbeit. Der Zivile Friedensdienst arbeitet dafür langfristig mit lokalen Partnern.",
+    "sourceIds": [
+      "lehrplan-ga",
+      "lehrplan-ea",
+      "zfd",
+      "wiki-zfd",
+      "wiki-zivile-konfliktbearbeitung",
+      "zif",
+      "frient"
+    ],
+    "figures": [
+      "zivilKonfliktbearbeitung"
+    ],
+    "quiz": {
+      "question": "Warum arbeiten Fachkräfte des Zivilen Friedensdienstes mit lokalen Partnerorganisationen zusammen?",
+      "answer": "Weil nachhaltiger Frieden von der Gesellschaft vor Ort getragen werden muss und lokale Partner Konflikt und Kultur kennen.",
+      "wrong": [
+        "Weil die Fachkräfte vor Ort die Aufgaben der staatlichen Polizei übernehmen sollen.",
+        "Weil deutsche Organisationen in Konfliktgebieten keine eigenen Büros eröffnen dürfen."
+      ],
+      "explanation": "Frieden lässt sich nicht von außen verordnen. Lokale Akteure müssen Lösungen entwickeln und tragen; die Fachkräfte unterstützen sie dabei."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Ablauf eines Friedensprojekts ordnen",
+      "instruction": "Bringe die Schritte eines Projekts der zivilen Konfliktbearbeitung in eine sinnvolle Reihenfolge.",
+      "categories": [],
+      "entries": [
+        {
+          "text": "Konfliktanalyse: Akteure, Ursachen und Gewaltdynamik gemeinsam mit Partnern untersuchen",
+          "target": 0,
+          "feedback": "Ohne genaue Analyse droht ein Projekt, den Konflikt ungewollt zu verschärfen."
+        },
+        {
+          "text": "Planung: Ziele und Methoden mit der lokalen Partnerorganisation festlegen",
+          "target": 1,
+          "feedback": "Gemeinsame Planung sichert, dass das Projekt vor Ort getragen wird."
+        },
+        {
+          "text": "Durchführung: Dialogforen, Trainings in Mediation und Jugendaustausch organisieren",
+          "target": 2,
+          "feedback": "Jetzt kommen die Methoden der Konfliktbearbeitung zum Einsatz."
+        },
+        {
+          "text": "Auswertung: Wirkungen prüfen und das Vorgehen anpassen",
+          "target": 3,
+          "feedback": "Regelmäßige Auswertung zeigt, was wirkt, und ermöglicht Korrekturen."
+        }
+      ],
+      "conclusion": "Zivile Konfliktbearbeitung ist ein Kreislauf: Die Auswertung führt zu einer neuen Analyse. So passt sich das Projekt einer sich wandelnden Konfliktlage an."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere Ziele und zwei Methoden ziviler Konfliktbearbeitung am Beispiel des Zivilen Friedensdienstes.",
+        "hints": [
+          "Was soll über einen Waffenstillstand hinaus erreicht werden?",
+          "Beschreibe, wie die Methoden konkret wirken."
+        ],
+        "model": "Zivile Konfliktbearbeitung will Gewalt verhindern und ihre Ursachen bearbeiten, also Vertrauen aufbauen und positiven Frieden fördern. Der Zivile Friedensdienst entsendet dafür Fachkräfte zu Partnerorganisationen in Konfliktregionen. Eine Methode ist die Mediation: Eine neutrale Person hilft verfeindeten Gruppen, ihre Interessen zu benennen und eine gemeinsame Lösung zu finden. Eine zweite ist die Traumaarbeit, die Menschen hilft, Gewalterfahrungen zu verarbeiten, damit Hass nicht an die nächste Generation weitergegeben wird.",
+        "criteria": [
+          "Ziele über negativen Frieden hinaus erläutert",
+          "Zwei Methoden mit Wirkungsweise beschrieben",
+          "ZFD als Beispiel einbezogen"
+        ]
+      },
+      "2": {
+        "prompt": "Beurteile die Aussage: „Zivile Konfliktbearbeitung ist nett gemeint, aber gegen bewaffnete Gruppen machtlos.“ Beziehe eigene Handlungsmöglichkeiten ein.",
+        "hints": [
+          "Wo stößt zivile Konfliktbearbeitung an Grenzen?",
+          "Welche Wirkung hat sie vor und nach Gewaltphasen?"
+        ],
+        "model": "Die Aussage trifft zu, wenn es um akute Gewalt geht: Gegen Milizen, die Dörfer angreifen, schützen Dialogforen niemanden. Sie übersieht aber, dass zivile Konfliktbearbeitung vor allem vor und nach Gewaltphasen wirkt, indem sie Spannungen frühzeitig entschärft und nach Kriegen Versöhnung ermöglicht. Ohne diese Arbeit brechen Konflikte oft erneut aus. Sie ist daher kein Ersatz, sondern eine notwendige Ergänzung zu Diplomatie und Sicherheitskräften. Auch ich kann beitragen, etwa als Streitschlichterin oder Streitschlichter an der Schule oder durch einen Freiwilligendienst.",
+        "criteria": [
+          "Berechtigte Grenze anerkannt",
+          "Wirkung vor und nach Gewaltphasen begründet",
+          "Eigene Handlungsmöglichkeiten einbezogen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-entwicklungszusammenarbeit-bmz",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Entwicklungszusammenarbeit für positiven Frieden: Initiativen des BMZ",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Wer Frieden will, muss Perspektiven schaffen. Das Entwicklungsministerium setzt dafür auf Partnerschaften – doch wie wirksam ist dieser zivile Einsatz?",
+    "grundwissen": [
+      "Entwicklungszusammenarbeit",
+      "Finanzielle Zusammenarbeit",
+      "Technische Zusammenarbeit",
+      "Ownership"
+    ],
+    "paragraphs": [
+      "Das Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung (BMZ) steuert die deutsche Entwicklungszusammenarbeit. Sie soll Armut verringern, Lebensgrundlagen sichern und gute Regierungsführung fördern – und damit Konfliktursachen bearbeiten, also zum positiven Frieden beitragen. Grundlage sind Partnerschaften: Die Empfängerländer sollen eigene Ziele setzen und Verantwortung übernehmen, was man Ownership nennt.",
+      "Die Elemente der Entwicklungszusammenarbeit sind vielfältig. In der finanziellen Zusammenarbeit vergibt die KfW Entwicklungsbank Kredite und Zuschüsse, etwa für Wasserversorgung oder Schulen. In der technischen Zusammenarbeit berät die Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) Behörden und vermittelt Wissen. Hinzu kommen Beiträge an multilaterale Organisationen wie Weltbank und UN-Programme sowie die Förderung nichtstaatlicher Träger wie Kirchen, politischer Stiftungen und des Zivilen Friedensdienstes. International gilt das Ziel, 0,7 Prozent des Bruttonationaleinkommens für öffentliche Entwicklungsleistungen auszugeben.",
+      "Ein Beispiel für eine konkrete Initiative ist die Beschäftigungsoffensive Nahost, die das BMZ 2016 als Reaktion auf den Krieg in Syrien begann. Nach dem Prinzip „Cash for Work“ erhalten Geflüchtete und Menschen in aufnehmenden Gemeinden in den Nachbarländern bezahlte Arbeit, etwa beim Bau von Schulen, bei der Müllentsorgung oder in der Landwirtschaft. Die Familien gewinnen Einkommen, die Gemeinden bessere Infrastruktur, und Spannungen zwischen Geflüchteten und Einheimischen sollen sinken.",
+      "Chancen und Hemmnisse liegen nah beieinander. Solche Programme können Not lindern und Perspektiven schaffen. Doch kurzfristige Jobs ersetzen keine dauerhafte wirtschaftliche Entwicklung, Korruption und unsichere Lage erschweren die Arbeit, und Geberländer verfolgen auch eigene Interessen, etwa Migration zu begrenzen. Wer das internationale Engagement Deutschlands bewertet, prüft daher Ziele, Wirkungen, Nachhaltigkeit und die Beteiligung der Menschen vor Ort."
+    ],
+    "takeaway": "Entwicklungszusammenarbeit soll Konfliktursachen wie Armut und Perspektivlosigkeit bearbeiten. Das BMZ wirkt über finanzielle und technische Zusammenarbeit, multilaterale Beiträge und zivilgesellschaftliche Träger; ihr Erfolg hängt von Nachhaltigkeit und Ownership ab.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "bmz",
+      "bmz-flucht",
+      "giz",
+      "kfw",
+      "wiki-ez",
+      "zfd",
+      "bpb-globalisierung"
+    ],
+    "figures": [
+      "bmzInstrumente"
+    ],
+    "quiz": {
+      "question": "Was bedeutet das Prinzip Ownership in der Entwicklungszusammenarbeit?",
+      "answer": "Die Partnerländer setzen eigene Ziele und übernehmen Verantwortung für die Projekte.",
+      "wrong": [
+        "Deutsche Unternehmen werden Eigentümer der Infrastruktur, die mit Fördergeld gebaut wird.",
+        "Das Geberland bestimmt allein, welche Projekte im Partnerland umgesetzt werden."
+      ],
+      "explanation": "Projekte, die vor Ort gewollt und getragen werden, wirken nachhaltiger als von außen auferlegte Programme."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Elemente der Entwicklungszusammenarbeit unterscheiden",
+      "instruction": "Ordne die Maßnahmen dem passenden Element der deutschen Entwicklungszusammenarbeit zu.",
+      "categories": [
+        "Finanzielle Zusammenarbeit",
+        "Technische Zusammenarbeit",
+        "Zivilgesellschaft & Friedensarbeit"
+      ],
+      "entries": [
+        {
+          "text": "Die KfW Entwicklungsbank finanziert mit einem Zuschuss ein neues Wasserwerk.",
+          "target": 0,
+          "feedback": "Kapital für Infrastruktur ist finanzielle Zusammenarbeit."
+        },
+        {
+          "text": "Die GIZ berät ein Ministerium beim Aufbau einer digitalen Steuerverwaltung.",
+          "target": 1,
+          "feedback": "Beratung und Wissensvermittlung sind technische Zusammenarbeit."
+        },
+        {
+          "text": "Eine Fachkraft des Zivilen Friedensdienstes unterstützt ein lokales Versöhnungsprojekt.",
+          "target": 2,
+          "feedback": "Der ZFD gehört zur zivilgesellschaftlichen Friedensarbeit."
+        },
+        {
+          "text": "Eine politische Stiftung organisiert Fortbildungen für junge Journalistinnen und Journalisten.",
+          "target": 2,
+          "feedback": "Nichtstaatliche Träger stärken die Zivilgesellschaft."
+        }
+      ],
+      "conclusion": "Die Elemente ergänzen sich: Geld schafft Infrastruktur, Beratung stärkt Institutionen, Zivilgesellschaft baut Vertrauen auf – zusammen fördern sie positiven Frieden."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere am Beispiel der Beschäftigungsoffensive Nahost, wie Entwicklungszusammenarbeit zu positivem Frieden beitragen soll.",
+        "hints": [
+          "Wer profitiert, und wie?",
+          "Verknüpfe die Wirkung mit dem positiven Friedensbegriff."
+        ],
+        "model": "Die Beschäftigungsoffensive Nahost gibt Geflüchteten und Menschen in aufnehmenden Gemeinden nach dem Prinzip Cash for Work bezahlte Arbeit, etwa beim Bau von Schulen. Die Familien erhalten Einkommen und Perspektiven, die Gemeinden bessere Infrastruktur. Weil beide Gruppen gemeinsam profitieren, sollen Konkurrenz und Spannungen sinken. Damit setzt das Programm an struktureller Gewalt wie Armut und Perspektivlosigkeit an und trägt so zu positivem Frieden bei.",
+        "criteria": [
+          "Initiative zutreffend beschrieben",
+          "Wirkungen für Zielgruppen erläutert",
+          "Bezug zum positiven Frieden hergestellt"
+        ]
+      },
+      "2": {
+        "prompt": "Bewerte das internationale Engagement Deutschlands in der Entwicklungszusammenarbeit anhand von Chancen und Hemmnissen.",
+        "hints": [
+          "Nutze Kriterien wie Wirksamkeit, Nachhaltigkeit und Ownership.",
+          "Berücksichtige auch Eigeninteressen des Geberlandes."
+        ],
+        "model": "Deutschland nutzt mit finanzieller und technischer Zusammenarbeit, multilateralen Beiträgen und zivilgesellschaftlichen Trägern ein breites Instrumentarium und kann so Not lindern und Institutionen stärken. Hemmnisse sind kurzfristige Projekte ohne nachhaltige Wirkung, Korruption, unsichere Lagen und Geberinteressen wie die Begrenzung von Migration, die Ziele verzerren können. Insgesamt bewerte ich das Engagement als sinnvoll und notwendig, aber nur dann als wirksam, wenn Projekte langfristig angelegt, unabhängig überprüft und von den Menschen vor Ort mitbestimmt werden.",
+        "criteria": [
+          "Chancen mit Instrumenten belegt",
+          "Hemmnisse einschließlich Geberinteressen erörtert",
+          "Kriteriengeleitete Bewertung formuliert"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pg12-konfliktzyklus-vernetzt",
+    "lb": 1,
+    "tracks": [
+      "eA"
+    ],
+    "lehrplan": "PuG12 LB 1 (eA): Frieden und Sicherheit als zentrale Motive deutscher Außenpolitik verstehen",
+    "title": "Der Konfliktzyklus: Polizei, Justiz und Diplomatie im Auslandseinsatz",
+    "period": "LB 1 · Frieden & Sicherheit (eA)",
+    "intro": "Vernetzte Sicherheit heißt auch: zur richtigen Zeit das richtige Instrument. Der Konfliktzyklus ordnet polizeiliche, justizielle und diplomatische Hilfe nach Prävention, Konfliktmanagement und Nachbereitung.",
+    "grundwissen": [
+      "Konfliktzyklus",
+      "Krisenprävention",
+      "Konfliktmanagement",
+      "Friedenskonsolidierung"
+    ],
+    "paragraphs": [
+      "Konflikte verlaufen nicht immer gleich, lassen sich aber in einem Zyklus beschreiben: Aus einer latenten Spannung kann eine Krise werden, die eskaliert und in Gewalt umschlägt. Nach einer Phase der Deeskalation, etwa einem Waffenstillstand, folgt die schwierige Zeit des Wiederaufbaus. Bleibt sie erfolglos, droht ein Rückfall in die Gewalt. Die Leitlinien der Bundesregierung „Krisen verhindern, Konflikte bewältigen, Frieden fördern“ von 2017 orientieren sich an diesen Phasen.",
+      "In der Prävention sollen Krisen erkannt werden, bevor sie eskalieren. Das Diplomatische Corps, also die Botschaften, beobachtet die Lage und meldet Warnzeichen; Krisenfrüherkennung wertet Daten zu Spannungen aus. OSZE-Wahlbeobachtung macht Wahlen überprüfbar und senkt das Risiko gewaltsamer Proteste; Entwicklungspolitik und die Förderung von Rechtsstaatsprozessen bearbeiten Ursachen.",
+      "Im Konfliktmanagement geht es darum, Gewalt einzudämmen und zu beenden: durch Vermittlung und Mediation zwischen den Konfliktparteien, Sanktionen, Waffenstillstandsüberwachung und Friedensmissionen. In der Nachbereitung, auch Friedenskonsolidierung genannt, müssen staatliche Strukturen aufgebaut werden. Polizei-Ausbildungsmissionen schulen Sicherheitskräfte, die die Menschenrechte achten; Justizaufbau und Rechtsstaatsmissionen wie EULEX im Kosovo unterstützen Gerichte und Staatsanwaltschaften; Projekte ziviler Konfliktbearbeitung fördern Versöhnung.",
+      "Deutsche Polizistinnen und Polizisten von Bund und Ländern beteiligen sich an internationalen Missionen von UN und EU, Richterinnen und Staatsanwälte beraten beim Justizaufbau. Dieser Beitrag ist weniger sichtbar als militärische Einsätze, aber oft entscheidend: Ohne funktionierende Polizei und Gerichte bleibt ein Frieden brüchig. Im Labor ordnest du Instrumente den Phasen des Konfliktzyklus zu."
+    ],
+    "takeaway": "Der Konfliktzyklus unterscheidet Prävention, Konfliktmanagement und Nachbereitung. Polizeiliche und justizielle Unterstützung wirkt vor allem in der Nachbereitung und Prävention und macht vernetzte Sicherheit vollständig.",
+    "sourceIds": [
+      "lehrplan-ea",
+      "wiki-krisenpraevention",
+      "odihr",
+      "wiki-osze",
+      "wiki-eulex",
+      "zif",
+      "auswaertiges-amt"
+    ],
+    "figures": [
+      "konfliktzyklusKurve"
+    ],
+    "lab": "konfliktzyklusLab",
+    "quiz": {
+      "question": "In welche Phase des Konfliktzyklus gehört eine Polizei-Ausbildungsmission nach einem Bürgerkrieg?",
+      "answer": "In die Nachbereitung, weil sie nach dem Ende der Kämpfe staatliche Sicherheitsstrukturen aufbaut.",
+      "wrong": [
+        "In die Prävention, weil Polizeiausbildung ausschließlich vor dem Ausbruch von Gewalt sinnvoll ist.",
+        "In das Konfliktmanagement, weil Ausbilderinnen und Ausbilder laufende Kämpfe beenden sollen."
+      ],
+      "explanation": "Nach einem Bürgerkrieg fehlen oft vertrauenswürdige Sicherheitskräfte. Ihr Aufbau festigt den Frieden und beugt einem Rückfall in die Gewalt vor."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Instrumente im Konfliktzyklus einordnen",
+      "instruction": "Ordne die Maßnahmen der Phase des Konfliktzyklus zu, in der sie vor allem eingesetzt werden.",
+      "categories": [
+        "Prävention",
+        "Konfliktmanagement",
+        "Nachbereitung"
+      ],
+      "entries": [
+        {
+          "text": "Eine Botschaft meldet zunehmende Hetze gegen eine Minderheit vor einer Wahl.",
+          "target": 0,
+          "feedback": "Krisenfrüherkennung durch das Diplomatische Corps gehört zur Prävention."
+        },
+        {
+          "text": "Die OSZE schickt Beobachterinnen und Beobachter zu einer umstrittenen Präsidentschaftswahl.",
+          "target": 0,
+          "feedback": "Wahlbeobachtung macht Wahlen überprüfbar und soll Eskalation vorbeugen."
+        },
+        {
+          "text": "Eine Vermittlerin verhandelt zwischen Regierung und Rebellen über einen Waffenstillstand.",
+          "target": 1,
+          "feedback": "Mediation während laufender Gewalt ist Konfliktmanagement."
+        },
+        {
+          "text": "Deutsche Richter beraten nach Kriegsende beim Aufbau unabhängiger Gerichte.",
+          "target": 2,
+          "feedback": "Justizaufbau festigt den Frieden in der Nachbereitung."
+        },
+        {
+          "text": "Eine EU-Mission bildet neue Polizeikräfte im Umgang mit Menschenrechten aus.",
+          "target": 2,
+          "feedback": "Polizei-Ausbildungsmissionen gehören zur Friedenskonsolidierung."
+        }
+      ],
+      "conclusion": "Die Phasen gehen ineinander über: Gute Nachbereitung ist zugleich Prävention für den nächsten Konflikt. Vernetzte Sicherheit bedeutet, die Instrumente über den ganzen Zyklus abzustimmen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Beschreibe die drei Phasen des Konfliktzyklus und ordne jeder Phase ein Instrument polizeilicher, justizieller oder diplomatischer Unterstützung zu.",
+        "hints": [
+          "Prävention, Konfliktmanagement, Nachbereitung.",
+          "Nutze Beispiele wie Wahlbeobachtung, Mediation oder Justizaufbau."
+        ],
+        "model": "In der Prävention sollen Spannungen erkannt und entschärft werden, bevor Gewalt ausbricht; ein Instrument ist die OSZE-Wahlbeobachtung, die faire Wahlen fördert. Im Konfliktmanagement wird laufende Gewalt eingedämmt, etwa durch Mediation zwischen den Konfliktparteien. In der Nachbereitung wird der Frieden gefestigt, beispielsweise durch Justizaufbau oder eine Polizei-Ausbildungsmission wie im Rahmen der EU-Rechtsstaatsmission im Kosovo.",
+        "criteria": [
+          "Drei Phasen zutreffend beschrieben",
+          "Je ein passendes Instrument zugeordnet",
+          "Polizeiliche oder justizielle Unterstützung berücksichtigt"
+        ]
+      },
+      "2": {
+        "prompt": "Erörtere, warum polizeiliche und justizielle Unterstützung im Ausland für ein umfassendes Bild vernetzter Sicherheit unverzichtbar ist.",
+        "hints": [
+          "Was passiert nach einem Waffenstillstand ohne Polizei und Gerichte?",
+          "Vergleiche mit rein militärischen Einsätzen."
+        ],
+        "model": "Militärische Einsätze können Kämpfe beenden, aber keinen Alltag sichern. Ohne Polizei, die Straftaten verfolgt, und Gerichte, die Streit unabhängig entscheiden, greifen Menschen zur Selbstjustiz, und bewaffnete Gruppen füllen das Vakuum. Polizeiliche und justizielle Unterstützung baut deshalb genau die Strukturen auf, die einen Rückfall in die Gewalt verhindern. Zugleich ist sie langwierig und braucht die Bereitschaft der Regierung vor Ort zu Reformen. Vernetzte Sicherheit ist ohne sie unvollständig, weil sie das Bindeglied zwischen Waffenstillstand und dauerhaftem Frieden bildet.",
+        "criteria": [
+          "Grenzen rein militärischer Mittel erläutert",
+          "Funktion von Polizei und Justiz für Frieden begründet",
+          "Voraussetzungen und Grenzen der Unterstützung einbezogen"
+        ]
+      }
+    }
+  }
+]
