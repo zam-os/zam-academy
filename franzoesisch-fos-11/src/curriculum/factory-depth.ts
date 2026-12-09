@@ -54,9 +54,19 @@ export const FACTORY_DEPTH: Record<string, FactoryDepth> = {
       story:
         "In einer Praktikumsanleitung steht « En vérifiant les adresses, le responsable corrige les documents ». Gemeint ist, dass du die Adressen prüfst, während der Verantwortliche die Dokumente korrigiert. Du sollst die Mehrdeutigkeit beseitigen.",
       steps: [
-        { question: "Warum ist das gérondif im Satz mehrdeutig oder falsch?", options: ["Das formale Subjekt des Hauptverbs ist le responsable, nicht du.", "Vérifier kann niemals mit einer nous-Form gebildet werden.", "Ein gérondif darf nie vor einem Pronomen stehen."], answer: 0, explanation: "Das gérondif erbt le responsable als Subjekt; die beabsichtigte Person fehlt." },
-        { question: "Welche Fassung hält das gleiche Subjekt?", options: ["En vérifiant les adresses, tu corriges les documents.", "En vérifiant, les documents se corrigent.", "Pendant que tu vérifies, on corrige les documents."], answer: 0, explanation: "Tu ist Subjekt von en vérifiant und corriges." },
-        { question: "Welche Ersatzform trennt zwei Subjekte eindeutig?", options: ["Pendant que tu vérifies, le responsable corrige les documents.", "Pendant que le responsable corrige, tu vérifies toutes les adresses.", "Le responsable corrige pendant que tu vérifies les documents."], answer: 0, explanation: "Der pendant-que-Satz nennt beide Handlungen mit eigenen Subjekten." },
+        { question: "Warum ist das gérondif im Satz mehrdeutig oder falsch?", options: ["Das formale Subjekt des Hauptverbs ist le responsable, nicht du.", "Vérifier kann niemals aus der nous-Form abgeleitet werden, weil das gérondif keine Personalendung trägt.", "Ein gérondif darf nie vor einem Pronomen stehen."], answer: 0, explanation: "Das gérondif erbt le responsable als Subjekt; die beabsichtigte Person fehlt." },
+        { question: "Welche Fassung hält das gleiche Subjekt?", options: ["En vérifiant les adresses, tu corriges les documents.", "En vérifiant les adresses, la réunion du responsable commence plus tard.", "Pendant que tu vérifies, on corrige les documents."], answer: 0, explanation: "Tu ist Subjekt von en vérifiant und corriges." },
+        {
+          question: "Welche Ersatzform trennt zwei Subjekte eindeutig?",
+          options: [
+            "Pendant que tu vérifies les adresses, le responsable corrige les documents.",
+            "Le responsable corrige aujourd’hui les documents pendant tu vérifies encore toutes les adresses.",
+            "Pendant que vérifie les adresses, le responsable corrige les documents.",
+          ],
+          answer: 0,
+          explanation:
+            "Nur der erste pendant-que-Satz hat jeweils ein klares Subjekt und verbindet beide Handlungen mit der vollständigen Konjunktion.",
+        },
       ],
       verdict: "Gleiches Subjekt: en + Partizip Präsens. Zwei Subjekte: vollständiger Nebensatz statt gérondif.",
     },
@@ -80,7 +90,12 @@ export const FACTORY_DEPTH: Record<string, FactoryDepth> = {
         item("En ", ["sachant", "savais", "su"], " cela, elle anticipe.", "Sonderform savoir: en sachant."),
         item("En ", ["étant", "ayant", "allant"], " disponible, je peux aider.", "Être beschreibt den Zustand: en étant."),
         item("En ", ["voyant", "voiant", "vu"], " le problème, nous changeons de plan.", "Voir: nous voyons → en voyant."),
-        item("Les documents se corrigent ", ["en comparant", "quand nous comparons chaque fois", "en ayant tous les comparer"], " les versions avec l’original.", "Konstruktion mit en + -ant und gleichem Subjekt."),
+        item(
+          "Nous corrigeons les documents ",
+          ["en comparant", "pendant nous comparons chaque fois", "en ayant tous les comparer"],
+          " les versions avec l’original.",
+          "Nous ist Subjekt von corrigeons und comparant; deshalb trägt das gérondif denselben Bezug.",
+        ),
         item("On évite l’erreur ", ["en demandant", "en demande", "à demander"], " une précision.", "Bedingung/Art und Weise: en demandant."),
       ],
     ),
@@ -118,13 +133,23 @@ export const FACTORY_DEPTH: Record<string, FactoryDepth> = {
         item("Elle met les cartons dans le camion. → Elle ", ["les y", "y les", "les leur"], " met.", "les vor y."),
         item("J’explique la règle aux élèves. → Je ", ["la leur", "leur la", "la y"], " explique.", "la vor leur."),
         item("Ils offrent du café aux invités. → Ils ", ["leur en", "en leur", "les y"], " offrent.", "leur vor en."),
-        item("Tu apportes deux dossiers à l’école. → Tu ", ["en apportes deux", "y en apportes deux", "les y apportes deux"], ".", "En ersetzt deux dossiers; Zahl und Ziel der Schule bleiben erhalten."),
+        item(
+          "Tu apportes deux dossiers à l’école. → Tu ",
+          ["y en apportes deux", "en apportes deux", "les y apportes deux"],
+          ".",
+          "Y ersetzt à l’école, en ersetzt deux dossiers und die Zahl deux bleibt erhalten.",
+        ),
         item("Nous pensons à ce risque. → Nous ", ["y", "en", "le"], " pensons.", "Pensen à → y."),
       ],
       [
         item("Dans le message de jeudi, ne donnez pas le plan au concurrent. → Ne ", ["le lui donnez pas", "lui le donnez pas", "le y donnez pas"], " avant l’accord.", "In der Verneinung bleibt le vor lui."),
         item("Avant la réunion de demain, parlez-en à notre responsable. → Parlez-", ["lui-en", "en-lui", "lui-y"], " après la lecture.", "Bejahtes Imperativ: indirekt lui vor en."),
-        item("Je t’envoie trois messages à ce sujet. → Je ", ["te les envoie", "les te envoie", "t’en envoie trois"], ".", "Korrekt: je t’en envoie trois, denn die Menge bleibt."),
+        item(
+          "Je t’envoie trois messages à ce sujet. → Je ",
+          ["t’en envoie trois", "te les envoie", "les t’envoie"],
+          ".",
+          "t’ bleibt das indirekte Objekt, en ersetzt trois messages und die Zahl trois bleibt sichtbar.",
+        ),
         item("Nous lui expliquons deux possibilités. → Nous ", ["lui en expliquons deux", "les lui expliquons deux", "en lui expliquons deux"], ".", "lui + en + zwei bleibt als Menge."),
         item("Il me parle de cette ville. → Il ", ["m’en parle", "me le parle", "en me parle"], ".", "m’ vor en."),
         item("Vous les avez mis sur le serveur. → Vous ", ["les y avez mis", "y les avez mis", "leur les avez mis"], ".", "les vor y."),
@@ -215,7 +240,7 @@ export const FACTORY_DEPTH: Record<string, FactoryDepth> = {
         item("Les personnes pour ", ["qui", "quoi", "lesquelles"], " nous organisons la fête arrivent.", "Personen + pour qui."),
         item("Le thème sur ", ["lequel", "dont", "qui"], " il travaille est social.", "Sache maskulin + sur lequel."),
         item("Les documents ", ["auxquels", "dont lesquels", "à qui"], " il se réfère sont publics.", "À + lesquels = auxquels."),
-        item("Le problème de ", ["dont", "que", "lequel"], " j’ai peur est réglé.", "Avoir peur de → dont."),
+        item("Le problème ", ["dont", "de qui", "lequel"], " j’ai peur est réglé.", "Avoir peur de → dont; die Präposition de steht nicht noch einmal davor."),
       ],
       [
         item("Les partenaires ", ["avec lesquels", "dont", "à qui"], " nous collaborons représentent des entreprises.", "Avec + maskulin Plural."),

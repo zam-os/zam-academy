@@ -168,6 +168,48 @@ describe("lesson contract", () => {
       expect(lesson?.practice?.pool[2].length, id).toBeGreaterThanOrEqual(8);
     }
   });
+  it("pins the corrected pronoun, gérondif and terminology examples from review", () => {
+    const pronouns = findLesson("frfos11-deux-pronoms-y-en");
+    const pronounPools =
+      pronouns?.practice?.kind === "choose"
+        ? [...pronouns.practice.pool[1], ...pronouns.practice.pool[2]]
+        : [];
+    const dossier = pronounPools.find((item) => item.before.startsWith("Tu apportes deux dossiers"));
+    expect(dossier?.options[dossier.answer]).toBe("y en apportes deux");
+    const messages = pronounPools.find((item) => item.before.startsWith("Je t’envoie trois messages"));
+    expect(messages?.options[messages.answer]).toBe("t’en envoie trois");
+
+    const relatives = findLesson("frfos11-relatifs-dont-prepositions");
+    const relativeLevel1 = relatives?.practice?.kind === "choose" ? relatives.practice.pool[1] : [];
+    const fear = relativeLevel1.find((item) => item.before.startsWith("Le problème "));
+    expect(`${fear?.before}${fear?.options[fear.answer]}${fear?.after}`).toBe(
+      "Le problème dont j’ai peur est réglé.",
+    );
+
+    const gerondif = findLesson("frfos11-gerondif");
+    const correction =
+      gerondif?.practice?.kind === "choose"
+        ? gerondif.practice.pool[2].find((item) =>
+            item.before.startsWith("Nous corrigeons les documents"),
+          )
+        : undefined;
+    expect(correction?.options[correction.answer]).toBe("en comparant");
+    expect(gerondif?.casework.steps[2].options.filter((option) => option.startsWith("Pendant que tu "))).toEqual([
+      "Pendant que tu vérifies les adresses, le responsable corrige les documents.",
+    ]);
+
+    const reviewed = findLesson("frfos11-relations-presentatifs");
+    const possessives = findLesson("frfos11-pronoms-possessifs");
+    const questions = findLesson("frfos11-questions-quel");
+    for (const lesson of [reviewed, possessives, questions]) {
+      expect(lesson).toBeDefined();
+      for (const text of lesson ? texts(lesson) : []) {
+        expect(text).not.toMatch(
+          /obligación|own Subjekt|Vertragsform|Chaque pronoun|Veuillez-vous|ta idée/,
+        );
+      }
+    }
+  });
 
   for (const lesson of LESSONS)
     describe(lesson.id, () => {

@@ -50,7 +50,7 @@ ZAM_CORE=file:///pfad/zu/zam-core/dist/index.js node scripts/validate-cell.mjs
 ```
 
 `npm test` prüft 112 wörtliche Curriculum-Zeilen (104 Kompetenzerwartungen und
-acht Inhaltszeilen) gegen die beiden snapshots sowie 780 Vitest-Tests. Die
+acht Inhaltszeilen) gegen die beiden snapshots sowie 781 Vitest-Tests. Die
 beiden Snapshots in `tests/fixtures/` tragen die in `coverage.json`
 dokumentierten SHA-256-Werte. `npm run package:zip` prüft den selbstenthaltenen
 Offline-Export mit seinen drei Startdateien; `npm run test:browser` prüft 365

@@ -174,7 +174,7 @@ const specs: Spec[] = [
     paragraphs: [
       "Qui ist Subjekt des Relativsatzes und steht direkt vor dem Verb: la personne qui travaille. Que ist direktes Objekt und verlangt ein eigenes Subjekt: le métier que je préfère. Où bezieht sich auf einen Ort oder eine Zeit: la ville où j’habite, le jour où je commence. Das Bezugsnomen legt nicht nur die Bedeutung, sondern auch die Rolle im Nebensatz fest.",
       "Präpositionen bestimmen die Beziehung im Satz. À nennt Empfänger, Ort oder Ziel; de Herkunft, Stoff oder Zugehörigkeit; dans und sur räumliche Position; avec Begleitung oder Mittel; pour Zweck. Bei à/de + le und les entstehen au, du, aux und des. Vor Vokal entfällt nur der artikelbezogene Vokal: à l’entrée, d’ici.",
-      "« Il faut » drückt Notwendigkeit aus und steht ohne persönliches Subjekt: Il faut réserver. « C’est » stellt etwas vor oder hebt es hervor; im Plural steht ce sont vor einem Nomen. « Il y a » führt Existenz oder Vorhandensein ein. Diese Formen beantworten verschiedene Fragen: obligación, Identifikation und Existenz.",
+      "« Il faut » drückt Notwendigkeit aus und steht ohne persönliches Subjekt: Il faut réserver. « C’est » stellt etwas vor oder hebt es hervor; im Plural steht ce sont vor einem Nomen. « Il y a » führt Existenz oder Vorhandensein ein. Diese Formen beantworten verschiedene Fragen: Notwendigkeit, Identifikation und Existenz.",
     ],
     terms: [
       { term: "pronom relatif", text: "qui, que oder où; verbindet Hauptsatz und Nebensatz und übernimmt dort Subjekt, Objekt oder Orts-/Zeitbezug." },
@@ -199,7 +199,7 @@ const specs: Spec[] = [
       instruction: "Prüfe, ob im Nebensatz ein Subjekt, Objekt oder Ort/Zeit fehlt.",
       items: [
         choose("La personne ", ["qui", "que", "où"], " répond est la responsable.", "Die Person ist Subjekt von répond: qui."),
-        choose("Le message ", ["que", "qui", "où"], " tu écris doit être court.", "Das own Subjekt tu fehlt, que ist Objekt."),
+        choose("Le message ", ["que", "qui", "où"], " tu écris doit être court.", "Das eigene Subjekt tu folgt; deshalb ist que Objekt des Relativsatzes."),
         choose("C’est le jour ", ["où", "que", "qui"], " nous commençons.", "Zeitbezug: où."),
         choose("Il faut ", ["aller", "va", "allant"], " à l’entrée.", "Nach il faut steht Infinitiv."),
       ],
@@ -221,7 +221,7 @@ const specs: Spec[] = [
         prompt: "Verbinde acht Kurzaussagen zu vier Sätzen mit qui, que und où. Ergänze danach zwei Sätze mit il faut und einen mit c’est/ce sont.",
         hints: ["Markiere im zweiten Satz Subjekt und Objekt.", "Prüfe bei Orten und Zeitangaben où."],
         model: "La collègue qui reçoit le groupe travaille au bureau 3. Le message que tu envoies contient les horaires. C’est le bâtiment où nous commençons. Il faut arriver à huit heures, et il faut montrer le badge. Ce sont les documents utiles.",
-        criteria: ["Qui, que und où sind syntaktisch richtig.", "Präposition und Vertragsform passen.", "Il faut und c’est/ce sont erfüllen unterschiedliche Funktionen."],
+        criteria: ["Qui, que und où sind syntaktisch richtig.", "Präposition und kontrahierte Form passen.", "Il faut und c’est/ce sont erfüllen unterschiedliche Funktionen."],
       },
       2: {
         prompt: "Beschreibe einen unbekannten Arbeitsplatz in sechs französischen Sätzen. Verwende qui, que, où, à/au/aux, de/du/des sowie il faut, c’est und il y a passend.",
@@ -429,13 +429,13 @@ const specs: Spec[] = [
         ],
         2: [
           choose("", ["Quelles", "Quel", "Quelle"], " compétences demande-t-on?", "Compétences feminin Plural."),
-          choose("", ["Quels", "Quelle", "Quelles"], " collègue et stagiaire travaillent ici?", "Gemischtes Maskulin plus maskulin/neutral."),
+          choose("", ["Quels", "Quelle", "Quelles"], " collègues et stagiaires travaillent ici?", "Bei mehreren Personen steht quels im maskulinen Plural."),
           choose("Avec quelle forme fragst du nach Uhrzeit? ", ["À quelle heure", "Quel heure", "À quel heure"], "", "Heure feminin Singular."),
           choose("Tu pars quand? Mit Inversion: ", ["Quand pars-tu?", "Quand tu pars-tu?", "Quand est-ce pars-tu?"], "", "Fragewort + Verb-Pronomen."),
           choose("Est-ce que vous ", ["pouvez", "pourrez", "puissiez"], " attendre?", "Ja/nein-Frage + Indikativ."),
           choose("Apporte le dossier à Léa. → Apporte-", ["le-lui", "lui-le", "lui-moi"], ".", "Direkt vor indirekt im bejahten Imperativ."),
           choose("Ne le montre pas à Paul. → Ne ", ["le lui montre pas", "montre-le-lui pas", "lui le pas montre"], ".", "Verneinte Kette vor dem Verb."),
-          choose("Veuillez-vous asseoir? → formell höflich ", ["avec inversion", "avec ce qui", "mit Partizip"], ".", "Prüfe die Frageform, nicht die Höflichkeit des Verbs."),
+          choose("Veuillez vous asseoir. → Diese Aufforderung steht ", ["ohne Inversion", "als Frage mit Inversion", "mit einem Partizip"], ".", "Veuillez vous asseoir ist ein höflicher Imperativ und keine Frage mit Inversion."),
         ],
       },
     },
@@ -627,7 +627,7 @@ const specs: Spec[] = [
     title: "Possessivpronomen bilden und von Begleitern unterscheiden",
     intro: "Du ersetzt ein bereits genanntes Nomen durch le mien, la tienne, les nôtres oder les leurs.",
     paragraphs: [
-      "Possessivbegleiter stehen vor dem Nomen: mon projet, ta idée, leur dossier. Possessivpronomen ersetzen Nomen plus Begleiter und tragen den bestimmten Artikel: le mien, la mienne, les miens, les miennes. Ihre Form richtet sich nach Genus und Numerus des besessenen Gegenstands.",
+      "Possessivbegleiter stehen vor dem Nomen: mon projet, ton idée, leur dossier. Possessivpronomen ersetzen Nomen plus Begleiter und tragen den bestimmten Artikel: le mien, la mienne, les miens, les miennes. Ihre Form richtet sich nach Genus und Numerus des besessenen Gegenstands.",
       "Für die zweite Person lauten die Formen le tien/la tienne, les tiens/les tiennes; dritte Person le sien/la sienne, les siens/les siennes. Pluralbesitzer haben le nôtre/la nôtre, les nôtres; le vôtre/la vôtre, les vôtres; le leur/la leur, les leurs. Der Akzent in nôtre/vôtre trennt das Pronomen vom Possessivbegleiter notre/votre.",
       "Im Satz prüfst du zuerst den Gegenstand, dann den Besitzer. « Mon horaire est complet; le tien change encore. » Horaire ist maskulin, daher le tien. Mehrere weibliche Angebote wären « les tiennes ». Die Beziehung wird aus dem Kontext geklärt, nicht aus der zufälligen Position im Satz.",
     ],
@@ -656,7 +656,7 @@ const specs: Spec[] = [
         choose("C’est mon dossier, mais ", ["le tien", "ton", "le ta"], " manque encore.", "Dossier maskulin Singular, Besitzer du."),
         choose("Votre offre est courte; ", ["la nôtre", "notre", "le nôtre"], " est plus détaillée.", "Offre feminin Singular; Pronomen von wir: la nôtre."),
         choose("Mes documents sont ici; où sont ", ["les leurs", "leurs", "le leur"], "?", "Documents maskulin Plural, Besitzer Plural."),
-        choose("Ta idée est bonne; ", ["la mienne", "ma", "le mien"], " est différente.", "Idée feminin Singular, Besitzer ich."),
+        choose("Ton idée est bonne; ", ["la mienne", "ma", "le mien"], " est différente.", "Idée ist feminin und beginnt mit Vokal; der Begleiter lautet ton idée."),
       ],
       conclusion: "Erst Gegenstand und Genus/Num bestimmen, dann Besitzer; der Artikel gehört zum Possessivpronomen.",
     },
@@ -681,7 +681,7 @@ const specs: Spec[] = [
       2: {
         prompt: "Schreibe einen französischen Dialog mit 10 Vergleichen von Material, Termin, Idee und Gruppe. Verwende alle Personenformen wenigstens einmal und zweimal den Unterschied Begleiter/Pronomen.",
         hints: ["Arbeite mit Frage + Antwort: Le tien? Oui, le mien ...", "Der Gegenstand entscheidet die Form."],
-        model: "Mon dossier est ici, le tien est là-bas. Ma date reste la même; la sienne change. Nos documents sont complets; les vôtres aussi? Nos idées sont longues; les leurs sont courtes. Ta clé est blanche, la mienne est bleue. Votre groupe est le premier, le nôtre arrive demain. Ses listes et les vôtres portent le même code. Leurs horaires diffèrent des nôtres. Chaque pronoun renvoie sans répéter le nom.",
+        model: "Mon dossier est ici, le tien est là-bas. Ma date reste la même; la sienne change. Nos documents sont complets; les vôtres aussi? Nos idées sont longues; les leurs sont courtes. Ta clé est blanche, la mienne est bleue. Votre groupe est le premier, le nôtre arrive demain. Ses listes et les vôtres portent le même code. Leurs horaires diffèrent des nôtres. Chaque pronom renvoie sans répéter le nom.",
         criteria: ["Alle Personenformen sind vertreten.", "Formen stimmen in Genus und Numerus.", "Mindestens zwei Kontraste nennen Begleiter und Pronomen."],
       },
     },
@@ -692,7 +692,7 @@ const specs: Spec[] = [
       pool: {
         1: [
           choose("mon dossier → ", ["le mien", "la mienne", "mon"], "", "Dossier maskulin."),
-          choose("Remplace « ta idée est utile » dans une comparaison: ", ["la tienne", "le tien", "ta"], " reste utile.", "Idée feminin."),
+          choose("Remplace « ton idée est utile » dans une comparaison: ", ["la tienne", "le tien", "ton"], " reste utile.", "Idée ist feminin und erhält vor Vokal ton; la tienne ersetzt die Nominalgruppe."),
           choose("notre projet → ", ["le nôtre", "notre", "la nôtre"], "", "Projet maskulin, wir."),
           choose("vos dates → ", ["les vôtres", "vos", "les vôtre"], "", "Dates feminin Plural, ihr."),
           choose("leur contrat → ", ["le leur", "leur", "la leur"], "", "Contrat maskulin."),
