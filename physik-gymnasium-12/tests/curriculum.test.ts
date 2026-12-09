@@ -75,6 +75,7 @@ interface Mapping {
   schema: number;
   status: string;
   approved: string | null;
+  source: string | null;
   sources: Array<{ file: string; sha256: string; tile_id: string }>;
   rows: Array<{
     de_by_cell: string;
@@ -179,7 +180,7 @@ describe("LehrplanPLUS Physik 12 Gymnasium lessons", () => {
 });
 
 describe("ZAM cell structure and prerequisite DAG", () => {
-  it("holds 42 atoms (21 shared, 21 eA-only) and 126 valid ULID cards without replaces/retired_items", () => {
+  it("holds 42 atoms (21 shared, 21 eA-only), 126 valid ULID cards, 3 approved replaces and no retired_items", () => {
     const ulid = /^[0-9A-HJKMNP-TV-Z]{26}$/;
     expect(cell.atoms).toHaveLength(42);
     expect(cell.retired_items).toBeUndefined();
@@ -187,6 +188,7 @@ describe("ZAM cell structure and prerequisite DAG", () => {
     const atomIds = new Set(cell.atoms.map((a) => a.id));
     const itemIds = new Set<string>();
     const slugs = new Set<string>();
+    const replaced: Array<[string, string[]]> = [];
     let eaAtoms = 0;
 
     for (const atom of cell.atoms) {
@@ -220,7 +222,7 @@ describe("ZAM cell structure and prerequisite DAG", () => {
         expect(slugs.has(item.slug)).toBe(false);
         itemIds.add(item.id);
         slugs.add(item.slug);
-        expect(item.replaces).toBeUndefined();
+        if (item.replaces) replaced.push([item.slug, item.replaces]);
         expect(item.source_link).toBe(lessonLink(lessonId));
         expect(Boolean(item.question) !== Boolean(item.question_segments)).toBe(
           true,
@@ -250,6 +252,11 @@ describe("ZAM cell structure and prerequisite DAG", () => {
     }
     expect(eaAtoms).toBe(21);
     expect(itemIds.size).toBe(126);
+    expect(replaced.sort(([a], [b]) => a.localeCompare(b))).toEqual([
+      ["ph12-lenzsche-regel", ["01K8GB60000000000000000J01"]],
+      ["ph12-lorentzkraft-keine-arbeit", ["01K8GB50000000000000000J01"]],
+      ["ph12-wien-filter-bedingung", ["01K8GB50000000000000000J03"]],
+    ]);
 
     // Acyclic prerequisites
     const adj = new Map(
@@ -271,10 +278,11 @@ describe("ZAM cell structure and prerequisite DAG", () => {
   });
 });
 
-describe("proposal-only legacy card mapping and curriculum coverage", () => {
-  it("maps every legacy de-by card once as proposal-only (3 A / 0 B / 17 C)", () => {
-    expect(mapping.status).toBe("proposal-only");
-    expect(mapping.approved).toBeNull();
+describe("approved legacy card mapping and curriculum coverage", () => {
+  it("maps every legacy de-by card once as approved (3 A / 0 B / 17 C)", () => {
+    expect(mapping.status).toBe("approved");
+    expect(mapping.approved).toBe("2026-12-09");
+    expect(mapping.source?.length ?? 0).toBeGreaterThan(20);
     expect(mapping.sources).toHaveLength(5);
 
     const expectedIds = new Set(
@@ -286,17 +294,19 @@ describe("proposal-only legacy card mapping and curriculum coverage", () => {
     expect(mapping.rows).toHaveLength(20);
     expect(new Set(mapping.rows.map((r) => r.de_by_id))).toEqual(expectedIds);
 
-    const cellSlugs = new Set(
-      cell.atoms.flatMap((a) => a.practice_items.map((p) => p.slug)),
+    const cellItems = new Map(
+      cell.atoms.flatMap((a) => a.practice_items.map((p) => [p.slug, p])),
     );
     const counts = { A: 0, B: 0, C: 0 };
     for (const row of mapping.rows) {
       counts[row.category]++;
       expect(row.reason.length).toBeGreaterThan(20);
       if (row.category === "A" || row.category === "B") {
-        expect(row.action).toBe("propose-replace-after-approval");
+        expect(row.action).toBe("replace");
         expect(row.academy_slug).toBeTruthy();
-        expect(cellSlugs.has(row.academy_slug!)).toBe(true);
+        const successor = cellItems.get(row.academy_slug!);
+        expect(successor, row.academy_slug ?? "").toBeDefined();
+        expect(successor?.replaces).toEqual([row.de_by_id]);
       } else {
         expect(row.action).toBe("keep-active");
         expect(row.academy_slug).toBeNull();

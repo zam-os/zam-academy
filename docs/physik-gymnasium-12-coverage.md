@@ -1,6 +1,6 @@
 # Physik 12 Gymnasium – Lehrplanabgleich & Bestandszuordnung
 
-Stand des Abgleichs: **8. Dezember 2026**.
+Stand des Abgleichs: **9. Dezember 2026**.
 
 ## 1. Abgedeckte Fachlehrpläne (LehrplanPLUS Bayern)
 
@@ -62,11 +62,11 @@ Die wortgleiche Prüfung aller 64 Kompetenzerwartungen gegen die direkt abgerufe
 
 ## 3. Bestandsabgleich alter ZAM-Karten (`replaces-de-by.json`)
 
-Status: **`proposal-only`** (`"approved": null`, keine `replaces` oder `retired_items` in `cell.json`). Referenz-Commit aus `zam-os/zam`: `ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed`.
+Status: **`approved`** (`"approved": "2026-12-09"` durch Thomas zu `#317`; die drei A-Ersetzungen sind in `cell.json` aktiviert, `retired_items` bleibt leer). Referenz-Commit aus `zam-os/zam`: `ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed`. Prüfung im CI über [`physik-gymnasium-12/scripts/validate-migration.mjs`](../physik-gymnasium-12/scripts/validate-migration.mjs).
 
 Durch die Umstellung vom achtjährigen auf das neunjährige Gymnasium (G8 → G9 / LehrplanPLUS) verschoben sich Themen zwischen den Jahrgangsstufen:
 
-1. **Drei ältere `de-by:gymnasium-11-physik-*`-Zellen (12 Fragen)**: Diese Themen (elektrisches Feld/Kondensator, Magnetfeld/Lorentzkraft/Wien-Filter, Induktion/Schwingkreis) liegen im LehrplanPLUS G9 nun in **Physik 12**; in `physik-gymnasium-11/replaces-de-by.json` wurden alle 12 Karten mit Kategorie C (`keep-active`) beibehalten. Hier schlägt `replaces-de-by.json` bei 3 deckungsgleichen Einzelfragen (`01K8GB60000000000000000J01` → `ph12-lenzsche-regel`, `01K8GB50000000000000000J01` → `ph12-lorentzkraft-keine-arbeit`, `01K8GB50000000000000000J03` → `ph12-wien-filter-bedingung`) eine spätere Kategorie-**A**-Ersetzung durch identische Ph12-Karten vor. Die übrigen 9 Karten bleiben **C (`keep-active`)**: darunter `01K8GB40000000000000000J01` (fragt nach `W_el` bei konstantem `Q` und doppeltem `d`, während `ph12-kondensator-ziehen` als mehrteilige `tier2_synthesis` aufgebaut ist) und `01K8GB60000000000000000J03` (fragt nach Periodendauer `T`, während `ph12-thomson-gleichung` nach `f₀` fragt) sowie Millikan und die mehrteiligen `tier2_synthesis`-Prompts.
+1. **Drei ältere `de-by:gymnasium-11-physik-*`-Zellen (12 Fragen)**: Diese Themen (elektrisches Feld/Kondensator, Magnetfeld/Lorentzkraft/Wien-Filter, Induktion/Schwingkreis) liegen im LehrplanPLUS G9 nun in **Physik 12**; in `physik-gymnasium-11/replaces-de-by.json` wurden alle 12 Karten mit Kategorie C (`keep-active`) beibehalten. Hier ersetzt `cell.json` gemäß Freigabe die 3 deckungsgleichen Einzelfragen (`01K8GB60000000000000000J01` → `ph12-lenzsche-regel`, `01K8GB50000000000000000J01` → `ph12-lorentzkraft-keine-arbeit`, `01K8GB50000000000000000J03` → `ph12-wien-filter-bedingung`, Kategorie **A**). Die übrigen 9 Karten bleiben **C (`keep-active`)**: darunter `01K8GB40000000000000000J01` (fragt nach `W_el` bei konstantem `Q` und doppeltem `d`, während `ph12-kondensator-ziehen` als mehrteilige `tier2_synthesis` aufgebaut ist) und `01K8GB60000000000000000J03` (fragt nach Periodendauer `T`, während `ph12-thomson-gleichung` nach `f₀` fragt) sowie Millikan und die mehrteiligen `tier2_synthesis`-Prompts.
 2. **Zwei ältere `de-by:gymnasium-12-physik-*`-Zellen (8 Fragen)**: Quantenphysik (Photoeffekt, De Broglie, Heisenberg) sowie Bohr’sches Atommodell und Kernspaltung gehören im LehrplanPLUS G9 erst in **Physik 13** und werden daher vollständig mit Kategorie **C (`keep-active`)** unverändert weitergeführt.
 
 Gesamtbilanz: **3 A / 0 B / 17 C** über alle 20 Bestandsfragen in 5 Snapshot-Dateien unter [`physik-gymnasium-12/tests/fixtures/`](../physik-gymnasium-12/tests/fixtures/).

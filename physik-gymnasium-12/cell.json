@@ -5,7 +5,7 @@
   "title": "Physik 12 Gymnasium · ZAM Academy",
   "description": "Statische elektrische und magnetische Felder, elektromagnetische Induktion und Schwingungen, elektromagnetische Wellen sowie experimentelle Methoden für die 12. Jahrgangsstufe am bayerischen Gymnasium (gA und eA).",
   "publisher": "ZAM Academy",
-  "published_at": "2026-12-08",
+  "published_at": "2026-12-09",
   "sources": [
     {
       "label": "LehrplanPLUS Bayern · Physik 12 Gymnasium (gA)",
@@ -1261,6 +1261,9 @@
         {
           "id": "01M9BXFVAQD86WW9TKTZ9Q3CWJ",
           "slug": "ph12-lorentzkraft-keine-arbeit",
+          "replaces": [
+            "01K8GB50000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1367,6 +1370,9 @@
         {
           "id": "01M9BXFVARR6VFXE5JWJKRQHAW",
           "slug": "ph12-wien-filter-bedingung",
+          "replaces": [
+            "01K8GB50000000000000000J03"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 1,
@@ -1610,6 +1616,9 @@
         {
           "id": "01M9BXFVASN7C0VTYDQM9CMAV9",
           "slug": "ph12-lenzsche-regel",
+          "replaces": [
+            "01K8GB60000000000000000J01"
+          ],
           "language": "de",
           "tier": "tier1_fast",
           "bloom_level": 2,

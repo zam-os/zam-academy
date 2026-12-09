@@ -27,12 +27,12 @@ npm ci
 npx tsc --noEmit
 npm test
 npm run build
-npm run dev       # Vite Dev-Server auf http://localhost:5370/physik-gymnasium-12/
+npm run dev       # Vite Dev-Server auf http://localhost:5371/physik-gymnasium-12/
 npm run package:zip
 ```
 
 ## Lehrplan-Abgleich und ZAM-Bestand
 
 - [`coverage.json`](coverage.json): Wortgleicher Abgleich aller **64 Kompetenzerwartungen** (`20` im `gA`, `44` im `eA`) gegen die direkt abgerufenen LehrplanPLUS-Seiten (`0 not found`).
-- [`replaces-de-by.json`](replaces-de-by.json): Vorschlag (`status: "proposal-only"`, `approved: null`) über die 20 Bestandsfragen der fünf angrenzenden alten `de-by`-Zellen (3 × G8-Q11, 2 × G8-Q12): **3 A / 0 B / 17 C** ohne aktivierte `replaces` oder `retired_items` in `cell.json`. Weitere Details in [`docs/physik-gymnasium-12-coverage.md`](../docs/physik-gymnasium-12-coverage.md).
+- [`replaces-de-by.json`](replaces-de-by.json): Am `2026-12-09` durch Thomas freigegebener Bestandsabgleich (`status: "approved"`, `approved: "2026-12-09"`) über die 20 Bestandsfragen der fünf angrenzenden alten `de-by`-Zellen (3 × G8-Q11, 2 × G8-Q12): **3 A / 0 B / 17 C**. Die 3 `replaces`-Deklarationen erscheinen direkt in [`cell.json`](cell.json), `retired_items` bleibt leer; [`scripts/validate-migration.mjs`](scripts/validate-migration.mjs) prüft die Übernahme automatisiert in CI. Weitere Details in [`docs/physik-gymnasium-12-coverage.md`](../docs/physik-gymnasium-12-coverage.md).
 - Veröffentlichung: `version: "0.0"` (`status: "ready"`); Fachprüfung durch eine Lehrkraft und verifizierte Erklärvideos folgen in anschließenden Schritten.

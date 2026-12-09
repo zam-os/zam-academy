@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "status": "proposal-only",
-  "approved": null,
-  "source": null,
+  "status": "approved",
+  "approved": "2026-12-09",
+  "source": "Thomas am 2026-12-09 im Antigravity-Chat zu zam-os/zam-academy#317 (nach Review-Korrektur cbdf207e auf 3 A / 0 B / 17 C): „Du darfst dann als Admin mergen. Mapping-Freigabe erteilt, falls nötig.“ Die Freigabe gilt den 20 Zuordnungen dieser Datei (3 A, 0 B, 17 C; keine Stilllegung).",
+  "authorization": "Thomas hat am 9. Dezember 2026 die hier dokumentierten 20 Zuordnungen ausdrücklich freigegeben. Die drei A-Ersetzungen (Induktion J01 → ph12-lenzsche-regel, Magnetfeld J01 → ph12-lorentzkraft-keine-arbeit, Magnetfeld J03 → ph12-wien-filter-bedingung) erscheinen mit der ersten Veröffentlichung der Zelle; die 17 C-Karten bleiben ohne Nachfolger aktiv. Persönliche Karten und Reviewhistorien bleiben erhalten.",
   "source_repository": "zam-os/zam",
   "source_commit": "ea825d1c1147fcc5f37de5817c2d6a7c05e2f7ed",
   "sources": [
@@ -80,8 +81,8 @@
       "de_by_question": "Was besagt die Lenzsche Regel über die Richtung eines durch elektromagnetische Induktion hervorgerufenen Stroms?",
       "category": "A",
       "academy_slug": "ph12-lenzsche-regel",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur Lenz'schen Regel als Energieerhaltungs- und Gegenwirkungsprinzip der Induktion; direkt abgedeckt durch in-induktionsgesetz (Kategorie A, Vorschlag bis Freigabe)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Lenz'schen Regel als Energieerhaltungs- und Gegenwirkungsprinzip der Induktion; direkt abgedeckt durch in-induktionsgesetz (Kategorie A, freigegeben am 2026-12-09)."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
@@ -116,8 +117,8 @@
       "de_by_question": "Warum verrichtet die reine magnetische Lorentzkraft Vektor F L gleich q mal, Vektor v kreuz Vektor B an einem geladenen Teilchen physikalisch niemals Arbeit (W gleich 0) und ändert daher nur die Flugrichtung, aber nie den Betrag der Geschwindigkeit?",
       "category": "A",
       "academy_slug": "ph12-lorentzkraft-keine-arbeit",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf dazu, dass F_L senkrecht auf v steht und im homogenen B-Feld die Kreisbahn erzwingt, ohne Arbeit zu verrichten; direkt abgedeckt durch ef-lorentzkraft (Kategorie A, Vorschlag bis Freigabe)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf dazu, dass F_L senkrecht auf v steht und im homogenen B-Feld die Kreisbahn erzwingt, ohne Arbeit zu verrichten; direkt abgedeckt durch ef-lorentzkraft (Kategorie A, freigegeben am 2026-12-09)."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
@@ -134,8 +135,8 @@
       "de_by_question": "Welche Bedingung muss die Geschwindigkeit v eines geladenen Teilchens erfüllen, um einen Wien-Geschwindigkeitsfilter mit gekreuztem E- und B-Feld geradlinig und unabgelenkt zu passieren?",
       "category": "A",
       "academy_slug": "ph12-wien-filter-bedingung",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur Geschwindigkeitsbedingung v = E / B im gekreuzten Wien-Filter; direkt abgedeckt durch ef-wien-massenspektrometer (Kategorie A, Vorschlag bis Freigabe)."
+      "action": "replace",
+      "reason": "Identischer Einzelabruf zur Geschwindigkeitsbedingung v = E / B im gekreuzten Wien-Filter; direkt abgedeckt durch ef-wien-massenspektrometer (Kategorie A, freigegeben am 2026-12-09)."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-physik-magnetfeld-lorentz-massenspektrometer-zyklotron",
