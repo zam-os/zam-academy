@@ -1,6 +1,6 @@
 # Englisch 11 Fachoberschule: Lehrplan, Umfang und Nachweise
 
-Stand: 8. Dezember 2026. Das Paket umfasst 39 Lektionen in 6 Etappen mit 39 Atomen und 78 Karten.
+Stand: 9. Dezember 2026, überarbeitet nach dem Review zu PR #315 (Ersterhebung 8. Dezember 2026). Das Paket umfasst 39 Lektionen in 6 Etappen mit 39 Atomen und 78 Karten.
 
 ## Offizielle Grundlage
 
@@ -28,10 +28,22 @@ Die Erwartungen stehen wortgleich in `coverage.json`. Geprüft wird das mit `nod
 
 ## Was das Paket leistet und was im Unterricht bleibt
 
-- `implemented` (17 Zeilen): Erklärung, Material, Entdeckerwerkstatt, Schnellcheck, zwei Lückensätze und zwei Aufgabenstufen decken die Erwartung ab.
-- `supported` (13 Zeilen): Das Paket liefert Wissen, Modelle und Übungen zur Vorbereitung; die Tätigkeit selbst geschieht im Unterricht. Das betrifft das Hören echter Aufnahmen und Hörsehtexte (1.1.1, 1.1.2), das Sprechen und Diskutieren mit Gesprächspartnern (1.1.4, 1.1.5), die mündliche Sprachmittlung (1.1.9), das Referieren mit Intonation vor Publikum (1.2.4), die Haltung in echten interkulturellen Begegnungen (2.1, 2.3), die Analyse einer echten Karikatur (1.1.7, 3.1), die Recherche im Netz (3.5), die Präsentation mit Medien (4.5) und die Kommunikationssituationen der Themengebiete (5.1).
+- `implemented` (16 Zeilen): Erklärung, Material, Entdeckerwerkstatt, Schnellcheck, zwei Lückensätze und zwei Aufgabenstufen decken die Erwartung ab.
+- `supported` (14 Zeilen): Das Paket liefert Wissen, Modelle und Übungen zur Vorbereitung; die Tätigkeit selbst geschieht im Unterricht. Das betrifft das Hören echter Aufnahmen und Hörsehtexte (1.1.1, 1.1.2), das Sprechen und Diskutieren mit Gesprächspartnern (1.1.4, 1.1.5), die mündliche Sprachmittlung (1.1.9), das Referieren mit Intonation vor Publikum (1.2.4), die Haltung in echten interkulturellen Begegnungen (2.1, 2.3), die Analyse einer echten Karikatur (1.1.7, 3.1), die Recherche im Netz (3.5), die Strategien der mündlichen und schriftlichen Sprachproduktion (4.1), die Präsentation mit Medien (4.5) und die Kommunikationssituationen der Themengebiete (5.1).
 
-Zur Einordnung: Die Planung sah für 1.1.9 zunächst `implemented` vor. Da die Lektion wie bei 1.1.4 und 1.1.5 nur ein Notizfeld für die mündliche Wiedergabe anbietet, steht sie jetzt ebenfalls auf `supported`; `coverage.json` nennt 13 `supported`- und 17 `implemented`-Zeilen.
+Zur Einordnung: Die Planung sah für 1.1.9 zunächst `implemented` vor. Da die Lektion wie bei 1.1.4 und 1.1.5 nur ein Notizfeld für die mündliche Wiedergabe anbietet, steht sie jetzt ebenfalls auf `supported`. Die Erwartung 4.1 nennt die schriftliche Sprachproduktion ausdrücklich mit; `efos11-speaking-repair` übt sie nicht, deshalb steht 4.1 seit dem 9.12.2026 auf `supported`. `coverage.json` nennt 14 `supported`- und 16 `implemented`-Zeilen.
+
+## Überarbeitung nach dem Review (9. Dezember 2026)
+
+Der Review zu PR #315 hat vier Punkte genannt; alle sind eingearbeitet und am 9.12.2026 erneut geprüft.
+
+**Merge mit `main`.** `.github/workflows/pages.yml` kollidierte mit dem Fix aus `main`, der die App-Schleife wieder einrückt. Übernommen wurde die `main`-Fassung mit zehn Leerzeichen Einrückung; `englisch-fos-11` steht in der Schleifenliste. Der Test `the Pages app loop stays inside its run block` besteht damit wieder.
+
+**Port.** Der Dev-Server nutzt Port 5370 statt 5369, weil PR 314 (Französisch 11 FOS) 5369 belegt.
+
+**Inhalte.** Sieben Lektionen wurden an 31 Stellen korrigiert: `efos11-grammar-conditionals`, `efos11-grammar-aspect`, `efos11-grammar-passive`, `efos11-vocabulary-precision`, `efos11-grammar-linking`, `efos11-outline-arguments` und `efos11-english-world`. Betroffen waren die Stellung des Hilfsverbs in Bedingungssätzen, die Aspekt-Regel, die Passiv-Aufgabe (aktiv zu passiv mit fünf Paaren), das Material zur Wortschatzpräzision, die Satzende-Information bei Konnektoren, eine verallgemeinernde Formulierung im Gliederungsbeispiel und die Beispiele im Vergleich der Varietäten. `src/reference.ts` wurde an die Konnektoren-Lektion angeglichen.
+
+**Karten.** `cell.json` wurde nicht neu erzeugt, damit die ULIDs stabil bleiben; nur `question`, `concept`, `fast_check`, `sample_solution` und `language` der betroffenen Karten wurden aus den Lektionen nachgezogen. Die Kartenprüfung gegen die Lektionen läuft ohne Abweichung.
 
 ## Fachliche Entscheidungen
 
@@ -88,7 +100,7 @@ Das Paket hat deshalb kein `replaces-de-by.json`, kein `retired_items` und kein 
 
 ## Verifikation
 
-Ausgeführt am 8.12.2026:
+Ausgeführt am 9.12.2026 auf dem korrigierten Stand:
 
 ```sh
 cd englisch-fos-11
@@ -109,11 +121,12 @@ ZAM_CORE=<file URL of zam-core's dist/index.js> node englisch-fos-11/scripts/val
 | --- | --- |
 | `npm run typecheck` | ohne Fehler |
 | `npm test` | `ok: 30 verbatim curriculum rows, 0 missing; 39 lessons all mapped; curriculum hash matches.`; 68 Tests in 3 Dateien bestanden |
-| `npm run build` | `dist/index.html` 270 kB, alle Assets inline |
+| `npm run build` | `dist/index.html` 272 kB, alle Assets inline |
 | `npm run package:zip` | `ok: ZIP contains the exact self-contained HTML, all three starters and instructions; shell syntax passes.` |
 | `node scripts/verify-browser.mjs` | `ok: 468 lesson states across 1280/720/375px light & dark, all 39 interactive workshops (117 goals + SVG hotspots), grammar reference, full practice, saved draft, and cross-tab reset; no page errors or HTTP requests.` |
+| `node --test scripts/*.test.mjs` | 88 Tests bestanden |
 | `node scripts/package-version.mjs check origin/main` | `Every changed package raised its version.` |
 | `validate-cells.mjs` | `ok englisch-fos-11/cell.json zam-academy:englisch-fos-11 2026.12.1 (78 items)`; kuratierte Distraktoren bestehen die Wahlprüfungen von zam-core |
 | `validate-cell.mjs` | `ok: 39 atoms / 78 cards installed and verified idempotently; 38 atoms with prerequisites.` |
 
-Die Repo-Tests `CI finds every package that Pages publishes` und `package CI configuration only refers to current packages and scripts` lesen `git ls-files`; sie bestehen erst, wenn der Paketordner getrackt ist, also ab dem Commit dieses Zweigs.
+Die Repo-Tests `CI finds every package that Pages publishes` und `package CI configuration only refers to current packages and scripts` lesen `git ls-files`; sie bestehen, seit der Paketordner in diesem Zweig getrackt ist.

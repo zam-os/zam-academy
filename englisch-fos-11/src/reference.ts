@@ -22,7 +22,7 @@ export const GRAMMAR_REFERENCE = [
 	{
 		lesson: "efos11-grammar-linking",
 		term: "Konnektoren und Fokus",
-		rule: "Konnektoren ordnen Grund, Folge, Gegensatz und Einschränkung; die Stellung am Satzanfang macht die Verbindung sichtbar. Ein Fokus am Satzende betont die entscheidende Information.",
+		rule: "Konnektoren ordnen Grund, Folge, Gegensatz und Einschränkung; die Stellung am Satzanfang macht die Verbindung sichtbar. Ein Element am Satzanfang hebt es hervor, das Satzende trägt die neue Information.",
 		example: "The offer is cheap. However, it does not include the journey.",
 	},
 	{
