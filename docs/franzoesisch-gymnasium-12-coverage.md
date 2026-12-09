@@ -91,7 +91,7 @@ Prüfschritte, die bereits ausgeführt wurden:
 - `fr12-spaet-y-en` nutzt die Übungsmaschine mit drei gezielt gezogenen
   `y/en`-Aufgaben pro Runde auf zwei Niveaus; zwei fehlerfreie Runden zählen
   zum Abschluss dieser Lektion.
-- `npm run package:zip`: 257,09 kB großes Single-File-HTML; die ZIP enthält
+- `npm run package:zip`: 259,85 kB großes Single-File-HTML; die ZIP enthält
   dasselbe HTML, drei Startdateien und bestand den Syntaxcheck.
 - `node scripts/verify-browser.mjs`: 295 reale Chromium-Zustände über alle
   59 Lektionen, beide Niveaus sowie Light/Dark und 375 px; Track-Umschaltung,
