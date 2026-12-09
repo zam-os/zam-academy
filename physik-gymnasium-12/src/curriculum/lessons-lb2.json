@@ -1,0 +1,635 @@
+[
+  {
+    "id": "in-induktionsgesetz",
+    "lb": 2,
+    "title": "Magnetischer Fluss und Induktionsgesetz",
+    "period": "Ph12 · Lernbereich 2 · gA & eA",
+    "intro": "Wann entsteht in einer Spule eine Spannung, und warum bremst die Lenz’sche Regel die Ursache?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Solange ein Magnet neben einer geschlossenen Spule ruht, fließt kein Strom. Sobald sich jedoch das Magnetfeld durch die Spulenfläche A oder die wirksame Fläche A_⊥ selbst verändert, zeigt ein Spannungsmesser eine Induktionsspannung U_ind an. Die entscheidende Größe ist der magnetische Fluss Φ = B · A · cos α in der Einheit 1 Weber (1 Wb = 1 T·m² = 1 V·s), wobei α den Winkel zwischen dem Feldvektor B und der Flächennormalen der Spule angibt.",
+      "Michael Faraday fasste alle Beobachtungen im Induktionsgesetz zusammen: Bei N Windungen gilt für die momentane Induktionsspannung U_ind = −N · dΦ/dt (bzw. bei gleichmäßiger Änderung U_ind = −N · ΔΦ / Δt). Im Diagramm liest du U_ind also als negative Steigung der Φ(t)-Kurve (grafische Ableitung) und umgekehrt den Spannungsstoß ∫U_ind dt = −N · ΔΦ als Flächeninhalt unter der U_ind(t)-Kurve (grafische Integration). Das Minuszeichen steht für die Lenz’sche Regel: Ein Induktionsstrom ist stets so gerichtet, dass sein eigenes Magnetfeld der Änderung des Flusses, also seiner Entstehungsursache, entgegenwirkt – andernfalls ließe sich Energie aus dem Nichts gewinnen.",
+      "Beispiel: Eine Spule mit N = 500 Windungen und Fläche A = 30 cm² = 0,003 m² steht senkrecht zu einem Magnetfeld (α = 0°). Steigt die Flussdichte innerhalb von Δt = 0,5 s gleichmäßig um ΔB = 100 mT = 0,1 T an, ändert sich der Fluss je Windung um ΔΦ = 0,1 T · 0,003 m² = 3 · 10⁻⁴ Wb = 0,3 mWb. Daraus folgt der Betrag der Induktionsspannung |U_ind| = 500 · 0,3 mWb / 0,5 s = 0,3 V. Im eA-Bereich kombinierst du die Produktregel dΦ/dt = A · dB/dt + B · dA/dt, um auch gleichzeitig veränderte Felder und Flächen zu erfassen."
+    ],
+    "takeaway": "Eine Induktionsspannung tritt genau dann auf, wenn sich der magnetische Fluss Φ = B · A · cos α zeitlich ändert: U_ind = −N · dΦ/dt (Lenz’sche Regel).",
+    "formulas": ["Φ = B · A · cos α", "U_ind = −N · dΦ/dt", "Spannungsstoß: ∫ U_ind dt = −N · ΔΦ"],
+    "sourceIds": ["lp", "os-faraday"],
+    "quiz": {
+      "question": "Was besagt die Lenz’sche Regel über die Richtung eines durch elektromagnetische Induktion hervorgerufenen Stroms?",
+      "answer": "Der Induktionsstrom ist stets so gerichtet, dass sein eigenes Magnetfeld der Änderung des magnetischen Flusses, die ihn verursacht, entgegenwirkt.",
+      "wrong": [
+        "Der Induktionsstrom verstärkt die Flussänderung immer weiter bis zum Kurzschluss.",
+        "Die Richtung des Induktionsstroms zeigt unabhängig von der Bewegungsrichtung immer im Uhrzeigersinn."
+      ],
+      "explanation": "Die Lenz’sche Regel folgt direkt aus dem Energieerhaltungssatz: Nur weil man beim Hineinschieben oder Herausziehen gegen das Gegenfeld Arbeit verrichten muss, entsteht elektrische Energie."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Flussänderung und Induktionsspannung verknüpfen",
+      "instruction": "Ordne jeden Verlauf des magnetischen Flusses Φ(t) der passenden Aussage über U_ind(t) zu.",
+      "categories": [
+        "Induktionsspannung U_ind = 0",
+        "Konstante Induktionsspannung U_ind ≠ 0",
+        "Maximaler Betrag |U_ind|"
+      ],
+      "entries": [
+        { "text": "Die Spule ruht in einem zeitlich konstanten Magnetfeld (ΔΦ = 0).", "target": 0, "feedback": "Ohne zeitliche Änderung von Φ ist dΦ/dt = 0." },
+        { "text": "Die Flussdichte B(t) steigt linear mit konstanter Steigung an.", "target": 1, "feedback": "Konstante Ableitung dΦ/dt liefert einen rechteckigen Spannungsimpuls." },
+        { "text": "Im Φ(t)-Diagramm liegt genau der Nulldurchgang einer Sinuswelle (größte Steigung).", "target": 2, "feedback": "Wo Φ(t) am steilsten verläuft, wird |U_ind| maximal." },
+        { "text": "Am Scheitelpunkt von Φ(t) kehrt sich die Flussänderung um.", "target": 0, "feedback": "Im Maximum/Minimum hat Φ(t) eine waagrechte Tangente (Steigung 0)." }
+      ],
+      "conclusion": "Induktion verlangt keine große Flussdichte an sich, sondern eine schnelle zeitliche Änderung des Flusses."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Spule (N = 400, A = 25 cm²) liegt senkrecht in einem Magnetfeld B = 0,2 T, das in 0,2 s gleichmäßig auf null abgeschaltet wird. Berechne die Induktionsspannung und erkläre mit der Lenz’schen Regel, warum ein angeschlossener Stromkreis versucht, das Feld aufrechtzuerhalten.",
+        "hints": ["ΔΦ = ΔB · A, dann |U_ind| = N · ΔΦ / Δt", "Was ist die Ursache des Induktionsstroms beim Abschalten?"],
+        "model": "Pro Windung ändert sich der Fluss um ΔΦ = 0,2 T · 0,0025 m² = 0,5 mWb. Daraus folgt |U_ind| = 400 · 0,5 mWb / 0,2 s = 1,0 V. Da das Verschwinden des Feldes die Ursache der Induktion ist, erzeugt der Induktionsstrom ein eigenes Magnetfeld in derselben Richtung wie das ursprüngliche Feld, um dessen Abnahme abzubremsen.",
+        "criteria": ["Flussänderung ΔΦ = 0,5 mWb korrekt berechnet", "Induktionsspannung 1,0 V richtig bestimmt", "Lenz’sche Regel kausal auf die Flussabnahme angewendet"]
+      },
+      "2": {
+        "prompt": "Ein stabförmiger Magnet fällt senkrecht durch ein geschlossenes Kupferrohr und braucht dafür deutlich länger als durch ein baugleiches Kunststoffrohr. Erkläre den Vorgang kausal mithilfe des Induktionsgesetzes und des Energiekonzepts.",
+        "hints": ["Welche Flussänderung entsteht oberhalb und unterhalb des fallenden Magneten im Kupfer?", "Wohin wandelt sich die fehlende kinetische Energie?"],
+        "model": "Beim Fall des Magneten wächst der magnetische Fluss im Rohrabschnitt unterhalb des Magneten und nimmt oberhalb ab. Nach dem Induktionsgesetz entstehen im leitfähigen Kupfer kreisförmige Wirbelströme. Nach der Lenz’schen Regel bauen diese unter dem Magneten ein abstoßendes und über ihm ein anziehendes Magnetfeld auf, sodass eine bremsende Kraft nach oben wirkt. Ein Teil der Höhenenergie wird so in elektrische Energie und anschließend durch den Widerstand des Kupfers in thermische Energie umgewandelt.",
+        "criteria": ["Flussänderung im Kupferrohr beschrieben", "Entstehung bremsender Wirbelströme (Lenz) erklärt", "Energieumwandlung Höhenenergie → thermische Energie benannt"]
+      }
+    },
+    "model": "induction",
+    "calculation": "induction"
+  },
+  {
+    "id": "in-wechselspannung",
+    "lb": 2,
+    "title": "Erzeugung sinusförmiger Wechselspannung",
+    "period": "Ph12 · Lernbereich 2 · gA & eA",
+    "intro": "Wie erzeugt eine gleichmäßig gedrehte Spule genau die Sinusspannung unserer Steckdose?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Lässt man eine rechteckige Spule mit N Windungen und Fläche A in einem homogenen Magnetfeld B mit konstanter Winkelgeschwindigkeit ω = 2π · f rotieren, bleibt sowohl das Feld B als auch die Gesamtfläche A unverändert – dennoch entsteht eine Spannung. Der Grund ist der sich ständig drehende Winkel α(t) = ω · t zwischen Feld und Flächennormale. Damit verläuft der umfasste magnetische Fluss kosinusförmig: Φ(t) = B · A · cos(ω · t).",
+      "Leitest du Φ(t) nach dem Induktionsgesetz U_ind(t) = −N · dΦ/dt ab, ergibt die Ableitung von cos(ω·t) genau −ω · sin(ω·t). Die beiden Minuszeichen heben sich auf und du erhältst das Wechselspannungsgesetz: U_ind(t) = N · B · A · ω · sin(ω · t) = Û · sin(2π · f · t). Die Scheitelspannung Û = N · B · A · 2π · f wächst proportional zur Drehfrequenz f. Immer dann, wenn die Spule genau waagrecht in Feldrichtung steht (Φ = 0), dreht sich die wirksame Fläche am schnellsten durch die Feldlinien und U_ind erreicht das Maximum Û.",
+      "Beispiel: Eine Generatorspule (N = 200, A = 40 cm² = 0,004 m²) rotiert mit f = 2 Hz (ω = 4π ≈ 12,57 1/s) in B = 150 mT = 0,15 T. Der maximale Fluss pro Windung ist Φ_max = 0,15 · 0,004 = 0,6 mWb. Die Scheitelspannung beträgt Û = 200 · 0,6 mWb · 12,57 1/s ≈ 1,51 V. Weil eine Wechselspannung ständig zwischen +Û und −Û wechselt, gibt man für die mittlere Heizleistung an einem Widerstand den Effektivwert U_eff = Û / √2 ≈ 1,07 V an (bei unserer Netzspannung 230 V beträgt der Scheitelwert rund 325 V)."
+    ],
+    "takeaway": "Eine mit ω = 2π·f im homogenen Magnetfeld rotierende Spule erzeugt sinusförmige Wechselspannung U(t) = Û · sin(ω·t) mit Û = N · B · A · ω und U_eff = Û / √2.",
+    "formulas": ["Φ(t) = B · A · cos(ω · t)", "Û = N · B · A · 2π · f", "U_eff = Û / √2"],
+    "sourceIds": ["lp", "os-gen"],
+    "quiz": {
+      "question": "Bei welcher Stellung einer rotierenden Generatorspule zum Magnetfeld ist der Betrag der induzierten Spannung maximal?",
+      "answer": "Wenn die Spulenfläche parallel zu den Feldlinien liegt (Φ = 0), weil sich der Fluss dort am schnellsten ändert.",
+      "wrong": [
+        "Wenn die Spulenfläche senkrecht zu den Feldlinien steht (Φ maximal).",
+        "Nur genau in dem Moment, in dem die Drehrichtung umgekehrt wird."
+      ],
+      "explanation": "Am Nulldurchgang der Kosinuskurve Φ(t) ist die Steigung |dΦ/dt| am größten; steht die Spule senkrecht zu B, erreicht Φ sein Maximum mit Steigung 0."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Phasenlage zwischen Fluss und Spannung",
+      "instruction": "Ordne jeden Zeitpunkt einer vollen Umdrehung der Generatorspule (Start bei α = 0°, senkrecht zum Feld) dem richtigen Zustand zu.",
+      "categories": [
+        "Φ maximal, U_ind = 0",
+        "Φ = 0, |U_ind| maximal",
+        "Zwischenwert beider Größen"
+      ],
+      "entries": [
+        { "text": "t = 0 (Spulenebene senkrecht zu den Feldlinien).", "target": 0, "feedback": "Alle Feldlinien durchsetzen die Fläche, aber momentan ändert sich Φ nicht." },
+        { "text": "t = T / 4 (Spule um 90° gedreht, parallel zu B).", "target": 1, "feedback": "Der Fluss wechselt sein Vorzeichen mit maximaler Änderungsrate." },
+        { "text": "t = T / 2 (Spule um 180° gedreht).", "target": 0, "feedback": "Der Fluss hat sein negatives Extremum und Steigung 0." },
+        { "text": "t = T / 8 (Spulenwinkel 45°).", "target": 2, "feedback": "Sowohl cos(45°) als auch sin(45°) betragen 1 / √2 ≈ 0,707." }
+      ],
+      "conclusion": "Fluss Φ(t) und Spannung U_ind(t) sind stets um eine Viertelperiode (90°) gegeneinander verschoben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Fahrrad-Nabendynamo lässt sich vereinfacht als Spule mit N = 250 Windungen und A = 12 cm² in B = 0,25 T modellieren. Berechne die Scheitelspannung Û bei einer Frequenz von f = 8 Hz.",
+        "hints": ["Û = N · B · A · 2π · f", "A in m² umrechnen (1 cm² = 10⁻⁴ m²)"],
+        "model": "Mit A = 0,0012 m² gilt Û = 250 · 0,25 T · 0,0012 m² · 2π · 8 1/s = 0,075 · 16π ≈ 3,77 V. Der Effektivwert läge bei 3,77 V / √2 ≈ 2,67 V.",
+        "criteria": ["Fläche 0,0012 m² korrekt umgerechnet", "Scheitelspannung ≈ 3,77 V richtig berechnet", "Formel mit Kreisfrequenz 2π·f angewendet"]
+      },
+      "2": {
+        "prompt": "Warum halbiert sich bei einem mit halber Drehzahl laufenden Generator nicht nur die Frequenz der Wechselspannung, sondern auch ihre Amplitude? Erkläre anhand von Induktionsgesetz und Diagramm.",
+        "hints": ["Wie ändert sich Δt für denselben Flusswechsel ΔΦ?", "Was sagt Û = N · B · A · 2π · f?"],
+        "model": "Bei halber Drehzahl ändert sich derselbe maximale Fluss Φ_max = B · A doppelt so langsam (die Zeit Δt pro Vierteldrehung verdoppelt sich). Weil nach U_ind = −N · dΦ/dt genau die zeitliche Änderungsrate maßgeblich ist, sinkt die Steigung der Φ(t)-Kurve auf die Hälfte, und damit halbiert sich auch die Scheitelspannung Û = N · B · A · 2π · f.",
+        "criteria": ["Langsameren Flusswechsel (doppeltes Δt) erkannt", "Zusammenhang mit der Steigung im Φ(t)-Diagramm beschrieben", "Halbierung von Frequenz und Amplitude schlüssig verknüpft"]
+      }
+    },
+    "model": "generator",
+    "calculation": "generator"
+  },
+  {
+    "id": "in-selbstinduktion",
+    "lb": 2,
+    "title": "Selbstinduktion, Induktivität und magnetische Energie",
+    "period": "Ph12 · Lernbereich 2 · gA & eA",
+    "intro": "Warum entsteht beim plötzlichen Ausschalten einer Spule ein Lichtbogen von Hunderten Volt?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Schließt du eine Spule mit vielen Windungen und Eisenkern an eine Gleichspannungsquelle an, leuchtet eine parallel geschaltete Glühlampe sofort hell, während eine Lampe in Reihe mit der Spule erst deutlich verzögert aufleuchtet. Der Grund ist die Selbstinduktion: Sobald sich der Strom I durch die Spule ändert, ändert sich auch das von der Spule selbst erzeugte Magnetfeld B ∝ I und damit der eigene magnetische Fluss Φ. Nach der Lenz’schen Regel induziert diese Flussänderung in der eigenen Wicklung eine Selbstinduktionsspannung U_ind, die dem Stromanstieg entgegenwirkt.",
+      "Weil die Flussänderung dΦ/dt proportional zur Stromänderung dI/dt ist, schreibst du U_ind = −L · dI/dt. Die Spuleneigenschaft L heißt Induktivität und trägt die Einheit 1 Henry (1 H = 1 V·s / A). Für eine lange Spule gilt L = μ₀ · μ_r · N² · A / l. Beim Einschalten bremst die Selbstinduktion den Stromaufbau; beim abrupten Ausschalten fällt I in winziger Zeit Δt auf null ab – dI/dt wird riesig, und die Selbstinduktionsspannung versucht den Strom aufrechtzuerhalten. Sie kann ein Vielfaches der ursprünglichen Batteriespannung betragen, Funken an Schaltkontakten ziehen und Elektronik zerstören, wird aber umgekehrt z. B. in Zündspulen oder Schaltnetzteilen gezielt genutzt. Beim Aufbau des Spulenstroms wird genau die magnetische Feldenergie W_mag = 0,5 · L · I² gespeichert.",
+      "Beispiel: Eine Spule der Induktivität L = 200 mH = 0,2 H führt den Strom I = 2 A. In ihrem Magnetfeld steckt die Energie W_mag = 0,5 · 0,2 H · (2 A)² = 0,4 J = 400 mJ. Unterbrichst du diesen Stromkreis innerhalb von Δt = 1 ms = 0,001 s gleichmäßig, entsteht im Mittel die Selbstinduktionsspannung |U_ind| = L · ΔI / Δt = 0,2 H · 2 A / 0,001 s = 400 V – selbst wenn die Batterie nur 12 V geliefert hat."
+    ],
+    "takeaway": "Eine Stromänderung in einer Spule induziert die Selbstinduktionsspannung U_ind = −L · dI/dt (Lenz’sche Regel); das Magnetfeld speichert dabei die Energie W_mag = 0,5 · L · I².",
+    "formulas": ["U_ind = −L · dI/dt", "W_mag = 0,5 · L · I²", "Lange Spule: L = μ₀ · μ_r · N² · A / l"],
+    "sourceIds": ["lp", "os-inductance"],
+    "quiz": {
+      "question": "Was passiert mit der maximalen Selbstinduktionsspannung beim Ausschalten einer Spule, wenn der Schalter den Strom in der halben Zeit Δt unterbricht?",
+      "answer": "Die Selbstinduktionsspannung verdoppelt sich, weil |U_ind| = L · ΔI / Δt umgekehrt proportional zu Δt ist.",
+      "wrong": [
+        "Sie halbiert sich, weil weniger Zeit zum Induzieren bleibt.",
+        "Sie bleibt gleich, weil nur die gespeicherte Energie W_mag = 0,5 · L · I² entscheidet."
+      ],
+      "explanation": "Je schneller die Stromänderung dI/dt beim Unterbrechen erfolgt, desto steiler fällt der magnetische Fluss ab und desto größer wird die induzierte Spannung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Nutzen und Risiken der Selbstinduktion beurteilen",
+      "instruction": "Ordne jede technische Situation der richtigen Wirkung oder Schutzmaßnahme zu.",
+      "categories": [
+        "Risiko / unerwünschte Spannungsspitze",
+        "Gezielte technische Nutzung",
+        "Schutzmaßnahme"
+      ],
+      "entries": [
+        { "text": "Beim Ausschalten eines Relais zerstört eine Spannungsspitze den steuernden Transistor.", "target": 0, "feedback": "Hohe negative U_ind = −L·dI/dt durchschlägt Halbleiter." },
+        { "text": "Eine parallel zur Spule geschaltete Freilaufdiode lässt den Abschaltstrom gefahrlos abklingen.", "target": 2, "feedback": "Statt eines schnellen Abrisses baut sich das Magnetfeld über die Diode langsam ab." },
+        { "text": "Ein Hochsetzsteller (Boost-Converter) lädt per Spule kurzzeitig eine höhere Ausgangsspannung.", "target": 1, "feedback": "Magnetische Energie W_mag = 0,5·L·I² wird gezielt in höhere Spannung umgesetzt." },
+        { "text": "Eine Zündspule erzeugt aus 12 V Autobatteriespannung einen Hochspannungsfunken.", "target": 1, "feedback": "Schnelles Abschalten des Primärstroms liefert Tausende Volt." }
+      ],
+      "conclusion": "Selbstinduktion ist immer Folge einer schnellen Stromänderung und erfordert beim Schalten von Motoren oder Relais Schutzschaltungen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in einer sauber kausalen Schrittfolge, warum beim Öffnen eines Schalters an einer Spule mit L = 0,5 H und I = 1,5 A eine hohe Spannung entstehen kann, und berechne deren Mittelwert für Δt = 2 ms.",
+        "hints": ["Ursache → Flussänderung → U_ind nach Lenz", "|U_ind| = L · ΔI / Δt"],
+        "model": "Beim Öffnen des Schalters sinkt der Strom I innerhalb sehr kurzer Zeit Δt auf null. Dadurch bricht das Magnetfeld B der Spule und damit der magnetische Fluss Φ stark ein. Nach dem Induktionsgesetz entsteht eine Selbstinduktionsspannung U_ind = −L · dI/dt, die nach der Lenz’schen Regel dem Stromabfall entgegenwirkt und ihn aufrechtzuerhalten versucht. Bei L = 0,5 H, ΔI = 1,5 A und Δt = 0,002 s beträgt der Mittelwert |U_ind| = 0,5 · 1,5 / 0,002 = 375 V.",
+        "criteria": ["Kausale Kette ΔI → ΔΦ → U_ind richtig formuliert", "Richtung nach Lenz (Aufrechterhaltung des Stroms) benannt", "Spannung 375 V korrekt berechnet"]
+      },
+      "2": {
+        "prompt": "Beurteile Nutzen und Risiko einer Freilaufdiode parallel zu einer großen Elektromagnet-Spule. Warum schützt sie den Schalter, verlängert aber gleichzeitig das Abfallen des Magneten?",
+        "hints": ["Welcher geschlossene Stromkreis entsteht beim Ausschalten über die Diode?", "Wovon hängt ab, wie schnell W_mag abgebaut wird?"],
+        "model": "Beim Abschalten treibt die Selbstinduktionsspannung den Strom in Durchlassrichtung durch die Freilaufdiode weiter im Kreis durch die Spule. Dadurch bricht der Strom nicht abrupt ab, die gefährliche Spannungsspitze (Lichtbogen / Transistorschaden) bleibt aus – ein klares Sicherheitsplus. Gleichzeitig baut sich die magnetische Energie W_mag = 0,5 · L · I² nur noch über den kleinen Spulenwiderstand ab (große Zeitkonstante τ = L / R), sodass der Magnet langsamer loslässt als mit Schutzbeschaltung höherer Brennspannung.",
+        "criteria": ["Schutz durch geschlossenen Entladekreis über Diode erklärt", "Vermeidung der Spannungsspitze benannt", "Verzögertes Abfallen des Magnetfelds physikalisch begründet"]
+      }
+    },
+    "model": "selfind",
+    "calculation": "selfind"
+  },
+  {
+    "id": "in-rl-dgl",
+    "lb": 2,
+    "title": "Schaltvorgänge im RL-Glied und Differentialgleichung (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Welche Differentialgleichung beschreibt das Ein- und Ausschalten einer Spule am Widerstand?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Eine reale Spule hat neben ihrer Induktivität L immer auch einen Ohm’schen Drahtwiderstand R (oder liegt mit einem Vorwiderstand R in Reihe). Schließt du ein solches RL-Glied an die Gleichspannung U₀ an, muss die Quelle sowohl den Spannungsabfall R · I am Widerstand als auch die Gegenspannung L · dI/dt der Selbstinduktion aufbringen. Die Maschenregel liefert daher die Differentialgleichung U₀ = R · I(t) + L · dI/dt bzw. dI/dt = (U₀ − R·I) / L.",
+      "Unmittelbar beim Einschalten (t = 0) ist der Strom noch I(0) = 0, sodass die gesamte Spannung an der Spule abfällt und I mit der maximalen Steigung U₀ / L ansteigt. Mit wachsendem Strom übernimmt R immer mehr Spannung, dI/dt wird kleiner, und I nähert sich exponentiell dem stationären Endwert I_max = U₀ / R: I(t) = (U₀ / R) · (1 − e^(−t / τ)) mit der Zeitkonstanten τ = L / R. Beim Ausschalten über einen geschlossenen Parallelpfad (U₀ = 0) lautet die DGL L · dI/dt + R · I = 0 mit der Lösung I(t) = I₀ · e^(−t / τ). Im Gegensatz zum RC-Glied (τ = R·C) macht ein größerer Widerstand R das RL-Glied also schneller!",
+      "Beispiel: Ein RL-Glied aus U₀ = 10 V, R = 25 Ω und L = 500 mH = 0,5 H hat die Zeitkonstante τ = L / R = 0,5 H / 25 Ω = 0,02 s = 20 ms und den Endstrom I_max = 10 V / 25 Ω = 0,4 A. Nach einer Zeitkonstanten t = 20 ms hat der Einschaltstrom I(20 ms) = 0,4 A · (1 − e⁻¹) ≈ 0,4 A · 0,632 = 0,253 A erreicht. Nach rund 5·τ = 100 ms ist der stationäre Endwert auf unter 1 % Abweichung angenähert."
+    ],
+    "takeaway": "Für die Reihenschaltung aus R und L gilt U₀ = R·I + L·dI/dt; Ein- und Ausschaltvorgang verlaufen exponentiell mit der Zeitkonstanten τ = L / R.",
+    "formulas": ["U₀ = R · I + L · dI/dt", "τ = L / R", "Einschalten: I(t) = (U₀ / R) · (1 − e^(−t/τ))"],
+    "sourceIds": ["lp-ea", "os-rl"],
+    "quiz": {
+      "question": "Wie verändert sich die Zeitkonstante τ eines RL-Glieds beim Einschalten, wenn du den Ohm’schen Widerstand R verdoppelst?",
+      "answer": "τ halbiert sich, weil τ = L / R umgekehrt proportional zu R ist (der Strom erreicht seinen Endwert schneller).",
+      "wrong": [
+        "τ verdoppelt sich genau wie beim RC-Glied (τ = R · C).",
+        "τ bleibt unverändert, weil nur die Induktivität L eine Trägheit bewirkt."
+      ],
+      "explanation": "Beim RL-Glied bestimmt τ = L / R die Dauer: Ein größerer Widerstand senkt die Endstromstärke I_max = U₀ / R bei gleicher Anfangssteigung U₀ / L, sodass I_max schneller erreicht wird."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "RC-Glied und RL-Glied im Vergleich",
+      "instruction": "Ordne jede Aussage dem RC-Glied, dem RL-Glied oder beiden zu.",
+      "categories": [
+        "Nur RC-Glied",
+        "Nur RL-Glied",
+        "Beide Schaltglieder"
+      ],
+      "entries": [
+        { "text": "Die Zeitkonstante wächst mit dem Widerstand (τ = R · C).", "target": 0, "feedback": "Ein großer Widerstand bremst die Ladungsbewegung in den Kondensator." },
+        { "text": "Die Zeitkonstante sinkt mit wachsendem Widerstand (τ = L / R).", "target": 1, "feedback": "Größeres R dissipiert die magnetische Energie schneller." },
+        { "text": "Die Maschenregel führt auf eine lineare Differentialgleichung 1. Ordnung.", "target": 2, "feedback": "In beiden Fällen steht die Größe neben ihrer eigenen Zeitableitung." },
+        { "text": "Die Stromstärke kann wegen der gespeicherten Feldenergie nicht sprunghaft auf null springen.", "target": 1, "feedback": "Im RL-Kreis widersetzt sich U_ind = −L·dI/dt Sprüngen des Stroms (im RC-Kreis gilt das für die Spannung)." }
+      ],
+      "conclusion": "Kapazitäten widersetzen sich Spannungssprüngen, Induktivitäten widersetzen sich Stromsprüngen."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Spule (L = 0,8 H, R_Spule = 10 Ω) liegt an U₀ = 12 V. Berechne Endstromstärke I_max, Anfangssteigung dI/dt(0) und Zeitkonstante τ.",
+        "hints": ["I_max = U₀ / R", "Bei t = 0 gilt L · dI/dt = U₀, und τ = L / R"],
+        "model": "Die Endstromstärke beträgt I_max = 12 V / 10 Ω = 1,2 A. Bei t = 0 ist I = 0, also gilt dI/dt(0) = U₀ / L = 12 V / 0,8 H = 15 A/s. Die Zeitkonstante ist τ = L / R = 0,8 H / 10 Ω = 0,08 s = 80 ms.",
+        "criteria": ["I_max = 1,2 A korrekt bestimmt", "Anfangssteigung 15 A/s aus der DGL berechnet", "Zeitkonstante 80 ms richtig ermittelt"]
+      },
+      "2": {
+        "prompt": "Reflektiere anhand der beiden Gleichungen dU/dt = −U / (R·C) und L · dI/dt + R·I = U₀ die Bedeutung von Differentialgleichungen für die Vorhersage realer technischer Schaltvorgänge.",
+        "hints": ["Warum genügen feste Verhältnisgleichungen bei Einschaltvorgängen nicht?", "Wie hilft eine DGL bei Auslegung und Schutz?"],
+        "model": "Statische Ohm’sche Gesetze beschreiben nur den Endzustand nach langem Warten. Erst Differentialgleichungen verknüpfen eine Größe mit ihrer momentanen Änderungsrate und erlauben dadurch exakte Vorhersagen über den gesamten zeitlichen Verlauf, Übergangszeiten τ und Spitzenbelastungen (wie hohe Einschaltströme bei Kondensatoren oder hohe Abschaltspannungen an Spulen).",
+        "criteria": ["Verknüpfung von Größe und Änderungsrate erklärt", "Bedeutung für zeitliche Vorhersagen und Übergänge benannt", "Nutzen für technische Sicherheit und Auslegung (Spitzenwerte) dargelegt"]
+      }
+    },
+    "model": "rldgl",
+    "calculation": "rldgl"
+  },
+  {
+    "id": "in-anwendungen",
+    "lb": 2,
+    "title": "Technische Anwendungen der Induktion",
+    "period": "Ph12 · Lernbereich 2 · gA & eA",
+    "intro": "Wie arbeiten Transformator, Induktionskochfeld und Wirbelstrombremse im Alltag?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Fast die gesamte elektrische Energieversorgung und unzählige Alltagsgeräte beruhen auf elektromagnetischer Induktion. Beim Transformator sitzen zwei getrennte Spulen auf einem gemeinsamen geschlossenen Eisenkern. Wechselstrom in der Primärspule erzeugt im Kern einen ständig wechselnden magnetischen Fluss Φ(t), der die Sekundärspule durchsetzt und dort U₂ = −N₂ · dΦ/dt induziert. Im Idealfall (ohne Streuflüsse und Widerstände) verhalten sich die Spannungen wie die Windungszahlen: U₁ / U₂ = N₁ / N₂.",
+      "Ein Induktionskochfeld nutzt hochfrequenten Wechselstrom (etwa 20 bis 50 kHz) in einer flachen Kupferspule unter der Glaskeramikplatte. Das rasch wechselnde Magnetfeld induziert direkt im ferromagnetischen Topfboden kreisförmige Wirbelströme, die den Topf durch seinen elektrischen Widerstand direkt erhitzen, während die Glasplatte selbst nicht elektrisch leitet und kühl bleibt. Auch die Wirbelstrombremse in Zügen oder Hometrainern nutzt Wirbelströme in einer bewegten Metallscheibe (oder Schiene): Nach der Lenz’schen Regel bremsen die induzierten Ströme die Bewegung verschleißfrei ab und wandeln kinetische Energie in Wärme im Leiter um.",
+      "Wenn du dir selbstständig Quellen zu technischen Induktionsanwendungen wie FI-Schutzschalter, Induktionsladestation oder Dynamotaschenlampe erschließt, prüfe immer Suchstrategie, Fachbegriffe und Kausalität: Wer schreibt nur „Magnetfeld erzeugt Wärme“, überspringt den entscheidenden Schritt der Flussänderung und der induzierten Wirbelströme. Eine fachlich saubere Erklärung benennt zuerst die zeitliche Flussänderung ΔΦ/Δt, dann die induzierte Spannung bzw. Wirbelströme und zuletzt Kraftwirkung oder Energieumwandlung."
+    ],
+    "takeaway": "Transformator, Induktionsherd und Wirbelstrombremse beruhen kausal auf einer zeitlichen Flussänderung ΔΦ/Δt, die eine Spannung oder Wirbelströme induziert.",
+    "formulas": ["Idealer Transformator: U₁ / U₂ = N₁ / N₂", "P_1 ≈ P_2 ⇒ I₁ / I₂ ≈ N₂ / N₁", "Wirbelstrombremse: F_brems ∝ B² · v"],
+    "sourceIds": ["lp", "os-faraday"],
+    "quiz": {
+      "question": "Warum erwärmt ein Induktionskochfeld einen Topf aus Stahl, nicht aber einen leeren Glaskrug auf derselben Platte?",
+      "answer": "Das hochfrequente Wechselfeld induziert nur im elektrisch leitfähigen Topfboden Wirbelströme, die dort Wärme freisetzen; Glas ist ein Isolator.",
+      "wrong": [
+        "Weil die Spule unter der Platte selbst heiß wird und nur Metall Wärme schnell genug aufnimmt.",
+        "Weil Glas die magnetischen Feldlinien vollständig abschirmt."
+      ],
+      "explanation": "Ohne freie Ladungsträger können im Glas keine elektrischen Wirbelströme fließen – magnetische Wechselfelder durchdringen es nahezu verlustfrei."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Kausale Schritte in Induktionsgeräten zuordnen",
+      "instruction": "Ordne jede Aussage dem richtigen technischen Prinzip zu.",
+      "categories": [
+        "Transformator",
+        "Induktionskochfeld",
+        "Wirbelstrombremse"
+      ],
+      "entries": [
+        { "text": "Wechselspannung wird über zwei Spulen auf einem geschlossenen Eisenkern hoch- oder heruntergesetzt.", "target": 0, "feedback": "Gleiches dΦ/dt in beiden Spulen liefert U₂ / U₁ = N₂ / N₁." },
+        { "text": "Hochfrequentes Wechselfeld erhitzt direkt den leitenden Topfboden durch induzierte Ströme.", "target": 1, "feedback": "Die Energie wird berührungslos durch Induktion im Topf umgesetzt." },
+        { "text": "Bewegung durch ein B-Feld induziert Ströme, deren Magnetfeld nach Lenz abbremst.", "target": 2, "feedback": "Verschleißfreie Bremsung, die bei v → 0 auf null abklingt." },
+        { "text": "Funktioniert nicht mit reinem Gleichstrom im eingeschwungenen Zustand.", "target": 0, "feedback": "Ohne zeitliche Strom- und Flussänderung gilt U₂ = 0." }
+      ],
+      "conclusion": "Alle drei Anwendungen übersetzen eine zeitliche Flussänderung in elektrische Spannung oder bremsende Ströme."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erkläre in drei klaren Schritten, warum eine Aluminiumscheibe im Luftspalt eines starken Magneten schnell zum Stehen kommt, während eine geschlitzte Aluminiumscheibe fast ungebremst weiterpendelt.",
+        "hints": ["Welche Flussänderung erfährt die Scheibe beim Ein- und Austauchen?", "Was bewirken Schlitze für den Weg der Wirbelströme?"],
+        "model": "1. Taucht die volle Aluminiumscheibe in das Magnetfeld ein, ändert sich der magnetische Fluss in ihr ständig. 2. Durch Induktion entstehen ausgedehnte Wirbelströme, deren Magnetfeld nach der Lenz’schen Regel der Bewegung entgegenwirkt und sie stark bremst. 3. Bei der geschlitzten Scheibe sind diese großen Strombahnen durch Luftspalte unterbrochen; die Wirbelströme bleiben winzig und die Bremskraft fällt fast weg.",
+        "criteria": ["Flussänderung beim Ein-/Austauchen benannt", "Lenz’sche Regel auf Wirbelströme angewendet", "Wirkung der Schlitze auf Stromkreise erklärt"]
+      },
+      "2": {
+        "prompt": "Ein Smartphone wird auf eine kabellose Ladestation gelegt. Erkläre kausal die Funktionsweise, beurteile zwei Vor- und Nachteile gegenüber dem Laden per Kabel und nenne ein Kriterium, woran du verlässliche technische Fachquellen erkennst.",
+        "hints": ["Welche Rolle spielen Sender- und Empfängerspule?", "Denke an Verschleiß vs. Wirkungsgrad"],
+        "model": "In der Ladestation fließt ein hochfrequenter Wechselstrom durch eine Sendespule; das erzeugte magnetische Wechselfeld durchdringt das Gehäuse und induziert in der Empfängerspule des Smartphones eine Wechselspannung, die gleichgerichtet den Akku lädt. Vorteil ist der Schutz vor Buchsenverschleiß und Feuchtigkeit; Nachteil sind höhere Streuverluste und stärkere Erwärmung gegenüber dem Kabel. Vertrauenswürdige Quellen (z. B. Hochschulskripte, Herstellerdatenblätter, BfS) nennen physikalische Parameter, Messbedingungen und verschweigen keine Wirkungsgradverluste.",
+        "criteria": ["Induktionsprinzip zwischen Sender- und Empfängerspule kausal erklärt", "Vor- und Nachteile sachlich abgewogen", "Qualitätskriterium für Fachquellen benannt"]
+      }
+    },
+    "model": "eddybrake"
+  },
+  {
+    "id": "in-schwingkreis",
+    "lb": 2,
+    "title": "Elektromagnetischer Schwingkreis und Thomson-Gleichung",
+    "period": "Ph12 · Lernbereich 2 · gA & eA",
+    "intro": "Wie tauschen Kondensator und Spule periodisch Energie aus, und welche Formel legt die Frequenz fest?",
+    "tracks": ["gA", "eA"],
+    "paragraphs": [
+      "Verbindest du einen geladenen Kondensator der Kapazität C über einen Schalter mit einer Spule der Induktivität L (idealerweise ohne Widerstand), entsteht ein geschlossener elektromagnetischer Schwingkreis. Zu Beginn (t = 0) steckt die gesamte Energie im elektrischen Feld des Kondensators: W_ges = 0,5 · C · U₀², und die Stromstärke ist I = 0. Nach dem Schließen fließt ein Entladestrom durch die Spule und baut deren Magnetfeld auf. Bei t = T/4 ist der Kondensator vollständig entladen (U = 0), aber durch die Selbstinduktion fließt der maximale Strom Î weiter: Jetzt steckt die gesamte Energie im Magnetfeld der Spule (W_ges = 0,5 · L · Î²).",
+      "Danach treibt die Selbstinduktionsspannung der Spule den Strom in derselben Richtung weiter und lädt den Kondensator mit umgekehrter Polung wieder auf (t = T/2: U = −U₀, I = 0). Anschließend schwingt der Vorgang in Gegenrichtung zurück (t = 3T/4: maximaler Gegenstrom −Î), bis nach einer Periodendauer T der Ausgangszustand wieder erreicht ist. Dieser Vorgang ähnelt genau einem Federpendel, bei dem potentielle Spannenergie und kinetische Bewegungsenergie periodisch ineinander übergehen. Aus dem Energieerhaltungssatz folgt zudem 0,5 · C · U₀² = 0,5 · L · Î², also Î = U₀ · √(C / L). Für die Periodendauer gilt die berühmte Thomson-Gleichung: T = 2π · √(L · C) und f₀ = 1 / (2π · √(L · C)).",
+      "Beispiel: Ein Schwingkreis aus L = 50 mH = 0,05 H und C = 10 µF = 10⁻⁵ F hat die Periodendauer T = 2π · √(0,05 · 10⁻⁵) s ≈ 4,443 ms und die Eigenfrequenz f₀ = 1 / T ≈ 225,1 Hz. Lädt man den Kondensator zu Beginn auf U₀ = 10 V, beträgt die gespeicherte Gesamtenergie W_ges = 0,5 · 10⁻⁵ F · 100 V² = 0,5 mJ. Beim Nulldurchgang der Spannung erreicht die Stromstärke ihr Maximum Î = 10 V · √(10⁻⁵ F / 0,05 H) ≈ 0,141 A. Im Schülerexperiment beobachtest du diese Kurven mithilfe eines computergestützten Messwerterfassungssystems und prüfst den Einfluss von L und C auf T."
+    ],
+    "takeaway": "Im freien ungedämpften Schwingkreis wechseln elektrische Feldenergie (0,5·C·U²) und magnetische Feldenergie (0,5·L·I²) periodisch mit T = 2π · √(L · C).",
+    "formulas": ["T = 2π · √(L · C)", "f₀ = 1 / (2π · √(L · C))", "W_ges = 0,5 · C · U₀² = 0,5 · L · Î²"],
+    "sourceIds": ["lp", "os-rlc"],
+    "quiz": {
+      "question": "Wie lautet die Thomson’sche Schwingungsgleichung für die Periodendauer T eines ungedämpften elektromagnetischen LC-Schwingkreises?",
+      "answer": "T = 2π · √(L · C), sodass Eigenfrequenz f₀ = 1 / (2π · √(L · C)) ist.",
+      "wrong": [
+        "T = 2π · √(L / C).",
+        "T = 2π · L · C."
+      ],
+      "explanation": "Sowohl größere Induktivität L als auch größere Kapazität C verlängern den Ladevorgang bzw. die Trägheit, sodass T mit √(L·C) wächst."
+    },
+    "workshop": {
+      "kind": "timeline",
+      "title": "Eine volle Schwingung im LC-Kreis verfolgen",
+      "instruction": "Ordne die vier Zeitpunkte einer Periode von t = 0 bis t = 3T/4 in die richtige Reihenfolge.",
+      "categories": ["t = 0", "t = T / 4", "t = T / 2", "t = 3T / 4"],
+      "entries": [
+        { "text": "Kondensator voll geladen (+U₀), I = 0; gesamte Energie im E-Feld.", "target": 0, "feedback": "Startpunkt: W_el maximal, W_mag = 0." },
+        { "text": "Kondensator entladen (U = 0), maximaler Strom +Î; gesamte Energie im B-Feld.", "target": 1, "feedback": "Selbstinduktion verhindert einen sofortigen Stopp des Stroms." },
+        { "text": "Kondensator umgepolt voll geladen (−U₀), I = 0; Energie wieder im E-Feld.", "target": 2, "feedback": "Nach einer halben Periode ist die Polung exakt umgekehrt." },
+        { "text": "Kondensator wieder entladen (U = 0), maximaler Gegenstrom −Î; Energie im B-Feld.", "target": 3, "feedback": "Danach fließt der Strom zurück in Richtung Ausgangszustand bei t = T." }
+      ],
+      "conclusion": "Während einer Periode T wechselt die Energie zweimal komplett vom Kondensator in die Spule und wieder zurück."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Schwingkreis besitzt L = 40 mH und C = 10 µF; der Kondensator wird an U₀ = 12 V geladen. Berechne die Eigenfrequenz f₀, die Periodendauer T sowie mithilfe der Energieerhaltung den Maximalstrom Î.",
+        "hints": ["T = 2π · √(L · C), f₀ = 1 / T", "0,5 · C · U₀² = 0,5 · L · Î²"],
+        "model": "Es gilt T = 2π · √(0,04 H · 10 · 10⁻⁶ F) = 2π · √(4 · 10⁻⁷) ≈ 3,974 ms und f₀ = 1 / T ≈ 251,6 Hz. Die Energie beträgt W_ges = 0,5 · 10⁻⁵ · 144 = 0,72 mJ. Daraus folgt Î = U₀ · √(C / L) = 12 · √(10⁻⁵ / 0,04) = 12 · √(2,5 · 10⁻⁴) ≈ 0,190 A.",
+        "criteria": ["Periodendauer ≈ 3,97 ms und Frequenz ≈ 251,6 Hz berechnet", "Energiebilanz 0,5·C·U₀² = 0,5·L·Î² angesetzt", "Maximalstrom ≈ 0,190 A richtig bestimmt"]
+      },
+      "2": {
+        "prompt": "Plane ein Experiment mit computergestützter Messwerterfassung, um die Hypothese T ∝ √C am LC-Schwingkreis zu überprüfen. Welche Größe hältst du fest, welche Diagrammachsen wählst du zur Überprüfung?",
+        "hints": ["Wie misst du U_C(t) ohne den Schwingkreis zu stark zu dämpfen?", "Was ergibt eine Auftragung von T² gegen C?"],
+        "model": "Man hält die Induktivität L konstant und tauscht nacheinander geeichte Kondensatoren verschiedener Kapazität C (z. B. 1 µF bis 20 µF) aus, die jeweils auf dieselbe Spannung aufgeladen werden. Ein hochohmiger Spannungssensor misst U_C(t) am Kondensator; aus mehreren Perioden liest man die gemittelte Periodendauer T ab. Trägt man T² über C auf, muss gemäß T² = 4π²·L · C eine Ursprungsgerade entstehen.",
+        "criteria": ["Variierte (C) und konstant gehaltene Größe (L) klar genannt", "Hochohmiges Messverfahren begründet", "Linearisierung (T² über C) zur Prüfung der Hypothese vorgeschlagen"]
+      }
+    },
+    "model": "lc",
+    "calculation": "lc"
+  },
+  {
+    "id": "in-schwingkreis-dgl",
+    "lb": 2,
+    "title": "Differentialgleichung des Schwingkreises und Analogie (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Warum beschreiben Federpendel und LC-Kreis exakt dieselbe Differentialgleichung?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Beim Federpendel gilt für kleine Reibung das lineare Kraftgesetz F(x) = −D · x, das nach Newton m · ẍ = −D · x auf die Differentialgleichung ẍ(t) + (D / m) · x(t) = 0 führt. Genau dieses lineare Rückstellgesetz ist die Bedingung für eine harmonische, sinusförmige Schwingung. Im idealen elektromagnetischen Schwingkreis gilt nach der Maschenregel U_L + U_C = 0. Mit U_C = Q / C, U_L = L · dI/dt und I = dQ/dt = Q̇ wird daraus L · Q̈(t) + Q(t) / C = 0, also Q̈(t) + (1 / (L·C)) · Q(t) = 0.",
+      "Vergleicht man beide Differentialgleichungen Glied für Glied, erkennst du eine perfekte strukturelle Analogie: Die Ladung Q entspricht der Auslenkung x, die Stromstärke I = Q̇ der Geschwindigkeit v = ẋ, die Induktivität L der trägen Masse m und der Kehrwert 1/C der Federhärte D. Durch Einsetzen der Sinusfunktion Q(t) = Q₀ · cos(ω₀ · t) erhältst du Q̈(t) = −ω₀² · Q(t), woraus sofort ω₀² = 1 / (L·C) und damit erneut die Thomson-Gleichung T = 2π / ω₀ = 2π · √(L·C) folgt. Solche mathematischen Analogien ermöglichen es, Erkenntnisse aus der Mechanik direkt auf die Elektrizitätslehre (und sogar auf molekulare Bindungen) zu übertragen.",
+      "Beispiel: Ein Federpendel mit m = 0,4 kg und D = 40 N/m hat ω₀ = √(40 / 0,4) = 10 1/s und die Periodendauer T = 2π / 10 ≈ 0,628 s. Ein LC-Schwingkreis mit L = 0,4 H und C = 25 mF (so gewählt, dass 1/C = 40 F⁻¹ ist) besitzt exakt dieselben Koeffizienten in der Differentialgleichung, dieselbe Kreisfrequenz ω₀ = 10 1/s und dieselbe Periodendauer T ≈ 0,628 s."
+    ],
+    "takeaway": "Das lineare Rückstellgesetz liefert die DGL ẍ + (D/m)·x = 0 bzw. Q̈ + Q/(L·C) = 0; Q ↔ x, I ↔ v, L ↔ m und 1/C ↔ D bilden eine exakte Analogie.",
+    "formulas": ["m · ẍ + D · x = 0 ↔ L · Q̈ + Q / C = 0", "ω₀ = √(D / m) ↔ ω₀ = 1 / √(L · C)", "Q(t) = Q₀ · cos(ω₀ · t)"],
+    "sourceIds": ["lp-ea", "os-rlc"],
+    "quiz": {
+      "question": "Welche Größe im elektromagnetischen LC-Schwingkreis entspricht in der Differentialgleichung der trägen Masse m des Federpendels?",
+      "answer": "Die Induktivität L der Spule, weil sie Änderungen des Stroms (dI/dt) entgegenwirkt wie m Änderungen der Geschwindigkeit (dv/dt).",
+      "wrong": [
+        "Die Kapazität C des Kondensators.",
+        "Die maximale Spannung U₀ am Kondensator."
+      ],
+      "explanation": "In m·ẍ + D·x = 0 steht m vor der zweiten Zeitableitung ẍ genau wie L in L·Q̈ + Q/C = 0."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mechanik und Elektrodynamik paaren",
+      "instruction": "Ordne jedem mechanischen Begriff die passende elektromagnetische Entsprechung zu.",
+      "categories": [
+        "Entspricht L (Trägheit)",
+        "Entspricht 1/C (Rückstellung)",
+        "Entspricht Q bzw. I (Zustand)"
+      ],
+      "entries": [
+        { "text": "Masse m des Pendelkörpers.", "target": 0, "feedback": "L · dI/dt ↔ m · dv/dt." },
+        { "text": "Federhärte D.", "target": 1, "feedback": "1/C · Q ↔ D · x; große Kapazität entspricht einer weichen Feder." },
+        { "text": "Auslenkung x(t).", "target": 2, "feedback": "x(t) ↔ Q(t) = C · U_C(t)." },
+        { "text": "Geschwindigkeit v(t) und kinetische Energie 0,5·m·v².", "target": 2, "feedback": "v(t) ↔ I(t) und magnetische Energie 0,5·L·I²." }
+      ],
+      "conclusion": "Wer die DGL eines harmonischen Oszillators beherrscht, löst mechanische und elektrische Schwingungen mit demselben Handwerkszeug."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Setze Q(t) = Q₀ · cos(ω₀ · t) zweimal abgeleitet in L · Q̈ + Q / C = 0 ein und leite daraus schrittweise die Thomson-Formel T = 2π · √(L · C) her.",
+        "hints": ["Q̇ = −Q₀ · ω₀ · sin(ω₀ · t)", "Zweite Ableitung Q̈ bilden und nach ω₀ auflösen"],
+        "model": "Die erste Ableitung ist Q̇(t) = −Q₀ · ω₀ · sin(ω₀ · t), die zweite Q̈(t) = −Q₀ · ω₀² · cos(ω₀ · t) = −ω₀² · Q(t). Einsetzen in die DGL liefert (−L · ω₀² + 1/C) · Q(t) = 0. Damit dies für alle t gilt, muss ω₀² = 1 / (L·C) sein. Mit T = 2π / ω₀ folgt T = 2π · √(L · C).",
+        "criteria": ["Zweite Ableitung mit Vorzeichen und Faktor ω₀² richtig gebildet", "Klammerausdruck gleich null gesetzt", "Thomson-Gleichung T = 2π·√(L·C) sauber abgeleitet"]
+      },
+      "2": {
+        "prompt": "Warum schwingt ein Fadenpendel nur bei kleinen Auslenkwinkeln nahezu harmonisch, ein idealer Plattenkondensator-LC-Kreis aber auch bei hoher Spannung streng harmonisch? Beziehe das lineare Kraftgesetz ein.",
+        "hints": ["Wie hängt die Rückstellkraft beim Fadenpendel von φ ab (sin φ vs. φ)?", "Wie hängt die Spannung U_C = Q / C beim Kondensator von Q ab?"],
+        "model": "Beim Fadenpendel ist die Rückstellkraft F = −m·g·sin φ nur für kleine Winkel φ ≈ sin φ linear zur Auslenkung. Bei großen Winkeln weicht sin φ nach unten ab, die Schwingung ist nicht mehr streng harmonisch. Im idealen LC-Kreis gilt dagegen U_C = (1/C) · Q exakt linear für jede Spannung unterhalb des Durchschlags, sodass das lineare Rückstellgesetz exakt erfüllt bleibt. Genau diese Übertragung zeigt die Generalisierbarkeit der DGL-Modellierung – und ihre Grenzen.",
+        "criteria": ["Abweichung sin φ ≠ φ bei großen Winkeln genannt", "Exakte Linearität U_C ∝ Q im idealen Kondensator begründet", "Generalisierbarkeit und Modellgrenzen reflektiert"]
+      }
+    },
+    "model": "lcanalogy",
+    "calculation": "lcanalogy"
+  },
+  {
+    "id": "in-daempfung",
+    "lb": 2,
+    "title": "Gedämpfte Schwingungen und Abklingverhalten (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Wie klingen mechanische und elektrische Schwingungen ab, wenn Reibung oder Widerstand Energie entziehen?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Reale Schwingungen verlieren in jedem Zyklus einen Teil ihrer Energie – in der Mechanik durch geschwindigkeitsproportionale Reibung (F_R = −k · v, z. B. im Stoßdämpfer oder bei der Wirbelstrombremse), im elektrischen Schwingkreis durch den Ohm’schen Widerstand R (U_R = R · I). In der Differentialgleichung erscheint deshalb ein zusätzlicher Dämpfungsterm mit der ersten Zeitableitung: m · ẍ + k · ẋ + D · x = 0 bzw. L · Q̈ + R · Q̇ + Q / C = 0.",
+      "Für schwache Dämpfung (Schwingfall) lautet die aus Fachtexten erschließbare Lösung y(t) = A₀ · e^(−δ · t) · cos(ω_d · t). Dabei beschreibt die Abklingkonstante δ = k / (2·m) bzw. δ = R / (2·L) die Geschwindigkeit des exponentiellen Abfalls der Einhüllenden ±A₀ · e^(−δ · t). Die gedämpfte Kreisfrequenz ω_d = √(ω₀² − δ²) liegt etwas unter der ungedämpften Kreisfrequenz ω₀; bei geringer Dämpfung bleibt die Periodendauer T_d = 2π / ω_d also beinahe konstant. Technische Anwendungen nutzen Dämpfung gezielt, etwa bei Stoßdämpfern im Auto oder Drehspulmesswerken, damit das System schnell abklingt statt endlos nachzuschwingen.",
+      "Beispiel: Eine gedämpfte Schwingung mit Startamplitude A₀ = 4 cm, Eigenfrequenz f₀ = 2 Hz (ω₀ ≈ 12,57 1/s) und Abklingkonstante δ = 0,5 1/s besitzt nach t = 2 s nur noch die maximale Auslenkung A(2 s) = 4 cm · e^(−0,5 · 2) = 4 cm · e⁻¹ ≈ 1,47 cm. Nach jeweils einer Halbwertszeit t_H = ln 2 / δ ≈ 1,39 s halbiert sich die Amplitude. Die gedämpfte Kreisfrequenz ω_d = √(12,57² − 0,5²) ≈ 12,56 1/s unterscheidet sich hier um weniger als 0,1 % von ω₀."
+    ],
+    "takeaway": "Bei geschwindigkeitsproportionaler Dämpfung sinkt die Amplitude exponentiell als Einhüllende A(t) = A₀ · e^(−δ · t) mit δ = k / (2·m) bzw. δ = R / (2·L).",
+    "formulas": ["L · Q̈ + R · Q̇ + Q / C = 0", "y(t) = A₀ · e^(−δ · t) · cos(ω_d · t)", "δ = R / (2·L) bzw. δ = k / (2·m)"],
+    "sourceIds": ["lp-ea", "os-damped"],
+    "quiz": {
+      "question": "Wie verändert sich die Abklingkonstante δ = R / (2·L) in einem gedämpften RLC-Schwingkreis, wenn du den Widerstand R verdoppelst?",
+      "answer": "δ verdoppelt sich, die Schwingung klingt doppelt so schnell ab (die Halbwertszeit der Amplitude halbiert sich).",
+      "wrong": [
+        "δ halbiert sich, sodass die Schwingung länger anhält.",
+        "δ bleibt unverändert, nur die Startamplitude halbiert sich."
+      ],
+      "explanation": "Wegen δ = R / (2·L) ist die Abklingkonstante direkt proportional zu R; je größer der Widerstand, desto schneller wird Feldenergie in Wärme umgewandelt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Mechanische und elektrische Dämpfung zuordnen",
+      "instruction": "Ordne jede Größe oder Beobachtung dem passenden Zusammenhang bei gedämpften Schwingungen zu.",
+      "categories": [
+        "Mechanisches System (m, k, D)",
+        "Elektromagnetischer Kreis (L, R, C)",
+        "Verlauf der Amplitude"
+      ],
+      "entries": [
+        { "text": "Geschwindigkeitsproportionale Reibungskraft F_R = −k · v entzieht Energie.", "target": 0, "feedback": "Führt auf den Term k · ẋ in der DGL." },
+        { "text": "Ohmscher Widerstand R erwärmt sich durch den Strom I = Q̇.", "target": 1, "feedback": "Führt auf den Term R · Q̇ in der DGL." },
+        { "text": "Die Einhüllende fällt nach einer Exponentialfunktion e^(−δ·t).", "target": 2, "feedback": "In gleichen Zeiten sinkt die Amplitude um denselben Prozentsatz." },
+        { "text": "Erreicht R genau den kritischen Widerstand (δ = ω₀), entsteht der aperiodische Grenzfall ohne Überschwingen.", "target": 1, "feedback": "Bei δ = ω₀ kehrt das System am schnellsten ohne Schwingung in die Ruhelage zurück; wächst R darüber hinaus (δ > ω₀), entsteht der langsamere Kriechfall." }
+      ],
+      "conclusion": "Mechanischer Stoßdämpfer und elektrischer RLC-Kreis gehorchen exakt derselben Dämpfungsmathematik."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Schwingung startet bei A₀ = 6 cm und sinkt nach t = 4 s auf eine Amplitude von 1,5 cm. Berechne die Abklingkonstante δ sowie die Halbwertszeit der Amplitude.",
+        "hints": ["1,5 / 6 = 0,25 = (0,5)²", "Wie viele Halbwertszeiten liegen in 4 s?"],
+        "model": "Die Amplitude hat sich auf ein Viertel (0,25 = 0,5²) verringert; in 4 s liegen also genau zwei Halbwertszeiten, somit ist t_H = 2 s. Daraus folgt δ = ln(2) / 2 s ≈ 0,347 1/s. (Probe: 6 · e^(−0,3466 · 4) = 1,50 cm.)",
+        "criteria": ["Halbwertszeit t_H = 2 s erkannt", "Abklingkonstante δ ≈ 0,347 1/s korrekt berechnet", "Rechnerische Probe schlüssig durchgeführt"]
+      },
+      "2": {
+        "prompt": "Entwirf einen kurzen Informationstext für Interessierte ohne Physik-Leistungskurs, der erklärt, wie ein Auto-Stoßdämpfer (Schwingungsdämpfer) mithilfe gedämpfter Schwingungen für sichere Bodenhaftung sorgt.",
+        "hints": ["Welche Aufgabe hat die Feder und welche der Dämpfer?", "Warum wäre weder gar keine Dämpfung noch eine steife Stange gut?"],
+        "model": "Die Feder am Autorad fängt Schlaglöcher weich ab, würde allein aber nach jeder Bodenwelle sekundenlang nachwippen, sodass die Reifen den Kontakt zur Straße verlieren könnten. Der Öldruck-Stoßdämpfer bremst diese Bewegung gezielt ab: Je schneller das Rad einfedert, desto stärker drückt ein Kolben Öl durch enge Ventile und wandelt die Schwingungsenergie in Wärme um. Ideal abgestimmt schwingt das Auto nach einem Stoß genau ein einziges Mal zügig und sicher zurück in die Ruhelage, ohne hart zu poltern oder nachzuschaukeln.",
+        "criteria": ["Zusammenspiel von Feder (Speicher) und Dämpfer (Energiewandler) verständlich erklärt", "Ohne Fachjargon (adressatengerecht) formuliert", "Begründung des optimalen Abklingverhaltens gegeben"]
+      }
+    },
+    "model": "damped",
+    "calculation": "damped"
+  },
+  {
+    "id": "in-resonanz",
+    "lb": 2,
+    "title": "Erzwungene Schwingungen und Resonanz (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Wann schaukelt sich ein mechanisches oder elektrisches System zu riesigen Amplituden auf, und wie eilt es dem Erreger nach?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Wird ein schwingungsfähiges System (Eigenfrequenz f₀) von außen periodisch mit der Erregerfrequenz f angeregt – beim Federpendel durch einen Motor, beim Schwingkreis durch einen Frequenzgenerator –, stellt sich nach kurzer Einschwingzeit eine stationäre erzwungene Schwingung genau mit der Erregerfrequenz f ein. Ihre Amplitude A und die Phasenverschiebung φ zwischen Erreger und Oszillator hängen charakteristisch vom Verhältnis f / f₀ und von der Dämpfung ab.",
+      "Ist die Erregerfrequenz viel kleiner als die Eigenfrequenz (f ≪ f₀), folgt der Oszillator dem Antrieb beinahe unverzögert und in Phase (φ ≈ 0°). Nähert sich die Erregerfrequenz der Eigenfrequenz f₀, wächst die Amplitude stark an und erreicht bei geringer Dämpfung ihr Maximum bei f ≈ f₀ (Resonanz). Genau im Resonanzfall beträgt die Phasenverschiebung φ = 90° (π/2): Der Erreger drückt immer dann in Bewegungsrichtung, wenn die Geschwindigkeit am größten ist, und pumpt maximal Energie in den Oszillator. Oberhalb der Eigenfrequenz (f ≫ f₀) kann die Trägheit (m bzw. L) nicht mehr folgen: Der Oszillator schwingt gegenphasig (φ → 180°) mit immer kleinerer Amplitude.",
+      "Beispiel: Ein Schwingkreis aus L = 100 mH = 0,1 H soll bei f₀ = 400 Hz in Resonanz sein. Dafür brauchst du die Kapazität C = 1 / (4π² · f₀² · L) = 1 / (4π² · 160.000 · 0,1) ≈ 1,583 µF. Senkst du die Dämpfung (kleinerer Widerstand R), steigt der Peak in der Resonanzkurve hoch und schmal an – so selektiert ein Radioempfänger genau einen einzigen Radiosender aus vielen Frequenzen heraus, während Bauwerke wie Brücken unerwünschte Resonanzen durch Dämpfer verhindern müssen."
+    ],
+    "takeaway": "Bei Resonanz (f ≈ f₀) erreicht die Amplitude ihr Maximum und der Oszillator eilt dem Erreger um 90° nach; geringere Dämpfung erhöht und verschmälert die Resonanzkurve.",
+    "formulas": ["Resonanzbedingung (schwache Dämpfung): f ≈ f₀", "Phasenverschiebung bei f = f₀: φ = 90°", "f ≪ f₀: φ ≈ 0° · f ≫ f₀: φ ≈ 180°"],
+    "sourceIds": ["lp-ea", "os-resonance"],
+    "quiz": {
+      "question": "Welche Phasenverschiebung hat ein Oszillator gegenüber einer viel schnelleren Erregerschwingung (f ≫ f₀)?",
+      "answer": "Rund 180° (gegenphasig): Wenn der Erreger nach oben zieht, bewegt sich die träge Masse bzw. der Strom gerade nach unten.",
+      "wrong": [
+        "0° (völlig gleichphasig).",
+        "Exakt 90° unabhängig von der Erregerfrequenz."
+      ],
+      "explanation": "Bei tiefen Frequenzen folgt das System in Phase (0°), bei Resonanz um 90° verzögert und weit oberhalb der Eigenfrequenz gegenphasig (180°)."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Drei Frequenzbereiche der Resonanzkurve",
+      "instruction": "Ordne jede Beobachtung dem passenden Frequenzbereich gegenüber f₀ zu.",
+      "categories": [
+        "f ≪ f₀ (unterhalb Resonanz)",
+        "f ≈ f₀ (Resonanzfall)",
+        "f ≫ f₀ (oberhalb Resonanz)"
+      ],
+      "entries": [
+        { "text": "Oszillator und Antrieb bewegen sich praktisch gleichphasig (φ ≈ 0°).", "target": 0, "feedback": "Langsame Anregung lässt dem System Zeit zum Folgen." },
+        { "text": "Maximale Energieübertragung; Phasenverschiebung beträgt 90°.", "target": 1, "feedback": "Im Resonanzfall ist das Amplitudenmaximum erreicht." },
+        { "text": "Amplitude bleibt sehr klein und eilt dem Antrieb um fast 180° nach.", "target": 2, "feedback": "Die Trägheit verhindert das Mitkommen bei schnellen Wechseln." },
+        { "text": "Ein kleinerer Widerstand R macht den Ausschlag genau hier besonders hoch.", "target": 1, "feedback": "Schwache Dämpfung lässt die Resonanzüberhöhung stark anwachsen." }
+      ],
+      "conclusion": "Sowohl Amplitude als auch Phasenverschiebung kennzeichnen eindeutig, auf welcher Seite der Eigenfrequenz du anregst."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Schwingkreis enthält eine Spule mit L = 250 mH. Auf welche Kapazität C in Nanofarad musst du den Drehkondensator einstellen, um bei der Anregungsfrequenz f = 1.000 Hz Resonanz zu erhalten?",
+        "hints": ["f₀ = 1 / (2π · √(L · C)) nach C umstellen", "1 nF = 10⁻⁹ F"],
+        "model": "Aus f₀ = 1 / (2π · √(L · C)) folgt C = 1 / (4π² · f₀² · L) = 1 / (4π² · 1.000² · 0,25) ≈ 1,013 · 10⁻⁷ F = 101,3 nF.",
+        "criteria": ["Thomson-Gleichung korrekt nach C umgestellt", "Einheiten fehlerfrei verrechnet", "Ergebnis ≈ 101,3 nF richtig angegeben"]
+      },
+      "2": {
+        "prompt": "Vergleiche anhand der Analogie zwischen mechanischem Federpendel und elektrischem Schwingkreis zwei experimentelle Resonanzkurven für kleine und große Dämpfung. Was verändert sich bei der Frequenz des Maximums und bei der Schärfe?",
+        "hints": ["Vergleiche Höhe und Breite der Kurve", "Bleibt die Resonanzfrequenz bei starker Dämpfung exakt bei f₀?"],
+        "model": "Analog zur Reibung am Federpendel entspricht im Schwingkreis ein größerer Widerstand R einer stärkeren Dämpfung. Bei kleiner Dämpfung entsteht ein hohes, schmales Resonanzmaximum nahe f₀, und die Phase springt um f₀ herum steil von 0° auf 180°. Mit stärkerer Dämpfung sinkt das Maximum ab, die Resonanzkurve wird deutlich breiter, der Phasenübergang verläuft flacher und die Maximalamplitude verschiebt sich leicht zu etwas tieferen Frequenzen unterhalb von f₀.",
+        "criteria": ["Analogie Reibung ↔ Widerstand benannt", "Höhe, Breite und Phasenverlauf verglichen", "Leichte Verschiebung der Resonanzfrequenz bei starker Dämpfung erwähnt"]
+      }
+    },
+    "model": "resonance",
+    "calculation": "resonance"
+  },
+  {
+    "id": "in-zeiger",
+    "lb": 2,
+    "title": "Zeigerdiagramme für Wechselstromgrößen (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Wie übersetzt ein rotierender Pfeil Sinuswellen und Phasenverschiebungen in einfache Geometrie?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Sinusförmige Spannungen u(t) = Û · sin(ω · t) und Stromstärken i(t) = Î · sin(ω · t + φ) lassen sich besonders übersichtlich als Zeiger darstellen. Ein Zeiger ist ein Vektor der Länge Û (bzw. Î), der vom Koordinatenursprung aus mit der Kreisfrequenz ω = 2π · f im Gegenuhrzeigersinn rotiert. Die senkrechte Projektion (y-Komponente) des rotierenden Zeigers liefert in jedem Augenblick exakt den Momentanwert u(t) bzw. i(t).",
+      "Liegt ein rein Ohm’scher Widerstand R an einer Wechselspannung u(t) an, gilt zu jedem Zeitpunkt das Ohm’sche Gesetz i(t) = u(t) / R = (Û / R) · sin(ω · t). Stromstärke und Spannung erreichen gleichzeitig ihre Maxima und Nulldurchgänge: Sie sind in Phase (φ = 0°), beide Zeiger rotieren deckungsgleich übereinander. Weil sich zwei Zeiger fester Frequenz ω gleich schnell drehen, bleibt ihr Winkelunterschied φ konstant – du kannst ein Zeigerdiagramm deshalb als Momentaufnahme zu einem beliebigen Zeitpunkt (meist auf der waagrechten Bezugsachse) zeichnen und wie gewöhnliche Vektoren addieren.",
+      "Beispiel: Ein Wechselstromgenerator liefert die Scheitelspannung Û = 10 V (Effektivwert U_eff = 10 V / √2 ≈ 7,07 V) bei einer Frequenz f = 2 Hz (ω = 4π ≈ 12,57 1/s). Nach t = 50 ms = 0,05 s hat sich der Zeiger um den Winkel ω · t = 4π · 0,05 = 0,2π rad = 36° gedreht. Der zugehörige Momentanwert auf der senkrechten Achse beträgt u(0,05 s) = 10 V · sin(36°) ≈ 5,88 V."
+    ],
+    "takeaway": "Im Zeigerdiagramm rotiert ein Pfeil der Länge Û mit Kreisfrequenz ω im Gegenuhrzeigersinn; seine y-Projektion ergibt u(t), und beim Ohm’schen Widerstand liegen U- und I-Zeiger in Phase.",
+    "formulas": ["u(t) = Û · sin(ω · t)", "Ohm’scher Widerstand: φ = 0°, Î = Û / R", "U_eff = Û / √2"],
+    "sourceIds": ["lp-ea", "os-reactance"],
+    "quiz": {
+      "question": "Wie stehen im Zeigerdiagramm eines rein Ohm’schen Widerstands R der Spannungszeiger U und der Stromzeiger I zueinander?",
+      "answer": "Sie zeigen genau in dieselbe Richtung (Phasenverschiebung φ = 0°), weil i(t) = u(t) / R direkt proportional zu u(t) ist.",
+      "wrong": [
+        "Der Stromzeiger eilt dem Spannungszeiger immer um 90° voraus.",
+        "Beide Zeiger stehen im rechten Winkel aufeinander, weil R Energie verbraucht."
+      ],
+      "explanation": "Ein idealer Ohm’scher Widerstand speichert keine Feldenergie; Stromstärke und Spannung erreichen ihre Spitzen und Nulldurchgänge stets gleichzeitig."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Zeigerposition und Sinuswert verknüpfen",
+      "instruction": "Ordne jeden Drehwinkel ω·t (gegen die +x-Achse im Gegenuhrzeigersinn) dem richtigen Momentanwert u(t) zu.",
+      "categories": [
+        "u(t) = 0",
+        "u(t) = +Û (Maximum)",
+        "u(t) = −Û (Minimum)"
+      ],
+      "entries": [
+        { "text": "Zeiger liegt bei 0° waagrecht nach rechts.", "target": 0, "feedback": "sin(0°) = 0." },
+        { "text": "Zeiger zeigt bei 90° senkrecht nach oben.", "target": 1, "feedback": "sin(90°) = +1." },
+        { "text": "Zeiger zeigt bei 180° waagrecht nach links.", "target": 0, "feedback": "sin(180°) = 0." },
+        { "text": "Zeiger zeigt bei 270° senkrecht nach unten.", "target": 2, "feedback": "sin(270°) = −1." }
+      ],
+      "conclusion": "Mit dem Zeigerdiagramm überträgst du zeitliche Phasenverschiebungen direkt in geometrische Winkel."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Wechselspannung hat die Frequenz f = 50 Hz und den Effektivwert U_eff = 230 V. Berechne die Scheitelspannung Û sowie die Kreisfrequenz ω und bestimme u(t) bei t = 2,5 ms.",
+        "hints": ["Û = U_eff · √2, ω = 2π · f", "Achte im Taschenrechner auf das Bogenmaß (rad)"],
+        "model": "Die Scheitelspannung beträgt Û = 230 V · √2 ≈ 325,3 V, die Kreisfrequenz ω = 2π · 50 Hz ≈ 314,2 1/s. Zum Zeitpunkt t = 0,0025 s ergibt der Phasenwinkel ω·t = 100π · 0,0025 = π/4 (45°), also u(2,5 ms) = 325,3 V · sin(π/4) = 230 V.",
+        "criteria": ["Û ≈ 325,3 V und ω ≈ 314,2 1/s berechnet", "Winkel π/4 bzw. 45° richtig bestimmt", "Momentanwert 230 V korrekt ermittelt"]
+      },
+      "2": {
+        "prompt": "Erkläre, warum Zeigerdiagramme in der Wechselstromtechnik bequemer sind als das direkte Addieren zweier Sinusfunktionen u₁(t) + u₂(t), obwohl beide dieselbe Information enthalten.",
+        "hints": ["Was passiert bei gleicher Frequenz ω mit dem Relativwinkel zwischen zwei Zeigern?", "Wie addierst du zwei um 90° verschobene Zeiger?"],
+        "model": "Wenn alle Größen im Stromkreis dieselbe Frequenz ω besitzen, drehen sich alle Zeiger gemeinsam wie auf einer starren Drehscheibe. Der zeitlich veränderliche Anteil fällt aus der Relativlage heraus, und aus schwierigen trigonometrischen Additionstheoremen wird eine einfache geometrische Vektoraddition im rechtwinkligen Dreieck (Pythagoras und Winkelfunktionen).",
+        "criteria": ["Gemeinsame Winkelgeschwindigkeit aller Zeiger genannt", "Zeitunabhängigen Phasenwinkel hervorgehoben", "Rückführung auf einfache Vektorgeometrie (Pythagoras) erklärt"]
+      }
+    },
+    "model": "phasor",
+    "calculation": "phasor"
+  },
+  {
+    "id": "in-wechselstrom-bauteile",
+    "lb": 2,
+    "title": "Spule und Kondensator im Wechselstromkreis · Filter (eA)",
+    "period": "Ph12 · Lernbereich 2 · eA",
+    "intro": "Warum lassen Kondensatoren hohe Frequenzen leicht durch, Spulen dagegen tiefe – und wie bauen RC- und RL-Glieder Frequenzfilter?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Liegt eine Wechselspannung an einem Kondensator mit i(t) = C · du/dt, wird der Strom maximal, wenn sich u(t) am schnellsten ändert (im Nulldurchgang): Die Stromstärke eilt der Spannung am Kondensator um 90° voraus. Als Verhältnis der Scheitelwerte ergibt sich der kapazitive Blindwiderstand X_C = Û / Î = 1 / (ω · C) = 1 / (2π · f · C). Bei der Spule gilt u(t) = L · di/dt: Hier eilt die Spannung dem Strom um 90° voraus (der Strom hinkt 90° nach), und der induktive Blindwiderstand beträgt X_L = ω · L = 2π · f · L.",
+      "Schaltest du R und C (oder R und L) in Reihe, fließt durch beide Bauteile derselbe Strom I. Im Zeigerdiagramm stehen die Teilspannungen U_R (in Phase mit I) und U_C bzw. U_L (um 90° gedreht) deshalb senkrecht aufeinander. Die Gesamtspannung folgt aus dem Satz des Pythagoras: U_ges = √(U_R² + U_C²), und für den Scheinwiderstand gilt Z = √(R² + X²). Greift man die Ausgangsspannung am Kondensator ab (RC-Tiefpass), fällt bei hohen Frequenzen wegen kleinem X_C fast nichts mehr über C ab – tiefe Frequenzen passieren, hohe werden gedämpft. Vertauscht man R und C (RC-Hochpass), gelangen umgekehrt nur hohe Frequenzen nach außen. Bei der Grenzfrequenz f_g (X_C = R bzw. X_L = R) sinkt U_aus / U_ein auf 1 / √2 ≈ 70,7 %.",
+      "Beispiel: Ein RC-Tiefpass hat R = 200 Ω und C = 6 µF. Bei f = 100 Hz beträgt X_C = 1 / (2π · 100 · 6 · 10⁻⁶) ≈ 265,3 Ω und der Scheinwiderstand Z = √(200² + 265,3²) ≈ 332,2 Ω. Die Grenzfrequenz liegt bei f_g = 1 / (2π · 200 · 6 · 10⁻⁶) ≈ 132,6 Hz. Bei f = 400 Hz sinkt X_C auf rund 66,3 Ω, sodass nur noch ein kleiner Teil der Spannung am Kondensator anliegt – genau das Prinzip von Frequenzweichen in Lautsprechern und Tonfiltern."
+    ],
+    "takeaway": "Am Kondensator eilt der Strom 90° voraus (X_C = 1/(ω·C)), an der Spule 90° nach (X_L = ω·L); im Reihenkreis gilt Z = √(R² + X²) für RC- und RL-Frequenzfilter.",
+    "formulas": ["X_C = 1 / (2π · f · C)", "X_L = 2π · f · L", "Z = √(R² + X²), f_g(RC) = 1 / (2π·R·C)"],
+    "sourceIds": ["lp-ea", "os-reactance", "os-rlc"],
+    "quiz": {
+      "question": "Ein RC-Tiefpass (Ausgangsspannung über dem Kondensator C abgegriffen) wird mit immer höheren Frequenzen betrieben. Was passiert mit der Ausgangsspannung?",
+      "answer": "Sie nimmt immer weiter ab, weil X_C = 1 / (2π·f·C) bei hohen Frequenzen klein wird und fast die ganze Spannung an R abfällt.",
+      "wrong": [
+        "Sie wächst auf U_ein an, weil der Kondensator bei hohen Frequenzen sperrt.",
+        "Sie bleibt völlig unabhängig von der Frequenz gleich groß."
+      ],
+      "explanation": "Bei hohen Frequenzen lässt der Kondensator den Wechselstrom fast ungehindert durch (X_C → 0), sodass über ihm kaum Spannung abfällt."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Bauteile und Filtertypen im Wechselstrom zuordnen",
+      "instruction": "Ordne jede Aussage dem richtigen Bauteil oder Filter zu.",
+      "categories": [
+        "Kondensator / RC-Glied",
+        "Spule / RL-Glied",
+        "Scheinwiderstand Z im Zeigerdiagramm"
+      ],
+      "entries": [
+        { "text": "Strom eilt der Spannung um 90° voraus; Widerstand X_C sinkt mit steigender Frequenz.", "target": 0, "feedback": "Aus i = C · du/dt und X_C = 1/(ω·C)." },
+        { "text": "Spannung eilt dem Strom um 90° voraus; Widerstand X_L wächst mit steigender Frequenz.", "target": 1, "feedback": "Aus u = L · di/dt und X_L = ω·L." },
+        { "text": "Wegen 90°-Phasenverschiebung addierst du R und X über die Hypotenuse √(R² + X²).", "target": 2, "feedback": "Das Zeigerdreieck der Teilspannungen ist rechtwinklig." },
+        { "text": "Ausgang über dem Widerstand R bei Reihenschaltung mit L dämpft hohe Frequenzen (RL-Tiefpass).", "target": 1, "feedback": "Bei hohem f sperrt L mit großem X_L, an R kommt wenig an." }
+      ],
+      "conclusion": "Mit R, C und L formst du gezielt Frequenzgänge für Audio-Frequenzweichen, Netzteile oder Messfilter."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Eine Spule mit vernachlässigbarem Drahtwiderstand hat L = 150 mH und liegt in Reihe mit R = 120 Ω bei f = 150 Hz. Berechne X_L, den Scheinwiderstand Z und die Grenzfrequenz f_g des RL-Glieds.",
+        "hints": ["X_L = 2π · f · L, Z = √(R² + X_L²)", "Bei der Grenzfrequenz gilt X_L = R ⇒ f_g = R / (2π · L)"],
+        "model": "Es ist X_L = 2π · 150 Hz · 0,15 H ≈ 141,4 Ω. Der Scheinwiderstand beträgt Z = √(120² + 141,4²) ≈ 185,4 Ω. Die Grenzfrequenz, bei der X_L = R gilt, liegt bei f_g = 120 Ω / (2π · 0,15 H) ≈ 127,3 Hz.",
+        "criteria": ["Induktiven Blindwiderstand ≈ 141,4 Ω richtig berechnet", "Scheinwiderstand ≈ 185,4 Ω korrekt ermittelt", "Grenzfrequenz ≈ 127,3 Hz bestimmt"]
+      },
+      "2": {
+        "prompt": "Zeige anhand der differentiellen Beziehung i(t) = C · du/dt, dass bei einer Sinusspannung u(t) = Û · sin(ω·t) der Strom am Kondensator genau um 90° vorauseilt und die Amplitude Î = Û · ω · C besitzt.",
+        "hints": ["Leite sin(ω·t) ab und nutze cos(ω·t) = sin(ω·t + 90°)", "Lies den Vorfaktor Î vor der Sinusfunktion ab"],
+        "model": "Mit u(t) = Û · sin(ω·t) liefert die Ableitung nach der Zeit i(t) = C · du/dt = C · Û · ω · cos(ω·t). Da cos(α) = sin(α + π/2) gilt, schreibt man i(t) = (Û · ω · C) · sin(ω·t + π/2). Der Phasenwinkel +π/2 (+90°) zeigt das Vorauseilen des Stroms an, und der Scheitelwert Î = Û · ω · C ergibt sofort den Blindwiderstand X_C = Û / Î = 1 / (ω · C).",
+        "criteria": ["Ableitung du/dt = Û·ω·cos(ωt) korrekt gebildet", "Umrechnung cos(ωt) = sin(ωt + 90°) genutzt", "Phasenvoreilung und Formel für X_C abgeleitet"]
+      }
+    },
+    "model": "acfilter",
+    "calculation": "acfilter"
+  }
+]

@@ -1,0 +1,250 @@
+[
+  {
+    "id": "ex-felder-messung",
+    "lb": 4,
+    "title": "Experimentelle Feldauswertung und Regression",
+    "period": "Ph12 · Lernbereich 4 · eA",
+    "intro": "Wie prüfst du exponentielle Entladungen, Potentialverläufe und Elektronenbahnen per digitaler Regression auf ihre Modellgüte?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Im experimentellen Praktikum des erhöhten Niveaus werden theoretische Feld- und Bahnmodelle nicht nur qualitativ angeschaut, sondern quantitativ an realen Messreihen überprüft. Typische Beispiele aus LB 1 sind der Auf- und Entladevorgang am RC-Glied (Messung von U(t) und grafische Integration der Stromstärke I(t) zur Ladungsbestimmung), die Aufnahme von Äquipotentiallinien im homogenen Feld, Radialfeld und Dipolfeld, die Messung der Dielektrizitätszahl ε_r am Plattenkondensator (sowie einer weiteren Kondensatorgeometrie wie Zylinder- oder Kugelkondensator) sowie Elektronenbahnen in der Elektronenablenkröhre.",
+      "Um eine Exponentialfunktion U(t) = U₀ · e^(−t / τ) sauber an verrauschte Messdaten anzupassen, linearisiert man sie vor einer linearen Regression: Bildet man auf beiden Seiten den natürlichen Logarithmus, entsteht ln(U(t) / U₀) = −(1 / τ) · t. Trägt man y = ln(U / U₀) über der Zeit t auf, liefert die Ursprungsgerade eine Steigung m = −1 / τ. So erkennt man sofort systematische Abweichungen (gekrümmte Punkte) und berechnet direkt aus allen Messpunkten gemeinsam die Zeitkonstante τ = −1 / m.",
+      "Auch die Elektronenablenkröhre folgt diesem Linearisierungsprinzip: Trägt man die am Leuchtschirm gemessenen Auslenkungen y(x) über x² auf, prüft eine lineare Regression durch den Ursprung direkt das theoretische Parabelgesetz y ∼ x². Beim Fadenstrahlrohr gehört zusätzlich die quantitative Fehlerabschätzung der Eingangsgrößen (Beschleunigungsspannung U_B, Spulenstrom I, Radius r) zum Standard.",
+      "Beispiel: Bei einer RC-Entladung (R = 40 kΩ, C = 20 µF) liefert eine digitale lineare Regression von ln(U / U₀) über der Zeit t aus sechs verrauschten Messpunkten die Ursprungsgeraden-Steigung m = −1,250 s⁻¹; daraus erhält man sofort τ = −1 / (−1,250 s⁻¹) = 0,800 s in voller Übereinstimmung mit τ = R · C."
+    ],
+    "takeaway": "Durch Linearisieren – etwa ln(U/U₀) über t bei der RC-Entladung (m = −1/τ) oder y über x² bei der Querfeldparabel – prüfst du physikalische Modelle präzise per digitaler Regression an realen Messdaten.",
+    "formulas": [
+      "Linearisierte RC-Entladung: ln(U(t) / U₀) = −(1 / τ) · t ⇒ τ = −1 / m",
+      "Querfeld-Regression: y = (e · U_K) / (2 · d · m · v₀²) · x² ⇒ y über x² linear"
+    ],
+    "sourceIds": ["lp-ea", "os-rc", "os-uncert"],
+    "quiz": {
+      "question": "Bei der Entladung eines Kondensators über einen Widerstand wird ln(U / U₀) auf der y-Achse über der Zeit t auf der x-Achse aufgetragen. Woran erkennst du die Zeitkonstante τ im Ausgleichsgraphen?",
+      "answer": "Die Ausgleichsgerade hat den negativen Anstieg m = −1 / τ, also gilt τ = −1 / m.",
+      "wrong": [
+        "Der y-Achsenabschnitt der Ausgleichsgeraden gibt direkt die Zeitkonstante τ in Sekunden an.",
+        "Die Ausgleichsgerade verläuft waagrecht (Steigung 0), wenn das Modell exakt erfüllt ist."
+      ],
+      "explanation": "Aus ln(U / U₀) = ln(e^(−t/τ)) = (−1 / τ) · t folgt eine Ursprungsgerade y = m · t mit Steigung m = −1 / τ."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messgrößen passend linearisieren und auswerten",
+      "instruction": "Ordne jedes Praktikumsexperiment aus LB 4 der passenden Auswertestrategie zu.",
+      "categories": [
+        "Halblogarithmische Auftragung (ln y über x)",
+        "Potenz-Auftragung / Ursprungsgerade",
+        "Grafische Integration / Flächenmethode"
+      ],
+      "entries": [
+        { "text": "Bestimmung der RC-Zeitkonstanten τ aus gemessenen Spannungen U(t).", "target": 0, "feedback": "ln(U/U₀) über t macht das Exponentialgesetz zu einer linearen Ursprungsgeraden." },
+        { "text": "Überprüfung der Elektronenbahn y(x) = a · x² in der Elektronenablenkröhre.", "target": 1, "feedback": "Auftragung von y über x² liefert direkt eine Ursprungsgerade mit Steigung a." },
+        { "text": "Bestimmung der insgesamt geflossenen Kondensatorladung Q aus der I(t)-Messkurve.", "target": 2, "feedback": "Die Fläche unter der Stromstärke-Zeit-Kurve entspricht der Ladung Q = ∫ I(t) dt." },
+        { "text": "Vergleich von Äquipotentiallinien im Radialfeld (φ ∼ 1/r) mit Simulationen.", "target": 1, "feedback": "Auftragung von φ über 1/r prüft den radialsymmetrischen Verlauf linear." }
+      ],
+      "conclusion": "Linearisierung verwandelt geschwungene Modellkurven in Geraden – Ausreißer und systematische Fehler werden dadurch sofort sichtbar."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei einem Entladeexperiment mit U₀ = 10,0 V misst ein digitales Interface zum Zeitpunkt t₁ = 1,0 s den Wert U₁ = 2,865 V und bei t₂ = 2,0 s noch U₂ = 0,821 V. Berechne daraus die Zeitkonstante τ mithilfe der logarithmischen Geradensteigung.",
+        "hints": ["Steigung m = [ln(U₂/U₀) − ln(U₁/U₀)] / (t₂ − t₁)", "Oder direkt τ = (t₂ − t₁) / ln(U₁ / U₂)"],
+        "model": "Mit dem Quotienten beider Messwerte folgt ln(U₁ / U₂) = ln(2,865 / 0,821) = ln(3,4896) = 1,250. Daraus ergibt sich die Zeitkonstante τ = (2,0 s − 1,0 s) / 1,250 = 0,800 s. Die Geradensteigung im ln(U/U₀)-t-Diagramm beträgt m = −1,250 s⁻¹.",
+        "criteria": ["Logarithmischen Zusammenhang korrekt angewendet", "Differenz (t₂ − t₁) = 1,0 s sauber eingesetzt", "Zeitkonstante τ ≈ 0,80 s richtig berechnet"]
+      },
+      "2": {
+        "prompt": "Beschreibe kurz ein selbst geplantes Verfahren, wie du im Labor die relative Permittivität ε_r einer Kunststoffplatte zwischen den Platten eines Kondensators experimentell bestimmst, und erkläre eine typische Störquelle.",
+        "hints": ["Wie misst du Q bei bekannter Spannung U einmal mit Luft und einmal mit eingesetztem Dielektrikum?", "Was passiert an kleinen Luftspalten zwischen Platte und Metall?"],
+        "model": "Zuerst lädt man den leeren Plattenkondensator (Abstand d exakt gleich der Kunststoffdicke) auf eine bekannte Spannung U₀ auf und misst beim Entladen über einen Stromsensor durch grafische Integration Q_Luft = ∫I dt ⇒ C₀ = Q_Luft / U₀ (oder direkt mit einem Kapazitätsmessgerät). Anschließend schiebt man das Dielektrikum luftblasenfrei und vollständig zwischen die Platten, wiederholt die Messung für C und erhält ε_r = C / C₀. Typische Störquellen sind verbliebene Luftspalte (sie wirken als in Reihe geschalteter Kondensator und drücken C stark nach unten) sowie Streufelder am Plattenrand und Kabelkapazitäten.",
+        "criteria": ["Messung von C₀ und C über Ladung/Kapazitätsmessgerät beschrieben", "Verhältnis ε_r = C / C₀ korrekt benannt", "Mindestens eine reale Fehlerquelle (Luftspalte / Zuleitungskapazität) erklärt"]
+      }
+    },
+    "model": "rcregress",
+    "calculation": "rcregress"
+  },
+  {
+    "id": "ex-teilchen-spule",
+    "lb": 4,
+    "title": "Magnetfeldstruktur und Spulenvermessung",
+    "period": "Ph12 · Lernbereich 4 · eA",
+    "intro": "Wie vermisst du mit der Hall-Sonde Magnetfeldprofile von Draht, Langspule und Helmholtz-Spulenpaar auf Homogenität?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "In vielen Versuchen (z. B. beim Fadenstrahlrohr zur e/m_e- oder m_e-Bestimmung) benötigt man über ein größeres Volumen hinweg eine möglichst konstante magnetische Flussdichte B. Eine einzelne schmale Spule erzeugt längs ihrer Achse ein stark glockenförmig abfallendes Feld. Zwei baugleiche schmale Spulen mit Radius R im genauen Abstand d = R bilden jedoch ein Helmholtz-Spulenpaar: Ihre überlagerten Einzel-Gliederkurven flachen sich in der Mitte exakt so ab, dass sowohl die erste als auch die zweite räumliche Ableitung d²B/dx² bei x = 0 verschwinden – es entsteht ein breiter Homogenitätsbereich.",
+      "Die theoretische Flussdichte exakt in der Symmetriemitte (x = 0) zweier in Reihe geschalteter Helmholtz-Spulen mit jeweils N Windungen, Radius R und Abstand R beträgt B_Helmholtz = (4/5)^(3/2) · μ₀ · N · I / R ≈ 0,7155 · μ₀ · N · I / R (jede Einzelspule steuert im Abstand R/2 gerade die Hälfte bei). Vergleicht man dies mit einem einzelnen langen Draht, nimmt dessen Flussdichte außen hyperbolisch mit B ∼ 1 / r ab; eine lange Zylinderspule (Länge l ≫ Radius R) besitzt innen ein nahezu konstantes Feld B = μ₀ · (N / l) · I, das jedoch an ihren Rändern exakt auf die Hälfte des Innenwerts absinkt.",
+      "Im Schülerexperiment fährt man mit einer kalibrierten Hall-Sonde schrittweise entlang der gemeinsamen Spulenachse bzw. radial von einem geraden Leiter weg und prüft den Bereich geringer prozentualer Abweichung vom Mittelwert im Zentrum.",
+      "Beispiel: Ein Helmholtz-Spulenpaar (N = 100 Windungen je Spule, Radius R = 15 cm = 0,15 m im exakt eingehaltenen Abstand d = 15 cm) führt den Strom I = 2,0 A. In der Symmetriemitte ergibt sich B = 0,7155 · 4π · 10⁻⁷ · 100 · 2,0 / 0,15 ≈ 1,199 mT; am Viertelradius x = 0,25 R weicht die Flussdichte kaum messbar um weniger als 0,3 % ab."
+    ],
+    "takeaway": "Im Helmholtz-Spulenpaar (Spulenabstand = Radius R) entsteht durch Überlagerung zweier Einzelfelder ein besonders breiter Homogenitätsbereich mit B_Mitte ≈ 0,7155 · μ₀ · N · I / R.",
+    "formulas": [
+      "Helmholtz-Spulenpaar (d = R): B_Mitte = (4/5)^(3/2) · μ₀ · N · I / R ≈ 0,7155 · μ₀ · N · I / R",
+      "Gerader Leiter: B(r) = μ₀ · I / (2π · r)"
+    ],
+    "sourceIds": ["lp-ea", "os-solenoid", "os-hall"],
+    "quiz": {
+      "question": "Wie groß muss der axiale Abstand zwischen den beiden baugleichen Spulen (Radius R) eines Helmholtz-Spulenpaars gewählt werden, damit das zentrale Magnetfeld möglichst homogen wird?",
+      "answer": "Exakt gleich dem Spulenradius R.",
+      "wrong": [
+        "Genau gleich dem halben Radius (0,5 · R).",
+        "Mindestens dreimal so groß wie der Spulenradius (3 · R)."
+      ],
+      "explanation": "Genau bei Abstand = R heben sich bei x = 0 die Krümmungen beider Teilfelder gegenseitig auf (d²B/dx² = 0), sodass im Zentrum ein breites Plateau entsteht."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Magnetfeldgeometrien vergleichen",
+      "instruction": "Ordne jede gemessene Feldstruktur der passenden Leiter- bzw. Spulenanordnung zu.",
+      "categories": [
+        "Helmholtz-Spulenpaar",
+        "Langgestreckte Zylinderspule",
+        "Gerader stromdurchflossener Draht"
+      ],
+      "entries": [
+        { "text": "Die Flussdichte nimmt bei Verdopplung des radialen Abstands exakt auf die Hälfte ab (B ∼ 1/r).", "target": 2, "feedback": "Kreisförmige Feldlinien um einen langen geraden Leiter verdünnen sich mit 1/(2π·r)." },
+        { "text": "Im Innern herrscht ein breites konstantes Feld, am Ende der Wicklung sinkt B auf die Hälfte ab.", "target": 1, "feedback": "An der Öffnung fehlt eine symmetrische zweite Spulenhälfte – dort bleibt nur 50 %." },
+        { "text": "Zwischen den beiden schmalen Ringen bleibt das Feld im Abstand d = R bis ±0,25 R innerhalb von 0,3 % konstant.", "target": 0, "feedback": "Ideal für das Fadenstrahlrohr, weil die Elektronenkreisbahn frei zugänglich bleibt." },
+        { "text": "Wird der Spulenabstand zu groß (z. B. 2·R), zeigt B(x) in der Mitte eine deutliche Einsattelung.", "target": 0, "feedback": "Zwei getrennte Spitzen vor jedem Spulenring trennen das Zentralfeld auf." }
+      ],
+      "conclusion": "Geometrische Feldsymmetrie – sichtbar gemacht durch die Hall-Sonde – entscheidet darüber, ob ein Experiment homogenes B voraussetzen darf."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Bei einem Fadenstrahlrohr beträgt der Helmholtz-Radius R = 20 cm (N = 100 je Spule) und der Spulenstrom I = 1,5 A. a) Berechne die Flussdichte in der Mitte (Faktor 0,7155). b) Welche Flussdichte zeigt eine Hall-Sonde dort an, wenn man eine Spule abklemmt?",
+        "hints": ["Setze in B = 0,7155 · μ₀ · N · I / R mit R = 0,20 m ein", "Beide Spulen liegen symmetrisch zur Mitte und liefern exakt gleich viel"],
+        "model": "a) B = 0,7155 · 4π · 10⁻⁷ · 100 · 1,5 / 0,20 = 6,74 · 10⁻⁴ T = 0,674 mT. b) Nach dem Superpositionsprinzip überlagern sich in der Mitte zwei gleich große Felder B₁ + B₂ = B; fällt eine Spule aus, misst die Hall-Sonde exakt die Hälfte: B₁ = 0,337 mT.",
+        "criteria": ["Helmholtz-Formel mit R = 0,20 m korrekt angewendet (0,674 mT)", "Superpositionsprinzip für zwei gleiche Teilspulen erkannt", "Halbiertes Einzelfeld B₁ = 0,337 mT richtig angegeben"]
+      },
+      "2": {
+        "prompt": "Beim Fadenstrahlrohr zur Bestimmung der Elektronenmasse m_e lautet die Arbeitsformel m_e = e · B² · r² / (2 · U_B). Erkläre, welche Eingangsgrößen du misst, warum Fehler beim Radius r und bei B besonders stark ins Gewicht fallen und woran du die Güte beurteilst.",
+        "hints": ["Beachte die Exponenten an B und r in der Formel", "Wie hilft der Vergleich mit dem Literaturwert?"],
+        "model": "Man misst die Beschleunigungsspannung U_B am Voltmeter, den Spulenstrom I (woraus über die Spulenkalibrierung B folgt) sowie den Kreisdurchmesser 2·r am Spiegellineal. Da B und r in der Formel jeweils quadriert vorkommen, verdoppeln ihre relativen Unsicherheiten ihren Beitrag in der maximalen Messunsicherheit: Δm/m = ΔU_B/U_B + 2·ΔB/B + 2·Δr/r (sofern e als genau angenommen wird). Zur Gütebeurteilung prüft man, ob der Tabellenwert m_e = 9,109 · 10⁻³¹ kg innerhalb des eigenen Unsicherheitsintervalls [m_mess − Δm; m_mess + Δm] liegt.",
+        "criteria": ["Eingangsgrößen U_B, I (für B) und r benannt", "Doppeltes Gewicht von ΔB/B und Δr/r wegen der Quadrate erkannt", "Gütebewertung über Abgleich mit Tabellenwert und Fehlerintervall beschrieben"]
+      }
+    },
+    "model": "helmholtz",
+    "calculation": "helmholtz"
+  },
+  {
+    "id": "ex-schwingung-ac",
+    "lb": 4,
+    "title": "Digitale Messwerterfassung und Wechselstrom-Versuche",
+    "period": "Ph12 · Lernbereich 4 · eA",
+    "intro": "Wie arbeitet ein digitales Messwerterfassungssystem bei Schwingkreis- und Induktionsversuchen – und wann entsteht Aliasing?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Schnelle Ausgleichsvorgänge – etwa beim Ausschaltfunken einer Spule mit L, bei gedämpften Schwingungen im RLC-Kreis (Eigenfrequenz einige hundert Hz bis kHz) oder bei Resonanz- und Filterkurven im Wechselstromkreis – verlaufen für Handstoppuhren viel zu schnell. Ein digitales Messwerterfassungssystem übernimmt die Aufnahme automatisch: Zunächst passt ein Sensor oder Messverstärker die physikalische Größe auf eine Standardspannung (z. B. −5 V bis +5 V) an. Ein Analog-Digital-Wandler (ADC) misst diese Spannung in gleichmäßigen Zeitabständen (Abtastrate f_abtast) und ordnet jedem Messwert eine diskrete Binärzahl mit n Bit Auflösung zu.",
+      "Die Digitalisierung bringt zwei unvermeidliche Grenzen mit sich: Erstens bestimmt die Bit-Auflösung die Stufenbreite der Spannungsmessung (Quantisierung). Bei einem Bereich U_Spanne und n Bit existieren 2^n Stufenwerte bzw. (2^n − 1) Intervalle, also ΔU = U_Spanne / (2^n − 1). Bei zu kleiner Bitzahl (z. B. 3 Bit) erscheinen glatte Sinuskurven sichtbar treppenförmig gestuft; typische Laborinterfaces nutzen daher 12 bis 16 Bit. Zweitens muss die Abtastung zeitlich fein genug erfolgen.",
+      "Das Nyquist-Shannon-Abtasttheorem legt die harte Zeitgrenze fest: Um eine Schwingung der Frequenz f_sig eindeutig ohne Frequenzverfälschung rekonstruieren zu können, muss streng f_abtast > 2 · f_sig gelten (mehr als zwei Messpunkte pro Periode). Tastet man langsamer ab, spiegelt sich die zu schnelle Schwingung in scheinbare Phantomfrequenzen niedrigerer Frequenz zurück (Aliasing-Effekt, ähnlich wie scheinbar rückwärts drehende Wagenräder im Film).",
+      "Beispiel: Ein 5-Bit-Analog-Digital-Wandler arbeitet im Messbereich −5,0 V bis +5,0 V (Spannungs-Spanne 10,0 V) und trennt somit 2⁵ − 1 = 31 Intervalle der Stufenbreite ΔU = 10,0 V / 31 ≈ 322,6 mV; ein eingekoppeltes 50-Hz-Wechselsignal verlangt mindestens f_abtast > 100 Hz (in der Praxis ≥ 10 · f_sig für saubere Sinuskurven)."
+    ],
+    "takeaway": "Ein digitales Messwerterfassungssystem quantisiert Amplituden in ΔU = U_Spanne / (2^n − 1) und benötigt eine Abtastrate f_abtast > 2 · f_sig (Nyquist-Grenze), um Aliasing zu vermeiden.",
+    "formulas": [
+      "Spannungsauflösung (n Bit): ΔU = U_Spanne / (2^n − 1)",
+      "Nyquist-Abtastbedingung: f_abtast > 2 · f_sig"
+    ],
+    "sourceIds": ["lp-ea", "os-rlc", "os-uncert"],
+    "quiz": {
+      "question": "Was passiert im digitalen Oszilloskop, wenn ein Sinussignal mit f_sig = 400 Hz nur mit f_abtast = 500 Hz abgetastet wird?",
+      "answer": "Die Nyquist-Bedingung f_abtast > 800 Hz ist verletzt – in den Daten erscheint eine falsche, langsamere Schwebungsfrequenz (Aliasing).",
+      "wrong": [
+        "Das Messsystem zeigt weiterhin exakt 400 Hz an, lediglich mit leicht geringerer Amplitude.",
+        "Die Bitzahl des Wandlers erhöht sich automatisch auf das Doppelte."
+      ],
+      "explanation": "Bei nur 1,25 Messpunkten pro Schwingung entsteht beim Verbinden der Punkte eine verfälschte Langsam-Sinuskurve von |400 − 500| = 100 Hz."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messfehler und Experimente in LB 4 einordnen",
+      "instruction": "Ordne jede Situation dem passenden Effekt bei der digitalen Erfassung von Schwingungen zu.",
+      "categories": [
+        "Aliasing (Unterabtastung)",
+        "Grobe Quantisierung (zu wenig Bit)",
+        "Saubere Messwerterfassung"
+      ],
+      "entries": [
+        { "text": "Ein 3-Hz-Signal wird mit 30 Hz abgetastet und über 12 Bit (4.096 Stufen) digitalisiert.", "target": 2, "feedback": "10 Punkte pro Periode und 2,4 mV Stufenauflösung geben die Kurve originalgetreu wieder." },
+        { "text": "Eine Sinuskurve verläuft zwar mit richtiger Periodendauer, sieht aber aus wie eine deutliche Treppenstufe.", "target": 1, "feedback": "Zu geringe Bit-Tiefe macht Rundungsstufen der Spannung sichtbar." },
+        { "text": "Ein 4-Hz-Signal liefert bei 5 Hz Abtastrate plötzlich scheinbar einen langsamen 1-Hz-Verlauf.", "target": 0, "feedback": "Wegen f_abtast < 2 · f_sig versagt das Nyquist-Kriterium." },
+        { "text": "Beim Einschalten einer Spule begrenzt man die Abtastzeit auf wenige ms bei 10 kHz Abtastrate.", "target": 2, "feedback": "Hohe Rate erfasst die steile Flanke der Induktionsspannung beim Schalten sauber." }
+      ],
+      "conclusion": "Nur wenn sowohl Zeitraster (f_abtast ≫ 2·f_sig) als auch Bitzahl stimmen, bildet die Software den echten physikalischen Vorgang ab."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein Labor-Interface misst Spannungen im Bereich −5,0 V bis +5,0 V mit n = 4 Bit Auflösung und soll eine Schwingkreis-Spannung mit f_sig = 60 Hz untersuchen. a) Berechne die kleinste unterscheidbare Spannungsstufe ΔU in Millivolt. b) Wie groß muss die Abtastrate mindestens sein (Nyquist-Grenze)?",
+        "hints": ["Spanne = 10,0 V, Anzahl Intervalle = 2⁴ − 1", "Nyquist-Grenze = 2 · f_sig"],
+        "model": "a) Bei 4 Bit gibt es 2⁴ = 16 Stufen, also 15 gleich große Intervalle über der Spanne von 10,0 V: ΔU = 10,0 V / 15 = 0,667 V = 666,7 mV. b) Nach Nyquist muss f_abtast > 2 · 60 Hz = 120 Hz gewählt werden (für saubere Schwingkreis-Auswertung besser ≥ 600 Hz).",
+        "criteria": ["Stufenberechnung 10 V / (2⁴ − 1) ≈ 666,7 mV richtig durchgeführt", "Nyquist-Grenze 2 · f_sig = 120 Hz korrekt berechnet", "Praxisbezug für echte Messungen sinnvoll erwähnt"]
+      },
+      "2": {
+        "prompt": "Ein elektromagnetischer Schwingkreis schwingt ungedämpft mit rund f₀ = 250 Hz, wird anschließend mit einer Spulen-Widerstands-Schaltung auf Resonanz durchfahren und an einem PC mit Oszilloskop-Karte aufgezeichnet. Beschreibe schrittweise die Wirkungskette von der physikalischen Messgröße bis zur Resonanzkurve am Bildschirm.",
+        "hints": ["Welche Bauteile liegen zwischen Spule/Kondensator und Bildschirm-Diagramm?", "Was passiert zeitlich und amplitudenmäßig bei der Erfassung?"],
+        "model": "1. Spannungssonde / Tastkopf greift die hochfrequente Wechselspannung u_C(t) über dem Kondensator hochohmig ab (damit das Messgerät den Schwingkreis nicht selbst zusätzlich dämpft). 2. Der Eingangsverstärker skaliert das Signal auf den ADC-Bereich (z. B. ±5 V) und ein Tiefpassfilter schneidet Störfrequenzen über der Nyquist-Grenze ab. 3. Der ADC tastet u_C(t) zeitlich mit z. B. f_abtast = 5 kHz (> 20 · f₀) ab und quantisiert jeden Wert digital (z. B. 12 Bit). 4. Die Auswertesoftware liest bei verschiedenen Erregerfrequenzen f jeweils Maximalamplitude û_C und Phasenverschiebung ab und zeichnet daraus die Resonanzkurve.",
+        "criteria": ["Hochohmigen Abgriff / Verstärkung ohne Messstörung benannt", "Abtastrate > Nyquist und Quantisierung im ADC beschrieben", "Software-Auswertung zu Amplitude, Phase und Resonanzkurve schlüssig abgeschlossen"]
+      }
+    },
+    "model": "daq",
+    "calculation": "daq"
+  },
+  {
+    "id": "ex-interferenz-fehler",
+    "lb": 4,
+    "title": "Strukturgrößen per Interferenz und Messunsicherheit",
+    "period": "Ph12 · Lernbereich 4 · eA",
+    "intro": "Wie misst du die Dicke eines menschlichen Haares per Laserbeugung und gibst das Ergebnis mit sauberer Maximalunsicherheit an?",
+    "tracks": ["eA"],
+    "paragraphs": [
+      "Nach dem Babinet’schen Theorem erzeugt ein dünner undurchsichtiger Gegenstand (wie ein einzelnes menschliches Haar oder ein feiner Draht der Dicke d) exakt dasselbe Beugungsmuster auf dem Schirm wie ein gleich breiter Einfachspalt der Breite b = d (mit Ausnahme der hellen Direktmitte). Beleuchtet man das Haar mit monochromatischem Laserlicht bekannter Wellenlänge λ, erscheinen im Schirmabstand a Minimumstellen an denselben Winkeln sin α_k = k · λ / d. Für kleine Winkel zwischen symmetrischen Minima 1. Ordnung (s₁ ≈ λ · a / d) lässt sich so ohne Mikroskop direkt eine winzige Strukturgröße bestimmen: d = λ · a / s₁.",
+      "Ein ernsthaftes physikalisches Messergebnis verlangt jedoch immer eine quantitative Bewertung seiner Messunsicherheit: Jede gemessene Eingangsgröße – Schirm-Ablesung s (Unsicherheit Δs), Schirmabstand a (Δa) und Laser-Wellenlänge λ (Δλ) – trägt zur Gesamtunsicherheit des Ergebnisses d bei. Bei reinen Produkten und Quotienten wie d = λ · a / s addieren sich im Fall der maximalen Messunsicherheit alle relativen Einzelunsicherheiten: Δd / d = Δλ / λ + Δa / a + Δs / s.",
+      "Multipliziert man diese Summe der relativen Unsicherheiten wieder mit d, erhält man die absolute Maximalunsicherheit Δd = d · (Δλ/λ + Δa/a + Δs/s). Wer beim Planen des Experiments sieht, welcher Summand dominiert, kann diesen gezielt drücken – etwa durch Messung des Abstands zwischen mehreren symmetrischen Minima (z. B. 2 · s₃ über sechs Abstände hinweg).",
+      "Beispiel: Mit λ = (650 ± 2) nm, Schirmabstand a = (2,000 ± 0,005) m und gemessenem Minimumabstand s = (16,25 ± 0,40) mm folgt die Dicke d = (650·10⁻⁹ · 2,000) / (16,25·10⁻³) = 80,0 µm. Die relativen Unsicherheiten sind Δs/s = 2,46 %, Δa/a = 0,25 % und Δλ/λ = 0,31 % (Summe 3,02 %) ⇒ Δd = 80,0 µm · 0,0302 ≈ 2,4 µm; Ergebnis: d = (80,0 ± 2,4) µm."
+    ],
+    "takeaway": "Nach Babinet liefert d = λ · a / s Strukturgrößen aus dem Beugungsbild; bei Produkt-Quotient-Formeln addieren sich relative Unsicherheiten: Δd / d = Δλ/λ + Δa/a + Δs/s.",
+    "formulas": [
+      "Strukturgröße nach Babinet: d = λ · a / s₁ (Kleinwinkelnäherung)",
+      "Maximale relative Unsicherheit: Δd / d = Δλ / λ + Δa / a + Δs / s"
+    ],
+    "sourceIds": ["lp-ea", "os-singleslit", "os-uncert"],
+    "quiz": {
+      "question": "Bei der Haardickenmessung nach d = λ · a / s gilt Δs/s = 3,0 %, Δa/a = 0,4 % und Δλ/λ = 0,3 %. Wie groß ist die maximale relative Unsicherheit von d?",
+      "answer": "Die Summe aller drei relativen Unsicherheiten: 3,0 % + 0,4 % + 0,3 % = 3,7 %.",
+      "wrong": [
+        "Die Differenz Δs/s − Δa/a − Δλ/λ = 2,3 %.",
+        "Allein der kleinste Anteil Δλ/λ = 0,3 %, weil Laser sehr monochromatisch sind."
+      ],
+      "explanation": "Im ungünstigsten Fall wirken sich zu großes λ und a bei gleichzeitig zu kleinem s gleichsinnig aus – alle drei relativen Unsicherheiten addieren sich."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Messunsicherheiten gezielt beherrschen",
+      "instruction": "Ordne jede Feststellung bei Strukturmessungen per Laserbeugung der passenden Strategie zu.",
+      "categories": [
+        "Relative Unsicherheit verkleinern",
+        "Größengleichung & Babinet-Prinzip",
+        "Ergebnis mit Referenz vergleichen"
+      ],
+      "entries": [
+        { "text": "Statt s₁ vom Zentrum aus misst man den Abstand zwischen links und rechts liegendem 3. Minimum (6·s₁).", "target": 0, "feedback": "Der Sechsfach-Abstand drückt die relative Ableseunsicherheit Δs / s auf ein Sechstel." },
+        { "text": "Ein 80 µm dicker Kupferdraht erzeugt dieselben Beugungsminima wie ein 80 µm breiter Spalt.", "target": 1, "feedback": "Babinet’sches Theorem: Komplementäre Hindernisse besitzen abseits von 0° dasselbe Beugungsmuster." },
+        { "text": "Eine Mikrometerschraube ergibt für das Haar 79 µm; dein Laserwert (80,0 ± 2,4) µm schließt das Intervall ein.", "target": 2, "feedback": "Überschneiden sich Referenz und Fehlerintervall, sind Messung und Modell stimmig." },
+        { "text": "Ein dunkles Zimmer macht äußere Minima höherer Ordnung klar erkennbar.", "target": 0, "feedback": "Kontrastreiche Schirmmarkierungen verkleinern Δs direkt." }
+      ],
+      "conclusion": "Erst die vollständige Fehlerfortpflanzung zeigt, wie vertrauenswürdig eine indirekte Interferenzmessung wirklich ist."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Ein dünner Draht wird mit rotem Laserlicht (λ = (650 ± 2) nm) im Schirmabstand a = (2,500 ± 0,005) m beleuchtet. Zwischen dem linken und rechten 1. Minimum misst man einen Gesamtabstand von (54,2 ± 0,6) mm (also s₁ = (27,1 ± 0,3) mm). Berechne die Drahtdicke d und ihre absolute Maximalunsicherheit Δd.",
+        "hints": ["Berechne d = λ · a / s₁", "Addiere Δλ/λ + Δa/a + Δs/s für Δd/d"],
+        "model": "Die Drahtdicke beträgt d = (650 · 10⁻⁹ m · 2,500 m) / (0,0271 m) = 6,00 · 10⁻⁵ m = 60,0 µm. Die relativen Unsicherheiten sind Δλ / λ = 2 / 650 ≈ 0,31 %, Δa / a = 0,005 / 2,500 = 0,20 % und Δs / s = 0,3 / 27,1 ≈ 1,11 %. Die Summe beträgt 1,62 %; damit ist Δd = 60,0 µm · 0,0162 ≈ 0,97 µm ≈ 1,0 µm. Ergebnis: d = (60 ± 1) µm.",
+        "criteria": ["Drahtdicke d = 60,0 µm korrekt berechnet", "Alle drei relativen Unsicherheiten korrekt bestimmt und addiert (≈ 1,62 %)", "Absolute Maximalunsicherheit Δd ≈ 1,0 µm sauber gerundet"]
+      },
+      "2": {
+        "prompt": "Plane kurz ein Experiment zur Bestimmung der Spurabstände einer CD oder eines feinen Stoffgewebes mithilfe eines Lasers, beschreibe die Formelverknüpfung und erläutere eine Methode zur Verkleinerung des dominierenden Fehlers.",
+        "hints": ["Nutze bei Reflexion an einer CD das Reflexionsgitter g · sin α_k = k · λ", "Wie verkleinerst du den relativen Winkel-/Ablesefehler?"],
+        "model": "Man richtet einen Laser bekannter Wellenlänge λ (z. B. 633 nm oder 532 nm) senkrecht auf das abgezogene Reflexionsstück einer CD bzw. durch ein feines Gewebe und stellt dahinter im großen Abstand d (z. B. 1,50 m) einen Schirm senkrecht zum Strahl auf. Aus dem Abstand e_k zwischen den beiden symmetrischen Beugungsmaxima k-ter Ordnung (links und rechts vom Reflex) bestimmt man tan α_k = e_k / (2·d), daraus sin α_k und über die Gittergleichung g = k · λ / sin α_k (bei typischer CD g ≈ 1,6 µm). Den größten Fehler (Δe_k/e_k) minimiert man durch Verdunkeln des Raums, Ablesen höchstmöglicher Ordnung k sowie großen Schirmabstand d und vergleicht schließlich mit dem Normwert (1,6 µm für Audio-/Daten-CD).",
+        "criteria": ["Versuchsaufbau mit senkrechtem Einfall und großem Schirmabstand beschrieben", "Korrekte Kombination von tan α_k = e_k/(2·d) und g = k·λ/sin α_k gezeigt", "Konkrete Maßnahme zur Fehlerminimierung und Abgleich mit Referenzwert angegeben"]
+      }
+    },
+    "model": "structure",
+    "calculation": "structure"
+  }
+]
