@@ -411,20 +411,20 @@ function makeLabsLb5To8(): Record<LabKind, LabDefinition> {
           emphasis: true,
           compute: (v) =>
             v.pair === 0
-              ? ["pK_s = 16,0 (Ethanol)", "pK_s = 10,0 (Phenol, −M im Phenolat)", "pK_s = 4,8 (Essigsäure, symmetr. −M)"][v.focus]
-              : ["pK_b = 3,3 (Ethylamin, +I)", "pK_b = 9,4 (Anilin, −M am Ring)", "pK_b = 4,8 (Ammoniak, Referenz)"][v.focus],
+              ? ["pK_s = 16,0 (Ethanol)", "pK_s = 10,0 (Phenol, Phenolat-Mesomerie)", "pK_s = 4,8 (Essigsäure, Carboxylat-Mesomerie)"][v.focus]
+              : ["pK_b = 3,3 (Ethylamin, +I)", "pK_b = 9,4 (Anilin, +M-Delokalisierung)", "pK_b = 4,8 (Ammoniak, Referenz)"][v.focus],
         },
         {
           key: "reason",
           label: "Elektronischer Effekt",
           compute: (v) =>
             v.pair === 0
-              ? ["+I-Effekt destabilisiert Ethanolat-Ion", "−M-Effekt delokalisiert negative Ladung in Ring", "Zwei äquivalente C=O/C–O⁻-Grenzstrukturen"][v.focus]
+              ? ["+I-Effekt destabilisiert Ethanolat-Ion", "Mesomere Ladungsdelokalisierung im Phenolat-Ion", "Zwei äquivalente C=O/C–O⁻-Grenzstrukturen"][v.focus]
               : ["+I-Effekt stabilisiert Ammonium-Kation", "Freies e⁻-Paar am N in Benzolring delokalisiert", "Kein Ring- oder Alkyl-Effekt"][v.focus],
         },
       ],
       goals: [
-        { id: "phenol", text: "Phenol (pK_s = 10,0) durch −M-Stabilisierung des Phenolats prüfen", check: (v) => v.pair === 0 && v.focus === 1 },
+        { id: "phenol", text: "Phenol (pK_s = 10,0) durch mesomere Stabilisierung des Phenolats prüfen", check: (v) => v.pair === 0 && v.focus === 1 },
         { id: "acetate", text: "Stärkere Acidität der Essigsäure (pK_s = 4,8) vergleichen", check: (v) => v.pair === 0 && v.focus === 2 },
         { id: "anilin", text: "Schwache Basizität von Anilin (pK_b = 9,4) über Delokalisierung erklären", check: (v) => v.pair === 1 && v.focus === 1 },
       ],
