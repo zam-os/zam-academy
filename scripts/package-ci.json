@@ -77,6 +77,7 @@
   "franzoesisch-gymnasium-9": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "franzoesisch-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "franzoesisch-gymnasium-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
+  "franzoesisch-fos-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-cell"]},
   "franzoesisch-realschule-7": {"appChecks": ["verify-release", "verify-browser"], "cellChecks": ["validate-cell", "validate-migration"]},
   "franzoesisch-realschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},
   "franzoesisch-realschule-9": {"cellChecks": ["validate-migration"]},
