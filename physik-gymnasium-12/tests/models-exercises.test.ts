@@ -37,6 +37,7 @@ import {
   malusLaw,
   massSpecState,
   MODEL_SCENARIOS,
+  modelReady,
   modelValues,
   multiSlitIntensity,
   PARAMS,
@@ -45,6 +46,7 @@ import {
   rcDischarge,
   rcEulerCompare,
   rcRegressionData,
+  recordExploration,
   relParticle,
   resonanceCurve,
   rlSwitch,
@@ -224,10 +226,86 @@ describe("slider grids across all 42 models", () => {
   });
 });
 
+describe("model controls and comparisons", () => {
+  it("allows only valid controls", () => {
+    const s = applyScenario("efield", initialModelState(), "strong");
+    expect(modelValues("efield", s).E).toBe(100);
+    expect(setModelValue("efield", s, "unknown", 2)).toBe(s);
+    expect(setModelValue("efield", s, "E", NaN)).toBe(s);
+    expect(setModelValue("efield", s, "E", 110)).toBe(s);
+    expect(setModelValue("efield", s, "E", 55)).toBe(s);
+    const moved = setModelValue("efield", s, "E", 80);
+    expect(moved.selected).toBe("");
+    expect(modelValues("efield", moved)).toEqual({ mode: 0, q: 2, E: 80 });
+    expect(recordExploration("efield", ["plate", "unknown"], "plate")).toEqual([
+      "plate",
+    ]);
+    expect(modelReady("efield", ["plate"])).toBe(false);
+  });
+
+  for (const [kind, scenarios] of Object.entries(MODEL_SCENARIOS) as Array<
+    [ModelKind, (typeof MODEL_SCENARIOS)[ModelKind]]
+  >) {
+    it(`${kind}: no comparison reached at the start, every one reachable and renderable`, () => {
+      const lesson = LESSONS.find((l) => l.model === kind)!;
+      expect(lesson).toBeDefined();
+      expect(scenarios.length).toBeGreaterThanOrEqual(3);
+      expect(modelReady(kind, [])).toBe(false);
+      let seen: string[] = [];
+      for (const scenario of scenarios) {
+        expect(modelReady(kind, seen)).toBe(false);
+        const state = applyScenario(kind, initialModelState(), scenario.id);
+        expect(state.selected).toBe(scenario.id);
+        seen = recordExploration(kind, seen, scenario.id);
+        expect(Object.keys(scenario.values).sort()).toEqual(
+          PARAMS[kind].map((p) => p.key).sort(),
+        );
+        for (const param of PARAMS[kind]) {
+          const value = scenario.values[param.key];
+          expect(value).toBeGreaterThanOrEqual(param.min);
+          expect(value).toBeLessThanOrEqual(param.max);
+          const steps = (value - param.min) / param.step;
+          expect(Math.abs(steps - Math.round(steps))).toBeLessThan(1e-6);
+          expect(
+            setModelValue(kind, initialModelState(), param.key, value).values[
+              param.key
+            ],
+          ).toBe(value);
+        }
+        const html = renderModel(lesson, seen, state);
+        expect(html).not.toMatch(/NaN|Infinity|undefined|>–</);
+        expect(html).toContain('class="panel exploration"');
+      }
+      expect(modelReady(kind, seen)).toBe(true);
+    });
+  }
+
+  it("requires distinct model states rather than opening the same scenario twice", () => {
+    for (const scenarios of Object.values(MODEL_SCENARIOS)) {
+      const states = scenarios.map((s) =>
+        JSON.stringify(
+          Object.entries(s.values).sort(([a], [b]) => a.localeCompare(b)),
+        ),
+      );
+      expect(new Set(states).size).toBe(scenarios.length);
+      expect(new Set(scenarios.map((s) => s.id)).size).toBe(scenarios.length);
+    }
+  });
+});
+
 describe("38 calculation generators across 80 seeds and two levels", () => {
   const kinds = [
     ...new Set(LESSONS.flatMap((l) => (l.calculation ? [l.calculation] : []))),
   ] as CalculationKind[];
+
+  it("gives every calculation kind to exactly one lesson", () => {
+    const used = LESSONS.flatMap((l) =>
+      l.calculation ? [l.calculation] : [],
+    );
+    expect(used).toHaveLength(38);
+    expect(new Set(used).size).toBe(38);
+    expect([...used].sort()).toEqual([...kinds].sort());
+  });
 
   it("generates distinct Level 1 and Level 2 tasks accepting rounded German and dot inputs", () => {
     expect(kinds).toHaveLength(38);

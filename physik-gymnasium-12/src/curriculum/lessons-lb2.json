@@ -437,7 +437,7 @@
         { "text": "Geschwindigkeitsproportionale Reibungskraft F_R = −k · v entzieht Energie.", "target": 0, "feedback": "Führt auf den Term k · ẋ in der DGL." },
         { "text": "Ohmscher Widerstand R erwärmt sich durch den Strom I = Q̇.", "target": 1, "feedback": "Führt auf den Term R · Q̇ in der DGL." },
         { "text": "Die Einhüllende fällt nach einer Exponentialfunktion e^(−δ·t).", "target": 2, "feedback": "In gleichen Zeiten sinkt die Amplitude um denselben Prozentsatz." },
-        { "text": "Wächst R über den Grenzfall hinaus, entsteht der aperiodische Grenzfall ohne Überschwingen.", "target": 1, "feedback": "Bei δ = ω₀ kehrt das System am schnellsten ohne Schwingung in die Ruhelage zurück." }
+        { "text": "Erreicht R genau den kritischen Widerstand (δ = ω₀), entsteht der aperiodische Grenzfall ohne Überschwingen.", "target": 1, "feedback": "Bei δ = ω₀ kehrt das System am schnellsten ohne Schwingung in die Ruhelage zurück; wächst R darüber hinaus (δ > ω₀), entsteht der langsamere Kriechfall." }
       ],
       "conclusion": "Mechanischer Stoßdämpfer und elektrischer RLC-Kreis gehorchen exakt derselben Dämpfungsmathematik."
     },

@@ -272,7 +272,7 @@ describe("ZAM cell structure and prerequisite DAG", () => {
 });
 
 describe("proposal-only legacy card mapping and curriculum coverage", () => {
-  it("maps every legacy de-by card once as proposal-only (5 A / 0 B / 15 C)", () => {
+  it("maps every legacy de-by card once as proposal-only (3 A / 0 B / 17 C)", () => {
     expect(mapping.status).toBe("proposal-only");
     expect(mapping.approved).toBeNull();
     expect(mapping.sources).toHaveLength(5);
@@ -302,7 +302,7 @@ describe("proposal-only legacy card mapping and curriculum coverage", () => {
         expect(row.academy_slug).toBeNull();
       }
     }
-    expect(counts).toEqual({ A: 5, B: 0, C: 15 });
+    expect(counts).toEqual({ A: 3, B: 0, C: 17 });
   });
 
   it("covers all 64 LehrplanPLUS competences and every Ph12 lesson without cross-track leaks", () => {

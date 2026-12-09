@@ -883,7 +883,7 @@ export function makeExercise(
       const bSingleMt = bCenterMt / 2;
       return level === 1
         ? task(
-            `Ein Helmholtz-Spulenpaar (N = 100 je Spule, Radius = Abstand R = ${rCm} cm) führt den Strom I = ${fmt(I, 1)} A. Berechne die Flussdichte in der Mitte (Faktor (4/5)^(3/2) ≈ 0,7155·μ₀·N·I / R) in mT.`,
+            `Ein Helmholtz-Spulenpaar (N = 100 je Spule, Radius = Abstand R = ${rCm} cm) führt den Strom I = ${fmt(I, 1)} A. Berechne die Flussdichte in der Mitte (B = (4/5)^(3/2) · μ₀ · N · I / R ≈ 0,7155 · μ₀ · N · I / R) in mT.`,
             bCenterMt,
             "mT",
             "B_Helmholtz = (8 / 5^(3/2)) · μ₀ · N · I / R",

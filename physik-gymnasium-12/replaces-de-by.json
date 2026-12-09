@@ -42,10 +42,10 @@
       "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
       "de_by_id": "01K8GB40000000000000000J01",
       "de_by_question": "Wie ändert sich die elektrische Feldenergie W el gleich ein halb C U Quadrat eines aufgeladenen, von der Spannungsquelle getrennten Kondensators (Q gleich konstant), wenn der Plattenabstand d verdoppelt wird?",
-      "category": "A",
-      "academy_slug": "ph12-kondensator-energie-abstand",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zu W_el = 1/2 · C · U² und Wirkung eines Dielektrikums bei konstanter Spannung U; direkt abgedeckt durch Lektion ef-kondensator/ef-materie (Kategorie A, Vorschlag bis Freigabe)."
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Die alte Frage prüft speziell die Verdopplung von W_el bei konstantem Q und doppeltem Plattenabstand d; ph12-kondensator-energie-abstand fragt allgemein nach W_el = 1/2·C·U² und C = ε₀·A/d, während ph12-kondensator-ziehen als tier2_synthesis mehrteilig nach C, U, W_el und Herkunft der Arbeit fragt. Kein identischer Einzelabruf (Kategorie C, bleibt aktiv)."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-physik-elektrisches-feld-kondensator-millikan",
@@ -96,10 +96,10 @@
       "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",
       "de_by_id": "01K8GB60000000000000000J03",
       "de_by_question": "Wie lautet die Thomsonsche Schwingungsgleichung für die Periodendauer T eines ungedämpften elektromagnetischen LC-Schwingkreises?",
-      "category": "A",
-      "academy_slug": "ph12-thomson-gleichung",
-      "action": "propose-replace-after-approval",
-      "reason": "Identischer Einzelabruf zur Thomson-Gleichung f₀ = 1/(2π·√(L·C)) eines LC-Schwingkreises; direkt abgedeckt durch in-schwingkreis (Kategorie A, Vorschlag bis Freigabe)."
+      "category": "C",
+      "academy_slug": null,
+      "action": "keep-active",
+      "reason": "Die alte Frage fragt nach der Periodendauer T = 2π·√(L·C), während ph12-thomson-gleichung nach der Eigenfrequenz f₀ = 1/(2π·√(L·C)) fragt. Kein identischer Einzelabruf (Kategorie C, bleibt aktiv)."
     },
     {
       "de_by_cell": "de-by:gymnasium-11-physik-induktion-schwingkreis-wechselstrom",

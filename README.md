@@ -85,6 +85,7 @@ Hands-on training apps that build understanding before [ZAM](https://github.com/
 | Wirtschaft 11 Fachoberschule (LehrplanPLUS Bayern, BWL gültig ab 2026/27 und VWL, Ausbildungsrichtung W) | [`wirtschaft-fos-11/`](wirtschaft-fos-11/) | Built by Pages on merge | `zam-academy:wirtschaft-fos-11` |
 | Geschichte 11 Fachoberschule (LehrplanPLUS Bayern, alle Ausbildungsrichtungen) | [`geschichte-fos-11/`](geschichte-fos-11/) | Built by Pages on merge | `zam-academy:geschichte-fos-11` |
 | Deutsch 11 Fachoberschule (LehrplanPLUS Bayern, gültig ab Schuljahr 2026/27; [coverage](docs/deutsch-fos-11-coverage.md)) | [`deutsch-fos-11/`](deutsch-fos-11/) | Built by Pages on merge | `zam-academy:deutsch-fos-11` |
+| Französisch 11 Fachoberschule (LehrplanPLUS Bayern, Grundkurs und Aufbaukurs F12/11; [coverage](docs/franzoesisch-fos-11-coverage.md)) | [`franzoesisch-fos-11/`](franzoesisch-fos-11/) | Built by Pages on merge | `zam-academy:franzoesisch-fos-11` |
 | Physik 9 Realschule (LehrplanPLUS Bayern) | [`physik-realschule-9/`](physik-realschule-9/) | https://academy.zam-os.org/physik-realschule-9/ | `zam-academy:physik-realschule-9` |
 | Relationale Datenbanken und SQL (DE/EN, LehrplanPLUS IT 2.3.1/2.3.2) | [`sql/`](sql/) | https://academy.zam-os.org/sql/ | `zam-academy:sql` |
 | Englisch 5 Realschule (LehrplanPLUS Bayern, für alle Schülerinnen und Schüler) | [`englisch-realschule-5/`](englisch-realschule-5/) | https://academy.zam-os.org/englisch-realschule-5/ | `zam-academy:englisch-realschule-5` |
@@ -285,7 +286,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Natur und Technik 7 Gymnasium: cd nt-gymnasium-7 (dev server on :5269)
 # Physics 10 Gymnasium: cd physik-gymnasium-10 (dev server on :5338)
 # Physik 11 Gymnasium: cd physik-gymnasium-11 (dev server on :5226)
-# Physik 12 Gymnasium: cd physik-gymnasium-12 (dev server on :5369)
+# Physik 12 Gymnasium: cd physik-gymnasium-12 (dev server on :5370)
 # Grade 11 Computer Science: cd informatik-gymnasium-11 (dev server on :5354)
 # Physik 11 Fachoberschule: cd physik-fos-11 (dev server on :5353)
 # Biologie 11 Fachoberschule: cd biologie-fos-11 (dev server on :5356)
@@ -296,6 +297,7 @@ cd uml                 # or: cd physik-realschule-9 (dev server on :5181), cd sq
 # Wirtschaft 11 Fachoberschule: cd wirtschaft-fos-11 (dev server on :5366)
 # Geschichte 11 Fachoberschule: cd geschichte-fos-11 (dev server on :5367)
 # Deutsch 11 Fachoberschule: cd deutsch-fos-11 (dev server on :5368)
+# Französisch 11 Fachoberschule: cd franzoesisch-fos-11 (dev server on :5369)
 # Deutsch 11 Gymnasium: cd deutsch-gymnasium-11 (dev server on :5361)
 # Geography 5 Realschule: cd geographie-realschule-5 (dev server on :5240)
 # Geography 6 Realschule: cd geographie-realschule-6 (dev server on :5257)
@@ -706,4 +708,4 @@ also deklariert sie keine `replaces` und kein `retired_items`. Lehrkraftprüfung
 und Lehrervideos bleiben offen (`version: "0.0"`). Siehe
 [Lehrplan-Abgleich und Bestand](docs/wirtschaft-fos-11-coverage.md).
 
-The [Physik 12 Gymnasium package](physik-gymnasium-12/) covers both Anforderungsniveaus of the Bavarian LehrplanPLUS Gymnasium curriculum (excluding Biophysik) across 42 lessons in four Lernbereiche: `21` shared core lessons for `gA` (`LB 1`–`LB 3`) plus `21` `eA`-only extensions and experimental methods (`LB 4`), covering static electric/magnetic fields, Coulomb regression, RC/RL/LC differential equations, particle trajectories and relativity, Hall effect, induction, damped/forced oscillations, AC phasors and filters, dipole/Maxwell radiation, polarization, double-slit/grating/single-slit/Bragg diffraction, X-ray bremsstrahlung, the EM spectrum, everyday EMF evaluation, and measurement uncertainty. It provides `42` live SVG models, `38` two-level calculation generators, `42` workshops, an experiment notebook (`4` `gA` / `10` `eA` tasks, `physik_gym12_academy_progress_v1`), and `126` linked ZAM cards (`63` trackless + `63` `track: "eA"`). Its [coverage matrix](physik-gymnasium-12/coverage.json) verifies all `64` verbatim LehrplanPLUS rows (`20` `gA` + `44` `eA`, `0` not found); [`replaces-de-by.json`](physik-gymnasium-12/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records all `20` items across the `5` adjacent legacy `de-by` cells (`5` A, `0` B, `15` C) without activating `replaces` or `retired_items` in `cell.json`. Teacher review and teacher videos remain open (`version: "0.0"`). See [curriculum coverage and legacy inventory](docs/physik-gymnasium-12-coverage.md).
+The [Physik 12 Gymnasium package](physik-gymnasium-12/) covers both Anforderungsniveaus of the Bavarian LehrplanPLUS Gymnasium curriculum (excluding Biophysik) across 42 lessons in four Lernbereiche: `21` shared core lessons for `gA` (`LB 1`–`LB 3`) plus `21` `eA`-only extensions and experimental methods (`LB 4`), covering static electric/magnetic fields, Coulomb regression, RC/RL/LC differential equations, particle trajectories and relativity, Hall effect, induction, damped/forced oscillations, AC phasors and filters, dipole/Maxwell radiation, polarization, double-slit/grating/single-slit/Bragg diffraction, X-ray bremsstrahlung, the EM spectrum, everyday EMF evaluation, and measurement uncertainty. It provides `42` live SVG models, `38` two-level calculation generators, `42` workshops, an experiment notebook (`4` `gA` / `10` `eA` tasks, `physik_gym12_academy_progress_v1`), and `126` linked ZAM cards (`21` trackless atoms = `63` cards + `21` atoms with `track: "eA"` = `63` cards). Its [coverage matrix](physik-gymnasium-12/coverage.json) verifies all `64` verbatim LehrplanPLUS rows (`20` `gA` + `44` `eA`, `0` not found); [`replaces-de-by.json`](physik-gymnasium-12/replaces-de-by.json) (`status: "proposal-only"`, `approved: null`) records all `20` items across the `5` adjacent legacy `de-by` cells (`3` A, `0` B, `17` C) without activating `replaces` or `retired_items` in `cell.json`. Teacher review and teacher videos remain open (`version: "0.0"`). See [curriculum coverage and legacy inventory](docs/physik-gymnasium-12-coverage.md).
