@@ -29,7 +29,7 @@ export function stufeHybrid(params: {
 const STUFE_LABEL: Record<HybridStufe, string> = {
   auffaelligkeit: "Auffälligkeit",
   bedrohung: "Bedrohung",
-  krieg: "Krieg (bewaffneter Angriff)",
+  krieg: "Kriegsschwelle (bewaffneter Angriff zu prüfen)",
 };
 
 const AKTEUR_LABEL: Record<string, string> = {
@@ -124,7 +124,7 @@ export const hybridEinstufungLab: LabDef = {
          .join("")}
        <path d="M${x} 128 l-7 -12 h14 Z" fill="var(--f-ink)"/>
        ${label(310, 186, `Akteur: ${AKTEUR_LABEL[str(s, "akteur")]} · Einstufung: ${STUFE_LABEL[r.stufe]}`, "lbl small strong")}
-       ${label(310, 206, "Militärische Gewalt eines Staates überschreitet die Schwelle zum bewaffneten Angriff.", "lbl tiny muted")}`,
+       ${label(310, 206, "Militärische Gewalt eines Staates: Ob ein bewaffneter Angriff vorliegt, ist rechtlich zu prüfen.", "lbl tiny muted")}`,
     );
   },
   readout: (s) => {
@@ -135,7 +135,7 @@ export const hybridEinstufungLab: LabDef = {
       militaer: bool(s, "militaer"),
     });
     if (r.stufe === "krieg")
-      return "Einstufung Krieg: Militärische Gewalt eines staatlichen Akteurs kommt einem bewaffneten Angriff gleich; Selbstverteidigung nach Art. 51 UN-Charta wäre möglich.";
+      return "Kriegsschwelle: Setzt ein staatlicher Akteur militärische Gewalt ein, ist zu prüfen, ob ein bewaffneter Angriff vorliegt. Nur dann besteht das Recht auf Selbstverteidigung nach Art. 51 UN-Charta; das Modell nimmt diese rechtliche Prüfung nicht vor.";
     if (bool(s, "militaer"))
       return `Einstufung ${STUFE_LABEL[r.stufe]} (Modellwert ${fmtDe(r.score)}): Bewaffnete Gewalt einer nichtstaatlichen Gruppe oder Person ist ein Fall für Polizei und Terrorabwehr, kein Krieg zwischen Staaten.`;
     return `Einstufung ${STUFE_LABEL[r.stufe]} (Modellwert ${fmtDe(r.score)} von 100): Je organisierter die Akteure und je stärker Entscheidungen und Gesellschaft gestört werden, desto ernster die Lage.`;

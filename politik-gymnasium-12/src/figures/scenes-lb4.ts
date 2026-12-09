@@ -428,10 +428,10 @@ export function reformPruefung(active = 0): ExplorerFigureOutput {
       },
       {
         head: "Wahlrecht ab 16",
-        body: "Europawahl seit 2024\nBundestag: Art. 38 ändern\n(Zweidrittelmehrheit)",
+        body: "Europawahl seit 2024\nBundestag: Art. 38 ändern\n2/3 Bundestag und Bundesrat",
         colour: P.green,
         detail:
-          "Junge Menschen sind von langfristigen Entscheidungen besonders betroffen.",
+          "Junge Menschen sind von langfristigen Entscheidungen besonders betroffen. Für Bundestagswahlen müsste Art. 38 GG geändert werden: zwei Drittel der Mitglieder des Bundestages und zwei Drittel der Stimmen des Bundesrates (Art. 79 Abs. 2 GG).",
       },
       {
         head: "E-Voting",

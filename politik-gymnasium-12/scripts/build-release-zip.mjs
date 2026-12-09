@@ -88,8 +88,8 @@ mit demselben Benutzerkonto teilen, sollten am Ende über „Lokalen
 Fortschritt zurücksetzen“ der Lernstand und alle Texte gelöscht werden.
 
 Auf dem Lernpfad wählst du dein Anforderungsniveau:
-- „Grundlegendes Anforderungsniveau (gA)“ (27 Lektionen) oder
-- „Erhöhtes Anforderungsniveau (eA)“ (47 Lektionen inklusive der 20 eA-Vertiefungen).
+- „Grundlegendes Anforderungsniveau (gA)“ (28 Lektionen) oder
+- „Erhöhtes Anforderungsniveau (eA)“ (48 Lektionen inklusive der 20 eA-Vertiefungen).
 
 In einer Lektion wählst du unter „Arbeitsweise“ zwischen
 - „Level 1 · mit Leitfragen“ und

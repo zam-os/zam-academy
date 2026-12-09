@@ -8,7 +8,11 @@ import { bool, fmtDe, type LabDef, num } from "./core";
 
 export type StaatsTyp = "konsolidiert" | "schwach" | "verfallend" | "gescheitert";
 
-/** Simplified typology after Schneckener: below 35 a function counts as failing, from 65 as fulfilled. */
+/**
+ * Simplified model on the three features named in the curriculum (Gewaltmonopol, Infrastruktur, Wohlfahrt).
+ * The type names are borrowed from Schneckener, whose third function is Legitimität und Rechtsstaatlichkeit,
+ * not Infrastruktur. Below 35 a function counts as failing, from 65 as fulfilled.
+ */
 export function staatsTyp(params: { gewalt: number; infrastruktur: number; wohlfahrt: number }): StaatsTyp {
   const { gewalt, infrastruktur, wohlfahrt } = params;
   if (gewalt >= 65 && infrastruktur >= 65 && wohlfahrt >= 65) return "konsolidiert";
@@ -27,7 +31,7 @@ const TYP_TEXT: Record<StaatsTyp, string> = {
 export const fragilitaetLab: LabDef = {
   title: "Staatlichkeits-Check",
   prompt:
-    "Bewerte die drei Kernfunktionen eines fiktiven Staates. Das vereinfachte Modell folgt den Merkmalen des Lehrplans und der Typologie von Ulrich Schneckener.",
+    "Bewerte die drei Kernfunktionen eines fiktiven Staates. Das vereinfachte Modell nutzt die drei Merkmale des Lehrplans. Die Typenbezeichnungen sind an Ulrich Schneckener angelehnt, der als dritte Funktion statt Infrastruktur Legitimität und Rechtsstaatlichkeit nennt.",
   init: () => ({ gewalt: 50, infrastruktur: 50, wohlfahrt: 50 }),
   controls: () => [
     { type: "range", key: "gewalt", label: "Staatliches Gewaltmonopol", min: 0, max: 100, step: 5, format: (v) => `${fmtDe(v)} / 100` },

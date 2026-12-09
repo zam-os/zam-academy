@@ -310,7 +310,7 @@ export function bundeswehrRecht(active = 0): ExplorerFigureOutput {
         body: "Streitkräfte zur Verteidigung\nVerteidigungsfall: Art. 115a\nBundestag 2/3 + Bundesrat",
         colour: P.slate,
         detail:
-          "Außer zur Verteidigung darf die Bundeswehr nur eingesetzt werden, soweit das Grundgesetz es ausdrücklich zulässt. Den Verteidigungsfall stellt der Bundestag mit Zweidrittelmehrheit und Zustimmung des Bundesrates fest.",
+          "Außer zur Verteidigung darf die Bundeswehr nur eingesetzt werden, soweit das Grundgesetz es ausdrücklich zulässt. Den Verteidigungsfall stellt der Bundestag mit Zustimmung des Bundesrates fest, mit zwei Dritteln der abgegebenen Stimmen, mindestens der Mehrheit seiner Mitglieder.",
       },
       {
         head: "Ausland · Art. 24 Abs. 2",

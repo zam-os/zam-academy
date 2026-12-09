@@ -37,6 +37,24 @@ assert.match(instructions, /In einer Lektion.*Arbeitsweise/);
 assert.ok(instructions.includes("Level 1 · mit Leitfragen"));
 assert.ok(instructions.includes("Level 2 · Transfer"));
 assert.ok(instructions.includes("Lokalen\nFortschritt zurücksetzen") || instructions.includes("Lokalen Fortschritt zurücksetzen"));
+const lessons = [1, 2, 3, 4, 5].flatMap((n) =>
+  JSON.parse(
+    readFileSync(join(root, `src/curriculum/lessons-lb${n}.json`), "utf8"),
+  ),
+);
+const ga = lessons.filter((lesson) => lesson.tracks.includes("gA")).length;
+const eaOnly = lessons.length - ga;
+assert.ok(instructions.includes(`(${ga} Lektionen)`), "gA lesson count");
+assert.ok(
+  instructions.includes(
+    `(${lessons.length} Lektionen inklusive der ${eaOnly} eA-Vertiefungen)`,
+  ),
+  "eA lesson count",
+);
+assert.ok(
+  html.toString().includes(`): ${lessons.length} Lektionen über`),
+  "page description lesson count",
+);
 assert.doesNotMatch(
   instructions,
   /GESCHICHTE|BIOLOGIE|GPG|REALSCHULE|MITTELSCHULE|NATUR UND TECHNIK/,
