@@ -25,7 +25,7 @@ npm run dev
 npm run package:zip
 ```
 
-The dev server uses port 5372. Progress and optional drafts stay in this browser;
+The dev server uses port 5374. Progress and optional drafts stay in this browser;
 the reset button deletes both. The app never sends learner text or records speech.
 Listening uses an installed local voice or the accessible transcript.
 
