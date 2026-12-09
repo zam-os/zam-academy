@@ -1,0 +1,293 @@
+[
+  {
+    "id": "pg12-individuum-staat-ideologien",
+    "lb": 3,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 3 (eA): Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+    "title": "Individuum und Staat: Konservatismus, Liberalismus, Sozialismus",
+    "period": "LB 3 · Theorien & Utopien (eA)",
+    "intro": "Wie viel Freiheit braucht der Einzelne, wie viel Ordnung und wie viel Gleichheit die Gesellschaft? Drei große politische Theorien des 19. Jahrhunderts geben bis heute unterschiedliche Antworten.",
+    "review": "Rückgriff auf Geschichte: Französische Revolution und Industrialisierung bilden den Hintergrund der großen politischen Strömungen.",
+    "grundwissen": ["Liberalismus", "Konservatismus", "Sozialismus", "Menschenbild"],
+    "paragraphs": [
+      "Der Liberalismus stellt das freie, vernunftbegabte Individuum in den Mittelpunkt. Seine Wurzeln liegen bei John Locke, der Leben, Freiheit und Eigentum als natürliche Rechte verstand; Adam Smith begründete die Idee des freien Marktes, John Stuart Mill verteidigte die Meinungsfreiheit. Der Staat soll die Rechte des Einzelnen schützen, durch Verfassung und Gewaltenteilung begrenzt sein und möglichst wenig in Wirtschaft und Privatleben eingreifen. Spätere Strömungen wie der Sozialliberalismus erkannten an, dass Freiheit auch soziale Voraussetzungen hat.",
+      "Der Konservatismus entstand als Antwort auf die Französische Revolution. Edmund Burke warnte 1790 davor, eine über Generationen gewachsene Ordnung nach abstrakten Vernunftplänen umzustürzen. Konservative sehen den Menschen eingebunden in Familie, Religion, Gemeinschaft und Tradition; der Staat soll Ordnung und Stabilität sichern. Wandel lehnen sie nicht grundsätzlich ab, er soll aber behutsam und an Bewährtem orientiert erfolgen.",
+      "Der Sozialismus reagierte auf die soziale Not der Industrialisierung. Karl Marx und Friedrich Engels sahen im Privateigentum an Produktionsmitteln die Ursache von Ausbeutung und Klassengegensätzen; das Kommunistische Manifest von 1848 forderte die revolutionäre Überwindung der bürgerlichen Gesellschaft. Der demokratische Sozialismus und die Sozialdemokratie setzten dagegen auf Reformen im Rahmen der Demokratie: Der Staat soll durch Umverteilung, Arbeitsrecht und soziale Sicherung Gleichheit herstellen.",
+      "Ideengeschichtlich verschiebt sich die Antwort auf die Frage nach dem Verhältnis von Individuum und Staat: vom Schutz der Freiheit vor dem Staat (Liberalismus) über die Bewahrung gemeinschaftlicher Ordnung (Konservatismus) zur Herstellung von Gleichheit durch Staat oder Gesellschaft (Sozialismus). Moderne Parteien verbinden Elemente aller drei Strömungen; das Grundgesetz vereint liberale Grundrechte, eine stabile Ordnung und das Sozialstaatsprinzip. Im Labor kannst du Positionen auf zwei Achsen verorten."
+    ],
+    "takeaway": "Liberalismus betont die Freiheit des Einzelnen und einen begrenzten Staat, Konservatismus gewachsene Ordnung und behutsamen Wandel, Sozialismus Gleichheit durch Umverteilung oder Vergesellschaftung. Ihr Menschenbild bestimmt jeweils die Rolle des Staates.",
+    "sourceIds": ["lehrplan-ea", "wiki-liberalismus", "wiki-konservatismus", "wiki-sozialismus", "wiki-locke", "bpb-politiklexikon"],
+    "figures": ["ideologienDreieck"],
+    "lab": "ideologieKompassLab",
+    "quiz": {
+      "question": "Welche Aussage entspricht am ehesten dem Konservatismus?",
+      "answer": "Bewährte Ordnungen und Traditionen sollen bewahrt und nur behutsam verändert werden.",
+      "wrong": [
+        "Der Staat soll sich aus Wirtschaft und Privatleben möglichst ganz heraushalten.",
+        "Das Privateigentum an Produktionsmitteln soll zugunsten der Gleichheit überwunden werden."
+      ],
+      "explanation": "Die erste falsche Antwort beschreibt klassischen Liberalismus, die zweite Sozialismus. Konservative betonen gewachsene Ordnung, Gemeinschaft und vorsichtigen Wandel."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Aussagen den Strömungen zuordnen",
+      "instruction": "Ordne die Aussagen der politischen Theorie zu, der sie am besten entsprechen.",
+      "categories": ["Liberalismus", "Konservatismus", "Sozialismus"],
+      "entries": [
+        { "text": "Jeder Mensch hat unveräußerliche Rechte, die der Staat nicht antasten darf.", "target": 0, "feedback": "Natürliche Rechte des Individuums sind der Kern liberalen Denkens." },
+        { "text": "Die Weisheit vieler Generationen steckt in Institutionen, die man nicht leichtfertig abschafft.", "target": 1, "feedback": "Respekt vor gewachsenen Ordnungen ist konservativ." },
+        { "text": "Solange wenige die Fabriken besitzen, bleibt die Freiheit der Arbeiter nur formal.", "target": 2, "feedback": "Die Kritik am Privateigentum an Produktionsmitteln ist sozialistisch." },
+        { "text": "Der freie Wettbewerb bringt den größten Wohlstand für alle hervor.", "target": 0, "feedback": "Vertrauen in den Markt ist typisch für den wirtschaftlichen Liberalismus." },
+        { "text": "Familie und Glaube geben dem Einzelnen Halt und der Gesellschaft Stabilität.", "target": 1, "feedback": "Die Betonung von Gemeinschaft und Religion ist konservativ." }
+      ],
+      "conclusion": "Die drei Strömungen beantworten dieselbe Frage verschieden: Was braucht der Mensch, um gut zu leben – Freiheit, Ordnung oder Gleichheit?"
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Vergleiche das Verhältnis von Individuum und Staat im Liberalismus, Konservatismus und Sozialismus.",
+        "hints": ["Beginne jeweils mit dem Menschenbild.", "Leite daraus die Aufgabe des Staates ab."],
+        "model": "Der Liberalismus sieht den Menschen als freies, vernunftbegabtes Individuum; der Staat soll vor allem dessen Rechte schützen und sich sonst zurückhalten. Der Konservatismus versteht den Menschen als eingebunden in Familie, Religion und Tradition; der Staat soll Ordnung und Stabilität sichern und Wandel behutsam gestalten. Der Sozialismus sieht den Menschen durch die gesellschaftlichen Verhältnisse geprägt; Staat oder Gesellschaft sollen Ungleichheit abbauen, etwa durch Umverteilung oder Vergesellschaftung. Gemeinsam ist allen, dass sie aus dem Menschenbild die Rolle des Staates ableiten.",
+        "criteria": ["Menschenbild jeder Strömung benannt", "Rolle des Staates jeweils abgeleitet", "Vergleich mit Gemeinsamkeit oder Unterschied formuliert"]
+      },
+      "2": {
+        "prompt": "Untersuche, welche Elemente der drei Strömungen sich im Grundgesetz wiederfinden, und beurteile, ob das Grundgesetz einer Strömung besonders nahesteht.",
+        "hints": ["Denke an Grundrechte, Eigentum, Familie und Sozialstaat.", "Begründe dein Urteil mit Artikeln oder Prinzipien."],
+        "model": "Liberale Elemente sind die Grundrechte als Abwehrrechte, die Gewaltenteilung und der Schutz des Eigentums. Konservative Elemente zeigen sich im besonderen Schutz von Ehe und Familie und im Anspruch auf eine stabile, wehrhafte Ordnung, deren Kern nach Art. 79 Abs. 3 GG unveränderlich ist. Sozialistische beziehungsweise sozialdemokratische Gedanken finden sich im Sozialstaatsprinzip und darin, dass Eigentum auch dem Wohl der Allgemeinheit dienen soll. Das Grundgesetz steht daher keiner Strömung allein nahe, sondern verbindet ihre Grundwerte Freiheit, Ordnung und Gleichheit zu einem Kompromiss.",
+        "criteria": ["Elemente aller drei Strömungen im Grundgesetz nachgewiesen", "Belege aus Grundrechten oder Prinzipien", "Begründetes Urteil zur Nähe einer Strömung"]
+      }
+    }
+  },
+  {
+    "id": "pg12-aufklaerung-staatstheorien",
+    "lb": 3,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 3 (eA): Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+    "title": "Staatstheorien der Aufklärung: Locke, Montesquieu, Rousseau",
+    "period": "LB 3 · Theorien & Utopien (eA)",
+    "intro": "Im Zeitalter absoluter Monarchen klangen Menschenrechte, Gewaltenteilung und Volkssouveränität wie Utopien. Heute sind sie Grundlage jeder modernen Demokratie.",
+    "grundwissen": ["Gesellschaftsvertrag", "Gewaltenteilung", "Volkssouveränität", "Naturrecht"],
+    "paragraphs": [
+      "Im 17. und 18. Jahrhundert regierten in Europa meist absolute Monarchen, die ihre Macht auf göttliches Recht stützten. Die Denker der Aufklärung stellten dem ein Gedankenexperiment entgegen: Wie würden freie und gleiche Menschen, die in einem Naturzustand ohne Staat leben, eine Ordnung begründen? Ihre Antwort war der Gesellschaftsvertrag – ein Staat, der nur durch die Zustimmung der Menschen legitim ist. Zu ihrer Zeit waren diese Entwürfe utopische Denkmodelle, Gegenbilder zur bestehenden Herrschaft.",
+      "John Locke schrieb in den „Zwei Abhandlungen über die Regierung“ (1689), dass Menschen von Natur aus Rechte auf Leben, Freiheit und Eigentum haben. Sie gründen einen Staat, um diese Rechte zu schützen. Verletzt eine Regierung sie, haben die Bürger ein Widerstandsrecht. Locke trennte bereits die gesetzgebende von der ausführenden Gewalt und gab der Legislative den Vorrang.",
+      "Montesquieu entwickelte in „Vom Geist der Gesetze“ (1748) die Lehre von der Gewaltenteilung. Freiheit ist nur gesichert, wenn gesetzgebende, ausführende und richterliche Gewalt in verschiedenen Händen liegen und sich gegenseitig begrenzen. Liegen zwei oder alle drei Gewalten bei derselben Person oder Körperschaft, droht Willkür. Jean-Jacques Rousseau begründete im „Gesellschaftsvertrag“ (1762) die Volkssouveränität: Alle Herrschaft geht vom Volk aus, das sich selbst Gesetze gibt; sein Gemeinwille kann nicht übertragen werden.",
+      "Diese Ideen wurden Wirklichkeit: in der amerikanischen Verfassung mit ihren checks and balances, in der französischen Erklärung der Menschen- und Bürgerrechte von 1789 und schließlich im Grundgesetz. Art. 1 schützt die Menschenwürde und bekennt sich zu den Menschenrechten, Art. 20 bestimmt, dass alle Staatsgewalt vom Volke ausgeht und durch besondere Organe der Gesetzgebung, der vollziehenden Gewalt und der Rechtsprechung ausgeübt wird. Was als Utopie begann, wurde zum Fundament moderner Demokratien."
+    ],
+    "takeaway": "Locke begründete natürliche Rechte und das Widerstandsrecht, Montesquieu die Gewaltenteilung, Rousseau die Volkssouveränität. Als Gegenbilder zum Absolutismus waren sie utopisch – heute bilden sie die Grundlage moderner Demokratien wie des Grundgesetzes.",
+    "sourceIds": ["lehrplan-ea", "wiki-locke", "wiki-zwei-abhandlungen", "wiki-montesquieu", "wiki-geist-gesetze", "wiki-gewaltenteilung", "wiki-volkssouveraenitaet", "wiki-gesellschaftsvertrag", "gg-art20"],
+    "figures": ["aufklaererVergleich"],
+    "lab": "gewaltenteilungLab",
+    "quiz": {
+      "question": "Warum verlangt Montesquieu die Trennung der drei Gewalten?",
+      "answer": "Weil Freiheit nur gesichert ist, wenn sich Gesetzgebung, Ausführung und Rechtsprechung gegenseitig begrenzen.",
+      "wrong": [
+        "Weil die Verwaltung eines großen Staates zu viel Arbeit für eine einzelne Behörde ist.",
+        "Weil das Volk in direkter Abstimmung über jedes Gerichtsurteil entscheiden soll."
+      ],
+      "explanation": "Montesquieu ging es nicht um Arbeitsteilung, sondern um Machtbegrenzung: Wer Gesetze macht, ausführt und darüber richtet, kann willkürlich herrschen."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Ideen den Aufklärern zuordnen",
+      "instruction": "Ordne jede Idee dem Denker zu, mit dem sie vor allem verbunden ist.",
+      "categories": ["John Locke", "Montesquieu", "Jean-Jacques Rousseau"],
+      "entries": [
+        { "text": "Der Staat ist dazu da, Leben, Freiheit und Eigentum zu schützen.", "target": 0, "feedback": "Die natürlichen Rechte stehen im Zentrum von Lockes Theorie." },
+        { "text": "Richter dürfen nicht zugleich Gesetzgeber sein.", "target": 1, "feedback": "Die Trennung der Gewalten ist Montesquieus Kernforderung." },
+        { "text": "Das Volk ist der Souverän und gibt sich seine Gesetze selbst.", "target": 2, "feedback": "Volkssouveränität und Gemeinwille sind Rousseaus Leitideen." },
+        { "text": "Bricht eine Regierung das Vertrauen der Bürger, dürfen diese Widerstand leisten.", "target": 0, "feedback": "Locke begründet ein Widerstandsrecht gegen ungerechte Herrschaft." }
+      ],
+      "conclusion": "Zusammen ergeben die Ideen das Bild des demokratischen Verfassungsstaats: geschützte Rechte, geteilte Macht und Herrschaft durch das Volk."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Erläutere, warum die Staatstheorien von Locke und Montesquieu vor ihrem historischen Hintergrund als utopische Denkmodelle gelten können.",
+        "hints": ["Wie sah Herrschaft im 17. und 18. Jahrhundert aus?", "Was war an den Entwürfen neu und gegenwartskritisch?"],
+        "model": "Locke und Montesquieu schrieben in einer Zeit absoluter Monarchien, in denen Herrscher ihre Macht auf Gottes Gnade stützten und Gesetzgebung, Verwaltung und Rechtsprechung in einer Hand lagen. Lockes Idee, dass jeder Mensch natürliche Rechte hat und Regierung nur durch Zustimmung legitim ist, und Montesquieus Forderung, die Gewalten zu trennen, entwarfen ein Gegenbild zu dieser Wirklichkeit. Damit erfüllten sie typische Funktionen einer Utopie: Sie kritisierten die Gegenwart und entwarfen eine bessere Ordnung, die es so noch nirgends gab.",
+        "criteria": ["Historischer Hintergrund beschrieben", "Kernideen beider Denker genannt", "Utopischer Charakter (Gegenbild, Kritik) begründet"]
+      },
+      "2": {
+        "prompt": "Reflektiere die Bedeutung der Aufklärungstheorien als Grundlage moderner Demokratien am Beispiel des Grundgesetzes und zeige eine heutige Gefährdung auf.",
+        "hints": ["Nutze Art. 1 und Art. 20 GG.", "Wo werden Gewaltenteilung oder Volkssouveränität heute infrage gestellt?"],
+        "model": "Das Grundgesetz setzt die Ideen der Aufklärung um: Art. 1 schützt die Menschenwürde und bekennt sich zu den Menschenrechten, wie Locke sie als natürliche Rechte dachte. Art. 20 bestimmt, dass alle Staatsgewalt vom Volke ausgeht und durch Gesetzgebung, vollziehende Gewalt und Rechtsprechung ausgeübt wird – Rousseaus Volkssouveränität und Montesquieus Gewaltenteilung. Gefährdet sind diese Grundlagen heute etwa, wenn Regierungen in anderen Staaten Verfassungsgerichte entmachten oder Medien kontrollieren. Das zeigt, dass die Ideen der Aufklärung keine Selbstverständlichkeit sind, sondern ständig verteidigt werden müssen.",
+        "criteria": ["Bezug zu Art. 1 und Art. 20 GG hergestellt", "Theorien korrekt zugeordnet", "Aktuelle Gefährdung reflektiert"]
+      }
+    }
+  },
+  {
+    "id": "pg12-utopie-dystopie",
+    "lb": 3,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 3 (eA): Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+    "title": "Utopien und Dystopien: Merkmale und zeitgenössische Beispiele",
+    "period": "LB 3 · Theorien & Utopien (eA)",
+    "intro": "Vom „Nicht-Ort“ Utopia bis zur Gesundheitsdiktatur in „Corpus Delicti“: Entwürfe idealer und albtraumhafter Gesellschaften sagen viel über die Herausforderungen ihrer Gegenwart.",
+    "grundwissen": ["Utopie", "Dystopie", "Gegenwartskritik", "Warnfunktion"],
+    "paragraphs": [
+      "Der Begriff Utopie geht auf Thomas Morus zurück, der 1516 die Insel „Utopia“ beschrieb. Das griechische Kunstwort bedeutet „Nicht-Ort“ und klingt zugleich nach „guter Ort“. Eine Utopie entwirft eine ideale Gesellschaftsordnung, die räumlich oder zeitlich von der Gegenwart getrennt ist – auf einer fernen Insel oder in der Zukunft. Typische Merkmale sind ein geschlossenes Gesamtbild von Herrschaft, Wirtschaft und Alltag und ein deutlicher Kontrast zu den Missständen der Entstehungszeit.",
+      "Die Dystopie ist das Gegenstück: Sie zeigt eine Gesellschaft, in der Entwicklungen der Gegenwart in eine albtraumhafte Zukunft gesteigert sind. Klassiker sind Aldous Huxleys „Schöne neue Welt“ (1932) und George Orwells „1984“ (1949). Typisch sind totale Überwachung, Manipulation durch Sprache und Medien, der Verlust von Individualität und eine Hauptfigur, die gegen das System aufbegehrt. Oft entsteht die Dystopie aus einer Utopie, die mit Zwang verwirklicht wird.",
+      "Auch zeitgenössische Werke greifen politische und gesellschaftliche Herausforderungen auf. In Juli Zehs Roman „Corpus Delicti“ (2009) herrscht ein System, das Gesundheit zur obersten Pflicht macht und Schlaf, Ernährung und Körperdaten der Bürgerinnen und Bürger überwacht; die Hauptfigur Mia Holl gerät in Konflikt mit dieser „Methode“. Marc-Uwe Klings „QualityLand“ (2017) zeigt satirisch eine Welt, in der Algorithmen Partnerwahl, Beruf und Konsum bestimmen. Serien wie „Black Mirror“ spielen ähnliche Szenarien zu Technik und Gesellschaft durch.",
+      "Wer eine Utopie oder Dystopie analysiert, fragt: Welche Entwicklung der Gegenwart wird zugespitzt – Datensammlung, Gesundheitsschutz, künstliche Intelligenz, Klimawandel? Welche Werte stehen auf dem Spiel? Daraus lassen sich politische Maßnahmen ableiten, etwa Datenschutzregeln, Transparenzpflichten für Algorithmen oder Grenzen staatlicher Eingriffe, und eigene Handlungsmöglichkeiten, etwa ein bewusster Umgang mit den eigenen Daten."
+    ],
+    "kriterien": {
+      "title": "Kriterienkatalog: Utopie oder Dystopie analysieren",
+      "steps": [
+        "Werk einordnen: Titel, Urheberin oder Urheber, Jahr, Medium (Roman, Film, Serie, Graphic Novel)",
+        "Gesellschaftsordnung beschreiben: Herrschaft, Wirtschaft, Technik, Stellung des Individuums",
+        "Gegenwartsbezug klären: Welche heutige Entwicklung wird zugespitzt?",
+        "Funktion bestimmen: Gegenwartskritik, Warnung, Idealbild oder Antrieb zur Veränderung",
+        "Politische Maßnahmen ableiten, die der Fehlentwicklung begegnen",
+        "Eigene Handlungsmöglichkeiten benennen und begründen"
+      ]
+    },
+    "takeaway": "Utopien entwerfen ideale, Dystopien albtraumhafte Gesellschaften als Gegenbild oder Steigerung der Gegenwart. Zeitgenössische Werke wie „Corpus Delicti“ oder „QualityLand“ machen aktuelle Herausforderungen sichtbar und regen politische Maßnahmen an.",
+    "sourceIds": ["lehrplan-ea", "wiki-utopie", "wiki-utopia", "wiki-dystopie", "wiki-corpus-delicti", "wiki-qualityland"],
+    "figures": ["utopieMerkmale"],
+    "quiz": {
+      "question": "Was unterscheidet eine Dystopie von einer Utopie?",
+      "answer": "Die Dystopie zeigt eine abschreckende Gesellschaft, in der Entwicklungen der Gegenwart negativ zugespitzt sind.",
+      "wrong": [
+        "Die Dystopie spielt immer in der Vergangenheit, die Utopie immer in der Zukunft.",
+        "Die Dystopie ist eine wissenschaftliche Prognose, die Utopie eine erfundene Geschichte."
+      ],
+      "explanation": "Beide sind fiktionale Entwürfe. Die Utopie zeigt ein Ideal, die Dystopie eine Warnung – beide beziehen sich auf die Gegenwart ihrer Entstehung."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Merkmale erkennen",
+      "instruction": "Ordne die Beschreibungen danach, ob sie eher eine Utopie, eine Dystopie oder den Gegenwartsbezug eines Werks kennzeichnen.",
+      "categories": ["Utopie", "Dystopie", "Gegenwartsbezug"],
+      "entries": [
+        { "text": "Auf einer fernen Insel gibt es kein Privateigentum, alle arbeiten wenige Stunden und teilen gerecht.", "target": 0, "feedback": "Ein idealer Gegenentwurf an einem fernen Ort ist typisch utopisch." },
+        { "text": "Ein System bewertet jede Bürgerin nach ihren Daten und bestraft Abweichungen.", "target": 1, "feedback": "Überwachung und Kontrolle sind typische dystopische Merkmale." },
+        { "text": "Der Roman greift auf, dass Fitness-Apps und Krankenkassen heute Gesundheitsdaten sammeln.", "target": 2, "feedback": "Hier wird die heutige Entwicklung benannt, die das Werk zuspitzt." },
+        { "text": "Die Hauptfigur beginnt, an der scheinbar perfekten Ordnung zu zweifeln, und wird verfolgt.", "target": 1, "feedback": "Der Konflikt des Einzelnen mit dem System ist ein Grundmuster der Dystopie." }
+      ],
+      "conclusion": "Utopie und Dystopie sind zwei Seiten derselben Frage: Wie soll – und wie darf – eine Gesellschaft nicht werden?"
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Analysiere eine zeitgenössische Utopie oder Dystopie mithilfe des Kriterienkatalogs.",
+        "hints": ["Du kannst „Corpus Delicti“, „QualityLand“ oder ein selbst gewähltes Werk nutzen.", "Arbeite den Gegenwartsbezug genau heraus."],
+        "model": "Juli Zehs Roman „Corpus Delicti“ (2009) zeigt eine Gesellschaft, in der ein System namens „Methode“ Gesundheit zur Bürgerpflicht macht. Der Staat überwacht Schlaf, Ernährung und Blutwerte, Krankheit gilt als Vergehen, und wer sich verweigert, wird bestraft. Die Hauptfigur Mia Holl gerät nach dem Tod ihres Bruders in Konflikt mit dem System. Zugespitzt wird die heutige Tendenz, Gesundheitsdaten zu sammeln und individuelles Verhalten zu optimieren. Das Werk erfüllt eine Warnfunktion: Es zeigt, wie ein legitimes Ziel wie Gesundheitsschutz zur Diktatur werden kann, wenn es über Freiheit und Selbstbestimmung gestellt wird.",
+        "criteria": ["Werk eingeordnet und Ordnung beschrieben", "Gegenwartsbezug herausgearbeitet", "Funktion begründet bestimmt"]
+      },
+      "2": {
+        "prompt": "Leite aus einer Dystopie zwei konkrete politische Maßnahmen und eine eigene Handlungsmöglichkeit ab, um der dort gezeigten Fehlentwicklung zu begegnen.",
+        "hints": ["Wer müsste handeln: Gesetzgeber, Gerichte, Unternehmen?", "Was kannst du selbst tun?"],
+        "model": "Aus „QualityLand“, wo Algorithmen über Beruf, Partnerschaft und Konsum entscheiden, leite ich erstens eine gesetzliche Transparenzpflicht ab: Menschen müssen erfahren, wenn ein Algorithmus über sie entscheidet, und eine Erklärung verlangen können. Zweitens sollten wichtige Entscheidungen, etwa über Kredite oder Bewerbungen, nicht ohne menschliche Prüfung fallen dürfen, wie es Datenschutzrecht und europäische KI-Regeln teilweise vorsehen. Selbst kann ich bewusster mit meinen Daten umgehen, personalisierte Empfehlungen hinterfragen und Einstellungen zur Datennutzung prüfen.",
+        "criteria": ["Fehlentwicklung aus der Dystopie benannt", "Zwei konkrete politische Maßnahmen begründet", "Eigene Handlungsmöglichkeit formuliert"]
+      }
+    }
+  },
+  {
+    "id": "pg12-prognose-politikberatung",
+    "lb": 3,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 3 (eA): Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+    "title": "Utopie oder Prognose? Funktionen für die Politik",
+    "period": "LB 3 · Theorien & Utopien (eA)",
+    "intro": "Romane erzählen von möglichen Welten, Forschungsinstitute berechnen Wahrscheinlichkeiten. Beide wollen die Zukunft beeinflussen – aber auf sehr unterschiedliche Weise.",
+    "grundwissen": ["Wissenschaftliche Prognose", "Politikberatung", "Technikfolgenabschätzung", "Funktionen von Utopien"],
+    "paragraphs": [
+      "Utopien und Dystopien erfüllen politisch-gesellschaftliche Funktionen. Sie üben Gegenwartskritik, indem sie Missstände durch ein Gegenbild sichtbar machen. Sie warnen vor Fehlentwicklungen, wie Dystopien über Überwachung oder Klimakatastrophen. Sie entwickeln und vermitteln Idealvorstellungen, etwa über eine gerechte Gesellschaftsordnung oder das Verhältnis von Mensch und Natur. Und sie können zum Antrieb werden, die bestehenden Verhältnisse zu verändern.",
+      "Wissenschaftliche Zukunftsprognosen arbeiten anders. Sie stützen sich auf Daten, überprüfbare Methoden und Modelle, legen ihre Annahmen offen und geben Unsicherheiten an. Statt eines Gesamtbildes betrachten sie meist einen Ausschnitt, etwa die Bevölkerungsentwicklung oder die Erderwärmung, und rechnen oft mit Szenarien: Wenn sich die Emissionen so entwickeln, steigt die Temperatur voraussichtlich um so viel. Prognosen beschreiben, was wahrscheinlich ist; Utopien beschreiben, was wünschenswert oder zu befürchten ist.",
+      "In der Politikberatung werden Prognosen genutzt. Wissenschaftliche Gremien leisten Wissenstransfer, indem sie Forschung verständlich aufbereiten, Folgeabschätzung, indem sie Risiken und Nebenwirkungen neuer Techniken und Gesetze prüfen, und sie zeigen Handlungsoptionen auf. Beispiele sind das Büro für Technikfolgen-Abschätzung beim Deutschen Bundestag, Sachverständigenräte, Enquete-Kommissionen des Bundestages und der Weltklimarat (IPCC), dessen Sachstandsberichte Grundlage internationaler Klimapolitik sind.",
+      "Beide Zugänge haben Potenzial und Grenzen. Prognosen sind belastbar, aber sie sagen nicht, was wir wollen sollen, und können durch unvorhersehbare Ereignisse überholt werden. Utopien geben Ziele und Motivation, können aber die Komplexität der Wirklichkeit verkennen. Für die politische Gestaltung der Zukunft ergänzen sie sich: Die Utopie fragt nach dem Wohin, die Prognose nach dem Wie und dem Möglichen."
+    ],
+    "takeaway": "Utopien und Dystopien kritisieren die Gegenwart, warnen, vermitteln Ideale und treiben Veränderung an. Wissenschaftliche Prognosen beruhen auf Daten und Methoden und dienen der Politikberatung durch Wissenstransfer, Folgeabschätzung und Handlungsoptionen.",
+    "sourceIds": ["lehrplan-ea", "tab", "wiki-tfa", "wiki-politikberatung", "wiki-prognose", "wiki-enquete"],
+    "figures": ["prognoseVsUtopie"],
+    "quiz": {
+      "question": "Was unterscheidet eine wissenschaftliche Zukunftsprognose grundlegend von einer Utopie?",
+      "answer": "Sie stützt sich auf Daten und überprüfbare Methoden und gibt an, was unter bestimmten Annahmen wahrscheinlich ist.",
+      "wrong": [
+        "Sie beschreibt eine ideale Gesellschaft, die die Politik verwirklichen soll.",
+        "Sie ist immer sicher und wird deshalb von der Politik ohne Prüfung übernommen."
+      ],
+      "explanation": "Prognosen sind empirisch und mit Unsicherheiten verbunden. Ein Idealbild zu entwerfen ist Aufgabe der Utopie, nicht der Prognose."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Utopie, Prognose oder Politikberatung?",
+      "instruction": "Ordne die Beispiele zu.",
+      "categories": ["Funktion von Utopie oder Dystopie", "Wissenschaftliche Prognose", "Politikberatung"],
+      "entries": [
+        { "text": "Ein Film zeigt eine überflutete Großstadt, um vor den Folgen des Nichthandelns zu warnen.", "target": 0, "feedback": "Die Warnung vor Fehlentwicklungen ist eine Funktion der Dystopie." },
+        { "text": "Ein Statistikamt berechnet in drei Varianten, wie sich die Bevölkerung bis 2070 entwickeln könnte.", "target": 1, "feedback": "Datenbasierte Vorausberechnung mit Annahmen ist eine Prognose." },
+        { "text": "Ein Büro des Bundestages untersucht Chancen und Risiken künstlicher Intelligenz für Abgeordnete.", "target": 2, "feedback": "Technikfolgenabschätzung für das Parlament ist Politikberatung." },
+        { "text": "Ein Roman entwirft eine Stadt, in der alle Menschen im Einklang mit der Natur leben.", "target": 0, "feedback": "Die Vermittlung eines Idealbilds ist eine utopische Funktion." }
+      ],
+      "conclusion": "Politik braucht beides: Ziele, für die es sich lohnt, und Wissen darüber, was erreichbar ist und welche Folgen Entscheidungen haben."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Unterscheide Utopien und wissenschaftliche Zukunftsprognosen hinsichtlich ihrer Funktion.",
+        "hints": ["Nenne je zwei Funktionen.", "Wie gehen beide mit Unsicherheit und Werten um?"],
+        "model": "Utopien und Dystopien üben Gegenwartskritik und warnen vor Fehlentwicklungen; außerdem vermitteln sie Idealvorstellungen und können Menschen zum Handeln antreiben. Sie sind fiktional, wertend und zeigen ein Gesamtbild der Gesellschaft. Wissenschaftliche Prognosen dienen dagegen dem Wissenstransfer und der Folgeabschätzung: Sie beschreiben auf Grundlage von Daten und Modellen, was unter bestimmten Annahmen wahrscheinlich ist, und geben Unsicherheiten an. Die Utopie fragt also, was sein soll, die Prognose, was sein wird, wenn bestimmte Bedingungen gelten.",
+        "criteria": ["Funktionen der Utopie zutreffend genannt", "Funktionen der Prognose zutreffend genannt", "Unterschied normativ – empirisch herausgearbeitet"]
+      },
+      "2": {
+        "prompt": "Diskutiere das Potenzial von Utopien und Prognosen für die politische Gestaltung am Beispiel des Klimaschutzes.",
+        "hints": ["Welche Rolle spielen die Berichte des Weltklimarats?", "Was können Visionen einer klimaneutralen Gesellschaft leisten?"],
+        "model": "Die Sachstandsberichte des Weltklimarats zeigen in Szenarien, wie stark sich die Erde bei unterschiedlichen Emissionspfaden erwärmen dürfte. Sie geben der Politik eine belastbare Grundlage und begründen Ziele wie die Klimaneutralität. Prognosen allein motivieren aber wenige Menschen; Visionen einer lebenswerten klimaneutralen Stadt oder Dystopien über Hitzewellen machen die Folgen anschaulich und schaffen Bereitschaft zur Veränderung. Grenzen zeigen sich, wenn Utopien die Kosten und Konflikte des Wandels ausblenden oder Prognosen als sichere Vorhersagen missverstanden werden. Für den Klimaschutz ergänzen sich beide: Die Prognose zeigt, was nötig ist, die Utopie, warum es sich lohnt.",
+        "criteria": ["Rolle wissenschaftlicher Prognosen am Beispiel erklärt", "Beitrag von Utopien oder Dystopien erläutert", "Grenzen beider erörtert und Fazit gezogen"]
+      }
+    }
+  },
+  {
+    "id": "pg12-eigene-utopie",
+    "lb": 3,
+    "tracks": ["eA"],
+    "lehrplan": "PuG12 LB 3 (eA): Politische Theorien und Utopien für die Gestaltung der Zukunft nutzen",
+    "title": "Eigene Utopien entwickeln – realistisch, wünschenswert, demokratisch?",
+    "period": "LB 3 · Theorien & Utopien (eA)",
+    "intro": "Jetzt entwirfst du selbst: eine Utopie oder Dystopie zu einer Herausforderung unserer Zeit. Der Prüfstand fragt, ob sie realistisch und wünschenswert ist – und ob sie zur freiheitlichen demokratischen Grundordnung passt.",
+    "grundwissen": ["Freiheitliche demokratische Grundordnung", "Pluralismus", "Nutzbarmachung von Utopien", "Offene Gesellschaft"],
+    "paragraphs": [
+      "Eine eigene Utopie oder Dystopie kann ein Text, ein Audiobeitrag oder ein kurzes Video sein. Sie greift eine aktuelle Herausforderung auf – etwa Klimawandel, künstliche Intelligenz, Einsamkeit in der Stadt oder die Zukunft der Arbeit – und zeigt, wie eine Gesellschaft in zwanzig oder fünfzig Jahren damit umgeht. Wichtig ist, die gewünschte oder befürchtete Ordnung so genau zu beschreiben, dass andere sie diskutieren können.",
+      "Utopien lassen sich für die Politik nutzbar machen. Sie loten das Machbare aus, zeigen Alternativen zum scheinbar Alternativlosen und geben Impulse für neue Ideen, wie autofreie Innenstädte oder Bürgerräte zeigen, die einst als Utopien galten. Ihre Grenzen liegen darin, dass sie die Komplexität gesellschaftlich-politischer Zusammenhänge verkennen können: Nebenwirkungen, Kosten und widerstreitende Interessen bleiben oft ausgeblendet.",
+      "Besonders kritisch ist die Vereinbarkeit mit Interessenausgleich und Pluralismus. Eine Utopie beansprucht oft, die eine richtige Ordnung zu kennen. Wer sie um jeden Preis durchsetzen will, muss abweichende Meinungen unterdrücken – so werden Utopien zu Diktaturen. Der Philosoph Karl Popper empfahl deshalb, Gesellschaft in kleinen, korrigierbaren Schritten zu verbessern, statt sie nach einem Gesamtplan umzubauen.",
+      "Als Maßstab dient die freiheitliche demokratische Grundordnung: Achtung der Menschenwürde, Demokratie mit Volkssouveränität und Mehrheitsentscheidungen, Rechtsstaatlichkeit, Gewaltenteilung, das Recht auf Opposition und Mehrparteienprinzip. Eine Utopie ist demokratisch nutzbar, wenn sie auf diesem Weg verwirklicht werden kann – durch Überzeugung, Wahlen und Gesetze, die wieder geändert werden können. Im Labor prüfst du Entwürfe auf diese Kriterien."
+    ],
+    "takeaway": "Eigene Utopien und Dystopien helfen, Herausforderungen zu durchdenken und Alternativen aufzuzeigen. Nutzbar für die Demokratie sind sie, wenn sie realistisch, wünschenswert und mit Pluralismus, Interessenausgleich und der freiheitlichen demokratischen Grundordnung vereinbar sind.",
+    "sourceIds": ["lehrplan-ea", "wiki-fdgo", "wiki-pluralismus", "wiki-utopie", "gg-art20"],
+    "figures": ["nutzbarmachungWaage"],
+    "lab": "utopiePruefstandLab",
+    "quiz": {
+      "question": "Warum geraten Utopien leicht in Konflikt mit dem Pluralismus?",
+      "answer": "Weil sie oft beanspruchen, die eine richtige Ordnung zu kennen, und abweichende Interessen dann als Störung erscheinen.",
+      "wrong": [
+        "Weil Utopien grundsätzlich nur von Parteien veröffentlicht werden dürfen.",
+        "Weil Pluralismus verlangt, dass alle Bürgerinnen und Bürger dieselbe Meinung vertreten."
+      ],
+      "explanation": "Pluralismus bedeutet Vielfalt von Interessen und Meinungen, die im Kompromiss ausgeglichen werden. Eine Utopie mit Wahrheitsanspruch passt dazu nur, wenn sie auf Zwang verzichtet."
+    },
+    "workshop": {
+      "kind": "classify",
+      "title": "Möglichkeiten und Grenzen der Nutzbarmachung",
+      "instruction": "Ordne die Aussagen über eine Utopie „klimaneutrale Stadt 2045“ zu.",
+      "categories": ["Möglichkeit", "Grenze"],
+      "entries": [
+        { "text": "Die Utopie zeigt, dass Straßen auch als Gärten und Spielplätze genutzt werden könnten.", "target": 0, "feedback": "Alternativen aufzeigen ist eine Möglichkeit der Nutzbarmachung." },
+        { "text": "Sie blendet aus, wie Pendlerinnen aus dem Umland ohne Auto zur Arbeit kommen.", "target": 1, "feedback": "Verkennen der Komplexität ist eine typische Grenze." },
+        { "text": "Sie regt den Stadtrat an, ein Pilotprojekt für eine autofreie Straße zu starten.", "target": 0, "feedback": "Impulse für konkrete Ideen sind eine Möglichkeit." },
+        { "text": "Sie sieht vor, dass Kritiker des Plans nicht mehr im Stadtrat sitzen dürfen.", "target": 1, "feedback": "Unvereinbarkeit mit Pluralismus macht eine Utopie undemokratisch." }
+      ],
+      "conclusion": "Eine Utopie ist am wertvollsten als Kompass, nicht als Bauplan: Sie zeigt eine Richtung, die in demokratischen Schritten erreicht und korrigiert werden kann."
+    },
+    "tasks": {
+      "1": {
+        "prompt": "Entwickle eine kurze eigene Utopie oder Dystopie zu einer aktuellen Herausforderung. Beschreibe die Gesellschaftsordnung in fünf bis acht Sätzen.",
+        "hints": ["Wähle eine Herausforderung und ein Zieljahr.", "Beschreibe Herrschaft, Alltag und Rolle des Einzelnen."],
+        "model": "Bayern im Jahr 2050: Jede Gemeinde hat einen ausgelosten Bürgerrat, in dem Jugendliche ab 14 Jahren Sitz und Stimme haben. Wichtige Entscheidungen über Verkehr und Energie werden dort vorbereitet und anschließend vom gewählten Gemeinderat beschlossen. Die Dörfer sind über autonome Kleinbusse verbunden, sodass niemand mehr auf ein eigenes Auto angewiesen ist. Strom erzeugen Genossenschaften aus Sonne und Wind, an denen alle Einwohnerinnen und Einwohner beteiligt sind. Wer anderer Meinung ist, kann jederzeit eine Gegenliste aufstellen. Einsamkeit im Alter ist selten, weil Nachbarschaftszentren Jung und Alt zusammenbringen.",
+        "criteria": ["Herausforderung und Zeitpunkt erkennbar", "Gesellschaftsordnung anschaulich beschrieben", "Bezug zu Herrschaft und Individuum hergestellt"]
+      },
+      "2": {
+        "prompt": "Diskutiere, wie realistisch und wie wünschenswert die Umsetzung deiner Utopie vor dem Hintergrund der freiheitlich-demokratischen Werteordnung ist.",
+        "hints": ["Prüfe Machbarkeit, Kosten und Interessen.", "Prüfe Menschenwürde, Opposition, Gewaltenteilung und Mehrheitsentscheid."],
+        "model": "Meine Utopie ist teilweise realistisch: Bürgerräte gibt es bereits, und Energiegenossenschaften verbreiten sich. Unrealistisch ist der flächendeckende autonome Nahverkehr bis 2050, weil Kosten und Technik offen sind und Gemeinden unterschiedlich finanzstark sind. Wünschenswert ist sie, weil sie Beteiligung stärkt und Einsamkeit verringert; problematisch wäre es, wenn Bürgerräte gewählte Gremien ersetzen würden. Mit der freiheitlichen demokratischen Grundordnung ist sie vereinbar, weil die Entscheidung beim gewählten Gemeinderat bleibt, Opposition möglich ist und alles in korrigierbaren Schritten geschieht. Für die Umsetzung schlage ich Pilotgemeinden vor.",
+        "criteria": ["Realisierbarkeit mit Gründen geprüft", "Wünschbarkeit abgewogen", "Vereinbarkeit mit der fdGO an Kriterien geprüft"]
+      }
+    }
+  }
+]
