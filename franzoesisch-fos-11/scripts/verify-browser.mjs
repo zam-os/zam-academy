@@ -137,7 +137,12 @@ const screenshot = async (name) => {
 };
 
 async function openTab(width, height, mobile, colorScheme) {
-  const { targetId } = await send("Target.createTarget", { url: "about:blank" });
+  const { targetId } = await send(
+    "Target.createTarget",
+    { url: "about:blank" },
+    undefined,
+    60000,
+  );
   targets.push(targetId);
   session = (
     await send("Target.attachToTarget", { targetId, flatten: true })
