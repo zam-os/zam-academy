@@ -1,0 +1,1177 @@
+[
+	{
+		"id": "e12-listening-gist-detail",
+		"stage": "communicate",
+		"title": "Listen in two passes",
+		"skill": "Einen anspruchsvollen Hörtext zuerst global, dann gezielt im Detail verstehen und dabei Strategien für unbekanntes Sprachmaterial anwenden.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"ted-talks"
+		],
+		"paragraphs": [
+			"Beim ersten Durchgang lässt du dich vom Text treiben: Notiere nur Thema, Sprecherhaltung und Aufbau. Wenn du nach zehn Sekunden noch nichts notiert hast, fängst du neu an – das ist kein Rückschritt, sondern die Regie des Textes.",
+			"Im zweiten Durchgang jagst du Details: Namen, Orte, Zahlen und die konkreten Beispiele. Erst jetzt lohnen sich Randnotizen, weil du weißt, wonach du suchst.",
+			"Unbekanntes Sprachmaterial löst du über den Kontext: Der Satztyp, das Adjektiv vor dem Nomen und ein Signalwort wie but oder actually verraten die Bedeutung. Bleibt ein Wort unklar, überspringst du es und rekonstruierst es aus dem Zusammenhang.",
+			"Hintergrundgeräusche und überlappende Stimmen sind Teil der Aufgabe, nicht der Fehler: Du trennst Sprecher über Stimme und Thema, statt auf jedes Wort zu warten."
+		],
+		"material": "Radio Feature: The Repair Corner\nPresenter: Today we visit a former corner shop on Bridge Street, which now opens its doors every Wednesday evening as a repair café. Volunteers work at three long tables. One mends lamps, another repairs jackets and a third fixes bicycles. The owner, Hannah Doyle, says the first evening brought twelve people through the door and that most of them left with something working again. She admits the evenings are noisy, because the machines and the conversations overlap. Still, she says, people stay longer than they would at a recycling centre, and they often come back with a neighbour. The presenter closes by noting that the café owns no tools of its own and that its organisers are searching for a larger workshop space.",
+		"materialLabel": "Originales Radio-Feature-Skript über ein Repair-Café",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which details should you write down during the second listening pass?",
+			"answer": "The name Hannah Doyle, the Wednesday evenings and the search for a larger space.",
+			"wrong": [
+				"Only the name of the street, because the rest is detail you can guess.",
+				"The exact wording of every sentence, because a transcript replaces the second pass."
+			],
+			"explanation": "Im zweiten Durchgang sammelst du Namen, Orte und konkrete Fakten; ein Transkript ersetzt das gezielte Mithören nicht."
+		},
+		"takeaway": "Erster Durchgang: Thema, Haltung, Aufbau. Zweiter Durchgang: Namen, Zahlen, Beispiele. Unbekanntes Wort: Kontext, Signalwort, Satzfunktion, notfalls überspringen.",
+		"practice": [
+			{
+				"prompt": "In the first pass I note the topic, the speaker’s aim and the ___ of the text.",
+				"answers": [
+					"structure",
+					"order"
+				],
+				"feedback": "Der Aufbau des Textes gehört zum globalen Verstehen: Wer spricht, in welcher Reihenfolge, mit welchem Ziel."
+			},
+			{
+				"prompt": "In the second pass I add names, numbers and concrete ___.",
+				"answers": [
+					"examples",
+					"details"
+				],
+				"feedback": "Der zweite Durchgang ergänzt stützende Einzelinformationen wie Beispiele zu den Aussagen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen twice. First note the topic and the aim of the radio feature in one sentence each. Hint: begin with the place and the day of the week, and only then add details. Second, add three details from the second pass, for example a name, a place and one example.",
+				"model": "Topic: a former corner shop that now works as a repair café on Wednesday evenings. Aim: to show that repairing in company is worth more than dropping things off. Details: Hannah Doyle runs the evenings, three tables cover lamps, jackets and bicycles, and the organisers still need a larger space.",
+				"criteria": [
+					"Das Thema und die Absicht der Sendung stehen in eigenen Sätzen.",
+					"Drei konkrete Details aus dem zweiten Durchgang sind benannt.",
+					"Die Notizen trennen globale Aussage und stützende Einzelinformation."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a report of about 120 words for a German partner who has not heard the feature. Keep the topic, the aim and two details, and add a short note about two strategies you used for words you could not understand.",
+				"model": "The feature reports on a repair café that opens every Wednesday evening in a former corner shop on Bridge Street. Its aim is to show that repairing something together is worth more than dropping things off: the owner, Hannah Doyle, says people stay longer than they would at a recycling centre and often come back with a neighbour. Two details: the first evening brought twelve people through the door, and the café owns no tools of its own. For unclear words I used two strategies. First, I followed the contrast signalled by Still, which sets the longer stay against the recycling centre. Second, I used the parallel structure of the three volunteers and reconstructed the missing word from the objects around it.",
+				"criteria": [
+					"Der Bericht nennt Thema, Absicht und zwei Details in zusammenhängenden Sätzen.",
+					"Zwei eingesetzte Strategien für schwer verständliche Stellen sind benannt.",
+					"Die Auswahl ist an Zweck und Adressaten der deutschen Leser angepasst."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was gehört in welchen Durchgang?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "gist",
+						"label": "Topic and aim",
+						"note": "Thema, Sprecherabsicht und Aufbau sammelst du im ersten Durchgang."
+					},
+					{
+						"id": "detail",
+						"label": "Names and facts",
+						"note": "Namen, Orte und Beispiele ergänzt du im zweiten Durchgang."
+					},
+					{
+						"id": "repair",
+						"label": "Unknown words",
+						"note": "Bei unbekannten Wörtern helfen Kontext, Signalwort und Satzfunktion."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "gist",
+					"label": "What is the feature about and what does it want?",
+					"explanation": "Thema und Absicht stehen im ersten Durchgang; sie sind die Basis für alles Weitere."
+				},
+				{
+					"answer": "detail",
+					"label": "Which names, places and examples do you hear?",
+					"explanation": "Der zweite Durchgang sammelt die stützenden Einzelinformationen zum Text."
+				},
+				{
+					"answer": "repair",
+					"label": "How do you decode a word you do not know?",
+					"explanation": "Kontext, Signalwort und Satzfunktion erschließen die Bedeutung auch ohne Wörterbuch."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-listening-stance",
+		"stage": "communicate",
+		"title": "Read stance and intention",
+		"skill": "Stimmungen, Einstellungen und die Wirkungsabsicht von Sprechenden erfassen und Gehörtes mit Gesehenem im kulturellen Zusammenhang verbinden.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"gov-uk"
+		],
+		"paragraphs": [
+			"Stimmungen erkennst du an der Sprache, nicht an einem Etikett: Hedging wie I should say oder I do not promise zeigt Vorsicht, Modalverben wie would und might zeigen Möglichkeiten statt Fakten.",
+			"Wiederholung und Ironie verraten die Haltung: Wer eine Zusage wiederholt, bezweifelt sie; ein kurzes by all means kann Duldung oder Sarkasmus bedeuten. Vergleiche deshalb, was die Sprecher sagen, mit dem, was sie übernehmen.",
+			"Hörst du das Gesehene dazu: Wer in einer Ratssitzung die Zahlen verspricht, verweist auf ein Verfahren, das du über den Hintergrund der Kommunalpolitik kennst. Diese Verbindung aus Text und Kontext macht die Absicht lesbar."
+		],
+		"material": "Public Meeting: The Car Park on Mill Lane\nChair: One item tonight: Councillor Byrne on the car park behind the chemist.\nByrne: We would close the car park and plant a small community garden. I should say straight away that I do not promise it will happen this year. The council has to look at the budget first, and the survey was not exactly encouraging. What I can promise is that we will publish the figures.\nShopkeeper: Publish them, by all means. Every time this council says it will listen, it disappears for two years. My delivery van has nowhere to turn round. I would rather see a plan for the parking than a flower bed.\nResident: I have lived here for thirty years and I am not against a garden. But the noise from the café terrace would move to my windows. Could the garden be built away from the café?\nChair: Councillor, would you take the question?",
+		"materialLabel": "Originales Skript einer öffentlichen Bürgerversammlung",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does the shopkeeper show doubt about the council’s promise?",
+			"answer": "The shopkeeper repeats the council’s words about listening and adds that the council always disappears.",
+			"wrong": [
+				"The shopkeeper names the exact number of parking spaces that would disappear.",
+				"The shopkeeper praises the proposal and offers to help with the garden."
+			],
+			"explanation": "Die Wiederholung einer Zusage mit dem Zusatz, dass der Rat seit Jahren verschwindet, zeigt den Zweifel; Zahlen werden nicht genannt."
+		},
+		"takeaway": "Haltung steckt in Modalverben, Hedging, Wiederholung und Ironie; erst der Vergleich mit dem Kontext macht die Absicht sicher.",
+		"practice": [
+			{
+				"prompt": "A speaker who says I might or I do not promise is using ___ to soften a claim.",
+				"answers": [
+					"hedging",
+					"hedges"
+				],
+				"feedback": "Hedging und Modalverben zeigen, dass etwas möglich ist, nicht dass es feststeht."
+			},
+			{
+				"prompt": "When a speaker repeats someone else’s promise, the repetition usually shows ___.",
+				"answers": [
+					"doubt"
+				],
+				"feedback": "Wer ein Versprechen wiederholt, gibt ihm meist skeptisch Gewicht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen once and write one short note for each speaker: one hedging word, one piece of evidence for their attitude. Hint: start with the councillor, then the shopkeeper, then the resident.",
+				"model": "Councillor: hedges with I should say and I do not promise, and commits only to publishing the figures. Shopkeeper: opens with by all means, repeats the council’s promise to listen and says it disappears for two years, which shows doubt. Resident: hedges with would move, because the noise from the café terrace would move to the windows, and asks whether the garden could be built away from the café.",
+				"criteria": [
+					"Für jede Sprecherin oder jeden Sprecher ist ein Hedging-Wort notiert.",
+					"Zu jeder Haltung gehört ein Beleg aus dem Wortlaut.",
+					"Die Notizen unterscheiden Vorsicht, Ablehnung und Sorge."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Compare the councillor and the shopkeeper in writing. Say which of them is more reserved, name three language cues that show it and explain what each cue does.",
+				"model": "The councillor is the more reserved. First, they hedge with I do not promise, which limits the commitment. Second, they postpone the decision with we have to look at the budget first, which keeps the question open. Third, they offer figures instead of a date, so how much is settled stays under their control. The shopkeeper, in contrast, uses short, direct sentences and a repetition that turns the council’s own promise against it.",
+				"criteria": [
+					"Die Reserve beider Sprecher wird vergleichend beurteilt.",
+					"Drei sprachliche Hinweise sind benannt und erklärt.",
+					"Die Wirkung jedes Hinweises auf die Haltung ist beschrieben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Woran erkennst du Haltung und Absicht?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "stance",
+						"label": "Stance markers",
+						"note": "Modalverben, Hedging und Wiederholung verraten die Haltung."
+					},
+					{
+						"id": "intent",
+						"label": "Speaker’s aim",
+						"note": "Das Ziel des Sprechens steckt in dem, was er oder sie zusagt."
+					},
+					{
+						"id": "context",
+						"label": "What you know",
+						"note": "Hintergrundwissen zu Verfahren und Kultur stützt die Deutung."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "stance",
+					"label": "Which words show how the speaker feels?",
+					"explanation": "Modalverben, Hedging und Wiederholung sind die sprachlichen Signale der Haltung."
+				},
+				{
+					"answer": "context",
+					"label": "What do you know about the meeting?",
+					"explanation": "Wissen über Verfahren und kulturelle Konventionen macht die Absicht lesbar."
+				},
+				{
+					"answer": "intent",
+					"label": "What does the speaker actually want?",
+					"explanation": "Was zugesagt und was ausgelassen wird, verrät die Absicht des Sprechers."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-listening-implicit",
+		"stage": "communicate",
+		"title": "Hear what is not said",
+		"skill": "Implizite Informationen in komplexen Hör- und Hörsehtexten erkennen, einordnen und ihre Wirkung deuten, auch bei schnellem oder nicht standardisiertem Sprechen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"ted-talks"
+		],
+		"paragraphs": [
+			"Implizite Information steckt zwischen den Zeilen: Was gesagt wird, ist nur die halbe Information. Was ausgelassen, verkürzt oder wiederholt wird, zeigt die Meinung.",
+			"Typische Signale sind Ellipsen wie Although – hmm, wiederholte Floskeln wie You’ll let them know, ironische Zustimmung wie Cool und ein Wechsel des Themas ohne Ankündigung. Wer nur auf Wörter hört, übersieht die Spannung.",
+			"Bei schnellem Sprechen hilft der Blick auf die Struktur: Wer wechselt das Thema, wer eine Formulierung wiederholt, wer eine Frage stellt und dann nicht wartet – das zeigt, wo die wirklich wichtige Stelle liegt.",
+			"Sprichst du nicht standardsprachlich, gilt das Gleiche: Erkenne zuerst die Situation, dann die Haltung, dann das Detail. Unvertraute Themen erschließt du über bekannte Muster aus Alltag und Medien."
+		],
+		"material": "Podcast: Two Minutes at the Canteen\nMan: Right, so the brief is in your inbox?\nWoman: Yeah. Yeah, it’s there. Friday, right?\nMan: Friday. Look, can we do it Monday instead? I’ve got the site visit and I honestly can’t look at it tonight.\nWoman: Sure. No worries. Although – hmm. Does Friday actually matter? It’s for the launch, isn’t it?\nMan: For the launch. Yeah.\nWoman: Right. Cool. I’ll have it done Thursday then, if that works.\nMan: Works for me. I’ll let the client know.\nWoman: You’ll let them know.\nMan: Yeah.\nWoman: Okay. Because if you tell them Monday, I’ve got no idea what I’m actually saying when they call.\nMan: Right. Fine. I’ll say Thursday.",
+		"materialLabel": "Originales Podcast-Skript mit informellem, schnellem Sprechstil",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-AU",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the woman’s repeated “You’ll let them know” suggest?",
+			"answer": "She doubts that the deadline really moved, so she checks what he will tell the client.",
+			"wrong": [
+				"She has not understood which day the brief is due.",
+				"She is pleased that the deadline has been changed to Monday."
+			],
+			"explanation": "Die Wiederholung ist keine Sachfrage, sondern ein Misstrauen: Sie prüft, ob der Montag wirklich gilt."
+		},
+		"takeaway": "Implizite Information erkennst du an Auslassungen, Wiederholungen, Ellipsen und Themenwechseln; erst der Kontext gibt ihnen Bedeutung.",
+		"practice": [
+			{
+				"prompt": "A speaker who answers an important question with a repeated phrase is showing ___.",
+				"answers": [
+					"tension",
+					"unease"
+				],
+				"feedback": "Die Wiederholung verschiebt die Antwort auf eine andere Ebene; sie markiert die heikle Stelle."
+			},
+			{
+				"prompt": "An unfinished sentence leaves the reader with a gap that must be filled from the ___.",
+				"answers": [
+					"context",
+					"situation"
+				],
+				"feedback": "Aus dem Kontext des Gesprächs ergänzt du, was der Sprecher ausgelassen hat."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Listen once and mark three places where something is not said: one unfinished answer, one repeated phrase and one change of topic. Hint: write them down in the order in which they occur.",
+				"model": "First, the man hesitates with Look and cannot look at it tonight before asking for a delay. Second, the woman echoes his own promise (You’ll let them know), which is not a question about the plan. Third, when she mentions the launch, he answers only For the launch, and the topic moves back to the deadline.",
+				"criteria": [
+					"Drei Stellen sind markiert, an denen Information fehlt.",
+					"Die Stellen sind in der Reihenfolge des Gesprächs notiert.",
+					"Zu jeder Stelle steht ein kurzer Beleg aus dem Wortlaut."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an analysis of the last six exchanges. Explain what the two speakers do not say, what it tells you about the deadline and how the informal, fast style supports that reading.",
+				"model": "Neither speaker names the fear that the launch date cannot move, but both behave as if it cannot. The man asks for Monday before offering any reason, which suggests he wants the question closed rather than discussed. The woman agrees too quickly, then mentions the launch once, which shows that she expects trouble. The fast, clipped style with almost no small talk leaves every pause and repetition visible.",
+				"criteria": [
+					"Die unausgesprochene Sache ist präzise benannt.",
+					"Die Haltung beider Sprecher wird am Wortlaut belegt.",
+					"Der Bezug zwischen Sprechstil und Bedeutung ist hergestellt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Gesagt, gemeint oder nur gespürt?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "said",
+						"label": "What is said",
+						"note": "Wörter, Themenwechsel und Wiederholungen liegen an der Oberfläche."
+					},
+					{
+						"id": "implied",
+						"label": "What is implied",
+						"note": "Ausgelassenes, Verkürztes und Ironie tragen die eigentliche Information."
+					},
+					{
+						"id": "effect",
+						"label": "Effect on the listener",
+						"note": "Die Wirkung entsteht aus der Spannung zwischen dem Gesagten und dem Ungesagten."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "implied",
+					"label": "What is never said out loud?",
+					"explanation": "Auslassungen und Verkürzungen tragen die Information, die niemand ausspricht."
+				},
+				{
+					"answer": "said",
+					"label": "Where do you hear the clash?",
+					"explanation": "Wiederholungen, Ellipsen und Themenwechsel markieren die Stellen, an denen es brenzlig wird."
+				},
+				{
+					"answer": "effect",
+					"label": "How does the style make you feel it?",
+					"explanation": "Kurze Sätze, fehlende Small Talk und Pausen lassen die Spannung hörbar werden."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-reading-strategies",
+		"stage": "communicate",
+		"title": "Choose a reading strategy",
+		"skill": "Komplexe Texte selbständig erschließen, Lesetechnik und Tempo an das Leseziel anpassen und Hauptaussagen mit stützenden Details verknüpfen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Nicht jeder Text verlangt dieselbe Technik. Skimmen verschafft dir in einer Minute Thema, Textsorte und Aufbau; Scannen sucht eine einzelne Information, ohne den ganzen Text zu lesen; genaues Lesen brauchst du für Struktur, Absicht und Nuance.",
+			"Wähle die Technik nach dem Leseziel: Für eine Übersicht reicht das Skimmen, für eine Zusammenfassung das zweite Lesen mit Stichworten, für eine Analyse das genaue Lesen mit Randnotizen. Begründe deine Wahl, dann liest du anders.",
+			"Passe dein Tempo an: Überschrift und erster Satz tragen die Hauptaussage, Absätze können Details tragen. Verbinde die Hauptaussage mit ihren stützenden Einzelinformationen, sonst bleibt eine Sammlung ohne Zusammenhang."
+		],
+		"material": "Why Builders Are Going Back to Lime\nMany old buildings were repaired in the last century with materials that are quick to use. Cement is one of them. It hardens fast and it is cheap, but it also traps moisture inside a historic wall. The wall cannot dry out, and the mortar inside it begins to crack.\nLime mortar behaves in the opposite way. It is made from chalk and limestone, it lets the wall breathe, and it stays softer than the wall around it. That softness matters: a wall that can still be repaired does not have to be taken down. Builders who work with lime describe the process as slow, because damp weather stretches the work over months. They accept that, because they know the repair will be possible again in twenty years, while a wall rebuilt with cement has to be rebuilt a second time.",
+		"materialLabel": "Originaler Sachtext zum Bauen mit Kalkmörtel",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which strategy fits the question “Why do builders accept a slower process?”",
+			"answer": "Reading closely, because the answer is the link between damp weather and a repair that lasts.",
+			"wrong": [
+				"Skimming, because the first sentence already gives the whole reason.",
+				"Scanning, because the answer is a single word you can look up."
+			],
+			"explanation": "Die Frage verlangt eine Ursache im Fließtext; Skimmen oder Scannen liefern sie nicht, genaues Lesen schon."
+		},
+		"takeaway": "Technik nach Leseziel: Skimmen für Überblick, Scannen für eine Information, genaues Lesen für Struktur und Absicht; Tempo und Randnotizen folgen dem Ziel.",
+		"practice": [
+			{
+				"prompt": "Before you read closely, you ___ the text to get an overview.",
+				"answers": [
+					"skim"
+				],
+				"feedback": "Skimmen erfasst Thema, Textsorte und Aufbau in kurzer Zeit; es ersetzt das genaue Lesen nicht."
+			},
+			{
+				"prompt": "If you need one specific detail, you ___ the text instead of reading every word.",
+				"answers": [
+					"scan"
+				],
+				"feedback": "Scannen steuert gezielt zu einer Stelle und lässt den Rest zunächst liegen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the first paragraph of the text and write down the topic in one phrase, one supporting detail from the same paragraph and one problem the writer mentions. Hint: start with the first sentence about materials that are quick to use.",
+				"model": "Topic: why lime mortar is used again for old buildings. Supporting detail: cement hardens fast and is cheap. Problem: it traps moisture inside a historic wall, so the mortar begins to crack and the wall cannot dry out.",
+				"criteria": [
+					"Das Thema steht als kurze Formulierung.",
+					"Eine stützende Einzelinformation aus demselben Absatz ist genannt.",
+					"Das im Text genannte Problem ist erfasst."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You have to prepare a short report for German students who will read the text later. Choose the two paragraphs that matter for your report, name your reading goal and justify the choice, then write about 100 words.",
+				"model": "My goal is to explain why lime is used again, so I chose the first and the last paragraph: the first names the problem with cement, the last gives the reason builders accept slow work. The text argues that cement traps moisture, that lime lets the wall breathe and stays softer than the wall, and that a wall which can still be repaired does not have to be taken down. The cost of lime is time in damp weather, its benefit is a repair that is possible again later.",
+				"criteria": [
+					"Das Leseziel und die Wahl der Absätze sind begründet.",
+					"Die Hauptaussage ist mit stützenden Details verbunden.",
+					"Der Bericht ist für die deutschen Leser verständlich formuliert."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welche Lesetechnik passt zu welchem Leseziel?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "skim",
+						"label": "Skim for overview",
+						"note": "Titel, erste Sätze und Überschriften liefern Thema und Aufbau."
+					},
+					{
+						"id": "scan",
+						"label": "Scan for one fact",
+						"note": "Gezielt suchen statt lesen, wenn genau eine Information fehlt."
+					},
+					{
+						"id": "close-read",
+						"label": "Read closely",
+						"note": "Genaues Lesen für Struktur, Ursachen und die Absicht des Textes."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "scan",
+					"label": "You need exactly one number or name.",
+					"explanation": "Scannen steuert direkt zu der gesuchten Stelle und spart die Zeit für den Rest."
+				},
+				{
+					"answer": "close-read",
+					"label": "You must explain a cause and the writer’s aim.",
+					"explanation": "Nur das genaue Lesen zeigt die Argumentationsstruktur und die Absicht."
+				},
+				{
+					"answer": "skim",
+					"label": "You only need to know what the text is about.",
+					"explanation": "Skimmen beantwortet die Überblicksfrage, bevor du Zeit in Details investierst."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-reading-implicit",
+		"stage": "communicate",
+		"title": "Between the lines",
+		"skill": "Explizite und implizite Aussagen, Textstruktur und Gestaltungsmerkmale erfassen und Absicht und Wirkung von Texten analysieren.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"bpb"
+		],
+		"paragraphs": [
+			"Explizit ist, was im Text steht, implizit, was der Text meint. Das Implizite bekommst du über Kontrast, Ironie, Auslassung und Modalität: The bill arrives at the worst moment meint, dass das Ablenken genau dann teuer wird.",
+			"Die inhaltliche Struktur gibt die Reihenfolge vor: Einleitung mit dem Problem, Argumentation dagegen, Schluss mit dem Vorschlag. An dieser Struktur erkennst du, welche Aussage die Hauptaussage trägt und welche nur Beispiel ist.",
+			"Gestaltungsmerkmale wirken über ihre Funktion: Die rhetorische Frage erzeugt Neugier, der Kontrast not X but Y lenkt die Leserin auf die Gegenposition, die ironische Wendung entlarvt den Schein. Erst diese Analyse macht Absicht und Wirkung sichtbar.",
+			"Der zielkulturelle Rahmen gibt den Rest: Ob eine ironische Wendung in einer Schülerzeitung gelesen wird, hängt vom gemeinsamen Hintergrund der Lesenden ab. Wer den Rahmen kennt, deutet vorsichtiger und kann die Wirkung besser einschätzen."
+		],
+		"material": "Is a Busy Brain a Learning Brain?\nOur phones never stop. A notification arrives, we answer it, and later we call the hour focus. It feels comfortable, and for a while it looks productive: a mind that is never empty never has to face a hard problem alone. But the bill arrives at the worst moment. When a pupil finally sits down to revise, the habit of switching has done its work already, and the material has to be read twice before it stays.\nSchools do not need another talk about phones. They need a different habit, and that habit has to be built into the timetable. A silent study period, for instance, is worth more than another app.",
+		"materialLabel": "Originaler Kommentar aus einer Schülerzeitschrift",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the writer imply about what schools should do about phones?",
+			"answer": "They should build quiet periods into the timetable instead of only warning pupils.",
+			"wrong": [
+				"They should let every pupil keep a phone in every lesson.",
+				"They should remove phones from the school completely for good."
+			],
+			"explanation": "Der Schluss fordert eine andere Gewohnheit im Stundenplan; die Warnung vor dem Handy ist ausdrücklich nicht die Lösung."
+		},
+		"takeaway": "Implizite Aussagen stehen zwischen den Zeilen; Kontrast, Ironie, Auslassung und Modalität verraten sie, und die Textstruktur zeigt, welche Aussage die Hauptaussage trägt.",
+		"practice": [
+			{
+				"prompt": "A statement that is meant but not written is called an ___ statement.",
+				"answers": [
+					"implicit",
+					"implied"
+				],
+				"feedback": "Implizite Aussagen stehen zwischen den Zeilen und zeigen sich an Kontrast, Ironie und Modalität."
+			},
+			{
+				"prompt": "___ invites the reader to think about the topic instead of giving information.",
+				"answers": [
+					"A rhetorical question"
+				],
+				"feedback": "Die rhetorische Frage erzeugt Neugier und bindet die Leserin in die Argumentation ein. Hinweis: Das ist ein Sprachitem; die Frage im Titel musst du im Fließtext nicht suchen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the text and mark three things: one explicit statement, one implicit statement and one stylistic device. Then write one sentence on the function of the device. Hint: start with the second sentence and with the phrase about the bill.",
+				"model": "Explicit: a mind that is never empty never has to face a hard problem alone. Implicit: the writer suggests that constant switching is a way of avoiding difficulty, not a sign of ability. Device: the contrast between never empty and facing a hard problem. Function: the contrast shows that what feels productive is actually a way of avoiding hard work.",
+				"criteria": [
+					"Explizite und implizite Aussage sind getrennt erfasst.",
+					"Ein Gestaltungsmerkmal ist benannt.",
+					"Die Funktion des Gestaltungsmerkmals für die Wirkung ist erklärt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write an analysis of the last paragraph. Say which explicit statements carry the implicit message, which two devices create it and how a reader from a different background might take it.",
+				"model": "The paragraph states two explicit things: schools do not need another talk about phones, and a silent study period is worth more than another app. The implicit message is that the timetable itself has to change and that the responsibility belongs to the school, not to the pupil. Two devices carry it: the rejection of the obvious solution creates the contrast, and the example of the silent study period turns the argument into a proposal. A reader from a culture where phones are read as private property might hear the demand for silent periods as an unfriendly restriction on personal freedom.",
+				"criteria": [
+					"Die expliziten Aussagen, die die implizite Botschaft tragen, sind benannt.",
+					"Zwei Gestaltungsmerkmale und ihre Funktion sind analysiert.",
+					"Ein kulturell anderer Blickwinkel wird nachvollziehbar beschrieben."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Was steht im Text, was steckt dahinter?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "explicit",
+						"label": "Explicit statements",
+						"note": "Was im Text steht, lässt sich zitieren und belegen."
+					},
+					{
+						"id": "implicit",
+						"label": "Implicit message",
+						"note": "Kontrast, Ironie und Auslassung tragen die eigentliche Aussage."
+					},
+					{
+						"id": "device",
+						"label": "Stylistic devices",
+						"note": "Rhetorische Frage, Ironie und Kontrast steuern die Aufmerksamkeit."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "device",
+					"label": "Which device guides the reader’s attention?",
+					"explanation": "Gestaltungsmerkmale lenken den Leser und erklären die Wirkung des Textes."
+				},
+				{
+					"answer": "explicit",
+					"label": "What can you quote as it stands?",
+					"explanation": "Explizite Aussagen sind die Belege, auf denen eine Analyse aufbaut."
+				},
+				{
+					"answer": "implicit",
+					"label": "What does the writer mean but never say?",
+					"explanation": "Die implizite Aussage liegt zwischen den Zeilen und erklärt die Absicht."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-reading-multimodal",
+		"stage": "communicate",
+		"title": "Read image and text together",
+		"skill": "Mehrfach kodierte Texte wie Anzeigen, Plakate und Flugblätter in Einzel- und Gesamtaussage erfassen, analysieren und bewerten.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"fullfact"
+		],
+		"paragraphs": [
+			"Mehrfach kodierte Texte verteilen ihre Aussage auf mehrere Ebenen: Überschrift, Schlagzeile, Aufzählung, Kleingedrucktes. Jede Ebene trägt eine andere Art von Information – Aufmerksamkeit, Vorteil, Bedingung.",
+			"Lies sie in dieser Reihenfolge: erst die Aufmerksamkeit, dann die Versprechen, dann die Bedingungen im Kleingedruckten. Erst zusammen ergeben die Ebenen die Gesamtaussage, und oft widersprechen sie sich.",
+			"Analysiere Codes, nicht nur Wörter: Großschreibung, Aufzählungszeichen, Position und Schriftgröße steuern, was gelesen und was übersehen wird. Bewerte danach Zielgruppe, Ziel der Werbung und Vertrauen: Wer free verspricht und die Endzeit verschweigt, will beschäftigen statt informieren."
+		],
+		"material": "THE NIGHT BUS\nFree rides after ten o’clock, every night, all year.\nWhat you get:\n• a guaranteed seat after ten\n• a driver who knows the city centre by heart\n• a quiet carriage for the last stop\nBring a valid ticket. No booking, no app, no cost.\nThe service is run by volunteers and paid for by the city. Buses start in front of the station and come every twenty minutes.\nSmall print: the last bus leaves at three in the morning. On public holidays the service ends at one.",
+		"materialLabel": "Originales Flugblatt für einen Nachtbus",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which information belongs to the small print rather than to the advertising text?",
+			"answer": "The end of the service on public holidays and the last departure.",
+			"wrong": [
+				"The promise of free rides and a guaranteed seat.",
+				"The list of what every passenger receives."
+			],
+			"explanation": "Das Kleingedruckte nennt die Bedingungen, während die Werbetextzeile die Vorteile verspricht."
+		},
+		"takeaway": "Flugblätter arbeiten mit Codes: Überschrift fängt, Aufzählung verspricht, Kleingedrucktes bindet; die Gesamtaussage entsteht erst aus allen Ebenen.",
+		"practice": [
+			{
+				"prompt": "The largest type in a flyer usually carries the ___ message.",
+				"answers": [
+					"main",
+					"key"
+				],
+				"feedback": "Überschrift und Großschreibung führen die Aufmerksamkeit und tragen die Hauptbotschaft."
+			},
+			{
+				"prompt": "Small print adds the conditions that the main text leaves ___.",
+				"answers": [
+					"out"
+				],
+				"feedback": "Die Nebenebene macht aus dem Versprechen eine Bedingung, die der Leser sonst übersieht."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the flyer in two steps: first the headline and the bullet points, then the small print. Write the main message in one sentence and the conditions in one sentence. Hint: the bullet points begin with what you get.",
+				"model": "Main message: the night bus offers free rides after ten o’clock with a seat, a driver who knows the centre and a quiet carriage at the end of the line. Conditions: you need a valid ticket, there is no booking and no app, the last bus leaves at three in the morning and on public holidays the service ends at one.",
+				"criteria": [
+					"Die Hauptbotschaft steht in einem eigenen Satz.",
+					"Die Bedingungen aus dem Kleingedruckten sind vollständig erfasst.",
+					"Die beiden Textteile sind getrennt wiedergegeben."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "You are asked whether the flyer is trustworthy for a new route. Write an evaluation: name three ways the flyer codes its message, then judge what the flyer keeps its promise and where it does not.",
+				"model": "The flyer codes its message three times over: the headline in capitals attracts attention, the bullet list promises advantages in short form, and the small print adds conditions at the end. It keeps its promise that the ride is free and needs no booking, because the small print only asks for a valid ticket. It does not keep its promise for every passenger, because the service ends at one on public holidays and the last bus leaves at three in the morning. A reader in a hurry may never read that line, and then the flyer has promised more than it delivers.",
+				"criteria": [
+					"Drei Codes des Flugblatts sind benannt und erklärt.",
+					"Das Urteil stützt sich auf einzelne Stellen des Textes.",
+					"Die Bewertung trennt, was das Flugblatt einhält, von dem, was es verschweigt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Ebene trägt welche Information?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "headline",
+						"label": "Headline and caps",
+						"note": "Überschrift und Großschreibung sichern zuerst die Aufmerksamkeit."
+					},
+					{
+						"id": "body",
+						"label": "Bullet points",
+						"note": "Die Aufzählung nennt knapp die Vorteile des Angebots."
+					},
+					{
+						"id": "small-print",
+						"label": "Small print",
+						"note": "Das Kleingedruckte nennt die Bedingungen und Grenzen des Angebots."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "small-print",
+					"label": "Where are the conditions hidden?",
+					"explanation": "Im Kleingedruckten stehen die Grenzen des Angebots, die der Werbetext auslässt."
+				},
+				{
+					"answer": "body",
+					"label": "What do the bullets promise?",
+					"explanation": "Die Aufzählung nennt die Vorteile knapp und in gleicher Form."
+				},
+				{
+					"answer": "headline",
+					"label": "What is the first thing a reader sees?",
+					"explanation": "Die Überschrift führt die Aufmerksamkeit und setzt den ersten Rahmen."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-speaking-conversation",
+		"stage": "communicate",
+		"title": "Keep a conversation going",
+		"skill": "Ein flüssiges, situationsangemessenes Gespräch führen, Gesprächskonventionen anwenden und mit Nichtverstehen und Missverständnissen umgehen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Ein Gespräch hat Regeln, die man automatisch befolgt: begrüßen, einen Grund nennen, nachfragen, wenn etwas unklar bleibt, und sich am Ende verabschieden. Diese Konventionen tragen den Austausch, auch wenn die Sprache schwierig wird.",
+			"Wenn du etwas nicht verstanden hast, ist Nachfragen kein Zeichen von Schwäche. Drei Mittel helfen: um Wiederholung bitten, den Satz mit eigenen Worten zusammenfassen und kurz bestätigen, dass du es richtig verstanden hast.",
+			"Halte deinen Redebeitrag kurz und lasse dem Gegenüber Zeit. Eine zweite Person wartet, bis du fertig bist, und du wartest, bis sie fertig ist; das gilt für das gesprochene Wort wie für die Haltung im Raum."
+		],
+		"material": "— Good afternoon. I’d like to collect the tickets for Friday’s visit.\n— Certainly. Could I have the booking reference?\n— It’s on my phone. Hmm, it doesn’t load… I think it starts with R.\n— No problem. R-eight-one? That’s the one. Two adult and one student ticket?\n— That’s right.\n— Here you are. The meeting point is the entrance of the old workshop, not the main gate. It’s a ten-minute walk.\n— Sorry, the old workshop? Could you say that again?\n— The old workshop. It’s next to the canal, five minutes from the station. The gate you see first belongs to the museum.\n— So, not the main gate. Thank you.\n— You’re welcome. The coach leaves at nine in the morning, so please be there at half past eight.\n— Right, half past eight.",
+		"materialLabel": "Originales Dialogskript am Fahrkartenschalter",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which line shows the speaker checking that the place was understood correctly?",
+			"answer": "The paraphrase of the meeting point: “So, not the main gate.”",
+			"wrong": [
+				"The long explanation of the canal and the museum.",
+				"The repeated booking reference at the beginning."
+			],
+			"explanation": "Wer mit eigenen Worten zusammenfasst, prüft das Verständnis, ohne die Unterhaltung zu stoppen."
+		},
+		"takeaway": "Gesprächskonventionen halten den Austausch in Gang; bei Nichtverstehen fragst du nach, fasst mit eigenen Worten zusammen und bestätigst kurz.",
+		"practice": [
+			{
+				"prompt": "If a word was not clear, you can ask the speaker to ___ it.",
+				"answers": [
+					"repeat"
+				],
+				"feedback": "Nachfragen ist eine anerkannte Gesprächsstrategie und kein Zeichen von Schwäche."
+			},
+			{
+				"prompt": "Saying a phrase in your ___ words shows that you understood the meaning.",
+				"answers": [
+					"own"
+				],
+				"feedback": "Umschreiben beweist, dass du den Sinn erfasst hast, nicht nur einzelne Wörter."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Act out the dialogue with a partner. Use the three repair phrases in order: ask for repetition, paraphrase in your own words, and confirm what you have understood. Hint: mark the place in the dialogue where the visitor does not understand.",
+				"model": "Visitor: Sorry, the old workshop? Could you say that again? Clerk: The old workshop, next to the canal. Visitor: So, not the main gate, and the meeting point is the old workshop. Clerk: Exactly, five minutes from the station. Visitor: Right, half past eight. Thank you.",
+				"criteria": [
+					"Alle drei Reparaturmittel werden im Dialog benutzt.",
+					"Die Reihenfolge der Mittel ist erkennbar.",
+					"Der Dialog bleibt in der Situation des Materials."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Work in pairs. One of you asks a visitor for the way to a museum workshop. The other has to say that the workshop is closed today, politely and without lying. Prepare your two turns in English, then perform them.",
+				"model": "Visitor: Excuse me, is this the way to the museum workshop? Guide: It is, yes, but I’m afraid the workshop is closed today — the sign on the door says it. Visitor: Oh, I see. Could it open again this afternoon? Guide: I don’t know, I’m afraid. You could ask at the desk on your way out.",
+				"criteria": [
+					"Die Absicht ist ohne Lüge und mit höflicher Formulierung vermittelt.",
+					"Höfliche Gesprächsstrategien wie Entschuldigung und Vorschlag sind eingesetzt.",
+					"Beide Gesprächspartner tragen die Situation mit sichtbaren Wendungen weiter."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Wie läuft ein Gespräch ab?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "open",
+						"label": "Open the talk",
+						"note": "Begrüßung und Grund nennen, damit das Gegenüber weiß, worum es geht."
+					},
+					{
+						"id": "repair",
+						"label": "Repair a gap",
+						"note": "Nachfragen, umschreiben und kurz bestätigen, wenn etwas unklar bleibt."
+					},
+					{
+						"id": "close",
+						"label": "Close politely",
+						"note": "Kurz zusammenfassen, bedanken und den Abschluss markieren."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "open",
+					"label": "How do you start the conversation?",
+					"explanation": "Begrüßung und Anliegen zeigen, wohin das Gespräch führt, und sparen Suchzeit."
+				},
+				{
+					"answer": "repair",
+					"label": "What do you do when you miss a word?",
+					"explanation": "Nachfragen und Umschreiben halten das Gespräch in Gang, wenn etwas nicht verstanden wurde."
+				},
+				{
+					"answer": "close",
+					"label": "How do you end without losing face?",
+					"explanation": "Ein kurzer Abschluss bedankt sich und lässt beide Seiten zufrieden."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-speaking-discussion",
+		"stage": "communicate",
+		"title": "Argue a position",
+		"skill": "In Diskussionen eigene Positionen vertreten, Meinungen überzeugend begründen und zu bedeutsamen Sachverhalten differenziert Stellung nehmen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"In einer Diskussion zählt nicht nur, was du sagst, sondern wie du es begründest. Eine Position wird überzeugend, wenn sie eine These, einen Grund und ein Beispiel enthält und wenn sie den Einwand der anderen Seite ernst nimmt.",
+			"Halte deine Argumentation differenziert: Nenne die Fälle, in denen deine Position gilt, und die Grenze, an der sie nicht mehr trägt. Gerade diese Grenze zeigt, dass du die Sache durchdacht hast.",
+			"Achte auf die Konventionen: In englischsprachigen Diskussionen wird Widerspruch häufig vorweggenommen, bevor die Gegenposition ausgesprochen wird. Diese Zuspitzung gilt im Englischen als höflich und sorgt dafür, dass alle gehört werden."
+		],
+		"material": "Position card 1 (Marta, 17): School uniforms cost families money that many of them do not have. A jumper with a logo is not a sign of a serious school, and students who feel watched all day find it harder to concentrate. I am not against a code of dress, but it should be about warmth and decency, not about brands.\nPosition card 2 (Lukas, 18): Uniforms are the fastest way to make a morning calm. Teachers lose less time, and nobody is treated as an outsider because of their clothes. I know it feels old-fashioned, but a school where everybody looks the same is a school where nobody has to prove anything.\nPosition card 3 (Sofia, 17): The question is not uniform or no uniform. The question is who decides. If students get a say, I would keep a practical dress code. If not, I would rather have no rule at all than a rule that nobody in the room was asked about.",
+		"materialLabel": "Originale Positionskarten für eine Diskussion über Schuluniformen",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "How does Sofia’s card make her position more convincing than a simple yes or no?",
+			"answer": "She shifts the question to who decides and states two conditions.",
+			"wrong": [
+				"She repeats the same argument three times to make it stronger.",
+				"She names the exact price of a uniform in the school shop."
+			],
+			"explanation": "Sie beantwortet nicht nur die Frage, sondern benennt die Bedingungen und die Beteiligung; Preise und Wiederholung spielen keine Rolle."
+		},
+		"takeaway": "Eine Position überzeugt mit These, Grund und Beispiel; wer die Grenze seiner Position und den Einwand der anderen Seite nennt, wirkt differenziert.",
+		"practice": [
+			{
+				"prompt": "A short ___ of the other view is a polite way to open a disagreement.",
+				"answers": [
+					"acknowledgement"
+				],
+				"feedback": "Ein kurzer Zugeständnis-Satz schafft Gehör, bevor du widersprichst."
+			},
+			{
+				"prompt": "A strong argument consists of a claim, a reason and one ___.",
+				"answers": [
+					"example"
+				],
+				"feedback": "Ein Beispiel macht die Begründung überprüfbar und zeigt, dass du den Fall kennst."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Take one position card and write your own reason in two sentences, then add one example that fits your position. Hint: name the group the argument is strongest for and the case where it fails.",
+				"model": "The position is strongest for families who have to pay for clothes and for students who feel watched. It fails when a common dress code is the only way to keep a lesson calm, because then the rule is about order, not about brands. Example: a student who wears the same sweater every day and says she is judged for it — that is the case that makes the argument concrete.",
+				"criteria": [
+					"Die Position ist mit einem eigenen Grund in zwei Sätzen begründet.",
+					"Ein passendes Beispiel stützt die Begründung.",
+					"Die Grenze der Position ist benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Take part in the group discussion on school uniforms. Put forward the position of your card with two reasons and one example, and reply to a different view with a short acknowledgement before your own point.",
+				"model": "I agree with the argument that uniforms help a lesson start calmly, and I would add that they save time for teachers. My own view goes further: what matters is who decides. If students are asked, I would keep a practical code about warmth. But if the rule is made without the people who wear it, then I would rather have no rule at all. Example: Marta’s card mentions the jumper with a logo, and a pupil who feels watched all day finds it harder to concentrate — that is the case in which I would keep a practical code about warmth and decency rather than about brands.",
+				"criteria": [
+					"Die Position wird mit zwei Gründen und einem Beispiel vertreten.",
+					"Auf eine andere Sicht wird mit einem kurzen Zugeständnis reagiert.",
+					"Die eigene Position bleibt auch nach dem Widerspruch klar erkennbar."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was trägt eine Position in der Diskussion?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "position",
+						"label": "Your position",
+						"note": "These steht am Anfang und wird im Verlauf begründet."
+					},
+					{
+						"id": "reason",
+						"label": "Reason and example",
+						"note": "Grund und Beispiel tragen die Position und machen sie überprüfbar."
+					},
+					{
+						"id": "counter",
+						"label": "Counter view",
+						"note": "Der Einwand der anderen Seite wird ernst genommen, nicht weggeredet."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "position",
+					"label": "What exactly do you want?",
+					"explanation": "Eine klare These gibt der Diskussion eine Richtung und einen Maßstab."
+				},
+				{
+					"answer": "counter",
+					"label": "How do you treat the other view?",
+					"explanation": "Ein ernst genommener Einwand zeigt, dass die Position differenziert ist."
+				},
+				{
+					"answer": "reason",
+					"label": "What carries your position?",
+					"explanation": "Grund und Beispiel entscheiden, ob die Position überzeugt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-speaking-presentation",
+		"stage": "communicate",
+		"title": "Present with a plan",
+		"skill": "Eigene mündliche Textproduktionen planen, Textvorlagen kohärent vorstellen und Vortrags- und Präsentationsstrategien nutzen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Plane zuerst, statt zuerst zu sprechen. Halte Zielgruppe, Zweck und drei Kernaussagen fest, bevor du das erste Wort sagst; ein Plan gibt dir Sicherheit, wenn du ins Stocken gerätst.",
+			"Baue einen Rahmen: eine Eröffnung, die Spannung erzeugt, ein Hauptteil mit Signalwörtern wie first, second und third und ein Schluss, der zurücknimmt, was du am Anfang versprochen hast. So bleibt der Vortrag kohärent, auch wenn du im Detail abweichst.",
+			"Sprachlich angemessen heißt: Anrede und Register passen zur Situation, Fachbegriffe werden erklärt, Zahlen werden gerundet oder als Beispiele erzählt. Der Vortrag trägt, wenn die Sätze kurz bleiben und Pausen die Wirkung übernehmen."
+		],
+		"material": "Good morning. I want to start with a question: who here has ever finished a long piece of work in one sitting? Few hands go up, and that is not a lack of ability. It is a lack of time.\nThat is why our school magazine is changing this year. I will explain why we made the change, what it looks like, and what it means for you.\nFirst, the reason. More pupils write for us than ever before, but our print edition takes a week to produce and costs more than we collect. Second, the new format: a short online edition every fortnight, with audio versions of the articles. Third, what it means for you: less waiting, more voices, and a deadline that you can actually plan for.\nSo, back to my question: who can now finish a long piece of work in one sitting? I hope that in a fortnight, it will be all of you. Thank you.",
+		"materialLabel": "Originales Modellreferat einer Schülerzeitschrift",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which sentence tells the audience what is coming next?",
+			"answer": "I will explain why we made the change, what it looks like, and what it means for you.",
+			"wrong": [
+				"Few hands go up, and that is not a lack of ability.",
+				"That is why our school magazine is changing this year."
+			],
+			"explanation": "Der Überblickssatz kündigt die drei Teile an; die anderen Sätze begründen oder eröffnen, sie kündigen nichts an."
+		},
+		"takeaway": "Erst planen: Zielgruppe, Zweck, drei Kernaussagen; dann Eröffnung, Signalwörter, Schluss – Kohärenz entsteht aus der Ordnung, nicht aus langen Sätzen.",
+		"practice": [
+			{
+				"prompt": "You can open a talk with a ___ that you answer again at the end.",
+				"answers": [
+					"question",
+					"rhetorical question"
+				],
+				"feedback": "Die Frage am Anfang und ihre Beantwortung am Schluss geben dem Vortrag einen Rahmen."
+			},
+			{
+				"prompt": "Words like first and second tell the audience about the ___ of your talk.",
+				"answers": [
+					"structure"
+				],
+				"feedback": "Signalwörter zeigen die Gliederung und helfen dem Publikum, zu folgen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Plan a two-minute talk with this plan: who it is for, what it is for, three key points and one example for each point. Write the signposting sentences that connect the three parts. Hint: the first sentence of the plan already gives you the audience and the purpose.",
+				"model": "Audience: my form, purpose: to convince them to take part. Key points: the problem is a long waiting time, the new format appears every fortnight, and pupils can send pieces by voice. Examples: for the problem, our print edition takes a week to produce and costs more than we collect; for the new format, a short online edition every fortnight with audio versions of the articles; for you, a deadline that you can actually plan for. Signposting: First, I want to show you the problem with the waiting time. Second, let me explain the new format. Third, here is what you can do. I will start with the problem, because the lack of time is what everybody in the room knows.",
+				"criteria": [
+					"Zielgruppe, Zweck und drei Kernaussagen sind geplant.",
+					"Die Signalwörter verbinden die drei Teile des Vortrags.",
+					"Die Reihenfolge der Teile ist begründet."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Give your two-minute talk to the class and answer one question afterwards. Use a plan, signposting sentences and a closing that takes up your opening again.",
+				"model": "Good morning. I want to start with a question: how long do you wait for the school magazine? Most of you will say longer than you should. First, I want to show you the problem with the waiting time. Second, let me explain the new format: a short online edition every fortnight, with audio versions. Third, here is what you can do: send your piece as a voice note. Back to my question: would two weeks be better than a month? I think it would, and so, I hope, will you. Question from the audience: How often does the new edition appear? Answer: It appears every fortnight, and every article also has an audio version, because the print edition took a week to produce and cost more than we collect.",
+				"criteria": [
+					"Der Vortrag folgt einem erkennbaren Plan mit Signalwörtern.",
+					"Die Eröffnung wird im Schluss wieder aufgegriffen.",
+					"Die Antwort auf eine Nachfrage ist sachlich und knapp."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Woraus besteht ein tragfähiger Vortrag?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "opening",
+						"label": "Opening",
+						"note": "Eröffnung mit Frage oder Befund setzt Erwartung und Rahmen."
+					},
+					{
+						"id": "plan",
+						"label": "Plan of points",
+						"note": "Drei Kernaussagen mit Beispielen geben dem Vortrag eine Ordnung."
+					},
+					{
+						"id": "signposting",
+						"label": "Signposting",
+						"note": "Signalwörter und Überblickssätze führen das Publikum durch die Teile."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "plan",
+					"label": "What are your three key points?",
+					"explanation": "Die Kernaussagen bilden das Gerüst, an dem jede spontane Abweichung hängt."
+				},
+				{
+					"answer": "opening",
+					"label": "How do you begin and where do you return?",
+					"explanation": "Eröffnung und Schluss greifen ineinander und schließen den Bogen."
+				},
+				{
+					"answer": "signposting",
+					"label": "How does the audience know what comes next?",
+					"explanation": "Überblick und Signalwörter halten die Kohärenz auch bei Abweichungen aufrecht."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-speaking-agile",
+		"stage": "communicate",
+		"title": "Think on your feet",
+		"skill": "Eine Präsentation souverän vortragen, spontan vom vorbereiteten Text abweichen und flexibel auf Nachfragen eingehen.",
+		"bindings": [
+			"1.1"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Eine Präsentation wird souverän, wenn du auf Unerwartetes reagieren kannst. Der erste Notfallplan ist immer derselbe: die Frage wiederholen, den verstandenen Teil beantworten und für den Rest einen konkreten nächsten Schritt nennen.",
+			"Falls du etwas nicht weißt, ist das kein Debakel: Sage, dass du die Zahl oder den Termin gerade nicht hast, und nenne, wie und bis wann du ihn beschaffst. Eine erfundene Zahl kostet mehr Glaubwürdigkeit als ein offenes Versprechen.",
+			"Fremde Themen und schnelle Nachfragen verlangen zusätzlich Ruhe: Wiederhole die Frage in eigenen Worten, halte eine Pause, bevor du sprichst, und schließe die Antwort mit einem Satz, der den nächsten Schritt nennt."
+		],
+		"material": "Q and A, school council meeting.\nStudent: Our proposal is to keep the library open during lunch breaks. Two teachers say the noise is a problem.\nCouncillor: That is a fair point, and I would not want to lose that either. The proposal actually has two parts: the library stays open, and the reading room next door becomes a quiet room for the younger classes. We tried the quiet room for a term last year, and the reading group in there grew.\nStudent: But the younger pupils would still be loud near the library.\nCouncillor: I cannot promise they will be quiet. What I can promise is that we will ask them, and that we will look at the timetable in January if the library needs a new slot.\nStudent: Who decides?\nCouncillor: The council votes, and the head has the final say. I can send you the dates.",
+		"materialLabel": "Originales Frage-und-Antwort-Spiel einer Schülerversammlung",
+		"materialLanguage": "en",
+		"speaking": true,
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Which reply handles an unexpected question best?",
+			"answer": "It restates the question, answers what it can and promises to find out the rest.",
+			"wrong": [
+				"It changes the subject and talks about the slides instead.",
+				"It gives a long answer full of details the speaker is not sure about."
+			],
+			"explanation": "Wiederholen, beantworten und einen Schritt nennen hält die Präsentation in Bewegung; Erfinden und Themenwechsel zerstören die Glaubwürdigkeit."
+		},
+		"takeaway": "Bei unerwarteten Fragen: Frage wiederholen, beantworten, was du weißt, und einen konkreten nächsten Schritt nennen – keine Zahl erfinden, keine Pause füllen.",
+		"practice": [
+			{
+				"prompt": "When you do not know the answer, say so and promise to find it ___.",
+				"answers": [
+					"out"
+				],
+				"feedback": "Ein ehrliches Versprechen mit einem konkreten nächsten Schritt schützt die Glaubwürdigkeit."
+			},
+			{
+				"prompt": "Repeating a question in your own words buys you ___ seconds to think.",
+				"answers": [
+					"a few"
+				],
+				"feedback": "Die Wiederholung schafft Zeit und zeigt dem Publikum, dass die Frage angekommen ist."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Prepare three answers to likely questions about your topic: one about time, one about money and one about who decides. Use the pattern of restating the question first and then answering. Hint: write the restated question in one line before each answer.",
+				"model": "On time: I restate that you want to know the date for the first draft, and then I answer that the group needs two weeks and that we check every Friday. On money: I restate that you want to know the cost, and then I say that the materials are paid for by the sponsors, that I do not have the final figure with me today, and that I will send it. On who decides: I restate that you want to know who has the last word, and then I answer that the council votes and the head confirms.",
+				"criteria": [
+					"Drei mögliche Fragen sind vorbereitet.",
+					"Jede Antwort folgt dem Muster Frage wiederholen, dann antworten.",
+					"Für fehlende Zahlen ist ein ehrlicher nächster Schritt genannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Answer an unexpected question in about forty seconds and then handle one follow-up question. Keep your answer short, admit what you do not know and finish with a next step. Model: the question comes after your talk.",
+				"model": "So you are asking whether the plan survives the budget. What I can tell you is that the pilot does not depend on the full budget, and that the reading group which took part grew. What I cannot promise today is a date for the next term, because the timetable is decided in January. I will send you the dates as soon as they are fixed, and you can ask me again after that meeting. Follow-up question: Does the quiet room for the younger classes stay open as well? Answer: Yes, the proposal has two parts: the library stays open, and the reading room next door becomes a quiet room for the younger classes.",
+				"criteria": [
+					"Die unerwartete Frage wird aufgenommen, nicht umgangen.",
+					"Die Antwort trennt, was bekannt ist, von dem, was fehlt.",
+					"Ein konkreter nächster Schritt schließt die Antwort ab."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "timeline",
+				"caption": "Wie reagierst du auf eine unerwartete Frage?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "restate",
+						"label": "Restate the question",
+						"note": "Die Frage in eigenen Worten wiederholen, gewinnt Zeit und zeigt Aufmerksamkeit."
+					},
+					{
+						"id": "answer",
+						"label": "Answer what you know",
+						"note": "Nur gesicherte Angaben nennen und die Unsicherheit offen benennen."
+					},
+					{
+						"id": "commit",
+						"label": "Commit to a next step",
+						"note": "Ein konkreter Schritt mit Termin beendet die Antwort zufriedenstellend."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "answer",
+					"label": "What can you state with certainty?",
+					"explanation": "Gesicherte Angaben tragen die Antwort; Vermutungen bleiben außen vor."
+				},
+				{
+					"answer": "commit",
+					"label": "How does the answer end?",
+					"explanation": "Ein klarer nächster Schritt beendet die Antwort zufriedenstellend und verbindlich."
+				},
+				{
+					"answer": "restate",
+					"label": "What is the first thing you do with a new question?",
+					"explanation": "Das Wiederholen der Frage kauft Zeit und zeigt, dass die Frage verstanden wurde."
+				}
+			]
+		}
+	}
+]

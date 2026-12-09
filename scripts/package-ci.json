@@ -55,6 +55,7 @@
   "englisch-gymnasium-9": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-migration"]},
   "englisch-gymnasium-10": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-migration"]},
   "englisch-gymnasium-11": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"], "cellChecks": ["validate-migration"]},
+  "englisch-gymnasium-12": {"appChecks": ["check-curriculum", "verify-release", "verify-browser"]},
   "englisch-mittelschule-5": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "englisch-mittelschule-6": {"appChecks": ["verify-release", "check-curriculum"], "cellChecks": ["validate-cell"]},
   "englisch-mittelschule-8": {"appChecks": ["verify-release"], "cellChecks": ["validate-cell"]},

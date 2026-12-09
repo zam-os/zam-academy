@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "e12-writing-process",
+    "stage": "communicate",
+    "title": "Plan, draft, revise",
+    "skill": "Schreibprozesse selbständig planen, Texte adressatengerecht und textsortengerecht verfassen und Informationen klar und prägnant vermitteln.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Schreiben ist ein Prozess mit mehreren Schritten: Du planst, schreibst einen Rohtext und überarbeitest. Im Plan hältst du Ziel, Adressat, Textsorte und die tragenden Punkte fest, zum Beispiel einen Bericht für die Schülerzeitung, der eine neue Turnierregel erklärt. Wer ohne Plan schreibt, merkt erst beim Korrigieren, dass die Hälfte nicht zum Adressaten passt.",
+      "Der Rohtext ist ausdrücklich unfertig: Er sammelt Argumente, Belege und Formulierungen, ohne dass du an jedem Satz hängenbleibst. Überarbeitet wird in mindestens zwei Durchgängen. Der erste prüft Aufbau und Kohärenz, der zweite Stil und sprachliche Richtigkeit: passive Formen, unklare Pronomen, fehlende Anrede, falsche Konventionen der Textsorte.",
+      "In allen Phasen reflektierst du: Welche Annahme trägt die Aussage, welchen Satz hast du gestrichen, und was muss der nächste Text besser machen. Zwei Sätze Reflexion am Ende sind mehr wert als eine elegante Einleitung, weil sie dir den nächsten Schritt zeigen."
+    ],
+    "material": "The Repair Café\n\nEvery second Saturday, the sports hall of the Franklin Grammar School turns into a repair workshop. Students and neighbours arrive with broken lamps, chairs and radios. The aim is not to throw things away but to fix them together. Teams of three work on one object at a time. A teacher shows how to use a multimeter, students write down the steps on a card and visitors watch. If a part cannot be replaced, the object is documented and given to a local repair network. The café has no budget for new materials; it survives on tools, time and the knowledge of about twenty volunteers. Its organisers say the most valuable result is not the repaired lamp but the hour in which somebody learns to look at an object instead of binning it.",
+    "materialLabel": "Originaler englischer Text: ein Repair-Café an einer Schule",
+    "materialLanguage": "en",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Wofür brauchst du den Rohtext in einem eigenen Schreibprozess?",
+      "answer": "To collect arguments and wording before you polish the text",
+      "wrong": [
+        "To have a finished version ready to hand in straight away",
+        "To avoid revising the text a second time"
+      ],
+      "explanation": "Richtig: Der Rohtext sammelt Argumente und Formulierungen, damit du in der Überarbeitung Struktur und Stil gezielt bearbeiten kannst."
+    },
+    "takeaway": "Plane Ziel, Adressat und Textsorte, sammle im Rohtext Argumente und Belege und überarbeite in zwei Durchgängen: erst Aufbau, dann Stil.",
+    "practice": [
+      {
+        "prompt": "The organisers say the most valuable result is not the repaired lamp but the hour in which somebody ___ to look at an object instead of binning it.",
+        "answers": [
+          "learns"
+        ],
+        "feedback": "Im Text steht learns; die Lücke verlangt die finite Form des Verbs, weil somebody im Singular steht."
+      },
+      {
+        "prompt": "If a part cannot be replaced, the object is ___ and given to a local repair network.",
+        "answers": [
+          "documented"
+        ],
+        "feedback": "Im Text steht documented and given; die Lücke verlangt die Partizipform des Passivs."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Fülle den Plan für deinen Text über das Repair-Café: Ziel (was soll der Leser wissen), Adressat (wer liest den Text), Textsorte (welche Textsorte passt) und die drei Punkte, die du zeigen willst. Schreibe zu jedem Punkt einen vollständigen Satz, noch ohne Feinschliff.",
+        "model": "Ziel: Die Leserinnen und Leser sollen wissen, was das Repair-Café im Schulgebäude anbietet. Adressat: Schülerinnen und Schüler der Franklin Grammar School und ihre Eltern. Textsorte: Informationstext für die Schülerzeitung mit einer Überschrift. Punkte: Anbieter und Termin; Ablauf einer Reparatur an einem Tisch; der Nutzen für die Beteiligten.",
+        "criteria": [
+          "Der Plan nennt Ziel, Adressat und Textsorte eindeutig.",
+          "Zu jedem der drei Punkte steht ein vollständiger Satz, kein Stichwort.",
+          "Die Reihenfolge der Punkte folgt der Dramaturgie des Textes und ist für den Leser nachvollziehbar."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Write an English article of about 180 words for the school magazine. Inform your readers about the repair café in the source text, name the three most important points, and close with a short comment that shows your own view. Write down the two changes you made in your second draft and justify each of them in one sentence.",
+        "model": "Our Repair Café: Fix It Instead of Binning It\n\nEvery second Saturday, the sports hall of our school becomes a repair workshop. Students and neighbours arrive with broken lamps, chairs and radios, and the aim is not to throw these things away but to fix them together. Teams of three work on one object at a time. A teacher shows how to use a multimeter, students write the steps down on a card, and visitors watch. If we cannot get a new part, we document the object and give it to a local repair network. The café has no budget for new materials. It survives on tools, time and the knowledge of about twenty volunteers. Three things matter most for our readers: the work is done in teams, everybody can watch and learn from it, and even an object that cannot be mended ends up in the right place instead of in the bin. For me the repaired lamp is worth less than the hour in which somebody learns to look at an object instead of binning it. That habit is worth more than any single repair, and for me it is the best argument for the café.\n\nChange 1: I moved the sentence about the volunteers to the end of the paragraph on running the café, because the reader needs to know what makes the repair work possible. Change 2: I replaced the passive sentence If a part cannot be replaced with the active one If we cannot get a new part, we document the object and give it to the local repair network, because the passive hid the people who do the work.",
+        "criteria": [
+          "Der Text nennt die drei zentralen Punkte des Ausgangstextes und ordnet sie.",
+          "Überschrift und Absatzfolge führen den Leser durch den Text.",
+          "Der Schlusskommentar zeigt eine eigene Haltung, und die zwei Überarbeitungsschritte sind notiert und begründet."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "timeline",
+        "caption": "In welcher Phase entsteht aus einer Idee ein fertiger Text?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "plan",
+            "label": "Plan",
+            "note": "Ziel, Adressat, Textsorte und die tragenden Punkte stehen fest."
+          },
+          {
+            "id": "draft",
+            "label": "Draft",
+            "note": "Der Rohtext sammelt Argumente und Belege und ist bewusst unfertig."
+          },
+          {
+            "id": "revise",
+            "label": "Revise",
+            "note": "In der Überarbeitung prüfst du Aufbau, Stil und sprachliche Richtigkeit."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "revise",
+          "label": "In which phase do you check structure, style and accuracy?",
+          "explanation": "Erst in der Überarbeitung wird der Text fertig: Hier prüfst du Kohärenz, Stil und Richtigkeit."
+        },
+        {
+          "answer": "plan",
+          "label": "Which phase fixes the purpose, the addressee and the text type?",
+          "explanation": "Im Plan legst du Ziel, Adressat, Textsorte und die tragenden Punkte fest."
+        },
+        {
+          "answer": "draft",
+          "label": "Which phase collects arguments and evidence while staying unfinished?",
+          "explanation": "Der Rohtext sammelt Argumente und Belege; er darf unfertig bleiben, damit du zügig vorankommst."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-writing-argument",
+    "stage": "communicate",
+    "title": "Weigh positions",
+    "skill": "Sich argumentativ mit unterschiedlichen Positionen auseinandersetzen und eine eigene, begründete Position entwickeln.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Eine Position ist eine begründete Auffassung, keine bloße Meinung: Sie nennt eine These, ein Argument und einen Beleg. Wenn du dich mit mehreren Positionen auseinandersetzt, stellst du sie nicht nebeneinander, sondern du gewichtest sie. Die Frage lautet dann: Welches Argument trägt mehr, wo gilt die Position, und wo stößt sie an ihre Grenze?",
+      "Differenziert und nuanciert arbeiten heißt, den Geltungsbereich einer Position zu prüfen. Ein Argument kann stark und trotzdem nur für eine bestimmte Situation gültig sein. Ein starker Text nennt die Gegenposition fair, beantwortet ihr stärkstes Argument und kommt dann zu einem eigenen Urteil, das auch eine Bedingung oder Grenze nennt.",
+      "Hören hilft beim Gewichten: Im Ausgangstext tragen drei Sprecherinnen und Sprecher Positionen vor, die einander widersprechen. Du hörst zuerst zu, notierst die Argumente und schreibst dann dein Urteil. So trennst du die Positionen sauber, bevor du sie bewertest."
+    ],
+    "material": "Two Proposals for Friday Morning\n\nThe student council has two proposals for Friday. The first asks the school to start lessons at ten o’clock and to use the first two periods for sport and project work. The second asks for a rule that phones stay in a case on the desk and are used only when a teacher allows it.\n\nMiriam supports the later start. She says tired students would get a real chance to recover, and that project work beats another double lesson. Omar is against it. He says a later start only pushes six lessons into the afternoon.\n\nOn phones the teachers disagree. Ms Okafor calls a full ban the only rule a phone respects. Mr Brennan argues that a total ban punishes students who use phones for research, and proposes a compromise.\n\nThe assembly kept the current start time and will try the phone rule for one term.",
+    "materialLabel": "Originaler englischer Text: zwei Anträge in einer Schülerversammlung",
+    "materialLanguage": "en",
+    "listening": true,
+    "accent": "en-GB",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Worin besteht das Gewichten von Positionen?",
+      "answer": "Weighing positions means judging the arguments and stating your own conclusion",
+      "wrong": [
+        "Weighing positions means giving every argument the same space in the text",
+        "Weighing positions means choosing the longest argument because length shows strength"
+      ],
+      "explanation": "Richtig: Gewichten heißt Argumente vergleichen und ein eigenes Urteil begründen; gleiche Breite oder Länge ersetzen keine Abwägung."
+    },
+    "takeaway": "Wichte die Positionen: Nenne die fremde Position fair, beantworte ihr stärkstes Argument und begründe dein eigenes Urteil mit einer Grenze.",
+    "practice": [
+      {
+        "prompt": "Miriam supports the later start. She says tired students would ___ a real chance to recover.",
+        "answers": [
+          "get"
+        ],
+        "feedback": "Im Text steht would get; die Lücke verlangt die Grundform des Verbs nach would."
+      },
+      {
+        "prompt": "Mr Brennan argues that a total ban punishes students who use phones for research, and proposes a ___.",
+        "answers": [
+          "compromise"
+        ],
+        "feedback": "Im Text steht proposes a compromise; das Wort ergänzt die Lücke und benennt seinen Vorschlag."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Notiere zu beiden Anträgen je Position, Argument und Beleg aus dem Gehörten. Ordne dann jedem Argument eine Stärke zu und begründe die Einordnung mit einem halben Satz. Zum Schluss notiere in einem Satz, welche Position du für stärker hältst und warum.",
+        "model": "Antrag A, späterer Freitagsbeginn: Position ist, der Unterricht beginnt um zehn Uhr und die ersten zwei Stunden werden für Sport und Projektarbeit genutzt; Argument ist, dass müde Schülerinnen und Schüler durch den späteren Beginn wirklich Erholung fänden; Beleg ist Priyas Satz tired students would get a real chance to recover, und Daniels Gegenbeleg a later start only pushes six lessons into the afternoon. Antrag B, Handyregel: Position ist, dass Handys in einer Tasche auf dem Tisch bleiben und nur mit Erlaubnis der Lehrkraft genutzt werden; Argument ist, dass eine totale Sperre die Schülerinnen und Schüler bestraft, die Handys für Recherchen nutzen; Beleg ist der Kompromissvorschlag von Mr Brennan. Stärker ist das zweite Argument, weil es die Forschung im Unterricht betrifft und nicht nur den Freitag.",
+        "criteria": [
+          "Zu beiden Anträgen stehen Position, Argument und Beleg in eigenen Sätzen.",
+          "Die Gewichtung wird begründet und stützt sich auf die Art des Arguments, nicht auf dessen Länge.",
+          "Die Gegenposition wird fair wiedergegeben, ohne abgewertet zu werden."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Write an English comment of about 200 words for the school website. Weigh the two Friday proposals, answer the strongest objection to the position you choose, and state your own position with one reason and one limitation.",
+        "model": "The assembly has to decide on two proposals for Friday: a start at ten o’clock, with the first two periods used for sport and project work, and a rule that phones stay in a case and are used only with a teacher’s permission. Miriam supports the later start, because tired students would get a real chance to recover and project work beats another double lesson. Omar is against it and says a later start only pushes six lessons into the afternoon. I find his argument stronger, because it applies to every Friday, not only to tired students, so I would keep the current start time: the sport and project work would only exist if the day began at ten o’clock, and the school day would then end in the afternoon. On the phone rule I side with Mr Brennan, who argues that a total ban punishes students who use phones for research. Ms Okafor’s point, that a full ban is the only rule a phone respects, is the strongest objection against me; still, a rule that leaves the decision with the teacher fits research better than no use at all. A limit of my proposal is that without the later start there is no extra project time, so the school would have to plan the first two periods carefully.",
+        "criteria": [
+          "Beide Positionen werden mit einem Argument aus dem Ausgangstext wiedergegeben.",
+          "Das stärkste Gegenargument wird benannt und beantwortet.",
+          "Die eigene Position wird begründet und durch eine Bedingung oder Grenze eingeschränkt."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "comparison",
+        "caption": "Wie bringst du die Positionen in einen Kommentar?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "position-one",
+            "label": "Position A",
+            "note": "Späterer Beginn am Freitag: Erholung und Projektzeit am Vormittag für müde Schülerinnen und Schüler."
+          },
+          {
+            "id": "position-two",
+            "label": "Position B",
+            "note": "Gegenposition: Der spätere Beginn verschiebt nur sechs Stunden in den Nachmittag."
+          },
+          {
+            "id": "own-view",
+            "label": "Own view",
+            "note": "Deine gewichtete Position mit Begründung, Antwort auf das Gegenargument und einer genannten Grenze."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "own-view",
+          "label": "Which field shows your own weighed position with a reason and a limit?",
+          "explanation": "Erst das eigene Urteil macht die Abwägung sichtbar: Position, Begründung, Antwort und Grenze gehören zusammen."
+        },
+        {
+          "answer": "position-two",
+          "label": "Which position argues that the later start only moves the strain into the afternoon?",
+          "explanation": "Omar nennt genau diesen Einwand; er gilt für jeden Freitag und nicht nur für müde Schülerinnen und Schüler."
+        },
+        {
+          "answer": "position-one",
+          "label": "Which position rests on recovery and project time on Friday morning?",
+          "explanation": "Miriam begründet den späteren Start mit Erholung und mit Projektzeit, die mehr bringt als eine weitere Doppelstunde."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-writing-text-based",
+    "stage": "communicate",
+    "title": "Respond to a source text",
+    "skill": "Zu literarischen und nicht-literarischen Textvorlagen eigene Texte verfassen und dabei auf den Ausgangstext bezogen argumentieren.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Einen Text zu verfassen, der sich auf einen Ausgangstext bezieht, heißt nicht, ihn abzuschreiben. Du knüpfst eigene Gedanken an dessen Inhalt an: Du nimmst eine Position zum Gehörten oder Gelesenen, wählst die tragenden Details und zeigst, was du daraus machst. Erst dieser eigene Teil macht den Text zu einem Bezugstext.",
+      "Der Ausgangstext dieser Lektion ist eine Ansage, die du zuerst hörst. Danach schreibst du in drei Schritten: Im ersten Absatz nennst du Zweck und Adressaten der Ansage, im zweiten die Informationen, die für dein Publikum zählen, im dritten deine eigene Reaktion. So bleibt der Bezug erhalten, ohne dass du wiederholst.",
+      "Das gleiche Verfahren gilt für literarische Vorlagen: Bei einem Gedicht oder einer Kurzgeschichte übernimmst du das Bild oder den Konflikt und deutest ihn, statt die Handlung nachzuerzählen. Die Kunst liegt im Übergang vom Ausgangstext zu deinem Text."
+    ],
+    "material": "Lost and Found at the Station\n\nGood morning. I am the volunteer who looks after the lost property box at the central bus station. Last month somebody handed in a violin case, and for three weeks we tried to find its owner. We looked in the newspapers, we posted a photo online, and we asked the drivers, who know their regular passengers better than any database. It worked: an elderly man from the north side collected the violin on a Tuesday and played three scales in the office. The box now holds nine umbrellas, two bicycles and a bag of keys, and we sort it every second Wednesday. If you have lost something, come to the office by the platform and describe it. Please do not take anything that is not yours. The box is small, but it has taught me that lost things are usually not lost at all.",
+    "materialLabel": "Originaler englischer Text: eine Ansage am Busbahnhof",
+    "materialLanguage": "en",
+    "listening": true,
+    "accent": "en-GB",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Was macht einen Text zum Bezugstext auf den Ausgangstext?",
+      "answer": "It names the details of the source and adds a reaction of its own",
+      "wrong": [
+        "It repeats the source in the same sentences so that the meaning stays clear",
+        "It avoids the source and writes about a topic that interests the writer more"
+      ],
+      "explanation": "Richtig: Ein Bezug entsteht durch gezielte Hinweise auf den Ausgangstext und eine eigene Reaktion; Wiederholung oder Themenwechsel erfüllen das nicht."
+    },
+    "takeaway": "Ein Bezugstext nennt Zweck und tragende Details des Ausgangstextes und ergänzt eine eigene Reaktion, die über die Wiedergabe hinausgeht.",
+    "practice": [
+      {
+        "prompt": "We posted a photo online, and we asked the drivers, who ___ their regular passengers better than any database.",
+        "answers": [
+          "know"
+        ],
+        "feedback": "Im Text steht know; nach dem Relativpronomen who brauchst du die finite Verbform, weil der Bezug mehrere Personen meint."
+      },
+      {
+        "prompt": "If you have lost something, come to the office by the platform and ___ it.",
+        "answers": [
+          "describe"
+        ],
+        "feedback": "Im Text steht describe it; die Lücke verlangt den Infinitiv nach der zweiten Imperativform (come … and describe it)."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Lies den Originalgedichtsausschnitt After the flood, der eigens für diese Übung geschrieben wurde: The river keeps the field’s old names: it borrows a fence, a gate, a hedge, and gives back a different village. Notiere drei Sätze: eine Beobachtung zum Bild, eine Deutung des Wortes borrows und eine Frage an den Text. Ergänze dann einen Satz, der zeigt, an welcher Stelle der Ansage dein Verständnis des Gedichts sichtbar würde.",
+        "model": "Beobachtung: Das Wasser nimmt die alten Namen des Feldes und gibt ein anderes Dorf zurück. Deutung: Das Verb borrows macht den Fluss zum Gläubiger, der später zurückzahlt. Frage: Wem gehört das Dorf, das das Wasser zurückgibt? Bezug: In der Ansage erzählt der Ehrenamtliche, wie ein Fund nach Wochen zurückkam; diese Rückkehr spiegelt die Rückgabe des Gedichts.",
+        "criteria": [
+          "Beobachtung, Deutung und Frage stehen getrennt in eigenen Sätzen.",
+          "Die Deutung stützt sich auf ein konkretes Wort des Gedichts.",
+          "Der Bezugssatz nennt eine konkrete Stelle der Ansage, nicht nur das Thema."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Listen to the announcement about the lost property box and write an English response of about 180 words for the school website. Name the purpose of the announcement, select the two details that matter most for a young audience, and add your own view on the idea that lost things are usually not lost at all.",
+        "model": "The announcement at the central bus station asks people who have lost something to describe it at the office by the platform, and it tells them what happens to the objects that are handed in. Two details matter most for a young audience. First, the search for the violin case took three weeks, and it worked only because the volunteers asked the drivers, who know their regular passengers better than any database. Second, the box is sorted every second Wednesday, and it is small: it holds nine umbrellas, two bicycles and a bag of keys. In my view, the idea that lost things are usually not lost at all is only true because somebody keeps looking. Without the volunteers who look in the newspapers, post photos online and ask the drivers, most of these objects would simply be thrown away. That is why I would join the sorting session instead of waiting for a miracle, and why I would describe a lost thing as carefully as the violin case was described.",
+        "criteria": [
+          "Der Anfang nennt Zweck und Adressaten der Ansage, ohne sie zu wiederholen.",
+          "Die zwei ausgewählten Details sind in eigenen Worten aufgenommen.",
+          "Der Schluss enthält eine eigene, begründete Sicht auf die Kernaussage des Textes."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Woraus besteht dein Bezugstext?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "purpose",
+            "label": "Purpose",
+            "note": "Zweck der Ansage: verlorene Gegenstände zurückbringen und Suchende informieren."
+          },
+          {
+            "id": "key-facts",
+            "label": "Key facts",
+            "note": "Die tragenden Details: die Suche über die Fahrer, die Sammelzeit und der Ort."
+          },
+          {
+            "id": "own-response",
+            "label": "Own response",
+            "note": "Deine eigene Reaktion und der Bezug, den du zum Ausgangstext herstellst."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "purpose",
+          "label": "What is the announcement mainly for?",
+          "explanation": "Der Zweck ist, verlorene Gegenstände zurückzubringen und Suchende zu informieren; er steht im ersten Absatz deines Textes."
+        },
+        {
+          "answer": "key-facts",
+          "label": "Which details would you keep for a young audience?",
+          "explanation": "Du wählst die zwei Details, die den Zweck zeigen und für junge Leserinnen und Leser tragen."
+        },
+        {
+          "answer": "own-response",
+          "label": "Where does your own reaction enter the response text?",
+          "explanation": "Der eigene Bezug steht im letzten Teil: Du reagierst, statt die Ansage nur zu wiederholen."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-writing-creative",
+    "stage": "communicate",
+    "title": "Write your own text",
+    "skill": "Eigene kreative Texte ideenreich ausarbeiten und dabei Textsorten zielorientiert und situationsangemessen verwenden.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Kreatives Schreiben heißt, eine eigene Idee auszuarbeiten und ihr eine Form zu geben. Die Idee kann an einer Vorlage hängen, wie dem Material dieser Lektion, sie muss aber eigenständig weitergeführt werden. Das Ergebnis ist ein Text, kein Vorsatz: eine Szene, ein Absatz, ein Dialog, etwas, das man lesen kann.",
+      "Arbeite in drei Schritten. Erst die Situation: Wer steht im Mittelpunkt, wo und wann spielt die Szene? Dann die Spannung: Was will die Figur, und welches Hindernis steht dem Ziel im Weg? Zum Schluss der Ausgang: Wie endet die Szene, und was ändert sich dadurch? Ein starker Absatz entsteht aus wenigen genauen Details statt aus Erklärungen.",
+      "Achte auch auf die Stimme. Erzählend, sachlich oder dialogisch: Jede Stimme hat eigene Mittel. Eine Erzählerin kommentiert, ein Dialog zeigt, wie Menschen einander ausweichen. Formuliere im Präsens, bleibe im Blick der Figur und schreibe Details auf, die du gesehen hast, nicht die, die du erfinden musst."
+    ],
+    "material": "The Night Market\n\nEvery October the town emptied its main street into the market. At seven in the morning the first trucks arrived, and by noon you could not walk across the square without a plan. Ines’s stall stood in the far corner, next to the wall where the paint had begun to peel. She sold honey, bitter chocolate, and a yellow cheese that smelled of the river. Her father had built the table from three old doors and never once sanded it properly.\n\nThis year the organisers had sent a letter. They wanted fewer stalls and bigger ones, and they named the new rule in a font that looked like a poster: one stall, one family, one name on the board. Ines read the letter twice and folded it into her pocket. The honey was already in jars, the labels were already printed, and her father was at the hospital in Wiesenbach.\n\nAt four o’clock the letter-woman came down the street with a clipboard. Ines was glad she had the honey; she was glad the labels were right; she was not glad about the name on the board. She decided to say the name of the market itself, because a market belongs to nobody and to everybody, and then she began to wrap the last jar for a customer who had been standing there since noon.",
+    "materialLabel": "Originaler englischer Text: ein Nachtmarkt mit offener Szene",
+    "materialLanguage": "en",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Woran erkennst du, dass ein kreativer Text wirklich ausgearbeitet ist?",
+      "answer": "It turns a vague idea into a scene with concrete details and a point of view",
+      "wrong": [
+        "It explains in general terms what the topic is about and stops there",
+        "It keeps the sentences of the stimulus text so that the new text stays close to it"
+      ],
+      "explanation": "Richtig: Ausgearbeitet heißt, dass aus der Idee eine Szene mit genauen Details und einer Erzählhaltung wird; Erklären und Abschreiben genügen nicht."
+    },
+    "takeaway": "Ausgearbeitet heißt konkret: aus einer Idee wird eine Szene mit Figuren, Details, Stimme und einem Ende, das etwas verändert.",
+    "practice": [
+      {
+        "prompt": "The organisers wanted fewer stalls and bigger ones, and they named the new rule in a font that looked like a ___.",
+        "answers": [
+          "poster"
+        ],
+        "feedback": "Im Text steht a poster; das Wort ergänzt die Lücke und macht den Vergleich mit der Schrift verständlich."
+      },
+      {
+        "prompt": "She decided to say the name of the market itself, because a market belongs to ___ and to everybody.",
+        "answers": [
+          "nobody"
+        ],
+        "feedback": "Im Text steht belongs to nobody and to everybody; nobody ergänzt die Lücke und macht den Gedanken stark."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Sammle drei Bausteine zu deinem Text: die Situation (wer, wo, wann), die Spannung (was will die Figur, was steht im Weg) und der Ausgang (wie endet die Szene). Formuliere zu jedem Baustein einen vollständigen Satz, den du ohne Änderung in deinen Text übernehmen kannst.",
+        "model": "Situation: Ines steht an ihrem Stand am Rand des Markts, und das Organisationskomitee ist gerade mit einem Klemmbrett vorbeigekommen. Spannung: Ines hat die Honiggläser bereits abgefüllt und die Etiketten gedruckt, aber die neue Regel verlangt einen Namen auf dem Brett, den sie nicht aussprechen will. Ausgang: Ines nennt den Namen des Marktes selbst, weil ein Markt allen gehört, und verkauft das letzte Glas an einen Kunden, der seit Mittag wartet.",
+        "criteria": [
+          "Die drei Bausteine sind benannt und je als vollständiger Satz formuliert.",
+          "Die Spannung nennt ein Hindernis, das im Text tatsächlich vorkommen kann.",
+          "Die Sätze sind ohne Stichwörter wie hier oder das formuliert und damit übernehmbar."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Write an English continuation of the source text of about 200 words. Continue from the last sentence, keep the same narrator and tense, and develop one concrete detail that the original leaves open. End with a moment that changes something for the reader.",
+        "model": "The customer who had been standing there since noon was a young man with a broken radio and no money to replace it. Ines did not charge him for the last jar of honey. Instead she made him read the card with the steps while she wrapped it, and while the wax cooled he told her that his father had taught him to change a fuse and that nobody had asked him to do it in years. He wanted to know whether the market needed somebody who could mend radios as well. Ines looked at the empty table, at the three old doors her father had built before he went to the hospital in Wiesenbach, and at the name she had written on the board. It was the name of the market, and she had said that a market belongs to nobody and to everybody. So she wrote the name on the board as she had said she would, and put the jar into his hands. The next morning the young man would come back to help her carry the boxes, and the corner of the stall would not be hers alone. For the first time the name on the board did not feel like a sentence she had to say, but like a place where something could begin.",
+        "criteria": [
+          "Der Text knüpft an die letzte Szene an, ohne die Handlung neu zu beginnen.",
+          "Erzählhaltung und Zeitform des Ausgangstextes bleiben erhalten.",
+          "Das neue Detail verändert die Lage und erzeugt einen wirksamen Schluss."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Woraus besteht eine ausgearbeitete Szene?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "situation",
+            "label": "Situation",
+            "note": "Ort, Zeit und Hauptfigur stehen fest, bevor du zu schreiben beginnst."
+          },
+          {
+            "id": "tension",
+            "label": "Tension",
+            "note": "Das Hindernis, das dem Ziel der Figur im Weg steht."
+          },
+          {
+            "id": "ending",
+            "label": "Ending",
+            "note": "Der Ausgang, der die Lage verändert und den Text schließt."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "situation",
+          "label": "Which building block fixes where and when the scene happens?",
+          "explanation": "Die Situation klärt Ort, Zeit und Hauptfigur; erst dann kannst du eine Szene genau erzählen."
+        },
+        {
+          "answer": "ending",
+          "label": "Which building block decides how the scene ends?",
+          "explanation": "Der Ausgang macht das Ende wirksam: Er verändert etwas für die Figur oder für den Leser."
+        },
+        {
+          "answer": "tension",
+          "label": "Which building block puts an obstacle in the way of the figure?",
+          "explanation": "Die Spannung nennt das Hindernis, das dem Ziel der Figur im Weg steht und den Text voranbringt."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-writing-noncontinuous",
+    "stage": "communicate",
+    "title": "Turn a chart into a text",
+    "skill": "Diskontinuierliche Vorlagen in kontinuierliche Texte umschreiben, sie beschreiben, analysieren und kommentieren.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Diskontinuierliche Vorlagen wie Tabellen, Diagramme oder Formulare bestehen nicht aus Sätzen, sondern aus Zeilen und Spalten. Du überführst sie in einen kontinuierlichen Text, indem du die Gruppen in einer sinnvollen Reihenfolge nennst, die Werte vergleichst und die Auffälligkeit benennst, die dir beim Lesen der Tabelle auffällt.",
+      "Ein guter Text aus einer Tabelle hat drei Teile: einen Überblick, den Vergleich der wichtigsten Gruppen mit ihren Werten und einen Kommentar. Für die Analyse reicht der Blick auf die Zahlen nicht: Frage dich, welche Gruppe am stärksten vertreten ist, welche kleinste, ob zwei Gruppen ähnlich groß sind und was das für die Schule oder die Gesellschaft bedeuten könnte.",
+      "Der Kommentar ist eine begründete Aussage. Er geht über die Tabelle hinaus, bleibt aber bei den Daten: Du formulierst eine Folge, eine Ursache oder eine Konsequenz, die sich aus den Werten ableiten lässt, und du kennzeichnest sie als Deutung."
+    ],
+    "material": "Free Afternoons: A Practice Survey\n\nThe class of 12 B at the Franklin Grammar School carried out a practice survey for this exercise. On three afternoons in September, every pupil wrote down what she or he did between four and six o’clock. The table shows the results. This is a practice example made for the exercise; it is not a real statistic.\n\nActivity — Pupils (per cent)\nHomework and revision — 42\nSport or club training — 23\nMusic and art practice — 15\nMeeting friends in town — 12\nPart-time work — 8\n\nSurvey question: What do you do on a free afternoon?",
+    "materialLabel": "Originaler englischer Text: eine Tabelle mit Umfrageergebnissen",
+    "materialLanguage": "en",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Was macht einen Text aus einer Tabelle?",
+      "answer": "It compares the groups, names the striking finding and comments on it",
+      "wrong": [
+        "It copies every cell of the table row by row and adds no comment",
+        "It names only the largest group, because the other groups add nothing"
+      ],
+      "explanation": "Richtig: Übertragen heißt vergleichen, herausarbeiten und kommentieren; Abschreiben oder Weglassen der übrigen Gruppen genügt nicht."
+    },
+    "takeaway": "Erst Überblick, dann Vergleich mit Werten, dann Kommentar: Aus der Tabelle wird ein Text, wenn du vergleichst und deutest.",
+    "practice": [
+      {
+        "prompt": "On three afternoons in September, every pupil wrote down what she or he did ___ four and six o’clock.",
+        "answers": [
+          "between"
+        ],
+        "feedback": "Im Text steht between four and six o’clock; between verbindet die beiden Uhrzeiten und steht vor ihnen."
+      },
+      {
+        "prompt": "It shows the results. This is a practice example ___ for the exercise.",
+        "answers": [
+          "made"
+        ],
+        "feedback": "Im Text steht made for the exercise; nach is brauchst du die Partizipform des Passivs."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Formuliere den Text in drei Schritten: einen Überblickssatz, einen Vergleichssatz zu den zwei ähnlichsten Gruppen und einen Kommentarsatz dazu, was das Ergebnis für die Schule bedeuten könnte. Nimm für alle Gruppen die Prozentangaben aus der Tabelle.",
+        "model": "Die Umfrage der Klasse 12 B zeigt, dass Nacharbeiten und Lernen mit zweiundvierzig Prozent den größten Teil der freien Nachmittage einnehmen, während Sport und Vereine mit dreiundzwanzig Prozent an zweiter Stelle stehen und Aushilfsjobs mit acht Prozent am seltensten sind. Am nächsten beieinander liegen Musik und Kunst mit fünfzehn Prozent und Treffen mit Freunden in der Stadt mit zwölf Prozent, denn zwischen beiden Gruppen liegen nur drei Prozentpunkte. Für die Schule bedeutet das, dass sie in den Nachmittagsstunden Räume zum stillen Arbeiten anbieten sollte, weil das Lernen zu Hause den Freizeitanteil der meisten Schülerinnen und Schüler bestimmt.",
+        "criteria": [
+          "Der Überblick nennt die größte und die kleinste Gruppe mit den Werten aus der Tabelle.",
+          "Der Vergleich bezieht zwei Gruppen mit ähnlichen Werten ein.",
+          "Der Kommentar begründet eine Konsequenz für die Schule, statt die Tabelle zu wiederholen."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Look at the table and write an English text of about 180 words for the school magazine. Describe the table, analyse which two groups are close together and which one stands out, and comment on what the school should do for pupils who spend their free afternoons in the ways the table shows.",
+        "model": "The survey of class 12 B shows how the pupils of one class spend their free afternoons: on three afternoons in September, every pupil wrote down what she or he did between four and six o’clock. Homework and revision takes the largest share, with forty-two per cent of all pupils, and part-time work the smallest, with eight per cent. Sport and club training follows with twenty-three per cent. The two groups that lie closest together are music and art practice, on fifteen per cent, and meeting friends in town, on twelve per cent, with only three percentage points between them. Meeting friends in town and part-time work together account for exactly one fifth of all afternoons. One group stands out clearly: more than four pupils in ten spend these afternoons on homework and revision. The school should therefore offer quiet rooms in the afternoon and protect the time for sport and music, because a large share of pupils uses these afternoons for work that no classroom can replace. A quiet room that stays open after four o’clock would be a first step for the pupils who revise at home.",
+        "criteria": [
+          "Die Beschreibung nennt die relevanten Werte, ohne die Tabelle Zeile für Zeile abzuschreiben.",
+          "Die Analyse vergleicht Gruppen und benennt die Auffälligkeit mit Zahlen.",
+          "Der Kommentar enthält eine begründete Empfehlung und nicht nur eine Wiederholung der Tabelle."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "bars",
+        "caption": "Welche Gruppen stehen in welchem Verhältnis zueinander?",
+        "pieces": [
+          {
+            "id": "homework",
+            "label": "Homework",
+            "value": 42,
+            "note": "Nacharbeiten und Lernen bilden den größten Anteil der freien Nachmittage."
+          },
+          {
+            "id": "sport",
+            "label": "Sport and clubs",
+            "value": 23,
+            "note": "Sport und Vereine sind der zweitgrößte Block, liegen aber deutlich hinter dem Lernen."
+          },
+          {
+            "id": "part-time-work",
+            "label": "Part-time work",
+            "value": 8,
+            "note": "Aushilfsjobs sind der kleinste Anteil und fallen deshalb sofort auf."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "sport",
+          "label": "Which group is clearly smaller than the largest one but still large?",
+          "explanation": "Sport und Vereine liegen mit dreiundzwanzig Prozent hinter dem Lernen, bilden aber den zweitgrößten Block."
+        },
+        {
+          "answer": "homework",
+          "label": "Which group takes the largest share of the free afternoons?",
+          "explanation": "Nacharbeiten und Lernen bilden mit zweiundvierzig Prozent den größten Anteil und prägen das ganze Bild."
+        },
+        {
+          "answer": "part-time-work",
+          "label": "Which group is the smallest one in the table?",
+          "explanation": "Aushilfsjobs sind mit acht Prozent der kleinste Anteil und deshalb der auffällige Gegenpol."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-writing-focus",
+    "stage": "communicate",
+    "title": "Guide the reader",
+    "skill": "Texte funktional gestalten: Leserlenkung, Fokussierung und wirksame sprachliche und stilistische Mittel einsetzen und Vorlagen transformieren.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Ein Text hat nicht nur Inhalt, sondern auch Form. Funktionale Gesichtspunkte bestimmen, wie du schreibst. Leserlenkung heißt, den Leser durch den Text zu führen: Du zeigst, was zuerst wichtig ist, was danach kommt und was zuletzt bleibt. Fokussierung heißt, einen Teil bewusst hervorzuheben, etwa durch die Satzstellung, einen kurzen Satz oder einen Wechsel des Registers.",
+      "Transformation heißt, aus einer Vorlage einen neuen Text zu machen, der etwas leistet, das die Vorlage noch nicht leistet. Du behältst die Information, änderst aber Anordnung, Satzbau und Stil. Der Entwurf in dieser Lektion ist absichtlich flach: Er wiederholt, er schiebt alles ins Passiv, er nennt das Wichtigste nicht zuerst. Genau an diesen Stellen setzt die Überarbeitung an.",
+      "Wirkliche Fokussierung entsteht durch Auswahl, nicht durch Betonung: Wenn du eine Information hervorheben willst, rückst du sie nach vorn, kürzt sie auf einen Satz und gibst ihr ein eigenes Satzmuster. Andere Angaben rückst du zurück, statt sie zu streichen, denn Leserlenkung funktioniert über die Hierarchie der Angaben."
+    ],
+    "material": "Activity Week at the Franklin Grammar School\n\nThe school will hold an activity week in the term. There will be many activities. Students can choose activities. Some activities are sport. Other activities are music, theatre, and cooking. There will be a show on Friday. The show will be in the hall. Parents are invited. The show will start at six o’clock. Food will be sold. Bad weather is not a problem because there is a second hall. Students who want to take part should put their name on the list. The list is with the school office. The deadline is the end of the week.",
+    "materialLabel": "Originaler englischer Text: ein flacher Entwurf für einen Elternbrief",
+    "materialLanguage": "en",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Was unterscheidet einen Text mit Leserlenkung von einem flachen Entwurf?",
+      "answer": "The focused version guides the reader through the order and highlights the key point",
+      "wrong": [
+        "The focused version repeats the facts twice so that nothing is missed",
+        "The focused version leaves out all details and only names the topic"
+      ],
+      "explanation": "Richtig: Leserlenkung zeigt sich in Anordnung, Fokussierung und Register; Wiederholung oder Auslassung der Angaben sind keine Lenkung."
+    },
+    "takeaway": "Fokus entsteht durch Auswahl und Anordnung: Stelle das Wichtigste nach vorn, kürze es auf einen Satz und ordne den Rest dem Ablauf nach.",
+    "practice": [
+      {
+        "prompt": "Students can ___ activities.",
+        "answers": [
+          "choose"
+        ],
+        "feedback": "Im Entwurf steht choose activities; die Lücke verlangt die Grundform des Verbs, weil can bereits das Modalverb ist."
+      },
+      {
+        "prompt": "Bad weather is not a problem because there is a ___ hall.",
+        "answers": [
+          "second"
+        ],
+        "feedback": "Im Entwurf steht a second hall; second ergänzt die Lücke und macht klar, dass es einen Ausweichraum gibt."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Markiere im Entwurf die Angaben, die Eltern wirklich brauchen: das Angebot, Zeit und Ort, das Kommen der Familien und den Plan bei schlechtem Wetter. Formuliere dann drei Sätze in der Reihenfolge Wichtigstes zuerst und setze in mindestens einem Satz ein bewusstes Mittel der Fokussierung, etwa die Satzstellung oder einen kurzen Satz.",
+        "model": "In der Woche der Aktionen können alle Schülerinnen und Schüler ein eigenes Angebot wählen. Sport, Musik, Theater und Kochen stehen zur Auswahl, und am Freitag um sechs Uhr zeigt die Schule, was die Gruppen erarbeitet haben. Für das Wetter gibt es eine Ausweichhalle, deshalb fällt die Show bei Regen nicht aus. Die Anmeldeliste liegt im Sekretariat, und die Anmeldung endet am Ende der Woche.",
+        "criteria": [
+          "Die drei Sätze beginnen mit den wichtigsten Angaben und stehen in einer begründeten Reihenfolge.",
+          "Mindestens ein Satz nutzt ein bewusstes Mittel der Fokussierung, etwa Satzbau oder Satzlänge.",
+          "Alle Angaben bleiben sachlich richtig; es wird nichts erfunden und nichts Wesentliches weggelassen."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "Transform the leaflet draft into an English text of about 170 words for parents. Lead with what parents have to decide, organise the rest in the order in which they meet it, and mark the one point that really matters. Keep the facts and change everything that serves the reader.",
+        "model": "Activity Week: what you need to decide\n\nDear parents, the activity week is coming, and there is one thing you have to decide. Your child chooses one activity: sport, music, theatre or cooking. There will be many activities this term, and every pupil takes part in the one that suits him or her. To sign up, put the name on the list. The list is with the school office, and the deadline is the end of the week. That is the one point that matters most, because without a name on the list your child cannot take part.\n\nHere is what happens afterwards. On Friday the school puts on a show. It starts at six o’clock and takes place in the hall, and parents are invited to come and watch. Food will be sold. Bad weather is not a problem, because there is a second hall and the show simply moves there. So please put the name on the list before the deadline at the end of the week, and then join us on Friday evening.",
+        "criteria": [
+          "Der Text eröffnet mit der Angabe, über die Eltern entscheiden müssen, und nennt sie klar.",
+          "Die übrigen Angaben sind nach dem Ablauf geordnet, den Eltern erleben.",
+          "Genau ein Punkt ist sprachlich hervorgehoben, ohne dass eine Angabe erfunden oder weggelassen wurde."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Womit lenkst du den Leser durch einen Text?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "highlight",
+            "label": "Highlight",
+            "note": "Die eine Information, die für die Leserinnen und Leser wirklich zählt."
+          },
+          {
+            "id": "order",
+            "label": "Order",
+            "note": "Die Reihenfolge der Angaben folgt dem Ablauf, nicht der Reihenfolge im Entwurf."
+          },
+          {
+            "id": "style",
+            "label": "Style",
+            "note": "Satzbau, Kürze und Register machen die Fokussierung im Satz sichtbar."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "order",
+          "label": "Which tool lets the reader follow the steps without jumping?",
+          "explanation": "Die Anordnung nach Ablauf führt den Leser durch den Text, statt ihn springen zu lassen."
+        },
+        {
+          "answer": "style",
+          "label": "Which tool shows the focus inside the sentences themselves?",
+          "explanation": "Satzbau, Kürze und Register arbeiten die Hervorhebung im Satz heraus, nicht nur in der Überschrift."
+        },
+        {
+          "answer": "highlight",
+          "label": "Which field names the single point that really matters?",
+          "explanation": "Die hervorgehobene Information steht bewusst vorn und gibt dem Text seine Richtung."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-mediation-purpose",
+    "stage": "communicate",
+    "title": "Mediate for an audience",
+    "skill": "Informationen aus authentischen Texten zusammenfassend, strukturiert und adressatengerecht vom Deutschen ins Englische übertragen.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Sprachmittlung heißt übertragen, nicht übersetzen. Du gibst die Information so wieder, dass sie in der Zielsprache für ein anderes Publikum und einen bestimmten Zweck wirkt. Der erste Schritt ist die Auswahl: Aus dem Ausgangstext übernimmst du nur, was die englische Zielgruppe für ihre Frage braucht, und lässt weg, was nur für deutsche Leserinnen und Leser interessant ist.",
+      "Struktur und Register folgen dem Zweck. Wer die Partnerschule informieren soll, braucht einen sachlichen, gegliederten Text mit klaren Angaben zu Zeit, Ablauf und Kosten. Wer eine Anfrage beantwortet, braucht kurze Sätze und eine direkte Frage zurück. In beiden Fällen gilt: keine Wort-für-Wort-Übersetzung, sondern eine Übertragung, die den Inhalt trägt und die Absicht des Originals bewahrt.",
+      "Prüfe deine Übertragung mit drei Fragen: Was muss die Zielgruppe wissen, um zu handeln? Was hast du aus dem Ausgangstext weggelassen, weil es hier niemanden interessiert? Und klingt mein Text wie eine Information für Menschen, die den deutschen Kontext nicht kennen?"
+    ],
+    "material": "Der Austausch mit der Partnerschule in England\n\nDie Partnerschule in England bietet im Frühjahr eine Woche Berufserkundung an. Bis zum fünfzehnten Januar brauchen wir die Namen der Schülerinnen und Schüler, die teilnehmen möchten, sowie einen kurzen Satz, der begründet, warum sie mitfahren möchten. Die Fahrtkosten übernimmt die Schule vollständig; Unterbringung und Verpflegung werden von der Partnerschule bezahlt. Wer teilnehmen möchte, muss auf Englisch sagen können, warum die Woche wichtig ist. Das Kennenlernen mit den Gastfamilien findet am ersten Abend statt; danach fahren die Schülerinnen und Schüler mit dem Bus zur Schule. Ansprechpartnerin für Rückfragen ist Frau Dr. Bergmann im Sekretariat, erreichbar über das Kontaktformular der Schule. Bitte beachten Sie: Der Schultag beginnt um halb neun, und die Schülerinnen und Schüler brauchen eine eigene Brotdose und wetterfeste Kleidung.",
+    "materialLabel": "Originaler deutscher Ausgangstext: Austauschwoche mit der Partnerschule",
+    "materialLanguage": "de",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Worin besteht Sprachmittlung gegenüber einer wörtlichen Übersetzung?",
+      "answer": "It selects what the new audience needs and rebuilds it for the purpose",
+      "wrong": [
+        "It keeps the sentence order of the source so that nothing gets lost",
+        "It adds personal remarks to make the source longer and more convincing"
+      ],
+      "explanation": "Richtig: Vermittlung trägt Inhalt und Absicht in eine neue Situation; die Satzfolge des Originals zu bewahren ist kein Ziel."
+    },
+    "takeaway": "Vermitteln heißt auswählen und umbauen: Was braucht die Zielgruppe, in welcher Struktur und in welchem Register?",
+    "practice": [
+      {
+        "prompt": "Die Fahrtkosten übernimmt die Schule ___; Unterbringung und Verpflegung werden von der Partnerschule bezahlt.",
+        "answers": [
+          "vollständig"
+        ],
+        "feedback": "Im Ausgangstext steht übernimmt die Schule vollständig; vollständig ergänzt die Lücke und macht klar, dass keine Kosten anfallen."
+      },
+      {
+        "prompt": "Bitte beachten Sie: Der Schultag ___, und die Schülerinnen und Schüler brauchen eine eigene Brotdose.",
+        "answers": [
+          "beginnt um halb neun"
+        ],
+        "feedback": "Im Ausgangstext steht beginnt um halb neun; die Angabe ersetzt die Lücke und nennt den Beginn des Schultags."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Sammle zuerst die Angaben, die die englische Zielgruppe wirklich braucht: Frist, Ablauf, Kosten und Ansprechpartnerin. Formuliere danach eine Gliederung mit drei oder vier Überschriften für die Information an die Partnerschule und notiere zu jeder Überschrift zwei inhaltliche Stichwörter aus dem Ausgangstext.",
+        "model": "Gliederung für die Information an die Partnerschule: erstens, was zu tun ist und bis wann (Namen der Teilnehmenden, ein kurzer englischer Satz zur Motivation, Frist am fünfzehnten Januar); zweitens, was bereits bezahlt wird (Fahrtkosten, Unterbringung und Verpflegung); drittens, wie die Woche beginnt (Ankommen am ersten Abend, Kennenlernen mit den Gastfamilien, Fahrt mit dem Bus zur Schule); viertens, praktische Hinweise für die Familien (Beginn des Schultags, Brotdose, wetterfeste Kleidung, Kontaktformular der Schule).",
+        "criteria": [
+          "Die gesammelten Angaben decken Frist, Ablauf und Kosten ab und lassen entbehrliche Details weg.",
+          "Die Gliederung ist nach Zweck und Handlungsbedarf sortiert, nicht nach der Reihenfolge des Ausgangstextes.",
+          "Zu jeder Überschrift stehen zwei inhaltliche Stichwörter aus dem Ausgangstext."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "The German exchange notice above is meant for the coordinator of a partner school in England. Write an English email of about 180 words to that coordinator. Say what the students have to do and by when, explain what is already paid for, and mention the first evening so that the families can prepare. Write for your readers, not for the German original.",
+        "model": "Dear Ms Hart, our notice about the spring exchange asks for the names of the pupils who would like to join the week of work experience at your school; please send us the list by 15 January, together with a short English sentence on why the week matters to them, because each pupil has to be able to say in English why the week is important. The school covers the travel costs in full, and the partner school pays for accommodation and meals, so there are no costs for families. The pupils meet their host families on the first evening, and after that evening they travel to school by bus. It would help the families to know that the school day starts at half past eight and that the pupils bring their own packed lunch and weatherproof clothes. If you have any questions, please contact Mrs Bergmann in our school office through the contact form on our website. One limit: I cannot yet tell you how many pupils will join, because the list closes on 15 January. Best regards,\nMs Lehmann, coordinator of the exchange programme",
+        "criteria": [
+          "Die E-Mail nennt die Handlung mit Frist zuerst und richtet sich an die englische Zielgruppe.",
+          "Die Angaben zu den Kosten und zum ersten Abend sind übernommen und in passendem Register übertragen.",
+          "Unnötige deutsche Verwaltungsdetails sind ausgelassen, während alle Angaben für die englische Zielgruppe erhalten bleiben."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Woraus besteht eine gute Übertragung ins Englische?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "purpose",
+            "label": "Purpose",
+            "note": "Der Zweck der Übertragung: Die englische Zielgruppe soll wissen, was zu tun ist."
+          },
+          {
+            "id": "audience",
+            "label": "Audience",
+            "note": "Die Zielgruppe kennt weder die Schule noch den Ablauf vor Ort."
+          },
+          {
+            "id": "structure",
+            "label": "Structure",
+            "note": "Die Reihenfolge folgt dem Handlungsbedarf und nicht der Reihenfolge des Ausgangstextes."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "structure",
+          "label": "Which field shows that the order follows the need to act?",
+          "explanation": "Die Gliederung setzt das Nötige zuerst; die Reihenfolge richtet sich nach dem Handlungsbedarf der Zielgruppe."
+        },
+        {
+          "answer": "purpose",
+          "label": "Which field names what the English readers have to do after reading?",
+          "explanation": "Der Zweck bestimmt, welche Angaben die Übertragung tragen muss: Hier Namen und Motivationssatz bis zum Termin."
+        },
+        {
+          "answer": "audience",
+          "label": "Which field reminds you what the English readers do not know?",
+          "explanation": "Die Zielgruppe kennt weder Schulalltag noch Ablauf vor Ort; ohne diesen Hinweis entstehen Lücken im Text."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-mediation-strategies",
+    "stage": "communicate",
+    "title": "Bridge gaps in mediation",
+    "skill": "Bei der Sprachmittlung Hilfsmittel und Kompensationsstrategien nutzen, auf Nachfragen eingehen und interkulturelle Strategien einsetzen.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "gA",
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Beim Vermitteln fehlt oft genau das passende Wort. Dafür gibt es Kompensationsstrategien: Du paraphrasierst, statt zu übersetzen, du beschreibst die Sache, du nennst ein Beispiel, du fragst nach, du nutzt Gestik und Mimik oder ein digitales Wörterbuch. Die Kompensation ersetzt die Vorbereitung nicht, sie sichert das Gespräch, wenn es ins Stocken gerät.",
+      "Nachfragen sind kein Zeichen des Scheiterns, sondern eine Prüfung, ob die Übertragung angekommen ist. Eine geschickte Antwort benennt die fehlende Information, paraphrasiert die eigene Aussage und stellt eine präzise Rückfrage: Which time exactly do you mean? Ein guter Vermittler korrigiert danach seine Formulierung, statt sie zu verteidigen.",
+      "Übe auch die Haltung: Bleib ruhig, wenn du ein Wort nicht hast, und gib die Lücke zu, statt sie zu überspielen. Wenn dein Englisch an einer Stelle nicht ausreicht, ist die Rückfrage das stärkste Werkzeug, das du hast."
+    ],
+    "material": "Der Schulbus und die Fahrradroute\n\nSeit diesem Schuljahr fahren zwei Schulbusse zwischen Bahnhof und Schule. Der erste Bus startet morgens um Viertel vor acht, der zweite um Viertel nach sieben. Die Fahrt dauert etwa zwölf Minuten. An beiden Haltestellen gibt es überdachte Warteflächen, und die Fahrpläne hängen an der Schülertafel aus. Die Fahrradroute entlang der Hauptstraße hat die Stadtverkehrswacht mit grünen Schildern markiert; an zwei Stellen sperren Poller die Autos aus. Wer die Route nutzt, braucht einen Helm, und die Fahrräder müssen in der Schule in den dafür vorgesehenen Ständern stehen. Rückfragen beantwortet die Schulverwaltung über das Kontaktformular auf der Schulhomepage.",
+    "materialLabel": "Originaler deutscher Ausgangstext: Schulbus und Fahrradroute",
+    "materialLanguage": "de",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Was ist eine Kompensationsstrategie in der Sprachmittlung?",
+      "answer": "A strategy that keeps the meaning clear when the exact word is missing",
+      "wrong": [
+        "A strategy that repeats the German sentence louder so that it is easier to understand",
+        "A strategy that ends the conversation as soon as a difficult word appears"
+      ],
+      "explanation": "Richtig: Kompensation meint, eine Lücke mit Paraphrase, Umschreibung oder Nachfrage zu schließen; lauteres Wiederholen und Abbruch sind keine Strategien."
+    },
+    "takeaway": "Fehlt ein Wort, paraphrasiere und frag nach; kommt eine Rückfrage, benenne die Lücke, umformuliere und stelle sie präzise.",
+    "practice": [
+      {
+        "prompt": "Der erste Bus startet morgens ___, der zweite um Viertel nach sieben.",
+        "answers": [
+          "um Viertel vor acht"
+        ],
+        "feedback": "Im Ausgangstext steht um Viertel vor acht; die Angabe ersetzt die Lücke und nennt die Abfahrtszeit des ersten Busses."
+      },
+      {
+        "prompt": "An beiden Haltestellen gibt es ___, und die Fahrpläne hängen an der Schülertafel aus.",
+        "answers": [
+          "überdachte Warteflächen"
+        ],
+        "feedback": "Im Ausgangstext steht überdachte Warteflächen; der Ausdruck ergänzt die Lücke und nennt den Schutz bei Regen."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Bereite zwei Notfallkarten vor. Karte eins: Formuliere auf Englisch einen Satz, mit dem du die Abfahrtszeit umschreibst, ohne das Wort quarter zu benutzen. Karte zwei: Formuliere eine höfliche Rückfrage, mit der du nach der genauen Uhrzeit fragst. Schreibe zu beiden Karten eine Notiz, welches Wort dir fehlt und welche Strategie du einsetzt.",
+        "model": "Karte eins: The first bus leaves a few minutes before eight in the morning, and the second one leaves fifteen minutes after seven. Fehlendes Wort: quarter; Strategie: die Uhrzeit ohne das Wort quarter umschreiben. Karte zwei: Could you tell me exactly what time the first bus leaves in the morning? Fehlendes Detail: die genaue Uhrzeit; Strategie: präzise Rückfrage nach dem fehlenden Detail.",
+        "criteria": [
+          "Die Umschreibung ersetzt die Uhrzeit durch eine Formulierung, die auch ohne das englische Wort quarter verständlich bleibt.",
+          "Die Rückfrage zielt genau auf die fehlende Information und ist höflich formuliert.",
+          "Zu beiden Karten steht, welches Wort fehlt und mit welcher Strategie du arbeitest."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "You are mediating the German notice about the bus and the bicycle route for an English-speaking visitor. Your partner asks you two follow-up questions: one about the times and one about safety on the route. Answer both questions in English, paraphrasing where a word is missing and asking a precise question if something is still unclear. Speak for about one minute in total.",
+        "model": "Yes, there are two buses between the station and the school. The first one leaves a little before eight in the morning, and the second one goes out a quarter of an hour after seven, so if you miss one you do not have to wait long for the other. The ride takes about twelve minutes. On the bicycle route the cars are kept out with bollards at two points, and the whole way is marked with green signs. What I cannot say for certain is how many of those bollards there are at the moment; could you tell me whether you would like the route described from the school or from the station? Then I can give you the exact order.",
+        "criteria": [
+          "Beide Rückfragen werden beantwortet, und zwar mit Informationen aus dem Ausgangstext.",
+          "Mindestens eine Stelle wird paraphrasiert oder mit einer anderen Formulierung erklärt.",
+          "Unklare Stellen werden mit einer präzisen Rückfrage geklärt, statt geraten zu werden."
+        ]
+      }
+    },
+    "speaking": true,
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Wie überbrückst du eine Lücke beim Vermitteln?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "gap",
+            "label": "Gap",
+            "note": "Die Stelle, an der das passende Wort fehlt und die Übertragung ins Stocken gerät."
+          },
+          {
+            "id": "paraphrase",
+            "label": "Paraphrase",
+            "note": "Umschreiben, beschreiben oder ein Beispiel nennen, statt ein Wort zu erfinden."
+          },
+          {
+            "id": "clarify",
+            "label": "Clarify",
+            "note": "Die präzise Rückfrage, mit der die fehlende Information gezielt geholt wird."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "clarify",
+          "label": "Which step gets the missing information from your partner?",
+          "explanation": "Die präzise Rückfrage holt genau die Information, die fehlt, ohne das Gespräch abzubrechen."
+        },
+        {
+          "answer": "paraphrase",
+          "label": "Which step keeps the meaning alive when the word is missing?",
+          "explanation": "Paraphrasieren, Umschreiben oder ein Beispiel sichert den Sinn, wenn das passende Wort fehlt."
+        },
+        {
+          "answer": "gap",
+          "label": "Which step first shows where the mediation is stuck?",
+          "explanation": "Erst wenn du die Lücke erkennst, kannst du eine Strategie wählen; blindes Raten erzeugt nur neue Fehler."
+        }
+      ]
+    }
+  },
+  {
+    "id": "e12-mediation-ea-bridge",
+    "stage": "communicate",
+    "title": "Explain what is culture-bound",
+    "skill": "Kulturspezifische Erläuterungen gewandt ergänzen und die Sprachmittlung eigenständig und treu zum Ausgangstext gestalten.",
+    "bindings": [
+      "1.1"
+    ],
+    "tracks": [
+      "eA"
+    ],
+    "sourceIds": [
+      "lp-ga",
+      "lp-ea"
+    ],
+    "paragraphs": [
+      "Ein Ausgangstext enthält Begriffe, die in der Zielkultur nicht existieren. Ein deutscher Text kann ein Wort verwenden, für das es im Englischen keine Entsprechung gibt. Wer überträgt, schließt diese Lücke mit einer kurzen Erläuterung, die organisch in den Text gehört: kein Anhang am Ende, sondern ein Hinweis an der Stelle, an der der Begriff steht.",
+      "Treu zum Ausgangstext heißt: Jede Aussage des Originals bleibt erhalten, keine wird hinzuerfunden, weggelassen oder abgeschwächt. Löse dich trotzdem von der Formulierung des Originals und baue die Aussagen neu, statt den deutschen Satz zu übersetzen. Das deutsche Abitur etwa nennt Klassen von fünf bis dreizehn und Zeugnisnoten von eins bis sechs; im Englischen beschreibst du das System und seine Werte, und du erklärst, was ein Zeugnis ist.",
+      "Sprachmittlung ist eine interkulturelle Aufgabe. Du entscheidest, welche Erläuterung wirklich nötig ist und welche den Text aufbläht. Ein guter Hinweis ist so kurz wie möglich, erklärt den Begriff für den fremden Leser und ersetzt keine Aussage des Originals."
+    ],
+    "material": "Was das deutsche Abitur ausmacht\n\nDas deutsche Abitur ist nicht nur eine Prüfung, sondern ein Bündel von Leistungen. Wer das Gymnasium besucht, sammelt seit der Klasse fünf in allen Fächern Zeugnisnoten. Die Zeugnisnote reicht von eins bis sechs, wobei eins die beste Note ist. Am Ende der zwölften Klasse bereiten sich die Schülerinnen und Schüler in einem oder mehreren Fächern auf die Prüfungen vor; in diesen Fächern legen sie mündliche Prüfungen ab. Neben den Prüfungen zählt das Zeugnis der zwölften Klasse, in dem die Leistungen aus allen Halbjahren stehen. Nach den Prüfungen gibt die Schule das Ergebnis in der gesamten Oberstufe bekannt, und die Schülerinnen und Schüler erhalten ein Abschlusszeugnis, das Studienbewerbungen erleichtert. Wer die Prüfung nicht besteht, kann die zwölfte Klasse wiederholen oder an eine Fachoberschule wechseln.",
+    "materialLabel": "Originaler deutscher Ausgangstext: das deutsche Abitur",
+    "materialLanguage": "de",
+    "quiz": {
+      "optionLanguage": "en",
+      "question": "Was verlangt die Treue zum Ausgangstext in der Sprachmittlung?",
+      "answer": "It keeps every statement of the source while allowing new wording",
+      "wrong": [
+        "It keeps the German sentences word for word so that no meaning shifts",
+        "It adds new facts about the target country to make the text more familiar"
+      ],
+      "explanation": "Richtig: Treue bedeutet inhaltliche Gleichheit bei eigener Formulierung; wörtliche Übernahme und zusätzliche Fakten verändern den Text."
+    },
+    "takeaway": "Füge kulturspezifische Erläuterungen fließend ein und formuliere die Aussagen neu, ohne den Inhalt des Ausgangstextes zu verändern.",
+    "practice": [
+      {
+        "prompt": "Neben den Prüfungen zählt das Zeugnis der zwölften Klasse, ___ die Leistungen aus allen Halbjahren stehen.",
+        "answers": [
+          "in dem"
+        ],
+        "feedback": "Im Ausgangstext steht in dem die Leistungen aus allen Halbjahren stehen; in dem ergänzt die Lücke und führt den Nebensatz ein."
+      },
+      {
+        "prompt": "Wer die Prüfung nicht besteht, kann die zwölfte Klasse wiederholen oder an eine ___ wechseln.",
+        "answers": [
+          "Fachoberschule"
+        ],
+        "feedback": "Im Ausgangstext steht an eine Fachoberschule wechseln; der Fachbegriff ergänzt die Lücke und ist genau die Stelle, die du englisch erklären musst."
+      }
+    ],
+    "tasks": {
+      "1": {
+        "language": "de",
+        "prompt": "Markiere im Ausgangstext alle Stellen, an denen ein Begriff steht, den eine englische Leserin nicht kennen kann. Formuliere zu jeder dieser Stellen eine Erklärung von höchstens zwei englischen Sätzen, die den Begriff erklärt, ohne eine Aussage zu verändern. Schreibe außerdem eine Notiz, welche Formulierung du frei umschreibst, damit der Text nicht übersetzt klingt.",
+        "model": "Stelle eins: Zeugnisnote. In Germany, a Zeugnis is the official report card, and its grades run from one to six, where one is the best mark. Stelle zwei: Fachoberschule. A Fachoberschule is a type of upper secondary school that focuses on a subject area. Notiz zur Umschreibung: Statt dem deutschen Satz Wer die Prüfung nicht besteht, kann die zwölfte Klasse wiederholen übertrage ich den Satz mit Pupils who do not pass may repeat year twelve, damit der Text nicht übersetzt klingt.",
+        "criteria": [
+          "Jede markierte Stelle ist mit einer kurzen englischen Erklärung versehen, die den Begriff erklärt.",
+          "Die Erklärungen verändern keine Aussage des Ausgangstextes.",
+          "Die Notiz zeigt eine Stelle, die umformuliert statt wörtlich übernommen wird."
+        ]
+      },
+      "2": {
+        "language": "en",
+        "prompt": "The German text about the Abitur is to be mediated for students of a partner school in England. Write an English text of about 200 words for them. Explain what the German system consists of, add one culture-specific explanation where English readers would otherwise get lost, and rewrite the German sentences in your own English. Stay faithful to every statement of the source.",
+        "model": "The German Abitur is not one single examination; it is a bundle of achievements that a pupil collects over the whole school career, and the examinations come at the end of year twelve. For students of a partner school in England, it helps to know that the marks behind it go back much further than the final year. From year five onwards, pupils receive marks in every subject, and these marks stay on their record. At the end of year twelve they prepare for the examinations in one or more subjects, and in these subjects they also sit oral tests. Besides the examinations, the report card of year twelve counts as well, because it shows the results of all the terms. After the examinations the school announces the result to the whole upper secondary level, and every pupil receives a final certificate that makes it easier to apply for university. In Germany this report card is called a Zeugnis, and its marks run from one to six, where one is the best mark. Pupils who do not pass may repeat year twelve or move to a Fachoberschule, a type of upper secondary school that focuses on a subject area.",
+        "criteria": [
+          "Der Text erklärt das System in einer Reihenfolge, die für englische Leser nachvollziehbar ist.",
+          "Genau eine Stelle trägt eine kulturelle Erläuterung, die im Fließtext aufgeht.",
+          "Jede Aussage des Ausgangstextes bleibt erhalten, ohne dass neue Tatsachen hinzukommen."
+        ]
+      }
+    },
+    "workshop": {
+      "visual": {
+        "kind": "board",
+        "caption": "Worauf kommt es bei der Übertragung ins Englische an?",
+        "language": "en",
+        "pieces": [
+          {
+            "id": "explanation",
+            "label": "Explanation",
+            "note": "Die kulturelle Lücke, die mit einem kurzen englischen Hinweis geschlossen wird."
+          },
+          {
+            "id": "faithful",
+            "label": "Faithful",
+            "note": "Die Aussagen des Ausgangstextes bleiben erhalten, keine wird erfunden oder abgeschwächt."
+          },
+          {
+            "id": "own-words",
+            "label": "Own words",
+            "note": "Die Formulierung wird neu gebaut, damit der Text nicht wie eine Übersetzung klingt."
+          }
+        ]
+      },
+      "goals": [
+        {
+          "answer": "explanation",
+          "label": "Which field adds the note English readers need?",
+          "explanation": "An der Stelle mit dem deutschen Fachbegriff schließt die Erläuterung die kulturelle Lücke, ohne den Ablauf zu unterbrechen."
+        },
+        {
+          "answer": "faithful",
+          "label": "Which field keeps every statement of the source unchanged?",
+          "explanation": "Treue heißt, dass keine Aussage des Originals verloren geht, ergänzt oder abgeschwächt wird."
+        },
+        {
+          "answer": "own-words",
+          "label": "Which field frees the text from the wording of the source?",
+          "explanation": "Wer neu formuliert, löst sich vom deutschen Satzbau und trifft die Aussage trotzdem genau."
+        }
+      ]
+    }
+  }
+]

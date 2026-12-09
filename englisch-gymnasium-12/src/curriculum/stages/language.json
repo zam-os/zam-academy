@@ -1,0 +1,583 @@
+[
+	{
+		"id": "e12-vocabulary-register",
+		"stage": "language",
+		"title": "Use register and connotation",
+		"skill": "Wortschatz kontextorientiert, vernetzt und idiomatisch verwenden, Register und Konnotationen beachten und lexikalische Lücken kompensieren.",
+		"bindings": [
+			"1.2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Register heißt: Denselben Sachverhalt formulierst du je nach Empfänger anders. An eine Schule schreibst du formell, mit Höflichkeitsformeln und ohne Umgangssprache; in eine Gruppe Gleichaltriger schreibst du locker und abkürzend. Der Empfänger entscheidet über den Ton, nicht über den Inhalt der Nachricht.",
+			"Konnotation ist die Nebenbedeutung: Ein Wort trägt eine Bewertung mit. Cheap ist abwertend, inexpensive ist neutral, und die Wendung watch out warnt strenger als heads up. Wer diese Nebenbedeutung beachtet, kann ein und dieselbe Nachricht an jeden Empfänger angemessen senden. Auch die festen Wendungen aus der mündlichen Sprache arbeiten so: Wer im Unterricht eine Formulierung wie give it a go wählt, wirkt ermutigend, wer es unterlässt, bleibt distanziert.",
+			"Fehlt dir ein Wort, kompensierst du die Lücke, statt es zu erfinden: Du beschreibst die Sache, umschreibst die Wendung oder nennst den deutschen Begriff. Im Gespräch funktioniert der Umweg besser als ein erfundenes Wort, im geschriebenen Text prüfst du die Wendung im Wörterbuch und behältst den Ton deiner Absicht."
+		],
+		"material": "Our head teacher sent the same news in two ways on Monday. To the whole school she wrote: Further changes to the timetable will be announced in due course. Students are kindly requested to consult the new plan on the notice board. Those words sound formal and distant, which is exactly right for a message that applies to everybody. In the group chat of our class, one student wrote: Heads up, the timetable is changing again, so check the board before you complain. The same fact is friendly and a bit cheeky here. A third version came from our form teacher: I know the new plan is confusing, and I am sorry about the short notice. This version admits a feeling, so it fits a person the class already knows. In our project we collected the words that carried the tone: kindly, requested, heads up, sorry. One of us could not find the English word for the hall where the assembly takes place, so she described it instead: the big room on the first floor where we gather in the morning. Everybody understood her at once.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the head teacher use kindly requested instead of the wording of the group chat?",
+			"answer": "Because the announcement has to reach the whole school, and that register has to be formal and neutral.",
+			"wrong": [
+				"Because formal wording hides the bad news, and she did not want students to complain.",
+				"Because kindly requested is a fixed formula that only works in official letters and makes the message look official."
+			],
+			"explanation": "Der Empfänger bestimmt das Register: Für die ganze Schule passt eine formelle, neutrale Formel, für die Klasse eine lockere Wendung. Die Nebenbedeutung von distant ist hier genau richtig, weil die Nachricht alle betrifft."
+		},
+		"takeaway": "Das Register richtet sich nach dem Empfänger, die Konnotation nach der Wirkung: Prüfe bei jedem Wort, ob es neutral ist oder eine Bewertung trägt, und ersetze fehlende Wörter durch Beschreibung statt durch Erfindung.",
+		"practice": [
+			{
+				"prompt": "The notice said that further changes ___ be announced in due course. (Zeitform für eine noch offene Ankündigung)",
+				"answers": [
+					"will"
+				],
+				"feedback": "will steht für eine Ankündigung, die zum Zeitpunkt des Schreibens noch aussteht; in due course macht das deutlich."
+			},
+			{
+				"prompt": "Heads up, the timetable is changing again, so ___ the board before you complain. (Aufforderung aus einer festen Wendung)",
+				"answers": [
+					"check"
+				],
+				"feedback": "check the board ist die Wendung aus dem Gruppenchat; die Aufforderung bleibt freundlich und trotzdem klar."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "For each of the three texts from the material, name the situation, the register and the word that carries the tone, and say who the addressee is. (Hint: begin with the school announcement, then the group chat, then the message from the teacher.)",
+				"model": "First, the school announcement. The register is formal, the addressee is the whole school, and the words that carry the tone are in due course and are kindly requested. Second, the group chat. The register is informal, the addressee is our own class, and Heads up together with the joke before you complain makes the tone friendly and cheeky. Third, the message from our form teacher. The register is polite and personal, the addressee is the class, and I am sorry admits a feeling, which is possible because she already knows us.",
+				"criteria": [
+					"Für jeden der drei Texte werden Situation, Empfänger und Register getrennt benannt.",
+					"Zu jedem Text wird genau ein tontragendes Wort oder eine feste Wendung angegeben.",
+					"Die Wirkung der Wendung auf die Haltung wird erklärt und nicht nur wiederholt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short email to your form teacher: ask for a change of room or time for one afternoon, use a formal register, and write one sentence in which you compensate a missing English word by describing it instead of inventing a term.",
+				"model": "Dear Ms Halder, I am writing to ask whether our group could use another room on Thursday instead of the main hall. We would like to rehearse our presentation there, because the acoustics in the main hall are rather bad. I do not know the English word for the type of room we normally book, so I would describe it as the small room on the first floor where we meet every week. Thank you for your help. Yours sincerely, Alex.",
+				"criteria": [
+					"Der Ton der Mail entspricht der Rolle gegenüber einer Lehrkraft und bleibt durchgehend formell.",
+					"Die fehlende Stelle wird beschrieben, statt mit einem erfundenen englischen Wort gefüllt.",
+					"Anlass und gewünschter Termin werden in einem zusammenhängenden Absatz begründet."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Welches Register gehört zu welchem Text?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "formal",
+						"label": "School announcement",
+						"note": "Formell und neutral, weil die Nachricht an alle im Haus geht."
+					},
+					{
+						"id": "informal",
+						"label": "Group chat",
+						"note": "Locker und kurz, weil die Empfänger miteinander befreundet sind."
+					},
+					{
+						"id": "personal",
+						"label": "Message from a teacher",
+						"note": "Persönlich und entschuldigend, weil eine bekannte Person direkt spricht."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "formal",
+					"label": "The message that has to reach every student in the school.",
+					"explanation": "Ein Text für alle muss formal und neutral sein, sonst klingt er wie eine Nachricht an Freunde."
+				},
+				{
+					"answer": "personal",
+					"label": "The message that admits a feeling and apologises.",
+					"explanation": "Wer sich entschuldigt, spricht persönlich; das ist gegenüber einer bekannten Lehrkraft angemessen."
+				},
+				{
+					"answer": "informal",
+					"label": "The message that starts with a fixed warning phrase.",
+					"explanation": "Heads up ist eine feste Wendung des Registers, in dem man Gleichaltrigen schreibt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-grammar-review",
+		"stage": "language",
+		"title": "Revise tense, aspect and inversion",
+		"skill": "Ein gefestigtes Repertoire grammatikalischer Strukturen nutzen: Zeitenfolge, Aspekte, Inversion, infinite Konstruktionen und Modalverben.",
+		"bindings": [
+			"1.2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea"
+		],
+		"paragraphs": [
+			"Zeitenfolge bedeutet: Wenn du über eine vergangene Äußerung berichtest, rückt die Zeit der indirekten Rede eine Stufe zurück. Aus She said, the hall will be free wird She said that the hall would be free. Nach einem reporting verb im simple present bleibt die Zeit stehen, denn der Bezugspunkt liegt dann in der Gegenwart. Nur das reporting verb entscheidet über die Rückverschiebung, nicht die Sache selbst.",
+			"Aspekte brauchen eine klare Zeitbasis: Das simple present nennt Fakten und Gewohnheiten, das present continuous ein laufendes Geschehen. Das simple past steht für abgeschlossene Vorgänge, das past continuous für den Hintergrund eines Moments und das past perfect für einen noch früheren Stand. Das present perfect verbindet ein Ergebnis mit dem Sprechzeitpunkt, das present perfect continuous eine andauernde Handlung. Im Futur steht will für feststehende Pläne, going to für Absichten und das future continuous für einen Termin. Die typische Falle ist der Mischsatz: Nach we had checked the cables darf kein present perfect stehen, weil der Bezugszeitpunkt in der Vergangenheit liegt.",
+			"Inversion nach only, hardly und never gilt für den Satzanfang: Steht eines dieser Wörter vorn, rückt das Hilfsverb vor das Subjekt. Only two days before the event did we find out that the system was broken. Had we checked the equipment in October, we would have saved the stress. Never had the group worked so well. Diese Form lernst du zuerst rezeptiv, das heißt: Du erkennst sie und erklärst ihre Bedeutung. Zum sicheren Schreiben reicht die Regel Hilfsverb zuerst, dann Subjekt, dann die übrige Zeitform.",
+			"Infinite Konstruktionen und Modalverben ergänzen das Bild: Modalverben stehen ohne to vor dem Infinitiv, etwa must check oder could have explained. Nach want, hope, decide, offer oder agree folgt to plus Infinitiv, etwa we decided to ask. Unpersönliche Formen wie It is important to check the equipment liefern den Infinitiv mit. Der Perfektinfinitiv steht nach must, might, should oder could, etwa the technician must have checked. Die Modalverben unterscheiden dabei die Stärke: must und have to stehen für Verpflichtung, could und might für Möglichkeit, should für Empfehlung und must mit that für eine starke Vermutung."
+		],
+		"material": "Last spring our class was asked to organise the school assembly, and none of us knew how the afternoon would turn out. I still remember how carefully we planned: we decided to ask the head teacher first, because we had to know whether the hall would be free. Only two days before the event did we find out that the music system was broken. Nobody had noticed that the cables were missing, and the technician must have checked the cupboard much earlier. Had we checked the equipment in October, we would have saved a lot of stress. In the end we were able to borrow a small speaker, and the rehearsal went ahead. Our teacher later said that she was impressed by the group that had been preparing for weeks, and she added that we should have written the plan down at the beginning, because nobody in our group could remember the order of the items. It is important to write every step down, and she explained that the hall would be free after four o’clock in future. Since that day we have kept a checklist, this week we are rehearsing the announcements again, and next spring we will be ready before the first bell.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "Why does the text say Only two days before the event did we find out ... instead of We only found out two days before ...?",
+			"answer": "Because only stands at the beginning of the sentence, so the auxiliary did moves in front of the subject and keeps the focus on only.",
+			"wrong": [
+				"Because only can never be used with the simple past, so the text has to use a different tense.",
+				"Because did is needed after a long subject, so the text simply follows the rule of the word order."
+			],
+			"explanation": "Nur am Satzanfang wird invertiert: Das Hilfsverb did steht vor dem Subjekt, und das Adverb only behält die Betonung, weil es die Einschränkung trägt."
+		},
+		"takeaway": "Die Form folgt der Funktion: Zeitenfolge nach einem reporting verb im past, Aspekt nach dem Zeitbezug, Inversion nach only, hardly und never, Modalverben mit nacktem Infinitiv und Infinitivsätze nach decide, want oder it is important to.",
+		"practice": [
+			{
+				"prompt": "Hardly ___ we finished the poster when the bell rang. (Inversion nach hardly)",
+				"answers": [
+					"had"
+				],
+				"feedback": "Weil hardly am Satzanfang steht, rückt das Hilfsverb had vor das Subjekt: Hardly had we finished."
+			},
+			{
+				"prompt": "Our teacher said that the hall ___ free after four o’clock. (Zeitenfolge in der indirekten Rede)",
+				"answers": [
+					"would be"
+				],
+				"feedback": "Nach einem reporting verb im simple past rückt die Zeit zurück, aus will wird would."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Find four examples in the text and name the structure and its function: one backshifted report, one perfect form, one modal with an infinitive and one inversion. (Hint: look for said that, since that day, had to know and Only two days before the event.)",
+				"model": "First, she explained that the hall would be free after four o’clock is a backshifted report, because the reporting verb explained stands in the simple past and would replaces will. Second, since that day we have kept a checklist is the present perfect, because it links a result with the moment of speaking. Third, we had to know whether the hall would be free shows a modal verb with the bare infinitive. Fourth, Only two days before the event did we find out is an inversion, because only stands at the front of the sentence and did moves before the subject.",
+				"criteria": [
+					"Zu jedem der vier Beispiele werden die Struktur und ihre Funktion benannt.",
+					"Die Textstelle wird wörtlich zitiert und nicht nur beschrieben.",
+					"Zeitstufen, Hilfsverbformen und Infinitivformen werden sauber unterschieden."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a short report about an event you organised at school, using one backshifted reported speech, one perfect form, one modal perfect and one inversion after only or never.",
+				"model": "Our group was asked to present the results of the project, so we decided to work in pairs. When I told my partner that we would present on Friday, she was not happy about that date. Only after the first week did we notice that the data were incomplete. We should have started earlier, because the questionnaire took longer than we had thought. Since that day we have kept a schedule, and next month we will be ready before the first lesson.",
+				"criteria": [
+					"Der Bericht enthält genau eine zurückgetaktete indirekte Rede mit passender Zeitform.",
+					"Eine Perfektform und eine Modalperfektform stehen im passenden Zeitbezug.",
+					"Die Inversion nach only oder never ist gebildet und ihre Wirkung wird erklärt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welche Struktur macht was?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "sequence",
+						"label": "Backshift in reported speech",
+						"note": "Nach einem reporting verb im simple past rückt die Zeit eine Stufe zurück."
+					},
+					{
+						"id": "aspect",
+						"label": "Aspect and time reference",
+						"note": "Das Aspekt zeigt, ob etwas läuft, abgeschlossen ist oder bis jetzt wirkt."
+					},
+					{
+						"id": "inversion",
+						"label": "Inversion after only",
+						"note": "Steht only, hardly oder never vorn, geht das Hilfsverb vor das Subjekt."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "aspect",
+					"label": "The structure that shows whether an action is running, finished or still relevant today.",
+					"explanation": "Das Aspekt wählt zwischen laufender Handlung, abgeschlossenem Vorgang und Ergebnis bis zum Sprechzeitpunkt."
+				},
+				{
+					"answer": "sequence",
+					"label": "The structure that changes the tense when you report what somebody said.",
+					"explanation": "Nach einem reporting verb im simple past wird die Zeit der indirekten Rede zurückgenommen."
+				},
+				{
+					"answer": "inversion",
+					"label": "The structure that puts the auxiliary in front of the subject.",
+					"explanation": "Nach only, hardly und never am Satzanfang steht das Hilfsverb vor dem Subjekt."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-intonation-varieties",
+		"stage": "language",
+		"title": "Speak with clear intonation",
+		"skill": "Intonationsmuster sicher anwenden, Aussprache und Bedeutungsnuancen ausdrücken und mit repräsentativen Varietäten umgehen.",
+		"bindings": [
+			"1.2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Intonation ist die Melodie der englischen Sprache: Dieselben Wörter tragen je nach Tonfall eine andere Bedeutung. Der fallende Ton schließt eine Aussage ab und zeigt Sicherheit, der steigende Ton verwandelt eine Aussage in eine Frage und signalisiert Zweifel oder Nachfragen, und der fallend-steigende Ton relativiert oder korrigiert das eben Gesagte. Die Grundregel lautet: Steigt der Ton am Satzende, wartet der Sprecher auf eine Reaktion.",
+			"Klare Aussprache beruht auf drei Dingen: der Betonung der Inhaltswörter, der Pause an den gedanklichen Grenzen und einem ruhigen Sprechtempo. Eine Pause ersetzt oft ein Komma und macht den Vortrag für das Ohr verständlicher. Sprich jeden Satz erst fließend mit eigener Betonung und danach mit vorgelesener Betonung, dann hörst du den Unterschied deiner eigenen Stimme und deines Mitmenschen.",
+			"Mit repräsentativen Varietäten umzugehen heißt, andere Sprecher zu verstehen, ohne sie nachzumachen. Britische Regionen, Schottland, Wales und Irland bringen eigene Betonung mit, ebenso indische, nigerianische oder indonesische Sprecher. Wörter wie queue, schedule oder ask haben mehrere standardnahe Formen, und eine Sprechweise kann trotzdem völlig korrekt sein. Ziel ist es, eine fremde Varietät zu verstehen und selbst klar zu sprechen, nicht deine eigene Sprecherrolle aufzugeben."
+		],
+		"material": "The difference between two readings of one line is the whole point of this exercise. Listen to the first version: The school bus leaves at seven. Flat, factual, nothing more. Now the second version: The school bus leaves at seven? With the rising tone, the same words turn into a question, and the listener hears doubt. Listen a third time: The school bus leaves at seven! The falling tone makes it sound like news, and a little urgent. Finally, compare the voices. A speaker from northern England says the bus leaves at quarter past, while a speaker from London says quarter past as well, but the first one stretches the first syllable and the second one clips it short. Both are correct, and both are understood. What changes is the colour of the language, not the meaning of the words.",
+		"materialLabel": "Originales Hörskript, für das Paket verfasst",
+		"materialLanguage": "en",
+		"listening": true,
+		"accent": "en-GB",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "What does the rising tone on The school bus leaves at seven? change?",
+			"answer": "It turns the same words into a question, so the listener hears doubt and gives an answer.",
+			"wrong": [
+				"It makes the statement sound more urgent and more final.",
+				"It shows that the speaker has just learned something new."
+			],
+			"explanation": "Der steigende Ton am Satzende macht aus der Aussage eine Frage; der Sprecher erwartet eine Reaktion und legt seinen Zweifel offen."
+		},
+		"takeaway": "Intonation trägt die Bedeutung: fallend schließt ab, steigend fragt, fallend-steigend korrigiert. Klare Aussprache braucht Betonung, Pause und ruhiges Tempo, und Varietäten versteht man, ohne sie nachzumachen.",
+		"practice": [
+			{
+				"prompt": "A falling tone at the end of a statement shows that the speaker has ___ the thought.",
+				"answers": [
+					"finished"
+				],
+				"feedback": "Der fallende Ton schließt den Gedanken ab; danach folgt meist eine Pause oder ein neuer Gedanke."
+			},
+			{
+				"prompt": "To check whether you understood, repeat the key word with a ___ tone.",
+				"answers": [
+					"rising"
+				],
+				"feedback": "Der steigende Ton verwandelt das Wort in eine Rückfrage und gibt dir die Antwort des Gesprächspartners."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Read the script aloud three times: once flat, once with a rising tone on the last word of the question, and once with a falling tone. Mark the stressed words and write down what changes in the meaning of each version.",
+				"model": "Flat: The school bus leaves at seven. The listener hears a fact. Rising: The school bus leaves at seven? The listener hears a question and doubts the information. Falling and loud: The school bus leaves at seven! The listener hears an urgent piece of news. The stressed words are school, bus and leaves in all three versions, so the difference comes from the tone and not from the words.",
+				"criteria": [
+					"Alle drei Fassungen werden mit gleicher Wortwahl vorgelesen und nur im Ton unterschieden.",
+					"Die Betonung der Inhaltswörter ist in allen drei Fassungen gleich gesetzt.",
+					"Die Wirkung des Tonfalls auf die Bedeutung wird für jede Fassung benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Speak for one minute about a rule in your school or in your internship. Give the rule, one reason and one example, and mark the places where your intonation falls, rises and falls again for a correction. Write your notes before you speak.",
+				"model": "Notes: first the rule with a falling tone at the end: Mobile phones must stay in the bag during the exam. Then the reason with a rising tone, because I want to check: but why does the rule exist? Then the example with a correction, fall and rise: the rule applies to phones in the hall, to phones at the desk as well. After the correction my voice falls, because the point is finished.",
+				"criteria": [
+					"Die Antwort gliedert sich in drei hörbare Teile mit eigener Betonung.",
+					"Der Ton wechselt mindestens einmal vom Fallen ins Steigen und wird an dieser Stelle begründet.",
+					"Die Sprechnotizen halten fest, wo der jeweilige Tonfall gesetzt wird."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "board",
+				"caption": "Welcher Tonfall trägt welche Bedeutung?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "fall",
+						"label": "Falling tone",
+						"note": "Fallender Ton: Aussage, Abschluss, ein sicherer Standpunkt."
+					},
+					{
+						"id": "rise",
+						"label": "Rising tone",
+						"note": "Steigender Ton: Frage, Zweifel, die Erwartung einer Reaktion."
+					},
+					{
+						"id": "fall-rise",
+						"label": "Falling and rising",
+						"note": "Fallend-steigend: Korrektur oder Vorbehalt nach dem ersten Teil."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "rise",
+					"label": "You are not sure and you want the other person to answer.",
+					"explanation": "Der steigende Ton am Satzende verwandelt die Aussage in eine Frage und erwartet eine Antwort."
+				},
+				{
+					"answer": "fall-rise",
+					"label": "You correct what you have just said.",
+					"explanation": "Der fallend-steigende Ton korrigiert oder relativiert das eben Gesagte."
+				},
+				{
+					"answer": "fall",
+					"label": "You give information and close the thought.",
+					"explanation": "Der fallende Ton beendet die Aussage sicher und lässt die nächste Information erwarten."
+				}
+			]
+		},
+		"speaking": true
+	},
+	{
+		"id": "e12-orthography-emotion",
+		"stage": "language",
+		"title": "Spelling, punctuation and emotion",
+		"skill": "Orthographie und Zeichensetzung sicher anwenden und emotional markierte Sprache identifizieren, einschätzen und angemessen beantworten.",
+		"bindings": [
+			"1.2"
+		],
+		"tracks": [
+			"gA",
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ga",
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Orthographie heißt: Rechtschreibung nach festen Regeln und mit Nachschlagewerk. Die Regeln, die im Abitur am häufigsten gebraucht werden, sind schnell erlernbar. Meist steht ie für ei, außer nach c; ein Konsonant wird nach kurzem Vokal verdoppelt, damit der Vokal kurz bleibt, etwa running; nach einem Präfix wie un oder dis steht kein zusätzliches i, etwa unhappy und disagree; und Adjektive auf -able und -ible folgen der Aussprache und der Herkunft, etwa comfortable und possible.",
+			"Britische Schreibweise ist die Norm in Deutschland und im Abitur: colour, organise, realise, centre, theatre. Merke dir, dass die britische Form auch dann im Wortmaterial vorkommt, wenn viele Lernende automatisch die amerikanische wählen. Für die Zeichensetzung gelten die Regeln für Komma, Doppelpunkt, Anführungszeichen und Bindestrich; das Apostroph markiert den Besitz oder die Auslassung, und du schreibst es typografisch mit dem Zeichen ’ statt eines einfachen Strichs.",
+			"Emotional markierte Sprache erkennst du an der Wortwahl, am Satzbau und an der Zeichensetzung: Ausrufezeichen, Auslassungspunkte, Großschreibung und Wörter wie fantastic oder disastrous. Häufig ist Ironie, dann preist das Lob genau das, was der Sprecher eigentlich kritisiert. Angemessen reagierst du, indem du die Information aufnimmst, den spitzen Ton nicht zurückgibst und mit einer konkreten Frage oder Bitte antwortest. Eine scharfe Antwort auf eine scharfe Äußerung verschärft den Konflikt, statt ihn zu lösen."
+		],
+		"material": "Here are three lines from our school magazine, and each of them needed work before we printed it. First we wrote: Their going to the demonstration on Friday, and our editor circled every missing apostrophe in red. Second, the sentence about the new club room read: The room which we use on Mondays is availible on Wednesdays. We checked the word in the dictionary, corrected the spelling, and learnt that one i was missing. Third, the sports report ended with: The match was brilliant!!! We agreed that three exclamation marks shout, and that one is enough for a sentence like this. Then a reader wrote to us: The team wasnt playing well, but they never gave up. We rewrote the sentence as: The team was not playing well, but they never gave up. The reader meant it kindly, and we printed the sentence with the missing apostrophes, because a fast letter is no excuse for bad spelling.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the magazine line The match was brilliant!!!, why were the three exclamation marks a problem?",
+			"answer": "Because three exclamation marks shout, and the magazine’s own rule is that one exclamation mark is enough for such a sentence.",
+			"wrong": [
+				"Because the writer meant the praise to be ironic, so that the reader would understand the joke.",
+				"Because the sentence needed a full stop at the end, and the exclamation marks replace it."
+			],
+			"explanation": "Das Material nennt den Grund selbst: Drei Ausrufezeichen wirken schreiend, und nach der Regel des Magazins genügt für einen Satz wie diesen ein einziges Ausrufezeichen. Die Deutung, das Lob sei ironisch gemeint, steht nicht im Material."
+		},
+		"takeaway": "Rechtschreibung und Zeichensetzung sind nachprüfbar: Verdopplungen, Präfixe, ie und ei sowie die britische Form gehören geprüft, und das Apostroph schreibst du typografisch. Emotionale Sprache erkennst du an Wortwahl und Satzzeichen, und du antwortest sachlich statt spitz.",
+		"practice": [
+			{
+				"prompt": "The room which we use on Mondays is ___ on Wednesdays, so we had to book it early. (Rechtschreibung aus dem Material)",
+				"answers": [
+					"available"
+				],
+				"feedback": "Das Adjektiv heißt available mit einem einzigen i; im Material fehlte genau dieser Buchstabe."
+			},
+			{
+				"prompt": "Correct the mistake in the headline: ___ going to the demonstration on Friday. (Der Editor hat das fehlende Apostroph markiert)",
+				"answers": [
+					"They’re"
+				],
+				"feedback": "they are braucht ein Apostroph; typografisch schreibt man They’re mit dem gekrümmten Zeichen."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Find three spelling or punctuation mistakes in the magazine lines and correct each one. Name the rule you used for every correction. (Hint: look at the headline, the sentence about the club room and the sentence from the sports report.)",
+				"model": "First, the headline Their going to the demonstration on Friday. The rule is that they are takes an apostrophe when it is written as one word, so it becomes They’re going to the demonstration on Friday. Second, the sentence about the club room: availible. The spelling is available with one i only, because the word does not follow the pattern of -ible. Third, the sports report ends with three exclamation marks. The rule is that one exclamation mark is enough for a factual sentence, so it becomes The match was brilliant! The letter from the reader has one more missing apostrophe: wasnt becomes wasn’t.",
+				"criteria": [
+					"Jede der drei Fundstellen wird mit der passenden Regel begründet.",
+					"Die korrigierten Sätze sind vollständig und behalten die Aussage der Vorlage.",
+					"Die Regel für das Apostroph und die Regel für die Ausrufezeichen werden getrennt benannt."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a message to the school magazine about your term: use one enthusiastic passage and one critical passage, show the different emotional levels with word choice and punctuation, and end with a friendly reply to a reader who has criticised the club.",
+				"model": "Dear readers, our term was brilliant! We ran four projects, and I honestly cannot believe how much we finished in March. The library workshop, however, was a disaster: we booked the wrong room and lost half an hour. If you think we can do better, tell us in the comment section. And if you have already helped us, thank you very much, because a club like ours only works when everybody joins in.",
+				"criteria": [
+					"Die beiden Passagen zeigen zwei verschiedene Gefühlslagen in Wortwahl und Zeichensetzung.",
+					"Die kritische Passage bleibt sachlich und greift niemanden persönlich an.",
+					"Der Schluss reagiert auf den kritischen Kommentar mit einer konkreten Bitte oder einem Dank."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Was korrigierst du zuerst?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "spelling",
+						"label": "Spelling rule",
+						"note": "Verdopplung, Präfix und ie oder ei lassen sich am Wort ablesen."
+					},
+					{
+						"id": "punctuation",
+						"label": "Punctuation",
+						"note": "Komma, Doppelpunkt und Ausrufezeichen steuern den Ton des Satzes."
+					},
+					{
+						"id": "emotion",
+						"label": "Emotion",
+						"note": "Wortwahl und Satzzeichen zeigen, wie stark die Äußerung gemeint ist."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "emotion",
+					"label": "The line sounds far more excited than the facts allow.",
+					"explanation": "Starke Wörter und Ausrufezeichen zeigen eine Emotion, die im Text nicht zur Lage passt."
+				},
+				{
+					"answer": "spelling",
+					"label": "The word in the magazine was misspelled.",
+					"explanation": "Fehlende oder doppelte Buchstaben sind Rechtschreibfehler und lassen sich nachschlagen."
+				},
+				{
+					"answer": "punctuation",
+					"label": "The reader has to feel how strongly the writer feels it.",
+					"explanation": "Satzzeichen, Auslassungspunkte und Großschreibung tragen die Stärke einer Äußerung."
+				}
+			]
+		}
+	},
+	{
+		"id": "e12-language-ea-subjunctive",
+		"stage": "language",
+		"title": "Nuance and the subjunctive",
+		"skill": "Im erhöhten Anforderungsniveau zusätzliche Strukturen wie den Subjunctive sicher nutzen und Ausdrucksvarianten differenziert einsetzen.",
+		"bindings": [
+			"1.2"
+		],
+		"tracks": [
+			"eA"
+		],
+		"sourceIds": [
+			"lp-ea",
+			"cambridge"
+		],
+		"paragraphs": [
+			"Der Subjunctive ist keine eigene Zeitform, sondern eine Wahl der Form, die den Sprecher von der Sache weglenkt. Er hat drei Hauptgebiete. Erstens feste Formeln wie if I were you, as if, as though, would rather, in case und so that. Zweitens Vorschläge und Forderungen: Nach suggest, insist, propose, demand, recommend, require, urge oder advise steht im that-Satz die Basisform ohne to. Drittens die unrealen Bedingungen: Wenn die Lage nicht wirklich so ist, steht das Subjekt in were, und zwar für alle Personen.",
+			"Die Formen sind leicht zu lernen und schwer zu nutzen, weil das Zeichen im Alltag fehlt. Der Indikativ klingt nach Tatsache, der Subjunctive nach Wunsch, Vorschlag oder Bewertung. Deshalb wirkt I suggest that you leave förmlicher und distanzierter als I suggest you leave. Gerade im erhöhten Anforderungsniveau entscheidet der Kontext: Wer förmlich, demokratisch oder überzeugend argumentieren will, greift zum Subjunctive und markiert damit die eigene Einstellung zur Sache.",
+			"Ausdrucksvarianten differenziert einzusetzen heißt, die Stärke einer Aussage zu staffeln. I would suggest ist vorsichtiger als I insist, It might be a good idea to ist vorsichtiger als We must, und Could we possibly ist die höfliche Form von We need to. Der Subjunctive markiert dabei nicht den Grad der Höflichkeit, sondern die Art der Einstellung: Vorschlag, Forderung oder unrealer Fall. Wer diese Abstufung beherrscht, wirkt sicher, ohne unangemessen förmlich zu werden."
+		],
+		"material": "At our school council meeting last week, the head teacher asked us to propose one change to the timetable. I suggested that the first lesson should begin ten minutes later, and a classmate argued that we should not lose any more lessons in the afternoon. The chair wrote down every proposal, because she wanted the committee to have a clear picture of the options. My own view was simple: if I were you, I would test the change for one term before you decide. Then a quiet student said that she would prefer to keep the old time if the buses could be changed instead. The chair replied that she did not insist on her own proposal, but she did suggest that we present both options to the parents, and she added that nobody could tell what would happen if the timetable were changed again. In the end, the council decided that it would hear from the bus company first.",
+		"materialLabel": "Originaler Übungstext, für das Paket verfasst",
+		"materialLanguage": "en",
+		"quiz": {
+			"optionLanguage": "en",
+			"question": "In the sentence If I were you, I would test the change for one term, why is the form were used?",
+			"answer": "Because the situation is hypothetical, so the speaker puts the subject into the subjunctive instead of stating a fact.",
+			"wrong": [
+				"Because the speaker is talking to somebody who is not present in the room.",
+				"Because the sentence reports what another person said in the past."
+			],
+			"explanation": "Im unrealen Fall steht das Subjekt im past subjunctive, und were gilt für alle Personen. Der Indikativ würde eine Tatsache behaupten, die gerade nicht zutrifft."
+		},
+		"takeaway": "Der Subjunctive zeigt die Einstellung: feste Formeln wie if I were you, Vorschläge nach suggest oder insist mit der Basisform und unrealen Bedingungen mit were. Er klingt förmlicher als der Indikativ und markiert Wunsch oder Bewertung statt Tatsache.",
+		"practice": [
+			{
+				"prompt": "I suggest that the committee ___ the change for one term before you decide. (Subjunctive nach suggest)",
+				"answers": [
+					"test"
+				],
+				"feedback": "Nach suggest steht im that-Satz die Basisform ohne to, weil der Vorschlag noch nicht beschlossen ist."
+			},
+			{
+				"prompt": "If I ___ you, I would speak to the bus company first. (Subjunctive)",
+				"answers": [
+					"were"
+				],
+				"feedback": "Im unrealen Fall steht das Subjekt in were, auch bei I; would steht im Hauptsatz."
+			}
+		],
+		"tasks": {
+			"1": {
+				"language": "en",
+				"prompt": "Find five sentences from the material that use the subjunctive or a fixed phrase, name the trigger for each one, and rewrite at least two of them so that they use the subjunctive or a fixed phrase. (Hint: look for suggested, argued, if I were you, did not insist and would prefer.)",
+				"model": "First, the sentence I suggested that the first lesson should begin ten minutes later already uses the subjunctive, because after suggest the that-clause takes the base form with should. Second, I argued that we should not lose any more lessons becomes a proposal: I propose that we do not lose any more lessons. Third, if I were you is already a fixed phrase of the subjunctive. Fourth, she did not insist on her own proposal becomes She did not insist that the committee keep her proposal. Fifth, she said that she would prefer to keep the old time uses the infinitive form would prefer to, the modern neutral alternative to the subjunctive.",
+				"criteria": [
+					"Jeder der fünf Sätze wird mit dem Trigger des Subjunctives begründet.",
+					"Nach suggest, insist und propose steht die Basisform ohne to.",
+					"Die feste Formel if I were you und die Infinitivform werden auseinandergehalten."
+				]
+			},
+			"2": {
+				"language": "en",
+				"prompt": "Write a formal proposal to your school council: name one change you want, put it in a mandative subjunctive, add one unreal conditional with were, and close the letter with a hedged variant of the same suggestion. Explain in one sentence how the three formulations differ in force.",
+				"model": "Dear members of the school council, I would like to propose one change to the timetable. I suggest that the school provide a quiet room for the study groups on Friday afternoons, because the library is always crowded at that time. If the council were to test this idea for one term, we would know by June whether it works. It might be a good idea to begin with the study groups and to see how the other classes react. I would be glad to collect the opinions of my form class and to bring them to the next meeting. Thank you for your time. Yours sincerely, Alex.",
+				"criteria": [
+					"Der Vorschlag nutzt genau eine Vorgangsform: Im that-Satz steht die Basisform ohne to.",
+					"Die irreale Bedingung ist mit were gebildet und logisch geführt.",
+					"Die abgestufte Schlussformulierung wird erklärt, und ihre Wirkung wird benannt."
+				]
+			}
+		},
+		"workshop": {
+			"visual": {
+				"kind": "comparison",
+				"caption": "Wo arbeitest du mit dem Subjunctive?",
+				"language": "en",
+				"pieces": [
+					{
+						"id": "formula",
+						"label": "Fixed phrase",
+						"note": "If I were you und as if sind feste Formeln mit dem Subjunctive."
+					},
+					{
+						"id": "mandative",
+						"label": "Proposal and demand",
+						"note": "Nach suggest, insist oder propose steht im that-Satz die Basisform."
+					},
+					{
+						"id": "hypothetical",
+						"label": "Unreal condition",
+						"note": "Im unrealen Fall steht das Subjekt in were und nicht in was."
+					}
+				]
+			},
+			"goals": [
+				{
+					"answer": "hypothetical",
+					"label": "The speaker imagines a case that is not real.",
+					"explanation": "Im unrealen Fall steht das Subjekt im past subjunctive, weil die Lage nicht der Wirklichkeit entspricht."
+				},
+				{
+					"answer": "mandative",
+					"label": "The speaker asks the group to change its behaviour.",
+					"explanation": "Nach Verben wie suggest oder propose steht die Basisform ohne to im that-Satz."
+				},
+				{
+					"answer": "formula",
+					"label": "The speaker gives advice in a fixed wording.",
+					"explanation": "Formeln wie if I were you sind fest geprägt und gelten unabhängig vom jeweiligen Kontext."
+				}
+			]
+		}
+	}
+]
