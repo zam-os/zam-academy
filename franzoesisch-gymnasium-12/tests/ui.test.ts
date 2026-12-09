@@ -69,6 +69,27 @@ function complete(lesson: Lesson) {
   submit($("#casework"));
   expect($("#case-feedback").textContent).toContain("Textfall gelöst");
 
+  if (lesson.practice) {
+    const practice = lesson.practice;
+    if (practice.kind !== "choose") throw new Error(`${lesson.id}: expected choose practice`);
+    for (let round = 0; round < 2; round++) {
+      const pool = practice.pool[1];
+      all(".choose-item").forEach((entry, index) => {
+        const item = pool.find((candidate) =>
+          entry.textContent?.includes(candidate.before),
+        );
+        if (!item) throw new Error(`${lesson.id}: visible practice item not found`);
+        const select = entry.querySelector<HTMLSelectElement>(`select[name="p-choose-${index}"]`);
+        if (select) select.value = String(item.answer);
+        entry.querySelectorAll<HTMLInputElement>(`input[name="p-choose-${index}"]`).forEach(
+          (input) => { input.checked = Number(input.value) === item.answer; },
+        );
+      });
+      click($("#check-practice"));
+      if (round === 0) click($("#new-round"));
+    }
+  }
+
   const draft = $<HTMLTextAreaElement>("#draft");
   draft.value = `Mein begründeter F12-Text zu ${lesson.title}: Ich prüfe Material, Perspektive und einen konkreten nächsten Schritt.`;
   fire(draft, "input");

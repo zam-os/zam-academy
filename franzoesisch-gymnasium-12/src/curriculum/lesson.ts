@@ -83,10 +83,10 @@ function casework(spec: LessonSpec): CaseFile {
     story: spec.casework.story,
     steps: [
       {
-        question: `${firstSentence} Welche Aussage passt zum Kern dieses Falls?`,
-        options: [spec.quiz.answer, ...spec.quiz.wrong],
+        question: `${firstSentence} Welcher Arbeitsschritt beginnt die Bearbeitung dieses Falls?`,
+        options: [spec.steps[0], spec.steps[1], spec.steps[2]],
         answer: 0,
-        explanation: spec.quiz.explanation,
+        explanation: spec.steps[0],
       },
       {
         question: `Im Fall „${spec.casework.title}“: Welcher Begriff hilft, die Entscheidung genau zu benennen?`,
@@ -130,7 +130,6 @@ export function makeLesson(spec: LessonSpec): Lesson {
     paragraphs: [
       spec.explanation,
       spec.steps.join(" "),
-      spec.example.analysis,
     ],
     terms: spec.terms,
     examples: [

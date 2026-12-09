@@ -176,16 +176,16 @@ const specs: LessonSpec[] = [
     ],
     example: {
       title: "Über einen Sprachkurs",
-      text: "« Je pense à ce séjour. J’y pense. Je parle de trois stages. J’en parle trois. »",
+      text: "« Je pense à ce séjour. J’y pense. Je parle de trois stages. J’en parle. J’ai visité trois stages. J’en ai visité trois. »",
       analysis:
-        "« À ce séjour » wird durch y ersetzt. « Trois stages » ist eine Menge innerhalb einer de-Ergänzung; en ersetzt die Nominalgruppe, die Zahl drei bleibt im Satz.",
+        "« À ce séjour » wird durch y ersetzt. Bei « parler de trois stages » ersetzt en die ganze de-Ergänzung und die Zahl entfällt. Nur wenn en wie bei « visiter trois stages » ein direktes Objekt mit Menge ersetzt, bleibt die Zahl « trois » erhalten.",
     },
     quiz: {
       question: "Welche Umschreibung ersetzt « Je parle de deux possibilités » vollständig?",
-      answer: "J’en parle deux.",
-      wrong: ["J’y parle deux.", "J’en parle de deux."],
+      answer: "J’en parle.",
+      wrong: ["J’y pense.", "J’en ai parlé deux."],
       explanation:
-        "« Parler de » verlangt en. Die Zahl zwei muss weiterhin sichtbar sein.",
+        "« Parler de » verlangt en. Die ganze de-Ergänzung einschließlich der Zahl wird ersetzt. Eine Zahl bleibt nur bei en als Ersatz eines direkten Objekts mit Mengenangabe stehen.",
     },
     steps: [
       "Bestimme Präposition und Funktion der zu ersetzenden Ergänzung.",
@@ -204,9 +204,9 @@ const specs: LessonSpec[] = [
       transfer:
         "Kürze eine Bewerbung und eine Wegbeschreibung mit y und en, ohne eine Person oder Zahl unklar zu machen.",
       guidedModel:
-        "« Je participe à ce projet » → « J’y participe ». « J’ai lu trois annonces » → « J’en ai lu trois ». Das erste Beispiel ersetzt à ce projet, das zweite eine Menge.",
+        "« Je participe à ce projet » → « J’y participe ». « Je parle de trois annonces » → « J’en parle ». « J’ai lu trois annonces » → « J’en ai lu trois ». Das zweite Beispiel ersetzt die ganze de-Ergänzung, das dritte eine Menge beim direkten Objekt.",
       transferModel:
-        "Ich schreibe « J’y reste une semaine » für den Ort und « J’en garde deux » für dokumentierte Angebote. Personenkomplemente bleiben ausgeschrieben, wenn y oder en keinen eindeutigen Bezug bildet.",
+        "Ich schreibe « J’y reste une semaine » für den Ort, « J’en parle » für « parler de ce programme » und « J’en garde deux » nach einem direkten Objekt wie « garder deux programmes ». Personenkomplemente bleiben ausgeschrieben, wenn y oder en keinen eindeutigen Bezug bildet.",
     },
     sourceIds: ["lp", "larousse"],
   },
@@ -368,4 +368,89 @@ const specs: LessonSpec[] = [
   },
 ];
 
-export const S2: Lesson[] = specs.map(makeLesson);
+const practice = {
+  kind: "choose" as const,
+  title: "y und en im Satz prüfen",
+  instruction:
+    "Wähle das Pronomen oder die erhaltene Menge. Prüfe bei jedem Satz Präposition und Verbkomplement.",
+  pool: {
+    1: [
+      {
+        before: "Je pense à ce projet. J’",
+        options: ["y pense", "en pense", "le pense"],
+        answer: 0,
+        after: ".",
+        feedback: "« Penser à » führt zu y.",
+      },
+      {
+        before: "Je parle de ces trois stages. J’",
+        options: ["en parle", "y parle", "les parle"],
+        answer: 0,
+        after: ".",
+        feedback: "En ersetzt die ganze de-Ergänzung.",
+      },
+      {
+        before: "J’ai lu trois annonces. J’en ai lu ",
+        options: ["trois", "de trois", "les trois"],
+        answer: 0,
+        after: ".",
+        feedback: "Bei einem direkten Objekt mit Menge bleibt die Zahl stehen.",
+      },
+      {
+        before: "Nous allons à Paris. Nous ",
+        options: ["y allons", "en allons", "l’allons"],
+        answer: 0,
+        after: ".",
+        feedback: "Y ersetzt die Ortsangabe mit à.",
+      },
+      {
+        before: "Elle parle de deux possibilités. Elle ",
+        options: ["en parle", "y parle deux", "les parle"],
+        answer: 0,
+        after: ".",
+        feedback: "Die ganze de-Ergänzung wird durch en ersetzt.",
+      },
+    ],
+    2: [
+      {
+        before: "Il revient de ce stage et sa collègue en parle demain. Le pronom en remplace ",
+        options: ["la provenance exprimée par « de ce stage »", "un lieu avec « à »", "la collègue elle-même"],
+        answer: 0,
+        after: ".",
+        feedback: "Bei « revenir de » ersetzt en die de-Ergänzung.",
+      },
+      {
+        before: "Après la sélection, elle retient deux dossiers. Elle en retient ",
+        options: ["deux", "de deux", "les deux dossiers de"],
+        answer: 0,
+        after: ".",
+        feedback: "En ersetzt das direkte Objekt; die Menge bleibt sichtbar.",
+      },
+      {
+        before: "Nous discutons de trois programmes sans les comparer. Nous en discutons ",
+        options: ["sans reprendre la liste", "trois fois", "de trois"],
+        answer: 0,
+        after: ".",
+        feedback: "Die de-Ergänzung entfällt vollständig; die neue Zeitangabe trägt eine andere Rolle.",
+      },
+      {
+        before: "Tu participes à ce projet depuis janvier. Tu ",
+        options: ["y participes depuis janvier", "en participes deux", "le participes depuis janvier"],
+        answer: 0,
+        after: ".",
+        feedback: "« Participer à » verlangt y für die Sachergänzung.",
+      },
+      {
+        before: "Elle parle de deux parcours à ses amies, puis elle ",
+        options: ["leur en parle encore", "leur y parle deux", "en leur parle de deux"],
+        answer: 0,
+        after: ".",
+        feedback: "« Leur » ersetzt die Personen, en ersetzt die de-Ergänzung.",
+      },
+    ],
+  },
+};
+
+export const S2: Lesson[] = specs.map(makeLesson).map((lesson) =>
+  lesson.id === "fr12-spaet-y-en" ? { ...lesson, practice } : lesson,
+);

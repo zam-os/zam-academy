@@ -101,7 +101,7 @@ const specs: LessonSpec[] = [
       transfer:
         "Verfasse einen kurzen Kommentar, warum das heutige Programm eines Nationalfeiertags nicht mit seiner historischen Bedeutung gleichzusetzen ist.",
       guidedModel:
-        "Ich trenne 1789 und 1880 als Erinnerungsebenen, staatliche Parade, aktuelle Zuschauerzahlen und öffentliche Kritik. Der Vergleich beschreibt Kategorien, nicht welche Nation « republikanischer » sei.",
+        "Ich trenne 1789 als Revolution, 1790 als Fête de la Fédération und 1880 als Einführung des gesetzlichen Nationalfeiertags von staatlicher Parade, aktuellen Zuschauerzahlen und öffentlicher Kritik. Der Vergleich beschreibt Kategorien, nicht welche Nation « republikanischer » sei.",
       transferModel:
         "Das Programm ist eine heutige Inszenierung und verändert sich. Das historische Ereignis liefert Bezug, kein Automatismus für Zustimmung. Ich belege Akteur, Jahr und mediale Reaktion der konkreten Feier.",
     },

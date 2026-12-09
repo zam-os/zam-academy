@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { LESSONS } from "../src/curriculum";
+import { createRound, submitRound } from "../src/exercises/practice";
 import { esc, hashKey, placeAnswer, rich, shuffle } from "../src/format";
 import type { CaseFile, SortWorkshop } from "../src/model/types";
+import { freshProgress } from "../src/storage/progress";
 import {
   canAcceptSelfAssessment,
   checkCase,
@@ -35,6 +37,22 @@ describe("timeline workshop", () => {
     for (const key of ["a", "b", "c", "d"]) {
       expect(initialOrder(timeline, key)).not.toEqual([0, 1, 2, 3]);
     }
+  });
+
+  describe("choice practice", () => {
+    it("draws three reachable pronoun items and credits a fully correct round", () => {
+      const lesson = LESSONS.find((candidate) => candidate.practice);
+      if (!lesson) throw new Error("At least one authored practice lesson is required.");
+      const progress = freshProgress();
+      for (const level of [1, 2] as const) {
+        const round = createRound(progress, lesson, level);
+        if (round.kind !== "choose") throw new Error("Pronoun practice must be a choose round.");
+        expect(round.items).toHaveLength(3);
+        expect(round.items.every((item) => item.answer < item.options.length)).toBe(true);
+        expect(submitRound(progress, round, round.items.map(() => true))).toBe(true);
+        expect(progress.solved[round.key]).toBe(1);
+      }
+    });
   });
   it("moves entries within bounds", () => {
     expect(moveEntry([0, 1, 2], 0, -1)).toEqual([0, 1, 2]);

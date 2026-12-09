@@ -87,7 +87,10 @@ Seitentitel und SHA-256-Werte stehen in `source-checks.json`.
 Prüfschritte, die bereits ausgeführt wurden:
 
 - `npx tsc --noEmit && npm test`: TypeScript sauber, 6 Vitest-Dateien mit
-  270 Tests grün; die Curriculumsphase meldet 240/240 Zeilen und 0 fehlende.
+  272 Tests grün; die Curriculumsphase meldet 240/240 Zeilen und 0 fehlende.
+- `fr12-spaet-y-en` nutzt die Übungsmaschine mit drei gezielt gezogenen
+  `y/en`-Aufgaben pro Runde auf zwei Niveaus; zwei fehlerfreie Runden zählen
+  zum Abschluss dieser Lektion.
 - `npm run package:zip`: 257,09 kB großes Single-File-HTML; die ZIP enthält
   dasselbe HTML, drei Startdateien und bestand den Syntaxcheck.
 - `node scripts/verify-browser.mjs`: 295 reale Chromium-Zustände über alle

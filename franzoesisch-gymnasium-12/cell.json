@@ -1852,23 +1852,23 @@
           "tier": "tier1_fast",
           "bloom_level": 1,
           "question": "Welche Umschreibung ersetzt « Je parle de deux possibilités » vollständig?",
-          "concept": "J’en parle deux.",
+          "concept": "J’en parle.",
           "fast_check": {
             "type": "binary_choice",
             "options": [
-              "J’en parle deux.",
-              "J’y parle deux."
+              "J’en parle.",
+              "J’y pense."
             ],
             "correct_index": 0
           },
           "choice_distractors": [
             {
-              "text": "J’y parle deux.",
-              "reason": "Typischer Irrtum: „J’y parle deux.“. « Parler de » verlangt en. Die Zahl zwei muss weiterhin sichtbar sein. « Y » bezieht sich meist auf Ort oder à-Ergänzung, « en » auf de-Ergänzung oder Menge; Mengen werden nicht mit ersetzt."
+              "text": "J’y pense.",
+              "reason": "Typischer Irrtum: „J’y pense.“. « Y » passt mit à-Ergänzungen wie « penser à », aber nicht nach « parler de »; das auszutauschende Komplement verlangt en."
             },
             {
-              "text": "J’en parle de deux.",
-              "reason": "Typischer Irrtum: „J’en parle de deux.“. « Parler de » verlangt en. Die Zahl zwei muss weiterhin sichtbar sein. « Y » bezieht sich meist auf Ort oder à-Ergänzung, « en » auf de-Ergänzung oder Menge; Mengen werden nicht mit ersetzt."
+              "text": "J’en ai parlé deux.",
+              "reason": "Typischer Irrtum: „J’en ai parlé deux.“. Die Umformung wird weder durch passé composé verlangt noch darf die Zahl innerhalb einer de-Ergänzung stehen bleiben; die ganze Ergänzung wird durch en ersetzt."
             }
           ]
         },
@@ -1880,11 +1880,11 @@
           "tier": "tier2_synthesis",
           "bloom_level": 2,
           "question": "Wende „« y » und « en » ohne Wiederholungen“ auf eine neue F12-Aufgabe an: Kürze eine Bewerbung und eine Wegbeschreibung mit y und en, ohne eine Person oder Zahl unklar zu machen.",
-          "concept": "Kernregel: « Y » bezieht sich meist auf Ort oder à-Ergänzung, « en » auf de-Ergänzung oder Menge; Mengen werden nicht mit ersetzt.",
+          "concept": "Kernregel: « Y » ersetzt meist Ort oder à-Ergänzung. « En » ersetzt de-Ergänzungen vollständig; bei einem direkten Objekt mit Menge bleibt die Zahl erhalten.",
           "sample_solution": [
             {
               "type": "text",
-              "text": "« Y » bezieht sich meist auf Ort oder à-Ergänzung, « en » auf de-Ergänzung oder Menge; Mengen werden nicht mit ersetzt. Ich schreibe « J’y reste une semaine » für den Ort und « J’en garde deux » für dokumentierte Angebote. Personenkomplemente bleiben ausgeschrieben, wenn y oder en keinen eindeutigen Bezug bildet."
+              "text": "« Y » ersetzt meist Ort oder à-Ergänzung. « En » ersetzt de-Ergänzungen vollständig; bei einem direkten Objekt mit Menge bleibt die Zahl erhalten. Ich schreibe « J’y reste une semaine » für den Ort, « J’en parle » für « parler de ce programme » und « J’en garde deux » nach « garder deux programmes ». Personenkomplemente bleiben ausgeschrieben, wenn y oder en keinen eindeutigen Bezug bildet."
             }
           ]
         }

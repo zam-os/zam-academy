@@ -89,12 +89,29 @@ describe("F12 lesson structure", () => {
     }
   });
 
+  it("uses the existing practice engine for the late-starting pronoun lesson", () => {
+    const lesson = findLesson("fr12-spaet-y-en");
+    expect(lesson?.practice?.kind).toBe("choose");
+    const practice = lesson?.practice;
+    if (practice?.kind !== "choose") throw new Error("Pronoun practice must be a choose round.");
+    for (const level of [1, 2] as const) {
+      const pool = practice.pool[level];
+      expect(pool.length).toBeGreaterThanOrEqual(3);
+      for (const item of pool) {
+        expect(item.answer).toBeGreaterThanOrEqual(0);
+        expect(item.answer).toBeLessThan(item.options.length);
+        expect(new Set(item.options).size).toBe(item.options.length);
+      }
+    }
+  });
+
   for (const lesson of LESSONS) {
     describe(lesson.id, () => {
       it("explains, exemplifies and teaches with plain learner text", () => {
         expect(lesson.intro.length).toBeGreaterThan(25);
         expect(lesson.intro.length).toBeLessThan(190);
-        expect(lesson.paragraphs).toHaveLength(3);
+        expect(lesson.paragraphs).toHaveLength(2);
+        expect(lesson.paragraphs).not.toContain(lesson.examples?.[0].analysis);
         for (const paragraph of lesson.paragraphs) {
           expect(paragraph.length).toBeGreaterThan(70);
           expect(paragraph.length).toBeLessThan(1500);
@@ -164,6 +181,13 @@ describe("F12 lesson structure", () => {
           expect(step.answer).toBeGreaterThanOrEqual(0);
           expect(step.answer).toBeLessThan(step.options.length);
         }
+        expect(lesson.casework.steps[0].options).not.toEqual([
+          lesson.quiz.answer,
+          ...lesson.quiz.wrong,
+        ]);
+        expect(lesson.casework.steps[0].question).toContain(
+          lesson.casework.story.split(/(?<=[.!?])\s+/)[0],
+        );
         for (const level of [1, 2] as const) {
           expect(lesson.tasks[level].prompt.length).toBeGreaterThan(40);
           expect(lesson.tasks[level].hints).toHaveLength(2);

@@ -136,6 +136,7 @@ describe("curriculum and legacy contracts", () => {
     for (const row of coverage.rows) {
       expect(row.competence.length).toBeGreaterThan(20);
       expect(row.evidence.length).toBeGreaterThan(35);
+      expect(row.lb).toBe(Number(row.unit.split(".")[0]));
       const expected = LESSONS.filter((lesson) => lesson.covers.includes(row.code)).map(
         (lesson) => lesson.id,
       );
